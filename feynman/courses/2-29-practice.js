@@ -153,18 +153,20 @@ Feynman.add('2-29', 'practice', {
     "Electron wavelength and aperture angle.",
     "Magnetic energy gain.",
     "The classical electron radius."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Why not open an electron lens aperture indefinitely?</p>",
+   "prompt": "<p>Why can opening the aperture of a conventional uncorrected electron lens too far make its image less sharp?</p>",
    "choices": [
     "Diffraction worsens with angle.",
     "Spherical aberration grows for large-angle rays.",
     "Electrons become neutral.",
     "The field becomes source free."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
@@ -175,7 +177,8 @@ Feynman.add('2-29', 'practice', {
     "Only source position.",
     "Equal energy for all electrons.",
     "Charge conservation."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -186,18 +189,20 @@ Feynman.add('2-29', 'practice', {
     "<i>n=B/r</i>.",
     "<i>n=(r/B)dB/dr</i>.",
     "<i>n=d r/dB</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>What condition gives vertical weak focusing in the lecture's convention?</p>",
+   "prompt": "<p>Using <span class=\"fl-inline\">n=(r/B)dB/dr</span>, what condition gives vertical weak focusing about a circular orbit?</p>",
    "choices": [
     "<i>n&gt;1</i>.",
     "<i>n&lt;0</i>.",
     "<i>n=+∞</i>.",
     "Any sign gives equal focusing."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
@@ -208,7 +213,8 @@ Feynman.add('2-29', 'practice', {
     "Particle charge creates all guide field locally.",
     "Maxwell curl and divergence constraints couple the components.",
     "Energy conservation sets every component to zero."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
@@ -219,7 +225,8 @@ Feynman.add('2-29', 'practice', {
     "Focuses both planes equally.",
     "Changes beam energy only.",
     "Has a uniform field everywhere."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-20",
@@ -230,7 +237,8 @@ Feynman.add('2-29', 'practice', {
     "The second kick acts at a different displacement created by the first and the drift.",
     "Magnetic fields add kinetic energy.",
     "Defocusing is absent."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-21",
@@ -247,13 +255,14 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>What is the crossed-field guiding-center drift?</p>",
+   "prompt": "<p>In uniform perpendicular electric and magnetic fields with <span class=\"fl-inline\">E/B\\ll c</span>, which expression gives the transverse guiding-center drift?</p>",
    "choices": [
     "<b><i>v</i></b><i><sub>d</sub>=</i> <b><i>E</i></b> <i>+</i> <b><i>B</i></b>.",
     "<b><i>v</i></b><i><sub>d</sub>=q</i> <b><i>E</i></b> <i>/B</i>.",
     "<b><i>v</i></b><i><sub>d</sub>=</i> <b><i>B</i></b> <i>×</i> <b><i>E</i></b> <i>/E<sup>2</sup></i>.",
     "<b><i>v</i></b><i><sub>d</sub>=</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>/B<sup>2</sup></i>."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-23",
@@ -264,18 +273,20 @@ Feynman.add('2-29', 'practice', {
     "It exists only for positive charge.",
     "It does not.",
     "It is proportional to charge squared."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>What path can a particle starting from rest trace in ideal crossed fields?</p>",
+   "prompt": "<p>In the nonrelativistic limit, what path does a charged particle released from rest trace in uniform, perpendicular, nonzero electric and magnetic fields?</p>",
    "choices": [
     "A cycloidal-type trajectory superposed on drift.",
     "Only a straight line with constant acceleration.",
     "A shrinking spiral.",
     "No motion."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-25",
@@ -286,7 +297,8 @@ Feynman.add('2-29', 'practice', {
     "<b><i>v</i></b> <i>=</i> <b><i>E</i></b> <i>+</i> <b><i>B</i></b>.",
     "<i>q=0</i>.",
     "<b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>=0</i>."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-26",
@@ -437,88 +449,96 @@ Feynman.add('2-29', 'practice', {
    "page": 11,
    "prompt": "<p>What happens to de Broglie wavelength as momentum increases?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It increases in proportion to momentum.",
     "It decreases.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It stays fixed at the classical electron radius.",
+    "It increases as the square of momentum."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What does an optimum aperture balance?</p>",
+   "prompt": "<p>Which effects must be weighed when choosing an electron microscope’s objective aperture for the sharpest usable image?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Only beam current, since every accepted direction focuses equally.",
+    "Only the geometric magnification of the eyepiece.",
     "Diffraction against aberration and signal considerations.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only diffraction, since opening the aperture removes all lens errors."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>How can energy filtering help?</p>",
+   "prompt": "<p>How can energy selection reduce chromatic blur in an electron image?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It removes spherical aberration at every ray angle.",
+    "It forces every electron wavelength to zero.",
+    "It increases the energy spread while leaving the focal-length spread unchanged.",
     "It narrows the momentum spread and reduces chromatic blur."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>What stable weak-focusing interval follows in this convention?</p>",
+   "prompt": "<p>For the field index <span class=\"fl-inline\">n=(r/B)dB/dr</span> used here, what interval gives simultaneous radial and vertical weak focusing?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "<span class=\"fl-inline\">0&lt;n&lt;1</span>.",
+    "<span class=\"fl-inline\">n&lt;-1</span>.",
     "<i>-1&lt;n&lt;0</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">n&gt;1</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What radial condition must also hold?</p>",
+   "prompt": "<p>Using <span class=\"fl-inline\">n=(r/B)dB/dr</span>, which condition on <span class=\"fl-inline\">n</span> makes the radial restoring coefficient positive?</p>",
    "choices": [
     "<i>n&gt;-1</i>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">n&lt;-1</span>.",
+    "<span class=\"fl-inline\">n= -1</span> only.",
+    "<span class=\"fl-inline\">n&gt;1</span> is necessary."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What practical consequence follows?</p>",
+   "prompt": "<p>In a weak-focusing ring, what happens when the radial gradient of the vertical guide field is adjusted to change the radial focusing?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Vertical focusing is exactly unchanged in a current-free aperture.",
+    "The particles gain kinetic energy from the static magnetic field.",
+    "Vertical motion disappears whenever the radial field gradient is nonzero.",
     "A gradient chosen for radial behavior also affects vertical motion."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What happens when polarity reverses?</p>",
+   "prompt": "<p>A beam passes through one magnetic quadrupole. Its current polarity is reversed with beam direction fixed. What happens to the two transverse planes?</p>",
    "choices": [
     "The focusing and defocusing planes swap.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Both planes become focusing.",
+    "Only the beam’s longitudinal speed changes.",
+    "The two kicks have the original directions and twice the magnitudes."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>Can arbitrarily strong gradients always stabilize the cell?</p>",
+   "prompt": "<p>In a periodic alternating-gradient channel, does increasing the gradient without bound always improve stability?</p>",
    "choices": [
-    "No; the transfer-matrix trace can leave the stable range.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No, the cell trace can move outside the stable interval.",
+    "Yes, a stronger individual focusing kick guarantees stability.",
+    "Yes, opposite gradients cancel exactly for any separation.",
+    "Yes, stability follows from conservation of kinetic energy alone."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
@@ -535,46 +555,50 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>What is the drift speed for perpendicular fields?</p>",
+   "prompt": "<p>What is the magnitude of the guiding-center drift when <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> are perpendicular and <span class=\"fl-inline\">E/B\\ll c</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "<span class=\"fl-inline\">B/E</span>.",
+    "<span class=\"fl-inline\">E/B^2</span>.",
+    "<span class=\"fl-inline\">EB</span>.",
     "<i>E/B</i>."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What differs for opposite charges?</p>",
+   "prompt": "<p>Particles of opposite charge and equal mass move in the same weak crossed fields. Which aspect of their motion reverses with charge sign?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The direction of the guiding-center drift.",
     "Their cyclotron rotation senses.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The electric field at their location.",
+    "The magnitude of their rest mass."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>In the drift frame, what remains?</p>",
+   "prompt": "<p>In the frame moving with the guiding-center drift, what motion remains for a charge initially at rest in the laboratory in weak crossed fields?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Uniform rectilinear motion with zero force at every point.",
     "Ordinary magnetic cyclotron motion.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Unbounded acceleration parallel to the electric field.",
+    "An inward spiral that loses energy on each revolution despite the lossless model."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>For perpendicular magnitudes, what speed is selected?</p>",
+   "prompt": "<p>A velocity selector has perpendicular fields and a beam normal to both. When the force directions oppose, which speed passes straight through?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "<span class=\"fl-inline\">v=B/E</span>.",
+    "<span class=\"fl-inline\">v=2E/B</span>.",
+    "<span class=\"fl-inline\">v=E/(2B)</span>.",
     "<i>v=E/B</i>."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",

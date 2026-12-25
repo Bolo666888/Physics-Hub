@@ -62,42 +62,42 @@ Feynman.add('2-29', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Diffraction gives a scale of order <i>λ/sinθ</i>.</p>"
+  "why": "<p>An objective accepts only a finite range of ray directions, so it captures a limited range of transverse wave numbers. The smallest diffraction-limited separation scales as <span class=\"fl-inline\">\\lambda/\\sin\\alpha</span> with aperture half-angle <span class=\"fl-inline\">\\alpha</span>. A shorter electron wavelength or larger usable aperture reveals finer structure.</p>"
  },
  "MCQ-14": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Diffraction improves but aberration blur increases.</p>"
+  "why": "<p>Opening the aperture admits rays farther from the lens axis. In an uncorrected round lens these rays focus at different axial positions. Their geometric blur grows roughly as <span class=\"fl-inline\">\\alpha^3</span>, so accepting every angle need not improve resolution.</p>"
  },
  "MCQ-15": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Focal strength depends on momentum.</p>"
+  "why": "<p>A lens setting gives a particular deflection to electrons of a chosen momentum. Electrons at other energies follow different paths through the same fields and focus at different distances. A common image plane then records a blurred point.</p>"
  },
  "MCQ-16": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The definition must be written before applying stability inequalities.</p>"
+  "why": "<p>The field index compares fractional changes in the guide field and the orbit radius. Here <span class=\"fl-inline\">n=(dB/B)/(dr/r)=(r/B)dB/dr</span>. A field that weakens outward therefore has negative <span class=\"fl-inline\">n</span>. A definition with a leading minus sign reverses the inequalities.</p>"
  },
  "MCQ-17": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A field decreasing outward creates a restoring vertical component.</p>"
+  "why": "<p>With <span class=\"fl-inline\">n=(r/B)dB/dr</span>, a decreasing field gives a radial field component above the orbit plane. For the circulating charge its vertical force points back toward the plane. The linear vertical restoring coefficient is proportional to <span class=\"fl-inline\">-n</span>.</p>"
  },
  "MCQ-18": {
   "answer": "C",
   "page": 11,
-  "why": "<p>A spatially varying vertical field cannot have arbitrary geometry.</p>"
+  "why": "<p>In a static current-free aperture <span class=\"fl-inline\">\\nabla\\times\\mathbf B=0</span>. Near a symmetric median plane this implies <span class=\"fl-inline\">\\partial_z B_r=\\partial_r B_z</span>. A radial gradient of the vertical guide field therefore requires a radial field away from the plane.</p>"
  },
  "MCQ-19": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Its linear gradient has opposite force signs in orthogonal planes.</p>"
+  "why": "<p>An ideal quadrupole gives a horizontal force proportional to one displacement and a vertical force of the opposite sign for the other displacement. A beam displaced horizontally can be pushed inward while a vertical displacement is pushed farther out.</p>"
  },
  "MCQ-20": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Sequence makes the kicks unequal.</p>"
+  "why": "<p>A first lens changes the ray’s slope. The intervening drift converts that change into a different offset at the second lens. Equal and opposite strengths can then produce unequal kicks, allowing a repeating cell to focus in both planes.</p>"
  },
  "MCQ-21": {
   "answer": "B",
@@ -107,22 +107,22 @@ Feynman.add('2-29', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Choose the velocity for which electric and magnetic forces cancel.</p>"
+  "why": "<p>For perpendicular uniform fields, seek a constant velocity <span class=\"fl-inline\">\\mathbf u</span> satisfying <span class=\"fl-inline\">\\mathbf E+\\mathbf u\\times\\mathbf B=0</span>. Cross with <span class=\"fl-inline\">\\mathbf B</span> and take the part perpendicular to it. The resulting guiding-center drift is <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B/B^2</span>.</p>"
  },
  "MCQ-23": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Charge multiplies the entire Lorentz force and cancels in the zero-force condition.</p>"
+  "why": "<p>For nonzero charge the balance condition <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v_d\\times\\mathbf B)=0</span> contains the same factor <span class=\"fl-inline\">q</span> in both terms. Dividing it out leaves the same drift for either sign of charge.</p>"
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Cyclotron motion relative to the drifting frame combines with translation.</p>"
+  "why": "<p>In the nonrelativistic frame moving with <span class=\"fl-inline\">\\mathbf v_d</span>, a particle initially at rest in the laboratory starts with velocity <span class=\"fl-inline\">-\\mathbf v_d</span>. It circles in that frame. Adding the uniform translation back gives a cycloid with instants of zero laboratory speed.</p>"
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Electric and magnetic forces cancel vectorially.</p>"
+  "why": "<p>For a straight path at constant velocity the transverse electric and magnetic forces must cancel. Their sum is <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>. Dividing by the nonzero charge gives the vector selection rule.</p>"
  },
  "MCQ-26": {
   "answer": "C",
@@ -187,42 +187,42 @@ Feynman.add('2-29', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Diffraction gives a scale of order <i>λ/sinθ</i>. In the changed situation, It decreases.</p>"
+  "why": "<p>The de Broglie relation is <span class=\"fl-inline\">\\lambda=h/p</span>. Planck’s constant stays fixed, so raising momentum shortens the wavelength. Doubling <span class=\"fl-inline\">p</span> halves <span class=\"fl-inline\">\\lambda</span>, including when the electron is relativistic and <span class=\"fl-inline\">p=\\gamma mv</span>.</p>"
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Diffraction improves but aberration blur increases. In the changed situation, Diffraction against aberration and signal considerations.</p>"
+  "why": "<p>A small aperture broadens the diffraction pattern and admits fewer electrons. A large aperture admits more oblique rays, increasing aberration blur. The best usable angle balances these effects at the available signal level.</p>"
  },
  "MCQ-40": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Focal strength depends on momentum. In the changed situation, It narrows the momentum spread and reduces chromatic blur.</p>"
+  "why": "<p>At fixed particle mass the momentum increases with energy. Selecting a narrow energy interval narrows the spread of focal lengths. The tradeoff is a smaller transmitted electron count, which can increase noise.</p>"
  },
  "MCQ-41": {
   "answer": "C",
   "page": 24,
-  "why": "<p>The definition must be written before applying stability inequalities. In the changed situation, <i>-1&lt;n&lt;0</i>.</p>"
+  "why": "<p>In the lecture’s convention the squared vertical and radial oscillation frequencies, in units of the squared revolution frequency, are <span class=\"fl-inline\">-n</span> and <span class=\"fl-inline\">1+n</span>. Both must be positive. Their common interval is <span class=\"fl-inline\">-1&lt;n&lt;0</span>.</p>"
  },
  "MCQ-42": {
   "answer": "A",
   "page": 25,
-  "why": "<p>A field decreasing outward creates a restoring vertical component. In the changed situation, <i>n&gt;-1</i>.</p>"
+  "why": "<p>For a radial shift <span class=\"fl-inline\">x</span> the fractional change of the magnetic bending strength is <span class=\"fl-inline\">nx/r</span>, while the required curvature changes by <span class=\"fl-inline\">-x/r</span>. Their difference gives the restoring factor <span class=\"fl-inline\">1+n</span>, which is positive if <span class=\"fl-inline\">n&gt;-1</span>.</p>"
  },
  "MCQ-43": {
   "answer": "D",
   "page": 25,
-  "why": "<p>A spatially varying vertical field cannot have arbitrary geometry. In the changed situation, A gradient chosen for radial behavior also affects vertical motion.</p>"
+  "why": "<p>Above the orbit plane, <span class=\"fl-inline\">B_r\\simeq z\\,\\partial_r B_z</span>. Changing the radial gradient changes the force on a particle displaced vertically. The two restoring coefficients must be checked together even if the intended correction is purely radial.</p>"
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Its linear gradient has opposite force signs in orthogonal planes. In the changed situation, The focusing and defocusing planes swap.</p>"
+  "why": "<p>The field changes sign, so each transverse kick reverses. A restoring kick in <span class=\"fl-inline\">x</span> becomes defocusing and an outward kick in <span class=\"fl-inline\">y</span> becomes restoring. The beam energy stays constant in the static magnetic field.</p>"
  },
  "MCQ-45": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Sequence makes the kicks unequal. In the changed situation, No; the transfer-matrix trace can leave the stable range.</p>"
+  "why": "<p>For equal thin lenses of focal lengths <span class=\"fl-inline\">\\pm f</span> with equal drifts <span class=\"fl-inline\">L</span> the cell trace is <span class=\"fl-inline\">2-(L/f)^2</span>. A sufficiently strong lens makes <span class=\"fl-inline\">|f|</span> small and drives the trace below <span class=\"fl-inline\">-2</span>, giving an unstable direction.</p>"
  },
  "MCQ-46": {
   "answer": "B",
@@ -232,22 +232,22 @@ Feynman.add('2-29', 'answers', {
  "MCQ-47": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Choose the velocity for which electric and magnetic forces cancel. In the changed situation, <i>E/B</i>.</p>"
+  "why": "<p>The magnitude of the cross product is <span class=\"fl-inline\">EB\\sin90^\\circ=EB</span>. Dividing by <span class=\"fl-inline\">B^2</span> leaves <span class=\"fl-inline\">E/B</span>. Its SI units reduce to meters per second because the magnetic force per charge is a speed times a magnetic field.</p>"
  },
  "MCQ-48": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Charge multiplies the entire Lorentz force and cancels in the zero-force condition. In the changed situation, Their cyclotron rotation senses.</p>"
+  "why": "<p>In the drifting frame the remaining transverse motion is a magnetic orbit. For the same relative velocity, <span class=\"fl-inline\">q\\mathbf v'\\times\\mathbf B</span> points the other way when <span class=\"fl-inline\">q</span> changes sign. The orbit rotation reverses while the common drift remains unchanged.</p>"
  },
  "MCQ-49": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Cyclotron motion relative to the drifting frame combines with translation. In the changed situation, Ordinary magnetic cyclotron motion.</p>"
+  "why": "<p>In that frame <span class=\"fl-inline\">\\mathbf E'=\\mathbf E+\\mathbf v_d\\times\\mathbf B</span> vanishes to the required accuracy. The initial velocity is transverse to <span class=\"fl-inline\">\\mathbf B</span>, so the magnetic force makes a circle at constant speed relative to the frame.</p>"
  },
  "MCQ-50": {
   "answer": "D",
   "page": 29,
-  "why": "<p>Electric and magnetic forces cancel vectorially. In the changed situation, <i>v=E/B</i>.</p>"
+  "why": "<p>Equating the force magnitudes gives <span class=\"fl-inline\">|q|E=|q|vB</span>. Dividing by <span class=\"fl-inline\">|q|B</span> gives <span class=\"fl-inline\">v=E/B</span>. A faster particle bends toward the magnetic-force side and a slower particle toward the electric-force side.</p>"
  },
  "FRQ-01": {
   "page": 30,
