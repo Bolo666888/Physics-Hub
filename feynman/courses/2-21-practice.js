@@ -219,68 +219,74 @@ Feynman.add('2-21', 'practice', {
   {
    "id": "MCQ-19",
    "page": 10,
-   "prompt": "<p>Which statement best captures retarded scalar potential?</p>",
+   "prompt": "<p>In the retarded Lorenz-gauge solution in vacuum, what contribution to <span class=\"fl-inline\">\\phi</span> at time <span class=\"fl-inline\">t</span> comes from a source volume <span class=\"fl-inline\">dV'</span> a fixed distance <span class=\"fl-inline\">R</span> from the detector?</p>",
    "choices": [
-    "The potential at a given time depends only on the total charge, never on how charge is distributed or moving.",
-    "The scalar potential is the inverse-distance integral of charge density evaluated at the element-specific retarded time.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "<span class=\"fl-inline\">\\rho(\\mathbf r',t)dV'/(4\\pi\\epsilon_0R)</span>",
+    "<span class=\"fl-inline\">\\rho(\\mathbf r',t-R/c)dV'/(4\\pi\\epsilon_0R)</span>",
+    "<span class=\"fl-inline\">\\rho(\\mathbf r',t-R/c)dV'/(4\\pi\\epsilon_0R^2)</span>",
+    "<span class=\"fl-inline\">\\rho(\\mathbf r',t+R/c)dV'/(4\\pi\\epsilon_0R)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about retarded scalar potential?</p>",
+   "prompt": "<p>A thin stationary spherical shell of radius <span class=\"fl-inline\">a</span> carries uniform total charge <span class=\"fl-inline\">Q</span>. With potential zero at infinity, what does the retarded scalar integral give at the center?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that charge density and current density must obey continuity, and gauge-related homogeneous potentials may be added without changing fields.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions.",
-    "Take the static limit and confirm recovery of the ordinary Coulomb potential for a fixed charge distribution."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">Q/(4\\pi\\epsilon_0a^2)</span>",
+    "<span class=\"fl-inline\">Q/(8\\pi\\epsilon_0a)</span>",
+    "<span class=\"fl-inline\">Q/(4\\pi\\epsilon_0a)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
    "page": 11,
-   "prompt": "<p>Which statement best captures retarded vector potential?</p>",
+   "prompt": "<p>Factor <span class=\"fl-inline\">\\mu_0dV'/(4\\pi R)</span> out of a volume element’s contribution to the retarded vector potential. What vector remains, with <span class=\"fl-inline\">\\mathbf n</span> directed from the element to the observer?</p>",
    "choices": [
-    "Only the current at the observer's clock time contributes, because vector potential is not a physical field.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The vector potential is the inverse-distance integral of retarded current density divided by epsilon naught c squared.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "<span class=\"fl-inline\">\\mathbf J(\\mathbf r',t)</span>",
+    "<span class=\"fl-inline\">\\mathbf n\\times\\mathbf J(\\mathbf r',t-R/c)</span>",
+    "<span class=\"fl-inline\">\\mathbf J(\\mathbf r',t-R/c)</span>",
+    "<span class=\"fl-inline\">|\\mathbf J(\\mathbf r',t-R/c)|\\mathbf n</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 11,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about retarded vector potential?</p>",
+   "prompt": "<p>A thin closed wire carries steady current <span class=\"fl-inline\">I</span>. Which expression for the retarded vector potential remains in the magnetostatic limit, with <span class=\"fl-inline\">R</span> the distance from a wire element to the detector?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "For a steady current, remove time dependence and confirm agreement with the magnetostatic vector-potential integral.",
-    "Ignore the restriction that the formula is written in the lorenz gauge and assumes vacuum propagation with the chosen retarded boundary condition.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">\\mathbf A=0</span> because <span class=\"fl-inline\">\\partial_t I=0</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\dfrac{\\mu_0 I}{4\\pi}\\oint\\dfrac{d\\boldsymbol\\ell'}{R}</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\dfrac{\\mu_0 I}{4\\pi}\\oint\\dfrac{d\\boldsymbol\\ell'}{R^2}</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\dfrac{\\mu_0 I}{4\\pi}\\oint\\dfrac{d\\boldsymbol\\ell'\\times\\mathbf n}{R^2}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 11,
-   "prompt": "<p>Which statement best captures reconstructing fields from retarded potentials?</p>",
+   "prompt": "<p>For a fixed source at the origin, what produces a term of order <span class=\"fl-inline\">1/r</span> in the radial derivative of <span class=\"fl-inline\">f(t-r/c)/r</span> at fixed <span class=\"fl-inline\">t</span>?</p>",
    "choices": [
-    "The gradient differentiates only geometric distance; delayed source variables are constant during spatial differentiation.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "Gradients of retarded potentials act on both inverse distance and the delayed source argument, producing near and radiation contributions.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "Differentiating <span class=\"fl-inline\">1/r</span> alone",
+    "Holding <span class=\"fl-inline\">t-r/c</span> fixed and varying <span class=\"fl-inline\">r</span>",
+    "Differentiating the delayed source value with respect to <span class=\"fl-inline\">r</span>",
+    "Replacing the argument by <span class=\"fl-inline\">t</span> before differentiating"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about reconstructing fields from retarded potentials?</p>",
+   "prompt": "<p>At fixed time <span class=\"fl-inline\">t</span> define <span class=\"fl-inline\">u=\\omega(t-r/c)</span>. Which derivative of <span class=\"fl-inline\">\\cos u/r</span> includes both the geometric and delayed-source contributions?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Differentiate a sample function f of t minus r over c divided by r and exhibit both radial powers.",
-    "Ignore the restriction that for a moving point source the retarded distance is itself implicit, so its derivatives include an additional velocity jacobian.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">-\\cos u/r^2-\\omega\\sin u/(cr)</span>",
+    "<span class=\"fl-inline\">-\\cos u/r^2+\\omega\\sin u/(cr)</span>",
+    "<span class=\"fl-inline\">-\\cos u/r^2</span>",
+    "<span class=\"fl-inline\">\\omega\\sin u/(cr)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",

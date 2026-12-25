@@ -182,61 +182,61 @@ Feynman.add('2-21', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Apply the generic Green-function result with source density rho divided by epsilon naught. Both spatial support and time dependence matter, and differentiating the potential later requires differentiating through the retarded argument. The expression resembles Coulomb's potential but contains causal history; it is not simply the static answer with one global delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\phi (1,t)=\\frac1{4\\pi\\epsilon_0}\\int\\frac{\\rho (2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>Take the static limit and confirm recovery of the ordinary Coulomb potential for a fixed charge distribution.</p>",
+  "why": "<p>In the Lorenz gauge, the source of the scalar wave equation is <span class=\"fl-inline\">\\rho/\\epsilon_0</span>. Weight each volume element by the outgoing spherical response and use its own emission time.</p><span class=\"fl-display\">\\phi (1,t)=\\frac1{4\\pi\\epsilon_0}\\int\\frac{\\rho (2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>Equal total charges need not produce equal potentials at a nearby detector. The integral weights their positions and histories through both the denominator and the time argument.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>Instantaneous density would omit the travel time. In the static case this happens to give the same value.</p>",
+   "C": "<p>An extra inverse length gives electric-field units. The scalar Green function supplies a single inverse distance.</p>",
+   "D": "<p>A positive time shift samples future density and chooses advanced data.</p>"
   }
  },
  "MCQ-20": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The expression resembles Coulomb's potential but contains causal history; it is not simply the static answer with one global delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\phi (1,t)=\\frac1{4\\pi\\epsilon_0}\\int\\frac{\\rho (2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>The scalar potential is the inverse-distance integral of charge density evaluated at the element-specific retarded time.</p>",
+  "why": "<p>For a static distribution the charge density is independent of the time at which it is sampled. The integral reduces to the Coulomb potential.</p><span class=\"fl-display\">\\phi (1,t)=\\frac1{4\\pi\\epsilon_0}\\int\\frac{\\rho (2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>At the center of the shell every element lies at <span class=\"fl-inline\">r_{12}=a</span>. Pull <span class=\"fl-inline\">1/a</span> outside and integrate charge to obtain <span class=\"fl-inline\">Q/(4\\pi\\epsilon_0a)</span>. Zero electric field at the center constrains a gradient and allows a constant nonzero potential.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "C": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>Opposite elements cancel their vector electric fields at the center. Their scalar potentials add.</p>",
+   "B": "<p>This has units of electric field. Each charge element contributes an inverse distance to the potential.</p>",
+   "C": "<p>The factor of one half used in electrostatic assembly energy does not belong in a potential sum.</p>"
   }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Each Cartesian current component drives the same wave operator. The vector direction records current orientation, and spatial or temporal derivatives of the retarded integral generate magnetic and inductive electric fields. Current density, whether steady or changing, is the direct source of vector potential; its curl and time derivative participate in the observable fields. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(1,t)=\\frac1{4\\pi\\epsilon_0c^2}\\int\\frac{\\mathbf J(2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>For a steady current, remove time dependence and confirm agreement with the magnetostatic vector-potential integral.</p>",
+  "why": "<p>The vector potential obeys the same wave operator component by component with source <span class=\"fl-inline\">\\mu_0\\mathbf J</span>. The outgoing solution preserves the direction of each current element in the integrand.</p><span class=\"fl-display\">\\mathbf A(1,t)=\\frac1{4\\pi\\epsilon_0c^2}\\int\\frac{\\mathbf J(2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>Use <span class=\"fl-inline\">\\mu_0=1/(\\epsilon_0c^2)</span>. Retarded current density, including its direction, is sampled at the earlier time <span class=\"fl-inline\">t-R/c</span>. No curl is taken until constructing <span class=\"fl-inline\">\\mathbf B</span>.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>The instantaneous current is adequate for steady sources. A changing current generally has a different emission-time value.</p>",
+   "B": "<p>A cross product appears when a spatial derivative acts in the curl for <span class=\"fl-inline\">\\mathbf B</span>. The vector potential uses the current itself.</p>",
+   "D": "<p>Projecting all contributions onto radial directions would lose the orientation of the current and change the resulting magnetic field.</p>"
   }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Current density, whether steady or changing, is the direct source of vector potential; its curl and time derivative participate in the observable fields. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(1,t)=\\frac1{4\\pi\\epsilon_0c^2}\\int\\frac{\\mathbf J(2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>The vector potential is the inverse-distance integral of retarded current density divided by epsilon naught c squared.</p>",
+  "why": "<p>For a steady localized current the delay changes no source value in</p><span class=\"fl-display\">\\mathbf A(1,t)=\\frac1{4\\pi\\epsilon_0c^2}\\int\\frac{\\mathbf J(2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>A thin wire then contributes <span class=\"fl-inline\">\\mathbf J\\,dV'=I\\,d\\boldsymbol\\ell'</span>. Replacing <span class=\"fl-inline\">1/(\\epsilon_0 c^2)</span> by <span class=\"fl-inline\">\\mu_0</span> gives the magnetostatic line integral. Reversing <span class=\"fl-inline\">I</span> reverses the result.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>A steady current gives a time-independent vector potential. Its curl can still produce a magnetic field.</p>",
+   "C": "<p>The extra power of <span class=\"fl-inline\">R</span> would give incorrect units for <span class=\"fl-inline\">\\mathbf A</span>. The wave kernel retains one power in the denominator.</p>",
+   "D": "<p>This is the steady magnetic field from the Biot–Savart law, obtained after taking the curl of <span class=\"fl-inline\">\\mathbf A</span>.</p>"
   }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 22,
-  "why": "<p>A potential may have an overall inverse-distance form, but its numerator oscillates in space because the source time changes with distance. Differentiating the denominator gives one-over-distance-squared terms, while differentiating the numerator through retarded time preserves one-over-distance scaling. Radiation appears through the chain rule: temporal source variation becomes spatial wave variation after propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\frac{\\partial t_r}{\\partial r}=-\\frac1c</span><p>Differentiate a sample function f of t minus r over c divided by r and exhibit both radial powers.</p>",
+  "why": "<p>At fixed reception time the source time <span class=\"fl-inline\">t_r=t-r/c</span> varies across space. Its radial derivative is</p><span class=\"fl-display\">\\frac{\\partial t_r}{\\partial r}=-\\frac1c</span><p>The product rule on <span class=\"fl-inline\">f(t_r)/r</span> differentiates both the denominator and the delayed numerator. The former gives <span class=\"fl-inline\">-f/r^2</span>, while the latter gives <span class=\"fl-inline\">-f'(t_r)/(cr)</span>. This second contribution can survive at radiation order when fields are reconstructed.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>The derivative of <span class=\"fl-inline\">1/r</span> is <span class=\"fl-inline\">-1/r^2</span>. It produces the faster-decaying geometric term.</p>",
+   "B": "<p>Holding the retarded argument fixed follows a propagating phase. It removes the time variation needed for the spatial partial derivative.</p>",
+   "D": "<p>This removes the spatial dependence of the numerator and with it the <span class=\"fl-inline\">1/r</span> contribution.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Radiation appears through the chain rule: temporal source variation becomes spatial wave variation after propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\frac{\\partial t_r}{\\partial r}=-\\frac1c</span><p>Gradients of retarded potentials act on both inverse distance and the delayed source argument, producing near and radiation contributions.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">u=\\omega(t-r/c)</span>. At fixed <span class=\"fl-inline\">t</span> the chain rule uses</p><span class=\"fl-display\">\\frac{\\partial t_r}{\\partial r}=-\\frac1c</span><p>Thus <span class=\"fl-inline\">\\partial_r u=-\\omega/c</span>. The minus sign from differentiating cosine cancels that sign. Differentiating <span class=\"fl-inline\">1/r</span> separately gives</p><span class=\"fl-display\">\\partial_r\\frac{\\cos u}{r}=-\\frac{\\cos u}{r^2}+\\frac{\\omega\\sin u}{cr}.</span><p>The static limit keeps only the first term.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>The two minus signs from the cosine derivative and the retarded-time derivative multiply to a plus.</p>",
+   "C": "<p>This would hold the numerator constant, missing the wave phase changing with radius.</p>",
+   "D": "<p>The numerator derivative is correct, but the derivative of <span class=\"fl-inline\">1/r</span> is missing. The static limit exposes the omission.</p>"
   }
  },
  "MCQ-25": {
