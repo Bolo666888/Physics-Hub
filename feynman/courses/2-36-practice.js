@@ -674,31 +674,36 @@ Feynman.add('2-36', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Transformer action",
-   "prompt": "<p>Two windings share the same ideal core flux.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>Two ideal windings of <span class=\"fl-inline\">N_1=200</span> and <span class=\"fl-inline\">N_2=50</span> turns link one time-dependent core flux. Use corresponding voltage polarities and take the secondary load current as leaving its marked terminal.</p><p><b>(a) (3 points)</b> Derive the voltage ratio.</p><p><b>(b) (3 points)</b> For <span class=\"fl-inline\">12\\,\\mathrm V</span> rms at the primary and a resistive secondary load drawing <span class=\"fl-inline\">2.0\\,\\mathrm A</span> rms, find the secondary voltage and the primary load-current contribution.</p><p><b>(c) (3 points)</b> Check power and explain the purpose of magnetizing current.</p><p><b>(d) (3 points)</b> Which real effects change the ideal terminal behavior?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Series magnetic circuit",
-   "prompt": "<p>A linear core and air gap share a common flux.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>A coil of <span class=\"fl-inline\">200</span> turns carries <span class=\"fl-inline\">0.50\\,\\mathrm A</span> on a linear magnetic circuit with core path <span class=\"fl-inline\">\\ell_c=0.20\\,\\mathrm m</span>, <span class=\"fl-inline\">\\mu_c=1000\\mu_0</span>, air length <span class=\"fl-inline\">g=1.0\\,\\mathrm{mm}</span> and common area <span class=\"fl-inline\">A=10^{-4}\\,\\mathrm{m^2}</span>. Take <span class=\"fl-inline\">\\mu_0\\simeq4\\pi\\times10^{-7}\\,\\mathrm{H/m}</span> and neglect leakage and fringing.</p><p><b>(a) (3 points)</b> Derive the total reluctance.</p><p><b>(b) (3 points)</b> Find the flux and flux density.</p><p><b>(c) (3 points)</b> Determine the fraction of ampere-turns spent in the gap.</p><p><b>(d) (3 points)</b> How would distinct core and effective gap areas modify the calculation?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Nonlinear electromagnet load line",
-   "prompt": "<p>An electromagnet has a measured hysteretic core curve and a narrow gap.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>A narrow-gap electromagnet has <span class=\"fl-inline\">N_t I=100</span> ampere-turns, <span class=\"fl-inline\">\\ell_c=0.20\\,\\mathrm m</span> and <span class=\"fl-inline\">g=1.0\\,\\mathrm{mm}</span>. Use <span class=\"fl-inline\">\\mu_0\\simeq4\\pi\\times10^{-7}\\,\\mathrm{H/m}</span>. Over the range of interest two possible measured branches are <span class=\"fl-inline\">B=\\mu_d H_c+B_r</span> with <span class=\"fl-inline\">\\mu_d=1000\\mu_0</span> and <span class=\"fl-inline\">B_r=\\pm0.050\\,\\mathrm T</span>.</p><p><b>(a) (3 points)</b> Write the circuit relation as a line on axes <span class=\"fl-inline\">H_c,B</span>.</p><p><b>(b) (3 points)</b> Find its intersection with each local branch.</p><p><b>(c) (3 points)</b> Why can the same current give two field values?</p><p><b>(d) (3 points)</b> Describe a measurement that could select the branch and check for residual field.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Electromagnetic force",
-   "prompt": "<p>A nearly uniform air gap closes when an armature is released.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>A linear electromagnet has one approximately uniform air gap of area <span class=\"fl-inline\">A</span> and length <span class=\"fl-inline\">g</span>. Let positive mechanical displacement increase <span class=\"fl-inline\">g</span>. Hold the drive current fixed during a virtual displacement and neglect fringing and leakage.</p><p><b>(a) (3 points)</b> Express the inductance in terms of constant core reluctance <span class=\"fl-inline\">\\mathcal R_c</span> and gap length.</p><p><b>(b) (3 points)</b> Differentiate the magnetic coenergy to obtain the signed force.</p><p><b>(c) (3 points)</b> Evaluate the force magnitude for <span class=\"fl-inline\">B=0.105\\,\\mathrm T</span>, <span class=\"fl-inline\">A=10^{-4}\\,\\mathrm{m^2}</span> and <span class=\"fl-inline\">\\mu_0\\simeq4\\pi\\times10^{-7}\\,\\mathrm{H/m}</span>. Does current reversal change it?</p><p><b>(d) (3 points)</b> What can change during actual motion?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Saturation and gap design",
-   "prompt": "<p>Compare an ungapped and gapped inductor using the same core and winding.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>Compare two linearized magnetic cores with the same turns, area and path <span class=\"fl-inline\">\\ell_c=0.20\\,\\mathrm m</span>. One is ungapped and the other adds a <span class=\"fl-inline\">1.0\\,\\mathrm{mm}</span> air gap. Take <span class=\"fl-inline\">\\mu_r=1000</span> up to a common chosen flux-density limit and neglect leakage.</p><p><b>(a) (3 points)</b> Locate the energy and ampere-turn drops in the gapped circuit.</p><p><b>(b) (3 points)</b> Compare inductance at low bias and ampere-turns to reach the same limiting <span class=\"fl-inline\">B</span>.</p><p><b>(c) (3 points)</b> Explain the sensitivity to core permeability and the winding tradeoff for fixed target inductance.</p><p><b>(d) (3 points)</b> Why might distributed gaps be used?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
