@@ -349,7 +349,7 @@ const Feynman = (() => {
       part.className = 'fl-unit fl-' + (g.kind || 'text') + (g.major ? ' fl-major' : '');
       let title = g.heading || '';
       if (g.kind === 'example') {
-        const found = title.match(/^(?:Worked |Sample )?Example\s*(\d*)\s*[:.-]?\s*(.*)$/i);
+        const found = title.match(/^(?:Worked |Sample )?Example\s*(\d+[a-z]?)?\s*[:.–—-]*\s*(.*)$/i);
         ex++;
         if (found?.[2]) {
           part.innerHTML = `<div class="fl-kicker">Worked example ${found[1] || ex}</div>`;

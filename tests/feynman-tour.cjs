@@ -17,7 +17,7 @@ function data(key, type) {
 async function visit({key, lessons, answers, mode}) {
   const [v,n] = key.split('-').map(Number);
   const root = document.getElementById('feynman');
-  const count = { starts: 0, lessons: 0, numbered: 0, checks: 0, prompts: 0, references: 0, expressions: 0, images: 0 };
+  const count = { starts: 0, lessons: 0, numbered: 0, examples: 0, checks: 0, prompts: 0, references: 0, expressions: 0, images: 0 };
   const issues = [];
   let id = '';
   const requireTrue = (condition, message) => {
@@ -53,7 +53,7 @@ async function visit({key, lessons, answers, mode}) {
       requireTrue(closed(), 'answer remains after hiding');
     };
   };
-  if (mode !== 'practice') for (const [slug, title, checks] of lessons) {
+  if (mode !== 'practice') for (const [slug, title, checks, exampleNumbers] of lessons) {
     id = slug;
     await Feynman.render(v, n, 'lesson', slug);
     requireTrue(root.querySelector('#fl-lesson-title')?.textContent === title, 'lesson load');
@@ -73,6 +73,16 @@ async function visit({key, lessons, answers, mode}) {
     if (/^\d+$/.test(id)) {
       count.numbered++;
       requireTrue(root.querySelector('.fl-example') && root.querySelector('.fl-check .fl-toggle'), 'example or check missing');
+    }
+    const examples = [...root.querySelectorAll('.fl-example')];
+    requireTrue(examples.length === exampleNumbers.length, 'wrong number of worked examples');
+    for (const [i, example] of examples.entries()) {
+      const label = example.querySelector('.fl-kicker')?.textContent;
+      const heading = example.querySelector('h3')?.textContent;
+      const number = exampleNumbers[i] || String(i + 1);
+      requireTrue(label === 'Worked example ' + number, 'example identifier ' + number + ' rendered as ' + label);
+      requireTrue(heading && !/^(?:[A-Z] )?[-.:–—]/.test(heading), 'stray punctuation in example heading ' + heading);
+      count.examples++;
     }
     for (const toggle of root.querySelectorAll('.fl-toggle')) {
       hides.push(await reveal(toggle));
@@ -136,7 +146,10 @@ async function run(browser, width, mode, filter) {
   for (const key of Object.keys(chapters)) {
     if (filter && !new RegExp(filter).test(key)) continue;
     const docs = [data(key,'intro'), ...data(key,'lessons')];
-    const lessons = docs.map(l=>[l.id || 'start',l.title,l.groups.filter(g=>g.answer).length]);
+    const lessons = docs.map(l => [
+      l.id || 'start', l.title, l.groups.filter(g => g.answer).length,
+      l.groups.filter(g => g.kind === 'example').map(g => g.heading.match(/^Worked example (\d+[A-Z]?)\b/i)?.[1])
+    ]);
     const packet = data(key, 'practice');
     const answers = Object.entries(data(key, 'answers')).map(([id, a]) =>
       [id, a.answer, (id.startsWith('MCQ-') ? packet.mcqReference : packet.frqReference) || packet.reference]);
