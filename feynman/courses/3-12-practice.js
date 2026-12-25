@@ -604,25 +604,29 @@ Feynman.add('3-12', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Tensor-product basis audit",
-   "prompt": "<p>Two spin-one-half particles are prepared with a declared electron-first ordering.</p><p><b>(a) (3 points)</b> Write the ordered basis <i>|++</i>⟩<i>,|+-</i>⟩<i>,|-+</i>⟩<i>,|--</i>⟩, and write the product-space forms of electron and proton Pauli operators.</p><p><b>(b) (3 points)</b> Using tensor-factor identities, evaluate <i>[σ<sub>e i</sub>,σ<sub>p j</sub>]</i> and <i>[σ<sub>ex</sub>,σ<sub>ey</sub>]</i>.</p><p><b>(c) (3 points)</b> For <i>|ψ</i>⟩<i>=Σ<sub>j</sub>c<sub>j</sub>|j</i>⟩ with arbitrary unnormalized coefficients, give the normalization factor and the probability of the joint outcome <i>++</i>.</p><p><b>(d) (3 points)</b> Let Q permute the basis ordering. State how <i>|ψ</i>⟩, H, and a measurement projector transform, and prove that a scalar outcome probability is unchanged.</p>"
+   "prompt": "<p>Two spin-one-half particles are prepared with a declared electron-first ordering.</p><p><b>(a) (3 points)</b> Write the ordered basis <i>|++</i>⟩<i>,|+-</i>⟩<i>,|-+</i>⟩<i>,|--</i>⟩, and write the product-space forms of electron and proton Pauli operators.</p><p><b>(b) (3 points)</b> Using tensor-factor identities, evaluate <i>[σ<sub>e i</sub>,σ<sub>p j</sub>]</i> and <i>[σ<sub>ex</sub>,σ<sub>ey</sub>]</i>.</p><p><b>(c) (3 points)</b> For <i>|ψ</i>⟩<i>=Σ<sub>j</sub>c<sub>j</sub>|j</i>⟩ with arbitrary unnormalized coefficients, give the normalization factor and the probability of the joint outcome <i>++</i>.</p><p><b>(d) (3 points)</b> Let Q permute the basis ordering. State how <i>|ψ</i>⟩, H, and a measurement projector transform, and prove that a scalar outcome probability is unchanged.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Hyperfine matrix construction",
-   "prompt": "<p>Use the scalar spin-spin Hamiltonian in the hydrogen ground orbital.</p><p><b>(a) (3 points)</b> In the electron-first product basis, construct the full matrix of <i>H=A(σ<sub>ex</sub>σ<sub>px</sub>+σ<sub>ey</sub>σ<sub>py</sub>+σ<sub>ez</sub>σ<sub>pz</sub>)</i>.</p><p><b>(b) (3 points)</b> Act with the z, x, and y products on <i>|+-</i>⟩ to explain the diagonal entry <i>-A</i> and the off-diagonal entry <i>2A</i>.</p><p><b>(c) (3 points)</b> Verify Hermiticity, zero trace, and conservation of total z projection directly from the matrix.</p><p><b>(d) (3 points)</b> If A changes from positive to negative, determine which multiplet is lower and state what happens to the eigenvectors.</p>"
+   "prompt": "<p>Use the scalar spin-spin Hamiltonian in the hydrogen ground orbital.</p><p><b>(a) (3 points)</b> In the electron-first product basis, construct the full matrix of <i>H=A(σ<sub>ex</sub>σ<sub>px</sub>+σ<sub>ey</sub>σ<sub>py</sub>+σ<sub>ez</sub>σ<sub>pz</sub>)</i>.</p><p><b>(b) (3 points)</b> Act with the z, x, and y products on <i>|+-</i>⟩ to explain the diagonal entry <i>-A</i> and the off-diagonal entry <i>2A</i>.</p><p><b>(c) (3 points)</b> Verify Hermiticity, zero trace, and conservation of total z projection directly from the matrix.</p><p><b>(d) (3 points)</b> If A changes from positive to negative, determine which multiplet is lower and state what happens to the eigenvectors.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Exchange-operator method",
-   "prompt": "<p>The spin exchange operation P is available as an alternative to multiplying Pauli matrices.</p><p><b>(a) (3 points)</b> Classify the eigenvalues of the exchange operator P on the symmetric triplet and antisymmetric singlet states.</p><p><b>(b) (3 points)</b> Use <b><i>σ</i></b><i><sub>e</sub>·</i> <b><i>σ</i></b><i><sub>p</sub>=2P-I</i> to derive the two hyperfine energies.</p><p><b>(c) (3 points)</b> Construct the symmetric and antisymmetric exchange projectors and use their traces to verify that they span dimensions three and one.</p><p><b>(d) (3 points)</b> Add unequal electron and proton z-field terms. Explain whether P still diagonalizes the full Hamiltonian and identify which states can mix.</p>"
+   "prompt": "<p>The spin exchange operation P is available as an alternative to multiplying Pauli matrices.</p><p><b>(a) (3 points)</b> Classify the eigenvalues of the exchange operator P on the symmetric triplet and antisymmetric singlet states.</p><p><b>(b) (3 points)</b> Use <b><i>σ</i></b><i><sub>e</sub>·</i> <b><i>σ</i></b><i><sub>p</sub>=2P-I</i> to derive the two hyperfine energies.</p><p><b>(c) (3 points)</b> Construct the symmetric and antisymmetric exchange projectors and use their traces to verify that they span dimensions three and one.</p><p><b>(d) (3 points)</b> Add unequal electron and proton z-field terms. Explain whether P still diagonalizes the full Hamiltonian and identify which states can mix.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Triplet-singlet eigenvectors",
-   "prompt": "<p>A student starts from the coupled antiparallel two-by-two block.</p><p><b>(a) (3 points)</b> Normalize the symmetric and antisymmetric combinations of <i>|+-</i>⟩ and <i>|-+</i>⟩, naming them <i>|T<sub>0</sub></i>⟩ and <i>|S</i>⟩.</p><p><b>(b) (3 points)</b> Apply the block <i>(-A,2A;2A,-A)</i> to both vectors and obtain their eigenvalues.</p><p><b>(c) (3 points)</b> Calculate ⟨ <i>T<sub>0</sub>|S</i>⟩, ⟨<i>σ<sub>ez</sub></i>⟩, and ⟨<i>σ<sub>pz</sub></i>⟩ for both states.</p><p><b>(d) (3 points)</b> Prepare <i>|+-</i>⟩ at <i>t=0</i>. Express its later state in the <i>|T<sub>0</sub></i>⟩<i>,|S</i>⟩ basis and show how the two dynamical phases produce oscillation.</p>"
+   "prompt": "<p>A student starts from the coupled antiparallel two-by-two block.</p><p><b>(a) (3 points)</b> Normalize the symmetric and antisymmetric combinations of <i>|+-</i>⟩ and <i>|-+</i>⟩, naming them <i>|T<sub>0</sub></i>⟩ and <i>|S</i>⟩.</p><p><b>(b) (3 points)</b> Apply the block <i>(-A,2A;2A,-A)</i> to both vectors and obtain their eigenvalues.</p><p><b>(c) (3 points)</b> Calculate ⟨ <i>T<sub>0</sub>|S</i>⟩, ⟨<i>σ<sub>ez</sub></i>⟩, and ⟨<i>σ<sub>pz</sub></i>⟩ for both states.</p><p><b>(d) (3 points)</b> Prepare <i>|+-</i>⟩ at <i>t=0</i>. Express its later state in the <i>|T<sub>0</sub></i>⟩<i>,|S</i>⟩ basis and show how the two dynamical phases produce oscillation.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",
