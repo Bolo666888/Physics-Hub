@@ -202,7 +202,7 @@ Feynman.add('2-14', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 16,
-  "why": "<p>For an axial potential depending only on <span class=\"fl-inline\">r</span>, the curl gives <span class=\"fl-inline\">B_\\phi=-dA_z/dr</span>. The exterior field is <span class=\"fl-inline\">\\mu_0 I/(2\\pi r)</span>. Integrating from a finite reference radius <span class=\"fl-inline\">r_0</span> gives <span class=\"fl-inline\">A_z(r)-A_z(r_0)=-(\\mu_0 I/2\\pi)\\ln(r/r_0)</span>.</p>",
+  "why": "<p>For an axial potential depending only on <span class=\"fl-inline\">r</span>, the curl gives <span class=\"fl-inline\">B_\\phi=-dA_z/dr</span>. The exterior field is <span class=\"fl-inline\">\\mu_0 I/(2\\pi r)</span>. Integrate from a finite reference radius <span class=\"fl-inline\">r_0</span> to find the change in potential.</p><span class=\"fl-display\">A_z(r)-A_z(r_0)=-\\frac{\\mu_0 I}{2\\pi}\\ln\\frac{r}{r_0}.</span>",
   "other": {
    "A": "<p>An infinite wire requires a reference radius and a specified form of the vector potential.</p>",
    "B": "<p>The logarithm belongs to this potential. The observable exterior field decreases as inverse distance.</p>",
