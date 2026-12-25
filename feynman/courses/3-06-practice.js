@@ -674,19 +674,22 @@ Feynman.add('3-06', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Axis-angle Pauli exponential",
-   "prompt": "<p>An active rotation through <i>θ</i> about unit vector <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span> acts on a spin-one-half state.</p><p><b>(a) (3 points)</b> Use the Pauli algebra to determine powers of <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>σ</i></b>.</p><p><b>(b) (3 points)</b> Separate even and odd exponential terms and derive the active axis-angle unitary.</p><p><b>(c) (3 points)</b> Verify unitarity and evaluate the <i>0</i>, <i>2π</i>, and <i>4π</i> limits.</p><p><b>(d) (3 points)</b> Reverse the axis and show its equivalence to reversing the rotation angle.</p>"
+   "prompt": "<p>An active rotation through <i>θ</i> about unit vector <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span> acts on a spin-one-half state.</p><p><b>(a) (3 points)</b> Use the Pauli algebra to determine powers of <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>σ</i></b>.</p><p><b>(b) (3 points)</b> Separate even and odd exponential terms and derive the active axis-angle unitary.</p><p><b>(c) (3 points)</b> Verify unitarity and evaluate the <i>0</i>, <i>2π</i>, and <i>4π</i> limits.</p><p><b>(d) (3 points)</b> Reverse the axis and show its equivalence to reversing the rotation angle.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Bloch-vector rotation",
-   "prompt": "<p>A normalized pure spinor has Bloch vector <b><i>s</i></b> <i>=</i>⟨ <b><i>σ</i></b> ⟩ and undergoes an active axis-angle unitary.</p><p><b>(a) (3 points)</b> Define the three Pauli expectation values for the normalized spinor.</p><p><b>(b) (3 points)</b> Conjugate the Pauli vector by the axis-angle unitary to derive its ordinary spatial rotation.</p><p><b>(c) (3 points)</b> Compare the <i>2π</i> endpoints of the Bloch vector and continuous spinor.</p><p><b>(d) (3 points)</b> Replace the pure state by a mixed density operator and track the Bloch-vector length.</p>"
+   "prompt": "<p>A normalized pure spinor has Bloch vector <b><i>s</i></b> <i>=</i>⟨ <b><i>σ</i></b> ⟩ and undergoes an active axis-angle unitary.</p><p><b>(a) (3 points)</b> Define the three Pauli expectation values for the normalized spinor.</p><p><b>(b) (3 points)</b> Conjugate the Pauli vector by the axis-angle unitary to derive its ordinary spatial rotation.</p><p><b>(c) (3 points)</b> Compare the <i>2π</i> endpoints of the Bloch vector and continuous spinor.</p><p><b>(d) (3 points)</b> Replace the pure state by a mixed density operator and track the Bloch-vector length.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Analyzer probability from geometry",
-   "prompt": "<p>A pure spin state points along <b><i>s</i></b> and a Stern-Gerlach analyzer is oriented along unit vector <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span>.</p><p><b>(a) (3 points)</b> Construct the positive-outcome projector for analyzer axis <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span>.</p><p><b>(b) (3 points)</b> Evaluate its expectation value and reduce it to the half-angle probability law.</p><p><b>(c) (3 points)</b> Check parallel, perpendicular, and antiparallel limits.</p><p><b>(d) (3 points)</b> Set the input Bloch vector to zero and predict every analyzer distribution.</p>"
+   "prompt": "<p>A pure spin state points along <b><i>s</i></b> and a Stern-Gerlach analyzer is oriented along unit vector <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span>.</p><p><b>(a) (3 points)</b> Construct the positive-outcome projector for analyzer axis <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span>.</p><p><b>(b) (3 points)</b> Evaluate its expectation value and reduce it to the half-angle probability law.</p><p><b>(c) (3 points)</b> Check parallel, perpendicular, and antiparallel limits.</p><p><b>(d) (3 points)</b> Set the input Bloch vector to zero and predict every analyzer distribution.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
