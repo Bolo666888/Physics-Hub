@@ -541,22 +541,22 @@ Feynman.add('3-05', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Three coherent channel contributions to an output are <i>A,A,A</i>. A phase <i>π</i> is applied to one.</p><p><b>Plan.</b> Add phasors before squaring.</p><p><b>Calculation.</b> Original amplitude is <i>3A</i>; shifted amplitude is <i>A+A-A=A</i>. The local probability changes from <i>9|A|<sup>2</sup></i> to <i>|A|<sup>2</sup></i>, before global normalization across outputs.</p><p><b>Interpretation.</b> Equal separated intensities do not determine recombined probability without phases.</p><p><b>Check.</b> A common phase on all three would preserve the probability.</p><p><b>Next step.</b> Orthogonal path records would replace this calculation by a probability sum.</p>",
+    "body": "<p><b>Problem.</b> Three coherent channels each contribute <span class=\"fl-inline\">A</span> to one output. What happens if a phase <span class=\"fl-inline\">\\pi</span> is put on one channel?</p><p><b>Solution.</b> Before the phase shift the total amplitude is <span class=\"fl-inline\">3A</span>. Since <span class=\"fl-inline\">e^{i\\pi}=-1</span>, the shifted amplitude is <span class=\"fl-inline\">A+A-A=A</span>.</p><span class=\"fl-display\">P_{\\rm before}=9|A|^2,\\qquad P_{\\rm after}=|A|^2.</span><p>For nonzero <span class=\"fl-inline\">A</span> the selected count drops by a factor of nine even though no individual channel intensity changes.</p><p><b>Check.</b> A common phase preserves the original result. With three orthogonal records the unsorted probability is instead <span class=\"fl-inline\">3|A|^2</span> for either phase setting.</p>",
     "heading": "Worked Example 9 - One-channel phase shift",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A normalized component column is transformed by unitary <i>U</i>. Show it remains normalized.</p><p><b>Plan.</b> Use <i>U</i><sup>†</sup> <i>U=I</i>.</p><p><b>Calculation.</b> ⟨<i>ψ'|ψ'</i>⟩<i>=</i>⟨<i>ψ|U</i><sup>†</sup> <i>U|ψ</i>⟩<i>=1</i>.</p><p><b>Interpretation.</b> A lossless closed spin manipulation redistributes amplitudes without changing total probability.</p><p><b>Check.</b> Inner products between any two states are also preserved.</p><p><b>Next step.</b> A lossy selected filter is not unitary on transmitted spin states alone.</p>",
+    "body": "<p><b>Problem.</b> A normalized component column <span class=\"fl-inline\">c</span> is transformed to <span class=\"fl-inline\">Uc</span> by a unitary matrix. Show that it remains normalized.</p><p><b>Solution.</b> Hermitian conjugation reverses the order of factors. Apply <span class=\"fl-inline\">U^\\dagger U=I</span> between the two copies of <span class=\"fl-inline\">c</span>.</p><span class=\"fl-display\">(Uc)^\\dagger(Uc)=c^\\dagger U^\\dagger Uc=c^\\dagger c=1.</span><p>Replacing the left copy by another column <span class=\"fl-inline\">b</span> proves that <span class=\"fl-inline\">(Ub)^\\dagger(Uc)=b^\\dagger c</span> as well.</p><p><b>Check.</b> A filter passing only the middle channel has <span class=\"fl-inline\">F=\\operatorname{diag}(0,1,0)</span>. Its output norm squared is <span class=\"fl-inline\">|c_0|^2</span>, the transmission probability. Divide by the output norm to describe the surviving state when transmission is nonzero.</p>",
     "heading": "Worked Example 10 - Unitary norm preservation",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Prepare <i>+z</i> and choose analyzer angle <i>60<sup>°</sup></i>.</p><p><b>Plan.</b> Use half-angle spin-one probabilities.</p><p><b>Calculation.</b> <i>P<sub>+</sub>=cos<sup>4</sup> 30<sup>°</sup>=9/16</i>, <i>P<sub>0</sub>=½sin<sup>2</sup> 60<sup>°</sup>=3/8</i>, and <i>P<sub>-</sub>=sin<sup>4</sup> 30<sup>°</sup>=1/16</i>.</p><p><b>Interpretation.</b> The central channel can carry substantial probability while outer channels are asymmetric.</p><p><b>Check.</b> The fractions sum to one.</p><p><b>Next step.</b> Changing azimuth does not affect these probabilities for the axially symmetric prepared <i>+z</i> state.</p>",
+    "body": "<p><b>Problem.</b> Prepare <span class=\"fl-inline\">|{+}z\\rangle</span> and choose an analyzer axis at <span class=\"fl-inline\">60^\\circ</span> to <span class=\"fl-inline\">z</span>. Find all three probabilities.</p><p><b>Solution.</b> At <span class=\"fl-inline\">\\theta=60^\\circ</span> the outer amplitudes have magnitudes <span class=\"fl-inline\">(1\\pm\\cos\\theta)/2</span>, giving <span class=\"fl-inline\">3/4</span> and <span class=\"fl-inline\">1/4</span>. The middle magnitude is <span class=\"fl-inline\">\\sin\\theta/\\sqrt2</span>.</p><span class=\"fl-display\">P_+=\\frac9{16},\\qquad P_0=\\frac12\\sin^2 60^\\circ=\\frac38,\\qquad P_-=\\frac1{16}.</span><p><b>Check.</b> The numerators over sixteen add to <span class=\"fl-inline\">9+6+1=16</span>. Rotating the analyzer azimuth about <span class=\"fl-inline\">z</span> leaves the fractions unchanged because the prepared <span class=\"fl-inline\">S_z</span> eigenstate acquires only a common phase under rotations about that axis.</p>",
     "heading": "Worked Example 11 - Basis probabilities for a tilted analyzer",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A three-state Hamiltonian is <i>H=E<sub>0</sub>I</i>. Find evolution.</p><p><b>Plan.</b> Solve Schrödinger evolution for a scalar Hamiltonian.</p><p><b>Calculation.</b> <i>|ψ(t)</i>⟩<i>=</i><span class=\"fl-inline\">e^{-iE_0 t/\\hbar}</span><i>|ψ(0)</i>⟩. All measurement probabilities are unchanged.</p><p><b>Interpretation.</b> One common energy shift supplies only global phase.</p><p><b>Check.</b> Unit norm is preserved.</p><p><b>Next step.</b> Unequal diagonal energies create observable relative phases after recombination.</p>",
+    "body": "<p><b>Problem.</b> A three-state system has <span class=\"fl-inline\">H=E_0I</span>. Find its evolution and the effect on measurement probabilities.</p><p><b>Solution.</b> Every component obeys the same equation <span class=\"fl-inline\">i\\hbar\\dot c_j=E_0c_j</span>. Thus</p><span class=\"fl-display\">|\\psi(t)\\rangle=e^{-iE_0t/\\hbar}|\\psi(0)\\rangle.</span><p>The multiplier has unit modulus. Its phase cancels from every fixed projection probability.</p><p><b>Extension.</b> Give two channels energies <span class=\"fl-inline\">E_1,E_2</span> and start with their equal superposition. Projecting back gives</p><span class=\"fl-display\">P_{\\rm return}=\\left|\\frac{e^{-iE_1t/\\hbar}+e^{-iE_2t/\\hbar}}2\\right|^2=\\cos^2\\!\\left(\\frac{(E_2-E_1)t}{2\\hbar}\\right).</span><p>For equal energies this reduces to one at all times.</p>",
     "heading": "Worked Example 12 - Hamiltonian global phase",
     "kind": "example"
    },
@@ -613,13 +613,13 @@ Feynman.add('3-05', 'lessons', [
     "body": "<p><b>Question.</b> Do equal channel intensities fix the state?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Relative phases can differ and produce different results after recombination.</p>"
+    "answer": "<p><b>Answer.</b> No. Intensities give <span class=\"fl-inline\">|c_j|^2</span> but omit relative phases. Changing one sign can leave all separated counts unchanged and cut a recombined count by a factor of nine for three equal contributions.</p>"
    },
    {
     "body": "<p><b>Question.</b> What does a unitary matrix preserve?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Norms and inner products, hence exhaustive probabilities under closed evolution.</p>"
+    "answer": "<p><b>Answer.</b> A unitary transformation preserves inner products because <span class=\"fl-inline\">U^\\dagger U=I</span>. Taking the two input vectors equal proves conservation of total probability. Taking them orthogonal shows that they remain perfectly distinguishable.</p>"
    },
    {
     "body": "<p><b>Question.</b> How do passive and active rotations differ?</p>",
