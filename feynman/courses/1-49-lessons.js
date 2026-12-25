@@ -10,7 +10,7 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> An incident left-moving pulse on <i>x≥0</i> is <i>Aexp[-(x+ct-x<sub>0</sub>)<sup>2</sup>/σ<sup>2</sup>]</i>. Write a total displacement that satisfies a clamp at <i>x=0</i>.</p><p><b>Solution.</b> The reflected image must be opposite at the endpoint:</p><span class=\"fl-display\">y=Ae^{-(x+ct-x_0)^2/\\sigma ^2}-Ae^{-(-x+ct-x_0)^2/\\sigma ^2}</span><p>At <i>x=0</i>, both exponentials have the same argument and cancel. After reflection, the physical pulse on positive <i>x</i> has opposite displacement.</p><p><b>Check.</b> Boundary verification is stronger than judging a sketch by eye.</p>",
+    "body": "<p><b>Problem.</b> A string on <span class=\"fl-inline\">x\\ge0</span> is clamped at <span class=\"fl-inline\">x=0</span>. A left-moving incident pulse has displacement <span class=\"fl-inline\">A\\exp[-(x+ct-x_0)^2/\\sigma^2]</span> for <span class=\"fl-inline\">x_0,c,\\sigma&gt;0</span>. Construct the total displacement.</p><p><b>Solution.</b> The incident center is at <span class=\"fl-inline\">x=x_0-ct</span>. Mirror that center about zero and reverse the sign of the reflected displacement. The image center is <span class=\"fl-inline\">ct-x_0</span> and the total field on the physical string is</p><span class=\"fl-display\">y=Ae^{-(x+ct-x_0)^2/\\sigma ^2}-Ae^{-(-x+ct-x_0)^2/\\sigma ^2}</span><p>At <span class=\"fl-inline\">x=0</span> both arguments become <span class=\"fl-inline\">ct-x_0</span>, so the two terms cancel for all times. The pulse returns on the positive half-line with the opposite sign.</p><p><b>Check.</b> At <span class=\"fl-inline\">t=x_0/c</span> the two exponents agree everywhere. The string is momentarily straight, yet the two time derivatives add away from the support. The pulse energy is then kinetic.</p>",
     "heading": "Worked Example 1 - Reflecting a Gaussian pulse",
     "kind": "example"
    },
@@ -36,9 +36,15 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Which function satisfies a fixed boundary at <i>x=0</i>: <i>Ccos kxcosω t</i> or <i>Csin kxcosω t</i>?</p><p><b>Solution.</b> At <i>x=0</i>, cosine equals one while sine equals zero. Therefore the sine spatial factor satisfies the clamp. The cosine spatial factor instead has zero slope at the boundary and fits a free-end idealization.</p><p><b>Check.</b> Evaluate the boundary condition before using any frequency formula.</p>",
+    "body": "<p><b>Problem.</b> Which of <span class=\"fl-inline\">C\\cos(kx)\\cos(\\omega t)</span> and <span class=\"fl-inline\">C\\sin(kx)\\cos(\\omega t)</span> satisfies a clamp at <span class=\"fl-inline\">x=0</span>? Assume <span class=\"fl-inline\">C,k&gt;0</span> and <span class=\"fl-inline\">\\omega=ck</span>.</p><p><b>Solution.</b> At the clamp the first displacement is <span class=\"fl-inline\">C\\cos(\\omega t)</span> and the second is zero. Only the sine profile vanishes for all times. To test the other candidate, differentiate with respect to position,</p><span class=\"fl-display\">y_x=-Ck\\sin(kx)\\cos(\\omega t).</span><p>The cosine profile has zero slope at <span class=\"fl-inline\">x=0</span>, giving the ideal free-end condition.</p><p><b>Check.</b> A snapshot at <span class=\"fl-inline\">\\cos(\\omega t)=0</span> cannot tell the two boundaries apart. Both strings look straight at that instant.</p>",
     "heading": "Worked Example 3 - Testing a candidate boundary solution",
     "kind": "example"
+   },
+   {
+    "heading": "Self-check · Is a straight string at rest?",
+    "kind": "check",
+    "body": "<p>The Gaussian above reaches its clamp at <span class=\"fl-inline\">t_*=x_0/c</span>. If the whole string is straight at that instant, what is its transverse velocity at <span class=\"fl-inline\">x=\\sigma</span>?</p>",
+    "answer": "<p>For <span class=\"fl-inline\">F(s)=A\\exp[-(s-x_0)^2/\\sigma^2]</span> the two contributions give <span class=\"fl-inline\">y_t=cF'(x+ct)-cF'(ct-x)</span>. Substitute <span class=\"fl-inline\">ct_*=x_0</span>. At any <span class=\"fl-inline\">x\\ge0</span>,</p><span class=\"fl-display\">y_t(x,t_*)=-\\frac{4Acx}{\\sigma^2}e^{-x^2/\\sigma^2}.</span><p>The support stays still, while the requested point has velocity <span class=\"fl-inline\">-4Ac/(e\\sigma)</span>. This is why zero displacement throughout the string does not mean that the pulse has vanished.</p>"
    }
   ]
  },
@@ -310,7 +316,7 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A string-like field has <i>X(0)=0</i> and <i>X'(L)=0</i>. Find allowed <i>k</i>.</p><p><b>Solution.</b> The first condition gives <i>X=Csin kx</i>. Then</p><span class=\"fl-display\">X'(L)=Ck\\cos  kL=0</span><p>For nontrivial amplitude, <i>cos kL=0</i>, so</p><span class=\"fl-display\">kL=(n+\\frac12)\\pi,\\quad  n=0,1,2,\\ldots</span><p>The fundamental is a quarter-wave pattern rather than the half-wave fundamental of two fixed ends.</p><p><b>Transfer lesson.</b> Change the boundary, and the spectrum changes even though the interior wave equation is identical.</p>",
+    "body": "<p><b>Problem.</b> A string mode satisfies <span class=\"fl-inline\">X''+k^2X=0</span>, <span class=\"fl-inline\">X(0)=0</span> and <span class=\"fl-inline\">X'(L)=0</span>. Find the allowed wave numbers.</p><p><b>Solution.</b> For <span class=\"fl-inline\">k&gt;0</span> the left clamp selects <span class=\"fl-inline\">X=C\\sin(kx)</span>. The massless free end requires</p><span class=\"fl-display\">X'(L)=Ck\\cos  kL=0</span><p>A nonzero mode then has <span class=\"fl-inline\">\\cos(kL)=0</span>, so</p><span class=\"fl-display\">kL=(n+\\frac12)\\pi,\\quad  n=0,1,2,\\ldots</span><p>The fundamental is a quarter-wave pattern, with <span class=\"fl-inline\">\\lambda_0=4L</span>. The following frequencies are odd multiples of the fundamental.</p><p><b>Check.</b> At <span class=\"fl-inline\">k=0</span> the general solution is <span class=\"fl-inline\">X=Ax+B</span>. The two endpoints force <span class=\"fl-inline\">B=0</span> and <span class=\"fl-inline\">A=0</span>. This special case yields no extra mode.</p>",
     "heading": "Worked Example 20 - Mixed boundary conditions",
     "kind": "example"
    },
@@ -320,10 +326,10 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If the reflected displacement amplitude is negative, is the reflected energy flux negative in magnitude?</p>",
+    "body": "<p>A displacement pulse inverts at a clamp. Does this reversal of sign also reverse the sign of the energy density? What happens to the energy flux?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> No. The negative sign encodes phase inversion. Energy flux direction reverses because the wave travels back, while energy density remains nonnegative and depends quadratically on field quantities.</p>"
+    "answer": "<p>For a string with mass per length <span class=\"fl-inline\">\\mu</span> and tension <span class=\"fl-inline\">T</span>, the quadratic density and the signed power through a point are</p><span class=\"fl-display\">\\mathcal E=\\tfrac12\\mu y_t^2+\\tfrac12Ty_x^2,\\qquad</span><span class=\"fl-display\">P_x=-Ty_xy_t.</span><p>Changing the sign of both derivatives preserves the density. A right-going profile has <span class=\"fl-inline\">y_t=-cy_x</span> and positive power, while a left-going profile has <span class=\"fl-inline\">y_t=cy_x</span> and negative power. It is the change in propagation direction that reverses the power. At the clamp itself <span class=\"fl-inline\">y_t=0</span>, so no energy crosses it.</p>"
    },
    {
     "body": "<p>The fixed-string spatial modes obey</p><span class=\"fl-display\">\\int_0^L\\sin \\left(\\frac{n\\pi x}L\\right)\\sin \\left(\\frac{m\\pi x}L\\right)\\,dx=\\begin{cases}0&amp;n\\ne m\\\\ L/2&amp;n=m\\ge1\\end{cases}</span><p>Orthogonality lets one extract coefficients. If initial displacement is <i>f(x)</i> and velocity is zero,</p><span class=\"fl-display\">f(x)=\\sum_{n=1}^\\infty a_n\\sin \\left(\\frac{n\\pi x}L\\right)</span><p>then multiply by mode <i>m</i>, integrate, and use the orthogonality sieve:</p><span class=\"fl-display\">a_m=\\frac2L\\int_0^L f(x)\\sin \\left(\\frac{m\\pi x}L\\right)\\,dx</span><p>Initial velocity has its own sine-series coefficients and supplies the sine-in-time terms. Thus normal-mode analysis and Fourier series are the same structural operation on a finite domain.</p>",
