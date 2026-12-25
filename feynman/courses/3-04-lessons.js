@@ -484,17 +484,17 @@ Feynman.add('3-04', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Antisymmetrize two identical one-particle states <i>a</i>.</p><p><b>Plan.</b> Subtract the exchanged product.</p><p><b>Calculation.</b> <i>|a</i>⟩<i>|a</i>⟩<i>-|a</i>⟩<i>|a</i>⟩<i>=0</i>.</p><p><b>Interpretation.</b> The complete repeated fermionic state does not exist.</p><p><b>Check.</b> Exchange reverses sign but cannot change the identical product, forcing zero.</p><p><b>Next step.</b> Opposite spins create distinct complete spin-orbitals.</p>",
+    "body": "<p><b>Problem.</b> Antisymmetrize two identical copies of the complete one-particle state <span class=\"fl-inline\">|a\\rangle</span>. What happens to the norm?</p><p><b>Solution.</b> Subtract the exchanged product. Since both slots contain the same state,</p><span class=\"fl-display\">|a\\rangle_1|a\\rangle_2-|a\\rangle_2|a\\rangle_1=0.</span><p>The norm vanishes. This product cannot be normalized as a two-fermion state.</p><p><b>Check.</b> The original product is unchanged on exchange, while every allowed fermionic state changes sign. Only the zero vector satisfies both conditions. Opposite spin projections supply distinct complete states and avoid this cancellation.</p>",
     "heading": "Worked Example 10 - Fermion same-state cancellation",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Can two electrons occupy the same spatial orbital <i>φ</i>?</p><p><b>Plan.</b> Include spin in the complete state.</p><p><b>Calculation.</b> Yes, if one occupies <i>φ<sub>+</sub></i> and the other <i>φ<sub>-</sub></i>, where the subscripts label two orthogonal spin states. The antisymmetric complete state can use a symmetric spatial factor with an antisymmetric spin factor.</p><p><b>Interpretation.</b> Exclusion applies to complete spin-orbitals, not spatial shape alone.</p><p><b>Check.</b> The two spin states are orthogonal.</p><p><b>Next step.</b> Parallel spins require an antisymmetric spatial factor.</p>",
+    "body": "<p><b>Problem.</b> Can two electrons occupy the same normalized spatial orbital <span class=\"fl-inline\">\\phi</span>?</p><p><b>Solution.</b> Their spatial factor <span class=\"fl-inline\">\\phi(\\mathbf r_1)\\phi(\\mathbf r_2)</span> is symmetric. To give the full state a minus sign under exchange, multiply by the antisymmetric spin singlet.</p><span class=\"fl-display\">\\Psi=\\phi(\\mathbf r_1)\\phi(\\mathbf r_2)\\frac{|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle}{\\sqrt2}.</span><p>The two spin products are orthogonal, so the spin factor has unit norm. The occupied spin-orbitals are distinct.</p><p><b>Check.</b> Parallel spins give a symmetric spin factor. They would require an antisymmetric spatial combination, which vanishes for two copies of <span class=\"fl-inline\">\\phi</span>.</p>",
     "heading": "Worked Example 11 - Spatial orbital with opposite spins",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Why does compressing a zero-temperature ideal Fermi gas raise energy even without ordinary repulsion?</p><p><b>Plan.</b> Count available momentum states and enforce one fermion per complete mode.</p><p><b>Calculation.</b> Smaller volume increases the Fermi momentum scale, approximately <i>p<sub>F</sub> ∝ n<sup>1/3</sup></i>, so kinetic energy and pressure rise.</p><p><b>Interpretation.</b> The pressure is statistical and kinematic, not a two-body contact force.</p><p><b>Check.</b> Lower density lowers the Fermi momentum.</p><p><b>Next step.</b> Relativistic density changes the energy-momentum relation and pressure scaling.</p>",
+    "body": "<p><b>Problem.</b> Why does compressing a zero-temperature ideal Fermi gas raise its energy without a repulsive interaction? Find the pressure scaling in three dimensions.</p><p><b>Solution.</b> Fill a momentum sphere of radius <span class=\"fl-inline\">p_F</span> with one fermion per complete mode. For spin multiplicity <span class=\"fl-inline\">g</span> and number density <span class=\"fl-inline\">n=N/V</span>,</p><span class=\"fl-display\">n=\\frac{g}{(2\\pi\\hbar)^3}\\frac{4\\pi p_F^3}{3},\\qquad p_F\\propto n^{1/3}.</span><p>Nonrelativistic kinetic energies scale as <span class=\"fl-inline\">p_F^2/(2m)</span>. At fixed <span class=\"fl-inline\">N</span>, the total energy therefore scales as <span class=\"fl-inline\">E\\propto N^{5/3}V^{-2/3}</span>. Differentiating gives</p><span class=\"fl-display\">P=-\\left(\\frac{\\partial E}{\\partial V}\\right)_N=\\frac{2E}{3V}\\propto n^{5/3}.</span><p><b>Extension.</b> At ultrarelativistic momenta the energy scale becomes <span class=\"fl-inline\">cp_F</span>, so <span class=\"fl-inline\">E\\propto N^{4/3}V^{-1/3}</span> and <span class=\"fl-inline\">P=E/(3V)\\propto n^{4/3}</span>. Both pressure laws increase with density.</p>",
     "heading": "Worked Example 12 - Degeneracy-pressure scaling",
     "kind": "example"
    },
@@ -519,7 +519,7 @@ Feynman.add('3-04', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Two electrons occupy different spatial orbitals <i>a</i> and <i>b</i>. Relate spin symmetry to spatial symmetry.</p><p><b>Plan.</b> Require the total two-electron state to be antisymmetric.</p><p><b>Calculation.</b> The antisymmetric spin singlet multiplies the symmetric spatial combination <i>(|a,b</i>⟩<i>+|b,a</i>⟩<i>)/√(2)</i>. Each symmetric-spin triplet multiplies the antisymmetric spatial combination with a minus sign.</p><p><b>Interpretation.</b> Different spatial overlap changes the Coulomb and exchange energies, producing spectroscopically distinct levels.</p><p><b>Check.</b> Exchange of the complete state gives minus one in both cases.</p><p><b>Next step.</b> Use the same logic to explain why two parallel-spin electrons cannot share one spatial orbital.</p>",
+    "body": "<p><b>Problem.</b> Two electrons in helium occupy different orthonormal spatial orbitals <span class=\"fl-inline\">a,b</span>. Relate the spin symmetry to the allowed spatial factors.</p><p><b>Solution.</b> Form the two normalized combinations</p><span class=\"fl-display\">\\Phi_\\pm=\\frac{|a,b\\rangle\\pm|b,a\\rangle}{\\sqrt2}.</span><p>A spin singlet changes sign, so it must multiply <span class=\"fl-inline\">\\Phi_+</span>. Each triplet spin state is symmetric and must multiply <span class=\"fl-inline\">\\Phi_-</span>. Either product has total exchange sign <span class=\"fl-inline\">-1</span>.</p><p><b>Check.</b> The triplet spatial factor vanishes at equal positions, while the singlet generally does not. This changes the mean Coulomb energy. Setting <span class=\"fl-inline\">b=a</span> kills the triplet combination entirely, as required for two parallel spins in one orbital.</p>",
     "heading": "Worked Example 17 - Helium singlet and triplet spatial symmetry",
     "kind": "example"
    },
@@ -563,13 +563,13 @@ Feynman.add('3-04', 'lessons', [
     "body": "<p><b>Question.</b> What does exclusion forbid?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Two identical fermions occupying the same complete one-particle state.</p>"
+    "answer": "<p><b>Answer.</b> A complete one-particle state has fermion occupation zero or one. Repeating its spatial and spin labels would produce two identical terms in the antisymmetrized product, which cancel.</p>"
    },
    {
     "body": "<p><b>Question.</b> Can opposite-spin electrons share a spatial orbital?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Their complete spin-orbitals are distinct.</p>"
+    "answer": "<p><b>Answer.</b> Yes. For two electrons in the same orbital the spatial product is symmetric, so the spin state must be the antisymmetric singlet. Its two opposite-spin terms exchange with a minus sign.</p>"
    }
   ]
  },
