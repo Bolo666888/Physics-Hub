@@ -513,7 +513,8 @@ Feynman.add('2-11', 'practice', {
     "It must conduct direct current without resistance.",
     "A spontaneous polarization that can be reversed between stable states by an electric field.",
     "Its relative permittivity must equal one."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
@@ -524,18 +525,20 @@ Feynman.add('2-11', 'practice', {
     "Different domains can have spontaneous polarizations that cancel macroscopically.",
     "Spontaneous polarization exists only while an external field is applied.",
     "Every unit cell is nonpolar above and below the transition."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>In the minimal Landau model with <i>b&gt;0</i>, what happens below <i>T<sub>c</sub></i> at zero field?</p>",
+   "prompt": "<p>In the minimal Landau model <span class=\"fl-inline\">f=a(T-T_c)P^2/2+bP^4/4</span> with <span class=\"fl-inline\">a,b&gt;0</span>, what happens below <span class=\"fl-inline\">T_c</span> at zero field?</p>",
    "choices": [
     "Polarization is forbidden by symmetry in every phase.",
     "Only one minimum remains at <i>P=0</i>.",
     "The free energy becomes unbounded below.",
     "Two stable minima appear at opposite nonzero polarization."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
@@ -546,7 +549,8 @@ Feynman.add('2-11', 'practice', {
     "The crystal's number density.",
     "The reversible energy stored at one point only.",
     "The spontaneous polarization squared."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
@@ -557,7 +561,8 @@ Feynman.add('2-11', 'practice', {
     "No ferroelectric can be piezoelectric.",
     "The two words mean identical phenomena.",
     "Every piezoelectric is necessarily ferroelectric."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-48",
@@ -568,7 +573,8 @@ Feynman.add('2-11', 'practice', {
     "Leakage, charge trapping, and phase lag can imitate a loop, so switching and structural evidence are needed.",
     "All true ferroelectrics have perfectly square loops.",
     "Ferroelectrics never dissipate energy."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
@@ -579,7 +585,8 @@ Feynman.add('2-11', 'practice', {
     "Approximately as <i>1/T<sup>2</sup></i> for the lattice transition.",
     "Approximately as <i>T-T<sub>c</sub></i>.",
     "It is exactly zero at all temperatures."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",
@@ -590,7 +597,8 @@ Feynman.add('2-11', 'practice', {
     "Switchable domain contrast, a controlled polarization-field response, a dielectric anomaly, and structural evidence of polar displacement.",
     "The chemical formula alone.",
     "A measurement of magnetic hysteresis only."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "FRQ-01",

@@ -422,7 +422,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Switchability distinguishes ferroelectric order from a merely polar or high-permittivity material.</p>",
+  "why": "<p>A single ferroelectric domain has spontaneous polarization at zero applied field. A suitable electric field can switch it to another stable orientation. A large induced moment that vanishes as soon as the field is removed would establish only a strong response.</p>",
   "other": {
    "A": "<p>The name is an analogy; iron is not required.</p>",
    "B": "<p>Ferroelectricity concerns bound polarization, not superconducting transport.</p>",
@@ -432,7 +432,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Zero specimen average does not mean zero order within each domain.</p>",
+  "why": "<p>Suppose two domain orientations carry <span class=\"fl-inline\">+P_s</span> and <span class=\"fl-inline\">-P_s</span>. If a fraction <span class=\"fl-inline\">f</span> of the volume points in the positive direction, the specimen average is</p><span class=\"fl-display\">\\bar P=fP_s-(1-f)P_s=(2f-1)P_s.</span><p>Equal fractions give zero, even though each region is locally polarized.</p>",
   "other": {
    "A": "<p>Domain arrangement, not vacuum field, explains the small average.</p>",
    "C": "<p>It persists in a domain at zero applied field.</p>",
@@ -442,7 +442,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-45": {
   "answer": "D",
   "page": 30,
-  "why": "<p>The quadratic coefficient becomes negative while the positive quartic term stabilizes finite values.</p>",
+  "why": "<p>At zero field, differentiating the quartic free-energy density gives</p><span class=\"fl-display\">f'(P)=P[a(T-T_c)+bP^2].</span><p>Below <span class=\"fl-inline\">T_c</span> the curvature at zero is negative. The nonzero stationary points satisfy</p><span class=\"fl-display\">P_\\pm=\\pm\\sqrt{\\frac{a(T_c-T)}{b}}.</span><p>Their curvature <span class=\"fl-inline\">2a(T_c-T)</span> is positive, so both are stable minima. The positive quartic term bounds the energy from below.</p>",
   "other": {
    "A": "<p>The low-temperature phase breaks the inversion-related symmetry.</p>",
    "B": "<p>The zero-polarization state becomes unstable in the ideal model.</p>",
@@ -452,7 +452,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 30,
-  "why": "<p>The cyclic work density is the closed integral of field with respect to polarization.</p>",
+  "why": "<p>The incremental electrical work per unit volume is <span class=\"fl-inline\">E\\,dD</span>. Over a full cycle the vacuum term integrates to zero because <span class=\"fl-inline\">\\epsilon_0 E\\,dE</span> is an exact differential. The remaining area gives the cycle loss for a closed material response.</p><span class=\"fl-display\">w_{\\rm loss}=\\left|\\oint E\\,dP\\right|.</span><p>Multiplying <span class=\"fl-inline\">\\mathrm{V/m}</span> by <span class=\"fl-inline\">\\mathrm{C/m^2}</span> gives <span class=\"fl-inline\">\\mathrm{J/m^3}</span>.</p>",
   "other": {
    "B": "<p>Number density is unrelated to the plotted loop area.</p>",
    "C": "<p>The enclosed area measures irreversible cycle loss.</p>",
@@ -462,7 +462,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 31,
-  "why": "<p>Switchable spontaneous polarization is a stronger requirement than electromechanical coupling.</p>",
+  "why": "<p>A linear coupling between stress and polarization is allowed in a polar ferroelectric domain. Piezoelectricity alone does not require two stable, electrically switchable polarization states. In an unpoled collection of domains the macroscopic coupling can also cancel.</p>",
   "other": {
    "B": "<p>Polarization and strain commonly couple in ferroelectrics.</p>",
    "C": "<p>One concerns switching of order; the other concerns linear electromechanical coupling.</p>",
@@ -472,7 +472,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-48": {
   "answer": "B",
   "page": 32,
-  "why": "<p>Artifacts can create history-dependent current without reversible domain polarization.</p>",
+  "why": "<p>An electrical loop is often reconstructed by integrating current. Leakage and trapped charge also transfer charge, and an ordinary lossy response can lag the field. Compare reversing and nonreversing pulses and look for persistent domain reversal after removing the drive.</p>",
   "other": {
    "A": "<p>It can, but measurement must control nonpolar currents.</p>",
    "C": "<p>Real loop shape depends on domains, frequency, defects, and geometry.</p>",
@@ -482,7 +482,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 32,
-  "why": "<p>Neglecting the cubic term gives the Curie-Weiss mean-field response.</p>",
+  "why": "<p>In the paraelectric phase the equilibrium equation is <span class=\"fl-inline\">E=a(T-T_c)P+bP^3</span>. Differentiate at <span class=\"fl-inline\">P=0</span> for <span class=\"fl-inline\">T&gt;T_c</span> to obtain the small-signal result</p><span class=\"fl-display\">\\chi_e=\\frac{1}{\\epsilon_0}\\frac{\\partial P}{\\partial E}</span><span class=\"fl-display\">=\\frac{1}{\\epsilon_0 a(T-T_c)}.</span><p>The divergence describes the ideal zero-field limit. At fixed nonzero field the cubic term matters sufficiently close to the transition.</p>",
   "other": {
    "B": "<p>That scaling belongs to a different fixed-pressure orientation-gas context.</p>",
    "C": "<p>This reverses the softening trend.</p>",
@@ -492,7 +492,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-50": {
   "answer": "B",
   "page": 33,
-  "why": "<p>Independent probes distinguish intrinsic switchable order from electrical artifacts.</p>",
+  "why": "<p>A polar distortion establishes that local dipoles are possible in the measured phase. A dielectric anomaly tracks the transition. Matching domain reversal to switched electrical charge after controlling leakage directly tests whether the spontaneous polarization can be reversed.</p>",
   "other": {
    "A": "<p>Interfaces and leakage can produce large apparent capacitance.</p>",
    "C": "<p>Composition does not specify phase, domain state, or switchability.</p>",
