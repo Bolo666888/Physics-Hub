@@ -289,7 +289,8 @@ Feynman.add('1-17', 'practice', {
     "<i>c<sup>2</sup></i>",
     "<i>u<sup>2</sup></i>",
     "<i>γ<sup>2</sup>c<sup>2</sup></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -440,13 +441,14 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>What is the norm of one massive particle's four-momentum?</p>",
+   "prompt": "<p>With signature <span class=\"fl-inline\">(+,-,-,-)</span>, what is the squared Minkowski norm of one massive particle's four-momentum?</p>",
    "choices": [
     "<i>p<sup>μ</sup> p<sub>μ</sub>=E<sup>2</sup>/c<sup>2</sup>+</i><b><i>p</i></b><i><sup>2</sup></i>",
     "<i>p<sup>μ</sup> p<sub>μ</sub>=0</i>",
     "<i>p<sup>μ</sup> p<sub>μ</sub>=m<sup>2</sup>c<sup>2</sup></i>",
     "<i>p<sup>μ</sup> p<sub>μ</sub>=mc</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
@@ -457,7 +459,8 @@ Feynman.add('1-17', 'practice', {
     "<i>1.00 GeV/c<sup>2</sup></i>",
     "<i>12.5 GeV/c<sup>2</sup></i>",
     "<i>25.0 GeV/c<sup>2</sup></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -479,7 +482,8 @@ Feynman.add('1-17', 'practice', {
     "<i>2.00 MeV/c<sup>2</sup></i>",
     "<i>2.83 MeV/c<sup>2</sup></i>",
     "<i>4.00 MeV/c<sup>2</sup></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
@@ -501,7 +505,8 @@ Feynman.add('1-17', 'practice', {
     "<b><i>V</i></b><i><sub>CM</sub>=E</i><b><i>P</i></b><i>/c<sup>2</sup></i>",
     "<b><i>V</i></b><i><sub>CM</sub>=cE/|</i><b><i>P</i></b><i>|</i>",
     "<b><i>V</i></b><i><sub>CM</sub>=</i><b><i>P</i></b><i>/(Ec<sup>2</sup>)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
@@ -512,7 +517,8 @@ Feynman.add('1-17', 'practice', {
     "<i>E<sub>CM</sub>=E<sub>b</sub>+mc<sup>2</sup></i>",
     "<i>E<sub>CM</sub><sup>2</sup>=E<sub>b</sub> <sup>2</sup>-m<sup>2</sup>c<sup>4</sup></i>",
     "<i>E<sub>CM</sub>=2E<sub>b</sub></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
@@ -528,13 +534,14 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>The initial four-momentum is <i>(10,</i><b><i>0</i></b><i>) GeV/c</i>; visible products sum to <i>(7,3,0,0) GeV/c</i>. What is missing?</p>",
+   "prompt": "<p>In units of <span class=\"fl-inline\">\\mathrm{GeV}/c</span>, the initial four-momentum is <span class=\"fl-inline\">(10,0,0,0)</span> and the visible products sum to <span class=\"fl-inline\">(7,3,0,0)</span>. What four-momentum is missing?</p>",
    "choices": [
-    "<i>(3,3,0,0) GeV/c</i>",
-    "<i>(3,-3,0,0) GeV/c</i>, a null four-vector",
-    "<i>(17,3,0,0) GeV/c</i>",
-    "<i>(3,0,0,0) GeV/c</i>"
-   ]
+    "<span class=\"fl-inline\">(3,3,0,0)</span>, a null four-vector",
+    "<span class=\"fl-inline\">(3,-3,0,0)</span>, a null four-vector",
+    "<span class=\"fl-inline\">(17,3,0,0)</span>, a timelike four-vector",
+    "<span class=\"fl-inline\">(3,0,0,0)</span>, a timelike four-vector"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",

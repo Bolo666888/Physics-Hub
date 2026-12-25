@@ -252,7 +252,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 9,
-  "why": "<p><i>U<sup>2</sup>=γ<sup>2</sup>(c<sup>2</sup>-u<sup>2</sup>)=c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Differentiating <i>U<sup>2</sup>=c<sup>2</sup></i> later yields <i>U· A=0</i> for four-acceleration.</p>",
+  "why": "<p>Lower the spatial signs using the metric and contract the four-velocity with itself.</p><span class=\"fl-display\">U^\\mu U_\\mu=\\gamma^2(c^2-u^2)</span><span class=\"fl-display\">=\\frac{c^2-u^2}{1-u^2/c^2}=c^2.</span><p>The result is constant along the worldline. Differentiating with respect to proper time gives <span class=\"fl-inline\">2U\\cdot A=0</span>, so four-acceleration is orthogonal to four-velocity.</p>",
   "other": {
    "A": "<p>Zero norm describes a photon-like null direction, not a massive particle's four-velocity.</p>",
    "C": "<p>Coordinate speed is frame-dependent and has the wrong invariant behavior.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 12,
-  "why": "<p><i>E<sup>2</sup>/c<sup>2</sup>-</i><b><i>p</i></b><i><sup>2</sup>=m<sup>2</sup>c<sup>2</sup></i> is the mass-shell norm.</p><p><b>Diagnostic note.</b> Multiplying by <i>c<sup>2</sup></i> gives the familiar <i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i>.</p>",
+  "why": "<p>In the rest frame <span class=\"fl-inline\">p^\\mu=(mc,0,0,0)</span>. Form the scalar product there, where the spatial part vanishes, and use invariance to write it in any frame.</p><span class=\"fl-display\">p^\\mu p_\\mu=\\frac{E^2}{c^2}-|\\mathbf p|^2</span><span class=\"fl-display\">=m^2c^2.</span><p>Multiplication by <span class=\"fl-inline\">c^2</span> gives the energy-momentum relation.</p>",
   "other": {
    "A": "<p>The spatial contribution has the wrong sign.</p>",
    "B": "<p>Only zero-invariant-mass particles have null four-momentum.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 13,
-  "why": "<p><i>mc<sup>2</sup>=√(13<sup>2</sup>-12<sup>2</sup>)=√(25)=5.00 GeV</i>.</p><p><b>Diagnostic note.</b> The speed check is <i>β=pc/E=12/13=0.923&lt;1</i>.</p>",
+  "why": "<p>Calculate the rest energy by factoring the difference of squares. In energy units <span class=\"fl-inline\">pc=12.0\\,\\mathrm{GeV}</span>.</p><span class=\"fl-display\">mc^2=\\sqrt{(E-pc)(E+pc)}</span><span class=\"fl-display\">=\\sqrt{(13-12)(13+12)}\\,\\mathrm{GeV}</span><span class=\"fl-display\">=5.00\\,\\mathrm{GeV}.</span><p>Thus <span class=\"fl-inline\">m=5.00\\,\\mathrm{GeV}/c^2</span>. The corresponding speed ratio <span class=\"fl-inline\">pc/E=12/13</span> is less than one.</p>",
   "other": {
    "B": "<p>Subtracting <i>13-12</i> ignores the quadratic invariant.</p>",
    "C": "<p>This resembles an average and has no mass-shell basis.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 13,
-  "why": "<p>With <i>P<sub>tot</sub>=0</i>, <i>Mc<sup>2</sup>=E<sub>tot</sub>=4.00 MeV</i>.</p><p><b>Diagnostic note.</b> If the photons were parallel, the same total energy would accompany momentum <i>4.00 MeV/c</i>, giving zero system mass.</p>",
+  "why": "<p>Each photon has momentum magnitude <span class=\"fl-inline\">2.00\\,\\mathrm{MeV}/c</span>. The opposite directions give total momentum zero, so the original frame is the center-of-momentum frame.</p><span class=\"fl-display\">Mc^2=E_1+E_2=4.00\\,\\mathrm{MeV}.</span><p>Thus <span class=\"fl-inline\">M=4.00\\,\\mathrm{MeV}/c^2</span>. Parallel photons with these same energies would instead have <span class=\"fl-inline\">|\\mathbf P|c=E_1+E_2</span> and zero system mass.</p>",
   "other": {
    "A": "<p>Opposite photon momenta cancel, leaving a timelike total four-vector.</p>",
    "B": "<p>This accounts for only one photon energy.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Setting transformed total momentum to zero gives the vector relation <b><i>V</i></b><i><sub>CM</sub>=c<sup>2</sup></i><b><i>P</i></b><i>/E</i>.</p><p><b>Diagnostic note.</b> Timelike <i>Pc&lt;E</i> guarantees <i>|</i><b><i>V</i></b><i><sub>CM</sub>|&lt;c</i>.</p>",
+  "why": "<p>Choose the boost along the total spatial momentum. It must make the transformed longitudinal momentum vanish.</p><span class=\"fl-display\">0=\\gamma_V(|\\mathbf P|-VE/c^2)</span><span class=\"fl-display\">\\mathbf V_{\\rm CM}=\\frac{c^2\\mathbf P}{E}.</span><p>The timelike condition <span class=\"fl-inline\">|\\mathbf P|c&lt;E</span> ensures this speed is below <span class=\"fl-inline\">c</span>. If <span class=\"fl-inline\">\\mathbf P=\\mathbf0</span>, no boost is needed.</p>",
   "other": {
    "B": "<p>It has incorrect dimensions.</p>",
    "C": "<p>It is essentially reciprocal and exceeds <i>c</i> for a timelike system.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Squaring <i>p<sub>b</sub><sup>μ</sup>+p<sub>t</sub><sup>μ</sup></i> with <i>p<sub>t</sub><sup>μ</sup>=(mc,</i><b><i>0</i></b><i>)</i> yields the stated invariant.</p><p><b>Diagnostic note.</b> The fixed-target result grows roughly as <i>√(E<sub>b</sub>)</i> at high energy because much energy remains in bulk motion.</p>",
+  "why": "<p>The stationary particle contributes energy <span class=\"fl-inline\">mc^2</span> and zero momentum. Subtract the squared momentum term from the square of the combined energy.</p><span class=\"fl-display\">E_{\\rm CM}^2=(E_b+mc^2)^2-p_b^2c^2.</span><p>Use the projectile's mass shell <span class=\"fl-inline\">E_b^2-p_b^2c^2=m^2c^4</span> to obtain</p><span class=\"fl-display\">E_{\\rm CM}^2=2m^2c^4+2mc^2 E_b.</span><p>At high energy the available center-of-momentum energy grows only as <span class=\"fl-inline\">\\sqrt{E_b}</span> because the system carries forward momentum.</p>",
   "other": {
    "B": "<p>This is laboratory total energy, not center-of-momentum energy.</p>",
    "C": "<p>It omits the target cross term and has the wrong structure.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-48": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Component subtraction gives <i>(10-7,0-3,0,0)=(3,-3,0,0)</i>, whose norm is zero.</p><p><b>Diagnostic note.</b> A null missing vector is consistent with a photon but does not uniquely prove one without detector and event context.</p>",
+  "why": "<p>Subtract the visible final four-momentum from the known input. In units of <span class=\"fl-inline\">\\mathrm{GeV}/c</span> the components are</p><span class=\"fl-display\">(10-7,0-3,0,0)=(3,-3,0,0).</span><p>The squared norm is <span class=\"fl-inline\">3^2-(-3)^2=0</span> in the corresponding squared units. The missing vector could be carried by a photon or several collinear photons. It cannot identify a unique particle by itself.</p>",
   "other": {
    "A": "<p>It adds visible momentum rather than subtracting it from the initial value.</p>",
    "C": "<p>It adds the initial and visible states instead of taking the missing balance.</p>",
