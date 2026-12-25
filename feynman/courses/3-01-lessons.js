@@ -39,6 +39,17 @@ Feynman.add('3-01', 'lessons', [
    {
     "body": "<p>This framework organizes atomic spectra, electron diffraction, spin filters, tunneling, and every later chapter in which a preparation is mapped to probabilities for a chosen measurement.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-01T-05-15.webp\" alt=\"Classical Quantum Comparison · Classical alternatives · probabilities add · Quantum alternatives · amplitudes add first · a1 · a2 · sum\"></button><figcaption>A comparison grid separates classical trajectories, classical fields, quantum amplitudes, and localized detector events.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>An apparatus gives an electron two possible final records. The amplitude for the upper detector is <span class=\"fl-inline\">i/\\sqrt5</span> and that for the lower detector is <span class=\"fl-inline\">2/\\sqrt5</span>. If the source prepares ten independent electrons in exactly the same state, must the upper detector click twice?</p><p>Taking squared magnitudes gives probabilities <span class=\"fl-inline\">1/5</span> and <span class=\"fl-inline\">4/5</span>. They sum to one. The average upper count in a run of ten is therefore two. To get exactly two upper clicks, specify the two positions in the sequence and then sum over all distinct records.</p><span class=\"fl-display\">P(N_{\\rm up}=2)=\\binom{10}{2}(0.2)^2(0.8)^8\\simeq0.302.</span><p>Only about 30 percent of runs give exactly the average count. The amplitude law predicts repeatable statistics even though a single short run can look quite different.</p>",
+    "heading": "Worked example - What ten identical preparations can tell us",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What is the probability of no upper clicks in ten trials? Would one such run contradict the predicted probabilities?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>All ten independent trials must give the lower result, so the probability is <span class=\"fl-inline\">0.8^{10}\\simeq0.107</span>. That happens about once in nine or ten runs. A test of the model should examine many runs and their distribution of counts.</p>"
    }
   ]
  },
@@ -86,6 +97,17 @@ Feynman.add('3-01', 'lessons', [
    {
     "body": "<p>The symbols in the classical bullet sum need one careful normalization convention. Let <i>w<sub>1</sub></i> and <i>w<sub>2</sub></i> be the probabilities that a detected bullet uses slit 1 or slit 2 when both slits are open, with <i>w<sub>1</sub>+w<sub>2</sub>=1</i>. Let <i>q<sub>j</sub>(x)</i> be the conditional impact density given route <i>j</i>, so each <i>q<sub>j</sub></i> integrates to one. The joint, subnormalized contributions are <i>P<sub>j</sub>(x)=w<sub>j</sub>q<sub>j</sub>(x)</i>. Therefore <i>P<sub>12</sub>=P<sub>1</sub>+P<sub>2</sub></i> integrates to one. If one instead calls the separately normalized one-slit curves <i>P<sub>1</sub></i> and <i>P<sub>2</sub></i>, weights must be written explicitly. This distinction repairs the apparent contradiction between two unit-normalized one-slit curves and one unit-normalized sum.</p><p>Quantum mechanics assigns a de Broglie wavelength even to a macroscopic bullet, but that does not make ordinary bullets a practical interference source. Their enormous momentum makes <i>λ=h/p</i> extraordinarily small, so the predicted fringe spacing <i>λ L/d</i> is far below any realistic control of slit edges, source coherence, vibration, or detector pixels. Environmental collisions also record path information almost immediately. The classical bullet curve is thus an excellent coarse-grained limit, not a claim that matter waves abruptly cease above an arbitrary size.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-01T-08-10.webp\" alt=\"Bullets Two Slit · S · localized impacts form the sum of two single-slit distributions\"></button><figcaption>Exclusive bullet paths generate an additive two-hump probability distribution.</figcaption></figure>",
     "heading": "Working through the argument"
+   },
+   {
+    "body": "<p>Of the projectiles that reach a screen, 60 percent came through opening 1. A narrow strip catches 10 percent of those and 30 percent of the projectiles from opening 2. If a projectile hits the strip, how likely is it to have used opening 1?</p><p>Imagine 1000 arrivals. Opening 1 accounts for 600, of which about 60 hit the strip. Opening 2 supplies 400, of which about 120 hit it. These are disjoint sets of events, so their expected counts add.</p><span class=\"fl-display\">P(1\\mid\\mathrm{strip})=\\frac{0.60(0.10)}{0.60(0.10)+0.40(0.30)}=\\frac13.</span><p>A route used by most of the projectiles accounts for only a third of the hits in this strip. A route label is meaningful in the classical model before anyone sorts the records.</p>",
+    "heading": "Worked example - Inferring the route of a classical hit",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Move the strip to a place where each opening sends the same positive fraction of its arrivals. What information about the route does a hit then supply?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The common fraction cancels between numerator and denominator. The probability for opening 1 given the hit returns to 0.60. Hitting this particular strip provides no new evidence favoring one opening over the other.</p>"
    }
   ]
  },
@@ -129,6 +151,17 @@ Feynman.add('3-01', 'lessons', [
    {
     "body": "<p>The classical wave calculation supplies the mathematical template for quantum amplitude interference while leaving open the quantum fact of discrete detections.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-01T-11-10.webp\" alt=\"Waves Interference · I phase differences create alternating constructive and destructive bands\"></button><figcaption>Two coherent fields produce phase-dependent constructive and destructive intensity.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>Two water-wave sources run at the same frequency. At one probe, source 1 alone gives intensity 9 units and source 2 alone gives 4. Together they give 7. Find the relative phase, assuming the waves superpose linearly and the probe averages over many cycles.</p><p>The amplitude magnitudes are 3 and 2 in the corresponding units. The measured intensity contains a cross term set by their relative phase <span class=\"fl-inline\">\\delta</span>.</p><span class=\"fl-display\">\\begin{aligned}7&amp;=9+4+2(3)(2)\\cos\\delta,\\\\ \\cos\\delta&amp;=-\\tfrac12.\\end{aligned}</span><p>The phase can be <span class=\"fl-inline\">120^\\circ</span> or <span class=\"fl-inline\">240^\\circ</span> modulo a full turn. Both produce the measured partial cancellation. One intensity reading cannot tell which oscillation leads because changing the sign of the phase leaves the cosine unchanged.</p>",
+    "heading": "Worked example - Measuring phase from three intensity readings",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Advance the relative phase by a known <span class=\"fl-inline\">90^\\circ</span>. What readings would distinguish the two candidate phases?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Starting at <span class=\"fl-inline\">120^\\circ</span> gives <span class=\"fl-inline\">13+12\\cos210^\\circ\\simeq2.61</span>. Starting at <span class=\"fl-inline\">240^\\circ</span> gives <span class=\"fl-inline\">13+12\\cos330^\\circ\\simeq23.39</span>. A controlled phase change turns the missing sign information into a measurable intensity difference.</p>"
    }
   ]
  },
@@ -172,6 +205,17 @@ Feynman.add('3-01', 'lessons', [
    {
     "body": "<p>Single-electron interference underlies electron microscopy, matter-wave interferometry, quantum sensing, and tests of decoherence with increasingly massive particles.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-01T-14-15.webp\" alt=\"Electron Two Slit · e · each electron arrives as one event; many events reveal an interference law\"></button><figcaption>Single electron clicks accumulate into a nonclassical two-slit interference histogram.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>An ideal two-output electron interferometer has two routes. At detector A each route contributes amplitude <span class=\"fl-inline\">1/2</span>. At B the two contributions are <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">-1/2</span>. Where do 4000 individually launched electrons arrive if the paths remain coherent and no electron is lost?</p><p>At each detector there is one final record for both alternatives. Add their amplitudes before squaring.</p><span class=\"fl-display\">P_A=|1/2+1/2|^2=1,\\qquad P_B=|1/2-1/2|^2=0.</span><p>All 4000 clicks occur at A in the ideal model. Had the two routes been recorded separately, the two contributions of <span class=\"fl-inline\">1/4</span> to each detector would have added to <span class=\"fl-inline\">1/2</span>. The missing counts at B have been redistributed to A. Each arrival remains a localized event.</p>",
+    "heading": "Worked example - A dark bin and a bright bin in the same run",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Insert a device that multiplies the second route's amplitude by <span class=\"fl-inline\">i</span> without recording the path. What are the new probabilities? Does finding equal counts prove that the routes have been measured?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The output amplitudes become <span class=\"fl-inline\">(1+i)/2</span> and <span class=\"fl-inline\">(1-i)/2</span>. Both have probability <span class=\"fl-inline\">1/2</span>. The phase is still controlled, and changing it again can restore a dark output. Equal counts at one setting are insufficient evidence of a path record.</p>"
    }
   ]
  },
@@ -215,6 +259,17 @@ Feynman.add('3-01', 'lessons', [
    {
     "body": "<p>Phase engineering controls electron interferometers, crystallographic diffraction, coherent transport, and precision measurements of fields and inertial effects.</p>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>An electron interference pattern has fringes separated by 0.80 mm. Near the center the geometric phase difference increases with screen coordinate as <span class=\"fl-inline\">2\\pi x/\\Delta x</span>. A thin film in the second path adds a phase of <span class=\"fl-inline\">\\pi/2</span> without appreciable attenuation. Where is the bright fringe that began at the origin?</p><p>Follow the same order as the phase is increased gradually. Its total phase difference must remain zero, so the geometric contribution has to decrease.</p><span class=\"fl-display\">\\frac{2\\pi x}{0.80\\,\\mathrm{mm}}+\\frac\\pi2=0.</span><p>The bright fringe moves to <span class=\"fl-inline\">x=-0.20</span> mm. Neighboring orders shift by the same amount because the added phase is independent of <span class=\"fl-inline\">x</span>. Their spacing remains fixed, as does their contrast for an ideal phase-only film.</p>",
+    "heading": "Worked example - Shifting the fringes with a thin film",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the added phase is increased from zero to <span class=\"fl-inline\">2\\pi</span>, what happens to a tracked fringe and to the final pattern?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The tracked fringe moves one full spacing toward decreasing <span class=\"fl-inline\">x</span>. In a periodic pattern each maximum then occupies the previous position of a neighbor. The final intensities at every point are the same as at the start because <span class=\"fl-inline\">e^{2\\pi i}=1</span>.</p>"
    }
   ]
  },
@@ -262,6 +317,17 @@ Feynman.add('3-01', 'lessons', [
    {
     "body": "<p>The dim-light version of the which-slit experiment is a particularly sharp sequence of observations. With sufficiently short-wavelength light, a scattered photon flash near slit 1 or slit 2 can locate the electron's passage. Turning down the lamp does not shrink the energy, color, or spatial size of each photon flash; it reduces the rate at which photons arrive. The electron records can therefore be sorted into three physical subsets: a flash identifying slit 1, a flash identifying slit 2, and no detected flash. The two identified subsets separately lack two-slit interference. The no-flash subset can retain interference because no path-correlated photon state was produced or retained in that trial. Mixing the subsets gives a visibility determined by their weights and record-state overlaps.</p><p>Changing wavelength produces a different tradeoff. To resolve openings separated by <i>d</i>, the illuminating photon needs a wavelength no larger than the relevant separation scale. Such a photon carries transverse momentum uncertainty of order <i>h/λ</i>, so scattering can change the electron momentum enough to wash out its phase relation. Longer-wavelength photons impart less resolving recoil, but then their outgoing states overlap too strongly to say which slit was used. The loss of fringes is therefore linked to a physical information-and-momentum compromise; lowering intensity and lengthening wavelength are not the same operation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-01T-20-14.webp\" alt=\"Which Path Detection · e · D · D · path information correlates the electron with a detector and removes cross terms\"></button><figcaption>Path-correlated record states control the interference cross term through their overlap.</figcaption></figure>",
     "heading": "Working through the argument"
+   },
+   {
+    "body": "<p>Two routes carry orthogonal detector labels <span class=\"fl-inline\">|L\\rangle</span> and <span class=\"fl-inline\">|R\\rangle</span>. At a chosen screen bin their amplitudes are both <span class=\"fl-inline\">a</span>. Instead of reading left or right, sort the records into the states <span class=\"fl-inline\">|\\pm\\rangle=(|L\\rangle\\pm|R\\rangle)/\\sqrt2</span>. How many counts belong to each class?</p><p>Project the detector part <span class=\"fl-inline\">a|L\\rangle+a|R\\rangle</span> onto the two new labels. The joint probabilities of this bin and each label are</p><span class=\"fl-display\">P(x,+)=\\left|\\frac{a+a}{\\sqrt2}\\right|^2=2|a|^2,\\qquad P(x,-)=0.</span><p>All the counts here belong to the positive class. Other bins where the two amplitudes have opposite signs favor the negative class. Adding the two classes at any bin removes their opposite interference terms. Choosing how to sort the records leaves the unsorted screen pattern unchanged.</p>",
+    "heading": "Worked example - Sorting a path record in a different basis",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At a bin where the amplitudes are <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">ia</span>, what are the two joint probabilities? Can the screen alone reveal which detector basis was used?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The projections are <span class=\"fl-inline\">a(1+i)/\\sqrt2</span> and <span class=\"fl-inline\">a(1-i)/\\sqrt2</span>. Each contributes <span class=\"fl-inline\">|a|^2</span>, giving <span class=\"fl-inline\">2|a|^2</span> in total. Reading the original left and right labels gives the same total. Only a comparison with the detector records can reveal the correlations.</p>"
    }
   ]
  },
@@ -309,6 +375,17 @@ Feynman.add('3-01', 'lessons', [
    {
     "body": "<p>The first-principles lesson includes genuine probability, not merely a temporary lack of information about a classical path. A hidden definite-slit story is allowed as a proposed model only if it supplies quantitative rules that reproduce every observed distribution. Ordinary exclusive-path probabilities predict <i>P<sub>12</sub>=P<sub>1</sub>+P<sub>2</sub></i>; the observed cross term contradicts that prediction. Merely declaring an inaccessible trajectory does no explanatory work unless the added variables also reproduce phase-sensitive interference, the effects of path records, and the uncertainty tradeoff. Quantum mechanics instead treats the amplitude assignment for the complete experimental arrangement as the predictive object and accepts that repeated identically prepared trials need not have predetermined registered outcomes.</p><p>This is a methodological statement rather than a ban on imagination. Physics can introduce unobserved constructs when they sharpen and unify predictions. The test is whether the construct enters a coherent quantitative theory with consequences beyond the data used to invent it. In the two-slit experiment, the minimal amplitude rules already predict when interference appears and when a record removes it; an extra classical slit label cannot simply be presumed while retaining classical probability addition.</p>",
     "heading": "Working through the argument"
+   },
+   {
+    "body": "<p>Three histories can lead to one screen bin. Their amplitudes are <span class=\"fl-inline\">0.30</span>, <span class=\"fl-inline\">-0.20</span> and <span class=\"fl-inline\">0.40i</span>. The first two leave the apparatus in the same state. The third leaves a distinguishable mark. What is the probability of a hit if the apparatus is never read?</p><p>Group the histories by their final physical records. In the unmarked group the amplitudes add to <span class=\"fl-inline\">0.10</span>. The marked group has amplitude <span class=\"fl-inline\">0.40i</span>. These groups are orthogonal, so the detector probability is</p><span class=\"fl-display\">P=|0.30-0.20|^2+|0.40i|^2=0.17.</span><p>Assigning a distinct record to every history would instead predict <span class=\"fl-inline\">0.09+0.04+0.16=0.29</span>. The difference measures interference retained within the first group. An unread mark still matters if the alternatives leave different physical states.</p>",
+    "heading": "Worked example - Grouping histories by what survives in the apparatus",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The third amplitude is changed from <span class=\"fl-inline\">0.40i</span> to <span class=\"fl-inline\">0.40</span>. Compare the marked case with a redesigned apparatus that leaves all three histories in the same final state.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>With the third history marked its phase still drops out, so <span class=\"fl-inline\">P=0.17</span>. With identical final records all three amplitudes can interfere, giving <span class=\"fl-inline\">|0.30-0.20+0.40|^2=0.25</span>. A relative phase can matter only where a coherent alternative exists.</p>"
    }
   ]
  },
@@ -356,6 +433,17 @@ Feynman.add('3-01', 'lessons', [
    {
     "body": "<p>A movable two-slit wall makes the uncertainty argument dynamical. Mount the slit plate on nearly frictionless rollers. If an electron changes direction at the plate, conservation of transverse momentum gives the wall an opposite recoil. In principle, an accurately known initial wall momentum followed by an accurately measured final momentum could reveal which opening supplied the transverse impulse. That path information removes the coherent cross term.</p><p>The wall cannot simultaneously have the sharply known transverse position needed to preserve a stable fringe phase. Preparing its initial momentum within a narrow spread forces a position spread satisfying <i>Δ X Δ P≥</i>ℏ<i>/2</i>. If <i>Δ P</i> is small enough to discriminate the two recoil alternatives, the wall's uncertain position changes the two path lengths by enough to randomize the relative phase. Conversely, clamping or localizing the wall tightly enough to define the phase creates a recoil-momentum spread too broad to infer the path. The roller experiment therefore reaches the same complementarity as photon illumination without relying on a defective detector or on a human observer.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-01T-26-14.webp\" alt=\"Uncertainty Tradeoff · narrower position preparation produces a wider momentum spread\"></button><figcaption>Narrow position localization broadens transverse momentum through Fourier diffraction.</figcaption></figure>",
     "heading": "Working through the argument"
+   },
+   {
+    "body": "<p>An electron is prepared with position standard deviation <span class=\"fl-inline\">\\Delta x=0.10</span> nm and zero mean momentum along <span class=\"fl-inline\">x</span>. How small can the mean kinetic energy in that direction be? Use <span class=\"fl-inline\">\\hbar c\\simeq197\\,\\mathrm{eV\\,nm}</span> and <span class=\"fl-inline\">mc^2\\simeq511000</span> eV.</p><p>The uncertainty bound gives <span class=\"fl-inline\">\\Delta p_x c\\ge\\hbar c/(2\\Delta x)=985</span> eV. Because the mean momentum vanishes, the mean square momentum equals the variance. Using the nonrelativistic energy for this low-momentum estimate,</p><span class=\"fl-display\">\\langle K_x\\rangle\\ge\\frac{(985\\,\\mathrm{eV})^2}{2(511000\\,\\mathrm{eV})}\\simeq0.95\\,\\mathrm{eV}.</span><p>A minimum-uncertainty Gaussian with zero mean momentum reaches this lower bound in the nonrelativistic model. The energy comes from the unavoidable spread even though the average momentum is zero.</p>",
+    "heading": "Worked example - A lower bound on kinetic energy from localization",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Add a common momentum <span class=\"fl-inline\">p_0</span> to every component of this wave packet. How do its position spread, momentum spread and mean kinetic energy change at that instant?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>A uniform momentum translation changes the wave function by a position-dependent phase, leaving its position density fixed. The momentum distribution shifts without changing its width. Starting from zero mean momentum, the mean nonrelativistic kinetic energy rises by <span class=\"fl-inline\">p_0^2/(2m)</span>.</p>"
    }
   ]
  },
