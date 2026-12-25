@@ -16,7 +16,7 @@ Feynman.add('2-11', 'practice', {
    "page": 6,
    "prompt": "<p>A neutral molecule has charges <i>+q</i> and <i>-q</i> separated by <b><i>d</i></b>, directed from negative to positive. What is its dipole moment?</p>",
    "choices": [
-    "<b><i>p</i></b> <i>=q|</i> <b><i>d</i></b> <i>|<sup>2</sup></i> <b><i>d</i></b> <i>̂</i>",
+    "<b><i>p</i></b> <i>=q|</i> <b><i>d</i></b> <i>|<sup>2</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{d}}</span>",
     "<b><i>p</i></b> <i>=-q</i> <b><i>d</i></b>",
     "<b><i>p</i></b> <i>=q/|</i> <b><i>d</i></b> <i>|</i>",
     "<b><i>p</i></b> <i>=q</i> <b><i>d</i></b>"
@@ -280,7 +280,7 @@ Feynman.add('2-11', 'practice', {
    "page": 11,
    "prompt": "<p>Why does cavity shape affect the interior field?</p>",
    "choices": [
-    "The bound surface charge depends on <b><i>P</i></b> <i>·</i> <b><i>n</i></b> <i>̂</i>, which changes with surface orientation.",
+    "The bound surface charge depends on <b><i>P</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>, which changes with surface orientation.",
     "Gauss's law changes from one shape to another.",
     "Vacuum permittivity depends on cavity geometry.",
     "Electric potential is undefined inside a cavity."

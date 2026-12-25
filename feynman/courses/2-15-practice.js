@@ -3,9 +3,9 @@ Feynman.add('2-15', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>What is the magnetic moment of one planar loop with current <i>I</i> and oriented area <i>A</i> <b><i>n</i></b> <i>̂</i>?</p>",
+   "prompt": "<p>What is the magnetic moment of one planar loop with current <i>I</i> and oriented area <i>A</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>?</p>",
    "choices": [
-    "<b><i>μ</i></b> <i>=IA</i> <b><i>n</i></b> <i>̂</i>",
+    "<b><i>μ</i></b> <i>=IA</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>",
     "<b><i>μ</i></b> <i>=A</i> <b><i>B</i></b>",
     "<b><i>μ</i></b> <i>=I/A</i>",
     "<b><i>μ</i></b> <i>=I</i> <b><i>B</i></b>"
@@ -620,7 +620,7 @@ Feynman.add('2-15', 'practice', {
    "id": "FRQ-12",
    "page": 19,
    "title": "Vector potential outside a long solenoid",
-   "prompt": "<p><b>Context.</b> An ideal long solenoid of radius <i>R</i> carries steady current and has uniform interior field <i>B<sub>0</sub></i> <b><i>z</i></b> <i>̂</i> with negligible exterior magnetic field.</p><p><b>(a) (3 points)</b> Use circular symmetry and Stokes' theorem to find a convenient azimuthal vector potential for <i>r&lt;R</i>.</p><p><b>(b) (3 points)</b> Find the corresponding vector potential for <i>r&gt;R</i>.</p><p><b>(c) (3 points)</b> Verify the exterior curl is zero while the circulation is nonzero.</p><p><b>(d) (3 points)</b> Explain why the exterior potential cannot be dismissed as physically irrelevant in a coherent quantum experiment.</p>"
+   "prompt": "<p><b>Context.</b> An ideal long solenoid of radius <i>R</i> carries steady current and has uniform interior field <i>B<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span> with negligible exterior magnetic field.</p><p><b>(a) (3 points)</b> Use circular symmetry and Stokes' theorem to find a convenient azimuthal vector potential for <i>r&lt;R</i>.</p><p><b>(b) (3 points)</b> Find the corresponding vector potential for <i>r&gt;R</i>.</p><p><b>(c) (3 points)</b> Verify the exterior curl is zero while the circulation is nonzero.</p><p><b>(d) (3 points)</b> Explain why the exterior potential cannot be dismissed as physically irrelevant in a coherent quantum experiment.</p>"
   },
   {
    "id": "FRQ-13",

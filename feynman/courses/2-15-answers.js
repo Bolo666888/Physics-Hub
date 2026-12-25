@@ -2,7 +2,7 @@ Feynman.add('2-15', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Moment is current times oriented area. The statement \"<b><i>μ</i></b> <i>=IA</i> <b><i>n</i></b> <i>̂</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Moment is current times oriented area. The statement \"<b><i>μ</i></b> <i>=IA</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
   "other": {
    "B": "<p>The option states \"<b><i>μ</i></b> <i>=A</i> <b><i>B</i></b>.\" It conflicts with this controlling result: Moment is current times oriented area. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
    "C": "<p>The option states \"<b><i>μ</i></b> <i>=I/A</i>.\" It conflicts with this controlling result: Moment is current times oriented area. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
