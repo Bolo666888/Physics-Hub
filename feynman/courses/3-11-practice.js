@@ -525,29 +525,32 @@ Feynman.add('3-11', 'practice', {
     "<i>e<sup>−2β t</sup></i>",
     "<i>e<sup>+2β t</sup></i>",
     "<i>cos<sup>2</sup>α t</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Where is full probability conservation restored?</p>",
+   "prompt": "<p>In an effective neutral-kaon model the retained norm falls with time. Where is the full initial probability accounted for?</p>",
    "choices": [
     "By renormalizing the surviving kaons at every instant and ignoring decays.",
     "By making beta negative.",
     "By deleting the imaginary part without changing data.",
     "In an enlarged state space that includes all decay products."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>In the kaon factor <i>e<sup>−β t</sup>e<sup>−iα t</sup></i>, what remains when <i>β=0</i> but <i>α≠0</i>?</p>",
+   "prompt": "<p>A pure <span class=\"fl-inline\">K^0</span> evolves with relative propagation factor <span class=\"fl-inline\">e^{-\\beta t}e^{-i\\alpha t}</span>. What remains when <span class=\"fl-inline\">\\beta=0</span> but <span class=\"fl-inline\">\\alpha\\ne0</span>?</p>",
    "choices": [
     "Irreversible exponential growth.",
     "No relative phase at all.",
     "Coherent oscillation controlled by alpha.",
     "Immediate permanent conversion."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
@@ -558,18 +561,20 @@ Feynman.add('3-11', 'practice', {
     "A new arbitrary Hamiltonian.",
     "A nonzero normalized eigenvector solving <i>(H-EI)a=0</i>.",
     "Only the trace."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What follows for eigenstates with unequal energies?</p>",
+   "prompt": "<p>What follows for two eigenstates of the same Hermitian Hamiltonian with unequal energies?</p>",
    "choices": [
     "They must be identical.",
     "Their inner product is zero.",
     "Their energies average to zero.",
     "They cannot be normalized."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
@@ -580,18 +585,20 @@ Feynman.add('3-11', 'practice', {
     "Discard all but one state.",
     "Orthogonalize and normalize independent eigenvectors, or diagonalize a commuting observable there.",
     "Make their norms infinite."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>Which angle appears in linear-polarizer amplitudes?</p>",
+   "prompt": "<p>Which angle enters the cosine for the amplitude transmitted between two ideal linear polarizers?</p>",
    "choices": [
     "The full angle between polarization axes.",
     "Always half the angle.",
     "Twice the angle in the amplitude.",
     "No geometric angle."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",

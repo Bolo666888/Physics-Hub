@@ -432,7 +432,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Absolute squaring removes the phase and doubles the real decay exponent. The phase has unit magnitude and disappears, while the attenuation magnitude squared produces the exponent minus two beta t. Deeper check: Relate beta to mean lifetime.</p>",
+  "why": "<p>Multiply the amplitude by its conjugate. The oscillatory factors cancel but the two attenuations multiply.</p><span class=\"fl-display\">S(t)=|e^{-i\\alpha t}e^{-\\beta t}|^2=e^{-2\\beta t}.</span><p>For <span class=\"fl-inline\">\\beta&gt;0</span> the mean lifetime is <span class=\"fl-inline\">\\int_0^\\infty S(t)\\,dt=1/(2\\beta)</span>. After that time the survival fraction is <span class=\"fl-inline\">e^{-1}</span>.</p>",
   "other": {
    "A": "<p>Survival is the squared amplitude, so the exponent must be minus two beta t.</p>",
    "C": "<p>Positive two beta t would make a decaying component grow without bound.</p>",
@@ -442,7 +442,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-45": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The complete system evolves unitarily even when a subsystem loses norm. Including decay products restores a closed Hilbert space in which the total ket evolves unitarily and total probability stays one. Deeper check: Compare conditional and unconditional probabilities.</p>",
+  "why": "<p>The two retained kaon probabilities sum to <span class=\"fl-inline\">S(t)\\le1</span>. Adding all product channels gives <span class=\"fl-inline\">S+P_{\\rm decay}=1</span> for the normalized full state. If <span class=\"fl-inline\">S=0.6</span> and <span class=\"fl-inline\">P_{\\bar K}=0.15</span>, the conditional antiparticle fraction is <span class=\"fl-inline\">0.15/0.6=0.25</span>. The other <span class=\"fl-inline\">0.4</span> of the original sample has decayed.</p>",
   "other": {
    "A": "<p>Renormalizing survivors gives a conditional distribution and hides, rather than restores, decay probability.</p>",
    "B": "<p>Negative beta would amplify the retained state and contradict the observed loss.</p>",
@@ -452,7 +452,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 17,
-  "why": "<p>With no decay, the real eigenvalue difference continues to generate phase interference. With beta zero, the two magnitudes remain fixed while alpha changes their relative phase, producing reversible flavor oscillation. Deeper check: Find the first nonzero short-time term.</p>",
+  "why": "<p>For an initial <span class=\"fl-inline\">K^0</span>, the two propagation phases are <span class=\"fl-inline\">e^{-i\\alpha t}</span> and one. The converted probability is</p><span class=\"fl-display\">P_{\\bar K^0}=\\tfrac14|e^{-i\\alpha t}-1|^2=\\sin^2(\\alpha t/2).</span><p>It begins as <span class=\"fl-inline\">\\alpha^2t^2/4</span> and reaches one at <span class=\"fl-inline\">t=\\pi/|\\alpha|</span> in this ideal lossless case.</p>",
   "other": {
    "A": "<p>Setting beta to zero removes attenuation rather than producing exponential growth.</p>",
    "B": "<p>Alpha still supplies a relative phase, so the flavor probabilities continue to vary in time.</p>",
@@ -462,7 +462,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-47": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The root alone does not specify the state's components. The energy root fixes only a null space; normalization and component ratios are supplied by solving the corresponding homogeneous equations. Deeper check: Handle a repeated root.</p>",
+  "why": "<p>Insert the root into <span class=\"fl-inline\">(H-EI)a=0</span> and solve for nonzero columns. Divide each by its norm. For a repeated Hermitian root, keep every independent direction of the null space and orthonormalize them so the stationary basis is complete.</p>",
   "other": {
    "A": "<p>A probability is dimensionless and cannot replace the eigenvector associated with an energy root.</p>",
    "B": "<p>The given Hamiltonian is retained; one solves its null space rather than inventing a new generator.</p>",
@@ -472,7 +472,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-48": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Subtracting the two matrix-element equations yields the energy difference times overlap equals zero. Evaluating one cross matrix element from the left and right gives the energy difference times overlap, which must vanish. Deeper check: Prove the result explicitly.</p>",
+  "why": "<p>Evaluate <span class=\"fl-inline\">\\langle m|H|n\\rangle</span> by acting first to the right and then to the left. Hermiticity and the real eigenvalues yield</p><span class=\"fl-display\">(E_n-E_m)\\langle m|n\\rangle=0.</span><p>For unequal energies the first factor cannot vanish, so the eigenstates are orthogonal.</p>",
   "other": {
    "A": "<p>Distinct-energy eigenstates of a Hermitian operator are orthogonal and therefore cannot be identical.</p>",
    "C": "<p>Orthogonality follows without any requirement that the two energy values average to zero.</p>",
@@ -482,7 +482,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-49": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Basis freedom permits an orthonormal choice without changing the shared energy. Gram-Schmidt remains inside the shared eigenspace, while a commuting observable can add labels by diagonalizing its restriction there. Deeper check: Apply Gram-Schmidt.</p>",
+  "why": "<p>Suppose <span class=\"fl-inline\">Hu=Eu</span> and <span class=\"fl-inline\">Hv=Ev</span> with <span class=\"fl-inline\">u</span> normalized and <span class=\"fl-inline\">v</span> independent. Set <span class=\"fl-inline\">w=v-u\\langle u|v\\rangle</span>. Then <span class=\"fl-inline\">\\langle u|w\\rangle=0</span> and <span class=\"fl-inline\">Hw=Ew</span> by linearity. Normalize <span class=\"fl-inline\">w</span> and repeat. A commuting Hermitian observable can also select orthogonal directions within the space.</p>",
   "other": {
    "A": "<p>Changing Hamiltonian entries changes the physical problem rather than choosing a basis within its eigenspace.</p>",
    "B": "<p>Discarding an independent vector loses completeness in the degenerate subspace.</p>",
@@ -492,7 +492,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-50": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Vector polarization projections give cosine of the full transverse angle. A transverse vector projected onto another transverse axis gives cosine of their full geometric separation before the Born-rule square. Deeper check: Contrast with a spinor analyzer.</p>",
+  "why": "<p>With the input axis along <span class=\"fl-inline\">x</span>, projecting onto a linear polarization at angle <span class=\"fl-inline\">\\theta</span> gives amplitude <span class=\"fl-inline\">\\cos\\theta</span>. At <span class=\"fl-inline\">60^\\circ</span> this is <span class=\"fl-inline\">1/2</span>, giving probability <span class=\"fl-inline\">1/4</span>. A spin-up analyzer rotated by the same angle would give <span class=\"fl-inline\">\\cos^2(30^\\circ)=3/4</span>.</p>",
   "other": {
    "B": "<p>Half angles occur in spin-one-half rotation amplitudes, not in Malus's linear-polarizer amplitude.</p>",
    "C": "<p>Doubling the geometric angle would give the wrong periodicity for vector polarization.</p>",
