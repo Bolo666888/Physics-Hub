@@ -189,29 +189,32 @@ Feynman.add('3-12', 'practice', {
     "Normalize the eigenvector and fix only a convenient global phase.",
     "Set both components to one.",
     "Discard the smaller component unconditionally."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>How should levels be labeled through an avoided crossing?</p>",
+   "prompt": "<p>Which convention tracks the same instantaneous eigenbranch through an avoided crossing?</p>",
    "choices": [
-    "By swapping labels randomly at the closest approach.",
-    "Only by color.",
-    "By deleting the coupling.",
-    "By continuous eigenstate character or an explicit adiabatic convention."
-   ]
+    "Keep the dominant product ket fixed.",
+    "Keep the sign of a single coefficient fixed.",
+    "Follow an uncoupled energy straight through the crossing.",
+    "Continue the spectral projector smoothly as the field changes."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For <i>C<sub>2</sub>|+-</i>⟩<i>+C<sub>3</sub>|-+</i>⟩, what is electron z expectation?</p>",
+   "prompt": "<p>For the normalized state <span class=\"fl-inline\">C_2|+-\\rangle+C_3|-+\\rangle</span> with the electron first, what is <span class=\"fl-inline\">\\langle\\sigma_{ez}\\rangle</span>?</p>",
    "choices": [
-    "<i>C<sub>2</sub>+C<sub>3</sub></i>",
-    "<i>|C<sub>2</sub>|<sup>2</sup>-|C<sub>3</sub>|<sup>2</sup></i>",
-    "<i>|C<sub>2</sub>+C<sub>3</sub>|<sup>2</sup></i>",
-    "<i>1</i> for every normalized pair"
-   ]
+    "<span class=\"fl-inline\">C_2+C_3</span>",
+    "<span class=\"fl-inline\">|C_2|^2-|C_3|^2</span>",
+    "<span class=\"fl-inline\">|C_2+C_3|^2</span>",
+    "<span class=\"fl-inline\">|C_2|^2+|C_3|^2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
@@ -222,18 +225,20 @@ Feynman.add('3-12', 'practice', {
     "A second copy of spin one half.",
     "A scalar-only representation.",
     "No unitary representation."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
    "page": 8,
    "prompt": "<p>Why do half-angle coefficients appear in the constituent spinors?</p>",
    "choices": [
-    "The apparatus rotates only halfway.",
-    "Probabilities require dividing every angle by two.",
+    "The physical field direction changes by half the applied angle.",
+    "Taking a square root of a probability always halves the argument.",
     "Spin-one-half rotations use half the physical rotation angle.",
-    "Hydrogen has half a proton."
-   ]
+    "The hyperfine coupling halves the Larmor frequency for any field."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
@@ -473,46 +478,50 @@ Feynman.add('3-12', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>If the ratio is minus one at zero field, which state results?</p>",
+   "prompt": "<p>In the basis <span class=\"fl-inline\">|+-\\rangle,|-+\\rangle</span>, which state has <span class=\"fl-inline\">C_3/C_2=-1</span> at zero field?</p>",
    "choices": [
     "The symmetric triplet-zero state.",
     "The normalized antisymmetric singlet.",
     "A parallel product state.",
     "An unphysical zero vector."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What can a rapid sweep cause?</p>",
+   "prompt": "<p>What can a rapid magnetic field sweep across an avoided crossing cause in an isolated atom?</p>",
    "choices": [
     "Transitions between instantaneous eigenbranches.",
     "Guaranteed adiabatic following.",
     "Loss of all probability by definition.",
     "A change in tensor-product dimension."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>For the hydrogen zero-projection subspace, what is the total electron-plus-proton z expectation?</p>",
+   "prompt": "<p>For a normalized hydrogen state <span class=\"fl-inline\">C_2|+-\\rangle+C_3|-+\\rangle</span>, what is <span class=\"fl-inline\">\\langle J_z\\rangle/\\hbar</span> for the two spins together?</p>",
    "choices": [
-    "<i>1</i>",
-    "<i>|C<sub>2</sub>|<sup>2</sup></i>",
-    "<i>0</i>",
-    "It is undefined."
-   ]
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">|C_2|^2</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "It depends on the relative phase."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
    "prompt": "<p>What representation does the one-dimensional singlet carry?</p>",
    "choices": [
-    "Spin two.",
-    "An unnormalized vector representation.",
+    "The spin-two representation.",
+    "The ordinary vector representation.",
     "The rotational scalar representation.",
-    "A field-dependent dimension."
-   ]
+    "A spin-one-half representation."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
@@ -523,7 +532,8 @@ Feynman.add('3-12', 'practice', {
     "The matrix ignores the constituent rotations.",
     "An arbitrary unit conversion doubles angles.",
     "Only probabilities are rotated."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",

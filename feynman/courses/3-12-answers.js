@@ -152,7 +152,7 @@ Feynman.add('3-12', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 7,
-  "why": "<p>A ratio fixes only a ray; normalization converts its relative magnitudes into probabilities while a global phase may be chosen for convenience. Independent check: Form the norm of the ratio vector and verify that the two squared component magnitudes sum to one.</p>",
+  "why": "<p>If <span class=\"fl-inline\">r=C_3/C_2</span> is finite, choose <span class=\"fl-inline\">C_2</span> real and positive. Normalization gives</p><span class=\"fl-display\">(C_2,C_3)=\\frac{(1,r)}{\\sqrt{1+|r|^2}}.</span><p>For <span class=\"fl-inline\">r=2i</span> the weights are <span class=\"fl-inline\">1/5</span> and <span class=\"fl-inline\">4/5</span>. A common phase leaves both weights and the relative phase unchanged.</p>",
   "other": {
    "A": "<p>A squared ratio is only a relative weight and need not sum with the other weight to one.</p>",
    "C": "<p>Setting both coefficients to one gives an unnormalized vector and discards the calculated ratio.</p>",
@@ -162,27 +162,27 @@ Feynman.add('3-12', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Continuous state character or an explicit adiabatic rule prevents arbitrary label swapping near the minimum gap. Independent check: Track the sign and magnitude of one normalized component continuously rather than following vertical plot order.</p>",
+  "why": "<p>For <span class=\"fl-inline\">H=\\delta\\sigma_z+g\\sigma_x</span> with fixed <span class=\"fl-inline\">g&gt;0</span>, the upper eigenvalue is <span class=\"fl-inline\">+\\sqrt{\\delta^2+g^2}</span>. Its first component has weight</p><span class=\"fl-display\">P_1=\\tfrac12\\left(1+\\frac{\\delta}{\\sqrt{\\delta^2+g^2}}\\right).</span><p>It passes continuously through <span class=\"fl-inline\">1/2</span>. The dominant basis ket changes sides while the upper eigenbranch remains continuous.</p>",
   "other": {
-   "A": "<p>Randomly swapping labels destroys continuity and obscures which state was followed.</p>",
-   "B": "<p>Color is only a plotting aid and does not define an eigenstate convention.</p>",
-   "C": "<p>Deleting the coupling changes the Hamiltonian instead of labeling its avoided crossing.</p>"
+   "A": "<p>When the dominant basis ket switches, keeping that ket would switch branches.</p>",
+   "B": "<p>An arbitrary phase can reverse a coefficient's sign without changing the state.</p>",
+   "C": "<p>The finite coupling opens a gap. The uncoupled energy can run straight across it without being an eigenvalue.</p>"
   }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The z eigenvalues of the two products are plus and minus one for the electron, giving the weighted difference <i>|C<sub>2</sub>|<sup>2</sup>-|C<sub>3</sub>|<sup>2</sup></i>. Independent check: Insert electron z eigenvalues plus one and minus one into the normalized weighted average.</p>",
+  "why": "<p>In the ordered pair <span class=\"fl-inline\">|+-\\rangle,|-+\\rangle</span> the electron Pauli operator is diagonal with entries <span class=\"fl-inline\">+1,-1</span>. Thus</p><span class=\"fl-display\">\\langle\\sigma_{ez}\\rangle=|C_2|^2-|C_3|^2.</span><p>An actual angular momentum measurement has mean <span class=\"fl-inline\">\\hbar/2</span> times this difference. Equal weights give zero regardless of relative phase.</p>",
   "other": {
-   "A": "<p><i>C<sub>2</sub>+C<sub>3</sub> C<sub>2</sub>+C<sub>3</sub></i> is an amplitude sum and can be complex; it is not a z expectation.</p>",
-   "C": "<p><i>|C<sub>2</sub>+C<sub>3</sub>|<sup>2</sup> |C<sub>2</sub>+C<sub>3</sub>|<sup>2</sup></i> is a projection-like interference expression, not the weighted z eigenvalue average.</p>",
-   "D": "<p>The expectation varies from minus one to plus one as the two weights change.</p>"
+   "A": "<p>A common phase changes this sum, while an expectation value is invariant.</p>",
+   "C": "<p>This expression contains a cross term. The two proton states are orthogonal, and the operator does not mix them.</p>",
+   "D": "<p>The sum is the norm squared. It assigns the same sign to both electron projections.</p>"
   }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The symmetric three-dimensional sector transforms irreducibly as total spin one. Independent check: Count the magnetic labels plus one, zero, and minus one within the symmetric sector.</p>",
+  "why": "<p>The symmetric states have <span class=\"fl-inline\">m=1,0,-1</span>. The collective lowering operator connects them, starting with</p><span class=\"fl-display\">J_-|++\\rangle=\\sqrt2\\,\\hbar|1,0\\rangle.</span><p>The next step reaches <span class=\"fl-inline\">|--\\rangle</span>. These are the three projections of one spin-one multiplet.</p>",
   "other": {
    "B": "<p>The symmetric dimension-three sector is irreducible spin one, not another spin-half doublet.</p>",
    "C": "<p>A scalar representation is one-dimensional and cannot describe three mixed triplet components.</p>",
@@ -192,11 +192,11 @@ Feynman.add('3-12', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The SU(2) spinor representation uses half the physical rotation angle even though the apparatus turns through the full angle. Independent check: Compose two physical rotations and confirm that spinor matrices use half of each geometric angle.</p>",
+  "why": "<p>For a rotation about <span class=\"fl-inline\">y</span> the generator is <span class=\"fl-inline\">S_y=\\hbar\\sigma_y/2</span>. Using <span class=\"fl-inline\">\\sigma_y^2=I</span> gives</p><span class=\"fl-display\">U_y(\\theta)=I\\cos\\tfrac\\theta2-i\\sigma_y\\sin\\tfrac\\theta2.</span><p>Two turns of <span class=\"fl-inline\">\\pi</span> give <span class=\"fl-inline\">(-i\\sigma_y)^2=-I</span> on a single spinor, though the physical apparatus returns to its starting direction.</p>",
   "other": {
    "A": "<p>The apparatus rotates through the full physical angle; the half-angle belongs to spinor representation theory.</p>",
    "B": "<p>Probabilities are squared amplitudes but do not require dividing every geometric angle by two.</p>",
-   "D": "<p>The proton's existence does not explain the spinor half-angle.</p>"
+   "D": "<p>The half-angle follows from the spin generator even for an isolated spin with no hyperfine interaction.</p>"
   }
  },
  "MCQ-21": {
@@ -402,7 +402,7 @@ Feynman.add('3-12', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 14,
-  "why": "<p>A ratio of minus one gives equal opposite coefficients, which is exactly the normalized antisymmetric singlet after scaling. Independent check: Insert ratio minus one into the normalized two-component vector and compare with the singlet definition.</p>",
+  "why": "<p>At <span class=\"fl-inline\">C_3/C_2=-1</span>, choose <span class=\"fl-inline\">C_2=1/\\sqrt2</span>. This gives</p><span class=\"fl-display\">|s\\rangle=\\frac{|+-\\rangle-|-+\\rangle}{\\sqrt2}.</span><p>Exchanging the spin slots multiplies the ket by <span class=\"fl-inline\">-1</span>. Its overlap with the symmetric zero-projection triplet vanishes.</p>",
   "other": {
    "A": "<p>Ratio minus one produces the antisymmetric combination, not the plus-sign triplet.</p>",
    "C": "<p>A parallel product has total projection plus or minus one, outside the mixed block.</p>",
@@ -412,7 +412,7 @@ Feynman.add('3-12', 'answers', {
  "MCQ-42": {
   "answer": "A",
   "page": 15,
-  "why": "<p>A rapid parameter change can project an evolving state onto more than one instantaneous eigenbranch. Independent check: Solve time-dependent evolution across the changing basis; a nonzero off-branch projection signals transfer.</p>",
+  "why": "<p>In the sudden limit the state scarcely changes during the sweep. Suppose the new upper ket is <span class=\"fl-inline\">\\cos\\alpha\\,|u\\rangle+\\sin\\alpha\\,|l\\rangle</span> in the old eigenbasis. For a system initially in <span class=\"fl-inline\">|u\\rangle</span>,</p><span class=\"fl-display\">P_{\\rm upper}=\\cos^2\\alpha,\\quad P_{\\rm lower}=\\sin^2\\alpha.</span><p>At <span class=\"fl-inline\">\\alpha=\\pi/4</span> both branches receive half the probability.</p>",
   "other": {
    "B": "<p>A rapid sweep is the opposite of the slow change required for guaranteed adiabatic following.</p>",
    "C": "<p>Unitary time evolution conserves total probability even when branches exchange population.</p>",
@@ -422,27 +422,27 @@ Feynman.add('3-12', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Each antiparallel product has electron-plus-proton z projection zero, so every superposition within their span has zero total expectation. Independent check: Apply the sum of electron and proton z operators to both basis kets and obtain zero.</p>",
+  "why": "<p>Each product ket carries opposite electron and proton projections. Hence <span class=\"fl-inline\">J_z=S_{ez}+S_{pz}</span> obeys</p><span class=\"fl-display\">J_z|+-\\rangle=J_z|-+\\rangle=0.</span><p>Linearity gives zero for every superposition in their span. Both the mean and the variance of total <span class=\"fl-inline\">J_z</span> vanish.</p>",
   "other": {
    "A": "<p>Every basis ket in this subspace has total z projection zero, so the result cannot be one.</p>",
-   "B": "<p><i>|C<sub>2</sub>|<sup>2</sup> |C<sub>2</sub>|<sup>2</sup></i> is one component probability, not the conserved total projection.</p>",
-   "D": "<p>The expectation is well defined for every normalized ket in the subspace.</p>"
+   "B": "<p>The weight of the first product state is a probability. Its total projection is already zero.</p>",
+   "D": "<p>Neither ket has a nonzero matrix element of <span class=\"fl-inline\">J_z</span> to the other, so the relative phase cannot contribute.</p>"
   }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 15,
-  "why": "<p>A one-dimensional invariant state carries the scalar, total-spin-zero representation. Independent check: Apply any common rotation to the singlet and verify that only its unit determinant factor remains.</p>",
+  "why": "<p>Acting with <span class=\"fl-inline\">U</span> on both slots of the antisymmetric pair gives</p><span class=\"fl-display\">(U\\otimes U)|s\\rangle=(\\det U)|s\\rangle.</span><p>The terms with identical spins cancel and the cross terms give the determinant. For any spin rotation <span class=\"fl-inline\">\\det U=1</span>, so the singlet transforms as a scalar.</p>",
   "other": {
    "A": "<p>Spin two would require five magnetic projections, not one singlet component.</p>",
-   "B": "<p>A representation concerns a normalized ray space, not an unnormalized vector rule.</p>",
-   "D": "<p>The dimension of the singlet sector does not depend on magnetic field.</p>"
+   "B": "<p>A vector needs three components, which are supplied by the triplet.</p>",
+   "D": "<p>Spin one half has two magnetic projections. The singlet has only one.</p>"
   }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Products of two half-angle coefficients reduce by trigonometric identities to full-angle spin-one matrix elements. Independent check: Use the double-angle identities on the products of constituent coefficients.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span> for a common <span class=\"fl-inline\">y</span> rotation. The two paths back to the symmetric <span class=\"fl-inline\">m=0</span> ket give</p><span class=\"fl-display\">d^1_{00}=c^2-s^2=\\cos\\theta.</span><p>The minus sign comes from the product of the two off-diagonal spinor entries.</p>",
   "other": {
    "B": "<p>The triplet matrix is derived from, not independent of, the constituent rotations.</p>",
    "C": "<p>Trigonometric products generate full angles without any unit conversion.</p>",
