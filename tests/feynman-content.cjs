@@ -111,6 +111,8 @@ function inspect(value, where) {
     // have already been removed with the KaTeX spans above.
     assert.doesNotMatch(expression, /\(\d+\)\/\(\d+\)|\+·s\b|\(d[A-Za-z]?\)\/\(d[tω]\)/,
       where + ' flattened fraction, series or derivative');
+    // Imported angle brackets became mean(...) even for transition matrix elements.
+    assert.doesNotMatch(math, /mean\(/, where + ' flattened average or matrix element');
     // Distinguish products of mechanical units from comma-separated coordinates.
     assert.doesNotMatch(expression, /(?:\d|\))\s+(?:rad,s|kg,m|N,m)\b|\bm<sup>2<\/sup>,s<sup>|^N,m\/\(kg,m/,
       where + ' comma in a unit product');
