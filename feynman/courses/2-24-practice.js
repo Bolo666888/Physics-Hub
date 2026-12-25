@@ -681,31 +681,36 @@ Feynman.add('2-24', 'practice', {
    "id": "FRQ-12",
    "page": 17,
    "title": "Standing-wave spacing",
-   "prompt": "<p>A slotted-line probe records consecutive maxima of one sampled component.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>At one frequency a probe records consecutive maxima of a single electric component in a uniform lossless guide.</p><p><b>(a) (3 points)</b> Set a position origin and write the incident and reflected fields.</p><p><b>(b) (3 points)</b> Derive the spacing of adjacent maxima.</p><p><b>(c) (3 points)</b> Infer <span class=\"fl-inline\">\\lambda_g</span> and <span class=\"fl-inline\">\\beta</span> from a measured spacing of <span class=\"fl-inline\">18\\,\\mathrm{mm}</span>.</p><p><b>(d) (3 points)</b> Change only the phase of the reflection coefficient. Which features of the scan move?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Standing-wave ratio",
-   "prompt": "<p>Measured maximum and minimum field magnitudes are known.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A single-mode scan finds maximum and minimum electric amplitudes of <span class=\"fl-inline\">6.0</span> and <span class=\"fl-inline\">2.0\\,\\mathrm{V/m}</span>. Assume a passive load and negligible propagation loss.</p><p><b>(a) (3 points)</b> Relate the extrema to incident and reflected amplitudes.</p><p><b>(b) (3 points)</b> Derive the reflection magnitude from the standing-wave ratio.</p><p><b>(c) (3 points)</b> Compute both the reflection magnitude and the fraction of incident power reflected.</p><p><b>(d) (3 points)</b> Explain how a calibrated position measurement supplies the missing phase.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Probe orientation",
-   "prompt": "<p>An electric probe is rotated at a fixed guide location.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A short electric probe rotates at a fixed position in a guide with a locally linearly polarized mode.</p><p><b>(a) (3 points)</b> Define the angle between probe and field.</p><p><b>(b) (3 points)</b> Derive the voltage response and the corresponding power dependence for a fixed load.</p><p><b>(c) (3 points)</b> Compare parallel, oblique and perpendicular readings.</p><p><b>(d) (3 points)</b> Substitute a small magnetic loop. How should it be oriented?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Iris discontinuity",
-   "prompt": "<p>A thin conducting iris partially blocks a guide aperture.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A thin conducting iris partially blocks a guide operating in a single propagating mode. The metal is ideal.</p><p><b>(a) (3 points)</b> Explain which fields are needed near the aperture.</p><p><b>(b) (3 points)</b> Model the iris as a shunt susceptance <span class=\"fl-inline\">iB</span> on a line of real admittance <span class=\"fl-inline\">Y_0</span>. Derive the reflection coefficient.</p><p><b>(c) (3 points)</b> Show how nonzero reflection is compatible with zero absorption.</p><p><b>(d) (3 points)</b> Change the aperture and predict what may happen in a filter made from several irises.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Quarter-wave transformer",
-   "prompt": "<p>Two guide or line impedances are joined through a lossless quarter-wave section.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>Two lines with real positive impedances <span class=\"fl-inline\">Z_1</span> and <span class=\"fl-inline\">Z_L</span> are joined through a lossless section of impedance <span class=\"fl-inline\">Z_t</span> and length <span class=\"fl-inline\">\\lambda_g/4</span> at the design frequency.</p><p><b>(a) (3 points)</b> Specify the phase length and output termination.</p><p><b>(b) (3 points)</b> Derive the input impedance.</p><p><b>(c) (3 points)</b> Match a <span class=\"fl-inline\">50\\,\\Omega</span> line to a <span class=\"fl-inline\">200\\,\\Omega</span> load.</p><p><b>(d) (3 points)</b> Move away from the design frequency. Explain the bandwidth limitation.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
