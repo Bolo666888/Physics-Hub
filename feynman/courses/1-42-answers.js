@@ -302,52 +302,102 @@ Feynman.add('1-42', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 21,
-  "why": "<p>A catalyst lowers an alternative barrier for both directions and is regenerated, so it accelerates equilibration without changing ideal equilibrium composition.</p>"
+  "why": "<p>A catalyst can offer a path with lower barriers and is regenerated in the cycle. With unchanged endpoint free energies the equilibrium constant stays fixed. For example, multiplying both elementary rate coefficients by ten changes the fluxes while leaving <span class=\"fl-inline\">k_f/k_r</span> unchanged.</p>",
+  "other": {
+   "B": "<p>Raising only the forward coefficient would change <span class=\"fl-inline\">k_f/k_r</span> and violate equilibrium balance for the same endpoints.</p>",
+   "C": "<p>A regenerated catalyst cannot act as a perpetual heat source. The net reaction supplies or absorbs energy according to the endpoints.</p>",
+   "D": "<p>A different intermediate can change a barrier even though the initial and final chemical states are the same.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "D",
   "page": 21,
-  "why": "<p>Two incoming particles generally cannot become one bound product while satisfying both energy and momentum conservation unless another channel participates.</p>"
+  "why": "<p>Consider the center-of-mass frame. A single final molecule must have zero momentum there, so it cannot dispose of the released binding energy as translational motion. A third body or an emitted photon can carry energy away while the product recoils.</p>",
+  "other": {
+   "A": "<p>The extra participant lets energy be conserved during stabilization.</p>",
+   "B": "<p>A lower-energy bound product still releases energy. The third body provides a place for that energy to go.</p>",
+   "C": "<p>Momentum transferred to the third body changes its own motion and must be included in the balance.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Equating the two rates leaves common kinetic factors out of the ratio even though they affect the time scale.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">M</span> be the third body with positive number density <span class=\"fl-inline\">n_M</span>. At equilibrium,</p><span class=\"fl-display\">k_f n_A n_B n_M=k_r n_{AB} n_M.</span><p>Divide by <span class=\"fl-inline\">n_M</span> and solve for <span class=\"fl-inline\">n_{AB}/(n_A n_B)=k_f/k_r</span>. The relaxation time can still depend on <span class=\"fl-inline\">n_M</span>.</p>",
+  "other": {
+   "A": "<p>Cancellation of equal factors leaves a finite ratio when both rate coefficients are positive.</p>",
+   "C": "<p>The common density appears in a quotient of the two rates. Equal powers subtract in the exponent.</p>",
+   "D": "<p>Multiplying two equal rates by the same factor preserves their equality.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Taking the logarithm converts the exponential into a straight inverse-temperature term.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">k_r</span> for the rate coefficient and <span class=\"fl-inline\">k</span> for Boltzmann’s constant. Taking a logarithm in fixed reference units gives</p><span class=\"fl-display\">\\ln\\frac{k_r}{k_*}=\\ln\\frac{A}{k_*}-\\frac{E_a}{k}\\frac1T.</span><p>The slope has units of kelvin and is negative for <span class=\"fl-inline\">E_a&gt;0</span>.</p>",
+  "other": {
+   "A": "<p>As <span class=\"fl-inline\">1/T</span> increases, the sample cools and the rate falls. The slope must be negative.</p>",
+   "B": "<p>Inverting the energy scale gives inverse temperature units. The axis <span class=\"fl-inline\">1/T</span> already carries those units.</p>",
+   "D": "<p>The constant prefactor determines the intercept after taking the logarithm.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 23,
-  "why": "<p>A single constant barrier and simple prefactor produce approximate linearity; systematic curvature flags model change.</p>"
+  "why": "<p>A single fixed barrier with a constant prefactor makes <span class=\"fl-inline\">\\ln k_r</span> linear in <span class=\"fl-inline\">1/T</span>. For parallel pathways, <span class=\"fl-inline\">k_r=k_1+k_2</span>, and the logarithm of that sum can change slope as the faster pathway changes. A temperature-dependent prefactor can also cause curvature.</p>",
+  "other": {
+   "A": "<p>Curvature can arise with energy conserved in each pathway. It tests the simple rate law.</p>",
+   "B": "<p>A temperature-independent rate would give a horizontal straight line.</p>",
+   "D": "<p>A logarithm of a rate relative to a fixed reference is well defined. Curvature then carries information about the model.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 24,
-  "why": "<p>The same microscopic pathway can be traversed in reverse; equilibrium thermodynamics constrains the ratio of opposing rates.</p>"
+  "why": "<p>For a shared transition state, lowering its energy by <span class=\"fl-inline\">\\delta</span> lowers both activation energies by <span class=\"fl-inline\">\\delta</span>. Their difference remains the reaction energy. A reversible catalytic path thus accelerates access to both endpoints while respecting detailed balance.</p>",
+  "other": {
+   "B": "<p>The microscopic path is reversible. Eliminating the reverse rate would destroy the equilibrium balance.</p>",
+   "C": "<p>The reverse barrier is measured from a fixed product energy to the same lowered transition state, so it also decreases.</p>",
+   "D": "<p>The endpoint equilibrium ratio remains fixed. Faster exchange need not reduce the product fraction.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Activation barriers determine approach time, while endpoint free-energy information determines equilibrium composition.</p>"
+  "why": "<p>At fixed temperature the equilibrium relation constrains the composition. For an idealized association,</p><span class=\"fl-display\">n_{AB}=K_{\\rm assoc}(T)n_A n_B.</span><p>The equilibrium constant contains endpoint free-energy and state-count information. Conserved amounts then determine how much of each species can be present.</p>",
+  "other": {
+   "A": "<p>At equilibrium the mean populations are stationary even as the observation time grows.</p>",
+   "B": "<p>A forward barrier tells how readily a path is entered. The reverse path and endpoint statistics also matter for the balance.</p>",
+   "D": "<p>A catalyst can change the approach time without changing the thermodynamic equilibrium constant.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Thermodynamic favorability does not guarantee rapid kinetics; diamonds and many metastable materials illustrate the separation.</p>"
+  "why": "<p>For a simple reversible conversion take <span class=\"fl-inline\">k_f=10^{-9}\\,\\mathrm{s^{-1}}</span> and <span class=\"fl-inline\">k_r=10^{-12}\\,\\mathrm{s^{-1}}</span>. The equilibrium product-to-reactant ratio is <span class=\"fl-inline\">10^3</span>, but the relaxation time is</p><span class=\"fl-display\">\\frac1{k_f+k_r}\\simeq10^9\\,\\mathrm s.</span><p>The reaction can look static over an ordinary laboratory run.</p>",
+  "other": {
+   "A": "<p>A small forward coefficient can still be much larger than the reverse coefficient.</p>",
+   "C": "<p>For this conversion the equilibrium constant is the ratio of two rate coefficients. A single coefficient has units of inverse time.</p>",
+   "D": "<p>Rare crossing of a high barrier is fully compatible with energy conservation.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Absorption requires an atom in the lower state and resonant radiation, so both population and spectral intensity enter.</p>"
+  "why": "<p>A lower-state atom absorbs at rate <span class=\"fl-inline\">B_{nm}I(\\omega)</span>. Multiplying by the number of available absorbers gives</p><span class=\"fl-display\">R_{n\\to m}=N_n B_{nm}I(\\omega).</span><p>The rate vanishes if either the lower state or the resonant radiation is absent.</p>",
+  "other": {
+   "A": "<p>This describes spontaneous downward transitions from the populated upper level.</p>",
+   "C": "<p>Increasing resonant intensity increases the absorption rate at fixed population. An inverse dependence would diverge in darkness.</p>",
+   "D": "<p><span class=\"fl-inline\">A_{mn}</span> is a rate per excited atom for spontaneous emission. It contains no information about incident intensity or the number of absorbers.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The Einstein A term remains when spectral intensity is zero; the stimulated B term is proportional to existing radiation.</p>"
+  "why": "<p>For a fixed upper population <span class=\"fl-inline\">N_m</span> the two emission rates are</p><span class=\"fl-display\">R_{\\rm sp}=N_m A_{mn},\\qquad R_{\\rm st}=N_m B_{mn}I.</span><p>Setting the resonant intensity <span class=\"fl-inline\">I</span> to zero leaves the spontaneous term.</p>",
+  "other": {
+   "B": "<p>For independent emitters the spontaneous rate per excited atom is <span class=\"fl-inline\">A_{mn}</span>. The total consequently increases with the number of emitters.</p>",
+   "C": "<p>Both emission mechanisms lower the atomic energy. Absorption raises it.</p>",
+   "D": "<p>The emitted photon carries the level difference, <span class=\"fl-inline\">E_m-E_n=\\hbar\\omega</span>, whether the process is spontaneous or stimulated.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "B",

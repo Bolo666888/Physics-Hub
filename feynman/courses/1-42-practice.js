@@ -365,44 +365,48 @@ Feynman.add('1-42', 'practice', {
    "page": 10,
    "prompt": "<p>An ideal catalyst in a closed system changes</p>",
    "choices": [
-    "the pathway and reaction rates but not the equilibrium endpoint energy difference.",
-    "Boltzmann's constant.",
-    "the conservation of energy.",
-    "the fundamental energy difference between the same reactants and products."
-   ]
+    "The pathway and reaction rates while preserving the equilibrium constant.",
+    "The equilibrium constant by accelerating only the forward reaction.",
+    "The energy balance by supplying heat on every completed cycle.",
+    "The fundamental energy difference between the same reactants and products."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 10,
    "prompt": "<p>A third body can be necessary in association because it can</p>",
    "choices": [
-    "abolish energy conservation.",
-    "remove the need for collisions.",
-    "make both reactants massless.",
+    "Violate energy conservation during the collision.",
+    "Prevent the binding energy from being released.",
+    "Remove all center-of-mass momentum without recoiling.",
     "carry away energy and momentum that one stable product cannot accommodate alone."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>If the same third-body density multiplies forward and reverse elementary rates, it</p>",
+   "prompt": "<p>If a positive third-body density multiplies both forward and reverse elementary rates to the same power, what happens to it in the equilibrium relation?</p>",
    "choices": [
-    "must make the equilibrium constant zero.",
-    "cancels from the equilibrium concentration ratio.",
-    "appears squared in the endpoint energy.",
-    "prevents equilibrium at every density."
-   ]
+    "It forces the equilibrium constant to zero.",
+    "It cancels from the concentration ratio.",
+    "It appears squared in the equilibrium constant.",
+    "It prevents both rates from being equal."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>For <i>k=A</i><span class=\"fl-inline\">e^{-E_a /(kT)}</span>, a plot of <i>ln k</i> versus <i>1/T</i> has slope</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">k_r=Ae^{-E_a/(kT)}</span> with constant <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">E_a&gt;0</span>, what is the slope of <span class=\"fl-inline\">\\ln(k_r/k_*)</span> against <span class=\"fl-inline\">1/T</span> for fixed reference <span class=\"fl-inline\">k_*</span>?</p>",
    "choices": [
-    "<i>+E<sub>a</sub>k</i>.",
-    "<i>-k/E<sub>a</sub></i>.",
-    "<i>-E<sub>a</sub>/k</i>.",
-    "<i>A/E<sub>a</sub></i> independent of the exponent."
-   ]
+    "<span class=\"fl-inline\">+E_a k</span>",
+    "<span class=\"fl-inline\">-k/E_a</span>",
+    "<span class=\"fl-inline\">-E_a/k</span>",
+    "<span class=\"fl-inline\">A/E_a</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
@@ -413,29 +417,32 @@ Feynman.add('1-42', 'practice', {
     "that all rates are temperature independent.",
     "a changing prefactor, barrier, or dominant mechanism.",
     "that logarithms cannot be used in physics."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>A catalyst that lowers the forward barrier for a reversible reaction must, consistently,</p>",
+   "prompt": "<p>A catalyst supplies a lower transition state along a reversible path without changing the endpoint energies. What must the same path do in reverse?</p>",
    "choices": [
-    "also provide a corresponding lower route for the reverse reaction.",
-    "make the reverse reaction impossible.",
-    "change only Boltzmann's constant.",
-    "destroy the products at equilibrium."
-   ]
+    "Lower the reverse barrier by the same energy.",
+    "Make the reverse reaction impossible.",
+    "Raise the reverse barrier by the same energy.",
+    "Eliminate all product molecules at equilibrium."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Which quantity chiefly determines how far a closed reaction proceeds at equilibrium?</p>",
+   "prompt": "<p>With temperature, volume and conserved amounts fixed, which information determines the equilibrium extent of a closed reaction?</p>",
    "choices": [
-    "Only how long the experimenter watches, even after equilibrium.",
-    "Only the height of the fastest activation barrier.",
+    "The observation time after equilibrium has been reached.",
+    "The smallest forward activation barrier alone.",
     "The thermodynamic difference and state-counting factors between reactants and products.",
-    "The color of a catalyst."
-   ]
+    "The concentration of an ideal catalyst alone."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
@@ -446,18 +453,20 @@ Feynman.add('1-42', 'practice', {
     "It may have a strongly product-favored equilibrium but an activation barrier that makes approach imperceptibly slow.",
     "Its equilibrium constant must equal its forward rate constant.",
     "It cannot conserve energy."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>Einstein's absorption rate from lower level <i>n</i> is proportional to</p>",
+   "prompt": "<p>For a lower level <span class=\"fl-inline\">n</span> and an upper level <span class=\"fl-inline\">m</span>, which expression gives the total absorption rate in Einstein’s model?</p>",
    "choices": [
-    "<i>N<sub>m</sub>A<sub>mn</sub></i> only.",
-    "<i>N<sub>n</sub>B<sub>nm</sub>I(ω)</i>.",
-    "<i>N<sub>n</sub>/I(ω)</i>.",
-    "<i>A<sub>mn</sub></i> with no lower population."
-   ]
+    "<span class=\"fl-inline\">N_m A_{mn}</span>",
+    "<span class=\"fl-inline\">N_n B_{nm} I(\\omega)</span>",
+    "<span class=\"fl-inline\">N_n/I(\\omega)</span>",
+    "<span class=\"fl-inline\">A_{mn}</span> alone"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
@@ -468,7 +477,8 @@ Feynman.add('1-42', 'practice', {
     "is inversely proportional to upper population.",
     "always raises the atom to a higher level.",
     "has no associated photon energy."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
