@@ -363,68 +363,74 @@ Feynman.add('2-21', 'practice', {
   {
    "id": "MCQ-31",
    "page": 13,
-   "prompt": "<p>Which statement best captures magnetic field of the oscillating dipole?</p>",
+   "prompt": "<p>Why does the magnetic field of an oscillating electric dipole include both an induction term and a radiation term when <span class=\"fl-inline\">\\mathbf A\\propto\\dot{\\mathbf p}(t-r/c)/r</span>?</p>",
    "choices": [
-    "Curling the dipole vector potential yields an induction term from inverse-distance geometry and a radiation term from retarded-time variation.",
-    "The acceleration correction makes the near field more retarded than a delayed Biot-Savart law.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "The curl differentiates both <span class=\"fl-inline\">1/r</span> and the delayed dipole derivative",
+    "The curl acts only on <span class=\"fl-inline\">1/r</span> and the radiation term comes from <span class=\"fl-inline\">\\nabla\\phi</span>",
+    "One time derivative of <span class=\"fl-inline\">\\mathbf A</span> directly gives the full magnetic field",
+    "A delayed inverse-square current field alone has both radial powers"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 13,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about magnetic field of the oscillating dipole?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\tau=r/c</span> short compared with the source time scale, what is <span class=\"fl-inline\">\\dot{\\mathbf p}(t-\\tau)+\\tau\\ddot{\\mathbf p}(t-\\tau)</span> through first order?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Expand the retarded dipole derivative for small r and show cancellation of the first-order delay by the acceleration correction.",
-    "Ignore the restriction that the formula assumes a compact, slowly moving electric dipole and excludes higher multipoles.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">\\dot{\\mathbf p}(t)-\\tau\\ddot{\\mathbf p}(t)</span>",
+    "<span class=\"fl-inline\">\\dot{\\mathbf p}(t)+O(\\tau^2)</span>",
+    "<span class=\"fl-inline\">\\dot{\\mathbf p}(t)+2\\tau\\ddot{\\mathbf p}(t)</span>",
+    "<span class=\"fl-inline\">\\dot{\\mathbf p}(t)-2\\tau\\ddot{\\mathbf p}(t)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 14,
-   "prompt": "<p>Which statement best captures electric radiation field and angular pattern?</p>",
+   "prompt": "<p>Far from an oscillating electric dipole, which statement describes the leading wave for a direction with nonzero radiation?</p>",
    "choices": [
-    "The far electric field is radial because radiation spreads along radial rays.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior.",
-    "The far electric field is proportional to the double-cross component n cross n cross retarded dipole acceleration, is transverse to n, and obeys the traveling-wave relation with the magnetic field."
-   ]
+    "<span class=\"fl-inline\">\\mathbf E</span> is radial and <span class=\"fl-inline\">\\mathbf B</span> is transverse",
+    "<span class=\"fl-inline\">\\mathbf E</span> follows the full <span class=\"fl-inline\">\\ddot{\\mathbf p}</span> at every angle",
+    "Both fields are transverse with <span class=\"fl-inline\">\\mathbf B=\\mathbf E\\times\\mathbf n/c</span>",
+    "<span class=\"fl-inline\">\\mathbf E</span> follows <span class=\"fl-inline\">-\\ddot{\\mathbf p}_\\perp</span> and <span class=\"fl-inline\">\\mathbf B=\\mathbf n\\times\\mathbf E/c</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 14,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about electric radiation field and angular pattern?</p>",
+   "prompt": "<p>A dipole has <span class=\"fl-inline\">\\ddot{\\mathbf p}</span> along <span class=\"fl-inline\">+z</span> at emission. Compare an axial far detector with one on the <span class=\"fl-inline\">+x</span> axis. Which prediction for the leading wave is correct?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Evaluate the double cross product on axis and broadside, and verify electric-to-magnetic magnitude ratio c.",
-    "Ignore the restriction that this is the leading far-zone dipole term; close fields and relativistic corrections require additional terms.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "Axial maximum, broadside zero",
+    "Axial zero, broadside <span class=\"fl-inline\">\\mathbf E</span> along <span class=\"fl-inline\">-z</span> and <span class=\"fl-inline\">\\mathbf B</span> along <span class=\"fl-inline\">+y</span> with <span class=\"fl-inline\">E/B=c</span>",
+    "Axial zero, broadside <span class=\"fl-inline\">\\mathbf E</span> along <span class=\"fl-inline\">-z</span> and <span class=\"fl-inline\">\\mathbf B</span> along <span class=\"fl-inline\">-y</span> with <span class=\"fl-inline\">E/B=c</span>",
+    "Axial zero, broadside <span class=\"fl-inline\">\\mathbf E</span> along <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">\\mathbf B</span> along <span class=\"fl-inline\">+y</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 14,
-   "prompt": "<p>Which statement best captures retarded integration slices for a moving point charge?</p>",
+   "prompt": "<p>Why does the retarded potential of a moving point charge retain a factor <span class=\"fl-inline\">1/(1-\\mathbf n\\cdot\\boldsymbol\\beta)</span> even when its spatial size tends to zero?</p>",
    "choices": [
-    "Shrinking the charge distribution to a point removes every effect of its motion from the source integral.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "A moving charge crosses successive retarded integration slices, changing the effective sampled length and producing a velocity-dependent Jacobian.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "Its total charge grows with speed",
+    "Ordinary length contraction multiplies all sightlines by the same factor",
+    "The retarded integration samples a moving source, so converting the time variable introduces a Jacobian",
+    "The observer measures the propagation speed as <span class=\"fl-inline\">c-\\mathbf n\\cdot\\mathbf v</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 14,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about retarded integration slices for a moving point charge?</p>",
+   "prompt": "<p>A narrow charge distribution moves directly toward a distant detector at <span class=\"fl-inline\">0.6c</span>. What is <span class=\"fl-inline\">dt_r/dt</span>, the ratio of source-time interval to arrival-time interval?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that the charge must move subluminally; direction enters through the radial velocity component at the retarded event.",
-    "For motion directly toward the observer, derive the sampled-length ratio as one divided by one minus speed over c.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">0.4</span>",
+    "<span class=\"fl-inline\">0.625</span>",
+    "<span class=\"fl-inline\">2.5</span>",
+    "<span class=\"fl-inline\">1.25</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",

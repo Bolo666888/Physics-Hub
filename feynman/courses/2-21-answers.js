@@ -302,61 +302,61 @@ Feynman.add('2-21', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 29,
-  "why": "<p>The curl differentiates both one over radius and the delayed dipole derivative. The first contribution resembles the Biot-Savart field of instantaneous current after near-zone cancellation; the second is proportional to dipole acceleration and falls as one over radius. The cross product forces magnetic field around the dipole-motion axis and perpendicular to the radial direction. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf B=\\frac{[\\dot{\\mathbf p}+(r/c)\\ddot{\\mathbf p}]_{t-r/c}\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>Expand the retarded dipole derivative for small r and show cancellation of the first-order delay by the acceleration correction.</p>",
+  "why": "<p>In the curl of <span class=\"fl-inline\">\\mathbf A=\\mu_0\\dot{\\mathbf p}(t-r/c)/(4\\pi r)</span>, the gradient of <span class=\"fl-inline\">1/r</span> gives <span class=\"fl-inline\">-\\mathbf n/r^2</span>. The gradient of the retarded time is <span class=\"fl-inline\">-\\mathbf n/c</span>, which brings in the second derivative of the dipole moment.</p><span class=\"fl-display\">\\mathbf B=\\frac{[\\dot{\\mathbf p}+(r/c)\\ddot{\\mathbf p}]_{t-r/c}\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>The first contribution scales as <span class=\"fl-inline\">1/r^2</span> and the second as <span class=\"fl-inline\">1/r</span>. Both magnetic contributions are perpendicular to the radius.</p>",
   "other": {
-   "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "B": "<p>A scalar gradient has vanishing curl and contributes to the electric field. The magnetic radiation term comes from the delayed numerator of <span class=\"fl-inline\">\\mathbf A</span>.</p>",
+   "C": "<p>A time derivative of <span class=\"fl-inline\">\\mathbf A</span> has electric-field units. The magnetic field is a spatial curl.</p>",
+   "D": "<p>A time shift changes the phase at fixed radius. The extra inverse-distance amplitude comes from differentiating that phase spatially.</p>"
   }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 30,
-  "why": "<p>The cross product forces magnetic field around the dipole-motion axis and perpendicular to the radial direction. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf B=\\frac{[\\dot{\\mathbf p}+(r/c)\\ddot{\\mathbf p}]_{t-r/c}\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>Curling the dipole vector potential yields an induction term from inverse-distance geometry and a radiation term from retarded-time variation.</p>",
+  "why": "<p>Set <span class=\"fl-inline\">\\tau=r/c</span> in the retarded combination in the magnetic field.</p><span class=\"fl-display\">\\mathbf B=\\frac{[\\dot{\\mathbf p}+(r/c)\\ddot{\\mathbf p}]_{t-r/c}\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>Expanding about the observation time gives <span class=\"fl-inline\">\\dot{\\mathbf p}(t-\\tau)=\\dot{\\mathbf p}(t)-\\tau\\ddot{\\mathbf p}(t)+O(\\tau^2)</span>. The explicit acceleration term contributes <span class=\"fl-inline\">+\\tau\\ddot{\\mathbf p}(t)+O(\\tau^2)</span>. These cancel at first order. For a smooth source the next correction is <span class=\"fl-inline\">-\\tfrac12\\tau^2\\mathbf p^{(3)}(t)</span>.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>This keeps the delayed derivative alone, dropping the explicit acceleration correction of the same order.</p>",
+   "C": "<p>A delay subtracts the first-order Taylor term. Adding that term twice would correspond to advancing the derivative instead.</p>",
+   "D": "<p>The explicit correction enters with a positive sign and cancels the negative first-order delay.</p>"
   }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 31,
-  "why": "<p>The double cross product removes the radial acceleration component. At fixed direction the numerator contains two powers of r, leaving one-over-radius amplitude. Electric, magnetic, and radial directions form a mutually perpendicular triad. Dipole radiation has sine angular amplitude and sine-squared intensity, with no leading radiation on the dipole axis. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac{[\\ddot{\\mathbf p}(t-r/c)\\times\\mathbf r]\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>Evaluate the double cross product on axis and broadside, and verify electric-to-magnetic magnitude ratio c.</p>",
+  "why": "<p>Set <span class=\"fl-inline\">\\mathbf r=r\\mathbf n</span>. The two factors of <span class=\"fl-inline\">\\mathbf r</span> in the numerator cancel two powers of <span class=\"fl-inline\">r</span> in the denominator.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac{[\\ddot{\\mathbf p}(t-r/c)\\times\\mathbf r]\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>The remaining vector is <span class=\"fl-inline\">\\mathbf n(\\mathbf n\\cdot\\ddot{\\mathbf p})-\\ddot{\\mathbf p}</span>. Its dot product with <span class=\"fl-inline\">\\mathbf n</span> vanishes, and <span class=\"fl-inline\">\\mathbf B_{\\rm rad}=\\mathbf n\\times\\mathbf E_{\\rm rad}/c</span> gives outward energy flow.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "C": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>The energy flux is radial. The double cross product makes the leading electric field perpendicular to that direction.</p>",
+   "B": "<p>The component of <span class=\"fl-inline\">\\ddot{\\mathbf p}</span> parallel to the radius drops out, and the transverse component enters with the opposite sign.</p>",
+   "C": "<p>Reversing the cross product makes <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> point inward, describing the wrong propagation direction.</p>"
   }
  },
  "MCQ-34": {
   "answer": "B",
   "page": 32,
-  "why": "<p>Dipole radiation has sine angular amplitude and sine-squared intensity, with no leading radiation on the dipole axis. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac{[\\ddot{\\mathbf p}(t-r/c)\\times\\mathbf r]\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>The far electric field is proportional to the double-cross component n cross n cross retarded dipole acceleration, is transverse to n, and obeys the traveling-wave relation with the magnetic field.</p>",
+  "why": "<p>Take <span class=\"fl-inline\">\\ddot{\\mathbf p}=a\\,\\hat{\\mathbf z}</span> at emission with <span class=\"fl-inline\">a&gt;0</span>. The two cross products vanish for <span class=\"fl-inline\">\\mathbf r</span> along <span class=\"fl-inline\">z</span>. They give <span class=\"fl-inline\">-ar^2\\hat{\\mathbf z}</span> for <span class=\"fl-inline\">\\mathbf r</span> along <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac{[\\ddot{\\mathbf p}(t-r/c)\\times\\mathbf r]\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>At the broadside detector <span class=\"fl-inline\">\\hat{\\mathbf x}\\times(-\\hat{\\mathbf z})=\\hat{\\mathbf y}</span>, so the magnetic field points along <span class=\"fl-inline\">+y</span> and has magnitude <span class=\"fl-inline\">E/c</span>.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>The double cross product removes the axial component. The amplitude follows <span class=\"fl-inline\">|\\sin\\theta|</span>.</p>",
+   "C": "<p>With both signs negative, the Poynting vector would point along <span class=\"fl-inline\">-x</span> at a detector receiving an outgoing wave.</p>",
+   "D": "<p>A wave traveling in the <span class=\"fl-inline\">+x</span> direction cannot have a longitudinal leading electric field in vacuum.</p>"
   }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 32,
-  "why": "<p>Each spatial element in the potential integral is evaluated at a slightly different time. Differentiating the implicit light-cone relation at a fixed observation point shows that a source-time interval maps to an observation-time interval multiplied by kappa. If the charge moves toward the observer, n dot beta is positive, kappa is smaller than one, and more retarded slices intersect the distribution than a simultaneous snapshot would suggest. The integral samples a tilted sheet through spacetime, not the charge contained on one ordinary time slice. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">t=t_r+\\frac{R(t_r)}c,\\quad\\frac{dt}{dt_r}=1-\\mathbf n\\cdot \\boldsymbol\\beta =\\kappa,\\quad\\frac{dt_r}{dt}=\\frac1\\kappa</span><p>For motion directly toward the observer, derive the sampled-length ratio as one divided by one minus speed over c.</p>",
+  "why": "<p>For a moving charge the light path changes while successive source elements are sampled. Differentiating the arrival time uses <span class=\"fl-inline\">dR/dt_r=-\\mathbf n\\cdot\\mathbf v(t_r)</span>, with <span class=\"fl-inline\">\\mathbf n</span> pointing from the source to the observer.</p><span class=\"fl-display\">t=t_r+\\frac{R(t_r)}c,\\quad\\frac{dt}{dt_r}=1-\\mathbf n\\cdot \\boldsymbol\\beta =\\kappa,\\quad\\frac{dt_r}{dt}=\\frac1\\kappa</span><p>The inverse Jacobian <span class=\"fl-inline\">1/\\kappa</span> remains when the source shrinks to a point. It measures how a source-time interval maps to an arrival-time interval.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>The total charge is unchanged. The factor depends on the viewing direction as well as on speed.</p>",
+   "B": "<p>Length contraction alone cannot explain opposite changes for approach and recession at equal speeds.</p>",
+   "D": "<p>Light still travels at <span class=\"fl-inline\">c</span> in vacuum. The variable path length changes the spacing of arrival times.</p>"
   }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 33,
-  "why": "<p>The integral samples a tilted sheet through spacetime, not the charge contained on one ordinary time slice. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">t=t_r+\\frac{R(t_r)}c,\\quad\\frac{dt}{dt_r}=1-\\mathbf n\\cdot \\boldsymbol\\beta =\\kappa,\\quad\\frac{dt_r}{dt}=\\frac1\\kappa</span><p>A moving charge crosses successive retarded integration slices, changing the effective sampled length and producing a velocity-dependent Jacobian.</p>",
+  "why": "<p>During a small emission interval <span class=\"fl-inline\">\\Delta t_r</span> the source approaches by <span class=\"fl-inline\">v\\Delta t_r</span>. Light from the later event spends <span class=\"fl-inline\">v\\Delta t_r/c</span> less time in flight. Therefore <span class=\"fl-inline\">\\Delta t=(1-\\beta)\\Delta t_r</span> for uniform approach.</p><span class=\"fl-display\">t=t_r+\\frac{R(t_r)}c,\\quad\\frac{dt}{dt_r}=1-\\mathbf n\\cdot \\boldsymbol\\beta =\\kappa,\\quad\\frac{dt_r}{dt}=\\frac1\\kappa</span><p>At <span class=\"fl-inline\">\\beta=0.6</span> a given arrival interval samples a source interval <span class=\"fl-inline\">1/0.4=2.5</span> times as large. For a short translating distribution this is also the sampled-length factor relative to its lab length.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>This is <span class=\"fl-inline\">dt/dt_r</span>. The requested interval ratio is its reciprocal.</p>",
+   "B": "<p>This gives <span class=\"fl-inline\">1/(1+0.6)</span> for a receding source. Approach shortens the travel time between successive emissions.</p>",
+   "D": "<p>The Lorentz factor is <span class=\"fl-inline\">1.25</span> here. The source-to-arrival conversion also depends on direction and differs from time dilation.</p>"
   }
  },
  "MCQ-37": {
