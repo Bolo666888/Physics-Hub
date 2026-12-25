@@ -99,35 +99,38 @@ Feynman.add('3-11', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>A Bloch vector is aligned with a constant Hamiltonian axis. What happens?</p>",
+   "prompt": "<p>A pure state's Bloch vector is parallel to the nonzero axis of a constant two-state Hamiltonian. What happens?</p>",
    "choices": [
     "The state ray remains fixed while its ket gains phase.",
     "It precesses away from the Hamiltonian axis and changes its energy-eigenstate populations with time.",
     "Its norm grows.",
     "It becomes an equal mixture."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 6,
    "prompt": "<p>Why is ammonia's Bloch sphere called representative space?</p>",
    "choices": [
-    "The sphere is a literal classical phase space whose points are molecular positions and trajectories.",
+    "The three axes show the molecule's three spatial velocities.",
     "Its axes encode two molecular states and their superpositions, not literal molecular orientation axes.",
-    "The sphere is classical phase space.",
+    "The three coordinates are probabilities of three mutually exclusive outcomes.",
     "Every point means a different position in the laboratory."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>What amplitude passes an x analyzer from <i>|x'</i>⟩ at angle <i>θ</i>?</p>",
+   "prompt": "<p>For linear polarization <span class=\"fl-inline\">|x'\\rangle</span> obtained by rotating the real <span class=\"fl-inline\">x</span> basis vector through <span class=\"fl-inline\">\\theta</span> toward <span class=\"fl-inline\">y</span>, what is the transmission amplitude through the <span class=\"fl-inline\">x</span> analyzer?</p>",
    "choices": [
     "<i>cosθ</i>",
     "<i>cos<sup>2</sup>θ</i>",
     "<i>sinθ</i>",
     "<i>e<sup>iθ</sup></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -138,29 +141,32 @@ Feynman.add('3-11', 'practice', {
     "Exactly three photons out of every four must transmit in each block.",
     "The remaining quarter becomes a fractional photon.",
     "Across repetitions, three quarters of whole photons transmit on average."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
    "page": 6,
    "prompt": "<p>Which state is right-circular in the stated convention?</p>",
    "choices": [
-    "<i>(|x</i>⟩<i>+i|y</i>⟩<i>)/√(2)</i>",
-    "The in-phase diagonal linear-polarization state <i>(|x</i>⟩<i>+|y</i>⟩<i>)/√(2)</i>",
-    "<i>(|x</i>⟩<i>-i|y</i>⟩<i>)/2</i>",
-    "<i>|x</i>⟩"
-   ]
+    "<span class=\"fl-inline\">(|x\\rangle+i|y\\rangle)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">(|x\\rangle+|y\\rangle)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">(|x\\rangle-i|y\\rangle)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">|x\\rangle</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Are <i>|R</i>⟩ and <i>|L</i>⟩ orthogonal?</p>",
+   "prompt": "<p>Are the right- and left-circular polarization states orthogonal at fixed photon momentum?</p>",
    "choices": [
     "No; both contain x polarization.",
     "Only at one transverse-axis angle.",
     "Yes; conjugating the bra makes their inner product zero.",
     "They are the same ray."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
@@ -171,18 +177,20 @@ Feynman.add('3-11', 'practice', {
     "It gains only a global phase and represents the same ray.",
     "It becomes unpolarized.",
     "Its transmission probabilities cease to normalize."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>Which interaction approximately conserves strangeness in the chapter's classification?</p>",
+   "prompt": "<p>Which interaction accounts for associated production in which a neutral kaon of strangeness <span class=\"fl-inline\">+1</span> is created together with a hadron of strangeness <span class=\"fl-inline\">-1</span> from an initially nonstrange hadronic system?</p>",
    "choices": [
-    "Every weak decay.",
-    "Only electromagnetic radiation can conserve it.",
-    "No interaction ever does.",
-    "The strong interaction."
-   ]
+    "A weak decay that changes total strangeness.",
+    "An electromagnetic process in which a photon carries away the compensating strangeness.",
+    "A process that forbids all production of strange particles.",
+    "The strong interaction, conserving total strangeness."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",

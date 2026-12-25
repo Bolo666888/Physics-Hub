@@ -82,7 +82,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 5,
-  "why": "<p>An aligned state is an energy eigenstate. An aligned ray contains only one Hamiltonian eigencomponent, so evolution supplies a common phase rather than a changing relative phase. Deeper check: Calculate a transverse analyzer probability.</p>",
+  "why": "<p>An aligned pure state is an energy eigenstate, so only an overall phase accumulates. An analyzer perpendicular to that axis has</p><span class=\"fl-display\">P_+=\\tfrac12(1+\\mathbf s\\cdot\\hat{\\mathbf m})=\\tfrac12.</span><p>The transverse count stays fixed even though the ket's phase advances.</p>",
   "other": {
    "B": "<p>An aligned Bloch vector is an eigenstate and cannot precess away from its own Hamiltonian axis.</p>",
    "C": "<p>Hermitian time evolution preserves the state's norm exactly.</p>",
@@ -92,17 +92,17 @@ Feynman.add('3-11', 'answers', {
  "MCQ-10": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The two-state algebra is physical, but its geometric labels are abstract. The representative coordinates faithfully encode amplitudes and phase even though their axes are not physical molecular position coordinates. Deeper check: Map the Hamiltonian vector.</p>",
+  "why": "<p>In a localized ammonia basis take <span class=\"fl-inline\">H=E_0 I-A\\sigma_x+\\epsilon\\sigma_z</span>. The effective vector is <span class=\"fl-inline\">(-A,0,\\epsilon)</span>. The representative <span class=\"fl-inline\">z</span> component gives a side-population difference and the transverse components encode coherence between the sides. No laboratory trajectory is specified by these three numbers.</p>",
   "other": {
-   "A": "<p>Ammonia has quantum inversion states; the warning concerns how their abstract axes are interpreted.</p>",
-   "C": "<p>The Bloch sphere represents quantum rays, not classical trajectories in molecular phase space.</p>",
+   "A": "<p>In the localized basis the third component is a population imbalance. It has no velocity units.</p>",
+   "C": "<p>Bloch components can be negative and need not sum to one. They specify a two-state density matrix.</p>",
    "D": "<p>Points label superpositions and phases, not laboratory positions of the molecule.</p>"
   }
  },
  "MCQ-11": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Projection gives amplitude before the absolute square. The Born rule is applied only after the projection, keeping the distinction between a signed amplitude and its nonnegative probability. Deeper check: Evaluate at thirty degrees.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">|x'\\rangle=\\cos\\theta|x\\rangle+\\sin\\theta|y\\rangle</span>. Orthogonality leaves the <span class=\"fl-inline\">x</span> coefficient when projected. At <span class=\"fl-inline\">30^\\circ</span>,</p><span class=\"fl-display\">\\langle x|x'\\rangle=\\sqrt3/2,\\quad P_x=|\\langle x|x'\\rangle|^2=3/4.</span><p>The question asks for the signed amplitude before squaring.</p>",
   "other": {
    "B": "<p>Cosine squared is the probability after squaring, not the requested projection amplitude.</p>",
    "C": "<p>Sine is the amplitude for the orthogonal y analyzer, not the x analyzer.</p>",
@@ -112,7 +112,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Quantum theory predicts whole detection events statistically. Independent repetitions follow a binomial distribution whose mean fraction approaches three quarters while finite samples fluctuate around it. Deeper check: Estimate binomial fluctuations.</p>",
+  "why": "<p>Independent trials with <span class=\"fl-inline\">p=3/4</span> give a binomial transmission count <span class=\"fl-inline\">K</span>. For <span class=\"fl-inline\">N</span> incident photons,</p><span class=\"fl-display\">\\mathbb E[K]=Np,\\quad\\sigma_K=\\sqrt{Np(1-p)}.</span><p>For <span class=\"fl-inline\">N=400</span> the mean is 300 and the standard deviation is <span class=\"fl-inline\">\\sqrt{75}\\simeq8.7</span> photons. Each actual count is an integer.</p>",
   "other": {
    "A": "<p>An ideal polarizer transmits or absorbs a whole photon; it does not shave off photon energy.</p>",
    "B": "<p>Three quarters is a long-run frequency, not an exact quota enforced in every group of four trials.</p>",
@@ -122,17 +122,17 @@ Feynman.add('3-11', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Equal magnitudes with a positive quarter-cycle relative phase define the chosen helicity. The two coefficients have equal magnitude, total norm one, and relative phase plus pi over two in the declared handedness convention. Deeper check: Check the y probability.</p>",
+  "why": "<p>With the chapter convention the <span class=\"fl-inline\">y</span> amplitude has phase <span class=\"fl-inline\">+\\pi/2</span> relative to <span class=\"fl-inline\">x</span>. Normalization fixes the equal magnitudes to <span class=\"fl-inline\">1/\\sqrt2</span>. Consequently <span class=\"fl-inline\">P_y=|i/\\sqrt2|^2=1/2</span> and <span class=\"fl-inline\">P_x=1/2</span> as well.</p>",
   "other": {
    "B": "<p>This equal in-phase superposition is linear polarization at forty-five degrees, not circular polarization.</p>",
-   "C": "<p>The minus-i phase selects the opposite helicity and the denominator two also leaves the ket unnormalized.</p>",
+   "C": "<p>The negative quarter-cycle phase gives the opposite circular polarization in the convention used here.</p>",
    "D": "<p>A pure x ket lacks the required equal y component and quarter-cycle relative phase.</p>"
   }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Relative phase makes the cross terms cancel. Direct evaluation gives <i>(1-1)/2=0</i>, with the bra conjugation providing the cancellation between their y contributions. Deeper check: Write the inverse basis relations.</p>",
+  "why": "<p>With <span class=\"fl-inline\">|R,L\\rangle=(|x\\rangle\\pm i|y\\rangle)/\\sqrt2</span>, conjugating the first gives <span class=\"fl-inline\">\\langle R|L\\rangle=[1+(-i)^2]/2=0</span>. Adding and subtracting the kets recovers the linear basis.</p><span class=\"fl-display\">|x\\rangle=\\frac{|R\\rangle+|L\\rangle}{\\sqrt2},\\quad |y\\rangle=\\frac{|R\\rangle-|L\\rangle}{i\\sqrt2}.</span>",
   "other": {
    "A": "<p>Sharing an x component does not prevent orthogonality because the y terms cancel with their phases.</p>",
    "B": "<p>Their inner product is basis invariant and does not vanish only at a special axis angle.</p>",
@@ -142,7 +142,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The coordinate rotation multiplies the ket by a unit-magnitude phase. Multiplication by a unit complex number changes coordinate phase but preserves the rank-one projector that represents the physical ray. Deeper check: Rotate by ninety degrees.</p>",
+  "why": "<p>Choose <span class=\"fl-inline\">|x'\\rangle=\\cos\\theta|x\\rangle+\\sin\\theta|y\\rangle</span> and <span class=\"fl-inline\">|y'\\rangle=-\\sin\\theta|x\\rangle+\\cos\\theta|y\\rangle</span>. Substitution into the right-circular definition gives</p><span class=\"fl-display\">|R'\\rangle=e^{-i\\theta}|R\\rangle.</span><p>For a right-angle axis rotation the factor is <span class=\"fl-inline\">-i</span>. It cancels in the projector <span class=\"fl-inline\">|R'\\rangle\\langle R'|</span>, leaving the same ray.</p>",
   "other": {
    "A": "<p>An axis redefinition multiplies a pure helicity ket by phase and does not interchange helicities.</p>",
    "C": "<p>A unit phase preserves purity; it cannot create an unpolarized mixture.</p>",
@@ -152,11 +152,11 @@ Feynman.add('3-11', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Strong production reactions are sorted using strangeness conservation. Associated strong-production data balance the assigned strangeness on both sides, whereas weak kaon decays demonstrate that the rule is approximate. Deeper check: Audit a supplied reaction.</p>",
+  "why": "<p>In strong production the total strangeness is conserved. For instance, the reaction <span class=\"fl-inline\">\\pi^-+p\\to K^0+\\Lambda^0</span> gives <span class=\"fl-inline\">0+0=(+1)+(-1)</span>. The charges also balance, <span class=\"fl-inline\">-1+1=0+0</span>. Weak kaon decays can change strangeness.</p>",
   "other": {
-   "A": "<p>Weak interactions can change strangeness, so it is not a general weak-decay conservation law.</p>",
-   "B": "<p>Strong production also conserves strangeness approximately; conservation is not exclusive to electromagnetic processes.</p>",
-   "C": "<p>Observed associated production shows that the strong interaction does conserve the assigned strangeness sum.</p>"
+   "A": "<p>The specified final particles have zero total strangeness, the same as the initial system.</p>",
+   "B": "<p>A photon carries zero strangeness. The accompanying hadron supplies the compensating value.</p>",
+   "C": "<p>Conservation permits creation of particles with opposite strangeness as a pair.</p>"
   }
  },
  "MCQ-17": {
