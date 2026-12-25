@@ -646,31 +646,36 @@ Feynman.add('2-33', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Derive s Fresnel amplitudes",
-   "prompt": "<p>An s-polarized wave reaches a lossless nonmagnetic interface.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>An s-polarized wave arrives from index <span class=\"fl-inline\">n_1</span> at a bare, lossless, nonmagnetic interface with index <span class=\"fl-inline\">n_2</span>. Both outgoing waves propagate. Use the same s unit vector for every ray and normalize the incident electric amplitude to one.</p><p><b>(a) (3 points)</b> Match the tangential electric field.</p><p><b>(b) (3 points)</b> Match the tangential magnetic field and explain the reflection sign.</p><p><b>(c) (3 points)</b> Solve for <span class=\"fl-inline\">r_s</span> and <span class=\"fl-inline\">t_s</span>.</p><p><b>(d) (3 points)</b> Check normal incidence, including equal media.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Derive p Fresnel amplitudes",
-   "prompt": "<p>A p-polarized wave reaches the same interface.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>A p-polarized wave reaches a lossless nonmagnetic plane from <span class=\"fl-inline\">n_1</span> toward <span class=\"fl-inline\">n_2</span>. Both outgoing waves propagate. Take the incidence plane as <span class=\"fl-inline\">xz</span>, with normal <span class=\"fl-inline\">+z</span>, and <span class=\"fl-inline\">\\mathbf e_s=\\hat{\\mathbf y}</span>.</p><p><b>(a) (3 points)</b> Define each p vector by <span class=\"fl-inline\">\\mathbf e_p=\\mathbf e_s\\times\\hat{\\mathbf k}</span> and find the incident and reflected tangential projections.</p><p><b>(b) (3 points)</b> Match the fields and solve for <span class=\"fl-inline\">r_p</span> and <span class=\"fl-inline\">t_p</span>.</p><p><b>(c) (3 points)</b> Explain the apparent sign difference from s polarization at normal incidence.</p><p><b>(d) (3 points)</b> If the reflected p direction alone is redefined with the opposite sign, what changes?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Power-flux conversion",
-   "prompt": "<p>Electric amplitude coefficients are known for a lossless interface.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>For a lossless interface with propagating waves let <span class=\"fl-inline\">r_q,t_q</span> be full electric amplitude coefficients in polarization <span class=\"fl-inline\">q=s,p</span>. Both media are nonmagnetic.</p><p><b>(a) (3 points)</b> Derive the normal time-averaged Poynting flux of one traveling mode.</p><p><b>(b) (3 points)</b> Obtain the power ratios.</p><p><b>(c) (3 points)</b> Prove conservation for both polarizations using the Fresnel amplitudes.</p><p><b>(d) (3 points)</b> How should transmitted power be evaluated in an absorbing second medium?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Brewster polarization",
-   "prompt": "<p>Find the incidence angle at which p reflection disappears.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>Consider mixed s and p light incident from index <span class=\"fl-inline\">n_1</span> on a bare interface with distinct index <span class=\"fl-inline\">n_2</span>. Both media are lossless and nonmagnetic.</p><p><b>(a) (3 points)</b> Write the condition for vanishing p reflection and combine it with Snell's law.</p><p><b>(b) (3 points)</b> Derive the Brewster angle.</p><p><b>(c) (3 points)</b> Evaluate it from air to glass of index <span class=\"fl-inline\">1.50</span> and identify the reflected polarization.</p><p><b>(d) (3 points)</b> How would absorption in the glass alter the argument?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Normal-incidence window",
-   "prompt": "<p>Light passes from air into real index <i>n</i> at normal incidence.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>A lossless glass window of index <span class=\"fl-inline\">n</span> is surrounded by air of index one. Light is incident normally.</p><p><b>(a) (3 points)</b> Use a fixed transverse electric direction to obtain the single-surface amplitudes.</p><p><b>(b) (3 points)</b> Find the single-surface reflected and transmitted power fractions.</p><p><b>(c) (3 points)</b> Evaluate them for <span class=\"fl-inline\">n=1.50</span>.</p><p><b>(d) (3 points)</b> Include both faces of a parallel pane. Compute total reflectance when relative phases average out and explain when amplitudes must be added instead.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
