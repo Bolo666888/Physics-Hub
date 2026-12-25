@@ -3,24 +3,26 @@ Feynman.add('1-47', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which statement best distinguishes a wave from a single oscillator?</p>",
+   "prompt": "<p>Which feature most clearly distinguishes a traveling wave from an isolated oscillator?</p>",
    "choices": [
     "A wave must be sinusoidal",
     "A wave transports all medium particles from source to receiver",
     "A wave has no local time variation",
     "A wave combines local variation with a spatially propagating disturbance"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>The profile <i>y(x,t)=F(x-7t)</i> moves</p>",
+   "prompt": "<p>A localized pulse has profile <span class=\"fl-inline\">y(x,t)=F(x-7t)</span> with <span class=\"fl-inline\">x</span> in meters and <span class=\"fl-inline\">t</span> in seconds. How does the profile move?</p>",
    "choices": [
     "right at <i>7 m s<sup>−1</sup></i>",
     "left at <i>7 m s<sup>−1</sup></i>",
     "right with unknown speed",
     "nowhere because the form is arbitrary"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-47', 'practice', {
     "Only one frequency is allowed",
     "All relevant components share a common propagation speed, so a pulse can retain its shape",
     "The medium contains no particles"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-47', 'practice', {
     "Two voices remain separately recognizable while occupying the same room",
     "A microphone saturates",
     "A gas heats during strong compression"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-47', 'practice', {
     "2.5",
     "512",
     "1029"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-47', 'practice', {
     "An electromagnetic electric field perpendicular to propagation",
     "A surface ripple with only vertical motion",
     "Air displacement parallel to the direction in which sound travels"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,18 +81,20 @@ Feynman.add('1-47', 'practice', {
     "A cell can contain many molecules while remaining much smaller than a wavelength",
     "Mean free path is larger than wavelength",
     "Pressure is defined for one molecule"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Air has mean free path <i>70 nm</i> and a sound wavelength <i>0.070 m</i>. The ratio <i>λ/ℓ<sub>mfp</sub></i> is</p>",
+   "prompt": "<p>Air has mean free path <span class=\"fl-inline\">70\\,\\mathrm{nm}</span> and the sound wavelength is <span class=\"fl-inline\">0.070\\,\\mathrm m</span>. What is <span class=\"fl-inline\">\\lambda/\\ell_{\\rm mfp}</span>?</p>",
    "choices": [
-    "<i>10<sup>−6</sup></i>",
-    "<i>10<sup>3</sup></i>",
-    "<i>10<sup>6</sup></i>",
-    "<i>10<sup>9</sup></i>"
-   ]
+    "<span class=\"fl-inline\">10^{-6}</span>",
+    "<span class=\"fl-inline\">10^3</span>",
+    "<span class=\"fl-inline\">10^6</span>",
+    "<span class=\"fl-inline\">10^9</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -97,18 +105,20 @@ Feynman.add('1-47', 'practice', {
     "the observer is inside one molecule",
     "the source is necessarily infinite",
     "transverse variation across the region of interest is negligible"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>In the chapter's notation, particle velocity is</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">\\chi(x,t)</span> be the displacement of the air parcel whose equilibrium label is <span class=\"fl-inline\">x</span>. Which expression gives its particle velocity?</p>",
    "choices": [
-    "<i>c<sub>s</sub></i>",
-    "<i>u=∂χ/∂ t</i>",
-    "<i>∂χ/∂ x</i>",
-    "<i>P<sub>e</sub>/ρ<sub>e</sub></i>"
-   ]
+    "<span class=\"fl-inline\">c_s</span>",
+    "<span class=\"fl-inline\">u=\\partial\\chi/\\partial t</span>",
+    "<span class=\"fl-inline\">\\partial\\chi/\\partial x</span>",
+    "<span class=\"fl-inline\">P_e/\\rho_e</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",

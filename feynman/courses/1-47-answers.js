@@ -2,7 +2,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Propagation couples the evolution at neighboring positions, which is the defining extra feature beyond one oscillator.</p><p><b>Diagnostic reasoning and transfer.</b> Ask what changes at a fixed point and what feature moves between points; do not identify the moving pattern with bulk transport of matter. Direction is fixed by a constant-phase argument, while speed and amplitude describe different aspects of the motion. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>A single oscillator needs a time history such as <span class=\"fl-inline\">y(t)</span>. A traveling disturbance needs a field <span class=\"fl-inline\">y(x,t)</span> so that a feature can pass different places at different times. In sound, neighboring air parcels transmit the disturbance while each parcel moves only a short distance.</p>",
   "other": {
    "A": "<p>A pulse or arbitrary profile can be a wave without being sinusoidal.</p>",
    "B": "<p>In sound, parcels move locally while phase and energy propagate.</p>",
@@ -12,7 +12,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Holding <i>x-7t</i> fixed requires <i>x</i> to increase by <i>7 m</i> each second.</p><p><b>Diagnostic reasoning and transfer.</b> Determine direction by following a point of constant argument rather than memorizing a sign slogan. Direction is fixed by a constant-phase argument, while speed and amplitude describe different aspects of the motion. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Follow a recognizable feature for which the argument has the fixed value <span class=\"fl-inline\">a</span>. Its position satisfies</p><span class=\"fl-display\">x-7t=a,\\qquad x=a+7t.</span><p>In one second the feature advances seven meters toward increasing <span class=\"fl-inline\">x</span>. The shape of <span class=\"fl-inline\">F</span> need not be sinusoidal.</p>",
   "other": {
    "B": "<p>A left-going shape would depend on <i>x+7t</i>.</p>",
    "C": "<p>The coefficient of time supplies the speed when units are consistent.</p>",
@@ -22,7 +22,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-03": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Equal component speeds preserve relative phases and therefore the waveform.</p><p><b>Diagnostic reasoning and transfer.</b> Separate dispersion, which changes waveform shape, from attenuation, which reduces amplitude. Direction is fixed by a constant-phase argument, while speed and amplitude describe different aspects of the motion. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>For a right-moving nondispersive band <span class=\"fl-inline\">\\omega=ck</span>. Each sinusoidal phase becomes <span class=\"fl-inline\">kx-\\omega t=k(x-ct)</span>. The entire sum therefore translates at <span class=\"fl-inline\">c</span> without relative phase distortion. Frequency-dependent attenuation could still change its shape.</p>",
   "other": {
    "A": "<p>Finite-amplitude waves may be nondispersive.</p>",
    "B": "<p>A pulse requires a range of Fourier components.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The pressure disturbances add while preserving information about both sources.</p><p><b>Diagnostic reasoning and transfer.</b> Superposition is a property of the linear field equation; a nonlinear source or detector can fail even when propagation remains linear. Direction is fixed by a constant-phase argument, while speed and amplitude describe different aspects of the motion. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>In linear acoustics each pressure disturbance satisfies the same linear wave equation. Their sum does too. A microphone can receive <span class=\"fl-inline\">p_1(t)+p_2(t)</span> with the frequency patterns of both voices present. Strong nonlinear propagation or a saturated microphone could introduce extra frequencies.</p>",
   "other": {
    "A": "<p>Shock steepening is nonlinear behavior.</p>",
    "C": "<p>Saturation is a detector nonlinearity, not propagation superposition.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The beat frequency is <i>|517-512|=5 Hz</i>.</p><p><b>Diagnostic reasoning and transfer.</b> For audible beats, use the absolute frequency difference and distinguish the rapid carrier oscillation from the slow intensity recurrence. Direction is fixed by a constant-phase argument, while speed and amplitude describe different aspects of the motion. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>The two phases slip by <span class=\"fl-inline\">(517-512)t=5t</span> cycles in <span class=\"fl-inline\">t</span> seconds. Loudness peaks when the tones realign, every <span class=\"fl-inline\">1/5=0.20\\,\\mathrm s</span>. For equal amplitudes the signed modulation is proportional to <span class=\"fl-inline\">\\cos(5\\pi t)</span>. Its magnitude peaks twice per period, giving five beats per second.</p>",
   "other": {
    "B": "<p>This confuses the signed amplitude-envelope frequency with the recurrence of intensity maxima.</p>",
    "C": "<p>This is one carrier frequency, not the difference.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-06": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Compression sound in a fluid displaces material along the propagation direction.</p><p><b>Diagnostic reasoning and transfer.</b> Classify a wave by comparing the disturbance direction with the propagation direction, not by the orientation of a drawing. The continuum model requires both many molecules per averaging cell and a cell much smaller than the wavelength. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Compare the displacement direction with the direction of propagation. In a plane sound wave moving along <span class=\"fl-inline\">x</span>, each air parcel oscillates back and forth along <span class=\"fl-inline\">x</span>, producing alternating compression and rarefaction. This parallel motion defines a longitudinal wave.</p>",
   "other": {
    "A": "<p>That is the standard transverse-string idealization.</p>",
    "B": "<p>Electromagnetic waves are transverse in vacuum.</p>",
@@ -62,7 +62,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-07": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The double scale separation permits local averages that vary smoothly across the wave.</p><p><b>Diagnostic reasoning and transfer.</b> Look for a cell size satisfying <i>ℓ<sub>mfp</sub>&lt;&lt;Δ x&lt;&lt;λ</i>; without it the smooth-field derivation loses its foundation. The continuum model requires both many molecules per averaging cell and a cell much smaller than the wavelength. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Choose an averaging length <span class=\"fl-inline\">\\Delta x</span> such that</p><span class=\"fl-display\">\\ell_{\\rm mfp}\\ll\\Delta x\\ll\\lambda.</span><p>The cell contains many molecules whose collisions help establish local equilibrium. It remains short enough that averaging does not combine a compression crest with a neighboring rarefaction.</p>",
   "other": {
    "A": "<p>Molecular velocities remain random and unequal.</p>",
    "C": "<p>Continuum behavior instead requires mean free path much smaller than wavelength.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 5,
-  "why": "<p><i>0.070/(70×10<sup>−9</sup>)=1.0×10<sup>6</sup></i>, so scale separation is excellent.</p><p><b>Diagnostic reasoning and transfer.</b> Convert both lengths to the same unit before forming a dimensionless continuum-quality ratio. The continuum model requires both many molecules per averaging cell and a cell much smaller than the wavelength. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Express the mean free path as <span class=\"fl-inline\">70\\times10^{-9}\\,\\mathrm m</span>. Dividing the longer length by the shorter gives</p><span class=\"fl-display\">\\frac{\\lambda}{\\ell_{\\rm mfp}}=\\frac{0.070}{70\\times10^{-9}}=10^6.</span><p>For example, a <span class=\"fl-inline\">70\\,\\mu\\mathrm m</span> averaging length would span a thousand mean free paths but only one thousandth of a wavelength.</p>",
   "other": {
    "A": "<p>This is the reciprocal scale and has the wrong order.</p>",
    "B": "<p>This underestimates the conversion from nanometres to metres.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 5,
-  "why": "<p>A small patch of a gently curved wavefront can be modeled with dependence on one coordinate and time.</p><p><b>Diagnostic reasoning and transfer.</b> Plane wave is a local geometric approximation; it does not claim the entire wavefront is globally flat. The continuum model requires both many molecules per averaging cell and a cell much smaller than the wavelength. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>A spherical front of radius <span class=\"fl-inline\">R</span> can look flat over a patch of half-width <span class=\"fl-inline\">a\\ll R</span>. The extra path to its edge is about <span class=\"fl-inline\">a^2/(2R)</span>. If that is small compared with the wavelength and the amplitude varies little across the patch, a one-dimensional description works locally.</p>",
   "other": {
    "A": "<p>No physical sound wave requires zero wavelength.</p>",
    "B": "<p>Continuum acoustic variables are not meaningful at that scale.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-10": {
   "answer": "B",
   "page": 5,
-  "why": "<p>A time derivative of displacement at a material label gives that element's velocity.</p><p><b>Diagnostic reasoning and transfer.</b> Keep wave speed, particle velocity, molecular thermal speed, and displacement amplitude as four distinct quantities. The continuum model requires both many molecules per averaging cell and a cell much smaller than the wavelength. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Hold the equilibrium label <span class=\"fl-inline\">x</span> fixed and follow its parcel. Its actual position is <span class=\"fl-inline\">x+\\chi(x,t)</span>, so differentiating in time gives</p><span class=\"fl-display\">u(x,t)=\\left(\\frac{\\partial\\chi}{\\partial t}\\right)_x.</span><p>This velocity can reverse each half cycle even while the wave travels steadily in one direction.</p>",
   "other": {
    "A": "<p>The sound speed is the propagation speed, not the local material speed.</p>",
    "C": "<p>The spatial derivative is strain.</p>",
