@@ -250,7 +250,7 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Clinic A - Rate ratio and entropy production"
    },
    {
-    "body": "<p><b>Problem.</b> A forward step produces reservoir entropy <i>2.50k</i>. Find the forward-to-reverse rate ratio.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{r_+}{r_-}=e^{2.50}=12.18</span><p>Forward events are about twelve times as frequent, but reverse events remain possible. Macroscopic direction emerges from biased fluctuations, not from an absolute microscopic prohibition.</p>",
+    "body": "<p><b>Problem.</b> A forward step produces reservoir entropy <i>2.50k</i>. Find the forward-to-reverse rate ratio.</p><p><b>Solution.</b> In the stated local detailed-balance model, the logarithm of the rate ratio is the reservoir entropy change per step divided by <span class=\"fl-inline\">k</span>. Here <span class=\"fl-inline\">\\ln(r_+/r_-)=2.50</span>. Exponentiate to obtain the ratio.</p><span class=\"fl-display\">\\frac{r_+}{r_-}=e^{2.50}=12.18</span><p>The forward rate is about twelve times the reverse rate. The reverse rate is finite. An entropy change of zero would instead give equal rates.</p>",
     "heading": "Worked Example 15 - Rate ratio from entropy",
     "kind": "example"
    },
@@ -268,7 +268,7 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Clinic C - Random walk at equilibrium"
    },
    {
-    "body": "<p><b>Problem.</b> Let <i>r=50 s<sup>−1</sup></i>, <i>θ=0.010 rad</i>, and <i>t=20 s</i>. Find the root-mean-square angular displacement.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\phi _{\\mathrm{rms}}=\\sqrt{2r\\theta ^2t}=\\sqrt{2(50)(10^{-4})(20)}=0.447\\ \\mathrm{rad}</span><p>The mean remains zero. Repeating many trials would produce a distribution centered at zero with this width.</p>",
+    "body": "<p><b>Problem.</b> A wheel makes independent forward and backward Poisson steps, each direction at rate <span class=\"fl-inline\">r=50\\,\\mathrm{s^{-1}}</span>. Each step has magnitude <span class=\"fl-inline\">\\theta=0.010\\,\\mathrm{rad}</span>. Find the rms angular displacement after <span class=\"fl-inline\">t=20\\,\\mathrm s</span>.</p><p><b>Solution.</b> Write the signed displacement as <span class=\"fl-inline\">\\theta(N_+-N_-)</span>. Each count has mean and variance <span class=\"fl-inline\">rt</span>. Their means subtract to zero, but independence means their variances add. Multiply by the squared step size to get the angular variance, then take its square root.</p><span class=\"fl-display\">\\phi _{\\mathrm{rms}}=\\sqrt{2r\\theta ^2t}=\\sqrt{2(50)(10^{-4})(20)}=0.447\\ \\mathrm{rad}</span><p>The wheel makes about a thousand steps each way on average. The difference in counts fluctuates by roughly <span class=\"fl-inline\">45</span> steps, accounting for the observed scale even with no preferred direction.</p>",
     "heading": "Worked Example 17 - Angular diffusion",
     "kind": "example"
    },
@@ -286,7 +286,7 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Clinic E - Entropy and coarse graining"
    },
    {
-    "body": "<p><b>Problem.</b> Independent subsystems have multiplicities <i>10<sup>30</sup></i> and <i>10<sup>50</sup></i>. Find the combined multiplicity and show entropy additivity.</p><p><b>Solution.</b> The combined multiplicity is <i>10<sup>80</sup></i>. Thus</p><span class=\"fl-display\">k\\ln(10^{80})=80k\\ln10=30k\\ln10+50k\\ln10</span><p>The logarithm converts multiplication of independent possibilities into addition of thermodynamic entropy.</p>",
+    "body": "<p><b>Problem.</b> Independent subsystems have multiplicities <i>10<sup>30</sup></i> and <i>10<sup>50</sup></i>. Find the combined multiplicity and show entropy additivity.</p><p><b>Solution.</b> For each of the <span class=\"fl-inline\">10^{30}</span> states of the first subsystem there are <span class=\"fl-inline\">10^{50}</span> independent choices for the second. Multiply to get <span class=\"fl-inline\">10^{80}</span> combinations. Taking <span class=\"fl-inline\">k</span> times the logarithm gives</p><span class=\"fl-display\">k\\ln(10^{80})=80k\\ln10=30k\\ln10+50k\\ln10</span><p>This is <span class=\"fl-inline\">S_1+S_2</span>. If a constraint couples the subsystems, check whether every pairing is allowed before multiplying their separate state counts.</p>",
     "heading": "Worked Example 19 - Entropy from a multiplicity product",
     "kind": "example"
    },
@@ -318,7 +318,7 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Investigation 2 - Entropy production as a directional score"
    },
    {
-    "body": "<p><b>Problem.</b> A driven microscopic trajectory produces total entropy <i>8k</i>. How does its probability compare with the properly reversed trajectory in the schematic fluctuation relation?</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{P_F}{P_R}=e^8=2.98\\times10^3</span><p>The reverse is about three thousand times less likely, not forbidden. For macroscopic entropy production, the exponent is so enormous that reversal is never observed on practical timescales.</p>",
+    "body": "<p><b>Problem.</b> A driven microscopic trajectory produces total entropy <i>8k</i>. How does its probability compare with the properly reversed trajectory in the schematic fluctuation relation?</p><p><b>Solution.</b> The specified fluctuation relation compares a forward path with its counterpart under the reversed protocol. Take <span class=\"fl-inline\">\\ln(P_F/P_R)=\\Delta S_{\\rm tot}/k</span>. The entropy change is positive, so exponentiating should produce a number greater than one.</p><span class=\"fl-display\">\\frac{P_F}{P_R}=e^8=2.98\\times10^3</span><p>The reverse path has about one three-thousandth the probability of the forward path. The comparison gives a ratio, so the absolute probability of either trajectory still depends on the experiment.</p>",
     "heading": "Worked Example 22 - Comparing path probabilities",
     "kind": "example"
    },
@@ -327,7 +327,7 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Investigation 3 - A precise mixing count"
    },
    {
-    "body": "<p><b>Problem.</b> Five A particles and five B particles mix among ten labeled positions. How many species arrangements are possible, and what is the associated entropy increase in the simplified side-assignment model?</p><p><b>Solution.</b></p><span class=\"fl-display\">\\Omega =\\binom{10}5=252,\\quad \\Delta S=k\\ln252=5.529k</span><p>The large-particle approximation <i>10kln2=6.931k</i> is higher because this finite combinatorial model constrains exactly five particles of each species among a fixed number of positions. Boundary and Stirling corrections matter for small <i>N</i>.</p>",
+    "body": "<p><b>Problem.</b> Five A particles and five B particles mix among ten labeled positions. How many species arrangements are possible, and what is the associated entropy increase in the simplified side-assignment model?</p><p><b>Solution.</b> Choose the five positions occupied by species A. Species B must fill the remaining positions. Exchanging two A particles leaves the species arrangement unchanged, so the count is <span class=\"fl-inline\">10!/(5!\\,5!)</span>. Use one fixed unmixed arrangement as the reference.</p><span class=\"fl-display\">\\Omega =\\binom{10}5=252,\\quad \\Delta S=k\\ln252=5.529k</span><p>The leading large-system estimate <span class=\"fl-inline\">10k\\ln2=6.931k</span> is higher. Counting all <span class=\"fl-inline\">2^{10}</span> strings would include strings with too many or too few A particles. The requirement of exactly five of each species is significant for this small system.</p>",
     "heading": "Worked Example 23 - Ten-particle mixing count",
     "kind": "example"
    },
@@ -350,7 +350,7 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Investigation 6 - Deriving the reversible load carefully"
    },
    {
-    "body": "<p><b>Problem.</b> Let <i>ε=6.0×10<sup>−21</sup> J</i>, <i>θ=0.030 rad</i>, <i>T<sub>1</sub>=360 K</i>, and <i>T<sub>2</sub>=300 K</i>. Find stall torque.</p><p><b>Solution.</b></p><span class=\"fl-display\">L_{\\mathrm{st}}=\\frac{6.0\\times10^{-21}}{0.030}\\left(\\frac{60}{300}\\right)=4.0\\times10^{-20}\\ \\mathrm{N\\,m}</span><p>The work per step is <i>Lθ=1.2×10<sup>−21</sup> J</i>. Setting <i>T<sub>1</sub>=T<sub>2</sub></i> would give zero stall torque, as required for a one-temperature bath.</p>",
+    "body": "<p><b>Problem.</b> Let <i>ε=6.0×10<sup>−21</sup> J</i>, <i>θ=0.030 rad</i>, <i>T<sub>1</sub>=360 K</i>, and <i>T<sub>2</sub>=300 K</i>. Find stall torque.</p><p><b>Solution.</b> At stall the forward and reverse rates match. In the equal-prefactor model this requires <span class=\"fl-inline\">(\\varepsilon+L\\theta)/T_1=\\varepsilon/T_2</span>. Solving for <span class=\"fl-inline\">L</span> gives <span class=\"fl-inline\">(\\varepsilon/\\theta)(T_1-T_2)/T_2</span>.</p><span class=\"fl-display\">L_{\\mathrm{st}}=\\frac{6.0\\times10^{-21}}{0.030}\\left(\\frac{60}{300}\\right)=4.0\\times10^{-20}\\ \\mathrm{N\\,m}</span><p>The load work per forward step is <span class=\"fl-inline\">L\\theta=1.2\\times10^{-21}\\,\\mathrm J</span>. The mean power is zero at stall because reverse steps occur just as often. Equal reservoir temperatures would give zero stall torque.</p>",
     "heading": "Worked Example 24 - Stall torque and limiting checks",
     "kind": "example"
    },
@@ -363,7 +363,7 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Investigation 8 - Entropy, information, and memory reset"
    },
    {
-    "body": "<p><b>Problem.</b> A memory is 1 with probability <i>p=0.10</i> and 0 otherwise. Its information entropy is <i>-k[pln p+(1-p)ln(1-p)]</i>. Find the ideal entropy exported by complete reset.</p><p><b>Solution.</b></p><span class=\"fl-display\">S_{\\mathrm{bit}}=-k[0.10\\ln0.10+0.90\\ln0.90]=0.3251k</span><p>The ideal minimum heat at temperature <i>T</i> is <i>0.3251kT</i>, less than <i>kTln2</i> because the bit was not maximally uncertain. This demonstrates that the cost depends on the information distribution and operation.</p>",
+    "body": "<p><b>Problem.</b> A memory stores 1 with probability <span class=\"fl-inline\">p=0.10</span> and 0 otherwise. Find the minimum entropy exported by a complete reset when the initial distribution is known and the bit is uncorrelated with other records.</p><p><b>Solution.</b> The initial logical entropy is <span class=\"fl-inline\">-k[p\\ln p+(1-p)\\ln(1-p)]</span>. The final state is certain, so the final logical entropy is zero. A reversible reset exports exactly the lost entropy to the surroundings.</p><span class=\"fl-display\">S_{\\mathrm{bit}}=-k[0.10\\ln0.10+0.90\\ln0.90]=0.3251k</span><p>At reservoir temperature <span class=\"fl-inline\">T</span>, the ideal heat cost is <span class=\"fl-inline\">0.3251kT</span>. The more predictable bit starts with less uncertainty than an unbiased bit, for which the corresponding cost is <span class=\"fl-inline\">kT\\ln2</span>.</p>",
     "heading": "Worked Example 25 - Resetting a biased bit",
     "kind": "example"
    },
