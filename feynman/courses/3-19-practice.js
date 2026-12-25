@@ -3,13 +3,14 @@ Feynman.add('3-19', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which assumption belongs to the elementary fixed-proton, nonrelativistic hydrogen Hamiltonian?</p>",
+   "prompt": "<p>Which assumptions lead to the elementary hydrogen Hamiltonian <span class=\"fl-inline\">H=\\mathbf p^2/(2m_e)-\\kappa/r</span> for a single spatial wavefunction?</p>",
    "choices": [
     "The proton is fixed and the electron is nonrelativistic.",
     "Both particles follow prescribed circular paths while emitting no radiation.",
     "Electron spin and every relativistic interaction are already included exactly.",
     "The Coulomb attraction is replaced by a uniform confining force at large radius."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('3-19', 'practice', {
     "The electron is in a bound state.",
     "The electron's kinetic energy is negative even though its kinetic operator is positive.",
     "The stationary phase runs backward and therefore makes every spectral frequency negative."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('3-19', 'practice', {
     "It converts the radial kinetic term into an ordinary second derivative.",
     "It turns the three-dimensional normalization integral directly into <i>∫|ψ|<sup>2</sup>dr</i>.",
     "It forces the physical wavefunction to vanish at the origin even for every regular s-state."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('3-19', 'practice', {
     "Normalization requires the wavefunction to contain no powers of radius above the constant term.",
     "The Coulomb potential becomes discontinuous unless the radial polynomial has an integer degree.",
     "A generic nonterminating series eventually overwhelms the chosen decay factor."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
    "prompt": "<p>Which expression gives the ideal nonrelativistic hydrogen bound-state energy?</p>",
    "choices": [
-    "<i>E<sub>n</sub>=+E<sub>R</sub>n<sup>2</sup></i>, with increasingly positive binding at high principal number.",
-    "<i>E<sub>n</sub>=-E<sub>R</sub>/l<sup>2</sup></i>, independent of the principal quantum number and radial nodes.",
-    "<i>E<sub>n</sub>=-E<sub>R</sub>/(2l+1)</i>, determined only by the number of magnetic projections.",
-    "<i>E<sub>n</sub>=-E<sub>R</sub>/n<sup>2</sup></i>."
-   ]
+    "<span class=\"fl-inline\">E_n=+E_R n^2</span>.",
+    "<span class=\"fl-inline\">E_n=-E_R/\\ell^2</span>.",
+    "<span class=\"fl-inline\">E_n=-E_R/(2\\ell+1)</span>.",
+    "<span class=\"fl-inline\">E_n=-E_R/n^2</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-06",
@@ -64,29 +69,32 @@ Feynman.add('3-19', 'practice', {
     "Both quantities peak at the nucleus because the exponential amplitude is largest there.",
     "Both quantities peak at one Bohr radius because normalization inserts the same volume factor into each.",
     "Density vanishes at the nucleus, while radial probability remains finite because a spherical shell has nonzero area."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-07",
    "page": 5,
    "prompt": "<p>How many radial nodes does a hydrogen orbital with quantum numbers <i>n=4</i>, <i>l=1</i> have?</p>",
    "choices": [
-    "One radial node because every p-orbital has exactly one nodal surface of any kind.",
+    "One radial node.",
     "Two radial nodes.",
-    "Three radial nodes because the principal number alone equals the total number of radial zeros.",
-    "Five radial nodes because the <i>2l+1</i> magnetic projections each contribute a distinct radius."
-   ]
+    "Three radial nodes.",
+    "Five radial nodes."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-08",
    "page": 5,
    "prompt": "<p>For orbital quantum number <i>l=2</i>, which set lists every allowed magnetic quantum number?</p>",
    "choices": [
-    "<i>m=-2,-1,0,1,2</i>.",
-    "<i>m=0,1,2</i> only, because negative projections would mean negative angular momentum magnitude.",
-    "<i>m=-3,-2,-1,0,1,2,3</i>, because a d-subshell contains seven directions.",
-    "<i>m=±2</i> only, because the angular-momentum vector must point fully along the chosen axis."
-   ]
+    "<span class=\"fl-inline\">m=-2,-1,0,1,2</span>.",
+    "<span class=\"fl-inline\">m=0,1,2</span>.",
+    "<span class=\"fl-inline\">m=-3,-2,-1,0,1,2,3</span>.",
+    "<span class=\"fl-inline\">m=\\pm2</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('3-19', 'practice', {
     "Positive probability in one lobe and an equally large negative probability in the other.",
     "Classically opposite directions of an electron's orbital velocity at the same instant.",
     "A relative phase of the probability amplitude."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-10",
@@ -105,10 +114,11 @@ Feynman.add('3-19', 'practice', {
    "prompt": "<p>Under spatial inversion <b><i>r</i></b> <i>maps to -</i> <b><i>r</i></b>, how does a hydrogen orbital with angular number <i>l</i> transform?</p>",
    "choices": [
     "It always remains unchanged because the Coulomb potential is spherically symmetric.",
-    "It acquires the factor <i>(-1)<sup>l</sup></i>.",
+    "It acquires the factor <span class=\"fl-inline\">(-1)^\\ell</span>.",
     "It always changes sign because inversion reverses every position vector.",
-    "It acquires the factor <i>(-1)<sup>m</sup></i>, so parity depends on the chosen measurement axis."
-   ]
+    "It acquires the factor <span class=\"fl-inline\">(-1)^m</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",

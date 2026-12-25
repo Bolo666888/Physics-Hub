@@ -2,101 +2,101 @@ Feynman.add('3-19', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The chapter isolates the dominant Coulomb binding problem by fixing the much heavier proton and retaining the electron's nonrelativistic kinetic energy. Deeper check: Estimate whether the correction is larger for ordinary hydrogen or a hydrogen isotope with a heavier nucleus.</p>",
+  "why": "<p>With the heavy proton held at the origin, the kinetic term is <span class=\"fl-inline\">\\mathbf p^2/(2m_e)</span> and the potential is <span class=\"fl-inline\">-\\kappa/r</span>. Allowing a nucleus of mass <span class=\"fl-inline\">M</span> to recoil replaces <span class=\"fl-inline\">m_e</span> in the relative motion by</p><span class=\"fl-display\">\\mu=\\frac{m_e M}{m_e+M}.</span><p>The fractional reduction of the binding scale is <span class=\"fl-inline\">1-\\mu/m_e=m_e/(M+m_e)</span>. It is larger for ordinary hydrogen than for an isotope with a heavier nucleus.</p>",
   "other": {
-   "B": "<p>Quantum stationary states are amplitudes, not prescribed classical trajectories; classical accelerated charge radiation is not the model.</p>",
-   "C": "<p>Spin, fine structure, recoil, and radiative effects are explicit omissions, so this description cannot include them exactly.</p>",
-   "D": "<p>The potential is <i>-κ/r</i>, which approaches zero rather than growing as a uniform confining force.</p>"
+   "B": "<p>Circular trajectories are absent from the operator. It acts on a spatial amplitude with a distribution of positions.</p>",
+   "C": "<p>A quadratic kinetic term and a scalar Coulomb potential omit relativistic corrections and spin-dependent splittings.</p>",
+   "D": "<p>A uniform force would have constant magnitude. The Coulomb force instead decreases as <span class=\"fl-inline\">1/r^2</span>.</p>"
   }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>A negative total energy lies below the separated-particle threshold, so finite energy must be supplied to reach the continuum. Deeper check: Explain how the ionization threshold should be relabeled after the shift.</p>",
+  "why": "<p>At large separation the potential approaches zero. A state with <span class=\"fl-inline\">E&lt;0</span> lies below the lowest free relative kinetic energy, so at least <span class=\"fl-inline\">-E</span> must be supplied for ionization.</p><p>Adding a constant <span class=\"fl-inline\">C</span> to the Hamiltonian gives <span class=\"fl-inline\">E'=E+C</span> and moves the threshold to <span class=\"fl-inline\">C</span>. The physical ionization energy remains <span class=\"fl-inline\">C-E'=-E</span>.</p>",
   "other": {
-   "A": "<p>Probability density is <i>|ψ|<sup>2</sup></i> and cannot inherit the sign of the potential.</p>",
-   "C": "<p>The kinetic expectation is nonnegative; binding results because the attractive potential contribution is more negative.</p>",
-   "D": "<p>The sign of the stationary phase exponent does not turn measured transition-frequency magnitudes negative.</p>"
+   "A": "<p>The probability density is <span class=\"fl-inline\">|\\psi|^2</span> and stays nonnegative regardless of the potential's sign.</p>",
+   "C": "<p>The mean kinetic energy is nonnegative. A sufficiently negative potential contribution binds the system.</p>",
+   "D": "<p>Spectral frequencies come from energy differences. A common shift changes the overall phase without changing those differences.</p>"
   }
  },
  "MCQ-03": {
   "answer": "B",
   "page": 3,
-  "why": "<p>For spherical symmetry, <i>r<sup>−1</sup>d<sup>2</sup>(rψ)/dr<sup>2</sup></i> appears in the Laplacian; defining <i>f=rψ</i> exposes a one-dimensional-looking equation. Deeper check: Write the reduced radial equation for a three-dimensional isotropic harmonic potential.</p>",
+  "why": "<p>For an angularly independent wave, <span class=\"fl-inline\">\\nabla^2\\psi=(r\\psi)''/r</span> for <span class=\"fl-inline\">r&gt;0</span>. Multiply the equation by <span class=\"fl-inline\">r</span> and set <span class=\"fl-inline\">f=r\\psi</span> to get</p><span class=\"fl-display\">-\\frac{\\hbar^2}{2m}f''+V(r)f=Ef,\\qquad f(0)=0.</span><p>For an isotropic oscillator the same reduction gives <span class=\"fl-inline\">V(r)=m\\omega^2r^2/2</span>. The radial domain is still <span class=\"fl-inline\">r\\ge0</span>. Using <span class=\"fl-inline\">\\rho=r/a_0</span> merely rescales the reduced function.</p>",
   "other": {
-   "A": "<p>The substitution simplifies the kinetic term but the attractive <i>-κ/r</i> potential remains essential.</p>",
-   "C": "<p>The radial norm becomes proportional to <i>∫|f|<sup>2</sup>dr</i>, not to an unweighted integral of <i>|ψ|<sup>2</sup></i>.</p>",
-   "D": "<p>Regular s-state amplitudes such as <i>1s</i> may be finite and nonzero at the origin; only <i>f(0)=0</i>.</p>"
+   "A": "<p>Multiplying by <span class=\"fl-inline\">r</span> changes <span class=\"fl-inline\">V\\psi</span> to <span class=\"fl-inline\">Vf</span> in the reduced equation. The Coulomb attraction remains.</p>",
+   "C": "<p>For the spherical wave the norm is <span class=\"fl-inline\">4\\pi\\int |f|^2dr</span>, retaining the radial factor through <span class=\"fl-inline\">f</span>.</p>",
+   "D": "<p>Regularity requires <span class=\"fl-inline\">f(0)=0</span>. The ratio <span class=\"fl-inline\">f/r</span> can approach a finite nonzero value, as in the ground state.</p>"
   }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The large-order recurrence reconstructs a growing exponential; termination removes that component and preserves decay at infinity. Deeper check: Connect <i>α=1/n</i> to both the spatial decay length and the energy <i>E<sub>n</sub></i>.</p>",
+  "why": "<p>With <span class=\"fl-inline\">\\rho=r/a_0</span> and <span class=\"fl-inline\">f=e^{-\\alpha\\rho}\\sum a_k\\rho^k</span>, the large-order coefficient ratio approaches <span class=\"fl-inline\">2\\alpha/k</span>. A generic regular series grows like <span class=\"fl-inline\">e^{2\\alpha\\rho}</span> up to powers, leaving exponential growth even after the prefactor.</p><p>Termination at <span class=\"fl-inline\">k=n</span> requires <span class=\"fl-inline\">\\alpha n=1</span>. This gives a decay length <span class=\"fl-inline\">na_0</span> for the exponential factor and energy <span class=\"fl-inline\">-E_R/n^2</span>.</p>",
   "other": {
-   "A": "<p>Many infinite series converge near the origin; the actual failure here is their large-radius asymptotic growth.</p>",
-   "B": "<p>Excited bound states legitimately contain higher powers and radial nodes before the finite polynomial ends.</p>",
-   "C": "<p>The Coulomb potential is continuous for every positive radius and its singular origin is handled by regularity, not polynomial degree.</p>"
+   "A": "<p>The series can be regular at zero. The failure occurs in the distant tail of the regular nonterminating solution.</p>",
+   "B": "<p>Powers of radius are integrable when multiplied by a decaying exponential. Excited states require such polynomials.</p>",
+   "C": "<p>Choosing the series degree selects a solution at a particular energy. It cannot change the potential.</p>"
   }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Series termination gives <i>α=1/n</i> and <i>ε=-α<sup>2</sup></i>, hence <i>E<sub>n</sub>=-E<sub>R</sub>/n<sup>2</sup></i>. Deeper check: Use a large-<i>n</i> expansion to find the leading <i>n</i>-dependence of the spacing.</p>",
+  "why": "<p>Regularity and decay require <span class=\"fl-inline\">\\alpha=1/n</span> with <span class=\"fl-inline\">\\alpha^2=-E/E_R</span>. Thus the levels approach the ionization threshold from below. Their adjacent separation is</p><span class=\"fl-display\">E_{n+1}-E_n=E_R\\frac{2n+1}{n^2(n+1)^2}</span><span class=\"fl-display\">\\simeq \\frac{2E_R}{n^3}\\quad(n\\gg1).</span><p>The shrinking spacing follows from the difference of inverse squares.</p>",
   "other": {
-   "A": "<p>Bound energies are negative and approach zero in magnitude, contrary to positive quadratic growth.</p>",
-   "B": "<p>The pure Coulomb energy depends on <i>n</i>, while <i>l</i> labels degenerate angular multiplets.</p>",
-   "C": "<p>Projection counting sets degeneracy, not the inverse-square energy law.</p>"
+   "A": "<p>This predicts positive energies and growing separation, incompatible with the bound spectrum below zero.</p>",
+   "B": "<p>The ground state has <span class=\"fl-inline\">\\ell=0</span> and a finite energy. This denominator would be zero.</p>",
+   "C": "<p>The number of magnetic substates counts a degeneracy. The <span class=\"fl-inline\">1s</span> and <span class=\"fl-inline\">2s</span> states have the same projection count but different energies.</p>"
   }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Although <i>|ψ|<sup>2</sup> ∝ </i><span class=\"fl-inline\">e^{-2r/a_0}</span> is maximal at zero, shell probability includes <i>4π r<sup>2</sup></i> and peaks at <i>r=a<sub>0</sub></i>. Deeper check: Explain how a detector binned by equal volumes would display the same state differently.</p>",
+  "why": "<p>The density <span class=\"fl-inline\">|\\psi|^2\\propto e^{-2r/a_0}</span> decreases outwards. Equal radial widths sample increasing shell areas, so the radial density is <span class=\"fl-inline\">p(r)=4\\pi r^2|\\psi|^2</span>. For <span class=\"fl-inline\">r&gt;0</span> its logarithmic derivative is</p><span class=\"fl-display\">\\frac{p'(r)}{p(r)}=\\frac2r-\\frac2{a_0}.</span><p>It changes from positive to negative at <span class=\"fl-inline\">a_0</span>. Equal small volume bins instead follow the local density and favor the region nearest the center.</p>",
   "other": {
-   "B": "<p>The shell volume tends to zero at the nucleus, so radial probability cannot share the density maximum there.</p>",
-   "C": "<p>Normalization fixes an overall factor; it does not attach <i>r<sup>2</sup></i> to the pointwise density.</p>",
-   "D": "<p>The <i>1s</i> density is finite at the nucleus, while the shell probability vanishes there.</p>"
+   "B": "<p>The area of a shell tends to zero at the center, so the radial probability density vanishes there.</p>",
+   "C": "<p>Multiplication by <span class=\"fl-inline\">4\\pi r^2</span> accounts for the volume of a shell. The local density lacks that factor.</p>",
+   "D": "<p>The ground-state amplitude is finite and nonzero at the center, while the area factor vanishes.</p>"
   }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The radial-node count is <i>n-l-1=4-1-1=2</i>; angular nodes are counted separately. Deeper check: Compare the total nodal count for <i>4s</i>, <i>4p</i>, <i>4d</i>, and <i>4f</i>.</p>",
+  "why": "<p>Count zeros at positive finite radius. The radial polynomial has <span class=\"fl-inline\">n-\\ell-1</span> such zeros, so <span class=\"fl-inline\">4p</span> has <span class=\"fl-inline\">4-1-1=2</span>. Across <span class=\"fl-inline\">4s,4p,4d,4f</span> the radial counts are <span class=\"fl-inline\">3,2,1,0</span>. In the usual real orbital basis the angular counts are <span class=\"fl-inline\">0,1,2,3</span>, giving three nodes in each case.</p>",
   "other": {
-   "A": "<p>A p-orbital has one angular node, but its radial-node count varies with <i>n</i>.</p>",
-   "C": "<p>The ground member in a fixed <i>l</i> family can have zero radial nodes, so the count is not simply <i>n-1</i> for all <i>l</i>.</p>",
-   "D": "<p>Magnetic projections are alternative states and do not create additional radial zeros in one orbital.</p>"
+   "A": "<p>One describes the angular node of a real <span class=\"fl-inline\">p</span> orbital. The radial polynomial here is quadratic.</p>",
+   "C": "<p>Three radial zeros occur for <span class=\"fl-inline\">4s</span>. One unit of orbital angular momentum reduces that count by one.</p>",
+   "D": "<p>Changing <span class=\"fl-inline\">m</span> leaves the radial factor unchanged. Magnetic degeneracy supplies no additional radial zeros.</p>"
   }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 5,
-  "why": "<p>A fixed integer <i>l</i> has <i>2l+1</i> projections in unit steps from <i>-l</i> through <i>+l</i>. Deeper check: List the seven <i>m</i>-values and then state the full electron capacity.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\ell=2</span>, start at <span class=\"fl-inline\">m=-\\ell</span> and increase by one through <span class=\"fl-inline\">+\\ell</span>. The five values give ten spin orbitals when both electron spin projections are available.</p><p>The seven-value list belongs to <span class=\"fl-inline\">\\ell=3</span>, with <span class=\"fl-inline\">m=-3,-2,-1,0,1,2,3</span>. Its full subshell holds fourteen electrons.</p>",
   "other": {
-   "B": "<p>Negative projection is allowed and refers to orientation along the measurement axis, not negative magnitude.</p>",
-   "C": "<p>Seven projections belong to <i>l=3</i>, the f-subshell, rather than <i>l=2</i>.</p>",
-   "D": "<p>Intermediate projections are genuine eigenvalues; the vector is not forced to align completely with the axis.</p>"
+   "B": "<p>A negative component of angular momentum is allowed even though its magnitude is nonnegative.</p>",
+   "C": "<p>The extreme projections in this list have <span class=\"fl-inline\">|m|=3</span>, greater than <span class=\"fl-inline\">\\ell=2</span>.</p>",
+   "D": "<p>The two extremal projections omit the three intermediate ones generated by the ladder operators.</p>"
   }
  },
  "MCQ-09": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Orbital pictures encode the sign or complex phase of <i>ψ</i>; probability is <i>|ψ|<sup>2</sup></i>, so both lobes have nonnegative density. Deeper check: Sketch constructive and destructive combinations of two facing lobes.</p>",
+  "why": "<p>A sign reversal of a real orbital is a relative phase of <span class=\"fl-inline\">\\pi</span>. Both lobes still give nonnegative density. To see why the sign matters, let two facing orbital contributions have equal magnitude <span class=\"fl-inline\">b</span> at one point. Before any overall normalization,</p><span class=\"fl-display\">|b+b|^2=4|b|^2,\\qquad |b-b|^2=0.</span><p>The second combination has a node there, while the first reinforces the amplitude.</p>",
   "other": {
-   "A": "<p>An electron carries one charge sign; orbital phase coloring is not a spatial separation of charge.</p>",
-   "B": "<p>Born probabilities cannot be negative, so a signed lobe must not be read as signed probability.</p>",
-   "C": "<p>A stationary orbital is not a classical path with a velocity arrow assigned to each lobe.</p>"
+   "A": "<p>The electron has one fixed charge. A sign of the orbital amplitude does not mark a region of positive charge.</p>",
+   "B": "<p>Taking the squared modulus removes the sign of each isolated lobe.</p>",
+   "C": "<p>A real stationary spatial wavefunction can carry zero probability current even when it has lobes of opposite sign.</p>"
   }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Spherical harmonics have definite parity <i>(-1)<sup>l</sup></i>; even <i>l</i> states are even and odd <i>l</i> states are odd. Deeper check: Use parity to compare the value of an electric-dipole matrix element between two d-states.</p>",
+  "why": "<p>Inversion leaves <span class=\"fl-inline\">r</span> fixed and sends the direction to the opposite point on the sphere. A degree-<span class=\"fl-inline\">\\ell</span> spherical harmonic contributes the factor <span class=\"fl-inline\">(-1)^\\ell</span>, independent of <span class=\"fl-inline\">m</span>.</p><p>For two <span class=\"fl-inline\">d</span> states both factors are even, whereas the dipole operator is odd. The integral <span class=\"fl-inline\">\\langle d'|\\mathbf r|d\\rangle</span> changes sign under inversion and therefore vanishes.</p>",
   "other": {
-   "A": "<p>The Hamiltonian's symmetry permits parity eigenstates but does not require every eigenvalue to be <i>+1</i>.</p>",
-   "C": "<p>Vector reversal changes odd angular functions but leaves even ones unchanged.</p>",
-   "D": "<p>Parity is rotationally invariant and cannot depend on the axis-dependent projection label <i>m</i>.</p>"
+   "A": "<p>Symmetry of the Hamiltonian permits both even and odd eigenstates. A <span class=\"fl-inline\">p</span> orbital is odd.</p>",
+   "C": "<p>An <span class=\"fl-inline\">s</span> orbital depends only on radius and is unchanged by inversion.</p>",
+   "D": "<p>All orientations in the same <span class=\"fl-inline\">\\ell</span> multiplet share a parity. A <span class=\"fl-inline\">p</span> state with <span class=\"fl-inline\">m=0</span> is still odd.</p>"
   }
  },
  "MCQ-11": {
