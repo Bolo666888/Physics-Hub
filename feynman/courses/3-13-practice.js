@@ -135,13 +135,14 @@ Feynman.add('3-13', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>What is the simple-cubic three-dimensional dispersion with equal A and b?</p>",
+   "prompt": "<p>For a simple cubic lattice with spacing <span class=\"fl-inline\">b</span> and hopping <span class=\"fl-inline\">-A</span> along each axis, which expression gives <span class=\"fl-inline\">E(\\mathbf k)</span>?</p>",
    "choices": [
-    "<i>E<sub>0</sub>-2A[cos(k<sub>x</sub>b)+cos(k<sub>y</sub>b)+cos(k<sub>z</sub>b)]</i>",
-    "The one-axis expression <i>E<sub>0</sub>-2Acos(k<sub>x</sub>b)</i> with y and z hopping omitted",
-    "<i>E<sub>0</sub>-2Acos[(k<sub>x</sub>+k<sub>y</sub>+k<sub>z</sub>)b]</i>",
-    "<i>E<sub>0</sub>-A(k<sub>x</sub>+k<sub>y</sub>+k<sub>z</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">E_0-2A[\\cos(k_x b)+\\cos(k_y b)+\\cos(k_z b)]</span>",
+    "<span class=\"fl-inline\">E_0-2A\\cos(k_x b)</span>",
+    "<span class=\"fl-inline\">E_0-2A\\cos[(k_x+k_y+k_z)b]</span>",
+    "<span class=\"fl-inline\">E_0-Ab(k_x+k_y+k_z)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -152,18 +153,20 @@ Feynman.add('3-13', 'practice', {
     "The inverse-effective-mass tensor built from the k-space Hessian.",
     "The position-space probability tensor with no energy derivatives.",
     "A tensor made only from lattice-site labels."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>What shape is an isotropic parabolic constant-energy surface near a minimum?</p>",
+   "prompt": "<p>Just above an isotropic parabolic minimum in three dimensions, what shape is the constant-energy surface?</p>",
    "choices": [
     "A sphere in k space.",
     "A real-space cube fixed by the sample boundaries.",
     "A single point for every energy.",
     "A hyperbola independent of curvature sign."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
@@ -174,18 +177,20 @@ Feynman.add('3-13', 'practice', {
     "Different retained atomic orbitals or internal states generate distinct Bloch families.",
     "A reciprocal-lattice shift creates a new physical band each time.",
     "Normalization divides one band into several."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>What is a band gap?</p>",
+   "prompt": "<p>What is a bulk band gap in an ideal crystal?</p>",
    "choices": [
     "A spatial crack between two neighboring lattice sites.",
     "The finite spacing between every adjacent allowed k on a ring.",
     "An energy interval with no propagating stationary crystal states in the ideal band model.",
     "An interval containing all states of a filled band."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
@@ -426,52 +431,57 @@ Feynman.add('3-13', 'practice', {
     "By multiplying three one-dimensional probabilities.",
     "By taking the gradient with respect to position.",
     "By dividing E by the vector k componentwise.",
-    "<b><i>v</i></b> <i>=</i> ∇ <b><i><sub>k</sub></i></b> <i>E/</i>ℏ"
-   ]
+    "<span class=\"fl-inline\">\\mathbf v_g=\\nabla_{\\mathbf k}E/\\hbar</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>When may a scalar effective mass be adequate?</p>",
+   "prompt": "<p>When is a single finite scalar effective mass adequate for motion in all three directions?</p>",
    "choices": [
     "For every point in every anisotropic band, including saddle points with mixed curvature signs.",
     "Only outside all allowed bands.",
     "Near an approximately isotropic extremum whose principal curvatures have the same sign.",
     "When no hopping occurs."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What does unequal principal curvature produce?</p>",
+   "prompt": "<p>In the quadratic approximation just above a three-dimensional band minimum, what do unequal positive principal curvatures produce?</p>",
    "choices": [
     "A necessarily spherical surface.",
     "An ellipsoidal constant-energy surface.",
     "No group velocity.",
     "A loss of translation symmetry."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>What can coupling between compatible bands do?</p>",
+   "prompt": "<p>What can a nonzero coupling do where two compatible bands would otherwise cross?</p>",
    "choices": [
     "Force every energy to cross unchanged.",
     "Repel levels and open an avoided gap.",
     "Remove all periodicity.",
     "Make every state localized at one site."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Can changing k within one isolated band produce an energy inside its external gap?</p>",
+   "prompt": "<p>Can changing the real wave number within a single isolated band place a bulk Bloch state in an adjacent band gap?</p>",
    "choices": [
-    "No; the band dispersion remains within its own edge energies.",
-    "Yes, by adding a reciprocal-lattice vector to k.",
-    "Yes, because k labels are unrestricted energies.",
-    "Only by renormalizing the state."
-   ]
+    "No, its energy stays between the band extrema.",
+    "Yes, by adding a reciprocal lattice vector.",
+    "Yes, because every energy defines a real wave number.",
+    "Only after rescaling the state."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",

@@ -112,51 +112,51 @@ Feynman.add('3-13', 'answers', {
  "MCQ-12": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Each pair of axis neighbors contributes its own cosine, and differentiation gives velocity components. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Along each axis <span class=\"fl-inline\">i</span> the two neighbors give <span class=\"fl-inline\">-A(e^{ik_i b}+e^{-ik_i b})=-2A\\cos(k_i b)</span>. Add the three pairs. At <span class=\"fl-inline\">\\mathbf k=0</span> the total is <span class=\"fl-inline\">E_0-6A</span>, counting all six nearest neighbors once.</p>",
   "other": {
-   "B": "<p>Keeping only the <i>x</i> cosine omits the four neighbors along <i>y</i> and <i>z</i>. Each pair of axis neighbors contributes its own cosine, and differentiation gives velocity components.</p>",
-   "C": "<p>Separate neighbor pairs generate a sum of cosines, not one cosine of the component sum. Each pair of axis neighbors contributes its own cosine, and differentiation gives velocity components.</p>",
-   "D": "<p>A linear function of <b><i>k</i></b> is not reciprocal-periodic and is not the tight-binding spectrum. Each pair of axis neighbors contributes its own cosine, and differentiation gives velocity components.</p>"
+   "B": "<p>Keeping only the <i>x</i> cosine omits the four neighbors along <i>y</i> and <i>z</i>.</p>",
+   "C": "<p>Separate neighbor pairs generate a sum of cosines, not one cosine of the component sum.</p>",
+   "D": "<p>A linear function of <b><i>k</i></b> is not reciprocal-periodic and is not the tight-binding spectrum.</p>"
   }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Second derivatives of energy can differ by direction and form a symmetric tensor; a scalar cannot represent a saddle with mixed signs. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\mathbf q=\\mathbf k-\\mathbf k_0</span> near a smooth extremum. Its first derivatives vanish, so the leading energy change is generally quadratic.</p><span class=\"fl-display\">(m^{*-1})_{ij}=\\frac1{\\hbar^2}\\frac{\\partial^2 E}{\\partial k_i\\partial k_j}\\bigg|_{\\mathbf k_0}.</span><p>This symmetric tensor records both the principal curvatures and their directions. A single number cannot encode three different curvatures.</p>",
   "other": {
-   "A": "<p>A single scalar cannot encode direction-dependent curvature in an anisotropic crystal. Second derivatives of energy can differ by direction and form a symmetric tensor; a scalar cannot represent a saddle with mixed signs.</p>",
-   "C": "<p>A position-probability tensor contains no second derivatives of band energy. Second derivatives of energy can differ by direction and form a symmetric tensor; a scalar cannot represent a saddle with mixed signs.</p>",
-   "D": "<p>Integer site labels alone do not determine dynamical mass response. Second derivatives of energy can differ by direction and form a symmetric tensor; a scalar cannot represent a saddle with mixed signs.</p>"
+   "A": "<p>A single scalar cannot encode direction-dependent curvature in an anisotropic crystal.</p>",
+   "C": "<p>A position-probability tensor contains no second derivatives of band energy.</p>",
+   "D": "<p>Integer site labels alone do not determine dynamical mass response.</p>"
   }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Quadratic forms with equal or unequal coefficients generate spheres or ellipsoids. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>With <span class=\"fl-inline\">\\Delta E=E-E_{\\min}&gt;0</span>, the isotropic approximation gives</p><span class=\"fl-display\">|\\mathbf k-\\mathbf k_0|^2=\\frac{2m^*\\Delta E}{\\hbar^2}.</span><p>All allowed wave vectors are the same distance from <span class=\"fl-inline\">\\mathbf k_0</span>. The surface is a sphere that contracts to a point at the minimum.</p>",
   "other": {
-   "B": "<p>A real-space sample cube is unrelated to the constant-energy surface in k space. Quadratic forms with equal or unequal coefficients generate spheres or ellipsoids.</p>",
-   "C": "<p>Only the exact minimum is one point; energies just above it form a finite surface. Quadratic forms with equal or unequal coefficients generate spheres or ellipsoids.</p>",
-   "D": "<p>A hyperbola or hyperboloid arises from mixed-sign curvature, not a positive isotropic minimum. Quadratic forms with equal or unequal coefficients generate spheres or ellipsoids.</p>"
+   "B": "<p>A real-space sample cube is unrelated to the constant-energy surface in k space.</p>",
+   "C": "<p>Only the exact minimum is one point; energies just above it form a finite surface.</p>",
+   "D": "<p>A hyperbola or hyperboloid arises from mixed-sign curvature, not a positive isotropic minimum.</p>"
   }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Each orbital family supplies states, and hybridization changes their eigenvalues. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Each retained orbital in a unit cell supplies one independent Bloch basis vector for a given <span class=\"fl-inline\">\\mathbf k</span>. With two orbitals the Hamiltonian at each <span class=\"fl-inline\">\\mathbf k</span> is a two-by-two matrix. Its two eigenvalues trace two bands as <span class=\"fl-inline\">\\mathbf k</span> varies, allowing for degeneracies.</p>",
   "other": {
-   "A": "<p>One retained orbital supplies one Bloch state per k before spin, not unlimited unrelated values. Each orbital family supplies states, and hybridization changes their eigenvalues.</p>",
-   "C": "<p>A reciprocal-lattice shift relabels the same Bloch pattern and cannot create another band. Each orbital family supplies states, and hybridization changes their eigenvalues.</p>",
-   "D": "<p>Normalization changes amplitudes, not the number of Hamiltonian eigenvalue branches. Each orbital family supplies states, and hybridization changes their eigenvalues.</p>"
+   "A": "<p>One retained orbital supplies one Bloch state per k before spin, not unlimited unrelated values.</p>",
+   "C": "<p>A reciprocal-lattice shift relabels the same Bloch pattern and cannot create another band.</p>",
+   "D": "<p>Normalization changes amplitudes, not the number of Hamiltonian eigenvalue branches.</p>"
   }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 8,
-  "why": "<p>A gap is spectral, and reciprocal relabeling does not change energy. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">E_v</span> be the highest valence energy and <span class=\"fl-inline\">E_c</span> the lowest conduction energy in an ideal two-band crystal. For <span class=\"fl-inline\">E_c&gt;E_v</span> no bulk Bloch state has <span class=\"fl-inline\">E_v&lt;E&lt;E_c</span>. The gap width is <span class=\"fl-inline\">E_c-E_v</span>, independent of whether an available state is occupied.</p>",
   "other": {
-   "A": "<p>A spatial crack is a structural defect, whereas a band gap is an interval in the energy spectrum. A gap is spectral, and reciprocal relabeling does not change energy.</p>",
-   "B": "<p>Finite-ring k spacing occurs among allowed band states and is not a macroscopic forbidden interval. A gap is spectral, and reciprocal relabeling does not change energy.</p>",
-   "D": "<p>A filled band contains allowed occupied states; it is not itself an empty energy interval. A gap is spectral, and reciprocal relabeling does not change energy.</p>"
+   "A": "<p>A spatial crack is a structural defect, whereas a band gap is an interval in the energy spectrum.</p>",
+   "B": "<p>Finite-ring k spacing occurs among allowed band states and is not a macroscopic forbidden interval.</p>",
+   "D": "<p>A filled band contains allowed occupied states; it is not itself an empty energy interval.</p>"
   }
  },
  "MCQ-17": {
@@ -362,51 +362,51 @@ Feynman.add('3-13', 'answers', {
  "MCQ-37": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Each pair of axis neighbors contributes its own cosine, and differentiation gives velocity components. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>A narrow packet samples the change <span class=\"fl-inline\">\\delta E=\\nabla_{\\mathbf k}E\\cdot\\delta\\mathbf k</span>. In the wave phase this combines with <span class=\"fl-inline\">\\delta\\mathbf k\\cdot\\mathbf r</span> to translate the envelope with</p><span class=\"fl-display\">\\mathbf v_g=\\frac1\\hbar\\nabla_{\\mathbf k}E.</span><p>For the cubic cosine band each component is <span class=\"fl-inline\">v_i=(2Ab/\\hbar)\\sin(k_i b)</span>.</p>",
   "other": {
-   "A": "<p>Group velocity is ∇ <b><i><sub>k</sub></i></b> <i>E/</i>ℏ. Each pair of axis neighbors contributes its own cosine, and differentiation gives velocity components.</p>",
-   "B": "<p>A position-space gradient gives force from a potential, not band velocity. Each pair of axis neighbors contributes its own cosine, and differentiation gives velocity components.</p>",
-   "C": "<p>Componentwise <i>E/</i> <b><i>k</i></b> is a phase-velocity construction, not the vector derivative. Each pair of axis neighbors contributes its own cosine, and differentiation gives velocity components.</p>"
+   "A": "<p>Multiplying probabilities gives a dimensionless number. A velocity needs both a direction and units of length per time.</p>",
+   "B": "<p>A position-space gradient gives force from a potential, not band velocity.</p>",
+   "C": "<p>Componentwise <i>E/</i> <b><i>k</i></b> is a phase-velocity construction, not the vector derivative.</p>"
   }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Second derivatives of energy can differ by direction and form a symmetric tensor; a scalar cannot represent a saddle with mixed signs. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>When the three principal curvatures are nearly equal and nonzero, the quadratic energy change is approximately <span class=\"fl-inline\">\\hbar^2|\\mathbf q|^2/(2m^*)</span>. Rotating <span class=\"fl-inline\">\\mathbf q</span> then leaves the energy nearly unchanged. A saddle has curvatures of opposite signs and fails this test.</p>",
   "other": {
-   "A": "<p>A saddle has mixed curvature signs and cannot be represented by one scalar effective mass. Second derivatives of energy can differ by direction and form a symmetric tensor; a scalar cannot represent a saddle with mixed signs.</p>",
-   "B": "<p>Outside a band there is no propagating local extremum to approximate this way. Second derivatives of energy can differ by direction and form a symmetric tensor; a scalar cannot represent a saddle with mixed signs.</p>",
-   "D": "<p>Zero hopping makes a flat band with divergent, not ordinary finite, effective mass. Second derivatives of energy can differ by direction and form a symmetric tensor; a scalar cannot represent a saddle with mixed signs.</p>"
+   "A": "<p>A saddle has mixed curvature signs and cannot be represented by one scalar effective mass.</p>",
+   "B": "<p>Outside a band there is no propagating local extremum to approximate this way.</p>",
+   "D": "<p>Zero hopping makes a flat band with divergent, not ordinary finite, effective mass.</p>"
   }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Quadratic forms with equal or unequal coefficients generate spheres or ellipsoids. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>With positive principal masses <span class=\"fl-inline\">m_i^*</span>, the energy above the minimum is <span class=\"fl-inline\">\\Delta E=\\sum_i\\hbar^2q_i^2/(2m_i^*)</span>. The intercept along axis <span class=\"fl-inline\">i</span> is <span class=\"fl-inline\">\\sqrt{2m_i^*\\Delta E}/\\hbar</span>. Unequal intercepts turn the sphere into an ellipsoid, longest along the heaviest mass.</p>",
   "other": {
-   "A": "<p>Unequal positive principal curvatures give an ellipsoid. Quadratic forms with equal or unequal coefficients generate spheres or ellipsoids.</p>",
-   "C": "<p>Away from the exact extremum, the energy gradient and velocity are generally nonzero. Quadratic forms with equal or unequal coefficients generate spheres or ellipsoids.</p>",
-   "D": "<p>Anisotropic curvature does not by itself destroy lattice translation symmetry. Quadratic forms with equal or unequal coefficients generate spheres or ellipsoids.</p>"
+   "A": "<p>Unequal positive principal curvatures give an ellipsoid.</p>",
+   "C": "<p>Away from the exact extremum, the energy gradient and velocity are generally nonzero.</p>",
+   "D": "<p>Anisotropic curvature does not by itself destroy lattice translation symmetry.</p>"
   }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Each orbital family supplies states, and hybridization changes their eigenvalues. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>At a crossing of two bare bands at energy <span class=\"fl-inline\">E_*</span>, a nonzero coupling <span class=\"fl-inline\">V</span> between the states changes the eigenvalue condition to</p><span class=\"fl-display\">(E_*-E)^2-|V|^2=0.</span><p>The roots <span class=\"fl-inline\">E_*\\pm|V|</span> are split by <span class=\"fl-inline\">2|V|</span>. This avoided crossing opens a local gap, although other states may still occur at those energies elsewhere.</p>",
   "other": {
-   "A": "<p>Compatible-state coupling causes level repulsion rather than forcing an exact crossing. Each orbital family supplies states, and hybridization changes their eigenvalues.</p>",
-   "C": "<p>Hybridization preserves the underlying lattice periodicity. Each orbital family supplies states, and hybridization changes their eigenvalues.</p>",
-   "D": "<p>Bloch hybrid states remain extended in a perfect crystal; coupling alone does not pin them to one site. Each orbital family supplies states, and hybridization changes their eigenvalues.</p>"
+   "A": "<p>Compatible-state coupling causes level repulsion rather than forcing an exact crossing.</p>",
+   "C": "<p>Hybridization preserves the underlying lattice periodicity.</p>",
+   "D": "<p>Bloch hybrid states remain extended in a perfect crystal; coupling alone does not pin them to one site.</p>"
   }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 16,
-  "why": "<p>A gap is spectral, and reciprocal relabeling does not change energy. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>In the nearest-neighbor chain, <span class=\"fl-inline\">|\\cos(kb)|\\le1</span> confines the energy to <span class=\"fl-inline\">[E_0-2A,E_0+2A]</span> for real <span class=\"fl-inline\">k</span>. Changing <span class=\"fl-inline\">k</span> by <span class=\"fl-inline\">2\\pi/b</span> repeats the same energy. A decaying state in a gap would require different conditions, such as a defect.</p>",
   "other": {
-   "B": "<p>Adding a reciprocal-lattice vector leaves both the site pattern and energy unchanged. A gap is spectral, and reciprocal relabeling does not change energy.</p>",
-   "C": "<p>Within one isolated band, every k maps to an energy between that band's edges. A gap is spectral, and reciprocal relabeling does not change energy.</p>",
-   "D": "<p>Renormalization rescales a state and cannot move its eigenvalue into a gap. A gap is spectral, and reciprocal relabeling does not change energy.</p>"
+   "B": "<p>Adding a reciprocal-lattice vector leaves both the site pattern and energy unchanged.</p>",
+   "C": "<p>Within one isolated band, every k maps to an energy between that band's edges.</p>",
+   "D": "<p>Renormalization rescales a state and cannot move its eigenvalue into a gap.</p>"
   }
  },
  "MCQ-42": {
