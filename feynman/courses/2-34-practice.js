@@ -9,18 +9,20 @@ Feynman.add('2-34', 'practice', {
     "<i>χ<sub>m</sub>=1</i> for every diamagnet.",
     "<i>χ<sub>m</sub>&lt;0</i>.",
     "The sign is undefined because a diamagnet has no magnetic response."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>For a small weakly susceptible sample in an imposed field, which quantity controls the leading translational force?</p>",
+   "prompt": "<p>A small, weakly and linearly magnetizable isotropic sample has no permanent moment. Which spatial quantity controls its leading translational force in an imposed static magnetic field?</p>",
    "choices": [
     "The sign of <i>B</i> alone.",
     "A uniform value of <i>B</i> with no gradient.",
     "The spatial gradient ∇ <i>B<sup>2</sup></i>.",
     "The time derivative <i>dB/dt</i> even after equilibrium is reached."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-34', 'practice', {
     "Its magnetic energy has no spatial gradient.",
     "All magnetic moments vanish in a uniform field.",
     "The sample's mass becomes infinite."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('2-34', 'practice', {
     "<b><i>μ</i></b><i><sub>L</sub>=q m</i> <b><i>L</i></b>.",
     "<b><i>μ</i></b><i><sub>L</sub>=(q)/(2m)</i> <b><i>L</i></b>.",
     "<b><i>μ</i></b><i><sub>L</sub></i> is independent of <b><i>L</i></b>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('2-34', 'practice', {
     "They are always perpendicular.",
     "They are antiparallel.",
     "They have unrelated directions even in a definite orbital state."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-34', 'practice', {
     "<i>μ<sub>B</sub>=(e</i>ℏ<i>)/(2m<sub>e</sub>)</i>.",
     "<i>μ<sub>B</sub>=e</i>ℏ <i>m<sub>e</sub></i>.",
     "<i>μ<sub>B</sub>=(eB)/(2m<sub>e</sub>)</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-34', 'practice', {
     "It proves the electron is a classical charged shell rotating twice per orbit.",
     "It says spin has no angular momentum.",
     "It makes the electron's magnetic moment independent of spin."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-34', 'practice', {
     "<i>(d</i> <b><i>J</i></b> <i>)/(dt)=</i> <b><i>J</i></b> <i>B<sup>2</sup></i>.",
     "<i>(d</i> <b><i>J</i></b> <i>)/(dt)=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>.",
     "<i>(d</i> <b><i>J</i></b> <i>)/(dt)=0</i> for every orientation."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('2-34', 'practice', {
     "<i>ω<sub>p</sub>=γ/B</i>.",
     "<i>ω<sub>p</sub>=B<sup>2</sup>/|γ|</i>.",
     "<i>ω<sub>p</sub></i> is independent of field."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('2-34', 'practice', {
     "The torque is always zero.",
     "Alignment is forbidden even when relaxation exists.",
     "The magnetic moment cannot interact with a field."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -119,7 +129,8 @@ Feynman.add('2-34', 'practice', {
     "<i>E<sub>φ</sub>=0</i> because <i>B</i> is spatially uniform.",
     "<i>E<sub>φ</sub>=-(r<sub>⊥</sub> )/(2)(dB)/(dt)</i>.",
     "<i>E<sub>φ</sub>=-r<sub>⊥</sub> B<sup>2</sup></i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -130,7 +141,8 @@ Feynman.add('2-34', 'practice', {
     "It reinforces the field for every electron.",
     "It is perpendicular to the field.",
     "Its sign is random and averages to zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-34', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>Where does a small diamagnetic sample move in a nonuniform field?</p>",
+   "prompt": "<p>Where does a small weakly diamagnetic sample in vacuum tend to move in a slowly varying, nonuniform imposed magnetic field, neglecting other forces?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Toward the largest <span class=\"fl-inline\">B^2</span>, like a weak paramagnet.",
     "Toward the region of smaller <i>B<sup>2</sup></i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Along the field lines even when the magnitude is spatially constant.",
+    "Toward increasing <span class=\"fl-inline\">B^2</span> only if the applied field points north."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>What happens to the force if the applied field reverses while <i>B<sup>2</sup>(</i> <b><i>r</i></b> <i>)</i> is unchanged?</p>",
+   "prompt": "<p>Reverse a static imposed field everywhere, leaving <span class=\"fl-inline\">B^2(\\mathbf r)</span> unchanged. What happens to the leading translational force on a small isotropic sample whose moment is induced linearly?</p>",
    "choices": [
     "Its direction and magnitude are unchanged.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The force reverses because the field is a vector.",
+    "The force vanishes because the sample was initially magnetized in the opposite direction.",
+    "The force doubles because the magnetic moment also reverses."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Can a uniform field still exert torque on a misaligned permanent moment?</p>",
+   "prompt": "<p>Can a perfectly uniform magnetic field exert a torque on a misaligned permanent magnetic moment?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "Yes; <b><i>τ</i></b> <i>=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No. Every magnetic torque requires a field gradient.",
+    "Yes. Its magnitude always equals the scalar product <span class=\"fl-inline\">\\boldsymbol\\mu\\cdot\\mathbf B</span>.",
+    "Yes. The torque is <span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\mu\\times\\mathbf B</span>.",
+    "No. Torque must vanish whenever translational force vanishes."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>Does this ratio depend on circular-orbit radius or speed?</p>",
+   "prompt": "<p>Does the orbital gyromagnetic ratio of a nonrelativistic point charge in a circular orbit depend on its radius or speed at fixed charge and mass?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "No; both quantities contain the same factor <i>vr</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes. It grows linearly with the loop area.",
+    "No. Both quantities contain the same factor <span class=\"fl-inline\">vr</span>.",
+    "Yes. It falls inversely with speed because a faster particle spends less time per circuit.",
+    "It depends on the orbital frequency alone."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>How would the orientation change for a positive particle in the same orbit?</p>",
+   "prompt": "<p>A positive charge follows the same nonrelativistic orbit in the same direction as a negative charge. How are its own orbital moment and orbital angular momentum related?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "They are antiparallel because all moving charges carry negative current.",
+    "They are perpendicular because the Lorentz force is transverse.",
+    "The orbital moment is zero for a positive charge.",
     "Moment and angular momentum would be parallel."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Why is the nuclear magneton much smaller?</p>",
+   "prompt": "<p>Why is the nuclear magneton <span class=\"fl-inline\">\\mu_N=e\\hbar/(2m_p)</span> much smaller than the Bohr magneton?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It uses a much smaller elementary charge.",
+    "It uses a different quantum of angular momentum inside a nucleus.",
+    "It is defined by multiplying by the electron mass instead of dividing.",
     "Its mass denominator is the much larger proton mass."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Does a pure orbital electron contribution have the same ideal <i>g</i>-factor?</p>",
+   "prompt": "<p>Do the pure orbital and intrinsic spin contributions of an electron have the same ideal magnetic coupling factor?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "No; the orbital value is <i>g<sub>L</sub>=1</i>, while electron spin has <i>g<sub>s</sub></i> close to <i>2</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes. Both factors are exactly two because both contributions have the same charge.",
+    "No. The orbital value is <span class=\"fl-inline\">g_L=1</span>, while <span class=\"fl-inline\">g_s</span> is close to two.",
+    "Yes. Both factors are exactly one because they use the same <span class=\"fl-inline\">\\hbar</span>.",
+    "No. The orbital value is zero for all electrons and only spin contributes."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What geometrical direction has the torque?</p>",
+   "prompt": "<p>What is the direction of the torque on a magnetic dipole that is neither parallel nor antiparallel to a uniform field?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Along the projection of <span class=\"fl-inline\">\\boldsymbol\\mu</span> on <span class=\"fl-inline\">\\mathbf B</span>.",
     "Perpendicular to both <b><i>μ</i></b> and <b><i>B</i></b>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Parallel to the field for every orientation.",
+    "In the plane of the two vectors and toward the field."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>What happens to the precession direction when <b><i>B</i></b> reverses?</p>",
+   "prompt": "<p>Reverse a static field without changing its magnitude. For fixed signed gyromagnetic ratio <span class=\"fl-inline\">\\gamma</span>, how does the precession change?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "The sense stays fixed because <span class=\"fl-inline\">\\gamma</span> has not changed sign.",
+    "The positive angular frequency doubles while the axis stays fixed.",
+    "The precession ceases because the initial tilt is preserved.",
     "It reverses, while the positive frequency magnitude remains the same."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>What additional ingredient permits thermal alignment?</p>",
+   "prompt": "<p>Which additional mechanism can let an ensemble of precessing permanent moments approach thermal alignment in a fixed field?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Perfectly lossless precession for a longer time.",
+    "A uniform change of coordinates into a frame rotating with the moments.",
     "A dissipative relaxation channel that exchanges energy and angular momentum with the environment.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A torque that remains purely perpendicular to both the moment and the field for all time."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>Why does spatially uniform but time-varying <i>B</i> still create this field?</p>",
+   "prompt": "<p>Why does an axial magnetic field that is uniform in space but increasing in time induce a circulating electric field?</p>",
    "choices": [
     "Its changing flux through the loop is nonzero.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A uniform field necessarily has a nonzero spatial divergence.",
+    "The magnetic force does work along the velocity of each charge.",
+    "A time-independent magnetic flux forces a nonzero electric circulation."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What happens to the induced moment when the applied field reverses?</p>",
+   "prompt": "<p>A bound electron's weak-field orbital response is purely induced and diamagnetic. What happens to this induced contribution when the applied field reverses?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It retains its old direction because the charge sign is fixed.",
+    "It becomes parallel to the new field.",
+    "It vanishes permanently after one reversal.",
     "It reverses too, continuing to oppose the new field."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",

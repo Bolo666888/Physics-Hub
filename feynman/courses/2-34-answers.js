@@ -2,62 +2,62 @@ Feynman.add('2-34', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>A diamagnetic induced moment opposes the applied field, so its magnetization is opposite to <b><i>H</i></b> and the proportionality constant is negative.</p>"
+  "why": "<p>In the linear isotropic regime <span class=\"fl-inline\">\\mathbf M=\\chi_m\\mathbf H</span>. A diamagnetic response opposes the applied field, so the projection of <span class=\"fl-inline\">\\mathbf M</span> along <span class=\"fl-inline\">\\mathbf H</span> is negative. This requires <span class=\"fl-inline\">\\chi_m&lt;0</span>.</p>"
  },
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>The induced energy is proportional to <i>-χ<sub>m</sub> B<sup>2</sup></i>, so its spatial gradient produces a force proportional to <i>χ<sub>m</sub></i> ∇ <i>B<sup>2</sup></i>.</p>"
+  "why": "<p>The induced moment grows with field, <span class=\"fl-inline\">\\boldsymbol\\mu\\simeq\\chi_m V\\mathbf B/\\mu_0</span>. Integrating the response from zero field supplies the factor <span class=\"fl-inline\">1/2</span> in the potential. For a small isotropic sample in vacuum,</p><span class=\"fl-display\">\\mathbf F\\simeq\\frac{\\chi_m V}{2\\mu_0}\\nabla B^2.</span>"
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Translation of the sample through a uniform field does not change its magnetic energy, although a permanent moment can still experience torque.</p>"
+  "why": "<p>A translation through a uniform field places the sample in the same magnetic environment. For a fixed orientation its interaction energy therefore stays constant with position. The gradient giving the net translational force is zero.</p>"
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Current times orbital area gives <i>qvr/2</i>, while mechanical angular momentum is <i>mvr</i>; their ratio is <i>q/(2m)</i>.</p>"
+  "why": "<p>A charge completing a circle of radius <span class=\"fl-inline\">r</span> and speed <span class=\"fl-inline\">v</span> gives signed current <span class=\"fl-inline\">qv/(2\\pi r)</span>. Multiplication by area <span class=\"fl-inline\">\\pi r^2</span> gives <span class=\"fl-inline\">\\mu_L=qvr/2</span> along the positive orbital normal. Dividing by <span class=\"fl-inline\">L=mvr</span> gives <span class=\"fl-inline\">q/(2m)</span> with its sign.</p>"
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The electron charge is <i>q=-e</i>, so <b><i>μ</i></b><i><sub>L</sub>=-e</i> <b><i>L</i></b> <i>/(2m<sub>e</sub>)</i>.</p>"
+  "why": "<p>For an electron <span class=\"fl-inline\">q=-e</span> with <span class=\"fl-inline\">e&gt;0</span>. In <span class=\"fl-inline\">\\boldsymbol\\mu_L=(q/2m_e)\\mathbf L</span>, the negative coefficient makes the magnetic moment antiparallel to the electron's orbital angular momentum. Conventional current follows the opposite sense to the electron motion.</p>"
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The natural electron orbital moment is the magnitude of the orbital gyromagnetic ratio multiplied by one quantum of angular momentum.</p>"
+  "why": "<p>The magnitude of an electron's orbital moment per unit angular momentum is <span class=\"fl-inline\">e/(2m_e)</span>. Multiplying by the angular momentum unit <span class=\"fl-inline\">\\hbar</span> defines <span class=\"fl-inline\">\\mu_B=e\\hbar/(2m_e)</span>. A magnetic moment can be measured in <span class=\"fl-inline\">\\mathrm{J/T}</span> because its product with field is energy.</p>"
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Intrinsic spin is quantum mechanical; its <i>g</i>-factor specifies the moment-to-angular-momentum coupling without licensing a classical spinning-sphere picture.</p>"
+  "why": "<p>The spin moment satisfies <span class=\"fl-inline\">\\boldsymbol\\mu_s=-g_s\\mu_B\\mathbf S/\\hbar</span> for the electron. The factor near two fixes the magnetic coupling per unit of intrinsic angular momentum. It does not specify the mechanical rotation rate of a charged sphere.</p>"
  },
  "MCQ-08": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Magnetic torque is the vector cross product of moment and field and equals the rate of change of angular momentum.</p>"
+  "why": "<p>Angular momentum changes at the rate of the applied torque. A magnetic dipole has potential <span class=\"fl-inline\">-\\boldsymbol\\mu\\cdot\\mathbf B</span> and torque <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf B</span>. Thus <span class=\"fl-inline\">\\dot{\\mathbf J}=\\boldsymbol\\mu\\times\\mathbf B</span>, a vector equation with units of torque on both sides.</p>"
  },
  "MCQ-09": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Matching the torque equation to rigid vector rotation gives <b><i>Ω</i></b> <i>=-γ</i> <b><i>B</i></b>, whose magnitude is <i>|γ|B</i>.</p>"
+  "why": "<p>Insert <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span> to get <span class=\"fl-inline\">\\dot{\\mathbf J}=\\gamma\\mathbf J\\times\\mathbf B=(-\\gamma\\mathbf B)\\times\\mathbf J</span>. The precession vector is <span class=\"fl-inline\">-\\gamma\\mathbf B</span>. Its angular speed is <span class=\"fl-inline\">|\\gamma|B</span> for a tilted moment.</p>"
  },
  "MCQ-10": {
   "answer": "A",
   "page": 8,
-  "why": "<p>For a moment proportional to angular momentum, the scalar product of <b><i>J</i></b> with its time derivative vanishes; ideal motion is precession at fixed cone angle.</p>"
+  "why": "<p>The magnetic torque is perpendicular to both <span class=\"fl-inline\">\\mathbf J</span> and <span class=\"fl-inline\">\\mathbf B</span> when <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span>. Consequently <span class=\"fl-inline\">dJ^2/dt=0</span> and <span class=\"fl-inline\">d(\\mathbf J\\cdot\\mathbf B)/dt=0</span> for static field. The tip traces a cone with constant tilt.</p>"
  },
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Faraday's law around a circular loop gives <i>2π r<sub>⊥</sub> E<sub>φ</sub>=-π r<sub>⊥</sub> <sup>2</sup>dB/dt</i>.</p>"
+  "why": "<p>Choose positive circulation about <span class=\"fl-inline\">+z</span> by the right-hand rule. A circle of radius <span class=\"fl-inline\">r_\\perp</span> encloses flux <span class=\"fl-inline\">\\pi r_\\perp^2B</span>. Faraday's law gives <span class=\"fl-inline\">2\\pi r_\\perp E_\\phi=-\\pi r_\\perp^2\\dot B</span>. Division yields <span class=\"fl-inline\">E_\\phi=-r_\\perp\\dot B/2</span>.</p>"
  },
  "MCQ-12": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Faraday induction and the negative orbital gyromagnetic ratio combine to give <i>Δμ<sub>z</sub>&lt;0</i> when <i>B<sub>z</sub>&gt;0</i>, in accord with Lenz's law.</p>"
+  "why": "<p>During a slow ramp of the applied field the induced azimuthal force changes the mechanical orbital angular momentum. Converting that change into a moment gives <span class=\"fl-inline\">\\Delta\\mu_z=-q^2r_\\perp^2 B/(4m)</span> in the elementary fixed-radius estimate. The minus sign is the diamagnetic response.</p>"
  },
  "MCQ-13": {
   "answer": "A",
@@ -132,62 +132,62 @@ Feynman.add('2-34', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 17,
-  "why": "<p>A diamagnetic induced moment opposes the applied field, so its magnetization is opposite to <b><i>H</i></b> and the proportionality constant is negative. In the changed situation, Toward the region of smaller <i>B<sup>2</sup></i>.</p>"
+  "why": "<p>The effective energy of an induced response is <span class=\"fl-inline\">U\\simeq-\\chi_m V B^2/(2\\mu_0)</span> for volume <span class=\"fl-inline\">V</span>. With negative susceptibility the energy rises with <span class=\"fl-inline\">B^2</span>. The force <span class=\"fl-inline\">-\\nabla U</span> therefore points toward a weaker field.</p>"
  },
  "MCQ-27": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The induced energy is proportional to <i>-χ<sub>m</sub> B<sup>2</sup></i>, so its spatial gradient produces a force proportional to <i>χ<sub>m</sub></i> ∇ <i>B<sup>2</sup></i>. In the changed situation, Its direction and magnitude are unchanged.</p>"
+  "why": "<p>The induced moment reverses with the field. The effective energy is quadratic in field and therefore unchanged at each point. Its gradient, and hence the force, is also unchanged. A fixed permanent moment would obey a different rule.</p>"
  },
  "MCQ-28": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Translation of the sample through a uniform field does not change its magnetic energy, although a permanent moment can still experience torque. In the changed situation, Yes; <b><i>τ</i></b> <i>=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>.</p>"
+  "why": "<p>The energy <span class=\"fl-inline\">U=-\\mu B\\cos\\theta</span> depends on orientation even when it is independent of position. Differentiation with respect to angle gives a torque magnitude <span class=\"fl-inline\">\\mu B\\sin\\theta</span>. It vanishes only for collinear vectors or zero magnitudes.</p>"
  },
  "MCQ-29": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Current times orbital area gives <i>qvr/2</i>, while mechanical angular momentum is <i>mvr</i>; their ratio is <i>q/(2m)</i>. In the changed situation, No; both quantities contain the same factor <i>vr</i>.</p>"
+  "why": "<p>Increasing <span class=\"fl-inline\">r</span> or <span class=\"fl-inline\">v</span> multiplies both the current-loop moment and orbital angular momentum by the same factor. Their ratio contains only the signed charge and the mass. For general orbital motion the same factor multiplies the time-averaged angular momentum.</p>"
  },
  "MCQ-30": {
   "answer": "D",
   "page": 19,
-  "why": "<p>The electron charge is <i>q=-e</i>, so <b><i>μ</i></b><i><sub>L</sub>=-e</i> <b><i>L</i></b> <i>/(2m<sub>e</sub>)</i>. In the changed situation, Moment and angular momentum would be parallel.</p>"
+  "why": "<p>For <span class=\"fl-inline\">q&gt;0</span> the current follows the motion. Both the loop moment and angular momentum use the same right-hand normal. The coefficient <span class=\"fl-inline\">q/(2m)</span> is positive.</p>"
  },
  "MCQ-31": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The natural electron orbital moment is the magnitude of the orbital gyromagnetic ratio multiplied by one quantum of angular momentum. In the changed situation, Its mass denominator is the much larger proton mass.</p>"
+  "why": "<p>Their numerators are the same. The ratio <span class=\"fl-inline\">\\mu_N/\\mu_B=m_e/m_p</span> is about <span class=\"fl-inline\">1/1836</span>. A measured nuclear moment can include additional dimensionless coefficients, but the basic scale is set by the proton mass.</p>"
  },
  "MCQ-32": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Intrinsic spin is quantum mechanical; its <i>g</i>-factor specifies the moment-to-angular-momentum coupling without licensing a classical spinning-sphere picture. In the changed situation, No; the orbital value is <i>g<sub>L</sub>=1</i>, while electron spin has <i>g<sub>s</sub></i> close to <i>2</i>.</p>"
+  "why": "<p>The orbital relation gives <span class=\"fl-inline\">\\boldsymbol\\mu_L=-\\mu_B\\mathbf L/\\hbar</span>, so <span class=\"fl-inline\">g_L=1</span>. The spin coupling has <span class=\"fl-inline\">g_s</span> close to two. Equal projected angular momenta thus give different magnetic contributions.</p>"
  },
  "MCQ-33": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Magnetic torque is the vector cross product of moment and field and equals the rate of change of angular momentum. In the changed situation, Perpendicular to both <b><i>μ</i></b> and <b><i>B</i></b>.</p>"
+  "why": "<p>The cross product is normal to the plane formed by <span class=\"fl-inline\">\\boldsymbol\\mu</span> and <span class=\"fl-inline\">\\mathbf B</span>. The right-hand rule applied from moment toward field fixes its sense. If the dipole is proportional to angular momentum, the torque is also perpendicular to <span class=\"fl-inline\">\\mathbf J</span>.</p>"
  },
  "MCQ-34": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Matching the torque equation to rigid vector rotation gives <b><i>Ω</i></b> <i>=-γ</i> <b><i>B</i></b>, whose magnitude is <i>|γ|B</i>. In the changed situation, It reverses, while the positive frequency magnitude remains the same.</p>"
+  "why": "<p>The precession vector is proportional to the field vector. Reversing <span class=\"fl-inline\">\\mathbf B</span> reverses the sense about a fixed laboratory axis. Its norm <span class=\"fl-inline\">|\\gamma|B</span> and the period <span class=\"fl-inline\">2\\pi/(|\\gamma|B)</span> stay fixed.</p>"
  },
  "MCQ-35": {
   "answer": "C",
   "page": 22,
-  "why": "<p>For a moment proportional to angular momentum, the scalar product of <b><i>J</i></b> with its time derivative vanishes; ideal motion is precession at fixed cone angle. In the changed situation, A dissipative relaxation channel that exchanges energy and angular momentum with the environment.</p>"
+  "why": "<p>Coupling to neighboring spins or lattice vibrations can transfer energy and angular momentum. It allows populations to redistribute between magnetic energy levels. At finite temperature the resulting alignment is statistical and usually incomplete.</p>"
  },
  "MCQ-36": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Faraday's law around a circular loop gives <i>2π r<sub>⊥</sub> E<sub>φ</sub>=-π r<sub>⊥</sub> <sup>2</sup>dB/dt</i>. In the changed situation, Its changing flux through the loop is nonzero.</p>"
+  "why": "<p>Magnetic flux through a fixed loop is <span class=\"fl-inline\">BA</span> for this geometry. Its time derivative is <span class=\"fl-inline\">A\\dot B</span> even with no spatial gradient. Faraday's law ties this derivative to the circulation of the electric field.</p>"
  },
  "MCQ-37": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Faraday induction and the negative orbital gyromagnetic ratio combine to give <i>Δμ<sub>z</sub>&lt;0</i> when <i>B<sub>z</sub>&gt;0</i>, in accord with Lenz's law. In the changed situation, It reverses too, continuing to oppose the new field.</p>"
+  "why": "<p>To first order the induced magnetic moment is a negative multiple of the applied field. Reversing the applied field therefore reverses the induced moment as well. The induced component still opposes the new field.</p>"
  },
  "MCQ-38": {
   "answer": "B",
