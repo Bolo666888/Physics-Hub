@@ -82,17 +82,17 @@ Feynman.add('1-52', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Weight follows volume and scales as <i>λ<sup>3</sup></i>, while a supporting cross section scales as <i>λ<sup>2</sup></i>; their ratio therefore scales as <i>λ</i>.</p><p><b>Reasoning path:</b> Similarity preserves shape but not the relative scaling of volume and area. Because loading grows one power of <i>λ</i> faster than supporting cross section, a large animal or structure requires changed proportions rather than a geometrically enlarged copy.</p><p><b>Transfer check:</b> Divide the volume factor <i>λ<sup>3</sup></i> by the area factor <i>λ<sup>2</sup></i>.</p>",
+  "why": "<p>Keep density and gravitational acceleration fixed. Each of three lengths gains a factor <span class=\"fl-inline\">\\lambda</span> in the volume, but only two do in a supporting cross section. Thus</p><span class=\"fl-display\">\\frac{W'}{A'}=\\frac{\\lambda^3W}{\\lambda^2A}=\\lambda\\frac WA.</span><p>Doubling every length multiplies the weight by eight and the area by four, doubling the load per unit area.</p>",
   "other": {
-   "B": "<p>That would make rescaling a dynamical symmetry and ignores the square-cube mismatch.</p>",
-   "C": "<p>This omits one power from the volume-to-area ratio.</p>",
+   "B": "<p>An unchanged ratio would require the supporting area to grow at the same rate as the weight.</p>",
+   "C": "<p>This is the area factor alone. The ratio requires dividing the weight factor by the area factor.</p>",
    "D": "<p>That is the weight scaling alone, not weight divided by area.</p>"
   }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Rotation has acceleration and supplies measurable inertial effects, unlike a constant-velocity change between inertial frames.</p><p><b>Reasoning path:</b> Constant angular speed still means continually changing velocity direction, hence acceleration. A Foucault pendulum, gyroscope, or freely released object can reveal the rotation without looking outside, so this frame change is not equivalent to inertial translation.</p><p><b>Transfer check:</b> Release an object in the rotating frame and predict its apparent sideways deflection.</p>",
+  "why": "<p>A frame turning at fixed angular velocity <span class=\"fl-inline\">\\boldsymbol\\Omega</span> has an accelerating grid away from its axis. A free object at position <span class=\"fl-inline\">\\mathbf r</span> moving with rotating-frame velocity <span class=\"fl-inline\">\\mathbf v'</span> has the apparent acceleration terms</p><span class=\"fl-display\">-2\\boldsymbol\\Omega\\times\\mathbf v'</span><span class=\"fl-display\">{}-\\boldsymbol\\Omega\\times(\\boldsymbol\\Omega\\times\\mathbf r).</span><p>For rotation about <span class=\"fl-inline\">+z</span>, a radial release with velocity along <span class=\"fl-inline\">+x</span> deflects toward <span class=\"fl-inline\">-y</span> through the first term. The second points away from the axis even at zero relative velocity.</p>",
   "other": {
    "A": "<p>Rotation can be detected locally with gyroscopes, pendulums, and inertial forces.</p>",
    "B": "<p>A rotation changes direction continuously and is not a translation.</p>",
@@ -102,9 +102,9 @@ Feynman.add('1-52', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Position is time-even while differentiation introduces a minus sign for velocity; acceleration is time-even again.</p><p><b>Reasoning path:</b> Construct the reversed history rather than merely negating one variable. At clock reading <i>t</i>, use the original position at <i>-t</i>; differentiation then determines the signs of velocity and acceleration automatically and prevents a parity-time confusion.</p><p><b>Transfer check:</b> Differentiate <b><i>r</i></b> <i>(-t)</i> once and twice to determine the signs.</p>",
+  "why": "<p>Trace the same positions in reverse time by setting <span class=\"fl-inline\">\\mathbf r'(t)=\\mathbf r(-t)</span>. Each differentiation introduces one factor <span class=\"fl-inline\">-1</span> from the chain rule,</p><span class=\"fl-display\">\\mathbf v'(t)=-\\mathbf v(-t),\\qquad \\mathbf a'(t)=\\mathbf a(-t).</span><p>The particle therefore passes each position with reversed velocity and the same acceleration as at the corresponding original event.</p>",
   "other": {
-   "A": "<p>That is closer to parity and is not the time-reversed history.</p>",
+   "A": "<p>Negating position at the same time is a spatial inversion. Differentiating that proposed position would also negate the velocity.</p>",
    "C": "<p>Leaving the entire history unchanged does not reverse its temporal order.</p>",
    "D": "<p>Differentiating <b><i>r</i></b> <i>(-t)</i> produces the missing minus sign.</p>"
   }
@@ -112,7 +112,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The phenomenological subsystem equation loses information into a reservoir; reversing the complete microscopic state requires reversing that reservoir as well.</p><p><b>Reasoning path:</b> The drag equation is a reduced description. In a microscopic reversal, molecules in the bath must return with precisely correlated velocities that restore the lost mechanical energy. Reversing only the visible body's velocity is not the reversed complete state.</p><p><b>Transfer check:</b> Enlarge the boundary to include heat, sound, and microscopic motion in the surroundings.</p>",
+  "why": "<p>For drag alone with <span class=\"fl-inline\">b&gt;0</span>, the kinetic energy changes at the rate</p><span class=\"fl-display\">\\dot K=\\mathbf F\\cdot\\mathbf v=-b|\\mathbf v|^2.</span><p>Reversing the velocity still gives negative power. A reversed movie would show the body gaining energy. To reproduce that movie under reversible microscopic dynamics, one would also need the coordinated incoming sound, molecular motions and other correlations that the drag law leaves out.</p>",
   "other": {
    "A": "<p>Velocity is time-odd under time reversal.</p>",
    "B": "<p>Energy can be conserved in the enlarged closed system.</p>",

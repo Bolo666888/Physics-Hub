@@ -99,13 +99,14 @@ Feynman.add('1-52', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>A geometrically similar animal is enlarged by factor <i>λ</i>. Its weight-to-supporting-area ratio scales as</p>",
+   "prompt": "<p>A geometrically similar animal is enlarged by a linear factor <span class=\"fl-inline\">\\lambda</span> at unchanged density and gravitational acceleration. By what factor does its weight per unit supporting area change?</p>",
    "choices": [
-    "<i>λ</i>",
-    "<i>λ<sup>0</sup></i>",
-    "<i>λ<sup>2</sup></i>",
-    "<i>λ<sup>3</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\lambda</span>",
+    "<span class=\"fl-inline\">\\lambda^0</span>",
+    "<span class=\"fl-inline\">\\lambda^2</span>",
+    "<span class=\"fl-inline\">\\lambda^3</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -116,29 +117,32 @@ Feynman.add('1-52', 'practice', {
     "only a constant spatial translation",
     "centrifugal and Coriolis effects",
     "a universal change in particle mass"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 6,
    "prompt": "<p>Under ideal time reversal, which transformation is correct for a particle trajectory?</p>",
    "choices": [
-    "<b><i>r</i></b> <i>'(t)=-</i> <b><i>r</i></b> <i>(t)</i> with unchanged velocity",
-    "<b><i>r</i></b> <i>'(t)=</i> <b><i>r</i></b> <i>(-t)</i> and <b><i>v</i></b> <i>'(t)=-</i> <b><i>v</i></b> <i>(-t)</i>",
-    "<b><i>r</i></b> <i>'(t)=</i> <b><i>r</i></b> <i>(t)</i> and <b><i>v</i></b> <i>'(t)=</i> <b><i>v</i></b> <i>(t)</i>",
-    "<b><i>r</i></b> <i>'(t)=</i> <b><i>r</i></b> <i>(-t)</i> and <b><i>v</i></b> <i>'(t)=</i> <b><i>v</i></b> <i>(-t)</i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf r'(t)=-\\mathbf r(t)</span> with unchanged velocity",
+    "<span class=\"fl-inline\">\\mathbf r'(t)=\\mathbf r(-t)</span> and <span class=\"fl-inline\">\\mathbf v'(t)=-\\mathbf v(-t)</span>",
+    "<span class=\"fl-inline\">\\mathbf r'(t)=\\mathbf r(t)</span> and <span class=\"fl-inline\">\\mathbf v'(t)=\\mathbf v(t)</span>",
+    "<span class=\"fl-inline\">\\mathbf r'(t)=\\mathbf r(-t)</span> and <span class=\"fl-inline\">\\mathbf v'(t)=\\mathbf v(-t)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>A friction law <b><i>F</i></b> <i>=-b</i> <b><i>v</i></b> appears time-irreversible mainly because</p>",
+   "prompt": "<p>A drag force <span class=\"fl-inline\">\\mathbf F=-b\\mathbf v</span> with <span class=\"fl-inline\">b&gt;0</span> appears time-irreversible mainly because</p>",
    "choices": [
     "velocity is time-even",
     "energy is never conserved microscopically",
     "all fundamental interactions violate time reversal maximally",
     "it omits the environmental degrees of freedom receiving energy and correlations"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
