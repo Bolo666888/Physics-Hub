@@ -58,7 +58,7 @@ Feynman.add('2-33', 'lessons', [
     "body": "<p>How does the plane-wave phasor turn Maxwell's differential equations into algebra and reveal what phase must match along an interface?</p>"
    },
    {
-    "body": "<p>Represent fields by phasors proportional to <i>e<sup>i(</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−ω t)</sup></i>. Then <i>∂/∂ t</i> becomes <i>-iω</i> and ∇ becomes <i>i</i> <b><i>k</i></b>. In an isotropic nonmagnetic medium, <i>k=ñω/c</i>, possibly complex. Maxwell-Faraday gives <b><i>B</i></b> <i>=</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b> <i>/ω</i>, and a source-free transverse wave has <b><i>k</i></b> <i>·</i> <b><i>D</i></b> <i>=0</i>.</p><span class=\"fl-display\">\\nabla \\longrightarrow i\\mathbf k,\\quad\\frac{\\partial }{\\partial t}\\longrightarrow-i\\omega ,\\quad\\mathbf B=\\frac{\\mathbf k\\times\\mathbf E}{\\omega },\\quad\\mathbf k_{\\parallel i}=\\mathbf k_{\\parallel r}=\\mathbf k_{\\parallel t}</span>",
+    "body": "<p>Represent fields by phasors proportional to <span class=\"fl-inline\">e^{i(\\mathbf{k}\\cdot\\mathbf{r}-\\omega t)}</span>. Then <i>∂/∂ t</i> becomes <i>-iω</i> and ∇ becomes <i>i</i> <b><i>k</i></b>. In an isotropic nonmagnetic medium, <i>k=ñω/c</i>, possibly complex. Maxwell-Faraday gives <b><i>B</i></b> <i>=</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b> <i>/ω</i>, and a source-free transverse wave has <b><i>k</i></b> <i>·</i> <b><i>D</i></b> <i>=0</i>.</p><span class=\"fl-display\">\\nabla \\longrightarrow i\\mathbf k,\\quad\\frac{\\partial }{\\partial t}\\longrightarrow-i\\omega ,\\quad\\mathbf B=\\frac{\\mathbf k\\times\\mathbf E}{\\omega },\\quad\\mathbf k_{\\parallel i}=\\mathbf k_{\\parallel r}=\\mathbf k_{\\parallel t}</span>",
     "heading": "Building the model"
    },
    {
@@ -355,7 +355,7 @@ Feynman.add('2-33', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A second high-index prism is separated by gap <i>d</i>.</p><p><b>Plan.</b> Compare gap width with evanescent decay length.</p><p><b>Solution.</b> The field at the second prism scales roughly as <i>e<sup>−κ</sup><sub>e</sub> <sup>d</sup></i>, so transmitted power becomes appreciable for gaps of a few decay lengths or less.</p><p><b>Interpretation.</b> Near-field coupling converts the tail into a propagating wave.</p><p><b>Verification.</b> Transmission vanishes exponentially as the gap becomes large.</p><p><b>Extension.</b> Relate the effect to quantum tunneling mathematically.</p>",
+    "body": "<p><b>Problem.</b> A second high-index prism is separated by gap <i>d</i>.</p><p><b>Plan.</b> Compare gap width with evanescent decay length.</p><p><b>Solution.</b> The field at the second prism scales roughly as <span class=\"fl-inline\">e^{-\\kappa_e d}</span>, so transmitted power becomes appreciable for gaps of a few decay lengths or less.</p><p><b>Interpretation.</b> Near-field coupling converts the tail into a propagating wave.</p><p><b>Verification.</b> Transmission vanishes exponentially as the gap becomes large.</p><p><b>Extension.</b> Relate the effect to quantum tunneling mathematically.</p>",
     "heading": "Worked Example 11 - Frustrated total reflection",
     "kind": "example"
    },

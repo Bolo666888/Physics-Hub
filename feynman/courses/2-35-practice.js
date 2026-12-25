@@ -128,7 +128,7 @@ Feynman.add('2-35', 'practice', {
    "choices": [
     "<i>M/(Nμ)=tanh(μ B/k<sub>B</sub>T)</i>.",
     "<i>M/(Nμ)=μ B/k<sub>B</sub>T</i> at every field.",
-    "<i>M/(Nμ)=e<sup>μ B/k</sup><sub>B</sub><sup>T</sup></i>.",
+    "<i>M/(Nμ)=</i><span class=\"fl-inline\">e^{\\mu B/(k_B T)}</span>.",
     "<i>M/(Nμ)=T/B</i>."
    ]
   },

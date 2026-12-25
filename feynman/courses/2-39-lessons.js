@@ -295,7 +295,7 @@ Feynman.add('2-39', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A Maxwell element is suddenly held at strain <i>e<sub>0</sub></i>. Find stress history.</p><p><b>Plan.</b> Set <i>de/dt=0</i> after the step in the relaxation equation.</p><p><b>Solution.</b> <i>σ(t)=σ(0)e<sup>−t/τ</sup><sub>R</sub></i>.</p><p><b>Interpretation.</b> Internal viscous rearrangement removes stress at fixed deformation.</p><p><b>Verification.</b> At long time the stress tends to zero.</p><p><b>Extension.</b> Contrast a Kelvin-Voigt solid at fixed strain.</p>",
+    "body": "<p><b>Problem.</b> A Maxwell element is suddenly held at strain <i>e<sub>0</sub></i>. Find stress history.</p><p><b>Plan.</b> Set <i>de/dt=0</i> after the step in the relaxation equation.</p><p><b>Solution.</b> <i>σ(t)=σ(0)</i><span class=\"fl-inline\">e^{-t/\\tau_R}</span>.</p><p><b>Interpretation.</b> Internal viscous rearrangement removes stress at fixed deformation.</p><p><b>Verification.</b> At long time the stress tends to zero.</p><p><b>Extension.</b> Contrast a Kelvin-Voigt solid at fixed strain.</p>",
     "heading": "Worked Example 9 - Stress relaxation",
     "kind": "example"
    },
