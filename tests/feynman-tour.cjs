@@ -17,7 +17,7 @@ function data(key, type) {
 async function visit({key, lessons, answers, mode}) {
   const [v,n] = key.split('-').map(Number);
   const root = document.getElementById('feynman');
-  const count = { starts: 0, lessons: 0, numbered: 0, examples: 0, checks: 0, prompts: 0, references: 0, expressions: 0, images: 0 };
+  const count = { starts: 0, lessons: 0, numbered: 0, examples: 0, checks: 0, prompts: 0, reviews: 0, references: 0, expressions: 0, images: 0 };
   const issues = [];
   let id = '';
   const requireTrue = (condition, message) => {
@@ -102,11 +102,12 @@ async function visit({key, lessons, answers, mode}) {
     verifyMath();
     for (const hide of hides) hide();
   }
-  if (mode !== 'lessons') for (const [slug, letter, reference] of answers) {
+  if (mode !== 'lessons') for (const [slug, letter, reference, section] of answers) {
     id = slug;
     await Feynman.render(v, n, 'practice', id);
     requireTrue(root.querySelector('#fl-question-id')?.textContent.startsWith(id+' '), 'question not loaded');
     const toggle = root.querySelector('.fl-solution .fl-toggle');
+    requireTrue(!root.querySelector('.fl-related'), 'lesson link visible before reveal');
     const givens = root.querySelector('.fl-givens');
     requireTrue(!!givens === !!reference, 'wrong data panel');
     if (givens) {
@@ -129,6 +130,16 @@ async function visit({key, lessons, answers, mode}) {
     }
     const hide = await reveal(toggle, letter ? 'Answer '+letter : 'Worked solution');
     if (letter) requireTrue(!root.querySelector('.fl-choices input:enabled'), 'choices not locked');
+    const links = root.querySelectorAll('.fl-related a');
+    requireTrue(links.length === Number(!!section), 'wrong number of lesson links');
+    if (section) {
+      const topic = lessons.find(([id]) => id === section);
+      const path = '#feynman/' + v + '/' + n + '/lesson/' + section;
+      requireTrue(links[0].getAttribute('href') === path, 'wrong lesson destination');
+      requireTrue(topic && links[0].textContent === 'Review ' + n + '.' + section + ' · ' + topic[1],
+        'wrong lesson label');
+      count.reviews++;
+    }
     root.querySelectorAll('details').forEach(el => { el.open = true; });
     verifyMath();
     hide();
@@ -153,8 +164,12 @@ async function run(browser, width, mode, filter) {
       l.groups.filter(g => g.kind === 'example').map(g => g.heading.match(/^Worked example (\d+[A-Z]?)\b/i)?.[1])
     ]);
     const packet = data(key, 'practice');
-    const answers = Object.entries(data(key, 'answers')).map(([id, a]) =>
-      [id, a.answer, (id.startsWith('MCQ-') ? packet.mcqReference : packet.frqReference) || packet.reference]);
+    const solutions = data(key, 'answers');
+    const answers = packet.questions.map(({ id, section }) => [
+      id, solutions[id].answer,
+      (id.startsWith('MCQ-') ? packet.mcqReference : packet.frqReference) || packet.reference,
+      section
+    ]);
     const result = await page.evaluate(visit, { key, lessons, answers, mode });
     for (const [k,n] of Object.entries(result.count)) totals[k] = (totals[k] || 0)+n;
     issues.push(...result.issues);
