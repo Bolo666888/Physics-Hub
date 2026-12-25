@@ -102,7 +102,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 6,
-  "why": "<p>A <i>2π</i> rotation gives <i>-I</i>, and a second gives <i>I</i>.</p>",
+  "why": "<p>For a spin-half rotation about a fixed axis the two eigenvalues are <span class=\"fl-inline\">e^{\\pm i\\theta/2}</span>. To recover the identity matrix both must be <span class=\"fl-inline\">+1</span>, which requires</p><span class=\"fl-display\">\\theta/2=2\\pi n,\\qquad n\\in\\mathbb Z.</span><p>The smallest positive angle is <span class=\"fl-inline\">4\\pi</span>. At <span class=\"fl-inline\">2\\pi</span> the entire spinor has opposite sign.</p>",
   "other": {
    "A": "<p>A quarter- or half-turn changes direction.</p>",
    "B": "<p>A <i>π</i> rotation is not identity.</p>",
@@ -112,7 +112,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-12": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The minus sign must become relative to a coherent reference amplitude.</p>",
+  "why": "<p>At one balanced output let each unrotated branch contribute amplitude <span class=\"fl-inline\">1/2</span>. The probability starts at <span class=\"fl-inline\">|1/2+1/2|^2=1</span>. A full spin turn on one arm changes it to</p><span class=\"fl-display\">P=|1/2-1/2|^2=0.</span><p>Keeping both branches coherent makes the relative sign visible. Other arm phases must be controlled to isolate it.</p>",
   "other": {
    "A": "<p>Norm is insensitive to global phase.</p>",
    "C": "<p>Directional probabilities return after <i>2π</i>.</p>",
@@ -122,7 +122,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The rotation swaps the channel meanings and includes the sign required so two such rotations give <i>-I</i>.</p>",
+  "why": "<p>For the passive <span class=\"fl-inline\">y</span> rotation, let <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>. At <span class=\"fl-inline\">\\theta=\\pi</span> these are zero and one, respectively. Thus</p><span class=\"fl-display\">R_y(\\pi)=\\begin{pmatrix}0&amp;1\\\\-1&amp;0\\end{pmatrix},</span><span class=\"fl-display\">R_y(\\pi)C=(C_-,-C_+)^T.</span><p>The minus sign makes a second such rotation give <span class=\"fl-inline\">-I</span>.</p>",
   "other": {
    "A": "<p>Identity cannot flip the axis.</p>",
    "B": "<p>Unitarity forbids annihilation.</p>",
@@ -132,17 +132,17 @@ Feynman.add('3-06', 'answers', {
  "MCQ-14": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The normalized unitary square root of the <i>180<sup>°</sup></i> transformation has the displayed signs.</p>",
+  "why": "<p>The chapter's passive <span class=\"fl-inline\">y</span> convention has the negative sine in the lower left. At <span class=\"fl-inline\">\\theta=\\pi/2</span> the two half-angle functions equal <span class=\"fl-inline\">1/\\sqrt2</span>, giving</p><span class=\"fl-display\">R_y(\\pi/2)C=\\frac1{\\sqrt2}</span><span class=\"fl-display\">\\quad\\times\\begin{pmatrix}C_++C_-\\\\-C_++C_-\\end{pmatrix}.</span><p>The two output rows have unit norm and zero overlap. Applying this same matrix twice gives the signed half-turn.</p>",
   "other": {
    "A": "<p>The analyzer axis has changed.</p>",
-   "B": "<p>The missing <i>1/√(2)</i> doubles the norm.</p>",
+   "B": "<p>Without the factor <span class=\"fl-inline\">1/\\sqrt2</span> the squared norm doubles. The displayed lower row also has the opposite sign from the specified convention.</p>",
    "C": "<p>A common phase alone cannot mix the outcomes.</p>"
   }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 8,
-  "why": "<p>A unitary one-parameter rotation group satisfies <i>R<sup>−1</sup>(θ)=R(-θ)</i>.</p>",
+  "why": "<p>The real <span class=\"fl-inline\">y</span>-rotation matrix has <span class=\"fl-inline\">\\cos(\\theta/2)</span> along the diagonal and opposite signed sines off it. Negating the angle flips just the two sine terms, exactly transposing the matrix,</p><span class=\"fl-display\">R_y(-\\theta)=R_y(\\theta)^\\dagger=R_y(\\theta)^{-1}.</span><p>This follows because the rows are orthonormal.</p>",
   "other": {
    "A": "<p>Entrywise squaring is not inversion.</p>",
    "C": "<p>Probability data generally cannot reconstruct phases.</p>",
@@ -352,7 +352,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Observables depend quadratically on the spinor.</p>",
+  "why": "<p>Build the density matrix after the turn. With <span class=\"fl-inline\">|\\psi'\\rangle=-|\\psi\\rangle</span>,</p><span class=\"fl-display\">\\rho'=(-|\\psi\\rangle)(-\\langle\\psi|)=\\rho.</span><p>Every analyzer probability <span class=\"fl-inline\">\\operatorname{Tr}(\\rho P)</span> and every component of the Bloch vector <span class=\"fl-inline\">\\operatorname{Tr}(\\rho\\boldsymbol\\sigma)</span> is therefore unchanged.</p>",
   "other": {
    "A": "<p>The continuous spinor returns only up to a minus sign.</p>",
    "C": "<p>Observable directions already return after <i>2π</i>.</p>",
@@ -362,7 +362,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-37": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Multiplication by <i>-1</i> is a relative phase of <i>π</i>.</p>",
+  "why": "<p>If one branch acquires a minus sign, a balanced output changes from the plus to the minus interference law,</p><span class=\"fl-display\">\\left|\\frac{1\\pm e^{i\\delta}}2\\right|^2=\\frac{1\\pm\\cos\\delta}{2}.</span><p>Since <span class=\"fl-inline\">-\\cos\\delta=\\cos(\\delta+\\pi)</span>, the peaks shift by half a fringe period and the ideal contrast stays unchanged.</p>",
   "other": {
    "A": "<p>A controlled minus sign is a relative <i>π</i> phase.</p>",
    "C": "<p>A minus sign corresponds to <i>π</i>, not <i>π/2</i>.</p>",
@@ -372,17 +372,17 @@ Feynman.add('3-06', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Two half-turns make the <i>2π</i> spinor transformation.</p>",
+  "why": "<p>Apply the signed exchange of components twice. The first step takes <span class=\"fl-inline\">(C_+,C_-)</span> to <span class=\"fl-inline\">(C_-,-C_+)</span>. Repeating on those new entries gives</p><span class=\"fl-display\">(C'_-, -C'_+)=(-C_+,-C_-).</span><p>Both signs reverse together, so the norm is preserved and every single-arm probability returns.</p>",
   "other": {
    "A": "<p>Two standard <i>y</i> half turns give <i>-I</i>.</p>",
-   "B": "<p>This would describe only one additional half turn.</p>",
+   "B": "<p>This is the result of the first half-turn. The second uses the already transformed components as its input.</p>",
    "C": "<p>Unitarity preserves a nonzero norm.</p>"
   }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The transformed amplitude magnitude is <i>1/√(2)</i>.</p>",
+  "why": "<p>For a <span class=\"fl-inline\">+z</span> input the initial column is <span class=\"fl-inline\">(1,0)^T</span>. The positive row of the <span class=\"fl-inline\">90^\\circ</span> analyzer is <span class=\"fl-inline\">(1,1)/\\sqrt2</span>, so</p><span class=\"fl-display\">\\langle{+}x|{+}z\\rangle=\\frac1{\\sqrt2},</span><span class=\"fl-display\">P({+}x\\mid{+}z)=\\left|\\frac1{\\sqrt2}\\right|^2=\\frac12.</span><p>The negative output takes the remaining half. Perpendicular spatial axes do not imply orthogonal positive-spin kets.</p>",
   "other": {
    "A": "<p>A perpendicular analyzer does not retain certainty.</p>",
    "C": "<p>Perpendicular spin outcomes are equiprobable.</p>",
@@ -392,7 +392,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 17,
-  "why": "<p>A rotation followed by its inverse restores every state.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">s=\\sin(\\theta/2)</span> and <span class=\"fl-inline\">c=\\cos(\\theta/2)</span>. In the product of the two matrices the diagonal entries are <span class=\"fl-inline\">c^2+s^2</span> and the off-diagonal entries cancel,</p><span class=\"fl-display\">R_y(-\\theta)R_y(\\theta)=\\begin{pmatrix}1&amp;0\\\\0&amp;1\\end{pmatrix}.</span><p>These rotations undo one another. Two half-turns with the <b>same</b> sign would instead produce a full turn.</p>",
   "other": {
    "A": "<p>A rotation followed by its inverse gives <i>I</i>, with no unavoidable sign.</p>",
    "B": "<p>The angles are opposite and cancel.</p>",

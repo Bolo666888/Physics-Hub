@@ -123,13 +123,14 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>After what rotation angle does the spinor transformation first return exactly to <i>I</i>?</p>",
+   "prompt": "<p>As the spin-half rotation angle increases continuously from zero about a fixed axis, what is the first positive angle for which the matrix returns exactly to <span class=\"fl-inline\">I</span>?</p>",
    "choices": [
     "<i>π/2</i>.",
     "<i>π</i>.",
     "<i>2π</i>.",
     "<i>4π</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
@@ -140,7 +141,8 @@ Feynman.add('3-06', 'practice', {
     "Rotate only one arm of a coherent interferometer and recombine it with an unrotated arm.",
     "Measure only <i>S<sub>z</sub></i> before and after.",
     "Discard the reference arm before detection."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -151,7 +153,8 @@ Feynman.add('3-06', 'practice', {
     "Both components become zero.",
     "<i>C'<sub>+</sub>=C<sub>-</sub></i> and <i>C'<sub>-</sub>=C<sub>+</sub></i> with no phase consequence anywhere.",
     "<i>C'<sub>+</sub>=C<sub>-</sub></i> and <i>C'<sub>-</sub>=-C<sub>+</sub></i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -162,7 +165,8 @@ Feynman.add('3-06', 'practice', {
     "<i>C'<sub>+</sub>=C<sub>+</sub>+C<sub>-</sub>, C'<sub>-</sub>=C<sub>+</sub>-C<sub>-</sub></i> without normalization.",
     "<i>C'<sub>+</sub>=iC<sub>+</sub>, C'<sub>-</sub>=iC<sub>-</sub></i>.",
     "<i>C'<sub>+</sub>=(C<sub>+</sub>+C<sub>-</sub>)/√(2), C'<sub>-</sub>=(-C<sub>+</sub>+C<sub>-</sub>)/√(2)</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
@@ -173,7 +177,8 @@ Feynman.add('3-06', 'practice', {
     "Replace <i>θ</i> by <i>-θ</i>, equivalently take <i>R<sub>y</sub></i><sup>†</sup>.",
     "Replace amplitudes by probabilities.",
     "Exchange rows without changing any signs."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
@@ -414,7 +419,8 @@ Feynman.add('3-06', 'practice', {
     "The Bloch vector and all directional probabilities.",
     "No state-related quantity returns until a <i>4π</i> rotation.",
     "Only an independently randomized global phase returns."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
@@ -425,7 +431,8 @@ Feynman.add('3-06', 'practice', {
     "A phase shift of <i>π</i>, interchanging constructive and destructive interference.",
     "A quarter-period shift of <i>π/2</i>.",
     "Complete loss of contrast with no port interchange."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
@@ -436,7 +443,8 @@ Feynman.add('3-06', 'practice', {
     "<i>(C<sub>-</sub>,-C<sub>+</sub>)</i>, another half-turn.",
     "<i>(0,0)</i>, cancellation of both channels.",
     "<i>(-C<sub>+</sub>,-C<sub>-</sub>)</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
@@ -447,7 +455,8 @@ Feynman.add('3-06', 'practice', {
     "<i>1/2</i>.",
     "<i>0</i>, because the analyzer axes are perpendicular.",
     "<i>1/√(2)</i>, confusing amplitude with probability."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
@@ -458,7 +467,8 @@ Feynman.add('3-06', 'practice', {
     "<i>R<sub>y</sub>(2θ)</i>, because the angles add instead of cancel.",
     "<i>σ<sub>y</sub></i>, independent of the value of <i>θ</i>.",
     "<i>I</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
