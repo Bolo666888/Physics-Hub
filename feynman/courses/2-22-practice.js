@@ -688,25 +688,29 @@ Feynman.add('2-22', 'practice', {
    "id": "FRQ-13",
    "page": 16,
    "title": "CR high-pass",
-   "prompt": "<p>Output is taken across the resistor in a series capacitor-resistor circuit.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>An ideal source feeds a capacitor <span class=\"fl-inline\">C</span> in series with a resistor <span class=\"fl-inline\">R</span>. Measure the output across the resistor.</p><p><b>(a) (3 points)</b> Identify the voltage divider and the time convention.</p><p><b>(b) (3 points)</b> Derive its complex transfer function.</p><p><b>(c) (3 points)</b> Check the low- and high-frequency limits and the break frequency.</p><p><b>(d) (3 points)</b> Replace the sinusoid with a voltage step <span class=\"fl-inline\">V_0</span> across the pair. Find the output for an initially uncharged capacitor.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Band-pass RLC",
-   "prompt": "<p>Output is measured across the resistor of a series RLC circuit.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>Measure the voltage across the resistor in a series RLC circuit driven by an ideal voltage source of constant amplitude.</p><p><b>(a) (3 points)</b> State the measurement assumptions.</p><p><b>(b) (3 points)</b> Derive the voltage ratio and locate its maximum.</p><p><b>(c) (3 points)</b> Derive the full half-power bandwidth in angular frequency.</p><p><b>(d) (3 points)</b> Reduce the resistance. Which prediction is most sensitive to real component losses?</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Phase at cutoff",
-   "prompt": "<p>A first-order low-pass is operated at its break frequency.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>An unloaded first-order RC low-pass filter operates at its break frequency.</p><p><b>(a) (3 points)</b> Define the output and phase reference.</p><p><b>(b) (3 points)</b> Evaluate the complex gain and separate its real and imaginary parts.</p><p><b>(c) (3 points)</b> Calculate the magnitude and lag as a fraction of one period.</p><p><b>(d) (3 points)</b> Cascade two identical stages, first with an ideal buffer and then without one. What changes?</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Transformer reflection",
-   "prompt": "<p>An ideal transformer connects a load to a source.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>An ideal transformer has primary and secondary turns <span class=\"fl-inline\">N_1,N_2</span> and secondary load <span class=\"fl-inline\">Z_L</span>.</p><p><b>(a) (3 points)</b> Define the turns ratio and current directions.</p><p><b>(b) (3 points)</b> Derive the input impedance from the voltage and current ratios.</p><p><b>(c) (3 points)</b> Use the result for a 2-to-1 transformer driving an <span class=\"fl-inline\">8\\,\\Omega</span> resistor.</p><p><b>(d) (3 points)</b> Double the turns ratio at fixed primary voltage. Check both reflected impedance and secondary voltage.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-17",
