@@ -305,27 +305,27 @@ Feynman.add('2-41', 'lessons', [
   "page": 14,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> Two plates of area <i>A</i> are separated by <i>h</i>; the upper moves at <i>U</i>. Find force.</p><p><b>Plan.</b> Use linear no-slip Couette shear.</p><p><b>Solution.</b> <i>v<sub>x</sub>=Uy/h</i>, <i>τ=η U/h</i>, and <i>F=η AU/h</i>.</p><p><b>Interpretation.</b> The experiment directly measures dynamic viscosity.</p><p><b>Verification.</b> Force reverses with <i>U</i> and vanishes for common translation.</p><p><b>Extension.</b> Double the gap while holding all else fixed.</p>",
+    "body": "<p><b>Problem.</b> Two broad parallel plates of area <span class=\"fl-inline\">A</span> are separated by a Newtonian fluid of thickness <span class=\"fl-inline\">h</span>. The lower plate is fixed and the upper moves at <span class=\"fl-inline\">U</span>. Find the steady driving force with no pressure gradient.</p><p><b>Solution.</b> The steady equation is <span class=\"fl-inline\">\\eta v_x''=0</span>. No slip at <span class=\"fl-inline\">y=0,h</span> gives <span class=\"fl-inline\">v_x=Uy/h</span>. Its slope is constant, so</p><span class=\"fl-display\">\\tau_{xy}=\\eta\\frac Uh,\\qquad F_{\\rm drive}=\\frac{\\eta AU}{h}.</span><p>The fluid exerts an equal opposing force on the moving plate. Measuring <span class=\"fl-inline\">F_{\\rm drive}</span> determines <span class=\"fl-inline\">\\eta</span> if the geometry and speed are known.</p><p><b>Check.</b> Doubling the gap halves the force. Reversing the motion reverses the force, and translating both plates together gives zero shear because only their relative speed enters.</p>",
     "heading": "Worked Example 1 - Planar viscosity measurement",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A fluid has <i>η=0.90 Pa s</i> and <i>ρ=900 kg m<sup>−3</sup></i>.</p><p><b>Plan.</b> Compute <i>ν=η/ρ</i>.</p><p><b>Solution.</b> <i>ν=1.0×10<sup>−3</sup> m<sup>2</sup> s<sup>−1</sup></i>.</p><p><b>Interpretation.</b> Momentum diffuses much faster than in water.</p><p><b>Verification.</b> The units are area per time.</p><p><b>Extension.</b> At fixed <i>η</i>, halve density.</p>",
+    "body": "<p><b>Problem.</b> A fluid has <span class=\"fl-inline\">\\eta=0.90\\,\\mathrm{Pa\\,s}</span> and <span class=\"fl-inline\">\\rho=900\\,\\mathrm{kg/m^3}</span>. Find its kinematic viscosity.</p><p><b>Solution.</b> Divide the dynamic viscosity by density to obtain the coefficient of momentum diffusion.</p><span class=\"fl-display\">\\nu=\\frac{\\eta}{\\rho}=\\frac{0.90}{900}\\,\\mathrm{m^2/s}=1.0\\times10^{-3}\\,\\mathrm{m^2/s}.</span><p>With <span class=\"fl-inline\">\\mathrm{Pa\\,s}=\\mathrm{kg/(m\\,s)}</span>, the remaining units are area per time. This diffusivity is a thousand times the water value <span class=\"fl-inline\">10^{-6}\\,\\mathrm{m^2/s}</span> used later.</p><p><b>Check.</b> At fixed <span class=\"fl-inline\">\\eta</span>, halving the density doubles <span class=\"fl-inline\">\\nu</span> to <span class=\"fl-inline\">2.0\\times10^{-3}\\,\\mathrm{m^2/s}</span>.</p>",
     "heading": "Worked Example 2 - Dynamic to kinematic viscosity",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Let <b><i>v</i></b> <i>=</i> <b><i>Ω</i></b> <i>×</i> <b><i>r</i></b>. Evaluate the symmetric velocity gradient.</p><p><b>Plan.</b> Differentiate and add transpose.</p><p><b>Solution.</b> The gradient is antisymmetric, so <i>D<sub>ij</sub>=0</i> and deviatoric viscous stress vanishes.</p><p><b>Interpretation.</b> Viscosity resists deformation rate, not rotation itself.</p><p><b>Verification.</b> Neighbor distances remain fixed.</p><p><b>Extension.</b> Add radial differential rotation.</p>",
+    "body": "<p><b>Problem.</b> Evaluate the rate of deformation for rigid rotation <span class=\"fl-inline\">\\mathbf v=\\boldsymbol\\Omega\\times\\mathbf r</span>. What changes if angular speed varies with radius?</p><p><b>Solution.</b> Choose the axis along <span class=\"fl-inline\">z</span>. Since <span class=\"fl-inline\">v_x=-\\Omega y</span> and <span class=\"fl-inline\">v_y=\\Omega x</span>, the two nonzero derivatives have opposite signs.</p><span class=\"fl-display\">D_{xy}=\\tfrac12(\\partial_yv_x+\\partial_xv_y)=\\tfrac12(-\\Omega+\\Omega)=0.</span><p>Every other independent component vanishes as well. Neighboring elements rotate without changing their separation, so the viscous shear is zero.</p><p><b>Extension.</b> For <span class=\"fl-inline\">v_\\theta=r\\Omega(r)</span>, the cylindrical shear stress is <span class=\"fl-inline\">\\eta(\\partial_rv_\\theta-v_\\theta/r)=\\eta r\\,d\\Omega/dr</span>. A radial gradient of angular speed can therefore produce shear.</p>",
     "heading": "Worked Example 3 - Rigid rotation stress test",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A pipe of radius <i>R</i> has pressure drop <i>Δ p</i> over length <i>L</i>.</p><p><b>Plan.</b> Solve the fully developed axial Navier-Stokes equation.</p><p><b>Solution.</b> <i>v<sub>z</sub>(r)=Δ p(R<sup>2</sup>-r<sup>2</sup>)/(4η L)</i>.</p><p><b>Interpretation.</b> No-slip and radial momentum diffusion create a parabola.</p><p><b>Verification.</b> The wall speed is zero and center slope vanishes.</p><p><b>Extension.</b> Find the centerline speed.</p>",
+    "body": "<p><b>Problem.</b> A pressure drop <span class=\"fl-inline\">\\Delta p&gt;0</span> acts over length <span class=\"fl-inline\">L</span> in a straight pipe of radius <span class=\"fl-inline\">R</span>. Derive the fully developed steady laminar profile of a Newtonian fluid.</p><p><b>Solution.</b> With axial velocity <span class=\"fl-inline\">u(r)</span> and <span class=\"fl-inline\">dp/dz=-\\Delta p/L</span>, the axial momentum equation gives</p><span class=\"fl-display\">\\frac1r\\frac{d}{dr}\\left(r\\frac{du}{dr}\\right)=-\\frac{\\Delta p}{\\eta L}.</span><p>Integrating once and excluding a singularity at the center gives <span class=\"fl-inline\">u'=-\\Delta p\\,r/(2\\eta L)</span>. Integrate again and impose <span class=\"fl-inline\">u(R)=0</span> to obtain</p><span class=\"fl-display\">u(r)=\\frac{\\Delta p}{4\\eta L}(R^2-r^2).</span><p><b>Check.</b> The derivative vanishes at the center, where the speed is largest, <span class=\"fl-inline\">u_{\\max}=\\Delta p R^2/(4\\eta L)</span>.</p>",
     "heading": "Worked Example 4 - Poiseuille profile",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Integrate the Poiseuille profile.</p><p><b>Plan.</b> Use <i>Q=∫<sub>0</sub><sup>R</sup> v<sub>z</sub> 2π r dr</i>.</p><p><b>Solution.</b> <i>Q=π R<sup>4</sup>Δ p/(8η L)</i>.</p><p><b>Interpretation.</b> A modest radius change strongly affects conductance.</p><p><b>Verification.</b> Average speed is half the center speed.</p><p><b>Extension.</b> Predict the factor when radius doubles.</p>",
+    "body": "<p><b>Problem.</b> Integrate the parabolic pipe profile to find the volume flow rate. What does doubling the radius do at fixed pressure gradient?</p><p><b>Solution.</b> The area of an annulus is <span class=\"fl-inline\">2\\pi r\\,dr</span>. Each annulus contributes its area times the local speed.</p><span class=\"fl-display\">\\begin{aligned}Q&amp;=\\frac{2\\pi\\Delta p}{4\\eta L}\\int_0^R(R^2-r^2)r\\,dr\\\\&amp;=\\frac{\\pi R^4\\Delta p}{8\\eta L}.\\end{aligned}</span><p><b>Check.</b> Dividing by <span class=\"fl-inline\">\\pi R^2</span> gives half the centerline speed. Doubling the radius multiplies both the area and the mean speed by four, giving sixteen times the flow if the laminar model remains valid.</p>",
     "heading": "Worked Example 5 - Pipe flow rate",
     "kind": "example"
    },
@@ -373,19 +373,19 @@ Feynman.add('2-41', 'lessons', [
     "body": "<p><b>Question.</b> Why does the viscous shear stress vanish in rigid rotation even in a fluid with nonzero viscosity?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Rigid rotation has an antisymmetric velocity gradient and zero symmetric rate of deformation. The viscosity multiplies this zero rate. With no relative deformation between neighboring elements, there is no viscous shear stress.</p>"
+    "answer": "<p><b>Answer.</b> The symmetric velocity gradient measures deformation. For rigid rotation its off-diagonal derivatives cancel. Equivalently, <span class=\"fl-inline\">v_\\theta/r</span> is constant, so <span class=\"fl-inline\">\\eta r\\,d(v_\\theta/r)/dr=0</span> even for nonzero viscosity.</p>"
    },
    {
-    "body": "<p><b>Question.</b> What is the difference between <i>η</i> and <i>ν</i>?</p>",
+    "body": "<p><b>Question.</b> What is the difference between <span class=\"fl-inline\">\\eta</span> and <span class=\"fl-inline\">\\nu</span>?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Dynamic viscosity relates stress to shear rate; kinematic viscosity is <i>η/ρ</i> and measures momentum diffusivity.</p>"
+    "answer": "<p><b>Answer.</b> Dynamic viscosity <span class=\"fl-inline\">\\eta</span> converts shear rate to stress and has units <span class=\"fl-inline\">\\mathrm{Pa\\,s}</span>. Kinematic viscosity <span class=\"fl-inline\">\\nu=\\eta/\\rho</span> measures momentum diffusion and has units <span class=\"fl-inline\">\\mathrm{m^2/s}</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why is pipe conductance so sensitive to radius?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Poiseuille integration gives a fourth-power radius dependence.</p>"
+    "answer": "<p><b>Answer.</b> For fully developed laminar flow at fixed pressure gradient, both the mean speed and the cross-sectional area grow as <span class=\"fl-inline\">R^2</span>. Their product gives the <span class=\"fl-inline\">R^4</span> dependence of the volume rate.</p>"
    },
    {
     "body": "<p><b>Question.</b> Does high Reynolds number permit viscosity to be erased everywhere?</p>",
