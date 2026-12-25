@@ -604,25 +604,29 @@ Feynman.add('3-10', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Hydrogen molecular-ion diagonalization",
-   "prompt": "<p>Two orthonormalized localized orbitals have diagonal energy <i>α(R)</i> and coupling <i>-J(R)</i>.</p><p><b>(a) (3 points)</b> Construct normalized symmetry eigenstates.</p><p><b>(b) (3 points)</b> Derive their two electronic eigenenergies.</p><p><b>(c) (3 points)</b> Add nuclear repulsion and state a binding test.</p><p><b>(d) (3 points)</b> Take <i>R→∞</i> and interpret the result.</p>"
+   "prompt": "<p>Two orthonormalized localized orbitals have diagonal energy <i>α(R)</i> and coupling <i>-J(R)</i>.</p><p><b>(a) (3 points)</b> Construct normalized symmetry eigenstates.</p><p><b>(b) (3 points)</b> Derive their two electronic eigenenergies.</p><p><b>(c) (3 points)</b> Add nuclear repulsion and state a binding test.</p><p><b>(d) (3 points)</b> Take <i>R→∞</i> and interpret the result.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Complete molecular potential",
-   "prompt": "<p>An electronic calculation reports a large bonding lowering at small proton separation.</p><p><b>(a) (3 points)</b> List every major energy term omitted by the statement.</p><p><b>(b) (3 points)</b> Write the force and equilibrium conditions from the full curve.</p><p><b>(c) (3 points)</b> Explain why a minimum above dissociation is insufficient.</p><p><b>(d) (3 points)</b> Shrink the separation further and assess the basis.</p>"
+   "prompt": "<p>An electronic calculation reports a large bonding lowering at small proton separation.</p><p><b>(a) (3 points)</b> List every major energy term omitted by the statement.</p><p><b>(b) (3 points)</b> Write the force and equilibrium conditions from the full curve.</p><p><b>(c) (3 points)</b> Explain why a minimum above dissociation is insufficient.</p><p><b>(d) (3 points)</b> Shrink the separation further and assess the basis.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Two-state asymmetry in a molecular ion",
-   "prompt": "<p>A heteronuclear one-electron model, motivated by comparing two protons with a proton-<i>Li<sup>+</sup></i> pair, changes localized orbital energies to <i>α+δ</i> and <i>α-δ</i>.</p><p><b>(a) (3 points)</b> Write the effective two-state Hamiltonian.</p><p><b>(b) (3 points)</b> Derive eigenvalues and mixing trend.</p><p><b>(c) (3 points)</b> Compare <i>δ=0</i> and <i>|δ|&gt;&gt; J</i>, interpreting electron sharing.</p><p><b>(d) (3 points)</b> Reverse <i>δ</i> and predict localization.</p>"
+   "prompt": "<p>A heteronuclear one-electron model, motivated by comparing two protons with a proton-<i>Li<sup>+</sup></i> pair, changes localized orbital energies to <i>α+δ</i> and <i>α-δ</i>.</p><p><b>(a) (3 points)</b> Write the effective two-state Hamiltonian.</p><p><b>(b) (3 points)</b> Derive eigenvalues and mixing trend.</p><p><b>(c) (3 points)</b> Compare <i>δ=0</i> and <i>|δ|&gt;&gt; J</i>, interpreting electron sharing.</p><p><b>(d) (3 points)</b> Reverse <i>δ</i> and predict localization.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Yukawa range estimate",
-   "prompt": "<p>A historical model attributes a nuclear-force tail of characteristic range <i>1.4 fm</i> to a mediator of mass <i>m</i>; use ℏ <i>c≈197 MeV fm</i>.</p><p><b>(a) (3 points)</b> Define the characteristic range and its assumptions.</p><p><b>(b) (3 points)</b> Estimate the mediator rest-energy scale and compare potential magnitudes at <i>R</i> and <i>R+λ</i>.</p><p><b>(c) (3 points)</b> Take the massless limit and connect it to virtual-photon Coulomb exchange.</p><p><b>(d) (3 points)</b> State explicitly what modern physics must add.</p>"
+   "prompt": "<p>A historical model attributes a nuclear-force tail of characteristic range <i>1.4 fm</i> to a mediator of mass <i>m</i>; use ℏ <i>c≈197 MeV fm</i>.</p><p><b>(a) (3 points)</b> Define the characteristic range and its assumptions.</p><p><b>(b) (3 points)</b> Estimate the mediator rest-energy scale and compare potential magnitudes at <i>R</i> and <i>R+λ</i>.</p><p><b>(c) (3 points)</b> Take the massless limit and connect it to virtual-photon Coulomb exchange.</p><p><b>(d) (3 points)</b> State explicitly what modern physics must add.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
