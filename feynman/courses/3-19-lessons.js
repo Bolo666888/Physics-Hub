@@ -8,11 +8,11 @@ Feynman.add('3-19', 'lessons', [
     "body": "<p>How does a three-dimensional wave equation turn the attraction between one proton and one electron into a calculable stationary-state problem?</p>"
    },
    {
-    "body": "<p>Treat the proton as fixed at the origin, neglect electron spin, relativity, recoil, and magnetic interactions, and measure energy from a separated electron and proton. The electron then has mass <i>m<sub>e</sub></i> and moves in a central potential. To keep units transparent, write <i>κ=e<sup>2</sup>/(4πε<sub>0</sub>)</i> in SI; the official chapter writes the same Coulomb strength simply as <i>e<sup>2</sup></i>. The stationary spatial amplitude is not a material density. Its absolute square is a probability density after normalization.</p><span class=\"fl-display\">i\\hbar \\frac{\\partial \\Psi}{\\partial t}=\\left[-\\frac{\\hbar ^2}{2m_e}\\nabla ^2-\\frac\\kappa r\\right]\\Psi,\\quad\\Psi(\\mathbf r,t)=e^{-iEt/\\hbar }\\psi (\\mathbf r)</span>",
+    "body": "<p>Fix the proton at the origin and measure energy from a separated electron and proton at rest. Keep the nonrelativistic electron kinetic energy and Coulomb attraction. This approximation omits spin, nuclear recoil, magnetic interactions and relativistic effects.</p><p>Write <span class=\"fl-inline\">\\kappa=e^2/(4\\pi\\epsilon_0)</span> in SI. The chapter writes the same Coulomb strength as <span class=\"fl-inline\">e^2</span>. The stationary spatial function is an amplitude. After normalization <span class=\"fl-inline\">|\\psi|^2</span> is the probability per unit volume.</p><span class=\"fl-display\">i\\hbar \\frac{\\partial \\Psi}{\\partial t}=\\left[-\\frac{\\hbar ^2}{2m_e}\\nabla ^2-\\frac\\kappa r\\right]\\Psi,\\quad\\Psi(\\mathbf r,t)=e^{-iEt/\\hbar }\\psi (\\mathbf r)</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Insert the stationary time factor and cancel it to obtain <i>-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>ψ/(2m<sub>e</sub>)=(E+κ/r)ψ</i>. Because the potential depends only on <i>r</i>, use <i>x=rsinθcosφ</i>, <i>y=rsinθsinφ</i>, and <i>z=rcosθ</i>. The spherical Laplacian separates into a radial term <i>r<sup>−1</sup>∂<sub>r</sub><sup>2</sup>(rψ)</i> and an angular term divided by <i>r<sup>2</sup></i>. The central form implies rotational symmetry and conservation of orbital angular momentum. The omitted spin-orbit and relativistic effects later split levels that this approximation calls degenerate; replacing <i>m<sub>e</sub></i> by the reduced mass supplies the leading recoil correction.</p>",
+    "body": "<p>The time derivative of <span class=\"fl-inline\">e^{-iEt/\\hbar}</span> brings down <span class=\"fl-inline\">-iE/\\hbar</span>. Cancel the shared exponential to obtain</p><span class=\"fl-display\">-\\frac{\\hbar^2}{2m_e}\\nabla^2\\psi=\\left(E+\\frac{\\kappa}{r}\\right)\\psi.</span><p>With <span class=\"fl-inline\">x=r\\sin\\theta\\cos\\phi</span>, <span class=\"fl-inline\">y=r\\sin\\theta\\sin\\phi</span> and <span class=\"fl-inline\">z=r\\cos\\theta</span>, the Laplacian separates into radial and angular derivatives.</p><span class=\"fl-display\">\\nabla^2\\psi=\\frac1r\\partial_r^2(r\\psi)+\\frac1{r^2}\\Delta_\\Omega\\psi.</span><p>The potential depends on <span class=\"fl-inline\">r</span> alone, so the Hamiltonian commutes with orbital rotations. Spin-orbit and relativistic corrections can split some of the resulting Coulomb degeneracies.</p><p>To include recoil in relative motion, replace <span class=\"fl-inline\">m_e</span> by <span class=\"fl-inline\">\\mu=m_eM/(m_e+M)</span>. A finite <span class=\"fl-inline\">M</span> gives <span class=\"fl-inline\">\\mu&lt;m_e</span>. The length scale varies as <span class=\"fl-inline\">1/\\mu</span>, while the magnitude of the binding energy varies as <span class=\"fl-inline\">\\mu</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('3-19', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The potential strength doubles to <span class=\"fl-inline\">2\\kappa</span>. The cancellation requires <span class=\"fl-inline\">a=a_0/2</span>, and the energy is four times as negative. This scaling applies to a single electron. A second electron would introduce repulsion and change the problem.</p>"
+   },
+   {
+    "heading": "Self-check - A deliberately light nucleus",
+    "kind": "check",
+    "body": "<p>Keep the Coulomb strength fixed but choose a hypothetical nucleus with mass <span class=\"fl-inline\">M=9m_e</span>. Compared with a fixed nucleus, what factors multiply the radius scale and the frequency of the same spectral line?</p>",
+    "answer": "<p>The reduced mass is <span class=\"fl-inline\">\\mu=9m_e/10</span>. The radius scale grows by <span class=\"fl-inline\">m_e/\\mu=10/9</span>. Every Coulomb energy difference, and hence the transition frequency, is multiplied by <span class=\"fl-inline\">\\mu/m_e=9/10</span>. Their product remains unchanged. This comparison uses internal energies and ignores recoil from emission of the photon itself.</p>"
    }
   ]
  },
@@ -58,11 +64,11 @@ Feynman.add('3-19', 'lessons', [
     "body": "<p>Why does requiring a finite, normalizable <i>s</i>-state convert a continuous family of formal solutions into the discrete hydrogen energies?</p>"
    },
    {
-    "body": "<p>For an angularly independent state, orbital angular momentum is zero and the angular part of the Laplacian vanishes. Define the Bohr scale <i>a<sub>0</sub>=</i>ℏ<i><sup>2</sup>/(m<sub>e</sub>κ)</i>, the Rydberg energy <i>E<sub>R</sub>=m<sub>e</sub>κ<sup>2</sup>/(2</i>ℏ<i><sup>2</sup>)</i>, the dimensionless radius <i>ρ=r/a<sub>0</sub></i>, and <i>ε=E/E<sub>R</sub></i>. With <i>f=ρψ</i>, the radial equation contains no dimensional constants. A bound state has <i>ε&lt;0</i>, is regular at the origin, and tends to zero at infinity.</p><span class=\"fl-display\">\\frac{d^2 f}{d\\rho ^2}=-\\left(\\varepsilon+\\frac2\\rho \\right)f,\\quad f=e^{-\\alpha \\rho }\\sum_{k=1}^\\infty a_k\\rho ^k,\\quad a_{k+1}=\\frac{2(\\alpha  k-1)}{k(k+1)}a_k</span>",
+    "body": "<p>For a spherical state the angular part of the Laplacian vanishes. Use <span class=\"fl-inline\">a_0=\\hbar^2/(m_e\\kappa)</span> and <span class=\"fl-inline\">E_R=m_e\\kappa^2/(2\\hbar^2)</span> as the length and energy units. Set <span class=\"fl-inline\">\\rho=r/a_0</span>, <span class=\"fl-inline\">\\varepsilon=E/E_R</span> and <span class=\"fl-inline\">f=\\rho\\psi</span>. Then <span class=\"fl-inline\">\\kappa/a_0=2E_R</span> supplies the factor of two in the radial equation.</p><p>The regular bound solution has <span class=\"fl-inline\">f(0)=0</span>, <span class=\"fl-inline\">\\varepsilon&lt;0</span> and a decaying tail. Removing the exponential gives the following series and recurrence.</p><span class=\"fl-display\">\\frac{d^2 f}{d\\rho ^2}=-\\left(\\varepsilon+\\frac2\\rho \\right)f,\\quad f=e^{-\\alpha \\rho }\\sum_{k=1}^\\infty a_k\\rho ^k,\\quad a_{k+1}=\\frac{2(\\alpha  k-1)}{k(k+1)}a_k</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Choose <i>α<sup>2</sup>=-ε</i> so that the exponential supplies the desired large-radius decay. Substitution of the power series gives the recurrence. For generic <i>α</i>, its large-<i>k</i> coefficients reconstruct an <i>e<sup>2αρ</sup></i> contribution; after multiplication by <i>e<sup>−αρ</sup></i>, the result grows and is not normalizable. The escape occurs only when <i>α n=1</i> for a positive integer <i>n</i>, making <i>a<sub>n+1</sub></i> and all later coefficients zero. Thus <i>E<sub>n</sub>=-E<sub>R</sub>/n<sup>2</sup></i>. Choosing an overall coefficient later enforces normalization. The first unnormalized shapes are <i>e<sup>−ρ</sup></i>, <i>(1-ρ/2)e<sup>−ρ/2</sup></i>, and <i>(1-2ρ/3+2ρ<sup>2</sup>/27)e<sup>−ρ/3</sup></i>.</p>",
+    "body": "<p>Set <span class=\"fl-inline\">\\alpha=\\sqrt{-\\varepsilon}&gt;0</span> to match the decaying solution at large radius. Put <span class=\"fl-inline\">f=e^{-\\alpha\\rho}g</span> and differentiate twice. The term <span class=\"fl-inline\">\\alpha^2g</span> cancels the energy term, leaving</p><span class=\"fl-display\">g''-2\\alpha g'+\\frac{2g}{\\rho}=0.</span><p>Matching coefficients of <span class=\"fl-inline\">\\rho^{k-1}</span> gives <span class=\"fl-inline\">k(k+1)a_{k+1}=2(\\alpha k-1)a_k</span>. A regular series that continues indefinitely has large-order ratio <span class=\"fl-inline\">2\\alpha/k</span>. It develops an <span class=\"fl-inline\">e^{2\\alpha\\rho}</span> contribution up to powers of <span class=\"fl-inline\">\\rho</span>, overwhelming the original decay.</p><p>For <span class=\"fl-inline\">\\alpha n=1</span>, <span class=\"fl-inline\">a_{n+1}</span> and every later coefficient vanish. This selects <span class=\"fl-inline\">E_n=-E_R/n^2</span>. Divide by <span class=\"fl-inline\">\\rho</span> to recover the spatial amplitudes. Their first three shapes, before normalization, are</p><span class=\"fl-display\">\\psi_{1s}\\propto e^{-\\rho},\\qquad \\psi_{2s}\\propto(1-\\rho/2)e^{-\\rho/2},</span><span class=\"fl-display\">\\psi_{3s}\\propto(1-2\\rho/3+2\\rho^2/27)e^{-\\rho/3}.</span>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,12 @@ Feynman.add('3-19', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The regular solution starts as <span class=\"fl-inline\">f\\sim\\rho</span>, so the ratio <span class=\"fl-inline\">f/\\rho</span> tends to a finite nonzero constant. The origin has vanishing shell probability because the shell area shrinks, even though the local s-state density there is nonzero.</p>"
+   },
+   {
+    "heading": "Self-check - The slope at the nucleus",
+    "kind": "check",
+    "body": "<p>Normalize a regular <span class=\"fl-inline\">s</span> solution temporarily by setting <span class=\"fl-inline\">a_1=1</span>. Use the first recurrence step and the exponential to find <span class=\"fl-inline\">d\\psi/d\\rho</span> at <span class=\"fl-inline\">\\rho=0</span>. Does the answer depend on <span class=\"fl-inline\">n</span>?</p>",
+    "answer": "<p>At <span class=\"fl-inline\">k=1</span> the recurrence gives <span class=\"fl-inline\">a_2=\\alpha-1</span>. Divide the reduced solution by <span class=\"fl-inline\">\\rho</span> and expand both factors.</p><span class=\"fl-display\">\\psi=(1-\\alpha\\rho+\\cdots)(1+(\\alpha-1)\\rho+\\cdots).</span><p>The linear coefficient is <span class=\"fl-inline\">-1</span> for every <span class=\"fl-inline\">n</span>. In physical units the one-sided radial derivative satisfies <span class=\"fl-inline\">\\psi'(0)=-\\psi(0)/a_0</span> for this Coulomb problem.</p>"
    }
   ]
  },
@@ -108,11 +120,11 @@ Feynman.add('3-19', 'lessons', [
     "body": "<p>How can rotational symmetry determine the allowed angular patterns without solving every angular differential equation from scratch?</p>"
    },
    {
-    "body": "<p>A state of orbital angular momentum <i>l</i>ℏ has <i>2l+1</i> possible projections <i>m</i>ℏ, where <i>m=-l,-l+1,...,l</i>. Orbital <i>l</i> is an integer because a spatial wavefunction must admit an <i>m=0</i> component about any direction on which the particle can be found. Along a chosen axis, a particle at nonzero radius has zero orbital angular momentum about that axis, so only the projection-zero component contributes there. Rotating the original <i>z</i>-axis onto the observation direction converts this fact into the full angular amplitude.</p><span class=\"fl-display\">\\psi _{lm}(r,\\theta ,\\phi )=\\langle  l,0|R_y(\\theta )R_z(\\phi )|l,m\\rangle  F_l(r)=\\sqrt{\\frac{4\\pi}{2l+1}}Y_{lm}(\\theta ,\\phi )F_l(r)</span>",
+    "body": "<p>For orbital quantum number <span class=\"fl-inline\">\\ell</span>, the magnitude associated with <span class=\"fl-inline\">L^2</span> is <span class=\"fl-inline\">\\hbar\\sqrt{\\ell(\\ell+1)}</span>. A measurement along a chosen axis gives <span class=\"fl-inline\">m\\hbar</span> with <span class=\"fl-inline\">m=-\\ell,-\\ell+1,\\ldots,\\ell</span>. The largest projection is <span class=\"fl-inline\">\\ell\\hbar</span>.</p><p>A point on the observation axis remains fixed under rotation about that axis. A scalar orbital component that is nonzero at this point must therefore have projection zero about the viewing direction. The existence of this zero component requires integer <span class=\"fl-inline\">\\ell</span>. Rotate the laboratory axis onto the observation direction and take the overlap with that component. The result is proportional to a spherical harmonic.</p><span class=\"fl-display\">\\psi _{lm}(r,\\theta ,\\phi )=\\langle  l,0|R_y(\\theta )R_z(\\phi )|l,m\\rangle  F_l(r)=\\sqrt{\\frac{4\\pi}{2l+1}}Y_{lm}(\\theta ,\\phi )F_l(r)</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>For <i>l=1</i>, the three angular factors in the chapter's phase convention are <i>-sinθ e<sup>iφ</sup>/√(2)</i>, <i>cosθ</i>, and <i>sinθ e<sup>−iφ</sup>/√(2)</i> for <i>m=+1,0,-1</i>. Their absolute squares give observable angular distributions; their relative phases matter in coherent linear combinations. The spectroscopic letters are <i>s,p,d,f,g,h</i> for <i>l=0,1,2,3,4,5</i>. Inversion sends <i>(θ,φ)</i> to the opposite direction and multiplies every state of a fixed <i>l</i> by <i>(-1)<sup>l</sup></i>. The same rotation-amplitude reasoning describes an emitted spin-zero particle carrying orbital angular momentum away from an excited nucleus.</p>",
+    "body": "<p>For <span class=\"fl-inline\">\\ell=1</span>, the row of rotation overlaps for inputs <span class=\"fl-inline\">m=+1,0,-1</span> is</p><span class=\"fl-display\">\\left(-\\frac{\\sin\\theta\\,e^{i\\phi}}{\\sqrt2},\\cos\\theta,\\frac{\\sin\\theta\\,e^{-i\\phi}}{\\sqrt2}\\right).</span><p>The squared magnitudes sum to one at each direction. To normalize each angular function separately over the sphere, multiply each amplitude by <span class=\"fl-inline\">\\sqrt{3/(4\\pi)}</span>. The phases still matter when combining components to make a real orbital.</p><p>The sequence <span class=\"fl-inline\">\\ell=0,1,2,3,4,5</span> corresponds to <span class=\"fl-inline\">s,p,d,f,g,h</span>. Inversion sends <span class=\"fl-inline\">(\\theta,\\phi)</span> to <span class=\"fl-inline\">(\\pi-\\theta,\\phi+\\pi)</span> and gives the common factor <span class=\"fl-inline\">(-1)^\\ell</span> for a fixed multiplet. The same projection argument applies to a spin-zero particle emitted by a nucleus when its orbital angular momentum is specified.</p>",
     "heading": "Derivation"
    },
    {
@@ -146,6 +158,12 @@ Feynman.add('3-19', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The expansion now has a relative minus sign and a common phase, with the same magnitudes. The two <span class=\"fl-inline\">L_z</span> probabilities remain one half. The angular nodes rotate by <span class=\"fl-inline\">\\pi/4</span> around <span class=\"fl-inline\">z</span>, so a measurement of position can distinguish the two patterns.</p>"
+   },
+   {
+    "heading": "Self-check - Is the stretched state parallel to the axis?",
+    "kind": "check",
+    "body": "<p>Prepare <span class=\"fl-inline\">\\ell=2,m=2</span>. Find <span class=\"fl-inline\">L^2</span> and <span class=\"fl-inline\">L_z^2</span> and use the difference to determine <span class=\"fl-inline\">\\langle L_x^2+L_y^2\\rangle</span>. What are the two separate transverse second moments?</p>",
+    "answer": "<p>The squared magnitude is <span class=\"fl-inline\">6\\hbar^2</span>, and the squared projection is <span class=\"fl-inline\">4\\hbar^2</span>. Their difference is <span class=\"fl-inline\">2\\hbar^2</span>. Axial symmetry makes the two transverse second moments equal, so each is <span class=\"fl-inline\">\\hbar^2</span>. Even the maximum allowed projection leaves a nonzero transverse spread.</p>"
    }
   ]
  },
