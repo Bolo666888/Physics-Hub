@@ -2,52 +2,102 @@ Feynman.add('1-43', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>A constant hazard yields the differential equation <i>dP/dt=-P/τ</i>, whose normalized solution decays exponentially.</p>"
+  "why": "<p>The fraction <span class=\"fl-inline\">dt/\\tau</span> applies to molecules still collision free. The surviving fraction <span class=\"fl-inline\">S(t)</span> therefore loses <span class=\"fl-inline\">S(t)\\,dt/\\tau</span> in the next short interval,</p><span class=\"fl-display\">\\frac{dS}{dt}=-\\frac{S}{\\tau},\\qquad S(0)=1.</span><p>Integration gives <span class=\"fl-inline\">S(t)=e^{-t/\\tau}</span>.</p>",
+  "other": {
+   "A": "<p>Survival must decrease from one. Even the short-time expansion starts with <span class=\"fl-inline\">1-t/\\tau</span>.</p>",
+   "B": "<p>A positive exponent gives increasing probabilities greater than one.</p>",
+   "C": "<p>This diverges at the start of the flight, where survival must be exactly one.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The exponential waiting-time distribution includes many shorter intervals and a long tail of larger intervals.</p>"
+  "why": "<p>A constant hazard gives an exponential distribution with mean and standard deviation both equal to <span class=\"fl-inline\">\\tau</span>. For example, a fraction <span class=\"fl-inline\">e^{-2}\\simeq0.135</span> of the flights last longer than twice the mean time.</p>",
+  "other": {
+   "A": "<p>Identical intervals would give zero variance and a predictable time of the next collision.</p>",
+   "C": "<p>The exponential tail remains positive at every finite time beyond <span class=\"fl-inline\">\\tau</span>.</p>",
+   "D": "<p>A continuous waiting-time density can be highest at zero while the probability of an exactly zero interval is zero.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Substitute one mean time into the exponential survival law. Mean and median are not the same.</p>"
+  "why": "<p>Set <span class=\"fl-inline\">t=\\tau</span> in the survival probability. The time units cancel and</p><span class=\"fl-display\">S(\\tau)=e^{-\\tau/\\tau}=\\frac1e\\simeq0.368.</span><p>About 63 percent of the molecules have already collided by the mean free time.</p>",
+  "other": {
+   "B": "<p>One half survive to the median <span class=\"fl-inline\">\\tau\\ln2</span>, which is shorter than the mean.</p>",
+   "C": "<p>A finite interval never exhausts the entire exponential tail.</p>",
+   "D": "<p>A survival fraction cannot exceed one. The sign of the hazard in the exponent is negative.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Set survival probability equal to one half and solve the logarithm, giving about <i>0.693τ</i>.</p>"
+  "why": "<p>The median <span class=\"fl-inline\">t_{1/2}</span> leaves half the flights unfinished. Set <span class=\"fl-inline\">e^{-t_{1/2}/\\tau}=1/2</span> and take logarithms,</p><span class=\"fl-display\">t_{1/2}=\\tau\\ln2\\simeq0.693\\tau.</span><p>The long tail makes the mean larger than the median.</p>",
+  "other": {
+   "A": "<p>Only <span class=\"fl-inline\">e^{-2}\\simeq0.135</span> of flights survive that long.</p>",
+   "C": "<p>At <span class=\"fl-inline\">t=\\tau/e</span> the surviving fraction is <span class=\"fl-inline\">e^{-1/e}\\simeq0.692</span>, still above one half.</p>",
+   "D": "<p>At that time the surviving fraction is <span class=\"fl-inline\">1/10</span>, so 90 percent have ended.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The ratio <i>P(s+t)/P(s)</i> equals <i>P(t)</i> for an exponential distribution.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">S(t)=e^{-t/\\tau}</span>. Given survival to age <span class=\"fl-inline\">s</span>, the probability of lasting at least an additional time <span class=\"fl-inline\">t</span> is</p><span class=\"fl-display\">\\frac{S(s+t)}{S(s)}=\\frac{e^{-(s+t)/\\tau}}{e^{-s/\\tau}}=e^{-t/\\tau}.</span><p>The original age cancels from the prediction.</p>",
+  "other": {
+   "A": "<p>A predictable schedule would make the time already elapsed informative about the next event.</p>",
+   "C": "<p>The additional waiting time has the original mean <span class=\"fl-inline\">\\tau</span>, independent of when observation begins.</p>",
+   "D": "<p>A long flight has the same short-interval hazard as a new flight, so a collision is never due at a deadline.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The density is minus the derivative of survival and must have units of inverse time and unit integral.</p>"
+  "why": "<p>A collision in <span class=\"fl-inline\">[t,t+dt]</span> removes probability from the survival curve. Its density is the negative derivative,</p><span class=\"fl-display\">p(t)=-S'(t)=\\tau^{-1}e^{-t/\\tau}.</span><p>The area under <span class=\"fl-inline\">p</span> on the positive half-line is <span class=\"fl-inline\">S(0)-S(\\infty)=1</span>.</p>",
+  "other": {
+   "A": "<p>This grows with time and has units of time, so it cannot normalize as a density.</p>",
+   "B": "<p>The hazard is constant, but fewer flights remain to end at later times. A constant density would have infinite area.</p>",
+   "C": "<p>This is the dimensionless survival function. Differentiation supplies the required factor with units of inverse time.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Collision rate is one per mean time, so expected count is rate multiplied by duration.</p>"
+  "why": "<p>At constant rate <span class=\"fl-inline\">1/\\tau</span>, each short observation interval <span class=\"fl-inline\">dt</span> contributes <span class=\"fl-inline\">dt/\\tau</span> to the expected count. Summing those expectations yields</p><span class=\"fl-display\">\\langle N(T)\\rangle=\\int_0^T\\frac{dt}{\\tau}=\\frac{T}{\\tau}.</span>",
+  "other": {
+   "A": "<p>This decreases as the observation grows longer, even though the cumulative count can only increase.</p>",
+   "B": "<p>A product of two times has units of time squared, while a count is dimensionless.</p>",
+   "D": "<p>This is the probability of recording no collisions in the constant-hazard model.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 7,
-  "why": "<p>A weighted sum of exponentials with distinct rates is generally not one exponential.</p>"
+  "why": "<p>Suppose equal numbers start with collision rates <span class=\"fl-inline\">\\lambda</span> and <span class=\"fl-inline\">3\\lambda</span> and remain in their groups until the first collision. Then</p><span class=\"fl-display\">S(t)=\\tfrac12 e^{-\\lambda t}+\\tfrac12 e^{-3\\lambda t}.</span><p>The fast-colliding group is depleted sooner, so the remaining population has a decreasing effective hazard.</p>",
+  "other": {
+   "B": "<p>The original average rate applies at the start. The relative population of each surviving group changes with time.</p>",
+   "C": "<p>Different speeds can produce different collision rates even at the same positive cross section.</p>",
+   "D": "<p>The mean time in the example is <span class=\"fl-inline\">\\tfrac12(1/\\lambda+1/(3\\lambda))</span>, a finite value.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "C",
   "page": 7,
-  "why": "<p>At a random instant, the remaining-life distribution of an exponential process is the original distribution.</p>"
+  "why": "<p>At any current flight age <span class=\"fl-inline\">s</span>, exponential survival gives <span class=\"fl-inline\">P(T&gt;s+t\\mid T&gt;s)=e^{-t/\\tau}</span>. Thus the remaining time has mean</p><span class=\"fl-display\">\\int_0^\\infty e^{-t/\\tau}\\,dt=\\tau.</span><p>Averaging over the unknown age leaves this mean unchanged.</p>",
+  "other": {
+   "A": "<p>Equal-length intervals of duration <span class=\"fl-inline\">\\tau</span> observed at random phases would have mean remaining time <span class=\"fl-inline\">\\tau/2</span>.</p>",
+   "B": "<p>The argument assumes passive observation and uses only the waiting-time distribution.</p>",
+   "D": "<p>Observation need not occur at a midpoint. The residual distribution is the same for any elapsed age.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Representative speed multiplied by representative flight time has dimensions and meaning of distance.</p>"
+  "why": "<p>At fixed speed <span class=\"fl-inline\">v</span> a flight of duration <span class=\"fl-inline\">t</span> travels distance <span class=\"fl-inline\">vt</span>. Averaging over the flight times gives</p><span class=\"fl-display\">\\ell=\\langle vt\\rangle=v\\langle t\\rangle=v\\tau.</span><p>If speed varies among flights one must account for possible correlations with duration.</p>",
+  "other": {
+   "A": "<p>Time divided by speed has units of time squared per length.</p>",
+   "C": "<p>Speed divided by time has units of acceleration.</p>",
+   "D": "<p>This squares the mean path and has units of area.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",

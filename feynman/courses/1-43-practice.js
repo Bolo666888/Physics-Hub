@@ -3,46 +3,50 @@ Feynman.add('1-43', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>If the conditional collision probability in short time <i>dt</i> is <i>dt/τ</i>, the no-collision survival probability is</p>",
+   "prompt": "<p>A molecule that has survived without a collision has collision probability <span class=\"fl-inline\">dt/\\tau</span> in the next short time <span class=\"fl-inline\">dt</span>. For constant <span class=\"fl-inline\">\\tau</span>, what is the no-collision probability after time <span class=\"fl-inline\">t</span>?</p>",
    "choices": [
-    "<i>1+t/τ</i> for all time.",
-    "<i>e<sup>+t/τ</sup></i>.",
-    "<i>τ/t</i>.",
-    "<i>e<sup>−t/τ</sup></i>."
-   ]
+    "<span class=\"fl-inline\">1+t/\\tau</span> for all time",
+    "<span class=\"fl-inline\">e^{t/\\tau}</span>",
+    "<span class=\"fl-inline\">\\tau/t</span>",
+    "<span class=\"fl-inline\">e^{-t/\\tau}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What does mean collision time <i>τ</i> imply about individual intervals?</p>",
+   "prompt": "<p>What does a mean collision time <span class=\"fl-inline\">\\tau</span> tell us about individual intervals in the constant-hazard model?</p>",
    "choices": [
     "Every interval is exactly <i>τ</i>.",
     "Their average is <i>τ</i>, but individual intervals vary broadly.",
     "No interval can exceed <i>τ</i>.",
     "Half of all intervals must equal zero."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>For exponential free times with mean <i>τ</i>, the survival probability at <i>t=τ</i> is</p>",
+   "prompt": "<p>For exponential free times with mean <span class=\"fl-inline\">\\tau</span>, what fraction of molecules have no collision through time <span class=\"fl-inline\">t=\\tau</span>?</p>",
    "choices": [
-    "<i>e<sup>−1</sup></i>, about <i>0.368</i>.",
-    "exactly one half.",
-    "exactly zero.",
-    "<i>e</i>, about <i>2.718</i>."
-   ]
+    "<span class=\"fl-inline\">e^{-1}</span>, about <span class=\"fl-inline\">0.368</span>",
+    "Exactly one half",
+    "Exactly zero",
+    "<span class=\"fl-inline\">e</span>, about <span class=\"fl-inline\">2.718</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>The median exponential free-flight time is</p>",
+   "prompt": "<p>What is the median of an exponential free-flight time with mean <span class=\"fl-inline\">\\tau</span>?</p>",
    "choices": [
-    "<i>2τ</i>.",
-    "<i>τln2</i>.",
-    "<i>τ/e</i>.",
-    "<i>τln10</i>."
-   ]
+    "<span class=\"fl-inline\">2\\tau</span>",
+    "<span class=\"fl-inline\">\\tau\\ln 2</span>",
+    "<span class=\"fl-inline\">\\tau/e</span>",
+    "<span class=\"fl-inline\">\\tau\\ln 10</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,29 +57,32 @@ Feynman.add('1-43', 'practice', {
     "conditional survival for an additional time is independent of how long the molecule has already survived.",
     "the mean waiting time becomes zero after observation begins.",
     "a long-surviving molecule must collide immediately."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>The probability density corresponding to <i>P(T&gt;t)=e<sup>−t/τ</sup></i> is</p>",
+   "prompt": "<p>A nonnegative free time <span class=\"fl-inline\">T</span> has survival probability <span class=\"fl-inline\">P(T&gt;t)=e^{-t/\\tau}</span> for <span class=\"fl-inline\">t\\ge0</span>. What is its probability density there?</p>",
    "choices": [
-    "<i>p(t)=τ e<sup>+t/τ</sup></i>.",
-    "<i>p(t)=1/τ</i> over all positive time.",
-    "<i>p(t)=e<sup>−t/τ</sup></i> with units of time.",
-    "<i>p(t)=τ<sup>−1</sup>e<sup>−t/τ</sup></i> for <i>t≥0</i>."
-   ]
+    "<span class=\"fl-inline\">p(t)=\\tau e^{t/\\tau}</span>",
+    "<span class=\"fl-inline\">p(t)=1/\\tau</span> for all positive time",
+    "<span class=\"fl-inline\">p(t)=e^{-t/\\tau}</span> with units of time",
+    "<span class=\"fl-inline\">p(t)=\\tau^{-1}e^{-t/\\tau}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>For a stationary constant collision rate, the expected number of collisions in duration <i>T</i> is</p>",
+   "prompt": "<p>For a stationary sequence of collisions with rate <span class=\"fl-inline\">1/\\tau</span>, what is the expected number of collisions during an observation of length <span class=\"fl-inline\">T</span>?</p>",
    "choices": [
-    "<i>τ/T</i>.",
-    "<i>Tτ</i>.",
-    "<i>T/τ</i>.",
-    "<i>e<sup>−T/τ</sup></i> only."
-   ]
+    "<span class=\"fl-inline\">\\tau/T</span>",
+    "<span class=\"fl-inline\">T\\tau</span>",
+    "<span class=\"fl-inline\">T/\\tau</span>",
+    "<span class=\"fl-inline\">e^{-T/\\tau}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -83,32 +90,35 @@ Feynman.add('1-43', 'practice', {
    "prompt": "<p>A mixture of molecules with very different speeds may show nonexponential ensemble survival because</p>",
    "choices": [
     "different subpopulations have different collision hazards.",
-    "exponential laws forbid any collisions.",
-    "all cross sections must be zero.",
-    "mean time cannot be defined for mixtures."
-   ]
+    "The arithmetic mean hazard must govern every survivor at every time.",
+    "Any spread of speeds forces all collision cross sections to vanish.",
+    "A mixture of two finite exponential waiting times has no mean."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>The mean time from an arbitrary observation instant to the next collision equals <i>τ</i> in the ideal model because</p>",
+   "prompt": "<p>Why does the mean time from an independently chosen observation instant to the next collision equal <span class=\"fl-inline\">\\tau</span> in the exponential model?</p>",
    "choices": [
     "all free intervals have equal length.",
     "the observer changes molecular speed.",
     "the exponential waiting process is memoryless.",
     "the next collision always occurs halfway through a flight."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>The simple connection between mean free path and collision time is</p>",
+   "prompt": "<p>For molecules traveling at fixed speed <span class=\"fl-inline\">v</span> between collisions with mean free time <span class=\"fl-inline\">\\tau</span>, what is the mean free path <span class=\"fl-inline\">\\ell</span>?</p>",
    "choices": [
-    "<i>l=τ/v</i>.",
-    "<i>l=vτ</i>.",
-    "<i>l=v/τ</i>.",
-    "<i>l=v<sup>2</sup>τ<sup>2</sup></i> as a length."
-   ]
+    "<span class=\"fl-inline\">\\ell=\\tau/v</span>",
+    "<span class=\"fl-inline\">\\ell=v\\tau</span>",
+    "<span class=\"fl-inline\">\\ell=v/\\tau</span>",
+    "<span class=\"fl-inline\">\\ell=v^2\\tau^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
