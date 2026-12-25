@@ -152,61 +152,61 @@ Feynman.add('2-12', 'answers', {
  "MCQ-16": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Its gradient determines tension's vertical contribution, and its Laplacian is set by applied load. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>In the small-slope approximation, the vertical displacement <span class=\"fl-inline\">u</span> obeys</p><span class=\"fl-display\">\\nabla_\\perp\\cdot(\\tau\\nabla_\\perp u)=-f.</span><p>Compare this with <span class=\"fl-inline\">\\nabla\\cdot(\\epsilon\\nabla\\phi)=-\\rho</span>. The height corresponds to potential, tension to permittivity, and transverse load to source density in the two-dimensional model.</p>",
   "other": {
-   "A": "<p>Tension maps to a material coefficient, not the scalar potential. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>The chapter's analog is static and has no frequency. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Mass does not enter the static equilibrium equation. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Tension maps to a material coefficient, not the scalar potential.</p>",
+   "B": "<p>The chapter's analog is static and has no frequency.</p>",
+   "D": "<p>Mass does not enter the static equilibrium equation.</p>"
   }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Small-slope vertical force balance gives a two-dimensional Poisson equation. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>The slopes on opposite sides of a small patch differ slightly. Their vertical tension components give a net force per projected area <span class=\"fl-inline\">\\tau(u_{xx}+u_{yy})</span>. Balancing a signed load <span class=\"fl-inline\">f</span> gives</p><span class=\"fl-display\">\\tau\\nabla_\\perp^2u+f=0,\\qquad \\nabla_\\perp^2u=-f/\\tau.</span><p>A positive load thus produces negative curvature in the sum of the two directions.</p>",
   "other": {
-   "B": "<p>The sign and dimensions are both incorrect. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Force balance involves changes of slope, hence second spatial derivatives. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>That is a temporal acceleration and does not describe static equilibrium. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>The sign and dimensions are both incorrect.</p>",
+   "C": "<p>Force balance involves changes of slope, hence second spatial derivatives.</p>",
+   "D": "<p>That is a temporal acceleration and does not describe static equilibrium.</p>"
   }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Then sine and tangent of the local angle are approximately the slope. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>If a section is inclined at angle <span class=\"fl-inline\">\\theta</span>, its slope is <span class=\"fl-inline\">s=\\tan\\theta</span>. The vertical component of tension per unit length is</p><span class=\"fl-display\">\\tau\\sin\\theta=\\frac{\\tau s}{\\sqrt{1+s^2}}\\simeq\\tau s.</span><p>The approximation requires <span class=\"fl-inline\">|s|\\ll1</span> wherever it is applied. It does not constrain the absolute height.</p>",
   "other": {
-   "B": "<p>The local derivation works for varying load if slopes stay small. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Mass is irrelevant in static balance and would not justify the geometry. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Nonzero prescribed heights are allowed. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>The local derivation works for varying load if slopes stay small.</p>",
+   "C": "<p>Mass is irrelevant in static balance and would not justify the geometry.</p>",
+   "D": "<p>Nonzero prescribed heights are allowed.</p>"
   }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Both impose a prescribed scalar value along the boundary. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>The rod enforces <span class=\"fl-inline\">u=u_0</span> on its contact line. A conductor maintained at potential <span class=\"fl-inline\">\\phi_0</span> imposes the same type of Dirichlet data. The force on the rod, like the charge required on the conductor, is determined by the solution.</p>",
   "other": {
-   "A": "<p>Insulation fixes normal flux, not height. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>The rod supplies Dirichlet data and does not represent a material coefficient. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>That fixes a flux jump rather than the scalar value. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Insulation fixes normal flux, not height.</p>",
+   "C": "<p>The rod supplies Dirichlet data and does not represent a material coefficient.</p>",
+   "D": "<p>That fixes a flux jump rather than the scalar value.</p>"
   }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Cylindrical symmetry makes the radial flux scale as <i>1/r</i>, whose integral is logarithmic. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>With uniform tension, no load and axial symmetry, the membrane equation reduces to</p><span class=\"fl-display\">\\frac1r\\frac{d}{dr}\\left(r\\frac{du}{dr}\\right)=0.</span><p>Thus <span class=\"fl-inline\">r\\,du/dr=A</span>. A second integration gives <span class=\"fl-inline\">u(r)=u(a)+A\\ln(r/a)</span> for inner radius <span class=\"fl-inline\">a&gt;0</span>. The outer height fixes <span class=\"fl-inline\">A</span>.</p>",
   "other": {
-   "A": "<p>The standard result assumes constant tension. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>The membrane is a two-dimensional scalar problem, not a spherical one. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Only this axisymmetric two-dimensional geometry produces that form. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>The standard result assumes constant tension.</p>",
+   "B": "<p>The membrane is a two-dimensional scalar problem, not a spherical one.</p>",
+   "D": "<p>For example, <span class=\"fl-inline\">u=x</span> is harmonic and linear. The logarithm here follows from radial symmetry in two dimensions.</p>"
   }
  },
  "MCQ-21": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The dynamic wave equation needs initial conditions and contains physics absent from electrostatics. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>With areal mass density <span class=\"fl-inline\">\\mu</span> and constant tension <span class=\"fl-inline\">\\tau</span>, Newton's law for a small vibrating patch gives</p><span class=\"fl-display\">\\mu\\frac{\\partial^2u}{\\partial t^2}=\\tau\\nabla_\\perp^2u+f.</span><p>Initial displacement and velocity now affect the solution. Only the static limit drops the inertial term and restores the electrostatic analogy.</p>",
   "other": {
-   "A": "<p>A scalar height is precisely what supports the static analogy. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>Fixed boundaries are compatible with both static and dynamic membrane equations. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Different units do not prevent a mathematical analogy. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>A scalar height is precisely what supports the static analogy.</p>",
+   "B": "<p>Fixed boundaries are compatible with both static and dynamic membrane equations.</p>",
+   "C": "<p>Different units do not prevent a mathematical analogy.</p>"
   }
  },
  "MCQ-22": {

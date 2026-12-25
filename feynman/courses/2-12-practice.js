@@ -189,18 +189,20 @@ Feynman.add('2-12', 'practice', {
     "The vibration frequency.",
     "The vertical displacement <i>u(x,y)</i>.",
     "The membrane mass."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>For constant membrane tension, which static equation follows from a transverse load <i>f</i>?</p>",
+   "prompt": "<p>For constant positive tension <span class=\"fl-inline\">\\tau</span> and small slopes, what static equation follows when the transverse load per area <span class=\"fl-inline\">f</span> is positive in the direction of increasing <span class=\"fl-inline\">u</span>?</p>",
    "choices": [
-    "∇ <i><sub>⊥</sub> <sup>2</sup>u=-f/τ</i>",
-    "∇ <i><sub>⊥</sub> <sup>2</sup>u=+τ f</i>",
-    "∇ <i><sub>⊥</sub> u=-f/τ</i>",
-    "<i>∂<sup>2</sup>u/∂ t<sup>2</sup>=-f/τ</i>"
-   ]
+    "<span class=\"fl-inline\">\\nabla_\\perp^2u=-f/\\tau</span>",
+    "<span class=\"fl-inline\">\\nabla_\\perp^2u=+\\tau f</span>",
+    "<span class=\"fl-inline\">\\nabla_\\perp u=-f/\\tau</span>",
+    "<span class=\"fl-inline\">\\partial_t^2u=-f/\\tau</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -211,7 +213,8 @@ Feynman.add('2-12', 'practice', {
     "The applied load is spatially uniform.",
     "The membrane is infinitely massive.",
     "The boundary height is zero everywhere."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -222,18 +225,20 @@ Feynman.add('2-12', 'practice', {
     "A conductor held at a fixed potential.",
     "A region with zero permittivity.",
     "A surface with fixed charge density."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Why does an unloaded annular membrane between two concentric fixed heights have a logarithmic radial profile?</p>",
+   "prompt": "<p>Why does an unloaded membrane of uniform tension between two concentric rings at different fixed heights have a logarithmic radial profile?</p>",
    "choices": [
     "The surface tension must vary logarithmically.",
     "The three-dimensional point-source solution is <i>1/r</i>.",
     "The two-dimensional radial Laplace equation integrates to <i>Aln r+B</i>.",
     "Every harmonic function is logarithmic."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -244,7 +249,8 @@ Feynman.add('2-12', 'practice', {
     "Its boundary can be fixed.",
     "Surface tension has units.",
     "Its equation includes inertia and a second time derivative."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
