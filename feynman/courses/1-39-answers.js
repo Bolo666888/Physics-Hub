@@ -422,42 +422,82 @@ Feynman.add('1-39', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Momentum transfers from independent species add at the wall. The decisive check is: forces add linearly even when species have different speeds.</p>"
+  "why": "<p>Each species delivers its own momentum flux to the same wall. At common temperature <span class=\"fl-inline\">T</span>, the partial pressure is <span class=\"fl-inline\">P_i=N_i k_BT/V</span>. Adding the forces per area gives</p><span class=\"fl-display\">P=\\sum_i P_i=\\frac{k_BT}{V}\\sum_i N_i.</span>",
+  "other": {
+   "A": "<p>A less abundant species still transfers momentum and contributes its partial pressure.</p>",
+   "C": "<p>A product of two pressures has units of pressure squared. Forces on a common area add.</p>",
+   "D": "<p>Different masses give different thermal speeds, but all species contribute positive pressure.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Some work no longer remains entirely as internal energy, invalidating the adiabatic derivation. The decisive check is: energy boundary terms determine process equations.</p>"
+  "why": "<p>The power law follows from <span class=\"fl-inline\">dU=-P\\,dV</span> for a reversible adiabat. If heat escapes during quasistatic compression, the first law gives <span class=\"fl-inline\">dU=\\delta Q-P\\,dV</span> with <span class=\"fl-inline\">\\delta Q&lt;0</span>. Some work supplied to the gas leaves as heat, changing the pressure at the same final volume.</p>",
+  "other": {
+   "B": "<p>Heat transfer violates the condition used to derive the adiabatic relation.</p>",
+   "C": "<p>At positive temperature and finite volume the gas can exert positive pressure while losing heat.</p>",
+   "D": "<p>The piston can still move inward while energy escapes through a conducting wall.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The integration treats <i>γ</i> as independent of state over the interval. The decisive check is: state dependence can invalidate simple power laws.</p>"
+  "why": "<p>The differential equation for a reversible ideal-gas adiabat is <span class=\"fl-inline\">d\\ln P=-\\gamma\\,d\\ln V</span>. Pulling <span class=\"fl-inline\">\\gamma</span> outside the integral requires it to stay essentially constant through the change. If new internal modes become active, the heat capacities and hence the slope can change.</p>",
+  "other": {
+   "A": "<p>The heat capacities describe energy storage by an ensemble with many velocities.</p>",
+   "B": "<p>The logarithmic pressure relation requires <span class=\"fl-inline\">P&gt;0</span>.</p>",
+   "C": "<p>A dimensional volume is allowed. The integrated relation can be written using the dimensionless ratio <span class=\"fl-inline\">V_2/V_1</span>.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 29,
-  "why": "<p>All photons carry momentum, and an isotropic energy density yields <i>u/3</i> pressure. The decisive check is: equilibrium does not eliminate momentum flux.</p>"
+  "why": "<p>In an optically thick region with nearly isotropic radiation, <span class=\"fl-inline\">P_{\\rm rad}=u/3</span>. Under reversible adiabatic compression the radiation pressure scales as <span class=\"fl-inline\">V^{-4/3}</span>. Where the radiation energy density is large and decreases outward, its pressure gradient can help support stellar matter against gravity.</p>",
+  "other": {
+   "A": "<p>Photons have zero rest mass but carry momentum <span class=\"fl-inline\">E/c</span>.</p>",
+   "B": "<p>Equilibrium can eliminate a net energy flow while retaining a positive pressure from all directions.</p>",
+   "D": "<p>Momentum is carried by photons throughout the spectrum, including ultraviolet and infrared radiation.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "A",
   "page": 29,
-  "why": "<p>For a normal absorbed beam, all momentum is aligned with the surface normal. The decisive check is: geometry selects the angular factor.</p>"
+  "why": "<p>For one beam normal to an absorber, every photon delivers its full incoming normal momentum. Its intensity is <span class=\"fl-inline\">I=cu</span>, so <span class=\"fl-inline\">P=I/c=u</span>. The factor <span class=\"fl-inline\">1/3</span> appears only after averaging the squared normal projection over an isotropic set of directions.</p>",
+  "other": {
+   "B": "<p>A beam with nonzero intensity carries energy density <span class=\"fl-inline\">I/c</span> in vacuum.</p>",
+   "C": "<p>Directing the beam selects a propagation direction. Its vacuum speed remains <span class=\"fl-inline\">c</span>.</p>",
+   "D": "<p>The factor is found for isotropic photons themselves, which have zero rest mass.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 30,
-  "why": "<p>The <i>3kT/2</i> statement is an ensemble mean, not an individual constraint. The decisive check is: do not replace a distribution with its mean.</p>"
+  "why": "<p>For a classical equilibrium gas, <span class=\"fl-inline\">\\langle K_{\\rm tr}\\rangle=3k_BT/2</span> fixes a mean. An elastic collision conserves the sum of the two kinetic energies for structureless molecules while allowing their individual shares to change. The distribution stays stationary over many collisions.</p>",
+  "other": {
+   "A": "<p>Setting every individual energy to the mean would eliminate the observed thermal spread of speeds.</p>",
+   "B": "<p>A freely moving molecule retains its kinetic energy during the flight between collisions.</p>",
+   "C": "<p>For a given mass there is still a distribution of speeds and hence energies.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 30,
-  "why": "<p>The two descriptions operate at different levels and are mutually informative within their domains. The decisive check is: distinguish explanatory level from empirical consistency.</p>"
+  "why": "<p>Thermodynamics relates measurable quantities such as <span class=\"fl-inline\">P,V,T</span> and <span class=\"fl-inline\">U</span>. Kinetic theory computes pressure from collision impulses and temperature from the energy distribution. In a classical ideal gas these microscopic calculations reproduce <span class=\"fl-inline\">PV=Nk_BT</span> and explain why a pressure gauge gives a stable reading.</p>",
+  "other": {
+   "A": "<p>The same ideal-gas relation can be measured in bulk and derived statistically.</p>",
+   "C": "<p>Thermodynamic variables summarize the macroscopic state without requiring a list of particle trajectories.</p>",
+   "D": "<p>Mean kinetic energies, speed distributions and fluctuation estimates all involve probability.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 31,
-  "why": "<p>The translational pressure theory is powerful, but discrete molecular spectra control temperature-dependent internal energy and heat capacity. The decisive check is: state the domain of the classical ideal-gas approximation.</p>"
+  "why": "<p>A mode with excitation gap <span class=\"fl-inline\">\\Delta E</span> has a relative thermal weight proportional to <span class=\"fl-inline\">e^{-\\Delta E/(k_BT)}</span>. If <span class=\"fl-inline\">\\Delta E=10k_BT</span> this factor is only about <span class=\"fl-inline\">4.5\\times10^{-5}</span>. Raising the temperature can make a previously negligible vibrational contribution to heat capacity important.</p>",
+  "other": {
+   "B": "<p>Classical momentum transfer accounts well for pressure in the dilute nonrelativistic regime.</p>",
+   "C": "<p>The molecular energy gaps vary among species, while the constant converting temperature to energy is universal.</p>",
+   "D": "<p>Classical equipartition would assign energy to each accessible quadratic term. The observed loss of contributions on cooling is precisely what needs explanation.</p>"
+  }
  },
  "FRQ-01": {
   "page": 32,

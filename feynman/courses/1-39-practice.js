@@ -513,40 +513,44 @@ Feynman.add('1-39', 'practice', {
     "The sum of partial pressures.",
     "The product of partial pressures.",
     "Zero if molecular masses differ."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 14,
-   "prompt": "<p>A heat leak during compression causes the path to</p>",
+   "prompt": "<p>In a quasistatic ideal-gas compression with constant heat capacities, heat escapes through the wall. How does the path compare with reversible adiabatic compression from the same starting state?</p>",
    "choices": [
-    "Depart from the adiabatic relation <i>PV<sup>γ</sup>=constant</i>.",
+    "It departs from the adiabatic relation <span class=\"fl-inline\">PV^\\gamma=\\mathrm{constant}</span>.",
     "Obey that relation more exactly by definition.",
     "Have zero pressure.",
     "Make volume increase necessarily."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-45",
    "page": 14,
-   "prompt": "<p>Which assumption is needed to integrate to one constant <i>γ</i>?</p>",
+   "prompt": "<p>Which assumption lets us describe a reversible ideal-gas adiabat by one power law <span class=\"fl-inline\">PV^\\gamma=\\mathrm{constant}</span> throughout the interval?</p>",
    "choices": [
     "Molecular velocities are all identical.",
     "Pressure is zero.",
     "Volume has no units.",
     "The relevant heat-capacity ratio remains approximately constant over the path."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-46",
    "page": 14,
-   "prompt": "<p>A photon gas contributes significantly to stellar support because</p>",
+   "prompt": "<p>Why can thermal radiation provide an important contribution to pressure support in a hot stellar interior?</p>",
    "choices": [
     "Photons have rest mass equal to atomic mass.",
     "Radiation pressure is always zero in equilibrium.",
     "Its momentum flux creates pressure that rises strongly under compression.",
     "Only visible photons carry momentum."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-47",
@@ -557,7 +561,8 @@ Feynman.add('1-39', 'practice', {
     "A beam contains no energy.",
     "Beam photons move slower.",
     "The formula requires massive particles."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-48",
@@ -568,7 +573,8 @@ Feynman.add('1-39', 'practice', {
     "All zero between impacts.",
     "Fixed permanently by molecular mass.",
     "Continuously distributed and changing through collisions."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
@@ -579,7 +585,8 @@ Feynman.add('1-39', 'practice', {
     "Kinetic theory supplies microscopic mechanisms for bulk relations that thermodynamics can state without them.",
     "Thermodynamics tracks every molecule.",
     "Kinetic theory never uses probability."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-50",
@@ -590,7 +597,8 @@ Feynman.add('1-39', 'practice', {
     "Newton's laws make all gas pressure impossible.",
     "Boltzmann's constant depends on chemical identity.",
     "Every internal mode is classically inactive at every temperature."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",
