@@ -604,25 +604,29 @@ Feynman.add('3-03', 'practice', {
    "id": "FRQ-01",
    "page": 20,
    "title": "Two-stage coherent alternatives",
-   "prompt": "<p>An input reaches final state <i>f</i> through unobserved intermediates 1 and 2 with amplitudes <i>a<sub>j</sub></i> followed by <i>b<sub>j</sub></i>.</p><p><b>(a) (3 points)</b> Draw both sequential chains and state why amplitudes multiply within a chain but add between the two unobserved alternatives.</p><p><b>(b) (3 points)</b> Derive <i>A<sub>f</sub></i>, form <i>P<sub>f</sub></i>, and display the relative-phase cross term.</p><p><b>(c) (3 points)</b> Identify phases that maximize and cancel the final event rate, and check the one-intermediate limit.</p><p><b>(d) (3 points)</b> Install a detector that records the intermediate label. Recompute the unsorted probability and then replace the discrete alternatives by a continuous coordinate.</p>"
+   "prompt": "<p>An input reaches final state <i>f</i> through unobserved intermediates 1 and 2 with amplitudes <i>a<sub>j</sub></i> followed by <i>b<sub>j</sub></i>.</p><p><b>(a) (3 points)</b> Draw both sequential chains and state why amplitudes multiply within a chain but add between the two unobserved alternatives.</p><p><b>(b) (3 points)</b> Derive <i>A<sub>f</sub></i>, form <i>P<sub>f</sub></i>, and display the relative-phase cross term.</p><p><b>(c) (3 points)</b> Identify phases that maximize and cancel the final event rate, and check the one-intermediate limit.</p><p><b>(d) (3 points)</b> Install a detector that records the intermediate label. Recompute the unsorted probability and then replace the discrete alternatives by a continuous coordinate.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 20,
    "title": "Three-stage matrix composition",
-   "prompt": "<p>Transition matrices <i>U</i>, <i>V</i>, and <i>W</i> describe three coherent stages.</p><p><b>(a) (3 points)</b> Assign indices to the two intermediate stages and explain why the temporal order <i>U</i>, then <i>V</i>, then <i>W</i> appears as <i>WVU</i>.</p><p><b>(b) (3 points)</b> Expand <i>(WVU)<sub>fi</sub></i> into its double sum and identify one complete <i>i→ j→ k→ f</i> chain.</p><p><b>(c) (3 points)</b> Explain which terms interfere and verify the result by direct matrix multiplication for a two-state example.</p><p><b>(d) (3 points)</b> Record the first intermediate index in an orthogonal apparatus state. Show how to preserve unitarity in an enlarged space and apply the reasoning to three filters.</p>"
+   "prompt": "<p>Transition matrices <i>U</i>, <i>V</i>, and <i>W</i> describe three coherent stages.</p><p><b>(a) (3 points)</b> Assign indices to the two intermediate stages and explain why the temporal order <i>U</i>, then <i>V</i>, then <i>W</i> appears as <i>WVU</i>.</p><p><b>(b) (3 points)</b> Expand <i>(WVU)<sub>fi</sub></i> into its double sum and identify one complete <i>i→ j→ k→ f</i> chain.</p><p><b>(c) (3 points)</b> Explain which terms interfere and verify the result by direct matrix multiplication for a two-state example.</p><p><b>(d) (3 points)</b> Record the first intermediate index in an orthogonal apparatus state. Show how to preserve unitarity in an enlarged space and apply the reasoning to three filters.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 20,
    "title": "Intermediate basis rephasing",
-   "prompt": "<p>Every intermediate basis ket <i>|j</i>⟩ is redefined by phase <span class=\"fl-inline\">e^{i\\chi_j}</span>.</p><p><b>(a) (3 points)</b> Write the phase redefinition of <i>|j</i>⟩, its bra, and the two matrix elements adjacent to that intermediate state.</p><p><b>(b) (3 points)</b> Multiply the rephased entering and leaving elements and show explicitly that their phase factors cancel.</p><p><b>(c) (3 points)</b> Extend the cancellation to the sum over every intermediate label and explain why the detector probability is basis-convention invariant.</p><p><b>(d) (3 points)</b> Contrast this relabelling with a physical phase shifter, then demonstrate invariance of a closed-loop product.</p>"
+   "prompt": "<p>Every intermediate basis ket <i>|j</i>⟩ is redefined by phase <span class=\"fl-inline\">e^{i\\chi_j}</span>.</p><p><b>(a) (3 points)</b> Write the phase redefinition of <i>|j</i>⟩, its bra, and the two matrix elements adjacent to that intermediate state.</p><p><b>(b) (3 points)</b> Multiply the rephased entering and leaving elements and show explicitly that their phase factors cancel.</p><p><b>(c) (3 points)</b> Extend the cancellation to the sum over every intermediate label and explain why the detector probability is basis-convention invariant.</p><p><b>(d) (3 points)</b> Contrast this relabelling with a physical phase shifter, then demonstrate invariance of a closed-loop product.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 20,
    "title": "Normalization after a unitary stage",
-   "prompt": "<p>A normalized input passes through a transition matrix <i>U</i> whose columns are orthonormal.</p><p><b>(a) (3 points)</b> State the orthonormal-column condition on <i>U</i> and its equivalent matrix identity.</p><p><b>(b) (3 points)</b> Starting from <i>ψ'<sub>f</sub>=Σ<sub>i</sub>U<sub>fi</sub>ψ<sub>i</sub></i>, prove that the exhaustive output probabilities sum to one.</p><p><b>(c) (3 points)</b> Explain how individual outputs may gain or lose probability through interference while the total remains fixed.</p><p><b>(d) (3 points)</b> Model loss or postselection as coupling to omitted outcomes, then construct an enlarged unitary that restores normalization.</p>"
+   "prompt": "<p>A normalized input passes through a transition matrix <i>U</i> whose columns are orthonormal.</p><p><b>(a) (3 points)</b> State the orthonormal-column condition on <i>U</i> and its equivalent matrix identity.</p><p><b>(b) (3 points)</b> Starting from <i>ψ'<sub>f</sub>=Σ<sub>i</sub>U<sub>fi</sub>ψ<sub>i</sub></i>, prove that the exhaustive output probabilities sum to one.</p><p><b>(c) (3 points)</b> Explain how individual outputs may gain or lose probability through interference while the total remains fixed.</p><p><b>(d) (3 points)</b> Model loss or postselection as coupling to omitted outcomes, then construct an enlarged unitary that restores normalization.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
