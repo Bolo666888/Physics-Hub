@@ -129,29 +129,32 @@ Feynman.add('3-07', 'practice', {
     "It accelerates the particle because <i>V<sub>0</sub>≠0</i>.",
     "It changes every relative energy spacing.",
     "It destroys normalization."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>In a time-independent potential, what remains the same across static regions?</p>",
+   "prompt": "<p>For a nonrelativistic scattering state of definite energy in a static potential, what remains the same on opposite sides of a potential step?</p>",
    "choices": [
     "The local momentum in every region.",
     "The de Broglie wavelength in every region.",
     "The potential energy alone.",
     "The total energy and temporal frequency."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What happens to local momentum when <i>E&lt;V</i> in a constant one-dimensional region?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">E&lt;V</span> in a constant one-dimensional barrier, what happens to the local propagation parameter <span class=\"fl-inline\">p=\\hbar k</span> in the stationary solution?</p>",
    "choices": [
     "It becomes an arbitrarily large real number.",
     "It becomes imaginary in the stationary solution.",
     "It is exactly unchanged.",
     "Energy conservation ceases."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -162,18 +165,20 @@ Feynman.add('3-07', 'practice', {
     "<i>κ=</i>ℏ<i>/√(2M(V-E))</i>.",
     "<i>κ=2M(V+E)</i>ℏ.",
     "<i>κ=V-E</i> with energy units."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>Does tunneling require energy violation?</p>",
+   "prompt": "<p>Which statement describes energy in stationary tunneling through a static barrier?</p>",
    "choices": [
-    "Yes; the particle borrows exactly <i>V-E</i> for a fixed time.",
-    "Yes; energy is undefined inside every barrier.",
-    "No, because the barrier potential is secretly zero.",
-    "No; a stationary tunneling state has the same conserved energy throughout."
-   ]
+    "The particle borrows exactly <span class=\"fl-inline\">V-E</span> for a fixed time.",
+    "Energy must be undefined inside every barrier.",
+    "The potential actually vanishes within the barrier.",
+    "A stationary tunneling state has the same conserved energy throughout."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
@@ -414,18 +419,20 @@ Feynman.add('3-07', 'practice', {
     "When applied to only one coherent path or component.",
     "It accelerates that arm despite zero spatial gradient.",
     "It removes probability from the affected arm."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>If the potential decreases, what happens to nonrelativistic momentum?</p>",
+   "prompt": "<p>At fixed total energy, a nonrelativistic particle enters a region of lower potential energy. Both regions are classically allowed. What happens to its momentum magnitude?</p>",
    "choices": [
     "It decreases.",
     "It is unchanged.",
     "It increases.",
     "It must become imaginary."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
@@ -436,29 +443,32 @@ Feynman.add('3-07', 'practice', {
     "A uniform nonzero amplitude with no spatial change.",
     "A delta function at the boundary.",
     "An exponential evanescent amplitude."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>How does penetration length change as <i>V-E</i> grows?</p>",
+   "prompt": "<p>For a fixed particle mass, how does the amplitude penetration length change as the positive gap <span class=\"fl-inline\">V-E</span> grows?</p>",
    "choices": [
     "It increases.",
     "It decreases.",
     "It is unchanged.",
     "It becomes a negative length."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>What makes transmission through a finite barrier nonzero?</p>",
+   "prompt": "<p>In one dimension a finite rectangular barrier separates two propagating regions. At a positive incident energy below the barrier top, what permits nonzero transmission?</p>",
    "choices": [
     "The particle temporarily borrows the missing energy.",
     "The finite barrier is mathematically equivalent to zero potential.",
     "The evanescent tail reaches and matches to a propagating solution on the far side.",
     "A hidden classical path crosses the forbidden region."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-41",

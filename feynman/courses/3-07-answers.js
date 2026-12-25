@@ -102,7 +102,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Force depends on the gradient, and a common energy offset supplies only global phase.</p>",
+  "why": "<p>If <span class=\"fl-inline\">V_0</span> is added everywhere, <span class=\"fl-inline\">\\nabla V_0=0</span>, so the additional force vanishes. The change in the time evolution is</p><span class=\"fl-display\">\\psi'(\\mathbf r,t)=e^{-iV_0t/\\hbar}\\psi(\\mathbf r,t).</span><p>This factor has unit magnitude and is common to every part of the state. In particular it cancels from all relative phases.</p>",
   "other": {
    "B": "<p>A nonzero constant has zero gradient.</p>",
    "C": "<p>All levels shift together.</p>",
@@ -112,7 +112,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Time-translation invariance fixes one stationary frequency, while kinetic energy adjusts with <i>V</i>.</p>",
+  "why": "<p>For a stationary scattering state write <span class=\"fl-inline\">\\psi(x,t)=u(x)e^{-iEt/\\hbar}</span>. Matching across a static interface keeps the same time factor on both sides. In allowed regions,</p><span class=\"fl-display\">p_j^2=2M(E-V_j),\\qquad \\omega=E/\\hbar.</span><p>The momentum magnitude and wavelength can change while the conserved energy fixes one temporal frequency.</p>",
   "other": {
    "A": "<p>Momentum changes when <i>E-V</i> changes.</p>",
    "B": "<p>Wavelength follows momentum.</p>",
@@ -122,7 +122,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 7,
-  "why": "<p>From <i>p<sup>2</sup>=2M(E-V)</i>, negative <i>E-V</i> gives <i>p=i</i>ℏ<i>κ</i>.</p>",
+  "why": "<p>In a region of constant <span class=\"fl-inline\">V</span>, substitute <span class=\"fl-inline\">e^{ikx}</span> into the stationary equation. When <span class=\"fl-inline\">E&lt;V</span>,</p><span class=\"fl-display\">(\\hbar k)^2=-2M(V-E),\\qquad \\hbar k=\\pm i\\hbar\\kappa.</span><p>The imaginary propagation parameter describes exponential spatial behavior. A measurement of the Hermitian momentum operator still returns a real value.</p>",
   "other": {
    "A": "<p>The square is negative, not large positive.</p>",
    "C": "<p>The potential changes the dispersion.</p>",
@@ -132,7 +132,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-14": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Solving the stationary Schrödinger equation gives an inverse length from mass times energy under the square root divided by ℏ.</p>",
+  "why": "<p>For constant <span class=\"fl-inline\">V&gt;E</span> rearrange the stationary Schrödinger equation,</p><span class=\"fl-display\">u''=\\frac{2M(V-E)}{\\hbar^2}u.</span><p>A decaying exponential has <span class=\"fl-inline\">u''=\\kappa^2u</span>. Choosing the positive root gives <span class=\"fl-inline\">\\kappa=\\sqrt{2M(V-E)}/\\hbar</span>. The numerator has momentum units, so the result is an inverse length.</p>",
   "other": {
    "B": "<p>This is the penetration length, not its inverse.</p>",
    "C": "<p>The dimensions and sign are wrong.</p>",
@@ -142,7 +142,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-15": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The spatial wave number becomes imaginary while the temporal phase still carries energy <i>E</i>.</p>",
+  "why": "<p>The time derivative acting on <span class=\"fl-inline\">u(x)e^{-iEt/\\hbar}</span> returns the same energy after multiplication by <span class=\"fl-inline\">i\\hbar</span> in each region. Inside the barrier the <b>spatial</b> equation becomes <span class=\"fl-inline\">u''=\\kappa^2u</span>. Matching its solutions to propagating waves across the interfaces preserves the common temporal frequency.</p>",
   "other": {
    "A": "<p>Borrowing language is not the stationary derivation.</p>",
    "B": "<p>Energy can remain well defined.</p>",
@@ -352,7 +352,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Then the phase is relative rather than global.</p>",
+  "why": "<p>A potential offset affecting just one branch for duration <span class=\"fl-inline\">T</span> supplies a phase difference</p><span class=\"fl-display\">\\Delta\\phi=-V_0T/\\hbar.</span><p>The branch magnitude is unchanged. Recombination compares this shifted phase with the untouched reference. For <span class=\"fl-inline\">V_0T=\\pi\\hbar</span>, equal contributions that once reinforced can cancel.</p>",
   "other": {
    "A": "<p>A path-limited constant phase is relative and observable.</p>",
    "C": "<p>Force needs spatial gradient.</p>",
@@ -362,7 +362,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Fixed total energy leaves more kinetic energy.</p>",
+  "why": "<p>At fixed total energy in an allowed region,</p><span class=\"fl-display\">|p|=\\sqrt{2M(E-V)}.</span><p>Reducing <span class=\"fl-inline\">V</span> raises <span class=\"fl-inline\">E-V</span> and thus increases the momentum magnitude. For instance, doubling this kinetic energy increases <span class=\"fl-inline\">|p|</span> by a factor of <span class=\"fl-inline\">\\sqrt2</span>.</p>",
   "other": {
    "A": "<p>Lower potential leaves more kinetic energy.</p>",
    "B": "<p>Energy conservation requires momentum adjustment.</p>",
@@ -372,7 +372,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Substituting an imaginary wave number converts <i>e<sup>ikx</sup></i> into growing or decaying exponentials; boundary conditions select the physical branch.</p>",
+  "why": "<p>For the positive imaginary branch <span class=\"fl-inline\">k=i\\kappa</span>, the plane-wave factor becomes</p><span class=\"fl-display\">e^{ikx}=e^{i(i\\kappa)x}=e^{-\\kappa x}.</span><p>The other root gives <span class=\"fl-inline\">e^{\\kappa x}</span>. A semi-infinite barrier extending to the right excludes the growing branch. A finite barrier generally needs both terms to match its two edges.</p>",
   "other": {
    "A": "<p>Negative kinetic term gives evanescence, not faster oscillation.</p>",
    "B": "<p>The stationary equation imposes spatial variation.</p>",
@@ -382,9 +382,9 @@ Feynman.add('3-07', 'answers', {
  "MCQ-39": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The penetration length is <i>1/κ</i>.</p>",
+  "why": "<p>The distance for the decaying amplitude to fall by a factor of <span class=\"fl-inline\">e</span> is</p><span class=\"fl-display\">\\ell=\\frac1\\kappa=\\frac{\\hbar}{\\sqrt{2M(V-E)}}.</span><p>At fixed mass, quadrupling the energy shortfall halves this length. The probability density falls by <span class=\"fl-inline\">e</span> in the shorter distance <span class=\"fl-inline\">1/(2\\kappa)</span>.</p>",
   "other": {
-   "A": "<p>Penetration length is <i>1/κ</i>.</p>",
+   "A": "<p>The decay coefficient increases with the square root of the energy gap. Its reciprocal therefore shrinks.</p>",
    "C": "<p>It depends on <i>V-E</i>.</p>",
    "D": "<p>A physical decay length is positive.</p>"
   }
@@ -392,7 +392,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The amplitude need not vanish at the first boundary.</p>",
+  "why": "<p>Match the wavefunction and its derivative at both edges of a finite rectangular barrier. For <span class=\"fl-inline\">0&lt;E&lt;V</span> the interior solution can connect to an outgoing oscillation beyond the barrier. In the thick-barrier limit the transmitted probability has leading dependence</p><span class=\"fl-display\">T\\propto e^{-2\\kappa L}.</span><p>The two in the exponent comes from squaring the amplitude. Increasing the width strongly suppresses transmission while keeping it finite for finite <span class=\"fl-inline\">L</span>.</p>",
   "other": {
    "A": "<p>The stationary energy remains conserved.</p>",
    "B": "<p>The barrier is still present.</p>",
