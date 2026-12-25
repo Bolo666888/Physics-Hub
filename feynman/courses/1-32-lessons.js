@@ -186,6 +186,17 @@ Feynman.add('1-32', 'lessons', [
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. Fields still add instantaneously. The detector's averaging makes the signed cross term contribute zero to the reported mean.</p>"
+   },
+   {
+    "heading": "Worked example - What a finite exposure leaves behind",
+    "kind": "example",
+    "body": "<p>Two parallel-polarized waves each give intensity <span class=\"fl-inline\">I_0</span>. During a short reading the detector averages many optical cycles while the relative phase <span class=\"fl-inline\">\\delta</span> stays fixed. Between readings it changes independently and uniformly over a full turn. How much does the mean of 50 readings typically differ from <span class=\"fl-inline\">2I_0</span>?</p><p><b>Solution.</b> A single reading can be anywhere between zero and <span class=\"fl-inline\">4I_0</span>. Its departure from the mean comes entirely from interference.</p><span class=\"fl-display\">I-2I_0=2I_0\\cos\\delta.</span><p>The average cosine vanishes but its mean square is <span class=\"fl-inline\">1/2</span>. Squaring the departure before averaging gives</p><span class=\"fl-display\">\\operatorname{Var}(I)=4I_0^2\\langle\\cos^2\\delta\\rangle=2I_0^2.</span><p>For <span class=\"fl-inline\">M</span> independent readings the variance of the sum is <span class=\"fl-inline\">M</span> times this result. Divide by <span class=\"fl-inline\">M^2</span> for the variance of the mean. The relative rms fluctuation is</p><span class=\"fl-display\">\\frac{\\sqrt{\\operatorname{Var}(\\bar I)}}{2I_0}</span><span class=\"fl-display\">=\\frac{1}{\\sqrt{2M}}=0.10\\quad(M=50).</span><p>Random phase predicts the mean signal exactly while still allowing a ten percent rms variation from one such exposure to the next. We have neglected counting noise and intensity fluctuations of the individual sources.</p>"
+   },
+   {
+    "heading": "Self-check - Fifty readings but only five phases",
+    "kind": "check",
+    "body": "<p>Suppose the phase instead persists for ten consecutive readings at a time. The five blocks have independent uniform phases. What relative rms fluctuation do you expect for the mean of all fifty readings?</p>",
+    "answer": "<p>Each block repeats the same interference contribution ten times. The equal-weight mean is therefore the mean of five independent values. Its relative rms fluctuation is</p><span class=\"fl-display\">\\frac{1}{\\sqrt{2(5)}}\\simeq0.316.</span><p>It rises to about <span class=\"fl-inline\">32\\%</span>. Sampling faster within each block did nothing to average out its phase.</p>"
    }
   ]
  },
