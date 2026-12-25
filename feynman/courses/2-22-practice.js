@@ -646,37 +646,43 @@ Feynman.add('2-22', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Nodal AC bridge",
-   "prompt": "<p>A three-node reactive-resistive network is driven from one node.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>An AC bridge has driven node <span class=\"fl-inline\">s</span>, two internal nodes <span class=\"fl-inline\">a,b</span> and a common return. Each internal node connects to <span class=\"fl-inline\">s</span> and the return through known admittances <span class=\"fl-inline\">Y_{js},Y_{j0}</span>. A branch <span class=\"fl-inline\">Y</span> joins <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">b</span>.</p><p><b>(a) (3 points)</b> Choose voltage and current references.</p><p><b>(b) (3 points)</b> Write current balance at both internal nodes.</p><p><b>(c) (3 points)</b> Solve for the bridge voltage and give the balance condition.</p><p><b>(d) (3 points)</b> Open the bridge branch and verify the resulting divider voltages.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Equivalent-port test",
-   "prompt": "<p>A black box is known to be linear and is measured at one frequency.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>A linear black box operates at one sinusoidal frequency. You measure its open-circuit voltage <span class=\"fl-inline\">V_{\\rm oc}</span> and its terminal phasors <span class=\"fl-inline\">V,I</span> with a load connected.</p><p><b>(a) (3 points)</b> State the current direction and terminal law.</p><p><b>(b) (3 points)</b> Determine the equivalent impedance.</p><p><b>(c) (3 points)</b> Predict the load current for another impedance <span class=\"fl-inline\">Z_L</span>.</p><p><b>(d) (3 points)</b> Discuss a change of frequency and how to check the equivalent.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Average AC power",
-   "prompt": "<p>An rms voltage and current have a measured phase separation.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>A sinusoidal load has rms voltage <span class=\"fl-inline\">V</span>, rms current <span class=\"fl-inline\">I</span> and a current lag <span class=\"fl-inline\">\\phi</span>.</p><p><b>(a) (3 points)</b> Write the time-dependent voltage and current with a shared time origin.</p><p><b>(b) (3 points)</b> Derive the average power by integrating or averaging the product.</p><p><b>(c) (3 points)</b> Interpret the result for <span class=\"fl-inline\">\\phi=0</span> and <span class=\"fl-inline\">\\phi=\\pi/2</span>.</p><p><b>(d) (3 points)</b> Correct the power factor toward one at fixed real power and voltage. How does the supply current change?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Reactive energy exchange",
-   "prompt": "<p>An ideal inductor carries sinusoidal current.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>An ideal inductor <span class=\"fl-inline\">L</span> carries <span class=\"fl-inline\">i(t)=I_0\\cos\\omega t</span>.</p><p><b>(a) (3 points)</b> Use the passive sign convention to find the voltage.</p><p><b>(b) (3 points)</b> Derive the stored energy from instantaneous power.</p><p><b>(c) (3 points)</b> Identify when energy returns to the source and calculate average absorbed power.</p><p><b>(d) (3 points)</b> Add a winding resistance <span class=\"fl-inline\">R</span> while maintaining the same current. What changes?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Infinite ladder fixed point",
-   "prompt": "<p>An infinite series-shunt ladder repeats one cell.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>An infinite ladder repeats a series impedance <span class=\"fl-inline\">Z_s</span> followed by a shunt impedance <span class=\"fl-inline\">Z_p</span> to the return.</p><p><b>(a) (3 points)</b> Use the repeated structure to identify the impedance beyond the first cell.</p><p><b>(b) (3 points)</b> Derive a quadratic for the input impedance.</p><p><b>(c) (3 points)</b> Select the physical root for positive resistances and check the case of two equal resistors per cell.</p><p><b>(d) (3 points)</b> Terminate a finite ladder in this root. How does the input depend on the number of cells?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "RC low-pass cutoff",
-   "prompt": "<p>A first-order RC low-pass is driven through a frequency sweep.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>A sinusoidal voltage drives a series resistor <span class=\"fl-inline\">R</span> followed by a shunt capacitor <span class=\"fl-inline\">C</span>. Measure the voltage across <span class=\"fl-inline\">C</span>.</p><p><b>(a) (3 points)</b> Define the transfer function and loading assumption.</p><p><b>(b) (3 points)</b> Derive its magnitude squared.</p><p><b>(c) (3 points)</b> Find the half-power frequency relative to the passband.</p><p><b>(d) (3 points)</b> Put a finite resistance <span class=\"fl-inline\">R_L</span> across the output. Predict the new DC gain and break frequency.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-13",
