@@ -670,5 +670,6 @@ Feynman.add('1-43', 'practice', {
    "title": "- Audit of a transport claim",
    "prompt": "<p>A report states: 'Lowering gas density by any amount never changes heat conductivity, every molecule collides exactly once per mean free path, and an ion's drift speed is half <i>Fτ/m</i>.'</p><p><b>(a) (3 points)</b> Correct the claim about individual collision distances.</p><p><b>(b) (3 points)</b> Correct the drift statement.</p><p><b>(c) (3 points)</b> Correct the conductivity extrapolation.</p><p><b>(d) (3 points)</b> Design three measurements that test the corrected model.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use SI units and absolute temperature unless otherwise stated.</p><p><span class=\"fl-inline\">e\\simeq1.60218\\times10^{-19}\\,\\mathrm C</span></p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p>"
 });

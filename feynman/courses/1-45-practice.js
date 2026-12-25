@@ -670,5 +670,6 @@ Feynman.add('1-45', 'practice', {
    "title": "Thermodynamics and microscopic theory synthesis",
    "prompt": "<p><b>(a) (3 points)</b> Give one exact thermodynamic result for phase coexistence and one approximation used to integrate it.</p><p><b>(b) (3 points)</b> Give one thermodynamic result for radiation and one item supplied by quantum theory.</p><p><b>(c) (3 points)</b> Explain how the latent enthalpy and a microscopic internal-energy gap differ.</p><p><b>(d) (3 points)</b> Construct a decision rule for choosing thermodynamic, microscopic, or combined reasoning in a new problem.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use absolute temperatures in kelvin. For pressure–volume work, count energy transferred to the surroundings by expansion as positive work done by the system.</p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">\\sigma\\simeq5.67\\times10^{-8}\\,\\mathrm{W/(m^2 K^4)}</span></p>"
 });

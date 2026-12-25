@@ -670,5 +670,6 @@ Feynman.add('1-44', 'practice', {
    "title": "Integrated engine design investigation",
    "prompt": "<p>You must assess a small heat engine supplied electrically, rejecting heat to room air, and lifting a mass.</p><p><b>(a) (3 points)</b> Specify measurements needed for input heat, useful work, and reservoir temperatures.</p><p><b>(b) (3 points)</b> Give equations for measured efficiency, Carnot ceiling, and a reservoir entropy audit.</p><p><b>(c) (3 points)</b> Design controls for heat leakage, noncyclic stored energy, and temperature gradients.</p><p><b>(d) (3 points)</b> State decision criteria for accepting the data and interpreting an apparent above-Carnot result.</p>"
   }
- ]
+ ],
+ "reference": "<p>Count heat entering the chosen system as positive <span class=\"fl-inline\">Q</span> and work done by it as positive <span class=\"fl-inline\">W</span>. Use absolute temperatures in kelvin.</p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p>"
 });
