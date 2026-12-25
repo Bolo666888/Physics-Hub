@@ -152,19 +152,19 @@ Feynman.add('3-07', 'answers', {
  "MCQ-16": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The exact force is the expectation value of the potential gradient.</p>",
+  "why": "<p>For <span class=\"fl-inline\">H=\\mathbf p^2/(2M)+V(\\mathbf r)</span> the kinetic term commutes with momentum. The commutator <span class=\"fl-inline\">[V,p_j]=i\\hbar\\,\\partial_j V</span> therefore gives</p><span class=\"fl-display\">\\frac{d\\langle p_j\\rangle}{dt}=\\frac{i}{\\hbar}\\langle[H,p_j]\\rangle</span><span class=\"fl-display\">=-\\langle\\partial_j V\\rangle.</span><p>This is the force averaged over the entire state, including the negative sign from the two factors of <span class=\"fl-inline\">i</span>.</p>",
   "other": {
-   "B": "<p>Moving the gradient outside the average needs a narrow-packet approximation.</p>",
-   "C": "<p>Nonconstant potentials change mean momentum.</p>",
+   "B": "<p>Evaluating the force at the mean position is exact for an affine force. A general nonlinear force can also depend on the width and shape of the packet.</p>",
+   "C": "<p>A uniform nonzero force changes the mean momentum at a constant rate even though the particle evolves unitarily.</p>",
    "D": "<p>Potential energy does not have force units.</p>"
   }
  },
  "MCQ-17": {
   "answer": "D",
   "page": 8,
-  "why": "<p>A broad or split packet's average need not correspond to any localized branch.</p>",
+  "why": "<p>A packet concentrated around its mean position <span class=\"fl-inline\">X</span> samples a limited range of forces. If the force varies little over that range and the packet stays concentrated, then</p><span class=\"fl-display\">M\\ddot X=\\langle F(x)\\rangle\\simeq F(X).</span><p>A split packet can have a mean between its two peaks, where little probability is present.</p>",
   "other": {
-   "A": "<p>All states are normalized but not classical.</p>",
+   "A": "<p>Normalization only fixes the total probability. It leaves the width and number of separated peaks unspecified.</p>",
    "B": "<p>Broadness undermines one-position approximation.</p>",
    "C": "<p>Sharp structure enhances quantum diffraction.</p>"
   }
@@ -172,7 +172,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Their gradients are at most linear, so averaging commutes with evaluating the gradient at the mean.</p>",
+  "why": "<p>For <span class=\"fl-inline\">V(x)=a+bx+cx^2</span> the force is affine, so</p><span class=\"fl-display\">\\langle F\\rangle=-b-2c\\langle x\\rangle=F(\\langle x\\rangle).</span><p>The first moments evolve without the variance or higher moments, even for a broad packet. This does not guarantee that the packet itself stays narrow.</p>",
   "other": {
    "B": "<p>Jagged potentials generate higher-moment sensitivity.</p>",
    "C": "<p>The theorem has exact useful cases.</p>",
@@ -182,7 +182,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-19": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The two eigenvalues of <i>σ<sub>z</sub></i> are <i>+1</i> and <i>-1</i>, giving opposite energies.</p>",
+  "why": "<p>In the <span class=\"fl-inline\">z</span> basis, <span class=\"fl-inline\">\\sigma_z=\\operatorname{diag}(1,-1)</span>. Multiplying by the scalar <span class=\"fl-inline\">-\\mu B</span> yields</p><span class=\"fl-display\">H=\\begin{pmatrix}-\\mu B&amp;0\\\\0&amp;+\\mu B\\end{pmatrix}.</span><p>The diagonal entries are the energies of <span class=\"fl-inline\">+z</span> and <span class=\"fl-inline\">-z</span> respectively. Their order reverses if the signed coupling changes sign.</p>",
   "other": {
    "A": "<p>Equal energies would produce no relative phase.</p>",
    "B": "<p>A field splits the levels.</p>",
@@ -192,7 +192,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The Hamiltonian is diagonal in this basis.</p>",
+  "why": "<p>With <span class=\"fl-inline\">H=-\\mu B\\sigma_z</span>, each <span class=\"fl-inline\">z</span> amplitude evolves independently,</p><span class=\"fl-display\">C_\\pm(t)=C_\\pm(0)e^{\\pm i\\mu Bt/\\hbar}.</span><p>The two phase factors have unit magnitude, so each separate population is conserved. Only a measurement mixing the two components can reveal their changing relative phase.</p>",
   "other": {
    "A": "<p>Off-diagonal coupling would be needed for population transfer.</p>",
    "B": "<p>Unitarity preserves total norm.</p>",
@@ -402,17 +402,17 @@ Feynman.add('3-07', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Then the gradient is nearly constant over the packet.</p>",
+  "why": "<p>In one dimension put <span class=\"fl-inline\">X=\\langle x\\rangle</span> and <span class=\"fl-inline\">\\sigma_x^2=\\langle(x-X)^2\\rangle</span>. Taylor-expand a smooth force about <span class=\"fl-inline\">X</span>. The first-order correction averages to zero, leaving</p><span class=\"fl-display\">\\langle F\\rangle\\simeq F(X)+\\tfrac12 F''(X)\\sigma_x^2.</span><p>If this and higher corrections are negligible, the force at the packet center is a good approximation.</p>",
   "other": {
-   "B": "<p>Moving the gradient outside the average needs localization.</p>",
-   "C": "<p>Broadness worsens the approximation.</p>",
+   "B": "<p>A normalized state can have very large variance, so curvature of the force can matter.</p>",
+   "C": "<p>A broad packet generally samples more nonlinear variation. A strictly linear force is a special case in which the width drops out.</p>",
    "D": "<p>Smoothness, not discontinuity, is required.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Environmental records reduce cross terms.</p>",
+  "why": "<p>If two packet branches become correlated with environmental states <span class=\"fl-inline\">|\\epsilon_1\\rangle</span> and <span class=\"fl-inline\">|\\epsilon_2\\rangle</span>, their interference contribution acquires the overlap <span class=\"fl-inline\">\\langle\\epsilon_1|\\epsilon_2\\rangle</span>. A small overlap suppresses interference in the reduced state. Both branches can still be extended or widely separated.</p>",
   "other": {
    "A": "<p>Decoherence and localization are distinct.</p>",
    "B": "<p>The enlarged system remains unitary.</p>",
@@ -422,7 +422,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Its gradient vanishes.</p>",
+  "why": "<p>A uniform potential <span class=\"fl-inline\">V(\\mathbf r)=V_0</span> has no spatial variation, so</p><span class=\"fl-display\">\\mathbf F=-\\nabla V_0=\\mathbf0.</span><p>Its numerical value can shift the energy and the dynamical phase. The vanishing force means no change of mean momentum from this term.</p>",
   "other": {
    "B": "<p>A constant has zero derivative.</p>",
    "C": "<p>No divergence follows.</p>",
@@ -432,7 +432,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Subtracting <i>-μ B</i> from <i>+μ B</i> gives the positive energy gap <i>2μ B</i>.</p>",
+  "why": "<p>The subtraction must include both signed energies,</p><span class=\"fl-display\">E_--E_+=(+\\mu B)-(-\\mu B)=2\\mu B.</span><p>For positive <span class=\"fl-inline\">\\mu B</span> this is the positive energy gap. For either sign the magnitude of the precession frequency is <span class=\"fl-inline\">2|\\mu B|/\\hbar</span> in angular units.</p>",
   "other": {
    "A": "<p>This is one level magnitude, not the gap.</p>",
    "C": "<p>The levels are split.</p>",
@@ -442,7 +442,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-45": {
   "answer": "C",
   "page": 19,
-  "why": "<p>An <i>x</i>- or <i>y</i>-basis analyzer recombines the two <i>z</i> amplitudes, converting their relative phase into channel probabilities.</p>",
+  "why": "<p>The direct populations discard the relative phase. A positive <span class=\"fl-inline\">x</span> analyzer instead measures</p><span class=\"fl-display\">P_{+x}=\\tfrac12|C_++C_-|^2</span><span class=\"fl-display\">=\\tfrac12+\\operatorname{Re}(C_+^*C_-).</span><p>The corresponding <span class=\"fl-inline\">+y</span> measurement supplies the imaginary part of that cross term. Together they resolve the transverse phase when both components are present.</p>",
   "other": {
    "A": "<p>Field-axis populations do not reveal their relative phase.</p>",
    "B": "<p>Norm carries no azimuthal information.</p>",

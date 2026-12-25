@@ -183,24 +183,26 @@ Feynman.add('3-07', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>What exact Ehrenfest relation governs mean momentum?</p>",
+   "prompt": "<p>For a particle with kinetic energy <span class=\"fl-inline\">\\mathbf p^2/(2M)</span> in a smooth real scalar potential <span class=\"fl-inline\">V(\\mathbf r)</span>, which exact Ehrenfest relation governs mean momentum?</p>",
    "choices": [
     "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=-</i>⟨ ∇ <i>V</i>⟩.",
     "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=-</i> ∇ <i>V(</i>⟨ <b><i>r</i></b> ⟩<i>)</i> always exactly.",
     "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=0</i> for every potential.",
     "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=</i>⟨ <i>V</i>⟩."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>What additional condition is needed for Ehrenfest averages to trace one Newtonian path?</p>",
+   "prompt": "<p>In a general smooth nonlinear potential, what condition helps justify treating a packet as one localized Newtonian trajectory over the time of interest?</p>",
    "choices": [
     "Only normalization is needed.",
     "The packet must be infinitely broad.",
     "The potential must be discontinuous on subwavelength scales.",
     "The state must remain sufficiently localized in a smooth potential."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
@@ -211,7 +213,8 @@ Feynman.add('3-07', 'practice', {
     "Only infinitely jagged potentials.",
     "No potential ever.",
     "Only constant complex potentials with gain."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
@@ -222,7 +225,8 @@ Feynman.add('3-07', 'practice', {
     "Both are zero.",
     "<i>-μ B<sup>2</sup></i> and <i>+μ B<sup>2</sup></i>.",
     "<i>-μ B</i> and <i>+μ B</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
@@ -233,7 +237,8 @@ Feynman.add('3-07', 'practice', {
     "Both decay to zero.",
     "They remain constant while their phases evolve oppositely.",
     "They become classical probabilities without phase."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
@@ -479,18 +484,20 @@ Feynman.add('3-07', 'practice', {
     "For every normalized state.",
     "Only for an extremely broad packet.",
     "Only for a potential discontinuous within one wavelength."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What can decoherence contribute?</p>",
+   "prompt": "<p>What can decoherence contribute to the emergence of approximately classical motion?</p>",
    "choices": [
     "It guarantees the packet becomes narrow.",
     "It violates unitarity of the full system.",
     "It can suppress interference between robust branches, though it does not by itself guarantee a narrow packet.",
     "It increases interference between recorded branches."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
@@ -501,18 +508,20 @@ Feynman.add('3-07', 'practice', {
     "It equals <i>-V<sub>0</sub></i>.",
     "It is infinite at every point.",
     "It is purely imaginary."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>For <i>H=-μ Bσ<sub>z</sub></i>, the <i>+z</i> and <i>-z</i> energies are <i>-μ B</i> and <i>+μ B</i>. What is <i>E<sub>-</sub> - E<sub>+</sub></i>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">H=-\\mu B\\sigma_z</span> with <span class=\"fl-inline\">\\mu B&gt;0</span>, the <span class=\"fl-inline\">+z</span> and <span class=\"fl-inline\">-z</span> energies are <span class=\"fl-inline\">-\\mu B</span> and <span class=\"fl-inline\">+\\mu B</span>. What is <span class=\"fl-inline\">E_--E_+</span>?</p>",
    "choices": [
     "<i>μ B</i>.",
     "<i>2μ B</i>.",
     "Zero.",
     "<i>2μ B<sup>2</sup></i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
@@ -523,7 +532,8 @@ Feynman.add('3-07', 'practice', {
     "Monitoring only the conserved total norm.",
     "Transverse spin measurements.",
     "Measuring the absolute global phase of one component."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
