@@ -674,61 +674,71 @@ Feynman.add('2-14', 'practice', {
    "id": "FRQ-11",
    "page": 18,
    "title": "Small-loop far expansion",
-   "prompt": "<p><b>(a) (3 points)</b> Write the thin-circuit vector-potential integral for a localized closed loop.</p><p><b>(b) (3 points)</b> Explain why the leading <i>1/R</i> term vanishes far away.</p><p><b>(c) (3 points)</b> Identify the source quantity in the next nonzero term.</p><p><b>(d) (3 points)</b> State the distance scalings and validity condition.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write the thin-circuit vector-potential integral for a localized closed loop.</p><p><b>(b) (3 points)</b> Explain why the leading <i>1/R</i> term vanishes far away.</p><p><b>(c) (3 points)</b> Identify the source quantity in the next nonzero term.</p><p><b>(d) (3 points)</b> State the distance scalings and validity condition.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 19,
    "title": "Magnetic moment of loop shapes",
-   "prompt": "<p><b>(a) (3 points)</b> Define magnetic moment for a planar loop and state its direction.</p><p><b>(b) (3 points)</b> Calculate the moments of rectangular and circular loops.</p><p><b>(c) (3 points)</b> Show how the moment changes under current reversal and area scaling.</p><p><b>(d) (3 points)</b> Explain why perimeter is not the correct geometric factor.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define magnetic moment for a planar loop and state its direction.</p><p><b>(b) (3 points)</b> Calculate the moments of rectangular and circular loops.</p><p><b>(c) (3 points)</b> Show how the moment changes under current reversal and area scaling.</p><p><b>(d) (3 points)</b> Explain why perimeter is not the correct geometric factor.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 19,
    "title": "Dipole vector potential",
-   "prompt": "<p><b>(a) (3 points)</b> Write the far vector potential of magnetic moment <b><i>μ</i></b>.</p><p><b>(b) (3 points)</b> Find its direction and magnitude at polar angle <i>θ</i>.</p><p><b>(c) (3 points)</b> Evaluate it on the axis and explain why the magnetic field is not thereby zero.</p><p><b>(d) (3 points)</b> Compare its distance scaling with the field.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write the far vector potential of magnetic moment <b><i>μ</i></b>.</p><p><b>(b) (3 points)</b> Find its direction and magnitude at polar angle <i>θ</i>.</p><p><b>(c) (3 points)</b> Evaluate it on the axis and explain why the magnetic field is not thereby zero.</p><p><b>(d) (3 points)</b> Compare its distance scaling with the field.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Dipole magnetic field",
-   "prompt": "<p><b>(a) (3 points)</b> Curl the dipole potential to state the coordinate-free field away from the source.</p><p><b>(b) (3 points)</b> Specialize to the positive moment axis.</p><p><b>(c) (3 points)</b> Specialize to the equatorial plane and compare magnitudes.</p><p><b>(d) (3 points)</b> List two limits of the point-dipole approximation.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Curl the dipole potential to state the coordinate-free field away from the source.</p><p><b>(b) (3 points)</b> Specialize to the positive moment axis.</p><p><b>(c) (3 points)</b> Specialize to the equatorial plane and compare magnitudes.</p><p><b>(d) (3 points)</b> List two limits of the point-dipole approximation.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Electric and magnetic dipole comparison",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why electric and magnetic dipole fields share an exterior angular form.</p><p><b>(b) (3 points)</b> Identify the distinct physical sources.</p><p><b>(c) (3 points)</b> State what 'magnetic poles' may and may not mean in this approximation.</p><p><b>(d) (3 points)</b> Design a test that distinguishes near-source loop structure from an ideal dipole.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why electric and magnetic dipole fields share an exterior angular form.</p><p><b>(b) (3 points)</b> Identify the distinct physical sources.</p><p><b>(c) (3 points)</b> State what 'magnetic poles' may and may not mean in this approximation.</p><p><b>(d) (3 points)</b> Design a test that distinguishes near-source loop structure from an ideal dipole.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Vector potential of a thin circuit",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <b><i>j</i></b> <i>dV=I d</i> <b><i>ℓ</i></b> for a fine wire.</p><p><b>(b) (3 points)</b> Write the resulting circuit vector-potential integral.</p><p><b>(c) (3 points)</b> Explain how branches with different currents are handled.</p><p><b>(d) (3 points)</b> Identify a failure mode near the wire surface.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive <b><i>j</i></b> <i>dV=I d</i> <b><i>ℓ</i></b> for a fine wire.</p><p><b>(b) (3 points)</b> Write the resulting circuit vector-potential integral.</p><p><b>(c) (3 points)</b> Explain how branches with different currents are handled.</p><p><b>(d) (3 points)</b> Identify a failure mode near the wire surface.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 20,
    "title": "Derivation of Biot-Savart",
-   "prompt": "<p><b>(a) (3 points)</b> Take the curl of the known-current vector-potential integral.</p><p><b>(b) (3 points)</b> Explain why current density is treated as constant under the observation-coordinate derivative.</p><p><b>(c) (3 points)</b> Use the kernel gradient to obtain the volume-current law.</p><p><b>(d) (3 points)</b> Reduce it to a thin-wire law and state the cross-product order.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Take the curl of the known-current vector-potential integral.</p><p><b>(b) (3 points)</b> Explain why current density is treated as constant under the observation-coordinate derivative.</p><p><b>(c) (3 points)</b> Use the kernel gradient to obtain the volume-current law.</p><p><b>(d) (3 points)</b> Reduce it to a thin-wire law and state the cross-product order.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "Finite straight segment by Biot-Savart",
-   "prompt": "<p><b>(a) (3 points)</b> Set up the field from a straight segment at a point a perpendicular distance <i>s</i> away.</p><p><b>(b) (3 points)</b> Identify the direction of every contribution.</p><p><b>(c) (3 points)</b> Integrate to obtain the standard endpoint-angle form.</p><p><b>(d) (3 points)</b> Recover the infinite-wire limit and state the return-path caveat.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Set up the field from a straight segment at a point a perpendicular distance <i>s</i> away.</p><p><b>(b) (3 points)</b> Identify the direction of every contribution.</p><p><b>(c) (3 points)</b> Integrate to obtain the standard endpoint-angle form.</p><p><b>(d) (3 points)</b> Recover the infinite-wire limit and state the return-path caveat.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Circular loop center and axis",
-   "prompt": "<p><b>(a) (3 points)</b> Use Biot-Savart to derive the field at the center of a circular loop.</p><p><b>(b) (3 points)</b> Explain why transverse contributions cancel for a point on the loop axis.</p><p><b>(c) (3 points)</b> State the axial field at distance <i>z</i> and recover the center limit.</p><p><b>(d) (3 points)</b> Show that its far limit matches a magnetic dipole.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Use Biot-Savart to derive the field at the center of a circular loop.</p><p><b>(b) (3 points)</b> Explain why transverse contributions cancel for a point on the loop axis.</p><p><b>(c) (3 points)</b> State the axial field at distance <i>z</i> and recover the center limit.</p><p><b>(d) (3 points)</b> Show that its far limit matches a magnetic dipole.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Capstone method and model audit",
-   "prompt": "<p><b>(a) (3 points)</b> Choose an efficient method for a uniform field, long wire, ideal solenoid exterior, small-loop far field, and loop center.</p><p><b>(b) (3 points)</b> Explain one gauge trap and one source-observer sign trap.</p><p><b>(c) (3 points)</b> Explain one topology trap and one far-field trap.</p><p><b>(d) (3 points)</b> Construct a verification checklist for any Chapter 14 result.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Choose an efficient method for a uniform field, long wire, ideal solenoid exterior, small-loop far field, and loop center.</p><p><b>(b) (3 points)</b> Explain one gauge trap and one source-observer sign trap.</p><p><b>(c) (3 points)</b> Explain one topology trap and one far-field trap.</p><p><b>(d) (3 points)</b> Construct a verification checklist for any Chapter 14 result.</p>",
+   "section": "7"
   }
  ]
 });
