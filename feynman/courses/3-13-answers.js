@@ -162,41 +162,41 @@ Feynman.add('3-13', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Removing a negative-charge current contribution leaves the opposite change relative to a filled band. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Start with a full band whose opposite velocities cancel. Leave one Bloch state empty. Instead of tracking every occupied state, subtract that missing electron’s contribution from the filled-band total. The vacancy and its transport response are described as a hole.</p>",
   "other": {
-   "B": "<p>A positron is a distinct antiparticle; a hole is missing occupancy relative to a filled band. Removing a negative-charge current contribution leaves the opposite change relative to a filled band.</p>",
-   "C": "<p>A hole is a state-space vacancy with measurable transport response, not a literal cavity. Removing a negative-charge current contribution leaves the opposite change relative to a filled band.</p>",
-   "D": "<p>Adding a conduction electron changes charge in the opposite direction from removing a valence electron. Removing a negative-charge current contribution leaves the opposite change relative to a filled band.</p>"
+   "B": "<p>A positron is a distinct antiparticle; a hole is missing occupancy relative to a filled band.</p>",
+   "C": "<p>A hole is a state-space vacancy with measurable transport response, not a literal cavity.</p>",
+   "D": "<p>Adding a conduction electron changes charge in the opposite direction from removing a valence electron.</p>"
   }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The defect equation replaces <i>E<sub>0</sub></i> by <i>E<sub>0</sub>+F</i> at one site. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>A local perturbation <span class=\"fl-inline\">F|0\\rangle\\langle0|</span> has only one nonzero matrix element in the site basis. The equation at the defect becomes</p><span class=\"fl-display\">EC_0=(E_0+F)C_0-A(C_{-1}+C_1).</span><p>All other sites keep the original on-site energy and the bonds retain their hopping strength.</p>",
   "other": {
-   "A": "<p>Changing every site would create a new periodic crystal rather than one local impurity. The defect equation replaces <i>E<sub>0</sub></i> by <i>E<sub>0</sub>+F</i> at one site.</p>",
-   "B": "<p>The defect changes on-site energy, not the geometric lattice spacing. The defect equation replaces <i>E<sub>0</sub></i> by <i>E<sub>0</sub>+F</i> at one site.</p>",
-   "D": "<p>State normalization remains the usual sum of squared amplitudes. The defect equation replaces <i>E<sub>0</sub></i> by <i>E<sub>0</sub>+F</i> at one site.</p>"
+   "A": "<p>Changing every site would create a new periodic crystal rather than one local impurity.</p>",
+   "B": "<p>The defect changes on-site energy, not the geometric lattice spacing.</p>",
+   "D": "<p>State normalization remains the usual sum of squared amplitudes.</p>"
   }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Elastic one-channel boundary conditions select incoming and outgoing components by propagation direction. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>For <span class=\"fl-inline\">0&lt;kb&lt;\\pi</span> and hopping <span class=\"fl-inline\">-A</span> with <span class=\"fl-inline\">A&gt;0</span>, the <span class=\"fl-inline\">+k</span> wave has positive velocity and the <span class=\"fl-inline\">-k</span> wave has negative velocity. For unit incidence from the left the left lead carries both contributions,</p><span class=\"fl-display\">C_n=e^{iknb}+\\beta e^{-iknb}\\quad(n&lt;0).</span><p>The reflected amplitude <span class=\"fl-inline\">\\beta</span> can vanish when the defect is absent.</p>",
   "other": {
-   "A": "<p>Without an incident component, the left-side ansatz cannot represent the stated scattering preparation. Elastic one-channel boundary conditions select incoming and outgoing components by propagation direction.</p>",
-   "C": "<p>Exponentially growing or decaying tails describe complex-k bound solutions, not a real-k incident beam. Elastic one-channel boundary conditions select incoming and outgoing components by propagation direction.</p>",
-   "D": "<p>Scattering alternatives reaching one site must be combined as amplitudes before probabilities are formed. Elastic one-channel boundary conditions select incoming and outgoing components by propagation direction.</p>"
+   "A": "<p>Without an incident component, the left-side ansatz cannot represent the stated scattering preparation.</p>",
+   "C": "<p>Exponentially growing or decaying tails describe complex-k bound solutions, not a real-k incident beam.</p>",
+   "D": "<p>Scattering alternatives reaching one site must be combined as amplitudes before probabilities are formed.</p>"
   }
  },
  "MCQ-20": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Matching acts on complex amplitudes, not on already squared probabilities. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>The ordinary hopping equations at <span class=\"fl-inline\">n=-1</span> and <span class=\"fl-inline\">n=1</span> extend both lead solutions to site zero. There the phase factors equal one. The left continuation gives <span class=\"fl-inline\">C_0=1+\\beta</span>, while the right gives <span class=\"fl-inline\">C_0=\\gamma</span>. They must coincide.</p>",
   "other": {
-   "A": "<p><i>1+β</i> is an amplitude relation; replacing <i>β</i> by <i>R</i> confuses complex amplitudes with probabilities. Matching acts on complex amplitudes, not on already squared probabilities.</p>",
-   "B": "<p>The Hamiltonian trace imposes no local matching identity between scattering coefficients. Matching acts on complex amplitudes, not on already squared probabilities.</p>",
-   "C": "<p>The unique defect-site amplitude couples <i>β</i> and <i>γ</i>, so they are not independent. Matching acts on complex amplitudes, not on already squared probabilities.</p>"
+   "A": "<p><i>1+β</i> is an amplitude relation; replacing <i>β</i> by <i>R</i> confuses complex amplitudes with probabilities.</p>",
+   "B": "<p>The Hamiltonian trace imposes no local matching identity between scattering coefficients.</p>",
+   "C": "<p>The unique defect-site amplitude couples <i>β</i> and <i>γ</i>, so they are not independent.</p>"
   }
  },
  "MCQ-21": {
@@ -412,41 +412,41 @@ Feynman.add('3-13', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Removing a negative-charge current contribution leaves the opposite change relative to a filled band. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Measure the charge relative to a filled band. Removing one electron changes the charge by <span class=\"fl-inline\">-(-e)=+e</span>. If the missing electron had velocity <span class=\"fl-inline\">\\mathbf v</span>, deleting its current contribution leaves <span class=\"fl-inline\">+e\\mathbf v/\\mathcal V</span> in volume <span class=\"fl-inline\">\\mathcal V</span>.</p>",
   "other": {
-   "A": "<p>Removing a negative electron contribution leaves a positive charge response relative to the full band. Removing a negative-charge current contribution leaves the opposite change relative to a filled band.</p>",
-   "B": "<p>A valence hole contributes to current and is not transport-neutral. Removing a negative-charge current contribution leaves the opposite change relative to a filled band.</p>",
-   "C": "<p>The hole charge is real in response measurements even though the hole is a quasiparticle. Removing a negative-charge current contribution leaves the opposite change relative to a filled band.</p>"
+   "A": "<p>Removing a negative electron contribution leaves a positive charge response relative to the full band.</p>",
+   "B": "<p>A valence hole contributes to current and is not transport-neutral.</p>",
+   "C": "<p>The hole charge is real in response measurements even though the hole is a quasiparticle.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The defect equation replaces <i>E<sub>0</sub></i> by <i>E<sub>0</sub>+F</i> at one site. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>For a normalized state the impurity contributes <span class=\"fl-inline\">\\Delta\\langle H\\rangle=F|C_0|^2</span> at fixed amplitudes. The defect lowers the energy when <span class=\"fl-inline\">F&lt;0</span>, favoring a state near site zero. Its bound energy lies below the lower band edge.</p>",
   "other": {
-   "A": "<p>Positive F produces an above-band alternating bound state, not the below-band attractive state. The defect equation replaces <i>E<sub>0</sub></i> by <i>E<sub>0</sub>+F</i> at one site.</p>",
-   "C": "<p>The two signs localize states at opposite band extrema rather than giving identical below-band solutions. The defect equation replaces <i>E<sub>0</sub></i> by <i>E<sub>0</sub>+F</i> at one site.</p>",
-   "D": "<p>Negative F supplies the attractive on-site shift required for the lower bound state. The defect equation replaces <i>E<sub>0</sub></i> by <i>E<sub>0</sub>+F</i> at one site.</p>"
+   "A": "<p>Positive F produces an above-band alternating bound state, not the below-band attractive state.</p>",
+   "C": "<p>The two signs localize states at opposite band extrema rather than giving identical below-band solutions.</p>",
+   "D": "<p>Negative F supplies the attractive on-site shift required for the lower bound state.</p>"
   }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Elastic one-channel boundary conditions select incoming and outgoing components by propagation direction. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>With the source on the left, no wave arrives from the right. The transmitted lead therefore carries <span class=\"fl-inline\">C_n=\\gamma e^{iknb}</span> for <span class=\"fl-inline\">n&gt;0</span> in the positive-velocity branch. Adding <span class=\"fl-inline\">e^{-iknb}</span> there would introduce a second incoming beam.</p>",
   "other": {
-   "A": "<p>A second incident wave would be a different two-sided preparation. Elastic one-channel boundary conditions select incoming and outgoing components by propagation direction.</p>",
-   "C": "<p>A left-moving wave on the right side travels toward the defect rather than away from it. Elastic one-channel boundary conditions select incoming and outgoing components by propagation direction.</p>",
-   "D": "<p>Exact zero neighbors violates the hopping recurrence for a transmitted channel. Elastic one-channel boundary conditions select incoming and outgoing components by propagation direction.</p>"
+   "A": "<p>A second incident wave would be a different two-sided preparation.</p>",
+   "C": "<p>A left-moving wave on the right side travels toward the defect rather than away from it.</p>",
+   "D": "<p>In a lead with nonzero nearest-neighbor hopping, the stationary equation at a neighboring empty site would require the isolated amplitude to vanish as well.</p>"
   }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Matching acts on complex amplitudes, not on already squared probabilities. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>With identical leads, take the modulus squared <b>after</b> adding the amplitudes.</p><span class=\"fl-display\">T=|1+\\beta|^2=1+R+2\\operatorname{Re}\\beta.</span><p>For a real lossless defect, flux conservation requires <span class=\"fl-inline\">T=1-R</span>, so <span class=\"fl-inline\">\\operatorname{Re}\\beta=-R</span>. The expression <span class=\"fl-inline\">1+R</span> misses the interference term whenever there is reflection.</p>",
   "other": {
-   "A": "<p>The cross term in <i>|1+β|<sup>2</sup></i> prevents <i>T</i> from equaling <i>1+R</i>. Matching acts on complex amplitudes, not on already squared probabilities.</p>",
-   "B": "<p>Amplitudes can be complex and signed, whereas probabilities are nonnegative modulus squares. Matching acts on complex amplitudes, not on already squared probabilities.</p>",
-   "C": "<p>No value of <i>F</i> turns the amplitude identity into that probability identity for arbitrary <i>β</i>. Matching acts on complex amplitudes, not on already squared probabilities.</p>"
+   "A": "<p>The cross term in <i>|1+β|<sup>2</sup></i> prevents <i>T</i> from equaling <i>1+R</i>.</p>",
+   "B": "<p>Amplitudes can be complex and signed, whereas probabilities are nonnegative modulus squares.</p>",
+   "C": "<p>For a very large shift <span class=\"fl-inline\">\\beta\\to-1</span>, so <span class=\"fl-inline\">T\\to0</span> whereas <span class=\"fl-inline\">1+R\\to2</span>.</p>"
   }
  },
  "MCQ-46": {

@@ -201,40 +201,44 @@ Feynman.add('3-13', 'practice', {
     "A physical positron placed between two crystal atoms.",
     "An empty spatial cavity that carries no current or charge response.",
     "A second electron added above a full band."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>What does the defect parameter <i>F</i> change?</p>",
+   "prompt": "<p>In the single-site impurity model, what does the parameter <span class=\"fl-inline\">F</span> change?</p>",
    "choices": [
     "Every hopping amplitude and every on-site energy throughout the infinite lattice.",
     "Only the lattice spacing on the incident side.",
     "The on-site energy at the imperfect lattice site.",
     "The normalization rule for all quantum states."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>Which scattering ansatz applies to the incident side?</p>",
+   "prompt": "<p>A beam approaches a localized defect from the left in a uniform chain. Which form is needed on the incident side?</p>",
    "choices": [
     "Only a transmitted right-moving wave with no incident component.",
     "Incident right-moving plus reflected left-moving Bloch waves.",
     "Two exponentially growing bound-state tails.",
     "An incoherent sum of probabilities rather than amplitudes."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>Why does <i>γ=1+β</i>?</p>",
+   "prompt": "<p>For unit incidence on one shifted site with unchanged hopping, why do the transmission and reflection amplitudes obey <span class=\"fl-inline\">\\gamma=1+\\beta</span>?</p>",
    "choices": [
     "Transmission probability always equals one plus reflection probability.",
     "The Hamiltonian trace enforces an amplitude sum at every lattice site.",
     "<i>γ</i> and <i>β</i> are independent normalization constants.",
     "Both side expressions equal the single amplitude at the defect site."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
@@ -486,46 +490,50 @@ Feynman.add('3-13', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What effective charge is assigned to the hole?</p>",
+   "prompt": "<p>What effective charge does a single valence hole carry relative to a filled band?</p>",
    "choices": [
-    "The same negative charge as the removed electron contribution.",
-    "Exactly zero in transport.",
-    "An imaginary charge.",
-    "Positive relative to the filled-band background."
-   ]
+    "<span class=\"fl-inline\">-e</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">ie</span>",
+    "<span class=\"fl-inline\">+e</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What sign of <i>F</i> is attractive for the chapter's electron convention?</p>",
+   "prompt": "<p>With the defect energy written <span class=\"fl-inline\">E_0+F</span>, which sign corresponds to an attractive shift?</p>",
    "choices": [
-    "<i>F&gt;0</i> only.",
-    "<i>F&lt;0</i>.",
-    "Either sign gives the identical below-band state.",
-    "No real <i>F</i> can bind."
-   ]
+    "<span class=\"fl-inline\">F&gt;0</span>",
+    "<span class=\"fl-inline\">F&lt;0</span>",
+    "Either sign gives the same below-band state.",
+    "No real shift can bind."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Which ansatz applies beyond the defect on the transmitted side?</p>",
+   "prompt": "<p>A single right-moving beam strikes a lattice defect from the left. Which traveling wave is allowed far to its right?</p>",
    "choices": [
-    "A second independent incident wave unless one is physically prepared.",
+    "An independent incoming wave from the right.",
     "One outgoing right-moving Bloch wave.",
-    "Only a left-moving reflected wave.",
-    "A localized orbital with exactly zero neighbors."
-   ]
+    "Only an outgoing left-moving wave.",
+    "A single occupied site with empty neighbors."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Does <i>γ=1+β</i> imply <i>T=1+R</i>?</p>",
+   "prompt": "<p>With identical leads and nonzero reflection, does <span class=\"fl-inline\">\\gamma=1+\\beta</span> imply <span class=\"fl-inline\">T=1+R</span> for a real site defect?</p>",
    "choices": [
-    "Yes for every complex <i>β</i>.",
-    "Yes because amplitudes and probabilities are identical.",
-    "Only if <i>|F|→∞</i>.",
-    "No; probabilities are absolute squares and include interference in the amplitude relation."
-   ]
+    "Yes, for every complex <span class=\"fl-inline\">\\beta</span>.",
+    "Yes, because probabilities equal amplitudes.",
+    "Only in the limit <span class=\"fl-inline\">|F|\\to\\infty</span>.",
+    "No, squaring the sum introduces a cross term."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
