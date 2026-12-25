@@ -35,6 +35,17 @@ Feynman.add('3-14', 'lessons', [
    {
     "body": "<p>Resistivity control, photoconductivity, thermally activated transport, and electron-hole devices begin with the two-carrier conductivity.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-05-21.webp\" alt=\"Band Carriers · conduction band · valence band · e · hole · excitation creates a mobile conduction electron and a mobile missing valence electron\"></button><figcaption>A small population of conduction electrons and valence holes carries current around inert filled bands.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A short light pulse creates electron-hole pairs in a uniform sample. Immediately afterward the conductivity has increased by <span class=\"fl-inline\">3.2\\,\\mathrm{S/m}</span>. Estimate the added pair density if the electron and hole mobilities are 0.14 and <span class=\"fl-inline\">0.060\\,\\mathrm{m^2/(V\\,s)}</span>. Assume both mobilities stay fixed.</p><p>Each pair adds one electron and one hole. Their drift velocities have opposite signs, but the opposite charges make the two conventional currents point in the same direction. Thus</p><span class=\"fl-display\">\\Delta\\sigma=e\\,\\Delta n(\\mu_n+\\mu_p).</span><p>With <span class=\"fl-inline\">e\\simeq1.60\\times10^{-19}</span> C the added density is <span class=\"fl-inline\">3.2/[1.60\\times10^{-19}(0.20)]=10^{20}\\,\\mathrm{m^{-3}}</span>. Counting only the electron contribution would overestimate the required number of pairs.</p>",
+    "heading": "Worked example - Measuring excess carriers with a light pulse",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If every excess pair has the same constant probability per unit time of recombination and the excess conductivity halves in 5 microseconds, what excess conductivity remains after 15 microseconds?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>With fixed mobilities the excess conductivity follows the excess density. Three half-lives reduce the initial increase by a factor of eight to <span class=\"fl-inline\">0.40\\,\\mathrm{S/m}</span>. The original dark conductivity must be added to obtain the total.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-14', 'lessons', [
    {
     "body": "<p>Doping profiles set resistivity, junction fields, contact behavior, sensor response, and transistor terminal roles.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-07-15.webp\" alt=\"Doping Mass Action · donor doping · n-type: electrons · acceptor doping · p-type: holes · equilibrium · n times p fixed · doping shifts carrier balance while thermal generation and recombination set the product\"></button><figcaption>Donors and acceptors shift majority populations while neutrality and mass action retain minority carriers.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A nondegenerate semiconductor has fully ionized donor and acceptor concentrations of <span class=\"fl-inline\">5.0\\times10^{15}</span> and <span class=\"fl-inline\">4.8\\times10^{15}\\,\\mathrm{cm^{-3}}</span>. At this temperature <span class=\"fl-inline\">n_i=10^{10}\\,\\mathrm{cm^{-3}}</span>. Estimate both carrier densities in thermal equilibrium.</p><p>Charge neutrality fixes the difference, while the mass-action law fixes the product.</p><span class=\"fl-display\">n-p=2.0\\times10^{14}\\,\\mathrm{cm^{-3}},\\qquad np=n_i^2.</span><p>The difference greatly exceeds <span class=\"fl-inline\">n_i</span>, so take <span class=\"fl-inline\">n\\simeq2.0\\times10^{14}\\,\\mathrm{cm^{-3}}</span>. The minority density follows.</p><span class=\"fl-display\">p=\\frac{10^{20}}{2.0\\times10^{14}}=5.0\\times10^5\\,\\mathrm{cm^{-3}}.</span><p>The resulting small <span class=\"fl-inline\">p/n</span> confirms the approximation. Using the donor concentration alone would miss most of the compensation.</p>",
+    "heading": "Worked example - When two dopants almost compensate",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If donors and acceptors were exactly equal and still fully ionized, what would neutrality and mass action predict? Would the mobility have to equal that of an undoped crystal?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Neutrality gives <span class=\"fl-inline\">n=p</span> and mass action gives <span class=\"fl-inline\">n=p=n_i</span>. Charged impurities are still present and can scatter carriers. Matching equilibrium concentrations does not require matching the mobilities or the conductivity.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-14', 'lessons', [
    {
     "body": "<p>Hall probes, carrier-density measurements, magnetic sensors, and semiconductor type identification use transverse force balance.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-09-14.webp\" alt=\"Hall Effect · B · + + + + + + · transverse Hall voltage reveals the dominant carrier sign · force balance connects the Hall field to density when one carrier type dominates\"></button><figcaption>Transverse magnetic deflection and surface charge reveal dominant carrier sign and density.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A thin rectangular sample carries 10 mA. At <span class=\"fl-inline\">B=+0.50</span> T the transverse voltmeter reads <span class=\"fl-inline\">-2.6</span> mV, and at <span class=\"fl-inline\">B=-0.50</span> T it reads <span class=\"fl-inline\">+3.4</span> mV. The sample thickness along the field is 0.20 mm. Separate the Hall signal from a field-even contact offset.</p><p>Use the convention <span class=\"fl-inline\">V_H=R_H IB/t</span>. The half-difference removes any common offset and the half-sum isolates it.</p><span class=\"fl-display\">V_H(+B)=\\frac{-2.6-3.4}{2}\\,\\mathrm{mV}=-3.0\\,\\mathrm{mV}.</span><p>The offset is <span class=\"fl-inline\">+0.40</span> mV. Substitute the corrected value.</p><span class=\"fl-display\">\\begin{aligned}R_H&amp;=\\frac{(-0.0030)(0.00020)}{0.010\\times0.50}\\\\&amp;=-1.2\\times10^{-4}\\,\\mathrm{m^3/C}.\\end{aligned}</span><p>The sign indicates electron conduction within the single-carrier model.</p>",
+    "heading": "Worked example - Removing a voltage offset by reversing the field",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The longitudinal conductivity is <span class=\"fl-inline\">800\\,\\mathrm{S/m}</span>. What mobility does this Hall coefficient imply in the same single-carrier approximation?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>For one carrier type <span class=\"fl-inline\">\\sigma=eN\\mu</span> and <span class=\"fl-inline\">|R_H|=1/(eN)</span>. Multiplying gives <span class=\"fl-inline\">\\mu=\\sigma|R_H|=0.096\\,\\mathrm{m^2/(V\\,s)}</span>. Strong two-carrier conduction would require a different interpretation.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-14', 'lessons', [
    {
     "body": "<p>Solar cells, photodiodes, LEDs, rectifiers, and bipolar transistors all depend on depletion fields and minority-carrier injection.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-11-13.webp\" alt=\"Pn Junction · p region n region · depletion · diffusion leaves fixed ions whose internal electric field opposes further transfer\"></button><figcaption>Diffusion exposes fixed dopants and creates a depletion field and built-in barrier.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An abrupt symmetric junction has built-in potential 0.70 V and equilibrium depletion width <span class=\"fl-inline\">W_0=0.40\\,\\mu\\mathrm m</span>. Estimate its width and peak field at 2.1 V reverse bias using the depletion approximation.</p><p>Fixed ion density makes the field vary linearly on each side. For a symmetric junction its peak is proportional to the half-width. The potential drop is the triangular area under the field magnitude, <span class=\"fl-inline\">V_{\\rm drop}=E_{\\max}W/2</span>, so it scales as <span class=\"fl-inline\">W^2</span>.</p><span class=\"fl-display\">W=W_0\\sqrt{\\frac{0.70+2.1}{0.70}}=0.80\\,\\mu\\mathrm m.</span><p>The maximum field is <span class=\"fl-inline\">2(2.8)/(0.80\\times10^{-6})=7.0\\times10^6</span> V/m. This estimate neglects mobile charge inside the depleted region and assumes no breakdown.</p>",
+    "heading": "Worked example - How reverse bias changes the depletion width",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The small-signal junction capacitance is approximately <span class=\"fl-inline\">\\epsilon A/W</span> at fixed bias. What happens to it in the change just calculated, and why?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>It halves because the depletion width doubles. A larger separation of the incremental opposite charges requires a greater voltage change to move the same amount of charge, reducing <span class=\"fl-inline\">dQ/dV</span>.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-14', 'lessons', [
    {
     "body": "<p>Rectifiers, exponential sensors, logarithmic circuits, photovoltaic response, and LED injection use the junction current law.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-13-15.webp\" alt=\"Diode Iv · voltage · current · forward rise · reverse leakage · bias changes the barrier asymmetrically, producing rectification\"></button><figcaption>Bias-dependent carrier injection produces exponential forward current and reverse saturation.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In the forward exponential region, an ideal diode requires an additional 60 mV to increase its current from 0.10 mA to 1.0 mA. What temperature does the current ratio imply? Assume the same temperature for both readings and negligible series resistance.</p><p>For <span class=\"fl-inline\">I\\gg I_s</span> the diode law reduces to <span class=\"fl-inline\">I\\simeq I_s e^{eV/(k_BT)}</span>. Dividing the readings removes the unknown saturation current.</p><span class=\"fl-display\">\\frac{k_BT}{e}=\\frac{V_2-V_1}{\\ln(I_2/I_1)}=\\frac{60\\,\\mathrm{mV}}{\\ln10}\\simeq26.1\\,\\mathrm{mV}.</span><p>With <span class=\"fl-inline\">k_B/e\\simeq86.2\\,\\mu\\mathrm{V/K}</span>, the inferred temperature is about 302 K. The logarithm acts on the dimensionless current ratio.</p>",
+    "heading": "Worked example - Using two currents to infer a junction temperature",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If an appreciable series resistance contributes an extra positive voltage drop at the higher current, which way does the inferred temperature shift if that resistance is ignored?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The measured voltage difference contains the extra term <span class=\"fl-inline\">R_s(I_2-I_1)</span>. At fixed current ratio this raises the numerator, so the ideal-diode formula overestimates the temperature. A nonunit ideality factor can also change the inferred slope.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-14', 'lessons', [
    {
     "body": "<p>Analog amplifiers, digital switches, current sources, and semiconductor logic exploit injection through one junction and collection by the other.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-15-28.webp\" alt=\"Transistor Flow · emitter · injects carriers · thin base · few recombine · collector · captures flow · small base control · a small base signal controls a larger collector current supplied by the external circuit\"></button><figcaption>A thin base passes most injected minority carriers to a reverse-biased collector, enabling gain.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A transistor in its forward-active region has current gain <span class=\"fl-inline\">\\beta=80</span>. Its emitter is grounded and the collector connects through <span class=\"fl-inline\">2.0\\,\\mathrm{k\\Omega}</span> to a 9.0 V supply. The base current rises from 20 to 30 microamperes. Predict the collector voltage change assuming the gain stays fixed.</p><p>The collector current grows from 1.6 to 2.4 mA. The resistor drop therefore grows from 3.2 to 4.8 V. Subtract these drops from the supply.</p><span class=\"fl-display\">V_{C1}=5.8\\,\\mathrm V,\\qquad V_{C2}=4.2\\,\\mathrm V.</span><p>The collector voltage falls by 1.6 V when the base current increases by 10 microamperes. The negative sign comes from observing the supply voltage left after the resistor drop. Both voltages leave room for the assumed operating regime.</p>",
+    "heading": "Worked example - Converting a base-current change into an output voltage",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Could the same gain rule be extrapolated to a base current of 100 microamperes in this circuit? Use the supply and collector resistance to check.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The rule would require 8.0 mA and a resistor drop of 16 V. Even a collector voltage of zero would allow only <span class=\"fl-inline\">9.0/2000=4.5</span> mA through the resistor. The transistor leaves the forward-active regime and the linear gain approximation fails.</p>"
    }
   ]
  },
