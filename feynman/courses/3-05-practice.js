@@ -604,25 +604,29 @@ Feynman.add('3-05', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "The modified Stern-Gerlach filter",
-   "prompt": "<p>An ideal spin-one device uses three successive high-gradient magnets, optional masks in the separated region, and ideal stages that match the input and output motion.</p><p><b>(a) (3 points)</b> Sketch or describe the role of each magnet and explain why the second magnet has reversed polarity and greater length.</p><p><b>(b) (3 points)</b> List the three <i>S</i>-projection values and construct the nine same-axis amplitudes ⟨ <i>jS|iS</i>⟩.</p><p><b>(c) (3 points)</b> A mask passes only <i>0S</i>. Predict all three channel probabilities in an immediate repeated <i>S</i> filter and explain which operation prepared the state.</p><p><b>(d) (3 points)</b> Remove every mask. State the additional balance conditions needed for the complete device to act as identity, and name two realistic failure mechanisms.</p>"
+   "prompt": "<p>An ideal spin-one device uses three successive high-gradient magnets, optional masks in the separated region, and ideal stages that match the input and output motion.</p><p><b>(a) (3 points)</b> Sketch or describe the role of each magnet and explain why the second magnet has reversed polarity and greater length.</p><p><b>(b) (3 points)</b> List the three <i>S</i>-projection values and construct the nine same-axis amplitudes ⟨ <i>jS|iS</i>⟩.</p><p><b>(c) (3 points)</b> A mask passes only <i>0S</i>. Predict all three channel probabilities in an immediate repeated <i>S</i> filter and explain which operation prepared the state.</p><p><b>(d) (3 points)</b> Remove every mask. State the additional balance conditions needed for the complete device to act as identity, and name two realistic failure mechanisms.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Nine amplitudes for a tilted analyzer",
-   "prompt": "<p>A <i>+S</i> state enters a <i>T</i> analyzer rotated by <i>α=π/3</i> about the common <i>y</i>-axis. Use the chapter's signed convention.</p><p><b>(a) (3 points)</b> Define <i>T<sub>ji</sub>=</i>⟨ <i>jT|iS</i>⟩, explain why there are nine such amplitudes, and state the normalization for every input column.</p><p><b>(b) (3 points)</b> Derive the <i>+S</i> column <i>((1+cosα)/2,-sinα/√(2),(1-cosα)/2)</i>.</p><p><b>(c) (3 points)</b> Evaluate the three amplitudes and probabilities at the stated angle and verify their sum.</p><p><b>(d) (3 points)</b> Explain why the probability data from this one prepared column cannot determine all nine phases and signs.</p>"
+   "prompt": "<p>A <i>+S</i> state enters a <i>T</i> analyzer rotated by <i>α=π/3</i> about the common <i>y</i>-axis. Use the chapter's signed convention.</p><p><b>(a) (3 points)</b> Define <i>T<sub>ji</sub>=</i>⟨ <i>jT|iS</i>⟩, explain why there are nine such amplitudes, and state the normalization for every input column.</p><p><b>(b) (3 points)</b> Derive the <i>+S</i> column <i>((1+cosα)/2,-sinα/√(2),(1-cosα)/2)</i>.</p><p><b>(c) (3 points)</b> Evaluate the three amplitudes and probabilities at the stated angle and verify their sum.</p><p><b>(d) (3 points)</b> Explain why the probability data from this one prepared column cannot determine all nine phases and signs.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "The signed right-angle rotation matrix",
-   "prompt": "<p>At <i>α=π/2</i>, use row order <i>+T,0T,-T</i> and column order <i>+S,0S,-S</i>.</p><p><b>(a) (3 points)</b> Write the complete signed three-by-three transformation as three ordered row triples.</p><p><b>(b) (3 points)</b> Verify the norm of every row and compute the inner product of the first two rows.</p><p><b>(c) (3 points)</b> Apply the matrix to <i>|+S</i>⟩ and recover the probability triple <i>1/4,1/2,1/4</i>.</p><p><b>(d) (3 points)</b> Explain which sign errors would survive part (c) but fail part (b), and why that matters experimentally.</p>"
+   "prompt": "<p>At <i>α=π/2</i>, use row order <i>+T,0T,-T</i> and column order <i>+S,0S,-S</i>.</p><p><b>(a) (3 points)</b> Write the complete signed three-by-three transformation as three ordered row triples.</p><p><b>(b) (3 points)</b> Verify the norm of every row and compute the inner product of the first two rows.</p><p><b>(c) (3 points)</b> Apply the matrix to <i>|+S</i>⟩ and recover the probability triple <i>1/4,1/2,1/4</i>.</p><p><b>(d) (3 points)</b> Explain which sign errors would survive part (c) but fail part (b), and why that matters experimentally.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "History independence after selection",
-   "prompt": "<p>Input A and input B reach a selected <i>0T</i> path with probabilities <i>0.18</i> and <i>0.42</i>. From a pure <i>0T</i> state, the final <i>R</i> analyzer has probabilities <i>1/4,1/2,1/4</i>. Each source sends <i>10,000</i> atoms.</p><p><b>(a) (3 points)</b> Compute how many atoms leave the <i>0T</i> filter for each input.</p><p><b>(b) (3 points)</b> Compute the expected final counts in all three <i>R</i> channels for each input.</p><p><b>(c) (3 points)</b> Normalize each final count triple by the number that left <i>0T</i>, and identify the history-independent result.</p><p><b>(d) (3 points)</b> Explain why this conclusion would change if the middle device passed two coherent channels instead of selecting one.</p>"
+   "prompt": "<p>Input A and input B reach a selected <i>0T</i> path with probabilities <i>0.18</i> and <i>0.42</i>. From a pure <i>0T</i> state, the final <i>R</i> analyzer has probabilities <i>1/4,1/2,1/4</i>. Each source sends <i>10,000</i> atoms.</p><p><b>(a) (3 points)</b> Compute how many atoms leave the <i>0T</i> filter for each input.</p><p><b>(b) (3 points)</b> Compute the expected final counts in all three <i>R</i> channels for each input.</p><p><b>(c) (3 points)</b> Normalize each final count triple by the number that left <i>0T</i>, and identify the history-independent result.</p><p><b>(d) (3 points)</b> Explain why this conclusion would change if the middle device passed two coherent channels instead of selecting one.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",
