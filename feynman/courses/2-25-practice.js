@@ -638,25 +638,29 @@ Feynman.add('2-25', 'practice', {
    "id": "FRQ-13",
    "page": 18,
    "title": "Electric field from moving potentials",
-   "prompt": "<p><b>(a) (3 points)</b> Use <b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂<sub>t</sub></i> <b><i>A</i></b> to identify both contributions.</p><p><b>(b) (3 points)</b> Explain why dropping the vector-potential term is wrong.</p><p><b>(c) (3 points)</b> Obtain the magnetic relation for constant velocity.</p><p><b>(d) (3 points)</b> State the domain and causality caveat.</p>"
+   "prompt": "<p>A charge moves along <span class=\"fl-inline\">x</span> with constant velocity <span class=\"fl-inline\">v</span>. Set <span class=\"fl-inline\">X=x-vt</span>, <span class=\"fl-inline\">r'^2=\\gamma^2 X^2+y^2+z^2</span> and <span class=\"fl-inline\">C=q/(4\\pi\\epsilon_0)</span>. Use <span class=\"fl-inline\">\\phi=\\gamma C/r'</span> and <span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/c^2</span>.</p><p><b>(a) (3 points)</b> Identify both contributions to <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span>.</p><p><b>(b) (3 points)</b> Calculate the longitudinal component and explain why dropping the vector-potential term fails.</p><p><b>(c) (3 points)</b> Obtain the magnetic relation for constant velocity.</p><p><b>(d) (3 points)</b> State the domain of the result and explain its compatibility with causality.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Gauge-invariant field tensor",
-   "prompt": "<p><b>(a) (3 points)</b> Define <i>F<sup>μν</sup></i>.</p><p><b>(b) (3 points)</b> Prove antisymmetry and count independent components.</p><p><b>(c) (3 points)</b> Show gauge invariance.</p><p><b>(d) (3 points)</b> Explain how its components organize <b><i>E</i></b> <i>,</i> <b><i>B</i></b>.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define <i>F<sup>μν</sup></i>.</p><p><b>(b) (3 points)</b> Prove antisymmetry and count independent components.</p><p><b>(c) (3 points)</b> Show gauge invariance.</p><p><b>(d) (3 points)</b> Explain how its components organize <b><i>E</i></b> <i>,</i> <b><i>B</i></b>.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Covariant sourced Maxwell equation",
-   "prompt": "<p><b>(a) (3 points)</b> State the compact sourced field equation.</p><p><b>(b) (3 points)</b> Explain how its components contain Gauss and Ampere-Maxwell laws.</p><p><b>(c) (3 points)</b> Take a divergence to derive continuity.</p><p><b>(d) (3 points)</b> List the independent checks needed after solving it.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> State the compact sourced field equation.</p><p><b>(b) (3 points)</b> Explain how its components contain Gauss and Ampere-Maxwell laws.</p><p><b>(c) (3 points)</b> Take a divergence to derive continuity.</p><p><b>(d) (3 points)</b> List the independent checks needed after solving it.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Homogeneous Maxwell identity",
-   "prompt": "<p><b>(a) (3 points)</b> Start from <i>F<sup>μν</sup></i> defined by a potential.</p><p><b>(b) (3 points)</b> Form the cyclic derivative identity.</p><p><b>(c) (3 points)</b> Relate it to magnetic Gauss and Faraday laws.</p><p><b>(d) (3 points)</b> Discuss topology and singularities.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Start from <i>F<sup>μν</sup></i> defined by a potential.</p><p><b>(b) (3 points)</b> Form the cyclic derivative identity.</p><p><b>(c) (3 points)</b> Relate it to magnetic Gauss and Faraday laws.</p><p><b>(d) (3 points)</b> Discuss topology and singularities.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
