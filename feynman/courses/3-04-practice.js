@@ -123,13 +123,14 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Equilibrium absorption and downward emission obey <i>N<sub>g</sub>n̄=N<sub>e</sub>(n̄+1)</i>. If <i>N<sub>e</sub>/N<sub>g</sub>=e<sup>−x</sup></i>, what is <i>n̄</i>?</p>",
+   "prompt": "<p>At equilibrium <span class=\"fl-inline\">N_g\\bar n=N_e(\\bar n+1)</span> and <span class=\"fl-inline\">N_e/N_g=e^{-x}</span> with <span class=\"fl-inline\">x&gt;0</span>. What is the mean photon occupation <span class=\"fl-inline\">\\bar n</span>?</p>",
    "choices": [
     "<i>1/(e<sup>x</sup>+1)</i>.",
     "<i>1/(e<sup>x</sup>-1)</i>.",
     "<i>e<sup>x</sup>-1</i>.",
     "<i>e<sup>−x</sup></i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-12",
@@ -140,7 +141,8 @@ Feynman.add('3-04', 'practice', {
     "<i>ω/(π c<sup>2</sup>)</i>.",
     "<i>2ω<sup>3</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>.",
     "<i>ω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-13",
@@ -151,7 +153,8 @@ Feynman.add('3-04', 'practice', {
     "Mode density, wavelength, and cavity volume, with no thermal occupation factor included.",
     "Mean occupation, pressure, and photon mass.",
     "Energy per photon, intensity, and level population."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-14",
@@ -162,18 +165,20 @@ Feynman.add('3-04', 'practice', {
     "<span class=\"fl-inline\">e^{+\\hbar\\omega/(k_B T)}</span>.",
     "<i>1+</i>ℏ<i>ω/(k<sub>B</sub>T)</i>.",
     "<span class=\"fl-inline\">e^{-\\hbar\\omega/(k_B T)}</span>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>A spectrum <i>u<sub>ω</sub></i> is given per angular-frequency interval. Which conversion gives the density per wavelength?</p>",
+   "prompt": "<p>A vacuum spectrum <span class=\"fl-inline\">u_\\omega</span> is given per angular-frequency interval. Which conversion gives the density per wavelength?</p>",
    "choices": [
-    "<i>u<sub>λ</sub>=u<sub>ω</sub>λ/ω</i>.",
-    "<i>u<sub>λ</sub>=u<sub>ω</sub></i> after substituting variables.",
-    "<i>u<sub>λ</sub>=u<sub>ω</sub>|dλ/dω|</i>.",
-    "<i>u<sub>λ</sub>=u<sub>ω</sub>|dω/dλ|</i>."
-   ]
+    "<span class=\"fl-inline\">u_\\lambda=u_\\omega\\,d\\omega/d\\lambda</span>",
+    "<span class=\"fl-inline\">u_\\lambda=u_\\omega</span> after substituting variables.",
+    "<span class=\"fl-inline\">u_\\lambda=u_\\omega|d\\lambda/d\\omega|</span>",
+    "<span class=\"fl-inline\">u_\\lambda=u_\\omega|d\\omega/d\\lambda|</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -414,7 +419,8 @@ Feynman.add('3-04', 'practice', {
     "About 1.72.",
     "About 0.582.",
     "About 2.72."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
@@ -425,7 +431,8 @@ Feynman.add('3-04', 'practice', {
     "It is unchanged.",
     "It is halved.",
     "It becomes frequency independent."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -434,9 +441,10 @@ Feynman.add('3-04', 'practice', {
    "choices": [
     "ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>.",
     "<i>k<sub>B</sub>T/(π<sup>2</sup>c<sup>3</sup>ω)</i>.",
-    "ℏ<i>ω<sup>3</sup></i><span class=\"fl-inline\">e^{-\\hbar\\omega/(k_B T)}</span>.",
+    "<span class=\"fl-inline\">\\hbar\\omega^3 e^{-\\hbar\\omega/(k_BT)}/(\\pi^2c^3)</span>",
     "<i>k<sub>B</sub>Tω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
@@ -447,7 +455,8 @@ Feynman.add('3-04', 'practice', {
     "As <i>T<sup>2</sup></i>.",
     "As <i>T<sup>3</sup></i>.",
     "As <i>T<sup>4</sup></i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
@@ -458,7 +467,8 @@ Feynman.add('3-04', 'practice', {
     "The cavity temperature changes with units.",
     "The Jacobian reshapes the density as well as relabelling the axis.",
     "One form includes polarization and the other does not."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",

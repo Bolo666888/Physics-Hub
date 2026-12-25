@@ -102,7 +102,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Solving <i>n̄=e<sup>−x</sup>(n̄+1)</i> yields the Bose thermal occupation.</p>",
+  "why": "<p>Divide the balance equation by <span class=\"fl-inline\">N_g</span>. The emission factor includes the extra photon-creation term, so</p><span class=\"fl-display\">\\bar n=e^{-x}(\\bar n+1),</span><span class=\"fl-display\">(e^x-1)\\bar n=1,\\qquad\\bar n=\\frac1{e^x-1}.</span><p>As <span class=\"fl-inline\">x</span> becomes large the excitation ratio and the mean photon occupation both become small.</p>",
   "other": {
    "A": "<p>The plus denominator is the Fermi-Dirac form.</p>",
    "C": "<p>This is the denominator rather than its reciprocal.</p>",
@@ -112,27 +112,27 @@ Feynman.add('3-04', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The spherical <i>k</i>-space shell and two transverse polarizations give the stated density.</p>",
+  "why": "<p>With periodic boundaries each allowed wave vector occupies <span class=\"fl-inline\">(2\\pi)^3/V</span> in wave-vector space. Take a spherical shell and count both transverse polarizations,</p><span class=\"fl-display\">\\frac{dN}{V}=\\frac{2(4\\pi k^2\\,dk)}{(2\\pi)^3}.</span><p>Using <span class=\"fl-inline\">k=\\omega/c</span> and <span class=\"fl-inline\">dk=d\\omega/c</span> then gives <span class=\"fl-inline\">g(\\omega)=\\omega^2/(\\pi^2 c^3)</span> per unit volume per angular-frequency interval.</p>",
   "other": {
    "A": "<p>This omits the factor of two from polarization.</p>",
    "B": "<p>The frequency power and dimensions are wrong for three-dimensional mode counting.</p>",
-   "C": "<p>The extra frequency power is wrong for a mode density; multiplying by photon energy would also require ℏ and would produce an energy density, so the displayed expression has neither the correct quantity nor the correct dimensions.</p>"
+   "C": "<p>Cubic frequency dependence arises in the energy spectrum after multiplying the mode count by the photon energy. The mode count itself scales as the area of a shell.</p>"
   }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The number of modes, photons per mode, and energy carried by each photon form the required product.</p>",
+  "why": "<p>In an interval <span class=\"fl-inline\">d\\omega</span> there are <span class=\"fl-inline\">g(\\omega)d\\omega</span> modes per volume. Multiply by the mean number of photons per mode and then the energy <span class=\"fl-inline\">\\hbar\\omega</span> per photon,</p><span class=\"fl-display\">u_\\omega=g(\\omega)\\bar n(\\omega)\\hbar\\omega</span><span class=\"fl-display\">=\\frac{\\hbar\\omega^3}{\\pi^2c^3(e^{\\hbar\\omega/(k_BT)}-1)}.</span><p>This is the thermal part of the spectral energy density.</p>",
   "other": {
    "B": "<p>Wavelength and volume do not replace occupation and photon energy.</p>",
    "C": "<p>Photons have no rest-mass factor in this derivation.</p>",
-   "D": "<p>Intensity is the result, not an independent microscopic factor.</p>"
+   "D": "<p>Energy density and intensity describe different observables. The microscopic count requires the number of modes per unit volume in the selected interval.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 7,
-  "why": "<p>At large <i>x</i>, <i>1/(e<sup>x</sup>-1)≈ e<sup>−x</sup></i>.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)</span>. Factor the large exponential out of the denominator,</p><span class=\"fl-display\">\\frac1{e^x-1}=\\frac{e^{-x}}{1-e^{-x}}\\simeq e^{-x}.</span><p>The radiation energy per angular frequency also contains a factor <span class=\"fl-inline\">\\omega^3</span>, but the exponential ultimately dominates this power at high frequency.</p>",
   "other": {
    "A": "<p>This is the low-frequency approximation.</p>",
    "B": "<p>This would make high-energy occupation explode.</p>",
@@ -142,9 +142,9 @@ Feynman.add('3-04', 'answers', {
  "MCQ-15": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Equal energy in corresponding intervals requires multiplication by the absolute Jacobian <i>|dω/dλ|</i>.</p>",
+  "why": "<p>A small wavelength interval and its corresponding angular-frequency interval contain the same energy per volume. Since <span class=\"fl-inline\">\\omega=2\\pi c/\\lambda</span>, their widths satisfy</p><span class=\"fl-display\">|d\\omega|=\\frac{2\\pi c}{\\lambda^2}|d\\lambda|.</span><p>Consequently <span class=\"fl-inline\">u_\\lambda=u_\\omega|d\\omega/d\\lambda|</span>. The absolute value keeps the density positive as increasing wavelength reverses the frequency ordering.</p>",
   "other": {
-   "A": "<p>This ratio is not the differential measure.</p>",
+   "A": "<p>The derivative is negative for positive wavelengths. A spectral energy density must use the positive interval width.</p>",
    "B": "<p>A density cannot be relabelled without changing its interval.</p>",
    "C": "<p>This uses the inverse Jacobian for the stated direction.</p>"
   }
@@ -352,7 +352,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Setting <i>x=1</i> gives <i>1/(e-1)=0.582..</i></p>",
+  "why": "<p>Here the photon energy equals the thermal scale, so <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)=1</span>. Substitute into the exact Bose factor,</p><span class=\"fl-display\">\\bar n=\\frac1{e-1}=\\frac1{1.71828\\ldots}\\simeq0.582.</span><p>A fractional mean is consistent with observing only integer photon counts in individual trials.</p>",
   "other": {
    "A": "<p>This replaces the Planck denominator by one.</p>",
    "B": "<p>This is <i>e-1</i>, not its reciprocal.</p>",
@@ -362,7 +362,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Removing one of two independent polarizations removes half the states.</p>",
+  "why": "<p>Each wave vector in the three-dimensional shell originally supported two independent transverse polarizations. Selecting one keeps the shell unchanged and divides the count by two,</p><span class=\"fl-display\">g_{\\rm one}(\\omega)=\\frac{\\omega^2}{2\\pi^2c^3}.</span><p>The quadratic frequency dependence comes from the shell area and survives this selection.</p>",
   "other": {
    "A": "<p>Fewer polarizations cannot increase the count.</p>",
    "B": "<p>The factor two is explicitly polarization degeneracy.</p>",
@@ -372,7 +372,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Using <i>e<sup>x</sup>-1≈ x</i> cancels one power of frequency and Planck's constant.</p>",
+  "why": "<p>For <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)\\ll1</span> the leading term is <span class=\"fl-inline\">e^x-1\\simeq x</span>. Each mode then carries mean thermal energy <span class=\"fl-inline\">\\hbar\\omega/x=k_BT</span>. Multiplying by the mode density gives the Rayleigh–Jeans limit,</p><span class=\"fl-display\">u_\\omega\\simeq\\frac{k_BT\\,\\omega^2}{\\pi^2c^3}.</span><p>The cancellation of <span class=\"fl-inline\">\\hbar</span> is a useful check on this classical limit.</p>",
   "other": {
    "A": "<p>This omits the large low-frequency occupation.</p>",
    "B": "<p>The frequency power is inverted.</p>",
@@ -382,7 +382,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The substitution <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i> extracts four powers of temperature.</p>",
+  "why": "<p>Substitute <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)</span> in the integral of <span class=\"fl-inline\">u_\\omega</span> over all positive frequencies. Three powers of <span class=\"fl-inline\">T</span> arise from <span class=\"fl-inline\">\\omega^3</span> and one from <span class=\"fl-inline\">d\\omega</span>,</p><span class=\"fl-display\">u(T)=\\frac{(k_BT)^4}{\\pi^2c^3\\hbar^3}</span><span class=\"fl-display\">\\quad\\times\\int_0^\\infty\\frac{x^3\\,dx}{e^x-1}.</span><p>The dimensionless integral is constant. Doubling the temperature multiplies the energy density by sixteen.</p>",
   "other": {
    "A": "<p>One power describes a single classical mode, not the full spectrum.</p>",
    "B": "<p>The mode density contributes additional powers.</p>",
@@ -392,7 +392,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 17,
-  "why": "<p>A coordinate change preserves energy in intervals but changes density height and shape.</p>",
+  "why": "<p>The graph per unit wavelength has height</p><span class=\"fl-display\">u_\\lambda(\\lambda)=u_\\omega(2\\pi c/\\lambda)\\frac{2\\pi c}{\\lambda^2}.</span><p>Even at the wavelength corresponding to the peak of <span class=\"fl-inline\">u_\\omega</span>, the factor <span class=\"fl-inline\">\\lambda^{-2}</span> still has a nonzero slope. The product therefore peaks elsewhere, although matching intervals still contain the same energy.</p>",
   "other": {
    "A": "<p>No physical photon energy changes.</p>",
    "B": "<p>Unit conversion does not alter temperature.</p>",
