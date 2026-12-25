@@ -9,7 +9,8 @@ Feynman.add('3-05', 'practice', {
     "It permanently accelerates each projection state to a different final speed for later identification.",
     "It converts a spin-one atom into three independent particles that can be counted separately.",
     "It separates the three paths and then recombines them at one place with matched final motion."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('3-05', 'practice', {
     "Every value between <i>-</i>ℏ and <i>+</i>ℏ, as for a classical arrow.",
     "<i>+</i>ℏ<i>/2</i>, <i>0</i>, and <i>-</i>ℏ<i>/2</i>, because all atoms contain electrons.",
     "<i>+</i>ℏ, <i>0</i>, and <i>-</i>ℏ."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('3-05', 'practice', {
     "Three probabilities, one for each output, independent of the prepared input state.",
     "Six real angles, because every amplitude must be an ordinary spatial direction.",
     "Twenty-seven amplitudes, one for every imagined three-filter history before measurement."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('3-05', 'practice', {
     "<i>(1/4, 1/2, 1/4)</i>.",
     "<i>(1/2, 0, 1/2)</i>, because the zero path is assumed inactive.",
     "<i>(1, 0, 0)</i>, because the incoming state was already pure."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>For the stated <i>y</i>-rotation convention, what is ⟨ <i>0T|+S</i>⟩?</p>",
+   "prompt": "<p>In the lesson's real <span class=\"fl-inline\">y</span>-rotation convention, <span class=\"fl-inline\">d_{+0}=\\sin\\alpha/\\sqrt2</span> and <span class=\"fl-inline\">d(\\alpha)^T=d(-\\alpha)</span>. What is <span class=\"fl-inline\">\\langle0T|{+}S\\rangle=d_{0+}(\\alpha)</span>?</p>",
    "choices": [
     "<i>-sinα/√(2)</i>.",
     "<i>+sinα/√(2)</i>, with the relative sign removed.",
     "<i>-sin<sup>2</sup>α/2</i>, after prematurely converting to probability.",
     "<i>cosα</i>, which belongs to the <i>0S</i> input and <i>0T</i> output."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-06",
@@ -284,7 +289,8 @@ Feynman.add('3-05', 'practice', {
     "One half, because recombination erases the earlier selection.",
     "One hundred percent.",
     "Zero, because two identical filters cancel each other's magnetic fields."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
@@ -295,7 +301,8 @@ Feynman.add('3-05', 'practice', {
     "It contains atoms that missed the magnetic interaction and remain unmeasured.",
     "It is a classical mixture containing equal numbers of the outer states.",
     "It is forbidden once the incident beam is properly collimated."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
@@ -306,18 +313,20 @@ Feynman.add('3-05', 'practice', {
     "<i>Σ<sub>j=+,0,-</sub>|</i>⟨ <i>jT|iS</i>⟩<i>|<sup>2</sup>=1</i>.",
     "<i>Σ<sub>j</sub>|</i>⟨ <i>jT|iS</i>⟩<i>|=1</i> without squaring.",
     "<i>|</i>⟨ <i>+T|iS</i>⟩<i>|<sup>2</sup>=1</i> for every relative orientation."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>At <i>60<sup>°</sup></i>, what probability does the same <i>+S</i> input have to leave through <i>+T</i>?</p>",
+   "prompt": "<p>A spin-one atom in <span class=\"fl-inline\">|{+}S\\rangle</span> enters a <span class=\"fl-inline\">T</span> analyzer rotated by <span class=\"fl-inline\">60^\\circ</span> about <span class=\"fl-inline\">y</span>. What is the probability for <span class=\"fl-inline\">+T</span>?</p>",
    "choices": [
     "<i>3/4</i>, obtained by squaring only one cosine factor.",
     "<i>3/8</i>, which is the central-channel probability.",
     "<i>9/16</i>.",
     "<i>1/16</i>, which is the opposite outer-channel probability."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
@@ -328,7 +337,8 @@ Feynman.add('3-05', 'practice', {
     "Its channel probability depends on the squared magnitude, but later interference depends on the sign.",
     "Probabilities are linear in the signed amplitude and therefore reveal it directly.",
     "The sign changes the number of Stern-Gerlach channels from three to two."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",

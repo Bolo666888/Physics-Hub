@@ -2,7 +2,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The reversed middle magnet and final magnet undo the transverse motion, isolating spin behavior from irrelevant position and velocity differences.</p>",
+  "why": "<p>The first magnet gives the three spin projections different transverse motions. The reversed middle magnet turns the paths back toward one another and the last magnet restores common exit motion. When the paths remain coherent, the experiment can compare their amplitudes without a surviving position or velocity record.</p>",
   "other": {
    "A": "<p>The defining spin-one result is three discrete channels.</p>",
    "B": "<p>The ideal exit is arranged to have common position and matched motion.</p>",
@@ -12,9 +12,9 @@ Feynman.add('3-05', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>A spin-one component has magnetic quantum numbers <i>m=+1,0,-1</i>.</p>",
+  "why": "<p>The operator for the spin component along <span class=\"fl-inline\">S</span> has eigenvalues <span class=\"fl-inline\">m\\hbar</span>. For spin one the allowed integers run from <span class=\"fl-inline\">-1</span> to <span class=\"fl-inline\">+1</span>, giving</p><span class=\"fl-display\">m\\hbar\\in\\{-\\hbar,0,+\\hbar\\}.</span><p>The zero projection is a real analyzer outcome. The total angular momentum is still that of a spin-one particle.</p>",
   "other": {
-   "A": "<p>Two outcomes describe spin one-half.</p>",
+   "A": "<p>A spin-half system has two projections <span class=\"fl-inline\">\\pm\\hbar/2</span>. A spin-one system also includes a central outcome.</p>",
    "B": "<p>Quantized projection is discrete rather than continuous.</p>",
    "C": "<p>The total system's spin representation fixes the projection spacing.</p>"
   }
@@ -22,7 +22,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Every one of three possible input base states can reach each of three possible output base states.</p>",
+  "why": "<p>For each prepared state <span class=\"fl-inline\">|iS\\rangle</span> record a column of amplitudes <span class=\"fl-inline\">\\langle jT|iS\\rangle</span> for the three possible <span class=\"fl-inline\">T</span> outcomes. Three inputs times three outputs give nine <b>entries</b>. Normalization and orthogonality constrain the entries, so they are not nine independently adjustable complex parameters.</p>",
   "other": {
    "B": "<p>A new input selects a different column.</p>",
    "C": "<p>Complex amplitudes are not ordinary direction angles.</p>",
@@ -32,19 +32,19 @@ Feynman.add('3-05', 'answers', {
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The spin-one amplitudes have magnitudes <i>1/2,1/√(2),1/2</i>, which are squared once.</p>",
+  "why": "<p>For a spin-one <span class=\"fl-inline\">+S</span> input the magnitudes in the <span class=\"fl-inline\">T</span> basis are <span class=\"fl-inline\">\\cos^2(\\alpha/2)</span>, <span class=\"fl-inline\">|\\sin\\alpha|/\\sqrt2</span> and <span class=\"fl-inline\">\\sin^2(\\alpha/2)</span>. At <span class=\"fl-inline\">90^\\circ</span> this gives</p><span class=\"fl-display\">(1/2,\\ 1/\\sqrt2,\\ 1/2).</span><p>Squaring each magnitude gives <span class=\"fl-inline\">(1/4,1/2,1/4)</span>, which sums to one. A pure state can give several possible outcomes in a rotated basis.</p>",
   "other": {
    "A": "<p>Equal outcome count does not imply equal probability.</p>",
    "C": "<p>The zero channel is the most probable at this angle.</p>",
-   "D": "<p>Purity in the <i>S</i> basis does not imply purity in the rotated basis.</p>"
+   "D": "<p>The state stays pure under a basis change. Only a matching analyzer eigenstate would guarantee the single outcome <span class=\"fl-inline\">+T</span>.</p>"
   }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The signed transformation table has a negative center entry in the <i>+S</i> column under this declared convention.</p>",
+  "why": "<p>With rows labeling <span class=\"fl-inline\">T</span> outputs and columns labeling <span class=\"fl-inline\">S</span> inputs, the rotated <span class=\"fl-inline\">+S</span> column in the lesson's convention is</p><span class=\"fl-display\">\\begin{pmatrix}\\cos^2(\\alpha/2)\\\\-\\sin\\alpha/\\sqrt2\\\\\\sin^2(\\alpha/2)\\end{pmatrix}.</span><p>Read the middle component for <span class=\"fl-inline\">0T</span>. The sign belongs to the chosen phase convention. Any rephasing must be applied to every related amplitude.</p>",
   "other": {
-   "B": "<p>That sign matters in later coherent sums.</p>",
+   "B": "<p>Transposing exchanges the indices and reverses the angle. The specified <span class=\"fl-inline\">d_{+0}</span> is odd in that angle.</p>",
    "C": "<p>The squared expression is not an amplitude.</p>",
    "D": "<p>The center-to-center entry is a different matrix element.</p>"
   }
@@ -252,7 +252,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Selection prepares the <i>+S</i> base state, whose overlap with the same state is one.</p>",
+  "why": "<p>Conditional on passing the first selector, the normalized input to the second is <span class=\"fl-inline\">|{+}S\\rangle</span>. With no intervening evolution,</p><span class=\"fl-display\">P({+}S\\mid {+}S)=|\\langle{+}S|{+}S\\rangle|^2=1.</span><p>The probability refers to the selected beam. The first filter may have rejected a fraction of the original atoms.</p>",
   "other": {
    "A": "<p>A repeated same-axis filter is deterministic after pure selection.</p>",
    "B": "<p>Recombination does not undo a mask's state preparation.</p>",
@@ -262,7 +262,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The zero path is one of the three resolved spin-one outcomes and can itself be selected as a pure state.</p>",
+  "why": "<p>The center path carries the eigenstate <span class=\"fl-inline\">|0S\\rangle</span> with component <span class=\"fl-inline\">S_S=0</span>. Selecting it and immediately repeating the same measurement returns zero with certainty. An equal mixture of <span class=\"fl-inline\">|{+}S\\rangle</span> and <span class=\"fl-inline\">|{-}S\\rangle</span> would instead give only outer outcomes, despite having the same mean projection.</p>",
   "other": {
    "B": "<p>The apparatus assigns it a definite quantum outcome.</p>",
    "C": "<p>A mixture and a pure zero state behave differently in later analyzers.</p>",
@@ -272,7 +272,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The three absolute squares are exhaustive channel probabilities for that prepared input.</p>",
+  "why": "<p>A complete set of analyzer channels has <span class=\"fl-inline\">\\sum_j|jT\\rangle\\langle jT|=I</span>. Take the expectation in the normalized prepared state,</p><span class=\"fl-display\">\\sum_j|\\langle jT|iS\\rangle|^2=\\langle iS|I|iS\\rangle=1.</span><p>The moduli squared are probabilities of mutually exclusive outputs. No comparable rule requires summing their signed amplitudes to one.</p>",
   "other": {
    "A": "<p>Amplitudes can cancel and need not sum to one.</p>",
    "C": "<p>Probability uses squared magnitude, not magnitude.</p>",
@@ -282,7 +282,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-29": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The result is <i>cos<sup>4</sup>(30<sup>°</sup>)=(√(3)/2)<sup>4</sup>=9/16</i>.</p>",
+  "why": "<p>At <span class=\"fl-inline\">\\alpha=60^\\circ</span> the positive-to-positive amplitude in the real rotation convention is</p><span class=\"fl-display\">\\cos^2(30^\\circ)=\\left(\\frac{\\sqrt3}{2}\\right)^2=\\frac34.</span><p>One more square gives <span class=\"fl-inline\">P({+}T\\mid{+}S)=9/16</span>. The center and opposite channels carry <span class=\"fl-inline\">6/16</span> and <span class=\"fl-inline\">1/16</span>, completing the probability.</p>",
   "other": {
    "A": "<p>Spin one uses a fourth power for this probability.</p>",
    "B": "<p>The center uses <i>sin<sup>2</sup>α/2</i>.</p>",
@@ -292,7 +292,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-30": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Squaring one component removes its sign, while coherent recombination compares it with other components.</p>",
+  "why": "<p>Both signs of <span class=\"fl-inline\">1/\\sqrt2</span> yield probability <span class=\"fl-inline\">1/2</span> at the central detector. A coherent sum with a reference <span class=\"fl-inline\">b</span> instead contains</p><span class=\"fl-display\">|a+b|^2=|a|^2+|b|^2+2\\operatorname{Re}(a^*b).</span><p>Changing just <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">-a</span> can reverse that last term. A consistent basis rephasing also changes the matching downstream amplitude, leaving all physical predictions invariant.</p>",
   "other": {
    "A": "<p>A single relative sign is not generally one common global phase.</p>",
    "C": "<p>Born probabilities use squared magnitude.</p>",
