@@ -35,6 +35,17 @@ Feynman.add('2-32', 'lessons', [
    {
     "body": "<p>Frequency-dependent polarizability explains dispersion, absorption bands, color, dielectric spectroscopy, and the microscopic origin of refractive index.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-05-15.webp\" alt=\"Polarization Local Field · local polarization and inclusion geometry determine the effective response\"></button><figcaption>Damped microscopic dipoles respond to a local field that differs from the macroscopic average.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A bound charge obeys <span class=\"fl-inline\">m(\\ddot x+\\gamma\\dot x+\\omega_0^2x)=qE_0\\cos\\omega t</span>. At <span class=\"fl-inline\">\\omega=\\omega_0</span>, which part of its motion takes energy from the field? Use real <span class=\"fl-inline\">E_0</span> and time factor <span class=\"fl-inline\">e^{-i\\omega t}</span>.</p><p>At resonance the restoring and inertial terms cancel in the amplitude equation. The remaining term fixes both magnitude and phase.</p><span class=\"fl-display\">-im\\gamma\\omega_0\\widetilde x=qE_0,\\qquad \\widetilde x=\\frac{iqE_0}{m\\gamma\\omega_0}.</span><p>The displacement is a quarter cycle out of phase with the drive. Differentiation multiplies its phasor by <span class=\"fl-inline\">-i\\omega_0</span>, so <span class=\"fl-inline\">q\\widetilde v=q^2E_0/(m\\gamma)</span> is in phase with the field. Averaging the product of two cosines gives</p><span class=\"fl-display\">\\langle qvE\\rangle=\\frac{q^2E_0^2}{2m\\gamma}.</span><p>It is the in-phase current that accepts power. The result is positive for either sign of charge.</p>",
+    "heading": "Worked example - Locating the energy loss in a driven oscillator",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At exact resonance, what happens to the steady displacement amplitude and mean absorbed power if the damping rate doubles at fixed applied field?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Both halve. The amplitude is proportional to <span class=\"fl-inline\">1/\\gamma</span>. The dissipated power <span class=\"fl-inline\">m\\gamma\\langle v^2\\rangle</span> acquires a factor of two from the damping coefficient and a factor of one quarter from the reduced squared velocity. The net factor is one half.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-32', 'lessons', [
    {
     "body": "<p>This bookkeeping underlies dielectric wave equations, interface conditions, polarization currents, capacitors, and macroscopic field simulations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-07-14.webp\" alt=\"Dielectric Maxwell · medium 1 medium 2 tangential E and H and normal D and B obey interface jump laws\"></button><figcaption>Polarization divergence and time variation become bound charge and current.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A dielectric slab of face area <span class=\"fl-inline\">20\\,\\mathrm{cm^2}</span> has uniform polarization along its normal. It rises from zero to <span class=\"fl-inline\">6.0\\,\\mu\\mathrm{C/m^2}</span> in <span class=\"fl-inline\">3.0\\,\\mathrm{ms}</span>. What current density and surface charge accompany the ramp?</p><p>A spatially uniform polarization has zero divergence in the bulk, but it can still change with time. For a linear ramp,</p><span class=\"fl-display\">J_b=\\frac{\\Delta P}{\\Delta t}=2.0\\times10^{-3}\\,\\mathrm{A/m^2}.</span><p>Multiply by <span class=\"fl-inline\">A=2.0\\times10^{-3}\\,\\mathrm{m^2}</span> to obtain <span class=\"fl-inline\">I_b=4.0\\,\\mu\\mathrm A</span>. In 3.0 ms this moves 12 nC in the macroscopic description. The positive face acquires <span class=\"fl-inline\">PA=12\\,\\mathrm{nC}</span>, with the opposite charge on the other face. Small internal displacements throughout the slab can account for the current without carriers crossing the full thickness.</p>",
+    "heading": "Worked example - Charging a surface with no free current",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Hold the polarization constant after the ramp. Which of the bulk bound current, bulk bound charge and surface bound charge remain nonzero?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The time derivative now vanishes, so the polarization current stops. The polarization is still uniform in the bulk, leaving its divergence zero. The discontinuity at each face remains, giving equal and opposite surface densities <span class=\"fl-inline\">\\pm6.0\\,\\mu\\mathrm{C/m^2}</span>.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-32', 'lessons', [
    {
     "body": "<p>The relation connects microscopic polarizability and number density with dielectric constant, optical index, dispersion, and absorption.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-08-14.webp\" alt=\"Dielectric Wave · electric and magnetic fields propagate with speed and impedance set by matter\"></button><figcaption>Self-consistent polarization changes the dielectric wave number and refractive index.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In a transparent nonmagnetic medium, suppose <span class=\"fl-inline\">N\\alpha/3=0.10</span>. A change in density doubles the number of molecules per unit volume without changing their polarizability. Estimate the two indices in the isotropic local-field model.</p><p>Define <span class=\"fl-inline\">L=(n^2-1)/(n^2+2)</span>. Solve the equation for the quantity a phase measurement reports.</p><span class=\"fl-display\">n^2-1=L(n^2+2),\\qquad n=\\sqrt{\\frac{1+2L}{1-L}}.</span><p>Initially <span class=\"fl-inline\">n=\\sqrt{1.20/0.90}\\simeq1.155</span>. Doubling the density makes <span class=\"fl-inline\">L=0.20</span> and <span class=\"fl-inline\">n=\\sqrt{1.40/0.80}\\simeq1.323</span>. The index increment above one grows by slightly more than a factor of two. The denominator records the feedback of surrounding dipoles on the local field.</p>",
+    "heading": "Worked example - Predicting how compression changes an optical index",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At very low density, why does doubling density almost double <span class=\"fl-inline\">n-1</span>? Derive the leading coefficient.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>For <span class=\"fl-inline\">L\\ll1</span>, use <span class=\"fl-inline\">1/(1-L)\\simeq1+L</span>. Then <span class=\"fl-inline\">n^2\\simeq1+3L</span>. Taking the square root gives <span class=\"fl-inline\">n-1\\simeq3L/2=N\\alpha/2</span>. Higher powers of density account for the difference in the worked case.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-32', 'lessons', [
    {
     "body": "<p>Complex-index measurements determine optical constants, absorption spectra, penetration depths, and ellipsometric material response.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-10-17.webp\" alt=\"Complex Index · phase + attenuation · a complex index advances phase while its imaginary part attenuates amplitude\"></button><figcaption>Real index advances phase while extinction attenuates field and intensity.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two samples of the same material have identical surfaces and thicknesses of 1.0 and 3.0 mm. The thicker sample transmits one quarter as much intensity at vacuum wavelength 600 nm. Estimate the extinction coefficient <span class=\"fl-inline\">\\kappa</span>, ignoring internal reflections.</p><p>Write each measured intensity as <span class=\"fl-inline\">I(d)=C e^{-\\beta d}</span>, where <span class=\"fl-inline\">C</span> includes the incident intensity and surface transmission factors. Dividing the measurements eliminates <span class=\"fl-inline\">C</span>.</p><span class=\"fl-display\">\\frac14=e^{-\\beta(0.0020\\,\\mathrm m)},\\qquad \\beta=\\frac{\\ln4}{0.0020\\,\\mathrm m}=693\\,\\mathrm{m^{-1}}.</span><p>Intensity is proportional to squared field amplitude, so <span class=\"fl-inline\">\\beta=2\\kappa\\omega/c=4\\pi\\kappa/\\lambda_0</span>. It follows that</p><span class=\"fl-display\">\\kappa=\\frac{\\beta\\lambda_0}{4\\pi}\\simeq3.31\\times10^{-5}.</span><p>The two-thickness method separates bulk loss from a common surface loss. Uncontrolled changes in polishing or coherent multiple reflections would disturb the ratio.</p>",
+    "heading": "Worked example - Measuring absorption without knowing the entrance loss",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What field-amplitude ratio would the same two samples give? If that amplitude ratio were mistaken for an intensity ratio, how would the inferred absorption coefficient change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The amplitude magnitude ratio is <span class=\"fl-inline\">\\sqrt{1/4}=1/2</span>. Taking <span class=\"fl-inline\">-\\ln(1/2)</span> in place of <span class=\"fl-inline\">-\\ln(1/4)</span> gives half the correct <span class=\"fl-inline\">\\beta</span>. The logarithm turns the square relating intensity and amplitude into a factor of two.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-32', 'lessons', [
    {
     "body": "<p>Mixture refractometry measures concentration, composition, molecular polarizability, and purity.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-12-15.webp\" alt=\"Mixture Index · local polarization and inclusion geometry determine the effective response\"></button><figcaption>Mixture polarizability densities add before nonlinear conversion to index.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Consider two transparent liquids whose pure values of <span class=\"fl-inline\">L=(n^2-1)/(n^2+2)</span> are 0.20 and 0.40. A mixture has measured <span class=\"fl-inline\">n=\\sqrt2</span>. Estimate its volume fraction of the second liquid if mixing preserves volumes and molecular responses.</p><p>An amount occupying fraction <span class=\"fl-inline\">x</span> of the final volume contributes <span class=\"fl-inline\">x</span> times its pure number density to the mixture. Since <span class=\"fl-inline\">L</span> is proportional to the sum of polarizability densities, those fractions weight <span class=\"fl-inline\">L</span> directly.</p><span class=\"fl-display\">L_{\\rm mix}=\\frac{2-1}{2+2}=0.25,</span><span class=\"fl-display\">0.25=(1-x)(0.20)+x(0.40).</span><p>Solving gives <span class=\"fl-inline\">x=0.25</span>. For a 100 mL final volume, the model assigns 25 mL to the second liquid and 75 mL to the first. The nonlinear conversion from measured index to <span class=\"fl-inline\">L</span> must occur before this interpolation.</p>",
+    "heading": "Worked example - Inferring composition from a refractometer reading",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose the same pure liquids give a measured mixture value <span class=\"fl-inline\">L=0.43</span>. Is it sensible to report a second-liquid fraction of 115 percent?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>No. A weighted average with nonnegative fractions summing to one must lie between 0.20 and 0.40. A value outside that interval points to an incompatible measurement or model. Check the wavelength and temperature of the readings, volume changes on mixing, and whether the molecular responses remain those of the pure liquids.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-32', 'lessons', [
    {
     "body": "<p>Drude response connects dc transport with metallic reflectivity, terahertz loss, screening, and plasma optics.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Let the Drude dc conductivity be <span class=\"fl-inline\">\\sigma_0</span>. Drive a metal at <span class=\"fl-inline\">\\omega\\tau=1</span> and compare its current with the low-frequency current at the same field amplitude. Use <span class=\"fl-inline\">e^{-i\\omega t}</span>.</p><p>The response is <span class=\"fl-inline\">\\sigma_0/(1-i\\omega\\tau)</span>. Multiply numerator and denominator by the complex conjugate of the denominator.</p><span class=\"fl-display\">\\sigma=\\frac{\\sigma_0}{1-i}=\\frac{\\sigma_0}{2}(1+i).</span><p>The current amplitude is <span class=\"fl-inline\">1/\\sqrt2</span> of its low-frequency value. In this time convention the real current is proportional to <span class=\"fl-inline\">\\cos\\omega t+\\sin\\omega t</span>, so it reaches its maximum one eighth of a cycle after the field. Only the cosine part contributes to average heating.</p><span class=\"fl-display\">\\langle\\mathbf J\\cdot\\mathbf E\\rangle=\\tfrac12\\operatorname{Re}\\sigma\\,E_0^2=\\frac{\\sigma_0 E_0^2}{4}.</span><p>This is half the low-frequency average for a sinusoid of the same peak amplitude.</p>",
+    "heading": "Worked example - When the collision time matches the drive",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At <span class=\"fl-inline\">\\omega\\tau=3</span>, what fraction of the low-frequency heating remains for the same internal field amplitude?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Rationalizing gives <span class=\"fl-inline\">\\operatorname{Re}\\sigma=\\sigma_0/[1+(\\omega\\tau)^2]</span>. At three this is <span class=\"fl-inline\">\\sigma_0/10</span>, so one tenth of the heating remains. The current amplitude fraction is <span class=\"fl-inline\">1/\\sqrt{10}</span>, and part of that current is in quadrature with the field.</p>"
    }
   ]
  },
@@ -269,6 +335,17 @@ Feynman.add('2-32', 'lessons', [
    {
     "body": "<p>These limits guide shielding, waveguides, cavity plating, induction heating, plasma diagnosis, ultraviolet transparency, and plasmonic design.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-15-23.webp\" alt=\"Metal Skin Plasma · phase + attenuation · a complex index advances phase while its imaginary part attenuates amplitude\"></button><figcaption>Collisional skin behavior and collisionless plasma behavior occupy distinct regimes.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Inside a thick good conductor let the electric field amplitude fall as <span class=\"fl-inline\">E_0e^{-z/\\delta}</span>. Assume a real, nearly constant conductivity in this frequency range. Find the fraction of Joule heating in the layer <span class=\"fl-inline\">0&lt;z&lt;\\delta</span>.</p><p>The mean heating per volume is <span class=\"fl-inline\">\\sigma|E|^2/2</span> for peak phasors. Squaring the amplitude doubles the decay exponent. Integrate per unit surface area and take a ratio so that the unknown surface amplitude cancels.</p><span class=\"fl-display\">F(d)=\\frac{\\int_0^d e^{-2z/\\delta}\\,dz}{\\int_0^\\infty e^{-2z/\\delta}\\,dz}=1-e^{-2d/\\delta}.</span><p>One skin depth contains <span class=\"fl-inline\">1-e^{-2}\\simeq86.5\\%</span> of the total heating. The remaining power is spread over the tail. This result assumes thickness large enough that a reflected field from the back surface is negligible.</p>",
+    "heading": "Worked example - How much heating occurs in the first skin depth?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At the same frequency, how many skin depths contain 99 percent of the heating? Can the same exponential be used far above the plasma frequency?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Set <span class=\"fl-inline\">e^{-2d/\\delta}=0.01</span> to obtain <span class=\"fl-inline\">d/\\delta=\\ln(100)/2\\simeq2.30</span>. The good-conductor expression assumes conduction dominates the displacement term with a nearly real conductivity. Far above the plasma frequency, the Drude response is chiefly inertial and the full dispersion relation is needed.</p>"
    }
   ]
  },
