@@ -603,26 +603,30 @@ Feynman.add('1-41', 'practice', {
   {
    "id": "FRQ-01",
    "page": 14,
-   "title": "- Equipartition for a suspended particle",
-   "prompt": "<p>A particle of effective mass <i>m=3.00×10<sup>−15</sup> kg</i> is in equilibrium at <i>T=295 K</i>.</p><p><b>(a) (3 points)</b> Derive the one-coordinate velocity variance from equipartition.</p><p><b>(b) (3 points)</b> Calculate the one-coordinate root-mean-square speed.</p><p><b>(c) (3 points)</b> Find the mean three-dimensional translational kinetic energy.</p><p><b>(d) (3 points)</b> Explain why a camera with a millisecond exposure may record a much smaller apparent speed.</p>"
+   "title": "Equipartition for a suspended particle",
+   "prompt": "<p>A particle of effective mass <span class=\"fl-inline\">m=3.00\\times10^{-15}\\,\\mathrm{kg}</span> is in equilibrium at <span class=\"fl-inline\">T=295\\,\\mathrm K</span>.</p><p><b>(a) (3 points)</b> Derive the one-coordinate velocity variance from equipartition.</p><p><b>(b) (3 points)</b> Calculate the one-coordinate root-mean-square speed.</p><p><b>(c) (3 points)</b> Find the mean three-dimensional translational kinetic energy.</p><p><b>(d) (3 points)</b> Explain why a camera with a millisecond exposure may record a much smaller apparent speed.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
-   "title": "- Thermal angular noise",
-   "prompt": "<p>A torsional mirror has <i>I=4.00×10<sup>−12</sup> kg m<sup>2</sup></i>, natural frequency <i>f<sub>0</sub>=8.00 Hz</i>, and temperature <i>T=300 K</i>.</p><p><b>(a) (3 points)</b> Write its small-angle potential energy and derive its angular variance.</p><p><b>(b) (3 points)</b> Calculate the root-mean-square angle.</p><p><b>(c) (3 points)</b> Predict the new root-mean-square angle if temperature becomes <i>75 K</i>.</p><p><b>(d) (3 points)</b> Discuss one sensitivity tradeoff involved in increasing torsional stiffness.</p>"
+   "title": "Thermal angular noise",
+   "prompt": "<p>A torsional mirror has <span class=\"fl-inline\">I=4.00\\times10^{-12}\\,\\mathrm{kg\\,m^2}</span>, natural frequency <span class=\"fl-inline\">f_0=8.00\\,\\mathrm{Hz}</span> and temperature <span class=\"fl-inline\">T=300\\,\\mathrm K</span>.</p><p><b>(a) (3 points)</b> Write its small-angle potential energy and derive its angular variance.</p><p><b>(b) (3 points)</b> Calculate the root-mean-square angle.</p><p><b>(c) (3 points)</b> Predict the new root-mean-square angle if temperature becomes <i>75 K</i>.</p><p><b>(d) (3 points)</b> Discuss one sensitivity tradeoff involved in increasing torsional stiffness.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
-   "title": "- A noisy resonant mode",
-   "prompt": "<p>An idealized <i>LC</i> mode has <i>L=20.0 mH</i>, <i>f<sub>0</sub>=10.0 kHz</i>, and <i>T=290 K</i>.</p><p><b>(a) (3 points)</b> Derive its classical root-mean-square current.</p><p><b>(b) (3 points)</b> Calculate that current.</p><p><b>(c) (3 points)</b> Estimate the root-mean-square inductor voltage at resonance using <i>V<sub>L</sub>=ω<sub>0</sub>LI</i>.</p><p><b>(d) (3 points)</b> Explain why these mode variances do not equal the wideband noise of any arbitrary voltmeter connection.</p>"
+   "title": "A noisy resonant mode",
+   "prompt": "<p>An idealized <span class=\"fl-inline\">LC</span> mode has <span class=\"fl-inline\">L=20.0\\,\\mathrm{mH}</span>, <span class=\"fl-inline\">f_0=10.0\\,\\mathrm{kHz}</span> and <span class=\"fl-inline\">T=290\\,\\mathrm K</span>.</p><p><b>(a) (3 points)</b> Derive its classical root-mean-square current.</p><p><b>(b) (3 points)</b> Calculate that current.</p><p><b>(c) (3 points)</b> Estimate the root-mean-square inductor voltage at resonance using <span class=\"fl-inline\">V_L=\\omega_0LI</span>.</p><p><b>(d) (3 points)</b> Explain why these mode variances do not equal the wideband noise of any arbitrary voltmeter connection.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
-   "title": "- Noise conventions and bandwidth",
-   "prompt": "<p>A resistor's voltage noise is white across the narrow band of two ideal filters. Filter A passes <i>1.0 kHz</i>; filter B passes <i>4.0 kHz</i>. Both have unit gain.</p><p><b>(a) (3 points)</b> Write the variance in terms of a one-sided spectral density <i>S<sub>V</sub></i> and bandwidth.</p><p><b>(b) (3 points)</b> Find the ratio of variances measured with B and A.</p><p><b>(c) (3 points)</b> Find the ratio of root-mean-square voltages.</p><p><b>(d) (3 points)</b> List three convention checks needed before comparing this result with an angular-frequency available-power spectrum.</p>"
+   "title": "Noise conventions and bandwidth",
+   "prompt": "<p>A resistor’s voltage noise is white across two ideal unit-gain passbands. Filter A has bandwidth <span class=\"fl-inline\">1.0\\,\\mathrm{kHz}</span> and filter B has bandwidth <span class=\"fl-inline\">4.0\\,\\mathrm{kHz}</span>.</p><p><b>(a) (3 points)</b> Write the variance in terms of a one-sided spectral density <i>S<sub>V</sub></i> and bandwidth.</p><p><b>(b) (3 points)</b> Find the ratio of variances measured with B and A.</p><p><b>(c) (3 points)</b> Find the ratio of root-mean-square voltages.</p><p><b>(d) (3 points)</b> List three convention checks needed before comparing this result with an angular-frequency available-power spectrum.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
