@@ -249,7 +249,8 @@ Feynman.add('1-50', 'practice', {
     "the relative harmonic amplitudes and phases",
     "the fundamental frequency only",
     "the sign of pressure at one instant"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -260,18 +261,20 @@ Feynman.add('1-50', 'practice', {
     "a random gap in the spectrum",
     "a resonant frequency region that selectively enhances source harmonics",
     "the speed of sound in the room"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>For fundamentals in the ratio <i>3:2</i>, a first low-order harmonic coincidence is</p>",
+   "prompt": "<p>For harmonic tones whose higher-to-lower fundamental frequency ratio is <span class=\"fl-inline\">3:2</span>, which is the first harmonic coincidence?</p>",
    "choices": [
     "the third harmonic of the lower with the second of the upper",
     "the second harmonic of both",
     "the fundamental of the lower with the third of the upper",
     "no coincidence at any order"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
@@ -282,51 +285,56 @@ Feynman.add('1-50', 'practice', {
     "<i>441.5 Hz</i>",
     "<i>6 Hz</i>",
     "<i>3 Hz</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>A just major triad with ratios <i>4:5:6</i> above <i>200 Hz</i> contains</p>",
+   "prompt": "<p>A just major triad has frequency ratios <span class=\"fl-inline\">4:5:6</span> and lowest frequency <span class=\"fl-inline\">200\\,\\mathrm{Hz}</span>. Which frequencies does it contain?</p>",
    "choices": [
     "<i>200,240,280 Hz</i>",
     "<i>200,300,400 Hz</i>",
     "<i>200,250,300 Hz</i>",
     "<i>200,205,206 Hz</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 9,
    "prompt": "<p>In twelve-tone equal temperament, one semitone multiplies frequency by</p>",
    "choices": [
-    "<i>2/12</i>",
-    "<i>2<sup>1/12</sup></i>",
-    "<i>12<sup>2</sup></i>",
-    "<i>3/2</i>"
-   ]
+    "<span class=\"fl-inline\">2/12</span>",
+    "<span class=\"fl-inline\">2^{1/12}</span>",
+    "<span class=\"fl-inline\">12^2</span>",
+    "<span class=\"fl-inline\">3/2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 9,
    "prompt": "<p>Seven equal-tempered semitones have ratio</p>",
    "choices": [
-    "<i>7/12</i>",
-    "<i>7·2<sup>1/12</sup></i>",
-    "<i>3/2</i> exactly",
-    "<i>2<sup>7/12</sup></i>"
-   ]
+    "<span class=\"fl-inline\">7/12</span>",
+    "<span class=\"fl-inline\">7\\cdot2^{1/12}</span>",
+    "<span class=\"fl-inline\">3/2</span> exactly",
+    "<span class=\"fl-inline\">2^{7/12}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
    "page": 9,
    "prompt": "<p>Sympathetic resonance occurs when</p>",
    "choices": [
-    "a source component lies near a natural frequency of another resonator",
+    "a source component drives a coupled mode of another resonator near its natural frequency",
     "two objects have equal masses regardless of frequency",
     "all damping becomes infinite",
     "a wave loses every harmonic"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -337,7 +345,8 @@ Feynman.add('1-50', 'practice', {
     "a proof that one tuning is objectively mandatory",
     "evidence that harmonic spectra never matter",
     "a claim that every listener reports the same judgment"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
@@ -348,7 +357,8 @@ Feynman.add('1-50', 'practice', {
     "have the same pitch while sounding like different vowels or instruments",
     "have different speeds in the same air solely for that reason",
     "contain no harmonics"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",

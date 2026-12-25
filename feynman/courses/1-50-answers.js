@@ -202,7 +202,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The spectral pattern and temporal shape help distinguish sources at similar pitch and level.</p><p><b>Transfer check.</b> Compare spectra only after normalizing level and holding the fundamental fixed.</p>",
+  "why": "<p>Match the fundamental and rms level before comparing the tones. At a fixed pitch, the relative strengths of the harmonics affect the tone's quality. Their phases also determine how the waveform is shaped within a period. A spectrum rich in upper harmonics can sound different from one dominated by its fundamental.</p>",
   "other": {
    "A": "<p>Temperature affects propagation but does not uniquely specify source quality.</p>",
    "C": "<p>Fundamental primarily organizes pitch.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-22": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The vocal tract acts as a frequency-selective filter whose resonances help distinguish vowels.</p><p><b>Transfer check.</b> Separate the harmonic source from the resonant filter when interpreting a vowel spectrum.</p>",
+  "why": "<p>The vocal folds provide a sequence of harmonics. The vocal tract filters them, with enhanced output near its resonance frequencies. These emphasized spectral regions are formants. Moving the tongue can shift them without requiring the vocal folds to change their fundamental.</p>",
   "other": {
    "A": "<p>Pitch source and tract resonance are distinct.</p>",
    "B": "<p>A formant is organized resonant emphasis.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-23": {
   "answer": "A",
   "page": 9,
-  "why": "<p>If upper frequency is <i>3f/2</i>, twice it equals <i>3f</i>, the lower note's third harmonic.</p><p><b>Transfer check.</b> Write the upper frequency as <i>3f/2</i>, then equate integer multiples rather than comparing harmonic numbers verbally.</p>",
+  "why": "<p>Let the lower fundamental be <span class=\"fl-inline\">f</span> and the upper <span class=\"fl-inline\">3f/2</span>. For equal partial frequencies the harmonic indices must satisfy <span class=\"fl-inline\">nf=m(3f/2)</span>, or <span class=\"fl-inline\">2n=3m</span>. The smallest positive pair is <span class=\"fl-inline\">n=3,m=2</span>. For instance, the third harmonic of <span class=\"fl-inline\">200\\,\\mathrm{Hz}</span> and second of <span class=\"fl-inline\">300\\,\\mathrm{Hz}</span> coincide at <span class=\"fl-inline\">600\\,\\mathrm{Hz}</span>.</p>",
   "other": {
    "B": "<p>The second harmonics remain in ratio <i>3:2</i>.</p>",
    "C": "<p>Those frequencies are not equal.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The envelope repetition rate is the magnitude of the frequency difference.</p><p><b>Transfer check.</b> Use the frequency difference for beat rate and the frequency average only for the rapid carrier.</p>",
+  "why": "<p>The relative phase changes by <span class=\"fl-inline\">2\\pi(443-440)</span> radians each second, so alignment recurs every <span class=\"fl-inline\">1/3</span> second. For equal amplitudes the sum is proportional to</p><span class=\"fl-display\">\\cos(2\\pi\\,1.5t)\\cos(2\\pi\\,441.5t)</span><p>with <span class=\"fl-inline\">t</span> in seconds. Each sign of the slow cosine gives a loudness maximum, so the beat frequency is <span class=\"fl-inline\">3\\,\\mathrm{Hz}</span>.</p>",
   "other": {
    "A": "<p>This is the sum frequency, not the beat rate.</p>",
    "B": "<p>This is the carrier average.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Scale the integer ratio by <i>50 Hz</i>.</p><p><b>Transfer check.</b> Divide every entry in the triad by the first and check that the reduced ratio is <i>4:5:6</i>.</p>",
+  "why": "<p>The lowest frequency occupies four equal units in the ratio. One unit is <span class=\"fl-inline\">200/4=50</span> hertz. The three frequencies are</p><span class=\"fl-display\">50(4,5,6)\\,\\mathrm{Hz}=(200,250,300)\\,\\mathrm{Hz}.</span><p>Relative to the lowest they have factors <span class=\"fl-inline\">1</span>, <span class=\"fl-inline\">5/4</span> and <span class=\"fl-inline\">3/2</span>.</p>",
   "other": {
    "A": "<p>These values do not follow 4:5:6.</p>",
    "B": "<p>This gives ratios 2:3:4.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Twelve equal multiplicative steps must produce the octave ratio two.</p><p><b>Transfer check.</b> Raise one semitone ratio to the twelfth power and demand an octave.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">r</span> be the multiplier for one ascending semitone. Twelve identical steps double the frequency, so</p><span class=\"fl-display\">r^{12}=2,\\qquad r=2^{1/12}\\simeq1.05946.</span><p>Thus each step raises frequency by about <span class=\"fl-inline\">5.95\\%</span> of the current value.</p>",
   "other": {
    "A": "<p>Equal pitch steps are logarithmic, not equal additive fractions.</p>",
    "C": "<p>This does not yield an octave after twelve steps.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-27": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Each step multiplies by <i>2<sup>1/12</sup></i>, so seven steps raise that ratio to the seventh power.</p><p><b>Transfer check.</b> Multiply seven equal steps; do not add seven copies of a frequency ratio.</p>",
+  "why": "<p>Multiply seven successive semitone ratios to find the pitch ratio,</p><span class=\"fl-display\">(2^{1/12})^7=2^{7/12}\\simeq1.49831.</span><p>This is slightly below the just ratio <span class=\"fl-inline\">1.5</span>. Starting at <span class=\"fl-inline\">440\\,\\mathrm{Hz}</span> gives about <span class=\"fl-inline\">659.26\\,\\mathrm{Hz}</span> instead of exactly <span class=\"fl-inline\">660\\,\\mathrm{Hz}</span>.</p>",
   "other": {
    "A": "<p>Frequency ratios do not add linearly this way.</p>",
    "B": "<p>Successive intervals multiply rather than add.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-28": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Frequency matching allows efficient driven response when coupling is present.</p><p><b>Transfer check.</b> A resonance claim must name both a nearby natural frequency and a nonzero coupling path.</p>",
+  "why": "<p>A vibrating source transmits a periodic force through a coupling path such as the air or a common support. If a component lies near a natural frequency and acts on the corresponding mode, successive cycles can build up a large response. Damping limits that response.</p>",
   "other": {
    "B": "<p>Mass equality alone does not ensure resonance.</p>",
    "C": "<p>Large damping suppresses resonance.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Spectral coincidence and roughness matter, while hearing, spectrum, context, and culture also matter.</p><p><b>Transfer check.</b> List one acoustical mechanism and one perceptual or cultural qualification before drawing a consonance conclusion.</p>",
+  "why": "<p>With fundamentals in the ratio <span class=\"fl-inline\">3:2</span>, the lower tone's third harmonic coincides with the higher tone's second. Small detuning can produce beats between those partials. The effect depends on how strong the partials are, and a listener's judgment also depends on context and experience.</p>",
   "other": {
    "B": "<p>Physics does not establish a universal aesthetic command.</p>",
    "C": "<p>The mechanism does involve spectral relationships.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-30": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Pitch organization and resonant spectral envelope are separable features.</p><p><b>Transfer check.</b> Hold the fundamental fixed and move the resonant envelope; this separates pitch organization from timbre.</p>",
+  "why": "<p>Suppose two sources share a <span class=\"fl-inline\">100\\,\\mathrm{Hz}</span> fundamental. One resonant envelope emphasizes components near <span class=\"fl-inline\">500\\,\\mathrm{Hz}</span> and the other near <span class=\"fl-inline\">800\\,\\mathrm{Hz}</span>. This favors the fifth harmonic in one case and the eighth in the other, allowing different tone qualities with the same pitch.</p>",
   "other": {
    "A": "<p>Different envelopes alter quality.</p>",
    "C": "<p>Linear sound speed is set mainly by the medium.</p>",
