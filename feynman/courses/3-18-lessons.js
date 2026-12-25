@@ -236,7 +236,7 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Rotate <span class=\"fl-inline\">|j,0\\rangle</span> to the photon axis. A spin-zero daughter leaves the two photon helicities <span class=\"fl-inline\">\\lambda=\\pm1</span> as the only possible final projections. For <span class=\"fl-inline\">x=\\cos\\theta</span>, each rotation overlap has magnitude <span class=\"fl-inline\">|P_j^1(x)|/\\sqrt{j(j+1)}</span>. The identity</p><span class=\"fl-display\">P_j^1(x)=-\\sqrt{1-x^2}\\,P'_j(x)</span><p>supplies the transverse factor. Summing two equal squared magnitudes gives the factor of two in the rate.</p><p>For <span class=\"fl-inline\">j=1</span>, <span class=\"fl-inline\">P'_1=1</span> and the shape is <span class=\"fl-inline\">\\sin^2\\theta</span>. For <span class=\"fl-inline\">j=2</span>, <span class=\"fl-inline\">P'_2=3x</span> introduces an additional <span class=\"fl-inline\">\\cos^2\\theta</span> and an equatorial node. Using <span class=\"fl-inline\">P_j^2</span> as a squared return amplitude would instead be testing a longitudinal projection absent for a real photon.</p>",
+    "body": "<p>Rotate <span class=\"fl-inline\">|j,0\\rangle</span> to the photon axis. A spin-zero daughter leaves the two photon helicities <span class=\"fl-inline\">\\lambda=\\pm1</span> as the only possible final projections. For <span class=\"fl-inline\">x=\\cos\\theta</span>, each rotation overlap has magnitude <span class=\"fl-inline\">|P_j^1(x)|/\\sqrt{j(j+1)}</span>. The identity</p><span class=\"fl-display\">P_j^1(x)=-\\sqrt{1-x^2}\\,P'_j(x)</span><p>supplies the transverse factor. Summing two equal squared magnitudes gives the factor of two in the rate.</p><p>For <span class=\"fl-inline\">j=1</span>, <span class=\"fl-inline\">P'_1=1</span> and the shape is <span class=\"fl-inline\">\\sin^2\\theta</span>. For <span class=\"fl-inline\">j=2</span>, <span class=\"fl-inline\">P'_2=3x</span> introduces an additional <span class=\"fl-inline\">\\cos^2\\theta</span> and an equatorial node. Using <span class=\"fl-inline\">[P_j(x)]^2</span> as a squared return amplitude would test a longitudinal projection absent for a real photon.</p>",
     "heading": "Derivation"
    },
    {
@@ -348,7 +348,7 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>There are <i>N<sub>r,s</sub>=(2j)!/(r!s!)</i> distinct placements. Rotate each plus spinor as <i>c|+</i>⟩<i>-s<sub>θ</sub>|-</i>⟩ and each minus spinor as <i>s<sub>θ</sub>|+</i>⟩<i>+c|-</i>⟩, where <i>c=cos(θ/2)</i> and <i>s<sub>θ</sub>=sin(θ/2)</i> with convention signs. Expand the product, collect terms with <i>r'=j+m'</i> plus factors, count which original plus and minus factors flipped, and divide by the initial and final symmetric-state normalizations. The allowed flip count produces exactly the finite factorial sum and half-angle powers of <span class=\"fl-inline\">d^{j}_{m'm}</span>.</p>",
+    "body": "<p>To keep the count <span class=\"fl-inline\">s</span> separate from the sine, write <span class=\"fl-inline\">C=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">S=\\sin(\\theta/2)</span>. Rotate every up spinor to <span class=\"fl-inline\">C|+\\rangle-S|-\\rangle</span> and every down spinor to <span class=\"fl-inline\">S|+\\rangle+C|-\\rangle</span>.</p><p>If <span class=\"fl-inline\">t</span> ups turn down and <span class=\"fl-inline\">u</span> downs turn up, the new up count is <span class=\"fl-inline\">r'=r-t+u</span>. Thus <span class=\"fl-inline\">u=m'-m+t</span> and <span class=\"fl-inline\">s'=2j-r'</span>. For each initial placement, the contribution at these flip counts is</p><span class=\"fl-display\">\\binom rt\\binom su(-1)^t C^{2j-t-u}S^{t+u}.</span><p>Sum over the integers with <span class=\"fl-inline\">0\\le t\\le r</span> and <span class=\"fl-inline\">0\\le u\\le s</span>. There are <span class=\"fl-inline\">N_{r,s}</span> initial placements with equal weight. The initial ket and final bra contribute normalization factors <span class=\"fl-inline\">1/\\sqrt{N_{r,s}}</span> and <span class=\"fl-inline\">1/\\sqrt{N_{r',s'}}</span>, leaving a factor <span class=\"fl-inline\">\\sqrt{N_{r,s}/N_{r',s'}}</span> multiplying the sum. Expanding the binomial coefficients gives the factorials in the rotation matrix.</p>",
     "heading": "Derivation"
    },
    {
@@ -382,6 +382,12 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Each ordered product has probability <span class=\"fl-inline\">1/16</span> and products with the same number of flips appear symmetrically. Zero or four flips each give <span class=\"fl-inline\">1/16</span>. One or three flips each give <span class=\"fl-inline\">4/16</span>. Including two flips gives <span class=\"fl-inline\">(1+4+6+4+1)/16=1</span>.</p>"
+   },
+   {
+    "heading": "Self-check - How can every route be present at a zero?",
+    "kind": "check",
+    "body": "<p>Start with <span class=\"fl-inline\">j=3,m=0</span> and turn the axes through <span class=\"fl-inline\">\\pi/2</span> about <span class=\"fl-inline\">y</span>. Use flip counts to find the amplitude to return to <span class=\"fl-inline\">m'=0</span>.</p>",
+    "answer": "<p>The initial and final counts are the same, so the normalization ratio is one and <span class=\"fl-inline\">t=u</span>. Each route has magnitude <span class=\"fl-inline\">1/8</span> from six half-angle factors. The four classes contribute</p><span class=\"fl-display\">d^3_{00}(\\pi/2)=\\tfrac18(1-9+9-1)=0.</span><p>The two middle classes each have <span class=\"fl-inline\">\\binom31^2=9</span> placements per initial string. The zero comes from the relative signs, in agreement with <span class=\"fl-inline\">P_3(0)=0</span>.</p>"
    }
   ]
  },
@@ -398,7 +404,7 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Acting with inversion maps the upward right-helicity state to a downward left-helicity state up to the intrinsic photon-field convention <i>η<sub>γ</sub></i>. The symmetric and antisymmetric combinations are parity eigenstates with opposite eigenvalues. Analogous combinations pair <i>L,↑</i> with <i>R,↓</i>. A parity-conserving emission amplitude relates the coefficients of these complete alternatives and yields electric- or magnetic-multipole selection rules. Assigning parity to <i>|R,↑</i>⟩ alone is impossible because parity sends it to a different state.</p>",
+    "body": "<p>Call the upward right-helicity mode <span class=\"fl-inline\">|a\\rangle</span> and the downward left-helicity mode <span class=\"fl-inline\">|b\\rangle</span>. Choose phases so parity exchanges them with the same sign <span class=\"fl-inline\">\\eta_\\gamma=\\pm1</span> in both directions. Then <span class=\"fl-inline\">P^2=I</span> and</p><span class=\"fl-display\">P|\\gamma_\\pm\\rangle=\\pm\\eta_\\gamma|\\gamma_\\pm\\rangle.</span><p>The other pair consists of upward left and downward right helicity. With a general complex phase for the first exchange, the reverse exchange uses its conjugate and the partner term in each eigenket carries the first phase.</p><p>For emission into a complete radiation mode of definite parity, conservation requires <span class=\"fl-inline\">\\pi_i=\\pi_f\\pi_\\gamma</span>. Electric multipoles have <span class=\"fl-inline\">\\pi_\\gamma=(-1)^L</span> and magnetic multipoles have <span class=\"fl-inline\">\\pi_\\gamma=(-1)^{L+1}</span>. Thus the two dipole types impose opposite requirements on the material states. One traveling photon mode alone supplies no parity eigenvalue.</p>",
     "heading": "Derivation"
    },
    {
@@ -432,6 +438,12 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The parity product now requires an even radiation mode. With <span class=\"fl-inline\">L=1</span>, the magnetic dipole channel meets that condition. Additional selection rules or a small transition matrix element may still suppress the rate.</p>"
+   },
+   {
+    "heading": "Self-check - Equal populations with a phase delay",
+    "kind": "check",
+    "body": "<p>Take <span class=\"fl-inline\">P|a\\rangle=|b\\rangle</span> and <span class=\"fl-inline\">P|b\\rangle=|a\\rangle</span>. A phase shifter prepares <span class=\"fl-inline\">(|a\\rangle+i|b\\rangle)/\\sqrt2</span>. What probabilities would an ideal even-odd parity analyzer give? What happens if the delay is removed?</p>",
+    "answer": "<p>Project onto the normalized sum and difference. The coefficients are <span class=\"fl-inline\">(1+i)/2</span> and <span class=\"fl-inline\">(1-i)/2</span>, each of squared magnitude <span class=\"fl-inline\">1/2</span>. Removing the relative phase prepares the even state with certainty. The two directional intensities remain equal throughout.</p>"
    }
   ]
  },
