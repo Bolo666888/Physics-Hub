@@ -366,7 +366,7 @@ Feynman.add('1-42', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>For <i>k=Ae<sup>−E</sup><sub>a</sub><sup>/kT</sup></i>, a plot of <i>ln k</i> versus <i>1/T</i> has slope</p>",
+   "prompt": "<p>For <i>k=A</i><span class=\"fl-inline\">e^{-E_a /(kT)}</span>, a plot of <i>ln k</i> versus <i>1/T</i> has slope</p>",
    "choices": [
     "<i>+E<sub>a</sub>k</i>.",
     "<i>-k/E<sub>a</sub></i>.",
@@ -456,8 +456,8 @@ Feynman.add('1-42', 'practice', {
    "page": 12,
    "prompt": "<p>For nondegenerate levels at positive thermal equilibrium, the upper-to-lower population ratio is</p>",
    "choices": [
-    "<i>e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
-    "<i>e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
+    "<span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span>.",
+    "<span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>.",
     "<i>1+</i>ℏ<i>ω/kT</i>.",
     "greater than one at every temperature."
    ]
@@ -481,7 +481,7 @@ Feynman.add('1-42', 'practice', {
     "ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>2</sup>)</i>.",
     "<i>kT/ω</i>.",
     "<i>ω<sup>−3</sup></i> with no constants.",
-    "<i>e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i> and therefore depends on temperature."
+    "<span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span> and therefore depends on temperature."
    ]
   },
   {

@@ -182,7 +182,7 @@ Feynman.add('1-41', 'practice', {
    "prompt": "<p>In the chapter's angular-frequency convention, the Rayleigh-Jeans spectrum varies with frequency as</p>",
    "choices": [
     "<i>ω<sup>2</sup>kT</i> times a constant involving <i>c<sup>−2</sup></i>.",
-    "<i>e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i> only.",
+    "<span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span> only.",
     "<i>ω<sup>−2</sup>kT</i>.",
     "<i>ω<sup>3</sup></i> with no temperature dependence."
    ]
@@ -236,16 +236,16 @@ Feynman.add('1-41', 'practice', {
    "page": 8,
    "prompt": "<p>The ratio of neighboring oscillator populations in thermal equilibrium is</p>",
    "choices": [
-    "<i>e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
+    "<span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span>.",
     "ℏ<i>ω/kT</i>.",
-    "<i>p<sub>n+1</sub>/p<sub>n</sub>=e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
+    "<i>p<sub>n+1</sub>/p<sub>n</sub>=</i><span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>.",
     "<i>n/(n+1)</i> independent of temperature."
    ]
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>If <i>x=e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>, the oscillator partition sum without degeneracy is</p>",
+   "prompt": "<p>If <i>x=</i><span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>, the oscillator partition sum without degeneracy is</p>",
    "choices": [
     "<i>1-x+x<sup>2</sup>-...=1/(1+x)</i>.",
     "<i>x/(1+x)</i>.",
@@ -260,8 +260,8 @@ Feynman.add('1-41', 'practice', {
    "choices": [
     "<i>kT+</i>ℏ<i>ω</i> at every frequency.",
     "ℏ<i>ω/(e</i><sup>ℏ</sup><i><sup>ω/kT</sup>-1)</i>.",
-    "ℏ<i>ω e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
-    "<i>kT/(1-e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup>)</i>."
+    "ℏ<i>ω </i><span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span>.",
+    "<i>kT/(1-</i><span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span><i>)</i>."
    ]
   },
   {
@@ -281,9 +281,9 @@ Feynman.add('1-41', 'practice', {
    "prompt": "<p>When ℏ<i>ω&gt;&gt; kT</i>, the mean excitation energy behaves approximately as</p>",
    "choices": [
     "<i>kT</i> exactly.",
-    "ℏ<i>ω e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
+    "ℏ<i>ω </i><span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span>.",
     "<i>kT<sup>2</sup>/(</i>ℏ<i>ω)</i>.",
-    "ℏ<i>ω e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>."
+    "ℏ<i>ω </i><span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>."
    ]
   },
   {

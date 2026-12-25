@@ -93,8 +93,8 @@ Feynman.add('1-40', 'practice', {
    "page": 7,
    "prompt": "<p>For two nondegenerate states, the upper-to-lower population ratio is</p>",
    "choices": [
-    "<i>e<sup>+(E</sup><sub>u</sub><sup>−E</sup><sub>l</sub><sup>)/(kT)</sup></i>",
-    "<i>e<sup>−(E</sup><sub>u</sub><sup>−E</sup><sub>l</sub><sup>)/(kT)</sup></i>",
+    "<span class=\"fl-inline\">e^{+(E_u -E_l)/(kT)}</span>",
+    "<span class=\"fl-inline\">e^{-(E_u -E_l)/(kT)}</span>",
     "<i>(E<sub>u</sub>-E<sub>l</sub>)/(kT)</i>",
     "Always one"
    ]
