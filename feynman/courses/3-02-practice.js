@@ -716,25 +716,29 @@ Feynman.add('3-02', 'practice', {
    "id": "FRQ-17",
    "page": 22,
    "title": "Operational versus interpretive claims",
-   "prompt": "<p>Two interpretations agree on state evolution and Born probabilities for all experiments in scope.</p><p><b>(a) (3 points)</b> Separate the preparation, evolution, measurement basis, and observed frequencies from claims about collapse ontology or branching.</p><p><b>(b) (3 points)</b> Explain why two interpretations with identical Born probabilities cannot be distinguished by any experiment within the stated scope.</p><p><b>(c) (3 points)</b> Give one legitimate nonempirical comparison and one illegitimate claim of experimental selection between empirically identical accounts.</p><p><b>(d) (3 points)</b> Add a concrete dynamical collapse term that predicts extra interference loss. State what parameter dependence would make the proposal falsifiable.</p>"
+   "prompt": "<p>Two interpretations agree on state evolution and Born probabilities for all experiments in scope.</p><p><b>(a) (3 points)</b> Separate the preparation, evolution, measurement basis, and observed frequencies from claims about collapse ontology or branching.</p><p><b>(b) (3 points)</b> Explain why two interpretations with identical Born probabilities cannot be distinguished by any experiment within the stated scope.</p><p><b>(c) (3 points)</b> Give one legitimate nonempirical comparison and one illegitimate claim of experimental selection between empirically identical accounts.</p><p><b>(d) (3 points)</b> Add a concrete dynamical collapse term that predicts extra interference loss. State what parameter dependence would make the proposal falsifiable.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 22,
    "title": "No-signalling marginal",
-   "prompt": "<p>An entangled bipartite state is measured locally in different bases on subsystem B while outcomes on B are not communicated.</p><p><b>(a) (3 points)</b> Define the reduced state of subsystem A and explain what it means to ignore the uncommunicated outcomes on B.</p><p><b>(b) (3 points)</b> Sum over an arbitrary complete orthonormal B measurement and show that A's reduced density matrix is unchanged.</p><p><b>(c) (3 points)</b> Use the reduced state to distinguish an unconditional local marginal from correlations conditioned on a later comparison of records.</p><p><b>(d) (3 points)</b> Include inefficient detection and postselection. Identify the fair-sampling assumption needed before interpreting a selected subset as a no-signalling test.</p>"
+   "prompt": "<p>An entangled bipartite state is measured locally in different bases on subsystem B while outcomes on B are not communicated.</p><p><b>(a) (3 points)</b> Define the reduced state of subsystem A and explain what it means to ignore the uncommunicated outcomes on B.</p><p><b>(b) (3 points)</b> Sum over an arbitrary complete orthonormal B measurement and show that A's reduced density matrix is unchanged.</p><p><b>(c) (3 points)</b> Use the reduced state to distinguish an unconditional local marginal from correlations conditioned on a later comparison of records.</p><p><b>(d) (3 points)</b> Include inefficient detection and postselection. Identify the fair-sampling assumption needed before interpreting a selected subset as a no-signalling test.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 23,
    "title": "Wave-packet group velocity",
-   "prompt": "<p>A narrow packet is centered near wave number <i>k<sub>0</sub></i> with dispersion <i>ω(k)</i>.</p><p><b>(a) (3 points)</b> Expand <i>ω(k)</i> about the narrow packet's central wave number and identify which term moves the envelope.</p><p><b>(b) (3 points)</b> Derive <i>v<sub>g</sub>=dω/dk</i>, then evaluate it for <i>E=p<sup>2</sup>/(2m)</i> and compare with classical particle velocity.</p><p><b>(c) (3 points)</b> Explain how the second derivative of the dispersion produces spreading while the first derivative sets translation.</p><p><b>(d) (3 points)</b> Apply the same calculation to an ideal vacuum photon and then write the leading spreading scale for a dispersion with nonzero second derivative.</p>"
+   "prompt": "<p>A narrow packet is centered near wave number <i>k<sub>0</sub></i> with dispersion <i>ω(k)</i>.</p><p><b>(a) (3 points)</b> Expand <i>ω(k)</i> about the narrow packet's central wave number and identify which term moves the envelope.</p><p><b>(b) (3 points)</b> Derive <i>v<sub>g</sub>=dω/dk</i>, then evaluate it for <i>E=p<sup>2</sup>/(2m)</i> and compare with classical particle velocity.</p><p><b>(c) (3 points)</b> Explain how the second derivative of the dispersion produces spreading while the first derivative sets translation.</p><p><b>(d) (3 points)</b> Apply the same calculation to an ideal vacuum photon and then write the leading spreading scale for a dispersion with nonzero second derivative.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-20",
    "page": 23,
    "title": "Crystal structure factor",
-   "prompt": "<p>A unit cell contains atoms at basis positions <b><i>r</i></b><i><sub>s</sub></i> with scattering strengths <i>f<sub>s</sub></i>.</p><p><b>(a) (3 points)</b> Separate the Bravais-lattice sum from the coherent sum over atoms inside one unit cell.</p><p><b>(b) (3 points)</b> Derive <i>F(</i> <b><i>G</i></b> <i>)</i> and state how it multiplies the lattice contribution to ideal peak intensity.</p><p><b>(c) (3 points)</b> Give a two-atom example in which the basis amplitudes cancel at selected reciprocal vectors even though the lattice condition is satisfied.</p><p><b>(d) (3 points)</b> Change the scattering particle so that the strengths <i>f<sub>s</sub></i> change. Explain how contrast can change without changing geometry, and infer a possible basis separation from extinctions.</p>"
+   "prompt": "<p>A unit cell contains atoms at basis positions <b><i>r</i></b><i><sub>s</sub></i> with scattering strengths <i>f<sub>s</sub></i>.</p><p><b>(a) (3 points)</b> Separate the Bravais-lattice sum from the coherent sum over atoms inside one unit cell.</p><p><b>(b) (3 points)</b> Derive <i>F(</i> <b><i>G</i></b> <i>)</i> and state how it multiplies the lattice contribution to ideal peak intensity.</p><p><b>(c) (3 points)</b> Give a two-atom example in which the basis amplitudes cancel at selected reciprocal vectors even though the lattice condition is satisfied.</p><p><b>(d) (3 points)</b> Change the scattering particle so that the strengths <i>f<sub>s</sub></i> change. Explain how contrast can change without changing geometry, and infer a possible basis separation from extinctions.</p>",
+   "section": "3"
   }
  ]
 });
