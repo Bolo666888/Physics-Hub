@@ -604,25 +604,29 @@ Feynman.add('3-20', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Building a matrix from an abstract map",
-   "prompt": "<p>In the ordered orthonormal basis <i>(|1</i>⟩<i>,|2</i>⟩<i>)</i>, an operator obeys <i>A|1</i>⟩<i>=2|1</i>⟩<i>-i|2</i>⟩ and <i>A|2</i>⟩<i>=3|1</i>⟩<i>+|2</i>⟩.</p><p><b>(a) (3 points)</b> Construct the matrix <i>A<sub>ij</sub>=</i>⟨ <i>i|A|j</i>⟩ and explain the column convention.</p><p><b>(b) (3 points)</b> Apply A to <i>|ψ</i>⟩<i>=(|1</i>⟩<i>+2|2</i>⟩<i>)/√(5)</i> by both linearity and matrix multiplication.</p><p><b>(c) (3 points)</b> Find <i>A</i><sup>†</sup> and determine whether A is Hermitian.</p><p><b>(d) (3 points)</b> Describe how A and the state components change under a unitary basis transformation while the physical output remains invariant.</p>"
+   "prompt": "<p>In the ordered orthonormal basis <i>(|1</i>⟩<i>,|2</i>⟩<i>)</i>, an operator obeys <i>A|1</i>⟩<i>=2|1</i>⟩<i>-i|2</i>⟩ and <i>A|2</i>⟩<i>=3|1</i>⟩<i>+|2</i>⟩.</p><p><b>(a) (3 points)</b> Construct the matrix <i>A<sub>ij</sub>=</i>⟨ <i>i|A|j</i>⟩ and explain the column convention.</p><p><b>(b) (3 points)</b> Apply A to <i>|ψ</i>⟩<i>=(|1</i>⟩<i>+2|2</i>⟩<i>)/√(5)</i> by both linearity and matrix multiplication.</p><p><b>(c) (3 points)</b> Find <i>A</i><sup>†</sup> and determine whether A is Hermitian.</p><p><b>(d) (3 points)</b> Describe how A and the state components change under a unitary basis transformation while the physical output remains invariant.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Hermitian observable audit",
-   "prompt": "<p>A proposed observable has matrix <i>B</i> with diagonal entries 1 and 4 and off-diagonal entries <i>2+i</i> and <i>2-i</i>.</p><p><b>(a) (3 points)</b> Verify Hermiticity directly and state the consequences for its eigenvalues and expectations.</p><p><b>(b) (3 points)</b> Evaluate ⟨ <i>B</i>⟩ for a general normalized two-component state and show why the result is real.</p><p><b>(c) (3 points)</b> Explain why Hermiticity does not require every matrix entry or state component to be real.</p><p><b>(d) (3 points)</b> Perturb the lower off-diagonal entry to <i>2-2i</i>; identify the failed condition and an observable warning sign.</p>"
+   "prompt": "<p>A proposed observable has matrix <i>B</i> with diagonal entries 1 and 4 and off-diagonal entries <i>2+i</i> and <i>2-i</i>.</p><p><b>(a) (3 points)</b> Verify Hermiticity directly and state the consequences for its eigenvalues and expectations.</p><p><b>(b) (3 points)</b> Evaluate ⟨ <i>B</i>⟩ for a general normalized two-component state and show why the result is real.</p><p><b>(c) (3 points)</b> Explain why Hermiticity does not require every matrix entry or state component to be real.</p><p><b>(d) (3 points)</b> Perturb the lower off-diagonal entry to <i>2-2i</i>; identify the failed condition and an observable warning sign.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Order of operations and commutators",
-   "prompt": "<p>Two operations A and B act on a state, and the laboratory can implement either sequence <i>AB</i> or <i>BA</i>.</p><p><b>(a) (3 points)</b> State the action order in each product and define the commutator operationally.</p><p><b>(b) (3 points)</b> For <i>A=x</i> and <i>B=p=-i</i>ℏ <i>d/dx</i>, calculate both sequences on an arbitrary test function.</p><p><b>(c) (3 points)</b> Use the result to derive <i>[x,p<sup>2</sup>]</i> without expanding every derivative.</p><p><b>(d) (3 points)</b> Explain what can and cannot be inferred if one particular input gives identical outputs for the two sequences.</p>"
+   "prompt": "<p>Two operations A and B act on a state, and the laboratory can implement either sequence <i>AB</i> or <i>BA</i>.</p><p><b>(a) (3 points)</b> State the action order in each product and define the commutator operationally.</p><p><b>(b) (3 points)</b> For <i>A=x</i> and <i>B=p=-i</i>ℏ <i>d/dx</i>, calculate both sequences on an arbitrary test function.</p><p><b>(c) (3 points)</b> Use the result to derive <i>[x,p<sup>2</sup>]</i> without expanding every derivative.</p><p><b>(d) (3 points)</b> Explain what can and cannot be inferred if one particular input gives identical outputs for the two sequences.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Two-level energy statistics",
-   "prompt": "<p>A normalized state is <i>|ψ</i>⟩<i>=√(3/4)|E<sub>1</sub></i>⟩<i>+e<sup>iα</sup>√(1/4)|E<sub>2</sub></i>⟩, with <i>E<sub>2</sub>&gt;E<sub>1</sub></i>.</p><p><b>(a) (3 points)</b> Give the outcome probabilities and compute the mean energy.</p><p><b>(b) (3 points)</b> Calculate the variance and identify when it would vanish.</p><p><b>(c) (3 points)</b> Evolve the state under a time-independent Hamiltonian and determine which energy statistics change.</p><p><b>(d) (3 points)</b> Name a type of observable that can reveal the relative phase <i>α-(E<sub>2</sub>-E<sub>1</sub>)t/</i>ℏ.</p>"
+   "prompt": "<p>A normalized state is <i>|ψ</i>⟩<i>=√(3/4)|E<sub>1</sub></i>⟩<i>+e<sup>iα</sup>√(1/4)|E<sub>2</sub></i>⟩, with <i>E<sub>2</sub>&gt;E<sub>1</sub></i>.</p><p><b>(a) (3 points)</b> Give the outcome probabilities and compute the mean energy.</p><p><b>(b) (3 points)</b> Calculate the variance and identify when it would vanish.</p><p><b>(c) (3 points)</b> Evolve the state under a time-independent Hamiltonian and determine which energy statistics change.</p><p><b>(d) (3 points)</b> Name a type of observable that can reveal the relative phase <i>α-(E<sub>2</sub>-E<sub>1</sub>)t/</i>ℏ.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
