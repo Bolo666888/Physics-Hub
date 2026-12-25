@@ -709,31 +709,36 @@ Feynman.add('1-40', 'practice', {
    "id": "FRQ-16",
    "page": 19,
    "title": "Oscillator freeze-out",
-   "prompt": "<p>A molecular vibration has frequency <i>6.0×10<sup>13</sup> Hz</i>.</p><p><b>(a) (3 points)</b> Calculate quantum spacing <i>hf</i> in electron-volts.</p><p><b>(b) (3 points)</b> Find <i>Δ E/(kT)</i> at <i>300 K</i>.</p><p><b>(c) (3 points)</b> Estimate the first-excited to ground ratio.</p><p><b>(d) (3 points)</b> Explain why classical stiffness cannot reproduce the result.</p>"
+   "prompt": "<p>A molecular vibration has frequency <span class=\"fl-inline\">6.0\\times10^{13}\\,\\mathrm{Hz}</span>.</p><p><b>(a) (3 points)</b> Calculate quantum spacing <i>hf</i> in electron-volts.</p><p><b>(b) (3 points)</b> Find <span class=\"fl-inline\">\\Delta E/(kT)</span> at <i>300 K</i>.</p><p><b>(c) (3 points)</b> Estimate the first-excited to ground ratio.</p><p><b>(d) (3 points)</b> Explain why classical stiffness cannot reproduce the result.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 19,
    "title": "Ultraviolet connection",
-   "prompt": "<p>A classical cavity has more electromagnetic modes at higher frequency and equipartition assigns equal mean energy per mode.</p><p><b>(a) (3 points)</b> Explain the predicted high-frequency problem.</p><p><b>(b) (3 points)</b> State the quantum modification of mode energy access.</p><p><b>(c) (3 points)</b> Use a Boltzmann factor to explain suppression.</p><p><b>(d) (3 points)</b> Relate the logic to molecular specific heats while naming the extension.</p>"
+   "prompt": "<p>A classical cavity has more electromagnetic modes at higher frequency and equipartition assigns equal mean energy per mode.</p><p><b>(a) (3 points)</b> Explain the predicted high-frequency problem.</p><p><b>(b) (3 points)</b> State the quantum modification of mode energy access.</p><p><b>(c) (3 points)</b> Use a Boltzmann factor to explain suppression.</p><p><b>(d) (3 points)</b> Relate the logic to molecular specific heats while naming the extension.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 19,
    "title": "Extracting gamma",
-   "prompt": "<p>Measured reversible adiabatic data obey <i>P<sub>2</sub>/P<sub>1</sub>=3.00</i> when <i>V<sub>1</sub>/V<sub>2</sub>=2.20</i>.</p><p><b>(a) (3 points)</b> Infer <i>γ</i>.</p><p><b>(b) (3 points)</b> Infer effective quadratic degree count <i>f</i> using <i>γ=1+2/f</i>.</p><p><b>(c) (3 points)</b> Interpret the value relative to monatomic and rigid-diatomic limits.</p><p><b>(d) (3 points)</b> Give two reasons effective <i>f</i> may not be an exact integer.</p>"
+   "prompt": "<p>Measured reversible adiabatic data obey <span class=\"fl-inline\">P_2/P_1=3.00</span> when <span class=\"fl-inline\">V_1/V_2=2.20</span>.</p><p><b>(a) (3 points)</b> Infer <i>γ</i>.</p><p><b>(b) (3 points)</b> Infer effective quadratic degree count <i>f</i> using <i>γ=1+2/f</i>.</p><p><b>(c) (3 points)</b> Interpret the value relative to monatomic and rigid-diatomic limits.</p><p><b>(d) (3 points)</b> Give two reasons effective <i>f</i> may not be an exact integer.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Distribution-variable audit",
-   "prompt": "<p>A student treats <i>f(v<sub>x</sub>)</i>, <i>F(v)</i>, and an effusive-beam speed distribution as identical.</p><p><b>(a) (3 points)</b> Distinguish their domains and Jacobians.</p><p><b>(b) (3 points)</b> Explain why <i>f(v<sub>x</sub>)</i> peaks at zero while <i>F(v)</i> does not.</p><p><b>(c) (3 points)</b> Explain the extra effusion weighting.</p><p><b>(d) (3 points)</b> Provide a checklist for transforming probability densities.</p>"
+   "prompt": "<p>A student treats <i>f(v<sub>x</sub>)</i>, <i>F(v)</i>, and an effusive-beam speed distribution as identical.</p><p><b>(a) (3 points)</b> Distinguish their domains and Jacobians.</p><p><b>(b) (3 points)</b> Explain why <i>f(v<sub>x</sub>)</i> peaks at zero while <i>F(v)</i> does not.</p><p><b>(c) (3 points)</b> Explain the extra effusion weighting.</p><p><b>(d) (3 points)</b> Provide a checklist for transforming probability densities.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Statistical-mechanics synthesis",
-   "prompt": "<p>A trapped classical gas has total single-particle energy <i>E(</i> <b><i>r</i></b> <i>,</i> <b><i>p</i></b> <i>)=U(</i> <b><i>r</i></b> <i>)+p<sup>2</sup>/(2m)</i>.</p><p><b>(a) (3 points)</b> Write the equilibrium phase-space weight.</p><p><b>(b) (3 points)</b> Show how it factorizes.</p><p><b>(c) (3 points)</b> State the resulting independence of position and momentum distributions.</p><p><b>(d) (3 points)</b> Identify two conditions that break this simple conclusion.</p>"
+   "prompt": "<p>A trapped classical gas has total single-particle energy <span class=\"fl-inline\">E(\\mathbf r,\\mathbf p)=U(\\mathbf r)+p^2/(2m)</span>.</p><p><b>(a) (3 points)</b> Write the equilibrium phase-space weight.</p><p><b>(b) (3 points)</b> Show how it factorizes.</p><p><b>(c) (3 points)</b> State the resulting independence of position and momentum distributions.</p><p><b>(d) (3 points)</b> Identify two conditions that break this simple conclusion.</p>",
+   "section": "2"
   }
  ],
  "reference": "<p>Use absolute temperature in kelvin and consistent energy units. Choose the version of <span class=\"fl-inline\">k_B</span> that matches the energy unit in the question.</p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">k_B\\simeq8.61733\\times10^{-5}\\,\\mathrm{eV/K}</span></p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p><p><span class=\"fl-inline\">h\\simeq4.136\\times10^{-15}\\,\\mathrm{eV\\,s}</span></p>"
