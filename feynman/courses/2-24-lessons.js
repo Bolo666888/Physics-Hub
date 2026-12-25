@@ -445,17 +445,17 @@ Feynman.add('2-24', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A monochromatic crest advances along an ideal guide.</p><p><b>Plan.</b> Use axial phase condition and the modal dispersion relation.</p><p><b>Solution.</b> Calculate <i>v<sub>p</sub>=ω/β</i>. Phase velocity exceeds <i>c</i> but carries no unique signal marker.</p><p><b>Interpretation.</b> Phase velocity exceeds <i>c</i> but carries no unique signal marker.</p><p><b>Verification.</b> Check wall conditions, units, the cutoff limit, the high-frequency limit, and power conservation.</p><p><b>Extension.</b> Near cutoff it becomes very large.</p>",
+    "body": "<p><b>Problem.</b> Follow a crest of a single sinusoidal guide mode with fixed transverse wave number <span class=\"fl-inline\">k_c</span>. For <span class=\"fl-inline\">f=10\\,\\mathrm{GHz}</span> and <span class=\"fl-inline\">f_c=6.0\\,\\mathrm{GHz}</span> in vacuum, find the axial phase velocity. Can a message travel at that speed?</p><p><b>Solution.</b> Along the crest, <span class=\"fl-inline\">\\omega t-\\beta z</span> is constant. Differentiating that phase gives <span class=\"fl-inline\">\\omega-\\beta\\,dz/dt=0</span>. The dispersion relation then yields</p><span class=\"fl-display\">v_p=\\frac{\\omega}{\\beta}</span><span class=\"fl-display\">=\\frac{c}{\\sqrt{1-(f_c/f)^2}}=1.25c.</span><p>The crest advances one guide wavelength in one period. With <span class=\"fl-inline\">\\lambda_g=3.75\\,\\mathrm{cm}</span> and <span class=\"fl-inline\">T=0.10\\,\\mathrm{ns}</span> the ratio is <span class=\"fl-inline\">3.75\\times10^8\\,\\mathrm{m/s}</span>.</p><p><b>Check.</b> As the axial wave number tends to zero at cutoff the phase speed grows without bound. A perfectly periodic crest has no unique starting marker. Transmitting a change requires more than one frequency, so this speed cannot be used as the arrival speed of new information.</p>",
     "heading": "Worked Example 9 - Phase velocity",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A narrowband pulse occupies one guide mode.</p><p><b>Plan.</b> Differentiate angular frequency with respect to axial propagation constant.</p><p><b>Solution.</b> From <i>ω<sup>2</sup>=c<sup>2</sup>(β<sup>2</sup>+k<sub>c</sub><sup>2</sup>)</i>, obtain <i>v<sub>g</sub>=c<sup>2</sup>β/ω</i>. The envelope and ideal energy velocity are below <i>c</i>.</p><p><b>Interpretation.</b> The envelope and ideal energy velocity are below <i>c</i>.</p><p><b>Verification.</b> Check wall conditions, units, the cutoff limit, the high-frequency limit, and power conservation.</p><p><b>Extension.</b> Near cutoff group delay grows sharply.</p>",
+    "body": "<p><b>Problem.</b> A narrowband pulse centered at <span class=\"fl-inline\">10\\,\\mathrm{GHz}</span> travels <span class=\"fl-inline\">1.2\\,\\mathrm m</span> in a single mode with <span class=\"fl-inline\">6.0\\,\\mathrm{GHz}</span> cutoff. Estimate its delay in a lossless vacuum guide. Compare with free space.</p><p><b>Solution.</b> At fixed transverse wave number the dispersion law is <span class=\"fl-inline\">\\omega^2=c^2(\\beta^2+k_c^2)</span>. Differentiating with respect to <span class=\"fl-inline\">\\beta</span> gives</p><span class=\"fl-display\">2\\omega\\frac{d\\omega}{d\\beta}=2c^2\\beta,</span><span class=\"fl-display\">v_g=\\frac{c^2\\beta}{\\omega}=c\\sqrt{1-(f_c/f)^2}.</span><p>Here <span class=\"fl-inline\">v_g=0.80c</span>. The envelope delay is about <span class=\"fl-inline\">1.2/(0.80c)=5.0\\,\\mathrm{ns}</span>, compared with <span class=\"fl-inline\">4.0\\,\\mathrm{ns}</span> in free space. The single-mode energy velocity is also <span class=\"fl-inline\">0.80c</span> in this ideal guide.</p><p><b>Check.</b> Near cutoff the group velocity decreases and the delay rises. If the pulse spectrum samples a wide range of group velocities, the envelope spreads and one delay no longer describes its shape.</p>",
     "heading": "Worked Example 10 - Group velocity",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Both phase and group speeds are known for an empty uniform guide.</p><p><b>Plan.</b> Multiply their modal expressions.</p><p><b>Solution.</b> Use <i>(ω/β)(c<sup>2</sup>β/ω)</i>. The ideal product is <i>v<sub>p</sub>v<sub>g</sub>=c<sup>2</sup></i>.</p><p><b>Interpretation.</b> The ideal product is <i>v<sub>p</sub>v<sub>g</sub>=c<sup>2</sup></i>.</p><p><b>Verification.</b> Check wall conditions, units, the cutoff limit, the high-frequency limit, and power conservation.</p><p><b>Extension.</b> Dielectric or material dispersion can modify the simple product.</p>",
+    "body": "<p><b>Problem.</b> An empty lossless guide has measured phase velocity <span class=\"fl-inline\">1.25c</span>. Infer the group velocity from the dispersion law. Does the same product of velocities hold for a dielectric filling?</p><p><b>Solution.</b> For the mode under study, <span class=\"fl-inline\">v_p=\\omega/\\beta</span>. Differentiation of the vacuum dispersion law at fixed transverse pattern gives <span class=\"fl-inline\">v_g=c^2\\beta/\\omega</span>. Multiplication cancels the axial wave number.</p><span class=\"fl-display\">v_pv_g=\\frac{\\omega}{\\beta}\\frac{c^2\\beta}{\\omega}=c^2.</span><p>The inferred group velocity is <span class=\"fl-inline\">c^2/(1.25c)=0.80c</span>. Both velocities approach <span class=\"fl-inline\">c</span> far above cutoff in this vacuum model.</p><p><b>Extension.</b> With a uniform nondispersive filling of refractive index <span class=\"fl-inline\">n</span>, replace <span class=\"fl-inline\">c</span> by <span class=\"fl-inline\">c/n</span> throughout, giving <span class=\"fl-inline\">v_pv_g=c^2/n^2</span>. If <span class=\"fl-inline\">n</span> varies with frequency, differentiating <span class=\"fl-inline\">\\beta^2+k_c^2=n^2\\omega^2/c^2</span> also differentiates <span class=\"fl-inline\">n</span>. The product then becomes</p><span class=\"fl-display\">v_pv_g=\\frac{c^2}{n(n+\\omega\\,dn/d\\omega)}</span><p>for a transparent filling with the same fixed transverse pattern.</p>",
     "heading": "Worked Example 11 - Velocity product",
     "kind": "example"
    },
@@ -493,16 +493,16 @@ Feynman.add('2-24', 'lessons', [
     "answer": "<p><b>Answer.</b> No. A single evanescent solution decays as <span class=\"fl-inline\">e^{-\\alpha z}</span> from the entrance and can be appreciable over a distance of order <span class=\"fl-inline\">1/\\alpha</span>. A second structure within that region can couple to the field even though it would decay away in a very long uniform guide.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Why may phase velocity exceed <i>c</i>?</p>",
+    "body": "<p><b>Question.</b> Why may the axial phase velocity in a vacuum waveguide exceed <span class=\"fl-inline\">c</span>?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> An equal-phase intersection is a geometric pattern, not an information-bearing object.</p>"
+    "answer": "<p><b>Answer.</b> A fixed-phase point moves at <span class=\"fl-inline\">\\omega/\\beta</span>. The axial wave number <span class=\"fl-inline\">\\beta</span> is smaller than the total <span class=\"fl-inline\">\\omega/c</span> because the walls impose transverse variation. The resulting fast phase pattern does not convey a new signal at that speed.</p>"
    },
    {
     "body": "<p><b>Question.</b> What moves with group velocity in the ideal single-mode limit?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> A narrowband envelope and electromagnetic energy along the guide.</p>"
+    "answer": "<p><b>Answer.</b> In a uniform lossless vacuum guide a narrowband envelope travels at <span class=\"fl-inline\">d\\omega/d\\beta</span> when distortion is small. The ratio of axial power to electromagnetic energy per unit length gives the same velocity for that mode. Individual crests can move faster through the envelope.</p>"
    },
    {
     "body": "<p><b>Question.</b> Can a standing wave carry net power?</p>",
