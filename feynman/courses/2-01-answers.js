@@ -202,52 +202,52 @@ Feynman.add('2-01', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 31,
-  "why": "<p>The appearance of (c) in the coupled field laws ties optics and electromagnetism together.</p>"
+  "why": "<p>A change in the field must travel from source to receiver. The vacuum field equations give a wave speed <span class=\"fl-inline\">c=1/\\sqrt{\\mu_0\\epsilon_0}</span>. Dividing the distance by that speed gives the earliest possible arrival. A slower response in the detector would lengthen the measured delay.</p>"
  },
  "MCQ-42": {
   "answer": "A",
   "page": 32,
-  "why": "<p>The proposal is repaired by starting from <i>c=1/√(μ<sub>0</sub>ε<sub>0</sub>)</i>. The appearance of (c) in the coupled field laws ties optics and electromagnetism together.</p>"
+  "why": "<p>A nearby field begins to change before a distant field can respond. Over <span class=\"fl-inline\">3.0\\times10^5\\,\\mathrm m</span> the transit time in vacuum is</p><span class=\"fl-display\">\\Delta t=\\frac{3.0\\times10^5\\,\\mathrm m}{3.0\\times10^8\\,\\mathrm{m/s}}=10^{-3}\\,\\mathrm s.</span><p>The detector may already see the old field. It cannot yet see the change.</p>"
  },
  "MCQ-43": {
   "answer": "D",
   "page": 32,
-  "why": "<p>No mechanical ether analogy is required; reproducible local predictions establish the field's role.</p>"
+  "why": "<p>Once emission ends and before absorption starts, the source has lost energy that the absorber has yet to gain. Integrating the electromagnetic energy density over the pulse accounts for it. The pulse also carries momentum, which can produce recoil on absorption.</p>"
  },
  "MCQ-44": {
   "answer": "C",
   "page": 33,
-  "why": "<p>The proposal is repaired by starting from <i>local field → local force and energy transfer</i>. No mechanical ether analogy is required; reproducible local predictions establish the field's role.</p>"
+  "why": "<p>A pulse of energy <span class=\"fl-inline\">U</span> in vacuum carries momentum <span class=\"fl-inline\">U/c</span> along its direction of travel. Reflection reverses this momentum. For a heavy mirror with negligible recoil energy, the impulse given to the mirror is <span class=\"fl-inline\">2U/c</span> along the incident direction. That impulse can be measured.</p>"
  },
  "MCQ-45": {
   "answer": "A",
   "page": 34,
-  "why": "<p>Frequency changes wavelength and interaction with matter but not the fundamental electromagnetic identity of the wave.</p>"
+  "why": "<p>In a vacuum plane wave both fields are perpendicular to the propagation direction and to one another. Faraday's law relates their variations and gives <span class=\"fl-inline\">E=cB</span>. The direction of <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> fixes the direction in which the wave carries energy.</p>"
  },
  "MCQ-46": {
   "answer": "C",
   "page": 34,
-  "why": "<p>The proposal is repaired by starting from ∇ <i><sup>2</sup></i> <b><i>E</i></b> <i>=c<sup>−2</sup>∂<sup>2</sup></i> <b><i>E</i></b> <i>/∂ t<sup>2</sup></i>. Frequency changes wavelength and interaction with matter but not the fundamental electromagnetic identity of the wave.</p>"
+  "why": "<p>Radio and visible light are solutions of the same vacuum equations. Each has linked electric and magnetic fields. The wavelength is <span class=\"fl-inline\">\\lambda=c/f</span>, so the lower frequency of the radio wave means a longer wavelength at the same vacuum speed.</p>"
  },
  "MCQ-47": {
   "answer": "D",
   "page": 35,
-  "why": "<p>An ideal step-down voltage accompanies a reciprocal current change when power loss is neglected.</p>"
+  "why": "<p>Each turn links the same flux <span class=\"fl-inline\">\\Phi</span>. By Faraday's law the magnitude of the voltage on a winding is <span class=\"fl-inline\">N|d\\Phi/dt|</span>. The common derivative cancels in the voltage ratio. With ideal power transfer to a resistive load the current ratio is the reciprocal.</p>"
  },
  "MCQ-48": {
   "answer": "A",
   "page": 36,
-  "why": "<p>The proposal is repaired by starting from <i>V<sub>s</sub>/V<sub>p</sub>=N<sub>s</sub>/N<sub>p</sub></i>. An ideal step-down voltage accompanies a reciprocal current change when power loss is neglected.</p>"
+  "why": "<p>The induced secondary voltage is <span class=\"fl-inline\">-N_s\\,d\\Phi/dt</span> for a chosen winding sense. Switching changes the primary current and the core flux, so the secondary can see a pulse. Once the flux settles, even many turns give zero induced voltage.</p>"
  },
  "MCQ-49": {
   "answer": "D",
   "page": 37,
-  "why": "<p>Balancing crossed contributions selects a speed (v=E/B) for the appropriate geometry, independent of charge magnitude.</p>"
+  "why": "<p>In a selector the beam is perpendicular to both fields and the forces oppose one another. Equate magnitudes <span class=\"fl-inline\">|q|E=|q|vB</span> and cancel <span class=\"fl-inline\">|q|</span>. Reversing the sign of the charge reverses both forces, leaving the selected speed unchanged.</p>"
  },
  "MCQ-50": {
   "answer": "D",
   "page": 37,
-  "why": "<p>The proposal is repaired by starting from <i>|F<sub>E</sub>|=|q|E, |F<sub>B</sub>|=|q|v<sub>⊥</sub> B</i>. Balancing crossed contributions selects a speed (v=E/B) for the appropriate geometry, independent of charge magnitude.</p>"
+  "why": "<p>The full force is <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>. At rest the cross product vanishes. Increasing the perpendicular speed increases the magnetic term while leaving the electric term fixed. With the right direction those terms can cancel at one speed.</p>"
  },
  "FRQ-01": {
   "page": 38,

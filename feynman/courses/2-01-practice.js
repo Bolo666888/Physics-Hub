@@ -483,112 +483,122 @@ Feynman.add('2-01', 'practice', {
   {
    "id": "MCQ-41",
    "page": 15,
-   "prompt": "<p>Which statement most accurately applies <b>propagation speed</b> to a source change and a distant receiver?</p>",
+   "prompt": "<p>A source changes abruptly at time zero. A receiver at distance <span class=\"fl-inline\">R</span> is at rest in the same frame, with vacuum between them. When can a signal of that change first arrive?</p>",
    "choices": [
-    "Electromagnetic influence propagates locally at speed <i>c=1/√(μ<sub>0</sub>ε<sub>0</sub>)</i>, so detection cannot precede the light-travel time.",
-    "The field everywhere updates instantaneously when the source moves.",
-    "The propagation speed depends on test-charge magnitude.",
-    "Radio and light must have unrelated speeds because their frequencies differ."
-   ]
+    "<span class=\"fl-inline\">R\\sqrt{\\mu_0\\epsilon_0}</span>",
+    "Immediately at time zero.",
+    "After a round trip of <span class=\"fl-inline\">2R/c</span>.",
+    "Only after the source has returned to rest."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 15,
-   "prompt": "<p>A student analyzes an electromagnetic pulse crossing vacuum and proposes: \"The field everywhere updates instantaneously when the source moves.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student expects an electromagnetic pulse to update the field everywhere at once. A source moves suddenly <span class=\"fl-inline\">300\\,\\mathrm{km}</span> away in vacuum. What is the earliest delay before the change arrives?</p>",
    "choices": [
-    "Use Electromagnetic influence propagates locally at speed <i>c=1/√(μ<sub>0</sub>ε<sub>0</sub>)</i>, so detection cannot precede the light-travel time. Therefore, The appearance of (c) in the coupled field laws ties optics and electromagnetism together.",
-    "Accept the proposal because The propagation speed depends on test-charge magnitude.",
-    "Replace it with Radio and light must have unrelated speeds because their frequencies differ.",
-    "No conclusion is possible even after using <i>c=1/√(μ<sub>0</sub>ε<sub>0</sub>)</i>."
-   ]
+    "<span class=\"fl-inline\">1.0\\,\\mathrm{ms}</span>",
+    "<span class=\"fl-inline\">1.0\\,\\mathrm{\\mu s}</span>",
+    "<span class=\"fl-inline\">1.0\\,\\mathrm s</span>",
+    "Zero"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 15,
-   "prompt": "<p>Which statement most accurately applies <b>field reality</b> to radiation crossing empty space between source and absorber?</p>",
+   "prompt": "<p>A compact radiation pulse has left its source and has yet to reach an absorber. How can we account for energy and momentum during its flight through empty space?</p>",
    "choices": [
-    "A field is unreal because it is represented by mathematics.",
-    "Field lines are material threads that push charges.",
-    "Only source particles, never intervening space, matter to conservation.",
-    "Operationally, a field is physical because it produces local forces and transports conserved energy and momentum with finite propagation."
-   ]
+    "Both remain at the source until absorption.",
+    "Only the energy travels between the bodies.",
+    "Both have already transferred to the absorber.",
+    "Both are carried by the fields of the pulse."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 16,
-   "prompt": "<p>A student analyzes a pulse exerting pressure on a mirror and proposes: \"A field is unreal because it is represented by mathematics.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student doubts that a mathematical field can have a measurable effect. A light pulse of energy <span class=\"fl-inline\">U</span> reflects normally from a massive ideal mirror at rest. What impulse does the mirror receive in the limit of negligible recoil?</p>",
    "choices": [
-    "Accept the proposal because Field lines are material threads that push charges.",
-    "Replace it with Only source particles, never intervening space, matter to conservation.",
-    "Use Operationally, a field is physical because it produces local forces and transports conserved energy and momentum with finite propagation. Therefore, No mechanical ether analogy is required; reproducible local predictions establish the field's role.",
-    "No conclusion is possible even after using <i>local field → local force and energy transfer</i>."
-   ]
+    "Zero because all the energy is reflected.",
+    "<span class=\"fl-inline\">U/c</span> along the incident beam.",
+    "<span class=\"fl-inline\">2U/c</span> along the incident beam.",
+    "<span class=\"fl-inline\">2U/c</span> opposite the incident beam."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 16,
-   "prompt": "<p>Which statement most accurately applies <b>electromagnetic waves</b> to coupled time-varying electric and magnetic fields in vacuum?</p>",
+   "prompt": "<p>A plane electromagnetic wave travels in the positive <span class=\"fl-inline\">z</span> direction in vacuum. At an instant when <span class=\"fl-inline\">\\mathbf E</span> points along positive <span class=\"fl-inline\">x</span>, which magnetic field accompanies it?</p>",
    "choices": [
-    "Changing electric and magnetic fields sustain propagating transverse disturbances governed by the same vacuum laws.",
-    "Electric waves can propagate without magnetic fields.",
-    "Visible light and radio obey different fundamental field equations.",
-    "A vacuum electromagnetic wave transports no energy."
-   ]
+    "Positive <span class=\"fl-inline\">y</span> with magnitude <span class=\"fl-inline\">E/c</span>.",
+    "Negative <span class=\"fl-inline\">y</span> with magnitude <span class=\"fl-inline\">E/c</span>.",
+    "Positive <span class=\"fl-inline\">z</span> with magnitude <span class=\"fl-inline\">E/c</span>.",
+    "Positive <span class=\"fl-inline\">x</span> with magnitude <span class=\"fl-inline\">E/c</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
    "page": 16,
-   "prompt": "<p>A student analyzes radio and visible-light signals compared and proposes: \"Electric waves can propagate without magnetic fields.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student calls radio a purely electric wave. Which comparison with visible light is correct for freely propagating plane waves in vacuum?</p>",
    "choices": [
-    "Accept the proposal because Visible light and radio obey different fundamental field equations.",
-    "Replace it with A vacuum electromagnetic wave transports no energy.",
-    "Use Changing electric and magnetic fields sustain propagating transverse disturbances governed by the same vacuum laws. Therefore, Frequency changes wavelength and interaction with matter but not the fundamental electromagnetic identity of the wave.",
-    "No conclusion is possible even after using ∇ <i><sup>2</sup></i> <b><i>E</i></b> <i>=c<sup>−2</sup>∂<sup>2</sup></i> <b><i>E</i></b> <i>/∂ t<sup>2</sup></i>."
-   ]
+    "Radio has only an electric field, while light has both fields.",
+    "Radio has both fields but travels more slowly than light.",
+    "Both have both fields and travel at the same speed.",
+    "Only visible light can carry energy through empty space."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 16,
-   "prompt": "<p>Which statement most accurately applies <b>transformer principle</b> to two coils sharing a changing magnetic flux?</p>",
+   "prompt": "<p>The two coils of an ideal transformer share a changing flux. The secondary has one fifth as many turns as the primary and supplies a resistive load. How do the rms values compare?</p>",
    "choices": [
-    "A transformer operates on perfectly steady direct current.",
-    "Voltage ratio equals the inverse turns ratio.",
-    "The core creates energy instead of guiding flux.",
-    "Faraday's law gives induced voltage proportional to linked turn count when each turn samples the same flux change."
-   ]
+    "Five times the voltage and one fifth the current.",
+    "One fifth the voltage and one fifth the current.",
+    "The same voltage and five times the current.",
+    "One fifth the voltage and five times the current."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 17,
-   "prompt": "<p>A student analyzes a secondary coil with one fifth as many turns and proposes: \"A transformer operates on perfectly steady direct current.\" Which response gives the best correction?</p>",
+   "prompt": "<p>The secondary has one fifth the primary turns. A student expects steady output from a transformer after the primary current and core flux have become constant. What will an open-circuit secondary voltmeter show?</p>",
    "choices": [
-    "Use Faraday's law gives induced voltage proportional to linked turn count when each turn samples the same flux change. Therefore, An ideal step-down voltage accompanies a reciprocal current change when power loss is neglected.",
-    "Accept the proposal because Voltage ratio equals the inverse turns ratio.",
-    "Replace it with The core creates energy instead of guiding flux.",
-    "No conclusion is possible even after using <i>V<sub>s</sub>/V<sub>p</sub>=N<sub>s</sub>/N<sub>p</sub></i>."
-   ]
+    "Zero induced voltage after the switching transient.",
+    "A steady voltage set by the final flux.",
+    "One fifth of the primary supply voltage indefinitely.",
+    "An alternating voltage at the original switch rate."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 17,
-   "prompt": "<p>Which statement most accurately applies <b>electric versus magnetic force</b> to a particle whose speed can be varied in fixed fields?</p>",
+   "prompt": "<p>A charged particle enters crossed fields perpendicular to both, in the direction for which the forces oppose. For <span class=\"fl-inline\">0&lt;E&lt;cB</span>, which speed produces no deflection?</p>",
    "choices": [
-    "Magnetic force acts equally on stationary and moving charge.",
-    "Electric force always points perpendicular to <b><i>E</i></b>.",
-    "The selected speed is (B/E).",
-    "Electric force is independent of particle velocity while magnetic force scales with the perpendicular velocity component."
-   ]
+    "<span class=\"fl-inline\">E/(2B)</span>",
+    "<span class=\"fl-inline\">2E/B</span>",
+    "<span class=\"fl-inline\">c</span> for every pair of fields.",
+    "<span class=\"fl-inline\">E/B</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-50",
    "page": 17,
-   "prompt": "<p>A student analyzes a velocity selector with crossed fields and proposes: \"Magnetic force acts equally on stationary and moving charge.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student claims that a magnetic field acts equally on a stationary charge and a charge moving across it. Which comparison holds in an ideal velocity selector?</p>",
    "choices": [
-    "Accept the proposal because Electric force always points perpendicular to <b><i>E</i></b>.",
-    "Replace it with The selected speed is (B/E).",
-    "No conclusion is possible even after using <i>|F<sub>E</sub>|=|q|E, |F<sub>B</sub>|=|q|v<sub>⊥</sub> B</i>.",
-    "Use Electric force is independent of particle velocity while magnetic force scales with the perpendicular velocity component. Therefore, Balancing crossed contributions selects a speed (v=E/B) for the appropriate geometry, independent of charge magnitude."
-   ]
+    "Both charges experience the same magnetic force.",
+    "The stationary charge feels neither field.",
+    "The moving charge feels only the magnetic force.",
+    "Only the moving charge can have its electric force balanced magnetically."
+   ],
+   "section": "1"
   },
   {
    "id": "FRQ-01",
