@@ -53,6 +53,10 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
+    "body": "<p>Suppose a complicated periodic signal hides a small second harmonic. Multiply the signal by <span class=\"fl-inline\">\\cos(2\\omega_0t)</span> and average over a whole period <span class=\"fl-inline\">T</span>. Every product with a different cosine becomes a sum of oscillations with nonzero integer frequencies in units of <span class=\"fl-inline\">\\omega_0</span>. Each integrates to zero. The sine products and the constant term vanish on averaging as well.</p><p>The matching product is different because <span class=\"fl-inline\">\\cos^2(2\\omega_0t)</span> has average <span class=\"fl-inline\">1/2</span>. Doubling the average picks out the coefficient.</p><span class=\"fl-display\">a_2=\\frac{2}{T}\\int_0^T f(t)\\cos(2\\omega_0t)\\,dt.</span><p>An incomplete period spoils the cancellation. Even a large fundamental alone can then give a misleading reading in the second-harmonic channel.</p>",
+    "heading": "Extracting just one frequency"
+   },
+   {
     "body": "<p><b>Problem.</b> For</p><span class=\"fl-display\">f(t)=2+3\\cos \\omega_0  t-\\sin 2\\omega_0  t</span><p>list the nonzero coefficients.</p><p><b>Solution.</b> <i>a<sub>0</sub>=2</i>, <i>a<sub>1</sub>=3</i>, and <i>b<sub>2</sub>=-1</i>. All other listed coefficients are zero. The second harmonic has amplitude one and a phase represented by the negative sine sign.</p>",
     "heading": "Worked Example 4 - Reading a short series",
     "kind": "example"
@@ -288,6 +292,12 @@ Feynman.add('1-50', 'lessons', [
     "body": "<p>Nonlinearity can be unwanted or deliberately useful:</p><ul><li><b>Hearing and audio equipment.</b> At high levels, the ear can generate sensations of harmonics and combination tones even when the incident sound contains purer components. Amplifiers and loudspeakers also have finite nonlinearities; their added harmonics and intermodulation products are distortion, which high-fidelity design tries to suppress. A careful experiment must distinguish products generated in the source, playback chain, microphone, and ear.</li><li><b>AM radio.</b> A transmitter uses a nonlinear modulator or multiplier to combine a low-frequency message with a high-frequency carrier, creating carrier-adjacent sidebands. A receiver uses envelope detection or nonlinear mixing so an appropriate difference component reproduces the message band.</li><li><b>Nonlinear optics.</b> Ordinary light-matter response is nearly linear at modest fields. Intense coherent light can drive higher-order polarization in a nonlinear medium, generating a second harmonic at <i>2ω</i>. In vacuum this component has half the input wavelength and therefore lies toward the blue or ultraviolet relative to the input.</li></ul><p>Quadratic self-products scale as <i>A<sup>2</sup></i> or <i>B<sup>2</sup></i>, and two-tone cross products scale as <i>AB</i>. These level dependences explain why nonlinear effects strengthen rapidly for large signals and provide an experimental way to separate them from linear filtering.</p>",
     "heading": "Practical consequences and applications",
     "major": true
+   },
+   {
+    "body": "<p>A detector’s output is <span class=\"fl-inline\">y=x+\\alpha x^2</span>. You apply two distinct positive frequencies <span class=\"fl-inline\">f_1</span> and <span class=\"fl-inline\">f_2</span>. Both input amplitudes are halved without changing the frequencies. How does the amplitude of the difference-frequency component change? Assume no other term lands at that frequency.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>For input amplitudes <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span>, squaring produces the mixed term</p><span class=\"fl-display\">2\\alpha AB\\cos(2\\pi f_1t)\\cos(2\\pi f_2t).</span><p>The product identity splits this into a sum and a difference tone, each with coefficient <span class=\"fl-inline\">\\alpha AB</span>. Halving both inputs multiplies the product by one quarter. The difference-frequency amplitude falls to one quarter and its frequency stays at <span class=\"fl-inline\">|f_1-f_2|</span>. A measurement of power proportional to squared amplitude would fall to one sixteenth.</p>"
    }
   ]
  },

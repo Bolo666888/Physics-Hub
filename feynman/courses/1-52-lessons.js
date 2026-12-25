@@ -210,6 +210,12 @@ Feynman.add('1-52', 'lessons', [
     "body": "<p><b>Problem.</b> A hypothetical force law is proposed as</p><span class=\"fl-display\">\\mathbf F=\\alpha \\mathbf r+\\beta \\mathbf L</span><p>Assume <i>α</i> and <i>β</i> are ordinary parity-even scalars. Can both terms appear in a parity-invariant law for a polar force?</p><p><b>Solution.</b> The first term is polar because <b><i>r</i></b> is polar. The second term is axial because <b><i>L</i></b> is axial. A sum of quantities with different transformation laws cannot equal a definite polar vector under reflection. Parity invariance therefore requires <i>β=0</i>, unless <i>β</i> is itself a parity-odd pseudoscalar supplied by additional structure.</p><p><b>Interpretation.</b> Symmetry can forbid a term without solving the motion or knowing the value of a coupling.</p><p><b>Check.</b> Proper rotational symmetry alone allows both vector-shaped terms; reflection supplies the additional constraint.</p>",
     "heading": "Worked Example 11 - Testing a proposed force law",
     "kind": "example"
+   },
+   {
+    "body": "<p>A mirror flips <span class=\"fl-inline\">x</span> and leaves <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> unchanged. A particle at <span class=\"fl-inline\">(a,0,0)</span> carries momentum <span class=\"fl-inline\">(0,p,0)</span>. Predict the reflected angular momentum by reflecting the particle first. Would treating angular momentum like an ordinary displacement give the same answer?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The reflected position is <span class=\"fl-inline\">(-a,0,0)</span> and the momentum is unchanged. Their cross product points along negative <span class=\"fl-inline\">z</span>, with <span class=\"fl-inline\">L'_z=-ap</span>. A displacement along <span class=\"fl-inline\">z</span> would have kept its sign. This extra sign is the determinant of the reflection in the transformation rule for an axial vector.</p><span class=\"fl-display\">\\mathbf L'=(\\det R)R\\mathbf L=-R\\mathbf L.</span>"
    }
   ]
  },
@@ -232,6 +238,12 @@ Feynman.add('1-52', 'lessons', [
     "body": "<p>If a right-handed glove is physically transported, the ambiguity disappears because the glove is a shared chiral standard. Circularly polarized light can also carry handedness when its propagation direction and polarization rotation are specified as a physical signal. The thought experiment removes such samples to isolate a question about the laws themselves. Once weak parity violation is known, even a purely verbal protocol can instruct the distant observer to reproduce a particular decay correlation and attach the words left and right to it.</p>",
     "heading": "The distinction between sending a sample and describing one",
     "major": true
+   },
+   {
+    "body": "<p>Two distant laboratories agree on a vertical direction and on a direction toward a particular star away from the vertical. Can they define the same third direction by requiring it to be perpendicular to both? What information is still missing?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>There are two unit normals to the plane of the agreed directions. Reflection in that plane leaves both instructions unchanged and swaps the normals. Writing a cross product assumes that the laboratories already agree on its handedness. They could settle the choice by sharing a physical chiral standard or a reproducible parity-violating experiment with the same particle species.</p>"
    }
   ]
  },
@@ -297,6 +309,12 @@ Feynman.add('1-52', 'lessons', [
     "body": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Operation</b></th><th><b>Schematic action</b></th><th><b>Important caution</b></th></tr><tr><th><i>C</i></th><td>particle <i>→</i> antiparticle</td><td>not merely electric-charge reversal</td></tr><tr><th><i>P</i></th><td><b><i>r</i></b> <i>maps to -</i> <b><i>r</i></b></td><td>axial and polar quantities transform differently</td></tr><tr><th><i>T</i></th><td><i>t maps to -t</i> with time-odd quantities reversed</td></tr><tr><th>not simply running one subsystem's clock backward</th></tr><tr><th><i>CP</i></th><td>antimatter replacement plus spatial reflection</td></tr><tr><th>violated in nature</th></tr><tr><th><i>CPT</i></th><td>combined <i>C</i>, <i>P</i>, and <i>T</i></td><td>exact under standard quantum-field assumptions</td></tr></table></div><p>The relation between CP violation and observed matter-antimatter imbalance in the universe is an active subject. CP violation is one ingredient needed by broad baryogenesis arguments, but the measured Standard Model effects do not by themselves constitute a complete explanation of the cosmic asymmetry.</p>",
     "heading": "A useful transformation table",
     "major": true
+   },
+   {
+    "body": "<p>An electron and a positron approach one another with equal and opposite momenta. Can they annihilate into a single real photon in empty space? How does adding a nearby recoiling body change the argument?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The initial momentum is zero and the energy is positive. A single real photon with energy <span class=\"fl-inline\">E</span> must carry momentum of magnitude <span class=\"fl-inline\">E/c</span>. It cannot satisfy both conservation laws. Two back-to-back photons of equal energy can do so. A nearby body that participates in the process can absorb recoil momentum and some energy, removing the single-photon kinematic obstruction. Its final state must be included in the balance.</p>"
    }
   ]
  },

@@ -58,6 +58,10 @@ Feynman.add('1-47', 'lessons', [
     "major": true
    },
    {
+    "body": "<p>Mark two neighboring sheets of air initially at <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">x+\\Delta x</span>. If their displacements are <span class=\"fl-inline\">\\xi(x,t)</span> and <span class=\"fl-inline\">\\xi(x+\\Delta x,t)</span>, the distance between the sheets changes by about <span class=\"fl-inline\">(\\partial\\xi/\\partial x)\\Delta x</span>. A negative slope brings the sheets closer.</p><p>The mass between the sheets stays fixed. For a small fractional volume change the fractional density change has equal size and opposite sign.</p><span class=\"fl-display\">\\frac{\\delta\\rho}{\\rho_0}\\simeq-\\frac{\\partial\\xi}{\\partial x}.</span><p>A uniform displacement therefore produces no compression. A spatially varying displacement does. A pressure increase in a compressed region pushes the next sheets apart, allowing the pattern to advance while the air itself oscillates near its starting position.</p>",
+    "heading": "A compression can travel farther than a molecule"
+   },
+   {
     "body": "<p><b>Problem.</b> Air has mean free path about <i>70 nm</i>. A <i>10 kHz</i> sound at <i>c<sub>s</sub>=343 m s<sup>−1</sup></i> has what wavelength and scale ratio <i>λ/ℓ<sub>mfp</sub></i>?</p><p><b>Solution.</b></p><span class=\"fl-display\">\\lambda =\\frac{c_s}f=0.0343\\ \\mathrm m</span><p>Thus</p><span class=\"fl-display\">\\frac{\\lambda }{\\ell_{\\mathrm{mfp}}}=\\frac{0.0343}{70\\times10^{-9}}=4.9\\times10^5</span><p>The continuum condition is excellent. Frequencies would need to be enormously higher before the wavelength approached the molecular scale at the same state.</p>",
     "heading": "Worked Example 3 - Continuum scale check",
     "kind": "example"
@@ -147,6 +151,10 @@ Feynman.add('1-47', 'lessons', [
     "body": "<p>If <i>χ<sub>1</sub></i> and <i>χ<sub>2</sub></i> solve the wave equation, then</p><span class=\"fl-display\">\\chi =a\\chi _1+b\\chi _2</span><p>also solves it for constants <i>a,b</i>, because differentiation distributes over sums. This proof depends on the equation being linear and homogeneous. A term such as <i>χ<sup>2</sup></i> or <i>(χ<sub>x</sub>)<sup>2</sup></i> would generally generate cross terms and break simple superposition.</p>",
     "heading": "Superposition from linearity",
     "major": true
+   },
+   {
+    "body": "<p>A traveling solution tells us how a pulse moves once we know its direction. Suppose we specify only an initial shape <span class=\"fl-inline\">F(x)</span> and zero initial velocity on an effectively infinite line. Which way should it go?</p><p>Use linearity to share the initial shape equally between two moving copies.</p><span class=\"fl-display\">\\chi(x,t)=\\tfrac12F(x-vt)+\\tfrac12F(x+vt).</span><p>At <span class=\"fl-inline\">t=0</span> the two halves add to <span class=\"fl-inline\">F(x)</span>. Differentiating with respect to time brings down <span class=\"fl-inline\">-v</span> for the first copy and <span class=\"fl-inline\">+v</span> for the second, so the initial velocities cancel at every position. Once the pulses separate, each has half the original amplitude. A single right-moving pulse would have required the initial velocity <span class=\"fl-inline\">-vF'(x)</span>.</p>",
+    "heading": "Releasing a pulse from rest"
    },
    {
     "body": "<p><b>Problem.</b> Add <i>Acos(kx-ω t)</i> and <i>Acos(kx+ω t)</i>.</p><p><b>Solution.</b> The cosine identity gives</p><span class=\"fl-display\">\\chi =2A\\cos (kx)\\cos (\\omega  t)</span><p>Positions where <i>cos(kx)=0</i> are displacement nodes; positions where <i>|cos(kx)|=1</i> are antinodes. No envelope travels, although the standing pattern stores and exchanges energy locally.</p>",

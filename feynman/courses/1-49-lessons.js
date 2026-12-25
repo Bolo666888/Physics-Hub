@@ -200,6 +200,10 @@ Feynman.add('1-49', 'lessons', [
     "kind": "example"
    },
    {
+    "body": "<p>For the release just considered, set <span class=\"fl-inline\">\\bar\\omega=(\\omega_1+\\omega_2)/2</span> and <span class=\"fl-inline\">\\Delta\\omega=\\omega_2-\\omega_1</span>. The sum and difference of the two mode cosines can be written as products.</p><span class=\"fl-display\">x=X\\cos(\\bar\\omega t)\\cos(\\Delta\\omega t/2),</span><span class=\"fl-display\">y=X\\sin(\\bar\\omega t)\\sin(\\Delta\\omega t/2).</span><p>The rapid factors describe individual swings. The slow factors tell us which pendulum has the larger amplitude. The first minimum of the <span class=\"fl-inline\">x</span> envelope occurs when <span class=\"fl-inline\">\\Delta\\omega t/2=\\pi/2</span>. Thus the transfer time is <span class=\"fl-inline\">\\pi/\\Delta\\omega</span> and the first return of the amplitude envelope takes twice as long. With weak coupling the small difference frequency explains how many swings can pass before the second pendulum takes over.</p>",
+    "heading": "Timing the exchange between the pendulums"
+   },
+   {
     "body": "<p>If coupling <i>k</i> tends to zero, what happens to modes?</p>",
     "heading": "Concept Check 5",
     "kind": "check",

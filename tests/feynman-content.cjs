@@ -64,8 +64,14 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         assert.equal(lesson.id, String(topics.size + 1), id);
         topics.add(lesson.id);
         sections++;
-        if (!lesson.groups.some(g => g.kind === 'example' && g.body)) needsExample++;
-        if (!lesson.groups.some(g => g.kind === 'check' && g.answer)) needsCheck++;
+        const example = lesson.groups.some(g => g.kind === 'example' && g.body?.trim());
+        const check = lesson.groups.some(g => g.kind === 'check' && g.answer?.trim());
+        if (index === 0) {
+          assert(example, id + ' needs a worked example');
+          assert(check, id + ' needs a self-check');
+        }
+        if (!example) needsExample++;
+        if (!check) needsCheck++;
       }
       for (const group of lesson.groups) {
         if (group.kind === 'example') examples++;
