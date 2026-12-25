@@ -9,7 +9,8 @@ Feynman.add('2-24', 'practice', {
     "<i>v=√(L'C')</i> and <i>Z<sub>0</sub>=L'C'</i>.",
     "<i>v=L'/C'</i> and <i>Z<sub>0</sub>=1/√(L'C')</i>.",
     "<i>v=c</i> and <i>Z<sub>0</sub>=0</i> for every geometry."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('2-24', 'practice', {
     "Energy propagates indefinitely away from the source.",
     "Energy is destroyed at every point.",
     "Current vanishes everywhere."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-24', 'practice', {
     "A short circuit only.",
     "Any purely imaginary impedance.",
     "The characteristic impedance."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('2-24', 'practice', {
     "Minus one.",
     "Zero.",
     "An imaginary unit for every frequency."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>What conductor boundary applies to a hollow guide?</p>",
+   "prompt": "<p>What electric boundary condition applies at the wall of a perfectly conducting hollow guide?</p>",
    "choices": [
     "Tangential electric field vanishes on the metal wall.",
     "Normal electric field must always vanish.",
     "All magnetic field vanishes in the interior.",
     "Axial phase must be constant."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -64,40 +69,44 @@ Feynman.add('2-24', 'practice', {
     "TE10.",
     "TM00.",
     "TM10."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What is TE10 ordinary cutoff frequency in vacuum?</p>",
+   "prompt": "<p>In a vacuum rectangular guide of broad width <span class=\"fl-inline\">a</span>, what is the ordinary cutoff frequency of <span class=\"fl-inline\">\\mathrm{TE}_{10}</span>?</p>",
    "choices": [
     "<i>f<sub>c</sub>=2ac</i>.",
     "<i>f<sub>c</sub>=c/(2a)</i>.",
     "<i>f<sub>c</sub>=a/(2c)</i>.",
     "<i>f<sub>c</sub>=c/a<sup>2</sup></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>For a selected mode, when is axial propagation constant real?</p>",
+   "prompt": "<p>For a selected mode in an ideal vacuum guide, when is the axial propagation constant real and nonzero?</p>",
    "choices": [
     "When angular frequency exceeds cutoff.",
     "Only when frequency is zero.",
     "Whenever frequency is below cutoff.",
     "Only when all transverse indices vanish."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What describes a mode below cutoff in a uniform passive guide?</p>",
+   "prompt": "<p>What describes a below-cutoff mode excited at the entrance of a uniform semi-infinite lossless guide?</p>",
    "choices": [
     "A faster propagating signal.",
     "A field with negative energy.",
     "A TE00 traveling wave.",
     "An evanescent field that decays along the guide."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -108,29 +117,32 @@ Feynman.add('2-24', 'practice', {
     "<i>λ<sub>g</sub>=2π k<sub>c</sub></i>.",
     "<i>λ<sub>g</sub>=cβ</i>.",
     "<i>λ<sub>g</sub>=2π/β</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>How does guide wavelength compare with free-space wavelength above cutoff?</p>",
+   "prompt": "<p>In a hollow vacuum guide, how does a propagating mode’s axial wavelength compare with the free-space wavelength at the same frequency?</p>",
    "choices": [
     "It is always shorter.",
     "It is identical at every frequency.",
     "It is longer.",
     "It is negative."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>What is axial phase velocity in an empty ideal guide?</p>",
+   "prompt": "<p>In a hollow vacuum guide above cutoff, what is the axial phase velocity of a single propagating mode?</p>",
    "choices": [
     "Always zero.",
     "Greater than <i>c</i>.",
     "Exactly <i>c/2</i> for every mode.",
     "The signal-front speed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>Capacitance per length increases with inductance fixed. What happens?</p>",
+   "prompt": "<p>A lossless line’s capacitance per unit length increases with its inductance per unit length fixed. What happens to the wave speed and characteristic impedance?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Speed decreases and impedance increases.",
     "Wave speed and characteristic impedance both decrease.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Speed increases and impedance decreases.",
+    "The impedance changes but the speed stays fixed."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>The line is made finite and left unmatched. What eventually occurs?</p>",
+   "prompt": "<p>An initially unenergized lossless line has finite length and a mismatched passive load. What happens after launching a pulse toward the load?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "All incident energy must be converted to heat in the line.",
+    "The wave speed adjusts to eliminate the mismatch everywhere.",
     "A reflection returns energy toward the source.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No field can reach the load until a reflected pulse exists."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>The load differs slightly from characteristic impedance. What appears?</p>",
+   "prompt": "<p>A lossless line is terminated in <span class=\"fl-inline\">Z_L=Z_0+\\Delta Z</span> with <span class=\"fl-inline\">|\\Delta Z|\\ll Z_0</span>. What appears at the load?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Complete reflection with no power delivered.",
+    "An exactly zero reflection over a finite range of mismatch.",
     "A small reflected wave.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "An immediate change in the characteristic impedance of the entire line."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>At an ideal short, what is the voltage reflection coefficient?</p>",
+   "prompt": "<p>At an ideal short circuit terminating a lossless transmission line, what is the voltage reflection coefficient?</p>",
    "choices": [
     "Minus one.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Plus one.",
+    "Zero.",
+    "Plus the imaginary unit."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>A trial field violates this condition on one wall. Is it a valid ideal mode?</p>",
+   "prompt": "<p>A trial waveguide field solves the vacuum wave equation but has nonzero tangential electric field on one perfect metal wall. Is it a valid mode?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "No.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes, provided the normal component vanishes.",
+    "Yes, if the wall-averaged field is zero.",
+    "No, it violates a required local boundary condition.",
+    "Yes, whenever the frequency exceeds the lowest cutoff."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Why is TE00 absent?</p>",
+   "prompt": "<p>Why is there no <span class=\"fl-inline\">\\mathrm{TE}_{00}</span> traveling mode in a simply connected hollow rectangular waveguide?</p>",
    "choices": [
     "It would yield no nontrivial field in a simply connected hollow guide.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It exists only when both sides have equal length.",
+    "It is excluded only because real conductors absorb it.",
+    "It is the same physical field as the lowest TM mode."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Broad dimension doubles. What happens to cutoff?</p>",
+   "prompt": "<p>The broad dimension of a vacuum rectangular guide doubles. What happens to the <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> cutoff frequency?</p>",
    "choices": [
     "It is halved.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It doubles.",
+    "It falls to one quarter.",
+    "It stays fixed because the height is unchanged."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Frequency approaches cutoff from above. What happens to axial constant?</p>",
+   "prompt": "<p>For a propagating mode, what happens to the axial phase constant <span class=\"fl-inline\">\\beta</span> as the drive frequency approaches its cutoff from above?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It tends to the transverse cutoff wave number.",
+    "It grows without bound.",
     "It approaches zero.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It tends to a negative nonzero constant."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>The below-cutoff section is short. Can fields reach its far side?</p>",
+   "prompt": "<p>An otherwise propagating guide contains a short section in which the mode lies below cutoff. Can the field couple to the far side?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "Yes, through exponentially reduced reactive or tunneling coupling."
-   ]
+    "No, the field vanishes identically at the first interface.",
+    "Yes, the section always transmits full incident power.",
+    "Only if resistive wall heating supplies extra power.",
+    "Yes, a finite evanescent field can couple through the short section."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>Near cutoff from above, what happens to guide wavelength?</p>",
+   "prompt": "<p>As the frequency approaches a mode’s cutoff from above, what happens to its guide wavelength?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It tends to zero.",
+    "It approaches exactly one half of the broad width.",
+    "It stays equal to the free-space wavelength.",
     "It becomes very large."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>Far above cutoff, what happens to the two wavelengths?</p>",
+   "prompt": "<p>Far above the cutoff of a fixed mode in a hollow vacuum guide, how do the guide wavelength and the free-space wavelength compare?</p>",
    "choices": [
     "They approach one another.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The guide wavelength becomes twice the free-space value.",
+    "The guide wavelength becomes much shorter than the free-space value.",
+    "Their ratio grows without bound."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Does this transmit information faster than light?</p>",
+   "prompt": "<p>Can an axial phase velocity greater than <span class=\"fl-inline\">c</span> carry a new signal faster than light in an empty waveguide?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "No."
-   ]
+    "Yes, any single sinusoid can deliver a new message at its phase speed.",
+    "Yes, provided the source operates very close to cutoff.",
+    "Yes, because the group velocity exceeds the phase velocity.",
+    "No, tracking a phase crest does not measure the speed of new information."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",

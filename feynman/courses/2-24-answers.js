@@ -2,62 +2,62 @@ Feynman.add('2-24', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The distributed first-order equations determine both ratios.</p>"
+  "why": "<p>Combining the two lossless line equations gives <span class=\"fl-inline\">V_{zz}=L'C'V_{tt}</span>. Comparing with the wave equation fixes <span class=\"fl-inline\">v=1/\\sqrt{L'C'}</span>. For one forward wave the ratio <span class=\"fl-inline\">V/I=L'v</span> then gives <span class=\"fl-inline\">Z_0=\\sqrt{L'/C'}</span>.</p>"
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>A traveling field carries energy even without local dissipation.</p>"
+  "why": "<p>A forward wave has real <span class=\"fl-inline\">Z_0</span> and carries power <span class=\"fl-inline\">V_{\\rm rms}^2/Z_0</span>. The energized length of a previously empty line keeps growing. The source’s work goes into the electric and magnetic fields of that new length.</p>"
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The terminal voltage-current ratio then equals that of the forward wave.</p>"
+  "why": "<p>For a load <span class=\"fl-inline\">Z_L</span> the voltage reflection coefficient is <span class=\"fl-inline\">\\Gamma=(Z_L-Z_0)/(Z_L+Z_0)</span>. At <span class=\"fl-inline\">Z_L=Z_0</span> the incident wave alone supplies the required voltage and current. The numerator vanishes.</p>"
  },
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Terminal current cancels through an equal voltage reflection.</p>"
+  "why": "<p>An open end carries zero total current. A backward wave contributes <span class=\"fl-inline\">-V_-/Z_0</span> to the current, so cancellation requires <span class=\"fl-inline\">V_-=V_+</span>. The end voltage doubles and the voltage reflection coefficient is <span class=\"fl-inline\">+1</span>.</p>"
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The perfect-conductor wall supports surface charge and current while forbidding tangential electric drive.</p>"
+  "why": "<p>At a perfectly conducting wall the electric field parallel to the surface vanishes. Surface charge can support a normal component. The mode pattern has to satisfy the tangential condition everywhere on the metal.</p>"
  },
  "MCQ-06": {
   "answer": "B",
   "page": 6,
-  "why": "<p>One half-wave across the broad dimension gives the lowest nontrivial transverse eigenvalue.</p>"
+  "why": "<p>Let the broad dimension be <span class=\"fl-inline\">a&gt;b</span>. The smallest nonzero transverse wave number is <span class=\"fl-inline\">\\pi/a</span>, obtained with one half-wave across <span class=\"fl-inline\">a</span> and no variation across <span class=\"fl-inline\">b</span>. This is <span class=\"fl-inline\">\\mathrm{TE}_{10}</span>. A TM mode needs both transverse indices to be nonzero.</p>"
  },
  "MCQ-07": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Its transverse wave number is <i>π/a</i>.</p>"
+  "why": "<p>The <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> pattern fits one transverse half-wave across the broad width <span class=\"fl-inline\">a</span>. At cutoff there is no axial phase advance. Thus the vacuum wavelength is <span class=\"fl-inline\">2a</span> and <span class=\"fl-inline\">f_c=c/(2a)</span>.</p>"
  },
  "MCQ-08": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The squared axial constant is total wave-number square minus a positive transverse eigenvalue.</p>"
+  "why": "<p>In an empty guide <span class=\"fl-inline\">\\beta^2=(\\omega/c)^2-k_c^2</span>. The positive forward propagation constant is real and nonzero when <span class=\"fl-inline\">\\omega&gt;ck_c=\\omega_c</span>. At equality it is zero, and below it the field is evanescent.</p>"
  },
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The axial constant becomes imaginary and the passive branch decays away from excitation.</p>"
+  "why": "<p>Below cutoff, the squared axial wave number is negative. The bounded field extending away from the drive in a semi-infinite guide varies as <span class=\"fl-inline\">e^{-\\alpha z}</span>, with <span class=\"fl-inline\">\\alpha=\\sqrt{k_c^2-(\\omega/c)^2}</span>. This decay occurs even with perfectly conducting walls.</p>"
  },
  "MCQ-10": {
   "answer": "D",
   "page": 8,
-  "why": "<p>One axial phase cycle requires phase change <i>2π</i>.</p>"
+  "why": "<p>A traveling mode has axial phase <span class=\"fl-inline\">\\beta z-\\omega t</span>. At fixed time, moving one guide wavelength advances the phase by <span class=\"fl-inline\">2\\pi</span>. Thus <span class=\"fl-inline\">\\beta\\lambda_g=2\\pi</span> and <span class=\"fl-inline\">\\lambda_g=2\\pi/\\beta</span> for <span class=\"fl-inline\">\\beta&gt;0</span>.</p>"
  },
  "MCQ-11": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Axial wave number is smaller than the total free-space wave number.</p>"
+  "why": "<p>The walls require a nonzero transverse wave number <span class=\"fl-inline\">k_c</span>. Thus <span class=\"fl-inline\">\\beta=\\sqrt{k^2-k_c^2}&lt;k</span> in an empty guide. Dividing <span class=\"fl-inline\">2\\pi</span> by the smaller axial wave number gives a longer wavelength along the guide.</p>"
  },
  "MCQ-12": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Axial phase constant is smaller than total vacuum wave number.</p>"
+  "why": "<p>Axial phase velocity is <span class=\"fl-inline\">\\omega/\\beta</span>. The transverse variation makes <span class=\"fl-inline\">\\beta&lt;\\omega/c</span>, so the axial phase advances faster than <span class=\"fl-inline\">c</span>. A surface of constant phase is a feature of an extended oscillating pattern.</p>"
  },
  "MCQ-13": {
   "answer": "C",
@@ -127,62 +127,62 @@ Feynman.add('2-24', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 18,
-  "why": "<p>The distributed first-order equations determine both ratios. In the changed situation, Wave speed and characteristic impedance both decrease.</p>"
+  "why": "<p>Each expression contains <span class=\"fl-inline\">1/\\sqrt{C'}</span> with <span class=\"fl-inline\">L'</span> fixed. The line stores more charge per volt and a given wave voltage requires more current. Quadrupling <span class=\"fl-inline\">C'</span> halves both the speed and <span class=\"fl-inline\">Z_0</span>.</p>"
  },
  "MCQ-27": {
   "answer": "C",
   "page": 19,
-  "why": "<p>A traveling field carries energy even without local dissipation. In the changed situation, A reflection returns energy toward the source.</p>"
+  "why": "<p>The incident voltage-to-current ratio is <span class=\"fl-inline\">Z_0</span>. The load demands a different ratio, so a reflected wave is needed to satisfy the terminal condition. It can return to the source after a round trip of duration <span class=\"fl-inline\">2\\ell/v</span>.</p>"
  },
  "MCQ-28": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The terminal voltage-current ratio then equals that of the forward wave. In the changed situation, A small reflected wave.</p>"
+  "why": "<p>Substitution gives <span class=\"fl-inline\">\\Gamma=\\Delta Z/(2Z_0+\\Delta Z)</span>. For a small mismatch this is about <span class=\"fl-inline\">\\Delta Z/(2Z_0)</span>. The reflected voltage is small, and its power fraction is smaller still because it scales as <span class=\"fl-inline\">|\\Gamma|^2</span>.</p>"
  },
  "MCQ-29": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Terminal current cancels through an equal voltage reflection. In the changed situation, Minus one.</p>"
+  "why": "<p>At a short, <span class=\"fl-inline\">V_++V_-=0</span>. The reflected voltage is inverted, giving <span class=\"fl-inline\">\\Gamma=-1</span>. In the current sum the backward wave has another sign reversal, so the two current contributions reinforce.</p>"
  },
  "MCQ-30": {
   "answer": "C",
   "page": 20,
-  "why": "<p>The perfect-conductor wall supports surface charge and current while forbidding tangential electric drive. In the changed situation, No.</p>"
+  "why": "<p>The boundary equation <span class=\"fl-inline\">\\hat{\\mathbf n}\\times\\mathbf E=0</span> is local. A solution that fails it anywhere on the metal cannot be a mode of that guide, even if the field has a permitted axial wavelength.</p>"
  },
  "MCQ-31": {
   "answer": "A",
   "page": 21,
-  "why": "<p>One half-wave across the broad dimension gives the lowest nontrivial transverse eigenvalue. In the changed situation, It would yield no nontrivial field in a simply connected hollow guide.</p>"
+  "why": "<p>Zero transverse indices would give a uniform longitudinal magnetic phasor. The loop integral of tangential electric field around the metal cross section is zero. Faraday’s law then forces the oscillating magnetic flux through it to vanish, excluding that nonzero uniform field.</p>"
  },
  "MCQ-32": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Its transverse wave number is <i>π/a</i>. In the changed situation, It is halved.</p>"
+  "why": "<p>The longest vacuum wavelength that fits the transverse half-wave changes from <span class=\"fl-inline\">2a</span> to <span class=\"fl-inline\">4a</span>. The wave speed stays <span class=\"fl-inline\">c</span>, so the cutoff <span class=\"fl-inline\">c/(2a)</span> is halved.</p>"
  },
  "MCQ-33": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The squared axial constant is total wave-number square minus a positive transverse eigenvalue. In the changed situation, It approaches zero.</p>"
+  "why": "<p>The transverse wave number is fixed by the walls. As <span class=\"fl-inline\">\\omega\\to\\omega_c^+</span>, the difference <span class=\"fl-inline\">\\omega^2-\\omega_c^2</span> tends to zero. Hence <span class=\"fl-inline\">\\beta=\\sqrt{\\omega^2-\\omega_c^2}/c</span> tends to zero too.</p>"
  },
  "MCQ-34": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The axial constant becomes imaginary and the passive branch decays away from excitation. In the changed situation, Yes, through exponentially reduced reactive or tunneling coupling.</p>"
+  "why": "<p>An evanescent field decays over the distance <span class=\"fl-inline\">1/\\alpha</span>. With a section only that long or shorter, substantial field may reach the next interface and excite a propagating output mode. Transmission usually decreases rapidly as the section length increases.</p>"
  },
  "MCQ-35": {
   "answer": "D",
   "page": 23,
-  "why": "<p>One axial phase cycle requires phase change <i>2π</i>. In the changed situation, It becomes very large.</p>"
+  "why": "<p>The axial phase constant tends to zero. Since <span class=\"fl-inline\">\\lambda_g=2\\pi/\\beta</span>, a full cycle of axial phase then takes an increasingly long distance. The transverse pattern still fits the fixed guide width.</p>"
  },
  "MCQ-36": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Axial wave number is smaller than the total free-space wave number. In the changed situation, They approach one another.</p>"
+  "why": "<p>The ratio is <span class=\"fl-inline\">\\lambda_g/\\lambda_0=1/\\sqrt{1-(f_c/f)^2}</span>. As <span class=\"fl-inline\">f_c/f</span> gets small, it approaches one from above. For example at <span class=\"fl-inline\">10f_c</span> the ratio is about <span class=\"fl-inline\">1.005</span>.</p>"
  },
  "MCQ-37": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Axial phase constant is smaller than total vacuum wave number. In the changed situation, No.</p>"
+  "why": "<p>A new message requires a change in the wave. In the ideal guide, a narrow packet has <span class=\"fl-inline\">v_g=d\\omega/d\\beta=c^2/v_{\\rm ph}&lt;c</span>. A sudden signal front is also limited by the local electromagnetic propagation speed.</p>"
  },
  "MCQ-38": {
   "answer": "B",
