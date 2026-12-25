@@ -95,6 +95,10 @@ function inspect(value, where) {
   // Imported arrows can join their left operand, even making a word in neutron decay.
   for (const [, expression] of legacy.matchAll(/<i>(.*?)<\/i>/gs)) {
     const math = expression.replace(/<[^>]*>/g, '');
+    // Check legacy italic runs only. Properly typeset fractions and derivatives
+    // have already been removed with the KaTeX spans above.
+    assert.doesNotMatch(expression, /\(\d+\)\/\(\d+\)|\+·s\b|\(d[A-Za-z]?\)\/\(d[tω]\)/,
+      where + ' flattened fraction, series or derivative');
     // Distinguish products of mechanical units from comma-separated coordinates.
     assert.doesNotMatch(expression, /(?:\d|\))\s+(?:rad,s|kg,m|N,m)\b|\bm<sup>2<\/sup>,s<sup>|^N,m\/\(kg,m/,
       where + ' comma in a unit product');
