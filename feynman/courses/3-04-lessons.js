@@ -464,22 +464,22 @@ Feynman.add('3-04', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find mean photon occupation when ℏ<i>ω=k<sub>B</sub>T</i>.</p><p><b>Plan.</b> Set the dimensionless ratio <i>x=1</i>.</p><p><b>Calculation.</b> <i>n̄=1/(e-1)≈0.582</i>.</p><p><b>Interpretation.</b> Thermal occupation is already below one when photon energy equals thermal energy.</p><p><b>Check.</b> It is positive and decreases as frequency rises.</p><p><b>Next step.</b> At <i>x&lt;&lt;1</i>, occupation approaches <i>1/x</i>.</p>",
+    "body": "<p><b>Problem.</b> Find the mean thermal photon occupation when <span class=\"fl-inline\">\\hbar\\omega=k_BT</span>.</p><p><b>Solution.</b> The dimensionless ratio <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)</span> is one. Use the equilibrium mean for a single mode.</p><span class=\"fl-display\">\\bar n=\\frac{1}{e^x-1}=\\frac{1}{e-1}\\simeq0.582.</span><p>The average can be fractional although each photon-count outcome is an integer.</p><p><b>Check.</b> Doubling <span class=\"fl-inline\">\\omega</span> at fixed temperature gives <span class=\"fl-inline\">1/(e^2-1)\\simeq0.157</span>. At very low frequency <span class=\"fl-inline\">e^x-1\\simeq x</span> and the mean grows as <span class=\"fl-inline\">1/x</span>.</p>",
     "heading": "Worked Example 6 - Planck occupation",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Derive the low-frequency form of <i>u(ω)</i>.</p><p><b>Plan.</b> Expand <i>e<sup>x</sup>-1≈ x</i>.</p><p><b>Calculation.</b> <i>u≈[</i>ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>3</sup>)] [k<sub>B</sub>T/(</i>ℏ<i>ω)]=k<sub>B</sub>Tω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>.</p><p><b>Interpretation.</b> Each mode carries approximately <i>k<sub>B</sub>T</i>, reproducing the classical limit.</p><p><b>Check.</b> Planck's constant cancels in this limit.</p><p><b>Next step.</b> The approximation fails when ℏ<i>ω</i> is not small compared with <i>k<sub>B</sub>T</i>.</p>",
+    "body": "<p><b>Problem.</b> Derive the low-frequency form of the thermal spectral energy density per unit angular frequency.</p><p><b>Solution.</b> Let <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)\\ll1</span>. With <span class=\"fl-inline\">e^x-1=x+O(x^2)</span>, multiply the mode density by the mean thermal energy per mode.</p><span class=\"fl-display\">u(\\omega)=\\frac{\\omega^2}{\\pi^2c^3}\\frac{\\hbar\\omega}{e^x-1}\\simeq\\frac{k_BT\\,\\omega^2}{\\pi^2c^3}.</span><p>The factor <span class=\"fl-inline\">\\hbar</span> cancels, leaving the classical thermal energy <span class=\"fl-inline\">k_BT</span> per mode.</p><p><b>Check.</b> At <span class=\"fl-inline\">x=1</span> the exact energy is only <span class=\"fl-inline\">0.582\\,k_BT</span>. Extending the low-frequency approximation to all frequencies would make the integral of <span class=\"fl-inline\">\\omega^2</span> diverge.</p>",
     "heading": "Worked Example 7 - Low-frequency Planck limit",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Estimate Planck occupation for ℏ<i>ω=10k<sub>B</sub>T</i>.</p><p><b>Plan.</b> Use <i>e<sup>10</sup>&gt;&gt;1</i>.</p><p><b>Calculation.</b> <i>n̄≈ e<sup>−10</sup>≈4.54×10<sup>−5</sup></i>.</p><p><b>Interpretation.</b> Exponential suppression cures the ultraviolet divergence.</p><p><b>Check.</b> The approximation agrees with exact denominator to high accuracy.</p><p><b>Next step.</b> Nonthermal pumping can create high-frequency occupation beyond this equilibrium value.</p>",
+    "body": "<p><b>Problem.</b> Estimate the Planck occupation at <span class=\"fl-inline\">\\hbar\\omega=10k_BT</span> and check the approximation.</p><p><b>Solution.</b> Divide numerator and denominator by <span class=\"fl-inline\">e^{10}</span>. Then</p><span class=\"fl-display\">\\bar n=\\frac{e^{-10}}{1-e^{-10}}\\simeq e^{-10}=4.54\\times10^{-5}.</span><p>The fractional shortfall of the estimate is exactly <span class=\"fl-inline\">e^{-10}</span>, about <span class=\"fl-inline\">0.0045\\%</span>.</p><p><b>Check.</b> This exponential falloff dominates the <span class=\"fl-inline\">\\omega^3</span> factor in the thermal spectrum. A pumped mode can exceed this value because the calculation assumes equilibrium.</p>",
     "heading": "Worked Example 8 - High-frequency suppression",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Temperature falls by factor four at fixed helium mass. How does thermal wavelength change?</p><p><b>Plan.</b> Use <i>λ<sub>th</sub> ∝ T<sup>−1/2</sup></i>.</p><p><b>Calculation.</b> The wavelength doubles and the phase-space density parameter grows by factor eight.</p><p><b>Interpretation.</b> Cooling increases wave-packet overlap and exchange importance.</p><p><b>Check.</b> The degeneracy parameter is dimensionless.</p><p><b>Next step.</b> Density changes must also be included in a real path through phase space.</p>",
+    "body": "<p><b>Problem.</b> Cool a helium sample from <span class=\"fl-inline\">T</span> to <span class=\"fl-inline\">T/4</span> at fixed atomic mass and number density. How do the thermal wavelength and phase-space density change?</p><p><b>Solution.</b> From <span class=\"fl-inline\">\\lambda_{\\rm th}=h/\\sqrt{2\\pi m k_BT}</span> the wavelength scales as <span class=\"fl-inline\">T^{-1/2}</span>. For number density <span class=\"fl-inline\">n</span>,</p><span class=\"fl-display\">\\frac{\\lambda'_{\\rm th}}{\\lambda_{\\rm th}}=2,\\qquad \\frac{n(\\lambda'_{\\rm th})^3}{n\\lambda_{\\rm th}^3}=2^3=8.</span><p>The dimensionless overlap parameter increases eightfold, making exchange more important.</p><p><b>Extension.</b> If the number density also changes, multiply eight by <span class=\"fl-inline\">n'/n</span>. A simultaneous halving of the density gives a net factor of four.</p>",
     "heading": "Worked Example 9 - Thermal helium wavelength scaling",
     "kind": "example"
    },
@@ -551,13 +551,13 @@ Feynman.add('3-04', 'lessons', [
     "body": "<p><b>Question.</b> Why does Planck's spectrum remain finite at high frequency?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Bose thermal occupation decreases exponentially when ℏ<i>ω&gt;&gt; k<sub>B</sub>T</i>.</p>"
+    "answer": "<p><b>Answer.</b> At fixed positive temperature the high-frequency spectral density is proportional to <span class=\"fl-inline\">\\omega^3 e^{-\\hbar\\omega/(k_BT)}</span>. The exponential eventually beats every power, leaving a finite energy integral at the upper end.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Why is helium-4 not simply an ideal condensate?</p>",
+    "body": "<p><b>Question.</b> Why does liquid helium-4 require more than an ideal Bose gas model?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It is strongly interacting, so collective correlations and excitations are essential.</p>"
+    "answer": "<p><b>Answer.</b> The overlap parameter signals when exchange matters. It contains no information about forces between atoms. In a dense liquid those forces correlate the atoms and shape the collective excitations that carry energy and momentum.</p>"
    },
    {
     "body": "<p><b>Question.</b> What does exclusion forbid?</p>",
