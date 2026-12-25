@@ -12,8 +12,8 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Start with <i>i</i>ℏ<i>(d(C)/dt)<sub>n</sub>=E<sub>0</sub>C<sub>n</sub>-A(C<sub>n+1</sub>+C<sub>n-1</sub>)</i>. Add and subtract <i>2AC<sub>n</sub></i>, then use <i>C<sub>n+1</sub>-2C<sub>n</sub>+C<sub>n-1</sub> ≈ b<sup>2</sup>C''(x<sub>n</sub>)</i>. A meaningful continuum kinetic energy requires <i>Ab<sup>2</sup></i> to approach a finite constant, identified as ℏ<i><sup>2</sup>/(2m)</i>. The common term <i>E<sub>0</sub>-2A</i> can be absorbed into the energy zero, leaving the free Schrödinger equation. This is a motivating construction: it fixes the spatial derivative structure but does not derive all nonrelativistic quantum mechanics from a literal microscopic lattice.</p>",
-    "heading": "Derivation"
+    "body": "<p>Let the sites have spacing <span class=\"fl-inline\">b</span> with <span class=\"fl-inline\">x_n=nb</span> and write <span class=\"fl-inline\">C_n=C(x_n,t)</span> for a smooth envelope. The two adjacent hopping elements are both <span class=\"fl-inline\">-A</span>, so the site equation is</p><span class=\"fl-display\">i\\hbar\\dot C_n=E_0 C_n-A(C_{n+1}+C_{n-1}).</span><p>Add and subtract <span class=\"fl-inline\">2AC_n</span> on the right. This isolates a common energy <span class=\"fl-inline\">(E_0-2A)C_n</span> and a second difference. Taylor expansion about <span class=\"fl-inline\">x_n</span> cancels the odd derivatives,</p><span class=\"fl-display\">C_{n+1}-2C_n+C_{n-1}=b^2\\partial_x^2 C+O(b^4).</span><p>For wavelengths long compared with <span class=\"fl-inline\">b</span>, keep <span class=\"fl-inline\">Ab^2</span> finite and identify it with <span class=\"fl-inline\">\\hbar^2/(2m)</span>. Removing the common energy by a phase gives</p><span class=\"fl-display\">i\\hbar\\partial_t\\psi=-\\frac{\\hbar^2}{2m}\\partial_x^2\\psi.</span><p>For a normalized continuum packet <span class=\"fl-inline\">C_n\\simeq\\sqrt b\\,\\psi(x_n)</span> up to that phase. Then <span class=\"fl-inline\">\\sum_n|C_n|^2</span> approaches <span class=\"fl-inline\">\\int|\\psi|^2 dx</span>. This limit explains the second derivative in a continuum model without assuming that free space is a physical array of sites.</p>",
+    "heading": "From neighboring sites to a spatial derivative"
    },
    {
     "body": "<p>The second derivative measures local curvature of amplitude. The factor <i>i</i> makes evolution unitary and wave-like rather than smoothing probabilities as a diffusion equation would. A plane wave has energy proportional to <i>k<sup>2</sup></i> in the long-wave regime.</p>",
@@ -26,6 +26,12 @@ Feynman.add('3-16', 'lessons', [
    {
     "body": "<p>The expansion requires wavelengths much larger than <i>b</i>. A true lattice retains a periodic cosine band; relativistic motion, spin, magnetic fields, and microscopic material structure need additional terms.</p>",
     "heading": "Domain of validity"
+   },
+   {
+    "heading": "Self-check - Where the continuum approximation fails",
+    "kind": "check",
+    "body": "<p>For a component <span class=\"fl-inline\">C_n=e^{iknb}</span>, compare the exact kinetic energy relative to the band bottom with <span class=\"fl-inline\">Ab^2 k^2</span> at <span class=\"fl-inline\">kb=\\pi</span>. Why do they differ?</p>",
+    "answer": "<p>Substitution gives <span class=\"fl-inline\">E-E_{\\min}=2A[1-\\cos(kb)]</span> for <span class=\"fl-inline\">A&gt;0</span>. At <span class=\"fl-inline\">kb=\\pi</span> this equals <span class=\"fl-inline\">4A</span>, while the quadratic approximation gives <span class=\"fl-inline\">\\pi^2 A</span>. The phase changes by half a turn over a single site, so the Taylor truncation valid for <span class=\"fl-inline\">|kb|\\ll1</span> fails.</p>"
    },
    {
     "body": "<p>The continuum equation is not ordinary diffusion with a complex decoration: its imaginary time coefficient preserves norm and permits reversible interference.</p>",
@@ -212,8 +218,8 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The abstract rule <i>i</i>ℏ<i>|(d(ψ)/dt)</i>⟩<i>=H|ψ</i>⟩ gives <i>i</i>ℏ<i>∂<sub>t</sub>ψ(x)=∫ H(x,x')ψ(x')dx'</i>. Locality collapses the potential integral through the delta. For several particles, each kinetic operator differentiates its own coordinate and an interaction such as <i>V(</i> <b><i>r</i></b><i><sub>1</sub>-</i> <b><i>r</i></b><i><sub>2</sub>)</i> prevents generic factorization. The single complex function lives on configuration space, not as separate waves assigned independently to ordinary three-space.</p>",
-    "heading": "Derivation"
+    "body": "<p>Project <span class=\"fl-inline\">i\\hbar|\\dot\\psi\\rangle=H|\\psi\\rangle</span> onto <span class=\"fl-inline\">\\langle x|</span> and insert the position identity on the right. With <span class=\"fl-inline\">H(x,x')=\\langle x|H|x'\\rangle</span>,</p><span class=\"fl-display\">i\\hbar\\partial_t\\psi(x,t)=\\int H(x,x')\\psi(x',t)\\,dx'.</span><p>A local potential has kernel <span class=\"fl-inline\">V(x)\\delta(x-x')</span>, so it multiplies <span class=\"fl-inline\">\\psi(x,t)</span> by <span class=\"fl-inline\">V(x)</span>. For the kinetic term the second derivative acts on the position argument of the delta function. Carry it outside the integral to obtain <span class=\"fl-inline\">-(\\hbar^2/2m)\\partial_x^2\\psi</span>.</p><p>For two particles, each kinetic operator differentiates its own coordinate. A potential <span class=\"fl-inline\">V(\\mathbf r_1-\\mathbf r_2)</span> generally couples the coordinates. The joint amplitude <span class=\"fl-inline\">\\psi(\\mathbf r_1,\\mathbf r_2,t)</span> then lives on configuration space and in general cannot be written as a product of independent one-particle waves.</p>",
+    "heading": "Representing the Hamiltonian in position space"
    },
    {
     "body": "<p>The equation evolves amplitudes linearly and preserves inner products when <i>H</i> is Hermitian. Entanglement appears naturally when the configuration-space amplitude cannot be written as a product.</p>",
