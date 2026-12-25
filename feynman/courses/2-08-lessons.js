@@ -73,7 +73,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Fixed voltage and the source ledger"
    },
    {
-    "body": "<p><b>Problem.</b> At fixed <i>V</i>, capacitance increases by <i>Δ C</i>. Compare capacitor-energy increase, source work, and mechanical work.</p><p><b>Solution.</b> The capacitor gains <i>Δ U=V<sup>2</sup>Δ C/2</i>. The source supplies <i>VΔ Q=V<sup>2</sup>Δ C</i>. The remaining half becomes mechanical work by the electric force; external quasistatic work has the opposite sign.</p><p><b>Interpretation and check.</b> The source ledger resolves the apparent force reversal.</p>",
+    "body": "<p><b>Problem.</b> A source holds a capacitor at fixed voltage <span class=\"fl-inline\">V</span> as a mechanical displacement increases its capacitance by <span class=\"fl-inline\">\\Delta C</span>. Compare the changes in stored energy, work from the source and mechanical work.</p><p><b>Solution.</b> The source delivers extra charge <span class=\"fl-inline\">\\Delta Q=V\\Delta C</span>. Every coulomb arrives at the fixed voltage, so the source does work <span class=\"fl-inline\">V\\Delta Q=V^2\\Delta C</span>. Meanwhile the field energy <span class=\"fl-inline\">CV^2/2</span> rises by only <span class=\"fl-inline\">V^2\\Delta C/2</span>.</p><span class=\"fl-display\">W_{\\rm electric}=V\\Delta Q-\\Delta U_{\\rm field}=\\tfrac12 V^2\\Delta C.</span><p>The electric force does positive work in the direction of increasing capacitance. For quasistatic motion without losses an external restraining agent does equal negative work. Counting the stored energy alone would miss the energy supplied as charge enters.</p>",
     "heading": "Worked Example 6 - Fixed-voltage source work",
     "kind": "example"
    },
@@ -82,7 +82,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Electrostatic pressure on a conductor"
    },
    {
-    "body": "<p><b>Problem.</b> A conductor surface has outside field <i>3.0×10<sup>6</sup> V m<sup>−1</sup></i>. Find vacuum electrostatic pressure.</p><p><b>Solution.</b> Use <i>p=ε<sub>0</sub>E<sup>2</sup>/2</i>, giving about <i>39.8 Pa</i>.</p><p><b>Interpretation and check.</b> Large field need not imply large macroscopic pressure because vacuum permittivity is small.</p>",
+    "body": "<p><b>Problem.</b> A conductor in vacuum has an electric field of <span class=\"fl-inline\">3.0\\times10^6\\,\\mathrm{V/m}</span> immediately outside its surface. Find the electrostatic pressure.</p><p><b>Solution.</b> The local surface charge is <span class=\"fl-inline\">\\sigma=\\epsilon_0 E_n</span>. The force on that surface element comes from the other charges. Their field at the element is the average of the limiting fields just outside and just inside, <span class=\"fl-inline\">E_n/2</span>, because the interior field is zero.</p><span class=\"fl-display\">p=\\sigma\\frac{E_n}{2}=\\frac{\\epsilon_0 E_n^2}{2}\\simeq39.8\\,\\mathrm{Pa}.</span><p>The pressure acts outward for either sign of charge. The factor of one half removes the element’s own field. Even this large field produces only tens of newtons per square metre.</p>",
     "heading": "Worked Example 7 - Electrostatic pressure",
     "kind": "example"
    },
@@ -107,7 +107,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Ionic binding and the Madelung sum"
    },
    {
-    "body": "<p><b>Problem.</b> For <i>e<sup>2</sup>/(4πε<sub>0</sub>a)=5.12 eV</i> and <i>α=1.7476</i>, estimate Coulomb energy per ion pair.</p><p><b>Solution.</b> The energy is <i>-α(5.12) eV≈-8.95 eV</i>.</p><p><b>Interpretation and check.</b> Corrections from short-range repulsion and vibration reduce the magnitude of dissociation energy.</p>",
+    "body": "<p><b>Problem.</b> In an ionic crystal let <span class=\"fl-inline\">e^2/(4\\pi\\epsilon_0a)=5.12\\,\\mathrm{eV}</span> and the Madelung constant be <span class=\"fl-inline\">\\alpha=1.7476</span>. Estimate the Coulomb energy per ion pair relative to separated ions.</p><p><b>Solution.</b> For one reference ion, summing its interactions with the other ions gives <span class=\"fl-inline\">-\\alpha e^2/(4\\pi\\epsilon_0a)</span>. Summing over the two ions of a formula unit and dividing by two to avoid double counting leaves precisely one such factor per pair.</p><span class=\"fl-display\">U_{\\rm pair}=-1.7476(5.12\\,\\mathrm{eV})\\simeq-8.95\\,\\mathrm{eV}.</span><p>Electrostatic attraction lowers the energy. Short-range repulsion raises it at close separation. Vibrational energy also enters a comparison with measured dissociation energies, so this estimate describes the Coulomb part alone.</p>",
     "heading": "Worked Example 8 - Madelung estimate",
     "kind": "example"
    },
@@ -140,7 +140,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Coulomb energy of a finite nucleus"
    },
    {
-    "body": "<p><b>Problem.</b> Compare <i>Z<sup>2</sup></i> with <i>Z(Z-1)</i> for <i>Z=6</i>.</p><p><b>Solution.</b> The continuum factor is <i>36</i>, while distinct-pair counting gives <i>30</i>, a ratio <i>5/6</i>.</p><p><b>Interpretation and check.</b> Self-pair removal is a substantial correction for a light nucleus.</p>",
+    "body": "<p><b>Problem.</b> A continuum estimate of nuclear Coulomb energy contains <span class=\"fl-inline\">Z^2</span>. Compare it with the distinct-proton factor <span class=\"fl-inline\">Z(Z-1)</span> for <span class=\"fl-inline\">Z=6</span>.</p><p><b>Solution.</b> With six choices for the first proton and five other protons for the second, the number of ordered pairs is <span class=\"fl-inline\">6\\times5=30</span>. There are 15 unordered pairs. Allowing a proton to pair with itself would add six spurious terms to the ordered count.</p><span class=\"fl-display\">\\frac{Z(Z-1)}{Z^2}=\\frac{30}{36}=\\frac56.</span><p>The same ratio holds if both counts are halved. Removing self-pairs reduces this estimate by one sixth, a substantial correction in a light nucleus. The fractional correction <span class=\"fl-inline\">1/Z</span> shrinks for large <span class=\"fl-inline\">Z</span>.</p>",
     "heading": "Worked Example 9 - Finite proton count",
     "kind": "example"
    },
@@ -149,7 +149,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Nuclear radius and density scaling"
    },
    {
-    "body": "<p><b>Problem.</b> Find the radius ratio for mass numbers <i>A=64</i> and <i>A=8</i>.</p><p><b>Solution.</b> The ratio is <i>(64/8)<sup>1/3</sup>=8<sup>1/3</sup>=2</i>.</p><p><b>Interpretation and check.</b> An eightfold nucleon count doubles radius because density is approximately constant.</p>",
+    "body": "<p><b>Problem.</b> Compare the nuclear radii for mass numbers <span class=\"fl-inline\">A=64</span> and <span class=\"fl-inline\">A=8</span> in the constant-density model.</p><p><b>Solution.</b> At fixed nucleon density the volume is proportional to the mass number. Since spherical volume grows with the cube of radius, the common factors cancel in the ratio.</p><span class=\"fl-display\">\\left(\\frac{R_{64}}{R_8}\\right)^3=\\frac{64}{8}=8,\\qquad \\frac{R_{64}}{R_8}=2.</span><p>An eightfold increase in particle count doubles the radius. The argument uses an average density and roughly spherical shapes, so it gives a scale for comparing nuclei.</p>",
     "heading": "Worked Example 10 - Nuclear radius scaling",
     "kind": "example"
    },
