@@ -315,7 +315,7 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Conservation of tangential wave number at a uniform stationary plane separates two transparent isotropic media. Which relation between the incident and transmitted angles follows?</p>",
+   "prompt": "<p>A stationary plane separates two transparent isotropic media and conserves tangential wave number. Which relation between the incident and transmitted angles follows?</p>",
    "choices": [
     "Equality of the two normal wave-number components.",
     "Snell's law.",
@@ -535,7 +535,7 @@ Feynman.add('2-33', 'practice', {
    "choices": [
     "From the lower-index side at an angle close to grazing.",
     "From either medium provided the two indices are unequal.",
-    "From the side with the smaller angle of refraction at fixed tangential wave number.",
+    "From either side if the incident polarization is purely p.",
     "From the higher-index medium."
    ],
    "section": "6"
@@ -604,37 +604,43 @@ Feynman.add('2-33', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Phase matching at a plane",
-   "prompt": "<p>Three monochromatic waves meet at a stationary uniform interface.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>An incident wave and its reflected and transmitted waves meet at a stationary, uniform, linear interface <span class=\"fl-inline\">z=0</span>. The wave phases are <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r-\\omega t</span>.</p><p><b>(a) (3 points)</b> Write the phase dependence that remains on the interface.</p><p><b>(b) (3 points)</b> Use the boundary conditions at all positions and times to determine which quantities are common.</p><p><b>(c) (3 points)</b> How are the normal wave numbers and their signs fixed?</p><p><b>(d) (3 points)</b> If the surface is made periodic in <span class=\"fl-inline\">x</span> with period <span class=\"fl-inline\">d</span>, how can tangential matching change?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Reflection and Snell laws",
-   "prompt": "<p>Two real isotropic indexes meet at a flat interface.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>Two transparent isotropic media of indices <span class=\"fl-inline\">n_1,n_2</span> meet at <span class=\"fl-inline\">z=0</span>. A wave arrives from <span class=\"fl-inline\">z&lt;0</span> at angle <span class=\"fl-inline\">\\theta_i</span> to the normal.</p><p><b>(a) (3 points)</b> Resolve the incident wave number into tangential and normal components.</p><p><b>(b) (3 points)</b> Derive the reflection law and Snell's law.</p><p><b>(c) (3 points)</b> Calculate both outgoing angles for <span class=\"fl-inline\">n_1=1</span>, <span class=\"fl-inline\">n_2=1.50</span> and <span class=\"fl-inline\">\\theta_i=30^\\circ</span>.</p><p><b>(d) (3 points)</b> Replace the second index with a complex value. How should the transmitted wave be constructed?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Plane-wave magnetic field",
-   "prompt": "<p>A phasor electric field and wave vector are specified in dense isotropic matter.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>A plane wave in a transparent nonmagnetic medium has <span class=\"fl-inline\">\\mathbf k=(n\\omega/c)\\hat{\\mathbf z}</span> and electric phasor <span class=\"fl-inline\">\\mathbf E=E_0\\hat{\\mathbf x}</span>. Use the phase <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r-\\omega t</span>.</p><p><b>(a) (3 points)</b> Apply the phasor form of Faraday's law.</p><p><b>(b) (3 points)</b> Calculate the magnetic field and check transversality.</p><p><b>(c) (3 points)</b> Why is this relation needed to match waves at an interface?</p><p><b>(d) (3 points)</b> Reverse the propagation direction with the same electric phasor. What changes?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Tangential electric boundary",
-   "prompt": "<p>A small rectangular loop straddles an ordinary interface.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>A thin rectangular loop straddles an interface. Its long edges have length <span class=\"fl-inline\">\\ell</span> along a tangent <span class=\"fl-inline\">\\mathbf s</span>. Its height <span class=\"fl-inline\">h</span> is parallel to the normal <span class=\"fl-inline\">\\mathbf n</span> from medium 1 to 2.</p><p><b>(a) (3 points)</b> Apply Faraday's integral law.</p><p><b>(b) (3 points)</b> Take the shrinking-height limit for bounded fields and flux derivative, then state the vector jump condition.</p><p><b>(c) (3 points)</b> What does this imply for the normal electric component?</p><p><b>(d) (3 points)</b> Introduce a hypothetical magnetic sheet current <span class=\"fl-inline\">\\mathbf K_m</span> with generalized law <span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B-\\mathbf J_m</span>. What changes?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Normal displacement boundary",
-   "prompt": "<p>A pillbox crosses an interface carrying possible free surface charge.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>A thin pillbox crosses a boundary carrying free surface charge <span class=\"fl-inline\">\\sigma_f</span>. Take <span class=\"fl-inline\">\\mathbf n</span> from medium 1 to medium 2.</p><p><b>(a) (3 points)</b> Apply Gauss's law for <span class=\"fl-inline\">\\mathbf D</span> and identify the contributions from each face.</p><p><b>(b) (3 points)</b> Derive the displacement jump.</p><p><b>(c) (3 points)</b> For <span class=\"fl-inline\">\\sigma_f=0</span> and <span class=\"fl-inline\">\\epsilon_2=2\\epsilon_1</span>, compare normal electric fields in isotropic linear media.</p><p><b>(d) (3 points)</b> Express the general jump in terms of <span class=\"fl-inline\">\\mathbf E</span> and total surface charge.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Magnetic boundary conditions",
-   "prompt": "<p>Two media have different permeabilities and a possible free sheet current.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>Two isotropic media have permeabilities <span class=\"fl-inline\">\\mu_1,\\mu_2</span> and may have a free surface current <span class=\"fl-inline\">\\mathbf K_f</span>. The unit normal points from 1 to 2.</p><p><b>(a) (3 points)</b> Use a pillbox to derive the normal magnetic condition.</p><p><b>(b) (3 points)</b> Use an infinitesimal loop to derive the tangential condition.</p><p><b>(c) (3 points)</b> At zero free sheet current, relate the tangential magnetic inductions and state when continuity is guaranteed.</p><p><b>(d) (3 points)</b> Specialize to a bare nonmagnetic optical interface.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
