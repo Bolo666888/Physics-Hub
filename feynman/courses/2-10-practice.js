@@ -243,90 +243,98 @@ Feynman.add('2-10', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What bound volume charge is associated with polarization?</p>",
+   "prompt": "<p>For a smoothly varying polarization field <span class=\"fl-inline\">\\mathbf P</span>, what bound volume charge density is present?</p>",
    "choices": [
-    "<i>ρ<sub>b</sub>=+</i> ∇ <i>·</i> <b><i>P</i></b>",
-    "<i>ρ<sub>b</sub>=</i> ∇ <i>×</i> <b><i>P</i></b>",
-    "<i>ρ<sub>b</sub>=-</i> ∇ <i>·</i> <b><i>P</i></b>",
-    "<i>ρ<sub>b</sub>=|</i> <b><i>P</i></b> <i>|<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\rho_b=+\\nabla\\cdot\\mathbf P</span>",
+    "<span class=\"fl-inline\">\\rho_b=\\nabla\\times\\mathbf P</span>",
+    "<span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span>",
+    "<span class=\"fl-inline\">\\rho_b=|\\mathbf P|^2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>A student analyzing bound volume charge claims: '<i>ρ<sub>b</sub>=+</i> ∇ <i>·</i> <b><i>P</i></b>' Which assessment is most precise?</p>",
+   "prompt": "<p>In a slab <span class=\"fl-inline\">0&lt;x&lt;L</span> the polarization is <span class=\"fl-inline\">\\mathbf P=P_0(1-x/L)\\hat{\\mathbf x}</span>. What is the bound volume charge density away from the faces?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because spatial loss of outward polarization corresponds to uncompensated bound charge with the negative divergence sign",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">-P_0/L</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">+P_0/L</span>",
+    "<span class=\"fl-inline\">+P_0x/L^2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>What is bound surface charge on a dielectric with outward normal <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>?</p>",
+   "prompt": "<p>A polarized body ends at vacuum. What is the bound surface charge density on a patch with normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span> pointing out of the body?</p>",
    "choices": [
-    "<i>σ<sub>b</sub>=</i> <b><i>P</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>",
-    "<i>σ<sub>b</sub>=-|</i> <b><i>P</i></b> <i>|</i> always",
-    "<i>σ<sub>b</sub>=</i> <b><i>P</i></b> <i>×</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>",
-    "<i>σ<sub>b</sub>=ε<sub>0</sub>|</i> <b><i>E</i></b> <i>|</i> for every interface"
-   ]
+    "<span class=\"fl-inline\">\\sigma_b=\\mathbf P\\cdot\\hat{\\mathbf n}</span>",
+    "<span class=\"fl-inline\">\\sigma_b=-|\\mathbf P|</span> always",
+    "<span class=\"fl-inline\">\\sigma_b=\\mathbf P\\times\\hat{\\mathbf n}</span>",
+    "<span class=\"fl-inline\">\\sigma_b=\\epsilon_0|\\mathbf E|</span> at every boundary"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>A student analyzing bound surface charge claims: '<i>σ<sub>b</sub>=-|</i> <b><i>P</i></b> <i>|</i> always' Which assessment is most precise?</p>",
+   "prompt": "<p>The polarization of a solid makes an angle of <span class=\"fl-inline\">60^\\circ</span> with the outward normal of a face exposed to vacuum. For magnitude <span class=\"fl-inline\">P</span>, find the signed bound surface density there.</p>",
    "choices": [
-    "The claim fails because only the outward normal polarization component leaves an uncanceled end of the microscopic dipole array",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">P/2</span>",
+    "<span class=\"fl-inline\">-P</span>",
+    "<span class=\"fl-inline\">-P/2</span>",
+    "<span class=\"fl-inline\">\\sqrt3P/2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>What is <i>ρ<sub>b</sub></i> inside a uniformly polarized homogeneous region?</p>",
+   "prompt": "<p>What is the bound volume charge density strictly inside a uniformly polarized homogeneous region?</p>",
    "choices": [
-    "A constant equal to <i>|</i> <b><i>P</i></b> <i>|</i>.",
+    "A constant equal to <span class=\"fl-inline\">|\\mathbf P|</span>",
     "Infinite everywhere.",
     "Equal to free charge density.",
     "Zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A student analyzing uniform polarization bulk claims: 'A constant equal to <i>|</i> <b><i>P</i></b> <i>|</i>.' Which assessment is most precise?</p>",
+   "prompt": "<p>A rectangular dielectric block with top and bottom area <span class=\"fl-inline\">A</span> has constant polarization <span class=\"fl-inline\">P\\hat{\\mathbf z}</span> and vacuum outside. What are its bulk bound charge and its top and bottom bound charges, in that order?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because uniform polarization has zero divergence even though its terminating surface may carry bound charge",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">PA,\\ 0,\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ PA,\\ -PA</span>",
+    "<span class=\"fl-inline\">0,\\ -PA,\\ PA</span>",
+    "<span class=\"fl-inline\">0,\\ PA,\\ PA</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>A cylinder is uniformly polarized along its axis. Where is bound surface charge largest?</p>",
+   "prompt": "<p>A finite cylinder in vacuum is uniformly polarized along its axis. Where is the magnitude of the bound surface charge density largest, away from the rim?</p>",
    "choices": [
     "On its end faces with opposite signs.",
     "Only on the curved side.",
     "Uniformly throughout its volume.",
     "Nowhere because uniform polarization has no effects."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>A student analyzing polarized cylinder ends claims: 'Only on the curved side.' Which assessment is most precise?</p>",
+   "prompt": "<p>A cylinder of length <span class=\"fl-inline\">L</span> and radius <span class=\"fl-inline\">R</span> has uniform polarization <span class=\"fl-inline\">P\\hat{\\mathbf z}</span> along its axis. What is the total bound charge on the curved side and on the upper end, respectively?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because the end normals have nonzero projection on <b><i>P</i></b>, whereas the side normal is perpendicular",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">2\\pi RLP,\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ -\\pi R^2P</span>",
+    "<span class=\"fl-inline\">0,\\ +\\pi R^2P</span>",
+    "<span class=\"fl-inline\">\\pi R^2P,\\ \\pi R^2P</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -337,18 +345,20 @@ Feynman.add('2-10', 'practice', {
     "Zero when volume and surface contributions are both included.",
     "Always equal to its free charge.",
     "Undefined because bound charge is not real."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>A student analyzing net bound charge claims: 'Always positive.' Which assessment is most precise?</p>",
+   "prompt": "<p>A dielectric slab of area <span class=\"fl-inline\">A</span> has <span class=\"fl-inline\">\\mathbf P=P_0(z/L)\\hat{\\mathbf z}</span> for <span class=\"fl-inline\">0&lt;z&lt;L</span> and zero outside. What total bound charge is present after counting the bulk and all faces?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because the divergence theorem makes the surface integral of <b><i>P</i></b> cancel the volume integral of <i>-</i> ∇ <i>·</i> <b><i>P</i></b>"
-   ]
+    "<span class=\"fl-inline\">P_0 A</span>",
+    "<span class=\"fl-inline\">-P_0A</span>",
+    "<span class=\"fl-inline\">2P_0A</span>",
+    "<span class=\"fl-inline\">0</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",

@@ -102,52 +102,52 @@ Feynman.add('2-10', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Spatial loss of outward polarization corresponds to uncompensated bound charge with the negative divergence sign.</p>"
+  "why": "<p>A volume element with more dipole moment directed out of it than into it has an uncompensated negative end of the dipole distribution inside. The total bound charge in a volume away from interfaces is <span class=\"fl-inline\">-\\oint\\mathbf P\\cdot d\\mathbf a</span>. Applying the divergence theorem gives <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span>.</p>"
  },
  "MCQ-22": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The stated claim substitutes '<i>ρ<sub>b</sub>=+</i> ∇ <i>·</i> <b><i>P</i></b>' for the valid conclusion '<i>ρ<sub>b</sub>=-</i> ∇ <i>·</i> <b><i>P</i></b>.' spatial loss of outward polarization corresponds to uncompensated bound charge with the negative divergence sign.</p>"
+  "why": "<p>Only the <span class=\"fl-inline\">x</span> component varies, so <span class=\"fl-inline\">\\nabla\\cdot\\mathbf P=dP_x/dx=-P_0/L</span>. The leading minus sign in the bound-charge law makes the bulk density positive. Its units are charge per area divided by length.</p>"
  },
  "MCQ-23": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Only the outward normal polarization component leaves an uncanceled end of the microscopic dipole array.</p>"
+  "why": "<p>At the boundary with vacuum, the component of the polarization along the outward normal counts the uncovered ends of dipoles per unit area. Reversing the polarization reverses the bound charge. Purely tangential polarization gives zero surface density.</p>"
  },
  "MCQ-24": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The stated claim substitutes '<i>σ<sub>b</sub>=-|</i> <b><i>P</i></b> <i>|</i> always' for the valid conclusion '<i>σ<sub>b</sub>=</i> <b><i>P</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.' only the outward normal polarization component leaves an uncanceled end of the microscopic dipole array.</p>"
+  "why": "<p>The projection is <span class=\"fl-inline\">\\sigma_b=P\\cos\\theta</span>. Here <span class=\"fl-inline\">\\cos60^\\circ=1/2</span>, so the patch carries positive charge of density <span class=\"fl-inline\">P/2</span>. An opposite face with reversed normal would have density <span class=\"fl-inline\">-P/2</span>.</p>"
  },
  "MCQ-25": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Uniform polarization has zero divergence even though its terminating surface may carry bound charge.</p>"
+  "why": "<p>Every component of a uniform <span class=\"fl-inline\">\\mathbf P</span> is constant, so all derivatives in <span class=\"fl-inline\">-\\nabla\\cdot\\mathbf P</span> vanish. This accounts for the bulk alone. At a boundary where the polarization ends, a nonzero normal component can still give surface charge.</p>"
  },
  "MCQ-26": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The stated claim substitutes 'A constant equal to <i>|</i> <b><i>P</i></b> <i>|</i>.' for the valid conclusion 'Zero..' uniform polarization has zero divergence even though its terminating surface may carry bound charge.</p>"
+  "why": "<p>With <span class=\"fl-inline\">\\mathbf P</span> uniform there is no bulk charge. The normal is <span class=\"fl-inline\">+\\hat{\\mathbf z}</span> on top and <span class=\"fl-inline\">-\\hat{\\mathbf z}</span> on the bottom. Each surface charge is <span class=\"fl-inline\">\\mathbf P\\cdot\\hat{\\mathbf n}</span> times <span class=\"fl-inline\">A</span>, giving opposite signs. The sides carry zero.</p>"
  },
  "MCQ-27": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The end normals have nonzero projection on <b><i>P</i></b>, whereas the side normal is perpendicular.</p>"
+  "why": "<p>The curved side has a radial normal perpendicular to the axial polarization. Its bound surface density vanishes. The two flat faces have normals along and opposite to the polarization, giving <span class=\"fl-inline\">\\sigma_b=+P</span> and <span class=\"fl-inline\">-P</span>. Their magnitudes are equal.</p>"
  },
  "MCQ-28": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The stated claim substitutes 'Only on the curved side.' for the valid conclusion 'On its end faces with opposite signs..' the end normals have nonzero projection on <b><i>P</i></b>, whereas the side normal is perpendicular.</p>"
+  "why": "<p>The uniformly polarized cylinder has no bulk charge. The outward normal on the curved side is perpendicular to <span class=\"fl-inline\">\\mathbf P</span> at every point, so the side contributes zero. Only the two flat ends contribute, with equal areas and opposite signs.</p>"
  },
  "MCQ-29": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The divergence theorem makes the surface integral of <b><i>P</i></b> cancel the volume integral of <i>-</i> ∇ <i>·</i> <b><i>P</i></b>.</p>"
+  "why": "<p>Apply the divergence theorem to all the material in the body. The bound charge in its volume cancels that on the terminating surface.</p><span class=\"fl-display\">Q_b=-\\int_V\\nabla\\cdot\\mathbf P\\,dV+\\oint_S\\mathbf P\\cdot d\\mathbf a=0.</span><p>Each contribution can be nonzero. This identity accounts for charge redistributed through polarization, regardless of any free charge.</p>"
  },
  "MCQ-30": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The stated claim substitutes 'Always positive.' for the valid conclusion 'Zero when volume and surface contributions are both included..' the divergence theorem makes the surface integral of <b><i>P</i></b> cancel the volume integral of <i>-</i> ∇ <i>·</i> <b><i>P</i></b>.</p>"
+  "why": "<p>The increasing polarization gives <span class=\"fl-inline\">\\rho_b=-P_0/L</span> in the volume <span class=\"fl-inline\">AL</span>, hence <span class=\"fl-inline\">Q_{\\rm bulk}=-P_0A</span>. At <span class=\"fl-inline\">z=0</span> the polarization vanishes. At <span class=\"fl-inline\">z=L</span> its outward component is <span class=\"fl-inline\">P_0</span>, so the faces carry <span class=\"fl-inline\">+P_0A</span> altogether. The sum vanishes.</p>"
  },
  "MCQ-31": {
   "answer": "C",
