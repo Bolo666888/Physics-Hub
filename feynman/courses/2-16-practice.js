@@ -417,7 +417,8 @@ Feynman.add('2-16', 'practice', {
     "Eddy currents decay and magnetic flux penetrates toward equilibrium.",
     "Drag remains nonzero forever at zero motion with no changing field.",
     "The conductor becomes an insulator."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
@@ -428,7 +429,8 @@ Feynman.add('2-16', 'practice', {
     "<i>360<sup>°</sup></i>",
     "<i>180<sup>°</sup></i>",
     "<i>120<sup>°</sup></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
@@ -439,7 +441,8 @@ Feynman.add('2-16', 'practice', {
     "Swap any two phase connections.",
     "Add the same phase angle to every phase.",
     "Open every phase permanently."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
@@ -450,7 +453,8 @@ Feynman.add('2-16', 'practice', {
     "The mechanical rotation speed of the stator magnetic field.",
     "Always the rotor speed of an induction motor.",
     "The speed of electrons in copper."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
@@ -461,18 +465,20 @@ Feynman.add('2-16', 'practice', {
     "Slip makes the stator field stationary.",
     "Relative motion is required to induce rotor current and torque.",
     "Slip supplies energy without the stator."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>Which formula defines motoring slip?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">\\omega_s</span> denote synchronous field speed and <span class=\"fl-inline\">\\omega_r</span> rotor speed. Which expression defines motoring slip?</p>",
    "choices": [
-    "<i>ω<sub>s</sub>+ω<sub>r</sub></i>",
-    "<i>ω<sub>r</sub>/ω<sub>s</sub></i>",
-    "<i>ω<sub>s</sub>/(ω<sub>s</sub>-ω<sub>r</sub>)</i>",
-    "<i>(ω<sub>s</sub>-ω<sub>r</sub>)/ω<sub>s</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\omega_s+\\omega_r</span>",
+    "<span class=\"fl-inline\">\\omega_r/\\omega_s</span>",
+    "<span class=\"fl-inline\">\\omega_s/(\\omega_s-\\omega_r)</span>",
+    "<span class=\"fl-inline\">(\\omega_s-\\omega_r)/\\omega_s</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
@@ -483,7 +489,8 @@ Feynman.add('2-16', 'practice', {
     "Perfectly simultaneous flux everywhere.",
     "A permanent dc battery inside the rotor.",
     "A phase-delayed flux in the shaded region creates a sweeping field pattern."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
@@ -494,7 +501,8 @@ Feynman.add('2-16', 'practice', {
     "It uses no magnetic field.",
     "It has no material resistance anywhere.",
     "It transforms voltage with zero current."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
@@ -505,7 +513,8 @@ Feynman.add('2-16', 'practice', {
     "Useful output power divided by input power.",
     "Input power divided by loss only.",
     "Resistance divided by voltage."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",

@@ -342,91 +342,91 @@ Feynman.add('2-16', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Finite resistance dissipates current energy, so screening is not permanent.</p>",
+  "why": "<p>Once relative motion stops, the external flux is constant. A resistive current path with inductance <span class=\"fl-inline\">L</span> then has a free decay</p><span class=\"fl-display\">I(t)=I(0)e^{-Rt/L}.</span><p>Induced fields weaken as energy is dissipated, allowing the applied field to penetrate. A bulk conductor can have several decay times.</p>",
   "other": {
-   "A": "<p>That is the zero-resistance ideal limit. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Ordinary resistive eddy emf disappears after the transient. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Its electrical material type does not switch merely because motion stops. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>That is the zero-resistance ideal limit.</p>",
+   "C": "<p>Ordinary resistive eddy emf disappears after the transient.</p>",
+   "D": "<p>Its electrical material type does not switch merely because motion stops.</p>"
   }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Three equal phases divide a full <i>360<sup>°</sup></i> cycle evenly.</p>",
+  "why": "<p>In a balanced set, the three equal-amplitude sinusoidal currents are evenly spaced in electrical phase. One cycle divided by three gives <span class=\"fl-inline\">360^\\circ/3=120^\\circ</span>, or <span class=\"fl-inline\">2\\pi/3</span> radians. The instantaneous sum vanishes because their three phase vectors form a closed triangle.</p>",
   "other": {
-   "A": "<p>That corresponds to quarter-cycle separation, not three equal phases. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>That places all phases together. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>That makes only two opposite phases. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>That corresponds to quarter-cycle separation, not three equal phases.</p>",
+   "B": "<p>That places all phases together.</p>",
+   "C": "<p>That makes only two opposite phases.</p>"
   }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 20,
-  "why": "<p>This reverses the phase sequence and therefore the rotating field.</p>",
+  "why": "<p>For three windings spaced by <span class=\"fl-inline\">120^\\circ</span> electrically, the order in which their currents peak determines the sense of rotation. Exchanging any two phases reverses that order. Algebraically the resulting field angle changes from <span class=\"fl-inline\">\\omega t+\\theta_0</span> to <span class=\"fl-inline\">-\\omega t+\\theta_1</span>, with a possible change of initial angle.</p>",
   "other": {
-   "A": "<p>That changes magnitude, not sequence. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>A common time shift does not reverse ordering. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>That removes the field rather than reverses it. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>That changes magnitude, not sequence.</p>",
+   "C": "<p>A common time shift does not reverse ordering.</p>",
+   "D": "<p>That removes the field rather than reverses it.</p>"
   }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 21,
-  "why": "<p>It is fixed by electrical frequency and pole count.</p>",
+  "why": "<p>A field with <span class=\"fl-inline\">p</span> pole pairs advances one mechanical revolution in <span class=\"fl-inline\">p</span> electrical cycles. For frequency <span class=\"fl-inline\">f</span> in hertz, the synchronous speed in revolutions per minute is</p><span class=\"fl-display\">n_s=\\frac{60f}{p}=\\frac{120f}{P},</span><p>where <span class=\"fl-inline\">P=2p</span> is the total pole count. A four-pole machine at <span class=\"fl-inline\">60\\,\\mathrm{Hz}</span> has <span class=\"fl-inline\">n_s=1800\\,\\mathrm{rpm}</span>.</p>",
   "other": {
-   "A": "<p>Speed and voltage are different quantities. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>An induction rotor ordinarily runs below it under motoring load. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Carrier drift is unrelated to field rotation speed. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Speed and voltage are different quantities.</p>",
+   "C": "<p>An induction rotor ordinarily runs below it under motoring load.</p>",
+   "D": "<p>Carrier drift is unrelated to field rotation speed.</p>"
   }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 21,
-  "why": "<p>At exact synchronism, the simplest rotor sees no changing flux.</p>",
+  "why": "<p>At exact synchronism the fundamental field pattern is stationary in the rotor frame. In the ideal induction model it induces no sustained rotor current or torque. A loaded motor runs slightly slower, making the rotor see a changing flux at frequency <span class=\"fl-inline\">sf</span>, with slip <span class=\"fl-inline\">s&gt;0</span>.</p>",
   "other": {
-   "A": "<p>Slip creates rather than eliminates induction. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>The stator field still rotates synchronously. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Input energy comes from the electrical supply. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Slip creates rather than eliminates induction.</p>",
+   "B": "<p>The stator field still rotates synchronously.</p>",
+   "D": "<p>Input energy comes from the electrical supply.</p>"
   }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 22,
-  "why": "<p>It is rotor lag divided by synchronous field speed.</p>",
+  "why": "<p>The difference <span class=\"fl-inline\">\\omega_s-\\omega_r</span> measures how fast the rotating field passes the rotor. Divide by the synchronous speed to obtain a dimensionless fractional lag.</p><span class=\"fl-display\">s=\\frac{\\omega_s-\\omega_r}{\\omega_s}.</span><p>At standstill <span class=\"fl-inline\">s=1</span> and at synchronism <span class=\"fl-inline\">s=0</span>. For a rotor at <span class=\"fl-inline\">1746\\,\\mathrm{rpm}</span> in an <span class=\"fl-inline\">1800\\,\\mathrm{rpm}</span> field, <span class=\"fl-inline\">s=0.03</span>.</p>",
   "other": {
-   "A": "<p>This has speed units and is not dimensionless. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>This is a speed ratio, not fractional lag. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>This is the reciprocal of slip and diverges near synchronism. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>This has speed units and is not dimensionless.</p>",
+   "B": "<p>This is a speed ratio, not fractional lag.</p>",
+   "C": "<p>This is the reciprocal of slip and diverges near synchronism.</p>"
   }
  },
  "MCQ-41": {
   "answer": "D",
   "page": 22,
-  "why": "<p>The conducting shading loop delays part of the pole flux.</p>",
+  "why": "<p>The changing pole flux induces a current in the shorted shading loop. Its field delays the flux in that part of the pole. The unshaded region reaches its peak first and the shaded region later, producing a sweep across the pole and a preferred starting direction.</p>",
   "other": {
-   "A": "<p>Orientation to gravity is not the induction mechanism. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>Without spatial phase delay there is no preferred sweep direction. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>The basic device uses induced current and single-phase ac. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Orientation to gravity is not the induction mechanism.</p>",
+   "B": "<p>Without spatial phase delay there is no preferred sweep direction.</p>",
+   "C": "<p>The basic device uses induced current and single-phase ac.</p>"
   }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Simplicity and reliable starting are purchased with loss.</p>",
+  "why": "<p>The shading loop must carry substantial induced current to delay the local field. Its finite resistance dissipates <span class=\"fl-inline\">I_{\\rm rms}^2R</span> continuously, and the rotor has additional resistive losses. The weak rotating component limits the useful mechanical output for that input.</p>",
   "other": {
-   "B": "<p>A varying magnetic field is essential. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Finite resistance is central to its phase delay and heating. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>It is a motor, not an unloaded ideal transformer. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>A varying magnetic field is essential.</p>",
+   "C": "<p>Finite resistance is central to its phase delay and heating.</p>",
+   "D": "<p>It is a motor, not an unloaded ideal transformer.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Efficiency measures the fraction delivered in the desired form.</p>",
+  "why": "<p>At steady operation the input power splits into useful output and losses. Divide this balance by input power to obtain</p><span class=\"fl-display\">\\eta=\\frac{P_{\\rm out}}{P_{\\rm in}}=1-\\frac{P_{\\rm loss}}{P_{\\rm in}}.</span><p>For example, a motor delivering <span class=\"fl-inline\">80\\,\\mathrm W</span> from <span class=\"fl-inline\">100\\,\\mathrm W</span> has efficiency <span class=\"fl-inline\">0.80</span> and dissipates <span class=\"fl-inline\">20\\,\\mathrm W</span>.</p>",
   "other": {
-   "A": "<p>Adding energy and power is dimensionally invalid. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>That is not bounded by one and is not the usual definition. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>That has inverse-current units, not efficiency. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Adding energy and power is dimensionally invalid.</p>",
+   "C": "<p>That is not bounded by one and is not the usual definition.</p>",
+   "D": "<p>That has inverse-current units, not efficiency.</p>"
   }
  },
  "MCQ-44": {
