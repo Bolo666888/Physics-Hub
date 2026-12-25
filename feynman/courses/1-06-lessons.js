@@ -339,7 +339,7 @@ Feynman.add('1-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>The spatial density must integrate over all volume, not merely over radius:</p><span class=\"fl-display\">\\int_0^\\infty4\\pi r^2\\rho(r)\\,dr=1</span><p>With <i>ρ(r)=(π a<sub>0</sub><sup>3</sup>)<sup>−1</sup>e<sup>−2r/a</sup><sub>0</sub></i>, this becomes</p><span class=\"fl-display\">\\frac4{a_0^3}\\int_0^\\infty r^2e^{-2r/a_0}\\,dr=1</span><p>The radial factor <i>4π r<sup>2</sup></i> is not a correction added for convenience; it is the spherical-coordinate volume element that converts density per volume into probability per radial interval.</p>",
+    "body": "<p>The spatial density must integrate over all volume, not merely over radius:</p><span class=\"fl-display\">\\int_0^\\infty4\\pi r^2\\rho(r)\\,dr=1</span><p>With <i>ρ(r)=(π a<sub>0</sub><sup>3</sup>)<sup>−1</sup></i><span class=\"fl-inline\">e^{-2r/a_0}</span>, this becomes</p><span class=\"fl-display\">\\frac4{a_0^3}\\int_0^\\infty r^2e^{-2r/a_0}\\,dr=1</span><p>The radial factor <i>4π r<sup>2</sup></i> is not a correction added for convenience; it is the spherical-coordinate volume element that converts density per volume into probability per radial interval.</p>",
     "heading": "Normalization of the hydrogen ground state"
    },
    {

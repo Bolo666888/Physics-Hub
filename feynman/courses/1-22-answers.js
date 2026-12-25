@@ -392,7 +392,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 12,
-  "why": "<p><i>r<sub>1</sub>e<sup>iθ</sup><sub>1</sub>r<sub>2</sub>e<sup>iθ</sup><sub>2</sub>=r<sub>1</sub>r<sub>2</sub>e<sup>i(θ</sup><sub>1</sub><sup>+θ</sup><sub>2</sub><sup>)</sup></i>.</p><p><b>Diagnostic connection:</b> Polar form turns multiplication into radial scaling plus rotation.</p>",
+  "why": "<p><i>r<sub>1</sub></i><span class=\"fl-inline\">e^{i\\theta_1}</span><i>r<sub>2</sub></i><span class=\"fl-inline\">e^{i\\theta_2}</span><i>=r<sub>1</sub>r<sub>2</sub></i><span class=\"fl-inline\">e^{i(\\theta_1 +\\theta_2)}</span>.</p><p><b>Diagnostic connection:</b> Polar form turns multiplication into radial scaling plus rotation.</p>",
   "other": {
    "A": "<p>It reverses the correct roles of radial scale and angular phase.</p>",
    "B": "<p>Subtraction and division describe neither a general product nor its geometry.</p>",

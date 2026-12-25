@@ -472,7 +472,7 @@ Feynman.add('1-23', 'answers', {
  "MCQ-48": {
   "answer": "D",
   "page": 14,
-  "why": "<p>A time delay multiplies a phasor by <i>e<sup>−iωτ</sup><sub>d</sub></i>, adding phase <i>-ωτ<sub>d</sub></i>.</p><p>The slope directly estimates the delay.</p>",
+  "why": "<p>A time delay multiplies a phasor by <span class=\"fl-inline\">e^{-i\\omega\\tau_d}</span>, adding phase <i>-ωτ<sub>d</sub></i>.</p><p>The slope directly estimates the delay.</p>",
   "other": {
    "A": "<p>A resonance phase change is localized rather than a broad linear trend.</p>",
    "B": "<p>Saturation primarily changes amplitude and may distort phase nonlinearly.</p>",

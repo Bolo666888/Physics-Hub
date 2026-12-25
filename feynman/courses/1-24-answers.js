@@ -142,7 +142,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-15": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The discriminant vanishes, giving <i>r=-ω<sub>0</sub></i> twice.</p><p>The repeated-root solution includes a <i>te<sup>−ω</sup><sub>0</sub><sup>t</sup></i> term.</p>",
+  "why": "<p>The discriminant vanishes, giving <i>r=-ω<sub>0</sub></i> twice.</p><p>The repeated-root solution includes a <i>t</i><span class=\"fl-inline\">e^{-\\omega_0 t}</span> term.</p>",
   "other": {
    "B": "<p>Pure imaginary roots describe no damping.</p>",
    "C": "<p>A positive root would be unstable.</p>",
@@ -532,7 +532,7 @@ Feynman.add('1-24', 'answers', {
  "FRQ-07": {
   "page": 29,
   "why": "<p><b>(a)</b> A repeated root <i>r=-ω<sub>0</sub>=-5.00 s<sup>−1</sup></i> gives</p><span class=\"fl-display\">x=(C+Dt)e^{-5.00t}</span><p><b>(b)</b> <i>C=0.100 m</i>. Since <i>v(0)=D-5C=0</i>, <i>D=0.500 m s<sup>−1</sup></i>.</p><p><b>(c)</b> Differentiation yields</p><span class=\"fl-display\">v=-2.50t e^{-5t}\\,\\mathrm{m/s}</span><p>For <i>t&gt;0</i> this is negative, so there is no later finite extremum; the only maximum is <i>x(0)=0.100 m</i>.</p><p><b>(d)</b> Underdamping crosses and rings; overdamping returns without ringing but can be slower. \"Fastest\" applies to monotonic return under the specified linear initial/step criterion, not every possible performance measure.</p>",
-  "review": "<ul><li><b>(a), 3 points:</b> Repeated root (1), generalized second solution (1), form (1).</li><li><b>(b), 3 points:</b> <i>C</i> (1), derivative condition (1), <i>D</i> (1).</li><li><b>(c), 3 points:</b> Derivative (1), sign (1), extremum conclusion (1).</li><li><b>(d), 3 points:</b> Under comparison (1), over comparison (1), qualified fastest claim (1).</li></ul><p><b>Acceptable alternatives:</b> A limit of two distinct roots is acceptable.</p><p><b>Common errors:</b> Omitting <i>t e<sup>−ω</sup><sub>0</sub><sup>t</sup></i>; inventing a later overshoot.</p>"
+  "review": "<ul><li><b>(a), 3 points:</b> Repeated root (1), generalized second solution (1), form (1).</li><li><b>(b), 3 points:</b> <i>C</i> (1), derivative condition (1), <i>D</i> (1).</li><li><b>(c), 3 points:</b> Derivative (1), sign (1), extremum conclusion (1).</li><li><b>(d), 3 points:</b> Under comparison (1), over comparison (1), qualified fastest claim (1).</li></ul><p><b>Acceptable alternatives:</b> A limit of two distinct roots is acceptable.</p><p><b>Common errors:</b> Omitting <i>t </i><span class=\"fl-inline\">e^{-\\omega_0 t}</span>; inventing a later overshoot.</p>"
  },
  "FRQ-08": {
   "page": 30,
@@ -541,7 +541,7 @@ Feynman.add('1-24', 'answers', {
  },
  "FRQ-09": {
   "page": 31,
-  "why": "<p><b>(a)</b></p><span class=\"fl-display\">\\tau_A\\approx\\frac Q{\\pi f_0}=\\frac{300}{\\pi(1500)}\\,\\mathrm{s}\\approx0.0637\\,\\mathrm{s}</span><p><b>(b)</b> Require <i>e<sup>−t/τ</sup><sub>A</sub>&lt;0.005</i>:</p><span class=\"fl-display\">t&gt;\\tau_A\\ln200\\approx0.337\\,\\mathrm{s}</span><p><b>(c)</b></p><span class=\"fl-display\">\\Delta f\\approx f_0/Q=5.00\\,\\mathrm{Hz}</span><p><b>(d)</b> Low fractional loss produces both long memory and narrow response. Loading, frequency-dependent damping, multiple modes, or inconsistent full-width/amplitude conventions can cause disagreement.</p>",
+  "why": "<p><b>(a)</b></p><span class=\"fl-display\">\\tau_A\\approx\\frac Q{\\pi f_0}=\\frac{300}{\\pi(1500)}\\,\\mathrm{s}\\approx0.0637\\,\\mathrm{s}</span><p><b>(b)</b> Require <span class=\"fl-inline\">e^{-t/\\tau_A}</span><i>&lt;0.005</i>:</p><span class=\"fl-display\">t&gt;\\tau_A\\ln200\\approx0.337\\,\\mathrm{s}</span><p><b>(c)</b></p><span class=\"fl-display\">\\Delta f\\approx f_0/Q=5.00\\,\\mathrm{Hz}</span><p><b>(d)</b> Low fractional loss produces both long memory and narrow response. Loading, frequency-dependent damping, multiple modes, or inconsistent full-width/amplitude conventions can cause disagreement.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> Relation (1), value (1), units (1).</li><li><b>(b), 3 points:</b> Threshold equation (1), logarithm (1), value (1).</li><li><b>(c), 3 points:</b> Relation (1), value (1), hertz (1).</li><li><b>(d), 3 points:</b> Connection (2), reason (1).</li></ul><p><b>Acceptable alternatives:</b> Using angular frequency throughout is acceptable.</p><p><b>Common errors:</b> Waiting <i>0.5τ</i> for <i>0.5%</i>; mixing energy and amplitude thresholds.</p>"
  },
  "FRQ-10": {

@@ -638,7 +638,7 @@ Feynman.add('1-06', 'practice', {
    "id": "FRQ-15",
    "page": 17,
    "title": "Molecular speed distributions",
-   "prompt": "<p>At one speed, a normalized molecular speed density is <i>p(v)=8.0×10<sup>−4</sup> s/m</i>. A gas sample contains <i>N=5.0×10<sup>19</sup></i> molecules, and a speed bin has width <i>Δ v=25 m/s</i>.</p><p><b>(a) [2 points]</b> Estimate the probability that one molecule lies in this bin.</p><p><b>(b) [3 points]</b> Find the expected number of molecules in the bin.</p><p><b>(c) [3 points]</b> Explain the physical origins of the <i>v<sup>2</sup></i> and <i>e<sup>−av</sup><sub>2</sub></i></p><p>factors in the Maxwell speed density.</p><p><b>(d) [4 points]</b> Distinguish speed from one Cartesian velocity component, and explain why the most probable speed, mean speed, and rms speed need not be equal.</p>"
+   "prompt": "<p>At one speed, a normalized molecular speed density is <i>p(v)=8.0×10<sup>−4</sup> s/m</i>. A gas sample contains <i>N=5.0×10<sup>19</sup></i> molecules, and a speed bin has width <i>Δ v=25 m/s</i>.</p><p><b>(a) [2 points]</b> Estimate the probability that one molecule lies in this bin.</p><p><b>(b) [3 points]</b> Find the expected number of molecules in the bin.</p><p><b>(c) [3 points]</b> Explain the physical origins of the <i>v<sup>2</sup></i> and <span class=\"fl-inline\">e^{-av^2}</span> factors in the Maxwell speed density.</p><p><b>(d) [4 points]</b> Distinguish speed from one Cartesian velocity component, and explain why the most probable speed, mean speed, and rms speed need not be equal.</p>"
   },
   {
    "id": "FRQ-16",

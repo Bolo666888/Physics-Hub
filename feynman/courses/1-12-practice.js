@@ -443,7 +443,7 @@ Feynman.add('1-12', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>For an exponential factor <i>e<sup>−r/r</sup><sub>0</sub></i>, what is its value at <i>r=3r<sub>0</sub></i>?</p>",
+   "prompt": "<p>For an exponential factor <span class=\"fl-inline\">e^{-r/r_0}</span>, what is its value at <i>r=3r<sub>0</sub></i>?</p>",
    "choices": [
     "<i>3e<sup>−1</sup></i>",
     "<i>e<sup>−1/3</sup></i>",
