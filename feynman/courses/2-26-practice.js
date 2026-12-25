@@ -554,25 +554,29 @@ Feynman.add('2-26', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Boosted Coulomb potentials",
-   "prompt": "<p><b>(a) [3 points]</b> Write the rest-frame four-potential.</p><p><b>(b) [3 points]</b> Boost it for motion along <i>x</i>.</p><p><b>(c) [3 points]</b> Express the rest-frame distance at a lab event.</p><p><b>(d) [3 points]</b> Check units and the low-speed limit.</p>"
+   "prompt": "<p>Let a point charge <span class=\"fl-inline\">q</span> pass the lab origin at <span class=\"fl-inline\">t=0</span> with velocity <span class=\"fl-inline\">v\\hat{\\mathbf x}</span>. Use primed coordinates in its rest frame and the Coulomb potential that vanishes at infinity.</p><p><b>(a) (3 points)</b> Write the rest-frame four-potential.</p><p><b>(b) (3 points)</b> Boost the potential to the lab.</p><p><b>(c) (3 points)</b> Express the rest-frame distance at a given laboratory event.</p><p><b>(d) (3 points)</b> Check the units and the low-speed limit.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Retarded and present positions",
-   "prompt": "<p><b>(a) [3 points]</b> Define retarded time geometrically.</p><p><b>(b) [3 points]</b> Explain present-position rewriting for uniform motion.</p><p><b>(c) [3 points]</b> Define the projected position for arbitrary motion.</p><p><b>(d) [3 points]</b> Identify assumptions beyond Coulomb law and Lorentz boosts.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Define retarded time geometrically.</p><p><b>(b) [3 points]</b> Explain present-position rewriting for uniform motion.</p><p><b>(c) [3 points]</b> Define the projected position for arbitrary motion.</p><p><b>(d) [3 points]</b> Identify assumptions beyond Coulomb law and Lorentz boosts.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 16,
    "title": "Deriving the uniform electric field",
-   "prompt": "<p><b>(a) [3 points]</b> State the moving potentials.</p><p><b>(b) [3 points]</b> Compute transverse components.</p><p><b>(c) [3 points]</b> Explain the longitudinal cancellation.</p><p><b>(d) [3 points]</b> Combine into a vector formula.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> State the moving potentials.</p><p><b>(b) [3 points]</b> Compute transverse components.</p><p><b>(c) [3 points]</b> Explain the longitudinal cancellation.</p><p><b>(d) [3 points]</b> Combine into a vector formula.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Axial and transverse limits",
-   "prompt": "<p><b>(a) [3 points]</b> Evaluate the field on the axis.</p><p><b>(b) [3 points]</b> Evaluate it on the transverse plane.</p><p><b>(c) [3 points]</b> Compare the two at <i>β=0.8</i>.</p><p><b>(d) [3 points]</b> Explain flux conservation.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Evaluate the field on the axis.</p><p><b>(b) [3 points]</b> Evaluate it on the transverse plane.</p><p><b>(c) [3 points]</b> Compare the two at <i>β=0.8</i>.</p><p><b>(d) [3 points]</b> Explain flux conservation.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
