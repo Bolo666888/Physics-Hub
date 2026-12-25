@@ -32,7 +32,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-04": {
   "answer": "B",
   "page": 5,
-  "why": "<p><i>f=c/λ<sub>0</sub>=(3.00×10<sup>8</sup>)/(600×10<sup>−9</sup>)=5.00×10<sup>14</sup> Hz</i>.</p><p><b>Diagnostic note.</b> Converting <i>600 nm</i> to <i>6.00×10<sup>−7</sup> m</i> before dividing prevents the exponent error.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">c=f\\lambda_0</span> in vacuum. Convert the wavelength before dividing, since <span class=\"fl-inline\">600\\ \\mathrm{nm}=6.00\\times10^{-7}\\ \\mathrm m</span>.</p><span class=\"fl-display\">f=\\frac{3.00\\times10^8}{6.00\\times10^{-7}}\\ \\mathrm{Hz}</span><span class=\"fl-display\">=5.00\\times10^{14}\\ \\mathrm{Hz}.</span><p>Multiplying by the wavelength in metres gives back the speed of light.</p>",
   "other": {
    "A": "<p>Multiplying the small wavelength number by <i>c</i> does not give frequency and produces a grossly wrong scale.</p>",
    "C": "<p>This resembles a speed, not the optical frequency; its unit and magnitude do not follow from the division.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-10": {
   "answer": "B",
   "page": 6,
-  "why": "<p><i>sinθ<sub>2</sub>=(1/1.333)sin30.0°=0.3751</i>, so <i>θ<sub>2</sub>=22.0°</i>.</p><p><b>Diagnostic note.</b> The answer must be below <i>30°</i> because the ray enters the higher-index water.</p>",
+  "why": "<p>Measure both angles from the interface normal. Snell's law with air index one gives</p><span class=\"fl-display\">\\sin\\theta_2=\\frac{\\sin30.0^\\circ}{1.333}\\approx0.3751.</span><p>Taking the inverse sine gives <span class=\"fl-inline\">\\theta_2\\approx22.0^\\circ</span>. The angle decreases as expected on entering the higher-index material.</p>",
   "other": {
    "A": "<p><i>41.8°</i> is the water-to-air critical angle, unrelated to this lower-to-higher-index calculation.</p>",
    "C": "<p>Equal angles would require equal indices or normal incidence.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 7,
-  "why": "<p><i>θ<sub>c</sub>=sin<sup>−1</sup>(n<sub>2</sub>/n<sub>1</sub>)=sin<sup>−1</sup>(1/1.50)=41.8°</i>.</p><p><b>Diagnostic note.</b> A critical angle exists only for incidence from the higher-index side.</p>",
+  "why": "<p>At the critical angle the refracted ray would travel along the interface, with <span class=\"fl-inline\">\\sin\\theta_2=1</span>. Thus Snell's law gives <span class=\"fl-inline\">n_1\\sin\\theta_c=n_2</span> and</p><span class=\"fl-display\">\\theta_c=\\arcsin(1.00/1.50)\\approx41.8^\\circ.</span><p>For a larger incidence angle no real refracted angle can satisfy the equation. The threshold requires propagation from the higher-index side.</p>",
   "other": {
    "B": "<p>This is the complementary angle, produced by confusing surface and normal conventions.</p>",
    "C": "<p>Its sine, <i>0.866</i>, is larger than the required ratio <i>0.667</i>.</p>",
@@ -232,9 +232,9 @@ Feynman.add('1-26', 'answers', {
  "MCQ-24": {
   "answer": "B",
   "page": 10,
-  "why": "<p><i>r=sin<sup>−1</sup>[(1/1.50)sin45.0°]=sin<sup>−1</sup>(0.4714)=28.1°</i>.</p><p><b>Diagnostic note.</b> The computed angle is smaller than incidence, satisfying the bend-direction check.</p>",
+  "why": "<p>The first face bends the ray toward the normal. Apply the index ratio to the sine of the angle and then take the inverse sine.</p><span class=\"fl-display\">\\sin r=\\frac{\\sin45.0^\\circ}{1.50}\\approx0.4714.</span><p>This gives <span class=\"fl-inline\">r\\approx28.1^\\circ</span>, smaller than the angle in air.</p>",
   "other": {
-   "A": "<p>This is too close to dividing the angle by the index, which is not Snell's exact rule.</p>",
+   "A": "<p>Substitution gives <span class=\"fl-inline\">1.50\\sin19.5^\\circ\\approx0.50</span>, well below the required <span class=\"fl-inline\">\\sin45^\\circ\\approx0.707</span>.</p>",
    "C": "<p>Equal angles would require equal indices.</p>",
    "D": "<p>This bends away from the normal even though the ray enters slower, higher-index glass.</p>"
   }
@@ -362,7 +362,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-37": {
   "answer": "D",
   "page": 13,
-  "why": "<p><i>sinθ<sub>1</sub>=(0.600 μ m)/(6.00 μ m)=0.100</i>, so <i>θ<sub>1</sub>=5.74°</i>.</p><p><b>Diagnostic note.</b> The small-angle radian estimate <i>0.100 rad=5.73°</i> confirms the calculation.</p>",
+  "why": "<p>At the first far-field minimum the path difference across the slit is one full wavelength. A point in the top half then cancels its partner half a slit width away.</p><span class=\"fl-display\">\\sin\\theta_1=\\frac{\\lambda}{a}=\\frac{0.600}{6.00}=0.100.</span><p>Taking the inverse sine gives <span class=\"fl-inline\">5.74^\\circ</span>. The small-angle estimate <span class=\"fl-inline\">0.100\\ \\mathrm{rad}\\approx5.73^\\circ</span> checks the scale.</p>",
   "other": {
    "A": "<p>This would require a slit hundreds of wavelengths wide, not ten wavelengths wide.</p>",
    "B": "<p>Converting the dimensionless ratio directly to degrees without inverse sine gives an inconsistent value.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 15,
-  "why": "<p><i>P=|1/2+i/2|<sup>2</sup>=(1/2)<sup>2</sup>+(1/2)<sup>2</sup>=1/2</i>.</p><p><b>Diagnostic note.</b> Equivalently, <i>P=½(1+cosφ)</i>, which gives <i>1/2</i> at <i>π/2</i>.</p>",
+  "why": "<p>At <span class=\"fl-inline\">\\phi=\\pi/2</span>, the second amplitude points perpendicular to the first. Add the two complex amplitudes before taking the squared magnitude.</p><span class=\"fl-display\">P=\\left|\\tfrac12+\\tfrac i2\\right|^2=\\tfrac14+\\tfrac14=\\tfrac12.</span><p>The interference term happens to vanish at this phase, as also follows from <span class=\"fl-inline\">P=(1+\\cos\\phi)/2</span>.</p>",
   "other": {
    "A": "<p>Zero occurs when <i>φ=π</i>, not <i>π/2</i>.</p>",
    "C": "<p>Unity occurs for <i>φ=0</i>, when the two half-amplitudes align.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-49": {
   "answer": "B",
   "page": 17,
-  "why": "<p><i>Δ t=(n-1)d/c=(0.50)(0.0100)/(3.00×10<sup>8</sup>)=1.67×10<sup>−11</sup> s=16.7 ps</i>.</p><p><b>Diagnostic note.</b> The wording \"replaces air\" requires subtraction: use <i>(n-1)d/c</i>.</p>",
+  "why": "<p>Over the same thickness <span class=\"fl-inline\">d</span>, the travel time changes from <span class=\"fl-inline\">d/c</span> to <span class=\"fl-inline\">nd/c</span>. Subtract the original transit time before converting seconds to picoseconds.</p><span class=\"fl-display\">\\Delta t=\\frac{(n-1)d}{c}</span><span class=\"fl-display\">=\\frac{0.50(0.0100)}{3.00\\times10^8}\\ \\mathrm s\\approx16.7\\ \\mathrm{ps}.</span><p>The delay is half the air transit time, as expected from the index increase of <span class=\"fl-inline\">0.50</span>.</p>",
   "other": {
    "A": "<p>This is smaller by a factor of five and does not follow from the index difference.</p>",
    "C": "<p><i>33.3 ps</i> is the time for light to cross <i>10.0 mm</i> in vacuum, not the extra glass delay.</p>",

@@ -38,11 +38,12 @@ Feynman.add('1-26', 'practice', {
    "page": 4,
    "prompt": "<p>Light in vacuum has wavelength <i>600 nm</i>. Its frequency is closest to</p>",
    "choices": [
-    "<i>1.80×10<sup>2</sup> Hz</i>",
-    "<i>5.00×10<sup>14</sup> Hz</i>",
-    "<i>2.00×10<sup>8</sup> Hz</i>",
-    "<i>1.80×10<sup>17</sup> Hz</i>"
-   ]
+    "<span class=\"fl-inline\">1.80\\times10^2\\ \\mathrm{Hz}</span>",
+    "<span class=\"fl-inline\">5.00\\times10^{14}\\ \\mathrm{Hz}</span>",
+    "<span class=\"fl-inline\">2.00\\times10^8\\ \\mathrm{Hz}</span>",
+    "<span class=\"fl-inline\">1.80\\times10^{17}\\ \\mathrm{Hz}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -102,13 +103,14 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>A ray in air strikes water, <i>n=1.333</i>, at <i>30.0°</i>. The refracted angle is closest to</p>",
+   "prompt": "<p>A ray in air strikes water of index <span class=\"fl-inline\">1.333</span> at <span class=\"fl-inline\">30.0^\\circ</span> to the normal. Which refracted angle is closest?</p>",
    "choices": [
     "<i>41.8°</i>",
     "<i>22.0°</i>",
     "<i>30.0°</i>",
     "<i>14.5°</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -141,7 +143,8 @@ Feynman.add('1-26', 'practice', {
     "<i>48.2°</i>",
     "<i>60.0°</i>",
     "<i>90.0°</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -262,7 +265,8 @@ Feynman.add('1-26', 'practice', {
     "<i>28.1°</i>",
     "<i>45.0°</i>",
     "<i>70.5°</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
@@ -399,13 +403,14 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>For <i>λ=600 nm</i> and slit width <i>a=6.00 μ m</i>, the first-minimum angle is closest to</p>",
+   "prompt": "<p>Monochromatic light of wavelength <span class=\"fl-inline\">600\\ \\mathrm{nm}</span> normally illuminates a single slit of width <span class=\"fl-inline\">6.00\\ \\mu\\mathrm m</span>. What is the first far-field minimum angle, measured from the central direction?</p>",
    "choices": [
     "<i>0.10°</i>",
     "<i>1.00°</i>",
     "<i>45.0°</i>",
     "<i>5.74°</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -465,13 +470,14 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>If two equal path amplitudes are <i>A<sub>1</sub>=1/2</i> and <i>A<sub>2</sub>=e<sup>iφ</sup>/2</i>, the probability at <i>φ=π/2</i> is</p>",
+   "prompt": "<p>Two indistinguishable paths contribute equal-magnitude amplitudes <span class=\"fl-inline\">A_1=1/2</span> and <span class=\"fl-inline\">A_2=e^{i\\phi}/2</span>. What is the probability for this outcome at <span class=\"fl-inline\">\\phi=\\pi/2</span>?</p>",
    "choices": [
     "<i>0</i>",
     "<i>1/2</i>",
     "<i>1</i>",
     "<i>2</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
@@ -531,13 +537,14 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>A <i>10.0 mm</i> glass plate with <i>n=1.50</i> replaces air at normal incidence. The added delay is closest to</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">10.0\\ \\mathrm{mm}</span> glass plate of index <span class=\"fl-inline\">1.50</span> replaces an equal thickness of air at normal incidence. Treat both media as nondispersive with <span class=\"fl-inline\">n_{\\rm air}=1.00</span>. What is the added transit time?</p>",
    "choices": [
     "<i>3.33 ps</i>",
     "<i>16.7 ps</i>",
     "<i>33.3 ps</i>",
     "<i>50.0 ps</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-50",
