@@ -3,13 +3,14 @@ Feynman.add('1-42', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>In the chapter's simplified phase model, the vapor-to-liquid number-density ratio is</p>",
+   "prompt": "<p>A liquid has molecular volume <span class=\"fl-inline\">V_a</span> and a vapor has density <span class=\"fl-inline\">n</span>. In the chapter’s simple model the cost of escape is <span class=\"fl-inline\">W&gt;0</span>. Which expression gives the vapor-to-liquid number-density ratio?</p>",
    "choices": [
-    "<i>nV<sub>a</sub>=e<sup>−W/kT</sup></i>.",
-    "<i>n/V<sub>a</sub>=WkT</i>.",
-    "<i>nV<sub>a</sub>=1</i> at every temperature.",
-    "<i>nV<sub>a</sub>=e<sup>+W/kT</sup></i>."
-   ]
+    "<span class=\"fl-inline\">nV_a=e^{-W/(kT)}</span>",
+    "<span class=\"fl-inline\">n/V_a=WkT</span>",
+    "<span class=\"fl-inline\">nV_a=1</span> at every temperature",
+    "<span class=\"fl-inline\">nV_a=e^{+W/(kT)}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-42', 'practice', {
     "Evaporation and condensation continue at equal average fluxes.",
     "Only evaporation continues but vapor density never changes.",
     "Only condensation continues and the liquid disappears."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,62 +33,68 @@ Feynman.add('1-42', 'practice', {
     "an exact universal prefactor for every liquid.",
     "a temperature-independent vapor density.",
     "the detailed shape of every molecular trajectory at the surface."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Why need an evaporated molecule not leave with an unusually large residual speed?</p>",
+   "prompt": "<p>Why can a molecule selected from the energetic tail escape from a liquid with a modest final speed?</p>",
    "choices": [
-    "Its mass becomes infinite at the interface.",
-    "It spends its excess energy climbing the attractive binding potential.",
-    "Thermal energy is destroyed during escape.",
-    "Every outgoing molecule is reflected back immediately."
-   ]
+    "Its mass must increase on entering the vapor.",
+    "It spends energy climbing out of the attractive binding potential.",
+    "All its kinetic energy is irreversibly lost at the interface.",
+    "Escape requires its initial kinetic energy to be less than the barrier."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>If a pump removes vapor as soon as it forms while surface temperature is held fixed, the net evaporation flux is best inferred from</p>",
+   "prompt": "<p>A pump removes nearly all returning vapor while the liquid surface is held at its original temperature. In the surface-limited model, what estimates the net evaporation flux?</p>",
    "choices": [
-    "zero, because equilibrium once existed.",
-    "the liquid density alone with no speed or surface factor.",
-    "the total container volume divided by temperature.",
-    "the equilibrium return flux multiplied by the sticking probability."
-   ]
+    "Zero because the original vapor was in equilibrium.",
+    "The liquid number density alone.",
+    "The reflected part of the original incident vapor flux.",
+    "The original incident vapor flux multiplied by the sticking probability."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>If <i>R</i> is the probability that an incident vapor molecule reflects, its sticking probability is</p>",
+   "prompt": "<p>In a two-outcome model an incident vapor molecule reflects with probability <span class=\"fl-inline\">R</span>. What is the sticking probability?</p>",
    "choices": [
-    "<i>R+1</i>.",
-    "<i>1/R</i>.",
-    "<i>1-R</i>.",
-    "<i>R<sup>2</sup></i> for every surface."
-   ]
+    "<span class=\"fl-inline\">R+1</span>",
+    "<span class=\"fl-inline\">1/R</span>",
+    "<span class=\"fl-inline\">1-R</span>",
+    "<span class=\"fl-inline\">R^2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>For fixed positive <i>W</i>, increasing <i>T</i> changes <i>e<sup>−W/kT</sup></i> by making it</p>",
+   "prompt": "<p>For fixed <span class=\"fl-inline\">W&gt;0</span>, what happens to <span class=\"fl-inline\">e^{-W/(kT)}</span> as positive absolute temperature increases?</p>",
    "choices": [
-    "smaller.",
-    "larger.",
-    "exactly zero.",
-    "independent of temperature."
-   ]
+    "It decreases.",
+    "It increases.",
+    "It becomes exactly zero.",
+    "It is independent of temperature."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Which condition most threatens the constant liquid-density approximation <i>1/V<sub>a</sub></i>?</p>",
+   "prompt": "<p>Which condition most threatens the use of a fixed liquid number density <span class=\"fl-inline\">1/V_a</span> and a dilute vapor?</p>",
    "choices": [
     "Choosing a closed vessel.",
     "Using kelvin for temperature.",
     "Approaching the critical point where liquid and vapor densities become comparable.",
     "Writing number density in inverse cubic metres."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -97,18 +105,20 @@ Feynman.add('1-42', 'practice', {
     "the Boltzmann constant decreases during evaporation.",
     "a vacuum pump creates negative temperature.",
     "escaping molecules remove energy, so heat must be supplied to maintain temperature."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>On a plot of <i>ln n</i> against <i>1/T</i>, a constant-barrier model predicts a slope proportional to</p>",
+   "prompt": "<p>With a positive constant escape energy <span class=\"fl-inline\">W</span> and a temperature-independent prefactor, what is the slope of <span class=\"fl-inline\">\\ln(n/n_{\\rm ref})</span> against <span class=\"fl-inline\">1/T</span>?</p>",
    "choices": [
-    "<i>+Wk</i>.",
-    "<i>-k/W</i>.",
-    "<i>-W/k</i>.",
-    "zero for all liquids."
-   ]
+    "<span class=\"fl-inline\">+Wk</span>",
+    "<span class=\"fl-inline\">-k/W</span>",
+    "<span class=\"fl-inline\">-W/k</span>",
+    "Zero for all liquids"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",

@@ -2,52 +2,102 @@ Feynman.add('1-42', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The vapor state lies higher by the positive escape energy, so its equilibrium population is Boltzmann suppressed relative to liquid density <i>1/V<sub>a</sub></i>.</p>"
+  "why": "<p>A liquid molecule has the lower energy. Raising it by <span class=\"fl-inline\">W&gt;0</span> gives the relative weight <span class=\"fl-inline\">e^{-W/(kT)}</span>. In the simplified model divide vapor density <span class=\"fl-inline\">n</span> by liquid density <span class=\"fl-inline\">1/V_a</span> to get</p><span class=\"fl-display\">\\frac{n}{1/V_a}=nV_a=e^{-W/(kT)}.</span>",
+  "other": {
+   "B": "<p>Dividing by a molecular volume gives inverse volume squared. A density ratio must be dimensionless.</p>",
+   "C": "<p>This implies equal densities even for <span class=\"fl-inline\">W\\gg kT</span>, where the vapor is strongly suppressed.</p>",
+   "D": "<p>The positive sign would favor the more costly vapor state and increase its relative density on cooling.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Equilibrium is dynamic. Equal opposing ensemble rates give zero net material transfer without eliminating microscopic exchange.</p>"
+  "why": "<p>For surface area <span class=\"fl-inline\">A</span>, the mean rate of change of the vapor population is</p><span class=\"fl-display\">\\frac{d\\langle N_v\\rangle}{dt}=A(\\Phi_e-\\Phi_c).</span><p>In a closed vessel a stationary population requires equal outward and captured inward fluxes. Both can remain large.</p>",
+  "other": {
+   "A": "<p>Individual molecules can still cross in either direction when the net transfer vanishes.</p>",
+   "C": "<p>In a closed vessel continuous escape without capture would increase the vapor population.</p>",
+   "D": "<p>Condensation transfers molecules into the liquid. Without evaporation the liquid would grow.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Molecular state counting and surface dynamics make prefactors uncertain, while the Boltzmann barrier captures the leading temperature sensitivity.</p>"
+  "why": "<p>For <span class=\"fl-inline\">n=A(T)e^{-W/(kT)}</span> and a slowly varying prefactor, the dominant slope of <span class=\"fl-inline\">\\ln n</span> against <span class=\"fl-inline\">1/T</span> is <span class=\"fl-inline\">-W/k</span>. This can predict a strong relative change even when the absolute density is uncertain.</p>",
+  "other": {
+   "B": "<p>Surface structure, internal modes and the number of accessible configurations can all affect the prefactor.</p>",
+   "C": "<p>Raising <span class=\"fl-inline\">T</span> makes the fixed binding cost smaller in thermal units and increases the vapor fraction.</p>",
+   "D": "<p>The estimate compares equilibrium populations. It provides no force history for an individual molecule.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The selected molecule starts energetic, but potential energy increases as it separates from the liquid, reducing kinetic energy.</p>"
+  "why": "<p>Consider a molecule with kinetic energy <span class=\"fl-inline\">K_{\\rm in}=W+\\delta</span> available for escape, where <span class=\"fl-inline\">\\delta&gt;0</span>. In a conservative crossing the gain in potential energy is <span class=\"fl-inline\">W</span>, so the outgoing kinetic energy is only</p><span class=\"fl-display\">K_{\\rm out}=K_{\\rm in}-W=\\delta.</span><p>It can be small even for a high initial energy.</p>",
+  "other": {
+   "A": "<p>Ordinary evaporation changes the molecule’s surroundings without increasing its mass.</p>",
+   "C": "<p>A molecule above threshold retains the energy in excess of the barrier in the conservative model.</p>",
+   "D": "<p>A molecule below the threshold would need additional energy from a collision or another source.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 5,
-  "why": "<p>At equilibrium, outgoing flux equals captured incoming flux. Removing the returning vapor reveals that calibrated outgoing rate.</p>"
+  "why": "<p>At fixed surface temperature the equilibrium outgoing flux is calibrated by the captured incoming flux. For equilibrium incident flux <span class=\"fl-inline\">J_{\\rm in}</span> and reflection probability <span class=\"fl-inline\">R</span>,</p><span class=\"fl-display\">\\Phi_e=(1-R)J_{\\rm in}.</span><p>Removing the returning gas leaves approximately this outward flux as the net loss.</p>",
+  "other": {
+   "A": "<p>The original balance required a returning vapor. Pumping removes most of the condensing contribution.</p>",
+   "B": "<p>Density alone has units of number per volume. A flux also requires a velocity scale and surface information.</p>",
+   "C": "<p>Reflected molecules return directly to the gas. Only the captured portion balances the loss from the liquid.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Reflection and capture are complementary outcomes in the simplified two-outcome surface model.</p>"
+  "why": "<p>The two possible outcomes are reflection and sticking. Since they are mutually exclusive and exhaustive in this model,</p><span class=\"fl-display\">P_{\\rm stick}+R=1.</span><p>For example, 30 percent reflection implies 70 percent capture.</p>",
+  "other": {
+   "A": "<p>For any positive reflection probability the sum <span class=\"fl-inline\">R+1</span> exceeds the maximum possible probability.</p>",
+   "B": "<p>The reciprocal diverges as reflection tends to zero, where capture should become certain.</p>",
+   "D": "<p>Perfect reflection would give <span class=\"fl-inline\">R^2=1</span> despite there being no capture.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Higher temperature reduces the magnitude of the negative exponent, making barrier crossing less rare.</p>"
+  "why": "<p>At fixed barrier <span class=\"fl-inline\">W&gt;0</span>, the exponent becomes less negative on heating. The logarithmic sensitivity is positive,</p><span class=\"fl-display\">\\frac{d\\ln B}{dT}=\\frac{W}{kT^2},\\qquad B=e^{-W/(kT)}.</span><p>The factor approaches one from below.</p>",
+  "other": {
+   "A": "<p>The gap in units of <span class=\"fl-inline\">kT</span> decreases as <span class=\"fl-inline\">T</span> rises. The reduced penalty increases the weight.</p>",
+   "C": "<p>A finite negative exponent gives a strictly positive exponential at every finite positive temperature.</p>",
+   "D": "<p>The binding energy stays fixed, but the thermal energy in the denominator varies.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The simple two-density picture assumes a dense liquid and dilute vapor with a nearly fixed molecular volume.</p>"
+  "why": "<p>Far from the critical point a dense, nearly incompressible liquid can coexist with a much more dilute vapor. As the critical point is approached, the coexisting densities converge. A fixed molecular volume for the liquid and a dilute vapor then give a poor description.</p>",
+  "other": {
+   "A": "<p>A closed vessel allows equilibrium to be established and can contain well-separated phase densities.</p>",
+   "B": "<p>Absolute temperature is exactly what the Boltzmann weight requires.</p>",
+   "D": "<p>A choice of density units changes numerical values without changing compressibility or the physical phases.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Net escape carries enthalpy and can lower the interface temperature, which then reduces the emission rate unless heat flows in.</p>"
+  "why": "<p>Each net departure requires energy to separate the molecule from its neighbors. At a net rate <span class=\"fl-inline\">\\dot N_{\\rm out}</span> and latent energy <span class=\"fl-inline\">\\ell</span> per molecule, maintaining a fixed temperature requires heat input of order</p><span class=\"fl-display\">\\dot Q=\\ell\\dot N_{\\rm out}.</span><p>Without it the surface can cool and the escape rate can fall.</p>",
+  "other": {
+   "A": "<p>Condensation releases binding energy into the liquid and tends to offset cooling.</p>",
+   "B": "<p>Boltzmann’s constant is fixed. The energy balance changes the surface temperature.</p>",
+   "C": "<p>Pumping reduces the number of returning molecules. The remaining liquid can cool while staying at positive absolute temperature.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Taking the logarithm of the Boltzmann factor makes the inverse-temperature dependence linear with negative slope.</p>"
+  "why": "<p>With a constant prefactor <span class=\"fl-inline\">n_0</span> and fixed <span class=\"fl-inline\">W</span>, taking the logarithm of the density relative to a reference gives</p><span class=\"fl-display\">\\ln\\frac{n}{n_{\\rm ref}}=\\ln\\frac{n_0}{n_{\\rm ref}}-\\frac{W}{k}\\frac1T.</span><p>The slope is negative and has units of kelvin.</p>",
+  "other": {
+   "A": "<p>Multiplication by <span class=\"fl-inline\">k</span> gives the wrong units and the positive sign predicts that density increases on cooling.</p>",
+   "B": "<p>This is the inverse of the desired slope and has units of inverse kelvin.</p>",
+   "D": "<p>A zero slope would require the exponential to be independent of temperature, contrary to the positive barrier.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "A",
