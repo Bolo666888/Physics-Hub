@@ -402,52 +402,102 @@ Feynman.add('1-43', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Continuity takes the negative divergence of the first-gradient flux, producing a positive spatial second derivative.</p>"
+  "why": "<p>Local conservation equates the rate of accumulation to minus the spatial derivative of the flux. Substitute <span class=\"fl-inline\">J_x=-D\\,\\partial n/\\partial x</span> for constant <span class=\"fl-inline\">D</span>,</p><span class=\"fl-display\">\\frac{\\partial n}{\\partial t}=-\\frac{\\partial J_x}{\\partial x}=D\\frac{\\partial^2 n}{\\partial x^2}.</span><p>At a smooth density peak the curvature is negative, so diffusion lowers the peak.</p>",
+  "other": {
+   "B": "<p>A uniform population would decay with no outward flux. That violates particle conservation in this closed model.</p>",
+   "C": "<p>The first gradient controls the flux. A second spatial derivative is needed for the difference of fluxes into and out of a small volume.</p>",
+   "D": "<p>The diffusion coefficient has units of area per time and cannot equal a density’s second time derivative.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 26,
-  "why": "<p>The diffusion equation balances inverse time with diffusion coefficient divided by length squared.</p>"
+  "why": "<p>Over a distance <span class=\"fl-inline\">L</span> the second spatial derivative has scale <span class=\"fl-inline\">n/L^2</span>. Equating the magnitudes in the diffusion equation gives</p><span class=\"fl-display\">\\frac n{t_{\\rm diff}}\\sim D\\frac n{L^2},\\qquad t_{\\rm diff}\\sim\\frac{L^2}D.</span><p>Doubling the distance makes the process about four times slower.</p>",
+  "other": {
+   "A": "<p>This has units of time squared per cubic length. It also gives only a linear dependence on distance.</p>",
+   "B": "<p>This is an inverse time, the characteristic decay rate of a concentration variation.</p>",
+   "D": "<p>A larger diffusion coefficient shortens the required time. Multiplying by <span class=\"fl-inline\">D</span> reverses that trend.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Energy per molecule per temperature, carrier density, speed, and sampling distance combine to set heat flux response.</p>"
+  "why": "<p>In the lecture’s estimate the mean energy changes by <span class=\"fl-inline\">k\\Delta T/(\\gamma-1)</span> per molecule. A flight samples <span class=\"fl-inline\">\\Delta T</span> of order <span class=\"fl-inline\">\\ell|\\nabla T|</span>, and the molecular crossing flux scales as <span class=\"fl-inline\">nv</span>. Combining them gives the conductivity scale</p><span class=\"fl-display\">\\kappa\\sim\\frac{k n\\ell v}{\\gamma-1}.</span><p>Detailed angular and collision averages can change the numerical coefficient.</p>",
+  "other": {
+   "A": "<p>This has the reciprocal dimensions of a thermal conductivity. A greater ability to transport energy should increase <span class=\"fl-inline\">\\kappa</span>.</p>",
+   "B": "<p>Dividing by <span class=\"fl-inline\">\\ell v</span> removes the transport factor from the numerator. A longer free flight samples a larger temperature difference.</p>",
+   "C": "<p><span class=\"fl-inline\">kT</span> is an energy scale. Thermal conductivity needs energy per time, length and temperature.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Because <i>nlσ<sub>c</sub>=1</i>, the product of carrier density and flight length cancels for fixed interaction and temperature.</p>"
+  "why": "<p>In the stationary-target estimate <span class=\"fl-inline\">\\ell=1/(n\\sigma_c)</span>. At fixed temperature and cross section, the product of the number density and mean path becomes</p><span class=\"fl-display\">n\\ell=\\frac1{\\sigma_c}.</span><p>More carriers transport energy over shorter distances. Both changes compensate while many collisions still occur across the apparatus.</p>",
+  "other": {
+   "B": "<p>At a fixed temperature the thermal speed of an ideal gas is fixed by mass and temperature.</p>",
+   "C": "<p>The imposed temperature difference can stay fixed as the gas density changes.</p>",
+   "D": "<p>The cancellation already occurs at constant cross section. A density-dependent cross section could spoil it.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 28,
-  "why": "<p>In the free-molecular regime, wall-to-wall flights and accommodation control heat transfer, and the number of carriers ultimately matters directly.</p>"
+  "why": "<p>The bulk estimate assumes a molecule usually collides with others before reaching a wall. On evacuation <span class=\"fl-inline\">\\ell</span> grows until <span class=\"fl-inline\">\\ell/L</span> is of order one. Wall spacing and thermal accommodation then control the energy transferred per trajectory, and fewer molecules mean less gas-mediated transport.</p>",
+  "other": {
+   "A": "<p>Chamber size can be fixed while the molecular path length increases with dilution.</p>",
+   "B": "<p>The physical constant is unchanged. Pumping alters the density of carriers and their flight statistics.</p>",
+   "D": "<p>Lowering the density reduces collision probability per length and makes the free path longer.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 28,
-  "why": "<p>It compares microscopic mean free path with a macroscopic geometry or gradient scale.</p>"
+  "why": "<p>A molecular mean free path <span class=\"fl-inline\">\\ell</span> is compared with the macroscopic distance <span class=\"fl-inline\">L</span> over which conditions vary. Their dimensionless ratio is</p><span class=\"fl-display\">\\mathrm{Kn}=\\frac{\\ell}{L}.</span><p>A small value corresponds to many flights across that distance.</p>",
+  "other": {
+   "A": "<p>This has units of inverse length. Both lengths must enter to the same power.</p>",
+   "C": "<p>Energy divided by length is force. The Knudsen number measures a ratio of distances.</p>",
+   "D": "<p>The product is an inverse path length in the stationary-target model. A geometric scale is still needed.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Many collisions occur over the macroscopic scale, allowing a local temperature and concentration gradient to be defined.</p>"
+  "why": "<p>With <span class=\"fl-inline\">\\mathrm{Kn}=\\ell/L\\ll1</span>, many collisions occur over a macroscopic variation length. A small sampling volume can then contain enough collisions for local equilibration while remaining small relative to the gradient scale.</p>",
+  "other": {
+   "A": "<p>Large Knudsen numbers indicate particles cross the region with few collisions, so their histories can depend on distant walls.</p>",
+   "B": "<p>Both the mean free path and characteristic length are positive.</p>",
+   "D": "<p>Without collisions, the local Maxwell distribution needed by this continuum estimate cannot generally be maintained.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Representative molecular speed scales as the square root of temperature while density cancels in the bulk expression.</p>"
+  "why": "<p>In the bulk estimate <span class=\"fl-inline\">n\\ell\\simeq1/\\sigma_c</span> and the speed scale is <span class=\"fl-inline\">v\\propto\\sqrt{kT/m}</span>. For a fixed gas with nearly constant cross section and heat capacity,</p><span class=\"fl-display\">\\frac{\\kappa(T_2)}{\\kappa(T_1)}\\simeq\\sqrt{\\frac{T_2}{T_1}}.</span><p>Quadrupling the absolute temperature then doubles the conductivity.</p>",
+  "other": {
+   "A": "<p>This steep decrease is inconsistent with the faster molecular transport expected on heating at fixed cross section.</p>",
+   "C": "<p>The density drops out but the characteristic molecular speed remains.</p>",
+   "D": "<p>The model contains no activation barrier that would supply an exponential temperature scale.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 30,
-  "why": "<p>For positive conductivity, the flux vector is antiparallel to the temperature gradient, just as passive diffusive flux is antiparallel to a concentration gradient.</p>"
+  "why": "<p>Fourier’s law <span class=\"fl-inline\">\\mathbf j_Q=-\\kappa\\nabla T</span> uses positive <span class=\"fl-inline\">\\kappa</span>. Taking the dot product with the gradient gives</p><span class=\"fl-display\">\\mathbf j_Q\\cdot\\nabla T=-\\kappa|\\nabla T|^2\\le0.</span><p>Thus a nonzero flux points toward decreasing temperature in an isotropic passive medium.</p>",
+  "other": {
+   "A": "<p>The sign concerns a spatial difference and is independent of the temperature zero.</p>",
+   "B": "<p>A negative conductivity in this equation would reverse the heat flow and send energy uphill in temperature.</p>",
+   "D": "<p>Area and duration are positive measures. The direction comes from the spatial temperature gradient.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Convection carries particles with the local fluid while diffusion adds relative down-gradient transport; the two vector contributions superpose near equilibrium.</p>"
+  "why": "<p>In the local fluid frame the number flux is <span class=\"fl-inline\">-D\\nabla n</span>. A laboratory observer also sees the particles carried along at bulk velocity <span class=\"fl-inline\">\\mathbf u</span>. Adding the contributions gives</p><span class=\"fl-display\">\\mathbf J=n\\mathbf u-D\\nabla n.</span><p>A uniform concentration moving with the fluid still produces the first contribution.</p>",
+  "other": {
+   "A": "<p>Diffusivity times velocity has the wrong dimensions for number flux. The bulk velocity must multiply number density.</p>",
+   "B": "<p>Cancellation requires a special relation between bulk flow and concentration gradient. It does not follow from their coexistence.</p>",
+   "D": "<p>Passive diffusion is down the density gradient, requiring the opposite sign for the final term.</p>"
+  }
  },
  "FRQ-01": {
   "page": 32,

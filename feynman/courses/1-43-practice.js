@@ -483,35 +483,38 @@ Feynman.add('1-43', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Combining Fick's law with particle conservation for constant <i>D</i> gives</p>",
+   "prompt": "<p>In one dimension with constant <span class=\"fl-inline\">D</span>, no sources and no bulk flow, what follows from combining Fick’s law with particle conservation?</p>",
    "choices": [
-    "<i>∂ n/∂ t=D ∂<sup>2</sup>n/∂ x<sup>2</sup></i>.",
-    "<i>∂ n/∂ t=-Dn</i>.",
-    "<i>∂ n/∂ t=D ∂ n/∂ x</i>.",
-    "<i>∂<sup>2</sup>n/∂ t<sup>2</sup>=D</i>."
-   ]
+    "<span class=\"fl-inline\">\\partial_t n=D\\,\\partial_x^2 n</span>",
+    "<span class=\"fl-inline\">\\partial_t n=-Dn</span>",
+    "<span class=\"fl-inline\">\\partial_t n=D\\,\\partial_x n</span>",
+    "<span class=\"fl-inline\">\\partial_t^2 n=D</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A diffusion time over distance <i>L</i> scales as</p>",
+   "prompt": "<p>How does the time for free diffusion over a characteristic distance <span class=\"fl-inline\">L</span> scale with <span class=\"fl-inline\">L</span> and diffusion coefficient <span class=\"fl-inline\">D</span>?</p>",
    "choices": [
-    "<i>L/D<sup>2</sup></i>.",
-    "<i>D/L<sup>2</sup></i>.",
-    "<i>L<sup>2</sup>/D</i>.",
-    "<i>LD</i>."
-   ]
+    "<span class=\"fl-inline\">L/D^2</span>",
+    "<span class=\"fl-inline\">D/L^2</span>",
+    "<span class=\"fl-inline\">L^2/D</span>",
+    "<span class=\"fl-inline\">LD</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>In the kinetic model, gas thermal conductivity is approximately</p>",
+   "prompt": "<p>For an ideal gas with fixed heat-capacity ratio <span class=\"fl-inline\">\\gamma</span>, number density <span class=\"fl-inline\">n</span>, mean free path <span class=\"fl-inline\">\\ell</span> and typical speed <span class=\"fl-inline\">v</span>, which expression gives the chapter’s order-of-magnitude thermal conductivity?</p>",
    "choices": [
-    "<i>κ=(γ-1)/(knlv)</i>.",
-    "<i>κ=kn/(lv)</i>.",
-    "<i>κ=kT</i> with no transport factors.",
-    "<i>κ=knlv/(γ-1)</i>."
-   ]
+    "<span class=\"fl-inline\">\\kappa\\sim(\\gamma-1)/(kn\\ell v)</span>",
+    "<span class=\"fl-inline\">\\kappa\\sim kn/(\\ell v)</span>",
+    "<span class=\"fl-inline\">\\kappa\\sim kT</span>",
+    "<span class=\"fl-inline\">\\kappa\\sim kn\\ell v/(\\gamma-1)</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
@@ -519,54 +522,59 @@ Feynman.add('1-43', 'practice', {
    "prompt": "<p>Why is dilute-gas thermal conductivity roughly density independent in the bulk regime?</p>",
    "choices": [
     "More carriers are offset by a proportionally shorter mean free path.",
-    "Molecular speed is proportional to density.",
-    "Heat carries no energy.",
-    "Cross section becomes exactly zero."
-   ]
+    "The typical molecular speed rises in proportion to density.",
+    "Increasing the density eliminates the temperature gradient by definition.",
+    "The collision cross section must decrease inversely with density."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 13,
    "prompt": "<p>The density-independent bulk conductivity result fails as vacuum is approached because</p>",
    "choices": [
-    "container dimensions become infinite automatically.",
-    "Boltzmann's constant changes to zero.",
+    "The chamber length increases in inverse proportion to pressure.",
+    "Boltzmann’s constant decreases on pumping.",
     "mean free path becomes comparable to the apparatus and local-collision assumptions fail.",
-    "molecules gain infinite charge."
-   ]
+    "The mean free path approaches zero."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>The Knudsen number is</p>",
+   "prompt": "<p>For mean free path <span class=\"fl-inline\">\\ell</span> and a macroscopic length <span class=\"fl-inline\">L</span>, what is the Knudsen number?</p>",
    "choices": [
-    "<i>Kn=L/l<sup>2</sup></i>.",
-    "<i>Kn=l/L</i>.",
-    "<i>Kn=kT/l</i>.",
-    "<i>Kn=nσ<sub>c</sub></i>."
-   ]
+    "<span class=\"fl-inline\">\\mathrm{Kn}=L/\\ell^2</span>",
+    "<span class=\"fl-inline\">\\mathrm{Kn}=\\ell/L</span>",
+    "<span class=\"fl-inline\">\\mathrm{Kn}=kT/\\ell</span>",
+    "<span class=\"fl-inline\">\\mathrm{Kn}=n\\sigma_c</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
    "prompt": "<p>A bulk continuum transport description is most justified when</p>",
    "choices": [
-    "<i>Kn&gt;&gt;1</i>.",
-    "<i>Kn&lt;0</i>.",
-    "<i>Kn&lt;&lt;1</i>.",
-    "mean free path is infinite."
-   ]
+    "<span class=\"fl-inline\">\\mathrm{Kn}\\gg1</span>",
+    "<span class=\"fl-inline\">\\mathrm{Kn}&lt;0</span>",
+    "<span class=\"fl-inline\">\\mathrm{Kn}\\ll1</span>",
+    "The mean free path is infinite."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>If cross section is nearly constant, the simple temperature scaling of gas thermal conductivity is approximately</p>",
+   "prompt": "<p>In the dilute bulk regime, assume a fixed molecular mass, heat-capacity ratio and collision cross section. How does the simple thermal-conductivity estimate scale with absolute temperature?</p>",
    "choices": [
-    "<i>κ ∝ 1/T<sup>2</sup></i>.",
-    "<i>κ ∝ √(T)</i>.",
-    "exactly temperature independent.",
-    "<i>κ ∝ e<sup>−T</sup></i> with a dimensional exponent."
-   ]
+    "<span class=\"fl-inline\">\\kappa\\propto T^{-2}</span>",
+    "<span class=\"fl-inline\">\\kappa\\propto\\sqrt T</span>",
+    "<span class=\"fl-inline\">\\kappa</span> is exactly temperature independent.",
+    "<span class=\"fl-inline\">\\kappa\\propto e^{-T/T_0}</span> with a fixed positive <span class=\"fl-inline\">T_0</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
@@ -577,18 +585,20 @@ Feynman.add('1-43', 'practice', {
     "thermal conductivity must be negative.",
     "thermal energy flows from higher temperature toward lower temperature in passive conduction.",
     "area and time always have opposite signs."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>When both bulk velocity and concentration gradient are present, the total number flux is</p>",
+   "prompt": "<p>A dilute tracer has density <span class=\"fl-inline\">n</span>, diffusivity <span class=\"fl-inline\">D</span> and local fluid velocity <span class=\"fl-inline\">\\mathbf u</span>. With no other drives, what is its total number flux?</p>",
    "choices": [
-    "<b><i>J</i></b> <i>=D</i> <b><i>u</i></b> <i>+n</i> ∇ <i>n</i>.",
-    "<b><i>J</i></b> <i>=0</i> by definition.",
-    "<b><i>J</i></b> <i>=n</i> <b><i>u</i></b> <i>-D</i> ∇ <i>n</i>.",
-    "<b><i>J</i></b> <i>=n/D</i> independent of direction."
-   ]
+    "<span class=\"fl-inline\">\\mathbf J=D\\mathbf u+n\\nabla n</span>",
+    "<span class=\"fl-inline\">\\mathbf J=\\mathbf0</span> in every flow",
+    "<span class=\"fl-inline\">\\mathbf J=n\\mathbf u-D\\nabla n</span>",
+    "<span class=\"fl-inline\">\\mathbf J=n\\mathbf u+D\\nabla n</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",
