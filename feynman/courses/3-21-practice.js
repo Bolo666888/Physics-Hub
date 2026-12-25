@@ -249,40 +249,44 @@ Feynman.add('3-21', 'practice', {
     "Bare magnetic flux through every arbitrary surface, independent of current distribution.",
     "Local magnetic field at each point, forced to an integer number of teslas.",
     "Canonical momentum at one selected point, without integrating around the loop."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-22",
    "page": 8,
    "prompt": "<p>Which equation is the density part of superconducting amplitude-phase dynamics?</p>",
    "choices": [
-    "<i>∂<sub>t</sub>ρ=ρ</i> <b><i>v</i></b>, equating scalar density rate with a vector.",
-    "<i>∂<sub>t</sub>ρ+</i> ∇ <i>θ=0</i>, omitting density and velocity from the flux.",
-    "<i>∂<sub>t</sub>ρ=Q/</i>ℏ, treating quantum pressure as a probability source.",
-    "<i>∂<sub>t</sub>ρ+</i> ∇ <i>·(ρ</i> <b><i>v</i></b> <i>)=0</i>."
-   ]
+    "<span class=\"fl-inline\">\\partial_t\\rho=\\rho\\mathbf v</span>.",
+    "<span class=\"fl-inline\">\\partial_t\\rho+\\nabla\\theta=0</span>.",
+    "<span class=\"fl-inline\">\\partial_t\\rho=Q/\\hbar</span>.",
+    "<span class=\"fl-inline\">\\partial_t\\rho+\\nabla\\cdot(\\rho\\mathbf v)=0</span>."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-23",
    "page": 8,
    "prompt": "<p>What is the quantum-pressure energy in the amplitude-phase representation?</p>",
    "choices": [
-    "<i>Q=-q</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b>, which is a magnetic force vector rather than energy.",
-    "<i>Q=</i>ℏ <i>∂<sub>t</sub>ρ</i>, making density change an energy without normalization.",
-    "<i>Q=mρ<sup>2</sup>/2</i>, an arbitrary local interaction term with no gradients.",
-    "<i>Q=-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>√(ρ)/(2m√(ρ))</i>."
-   ]
+    "<span class=\"fl-inline\">Q=-q\\mathbf v\\times\\mathbf B</span>.",
+    "<span class=\"fl-inline\">Q=\\hbar\\,\\partial_t\\rho</span>.",
+    "<span class=\"fl-inline\">Q=m\\rho^2/2</span>.",
+    "<span class=\"fl-inline\">Q=-\\hbar^2\\nabla^2\\sqrt\\rho/(2m\\sqrt\\rho)</span>."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-24",
    "page": 8,
    "prompt": "<p>What is the ideal dc Josephson current-phase relation at zero voltage?</p>",
    "choices": [
-    "<i>J=J<sub>c</sub>δ<sup>2</sup></i>, which loses phase periodicity and current direction.",
-    "<i>J=J<sub>c</sub>sinδ</i>.",
-    "<i>J=V/R</i>, reducing coherent tunneling to ordinary normal resistance.",
-    "<i>J=J<sub>c</sub>coshδ</i>, producing unbounded current with no critical value."
-   ]
+    "<span class=\"fl-inline\">J=J_c\\delta^2</span>.",
+    "<span class=\"fl-inline\">J=J_c\\sin\\delta</span>.",
+    "<span class=\"fl-inline\">J=V/R</span>.",
+    "<span class=\"fl-inline\">J=J_c\\cosh\\delta</span>."
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-25",
@@ -293,40 +297,44 @@ Feynman.add('3-21', 'practice', {
     "The integral supplies the missing probability normalization of each superconductor.",
     "Absolute phases are separately observable, so the integral merely changes units.",
     "The vector potential determines pair density but has no effect on tunneling phase."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-26",
    "page": 9,
    "prompt": "<p>Two coherent paths form a closed loop enclosing flux <i>Φ</i>. What magnetic relative phase do they acquire?</p>",
    "choices": [
-    "<i>qΦ/</i>ℏ up to orientation.",
-    "<i>q|Φ|<sup>2</sup>/</i>ℏ, because interference squares the flux before amplitudes combine.",
-    "ℏ<i>Φ/q</i>, reversing the roles and dimensions of action and charge.",
-    "Zero for every loop because vector potential phases are always removable globally."
-   ]
+    "<span class=\"fl-inline\">q\\Phi/\\hbar</span> up to orientation.",
+    "<span class=\"fl-inline\">q|\\Phi|^2/\\hbar</span>.",
+    "<span class=\"fl-inline\">\\hbar\\Phi/q</span>.",
+    "Zero for every loop."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
    "prompt": "<p>What scalar-potential term accompanies magnetic minimal coupling for charge q?</p>",
    "choices": [
-    "<i>φ/q</i>, which diverges for a neutral particle and has the wrong energy dimensions.",
-    "<i>qφ</i>.",
-    "<i>-q</i> ∇ <i>φ</i>, which is force rather than potential energy.",
-    "<i>qφ<sup>2</sup>/(2m)</i>, squaring voltage and dividing by mass without a physical basis."
-   ]
+    "<span class=\"fl-inline\">\\varphi/q</span>.",
+    "<span class=\"fl-inline\">q\\varphi</span>.",
+    "<span class=\"fl-inline\">-q\\nabla\\varphi</span>.",
+    "<span class=\"fl-inline\">q\\varphi^2/(2m)</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
    "prompt": "<p>Which combination of phase and vector potential is gauge invariant for <i>ψ=√(ρ) e<sup>iθ</sup></i>?</p>",
    "choices": [
-    "ℏ ∇ <i>θ+q</i> <b><i>A</i></b> under the same transformation signs.",
-    "<i>θ-q|</i> <b><i>A</i></b> <i>|<sup>2</sup></i>, subtracting quantities with incompatible dimensions.",
-    "∇ <i>ρ-q</i> <b><i>A</i></b>, replacing phase flow by a density gradient.",
-    "ℏ ∇ <i>θ-q</i> <b><i>A</i></b>."
-   ]
+    "<span class=\"fl-inline\">\\hbar\\nabla\\theta+q\\mathbf A</span>.",
+    "<span class=\"fl-inline\">\\theta-q|\\mathbf A|^2</span>.",
+    "<span class=\"fl-inline\">\\nabla\\rho-q\\mathbf A</span>.",
+    "<span class=\"fl-inline\">\\hbar\\nabla\\theta-q\\mathbf A</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -337,7 +345,8 @@ Feynman.add('3-21', 'practice', {
     "The untransformed canonical phase gradient, because the wavefunction must retain its old phase.",
     "The separate line integral along each open path, even when endpoint phases are not included.",
     "The numerical Hamiltonian matrix in a fixed untransformed wavefunction basis without changing state vectors."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
@@ -348,7 +357,8 @@ Feynman.add('3-21', 'practice', {
     "The entire magnetic coupling, because a constant vector potential can never influence boundary phases.",
     "Terms containing ∇ <i>·</i> <b><i>A</i></b> or derivatives of A.",
     "The <i>q<sup>2</sup>A<sup>2</sup></i> term, because uniformity makes the square of A vanish."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",

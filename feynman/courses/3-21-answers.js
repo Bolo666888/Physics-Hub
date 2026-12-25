@@ -202,101 +202,101 @@ Feynman.add('3-21', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Phase winding quantizes <i>m∮</i> <b><i>v</i></b> <i>· d</i> <b><i>l</i></b> <i>+qΦ</i>; bare flux alone follows only when the circulation term is negligible. Deeper check: Draw contours in a ring and identify which support persistent fluxoid sectors.</p>",
+  "why": "<p>Divide the integrated canonical momentum by the signed carrier charge. Single-valuedness fixes the fluxoid</p><span class=\"fl-display\">\\Phi+\\frac{m}{q}\\oint\\mathbf v\\cdot d\\mathbf l=n\\frac hq.</span><p>A contour inside a ring that encircles the hole can have nonzero winding. A contour that shrinks to a point through nonzero order parameter has zero winding. Changing the winding sector requires a zero of the order parameter to cross the contour.</p>",
   "other": {
-   "B": "<p>Finite penetration or thin geometry can leave nonzero current and shift bare flux.</p>",
-   "C": "<p>Quantization applies to an integrated topological quantity, not local field magnitude.</p>",
-   "D": "<p>Single-point canonical momentum is gauge dependent and not a winding invariant.</p>"
+   "B": "<p>Bare flux is locked to the winding only when the mechanical circulation contribution vanishes or is negligible.</p>",
+   "C": "<p>The winding constrains a loop integral. The local field may vary continuously through the penetration layer.</p>",
+   "D": "<p>The canonical momentum at one point depends on gauge. Its closed circulation supplies the phase constraint.</p>"
   }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The imaginary part of Schrödinger's equation yields continuity with current <i>ρ</i> <b><i>v</i></b>. Deeper check: Use the derivative to expand the acceleration of a one-dimensional velocity field.</p>",
+  "why": "<p>The imaginary part of the amplitude-phase equation balances density change against outward current, with <span class=\"fl-inline\">\\mathbf j=\\rho\\mathbf v</span>. In one dimension the product rule gives</p><span class=\"fl-display\">\\partial_t\\rho+v\\partial_x\\rho=-\\rho\\,\\partial_xv.</span><p>The left side follows a moving element. Applied to velocity, the same derivative gives the element's acceleration <span class=\"fl-inline\">\\partial_t v+v\\partial_xv</span>, which can be nonzero in a steady but spatially varying flow.</p>",
   "other": {
-   "A": "<p>A divergence is required to turn vector flux into local scalar balance.</p>",
-   "B": "<p>Phase gradient contributes through velocity but is not itself the complete flux.</p>",
-   "C": "<p>Quantum pressure belongs to the real phase equation and does not create probability.</p>"
+   "A": "<p>A flux is a vector, while the density rate is a scalar. Net local outflow requires a divergence.</p>",
+   "B": "<p>The phase gradient alone omits both the transported density and the electromagnetic contribution to velocity.</p>",
+   "C": "<p>The curvature energy enters the real phase equation. It does not create particles in the continuity equation.</p>"
   }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Separating the real Schrödinger equation leaves a density-curvature term with energy dimensions and explicit ℏ<i><sup>2</sup></i>. Deeper check: Estimate the magnitude of Q for density varying on length L.</p>",
+  "why": "<p>Write the amplitude as <span class=\"fl-inline\">R=\\sqrt\\rho</span> where <span class=\"fl-inline\">R&gt;0</span>. The real part of the kinetic operator acting on <span class=\"fl-inline\">R</span> leaves a Laplacian contribution after division by the amplitude.</p><span class=\"fl-display\">Q=-\\frac{\\hbar^2}{2m}\\frac{\\nabla^2R}{R}.</span><p>When <span class=\"fl-inline\">R</span> varies appreciably over a length <span class=\"fl-inline\">L</span>, a typical magnitude is <span class=\"fl-inline\">\\hbar^2/(2mL^2)</span>. The sign depends on curvature and a constant positive density gives zero.</p>",
   "other": {
-   "A": "<p>The Lorentz magnetic force is separate and vector valued.</p>",
-   "B": "<p>Density rate does not have energy units under the proposed multiplication.</p>",
-   "C": "<p>Interactions can add pressure, but the named quantum term specifically comes from amplitude gradients.</p>"
+   "A": "<p>This is a vector with force units. The quantity entering the phase equation is an energy.</p>",
+   "B": "<p>Differentiating a density in time and multiplying by action gives energy times density.</p>",
+   "C": "<p>A purely local square has no curvature information and would survive in a uniform-density region.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Weak coherent pair tunneling produces a <i>2π</i>-periodic odd function whose leading ideal form is <i>J<sub>c</sub>sinδ</i>. Deeper check: Distinguish the zero-voltage dc effect from the constant-voltage ac effect.</p>",
+  "why": "<p>In the ideal weak-tunneling model the pair-transfer current is proportional to the imaginary part of a relative phase factor. Since <span class=\"fl-inline\">\\mathrm{Im}(e^{i\\delta})=\\sin\\delta</span>,</p><span class=\"fl-display\">J=J_c\\sin\\delta.</span><p>At zero voltage the phase can stay fixed and support a dc current. A constant nonzero voltage advances the phase at signed rate <span class=\"fl-inline\">qV/\\hbar</span> and gives oscillations at frequency <span class=\"fl-inline\">|qV|/h</span>.</p>",
   "other": {
-   "A": "<p>A squared phase is neither periodic nor odd.</p>",
-   "C": "<p>Normal quasiparticle current can coexist, but it is not the Josephson supercurrent relation.</p>",
-   "D": "<p>Hyperbolic cosine is unbounded and even, contradicting the ideal junction symmetry.</p>"
+   "A": "<p>A square is even, so reversing phase would fail to reverse the current. It also fails the <span class=\"fl-inline\">2\\pi</span> periodicity test.</p>",
+   "C": "<p>Ohm's law for a resistor would force zero current at zero voltage. The coherent junction can support a phase-biased current.</p>",
+   "D": "<p>The hyperbolic cosine is neither periodic nor bounded by one and would predict maximum-scale current at zero phase.</p>"
   }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Endpoint order-parameter phases shift under gauge transformations, while the link integral shifts oppositely, preserving the physical junction phase. Deeper check: Derive the symmetric two-junction envelope <i>2J<sub>c</sub>|cos(πΦ/Φ<sub>0</sub>)|</i>.</p>",
+  "why": "<p>Across a link from 1 to 2 the endpoint difference gains <span class=\"fl-inline\">q(\\chi_2-\\chi_1)/\\hbar</span>. Subtracting <span class=\"fl-inline\">(q/\\hbar)\\int_1^2\\mathbf A\\cdot d\\mathbf l</span> removes exactly that change.</p><p>In a symmetric two-junction loop with negligible self-inductance, write the two link phases as <span class=\"fl-inline\">\\bar\\delta\\pm\\pi\\Phi/\\Phi_0</span> up to orientation. Adding their sine currents gives</p><span class=\"fl-display\">J=2J_c\\sin\\bar\\delta\\cos(\\pi\\Phi/\\Phi_0).</span><p>Maximizing over the common phase gives <span class=\"fl-inline\">2J_c|\\cos(\\pi\\Phi/\\Phi_0)|</span>.</p>",
   "other": {
-   "B": "<p>Normalization concerns amplitude magnitude and does not repair gauge phase.</p>",
-   "C": "<p>Absolute phase depends on convention; only appropriate differences are observable.</p>",
-   "D": "<p>Magnetic phase directly modulates coherent tunneling.</p>"
+   "B": "<p>The line integral changes the phase comparison. The squared order-parameter magnitudes already fix the densities.</p>",
+   "C": "<p>Local phases change under a gauge transformation. Their endpoint difference alone can change as well.</p>",
+   "D": "<p>An enclosed magnetic flux alters the phase difference between paths even when the pair densities stay fixed.</p>"
   }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The difference of path integrals is the closed integral <i>q∮</i> <b><i>A</i></b> <i>· d</i> <b><i>l</i></b> <i>/</i>ℏ<i>=qΦ/</i>ℏ by Stokes' theorem. Deeper check: Reverse the loop orientation and track the interference phase without changing the enclosed flux magnitude.</p>",
+  "why": "<p>Traverse the first path forward and return along the second. The relative magnetic phase is the difference of the two path actions divided by <span class=\"fl-inline\">\\hbar</span>.</p><span class=\"fl-display\">\\Delta\\theta=\\frac q\\hbar\\oint\\mathbf A\\cdot d\\mathbf l=\\frac{q\\Phi}{\\hbar}.</span><p>Reversing the contour reverses the signed flux and the phase. The magnitude of the flux stays the same, and a purely cosine interference term is even in this phase.</p>",
   "other": {
-   "B": "<p>Probability is squared only after adding amplitudes; the phase itself remains linear in flux.</p>",
-   "C": "<p>The proposed reciprocal expression is not dimensionless.</p>",
-   "D": "<p>A gauge can remove local A in some regions but cannot erase a nonzero gauge-invariant closed-loop phase.</p>"
+   "B": "<p>Flux enters linearly in the phase. Squaring the combined amplitude happens only after the phase factors are included.</p>",
+   "C": "<p>Charge times flux has units of action, which must be divided by <span class=\"fl-inline\">\\hbar</span> to give a dimensionless angle.</p>",
+   "D": "<p>A single-valued gauge function contributes zero to the closed integral of its gradient, leaving any nontrivial loop phase intact.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Electric potential energy is signed charge times scalar potential, consistent with <b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂<sub>t</sub></i> <b><i>A</i></b>. Deeper check: Set both electromagnetic potentials to zero and recover the free Schrödinger equation.</p>",
+  "why": "<p>Electric potential is potential energy per charge. A signed charge <span class=\"fl-inline\">q</span> therefore has scalar potential energy <span class=\"fl-inline\">q\\varphi</span>. Its gradient gives the electrostatic force <span class=\"fl-inline\">-q\\nabla\\varphi</span>.</p><p>With both <span class=\"fl-inline\">\\varphi</span> and <span class=\"fl-inline\">\\mathbf A</span> zero, the Hamiltonian is <span class=\"fl-inline\">-\\hbar^2\\nabla^2/(2m)</span>, recovering free evolution without any charge dependence.</p>",
   "other": {
-   "A": "<p>Potential divided by charge is not an energy.</p>",
-   "C": "<p>The gradient produces part of the electric force, not the Hamiltonian's scalar potential energy.</p>",
-   "D": "<p>Minimal electromagnetic coupling contains a term linear in <i>φ</i>, not the proposed square.</p>"
+   "A": "<p>Dividing again by charge gives energy per charge squared and fails for neutral particles.</p>",
+   "C": "<p>This is the gradient force from a scalar potential, with an extra inverse length.</p>",
+   "D": "<p>The scalar energy must change sign with the scalar potential at fixed charge. A square would erase that sign.</p>"
   }
  },
  "MCQ-28": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Gauge transformation adds <i>q</i> ∇ <i>χ</i> to ℏ ∇ <i>θ</i> and the same amount to <i>q</i> <b><i>A</i></b>, so their difference remains fixed. Deeper check: Use the invariant combination to prove current is gauge independent.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\theta'=\\theta+q\\chi/\\hbar</span> and <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\chi</span>, direct substitution gives</p><span class=\"fl-display\">\\hbar\\nabla\\theta'-q\\mathbf A'=\\hbar\\nabla\\theta-q\\mathbf A.</span><p>The density is invariant because the transformation changes only the phase. Multiplying the invariant combination by <span class=\"fl-inline\">\\rho/m</span> therefore gives the same probability current in both gauges.</p>",
   "other": {
-   "A": "<p>The sum doubles the gauge-dependent addition rather than canceling it.</p>",
-   "B": "<p>A phase and an energy-like <i>qA<sup>2</sup></i> term cannot form the velocity momentum.</p>",
-   "C": "<p>Density is invariant already and does not supply the compensating phase gradient.</p>"
+   "A": "<p>The gauge terms add here, giving a spurious <span class=\"fl-inline\">2q\\nabla\\chi</span>.</p>",
+   "B": "<p>Phase is dimensionless, while charge times squared vector potential has different dimensions.</p>",
+   "C": "<p>The density gradient has no compensating gauge shift and does not have momentum units.</p>"
   }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Consistent transformation changes intermediate phases but preserves complete amplitudes and their absolute-square detector probabilities. Deeper check: Explain why gauge redundancy is a consistency principle rather than experimental indeterminacy.</p>",
+  "why": "<p>A gauge change multiplies contributions reaching a common detector from a common source by the same endpoint phase. If their total is <span class=\"fl-inline\">A</span>, the new total is <span class=\"fl-inline\">e^{i\\eta}A</span> and</p><span class=\"fl-display\">|e^{i\\eta}A|^2=|A|^2.</span><p>The predictions are unique when fields, preparation and detection are fixed. Gauge freedom concerns the choice of variables used to calculate them.</p>",
   "other": {
-   "B": "<p>The wavefunction phase must transform, so its canonical gradient does not remain fixed.</p>",
-   "C": "<p>An open-path integral is gauge dependent; endpoint state phases complete the invariant prediction.</p>",
-   "D": "<p>Representations and state components must transform together to preserve matrix predictions.</p>"
+   "B": "<p>The phase gradient changes by <span class=\"fl-inline\">q\\nabla\\chi/\\hbar</span> together with the transformed potential.</p>",
+   "C": "<p>An open line integral alone gains the difference of the gauge function at its ends.</p>",
+   "D": "<p>Both the state representation and the Hamiltonian must be transformed consistently. Their separate entries can change.</p>"
   }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Spatial derivatives of a constant A are zero, although A still multiplies momentum and contributes its square. Deeper check: Expand the one-dimensional operator on a test wavefunction to display every term.</p>",
+  "why": "<p>A spatially uniform <span class=\"fl-inline\">A</span> commutes with <span class=\"fl-inline\">p=-i\\hbar\\partial_x</span>. In one dimension the ordered square reduces to</p><span class=\"fl-display\">(p-qA)^2\\psi=-\\hbar^2\\psi''+2iq\\hbar A\\psi'+q^2A^2\\psi.</span><p>Only the derivative-of-potential contribution <span class=\"fl-inline\">iq\\hbar A'\\psi</span> drops out. A uniform potential can still vary in time or affect the boundary phase on a ring.</p>",
   "other": {
-   "A": "<p>Uniform A commutes with derivatives but leaves two equal cross terms.</p>",
-   "B": "<p>In simply connected free space it may be gauged away, yet topology or boundary conditions can retain a phase effect.</p>",
-   "D": "<p>A nonzero constant vector has a nonzero square.</p>"
+   "A": "<p>The wavefunction can have a nonzero spatial derivative even where <span class=\"fl-inline\">A</span> is constant.</p>",
+   "B": "<p>A gauge choice that removes a uniform potential locally may change the representation of the boundary condition.</p>",
+   "D": "<p>The square of a nonzero constant is still nonzero. Uniformity constrains derivatives.</p>"
   }
  },
  "MCQ-31": {
