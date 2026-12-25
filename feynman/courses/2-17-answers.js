@@ -342,7 +342,7 @@ Feynman.add('2-17', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 24,
-  "why": "<p>In vacuum the mutual coefficient is proportional to the double integral over the two oriented loops,</p><span class=\"fl-display\">M=\\frac{\\mu_0}{4\\pi}\\oint_{C_1}\\oint_{C_2}</span><span class=\"fl-display\">{}\\frac{d\\boldsymbol\\ell_1\\cdot d\\boldsymbol\\ell_2}{|\\mathbf r_1-\\mathbf r_2|}.</span><p>The distance and the dot product are symmetric when the loop labels are exchanged. Hence <span class=\"fl-inline\">M_{12}=M_{21}</span> for consistent orientations.</p>",
+  "why": "<p>In vacuum, let <span class=\"fl-inline\">r_{12}=|\\mathbf r_1-\\mathbf r_2|</span> be the separation of two oriented wire elements. For distinct loops the mutual coefficient is</p><span class=\"fl-display\">M=\\frac{\\mu_0}{4\\pi}\\oint_{C_1}\\oint_{C_2}\\frac{d\\boldsymbol\\ell_1\\cdot d\\boldsymbol\\ell_2}{r_{12}}.</span><p>The distance and the dot product are symmetric when the loop labels are exchanged. Hence <span class=\"fl-inline\">M_{12}=M_{21}</span> for consistent orientations.</p>",
   "other": {
    "A": "<p>Separated circuits can have nonzero reciprocal coupling.</p>",
    "C": "<p>Mutual coupling is not generally the sum of self-inductances.</p>",
@@ -432,71 +432,71 @@ Feynman.add('2-17', 'answers', {
  "MCQ-44": {
   "answer": "C",
   "page": 29,
-  "why": "<p>The cross term accounts for overlapping fields with sign set by chosen current orientations. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Each linkage includes the current in the other loop. Substitute <span class=\"fl-inline\">\\lambda_1=L_1I_1+MI_2</span> and <span class=\"fl-inline\">\\lambda_2=MI_1+L_2I_2</span> into the linear energy formula.</p><span class=\"fl-display\">U=\\tfrac12(I_1\\lambda_1+I_2\\lambda_2)</span><span class=\"fl-display\">=\\tfrac12L_1I_1^2+\\tfrac12L_2I_2^2+MI_1I_2.</span><p>The two half-weighted mutual contributions combine into one signed cross term.</p>",
   "other": {
-   "A": "<p>Stored energy must vanish when both currents vanish. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>This is not symmetric and has incorrect scaling. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>These are linkage-like terms and lack energy dimensions. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Stored energy must vanish when both currents vanish.</p>",
+   "B": "<p>This is not symmetric and has incorrect scaling.</p>",
+   "D": "<p>These are linkage-like terms and lack energy dimensions.</p>"
   }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 30,
-  "why": "<p>The sign depends on orientations; only the total energy for all current choices must not be negative. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>The overlap term is proportional to <span class=\"fl-inline\">\\int\\mathbf B_1\\cdot\\mathbf B_2\\,dV</span> in vacuum. Opposing fields reduce the sum of the self-energies. For two identical perfectly coupled windings with equal opposing currents, the cross term can cancel both self terms exactly, giving zero total energy.</p>",
   "other": {
-   "B": "<p>Passive self-inductances are positive. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Reciprocity concerns equality of mutual coefficients, not their orientation sign. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Passivity forbids an unbounded negative quadratic. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Passive self-inductances are positive.</p>",
+   "C": "<p>Reciprocity concerns equality of mutual coefficients, not their orientation sign.</p>",
+   "D": "<p>Passivity forbids an unbounded negative quadratic.</p>"
   }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Magnetic co-energy differentiated at fixed currents gives this interaction force. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>For fixed currents the appropriate force follows from the positive coordinate derivative of magnetic coenergy. With both self-inductances constant, only the interaction term depends on <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">F_x=\\left(\\frac{\\partial W'}{\\partial x}\\right)_{I_1,I_2}=I_1I_2\\frac{dM}{dx}.</span><p>The force reverses if just one current reverses.</p>",
   "other": {
-   "B": "<p>Changing coupling is what produces position-dependent interaction. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>This lacks any geometry derivative and has wrong units. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>This has incorrect dependence and units. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Changing coupling is what produces position-dependent interaction.</p>",
+   "C": "<p>This lacks any geometry derivative and has wrong units.</p>",
+   "D": "<p>This has incorrect dependence and units.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 31,
-  "why": "<p>The mechanical force must include source work; co-energy packages the correct fixed-current accounting. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>For a single linear winding with current held constant, <span class=\"fl-inline\">d\\lambda=I\\,dL</span>. The source delivers <span class=\"fl-inline\">I\\,d\\lambda=I^2dL</span> and the field stores only <span class=\"fl-inline\">\\tfrac12 I^2dL</span>. The difference is mechanical work,</p><span class=\"fl-display\">F_x\\,dx=I\\,d\\lambda-dU_B=\\tfrac12 I^2dL.</span><p>Taking the negative derivative of stored field energy alone would give the wrong sign.</p>",
   "other": {
-   "A": "<p>Force is an energy derivative and has different units. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Inductance and mutual inductance can depend on position. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Idealized or feedback-controlled current sources are common models. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Force is an energy derivative and has different units.</p>",
+   "C": "<p>Inductance and mutual inductance can depend on position.</p>",
+   "D": "<p>Idealized or feedback-controlled current sources are common models.</p>"
   }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 31,
-  "why": "<p>Nonnegative magnetic energy for every pair of currents requires the inductance matrix to be positive semidefinite. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Nonnegative energy is required for every current pair. With <span class=\"fl-inline\">L_1&gt;0</span>, choose <span class=\"fl-inline\">I_1=-MI_2/L_1</span> to minimize the energy for fixed <span class=\"fl-inline\">I_2</span>. Then</p><span class=\"fl-display\">U_{\\min}=\\tfrac12\\left(L_2-\\frac{M^2}{L_1}\\right)I_2^2.</span><p>The coefficient must be nonnegative, giving <span class=\"fl-inline\">M^2\\le L_1L_2</span>. This is the determinant condition on the inductance matrix.</p>",
   "other": {
-   "A": "<p>Geometry does not impose this equality and it often violates the bound. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>That permits a current combination with negative unbounded quadratic energy. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Ordinary linked coils have nonzero mutual inductance. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Geometry does not impose this equality and it often violates the bound.</p>",
+   "C": "<p>That permits a current combination with negative unbounded quadratic energy.</p>",
+   "D": "<p>Ordinary linked coils have nonzero mutual inductance.</p>"
   }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 32,
-  "why": "<p>The mutual-inductance bound is equivalent to <i>|k|≤1</i>; equality is ideal perfect coupling. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Divide <span class=\"fl-inline\">M^2\\le L_1L_2</span> by the positive product of self-inductances. This gives <span class=\"fl-inline\">k^2\\le1</span>, hence <span class=\"fl-inline\">|k|\\le1</span>. Both signs of <span class=\"fl-inline\">k</span> are possible and ideal complete coupling reaches unit magnitude.</p>",
   "other": {
-   "B": "<p>Passivity supplies a strict upper magnitude. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>That expression generally has units, whereas <i>k</i> is dimensionless. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>This violates nonnegative energy. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Any larger magnitude would allow negative total magnetic energy for a suitable combination of currents.</p>",
+   "C": "<p>That expression generally has units, whereas <i>k</i> is dimensionless.</p>",
+   "D": "<p>This violates nonnegative energy.</p>"
   }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 33,
-  "why": "<p>This workflow exposes changing contacts, source work, and field storage before a compact flux or energy shortcut is used. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Begin with the actual path and material velocity at each contact. Compare the integral of <span class=\"fl-inline\">\\mathbf E+\\mathbf v_{\\rm material}\\times\\mathbf B</span> with a flux derivative only after checking the moving boundary. Then account for source work, field energy, reaction forces and any angular momentum carried by the fields.</p>",
   "other": {
-   "A": "<p>External drives and electric fields must be included. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>That fails in classic contact-changing exceptions. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Field energy and angular momentum can be essential system variables. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>External drives and electric fields must be included.</p>",
+   "B": "<p>That fails in classic contact-changing exceptions.</p>",
+   "C": "<p>Field energy and angular momentum can be essential system variables.</p>"
   }
  },
  "FRQ-01": {

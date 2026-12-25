@@ -521,11 +521,12 @@ Feynman.add('2-17', 'practice', {
    "page": 15,
    "prompt": "<p>What is the magnetic energy of two fixed coupled linear circuits?</p>",
    "choices": [
-    "<i>U=½(L<sub>1</sub>+L<sub>2</sub>)</i> independent of current.",
-    "<i>U=MI<sub>1</sub>/I<sub>2</sub></i>",
-    "<i>U=½L<sub>1</sub>I<sub>1</sub><sup>2</sup>+½L<sub>2</sub>I<sub>2</sub><sup>2</sup>+MI<sub>1</sub>I<sub>2</sub></i>",
-    "<i>U=L<sub>1</sub>I<sub>1</sub>+L<sub>2</sub>I<sub>2</sub></i>"
-   ]
+    "<span class=\"fl-inline\">U=\\tfrac12(L_1+L_2)</span> independent of current",
+    "<span class=\"fl-inline\">U=MI_1/I_2</span>",
+    "<span class=\"fl-inline\">U=\\tfrac12L_1I_1^2+\\tfrac12L_2I_2^2+MI_1I_2</span>",
+    "<span class=\"fl-inline\">U=L_1I_1+L_2I_2</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-45",
@@ -536,40 +537,44 @@ Feynman.add('2-17', 'practice', {
     "Self-inductances must then also be negative.",
     "A negative cross term means reciprocity fails.",
     "Energy conservation permits unlimited negative total energy."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>For two coils whose mutual inductance varies with coordinate <i>x</i>, what ideal fixed-current force follows under a consistent convention?</p>",
+   "prompt": "<p>Two rigid coils have fixed self-inductances and signed mutual inductance <span class=\"fl-inline\">M(x)</span>. In a linear medium with both currents maintained, what is the magnetic force conjugate to <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
-    "<i>F<sub>x</sub>=I<sub>1</sub>I<sub>2</sub> dM/dx</i>",
-    "<i>F<sub>x</sub>=0</i> whenever <i>M</i> changes.",
-    "<i>F<sub>x</sub>=I<sub>1</sub>+I<sub>2</sub></i>",
-    "<i>F<sub>x</sub>=M/(I<sub>1</sub>I<sub>2</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">F_x=I_1I_2\\,dM/dx</span>",
+    "<span class=\"fl-inline\">F_x=0</span> whenever <span class=\"fl-inline\">M</span> changes",
+    "<span class=\"fl-inline\">F_x=I_1+I_2</span>",
+    "<span class=\"fl-inline\">F_x=M/(I_1I_2)</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>Why is differentiating stored field energy with respect to position at fixed current potentially misleading?</p>",
+   "prompt": "<p>Why can using the negative position derivative of stored field energy alone at fixed current give the wrong force?</p>",
    "choices": [
     "Because force and energy have the same units.",
     "Ideal current sources exchange work as the inductance changes.",
     "Because energy has no position dependence.",
     "Because currents can never be controlled."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 15,
    "prompt": "<p>What bound must passive two-coil inductances satisfy?</p>",
    "choices": [
-    "<i>M=L<sub>1</sub>+L<sub>2</sub></i> for all coils.",
-    "<i>M<sup>2</sup>≤ L<sub>1</sub>L<sub>2</sub></i>",
-    "<i>M<sup>2</sup>&gt;L<sub>1</sub>L<sub>2</sub></i> is mandatory.",
-    "<i>M=0</i> is the only possible value."
-   ]
+    "<span class=\"fl-inline\">M=L_1+L_2</span> for all coils",
+    "<span class=\"fl-inline\">M^2\\le L_1L_2</span>",
+    "<span class=\"fl-inline\">M^2&gt;L_1L_2</span> is mandatory",
+    "<span class=\"fl-inline\">M=0</span> is the only possible value"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
@@ -580,7 +585,8 @@ Feynman.add('2-17', 'practice', {
     "<i>|k|</i> has no upper bound.",
     "<i>|k|=√(L<sub>1</sub>L<sub>2</sub>)</i>",
     "<i>|k|=2</i>"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
@@ -591,7 +597,8 @@ Feynman.add('2-17', 'practice', {
     "Draw any convenient loop and differentiate its flux without checking motion.",
     "Ignore fields after writing a circuit equation.",
     "Identify actual material paths, integrate local electric and motional forces, and audit field plus mechanical energy and momentum."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "FRQ-01",
