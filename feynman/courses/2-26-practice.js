@@ -638,25 +638,29 @@ Feynman.add('2-26', 'practice', {
    "id": "FRQ-13",
    "page": 19,
    "title": "Proper time and four-force",
-   "prompt": "<p><b>(a) [3 points]</b> Derive proper time from the interval.</p><p><b>(b) [3 points]</b> Relate derivatives.</p><p><b>(c) [3 points]</b> Write four-force components.</p><p><b>(d) [3 points]</b> Check the rest limit.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Derive proper time from the interval.</p><p><b>(b) [3 points]</b> Relate derivatives.</p><p><b>(c) [3 points]</b> Write four-force components.</p><p><b>(d) [3 points]</b> Check the rest limit.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Covariant Lorentz force",
-   "prompt": "<p><b>(a) [3 points]</b> Write the compact equation.</p><p><b>(b) [3 points]</b> Recover spatial force.</p><p><b>(c) [3 points]</b> Recover the energy equation.</p><p><b>(d) [3 points]</b> Prove four-force orthogonality.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Write the compact equation.</p><p><b>(b) [3 points]</b> Recover spatial force.</p><p><b>(c) [3 points]</b> Recover the energy equation.</p><p><b>(d) [3 points]</b> Prove four-force orthogonality.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Parallel acceleration",
-   "prompt": "<p><b>(a) [3 points]</b> Differentiate relativistic momentum along velocity.</p><p><b>(b) [3 points]</b> Obtain the force relation.</p><p><b>(c) [3 points]</b> Interpret the high-speed limit.</p><p><b>(d) [3 points]</b> Compare with power.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Differentiate relativistic momentum along velocity.</p><p><b>(b) [3 points]</b> Obtain the force relation.</p><p><b>(c) [3 points]</b> Interpret the high-speed limit.</p><p><b>(d) [3 points]</b> Compare with power.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 20,
    "title": "Transverse magnetic bending",
-   "prompt": "<p><b>(a) [3 points]</b> Write the Lorentz force.</p><p><b>(b) [3 points]</b> Show energy constancy.</p><p><b>(c) [3 points]</b> Relate force and transverse acceleration.</p><p><b>(d) [3 points]</b> Find the orbit radius.</p>"
+   "prompt": "<p>A particle of mass <span class=\"fl-inline\">m</span> and nonzero charge <span class=\"fl-inline\">q</span> moves at speed <span class=\"fl-inline\">0&lt;u&lt;c</span> perpendicular to a uniform magnetic field of magnitude <span class=\"fl-inline\">B</span>. Take the electric field to be zero and neglect radiation.</p><p><b>(a) (3 points)</b> Write the Lorentz force and specify its direction.</p><p><b>(b) (3 points)</b> Show that the energy is constant.</p><p><b>(c) (3 points)</b> Relate force to transverse acceleration.</p><p><b>(d) (3 points)</b> Find the orbit radius.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
