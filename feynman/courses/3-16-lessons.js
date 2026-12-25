@@ -68,7 +68,7 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Partition a line into cells of width <i>b</i>. If <i>C<sub>n</sub></i> is a discrete normalized amplitude, define <i>ψ(x<sub>n</sub>) ≈ C<sub>n</sub>/√(b)</i>. Then <i>Σ<sub>n</sub>|C<sub>n</sub>|<sup>2</sup> ≈ Σ<sub>n</sub>|ψ(x<sub>n</sub>)|<sup>2</sup>b→∫|ψ|<sup>2</sup>dx</i>. The factor <i>√(b)</i> explains why a continuous wavefunction has units. Inner products similarly become ⟨<i>φ|ψ</i>⟩<i>=∫φ<sup>*</sup>(x)ψ(x)dx</i>.</p>",
+    "body": "<p><b>From bins to density.</b> Partition the line into cells of width <span class=\"fl-inline\">b</span>. For a smooth packet and a consistent phase convention, <span class=\"fl-inline\">C_n\\simeq\\sqrt b\\,\\psi(x_n)</span>. A narrower cell then carries a smaller probability even when the density is unchanged.</p><span class=\"fl-display\">\\sum_n|C_n|^2\\simeq\\sum_n|\\psi(x_n)|^2 b</span><span class=\"fl-display\">\\longrightarrow \\int|\\psi(x)|^2dx.</span><p>A normalized packet gives one in the limit. The dimensionless cell amplitude carries a factor <span class=\"fl-inline\">\\sqrt b</span>, so the pointwise wavefunction has units <span class=\"fl-inline\">L^{-1/2}</span>.</p><p><b>Inner products.</b> Apply the same conversion separately to each member of a discrete inner product. With one of the amplitudes conjugated, the two square-root factors give the integration width,</p><span class=\"fl-display\">\\langle\\varphi|\\psi\\rangle=\\int\\varphi^*(x)\\psi(x)\\,dx.</span>",
     "heading": "Derivation"
    },
    {
@@ -76,7 +76,7 @@ Feynman.add('3-16', 'lessons', [
     "heading": "What we can measure"
    },
    {
-    "body": "<p>Check units: <i>|ψ|<sup>2</sup>dx</i> is dimensionless. Check normalization before interpreting density. Multiplying <i>ψ</i> by one global phase leaves every position probability unchanged but not the relative phase between different state components.</p>",
+    "body": "<p>Check that <span class=\"fl-inline\">|\\psi(x)|^2dx</span> is dimensionless and has unit integral over the line. Multiplying the entire state by <span class=\"fl-inline\">e^{i\\alpha}</span> preserves every position probability <b>and</b> every relative phase. Changing only one component's phase can alter interference when the components overlap.</p>",
     "heading": "Independent checks"
    },
    {
@@ -102,6 +102,12 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Subtract the two cumulative probabilities to get <span class=\"fl-inline\">(3/4)^3-(1/2)^3=19/64</span>. Different resolved positions are orthogonal outcomes of a position measurement. Summing amplitudes across them before squaring would describe a different coherent projection and would also require a properly normalized test function.</p>"
+   },
+   {
+    "heading": "Self-check - Global and relative phase",
+    "kind": "check",
+    "body": "<p>At one detector position two coherent contributions are both <span class=\"fl-inline\">a</span>. How does the local density change if both acquire the factor <span class=\"fl-inline\">i</span>? What if just one acquires it?</p>",
+    "answer": "<p>The initial density is <span class=\"fl-inline\">|2a|^2=4|a|^2</span>. A common factor gives <span class=\"fl-inline\">|2ia|^2=4|a|^2</span>. With only one phase changed, the density becomes <span class=\"fl-inline\">|(1+i)a|^2=2|a|^2</span>. The relative quarter turn has removed the constructive cross term at this position.</p>"
    }
   ]
  },
@@ -118,7 +124,7 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Insert position completeness into ⟨ <i>p|ψ</i>⟩ to obtain the forward transform. Insert momentum completeness into ⟨ <i>x|ψ</i>⟩ to obtain the inverse. Combining them uses <i>∫ </i><span class=\"fl-inline\">e^{ip(x-x')/\\hbar}</span><i>dp/(2π</i>ℏ<i>)=δ(x-x')</i>, which also fixes ⟨ <i>p'|p</i>⟩<i>=2π</i>ℏ<i>δ(p-p')</i>. Thus <i>P(dp)=|φ(p)|<sup>2</sup>dp/(2π</i>ℏ<i>)</i> and Parseval's relation carry the same measure. A spatial translation multiplies <i>φ(p)</i> by a unit phase, while multiplication by a spatial phase shifts its momentum distribution. For a Gaussian <i>ψ=K </i><span class=\"fl-inline\">e^{-x^2/(4\\sigma^2)}</span>, completing the square yields <i>Δ p=</i>ℏ<i>/(2σ)</i>.</p>",
+    "body": "<p><b>Projection.</b> Insert <span class=\"fl-inline\">\\int |x\\rangle\\langle x|\\,dx=I</span> in <span class=\"fl-inline\">\\langle p|\\psi\\rangle</span>. The conjugate overlap <span class=\"fl-inline\">\\langle p|x\\rangle=e^{-ipx/\\hbar}</span> gives the negative sign in the forward transform. Reconstructing <span class=\"fl-inline\">\\psi(x)</span> inserts momentum completeness with a positive phase and the measure <span class=\"fl-inline\">dp/(2\\pi\\hbar)</span>.</p><p><b>Why the measure matters.</b> Composing the transforms returns the input because the inner integral is</p><span class=\"fl-display\">\\int e^{ip(x-x')/\\hbar}\\frac{dp}{2\\pi\\hbar}=\\delta(x-x').</span><p>Integrating two momentum waves over position instead gives <span class=\"fl-inline\">\\langle p'|p\\rangle=2\\pi\\hbar\\delta(p-p')</span>. The momentum probability element is <span class=\"fl-inline\">|\\phi(p)|^2dp/(2\\pi\\hbar)</span>.</p><p><b>Translation and impulse.</b> Change variables in the forward integral to obtain</p><span class=\"fl-display\">\\psi(x-x_0)\\ \\longleftrightarrow\\ e^{-ipx_0/\\hbar}\\phi(p),</span><span class=\"fl-display\">e^{ip_0x/\\hbar}\\psi(x)\\ \\longleftrightarrow\\ \\phi(p-p_0).</span><p>The first transformation leaves momentum weights unchanged. The second moves their center by <span class=\"fl-inline\">p_0</span>.</p><p><b>A Gaussian check.</b> A wave proportional to <span class=\"fl-inline\">e^{-x^2/(4\\sigma^2)}</span> has position variance <span class=\"fl-inline\">\\sigma^2</span>. Completing the Fourier square gives <span class=\"fl-inline\">\\phi(p)\\propto e^{-\\sigma^2p^2/\\hbar^2}</span>. Squaring the modulus gives <span class=\"fl-inline\">\\Delta p=\\hbar/(2\\sigma)</span> and <span class=\"fl-inline\">\\Delta x\\Delta p=\\hbar/2</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -126,7 +132,7 @@ Feynman.add('3-16', 'lessons', [
     "heading": "What we can measure"
    },
    {
-    "body": "<p>Compose the forward and inverse transforms and recover the delta kernel. Use Parseval's relation: <i>∫|ψ|<sup>2</sup>dx=∫|φ|<sup>2</sup>dp/(2π</i>ℏ<i>)</i>. Translating the packet must not change <i>|φ|<sup>2</sup></i>. Dimensional analysis confirms <i>φ</i> has units <i>L<sup>1/2</sup></i>, while <i>2π</i>ℏ<i>δ(p-p')</i> is dimensionless.</p>",
+    "body": "<p>Insert the momentum identity between the bra and ket of a normalized packet. The two representations give the same norm,</p><span class=\"fl-display\">\\int |\\psi|^2 dx=\\int|\\phi|^2\\frac{dp}{2\\pi\\hbar}=1.</span><p>Here <span class=\"fl-inline\">[\\phi]=L^{1/2}</span>. The overlap <span class=\"fl-inline\">2\\pi\\hbar\\delta(p-p')</span> has units of <b>length</b> because the momentum delta carries inverse momentum. Integrating it with <span class=\"fl-inline\">dp/(2\\pi\\hbar)</span> gives a dimensionless unit weight.</p>",
     "heading": "Independent checks"
    },
    {
@@ -152,6 +158,12 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>No. The quantity <span class=\"fl-inline\">h/L</span> measures the location of a first zero. The probability density has oscillatory tails falling only as <span class=\"fl-inline\">1/(p-p_0)^2</span>, so its second moment diverges. Smoothing the spatial edges can suppress these high-momentum tails.</p>"
+   },
+   {
+    "heading": "Self-check - Moving the Fourier prefactor",
+    "kind": "check",
+    "body": "<p>A classmate writes <span class=\"fl-inline\">\\tilde\\phi=\\phi/\\sqrt{2\\pi\\hbar}</span> and integrates <span class=\"fl-inline\">|\\tilde\\phi|^2</span> directly against <span class=\"fl-inline\">dp</span>. What inverse transform recovers the same packet? Does a given momentum interval have the same probability?</p>",
+    "answer": "<p>Substitute <span class=\"fl-inline\">\\phi=\\sqrt{2\\pi\\hbar}\\,\\tilde\\phi</span> in the original inverse. One square root remains in the denominator,</p><span class=\"fl-display\">\\psi(x)=\\frac{1}{\\sqrt{2\\pi\\hbar}}\\int e^{ipx/\\hbar}\\tilde\\phi(p)\\,dp.</span><p>The probability elements agree point by point because <span class=\"fl-inline\">|\\tilde\\phi|^2dp=|\\phi|^2dp/(2\\pi\\hbar)</span>.</p>"
    }
   ]
  },
@@ -168,7 +180,7 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Begin with discrete orthogonality ⟨ <i>n'|n</i>⟩<i>=δ<sub>n'n</sub></i> and scale <i>|x<sub>n</sub></i>⟩ <i>≈ |n</i>⟩<i>/√(b)</i>. The Kronecker delta divided by <i>b</i> approaches a distribution concentrated at equal coordinates. Its defining content is the sifting integral, not an infinite ordinary function value. In three dimensions, <i>δ<sup>3</sup>(</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>')</i> is the product of three coordinate deltas.</p>",
+    "body": "<p><b>Scale the basis.</b> In a discrete grid <span class=\"fl-inline\">\\langle m|n\\rangle=\\delta_{mn}</span>. Define the continuum labels by <span class=\"fl-inline\">|x_n\\rangle\\simeq|n\\rangle/\\sqrt b</span> for spacing <span class=\"fl-inline\">b</span>. Then</p><span class=\"fl-display\">\\langle x_m|x_n\\rangle\\simeq\\frac{\\delta_{mn}}b,</span><span class=\"fl-display\">\\sum_n b\\,|x_n\\rangle\\langle x_n|\\simeq I.</span><p><b>Test the limit.</b> For any smooth test function, the weighted discrete sum returns a single sampled value,</p><span class=\"fl-display\">\\sum_n b\\,\\frac{\\delta_{mn}}b f(x_n)=f(x_m).</span><p>In the continuum this becomes the sifting integral. This action under an integral defines the delta without assigning a pointwise height. In three Cartesian dimensions one independent delta for each coordinate gives the required inverse-volume factor.</p>",
     "heading": "Derivation"
    },
    {
@@ -202,6 +214,12 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Neither. Reversing the integration limits cancels the sign of the coordinate derivative. The density contains <span class=\"fl-inline\">|dx/dy|=1/3</span> and the amplitude magnitude acquires <span class=\"fl-inline\">1/\\sqrt3</span>. In general the delta scaling factor uses the absolute value of the derivative.</p>"
+   },
+   {
+    "heading": "Self-check - What happens when a bin narrows?",
+    "kind": "check",
+    "body": "<p>A unit-area response is uniform over a width <span class=\"fl-inline\">b</span> and zero elsewhere. What happens to its height and the integral of its square when <span class=\"fl-inline\">b</span> is halved? Why does this matter for an exact position ket?</p>",
+    "answer": "<p>Its height is <span class=\"fl-inline\">1/b</span> and its squared integral is <span class=\"fl-inline\">b(1/b)^2=1/b</span>. Both double. The area remains one but the squared integral diverges as the width shrinks. A unit-area delta approximation cannot double as an ordinary unit-norm wavefunction.</p>"
    }
   ]
  },
