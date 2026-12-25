@@ -716,25 +716,29 @@ Feynman.add('2-42', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Geodesic equation",
-   "prompt": "<p>A free massive particle moves in a specified metric.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>A structureless massive particle moves freely between nearby timelike-separated events in a metric <span class=\"fl-inline\">g_{\\mu\\nu}</span> of signature <span class=\"fl-inline\">(+---)</span>.</p><p><b>(a) (3 points)</b> Set up the proper-time variational problem with fixed endpoints.</p><p><b>(b) (3 points)</b> Derive the geodesic equation and identify the connection.</p><p><b>(c) (3 points)</b> Interpret the result and state the limitation of a maximum-time claim.</p><p><b>(d) (3 points)</b> Add an electromagnetic field for charge <span class=\"fl-inline\">q</span> and mass <span class=\"fl-inline\">m</span>.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Newtonian limit",
-   "prompt": "<p>A weak static metric has <i>g<sub>00</sub>≈1+2Φ/c<sup>2</sup></i>.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>A weak static metric has <span class=\"fl-inline\">x^0=ct</span>, <span class=\"fl-inline\">g_{00}\\simeq1+2\\Phi/c^2</span>, <span class=\"fl-inline\">g_{0i}=0</span> and nearly Euclidean spatial distances with signature <span class=\"fl-inline\">(+---)</span>.</p><p><b>(a) (3 points)</b> State the weak-field and slow-motion approximations.</p><p><b>(b) (3 points)</b> Calculate <span class=\"fl-inline\">\\Gamma^i_{00}</span> to leading order.</p><p><b>(c) (3 points)</b> Recover the Newtonian equation and discuss test mass.</p><p><b>(d) (3 points)</b> Which neglected terms matter for a fast particle?</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Einstein equation audit",
-   "prompt": "<p>A proposed gravitational equation equates one scalar curvature only to mass density.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>A proposal replaces Einstein's field equation by one equation equating a scalar curvature to a multiple of rest-mass density.</p><p><b>(a) (3 points)</b> Identify the information this discards.</p><p><b>(b) (3 points)</b> State Einstein's equation and use the contracted Bianchi identity to check its compatibility with local conservation.</p><p><b>(c) (3 points)</b> Explain the problem with radiation as a source in the scalar proposal.</p><p><b>(d) (3 points)</b> Recover Poisson's equation for slowly moving matter in a weak static field with negligible pressure and zero cosmological constant.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Field equation and motion",
-   "prompt": "<p>A spacetime and matter distribution are to be predicted together.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>A physical system contains gravitating matter and a much smaller, freely falling probe.</p><p><b>(a) (3 points)</b> Distinguish the unknowns in the gravitational field equation and the probe equation.</p><p><b>(b) (3 points)</b> Outline how consistent initial data, matter evolution and the metric determine a prediction for the probe.</p><p><b>(c) (3 points)</b> Explain why adding a separate Newtonian gravitational force would be inconsistent.</p><p><b>(d) (3 points)</b> State when the test-body approximation breaks down.</p>",
+   "section": "9"
   }
  ]
 });
