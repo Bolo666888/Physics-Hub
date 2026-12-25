@@ -234,9 +234,9 @@ Feynman.add('2-25', 'practice', {
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>What is <i>D e<sup>i(</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>x</sup></i></b> <i><sup>−ω t)</sup></i>?</p>",
+   "prompt": "<p>What is <i>D </i><span class=\"fl-inline\">e^{i(\\mathbf{k}\\cdot\\mathbf{x}-\\omega t)}</span>?</p>",
    "choices": [
-    "<i>(-ω<sup>2</sup>/c<sup>2</sup>+k<sup>2</sup>)e<sup>i(</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>x</sup></i></b> <i><sup>−ω t)</sup></i>",
+    "<i>(-ω<sup>2</sup>/c<sup>2</sup>+k<sup>2</sup>)</i><span class=\"fl-inline\">e^{i(\\mathbf{k}\\cdot\\mathbf{x}-\\omega t)}</span>",
     "Zero for every frequency and wave number.",
     "<i>(-ω<sup>2</sup>/c<sup>2</sup>-k<sup>2</sup>)e<sup>i(...)</sup></i>",
     "<i>(ω/c+k)e<sup>i(...)</sup></i>"

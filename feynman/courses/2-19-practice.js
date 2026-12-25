@@ -489,7 +489,7 @@ Feynman.add('2-19', 'practice', {
    "page": 15,
    "prompt": "<p>Which statement about quantum stationary phase is correct?</p>",
    "choices": [
-    "Path contributions carry phases proportional to <i>e<sup>iS/</sup></i><sup>ℏ</sup>.",
+    "Path contributions carry phases proportional to <span class=\"fl-inline\">e^{iS/\\hbar}</span>.",
     "Quantum mechanics says all nonclassical paths have exactly zero amplitude individually.",
     "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
     "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
@@ -498,7 +498,7 @@ Feynman.add('2-19', 'practice', {
   {
    "id": "MCQ-46",
    "page": 16,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Path contributions carry phases proportional to <i>e<sup>iS/</sup></i><sup>ℏ</sup>.</p>",
+   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Path contributions carry phases proportional to <span class=\"fl-inline\">e^{iS/\\hbar}</span>.</p>",
    "choices": [
     "Quantum mechanics says all nonclassical paths have exactly zero amplitude individually.",
     "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",

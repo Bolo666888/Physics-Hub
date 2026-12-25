@@ -214,9 +214,9 @@ Feynman.add('2-23', 'practice', {
    "page": 7,
    "prompt": "<p>How does stored energy ring down after drive removal?</p>",
    "choices": [
-    "<i>U(t)=U<sub>0</sub>e<sup>+ω</sup><sub>0</sub><sup>t/Q</sup></i>.",
+    "<i>U(t)=U<sub>0</sub></i><span class=\"fl-inline\">e^{+\\omega_0 t/Q}</span>.",
     "<i>U(t)=U<sub>0</sub>ω<sub>0</sub>t</i>.",
-    "<i>U(t)=U<sub>0</sub>e<sup>−ω</sup><sub>0</sub><sup>t/Q</sup></i>.",
+    "<i>U(t)=U<sub>0</sub></i><span class=\"fl-inline\">e^{-\\omega_0 t/Q}</span>.",
     "<i>U(t)=0</i> instantly."
    ]
   },
