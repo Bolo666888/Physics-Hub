@@ -189,18 +189,20 @@ Feynman.add('3-04', 'practice', {
     "Its nucleus has no electric charge.",
     "It contains an even total number of constituent fermions.",
     "All neutral atoms are bosons."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>At fixed number density, temperature is reduced by a factor four. How does <i>nλ<sub>th</sub><sup>3</sup></i> change?</p>",
+   "prompt": "<p>At fixed number density <span class=\"fl-inline\">n</span>, temperature falls from <span class=\"fl-inline\">T</span> to <span class=\"fl-inline\">T/4</span>. How does <span class=\"fl-inline\">n\\lambda_{\\rm th}^3</span> change?</p>",
    "choices": [
     "It increases by a factor eight.",
     "It increases by a factor two.",
     "It decreases by a factor eight.",
     "It remains unchanged."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
@@ -211,7 +213,8 @@ Feynman.add('3-04', 'practice', {
     "Two fermions always exert a new repulsive force.",
     "Two identical fermions cannot occupy the same complete one-particle state.",
     "Two electrons cannot share any spatial orbital."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-19",
@@ -222,18 +225,20 @@ Feynman.add('3-04', 'practice', {
     "Symmetric.",
     "No definite exchange symmetry.",
     "Symmetric only at large separation."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>Why is lithium's outer electron much easier to remove than helium's second electron in the simplest shell picture?</p>",
+   "prompt": "<p>In a simple ground-state shell picture, which effect helps explain why the first ionization energy of lithium is much smaller than that of neutral helium?</p>",
    "choices": [
     "Lithium electrons cease to be fermions.",
-    "Exclusion forces the third electron into a higher spatial orbital.",
+    "The filled <span class=\"fl-inline\">1s</span> shell forces lithium's third electron into a higher, more strongly shielded orbital.",
     "Helium has no electron-electron interaction.",
     "The lithium nucleus has smaller positive charge."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-21",
@@ -478,19 +483,21 @@ Feynman.add('3-04', 'practice', {
     "Helium-3 is assumed to have no exchange statistics once its atomic structure is unresolved.",
     "Helium-3 atoms are heavier by a factor four.",
     "Helium-4 must first ionize.",
-    "Helium-3 atoms are fermions and must pair before a bosonic condensate-like order can form."
-   ]
+    "Helium-3 is a Fermi liquid whose superfluid order involves pairs with a small pairing energy scale."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What is the correct interpretation of the condition <i>nλ<sub>th</sub><sup>3</sup></i> being of order one or larger in liquid helium?</p>",
+   "prompt": "<p>What does <span class=\"fl-inline\">n\\lambda_{\\rm th}^3</span> of order unity or larger indicate for liquid helium?</p>",
    "choices": [
-    "It signals important wave-packet overlap, not an exact transition equation.",
+    "The wave packets have substantial overlap, and the condition provides a degeneracy estimate.",
     "It proves every atom occupies one noninteracting orbital and that all correlation effects may be discarded.",
     "It predicts the exact lambda temperature without interactions.",
     "It means exchange effects are negligible."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
@@ -501,18 +508,20 @@ Feynman.add('3-04', 'practice', {
     "Yes, if their spin states are orthogonal.",
     "Yes, only if they have equal spin.",
     "Yes, but only at high temperature."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Why can singlet and triplet excited-helium levels have different energies even with the same occupied orbitals?</p>",
+   "prompt": "<p>Why can singlet and triplet excited-helium states have different energies even in a model with the same two distinct occupied orbitals?</p>",
    "choices": [
     "Their electrons have different electric charges.",
     "Pauli exclusion adds a constant triplet force.",
     "Only the photon detector changes the energy.",
-    "Their required spatial symmetries produce different Coulomb and exchange integrals."
-   ]
+    "Their spatial exchange symmetries give opposite signs to the exchange contribution to the Coulomb energy."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
@@ -523,7 +532,8 @@ Feynman.add('3-04', 'practice', {
     "Opposite-spin electrons can form an antisymmetric spin state with a symmetric spatial orbital.",
     "Both electrons acquire identical complete states.",
     "The nuclei make the electrons distinguishable."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",

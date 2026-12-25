@@ -152,17 +152,17 @@ Feynman.add('3-04', 'answers', {
  "MCQ-16": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The exchange signs of all constituent fermions multiply to plus one for even parity.</p>",
+  "why": "<p>A neutral helium-4 atom contains two protons, two neutrons and two electrons. Exchanging two intact atoms swaps six fermion pairs and yields</p><span class=\"fl-display\">(-1)^{2+2+2}=+1.</span><p>The positive sign is the bosonic exchange rule for identical atoms in the low-energy description.</p>",
   "other": {
    "A": "<p>A particular electronic configuration is not the general statistics argument.</p>",
-   "B": "<p>Electric charge does not determine exchange symmetry.</p>",
+   "B": "<p>Its nucleus carries charge <span class=\"fl-inline\">+2e</span>. The sign under exchange is set by constituent statistics.</p>",
    "D": "<p>Neutral atoms can be bosons or fermions.</p>"
   }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Thermal wavelength scales as <i>T<sup>−1/2</sup></i>, so its cube scales as <i>T<sup>−3/2</sup></i>.</p>",
+  "why": "<p>With number density and mass fixed, the thermal wavelength <span class=\"fl-inline\">\\lambda_{\\rm th}=h/\\sqrt{2\\pi m k_BT}</span> doubles when <span class=\"fl-inline\">T</span> becomes <span class=\"fl-inline\">T/4</span>. Thus</p><span class=\"fl-display\">\\frac{n\\lambda_{\\rm new}^3}{n\\lambda_{\\rm old}^3}=2^3=8.</span><p>The overlap parameter grows with the cube of a length because the gas occupies three spatial dimensions.</p>",
   "other": {
    "B": "<p>Two is the wavelength factor before cubing.</p>",
    "C": "<p>Cooling increases rather than decreases overlap.</p>",
@@ -172,7 +172,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Antisymmetry cancels a repeated complete spin-orbital, including all resolved quantum numbers.</p>",
+  "why": "<p>A two-fermion ket changes sign under exchange. Repeating the same complete state <span class=\"fl-inline\">|a\\rangle</span> would give an antisymmetric numerator</p><span class=\"fl-display\">|a\\rangle|a\\rangle-|a\\rangle|a\\rangle=0.</span><p>No normalized state remains. Two electrons can share the same spatial wavefunction if the full spin-orbitals are different.</p>",
   "other": {
    "A": "<p>Position alone is not a complete one-particle state.</p>",
    "B": "<p>Exclusion is a state-space constraint, not an added potential.</p>",
@@ -182,7 +182,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The product of spin and spatial exchange signs must be negative for identical electrons.</p>",
+  "why": "<p>For a factorized spin and spatial wavefunction, exchange multiplies the two signs together. The triplet has spin sign <span class=\"fl-inline\">+1</span>. The total electron state must have sign <span class=\"fl-inline\">-1</span>, so</p><span class=\"fl-display\">(+1)\\eta_{\\rm space}=-1.</span><p>A spatial difference of the two orbital assignments has this required negative sign.</p>",
   "other": {
    "B": "<p>Symmetric times symmetric would give a forbidden symmetric total state.</p>",
    "C": "<p>Identical-fermion states require definite total antisymmetry.</p>",
@@ -192,7 +192,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-20": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The two lowest complete states use the same spatial orbital with opposite spin; a third electron must occupy a higher-energy orbital.</p>",
+  "why": "<p>In the simplest ground-state shell description helium has configuration <span class=\"fl-inline\">1s^2</span>. Lithium has <span class=\"fl-inline\">1s^2\\,2s</span> because both spin choices of the lowest orbital are occupied. The more extended <span class=\"fl-inline\">2s</span> electron is shielded by the core pair and is less tightly bound than an electron in helium's <span class=\"fl-inline\">1s</span> shell.</p>",
   "other": {
    "A": "<p>Electron statistics does not change between elements.</p>",
    "C": "<p>Helium still has Coulomb interactions.</p>",
@@ -402,17 +402,17 @@ Feynman.add('3-04', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Pair formation introduces a new low energy scale before collective phase order.</p>",
+  "why": "<p>An intact helium-3 atom has an odd number of constituent fermions. Its superfluid order involves correlated pairs of atoms. The weak pairing interaction sets a small characteristic energy, so thermal agitation must be very low for this order to persist. Helium-4 atoms already exchange as bosons.</p>",
   "other": {
    "A": "<p>Fermionic statistics remains essential.</p>",
-   "B": "<p>The isotope masses are close, not separated by a factor four.</p>",
+   "B": "<p>Helium-3 atoms are lighter than helium-4 atoms. Their modest mass difference alone would not explain the much lower transition temperature.</p>",
    "C": "<p>Ionization is not the superfluid mechanism.</p>"
   }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The parameter is an order-of-magnitude degeneracy diagnostic; strong interactions determine the actual liquid transition.</p>",
+  "why": "<p>The typical spacing is <span class=\"fl-inline\">d\\sim n^{-1/3}</span>. Express the degeneracy estimate as</p><span class=\"fl-display\">n\\lambda_{\\rm th}^3\\sim(\\lambda_{\\rm th}/d)^3.</span><p>A value near unity means the thermal wave packets overlap appreciably. Computing a transition temperature in a strongly interacting liquid also requires its correlations and interactions.</p>",
   "other": {
    "B": "<p>Real helium retains strong correlations.</p>",
    "C": "<p>An approximate overlap condition cannot set the exact interacting transition.</p>",
@@ -422,7 +422,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Opposite spins form distinct complete spin-orbitals and can combine into an antisymmetric total state.</p>",
+  "why": "<p>The spatial product <span class=\"fl-inline\">1s(1)1s(2)</span> is symmetric. Pair it with the spin singlet</p><span class=\"fl-display\">\\chi_s=\\frac{|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle}{\\sqrt2}.</span><p>The spin factor changes sign when the electron slots are exchanged, so the total state satisfies Pauli exclusion.</p>",
   "other": {
    "A": "<p>Spatial coincidence alone is not forbidden.</p>",
    "C": "<p>Equal spin would repeat the complete state in the same orbital.</p>",
@@ -432,7 +432,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-44": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Spatial plus and minus combinations have different overlap and interaction expectation values.</p>",
+  "why": "<p>For the same pair of distinct orthonormal orbitals, a spin-independent Coulomb interaction has a common direct integral <span class=\"fl-inline\">J</span> and an exchange integral <span class=\"fl-inline\">K</span>. The symmetric and antisymmetric spatial states give</p><span class=\"fl-display\">\\langle V\\rangle_{\\pm}=J\\pm K.</span><p>The singlet requires the plus spatial state and the triplet the minus state. The difference <span class=\"fl-inline\">2K</span> arises from the interference of exchanged assignments.</p>",
   "other": {
    "A": "<p>Both particles are electrons with the same charge.</p>",
    "B": "<p>There is no universal added Pauli potential.</p>",
@@ -442,7 +442,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The total state remains antisymmetric even though the spatial factor is shared and symmetric.</p>",
+  "why": "<p>Write the occupied bonding orbital as <span class=\"fl-inline\">\\phi_b</span>. The product <span class=\"fl-inline\">\\phi_b(1)\\phi_b(2)</span> is symmetric under interchange. Multiplying it by a spin singlet gives an antisymmetric total wavefunction. Each of the two spin-orbitals is occupied just once, as exclusion requires.</p>",
   "other": {
    "A": "<p>Chemical bonding does not suspend antisymmetry.</p>",
    "C": "<p>The spin parts make the complete states distinct.</p>",
