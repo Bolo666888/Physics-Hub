@@ -174,7 +174,8 @@ Feynman.add('1-11', 'practice', {
     "<i>(4,-3)</i>",
     "<i>(3,4)</i>",
     "<i>(-3,-4)</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -240,7 +241,8 @@ Feynman.add('1-11', 'practice', {
     "Every entry of <i>Q</i> equals one.",
     "<i>Q<sup>T</sup>Q=0</i>",
     "<i>Q<sup>T</sup>Q=I</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
@@ -295,7 +297,8 @@ Feynman.add('1-11', 'practice', {
     "<i>√(13)</i>",
     "<i>49</i>",
     "<i>7</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -306,7 +309,8 @@ Feynman.add('1-11', 'practice', {
     "<i>(3,4,0)</i>",
     "<i>(3/5,4/5,0)</i>",
     "<i>(1/3,1/4,0)</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -328,7 +332,8 @@ Feynman.add('1-11', 'practice', {
     "<i>(6,-6,2)</i>",
     "<i>(-2,4,4)</i>",
     "<i>(-2,6,3)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
@@ -372,7 +377,8 @@ Feynman.add('1-11', 'practice', {
     "<i>(</i><b><i>A</i></b><i>+</i><b><i>B</i></b><i>)/2</i>",
     "<i>2(</i><b><i>B</i></b><i>-</i><b><i>A</i></b><i>)</i>",
     "<i>(</i><b><i>B</i></b><i>-</i><b><i>A</i></b><i>)/2</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -394,7 +400,8 @@ Feynman.add('1-11', 'practice', {
     "<i>(-4,-5) m s<sup>−1</sup></i>",
     "<i>(6,-1) m s<sup>−1</sup></i>",
     "<i>(4,5) m s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",

@@ -152,7 +152,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 7,
-  "why": "<p>With <i>cos90°=0</i> and <i>sin90°=1</i>,</p><span class=\"fl-display\">x'=4,\\quad  y'=-3</span><p>The squared length remains <i>4<sup>2</sup>+(-3)<sup>2</sup>=25</i>.</p>",
+  "why": "<p>In a passive quarter-turn the new positive <span class=\"fl-inline\">x'</span> axis points along the original <span class=\"fl-inline\">y</span> axis. The new <span class=\"fl-inline\">y'</span> axis points toward negative <span class=\"fl-inline\">x</span>. Project the fixed point on those directions.</p><span class=\"fl-display\">x'=4,\\quad  y'=-3</span><p>The squared distance from the origin is still <span class=\"fl-inline\">4^2+(-3)^2=25</span>.</p>",
   "other": {
    "A": "<p><i>(-4,3)</i> corresponds to actively rotating the vector counterclockwise rather than passively rotating the axes.</p>",
    "C": "<p>Components remain unchanged only for zero rotation or special vectors aligned with rotation-invariant directions.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 8,
-  "why": "<p><i>Q<sup>T</sup>Q=I</i> means <i>Q<sup>−1</sup>=Q<sup>T</sup></i>. Then</p><span class=\"fl-display\">(Q\\mathbf A)\\cdot (Q\\mathbf B)=\\mathbf A^\\mathrm T Q^\\mathrm T Q\\mathbf B=\\mathbf A\\cdot \\mathbf B</span>",
+  "why": "<p>Require the dot product of every pair to be unchanged. The transpose from the first transformed vector puts <span class=\"fl-inline\">Q^\\mathrm T Q</span> between the original two vectors.</p><span class=\"fl-display\">(Q\\mathbf A)\\cdot (Q\\mathbf B)=\\mathbf A^\\mathrm T Q^\\mathrm T Q\\mathbf B=\\mathbf A\\cdot \\mathbf B</span><p>The equality for every pair requires <span class=\"fl-inline\">Q^\\mathrm TQ=I</span>. A proper rotation also has determinant <span class=\"fl-inline\">+1</span>, excluding reflections that preserve dot products as well.</p>",
   "other": {
    "A": "<p>A rotation matrix is invertible, so it cannot square to the zero matrix.</p>",
    "B": "<p>A matrix of ones is not generally length preserving or invertible.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-27": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The magnitude is</p><span class=\"fl-display\">\\sqrt{2^2+(-3)^2+6^2}=\\sqrt{4+9+36}=\\sqrt{49}=7</span><p>The negative component is squared.</p>",
+  "why": "<p>The axes are perpendicular, so the square of the magnitude is the sum of the three squared components. Take its positive square root.</p><span class=\"fl-display\">\\sqrt{2^2+(-3)^2+6^2}=\\sqrt{4+9+36}=\\sqrt{49}=7</span><p>The <span class=\"fl-inline\">-3</span> contributes <span class=\"fl-inline\">+9</span>. The intermediate <span class=\"fl-inline\">49</span> is a squared length.</p>",
   "other": {
    "A": "<p><i>11</i> is the sum of component magnitudes, not the Euclidean magnitude.</p>",
    "B": "<p><i>√(13)</i> omits the <i>z</i>-component contribution.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-28": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Divide the vector by its magnitude:</p><span class=\"fl-display\">\\frac{(3,4,0)}5=(3/5,4/5,0)</span><p>Its squared magnitude is <i>9/25+16/25=1</i>.</p>",
+  "why": "<p>To preserve the direction, multiply all components by one positive scalar. The original length is <span class=\"fl-inline\">\\sqrt{3^2+4^2}=5</span>, so divide by five.</p><span class=\"fl-display\">\\frac{(3,4,0)}5=(3/5,4/5,0)</span><p>The result has squared length <span class=\"fl-inline\">9/25+16/25=1</span>.</p>",
   "other": {
    "A": "<p>These reciprocal-looking entries do not preserve the direction ratio correctly and do not have magnitude one.</p>",
    "B": "<p>The vector <i>(3,4,0)</i> has magnitude 5, so it is not a unit vector.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-30": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Add matching components:</p><span class=\"fl-display\">(2,-1,3)+(-4,5,1)=(-2,4,4)</span><p>No magnitudes or angles are needed.</p>",
+  "why": "<p>Combine components along each of the three fixed axes. Along <span class=\"fl-inline\">x</span> the opposing contributions leave two units in the negative direction.</p><span class=\"fl-display\">(2,-1,3)+(-4,5,1)=(-2,4,4)</span><p>Adding the remaining components gives <span class=\"fl-inline\">-1+5=4</span> along <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">3+1=4</span> along <span class=\"fl-inline\">z</span>.</p>",
   "other": {
    "A": "<p>Vector addition is componentwise, not component multiplication.</p>",
    "B": "<p>This resembles subtracting with inconsistent component order.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Subtract <b><i>A</i></b>:</p><span class=\"fl-display\">2\\mathbf X=\\mathbf B-\\mathbf A</span><p>Then multiply by <i>1/2</i>, yielding <b><i>X</i></b><i>=(</i><b><i>B</i></b><i>-</i><b><i>A</i></b><i>)/2</i>.</p>",
+  "why": "<p>Undo the addition by subtracting the same vector <span class=\"fl-inline\">\\mathbf A</span> from both sides.</p><span class=\"fl-display\">2\\mathbf X=\\mathbf B-\\mathbf A</span><p>Divide every component by two to get <span class=\"fl-inline\">\\mathbf X=(\\mathbf B-\\mathbf A)/2</span>. Substitution gives <span class=\"fl-inline\">2\\mathbf X+\\mathbf A=\\mathbf B</span>.</p>",
   "other": {
    "A": "<p>This expression does not follow from applying equal operations to both sides.</p>",
    "B": "<p>Moving <b><i>A</i></b> to the other side requires subtraction, not addition.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 12,
-  "why": "<p>A relative to B is</p><span class=\"fl-display\">\\mathbf v_{A/B}=\\mathbf v_A-\\mathbf v_B=(5-1,2-(-3))\\,\\mathrm{m/s}=(4,5)\\,\\mathrm{m/s}</span>",
+  "why": "<p>In B's frame the origin follows B, so differentiate the relative position <span class=\"fl-inline\">\\mathbf r_A-\\mathbf r_B</span> with respect to time.</p><span class=\"fl-display\">\\mathbf v_{A/B}=\\mathbf v_A-\\mathbf v_B=(5-1,2-(-3))\\,\\mathrm{m/s}=(4,5)\\,\\mathrm{m/s}</span><p>The negative vertical component of B is subtracted. Adding B's velocity back to <span class=\"fl-inline\">(4,5)</span> recovers <span class=\"fl-inline\">(5,2)</span> in meters per second.</p>",
   "other": {
    "A": "<p>Components are subtracted or added; ratios do not define relative velocity and the notation even hides a sign problem.</p>",
    "B": "<p>This is B relative to A, the negative of the requested quantity.</p>",
