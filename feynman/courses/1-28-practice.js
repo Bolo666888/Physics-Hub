@@ -207,7 +207,7 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>The corresponding ideal dipole intensity pattern varies as</p>",
+   "prompt": "<p>At fixed distance in the radiation zone of a short electric dipole, how does the intensity vary with angle <span class=\"fl-inline\">\\theta</span> measured from the dipole axis?</p>",
    "choices": [
     "<i>cosθ</i>.",
     "<i>sin<sup>2</sup>θ</i>.",

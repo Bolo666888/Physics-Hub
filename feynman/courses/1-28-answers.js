@@ -172,7 +172,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Intensity is proportional to <i>E<sup>2</sup></i>, so the dipole factor is <i>sin<sup>2</sup>θ</i>.</p><p>The full far intensity also contains <i>1/r<sup>2</sup></i>.</p>",
+  "why": "<p>At fixed distance <span class=\"fl-inline\">r</span> the far field of a short dipole is proportional to <span class=\"fl-inline\">\\sin\\theta/r</span>. Squaring that field gives the intensity pattern</p><span class=\"fl-display\">I(r,\\theta)\\propto\\frac{\\sin^2\\theta}{r^2}.</span><p>It vanishes along the dipole axis, peaks broadside and falls to one quarter of that peak at <span class=\"fl-inline\">30^\\circ</span>.</p>",
   "other": {
    "A": "<p>It changes sign, which a passive average intensity cannot do.</p>",
    "C": "<p>This is the field-amplitude dependence.</p>",
