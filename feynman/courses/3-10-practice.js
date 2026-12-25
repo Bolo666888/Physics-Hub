@@ -723,19 +723,22 @@ Feynman.add('3-10', 'practice', {
    "id": "FRQ-18",
    "page": 18,
    "title": "Uniform field versus gradient",
-   "prompt": "<p>Two identical spin beams encounter, respectively, a uniform field and a field with a strong spatial gradient.</p><p><b>(a) (3 points)</b> Write the internal Hamiltonian in each region.</p><p><b>(b) (3 points)</b> Predict uniform-field population and phase behavior.</p><p><b>(c) (3 points)</b> Derive the gradient force on field-axis eigenstates.</p><p><b>(d) (3 points)</b> Recombine separated paths coherently and state a requirement for interference.</p>"
+   "prompt": "<p>Two identical spin beams encounter, respectively, a uniform field and a field with a strong spatial gradient.</p><p><b>(a) (3 points)</b> Write the internal Hamiltonian in each region.</p><p><b>(b) (3 points)</b> Predict uniform-field population and phase behavior.</p><p><b>(c) (3 points)</b> Derive the gradient force on field-axis eigenstates.</p><p><b>(d) (3 points)</b> Recombine separated paths coherently and state a requirement for interference.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Classical-spin analogy audit",
-   "prompt": "<p>A model treats the electron as a charged solid sphere spinning to make its magnetic moment.</p><p><b>(a) (3 points)</b> List which observed features the picture fails to explain.</p><p><b>(b) (3 points)</b> State the correct quantum degrees of freedom.</p><p><b>(c) (3 points)</b> Explain why vector precession remains a useful analogy.</p><p><b>(d) (3 points)</b> Propose a measurement of spinor rather than classical-vector structure.</p>"
+   "prompt": "<p>A model treats the electron as a charged solid sphere spinning to make its magnetic moment.</p><p><b>(a) (3 points)</b> List which observed features the picture fails to explain.</p><p><b>(b) (3 points)</b> State the correct quantum degrees of freedom.</p><p><b>(c) (3 points)</b> Explain why vector precession remains a useful analogy.</p><p><b>(d) (3 points)</b> Propose a measurement of spinor rather than classical-vector structure.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Cross-system two-state comparison",
-   "prompt": "<p>A molecular ion, a biased ammonia doublet, and a spin in a field are each written as <i>h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b>.</p><p><b>(a) (3 points)</b> Map basis states and effective-vector components in all three cases.</p><p><b>(b) (3 points)</b> Derive the universal spectrum.</p><p><b>(c) (3 points)</b> Identify one different observable for each system.</p><p><b>(d) (3 points)</b> State one separate breakdown mechanism for each model.</p>"
+   "prompt": "<p>A molecular ion, a biased ammonia doublet, and a spin in a field are each written as <i>h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b>.</p><p><b>(a) (3 points)</b> Map basis states and effective-vector components in all three cases.</p><p><b>(b) (3 points)</b> Derive the universal spectrum.</p><p><b>(c) (3 points)</b> Identify one different observable for each system.</p><p><b>(d) (3 points)</b> State one separate breakdown mechanism for each model.</p>",
+   "section": "6"
   }
  ]
 });
