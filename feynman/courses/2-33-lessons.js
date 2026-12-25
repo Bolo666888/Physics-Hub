@@ -35,6 +35,17 @@ Feynman.add('2-33', 'lessons', [
    {
     "body": "<p>These laws organize lenses, windows, coatings, remote sensing, fiber optics, microscopy, polarization optics, and radar returns.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-05-14.webp\" alt=\"Reflection Refraction · phase matching fixes directions; boundary conditions fix amplitudes\"></button><figcaption>Incident, reflected, and transmitted wave vectors define angles and polarization bases.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A narrow beam in air strikes a parallel-sided glass slab at <span class=\"fl-inline\">45^\\circ</span> to its normal. The glass has index 1.50 and thickness 12 mm. Determine the displacement of the emerging beam relative to the straight continuation of the incident one.</p><p>At the first face, <span class=\"fl-inline\">\\sin\\theta_t=\\sin45^\\circ/1.50</span>, so <span class=\"fl-inline\">\\theta_t\\simeq28.1^\\circ</span>. At the parallel second face Snell’s law reverses this change and the ray emerges at <span class=\"fl-inline\">45^\\circ</span>. Inside the glass the ray traveled less far parallel to the faces.</p><span class=\"fl-display\">\\Delta x=d(\\tan\\theta_i-\\tan\\theta_t)\\simeq5.59\\,\\mathrm{mm}.</span><p>This is the separation measured along the exit face. The shortest distance between the parallel rays is its projection perpendicular to their direction.</p><span class=\"fl-display\">s=\\Delta x\\cos\\theta_i\\simeq3.95\\,\\mathrm{mm}.</span><p>An angle measurement alone would miss the lateral displacement.</p>",
+    "heading": "Worked example - A glass window shifts a beam without changing its final angle",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The slab is replaced with one twice as thick, made from the same glass with parallel faces. Which measured quantities change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The interface angles depend on the two refractive indices and the incident angle, so neither refraction angle changes. Both displacements scale linearly with thickness. The perpendicular offset doubles to about 7.9 mm. At normal incidence both offsets would vanish for either thickness.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-33', 'lessons', [
    {
     "body": "<p>The phasor method handles reflection, diffraction, waveguides, multilayers, evanescent fields, and anisotropic optics.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A plane wave in air makes <span class=\"fl-inline\">30^\\circ</span> with the normal to a plane interface. Its vacuum wavelength is 600 nm. What is the spacing of equal-phase crests along the interface, and how quickly does their intersection move?</p><p>At the interface the normal coordinate is fixed. Only the tangential wave number <span class=\"fl-inline\">k_x=k\\sin\\theta_i</span> enters the spatial phase. One full phase change along the surface requires</p><span class=\"fl-display\">\\Lambda_x=\\frac{2\\pi}{k_x}=\\frac{600\\,\\mathrm{nm}}{\\sin30^\\circ}=1200\\,\\mathrm{nm}.</span><p>The intersection advances at <span class=\"fl-inline\">\\omega/k_x=2c</span>. This is the motion of a geometric intersection. Different parts of a broad wavefront arrive at different positions. No signal needs to propagate from one intersection point to the next along the boundary.</p>",
+    "heading": "Worked example - Following a crest along a boundary",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The transmitted wavelength is 400 nm. What angle must it make with the normal to keep the same surface phase spacing?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The transmitted phase spacing along the surface is <span class=\"fl-inline\">400\\,\\mathrm{nm}/\\sin\\theta_t</span>. Set it equal to 1200 nm. This gives <span class=\"fl-inline\">\\sin\\theta_t=1/3</span> and <span class=\"fl-inline\">\\theta_t\\simeq19.5^\\circ</span>. The common tangential wave number is the origin of Snell’s law at a uniform stationary boundary.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-33', 'lessons', [
    {
     "body": "<p>These conditions determine reflection, transmission, capacitor fields, magnetic interfaces, antenna sheets, and numerical domain matching.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-08-16.webp\" alt=\"Boundary Conditions · medium 1 medium 2 tangential E and H and normal D and B obey interface jump laws\"></button><figcaption>Shrinking loops and pillboxes determine which electromagnetic components can jump.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An interface lies at <span class=\"fl-inline\">z=0</span>, with the normal from region 1 to region 2 along <span class=\"fl-inline\">+z</span>. Immediately below it <span class=\"fl-inline\">\\mathbf H_1=5\\hat{\\mathbf y}\\,\\mathrm{A/m}</span>. Immediately above it <span class=\"fl-inline\">\\mathbf H_2=2\\hat{\\mathbf y}\\,\\mathrm{A/m}</span>. What free surface current is required?</p><p>Shrink an Amperian rectangle across the sheet. For finite bulk fields the flux of displacement current through the shrinking loop tends to zero, but the sheet current survives. Take the difference in the order set by the normal.</p><span class=\"fl-display\">\\mathbf K_f=\\hat{\\mathbf z}\\times(\\mathbf H_2-\\mathbf H_1)=3\\hat{\\mathbf x}\\,\\mathrm{A/m}.</span><p>The minus sign in the field difference cancels the minus sign in <span class=\"fl-inline\">\\hat{\\mathbf z}\\times\\hat{\\mathbf y}</span>. Across a 20 cm width perpendicular to the current this corresponds to 0.60 A.</p>",
+    "heading": "Worked example - Inferring a sheet current from a magnetic jump",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Relabel the two regions and choose the new normal from the new region 1 to region 2. Does your inferred current reverse?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Both the normal and the field difference reverse. Their cross product is unchanged. Reversing only one of them would change the computed sign and would mix two different boundary conventions.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-33', 'lessons', [
    {
     "body": "<p>Fresnel coefficients predict glare, polarization by reflection, Brewster windows, antireflection strategies, and interface energy budgets.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-10-12.webp\" alt=\"Fresnel Amplitudes · phase matching fixes directions; boundary conditions fix amplitudes\"></button><figcaption>Separate s and p boundary systems produce distinct Fresnel amplitude coefficients.</figcaption></figure><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-10-13.webp\" alt=\"Energy Flux · phase matching fixes directions; boundary conditions fix amplitudes\"></button><figcaption>Electric amplitude ratios require admittance and angle factors to become power fractions.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An s-polarized wave enters glass of index 1.5 from air at <span class=\"fl-inline\">60^\\circ</span>. Use the incident electric field amplitude as one unit. Snell’s law gives <span class=\"fl-inline\">\\sin\\theta_t=1/\\sqrt3</span>, hence <span class=\"fl-inline\">\\cos\\theta_t\\simeq0.8165</span>.</p><p>Write the two factors in the s coefficient as <span class=\"fl-inline\">A=n_1\\cos\\theta_i=0.5</span> and <span class=\"fl-inline\">B=n_2\\cos\\theta_t\\simeq1.2247</span>. Tangential electric continuity gives <span class=\"fl-inline\">t_s=1+r_s</span>.</p><span class=\"fl-display\">r_s=\\frac{A-B}{A+B}\\simeq-0.4202,\\qquad t_s\\simeq0.5798.</span><p>The time-averaged normal energy flux scales as <span class=\"fl-inline\">n\\cos\\theta</span> times the squared electric amplitude in these nonmagnetic media.</p><span class=\"fl-display\">R=|r_s|^2\\simeq0.1766,\\qquad T=\\frac BA|t_s|^2\\simeq0.8234.</span><p>The sum is one to rounding. The reflected electric field reverses phase, while its reflected power remains positive.</p>",
+    "heading": "Worked example - Checking the power balance at oblique incidence",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Show directly that these s-polarized formulas give <span class=\"fl-inline\">R+T=1</span> for any positive real <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span>.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Since <span class=\"fl-inline\">t_s=2A/(A+B)</span>, both power fractions can be put over one denominator.</p><span class=\"fl-display\">R+T=\\frac{(A-B)^2+4AB}{(A+B)^2}=1.</span><p>This cancellation relies on the flux factor <span class=\"fl-inline\">B/A</span> and on using a propagating transmitted wave in a lossless medium.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-33', 'lessons', [
    {
     "body": "<p>Complex Fresnel reflection explains metallic color, mirrors, absorbing dyes, optical coatings, plasmonic interfaces, and emissivity trends.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-12-15.webp\" alt=\"Metal Reflection · phase + attenuation · a complex index advances phase while its imaginary part attenuates amplitude\"></button><figcaption>A complex metal index combines surface mismatch with rapid bulk attenuation.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>At normal incidence from air a thick metal has complex index <span class=\"fl-inline\">0.5+3i</span> at one wavelength. A detector behind the sample sees negligible transmitted power. How much incident power actually heats the sample?</p><p>Calculate reflection at the front surface first. For this semi-infinite approximation,</p><span class=\"fl-display\">R=\\frac{(1-0.5)^2+3^2}{(1+0.5)^2+3^2}=\\frac{9.25}{11.25}\\simeq0.822.</span><p>With 10 W incident, 8.22 W returns to the incident side. If no significant energy escapes through the back or by scattering, only 1.78 W is absorbed. The large extinction coefficient quickly attenuates what gets inside, while the interface turns away most of the incident power.</p>",
+    "heading": "Worked example - Two reasons a metal film can look dark in transmission",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A thinner film has the same measured reflectance but transmits 8 percent of the incident power. What fraction is absorbed if there is no other loss channel?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Use both measured outgoing fractions. The absorbed fraction is <span class=\"fl-inline\">1-0.822-0.080=0.098</span>, about 9.8 percent. The thick-sample shortcut <span class=\"fl-inline\">1-R</span> included the assumption of negligible transmission. Thin films generally require a separate calculation of interference between the two surfaces.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-33', 'lessons', [
    {
     "body": "<p>Evanescent coupling powers prisms, fiber confinement, near-field microscopy, attenuated-total-reflection spectroscopy, and optical tunneling devices.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-13-15.webp\" alt=\"Total Internal Reflection · evanescent field · phase matching fixes directions; boundary conditions fix amplitudes\"></button><figcaption>Above critical angle the second-medium wave is evanescent and can couple across a narrow gap.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Light of vacuum wavelength 600 nm approaches an air gap from glass of index 1.5 at <span class=\"fl-inline\">60^\\circ</span>. In the gap, how far from the first interface does the electric amplitude fall to one tenth of its surface value? Assume a second surface is far enough away to neglect its effect.</p><p>The tangential wave number exceeds the wave number in air, so the normal component is imaginary. Choose its sign to make the field decay into the gap.</p><span class=\"fl-display\">\\kappa_e=\\frac{2\\pi}{600\\,\\mathrm{nm}}\\sqrt{1.5^2\\sin^260^\\circ-1}\\simeq0.00868\\,\\mathrm{nm^{-1}}.</span><p>Set <span class=\"fl-inline\">e^{-\\kappa_e z}=0.10</span>. Taking logarithms gives <span class=\"fl-inline\">z=\\ln(10)/\\kappa_e\\simeq265\\,\\mathrm{nm}</span>. The local squared amplitude has fallen to one percent at that distance.</p>",
+    "heading": "Worked example - Estimating a gap with an evanescent probe",
+    "kind": "example"
+   },
+   {
+    "body": "<p>As the incidence angle approaches the critical angle from above, does a nearby second glass surface become more or less able to disturb total reflection? Why?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The square root in <span class=\"fl-inline\">\\kappa_e</span> approaches zero, so the decay length grows. For a fixed thin gap more amplitude reaches the neighborhood of the second interface, strengthening the possibility of coupling to a propagating wave there. Once that boundary matters, both evanescent solutions in the gap must be matched.</p>"
    }
   ]
  },
