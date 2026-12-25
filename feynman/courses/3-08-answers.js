@@ -192,7 +192,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-20": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Recombining the two stationary phases gives opposite-state amplitude <i>i </i><span class=\"fl-inline\">e^{-iE_0 t/\\hbar}</span><i>sin(At/</i>ℏ<i>)</i>.</p>",
+  "why": "<p>The localized input has equal components in the lower and upper energy states. They enter the other localized output with opposite signs. For <span class=\"fl-inline\">u=At/\\hbar</span>,</p><span class=\"fl-display\">C_2=e^{-iE_0t/\\hbar}\\frac{e^{iu}-e^{-iu}}{2}=i e^{-iE_0t/\\hbar}\\sin u.</span><p>Consequently <span class=\"fl-inline\">P_2=\\sin^2 u</span>, which starts at zero as required.</p>",
   "other": {
    "B": "<p>This doubles the amplitude argument and gives the wrong transfer time.</p>",
    "C": "<p>Closed coherent evolution is oscillatory, not exponential decay.</p>",
@@ -202,17 +202,17 @@ Feynman.add('3-08', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Set <i>sin<sup>2</sup>(At/</i>ℏ<i>)=1</i>, so the first argument is <i>π/2</i>.</p>",
+  "why": "<p>The transfer probability is <span class=\"fl-inline\">\\sin^2(At/\\hbar)</span>. Its first maximum requires <span class=\"fl-inline\">At/\\hbar=\\pi/2</span>, so <span class=\"fl-inline\">t=\\pi\\hbar/(2A)</span>. At this instant the energy components differ in phase by <span class=\"fl-inline\">\\pi</span>.</p>",
   "other": {
    "A": "<p>This returns the probability to zero.</p>",
-   "B": "<p>The missing numerical factor matters.</p>",
+   "B": "<p>At <span class=\"fl-inline\">t=\\hbar/A</span> the argument is one radian, giving a probability of about <span class=\"fl-inline\">0.71</span>.</p>",
    "C": "<p>Initially the opposite-state probability is zero.</p>"
   }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The identity part of the Hamiltonian factors from all amplitudes.</p>",
+  "why": "<p>Writing <span class=\"fl-inline\">H=E_0 I-A\\sigma_x</span> isolates the common energy. Every localized output amplitude contains <span class=\"fl-inline\">e^{-iE_0t/\\hbar}</span>, whose absolute square is one. Only the difference between the two stationary phase rates affects transfer.</p>",
   "other": {
    "A": "<p>No collapse is required.</p>",
    "B": "<p>Energy differences remain physical.</p>",
@@ -222,7 +222,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The component equation shows how it contributes to the derivative of another amplitude.</p>",
+  "why": "<p>If the input is exactly <span class=\"fl-inline\">|j\\rangle</span>, the initial slope of a different coefficient is</p><span class=\"fl-display\">\\dot C_i(0)=-iH_{ij}/\\hbar.</span><p>Thus <span class=\"fl-inline\">H_{ij}</span> sets the complex rate of amplitude transfer after division by <span class=\"fl-inline\">i\\hbar</span>. It has dimensions of energy.</p>",
   "other": {
    "A": "<p>One must evolve amplitudes before forming probabilities.</p>",
    "C": "<p>Eigenvalues survive basis changes; entries do not.</p>",
@@ -232,7 +232,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Open-channel elimination can encode finite lifetime through an imaginary energy part.</p>",
+  "why": "<p>For a retained unstable component with effective energy <span class=\"fl-inline\">E-i\\hbar\\Gamma/2</span>, where <span class=\"fl-inline\">\\Gamma&gt;0</span> is a decay rate,</p><span class=\"fl-display\">C(t)=C(0)e^{-iEt/\\hbar}e^{-\\Gamma t/2}.</span><p>The survival probability falls as <span class=\"fl-inline\">e^{-\\Gamma t}</span> because the missing norm represents probability in discarded channels.</p>",
   "other": {
    "A": "<p>Exact closed evolution needs a Hermitian generator.</p>",
    "B": "<p>Complex bases are compatible with Hermitian matrices.</p>",
@@ -242,7 +242,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The model is an energy-scale-dependent truncation.</p>",
+  "why": "<p>Retain the two low-lying inversion states within a specified molecular manifold. This works while the preparation and perturbation leave other states negligibly populated and any appreciable virtual corrections are included in the effective parameters.</p>",
   "other": {
    "A": "<p>Real molecules have many more states.</p>",
    "B": "<p>Those degrees are deliberately omitted.</p>",
@@ -442,7 +442,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Without off-diagonal coupling there is no amplitude transfer.</p>",
+  "why": "<p>When <span class=\"fl-inline\">A=0</span> the Hamiltonian becomes <span class=\"fl-inline\">E_0 I</span>. The state <span class=\"fl-inline\">e^{-iE_0t/\\hbar}|1\\rangle</span> has zero overlap with <span class=\"fl-inline\">|2\\rangle</span> for every time, so the localized population stays put.</p>",
   "other": {
    "A": "<p>Without coupling, localized states are eigenstates.</p>",
    "C": "<p>No transfer occurs.</p>",
@@ -452,27 +452,27 @@ Feynman.add('3-08', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The sine-squared probability completes a full return by argument <i>π</i>.</p>",
+  "why": "<p>Twice the first transfer time is <span class=\"fl-inline\">\\pi\\hbar/A</span>. Substitution gives <span class=\"fl-inline\">P_2=\\sin^2\\pi=0</span> and <span class=\"fl-inline\">P_1=1</span>. The state can differ from the initial ket by a global phase.</p>",
   "other": {
    "B": "<p>At twice the transfer time the sine-squared probability returns.</p>",
    "C": "<p>Unitary evolution preserves coherence.</p>",
-   "D": "<p>Its norm becomes two. Norm stays one.</p>"
+   "D": "<p>The two probabilities continue to sum to one throughout the oscillation.</p>"
   }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Opposite shifts are not a common identity term.</p>",
+  "why": "<p>With opposite shifts <span class=\"fl-inline\">\\pm\\delta</span>, the characteristic equation is <span class=\"fl-inline\">(E-E_0)^2=A^2+\\delta^2</span>. The new splitting and maximum transfer are</p><span class=\"fl-display\">\\Delta E=2\\sqrt{A^2+\\delta^2},\\quad P_{2,\\max}=\\frac{A^2}{A^2+\\delta^2}.</span><p>The changed frequency and reduced transfer can both be measured for a nonzero initial coupling.</p>",
   "other": {
    "A": "<p>Opposite shifts create detuning.</p>",
    "B": "<p>A relative energy changes phase and mixing.</p>",
-   "D": "<p>The degeneracy is lifted.</p>"
+   "D": "<p>The two localized diagonal energies differ by <span class=\"fl-inline\">2\\delta</span>. The energy eigenstates were already split by tunneling before the field was applied.</p>"
   }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Diagonalization changes coordinates, not the underlying dynamics.</p>",
+  "why": "<p>In an energy basis <span class=\"fl-inline\">H_{ij}=E_j\\delta_{ij}</span>. For ammonia a localized input still has two energy components. After they take different phases, projecting back onto the localized basis recovers the oscillation.</p>",
   "other": {
    "A": "<p>Diagonalization moves the coupling into basis relations.</p>",
    "B": "<p>Eigenvalues remain physical.</p>",
@@ -482,7 +482,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-49": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The enlarged closed model restores unitary evolution.</p>",
+  "why": "<p>Resolving all decay channels turns survival loss into population transfer. For an initially normalized closed state, the Hermitian evolution satisfies</p><span class=\"fl-display\">P_{\\rm parent}+\\sum_f P_{{\\rm products},f}=1</span><p>when the listed orthogonal alternatives exhaust the space. The parent probability alone can decrease.</p>",
   "other": {
    "A": "<p>Restoring channels restores a Hermitian closed generator.</p>",
    "B": "<p>Probability moves into products rather than disappearing.</p>",
@@ -492,7 +492,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-50": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Near-resonant omitted levels invalidate an isolated two-state model.</p>",
+  "why": "<p>The two-level truncation assumes weak excitation of every other state. Near a transition with a nonzero coupling, the drive can build amplitude in an omitted level. A useful check is whether <span class=\"fl-inline\">P_1+P_2</span> stays close to one during the experiment.</p>",
   "other": {
    "A": "<p>Near-resonant omitted states worsen truncation.</p>",
    "B": "<p>A model definition cannot forbid physical coupling.</p>",

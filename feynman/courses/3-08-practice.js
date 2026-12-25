@@ -231,24 +231,26 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>Ammonia starts in <i>|1</i>⟩. What is <i>P<sub>2</sub>(t)</i> in the ideal model?</p>",
+   "prompt": "<p>In the unbiased ammonia inversion model, both diagonal energies are <span class=\"fl-inline\">E_0</span> and the coupling is <span class=\"fl-inline\">-A</span>. If the molecule starts in <span class=\"fl-inline\">|1\\rangle</span>, what is <span class=\"fl-inline\">P_2(t)</span>?</p>",
    "choices": [
     "<i>sin<sup>2</sup>(At/</i>ℏ<i>)</i>",
     "<i>sin<sup>2</sup>(2At/</i>ℏ<i>)</i>",
     "<span class=\"fl-inline\">e^{-2At/\\hbar}</span>",
     "Zero at every time."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>At what earliest time is ideal localized-state transfer complete?</p>",
+   "prompt": "<p>In an unbiased inversion doublet with coupling <span class=\"fl-inline\">-A</span> and <span class=\"fl-inline\">A&gt;0</span>, when is transfer from one localized state to the other first complete?</p>",
    "choices": [
     "<i>t=π</i>ℏ<i>/A</i>",
     "<i>t=</i>ℏ<i>/A</i> exactly",
     "<i>t=0</i>",
     "<i>t=π</i>ℏ<i>/(2A)</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
@@ -259,7 +261,8 @@ Feynman.add('3-08', 'practice', {
     "It cancels because energies are not physical.",
     "It produces the same global phase in both stationary components.",
     "It is smaller than <i>A</i> in every molecule."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
@@ -270,7 +273,8 @@ Feynman.add('3-08', 'practice', {
     "A complex energy-valued coupling that transfers amplitude between basis components.",
     "A basis-independent energy eigenvalue.",
     "Necessarily a positive real number."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
@@ -281,7 +285,8 @@ Feynman.add('3-08', 'practice', {
     "Whenever a basis has complex components.",
     "Only when every eigenvalue is real.",
     "When eliminated decay channels are intentionally represented by norm loss in a subsystem."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
@@ -292,7 +297,8 @@ Feynman.add('3-08', 'practice', {
     "It includes every rotational, vibrational, and collision channel exactly.",
     "It freezes other molecular degrees of freedom and retains the inversion doublet.",
     "It is valid at arbitrary energy and field strength."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-26",
@@ -525,13 +531,14 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Set <i>A=0</i>. What result follows?</p>",
+   "prompt": "<p>An isolated ammonia molecule starts in <span class=\"fl-inline\">|1\\rangle</span> in the unbiased two-state model. Set the tunneling parameter <span class=\"fl-inline\">A=0</span>. What follows?</p>",
    "choices": [
     "It continues to oscillate at the original rate.",
     "The molecule remains in its initial localized basis state.",
     "It transfers completely at every nonzero time.",
     "It decays exponentially from state 1."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
@@ -542,40 +549,44 @@ Feynman.add('3-08', 'practice', {
     "It remains entirely in the opposite state.",
     "It becomes an incoherent equal mixture.",
     "Its norm becomes two."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>A side-dependent field adds opposite diagonal shifts. Which quantity becomes observable?</p>",
+   "prompt": "<p>A static field adds opposite diagonal shifts to the unbiased ammonia Hamiltonian with coupling <span class=\"fl-inline\">-A</span>, <span class=\"fl-inline\">A&gt;0</span>. What change can be observed?</p>",
    "choices": [
     "Only the common <i>E<sub>0</sub></i> phase becomes observable.",
     "No relative phase changes.",
     "The relative energy shift and the resulting changed mixing and phases.",
     "The two localized states remain exactly degenerate."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>The basis is changed to diagonalize <i>H</i>. What becomes of the off-diagonal couplings?</p>",
+   "prompt": "<p>A time-independent Hermitian Hamiltonian has nonzero couplings in the original basis. What becomes of them when the basis is changed to diagonalize <span class=\"fl-inline\">H</span>?</p>",
    "choices": [
     "They remain as physical forces even though the matrix is diagonal.",
     "The eigenvalues become zero.",
     "They vanish in that energy eigenbasis, while their physical effect appears in the relation between energy and original basis states.",
     "The localized basis and energy basis become the same without changing coordinates."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>The decay products are added back to the Hilbert space. What should happen to the full Hamiltonian?</p>",
+   "prompt": "<p>The parent and all decay products are included in an enlarged, isolated quantum system. What should hold for its full Hamiltonian?</p>",
    "choices": [
     "It remains non-Hermitian but total probability is somehow conserved.",
     "All decay products lose their norms too.",
     "The full Hamiltonian must have complex diagonal energies.",
     "It should be Hermitian and conserve total probability."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
@@ -586,7 +597,8 @@ Feynman.add('3-08', 'practice', {
     "The drive can couple only the retained states by definition.",
     "Leakage is forbidden by normalization.",
     "Population can leak outside the inversion doublet, requiring a larger basis."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",
