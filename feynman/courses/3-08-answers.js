@@ -102,10 +102,10 @@ Feynman.add('3-08', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Unitary maps preserve lengths and angles.</p>",
+  "why": "<p>Apply <span class=\"fl-inline\">U</span> to both kets and use <span class=\"fl-inline\">U^\\dagger U=I</span>.</p><span class=\"fl-display\">\\langle U\\phi|U\\psi\\rangle=\\langle\\phi|U^\\dagger U|\\psi\\rangle=\\langle\\phi|\\psi\\rangle.</span><p>With identical inputs this preserves the sum of the outcome probabilities. Individual populations can still vary.</p>",
   "other": {
    "A": "<p>Population may coherently transfer among basis states.</p>",
-   "C": "<p>Matrix entries can change under basis transformation.</p>",
+   "C": "<p>Unitarity constrains the evolution operator. It does not impose conservation of a list of Hamiltonian entries.</p>",
    "D": "<p>Components evolve even when norms do not.</p>"
   }
  },
@@ -142,9 +142,9 @@ Feynman.add('3-08', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The identity offset commutes and factors as one common phase.</p>",
+  "why": "<p>The same real energy offset multiplies every component by a phase of unit modulus. Since <span class=\"fl-inline\">I</span> commutes with <span class=\"fl-inline\">H</span>,</p><span class=\"fl-display\">U'(t)=e^{-iE_c t/\\hbar}U(t).</span><p>The phase cancels when the transition amplitude is multiplied by its conjugate.</p>",
   "other": {
-   "A": "<p>Probabilities do not scale this way.</p>",
+   "A": "<p>The common factor has modulus one, so all absolute squares retain their original values.</p>",
    "C": "<p>The offset cancels from every gap.</p>",
    "D": "<p>A real identity offset preserves Hermiticity.</p>"
   }
@@ -152,17 +152,17 @@ Feynman.add('3-08', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 8,
-  "why": "<p>An eigenstate is preserved as a ray under the exponential evolution.</p>",
+  "why": "<p>When <span class=\"fl-inline\">H|n\\rangle=E_n|n\\rangle</span>, each power <span class=\"fl-inline\">H^k</span> in the exponential acts by <span class=\"fl-inline\">E_n^k</span>. Thus</p><span class=\"fl-display\">U(t)|n\\rangle=e^{-iE_nt/\\hbar}|n\\rangle.</span><p>All probabilities for fixed measurements are unchanged in this state.</p>",
   "other": {
    "A": "<p>Energy states need not be localized.</p>",
-   "C": "<p>A physical state has nonnegative norm.</p>",
-   "D": "<p>Eigenvectors remain amplitudes, not probabilities.</p>"
+   "C": "<p>An eigenvector must be nonzero. A normalized quantum state has unit norm.</p>",
+   "D": "<p>Its components give probability amplitudes in a chosen basis. Probabilities require absolute squares.</p>"
   }
  },
  "MCQ-17": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Reflection symmetry makes the two localized configurations energetically equivalent.</p>",
+  "why": "<p>In the unbiased molecule, the reflection <span class=\"fl-inline\">R</span> interchanges <span class=\"fl-inline\">|1\\rangle</span> and <span class=\"fl-inline\">|2\\rangle</span> and leaves <span class=\"fl-inline\">H</span> invariant. This gives a common diagonal energy,</p><span class=\"fl-display\">H_{22}=\\langle1|R^\\dagger H R|1\\rangle=H_{11}=E_0.</span><p>The symmetry still permits tunneling between the two configurations.</p>",
   "other": {
    "A": "<p>Opposite diagonal signs are not imposed by reflection.</p>",
    "B": "<p>Tunneling supplies nonzero coupling.</p>",
@@ -172,7 +172,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Equal components turn the negative coupling into an energy lowering.</p>",
+  "why": "<p>Apply the matrix to the equal-component vector. Each row contributes the row sum <span class=\"fl-inline\">E_0-A</span>.</p><span class=\"fl-display\">\\begin{pmatrix}E_0&amp;-A\\\\-A&amp;E_0\\end{pmatrix}\\binom11=(E_0-A)\\binom11.</span><p>The opposite-component state has energy <span class=\"fl-inline\">E_0+A</span>, which is higher for <span class=\"fl-inline\">A&gt;0</span>.</p>",
   "other": {
    "A": "<p>The antisymmetric combination has the upper eigenvalue for this convention.</p>",
    "C": "<p>Coupling means localized states are not stationary.</p>",
@@ -182,7 +182,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-19": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Subtracting <i>E<sub>0</sub>-A</i> from <i>E<sub>0</sub>+A</i> gives <i>2A</i>.</p>",
+  "why": "<p>The two eigenvalues lie symmetrically about <span class=\"fl-inline\">E_0</span>. Their separation is the sum of their distances from that midpoint.</p><span class=\"fl-display\">\\Delta E=(E_0+A)-(E_0-A)=2A.</span>",
   "other": {
    "A": "<p>This is half the gap.</p>",
    "B": "<p>The common energy cancels.</p>",
@@ -352,7 +352,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 15,
-  "why": "<p>A unitary inverse equals its adjoint.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">U=U(t_2,t_1)</span>. Evolution back to the initial time must undo <span class=\"fl-inline\">U</span> on every state. Since <span class=\"fl-inline\">U^\\dagger U=I</span>, the backward map is <span class=\"fl-inline\">U^\\dagger</span>.</p>",
   "other": {
    "A": "<p>Backward evolution uses the adjoint.</p>",
    "B": "<p>A global minus is not the inverse generally.</p>",
@@ -392,17 +392,17 @@ Feynman.add('3-08', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 17,
-  "why": "<p>A state-dependent shift is not proportional to the identity.</p>",
+  "why": "<p>An offset <span class=\"fl-inline\">\\delta|1\\rangle\\langle1|</span> leaves the second diagonal entry alone. Without mixing, it adds <span class=\"fl-inline\">-\\delta t/\\hbar</span> to the phase of component 1 relative to 2. With mixing, it can alter the amount of population transfer.</p>",
   "other": {
    "A": "<p>A state-selective offset changes relative phase.</p>",
-   "B": "<p>Diagonal does not mean equal.</p>",
+   "B": "<p>A diagonal Hamiltonian preserves the two populations but can rotate their relative phase.</p>",
    "C": "<p>Population equality is not implied.</p>"
   }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Different eigenvalues generate different phases.</p>",
+  "why": "<p>The ratio of component 2 to component 1 acquires <span class=\"fl-inline\">e^{-i(E_2-E_1)t/\\hbar}</span>. Projecting onto a superposition of the two can turn that phase into oscillating counts while an energy measurement shows constant populations.</p>",
   "other": {
    "B": "<p>Different energy phases create beats.</p>",
    "C": "<p>The common sum phase is not the relative rate.</p>",
@@ -412,9 +412,9 @@ Feynman.add('3-08', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The bias breaks the reflection equivalence of localized configurations.</p>",
+  "why": "<p>A field coupling with opposite signs to the two localized dipoles changes the diagonal entries to <span class=\"fl-inline\">E_0+\\delta</span> and <span class=\"fl-inline\">E_0-\\delta</span>. The diagonal difference is <span class=\"fl-inline\">2\\delta</span> even if the tunneling matrix element is unchanged.</p>",
   "other": {
-   "A": "<p>A bias changes diagonals first.</p>",
+   "A": "<p>The bias supplies a diagonal difference. A molecule can still tunnel under bias.</p>",
    "B": "<p>Symmetry has been broken.</p>",
    "D": "<p>A real opposite bias preserves Hermiticity.</p>"
   }
@@ -422,9 +422,9 @@ Feynman.add('3-08', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 18,
-  "why": "<p>A basis phase convention cannot change observables.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">S=\\operatorname{diag}(1,-1)</span>. The new Hamiltonian <span class=\"fl-inline\">S^\\dagger H S</span> reverses the off-diagonal signs but has the same spectrum. Applying <span class=\"fl-inline\">S^\\dagger</span> to both preparation and test columns leaves their overlap unchanged.</p>",
   "other": {
-   "B": "<p>Consistent rephasing leaves spectra fixed.</p>",
+   "B": "<p>The displayed components swap their equal-sign and opposite-sign patterns, while the physical energy of each state stays fixed.</p>",
    "C": "<p>Probabilities cannot be negative.</p>",
    "D": "<p>All observables are invariant.</p>"
   }
@@ -432,7 +432,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-44": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Angular frequency equals energy difference divided by ℏ.</p>",
+  "why": "<p>Dividing the upper-state phase by the lower-state phase gives</p><span class=\"fl-display\">\\frac{e^{-i(E_0+A)t/\\hbar}}{e^{-i(E_0-A)t/\\hbar}}=e^{-2iAt/\\hbar}.</span><p>Its angular rate has magnitude <span class=\"fl-inline\">2A/\\hbar</span>, the beat frequency expressed in radians per unit time.</p>",
   "other": {
    "B": "<p>The gap is <i>2A</i>.</p>",
    "C": "<p>The common energy cancels.</p>",

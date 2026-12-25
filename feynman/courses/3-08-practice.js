@@ -129,7 +129,8 @@ Feynman.add('3-08', 'practice', {
     "All inner products and therefore total probability.",
     "Only the Hamiltonian's diagonal entries.",
     "The numerical components in every basis."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -176,51 +177,56 @@ Feynman.add('3-08', 'practice', {
     "Every state gains the same global dynamical phase.",
     "Every energy gap increases by <i>E<sub>c</sub></i>.",
     "The Hamiltonian ceases to be Hermitian."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>What are Hamiltonian eigenvectors physically?</p>",
+   "prompt": "<p>What is the physical significance of a normalized eigenvector of a time-independent Hamiltonian?</p>",
    "choices": [
     "Always localized detector paths.",
     "Stationary directions that acquire only dynamical phase under time-independent evolution.",
     "Matrices with zero norm.",
     "Probabilities rather than state vectors."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>In the ammonia localized basis, what symmetry relation holds?</p>",
+   "prompt": "<p>For an ammonia molecule with reflection symmetry interchanging its localized configurations, which equality follows in that basis?</p>",
    "choices": [
     "<i>H<sub>11</sub>=-H<sub>22</sub></i> necessarily",
     "<i>H<sub>12</sub>=0</i> because the configurations are distinct",
     "<i>H<sub>11</sub>=H<sub>12</sub></i> by normalization",
     "<i>H<sub>11</sub>=H<sub>22</sub>=E<sub>0</sub></i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>With off-diagonal entries <i>-A</i>, which ammonia state has lower energy?</p>",
+   "prompt": "<p>For ammonia with both diagonal energies <span class=\"fl-inline\">E_0</span> and both couplings <span class=\"fl-inline\">-A</span> where <span class=\"fl-inline\">A&gt;0</span>, which normalized combination lies lower in energy?</p>",
    "choices": [
     "The antisymmetric state, with <i>E<sub>0</sub>-A</i>.",
     "The symmetric state, with <i>E<sub>0</sub>-A</i>.",
     "Both localized states separately remain exact eigenstates.",
     "The symmetric state, with <i>E<sub>0</sub>+A</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>What is the ammonia inversion-doublet energy gap?</p>",
+   "prompt": "<p>What is the energy gap of an unbiased ammonia inversion doublet with coupling <span class=\"fl-inline\">-A</span> and <span class=\"fl-inline\">A&gt;0</span>?</p>",
    "choices": [
     "<i>A</i>",
     "<i>E<sub>0</sub></i>",
     "<i>2E<sub>0</sub></i>",
     "<i>2A</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
@@ -411,13 +417,14 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>A closed system evolves backward from <i>t<sub>2</sub></i> to <i>t<sub>1</sub></i>. What is the inverse?</p>",
+   "prompt": "<p>Given the forward unitary propagator <span class=\"fl-inline\">U(t_2,t_1)</span>, which map always returns the evolved ket to its state at <span class=\"fl-inline\">t_1</span>?</p>",
    "choices": [
     "<i>U(t<sub>2</sub>,t<sub>1</sub>)</i> itself.",
     "<i>-U(t<sub>2</sub>,t<sub>1</sub>)</i>.",
     "<i>U(t<sub>1</sub>,t<sub>2</sub>)=U(t<sub>2</sub>,t<sub>1</sub>)</i><sup>†</sup>",
     "<i>|U(t<sub>2</sub>,t<sub>1</sub>)|<sup>2</sup></i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
@@ -458,13 +465,14 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>The offset is applied only to one basis state. What can happen?</p>",
+   "prompt": "<p>In a two-state system, a real energy offset is applied only to the first basis state. What can happen?</p>",
    "choices": [
     "Only an unobservable global phase changes.",
     "The relative phase remains fixed because the Hamiltonian is diagonal.",
     "Both basis populations must become equal.",
     "A relative phase or detuning changes observable dynamics."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
@@ -475,40 +483,44 @@ Feynman.add('3-08', 'practice', {
     "No time dependence because both components are stationary separately.",
     "Only a common phase at <i>(E<sub>1</sub>+E<sub>2</sub>)/</i>ℏ.",
     "An irreversible decay with rate <i>|E<sub>2</sub>-E<sub>1</sub>|/</i>ℏ."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>An external static bias distinguishes the two sides. What changes first?</p>",
+   "prompt": "<p>In the localized ammonia model, add a nonzero static bias with opposite energy shifts on the two sides. What necessarily changes?</p>",
    "choices": [
     "The off-diagonal coupling becomes zero.",
     "The two diagonal energies remain equal by normalization.",
     "The two diagonal energies become unequal.",
     "The Hamiltonian ceases to be Hermitian."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Rephase <i>|2</i>⟩<i>→-|2</i>⟩. What remains invariant?</p>",
+   "prompt": "<p>In the ammonia model rephase <span class=\"fl-inline\">|2\\rangle\\to-|2\\rangle</span> and update all coordinates consistently. What remains invariant?</p>",
    "choices": [
     "The energy eigenvalues and all probabilities remain invariant, although displayed coupling and eigenvector signs change.",
     "The symmetric and antisymmetric labels exchange physical energies.",
     "The gap changes sign and becomes observable as a negative probability.",
     "The localized probabilities change despite consistent rephasing."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What is the relative phase angular rate of the two stationary states?</p>",
+   "prompt": "<p>For an ammonia doublet with energies <span class=\"fl-inline\">E_0\\pm A</span> and <span class=\"fl-inline\">A&gt;0</span>, what is the magnitude of the relative phase angular rate?</p>",
    "choices": [
     "<i>2A/</i>ℏ",
     "<i>A/</i>ℏ.",
     "<i>E<sub>0</sub>/</i>ℏ.",
     "<i>2E<sub>0</sub>/</i>ℏ."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
