@@ -17,7 +17,7 @@ function data(key, type) {
 async function visit({key, lessons, answers, mode}) {
   const [v,n] = key.split('-').map(Number);
   const root = document.getElementById('feynman');
-  const count = { starts: 0, lessons: 0, numbered: 0, checks: 0, prompts: 0, expressions: 0, images: 0 };
+  const count = { starts: 0, lessons: 0, numbered: 0, checks: 0, prompts: 0, references: 0, expressions: 0, images: 0 };
   const issues = [];
   let id = '';
   const requireTrue = (condition, message) => {
@@ -90,11 +90,26 @@ async function visit({key, lessons, answers, mode}) {
     verifyMath();
     for (const hide of hides) hide();
   }
-  if (mode !== 'lessons') for (const [slug, letter] of answers) {
+  if (mode !== 'lessons') for (const [slug, letter, reference] of answers) {
     id = slug;
     await Feynman.render(v, n, 'practice', id);
     requireTrue(root.querySelector('#fl-question-id')?.textContent.startsWith(id+' '), 'question not loaded');
     const toggle = root.querySelector('.fl-solution .fl-toggle');
+    const givens = root.querySelector('.fl-givens');
+    requireTrue(!!givens === !!reference, 'wrong data panel');
+    if (givens) {
+      requireTrue(!givens.open, 'data panel open on arrival');
+      givens.querySelector('summary').click();
+      requireTrue(givens.open && toggle.getAttribute('aria-expanded') === 'false', 'data triggered the solution');
+      const expected = document.createElement('div');
+      expected.innerHTML = reference;
+      const rendered = givens.querySelector('.fl-prose').cloneNode(true);
+      for (const math of rendered.querySelectorAll('.fl-inline, .fl-display')) {
+        math.textContent = math.querySelector('annotation').textContent;
+      }
+      requireTrue(expected.textContent === rendered.textContent, 'wrong data for this question type');
+      count.references++;
+    }
     const choices = root.querySelectorAll('.fl-choices input');
     if (letter) {
       requireTrue(choices.length === 4, 'wrong choice count');
@@ -122,7 +137,9 @@ async function run(browser, width, mode, filter) {
     if (filter && !new RegExp(filter).test(key)) continue;
     const docs = [data(key,'intro'), ...data(key,'lessons')];
     const lessons = docs.map(l=>[l.id || 'start',l.title,l.groups.filter(g=>g.answer).length]);
-    const answers = Object.entries(data(key,'answers')).map(([id,a])=>[id,a.answer]);
+    const packet = data(key, 'practice');
+    const answers = Object.entries(data(key, 'answers')).map(([id, a]) =>
+      [id, a.answer, (id.startsWith('MCQ-') ? packet.mcqReference : packet.frqReference) || packet.reference]);
     const result = await page.evaluate(visit, { key, lessons, answers, mode });
     for (const [k,n] of Object.entries(result.count)) totals[k] = (totals[k] || 0)+n;
     issues.push(...result.issues);

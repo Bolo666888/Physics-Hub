@@ -129,7 +129,12 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
       inspect(q, id);
       inspect(solution, id);
     }
-    inspect(practice.reference, key + '/reference');
+    for (const field of ['reference', 'mcqReference', 'frqReference']) {
+      if (field in practice) {
+        assert(typeof practice[field] === 'string' && practice[field].trim(), key + '/' + field);
+        inspect(practice[field], key + '/' + field);
+      }
+    }
   }
 }
 assert.equal(Object.keys(catalog).length, 115);

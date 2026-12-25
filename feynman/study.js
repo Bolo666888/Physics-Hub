@@ -425,6 +425,7 @@ const Feynman = (() => {
     const q = qs.find(x => x.id === requested) || qs[0];
     const idx = qs.indexOf(q), letter = 'ABCD', multiple = !!q.choices;
     const title = multiple ? 'Multiple choice' : 'Free response';
+    const reference = (multiple ? packet.mcqReference : packet.frqReference) || packet.reference;
     const position = `${idx + 1} of ${qs.length}`;
     const item = questionItem(c, q.id);
     const choiceKey = 'work-' + c.key + '-' + q.id;
@@ -464,7 +465,7 @@ const Feynman = (() => {
         </div>
         ${q.title ? `<h3 class="fl-problem-name">${html(q.title)}</h3>` : ''}
         <div class="fl-prose fl-prompt" id="fl-stem">${q.prompt}</div>
-        ${packet.reference ? `<details class="fl-givens"><summary>Data and conventions ${icon('chevron')}</summary><div class="fl-prose">${packet.reference}</div></details>` : ''}
+        ${reference ? `<details class="fl-givens"><summary>Data and conventions ${icon('chevron')}</summary><div class="fl-prose">${reference}</div></details>` : ''}
         ${multiple ? `<fieldset class="fl-choices" aria-describedby="fl-stem">
           <legend class="sr-only">Choose one answer</legend>
           ${q.choices.map((option, i) => `<label>

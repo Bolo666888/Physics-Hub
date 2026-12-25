@@ -670,5 +670,7 @@ Feynman.add('1-04', 'practice', {
    "title": "Pumped storage as an open-system ledger",
    "prompt": "<p>Water flows through a turbine at <i>350 kg s<sup>−1</sup></i> through a vertical drop of <i>45.0 m</i> for <i>60.0 s</i>. The turbine-generator efficiency is <i>82.0%</i>. Returning the same water to the upper reservoir later has a pump-motor efficiency of <i>74.0%</i>.</p><p><b>(a) [3 points]</b> Calculate the gravitational-energy flow rate and the electrical energy delivered during generation.</p><p><b>(b) [3 points]</b> Find the energy converted to internal energy and other non-electrical channels during generation.</p><p><b>(c) [3 points]</b> Calculate the electrical energy required to pump the water back and the idealized round-trip efficiency.</p><p><b>(d) [3 points]</b> Formulate both a fixed-control-volume ledger and a whole-facility ledger, explaining how energy carried by matter crosses the former boundary and naming two real-world limitations of the model.</p>"
   }
- ]
+ ],
+ "mcqReference": "<p>Use <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span> and neglect air resistance unless a question specifies otherwise. Treat a device as ideal when the problem says so.</p>",
+ "frqReference": "<p>Use <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span> and <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span> unless a question gives another value. Assume pulleys, cords and machine parts are ideal only when stated.</p>"
 });
