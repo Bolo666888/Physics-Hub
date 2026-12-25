@@ -674,61 +674,71 @@ Feynman.add('2-38', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Moment-curvature derivation",
-   "prompt": "<p>A slender homogeneous beam bends to small curvature.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A slender homogeneous beam bends to small curvature.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Cantilever end load",
-   "prompt": "<p>A cantilever of length <i>L</i> carries end load <i>P</i>.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A cantilever of length <i>L</i> carries end load <i>P</i>.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "I-beam efficiency",
-   "prompt": "<p>Two equal-area sections distribute material differently about the neutral axis.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>Two equal-area sections distribute material differently about the neutral axis.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Beam-theory validity",
-   "prompt": "<p>A short deep beam gives larger measured deflection than Euler-Bernoulli predicts.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A short deep beam gives larger measured deflection than Euler-Bernoulli predicts.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Pinned Euler eigenvalue",
-   "prompt": "<p>A perfect pinned column carries centered compression.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A perfect pinned column carries centered compression.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Effective-length factors",
-   "prompt": "<p>Equal columns have pinned-pinned, fixed-free, fixed-fixed, or fixed-pinned ends.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>Equal columns have pinned-pinned, fixed-free, fixed-fixed, or fixed-pinned ends.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Weak-axis buckling",
-   "prompt": "<p>A rectangular column can bend about either centroidal axis.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A rectangular column can bend about either centroidal axis.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Imperfection amplification",
-   "prompt": "<p>A column has initial sinusoidal crookedness before compression.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A column has initial sinusoidal crookedness before compression.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Euler versus yielding",
-   "prompt": "<p>A family of columns has the same section but varying length.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A family of columns has the same section but varying length.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Nonlinear elastica",
-   "prompt": "<p>A column deflects far beyond the small-slope regime without fracturing.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A column deflects far beyond the small-slope regime without fracturing.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "5"
   }
  ]
 });
