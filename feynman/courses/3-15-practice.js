@@ -604,25 +604,29 @@ Feynman.add('3-15', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Deriving the one-magnon band",
-   "prompt": "<p>A periodic chain has nearest-neighbor exchange and one reversed spin.</p><p><b>(a) (3 points)</b> Use the exchange operator to explain which bonds act on the localized basis state.</p><p><b>(b) (3 points)</b> Insert a plane wave and derive the dispersion.</p><p><b>(c) (3 points)</b> Obtain the long-wave effective mass and group velocity.</p><p><b>(d) (3 points)</b> Predict how an easy-axis gap changes the result and identify an experimental test.</p>"
+   "prompt": "<p>A periodic chain has nearest-neighbor exchange and one reversed spin.</p><p><b>(a) (3 points)</b> Use the exchange operator to explain which bonds act on the localized basis state.</p><p><b>(b) (3 points)</b> Insert a plane wave and derive the dispersion.</p><p><b>(c) (3 points)</b> Obtain the long-wave effective mass and group velocity.</p><p><b>(d) (3 points)</b> Predict how an easy-axis gap changes the result and identify an experimental test.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Wave-packet propagation",
-   "prompt": "<p>A one-magnon packet is narrowly centered near <i>k<sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Distinguish phase velocity from group velocity.</p><p><b>(b) (3 points)</b> Find the group velocity for the cosine band.</p><p><b>(c) (3 points)</b> Discuss spreading using the band curvature.</p><p><b>(d) (3 points)</b> Compare packets centered at <i>kb&lt;&lt;1</i> and <i>kb≈π</i>.</p>"
+   "prompt": "<p>A one-magnon packet is narrowly centered near <i>k<sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Distinguish phase velocity from group velocity.</p><p><b>(b) (3 points)</b> Find the group velocity for the cosine band.</p><p><b>(c) (3 points)</b> Discuss spreading using the band curvature.</p><p><b>(d) (3 points)</b> Compare packets centered at <i>kb&lt;&lt;1</i> and <i>kb≈π</i>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Two-magnon contact",
-   "prompt": "<p>Two reversed spins propagate on the same exchange chain.</p><p><b>(a) (3 points)</b> Write the configuration-space labels and the general ordered-region plane-wave ansatz.</p><p><b>(b) (3 points)</b> Derive the separated-region energy rule.</p><p><b>(c) (3 points)</b> Derive the adjacency equation and the scattering-coefficient ratio.</p><p><b>(d) (3 points)</b> Distinguish real-momentum scattering from a contact-bound pair and propose a spectral diagnostic.</p>"
+   "prompt": "<p>Two reversed spins propagate on the same exchange chain.</p><p><b>(a) (3 points)</b> Write the configuration-space labels and the general ordered-region plane-wave ansatz.</p><p><b>(b) (3 points)</b> Derive the separated-region energy rule.</p><p><b>(c) (3 points)</b> Derive the adjacency equation and the scattering-coefficient ratio.</p><p><b>(d) (3 points)</b> Distinguish real-momentum scattering from a contact-bound pair and propose a spectral diagnostic.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Bosons versus fermions",
-   "prompt": "<p>Two identical particles occupy one-particle orbitals (ϕ) and <i>χ</i>.</p><p><b>(a) (3 points)</b> Construct symmetric and antisymmetric spatial states.</p><p><b>(b) (3 points)</b> Set <i>χ=ϕ</i> and interpret both results.</p><p><b>(c) (3 points)</b> Include electron spin and explain shared spatial orbitals.</p><p><b>(d) (3 points)</b> State what independence does and does not change.</p>"
+   "prompt": "<p>Two identical particles occupy normalized one-particle orbitals <span class=\"fl-inline\">\\phi</span> and <span class=\"fl-inline\">\\chi</span> with overlap <span class=\"fl-inline\">s=\\langle\\phi|\\chi\\rangle</span>.</p><p><b>(a) (3 points)</b> Construct normalized symmetric and antisymmetric spatial states for <span class=\"fl-inline\">|s|&lt;1</span>.</p><p><b>(b) (3 points)</b> Set <span class=\"fl-inline\">\\chi=\\phi</span> in the products and interpret both results.</p><p><b>(c) (3 points)</b> Include electron spin and explain how two electrons can share a spatial orbital.</p><p><b>(d) (3 points)</b> State which consequences follow from independent-particle dynamics and which exchange restrictions remain.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",
