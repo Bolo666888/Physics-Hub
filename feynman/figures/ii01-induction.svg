@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="453" viewBox="0 0 760 453" role="img" aria-labelledby="title description">
+<title id="title">Faraday induction in a stationary loop</title>
+<desc id="description">For an outward normal, the positive loop direction is counterclockwise. A magnetic field growing out of the page induces a clockwise electric field.</desc>
+<rect x="1" y="1" width="758" height="451" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M382 25L382 342" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="190" y="46" fill="#eff5ff" font-size="26" font-weight="620">Positive direction</text>
+<text x="570" y="46" fill="#eff5ff" font-size="26" font-weight="620">Induced field</text>
+<circle cx="190" cy="184" r="103" fill="none" stroke="#6ee3d2" stroke-width="3"/>
+<path d="M291.52 201.43L291.52 175.8" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M291.52 166.57L300.3 185.16L291.52 180.33L282.73 185.16Z" fill="#6ee3d2"/>
+<path d="M172.57 285.52L198.2 285.52" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M207.43 285.52L188.84 294.3L193.67 285.52L188.84 276.73Z" fill="#6ee3d2"/>
+<path d="M88.48 166.57L88.48 192.2" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M88.48 201.43L79.7 182.84L88.48 187.67L97.27 182.84Z" fill="#6ee3d2"/>
+<path d="M207.43 82.48L181.8 82.48" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M172.57 82.48L191.16 73.7L186.33 82.48L191.16 91.27Z" fill="#6ee3d2"/>
+<circle cx="190" cy="184" r="12" fill="none" stroke="#8cc6ff" stroke-width="2.8"/>
+<circle cx="190" cy="184" r="3.6" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<circle cx="144" cy="184" r="12" fill="none" stroke="#8cc6ff" stroke-width="2.8"/>
+<circle cx="144" cy="184" r="3.6" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<circle cx="236" cy="184" r="12" fill="none" stroke="#8cc6ff" stroke-width="2.8"/>
+<circle cx="236" cy="184" r="3.6" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<circle cx="190" cy="138" r="12" fill="none" stroke="#8cc6ff" stroke-width="2.8"/>
+<circle cx="190" cy="138" r="3.6" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<circle cx="190" cy="230" r="12" fill="none" stroke="#8cc6ff" stroke-width="2.8"/>
+<circle cx="190" cy="230" r="3.6" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="190" y="334" fill="#6ee3d2" font-size="25" font-weight="580">Counterclockwise</text>
+<circle cx="570" cy="184" r="103" fill="none" stroke="#ffb66c" stroke-width="3"/>
+<path d="M671.52 166.57L671.52 192.2" fill="none" stroke="#ffb66c" stroke-width="3.3"/>
+<path d="M671.52 201.43L662.73 182.84L671.52 187.67L680.3 182.84Z" fill="#ffb66c"/>
+<path d="M587.43 285.52L561.8 285.52" fill="none" stroke="#ffb66c" stroke-width="3.3"/>
+<path d="M552.57 285.52L571.16 276.73L566.33 285.52L571.16 294.3Z" fill="#ffb66c"/>
+<path d="M468.48 201.43L468.48 175.8" fill="none" stroke="#ffb66c" stroke-width="3.3"/>
+<path d="M468.48 166.57L477.27 185.16L468.48 180.33L459.7 185.16Z" fill="#ffb66c"/>
+<path d="M552.57 82.48L578.2 82.48" fill="none" stroke="#ffb66c" stroke-width="3.3"/>
+<path d="M587.43 82.48L568.84 91.27L573.67 82.48L568.84 73.7Z" fill="#ffb66c"/>
+<circle cx="570" cy="184" r="12" fill="none" stroke="#8cc6ff" stroke-width="2.8"/>
+<circle cx="570" cy="184" r="3.6" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<circle cx="524" cy="184" r="12" fill="none" stroke="#8cc6ff" stroke-width="2.8"/>
+<circle cx="524" cy="184" r="3.6" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<circle cx="616" cy="184" r="12" fill="none" stroke="#8cc6ff" stroke-width="2.8"/>
+<circle cx="616" cy="184" r="3.6" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<circle cx="570" cy="138" r="12" fill="none" stroke="#8cc6ff" stroke-width="2.8"/>
+<circle cx="570" cy="138" r="3.6" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<circle cx="570" cy="230" r="12" fill="none" stroke="#8cc6ff" stroke-width="2.8"/>
+<circle cx="570" cy="230" r="3.6" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="570" y="334" fill="#ffb66c" font-size="25" font-weight="580">Clockwise</text>
+<path d="M40 362L720 362" fill="none" stroke="#34455b" stroke-width="2"/>
+<circle cx="137" cy="405" r="11" fill="none" stroke="#8cc6ff" stroke-width="2.5"/>
+<circle cx="137" cy="405" r="3.5" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="167" y="414" fill="#eff5ff" font-size="25" font-weight="500" text-anchor="start">B points out and grows with time</text>
+</g>
+</svg>
