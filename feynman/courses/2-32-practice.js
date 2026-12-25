@@ -639,31 +639,36 @@ Feynman.add('2-32', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Lorentz local field",
-   "prompt": "<p>Fixed dipoles form dense isotropic matter at wavelength much larger than their spacing.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>Identical bound dipoles form an isotropic dielectric. A wavelength spans many molecules. Let <span class=\"fl-inline\">N</span> be number per volume and <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span>.</p><p><b>(a) (3 points)</b> Explain the origin and sign of the spherical Lorentz-cavity correction to the average field.</p><p><b>(b) (3 points)</b> Solve for <span class=\"fl-inline\">\\mathbf P</span> self-consistently.</p><p><b>(c) (3 points)</b> Determine the susceptibility for <span class=\"fl-inline\">N\\alpha=0.30</span> and compare with the dilute estimate.</p><p><b>(d) (3 points)</b> What could change in a low-symmetry crystal?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Clausius-Mossotti relation",
-   "prompt": "<p>Atomic polarizability and number density are known.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>In a transparent nonmagnetic material let <span class=\"fl-inline\">A=N\\alpha</span> be real, where <span class=\"fl-inline\">N</span> is the molecular number density and <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span>. Use the spherical local-field model.</p><p><b>(a) (3 points)</b> Relate <span class=\"fl-inline\">n^2</span> to the self-consistent susceptibility.</p><p><b>(b) (3 points)</b> Derive the Clausius–Mossotti relation and solve for <span class=\"fl-inline\">n</span>.</p><p><b>(c) (3 points)</b> Obtain the dilute approximation through first order in <span class=\"fl-inline\">A</span>.</p><p><b>(d) (3 points)</b> Extend the expansion through second order, and test whether the first-order index is accurate to <span class=\"fl-inline\">0.0005</span> at <span class=\"fl-inline\">A=0.12</span>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Complex-index attenuation",
-   "prompt": "<p>A passive half-space has <i>ñ=n+iκ</i>.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A traveling wave enters <span class=\"fl-inline\">z&gt;0</span> with <span class=\"fl-inline\">\\widetilde n=n+i\\kappa</span>, vacuum wavelength <span class=\"fl-inline\">500\\,\\mathrm{nm}</span> and <span class=\"fl-inline\">\\kappa=0.020</span>. Take <span class=\"fl-inline\">k=\\widetilde n\\omega/c</span> and <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span>.</p><p><b>(a) (3 points)</b> Identify the decaying branch and separate the phase factor.</p><p><b>(b) (3 points)</b> Derive the intensity absorption coefficient.</p><p><b>(c) (3 points)</b> Find the intensity and field-amplitude decay lengths.</p><p><b>(d) (3 points)</b> Rewrite the same real wave with the opposite time convention.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Permittivity from optical constants",
-   "prompt": "<p>Measurements provide <i>n</i> and <i>κ</i>.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A nonmagnetic optical sample has <span class=\"fl-inline\">n=1.50</span> and <span class=\"fl-inline\">\\kappa=0.10</span> for <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span>.</p><p><b>(a) (3 points)</b> State the relation between its complex relative permittivity and complex index.</p><p><b>(b) (3 points)</b> Obtain both real and imaginary parts numerically.</p><p><b>(c) (3 points)</b> Why is a phase measurement alone insufficient?</p><p><b>(d) (3 points)</b> Given the computed permittivity alone, recover both index components and choose the root for a passive half-space in <span class=\"fl-inline\">+z</span>.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Mixture polarizability",
-   "prompt": "<p>Two nonreacting molecular species form a homogeneous solution.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>Two nonreacting species form a transparent homogeneous solution with a common local field. Their number densities and volume polarizabilities obey <span class=\"fl-inline\">N_1\\alpha_1=0.30</span> and <span class=\"fl-inline\">N_2\\alpha_2=0.12</span>.</p><p><b>(a) (3 points)</b> Add the microscopic dipoles per volume.</p><p><b>(b) (3 points)</b> Derive the Lorentz–Lorenz function of the mixture.</p><p><b>(c) (3 points)</b> Calculate the positive refractive index. Why is a direct average of pure-component indices unreliable?</p><p><b>(d) (3 points)</b> If mass fractions <span class=\"fl-inline\">w_s</span> are given instead, what other data give the needed number densities?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
