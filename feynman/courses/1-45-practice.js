@@ -243,57 +243,62 @@ Feynman.add('1-45', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>On a subcritical pressure-volume isotherm of a pure condensable substance, the flat segment represents</p>",
+   "prompt": "<p>On an equilibrium pressure–volume isotherm of a pure fluid between its triple and critical temperatures, what does the liquid–vapor plateau represent?</p>",
    "choices": [
     "an ideal gas at all volumes",
     "a forbidden state",
     "liquid-vapor coexistence at fixed saturation pressure",
     "a region of zero internal energy"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>The dimensions of <i>L/[T(V<sub>G</sub>-V<sub>L</sub>)]</i> are</p>",
+   "prompt": "<p>With molar latent heat <span class=\"fl-inline\">L</span> and molar volumes <span class=\"fl-inline\">V_G,V_L</span>, what are the dimensions of <span class=\"fl-inline\">L/[T(V_G-V_L)]</span>?</p>",
    "choices": [
-    "joules",
+    "energy",
     "pressure per temperature",
     "volume per pressure",
-    "entropy per volume"
-   ]
+    "energy per volume"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Using <i>L=40.7 kJ mol<sup>−1</sup></i>, <i>T=373 K</i>, and <i>V<sub>G</sub>-V<sub>L</sub>=0.0306 m<sup>3</sup> mol<sup>−1</sup></i>, the vapor-pressure slope is closest to</p>",
+   "prompt": "<p>At <span class=\"fl-inline\">T=373\\,\\mathrm K</span> a pure liquid has <span class=\"fl-inline\">L=40.7\\,\\mathrm{kJ/mol}</span> and <span class=\"fl-inline\">V_G-V_L=0.0306\\,\\mathrm{m^3/mol}</span>. Which value is closest to the saturation-pressure slope <span class=\"fl-inline\">dP_{\\rm sat}/dT</span>?</p>",
    "choices": [
     "<i>0.0036 Pa K<sup>−1</sup></i>",
     "<i>36 Pa K<sup>−1</sup></i>",
     "<i>3.6×10<sup>6</sup> Pa K<sup>−1</sup></i>",
     "<i>3.6×10<sup>3</sup> Pa K<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>For constant molar latent heat, the integrated ideal-vapor approximation is</p>",
+   "prompt": "<p>Assume constant molar latent heat <span class=\"fl-inline\">L</span>, ideal vapor and negligible liquid volume. Which equation connects the saturation pressures at <span class=\"fl-inline\">T_1</span> and <span class=\"fl-inline\">T_2</span>?</p>",
    "choices": [
-    "<i>ln(P<sub>2</sub>/P<sub>1</sub>)=-(L/R)(1/T<sub>2</sub>-1/T<sub>1</sub>)</i>",
-    "<i>P<sub>2</sub>-P<sub>1</sub>=L(T<sub>2</sub>-T<sub>1</sub>)/R</i>",
-    "<i>ln(P<sub>2</sub>/P<sub>1</sub>)=-(R/L)(T<sub>2</sub>-T<sub>1</sub>)</i>",
-    "<i>P<sub>2</sub>/P<sub>1</sub>=T<sub>2</sub>/T<sub>1</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\ln(P_2/P_1)=-(L/R)(1/T_2-1/T_1)</span>",
+    "<span class=\"fl-inline\">P_2-P_1=L(T_2-T_1)/R</span>",
+    "<span class=\"fl-inline\">\\ln(P_2/P_1)=-(R/L)(T_2-T_1)</span>",
+    "<span class=\"fl-inline\">P_2/P_1=T_2/T_1</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>A graph of <i>ln P<sub>sat</sub></i> versus <i>1/T</i> has approximate slope</p>",
+   "prompt": "<p>In the ideal-vapor approximation with constant molar latent heat <span class=\"fl-inline\">L</span>, what is the slope of <span class=\"fl-inline\">\\ln(P_{\\rm sat}/P_0)</span> plotted against <span class=\"fl-inline\">1/T</span> for fixed <span class=\"fl-inline\">P_0</span>?</p>",
    "choices": [
-    "<i>+L/R</i>",
-    "<i>+R/L</i>",
-    "<i>-L/R</i>",
-    "<i>-R/L</i>"
-   ]
+    "<span class=\"fl-inline\">+L/R</span>",
+    "<span class=\"fl-inline\">+R/L</span>",
+    "<span class=\"fl-inline\">-L/R</span>",
+    "<span class=\"fl-inline\">-R/L</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -304,7 +309,8 @@ Feynman.add('1-45', 'practice', {
     "volume never changes",
     "internal energy is not conserved",
     "the supplied heat covers both internal-energy increase and expansion work"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
@@ -315,18 +321,20 @@ Feynman.add('1-45', 'practice', {
     "liquid water has smaller molar volume than ice",
     "absolute temperature is negative",
     "ice has zero entropy"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>If the named phase transition is reversed, what happens to the Clapeyron slope?</p>",
+   "prompt": "<p>At a regular point with nonzero volume change, what happens to the Clapeyron slope when the phase transition is described in reverse using signed heat and volume differences?</p>",
    "choices": [
     "it is unchanged because both <i>L</i> and <i>Δ V</i> reverse sign",
     "it always becomes negative",
     "it doubles",
     "it becomes zero"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",

@@ -202,7 +202,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Liquid and vapor interconvert while temperature and saturation pressure remain fixed.</p><p><b>Diagnostic reasoning.</b> Label liquid, coexistence, and vapor regions before reading slopes or areas from the isotherm. For phase diagrams, identify both axes and the phase direction before interpreting a plateau, slope, or latent heat. Trace a small move on the actual graph; the direction of phase conversion should agree with the signs of both <i>L</i> and <i>Δ V</i>.</p>",
+  "why": "<p>At fixed temperature a pure liquid and its vapor coexist at one saturation pressure. Moving the piston along the plateau changes how much of each phase is present. Once the last liquid evaporates, further expansion lowers the pressure on the single-phase vapor branch.</p>",
   "other": {
    "A": "<p>Single-phase ideal-gas behavior occurs only on the vapor side under suitable conditions.</p>",
    "B": "<p>Equilibrium states exist throughout the coexistence segment as the phase fraction changes.</p>",
@@ -212,17 +212,17 @@ Feynman.add('1-45', 'answers', {
  "MCQ-22": {
   "answer": "B",
   "page": 9,
-  "why": "<p><i>J/(K m<sup>3</sup>)=Pa/K</i>, matching a coexistence-curve slope.</p><p><b>Diagnostic reasoning.</b> Dimensional equivalence is necessary, while the physical interpretation identifies the derivative direction. For phase diagrams, identify both axes and the phase direction before interpreting a plateau, slope, or latent heat. Trace a small move on the actual graph; the direction of phase conversion should agree with the signs of both <i>L</i> and <i>Δ V</i>.</p>",
+  "why": "<p>Use the same amount of substance for latent heat <span class=\"fl-inline\">L</span> and the phase volumes. The mole units cancel in the ratio, leaving</p><span class=\"fl-display\">\\frac{\\mathrm J}{\\mathrm K\\,\\mathrm{m^3}}=\\frac{\\mathrm{Pa}}{\\mathrm K}.</span><p>These are the units of <span class=\"fl-inline\">dP_{\\rm sat}/dT</span>. They can also be written as entropy per unit volume, since <span class=\"fl-inline\">L/T</span> is the entropy change.</p>",
   "other": {
    "A": "<p>Dividing latent energy by temperature and volume removes the pure energy unit.</p>",
-   "C": "<p>This is the reciprocal form with the wrong temperature dependence.</p>",
-   "D": "<p>Entropy per volume has the same base dimensions as pressure per temperature, but the requested physical derivative is specifically a pressure-temperature slope.</p>"
+   "C": "<p>A volume divided by a pressure has units of <span class=\"fl-inline\">\\mathrm{m^3/Pa}</span>. Here energy is divided by both volume and temperature.</p>",
+   "D": "<p>Energy per volume gives pressure alone. Dividing by the absolute temperature contributes a further inverse kelvin.</p>"
   }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Clapeyron gives <i>40700/[373(0.0306)]≈3.57×10<sup>3</sup> Pa K<sup>−1</sup></i>.</p><p><b>Diagnostic reasoning.</b> Convert latent heat to joules and molar volume to cubic metres before substitution. For phase diagrams, identify both axes and the phase direction before interpreting a plateau, slope, or latent heat. Trace a small move on the actual graph; the direction of phase conversion should agree with the signs of both <i>L</i> and <i>Δ V</i>.</p>",
+  "why": "<p>Convert <span class=\"fl-inline\">40.7\\,\\mathrm{kJ/mol}</span> to <span class=\"fl-inline\">40700\\,\\mathrm{J/mol}</span> before dividing by the product of temperature and molar volume change,</p><span class=\"fl-display\">\\frac{dP_{\\rm sat}}{dT}=\\frac{L}{T\\Delta V}</span><span class=\"fl-display\">=\\frac{40700}{373(0.0306)}\\,\\mathrm{Pa/K}</span><span class=\"fl-display\">\\simeq3.57\\times10^3\\,\\mathrm{Pa/K}.</span><p>The sign is positive because both the heat absorbed and the volume increase are positive on vaporization.</p>",
   "other": {
    "A": "<p>This loses factors from both kilojoules and molar volume.</p>",
    "B": "<p>This is low by about two orders of magnitude.</p>",
@@ -232,9 +232,9 @@ Feynman.add('1-45', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 9,
-  "why": "<p>This follows by integrating <i>dln P/dT=L/(RT<sup>2</sup>)</i> between the two temperatures.</p><p><b>Diagnostic reasoning.</b> When <i>T<sub>2</sub>&gt;T<sub>1</sub></i>, the reciprocal-temperature difference is negative, so the logarithmic pressure ratio is positive. For phase diagrams, identify both axes and the phase direction before interpreting a plateau, slope, or latent heat. Trace a small move on the actual graph; the direction of phase conversion should agree with the signs of both <i>L</i> and <i>Δ V</i>.</p>",
+  "why": "<p>Neglect the liquid volume and use <span class=\"fl-inline\">V_G=RT/P</span> per mole. The Clapeyron equation then gives <span class=\"fl-inline\">dP/P=(L/R)\\,dT/T^2</span>. If <span class=\"fl-inline\">L</span> stays constant, integration yields</p><span class=\"fl-display\">\\ln\\frac{P_2}{P_1}=\\frac{L}{R}\\left(\\frac1{T_1}-\\frac1{T_2}\\right).</span><p>For <span class=\"fl-inline\">T_2&gt;T_1</span> the right side is positive, confirming that the vapor pressure rises.</p>",
   "other": {
-   "B": "<p>Vapor pressure is not generally linear in temperature over a wide range.</p>",
+   "B": "<p>The right side has units of squared temperature. The left side is a pressure difference.</p>",
    "C": "<p>The coefficient and temperature dependence are both incorrect.</p>",
    "D": "<p>This proportionality describes a fixed-volume ideal gas, not a saturation curve.</p>"
   }
@@ -242,7 +242,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Writing <i>ln P=constant-L/(RT)</i> identifies slope <i>-L/R</i>.</p><p><b>Diagnostic reasoning.</b> The slope yields an effective latent heat only over a range where the approximations are credible. For phase diagrams, identify both axes and the phase direction before interpreting a plateau, slope, or latent heat. Trace a small move on the actual graph; the direction of phase conversion should agree with the signs of both <i>L</i> and <i>Δ V</i>.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">x=1/T</span>. The integrated vapor-pressure approximation becomes</p><span class=\"fl-display\">\\ln(P_{\\rm sat}/P_0)=b-\\frac{L}{R}x,</span><p>where the choice of fixed reference pressure <span class=\"fl-inline\">P_0</span> affects only the intercept. The slope is negative, with units of kelvin. A fitted slope <span class=\"fl-inline\">m</span> gives <span class=\"fl-inline\">L=-mR</span>.</p>",
   "other": {
    "A": "<p>The sign must be negative because vapor pressure decreases as reciprocal temperature increases.</p>",
    "B": "<p>The coefficient has the wrong reciprocal magnitude and dimensions.</p>",
@@ -252,17 +252,17 @@ Feynman.add('1-45', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 10,
-  "why": "<p>At constant pressure, <i>L=Δ U+PΔ V=Δ H</i>.</p><p><b>Diagnostic reasoning.</b> Distinguish the microscopic energy gap from the constant-pressure heat required to create the vapor. For Clapeyron calculations, use a common molar basis, convert volumes to cubic metres, and test the sign from the density ordering. Invert the reported slope and its units as a second check, especially when a small phase-volume difference makes the direct slope steep.</p>",
+  "why": "<p>Vaporization at fixed pressure usually requires expansion work in addition to the change in internal energy. With only pressure–volume work, the heat absorbed per mole is</p><span class=\"fl-display\">L=U_G-U_L+P(V_G-V_L)</span><span class=\"fl-display\">=H_G-H_L.</span><p>Enthalpy includes the work needed to displace the surroundings.</p>",
   "other": {
    "A": "<p>Vaporization can occur at substantial saturation pressure.</p>",
    "B": "<p>The large gas-liquid volume difference is central to the process.</p>",
-   "C": "<p>Total energy remains conserved; the issue is how it is partitioned.</p>"
+   "C": "<p>Energy is conserved. Internal energy can change, but that change alone omits the expansion work.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 10,
-  "why": "<p>With <i>V<sub>L</sub>-V<sub>S</sub>&lt;0</i> and <i>L&gt;0</i>, Clapeyron gives a negative slope.</p><p><b>Diagnostic reasoning.</b> Pressure favors the denser phase, so it favors liquid water and lowers the equilibrium melting temperature. For Clapeyron calculations, use a common molar basis, convert volumes to cubic metres, and test the sign from the density ordering. Invert the reported slope and its units as a second check, especially when a small phase-volume difference makes the direct slope steep.</p>",
+  "why": "<p>For ordinary ice melting near atmospheric pressure, the same amount of water occupies less volume as liquid than as solid. In the Clapeyron relation,</p><span class=\"fl-display\">\\frac{dP}{dT}=\\frac{L_f}{T(V_L-V_S)},</span><p>the numerator is positive and the denominator negative. Raising pressure favors the smaller-volume phase and lowers the melting temperature.</p>",
   "other": {
    "A": "<p>Melting absorbs positive latent heat.</p>",
    "C": "<p>Thermodynamic temperature is positive in this regime.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-28": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Both numerator and volume difference change sign, leaving their ratio unchanged.</p><p><b>Diagnostic reasoning.</b> Define every phase difference in the same direction; reversing only one creates an artificial sign error. For Clapeyron calculations, use a common molar basis, convert volumes to cubic metres, and test the sign from the density ordering. Invert the reported slope and its units as a second check, especially when a small phase-volume difference makes the direct slope steep.</p>",
+  "why": "<p>Define the signed transition heat as <span class=\"fl-inline\">L=H_2-H_1</span> and the molar volume change as <span class=\"fl-inline\">\\Delta V=V_2-V_1</span>. Exchanging the phase labels reverses both differences,</p><span class=\"fl-display\">\\frac{-L}{T(-\\Delta V)}=\\frac{L}{T\\Delta V}.</span><p>The same equilibrium curve is traced in the opposite direction.</p>",
   "other": {
    "B": "<p>The slope is a property of the same coexistence curve and does not depend on naming direction.</p>",
    "C": "<p>No factor of two enters when relabeling phases.</p>",
