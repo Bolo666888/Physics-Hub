@@ -715,26 +715,30 @@ Feynman.add('1-41', 'practice', {
   {
    "id": "FRQ-17",
    "page": 18,
-   "title": "- Ballistic-to-diffusive crossover",
-   "prompt": "<p>A bead has <i>m=1.00×10<sup>−15</sup> kg</i> and <i>ζ=2.00×10<sup>−8</sup> kg s<sup>−1</sup></i> at <i>300 K</i>.</p><p><b>(a) (3 points)</b> Calculate its momentum-relaxation time.</p><p><b>(b) (3 points)</b> Write the short-time one-dimensional mean-square displacement.</p><p><b>(c) (3 points)</b> Write the long-time one-dimensional mean-square displacement.</p><p><b>(d) (3 points)</b> Estimate the order of the crossover displacement and explain why ordinary video may miss it.</p>"
+   "title": "Ballistic-to-diffusive crossover",
+   "prompt": "<p>A bead has <span class=\"fl-inline\">m=1.00\\times10^{-15}\\,\\mathrm{kg}</span> and <span class=\"fl-inline\">\\zeta=2.00\\times10^{-8}\\,\\mathrm{kg/s}</span> at <span class=\"fl-inline\">300\\,\\mathrm K</span>.</p><p><b>(a) (3 points)</b> Calculate its momentum-relaxation time.</p><p><b>(b) (3 points)</b> Write the short-time one-dimensional mean-square displacement.</p><p><b>(c) (3 points)</b> Write the long-time one-dimensional mean-square displacement.</p><p><b>(d) (3 points)</b> Estimate the order of the crossover displacement and explain why ordinary video may miss it.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-18",
    "page": 18,
-   "title": "- Estimating k and Avogadro's number",
-   "prompt": "<p>At <i>T=300 K</i>, a measured three-dimensional mean-square slope is <i>s=2.40×10<sup>−12</sup> m<sup>2</sup> s<sup>−1</sup></i> and drag is <i>ζ=1.00×10<sup>−8</sup> kg s<sup>−1</sup></i>. Use <i>R=8.314462618 J mol<sup>−1</sup> K<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Derive an expression for <i>k</i> from the measured slope.</p><p><b>(b) (3 points)</b> Calculate <i>k</i>.</p><p><b>(c) (3 points)</b> Calculate the corresponding Avogadro constant from <i>R=N<sub>A</sub>k</i>.</p><p><b>(d) (3 points)</b> Assess the result and name two likely systematic errors.</p>"
+   "title": "Estimating k and Avogadro's number",
+   "prompt": "<p>At <span class=\"fl-inline\">T=300\\,\\mathrm K</span>, a measured three-dimensional mean-square displacement slope is <span class=\"fl-inline\">s=2.40\\times10^{-12}\\,\\mathrm{m^2/s}</span> and the drag coefficient is <span class=\"fl-inline\">\\zeta=1.00\\times10^{-8}\\,\\mathrm{kg/s}</span>. Use <span class=\"fl-inline\">R=8.314462618\\,\\mathrm{J/(mol\\,K)}</span>.</p><p><b>(a) (3 points)</b> Derive an expression for <i>k</i> from the measured slope.</p><p><b>(b) (3 points)</b> Calculate <i>k</i>.</p><p><b>(c) (3 points)</b> Calculate the corresponding Avogadro constant from <i>R=N<sub>A</sub>k</i>.</p><p><b>(d) (3 points)</b> Assess the result and name two likely systematic errors.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-19",
    "page": 18,
-   "title": "- Fluctuation and dissipation synthesis",
-   "prompt": "<p>Consider a torsional mirror, an electrical resonator, a radiating oscillator, and a Brownian bead, all at the same temperature.</p><p><b>(a) (3 points)</b> Identify the stored quadratic coordinate for each system.</p><p><b>(b) (3 points)</b> Identify a dissipative or energy-loss channel for each.</p><p><b>(c) (3 points)</b> Explain how equilibrium constrains the corresponding fluctuation.</p><p><b>(d) (3 points)</b> Give one reason the classical conclusion fails or needs modification in each of two regimes.</p>"
+   "title": "Fluctuation and dissipation synthesis",
+   "prompt": "<p>Consider a torsional mirror, an electrical resonator, a radiating oscillator, and a Brownian bead, all at the same temperature.</p><p><b>(a) (3 points)</b> Identify the stored quadratic coordinate for each system.</p><p><b>(b) (3 points)</b> Identify a dissipative or energy-loss channel for each.</p><p><b>(c) (3 points)</b> Explain how equilibrium constrains the corresponding fluctuation.</p><p><b>(d) (3 points)</b> Give one reason the classical conclusion fails or needs modification in each of two regimes.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-20",
    "page": 18,
-   "title": "- Critiquing a Brownian experiment",
-   "prompt": "<p>A student records one bead for <i>0.20 s</i>, uses five video frames, computes endpoint distance divided by time, and calls it the diffusion coefficient. The sample slowly flows.</p><p><b>(a) (3 points)</b> Identify two conceptual errors in the reported observable.</p><p><b>(b) (3 points)</b> Explain how sample flow contaminates the result.</p><p><b>(c) (3 points)</b> Specify a statistically meaningful estimator for diffusion.</p><p><b>(d) (3 points)</b> Design an improved protocol with at least four controls or checks.</p>"
+   "title": "Critiquing a Brownian experiment",
+   "prompt": "<p>A student records one bead for <i>0.20 s</i>, uses five video frames, computes endpoint distance divided by time, and calls it the diffusion coefficient. The sample slowly flows.</p><p><b>(a) (3 points)</b> Identify two conceptual errors in the reported observable.</p><p><b>(b) (3 points)</b> Explain how sample flow contaminates the result.</p><p><b>(c) (3 points)</b> Specify a statistically meaningful estimator for diffusion.</p><p><b>(d) (3 points)</b> Design an improved protocol with at least four controls or checks.</p>",
+   "section": "4"
   }
  ],
  "reference": "<p>Use absolute temperature in kelvin and consistent energy units. Choose the version of <span class=\"fl-inline\">k_B</span> that matches the energy unit in the question.</p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">k_B\\simeq8.61733\\times10^{-5}\\,\\mathrm{eV/K}</span></p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p><p><span class=\"fl-inline\">h\\simeq4.136\\times10^{-15}\\,\\mathrm{eV\\,s}</span></p>"
