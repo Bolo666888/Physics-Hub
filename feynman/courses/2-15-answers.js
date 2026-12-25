@@ -162,81 +162,81 @@ Feynman.add('2-15', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Current times linked external flux counts one mutual pair. The statement \"<i>U<sub>12</sub>=I<sub>1</sub>Φ<sub>21</sub></i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>For reciprocal loops, <span class=\"fl-inline\">\\Phi_{21}=MI_2</span> is the flux through loop 1 from loop 2 and <span class=\"fl-inline\">\\Phi_{12}=MI_1</span> is the reverse contribution. The mutual part of the total magnetic field energy is</p><span class=\"fl-display\">U_{12}=\\tfrac12(I_1\\Phi_{21}+I_2\\Phi_{12})</span><span class=\"fl-display\">=I_1\\Phi_{21}=MI_1I_2.</span><p>An ampere times a weber is a joule.</p>",
   "other": {
-   "A": "<p>The option states \"<i>U<sub>12</sub>=Φ<sub>21</sub>/I<sub>1</sub></i>.\" It conflicts with this controlling result: Current times linked external flux counts one mutual pair. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"<i>U<sub>12</sub>=I<sub>1</sub><sup>2</sup>Φ<sub>21</sub></i>.\" It conflicts with this controlling result: Current times linked external flux counts one mutual pair. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>U<sub>12</sub>=I<sub>1</sub>/(2Φ<sub>21</sub>)</i>.\" It conflicts with this controlling result: Current times linked external flux counts one mutual pair. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Flux divided by current has units of inductance. Multiplication by current is needed for energy.</p>",
+   "B": "<p>The flux already supplies one power of the second current. An extra power of the first current spoils the bilinear dependence.</p>",
+   "C": "<p>This has units of inverse inductance and becomes singular when the loops have zero linked flux.</p>"
   }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Closed circulation of vector potential equals magnetic flux. The statement \"<i>∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>a</i></b>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Orient <span class=\"fl-inline\">C=\\partial S</span> by the right-hand rule relative to the surface normal. Stokes' theorem turns circulation of the potential into flux of its curl.</p><span class=\"fl-display\">\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell=\\int_S(\\nabla\\times\\mathbf A)\\cdot d\\mathbf a</span><span class=\"fl-display\">=\\int_S\\mathbf B\\cdot d\\mathbf a.</span><p>Reversing both orientations changes the sign of both integrals.</p>",
   "other": {
-   "B": "<p>The option states \"<i>∮ <sub>C</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b>.\" It conflicts with this controlling result: Closed circulation of vector potential equals magnetic flux. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=0</i> always.\" It conflicts with this controlling result: Closed circulation of vector potential equals magnetic flux. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<i>∫<sub>S</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>a</i></b> <i>=</i> ∇ <i>·</i> <b><i>A</i></b>.\" It conflicts with this controlling result: Closed circulation of vector potential equals magnetic flux. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>Circulation of <span class=\"fl-inline\">\\mathbf B</span> would involve the flux of <span class=\"fl-inline\">\\nabla\\times\\mathbf B</span>, which generally differs from <span class=\"fl-inline\">\\mathbf A</span>.</p>",
+   "C": "<p>A loop encircling nonzero magnetic flux has nonzero circulation of the vector potential.</p>",
+   "D": "<p>A divergence is a local scalar with units of field here. The surface integral is a flux and depends on the whole surface.</p>"
   }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The factor removes double counting. The statement \"A total-potential sum counts each unordered source pair twice.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Expand <span class=\"fl-inline\">\\mathbf j=\\mathbf j_1+\\mathbf j_2</span> and <span class=\"fl-inline\">\\mathbf A=\\mathbf A_1+\\mathbf A_2</span>. The cross contributions <span class=\"fl-inline\">\\int\\mathbf j_1\\cdot\\mathbf A_2\\,dV</span> and <span class=\"fl-inline\">\\int\\mathbf j_2\\cdot\\mathbf A_1\\,dV</span> are equal by reciprocity. Their half-sum counts the mutual interaction once. Linear buildup from zero also gives the half factor for self-energy.</p>",
   "other": {
-   "B": "<p>The option states \"Only one spatial dimension contributes..\" It conflicts with this controlling result: The factor removes double counting. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"Half the current produces no field..\" It conflicts with this controlling result: The factor removes double counting. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"The vector potential has a factor-two error..\" It conflicts with this controlling result: The factor removes double counting. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>All three spatial components can contribute to the dot product.</p>",
+   "C": "<p>Every current element participates in the field. The factor corrects how contributions are summed.</p>",
+   "D": "<p>The vector potential already gives the properly normalized magnetic field through its curl.</p>"
   }
  },
  "MCQ-20": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Integration by parts converts localized static source energy to field-squared form. The statement \"<i>u<sub>B</sub>=B<sup>2</sup>/(2μ<sub>0</sub>)</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>In vacuum substitute <span class=\"fl-inline\">\\mu_0\\mathbf j=\\nabla\\times\\mathbf B</span> into the source expression. Integrating by parts for localized sources with negligible boundary term gives</p><span class=\"fl-display\">U_B=\\frac{1}{2\\mu_0}\\int\\mathbf B\\cdot(\\nabla\\times\\mathbf A)\\,dV</span><span class=\"fl-display\">=\\int\\frac{B^2}{2\\mu_0}\\,dV.</span><p>The integrand is the nonnegative magnetic energy density.</p>",
   "other": {
-   "A": "<p>The option states \"<i>u<sub>B</sub>=μ<sub>0</sub>B/2</i>.\" It conflicts with this controlling result: Integration by parts converts localized static source energy to field-squared form. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"<i>u<sub>B</sub>=-B<sup>2</sup>/(2μ<sub>0</sub>)</i>.\" It conflicts with this controlling result: Integration by parts converts localized static source energy to field-squared form. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>u<sub>B</sub>=B/(2μ<sub>0</sub>)</i>.\" It conflicts with this controlling result: Integration by parts converts localized static source energy to field-squared form. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>This multiplies by permeability and uses only one field factor, giving the wrong dimensions.</p>",
+   "B": "<p>The negative sign would make the stored vacuum field energy negative wherever <span class=\"fl-inline\">B</span> is nonzero.</p>",
+   "C": "<p><span class=\"fl-inline\">B/\\mu_0</span> has units of amperes per meter. Another field factor is needed to obtain joules per cubic meter.</p>"
   }
  },
  "MCQ-21": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Energy <i>LI<sup>2</sup>/2</i> is quadratic in current. The statement \"It becomes four times as large.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>A linear inductor of fixed inductance has flux linkage <span class=\"fl-inline\">\\lambda=LI</span>. Increasing the current from zero requires work</p><span class=\"fl-display\">U(I)=\\int_0^I i\\,d\\lambda=\\int_0^I Li\\,di=\\tfrac12 LI^2.</span><p>Replacing <span class=\"fl-inline\">I</span> by <span class=\"fl-inline\">2I</span> multiplies the squared current by four.</p>",
   "other": {
-   "A": "<p>The option states \"It halves..\" It conflicts with this controlling result: Energy <i>LI<sup>2</sup>/2</i> is quadratic in current. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"It is unchanged..\" It conflicts with this controlling result: Energy <i>LI<sup>2</sup>/2</i> is quadratic in current. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"It doubles..\" It conflicts with this controlling result: Energy <i>LI<sup>2</sup>/2</i> is quadratic in current. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>The stored energy grows with current magnitude at fixed positive inductance.</p>",
+   "B": "<p>The inductance stays fixed, while the field produced by the current changes.</p>",
+   "C": "<p>Flux linkage doubles. The energy includes the current as another factor.</p>"
   }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 17,
-  "why": "<p>A cross term is signed, unlike the complete squared-field integral. The statement \"Yes; orientation can make it negative while total field energy remains nonnegative.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Expand the square of the summed field.</p><span class=\"fl-display\">|\\mathbf B_1+\\mathbf B_2|^2=B_1^2+B_2^2+2\\mathbf B_1\\cdot\\mathbf B_2.</span><p>Oppositely directed fields give a negative cross contribution. For instance, equal and opposite fields cancel exactly, leaving zero total energy density in that region.</p>",
   "other": {
-   "A": "<p>The option states \"Only if vacuum permeability is negative..\" It conflicts with this controlling result: A cross term is signed, unlike the complete squared-field integral. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"No; every expansion term must be positive separately..\" It conflicts with this controlling result: A cross term is signed, unlike the complete squared-field integral. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"Only when both currents are zero..\" It conflicts with this controlling result: A cross term is signed, unlike the complete squared-field integral. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Reversing one current changes the sign of the cross term even with constant positive permeability.</p>",
+   "B": "<p>The full square is nonnegative. The mixed term can reduce the sum of the separate field energies.</p>",
+   "D": "<p>If both currents vanish, their mutual term vanishes as well. Misaligned nonzero fields can give negative contributions.</p>"
   }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The integration-by-parts boundary contribution must be negligible. The statement \"Fields and potentials decay so the remote surface term vanishes.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>The vector identity for <span class=\"fl-inline\">\\nabla\\cdot(\\mathbf A\\times\\mathbf B)</span> produces the surface term</p><span class=\"fl-display\">\\oint_{\\partial V}(\\mathbf A\\times\\mathbf B)\\cdot d\\mathbf a.</span><p>For localized sources in a decaying gauge, <span class=\"fl-inline\">|\\mathbf A|</span> and <span class=\"fl-inline\">|\\mathbf B|</span> fall fast enough that growth of the distant area cannot compensate. The integral vanishes in the infinite-volume limit.</p>",
   "other": {
-   "A": "<p>The option states \"Vector potential is zero at every point..\" It conflicts with this controlling result: The integration-by-parts boundary contribution must be negligible. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"Current density is infinite at the boundary..\" It conflicts with this controlling result: The integration-by-parts boundary contribution must be negligible. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"Flux through every open surface is zero..\" It conflicts with this controlling result: The integration-by-parts boundary contribution must be negligible. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>If the vector potential were identically zero throughout space, its curl would also vanish everywhere.</p>",
+   "C": "<p>A singular boundary current is unnecessary. The derivation places the far boundary beyond the localized current distribution.</p>",
+   "D": "<p>Individual open surfaces can carry nonzero magnetic flux even when the surface term at infinity vanishes.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Vacuum field density alone does not include all material degrees of freedom. The statement \"Matter stores and dissipates energy according to its constitutive history.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>For a hysteretic material the field change on the return path differs from that on the outward path. A quasistatic cycle can dissipate energy per volume</p><span class=\"fl-display\">w_{\\rm loss}=\\left|\\oint\\mathbf H\\cdot d\\mathbf B\\right|.</span><p>A function of <span class=\"fl-inline\">B</span> alone returns to its original value after a cycle and cannot describe this loss or the material's history.</p>",
   "other": {
-   "A": "<p>The option states \"All material currents vanish..\" It conflicts with this controlling result: Vacuum field density alone does not include all material degrees of freedom. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"Vacuum permeability loses its units..\" It conflicts with this controlling result: Vacuum field density alone does not include all material degrees of freedom. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"Magnetic field loses direction..\" It conflicts with this controlling result: Vacuum field density alone does not include all material degrees of freedom. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Magnetization can arise from microscopic currents. The issue is how the material responds to the field over time.</p>",
+   "C": "<p>Vacuum permeability retains its SI dimensions in a calculation that includes matter.</p>",
+   "D": "<p>The magnetic field remains a vector. Even a cycle along a single axis can exhibit hysteresis.</p>"
   }
  },
  "MCQ-25": {

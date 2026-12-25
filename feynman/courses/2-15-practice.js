@@ -195,46 +195,50 @@ Feynman.add('2-15', 'practice', {
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>What is the steady-current mutual cross energy for loop 1 in flux <i>Φ<sub>21</sub></i> from loop 2?</p>",
+   "prompt": "<p>What is the mutual term in the magnetic field energy of two steady current loops when <span class=\"fl-inline\">\\Phi_{21}</span> denotes the flux through loop 1 due to loop 2?</p>",
    "choices": [
-    "<i>U<sub>12</sub>=Φ<sub>21</sub>/I<sub>1</sub></i>",
-    "<i>U<sub>12</sub>=I<sub>1</sub><sup>2</sup>Φ<sub>21</sub></i>",
-    "<i>U<sub>12</sub>=I<sub>1</sub>/(2Φ<sub>21</sub>)</i>",
-    "<i>U<sub>12</sub>=I<sub>1</sub>Φ<sub>21</sub></i>"
-   ]
+    "<span class=\"fl-inline\">U_{12}=\\Phi_{21}/I_1</span>",
+    "<span class=\"fl-inline\">U_{12}=I_1^2\\Phi_{21}</span>",
+    "<span class=\"fl-inline\">U_{12}=I_1/(2\\Phi_{21})</span>",
+    "<span class=\"fl-inline\">U_{12}=I_1\\Phi_{21}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>Which equality follows from Stokes' theorem for a circuit boundary <i>C</i>?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">C</span> bound an oriented surface <span class=\"fl-inline\">S</span> on which the vector potential <span class=\"fl-inline\">\\mathbf A</span> is smooth. Which equality follows from Stokes' theorem for compatible orientations?</p>",
    "choices": [
-    "<i>∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>a</i></b>",
-    "<i>∮ <sub>C</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b>",
-    "<i>∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=0</i> always",
-    "<i>∫<sub>S</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>a</i></b> <i>=</i> ∇ <i>·</i> <b><i>A</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell=\\int_S\\mathbf B\\cdot d\\mathbf a</span>",
+    "<span class=\"fl-inline\">\\oint_C\\mathbf B\\cdot d\\boldsymbol\\ell=\\int_S\\mathbf A\\cdot d\\mathbf a</span>",
+    "<span class=\"fl-inline\">\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell=0</span> always",
+    "<span class=\"fl-inline\">\\int_S\\mathbf B\\cdot d\\mathbf a=\\nabla\\cdot\\mathbf A</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>Why does <i>U=½∫</i> <b><i>j</i></b> <i>·</i> <b><i>A</i></b> <i>dV</i> contain one half?</p>",
+   "prompt": "<p>Why does the magnetostatic energy <span class=\"fl-inline\">U=\\tfrac12\\int\\mathbf j\\cdot\\mathbf A\\,dV</span> contain a factor of one half?</p>",
    "choices": [
     "A total-potential sum counts each unordered source pair twice.",
     "Only one spatial dimension contributes.",
     "Half the current produces no field.",
     "The vector potential has a factor-two error."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 10,
    "prompt": "<p>What is vacuum magnetostatic energy density?</p>",
    "choices": [
-    "<i>u<sub>B</sub>=μ<sub>0</sub>B/2</i>",
-    "<i>u<sub>B</sub>=-B<sup>2</sup>/(2μ<sub>0</sub>)</i>",
-    "<i>u<sub>B</sub>=B/(2μ<sub>0</sub>)</i>",
-    "<i>u<sub>B</sub>=B<sup>2</sup>/(2μ<sub>0</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">u_B=\\mu_0 B/2</span>",
+    "<span class=\"fl-inline\">u_B=-B^2/(2\\mu_0)</span>",
+    "<span class=\"fl-inline\">u_B=B/(2\\mu_0)</span>",
+    "<span class=\"fl-inline\">u_B=B^2/(2\\mu_0)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -245,7 +249,8 @@ Feynman.add('2-15', 'practice', {
     "It is unchanged.",
     "It doubles.",
     "It becomes four times as large."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -256,7 +261,8 @@ Feynman.add('2-15', 'practice', {
     "No; every expansion term must be positive separately.",
     "Yes; orientation can make it negative while total field energy remains nonnegative.",
     "Only when both currents are zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
@@ -267,18 +273,20 @@ Feynman.add('2-15', 'practice', {
     "Fields and potentials decay so the remote surface term vanishes.",
     "Current density is infinite at the boundary.",
     "Flux through every open surface is zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>Why can <i>B<sup>2</sup>/(2μ<sub>0</sub>)</i> require additional matter accounting in a hysteretic material?</p>",
+   "prompt": "<p>Why is <span class=\"fl-inline\">B^2/(2\\mu_0)</span> alone insufficient for the energy balance of a hysteretic magnetic material?</p>",
    "choices": [
     "All material currents vanish.",
     "Matter stores and dissipates energy according to its constitutive history.",
     "Vacuum permeability loses its units.",
     "Magnetic field loses direction."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
