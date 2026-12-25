@@ -639,31 +639,36 @@ Feynman.add('1-40', 'practice', {
    "id": "FRQ-06",
    "page": 17,
    "title": "Harmonic spatial distribution",
-   "prompt": "<p>Particles in one dimension have <i>U(x)=κ x<sup>2</sup>/2</i> at temperature <i>T</i>.</p><p><b>(a) (3 points)</b> Write the unnormalized density.</p><p><b>(b) (3 points)</b> Normalize it.</p><p><b>(c) (3 points)</b> Find the RMS displacement.</p><p><b>(d) (3 points)</b> Predict changes under doubling <i>T</i> and quadrupling <i>κ</i>.</p>"
+   "prompt": "<p>Particles in one dimension have <span class=\"fl-inline\">U(x)=\\kappa x^2/2</span> with <span class=\"fl-inline\">\\kappa&gt;0</span> at temperature <i>T</i>.</p><p><b>(a) (3 points)</b> Write the unnormalized density.</p><p><b>(b) (3 points)</b> Normalize it.</p><p><b>(c) (3 points)</b> Find the RMS displacement.</p><p><b>(d) (3 points)</b> Predict changes under doubling <i>T</i> and quadrupling <i>κ</i>.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 17,
    "title": "Evaporation energy selection",
-   "prompt": "<p>A surface molecule needs outward energy <i>E<sub>b</sub>=0.35 eV</i> to escape from a liquid at <i>350 K</i>.</p><p><b>(a) (3 points)</b> Estimate the Boltzmann suppression factor.</p><p><b>(b) (3 points)</b> Predict the factor change if temperature rises to <i>400 K</i>.</p><p><b>(c) (3 points)</b> Explain evaporative cooling.</p><p><b>(d) (3 points)</b> List effects omitted by this one-factor estimate.</p>"
+   "prompt": "<p>A surface molecule needs outward energy <span class=\"fl-inline\">E_b=0.35\\,\\mathrm{eV}</span> to escape from a liquid at <i>350 K</i>.</p><p><b>(a) (3 points)</b> Estimate the Boltzmann suppression factor.</p><p><b>(b) (3 points)</b> Predict the factor change if temperature rises to <i>400 K</i>.</p><p><b>(c) (3 points)</b> Explain evaporative cooling.</p><p><b>(d) (3 points)</b> List effects omitted by this one-factor estimate.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 17,
    "title": "Pair-potential reasoning",
-   "prompt": "<p>A pair potential has a minimum <i>-ε</i> at separation <i>r<sub>0</sub></i> and tends to zero far away.</p><p><b>(a) (3 points)</b> Compare Boltzmann weights at <i>r<sub>0</sub></i> and infinity.</p><p><b>(b) (3 points)</b> Evaluate the ratio for <i>ε=4kT</i>.</p><p><b>(c) (3 points)</b> Explain why the probability density need not peak exactly according to energy alone in three dimensions.</p><p><b>(d) (3 points)</b> Connect the result to condensation while naming a limitation.</p>"
+   "prompt": "<p>A pair potential has a minimum <i>-ε</i> at separation <i>r<sub>0</sub></i> and tends to zero far away.</p><p><b>(a) (3 points)</b> Compare Boltzmann weights at <i>r<sub>0</sub></i> and infinity.</p><p><b>(b) (3 points)</b> Evaluate the ratio for <i>ε=4kT</i>.</p><p><b>(c) (3 points)</b> Explain why the probability density need not peak exactly according to energy alone in three dimensions.</p><p><b>(d) (3 points)</b> Connect the result to condensation while naming a limitation.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 17,
    "title": "Component distribution",
-   "prompt": "<p>Derive the equilibrium distribution of one velocity component for particles of mass <i>m</i>.</p><p><b>(a) (3 points)</b> Write its Boltzmann form.</p><p><b>(b) (3 points)</b> Normalize it using the Gaussian integral.</p><p><b>(c) (3 points)</b> Find its mean and variance.</p><p><b>(d) (3 points)</b> Explain why collisions do not alter the equilibrium form.</p>"
+   "prompt": "<p>Derive the equilibrium distribution of one velocity component for particles of mass <i>m</i>.</p><p><b>(a) (3 points)</b> Write its Boltzmann form.</p><p><b>(b) (3 points)</b> Normalize it using the Gaussian integral.</p><p><b>(c) (3 points)</b> Find its mean and variance.</p><p><b>(d) (3 points)</b> Explain why collisions do not alter the equilibrium form.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Maxwell speed derivation",
-   "prompt": "<p>Start from independent Gaussian distributions for <i>v<sub>x</sub>,v<sub>y</sub>,v<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Write the joint velocity density.</p><p><b>(b) (3 points)</b> Convert to a speed density using spherical velocity coordinates.</p><p><b>(c) (3 points)</b> Normalize or state the normalization constant.</p><p><b>(d) (3 points)</b> Explain the competing factors that create a nonzero peak.</p>"
+   "prompt": "<p>Start from independent Gaussian distributions for <span class=\"fl-inline\">v_x,v_y,v_z</span> with zero mean and variance <span class=\"fl-inline\">kT/m</span>.</p><p><b>(a) (3 points)</b> Write the joint velocity density.</p><p><b>(b) (3 points)</b> Convert to a speed density using spherical velocity coordinates.</p><p><b>(c) (3 points)</b> Normalize or state the normalization constant.</p><p><b>(d) (3 points)</b> Explain the competing factors that create a nonzero peak.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
