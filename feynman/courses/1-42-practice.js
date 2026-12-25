@@ -659,26 +659,30 @@ Feynman.add('1-42', 'practice', {
   {
    "id": "FRQ-09",
    "page": 16,
-   "title": "- Ionization rate interpretation",
-   "prompt": "<p>Assume ionization rate per volume is <i>r<sub>i</sub>=β n<sub>a</sub></i> and radiative recombination rate is <i>r<sub>r</sub>=α n<sub>e</sub>n<sub>i</sub></i>.</p><p><b>(a) (3 points)</b> Derive the equilibrium density ratio.</p><p><b>(b) (3 points)</b> Relate the ratio to a Saha-type temperature function.</p><p><b>(c) (3 points)</b> Predict how the relaxation time changes qualitatively on dilution.</p><p><b>(d) (3 points)</b> Explain why equilibrium may fail in a rapidly cooling plasma.</p>"
+   "title": "Ionization rate interpretation",
+   "prompt": "<p>For a neutral gas with single ionization, assume the ionization rate per volume is <span class=\"fl-inline\">r_i=\\beta n_a</span> and the radiative recombination rate is <span class=\"fl-inline\">r_r=\\alpha n_e n_i</span>. Take <span class=\"fl-inline\">\\alpha,\\beta</span> fixed at a given temperature.</p><p><b>(a) (3 points)</b> Derive the equilibrium density ratio.</p><p><b>(b) (3 points)</b> Relate the ratio to a Saha-type temperature function.</p><p><b>(c) (3 points)</b> Predict how the relaxation time changes qualitatively on dilution.</p><p><b>(d) (3 points)</b> Explain why equilibrium may fail in a rapidly cooling plasma.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
-   "title": "- Mass action from rates",
-   "prompt": "<p>An elementary reversible reaction follows <i>A+Bleftharpoons AB</i> with rates <i>r<sub>f</sub>=k<sub>f</sub>n<sub>A</sub>n<sub>B</sub></i> and <i>r<sub>r</sub>=k<sub>r</sub>n<sub>AB</sub></i>.</p><p><b>(a) (3 points)</b> Derive the equilibrium concentration ratio.</p><p><b>(b) (3 points)</b> Interpret the ratio of rate constants.</p><p><b>(c) (3 points)</b> Add a third body <i>C</i> to both directions and show what changes.</p><p><b>(d) (3 points)</b> Explain why the equilibrium law can survive an uncertain mechanism.</p>"
+   "title": "Mass action from rates",
+   "prompt": "<p>An elementary reversible reaction <span class=\"fl-inline\">A+B\\rightleftharpoons AB</span> has forward and reverse rates <span class=\"fl-inline\">r_f=k_f n_A n_B</span> and <span class=\"fl-inline\">r_r=k_r n_{AB}</span>.</p><p><b>(a) (3 points)</b> Derive the equilibrium concentration ratio.</p><p><b>(b) (3 points)</b> Interpret the ratio of rate constants.</p><p><b>(c) (3 points)</b> Add a third body <i>C</i> to both directions and show what changes.</p><p><b>(d) (3 points)</b> Explain why the equilibrium law can survive an uncertain mechanism.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
-   "title": "- Reaction-energy diagram",
-   "prompt": "<p>A reaction has reactant energy <i>0.20 eV</i>, product energy <i>-0.30 eV</i>, and an uncatalyzed transition-state energy <i>1.10 eV</i>, all on one scale.</p><p><b>(a) (3 points)</b> Calculate the product-minus-reactant energy.</p><p><b>(b) (3 points)</b> Calculate forward and reverse activation energies.</p><p><b>(c) (3 points)</b> A catalyst creates a transition state at <i>0.60 eV</i>. Recalculate both barriers.</p><p><b>(d) (3 points)</b> Explain what changes and what does not in equilibrium.</p>"
+   "title": "Reaction-energy diagram",
+   "prompt": "<p>A reaction has reactant energy <span class=\"fl-inline\">0.20\\,\\mathrm{eV}</span>, product energy <span class=\"fl-inline\">-0.30\\,\\mathrm{eV}</span> and an uncatalyzed transition-state energy of <span class=\"fl-inline\">1.10\\,\\mathrm{eV}</span>, all on the same scale.</p><p><b>(a) (3 points)</b> Calculate the product-minus-reactant energy.</p><p><b>(b) (3 points)</b> Calculate forward and reverse activation energies.</p><p><b>(c) (3 points)</b> A catalyst creates a transition state at <i>0.60 eV</i>. Recalculate both barriers.</p><p><b>(d) (3 points)</b> Explain what changes and what does not in equilibrium.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
-   "title": "- Arrhenius rate ratio",
-   "prompt": "<p>A reaction has constant activation energy <i>E<sub>a</sub>=0.75 eV</i> and approximately constant prefactor between <i>600 K</i> and <i>650 K</i>.</p><p><b>(a) (3 points)</b> Derive <i>k<sub>650</sub>/k<sub>600</sub></i>.</p><p><b>(b) (3 points)</b> Calculate the ratio.</p><p><b>(c) (3 points)</b> Find the inverse-temperature plot slope.</p><p><b>(d) (3 points)</b> Explain how a second pathway could bend the plot.</p>"
+   "title": "Arrhenius rate ratio",
+   "prompt": "<p>A reaction has constant activation energy <span class=\"fl-inline\">E_a=0.75\\,\\mathrm{eV}</span> and an approximately constant prefactor between <span class=\"fl-inline\">600\\,\\mathrm K</span> and <span class=\"fl-inline\">650\\,\\mathrm K</span>.</p><p><b>(a) (3 points)</b> Derive <i>k<sub>650</sub>/k<sub>600</sub></i>.</p><p><b>(b) (3 points)</b> Calculate the ratio.</p><p><b>(c) (3 points)</b> Find the inverse-temperature plot slope.</p><p><b>(d) (3 points)</b> Explain how a second pathway could bend the plot.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
