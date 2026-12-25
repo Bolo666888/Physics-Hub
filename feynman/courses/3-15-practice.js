@@ -245,11 +245,12 @@ Feynman.add('3-15', 'practice', {
    "page": 8,
    "prompt": "<p>Why is a magnon called a quasiparticle?</p>",
    "choices": [
-    "A collective many-spin excitation propagates with a particle-like energy and momentum relation.",
-    "It is an elementary point particle permanently stored inside each atom.",
-    "It exists only after a detector assigns a classical trajectory.",
-    "It violates conservation of angular momentum."
-   ]
+    "A collective spin mode has a particle-like dispersion and can scatter.",
+    "A particular atom moves from site to site with the spin disturbance.",
+    "A position measurement is needed to give the spin mode momentum.",
+    "The total spin projection cannot be conserved during propagation."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-22",
@@ -260,62 +261,68 @@ Feynman.add('3-15', 'practice', {
     "Measurements extending toward the Brillouin-zone edge and showing band flattening and finite width.",
     "A measurement of the arbitrary energy origin.",
     "Counting atoms without resolving momentum or energy."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>In a shell model, what does a large gap above a filled level group predict most directly?</p>",
+   "prompt": "<p>In a shell model, what does a large gap above a filled group imply most directly?</p>",
    "choices": [
-    "An exactly infinite binding energy.",
-    "No excited states of any kind.",
-    "Extra stability against low-energy particle rearrangement or removal relative to nearby occupations.",
-    "The disappearance of all collective motion."
-   ]
+    "The absolute binding energy equals the gap.",
+    "The first collective excitation has exactly the gap energy.",
+    "Rearranging a particle into the next shell costs comparatively more energy.",
+    "Successive occupations must have a fixed even–odd staggering."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
    "page": 9,
    "prompt": "<p>Why must protons and neutrons usually be filled separately in a nuclear shell diagram?</p>",
    "choices": [
-    "They are classical particles with no antisymmetry within each species.",
-    "A <i>j</i> level has no magnetic substates for neutrons.",
-    "They are different charge states with separate occupation numbers and generally different effective potentials.",
-    "Each proton occupies the identical complete state as a neutron by necessity."
-   ]
+    "Pauli exclusion only acts between particles of opposite charge.",
+    "A neutron carries no magnetic projection label.",
+    "Proton and neutron occupations have different charge labels and can feel different effective potentials.",
+    "Each occupied proton level requires a neutron at the same projection."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",
    "page": 9,
    "prompt": "<p>What is the safest use of an independent-particle model in a strongly interacting system?</p>",
    "choices": [
-    "Declare all interactions unreal because the first spectrum looks plausible.",
-    "Reject every orbital concept before comparing with data.",
-    "Adjust a different arbitrary parameter for every observation without prediction.",
-    "Treat it as a reference basis, test its spectra and occupations, and organize residual discrepancies."
-   ]
+    "Infer that all interactions vanish from one successful energy fit.",
+    "Discard the orbital basis whenever two configurations mix.",
+    "Fit each measured spacing with a separate free parameter.",
+    "Use orbitals as a reference, test linked predictions and identify residual effects."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 9,
    "prompt": "<p>A weak easy-axis anisotropy adds a positive gap <i>Δ</i> to the magnon band. What is the new <i>k=0</i> energy?</p>",
    "choices": [
-    "<i>Δ</i>, because the anisotropy removes the zero-cost global rotation.",
-    "It remains exactly zero for every anisotropic magnet.",
-    "It becomes <i>4A+Δ</i>, as though the zero-momentum state moved from the band minimum to its exchange maximum.",
-    "It becomes negative because anisotropy reverses time."
-   ]
+    "<span class=\"fl-inline\">\\Delta</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">4A+\\Delta</span>",
+    "<span class=\"fl-inline\">-\\Delta</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>A defect removes the bond between sites <i>0</i> and <i>1</i>. Which immediate amplitude transfer is lost?</p>",
+   "prompt": "<p>Removing the exchange bond between sites 0 and 1 eliminates which direct hop?</p>",
    "choices": [
-    "The Hamiltonian no longer couples <i>|x<sub>0</sub></i>⟩ directly to <i>|x<sub>1</sub></i>⟩ across that bond.",
-    "Every hopping matrix element everywhere vanishes.",
-    "Only the diagonal energy at a distant site changes.",
-    "The defect forces a magnon to cross with unit probability."
-   ]
+    "<span class=\"fl-inline\">|x_0\\rangle\\leftrightarrow|x_1\\rangle</span>",
+    "<span class=\"fl-inline\">|x_{-1}\\rangle\\leftrightarrow|x_0\\rangle</span>",
+    "<span class=\"fl-inline\">|x_1\\rangle\\leftrightarrow|x_2\\rangle</span>",
+    "All hops out of site 0"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
@@ -323,32 +330,35 @@ Feynman.add('3-15', 'practice', {
    "prompt": "<p>The exchange <i>A</i> doubles while <i>b</i> is unchanged. What happens to the low-<i>k</i> effective mass?</p>",
    "choices": [
     "It doubles.",
-    "It is unchanged because mass is never an effective parameter.",
+    "It stays fixed.",
     "It is halved.",
-    "It becomes zero at every finite <i>A</i>."
-   ]
+    "It falls to one quarter of its old value."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 10,
-   "prompt": "<p>Two magnons are prepared at very low density on a long chain. Why is the independent approximation improved?</p>",
+   "prompt": "<p>Two unbound spin reversals are spread nearly uniformly over distinct site pairs of a long ring. Why can a dilute independent-magnon description work better as the ring grows?</p>",
    "choices": [
-    "Their exchange statistics disappear.",
-    "The lattice spacing becomes exactly zero.",
-    "Each magnon acquires a permanent particle label.",
-    "Their wavefunction samples the adjacency region less often, so contact corrections contribute less."
-   ]
+    "The required exchange symmetry becomes weaker.",
+    "The hopping element at each bond becomes smaller.",
+    "The two reversals gain permanent labels.",
+    "A smaller fraction of the state weight samples adjacent sites."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 10,
    "prompt": "<p>In the dilute independent-magnon approximation, both excitations are placed in the same momentum mode <i>k</i>. Is that occupation excluded by exchange statistics?</p>",
    "choices": [
-    "No. Bosonic exchange symmetry allows repeated momentum-mode occupation, although the exact interacting state must still satisfy the contact equation.",
-    "Yes; Pauli exclusion forbids it.",
-    "Yes; one excitation must acquire a permanent label and a different momentum.",
-    "No state can be discussed until energy conservation is abandoned."
-   ]
+    "No. The approximate bosonic mode can contain two quanta.",
+    "Yes. The Pauli rule limits each momentum to a single magnon.",
+    "Yes. Forbidding two reversals at one site also forbids a shared momentum.",
+    "No. Equal momentum guarantees an exact noninteracting product on the spin lattice."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",

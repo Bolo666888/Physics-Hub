@@ -202,101 +202,101 @@ Feynman.add('3-15', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The many-body spin system supports normal modes that can be counted and scattered as excitations. Their parameters depend on the medium, distinguishing quasiparticles from elementary particles. Deeper check: Compare a magnon's effective mass in two regions of an inhomogeneous magnet.</p>",
+  "why": "<p>A spin reversal can be spread over many sites with a well-defined wave number and energy. Its long-wavelength dispersion gives <span class=\"fl-inline\">m^*=\\hbar^2/(2Ab^2)</span>. Two magnetic regions with the same spacing and different exchange strengths therefore give different effective masses to this collective excitation.</p>",
   "other": {
-   "B": "<p>For \"It is an elementary point particle permanently stored inside each atom,\" the named mechanism is absent from the collective and medium-dependent nature of a quasiparticle or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"A collective many-spin excitation propagates with a particle-like energy and momentum relation.\"</p>",
-   "C": "<p>The mechanism \"It exists only after a detector assigns a classical trajectory\" replaces a coherent state description by a classical label or path. Under the collective and medium-dependent nature of a quasiparticle, amplitudes propagate and the valid conclusion is \"A collective many-spin excitation propagates with a particle-like energy and momentum relation.\"</p>",
-   "D": "<p>For \"It violates conservation of angular momentum,\" the named mechanism is absent from the collective and medium-dependent nature of a quasiparticle or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"A collective many-spin excitation propagates with a particle-like energy and momentum relation.\"</p>"
+   "B": "<p>Exchange transfers the reversed orientation while the underlying atoms can stay at their lattice sites.</p>",
+   "C": "<p>A Bloch superposition can have definite crystal momentum before a position measurement.</p>",
+   "D": "<p>Moving one reversal to another site preserves the total spin projection in the isotropic model.</p>"
   }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The parabolic approximation and cosine agree near zero. Large wave number data reveal periodicity, flattening, and the <i>4A</i> band width that distinguish the lattice model. Deeper check: Design a momentum range that could falsify nearest-neighbor exchange.</p>",
+  "why": "<p>Measure energies near <span class=\"fl-inline\">kb=0</span>, at <span class=\"fl-inline\">\\pi/2</span> and close to <span class=\"fl-inline\">\\pi</span>. The cosine predicts <span class=\"fl-inline\">0,2A,4A</span> and a vanishing slope at the edge. The small-<span class=\"fl-inline\">k</span> parabola instead gives <span class=\"fl-inline\">A\\pi^2</span> there. Fitting <span class=\"fl-inline\">A</span> near zero and checking the outer half of the zone can therefore test the assumed hopping range.</p>",
   "other": {
-   "A": "<p>Substituting the candidate \"Only a single <i>k=0</i> measurement\" into the equation or state count in the distinction between cosine dispersion and its quadratic limit fails its stated check. Direct evaluation gives \"Measurements extending toward the Brillouin-zone edge and showing band flattening and finite width.\"</p>",
-   "C": "<p>For \"A measurement of the arbitrary energy origin,\" the named mechanism is absent from the distinction between cosine dispersion and its quadratic limit or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Measurements extending toward the Brillouin-zone edge and showing band flattening and finite width.\"</p>",
-   "D": "<p>For \"Counting atoms without resolving momentum or energy,\" the named mechanism is absent from the distinction between cosine dispersion and its quadratic limit or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Measurements extending toward the Brillouin-zone edge and showing band flattening and finite width.\"</p>"
+   "A": "<p>Both dispersions have zero energy at the origin, so that point alone cannot separate them.</p>",
+   "C": "<p>A uniform energy offset does not change bandwidth or slopes.</p>",
+   "D": "<p>A site count can constrain the wave-number grid but cannot determine the energy assigned to each mode.</p>"
   }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 13,
-  "why": "<p>A gap raises the energy cost of changing occupation across the closure. It supports comparative stability but does not suppress every excitation or make the approximation exact. Deeper check: Separate a mean-field gap signature from an even-odd pairing signature in hypothetical data.</p>",
+  "why": "<p>A filled group has no vacant states within it. The least costly one-particle promotion costs <span class=\"fl-inline\">\\epsilon_{\\rm next}-\\epsilon_{\\rm last}</span> in this approximation. A marked jump in this cost at one closure differs from an alternating even–odd pattern across many adjacent particle numbers, which can signal pairing.</p>",
   "other": {
-   "A": "<p>For \"An exactly infinite binding energy,\" the named mechanism is absent from the comparative prediction of a shell gap or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Extra stability against low-energy particle rearrangement or removal relative to nearby occupations.\"</p>",
-   "B": "<p>For \"No excited states of any kind,\" the named mechanism is absent from the comparative prediction of a shell gap or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Extra stability against low-energy particle rearrangement or removal relative to nearby occupations.\"</p>",
-   "D": "<p>The absolute wording in \"The disappearance of all collective motion\" overreaches: the comparative prediction of a shell gap changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Extra stability against low-energy particle rearrangement or removal relative to nearby occupations.\"</p>"
+   "A": "<p>A difference between two one-particle levels does not determine the sum of all binding contributions.</p>",
+   "B": "<p>Collective motion can mix configurations and have an energy different from the one-particle gap.</p>",
+   "D": "<p>A repeated even–odd alternation can follow from pairing without a new shell closure at every step.</p>"
   }
  },
  "MCQ-24": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Within each species the Pauli principle limits occupancy. Treating the species separately prevents incorrectly making them compete for one identical set of complete states, while isospin can organize the relation more abstractly. Deeper check: Explain where Coulomb forces break exact isospin symmetry.</p>",
+  "why": "<p>At fixed <span class=\"fl-inline\">j,m</span> one proton and one neutron can coexist because their charge labels differ. For instance, <span class=\"fl-inline\">j=3/2</span> offers four slots for each species. Isospin combines the bookkeeping, but the electric repulsion between protons breaks exact proton–neutron symmetry.</p>",
   "other": {
-   "A": "<p>The mechanism \"They are classical particles with no antisymmetry within each species\" replaces a coherent state description by a classical label or path. Under species-resolved shell occupation, amplitudes propagate and the valid conclusion is \"They are different charge states with separate occupation numbers and generally different effective potentials.\"</p>",
-   "B": "<p>For \"A <i>j</i> level has no magnetic substates for neutrons,\" the named mechanism is absent from species-resolved shell occupation or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"They are different charge states with separate occupation numbers and generally different effective potentials.\"</p>",
-   "D": "<p>For \"Each proton occupies the identical complete state as a neutron by necessity,\" the named mechanism is absent from species-resolved shell occupation or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"They are different charge states with separate occupation numbers and generally different effective potentials.\"</p>"
+   "A": "<p>Within a given species two nucleons cannot occupy the same complete state.</p>",
+   "B": "<p>A neutron's lack of electric charge does not remove its angular momentum projections.</p>",
+   "D": "<p>Proton and neutron numbers need not agree. A paired occupation at every projection is not required.</p>"
   }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 14,
-  "why": "<p>A useful approximation makes linked predictions and exposes structured failures. Orbitals can remain an efficient basis even when exact eigenstates mix several configurations. Deeper check: State a criterion for when configuration expansion becomes impractically large.</p>",
+  "why": "<p>A useful orbital model predicts several spacings or occupations with one set of parameters. Test those predictions, then mix configurations when residual interactions demand it. Distributing <span class=\"fl-inline\">N</span> fermions among <span class=\"fl-inline\">M</span> spin orbitals can require <span class=\"fl-inline\">\\binom{M}{N}</span> determinants. If the important configurations exceed the available basis size, test a controlled truncation for convergence.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"Declare all interactions unreal because the first spectrum looks plausible\" overreaches: the approximation as a tested reference representation changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Treat it as a reference basis, test its spectra and occupations, and organize residual discrepancies.\"</p>",
-   "B": "<p>The absolute wording in \"Reject every orbital concept before comparing with data\" overreaches: the approximation as a tested reference representation changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Treat it as a reference basis, test its spectra and occupations, and organize residual discrepancies.\"</p>",
-   "C": "<p>The absolute wording in \"Adjust a different arbitrary parameter for every observation without prediction\" overreaches: the approximation as a tested reference representation changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Treat it as a reference basis, test its spectra and occupations, and organize residual discrepancies.\"</p>"
+   "A": "<p>Average interaction effects can already be included in the effective one-particle potential.</p>",
+   "B": "<p>A superposition of orbital configurations can describe correlations even if one determinant is insufficient.</p>",
+   "C": "<p>Independent fits to every spacing leave no common prediction to test.</p>"
   }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The modified dispersion is <i>E(k)=Δ+2A(1-cos kb)</i>. Setting <i>k=0</i> leaves the gap, which is precisely the energetic cost of rotating away from the preferred axis. Deeper check: Relate the gap to the frequency threshold of a magnetic-resonance measurement.</p>",
+  "why": "<p>With the gap included, <span class=\"fl-inline\">E(k)=\\Delta+2A[1-\\cos(kb)]</span>. At <span class=\"fl-inline\">k=0</span> only <span class=\"fl-inline\">\\Delta</span> remains. An allowed uniform resonance then occurs at angular frequency <span class=\"fl-inline\">\\Delta/\\hbar</span>, or ordinary frequency <span class=\"fl-inline\">\\Delta/h</span>.</p>",
   "other": {
-   "B": "<p>The absolute wording in \"It remains exactly zero for every anisotropic magnet\" overreaches: the one-magnon dispersion and rotational symmetry changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"<i>Δ</i>, because the anisotropy removes the zero-cost global rotation.\"</p>",
-   "C": "<p>Substituting the candidate \"It becomes <i>4A+Δ</i>, as though the zero-momentum state moved from the band minimum to its exchange maximum\" into the equation or state count in the one-magnon dispersion and rotational symmetry fails its stated check. Direct evaluation gives \"<i>Δ</i>, because the anisotropy removes the zero-cost global rotation.\"</p>",
-   "D": "<p>For \"It becomes negative because anisotropy reverses time,\" the named mechanism is absent from the one-magnon dispersion and rotational symmetry or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"<i>Δ</i>, because the anisotropy removes the zero-cost global rotation.\"</p>"
+   "B": "<p>The exchange contribution vanishes, but a positive anisotropy energy remains.</p>",
+   "C": "<p>This is the energy at the alternating edge <span class=\"fl-inline\">kb=\\pi</span>.</p>",
+   "D": "<p>The stated positive cost of leaving the easy axis raises the excitation energy.</p>"
   }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The exchange-to-hopping map is local. Removing one exchange bond deletes its corresponding off-diagonal matrix element and changes nearby diagonal bookkeeping, producing reflection and altered eigenmodes. Deeper check: Sketch the qualitative scattering of a long-wavelength packet at the broken bond.</p>",
+  "why": "<p>The removed link contributed <span class=\"fl-inline\">A(|x_0\\rangle-|x_1\\rangle)(\\langle x_0|-\\langle x_1|)</span>. Deleting it removes the off-diagonal hop between 0 and 1 and reduces each endpoint's diagonal energy by <span class=\"fl-inline\">A</span>. On a nearest-neighbor line with no alternate path the probability current across the cut vanishes and a traveling packet reflects.</p>",
   "other": {
-   "B": "<p>The absolute wording in \"Every hopping matrix element everywhere vanishes\" overreaches: the discrete hopping equation changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"The Hamiltonian no longer couples <i>|x<sub>0</sub></i>⟩ directly to <i>|x<sub>1</sub></i>⟩ across that bond.\"</p>",
-   "C": "<p>For \"Only the diagonal energy at a distant site changes,\" the named mechanism is absent from the discrete hopping equation or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The Hamiltonian no longer couples <i>|x<sub>0</sub></i>⟩ directly to <i>|x<sub>1</sub></i>⟩ across that bond.\"</p>",
-   "D": "<p>The option \"The defect forces a magnon to cross with unit probability\" confuses a local amplitude statement with normalization of the whole state. Under the discrete hopping equation, a node suppresses only the named local contribution, giving \"The Hamiltonian no longer couples <i>|x<sub>0</sub></i>⟩ directly to <i>|x<sub>1</sub></i>⟩ across that bond.\"</p>"
+   "B": "<p>This bond connects site 0 to its remaining left neighbor.</p>",
+   "C": "<p>The link between 1 and 2 sits beyond the cut and remains in the Hamiltonian.</p>",
+   "D": "<p>Site 0 still couples to site <span class=\"fl-inline\">-1</span> on a long chain.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Because <i>m<sub>eff</sub> ∝ 1/A</i>, a steeper band corresponds to a lighter quasiparticle. No change of energy origin can alter that curvature. Deeper check: Connect the mass change to the small-<i>k</i> group velocity at fixed <i>k</i>.</p>",
+  "why": "<p>Near <span class=\"fl-inline\">k=0</span>, <span class=\"fl-inline\">E\\simeq Ab^2k^2</span>. Doubling <span class=\"fl-inline\">A</span> doubles the curvature, so</p><span class=\"fl-display\">\\frac{m_{\\rm new}}{m_{\\rm old}}=\\frac{A}{2A}=\\frac12.</span><p>At the same nonzero small <span class=\"fl-inline\">k</span> the group velocity <span class=\"fl-inline\">\\hbar k/m^*</span> doubles.</p>",
   "other": {
-   "A": "<p>For \"It doubles,\" the named mechanism is absent from the curvature relation for effective mass or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"It is halved.\"</p>",
-   "B": "<p>The absolute wording in \"It is unchanged because mass is never an effective parameter\" overreaches: the curvature relation for effective mass changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"It is halved.\"</p>",
-   "D": "<p>The absolute wording in \"It becomes zero at every finite <i>A</i>\" overreaches: the curvature relation for effective mass changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"It is halved.\"</p>"
+   "A": "<p>The curvature doubles. The effective mass is inversely proportional to that curvature.</p>",
+   "B": "<p>The spacing is fixed but the exchange energy still sets the kinetic scale.</p>",
+   "D": "<p>Only the spacing enters quadratically. Exchange enters to the first power.</p>"
   }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Dilution suppresses encounters but does not change symmetry. The separated equation occupies most of configuration space, making additive energies and weak scattering an accurate leading description. Deeper check: Describe one observation that would still reveal a rare contact interaction.</p>",
+  "why": "<p>On a ring of <span class=\"fl-inline\">N&gt;3</span> sites there are <span class=\"fl-inline\">N</span> adjacent unordered pairs among <span class=\"fl-inline\">N(N-1)/2</span> distinct pairs. For uniformly distributed reversals the contact probability is <span class=\"fl-inline\">2/(N-1)</span>. It falls as the ring grows. A collision phase shift can still expose the interaction in an individual encounter.</p>",
   "other": {
-   "A": "<p>The claim \"Their exchange statistics disappear\" assigns the wrong exchange rule. The special adjacency equation for two magnons changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"Their wavefunction samples the adjacency region less often, so contact corrections contribute less.\"</p>",
-   "B": "<p>For \"The lattice spacing becomes exactly zero,\" the named mechanism is absent from the special adjacency equation for two magnons or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Their wavefunction samples the adjacency region less often, so contact corrections contribute less.\"</p>",
-   "C": "<p>The mechanism \"Each magnon acquires a permanent particle label\" replaces a coherent state description by a classical label or path. Under the special adjacency equation for two magnons, amplitudes propagate and the valid conclusion is \"Their wavefunction samples the adjacency region less often, so contact corrections contribute less.\"</p>"
+   "A": "<p>Identical-particle symmetry is a constraint on the state at every density.</p>",
+   "B": "<p>The local exchange strength was held fixed while the ring length changed.</p>",
+   "C": "<p>Distinguishability is unrelated to how frequently two excitations encounter one another.</p>"
   }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The independent bosonic Fock state is allowed; the hard-core and adjacency constraints affect its exact eigenstate content rather than converting magnons into fermions. Deeper check: Explain why the exact contact-compatible eigenstate need not be the naive equal-weight product.</p>",
+  "why": "<p>The dilute boson model admits <span class=\"fl-inline\">(a_k^\\dagger)^2|0\\rangle/\\sqrt2</span>. In a spin-half chain two reversals cannot occur on the same site. A wave with two quanta in the same extended momentum mode can still have support on distinct sites. Its exact contact amplitudes must satisfy the adjacent-bond equation.</p>",
   "other": {
-   "B": "<p>The claim \"Yes; Pauli exclusion forbids it\" assigns the wrong exchange rule. Bosonic exchange symmetry plus the two-magnon contact boundary changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"No. Bosonic exchange symmetry allows repeated momentum-mode occupation, although the exact interacting state must still satisfy the contact equation.\"</p>",
-   "C": "<p>The mechanism \"Yes; one excitation must acquire a permanent label and a different momentum\" replaces a coherent state description by a classical label or path. Under bosonic exchange symmetry plus the two-magnon contact boundary, amplitudes propagate and the valid conclusion is \"No. Bosonic exchange symmetry allows repeated momentum-mode occupation, although the exact interacting state must still satisfy the contact equation.\"</p>",
-   "D": "<p>The assertion \"No state can be discussed until energy conservation is abandoned\" invokes a prohibition that the Hamiltonian does not contain. Applying bosonic exchange symmetry plus the two-magnon contact boundary conserves the appropriate quantity and yields \"No. Bosonic exchange symmetry allows repeated momentum-mode occupation, although the exact interacting state must still satisfy the contact equation.\"</p>"
+   "B": "<p>Magnons in this approximation have bosonic mode occupations. A spinless-fermion occupancy rule would describe a different mode basis.</p>",
+   "C": "<p>A momentum mode extends across many sites. A restriction on repeated sites is a different constraint.</p>",
+   "D": "<p>At adjacency the two reversals share a bond. The separated product need not solve that equation.</p>"
   }
  },
  "MCQ-31": {
