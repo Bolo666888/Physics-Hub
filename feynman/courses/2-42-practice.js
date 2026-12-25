@@ -646,37 +646,43 @@ Feynman.add('2-42', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Vacuum exterior",
-   "prompt": "<p>A satellite moves through matter-free space outside a spherical planet.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>A satellite moves outside an isolated nonrotating spherical planet of mass <span class=\"fl-inline\">M</span>. Treat the exterior as vacuum with zero cosmological constant and neglect the satellite's own gravity.</p><p><b>(a) (3 points)</b> State which local source vanishes.</p><p><b>(b) (3 points)</b> Use the trace of Einstein's equation to identify the vanishing curvature contraction.</p><p><b>(c) (3 points)</b> Explain how a satellite can nevertheless detect spacetime curvature.</p><p><b>(d) (3 points)</b> What happens far from the planet?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Minkowski proper time",
-   "prompt": "<p>A clock moves inertially at speed <i>v</i> between two events in flat spacetime.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>A clock moves inertially at speed <span class=\"fl-inline\">v&lt;c</span> for laboratory time <span class=\"fl-inline\">T</span> in flat spacetime.</p><p><b>(a) (3 points)</b> Write the interval with signature <span class=\"fl-inline\">(+---)</span>.</p><p><b>(b) (3 points)</b> Derive the proper-time increment from the clock's displacement.</p><p><b>(c) (3 points)</b> Integrate and evaluate at <span class=\"fl-inline\">v=0.60c</span> and <span class=\"fl-inline\">T=10\\,\\mathrm s</span>.</p><p><b>(d) (3 points)</b> Repeat the sign argument for signature <span class=\"fl-inline\">(-+++)</span>.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Twin-path comparison",
-   "prompt": "<p>Two clocks depart and reunite along different timelike worldlines.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>In flat spacetime clock A stays at the origin of an inertial frame. Clock B travels outward at <span class=\"fl-inline\">0.80c</span> for five years of A's time and returns at the same speed for five more. Neglect the brief turnaround interval.</p><p><b>(a) (3 points)</b> State the invariant quantity to compare.</p><p><b>(b) (3 points)</b> Calculate the elapsed times along each worldline.</p><p><b>(c) (3 points)</b> Explain why the reunion difference is unambiguous.</p><p><b>(d) (3 points)</b> Give the leading correction formula for a different, slow journey in a weak static gravitational field.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Null ray",
-   "prompt": "<p>A light pulse connects emission and reception events.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>A short vacuum light pulse travels between two stations at rest a distance <span class=\"fl-inline\">L</span> apart in a flat inertial frame.</p><p><b>(a) (3 points)</b> Identify the type of worldline and explain why no photon rest frame exists.</p><p><b>(b) (3 points)</b> Use the interval to obtain the local speed and travel time.</p><p><b>(c) (3 points)</b> Compare the path's proper-time length with the stations' timing.</p><p><b>(d) (3 points)</b> Explain how an affine parameter describes successive events along the ray.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Rocket equivalence",
-   "prompt": "<p>Observers compare a supported laboratory in gravity with an accelerating rocket.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>Compare a small laboratory supported near Earth with a rocket accelerating upward at <span class=\"fl-inline\">g</span> in otherwise empty flat spacetime. Ignore rotation.</p><p><b>(a) (3 points)</b> Specify the local comparison at the floors.</p><p><b>(b) (3 points)</b> Describe a released object relative to the floor and to a freely falling frame.</p><p><b>(c) (3 points)</b> State the scope of the equivalence.</p><p><b>(d) (3 points)</b> Design a larger experiment able to distinguish the two situations.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Accelerometer readings",
-   "prompt": "<p>One accelerometer rests on Earth and another falls freely nearby.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>One ideal accelerometer rests on Earth's surface while another is released in a vacuum nearby. Ignore rotation and local variation of <span class=\"fl-inline\">g</span>.</p><p><b>(a) (3 points)</b> Explain what the instrument measures.</p><p><b>(b) (3 points)</b> Identify the forces that act on each casing relative to its internal proof mass.</p><p><b>(c) (3 points)</b> Predict both readings just after release.</p><p><b>(d) (3 points)</b> What does an accelerometer read in a drag-free circular orbit?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
