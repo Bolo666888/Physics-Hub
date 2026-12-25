@@ -716,13 +716,15 @@ Feynman.add('3-09', 'practice', {
    "id": "FRQ-17",
    "page": 17,
    "title": "Field-amplitude convention audit",
-   "prompt": "<p>Two notes use <i>E<sub>peak</sub>cosω t</i> and <i>2E<sub>d</sub>cosω t</i> for the same physical field.</p><p><b>(a) (3 points)</b> Relate the two symbols.</p><p><b>(b) (3 points)</b> Derive the Rabi rate in both conventions.</p><p><b>(c) (3 points)</b> Show the pi-pulse time agrees.</p><p><b>(d) (3 points)</b> Explain how a hidden convention error would appear in data.</p>"
+   "prompt": "<p>Two notes use <i>E<sub>peak</sub>cosω t</i> and <i>2E<sub>d</sub>cosω t</i> for the same physical field.</p><p><b>(a) (3 points)</b> Relate the two symbols.</p><p><b>(b) (3 points)</b> Derive the Rabi rate in both conventions.</p><p><b>(c) (3 points)</b> Show the pi-pulse time agrees.</p><p><b>(d) (3 points)</b> Explain how a hidden convention error would appear in data.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Decohering Rabi experiment",
-   "prompt": "<p>Collisions randomize the inversion-state relative phase during a resonant pulse.</p><p><b>(a) (3 points)</b> Identify the joint molecule-environment description and reduced coherence.</p><p><b>(b) (3 points)</b> Predict the effect on ideal Rabi contrast.</p><p><b>(c) (3 points)</b> Distinguish pure dephasing from population relaxation.</p><p><b>(d) (3 points)</b> Lower gas pressure and predict changes.</p>"
+   "prompt": "<p>Collisions randomize the inversion-state relative phase during a resonant pulse.</p><p><b>(a) (3 points)</b> Identify the joint molecule-environment description and reduced coherence.</p><p><b>(b) (3 points)</b> Predict the effect on ideal Rabi contrast.</p><p><b>(c) (3 points)</b> Distinguish pure dephasing from population relaxation.</p><p><b>(d) (3 points)</b> Lower gas pressure and predict changes.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-19",
@@ -735,7 +737,8 @@ Feynman.add('3-09', 'practice', {
    "id": "FRQ-20",
    "page": 18,
    "title": "Integrated maser diagnosis",
-   "prompt": "<p>A report claims a parity eigenstate has dipole <i>+μ</i>, a uniform static field separates the beam, and a longer cavity broadens the ideal line.</p><p><b>(a) (3 points)</b> Correct the state-versus-dipole statement.</p><p><b>(b) (3 points)</b> Correct the force statement using the Stark energy.</p><p><b>(c) (3 points)</b> Correct the time-frequency statement quantitatively.</p><p><b>(d) (3 points)</b> Design one experiment that tests all three corrections.</p>"
+   "prompt": "<p>A report claims a parity eigenstate has dipole <i>+μ</i>, a uniform static field separates the beam, and a longer cavity broadens the ideal line.</p><p><b>(a) (3 points)</b> Correct the state-versus-dipole statement.</p><p><b>(b) (3 points)</b> Correct the force statement using the Stark energy.</p><p><b>(c) (3 points)</b> Correct the time-frequency statement quantitatively.</p><p><b>(d) (3 points)</b> Design one experiment that tests all three corrections.</p>",
+   "section": "6"
   }
  ]
 });
