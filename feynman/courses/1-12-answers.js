@@ -282,7 +282,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Equal opposing force magnitudes require <i>qE=qvB</i>, hence <i>v=E/B</i>.</p><p>The result assumes <b><i>v</i></b><i>,</i><b><i>E</i></b><i>,</i><b><i>B</i></b> are mutually perpendicular with the proper orientation.</p>",
+  "why": "<p>For a charge moving perpendicular to both fields, orient <span class=\"fl-inline\">\\mathbf v</span> so that <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> opposes <span class=\"fl-inline\">\\mathbf E</span>. The two force magnitudes then match when</p><span class=\"fl-display\">|q|E=|q|vB,\\qquad v=\\frac EB.</span><p>The charge magnitude cancels. Reversing the sign of the charge reverses both forces, preserving the cancellation.</p>",
   "other": {
    "B": "<p><i>EB</i> has the wrong dimensions for speed.</p>",
    "C": "<p>It is the reciprocal.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Transforming <b><i>a</i></b><i>=</i><b><i>a</i></b><i>'+</i><b><i>A</i></b> gives <i>m</i><b><i>a</i></b><i>'=</i><b><i>F</i></b><i><sub>real</sub>-m</i><b><i>A</i></b>.</p><p>The term is proportional to mass and opposite the frame's acceleration.</p>",
+  "why": "<p>Differentiate the relative position <span class=\"fl-inline\">\\mathbf r'=\\mathbf r-\\mathbf R(t)</span> twice in nonrotating axes. With <span class=\"fl-inline\">\\ddot{\\mathbf R}=\\mathbf A</span> the acceleration changes by <span class=\"fl-inline\">-\\mathbf A</span>.</p><span class=\"fl-display\">m\\mathbf a'=m\\mathbf a-m\\mathbf A</span><span class=\"fl-display\">=\\mathbf F_{\\rm real}-m\\mathbf A.</span><p>The extra term points opposite to the frame acceleration and vanishes for uniform translation.</p>",
   "other": {
    "A": "<p>The sign would reinforce rather than correct the frame acceleration.</p>",
    "C": "<p>It has wrong dimensions.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-34": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Pseudo acceleration points left, so liquid rises at the left; the magnitude obeys <i>tanθ=A/g</i>.</p><p>The surface is perpendicular to the vector sum of gravity and pseudo acceleration.</p>",
+  "why": "<p>With <span class=\"fl-inline\">x</span> rightward and <span class=\"fl-inline\">y</span> upward, effective gravity in the tank has components <span class=\"fl-inline\">(-A,-g)</span>. Along a level of constant pressure a small displacement is perpendicular to that vector.</p><span class=\"fl-display\">-A\\,dx-g\\,dy=0</span><span class=\"fl-display\">\\frac{dy}{dx}=-\\frac Ag.</span><p>The negative slope makes the left side higher. The angle to the horizontal has <span class=\"fl-inline\">\\tan\\theta=A/g</span>.</p>",
   "other": {
    "A": "<p>The height direction and ratio are both reversed.</p>",
    "B": "<p>A nonzero horizontal frame acceleration tilts effective gravity.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 11,
-  "why": "<p>With upward positive and acceleration <i>-A</i>, <i>N-mg=-mA</i>, so <i>N=m(g-A)</i>.</p><p>A scale measures support force rather than gravitational force alone.</p>",
+  "why": "<p>The scale measures the upward support force <span class=\"fl-inline\">N</span>. With upward positive, the person's acceleration is <span class=\"fl-inline\">-A</span>. Apply Newton's second law to the person.</p><span class=\"fl-display\">N-mg=-mA</span><span class=\"fl-display\">N=m(g-A).</span><p>The reading is smaller than the weight and tends to zero as <span class=\"fl-inline\">A</span> approaches <span class=\"fl-inline\">g</span>.</p>",
   "other": {
    "B": "<p>This applies to upward acceleration of magnitude <i>A</i>.</p>",
    "C": "<p>It is dimensionally a mass, not a force.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 12,
-  "why": "<p><b><i>F</i></b><i><sub>Cor</sub>=-2m</i><b><i>Ω</i></b><i>×</i><b><i>v</i></b><i>'</i> vanishes when <b><i>v</i></b><i>'=0</i>.</p><p>It also vanishes when <b><i>v</i></b><i>'</i> is parallel to <b><i>Ω</i></b>.</p>",
+  "why": "<p>The Coriolis force uses the velocity relative to the rotating axes.</p><span class=\"fl-display\">\\mathbf F_{\\rm Cor}=-2m\\boldsymbol\\Omega\\times\\mathbf v'.</span><p>A stationary object in those axes has <span class=\"fl-inline\">\\mathbf v'=\\mathbf0</span>. The force also vanishes for motion parallel to the rotation axis, since the cross product is then zero.</p>",
   "other": {
    "A": "<p>Mass multiplies rather than eliminates Coriolis force.</p>",
    "B": "<p>Constant rotation still produces Coriolis deflection for relative motion.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-41": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Substitution gives <i>e<sup>−3</sup>≈0.0498</i>.</p><p>Algebraic factors in a Yukawa-like interaction would suppress the distant value further.</p>",
+  "why": "<p>The exponential takes the dimensionless distance measured in range units. Substitute <span class=\"fl-inline\">r=3r_0</span> before evaluating the exponential.</p><span class=\"fl-display\">e^{-r/r_0}=e^{-3}\\simeq0.0498.</span><p>This is the exponential factor alone. A potential proportional to <span class=\"fl-inline\">e^{-r/r_0}/r</span> also contains a decreasing inverse-distance factor.</p>",
   "other": {
    "A": "<p>Exponential evaluation does not multiply distance by <i>e<sup>−1</sup></i>.</p>",
    "B": "<p>The exponent is <i>-r/r<sub>0</sub>=-3</i>, not <i>-1/3</i>.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-42": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The reduced Compton scale <i>ℏ/(m<sub>π</sub> c)</i> is about <i>1</i>-<i>1.5 fm</i>.</p><p>The relation motivates the longest-range pion-exchange component of nuclear forces.</p>",
+  "why": "<p>Rewrite the reduced Compton wavelength so the pion rest energy appears in the denominator. The energy units then cancel.</p><span class=\"fl-display\">\\frac{\\hbar}{m_\\pi c}=\\frac{\\hbar c}{m_\\pi c^2}</span><span class=\"fl-display\">\\simeq\\frac{197.3\\,\\mathrm{MeV\\,fm}}{140\\,\\mathrm{MeV}}</span><span class=\"fl-display\">\\simeq1.41\\,\\mathrm{fm}.</span><p>This length sets the exponential decay scale of a pion-exchange contribution. It gives a gradual suppression with distance.</p>",
   "other": {
    "A": "<p>Massless exchange is associated with long-range rather than exponentially finite-range behavior.</p>",
    "C": "<p>Pions are related to residual strong interactions, not enhanced gravity.</p>",
@@ -472,17 +472,17 @@ Feynman.add('1-12', 'answers', {
  "MCQ-48": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Systematic dependence on humidity and preparation directly contradicts a coefficient determined only by material names.</p><p>Controlled environmental dependence is evidence of hidden state variables in the empirical law.</p>",
+  "why": "<p>A single constant coefficient predicts the same ratio <span class=\"fl-inline\">f_k/N</span> whenever the materials are the same. A reproducible change in that ratio at controlled load and speed shows the need to include surface condition or humidity in the model.</p>",
   "other": {
-   "A": "<p>Unit consistency says nothing about parameter universality.</p>",
+   "A": "<p>Proportionality to load is what <span class=\"fl-inline\">f_k=\\mu_kN</span> predicts with a fixed coefficient.</p>",
    "C": "<p>Greater normal force is already part of <i>f=μ N</i>.</p>",
-   "D": "<p>Good graph labels improve reporting but do not challenge universality.</p>"
+   "D": "<p>Random scatter at the level expected from the measuring instruments gives no systematic evidence against a single value.</p>"
   }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Centrifugal force <i>mΩ<sup>2</sup>r</i> can be nonzero for a point fixed on the rotating platform.</p><p>An Euler pseudo force can also appear if <b><i>Ω</i></b> changes, but it is not among the choices.</p>",
+  "why": "<p>A point fixed to the platform has zero relative velocity, eliminating the Coriolis term. Its perpendicular distance <span class=\"fl-inline\">r_\\perp</span> from the axis can still be nonzero.</p><span class=\"fl-display\">F_{\\rm cf}=m\\Omega^2r_\\perp.</span><p>This outward term balances a real inward force for a point co-rotating at a constant angular velocity about a fixed axis.</p>",
   "other": {
    "A": "<p>Coriolis force vanishes when <b><i>v</i></b><i>'=0</i>.</p>",
    "B": "<p>Magnetic force is a real electromagnetic interaction, not a rotating-frame pseudo term.</p>",

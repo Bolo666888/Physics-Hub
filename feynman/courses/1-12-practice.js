@@ -317,13 +317,14 @@ Feynman.add('1-12', 'practice', {
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>Perpendicular electric and magnetic fields act on a charge. Under suitable orientation, zero deflection occurs at speed</p>",
+   "prompt": "<p>A charged particle moves perpendicular to uniform crossed electric and magnetic fields, with <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> opposite <span class=\"fl-inline\">\\mathbf E</span>. For an attainable speed, zero deflection occurs at</p>",
    "choices": [
     "<i>E/B</i>",
     "<i>EB</i>",
     "<i>B/E</i>",
     "<i>√(E/B)</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -345,7 +346,8 @@ Feynman.add('1-12', 'practice', {
     "<i>-m</i><b><i>A</i></b>",
     "<i>-</i><b><i>A</i></b><i>/m</i>",
     "<i>m</i><b><i>v</i></b><i>×</i><b><i>A</i></b>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
@@ -372,13 +374,14 @@ Feynman.add('1-12', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A tank accelerates right with magnitude <i>A</i>. Which way does its liquid surface tilt?</p>",
+   "prompt": "<p>A tank accelerates steadily to the right with magnitude <span class=\"fl-inline\">A</span>. After the liquid settles in the tank frame, how does its free surface tilt?</p>",
    "choices": [
     "Higher at the right, with <i>tanθ=g/A</i>",
     "It remains horizontal.",
     "Higher at the left, with <i>tanθ=A/g</i>",
     "Vertical for every nonzero <i>A</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -389,7 +392,8 @@ Feynman.add('1-12', 'practice', {
     "<i>m(g+A)</i>",
     "<i>mg/A</i>",
     "Zero for every downward acceleration"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -411,7 +415,8 @@ Feynman.add('1-12', 'practice', {
     "The rotating frame has constant <i>Ω</i>.",
     "The object is at rest relative to the rotating frame.",
     "The object is far from the rotation axis."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -455,7 +460,8 @@ Feynman.add('1-12', 'practice', {
     "<i>e<sup>−1/3</sup></i>",
     "<i>e<sup>−3</sup></i>",
     "<i>1/3</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
@@ -466,7 +472,8 @@ Feynman.add('1-12', 'practice', {
     "<i>ℏ/(m<sub>π</sub> c)</i> supplies a reduced Compton wavelength of order a femtometre.",
     "Pions make gravity stronger.",
     "Nuclear radii are defined to equal electron radii."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
@@ -528,22 +535,24 @@ Feynman.add('1-12', 'practice', {
    "page": 13,
    "prompt": "<p>Which observation most strongly challenges the claim that a single coefficient <i>μ</i> is universal for a contact pair?</p>",
    "choices": [
-    "Force and acceleration have matching units.",
+    "The friction force increases in proportion to the normal force.",
     "Repeated <i>μ</i> values change systematically with humidity and surface preparation.",
     "A heavier block has greater normal force.",
-    "A graph has labeled axes."
-   ]
+    "Repeated estimates scatter randomly within the measurement uncertainty."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>An object is at rest relative to a rotating platform. Which pseudo term can be nonzero even though <b><i>v</i></b><i>'=0</i>?</p>",
+   "prompt": "<p>An object rests off the axis of a platform rotating at constant nonzero angular velocity about a fixed axis. Which pseudo force acts even though its velocity relative to the platform is zero?</p>",
    "choices": [
     "Coriolis only",
     "Magnetic only",
     "Linear drag only",
     "Centrifugal"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
