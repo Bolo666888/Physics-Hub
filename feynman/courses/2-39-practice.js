@@ -147,35 +147,38 @@ Feynman.add('2-39', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>Why is the longitudinal speed normally greater than the transverse speed?</p>",
+   "prompt": "<p>Why is the longitudinal plane wave faster than the transverse plane wave in a stable, isotropic elastic solid?</p>",
    "choices": [
     "Longitudinal waves have no stress.",
     "Density has opposite sign.",
     "Longitudinal motion engages additional compressional stiffness.",
     "Transverse waves travel at light speed."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>What boundary quantity is conjugate to displacement?</p>",
+   "prompt": "<p>Which surface quantity multiplies the boundary displacement in the virtual work per unit area?</p>",
    "choices": [
     "Vorticity.",
     "Temperature only.",
-    "Traction <i>t<sub>i</sub>=σ<sub>ij</sub>n<sub>j</sub></i>.",
+    "The traction <span class=\"fl-inline\">t_i=\\sigma_{ij}n_j</span>.",
     "The antisymmetric strain."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>What does a hysteresis-loop area represent?</p>",
+   "prompt": "<p>In a uniaxial test with a repeating internal state, what does the area enclosed by the stress–strain loop measure?</p>",
    "choices": [
     "Energy dissipated per unit volume per cycle.",
     "Stored displacement only.",
     "Mass density.",
     "A dimensionless rotation."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
@@ -186,29 +189,32 @@ Feynman.add('2-39', 'practice', {
     "Strain changes with time under fixed stress.",
     "A rigid translation occurs.",
     "Wave speed becomes infinite."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>What distinguishes plastic strain from ideal elastic strain?</p>",
+   "prompt": "<p>What distinguishes plastic strain after unloading and any delayed elastic recovery?</p>",
    "choices": [
     "It remains after the load is removed.",
     "It is always infinitesimal.",
     "It stores all work reversibly.",
     "It is a rigid rotation."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>Why can brittle chalk break near a forty-five-degree orientation in torsion?</p>",
+   "prompt": "<p>A brittle chalk cylinder fails in torsion along a helical crack near <span class=\"fl-inline\">45^\\circ</span> to its axis. How can pure shear produce such a crack?</p>",
    "choices": [
-    "Pure shear creates principal tensile stress on rotated planes.",
+    "Pure shear creates a principal tensile stress on a plane rotated by <span class=\"fl-inline\">45^\\circ</span>.",
     "There is no tensile stress in torsion.",
     "Gravity selects the crack.",
     "Every material fails at the same angle."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
@@ -219,7 +225,8 @@ Feynman.add('2-39', 'practice', {
     "Zero viscosity in every model.",
     "Time-dependent internal rearrangement.",
     "A purely rigid body."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
@@ -230,51 +237,56 @@ Feynman.add('2-39', 'practice', {
     "Expand bond energy to quadratic order in homogeneous strain and divide by volume.",
     "Count atoms without force curvature.",
     "Set all constants equal by definition."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What is the first-order extension of a bond <b><i>R</i></b>?</p>",
+   "prompt": "<p>A bond has vector <span class=\"fl-inline\">\\mathbf R</span>, length <span class=\"fl-inline\">R</span>, and undergoes a small uniform strain <span class=\"fl-inline\">e_{ij}</span> and rotation <span class=\"fl-inline\">\\omega_{ij}</span>. With repeated indices summed, what is its first-order change in length?</p>",
    "choices": [
-    "<i>Δℓ=e<sub>kk</sub>/R<sup>2</sup></i>.",
-    "<i>Δℓ=R<sub>i</sub> e<sub>ij</sub>R<sub>j</sub>/R</i>.",
-    "<i>Δℓ=ω<sub>ij</sub>R<sub>i</sub>R<sub>j</sub>/R</i>.",
+    "<span class=\"fl-inline\">\\Delta\\ell=e_{kk}/R^2</span>.",
+    "<span class=\"fl-inline\">\\Delta\\ell=R_i e_{ij}R_j/R</span>.",
+    "<span class=\"fl-inline\">\\Delta\\ell=\\omega_{ij}R_iR_j/R</span>.",
     "It is zero for every strain."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>What is a Cauchy relation in this chapter?</p>",
+   "prompt": "<p>In the zero-pressure central-force lattice model, what is a Cauchy relation?</p>",
    "choices": [
     "A requirement of cubic symmetry alone.",
     "A universal law for polymers.",
     "The continuity equation for fluids.",
     "An extra equality predicted by a restricted central-force crystal model."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Which observation most directly measures elastic-wave polarization?</p>",
+   "prompt": "<p>Which observation most directly identifies the polarization of a linearly polarized bulk elastic wave?</p>",
    "choices": [
     "Only wave color.",
     "Specimen mass without motion.",
     "The sign of temperature.",
     "Particle displacement direction relative to propagation."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Why can strain energy be minimized to find equilibrium?</p>",
+   "prompt": "<p>Why can minimizing a potential be used to find a stable equilibrium in a conservative elastic problem?</p>",
    "choices": [
     "For conservative elasticity, stable equilibrium minimizes total potential subject to boundaries.",
     "Stress is always zero.",
     "Kinetic energy is maximal.",
     "Boundary conditions never matter."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-25",
@@ -285,7 +297,8 @@ Feynman.add('2-39', 'practice', {
     "Only when stress is zero.",
     "For every homogeneous deformation.",
     "When displacement gradients or rotations are not small."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-39', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>In a fluid limit, which mode survives?</p>",
+   "prompt": "<p>In the limit <span class=\"fl-inline\">\\mu\\to0</span> at fixed positive bulk modulus and density, which bulk mode retains a nonzero wave speed?</p>",
    "choices": [
     "The longitudinal pressure wave.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Both shear polarizations, with speed <span class=\"fl-inline\">\\sqrt{K/\\rho}</span>.",
+    "Both kinds of wave, with equal speed.",
+    "Neither, because both speeds depend only on the shear modulus."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>At a free surface, what ideal condition holds?</p>",
+   "prompt": "<p>At a free surface with no applied pressure or other surface force, which boundary condition must hold?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "All components of the stress tensor vanish.",
     "The prescribed traction is zero.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "All three displacement components are fixed at zero.",
+    "Only the normal displacement is fixed at zero."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>If the loop shrinks to a retraced line, what happens?</p>",
+   "prompt": "<p>If a loading and unloading cycle retraces the same stress–strain curve, what happens to its net dissipation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It equals the work during loading alone.",
+    "It doubles because the same path is covered twice.",
     "Ideal-cycle dissipation tends to zero.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It stays positive whenever the peak stress is nonzero."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Which statement defines stress relaxation?</p>",
+   "prompt": "<p>In an initially stressed specimen, what observation defines stress relaxation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Strain increases under fixed stress.",
+    "The stress remains proportional to strain at all times with a fixed modulus.",
     "Stress decays with time under fixed strain.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Strain recovers after the specimen is unloaded."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>An unloading line returns to nonzero strain. What does that intercept indicate?</p>",
+   "prompt": "<p>A tensile specimen has returned to zero stress and finished recovering, but its strain remains positive. What does that intercept indicate?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "The initial Young's modulus.",
+    "The recoverable elastic energy density.",
+    "The stress necessary to hold the final length.",
     "Permanent set."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>If the material were shear-controlled and ductile, what might differ?</p>",
+   "prompt": "<p>In the same torsion geometry, how might a ductile specimen that yields by shear behave differently from brittle chalk?</p>",
    "choices": [
-    "Its yield and fracture pattern could follow maximum shear rather than tensile cleavage.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yielding can follow planes of maximum shear instead of tensile cleavage.",
+    "It must open a tensile crack on the same helical plane at the same torque.",
+    "It develops no shear stress because it is ductile.",
+    "Its principal stresses remain zero until fracture."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What parameter sets a Maxwell relaxation time?</p>",
+   "prompt": "<p>A Maxwell element has a spring of modulus <span class=\"fl-inline\">Y</span> in series with a dashpot of viscosity <span class=\"fl-inline\">\\eta</span>. What is the stress relaxation time under fixed total strain?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "<i>τ<sub>R</sub>=η/Y</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">\\tau_R=Y/\\eta</span>.",
+    "<span class=\"fl-inline\">\\tau_R=Y\\eta</span>.",
+    "<span class=\"fl-inline\">\\tau_R=\\eta/Y</span>.",
+    "<span class=\"fl-inline\">\\tau_R=\\sqrt{\\eta/Y}</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What units emerge from a spring constant divided by a length?</p>",
+   "prompt": "<p>What SI units result from dividing the force constant of a Hooke-law spring by a lattice spacing?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Newtons.",
+    "Joules.",
+    "Newtons per metre.",
     "Pascals."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Why does rigid rotation not extend a bond to first order?</p>",
+   "prompt": "<p>Why does a small rigid rotation with antisymmetric gradient <span class=\"fl-inline\">\\omega_{ij}</span> make zero first-order contribution to a bond's length?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "The rotation tensor is diagonal with equal entries.",
+    "Each endpoint necessarily has zero displacement.",
+    "All bonds must be parallel to the rotation axis.",
     "A symmetric bond dyad contracted with an antisymmetric rotation is zero."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>A real cubic crystal violates it. What conclusion is justified?</p>",
+   "prompt": "<p>A cubic crystal at zero external pressure has distinct measured values of <span class=\"fl-inline\">C_{12}</span> and <span class=\"fl-inline\">C_{44}</span>, outside the experimental uncertainties. What does that imply for a model predicting their equality?</p>",
    "choices": [
-    "The restricted force model is incomplete, not tensor elasticity.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The restricted force model needs revision. Tensor elasticity still applies.",
+    "The crystal must have negative bulk modulus.",
+    "No cubic crystal can have the measured stiffnesses.",
+    "All central forces disappear from the real material."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Displacement is perpendicular to <b><i>k</i></b>. Which mode is it?</p>",
+   "prompt": "<p>The particle displacement of a nonzero plane wave is everywhere perpendicular to its wave vector <span class=\"fl-inline\">\\mathbf k</span>. Which polarization is it?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Longitudinal.",
     "Transverse.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A combination with equal longitudinal and transverse amplitudes.",
+    "Pure isotropic compression."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What must be included for applied forces?</p>",
+   "prompt": "<p>A bar with a fixed end has elastic energy <span class=\"fl-inline\">U(x)</span> and a constant tensile force <span class=\"fl-inline\">F</span> at its moving end. What contribution of the applied force belongs in the potential minimized over extensions <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "Their potential or equivalent boundary work.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The positive work <span class=\"fl-inline\">+Fx</span>.",
+    "The potential <span class=\"fl-inline\">-Fx</span>, up to an arbitrary additive constant.",
+    "Only the force <span class=\"fl-inline\">-F</span> itself.",
+    "No term, because the force is constant."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>A body undergoes a large rigid rotation. What should a valid finite-strain measure report?</p>",
+   "prompt": "<p>What should a finite-strain measure based on changes of distances report for a large rigid rotation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "A compression proportional to the angle.",
+    "A shear with magnitude equal to the rotation angle.",
+    "A volume increase proportional to the square of the angle.",
     "Zero deformation despite large coordinate changes."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "FRQ-01",

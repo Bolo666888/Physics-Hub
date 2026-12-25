@@ -62,67 +62,67 @@ Feynman.add('2-39', 'answers', {
  "MCQ-13": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The stable longitudinal modulus exceeds the shear modulus.</p>"
+  "why": "<p>The squared speeds differ by <span class=\"fl-inline\">(K+\\mu/3)/\\rho</span>. Stability gives <span class=\"fl-inline\">K&gt;0</span> and <span class=\"fl-inline\">\\mu&gt;0</span>. The longitudinal displacement changes both volume and shape. The transverse displacement preserves volume to first order.</p>"
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Surface work is traction dotted with displacement.</p>"
+  "why": "<p>The force on a surface element is <span class=\"fl-inline\">\\mathbf t\\,dA</span>. Its work for a small boundary displacement is <span class=\"fl-inline\">\\mathbf t\\cdot d\\mathbf u\\,dA</span>. This identifies traction as the force per area conjugate to the boundary displacement.</p>"
  },
  "MCQ-15": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Incremental work density is stress times strain increment.</p>"
+  "why": "<p>During a strain increment <span class=\"fl-inline\">d\\epsilon</span> the applied work per volume is <span class=\"fl-inline\">\\sigma\\,d\\epsilon</span>. The area between loading and unloading paths is the cycle integral. Once the internal state repeats, that net work is the energy lost per unit volume.</p>"
  },
  "MCQ-16": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Creep is time-dependent deformation under sustained load.</p>"
+  "why": "<p>In creep the experimenter controls the load so that stress stays fixed. A changing length then records the effect of time on the strain. The deformation may include an immediate elastic part and a slower part.</p>"
  },
  "MCQ-17": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Plasticity changes internal state and leaves residual deformation.</p>"
+  "why": "<p>After removing stress, the ideal elastic part recovers. Any persistent change in shape once delayed recovery has ended is permanent strain. Measuring too soon can confuse slow reversible deformation with plasticity.</p>"
  },
  "MCQ-18": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Stress transformation exposes tension that a brittle material poorly tolerates.</p>"
+  "why": "<p>In the local axial and circumferential directions the two shear entries are equal and the normal entries vanish. The principal stresses are <span class=\"fl-inline\">+\\lvert\\tau\\rvert</span> and <span class=\"fl-inline\">-\\lvert\\tau\\rvert</span>. Their axes lie at <span class=\"fl-inline\">45^\\circ</span> to the original axes. Tension can therefore open an inclined crack.</p>"
  },
  "MCQ-19": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Viscoelastic elements redistribute load while geometry is held.</p>"
+  "why": "<p>With constant strain and a fixed elastic modulus, an ideal spring would hold the same stress. A time-dependent decrease means some internal degree of freedom can rearrange and relieve elastic loading even when the ends remain fixed.</p>"
  },
  "MCQ-20": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Elastic stiffness is the second strain derivative of energy density.</p>"
+  "why": "<p>For each initially relaxed spring, a small extension <span class=\"fl-inline\">\\Delta\\ell</span> costs <span class=\"fl-inline\">k(\\Delta\\ell)^2/2</span>. Express each extension in terms of strain, count each bond once and divide the sum by volume. Matching the quadratic coefficients gives the stiffnesses.</p>"
  },
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Project the affine relative displacement along the original bond.</p>"
+  "why": "<p>The endpoints differ in displacement by <span class=\"fl-inline\">(\\nabla\\mathbf u)\\mathbf R</span>. Project this difference onto the unit vector <span class=\"fl-inline\">\\mathbf R/R</span>. Only the symmetric part survives the projection. The result has dimensions of length, as an extension must.</p>"
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Central pair forces can impose more structure than point-group symmetry requires.</p>"
+  "why": "<p>In a simple unstressed Bravais lattice with central pair forces, the bond energy involves four factors of the same direction vector. Extra index permutations then equate stiffnesses. In a cubic example the prediction is <span class=\"fl-inline\">C_{12}=C_{44}</span>.</p>"
  },
  "MCQ-23": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Longitudinal and transverse labels refer to displacement relative to <b><i>k</i></b>.</p>"
+  "why": "<p>Track a small part of the material over a cycle and compare the direction of its motion with the direction of phase advance. A particle may move along the wave vector or across it. Its oscillation direction identifies the linear polarization.</p>"
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Quadratic elastic energy is recoverable potential energy.</p>"
+  "why": "<p>Equilibrium requires the first variation of total potential to vanish for every displacement respecting the constraints. A positive second variation gives a strict local minimum. The external forces and prescribed displacements are part of the specification.</p>"
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Neglected gradient products then become comparable to retained terms.</p>"
+  "why": "<p>The exact change of squared length includes a term quadratic in the displacement gradient. Dropping it is safe only when the deformation permits that approximation. A large rigid rotation is a useful counterexample even though it causes no actual strain.</p>"
  },
  "MCQ-26": {
   "answer": "C",
@@ -187,67 +187,67 @@ Feynman.add('2-39', 'answers', {
  "MCQ-38": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The stable longitudinal modulus exceeds the shear modulus. In the changed situation, The longitudinal pressure wave.</p>"
+  "why": "<p>Setting <span class=\"fl-inline\">\\mu=0</span> gives <span class=\"fl-inline\">c_T=0</span> and <span class=\"fl-inline\">c_L=\\sqrt{K/\\rho}</span>. Pressure still supplies a restoring force when the material is compressed. A static fluid cannot hold a shear stress in this model.</p>"
  },
  "MCQ-39": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Surface work is traction dotted with displacement. In the changed situation, The prescribed traction is zero.</p>"
+  "why": "<p>The exterior exerts no contact force. Thus <span class=\"fl-inline\">\\sigma_{ij}n_j=0</span> at that surface. In-plane stresses can still be present, and the surface is free to move.</p>"
  },
  "MCQ-40": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Incremental work density is stress times strain increment. In the changed situation, Ideal-cycle dissipation tends to zero.</p>"
+  "why": "<p>Each work increment is undone by the equal and opposite increment on the return path. The signed integral is zero, even if substantial elastic energy was stored at maximum strain.</p>"
  },
  "MCQ-41": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Creep is time-dependent deformation under sustained load. In the changed situation, Stress decays with time under fixed strain.</p>"
+  "why": "<p>Clamp the specimen at a fixed extension and record the force required to hold it. Internal changes can reduce that force with time. This decline in stress is the relaxation signal.</p>"
  },
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Plasticity changes internal state and leaves residual deformation. In the changed situation, Permanent set.</p>"
+  "why": "<p>The horizontal intercept measures the residual fractional extension relative to the initial length. After all recoverable strain is gone, this remaining strain is the permanent set.</p>"
  },
  "MCQ-43": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Stress transformation exposes tension that a brittle material poorly tolerates. In the changed situation, Its yield and fracture pattern could follow maximum shear rather than tensile cleavage.</p>"
+  "why": "<p>The planes of greatest shear in this state are rotated by <span class=\"fl-inline\">45^\\circ</span> from the principal planes. Slip can begin on those shear planes before a tensile crack opens. The failure geometry then depends on the material's yield mechanism.</p>"
  },
  "MCQ-44": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Viscoelastic elements redistribute load while geometry is held. In the changed situation, <i>τ<sub>R</sub>=η/Y</i>.</p>"
+  "why": "<p>The two strains add. At fixed total strain, <span class=\"fl-inline\">0=\\dot\\sigma/Y+\\sigma/\\eta</span>. The stress therefore decays exponentially at rate <span class=\"fl-inline\">Y/\\eta</span>. Its time constant is the reciprocal, with units of seconds.</p>"
  },
  "MCQ-45": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Elastic stiffness is the second strain derivative of energy density. In the changed situation, Pascals.</p>"
+  "why": "<p>A spring constant has units <span class=\"fl-inline\">\\mathrm{N/m}</span>. One more division by length gives <span class=\"fl-inline\">\\mathrm{N/m^2}</span>, equal to a pascal. Geometric factors from the bond directions decide which modulus this scale describes.</p>"
  },
  "MCQ-46": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Project the affine relative displacement along the original bond. In the changed situation, A symmetric bond dyad contracted with an antisymmetric rotation is zero.</p>"
+  "why": "<p>Interchange <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">j</span> in <span class=\"fl-inline\">R_i\\omega_{ij}R_j</span>. The two vector factors commute but <span class=\"fl-inline\">\\omega_{ji}=-\\omega_{ij}</span>. The scalar equals its own negative, so it vanishes. The displacement difference is transverse to the bond.</p>"
  },
  "MCQ-47": {
   "answer": "A",
   "page": 28,
-  "why": "<p>Central pair forces can impose more structure than point-group symmetry requires. In the changed situation, The restricted force model is incomplete, not tensor elasticity.</p>"
+  "why": "<p>Cubic symmetry itself allows three independent stiffnesses. The extra equality came from assumptions about interatomic forces and the unit cell. Angular interactions or internal motion within a cell can change that prediction while leaving a valid elastic tensor.</p>"
  },
  "MCQ-48": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Longitudinal and transverse labels refer to displacement relative to <b><i>k</i></b>. In the changed situation, Transverse.</p>"
+  "why": "<p>The first-order volume strain is proportional to <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf u</span>. With perpendicular displacement the dot product is zero. The oscillation is transverse, and a shear stiffness can supply the restoring force.</p>"
  },
  "MCQ-49": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Quadratic elastic energy is recoverable potential energy. In the changed situation, Their potential or equivalent boundary work.</p>"
+  "why": "<p>The load does positive work <span class=\"fl-inline\">Fx</span> as the end moves. Its potential decreases by this amount. Differentiating <span class=\"fl-inline\">U(x)-Fx</span> gives <span class=\"fl-inline\">U'(x)-F</span>, which vanishes at force balance.</p>"
  },
  "MCQ-50": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Neglected gradient products then become comparable to retained terms. In the changed situation, Zero deformation despite large coordinate changes.</p>"
+  "why": "<p>For a rotation matrix <span class=\"fl-inline\">Q</span> the deformed line element is <span class=\"fl-inline\">Q\\,d\\mathbf R</span>. Its length is preserved because <span class=\"fl-inline\">Q^TQ=I</span>. Accordingly the strain tensor <span class=\"fl-inline\">(Q^TQ-I)/2</span> vanishes for every rotation angle.</p>"
  },
  "FRQ-01": {
   "page": 30,
