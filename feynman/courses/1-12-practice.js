@@ -620,7 +620,7 @@ Feynman.add('1-12', 'practice', {
    "id": "FRQ-12",
    "page": 17,
    "title": "Lorentz force and crossed fields",
-   "prompt": "<p>A proton moves with <b><i>v</i></b><i>=(2.00×10<sup>6</sup></i> <b><i>i</i></b><i>̂) m s<sup>−1</sup></i> through <b><i>B</i></b><i>=(0.0500</i> <b><i>k</i></b><i>̂) T</i>.</p><p><b>(a)</b> [3 points] Find magnetic-force magnitude and direction.</p><p><b>(b)</b> [3 points] Find the electric field vector that makes total force zero.</p><p><b>(c)</b> [3 points] Explain why the magnetic field alone changes direction but not speed.</p><p><b>(d)</b> [3 points] State how the force and acceleration change for an electron with the same velocity, including the role of mass.</p>"
+   "prompt": "<p>A proton moves with <b><i>v</i></b><i>=(2.00×10<sup>6</sup></i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>) m s<sup>−1</sup></i> through <b><i>B</i></b><i>=(0.0500</i> <span class=\"fl-inline\">\\hat{\\mathbf{k}}</span><i>) T</i>.</p><p><b>(a)</b> [3 points] Find magnetic-force magnitude and direction.</p><p><b>(b)</b> [3 points] Find the electric field vector that makes total force zero.</p><p><b>(c)</b> [3 points] Explain why the magnetic field alone changes direction but not speed.</p><p><b>(d)</b> [3 points] State how the force and acceleration change for an electron with the same velocity, including the role of mass.</p>"
   },
   {
    "id": "FRQ-13",

@@ -216,7 +216,7 @@ Feynman.add('1-12', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>In a container accelerating horizontally with <b><i>A</i></b><i>=A</i><b><i>i</i></b><i>̂</i>, the effective body acceleration in the container frame is</p><span class=\"fl-display\">\\mathbf g_{\\mathrm{eff}}=-A\\hat{\\mathbf i}-g\\hat{\\mathbf j}</span><p>when <i>+y</i> is upward. A static free surface is perpendicular to <b><i>g</i></b><i><sub>eff</sub></i>. Its slope magnitude obeys</p><span class=\"fl-display\">\\tan\\theta=\\frac Ag</span><p>The liquid rises on the side opposite the container's acceleration.</p>",
+    "body": "<p>In a container accelerating horizontally with <b><i>A</i></b><i>=A</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span>, the effective body acceleration in the container frame is</p><span class=\"fl-display\">\\mathbf g_{\\mathrm{eff}}=-A\\hat{\\mathbf i}-g\\hat{\\mathbf j}</span><p>when <i>+y</i> is upward. A static free surface is perpendicular to <b><i>g</i></b><i><sub>eff</sub></i>. Its slope magnitude obeys</p><span class=\"fl-display\">\\tan\\theta=\\frac Ag</span><p>The liquid rises on the side opposite the container's acceleration.</p>",
     "heading": "Tilted liquid in an accelerating container"
    },
    {

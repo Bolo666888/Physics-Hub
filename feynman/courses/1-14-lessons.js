@@ -141,7 +141,7 @@ Feynman.add('1-14', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Move a mass <i>m</i> from <i>(0,0)</i> to <i>(L,H)</i> in a uniform gravitational field <b><i>F</i></b><i>=-mg</i><b><i>j</i></b><i>̂</i>.</p><p>On a straight path <b><i>r</i></b><i>(t)=Lt</i><b><i>i</i></b><i>̂+Ht</i><b><i>j</i></b><i>̂</i>, <i>0≤ t≤1</i>,</p><span class=\"fl-display\">d\\mathbf r=(L\\hat{\\mathbf i}+H\\hat{\\mathbf j})\\,dt</span><span class=\"fl-display\">W=\\int_0^1(-mg\\hat{\\mathbf j})\\cdot (L\\hat{\\mathbf i}+H\\hat{\\mathbf j})\\,dt=-mgH</span><p>On a horizontal-then-vertical path, the horizontal segment contributes zero and the upward segment contributes <i>-mgH</i>. Both agree. Therefore</p><span class=\"fl-display\">\\Delta U=mgH,\\quad W_g=-\\Delta U</span>",
+    "body": "<p>Move a mass <i>m</i> from <i>(0,0)</i> to <i>(L,H)</i> in a uniform gravitational field <b><i>F</i></b><i>=-mg</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span>.</p><p>On a straight path <b><i>r</i></b><i>(t)=Lt</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+Ht</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span>, <i>0≤ t≤1</i>,</p><span class=\"fl-display\">d\\mathbf r=(L\\hat{\\mathbf i}+H\\hat{\\mathbf j})\\,dt</span><span class=\"fl-display\">W=\\int_0^1(-mg\\hat{\\mathbf j})\\cdot (L\\hat{\\mathbf i}+H\\hat{\\mathbf j})\\,dt=-mgH</span><p>On a horizontal-then-vertical path, the horizontal segment contributes zero and the upward segment contributes <i>-mgH</i>. Both agree. Therefore</p><span class=\"fl-display\">\\Delta U=mgH,\\quad W_g=-\\Delta U</span>",
     "heading": "Worked example 8: path independence in uniform gravity",
     "kind": "example"
    },

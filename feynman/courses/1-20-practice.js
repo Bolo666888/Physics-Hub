@@ -614,7 +614,7 @@ Feynman.add('1-20', 'practice', {
    "id": "FRQ-11",
    "page": 18,
    "title": "Gyroscope direction and pivot force",
-   "prompt": "<p>At one instant a supported wheel center is at <i>+x</i>, gravity is <i>-z</i>, spin angular momentum is <i>+x</i>, and precession is steady.</p><p><b>(a)</b> Find gravitational torque direction. <b>(3 points)</b></p><p><b>(b)</b> Find precession direction satisfying <b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>. <b>(3 points)</b></p><p><b>(c)</b> For precession radius <i>d</i> and rate <i>Ω</i>, find center acceleration direction and magnitude. <b>(3 points)</b></p><p><b>(d)</b> Find the vector form of pivot force and explain why it is not simply <i>Mg</i><b><i>z</i></b><i>̂</i>. <b>(3 points)</b></p>"
+   "prompt": "<p>At one instant a supported wheel center is at <i>+x</i>, gravity is <i>-z</i>, spin angular momentum is <i>+x</i>, and precession is steady.</p><p><b>(a)</b> Find gravitational torque direction. <b>(3 points)</b></p><p><b>(b)</b> Find precession direction satisfying <b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>. <b>(3 points)</b></p><p><b>(c)</b> For precession radius <i>d</i> and rate <i>Ω</i>, find center acceleration direction and magnitude. <b>(3 points)</b></p><p><b>(d)</b> Find the vector form of pivot force and explain why it is not simply <i>Mg</i><span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-12",

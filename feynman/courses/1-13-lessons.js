@@ -265,7 +265,7 @@ Feynman.add('1-13', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For an interior point <i>R&lt;a</i>, the same zone integration changes its endpoint geometry and gives</p><span class=\"fl-display\">\\Phi_{\\mathrm{in}}(R)=-\\frac{GM}a</span><p>independent of <i>R</i>. Therefore</p><span class=\"fl-display\">\\mathbf g_{\\mathrm{in}}=-\\nabla\\Phi_{\\mathrm{in}}=\\mathbf 0</span><p>The near side of the shell pulls more strongly per unit mass element, but the far side includes more area in the corresponding solid angle; exact cancellation follows. At the shell surface, potential is continuous:</p><span class=\"fl-display\">\\Phi(a^-)=\\Phi(a^+)=-\\frac{GM}a</span><p>The field jumps from zero just inside to <i>-GM/a<sup>2</sup></i> <b><i>r</i></b><i>̂</i> just outside because an ideal thin shell has a surface mass-density discontinuity.</p>",
+    "body": "<p>For an interior point <i>R&lt;a</i>, the same zone integration changes its endpoint geometry and gives</p><span class=\"fl-display\">\\Phi_{\\mathrm{in}}(R)=-\\frac{GM}a</span><p>independent of <i>R</i>. Therefore</p><span class=\"fl-display\">\\mathbf g_{\\mathrm{in}}=-\\nabla\\Phi_{\\mathrm{in}}=\\mathbf 0</span><p>The near side of the shell pulls more strongly per unit mass element, but the far side includes more area in the corresponding solid angle; exact cancellation follows. At the shell surface, potential is continuous:</p><span class=\"fl-display\">\\Phi(a^-)=\\Phi(a^+)=-\\frac{GM}a</span><p>The field jumps from zero just inside to <i>-GM/a<sup>2</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span> just outside because an ideal thin shell has a surface mass-density discontinuity.</p>",
     "heading": "Inside a uniform shell",
     "major": true
    },

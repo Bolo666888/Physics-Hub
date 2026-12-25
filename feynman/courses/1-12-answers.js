@@ -262,7 +262,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-27": {
   "answer": "D",
   "page": 9,
-  "why": "<p>For positive charge, <b><i>i</i></b><i>̂×</i><b><i>j</i></b><i>̂=</i><b><i>k</i></b><i>̂</i>, so force is <i>+z</i>.</p><p>Always reverse the cross-product result when the charge is negative.</p>",
+  "why": "<p>For positive charge, <span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>×</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span><i>=</i><span class=\"fl-inline\">\\hat{\\mathbf{k}}</span>, so force is <i>+z</i>.</p><p>Always reverse the cross-product result when the charge is negative.</p>",
   "other": {
    "A": "<p>Magnetic force is perpendicular to velocity, not opposite it.</p>",
    "B": "<p>It is also perpendicular to the magnetic field.</p>",

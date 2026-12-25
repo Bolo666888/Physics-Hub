@@ -36,7 +36,7 @@ Feynman.add('1-14', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>For <b><i>F</i></b><i>=(2x)</i><b><i>i</i></b><i>̂+3</i><b><i>j</i></b><i>̂</i> and a path from <i>(0,0)</i> to <i>(2,1)</i> given by <i>y=x/2</i>, what is the work?</p>",
+   "prompt": "<p>For <b><i>F</i></b><i>=(2x)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+3</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span> and a path from <i>(0,0)</i> to <i>(2,1)</i> given by <i>y=x/2</i>, what is the work?</p>",
    "choices": [
     "<i>3 J</i>",
     "<i>7 J</i>",
@@ -554,7 +554,7 @@ Feynman.add('1-14', 'practice', {
    "id": "FRQ-01",
    "page": 15,
    "title": "Constant-force work and signs",
-   "prompt": "<p>A crate moves through displacement <i>Δ</i><b><i>r</i></b><i>=(4.00</i><b><i>i</i></b><i>̂+3.00</i><b><i>j</i></b><i>̂) m</i>. An applied force is <b><i>F</i></b><i><sub>a</sub>=(12.0</i><b><i>i</i></b><i>̂-5.00</i><b><i>j</i></b><i>̂) N</i>, while a second force does <i>-18.0 J</i> of work.</p><p><b>(a)</b> Calculate the work done by <b><i>F</i></b><i><sub>a</sub></i>. <b>(3 points)</b></p><p><b>(b)</b> Find the net work and the kinetic-energy change. <b>(3 points)</b></p><p><b>(c)</b> Determine the angle between <b><i>F</i></b><i><sub>a</sub></i> and <i>Δ</i><b><i>r</i></b>, and use it to check the work sign. <b>(3 points)</b></p><p><b>(d)</b> Explain why neither the crate's path length nor its mass is needed for part (a), and state when endpoint displacement would be insufficient. <b>(3 points)</b></p>"
+   "prompt": "<p>A crate moves through displacement <i>Δ</i><b><i>r</i></b><i>=(4.00</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+3.00</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span><i>) m</i>. An applied force is <b><i>F</i></b><i><sub>a</sub>=(12.0</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>-5.00</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span><i>) N</i>, while a second force does <i>-18.0 J</i> of work.</p><p><b>(a)</b> Calculate the work done by <b><i>F</i></b><i><sub>a</sub></i>. <b>(3 points)</b></p><p><b>(b)</b> Find the net work and the kinetic-energy change. <b>(3 points)</b></p><p><b>(c)</b> Determine the angle between <b><i>F</i></b><i><sub>a</sub></i> and <i>Δ</i><b><i>r</i></b>, and use it to check the work sign. <b>(3 points)</b></p><p><b>(d)</b> Explain why neither the crate's path length nor its mass is needed for part (a), and state when endpoint displacement would be insufficient. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-02",
@@ -596,7 +596,7 @@ Feynman.add('1-14', 'practice', {
    "id": "FRQ-08",
    "page": 17,
    "title": "A moving constraint",
-   "prompt": "<p>A ball of mass <i>m</i> approaches a very massive wall with laboratory velocity <i>+u</i><b><i>x</i></b><i>̂</i>. The wall moves toward the ball with velocity <i>-V</i><b><i>x</i></b><i>̂</i>. Assume a one-dimensional perfectly elastic collision in the wall's rest frame.</p><p><b>(a)</b> Find the ball's incident velocity in the wall frame. <b>(3 points)</b></p><p><b>(b)</b> Transform the reversed wall-frame velocity back to the laboratory. <b>(3 points)</b></p><p><b>(c)</b> Calculate the ball's laboratory kinetic-energy change and determine its sign. <b>(3 points)</b></p><p><b>(d)</b> Explain how the moving normal constraint does work and identify the ultimate energy source under the \"very massive wall\" approximation. <b>(3 points)</b></p>"
+   "prompt": "<p>A ball of mass <i>m</i> approaches a very massive wall with laboratory velocity <i>+u</i><span class=\"fl-inline\">\\hat{\\mathbf{x}}</span>. The wall moves toward the ball with velocity <i>-V</i><span class=\"fl-inline\">\\hat{\\mathbf{x}}</span>. Assume a one-dimensional perfectly elastic collision in the wall's rest frame.</p><p><b>(a)</b> Find the ball's incident velocity in the wall frame. <b>(3 points)</b></p><p><b>(b)</b> Transform the reversed wall-frame velocity back to the laboratory. <b>(3 points)</b></p><p><b>(c)</b> Calculate the ball's laboratory kinetic-energy change and determine its sign. <b>(3 points)</b></p><p><b>(d)</b> Explain how the moving normal constraint does work and identify the ultimate energy source under the \"very massive wall\" approximation. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-09",
@@ -608,7 +608,7 @@ Feynman.add('1-14', 'practice', {
    "id": "FRQ-10",
    "page": 17,
    "title": "A nonconservative closed loop",
-   "prompt": "<p>Consider <b><i>F</i></b><i>=(-α y)</i><b><i>i</i></b><i>̂+(α x)</i><b><i>j</i></b><i>̂</i>, where <i>α&gt;0</i>, around the counterclockwise circle <b><i>r</i></b><i>(θ)=Rcosθ</i> <b><i>i</i></b><i>̂+Rsinθ</i> <b><i>j</i></b><i>̂</i>.</p><p><b>(a)</b> Express <b><i>F</i></b> and <i>d</i><b><i>r</i></b> in terms of <i>θ</i>. <b>(3 points)</b></p><p><b>(b)</b> Evaluate the work for one full loop. <b>(3 points)</b></p><p><b>(c)</b> Use partial derivatives to show why no single-valued position-only potential exists on the disk. <b>(3 points)</b></p><p><b>(d)</b> Explain why returning to the same position does not require the particle's kinetic energy to return to its original value. <b>(3 points)</b></p>"
+   "prompt": "<p>Consider <b><i>F</i></b><i>=(-α y)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+(α x)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span>, where <i>α&gt;0</i>, around the counterclockwise circle <b><i>r</i></b><i>(θ)=Rcosθ</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+Rsinθ</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span>.</p><p><b>(a)</b> Express <b><i>F</i></b> and <i>d</i><b><i>r</i></b> in terms of <i>θ</i>. <b>(3 points)</b></p><p><b>(b)</b> Evaluate the work for one full loop. <b>(3 points)</b></p><p><b>(c)</b> Use partial derivatives to show why no single-valued position-only potential exists on the disk. <b>(3 points)</b></p><p><b>(d)</b> Explain why returning to the same position does not require the particle's kinetic energy to return to its original value. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-11",

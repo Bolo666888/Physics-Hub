@@ -289,7 +289,7 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>The planar force <b><i>F</i></b><i>=(-Cy)</i><b><i>i</i></b><i>̂+(Cx)</i><b><i>j</i></b><i>̂</i> has nonzero work around a circle. What follows?</p>",
+   "prompt": "<p>The planar force <b><i>F</i></b><i>=(-Cy)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+(Cx)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span> has nonzero work around a circle. What follows?</p>",
    "choices": [
     "Its force magnitude must be zero.",
     "It is gravitational.",
@@ -614,7 +614,7 @@ Feynman.add('1-13', 'practice', {
    "id": "FRQ-11",
    "page": 17,
    "title": "Many-body gravitational energy derivation",
-   "prompt": "<p>Consider <i>N</i> particles interacting only through Newtonian gravity.</p><p><b>(a)</b> Write total kinetic and gravitational potential energies with each pair counted once. [2 points]</p><p><b>(b)</b> Show that <i>dr<sub>ij</sub>/dt=</i><b><i>r</i></b><i>̂<sub>ij</sub>·(</i><b><i>v</i></b><i><sub>i</sub>−</i><b><i>v</i></b><i><sub>j</sub>)</i>. [3 points]</p><p><b>(c)</b> Use pair power to show <i>d(T+U)/dt=0</i>. [3 points]</p><p><b>(d)</b> Explain why the force double sum has two directed terms per pair while the potential sum has one, and describe how field or relativistic energy would modify the inventory. [4 points]</p>"
+   "prompt": "<p>Consider <i>N</i> particles interacting only through Newtonian gravity.</p><p><b>(a)</b> Write total kinetic and gravitational potential energies with each pair counted once. [2 points]</p><p><b>(b)</b> Show that <i>dr<sub>ij</sub>/dt=</i><span class=\"fl-inline\">\\hat{\\mathbf{r}}_{ij}</span><i>·(</i><b><i>v</i></b><i><sub>i</sub>−</i><b><i>v</i></b><i><sub>j</sub>)</i>. [3 points]</p><p><b>(c)</b> Use pair power to show <i>d(T+U)/dt=0</i>. [3 points]</p><p><b>(d)</b> Explain why the force double sum has two directed terms per pair while the potential sum has one, and describe how field or relativistic energy would modify the inventory. [4 points]</p>"
   },
   {
    "id": "FRQ-12",
