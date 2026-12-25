@@ -93,7 +93,8 @@ Feynman.add('2-18', 'practice', {
     "It is always clockwise on the page.",
     "It is chosen independently of the normal.",
     "By the right-hand rule around the chosen surface normal."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -104,18 +105,20 @@ Feynman.add('2-18', 'practice', {
     "Only if charge conservation fails.",
     "Only a static electric field can exist there.",
     "Yes; a previously launched wave can cross it."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>What information is normally required in addition to field equations to select one solution?</p>",
+   "prompt": "<p>What information is normally needed to pose a definite classical electromagnetic prediction?</p>",
    "choices": [
     "No additional information is ever needed.",
     "Sources, initial data, boundary conditions, material laws, and the requested observable.",
     "Only the sign of the probe charge.",
     "Only a choice of Cartesian axes."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -126,7 +129,8 @@ Feynman.add('2-18', 'practice', {
     "<i>dQ/dt=-4π r<sup>2</sup>j<sub>r</sub></i>",
     "<i>dQ/dt=-j<sub>r</sub>/(4π r<sup>2</sup>)</i>",
     "<i>dQ/dt=0</i> for every radial flow"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -137,7 +141,8 @@ Feynman.add('2-18', 'practice', {
     "The magnetic permeability becomes zero.",
     "Every current produces a radial magnetic field.",
     "The conduction source cancels the changing-electric-field source locally."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -148,18 +153,20 @@ Feynman.add('2-18', 'practice', {
     "The total conduction-plus-displacement current and hence magnetic circulation.",
     "The material charge crossing the dielectric.",
     "The conduction current through both surfaces separately."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>For an ideal capacitor with <i>I=dQ/dt</i>, what is <i>ε<sub>0</sub>dΦ<sub>E</sub>/dt</i> through the full gap?</p>",
+   "prompt": "<p>An ideal vacuum capacitor charges at <span class=\"fl-inline\">I=dQ/dt</span>. With the gap normal along the field of the positive plate, what is <span class=\"fl-inline\">\\epsilon_0\\,d\\Phi_E/dt</span> through the full gap?</p>",
    "choices": [
     "<i>0</i>",
     "<i>I/ε<sub>0</sub></i>",
     "<i>ε<sub>0</sub> I</i>",
     "<i>I</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",

@@ -72,71 +72,71 @@ Feynman.add('2-18', 'answers', {
  "MCQ-08": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The normal and traversal are a linked convention.</p>",
+  "why": "<p>Curl the fingers of the right hand in the direction of traversal. The thumb gives the associated normal. For a normal pointing out of the page this selects counterclockwise circulation. Reversing both signs preserves Stokes's theorem.</p>",
   "other": {
-   "A": "<p>The option states \"It follows the direction of electric field at one point..\" It conflicts with the controlling result: The normal and traversal are a linked convention. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"It is always clockwise on the page..\" It conflicts with the controlling result: The normal and traversal are a linked convention. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"It is chosen independently of the normal..\" It conflicts with the controlling result: The normal and traversal are a linked convention. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The field can vanish at the chosen point or point across the path. Orientation remains a geometric choice.</p>",
+   "B": "<p>Clockwise traversal corresponds to a normal directed into the page. The opposite normal needs the opposite traversal.</p>",
+   "C": "<p>Reversing only the normal reverses the flux of curl but leaves the line integral unchanged, breaking the signed equality.</p>"
   }
  },
  "MCQ-09": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Zero local charge and current do not imply zero initial or boundary data.</p>",
+  "why": "<p>Take an electromagnetic pulse emitted earlier by a distant antenna. While it crosses an empty box the local sources vanish, yet the two curls can be nonzero because each field varies with time. The incoming wave supplies the boundary data.</p>",
   "other": {
-   "A": "<p>The option states \"No; all fields are proportional to local source density..\" It conflicts with the controlling result: Zero local charge and current do not imply zero initial or boundary data. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"Only if charge conservation fails..\" It conflicts with the controlling result: Zero local charge and current do not imply zero initial or boundary data. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"Only a static electric field can exist there..\" It conflicts with the controlling result: Zero local charge and current do not imply zero initial or boundary data. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>Local charge fixes electric divergence. A uniform field produced by distant plates already disproves the stronger claim that it fixes the field itself.</p>",
+   "B": "<p>With <span class=\"fl-inline\">\\rho=\\mathbf j=0</span> throughout the region, the continuity equation is satisfied identically.</p>",
+   "C": "<p>A time-dependent wave with transverse electric and magnetic fields is a vacuum solution of both curl equations.</p>"
   }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Universal equations admit many histories until problem data are supplied.</p>",
+  "why": "<p>Specify the sources and the medium, then impose compatible initial and boundary data. For example, with zero local sources the zero field and an incoming vacuum pulse both solve Maxwell's equations. The requested observable tells us which prediction to extract from the solution.</p>",
   "other": {
-   "A": "<p>The option states \"No additional information is ever needed..\" It conflicts with the controlling result: Universal equations admit many histories until problem data are supplied. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"Only the sign of the probe charge..\" It conflicts with the controlling result: Universal equations admit many histories until problem data are supplied. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"Only a choice of Cartesian axes..\" It conflicts with the controlling result: Universal equations admit many histories until problem data are supplied. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>One can add a source-free wave to a solution in vacuum without changing its specified sources. The data must select between these possibilities.</p>",
+   "C": "<p>The sign of a test charge tells how a given force changes on reversal. It leaves the source fields undetermined.</p>",
+   "D": "<p>Coordinate axes label the components of a solution. Rotating the axes cannot fix the fields incident on the boundary.</p>"
   }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Outward current reduces charge inside the sphere.</p>",
+  "why": "<p>Integrate charge conservation over a sphere of fixed radius <span class=\"fl-inline\">r</span>. Symmetry makes the outward current density constant on its boundary, so</p><span class=\"fl-display\">\\frac{dQ}{dt}=-\\oint\\mathbf j\\cdot d\\mathbf a=-4\\pi r^2 j_r.</span><p>A positive radial flux decreases the charge remaining inside.</p>",
   "other": {
-   "A": "<p>The option states \"<i>dQ/dt=+4π r<sup>2</sup>j<sub>r</sub></i>.\" It conflicts with the controlling result: Outward current reduces charge inside the sphere. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<i>dQ/dt=-j<sub>r</sub>/(4π r<sup>2</sup>)</i>.\" It conflicts with the controlling result: Outward current reduces charge inside the sphere. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<i>dQ/dt=0</i> for every radial flow.\" It conflicts with the controlling result: Outward current reduces charge inside the sphere. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The outward normal gives positive flux for outflow. That flux is the rate of charge lost by the enclosed volume.</p>",
+   "C": "<p>Current density is charge per time per area. Multiply by the area to obtain charge per time.</p>",
+   "D": "<p>Spherical symmetry cancels opposite vector directions in a vector sum. In the flux integral both the current and the local normal reverse together.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Continuity and Gauss' law give <b><i>j</i></b> <i>+ε<sub>0</sub>∂</i> <b><i>E</i></b> <i>/∂ t=</i> <b><i>0</i></b>.</p>",
+  "why": "<p>At fixed <span class=\"fl-inline\">r</span>, Gauss's law gives <span class=\"fl-inline\">4\\pi r^2\\epsilon_0E_r=Q(r,t)</span>. Differentiate and use the radial outflow equation,</p><span class=\"fl-display\">4\\pi r^2\\epsilon_0\\,\\partial_t E_r=-4\\pi r^2j_r.</span><p>Thus <span class=\"fl-inline\">\\mathbf j+\\epsilon_0\\partial_t\\mathbf E=0</span> locally. Magnetic curl vanishes and <span class=\"fl-inline\">\\mathbf B=0</span> is consistent with the symmetry and absence of applied fields.</p>",
   "other": {
-   "A": "<p>The option states \"Radial currents carry no electric charge..\" It conflicts with the controlling result: Continuity and Gauss' law give <b><i>j</i></b> <i>+ε<sub>0</sub>∂</i> <b><i>E</i></b> <i>/∂ t=</i> <b><i>0</i></b>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"The magnetic permeability becomes zero..\" It conflicts with the controlling result: Continuity and Gauss' law give <b><i>j</i></b> <i>+ε<sub>0</sub>∂</i> <b><i>E</i></b> <i>/∂ t=</i> <b><i>0</i></b>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"Every current produces a radial magnetic field..\" It conflicts with the controlling result: Continuity and Gauss' law give <b><i>j</i></b> <i>+ε<sub>0</sub>∂</i> <b><i>E</i></b> <i>/∂ t=</i> <b><i>0</i></b>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>Real charges can move radially. Their flow changes the very charge that supplies the electric flux.</p>",
+   "B": "<p>Permeability stays finite. The two contributions multiplied by it cancel before that multiplication.</p>",
+   "C": "<p>A radial magnetic field consistent with spherical symmetry would give flux <span class=\"fl-inline\">4\\pi r^2 B_r</span>. Zero closed magnetic flux requires <span class=\"fl-inline\">B_r=0</span>.</p>"
   }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 12,
-  "why": "<p>A single boundary loop has one circulation independent of spanning surface.</p>",
+  "why": "<p>Subtract the fluxes through the two surfaces with matching boundary orientation. This gives the closed flux of <span class=\"fl-inline\">\\mathbf j_{\\rm eff}=\\mathbf j+\\epsilon_0\\partial_t\\mathbf E</span>. Its divergence vanishes by continuity and Gauss's law, so the difference is zero. Both surfaces predict the same magnetic circulation.</p>",
   "other": {
-   "A": "<p>The option states \"The electric field at every point of both surfaces..\" It conflicts with the controlling result: A single boundary loop has one circulation independent of spanning surface. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"The material charge crossing the dielectric..\" It conflicts with the controlling result: A single boundary loop has one circulation independent of spanning surface. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"The conduction current through both surfaces separately..\" It conflicts with the controlling result: A single boundary loop has one circulation independent of spanning surface. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The two surfaces sample different points, including conductor and gap. Only the integrated effective current is constrained to agree.</p>",
+   "C": "<p>In an ideal insulating gap no free charge crosses from plate to plate. The lead can still supply charge to a plate.</p>",
+   "D": "<p>A cut through the lead counts conduction current. A surface through a vacuum gap can have zero conduction current and a changing electric flux.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Gauss' law gives <i>Φ<sub>E</sub>=Q/ε<sub>0</sub></i>.</p>",
+  "why": "<p>In an ideal vacuum gap orient the surface so that <span class=\"fl-inline\">\\epsilon_0\\Phi_E=Q</span> for the charging plate. Differentiation gives</p><span class=\"fl-display\">\\epsilon_0\\frac{d\\Phi_E}{dt}=\\frac{dQ}{dt}=I.</span><p>Reversing the surface also reverses the sign of the corresponding lead current.</p>",
   "other": {
-   "A": "<p>The option states \"<i>0</i>.\" It conflicts with the controlling result: Gauss' law gives <i>Φ<sub>E</sub>=Q/ε<sub>0</sub></i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"<i>I/ε<sub>0</sub></i>.\" It conflicts with the controlling result: Gauss' law gives <i>Φ<sub>E</sub>=Q/ε<sub>0</sub></i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<i>ε<sub>0</sub> I</i>.\" It conflicts with the controlling result: Gauss' law gives <i>Φ<sub>E</sub>=Q/ε<sub>0</sub></i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The conduction current in the vacuum is zero. The changing flux still gives a finite magnetic circulation.</p>",
+   "B": "<p>This is the derivative of the flux alone. The question includes a factor of permittivity.</p>",
+   "C": "<p>Gauss's law already divides the plate charge by permittivity when converting it to electric flux. The outside factor cancels it.</p>"
   }
  },
  "MCQ-15": {
