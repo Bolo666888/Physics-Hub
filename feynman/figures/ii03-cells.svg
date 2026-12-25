@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="393" viewBox="0 0 760 393" role="img" aria-labelledby="title description">
+<title id="title">Cancellation in the divergence theorem</title>
+<desc id="description">The right face of cell one and the left face of cell two are the same surface. Their outward normals are opposite, so the two integrals of the field through that face cancel.</desc>
+<rect x="1" y="1" width="758" height="391" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="49" fill="#eff5ff" font-size="28" font-weight="620">One shared face, opposite normals</text>
+<rect x="142" y="102" width="238" height="182" rx="1" fill="#202f43" stroke="#34455b" stroke-width="3"/>
+<text x="261" y="208" fill="#aebed4" font-size="26" font-weight="500">Cell 1</text>
+<rect x="380" y="102" width="238" height="182" rx="1" fill="#202f43" stroke="#34455b" stroke-width="3"/>
+<text x="499" y="208" fill="#aebed4" font-size="26" font-weight="500">Cell 2</text>
+<path d="M380 78L380 308" fill="none" stroke="#eff5ff" stroke-width="3" stroke-dasharray="7 8"/>
+<path d="M310 151L433.29 151" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M444 151L422.41 161.2L428.02 151L422.41 140.8Z" fill="#ffb66c"/>
+<path d="M450 237L326.71 237" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M316 237L337.59 226.8L331.98 237L337.59 247.2Z" fill="#6ee3d2"/>
+<text x="477" y="158" fill="#ffb66c" font-size="26" font-weight="500">+n</text>
+<text x="283" y="245" fill="#6ee3d2" font-size="26" font-weight="500">−n</text>
+<path d="M142 193L62.45 193" fill="none" stroke="#8cc6ff" stroke-width="5"/>
+<path d="M53 193L72.05 184L67.1 193L72.05 202Z" fill="#8cc6ff"/>
+<path d="M618 193L697.55 193" fill="none" stroke="#8cc6ff" stroke-width="5"/>
+<path d="M707 193L687.95 202L692.9 193L687.95 184Z" fill="#8cc6ff"/>
+<text x="378" y="355" fill="#eff5ff" font-size="25" font-weight="500">Shared flux terms cancel in the sum</text>
+</g>
+</svg>
