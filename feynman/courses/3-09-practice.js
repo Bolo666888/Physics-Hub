@@ -129,7 +129,8 @@ Feynman.add('3-09', 'practice', {
     "<i>sin<sup>2</sup>(Ω t)</i>",
     "<i>e<sup>−Ω t</sup></i>",
     "<i>Ω t</i> for all times"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -140,7 +141,8 @@ Feynman.add('3-09', 'practice', {
     "An incoherent 50-50 mixture.",
     "The unchanged initial state.",
     "An equal coherent superposition of the two energy states."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -151,29 +153,32 @@ Feynman.add('3-09', 'practice', {
     "It becomes a permanent incoherent mixture.",
     "Its total probability becomes two.",
     "The molecule returns to its initial energy-state population."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Which exact rotating-wave result applies at constant detuning?</p>",
+   "prompt": "<p>Starting in the lower level, which transition probability follows in the rotating-wave model for a square pulse of duration <span class=\"fl-inline\">T</span>, constant Rabi frequency <span class=\"fl-inline\">\\Omega&gt;0</span> and detuning <span class=\"fl-inline\">\\Delta</span>?</p>",
    "choices": [
-    "<i>sin<sup>2</sup>(Δ T/2)</i> independent of drive",
-    "<i>(Ω<sup>2</sup>)/(Ω<sup>2</sup>+Δ<sup>2</sup>)sin<sup>2</sup>[(T)/(2)√(Ω<sup>2</sup>+Δ<sup>2</sup>)]</i>",
-    "<i>(Δ<sup>2</sup>)/(Ω<sup>2</sup>)sin<sup>2</sup>(Ω T)</i>",
-    "<i>e<sup>−|Δ|T</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\sin^2(\\Delta T/2)</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\Omega^2}{\\Omega^2+\\Delta^2}\\sin^2\\!\\left(\\dfrac{T}{2}\\sqrt{\\Omega^2+\\Delta^2}\\right)</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\Delta^2}{\\Omega^2}\\sin^2(\\Omega T)</span>",
+    "<span class=\"fl-inline\">e^{-|\\Delta|T}</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>What is the maximum possible transition probability at fixed nonzero detuning?</p>",
+   "prompt": "<p>For a single square pulse with fixed <span class=\"fl-inline\">\\Omega&gt;0</span> and fixed nonzero detuning, what is the largest transition probability as the duration varies?</p>",
    "choices": [
     "<i>Ω<sup>2</sup>/(Ω<sup>2</sup>+Δ<sup>2</sup>)</i>",
     "<i>Δ<sup>2</sup>/(Ω<sup>2</sup>+Δ<sup>2</sup>)</i>",
     "Always one, regardless of coupling.",
     "<i>Ω/|Δ|</i> with no bound"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -408,57 +413,62 @@ Feynman.add('3-09', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>The pulse area is <i>π</i>. What is the transition probability?</p>",
+   "prompt": "<p>Starting in one energy eigenstate, apply an ideal resonant pulse of area <span class=\"fl-inline\">\\pi</span>. What is the probability of finding the other energy eigenstate?</p>",
    "choices": [
     "Zero, because a pi pulse returns the population.",
     "One.",
     "One half.",
     "A value larger than one."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>A phase-sensitive second pulse is added. What information can it reveal?</p>",
+   "prompt": "<p>A first pulse prepares a coherent superposition of two levels. What can a second pulse with adjustable reference phase reveal?</p>",
    "choices": [
     "Only the absolute energy <i>E<sub>0</sub></i>.",
     "The relative phase of the superposition.",
     "Whether the first pulse changed total normalization.",
     "A permanent classical dipole orientation fixed before the pulse."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>What phase feature may remain even though the populations return?</p>",
+   "prompt": "<p>After an ideal resonant <span class=\"fl-inline\">2\\pi</span> pulse, what phase feature may remain in the rotating frame even though the energy populations return?</p>",
    "choices": [
     "The state vector can acquire an overall minus sign.",
     "A measurable change in every one-arm population.",
     "Complete dephasing of the energy basis.",
     "A doubling of the inversion gap."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>Set <i>Δ=0</i>. Which expression is recovered?</p>",
+   "prompt": "<p>In the square-pulse transition probability of the rotating-wave model, set <span class=\"fl-inline\">\\Delta=0</span> with nonzero coupling. Which result is recovered?</p>",
    "choices": [
     "<i>sin<sup>2</sup>(Δ T/2)</i>.",
     "<i>exp(-Ω T)</i>.",
     "<i>Ω<sup>2</sup>T<sup>2</sup></i> with no bound.",
     "<i>sin<sup>2</sup>(Ω T/2)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>The drive strength is made much larger at fixed detuning while the approximation remains valid. What trend follows?</p>",
+   "prompt": "<p>At fixed detuning take <span class=\"fl-inline\">|\\Omega|\\gg|\\Delta|</span> while remaining in the rotating-wave regime. What happens to the maximum transition probability over pulse lengths?</p>",
    "choices": [
     "The upper bound approaches one.",
     "It approaches zero.",
     "It stays fixed at one half.",
     "It becomes larger than one."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",

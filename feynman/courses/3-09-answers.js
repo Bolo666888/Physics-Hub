@@ -102,17 +102,17 @@ Feynman.add('3-09', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Exponentiating the resonant two-state coupling gives a half-angle in the amplitude.</p>",
+  "why": "<p>In the resonant rotating frame choose the drive phase so <span class=\"fl-inline\">H_{\\rm eff}=\\hbar\\Omega\\sigma_x/2</span>. Since <span class=\"fl-inline\">\\sigma_x^2=I</span>, the state initially in the lower level <span class=\"fl-inline\">|l\\rangle</span> evolves to</p><span class=\"fl-display\">\\cos(\\Omega t/2)|l\\rangle-i\\sin(\\Omega t/2)|u\\rangle.</span><p>The upper population is the squared modulus of the second coefficient.</p>",
   "other": {
    "B": "<p>This loses the two-level rotation half-angle.</p>",
    "C": "<p>Closed coherent driving is not irreversible exponential loss.</p>",
-   "D": "<p>The linear approximation cannot remain a bounded probability.</p>"
+   "D": "<p>The early rise is quadratic, <span class=\"fl-inline\">P\\simeq(\\Omega t/2)^2</span>. A linear law also fails the probability bound at large time.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 6,
-  "why": "<p>A quarter Bloch rotation gives equal amplitude magnitudes with a definite phase.</p>",
+  "why": "<p>For pulse area <span class=\"fl-inline\">\\theta=\\int\\Omega(t)\\,dt</span> and fixed drive phase, the two amplitude magnitudes are <span class=\"fl-inline\">|\\cos(\\theta/2)|</span> and <span class=\"fl-inline\">|\\sin(\\theta/2)|</span>. When <span class=\"fl-inline\">\\theta=\\pi/2</span>, each is <span class=\"fl-inline\">1/\\sqrt2</span> and the drive fixes their relative phase. A second pulse can reveal the coherence.</p>",
   "other": {
    "A": "<p>Complete transfer needs area <i>π</i>.</p>",
    "B": "<p>A unitary pulse preserves coherence.</p>",
@@ -122,7 +122,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The sine-squared transition probability returns to zero.</p>",
+  "why": "<p>A resonant pulse of area <span class=\"fl-inline\">2\\pi</span> has transfer probability <span class=\"fl-inline\">\\sin^2\\pi=0</span> and return probability <span class=\"fl-inline\">\\cos^2\\pi=1</span>. The returning amplitude can have the opposite sign in the rotating frame.</p>",
   "other": {
    "A": "<p>Complete transfer occurs at <i>π</i>, not <i>2π</i>.</p>",
    "B": "<p>Unitary evolution alone does not create a mixture.</p>",
@@ -132,7 +132,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-14": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The generalized rate and tilted-axis prefactor both follow from the detuned two-state Hamiltonian.</p>",
+  "why": "<p>Set <span class=\"fl-inline\">R=\\sqrt{\\Omega^2+\\Delta^2}</span>. The traceless rotating-frame matrix <span class=\"fl-inline\">K=(\\Omega\\sigma_x-\\Delta\\sigma_z)/2</span> in frequency units satisfies <span class=\"fl-inline\">K^2=R^2 I/4</span>. Its exponential has transition element</p><span class=\"fl-display\">U_{ul}=-i\\frac{\\Omega}{R}\\sin(RT/2).</span><p>Squaring gives the prefactor <span class=\"fl-inline\">\\Omega^2/R^2</span> as well as the changed oscillation frequency.</p>",
   "other": {
    "A": "<p>No transition occurs without coupling <i>Ω</i>.</p>",
    "C": "<p>This can exceed one and has the wrong resonance limit.</p>",
@@ -142,7 +142,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-15": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The sine can reach at most one, leaving the tilted-axis prefactor.</p>",
+  "why": "<p>At fixed <span class=\"fl-inline\">\\Omega</span> and <span class=\"fl-inline\">\\Delta</span>, vary only the pulse length. The first maximum is at <span class=\"fl-inline\">T=\\pi/\\sqrt{\\Omega^2+\\Delta^2}</span> when the sine squared reaches one. The prefactor remains</p><span class=\"fl-display\">P_{\\max}=\\frac{\\Omega^2}{\\Omega^2+\\Delta^2}&lt;1</span><p>for nonzero detuning.</p>",
   "other": {
    "B": "<p>This is the complementary geometric factor.</p>",
    "C": "<p>Detuning prevents complete inversion with a simple constant pulse.</p>",
@@ -352,7 +352,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 15,
-  "why": "<p>A pi pulse produces complete transfer in the ideal model.</p>",
+  "why": "<p>A resonant pulse of area <span class=\"fl-inline\">\\pi</span> gives an opposite-state amplitude with magnitude <span class=\"fl-inline\">\\sin(\\pi/2)=1</span>. Its squared magnitude is one, so the initial level is empty.</p>",
   "other": {
    "A": "<p>A pi pulse gives transfer, not return.</p>",
    "C": "<p>Half transfer is a half-pi result.</p>",
@@ -362,7 +362,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-37": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Interference converts phase into population.</p>",
+  "why": "<p>The second pulse mixes the two components before counting. For equal weights, an effective test onto <span class=\"fl-inline\">(|l\\rangle+e^{i\\alpha}|u\\rangle)/\\sqrt2</span> gives</p><span class=\"fl-display\">P=\\frac{1+\\cos(\\phi-\\alpha)}2</span><p>when the superposition has relative phase <span class=\"fl-inline\">\\phi</span>. Scanning <span class=\"fl-inline\">\\alpha</span> measures the fringe offset.</p>",
   "other": {
    "A": "<p>Ramsey interference reads relative phase.</p>",
    "C": "<p>Unitary pulses preserve normalization.</p>",
@@ -372,7 +372,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-38": {
   "answer": "A",
   "page": 16,
-  "why": "<p>A full two-state rotation can return the ray with a global sign.</p>",
+  "why": "<p>In the resonant rotating frame the coherent pulse has <span class=\"fl-inline\">U=\\cos(\\theta/2)I-i\\sin(\\theta/2)\\sigma_x</span>. At area <span class=\"fl-inline\">\\theta=2\\pi</span> the result is <span class=\"fl-inline\">-I</span>. A separate reference path that skipped the pulse could reveal that sign.</p>",
   "other": {
    "B": "<p>A common sign is global without a reference.</p>",
    "C": "<p>A coherent full rotation does not dephase.</p>",
@@ -382,17 +382,17 @@ Feynman.add('3-09', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The prefactor becomes one and the effective rate becomes <i>Ω</i>.</p>",
+  "why": "<p>On resonance <span class=\"fl-inline\">R=\\sqrt{\\Omega^2+\\Delta^2}=|\\Omega|</span>. The factor <span class=\"fl-inline\">\\Omega^2/R^2</span> becomes one, leaving <span class=\"fl-inline\">\\sin^2(\\Omega T/2)</span>. This starts at zero and first reaches one when <span class=\"fl-inline\">|\\Omega|T=\\pi</span>.</p>",
   "other": {
    "A": "<p>The resonant limit depends on <i>Ω</i>, not detuning oscillation.</p>",
    "B": "<p>Coherent closed dynamics is not exponential.</p>",
-   "C": "<p>This unbounded expression is only a short-time approximation.</p>"
+   "C": "<p>Even the short-time expansion is <span class=\"fl-inline\">\\Omega^2 T^2/4</span>. Omitting the half-angle introduces a factor of four.</p>"
   }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The effective axis becomes more transverse.</p>",
+  "why": "<p>The maximum over pulse lengths is <span class=\"fl-inline\">[1+(\\Delta/\\Omega)^2]^{-1}</span>. Increasing <span class=\"fl-inline\">|\\Omega|</span> at fixed detuning drives the ratio toward zero. The maximum approaches one, though a fixed pulse length can still miss it.</p>",
   "other": {
    "B": "<p>The transverse coupling dominates at strong drive.</p>",
    "C": "<p>No universal half bound remains.</p>",
