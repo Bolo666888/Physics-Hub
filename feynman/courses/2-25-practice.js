@@ -582,25 +582,29 @@ Feynman.add('2-25', 'practice', {
    "id": "FRQ-05",
    "page": 17,
    "title": "Fixed-target production threshold",
-   "prompt": "<p><b>(a) (3 points)</b> Write initial and final total four-momenta for proton-antiproton production.</p><p><b>(b) (3 points)</b> State the threshold condition in the center-of-momentum frame.</p><p><b>(c) (3 points)</b> Use the invariant square to find laboratory beam total and kinetic energy.</p><p><b>(d) (3 points)</b> Compare qualitatively with a symmetric collider.</p>"
+   "prompt": "<p>A proton of total energy <span class=\"fl-inline\">E_a</span> strikes a stationary proton. Each proton or antiproton has mass <span class=\"fl-inline\">m</span>. Consider production of one additional proton-antiproton pair with no other products.</p><p><b>(a) (3 points)</b> Write the initial and final total four-momenta.</p><p><b>(b) (3 points)</b> State the threshold condition in the center-of-momentum frame.</p><p><b>(c) (3 points)</b> Use the invariant square to find the laboratory beam total and kinetic energies at threshold.</p><p><b>(d) (3 points)</b> Compare with a symmetric proton collider.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Two-photon system invariant mass",
-   "prompt": "<p><b>(a) (3 points)</b> Add the four-momenta of two photons moving in the same direction.</p><p><b>(b) (3 points)</b> Repeat for equal-energy photons moving oppositely.</p><p><b>(c) (3 points)</b> Interpret the two system invariant masses.</p><p><b>(d) (3 points)</b> Design a detector-level measurement of the second case.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Add the four-momenta of two photons moving in the same direction.</p><p><b>(b) (3 points)</b> Repeat for equal-energy photons moving oppositely.</p><p><b>(c) (3 points)</b> Interpret the two system invariant masses.</p><p><b>(d) (3 points)</b> Design a detector-level measurement of the second case.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 17,
    "title": "Four-gradient from an invariant differential",
-   "prompt": "<p><b>(a) (3 points)</b> Write <i>dΦ</i> for a Lorentz scalar field.</p><p><b>(b) (3 points)</b> Identify lower and raised derivative components.</p><p><b>(c) (3 points)</b> Explain the metric signs.</p><p><b>(d) (3 points)</b> Apply the construction to a simple scalar wave.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write <i>dΦ</i> for a Lorentz scalar field.</p><p><b>(b) (3 points)</b> Identify lower and raised derivative components.</p><p><b>(c) (3 points)</b> Explain the metric signs.</p><p><b>(d) (3 points)</b> Apply the construction to a simple scalar wave.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 17,
    "title": "Charge continuity as a scalar",
-   "prompt": "<p><b>(a) (3 points)</b> Define the four-current with SI units.</p><p><b>(b) (3 points)</b> Expand its four-divergence.</p><p><b>(c) (3 points)</b> Integrate the result over a fixed volume.</p><p><b>(d) (3 points)</b> Explain why an arbitrary source pair may be inadmissible.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define the four-current with SI units.</p><p><b>(b) (3 points)</b> Expand its four-divergence.</p><p><b>(c) (3 points)</b> Integrate the result over a fixed volume.</p><p><b>(d) (3 points)</b> Explain why an arbitrary source pair may be inadmissible.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
