@@ -101,88 +101,96 @@ Feynman.add('3-02', 'practice', {
    "page": 6,
    "prompt": "<p>Single neutrons strike a detector at sharp angles after passing through a crystal. Why can a discrete count distribution contain narrow Bragg peaks?</p>",
    "choices": [
-    "Each atom contributes an independent intensity, and the narrow peaks arise because those classical probabilities accidentally align.",
-    "Every neutron reflects from one identifiable lattice plane, so recording that plane would leave the same coherent peak.",
-    "Directional peaks are caused by wavelength-independent absorption rather than by phase differences set by lattice spacing.",
-    "Each count is one particle, but indistinguishable lattice-site amplitudes add coherently and reinforce only near Bragg directions."
-   ]
+    "Each neutron deposits a fraction of its mass at every allowed angle.",
+    "The peaks come from collisions between different neutrons inside the crystal.",
+    "Each plane scatters independently and only positive intensities add.",
+    "Coherent scattering amplitudes reinforce in selected directions, sampled by separate particle counts."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 7,
-   "prompt": "<p>Parallel lattice planes are separated by <i>d</i>, and the extra reflected path is <i>2dsinθ</i>. Which condition selects a constructive order?</p>",
+   "prompt": "<p>Parallel planes are separated by <span class=\"fl-inline\">d</span>. With <span class=\"fl-inline\">\\theta</span> measured from the planes, which condition selects constructive diffraction of wavelength <span class=\"fl-inline\">\\lambda</span> in positive order <span class=\"fl-inline\">n</span>?</p>",
    "choices": [
-    "<i>2dsinθ=nλ,</i> <b><i>q</i></b> <i>=</i> <b><i>k</i></b><i><sub>f</sub>-</i> <b><i>k</i></b><i><sub>i</sub>=</i> <b><i>G</i></b> <i>, Δ</i> <b><i>p</i></b> <i>=</i>ℏ <b><i>G</i></b>",
-    "For Crystal diffraction, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
-    "Treat every relative phase in Crystal diffraction as one unobservable global phase and delete all cross terms from the prediction.",
-    "Replace the prepared Crystal diffraction state by simultaneous sharp classical values for every quantity, regardless of the apparatus."
-   ]
+    "<span class=\"fl-inline\">2d\\sin\\theta=n\\lambda</span>",
+    "<span class=\"fl-inline\">d\\sin\\theta=n\\lambda</span>",
+    "<span class=\"fl-inline\">2d\\cos\\theta=n\\lambda</span>",
+    "<span class=\"fl-inline\">2d\\sin\\theta=(n-\\tfrac12)\\lambda</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 7,
    "prompt": "<p>Amplitudes from many lattice planes differ by a fixed phase increment. Which summation argument explains peak sharpening with increasing illuminated planes?</p>",
    "choices": [
-    "In Crystal diffraction, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Delete the complex conjugate in the Crystal diffraction absolute square so that no two phase signs can cancel.",
-    "Infer the unmeasured Crystal diffraction result from the outcome a different, incompatible apparatus would have recorded.",
-    "In the Bragg construction, the ray reflected from the next plane travels an extra distance <i>2dsinθ</i>."
-   ]
+    "Sum <span class=\"fl-inline\">N</span> independent intensities to obtain a phase-dependent width.",
+    "Replace all phases by their mean before adding.",
+    "Square a single-plane amplitude and multiply by <span class=\"fl-inline\">N^2</span> at every angle.",
+    "Sum the geometric sequence of amplitudes and locate its first zeros."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 7,
-   "prompt": "<p>The whole crystal is translated without being rotated. Which check predicts what changes in the scattering amplitude and intensity?</p>",
+   "prompt": "<p>A crystal in uniform plane-wave illumination is translated by <span class=\"fl-inline\">\\mathbf r_0</span> without rotation. For site phases <span class=\"fl-inline\">e^{-i\\mathbf q\\cdot\\mathbf r_j}</span>, what happens to its isolated far-field scattering pattern?</p>",
    "choices": [
-    "Translation by <b><i>r</i></b><i><sub>0</sub></i> multiplies the crystal amplitude by <span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot\\mathbf{r}_0}</span>, so its absolute-square intensity and Bragg locations are unchanged.",
-    "Translation changes every relative lattice phase by <b><i>q</i></b> <i>·</i> <b><i>r</i></b><i><sub>0</sub></i>, moving all reciprocal-lattice peaks to new momentum transfers, under the stated preparation and detector settings.",
-    "Translation leaves the amplitude itself unchanged term by term, rather than multiplying the full sum by a common phase, for this experiment's declared coherent alternatives.",
-    "Translation destroys coherent scattering because the detector can identify the crystal's new absolute position from each Bragg count, within the approximation named in the question."
-   ]
+    "A common phase multiplies the amplitude at each <span class=\"fl-inline\">\\mathbf q</span>, leaving the intensity unchanged.",
+    "Every interplane spacing increases.",
+    "The Bragg angles shift by a constant angular offset.",
+    "The relative phase between successive planes becomes random."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 8,
    "prompt": "<p>An electron is squeezed closer to a proton. Its Coulomb energy falls, but its localization kinetic energy rises faster. What stabilizing conclusion follows?</p>",
    "choices": [
-    "Atomic size is a minimum of confinement kinetic energy plus Coulomb attraction, not a hard shell or classical orbit.",
-    "Coulomb attraction grows faster than confinement as <i>a→0</i>, so the nonrelativistic energy has no lower bound.",
-    "The Bohr radius is a rigid material shell that prevents the electron from occupying any smaller position.",
-    "The stable radius follows by adding exclusive route probabilities; no energy minimization or momentum spread is required."
-   ]
+    "The competing terms give a stable energy scale at finite radius.",
+    "The energy falls without bound as the radius tends to zero.",
+    "The nucleus provides a rigid wall at the atomic radius.",
+    "The only stable state has the electron infinitely far from the proton."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>Which energy estimate contains the competing <i>1/a<sup>2</sup></i> confinement and <i>-1/a</i> Coulomb terms and yields the Bohr radius?</p>",
+   "prompt": "<p>Put <span class=\"fl-inline\">K=e^2/(4\\pi\\epsilon_0)&gt;0</span> and let <span class=\"fl-inline\">a</span> be the electron localization scale near a proton. Which estimate produces the Bohr radius when minimized?</p>",
    "choices": [
-    "For The size of an atom, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
-    "Treat every relative phase in The size of an atom as one unobservable global phase and delete all cross terms from the prediction.",
-    "<i>E(a)~(</i>ℏ<i><sup>2</sup>)/(2ma<sup>2</sup>)-(e<sup>2</sup>)/(4πε<sub>0</sub>a), a<sub>0</sub>=(4πε<sub>0</sub></i>ℏ<i><sup>2</sup>)/(me<sup>2</sup>)</i>",
-    "Replace the prepared The size of an atom state by simultaneous sharp classical values for every quantity, regardless of the apparatus."
-   ]
+    "<span class=\"fl-inline\">-\\hbar^2/(2ma^2)-K/a</span>",
+    "<span class=\"fl-inline\">\\hbar^2/(2ma^2)+K/a</span>",
+    "<span class=\"fl-inline\">\\hbar^2/(2ma^2)-K/a</span>",
+    "<span class=\"fl-inline\">-\\hbar^2/(2ma^2)+K/a</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 8,
-   "prompt": "<p>Starting from <i>E(a)</i>, which mathematical operation finds the stationary atomic length and shows why collapse is energetically unfavorable?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">E(a)=\\hbar^2/(2ma^2)-K/a</span> with <span class=\"fl-inline\">K&gt;0</span> and <span class=\"fl-inline\">a&gt;0</span>, what identifies the stable stationary length?</p>",
    "choices": [
-    "In The size of an atom, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Delete the complex conjugate in the The size of an atom absolute square so that no two phase signs can cancel.",
-    "Differentiate the estimate: <i>dE/da~-</i>ℏ<i><sup>2</sup>/(ma<sup>3</sup>)+e<sup>2</sup>/(4πε<sub>0</sub>a<sup>2</sup>)</i>, within the approximation named in the question.",
-    "Infer the unmeasured The size of an atom result from the outcome a different, incompatible apparatus would have recorded."
-   ]
+    "Require <span class=\"fl-inline\">E(a)=0</span>.",
+    "Equate the kinetic energy to the magnitude of the potential energy.",
+    "Solve <span class=\"fl-inline\">E'(a)=0</span> and check that <span class=\"fl-inline\">E''(a)&gt;0</span>.",
+    "Minimize the potential term in isolation."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
    "page": 8,
-   "prompt": "<p>At the Coulomb minimum, how should the kinetic and potential energies be related so that the total binding energy is negative?</p>",
+   "prompt": "<p>At the minimum of the Coulomb estimate <span class=\"fl-inline\">E=T+V</span> with <span class=\"fl-inline\">T\\propto a^{-2}</span> and <span class=\"fl-inline\">V\\propto-a^{-1}</span>, which relation gives the negative total energy?</p>",
    "choices": [
-    "The minimum requires ⟨ <i>T</i>⟩<i>=</i>⟨ <i>V</i>⟩<i>&gt;0</i>, giving a positive total energy twice either contribution, under the stated preparation and detector settings.",
-    "The kinetic term vanishes at the optimum, so the total energy equals the negative Coulomb potential alone, for this experiment's declared coherent alternatives.",
-    "The potential must be <i>-</i>⟨ <i>T</i>⟩, making the total energy exactly zero at every stationary atomic radius, within the approximation named in the question.",
-    "For a Coulomb potential, <i>2</i>⟨ <i>T</i>⟩<i>=-</i>⟨ <i>V</i>⟩, so <i>E=</i>⟨ <i>T</i>⟩<i>+</i>⟨ <i>V</i>⟩<i>=-</i>⟨ <i>T</i>⟩<i>=</i>⟨ <i>V</i>⟩<i>/2&lt;0</i>."
-   ]
+    "<span class=\"fl-inline\">T=-V</span>",
+    "<span class=\"fl-inline\">T=-2V</span>",
+    "<span class=\"fl-inline\">2T=V</span>",
+    "<span class=\"fl-inline\">2T=-V</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",

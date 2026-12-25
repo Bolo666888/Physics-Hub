@@ -82,42 +82,82 @@ Feynman.add('3-02', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The narrow peaks arise from relative phases across many sites even though every registered event is localized. In this item, that rule applies to Crystal diffraction because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Setting <i>n=1</i> gives the longest wavelength allowed for a chosen <i>d</i> and geometry. If <i>λ&gt;2d</i>, no first-order Bragg solution exists. Reversing the reciprocal vector corresponds to the symmetry-related momentum transfer. Peak width shrinks as the number of coherently illuminated planes grows.</p>"
+  "why": "<p>Each neutron leaves one localized count. For elastic scattering that preserves no distinguishing record of the scattering plane, all the plane amplitudes for the same outgoing direction must be added. At a Bragg angle their phases agree. Even a sequence with only one neutron in flight can therefore build a sharply peaked angular histogram.</p>",
+  "other": {
+   "A": "<p>The histogram distributes the locations of many events. It does not require a single neutron to be divided among the detectors.</p>",
+   "B": "<p>A crystal can diffract a beam dilute enough to exclude such collisions.</p>",
+   "C": "<p>Independent intensities lack the relative phases responsible for narrow interference maxima.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: In the Bragg construction, the ray reflected from the next plane travels an extra distance <i>2dsinθ</i>. Constructive interference requires that path difference to equal <i>nλ</i>. In the reciprocal-lattice description, summing phases <span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot\\mathbf{R}}</span> over lattice sites produces a large amplitude when momentum transfer <b><i>q</i></b> equals a reciprocal vector <b><i>G</i></b>. The two descriptions are geometrically equivalent for the chosen planes. Finite crystal size broadens the peaks; the basis of atoms inside a unit cell multiplies them by a structure factor. In this item, that rule applies to Crystal diffraction because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Setting <i>n=1</i> gives the longest wavelength allowed for a chosen <i>d</i> and geometry. If <i>λ&gt;2d</i>, no first-order Bragg solution exists. Reversing the reciprocal vector corresponds to the symmetry-related momentum transfer. Peak width shrinks as the number of coherently illuminated planes grows.</p>"
+  "why": "<p>The extra distance traveled between neighboring planes contributes phase <span class=\"fl-inline\">\\delta=(2\\pi/\\lambda)2d\\sin\\theta</span>. Constructive addition requires <span class=\"fl-inline\">\\delta=2\\pi n</span>, giving</p><span class=\"fl-display\">2d\\sin\\theta=n\\lambda.</span><p>For example, when <span class=\"fl-inline\">\\lambda=d</span> the first order occurs at <span class=\"fl-inline\">\\theta=30^\\circ</span> measured from the planes. A higher order is geometrically possible only if <span class=\"fl-inline\">n\\lambda\\le2d</span>.</p>",
+  "other": {
+   "B": "<p>The extra path includes contributions on both the incoming and outgoing sides of the reflection.</p>",
+   "C": "<p>A cosine would apply to the complementary angle measured from the normal.</p>",
+   "D": "<p>Half-integer path differences put adjacent plane contributions in opposite phase.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "D",
   "page": 10,
-  "why": "<p>In the Bragg construction, the ray reflected from the next plane travels an extra distance <i>2dsinθ</i>. Constructive interference requires that path difference to equal <i>nλ</i>. In the reciprocal-lattice description, summing phases <span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot\\mathbf{R}}</span> over lattice sites produces a large amplitude when momentum transfer <b><i>q</i></b> equals a reciprocal vector <b><i>G</i></b>. The two descriptions are geometrically equivalent for the chosen planes. Finite crystal size broadens the peaks; the basis of atoms inside a unit cell multiplies them by a structure factor. In this item, that rule applies to Crystal diffraction because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Setting <i>n=1</i> gives the longest wavelength allowed for a chosen <i>d</i> and geometry. If <i>λ&gt;2d</i>, no first-order Bragg solution exists. Reversing the reciprocal vector corresponds to the symmetry-related momentum transfer. Peak width shrinks as the number of coherently illuminated planes grows.</p>"
+  "why": "<p>For identical plane contributions with phase step <span class=\"fl-inline\">\\delta</span>, the amplitude is a geometric sum. Relative to one plane its intensity is</p><span class=\"fl-display\">\\left|\\sum_{j=0}^{N-1}e^{ij\\delta}\\right|^2=\\frac{\\sin^2(N\\delta/2)}{\\sin^2(\\delta/2)}.</span><p>The peak has limiting height <span class=\"fl-inline\">N^2</span> and the first zeros lie <span class=\"fl-inline\">2\\pi/N</span> in phase to either side. Increasing <span class=\"fl-inline\">N</span> therefore narrows the peak in phase. This assumes coherent single scattering and fixed per-plane amplitude.</p>",
+  "other": {
+   "A": "<p>Independent intensities have no relative phase and cannot determine the interference width.</p>",
+   "B": "<p>Replacing each phase by one common value forces reinforcement even away from the peak.</p>",
+   "C": "<p>The <span class=\"fl-inline\">N^2</span> enhancement requires alignment. Away from that condition the phasors partially or completely cancel.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Every site acquires the same phase; this global factor is observable only relative to an external coherent reference, not in ordinary diffraction intensity. In this item, that rule applies to Crystal diffraction because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Setting <i>n=1</i> gives the longest wavelength allowed for a chosen <i>d</i> and geometry. If <i>λ&gt;2d</i>, no first-order Bragg solution exists. Reversing the reciprocal vector corresponds to the symmetry-related momentum transfer. Peak width shrinks as the number of coherently illuminated planes grows.</p>"
+  "why": "<p>In the far field take <span class=\"fl-inline\">A(\\mathbf q)=\\sum_j f_j e^{-i\\mathbf q\\cdot\\mathbf r_j}</span>. Replacing every <span class=\"fl-inline\">\\mathbf r_j</span> by <span class=\"fl-inline\">\\mathbf r_j+\\mathbf r_0</span> gives</p><span class=\"fl-display\">A'(\\mathbf q)=e^{-i\\mathbf q\\cdot\\mathbf r_0}A(\\mathbf q).</span><p>The phase can matter against a reference beam. The crystal’s intensity alone and the directions of its Bragg peaks remain unchanged.</p>",
+  "other": {
+   "B": "<p>The translation cancels from every difference of site coordinates.</p>",
+   "C": "<p>Peak angles depend on relative spacings and orientation, both unchanged.</p>",
+   "D": "<p>The same phase is added to all sites for any one scattering vector, preserving their phase differences.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The positive <i>a<sup>−2</sup></i> term dominates the negative <i>a<sup>−1</sup></i> term at small radius, preventing collapse and producing a finite minimum. In this item, that rule applies to The size of an atom because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The expression has energy dimensions. The stationary scale decreases with electron mass and increases with ℏ<i><sup>2</sup></i>. Substitution yields approximately <i>5.29×10<sup>−11</sup> m</i>. At the optimum, the virial relation makes potential energy about minus twice kinetic energy for a Coulomb potential.</p>"
+  "why": "<p>Confining an electron to size <span class=\"fl-inline\">a</span> costs kinetic energy proportional to <span class=\"fl-inline\">1/a^2</span>. The attraction lowers the energy in proportion to <span class=\"fl-inline\">1/a</span>. Halving <span class=\"fl-inline\">a</span> multiplies the first magnitude by four and the second by two. Kinetic cost therefore wins at small radius, while the energy approaches zero from below at large radius. A finite minimum lies between them.</p>",
+  "other": {
+   "B": "<p>At sufficiently small radius the positive inverse-square term dominates the attraction.</p>",
+   "C": "<p>A finite radius follows from the energy balance without an assumed hard surface.</p>",
+   "D": "<p>Finite large radii already give a negative total energy below the separated reference value.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Differentiate the estimate: <i>dE/da~-</i>ℏ<i><sup>2</sup>/(ma<sup>3</sup>)+e<sup>2</sup>/(4πε<sub>0</sub>a<sup>2</sup>)</i>. The stationary scale is <i>a~ a<sub>0</sub></i>. At very small <i>a</i>, kinetic confinement grows as <i>1/a<sup>2</sup></i>, faster than Coulomb attraction grows as <i>1/a</i>, preventing collapse within the model. At very large <i>a</i>, attraction is weak and the energy approaches the ionization threshold. An exact hydrogen solution supplies the precise ground-state distribution and energy. In this item, that rule applies to The size of an atom because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The expression has energy dimensions. The stationary scale decreases with electron mass and increases with ℏ<i><sup>2</sup></i>. Substitution yields approximately <i>5.29×10<sup>−11</sup> m</i>. At the optimum, the virial relation makes potential energy about minus twice kinetic energy for a Coulomb potential.</p>"
+  "why": "<p>Estimate <span class=\"fl-inline\">p\\sim\\hbar/a</span> and insert it in <span class=\"fl-inline\">p^2/(2m)</span>. With <span class=\"fl-inline\">K=e^2/(4\\pi\\epsilon_0)</span> the electrostatic energy is <span class=\"fl-inline\">-K/a</span>. Balancing the derivatives yields</p><span class=\"fl-display\">E(a)\\sim\\frac{\\hbar^2}{2ma^2}-\\frac{K}{a},\\qquad a_0=\\frac{\\hbar^2}{mK}.</span><p>For a fixed proton this is the Bohr radius scale. A general uncertainty estimate alone need not fix its numerical coefficient exactly.</p>",
+  "other": {
+   "A": "<p>A negative kinetic term would incorrectly reward arbitrarily tight confinement.</p>",
+   "B": "<p>Both terms are positive and decrease as <span class=\"fl-inline\">a</span> grows. This describes no attractive binding.</p>",
+   "D": "<p>This reverses the signs of both physical energies, giving a maximum where the physical model has a minimum.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Differentiate the estimate: <i>dE/da~-</i>ℏ<i><sup>2</sup>/(ma<sup>3</sup>)+e<sup>2</sup>/(4πε<sub>0</sub>a<sup>2</sup>)</i>. The stationary scale is <i>a~ a<sub>0</sub></i>. At very small <i>a</i>, kinetic confinement grows as <i>1/a<sup>2</sup></i>, faster than Coulomb attraction grows as <i>1/a</i>, preventing collapse within the model. At very large <i>a</i>, attraction is weak and the energy approaches the ionization threshold. An exact hydrogen solution supplies the precise ground-state distribution and energy. In this item, that rule applies to The size of an atom because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The expression has energy dimensions. The stationary scale decreases with electron mass and increases with ℏ<i><sup>2</sup></i>. Substitution yields approximately <i>5.29×10<sup>−11</sup> m</i>. At the optimum, the virial relation makes potential energy about minus twice kinetic energy for a Coulomb potential.</p>"
+  "why": "<p>For <span class=\"fl-inline\">E(a)=\\hbar^2/(2ma^2)-K/a</span>, stationarity requires</p><span class=\"fl-display\">E'(a)=-\\frac{\\hbar^2}{ma^3}+\\frac{K}{a^2}=0.</span><p>Thus <span class=\"fl-inline\">a_0=\\hbar^2/(mK)</span> and <span class=\"fl-inline\">E''(a_0)=K/a_0^3&gt;0</span>. The small-radius limit is positive infinity, consistent with a minimum away from collapse.</p>",
+  "other": {
+   "A": "<p>Zero total energy is the separation threshold in this model. The minimum lies at negative energy.</p>",
+   "B": "<p>Equal and opposite energy terms sum to zero. At the minimum the potential magnitude is twice the kinetic energy.</p>",
+   "D": "<p>The attractive term alone favors collapse and omits the kinetic penalty.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The virial relation fixes the kinetic-potential balance at a stationary bound state and makes the negative binding sign explicit. In this item, that rule applies to The size of an atom because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The expression has energy dimensions. The stationary scale decreases with electron mass and increases with ℏ<i><sup>2</sup></i>. Substitution yields approximately <i>5.29×10<sup>−11</sup> m</i>. At the optimum, the virial relation makes potential energy about minus twice kinetic energy for a Coulomb potential.</p>"
+  "why": "<p>Under an increase of the length scale, <span class=\"fl-inline\">T</span> varies as <span class=\"fl-inline\">a^{-2}</span> and <span class=\"fl-inline\">V</span> as <span class=\"fl-inline\">-a^{-1}</span>. At the optimum,</p><span class=\"fl-display\">a\\frac{dE}{da}=-2T-V=0.</span><p>Hence <span class=\"fl-inline\">V=-2T</span> and the total <span class=\"fl-inline\">E=T+V=-T=V/2&lt;0</span>. The positive energy needed to unbind the electron is <span class=\"fl-inline\">-E</span>.</p>",
+  "other": {
+   "A": "<p>This would give zero total energy and fails the derivative test.</p>",
+   "B": "<p>Here the kinetic energy would exceed the magnitude of the attraction, producing positive total energy.</p>",
+   "C": "<p>The kinetic term is positive and the potential is negative with the separated reference energy set to zero.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "B",
