@@ -687,26 +687,30 @@ Feynman.add('1-42', 'practice', {
   {
    "id": "FRQ-13",
    "page": 17,
-   "title": "- Catalyst and third body",
-   "prompt": "<p>A gas-phase association <i>A+B→ AB</i> is extremely slow, but becomes fast near a catalytic wall. In the gas, stabilization often requires a third body <i>C</i>.</p><p><b>(a) (3 points)</b> Explain why one product may not satisfy energy and momentum conservation after a two-body collision.</p><p><b>(b) (3 points)</b> Show how <i>C</i> can enter forward and reverse rates but cancel at equilibrium.</p><p><b>(c) (3 points)</b> Explain how the wall lowers the activation barrier.</p><p><b>(d) (3 points)</b> Predict the effects of catalyst area and <i>C</i> density on approach time and equilibrium.</p>"
+   "title": "Catalyst and third body",
+   "prompt": "<p>A gas-phase association <span class=\"fl-inline\">A+B\\to AB</span> is extremely slow but becomes fast near a catalytic wall. In the gas, stabilization often requires a third body <span class=\"fl-inline\">C</span>.</p><p><b>(a) (3 points)</b> Explain why one product may not satisfy energy and momentum conservation after a two-body collision.</p><p><b>(b) (3 points)</b> Show how <i>C</i> can enter forward and reverse rates but cancel at equilibrium.</p><p><b>(c) (3 points)</b> Explain how the wall lowers the activation barrier.</p><p><b>(d) (3 points)</b> Predict the effects of catalyst area and <i>C</i> density on approach time and equilibrium.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
-   "title": "- Einstein detailed-balance derivation",
-   "prompt": "<p>Two nondegenerate levels satisfy <i>E<sub>m</sub>-E<sub>n</sub>=</i>ℏ<i>ω</i>. Use the rates <i>N<sub>n</sub>B<sub>nm</sub>I</i> upward and <i>N<sub>m</sub>(A<sub>mn</sub>+B<sub>mn</sub>I)</i> downward.</p><p><b>(a) (3 points)</b> Write the thermal population ratio.</p><p><b>(b) (3 points)</b> Set detailed balance and solve for <i>I</i>.</p><p><b>(c) (3 points)</b> Match the denominator to Planck's law to relate the <i>B</i> coefficients.</p><p><b>(d) (3 points)</b> Match the numerator to obtain <i>A/B</i> in the chapter's convention.</p>"
+   "title": "Einstein detailed-balance derivation",
+   "prompt": "<p>Two nondegenerate levels satisfy <span class=\"fl-inline\">E_m-E_n=\\hbar\\omega&gt;0</span>. Use the rates <span class=\"fl-inline\">N_nB_{nm}I</span> upward and <span class=\"fl-inline\">N_m(A_{mn}+B_{mn}I)</span> downward.</p><p><b>(a) (3 points)</b> Write the thermal population ratio.</p><p><b>(b) (3 points)</b> Set detailed balance and solve for <i>I</i>.</p><p><b>(c) (3 points)</b> Match the denominator to Planck's law to relate the <i>B</i> coefficients.</p><p><b>(d) (3 points)</b> Match the numerator to obtain <i>A/B</i> in the chapter's convention.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
-   "title": "- Radiative rates",
-   "prompt": "<p>For an excited atom, <i>A=3.0×10<sup>7</sup> s<sup>−1</sup></i> and <i>BI=1.0×10<sup>7</sup> s<sup>−1</sup></i> under constant illumination.</p><p><b>(a) (3 points)</b> Find the total downward rate per excited atom.</p><p><b>(b) (3 points)</b> Find the mean waiting time in the ideal exponential model.</p><p><b>(c) (3 points)</b> Find the stimulated fraction of downward events.</p><p><b>(d) (3 points)</b> Explain what additional rate competes when a lower-state population is present.</p>"
+   "title": "Radiative rates",
+   "prompt": "<p>For an excited atom, <span class=\"fl-inline\">A=3.0\\times10^7\\,\\mathrm{s^{-1}}</span> and <span class=\"fl-inline\">BI=1.0\\times10^7\\,\\mathrm{s^{-1}}</span> under constant illumination.</p><p><b>(a) (3 points)</b> Find the total downward rate per excited atom.</p><p><b>(b) (3 points)</b> Find the mean waiting time in the ideal exponential model.</p><p><b>(c) (3 points)</b> Find the stimulated fraction of downward events.</p><p><b>(d) (3 points)</b> Explain what additional rate competes when a lower-state population is present.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
-   "title": "- Stimulated versus spontaneous crossover",
-   "prompt": "<p>For one transition, the chapter's coefficient relation is <i>A/B=</i>ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>2</sup>)</i>.</p><p><b>(a) (3 points)</b> Find the spectral intensity at which stimulated and spontaneous rates per excited atom are equal.</p><p><b>(b) (3 points)</b> State how that crossover scales with frequency.</p><p><b>(c) (3 points)</b> Explain why the result is independent of upper population for a per-atom comparison.</p><p><b>(d) (3 points)</b> Explain how degeneracy and line shape would refine a real comparison.</p>"
+   "title": "Stimulated versus spontaneous crossover",
+   "prompt": "<p>For one transition, the chapter’s intensity convention gives <span class=\"fl-inline\">A/B=\\hbar\\omega^3/(\\pi^2c^2)</span>, where <span class=\"fl-inline\">B</span> is the stimulated downward coefficient.</p><p><b>(a) (3 points)</b> Find the spectral intensity at which stimulated and spontaneous rates per excited atom are equal.</p><p><b>(b) (3 points)</b> State how that crossover scales with frequency.</p><p><b>(c) (3 points)</b> Explain why the result is independent of upper population for a per-atom comparison.</p><p><b>(d) (3 points)</b> Explain how degeneracy and line shape would refine a real comparison.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
