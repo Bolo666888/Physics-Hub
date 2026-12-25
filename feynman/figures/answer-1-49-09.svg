@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="492" viewBox="0 0 720 492" role="img" aria-labelledby="title description">
+<title id="title">Displacement signs in the (4, 3) membrane mode</title>
+<desc id="description">A rectangle with vertical nodes at one quarter, one half and three quarters of its width and horizontal nodes at one and two thirds of its height. The twelve regions alternate signs, starting positive at lower left.</desc>
+<rect x="1" y="1" width="718" height="490" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="30" y="42" fill="#eff5ff" font-size="27" text-anchor="start" font-weight="660">(4, 3) mode</text>
+<path d="M310 32L367 32" fill="none" stroke="#b5c8df" stroke-width="3.5" stroke-dasharray="9 7"/>
+<text x="385" y="40" fill="#b5c8df" font-size="24" text-anchor="start" font-weight="550">Interior nodal lines</text>
+<path d="M124 406L244 406L244 306L124 306Z" fill="#6ee3d2" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M169 356L199 356" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M184 341L184 371" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M252 406L372 406L372 306L252 306Z" fill="#ffbe78" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M297 356L327 356" fill="none" stroke="#ffbe78" stroke-width="6"/>
+<path d="M380 406L500 406L500 306L380 306Z" fill="#6ee3d2" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M425 356L455 356" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M440 341L440 371" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M508 406L628 406L628 306L508 306Z" fill="#ffbe78" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M553 356L583 356" fill="none" stroke="#ffbe78" stroke-width="6"/>
+<path d="M124 298L244 298L244 198L124 198Z" fill="#ffbe78" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M169 248L199 248" fill="none" stroke="#ffbe78" stroke-width="6"/>
+<path d="M252 298L372 298L372 198L252 198Z" fill="#6ee3d2" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M297 248L327 248" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M312 233L312 263" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M380 298L500 298L500 198L380 198Z" fill="#ffbe78" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M425 248L455 248" fill="none" stroke="#ffbe78" stroke-width="6"/>
+<path d="M508 298L628 298L628 198L508 198Z" fill="#6ee3d2" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M553 248L583 248" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M568 233L568 263" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M124 190L244 190L244 90L124 90Z" fill="#6ee3d2" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M169 140L199 140" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M184 125L184 155" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M252 190L372 190L372 90L252 90Z" fill="#ffbe78" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M297 140L327 140" fill="none" stroke="#ffbe78" stroke-width="6"/>
+<path d="M380 190L500 190L500 90L380 90Z" fill="#6ee3d2" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M425 140L455 140" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M440 125L440 155" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M508 190L628 190L628 90L508 90Z" fill="#ffbe78" stroke="none" stroke-width="0" fill-opacity=".16"/>
+<path d="M553 140L583 140" fill="none" stroke="#ffbe78" stroke-width="6"/>
+<text x="120" y="453" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">0</text>
+<text x="248" y="453" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">a/4</text>
+<path d="M248 410L248 86" fill="none" stroke="#b5c8df" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="376" y="453" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">a/2</text>
+<path d="M376 410L376 86" fill="none" stroke="#b5c8df" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="504" y="453" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">3a/4</text>
+<path d="M504 410L504 86" fill="none" stroke="#b5c8df" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="632" y="453" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">a</text>
+<text x="99" y="418" fill="#eff5ff" font-size="26" text-anchor="end" font-weight="550">0</text>
+<text x="99" y="310" fill="#eff5ff" font-size="26" text-anchor="end" font-weight="550">b/3</text>
+<path d="M120 302L632 302" fill="none" stroke="#b5c8df" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="99" y="202" fill="#eff5ff" font-size="26" text-anchor="end" font-weight="550">2b/3</text>
+<path d="M120 194L632 194" fill="none" stroke="#b5c8df" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="99" y="94" fill="#eff5ff" font-size="26" text-anchor="end" font-weight="550">b</text>
+<path d="M120 410L632 410L632 86L120 86Z" fill="none" stroke="#eff5ff" stroke-width="4"/>
+<path d="M632 410L679.04 410" fill="none" stroke="#eff5ff" stroke-width="2.5"/>
+<path d="M688 410L674 416.72L677.08 410L674 403.28Z" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+<text x="680" y="452" fill="#8ec8ff" font-size="28" text-anchor="middle" font-weight="550">x</text>
+<path d="M120 86L120 66.32" fill="none" stroke="#eff5ff" stroke-width="2.5"/>
+<path d="M120 58L126.24 71L120 68.14L113.76 71Z" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+<text x="149" y="74" fill="#8ec8ff" font-size="27" text-anchor="middle" font-weight="550">y</text>
+</g>
+</svg>
