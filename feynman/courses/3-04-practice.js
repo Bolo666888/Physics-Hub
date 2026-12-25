@@ -660,25 +660,29 @@ Feynman.add('3-04', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Planck occupation from detailed balance",
-   "prompt": "<p>Matter levels separated by ℏ<i>ω</i> are in equilibrium at temperature <i>T</i>, with <i>N<sub>e</sub>/N<sub>g</sub>=e<sup>−x</sup></i> and <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i>.</p><p><b>(a) (3 points)</b> Explain why upward events scale as <i>N<sub>g</sub>n̄</i> and downward events as <i>N<sub>e</sub>(n̄+1)</i>.</p><p><b>(b) (3 points)</b> Solve the detailed-balance equation for <i>n̄</i> step by step.</p><p><b>(c) (3 points)</b> Evaluate <i>n̄</i> for <i>x=ln3</i>, and verify the same result from normalized geometric occupation probabilities.</p><p><b>(d) (3 points)</b> Remove the spontaneous one hypothetically and show why the resulting balance cannot determine the observed finite Planck occupation.</p>"
+   "prompt": "<p>Matter levels separated by ℏ<i>ω</i> are in equilibrium at temperature <i>T</i>, with <i>N<sub>e</sub>/N<sub>g</sub>=e<sup>−x</sup></i> and <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i>.</p><p><b>(a) (3 points)</b> Explain why upward events scale as <i>N<sub>g</sub>n̄</i> and downward events as <i>N<sub>e</sub>(n̄+1)</i>.</p><p><b>(b) (3 points)</b> Solve the detailed-balance equation for <i>n̄</i> step by step.</p><p><b>(c) (3 points)</b> Evaluate <i>n̄</i> for <i>x=ln3</i>, and verify the same result from normalized geometric occupation probabilities.</p><p><b>(d) (3 points)</b> Remove the spontaneous one hypothetically and show why the resulting balance cannot determine the observed finite Planck occupation.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Counting photon modes",
-   "prompt": "<p>Electromagnetic waves occupy a periodic cube of volume <i>V=L<sup>3</sup></i>. Count modes with wave-vector magnitude between <i>k</i> and <i>k+dk</i>.</p><p><b>(a) (3 points)</b> Show that one allowed travelling-wave state occupies volume <i>(2π)<sup>3</sup>/V</i> in <i>k</i>-space.</p><p><b>(b) (3 points)</b> Count the states in a spherical shell, include two transverse polarizations, and simplify <i>dN/V</i>.</p><p><b>(c) (3 points)</b> Use <i>ω=ck</i> to derive <i>g(ω)=ω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i> and check its dimensions.</p><p><b>(d) (3 points)</b> Explain how standing-wave boundary conditions produce the same continuum result and what changes in a small cavity.</p>"
+   "prompt": "<p>Electromagnetic waves occupy a periodic cube of volume <i>V=L<sup>3</sup></i>. Count modes with wave-vector magnitude between <i>k</i> and <i>k+dk</i>.</p><p><b>(a) (3 points)</b> Show that one allowed travelling-wave state occupies volume <i>(2π)<sup>3</sup>/V</i> in <i>k</i>-space.</p><p><b>(b) (3 points)</b> Count the states in a spherical shell, include two transverse polarizations, and simplify <i>dN/V</i>.</p><p><b>(c) (3 points)</b> Use <i>ω=ck</i> to derive <i>g(ω)=ω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i> and check its dimensions.</p><p><b>(d) (3 points)</b> Explain how standing-wave boundary conditions produce the same continuum result and what changes in a small cavity.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Planck spectrum and its limits",
-   "prompt": "<p>Use <i>u(ω)=</i>ℏ<i>ω<sup>3</sup>/[π<sup>2</sup>c<sup>3</sup>(e<sup>x</sup>-1)]</i>, where <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i>.</p><p><b>(a) (3 points)</b> Identify the mode-density, photon-energy, and mean-occupation factors in this expression.</p><p><b>(b) (3 points)</b> Derive the Rayleigh-Jeans limit through the first nonzero term in the exponential expansion.</p><p><b>(c) (3 points)</b> Derive the Wien limit and compare both approximations at <i>x=0.05</i> and <i>x=8</i>.</p><p><b>(d) (3 points)</b> Explain the ultraviolet catastrophe and state exactly which quantum factor repairs it.</p>"
+   "prompt": "<p>Use <i>u(ω)=</i>ℏ<i>ω<sup>3</sup>/[π<sup>2</sup>c<sup>3</sup>(e<sup>x</sup>-1)]</i>, where <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i>.</p><p><b>(a) (3 points)</b> Identify the mode-density, photon-energy, and mean-occupation factors in this expression.</p><p><b>(b) (3 points)</b> Derive the Rayleigh-Jeans limit through the first nonzero term in the exponential expansion.</p><p><b>(c) (3 points)</b> Derive the Wien limit and compare both approximations at <i>x=0.05</i> and <i>x=8</i>.</p><p><b>(d) (3 points)</b> Explain the ultraviolet catastrophe and state exactly which quantum factor repairs it.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Frequency-to-wavelength conversion",
-   "prompt": "<p>A spectral energy density is known per angular-frequency interval as <i>u<sub>ω</sub>(ω)</i>. Use <i>ω=2π c/λ</i>.</p><p><b>(a) (3 points)</b> Derive the Jacobian magnitude relating <i>dω</i> and <i>dλ</i>.</p><p><b>(b) (3 points)</b> Construct <i>u<sub>λ</sub>(λ)</i> from <i>u<sub>ω</sub></i> and simplify the wavelength-form Planck spectrum.</p><p><b>(c) (3 points)</b> Explain mathematically why the peaks of <i>u<sub>ω</sub></i> and <i>u<sub>λ</sub></i> are not reciprocal coordinates.</p><p><b>(d) (3 points)</b> A detector has equal-width bins in wavelength. Explain why plotting its counts directly against frequency without rebinning distorts the density.</p>"
+   "prompt": "<p>A spectral energy density is known per angular-frequency interval as <i>u<sub>ω</sub>(ω)</i>. Use <i>ω=2π c/λ</i>.</p><p><b>(a) (3 points)</b> Derive the Jacobian magnitude relating <i>dω</i> and <i>dλ</i>.</p><p><b>(b) (3 points)</b> Construct <i>u<sub>λ</sub>(λ)</i> from <i>u<sub>ω</sub></i> and simplify the wavelength-form Planck spectrum.</p><p><b>(c) (3 points)</b> Explain mathematically why the peaks of <i>u<sub>ω</sub></i> and <i>u<sub>λ</sub></i> are not reciprocal coordinates.</p><p><b>(d) (3 points)</b> A detector has equal-width bins in wavelength. Explain why plotting its counts directly against frequency without rebinning distorts the density.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
