@@ -203,9 +203,9 @@ Feynman.add('1-23', 'practice', {
    "page": 8,
    "prompt": "<p>For <i>F=F<sub>0</sub>cosω t</i> and <i>x=Acos(ω t-δ)</i>, the average input power is</p>",
    "choices": [
-    "<i>(1)/(2)F<sub>0</sub>Aωsinδ</i>.",
+    "<span class=\"fl-inline\">\\tfrac12 F_0 A\\omega\\sin\\delta</span>.",
     "<i>F<sub>0</sub>Acosδ</i>.",
-    "<i>(1)/(2)F<sub>0</sub>Aωcosδ</i>.",
+    "<span class=\"fl-inline\">\\tfrac12 F_0 A\\omega\\cos\\delta</span>.",
     "<i>F<sub>0</sub>A/ω</i>."
    ]
   },
@@ -369,7 +369,7 @@ Feynman.add('1-23', 'practice', {
    "prompt": "<p>If <i>V<sub>0</sub></i> and <i>I<sub>0</sub></i> are peak amplitudes and are in phase, average power is</p>",
    "choices": [
     "<i>V<sub>0</sub>I<sub>0</sub></i>.",
-    "<i>(1)/(2)V<sub>0</sub>I<sub>0</sub></i>.",
+    "<span class=\"fl-inline\">\\tfrac12 V_0 I_0</span>.",
     "<i>2V<sub>0</sub>I<sub>0</sub></i>.",
     "<i>V<sub>0</sub>/I<sub>0</sub></i>."
    ]
