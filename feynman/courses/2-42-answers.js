@@ -42,52 +42,52 @@ Feynman.add('2-42', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The invariant timelike interval defines the traveling clock's reading.</p>"
+  "why": "<p>A clock accumulates the interval along its own timelike path. With the convention <span class=\"fl-inline\">ds^2&gt;0</span> for a timelike displacement, the elapsed time is <span class=\"fl-inline\">\\int ds/c</span>. Observers may describe the path using different coordinates but agree on this clock reading.</p>"
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Lorentz transformations preserve this signed quadratic form.</p>"
+  "why": "<p>In Cartesian inertial coordinates with signature <span class=\"fl-inline\">(+---)</span> the time term is positive and each spatial square enters negatively. Here <span class=\"fl-inline\">d\\mathbf x^2=dx^2+dy^2+dz^2</span>. A light ray with <span class=\"fl-inline\">|d\\mathbf x|=c\\,dt</span> provides a check because the terms then cancel.</p>"
  },
  "MCQ-11": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Light's local speed makes temporal and spatial interval contributions cancel.</p>"
+  "why": "<p>In a local inertial frame a ray in vacuum has speed <span class=\"fl-inline\">c</span>. Its spatial interval squared is <span class=\"fl-inline\">c^2dt^2</span>, exactly canceling the time term. The invariant interval is zero along the ray, a statement that carries over to curved spacetime locally.</p>"
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Curvature requires invariant derivative combinations, not appearance of components.</p>"
+  "why": "<p>Even the flat Euclidean plane has metric <span class=\"fl-inline\">ds^2=dr^2+r^2d\\theta^2</span> in polar coordinates. A fixed angular increment spans more distance at larger radius. Its metric coefficient varies without any intrinsic curvature.</p>"
  },
  "MCQ-13": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The common local gravitational acceleration can be transformed away.</p>"
+  "why": "<p>Choose freely falling coordinates near one event. There the metric has its special-relativistic form and its first derivatives vanish. Nongravitational experiments confined sufficiently close to that event agree with local inertial physics, up to effects from finite extent and duration.</p>"
  },
  "MCQ-14": {
   "answer": "B",
   "page": 9,
-  "why": "<p>A geodesic needs no support force.</p>"
+  "why": "<p>An ideal accelerometer measures the support or thrust needed to make its proof mass depart from a geodesic. During free fall the casing and proof mass follow the same local motion. Their relative deflection and the proper acceleration are zero.</p>"
  },
  "MCQ-15": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The rate difference is approximately <i>ΔΦ/c<sup>2</sup></i>.</p>"
+  "why": "<p>For a clock at rest in a weak static field, <span class=\"fl-inline\">d\\tau/dt\\simeq1+\\Phi/c^2</span> in the usual weak-field coordinates. A less negative potential gives more proper time per common coordinate interval. Only the potential difference enters the rate comparison.</p>"
  },
  "MCQ-16": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The lower emitter's clock runs slower relative to the upper one.</p>"
+  "why": "<p>Compare successive wave crests. The upper clock runs faster in a common static time coordinate, so a fixed separation of crests in that coordinate corresponds to a longer local proper period upstairs. The received frequency is lower than the locally measured emission frequency.</p>"
  },
  "MCQ-17": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Normal coordinates remove first-derivative inertial effects at a point.</p>"
+  "why": "<p>Local inertial coordinates can put the metric into Minkowski form at a chosen event and make its first derivatives vanish there. The Levi-Civita connection is built from those first derivatives, so its coefficients vanish at that event too.</p>"
  },
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Their inhomogeneous coordinate transformation allows them to vanish at a chosen event.</p>"
+  "why": "<p>The connection coefficients acquire terms containing second derivatives of the coordinate change. That extra term is necessary to turn derivatives of vector components into covariant derivatives. A tensor that vanished in one frame at a point would vanish there in every frame.</p>"
  },
  "MCQ-19": {
   "answer": "B",
@@ -167,52 +167,52 @@ Feynman.add('2-42', 'answers', {
  "MCQ-34": {
   "answer": "C",
   "page": 20,
-  "why": "<p>The invariant timelike interval defines the traveling clock's reading. In the changed situation, Yes, if their worldlines differ.</p>"
+  "why": "<p>Proper time depends on the full worldline between the two meetings. In flat spacetime a traveling clock has <span class=\"fl-inline\">d\\tau=dt\\sqrt{1-v^2/c^2}</span> relative to an inertial laboratory. Integrating along different histories can give different readings. Some distinct histories also give equal readings.</p>"
  },
  "MCQ-35": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Lorentz transformations preserve this signed quadratic form. In the changed situation, <i>dt</i>.</p>"
+  "why": "<p>Its spatial displacement in that frame is zero. Thus <span class=\"fl-inline\">c^2d\\tau^2=c^2dt^2</span>. Both increments are future-directed and positive, so <span class=\"fl-inline\">d\\tau=dt</span>.</p>"
  },
  "MCQ-36": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Light's local speed makes temporal and spatial interval contributions cancel. In the changed situation, Zero.</p>"
+  "why": "<p>The interval vanishes at every tangent to a null path, so its integrated proper-time length is zero. There is no inertial rest frame of a photon. An observer timing the flight between two stations may record a nonzero coordinate duration.</p>"
  },
  "MCQ-37": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Curvature requires invariant derivative combinations, not appearance of components. In the changed situation, The Riemann tensor.</p>"
+  "why": "<p>The Riemann tensor encodes the change of a vector around small loops. Its vanishing throughout a neighborhood permits local inertial coordinates over sufficiently small patches. A vanishing Ricci tensor or scalar curvature alone leaves open the possibility of other curvature components.</p>"
  },
  "MCQ-38": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The common local gravitational acceleration can be transformed away. In the changed situation, Tidal variation encoded by curvature.</p>"
+  "why": "<p>Separated particles can accelerate relative to one another even when each individual accelerometer reads zero. Their tidal relative acceleration is encoded by curvature. A coordinate choice removing a common local acceleration cannot remove that tensor when it is nonzero.</p>"
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>A geodesic needs no support force. In the changed situation, A nonzero upward support acceleration.</p>"
+  "why": "<p>The ground exerts an upward force that prevents the casing from following a free-fall geodesic. The instrument records an upward proper acceleration of about <span class=\"fl-inline\">g</span>, even though its coordinates relative to the ground do not change.</p>"
  },
  "MCQ-40": {
   "answer": "A",
   "page": 23,
-  "why": "<p>The rate difference is approximately <i>ΔΦ/c<sup>2</sup></i>. In the changed situation, Approximately <i>gH/c<sup>2</sup></i>, faster.</p>"
+  "why": "<p>The change in Newtonian potential is <span class=\"fl-inline\">\\Delta\\Phi\\simeq gH&gt;0</span>. Divide by <span class=\"fl-inline\">c^2</span> to obtain the dimensionless rate increase. This compares stationary clocks and excludes the travel period during the move.</p>"
  },
  "MCQ-41": {
   "answer": "A",
   "page": 24,
-  "why": "<p>The lower emitter's clock runs slower relative to the upper one. In the changed situation, A blueshift.</p>"
+  "why": "<p>In a static field the ratio is reversed on exchanging source and receiver. To first order in a height difference <span class=\"fl-inline\">H</span>, the lower receiver measures a frequency higher by the fraction <span class=\"fl-inline\">gH/c^2</span>. The light speed remains locally <span class=\"fl-inline\">c</span> in both experiments.</p>"
  },
  "MCQ-42": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Normal coordinates remove first-derivative inertial effects at a point. In the changed situation, Curvature.</p>"
+  "why": "<p>Curvature involves second derivatives of the metric in these coordinates. It governs the leading tidal corrections as the laboratory extends away from the origin. Setting the connection to zero at the origin does not force its derivatives to vanish.</p>"
  },
  "MCQ-43": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Their inhomogeneous coordinate transformation allows them to vanish at a chosen event. In the changed situation, Yes, in curvilinear or accelerated coordinates.</p>"
+  "why": "<p>On a flat spatial plane, polar coordinates give <span class=\"fl-inline\">\\Gamma^r_{\\theta\\theta}=-r</span> even away from the coordinate origin. The basis directions vary with position. In Cartesian coordinates the symbol vanishes, while the Riemann tensor is zero in both descriptions.</p>"
  },
  "MCQ-44": {
   "answer": "A",

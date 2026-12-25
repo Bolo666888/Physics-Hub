@@ -105,29 +105,32 @@ Feynman.add('2-42', 'practice', {
     "Distance along a spacelike curve divided by any speed.",
     "A photon's rest-frame time.",
     "Time measured by a clock along its timelike worldline."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>What is the flat-spacetime interval with signature <i>+---</i>?</p>",
+   "prompt": "<p>What is the flat-spacetime interval in Cartesian inertial coordinates with signature <span class=\"fl-inline\">(+---)</span>?</p>",
    "choices": [
-    "<i>ds<sup>2</sup>=c<sup>2</sup>dt<sup>2</sup>-d</i> <b><i>x</i></b> <i><sup>2</sup></i>.",
-    "<i>ds<sup>2</sup>=c<sup>2</sup>dt<sup>2</sup>+d</i> <b><i>x</i></b> <i><sup>2</sup></i>.",
-    "<i>ds=dt+d</i> <b><i>x</i></b>.",
-    "<i>ds<sup>2</sup>=0</i> for all paths."
-   ]
+    "<span class=\"fl-inline\">ds^2=c^2dt^2-d\\mathbf x^2</span>.",
+    "<span class=\"fl-inline\">ds^2=c^2dt^2+d\\mathbf x^2</span>.",
+    "<span class=\"fl-inline\">ds^2=-c^2dt^2+d\\mathbf x^2</span>.",
+    "<span class=\"fl-inline\">ds^2=0</span> for every path."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>What interval does light follow?</p>",
+   "prompt": "<p>What is the spacetime interval along an infinitesimal segment of a light ray in vacuum?</p>",
    "choices": [
     "Timelike with maximal positive proper time.",
-    "Null, with <i>ds<sup>2</sup>=0</i>.",
+    "Null, with <span class=\"fl-inline\">ds^2=0</span>.",
     "Spacelike only.",
     "No spacetime path."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -136,20 +139,22 @@ Feynman.add('2-42', 'practice', {
    "choices": [
     "Yes, every varying component is curvature.",
     "Only if pressure is zero.",
-    "No; curvilinear or accelerating coordinates can vary even in flat spacetime.",
+    "No. Curvilinear coordinates can give variable metric components in flat space-time.",
     "Metrics are never coordinate dependent."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What does the equivalence principle establish?</p>",
+   "prompt": "<p>What local statement about a freely falling laboratory follows from the Einstein equivalence principle?</p>",
    "choices": [
     "Every gravitational field is globally removable.",
     "A sufficiently small freely falling laboratory is locally inertial.",
     "Supported observers have zero proper acceleration.",
     "Tidal forces vanish over any region."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-14",
@@ -160,51 +165,56 @@ Feynman.add('2-42', 'practice', {
     "Zero proper acceleration.",
     "Infinite acceleration.",
     "The coordinate speed."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>Which clock runs faster in a weak static field?</p>",
+   "prompt": "<p>Two identical clocks are held stationary at different potentials in a weak static field. Which clock accumulates more proper time per common coordinate interval?</p>",
    "choices": [
     "The lower clock.",
     "They must be identical in every separated comparison.",
-    "The moving photon clock.",
+    "The one with the heavier case.",
     "The clock held at higher gravitational potential."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>How is light sent upward in a static gravitational field observed?</p>",
+   "prompt": "<p>A stationary source near Earth emits light vertically upward to a stationary receiver at larger gravitational potential. How does the received frequency compare with the source frequency?</p>",
    "choices": [
     "Blueshifted.",
     "Unchanged in every comparison.",
     "Redshifted by the higher receiver.",
     "Stopped."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>What can be transformed away at one event in a freely falling frame?</p>",
+   "prompt": "<p>In a curved spacetime, which geometrical quantities can be made locally Minkowskian or zero at one event by a suitable freely falling coordinate choice?</p>",
    "choices": [
     "The Riemann tensor if it is nonzero.",
     "All tidal effects over a continent.",
     "Stress-energy itself.",
     "Connection coefficients, with the metric locally Minkowskian to first order."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>Are Christoffel symbols tensors?</p>",
+   "prompt": "<p>Do the Christoffel symbols of the Levi-Civita connection transform as components of a tensor?</p>",
    "choices": [
     "Yes, because they have three indices.",
     "Only in flat space.",
     "They are stress-energy.",
-    "No."
-   ]
+    "No. Their coordinate transformation contains an extra derivative term."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-19",
@@ -382,112 +392,122 @@ Feynman.add('2-42', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>Can two reunited clocks have different proper times?</p>",
+   "prompt": "<p>Two identical ideal clocks separate and later meet again at the same event. Can their elapsed proper times differ?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "Yes, if their worldlines differ.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No. The shared endpoints determine all elapsed proper times.",
+    "Only if the clocks are made of different materials.",
+    "Yes. Different worldlines can accumulate different proper times.",
+    "Yes, even if they remain together with identical motion throughout."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>For a clock at rest, what is <i>dτ</i>?</p>",
+   "prompt": "<p>A clock is at rest in an inertial Cartesian frame in flat spacetime with standard synchronized coordinate time <span class=\"fl-inline\">t</span>. How much proper time elapses during a positive interval <span class=\"fl-inline\">dt</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "<i>dt</i>."
-   ]
+    "<span class=\"fl-inline\">d\\tau=0</span>.",
+    "<span class=\"fl-inline\">d\\tau=c\\,dt</span>.",
+    "<span class=\"fl-inline\">d\\tau=dt/c</span>.",
+    "<span class=\"fl-inline\">d\\tau=dt</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>What is proper time along a light ray?</p>",
+   "prompt": "<p>What is the invariant proper-time length of a null light path?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The coordinate flight time in every inertial frame.",
     "Zero.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The spatial distance divided by <span class=\"fl-inline\">c</span> in a unique photon rest frame.",
+    "A negative proper time equal to the emission time."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What tensor tests genuine spacetime curvature?</p>",
+   "prompt": "<p>Which tensor, when zero throughout a smooth region, directly establishes local flatness of spacetime there?</p>",
    "choices": [
     "The Riemann tensor.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The Ricci tensor alone in four dimensions.",
+    "The stress-energy tensor alone.",
+    "The metric tensor itself."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>What prevents a global removal?</p>",
+   "prompt": "<p>What can prevent a single freely falling coordinate system from removing gravitational effects throughout an extended region?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The choice of metres instead of kilometres.",
+    "A constant offset in the Newtonian potential.",
     "Tidal variation encoded by curvature.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The use of two identical clocks."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What does one read while resting on the ground?</p>",
+   "prompt": "<p>What does an accelerometer resting on the ground near Earth read, ignoring rotation and local disturbances?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Zero, because its height is constant.",
+    "A downward proper acceleration of <span class=\"fl-inline\">g</span> caused by free fall.",
     "A nonzero upward support acceleration.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "An acceleration equal to the time derivative of the local value of <span class=\"fl-inline\">g</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>Raise a clock by <i>H</i> near Earth. What fractional rate change occurs?</p>",
+   "prompt": "<p>A clock is raised by a small height <span class=\"fl-inline\">H</span> near Earth and then held fixed relative to a lower clock. What is its leading fractional rate change for approximately uniform <span class=\"fl-inline\">g</span>?</p>",
    "choices": [
-    "Approximately <i>gH/c<sup>2</sup></i>, faster.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">+gH/c^2</span>, a faster rate.",
+    "<span class=\"fl-inline\">-gH/c^2</span>, a slower rate.",
+    "<span class=\"fl-inline\">+2gH/c^2</span>, a faster rate.",
+    "Zero for every stationary clock."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Send light downward. What is observed?</p>",
+   "prompt": "<p>A stationary upper source instead sends the same local frequency downward to a stationary receiver at lower potential. What shift does the receiver measure?</p>",
    "choices": [
     "A blueshift.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A redshift of the same sign as upward propagation.",
+    "No shift, because neither endpoint moves relative to Earth.",
+    "A zero frequency, because light has zero proper time."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What remains as a second-order obstruction?</p>",
+   "prompt": "<p>In freely falling coordinates with the metric and its first derivatives fixed to their flat values at one event, what invariant can still appear in the quadratic corrections to the metric?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "An arbitrary change of coordinate labels.",
     "Curvature.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A constant shift in the chosen time origin.",
+    "A nonzero value of the connection required at the origin in every coordinate system."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Can nonzero Christoffel symbols occur in flat spacetime?</p>",
+   "prompt": "<p>Can a Christoffel symbol be nonzero in flat spacetime?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "No. Any nonzero symbol proves tidal curvature.",
+    "Yes, but only if the Ricci tensor is nonzero.",
     "Yes, in curvilinear or accelerated coordinates.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No, since all coordinate bases have constant directions."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
