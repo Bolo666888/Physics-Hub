@@ -121,7 +121,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Notes have fundamentals <i>300</i> and <i>450 Hz</i>. Identify the lowest shared harmonic frequency.</p><p><b>Solution.</b> The ratio is <i>3:2</i>. The third harmonic of <i>300 Hz</i> and second harmonic of <i>450 Hz</i> are both</p><span class=\"fl-display\">900\\ \\mathrm{Hz}</span>",
+    "body": "<p><b>Problem.</b> Notes have fundamentals <i>300</i> and <i>450 Hz</i>. Identify the lowest shared harmonic frequency.</p><p><b>Solution.</b> Seek the smallest positive integers <span class=\"fl-inline\">m,n</span> such that <span class=\"fl-inline\">300m=450n</span>. Dividing by <span class=\"fl-inline\">150</span> gives <span class=\"fl-inline\">2m=3n</span>, whose smallest solution is <span class=\"fl-inline\">m=3</span>, <span class=\"fl-inline\">n=2</span>. The lower tone’s third harmonic and the higher tone’s second harmonic therefore meet at</p><span class=\"fl-display\">900\\ \\mathrm{Hz}</span><p>The two fundamentals are different, yet these two partials complete the same number of cycles in any fixed time interval.</p>",
     "heading": "Worked Example 8 - Shared harmonics",
     "kind": "example"
    },
@@ -136,7 +136,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Starting from <i>440 Hz</i>, find the frequency seven semitones higher.</p><p><b>Solution.</b></p><span class=\"fl-display\">f=440\\cdot2^{7/12}=659.3\\ \\mathrm{Hz}</span><p>The just fifth would be <i>660 Hz</i>, a small but measurable difference.</p>",
+    "body": "<p><b>Problem.</b> Starting from <i>440 Hz</i>, find the frequency seven semitones higher.</p><p><b>Solution.</b> In equal temperament the same frequency ratio <span class=\"fl-inline\">r</span> is used at each semitone. Twelve steps double frequency, so <span class=\"fl-inline\">r^{12}=2</span> and seven steps multiply the original frequency by <span class=\"fl-inline\">2^{7/12}</span>.</p><span class=\"fl-display\">f=440\\cdot2^{7/12}=659.3\\ \\mathrm{Hz}</span><p>The just fifth would be <span class=\"fl-inline\">(3/2)(440)=660\\,\\mathrm{Hz}</span>. The equal-tempered result is lower by about <span class=\"fl-inline\">0.7\\,\\mathrm{Hz}</span>.</p>",
     "heading": "Worked Example 10 - Equal-tempered note",
     "kind": "example"
    },
@@ -153,12 +153,12 @@ Feynman.add('1-50', 'lessons', [
   "page": 13,
   "groups": [
    {
-    "body": "<p>Over one period, distinct integer harmonics are orthogonal:</p><span class=\"fl-display\">\\int_0^T\\sin (n\\omega_0  t)\\cos (m\\omega_0  t)\\,dt=0</span><span class=\"fl-display\">\\int_0^T\\cos (n\\omega_0  t)\\cos (m\\omega_0  t)\\,dt=\\begin{cases}0&amp;n\\ne m\\\\T/2&amp;n=m&gt;0\\\\T&amp;n=m=0\\end{cases}</span><p>and the same rule holds for sine-sine products. Every nonzero sine or cosine also averages to zero over the period.</p><p>Therefore</p><span class=\"fl-display\">a_0=\\frac1T\\int_0^Tf(t)\\,dt</span><span class=\"fl-display\">a_n=\\frac2T\\int_0^Tf(t)\\cos (n\\omega_0  t)\\,dt</span><span class=\"fl-display\">b_n=\\frac2T\\int_0^Tf(t)\\sin (n\\omega_0  t)\\,dt</span><p>Multiplication by one harmonic and averaging removes every other harmonic, like a matched filter.</p>",
-    "heading": "Orthogonality as a frequency sieve",
+    "body": "<p>Over a period <span class=\"fl-inline\">T</span> let <span class=\"fl-inline\">\\omega_0=2\\pi/T</span> and take nonnegative integer indices. Products of different harmonics average to zero. You can see why by writing each product as a sum at the difference and sum frequencies. Each nonconstant term completes a whole number of cycles.</p><span class=\"fl-display\">\\int_0^T\\sin (n\\omega_0  t)\\cos (m\\omega_0  t)\\,dt=0</span><span class=\"fl-display\">\\int_0^T\\cos (n\\omega_0  t)\\cos (m\\omega_0  t)\\,dt=\\begin{cases}0&amp;n\\ne m\\\\T/2&amp;n=m&gt;0\\\\T&amp;n=m=0\\end{cases}</span><p>For two sines with positive indices the integral is also zero for unequal indices and <span class=\"fl-inline\">T/2</span> for equal ones. At index zero, however, <span class=\"fl-inline\">\\sin(0t)=0</span> while <span class=\"fl-inline\">\\cos(0t)=1</span>. Only the cosine supplies a constant term. The integral of its square is <span class=\"fl-inline\">T</span>, twice the value for a nonzero harmonic.</p><p>Divide each projection by the integral of the squared basis function. This gives the mean <span class=\"fl-inline\">a_0</span> and, for <span class=\"fl-inline\">n\\ge1</span>, the cosine and sine coefficients.</p><span class=\"fl-display\">a_0=\\frac1T\\int_0^Tf(t)\\,dt</span><span class=\"fl-display\">a_n=\\frac2T\\int_0^Tf(t)\\cos (n\\omega_0  t)\\,dt</span><span class=\"fl-display\">b_n=\\frac2T\\int_0^Tf(t)\\sin (n\\omega_0  t)\\,dt</span><p>Multiplication by one harmonic and averaging removes every other harmonic, like a matched filter.</p>",
+    "heading": "How a projection selects one frequency",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Use integrals conceptually to recover coefficients of <i>f=5-2cos3ω<sub>0</sub>t+7sin4ω<sub>0</sub>t</i>.</p><p><b>Solution.</b> The average gives <i>a<sub>0</sub>=5</i>. Cosine projection at <i>n=3</i> gives <i>a<sub>3</sub>=-2</i>; all other cosine projections vanish. Sine projection at <i>n=4</i> gives <i>b<sub>4</sub>=7</i>; all other sine projections vanish.</p>",
+    "body": "<p><b>Problem.</b> Use integrals conceptually to recover coefficients of <i>f=5-2cos3ω<sub>0</sub>t+7sin4ω<sub>0</sub>t</i>.</p><p><b>Solution.</b> The periodic sine and cosine average to zero, leaving <span class=\"fl-inline\">a_0=5</span>. To extract the third cosine coefficient, multiply by <span class=\"fl-inline\">\\cos(3\\omega_0t)</span> and integrate over one period. Only the squared cosine term survives.</p><span class=\"fl-display\">a_3=\\frac2T(-2)\\frac T2=-2.</span><p>Projecting onto <span class=\"fl-inline\">\\sin(4\\omega_0t)</span> in the same way gives <span class=\"fl-inline\">b_4=(2/T)7(T/2)=7</span>. Every other positive-index projection vanishes by orthogonality.</p>",
     "heading": "Worked Example 11 - Coefficients already in series form",
     "kind": "example"
    },
@@ -168,7 +168,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> During a period, <i>f=3</i> for the first quarter and <i>f=-1</i> for the remaining three quarters. Find <i>a<sub>0</sub></i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">a_0=\\frac1T\\left[3\\left(\\frac T4\\right)-1\\left(\\frac{3T}4\\right)\\right]=0</span><p>The signal is zero mean despite unequal durations because the signed areas cancel.</p>",
+    "body": "<p><b>Problem.</b> During a period, <i>f=3</i> for the first quarter and <i>f=-1</i> for the remaining three quarters. Find <i>a<sub>0</sub></i>.</p><p><b>Solution.</b> Here <span class=\"fl-inline\">a_0</span> is the mean over one period. Split the integral at the level change. The first interval contributes a signed area of <span class=\"fl-inline\">3T/4</span> and the second contributes <span class=\"fl-inline\">(-1)(3T/4)</span>. Divide their sum by <span class=\"fl-inline\">T</span>.</p><span class=\"fl-display\">a_0=\\frac1T\\left[3\\left(\\frac T4\\right)-1\\left(\\frac{3T}4\\right)\\right]=0</span><p>The shorter interval has three times the magnitude of the longer one. Averaging only the two levels would ignore these different durations.</p>",
     "heading": "Worked Example 12 - Mean of a two-level signal",
     "kind": "example"
    },
@@ -178,7 +178,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A harmonic is <i>6cos2ω<sub>0</sub>t-8sin2ω<sub>0</sub>t</i>. Find <i>c<sub>2</sub></i> and <i>c<sub>-2</sub></i> in the two-sided convention.</p><p><b>Solution.</b></p><span class=\"fl-display\">c_2=\\frac{6-i(-8)}2=3+4i,\\quad  c_{-2}=3-4i</span><p>Their conjugate symmetry guarantees a real reconstructed waveform.</p>",
+    "body": "<p><b>Problem.</b> A harmonic is <span class=\"fl-inline\">6\\cos(2\\omega_0 t)-8\\sin(2\\omega_0 t)</span>. Find <span class=\"fl-inline\">c_2</span> and <span class=\"fl-inline\">c_{-2}</span> using the basis <span class=\"fl-inline\">e^{in\\omega_0 t}</span>.</p><p><b>Solution.</b> Expanding the cosine as a sum of exponentials assigns half its coefficient to each frequency. The sine contributes opposite imaginary parts. At positive index <span class=\"fl-inline\">n</span>, <span class=\"fl-inline\">c_n=(a_n-i b_n)/2</span>. Here <span class=\"fl-inline\">a_2=6</span> and <span class=\"fl-inline\">b_2=-8</span>.</p><span class=\"fl-display\">c_2=\\frac{6-i(-8)}2=3+4i,\\quad  c_{-2}=3-4i</span><p>The two coefficients are conjugates, as required for a real signal. Each has magnitude five, so the pair reconstructs a sinusoid of amplitude ten.</p>",
     "heading": "Worked Example 13 - Real-to-complex conversion",
     "kind": "example"
    },
@@ -207,6 +207,12 @@ Feynman.add('1-50', 'lessons', [
     "body": "<p><b>Problem.</b> The square wave jumps from <i>-1</i> to <i>+1</i> at <i>t=0</i>. What value does its Fourier series take there?</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{-1+1}2=0</span><p>Indeed every sine term vanishes at <i>t=0</i>.</p>",
     "heading": "Worked Example 15 - Midpoint at a jump",
     "kind": "example"
+   },
+   {
+    "kind": "check",
+    "heading": "The missing zero-frequency sine",
+    "body": "<p>A constant signal has value <span class=\"fl-inline\">3</span> for an entire period. Why is its constant coefficient <span class=\"fl-inline\">3</span> instead of <span class=\"fl-inline\">6</span>, and why is there no separate zero-frequency sine coefficient?</p>",
+    "answer": "<p>The constant basis function is <span class=\"fl-inline\">\\cos 0=1</span>, whose square integrates to <span class=\"fl-inline\">T</span>. Divide the integral <span class=\"fl-inline\">3T</span> by <span class=\"fl-inline\">T</span> to recover <span class=\"fl-inline\">3</span>. The factor <span class=\"fl-inline\">2/T</span> belongs to nonzero harmonics. At zero frequency the sine is identically zero, so multiplying it by any coefficient adds nothing.</p>"
    }
   ]
  },
