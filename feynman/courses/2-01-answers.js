@@ -2,42 +2,82 @@ Feynman.add('2-01', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Add the charges with their signs. For singly charged constituents, <span class=\"fl-inline\">Q=(N_+-N_-)e</span>. At a distance the leading field depends on this difference, which can be tiny while the attractions and repulsions between nearby constituents remain large.</p>"
+  "why": "<p>Add the charges with their signs. For singly charged constituents, <span class=\"fl-inline\">Q=(N_+-N_-)e</span>. At a distance the leading field depends on this difference, which can be tiny while the attractions and repulsions between nearby constituents remain large.</p>",
+  "other": {
+   "A": "<p>Each constituent still interacts with its neighbors. Cancellation reduces the leading field at large distances.</p>",
+   "C": "<p>A proton and an electron together contribute zero net charge even though the particle count increases by two.</p>",
+   "D": "<p>The outcome depends on the masses, residual charges and their distribution. Even a tiny fractional imbalance can give a sizable electric force.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Removing each electron raises the grain’s charge by <span class=\"fl-inline\">e</span>. If it loses three, for example, the residual charge is <span class=\"fl-inline\">+3e</span>. The much larger positive and negative populations still interact inside the grain. They did so even before it lost electrons.</p>"
+  "why": "<p>Removing each electron raises the grain’s charge by <span class=\"fl-inline\">e</span>. If it loses three, for example, the residual charge is <span class=\"fl-inline\">+3e</span>. The much larger positive and negative populations still interact inside the grain. They did so even before it lost electrons.</p>",
+  "other": {
+   "B": "<p>Taking away a negative charge increases the grain's charge. The remaining protons now outnumber its electrons.</p>",
+   "C": "<p>Electrons left in the grain still cancel an equal number of proton charges. Only the unmatched excess contributes to the total.</p>",
+   "D": "<p>Electrical binding already operated in the neutral grain before any electrons were lost.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 5,
-  "why": "<p>In Coulomb’s law <span class=\"fl-inline\">|\\mathbf F|=k|q_1q_2|/r^2</span>, the separation sets the magnitude through the denominator. The charge signs decide whether the force points toward or away from the other particle. Accelerating sources require the time-dependent field laws.</p>"
+  "why": "<p>In Coulomb’s law <span class=\"fl-inline\">|\\mathbf F|=k|q_1q_2|/r^2</span>, the separation sets the magnitude through the denominator. The charge signs decide whether the force points toward or away from the other particle. Accelerating sources require the time-dependent field laws.</p>",
+  "other": {
+   "B": "<p>The potential of a point source varies as <span class=\"fl-inline\">1/r</span>. Differentiating it to obtain the field introduces a second inverse power of distance.</p>",
+   "C": "<p>Equal signs make <span class=\"fl-inline\">q_1q_2</span> positive and the force repulsive. Attraction occurs for opposite signs.</p>",
+   "D": "<p>A changing source can produce time-dependent fields that propagate at finite speed. An instantaneous force based only on separation omits those effects.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Keep both charges fixed and divide the two force magnitudes. The numerator cancels, leaving <span class=\"fl-inline\">F(3r)/F(r)=r^2/(3r)^2=1/9</span>. A factor of one third would apply to the point-charge <b>potential</b> at the greater distance.</p>"
+  "why": "<p>Keep both charges fixed and divide the two force magnitudes. The numerator cancels, leaving <span class=\"fl-inline\">F(3r)/F(r)=r^2/(3r)^2=1/9</span>. A factor of one third would apply to the point-charge <b>potential</b> at the greater distance.</p>",
+  "other": {
+   "A": "<p>Dividing by three would follow a <span class=\"fl-inline\">1/r</span> law. Here the separation is squared in the denominator.</p>",
+   "C": "<p>Increasing the separation weakens the force. A factor of three in the numerator would predict growth.</p>",
+   "D": "<p>The charges are unchanged, but tripling the radius multiplies the denominator by nine.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 6,
-  "why": "<p>For each source, find its field vector at the same observation point. Add the <span class=\"fl-inline\">x</span> components, then the <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> components. Only after the vector sum is known do you need a test charge to turn the field into an electric force.</p>"
+  "why": "<p>For each source, find its field vector at the same observation point. Add the <span class=\"fl-inline\">x</span> components, then the <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> components. Only after the vector sum is known do you need a test charge to turn the field into an electric force.</p>",
+  "other": {
+   "B": "<p>Equal fields from opposite directions can cancel exactly. Adding their magnitudes would give twice the magnitude of either one.</p>",
+   "C": "<p>A product of three fields has units <span class=\"fl-inline\">(\\mathrm{N/C})^3</span> and cannot be the total electric field.</p>",
+   "D": "<p>A negative probe reverses the direction of its force relative to the field. The fields produced by the sources are unchanged.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Suppose the two fields along <span class=\"fl-inline\">x</span> are <span class=\"fl-inline\">+8</span> and <span class=\"fl-inline\">-5</span> newtons per coulomb. Their sum is <span class=\"fl-inline\">+3\\,\\mathrm{N/C}</span>. Adding their magnitudes gives 13 and loses the partial cancellation. A magnitude is nonnegative, but components carry signs.</p>"
+  "why": "<p>Suppose the two fields along <span class=\"fl-inline\">x</span> are <span class=\"fl-inline\">+8</span> and <span class=\"fl-inline\">-5</span> newtons per coulomb. Their sum is <span class=\"fl-inline\">+3\\,\\mathrm{N/C}</span>. Adding their magnitudes gives 13 and loses the partial cancellation. A magnitude is nonnegative, but components carry signs.</p>",
+  "other": {
+   "A": "<p>Multiplication gives the wrong units. Doubling one source field must double only its contribution to the sum.</p>",
+   "B": "<p>A weaker field can reinforce, partly cancel or turn the stronger field depending on its direction.</p>",
+   "D": "<p>Subtraction of magnitudes describes opposing fields. Perpendicular fields of magnitudes 3 and 4 give magnitude 5, for instance.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 8,
-  "why": "<p>A small stationary probe measures <span class=\"fl-inline\">\\mathbf E</span> through the ratio <span class=\"fl-inline\">\\mathbf F/q</span>. Reversing the charge reverses the force and leaves this ratio fixed. A large probe could redistribute the source charges, which is why the definition takes a weak-probe limit.</p>"
+  "why": "<p>A small stationary probe measures <span class=\"fl-inline\">\\mathbf E</span> through the ratio <span class=\"fl-inline\">\\mathbf F/q</span>. Reversing the charge reverses the force and leaves this ratio fixed. A large probe could redistribute the source charges, which is why the definition takes a weak-probe limit.</p>",
+  "other": {
+   "A": "<p>The source field is present before the probe arrives. Changing the sign of a test charge flips the measured force.</p>",
+   "C": "<p>Removing the probe removes the force on that probe. The fixed sources still determine a field at its former location.</p>",
+   "D": "<p>A large probe may redistribute source charges. The test-charge limit minimizes that disturbance.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "B",
   "page": 8,
-  "why": "<p>At the same location the force changes from <span class=\"fl-inline\">q\\mathbf E</span> to <span class=\"fl-inline\">-q\\mathbf E</span>. The probe charge in the denominator changes sign too, so both probes give the same field. The comparison assumes negligible disturbance of the fixed sources.</p>"
+  "why": "<p>At the same location the force changes from <span class=\"fl-inline\">q\\mathbf E</span> to <span class=\"fl-inline\">-q\\mathbf E</span>. The probe charge in the denominator changes sign too, so both probes give the same field. The comparison assumes negligible disturbance of the fixed sources.</p>",
+  "other": {
+   "A": "<p>Reversing both would leave the product <span class=\"fl-inline\">q\\mathbf E</span> unchanged, contrary to the force law for a fixed source field.</p>",
+   "C": "<p>A reversal of <span class=\"fl-inline\">\\mathbf E</span> together with a reversal of <span class=\"fl-inline\">q</span> would explain an unchanged force, but nothing has switched the sources.</p>",
+   "D": "<p>A negative charge still experiences a force wherever <span class=\"fl-inline\">\\mathbf E\\ne0</span>. Its magnitude remains <span class=\"fl-inline\">|q|\\,|\\mathbf E|</span>.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",
