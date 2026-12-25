@@ -632,25 +632,29 @@ Feynman.add('1-50', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Symmetry forecast",
-   "prompt": "<p>A periodic waveform has period <i>T</i>, is odd about <i>t=0</i>, and satisfies <i>f(t+T/2)=-f(t)</i>. It is piecewise smooth.</p><p><b>(a) (3 points)</b> Use parity to determine which coefficient families vanish.</p><p><b>(b) (3 points)</b> Use half-wave antisymmetry to determine which indices vanish.</p><p><b>(c) (3 points)</b> Write the most general surviving real Fourier series.</p><p><b>(d) (3 points)</b> Explain why these selection rules do not determine the numerical coefficient values.</p>"
+   "prompt": "<p>A piecewise smooth periodic waveform has period <span class=\"fl-inline\">T</span>, is odd about <span class=\"fl-inline\">t=0</span> and satisfies <span class=\"fl-inline\">f(t+T/2)=-f(t)</span>.</p><p><b>(a) (3 points)</b> Use parity to determine which coefficient families vanish.</p><p><b>(b) (3 points)</b> Use half-wave antisymmetry to determine which indices vanish.</p><p><b>(c) (3 points)</b> Write the most general surviving real Fourier series.</p><p><b>(d) (3 points)</b> Explain why these selection rules do not determine the numerical coefficient values.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Time shift and coefficient rotation",
-   "prompt": "<p>Start with <i>f(t)=4cosω<sub>0</sub>t+3sin2ω<sub>0</sub>t</i>. Define <i>g(t)=f(t-T/4)</i>.</p><p><b>(a) (3 points)</b> Find <i>g(t)</i> explicitly.</p><p><b>(b) (3 points)</b> List the nonzero real coefficients of <i>g</i>.</p><p><b>(c) (3 points)</b> Compare harmonic amplitudes and mean squares of <i>f</i> and <i>g</i>.</p><p><b>(d) (3 points)</b> Generalize the phase change for harmonic <i>n</i> under delay <i>t<sub>0</sub></i>.</p>"
+   "prompt": "<p>Start with <span class=\"fl-inline\">f(t)=4\\cos(\\omega_0t)+3\\sin(2\\omega_0t)</span> and <span class=\"fl-inline\">\\omega_0=2\\pi/T</span>. Define <span class=\"fl-inline\">g(t)=f(t-T/4)</span>.</p><p><b>(a) (3 points)</b> Find <i>g(t)</i> explicitly.</p><p><b>(b) (3 points)</b> List the nonzero real coefficients of <i>g</i>.</p><p><b>(c) (3 points)</b> Compare harmonic amplitudes and mean squares of <i>f</i> and <i>g</i>.</p><p><b>(d) (3 points)</b> Generalize the phase change for harmonic <i>n</i> under delay <i>t<sub>0</sub></i>.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Comparing timbre spectra",
-   "prompt": "<p>Instrument A has normalized amplitudes <i>A<sub>1</sub>:A<sub>2</sub>:A<sub>3</sub>:A<sub>4</sub>=1:0.60:0.30:0.10</i>. Instrument B has <i>1:0.10:0.55:0.05</i>. They play the same <i>220 Hz</i> note at equal RMS level.</p><p><b>(a) (3 points)</b> List the four spectral frequencies for each instrument.</p><p><b>(b) (3 points)</b> Explain why their pitches may agree while their steady timbres differ.</p><p><b>(c) (3 points)</b> State what equal RMS does and does not imply.</p><p><b>(d) (3 points)</b> Design a controlled recording comparison.</p>"
+   "prompt": "<p>Instrument A has normalized amplitudes <i>A<sub>1</sub>:A<sub>2</sub>:A<sub>3</sub>:A<sub>4</sub>=1:0.60:0.30:0.10</i>. Instrument B has <i>1:0.10:0.55:0.05</i>. They play the same <i>220 Hz</i> note at equal RMS level.</p><p><b>(a) (3 points)</b> List the four spectral frequencies for each instrument.</p><p><b>(b) (3 points)</b> Explain why their pitches may agree while their steady timbres differ.</p><p><b>(c) (3 points)</b> State what equal RMS does and does not imply.</p><p><b>(d) (3 points)</b> Design a controlled recording comparison.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Harmonic coincidence and detuning",
-   "prompt": "<p>A lower note is <i>300 Hz</i>. Compare an upper just fifth at <i>450 Hz</i> with a slightly detuned upper note at <i>452 Hz</i>.</p><p><b>(a) (3 points)</b> Find the first low-order coincidence for the just fifth.</p><p><b>(b) (3 points)</b> Find the nearby pair and beat rate for the detuned case.</p><p><b>(c) (3 points)</b> Explain how harmonic amplitudes affect whether the beating matters.</p><p><b>(d) (3 points)</b> Give two qualifications to a simple-ratio theory of consonance.</p>"
+   "prompt": "<p>A lower note is <i>300 Hz</i>. Compare an upper just fifth at <i>450 Hz</i> with a slightly detuned upper note at <i>452 Hz</i>.</p><p><b>(a) (3 points)</b> Find the first low-order coincidence for the just fifth.</p><p><b>(b) (3 points)</b> Find the nearby pair and beat rate for the detuned case.</p><p><b>(c) (3 points)</b> Explain how harmonic amplitudes affect whether the beating matters.</p><p><b>(d) (3 points)</b> Give two qualifications to a simple-ratio theory of consonance.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
