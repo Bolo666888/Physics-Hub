@@ -435,90 +435,98 @@ Feynman.add('2-21', 'practice', {
   {
    "id": "MCQ-37",
    "page": 15,
-   "prompt": "<p>Which statement best captures the retarded-time jacobian?</p>",
+   "prompt": "<p>At fixed retarded distance <span class=\"fl-inline\">R</span>, what factor multiplies <span class=\"fl-inline\">q/(4\\pi\\epsilon_0 R)</span> in the scalar potential of a subluminal moving point charge?</p>",
    "choices": [
-    "The correction is a Lorentz gamma factor and depends only on speed, never on viewing direction.",
-    "The point-source potential is enhanced or reduced by the inverse of one minus the retarded velocity component toward the observer divided by c.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "<span class=\"fl-inline\">1-\\mathbf n\\cdot\\boldsymbol\\beta</span>",
+    "<span class=\"fl-inline\">1/(1-\\mathbf n\\cdot\\boldsymbol\\beta)</span>",
+    "<span class=\"fl-inline\">1/\\sqrt{1-\\beta^2}</span>",
+    "<span class=\"fl-inline\">1/(1+\\beta)</span> in every direction"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 15,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about the retarded-time jacobian?</p>",
+   "prompt": "<p>A charge has speed <span class=\"fl-inline\">0.8c</span>. In order of direct approach, transverse motion and direct recession, what are the values of <span class=\"fl-inline\">\\kappa=dt/dt_r</span>?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "For transverse motion set the dot product to zero; for direct approach verify that kappa decreases but remains positive for subluminal speed.",
-    "Ignore the restriction that all quantities are evaluated at the retarded event, and the factor becomes strongly angle dependent at relativistic speed.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">1.8,\\ 1,\\ 0.2</span>",
+    "<span class=\"fl-inline\">0.2,\\ 1,\\ 1.8</span>",
+    "<span class=\"fl-inline\">5,\\ 1,\\ 5/9</span>",
+    "<span class=\"fl-inline\">0.6,\\ 0.6,\\ 0.6</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 15,
-   "prompt": "<p>Which statement best captures liénard-wiechert scalar potential?</p>",
+   "prompt": "<p>Which pair of quantities belongs in the denominator of the retarded Liénard–Wiechert scalar potential, apart from <span class=\"fl-inline\">4\\pi\\epsilon_0</span>?</p>",
    "choices": [
-    "The exact potential is simply q divided by present distance because charge is invariant.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior.",
-    "The scalar potential is Coulomb-like at the retarded distance multiplied by the inverse retarded-time Jacobian."
-   ]
+    "Present distance alone",
+    "Retarded distance times the present Lorentz factor",
+    "Retarded distance divided by the emission-time factor <span class=\"fl-inline\">\\kappa</span>",
+    "Retarded distance times <span class=\"fl-inline\">\\kappa=1-\\mathbf n\\cdot\\mathbf v(t_r)/c</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 15,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about liénard-wiechert scalar potential?</p>",
+   "prompt": "<p>Two identical positive charges are considered in separate experiments at equal retarded distance. One is at rest and the other approaches directly at <span class=\"fl-inline\">c/3</span>. What is the moving-to-static scalar potential ratio?</p>",
    "choices": [
-    "Set velocity to zero and recover the static Coulomb potential; check that direct approach reduces the denominator.",
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that the potential is gauge dependent, but together with the matching vector potential it yields gauge-invariant fields.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">3/2</span>",
+    "<span class=\"fl-inline\">2/3</span>",
+    "<span class=\"fl-inline\">3/4</span>",
+    "<span class=\"fl-inline\">1</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 16,
-   "prompt": "<p>Which statement best captures liénard-wiechert vector potential?</p>",
+   "prompt": "<p>In the retarded Lorenz gauge a point charge changes direction between emission and reception. What relation gives <span class=\"fl-inline\">\\mathbf A</span> at the detector from its scalar potential <span class=\"fl-inline\">\\phi</span>?</p>",
    "choices": [
-    "Vector potential uses the charge's present velocity while scalar potential uses its retarded position.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior.",
-    "At the retarded event, vector potential equals velocity times scalar potential divided by c squared."
-   ]
+    "<span class=\"fl-inline\">\\mathbf A=\\phi\\mathbf v(t)/c^2</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\phi\\mathbf v(t_r)/c</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\phi\\mathbf n/c</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\phi\\mathbf v(t_r)/c^2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 16,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about liénard-wiechert vector potential?</p>",
+   "prompt": "<p>A point charge is at rest for the entire experiment. With no added free field or gauge term, what is its retarded vector potential, and what are the SI units of <span class=\"fl-inline\">\\mathbf A</span> in general?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that velocity, distance, direction, and kappa must all be evaluated consistently at the same retarded event.",
-    "Check that vector potential vanishes in the rest frame and has the correct units of scalar potential divided by speed.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "Zero, in volts",
+    "<span class=\"fl-inline\">\\phi\\mathbf n/c</span>, in tesla meters",
+    "Zero, in volt seconds per meter",
+    "Zero, in tesla"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 16,
-   "prompt": "<p>Which statement best captures retarded geometry for uniform velocity?</p>",
+   "prompt": "<p>For a uniformly moving subluminal charge on the <span class=\"fl-inline\">x</span> axis, the squared light-cone equation gives two roots at an observation event away from the charge. Which criterion selects the retarded solution?</p>",
    "choices": [
-    "Both quadratic roots are equally physical because Maxwell equations are time reversible.",
-    "For constant velocity, the past-light-cone condition becomes a quadratic equation whose causal root determines the retarded event.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "Choose the root with <span class=\"fl-inline\">t_r&gt;t</span>",
+    "Require <span class=\"fl-inline\">t-t_r&gt;0</span> and the original positive-distance relation",
+    "Average the two roots by time-reversal symmetry",
+    "Always use the root closest to <span class=\"fl-inline\">t</span>, regardless of its sign of delay"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 16,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about retarded geometry for uniform velocity?</p>",
+   "prompt": "<p>Use light-seconds and seconds. A charge has <span class=\"fl-inline\">x_s(t)=t/2</span>, and an observer at <span class=\"fl-inline\">x=3</span> receives a signal at <span class=\"fl-inline\">t=0</span>. Which source time and distance satisfy the unsquared retarded condition?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Insert the chosen root and verify both that it is earlier than t and that the unsquared distance equation is satisfied.",
-    "Ignore the restriction that squaring can introduce an advanced or sign-inconsistent root, which must be rejected physically.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">t_r=2</span>, <span class=\"fl-inline\">R=2</span>",
+    "<span class=\"fl-inline\">t_r=-6</span>, <span class=\"fl-inline\">R=6</span>",
+    "<span class=\"fl-inline\">t_r=-3</span>, <span class=\"fl-inline\">R=3</span>",
+    "<span class=\"fl-inline\">t_r=-2</span>, <span class=\"fl-inline\">R=2</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",

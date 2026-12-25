@@ -362,81 +362,81 @@ Feynman.add('2-21', 'answers', {
  "MCQ-37": {
   "answer": "B",
   "page": 34,
-  "why": "<p>Define n from retarded source position to observer and beta as source velocity divided by c. Transforming the delta-like source through the implicit retardation condition supplies the factor one over kappa. Approach motion has positive n dot beta, reduces kappa, compresses arrival-time intervals, and increases the potential factor one over kappa. Recession has negative n dot beta, increases kappa, and decreases that factor. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\kappa=1-\\mathbf n\\cdot \\boldsymbol\\beta</span><p>For transverse motion set the dot product to zero; for direct approach verify that kappa decreases but remains positive for subluminal speed.</p>",
+  "why": "<p>Take <span class=\"fl-inline\">\\mathbf n</span> along the retarded line of sight and define <span class=\"fl-inline\">\\boldsymbol\\beta=\\mathbf v(t_r)/c</span>. A small change of emission time produces <span class=\"fl-inline\">dt=\\kappa\\,dt_r</span> with</p><span class=\"fl-display\">\\kappa=1-\\mathbf n\\cdot \\boldsymbol\\beta</span><p>Integration through a moving point source divides by this positive derivative. Compared with a stationary source at the same retarded distance the scalar potential is therefore multiplied by <span class=\"fl-inline\">1/\\kappa</span>.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>This is the arrival-time derivative. Resolving the source delta function requires its inverse.</p>",
+   "C": "<p>A speed-only factor cannot distinguish approaching and receding sources with equal speeds.</p>",
+   "D": "<p>This is the value for direct recession. Other sightlines give different projections of the velocity.</p>"
   }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 35,
-  "why": "<p>Approach motion has positive n dot beta, reduces kappa, compresses arrival-time intervals, and increases the potential factor one over kappa. Recession has negative n dot beta, increases kappa, and decreases that factor. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\kappa=1-\\mathbf n\\cdot \\boldsymbol\\beta</span><p>The point-source potential is enhanced or reduced by the inverse of one minus the retarded velocity component toward the observer divided by c.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\theta</span> be the angle between the retarded velocity and the direction to the detector. Substitution in</p><span class=\"fl-display\">\\kappa=1-\\mathbf n\\cdot \\boldsymbol\\beta</span><p>gives <span class=\"fl-inline\">\\kappa=1-\\beta\\cos\\theta</span>. At <span class=\"fl-inline\">0^\\circ,90^\\circ,180^\\circ</span> the values are <span class=\"fl-inline\">1-\\beta,1,1+\\beta</span>. Even the minimum is strictly positive for a subluminal charge, so the emission order is preserved.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>This uses a line-of-sight vector pointing back toward the charge without changing the sign in the formula.</p>",
+   "C": "<p>These are the reciprocals of the required values. They give the source interval per unit arrival interval.</p>",
+   "D": "<p>A reciprocal Lorentz factor is independent of direction. Travel times shorten on approach and lengthen on recession.</p>"
   }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 36,
-  "why": "<p>Insert a moving point charge into the retarded charge-density integral and perform the delta-function or slice calculation carefully. The denominator combines geometric distance with the motion-dependent kappa factor. Both where the charge was and how it was moving when its influence left determine the potential now. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\phi (\\mathbf r,t)=\\frac q{4\\pi\\epsilon_0[\\kappa R]_\\mathrm{ret}}</span><p>Set velocity to zero and recover the static Coulomb potential; check that direct approach reduces the denominator.</p>",
+  "why": "<p>For a point charge the spatial delta function is evaluated on a moving trajectory. The condition <span class=\"fl-inline\">t=t_r+R(t_r)/c</span> supplies the derivative <span class=\"fl-inline\">\\kappa=1-\\mathbf n\\cdot\\mathbf v(t_r)/c</span> in that integration. Consequently</p><span class=\"fl-display\">\\phi (\\mathbf r,t)=\\frac q{4\\pi\\epsilon_0[\\kappa R]_\\mathrm{ret}}</span><p>The distance, direction and velocity all refer to a single emission event. A present-distance substitution would mix distinct source events.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "C": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>Charge invariance leaves the numerator fixed. It does not allow an arbitrary present separation to replace the retarded geometry.</p>",
+   "B": "<p>The factor depends on the projected velocity at emission, while a present Lorentz factor depends only on the speed now.</p>",
+   "C": "<p>Dividing the distance by <span class=\"fl-inline\">\\kappa</span> reverses the physical effect. For approach, the potential at fixed retarded distance is enhanced.</p>"
   }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 36,
-  "why": "<p>Both where the charge was and how it was moving when its influence left determine the potential now. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\phi (\\mathbf r,t)=\\frac q{4\\pi\\epsilon_0[\\kappa R]_\\mathrm{ret}}</span><p>The scalar potential is Coulomb-like at the retarded distance multiplied by the inverse retarded-time Jacobian.</p>",
+  "why": "<p>Compare sources at the same retarded distance so that the <span class=\"fl-inline\">1/R</span> contribution cancels in a ratio. For a stationary charge <span class=\"fl-inline\">\\kappa=1</span> and the potential reduces to the Coulomb expression.</p><span class=\"fl-display\">\\phi (\\mathbf r,t)=\\frac q{4\\pi\\epsilon_0[\\kappa R]_\\mathrm{ret}}</span><p>Direct approach at <span class=\"fl-inline\">v=c/3</span> gives <span class=\"fl-inline\">\\kappa=1-1/3=2/3</span>. The ratio is <span class=\"fl-inline\">1/\\kappa=3/2</span>. A comparison at equal present distances would require recalculating <span class=\"fl-inline\">R</span>.</p>",
   "other": {
-   "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "B": "<p>This is the ratio of denominators. Potential is inversely proportional to that denominator.</p>",
+   "C": "<p>This corresponds to <span class=\"fl-inline\">1/(1+1/3)</span> for direct recession.</p>",
+   "D": "<p>The charges and emission distances agree, but their source-to-arrival time derivatives differ.</p>"
   }
  },
  "MCQ-41": {
   "answer": "D",
   "page": 37,
-  "why": "<p>The current density of a point charge is its velocity times charge density. Both retarded integrals acquire the same Jacobian and distance denominator, leaving a simple proportionality between potentials. Scalar and vector potentials form linked components of a relativistic potential structure rather than independent source responses. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\mathbf v_\\mathrm{ret}}{c^2}\\phi (\\mathbf r,t)=\\frac{q\\mathbf v_\\mathrm{ret}}{4\\pi\\epsilon_0c^2[\\kappa R]_\\mathrm{ret}}</span><p>Check that vector potential vanishes in the rest frame and has the correct units of scalar potential divided by speed.</p>",
+  "why": "<p>The point current is the charge density times velocity. In the two retarded integrals, the spatial delta function selects the same event and supplies the same factor <span class=\"fl-inline\">1/(\\kappa R)</span>. The vector kernel carries an additional <span class=\"fl-inline\">1/c^2</span>, giving</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\mathbf v_\\mathrm{ret}}{c^2}\\phi (\\mathbf r,t)=\\frac{q\\mathbf v_\\mathrm{ret}}{4\\pi\\epsilon_0c^2[\\kappa R]_\\mathrm{ret}}</span><p>For an accelerating charge the velocity at reception may differ substantially from the one selected in the integral.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "C": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>The current is sampled at the emission event. The present velocity generally belongs to a different source event.</p>",
+   "B": "<p>Multiplying by <span class=\"fl-inline\">\\mathbf v/c</span> leaves scalar-potential units. The vector potential has units of scalar potential divided by speed.</p>",
+   "C": "<p>The line of sight controls the Jacobian. The direction of the current supplies the vector in <span class=\"fl-inline\">\\mathbf A</span>.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 38,
-  "why": "<p>Scalar and vector potentials form linked components of a relativistic potential structure rather than independent source responses. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\mathbf v_\\mathrm{ret}}{c^2}\\phi (\\mathbf r,t)=\\frac{q\\mathbf v_\\mathrm{ret}}{4\\pi\\epsilon_0c^2[\\kappa R]_\\mathrm{ret}}</span><p>At the retarded event, vector potential equals velocity times scalar potential divided by c squared.</p>",
+  "why": "<p>For a charge at rest with no other sources, the current vanishes and so does its retarded vector potential. For nonzero velocity use</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\mathbf v_\\mathrm{ret}}{c^2}\\phi (\\mathbf r,t)=\\frac{q\\mathbf v_\\mathrm{ret}}{4\\pi\\epsilon_0c^2[\\kappa R]_\\mathrm{ret}}</span><p>Here <span class=\"fl-inline\">[\\phi]=\\mathrm V</span> and <span class=\"fl-inline\">[v/c^2]=\\mathrm{s/m}</span>. Thus <span class=\"fl-inline\">[\\mathbf A]=\\mathrm{V\\,s/m}=\\mathrm{T\\,m}</span> and its curl has magnetic-field units.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>The rest value is correct. A time derivative of <span class=\"fl-inline\">\\mathbf A</span> must be measured in volts per meter, so volts alone are insufficient.</p>",
+   "B": "<p>The units agree but this expression gives a nonzero vector potential for zero current, contrary to the specified construction.</p>",
+   "D": "<p>Tesla measures the curl of <span class=\"fl-inline\">\\mathbf A</span>. Taking a spatial derivative removes one length.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 39,
-  "why": "<p>Place the trajectory on the x axis and square the light-cone relation. Collecting terms in retarded time yields two algebraic roots; the earlier root is selected because the source event must lie on the observer's past light cone. Uniform motion makes the implicit causal geometry exactly solvable without discarding relativistic effects. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">c^2(t-t_r)^2=(x-vt_r)^2+y^2+z^2</span><p>Insert the chosen root and verify both that it is earlier than t and that the unsquared distance equation is satisfied.</p>",
+  "why": "<p>For uniform motion <span class=\"fl-inline\">\\mathbf z(t_r)=(vt_r,0,0)</span>, signal travel requires <span class=\"fl-inline\">c(t-t_r)=|\\mathbf r-\\mathbf z(t_r)|</span>. Squaring yields</p><span class=\"fl-display\">c^2(t-t_r)^2=(x-vt_r)^2+y^2+z^2</span><p>Let <span class=\"fl-inline\">\\tau=t-t_r</span>, <span class=\"fl-inline\">X=x-vt</span> and <span class=\"fl-inline\">b^2=y^2+z^2</span>. Then <span class=\"fl-inline\">(c^2-v^2)\\tau^2-2vX\\tau-X^2-b^2=0</span>. Away from the charge the two roots have opposite signs. Choose the positive delay.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>This is the advanced event. Its emission time would lie after reception.</p>",
+   "C": "<p>An average of roots need not satisfy the original relation and combines different boundary conditions.</p>",
+   "D": "<p>A later intersection can be closer in coordinate time. Causal order determines which root is retarded.</p>"
   }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 40,
-  "why": "<p>Uniform motion makes the implicit causal geometry exactly solvable without discarding relativistic effects. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">c^2(t-t_r)^2=(x-vt_r)^2+y^2+z^2</span><p>For constant velocity, the past-light-cone condition becomes a quadratic equation whose causal root determines the retarded event.</p>",
+  "why": "<p>In the given units <span class=\"fl-inline\">c=1</span>, <span class=\"fl-inline\">v=1/2</span>, <span class=\"fl-inline\">x=3</span> and <span class=\"fl-inline\">t=0</span>. Insert these values into the squared relation</p><span class=\"fl-display\">c^2(t-t_r)^2=(x-vt_r)^2+y^2+z^2</span><p>to obtain <span class=\"fl-inline\">t_r^2=(3-t_r/2)^2</span>, whose roots are <span class=\"fl-inline\">-6</span> and <span class=\"fl-inline\">2</span>. At <span class=\"fl-inline\">t_r=-6</span> the charge is at <span class=\"fl-inline\">-3</span>, so its distance to the detector is six light-seconds and the travel time is six seconds. The later root fails the unsquared equation.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>Squaring accepts this later source time, but the proposed travel time is negative.</p>",
+   "C": "<p>At <span class=\"fl-inline\">t_r=-3</span> the charge was at <span class=\"fl-inline\">-1.5</span>, so <span class=\"fl-inline\">R=4.5</span>. The current separation is not the travel distance.</p>",
+   "D": "<p>At <span class=\"fl-inline\">t_r=-2</span> the charge was at <span class=\"fl-inline\">-1</span>. A distance of four light-seconds requires four seconds of travel.</p>"
   }
  },
  "MCQ-45": {
