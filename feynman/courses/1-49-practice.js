@@ -660,25 +660,29 @@ Feynman.add('1-49', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Membrane nodal map",
-   "prompt": "<p>A rectangular membrane mode is labeled <i>(n,m)=(4,3)</i>.</p><p><b>(a) (3 points)</b> Count and locate interior vertical nodal lines.</p><p><b>(b) (3 points)</b> Count and locate interior horizontal nodal lines.</p><p><b>(c) (3 points)</b> Count sign regions and describe adjacent phases.</p><p><b>(d) (3 points)</b> Sketch or describe the full nodal grid including boundaries.</p>"
+   "prompt": "<p>A uniform membrane of width <span class=\"fl-inline\">a</span> along <span class=\"fl-inline\">x</span> and height <span class=\"fl-inline\">b</span> along <span class=\"fl-inline\">y</span> is fixed on every edge. Consider the separated mode <span class=\"fl-inline\">(n,m)=(4,3)</span>.</p><p><b>(a) (3 points)</b> Count and locate interior vertical nodal lines.</p><p><b>(b) (3 points)</b> Count and locate interior horizontal nodal lines.</p><p><b>(c) (3 points)</b> Count sign regions and describe adjacent phases.</p><p><b>(d) (3 points)</b> Sketch or describe the full nodal grid including boundaries.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Square-membrane degeneracy",
-   "prompt": "<p>A square membrane has side <i>a</i> and wave speed <i>c</i>. Compare modes <i>(1,2)</i>, <i>(2,1)</i>, and <i>(2,2)</i>.</p><p><b>(a) (3 points)</b> Calculate all three frequencies.</p><p><b>(b) (3 points)</b> Identify degeneracy and explain its symmetry origin.</p><p><b>(c) (3 points)</b> Give two independent combinations within the degenerate subspace.</p><p><b>(d) (3 points)</b> Predict what a small rectangular distortion does.</p>"
+   "prompt": "<p>A square membrane has fixed edges of length <span class=\"fl-inline\">a</span> and uniform wave speed <span class=\"fl-inline\">c</span>. Compare modes <span class=\"fl-inline\">(1,2)</span>, <span class=\"fl-inline\">(2,1)</span> and <span class=\"fl-inline\">(2,2)</span>.</p><p><b>(a) (3 points)</b> Calculate all three frequencies.</p><p><b>(b) (3 points)</b> Identify degeneracy and explain its symmetry origin.</p><p><b>(c) (3 points)</b> Give two independent combinations within the degenerate subspace.</p><p><b>(d) (3 points)</b> Predict what a small rectangular distortion does.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Two-to-one membrane calculation",
-   "prompt": "<p>A membrane has <i>a=0.80 m</i>, <i>b=0.40 m</i>, and <i>c=120 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>f<sub>11</sub></i>.</p><p><b>(b) (3 points)</b> Calculate <i>f<sub>21</sub></i> and <i>f<sub>12</sub></i>.</p><p><b>(c) (3 points)</b> Order the three modes and test for degeneracy.</p><p><b>(d) (3 points)</b> Explain how all frequencies scale if wave speed rises by <i>25%</i>.</p>"
+   "prompt": "<p>A membrane with all edges fixed has <span class=\"fl-inline\">a=0.80\\,\\mathrm m</span>, <span class=\"fl-inline\">b=0.40\\,\\mathrm m</span> and wave speed <span class=\"fl-inline\">c=120\\,\\mathrm{m/s}</span>.</p><p><b>(a) (3 points)</b> Calculate <i>f<sub>11</sub></i>.</p><p><b>(b) (3 points)</b> Calculate <i>f<sub>21</sub></i> and <i>f<sub>12</sub></i>.</p><p><b>(c) (3 points)</b> Order the three modes and test for degeneracy.</p><p><b>(d) (3 points)</b> Explain how all frequencies scale if wave speed rises by <i>25%</i>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Cavity resonance and voice",
-   "prompt": "<p>A vocal-tract cavity is approximated as a fixed geometry whose acoustic wave speed changes from <i>343</i> to <i>686 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Predict the ideal cavity-frequency scaling.</p><p><b>(b) (3 points)</b> Distinguish vocal-cord source frequency from cavity resonances.</p><p><b>(c) (3 points)</b> Explain qualitatively why perceived quality changes.</p><p><b>(d) (3 points)</b> State safety and model limitations.</p>"
+   "prompt": "<p>A vocal-tract cavity is approximated as a fixed geometry whose acoustic wave speed changes from <i>343</i> to <i>686 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Predict the ideal cavity-frequency scaling.</p><p><b>(b) (3 points)</b> Distinguish vocal-cord source frequency from cavity resonances.</p><p><b>(c) (3 points)</b> Explain qualitatively why perceived quality changes.</p><p><b>(d) (3 points)</b> State safety and model limitations.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-13",
