@@ -265,7 +265,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Clinic C - Pressure, velocity, and impedance"
    },
    {
-    "body": "<p><b>Problem.</b> In air, <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i>, <i>c<sub>s</sub>=343 m s<sup>−1</sup></i>, and a right-going pressure amplitude is <i>0.020 Pa</i>. Find particle-velocity amplitude.</p><p><b>Solution.</b></p><span class=\"fl-display\">u_{\\max}=\\frac{P_{\\max}}{\\rho _0c_s}=\\frac{0.020}{(1.20)(343)}=4.86\\times10^{-5}\\ \\mathrm{m\\,s^{-1}}</span><p>The propagation speed is millions of times larger than this local air velocity amplitude.</p>",
+    "body": "<p><b>Problem.</b> In air, <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i>, <i>c<sub>s</sub>=343 m s<sup>−1</sup></i>, and a right-going pressure amplitude is <i>0.020 Pa</i>. Find particle-velocity amplitude.</p><p><b>Solution.</b> For a right-going plane wave the pressure perturbation and local particle velocity are in phase and satisfy <span class=\"fl-inline\">P_e=\\rho_0 c_s u</span>. Their peak values therefore satisfy the same equation. The acoustic impedance <span class=\"fl-inline\">\\rho_0c_s</span> is about <span class=\"fl-inline\">412\\,\\mathrm{Pa\\,s/m}</span>.</p><span class=\"fl-display\">u_{\\max}=\\frac{P_{\\max}}{\\rho _0c_s}=\\frac{0.020}{(1.20)(343)}=4.86\\times10^{-5}\\ \\mathrm{m\\,s^{-1}}</span><p>This speed describes air moving back and forth near the observation point. The wave travels through that air at <span class=\"fl-inline\">343\\,\\mathrm{m/s}</span>, about seven million times faster.</p>",
     "heading": "Worked Example 16 - Particle velocity from pressure",
     "kind": "example"
    },
@@ -274,7 +274,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Clinic D - Energy flow in a small sound wave"
    },
    {
-    "body": "<p><b>Problem.</b> In air with <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i> and <i>c<sub>s</sub>=343 m s<sup>−1</sup></i>, find intensity for <i>P<sub>rms</sub>=0.020 Pa</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">I=\\frac{(0.020)^2}{(1.20)(343)}=9.72\\times10^{-7}\\ \\mathrm{W\\,m^{-2}}</span><p>This is close to the conventional <i>10<sup>−6</sup> W m<sup>−2</sup></i> intensity associated with <i>60 dB</i> in air.</p>",
+    "body": "<p><b>Problem.</b> In air with <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i> and <i>c<sub>s</sub>=343 m s<sup>−1</sup></i>, find intensity for <i>P<sub>rms</sub>=0.020 Pa</i>.</p><p><b>Solution.</b> For a single traveling plane wave, average the instantaneous energy flux <span class=\"fl-inline\">P_e u</span>. Using <span class=\"fl-inline\">u=P_e/(\\rho_0c_s)</span> gives <span class=\"fl-inline\">I=\\langle P_e^2\\rangle/(\\rho_0c_s)</span>. The given rms pressure already includes the averaging, so its square goes straight into the numerator.</p><span class=\"fl-display\">I=\\frac{(0.020)^2}{(1.20)(343)}=9.72\\times10^{-7}\\ \\mathrm{W\\,m^{-2}}</span><p>This is close to <span class=\"fl-inline\">10^{-6}\\,\\mathrm{W/m^2}</span>, or <span class=\"fl-inline\">60\\,\\mathrm{dB}</span> relative to <span class=\"fl-inline\">10^{-12}\\,\\mathrm{W/m^2}</span>. If the same pressure number were the peak of a sinusoid, the mean intensity would be half as large.</p>",
     "heading": "Worked Example 17 - Intensity from pressure",
     "kind": "example"
    },
@@ -283,7 +283,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Clinic E - Thermal timescale and absorption"
    },
    {
-    "body": "<p><b>Problem.</b> If ideal-gas sound speed is <i>331 m s<sup>−1</sup></i> at <i>273 K</i>, estimate it at <i>300 K</i> for unchanged composition.</p><p><b>Solution.</b></p><span class=\"fl-display\">c_2=c_1\\sqrt{\\frac{T_2}{T_1}}=331\\sqrt{\\frac{300}{273}}=347\\ \\mathrm{m\\,s^{-1}}</span><p>Using Celsius ratios would be invalid; absolute temperature is required.</p>",
+    "body": "<p><b>Problem.</b> If ideal-gas sound speed is <i>331 m s<sup>−1</sup></i> at <i>273 K</i>, estimate it at <i>300 K</i> for unchanged composition.</p><p><b>Solution.</b> In the ideal-gas expression <span class=\"fl-inline\">c_s^2=\\gamma RT/\\mu</span>, the other factors cancel in the ratio if composition and <span class=\"fl-inline\">\\gamma</span> stay fixed. Therefore <span class=\"fl-inline\">c_2^2/c_1^2=T_2/T_1</span>. Take the positive square root.</p><span class=\"fl-display\">c_2=c_1\\sqrt{\\frac{T_2}{T_1}}=331\\sqrt{\\frac{300}{273}}=347\\ \\mathrm{m\\,s^{-1}}</span><p>The absolute temperature increased by about ten percent and the speed by about five percent. Taking a ratio of Celsius readings would give a different, physically meaningless result.</p>",
     "heading": "Worked Example 18 - Temperature scaling",
     "kind": "example"
    },
@@ -292,7 +292,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Clinic F - Boundaries and normal modes"
    },
    {
-    "body": "<p><b>Problem.</b> A simple one-dimensional region of length <i>0.85 m</i> has displacement nodes at both ends. With <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>, find its fundamental and second harmonic.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_1=\\frac{c_s}{2L}=200\\ \\mathrm{Hz},\\quad  f_2=400\\ \\mathrm{Hz}</span><p>The boundary condition, not the local wave equation alone, quantizes the allowed frequencies.</p>",
+    "body": "<p><b>Problem.</b> A simple one-dimensional region of length <i>0.85 m</i> has displacement nodes at both ends. With <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>, find its fundamental and second harmonic.</p><p><b>Solution.</b> Adjacent displacement nodes are half a wavelength apart. The longest allowed oscillating mode fits a single half-wavelength into <span class=\"fl-inline\">L</span>, giving <span class=\"fl-inline\">\\lambda_1=2L</span>. The next fits two half-wavelengths, giving <span class=\"fl-inline\">\\lambda_2=L</span>. Use <span class=\"fl-inline\">f=c_s/\\lambda</span> for each.</p><span class=\"fl-display\">f_1=\\frac{c_s}{2L}=200\\ \\mathrm{Hz},\\quad  f_2=400\\ \\mathrm{Hz}</span><p>The second harmonic has one extra interior node at the midpoint. The boundary conditions select these frequencies from all those allowed by the local wave equation.</p>",
     "heading": "Worked Example 19 - Fundamental frequency",
     "kind": "example"
    },
@@ -301,7 +301,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Clinic G - Three-dimensional generalization"
    },
    {
-    "body": "<p><b>Problem.</b> A point-like source radiates fixed acoustic power uniformly. Ignoring absorption, compare intensity at <i>6 m</i> with intensity at <i>2 m</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{I_6}{I_2}=\\left(\\frac26\\right)^2=\\frac19</span><p>Pressure amplitude scales as the square root of intensity, so it is one third as large. This geometric change is separate from dissipative absorption.</p>",
+    "body": "<p><b>Problem.</b> A point-like source radiates fixed acoustic power uniformly. Ignoring absorption, compare intensity at <i>6 m</i> with intensity at <i>2 m</i>.</p><p><b>Solution.</b> The same acoustic power crosses each sphere centered on the source. Divide that power by the area <span class=\"fl-inline\">4\\pi r^2</span> and take the ratio. The power and the common factor <span class=\"fl-inline\">4\\pi</span> cancel.</p><span class=\"fl-display\">\\frac{I_6}{I_2}=\\left(\\frac26\\right)^2=\\frac19</span><p>In a traveling wave at fixed acoustic impedance, intensity scales as the square of the pressure amplitude. The corresponding amplitude ratio is therefore <span class=\"fl-inline\">1/3</span>. The power has spread over a larger area without being absorbed.</p>",
     "heading": "Worked Example 20 - Geometric spreading",
     "kind": "example"
    },
@@ -315,7 +315,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Investigation 1 - Deriving a pressure wave equation directly"
    },
    {
-    "body": "<p><b>Problem.</b> Does <i>P<sub>e</sub>=P<sub>a</sub>sin(kx)cos(ω t)</i> satisfy the pressure wave equation? State the condition.</p><p><b>Solution.</b></p><span class=\"fl-display\">P_{e,xx}=-k^2P_e,\\quad  P_{e,tt}=-\\omega ^2P_e</span><p>Therefore <i>P<sub>e,tt</sub>=c<sub>s</sub><sup>2</sup>P<sub>e,xx</sub></i> requires <i>ω<sup>2</sup>=c<sub>s</sub><sup>2</sup>k<sup>2</sup></i>. The separated expression is a standing pressure wave built from opposite traveling components.</p>",
+    "body": "<p><b>Problem.</b> Does <span class=\"fl-inline\">P_e=P_a\\sin(kx)\\cos(\\omega t)</span> satisfy the pressure wave equation? State the condition.</p><p><b>Solution.</b> When differentiating in <span class=\"fl-inline\">x</span>, hold the time factor fixed. When differentiating in <span class=\"fl-inline\">t</span>, hold the spatial factor fixed. The second derivatives return the original product with constant multipliers.</p><span class=\"fl-display\">P_{e,xx}=-k^2P_e,\\quad  P_{e,tt}=-\\omega ^2P_e</span><p>For a nonzero solution, <span class=\"fl-inline\">P_{e,tt}=c_s^2 P_{e,xx}</span> requires <span class=\"fl-inline\">\\omega^2=c_s^2 k^2</span>. The zeros at <span class=\"fl-inline\">kx=n\\pi</span> stay fixed, marking a standing wave. The identity for <span class=\"fl-inline\">\\sin(kx)\\cos(\\omega t)</span> expresses it as two equal waves traveling in opposite directions.</p>",
     "heading": "Worked Example 21 - Testing a pressure solution",
     "kind": "example"
    },
