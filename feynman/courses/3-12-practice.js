@@ -65,33 +65,36 @@ Feynman.add('3-12', 'practice', {
    "page": 5,
    "prompt": "<p>For the hydrogen Hamiltonian with positive coupling A, what is the zero-field energy of each triplet state?</p>",
    "choices": [
-    "<i>A</i>",
-    "<i>-3A</i>, the antisymmetric singlet eigenvalue rather than a triplet energy.",
-    "<i>2A</i>",
-    "<i>0</i>"
-   ]
+    "<span class=\"fl-inline\">A</span>",
+    "<span class=\"fl-inline\">-3A</span>",
+    "<span class=\"fl-inline\">2A</span>",
+    "<span class=\"fl-inline\">0</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What is the zero-field hyperfine gap?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">H=A\\boldsymbol\\sigma_e\\cdot\\boldsymbol\\sigma_p</span> with <span class=\"fl-inline\">A&gt;0</span>, what is the zero-field hyperfine gap?</p>",
    "choices": [
-    "<i>A</i>, which is one level's absolute energy rather than the triplet-singlet difference.",
-    "<i>4A</i>",
-    "<i>2A</i>",
-    "<i>6A</i>"
-   ]
+    "<span class=\"fl-inline\">A</span>",
+    "<span class=\"fl-inline\">4A</span>",
+    "<span class=\"fl-inline\">2A</span>",
+    "<span class=\"fl-inline\">6A</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Which middle combination belongs to the triplet?</p>",
+   "prompt": "<p>Which normalized state is the zero-projection member of the triplet at zero field?</p>",
    "choices": [
-    "<i>(|+-</i>⟩<i>+|-+</i>⟩<i>)/√(2)</i>",
-    "<i>(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i>",
-    "<i>|+-</i>⟩ alone",
-    "<i>(|++</i>⟩<i>-|--</i>⟩<i>)/2</i>"
-   ]
+    "<span class=\"fl-inline\">(|+-\\rangle+|-+\\rangle)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">(|+-\\rangle-|-+\\rangle)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">|+-\\rangle</span>",
+    "<span class=\"fl-inline\">(|++\\rangle-|--\\rangle)/\\sqrt2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -102,18 +105,20 @@ Feynman.add('3-12', 'practice', {
     "They have identical product labels.",
     "A probability postulate forces it.",
     "The proton has no spin."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 6,
    "prompt": "<p>What experimental relation connects the 21-centimeter line to the gap?</p>",
    "choices": [
-    "<i>Δ E=hλ/c</i>",
-    "<i>Δ E=c/(hλ)</i>",
-    "<i>Δ E=4λ</i>",
-    "<i>Δ E=hc/λ</i>"
-   ]
+    "<span class=\"fl-inline\">\\Delta E=h\\lambda/c</span>",
+    "<span class=\"fl-inline\">\\Delta E=c/(h\\lambda)</span>",
+    "<span class=\"fl-inline\">\\Delta E=4\\lambda</span>",
+    "<span class=\"fl-inline\">\\Delta E=hc/\\lambda</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -343,24 +348,26 @@ Feynman.add('3-12', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>For the same hydrogen Hamiltonian, what is the singlet energy?</p>",
+   "prompt": "<p>What is the spin singlet's energy for the zero-field Hamiltonian <span class=\"fl-inline\">A\\boldsymbol\\sigma_e\\cdot\\boldsymbol\\sigma_p</span>?</p>",
    "choices": [
     "<i>A</i>",
     "<i>-3A</i>",
     "<i>-A</i>",
     "<i>3A</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>If A doubles, what happens to the transition frequency?</p>",
+   "prompt": "<p>If the positive zero-field hyperfine coupling <span class=\"fl-inline\">A</span> doubles, what happens to the triplet-to-singlet transition frequency?</p>",
    "choices": [
     "It halves.",
     "It doubles.",
     "It remains unchanged.",
     "It becomes imaginary."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -371,7 +378,8 @@ Feynman.add('3-12', 'practice', {
     "<i>|++</i>⟩",
     "An incoherent mixture.",
     "<i>(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -382,7 +390,8 @@ Feynman.add('3-12', 'practice', {
     "Normalization alone.",
     "Relabeling the basis.",
     "Multiplying every state by one phase."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
@@ -393,7 +402,8 @@ Feynman.add('3-12', 'practice', {
     "It remains fixed.",
     "It becomes a probability.",
     "It increases."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",

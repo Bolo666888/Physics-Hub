@@ -52,37 +52,37 @@ Feynman.add('3-12', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p>All three symmetric states have exchange eigenvalue plus one, so <i>2P-I</i> gives the common energy A. Independent check: Apply the middle block to the symmetric vector and recover A times the same vector.</p>",
+  "why": "<p>All three triplet states are symmetric under spin-label exchange <span class=\"fl-inline\">P</span>. The operator <span class=\"fl-inline\">A(2P-I)</span> therefore gives <span class=\"fl-inline\">A</span> on each one. For the zero-projection triplet the same result follows from the middle block,</p><span class=\"fl-display\">A\\begin{pmatrix}-1&amp;2\\\\2&amp;-1\\end{pmatrix}\\binom11=A\\binom11.</span>",
   "other": {
-   "B": "<p><i>-3A</i> is the antisymmetric singlet energy, not a triplet energy.</p>",
-   "C": "<p><i>2A 2A</i> is an off-diagonal coupling, not an eigenvalue of the triplet.</p>",
+   "B": "<p>The opposite-sign combination has this singlet energy.</p>",
+   "C": "<p>The flip coupling equals <span class=\"fl-inline\">2A</span>. Its contribution combines with a diagonal <span class=\"fl-inline\">-A</span> for the symmetric column.</p>",
    "D": "<p>Zero is the trace average, not the energy of each triplet member.</p>"
   }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Subtracting the singlet energy from the triplet energy gives <i>A-(-3A)=4A</i>. Independent check: Subtract the two stored eigenvalues rather than reading one matrix entry as a spectral difference.</p>",
+  "why": "<p>A transition measures the difference of stationary energies. For positive hyperfine coupling, the triplet lies above the singlet by</p><span class=\"fl-display\">\\Delta E=E_T-E_S=A-(-3A)=4A.</span><p>Adding the same orbital energy to both levels leaves this gap fixed.</p>",
   "other": {
-   "A": "<p><i>A</i> is an absolute triplet energy; subtracting the singlet gives <i>4A</i>.</p>",
-   "C": "<p><i>2A 2A</i> is the flip matrix element and only half the spectral gap.</p>",
-   "D": "<p><i>6A 6A</i> is not obtained from <i>A-(-3A)</i>.</p>"
+   "A": "<p>This is the triplet energy relative to the chosen reference. The singlet lies below that reference.</p>",
+   "C": "<p>This is the off-diagonal flip coupling, half the spectral gap.</p>",
+   "D": "<p>The triplet lies at <span class=\"fl-inline\">+A</span>, not <span class=\"fl-inline\">+3A</span>, so the two levels are not centered at zero.</p>"
   }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The plus combination is symmetric under exchanging the spin labels and therefore belongs to the triplet. Independent check: Exchange the two product labels; the plus combination is unchanged.</p>",
+  "why": "<p>For total projection zero, only <span class=\"fl-inline\">|+-\\rangle</span> and <span class=\"fl-inline\">|-+\\rangle</span> can occur. The triplet requires equal amplitudes under exchange. Normalizing the sum gives the coefficients <span class=\"fl-inline\">1/\\sqrt2</span> and <span class=\"fl-inline\">1/\\sqrt2</span>.</p>",
   "other": {
    "B": "<p>The minus combination is antisymmetric and is the singlet.</p>",
    "C": "<p>A bare antiparallel product is a superposition of triplet-zero and singlet.</p>",
-   "D": "<p>The proposed parallel combination is unnormalized and does not equal the middle triplet state.</p>"
+   "D": "<p>This normalized superposition belongs to the triplet sector but a projection measurement gives <span class=\"fl-inline\">+1</span> or <span class=\"fl-inline\">-1</span> in units of <span class=\"fl-inline\">\\hbar</span>, never zero.</p>"
   }
  },
  "MCQ-09": {
   "answer": "A",
   "page": 5,
-  "why": "<p>With no external direction, common rotations make the three projections of one spin-one multiplet physically equivalent. Independent check: Rotate the quantization axis at zero field and verify that the triplet energy label cannot change.</p>",
+  "why": "<p>The scalar spin interaction commutes with common rotations, including the total angular momentum generators. Lowering the projection of the <span class=\"fl-inline\">m=+1</span> state produces the other members of the same multiplet without changing their energy. All three therefore lie at <span class=\"fl-inline\">A</span>.</p>",
   "other": {
    "B": "<p>Triplet members have different product labels; equality of labels cannot explain degeneracy.</p>",
    "C": "<p>The probability postulate does not set Hamiltonian eigenvalues.</p>",
@@ -92,11 +92,11 @@ Feynman.add('3-12', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 5,
-  "why": "<p>A photon of wavelength <i>λ</i> has frequency <i>c/λ</i> and energy <i>hν=hc/λ</i>. Independent check: Planck's constant times speed divided by length has units of energy, confirming the dimensional structure.</p>",
+  "why": "<p>A photon travels one vacuum wavelength per period, giving <span class=\"fl-inline\">\\nu=c/\\lambda</span>. Hence</p><span class=\"fl-display\">\\Delta E=h\\nu=\\frac{hc}{\\lambda}.</span><p>The units are <span class=\"fl-inline\">\\mathrm{J\\,s}\\times\\mathrm{m\\,s^{-1}}/\\mathrm m=\\mathrm J</span>. A wavelength near <span class=\"fl-inline\">0.211\\,\\mathrm m</span> gives a frequency near <span class=\"fl-inline\">1.42\\,\\mathrm{GHz}</span>.</p>",
   "other": {
-   "A": "<p><i>Δ E=hλ/c hλ/c</i> has the wrong wavelength dependence and dimensions for photon energy.</p>",
-   "B": "<p><i>Δ E=c/(hλ) c/(hλ)</i> divides by Planck's constant instead of multiplying by it.</p>",
-   "C": "<p><i>Δ E=4λ 4λ</i> compares energy with length and is dimensionally invalid.</p>"
+   "A": "<p>The ratio <span class=\"fl-inline\">\\lambda/c</span> is a period. Multiplying it by <span class=\"fl-inline\">h</span> gives the wrong units.</p>",
+   "B": "<p>The frequency <span class=\"fl-inline\">c/\\lambda</span> must be multiplied by Planck's constant to get energy.</p>",
+   "C": "<p>Four times a wavelength is still a length. The factor four relates the gap to the energy coefficient <span class=\"fl-inline\">A</span>.</p>"
   }
  },
  "MCQ-11": {
@@ -302,17 +302,17 @@ Feynman.add('3-12', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The antisymmetric state has exchange eigenvalue minus one, giving <i>A(2(-1)-1)=-3A</i>. Independent check: Apply the block to the antisymmetric vector and recover minus 3A times that vector.</p>",
+  "why": "<p>The singlet changes sign under spin-label exchange, so <span class=\"fl-inline\">A(2P-I)</span> yields <span class=\"fl-inline\">A(-2-1)=-3A</span>. Direct multiplication by the antiparallel block verifies</p><span class=\"fl-display\">A\\begin{pmatrix}-1&amp;2\\\\2&amp;-1\\end{pmatrix}\\binom1{-1}=-3A\\binom1{-1}.</span>",
   "other": {
-   "A": "<p><i>A A</i> belongs to the three triplet states, not the singlet.</p>",
-   "C": "<p><i>-A -A</i> is a diagonal entry of the antiparallel block before diagonalization.</p>",
-   "D": "<p><i>3A 3A</i> has the wrong sign and is not an eigenvalue of the Hamiltonian.</p>"
+   "A": "<p>The symmetric triplet has exchange eigenvalue <span class=\"fl-inline\">+1</span> and energy <span class=\"fl-inline\">A</span>.</p>",
+   "C": "<p>The middle diagonal entry leaves out the coupling to the opposite arrangement.</p>",
+   "D": "<p>The two transverse flips contribute <span class=\"fl-inline\">-2A</span> to the antisymmetric combination, reinforcing the negative diagonal entry.</p>"
   }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Because <i>hν=4A</i>, multiplying A by two multiplies the transition frequency by two. Independent check: Insert the doubled A in the photon relation and compare the new and old frequencies.</p>",
+  "why": "<p>The ordinary line frequency is <span class=\"fl-inline\">\\nu=4A/h</span>. On replacing <span class=\"fl-inline\">A</span> by <span class=\"fl-inline\">2A</span>, the new frequency is <span class=\"fl-inline\">8A/h=2\\nu</span>. The corresponding vacuum wavelength halves.</p>",
   "other": {
    "A": "<p>The gap and photon frequency are proportional, so doubling A cannot halve the frequency.</p>",
    "C": "<p>Holding frequency fixed would contradict <i>hν=4A</i>.</p>",
@@ -322,7 +322,7 @@ Feynman.add('3-12', 'answers', {
  "MCQ-33": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The minus combination changes sign under exchange and is the unique normalized singlet. Independent check: Exchange the labels; the minus combination reverses sign while its physical ray stays normalized.</p>",
+  "why": "<p>Interchanging the two spin labels sends <span class=\"fl-inline\">|+-\\rangle-|-+\\rangle</span> to its negative. Dividing by <span class=\"fl-inline\">\\sqrt2</span> gives the normalized antisymmetric state, the sole singlet ray. Its total projection and total spin both vanish.</p>",
   "other": {
    "A": "<p>The plus combination is symmetric and belongs to the triplet.</p>",
    "B": "<p>The parallel ket has total projection plus one and cannot be the spin-zero singlet.</p>",
@@ -332,7 +332,7 @@ Feynman.add('3-12', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 12,
-  "why": "<p>A magnetic field supplies a preferred axis, allowing projection-dependent Zeeman energies. Independent check: Take a nonzero field derivative of the exact branch energies to display distinct projection slopes.</p>",
+  "why": "<p>A field along <span class=\"fl-inline\">z</span> adds opposite slopes to the parallel branches. At zero field,</p><span class=\"fl-display\">\\frac{dE_{++}}{dB}=\\mu-\\mu_p,\\quad\\frac{dE_{--}}{dB}=-(\\mu-\\mu_p).</span><p>The zero-projection triplet branch has zero initial slope. These different shifts lift the threefold degeneracy.</p>",
   "other": {
    "B": "<p>Normalization changes vector length, not the Hamiltonian's rotational symmetry.</p>",
    "C": "<p>A basis relabeling cannot split an invariant spectrum.</p>",
@@ -342,7 +342,7 @@ Feynman.add('3-12', 'answers', {
  "MCQ-35": {
   "answer": "D",
   "page": 13,
-  "why": "<p>The inverse wavelength relation makes shorter-wavelength photons more energetic. Independent check: Evaluate two wavelengths numerically and confirm that the shorter one gives the larger frequency.</p>",
+  "why": "<p>At fixed <span class=\"fl-inline\">h</span> and <span class=\"fl-inline\">c</span> the ratio of two photon energies is the inverse ratio of their vacuum wavelengths. For example, changing from <span class=\"fl-inline\">600\\,\\mathrm{nm}</span> to <span class=\"fl-inline\">400\\,\\mathrm{nm}</span> multiplies the energy by <span class=\"fl-inline\">600/400=1.5</span>.</p>",
   "other": {
    "A": "<p>Photon energy varies inversely with wavelength, so it cannot decrease when wavelength shortens.</p>",
    "B": "<p>A wavelength change necessarily changes <i>hc/λ</i>.</p>",
