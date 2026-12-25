@@ -242,22 +242,42 @@ Feynman.add('2-03', 'answers', {
  "MCQ-25": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Use the divergence theorem to turn outward surface flow into a volume integral. Source-free energy balance then reads</p><span class=\"fl-display\">\\int_V(c_V\\partial_t T+\\nabla\\cdot\\mathbf h)\\,dV=0.</span><p>If the continuous integrand were positive or negative at a point, it would have that sign in a sufficiently small neighborhood. The balance would fail for that neighborhood. Thus the integrand must vanish pointwise.</p>"
+  "why": "<p>Use the divergence theorem to turn outward surface flow into a volume integral. Source-free energy balance then reads</p><span class=\"fl-display\">\\int_V(c_V\\partial_t T+\\nabla\\cdot\\mathbf h)\\,dV=0.</span><p>If the continuous integrand were positive or negative at a point, it would have that sign in a sufficiently small neighborhood. The balance would fail for that neighborhood. Thus the integrand must vanish pointwise.</p>",
+  "other": {
+   "A": "<p>This relation specifies the material response. Energy conservation supplies a balance before any relation between flux and temperature is chosen.</p>",
+   "C": "<p>With positive divergence, energy is leaving faster than it enters. This sign would make a source-free solid warm as it loses heat.</p>",
+   "D": "<p>Vanishing divergence would follow in a steady source-free state. During cooling or heating the local energy can change.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The divergence theorem applies to any smooth flux field. It tells us how to express its net outflow locally. A separate material law relates the flux to the temperature gradient. For an isotropic conductor, substitution of Fourier’s law gives</p><span class=\"fl-display\">c_V\\partial_t T=\\nabla\\cdot(\\kappa\\nabla T).</span><p>Only for spatially uniform conductivity can <span class=\"fl-inline\">\\kappa</span> be taken outside the divergence in general.</p>"
+  "why": "<p>The divergence theorem applies to any smooth flux field. It tells us how to express its net outflow locally. A separate material law relates the flux to the temperature gradient. For an isotropic conductor, substitution of Fourier’s law gives</p><span class=\"fl-display\">c_V\\partial_t T=\\nabla\\cdot(\\kappa\\nabla T).</span><p>Only for spatially uniform conductivity can <span class=\"fl-inline\">\\kappa</span> be taken outside the divergence in general.</p>",
+  "other": {
+   "B": "<p>The conversion from boundary flux to volume divergence works for many shapes. A choice of shape cannot fix the conductivity.</p>",
+   "C": "<p>A temperature gradient can drive heat through a shared face. The two cells count that transfer with opposite signs, with no requirement that it vanish.</p>",
+   "D": "<p>Heat can cross a region's boundary in either direction. The sign follows from the temperature distribution and the chosen normal.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 21,
-  "why": "<p>On each edge the directed element <span class=\"fl-inline\">d\\boldsymbol\\ell</span> reverses, while the field at that position stays fixed. Each dot product changes sign. Reversing the order of the edges does nothing further to their sum.</p><span class=\"fl-display\">\\Gamma_{-C}=-\\Gamma_C.</span>"
+  "why": "<p>On each edge the directed element <span class=\"fl-inline\">d\\boldsymbol\\ell</span> reverses, while the field at that position stays fixed. Each dot product changes sign. Reversing the order of the edges does nothing further to their sum.</p><span class=\"fl-display\">\\Gamma_{-C}=-\\Gamma_C.</span>",
+  "other": {
+   "A": "<p>Closing a polygon makes its directed steps sum to zero. The velocity sampled at each step can vary, so circulation need not vanish.</p>",
+   "B": "<p>Each edge now contributes the negative of its earlier dot product, even though the velocity field itself is steady.</p>",
+   "D": "<p>The new trip retraces the boundary once. It has the same magnitude of circulation as the original trip.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "D",
   "page": 21,
-  "why": "<p>A directed element is <span class=\"fl-inline\">d\\boldsymbol\\ell=\\hat{\\mathbf t}\\,ds</span>, where <span class=\"fl-inline\">\\hat{\\mathbf t}</span> points along the walk. Only the component along that tangent contributes. For example, a purely vertical field has zero circulation around a horizontal loop even if it carries substantial flux through the enclosed area.</p>"
+  "why": "<p>A directed element is <span class=\"fl-inline\">d\\boldsymbol\\ell=\\hat{\\mathbf t}\\,ds</span>, where <span class=\"fl-inline\">\\hat{\\mathbf t}</span> points along the walk. Only the component along that tangent contributes. For example, a purely vertical field has zero circulation around a horizontal loop even if it carries substantial flux through the enclosed area.</p>",
+  "other": {
+   "A": "<p>This gives the field's flux through the disk. For an area calculation of circulation one needs the flux of the <b>curl</b>.</p>",
+   "B": "<p>The radial direction at the rim is perpendicular to the direction of walking. It contributes nothing to the tangential dot product.</p>",
+   "C": "<p>The magnitude would assign positive contributions even where the field points directly against the chosen traversal.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "A",
@@ -282,32 +302,62 @@ Feynman.add('2-03', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Orient the surface and follow its boundary by the right-hand rule. Stokes’ theorem sums local rotations over that surface, leaving only the line integral on its rim.</p><span class=\"fl-display\">\\oint_{\\partial S}\\mathbf A\\cdot d\\boldsymbol\\ell=\\int_S(\\nabla\\times\\mathbf A)\\cdot d\\mathbf a.</span><p>A different spanning surface gives the same result if it is also in the smooth domain and induces the same direction around the rim.</p>"
+  "why": "<p>Orient the surface and follow its boundary by the right-hand rule. Stokes’ theorem sums local rotations over that surface, leaving only the line integral on its rim.</p><span class=\"fl-display\">\\oint_{\\partial S}\\mathbf A\\cdot d\\boldsymbol\\ell=\\int_S(\\nabla\\times\\mathbf A)\\cdot d\\mathbf a.</span><p>A different spanning surface gives the same result if it is also in the smooth domain and induces the same direction around the rim.</p>",
+  "other": {
+   "A": "<p>The field itself can pass normally through the disk and have no tangential component around the boundary. Its flux need not equal circulation.</p>",
+   "B": "<p>The magnitude would count an oppositely directed curl positively and a tangent curl at full size. Both conflict with the signed projection.</p>",
+   "C": "<p>Divergence gives local net outflow per volume. Its area integral has no general equality to the circulation on the rim.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 24,
-  "why": "<p>The divergence theorem connects a volume to its closed surface. An open surface has a boundary curve instead. Stokes’ theorem connects curl flux on the surface to circulation around that curve. Here the result is <span class=\"fl-inline\">2\\times3=6\\,\\mathrm{m^2/s}</span>, positive for the specified traversal.</p>"
+  "why": "<p>The divergence theorem connects a volume to its closed surface. An open surface has a boundary curve instead. Stokes’ theorem connects curl flux on the surface to circulation around that curve. Here the result is <span class=\"fl-inline\">2\\times3=6\\,\\mathrm{m^2/s}</span>, positive for the specified traversal.</p>",
+  "other": {
+   "A": "<p>Every point contributes a positive normal curl component for the specified orientation. These contributions cannot cancel.</p>",
+   "C": "<p>This is the circulation for a clockwise traversal as viewed from above.</p>",
+   "D": "<p>There is no closed surface bounding a volume in this calculation. Stokes' theorem relates the open patch directly to its rim.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Walk counterclockwise from above. The right and left edges together give approximately <span class=\"fl-inline\">(\\partial_x A_y)h^2</span>. The lower and upper edges contribute <span class=\"fl-inline\">-(\\partial_y A_x)h^2</span> because the upper edge runs toward decreasing <span class=\"fl-inline\">x</span>. Dividing by the square’s area and shrinking it gives</p><span class=\"fl-display\">(\\nabla\\times\\mathbf A)_z=\\partial_x A_y-\\partial_y A_x.</span>"
+  "why": "<p>Walk counterclockwise from above. The right and left edges together give approximately <span class=\"fl-inline\">(\\partial_x A_y)h^2</span>. The lower and upper edges contribute <span class=\"fl-inline\">-(\\partial_y A_x)h^2</span> because the upper edge runs toward decreasing <span class=\"fl-inline\">x</span>. Dividing by the square’s area and shrinking it gives</p><span class=\"fl-display\">(\\nabla\\times\\mathbf A)_z=\\partial_x A_y-\\partial_y A_x.</span>",
+  "other": {
+   "B": "<p>The derivative order gives the negative of the <span class=\"fl-inline\">z</span> component of curl. It corresponds to the clockwise circulation.</p>",
+   "C": "<p>These diagonal derivatives form the planar divergence and measure net outward flow across the square's edges.</p>",
+   "D": "<p>The change in field between opposite edges supplies one factor of <span class=\"fl-inline\">h</span>, and the length of the edges supplies another.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Neighboring patches traverse their common edge in opposite directions. When all the little circulations are added, only the original boundary remains. Each small contribution is the normal curl component times patch area to leading order. Dividing by a volume would also give the wrong dimensions.</p>"
+  "why": "<p>Neighboring patches traverse their common edge in opposite directions. When all the little circulations are added, only the original boundary remains. Each small contribution is the normal curl component times patch area to leading order. Dividing by a volume would also give the wrong dimensions.</p>",
+  "other": {
+   "A": "<p>Divergence measures expansion in a volume. The cancellation of interior edge traversals instead leaves a surface integral of curl.</p>",
+   "B": "<p>A small-loop circulation is proportional to area. Curl magnitude also discards its orientation relative to the patch.</p>",
+   "C": "<p>An open surface can have a rim without enclosing any volume. Its patches supply oriented areas.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Point the right thumb along the upward normal. The fingers curl counterclockwise as viewed from above. At the point on the positive <span class=\"fl-inline\">x</span> axis they point along <span class=\"fl-inline\">+y</span>, a useful way to check the orientation without relying on a sketch.</p>"
+  "why": "<p>Point the right thumb along the upward normal. The fingers curl counterclockwise as viewed from above. At the point on the positive <span class=\"fl-inline\">x</span> axis they point along <span class=\"fl-inline\">+y</span>, a useful way to check the orientation without relying on a sketch.</p>",
+  "other": {
+   "B": "<p>At the rightmost point, downward motion in the drawing follows the clockwise sense for a viewer on <span class=\"fl-inline\">+z</span>.</p>",
+   "C": "<p>This is the outward radius at that point. The positive tangent must be perpendicular to it.</p>",
+   "D": "<p>This points toward the center along the diameter. A tangent step stays on the rim to first order.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Reversing the normal reverses the sign of the curl flux. To keep Stokes’ theorem consistent, the boundary traversal must reverse too. With the thumb pointing down, the fingers appear clockwise to an observer above the disk. A viewer below sees the opposite sense.</p>"
+  "why": "<p>Reversing the normal reverses the sign of the curl flux. To keep Stokes’ theorem consistent, the boundary traversal must reverse too. With the thumb pointing down, the fingers appear clockwise to an observer above the disk. A viewer below sees the opposite sense.</p>",
+  "other": {
+   "A": "<p>With the right thumb pointing upward, the fingers trace a counterclockwise path as seen from above.</p>",
+   "B": "<p>The orientation is set by the normal before the field is evaluated. Curl affects the numerical sign of the integral for that choice.</p>",
+   "D": "<p>Changing the normal reverses the corresponding positive direction even on a perfectly circular boundary.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "C",
