@@ -102,52 +102,52 @@ Feynman.add('2-04', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 14,
-  "why": "<p>A tangential step has zero potential change, so the gradient and field are normal.</p>"
+  "why": "<p>An infinitesimal step tangent to an equipotential has <span class=\"fl-inline\">d\\phi=0</span>. Since <span class=\"fl-inline\">d\\phi=-\\mathbf E\\cdot d\\boldsymbol\\ell</span>, every such step is perpendicular to a nonzero field. A step along the field gives a negative potential change.</p>"
  },
  "MCQ-22": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The stated claim substitutes 'It is tangent and points toward increasing potential.' for the valid conclusion 'It is normal to the surface and points toward decreasing potential..' a tangential step has zero potential change, so the gradient and field are normal.</p>"
+  "why": "<p>The neighboring equipotential has a lower value to the left, so the field points left. The potential rises by <span class=\"fl-inline\">2.0\\,\\mathrm V</span> over <span class=\"fl-inline\">0.010\\,\\mathrm m</span> toward the right. The field is normal to the vertical lines and has magnitude <span class=\"fl-inline\">2.0/0.010=200\\,\\mathrm{V/m}</span>.</p>"
  },
  "MCQ-23": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Flux is the surface integral of the normal field component and is not a literal line count.</p>"
+  "why": "<p>The quantity that crosses a small oriented patch is proportional to the normal projection <span class=\"fl-inline\">E_n</span>. The signed contribution is <span class=\"fl-inline\">E_n\\,dA</span>, and summing these patches gives the flux. Reversing the normal reverses this number. A drawing can use any convenient number of lines.</p>"
  },
  "MCQ-24": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The stated claim substitutes '<i>∫|</i> <b><i>E</i></b> <i>| dA</i> without orientation' for the valid conclusion '<i>∫</i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b>, including orientation.' flux is the surface integral of the normal field component and is not a literal line count.</p>"
+  "why": "<p>Only the projection on the chosen normal contributes. Since the angle exceeds <span class=\"fl-inline\">90^\\circ</span>, the field crosses opposite to the positive orientation.</p><span class=\"fl-display\">\\Phi_E=EA\\cos120^\\circ=-\\tfrac12 EA.</span><p>Using the magnitude of the field alone would lose both the projection and its sign.</p>"
  },
  "MCQ-25": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Closed-surface flux depends on enclosed net charge; nonzero local field can have zero net flux.</p>"
+  "why": "<p>The outward normals on each pair of opposite faces are negatives of each other. The field and areas are equal on the two faces, so their dot products sum to zero for each pair. This cancellation agrees with Gauss's law for zero enclosed charge.</p>"
  },
  "MCQ-26": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The stated claim substitutes 'Positive, because the field magnitude is nonzero.' for the valid conclusion 'Zero, because opposite-face contributions cancel..' closed-surface flux depends on enclosed net charge; nonzero local field can have zero net flux.</p>"
+  "why": "<p>Each face contributes its area times the component along its outward normal. The two <span class=\"fl-inline\">x</span> faces therefore give <span class=\"fl-inline\">3E_0a^2</span> and <span class=\"fl-inline\">-3E_0a^2</span>. The <span class=\"fl-inline\">y</span> faces also cancel and the <span class=\"fl-inline\">z</span> faces have no flux. A large field on one face is compatible with zero total flux.</p>"
  },
  "MCQ-27": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The surface subtends a total signed solid angle of <i>4π</i> at an interior point.</p>"
+  "why": "<p>A small surface patch subtending signed solid angle <span class=\"fl-inline\">d\\Omega</span> receives flux <span class=\"fl-inline\">q\\,d\\Omega/(4\\pi\\epsilon_0)</span>. Integrate over the closed surface. For a charge strictly inside, the total signed solid angle is <span class=\"fl-inline\">4\\pi</span>, canceling the <span class=\"fl-inline\">4\\pi</span> in Coulomb's law.</p>"
  },
  "MCQ-28": {
   "answer": "D",
   "page": 19,
-  "why": "<p>The stated claim substitutes '<i>q/(4πε<sub>0</sub>)</i>' for the valid conclusion '<i>q/ε<sub>0</sub></i>.' the surface subtends a total signed solid angle of <i>4π</i> at an interior point.</p>"
+  "why": "<p>The factor <span class=\"fl-inline\">q/(4\\pi\\epsilon_0)</span> gives the flux per steradian for a point charge. Multiply by the cap's solid angle <span class=\"fl-inline\">\\pi</span>. The cap covers one quarter of the full sphere and receives one quarter of the total flux.</p>"
  },
  "MCQ-29": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Field entering and leaving gives canceling signed flux when the source is not enclosed.</p>"
+  "why": "<p>Apply Gauss's law to the field of the exterior charge alone. Its enclosed charge is zero. An individual patch can still have nonzero normal field. The signed flux entering through some patches is exactly balanced by that leaving through the rest.</p>"
  },
  "MCQ-30": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The stated claim substitutes '<i>q/ε<sub>0</sub></i>' for the valid conclusion 'Zero, although its field may cross the surface locally..' field entering and leaving gives canceling signed flux when the source is not enclosed.</p>"
+  "why": "<p>Superpose the two fields before integrating. The inner charge contributes <span class=\"fl-inline\">q/\\epsilon_0</span> and the outer one contributes zero net flux. Moving that outer charge closer can change the field on every patch without changing the flux total, provided it stays outside.</p>"
  },
  "MCQ-31": {
   "answer": "B",

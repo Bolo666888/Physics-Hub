@@ -243,46 +243,50 @@ Feynman.add('2-04', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>How is <b><i>E</i></b> oriented relative to a smooth equipotential surface?</p>",
+   "prompt": "<p>At a point where <span class=\"fl-inline\">\\mathbf E\\ne0</span>, how is it oriented relative to a smooth equipotential surface?</p>",
    "choices": [
     "It is tangent and points toward increasing potential.",
     "It forms a fixed <i>45<sup>°</sup></i> angle.",
     "Its orientation depends on the test-charge sign.",
     "It is normal to the surface and points toward decreasing potential."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>A student analyzing equipotential direction claims: 'It is tangent and points toward increasing potential.' Which assessment is most precise?</p>",
+   "prompt": "<p>On a map of a uniform field, adjacent vertical equipotentials are <span class=\"fl-inline\">1.0\\,\\mathrm{cm}</span> apart and labeled <span class=\"fl-inline\">3.0\\,\\mathrm V</span> on the left and <span class=\"fl-inline\">5.0\\,\\mathrm V</span> on the right. Which way does the electric field point?</p>",
    "choices": [
-    "The claim fails because a tangential step has zero potential change, so the gradient and field are normal",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "Left",
+    "Right",
+    "Up along the contours",
+    "Down along the contours"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>What does electric flux through an open surface measure?</p>",
+   "prompt": "<p>Which expression defines electric flux through an oriented open surface?</p>",
    "choices": [
-    "<i>∫|</i> <b><i>E</i></b> <i>| dA</i> without orientation",
-    "<i>∫</i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b>, including orientation",
-    "The number of drawn field lines crossing it exactly.",
-    "Only the charge physically located on the surface."
-   ]
+    "<span class=\"fl-inline\">\\int|\\mathbf E|\\,dA</span>",
+    "<span class=\"fl-inline\">\\int\\mathbf E\\cdot\\hat{\\mathbf n}\\,dA</span>",
+    "The exact count of lines drawn across the surface",
+    "The total charge lying on the surface"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>A student analyzing flux definition claims: '<i>∫|</i> <b><i>E</i></b> <i>| dA</i> without orientation' Which assessment is most precise?</p>",
+   "prompt": "<p>A flat patch of area <span class=\"fl-inline\">A</span> has a chosen normal that makes an angle of <span class=\"fl-inline\">120^\\circ</span> with a uniform field of magnitude <span class=\"fl-inline\">E</span>. What is the signed flux?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because flux is the surface integral of the normal field component and is not a literal line count",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">EA</span>",
+    "<span class=\"fl-inline\">EA/2</span>",
+    "<span class=\"fl-inline\">-EA/2</span>",
+    "<span class=\"fl-inline\">-EA</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
@@ -293,62 +297,68 @@ Feynman.add('2-04', 'practice', {
     "Negative, because outward normals point in several directions.",
     "Equal to the field magnitude times all six face areas.",
     "Zero, because opposite-face contributions cancel."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A student analyzing uniform-field cube claims: 'Positive, because the field magnitude is nonzero.' Which assessment is most precise?</p>",
+   "prompt": "<p>A cube of side <span class=\"fl-inline\">a</span> has faces normal to the coordinate axes. A uniform field is <span class=\"fl-inline\">\\mathbf E=E_0(3\\hat{\\mathbf x}+4\\hat{\\mathbf y})</span>. What are the outward flux through the <span class=\"fl-inline\">+x</span> face and the total flux through the cube, in that order?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because closed-surface flux depends on enclosed net charge; nonzero local field can have zero net flux",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">5E_0a^2,\\ 0</span>",
+    "<span class=\"fl-inline\">3E_0a^2,\\ 0</span>",
+    "<span class=\"fl-inline\">3E_0a^2,\\ 7E_0a^2</span>",
+    "<span class=\"fl-inline\">-3E_0a^2,\\ 0</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>A point charge inside any closed surface contributes what total flux?</p>",
+   "prompt": "<p>A point charge <span class=\"fl-inline\">q</span> lies strictly inside a closed surface in vacuum. What outward flux does that charge contribute?</p>",
    "choices": [
-    "<i>q/ε<sub>0</sub></i>",
-    "<i>q/(4πε<sub>0</sub>)</i>",
-    "<i>4πε<sub>0</sub>q</i>",
+    "<span class=\"fl-inline\">q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">q/(4\\pi\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">4\\pi\\epsilon_0q</span>",
     "A shape-dependent amount"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>A student analyzing solid angle claims: '<i>q/(4πε<sub>0</sub>)</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A positive point charge <span class=\"fl-inline\">q</span> is at the center of a sphere. A cap subtends <span class=\"fl-inline\">\\pi</span> steradians there. How much outward flux crosses the cap?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because the surface subtends a total signed solid angle of <i>4π</i> at an interior point"
-   ]
+    "<span class=\"fl-inline\">q/(4\\pi\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">q/(2\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">q/(4\\epsilon_0)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What is the net Gauss-law flux due to a charge outside a closed surface?</p>",
+   "prompt": "<p>What is the total outward flux contributed by a nonzero point charge <span class=\"fl-inline\">q</span> strictly outside a closed surface in vacuum?</p>",
    "choices": [
-    "<i>q/ε<sub>0</sub></i>",
+    "<span class=\"fl-inline\">q/\\epsilon_0</span>",
     "Always positive because flux enters and leaves.",
     "Zero, although its field may cross the surface locally.",
     "Undefined unless the surface is spherical."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>A student analyzing external charge claims: '<i>q/ε<sub>0</sub></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A closed surface encloses <span class=\"fl-inline\">+q</span> and leaves a point charge <span class=\"fl-inline\">-2q</span> outside. What is the combined outward electric flux in vacuum?</p>",
    "choices": [
-    "The claim fails because field entering and leaving gives canceling signed flux when the source is not enclosed",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">-q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">3q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">0</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-31",
