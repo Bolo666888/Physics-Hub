@@ -148,11 +148,12 @@ Feynman.add('3-18', 'practice', {
    "page": 6,
    "prompt": "<p>An aligned integer-spin nucleus starts in <i>m=0</i> and emits a pure order-<i>j</i> gamma ray to a spin-zero daughter. What ideal angular intensity follows when photon helicity is unobserved?</p>",
    "choices": [
-    "<i>[P<sub>j</sub>(cosθ)]<sup>2</sup></i>, which treats the photon as helicity zero.",
-    "<i>P<sub>j</sub>(cosθ)</i> without squaring.",
-    "<i>|</i><span class=\"fl-inline\">d^{j}_{1,0}</span><i>|<sup>2</sup>+|d<sup>j</sup> <sub>-1,0</sub>|<sup>2</sup>=(2(1-x<sup>2</sup>))/(j(j+1))[P'<sub>j</sub>(x)]<sup>2</sup></i>, with <i>x=cosθ</i>, up to scale.",
-    "A constant for every nonzero <i>j</i>."
-   ]
+    "<span class=\"fl-inline\">[P_j(\\cos\\theta)]^2</span>",
+    "<span class=\"fl-inline\">P_j(\\cos\\theta)</span>",
+    "<span class=\"fl-inline\">|d^j_{1,0}|^2+|d^j_{-1,0}|^2</span>, proportional to <span class=\"fl-inline\">(1-x^2)[P'_j(x)]^2</span> with <span class=\"fl-inline\">x=\\cos\\theta</span>.",
+    "A constant for every nonzero <span class=\"fl-inline\">j</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
