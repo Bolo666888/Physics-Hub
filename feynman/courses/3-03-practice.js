@@ -219,79 +219,86 @@ Feynman.add('3-03', 'practice', {
   {
    "id": "MCQ-19",
    "page": 10,
-   "prompt": "<p>Two identical particles can reach detectors <i>c,d</i> by direct and exchanged assignments with no origin label. Which physical condition makes an exchange cross term observable?</p>",
+   "prompt": "<p>Direct and exchanged assignments of two identical particles both reach detectors <span class=\"fl-inline\">c,d</span>. What permits an exchange cross term to affect the observed coincidence rate?</p>",
    "choices": [
-    "The Identical particles detector uncovers one pre-existing classical route, so changing the measurement leaves that route and every count unchanged, for the complete recorded event in this run.",
-    "All alternatives in Identical particles are exclusive ordinary events, so their probabilities must be added before any relative phase is retained, under the stated preparation and detector settings.",
-    "Exchange is not a force and does not require the particles to collide, within the approximation named in the question.",
-    "The Identical particles relation is only notation and cannot be tested through the stated application: Exchange amplitudes explain bunching, antibunching, Pauli exclusion, chemical structure, quantum statistics, and two-particle interferometry."
-   ]
+    "A collision between the particles is essential.",
+    "An orthogonal record of each origin must survive.",
+    "The final records overlap and the relative phase is preserved.",
+    "Only one assignment has nonzero amplitude."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Which two-particle amplitude combines the direct and exchange products with the correct statistics sign?</p>",
+   "prompt": "<p>For a coincidence in distinct output modes, let <span class=\"fl-inline\">D</span> and <span class=\"fl-inline\">X</span> be the direct and exchanged products of single-particle amplitudes. Which pair gives the boson and same-spin fermion amplitudes respectively?</p>",
    "choices": [
-    "For Identical particles, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition, under the stated preparation and detector settings.",
-    "Treat every relative phase in Identical particles as one unobservable global phase and delete all cross terms from the prediction, for this experiment's declared coherent alternatives.",
-    "Replace the prepared Identical particles state by simultaneous sharp classical values for every quantity, regardless of the apparatus, within the approximation named in the question.",
-    "<i>A<sub>cd</sub>=A(a→ c)A(b→ d)±A(a→ d)A(b→ c), P<sub>cd</sub>=|A<sub>cd</sub>|<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">D-X,\\ D+X</span>",
+    "<span class=\"fl-inline\">|D|^2+|X|^2,\\ |D|^2-|X|^2</span>",
+    "<span class=\"fl-inline\">DX,\\ -DX</span>",
+    "<span class=\"fl-inline\">D+X,\\ D-X</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Why does the exchange assignment multiply two one-particle transitions before it is combined with the direct assignment?</p>",
+   "prompt": "<p>Why does the exchange contribution for independently propagating particles contain a product of two one-particle amplitudes before it combines with the direct contribution?</p>",
    "choices": [
-    "In Identical particles, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Use the product rule within each two-particle assignment and the sum rule across indistinguishable assignments.",
-    "Delete the complex conjugate in the Identical particles absolute square so that no two phase signs can cancel.",
-    "Infer the unmeasured Identical particles result from the outcome a different, incompatible apparatus would have recorded."
-   ]
+    "The two one-particle events are exclusive alternatives.",
+    "Both transitions are required within that assignment.",
+    "A probability must be formed after each one-particle transition.",
+    "Exchange multiplies all four transitions of the direct and exchanged assignments."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
    "page": 11,
    "prompt": "<p>Dummy particle labels are swapped throughout a calculation. Which invariance check must every predicted coincidence probability satisfy?</p>",
    "choices": [
-    "Relabelling dummy particle indices cannot change predictions, for this experiment's declared coherent alternatives.",
-    "Accept a negative final probability in Identical particles whenever one interference contribution is negative, within the approximation named in the question.",
-    "Require a common phase multiplying the full Identical particles state to change the detector count, for the complete recorded event in this run.",
-    "Validate the Identical particles expression by algebraic complexity alone, without using this physical check: Relabelling dummy particle indices cannot change predictions."
-   ]
+    "The coincidence probability stays invariant even when an antisymmetric amplitude changes sign.",
+    "Every complex amplitude must retain its original sign.",
+    "A fermionic probability reverses sign.",
+    "The relabeling must create an extra factor of two in every count."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
    "page": 11,
-   "prompt": "<p>Orthogonal spin labels distinguish the two assignments even though the particles have the same mass and charge. Which part of the complete-state model changes?</p>",
+   "prompt": "<p>Two identical particles start with orthogonal spin labels that are preserved and distinguish the output assignments. What changes in the coincidence calculation if the spins are ignored?</p>",
    "choices": [
-    "Treat the Identical particles formula as exact for every energy, coupling, environment, and detector even beyond this boundary: The <i>±</i> classification applies to ordinary bosons and fermions in three.",
-    "The <i>±</i> classification applies to ordinary bosons and fermions in three spatial dimensions, within the approximation named in the question.",
-    "Attribute any failure of the Identical particles approximation to consciousness instead of modelling the omitted physical coupling, under the stated preparation and detector settings.",
-    "Ignore normalization and detector response once a quantum-looking symbol appears in the Identical particles calculation, for this experiment's declared coherent alternatives."
-   ]
+    "The particles change from fermions to bosons.",
+    "The orthogonal final spin records remove the mixed term in the spin-summed probability.",
+    "The two spin assignments become the same ket as soon as spin is ignored.",
+    "The exchange product becomes zero for every choice of propagation amplitudes."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>At <i>90<sup>°</sup></i>, <i>f(θ)=f(π-θ)</i>. Which statement correctly contrasts spinless bosons, parallel-spin fermions, and distinguishable particles?</p>",
+   "prompt": "<p>In the same two-detector counting convention let <span class=\"fl-inline\">f(\\theta)=f(\\pi-\\theta)=f\\ne0</span> at <span class=\"fl-inline\">90^\\circ</span>. In units of <span class=\"fl-inline\">|f|^2</span>, what are the coincidence intensities for spinless bosons, parallel-spin fermions and distinguishable particles, in that order?</p>",
    "choices": [
-    "All three cases give <i>2|f|<sup>2</sup></i> because exchanging labels cannot affect any observable angular distribution, under the stated preparation and detector settings.",
-    "At <i>90<sup>°</sup></i>, bosons give <i>|2f|<sup>2</sup>=4|f|<sup>2</sup></i>, distinguishable particles give <i>2|f|<sup>2</sup></i>, and parallel-spin fermions give zero.",
-    "Bosons give zero and parallel-spin fermions give <i>4|f|<sup>2</sup></i>, since exclusion changes the exchange minus sign into enhancement.",
-    "Distinguishable particles give <i>4|f|<sup>2</sup></i> because their direct and exchanged amplitudes remain coherent despite the distinguishing label."
-   ]
+    "<span class=\"fl-inline\">(2,2,2)</span>",
+    "<span class=\"fl-inline\">(4,0,2)</span>",
+    "<span class=\"fl-inline\">(0,4,2)</span>",
+    "<span class=\"fl-inline\">(4,0,4)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>Two identical-particle assignments have equal amplitude <i>A</i>. What are the combined amplitudes for bosons and fermions?</p>",
+   "prompt": "<p>Two indistinguishable assignments to a pair of distinct detector modes have the same complex amplitude <span class=\"fl-inline\">A</span>. What are the total boson and same-spin fermion amplitudes respectively?</p>",
    "choices": [
-    "Bosons give <i>2A</i>, while fermions give zero for the same complete final one-particle state.",
-    "Both give <i>2|A|<sup>2</sup></i> as an amplitude, for this experiment's declared coherent alternatives.",
-    "Bosons give zero and fermions give <i>2A</i>, within the approximation named in the question.",
-    "Exchange has no effect unless the particles collide, for the complete recorded event in this run."
-   ]
+    "<span class=\"fl-inline\">2A,\\ 0</span>",
+    "<span class=\"fl-inline\">4|A|^2,\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ 2A</span>",
+    "<span class=\"fl-inline\">\\sqrt2 A,\\ \\sqrt2 A</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",

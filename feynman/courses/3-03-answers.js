@@ -182,37 +182,72 @@ Feynman.add('3-03', 'answers', {
  "MCQ-19": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Use the product rule within each two-particle assignment and the sum rule across indistinguishable assignments. The probability includes an exchange cross term. If every one-particle transition amplitude is the same, the boson plus sign doubles total amplitude and enhances coincidence relative to distinguishable particles, whereas the fermion minus sign cancels occupation of the same complete one-particle state. Exchanging labels twice multiplies the state by <i>η<sup>2</sup></i>; consistency requires <i>η<sup>2</sup>=1</i>, hence <i>η=±1</i> in this setting. A hidden distinguishing degree of freedom makes the complete states different and reduces or removes exchange interference. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">D</span> and <span class=\"fl-inline\">X</span> be direct and exchanged amplitudes for the same coincidence. If unobserved final states differ, the cross term contains their overlap <span class=\"fl-inline\">s</span>.</p><span class=\"fl-display\">P=|D|^2+|X|^2\\pm2\\operatorname{Re}(D^*Xs).</span><p>A nonzero overlap and stable relative phase allow exchange interference. The particles need never collide. A fully distinguishing record makes <span class=\"fl-inline\">s=0</span>.</p>",
+  "other": {
+   "A": "<p>Exchange follows from the symmetry of amplitudes for the complete event, even for independently propagating particles.</p>",
+   "B": "<p>Orthogonal origin states suppress the cross term when the record is ignored.</p>",
+   "D": "<p>Each mixed product contains both amplitudes, so a single surviving assignment has no exchange interference.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Use the product rule within each two-particle assignment and the sum rule across indistinguishable assignments. The probability includes an exchange cross term. If every one-particle transition amplitude is the same, the boson plus sign doubles total amplitude and enhances coincidence relative to distinguishable particles, whereas the fermion minus sign cancels occupation of the same complete one-particle state. Exchanging labels twice multiplies the state by <i>η<sup>2</sup></i>; consistency requires <i>η<sup>2</sup>=1</i>, hence <i>η=±1</i> in this setting. A hidden distinguishing degree of freedom makes the complete states different and reduces or removes exchange interference. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>For two noninteracting particles in distinct input modes <span class=\"fl-inline\">a,b</span> and distinct output modes <span class=\"fl-inline\">c,d</span>, the direct product is <span class=\"fl-inline\">D=A(c\\leftarrow a)A(d\\leftarrow b)</span>. The exchange product is <span class=\"fl-inline\">X=A(d\\leftarrow a)A(c\\leftarrow b)</span>. For indistinguishable assignments with the same internal state,</p><span class=\"fl-display\">\\mathcal A_{\\rm B}=D+X,\\qquad \\mathcal A_{\\rm F}=D-X.</span><p>Bose symmetry and Fermi antisymmetry apply to the complete states. This ordinary sign rule assumes the three-dimensional setting of the lesson.</p>",
+  "other": {
+   "A": "<p>This reverses the exchange symmetries. Bosons are symmetric under particle interchange.</p>",
+   "B": "<p>The requested quantities are complex amplitudes. Squaring products separately removes the exchange phase.</p>",
+   "C": "<p>Multiplying the two alternatives would require both assignments at once.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Use the product rule within each two-particle assignment and the sum rule across indistinguishable assignments. The probability includes an exchange cross term. If every one-particle transition amplitude is the same, the boson plus sign doubles total amplitude and enhances coincidence relative to distinguishable particles, whereas the fermion minus sign cancels occupation of the same complete one-particle state. Exchanging labels twice multiplies the state by <i>η<sup>2</sup></i>; consistency requires <i>η<sup>2</sup>=1</i>, hence <i>η=±1</i> in this setting. A hidden distinguishing degree of freedom makes the complete states different and reduces or removes exchange interference. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>Each assignment is a joint event. For independent propagation, <span class=\"fl-inline\">a\\to d</span> <b>and</b> <span class=\"fl-inline\">b\\to c</span> give the product of the two amplitudes. The direct <b>or</b> exchanged assignment can produce the same final record. At that step the amplitudes combine with the statistics sign before taking the absolute square.</p>",
+  "other": {
+   "A": "<p>One detection alone does not specify the coincidence. Both particles must reach their assigned outputs.</p>",
+   "C": "<p>Prematurely squaring the individual amplitudes would erase the relative phase between assignments.</p>",
+   "D": "<p>The direct and exchanged assignments are alternative ways to obtain one outcome.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The checks test the result independently of its derivation: Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>A swap of the dummy labels exchanges <span class=\"fl-inline\">D</span> and <span class=\"fl-inline\">X</span>. The symmetric sum <span class=\"fl-inline\">D+X</span> stays fixed, while the antisymmetric difference becomes <span class=\"fl-inline\">X-D=-(D-X)</span>. Both absolute squares stay fixed. A change of a dummy label cannot create a new detector event.</p>",
+  "other": {
+   "B": "<p>The antisymmetric amplitude is required to acquire a minus sign under interchange.</p>",
+   "C": "<p>The squared magnitude of a negative amplitude is the same as before and remains nonnegative.</p>",
+   "D": "<p>Counting a second event for a dummy relabeling would double-count the same physical detection.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The model was derived under stated assumptions and stops at this boundary: The <i>±</i> classification applies to ordinary bosons and fermions in three spatial dimensions. Two-dimensional systems permit anyonic exchange phases. Composite particles behave bosonically or fermionically only within regimes where internal structure is not resolved. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>For a spin-preserving apparatus, the assignments can end in <span class=\"fl-inline\">|\\uparrow_c\\downarrow_d\\rangle</span> and <span class=\"fl-inline\">|\\downarrow_c\\uparrow_d\\rangle</span>. These detector spin states are orthogonal. Even without reading the spins one obtains <span class=\"fl-inline\">P=|D|^2+|X|^2</span> for this pair. The particles still obey their original exchange statistics.</p>",
+  "other": {
+   "A": "<p>A change in distinguishability does not change the particle species or its statistics.</p>",
+   "C": "<p>Ignoring an outcome means summing probabilities over the orthogonal records.</p>",
+   "D": "<p>The exchange product can remain nonzero. Its overlap with the other final spin assignment vanishes.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Direct and exchanged amplitudes are equal there; the bosonic plus sign doubles amplitude, the fermionic minus sign cancels it, and distinguishable alternatives add as probabilities. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>At <span class=\"fl-inline\">90^\\circ</span> both assignments have amplitude <span class=\"fl-inline\">f</span>. For spinless bosons the amplitude is <span class=\"fl-inline\">f+f</span> and for parallel-spin fermions it is <span class=\"fl-inline\">f-f</span>. Distinguishable alternatives contribute separate intensities. The three values are therefore <span class=\"fl-inline\">4|f|^2</span>, zero and <span class=\"fl-inline\">2|f|^2</span> respectively.</p>",
+  "other": {
+   "A": "<p>Adding probabilities for every pair misses Bose enhancement and Fermi cancellation.</p>",
+   "C": "<p>This assigns the antisymmetric combination to bosons and the symmetric one to parallel-spin fermions.</p>",
+   "D": "<p>The origin labels distinguish the last pair, so those two contributions add as intensities.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The direct and exchange products add with plus sign for bosons and minus sign for fermions. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>Equal <b>complex</b> products mean that <span class=\"fl-inline\">D=X=A</span>, including their phases. Thus <span class=\"fl-inline\">\\mathcal A_{\\rm B}=A+A=2A</span> and <span class=\"fl-inline\">\\mathcal A_{\\rm F}=A-A=0</span>. For fermions, attempts to occupy the very same complete one-particle state likewise cancel by antisymmetry. Equal spatial orbitals with different spins are distinct complete states.</p>",
+  "other": {
+   "B": "<p>The first quantity is an intensity, whereas the question asks for amplitudes.</p>",
+   "C": "<p>Fermions take the relative minus sign for the stated spin preparation.</p>",
+   "D": "<p>Equal nonzero amplitudes for both species would give the same intensity and miss the exchange term.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "C",
