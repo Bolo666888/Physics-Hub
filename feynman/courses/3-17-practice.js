@@ -632,25 +632,29 @@ Feynman.add('3-17', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Rotation generator",
-   "prompt": "<p>A state has <i>J<sub>z</sub>=m</i>ℏ.</p><p><b>(a) (3 points)</b> State the infinitesimal convention.</p><p><b>(b) (3 points)</b> Integrate to a finite phase.</p><p><b>(c) (3 points)</b> Evaluate <i>2π</i> for integer and half-integer <i>m</i>.</p><p><b>(d) (3 points)</b> Explain an interference test of the spinor sign.</p>"
+   "prompt": "<p>A state has <i>J<sub>z</sub>=m</i>ℏ.</p><p><b>(a) (3 points)</b> State the infinitesimal convention.</p><p><b>(b) (3 points)</b> Integrate to a finite phase.</p><p><b>(c) (3 points)</b> Evaluate <i>2π</i> for integer and half-integer <i>m</i>.</p><p><b>(d) (3 points)</b> Explain an interference test of the spinor sign.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Translation and momentum",
-   "prompt": "<p>A wave is actively displaced to the right along <i>x</i>.</p><p><b>(a) (3 points)</b> Write the translation phase for definite momentum.</p><p><b>(b) (3 points)</b> Derive the generator relation and coordinate action.</p><p><b>(c) (3 points)</b> Explain momentum conservation from homogeneous space.</p><p><b>(d) (3 points)</b> Break homogeneity with a wall.</p>"
+   "prompt": "<p>A wave is actively displaced to the right along <i>x</i>.</p><p><b>(a) (3 points)</b> Write the translation phase for definite momentum.</p><p><b>(b) (3 points)</b> Derive the generator relation and coordinate action.</p><p><b>(c) (3 points)</b> Explain momentum conservation from homogeneous space.</p><p><b>(d) (3 points)</b> Break homogeneity with a wall.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Time translation and energy",
-   "prompt": "<p>A coherent state contains energies <i>E<sub>1</sub>,E<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write each time phase.</p><p><b>(b) (3 points)</b> Find the relative beat frequency.</p><p><b>(c) (3 points)</b> Explain energy conservation from time homogeneity.</p><p><b>(d) (3 points)</b> Add an external periodic drive.</p>"
+   "prompt": "<p>A coherent state contains energies <i>E<sub>1</sub>,E<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write each time phase.</p><p><b>(b) (3 points)</b> Find the relative beat frequency.</p><p><b>(c) (3 points)</b> Explain energy conservation from time homogeneity.</p><p><b>(d) (3 points)</b> Add an external periodic drive.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Active and passive rotations",
-   "prompt": "<p>Two derivations use opposite rotation signs.</p><p><b>(a) (3 points)</b> Define the two viewpoints.</p><p><b>(b) (3 points)</b> Show why probabilities can agree.</p><p><b>(c) (3 points)</b> Diagnose a mixed calculation.</p><p><b>(d) (3 points)</b> Give a safe workflow.</p>"
+   "prompt": "<p>Two derivations use opposite rotation signs.</p><p><b>(a) (3 points)</b> Define the two viewpoints.</p><p><b>(b) (3 points)</b> Show why probabilities can agree.</p><p><b>(c) (3 points)</b> Diagnose a mixed calculation.</p><p><b>(d) (3 points)</b> Give a safe workflow.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-09",
