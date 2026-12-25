@@ -604,121 +604,141 @@ Feynman.add('1-06', 'practice', {
    "id": "FRQ-01",
    "page": 13,
    "title": "Probability, information, and repeatability",
-   "prompt": "<p>A sealed box contains one token prepared by one of two machines. Machine <i>M<sub>1</sub></i> produces a red token with probability <i>0.20</i>; machine <i>M<sub>2</sub></i> produces red with probability <i>0.80</i>. Before any further information, the machines are equally likely to have been used.</p><p><b>(a) [2 points]</b> Define a trial, outcome, and event appropriate to this situation.</p><p><b>(b) [3 points]</b> Calculate the unconditional probability that the token is red.</p><p><b>(c) [3 points]</b> After learning that <i>M<sub>2</sub></i> was used, state the new probability of red and explain why changing the probability does not change the token.</p><p><b>(d) [4 points]</b> Explain what \"equivalently prepared repetitions\" would mean here and identify two ways an experimental series could violate that condition.</p>"
+   "prompt": "<p>A sealed box contains one token prepared by one of two machines. Machine <i>M<sub>1</sub></i> produces a red token with probability <i>0.20</i>; machine <i>M<sub>2</sub></i> produces red with probability <i>0.80</i>. Before any further information, the machines are equally likely to have been used.</p><p><b>(a) [2 points]</b> Define a trial, outcome, and event appropriate to this situation.</p><p><b>(b) [3 points]</b> Calculate the unconditional probability that the token is red.</p><p><b>(c) [3 points]</b> After learning that <i>M<sub>2</sub></i> was used, state the new probability of red and explain why changing the probability does not change the token.</p><p><b>(d) [4 points]</b> Explain what \"equivalently prepared repetitions\" would mean here and identify two ways an experimental series could violate that condition.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 13,
    "title": "Addition, multiplication, and independence",
-   "prompt": "<p>One card is drawn from a standard 52-card deck, replaced, shuffled, and then a second card is drawn.</p><p><b>(a) [2 points]</b> Find the probability that the first card is a heart or a king.</p><p><b>(b) [3 points]</b> Find the probability that both cards are hearts.</p><p><b>(c) [3 points]</b> Find the probability that at least one of the two cards is a heart, using a complement.</p><p><b>(d) [4 points]</b> Repeat part (b) if the first card is not replaced, and explain precisely why the two calculations differ.</p>"
+   "prompt": "<p>One card is drawn from a standard 52-card deck, replaced, shuffled, and then a second card is drawn.</p><p><b>(a) [2 points]</b> Find the probability that the first card is a heart or a king.</p><p><b>(b) [3 points]</b> Find the probability that both cards are hearts.</p><p><b>(c) [3 points]</b> Find the probability that at least one of the two cards is a heart, using a complement.</p><p><b>(d) [4 points]</b> Repeat part (b) if the first card is not replaced, and explain precisely why the two calculations differ.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 13,
    "title": "A detector and conditional evidence",
-   "prompt": "<p>A radiation monitor alarms on <i>95%</i> of intervals that truly contain a source and on <i>2%</i> of source-free intervals. A source is present in <i>1%</i> of monitored intervals.</p><p><b>(a) [2 points]</b> Draw or describe a probability tree with all first- and second-stage branch probabilities.</p><p><b>(b) [3 points]</b> Calculate the probability that an arbitrary interval produces an alarm.</p><p><b>(c) [3 points]</b> Calculate <i>P(source|alarm)</i>.</p><p><b>(d) [4 points]</b> Explain why a high sensitivity does not by itself make most alarms true positives, and describe how the answer would change if source prevalence increased.</p>"
+   "prompt": "<p>A radiation monitor alarms on <i>95%</i> of intervals that truly contain a source and on <i>2%</i> of source-free intervals. A source is present in <i>1%</i> of monitored intervals.</p><p><b>(a) [2 points]</b> Draw or describe a probability tree with all first- and second-stage branch probabilities.</p><p><b>(b) [3 points]</b> Calculate the probability that an arbitrary interval produces an alarm.</p><p><b>(c) [3 points]</b> Calculate <i>P(source|alarm)</i>.</p><p><b>(d) [4 points]</b> Explain why a high sensitivity does not by itself make most alarms true positives, and describe how the answer would change if source prevalence increased.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Cross section and target thickness",
-   "prompt": "<p>A thin target of transverse area <i>A=5.0×10<sup>−4</sup> m<sup>2</sup></i> contains <i>n=2.0×10<sup>15</sup></i> nuclei relevant to a process with cross section <i>σ=4.0×10<sup>−24</sup> m<sup>2</sup></i>. A beam contains <i>3.0×10<sup>9</sup></i> projectiles.</p><p><b>(a) [2 points]</b> Calculate the areal number density <i>n/A</i>.</p><p><b>(b) [3 points]</b> Calculate the thin-target interaction probability for one projectile.</p><p><b>(c) [3 points]</b> Calculate the expected number of interactions in the beam and identify the probability model you would use for the event count under independent trials.</p><p><b>(d) [4 points]</b> Explain why the linear formula cannot remain valid for arbitrarily thick targets and give two physical or statistical effects omitted by the thin-target approximation.</p>"
+   "prompt": "<p>A thin target of transverse area <i>A=5.0×10<sup>−4</sup> m<sup>2</sup></i> contains <i>n=2.0×10<sup>15</sup></i> nuclei relevant to a process with cross section <i>σ=4.0×10<sup>−24</sup> m<sup>2</sup></i>. A beam contains <i>3.0×10<sup>9</sup></i> projectiles.</p><p><b>(a) [2 points]</b> Calculate the areal number density <i>n/A</i>.</p><p><b>(b) [3 points]</b> Calculate the thin-target interaction probability for one projectile.</p><p><b>(c) [3 points]</b> Calculate the expected number of interactions in the beam and identify the probability model you would use for the event count under independent trials.</p><p><b>(d) [4 points]</b> Explain why the linear formula cannot remain valid for arbitrarily thick targets and give two physical or statistical effects omitted by the thin-target approximation.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
    "page": 14,
    "title": "Paths and the exact binomial distribution",
-   "prompt": "<p>A communication bit is received correctly with probability <i>p=0.90</i>, independently from bit to bit. A block contains <i>6</i> bits.</p><p><b>(a) [2 points]</b> Calculate the number of distinct sequences containing exactly five correct bits.</p><p><b>(b) [3 points]</b> Calculate the probability of exactly five correct bits.</p><p><b>(c) [3 points]</b> Calculate the probability of at least five correct bits.</p><p><b>(d) [4 points]</b> Derive the general binomial expression by explaining separately the factors <i>C(n,k)</i>, <i>p<sup>k</sup></i>, and <i>(1-p)<sup>n-k</sup></i>, and list the assumptions that make the derivation valid.</p>"
+   "prompt": "<p>A communication bit is received correctly with probability <i>p=0.90</i>, independently from bit to bit. A block contains <i>6</i> bits.</p><p><b>(a) [2 points]</b> Calculate the number of distinct sequences containing exactly five correct bits.</p><p><b>(b) [3 points]</b> Calculate the probability of exactly five correct bits.</p><p><b>(c) [3 points]</b> Calculate the probability of at least five correct bits.</p><p><b>(d) [4 points]</b> Derive the general binomial expression by explaining separately the factors <i>C(n,k)</i>, <i>p<sup>k</sup></i>, and <i>(1-p)<sup>n-k</sup></i>, and list the assumptions that make the derivation valid.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 14,
    "title": "Mean, variance, and relative fluctuation",
-   "prompt": "<p>A counter independently registers each of <i>N=1600</i> incident particles with probability <i>p=0.25</i>.</p><p><b>(a) [2 points]</b> Find the expected registered count.</p><p><b>(b) [3 points]</b> Find the variance and standard deviation of the registered count.</p><p><b>(c) [3 points]</b> Find the standard deviation of the registered fraction <i>K/N</i>.</p><p><b>(d) [4 points]</b> If <i>N</i> is multiplied by <i>100</i> at the same <i>p</i>, compare the scaling of the expected count, count standard deviation, and fraction standard deviation. Explain why larger absolute fluctuation can coexist with greater relative stability.</p>"
+   "prompt": "<p>A counter independently registers each of <i>N=1600</i> incident particles with probability <i>p=0.25</i>.</p><p><b>(a) [2 points]</b> Find the expected registered count.</p><p><b>(b) [3 points]</b> Find the variance and standard deviation of the registered count.</p><p><b>(c) [3 points]</b> Find the standard deviation of the registered fraction <i>K/N</i>.</p><p><b>(d) [4 points]</b> If <i>N</i> is multiplied by <i>100</i> at the same <i>p</i>, compare the scaling of the expected count, count standard deviation, and fraction standard deviation. Explain why larger absolute fluctuation can coexist with greater relative stability.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Is the observed fluctuation surprising?",
-   "prompt": "<p>A coin is tossed <i>400</i> times and gives <i>230</i> heads. Consider the null model of independent fair tosses.</p><p><b>(a) [2 points]</b> State the null mean and standard deviation of the head count.</p><p><b>(b) [3 points]</b> Calculate the observed standardized deviation <i>z</i>, ignoring continuity correction.</p><p><b>(c) [3 points]</b> Interpret the size of <i>z</i> without using the words \"proof\" or \"impossible.\"</p><p><b>(d) [4 points]</b> Identify two non-bias explanations besides chance that could make the null model inappropriate, and propose one follow-up procedure that distinguishes among explanations.</p>"
+   "prompt": "<p>A coin is tossed <i>400</i> times and gives <i>230</i> heads. Consider the null model of independent fair tosses.</p><p><b>(a) [2 points]</b> State the null mean and standard deviation of the head count.</p><p><b>(b) [3 points]</b> Calculate the observed standardized deviation <i>z</i>, ignoring continuity correction.</p><p><b>(c) [3 points]</b> Interpret the size of <i>z</i> without using the words \"proof\" or \"impossible.\"</p><p><b>(d) [4 points]</b> Identify two non-bias explanations besides chance that could make the null model inappropriate, and propose one follow-up procedure that distinguishes among explanations.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Binomial-to-Gaussian approximation",
-   "prompt": "<p>Let <i>K~Binomial(200,0.40)</i>.</p><p><b>(a) [2 points]</b> Calculate the binomial mean and standard deviation.</p><p><b>(b) [3 points]</b> State why a Gaussian approximation is reasonable and specify the approximating Gaussian.</p><p><b>(c) [3 points]</b> Using a continuity correction, convert <i>P(70≤ K≤90)</i> into standard-normal bounds. You need not evaluate the normal table.</p><p><b>(d) [4 points]</b> Explain what the central-limit idea does and does not claim. Give one situation in which a Gaussian approximation to a sum may be poor.</p>"
+   "prompt": "<p>Let <i>K~Binomial(200,0.40)</i>.</p><p><b>(a) [2 points]</b> Calculate the binomial mean and standard deviation.</p><p><b>(b) [3 points]</b> State why a Gaussian approximation is reasonable and specify the approximating Gaussian.</p><p><b>(c) [3 points]</b> Using a continuity correction, convert <i>P(70≤ K≤90)</i> into standard-normal bounds. You need not evaluate the normal table.</p><p><b>(d) [4 points]</b> Explain what the central-limit idea does and does not claim. Give one situation in which a Gaussian approximation to a sum may be poor.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Deriving the unbiased random walk",
-   "prompt": "<p>A one-dimensional walker starts at <i>D<sub>0</sub>=0</i>. Each independent step <i>S<sub>i</sub></i> equals <i>+s</i> or <i>-s</i> with equal probability.</p><p><b>(a) [2 points]</b> Find <i>E[S<sub>i</sub>]</i> and <i>E[S<sub>i</sub><sup>2</sup>]</i>.</p><p><b>(b) [3 points]</b> Starting from <i>D<sub>N</sub>=D<sub>N-1</sub>+S<sub>N</sub></i>, derive the recursion for <i>E[D<sub>N</sub><sup>2</sup>]</i>, explicitly treating the cross term.</p><p><b>(c) [3 points]</b> Obtain <i>E[D<sub>N</sub><sup>2</sup>]</i> and <i>D<sub>rms</sub></i> after <i>N</i> steps.</p><p><b>(d) [4 points]</b> For <i>s=0.50 mm</i> and <i>N=10<sup>6</sup></i>, compare total path length and rms displacement, and explain the different scalings.</p>"
+   "prompt": "<p>A one-dimensional walker starts at <i>D<sub>0</sub>=0</i>. Each independent step <i>S<sub>i</sub></i> equals <i>+s</i> or <i>-s</i> with equal probability.</p><p><b>(a) [2 points]</b> Find <i>E[S<sub>i</sub>]</i> and <i>E[S<sub>i</sub><sup>2</sup>]</i>.</p><p><b>(b) [3 points]</b> Starting from <i>D<sub>N</sub>=D<sub>N-1</sub>+S<sub>N</sub></i>, derive the recursion for <i>E[D<sub>N</sub><sup>2</sup>]</i>, explicitly treating the cross term.</p><p><b>(c) [3 points]</b> Obtain <i>E[D<sub>N</sub><sup>2</sup>]</i> and <i>D<sub>rms</sub></i> after <i>N</i> steps.</p><p><b>(d) [4 points]</b> For <i>s=0.50 mm</i> and <i>N=10<sup>6</sup></i>, compare total path length and rms displacement, and explain the different scalings.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 15,
    "title": "Biased random walk: drift and spread",
-   "prompt": "<p>A cell moves one micrometer right with probability <i>0.55</i> and one micrometer left with probability <i>0.45</i> every second, independently.</p><p><b>(a) [2 points]</b> Find the mean and variance of one step.</p><p><b>(b) [3 points]</b> Find the mean displacement after <i>900</i> steps.</p><p><b>(c) [3 points]</b> Find the displacement standard deviation after <i>900</i> steps.</p><p><b>(d) [4 points]</b> Compare drift to spread numerically and explain why some individual cells can still finish left of the origin even though the mean displacement is rightward.</p>"
+   "prompt": "<p>A cell moves one micrometer right with probability <i>0.55</i> and one micrometer left with probability <i>0.45</i> every second, independently.</p><p><b>(a) [2 points]</b> Find the mean and variance of one step.</p><p><b>(b) [3 points]</b> Find the mean displacement after <i>900</i> steps.</p><p><b>(c) [3 points]</b> Find the displacement standard deviation after <i>900</i> steps.</p><p><b>(d) [4 points]</b> Compare drift to spread numerically and explain why some individual cells can still finish left of the origin even though the mean displacement is rightward.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Estimating an unknown probability",
-   "prompt": "<p>An experimental switch closes successfully on <i>742</i> of <i>1000</i> independent trials.</p><p><b>(a) [2 points]</b> Give the maximum-likelihood estimate <i>p̂</i>.</p><p><b>(b) [3 points]</b> Estimate the standard error of <i>p̂</i>.</p><p><b>(c) [3 points]</b> Construct the simple approximate interval <i>p̂±2 SE</i>.</p><p><b>(d) [4 points]</b> Explain three limitations of interpreting this interval as a guaranteed range for a fixed \"true probability,\" including at least one assumption about the data-generating process.</p>"
+   "prompt": "<p>An experimental switch closes successfully on <i>742</i> of <i>1000</i> independent trials.</p><p><b>(a) [2 points]</b> Give the maximum-likelihood estimate <i>p̂</i>.</p><p><b>(b) [3 points]</b> Estimate the standard error of <i>p̂</i>.</p><p><b>(c) [3 points]</b> Construct the simple approximate interval <i>p̂±2 SE</i>.</p><p><b>(d) [4 points]</b> Explain three limitations of interpreting this interval as a guaranteed range for a fixed \"true probability,\" including at least one assumption about the data-generating process.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Constructing and using a density",
-   "prompt": "<p>A continuous random variable has density <i>p(x)=Cx<sup>2</sup></i> for <i>0≤ x≤2</i> and <i>p(x)=0</i> otherwise.</p><p><b>(a) [2 points]</b> Use normalization to find <i>C</i>, including its units if <i>x</i> is measured in meters.</p><p><b>(b) [3 points]</b> Calculate <i>P(0.5&lt;X&lt;1.5)</i>.</p><p><b>(c) [3 points]</b> Calculate <i>E[X]</i>.</p><p><b>(d) [4 points]</b> Explain why <i>P(X=1)=0</i> even though <i>p(1)&gt;0</i>, and describe how an instrument with resolution <i>0.02 m</i> changes the operational question.</p>"
+   "prompt": "<p>A continuous random variable has density <i>p(x)=Cx<sup>2</sup></i> for <i>0≤ x≤2</i> and <i>p(x)=0</i> otherwise.</p><p><b>(a) [2 points]</b> Use normalization to find <i>C</i>, including its units if <i>x</i> is measured in meters.</p><p><b>(b) [3 points]</b> Calculate <i>P(0.5&lt;X&lt;1.5)</i>.</p><p><b>(c) [3 points]</b> Calculate <i>E[X]</i>.</p><p><b>(d) [4 points]</b> Explain why <i>P(X=1)=0</i> even though <i>p(1)&gt;0</i>, and describe how an instrument with resolution <i>0.02 m</i> changes the operational question.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Gaussian shape, scale, and normalization",
-   "prompt": "<p>A family of zero-mean Gaussian displacement densities has standard deviation <i>σ=s√(N)</i>.</p><p><b>(a) [2 points]</b> Write the normalized density <i>p<sub>N</sub>(x)</i>.</p><p><b>(b) [3 points]</b> If <i>N</i> increases from <i>100</i> to <i>900</i>, state the factors by which the width and peak height change.</p><p><b>(c) [3 points]</b> For <i>s=2 mm</i> and <i>N=400</i>, estimate the probability <i>|X|&lt;80 mm</i> using the Gaussian empirical rule.</p><p><b>(d) [4 points]</b> Explain why widening and lowering the density are linked by normalization, and why a density value is not itself a probability.</p>"
+   "prompt": "<p>A family of zero-mean Gaussian displacement densities has standard deviation <i>σ=s√(N)</i>.</p><p><b>(a) [2 points]</b> Write the normalized density <i>p<sub>N</sub>(x)</i>.</p><p><b>(b) [3 points]</b> If <i>N</i> increases from <i>100</i> to <i>900</i>, state the factors by which the width and peak height change.</p><p><b>(c) [3 points]</b> For <i>s=2 mm</i> and <i>N=400</i>, estimate the probability <i>|X|&lt;80 mm</i> using the Gaussian empirical rule.</p><p><b>(d) [4 points]</b> Explain why widening and lowering the density are linked by normalization, and why a density value is not itself a probability.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 16,
    "title": "From a random walk to diffusion",
-   "prompt": "<p>A tracer diffuses in one dimension with diffusion coefficient <i>D=2.5×10<sup>−6</sup> m<sup>2</sup>/s</i>.</p><p><b>(a) [2 points]</b> Write the relation between mean-square displacement and time.</p><p><b>(b) [3 points]</b> Calculate the rms displacement after <i>20 s</i>.</p><p><b>(c) [3 points]</b> Estimate the time required for an rms displacement of <i>5.0 cm</i>.</p><p><b>(d) [4 points]</b> Distinguish diffusion from advection and explain how the time needed to diffuse a characteristic distance scales when that distance is doubled.</p>"
+   "prompt": "<p>A tracer diffuses in one dimension with diffusion coefficient <i>D=2.5×10<sup>−6</sup> m<sup>2</sup>/s</i>.</p><p><b>(a) [2 points]</b> Write the relation between mean-square displacement and time.</p><p><b>(b) [3 points]</b> Calculate the rms displacement after <i>20 s</i>.</p><p><b>(c) [3 points]</b> Estimate the time required for an rms displacement of <i>5.0 cm</i>.</p><p><b>(d) [4 points]</b> Distinguish diffusion from advection and explain how the time needed to diffuse a characteristic distance scales when that distance is doubled.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Molecular speed distributions",
-   "prompt": "<p>At one speed, a normalized molecular speed density is <i>p(v)=8.0×10<sup>−4</sup> s/m</i>. A gas sample contains <i>N=5.0×10<sup>19</sup></i> molecules, and a speed bin has width <i>Δ v=25 m/s</i>.</p><p><b>(a) [2 points]</b> Estimate the probability that one molecule lies in this bin.</p><p><b>(b) [3 points]</b> Find the expected number of molecules in the bin.</p><p><b>(c) [3 points]</b> Explain the physical origins of the <i>v<sup>2</sup></i> and <span class=\"fl-inline\">e^{-av^2}</span> factors in the Maxwell speed density.</p><p><b>(d) [4 points]</b> Distinguish speed from one Cartesian velocity component, and explain why the most probable speed, mean speed, and rms speed need not be equal.</p>"
+   "prompt": "<p>At one speed, a normalized molecular speed density is <i>p(v)=8.0×10<sup>−4</sup> s/m</i>. A gas sample contains <i>N=5.0×10<sup>19</sup></i> molecules, and a speed bin has width <i>Δ v=25 m/s</i>.</p><p><b>(a) [2 points]</b> Estimate the probability that one molecule lies in this bin.</p><p><b>(b) [3 points]</b> Find the expected number of molecules in the bin.</p><p><b>(c) [3 points]</b> Explain the physical origins of the <i>v<sup>2</sup></i> and <span class=\"fl-inline\">e^{-av^2}</span> factors in the Maxwell speed density.</p><p><b>(d) [4 points]</b> Distinguish speed from one Cartesian velocity component, and explain why the most probable speed, mean speed, and rms speed need not be equal.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Discrete mass versus continuous density",
-   "prompt": "<p>Compare a fair-coin head count <i>K</i> in <i>20</i> tosses with a continuous measured displacement <i>X</i>.</p><p><b>(a) [2 points]</b> Write a meaningful expression for <i>P(K=10)</i>.</p><p><b>(b) [3 points]</b> Explain why <i>P(X=10.000.. mm)</i> is normally zero in a continuous model.</p><p><b>(c) [3 points]</b> Write the expression for <i>P(9.5 mm&lt;X&lt;10.5 mm)</i> in terms of a density.</p><p><b>(d) [4 points]</b> Explain how a continuity correction connects these two kinds of model when a Gaussian approximates a discrete count, and state one limitation of the approximation.</p>"
+   "prompt": "<p>Compare a fair-coin head count <i>K</i> in <i>20</i> tosses with a continuous measured displacement <i>X</i>.</p><p><b>(a) [2 points]</b> Write a meaningful expression for <i>P(K=10)</i>.</p><p><b>(b) [3 points]</b> Explain why <i>P(X=10.000.. mm)</i> is normally zero in a continuous model.</p><p><b>(c) [3 points]</b> Write the expression for <i>P(9.5 mm&lt;X&lt;10.5 mm)</i> in terms of a density.</p><p><b>(d) [4 points]</b> Explain how a continuity correction connects these two kinds of model when a Gaussian approximates a discrete count, and state one limitation of the approximation.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Quantitative quantum uncertainty",
-   "prompt": "<p>An electron is prepared with position standard deviation <i>σ<sub>x</sub>=2.0×10<sup>−10</sup> m</i>.</p><p><b>(a) [2 points]</b> State the position-momentum preparation uncertainty relation and define both spreads.</p><p><b>(b) [3 points]</b> Calculate the minimum allowed <i>σ<sub>p</sub></i>.</p><p><b>(c) [3 points]</b> Calculate the corresponding minimum nonrelativistic <i>σ<sub>v</sub></i>.</p><p><b>(d) [4 points]</b> Explain why these results do not mean the electron has the calculated mean momentum, and distinguish preparation uncertainty from ordinary instrument error.</p>"
+   "prompt": "<p>An electron is prepared with position standard deviation <i>σ<sub>x</sub>=2.0×10<sup>−10</sup> m</i>.</p><p><b>(a) [2 points]</b> State the position-momentum preparation uncertainty relation and define both spreads.</p><p><b>(b) [3 points]</b> Calculate the minimum allowed <i>σ<sub>p</sub></i>.</p><p><b>(c) [3 points]</b> Calculate the corresponding minimum nonrelativistic <i>σ<sub>v</sub></i>.</p><p><b>(d) [4 points]</b> Explain why these results do not mean the electron has the calculated mean momentum, and distinguish preparation uncertainty from ordinary instrument error.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Reading the hydrogen probability cloud",
-   "prompt": "<p>The hydrogen ground-state spatial density is</p><span class=\"fl-display\">\\rho(r)=\\frac{1}{\\pi a_0^3}e^{-2r/a_0}</span><p><b>(a) [2 points]</b> Write the probability of finding the electron in a tiny volume <i>dV</i> at radius <i>r</i>.</p><p><b>(b) [3 points]</b> Derive the radial shell probability density <i>P<sub>r</sub>(r)</i>.</p><p><b>(c) [3 points]</b> Show that the nonzero maximum of <i>P<sub>r</sub>(r)</i> occurs at <i>r=a<sub>0</sub></i>.</p><p><b>(d) [4 points]</b> Reconcile \"spatial density is largest at the nucleus\" with \"most probable radius is <i>a<sub>0</sub></i>,\" and state two things the cloud picture does not represent.</p>"
+   "prompt": "<p>The hydrogen ground-state spatial density is</p><span class=\"fl-display\">\\rho(r)=\\frac{1}{\\pi a_0^3}e^{-2r/a_0}</span><p><b>(a) [2 points]</b> Write the probability of finding the electron in a tiny volume <i>dV</i> at radius <i>r</i>.</p><p><b>(b) [3 points]</b> Derive the radial shell probability density <i>P<sub>r</sub>(r)</i>.</p><p><b>(c) [3 points]</b> Show that the nonzero maximum of <i>P<sub>r</sub>(r)</i> occurs at <i>r=a<sub>0</sub></i>.</p><p><b>(d) [4 points]</b> Reconcile \"spatial density is largest at the nucleus\" with \"most probable radius is <i>a<sub>0</sub></i>,\" and state two things the cloud picture does not represent.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Classical and quantum uses of probability",
-   "prompt": "<p>Consider (i) a classical gas whose molecular microstate is unrecorded and (ii) identically prepared electrons in a quantum state.</p><p><b>(a) [2 points]</b> Give one probability distribution appropriate to each system.</p><p><b>(b) [3 points]</b> Explain how probability can be a practical coarse-graining in the classical case.</p><p><b>(c) [3 points]</b> Explain what is stronger about the quantum claim encoded by <i>σ<sub>x</sub>σ<sub>p</sub>≥ℏ/2</i>.</p><p><b>(d) [4 points]</b> Identify one shared mathematical feature and two physical-interpretation differences. Avoid claiming that the uncertainty inequality alone chooses a unique interpretation of quantum mechanics.</p>"
+   "prompt": "<p>Consider (i) a classical gas whose molecular microstate is unrecorded and (ii) identically prepared electrons in a quantum state.</p><p><b>(a) [2 points]</b> Give one probability distribution appropriate to each system.</p><p><b>(b) [3 points]</b> Explain how probability can be a practical coarse-graining in the classical case.</p><p><b>(c) [3 points]</b> Explain what is stronger about the quantum claim encoded by <i>σ<sub>x</sub>σ<sub>p</sub>≥ℏ/2</i>.</p><p><b>(d) [4 points]</b> Identify one shared mathematical feature and two physical-interpretation differences. Avoid claiming that the uncertainty inequality alone chooses a unique interpretation of quantum mechanics.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Integrated probability experiment",
-   "prompt": "<p>A detector is exposed to <i>N=2500</i> independent particles. Each particle interacts with a thin target with probability <i>P<sub>C</sub>=0.004</i>. Given an interaction, the detector records it with efficiency <i>0.80</i>; it has no false counts.</p><p><b>(a) [2 points]</b> Find the probability that one incident particle produces a recorded count.</p><p><b>(b) [3 points]</b> Find the mean and standard deviation of the recorded count.</p><p><b>(c) [3 points]</b> Approximate the probability of recording zero events using <i>(1-r)<sup>N</sup>≈ e<sup>−Nr</sup></i>, where <i>r</i> is the single-particle recorded-count probability.</p><p><b>(d) [4 points]</b> Suppose the observed count is far larger than expected. Give four distinct assumptions or mechanisms to investigate before claiming new physics, and explain why \"far larger\" must be judged relative to a modeled fluctuation scale.</p>"
+   "prompt": "<p>A detector is exposed to <i>N=2500</i> independent particles. Each particle interacts with a thin target with probability <i>P<sub>C</sub>=0.004</i>. Given an interaction, the detector records it with efficiency <i>0.80</i>; it has no false counts.</p><p><b>(a) [2 points]</b> Find the probability that one incident particle produces a recorded count.</p><p><b>(b) [3 points]</b> Find the mean and standard deviation of the recorded count.</p><p><b>(c) [3 points]</b> Approximate the probability of recording zero events using <i>(1-r)<sup>N</sup>≈ e<sup>−Nr</sup></i>, where <i>r</i> is the single-particle recorded-count probability.</p><p><b>(d) [4 points]</b> Suppose the observed count is far larger than expected. Give four distinct assumptions or mechanisms to investigate before claiming new physics, and explain why \"far larger\" must be judged relative to a modeled fluctuation scale.</p>",
+   "section": "2"
   }
  ],
  "mcqReference": "<p>Assume independent repetitions with the same fixed parameters unless the question describes a different model.</p>",
