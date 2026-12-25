@@ -252,91 +252,91 @@ Feynman.add('2-20', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The Cartesian spatial derivatives enter symmetrically, and rotated plane waves are solutions. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>The Laplacian <span class=\"fl-inline\">\\partial_x^2+\\partial_y^2+\\partial_z^2</span> is invariant under a rotation of the axes. The frequency <span class=\"fl-inline\">\\omega=c|\\mathbf k|</span> also depends only on the length of the wave vector. Sources and boundaries can favor a direction even though the vacuum wave equation treats all directions alike.</p>",
   "other": {
-   "A": "<p>Plane waves in arbitrary directions are also solutions. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>That was a convenient special case. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>Propagation is transverse to electric field. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Plane waves in arbitrary directions are also solutions.</p>",
+   "B": "<p>That was a convenient special case.</p>",
+   "D": "<p>Propagation is transverse to electric field.</p>"
   }
  },
  "MCQ-27": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The electric amplitude is perpendicular to propagation wave vector. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\mathbf E_0=E_\\parallel\\hat{\\mathbf k}+\\mathbf E_\\perp</span>. The dot product selects only the longitudinal part,</p><span class=\"fl-display\">\\mathbf k\\cdot\\mathbf E_0=|\\mathbf k|E_\\parallel=0.</span><p>At nonzero wave number this removes one component and leaves two possible transverse polarizations.</p>",
   "other": {
-   "A": "<p>A nonzero perpendicular vector can have zero dot product. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>The condition concerns geometry, not frequency. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>A zero dot product means perpendicular for nonzero vectors. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>A nonzero perpendicular vector can have zero dot product.</p>",
+   "B": "<p>The condition concerns geometry, not frequency.</p>",
+   "C": "<p>A zero dot product means perpendicular for nonzero vectors.</p>"
   }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Spatial and temporal derivatives turn the curl equation into this algebraic coupling. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Use the phase <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r-\\omega t</span> in complex exponential form. Curl supplies <span class=\"fl-inline\">i\\mathbf k\\times</span> and the time derivative supplies <span class=\"fl-inline\">-i\\omega</span>. Faraday's minus sign then gives</p><span class=\"fl-display\">i\\mathbf k\\times\\mathbf E_0=i\\omega\\mathbf B_0.</span><p>Dividing by <span class=\"fl-inline\">i</span> fixes the magnetic amplitude and the order of the cross product.</p>",
   "other": {
-   "A": "<p>The left side is scalar and cannot equal a vector. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Dynamic electric modes require magnetic fields. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>This would make electric field longitudinal. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>The left side is scalar and cannot equal a vector.</p>",
+   "C": "<p>Dynamic electric modes require magnetic fields.</p>",
+   "D": "<p>This would make electric field longitudinal.</p>"
   }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Suitable initial data decompose into wave vectors whose phases evolve independently. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Decompose suitable initial fields in unbounded vacuum into spatial Fourier modes. For each <span class=\"fl-inline\">\\mathbf k\\ne\\mathbf0</span>, keep the two transverse polarizations and evolve their phases at <span class=\"fl-inline\">\\omega=c|\\mathbf k|</span>. The equations are linear, so adding these solutions reconstructs the field evolution.</p>",
   "other": {
-   "A": "<p>Plane waves are basis functions, not literal source shapes. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>They can be represented by plane-wave superposition and also radial forms. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>Classical vacuum equations here are linear. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Plane waves are basis functions, not literal source shapes.</p>",
+   "C": "<p>A curved pulse can emerge from interference among many directions. A point-source singularity would need separate source or boundary data.</p>",
+   "D": "<p>Classical vacuum equations here are linear.</p>"
   }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 20,
-  "why": "<p>A narrow range of wave numbers produces a broad envelope. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>A single Fourier component extends across all space. Localizing a packet requires constructive interference near its center and cancellation outside. In a Gaussian example the amplitude envelope and its Fourier envelope obey</p><span class=\"fl-display\">e^{-x^2/(2a^2)}\\longleftrightarrow e^{-a^2k^2/2}</span><p>up to normalization. Halving the width <span class=\"fl-inline\">a</span> doubles the wave-number width.</p>",
   "other": {
-   "B": "<p>A perfect single frequency extends indefinitely. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Vacuum components still propagate at <i>c</i>. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>It constrains polarizations but not all wave packets. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>A perfect single frequency extends indefinitely.</p>",
+   "C": "<p>Vacuum components still propagate at <i>c</i>.</p>",
+   "D": "<p>It constrains polarizations but not all wave packets.</p>"
   }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Fields superpose first; squaring creates phase-dependent terms. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Superpose the fields before computing energy. Even the electric term alone contains a cross term,</p><span class=\"fl-display\">|\\mathbf E_1+\\mathbf E_2|^2</span><span class=\"fl-display\">=E_1^2+E_2^2+2\\mathbf E_1\\cdot\\mathbf E_2.</span><p>For two parallel, copropagating equal waves the intensity can range from zero to four times a single-wave intensity as the relative phase changes. The time-averaged Poynting vector also contains mixed terms.</p>",
   "other": {
-   "A": "<p>Interference redistributes energy while conserving it globally. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Field equations remain linear. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>They also interfere. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Interference redistributes energy while conserving it globally.</p>",
+   "C": "<p>Field equations remain linear.</p>",
+   "D": "<p>They also interfere.</p>"
   }
  },
  "MCQ-32": {
   "answer": "D",
   "page": 21,
-  "why": "<p>Rapid or incoherent phase variation cancels positive and negative cross terms. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>For two aligned sinusoidal waves the product of the fields includes a beat factor <span class=\"fl-inline\">\\cos(\\Delta\\omega\\,t+\\delta)</span>. Over many beat periods this term has nearly equal positive and negative contributions. Random relative phases can likewise average to zero. A stable phase difference can preserve interference.</p>",
   "other": {
-   "A": "<p>Averaging can remove cross terms for nonzero fields. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>That is when coherent interference persists. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>An instantaneous detector retains the cross term. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Averaging can remove cross terms for nonzero fields.</p>",
+   "B": "<p>That is when coherent interference persists.</p>",
+   "C": "<p>An instantaneous detector retains the cross term.</p>"
   }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Linear superposition does not require separate material channels in space. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>In a linear medium the total fields at one point are the sums of all component fields. A tuned receiver can separate stations by frequency. Rotating or aiming its antenna can also select a polarization or propagation direction without removing the other waves.</p>",
   "other": {
-   "B": "<p>Weaker components still contribute and can be detected selectively. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Fields are not material streams needing exclusive lanes. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>Interference is local redistribution, not general destruction. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>Weaker components still contribute and can be detected selectively.</p>",
+   "C": "<p>Fields are not material streams needing exclusive lanes.</p>",
+   "D": "<p>Interference is local redistribution, not general destruction.</p>"
   }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Detector geometry selects polarization components. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>A short straight receiving dipole samples the component along its sensitive axis <span class=\"fl-inline\">\\hat{\\mathbf a}</span>. For a linearly polarized incident wave,</p><span class=\"fl-display\">V_{\\rm rec}\\propto\\hat{\\mathbf a}\\cdot\\mathbf E=E\\cos\\theta.</span><p>At <span class=\"fl-inline\">60^\\circ</span> the voltage amplitude is halved. For the same load the received power is one quarter of its aligned value. An ideal perpendicular dipole gives a null.</p>",
   "other": {
-   "A": "<p>It changes coupling, not the source history. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>Vacuum speed remains <i>c</i>. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>Electromagnetic projection is the relevant effect. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>It changes coupling, not the source history.</p>",
+   "B": "<p>Vacuum speed remains <i>c</i>.</p>",
+   "D": "<p>Electromagnetic projection is the relevant effect.</p>"
   }
  },
  "MCQ-35": {

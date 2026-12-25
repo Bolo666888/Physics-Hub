@@ -309,7 +309,8 @@ Feynman.add('2-20', 'practice', {
     "Only the positive <i>x</i>-direction is allowed.",
     "No spatial direction is intrinsically preferred.",
     "Waves must follow the electric-field direction."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-27",
@@ -320,29 +321,32 @@ Feynman.add('2-20', 'practice', {
     "Frequency is zero.",
     "Electric amplitude is parallel to propagation.",
     "Electric transversality."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>Which Fourier-mode relation follows from Maxwell-Faraday law?</p>",
+   "prompt": "<p>For complex modes with phase <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r-\\omega t</span>, which relation follows from Maxwell–Faraday induction?</p>",
    "choices": [
     "<b><i>k</i></b> <i>·</i> <b><i>E</i></b><i><sub>0</sub>=ω</i> <b><i>B</i></b><i><sub>0</sub></i>",
     "<b><i>k</i></b> <i>×</i> <b><i>E</i></b><i><sub>0</sub>=ω</i> <b><i>B</i></b><i><sub>0</sub></i>",
     "<b><i>B</i></b><i><sub>0</sub>=</i> <b><i>0</i></b> for all modes.",
     "<b><i>E</i></b><i><sub>0</sub>=ω</i> <b><i>k</i></b>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>Why can general three-dimensional source-free waves be built from plane-wave modes?</p>",
+   "prompt": "<p>Why can suitable source-free electromagnetic pulses in unbounded vacuum be built from plane-wave modes?</p>",
    "choices": [
     "Every real source is an infinite flat sheet.",
     "Linearity and Fourier completeness allow superposition of transverse modes.",
     "Spherical waves cannot exist.",
     "Maxwell equations are nonlinear."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
@@ -353,7 +357,8 @@ Feynman.add('2-20', 'practice', {
     "All pulses are exactly monochromatic.",
     "Wave speed becomes zero.",
     "Transversality forbids localization."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
@@ -364,7 +369,8 @@ Feynman.add('2-20', 'practice', {
     "Energy is quadratic in total fields and contains interference cross terms.",
     "Maxwell equations become nonlinear.",
     "The magnetic fields vanish."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
@@ -375,29 +381,32 @@ Feynman.add('2-20', 'practice', {
     "Whenever waves have the same frequency and stable phase.",
     "Whenever the detector is ideal and instantaneous.",
     "When phases vary randomly or frequencies differ enough over the detector averaging interval."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 12,
    "prompt": "<p>How can many electromagnetic signals occupy the same room?</p>",
    "choices": [
-    "Their fields add at every point; frequency, direction, phase, and polarization distinguish components.",
+    "Fields add locally, and signals can differ in frequency, phase, direction and polarization.",
     "Only the strongest field exists.",
     "Each signal owns a separate microscopic tunnel.",
     "They annihilate one another permanently."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>Why might rotating an antenna change a detected plane-wave signal?</p>",
+   "prompt": "<p>Why might rotating a short dipole antenna change the signal it receives from a linearly polarized plane wave?</p>",
    "choices": [
     "Rotation creates the distant source.",
     "Rotation changes the wave's vacuum speed.",
     "The antenna responds to a projection of electric field along its sensitive axis.",
     "Antenna orientation affects only gravity."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
