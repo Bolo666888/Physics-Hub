@@ -63,7 +63,7 @@ Feynman.add('1-20', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Let <b><i>A</i></b><i>=(2,-1,3)</i> and <b><i>B</i></b><i>=(1,4,-2)</i>. Then</p><span class=\"fl-display\">\\mathbf A\\times\\mathbf B=((-1)(-2)-3(4),\\,3(1)-2(-2),\\,2(4)-(-1)(1))=(-10,7,9)</span><p>The dot products <i>(-10,7,9)·(2,-1,3)=0</i> and <i>(-10,7,9)·(1,4,-2)=0</i> verify perpendicularity. Reversing order gives <i>(10,-7,-9)</i>.</p>",
+    "body": "<p><b>Problem.</b> For <span class=\"fl-inline\">\\mathbf A=(2,-1,3)</span> and <span class=\"fl-inline\">\\mathbf B=(1,4,-2)</span>, find <span class=\"fl-inline\">\\mathbf A\\times\\mathbf B</span>, check its direction and reverse the order.</p><p><b>Solution.</b> Start with the <span class=\"fl-inline\">x</span> component <span class=\"fl-inline\">A_yB_z-A_zB_y</span>. Advance the indices cyclically to get the other components. In particular the <span class=\"fl-inline\">y</span> component begins with <span class=\"fl-inline\">A_zB_x</span>, so its sign depends on keeping this order.</p><span class=\"fl-display\">\\mathbf A\\times\\mathbf B=((-1)(-2)-3(4),\\,3(1)-2(-2),\\,2(4)-(-1)(1))=(-10,7,9)</span><p>Check perpendicularity by taking two dot products.</p><span class=\"fl-display\">\\begin{aligned}(-10,7,9)\\cdot\\mathbf A&amp;=-20-7+27=0,\\\\(-10,7,9)\\cdot\\mathbf B&amp;=-10+28-18=0.\\end{aligned}</span><p>These tests alone cannot distinguish the two opposite normals. The order fixes the sign. Interchanging the vectors reverses every difference of products, giving <span class=\"fl-inline\">(10,-7,-9)</span>.</p>",
     "heading": "Worked example 4 - Cross product by components and geometry",
     "kind": "example"
    },
@@ -83,10 +83,10 @@ Feynman.add('1-20', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If <b><i>τ</i></b><i>·</i><b><i>L</i></b><i>=0</i>, can angular momentum change?</p>",
+    "body": "<p>If <span class=\"fl-inline\">\\boldsymbol\\tau\\cdot\\mathbf L=0</span>, can a nonzero angular momentum vector still change?</p>",
     "heading": "Concept check 2",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Yes. Its magnitude has instantaneous derivative zero, but its direction can change. Gyroscopic precession is the central example.</p>"
+    "answer": "<p>Yes. Use <span class=\"fl-inline\">\\boldsymbol\\tau=d\\mathbf L/dt</span> to differentiate the squared magnitude.</p><span class=\"fl-display\">\\frac{d}{dt}|\\mathbf L|^2=2\\mathbf L\\cdot\\boldsymbol\\tau=0.</span><p>A perpendicular torque can turn <span class=\"fl-inline\">\\mathbf L</span> without changing its length. If the condition holds only at one instant, the conclusion about its length is also instantaneous.</p>"
    },
    {
     "body": "<p>For an infinitesimal rigid rotation, the axis and rate are represented by axial vector <b><i>ω</i></b>. The velocity of a point relative to a point on the axis is</p><span class=\"fl-display\">\\mathbf v=\\boldsymbol\\omega\\times\\mathbf r</span><p>Only the component of <b><i>r</i></b> perpendicular to the axis contributes. The speed is <i>ω r<sub>⊥</sub></i>, and direction is tangential.</p><p>If <b><i>ω</i></b> is constant in an inertial frame,</p><span class=\"fl-display\">\\mathbf a=\\boldsymbol\\omega\\times(\\boldsymbol\\omega\\times\\mathbf r)</span><p>which points inward toward the axis. If angular velocity changes,</p><span class=\"fl-display\">\\mathbf a=\\dot{\\boldsymbol\\omega}\\times\\mathbf r+\\boldsymbol\\omega\\times(\\boldsymbol\\omega\\times\\mathbf r)</span>",
@@ -205,7 +205,7 @@ Feynman.add('1-20', 'lessons', [
     "body": "<p>If a wheel's spin direction reverses while gravity torque is unchanged, what happens to slow precession direction?</p>",
     "heading": "Concept check 5",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> <b><i>L</i></b> reverses. To preserve <b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>, <b><i>Ω</i></b> reverses.</p>"
+    "answer": "<p>The slow precession reverses. The wheel’s spin angular momentum changes sign. To keep the same gravitational torque in <span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\Omega\\times\\mathbf L</span>, the precession vector must reverse too. The two minus signs cancel in the cross product.</p>"
    }
   ]
  },
@@ -235,10 +235,10 @@ Feynman.add('1-20', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>If a body rotates exactly about one principal axis, must <b><i>L</i></b> be parallel to <b><i>ω</i></b>?</p>",
+    "body": "<p>If a body spins exactly about a principal axis with positive moment of inertia, must <span class=\"fl-inline\">\\mathbf L</span> point along <span class=\"fl-inline\">\\boldsymbol\\omega</span>?</p>",
     "heading": "Concept check 6",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Yes. Only one component is nonzero, so the inertia tensor scales that component without changing direction.</p>"
+    "answer": "<p>Yes. In principal axes the inertia tensor is diagonal. For rotation about the third axis, <span class=\"fl-inline\">\\boldsymbol\\omega=(0,0,\\omega_3)</span> gives <span class=\"fl-inline\">\\mathbf L=(0,0,I_3\\omega_3)</span>. A positive <span class=\"fl-inline\">I_3</span> changes the magnitude and keeps the direction. With two components and unequal moments, the direction can change.</p>"
    },
    {
     "body": "<p>If external torque is zero about the center of mass,</p><span class=\"fl-display\">\\left(\\frac{d\\mathbf L}{dt}\\right)_{\\mathrm{inertial}}=\\mathbf0</span><p>Thus <b><i>L</i></b> is fixed in inertial space. The body axes rotate, however, so components of that fixed vector in the body frame can change. Since <b><i>L</i></b><i>=</i><b><i>Iω</i></b> in the rotating body frame, <b><i>ω</i></b> can change direction relative to the body even though inertial <b><i>L</i></b> remains constant.</p><p>For any vector,</p><span class=\"fl-display\">\\left(\\frac{d\\mathbf A}{dt}\\right)_{\\mathrm{inertial}}=\\left(\\frac{d\\mathbf A}{dt}\\right)_{\\mathrm{body}}+\\boldsymbol\\omega\\times\\mathbf A</span><p>Apply this to <b><i>L</i></b> and set the inertial derivative equal to torque:</p><span class=\"fl-display\">\\boldsymbol\\tau=\\left(\\frac{d\\mathbf L}{dt}\\right)_{\\mathrm{body}}+\\boldsymbol\\omega\\times\\mathbf L</span><p>In principal components this yields Euler's equations:</p><span class=\"fl-display\">\\tau_1=A\\dot\\omega_1+(C-B)\\omega_2\\omega_3</span><span class=\"fl-display\">\\tau_2=B\\dot\\omega_2+(A-C)\\omega_3\\omega_1</span><span class=\"fl-display\">\\tau_3=C\\dot\\omega_3+(B-A)\\omega_1\\omega_2</span><p>Even with <b><i>τ</i></b><i>=</i><b><i>0</i></b>, the component derivatives need not vanish.</p>",
