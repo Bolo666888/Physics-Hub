@@ -603,7 +603,7 @@ Feynman.add('1-31', 'practice', {
    "id": "FRQ-09",
    "page": 17,
    "title": "Energy carried by a wave",
-   "prompt": "<p>A sinusoidal plane wave in vacuum has peak electric field <i>E<sub>0</sub>=750 V m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Use a thin-sheet energy-balance argument to justify <i>mean(S)=ε<sub>0</sub>cmean(E<sup>2</sup>)</i>.</p><p><b>(b) (3 points)</b> Calculate rms electric field and average intensity.</p><p><b>(c) (3 points)</b> Find the power crossing an area of <i>3.00 cm<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Check units and explain why the same formula should not be applied unchanged to every lossy, magnetic, or anisotropic medium.</p>"
+   "prompt": "<p>A sinusoidal plane wave in vacuum has peak electric field <i>E<sub>0</sub>=750 V m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Use a thin-sheet energy-balance argument to justify <span class=\"fl-inline\">\\langle S\\rangle=\\epsilon_0c\\langle E^2\\rangle</span>.</p><p><b>(b) (3 points)</b> Calculate rms electric field and average intensity.</p><p><b>(c) (3 points)</b> Find the power incident normally on an area of <i>3.00 cm<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Check units and explain why the same formula should not be applied unchanged to every lossy, magnetic, or anisotropic medium.</p>"
   },
   {
    "id": "FRQ-10",
@@ -621,7 +621,7 @@ Feynman.add('1-31', 'practice', {
    "id": "FRQ-12",
    "page": 17,
    "title": "Interferometric measurement of index",
-   "prompt": "<p>One arm of a two-beam interferometer contains a gas cell of length <i>L=10.0 cm</i>. Filling the evacuated cell at <i>λ<sub>0</sub>=632.8 nm</i> shifts <i>42.0</i> fringes.</p><p><b>(a) (3 points)</b> Relate fringe shift to extra phase cycles.</p><p><b>(b) (3 points)</b> Calculate <i>n-1</i>.</p><p><b>(c) (3 points)</b> If fringe counting uncertainty is <i>0.20</i> fringe, estimate uncertainty in <i>n-1</i>.</p><p><b>(d) (3 points)</b> Name two systematic effects and explain how each biases or broadens the result.</p>"
+   "prompt": "<p>In one arm of a two-beam interferometer the light passes once through a gas cell of length <i>L=10.0 cm</i>. Filling the evacuated cell at <i>λ<sub>0</sub>=632.8 nm</i> shifts <i>42.0</i> fringes.</p><p><b>(a) (3 points)</b> Relate fringe shift to extra phase cycles.</p><p><b>(b) (3 points)</b> Calculate <i>n-1</i>.</p><p><b>(c) (3 points)</b> If fringe counting uncertainty is <i>0.20</i> fringe, estimate uncertainty in <i>n-1</i>.</p><p><b>(d) (3 points)</b> Name two systematic effects and explain how each biases or broadens the result.</p>"
   },
   {
    "id": "FRQ-13",
