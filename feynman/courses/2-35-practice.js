@@ -639,31 +639,36 @@ Feynman.add('2-35', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Rabi resonance dip",
-   "prompt": "<p>A focused molecular beam crosses a uniform bias field and a weak transverse radiofrequency region between two gradient magnets.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A Rabi beam apparatus refocuses atoms that keep their initial magnetic projection. A uniform bias field <span class=\"fl-inline\">B_0</span> and a weak transverse radiofrequency field lie between the two gradient magnets.</p><p><b>(a) (3 points)</b> State the resonance condition in angular frequency and identify the function of the gradients.</p><p><b>(b) (3 points)</b> Why can the count rate at a narrow exit slit fall on resonance?</p><p><b>(c) (3 points)</b> What gyromagnetic information can a resonance-center measurement give? What can broaden the line?</p><p><b>(d) (3 points)</b> Double the beam speed through a fixed interaction length. Predict the effect on the ideal center and transit-time width.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Driven two-state probability",
-   "prompt": "<p>A two-state magnetic transition is driven for time <i>τ</i> with Rabi rate <i>Ω<sub>1</sub></i> and detuning <i>Δ</i>.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A coherent two-state transition is driven for time <span class=\"fl-inline\">\\tau</span>. In the rotating-wave approximation take <span class=\"fl-inline\">H=(\\hbar/2)\\begin{pmatrix}-\\Delta&amp;\\Omega_1\\\\\\Omega_1&amp;\\Delta\\end{pmatrix}</span> in the rotating frame and start in state 1.</p><p><b>(a) (3 points)</b> Distinguish the detuning and coupling and find <span class=\"fl-inline\">H^2</span>.</p><p><b>(b) (3 points)</b> Evaluate the evolution operator and derive the probability of state 2.</p><p><b>(c) (3 points)</b> Give the first inversion time on resonance and bound the probability for <span class=\"fl-inline\">|\\Delta|=3\\Omega_1</span>.</p><p><b>(d) (3 points)</b> Which assumptions can fail under very strong driving?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Magnetic-dipole selection",
-   "prompt": "<p>A spin-<i>3/2</i> ladder is excited by a weak transverse oscillating field.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A <span class=\"fl-inline\">j=3/2</span> multiplet is driven by a weak field oscillating along <span class=\"fl-inline\">x</span> in a bias field along <span class=\"fl-inline\">z</span>. Assume the moment is proportional to <span class=\"fl-inline\">\\mathbf J</span>.</p><p><b>(a) (3 points)</b> Express the transverse perturbation with ladder operators.</p><p><b>(b) (3 points)</b> List the connected pairs at first order and explain whether <span class=\"fl-inline\">-3/2</span> couples directly to <span class=\"fl-inline\">+1/2</span>.</p><p><b>(c) (3 points)</b> How many distinct resonance frequencies appear for a strictly linear Zeeman ladder?</p><p><b>(d) (3 points)</b> What could split the lines or enable a weak transition between nominally unconnected states?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Two-state partition function",
-   "prompt": "<p>Independent moments have energies <i>E<sub>±</sub>=-/+μ B</i>.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>Independent moments have projections <span class=\"fl-inline\">+\\mu</span> and <span class=\"fl-inline\">-\\mu</span> with corresponding energies <span class=\"fl-inline\">-\\mu B</span> and <span class=\"fl-inline\">+\\mu B</span>. Let <span class=\"fl-inline\">N</span> be the number per volume.</p><p><b>(a) (3 points)</b> Write the single-moment partition function and normalized probabilities.</p><p><b>(b) (3 points)</b> Obtain the magnetization by averaging over projections.</p><p><b>(c) (3 points)</b> Test reversal, the weak-field slope and saturation.</p><p><b>(d) (3 points)</b> How would unequal statistical weights <span class=\"fl-inline\">d_+</span> and <span class=\"fl-inline\">d_-</span> change the population ratio?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Curie limit",
-   "prompt": "<p>A spin-half paramagnet operates with <i>x=μ B/(k<sub>B</sub>T)&lt;&lt;1</i>.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A dilute independent spin-half paramagnet has <span class=\"fl-inline\">M=N\\mu\\tanh x</span> with <span class=\"fl-inline\">x=\\mu B/(k_BT)</span>.</p><p><b>(a) (3 points)</b> Expand the response through cubic order.</p><p><b>(b) (3 points)</b> Find the leading SI susceptibility defined by <span class=\"fl-inline\">M=\\chi_m H</span> for weak magnetization.</p><p><b>(c) (3 points)</b> Predict how doubling density and tripling temperature together affect that susceptibility and check the units.</p><p><b>(d) (3 points)</b> At <span class=\"fl-inline\">x=1</span> compare the linear prediction with the full expression.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
