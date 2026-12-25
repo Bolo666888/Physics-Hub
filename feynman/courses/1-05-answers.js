@@ -22,7 +22,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Successive increments are differences: <i>1-0=1</i>, <i>4-1=3</i>, <i>9-4=5</i>, and <i>16-9=7</i>.</p>",
+  "why": "<p>Each total is measured from the start. Subtract the previous reading to isolate the motion during just one interval. For <span class=\"fl-inline\">x_n=Cn^2</span> the step is</p><span class=\"fl-display\">x_n-x_{n-1}=C(2n-1).</span><p>Putting <span class=\"fl-inline\">n=1,2,3,4</span> gives <span class=\"fl-inline\">1,3,5,7</span> in units of <span class=\"fl-inline\">C</span>. Their sum is <span class=\"fl-inline\">16</span>, the final reading.</p>",
   "other": {
    "B": "<p>Those are cumulative displacements, not interval-by-interval distances.</p>",
    "C": "<p>Those are time labels shifted by one.</p>",
@@ -82,10 +82,10 @@ Feynman.add('1-05', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 4,
-  "why": "<p><i>f=1/T=1/(2.0×10<sup>−6</sup> s)=5.0×10<sup>5</sup> s<sup>−1</sup>=5.0×10<sup>5</sup> Hz</i>.</p>",
+  "why": "<p>One cycle takes <span class=\"fl-inline\">2.0\\,\\mu\\mathrm{s}</span>. Dividing one second by the time per cycle counts the cycles in that second.</p><span class=\"fl-display\">f=\\frac{1}{T}=\\frac{1}{2.0\\times10^{-6}\\,\\mathrm{s}}</span><span class=\"fl-display\">=5.0\\times10^5\\,\\mathrm{Hz}.</span><p>The product <span class=\"fl-inline\">fT=1</span> checks both the coefficient and the sign of the exponent.</p>",
   "other": {
    "B": "<p>It changes the exponent from <i>-6</i> to <i>+6</i> but fails to take the reciprocal of the coefficient <i>2.0</i>.</p>",
-   "C": "<p>It has the reciprocal coefficient but retains a negative power and wrong dimensions.</p>",
+   "C": "<p>This would correspond to a period of two million seconds. The given period is a tiny fraction of a second.</p>",
    "D": "<p>It repeats the period as though it were a frequency.</p>"
   }
  },
@@ -142,7 +142,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-15": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Three successive halvings give <i>(1/2)<sup>3</sup>=1/8</i>.</p>",
+  "why": "<p>Each half-life leaves half of the parents still present at its start. Apply that rule to the survivors three times.</p><span class=\"fl-display\">\\frac{N}{N_0}=\\left(\\frac12\\right)^3=\\frac18.</span><p>For example, a large sample with an initial population of eight million has about one million parents left.</p>",
   "other": {
    "A": "<p>Half-life does not remove one-third per interval.</p>",
    "B": "<p>It is not the product of three halvings.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-16": {
   "answer": "A",
   "page": 5,
-  "why": "<p><i>0.25=(1/2)<sup>2</sup></i>, so two half-lives elapsed: <i>t=2(5730)=11 460 yr</i>.</p>",
+  "why": "<p>For the same isotope the decay constant cancels in the activity ratio, since <span class=\"fl-inline\">A=\\lambda N</span>. The measured fraction therefore counts half-lives.</p><span class=\"fl-display\">\\frac{A}{A_0}=0.250=2^{-2}</span><span class=\"fl-display\">t=2T_{1/2}=11\\,460\\,\\mathrm{yr}.</span><p>This gives the uncalibrated age under the assumed initial activity and closed-sample model.</p>",
   "other": {
    "B": "<p>One half-life leaves <i>50%</i>.</p>",
    "C": "<p>Three half-lives leave <i>12.5%</i>.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The parsec relation gives <i>d=1/p=1/0.025=40 pc</i>.</p>",
+  "why": "<p>An annual parallax of one arcsecond defines the angular scale for one parsec. With the same baseline, a smaller angle puts the star farther away.</p><span class=\"fl-display\">\\frac{d}{\\mathrm{pc}}=\\frac{1}{p/\\mathrm{arcsec}}</span><span class=\"fl-display\">=\\frac{1}{0.025}=40.</span><p>The parallax already refers to the one-AU baseline, so no additional factor of two enters.</p>",
   "other": {
    "B": "<p>It reports the angle's numerical value as a distance.</p>",
    "C": "<p>It corresponds to <i>p=0.25 arcsec</i>.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-33": {
   "answer": "B",
   "page": 8,
-  "why": "<p><i>Δ p/p=0.002/0.100=0.020=2.0%</i>.</p>",
+  "why": "<p>Since <span class=\"fl-inline\">d</span> varies as <span class=\"fl-inline\">1/p</span>, a small positive change in parallax gives a negative change in distance. Taking magnitudes for uncertainties gives</p><span class=\"fl-display\">\\frac{\\Delta d}{d}\\simeq\\frac{\\Delta p}{p}</span><span class=\"fl-display\">=\\frac{0.002}{0.100}=0.020=2.0\\%.</span><p>At the inferred distance of <span class=\"fl-inline\">10\\,\\mathrm{pc}</span> this corresponds to about <span class=\"fl-inline\">0.2\\,\\mathrm{pc}</span>.</p>",
   "other": {
    "A": "<p>It is smaller by a factor of ten.</p>",
    "C": "<p>It is larger by a factor of ten.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The inverse-square law gives <i>F<sub>Y</sub>/F<sub>X</sub>=(d<sub>X</sub>/d<sub>Y</sub>)<sup>2</sup>=(1/2)<sup>2</sup>=1/4</i>.</p>",
+  "why": "<p>The same emitted power crosses a sphere of area <span class=\"fl-inline\">4\\pi d^2</span> around either star. Dividing the two fluxes cancels the luminosity.</p><span class=\"fl-display\">\\frac{F_Y}{F_X}=\\left(\\frac{d_X}{d_Y}\\right)^2</span><span class=\"fl-display\">=\\left(\\frac12\\right)^2=\\frac14.</span><p>The more distant sphere has four times the area, so each square metre receives one quarter of the power.</p>",
   "other": {
    "A": "<p>Flux decreases rather than increases with distance.</p>",
    "B": "<p>That would be an inverse-linear law.</p>",

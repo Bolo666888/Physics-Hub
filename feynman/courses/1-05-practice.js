@@ -31,7 +31,8 @@ Feynman.add('1-05', 'practice', {
     "<i>1,4,9,16</i>",
     "<i>0,1,2,3</i>",
     "<i>1,2,3,4</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -97,7 +98,8 @@ Feynman.add('1-05', 'practice', {
     "<i>2.0×10<sup>6</sup> Hz</i>",
     "<i>5.0×10<sup>−7</sup> Hz</i>",
     "<i>2.0×10<sup>−6</sup> Hz</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -163,7 +165,8 @@ Feynman.add('1-05', 'practice', {
     "<i>1/6</i>",
     "<i>1/8</i>",
     "<i>1/9</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
@@ -174,7 +177,8 @@ Feynman.add('1-05', 'practice', {
     "<i>5730 yr</i>",
     "<i>17 190 yr</i>",
     "<i>22 920 yr</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
@@ -350,7 +354,8 @@ Feynman.add('1-05', 'practice', {
     "<i>0.025 pc</i>",
     "<i>4.0 pc</i>",
     "<i>400 pc</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-33",
@@ -361,7 +366,8 @@ Feynman.add('1-05', 'practice', {
     "<i>2%</i>",
     "<i>20%</i>",
     "<i>50%</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-34",
@@ -372,7 +378,8 @@ Feynman.add('1-05', 'practice', {
     "half X's flux.",
     "one-eighth X's flux.",
     "one-quarter X's flux."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-35",
