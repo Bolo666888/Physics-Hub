@@ -242,37 +242,72 @@ Feynman.add('3-01', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 22,
-  "why": "<p>The nonadditive both-open distribution reveals a coherent-amplitude cross term. In this item, that rule applies to The uncertainty principle because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The product has units of action. A Gaussian minimum-uncertainty packet can attain equality. Narrowing a slit broadens the far-field momentum distribution. The inequality constrains spreads, not mean values; both means can be precisely known for a prepared wave packet.</p>"
+  "why": "<p>A classical mixture with known route fractions has <span class=\"fl-inline\">P=w_1q_1+w_2q_2</span>. It cannot vanish where both weighted contributions are positive. Coherent electron amplitudes can cancel there. Compare the patterns at the same incident flux and check that opening the second slit has not changed the individual transmission profiles.</p>",
+  "other": {
+   "A": "<p>Individual classical bullets also make localized impacts.</p>",
+   "B": "<p>Sampling uncertainty occurs in both classical and quantum histograms.</p>",
+   "C": "<p>Both models require an open route for transmission in this setup.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The abstract Born rule does not supply dynamics; the low-energy Hamiltonian and fixed-particle model are the pieces that fail. In this item, that rule applies to Atomic mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Repeated trials with the same preparation should approach stable relative frequencies. Probabilities for exhaustive outcomes sum to one. Multiplying every amplitude by the same phase leaves all predictions invariant. In a regime where phase differences become inaccessible, the remaining distribution should approach the appropriate classical mixture.</p>"
+  "why": "<p>The probability rule specifies how to use amplitudes once they have been calculated. It does not determine which final states are possible or how amplitudes evolve. If particle creation is appreciable, the model must allow different particle numbers and use relativistic dynamics. One still calculates probabilities for the complete final detector outcomes.</p>",
+  "other": {
+   "A": "<p>A model with a fixed number of particles cannot describe production of additional particles.</p>",
+   "B": "<p>Opening a new channel does not give its transition amplitude the same size as the old ones.</p>",
+   "D": "<p>High energy alone does not eliminate coherent alternatives or interference.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Multiplying the complete state by <i>e<sup>iχ</sup></i> changes no amplitude ratios or Born probabilities. In this item, that rule applies to Atomic mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Repeated trials with the same preparation should approach stable relative frequencies. Probabilities for exhaustive outcomes sum to one. Multiplying every amplitude by the same phase leaves all predictions invariant. In a regime where phase differences become inaccessible, the remaining distribution should approach the appropriate classical mixture.</p>"
+  "why": "<p>For any measurement vector <span class=\"fl-inline\">|a\\rangle</span> the transformed amplitude is <span class=\"fl-inline\">e^{i\\chi}\\langle a|\\psi\\rangle</span>. Its absolute square is</p><span class=\"fl-display\">|e^{i\\chi}\\langle a|\\psi\\rangle|^2=|\\langle a|\\psi\\rangle|^2.</span><p>Every bin retains its probability. Changing one branch alone could alter a relative phase and move the fringes.</p>",
+  "other": {
+   "B": "<p>Complex conjugation supplies <span class=\"fl-inline\">e^{-i\\chi}</span> in the probability, cancelling the first factor.</p>",
+   "C": "<p>A common rotation leaves the angle between the contributing amplitudes unchanged.</p>",
+   "D": "<p>The multiplier has magnitude one for every real <span class=\"fl-inline\">\\chi</span>.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 25,
-  "why": "<p>The preparation-amplitude-probability structure transfers even though the measured basis changes from position to spin. In this item, that rule applies to Atomic mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Repeated trials with the same preparation should approach stable relative frequencies. Probabilities for exhaustive outcomes sum to one. Multiplying every amplitude by the same phase leaves all predictions invariant. In a regime where phase differences become inaccessible, the remaining distribution should approach the appropriate classical mixture.</p>"
+  "why": "<p>For an ideal two-channel spin filter along axis <span class=\"fl-inline\">\\mathbf n</span>, expand the prepared state in the two eigenstates of that filter. The probabilities are</p><span class=\"fl-display\">P_\\pm=|\\langle\\pm_{\\mathbf n}|\\psi\\rangle|^2,\\qquad P_++P_-=1.</span><p>Rotating the filter changes the projections. The absolute-square rule and normalization apply for each orientation.</p>",
+  "other": {
+   "A": "<p>A spot identifies the channel of the selected filter. A different orientation can yield different probabilities.</p>",
+   "B": "<p>Different filter orientations define different measurements. Their outcomes do not form one set of mutually exclusive channels.</p>",
+   "D": "<p>The amplitude predicts event probabilities and can be complex. It is not a material density.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 25,
-  "why": "<p>The routes remain exclusive, but the assumption that opening the other slit leaves each conditional response unchanged has failed. In this item, that rule applies to An experiment with bullets because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Every bin count is nonnegative and <i>∫ P<sub>12</sub>(x) dx=w<sub>1</sub>+w<sub>2</sub>=1</i>. Conditioning on route 1 recovers <i>q<sub>1</sub></i>, while blocking slit 2 requires the source normalization to be updated for the new apparatus. If the two humps overlap, their weighted values still add without alternating excesses and deficits.</p>"
+  "why": "<p>The partition by actual route is still valid because each bullet uses exactly one opening. What changed is the conditional distribution for route one, and possibly the route fractions. With primes denoting measurements on the changed apparatus, use</p><span class=\"fl-display\">P'_{12}(x)=w'_1q'_1(x)+w'_2q'_2(x).</span><p>A mismatch with the old curves alone does not establish interference.</p>",
+  "other": {
+   "A": "<p>Exclusivity determines how the populations combine. It does not protect their shape from a changed aperture.</p>",
+   "B": "<p>Different geometry already accounts for a changed single-route curve without introducing coherent amplitudes.</p>",
+   "D": "<p>Fixed weights cannot in general correct a change in the shape of a conditional density.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Closing a slit changes the exhaustive sample space, so a former joint contribution is not already the new unit-normalized distribution. In this item, that rule applies to An experiment with bullets because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Every bin count is nonnegative and <i>∫ P<sub>12</sub>(x) dx=w<sub>1</sub>+w<sub>2</sub>=1</i>. Conditioning on route 1 recovers <i>q<sub>1</sub></i>, while blocking slit 2 requires the source normalization to be updated for the new apparatus. If the two humps overlap, their weighted values still add without alternating excesses and deficits.</p>"
+  "why": "<p>Before blocking, the route-one contribution integrates to <span class=\"fl-inline\">w_1</span> across all detected bullets. Conditional on transmission through the first slit its density is <span class=\"fl-inline\">(w_1q_1)/w_1=q_1</span>. For example, if <span class=\"fl-inline\">w_1=0.4</span>, normalizing that contribution alone multiplies it by <span class=\"fl-inline\">2.5</span>.</p>",
+  "other": {
+   "A": "<p>The old integral is only the former fraction <span class=\"fl-inline\">w_1</span>, not the total probability of the new sample.</p>",
+   "B": "<p>A blocked route has zero weight among transmitted shots.</p>",
+   "C": "<p>The function <span class=\"fl-inline\">q_1</span> is already a density. Squaring it would change both its shape and units.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 27,
-  "why": "<p>That additivity is the classical control that the electron fringe pattern violates. In this item, that rule applies to An experiment with bullets because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Every bin count is nonnegative and <i>∫ P<sub>12</sub>(x) dx=w<sub>1</sub>+w<sub>2</sub>=1</i>. Conditioning on route 1 recovers <i>q<sub>1</sub></i>, while blocking slit 2 requires the source normalization to be updated for the new apparatus. If the two humps overlap, their weighted values still add without alternating excesses and deficits.</p>"
+  "why": "<p>For unchanged classical routes the prediction in each bin is a calibrated nonnegative weighted sum. Compare it with the observed both-open data, allowing for counting uncertainty. A reproducible oscillating residual after controlling the aperture and source settings tests the missing phase-sensitive contribution.</p>",
+  "other": {
+   "A": "<p>Localization of individual events occurs in both experiments.</p>",
+   "C": "<p>The two route populations can reach the same detector bins while remaining exclusive histories.</p>",
+   "D": "<p>Classical mixture weights are real probabilities. Introducing a phase would change the control model.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "B",

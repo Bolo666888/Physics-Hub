@@ -291,35 +291,38 @@ Feynman.add('3-01', 'practice', {
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>Which observation most directly distinguishes the electron two-slit result from a classical bullet mixture?</p>",
+   "prompt": "<p>With the individual route contributions independently calibrated, which observation most directly distinguishes coherent electron interference from an exclusive classical mixture?</p>",
    "choices": [
-    "Each electron produces one localized detector click, for this experiment's declared coherent alternatives.",
-    "The experiment is repeated many times to estimate a distribution, within the approximation named in the question.",
-    "Blocking both slits prevents transmission, for the complete recorded event in this run.",
-    "With both slits open, the accumulated electron distribution is not the sum of the two one-slit distributions."
-   ]
+    "Each electron produces a localized detector click.",
+    "Many repetitions are needed to estimate a distribution.",
+    "Blocking both openings prevents transmission.",
+    "The both-open pattern has a dark fringe where both single-route contributions are positive."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 12,
-   "prompt": "<p>The same atomic preparation is pushed to energies where relativistic corrections and particle creation are no longer negligible. Which statement correctly limits the chapter's nonrelativistic probability-amplitude model?</p>",
+   "prompt": "<p>An atomic experiment reaches energies where relativistic effects and particle creation matter. Which part of the nonrelativistic treatment must be revised?</p>",
    "choices": [
-    "Keep the same nonrelativistic Hamiltonian because probability amplitudes make every dynamics automatically relativistic.",
-    "Assign equal probability to every outcome once particle creation becomes possible, for the complete recorded event in this run.",
-    "Keep the amplitude-and-probability framework, but replace the nonrelativistic Hamiltonian and include the additional relativistic degrees of freedom.",
-    "Replace all amplitudes by definite classical trajectories at the relativistic threshold, under the stated preparation and detector settings."
-   ]
+    "Keep a fixed-particle nonrelativistic Hamiltonian at every energy.",
+    "Assign equal probabilities to all allowed outcomes.",
+    "Use relativistic dynamics and include the extra possible particles while retaining amplitude-based probabilities.",
+    "Replace all amplitudes with classical paths."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 12,
-   "prompt": "<p>Every component of a normalized atomic state is multiplied by <i>e<sup>iχ</sup></i>. Which check decides whether the detector histogram can change?</p>",
+   "prompt": "<p>Every component of a normalized atomic state is multiplied by the same factor <span class=\"fl-inline\">e^{i\\chi}</span> for real <span class=\"fl-inline\">\\chi</span>. What happens to the predicted detector histogram?</p>",
    "choices": [
-    "The histogram is unchanged because the common phase cancels from every absolute square and relative phase.",
-    "Every probability is multiplied by <i>e<sup>2iχ</sup></i>, so counts become complex.",
-    "The histogram shifts because a global phase is equivalent to adding <i>χ</i> to only one outcome.",
-    "Normalization fails unless <i>χ</i> is an integer multiple of <i>2π</i>, for this experiment's declared coherent alternatives."
-   ]
+    "It stays unchanged.",
+    "Every count probability acquires the phase <span class=\"fl-inline\">e^{2i\\chi}</span>.",
+    "It shifts by one fringe for any nonzero <span class=\"fl-inline\">\\chi</span>.",
+    "The normalization is lost unless <span class=\"fl-inline\">\\chi</span> is a multiple of <span class=\"fl-inline\">2\\pi</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
@@ -328,42 +331,46 @@ Feynman.add('3-01', 'practice', {
    "choices": [
     "Infer one pre-existing spin trajectory from the localized detector spot and ignore the filter orientation.",
     "Add probabilities for incompatible spin-filter orientations as if they were simultaneous exclusive outcomes.",
-    "Assign amplitudes to the spin-filter outcomes, square them for probabilities, and normalize across the exhaustive detector channels.",
+    "Assign amplitudes in the chosen spin basis and take their absolute squares for the channel probabilities.",
     "Treat the spin amplitude as a literal material density distributed through the magnet."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 12,
    "prompt": "<p>Opening slit 2 now deforms slit 1 and changes the scattering of bullets that use route 1. Which conclusion about the original additive control model is justified?</p>",
    "choices": [
-    "Keep the old <i>q<sub>1</sub></i> because classical probability addition forbids one opening from affecting another, for this experiment's declared coherent alternatives.",
-    "Add an interference cross term even though every bullet still has an exclusive route and no coherent amplitude model is supplied.",
-    "The old sum remains a probability identity only after replacing <i>q<sub>1</sub></i> by the newly measured conditional density for the changed apparatus.",
-    "Set both route weights to one half, which automatically repairs any deformation of the aperture, for the complete recorded event in this run."
-   ]
+    "Keep the old conditional curves because classical routes are exclusive.",
+    "Add a phase cross term to the old curves.",
+    "Recalibrate the route densities and weights for the new geometry, then add the weighted densities.",
+    "Assume equal route weights to correct any deformation."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 13,
-   "prompt": "<p>Slit 2 is blocked and every surviving bullet must use slit 1. Which normalization check must be made before comparing that run with the old subnormalized contribution <i>w<sub>1</sub>q<sub>1</sub></i>?</p>",
+   "prompt": "<p>Slit 2 is blocked without changing the conditional impacts through slit 1. How should the distribution among surviving bullets compare with the old contribution <span class=\"fl-inline\">w_1q_1</span> for <span class=\"fl-inline\">0&lt;w_1&lt;1</span>?</p>",
    "choices": [
-    "Use <i>w<sub>1</sub>q<sub>1</sub></i> unchanged and require its integral <i>w<sub>1</sub></i> to equal one without updating the route weight.",
-    "Add the blocked route's old term <i>w<sub>2</sub>q<sub>2</sub></i> to preserve normalization even though no bullet can use it.",
-    "Square <i>q<sub>1</sub></i> because a one-route probability must be treated as a wave amplitude, under the stated preparation and detector settings.",
-    "Renormalize the blocked run so its conditional density is <i>q<sub>1</sub></i>; the old term <i>w<sub>1</sub>q<sub>1</sub></i> integrated only to <i>w<sub>1</sub></i>."
-   ]
+    "It stays <span class=\"fl-inline\">w_1q_1</span>.",
+    "Retain the blocked route contribution to make the integral one.",
+    "It becomes <span class=\"fl-inline\">q_1^2</span>.",
+    "It becomes <span class=\"fl-inline\">q_1</span>, which integrates to one."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 13,
-   "prompt": "<p>An electron experiment is compared with this bullet apparatus. Which feature of the bullet calculation serves as the decisive classical control?</p>",
+   "prompt": "<p>Which feature of the classical two-opening bullet calculation provides the useful control for an electron interference experiment?</p>",
    "choices": [
-    "Use localized impacts alone as proof of classical motion, without comparing the accumulated distributions, for the complete recorded event in this run.",
-    "Test whether the both-open distribution equals the weighted sum of the separately characterized exclusive routes and contains no phase cross term.",
-    "Require the two classical humps never to overlap; any overlap is then labelled interference, under the stated preparation and detector settings.",
-    "Look for a de Broglie phase in the bullet weights <i>w<sub>1</sub>,w<sub>2</sub></i> even though the control uses ordinary probabilities."
-   ]
+    "Require localized individual impacts.",
+    "Compare the measured pattern with a weighted sum of the exclusive route histograms.",
+    "Require that the two impact curves have no spatial overlap.",
+    "Assign an adjustable relative phase to the two classical weights."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
