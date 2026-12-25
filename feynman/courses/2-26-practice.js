@@ -666,25 +666,29 @@ Feynman.add('2-26', 'practice', {
    "id": "FRQ-17",
    "page": 20,
    "title": "Crossed-field force-free motion",
-   "prompt": "<p><b>(a) [3 points]</b> Set up crossed perpendicular fields.</p><p><b>(b) [3 points]</b> Find a velocity that cancels force.</p><p><b>(c) [3 points]</b> State the subluminal condition.</p><p><b>(d) [3 points]</b> Interpret with a transformed frame.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Set up crossed perpendicular fields.</p><p><b>(b) [3 points]</b> Find a velocity that cancels force.</p><p><b>(c) [3 points]</b> State the subluminal condition.</p><p><b>(d) [3 points]</b> Interpret with a transformed frame.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "Numerical tensor audit",
-   "prompt": "<p><b>(a) [3 points]</b> Specify inputs and convention.</p><p><b>(b) [3 points]</b> Transform event and tensor.</p><p><b>(c) [3 points]</b> Reconstruct three-fields.</p><p><b>(d) [3 points]</b> Define verification residuals.</p>"
+   "prompt": "<p>At the event <span class=\"fl-inline\">(ct,x,y,z)=(10,2,0,0)\\,\\mathrm m</span>, take uniform fields <span class=\"fl-inline\">\\mathbf E/c=2\\hat{\\mathbf y}\\,\\mu\\mathrm T</span> and <span class=\"fl-inline\">\\mathbf B=\\hat{\\mathbf z}\\,\\mu\\mathrm T</span> in a source-free region. Frame <span class=\"fl-inline\">S'</span> moves at <span class=\"fl-inline\">+0.6c</span> along <span class=\"fl-inline\">x</span>.</p><p><b>(a) (3 points)</b> Specify the metric, boost and tensor conventions.</p><p><b>(b) (3 points)</b> Transform the event and field tensor.</p><p><b>(c) (3 points)</b> Read off the new electric and magnetic fields.</p><p><b>(d) (3 points)</b> Define and evaluate independent checks for a numerical implementation.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Matter-field momentum ledger",
-   "prompt": "<p><b>(a) [3 points]</b> Write matter force density.</p><p><b>(b) [3 points]</b> Explain non-pairwise forces.</p><p><b>(c) [3 points]</b> State what the field contributes.</p><p><b>(d) [3 points]</b> Connect to a local conservation law.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Write matter force density.</p><p><b>(b) [3 points]</b> Explain non-pairwise forces.</p><p><b>(c) [3 points]</b> State what the field contributes.</p><p><b>(d) [3 points]</b> Connect to a local conservation law.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-20",
    "page": 21,
    "title": "Comprehensive Chapter 26 audit",
-   "prompt": "<p><b>(a) [3 points]</b> Analyze a moving source potential.</p><p><b>(b) [3 points]</b> Transform its fields to a second frame.</p><p><b>(c) [3 points]</b> Predict a test-charge force.</p><p><b>(d) [3 points]</b> List six independent checks.</p>"
+   "prompt": "<p>A positive source <span class=\"fl-inline\">Q</span> has moved uniformly at <span class=\"fl-inline\">v=0.6c</span> along <span class=\"fl-inline\">+x</span>. Consider a lab event directly beside it at <span class=\"fl-inline\">x=vt</span>, <span class=\"fl-inline\">y=R&gt;0</span>, <span class=\"fl-inline\">z=0</span>. A test charge <span class=\"fl-inline\">q</span> moves at <span class=\"fl-inline\">u=0.8c</span> along <span class=\"fl-inline\">+x</span> there. Put <span class=\"fl-inline\">E_C=Q/(4\\pi\\epsilon_0 R^2)</span>.</p><p><b>(a) (3 points)</b> Find the source potentials and fields at the event.</p><p><b>(b) (3 points)</b> Transform the fields to the source rest frame.</p><p><b>(c) (3 points)</b> Predict the force on the test charge in each frame, keeping the two velocities distinct.</p><p><b>(d) (3 points)</b> Give at least six independent checks of the result.</p>",
+   "section": "4"
   }
  ]
 });
