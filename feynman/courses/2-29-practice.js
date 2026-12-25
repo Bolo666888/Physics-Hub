@@ -639,31 +639,36 @@ Feynman.add('2-29', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Electrostatic fringe derivation",
-   "prompt": "<p>An axially symmetric, charge-free lens has <i>E<sub>z</sub>(z)</i>.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>An axially symmetric electrostatic lens has a charge-free aperture. Write <span class=\"fl-inline\">E_0(z)</span> for its on-axis field along <span class=\"fl-inline\">z</span>.</p><p><b>(a) (3 points)</b> Write the divergence law in cylindrical coordinates.</p><p><b>(b) (3 points)</b> Which powers of <span class=\"fl-inline\">r</span> begin the radial and axial field expansions near the axis?</p><p><b>(c) (3 points)</b> Derive the leading fringe field and interpret its sign.</p><p><b>(d) (3 points)</b> What happens where the axial field is uniform?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Electrostatic impulse imbalance",
-   "prompt": "<p>A particle accelerates between two electrostatic fringe regions.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A particle travels along <span class=\"fl-inline\">+z</span> through two short electrostatic fringes. Between them it accelerates. Approximate the radius as fixed, with speeds <span class=\"fl-inline\">v_1</span> and <span class=\"fl-inline\">v_2&gt;v_1</span> in the two fringes.</p><p><b>(a) (3 points)</b> Express a fringe's radial impulse as a spatial integral.</p><p><b>(b) (3 points)</b> Take <span class=\"fl-inline\">\\int E_r\\,dz</span> to be <span class=\"fl-inline\">I</span> and <span class=\"fl-inline\">-I</span> in traversal order. Find the net impulse.</p><p><b>(c) (3 points)</b> For <span class=\"fl-inline\">qI&lt;0</span>, interpret the sign and take the equal-speed limit.</p><p><b>(d) (3 points)</b> How could you retrace the path in these static electric fields?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Magnetic lens two-stage force",
-   "prompt": "<p>A beam crosses a localized solenoidal field.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A paraxial beam enters an axisymmetric solenoid from a field-free region with zero azimuthal velocity. The on-axis field is <span class=\"fl-inline\">B(z)</span>, the momentum magnitude is <span class=\"fl-inline\">p</span> and the motion is along <span class=\"fl-inline\">+z</span>.</p><p><b>(a) (3 points)</b> How does the entrance fringe set the beam rotating?</p><p><b>(b) (3 points)</b> Derive the radial acceleration in a uniform interior, including the geometric term in cylindrical coordinates.</p><p><b>(c) (3 points)</b> Compare focusing and image rotation under field reversal.</p><p><b>(d) (3 points)</b> How does focal power scale with momentum in the weak, thin-lens limit?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Electron diffraction scale",
-   "prompt": "<p>Electrons of momentum <i>p</i> pass through a lens of semi-angle <i>θ</i>.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>Electrons of momentum <span class=\"fl-inline\">p</span> pass through a lens of semi-angle <span class=\"fl-inline\">\\theta</span> in vacuum.</p><p><b>(a) (3 points)</b> Find their wavelength.</p><p><b>(b) (3 points)</b> Estimate the smallest resolvable distance from the available transverse momenta.</p><p><b>(c) (3 points)</b> Compare doubling <span class=\"fl-inline\">p</span> with doubling a small aperture angle.</p><p><b>(d) (3 points)</b> Why can a larger aperture degrade the actual image?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Spherical-aberration optimum",
-   "prompt": "<p>A schematic blur is <i>δ=A/θ+C<sub>s</sub>θ<sup>3</sup></i>.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A simple image model adds the two blur lengths <span class=\"fl-inline\">\\delta(\\theta)=A/\\theta+C_s\\theta^3</span>, with <span class=\"fl-inline\">A,C_s&gt;0</span> and the small semi-angle in radians.</p><p><b>(a) (3 points)</b> Explain why the model has a minimum at a finite angle.</p><p><b>(b) (3 points)</b> Find the angle and verify it gives a minimum.</p><p><b>(c) (3 points)</b> Compare the two contributions there and express the minimum blur.</p><p><b>(d) (3 points)</b> Predict the change when <span class=\"fl-inline\">C_s</span> falls to one sixteenth of its value.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
