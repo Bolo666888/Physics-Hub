@@ -554,13 +554,13 @@ Feynman.add('2-36', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Bound currents of a cylinder",
-   "prompt": "<p>A finite cylinder has uniform <b><i>M</i></b> <i>=M</i> <b><i>z</i></b> <i>̂</i>.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>A finite cylinder has uniform <b><i>M</i></b> <i>=M</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Magnetization-gradient slab",
-   "prompt": "<p>A slab has <b><i>M</i></b> <i>=α x</i> <b><i>z</i></b> <i>̂</i> between two planes.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>A slab has <b><i>M</i></b> <i>=α x</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span> between two planes.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
   },
   {
    "id": "FRQ-03",

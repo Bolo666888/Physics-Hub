@@ -190,11 +190,11 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For a pure state with Bloch vector <b><i>s</i></b>, what is <i>P(+</i> <b><i>a</i></b> <i>̂)</i>?</p>",
+   "prompt": "<p>For a pure state with Bloch vector <b><i>s</i></b>, what is <i>P(+</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>)</i>?</p>",
    "choices": [
-    "<i>[1+</i> <b><i>s</i></b> <i>·</i> <b><i>a</i></b> <i>̂]/2</i>.",
-    "<b><i>s</i></b> <i>·</i> <b><i>a</i></b> <i>̂</i> without a shift.",
-    "<i>[1-</i> <b><i>s</i></b> <i>·</i> <b><i>a</i></b> <i>̂]/4</i>.",
+    "<i>[1+</i> <b><i>s</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>]/2</i>.",
+    "<b><i>s</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span> without a shift.",
+    "<i>[1-</i> <b><i>s</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>]/4</i>.",
     "Always <i>1/2</i>."
    ]
   },
@@ -236,10 +236,10 @@ Feynman.add('3-06', 'practice', {
    "page": 8,
    "prompt": "<p>What is the active axis-angle rotation unitary?</p>",
    "choices": [
-    "<i>U=cos(θ/2)I-isin(θ/2)</i> <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b>.",
-    "<i>U=cosθ I-isinθ</i> <b><i>n</i></b> <i>̂</i>.",
+    "<i>U=cos(θ/2)I-isin(θ/2)</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>σ</i></b>.",
+    "<i>U=cosθ I-isinθ</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.",
     "<i>U=I+θ</i> exactly.",
-    "<i>U=|</i> <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b> <i>|<sup>2</sup></i>."
+    "<i>U=|</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>σ</i></b> <i>|<sup>2</sup></i>."
    ]
   },
   {
@@ -465,7 +465,7 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>A pure input has <b><i>s</i></b> <i>=-</i> <b><i>a</i></b> <i>̂</i>. What does <i>P(+</i> <b><i>a</i></b> <i>̂)=[1+</i> <b><i>s</i></b> <i>·</i> <b><i>a</i></b> <i>̂]/2</i> predict?</p>",
+   "prompt": "<p>A pure input has <b><i>s</i></b> <i>=-</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span>. What does <i>P(+</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>)=[1+</i> <b><i>s</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>]/2</i> predict?</p>",
    "choices": [
     "<i>0</i>.",
     "<i>1</i>, as if the axes were parallel.",
@@ -513,7 +513,7 @@ Feynman.add('3-06', 'practice', {
    "choices": [
     "<i>-I</i>, the endpoint of a <i>2π</i> rotation.",
     "<i>I</i>.",
-    "<i>-i</i> <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b>, the half-turn result.",
+    "<i>-i</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>σ</i></b>, the half-turn result.",
     "The zero matrix, because the sine term vanishes."
    ]
   },
@@ -584,7 +584,7 @@ Feynman.add('3-06', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Two-pi interferometry",
-   "prompt": "<p>A coherent particle beam splits into reference and spin-control arms. In the second arm, a calibrated magnetic pulse implements the active spin unitary <i>U</i> <b><i><sub>n</sub></i></b><i><sub>̂</sub>(2π)=-I</i>; ordinary dynamical path phase is separately matched to the reference.</p><p><b>(a) (3 points)</b> Specify a Hamiltonian-controlled physical <i>2π</i> spin rotation in only one coherent path and identify calibrated phases.</p><p><b>(b) (3 points)</b> Derive the relative path amplitude after the spin operation.</p><p><b>(c) (3 points)</b> Calculate both recombined-port probabilities as functions of an adjustable reference phase.</p><p><b>(d) (3 points)</b> Destroy path coherence and show algebraically why the spinor sign can no longer be observed.</p>"
+   "prompt": "<p>A coherent particle beam splits into reference and spin-control arms. In the second arm, a calibrated magnetic pulse implements the active spin unitary <span class=\"fl-inline\">U_{\\hat{\\mathbf n}}</span><i>(2π)=-I</i>; ordinary dynamical path phase is separately matched to the reference.</p><p><b>(a) (3 points)</b> Specify a Hamiltonian-controlled physical <i>2π</i> spin rotation in only one coherent path and identify calibrated phases.</p><p><b>(b) (3 points)</b> Derive the relative path amplitude after the spin operation.</p><p><b>(c) (3 points)</b> Calculate both recombined-port probabilities as functions of an adjustable reference phase.</p><p><b>(d) (3 points)</b> Destroy path coherence and show algebraically why the spinor sign can no longer be observed.</p>"
   },
   {
    "id": "FRQ-07",
@@ -614,7 +614,7 @@ Feynman.add('3-06', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Axis-angle Pauli exponential",
-   "prompt": "<p>An active rotation through <i>θ</i> about unit vector <b><i>n</i></b> <i>̂</i> acts on a spin-one-half state.</p><p><b>(a) (3 points)</b> Use the Pauli algebra to determine powers of <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b>.</p><p><b>(b) (3 points)</b> Separate even and odd exponential terms and derive the active axis-angle unitary.</p><p><b>(c) (3 points)</b> Verify unitarity and evaluate the <i>0</i>, <i>2π</i>, and <i>4π</i> limits.</p><p><b>(d) (3 points)</b> Reverse the axis and show its equivalence to reversing the rotation angle.</p>"
+   "prompt": "<p>An active rotation through <i>θ</i> about unit vector <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span> acts on a spin-one-half state.</p><p><b>(a) (3 points)</b> Use the Pauli algebra to determine powers of <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>σ</i></b>.</p><p><b>(b) (3 points)</b> Separate even and odd exponential terms and derive the active axis-angle unitary.</p><p><b>(c) (3 points)</b> Verify unitarity and evaluate the <i>0</i>, <i>2π</i>, and <i>4π</i> limits.</p><p><b>(d) (3 points)</b> Reverse the axis and show its equivalence to reversing the rotation angle.</p>"
   },
   {
    "id": "FRQ-12",
@@ -626,7 +626,7 @@ Feynman.add('3-06', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Analyzer probability from geometry",
-   "prompt": "<p>A pure spin state points along <b><i>s</i></b> and a Stern-Gerlach analyzer is oriented along unit vector <b><i>a</i></b> <i>̂</i>.</p><p><b>(a) (3 points)</b> Construct the positive-outcome projector for analyzer axis <b><i>a</i></b> <i>̂</i>.</p><p><b>(b) (3 points)</b> Evaluate its expectation value and reduce it to the half-angle probability law.</p><p><b>(c) (3 points)</b> Check parallel, perpendicular, and antiparallel limits.</p><p><b>(d) (3 points)</b> Set the input Bloch vector to zero and predict every analyzer distribution.</p>"
+   "prompt": "<p>A pure spin state points along <b><i>s</i></b> and a Stern-Gerlach analyzer is oriented along unit vector <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span>.</p><p><b>(a) (3 points)</b> Construct the positive-outcome projector for analyzer axis <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span>.</p><p><b>(b) (3 points)</b> Evaluate its expectation value and reduce it to the half-angle probability law.</p><p><b>(c) (3 points)</b> Check parallel, perpendicular, and antiparallel limits.</p><p><b>(d) (3 points)</b> Set the input Bloch vector to zero and predict every analyzer distribution.</p>"
   },
   {
    "id": "FRQ-14",

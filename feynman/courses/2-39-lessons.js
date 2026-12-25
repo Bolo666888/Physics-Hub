@@ -290,7 +290,7 @@ Feynman.add('2-39', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A plane wave has <b><i>k</i></b> <i>=k</i> <b><i>x</i></b> <i>̂</i> and displacement along <b><i>y</i></b> <i>̂</i>. Classify it.</p><p><b>Plan.</b> Compare displacement with propagation and take divergence.</p><p><b>Solution.</b> <b><i>k</i></b> <i>·</i> <b><i>U</i></b> <i>=0</i>, so it is transverse and travels at <i>c<sub>T</sub>=√(μ/ρ)</i>.</p><p><b>Interpretation.</b> It changes shape without first-order density change.</p><p><b>Verification.</b> Its curl is nonzero while its divergence is zero.</p><p><b>Extension.</b> Rotate displacement parallel to <b><i>k</i></b>.</p>",
+    "body": "<p><b>Problem.</b> A plane wave has <b><i>k</i></b> <i>=k</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> and displacement along <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>. Classify it.</p><p><b>Plan.</b> Compare displacement with propagation and take divergence.</p><p><b>Solution.</b> <b><i>k</i></b> <i>·</i> <b><i>U</i></b> <i>=0</i>, so it is transverse and travels at <i>c<sub>T</sub>=√(μ/ρ)</i>.</p><p><b>Interpretation.</b> It changes shape without first-order density change.</p><p><b>Verification.</b> Its curl is nonzero while its divergence is zero.</p><p><b>Extension.</b> Rotate displacement parallel to <b><i>k</i></b>.</p>",
     "heading": "Worked Example 8 - Plane-wave polarization",
     "kind": "example"
    },

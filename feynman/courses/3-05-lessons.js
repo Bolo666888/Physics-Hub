@@ -8,7 +8,7 @@ Feynman.add('3-05', 'lessons', [
     "body": "<p>How can a nonuniform magnetic field separate a beam of spin-one atoms into three discrete components and prepare a chosen spin state?</p>"
    },
    {
-    "body": "<p>Consider neutral atoms with total angular momentum quantum number <i>j=1</i> and magnetic moment proportional to angular momentum. In a magnetic field with a gradient along analyzer axis <b><i>n</i></b> <i>̂</i>, the interaction energy depends on the projected magnetic moment, and the force depends on its spatial derivative. Quantum spin-one projection has three eigenvalues <i>m</i>ℏ with <i>m=+1,0,-1</i>. An ideal analyzer spatially separates three beams; a filter transmits one selected channel and blocks the others.</p><span class=\"fl-display\">S_S|mS\\rangle =m\\hbar |mS\\rangle ,\\quad m=+1,0,-1,\\quad P(+S\\mid+S)=P(0S\\mid0S)=P(-S\\mid-S)=1</span>",
+    "body": "<p>Consider neutral atoms with total angular momentum quantum number <i>j=1</i> and magnetic moment proportional to angular momentum. In a magnetic field with a gradient along analyzer axis <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>, the interaction energy depends on the projected magnetic moment, and the force depends on its spatial derivative. Quantum spin-one projection has three eigenvalues <i>m</i>ℏ with <i>m=+1,0,-1</i>. An ideal analyzer spatially separates three beams; a filter transmits one selected channel and blocks the others.</p><span class=\"fl-display\">S_S|mS\\rangle =m\\hbar |mS\\rangle ,\\quad m=+1,0,-1,\\quad P(+S\\mid+S)=P(0S\\mid0S)=P(-S\\mid-S)=1</span>",
     "heading": "Apparatus, states, and notation"
    },
    {
@@ -70,11 +70,11 @@ Feynman.add('3-05', 'lessons', [
     "body": "<p>What do repeated and rotated analyzer experiments reveal about state preparation, measurement probabilities, and the failure of a classical orientation model?</p>"
    },
    {
-    "body": "<p>Prepare atoms by transmitting one output, such as <i>|+<sub>z</sub></i>⟩, then send them into a second analyzer oriented along <b><i>n</i></b> <i>̂</i>. The second analyzer probabilities are squared transformation amplitudes <i>|</i>⟨ <i>m</i> <b><i><sub>n</sub></i></b> <i>|+<sub>z</sub></i>⟩<i>|<sup>2</sup></i>. For an axis at polar angle <i>θ</i> to <i>z</i>, ideal spin-one rotation gives three characteristic probabilities.</p><span class=\"fl-display\">T_{ji}=\\langle  jT|iS\\rangle ,\\quad\\sum_{j=+,0,-}|T_{ji}|^2=1,\\quad P(jT\\mid iS)=|T_{ji}|^2</span>",
+    "body": "<p>Prepare atoms by transmitting one output, such as <i>|+<sub>z</sub></i>⟩, then send them into a second analyzer oriented along <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>. The second analyzer probabilities are squared transformation amplitudes <i>|</i>⟨ <i>m</i> <b><i><sub>n</sub></i></b> <i>|+<sub>z</sub></i>⟩<i>|<sup>2</sup></i>. For an axis at polar angle <i>θ</i> to <i>z</i>, ideal spin-one rotation gives three characteristic probabilities.</p><span class=\"fl-display\">T_{ji}=\\langle  jT|iS\\rangle ,\\quad\\sum_{j=+,0,-}|T_{ji}|^2=1,\\quad P(jT\\mid iS)=|T_{ji}|^2</span>",
     "heading": "Apparatus, states, and notation"
    },
    {
-    "body": "<p>Rotate the spin-one basis from <i>z</i> to <b><i>n</i></b> <i>̂</i> and project the prepared state. The amplitudes are, up to phase convention, <i>cos<sup>2</sup>(θ/2)</i>, <i>sinθ/√(2)</i>, and <i>sin<sup>2</sup>(θ/2)</i>. Squaring yields the three channel probabilities. At <i>θ=0</i>, the original <i>+</i> channel is certain. At <i>θ=π/2</i>, probabilities are <i>1/4,1/2,1/4</i>. At <i>θ=π</i>, the label relative to the reversed axis becomes <i>-</i> with certainty. These nonlinear angular laws differ from sorting a classical ensemble by a pre-existing projection.</p>",
+    "body": "<p>Rotate the spin-one basis from <i>z</i> to <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span> and project the prepared state. The amplitudes are, up to phase convention, <i>cos<sup>2</sup>(θ/2)</i>, <i>sinθ/√(2)</i>, and <i>sin<sup>2</sup>(θ/2)</i>. Squaring yields the three channel probabilities. At <i>θ=0</i>, the original <i>+</i> channel is certain. At <i>θ=π/2</i>, probabilities are <i>1/4,1/2,1/4</i>. At <i>θ=π</i>, the label relative to the reversed axis becomes <i>-</i> with certainty. These nonlinear angular laws differ from sorting a classical ensemble by a pre-existing projection.</p>",
     "heading": "Derivation"
    },
    {
