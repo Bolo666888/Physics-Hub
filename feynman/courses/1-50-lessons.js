@@ -113,7 +113,7 @@ Feynman.add('1-50', 'lessons', [
     "body": "<p>If two singers produce the same fundamental frequency, must their vowels and timbres match?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> No. Source spectra, vocal-tract resonances, phase, onset, and radiation differ. Pitch alone fixes only the repetition scale.</p>"
+    "answer": "<p>No. A singer sustaining <span class=\"fl-inline\">200\\,\\mathrm{Hz}</span> produces a pattern that repeats about every <span class=\"fl-inline\">5\\,\\mathrm{ms}</span>. Changing the shape of the vocal tract strengthens some harmonics and weakens others while that period stays fixed. Different resonances, source spectra, onset, phases and radiation patterns can distinguish the vowels and voices.</p>"
    },
    {
     "body": "<p>Two notes in ratio <i>2:1</i> share every upper harmonic of the higher note with an even harmonic of the lower. Notes in ratio <i>3:2</i> share the lower note's third harmonic with the higher note's second. Coincidences among low-order strong harmonics help explain why simple ratios often sound consonant.</p><p>Near but unequal upper harmonics can create rapid beats and roughness. Yet acoustical coincidence is not a complete theory of aesthetics. Musical culture, tuning, context, spectrum, level, and auditory processing also matter.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-50T-12-16.webp\" alt=\"Simple frequency ratios realign after short common periods · ratio 3:2 realigns at a common period\"></button><figcaption>Octave and fifth ratios align low-order harmonics, while slight detuning produces nearby components and audible roughness.</figcaption></figure>",
@@ -339,7 +339,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Shift <i>f(t)=cosω<sub>0</sub>t</i> to <i>g(t)=f(t-T/4)</i>.</p><p><b>Solution.</b> Because <i>ω<sub>0</sub>T/4=π/2</i>,</p><span class=\"fl-display\">g(t)=\\cos (\\omega_0  t-\\pi/2)=\\sin \\omega_0  t</span><p>The coefficient pair rotates from <i>(a<sub>1</sub>,b<sub>1</sub>)=(1,0)</i> to <i>(0,1)</i>, while amplitude remains one.</p>",
+    "body": "<p><b>Problem.</b> Delay <span class=\"fl-inline\">f(t)=\\cos\\omega_0t</span> by one quarter of its period <span class=\"fl-inline\">T</span> to form <span class=\"fl-inline\">g(t)=f(t-T/4)</span>. How do the cosine and sine coefficients change?</p><p><b>Solution.</b> One period corresponds to <span class=\"fl-inline\">\\omega_0T=2\\pi</span>. Subtracting <span class=\"fl-inline\">T/4</span> in the argument therefore subtracts <span class=\"fl-inline\">\\pi/2</span> in phase. Apply the cosine difference identity.</p><span class=\"fl-display\">g(t)=\\cos (\\omega_0  t-\\pi/2)=\\sin \\omega_0  t</span><p>The coefficient pair <span class=\"fl-inline\">(a_1,b_1)</span> changes from <span class=\"fl-inline\">(1,0)</span> to <span class=\"fl-inline\">(0,1)</span> with amplitude <span class=\"fl-inline\">\\sqrt{a_1^2+b_1^2}=1</span> throughout. Check the sign at <span class=\"fl-inline\">t=T/4</span>. The delayed waveform must reach its original maximum there, which selects positive sine.</p>",
     "heading": "Worked Example 22 - Quarter-period shift",
     "kind": "example"
    },
@@ -359,7 +359,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> For <i>D=1/3</i>, which positive harmonics are zeros in the centered-pulse cosine spectrum?</p><p><b>Solution.</b> Zeros satisfy <i>sin(nπ/3)=0</i>, so <i>n</i> is a multiple of three. Harmonics <i>3,6,9,..</i> vanish, while the mean remains <i>A/3</i>.</p>",
+    "body": "<p><b>Problem.</b> A pulse of height <span class=\"fl-inline\">A</span> centered on <span class=\"fl-inline\">t=0</span> fills one third of each period and is zero otherwise. Which positive harmonics vanish in the cosine spectrum?</p><p><b>Solution.</b> For duty fraction <span class=\"fl-inline\">D</span>, integrate over the interval from <span class=\"fl-inline\">-DT/2</span> to <span class=\"fl-inline\">DT/2</span>. Using <span class=\"fl-inline\">\\omega_0=2\\pi/T</span>, the coefficient for <span class=\"fl-inline\">n\\ge1</span> is</p><span class=\"fl-display\">a_n=\\frac{2A}{T}\\int_{-DT/2}^{DT/2}\\cos(n\\omega_0t)\\,dt</span><span class=\"fl-display\">=\\frac{2A}{n\\pi}\\sin(n\\pi D).</span><p>For <span class=\"fl-inline\">D=1/3</span>, the sine vanishes at <span class=\"fl-inline\">n=3,6,9,\\ldots</span>. The constant term must be computed separately. The pulse area divided by the period is <span class=\"fl-inline\">ADT/T=A/3</span>, so the mean survives.</p>",
     "heading": "Worked Example 24 - Pulse-train coefficients",
     "kind": "example"
    },

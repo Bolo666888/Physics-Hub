@@ -35,10 +35,10 @@ Feynman.add('1-44', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Two paths connect identical equilibrium states. Path 1 requires <i>500 J</i> of work by the gas and Path 2 requires <i>200 J</i>. Must the heat transfers be equal?</p>",
+    "body": "<p>Two paths connect the same pair of equilibrium states. The gas does <span class=\"fl-inline\">500\\,\\mathrm J</span> of work along path 1 and <span class=\"fl-inline\">200\\,\\mathrm J</span> along path 2. Must the heat transfers be equal?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> No. The internal-energy change is the same, so <i>Q<sub>1</sub>-W<sub>1</sub>=Q<sub>2</sub>-W<sub>2</sub></i>. Therefore <i>Q<sub>1</sub>-Q<sub>2</sub>=300 J</i>. Heat compensates for the different work.</p>"
+    "answer": "<p>No. With work by the gas taken as positive, the first law is <span class=\"fl-inline\">\\Delta U=Q-W</span>. The endpoints fix <span class=\"fl-inline\">\\Delta U</span>, so subtracting the two energy balances gives</p><span class=\"fl-display\">Q_1-Q_2=W_1-W_2=300\\,\\mathrm J.</span><p>The net heat supplied along path 1 is <span class=\"fl-inline\">300\\,\\mathrm J</span> greater. Finding either heat transfer separately would require knowing the change in internal energy.</p>"
    },
    {
     "body": "<p>A heat engine operates cyclically between at least two effective temperatures. During one cycle it absorbs <i>Q<sub>H</sub>&gt;0</i> from a hot reservoir, delivers work <i>W&gt;0</i>, and rejects <i>Q<sub>C</sub>&gt;0</i> as a magnitude to a cold reservoir. The working substance returns to its initial state. The first law gives</p><span class=\"fl-display\">W=Q_H-Q_C</span><p>Its thermal efficiency is</p><span class=\"fl-display\">\\eta=\\frac W{Q_H}=1-\\frac{Q_C}{Q_H}</span><p>This equation alone does not forbid <i>Q<sub>C</sub>=0</i> and <i>η=1</i>. Energy conservation would allow complete conversion of heat into work. The reason no cyclic engine can do that while interacting with only one reservoir comes from the second law, not the first.</p><p>The working substance must be restored. Letting steam escape after one expansion can produce work, but it is not a closed cyclic engine unless the water and every relevant device are returned to their original condition. Phrases such as \"with no other net change\" prevent a one-shot depletion of stored energy from being mistaken for cyclic heat conversion.</p>",
