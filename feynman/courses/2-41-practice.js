@@ -646,25 +646,29 @@ Feynman.add('2-41', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Wall-driven plus pressure-driven flow",
-   "prompt": "<p>Two parallel plates have relative motion and a streamwise pressure gradient.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>Two long plates lie at <span class=\"fl-inline\">y=0,h</span>. The lower plate is stationary and the upper moves at speed <span class=\"fl-inline\">U&gt;0</span> in <span class=\"fl-inline\">+x</span>. A Newtonian liquid has steady parallel velocity <span class=\"fl-inline\">u(y)</span> and constant <span class=\"fl-inline\">G=-dp/dx</span>.</p><p><b>(a) (3 points)</b> Reduce the axial equation.</p><p><b>(b) (3 points)</b> Find the profile by combining wall-driven and pressure-driven solutions.</p><p><b>(c) (3 points)</b> Determine when backflow occurs near the lower plate while net flow is still forward.</p><p><b>(d) (3 points)</b> Find the pressure gradient for zero net flow.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Reynolds derivation",
-   "prompt": "<p>Scale Navier-Stokes with <i>V,L,ρ,η</i>.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>Use characteristic speed <span class=\"fl-inline\">V</span>, length <span class=\"fl-inline\">L</span>, density <span class=\"fl-inline\">\\rho</span> and dynamic viscosity <span class=\"fl-inline\">\\eta</span> to scale incompressible Navier–Stokes flow without body forces.</p><p><b>(a) (3 points)</b> Estimate inertial and viscous forces per volume.</p><p><b>(b) (3 points)</b> Derive their dimensionless ratio.</p><p><b>(c) (3 points)</b> Give the scaled momentum equation and interpret the coefficient of the viscous term.</p><p><b>(d) (3 points)</b> Relate Reynolds numbers based on the radius and diameter of a pipe.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Scale-model similarity",
-   "prompt": "<p>A model and prototype are geometrically similar but use different fluids.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>A one-fifth scale model and a prototype have matching shapes. Their kinematic viscosities are <span class=\"fl-inline\">\\nu_m=1.0\\times10^{-6}\\,\\mathrm{m^2/s}</span> and <span class=\"fl-inline\">\\nu_p=2.0\\times10^{-6}\\,\\mathrm{m^2/s}</span>. The prototype speed is <span class=\"fl-inline\">4.0\\,\\mathrm{m/s}</span>.</p><p><b>(a) (3 points)</b> State the similarity requirements for smooth, incompressible flow with no free surface.</p><p><b>(b) (3 points)</b> Find the model speed for equal Reynolds numbers.</p><p><b>(c) (3 points)</b> Explain how to compare velocities and pressures.</p><p><b>(d) (3 points)</b> Which extra ratios matter for compressible or gravity-dominated free-surface tests?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Creeping sphere",
-   "prompt": "<p>A tiny sphere settles at very low Reynolds number.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>A rigid sphere of radius <span class=\"fl-inline\">a</span> and density <span class=\"fl-inline\">\\rho_s</span> settles through a still Newtonian fluid of density <span class=\"fl-inline\">\\rho_f&lt;\\rho_s</span> and viscosity <span class=\"fl-inline\">\\eta</span>. Assume a large vessel, no slip and very low Reynolds number.</p><p><b>(a) (3 points)</b> Identify the terminal forces.</p><p><b>(b) (3 points)</b> Balance the forces using Stokes drag.</p><p><b>(c) (3 points)</b> Solve for the speed and check its dependence on radius.</p><p><b>(d) (3 points)</b> Double the radius and check the consistency of the creeping-flow assumption.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
