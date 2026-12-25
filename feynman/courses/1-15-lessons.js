@@ -175,10 +175,10 @@ Feynman.add('1-15', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>If two events happen at the same place in <i>S</i>, can another inertial frame make them simultaneous?</p>",
+    "body": "<p>Two distinct events occur at the same place in frame <span class=\"fl-inline\">S</span>. Can another inertial frame make them simultaneous?</p>",
     "heading": "Concept check 6",
     "kind": "check",
-    "answer": "<p>For distinct timelike events, no. Setting <i>Δ x=0</i> gives <i>Δ t'=γΔ t</i>, which cannot vanish unless <i>Δ t=0</i>.</p>"
+    "answer": "<p>No. In the Lorentz transformation the term involving their spatial separation vanishes in <span class=\"fl-inline\">S</span>.</p><span class=\"fl-display\">\\Delta t'=\\gamma\\left(\\Delta t-\\frac{v\\Delta x}{c^2}\\right)=\\gamma\\Delta t.</span><p>Since <span class=\"fl-inline\">\\gamma\\ge1</span> and <span class=\"fl-inline\">\\Delta t\\ne0</span>, all inertial observers agree on the order. The clock at the common location measures the shortest interval among these inertial frames.</p>"
    }
   ]
  },

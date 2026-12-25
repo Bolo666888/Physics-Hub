@@ -58,7 +58,7 @@ Feynman.add('1-14', 'lessons', [
     "body": "<p>A magnetic force is perpendicular to a charged particle's instantaneous velocity. What is its instantaneous power?</p>",
     "heading": "Concept check 1",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> <i>P=</i><b><i>F</i></b><i>·</i><b><i>v</i></b><i>=0</i>. The force can turn the velocity without changing its magnitude or kinetic energy.</p>"
+    "answer": "<p>Power is the rate at which force transfers energy through motion. Only the component along the instantaneous velocity contributes.</p><span class=\"fl-display\">P=\\mathbf F\\cdot\\mathbf v=Fv\\cos90^\\circ=0.</span><p>The magnetic field can turn the velocity. With no other forces, the particle keeps the same speed and kinetic energy.</p>"
    }
   ]
  },
@@ -111,7 +111,7 @@ Feynman.add('1-14', 'lessons', [
     "body": "<p>Can a force do zero work and still change a particle's momentum?</p>",
     "heading": "Concept check 2",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Yes. A perpendicular constraint force can change momentum direction while leaving speed and kinetic energy unchanged.</p>"
+    "answer": "<p>Yes. Consider the tension on a mass moving in a horizontal circle at constant speed. The tension points radially inward and the displacement is tangent, so the work is zero. After half a turn the momentum has reversed. Its change has magnitude <span class=\"fl-inline\">2mv</span> even though its initial and final magnitudes are equal.</p>"
    }
   ]
  },
@@ -186,10 +186,10 @@ Feynman.add('1-14', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>A conservative force does <i>+8 J</i> of work from A to B. What is <i>U<sub>B</sub>−U<sub>A</sub></i>?</p>",
+    "body": "<p>A conservative force does <span class=\"fl-inline\">+8\\,\\mathrm J</span> of work as a particle moves from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B</span>. What is <span class=\"fl-inline\">U_B-U_A</span>?</p>",
     "heading": "Concept check 3",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> <i>-8 J</i>, because <i>W<sub>cons</sub>=-Δ U</i>.</p>"
+    "answer": "<p>The work done by the conservative force equals the decrease in its potential energy. With the final-minus-initial convention,</p><span class=\"fl-display\">U_B-U_A=-W_{A\\to B}=-8\\,\\mathrm J.</span><p>For a trip back to <span class=\"fl-inline\">A</span>, that same force would do <span class=\"fl-inline\">-8\\,\\mathrm J</span>. The two legs give zero total work.</p>"
    }
   ]
  },

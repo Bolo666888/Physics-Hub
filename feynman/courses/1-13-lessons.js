@@ -230,7 +230,7 @@ Feynman.add('1-13', 'lessons', [
     "body": "<p>Four particles interact gravitationally. How many terms belong in the unordered pair-potential sum?</p>",
     "heading": "Concept check 4",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> <i>C(4,2)=4(3)/2=6</i>. They are <i>12</i>, <i>13</i>, <i>14</i>, <i>23</i>, <i>24</i>, and <i>34</i>.</p>"
+    "answer": "<p>Label the particles 1 through 4. Particle 1 contributes pairs 12, 13 and 14. Particle 2 adds 23 and 24. Only 34 remains. That gives <span class=\"fl-inline\">3+2+1=6</span> distinct terms. Counting every particle’s three neighbors would count each interaction twice, so the general count is <span class=\"fl-inline\">N(N-1)/2</span>.</p>"
    }
   ]
  },
