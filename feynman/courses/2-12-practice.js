@@ -723,19 +723,22 @@ Feynman.add('2-12', 'practice', {
    "id": "FRQ-18",
    "page": 20,
    "title": "Numerical solution across analog domains",
-   "prompt": "<p><b>(a) (3 points)</b> Discretize the source-free constant-coefficient equation on a square grid and derive the four-neighbor update.</p><p><b>(b) (3 points)</b> Explain how the same computed array could represent electrostatic potential, temperature, membrane height, or neutron density.</p><p><b>(c) (3 points)</b> Give two convergence checks and one conservation check.</p><p><b>(d) (3 points)</b> Explain what must change when the coefficient varies spatially.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Discretize the source-free constant-coefficient equation on a square grid and derive the four-neighbor update.</p><p><b>(b) (3 points)</b> Explain how the same computed array could represent electrostatic potential, temperature, membrane height, or neutron density.</p><p><b>(c) (3 points)</b> Give two convergence checks and one conservation check.</p><p><b>(d) (3 points)</b> Explain what must change when the coefficient varies spatially.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Classify where each analogy fails",
-   "prompt": "<p><b>(a) (3 points)</b> For steady heat conduction, name the omitted dynamic term and two nonconductive transport mechanisms.</p><p><b>(b) (3 points)</b> For the membrane, name the geometric approximation and the dynamic physics omitted.</p><p><b>(c) (3 points)</b> For neutron diffusion and potential flow, state two essential restrictions for each.</p><p><b>(d) (3 points)</b> For illumination, state two geometric-optics assumptions and explain why listing limits strengthens rather than weakens a model.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> For steady heat conduction, name the omitted dynamic term and two nonconductive transport mechanisms.</p><p><b>(b) (3 points)</b> For the membrane, name the geometric approximation and the dynamic physics omitted.</p><p><b>(c) (3 points)</b> For neutron diffusion and potential flow, state two essential restrictions for each.</p><p><b>(d) (3 points)</b> For illumination, state two geometric-optics assumptions and explain why listing limits strengthens rather than weakens a model.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Synthesis through a point-source Green function",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why a point source is a useful building block for a linear field equation.</p><p><b>(b) (3 points)</b> Compare scalar and flux radial scaling in three dimensions and in an effectively two-dimensional cylindrical geometry.</p><p><b>(c) (3 points)</b> Describe how an image method modifies the Green function without placing a real source in the physical domain.</p><p><b>(d) (3 points)</b> Translate the construction to two chapter systems and state one nontransferable physical conclusion for each.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why a point source is a useful building block for a linear field equation.</p><p><b>(b) (3 points)</b> Compare scalar and flux radial scaling in three dimensions and in an effectively two-dimensional cylindrical geometry.</p><p><b>(c) (3 points)</b> Describe how an image method modifies the Green function without placing a real source in the physical domain.</p><p><b>(d) (3 points)</b> Translate the construction to two chapter systems and state one nontransferable physical conclusion for each.</p>",
+   "section": "7"
   }
  ]
 });
