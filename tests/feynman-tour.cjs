@@ -143,7 +143,7 @@ async function run(browser, width, mode, filter) {
   assert(['all', 'lessons', 'practice'].includes(mode), 'Expected all, lessons or practice');
   const browser = await chromium.launch({ channel: 'chrome', headless: true, timeout: 15000 });
   try {
-    const widths = (process.argv[2] || '360,1366').split(',').map(Number);
+    const widths = (process.argv[2] || '320,360,1366').split(',').map(Number);
     for (const width of widths) await run(browser, width, mode, process.argv[4]);
   } finally {
     await browser.close();

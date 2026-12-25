@@ -395,6 +395,14 @@
   .fl-reader .fl-prose :is(.fl-check, .fl-example), .fl-full > .fl-panel { padding: 14px; }
   .fl-reason { gap: 10px; }
 }
+@media (max-width: 359px) {
+  /* Let a display use the panel padding while keeping prose at its usual inset. */
+  .fl-reader :is(.fl-panel, .fl-example, .fl-check) .fl-display {
+    margin-inline: -11px;
+    max-width: none;
+    padding-inline: 4px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .fl-volume:has(a:hover) { transform: none; }
 }
