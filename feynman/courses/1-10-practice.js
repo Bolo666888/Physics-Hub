@@ -58,24 +58,26 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>Which statement is the most general Newtonian momentum balance for a declared system?</p>",
+   "prompt": "<p>A Newtonian system contains the same particles throughout the observation. Internal forces obey the third law. Which momentum balance holds in an inertial frame even when external forces act?</p>",
    "choices": [
     "<i>Δ</i><b><i>P</i></b><i>=</i><b><i>J</i></b><i><sub>ext</sub></i>",
     "<i>Δ</i><b><i>P</i></b><i>=</i><b><i>J</i></b><i><sub>int</sub></i>",
     "<i>Δ</i><b><i>P</i></b><i>=0</i> for every collision",
     "<i>Δ</i><b><i>P</i></b><i>=Δ K</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>A puck receives a horizontal impulse from a smooth vertical wall but negligible vertical impulse. Which quantity is necessarily unchanged during contact?</p>",
+   "prompt": "<p>A puck receives a nonzero net horizontal impulse during contact with a smooth vertical wall. Take the net vertical impulse to be zero. Which quantity must have the same value just before and just after contact?</p>",
    "choices": [
     "Its horizontal momentum",
     "Its total kinetic energy",
     "Its horizontal velocity",
     "Its vertical momentum"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -130,18 +132,20 @@ Feynman.add('1-10', 'practice', {
     "<b><i>P</i></b><i>'=</i><b><i>P</i></b><i>+</i><b><i>u</i></b><i>/M</i>",
     "<b><i>P</i></b><i>'=</i><b><i>P</i></b>",
     "<b><i>P</i></b><i>'=M</i><b><i>P</i></b><i>-</i><b><i>u</i></b>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>Two bodies initially at rest recoil after an internal release. Body 1 moves three times as fast as body 2. In Newtonian mechanics, which mass relation follows?</p>",
+   "prompt": "<p>Two bodies initially at rest recoil after an internal release with negligible external impulse. Body 1 moves three times as fast as body 2. In Newtonian mechanics, which mass relation follows?</p>",
    "choices": [
     "<i>m<sub>1</sub>=m<sub>2</sub>/3</i>",
     "<i>m<sub>1</sub>=3m<sub>2</sub></i>",
     "<i>m<sub>1</sub>=m<sub>2</sub></i>",
     "No mass relation can be inferred."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -157,24 +161,26 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>Two equal-mass carts move at <i>+5.0 m/s</i> and <i>-1.0 m/s</i>, then stick. Their final velocity is</p>",
+   "prompt": "<p>Two equal-mass carts move at <span class=\"fl-inline\">+5.0\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">-1.0\\,\\mathrm{m/s}</span>, then stick. External impulse is negligible. Their final velocity is</p>",
    "choices": [
     "<i>+4.0 m/s</i>",
     "<i>+2.0 m/s</i>",
     "<i>+3.0 m/s</i>",
     "<i>-2.0 m/s</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A <i>1.0 kg</i> cart moving right at <i>6.0 m/s</i> sticks to a stationary <i>2.0 kg</i> cart. What is their shared velocity?</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">1.0\\,\\mathrm{kg}</span> cart moving right at <span class=\"fl-inline\">6.0\\,\\mathrm{m/s}</span> sticks to a stationary <span class=\"fl-inline\">2.0\\,\\mathrm{kg}</span> cart. External impulse is negligible. What is their shared velocity?</p>",
    "choices": [
     "<i>6.0 m/s</i> right",
     "<i>3.0 m/s</i> right",
     "<i>1.0 m/s</i> right",
     "<i>2.0 m/s</i> right"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",

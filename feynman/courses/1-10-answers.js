@@ -52,7 +52,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Integrating <i>d</i><b><i>P</i></b><i>/dt=</i><b><i>F</i></b><i><sub>ext</sub>,net</i> gives <i>Δ</i><b><i>P</i></b><i>=∫</i><b><i>F</i></b><i><sub>ext</sub>,netdt=</i><b><i>J</i></b><i><sub>ext</sub></i>. It covers isolated and nonisolated systems.</p><p><b>Diagnostic idea:</b> Conservation is the special case <b><i>J</i></b><i><sub>ext</sub>=0</i> of the more general balance law, not an automatic property of the word \"collision.\"</p>",
+  "why": "<p>Follow the same particles throughout the interval. Internal third-law pairs cancel in the sum, so integrating the external resultant gives</p><span class=\"fl-display\">\\Delta\\mathbf P=\\int_{t_i}^{t_f}\\mathbf F_{\\rm ext}\\,dt</span><span class=\"fl-display\">=\\mathbf J_{\\rm ext}.</span><p>Momentum is conserved when that impulse vanishes. If matter crosses the boundary, as for a rocket considered without its exhaust, the momentum it carries must also be counted.</p>",
   "other": {
    "B": "<p>Internal impulses redistribute momentum among constituents but cancel in the complete Newtonian system sum; they do not determine the system's total momentum change.</p>",
    "C": "<p>Collision momentum is constant only when net external impulse is negligible for the chosen system and interval. The statement omits that essential condition.</p>",
@@ -62,7 +62,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The vertical impulse is stated to be negligible, so <i>Δ p<sub>y</sub>=J<sub>y</sub>≈0</i>. Momentum conservation can be applied component by component.</p><p><b>Diagnostic idea:</b> A system can be isolated in one direction but not another. Always connect each momentum-component change to the corresponding external-impulse component.</p>",
+  "why": "<p>Apply the impulse law separately along the two axes. The nonzero horizontal impulse changes <span class=\"fl-inline\">p_x</span>, while</p><span class=\"fl-display\">p_{y,f}-p_{y,i}=J_y=0.</span><p>The vertical component therefore stays unchanged between the endpoints. The change in kinetic energy depends on how the wall collision affects the horizontal speed.</p>",
   "other": {
    "A": "<p>The wall's horizontal impulse is precisely what changes the horizontal momentum, often reversing its direction.</p>",
    "B": "<p>A smooth wall removes tangential impulse, but it does not by itself guarantee elasticity. Deformation or heating can reduce kinetic energy.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-12": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Because <b><i>v</i></b><i><sub>i</sub>'=</i><b><i>v</i></b><i><sub>i</sub>−</i><b><i>u</i></b>, summing <i>m<sub>i</sub></i><b><i>v</i></b><i><sub>i</sub>'</i> gives <b><i>P</i></b><i>'=</i><b><i>P</i></b><i>-(Σ<sub>i</sub> m<sub>i</sub>)</i><b><i>u</i></b><i>=</i><b><i>P</i></b><i>-M</i><b><i>u</i></b>.</p><p><b>Diagnostic idea:</b> Choosing <b><i>u</i></b><i>=</i><b><i>P</i></b><i>/M</i> makes <b><i>P</i></b><i>'=0</i>, which identifies the Newtonian center-of-momentum frame.</p>",
+  "why": "<p>In the new inertial frame each velocity loses the same vector <span class=\"fl-inline\">\\mathbf u</span>. Sum the transformed momenta over all masses.</p><span class=\"fl-display\">\\mathbf P'=\\sum_i m_i(\\mathbf v_i-\\mathbf u)</span><span class=\"fl-display\">=\\mathbf P-M\\mathbf u.</span><p>Setting <span class=\"fl-inline\">\\mathbf u=\\mathbf P/M</span> makes the total vanish, identifying the center-of-momentum frame.</p>",
   "other": {
    "B": "<p>Velocity divided by mass does not have momentum units, and the transformation must subtract the same frame velocity from every particle velocity.</p>",
    "C": "<p>Momentum is frame dependent. Its conservation is shared between inertial frames, but its numerical value need not be.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Initial total momentum is zero, so <span class=\"fl-inline\">m_1v_1=-m_2v_2</span>. With <i>|v<sub>1</sub>|=3|v<sub>2</sub>|</i>, <i>3m<sub>1</sub>=m<sub>2</sub></i>, hence <i>m<sub>1</sub>=m<sub>2</sub>/3</i>.</p><p><b>Diagnostic idea:</b> In zero-total-momentum recoil, momentum magnitudes match, so mass and speed magnitude vary inversely.</p>",
+  "why": "<p>The initial total momentum is zero, so after release the two momentum vectors must be equal in magnitude and opposite in direction.</p><span class=\"fl-display\">m_1|v_1|=m_2|v_2|</span><span class=\"fl-display\">3m_1=m_2,\\qquad m_1=m_2/3.</span><p>The faster body must have the smaller mass for its momentum to match the other's.</p>",
   "other": {
    "B": "<p>This reverses the inverse mass-speed relation. The faster recoiling body is lighter, not heavier.</p>",
    "C": "<p>Equal masses released symmetrically would have equal speed magnitudes. A threefold speed difference indicates unequal masses under the assumptions.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Equal masses give <i>v<sub>f</sub>=(v<sub>1</sub>+v<sub>2</sub>)/2=[5.0+(-1.0)]/2=+2.0 m/s</i>.</p><p><b>Diagnostic idea:</b> A sticking velocity is a mass-weighted average of signed velocities; for positive masses it must lie between them.</p>",
+  "why": "<p>Let each cart have mass <span class=\"fl-inline\">m</span>. The stuck carts move together with total mass <span class=\"fl-inline\">2m</span>. Conservation of the signed momentum gives</p><span class=\"fl-display\">v_f=\\frac{m(5.0)+m(-1.0)}{2m}\\,\\mathrm{m/s}</span><span class=\"fl-display\">=+2.0\\,\\mathrm{m/s}.</span><p>With equal masses the result is the midpoint of the two signed velocities.</p>",
   "other": {
    "A": "<p>Adding the signed velocities without dividing by two gives <i>4.0 m/s</i>, but the stuck object's mass is twice either original mass.</p>",
    "C": "<p>Averaging the speed magnitudes, <i>(5+1)/2</i>, ignores that the carts initially move in opposite directions.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 7,
-  "why": "<p><i>v<sub>f</sub>=[(1.0)(6.0)+(2.0)(0)]/(1.0+2.0)=2.0 m/s</i> right.</p><p><b>Diagnostic idea:</b> Check <i>P<sub>i</sub>=6.0 kg m/s</i> and <i>P<sub>f</sub>=(3.0)(2.0)=6.0 kg m/s</i>.</p>",
+  "why": "<p>The incoming cart provides all <span class=\"fl-inline\">6.0\\,\\mathrm{kg\\,m/s}</span> of the initial momentum. After sticking, that momentum belongs to the combined mass.</p><span class=\"fl-display\">v_f=\\frac{6.0\\,\\mathrm{kg\\,m/s}}{3.0\\,\\mathrm{kg}}</span><span class=\"fl-display\">=2.0\\,\\mathrm{m/s}.</span><p>The sign is positive, so the pair moves right. Multiplying their shared speed by the full mass recovers the incoming momentum.</p>",
   "other": {
    "A": "<p>Keeping the projectile's speed ignores that its momentum is now shared by three kilograms of stuck mass.</p>",
    "B": "<p>Dividing the incident momentum by only the target's <i>2.0 kg</i> gives <i>3.0 m/s</i>, but both carts move after sticking.</p>",
