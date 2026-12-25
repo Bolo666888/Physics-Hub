@@ -3,35 +3,38 @@ Feynman.add('1-40', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>In an isothermal ideal atmosphere, hydrostatic balance gives</p>",
+   "prompt": "<p>Height <span class=\"fl-inline\">h</span> increases upward in an isothermal ideal atmosphere. For molecular mass <span class=\"fl-inline\">m</span> and number density <span class=\"fl-inline\">n</span>, hydrostatic balance gives</p>",
    "choices": [
-    "<i>dP=-mgn dh</i>",
-    "<i>dP=+mgn dh</i>",
-    "<i>dP=0</i> at every height",
-    "<i>dP=-mg dT</i>"
-   ]
+    "<span class=\"fl-inline\">dP=-mgn\\,dh</span>",
+    "<span class=\"fl-inline\">dP=+mgn\\,dh</span>",
+    "<span class=\"fl-inline\">dP=0</span> at every height",
+    "<span class=\"fl-inline\">dP=-mg\\,dT</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>The isothermal barometric density law is</p>",
+   "prompt": "<p>With constant gravity and <span class=\"fl-inline\">h</span> measured upward, which law gives the density of a single ideal gas in isothermal equilibrium?</p>",
    "choices": [
-    "<i>n(h)=n<sub>0</sub>e<sup>+mgh/(kT)</sup></i>",
-    "<i>n(h)=n<sub>0</sub>mgh/(kT)</i>",
-    "<i>n(h)=n<sub>0</sub></i> for all gravity",
-    "<i>n(h)=n<sub>0</sub>e<sup>−mgh/(kT)</sup></i>"
-   ]
+    "<span class=\"fl-inline\">n(h)=n_0e^{mgh/(kT)}</span>",
+    "<span class=\"fl-inline\">n(h)=n_0mgh/(kT)</span>",
+    "<span class=\"fl-inline\">n(h)=n_0</span> for all gravity",
+    "<span class=\"fl-inline\">n(h)=n_0e^{-mgh/(kT)}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
    "prompt": "<p>Atmospheric scale height is</p>",
    "choices": [
-    "<i>H=mg/(kT)</i>",
-    "<i>H=kT/(mg)</i>",
-    "<i>H=k/(mgT)</i>",
-    "<i>H=mT/(kg)</i>"
-   ]
+    "<span class=\"fl-inline\">H=mg/(kT)</span>",
+    "<span class=\"fl-inline\">H=kT/(mg)</span>",
+    "<span class=\"fl-inline\">H=k/(mgT)</span>",
+    "<span class=\"fl-inline\">H=mT/(kg)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,40 +45,44 @@ Feynman.add('1-40', 'practice', {
     "Unchanged.",
     "More extended, with larger scale height.",
     "Finite only at zero altitude."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 6,
-   "prompt": "<p>At one temperature, which species has the smaller scale height?</p>",
+   "prompt": "<p>Two ideal molecular species of different masses share one temperature in diffusive equilibrium under gravity. Which has the smaller scale height?</p>",
    "choices": [
     "The lighter species.",
     "Both always have the same scale height.",
     "The species with fewer internal modes regardless of mass.",
     "The heavier molecular species."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
    "prompt": "<p>Why is the real terrestrial atmosphere not exactly described by one barometric exponential?</p>",
    "choices": [
-    "Molecules do not have mass.",
+    "Air molecules have too little mass for gravity to matter.",
     "Temperature, gravity, composition, and nonequilibrium motion vary with altitude.",
-    "Pressure never changes with height.",
-    "Boltzmann's constant is approximate."
-   ]
+    "Hydrostatic balance requires constant pressure.",
+    "Uncertainty in Boltzmann’s constant changes the local slope."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>For conservative force <i>F=-dU/dx</i>, equilibrium density is proportional to</p>",
+   "prompt": "<p>For independent particles at fixed <span class=\"fl-inline\">T</span> in a conservative force field <span class=\"fl-inline\">F=-dU/dx</span>, the equilibrium number density is proportional to</p>",
    "choices": [
-    "<i>e<sup>−U/(kT)</sup></i>",
-    "<i>e<sup>+U/(kT)</sup></i>",
-    "<i>U/kT</i>",
-    "<i>F<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">e^{-U/(kT)}</span>",
+    "<span class=\"fl-inline\">e^{+U/(kT)}</span>",
+    "<span class=\"fl-inline\">U/(kT)</span>",
+    "<span class=\"fl-inline\">F^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('1-40', 'practice', {
     "Every physical population ratio.",
     "Temperature itself.",
     "The ordering of states."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -95,9 +103,10 @@ Feynman.add('1-40', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">e^{+(E_u -E_l)/(kT)}</span>",
     "<span class=\"fl-inline\">e^{-(E_u -E_l)/(kT)}</span>",
-    "<i>(E<sub>u</sub>-E<sub>l</sub>)/(kT)</i>",
+    "<span class=\"fl-inline\">(E_u-E_l)/(kT)</span>",
     "Always one"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('1-40', 'practice', {
     "Normalizes Boltzmann weights so probabilities add to one.",
     "Eliminates temperature.",
     "Counts only the highest state."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",

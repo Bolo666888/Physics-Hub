@@ -2,52 +2,102 @@ Feynman.add('1-40', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Pressure decreases upward by the weight per area of the intervening molecular slab. The decisive check is: set the sign using force balance.</p>"
+  "why": "<p>The lower face of a slab pushes up with pressure <span class=\"fl-inline\">P</span> and the upper face pushes down with <span class=\"fl-inline\">P+dP</span>. Balancing their difference against the slab’s weight per unit area gives</p><span class=\"fl-display\">-dP=mgn\\,dh.</span>",
+  "other": {
+   "B": "<p>This would make the upper face push harder than the lower one, adding a downward force to the weight.</p>",
+   "C": "<p>Equal pressures on both faces leave the slab’s weight unbalanced.</p>",
+   "D": "<p>Temperature is constant here. Also, force times temperature lacks the units of pressure.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Combining hydrostatic balance with <i>P=nkT</i> produces an exponential decrease. The decisive check is: the exponent is minus potential energy over thermal energy.</p>"
+  "why": "<p>At fixed <span class=\"fl-inline\">T</span>, substitute <span class=\"fl-inline\">dP=kT\\,dn</span> into hydrostatic balance. Integrate with <span class=\"fl-inline\">n(0)=n_0</span> and constant <span class=\"fl-inline\">g</span> to obtain</p><span class=\"fl-display\">\\ln\\frac{n(h)}{n_0}=-\\frac{mgh}{kT}.</span><p>The density decreases as the gravitational energy increases.</p>",
+  "other": {
+   "A": "<p>A positive exponent puts the highest density at the greatest gravitational energy.</p>",
+   "B": "<p>This predicts zero density at the reference level, where the density should be <span class=\"fl-inline\">n_0</span>.</p>",
+   "C": "<p>A finite density in nonzero gravity needs a downward pressure gradient in the upward coordinate.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The exponent can be written <i>-h/H</i>, and dimensional analysis confirms that <i>H</i> is a length. The decisive check is: invert the coefficient of height.</p>"
+  "why": "<p>The scale height <span class=\"fl-inline\">H</span> is the rise that reduces the density by a factor <span class=\"fl-inline\">e</span>. Setting <span class=\"fl-inline\">mgH=kT</span> makes the exponent <span class=\"fl-inline\">-1</span>. Energy divided by force is a length.</p>",
+  "other": {
+   "A": "<p>This is the coefficient of height in the exponent, with units of inverse length.</p>",
+   "C": "<p>This would shrink the scale height on heating. It also leaves two powers of inverse temperature in the units.</p>",
+   "D": "<p>A greater molecular mass would increase this expression, although lifting each molecule then costs more energy.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Greater thermal energy competes more effectively with gravitational potential energy. The decisive check is: use the mass and temperature dependence of scale height.</p>"
+  "why": "<p>The density ratio at two fixed heights contains <span class=\"fl-inline\">e^{-mg\\Delta h/(kT)}</span>. Heating brings this ratio closer to one. Doubling the absolute temperature doubles <span class=\"fl-inline\">H=kT/(mg)</span> at fixed <span class=\"fl-inline\">g</span>.</p>",
+  "other": {
+   "A": "<p>A thinner atmosphere would have a steeper logarithmic gradient. Its magnitude <span class=\"fl-inline\">mg/(kT)</span> falls as the gas warms.</p>",
+   "B": "<p>The gravitational energy difference is fixed, but its size relative to <span class=\"fl-inline\">kT</span> changes.</p>",
+   "D": "<p>At positive <span class=\"fl-inline\">T</span> the exponential has a nonzero tail at every finite height.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Since <i>H ∝ 1/m</i>, heavier molecules decline more steeply in strict diffusive equilibrium. The decisive check is: composition stratification follows potential energy per molecule.</p>"
+  "why": "<p>At a given height the energy cost <span class=\"fl-inline\">mgh</span> is greater for a heavier molecule. In diffusive equilibrium under constant gravity,</p><span class=\"fl-display\">\\frac{H_2}{H_1}=\\frac{m_1}{m_2}.</span><p>A species twice as massive has half the scale height.</p>",
+  "other": {
+   "A": "<p>At the same <span class=\"fl-inline\">T</span> the lighter species can rise farther before gaining energy <span class=\"fl-inline\">kT</span>.</p>",
+   "B": "<p>A well-mixed gas can maintain nearly fixed fractions through stirring. Diffusive equilibrium permits separation by mass.</p>",
+   "C": "<p>Internal states independent of height have the same statistical weight at both levels and cancel in the density ratio.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The derivation assumes isothermal equilibrium, constant <i>g</i>, and ideal-gas behavior. The decisive check is: audit model assumptions before applying a global fit.</p>"
+  "why": "<p>Each isothermal layer of fixed composition and nearly constant gravity can have its own approximate scale height. Varying temperature or mean molecular mass changes the pressure slope</p><span class=\"fl-display\">\\frac{d\\ln P}{dh}=-\\frac{\\bar m g}{kT}.</span><p>Vertical mixing can also prevent diffusive separation of the species.</p>",
+  "other": {
+   "A": "<p>Even a small molecular weight produces a measurable gradient over a sufficiently large height.</p>",
+   "C": "<p>Balance requires the pressure difference to support the weight of each layer.</p>",
+   "D": "<p>One constant enters at every altitude. Adjusting it would rescale the slope everywhere without explaining variations between layers.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Boltzmann weighting favors lower potential energy but permits higher energy thermally. The decisive check is: keep the minus sign and dimensionless exponent.</p>"
+  "why": "<p>Mechanical equilibrium gives <span class=\"fl-inline\">kT\\,dn=nF\\,dx</span> at constant <span class=\"fl-inline\">T</span>. With <span class=\"fl-inline\">F=-dU/dx</span>, integration yields</p><span class=\"fl-display\">\\frac{n(x)}{n(x_0)}=e^{-[U(x)-U(x_0)]/(kT)}.</span><p>The lower potential therefore attracts the larger equilibrium density.</p>",
+  "other": {
+   "B": "<p>This puts more particles at higher potential energy and reverses the equilibrium density gradient.</p>",
+   "C": "<p>Changing the arbitrary zero of <span class=\"fl-inline\">U</span> would change density ratios and could give negative densities.</p>",
+   "D": "<p>A stable potential minimum has zero force and can have the largest density.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Only differences appear because a common exponential factor cancels. The decisive check is: the energy zero is conventional.</p>"
+  "why": "<p>A shift <span class=\"fl-inline\">E_i\\mapsto E_i+C</span> multiplies every weight by the same factor <span class=\"fl-inline\">e^{-C/(kT)}</span>. The partition sum acquires that factor too, so it cancels from every normalized probability.</p>",
+  "other": {
+   "B": "<p>Relative populations depend on energy differences. Subtracting two shifted energies eliminates <span class=\"fl-inline\">C</span>.</p>",
+   "C": "<p>A choice of energy zero exchanges no heat and leaves the temperature unchanged.</p>",
+   "D": "<p>If <span class=\"fl-inline\">E_j&gt;E_i</span> then <span class=\"fl-inline\">E_j+C&gt;E_i+C</span> for the same shift.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The ratio of Boltzmann factors depends exponentially on the positive energy gap. The decisive check is: subtract lower energy and retain suppression.</p>"
+  "why": "<p>Divide the upper-state weight by the lower-state weight. The normalization cancels, leaving</p><span class=\"fl-display\">\\frac{p_u}{p_l}=e^{-(E_u-E_l)/(kT)}.</span><p>A positive gap of <span class=\"fl-inline\">kT</span> gives a ratio <span class=\"fl-inline\">1/e</span>, smaller than one.</p>",
+  "other": {
+   "A": "<p>This is the inverse ratio and predicts the upper state is favored at positive temperature.</p>",
+   "C": "<p>A vanishing gap should give equal probabilities, whereas this expression tends to zero.</p>",
+   "D": "<p>Equal populations occur in the zero-gap or infinite-temperature limit. A positive gap at finite positive temperature suppresses the upper state.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The normalization is <i>Z=Σ<sub>i</sub> </i><span class=\"fl-inline\">e^{-E_i /(kT)}</span>. The decisive check is: distinguish relative weights from normalized probabilities.</p>"
+  "why": "<p>Each state contributes a positive relative weight. Dividing by their sum gives a probability distribution,</p><span class=\"fl-display\">Z=\\sum_i e^{-E_i/(kT)},\\qquad p_i=\\frac{e^{-E_i/(kT)}}{Z}.</span><p>Summing the normalized probabilities gives <span class=\"fl-inline\">Z/Z=1</span>.</p>",
+  "other": {
+   "A": "<p>A common choice of reference energy can set one level to zero while leaving all the gaps.</p>",
+   "C": "<p>Both the weights and the sum generally depend on temperature. The relative populations change on heating.</p>",
+   "D": "<p>All accessible states enter the sum. At low temperature the lowest levels contribute most.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "B",
