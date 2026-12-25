@@ -212,7 +212,7 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Start from the finite self-force term and multiply by velocity. Use <i>(d(a)/dt) v=d(av)/dt-a<sup>2</sup></i>. The first contribution is a total derivative of near-field energy; the second supplies radiated power. Removing all self-action removes this necessary balance. Nonlinear or advanced-field proposals must then be judged not only by finiteness but also by causality, observed linearity, and their predictions.</p>",
+    "body": "<p>Start from the finite self-force term and multiply by velocity. Use <span class=\"fl-inline\">\\dot a\\,v=d(av)/dt-a^2</span>. The first contribution is a total derivative of near-field energy; the second supplies radiated power. Removing all self-action removes this necessary balance. Nonlinear or advanced-field proposals must then be judged not only by finiteness but also by causality, observed linearity, and their predictions.</p>",
     "heading": "Derivation"
    },
    {

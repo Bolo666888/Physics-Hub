@@ -112,7 +112,7 @@ Feynman.add('2-39', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Momentum balance is <i>ρ(d²(u)/dt²)<sub>i</sub>=∂<sub>j</sub>σ<sub>ij</sub>+b<sub>i</sub></i>. Substituting <i>σ<sub>ij</sub>=2μ e<sub>ij</sub>+λ e<sub>kk</sub>δ<sub>ij</sub></i> and commuting derivatives gives the Navier-Cauchy equation. Decompose displacement into a curl-free longitudinal part and a divergence-free transverse part. Taking the divergence isolates a compressional wave with modulus <i>λ+2μ=K+4μ/3</i>; taking the curl isolates a shear wave with modulus <i>μ</i>. Boundary conditions specify displacement or traction and are part of the problem, not optional decoration.</p>",
+    "body": "<p>Momentum balance is <span class=\"fl-inline\">\\rho\\ddot u_i=\\partial_j\\sigma_{ij}+b_i</span>. Substituting <i>σ<sub>ij</sub>=2μ e<sub>ij</sub>+λ e<sub>kk</sub>δ<sub>ij</sub></i> and commuting derivatives gives the Navier-Cauchy equation. Decompose displacement into a curl-free longitudinal part and a divergence-free transverse part. Taking the divergence isolates a compressional wave with modulus <i>λ+2μ=K+4μ/3</i>; taking the curl isolates a shear wave with modulus <i>μ</i>. Boundary conditions specify displacement or traction and are part of the problem, not optional decoration.</p>",
     "heading": "Derivation"
    },
    {

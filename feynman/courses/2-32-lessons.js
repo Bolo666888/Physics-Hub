@@ -12,7 +12,7 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Insert <i>x=x<sub>0</sub>e<sup>−iω t</sup></i> into <i>m((d²(x)/dt²)+γ(d(x)/dt)+ω<sub>0</sub><sup>2</sup>x)=qE<sub>loc</sub></i>. The derivatives supply <i>-ω<sup>2</sup></i> and <i>-iγω</i>. Multiplying the displacement by charge gives a dipole proportional to <i>q<sup>2</sup></i>, so the response does not depend on whether the mobile charge is named <i>q</i> or <i>-e</i>. Far below resonance the displacement is nearly in phase with the field. Near resonance it grows and lags; above resonance the inertial term reverses the real response. A sum over transitions replaces the literal classical-orbit picture while retaining its useful response form.</p>",
+    "body": "<p>Insert <i>x=x<sub>0</sub>e<sup>−iω t</sup></i> into <span class=\"fl-inline\">m(\\ddot x+\\gamma\\dot x+\\omega_0^2x)=qE_{\\rm loc}</span>. The derivatives supply <i>-ω<sup>2</sup></i> and <i>-iγω</i>. Multiplying the displacement by charge gives a dipole proportional to <i>q<sup>2</sup></i>, so the response does not depend on whether the mobile charge is named <i>q</i> or <i>-e</i>. Far below resonance the displacement is nearly in phase with the field. Near resonance it grows and lags; above resonance the inertial term reverses the real response. A sum over transitions replaces the literal classical-orbit picture while retaining its useful response form.</p>",
     "heading": "Derivation"
    },
    {
@@ -262,7 +262,7 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Solve <i>m((d(v)/dt)+v/τ)=-eE</i> for a sinusoidal field and multiply velocity by charge density to obtain complex conductivity. In Ampere-Maxwell law, conduction current can be grouped with displacement current, giving <i>ε<sub>r</sub>=1+iσ/(ε<sub>0</sub>ω)</i>. Substitution yields the Drude permittivity. At zero frequency, <i>σ<sub>0</sub>=Ne<sup>2</sup>τ/m</i>. At finite frequency, collisions dissipate energy and carrier inertia makes current lag. The metal's index is the passive square root of complex permittivity.</p>",
+    "body": "<p>Solve <span class=\"fl-inline\">m(\\dot v+v/\\tau)=-eE</span> for a sinusoidal field and multiply velocity by charge density to obtain complex conductivity. In Ampere-Maxwell law, conduction current can be grouped with displacement current, giving <i>ε<sub>r</sub>=1+iσ/(ε<sub>0</sub>ω)</i>. Substitution yields the Drude permittivity. At zero frequency, <i>σ<sub>0</sub>=Ne<sup>2</sup>τ/m</i>. At finite frequency, collisions dissipate energy and carrier inertia makes current lag. The metal's index is the passive square root of complex permittivity.</p>",
     "heading": "Derivation"
    },
    {

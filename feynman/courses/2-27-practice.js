@@ -412,10 +412,10 @@ Feynman.add('2-27', 'practice', {
    "page": 13,
    "prompt": "<p>What magnetic field exists at the rim <i>r=a</i> of the quasistatic capacitor?</p>",
    "choices": [
-    "<i>B=2c<sup>2</sup>/(a(d(E)/dt))</i>",
+    "<span class=\"fl-inline\">B=2c^2/(a\\dot E)</span>",
     "<i>B=E/c</i>",
     "<i>B=0</i> during charging",
-    "<i>B=a(d(E)/dt)/(2c<sup>2</sup>)</i>"
+    "<span class=\"fl-inline\">B=a\\dot E/(2c^2)</span>"
    ]
   },
   {
