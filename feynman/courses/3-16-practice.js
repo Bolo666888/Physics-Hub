@@ -716,25 +716,29 @@ Feynman.add('3-16', 'practice', {
    "id": "FRQ-17",
    "page": 17,
    "title": "Finite barrier",
-   "prompt": "<p>A particle with <i>E&lt;V<sub>0</sub></i> encounters a barrier of width <i>L</i>.</p><p><b>(a) (3 points)</b> Classify solutions in each region.</p><p><b>(b) (3 points)</b> Define the decay constant.</p><p><b>(c) (3 points)</b> Explain nonzero transmission.</p><p><b>(d) (3 points)</b> Predict the thick-barrier trend.</p>"
+   "prompt": "<p>A particle of mass <span class=\"fl-inline\">m</span> and energy <span class=\"fl-inline\">0&lt;E&lt;V_0</span> approaches from the left. A rectangular barrier has height <span class=\"fl-inline\">V_0</span> for <span class=\"fl-inline\">0&lt;x&lt;L</span> and zero potential on both sides.</p><p><b>(a) (3 points)</b> Classify solutions in each region.</p><p><b>(b) (3 points)</b> Define the decay constant.</p><p><b>(c) (3 points)</b> Explain nonzero transmission.</p><p><b>(d) (3 points)</b> Predict the thick-barrier trend.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Finite-well quantization",
-   "prompt": "<p>A symmetric attractive square well may support several bound states.</p><p><b>(a) (3 points)</b> Write interior and exterior solution types.</p><p><b>(b) (3 points)</b> Apply parity at the center.</p><p><b>(c) (3 points)</b> Explain the matching quantization.</p><p><b>(d) (3 points)</b> Predict what happens as the well becomes shallower.</p>"
+   "prompt": "<p>A particle in one dimension sees <span class=\"fl-inline\">V=-V_0</span> for <span class=\"fl-inline\">|x|&lt;a</span> and <span class=\"fl-inline\">V=0</span> outside, with <span class=\"fl-inline\">a,V_0&gt;0</span>. Look for bound states with <span class=\"fl-inline\">-V_0&lt;E&lt;0</span>.</p><p><b>(a) (3 points)</b> Write interior and exterior solution types.</p><p><b>(b) (3 points)</b> Apply parity at the center.</p><p><b>(c) (3 points)</b> Explain the matching quantization.</p><p><b>(d) (3 points)</b> Predict what happens as the well becomes shallower.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Numerical shooting",
-   "prompt": "<p>A smooth confining potential has no closed-form spectrum.</p><p><b>(a) (3 points)</b> Choose initial data using symmetry.</p><p><b>(b) (3 points)</b> Explain the energy scan.</p><p><b>(c) (3 points)</b> Give convergence checks.</p><p><b>(d) (3 points)</b> Distinguish an eigenvalue from a near miss.</p>"
+   "prompt": "<p>A smooth symmetric confining potential <span class=\"fl-inline\">V(-x)=V(x)</span> has no known closed-form spectrum.</p><p><b>(a) (3 points)</b> Choose initial data using symmetry.</p><p><b>(b) (3 points)</b> Explain the energy scan.</p><p><b>(c) (3 points)</b> Give convergence checks.</p><p><b>(d) (3 points)</b> Distinguish an eigenvalue from a near miss.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Bound versus scattering spectrum",
-   "prompt": "<p>A potential tends to a finite constant at both infinities.</p><p><b>(a) (3 points)</b> Classify energies below and above the asymptote.</p><p><b>(b) (3 points)</b> State normalization differences.</p><p><b>(c) (3 points)</b> Connect scattering amplitudes to flux.</p><p><b>(d) (3 points)</b> Place a resonance between the categories.</p>"
+   "prompt": "<p>A potential tends to a finite constant at both infinities.</p><p><b>(a) (3 points)</b> Classify energies below and above the asymptote.</p><p><b>(b) (3 points)</b> State normalization differences.</p><p><b>(c) (3 points)</b> Connect scattering amplitudes to flux.</p><p><b>(d) (3 points)</b> Place a resonance between the categories.</p>",
+   "section": "6"
   }
  ]
 });
