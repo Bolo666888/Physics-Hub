@@ -171,35 +171,38 @@ Feynman.add('1-51', 'practice', {
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>In the ideal hydraulic-bore model, water ahead has depth <i>h<sub>1</sub></i> and rests, while water behind has depth <i>h<sub>2</sub>&gt;h<sub>1</sub></i> and laboratory speed <i>v</i>. If the front speed is <i>u</i>, mass conservation gives</p>",
+   "prompt": "<p>A bore of speed <span class=\"fl-inline\">u</span> moves into still water of depth <span class=\"fl-inline\">h_1</span>. Behind it the depth is <span class=\"fl-inline\">h_2&gt;h_1</span> and the water moves forward at speed <span class=\"fl-inline\">v</span> relative to the bank. Which relation follows from mass conservation in a uniform channel?</p>",
    "choices": [
-    "<i>u h<sub>2</sub>=v(h<sub>2</sub>-h<sub>1</sub>)</i>",
-    "<i>u h<sub>1</sub>=v h<sub>2</sub></i>",
-    "<i>u(h<sub>1</sub>+h<sub>2</sub>)=vh<sub>1</sub></i>",
-    "<i>v h<sub>2</sub>=u(h<sub>2</sub>-h<sub>1</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">uh_2=v(h_2-h_1)</span>",
+    "<span class=\"fl-inline\">uh_1=vh_2</span>",
+    "<span class=\"fl-inline\">u(h_1+h_2)=vh_1</span>",
+    "<span class=\"fl-inline\">vh_2=u(h_2-h_1)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>The net hydrostatic force per unit channel width associated with depths <i>h<sub>2</sub></i> and <i>h<sub>1</sub></i> is</p>",
+   "prompt": "<p>Two vertical sections of a channel have depths <span class=\"fl-inline\">h_2&gt;h_1</span> with hydrostatic pressure and common surface pressure. What is the net pressure force per unit width toward the shallower side?</p>",
    "choices": [
-    "<i>ρ g(h<sub>2</sub>-h<sub>1</sub>)</i>",
-    "<i>½ρ g(h<sub>2</sub><sup>2</sup>-h<sub>1</sub> <sup>2</sup>)</i>",
-    "<i>½ρ g(h<sub>2</sub>-h<sub>1</sub>)<sup>2</sup></i>",
-    "<i>ρ g h<sub>1</sub>h<sub>2</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\rho g(h_2-h_1)</span>",
+    "<span class=\"fl-inline\">\\tfrac12\\rho g(h_2^2-h_1^2)</span>",
+    "<span class=\"fl-inline\">\\tfrac12\\rho g(h_2-h_1)^2</span>",
+    "<span class=\"fl-inline\">\\rho gh_1h_2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>For <i>h<sub>1</sub>=1.00 m</i> and <i>h<sub>2</sub>=2.00 m</i>, the bore formula predicts <i>u</i> closest to</p>",
+   "prompt": "<p>A hydraulic bore advances into still water of depth <span class=\"fl-inline\">h_1=1.00\\,\\mathrm m</span>, leaving depth <span class=\"fl-inline\">h_2=2.00\\,\\mathrm m</span>. Use <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span>. What is the approximate front speed <span class=\"fl-inline\">u</span> relative to the bank?</p>",
    "choices": [
     "<i>5.42 m/s</i>",
     "<i>3.13 m/s</i>",
     "<i>4.43 m/s</i>",
     "<i>9.81 m/s</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -218,22 +221,24 @@ Feynman.add('1-51', 'practice', {
    "page": 7,
    "prompt": "<p>As <span class=\"fl-inline\">h_2\\to h_1=h</span>, the bore-front speed approaches</p>",
    "choices": [
-    "<i>gh</i>",
-    "<i>√(gh)</i>",
-    "<i>g/h</i>",
-    "<i>√(g/h)</i>"
-   ]
+    "<span class=\"fl-inline\">gh</span>",
+    "<span class=\"fl-inline\">\\sqrt{gh}</span>",
+    "<span class=\"fl-inline\">g/h</span>",
+    "<span class=\"fl-inline\">\\sqrt{g/h}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>Where does the organized mechanical energy degraded in a breaking hydraulic bore mainly go?</p>",
+   "prompt": "<p>In a breaking hydraulic bore, what happens to the mechanical energy lost from the ordered flow?</p>",
    "choices": [
     "It becomes missing energy and violates the first law.",
     "It is converted entirely into gravitational potential energy.",
-    "It travels ahead as an infinitely fast signal.",
+    "It remains entirely in a reversible standing wave.",
     "It becomes turbulence and ultimately internal energy."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
@@ -242,9 +247,10 @@ Feynman.add('1-51', 'practice', {
    "choices": [
     "Shallower water always has greater nonlinear wave speed.",
     "Mass cannot move toward lower water.",
-    "Gravity vanishes on the lower side.",
+    "Hydrostatic pressure is independent of depth.",
     "Maintaining the reversed sharp jump would require the wrong sign of dissipation."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-22",

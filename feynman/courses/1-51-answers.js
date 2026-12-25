@@ -142,9 +142,9 @@ Feynman.add('1-51', 'answers', {
  "MCQ-15": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The flux <i>vh<sub>2</sub></i> supplies the growing region <i>u(h<sub>2</sub>-h<sub>1</sub>)</i>, per unit width and time.</p><p>Both sides have dimensions of area per time. The relation also predicts <i>v&lt;u</i> when <i>h<sub>2</sub>&gt;h<sub>1</sub></i>.</p>",
+  "why": "<p>In the frame of the bore, water approaches at speed <span class=\"fl-inline\">u</span> and leaves at speed <span class=\"fl-inline\">u-v</span>. For constant density the volume flux per unit width is equal on both sides,</p><span class=\"fl-display\">uh_1=(u-v)h_2.</span><p>Rearranging gives <span class=\"fl-inline\">vh_2=u(h_2-h_1)</span>. Both sides have units of area per time. When <span class=\"fl-inline\">h_2&gt;h_1&gt;0</span> the water behind the front moves more slowly than the front.</p>",
   "other": {
-   "A": "<p>It interchanges front and material speeds in the continuity ledger.</p>",
+   "A": "<p>This would make the water speed greater than the front speed, reversing the relative outflow.</p>",
    "B": "<p>It omits the extra volume created by the height increase behind the moving front.</p>",
    "C": "<p>The sum of depths is not the swept-volume difference.</p>"
   }
@@ -152,9 +152,9 @@ Feynman.add('1-51', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Integrating <i>p=ρ gy</i> over depth gives <i>F(h)=ρ gh<sup>2</sup>/2</i>, so the difference has the stated form.</p><p>The factor one half reflects the linear increase of pressure with depth.</p>",
+  "why": "<p>Measure depth <span class=\"fl-inline\">z</span> downward from each local free surface. The gauge pressure is <span class=\"fl-inline\">\\rho gz</span>, so the force on a vertical section per unit width is</p><span class=\"fl-display\">F(h)=\\int_0^h\\rho gz\\,dz=\\tfrac12\\rho gh^2.</span><p>Subtract the two triangular pressure loads to get</p><span class=\"fl-display\">F(h_2)-F(h_1)=\\tfrac12\\rho g(h_2^2-h_1^2).</span><p>This vanishes at equal depths and has units of newtons per metre.</p>",
   "other": {
-   "A": "<p>It has dimensions of force per length, not force per unit channel width after depth integration.</p>",
+   "A": "<p>This is a pressure difference in <span class=\"fl-inline\">\\mathrm{N/m^2}</span>. Integrating over depth is needed to obtain force per width in <span class=\"fl-inline\">\\mathrm{N/m}</span>.</p>",
    "C": "<p>Squaring only the depth difference ignores the two independent hydrostatic forces.</p>",
    "D": "<p>The product <i>h<sub>1</sub>h<sub>2</sub></i> does not arise from subtracting the triangular pressure profiles.</p>"
   }
@@ -162,10 +162,10 @@ Feynman.add('1-51', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 6,
-  "why": "<p><i>u<sup>2</sup>=gh<sub>2</sub>(h<sub>1</sub>+h<sub>2</sub>)/(2h<sub>1</sub>)=9.81(2)(3)/2=29.43</i>, so <i>u=5.42 m/s</i>.</p><p>The finite upward step moves faster than the small shallow-water signal in the water ahead.</p>",
+  "why": "<p>For a bore advancing into still water, conservation of mass and momentum gives</p><span class=\"fl-display\">u^2=\\frac{gh_2(h_1+h_2)}{2h_1}.</span><p>With the stated depths the length factor is <span class=\"fl-inline\">3.00\\,\\mathrm m</span>. Thus</p><span class=\"fl-display\">u=\\sqrt{29.43\\,\\mathrm{m^2/s^2}}\\simeq5.42\\,\\mathrm{m/s}.</span><p>The front outruns a small shallow-water wave in the undisturbed water, which travels at about <span class=\"fl-inline\">3.13\\,\\mathrm{m/s}</span>.</p>",
   "other": {
    "B": "<p><i>3.13 m/s</i> is <i>√(gh<sub>1</sub>)</i>, the weak-wave upstream limit.</p>",
-   "C": "<p><i>4.43 m/s</i> equals <i>√(2g)</i> and omits the full depth factor.</p>",
+   "C": "<p>This is <span class=\"fl-inline\">\\sqrt{gh_2}</span>, the small-wave speed relative to the deeper water. The finite bore speed also depends on <span class=\"fl-inline\">h_1</span>.</p>",
    "D": "<p><i>9.81</i> is numerically <i>g</i>, with acceleration rather than speed units.</p>"
   }
  },
@@ -176,13 +176,13 @@ Feynman.add('1-51', 'answers', {
   "other": {
    "A": "<p>This is the front speed, not the water speed behind it.</p>",
    "B": "<p>It introduces an extra factor of two.</p>",
-   "D": "<p>It doubles the front speed and violates the mass ledger.</p>"
+   "D": "<p>A speed twice that of the front would send water through it in the wrong direction in the moving frame.</p>"
   }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Substituting <i>h<sub>2</sub>→ h<sub>1</sub>=h</i> gives <i>u<sup>2</sup>→ gh</i>, hence <i>u→√(gh)</i>.</p><p>The limit connects the nonlinear jump formula to the long-wavelength shallow-water wave equation.</p>",
+  "why": "<p>Approach equal depths from the compressive side. The finite-height expression becomes</p><span class=\"fl-display\">u^2=\\frac{gh_2(h_1+h_2)}{2h_1}\\longrightarrow\\frac{gh(2h)}{2h}=gh.</span><p>Taking the positive root gives <span class=\"fl-inline\">\\sqrt{gh}</span>, the small-amplitude long-wave speed in shallow water. The water's own velocity change tends to zero.</p>",
   "other": {
    "A": "<p><i>gh</i> has units of speed squared.</p>",
    "C": "<p><i>g/h</i> has units of inverse seconds squared.</p>",
@@ -192,21 +192,21 @@ Feynman.add('1-51', 'answers', {
  "MCQ-20": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Churning creates small-scale kinetic energy, which viscosity ultimately degrades into internal energy.</p><p>Entropy increases while organized mechanical energy becomes less available. \"Dissipated\" means transformed, not annihilated.</p>",
+  "why": "<p>Churning transfers organized motion into smaller eddies. Viscosity converts that kinetic energy into internal energy. The loss of mechanical energy per unit weight in the bore frame can be expressed as a head loss,</p><span class=\"fl-display\">H_1-H_2=\\frac{(h_2-h_1)^3}{4h_1h_2}&gt;0.</span><p>For <span class=\"fl-inline\">h_1=1\\,\\mathrm m</span> and <span class=\"fl-inline\">h_2=2\\,\\mathrm m</span> this is <span class=\"fl-inline\">0.125\\,\\mathrm m</span>. Total energy remains conserved.</p>",
   "other": {
    "A": "<p>Total energy remains conserved even though a simplified bulk mechanical ledger decreases.</p>",
    "B": "<p>Some potential-energy redistribution occurs, but it does not account for breaking and irreversible loss.</p>",
-   "C": "<p>No infinite-speed signal carries the discrepancy away.</p>"
+   "C": "<p>A standing wave can store and return energy. The churning at a breaking front dissipates ordered motion irreversibly.</p>"
   }
  },
  "MCQ-21": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The reversed discontinuity would require mechanical energy to organize spontaneously, equivalent to negative dissipation.</p><p>The admissible solution is a spreading rarefaction rather than a stable sharp downward jump. Direction matters because the process is irreversible.</p>",
+  "why": "<p>In the direction of flow through the front, label the upstream and downstream depths <span class=\"fl-inline\">h_1</span> and <span class=\"fl-inline\">h_2</span>. The hydraulic head loss is proportional to</p><span class=\"fl-display\">\\frac{(h_2-h_1)^3}{4h_1h_2}.</span><p>Reversing the sharp jump reverses the sign of this expression. That would require mechanical energy to increase without an external supply. In the shallow-water model a freely expanding disturbance instead spreads into a rarefaction.</p>",
   "other": {
    "A": "<p>Shallower long-wave regions support lower, not greater, <i>√(gh)</i> speed.</p>",
    "B": "<p>Water can certainly flow toward a lower depth under suitable conditions.</p>",
-   "C": "<p>Gravity remains the restoring force on both sides.</p>"
+   "C": "<p>The pressure relative to the surface grows as <span class=\"fl-inline\">\\rho gz</span> at depth <span class=\"fl-inline\">z</span>, which is why the two sides exert different forces.</p>"
   }
  },
  "MCQ-22": {
