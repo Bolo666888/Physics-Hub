@@ -243,13 +243,14 @@ Feynman.add('3-09', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What population condition is needed for small-signal maser amplification?</p>",
+   "prompt": "<p>For a nondegenerate two-level maser with finite losses, what population condition is required for net small-signal amplification?</p>",
    "choices": [
     "Thermal equilibrium with more molecules below.",
     "Equal populations and an empty cavity.",
     "Only a large permanent dipole in each parity state.",
     "More molecules in the upper maser state than in the lower state, enough to overcome loss."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
@@ -260,7 +261,8 @@ Feynman.add('3-09', 'practice', {
     "Coherent Rabi oscillation in a prescribed classical field.",
     "The static quadratic Stark shift.",
     "Unitary diagonalization of the molecular Hamiltonian."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
@@ -271,7 +273,8 @@ Feynman.add('3-09', 'practice', {
     "It narrows every line without limit.",
     "It can saturate populations and power-broaden the response.",
     "It makes transition probability exceed one."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
@@ -282,7 +285,8 @@ Feynman.add('3-09', 'practice', {
     "Both only accelerate the center of mass.",
     "The static field always causes irreversible emission.",
     "The resonant field only adds a global phase."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -293,7 +297,8 @@ Feynman.add('3-09', 'practice', {
     "The transition dipole matrix element.",
     "A resonance width of order <i>1/T</i>.",
     "The Hermiticity of the Hamiltonian."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
@@ -538,13 +543,14 @@ Feynman.add('3-09', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Cavity loss is increased. What must the pump accomplish?</p>",
+   "prompt": "<p>A maser's cavity loss increases while the gain per unit population inversion stays fixed. What must the pump accomplish to reach the new threshold?</p>",
    "choices": [
     "Nothing; threshold is independent of cavity loss.",
     "A smaller upper-state population is sufficient.",
     "A larger inversion or gain is needed to reach threshold.",
     "The transition dipole must be forced to zero."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
@@ -555,7 +561,8 @@ Feynman.add('3-09', 'practice', {
     "Coupling and oscillation can depend on photon number, including vacuum coupling.",
     "Spontaneous emission becomes impossible.",
     "The molecular gap changes with no change of molecule."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
@@ -566,29 +573,32 @@ Feynman.add('3-09', 'practice', {
     "<i>Ω T&gt;&gt;1</i> while <i>P&lt;&lt;1</i>.",
     "A small <i>Ω</i> alone, with arbitrary <i>T</i>.",
     "A long pulse alone, with arbitrary population transfer."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>A static field is slowly ramped through a large bias. What additional question matters?</p>",
+   "prompt": "<p>The static bias on a molecule is swept through the avoided crossing to a large final value. What must be checked to predict whether a molecule follows its initial energy branch?</p>",
    "choices": [
     "Only the final static field value; ramp speed cannot matter.",
     "Whether the common energy <i>E<sub>0</sub></i> is set to zero.",
     "Whether the ramp is adiabatic relative to the changing level gap.",
     "Whether the field gradient points upward."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>Increase <i>T</i> while reducing <i>Ω</i> so that <i>Ω T&lt;&lt;1</i> and coherence is maintained. What happens to the normalized central kernel?</p>",
+   "prompt": "<p>Increase <span class=\"fl-inline\">T</span> while maintaining coherence and reducing <span class=\"fl-inline\">\\Omega</span> so that <span class=\"fl-inline\">\\Omega T\\ll1</span>. What happens to the full rectangular-pulse line shape normalized to unit peak height, including its sidelobes, as a function of angular detuning?</p>",
    "choices": [
     "Its width remains fixed while the area grows as <i>T</i>.",
     "It broadens in proportion to <i>T</i>.",
-    "It narrows with area <i>2π/T</i>, approaching a delta-like frequency selector after the corresponding normalization.",
+    "Its width decreases as <span class=\"fl-inline\">1/T</span> and its full area is <span class=\"fl-inline\">2\\pi/T</span>. Rescaling it to unit area gives a delta-like selector.",
     "It becomes delta-like even if fixed drive saturates the transition."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",

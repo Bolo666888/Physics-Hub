@@ -202,7 +202,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Population inversion makes stimulated emission exceed absorption.</p>",
+  "why": "<p>With matched stimulated coefficients for two nondegenerate levels, the field gain is proportional to <span class=\"fl-inline\">N_u-N_l</span>. To amplify a small signal after losses, this difference must be positive and large enough for the gain to exceed the loss.</p>",
   "other": {
    "A": "<p>Ordinary thermal populations produce net absorption.</p>",
    "B": "<p>Equal populations give no net stimulated gain.</p>",
@@ -212,7 +212,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-22": {
   "answer": "A",
   "page": 10,
-  "why": "<p>A classical prescribed field can drive stimulated processes but lacks vacuum fluctuations and photon creation from the vacuum.</p>",
+  "why": "<p>A prescribed field set to zero leaves no time-dependent drive in the molecular equations. Quantizing the radiation lets <span class=\"fl-inline\">|u,0\\rangle</span> couple to <span class=\"fl-inline\">|l,1\\rangle</span>, providing a channel into initially empty modes. That is the origin of spontaneous emission in this description.</p>",
   "other": {
    "B": "<p>Semiclassical theory captures coherent driving.</p>",
    "C": "<p>No radiation dynamics is needed for a static shift.</p>",
@@ -222,7 +222,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Coherent transfer depletes the initial state and the coupling itself sets a frequency scale.</p>",
+  "why": "<p>The weak approximation holds the initial population nearly fixed. Once the pulse area is appreciable, transfer changes that population and stimulated emission competes with absorption. With relaxation under sustained drive the response can saturate and its linewidth can increase with power.</p>",
   "other": {
    "A": "<p>The reservoir approximation fails as population moves.</p>",
    "B": "<p>Strong coupling broadens rather than guarantees narrowing.</p>",
@@ -232,7 +232,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Zero-frequency bias and near-gap oscillation act differently in the energy basis.</p>",
+  "why": "<p>A static bias changes the eigenvectors and the gap. A drive near the gap frequency supplies a slowly varying term in the interaction picture, so its contributions can accumulate into a large transition amplitude. Switching a static field suddenly can also create a superposition.</p>",
   "other": {
    "B": "<p>Beam acceleration requires gradients.</p>",
    "C": "<p>Static fields do not imply irreversible photon emission.</p>",
@@ -242,7 +242,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 11,
-  "why": "<p>A time-limited drive has a finite Fourier width even for perfectly sharp levels.</p>",
+  "why": "<p>For a weak rectangular pulse the first response zero lies at <span class=\"fl-inline\">|\\Delta|=2\\pi/T</span>. Changing the duration shifts that zero even if the ideal levels have no intrinsic width and the molecule itself is unchanged.</p>",
   "other": {
    "A": "<p>The gap remains as <i>T</i> changes.</p>",
    "B": "<p>The matrix element is a molecular property.</p>",
@@ -452,29 +452,29 @@ Feynman.add('3-09', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Amplification requires gain to exceed loss.</p>",
+  "why": "<p>At threshold the stimulated gain rate balances the cavity loss rate. In a linear model <span class=\"fl-inline\">g(N_u-N_l)=\\kappa</span> with fixed <span class=\"fl-inline\">g&gt;0</span>, so the required population difference rises proportionally with <span class=\"fl-inline\">\\kappa</span>.</p>",
   "other": {
    "A": "<p>Loss directly raises threshold.</p>",
-   "B": "<p>More, not less, inversion is needed.</p>",
+   "B": "<p>A smaller upper-state population at fixed lower population would decrease gain.</p>",
    "D": "<p>A zero dipole would eliminate gain.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Quantized mode amplitudes carry photon-number matrix elements.</p>",
+  "why": "<p>In a quantized mode the photon creation operator acts as</p><span class=\"fl-display\">a^\\dagger|n\\rangle=\\sqrt{n+1}\\,|n+1\\rangle.</span><p>Emission from <span class=\"fl-inline\">|u,n\\rangle</span> therefore couples to <span class=\"fl-inline\">|l,n+1\\rangle</span> with a photon-number-dependent amplitude. At <span class=\"fl-inline\">n=0</span> the matrix element remains nonzero.</p>",
   "other": {
    "A": "<p>Quantization introduces photon-number matrix elements.</p>",
-   "C": "<p>Vacuum coupling permits spontaneous emission.</p>",
+   "C": "<p>An empty mode can receive a photon. In an ideal single mode the emitted excitation can also return coherently to the molecule.</p>",
    "D": "<p>Field quantization does not alter the isolated molecular gap.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Small drive amplitude alone is insufficient if the pulse is so long that substantial population transfers.</p>",
+  "why": "<p>On resonance the exact rotating-wave probability is <span class=\"fl-inline\">\\sin^2(\\Omega T/2)</span>. Replacing the sine by its argument requires small pulse area. A large-area pulse can give a small final probability by returning to the start after substantial intermediate transfer.</p>",
   "other": {
-   "B": "<p>This is outside first order.</p>",
+   "B": "<p>A small final value after many coherent oscillations does not justify expanding about zero pulse area.</p>",
    "C": "<p>The product <i>Ω T</i> controls depletion.</p>",
    "D": "<p>Long duration can invalidate perturbation theory.</p>"
   }
@@ -482,7 +482,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-49": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Time dependence can cause transitions if eigenvectors change too rapidly.</p>",
+  "why": "<p>As the bias varies, the instantaneous eigenvectors rotate. Adiabatic following requires their mixing rate <span class=\"fl-inline\">|\\langle +|\\dot -\\rangle|</span> to be small compared with <span class=\"fl-inline\">(E_+-E_-)/\\hbar</span>. The smallest avoided-crossing gap often gives the most demanding part of the ramp.</p>",
   "other": {
    "A": "<p>Adiabaticity compares ramp rate with level-gap dynamics.</p>",
    "B": "<p>Energy origin is irrelevant.</p>",
@@ -492,7 +492,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 20,
-  "why": "<p>The perturbative condition prevents fixed-amplitude long-time saturation from being mistaken for the line-shape limit.</p>",
+  "why": "<p>For unit peak height the weak-pulse kernel is <span class=\"fl-inline\">K_T=(\\sin x/x)^2</span> with <span class=\"fl-inline\">x=\\Delta T/2</span>. Its area over all angular detunings is</p><span class=\"fl-display\">\\int_{-\\infty}^{\\infty}K_T\\,d\\Delta=\\frac2T\\int_{-\\infty}^{\\infty}\\frac{\\sin^2 x}{x^2}\\,dx=\\frac{2\\pi}{T}.</span><p>Thus <span class=\"fl-inline\">T K_T/(2\\pi)</span> has unit area and narrows toward a delta distribution. Reducing <span class=\"fl-inline\">\\Omega</span> keeps the weak-pulse derivation valid.</p>",
   "other": {
    "A": "<p>The dimensionless sinc area decreases as <i>1/T</i>.</p>",
    "B": "<p>The central response narrows.</p>",
