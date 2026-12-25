@@ -9,7 +9,8 @@ Feynman.add('1-17', 'practice', {
     "A detector click at one specified place and clock reading",
     "The complete orbit of a satellite",
     "A coordinate grid extending through spacetime"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-17', 'practice', {
     "<i>u=Δ(ct)/Δ x</i>",
     "<i>u=Δ x/Δ(ct)</i>",
     "<i>u=c Δ x/Δ(ct)</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-17', 'practice', {
     "All massive and massless objects have the same diagram slope.",
     "The light ray is stationary in a rotating coordinate system.",
     "A Lorentz boost turns every worldline through <i>45°</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-17', 'practice', {
     "A change in velocity, hence acceleration",
     "A superluminal segment",
     "A coordinate singularity"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-17', 'practice', {
     "A boost is an ordinary rotation viewed with different units.",
     "A boost is a hyperbolic rotation preserving a signed spacetime norm.",
     "No useful structural analogy exists."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-17', 'practice', {
     "<i>ct=β<sub>V</sub>x</i>",
     "<i>x=ct/β<sub>V</sub></i>",
     "<i>x=0</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('1-17', 'practice', {
     "<i>x=β<sub>V</sub>ct</i>",
     "<i>ct=x/β<sub>V</sub></i>",
     "<i>ct=0</i> for every boost"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('1-17', 'practice', {
     "Successive rapidities add even though velocities combine nonlinearly.",
     "It makes the Minkowski metric positive definite.",
     "It is unchanged for every observer."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -109,7 +117,8 @@ Feynman.add('1-17', 'practice', {
     "<i>c<sup>2</sup>Δ t<sup>2</sup>+Δ</i><b><i>x</i></b><i><sup>2</sup></i>",
     "<i>Δ t/Δ x</i>",
     "<i>c<sup>2</sup>Δ t<sup>2</sup>-Δ</i><b><i>x</i></b><i><sup>2</sup></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -120,7 +129,8 @@ Feynman.add('1-17', 'practice', {
     "It forces every event onto a light ray.",
     "It removes the need for clocks.",
     "It expresses time and space coordinates in the same units."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -143,7 +153,8 @@ Feynman.add('1-17', 'practice', {
     "<i>Δτ=√(-Δ s<sup>2</sup>)/c</i>",
     "<i>Δτ=γΔ t</i>",
     "<i>Δτ=|Δ</i><b><i>x</i></b><i>|/c</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -154,7 +165,8 @@ Feynman.add('1-17', 'practice', {
     "A frame in which the events are simultaneous",
     "A frame moving at exactly <i>c</i>",
     "A frame in which the events coincide"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -165,7 +177,8 @@ Feynman.add('1-17', 'practice', {
     "A frame in which their interval becomes zero",
     "A frame in which the events are simultaneous",
     "A frame in which a light signal joins them"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -176,7 +189,8 @@ Feynman.add('1-17', 'practice', {
     "Their separation four-vector is zero.",
     "A massive clock can be present at both while moving inertially.",
     "Their time order reverses under an ordinary boost."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -211,7 +225,8 @@ Feynman.add('1-17', 'practice', {
     "Future-directed timelike and null separated events",
     "Every event assigned a later coordinate time in one frame",
     "All spacelike events outside the past cone"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -222,7 +237,8 @@ Feynman.add('1-17', 'practice', {
     "Events that one observer happens to see before <i>O</i>",
     "Only events at the same spatial coordinate",
     "All events with negative <i>x</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -233,7 +249,8 @@ Feynman.add('1-17', 'practice', {
     "For spacelike separation",
     "Only when a clock malfunctions",
     "For every pair with different spatial coordinates"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -244,7 +261,8 @@ Feynman.add('1-17', 'practice', {
     "A universal clock shared by all frames",
     "A chosen inertial frame and synchronization convention",
     "A signal traveling faster than light"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
@@ -255,7 +273,8 @@ Feynman.add('1-17', 'practice', {
     "It would reduce photon energy to zero.",
     "Reciprocal superluminal signals could form a loop returning before the original emission.",
     "It would prevent spacelike order reversal."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
@@ -278,7 +297,8 @@ Feynman.add('1-17', 'practice', {
     "Its components are identical in every inertial frame.",
     "Its components obey the Lorentz-vector transformation law.",
     "Its spatial components must be zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -301,7 +321,8 @@ Feynman.add('1-17', 'practice', {
     "<i>(E/c,p<sub>x</sub>,p<sub>y</sub>,p<sub>z</sub>)</i>",
     "<i>(E,p<sub>x</sub>c,p<sub>y</sub>c,p<sub>z</sub>c)</i> in SI component units",
     "<i>(</i><b><i>p</i></b><i>,E/c)</i> with no declared order"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -312,7 +333,8 @@ Feynman.add('1-17', 'practice', {
     "<i>E'=γ<sub>V</sub>(E+Vp<sub>x</sub>)</i>",
     "<i>E'=γ<sub>V</sub>(E-Vp<sub>x</sub>)</i>",
     "<i>E'=E/γ<sub>V</sub></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -323,7 +345,8 @@ Feynman.add('1-17', 'practice', {
     "<i>p'<sub>x</sub>=p<sub>x</sub>-Vm</i>",
     "<i>p'<sub>x</sub>=γ<sub>V</sub>(p<sub>x</sub>+VE/c<sup>2</sup>)</i>",
     "<i>p'<sub>x</sub>=p<sub>x</sub>/γ<sub>V</sub></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -334,7 +357,8 @@ Feynman.add('1-17', 'practice', {
     "<i>p'<sub>y</sub>=γ<sub>V</sub>p<sub>y</sub></i>",
     "<i>p'<sub>y</sub>=p<sub>y</sub>-V E/c<sup>2</sup></i>",
     "<i>p'<sub>y</sub>=p<sub>y</sub></i>, while transverse velocity generally changes"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -369,7 +393,8 @@ Feynman.add('1-17', 'practice', {
     "It is a nonzero null vector satisfying <i>E=pc</i>.",
     "It is timelike because every photon has positive energy.",
     "It has a rest frame at sufficiently high boost speed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
@@ -392,7 +417,8 @@ Feynman.add('1-17', 'practice', {
     "A boost mixes energy with momentum, whereas a spatial rotation does not.",
     "Spatial rotations change invariant mass.",
     "Lorentz scalars must be zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
@@ -403,7 +429,8 @@ Feynman.add('1-17', 'practice', {
     "<i>(A<sup>0</sup>,A<sup>1</sup>,A<sup>2</sup>,A<sup>3</sup>)</i>",
     "<i>(A<sup>0</sup>,-A<sup>1</sup>,-A<sup>2</sup>,-A<sup>3</sup>)</i>",
     "<i>(-A<sup>0</sup>,-A<sup>1</sup>,-A<sup>2</sup>,-A<sup>3</sup>)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
@@ -414,7 +441,8 @@ Feynman.add('1-17', 'practice', {
     "<i>A<sup>0</sup>+B<sup>0</sup>-</i><b><i>A</i></b><i>-</i><b><i>B</i></b>",
     "<i>A<sup>0</sup>B<sup>0</sup>-</i><b><i>A</i></b><i>·</i><b><i>B</i></b>",
     "<i>A<sup>0</sup>B<sup>0</sup>/|</i><b><i>A</i></b><i>·</i><b><i>B</i></b><i>|</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -425,7 +453,8 @@ Feynman.add('1-17', 'practice', {
     "Add time components but subtract spatial components.",
     "Add corresponding components; the metric enters scalar products, not vector addition.",
     "Transform each to a scalar before adding."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
@@ -436,7 +465,8 @@ Feynman.add('1-17', 'practice', {
     "Energy conservation and all three momentum-component equations",
     "Kinetic-energy conservation only",
     "A statement true only in the center-of-momentum frame"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
@@ -471,7 +501,8 @@ Feynman.add('1-17', 'practice', {
     "Average constituent energies and momenta.",
     "Add energy magnitudes and subtract momentum magnitudes separately.",
     "Sum all four-momenta first, then take the Minkowski norm."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
@@ -494,7 +525,8 @@ Feynman.add('1-17', 'practice', {
     "Their individual momenta cancel.",
     "Their total four-momentum is null, so eliminating momentum would require a boost at <i>c</i>.",
     "Photons do not transform under boosts."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
@@ -529,7 +561,8 @@ Feynman.add('1-17', 'practice', {
     "Invariance compares frames; conservation compares states of a closed process.",
     "Invariant mass must be conserved as a sum in every reaction.",
     "Energy is invariant but momentum is conserved."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
@@ -552,7 +585,8 @@ Feynman.add('1-17', 'practice', {
     "It proves frequency is invariant.",
     "It gives a positive Euclidean norm for light.",
     "It makes wavelength independent of observer motion."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
@@ -563,127 +597,148 @@ Feynman.add('1-17', 'practice', {
     "Use diagram angles without labeling axis scales.",
     "Add masses and momentum magnitudes, then choose a convenient sign convention.",
     "Define events, system, frame, and convention; use invariants and four-vectors; then check units and limits."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",
    "page": 15,
    "title": "Events and worldlines",
-   "prompt": "<p>A diagram uses <i>ct</i> vertically and <i>x</i> horizontally. A particle passes from <i>A=(x,ct)=(0,0)</i> to <i>B=(900,1500) m</i>, then changes velocity smoothly.</p><p><b>(a) [3 points]</b> Define event, worldline, and interaction vertex, and identify which description applies to <i>A</i>, <i>AB</i>, and a possible decay at <i>B</i>.</p><p><b>(b) [3 points]</b> Calculate the speed on <i>AB</i> and explain the worldline slope convention.</p><p><b>(c) [3 points]</b> State how rest, light, and accelerated massive motion appear on the diagram.</p><p><b>(d) [3 points]</b> Explain why the diagram is neither a photograph nor complete three-dimensional space, and state two checks needed before interpreting a drawn angle.</p>"
+   "prompt": "<p>A diagram uses <i>ct</i> vertically and <i>x</i> horizontally. A particle passes from <i>A=(x,ct)=(0,0)</i> to <i>B=(900,1500) m</i>, then changes velocity smoothly.</p><p><b>(a) [3 points]</b> Define event, worldline, and interaction vertex, and identify which description applies to <i>A</i>, <i>AB</i>, and a possible decay at <i>B</i>.</p><p><b>(b) [3 points]</b> Calculate the speed on <i>AB</i> and explain the worldline slope convention.</p><p><b>(c) [3 points]</b> State how rest, light, and accelerated massive motion appear on the diagram.</p><p><b>(d) [3 points]</b> Explain why the diagram is neither a photograph nor complete three-dimensional space, and state two checks needed before interpreting a drawn angle.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 15,
    "title": "Boosted axes and event coordinates",
-   "prompt": "<p>Frame <i>S'</i> moves at <i>+0.60c</i> along <i>x</i>. Event <i>Q</i> has <i>x=600 m</i>, <i>ct=1000 m</i> in <i>S</i>.</p><p><b>(a) [3 points]</b> Derive equations for the <i>ct'</i>-axis and <i>x'</i>-axis in the unprimed diagram.</p><p><b>(b) [3 points]</b> Calculate <i>x'<sub>Q</sub></i> and <i>ct'<sub>Q</sub></i>.</p><p><b>(c) [3 points]</b> Apply the inverse transformation to recover the unprimed coordinates.</p><p><b>(d) [3 points]</b> Explain the qualified rotation analogy, including hyperbolic rapidity and why ordinary perpendicular projection is invalid.</p>"
+   "prompt": "<p>Frame <i>S'</i> moves at <i>+0.60c</i> along <i>x</i>. Event <i>Q</i> has <i>x=600 m</i>, <i>ct=1000 m</i> in <i>S</i>.</p><p><b>(a) [3 points]</b> Derive equations for the <i>ct'</i>-axis and <i>x'</i>-axis in the unprimed diagram.</p><p><b>(b) [3 points]</b> Calculate <i>x'<sub>Q</sub></i> and <i>ct'<sub>Q</sub></i>.</p><p><b>(c) [3 points]</b> Apply the inverse transformation to recover the unprimed coordinates.</p><p><b>(d) [3 points]</b> Explain the qualified rotation analogy, including hyperbolic rapidity and why ordinary perpendicular projection is invalid.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Proving interval invariance",
-   "prompt": "<p>Consider two events with differences <i>(cΔ t,Δ x,Δ y,Δ z)</i>.</p><p><b>(a) [3 points]</b> Write the Lorentz transformation of the differences for an <i>x</i>-boost.</p><p><b>(b) [3 points]</b> Expand <i>c<sup>2</sup>Δ t'<sup>2</sup>-Δ x'<sup>2</sup></i> and prove it equals the unprimed expression.</p><p><b>(c) [3 points]</b> Include transverse components and state the full invariant interval.</p><p><b>(d) [3 points]</b> Explain why using coordinate differences is more general than taking the norm of one event relative to an arbitrary origin.</p>"
+   "prompt": "<p>Consider two events with differences <i>(cΔ t,Δ x,Δ y,Δ z)</i>.</p><p><b>(a) [3 points]</b> Write the Lorentz transformation of the differences for an <i>x</i>-boost.</p><p><b>(b) [3 points]</b> Expand <i>c<sup>2</sup>Δ t'<sup>2</sup>-Δ x'<sup>2</sup></i> and prove it equals the unprimed expression.</p><p><b>(c) [3 points]</b> Include transverse components and state the full invariant interval.</p><p><b>(d) [3 points]</b> Explain why using coordinate differences is more general than taking the norm of one event relative to an arbitrary origin.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 16,
    "title": "Interval class and special frames",
-   "prompt": "<p>Events <i>A</i> and <i>B</i> have <i>Δ x=1000 m</i>, <i>Δ t=2.00 μs</i>, and no transverse separation.</p><p><b>(a) [3 points]</b> Calculate <i>Δ s<sup>2</sup></i> and classify the pair.</p><p><b>(b) [3 points]</b> Find the boost speed that makes the events simultaneous.</p><p><b>(c) [3 points]</b> Calculate their spatial separation in that frame and relate it to proper distance.</p><p><b>(d) [3 points]</b> Prove that no subluminal object or signal can travel directly from <i>A</i> to <i>B</i>, and explain why their order may reverse.</p>"
+   "prompt": "<p>Events <i>A</i> and <i>B</i> have <i>Δ x=1000 m</i>, <i>Δ t=2.00 μs</i>, and no transverse separation.</p><p><b>(a) [3 points]</b> Calculate <i>Δ s<sup>2</sup></i> and classify the pair.</p><p><b>(b) [3 points]</b> Find the boost speed that makes the events simultaneous.</p><p><b>(c) [3 points]</b> Calculate their spatial separation in that frame and relate it to proper distance.</p><p><b>(d) [3 points]</b> Prove that no subluminal object or signal can travel directly from <i>A</i> to <i>B</i>, and explain why their order may reverse.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 16,
    "title": "Proper time along a path",
-   "prompt": "<p>A laboratory clock records a probe traveling <i>4.00 h</i> at <i>0.60c</i>, then <i>3.00 h</i> at <i>0.80c</i>, with a short acceleration interval of duration <i>T</i> and recorded speed <i>v(t)</i>.</p><p><b>(a) [3 points]</b> Calculate the proper time on the two constant-speed segments.</p><p><b>(b) [3 points]</b> Write the exact proper-time integral for the acceleration interval and the total.</p><p><b>(c) [3 points]</b> Explain why the endpoint interval or an average speed cannot generally replace the path integral.</p><p><b>(d) [3 points]</b> Describe a numerical method and uncertainty analysis for measured <i>v(t)</i>, including one convergence check.</p>"
+   "prompt": "<p>A laboratory clock records a probe traveling <i>4.00 h</i> at <i>0.60c</i>, then <i>3.00 h</i> at <i>0.80c</i>, with a short acceleration interval of duration <i>T</i> and recorded speed <i>v(t)</i>.</p><p><b>(a) [3 points]</b> Calculate the proper time on the two constant-speed segments.</p><p><b>(b) [3 points]</b> Write the exact proper-time integral for the acceleration interval and the total.</p><p><b>(c) [3 points]</b> Explain why the endpoint interval or an average speed cannot generally replace the path integral.</p><p><b>(d) [3 points]</b> Describe a numerical method and uncertainty analysis for measured <i>v(t)</i>, including one convergence check.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 16,
    "title": "Natural units and radar coordinates",
-   "prompt": "<p>An observer emits a radar pulse at proper time <i>4.00 μs</i> and receives its echo at <i>10.0 μs</i>.</p><p><b>(a) [3 points]</b> Calculate the assigned radar time and distance.</p><p><b>(b) [3 points]</b> Distinguish the reflection event, reception event, and radar-assigned time operationally.</p><p><b>(c) [3 points]</b> Rewrite the interval and energy-momentum relation in <i>c=1</i> units.</p><p><b>(d) [3 points]</b> Restore <i>c</i> to both relations by dimensions and explain what natural units do and do not mean physically.</p>"
+   "prompt": "<p>An observer emits a radar pulse at proper time <i>4.00 μs</i> and receives its echo at <i>10.0 μs</i>.</p><p><b>(a) [3 points]</b> Calculate the assigned radar time and distance.</p><p><b>(b) [3 points]</b> Distinguish the reflection event, reception event, and radar-assigned time operationally.</p><p><b>(c) [3 points]</b> Rewrite the interval and energy-momentum relation in <i>c=1</i> units.</p><p><b>(d) [3 points]</b> Restore <i>c</i> to both relations by dimensions and explain what natural units do and do not mean physically.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "Causal regions and event order",
-   "prompt": "<p>In <i>S</i>, event <i>B</i> is <i>600 m</i> to the right of <i>A</i> and <i>1.00 μs</i> later.</p><p><b>(a) [3 points]</b> Classify the separation and locate <i>B</i> relative to <i>A</i>'s light cone.</p><p><b>(b) [3 points]</b> Find the frame speed that makes the events simultaneous.</p><p><b>(c) [3 points]</b> Calculate <i>Δ t'</i> in a frame moving at <i>0.80c</i> and interpret its sign.</p><p><b>(d) [3 points]</b> Explain why order reversal is compatible with causality but reversal of a timelike cause and effect is not.</p>"
+   "prompt": "<p>In <i>S</i>, event <i>B</i> is <i>600 m</i> to the right of <i>A</i> and <i>1.00 μs</i> later.</p><p><b>(a) [3 points]</b> Classify the separation and locate <i>B</i> relative to <i>A</i>'s light cone.</p><p><b>(b) [3 points]</b> Find the frame speed that makes the events simultaneous.</p><p><b>(c) [3 points]</b> Calculate <i>Δ t'</i> in a frame moving at <i>0.80c</i> and interpret its sign.</p><p><b>(d) [3 points]</b> Explain why order reversal is compatible with causality but reversal of a timelike cause and effect is not.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 17,
    "title": "Observation and the distant present",
-   "prompt": "<p>A star is <i>4.00 ly</i> from Earth and at rest in the Earth frame. At Earth year <i>10.0</i>, an astronomer receives starlight.</p><p><b>(a) [3 points]</b> Identify the star emission year seen by the astronomer.</p><p><b>(b) [3 points]</b> Identify the star event Earth coordinates call simultaneous with reception and when information from it arrives.</p><p><b>(c) [3 points]</b> For an observer moving at <i>0.60c</i> toward <i>+x</i>, calculate the primed time separation between the Earth-simultaneous Earth and star events.</p><p><b>(d) [3 points]</b> Critique the claim that one observer's distant present is an observable universal state, while preserving the operational usefulness of synchronized coordinates.</p>"
+   "prompt": "<p>A star is <i>4.00 ly</i> from Earth and at rest in the Earth frame. At Earth year <i>10.0</i>, an astronomer receives starlight.</p><p><b>(a) [3 points]</b> Identify the star emission year seen by the astronomer.</p><p><b>(b) [3 points]</b> Identify the star event Earth coordinates call simultaneous with reception and when information from it arrives.</p><p><b>(c) [3 points]</b> For an observer moving at <i>0.60c</i> toward <i>+x</i>, calculate the primed time separation between the Earth-simultaneous Earth and star events.</p><p><b>(d) [3 points]</b> Critique the claim that one observer's distant present is an observable universal state, while preserving the operational usefulness of synchronized coordinates.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 17,
    "title": "Hypothetical superluminal signals",
-   "prompt": "<p>Assume, contrary to special relativity's signal limit, that devices can send controllable messages faster than <i>c</i> according to the same rule in their own inertial rest frames.</p><p><b>(a) [3 points]</b> Explain why emission and reception would be spacelike separated and why some frame reverses their order.</p><p><b>(b) [3 points]</b> Describe how a reciprocal reply can create a closed causal loop.</p><p><b>(c) [3 points]</b> State which assumptions must be combined for the paradox and why mere spacelike correlation is insufficient.</p><p><b>(d) [3 points]</b> Design a spacetime-diagram test for any proposed messaging protocol, identifying the events and slopes that must be checked.</p>"
+   "prompt": "<p>Assume, contrary to special relativity's signal limit, that devices can send controllable messages faster than <i>c</i> according to the same rule in their own inertial rest frames.</p><p><b>(a) [3 points]</b> Explain why emission and reception would be spacelike separated and why some frame reverses their order.</p><p><b>(b) [3 points]</b> Describe how a reciprocal reply can create a closed causal loop.</p><p><b>(c) [3 points]</b> State which assumptions must be combined for the paradox and why mere spacelike correlation is insufficient.</p><p><b>(d) [3 points]</b> Design a spacetime-diagram test for any proposed messaging protocol, identifying the events and slopes that must be checked.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 17,
    "title": "Four-velocity and four-acceleration",
-   "prompt": "<p>A massive particle has coordinate velocity <b><i>u</i></b>.</p><p><b>(a) [3 points]</b> Derive <i>U<sup>μ</sup>=γ<sub>u</sub>(c,</i><b><i>u</i></b><i>)</i> from four-position and proper time.</p><p><b>(b) [3 points]</b> Prove <i>U<sup>μ</sup> U<sub>μ</sub>=c<sup>2</sup></i>.</p><p><b>(c) [3 points]</b> Differentiate the norm to prove <i>U<sup>μ</sup> A<sub>μ</sub>=0</i>.</p><p><b>(d) [3 points]</b> Interpret this Minkowski orthogonality in the instantaneous particle rest frame and explain why it is not an ordinary right-angle drawing rule.</p>"
+   "prompt": "<p>A massive particle has coordinate velocity <b><i>u</i></b>.</p><p><b>(a) [3 points]</b> Derive <i>U<sup>μ</sup>=γ<sub>u</sub>(c,</i><b><i>u</i></b><i>)</i> from four-position and proper time.</p><p><b>(b) [3 points]</b> Prove <i>U<sup>μ</sup> U<sub>μ</sub>=c<sup>2</sup></i>.</p><p><b>(c) [3 points]</b> Differentiate the norm to prove <i>U<sup>μ</sup> A<sub>μ</sub>=0</i>.</p><p><b>(d) [3 points]</b> Interpret this Minkowski orthogonality in the instantaneous particle rest frame and explain why it is not an ordinary right-angle drawing rule.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Deriving energy-momentum transformation",
-   "prompt": "<p>A particle moves with general velocity <b><i>u</i></b> in <i>S</i>, while <i>S'</i> moves at <i>+V</i> along <i>x</i>.</p><p><b>(a) [3 points]</b> Starting from longitudinal velocity transformation, derive <i>γ<sub>u'</sub>=γ<sub>V</sub>γ<sub>u</sub>(1-u<sub>x</sub>V/c<sup>2</sup>)</i>.</p><p><b>(b) [3 points]</b> Use the result to derive <i>E'=γ<sub>V</sub>(E-Vp<sub>x</sub>)</i>.</p><p><b>(c) [3 points]</b> Derive <i>p'<sub>x</sub>=γ<sub>V</sub>(p<sub>x</sub>-VE/c<sup>2</sup>)</i>.</p><p><b>(d) [3 points]</b> Use the transverse-velocity formula to show <i>p'<sub>y</sub>=p<sub>y</sub></i> and state the full four-momentum transformation.</p>"
+   "prompt": "<p>A particle moves with general velocity <b><i>u</i></b> in <i>S</i>, while <i>S'</i> moves at <i>+V</i> along <i>x</i>.</p><p><b>(a) [3 points]</b> Starting from longitudinal velocity transformation, derive <i>γ<sub>u'</sub>=γ<sub>V</sub>γ<sub>u</sub>(1-u<sub>x</sub>V/c<sup>2</sup>)</i>.</p><p><b>(b) [3 points]</b> Use the result to derive <i>E'=γ<sub>V</sub>(E-Vp<sub>x</sub>)</i>.</p><p><b>(c) [3 points]</b> Derive <i>p'<sub>x</sub>=γ<sub>V</sub>(p<sub>x</sub>-VE/c<sup>2</sup>)</i>.</p><p><b>(d) [3 points]</b> Use the transverse-velocity formula to show <i>p'<sub>y</sub>=p<sub>y</sub></i> and state the full four-momentum transformation.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 18,
    "title": "Transforming and auditing a particle",
-   "prompt": "<p>In <i>S</i>, a particle has <i>E=5.00 GeV</i>, <i>p<sub>x</sub>=3.00 GeV/c</i>, <i>p<sub>y</sub>=2.00 GeV/c</i>, and <i>p<sub>z</sub>=0</i>. Let <i>S'</i> move at <i>0.60c</i>.</p><p><b>(a) [3 points]</b> Calculate all four transformed components.</p><p><b>(b) [3 points]</b> Calculate invariant mass in both frames.</p><p><b>(c) [3 points]</b> Explain why <i>p'<sub>x</sub>=0</i> does not mean the particle is at rest and find its primed speed.</p><p><b>(d) [3 points]</b> Apply an independent inverse or observer-energy check and identify one plausible sign error it detects.</p>"
+   "prompt": "<p>In <i>S</i>, a particle has <i>E=5.00 GeV</i>, <i>p<sub>x</sub>=3.00 GeV/c</i>, <i>p<sub>y</sub>=2.00 GeV/c</i>, and <i>p<sub>z</sub>=0</i>. Let <i>S'</i> move at <i>0.60c</i>.</p><p><b>(a) [3 points]</b> Calculate all four transformed components.</p><p><b>(b) [3 points]</b> Calculate invariant mass in both frames.</p><p><b>(c) [3 points]</b> Explain why <i>p'<sub>x</sub>=0</i> does not mean the particle is at rest and find its primed speed.</p><p><b>(d) [3 points]</b> Apply an independent inverse or observer-energy check and identify one plausible sign error it detects.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 18,
    "title": "Photon four-momentum and Doppler shift",
-   "prompt": "<p>A photon of wavelength <i>500 nm</i> travels along <i>+x</i>. An observer moves along <i>+x</i> at <i>0.80c</i>.</p><p><b>(a) [3 points]</b> Prove from <i>E=hν</i>, <i>p=h/λ</i>, and <i>ν=c/λ</i> that <i>E=pc</i> and the four-momentum is null.</p><p><b>(b) [3 points]</b> Derive the photon energy/frequency transformation from four-momentum.</p><p><b>(c) [3 points]</b> Calculate the observed wavelength.</p><p><b>(d) [3 points]</b> Explain why zero invariant mass does not imply zero energy and why no photon rest frame exists.</p>"
+   "prompt": "<p>A photon of wavelength <i>500 nm</i> travels along <i>+x</i>. An observer moves along <i>+x</i> at <i>0.80c</i>.</p><p><b>(a) [3 points]</b> Prove from <i>E=hν</i>, <i>p=h/λ</i>, and <i>ν=c/λ</i> that <i>E=pc</i> and the four-momentum is null.</p><p><b>(b) [3 points]</b> Derive the photon energy/frequency transformation from four-momentum.</p><p><b>(c) [3 points]</b> Calculate the observed wavelength.</p><p><b>(d) [3 points]</b> Explain why zero invariant mass does not imply zero energy and why no photon rest frame exists.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 18,
    "title": "Index algebra and scalar products",
-   "prompt": "<p>Let <i>A<sup>μ</sup>=(5,3,0,0)</i> and <i>B<sup>μ</sup>=(4,1,2,0)</i>.</p><p><b>(a) [3 points]</b> Lower the indices of both vectors using <i>g<sub>μν</sub>=diag(1,-1,-1,-1)</i>.</p><p><b>(b) [3 points]</b> Calculate <i>A· B</i>, <i>A<sup>2</sup></i>, and <i>B<sup>2</sup></i>.</p><p><b>(c) [3 points]</b> Boost both vectors at <i>0.60c</i> along <i>x</i> and recompute <i>A'· B'</i>.</p><p><b>(d) [3 points]</b> Explain Einstein summation, bilinearity, and why vector addition does not use the metric signs.</p>"
+   "prompt": "<p>Let <i>A<sup>μ</sup>=(5,3,0,0)</i> and <i>B<sup>μ</sup>=(4,1,2,0)</i>.</p><p><b>(a) [3 points]</b> Lower the indices of both vectors using <i>g<sub>μν</sub>=diag(1,-1,-1,-1)</i>.</p><p><b>(b) [3 points]</b> Calculate <i>A· B</i>, <i>A<sup>2</sup></i>, and <i>B<sup>2</sup></i>.</p><p><b>(c) [3 points]</b> Boost both vectors at <i>0.60c</i> along <i>x</i> and recompute <i>A'· B'</i>.</p><p><b>(d) [3 points]</b> Explain Einstein summation, bilinearity, and why vector addition does not use the metric signs.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Four-momentum conservation",
-   "prompt": "<p>A parent at rest has mass <i>5.00 GeV/c<sup>2</sup></i>. One daughter has <i>p<sub>1</sub><sup>μ</sup>=(3.00,2.00,0,0) GeV/c</i>.</p><p><b>(a) [3 points]</b> Use component conservation to find <i>p<sub>2</sub><sup>μ</sup></i>.</p><p><b>(b) [3 points]</b> Determine each daughter's invariant mass.</p><p><b>(c) [3 points]</b> Expand the single four-vector conservation law into its four component equations.</p><p><b>(d) [3 points]</b> Explain why the conservation equation remains true after any common Lorentz boost and why kinetic energy alone need not be conserved.</p>"
+   "prompt": "<p>A parent at rest has mass <i>5.00 GeV/c<sup>2</sup></i>. One daughter has <i>p<sub>1</sub><sup>μ</sup>=(3.00,2.00,0,0) GeV/c</i>.</p><p><b>(a) [3 points]</b> Use component conservation to find <i>p<sub>2</sub><sup>μ</sup></i>.</p><p><b>(b) [3 points]</b> Determine each daughter's invariant mass.</p><p><b>(c) [3 points]</b> Expand the single four-vector conservation law into its four component equations.</p><p><b>(d) [3 points]</b> Explain why the conservation equation remains true after any common Lorentz boost and why kinetic energy alone need not be conserved.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Mass shell and measurement",
-   "prompt": "<p>A particle has <i>E=13.0 GeV</i> and <i>p=12.0 GeV/c</i>.</p><p><b>(a) [3 points]</b> Calculate its rest energy and invariant mass.</p><p><b>(b) [3 points]</b> Calculate <i>β</i> and <i>γ</i> by independent relations.</p><p><b>(c) [3 points]</b> Describe the fixed-mass shell and explain how boosts move the particle on it.</p><p><b>(d) [3 points]</b> Explain what a small negative reconstructed <i>m<sup>2</sup></i> might mean experimentally and list two diagnostic checks before claiming exotic physics.</p>"
+   "prompt": "<p>A particle has <i>E=13.0 GeV</i> and <i>p=12.0 GeV/c</i>.</p><p><b>(a) [3 points]</b> Calculate its rest energy and invariant mass.</p><p><b>(b) [3 points]</b> Calculate <i>β</i> and <i>γ</i> by independent relations.</p><p><b>(c) [3 points]</b> Describe the fixed-mass shell and explain how boosts move the particle on it.</p><p><b>(d) [3 points]</b> Explain what a small negative reconstructed <i>m<sup>2</sup></i> might mean experimentally and list two diagnostic checks before claiming exotic physics.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 19,
    "title": "Two-photon systems",
-   "prompt": "<p>Two photons have energies <i>E<sub>1</sub></i> and <i>E<sub>2</sub></i> and meet at angle <i>θ</i>.</p><p><b>(a) [3 points]</b> Derive <i>M<sup>2</sup>c<sup>4</sup>=2E<sub>1</sub>E<sub>2</sub>(1-cosθ)</i> using four-vector scalar products.</p><p><b>(b) [3 points]</b> Evaluate <i>M</i> for two <i>2.00 MeV</i> photons moving oppositely.</p><p><b>(c) [3 points]</b> Evaluate the system norm for the same photons moving parallel and discuss the center-of-momentum frame.</p><p><b>(d) [3 points]</b> For two <i>1.00 GeV</i> photons at <i>60°</i>, calculate <i>M</i> and estimate the effect of reconstructing <i>55°</i> instead.</p>"
+   "prompt": "<p>Two photons have energies <i>E<sub>1</sub></i> and <i>E<sub>2</sub></i> and meet at angle <i>θ</i>.</p><p><b>(a) [3 points]</b> Derive <i>M<sup>2</sup>c<sup>4</sup>=2E<sub>1</sub>E<sub>2</sub>(1-cosθ)</i> using four-vector scalar products.</p><p><b>(b) [3 points]</b> Evaluate <i>M</i> for two <i>2.00 MeV</i> photons moving oppositely.</p><p><b>(c) [3 points]</b> Evaluate the system norm for the same photons moving parallel and discuss the center-of-momentum frame.</p><p><b>(d) [3 points]</b> For two <i>1.00 GeV</i> photons at <i>60°</i>, calculate <i>M</i> and estimate the effect of reconstructing <i>55°</i> instead.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 19,
    "title": "Fixed-target invariant",
-   "prompt": "<p>A proton of total energy <i>10.0 GeV</i> strikes a proton at rest. Use <i>m<sub>p</sub>c<sup>2</sup>=0.938 GeV</i>.</p><p><b>(a) [3 points]</b> Form the beam and target four-momenta and derive <i>E<sub>CM</sub><sup>2</sup>=2m<sub>p</sub><sup>2</sup>c<sup>4</sup>+2m<sub>p</sub>c<sup>2</sup>E<sub>b</sub></i>.</p><p><b>(b) [3 points]</b> Calculate the center-of-momentum energy.</p><p><b>(c) [3 points]</b> Find the center-of-momentum speed in the laboratory.</p><p><b>(d) [3 points]</b> Compare laboratory total energy with center-of-momentum energy and explain the difference using four-vector geometry.</p>"
+   "prompt": "<p>A proton of total energy <i>10.0 GeV</i> strikes a proton at rest. Use <i>m<sub>p</sub>c<sup>2</sup>=0.938 GeV</i>.</p><p><b>(a) [3 points]</b> Form the beam and target four-momenta and derive <i>E<sub>CM</sub><sup>2</sup>=2m<sub>p</sub><sup>2</sup>c<sup>4</sup>+2m<sub>p</sub>c<sup>2</sup>E<sub>b</sub></i>.</p><p><b>(b) [3 points]</b> Calculate the center-of-momentum energy.</p><p><b>(c) [3 points]</b> Find the center-of-momentum speed in the laboratory.</p><p><b>(d) [3 points]</b> Compare laboratory total energy with center-of-momentum energy and explain the difference using four-vector geometry.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 19,
    "title": "Missing four-momentum",
-   "prompt": "<p>In a known center-of-momentum frame, <i>P<sub>in</sub><sup>μ</sup>=(10.0,</i><b><i>0</i></b><i>) GeV/c</i>, while visible products sum to <i>P<sub>vis</sub><sup>μ</sup>=(7.00,3.00,0,0) GeV/c</i>.</p><p><b>(a) [3 points]</b> Calculate the missing four-momentum and its norm.</p><p><b>(b) [3 points]</b> Give two physically distinct missing states consistent with the result.</p><p><b>(c) [3 points]</b> Explain how detector acceptance, calibration, and resolution can imitate or distort missing momentum.</p><p><b>(d) [3 points]</b> Specify a validation strategy using repeated events, control samples, and conservation checks.</p>"
+   "prompt": "<p>In a known center-of-momentum frame, <i>P<sub>in</sub><sup>μ</sup>=(10.0,</i><b><i>0</i></b><i>) GeV/c</i>, while visible products sum to <i>P<sub>vis</sub><sup>μ</sup>=(7.00,3.00,0,0) GeV/c</i>.</p><p><b>(a) [3 points]</b> Calculate the missing four-momentum and its norm.</p><p><b>(b) [3 points]</b> Give two physically distinct missing states consistent with the result.</p><p><b>(c) [3 points]</b> Explain how detector acceptance, calibration, and resolution can imitate or distort missing momentum.</p><p><b>(d) [3 points]</b> Specify a validation strategy using repeated events, control samples, and conservation checks.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Spacetime and four-vector synthesis",
-   "prompt": "<p>A student says, \"A four-vector is any four numbers; boosts are ordinary rotations; energy is invariant; and system mass is the sum of particle masses.\"</p><p><b>(a) [3 points]</b> Correct all four claims precisely.</p><p><b>(b) [3 points]</b> Give a unified workflow for an event-and-reaction problem from spacetime classification through four-momentum conservation.</p><p><b>(c) [3 points]</b> Explain invariant wave phase <i>k<sub>μ</sub> x<sup>μ</sup></i> and its connection to photon four-momentum.</p><p><b>(d) [3 points]</b> List four independent final audits involving signs, dimensions, inverse transformations, causal limits, or invariant norms.</p>"
+   "prompt": "<p>A student says, \"A four-vector is any four numbers; boosts are ordinary rotations; energy is invariant; and system mass is the sum of particle masses.\"</p><p><b>(a) [3 points]</b> Correct all four claims precisely.</p><p><b>(b) [3 points]</b> Give a unified workflow for an event-and-reaction problem from spacetime classification through four-momentum conservation.</p><p><b>(c) [3 points]</b> Explain invariant wave phase <i>k<sub>μ</sub> x<sup>μ</sup></i> and its connection to photon four-momentum.</p><p><b>(d) [3 points]</b> List four independent final audits involving signs, dimensions, inverse transformations, causal limits, or invariant norms.</p>",
+   "section": "5"
   }
  ],
  "reference": "<p>Use <span class=\"fl-inline\">(ct,x,y,z)</span> in that order with metric signature <span class=\"fl-inline\">(+,-,-,-)</span>. Keep <span class=\"fl-inline\">c</span> explicit and use invariant mass. Unless specified, <span class=\"fl-inline\">S'</span> moves at <span class=\"fl-inline\">+V</span> along the <span class=\"fl-inline\">x</span> axis relative to <span class=\"fl-inline\">S</span>.</p>"
