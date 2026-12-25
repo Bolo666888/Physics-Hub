@@ -604,37 +604,43 @@ Feynman.add('2-39', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Strain from a displacement field",
-   "prompt": "<p>A body has <i>u<sub>x</sub>=ax+by, u<sub>y</sub>=cx-ay, u<sub>z</sub>=0</i>.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A body has <span class=\"fl-inline\">u_x=ax+by</span>, <span class=\"fl-inline\">u_y=cx-ay</span> and <span class=\"fl-inline\">u_z=0</span>. All three coefficients are small. Use <span class=\"fl-inline\">A_{ij}=\\partial_j u_i</span>.</p><p><b>(a) (3 points)</b> Decompose the displacement gradient into strain and rotation.</p><p><b>(b) (3 points)</b> Evaluate their independent components.</p><p><b>(c) (3 points)</b> Find the linear volume change and the principal strains.</p><p><b>(d) (3 points)</b> Set <span class=\"fl-inline\">c=-b</span>. Does the whole strain necessarily vanish?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Length-change derivation",
-   "prompt": "<p>Two nearby material points are separated by <i>d</i> <b><i>x</i></b>.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>Two nearby material points initially have separation <span class=\"fl-inline\">d\\mathbf x</span> and a displacement difference <span class=\"fl-inline\">d\\mathbf u</span>.</p><p><b>(a) (3 points)</b> Expand the exact change in their squared separation.</p><p><b>(b) (3 points)</b> Write the linear part in terms of the symmetric displacement gradient.</p><p><b>(c) (3 points)</b> Show why a small rigid rotation drops out.</p><p><b>(d) (3 points)</b> Retain the quadratic term and test the result on a finite rotation.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Principal strain analysis",
-   "prompt": "<p>A measured planar strain state has specified normal and shear components.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A measured planar strain has <span class=\"fl-inline\">e_{xx}=400</span>, <span class=\"fl-inline\">e_{yy}=100</span> and <span class=\"fl-inline\">e_{xy}=200</span> in units of <span class=\"fl-inline\">10^{-6}</span>. The shear entry is tensor strain.</p><p><b>(a) (3 points)</b> Construct the strain matrix.</p><p><b>(b) (3 points)</b> Find the two principal strains and a unit vector for each.</p><p><b>(c) (3 points)</b> Check that the shear entry vanishes in those directions.</p><p><b>(d) (3 points)</b> Add <span class=\"fl-inline\">50</span> microstrain to both diagonal entries. How do the results change?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Elastic-tensor counting",
-   "prompt": "<p>A general conservative elastic solid is described by <i>C<sub>ijkl</sub></i>.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A conservative three-dimensional linear elastic solid has stiffness <span class=\"fl-inline\">C_{ijkl}</span>. Assume symmetric stress and strain without additional crystal symmetry.</p><p><b>(a) (3 points)</b> State both symmetries within index pairs.</p><p><b>(b) (3 points)</b> Explain the symmetry under exchanging the two pairs.</p><p><b>(c) (3 points)</b> Count the independent constants.</p><p><b>(d) (3 points)</b> If an active medium lacks an elastic potential, which symmetry and count may change?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Isotropic Hooke law",
-   "prompt": "<p>Construct the most general isotropic linear map from symmetric strain to symmetric stress.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>Construct the most general isotropic linear map from symmetric strain to symmetric stress in three dimensions with no initial stress.</p><p><b>(a) (3 points)</b> Identify the possible tensor terms.</p><p><b>(b) (3 points)</b> Write the law with Lamé constants and separate its trace and traceless parts.</p><p><b>(c) (3 points)</b> Interpret the independent material responses.</p><p><b>(d) (3 points)</b> Derive the bulk modulus by a hydrostatic strain test.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Uniaxial modulus conversion",
-   "prompt": "<p>A bar under uniaxial stress has axial strain and transverse Poisson contraction.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>An isotropic bar under uniaxial tensile stress <span class=\"fl-inline\">\\sigma</span> has free sides, Young's modulus <span class=\"fl-inline\">Y</span> and Poisson ratio <span class=\"fl-inline\">\\nu</span>.</p><p><b>(a) (3 points)</b> Express the three normal strains and write the axial and lateral stress equations.</p><p><b>(b) (3 points)</b> Solve for the Lamé constants.</p><p><b>(c) (3 points)</b> Obtain the bulk modulus and range of <span class=\"fl-inline\">\\nu</span> for positive shear and bulk moduli.</p><p><b>(d) (3 points)</b> Take <span class=\"fl-inline\">\\nu\\to1/2</span> from below at fixed positive <span class=\"fl-inline\">Y</span>.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
