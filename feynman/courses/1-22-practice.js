@@ -9,7 +9,8 @@ Feynman.add('1-22', 'practice', {
     "Commutativity",
     "Associativity",
     "Distributivity"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-22', 'practice', {
     "All integers",
     "Positive rational numbers",
     "Irrational numbers alone"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-22', 'practice', {
     "<i>0</i>",
     "<i>-1</i>",
     "<i>i</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-22', 'practice', {
     "It has no identity matrices.",
     "It distributes only over scalar addition.",
     "It is associative but need not be commutative."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-22', 'practice', {
     "<i>a(b+c)=ab+ac</i>",
     "<i>(ab)c=a(bc)</i>",
     "<i>a+0=a</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-22', 'practice', {
     "Positive integers have no multiplication.",
     "Products by fractions, matrices, or operators require a broader definition.",
     "Repeated addition produces only irrational numbers."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('1-22', 'practice', {
     "<i>2 kg+5 N</i>",
     "<i>6 m s<sup>−1</sup>+2 m</i>",
     "<i>3 J+4 N m</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -98,7 +105,8 @@ Feynman.add('1-22', 'practice', {
     "Zero is irrational.",
     "Multiplying any ordinary number by zero gives zero, never one.",
     "Division is never an inverse operation."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -109,7 +117,8 @@ Feynman.add('1-22', 'practice', {
     "Multiplying both sides by a known nonzero constant",
     "Subtracting the same expression from both sides",
     "Squaring both sides"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -120,7 +129,8 @@ Feynman.add('1-22', 'practice', {
     "<i>1/(2y+3)</i>",
     "<i>2y-3</i>",
     "<i>(y+3)/2</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -131,7 +141,8 @@ Feynman.add('1-22', 'practice', {
     "It maps <i>x</i> and <i>-x</i> to the same value.",
     "Its derivative is never defined.",
     "It is not closed under addition."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -142,7 +153,8 @@ Feynman.add('1-22', 'practice', {
     "A reciprocal reverses addition.",
     "An inverse function exchanges input and output; a reciprocal is <i>1/f(x)</i>.",
     "An inverse function exists for every function without restriction."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -153,7 +165,8 @@ Feynman.add('1-22', 'practice', {
     "Keep only the negative candidate.",
     "Take another square root automatically.",
     "Substitute each candidate into the original equation."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -164,7 +177,8 @@ Feynman.add('1-22', 'practice', {
     "The reciprocal of <i>b<sup>x</sup></i>",
     "The square root of <i>x</i>",
     "The remainder after dividing <i>x</i> by <i>b</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -175,7 +189,8 @@ Feynman.add('1-22', 'practice', {
     "<i>log<sub>b</sub>(xy)=log<sub>b</sub>x+log<sub>b</sub>y</i>",
     "<i>log<sub>b</sub>(xy)=log<sub>b</sub>x log<sub>b</sub>y</i>",
     "<i>log<sub>b</sub>(x/y)=log<sub>b</sub>x+log<sub>b</sub>y</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -186,7 +201,8 @@ Feynman.add('1-22', 'practice', {
     "To prove every operation commutative",
     "To replace calculation with terminology",
     "To isolate reusable structural relations from irrelevant details"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -197,7 +213,8 @@ Feynman.add('1-22', 'practice', {
     "All integers",
     "Nonzero real numbers only",
     "<i>2×2</i> singular matrices under multiplication"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -208,7 +225,8 @@ Feynman.add('1-22', 'practice', {
     "Their products always remain solutions.",
     "Every solution is a geometric arrow.",
     "They are closed under division by functions."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -219,7 +237,8 @@ Feynman.add('1-22', 'practice', {
     "<i>-1</i>",
     "<i>i</i>",
     "<i>1</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -230,7 +249,8 @@ Feynman.add('1-22', 'practice', {
     "Its algebraic meaning comes from definitions and operation rules.",
     "Every symbol must denote a real number.",
     "Renaming an operation changes its mathematical laws."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -253,7 +273,8 @@ Feynman.add('1-22', 'practice', {
     "Homogeneous linear solutions can be added.",
     "Constant multiples of homogeneous linear solutions remain solutions.",
     "Linear operators preserve addition."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
@@ -264,7 +285,8 @@ Feynman.add('1-22', 'practice', {
     "<i>1.40&lt;√(2)&lt;1.41</i>",
     "<i>1.415&lt;√(2)&lt;1.416</i>",
     "<i>1.414&lt;√(2)&lt;1.415</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
@@ -275,7 +297,8 @@ Feynman.add('1-22', 'practice', {
     "It halves the interval width.",
     "It doubles the number of exact decimal digits.",
     "It finds the exact irrational root."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -322,7 +345,8 @@ Feynman.add('1-22', 'practice', {
     "<i>1/8</i>",
     "<i>1/6</i>",
     "<i>3/2</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -333,7 +357,8 @@ Feynman.add('1-22', 'practice', {
     "<i>10<sup>a</sup>+10<sup>b</sup>=10<sup>a+b</sup></i>",
     "Square roots turn products into sums directly.",
     "Every factor equals its exponent."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -356,7 +381,8 @@ Feynman.add('1-22', 'practice', {
     "Replace the target.",
     "Stop permanently.",
     "Exclude that factor and test the next smaller exponent factor."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
@@ -367,7 +393,8 @@ Feynman.add('1-22', 'practice', {
     "Every real exponent has a finite binary expansion.",
     "Irrational exponents are actually integers.",
     "Base <i>10</i> eliminates approximation error."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
@@ -378,7 +405,8 @@ Feynman.add('1-22', 'practice', {
     "<i>4-3i</i>",
     "<i>4+7i</i>",
     "<i>2-3i</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -389,7 +417,8 @@ Feynman.add('1-22', 'practice', {
     "<i>i</i>",
     "<i>-1</i>",
     "<i>-i</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -400,7 +429,8 @@ Feynman.add('1-22', 'practice', {
     "<i>5+i</i>",
     "<i>7-i</i>",
     "<i>5-i</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
@@ -411,7 +441,8 @@ Feynman.add('1-22', 'practice', {
     "<i>4+3i</i>",
     "<i>-4-3i</i>",
     "<i>1/(4-3i)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -422,7 +453,8 @@ Feynman.add('1-22', 'practice', {
     "<i>25</i>",
     "<i>1</i>",
     "<i>5</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
@@ -433,7 +465,8 @@ Feynman.add('1-22', 'practice', {
     "It changes every quotient to an integer.",
     "It removes the real part.",
     "It selects all root branches automatically."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
@@ -444,7 +477,8 @@ Feynman.add('1-22', 'practice', {
     "moduli subtract and arguments divide.",
     "moduli multiply and arguments add.",
     "moduli and arguments both remain unchanged."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
@@ -455,7 +489,8 @@ Feynman.add('1-22', 'practice', {
     "<i>0,2π/3,4π/3</i>",
     "<i>0,π,2π</i>",
     "<i>π/2,π,3π/2</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -466,7 +501,8 @@ Feynman.add('1-22', 'practice', {
     "Two for every <i>n</i>",
     "Infinitely many distinct values",
     "<i>n</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
@@ -477,7 +513,8 @@ Feynman.add('1-22', 'practice', {
     "Modulus can be negative.",
     "Conjugation changes no sign.",
     "The complex plane has no angles."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
@@ -488,7 +525,8 @@ Feynman.add('1-22', 'practice', {
     "<i>e<sup>iθ</sup>=coshθ+sinhθ</i>",
     "<i>e<sup>iθ</sup>=cosθ+isinθ</i>",
     "<i>i<sup>θ</sup>=cosθ+sinθ</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
@@ -499,7 +537,8 @@ Feynman.add('1-22', 'practice', {
     "<i>i</i>",
     "<i>0</i>",
     "<i>-1</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
@@ -510,7 +549,8 @@ Feynman.add('1-22', 'practice', {
     "<i>θ</i>",
     "<i>e<sup>θ</sup></i>",
     "<i>0</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
@@ -521,7 +561,8 @@ Feynman.add('1-22', 'practice', {
     "Its cosine and sine components repeat after <i>2π</i>.",
     "Real exponentials are periodic.",
     "Multiplication by <i>i</i> destroys phase."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
@@ -544,7 +585,8 @@ Feynman.add('1-22', 'practice', {
     "As the modulus of every complex number",
     "As the imaginary unit alone",
     "By replacing time with zero"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
@@ -555,67 +597,78 @@ Feynman.add('1-22', 'practice', {
     "It removes the need to state phase conventions.",
     "It stores two real coefficients and simplifies algebra; the observable is recovered explicitly.",
     "It applies only to nonlinear motion."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",
    "page": 16,
    "title": "Audit algebraic laws",
-   "prompt": "<p>Consider ordinary integers with addition and multiplication.</p><p><b>(a) (3 points)</b> Define closure, associativity, and commutativity and illustrate each with addition.</p><p><b>(b) (3 points)</b> Identify both identities and the relevant inverse elements.</p><p><b>(c) (3 points)</b> Prove distributivity with a rectangular-array or repeated-sum argument.</p><p><b>(d) (3 points)</b> Explain which statements change when the set is restricted to positive integers.</p>"
+   "prompt": "<p>Consider ordinary integers with addition and multiplication.</p><p><b>(a) (3 points)</b> Define closure, associativity, and commutativity and illustrate each with addition.</p><p><b>(b) (3 points)</b> Identify both identities and the relevant inverse elements.</p><p><b>(c) (3 points)</b> Prove distributivity with a rectangular-array or repeated-sum argument.</p><p><b>(d) (3 points)</b> Explain which statements change when the set is restricted to positive integers.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Matrix order",
-   "prompt": "<p>Let</p><span class=\"fl-display\">\\mathbf A=\\begin{pmatrix}1&amp;2\\\\0&amp;1\\end{pmatrix},\\qquad\\mathbf B=\\begin{pmatrix}1&amp;0\\\\3&amp;1\\end{pmatrix}</span><p><b>(a) (3 points)</b> Calculate <b><i>AB</i></b>.</p><p><b>(b) (3 points)</b> Calculate <b><i>BA</i></b>.</p><p><b>(c) (3 points)</b> Use the results to distinguish commutativity from associativity.</p><p><b>(d) (3 points)</b> Give a transformation interpretation and one limitation of transferring real-number algebra to matrices.</p>"
+   "prompt": "<p>Let</p><span class=\"fl-display\">\\mathbf A=\\begin{pmatrix}1&amp;2\\\\0&amp;1\\end{pmatrix},\\qquad\\mathbf B=\\begin{pmatrix}1&amp;0\\\\3&amp;1\\end{pmatrix}</span><p><b>(a) (3 points)</b> Calculate <b><i>AB</i></b>.</p><p><b>(b) (3 points)</b> Calculate <b><i>BA</i></b>.</p><p><b>(c) (3 points)</b> Use the results to distinguish commutativity from associativity.</p><p><b>(d) (3 points)</b> Give a transformation interpretation and one limitation of transferring real-number algebra to matrices.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 16,
    "title": "Algebra with dimensions",
-   "prompt": "<p>A pendulum model gives <i>T=2π√(L/g)</i>.</p><p><b>(a) (3 points)</b> Solve algebraically for <i>g</i>.</p><p><b>(b) (3 points)</b> Check the dimensions of the result.</p><p><b>(c) (3 points)</b> For <i>L=0.950 m</i> and <i>T=1.96 s</i>, calculate <i>g</i>.</p><p><b>(d) (3 points)</b> Propagate small independent relative uncertainties <i>u<sub>L</sub>/L=0.20%</i> and <i>u<sub>T</sub>/T=0.50%</i>, and name one model limitation.</p>"
+   "prompt": "<p>A pendulum model gives <i>T=2π√(L/g)</i>.</p><p><b>(a) (3 points)</b> Solve algebraically for <i>g</i>.</p><p><b>(b) (3 points)</b> Check the dimensions of the result.</p><p><b>(c) (3 points)</b> For <i>L=0.950 m</i> and <i>T=1.96 s</i>, calculate <i>g</i>.</p><p><b>(d) (3 points)</b> Propagate small independent relative uncertainties <i>u<sub>L</sub>/L=0.20%</i> and <i>u<sub>T</sub>/T=0.50%</i>, and name one model limitation.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Reversible steps",
-   "prompt": "<p>Solve <i>√(x+4)=x-2</i> over the reals.</p><p><b>(a) (3 points)</b> State domain and sign restrictions before transforming.</p><p><b>(b) (3 points)</b> Square and find all algebraic candidates.</p><p><b>(c) (3 points)</b> test each candidate in the original equation.</p><p><b>(d) (3 points)</b> Explain why squaring was not logically reversible and give another many-to-one operation.</p>"
+   "prompt": "<p>Solve <i>√(x+4)=x-2</i> over the reals.</p><p><b>(a) (3 points)</b> State domain and sign restrictions before transforming.</p><p><b>(b) (3 points)</b> Square and find all algebraic candidates.</p><p><b>(c) (3 points)</b> test each candidate in the original equation.</p><p><b>(d) (3 points)</b> Explain why squaring was not logically reversible and give another many-to-one operation.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Inverse function versus reciprocal",
-   "prompt": "<p>Let <i>f(x)=3x-5</i>.</p><p><b>(a) (3 points)</b> Derive <i>f<sup>−1</sup></i> and verify both compositions.</p><p><b>(b) (3 points)</b> Write <i>1/f(x)</i> and state its domain.</p><p><b>(c) (3 points)</b> Explain why <i>f<sup>−1</sup>(x)≠1/f(x)</i>.</p><p><b>(d) (3 points)</b> Give a function that needs domain restriction before inversion and specify a valid restriction.</p>"
+   "prompt": "<p>Let <i>f(x)=3x-5</i>.</p><p><b>(a) (3 points)</b> Derive <i>f<sup>−1</sup></i> and verify both compositions.</p><p><b>(b) (3 points)</b> Write <i>1/f(x)</i> and state its domain.</p><p><b>(c) (3 points)</b> Explain why <i>f<sup>−1</sup>(x)≠1/f(x)</i>.</p><p><b>(d) (3 points)</b> Give a function that needs domain restriction before inversion and specify a valid restriction.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Logarithms as inverse operations",
-   "prompt": "<p>Take base <i>b&gt;1</i> and positive <i>x,y</i>.</p><p><b>(a) (3 points)</b> Derive <i>log<sub>b</sub>(xy)=log<sub>b</sub>x+log<sub>b</sub>y</i> from exponent definitions.</p><p><b>(b) (3 points)</b> derive the quotient and power laws.</p><p><b>(c) (3 points)</b> Solve <i>3<sup>2x-1</sup>=17</i> in logarithmic form and estimate <i>x</i> using <i>ln17=2.8332</i>, <i>ln3=1.0986</i>.</p><p><b>(d) (3 points)</b> State all real-domain restrictions used.</p>"
+   "prompt": "<p>Take base <i>b&gt;1</i> and positive <i>x,y</i>.</p><p><b>(a) (3 points)</b> Derive <i>log<sub>b</sub>(xy)=log<sub>b</sub>x+log<sub>b</sub>y</i> from exponent definitions.</p><p><b>(b) (3 points)</b> derive the quotient and power laws.</p><p><b>(c) (3 points)</b> Solve <i>3<sup>2x-1</sup>=17</i> in logarithmic form and estimate <i>x</i> using <i>ln17=2.8332</i>, <i>ln3=1.0986</i>.</p><p><b>(d) (3 points)</b> State all real-domain restrictions used.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 17,
    "title": "Build an abstraction",
-   "prompt": "<p>On positive real numbers define <i>a∗ b=ab</i>.</p><p><b>(a) (3 points)</b> Find the identity and inverse under <i>∗</i>.</p><p><b>(b) (3 points)</b> Verify associativity and commutativity.</p><p><b>(c) (3 points)</b> Show that <i>ln</i> maps <i>∗</i> to ordinary addition.</p><p><b>(d) (3 points)</b> Explain what this example teaches about operation names and abstraction.</p>"
+   "prompt": "<p>On positive real numbers define <i>a∗ b=ab</i>.</p><p><b>(a) (3 points)</b> Find the identity and inverse under <i>∗</i>.</p><p><b>(b) (3 points)</b> Verify associativity and commutativity.</p><p><b>(c) (3 points)</b> Show that <i>ln</i> maps <i>∗</i> to ordinary addition.</p><p><b>(d) (3 points)</b> Explain what this example teaches about operation names and abstraction.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 17,
    "title": "Linear-solution structure",
-   "prompt": "<p>Let <i>V</i> be the set of real solutions to <i>y''+9y=0</i>.</p><p><b>(a) (3 points)</b> Show closure under addition and real scalar multiplication.</p><p><b>(b) (3 points)</b> Identify the zero element and additive inverse.</p><p><b>(c) (3 points)</b> Show by example that ordinary multiplication of two elements need not remain in <i>V</i>.</p><p><b>(d) (3 points)</b> Explain why calling elements of <i>V</i> \"vectors\" does not make them spatial arrows.</p>"
+   "prompt": "<p>Let <i>V</i> be the set of real solutions to <i>y''+9y=0</i>.</p><p><b>(a) (3 points)</b> Show closure under addition and real scalar multiplication.</p><p><b>(b) (3 points)</b> Identify the zero element and additive inverse.</p><p><b>(c) (3 points)</b> Show by example that ordinary multiplication of two elements need not remain in <i>V</i>.</p><p><b>(d) (3 points)</b> Explain why calling elements of <i>V</i> \"vectors\" does not make them spatial arrows.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Bisection and error",
-   "prompt": "<p>Approximate <i>√(5)</i> starting from bracket <i>[2,3]</i>.</p><p><b>(a) (3 points)</b> Perform four bisection decisions, showing squared midpoints.</p><p><b>(b) (3 points)</b> Give the resulting bracket and midpoint estimate.</p><p><b>(c) (3 points)</b> State an absolute-error bound based on bracket width.</p><p><b>(d) (3 points)</b> Explain the convergence rate and one advantage over a faster unbracketed method.</p>"
+   "prompt": "<p>Approximate <i>√(5)</i> starting from bracket <i>[2,3]</i>.</p><p><b>(a) (3 points)</b> Perform four bisection decisions, showing squared midpoints.</p><p><b>(b) (3 points)</b> Give the resulting bracket and midpoint estimate.</p><p><b>(c) (3 points)</b> State an absolute-error bound based on bracket width.</p><p><b>(d) (3 points)</b> Explain the convergence rate and one advantage over a faster unbracketed method.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Newton square root",
-   "prompt": "<p>Use <span class=\"fl-inline\">x_{n+1}=\\tfrac12(x_n+7/x_n)</span> with <i>x<sub>0</sub>=3</i>.</p><p><b>(a) (3 points)</b> Derive the iteration from Newton's method.</p><p><b>(b) (3 points)</b> Compute <i>x<sub>1</sub>,x<sub>2</sub>,x<sub>3</sub></i> without rounding early.</p><p><b>(c) (3 points)</b> Evaluate the residual <i>x<sub>3</sub><sup>2</sup>-7</i> and interpret it.</p><p><b>(d) (3 points)</b> Compare Newton convergence with bisection and discuss finite-precision stopping.</p>"
+   "prompt": "<p>Use <span class=\"fl-inline\">x_{n+1}=\\tfrac12(x_n+7/x_n)</span> with <i>x<sub>0</sub>=3</i>.</p><p><b>(a) (3 points)</b> Derive the iteration from Newton's method.</p><p><b>(b) (3 points)</b> Compute <i>x<sub>1</sub>,x<sub>2</sub>,x<sub>3</sub></i> without rounding early.</p><p><b>(c) (3 points)</b> Evaluate the residual <i>x<sub>3</sub><sup>2</sup>-7</i> and interpret it.</p><p><b>(d) (3 points)</b> Compare Newton convergence with bisection and discuss finite-precision stopping.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
@@ -635,49 +688,57 @@ Feynman.add('1-22', 'practice', {
    "id": "FRQ-13",
    "page": 19,
    "title": "Rectangular complex arithmetic",
-   "prompt": "<p>Let <i>z=2-5i</i> and <i>w=-1+3i</i>.</p><p><b>(a) (3 points)</b> Calculate <i>z+w</i> and <i>z-w</i>.</p><p><b>(b) (3 points)</b> Calculate <i>zw</i>.</p><p><b>(c) (3 points)</b> Calculate <i>z/w</i> using a conjugate.</p><p><b>(d) (3 points)</b> Verify the quotient by multiplying it by <i>w</i>.</p>"
+   "prompt": "<p>Let <i>z=2-5i</i> and <i>w=-1+3i</i>.</p><p><b>(a) (3 points)</b> Calculate <i>z+w</i> and <i>z-w</i>.</p><p><b>(b) (3 points)</b> Calculate <i>zw</i>.</p><p><b>(c) (3 points)</b> Calculate <i>z/w</i> using a conjugate.</p><p><b>(d) (3 points)</b> Verify the quotient by multiplying it by <i>w</i>.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Geometry of a complex number",
-   "prompt": "<p>For <i>z=-3+3√(3) i</i>:</p><p><b>(a) (3 points)</b> Find modulus and a principal argument.</p><p><b>(b) (3 points)</b> Write rectangular, trigonometric polar, and exponential forms.</p><p><b>(c) (3 points)</b> Find <i>z<sup>4</sup></i>.</p><p><b>(d) (3 points)</b> Explain how conjugation acts geometrically and calculate <span class=\"fl-inline\">zz^*</span>.</p>"
+   "prompt": "<p>For <i>z=-3+3√(3) i</i>:</p><p><b>(a) (3 points)</b> Find modulus and a principal argument.</p><p><b>(b) (3 points)</b> Write rectangular, trigonometric polar, and exponential forms.</p><p><b>(c) (3 points)</b> Find <i>z<sup>4</sup></i>.</p><p><b>(d) (3 points)</b> Explain how conjugation acts geometrically and calculate <span class=\"fl-inline\">zz^*</span>.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "All roots",
-   "prompt": "<p>Solve <i>z<sup>4</sup>=-16</i>.</p><p><b>(a) (3 points)</b> Express <i>-16</i> with all argument branches.</p><p><b>(b) (3 points)</b> derive the four root moduli and arguments.</p><p><b>(c) (3 points)</b> List the roots in rectangular form.</p><p><b>(d) (3 points)</b> Check their spacing and verify one root by a fourth power.</p>"
+   "prompt": "<p>Solve <i>z<sup>4</sup>=-16</i>.</p><p><b>(a) (3 points)</b> Express <i>-16</i> with all argument branches.</p><p><b>(b) (3 points)</b> derive the four root moduli and arguments.</p><p><b>(c) (3 points)</b> List the roots in rectangular form.</p><p><b>(d) (3 points)</b> Check their spacing and verify one root by a fourth power.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Polynomial and roots of unity",
-   "prompt": "<p>Consider <i>z<sup>3</sup>-1=0</i>.</p><p><b>(a) (3 points)</b> Factor it over the complex numbers.</p><p><b>(b) (3 points)</b> derive the three roots using polar arguments.</p><p><b>(c) (3 points)</b> Show that the roots sum to zero and multiply to one.</p><p><b>(d) (3 points)</b> Explain the geometric symmetry and why one principal-root answer is incomplete.</p>"
+   "prompt": "<p>Consider <i>z<sup>3</sup>-1=0</i>.</p><p><b>(a) (3 points)</b> Factor it over the complex numbers.</p><p><b>(b) (3 points)</b> derive the three roots using polar arguments.</p><p><b>(c) (3 points)</b> Show that the roots sum to zero and multiply to one.</p><p><b>(d) (3 points)</b> Explain the geometric symmetry and why one principal-root answer is incomplete.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 19,
    "title": "Derive Euler's relation",
-   "prompt": "<p><b>(a) (3 points)</b> Write the power series for <i>e<sup>x</sup>,cos x,sin x</i>.</p><p><b>(b) (3 points)</b> Substitute <i>x=iθ</i> and separate even and odd powers.</p><p><b>(c) (3 points)</b> obtain Euler's relation and evaluate it at <i>0,π/2,π</i>.</p><p><b>(d) (3 points)</b> State convergence/representation assumptions and explain why the identity is more than a mnemonic.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write the power series for <i>e<sup>x</sup>,cos x,sin x</i>.</p><p><b>(b) (3 points)</b> Substitute <i>x=iθ</i> and separate even and odd powers.</p><p><b>(c) (3 points)</b> obtain Euler's relation and evaluate it at <i>0,π/2,π</i>.</p><p><b>(d) (3 points)</b> State convergence/representation assumptions and explain why the identity is more than a mnemonic.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "Imaginary exponential dynamics",
-   "prompt": "<p>Let <i>z(t)=4e<sup>i(3t-π/6)</sup></i>.</p><p><b>(a) (3 points)</b> Give real and imaginary parts.</p><p><b>(b) (3 points)</b> Calculate first and second derivatives.</p><p><b>(c) (3 points)</b> Show that <i>z''+9z=0</i> and interpret the phase of <i>z'</i>.</p><p><b>(d) (3 points)</b> Identify a real physical motion represented by this expression and state the readout convention.</p>"
+   "prompt": "<p>Let <i>z(t)=4e<sup>i(3t-π/6)</sup></i>.</p><p><b>(a) (3 points)</b> Give real and imaginary parts.</p><p><b>(b) (3 points)</b> Calculate first and second derivatives.</p><p><b>(c) (3 points)</b> Show that <i>z''+9z=0</i> and interpret the phase of <i>z'</i>.</p><p><b>(d) (3 points)</b> Identify a real physical motion represented by this expression and state the readout convention.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Complex amplitudes",
-   "prompt": "<p>Two same-frequency signals are represented by <i>Z<sub>1</sub>=3e<sup>i20°</sup></i> and <i>Z<sub>2</sub>=5e<sup>−i70°</sup></i>.</p><p><b>(a) (3 points)</b> Convert both to rectangular form.</p><p><b>(b) (3 points)</b> Add them and find resultant magnitude and argument.</p><p><b>(c) (3 points)</b> Write the corresponding real time signal at angular frequency <i>ω</i>.</p><p><b>(d) (3 points)</b> Give a magnitude bound, phase-quadrant check, and one measurement limitation.</p>"
+   "prompt": "<p>Two same-frequency signals are represented by <i>Z<sub>1</sub>=3e<sup>i20°</sup></i> and <i>Z<sub>2</sub>=5e<sup>−i70°</sup></i>.</p><p><b>(a) (3 points)</b> Convert both to rectangular form.</p><p><b>(b) (3 points)</b> Add them and find resultant magnitude and argument.</p><p><b>(c) (3 points)</b> Write the corresponding real time signal at angular frequency <i>ω</i>.</p><p><b>(d) (3 points)</b> Give a magnitude bound, phase-quadrant check, and one measurement limitation.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Synthesis: extension with discipline",
-   "prompt": "<p>A student makes four claims: all products commute; every transformed equation is equivalent to its original; irrational numbers cannot be known; and complex exponentials make physical measurements imaginary.</p><p><b>(a) (3 points)</b> Refute the product claim with a structural counterexample.</p><p><b>(b) (3 points)</b> refute the transformation claim with domain or extraneous-root reasoning.</p><p><b>(c) (3 points)</b> explain approximation with an error guarantee and the successive-root logarithm construction.</p><p><b>(d) (3 points)</b> explain complex representation, Euler periodicity, branch care, and recovery of a real observable.</p>"
+   "prompt": "<p>A student makes four claims: all products commute; every transformed equation is equivalent to its original; irrational numbers cannot be known; and complex exponentials make physical measurements imaginary.</p><p><b>(a) (3 points)</b> Refute the product claim with a structural counterexample.</p><p><b>(b) (3 points)</b> refute the transformation claim with domain or extraneous-root reasoning.</p><p><b>(c) (3 points)</b> explain approximation with an error guarantee and the successive-root logarithm construction.</p><p><b>(d) (3 points)</b> explain complex representation, Euler periodicity, branch care, and recovery of a real observable.</p>",
+   "section": "3"
   }
  ]
 });
