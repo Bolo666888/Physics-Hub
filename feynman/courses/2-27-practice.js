@@ -638,25 +638,29 @@ Feynman.add('2-27', 'practice', {
    "id": "FRQ-13",
    "page": 19,
    "title": "Energy flow into a resistor",
-   "prompt": "<p><b>(a) [3 points]</b> Identify field directions near a wire.</p><p><b>(b) [3 points]</b> Find Poynting direction.</p><p><b>(c) [3 points]</b> Relate surface flux to heating.</p><p><b>(d) [3 points]</b> Explain the circuit-field complementarity.</p>"
+   "prompt": "<p>A long cylindrical ohmic wire of radius <span class=\"fl-inline\">a</span> carries steady current <span class=\"fl-inline\">I&gt;0</span> along <span class=\"fl-inline\">+z</span>. Consider a uniform segment of length <span class=\"fl-inline\">L</span> and voltage drop <span class=\"fl-inline\">V&gt;0</span>, far from contacts.</p><p><b>(a) (3 points)</b> Identify the electric and magnetic fields responsible for power crossing its side.</p><p><b>(b) (3 points)</b> Determine the normal Poynting component.</p><p><b>(c) (3 points)</b> Compare the inward surface power with Joule heating.</p><p><b>(d) (3 points)</b> Explain what the circuit and field descriptions each tell us.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Static circulating energy",
-   "prompt": "<p><b>(a) [3 points]</b> Describe a charge-magnet field pattern.</p><p><b>(b) [3 points]</b> Show how <b><i>S</i></b> <i>≠0</i>.</p><p><b>(c) [3 points]</b> Reconcile with no accumulation.</p><p><b>(d) [3 points]</b> Discuss physical interpretation and ambiguity.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Describe a charge-magnet field pattern.</p><p><b>(b) [3 points]</b> Show how <b><i>S</i></b> <i>≠0</i>.</p><p><b>(c) [3 points]</b> Reconcile with no accumulation.</p><p><b>(d) [3 points]</b> Discuss physical interpretation and ambiguity.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Field momentum density",
-   "prompt": "<p><b>(a) [3 points]</b> State the energy-flux relation.</p><p><b>(b) [3 points]</b> Rewrite it in fields.</p><p><b>(c) [3 points]</b> Check with a particle stream.</p><p><b>(d) [3 points]</b> Check with light.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> State the energy-flux relation.</p><p><b>(b) [3 points]</b> Rewrite it in fields.</p><p><b>(c) [3 points]</b> Check with a particle stream.</p><p><b>(d) [3 points]</b> Check with light.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 20,
    "title": "Radiation pressure",
-   "prompt": "<p><b>(a) [3 points]</b> Find pressure for absorption.</p><p><b>(b) [3 points]</b> Find pressure for reflection.</p><p><b>(c) [3 points]</b> Explain the factor two.</p><p><b>(d) [3 points]</b> Generalize to partial reflection and transmission.</p>"
+   "prompt": "<p>A steady beam of intensity <span class=\"fl-inline\">I</span> strikes a planar target normally in vacuum. Ignore any later directed thermal emission.</p><p><b>(a) (3 points)</b> Find the pressure for complete absorption.</p><p><b>(b) (3 points)</b> Find it for ideal specular reflection.</p><p><b>(c) (3 points)</b> Explain the factor of two using momentum change.</p><p><b>(d) (3 points)</b> Generalize to energy fractions absorbed, reflected and transmitted, with any transmitted beam continuing forward in vacuum.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
