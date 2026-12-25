@@ -432,37 +432,72 @@ Feynman.add('2-02', 'answers', {
  "MCQ-44": {
   "answer": "A",
   "page": 31,
-  "why": "<p>The derivative acts on both factors in <span class=\"fl-inline\">k\\,dT/dx</span>. Here <span class=\"fl-inline\">k'=1</span>, <span class=\"fl-inline\">T'=2x</span> and <span class=\"fl-inline\">T''=2</span>. Therefore</p><span class=\"fl-display\">(kT')'=k'T'+kT''=2x+2(1+x).</span><p>Differentiating only the conductivity would leave out the curvature term.</p>"
+  "why": "<p>The derivative acts on both factors in <span class=\"fl-inline\">k\\,dT/dx</span>. Here <span class=\"fl-inline\">k'=1</span>, <span class=\"fl-inline\">T'=2x</span> and <span class=\"fl-inline\">T''=2</span>. Therefore</p><span class=\"fl-display\">(kT')'=k'T'+kT''=2x+2(1+x).</span><p>Differentiating only the conductivity would leave out the curvature term.</p>",
+  "other": {
+   "B": "<p>This is <span class=\"fl-inline\">k'T'</span>. It misses <span class=\"fl-inline\">kT''=2(1+x)</span> from differentiating the temperature gradient itself.</p>",
+   "C": "<p>This gives <span class=\"fl-inline\">kT''</span> alone. The changing conductivity contributes another <span class=\"fl-inline\">k'T'=2x</span>.</p>",
+   "D": "<p>This is <span class=\"fl-inline\">kT'=(1+x)2x</span> before the outer derivative is taken.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 32,
-  "why": "<p>Components are projections on basis vectors. Rotating the basis changes those projections but preserves the vector length. If both the gradient and the chosen direction are expressed in the new basis, their dot product and the measured directional slope stay fixed.</p>"
+  "why": "<p>Components are projections on basis vectors. Rotating the basis changes those projections but preserves the vector length. If both the gradient and the chosen direction are expressed in the new basis, their dot product and the measured directional slope stay fixed.</p>",
+  "other": {
+   "A": "<p>Each component is a projection onto a chosen axis. Turning an axis can change this projection while the physical vector remains fixed.</p>",
+   "C": "<p>Orthogonal transformations preserve the sum of the squares of the components even when each individual component changes.</p>",
+   "D": "<p>Turning a coordinate grid leaves the physical hot and cold regions in place. The steepest uphill direction in the material is unchanged.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 33,
-  "why": "<p>The new component is a directional derivative, so project <span class=\"fl-inline\">(3,4)</span> onto <span class=\"fl-inline\">(1,1)/\\sqrt2</span>. The projection is <span class=\"fl-inline\">(3+4)/\\sqrt2</span>. The gradient magnitude remains <span class=\"fl-inline\">5</span> and is slightly greater than this projection, as it must be.</p>"
+  "why": "<p>The new component is a directional derivative, so project <span class=\"fl-inline\">(3,4)</span> onto <span class=\"fl-inline\">(1,1)/\\sqrt2</span>. The projection is <span class=\"fl-inline\">(3+4)/\\sqrt2</span>. The gradient magnitude remains <span class=\"fl-inline\">5</span> and is slightly greater than this projection, as it must be.</p>",
+  "other": {
+   "B": "<p>This is the projection on the old <span class=\"fl-inline\">x</span> axis. The new axis also has a nonzero component along <span class=\"fl-inline\">y</span>.</p>",
+   "C": "<p>Adding <span class=\"fl-inline\">3+4</span> uses <span class=\"fl-inline\">(1,1)</span> without dividing by its length. It even gives a component larger than the gradient magnitude <span class=\"fl-inline\">5</span>.</p>",
+   "D": "<p>The difference <span class=\"fl-inline\">4-3</span> projects onto <span class=\"fl-inline\">(-1,1)/\\sqrt2</span> after normalization. That axis is perpendicular to the one given.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 33,
-  "why": "<p>The outward flux across a sphere is <span class=\"fl-inline\">4\\pi r^2 A_r</span>. Subtract the flux on the inner sphere of a thin shell and divide by its volume <span class=\"fl-inline\">4\\pi r^2\\,dr</span>. The area variation remains inside the derivative.</p>"
+  "why": "<p>The outward flux across a sphere is <span class=\"fl-inline\">4\\pi r^2 A_r</span>. Subtract the flux on the inner sphere of a thin shell and divide by its volume <span class=\"fl-inline\">4\\pi r^2\\,dr</span>. The area variation remains inside the derivative.</p>",
+  "other": {
+   "A": "<p>With constant <span class=\"fl-inline\">A_r</span> this predicts zero divergence even though the total outward flux grows as <span class=\"fl-inline\">r^2</span>.</p>",
+   "B": "<p>This accounts for the circumference of a cylinder per unit length. A sphere has an additional power of radius in its area.</p>",
+   "D": "<p>Expanding this gives <span class=\"fl-inline\">A_r'-2A_r/r</span>. The area of an outer sphere is larger, so its contribution gives a plus sign.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 34,
-  "why": "<p>For constant radial component <span class=\"fl-inline\">u</span> the flux through the curved side of a cylinder grows as <span class=\"fl-inline\">2\\pi r L u</span>, and through a sphere as <span class=\"fl-inline\">4\\pi r^2u</span>. Differentiating and dividing by the corresponding area gives <span class=\"fl-inline\">u/r</span> and <span class=\"fl-inline\">2u/r</span>. The radial unit vectors vary from point to point.</p>"
+  "why": "<p>For constant radial component <span class=\"fl-inline\">u</span> the flux through the curved side of a cylinder grows as <span class=\"fl-inline\">2\\pi r L u</span>, and through a sphere as <span class=\"fl-inline\">4\\pi r^2u</span>. Differentiating and dividing by the corresponding area gives <span class=\"fl-inline\">u/r</span> and <span class=\"fl-inline\">2u/r</span>. The radial unit vectors vary from point to point.</p>",
+  "other": {
+   "B": "<p>A constant radial component still points in different directions at different points. The cross section of a bundle of outward paths grows.</p>",
+   "C": "<p>The factors are exchanged. A cylindrical side grows as <span class=\"fl-inline\">r</span> at fixed height, while a sphere grows as <span class=\"fl-inline\">r^2</span>.</p>",
+   "D": "<p>This uses the cylindrical area factor in both cases. Differentiating the spherical factor <span class=\"fl-inline\">r^2</span> yields <span class=\"fl-inline\">2r</span>, giving a second contribution.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 35,
-  "why": "<p>For <span class=\"fl-inline\">r&gt;0</span>, <span class=\"fl-inline\">r^2 A_r=1</span>, so the ordinary divergence is zero. But on a centered sphere the normal component <span class=\"fl-inline\">1/r^2</span> multiplies area <span class=\"fl-inline\">4\\pi r^2</span>, giving <span class=\"fl-inline\">4\\pi</span>. The origin is excluded from the derivative calculation. A spherical shell with no origin has canceling inner and outer fluxes.</p>"
+  "why": "<p>For <span class=\"fl-inline\">r&gt;0</span>, <span class=\"fl-inline\">r^2 A_r=1</span>, so the ordinary divergence is zero. But on a centered sphere the normal component <span class=\"fl-inline\">1/r^2</span> multiplies area <span class=\"fl-inline\">4\\pi r^2</span>, giving <span class=\"fl-inline\">4\\pi</span>. The origin is excluded from the derivative calculation. A spherical shell with no origin has canceling inner and outer fluxes.</p>",
+  "other": {
+   "A": "<p>The origin is missing from the domain. One cannot integrate the ordinary zero divergence through that point and discard the inner boundary.</p>",
+   "C": "<p>The field falls as <span class=\"fl-inline\">1/R^2</span> but the area element brings a compensating <span class=\"fl-inline\">R^2</span>.</p>",
+   "D": "<p>This is the area for a unit normal field. Here the normal component is <span class=\"fl-inline\">1/R^2</span>.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 35,
-  "why": "<p>The divergence theorem requires regularity throughout the enclosed region in its usual form. A singular point can contribute flux and a line defect can affect circulation. Excise the defect and include the new inner boundary when applying an integral theorem.</p>"
+  "why": "<p>The divergence theorem requires regularity throughout the enclosed region in its usual form. A singular point can contribute flux and a line defect can affect circulation. Excise the defect and include the new inner boundary when applying an integral theorem.</p>",
+  "other": {
+   "B": "<p>The field can be smooth on the entire sphere and singular inside it. A field <span class=\"fl-inline\">\\hat{\\mathbf r}/r^2</span> illustrates that possibility.</p>",
+   "C": "<p>Centering simplifies integration but places the excluded point inside the volume. Its effect still has to be counted.</p>",
+   "D": "<p>Tangential circulation measures a different quantity. A radial field gives zero equatorial circulation even when the sphere carries net flux.</p>"
+  }
  },
  "FRQ-01": {
   "page": 36,
