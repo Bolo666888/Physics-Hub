@@ -162,91 +162,91 @@ Feynman.add('2-07', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 13,
-  "why": "<p>For the same force, larger mass produces much smaller acceleration during a rapid electron oscillation.</p>",
+  "why": "<p>The same electric field gives singly charged ions and electrons the same force magnitude. Their accelerations satisfy <span class=\"fl-inline\">|a_i/a_e|=m_e/m_i\\ll1</span>. During one rapid electron oscillation the heavy background therefore moves very little. Slower modes can require ion motion.</p>",
   "other": {
-   "B": "<p>Electrons are much lighter than ordinary ions. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Ions are charged; their inertia, not neutrality, motivates the approximation. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Gauss's law relates charge to field and does not immobilize matter. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>Electrons are much lighter than ordinary ions.</p>",
+   "C": "<p>Ions are charged; their inertia, not neutrality, motivates the approximation.</p>",
+   "D": "<p>Gauss's law relates charge to field and does not immobilize matter.</p>"
   }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Quantizing the harmonic collective mode gives energy increments ℏ<i>ω<sub>p</sub></i>.</p>",
+  "why": "<p>The restoring field couples the motion of many electrons into a collective density mode. Treating this mode as a quantum harmonic oscillator gives</p><span class=\"fl-display\">E_{N+1}-E_N=\\hbar\\omega_p .</span><p>One such excitation is a plasmon, shared by the collective motion of the electron gas.</p>",
   "other": {
-   "A": "<p>A plasmon is an excitation, not a constituent proton. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>A length scale is not an energy quantum. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>The collective mode is dynamical, whereas an equipotential is geometric. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>A plasmon is an excitation, not a constituent proton.</p>",
+   "B": "<p>A length scale is not an energy quantum.</p>",
+   "D": "<p>The collective mode is dynamical, whereas an equipotential is geometric.</p>"
   }
  },
  "MCQ-19": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Negative ions have potential energy <i>-eφ</i>, so their Boltzmann factor increases when <i>φ&gt;0</i>.</p>",
+  "why": "<p>Measure potential relative to the neutral bulk. A negative ion has energy <span class=\"fl-inline\">-e\\phi</span>, so its Boltzmann weight grows in a region with positive potential. For equal bulk densities,</p><span class=\"fl-display\">n_-=n_0e^{e\\phi/(k_BT)},\\qquad n_+=n_0e^{-e\\phi/(k_BT)} .</span><p>The induced charge therefore opposes the applied potential.</p>",
   "other": {
-   "A": "<p>Their charge signs give opposite Boltzmann exponents. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>Positive ions have higher potential energy near positive potential and are depleted. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Equilibrium permits nonuniform populations balanced by chemical potential and thermal motion. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Their charge signs give opposite Boltzmann exponents.</p>",
+   "B": "<p>Positive ions have higher potential energy near positive potential and are depleted.</p>",
+   "D": "<p>Equilibrium permits nonuniform populations balanced by chemical potential and thermal motion.</p>"
   }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 14,
-  "why": "<p>It compares electrostatic potential energy per monovalent ion with thermal energy.</p>",
+  "why": "<p>The populations contain exponential factors <span class=\"fl-inline\">e^{\\mp e\\phi/(k_BT)}</span>. Keeping just the constant and first-order terms is justified when the magnitude of the exponent is much less than one. This compares electrical energy per ion with thermal energy.</p>",
   "other": {
-   "A": "<p>This has units and is not an expansion parameter. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>The electron mass does not enter the equilibrium monovalent electrolyte Boltzmann expansion in this way. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>This is a charge density scale, not dimensionless. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>This has units and is not an expansion parameter.</p>",
+   "C": "<p>The electron mass does not enter the equilibrium monovalent electrolyte Boltzmann expansion in this way.</p>",
+   "D": "<p>This is a charge density scale, not dimensionless.</p>"
   }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 15,
-  "why": "<p>More mobile ions provide screening charge over a shorter distance.</p>",
+  "why": "<p>For bulk number density <span class=\"fl-inline\">n_0</span> of each monovalent species, the linearized charge response is proportional to <span class=\"fl-inline\">n_0</span>. Matching it to Poisson's equation gives</p><span class=\"fl-display\">\\lambda_D=\\sqrt{\\frac{\\epsilon k_BT}{2n_0e^2}} .</span><p>At fixed temperature and permittivity, quadrupling the density halves the screening length.</p>",
   "other": {
-   "A": "<p>The density is in the denominator inside the square root. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>This predicts thicker screening at larger concentration, opposite to the derived coefficient. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Density explicitly sets the induced charge response. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>The density is in the denominator inside the square root.</p>",
+   "C": "<p>This predicts thicker screening at larger concentration, opposite to the derived coefficient.</p>",
+   "D": "<p>Density explicitly sets the induced charge response.</p>"
   }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Stronger thermal spreading weakens ionic organization and extends the screening scale.</p>",
+  "why": "<p>A larger thermal energy reduces the concentration change produced by a given weak potential. At fixed density and permittivity the squared screening length is proportional to absolute temperature, so</p><span class=\"fl-display\">\\frac{\\lambda_D(T_2)}{\\lambda_D(T_1)}=\\sqrt{\\frac{T_2}{T_1}}.</span>",
   "other": {
-   "A": "<p>All parameters in the equilibrium length squared are positive. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>This has the wrong trend and power. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Temperature appears in the numerator of <i>λ<sub>D</sub><sup>2</sup></i>. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>All parameters in the equilibrium length squared are positive.</p>",
+   "B": "<p>This has the wrong trend and power.</p>",
+   "D": "<p>Even with unchanged density, thermal spreading enters through <span class=\"fl-inline\">k_BT</span> in the screening length squared.</p>"
   }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The Debye length is the exponential e-folding distance.</p>",
+  "why": "<p>Divide the potential by its nonzero surface value and substitute <span class=\"fl-inline\">x=\\lambda_D</span>. The exponent is <span class=\"fl-inline\">-1</span>, giving a fraction <span class=\"fl-inline\">e^{-1}\\simeq0.368</span>. This leaves about 37 percent after one screening length.</p>",
   "other": {
-   "A": "<p>An exponential approaches zero continuously and has no finite cutoff. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>A half-value distance would be <i>λ<sub>D</sub>ln2</i>, not one Debye length. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>The bounded solution decays rather than grows away from the surface. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>An exponential approaches zero continuously and has no finite cutoff.</p>",
+   "C": "<p>The half-value distance solves <span class=\"fl-inline\">e^{-x/\\lambda_D}=1/2</span>, giving <span class=\"fl-inline\">x=\\lambda_D\\ln 2</span>.</p>",
+   "D": "<p>The bounded solution decays rather than grows away from the surface.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The derivative of the exponential at the surface combined with the normal-field jump gives this result.</p>",
+  "why": "<p>Differentiate <span class=\"fl-inline\">\\phi=\\phi_0e^{-x/\\lambda_D}</span> along the outward normal. At the planar boundary <span class=\"fl-inline\">E_x(0^+)=\\phi_0/\\lambda_D</span>. The field on the other side vanishes, so the displacement jump gives</p><span class=\"fl-display\">\\sigma=\\epsilon_0 E_x(0^+),\\qquad \\phi_0=\\frac{\\sigma\\lambda_D}{\\epsilon_0}.</span><p>If the model includes solvent polarization, replace <span class=\"fl-inline\">\\epsilon_0</span> with the uniform medium permittivity.</p>",
   "other": {
-   "A": "<p>Multiplying by permittivity does not produce potential units. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>This reverses both the permittivity and length factors and has wrong units. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>This has electric-field-gradient units rather than volts. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Multiplying by permittivity does not produce potential units.</p>",
+   "C": "<p>This reverses both the permittivity and length factors and has wrong units.</p>",
+   "D": "<p>This has electric-field-gradient units rather than volts.</p>"
   }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Higher ionic strength lowers the screening length, so other short-range attractions can dominate sooner.</p>",
+  "why": "<p>Adding salt supplies more mobile ions, shortening <span class=\"fl-inline\">\\lambda_D</span>. At fixed separation the screening factor <span class=\"fl-inline\">e^{-x/\\lambda_D}</span> then falls. Like-charged particles can approach closely enough for short-range attractions to bind them, depending on their surface properties.</p>",
   "other": {
-   "B": "<p>Salt concentration and temperature are separate parameters. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Screening does not require elimination of the underlying surface charge. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Screening reduces long-range influence rather than making it universally infinite. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>At fixed temperature and permittivity the screening length varies inversely with the square root of the ion density.</p>",
+   "C": "<p>Screening does not require elimination of the underlying surface charge.</p>",
+   "D": "<p>A larger ion population can screen the particle charge over a shorter distance. Stronger repulsion would usually hinder close encounters.</p>"
   }
  },
  "MCQ-26": {

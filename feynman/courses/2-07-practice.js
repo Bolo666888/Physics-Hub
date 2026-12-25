@@ -201,7 +201,8 @@ Feynman.add('2-07', 'practice', {
     "Electrons have greater mass.",
     "Positive ions have no electric charge.",
     "Gauss's law forbids ion motion."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -212,73 +213,80 @@ Feynman.add('2-07', 'practice', {
     "It is the Debye screening length.",
     "It is a quantum of a collective electron-density oscillation.",
     "It is a static equipotential curve."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>For positive electrostatic potential, which ion density is enhanced in a symmetric monovalent electrolyte?</p>",
+   "prompt": "<p>Where <span class=\"fl-inline\">\\phi&gt;0</span> relative to the neutral bulk, which ion population is enhanced at equilibrium in a dilute symmetric monovalent electrolyte?</p>",
    "choices": [
     "Both densities by the same factor.",
     "The positive-ion density.",
     "The negative-ion density.",
     "Neither density can change at equilibrium."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>What dimensionless quantity must be small for linear Debye screening?</p>",
+   "prompt": "<p>What dimensionless quantity must be small for linear Debye screening of singly charged ions?</p>",
    "choices": [
-    "<i>λ<sub>D</sub>/T</i>",
-    "<i>|eφ|/(k<sub>B</sub>T)</i>",
-    "<i>m<sub>e</sub>/(k<sub>B</sub>T)</i>",
-    "<i>n<sub>0</sub>e</i>"
-   ]
+    "<span class=\"fl-inline\">\\lambda_D/T</span>",
+    "<span class=\"fl-inline\">|e\\phi|/(k_BT)</span>",
+    "<span class=\"fl-inline\">m_e/(k_BT)</span>",
+    "<span class=\"fl-inline\">n_0e</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>In the linear symmetric-electrolyte model, how does Debye length depend on ion density?</p>",
+   "prompt": "<p>At fixed temperature and permittivity, how does the Debye length scale with the bulk density <span class=\"fl-inline\">n_0</span> of each ion species in a dilute symmetric monovalent electrolyte?</p>",
    "choices": [
-    "<i>λ<sub>D</sub> ∝ n<sub>0</sub><sup>1/2</sup></i>",
-    "<i>λ<sub>D</sub> ∝ n<sub>0</sub><sup>−1/2</sup></i>",
-    "<i>λ<sub>D</sub> ∝ n<sub>0</sub></i>",
+    "<span class=\"fl-inline\">\\lambda_D\\propto n_0^{1/2}</span>",
+    "<span class=\"fl-inline\">\\lambda_D\\propto n_0^{-1/2}</span>",
+    "<span class=\"fl-inline\">\\lambda_D\\propto n_0</span>",
     "It is independent of density."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>At fixed density, raising electrolyte temperature does what to the ideal Debye length?</p>",
+   "prompt": "<p>At fixed ion density and permittivity, what happens to the ideal Debye length as the absolute temperature <span class=\"fl-inline\">T</span> increases?</p>",
    "choices": [
     "It becomes imaginary.",
-    "It decreases as <i>1/T</i>.",
-    "It increases as <i>√(T)</i>.",
+    "It decreases as <span class=\"fl-inline\">1/T</span>.",
+    "It increases as <span class=\"fl-inline\">\\sqrt T</span>.",
     "It remains fixed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>For <i>φ=φ<sub>0</sub></i><span class=\"fl-inline\">e^{-x/\\lambda_D}</span>, what fraction remains at <i>x=λ<sub>D</sub></i>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\phi(x)=\\phi_0e^{-x/\\lambda_D}</span>, what fraction of the surface potential remains at <span class=\"fl-inline\">x=\\lambda_D</span>?</p>",
    "choices": [
     "Exactly zero.",
-    "<i>e<sup>−1</sup></i>",
-    "<i>1/2</i>",
-    "<i>e</i>"
-   ]
+    "<span class=\"fl-inline\">e^{-1}</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">e</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 10,
-   "prompt": "<p>Which relation connects planar surface charge and linearized surface potential?</p>",
+   "prompt": "<p>For a planar surface with zero field on the solid side, use the lesson's simplified linear electrolyte model with <span class=\"fl-inline\">\\epsilon=\\epsilon_0</span>. Which expression gives the potential relative to the distant bulk?</p>",
    "choices": [
-    "<i>φ<sub>0</sub>=σε<sub>0</sub>λ<sub>D</sub></i>",
-    "<i>φ<sub>0</sub>=σλ<sub>D</sub>/ε<sub>0</sub></i>",
-    "<i>φ<sub>0</sub>=ε<sub>0</sub>σ/λ<sub>D</sub></i>",
-    "<i>φ<sub>0</sub>=σ/(ε<sub>0</sub>λ<sub>D</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">\\phi_0=\\sigma\\epsilon_0\\lambda_D</span>",
+    "<span class=\"fl-inline\">\\phi_0=\\sigma\\lambda_D/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\phi_0=\\epsilon_0\\sigma/\\lambda_D</span>",
+    "<span class=\"fl-inline\">\\phi_0=\\sigma/(\\epsilon_0\\lambda_D)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
@@ -286,10 +294,11 @@ Feynman.add('2-07', 'practice', {
    "prompt": "<p>Why can added salt promote colloid aggregation in the screening model?</p>",
    "choices": [
     "It shortens the range of electrostatic repulsion, allowing closer encounters.",
-    "It makes the solvent temperature zero.",
-    "It always removes every surface charge chemically.",
-    "It makes the Coulomb force infinite at all distances."
-   ]
+    "It lengthens the screening distance by increasing the number of charge carriers.",
+    "Screening requires the surface charge on every particle to disappear.",
+    "It strengthens repulsion at all separations by increasing the ionic concentration."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
