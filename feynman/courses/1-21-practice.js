@@ -80,13 +80,14 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>For <i>x''+9x=20cos2t</i>, which is a valid particular-solution trial away from resonance?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\ddot x+9x=20\\cos2t</span>, which trial can produce a particular solution away from resonance?</p>",
    "choices": [
-    "<i>Ct<sup>2</sup></i>",
-    "<i>Ccos2t</i>",
-    "<i>Ccos3t</i>",
-    "A constant <i>C</i>"
-   ]
+    "<span class=\"fl-inline\">Ct^2</span>",
+    "<span class=\"fl-inline\">C\\cos2t</span>",
+    "<span class=\"fl-inline\">C\\cos3t</span>",
+    "A constant <span class=\"fl-inline\">C</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -207,7 +208,8 @@ Feynman.add('1-21', 'practice', {
     "Friction always vanishes near equilibrium.",
     "The leading nonconstant term of a smooth potential near a nondegenerate minimum is quadratic.",
     "All restoring forces are fundamental forces."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
@@ -278,13 +280,14 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>What curve does an ideal free oscillator trace in an <i>x</i>-versus-<i>v</i> phase plane?</p>",
+   "prompt": "<p>What curve does an undamped, unforced harmonic oscillator with nonzero amplitude trace in the <span class=\"fl-inline\">(x,v)</span> phase plane?</p>",
    "choices": [
     "A parabola",
     "A straight line",
     "An ellipse",
     "An outward spiral"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
@@ -322,24 +325,26 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>For the same motion, what is <i>v(0)</i>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">x(t)=A\\cos\\omega_0t+B\\sin\\omega_0t</span>, what is <span class=\"fl-inline\">v(0)</span>?</p>",
    "choices": [
-    "<i>-Aω<sub>0</sub></i>",
-    "<i>Bω<sub>0</sub></i>",
-    "<i>A/ω<sub>0</sub></i>",
-    "<i>A+B</i>"
-   ]
+    "<span class=\"fl-inline\">-A\\omega_0</span>",
+    "<span class=\"fl-inline\">B\\omega_0</span>",
+    "<span class=\"fl-inline\">A/\\omega_0</span>",
+    "<span class=\"fl-inline\">A+B</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
    "page": 10,
    "prompt": "<p>Which formula gives amplitude from initial conditions <i>x<sub>0</sub>,v<sub>0</sub></i>?</p>",
    "choices": [
-    "<i>C=x<sub>0</sub>+v<sub>0</sub></i>",
-    "<i>C=√(x<sub>0</sub><sup>2</sup>+v<sub>0</sub> <sup>2</sup>)</i>",
-    "<i>C=√(x<sub>0</sub><sup>2</sup>+(v<sub>0</sub>/ω<sub>0</sub>)<sup>2</sup>)</i>",
-    "<i>C=x<sub>0</sub>v<sub>0</sub>/ω<sub>0</sub></i>"
-   ]
+    "<span class=\"fl-inline\">C=x_0+v_0</span>",
+    "<span class=\"fl-inline\">C=\\sqrt{x_0^2+v_0^2}</span>",
+    "<span class=\"fl-inline\">C=\\sqrt{x_0^2+(v_0/\\omega_0)^2}</span>",
+    "<span class=\"fl-inline\">C=x_0v_0/\\omega_0</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -350,7 +355,8 @@ Feynman.add('1-21', 'practice', {
     "It ignores frequency.",
     "Tangent is never defined for oscillations.",
     "It may not distinguish quadrants with the same ratio."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
@@ -482,7 +488,8 @@ Feynman.add('1-21', 'practice', {
     "perpendicular to velocity in a phasor diagram.",
     "in phase with velocity.",
     "at zero frequency only."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
@@ -520,13 +527,14 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>For a multi-coordinate linear system, what is a normal mode?</p>",
+   "prompt": "<p>In a stable, undamped system of coupled linear oscillators, what is a normal mode?</p>",
    "choices": [
     "A special motion pattern that oscillates with one natural frequency",
     "Any motion with constant velocity",
     "A nonlinear correction at large amplitude",
     "A unit conversion between hertz and radians per second"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-49",

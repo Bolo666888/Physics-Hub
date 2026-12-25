@@ -72,7 +72,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>A constant-coefficient linear system driven at angular frequency <i>2</i> has a same-frequency particular response when that trial is not homogeneous.</p><p><b>Diagnostic connection:</b> Trial functions should be closed under the derivatives in the operator and should match the drive's functional form without duplicating a homogeneous solution.</p>",
+  "why": "<p>A cosine at the driving frequency returns to the same shape after two derivatives. Try <span class=\"fl-inline\">x_p=C\\cos2t</span> and substitute it into the left side.</p><span class=\"fl-display\">\\ddot x_p+9x_p=(9-4)C\\cos2t.</span><p>Matching the applied term requires <span class=\"fl-inline\">5C=20</span>, so <span class=\"fl-inline\">C=4</span>. A cosine at frequency <span class=\"fl-inline\">3</span> would be annihilated by the operator and could add only free motion.</p>",
   "other": {
    "A": "<p>A quadratic trial does not match the sinusoidal forcing and would generate an unwanted polynomial contribution through <i>9x</i>.</p>",
    "C": "<p><i>cos3t</i> solves the homogeneous equation, so applying the operator gives zero rather than the required drive.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-19": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The first derivative vanishes at equilibrium, and a positive second derivative gives the leading quadratic potential and linear force.</p><p><b>Diagnostic connection:</b> The effective stiffness is the curvature <i>U''(x<sub>0</sub>)</i>. Measuring amplitude-dependent residuals tests when neglected higher derivatives matter.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">q=x-x_0</span>. At a smooth minimum with <span class=\"fl-inline\">U''(x_0)&gt;0</span>, the linear term in the potential vanishes and the first nonconstant term is quadratic.</p><span class=\"fl-display\">U(x)\\approx U(x_0)+\\tfrac12U''(x_0)q^2.</span><p>The leading force is <span class=\"fl-inline\">-U''(x_0)q</span>, so the curvature acts as a spring stiffness. A flat minimum such as <span class=\"fl-inline\">U\\propto q^4</span> is an exception. A period that changes with amplitude can reveal higher-order terms.</p>",
   "other": {
    "A": "<p>A smooth potential is only approximately quadratic near a suitable minimum; higher terms matter farther away.</p>",
    "B": "<p>Damping can remain present near equilibrium and is not the reason for a linear restoring term.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Eliminating phase gives <i>(x/C)<sup>2</sup>+[v/(ω<sub>0</sub>C)]<sup>2</sup>=1</i>, the equation of an ellipse.</p><p><b>Diagnostic connection:</b> Each ellipse is an energy contour. Ideal damping would make the state spiral inward, while a sustained input can balance loss or enlarge the orbit.</p>",
+  "why": "<p>For a nonzero amplitude <span class=\"fl-inline\">C</span>, write <span class=\"fl-inline\">x=C\\cos\\theta</span> and <span class=\"fl-inline\">v=-\\omega_0C\\sin\\theta</span>. Divide by the corresponding amplitudes, square and add.</p><span class=\"fl-display\">\\left(\\frac{x}{C}\\right)^2+\\left(\\frac{v}{\\omega_0C}\\right)^2=1.</span><p>Each ellipse is a curve of constant energy. Weak damping would make the trajectory spiral inward, while a suitably timed drive can replace the lost energy.</p>",
   "other": {
    "A": "<p>A parabola does not represent the quadratic sum of normalized position and velocity fixed by oscillator energy.</p>",
    "B": "<p>Position and velocity are not linearly proportional throughout a cycle; one vanishes when the other is extremal.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-30": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Differentiation gives <i>v=-Aω<sub>0</sub>sinω<sub>0</sub>t+Bω<sub>0</sub>cosω<sub>0</sub>t</i>, hence <i>v(0)=Bω<sub>0</sub></i>.</p><p><b>Diagnostic connection:</b> Dimensional checks distinguish coefficients quickly: both <i>A</i> and <i>B</i> are lengths, so a time derivative must supply an angular-frequency factor.</p>",
+  "why": "<p>The cosine term starts with zero slope. Differentiating the sine term brings down the angular frequency, giving</p><span class=\"fl-display\">v(t)=-A\\omega_0\\sin\\omega_0t+B\\omega_0\\cos\\omega_0t.</span><p>At <span class=\"fl-inline\">t=0</span> only <span class=\"fl-inline\">B\\omega_0</span> remains. Both <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span> are lengths, so multiplication by frequency gives the correct velocity units.</p>",
   "other": {
    "A": "<p>The cosine derivative term contains a sine that vanishes at <i>t=0</i>, so <i>A</i> contributes no initial velocity.</p>",
    "C": "<p><i>A/ω<sub>0</sub></i> has displacement-time units, not velocity units.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Dividing <i>v<sub>0</sub></i> by <i>ω<sub>0</sub></i> converts it to a length; the two perpendicular coefficient components then combine quadratically.</p><p><b>Diagnostic connection:</b> The formula is also an energy statement. Multiplying its square by <i>k/2</i> reproduces initial spring plus kinetic energy.</p>",
+  "why": "<p>For the convention <span class=\"fl-inline\">x=C\\cos(\\omega_0t-\\phi)</span>, the initial conditions give <span class=\"fl-inline\">C\\cos\\phi=x_0</span> and <span class=\"fl-inline\">C\\sin\\phi=v_0/\\omega_0</span>. Squaring and adding eliminates the unknown phase.</p><span class=\"fl-display\">C=\\sqrt{x_0^2+(v_0/\\omega_0)^2}.</span><p>Both contributions under the root have units of length squared. Multiplying <span class=\"fl-inline\">C^2</span> by <span class=\"fl-inline\">k/2</span> recovers the initial spring plus kinetic energy since <span class=\"fl-inline\">k=m\\omega_0^2</span>.</p>",
   "other": {
    "A": "<p>Initial position and velocity have different units and cannot be added.</p>",
    "B": "<p>Squaring does not repair the unit mismatch between displacement and velocity.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-32": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The signs of both sine and cosine coefficients are needed to distinguish opposite quadrants with equal tangent.</p><p><b>Diagnostic connection:</b> Use a two-argument arctangent or inspect both coefficient signs. Keeping sine-cosine form is often the safest way to avoid phase-convention errors.</p>",
+  "why": "<p>For <span class=\"fl-inline\">x=C\\cos(\\omega_0t-\\phi)</span>, the pair <span class=\"fl-inline\">(x_0,v_0/\\omega_0)</span> fixes the phase. The pairs <span class=\"fl-inline\">(1,1)</span> and <span class=\"fl-inline\">(-1,-1)</span> have the same ratio, yet their phases differ by <span class=\"fl-inline\">\\pi</span>. With nonzero amplitude use</p><span class=\"fl-display\">\\phi=\\operatorname{atan2}(v_0/\\omega_0,x_0).</span><p>This keeps both signs and also works for <span class=\"fl-inline\">x_0=0</span>. With zero amplitude the phase has no physical meaning.</p>",
   "other": {
    "A": "<p>Phase is dimensionless, while the amplitude coefficients carry length units.</p>",
    "B": "<p>Frequency sets phase evolution, but the initial quadrant problem exists even when frequency is known exactly.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-44": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The in-phase product contains a positive <i>cos<sup>2</sup></i> term with nonzero positive average.</p><p><b>Diagnostic connection:</b> Power depends on force-velocity phase, not displacement amplitude alone. In a damped steady state, supplied average power balances dissipated average power.</p>",
+  "why": "<p>Let the velocity lag a force <span class=\"fl-inline\">F_0\\cos\\omega t</span> by <span class=\"fl-inline\">\\delta</span>. The power is the product of force and velocity. Its double-frequency part averages to zero, leaving</p><span class=\"fl-display\">\\langle P\\rangle=\\tfrac12 F_0V\\cos\\delta.</span><p>A positive projection of the force along the velocity phasor gives positive average input. In a damped steady state this input replaces the losses.</p>",
   "other": {
    "A": "<p>A force opposite displacement is related to stiffness and can exchange stored energy without necessarily supplying positive average power.</p>",
    "B": "<p>A force in quadrature with velocity has an average product of zero over a cycle.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-48": {
   "answer": "A",
   "page": 16,
-  "why": "<p>In a normal mode, all coordinates follow a fixed relative pattern with a single natural angular frequency.</p><p><b>Diagnostic connection:</b> General small motion is a superposition of modes. A drive couples strongly only when both its frequency and spatial force pattern overlap a mode.</p>",
+  "why": "<p>A normal mode of a stable undamped system has a fixed relative displacement pattern. For example, two equal carts with identical outer springs can move together, <span class=\"fl-inline\">x_1=x_2</span>, at <span class=\"fl-inline\">\\sqrt{k/m}</span>. The middle spring then stays unstretched. General motion can combine modes, and a drive near one mode's frequency must also project onto its pattern to excite it directly.</p>",
   "other": {
    "B": "<p>Constant-velocity motion is not an oscillatory normal mode of a stable coupled system, except special zero-frequency symmetries.</p>",
    "C": "<p>Normal modes belong to the linearized system rather than being large-amplitude corrections.</p>",
