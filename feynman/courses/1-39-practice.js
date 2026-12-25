@@ -632,13 +632,15 @@ Feynman.add('1-39', 'practice', {
    "id": "FRQ-05",
    "page": 17,
    "title": "Radiation pressure derivation",
-   "prompt": "<p>A cavity contains isotropic electromagnetic radiation of total energy <i>U</i>.</p><p><b>(a) (3 points)</b> Use the general pressure formula to derive <i>PV=U/3</i>.</p><p><b>(b) (3 points)</b> Find <i>γ</i> in <i>PV=(γ-1)U</i>.</p><p><b>(c) (3 points)</b> Find the pressure factor for compression to one tenth the volume.</p><p><b>(d) (3 points)</b> Contrast this cavity with a normally incident absorbed beam.</p>"
+   "prompt": "<p>A cavity contains isotropic electromagnetic radiation of total energy <i>U</i>.</p><p><b>(a) (3 points)</b> Use the general pressure formula to derive <i>PV=U/3</i>.</p><p><b>(b) (3 points)</b> Find <i>γ</i> in <i>PV=(γ-1)U</i>.</p><p><b>(c) (3 points)</b> Find the pressure factor for reversible adiabatic compression to one tenth the initial volume.</p><p><b>(d) (3 points)</b> Contrast this cavity with a normally incident absorbed beam.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Mixed pressure support",
-   "prompt": "<p>A model star region contains monatomic ideal gas pressure <i>P<sub>g</sub></i> and radiation pressure <i>P<sub>r</sub></i>.</p><p><b>(a) (3 points)</b> Write total pressure and each component in terms of suitable energy densities.</p><p><b>(b) (3 points)</b> If <i>P<sub>g</sub>=P<sub>r</sub></i>, compare material and radiation energy densities.</p><p><b>(c) (3 points)</b> Predict which component grows faster under separate adiabatic compression.</p><p><b>(d) (3 points)</b> State two reasons the components may not compress independently in a real star.</p>"
+   "prompt": "<p>A model star region contains monatomic ideal gas pressure <i>P<sub>g</sub></i> and radiation pressure <i>P<sub>r</sub></i>.</p><p><b>(a) (3 points)</b> Write total pressure and each component in terms of suitable energy densities.</p><p><b>(b) (3 points)</b> If <i>P<sub>g</sub>=P<sub>r</sub></i>, compare material and radiation energy densities.</p><p><b>(c) (3 points)</b> Predict which component grows faster under separate adiabatic compression.</p><p><b>(d) (3 points)</b> State two reasons the components may not compress independently in a real star.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
