@@ -614,19 +614,22 @@ Feynman.add('2-07', 'practice', {
    "id": "FRQ-11",
    "page": 18,
    "title": "Poisson-Boltzmann construction",
-   "prompt": "<p><b>(a) (3 points)</b> Write equilibrium densities for positive and negative monovalent ions in potential <i>φ</i>.</p><p><b>(b) (3 points)</b> Form the net charge density and combine it with Poisson's equation.</p><p><b>(c) (3 points)</b> Linearize for small electrostatic energy compared with thermal energy.</p><p><b>(d) (3 points)</b> Interpret the sign of the induced charge for positive potential.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write equilibrium densities for positive and negative monovalent ions in potential <i>φ</i>.</p><p><b>(b) (3 points)</b> Form the net charge density and combine it with Poisson's equation.</p><p><b>(c) (3 points)</b> Linearize for small electrostatic energy compared with thermal energy.</p><p><b>(d) (3 points)</b> Interpret the sign of the induced charge for positive potential.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 18,
    "title": "Debye-length calculation and audit",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the Debye length from the coefficient in the linear screening equation.</p><p><b>(b) (3 points)</b> Show how it scales with temperature and density.</p><p><b>(c) (3 points)</b> At fixed temperature, find the length ratio when density increases by <i>100</i>.</p><p><b>(d) (3 points)</b> Give two reasons the ideal numerical prediction may fail in a concentrated real electrolyte.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive the Debye length from the coefficient in the linear screening equation.</p><p><b>(b) (3 points)</b> Show how it scales with temperature and density.</p><p><b>(c) (3 points)</b> At fixed temperature, find the length ratio when density increases by <i>100</i>.</p><p><b>(d) (3 points)</b> Give two reasons the ideal numerical prediction may fail in a concentrated real electrolyte.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 19,
    "title": "Charged planar surface in an electrolyte",
-   "prompt": "<p><b>(a) (3 points)</b> Select the bounded solution of the linear screening equation in the half-space.</p><p><b>(b) (3 points)</b> Use the field-potential relation and surface boundary condition to find <i>φ<sub>0</sub></i> in terms of <i>σ</i>.</p><p><b>(c) (3 points)</b> Calculate the potential ratio at <i>x=2λ<sub>D</sub></i>.</p><p><b>(d) (3 points)</b> Check the small-potential approximation at room temperature in terms of <i>eφ<sub>0</sub>/(k<sub>B</sub>T)</i>.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Select the bounded solution of the linear screening equation in the half-space.</p><p><b>(b) (3 points)</b> Use the field-potential relation and surface boundary condition to find <i>φ<sub>0</sub></i> in terms of <i>σ</i>.</p><p><b>(c) (3 points)</b> Calculate the potential ratio at <i>x=2λ<sub>D</sub></i>.</p><p><b>(d) (3 points)</b> Check the small-potential approximation at room temperature in terms of <i>eφ<sub>0</sub>/(k<sub>B</sub>T)</i>.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
