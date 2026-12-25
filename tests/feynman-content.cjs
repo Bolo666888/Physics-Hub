@@ -26,8 +26,15 @@ function inspect(value, where) {
   if (typeof value !== 'string') return;
   assert(!value.includes('\u0000') && !value.includes('\ufffd'), where);
   for (const [, url] of value.matchAll(/<img [^>]*src="([^"]+)"/g)) {
-    assert.match(url, /^feynman\/figures\/[\w-]+\.webp$/, where);
+    assert.match(url, /^feynman\/figures\/[\w-]+\.(webp|svg)$/, where);
     assert(fs.statSync(url).size > 0, where);
+    if (url.endsWith('.svg')) {
+      const svg = fs.readFileSync(url, 'utf8');
+      assert.match(svg, /<svg\b[^>]*viewBox="0 0 \d+ \d+"/, url);
+      assert.match(svg, /<title\b[^>]*>[^<]+<\/title>/, url);
+      assert.match(svg, /<desc\b[^>]*>[^<]+<\/desc>/, url);
+      assert.doesNotMatch(svg, /NaN|undefined|Infinity|<script|<image|(?:xlink:)?href=/, url);
+    }
     figures.add(url);
   }
   assert.doesNotMatch(value, /data-pending|fl-source-math|tmp\/pics\//, where);
