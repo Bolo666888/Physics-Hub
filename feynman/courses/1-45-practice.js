@@ -660,7 +660,7 @@ Feynman.add('1-45', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Coexistence isotherm",
-   "prompt": "<p>Consider a pure fluid between its triple and critical temperatures.</p><p><b>(a) (3 points)</b> Sketch a pressure–volume isotherm and label the liquid, liquid–vapor coexistence and vapor regions.</p><p><b>(b) (3 points)</b> Explain what changes along the flat segment.</p><p><b>(c) (3 points)</b> Describe how a nearby isotherm and two adiabats create the narrow phase-change Carnot cycle.</p><p><b>(d) (3 points)</b> State two assumptions needed to observe the equilibrium plateau.</p>",
+   "prompt": "<p>Consider a pure fluid between its triple and critical temperatures.</p><p><b>(a) (3 points)</b> Sketch a pressure–volume isotherm and label the liquid, liquid–vapor coexistence and vapor regions.</p><p><b>(b) (3 points)</b> Explain what changes along the flat segment.</p><p><b>(c) (3 points)</b> Describe how a nearby isotherm and two adiabats create the narrow phase-change Carnot cycle.</p><p><b>(d) (3 points)</b> State two assumptions needed to observe the equilibrium plateau and explain how violating one could alter the observation.</p>",
    "section": "3"
   },
   {
@@ -681,13 +681,15 @@ Feynman.add('1-45', 'practice', {
    "id": "FRQ-12",
    "page": 16,
    "title": "Melting curve of ice",
-   "prompt": "<p><b>(a) (3 points)</b> Write Clapeyron for melting in the solid-to-liquid direction.</p><p><b>(b) (3 points)</b> Using <i>L=6.01 kJ mol<sup>−1</sup></i>, <i>T=273 K</i>, and <i>V<sub>L</sub>-V<sub>S</sub>=-1.60 cm<sup>3</sup> mol<sup>−1</sup></i>, find <i>dP/dT</i>.</p><p><b>(c) (3 points)</b> Invert to express <i>dT/dP</i> in <i>K MPa<sup>−1</sup></i>.</p><p><b>(d) (3 points)</b> Explain the physical sign and why the calculation should not be extrapolated indefinitely.</p>"
+   "prompt": "<p>Ice melts near <span class=\"fl-inline\">273\\,\\mathrm K</span> with <span class=\"fl-inline\">L_f=6.01\\,\\mathrm{kJ/mol}</span> and <span class=\"fl-inline\">V_L-V_S=-1.60\\,\\mathrm{cm^3/mol}</span>.</p><p><b>(a) (3 points)</b> Write the Clapeyron equation in the solid-to-liquid direction.</p><p><b>(b) (3 points)</b> Calculate <span class=\"fl-inline\">dP/dT</span> at this point.</p><p><b>(c) (3 points)</b> Invert to express <span class=\"fl-inline\">dT/dP</span> in <span class=\"fl-inline\">\\mathrm{K/MPa}</span>.</p><p><b>(d) (3 points)</b> Explain the physical sign and why the calculation cannot be extrapolated indefinitely.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Inferring latent heat from phase-boundary data",
-   "prompt": "<p><b>(a) (3 points)</b> Rearrange Clapeyron to solve for <i>L</i>.</p><p><b>(b) (3 points)</b> At <i>T=420 K</i>, <i>dP/dT=7.50×10<sup>4</sup> Pa K<sup>−1</sup></i>, and <i>Δ V=1.20×10<sup>−4</sup> m<sup>3</sup> mol<sup>−1</sup></i>. Calculate <i>L</i>.</p><p><b>(c) (3 points)</b> If the slope has 3 percent uncertainty and volume difference 4 percent uncertainty, estimate the combined fractional uncertainty assuming independence and negligible temperature uncertainty.</p><p><b>(d) (3 points)</b> Name two systematic effects a real measurement should control.</p>"
+   "prompt": "<p>At <span class=\"fl-inline\">T=420\\,\\mathrm K</span>, a measured coexistence curve has <span class=\"fl-inline\">dP/dT=7.50\\times10^4\\,\\mathrm{Pa/K}</span> and <span class=\"fl-inline\">\\Delta V=1.20\\times10^{-4}\\,\\mathrm{m^3/mol}</span>.</p><p><b>(a) (3 points)</b> Rearrange Clapeyron to solve for molar latent heat <span class=\"fl-inline\">L</span>.</p><p><b>(b) (3 points)</b> Evaluate <span class=\"fl-inline\">L</span> for these data.</p><p><b>(c) (3 points)</b> Treat the slope and volume difference as independent with relative standard uncertainties <span class=\"fl-inline\">3\\%</span> and <span class=\"fl-inline\">4\\%</span>. Neglect temperature uncertainty. Find the relative and absolute uncertainty of <span class=\"fl-inline\">L</span>.</p><p><b>(d) (3 points)</b> Give two systematic effects and how to control them.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-14",
