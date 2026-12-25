@@ -222,7 +222,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Tangential electric field is continuous across the boundary, and the long faces carry little bound charge.</p>",
+  "why": "<p>Along the long faces the field is tangential. A narrow rectangular electrostatic loop straddling a face gives <span class=\"fl-inline\">E_{\\parallel,\\rm cav}=E_\\parallel</span>. The polarization charge at the distant ends makes a negligible contribution in the long-cavity limit.</p>",
   "other": {
    "A": "<p>That is the spherical Lorentz-cavity result.</p>",
    "B": "<p>Removing dielectric does not force the cavity field to vanish.</p>",
@@ -232,7 +232,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-24": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Continuity of normal <i>D</i> across the cavity produces the full polarization correction.</p>",
+  "why": "<p>In a thin planar vacuum gap, the normal component of <span class=\"fl-inline\">\\mathbf D</span> is continuous when there is no free surface charge. For the common field and polarization direction this gives</p><span class=\"fl-display\">\\epsilon_0 E_{\\rm cav}=\\epsilon_0 E+P.</span><p>Dividing through by <span class=\"fl-inline\">\\epsilon_0</span> gives the positive correction <span class=\"fl-inline\">P/\\epsilon_0</span> away from the edges.</p>",
   "other": {
    "A": "<p>This omits the macroscopic field and uses a spherical coefficient.</p>",
    "C": "<p>The sign is opposite for the stated aligned cavity construction.</p>",
@@ -242,7 +242,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Removing a uniformly polarized spherical plug removes its internal field <i>-</i> <b><i>P</i></b> <i>/(3ε<sub>0</sub>)</i>.</p>",
+  "why": "<p>A uniformly polarized sphere contributes a field <span class=\"fl-inline\">-\\mathbf P/(3\\epsilon_0)</span> inside itself. In the Lorentz construction the polarization outside the sphere stays fixed, so remove the sphere's contribution from the macroscopic field.</p><span class=\"fl-display\">\\mathbf E_{\\rm cav}=\\mathbf E-\\mathbf E_{\\rm sphere}</span><span class=\"fl-display\">=\\mathbf E+\\frac{\\mathbf P}{3\\epsilon_0}.</span><p>The sign changes because the polarized material inside the sphere has been removed.</p>",
   "other": {
    "A": "<p>That coefficient describes an extreme flat cavity, not a sphere.</p>",
    "B": "<p>The original macroscopic field must remain in the superposition.</p>",
@@ -252,7 +252,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Different shapes expose different distributions of polarization charge and hence different depolarization fields.</p>",
+  "why": "<p>At a cavity wall the bound surface charge is <span class=\"fl-inline\">\\sigma_b=\\mathbf P\\cdot\\hat{\\mathbf n}</span>, with the normal pointing out of the dielectric into the void. A wall parallel to <span class=\"fl-inline\">\\mathbf P</span> carries no charge. One perpendicular to it carries a density of magnitude <span class=\"fl-inline\">P</span>. Changing the shape rearranges the sources of the field.</p>",
   "other": {
    "B": "<p>The law is unchanged; the boundary geometry and charge distribution change.</p>",
    "C": "<p>Vacuum permittivity is a constant.</p>",
@@ -262,7 +262,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-27": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Electrostatic geometry partitions the polarization correction among the three principal axes.</p>",
+  "why": "<p>For a uniformly polarized ellipsoid the depolarizing field along principal axis <span class=\"fl-inline\">i</span> is <span class=\"fl-inline\">-g_iP_i/\\epsilon_0</span>. The trace of the depolarization tensor is fixed by Poisson's equation.</p><span class=\"fl-display\">g_1+g_2+g_3=1.</span><p>A sphere shares this sum equally. A very flat disk puts nearly the entire sum in the direction normal to its faces. Removing the ellipsoid reverses the field contribution.</p>",
   "other": {
    "A": "<p>They are geometrical factors.</p>",
    "B": "<p>That would contradict the known spherical and extreme-shape limits.</p>",
@@ -272,7 +272,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-28": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The construction relies on uniform polarization and the cancellation of detailed neighbors by symmetry.</p>",
+  "why": "<p>The Lorentz sphere separates the distant continuum from discrete neighbors near one molecule. The distant contribution is <span class=\"fl-inline\">\\mathbf E+\\mathbf P/(3\\epsilon_0)</span>. Using this as the whole local field requires the additional neighbor contribution to vanish on average by symmetry. Nearby interfaces or anisotropic arrangements can spoil that cancellation.</p>",
   "other": {
    "A": "<p>It is primarily an averaging construction for molecular response.</p>",
    "B": "<p>Discrete crystal neighbors can give non-spherical local contributions.</p>",
@@ -282,7 +282,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-29": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Every correction is proportional to polarization, so the distinctions vanish in the unpolarized limit.</p>",
+  "why": "<p>The three ideal constructions give a common expression along the polarization axis,</p><span class=\"fl-display\">E_{\\rm cav}=E+gP/\\epsilon_0,\\qquad g=0,\\ \\tfrac13,\\ 1.</span><p>All three factors are finite. As <span class=\"fl-inline\">P</span> vanishes the correction disappears for every shape, leaving whatever macroscopic field is present.</p>",
   "other": {
    "A": "<p>The cavity formulas remain finite as polarization disappears.</p>",
    "B": "<p>The applied macroscopic field remains.</p>",

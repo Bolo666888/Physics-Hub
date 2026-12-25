@@ -267,35 +267,38 @@ Feynman.add('2-11', 'practice', {
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>What field is found in a long narrow cavity whose long direction is parallel to a uniform macroscopic field?</p>",
+   "prompt": "<p>In an isotropic dielectric, consider a long narrow vacuum cavity parallel to a uniform macroscopic field <span class=\"fl-inline\">E</span>. What is the limiting field far from its ends?</p>",
    "choices": [
     "<i>E+P/(3ε<sub>0</sub>)</i>",
     "Zero for every dielectric.",
     "The tangential macroscopic field <i>E</i>.",
     "<i>E+P/ε<sub>0</sub></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>What field occurs in a thin cavity whose broad faces are normal to <b><i>P</i></b>, assuming no free surface charge?</p>",
+   "prompt": "<p>A thin vacuum gap has broad faces perpendicular to the parallel vectors <span class=\"fl-inline\">\\mathbf P</span> and <span class=\"fl-inline\">\\mathbf E</span> in the surrounding dielectric. With no free charge on the faces, what is the field in the gap far from its edges?</p>",
    "choices": [
-    "<i>P/(3ε<sub>0</sub>)</i> only",
-    "<i>E+P/ε<sub>0</sub></i>",
-    "<i>E-P/ε<sub>0</sub></i>",
-    "<i>E</i>"
-   ]
+    "<span class=\"fl-inline\">P/(3\\epsilon_0)</span> only",
+    "<span class=\"fl-inline\">E+P/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">E-P/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">E</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
    "page": 11,
    "prompt": "<p>What is the Lorentz spherical-cavity field in an isotropic uniformly polarized dielectric?</p>",
    "choices": [
-    "<b><i>E</i></b> <i>+</i> <b><i>P</i></b> <i>/ε<sub>0</sub></i>",
-    "<b><i>P</i></b> <i>/(3ε<sub>0</sub>)</i> only",
-    "<b><i>E</i></b> <i>+</i> <b><i>P</i></b> <i>/(3ε<sub>0</sub>)</i>",
-    "<b><i>E</i></b> <i>-</i> <b><i>P</i></b> <i>/(3ε<sub>0</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf E+\\mathbf P/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\mathbf P/(3\\epsilon_0)</span> only",
+    "<span class=\"fl-inline\">\\mathbf E+\\mathbf P/(3\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">\\mathbf E-\\mathbf P/(3\\epsilon_0)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -306,18 +309,20 @@ Feynman.add('2-11', 'practice', {
     "Gauss's law changes from one shape to another.",
     "Vacuum permittivity depends on cavity geometry.",
     "Electric potential is undefined inside a cavity."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>For an ellipsoidal cavity, what is true of the three principal depolarization factors?</p>",
+   "prompt": "<p>In the uniformly polarized continuum construction for an ellipsoidal cavity, what is true of the three dimensionless principal depolarization factors in SI units?</p>",
    "choices": [
     "They depend only on dielectric temperature.",
     "Their sum is always zero.",
     "They depend on shape and sum to one.",
     "Each is always one third for every ellipsoid."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -328,7 +333,8 @@ Feynman.add('2-11', 'practice', {
     "At every atomic site in every crystal.",
     "Only when polarization is infinite.",
     "In an isotropic material whose near surroundings average to spherical symmetry, away from boundaries."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -339,7 +345,8 @@ Feynman.add('2-11', 'practice', {
     "All tend to zero regardless of <i>E</i>.",
     "All tend to the macroscopic field <i>E</i>.",
     "Only the spherical field tends to <i>E</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
