@@ -604,37 +604,43 @@ Feynman.add('2-41', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Planar viscosity experiment",
-   "prompt": "<p>A Newtonian liquid lies between stationary and moving parallel plates.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>A Newtonian liquid fills a thin gap of height <span class=\"fl-inline\">h</span> between large parallel plates. The lower plate is fixed and the upper plate moves at constant speed <span class=\"fl-inline\">U</span> in <span class=\"fl-inline\">+x</span>. Assume steady parallel flow with no pressure gradient or body force.</p><p><b>(a) (3 points)</b> Write the momentum equation and wall velocities.</p><p><b>(b) (3 points)</b> Solve for the profile and shear stress.</p><p><b>(c) (3 points)</b> Find the horizontal force needed to maintain speed over area <span class=\"fl-inline\">A</span> and infer the viscosity.</p><p><b>(d) (3 points)</b> What if both plates translate at the same speed?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Rate tensor and rotation",
-   "prompt": "<p>A linear velocity field combines shear with rigid rotation.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>An incompressible flow has <span class=\"fl-inline\">v_x=(s-\\Omega)y</span>, <span class=\"fl-inline\">v_y=\\Omega x</span> and <span class=\"fl-inline\">v_z=0</span>. It combines simple shear of rate <span class=\"fl-inline\">s</span> with rigid rotation.</p><p><b>(a) (3 points)</b> Form the velocity gradient <span class=\"fl-inline\">A_{ij}=\\partial_j v_i</span> and split it into symmetric and antisymmetric parts.</p><p><b>(b) (3 points)</b> Compute the Newtonian viscous stress.</p><p><b>(c) (3 points)</b> Find the local heating rate per volume.</p><p><b>(d) (3 points)</b> Change <span class=\"fl-inline\">\\Omega</span> while holding <span class=\"fl-inline\">s</span> fixed. What changes?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Viscosity units",
-   "prompt": "<p>A measured shear stress and shear rate are supplied for a liquid of known density.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>At one temperature a Newtonian liquid of density <span class=\"fl-inline\">800\\,\\mathrm{kg/m^3}</span> develops shear stress <span class=\"fl-inline\">0.60\\,\\mathrm{Pa}</span> at shear rate <span class=\"fl-inline\">30\\,\\mathrm{s^{-1}}</span>.</p><p><b>(a) (3 points)</b> Define dynamic and kinematic viscosity.</p><p><b>(b) (3 points)</b> Calculate both values.</p><p><b>(c) (3 points)</b> Check their SI units.</p><p><b>(d) (3 points)</b> Explain what should be measured again if the temperature changes.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Viscous-force derivation",
-   "prompt": "<p>An incompressible Newtonian fluid has constant viscosity.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>An incompressible Newtonian fluid has constant dynamic viscosity <span class=\"fl-inline\">\\eta</span>. Use <span class=\"fl-inline\">D_{ij}=(\\partial_j v_i+\\partial_i v_j)/2</span>.</p><p><b>(a) (3 points)</b> Write its viscous stress and resulting force per volume.</p><p><b>(b) (3 points)</b> Expand the derivatives in components.</p><p><b>(c) (3 points)</b> Impose incompressibility and check units.</p><p><b>(d) (3 points)</b> For a compressible fluid, what stress contribution can appear even in uniform dilation?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Poiseuille velocity",
-   "prompt": "<p>Steady fully developed flow passes through a straight circular pipe.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>A Newtonian liquid flows steadily down a straight horizontal circular pipe of radius <span class=\"fl-inline\">R</span> and length <span class=\"fl-inline\">L</span>. The pressure drop <span class=\"fl-inline\">\\Delta p=p_{\\rm in}-p_{\\rm out}</span> is positive. Assume fully developed laminar flow <span class=\"fl-inline\">v_z=u(r)</span>.</p><p><b>(a) (3 points)</b> Write the reduced axial equation and boundary conditions.</p><p><b>(b) (3 points)</b> Integrate once and use regularity at the axis.</p><p><b>(c) (3 points)</b> Obtain the no-slip profile.</p><p><b>(d) (3 points)</b> Replace no slip by <span class=\"fl-inline\">u(R)=-b u'(R)</span> for slip length <span class=\"fl-inline\">b&gt;0</span>. How does the rate change?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Poiseuille flow rate",
-   "prompt": "<p>Use the pipe profile to compute volume flow.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>A circular pipe carries laminar flow <span class=\"fl-inline\">u(r)=\\Delta p(R^2-r^2)/(4\\eta L)</span>, where <span class=\"fl-inline\">\\Delta p</span> is the pressure drop over length <span class=\"fl-inline\">L</span>.</p><p><b>(a) (3 points)</b> Set up the volume rate as an integral over rings.</p><p><b>(b) (3 points)</b> Evaluate it.</p><p><b>(c) (3 points)</b> Compare mean and peak speed and explain the radius dependence.</p><p><b>(d) (3 points)</b> At fixed rate, length and viscosity, how must pressure drop change if the radius is halved and the flow stays laminar?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
