@@ -382,7 +382,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-39": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Equal opposing probability currents give zero net flow.</p><p><b>Diagnostic reasoning.</b> Detailed balance equates currents, not probabilities or bare rates separately. For fluctuations, keep the signed entropy difference in the exponential and separate rare possibility from typical behavior. Estimate the exponent in units of <i>k</i>; macroscopic values reveal why reverse histories disappear from observation. A negative fluctuation exponent suppresses probability without changing the mechanical possibility of the reversed history.</p>",
+  "why": "<p>Multiply the conditional transition rate by the probability that its starting state is occupied. Detailed balance requires pairwise equality of the two probability currents,</p><span class=\"fl-display\">p_iw_{i\\to j}=p_jw_{j\\to i}.</span><p>For example, if <span class=\"fl-inline\">p_i=2p_j</span>, the forward conditional rate must be half the reverse one. Equal currents need not mean equal conditional rates.</p>",
   "other": {
    "A": "<p>States with different energy can have different equilibrium probabilities.</p>",
    "B": "<p>Equilibrium transitions may be frequent.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-40": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Fuel consumption can bias transitions while exporting entropy.</p><p><b>Diagnostic reasoning.</b> Identify fuel, gradients, time-dependent driving, or feedback as the resource that breaks detailed balance. For fluctuations, keep the signed entropy difference in the exponential and separate rare possibility from typical behavior. Estimate the exponent in units of <i>k</i>; macroscopic values reveal why reverse histories disappear from observation. A negative fluctuation exponent suppresses probability without changing the mechanical possibility of the reversed history.</p>",
+  "why": "<p>A maintained chemical free-energy drop can bias a cycle of transitions. If one fuel molecule is consumed per step, its free-energy decrease must cover the load work and the losses. Once the reactants and products reach chemical equilibrium, the fuel no longer supplies a sustained bias.</p>",
   "other": {
    "A": "<p>Spatial asymmetry without driving still satisfies equilibrium detailed balance.</p>",
    "C": "<p>Isolation provides no sustained thermal or chemical resource.</p>",
@@ -402,17 +402,17 @@ Feynman.add('1-46', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The rate ratio is <span class=\"fl-inline\">e^{\\Delta S_{\\rm res}/k}</span><i>=e<sup>3</sup></i>.</p><p><b>Diagnostic reasoning.</b> Positive entropy production makes a direction more probable, not absolutely mandatory. For Brownian motors, identify the maintained thermal, chemical, temporal, or informational resource that breaks detailed balance. Turn off the external resource in the model and require recovery of equilibrium detailed balance. Steady molecular current is evidence of ongoing free-energy consumption or an overlooked external drive, not equilibrium geometry alone.</p>",
+  "why": "<p>In the stated local detailed-balance model, the logarithm of the forward-to-reverse rate ratio is the entropy delivered to the reservoirs in units of <span class=\"fl-inline\">k_B</span>. Therefore</p><span class=\"fl-display\">\\frac{r_+}{r_-}=\\exp(3k_B/k_B)=e^3\\simeq20.1.</span><p>Backward events are less common but still possible.</p>",
   "other": {
    "B": "<p>Entropy enters the exponential rather than as a linear factor.</p>",
    "C": "<p>This would favor the entropy-decreasing reverse event.</p>",
-   "D": "<p>Reverse events remain possible at a finite rate.</p>"
+   "D": "<p>A zero ratio would exclude forward events. A finite entropy bias gives a finite positive ratio in this model.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 15,
-  "why": "<p>External driving maintains a nonequilibrium state and pays the entropy cost.</p><p><b>Diagnostic reasoning.</b> Modern molecular motors obey the second law by coupling motion to a maintained resource. For Brownian motors, identify the maintained thermal, chemical, temporal, or informational resource that breaks detailed balance. Turn off the external resource in the model and require recovery of equilibrium detailed balance. Steady molecular current is evidence of ongoing free-energy consumption or an overlooked external drive, not equilibrium geometry alone.</p>",
+  "why": "<p>The water can be at one fixed temperature while the motor is driven by light or a fuel reaction. In each cycle the drive supplies free energy and the motor can export heat to the water. Including that input removes the apparent one-bath paradox.</p>",
   "other": {
    "A": "<p>Geometry alone is not fuel.</p>",
    "B": "<p>Ignoring dissipation produces an inconsistent model.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 15,
-  "why": "<p>This states the qualified implication without turning recurrence into an engineering resource.</p><p><b>Diagnostic reasoning.</b> Separate mathematical possibility in an ideal finite system from practical probability and controllability. For Brownian motors, identify the maintained thermal, chemical, temporal, or informational resource that breaks detailed balance. Turn off the external resource in the model and require recovery of equilibrium detailed balance.</p><p>Steady molecular current is evidence of ongoing free-energy consumption or an overlooked external drive, not equilibrium geometry alone.</p>",
+  "why": "<p>For measure-preserving motion on a region of finite invariant measure, almost every starting point returns arbitrarily close to its initial state. The theorem supplies no short waiting time. A return to an unusual low-entropy configuration can be extraordinarily rare and gives no procedure for cyclic work extraction.</p>",
   "other": {
    "A": "<p>Macroscopic recurrence times are incomparably longer.</p>",
    "B": "<p>A statistical law can coexist with rare recurrences.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The common solution choice reflects physical incoming and outgoing radiation conditions.</p><p><b>Diagnostic reasoning.</b> Distinguish equations of motion from the temporal boundary conditions used to solve them. For Brownian motors, identify the maintained thermal, chemical, temporal, or informational resource that breaks detailed balance. Turn off the external resource in the model and require recovery of equilibrium detailed balance. Steady molecular current is evidence of ongoing free-energy consumption or an overlooked external drive, not equilibrium geometry alone.</p>",
+  "why": "<p>In time reversal the electric field is even while the magnetic field and source currents reverse sign. An outgoing solution becomes a specially coordinated incoming one. The usual retarded solution uses a condition on incoming radiation. Maxwell's equations alone do not impose that condition.</p>",
   "other": {
    "A": "<p>Electromagnetic waves are well established.</p>",
    "C": "<p>Radiation carries entropy.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Statistical evolution away from a low-entropy past explains consistent entropy increase.</p><p><b>Diagnostic reasoning.</b> Reversible laws alone do not choose which temporal boundary is low entropy. For Brownian motors, identify the maintained thermal, chemical, temporal, or informational resource that breaks detailed balance. Turn off the external resource in the model and require recovery of equilibrium detailed balance. Steady molecular current is evidence of ongoing free-energy consumption or an overlooked external drive, not equilibrium geometry alone.</p>",
+  "why": "<p>Multiplicity explains why a typical preparation with low entropy can evolve toward equilibrium. Time-symmetric microscopic equations alone do not select which temporal direction starts from that special preparation. In the statistical account, the low-entropy boundary in the past supplies this asymmetry.</p>",
   "other": {
    "B": "<p>A mechanical ratchet is not a cosmological boundary condition.</p>",
    "C": "<p>The arrow occurs while energy is conserved.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Fluctuation relations quantify rare reverse histories and compensating surroundings matter.</p><p><b>Diagnostic reasoning.</b> The second law is overwhelmingly statistical at small scales and effectively certain at macroscopic scales. For synthesis, reconcile reversible microscopic dynamics with a low-entropy past and overwhelmingly probable macroscopic evolution. State the averaging interval and ensemble whenever interpreting a fluctuating trajectory or claimed directed current. Microscopic symmetry and macroscopic direction coexist because the present is conditioned on an unusually low-entropy past.</p>",
+  "why": "<p>A small system can export entropy to its surroundings. Its measured macrostate can also fluctuate toward lower multiplicity. For example, four independent particles in equal compartments are all on the left with probability <span class=\"fl-inline\">2^{-4}=1/16</span>. Repeatedly selecting such events for useful work requires accounting for the controller.</p>",
   "other": {
    "A": "<p>Small stochastic decreases are observed.</p>",
    "B": "<p>They follow the same microscopic laws.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-47": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Limited macroscopic observables intentionally ignore microscopic distinctions.</p><p><b>Diagnostic reasoning.</b> Declare the observables and resolution that define the macrostate. For synthesis, reconcile reversible microscopic dynamics with a low-entropy past and overwhelmingly probable macroscopic evolution. State the averaging interval and ensemble whenever interpreting a fluctuating trajectory or claimed directed current. Microscopic symmetry and macroscopic direction coexist because the present is conditioned on an unusually low-entropy past.</p>",
+  "why": "<p>A measurement might record only the number of molecules on the left of a partition. Exchanging the positions of two labeled molecules leaves that count unchanged. Such a macroscopic description groups many different microscopic states together and discards the distinctions within each group.</p>",
   "other": {
    "A": "<p>No physical destruction is implied.</p>",
    "C": "<p>Energy remains a constraint.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-48": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Detailed balance cancels equal opposing probability currents.</p><p><b>Diagnostic reasoning.</b> Zero current is a statement about a difference, not the absence of transitions. For synthesis, reconcile reversible microscopic dynamics with a low-entropy past and overwhelmingly probable macroscopic evolution. State the averaging interval and ensemble whenever interpreting a fluctuating trajectory or claimed directed current. Microscopic symmetry and macroscopic direction coexist because the present is conditioned on an unusually low-entropy past.</p>",
+  "why": "<p>At detailed balance the number of transitions expected per unit time from <span class=\"fl-inline\">i</span> to <span class=\"fl-inline\">j</span> matches that in reverse. Subtract to obtain</p><span class=\"fl-display\">J_{ij}=p_iw_{i\\to j}-p_jw_{j\\to i}=0.</span><p>Adding the same two terms would give the total event activity, which can be large.</p>",
   "other": {
    "A": "<p>Finite rates give finite currents.</p>",
    "B": "<p>No direction is favored at equilibrium.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-49": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The denominator of work divided by hot heat grows while work does not.</p><p><b>Diagnostic reasoning.</b> Audit energy transfers that occur even when the wheel is stalled. For synthesis, reconcile reversible microscopic dynamics with a low-entropy past and overwhelmingly probable macroscopic evolution. State the averaging interval and ensemble whenever interpreting a fluctuating trajectory or claimed directed current. Microscopic symmetry and macroscopic direction coexist because the present is conditioned on an unusually low-entropy past.</p>",
+  "why": "<p>Compare engines delivering the same positive work <span class=\"fl-inline\">W</span> for the same heat <span class=\"fl-inline\">Q_1</span> through the useful cycle. A parallel leak draws additional heat <span class=\"fl-inline\">Q_\\ell&gt;0</span> from the hot side,</p><span class=\"fl-display\">\\eta_{\\rm actual}=\\frac{W}{Q_1+Q_\\ell}&lt;\\frac{W}{Q_1}.</span><p>It also generates entropy <span class=\"fl-inline\">Q_\\ell(1/T_2-1/T_1)</span> because that heat moves from hot to cold.</p>",
   "other": {
    "A": "<p>No leak can raise efficiency beyond the reversible ceiling.</p>",
    "B": "<p>Conducted heat is degraded without useful conversion.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-50": {
   "answer": "A",
   "page": 17,
-  "why": "<p>This joins detailed balance, engine operation, time reversal, and multiplicity in one consistent statement.</p><p><b>Diagnostic reasoning.</b> A complete explanation names both the resource for current and the statistical origin of the arrow of time. For synthesis, reconcile reversible microscopic dynamics with a low-entropy past and overwhelmingly probable macroscopic evolution. State the averaging interval and ensemble whenever interpreting a fluctuating trajectory or claimed directed current. Microscopic symmetry and macroscopic direction coexist because the present is conditioned on an unusually low-entropy past.</p>",
+  "why": "<p>Equilibrium fluctuations produce motion in both directions. A sustained motor current requires a maintained resource, such as a temperature difference or fuel. Microscopic reversal is still possible, but the overwhelming multiplicity of mixed states makes spontaneous macroscopic unmixing exceedingly unlikely.</p>",
   "other": {
    "B": "<p>Driven asymmetric devices can move when supplied free energy.</p>",
    "C": "<p>Entropy has a quantitative multiplicity definition.</p>",

@@ -459,13 +459,14 @@ Feynman.add('1-46', 'practice', {
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>Detailed balance between states <i>i</i> and <i>j</i> requires</p>",
+   "prompt": "<p>For states <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">j</span> with positive equilibrium probabilities <span class=\"fl-inline\">p_i,p_j</span> and transition rates <span class=\"fl-inline\">w_{i\\to j},w_{j\\to i}</span>, what does detailed balance require?</p>",
    "choices": [
-    "<i>p<sub>i</sub>=p<sub>j</sub></i> always",
-    "<i>w<sub>ij</sub>=0</i>",
-    "<i>p<sub>i</sub>w<sub>i→ j</sub>=p<sub>j</sub>w<sub>j→ i</sub></i>",
-    "<i>p<sub>i</sub>+p<sub>j</sub>=0</i>"
-   ]
+    "<span class=\"fl-inline\">p_i=p_j</span> always",
+    "<span class=\"fl-inline\">w_{i\\to j}=0</span>",
+    "<span class=\"fl-inline\">p_iw_{i\\to j}=p_jw_{j\\to i}</span>",
+    "<span class=\"fl-inline\">p_i+p_j=0</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
@@ -476,18 +477,20 @@ Feynman.add('1-46', 'practice', {
     "A chemical free-energy drop",
     "A perfectly isolated wheel at equilibrium",
     "A static coordinate label"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>If one forward event produces reservoir entropy <i>3k</i>, local detailed balance predicts <i>r<sub>+</sub>/r<sub>-</sub></i> equal to</p>",
+   "prompt": "<p>A forward step between equivalent sites adds <span class=\"fl-inline\">3k_B</span> of reservoir entropy. With equal internal entropies and local detailed balance, what is the ratio <span class=\"fl-inline\">r_+/r_-</span> of the conditional forward and reverse rates?</p>",
    "choices": [
-    "<i>e<sup>3</sup></i>",
-    "<i>3</i>",
-    "<i>e<sup>−3</sup></i>",
+    "<span class=\"fl-inline\">e^3</span>",
+    "<span class=\"fl-inline\">3</span>",
+    "<span class=\"fl-inline\">e^{-3}</span>",
     "zero"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -498,18 +501,20 @@ Feynman.add('1-46', 'practice', {
     "ignores damping",
     "consumes another free-energy source such as light or fuel",
     "is observed for less than a second"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What does Poincare recurrence imply for macroscopic irreversibility?</p>",
+   "prompt": "<p>What does Poincaré recurrence imply about macroscopic irreversibility for a system satisfying the recurrence theorem's hypotheses?</p>",
    "choices": [
     "Mixing must reverse every minute",
     "The second law is algebraically false",
     "One bath can power an engine",
     "Ideal finite systems may return after fantastically long times without enabling practical cyclic work"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
@@ -520,18 +525,20 @@ Feynman.add('1-46', 'practice', {
     "Maxwell's equations also admit time-reversed solutions; boundary conditions select the usual retarded form",
     "Light has zero entropy",
     "Advanced fields are identical point by point"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>The observed macroscopic arrow of time ultimately requires</p>",
+   "prompt": "<p>In the statistical account based on time-reversal-invariant microscopic dynamics, what explains the shared direction of the macroscopic arrow of time?</p>",
    "choices": [
     "a special low-entropy past boundary condition",
     "asymmetric tooth geometry in the universe",
     "violation of energy conservation",
     "negative absolute temperature everywhere"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
@@ -542,7 +549,8 @@ Feynman.add('1-46', 'practice', {
     "Only if Newton's laws stop",
     "Yes, as a fluctuation, while total accounting and probability laws remain consistent",
     "Yes, allowing unlimited one-bath work"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
@@ -553,7 +561,8 @@ Feynman.add('1-46', 'practice', {
     "grouping many detailed microstates under the same measured macrostate",
     "setting energy to zero",
     "reversing every velocity"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
@@ -564,7 +573,8 @@ Feynman.add('1-46', 'practice', {
     "positive",
     "negative",
     "zero"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
@@ -575,7 +585,8 @@ Feynman.add('1-46', 'practice', {
     "creates free work",
     "lowers overall efficiency because extra hot heat produces no work",
     "makes temperatures unnecessary"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-50",
@@ -586,7 +597,8 @@ Feynman.add('1-46', 'practice', {
     "All asymmetric devices are stationary",
     "Entropy is visual untidiness",
     "Reverse events are impossible"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",
