@@ -3,112 +3,122 @@ Feynman.add('2-01', 'practice', {
   {
    "id": "MCQ-01",
    "page": 5,
-   "prompt": "<p>Which statement most accurately applies <b>charge neutrality</b> to two ordinary objects whose proton and electron counts almost balance?</p>",
+   "prompt": "<p>What does charge neutrality imply for two ordinary objects whose proton and electron counts nearly balance?</p>",
    "choices": [
-    "Neutral matter contains no electrical interaction.",
-    "A small net charge is the difference of two enormous signed inventories, so a weak macroscopic field does not imply weak microscopic electric forces.",
-    "The total number of charged particles equals the net charge divided by two.",
-    "Gravity normally dominates any measurable charge imbalance."
-   ]
+    "Almost all electric interactions vanish inside each object.",
+    "Large opposite charges can leave a small net charge.",
+    "Net charge counts all charged particles regardless of sign.",
+    "Gravity dominates the force for any small charge imbalance."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 5,
-   "prompt": "<p>A student analyzes a dust grain that has lost a few electrons and proposes: \"Neutral matter contains no electrical interaction.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A dust grain loses a few electrons. A student argues that the neutral grain had no electrical interactions before the loss. Which correction fits the charge balance?</p>",
    "choices": [
-    "Use A small net charge is the difference of two enormous signed inventories, so a weak macroscopic field does not imply weak microscopic electric forces. Therefore, Only the excess count enters the monopole charge, while internal positive-negative interactions can remain large.",
-    "Accept the proposal because The total number of charged particles equals the net charge divided by two.",
-    "Replace it with Gravity normally dominates any measurable charge imbalance.",
-    "No conclusion is possible even after using <i>Q=(N<sub>+</sub>-N<sub>-</sub>)e</i>."
-   ]
+    "The grain already contained interacting charges. It now has a small positive excess.",
+    "Losing electrons reduces the charge to a small negative value.",
+    "The remaining charge counts all of the protons in the grain.",
+    "Losing the electrons creates the first electrical forces inside the grain."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 5,
-   "prompt": "<p>Which statement most accurately applies <b>Coulomb scaling</b> to two stationary point charges separated by distance (r)?</p>",
+   "prompt": "<p>Which statement describes the electric force between two stationary point charges separated by <span class=\"fl-inline\">r</span> in vacuum?</p>",
    "choices": [
-    "For fixed point charges, force magnitude scales as <i>1/r<sup>2</sup></i>, and its direction lies along the separation line.",
-    "The force falls as (1/r).",
-    "Like charges attract because both signs match.",
-    "The formula stays exact for arbitrarily accelerating charges with no delay."
-   ]
+    "It acts along the separation line and scales as <span class=\"fl-inline\">1/r^2</span>.",
+    "Its magnitude falls in proportion to <span class=\"fl-inline\">1/r</span>.",
+    "Matching charge signs give a force toward each other.",
+    "The same instantaneous law holds during any acceleration."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 5,
-   "prompt": "<p>A student analyzes a charge moved from (r) to (3r) and proposes: \"The force falls as (1/r).\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student says the electric force falls as <span class=\"fl-inline\">1/r</span>. Two charges at rest are moved from separation <span class=\"fl-inline\">r</span> to <span class=\"fl-inline\">3r</span> and held there. How do the initial and final magnitudes compare?</p>",
    "choices": [
-    "Accept the proposal because Like charges attract because both signs match.",
-    "Use For fixed point charges, force magnitude scales as <i>1/r<sup>2</sup></i>, and its direction lies along the separation line. Therefore, Tripling separation reduces the magnitude by nine; signs determine attraction or repulsion, not the inverse-square magnitude.",
-    "Replace it with The formula stays exact for arbitrarily accelerating charges with no delay.",
-    "No conclusion is possible even after using <i>F=k|q<sub>1</sub>q<sub>2</sub>|/r<sup>2</sup></i>."
-   ]
+    "The final force is one third of the initial force.",
+    "The final force is one ninth of the initial force.",
+    "The final force is three times the initial force.",
+    "The final force equals the initial force."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 6,
-   "prompt": "<p>Which statement most accurately applies <b>superposition</b> to three source charges acting at one observation point?</p>",
+   "prompt": "<p>Three source charges contribute to the field at one point. How does superposition determine the total electric field?</p>",
    "choices": [
-    "Compute each source field at the same event and add the vectors component by component before applying the force law.",
-    "Add only the field magnitudes because electric field is always positive.",
-    "Multiply the individual fields together to include interaction.",
-    "Apply the test charge sign separately to every source location before finding a common field."
-   ]
+    "Add the field vectors component by component.",
+    "Add the magnitudes and point toward the nearest source.",
+    "Multiply the three field magnitudes together.",
+    "Reverse each source field if the probe is negative."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 6,
-   "prompt": "<p>A student analyzes overlapping electric fields from two electrodes and proposes: \"Add only the field magnitudes because electric field is always positive.\" Which response gives the best correction?</p>",
+   "prompt": "<p>Two electrodes produce overlapping electric fields. A student adds their magnitudes because each magnitude is positive. Which correction works for any electrode arrangement?</p>",
    "choices": [
-    "Accept the proposal because Multiply the individual fields together to include interaction.",
-    "Replace it with Apply the test charge sign separately to every source location before finding a common field.",
-    "Use Compute each source field at the same event and add the vectors component by component before applying the force law. Therefore, Components can cancel or reinforce; adding magnitudes alone discards directional information.",
-    "No conclusion is possible even after using <b><i>E</i></b><i><sub>tot</sub>=Σ<sub>i</sub></i> <b><i>E</i></b><i><sub>i</sub></i>."
-   ]
+    "Multiply the magnitudes wherever the fields overlap.",
+    "Use the stronger field and ignore the weaker one.",
+    "Add the vectors with their individual directions.",
+    "Subtract the magnitudes for all relative angles."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 6,
-   "prompt": "<p>Which statement most accurately applies <b>test-charge distinction</b> to measuring an electric field near fixed sources?</p>",
+   "prompt": "<p>What distinguishes the electric field near fixed sources from the force on a stationary probe?</p>",
    "choices": [
-    "A negative probe reverses the source field itself.",
-    "The background electric field is a property of sources and boundaries; the force on a sufficiently small probe is <i>q</i> <b><i>E</i></b>.",
-    "The field exists only while a probe is present.",
-    "A larger probe is always better because it produces a larger force."
-   ]
+    "A negative probe reverses the electric field itself.",
+    "The sources and boundaries set the field. The force is <span class=\"fl-inline\">q\\mathbf E</span>.",
+    "The field disappears when the probe is removed.",
+    "A larger charge always improves the measurement."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 6,
-   "prompt": "<p>A student analyzes replacing a tiny positive probe with a tiny negative probe and proposes: \"A negative probe reverses the source field itself.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student replaces a tiny positive stationary probe by a negative one of equal charge magnitude and says the source field reverses. What changes?</p>",
    "choices": [
-    "Accept the proposal because The field exists only while a probe is present.",
-    "Use The background electric field is a property of sources and boundaries; the force on a sufficiently small probe is <i>q</i> <b><i>E</i></b>. Therefore, Changing the sign of the probe reverses force but does not reverse the undisturbed source field.",
-    "Replace it with A larger probe is always better because it produces a larger force.",
-    "No conclusion is possible even after using <b><i>E</i></b> <i>=</i> <b><i>F</i></b> <i>/q<sub>t</sub> as q<sub>t</sub>→0.</i>"
-   ]
+    "Both the source field and the force reverse.",
+    "The force reverses and the source field stays fixed.",
+    "The source field reverses and the force stays fixed.",
+    "The measured force vanishes for the negative probe."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>Which statement most accurately applies <b>Lorentz force direction</b> to a positive charge crossing perpendicular electric and magnetic fields?</p>",
+   "prompt": "<p>A positive charge moves through perpendicular electric and magnetic fields. Which operation gives its total force?</p>",
    "choices": [
-    "The magnetic force always points along <b><i>B</i></b>.",
-    "Form <b><i>v</i></b> <i>×</i> <b><i>B</i></b> first, add <b><i>E</i></b>, and multiply the entire result by the signed charge.",
-    "The electric contribution depends on particle speed.",
-    "Only the magnetic term reverses for a negative charge."
-   ]
+    "Add a force along <span class=\"fl-inline\">\\mathbf B</span> to the electric force.",
+    "Form <span class=\"fl-inline\">\\mathbf E+\\mathbf v\\times\\mathbf B</span> and multiply by <span class=\"fl-inline\">q</span>.",
+    "Multiply the electric term by the particle speed.",
+    "Reverse just the magnetic term when changing the charge sign."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 7,
-   "prompt": "<p>A student analyzes an electron entering the same apparatus and proposes: \"The magnetic force always points along <b><i>B</i></b>.\" Which response gives the best correction?</p>",
+   "prompt": "<p>An electron enters crossed fields with velocity perpendicular to a nonzero <span class=\"fl-inline\">\\mathbf B</span>. A student predicts a magnetic force along <span class=\"fl-inline\">\\mathbf B</span>. Which direction is correct for the magnetic part?</p>",
    "choices": [
-    "Accept the proposal because The electric contribution depends on particle speed.",
-    "Replace it with Only the magnetic term reverses for a negative charge.",
-    "No conclusion is possible even after using <b><i>F</i></b> <i>=q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>.",
-    "Use Form <b><i>v</i></b> <i>×</i> <b><i>B</i></b> first, add <b><i>E</i></b>, and multiply the entire result by the signed charge. Therefore, The cross product is perpendicular to velocity and magnetic field; negative charge reverses the final direction."
-   ]
+    "Along <span class=\"fl-inline\">\\mathbf B</span>, because the field sets the force direction.",
+    "Along the velocity, because the electron is moving.",
+    "Along <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span>, as for a positive charge.",
+    "Opposite to <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span>, because the electron is negative."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",

@@ -2,52 +2,52 @@ Feynman.add('2-01', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Only the excess count enters the monopole charge, while internal positive-negative interactions can remain large.</p>"
+  "why": "<p>Add the charges with their signs. For singly charged constituents, <span class=\"fl-inline\">Q=(N_+-N_-)e</span>. At a distance the leading field depends on this difference, which can be tiny while the attractions and repulsions between nearby constituents remain large.</p>"
  },
  "MCQ-02": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The proposal is repaired by starting from <i>Q=(N<sub>+</sub>-N<sub>-</sub>)e</i>. Only the excess count enters the monopole charge, while internal positive-negative interactions can remain large.</p>"
+  "why": "<p>Removing each electron raises the grain’s charge by <span class=\"fl-inline\">e</span>. If it loses three, for example, the residual charge is <span class=\"fl-inline\">+3e</span>. The much larger positive and negative populations still interact inside the grain. They did so even before it lost electrons.</p>"
  },
  "MCQ-03": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Tripling separation reduces the magnitude by nine; signs determine attraction or repulsion, not the inverse-square magnitude.</p>"
+  "why": "<p>In Coulomb’s law <span class=\"fl-inline\">|\\mathbf F|=k|q_1q_2|/r^2</span>, the separation sets the magnitude through the denominator. The charge signs decide whether the force points toward or away from the other particle. Accelerating sources require the time-dependent field laws.</p>"
  },
  "MCQ-04": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The proposal is repaired by starting from <i>F=k|q<sub>1</sub>q<sub>2</sub>|/r<sup>2</sup></i>. Tripling separation reduces the magnitude by nine; signs determine attraction or repulsion, not the inverse-square magnitude.</p>"
+  "why": "<p>Keep both charges fixed and divide the two force magnitudes. The numerator cancels, leaving <span class=\"fl-inline\">F(3r)/F(r)=r^2/(3r)^2=1/9</span>. A factor of one third would apply to the point-charge <b>potential</b> at the greater distance.</p>"
  },
  "MCQ-05": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Components can cancel or reinforce; adding magnitudes alone discards directional information.</p>"
+  "why": "<p>For each source, find its field vector at the same observation point. Add the <span class=\"fl-inline\">x</span> components, then the <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> components. Only after the vector sum is known do you need a test charge to turn the field into an electric force.</p>"
  },
  "MCQ-06": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The proposal is repaired by starting from <b><i>E</i></b><i><sub>tot</sub>=Σ<sub>i</sub></i> <b><i>E</i></b><i><sub>i</sub></i>. Components can cancel or reinforce; adding magnitudes alone discards directional information.</p>"
+  "why": "<p>Suppose the two fields along <span class=\"fl-inline\">x</span> are <span class=\"fl-inline\">+8</span> and <span class=\"fl-inline\">-5</span> newtons per coulomb. Their sum is <span class=\"fl-inline\">+3\\,\\mathrm{N/C}</span>. Adding their magnitudes gives 13 and loses the partial cancellation. A magnitude is nonnegative, but components carry signs.</p>"
  },
  "MCQ-07": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Changing the sign of the probe reverses force but does not reverse the undisturbed source field.</p>"
+  "why": "<p>A small stationary probe measures <span class=\"fl-inline\">\\mathbf E</span> through the ratio <span class=\"fl-inline\">\\mathbf F/q</span>. Reversing the charge reverses the force and leaves this ratio fixed. A large probe could redistribute the source charges, which is why the definition takes a weak-probe limit.</p>"
  },
  "MCQ-08": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The proposal is repaired by starting from <b><i>E</i></b> <i>=</i> <b><i>F</i></b> <i>/q<sub>t</sub> as q<sub>t</sub>→0.</i> Changing the sign of the probe reverses force but does not reverse the undisturbed source field.</p>"
+  "why": "<p>At the same location the force changes from <span class=\"fl-inline\">q\\mathbf E</span> to <span class=\"fl-inline\">-q\\mathbf E</span>. The probe charge in the denominator changes sign too, so both probes give the same field. The comparison assumes negligible disturbance of the fixed sources.</p>"
  },
  "MCQ-09": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The cross product is perpendicular to velocity and magnetic field; negative charge reverses the final direction.</p>"
+  "why": "<p>The Lorentz force is <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>. The cross product is perpendicular to both input vectors. The electric part is independent of velocity. Changing the sign of the charge reverses both contributions.</p>"
  },
  "MCQ-10": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The proposal is repaired by starting from <b><i>F</i></b> <i>=q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>. The cross product is perpendicular to velocity and magnetic field; negative charge reverses the final direction.</p>"
+  "why": "<p>A cross product has zero projection along either input. Thus <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> is perpendicular to both whenever it is nonzero. An electron has charge <span class=\"fl-inline\">-e</span>, so its magnetic force points opposite that cross product. The electric force also carries the factor <span class=\"fl-inline\">-e</span>.</p>"
  },
  "MCQ-11": {
   "answer": "B",
