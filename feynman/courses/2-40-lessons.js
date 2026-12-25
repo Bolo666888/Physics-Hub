@@ -290,27 +290,27 @@ Feynman.add('2-40', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A velocity field is <i>v<sub>θ</sub>=Γ/(2π r)</i>. Evaluate a concentric loop integral.</p><p><b>Plan.</b> Use constant tangential speed on the circle.</p><p><b>Solution.</b> <i>∮</i> <b><i>v</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=2π r v<sub>θ</sub>=Γ</i>.</p><p><b>Interpretation.</b> Every loop encircling the excluded core has the same circulation.</p><p><b>Verification.</b> The radius cancels and orientation controls sign.</p><p><b>Extension.</b> Evaluate a small loop not enclosing the core.</p>",
+    "body": "<p><b>Problem.</b> A free vortex has <span class=\"fl-inline\">v_\\theta=\\Gamma/(2\\pi r)</span>. Evaluate circulation on circles centered on the core and on a small loop away from the core.</p><p><b>Solution.</b> Take a counterclockwise circle viewed from <span class=\"fl-inline\">+z</span>. The velocity is tangential, with constant signed component along the circle.</p><span class=\"fl-display\">\\oint\\mathbf v\\cdot d\\boldsymbol\\ell=\\int_0^{2\\pi}\\frac{\\Gamma}{2\\pi r}\\,r\\,d\\theta=\\Gamma.</span><p>The radius cancels. Reversing traversal gives <span class=\"fl-inline\">-\\Gamma</span>.</p><p><b>Check.</b> A small loop that bounds a disk entirely away from the core encloses zero vorticity and has zero circulation. A loop winding once around the excluded axis cannot be spanned by such a disk.</p>",
     "heading": "Worked Example 8 - Circular circulation",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Show that <i>v<sub>θ</sub>=Γ/(2π r)</i> has zero vorticity for <i>r&gt;0</i>.</p><p><b>Plan.</b> Use the cylindrical curl formula away from the axis.</p><p><b>Solution.</b> <i>ω<sub>z</sub>=(1/r)d(rv<sub>θ</sub>)/dr=(1/r)d[Γ/(2π)]/dr=0</i>.</p><p><b>Interpretation.</b> Topology stores global circulation outside a singular or excluded core.</p><p><b>Verification.</b> Stokes' theorem cannot use a spanning surface entirely in the punctured domain.</p><p><b>Extension.</b> Regularize the core with solid-body rotation.</p>",
+    "body": "<p><b>Problem.</b> Find the vorticity for <span class=\"fl-inline\">v_\\theta=\\Gamma/(2\\pi r)</span> outside the axis. Replace the singular center by a rigidly rotating core of radius <span class=\"fl-inline\">a</span>.</p><p><b>Solution.</b> In the exterior, the axial curl is</p><span class=\"fl-display\">\\omega_z=\\frac1r\\frac{d(rv_\\theta)}{dr}=\\frac1r\\frac{d}{dr}\\left(\\frac{\\Gamma}{2\\pi}\\right)=0.</span><p>For <span class=\"fl-inline\">r&lt;a</span> use <span class=\"fl-inline\">v_\\theta=\\Omega r</span>. Matching at <span class=\"fl-inline\">a</span> gives <span class=\"fl-inline\">\\Omega=\\Gamma/(2\\pi a^2)</span> and therefore <span class=\"fl-inline\">\\omega_z=2\\Omega=\\Gamma/(\\pi a^2)</span> in the core.</p><p><b>Check.</b> Its vorticity flux is <span class=\"fl-inline\">(\\pi a^2)\\Gamma/(\\pi a^2)=\\Gamma</span>. A spanning disk now includes the core, and Stokes’ theorem returns the exterior circulation.</p>",
     "heading": "Worked Example 9 - Curl-free but circulating",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Uniform flow is superposed with circulation around a cylinder. How is lift direction inferred?</p><p><b>Plan.</b> Compare upper and lower surface speeds, then pressure by Bernoulli.</p><p><b>Solution.</b> The side where circulation reinforces the stream is faster and lower in pressure; net ideal force points toward that side. Magnitude per span is <i>ρ U|Γ|</i>, while sign depends on circulation convention.</p><p><b>Interpretation.</b> Lift is a pressure imbalance, not a direct pull by faster fluid.</p><p><b>Verification.</b> Reversing circulation reverses lift.</p><p><b>Extension.</b> Explain why potential flow alone does not select circulation.</p>",
+    "body": "<p><b>Problem.</b> Uniform flow at speed <span class=\"fl-inline\">U</span> along <span class=\"fl-inline\">+x</span> passes a circular cylinder of radius <span class=\"fl-inline\">a</span>. Find the lift per span when positive circulation <span class=\"fl-inline\">\\Gamma</span> is counterclockwise.</p><p><b>Solution.</b> On the ideal cylinder surface <span class=\"fl-inline\">v_\\theta=-2U\\sin\\theta+\\Gamma/(2\\pi a)</span>, with <span class=\"fl-inline\">\\theta</span> measured from <span class=\"fl-inline\">+x</span>. Positive circulation reinforces the flow underneath, making the pressure lower there.</p><p>Use <span class=\"fl-inline\">p=p_\\infty+\\rho(U^2-v_\\theta^2)/2</span> to integrate the vertical pressure force. Only the cross term in <span class=\"fl-inline\">v_\\theta^2</span> survives the angular integral.</p><span class=\"fl-display\">F_y'=-a\\int_0^{2\\pi}p\\sin\\theta\\,d\\theta=-\\frac{\\rho U\\Gamma}{\\pi}\\int_0^{2\\pi}\\sin^2\\theta\\,d\\theta=-\\rho U\\Gamma.</span><p><b>Check.</b> Reversing circulation reverses the force. A tangential vortex term never violates the no-penetration boundary condition, so that condition alone leaves <span class=\"fl-inline\">\\Gamma</span> undetermined.</p>",
     "heading": "Worked Example 10 - Cylinder lift sign",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A fluid rotates as <b><i>v</i></b> <i>=</i> <b><i>Ω</i></b> <i>×</i> <b><i>r</i></b>. Find vorticity.</p><p><b>Plan.</b> Take the curl.</p><p><b>Solution.</b> <b><i>ω</i></b> <i>=2</i> <b><i>Ω</i></b>.</p><p><b>Interpretation.</b> A small material marker spins at angular velocity <b><i>ω</i></b> <i>/2</i>.</p><p><b>Verification.</b> Vorticity is uniform and aligned with the rotation axis.</p><p><b>Extension.</b> Contrast with the inverse-radius free vortex.</p>",
+    "body": "<p><b>Problem.</b> Find the vorticity of rigid rotation <span class=\"fl-inline\">\\mathbf v=\\boldsymbol\\Omega\\times\\mathbf r</span>. Compare it with the free vortex.</p><p><b>Solution.</b> Choose the <span class=\"fl-inline\">z</span> axis along <span class=\"fl-inline\">\\boldsymbol\\Omega</span>. Then <span class=\"fl-inline\">\\mathbf v=(-\\Omega y,\\Omega x,0)</span>, giving</p><span class=\"fl-display\">\\omega_z=\\partial_xv_y-\\partial_yv_x=\\Omega-(-\\Omega)=2\\Omega.</span><p>A small marker rotates at <span class=\"fl-inline\">\\boldsymbol\\omega/2=\\boldsymbol\\Omega</span>. The vorticity is uniform.</p><p><b>Check.</b> In a free vortex <span class=\"fl-inline\">rv_\\theta</span> is constant away from the core, so the curl vanishes there even though particles follow circles. Orbital travel around the axis and local rigid spin are different measurements.</p>",
     "heading": "Worked Example 11 - Solid-body vorticity",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An incompressible material vortex tube doubles in length while its volume stays fixed.</p><p><b>Plan.</b> Use volume conservation and frozen vorticity flux.</p><p><b>Solution.</b> Its cross-sectional area halves; conserved flux then makes the average vorticity magnitude double.</p><p><b>Interpretation.</b> Stretching amplifies rotation without creating vortex-line endpoints.</p><p><b>Verification.</b> Area times length remains constant.</p><p><b>Extension.</b> Explain why the analogous mechanism is absent in strictly two-dimensional flow.</p>",
+    "body": "<p><b>Problem.</b> A thin material vortex tube doubles in length at constant volume. What happens to its mean axial vorticity in smooth incompressible inviscid flow with conservative forces?</p><p><b>Solution.</b> A uniform tube has volume <span class=\"fl-inline\">AL</span>, so <span class=\"fl-inline\">L'=2L</span> requires <span class=\"fl-inline\">A'=A/2</span>. Kelvin’s theorem preserves the circulation around a material cross section. By Stokes’ theorem this equals the vorticity flux.</p><span class=\"fl-display\">\\overline\\omega'A'=\\overline\\omega A,\\qquad \\overline\\omega'=2\\overline\\omega.</span><p><b>Check.</b> For strictly two-dimensional flow independent of <span class=\"fl-inline\">z</span>, vorticity points along <span class=\"fl-inline\">z</span> and <span class=\"fl-inline\">(\\boldsymbol\\omega\\cdot\\nabla)\\mathbf v=\\omega_z\\partial_z\\mathbf v=0</span>. This stretching mechanism is absent.</p>",
     "heading": "Worked Example 12 - Vortex stretching",
     "kind": "example"
    },
@@ -341,25 +341,25 @@ Feynman.add('2-40', 'lessons', [
     "body": "<p><b>Question.</b> How can zero curl coexist with nonzero circulation?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The loop can enclose a hole or excluded core, so it cannot be shrunk through a simply connected curl-free domain.</p>"
+    "answer": "<p><b>Answer.</b> A loop winding around an excluded core has no spanning surface wholly in the curl-free region. The inverse-radius vortex gives <span class=\"fl-inline\">\\Gamma</span> on that loop while giving zero on a small loop away from the core.</p>"
    },
    {
     "body": "<p><b>Question.</b> Which loop must you follow to apply Kelvin's circulation theorem?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Follow the same fluid particles around a material loop as it moves and deforms. In smooth inviscid barotropic flow with conservative body forces, their circulation is conserved. The circulation around a fixed contour can change as vorticity passes through it.</p>"
+    "answer": "<p><b>Answer.</b> Follow the same fluid particles as their loop moves and deforms. Kelvin’s theorem conserves this circulation in smooth inviscid barotropic flow with conservative body forces. A fixed contour can instead gain or lose vorticity flux as fluid crosses it.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can vortex stretching increase vorticity?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Frozen vorticity flux and incompressibility shrink a tube's area when its length grows.</p>"
+    "answer": "<p><b>Answer.</b> Incompressibility keeps a material tube’s volume fixed, so stretching reduces its area. Conserved circulation keeps the integral of normal vorticity through the section fixed. The mean normal vorticity must therefore increase.</p>"
    },
    {
     "body": "<p><b>Question.</b> What breaks the dry-water model near a real wall?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Viscosity and no-slip create a thin vorticity-bearing boundary layer.</p>"
+    "answer": "<p><b>Answer.</b> Viscosity enforces the real fluid’s response to the no-slip wall. The velocity changes rapidly across a boundary layer, creating vorticity that can enter the outer flow if the layer separates.</p>"
    }
   ]
  },
