@@ -2,32 +2,62 @@ Feynman.add('2-03', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Break the curve into short directed displacements. Each displacement is approximately <span class=\"fl-inline\">\\mathbf r'(u)\\,\\Delta u</span>, so the limiting sum is</p><span class=\"fl-display\">\\int_C\\mathbf A\\cdot d\\mathbf r=\\int_a^b\\mathbf A(\\mathbf r(u))\\cdot\\mathbf r'(u)\\,du.</span><p>A faster parameterization gives a proportionally larger derivative over a smaller parameter interval. The directed displacement, and hence the work, stays the same.</p>"
+  "why": "<p>Break the curve into short directed displacements. Each displacement is approximately <span class=\"fl-inline\">\\mathbf r'(u)\\,\\Delta u</span>, so the limiting sum is</p><span class=\"fl-display\">\\int_C\\mathbf A\\cdot d\\mathbf r=\\int_a^b\\mathbf A(\\mathbf r(u))\\cdot\\mathbf r'(u)\\,du.</span><p>A faster parameterization gives a proportionally larger derivative over a smaller parameter interval. The directed displacement, and hence the work, stays the same.</p>",
+  "other": {
+   "B": "<p>A magnitude integral assigns positive work even when the force is perpendicular to the path. The work needs the signed tangent projection.</p>",
+   "C": "<p>The position vector depends on the origin. The incremental displacement along the curve is <span class=\"fl-inline\">\\mathbf r'(u)\\,du</span>, not <span class=\"fl-inline\">\\mathbf r(u)\\,du</span>.</p>",
+   "D": "<p>The tangent component is the work per unit distance traveled. Changing from arc length to <span class=\"fl-inline\">u</span> requires <span class=\"fl-inline\">ds=|\\mathbf r'(u)|\\,du</span>.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Integrating magnitude would assign positive work even to a force perpendicular to every displacement. Instead take the projection along the tangent. Traversing the same curve twice as fast doubles the instantaneous power <span class=\"fl-inline\">\\mathbf A\\cdot\\mathbf v</span> at corresponding points but halves the time spent on each segment. Their product is unchanged.</p>"
+  "why": "<p>Integrating magnitude would assign positive work even to a force perpendicular to every displacement. Instead take the projection along the tangent. Traversing the same curve twice as fast doubles the instantaneous power <span class=\"fl-inline\">\\mathbf A\\cdot\\mathbf v</span> at corresponding points but halves the time spent on each segment. Their product is unchanged.</p>",
+  "other": {
+   "A": "<p>The second trip has the same displacements at the same positions. Doubling the speed changes the power, but the trip takes half as long.</p>",
+   "B": "<p>Integrating a force component over time gives units of impulse. Work requires a displacement factor.</p>",
+   "C": "<p>The normal component is perpendicular to each step. It contributes zero work even when the tangential force does work.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Along any allowed route the chain rule gives <span class=\"fl-inline\">d\\psi=\\nabla\\psi\\cdot d\\mathbf r</span>. Summing the increments cancels each intermediate value with the next segment’s starting value.</p><span class=\"fl-display\">\\int_P^Q\\nabla\\psi\\cdot d\\mathbf r=\\psi(Q)-\\psi(P).</span><p>Reversing the route swaps the endpoints and changes the sign.</p>"
+  "why": "<p>Along any allowed route the chain rule gives <span class=\"fl-inline\">d\\psi=\\nabla\\psi\\cdot d\\mathbf r</span>. Summing the increments cancels each intermediate value with the next segment’s starting value.</p><span class=\"fl-display\">\\int_P^Q\\nabla\\psi\\cdot d\\mathbf r=\\psi(Q)-\\psi(P).</span><p>Reversing the route swaps the endpoints and changes the sign.</p>",
+  "other": {
+   "A": "<p>This is the result for traversal from <span class=\"fl-inline\">Q</span> to <span class=\"fl-inline\">P</span> or for integrating <span class=\"fl-inline\">-\\nabla\\psi</span> from <span class=\"fl-inline\">P</span> to <span class=\"fl-inline\">Q</span>.</p>",
+   "B": "<p>Adding a constant to <span class=\"fl-inline\">\\psi</span> leaves its gradient unchanged but would change this proposed sum.</p>",
+   "D": "<p>A length times a mean magnitude loses the direction of travel. The true integral reverses sign when the endpoints are exchanged.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 6,
-  "why": "<p>For a gradient field the integral along each path is the same endpoint difference. In a general field, following one route out and the other back can give nonzero circulation. For example, <span class=\"fl-inline\">\\mathbf A=(-y,x,0)</span> is tangent to a circle about the origin in the <span class=\"fl-inline\">xy</span> plane and does positive work all the way around it counterclockwise.</p>"
+  "why": "<p>For a gradient field the integral along each path is the same endpoint difference. In a general field, following one route out and the other back can give nonzero circulation. For example, <span class=\"fl-inline\">\\mathbf A=(-y,x,0)</span> is tangent to a circle about the origin in the <span class=\"fl-inline\">xy</span> plane and does positive work all the way around it counterclockwise.</p>",
+  "other": {
+   "A": "<p>Arc length labels points on any smooth regular route. It does not ensure that the tangential force has the same integral along different routes.</p>",
+   "C": "<p>The smooth field <span class=\"fl-inline\">(-y,x)</span> circulates around the origin. Its line integral around the unit circle is <span class=\"fl-inline\">2\\pi</span> even though the field is continuous everywhere.</p>",
+   "D": "<p>Along two semicircles with the same endpoints the field <span class=\"fl-inline\">(-y,x)</span> can point along one route and opposite the other, giving different signed integrals.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Write the conservative force as <span class=\"fl-inline\">\\mathbf F=-\\nabla U</span>. The work on a trip from <span class=\"fl-inline\">P</span> to <span class=\"fl-inline\">Q</span> is <span class=\"fl-inline\">U(P)-U(Q)</span>. For a loop, <span class=\"fl-inline\">Q=P</span> and the work is zero. Some segments may still contribute positive work and others negative work.</p>"
+  "why": "<p>Write the conservative force as <span class=\"fl-inline\">\\mathbf F=-\\nabla U</span>. The work on a trip from <span class=\"fl-inline\">P</span> to <span class=\"fl-inline\">Q</span> is <span class=\"fl-inline\">U(P)-U(Q)</span>. For a loop, <span class=\"fl-inline\">Q=P</span> and the work is zero. Some segments may still contribute positive work and others negative work.</p>",
+  "other": {
+   "A": "<p>A nonzero uniform gravitational force gives zero total work on a closed excursion because the height returns to its initial value.</p>",
+   "C": "<p>Work can be positive on one part of a conservative orbit and negative on another. Only the total over the closed path must vanish.</p>",
+   "D": "<p>A triangle closes without retracing any side. The potential differences still telescope to zero.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Consider <span class=\"fl-inline\">\\psi=x</span>. Its gradient is the same nonzero unit vector everywhere. Around any closed loop, no matter how small, every positive change in <span class=\"fl-inline\">x</span> is balanced by a negative change. Thus <span class=\"fl-inline\">\\oint dx=0</span> even as the local gradient remains fixed.</p>"
+  "why": "<p>Consider <span class=\"fl-inline\">\\psi=x</span>. Its gradient is the same nonzero unit vector everywhere. Around any closed loop, no matter how small, every positive change in <span class=\"fl-inline\">x</span> is balanced by a negative change. Thus <span class=\"fl-inline\">\\oint dx=0</span> even as the local gradient remains fixed.</p>",
+  "other": {
+   "A": "<p>With <span class=\"fl-inline\">\\psi=x</span>, the gradient points along <span class=\"fl-inline\">+x</span> everywhere. The loop integral is zero because the total change of <span class=\"fl-inline\">x</span> is zero.</p>",
+   "B": "<p>Shortening a path reduces its displacements. It need not change the field magnitude at the point around which the path shrinks.</p>",
+   "D": "<p>A constant gradient has a fixed direction. The tangent of a circular loop turns through a full revolution.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
