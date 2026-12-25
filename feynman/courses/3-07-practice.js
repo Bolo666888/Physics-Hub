@@ -8,7 +8,7 @@ Feynman.add('3-07', 'practice', {
     "Its probability norm grows exponentially.",
     "It remains numerically identical with no phase change.",
     "It jumps randomly among all energies.",
-    "It gains the phase <i>e<sup>−iEt/</sup></i><sup>ℏ</sup>."
+    "It gains the phase <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>."
    ]
   },
   {
@@ -41,7 +41,7 @@ Feynman.add('3-07', 'practice', {
     "Every transition frequency increases by <i>A/</i>ℏ.",
     "All probabilities decay.",
     "The momentum necessarily doubles.",
-    "The whole state gains a global factor <i>e<sup>−iAt/</sup></i><sup>ℏ</sup>."
+    "The whole state gains a global factor <span class=\"fl-inline\">e^{-iAt/\\hbar}</span>."
    ]
   },
   {
@@ -60,10 +60,10 @@ Feynman.add('3-07', 'practice', {
    "page": 5,
    "prompt": "<p>What phase describes a free momentum eigenstate?</p>",
    "choices": [
-    "<i>e<sup>−(p</sup><sub>2</sub><sup>+r</sup><sub>2</sub><sup>)t</sup></i>.",
-    "<i>e<sup>i(</sup></i> <b><i><sup>p</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−Et)/</sup></i><sup>ℏ</sup>.",
+    "<span class=\"fl-inline\">e^{-(p^2+r^2)t}</span>.",
+    "<span class=\"fl-inline\">e^{i(\\mathbf{p}\\cdot\\mathbf{r}-Et)/\\hbar}</span>.",
     "<i>cos(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>)</i> alone.",
-    "<i>e<sup>i(E</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−</sup></i> <b><i><sup>p</sup></i></b> <i><sup>t)/</sup></i><sup>ℏ</sup>."
+    "<span class=\"fl-inline\">e^{i(E\\mathbf{r}-\\mathbf{p}t)/\\hbar}</span>."
    ]
   },
   {
@@ -115,7 +115,7 @@ Feynman.add('3-07', 'practice', {
    "page": 6,
    "prompt": "<p>What does a universal constant potential <i>V<sub>0</sub></i> do?</p>",
    "choices": [
-    "It adds the common phase <i>e<sup>−iV</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup> and no force.",
+    "It adds the common phase <span class=\"fl-inline\">e^{-iV_0 t/\\hbar}</span> and no force.",
     "It accelerates the particle because <i>V<sub>0</sub>≠0</i>.",
     "It changes every relative energy spacing.",
     "It destroys normalization."
@@ -227,7 +227,7 @@ Feynman.add('3-07', 'practice', {
    "choices": [
     "<i>cos(μ Bt/</i>ℏ<i>)</i> as a probability.",
     "<i>cos<sup>2</sup>(μ Bt/</i>ℏ<i>)</i>.",
-    "<i>e<sup>−2μ Bt/</sup></i><sup>ℏ</sup>.",
+    "<span class=\"fl-inline\">e^{-2\\mu Bt/\\hbar}</span>.",
     "Always one."
    ]
   },
@@ -315,7 +315,7 @@ Feynman.add('3-07', 'practice', {
    "choices": [
     "It is still only a global phase.",
     "The affected component loses normalization.",
-    "The relative component phase gains <i>e<sup>−iAT/</sup></i><sup>ℏ</sup> and can shift interference.",
+    "The relative component phase gains <span class=\"fl-inline\">e^{-iAT/\\hbar}</span> and can shift interference.",
     "The offset automatically destroys coherence."
    ]
   },
@@ -333,7 +333,7 @@ Feynman.add('3-07', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>For the plane wave <i>e<sup>i(</sup></i> <b><i><sup>p</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−Et)/</sup></i><sup>ℏ</sup>, which operator derivatives return momentum and energy?</p>",
+   "prompt": "<p>For the plane wave <span class=\"fl-inline\">e^{i(\\mathbf{p}\\cdot\\mathbf{r}-Et)/\\hbar}</span>, which operator derivatives return momentum and energy?</p>",
    "choices": [
     "Momentum from spatial gradient and energy from time derivative.",
     "The spatial gradient extracts energy and the time derivative extracts momentum.",
@@ -656,7 +656,7 @@ Feynman.add('3-07', 'practice', {
    "id": "FRQ-18",
    "page": 18,
    "title": "Bloch precession",
-   "prompt": "<p>An arbitrary pure state <i>cos(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup><sub>0</sub>sin(θ/2)|-z</i>⟩ evolves under <i>H=-μ Bσ<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Parameterize the initial spinor by polar angle and azimuth.</p><p><b>(b) (3 points)</b> Evolve its component ratio and derive <i>dφ/dt=-2μ B/</i>ℏ for the declared convention.</p><p><b>(c) (3 points)</b> Describe the latitude trajectory and all conserved quantities.</p><p><b>(d) (3 points)</b> Add relaxation and dephasing separately and predict detector-count envelopes.</p>"
+   "prompt": "<p>An arbitrary pure state <i>cos(θ/2)|+z</i>⟩<i>+</i><span class=\"fl-inline\">e^{i\\phi_0}</span><i>sin(θ/2)|-z</i>⟩ evolves under <i>H=-μ Bσ<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Parameterize the initial spinor by polar angle and azimuth.</p><p><b>(b) (3 points)</b> Evolve its component ratio and derive <i>dφ/dt=-2μ B/</i>ℏ for the declared convention.</p><p><b>(c) (3 points)</b> Describe the latitude trajectory and all conserved quantities.</p><p><b>(d) (3 points)</b> Add relaxation and dephasing separately and predict detector-count envelopes.</p>"
   },
   {
    "id": "FRQ-19",
