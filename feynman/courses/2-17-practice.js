@@ -105,7 +105,8 @@ Feynman.add('2-17', 'practice', {
     "Only when magnetic field is zero.",
     "To any contour drawn after the experiment.",
     "To a thin closed circuit made from the same material elements as it evolves."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -115,19 +116,21 @@ Feynman.add('2-17', 'practice', {
     "Faraday's law is experimentally false.",
     "Resistance becomes negative.",
     "The disc creates magnetic monopoles.",
-    "Moving charges in the rotating disc feel <b><i>v</i></b> <i>×</i> <b><i>B</i></b>, while the path changes material."
-   ]
+    "The rotating material has a radial <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> contribution along a path that crosses different parts of the disk."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>What is the ideal center-to-rim emf of a disc of radius <i>a</i> rotating at <i>ω</i> in uniform axial <i>B</i>?</p>",
+   "prompt": "<p>A conducting disk of radius <span class=\"fl-inline\">a</span> rotates at angular speed <span class=\"fl-inline\">\\omega</span> in a uniform axial field of magnitude <span class=\"fl-inline\">B</span>. What is the magnitude of the motional emf from center to rim?</p>",
    "choices": [
-    "<i>2Bω a<sup>2</sup></i>",
-    "<i>Bω a</i>",
-    "<i>B a<sup>2</sup>/ω</i>",
-    "<i>½Bω a<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">2B\\omega a^2</span>",
+    "<span class=\"fl-inline\">B\\omega a</span>",
+    "<span class=\"fl-inline\">Ba^2/\\omega</span>",
+    "<span class=\"fl-inline\">\\tfrac12 B\\omega a^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -138,29 +141,32 @@ Feynman.add('2-17', 'practice', {
     "The galvanometer must have zero resistance.",
     "Changing flux never produces emf.",
     "The magnetic field has no direction."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
    "prompt": "<p>What should replace the flux mnemonic when current paths switch through contacts?</p>",
    "choices": [
-    "Direct integration of <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> along the actual path.",
+    "Integrate <span class=\"fl-inline\">\\mathbf E+\\mathbf v_{\\rm material}\\times\\mathbf B</span> along the actual path.",
     "Ohm's law alone.",
     "Conservation of charge without force.",
     "An arbitrary area chosen for convenience."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>In axial symmetry, what is induced tangential field at radius <i>r</i> in terms of average enclosed field?</p>",
+   "prompt": "<p>At a fixed radius <span class=\"fl-inline\">r</span> in axial symmetry, what is the induced tangential electric field in terms of the average enclosed axial field <span class=\"fl-inline\">B_{\\rm av}</span>?</p>",
    "choices": [
-    "<i>E<sub>θ</sub>=-(r/2) dB<sub>av</sub>/dt</i>",
-    "<i>E<sub>θ</sub>=-2r dB<sub>av</sub>/dt</i>",
-    "<i>E<sub>θ</sub>=0</i>",
-    "<i>E<sub>θ</sub>=-B<sub>av</sub>/r</i>"
-   ]
+    "<span class=\"fl-inline\">E_\\theta=-(r/2)\\,dB_{\\rm av}/dt</span>",
+    "<span class=\"fl-inline\">E_\\theta=-2r\\,dB_{\\rm av}/dt</span>",
+    "<span class=\"fl-inline\">E_\\theta=0</span>",
+    "<span class=\"fl-inline\">E_\\theta=-B_{\\rm av}/r</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
@@ -171,18 +177,20 @@ Feynman.add('2-17', 'practice', {
     "The transverse magnetic field alone.",
     "The induced tangential electric field.",
     "A static scalar potential around the closed orbit."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>How does betatron momentum change scale with average-field change?</p>",
+   "prompt": "<p>At fixed radius <span class=\"fl-inline\">r</span> in an axially symmetric betatron, how does the signed tangential momentum of a charge <span class=\"fl-inline\">q</span> change with the average enclosed field? Use positive circulation about the positive field axis.</p>",
    "choices": [
-    "<i>Δ p=-qrΔ B<sub>av</sub>/2</i>",
-    "<i>Δ p=qΔ B<sub>av</sub>/r</i>",
-    "<i>Δ p=0</i>",
-    "<i>Δ p=qB<sub>orbit</sub><sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\Delta p_\\theta=-qr\\Delta B_{\\rm av}/2</span>",
+    "<span class=\"fl-inline\">\\Delta p_\\theta=q\\Delta B_{\\rm av}/r</span>",
+    "<span class=\"fl-inline\">\\Delta p_\\theta=0</span>",
+    "<span class=\"fl-inline\">\\Delta p_\\theta=qB_{\\rm orbit}^2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",

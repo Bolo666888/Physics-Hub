@@ -82,81 +82,81 @@ Feynman.add('2-17', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 9,
-  "why": "<p>That condition makes the moving boundary physically meaningful. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>On a thin closed material loop, the velocity used to transport the boundary is the velocity of the conductor itself. The flux derivative then includes both motion and field change. With sliding contacts one must check that the chosen contour accounts for the actual motional contributions.</p>",
   "other": {
-   "A": "<p>Resistance affects current, not the emf identity. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Then magnetic-flux induction is trivial. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>An arbitrary spatial outline need not follow current-carrying material. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Resistance affects current, not the emf identity.</p>",
+   "B": "<p>A magnetic field can be present. Its strength and the area projected onto it can both vary as the loop evolves.</p>",
+   "C": "<p>An arbitrary spatial outline need not follow current-carrying material.</p>"
   }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Direct Lorentz-force integration captures the center-to-rim emf. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Although stationary brushes define a fixed circuit outline, the disk material passing through that outline is moving. At radius <span class=\"fl-inline\">r</span> its speed is <span class=\"fl-inline\">\\omega r</span>. In an axial field the magnetic force per charge has radial component <span class=\"fl-inline\">\\omega rB</span>, whose integral along the disk can be nonzero despite constant flux through the fixed outline.</p>",
   "other": {
-   "A": "<p>Maxwell and Lorentz laws correctly predict the effect. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Ordinary positive resistance can be present. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>No monopoles are needed. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Maxwell and Lorentz laws correctly predict the effect.</p>",
+   "B": "<p>Ordinary positive resistance can be present.</p>",
+   "C": "<p>No monopoles are needed.</p>"
   }
  },
  "MCQ-11": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Integrating <i>Bω r</i> from zero to <i>a</i> gives the one-half factor. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>For parallel angular velocity and magnetic field, <span class=\"fl-inline\">\\mathbf v=\\omega r\\hat{\\boldsymbol\\varphi}</span> and <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B=\\omega rB\\hat{\\mathbf r}</span>. The rim moves fastest. Integrating all radial contributions gives</p><span class=\"fl-display\">\\mathcal E_{\\rm center\\to rim}=\\int_0^a B\\omega r\\,dr=\\tfrac12 B\\omega a^2.</span><p>Reversing either the rotation or the field reverses this polarity.</p>",
   "other": {
-   "A": "<p>The radial integral produces one half, not two. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>This has electric-field rather than voltage scaling. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Voltage grows with speed rather than falling. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>The radial integral produces one half, not two.</p>",
+   "B": "<p>This has electric-field rather than voltage scaling.</p>",
+   "C": "<p>Voltage grows with speed rather than falling.</p>"
   }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The flux mnemonic's persistent-material-loop assumption fails. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>A rocking contact can transfer the electrical path from one part of a plate to another. The geometric area assigned to a circuit can then change greatly while the plate elements move only slightly. In a steady field the small actual material velocities keep the motional emf small.</p>",
   "other": {
-   "B": "<p>Resistance is not the conceptual reason. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>It does for a fixed loop through Maxwell-Faraday field. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>It is uniform and directed; that is not the issue. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Resistance is not the conceptual reason.</p>",
+   "C": "<p>A changing magnetic field through a fixed loop does give electric circulation. The difficulty here concerns a change of circuit membership in a steady field.</p>",
+   "D": "<p>It is uniform and directed; that is not the issue.</p>"
   }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The basic local laws remain valid when a single material-loop flux is ambiguous. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Divide the actual current path into stationary and moving portions. Use the material velocity appropriate to each portion before adding the contributions.</p><span class=\"fl-display\">\\mathcal E=\\sum_j\\int_{C_j}(\\mathbf E+\\mathbf v_j\\times\\mathbf B)\\cdot d\\boldsymbol\\ell.</span><p>For a stationary return lead <span class=\"fl-inline\">\\mathbf v_j=0</span> even when the conducting disk or bar at its contact moves.</p>",
   "other": {
-   "B": "<p>Ohm's law needs an emf or field input. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Charge conservation does not determine the driving emf. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>That repeats the invalid step. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Ohm's law needs an emf or field input.</p>",
+   "C": "<p>Charge conservation does not determine the driving emf.</p>",
+   "D": "<p>That repeats the invalid step.</p>"
   }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Circulation is <i>2π rE<sub>θ</sub></i> and flux is <i>π r<sup>2</sup>B<sub>av</sub></i>. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Orient a fixed circular path positively about the axis. By symmetry the tangential electric field is the same at every point on the circle. Faraday's law gives</p><span class=\"fl-display\">2\\pi rE_\\theta=-\\frac{d}{dt}(\\pi r^2B_{\\rm av}),</span><span class=\"fl-display\">E_\\theta=-\\frac r2\\frac{dB_{\\rm av}}{dt}.</span><p>Here <span class=\"fl-inline\">B_{\\rm av}</span> is the signed area average over the whole enclosed disk.</p>",
   "other": {
-   "B": "<p>The circumference-to-area ratio gives one half. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Changing enclosed flux produces nonzero circulation. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>The time derivative is essential. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Dividing the enclosed area by the circumference gives <span class=\"fl-inline\">\\pi r^2/(2\\pi r)=r/2</span>.</p>",
+   "C": "<p>Changing enclosed flux produces nonzero circulation.</p>",
+   "D": "<p>The time derivative is essential.</p>"
   }
  },
  "MCQ-15": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Electric force has a component along motion and performs work. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>The particle's energy changes at the rate <span class=\"fl-inline\">q\\mathbf E\\cdot\\mathbf v</span> because the magnetic force is perpendicular to its velocity. In a betatron the induced <span class=\"fl-inline\">E_\\theta</span> supplies a tangential force, while the local axial magnetic field bends the orbit.</p>",
   "other": {
-   "A": "<p>Gravity is negligible and not the accelerator mechanism. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Magnetic force is perpendicular to velocity and does no work. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>A single-valued electrostatic potential gives zero loop work. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Gravity is negligible and not the accelerator mechanism.</p>",
+   "B": "<p>Magnetic force is perpendicular to velocity and does no work.</p>",
+   "D": "<p>A single-valued electrostatic potential gives zero loop work.</p>"
   }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Integrating tangential electric force at fixed radius gives this relation. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>For a circular orbit of fixed radius, write <span class=\"fl-inline\">p_\\theta</span> for the signed kinetic momentum component along increasing angle. Its rate of change is <span class=\"fl-inline\">qE_\\theta</span>. Integrate the induced field over time.</p><span class=\"fl-display\">\\Delta p_\\theta=q\\int E_\\theta\\,dt=-\\frac{qr}{2}\\Delta B_{\\rm av}.</span><p>Using a signed component keeps the charge and field orientations explicit.</p>",
   "other": {
-   "B": "<p>Radius belongs in the numerator and a factor one half is missing. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>The induced electric field changes momentum magnitude. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>This lacks time or field change and has wrong dimensions. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Radius belongs in the numerator and a factor one half is missing.</p>",
+   "C": "<p>The induced electric field changes momentum magnitude.</p>",
+   "D": "<p>This lacks time or field change and has wrong dimensions.</p>"
   }
  },
  "MCQ-17": {
