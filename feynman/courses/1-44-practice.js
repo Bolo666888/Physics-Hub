@@ -353,11 +353,12 @@ Feynman.add('1-44', 'practice', {
    "page": 10,
    "prompt": "<p>Which equation defines entropy change between two states?</p>",
    "choices": [
-    "<i>Δ S=Q<sub>actual</sub>T</i>",
-    "<i>Δ S=W/T</i> for every process",
-    "<i>Δ S=∫δ Q<sub>rev</sub>/T</i>",
-    "<i>Δ S=Δ U+W</i>"
-   ]
+    "<span class=\"fl-inline\">\\Delta S=Q_{\\rm actual} T</span>",
+    "<span class=\"fl-inline\">\\Delta S=W/T</span> for every process",
+    "<span class=\"fl-inline\">\\Delta S=\\int_1^2\\delta Q_{\\rm rev}/T</span>",
+    "<span class=\"fl-inline\">\\Delta S=\\Delta U+W</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-31",
@@ -368,7 +369,8 @@ Feynman.add('1-44', 'practice', {
     "the reversible integral <i>∫δ Q<sub>rev</sub>/T</i> is path independent",
     "entropy is identical to internal energy",
     "irreversible cycles conserve entropy"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-32",
@@ -379,7 +381,8 @@ Feynman.add('1-44', 'practice', {
     "negative",
     "undefined",
     "zero"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-33",
@@ -390,18 +393,20 @@ Feynman.add('1-44', 'practice', {
     "total entropy is always zero",
     "total entropy increases",
     "internal energy must increase"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-34",
    "page": 10,
    "prompt": "<p>One mole of ideal gas expands reversibly and isothermally from <i>V</i> to <i>2V</i>. Its entropy change is</p>",
    "choices": [
-    "<i>Rln2</i>",
-    "<i>2R</i>",
+    "<span class=\"fl-inline\">R\\ln 2</span>",
+    "<span class=\"fl-inline\">2R</span>",
     "zero",
-    "<i>-Rln2</i>"
-   ]
+    "<span class=\"fl-inline\">-R\\ln 2</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-35",
@@ -412,29 +417,32 @@ Feynman.add('1-44', 'practice', {
     "<i>Q=0</i>, <i>W&gt;0</i>, and <i>Δ S=0</i>",
     "<i>Q&gt;0</i>, <i>W=0</i>, and <i>Δ S=0</i>",
     "<i>Δ U&lt;0</i> and <i>Δ S&lt;0</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>The entropy generated when <i>600 J</i> of work is dissipated as heat in a body near <i>300 K</i> is approximately</p>",
+   "prompt": "<p>An insulated brake of large heat capacity dissipates <span class=\"fl-inline\">600\\,\\mathrm J</span> of mechanical work internally while remaining close to <span class=\"fl-inline\">300\\,\\mathrm K</span>. Approximately how much entropy is generated?</p>",
    "choices": [
     "<i>0.50 J K<sup>−1</sup></i>",
     "<i>180,000 J K<sup>−1</sup></i>",
     "<i>300 J K<sup>−1</sup></i>",
     "<i>2.00 J K<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Heat <i>Q</i> flows spontaneously from <i>T<sub>H</sub></i> to <i>T<sub>C</sub>&lt;T<sub>H</sub></i>. The total entropy change is</p>",
+   "prompt": "<p>Heat <span class=\"fl-inline\">Q&gt;0</span> flows spontaneously from a reservoir at <span class=\"fl-inline\">T_H</span> to another at <span class=\"fl-inline\">T_C&lt;T_H</span>. What is their total entropy change?</p>",
    "choices": [
-    "<i>Q(1/T<sub>H</sub>-1/T<sub>C</sub>)&lt;0</i>",
+    "<span class=\"fl-inline\">Q(1/T_H-1/T_C)&lt;0</span>",
     "zero for every amount of heat",
-    "<i>Q(1/T<sub>C</sub>-1/T<sub>H</sub>)&gt;0</i>",
-    "<i>Q(T<sub>H</sub>-T<sub>C</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">Q(1/T_C-1/T_H)&gt;0</span>",
+    "<span class=\"fl-inline\">Q(T_H-T_C)</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-38",
@@ -445,18 +453,20 @@ Feynman.add('1-44', 'practice', {
     "Every subsystem's entropy must increase in every process.",
     "Entropy cannot cross a boundary with heat.",
     "Refrigeration violates the second law because the cold space loses entropy."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>For an ideal gas with constant <i>C<sub>V</sub></i>, a general entropy change is</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">n</span> moles of ideal gas with constant molar heat capacity <span class=\"fl-inline\">C_V</span>, which expression gives the entropy change between two equilibrium states?</p>",
    "choices": [
-    "<i>nC<sub>V</sub>(T<sub>2</sub>-T<sub>1</sub>)+nR(V<sub>2</sub>-V<sub>1</sub>)</i>",
-    "<i>nC<sub>V</sub>ln(T<sub>2</sub>/T<sub>1</sub>)+nRln(V<sub>2</sub>/V<sub>1</sub>)</i>",
-    "<i>nRln(p<sub>2</sub>/p<sub>1</sub>)</i> only",
-    "<i>Q<sub>actual</sub>/T<sub>2</sub></i> for every path"
-   ]
+    "<span class=\"fl-inline\">nC_V(T_2-T_1)+nR(V_2-V_1)</span>",
+    "<span class=\"fl-inline\">nC_V\\ln(T_2/T_1)+nR\\ln(V_2/V_1)</span>",
+    "<span class=\"fl-inline\">nR\\ln(p_2/p_1)</span> only",
+    "<span class=\"fl-inline\">Q_{\\rm actual}/T_2</span> for every path"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-40",
@@ -467,7 +477,8 @@ Feynman.add('1-44', 'practice', {
     "It is energy lost from the universe.",
     "It is always equal to heat transferred.",
     "It is negative for friction."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-41",

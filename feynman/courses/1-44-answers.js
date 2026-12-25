@@ -292,7 +292,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-30": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Entropy difference is the reversible-path integral of heat divided by absolute temperature.</p><p>The reversible subscript is indispensable even when the actual process between the endpoints is irreversible.</p>",
+  "why": "<p>Choose a reversible route between the equilibrium states. At each step divide the heat entering the system reversibly by the absolute temperature at that step and integrate,</p><span class=\"fl-display\">\\Delta S=\\int_1^2\\frac{\\delta Q_{\\rm rev}}{T}.</span><p>The result also gives the entropy change if the actual path was irreversible, since the endpoints fix <span class=\"fl-inline\">S_2-S_1</span>.</p>",
   "other": {
    "A": "<p>Multiplying heat by temperature has wrong units and no entropy definition.</p>",
    "B": "<p>Frictional <i>W/T</i> can estimate generated entropy in a special case, not every state change.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 10,
-  "why": "<p>An actually irreversible process has positive entropy generation, so an isolated system has <i>Δ S<sub>isolated</sub>=S<sub>gen</sub>&gt;0</i>. Equality belongs to the reversible ideal limit, not to the irreversible process named in the stem.</p><p>The broader inequality is <i>Δ S<sub>isolated</sub>≥0</i>: strict inequality diagnoses irreversibility, while equality describes a reversible limiting process.</p>",
+  "why": "<p>Isolation rules out entropy transfer by heat or matter. The entropy balance reduces to</p><span class=\"fl-display\">\\Delta S_{\\rm isolated}=S_{\\rm gen}.</span><p>An irreversible process generates positive entropy. Equality to zero would require the reversible limit.</p>",
   "other": {
    "A": "<p>An isolated total cannot spontaneously lose entropy.</p>",
    "B": "<p>An actually irreversible evolution of an isolated system produces a positive entropy change, not zero.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 10,
-  "why": "<p><i>Δ S=nRln(V<sub>2</sub>/V<sub>1</sub>)=Rln2</i> for one mole.</p><p>The gas absorbs heat <i>Q=RTln2</i>, and division by <i>T</i> produces the answer.</p>",
+  "why": "<p>For the one mole of ideal gas, the reversible isothermal work is also the heat absorbed because internal energy stays fixed. Divide the heat by <span class=\"fl-inline\">T</span>,</p><span class=\"fl-display\">\\Delta S=\\frac1T\\int_V^{2V}\\frac{RT}{V'}\\,dV'</span><span class=\"fl-display\">=R\\ln 2.</span><p>The expansion increases the entropy of the gas. The reservoir loses the same amount.</p>",
   "other": {
    "B": "<p>Entropy depends logarithmically, not linearly, on the volume ratio.</p>",
    "C": "<p>Isothermal does not mean isentropic; heat enters during reversible expansion.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Vacuum expansion has zero boundary work, insulation gives zero heat, and the endpoint entropy increase is <i>Rln2</i>.</p><p>This is the classic warning that <i>Δ S≠ Q<sub>actual</sub>/T</i> for an irreversible path.</p>",
+  "why": "<p>Insulation gives <span class=\"fl-inline\">Q=0</span> and expansion against vacuum gives <span class=\"fl-inline\">W=0</span>. Hence <span class=\"fl-inline\">\\Delta U=0</span>. An ideal gas ends at its initial temperature. Use an imagined reversible isotherm between those same endpoints to compute</p><span class=\"fl-display\">\\Delta S=R\\ln(2V/V)=R\\ln 2.</span><p>This entropy was generated internally during the actual free expansion.</p>",
   "other": {
    "B": "<p>No external pressure means no expansion work; entropy does not remain zero.</p>",
    "C": "<p>The container is insulated, so actual heat transfer vanishes.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 11,
-  "why": "<p><i>S<sub>gen</sub> ≈ W/T=600/300=2.00 J K<sup>−1</sup></i>.</p><p>Friction conserves energy while degrading organized work into thermal motion and generating positive entropy.</p>",
+  "why": "<p>Work delivers energy without bringing entropy into the body. As organized motion dissipates, the thermal energy rises by <span class=\"fl-inline\">600\\,\\mathrm J</span> at nearly constant temperature. The entropy generated is approximately</p><span class=\"fl-display\">S_{\\rm gen}\\simeq\\frac{600\\,\\mathrm J}{300\\,\\mathrm K}=2.00\\,\\mathrm{J/K}.</span>",
   "other": {
    "A": "<p>It would require dividing by <i>1200 K</i>, not the stated temperature.</p>",
    "B": "<p>Multiplying energy by temperature gives wrong units.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The cold body gains <i>Q/T<sub>C</sub></i>, the hot body loses <i>Q/T<sub>H</sub></i>, and the difference is positive.</p><p>Because <i>1/T<sub>C</sub>&gt;1/T<sub>H</sub></i>, the cold-side gain exceeds the hot-side loss.</p>",
+  "why": "<p>The hot reservoir loses <span class=\"fl-inline\">Q/T_H</span> and the cold reservoir gains <span class=\"fl-inline\">Q/T_C</span>. Adding their signed changes gives</p><span class=\"fl-display\">\\Delta S=Q\\left(\\frac1{T_C}-\\frac1{T_H}\\right)&gt;0.</span><p>The colder reservoir gains more entropy per joule of heat exchanged.</p>",
   "other": {
    "A": "<p>It reverses the terms and predicts forbidden negative total entropy for spontaneous flow.</p>",
    "B": "<p>Zero is approached only when the temperature difference becomes infinitesimal.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-39": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Integrating <i>dS=nC<sub>V</sub>dT/T+nR dV/V</i> gives this endpoint relation.</p><p>Both logarithm arguments are dimensionless. Equivalent pressure-temperature forms may be derived using the ideal-gas equation.</p>",
+  "why": "<p>Along a reversible route use <span class=\"fl-inline\">\\delta Q_{\\rm rev}=nC_VdT+p\\,dV</span> and <span class=\"fl-inline\">p=nRT/V</span>. Divide by <span class=\"fl-inline\">T</span> before integrating each term,</p><span class=\"fl-display\">dS=nC_V\\frac{dT}{T}+nR\\frac{dV}{V},</span><span class=\"fl-display\">\\Delta S=nC_V\\ln\\frac{T_2}{T_1}+nR\\ln\\frac{V_2}{V_1}.</span><p>Both logarithms have dimensionless arguments. The result depends only on the equilibrium endpoints.</p>",
   "other": {
    "A": "<p>State ratios enter logarithmically; the linear expression also has inconsistent dimensions.</p>",
    "C": "<p>Pressure alone cannot specify a general two-variable state change.</p>",
