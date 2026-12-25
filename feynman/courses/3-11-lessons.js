@@ -28,12 +28,6 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "heading": "Self-check - Reconstruct a mixed state",
-    "kind": "check",
-    "body": "<p>Separate ensembles give positive fractions of <span class=\"fl-inline\">0.80</span>, <span class=\"fl-inline\">0.50</span> and <span class=\"fl-inline\">0.70</span> along <span class=\"fl-inline\">x,y,z</span>. Treat these fractions as exact. Is the state pure, and what fraction should pass a positive analyzer along <span class=\"fl-inline\">(1,0,1)/\\sqrt2</span>?</p>",
-    "answer": "<p>Convert each positive fraction to an imbalance <span class=\"fl-inline\">2P_+-1</span>. This gives <span class=\"fl-inline\">\\mathbf r=(0.6,0,0.4)</span>, with squared length <span class=\"fl-inline\">0.52&lt;1</span>, a mixed state.</p><span class=\"fl-display\">P_+=\\tfrac12\\left(1+\\frac{0.6+0.4}{\\sqrt2}\\right)\\simeq0.854.</span><p>The analyzer axis is normalized. Omitting its <span class=\"fl-inline\">\\sqrt2</span> would incorrectly predict perfect transmission.</p>"
-   },
-   {
     "body": "<p>The matrices are not three numerical components of a tiny classical spin. They are noncommuting operators whose matrix entries depend on the chosen basis.</p>",
     "heading": "Common mistake",
     "kind": "alert"
@@ -52,6 +46,12 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Now <span class=\"fl-inline\">\\langle N\\rangle=-4/5</span>. The positive projector has expectation <span class=\"fl-inline\">(1-4/5)/2=0.10</span>. The complementary projector <span class=\"fl-inline\">(I-N)/2</span> has expectation 0.90, and the two probabilities sum to one.</p>"
+   },
+   {
+    "heading": "Self-check - Reconstruct a mixed state",
+    "kind": "check",
+    "body": "<p>Separate ensembles give positive fractions of <span class=\"fl-inline\">0.80</span>, <span class=\"fl-inline\">0.50</span> and <span class=\"fl-inline\">0.70</span> along <span class=\"fl-inline\">x,y,z</span>. Treat these fractions as exact. Is the state pure, and what fraction should pass a positive analyzer along <span class=\"fl-inline\">(1,0,1)/\\sqrt2</span>?</p>",
+    "answer": "<p>Convert each positive fraction to an imbalance <span class=\"fl-inline\">2P_+-1</span>. This gives <span class=\"fl-inline\">\\mathbf r=(0.6,0,0.4)</span>, with squared length <span class=\"fl-inline\">0.52&lt;1</span>, a mixed state.</p><span class=\"fl-display\">P_+=\\tfrac12\\left(1+\\frac{0.6+0.4}{\\sqrt2}\\right)\\simeq0.854.</span><p>The analyzer axis is normalized. Omitting its <span class=\"fl-inline\">\\sqrt2</span> would incorrectly predict perfect transmission.</p>"
    }
   ]
  },
@@ -84,12 +84,6 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "heading": "Self-check - A changing basis with no applied field",
-    "kind": "check",
-    "body": "<p>A closed two-state system has <span class=\"fl-inline\">H=0</span>. Use moving basis columns <span class=\"fl-inline\">V(t)=e^{-i\\omega t\\sigma_z/2}</span>. What generator appears in the new coordinates, and what happens to the physical state?</p>",
-    "answer": "<p>Since <span class=\"fl-inline\">V^\\dagger\\dot V=-i\\omega\\sigma_z/2</span>, the moving-coordinate equation contains</p><span class=\"fl-display\">H'_{\\rm gen}=-i\\hbar V^\\dagger\\dot V=-\\hbar\\omega\\sigma_z/2.</span><p>Its solution is <span class=\"fl-inline\">C'(t)=V^\\dagger(t)C(0)</span>. Transforming back gives <span class=\"fl-inline\">V(t)C'(t)=C(0)</span>, so fixed laboratory measurements remain unchanged.</p>"
-   },
-   {
     "body": "<p>The shorthand <i>i</i>ℏ <i>d/dt=Ĥ</i> is a dynamical statement about how both sides act on allowed states, not a context-free identification of two unrelated operations.</p>",
     "heading": "Common mistake",
     "kind": "alert"
@@ -108,6 +102,12 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The adjoint maps <span class=\"fl-inline\">|+\\rangle</span> back to <span class=\"fl-inline\">|-\\rangle</span>. The product <span class=\"fl-inline\">\\sigma_+^\\dagger\\sigma_+=|-\\rangle\\langle-|</span> projects onto the initial state from which raising is possible. The reversed product projects onto <span class=\"fl-inline\">|+\\rangle</span> instead.</p>"
+   },
+   {
+    "heading": "Self-check - A changing basis with no applied field",
+    "kind": "check",
+    "body": "<p>A closed two-state system has <span class=\"fl-inline\">H=0</span>. Use moving basis columns <span class=\"fl-inline\">V(t)=e^{-i\\omega t\\sigma_z/2}</span>. What generator appears in the new coordinates, and what happens to the physical state?</p>",
+    "answer": "<p>Since <span class=\"fl-inline\">V^\\dagger\\dot V=-i\\omega\\sigma_z/2</span>, the moving-coordinate equation contains</p><span class=\"fl-display\">H'_{\\rm gen}=-i\\hbar V^\\dagger\\dot V=-\\hbar\\omega\\sigma_z/2.</span><p>Its solution is <span class=\"fl-inline\">C'(t)=V^\\dagger(t)C(0)</span>. Transforming back gives <span class=\"fl-inline\">V(t)C'(t)=C(0)</span>, so fixed laboratory measurements remain unchanged.</p>"
    }
   ]
  },
@@ -140,12 +140,6 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "heading": "Self-check - Which pulse comes first?",
-    "kind": "check",
-    "body": "<p>A state starts along <span class=\"fl-inline\">+z</span>. Apply active right-angle rotations first about <span class=\"fl-inline\">y</span> and then about <span class=\"fl-inline\">z</span>, using the right-hand rule. Which direction results? Reverse the order and compare the positive <span class=\"fl-inline\">x</span> probabilities.</p>",
-    "answer": "<p>The <span class=\"fl-inline\">y</span> turn sends <span class=\"fl-inline\">+z</span> to <span class=\"fl-inline\">+x</span>. The subsequent <span class=\"fl-inline\">z</span> turn sends <span class=\"fl-inline\">+x</span> to <span class=\"fl-inline\">+y</span>, giving <span class=\"fl-inline\">P(+x)=1/2</span>. In reverse order the <span class=\"fl-inline\">z</span> turn leaves the initial direction fixed. The <span class=\"fl-inline\">y</span> turn then sends it to <span class=\"fl-inline\">+x</span>, giving <span class=\"fl-inline\">P(+x)=1</span>.</p><p>The same calculation with spinors uses <span class=\"fl-inline\">R_j=(I-i\\sigma_j)/\\sqrt2</span>. Only the second ordering lets the initial <span class=\"fl-inline\">z</span> turn act as a global phase.</p>"
-   },
-   {
     "body": "<p>Mathematical precession in representative space does not imply spatial rotation of ammonia or any other generic two-state object.</p>",
     "heading": "Common mistake",
     "kind": "alert"
@@ -164,6 +158,12 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The rotation axis is now transverse to the initial direction, so <span class=\"fl-inline\">P_-=\\sin^2(3Jt/\\hbar)</span> reaches one. Its first maximum is at <span class=\"fl-inline\">\\pi\\hbar/(6J)</span>. The smaller energy gap makes the oscillation slower while allowing complete transfer.</p>"
+   },
+   {
+    "heading": "Self-check - Which pulse comes first?",
+    "kind": "check",
+    "body": "<p>A state starts along <span class=\"fl-inline\">+z</span>. Apply active right-angle rotations first about <span class=\"fl-inline\">y</span> and then about <span class=\"fl-inline\">z</span>, using the right-hand rule. Which direction results? Reverse the order and compare the positive <span class=\"fl-inline\">x</span> probabilities.</p>",
+    "answer": "<p>The <span class=\"fl-inline\">y</span> turn sends <span class=\"fl-inline\">+z</span> to <span class=\"fl-inline\">+x</span>. The subsequent <span class=\"fl-inline\">z</span> turn sends <span class=\"fl-inline\">+x</span> to <span class=\"fl-inline\">+y</span>, giving <span class=\"fl-inline\">P(+x)=1/2</span>. In reverse order the <span class=\"fl-inline\">z</span> turn leaves the initial direction fixed. The <span class=\"fl-inline\">y</span> turn then sends it to <span class=\"fl-inline\">+x</span>, giving <span class=\"fl-inline\">P(+x)=1</span>.</p><p>The same calculation with spinors uses <span class=\"fl-inline\">R_j=(I-i\\sigma_j)/\\sqrt2</span>. Only the second ordering lets the initial <span class=\"fl-inline\">z</span> turn act as a global phase.</p>"
    }
   ]
  },
@@ -196,12 +196,6 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "heading": "Self-check - More sheets between crossed axes",
-    "kind": "check",
-    "body": "<p>An <span class=\"fl-inline\">x</span>-polarized photon passes through <span class=\"fl-inline\">N</span> ideal sheets whose axes advance by equal steps from <span class=\"fl-inline\">x</span> to <span class=\"fl-inline\">y</span>, ending with the <span class=\"fl-inline\">y</span> sheet. What is the transmission for <span class=\"fl-inline\">N=2</span> and <span class=\"fl-inline\">N=4</span>? Why does it increase?</p>",
-    "answer": "<p>Each successful step turns the polarization by <span class=\"fl-inline\">\\pi/(2N)</span>, so</p><span class=\"fl-display\">P_N=\\cos^{2N}\\!\\left(\\frac{\\pi}{2N}\\right).</span><p>For two sheets the result is <span class=\"fl-inline\">1/4</span> and for four it is <span class=\"fl-inline\">\\cos^8(\\pi/8)\\simeq0.531</span>. The rejected fraction at each small step scales as the square of the angle. Doubling the number of small turns roughly quarters the loss per turn. This assumes ideal sheets with no extra absorption.</p>"
-   },
-   {
     "body": "<p>A probability of three quarters does not mean three quarters of one photon passes. It predicts the fraction of whole-photon transmission events over repetitions.</p>",
     "heading": "Common mistake",
     "kind": "alert"
@@ -220,6 +214,12 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The linear polarization rotates by <span class=\"fl-inline\">\\pi/2</span>. Its overlap with the original linear direction vanishes, so an ideal polarizer that was fully transmitting becomes completely blocking.</p>"
+   },
+   {
+    "heading": "Self-check - More sheets between crossed axes",
+    "kind": "check",
+    "body": "<p>An <span class=\"fl-inline\">x</span>-polarized photon passes through <span class=\"fl-inline\">N</span> ideal sheets whose axes advance by equal steps from <span class=\"fl-inline\">x</span> to <span class=\"fl-inline\">y</span>, ending with the <span class=\"fl-inline\">y</span> sheet. What is the transmission for <span class=\"fl-inline\">N=2</span> and <span class=\"fl-inline\">N=4</span>? Why does it increase?</p>",
+    "answer": "<p>Each successful step turns the polarization by <span class=\"fl-inline\">\\pi/(2N)</span>, so</p><span class=\"fl-display\">P_N=\\cos^{2N}\\!\\left(\\frac{\\pi}{2N}\\right).</span><p>For two sheets the result is <span class=\"fl-inline\">1/4</span> and for four it is <span class=\"fl-inline\">\\cos^8(\\pi/8)\\simeq0.531</span>. The rejected fraction at each small step scales as the square of the angle. Doubling the number of small turns roughly quarters the loss per turn. This assumes ideal sheets with no extra absorption.</p>"
    }
   ]
  },
@@ -252,12 +252,6 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "heading": "Self-check - Unequal detector efficiencies",
-    "kind": "check",
-    "body": "<p>At one instant <span class=\"fl-inline\">40\\%</span> of the surviving kaons are antiparticles. The detector tags half the antiparticles and every other surviving kaon of the ordinary flavor with unit efficiency. What fraction of the recorded tags are antiparticles?</p>",
-    "answer": "<p>For every 100 survivors expect 40 antiparticles and 60 ordinary kaons. The efficiencies give 20 and 60 recorded tags, respectively.</p><span class=\"fl-display\">F_{\\bar K}^{\\rm det}=\\frac{0.5(0.40)}{0.5(0.40)+1(0.60)}=0.25.</span><p>Counting the recorded tags alone underestimates the antiparticle fraction. Dividing the 20 by its efficiency recovers 40 and restores the original fraction.</p>"
-   },
-   {
     "body": "<p>Equality of forward and reverse effective amplitudes does not make them real when the reduced system can lose probability through decay.</p>",
     "heading": "Common mistake",
     "kind": "alert"
@@ -276,6 +270,12 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Setting <span class=\"fl-inline\">z=0</span> gives <span class=\"fl-inline\">1/4</span> in each flavor and survival probability <span class=\"fl-inline\">1/2</span>. Half of the survivors therefore have the opposite flavor. This limit treats the longer-lived component as stable over the interval of interest.</p>"
+   },
+   {
+    "heading": "Self-check - Unequal detector efficiencies",
+    "kind": "check",
+    "body": "<p>At one instant <span class=\"fl-inline\">40\\%</span> of the surviving kaons are antiparticles. The detector tags half the surviving antiparticles and all surviving ordinary kaons. What fraction of the recorded tags are antiparticles?</p>",
+    "answer": "<p>For every 100 survivors expect 40 antiparticles and 60 ordinary kaons. The efficiencies give 20 and 60 recorded tags, respectively.</p><span class=\"fl-display\">F_{\\bar K}^{\\rm det}=\\frac{0.5(0.40)}{0.5(0.40)+1(0.60)}=0.25.</span><p>Counting the recorded tags alone underestimates the antiparticle fraction. Dividing the 20 by its efficiency recovers 40 and restores the original fraction.</p>"
    }
   ]
  },
@@ -308,12 +308,6 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "heading": "Self-check - Dark state with unequal couplings",
-    "kind": "check",
-    "body": "<p>A three-state chain has zero diagonal energies. The only couplings are <span class=\"fl-inline\">H_{12}=H_{21}=J</span> and <span class=\"fl-inline\">H_{23}=H_{32}=2J</span> with <span class=\"fl-inline\">J\\ne0</span>. Which normalized superposition of the outer sites keeps the middle empty? Would equal and opposite amplitudes still work?</p>",
-    "answer": "<p>For column <span class=\"fl-inline\">(a,0,c)^T</span> the middle entry of <span class=\"fl-inline\">H|\\psi\\rangle</span> is <span class=\"fl-inline\">Ja+2Jc</span>. Cancellation requires <span class=\"fl-inline\">a=-2c</span>. Both outer entries also vanish because the middle component is zero, so</p><span class=\"fl-display\">|D\\rangle=\\frac{2|1\\rangle-|3\\rangle}{\\sqrt5},\\qquad H|D\\rangle=0.</span><p>An equal-weight difference would give a nonzero middle entry <span class=\"fl-inline\">-J/\\sqrt2</span>. The larger amplitude must sit on the more weakly coupled end.</p>"
-   },
-   {
     "body": "<p>Degenerate eigenvectors are not uniquely determined, and two arbitrary vectors returned for one repeated eigenvalue are not automatically orthogonal.</p>",
     "heading": "Common mistake",
     "kind": "alert"
@@ -332,6 +326,12 @@ Feynman.add('3-11', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The overlap with the unique symmetric eigenvector is <span class=\"fl-inline\">1/\\sqrt3</span>, giving probability <span class=\"fl-inline\">1/3</span>. Completeness places the remaining <span class=\"fl-inline\">2/3</span> in the degenerate subspace. Any orthonormal pair spanning it yields the same sum of probabilities.</p>"
+   },
+   {
+    "heading": "Self-check - Dark state with unequal couplings",
+    "kind": "check",
+    "body": "<p>A three-state chain has zero diagonal energies. The only couplings are <span class=\"fl-inline\">H_{12}=H_{21}=J</span> and <span class=\"fl-inline\">H_{23}=H_{32}=2J</span> with <span class=\"fl-inline\">J\\ne0</span>. Which normalized superposition of the outer sites keeps the middle empty? Would equal and opposite amplitudes still work?</p>",
+    "answer": "<p>For column <span class=\"fl-inline\">(a,0,c)^T</span> the middle entry of <span class=\"fl-inline\">H|\\psi\\rangle</span> is <span class=\"fl-inline\">Ja+2Jc</span>. Cancellation requires <span class=\"fl-inline\">a=-2c</span>. Both outer entries also vanish because the middle component is zero, so</p><span class=\"fl-display\">|D\\rangle=\\frac{2|1\\rangle-|3\\rangle}{\\sqrt5},\\qquad H|D\\rangle=0.</span><p>An equal-weight difference would give a nonzero middle entry <span class=\"fl-inline\">-J/\\sqrt2</span>. The larger amplitude must sit on the more weakly coupled end.</p>"
    }
   ]
  },

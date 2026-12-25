@@ -84,12 +84,6 @@ Feynman.add('3-09', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "heading": "Self-check - Dipole or polarizability?",
-    "kind": "check",
-    "body": "<p>The weak-field lower level has energy shift <span class=\"fl-inline\">-b\\mathcal E^2</span> with <span class=\"fl-inline\">b&gt;0</span>. If the applied field doubles within this regime, what happens to the shift, induced dipole and polarizability?</p>",
-    "answer": "<p>The shift becomes four times as large in magnitude. Differentiating once gives the dipole and differentiating again gives the polarizability.</p><span class=\"fl-display\">p_- = 2b\\mathcal E,\\qquad \\alpha=\\frac{dp_-}{d\\mathcal E}=2b.</span><p>The dipole doubles, while the polarizability stays fixed. The different field dependence distinguishes the two quantities.</p>"
-   },
-   {
     "body": "<p>A uniform electric field can shift and mix internal states without accelerating the center of mass. Translational separation requires a spatial gradient of the state energy.</p>",
     "heading": "Common mistake",
     "kind": "alert"
@@ -114,6 +108,12 @@ Feynman.add('3-09', 'lessons', [
     "heading": "Self-check - Which branch seeks a stronger field",
     "kind": "check",
     "answer": "<p>When <span class=\"fl-inline\">\\mu|\\mathcal E|\\ll A</span>, the denominator is approximately <span class=\"fl-inline\">A</span>. Both the field and its derivative double, multiplying each force by four. Reversing the profile flips both factors together and leaves each deflection unchanged.</p>"
+   },
+   {
+    "heading": "Self-check - Dipole or polarizability?",
+    "kind": "check",
+    "body": "<p>The weak-field lower level has energy shift <span class=\"fl-inline\">-b\\mathcal E^2</span> with <span class=\"fl-inline\">b&gt;0</span>. If the applied field doubles within this regime, what happens to the shift, induced dipole and polarizability?</p>",
+    "answer": "<p>The shift becomes four times as large in magnitude. Differentiating once gives the dipole and differentiating again gives the polarizability.</p><span class=\"fl-display\">p_- = 2b\\mathcal E,\\qquad \\alpha=\\frac{dp_-}{d\\mathcal E}=2b.</span><p>The dipole doubles, while the polarizability stays fixed. The different field dependence distinguishes the two quantities.</p>"
    }
   ]
  },
@@ -314,12 +314,6 @@ Feynman.add('3-09', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "heading": "Self-check - The same spectrum in two units",
-    "kind": "check",
-    "body": "<p>A source is flat across a narrow band of width <span class=\"fl-inline\">B</span> hertz. The spectrometer switches its horizontal axis from <span class=\"fl-inline\">\\nu</span> to <span class=\"fl-inline\">\\omega</span>. What happens to the bandwidth, the plotted intensity per unit frequency and the predicted absorption rate?</p>",
-    "answer": "<p>The band now spans <span class=\"fl-inline\">2\\pi B</span> radians per second. The same intensity is spread over a numerical interval larger by <span class=\"fl-inline\">2\\pi</span>, so the density is smaller by that factor.</p><span class=\"fl-display\">\\mathcal I_\\omega\\,d\\omega=\\mathcal I_\\nu\\,d\\nu,\\qquad\\mathcal I_\\omega=\\frac{\\mathcal I_\\nu}{2\\pi}.</span><p>Converting the coefficient as well as the density leaves the predicted absorption rate unchanged.</p>"
-   },
-   {
     "body": "<p>Absorption and stimulated emission are not different coupling mechanisms; they are opposite population changes driven by the same matrix element. Net amplification depends on populations and cavity loss.</p>",
     "heading": "Common mistake",
     "kind": "alert"
@@ -344,6 +338,12 @@ Feynman.add('3-09', 'lessons', [
     "heading": "Self-check - Net energy transfer from a population imbalance",
     "kind": "check",
     "answer": "<p>Expect <span class=\"fl-inline\">70(0.02)=1.4</span> emissions and <span class=\"fl-inline\">30(0.02)=0.6</span> absorptions. The total expected number of events is two. The field gains <span class=\"fl-inline\">1.4-0.6=0.8</span> photons on average, with integer photon changes in each actual run.</p>"
+   },
+   {
+    "heading": "Self-check - The same spectrum in two units",
+    "kind": "check",
+    "body": "<p>A source is flat across a narrow band of width <span class=\"fl-inline\">B</span> hertz. The spectrometer switches its horizontal axis from <span class=\"fl-inline\">\\nu</span> to <span class=\"fl-inline\">\\omega</span>. What happens to the bandwidth, the plotted intensity per unit frequency and the predicted absorption rate?</p>",
+    "answer": "<p>The band now spans <span class=\"fl-inline\">2\\pi B</span> radians per second. The same intensity is spread over a numerical interval larger by <span class=\"fl-inline\">2\\pi</span>, so the density is smaller by that factor.</p><span class=\"fl-display\">\\mathcal I_\\omega\\,d\\omega=\\mathcal I_\\nu\\,d\\nu,\\qquad\\mathcal I_\\omega=\\frac{\\mathcal I_\\nu}{2\\pi}.</span><p>Converting the coefficient as well as the density leaves the predicted absorption rate unchanged.</p>"
    }
   ]
  },

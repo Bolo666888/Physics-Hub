@@ -432,12 +432,6 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "heading": "Self-check - Voltage reversal at a junction",
-    "kind": "check",
-    "body": "<p>Two ideal junctions start at <span class=\"fl-inline\">\\delta_0=\\pi/2</span>. Apply constant voltages of equal magnitude and opposite sign. At what fraction of a period does the first current zero occur in each junction?</p>",
-    "answer": "<p>The phases move in opposite directions at speed <span class=\"fl-inline\">\\omega=|qV|/\\hbar</span>. Both currents follow <span class=\"fl-inline\">J_c\\sin(\\pi/2\\pm\\omega t)=J_c\\cos(\\omega t)</span>. The first zeros occur at <span class=\"fl-inline\">\\omega t=\\pi/2</span>, one quarter of a period, when one phase reaches <span class=\"fl-inline\">0</span> and the other reaches <span class=\"fl-inline\">\\pi</span>.</p>"
-   },
-   {
     "body": "<p>A constant dc voltage does not produce a constant ideal Josephson supercurrent. It produces steadily advancing phase and an ac current.</p>",
     "heading": "Common mistake",
     "kind": "alert"
@@ -456,6 +450,12 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>At <span class=\"fl-inline\">\\phi=\\pi/2</span> the cosine vanishes. The maximum is <span class=\"fl-inline\">\\sqrt{6^2+4^2}=\\sqrt{52}\\simeq7.21</span> microamperes, above the midpoint of 6. Increasing the flux by <span class=\"fl-inline\">\\Phi_0</span> adds a full <span class=\"fl-inline\">2\\pi</span> to the relative phase and restores the same maximum.</p>"
+   },
+   {
+    "heading": "Self-check - Voltage reversal at a junction",
+    "kind": "check",
+    "body": "<p>Two ideal junctions start at <span class=\"fl-inline\">\\delta_0=\\pi/2</span>. Apply constant voltages of equal magnitude and opposite sign. At what fraction of a period does the first current zero occur in each junction?</p>",
+    "answer": "<p>The phases move in opposite directions at speed <span class=\"fl-inline\">\\omega=|qV|/\\hbar</span>. Both currents follow <span class=\"fl-inline\">J_c\\sin(\\pi/2\\pm\\omega t)=J_c\\cos(\\omega t)</span>. The first zeros occur at <span class=\"fl-inline\">\\omega t=\\pi/2</span>, one quarter of a period, when one phase reaches <span class=\"fl-inline\">0</span> and the other reaches <span class=\"fl-inline\">\\pi</span>.</p>"
    }
   ]
  },

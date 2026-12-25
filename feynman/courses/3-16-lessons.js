@@ -28,12 +28,6 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "heading": "Self-check - Where the continuum approximation fails",
-    "kind": "check",
-    "body": "<p>For a component <span class=\"fl-inline\">C_n=e^{iknb}</span>, compare the exact kinetic energy relative to the band bottom with <span class=\"fl-inline\">Ab^2 k^2</span> at <span class=\"fl-inline\">kb=\\pi</span>. Why do they differ?</p>",
-    "answer": "<p>Substitution gives <span class=\"fl-inline\">E-E_{\\min}=2A[1-\\cos(kb)]</span> for <span class=\"fl-inline\">A&gt;0</span>. At <span class=\"fl-inline\">kb=\\pi</span> this equals <span class=\"fl-inline\">4A</span>, while the quadratic approximation gives <span class=\"fl-inline\">\\pi^2 A</span>. The phase changes by half a turn over a single site, so the Taylor truncation valid for <span class=\"fl-inline\">|kb|\\ll1</span> fails.</p>"
-   },
-   {
     "body": "<p>The continuum equation is not ordinary diffusion with a complex decoration: its imaginary time coefficient preserves norm and permits reversible interference.</p>",
     "heading": "Common mistake",
     "kind": "alert"
@@ -52,6 +46,12 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The product <span class=\"fl-inline\">Ab^2</span> must stay fixed, so <span class=\"fl-inline\">A</span> quadruples. The leading relative correction scales with <span class=\"fl-inline\">b^2</span> and falls to one quarter of its old magnitude, about 0.083 percent. Reference all energies to the corresponding band bottom.</p>"
+   },
+   {
+    "heading": "Self-check - Where the continuum approximation fails",
+    "kind": "check",
+    "body": "<p>For a component <span class=\"fl-inline\">C_n=e^{iknb}</span>, compare the exact kinetic energy relative to the band bottom with <span class=\"fl-inline\">Ab^2 k^2</span> at <span class=\"fl-inline\">kb=\\pi</span>. Why do they differ?</p>",
+    "answer": "<p>Substitution gives <span class=\"fl-inline\">E-E_{\\min}=2A[1-\\cos(kb)]</span> for <span class=\"fl-inline\">A&gt;0</span>. At <span class=\"fl-inline\">kb=\\pi</span> this equals <span class=\"fl-inline\">4A</span>, while the quadratic approximation gives <span class=\"fl-inline\">\\pi^2 A</span>. The phase changes by half a turn over a single site, so the Taylor truncation valid for <span class=\"fl-inline\">|kb|\\ll1</span> fails.</p>"
    }
   ]
  },
