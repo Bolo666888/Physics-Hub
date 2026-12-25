@@ -674,31 +674,36 @@ Feynman.add('2-31', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Cauchy traction theorem",
-   "prompt": "<p>A tiny tetrahedron has one arbitrary face and three coordinate-aligned faces.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A small tetrahedron has one inclined face of area <span class=\"fl-inline\">A</span> and unit outward normal <span class=\"fl-inline\">\\mathbf n</span> in the positive octant. Its other faces point along the negative coordinate axes. Assume bounded body-force density, acceleration and smooth traction.</p><p><b>(a) (3 points)</b> Compare the scaling of the terms in the force balance as the linear size <span class=\"fl-inline\">h</span> shrinks.</p><p><b>(b) (3 points)</b> Express the three projected areas and derive the traction on the inclined face.</p><p><b>(c) (3 points)</b> Define the stress matrix and count how many components suffice before torque balance.</p><p><b>(d) (3 points)</b> Reverse the cut normal and check the sign.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Stress balance equation",
-   "prompt": "<p>A spatially varying stress field and body force accelerate a continuum.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A material volume <span class=\"fl-inline\">V(t)</span> has density <span class=\"fl-inline\">\\rho</span>, acceleration <span class=\"fl-inline\">\\mathbf a</span>, Cauchy stress <span class=\"fl-inline\">\\boldsymbol\\sigma</span> and body force <span class=\"fl-inline\">\\mathbf f</span> per unit volume. Take tension as positive.</p><p><b>(a) (3 points)</b> Write integral linear-momentum balance.</p><p><b>(b) (3 points)</b> Apply the divergence theorem and obtain the local component equation.</p><p><b>(c) (3 points)</b> Explain its units and the role of nonuniform stress.</p><p><b>(d) (3 points)</b> In a static fluid under gravity with <span class=\"fl-inline\">z</span> upward, find the pressure gradient and the pressure a depth <span class=\"fl-inline\">h</span> below the surface for constant density.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Symmetry of Cauchy stress",
-   "prompt": "<p>An infinitesimal material cube experiences surface tractions but no independent body couples.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A cube of side <span class=\"fl-inline\">h</span> in an ordinary continuum has smooth stresses and bounded acceleration. There are no independent couples or intrinsic spin. Adopt <span class=\"fl-inline\">t_i=\\sigma_{ij}n_j</span>.</p><p><b>(a) (3 points)</b> Compute the leading torque about <span class=\"fl-inline\">z</span> from the pair of faces normal to <span class=\"fl-inline\">x</span>.</p><p><b>(b) (3 points)</b> Include the pair normal to <span class=\"fl-inline\">y</span> and use angular-momentum balance as <span class=\"fl-inline\">h</span> shrinks.</p><p><b>(c) (3 points)</b> Count the remaining components and identify the principal directions.</p><p><b>(d) (3 points)</b> Which assumption changes in a medium whose internal elements can spin and transmit couples?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Principal stress on an oblique plane",
-   "prompt": "<p>A known symmetric stress tensor acts at a point and an oblique plane is specified.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>At a point let <span class=\"fl-inline\">\\boldsymbol\\sigma=\\operatorname{diag}(8,2,-1)\\,\\mathrm{MPa}</span> and <span class=\"fl-inline\">\\mathbf n=(3,4,0)/5</span>. Take tension positive.</p><p><b>(a) (3 points)</b> Verify the normal and find the traction.</p><p><b>(b) (3 points)</b> Calculate the signed normal stress, the shear vector and the shear magnitude.</p><p><b>(c) (3 points)</b> Compare with a plane normal to a principal axis.</p><p><b>(d) (3 points)</b> Superpose a pressure of <span class=\"fl-inline\">3\\,\\mathrm{MPa}</span>. Which results change?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Fourth-rank elastic symmetry",
-   "prompt": "<p>Linear strain is related to symmetric stress by a compliance tensor in a conservative anisotropic solid.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A conservative, linearly elastic anisotropic solid has <span class=\"fl-inline\">\\epsilon_{ij}=S_{ijkl}\\sigma_{kl}</span> with symmetric stress and strain. Sum repeated indices.</p><p><b>(a) (3 points)</b> Identify the two minor symmetries of the compliance.</p><p><b>(b) (3 points)</b> Derive the major symmetry from a complementary elastic energy.</p><p><b>(c) (3 points)</b> Count the independent constants before crystal symmetry is imposed.</p><p><b>(d) (3 points)</b> Write the general isotropic form using Kronecker deltas and apply it to the stress.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
