@@ -445,17 +445,17 @@ Feynman.add('2-22', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An rms voltage and current have a measured phase separation.</p><p><b>Plan.</b> Use the real part of complex power, not the product of magnitudes alone.</p><p><b>Solution.</b> Compute <i>P=V<sub>rms</sub>I<sub>rms</sub>cosφ</i>. Only the in-phase current component transfers net energy to the passive load.</p><p><b>Interpretation.</b> Only the in-phase current component transfers net energy to the passive load.</p><p><b>Extension.</b> Correcting the phase toward zero reduces source current for fixed real power and voltage.</p>",
+    "body": "<p><b>Problem.</b> A load takes <span class=\"fl-inline\">5.0\\,\\mathrm A</span> rms from a <span class=\"fl-inline\">120\\,\\mathrm V</span> rms source. Current lags voltage by <span class=\"fl-inline\">60^\\circ</span>. Find the average power and the source current needed after ideal power-factor correction at unchanged real power and voltage.</p><p><b>Solution.</b> Choose voltage as the real reference. With rms phasors the complex power delivered to the load is <span class=\"fl-inline\">\\tilde V\\tilde I^*</span>. Its real part comes from the component of current in phase with voltage.</p><span class=\"fl-display\">P=V_{\\rm rms}I_{\\rm rms}\\cos\\phi</span><span class=\"fl-display\">=(120)(5.0)\\cos60^\\circ\\,\\mathrm W=300\\,\\mathrm W.</span><p>The apparent power is <span class=\"fl-inline\">600\\,\\mathrm{VA}</span>. An ideal shunt capacitor can supply the load's quadrature current locally. With zero phase difference at the source the required current becomes <span class=\"fl-inline\">P/V_{\\rm rms}=2.5\\,\\mathrm A</span>.</p><p><b>Check.</b> The original in-phase current was already <span class=\"fl-inline\">5.0\\cos60^\\circ=2.5</span> amperes. Correction leaves it unchanged and halves the source current magnitude, reducing resistive loss in the same supply leads by a factor of four.</p>",
     "heading": "Worked Example 9 - Average AC power",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An ideal inductor carries sinusoidal current.</p><p><b>Plan.</b> Compare instantaneous power with stored magnetic energy.</p><p><b>Solution.</b> Use <i>p=vi=L(di/dt)i=d(Li<sup>2</sup>/2)/dt</i>. Positive and negative power intervals alternately store and return energy, so the cycle average is zero.</p><p><b>Interpretation.</b> Positive and negative power intervals alternately store and return energy, so the cycle average is zero.</p><p><b>Extension.</b> Adding winding resistance makes the average positive while the reversible exchange remains.</p>",
+    "body": "<p><b>Problem.</b> An ideal inductor of inductance <span class=\"fl-inline\">L</span> carries <span class=\"fl-inline\">i(t)=I_0\\cos\\omega t</span>. Find its instantaneous power, the largest stored energy and the energy absorbed over a full period. Then include a winding resistance <span class=\"fl-inline\">r</span> at the same current.</p><p><b>Solution.</b> Use the sign convention in which current enters the positive voltage terminal. With <span class=\"fl-inline\">v=L\\,di/dt</span>,</p><span class=\"fl-display\">p=Li\\frac{di}{dt}=\\frac{d}{dt}\\left(\\frac12Li^2\\right)</span><span class=\"fl-display\">=-\\frac{\\omega L I_0^2}{2}\\sin(2\\omega t).</span><p>The maximum magnetic energy is <span class=\"fl-inline\">LI_0^2/2</span>. During the first quarter cycle the current falls from its peak to zero and the inductor returns that energy. The next quarter restores it with the opposite current sign.</p><p><b>Check.</b> At the end of the period the stored energy equals its initial value. The integral of <span class=\"fl-inline\">p</span> is zero. A winding resistance adds <span class=\"fl-inline\">ri^2</span>, with positive mean <span class=\"fl-inline\">rI_0^2/2</span>, while the magnetic contribution still averages to zero.</p>",
     "heading": "Worked Example 10 - Reactive energy exchange",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An infinite series-shunt ladder repeats one cell.</p><p><b>Plan.</b> Replace the remainder after the first cell by the original input impedance.</p><p><b>Solution.</b> Combine the first series impedance with the parallel combination of the shunt and repeated remainder. A quadratic fixed-point equation results, and passivity plus limits select the physical root.</p><p><b>Interpretation.</b> A quadratic fixed-point equation results, and passivity plus limits select the physical root.</p><p><b>Extension.</b> Terminating a finite ladder in that root suppresses reflections at the input.</p>",
+    "body": "<p><b>Problem.</b> Each cell of an infinite ladder has series impedance <span class=\"fl-inline\">Z_s</span> followed by a shunt <span class=\"fl-inline\">Z_p</span> to ground. Find the equation for the input impedance <span class=\"fl-inline\">Z</span> and select the physical root when both elements are resistors of resistance <span class=\"fl-inline\">R</span>.</p><p><b>Solution.</b> The part beyond the first cell is another copy of the infinite ladder. At the node after <span class=\"fl-inline\">Z_s</span> this copy is in parallel with <span class=\"fl-inline\">Z_p</span>. Thus</p><span class=\"fl-display\">Z=Z_s+\\frac{Z_pZ}{Z_p+Z},</span><span class=\"fl-display\">Z^2-Z_sZ-Z_sZ_p=0.</span><p>For <span class=\"fl-inline\">Z_s=Z_p=R&gt;0</span> the roots are <span class=\"fl-inline\">R(1\\pm\\sqrt5)/2</span>. A passive network of positive resistors cannot supply power. The negative root is excluded and the input resistance is about <span class=\"fl-inline\">1.618R</span>.</p><p><b>Check.</b> Terminate a finite ladder with the positive root. Adding one more cell leaves the input unchanged by the first equation, so any number of cells gives that same input. For a lossless propagating ladder the corresponding termination absorbs an outgoing wave and prevents reflection from the far end.</p>",
     "heading": "Worked Example 11 - Infinite ladder fixed point",
     "kind": "example"
    },
@@ -484,7 +484,7 @@ Feynman.add('2-22', 'lessons', [
     "body": "<p><b>Question.</b> Can an ideal capacitor dissipate positive average power?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It stores electric energy and returns it; its cycle-average power is zero in the ideal model.</p>"
+    "answer": "<p><b>Answer.</b> No. With the passive sign convention <span class=\"fl-inline\">p=vi=Cv\\,dv/dt</span> is the derivative of <span class=\"fl-inline\">Cv^2/2</span>. After a full steady-state cycle the energy is back at its starting value. The capacitor returns as much energy as it took in.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why is open-circuit source voltage not always the loaded terminal voltage?</p>",
@@ -502,7 +502,7 @@ Feynman.add('2-22', 'lessons', [
     "body": "<p><b>Question.</b> Why does an infinite lossless ladder sometimes have a real input impedance?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Energy can propagate indefinitely away from the input and never return, just as on a matched line.</p>"
+    "answer": "<p><b>Answer.</b> In a propagating frequency band the source launches energy down the ladder. A genuinely infinite ladder has no far end to send that energy back. An input with a positive real part can describe this net energy flow even though each individual element is lossless. A finite, unterminated ladder can return a reflected wave.</p>"
    },
    {
     "body": "<p><b>Question.</b> What does a negative capacitor reactance mean?</p>",
