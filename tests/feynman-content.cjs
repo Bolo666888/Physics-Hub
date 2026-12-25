@@ -31,6 +31,22 @@ function inspect(value, where) {
     figures.add(url);
   }
   assert.doesNotMatch(value, /data-pending|fl-source-math|tmp\/pics\//, where);
+  // Catch broken HTML and literal TeX left in the prose around rendered formulas.
+  const tags = [];
+  for (const [, closing, tag] of value.matchAll(/<(\/?)(\w+)\b[^>]*>/g)) {
+    if (['img', 'br', 'hr'].includes(tag)) continue;
+    if (closing) assert.equal(tags.pop(), tag, where + ' mismatched closing tag');
+    else tags.push(tag);
+  }
+  assert.equal(tags.length, 0, where + ' unclosed tag');
+  const legacy = value.replace(/<span class="fl-(?:display|inline)">[^<>]*<\/span>/g, ' ');
+  assert.doesNotMatch(legacy.replace(/<[^>]*>/g, ''), /[_^]/, where + ' unrendered index or power');
+  assert.doesNotMatch(legacy, /<\/su[bp]>(?:\s|<\/?[ib]>)*<sub>|<\/sup>(?:\s|<\/?[ib]>)*<sup>/,
+    where + ' split index or exponent');
+  assert.doesNotMatch(legacy, /<\/i><\/b>\s*<i>(?:̂|-hat)|\w-tilde|<sub>direct-sum<\/sub>/,
+    where + ' detached accent or untranslated symbol');
+  assert.doesNotMatch(legacy, /<sub>(?:\d+[a-zA-Z]\d|[a-zA-Z]\d+[a-zA-Z]|[A-Za-z]+[=+−-])<\/sub>/,
+    where + ' merged expression in a subscript');
   const formulas = value.matchAll(/<span class="fl-(display|inline)">([^<>]+)<\/span>/g);
   let found = 0;
   for (const [, kind, text] of formulas) {
@@ -100,7 +116,9 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
       if (multiple) {
         mcq++;
         assert.equal(q.choices.length, 4, id);
-        assert(q.choices.every(s => s.trim()), id);
+        const choices = q.choices.map(s => s.replace(/<[^>]*>/g, '').trim());
+        assert(choices.every(Boolean), id);
+        assert.equal(new Set(choices).size, 4, id + ' duplicate choice');
         assert.match(solution.answer, /^[ABCD]$/, id);
         if (solution.other) assert(!Object.hasOwn(solution.other, solution.answer), id);
       } else {
