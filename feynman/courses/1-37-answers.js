@@ -62,11 +62,11 @@ Feynman.add('1-37', 'answers', {
  "MCQ-07": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Use total probability:</p><span class=\"fl-display\">P(x)=0.7(0.10)+0.3(0.04)=0.070+0.012=0.082.</span><p>It includes both mutually exclusive route frequencies.</p>",
+  "why": "<p>Partition the trials by the route taken. Each bin contribution equals the probability of the route times the chance of reaching the bin given that route.</p><span class=\"fl-display\">P(x)=0.7(0.10)+0.3(0.04)=0.070+0.012=0.082.</span><p>The weighted mean lies between the two conditional probabilities and is closer to <span class=\"fl-inline\">0.10</span> because route 1 occurs more often.</p>",
   "other": {
    "A": "<p>It adds conditional values without route weights.</p>",
    "C": "<p>It results from subtracting rather than adding one contribution.</p>",
-   "D": "<p>It omits the dominant route-1 contribution.</p>"
+   "D": "<p>The value <span class=\"fl-inline\">0.028</span> multiplies the frequency of route 1 by the conditional probability for route 2. Pair each conditional value with its own route and include both contributions.</p>"
   }
  },
  "MCQ-08": {
@@ -112,7 +112,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-12": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The Poisson scale is</p><span class=\"fl-display\">\\sigma\\approx\\sqrt{400}=20.</span><p>It is the square root of the expected count.</p>",
+  "why": "<p>For Poisson counts the variance equals the mean. The standard deviation is the square root of that variance.</p><span class=\"fl-display\">\\sigma\\approx\\sqrt{400}=20.</span><p>This gives a relative fluctuation of <span class=\"fl-inline\">20/400=0.05</span>, or five percent, for a count of this size.</p>",
   "other": {
    "A": "<p>It gives the mean rather than its standard-deviation scale.</p>",
    "C": "<p>It is twice the correct value.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Amplitude magnitudes are <i>3</i> and <i>2</i>, so</p><span class=\"fl-display\">I_{\\max}=(3+2)^2=25.</span><p>It uses the coherent maximum formula.</p>",
+  "why": "<p>The two wave amplitudes have magnitudes <span class=\"fl-inline\">\\sqrt9=3</span> and <span class=\"fl-inline\">\\sqrt4=2</span>. At constructive interference their phases agree. Add the magnitudes and square the result.</p><span class=\"fl-display\">I_{\\max}=(3+2)^2=25.</span><p>At the opposite phase the intensity falls to <span class=\"fl-inline\">(3-2)^2=1</span>. Averaging the two extremes gives <span class=\"fl-inline\">13</span>, the sum of the individual intensities.</p>",
   "other": {
    "A": "<p><i>13</i> is the incoherent sum <i>9+4</i>.</p>",
    "B": "<p>It subtracts intensities rather than adding amplitudes.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-24": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Matter wavelength is inversely proportional to momentum:</p><span class=\"fl-display\">\\lambda =h/p.</span><p>It is de Broglie's relation.</p>",
+  "why": "<p>For a matter wave the momentum magnitude is <span class=\"fl-inline\">p=\\hbar k</span>. Insert <span class=\"fl-inline\">k=2\\pi/\\lambda</span> and <span class=\"fl-inline\">\\hbar=h/(2\\pi)</span> to obtain</p><span class=\"fl-display\">\\lambda =h/p.</span><p>The ratio has units of length. Increasing the particle momentum by a factor of two halves the wavelength.</p>",
   "other": {
    "A": "<p>It is inverse wavelength.</p>",
    "B": "<p>Its dimensions are not length.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Convert <i>0.10 nm=1.0×10<sup>−10</sup> m</i>:</p><span class=\"fl-display\">\\Delta x=\\frac{10^{-10}(1)}{10^{-6}}=10^{-4}\\,\\mathrm{m}=0.10\\,\\mathrm{mm}.</span><p>It follows the paraxial formula.</p>",
+  "why": "<p>For successive bright fringes the path difference changes by <span class=\"fl-inline\">\\lambda</span>, so <span class=\"fl-inline\">d\\Delta x/L=\\lambda</span> in the small-angle limit. Use <span class=\"fl-inline\">\\lambda=10^{-10}\\,\\mathrm m</span> and <span class=\"fl-inline\">d=10^{-6}\\,\\mathrm m</span>.</p><span class=\"fl-display\">\\Delta x=\\frac{10^{-10}(1)}{10^{-6}}=10^{-4}\\,\\mathrm{m}=0.10\\,\\mathrm{mm}.</span><p>The ratio <span class=\"fl-inline\">L/d=10^6</span> explains how a subnanometer wavelength produces a visible-scale spacing.</p>",
   "other": {
    "A": "<p>It is larger by <i>10<sup>5</sup></i>.</p>",
    "C": "<p>It is larger by <i>100</i>.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 14,
-  "why": "<p>It explains how less available path can yield more local counts.</p>",
+  "why": "<p>Suppose the two paths contribute <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">-a</span> at this detector. With both slits open the weight is <span class=\"fl-inline\">|a-a|^2=0</span>. If blocking the second leaves the first amplitude unchanged, the weight rises to <span class=\"fl-inline\">|a|^2</span>. A local increase is compatible with fewer transmitted electrons overall.</p>",
   "other": {
    "A": "<p>Electron number is conserved; no multiplication is required.</p>",
    "B": "<p>The detector geometry need not change.</p>",

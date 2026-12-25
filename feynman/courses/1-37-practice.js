@@ -69,13 +69,14 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>If <i>P(x|1)=0.10</i>, <i>P(x|2)=0.04</i>, and route probabilities are <i>0.7</i> and <i>0.3</i>, then (P(x)) is</p>",
+   "prompt": "<p>In a classical two-route experiment, <span class=\"fl-inline\">P(x|1)=0.10</span> and <span class=\"fl-inline\">P(x|2)=0.04</span> for a particular bin. The route probabilities are <span class=\"fl-inline\">0.7</span> and <span class=\"fl-inline\">0.3</span>, respectively. What is <span class=\"fl-inline\">P(x)</span>?</p>",
    "choices": [
     "<i>0.140</i>",
     "<i>0.082</i>",
     "<i>0.058</i>",
     "<i>0.028</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -126,11 +127,12 @@ Feynman.add('1-37', 'practice', {
    "page": 6,
    "prompt": "<p>With <i>400</i> expected independent counts, the Poisson standard-deviation scale is</p>",
    "choices": [
-    "<i>400</i>",
-    "<i>20</i>",
-    "<i>40</i>",
-    "(160{,}000)"
-   ]
+    "<span class=\"fl-inline\">400</span>",
+    "<span class=\"fl-inline\">20</span>",
+    "<span class=\"fl-inline\">40</span>",
+    "<span class=\"fl-inline\">160{,}000</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -185,7 +187,8 @@ Feynman.add('1-37', 'practice', {
     "<i>5</i>",
     "<i>169</i>",
     "<i>25</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -258,11 +261,12 @@ Feynman.add('1-37', 'practice', {
    "page": 8,
    "prompt": "<p>The de Broglie wavelength is</p>",
    "choices": [
-    "<i>p/h</i>",
-    "(hp)",
-    "<i>h/p</i>",
-    "<i>pc/h</i>"
-   ]
+    "<span class=\"fl-inline\">p/h</span>",
+    "<span class=\"fl-inline\">hp</span>",
+    "<span class=\"fl-inline\">h/p</span>",
+    "<span class=\"fl-inline\">pc/h</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
@@ -278,13 +282,14 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>If <i>λ=0.10 nm</i>, <i>L=1.0 m</i>, and <i>d=1.0 μ m</i>, fringe spacing is</p>",
+   "prompt": "<p>Electrons of wavelength <span class=\"fl-inline\">0.10\\,\\mathrm{nm}</span> pass through two slits separated by <span class=\"fl-inline\">1.0\\,\\mu\\mathrm m</span>. What is the paraxial fringe spacing on a screen <span class=\"fl-inline\">1.0\\,\\mathrm m</span> away?</p>",
    "choices": [
     "<i>10 m</i>",
     "<i>0.10 mm</i>",
     "<i>10 mm</i>",
     "<i>0.10 nm</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -328,7 +333,8 @@ Feynman.add('1-37', 'practice', {
     "the detector changes size.",
     "probability conservation fails.",
     "destructive amplitude cancellation is removed."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
