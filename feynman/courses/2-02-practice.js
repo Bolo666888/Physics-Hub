@@ -650,7 +650,8 @@ Feynman.add('2-02', 'practice', {
    "id": "FRQ-17",
    "page": 21,
    "title": "Spherical divergence warning",
-   "prompt": "<p>A radial field is <b><i>A</i></b> <i>=A<sub>0</sub>rr̂</i>.</p><p><b>(a) (3 points)</b> Rewrite the field in Cartesian components.</p><p><b>(b) (3 points)</b> Compute divergence in Cartesian form.</p><p><b>(c) (3 points)</b> Verify using spherical divergence.</p><p><b>(d) (3 points)</b> Explain why using only (<i>dA<sub>r</sub></i>/dr) fails.</p>"
+   "prompt": "<p>A radial vector field is <span class=\"fl-inline\">\\mathbf A=A_0r\\,\\hat{\\mathbf r}</span> with constant <span class=\"fl-inline\">A_0</span>.</p><p><b>(a) (3 points)</b> Rewrite the field in Cartesian components.</p><p><b>(b) (3 points)</b> Compute its divergence in Cartesian form.</p><p><b>(c) (3 points)</b> Verify the result using the spherical divergence.</p><p><b>(d) (3 points)</b> Explain why differentiating <span class=\"fl-inline\">A_r</span> with respect to <span class=\"fl-inline\">r</span> alone fails.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
