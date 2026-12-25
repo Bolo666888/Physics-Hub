@@ -578,7 +578,8 @@ Feynman.add('3-09', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Drive decomposition",
-   "prompt": "<p>A field <i>2E<sub>d</sub>cosω t</i> drives a selected inversion doublet.</p><p><b>(a) (3 points)</b> Define <i>ω<sub>0</sub>,Δ,Ω</i> under the given amplitude convention.</p><p><b>(b) (3 points)</b> Factor the unperturbed phases and identify slow and fast exponential terms.</p><p><b>(c) (3 points)</b> State and justify the rotating-wave approximation.</p><p><b>(d) (3 points)</b> Increase drive strength toward the carrier frequency and predict corrections.</p>"
+   "prompt": "<p>A field <span class=\"fl-inline\">E(t)=2E_d\\cos\\omega t</span> drives one isolated ammonia inversion doublet. The zero-field energies are <span class=\"fl-inline\">E_{\\rm I}=E_0+A</span> and <span class=\"fl-inline\">E_{\\rm II}=E_0-A</span> with <span class=\"fl-inline\">A&gt;0</span>. Use off-diagonal field coupling <span class=\"fl-inline\">+\\mu E(t)</span> in the energy basis.</p><p><b>(a) (3 points)</b> Define the transition frequency, detuning and resonant Rabi frequency for this convention.</p><p><b>(b) (3 points)</b> Remove the unperturbed phases and identify the slow and fast terms in the coupled amplitude equations.</p><p><b>(c) (3 points)</b> State and justify the rotating-wave approximation.</p><p><b>(d) (3 points)</b> Predict what changes when the Rabi frequency approaches the carrier frequency.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
@@ -662,7 +663,8 @@ Feynman.add('3-09', 'practice', {
    "id": "FRQ-19",
    "page": 18,
    "title": "Adiabatic static-field ramp",
-   "prompt": "<p>A molecule begins in a zero-field parity eigenstate and a static field is slowly increased until <i>|μE|&gt;&gt; A</i>.</p><p><b>(a) (3 points)</b> Sketch the avoided-crossing energy branches and state the initial branch.</p><p><b>(b) (3 points)</b> Use the instantaneous eigenvectors to describe adiabatic following.</p><p><b>(c) (3 points)</b> Predict the final localized orientation.</p><p><b>(d) (3 points)</b> Speed up the ramp and identify nonadiabatic outcomes.</p>"
+   "prompt": "<p>Take <span class=\"fl-inline\">H=E_0 I+\\mu E(t)\\sigma_z-A\\sigma_x</span> in localized states <span class=\"fl-inline\">|1\\rangle,|2\\rangle</span>, with <span class=\"fl-inline\">\\mu,A&gt;0</span>. Starting in a zero-field parity eigenstate, ramp the field to a value with <span class=\"fl-inline\">|\\mu E|\\gg A</span>.</p><p><b>(a) (3 points)</b> Give the avoided-crossing branches and identify the possible initial parity states.</p><p><b>(b) (3 points)</b> Use instantaneous eigenvectors to formulate adiabatic following and a quantitative rate test.</p><p><b>(c) (3 points)</b> Determine the final state and dipole orientation for either initial branch and either sign of the final field.</p><p><b>(d) (3 points)</b> Explain how speeding up the ramp can change the measured populations.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-20",
