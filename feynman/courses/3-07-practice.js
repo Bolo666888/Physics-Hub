@@ -69,7 +69,8 @@ Feynman.add('3-07', 'practice', {
     "<span class=\"fl-inline\">e^{i(\\mathbf{p}\\cdot\\mathbf{r}-Et)/\\hbar}</span>.",
     "<i>cos(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>)</i> alone.",
     "<span class=\"fl-inline\">e^{i(E\\mathbf{r}-\\mathbf{p}t)/\\hbar}</span>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -80,7 +81,8 @@ Feynman.add('3-07', 'practice', {
     "<i>λ=</i>ℏ <i>p</i>.",
     "<i>λ=h/p</i>.",
     "<i>λ=hc/E</i> for every massive nonrelativistic particle."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -91,7 +93,8 @@ Feynman.add('3-07', 'practice', {
     "<i>Mc<sup>2</sup>/p</i>.",
     "Always <i>c</i>.",
     "<i>p/M</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -101,8 +104,9 @@ Feynman.add('3-07', 'practice', {
     "Its energy is undefined.",
     "Its momentum is always zero.",
     "Its probability density is uniform throughout space.",
-    "Its phase is real."
-   ]
+    "Its wave number must be imaginary."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -113,7 +117,8 @@ Feynman.add('3-07', 'practice', {
     "Every individual phase crest necessarily.",
     "A classical hidden particle independent of the amplitude.",
     "The global phase of a stationary state."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -345,55 +350,60 @@ Feynman.add('3-07', 'practice', {
    "page": 10,
    "prompt": "<p>For the plane wave <span class=\"fl-inline\">e^{i(\\mathbf{p}\\cdot\\mathbf{r}-Et)/\\hbar}</span>, which operator derivatives return momentum and energy?</p>",
    "choices": [
-    "Momentum from spatial gradient and energy from time derivative.",
+    "<span class=\"fl-inline\">-i\\hbar\\nabla</span> gives the momentum and <span class=\"fl-inline\">i\\hbar\\partial_t</span> the energy.",
     "The spatial gradient extracts energy and the time derivative extracts momentum.",
     "Both derivatives return position.",
     "A plane wave is an eigenfunction of neither generator."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>What happens to wavelength as momentum increases?</p>",
+   "prompt": "<p>What happens to a free particle's de Broglie wavelength as its nonzero momentum magnitude increases?</p>",
    "choices": [
     "It increases in direct proportion.",
     "It decreases.",
     "It remains fixed.",
     "It becomes imaginary for every increase in momentum."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What happens when momentum reverses?</p>",
+   "prompt": "<p>For a one-dimensional packet with <span class=\"fl-inline\">E(p)=p^2/(2M)</span>, what happens to its group velocity when the nonzero central momentum is reversed?</p>",
    "choices": [
     "It remains in the original direction.",
     "Group velocity reverses.",
     "It becomes exactly <i>c</i>.",
     "It changes the particle mass instead of velocity."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>How is localization produced?</p>",
+   "prompt": "<p>How can a localized free-particle wave packet be built from plane waves?</p>",
    "choices": [
     "By selecting one exact momentum eigenstate.",
     "By averaging energies without coherent phases.",
-    "By superposing a range of momenta.",
+    "By coherently combining a range of momenta with suitable phases.",
     "By measuring a global phase."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>When can the group-velocity description fail?</p>",
+   "prompt": "<p>When can translation at a single group velocity be a poor description of a localized wave packet?</p>",
    "choices": [
-    "For a very broad or strongly dispersive packet.",
-    "For every infinitely narrow momentum distribution.",
+    "When dispersion makes the group velocity vary substantially across its occupied spectrum.",
+    "For every sufficiently narrow packet, even with nearly linear dispersion.",
     "Only when the packet is an exact stationary energy state.",
     "Whenever the particle has nonzero mass, regardless of bandwidth."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-36",

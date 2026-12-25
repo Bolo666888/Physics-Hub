@@ -52,9 +52,9 @@ Feynman.add('3-07', 'answers', {
  "MCQ-06": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Spatial and temporal phase coefficients are momentum and energy with the required scalar units.</p>",
+  "why": "<p>Choose the time convention <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>. A displacement along <span class=\"fl-inline\">\\mathbf p</span> must advance the spatial phase at rate <span class=\"fl-inline\">|\\mathbf p|/\\hbar</span>, so the combined factor is</p><span class=\"fl-display\">e^{i(\\mathbf p\\cdot\\mathbf r-Et)/\\hbar}.</span><p>Both <span class=\"fl-inline\">\\mathbf p\\cdot\\mathbf r</span> and <span class=\"fl-inline\">Et</span> have units of action. Their difference divided by <span class=\"fl-inline\">\\hbar</span> is a dimensionless scalar.</p>",
   "other": {
-   "A": "<p>The form has no correct quantum phase relation.</p>",
+   "A": "<p>Momentum squared and position squared have different dimensions. The negative real exponential would also vary in magnitude.</p>",
    "C": "<p>A real cosine alone does not carry the stated traveling complex phase.</p>",
    "D": "<p>Energy and momentum multiply the wrong coordinates.</p>"
   }
@@ -62,7 +62,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-07": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Wave number is <i>p/</i>ℏ, so wavelength is <i>2π</i>ℏ<i>/p=h/p</i>.</p>",
+  "why": "<p>Advancing one wavelength along the direction of motion raises the plane-wave phase by <span class=\"fl-inline\">2\\pi</span>. Thus</p><span class=\"fl-display\">\\frac{p\\lambda}{\\hbar}=2\\pi,\\qquad \\lambda=\\frac hp</span><p>for nonzero momentum magnitude <span class=\"fl-inline\">p</span>. The units are action divided by momentum, giving length.</p>",
   "other": {
    "A": "<p>This has inverse-length units.</p>",
    "B": "<p>The product has wrong dimensions.</p>",
@@ -72,27 +72,27 @@ Feynman.add('3-07', 'answers', {
  "MCQ-08": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The envelope velocity is <i>dE/dp</i>, which equals <i>p/M</i>.</p>",
+  "why": "<p>For a packet centered at momentum <span class=\"fl-inline\">p</span> the group velocity is <span class=\"fl-inline\">d\\omega/dk</span>. With <span class=\"fl-inline\">E=\\hbar\\omega</span> and <span class=\"fl-inline\">p=\\hbar k</span>,</p><span class=\"fl-display\">v_g=\\frac{dE}{dp}=\\frac{d}{dp}\\frac{p^2}{2M}=\\frac pM.</span><p>For this kinetic-energy convention the phase velocity <span class=\"fl-inline\">E/p</span> is only half the group velocity.</p>",
   "other": {
    "A": "<p>Energy divided by momentum is phase velocity here.</p>",
-   "B": "<p>The expression belongs to a different scale.</p>",
+   "B": "<p>This would diverge as the packet's central momentum approached zero. The slope of the given quadratic dispersion instead goes to zero.</p>",
    "C": "<p>Massive nonrelativistic packets move below <i>c</i>.</p>"
   }
  },
  "MCQ-09": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Definite momentum gives a delocalized constant-magnitude amplitude.</p>",
+  "why": "<p>A single free plane wave <span class=\"fl-inline\">\\psi=Ae^{i(kx-\\omega t)}</span> has modulus squared <span class=\"fl-inline\">|A|^2</span> at every point. It gives no localized peak. In a finite periodic box it is spread uniformly across the box. On the infinite line it cannot be normalized to one as an ordinary position probability density.</p>",
   "other": {
    "A": "<p>The plane wave has definite energy under free dispersion.</p>",
    "B": "<p>Momentum can be nonzero.</p>",
-   "D": "<p>Its phase is generally complex.</p>"
+   "D": "<p>A free propagating mode with real momentum has real wave number <span class=\"fl-inline\">k=p/\\hbar</span>. Its constant magnitude is what prevents localization.</p>"
   }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Nearby spectral components interfere to produce a slowly varying packet envelope.</p>",
+  "why": "<p>Two close wave numbers interfere to give a slow envelope with phase <span class=\"fl-inline\">(\\Delta k\\,x-\\Delta\\omega\\,t)/2</span>. A fixed feature therefore travels at <span class=\"fl-inline\">\\Delta\\omega/\\Delta k</span>. In the narrow-band limit,</p><span class=\"fl-display\">v_g=\\frac{d\\omega}{dk}.</span><p>Individual carrier crests generally travel at the different speed <span class=\"fl-inline\">\\omega/k</span>.</p>",
   "other": {
    "B": "<p>Phase velocity can differ.</p>",
    "C": "<p>Quantum theory predicts detection statistics rather than adding a hidden trajectory.</p>",
@@ -302,7 +302,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The exponential is an eigenfunction of both generators.</p>",
+  "why": "<p>Acting on the given exponential, the spatial derivative contributes <span class=\"fl-inline\">i\\mathbf p/\\hbar</span> and the time derivative <span class=\"fl-inline\">-iE/\\hbar</span>. With the operator factors this gives</p><span class=\"fl-display\">-i\\hbar\\nabla\\psi=\\mathbf p\\,\\psi,</span><span class=\"fl-display\">i\\hbar\\partial_t\\psi=E\\psi.</span><p>The opposite signs reflect the opposite spatial and temporal phase signs.</p>",
   "other": {
    "B": "<p>The assignments are reversed.</p>",
    "C": "<p>The translation generators do not both equal position.</p>",
@@ -312,7 +312,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-32": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The relation is inverse.</p>",
+  "why": "<p>For a free particle the de Broglie wavelength is inversely proportional to momentum magnitude. For example, doubling <span class=\"fl-inline\">p</span> gives</p><span class=\"fl-display\">\\lambda(2p)=\\frac{h}{2p}=\\frac12\\lambda(p).</span><p>The spatial phase accumulates twice as quickly, producing a shorter wavelength.</p>",
   "other": {
    "A": "<p>The relation is inverse.</p>",
    "C": "<p>A momentum change changes wave number.</p>",
@@ -322,7 +322,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-33": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The derivative is odd in <i>p</i>.</p>",
+  "why": "<p>The energy <span class=\"fl-inline\">E(p)=p^2/(2M)</span> is even, while its derivative is odd. Substituting the reversed momentum gives</p><span class=\"fl-display\">v_g(-p)=-p/M=-v_g(p).</span><p>The speed and kinetic energy are unchanged, but the packet now moves in the opposite direction.</p>",
   "other": {
    "A": "<p>For <i>p<sup>2</sup>/(2M)</i>, velocity is odd in momentum.</p>",
    "C": "<p>The nonrelativistic model does not force speed <i>c</i>.</p>",
@@ -332,7 +332,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-34": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Interference creates an envelope concentrated in space.</p>",
+  "why": "<p>A localized packet combines extended waves with phases chosen to reinforce near one location and cancel farther away. For example, a momentum amplitude with factor <span class=\"fl-inline\">e^{-ipx_0/\\hbar}</span> makes the spatial phase <span class=\"fl-inline\">p(x-x_0)/\\hbar</span>, aligning the contributions at <span class=\"fl-inline\">x=x_0</span>.</p>",
   "other": {
    "A": "<p>One exact momentum is delocalized.</p>",
    "B": "<p>Localization is coherent interference, not an energy average.</p>",
@@ -342,9 +342,9 @@ Feynman.add('3-07', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Different spectral parts then do not share one envelope speed.</p>",
+  "why": "<p>A single group speed comes from keeping only the linear term of <span class=\"fl-inline\">\\omega(k)</span> about the carrier. The quadratic phase across bandwidth <span class=\"fl-inline\">\\Delta k</span> grows on the scale</p><span class=\"fl-display\">\\tfrac12|\\omega''(k_0)|(\\Delta k)^2t.</span><p>When this is appreciable the envelope can spread or distort, even though each narrow spectral slice still has its own group velocity.</p>",
   "other": {
-   "B": "<p>A narrow distribution is where one group speed works best.</p>",
+   "B": "<p>Narrow bandwidth and a nearly straight dispersion curve usually make the common group velocity approximation accurate.</p>",
    "C": "<p>Stationarity is not the stated breakdown mechanism.</p>",
    "D": "<p>Bandwidth and dispersion, not mass alone, decide.</p>"
   }
