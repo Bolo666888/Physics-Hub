@@ -660,19 +660,22 @@ Feynman.add('2-16', 'practice', {
    "id": "FRQ-09",
    "page": 18,
    "title": "Inductive switch protection",
-   "prompt": "<p><b>(a) (3 points)</b> An inductance <i>L</i> carries current <i>I<sub>0</sub></i>. Explain why forcing it to zero in time <i>Δ t</i> creates high voltage.</p><p><b>(b) (3 points)</b> Write expressions for the approximate voltage during opening and the stored energy just before opening.</p><p><b>(c) (3 points)</b> Compare a low-voltage diode path with a higher-voltage resistor or clamp path.</p><p><b>(d) (3 points)</b> Design two safety checks for the protection component.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> An inductance <i>L</i> carries current <i>I<sub>0</sub></i>. Explain why forcing it to zero in time <i>Δ t</i> creates high voltage.</p><p><b>(b) (3 points)</b> Write expressions for the approximate voltage during opening and the stored energy just before opening.</p><p><b>(c) (3 points)</b> Compare a low-voltage diode path with a higher-voltage resistor or clamp path.</p><p><b>(d) (3 points)</b> Design two safety checks for the protection component.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Jumping-ring experiment",
-   "prompt": "<p><b>(a) (3 points)</b> Use Faraday's and Lenz's laws to explain induced ring current after an ac electromagnet is energized.</p><p><b>(b) (3 points)</b> Explain why a spatial field gradient is needed for net vertical force.</p><p><b>(c) (3 points)</b> Predict effects of a radial cut, greater ring resistance, and ring heating.</p><p><b>(d) (3 points)</b> Propose measurements that test an energy-consistent model.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Use Faraday's and Lenz's laws to explain induced ring current after an ac electromagnet is energized.</p><p><b>(b) (3 points)</b> Explain why a spatial field gradient is needed for net vertical force.</p><p><b>(c) (3 points)</b> Predict effects of a radial cut, greater ring resistance, and ring heating.</p><p><b>(d) (3 points)</b> Propose measurements that test an energy-consistent model.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Eddy-current brake",
-   "prompt": "<p><b>(a) (3 points)</b> Explain how motion of a conducting plate through a localized magnetic field creates closed currents.</p><p><b>(b) (3 points)</b> In a low-speed model <i>F=-γ v</i>, derive mechanical power loss and the speed decay for mass <i>m</i>.</p><p><b>(c) (3 points)</b> Explain why slots reduce braking.</p><p><b>(d) (3 points)</b> Design an experiment to test the low-speed proportionality and identify its first likely failure.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain how motion of a conducting plate through a localized magnetic field creates closed currents.</p><p><b>(b) (3 points)</b> In a low-speed model <i>F=-γ v</i>, derive mechanical power loss and the speed decay for mass <i>m</i>.</p><p><b>(c) (3 points)</b> Explain why slots reduce braking.</p><p><b>(d) (3 points)</b> Design an experiment to test the low-speed proportionality and identify its first likely failure.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
