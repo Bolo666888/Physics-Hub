@@ -3,112 +3,122 @@ Feynman.add('3-17', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>What operator relation expresses an exact symmetry of a time-independent Hamiltonian?</p>",
+   "prompt": "<p>Which relation expresses an exact time-independent unitary symmetry <span class=\"fl-inline\">Q</span> of a Hamiltonian <span class=\"fl-inline\">H</span>?</p>",
    "choices": [
-    "<i>[Q,H]=0</i>.",
-    "<i>QH=-HQ</i> for every symmetry.",
-    "<i>Q</i> must leave every state vector unchanged.",
-    "The Hamiltonian must equal the identity."
-   ]
+    "<span class=\"fl-inline\">[Q,H]=0</span>",
+    "<span class=\"fl-inline\">QH+HQ=0</span>",
+    "<span class=\"fl-inline\">Q|\\psi\\rangle=|\\psi\\rangle</span> for every state",
+    "<span class=\"fl-inline\">H=I</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>If <i>Q|ψ</i>⟩<i>=q|ψ</i>⟩ and <i>[Q,H]=0</i>, what is true later?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">Q|\\psi\\rangle=q|\\psi\\rangle</span> and a time-independent <span class=\"fl-inline\">Q</span> with <span class=\"fl-inline\">[Q,H]=0</span>, what must hold after time <span class=\"fl-inline\">t</span>?</p>",
    "choices": [
-    "The state must remain numerically identical.",
-    "The evolved state remains in the same <i>q</i> eigenspace.",
-    "Its energy must be zero.",
-    "The eigenvalue becomes <i>q+t</i>."
-   ]
+    "All initial amplitudes remain exactly unchanged.",
+    "The evolved ket remains in the <span class=\"fl-inline\">q</span> eigenspace.",
+    "Its energy is necessarily zero.",
+    "The eigenvalue becomes <span class=\"fl-inline\">q e^{-iEt/\\hbar}</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>What eigenvalues can parity have?</p>",
+   "prompt": "<p>Which eigenvalues are possible for the spatial parity operator <span class=\"fl-inline\">P</span> with <span class=\"fl-inline\">P^2=I</span>?</p>",
    "choices": [
-    "<i>0</i> and <i>1</i>.",
-    "Every complex phase independently.",
-    "<i>+1</i> and <i>-1</i>.",
-    "Only <i>+1</i> because inversion twice is identity."
-   ]
+    "<span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">1</span>",
+    "Any unit-modulus complex number",
+    "<span class=\"fl-inline\">+1</span> and <span class=\"fl-inline\">-1</span>",
+    "Only <span class=\"fl-inline\">+1</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>When does a commuting parity operator force an energy eigenstate to have definite parity?</p>",
+   "prompt": "<p>Assume <span class=\"fl-inline\">[P,H]=0</span>. Which condition alone guarantees that a given energy eigenket has definite parity?</p>",
    "choices": [
-    "Whenever the Hamiltonian has any degeneracy.",
-    "Only when the wavefunction is everywhere positive.",
-    "When the energy eigenstate is nondegenerate.",
-    "Never, because parity and energy are unrelated."
-   ]
+    "Its energy is degenerate.",
+    "Its position density is even.",
+    "Its energy is nondegenerate.",
+    "Its expectation of position vanishes."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>Under full spatial inversion, how does angular momentum <b><i>L</i></b> <i>=</i> <b><i>r</i></b> <i>×</i> <b><i>p</i></b> transform?</p>",
+   "prompt": "<p>Under full spatial inversion how does orbital angular momentum <span class=\"fl-inline\">\\mathbf L=\\mathbf r\\times\\mathbf p</span> transform?</p>",
    "choices": [
-    "It remains unchanged as an axial vector.",
-    "It reverses like a polar position vector.",
-    "It becomes zero for every state.",
-    "It changes sign only for even states."
-   ]
+    "<span class=\"fl-inline\">\\mathbf L'=\\mathbf L</span>",
+    "<span class=\"fl-inline\">\\mathbf L'=-\\mathbf L</span>",
+    "Only <span class=\"fl-inline\">L_z</span> changes sign.",
+    "Only <span class=\"fl-inline\">L_x</span> and <span class=\"fl-inline\">L_y</span> change sign."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
    "prompt": "<p>Which statement distinguishes full parity inversion from one mirror reflection?</p>",
    "choices": [
-    "They are the same operation in every dimension.",
-    "Parity reverses only time.",
-    "Full inversion reverses all three polar coordinates, while a mirror reverses one normal component.",
-    "A mirror always leaves handedness unchanged."
-   ]
+    "Both maps reverse all three Cartesian components.",
+    "Inversion reverses only the time coordinate.",
+    "Inversion reverses all three polar components, while a plane reflection reverses its normal component.",
+    "Only inversion reverses the handedness of a Cartesian frame."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What phase does a <i>J<sub>z</sub>=m</i>ℏ eigenstate acquire under <i>R<sub>z</sub>(φ)</i> in the chapter convention?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">J_z|m\\rangle=m\\hbar|m\\rangle</span>, which eigenphase appears under a turn of the axes through <span class=\"fl-inline\">\\phi</span> in this chapter's convention?</p>",
    "choices": [
-    "<span class=\"fl-inline\">e^{-Et/\\hbar}</span>.",
-    "<span class=\"fl-inline\">e^{ipx/\\hbar}</span> with no angle.",
-    "<i>e<sup>imφ</sup></i>.",
-    "A real factor <i>mφ</i> without exponentiation."
-   ]
+    "<span class=\"fl-inline\">e^{im\\phi/2}</span>",
+    "<span class=\"fl-inline\">e^{-im\\phi}</span>",
+    "<span class=\"fl-inline\">e^{im\\phi}</span>",
+    "<span class=\"fl-inline\">e^{im\\phi/\\hbar}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Which generator belongs to spatial translations?</p>",
+   "prompt": "<p>Which Hermitian generator produces a spatial translation along <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
-    "Energy.",
-    "Momentum <i>p<sub>x</sub></i>.",
-    "Parity.",
-    "Photon number in every system."
-   ]
+    "Energy <span class=\"fl-inline\">H</span>",
+    "Momentum <span class=\"fl-inline\">p_x</span>",
+    "Parity <span class=\"fl-inline\">P</span>",
+    "Position <span class=\"fl-inline\">x</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Which generator belongs to time translations?</p>",
+   "prompt": "<p>Which operator generates time evolution in the Schrödinger picture?</p>",
    "choices": [
-    "Position.",
-    "The Hamiltonian <i>H</i>.",
-    "Parity alone.",
-    "The identity multiplied by distance."
-   ]
+    "Position <span class=\"fl-inline\">x</span>",
+    "The Hamiltonian <span class=\"fl-inline\">H</span>",
+    "Parity <span class=\"fl-inline\">P</span>",
+    "Angular momentum <span class=\"fl-inline\">J_z</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 6,
    "prompt": "<p>Why can two sources quote opposite infinitesimal rotation signs without disagreeing physically?</p>",
    "choices": [
-    "They may use active and passive conventions related by inverse transformations.",
-    "Signs never matter in any amplitude.",
-    "One source must violate unitarity.",
-    "Angular momentum has no orientation."
-   ]
+    "Active and passive rotations of the same angle are inverse transformations.",
+    "Any sign in an interference amplitude is unobservable.",
+    "Only the positive sign gives a unitary matrix.",
+    "Rotation by either angle always yields the same final spin direction."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-11",

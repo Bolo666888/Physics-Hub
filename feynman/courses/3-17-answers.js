@@ -2,101 +2,101 @@ Feynman.add('3-17', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Commutation makes transform-then-evolve and evolve-then-transform equivalent for all states. Deeper check: Relate a weak matrix element to a broken selection rule.</p>",
+  "why": "<p>For a fixed unitary symmetry <span class=\"fl-inline\">Q</span>, require <span class=\"fl-inline\">QU(t)=U(t)Q</span> for every time. Expanding <span class=\"fl-inline\">U(dt)=I-iH\\,dt/\\hbar+O(dt^2)</span> gives <span class=\"fl-inline\">QH=HQ</span>. If a small perturbation connects different symmetry sectors, a formerly forbidden transition can acquire an amplitude proportional to that perturbation.</p>",
   "other": {
-   "B": "<p>The absolute wording in \"<i>QH=-HQ</i> for every symmetry\" ignores the stated degeneracy or convention. The restricted symmetry argument in symmetry commutation supports \"<i>[Q,H]=0</i>.\"</p>",
-   "C": "<p>The absolute wording in \"<i>Q</i> must leave every state vector unchanged\" ignores the stated degeneracy or convention. The restricted symmetry argument in symmetry commutation supports \"<i>[Q,H]=0</i>.\"</p>",
-   "D": "<p>The claim \"The Hamiltonian must equal the identity\" does not follow from symmetry commutation: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"<i>[Q,H]=0</i>.\"</p>"
+   "B": "<p>Anticommutation generally maps energy <span class=\"fl-inline\">E</span> to <span class=\"fl-inline\">-E</span> and fails to preserve a fixed nonzero energy.</p>",
+   "C": "<p>A symmetry can rotate one state into a different state while preserving the dynamical law.</p>",
+   "D": "<p>The identity has many symmetries. A nontrivial Hamiltonian can also commute with a particular transformation.</p>"
   }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Commuting <i>Q</i> through <i>U(t)</i> preserves the eigenvalue while permitting dynamics within its sector. Deeper check: Distinguish a label from a complete set of quantum numbers.</p>",
+  "why": "<p>For an initial eigenket of a conserved operator,</p><span class=\"fl-display\">QU(t)|\\psi\\rangle=U(t)Q|\\psi\\rangle</span><span class=\"fl-display\">=q\\,U(t)|\\psi\\rangle.</span><p>The label <span class=\"fl-inline\">q</span> stays fixed. If several independent basis vectors share it, other labels are needed to specify the state and their amplitudes may evolve.</p>",
   "other": {
-   "A": "<p>The claim \"The state must remain numerically identical\" does not follow from conserved symmetry sector: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The evolved state remains in the same <i>q</i> eigenspace.\"</p>",
-   "C": "<p>The claim \"Its energy must be zero\" does not follow from conserved symmetry sector: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The evolved state remains in the same <i>q</i> eigenspace.\"</p>",
-   "D": "<p>The algebraic value in \"The eigenvalue becomes <i>q+t</i>\" does not follow from the rotation phases or normalized probabilities. Evaluating conserved symmetry sector gives \"The evolved state remains in the same <i>q</i> eigenspace.\"</p>"
+   "A": "<p>The state may acquire a phase or mix with other vectors inside its sector.</p>",
+   "C": "<p>Commuting operators can have simultaneous eigenstates of any allowed energy.</p>",
+   "D": "<p>A dynamical phase multiplies a ket. It cancels when identifying the eigenvalue of <span class=\"fl-inline\">Q</span>.</p>"
   }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 3,
-  "why": "<p>From <i>P<sup>2</sup>=I</i>, an eigenvalue satisfies <i>p<sup>2</sup>=1</i>. Deeper check: Classify the first three symmetric-well states.</p>",
+  "why": "<p>Apply <span class=\"fl-inline\">P</span> twice to a parity eigenket. Since <span class=\"fl-inline\">P^2=I</span> the eigenvalue satisfies <span class=\"fl-inline\">p^2=1</span>, giving <span class=\"fl-inline\">p=\\pm1</span>. In a regular one-dimensional symmetric well the lowest three nondegenerate bound states, when present, have zero, one and two interior nodes and parity even, odd, even.</p>",
   "other": {
-   "A": "<p>The algebraic value in \"<i>0</i> and <i>1</i>\" does not follow from the rotation phases or normalized probabilities. Evaluating parity squared gives \"<i>+1</i> and <i>-1</i>.\"</p>",
-   "B": "<p>The absolute wording in \"Every complex phase independently\" ignores the stated degeneracy or convention. The restricted symmetry argument in parity squared supports \"<i>+1</i> and <i>-1</i>.\"</p>",
-   "D": "<p>The alternative \"Only <i>+1</i> because inversion twice is identity\" applies the wrong spatial transformation or eigenvalue rule. Under parity squared, the valid conclusion is \"<i>+1</i> and <i>-1</i>.\"</p>"
+   "A": "<p>A zero eigenvalue would make the operation noninvertible.</p>",
+   "B": "<p>Unitarity gives unit modulus. Squaring to the identity places a stronger condition on the phase.</p>",
+   "D": "<p>Odd wavefunctions change sign on the first inversion and return on the second.</p>"
   }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Parity maps the state to another state of the same energy; nondegeneracy makes it proportional to the original. Deeper check: Construct even and odd combinations of exchanged states.</p>",
+  "why": "<p>Because <span class=\"fl-inline\">HP|E\\rangle=EP|E\\rangle</span>, parity preserves the energy space. If it is one-dimensional then <span class=\"fl-inline\">P|E\\rangle=p|E\\rangle</span> with <span class=\"fl-inline\">p=\\pm1</span>. In a degenerate pair exchanged by parity, the sum and difference are parity eigenvectors while the original pair need not be.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"Whenever the Hamiltonian has any degeneracy\" ignores the stated degeneracy or convention. The restricted symmetry argument in nondegenerate and degenerate parity logic supports \"When the energy eigenstate is nondegenerate.\"</p>",
-   "B": "<p>The absolute wording in \"Only when the wavefunction is everywhere positive\" ignores the stated degeneracy or convention. The restricted symmetry argument in nondegenerate and degenerate parity logic supports \"When the energy eigenstate is nondegenerate.\"</p>",
-   "D": "<p>The alternative \"Never, because parity and energy are unrelated\" applies the wrong spatial transformation or eigenvalue rule. Under nondegenerate and degenerate parity logic, the valid conclusion is \"When the energy eigenstate is nondegenerate.\"</p>"
+   "A": "<p>Degeneracy can leave room for an energy eigenket to mix even and odd components.</p>",
+   "B": "<p>A traveling wave in a periodic box has uniform density. Parity takes its nonzero momentum to the opposite value.</p>",
+   "D": "<p>A zero mean constrains one moment and leaves the full wavefunction's phase and shape undetermined.</p>"
   }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Both polar factors reverse, so their cross product keeps its direction. Deeper check: Classify <b><i>S</i></b> <i>·</i> <b><i>p</i></b>.</p>",
+  "why": "<p>Spatial inversion sends <span class=\"fl-inline\">\\mathbf r\\to-\\mathbf r</span> and <span class=\"fl-inline\">\\mathbf p\\to-\\mathbf p</span>. Consequently</p><span class=\"fl-display\">\\mathbf L'=(-\\mathbf r)\\times(-\\mathbf p)=\\mathbf L.</span><p>Spin is axial too, so <span class=\"fl-inline\">\\mathbf S\\cdot\\mathbf p</span> reverses sign. Such a scalar product is parity odd.</p>",
   "other": {
-   "B": "<p>The claim \"It reverses like a polar position vector\" does not follow from polar versus axial transformation: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"It remains unchanged as an axial vector.\"</p>",
-   "C": "<p>The absolute wording in \"It becomes zero for every state\" ignores the stated degeneracy or convention. The restricted symmetry argument in polar versus axial transformation supports \"It remains unchanged as an axial vector.\"</p>",
-   "D": "<p>The alternative \"It changes sign only for even states\" applies the wrong spatial transformation or eigenvalue rule. Under polar versus axial transformation, the valid conclusion is \"It remains unchanged as an axial vector.\"</p>"
+   "B": "<p>Reversing only one polar vector would give this sign. Inversion reverses both.</p>",
+   "C": "<p>Inversion singles out no special <span class=\"fl-inline\">z</span> axis. The two signs cancel in every component.</p>",
+   "D": "<p>These changes occur for an axial vector reflected across the <span class=\"fl-inline\">xy</span> plane, a different operation.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The operations can differ by a proper rotation and must be specified before assigning transformation signs. Deeper check: Use a triple product as an example.</p>",
+  "why": "<p>In three dimensions inversion maps <span class=\"fl-inline\">(x,y,z)</span> to <span class=\"fl-inline\">(-x,-y,-z)</span>, whereas reflection in the <span class=\"fl-inline\">xy</span> plane gives <span class=\"fl-inline\">(x,y,-z)</span>. Both reverse handedness and the sign of a polar-vector triple product <span class=\"fl-inline\">\\mathbf a\\cdot(\\mathbf b\\times\\mathbf c)</span>. Their composition is a proper half turn about <span class=\"fl-inline\">z</span>.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"They are the same operation in every dimension\" ignores the stated degeneracy or convention. The restricted symmetry argument in the specified spatial transformation supports \"Full inversion reverses all three polar coordinates, while a mirror reverses one normal component.\"</p>",
-   "B": "<p>The alternative \"Parity reverses only time\" applies the wrong spatial transformation or eigenvalue rule. Under the specified spatial transformation, the valid conclusion is \"Full inversion reverses all three polar coordinates, while a mirror reverses one normal component.\"</p>",
-   "D": "<p>The absolute wording in \"A mirror always leaves handedness unchanged\" ignores the stated degeneracy or convention. The restricted symmetry argument in the specified spatial transformation supports \"Full inversion reverses all three polar coordinates, while a mirror reverses one normal component.\"</p>"
+   "A": "<p>A plane mirror leaves two independent in-plane directions unchanged.</p>",
+   "B": "<p>Parity is a transformation of space. Time reversal is a separate operation.</p>",
+   "D": "<p>Each map has determinant <span class=\"fl-inline\">-1</span> and reverses handedness.</p>"
   }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Integrating the infinitesimal generator equation produces the rotation eigenphase. Deeper check: Explain the <i>4π</i> return.</p>",
+  "why": "<p>In the chapter's passive convention <span class=\"fl-inline\">R_z(\\phi)=\\exp(+iJ_z\\phi/\\hbar)</span>. On a projection eigenket this becomes <span class=\"fl-inline\">e^{im\\phi}</span>. A half-integer <span class=\"fl-inline\">m</span> gives a sign at <span class=\"fl-inline\">2\\pi</span> and returns to its initial phase at <span class=\"fl-inline\">4\\pi</span>. An integer <span class=\"fl-inline\">m</span> already returns at <span class=\"fl-inline\">2\\pi</span>.</p>",
   "other": {
-   "A": "<p>The algebraic value in \"<span class=\"fl-inline\">e^{-Et/\\hbar}</span>\" does not follow from the rotation phases or normalized probabilities. Evaluating rotation generator phase gives \"<i>e<sup>imφ</sup></i>.\"</p>",
-   "B": "<p>The algebraic value in \"<span class=\"fl-inline\">e^{ipx/\\hbar}</span> with no angle\" does not follow from the rotation phases or normalized probabilities. Evaluating rotation generator phase gives \"<i>e<sup>imφ</sup></i>.\"</p>",
-   "D": "<p>The algebraic value in \"A real factor <i>mφ</i> without exponentiation\" does not follow from the rotation phases or normalized probabilities. Evaluating rotation generator phase gives \"<i>e<sup>imφ</sup></i>.\"</p>"
+   "A": "<p>For spin one half, <span class=\"fl-inline\">m=\\pm1/2</span> already supplies the half angle.</p>",
+   "B": "<p>The inverse phase describes an active right-handed state rotation in fixed axes.</p>",
+   "D": "<p>The eigenvalue <span class=\"fl-inline\">m\\hbar</span> cancels the generator's <span class=\"fl-inline\">\\hbar</span> in the exponent. The phase must be dimensionless.</p>"
   }
  },
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The active operator is <i>T<sub>x</sub>(dx)=I-ip<sub>x</sub>dx/</i>ℏ, so momentum is its Hermitian generator; the minus sign matches <i>(T<sub>x</sub>(a)ψ)(x)=ψ(x-a)</i>. Deeper check: Include wall recoil to restore total momentum.</p>",
+  "why": "<p>An active translation to the right gives</p><span class=\"fl-display\">\\psi(x-a)\\simeq\\psi(x)-a\\partial_x\\psi(x).</span><p>Comparing with <span class=\"fl-inline\">(I-ia p_x/\\hbar)\\psi(x)</span> identifies <span class=\"fl-inline\">p_x=-i\\hbar\\partial_x</span>. A fixed wall breaks particle translation symmetry. Including the recoiling wall in an isolated system allows total momentum to be conserved.</p>",
   "other": {
-   "A": "<p>The claim \"Energy\" does not follow from translation generator and boundary: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Momentum <i>p<sub>x</sub></i>.\"</p>",
-   "C": "<p>The alternative \"Parity\" applies the wrong spatial transformation or eigenvalue rule. Under translation generator and boundary, the valid conclusion is \"Momentum <i>p<sub>x</sub></i>.\"</p>",
-   "D": "<p>The statement \"Photon number in every system\" miscounts angular-momentum or polarization states. Using translation generator and boundary gives the physically allowed result \"Momentum <i>p<sub>x</sub></i>.\"</p>"
+   "A": "<p>The Hamiltonian generates time evolution.</p>",
+   "C": "<p>Spatial inversion is discrete and reverses position about the origin.</p>",
+   "D": "<p>An exponential of the position operator supplies a phase linear in <span class=\"fl-inline\">x</span> and generates momentum shifts.</p>"
   }
  },
  "MCQ-09": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The time evolution operator begins <i>I-iHdt/</i>ℏ. Deeper check: Model one driven two-level transition.</p>",
+  "why": "<p>The short-time equation gives</p><span class=\"fl-display\">|\\psi(t+dt)\\rangle\\simeq(I-iH\\,dt/\\hbar)|\\psi(t)\\rangle.</span><p>Thus <span class=\"fl-inline\">H</span> generates time evolution. For example a drive <span class=\"fl-inline\">V(t)=g\\cos(\\omega t)\\sigma_x</span> introduces an off-diagonal amplitude <span class=\"fl-inline\">-ig\\cos(\\omega t)dt/\\hbar</span> between the two <span class=\"fl-inline\">\\sigma_z</span> basis states.</p>",
   "other": {
-   "A": "<p>The claim \"Position\" does not follow from time-translation generator: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The Hamiltonian <i>H</i>.\"</p>",
-   "C": "<p>The alternative \"Parity alone\" applies the wrong spatial transformation or eigenvalue rule. Under time-translation generator, the valid conclusion is \"The Hamiltonian <i>H</i>.\"</p>",
-   "D": "<p>The claim \"The identity multiplied by distance\" does not follow from time-translation generator: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The Hamiltonian <i>H</i>.\"</p>"
+   "A": "<p>Position can generate a momentum displacement but does not give the general energy generator.</p>",
+   "C": "<p>Parity may commute with the Hamiltonian while having a distinct action on the state.</p>",
+   "D": "<p><span class=\"fl-inline\">J_z</span> generates rotations about a specified axis. Only special Hamiltonians are proportional to it.</p>"
   }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Rotating states relative to axes and axes relative to states are inverse operations; consistency preserves probabilities. Deeper check: Recompute one spin analyzer probability both ways.</p>",
+  "why": "<p>A right-handed active turn uses <span class=\"fl-inline\">U=e^{-iJ_y\\theta/\\hbar}</span> and the inverse axes transformation uses <span class=\"fl-inline\">U^\\dagger</span>. For an initial <span class=\"fl-inline\">+z</span> spin-half state the probability to pass a <span class=\"fl-inline\">+z</span> analyzer after the active turn is</p><span class=\"fl-display\">|\\langle+|U|+\\rangle|^2=\\cos^2(\\theta/2).</span><p>With the state fixed and the analyzer turned by the inverse, its bra is also <span class=\"fl-inline\">\\langle+|U</span>, giving the same probability.</p>",
   "other": {
-   "B": "<p>The absolute wording in \"Signs never matter in any amplitude\" ignores the stated degeneracy or convention. The restricted symmetry argument in active-passive convention consistency supports \"They may use active and passive conventions related by inverse transformations.\"</p>",
-   "C": "<p>The claim \"One source must violate unitarity\" does not follow from active-passive convention consistency: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"They may use active and passive conventions related by inverse transformations.\"</p>",
-   "D": "<p>The option \"Angular momentum has no orientation\" assigns the wrong generator or transformation sign. Expanding the declared active operator in active-passive convention consistency instead gives \"They may use active and passive conventions related by inverse transformations.\"</p>"
+   "B": "<p>A change of relative sign can reverse interference. The convention must be applied consistently to the full experiment.</p>",
+   "C": "<p>Either sign in the exponential of <span class=\"fl-inline\">i</span> times a Hermitian generator gives a unitary operator.</p>",
+   "D": "<p>Turning a <span class=\"fl-inline\">+z</span> spin by opposite quarter turns about <span class=\"fl-inline\">y</span> sends it toward opposite <span class=\"fl-inline\">x</span> directions.</p>"
   }
  },
  "MCQ-11": {
