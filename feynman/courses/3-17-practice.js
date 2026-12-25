@@ -688,25 +688,29 @@ Feynman.add('3-17', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Spin-one rotation",
-   "prompt": "<p>A spin-one <i>m=0</i> state is rotated about <i>y</i>.</p><p><b>(a) (3 points)</b> State its three coefficient magnitudes and signs in one convention.</p><p><b>(b) (3 points)</b> Verify normalization.</p><p><b>(c) (3 points)</b> Evaluate <i>θ=π/2</i>.</p><p><b>(d) (3 points)</b> Explain reconstruction from two spin halves.</p>"
+   "prompt": "<p>A spin-one <i>m=0</i> state is rotated about <i>y</i>.</p><p><b>(a) (3 points)</b> State its three coefficient magnitudes and signs in one convention.</p><p><b>(b) (3 points)</b> Verify normalization.</p><p><b>(c) (3 points)</b> Evaluate <i>θ=π/2</i>.</p><p><b>(d) (3 points)</b> Explain reconstruction from two spin halves.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Lambda decay amplitudes",
-   "prompt": "<p>A polarized <i>Λ<sup>0</sup></i> decays at rest to a proton and pion.</p><p><b>(a) (3 points)</b> Identify the two final-spin alternatives.</p><p><b>(b) (3 points)</b> Write their angular amplitudes.</p><p><b>(c) (3 points)</b> Form the rate.</p><p><b>(d) (3 points)</b> Explain why there is no cross term.</p>"
+   "prompt": "<p>A fully polarized <span class=\"fl-inline\">\\Lambda^0</span> decays at rest to a proton and a spin-zero pion. The detector measures the proton direction at angle <span class=\"fl-inline\">\\theta</span> to the spin axis and does not resolve proton spin.</p><p><b>(a) (3 points)</b> Identify the two final-spin alternatives.</p><p><b>(b) (3 points)</b> Write their angular amplitudes.</p><p><b>(c) (3 points)</b> Form the rate.</p><p><b>(d) (3 points)</b> Explain why there is no cross term.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Lambda asymmetry form",
-   "prompt": "<p>The same decay rate is to be fitted as a constant plus a cosine.</p><p><b>(a) (3 points)</b> Rewrite the half-angle rate.</p><p><b>(b) (3 points)</b> Define <i>β</i> and <i>α</i>.</p><p><b>(c) (3 points)</b> Prove positivity bounds.</p><p><b>(d) (3 points)</b> Interpret endpoints.</p>"
+   "prompt": "<p>A fully polarized <span class=\"fl-inline\">\\Lambda^0</span> has rate per solid angle <span class=\"fl-inline\">f=|a|^2\\cos^2(\\theta/2)+|b|^2\\sin^2(\\theta/2)</span>. Write it as <span class=\"fl-inline\">\\beta(1+\\alpha\\cos\\theta)</span> for a nonzero decay rate.</p><p><b>(a) (3 points)</b> Rewrite the half-angle rate.</p><p><b>(b) (3 points)</b> Define <i>β</i> and <i>α</i>.</p><p><b>(c) (3 points)</b> Prove positivity bounds.</p><p><b>(d) (3 points)</b> Interpret endpoints.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Parity null test",
-   "prompt": "<p>A polarized Lambda sample is used to test parity.</p><p><b>(a) (3 points)</b> Transform the spin and proton momentum.</p><p><b>(b) (3 points)</b> Predict the parity-conserving rate.</p><p><b>(c) (3 points)</b> Interpret nonzero <i>α</i>.</p><p><b>(d) (3 points)</b> Control detector acceptance.</p>"
+   "prompt": "<p>A polarized Lambda sample is used to test parity.</p><p><b>(a) (3 points)</b> Transform the spin and proton momentum.</p><p><b>(b) (3 points)</b> Predict the parity-conserving rate.</p><p><b>(c) (3 points)</b> Interpret nonzero <i>α</i>.</p><p><b>(d) (3 points)</b> Control detector acceptance.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
