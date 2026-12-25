@@ -412,7 +412,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Differentiating twice gives <i>(iω)<sup>2</sup>x<sub>0</sub>e<sup>iω t</sup>=-ω<sup>2</sup>x<sub>0</sub>e<sup>iω t</sup></i>.</p><p><b>Diagnostic note.</b> Acceleration is opposite displacement for simple harmonic motion.</p>",
+  "why": "<p>For complex displacement <span class=\"fl-inline\">x(t)=x_0e^{i\\omega t}</span> the velocity is <span class=\"fl-inline\">i\\omega x(t)</span>. Apply the same derivative factor a second time.</p><span class=\"fl-display\">\\ddot x=(i\\omega)^2x=-\\omega^2x_0e^{i\\omega t}.</span><p>The negative sign is the half-cycle phase difference between acceleration and displacement. Taking real parts preserves that relation.</p>",
   "other": {
    "A": "<p>This is velocity, the first derivative.</p>",
    "B": "<p>The second derivative introduces a negative sign because <i>i<sup>2</sup>=-1</i>.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Differentiating <i>r<sup>2</sup>=z<sup>2</sup>+ρ<sup>2</sup></i> at fixed <i>z</i> gives <i>r dr=ρ dρ</i>.</p><p><b>Diagnostic note.</b> The substitution cancels the <i>1/r</i> point-field factor inside the ring integral.</p>",
+  "why": "<p>The detector height <span class=\"fl-inline\">z</span> stays fixed as the ring radius <span class=\"fl-inline\">\\rho</span> changes. Differentiate the squared distances and cancel the factor of two.</p><span class=\"fl-display\">2r\\,dr=2\\rho\\,d\\rho,\\qquad\\frac{\\rho\\,d\\rho}{r}=dr.</span><p>Thus the ring area factor cancels the point-source <span class=\"fl-inline\">1/r</span> dependence, and the lower integration limit changes from <span class=\"fl-inline\">\\rho=0</span> to <span class=\"fl-inline\">r=z</span> for <span class=\"fl-inline\">z&gt;0</span>.</p>",
   "other": {
    "B": "<p><i>z</i> is held fixed while integrating over the sheet radius.</p>",
    "C": "<p>It introduces a zero differential <i>dz</i>.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-44": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Its endpoint rotates forever, so the usual improper integral lacks a limit.</p><p><b>Diagnostic note.</b> A taper <i>e<sup>−ε r</sup></i>, finite aperture, or outgoing-wave prescription selects the physical value.</p>",
+  "why": "<p>Stop at a finite upper limit <span class=\"fl-inline\">R</span> to examine the endpoint directly.</p><span class=\"fl-display\">\\int_z^R e^{-ikr}\\,dr=\\frac{e^{-ikz}-e^{-ikR}}{ik}.</span><p>As <span class=\"fl-inline\">R</span> grows, the second phasor keeps unit magnitude and rotates indefinitely. Choosing successive endpoints a full or half cycle beyond <span class=\"fl-inline\">z</span> produces different limiting sequences. A particular finite aperture gives a finite integral, but there is no unique sharp-edge limit.</p>",
   "other": {
    "A": "<p>Units do not cause convergence failure.</p>",
    "B": "<p>The lower limit <i>z</i> is positive.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 16,
-  "why": "<p><i>E=-K(t-z/c)/(2ε<sub>0</sub>c)</i>, with <i>K=η qv</i>.</p><p><b>Diagnostic note.</b> The retarded argument preserves propagation delay even though magnitude is distance independent.</p>",
+  "why": "<p>Write the sheet current as <span class=\"fl-inline\">K_x=\\eta qv_x</span>. Oppositely traveling outgoing waves have opposite magnetic fields at the sheet. Their jump fixes the electric field at the sheet to <span class=\"fl-inline\">-Z_0K_x/2</span>. Propagation to <span class=\"fl-inline\">z&gt;0</span> gives</p><span class=\"fl-display\">E_x(z,t)=-\\frac{K_x(t-z/c)}{2\\epsilon_0c}.</span><p>The ideal plane wave retains its magnitude with distance, but a change in current still takes time <span class=\"fl-inline\">z/c</span> to arrive.</p>",
   "other": {
    "A": "<p>The ideal infinite-sheet result has no <i>1/z<sup>2</sup></i> amplitude decay.</p>",
    "C": "<p>Field is linear in source current in this regime and retains phase.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-47": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Physical tapering or an <i>ε→0<sup>+</sup></i> convergence factor removes the indefinite endpoint.</p><p><b>Diagnostic note.</b> State the prescription rather than treating the shorthand as algebra.</p>",
+  "why": "<p>The undamped exponential has modulus one for every finite real argument. To define the outgoing integral, insert a decaying factor first and keep <span class=\"fl-inline\">\\varepsilon&gt;0</span> while taking the upper limit to infinity.</p><span class=\"fl-display\">\\int_z^\\infty e^{-(\\varepsilon+ik)r}\\,dr=\\frac{e^{-(\\varepsilon+ik)z}}{\\varepsilon+ik}.</span><p>Only then take <span class=\"fl-inline\">\\varepsilon\\to0^+</span>, obtaining <span class=\"fl-inline\">e^{-ikz}/(ik)</span>. Setting <span class=\"fl-inline\">\\varepsilon=0</span> before integration would restore the rotating endpoint.</p>",
   "other": {
    "A": "<p>An oscillatory exponential has unit magnitude and no ordinary value at an infinite phase.</p>",
    "B": "<p>No property of infinity as a number is established.</p>",

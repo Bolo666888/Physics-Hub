@@ -466,46 +466,50 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>For sheet displacement <i>x<sub>0</sub>e<sup>iω t</sup></i>, charge acceleration is</p>",
+   "prompt": "<p>For sheet displacement <span class=\"fl-inline\">x_0e^{i\\omega t}</span>, what is the complex charge acceleration?</p>",
    "choices": [
-    "<i>iω x<sub>0</sub>e<sup>iω t</sup></i>",
-    "<i>+ω<sup>2</sup>x<sub>0</sub>e<sup>iω t</sup></i>",
-    "<i>x<sub>0</sub>e<sup>−iω t</sup>/ω</i>",
-    "<i>-ω<sup>2</sup>x<sub>0</sub>e<sup>iω t</sup></i>"
-   ]
+    "<span class=\"fl-inline\">i\\omega x_0e^{i\\omega t}</span>",
+    "<span class=\"fl-inline\">+\\omega^2x_0e^{i\\omega t}</span>",
+    "<span class=\"fl-inline\">x_0e^{-i\\omega t}/\\omega</span>",
+    "<span class=\"fl-inline\">-\\omega^2x_0e^{i\\omega t}</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>For <i>r<sup>2</sup>=z<sup>2</sup>+ρ<sup>2</sup></i>, which substitution simplifies the sheet integral?</p>",
+   "prompt": "<p>In the ring sum at fixed detector height <span class=\"fl-inline\">z&gt;0</span>, <span class=\"fl-inline\">r^2=z^2+\\rho^2</span>. Which substitution simplifies the integral?</p>",
    "choices": [
-    "<i>ρ dρ=r dr</i>",
-    "<i>dρ=dz</i>",
-    "<i>r dρ=z dz</i>",
-    "<i>ρ=r+z</i>"
-   ]
+    "<span class=\"fl-inline\">\\rho\\,d\\rho=r\\,dr</span>",
+    "<span class=\"fl-inline\">d\\rho=dz</span>",
+    "<span class=\"fl-inline\">r\\,d\\rho=z\\,dz</span>",
+    "<span class=\"fl-inline\">\\rho=r+z</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Why does <i>∫<sub>z</sub><sup>∞</sup> e<sup>−ikr</sup> dr</i> need regularization?</p>",
+   "prompt": "<p>For real <span class=\"fl-inline\">k&gt;0</span> and <span class=\"fl-inline\">z&gt;0</span>, why does <span class=\"fl-inline\">\\int_z^\\infty e^{-ikr}\\,dr</span> need a convergence prescription?</p>",
    "choices": [
     "Its integrand has units of energy.",
     "The lower limit is negative.",
     "The exponential grows without bound.",
     "Its phasor endpoint keeps oscillating, so the ordinary improper limit does not exist."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>The far-axis sheet field is proportional to</p>",
+   "prompt": "<p>For a uniform infinite sheet oscillating tangentially in vacuum with no incoming wave, what determines the radiated electric field at <span class=\"fl-inline\">z&gt;0</span>?</p>",
    "choices": [
     "sheet displacement divided by <i>z<sup>2</sup></i>.",
     "retarded sheet surface current or charge velocity.",
     "charge density squared with no phase.",
     "observation distance <i>z</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
@@ -521,13 +525,14 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>The expression <i>e<sup>−i∞</sup>=0</i> should be understood as</p>",
+   "prompt": "<p>In an informal account of the sheet integral, what is meant by writing <span class=\"fl-inline\">e^{-i\\infty}=0</span>?</p>",
    "choices": [
     "an exact value of every oscillatory exponential.",
     "proof that infinity is imaginary.",
     "a statement that the wave frequency is zero.",
     "shorthand for a physical taper or convergence prescription."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-48",
