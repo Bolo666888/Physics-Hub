@@ -369,7 +369,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Let <i>f=4cosω<sub>0</sub>t</i>. Find nonzero complex coefficients and mean square.</p><p><b>Solution.</b> <i>c<sub>1</sub>=c<sub>-1</sub>=2</i>. Complex Parseval gives</p><span class=\"fl-display\">\\langle f^2\\rangle=|2|^2+|2|^2=8</span><p>The direct sinusoid RMS rule gives <i>4<sup>2</sup>/2=8</i>, confirming normalization.</p>",
+    "body": "<p><b>Problem.</b> Let <i>f=4cosω<sub>0</sub>t</i>. Find nonzero complex coefficients and mean square.</p><p><b>Solution.</b> Euler’s identity writes the signal as <span class=\"fl-inline\">2e^{i\\omega_0t}+2e^{-i\\omega_0t}</span>. The two nonzero coefficients are <span class=\"fl-inline\">c_1=c_{-1}=2</span>. Complex Parseval sums the squared magnitudes over both positive and negative indices.</p><span class=\"fl-display\">\\langle f^2\\rangle=|2|^2+|2|^2=8</span><p>The direct mean-square calculation <span class=\"fl-inline\">4^2/2=8</span> agrees. Counting only the positive index while keeping these two-sided coefficients would lose half of the mean square.</p>",
     "heading": "Worked Example 25 - Complex Parseval check",
     "kind": "example"
    },
@@ -379,7 +379,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A periodic function jumps from <i>2</i> to <i>8</i>. What limiting Fourier value occurs exactly at the jump?</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{2+8}2=5</span><p>Changing the function's declared value at that isolated point does not alter any coefficient.</p>",
+    "body": "<p><b>Problem.</b> A piecewise smooth periodic function jumps from <span class=\"fl-inline\">2</span> to <span class=\"fl-inline\">8</span>. What value does its Fourier series approach exactly at the jump?</p><p><b>Solution.</b> Separate the midpoint from the step. The left and right limits differ from the midpoint by equal and opposite amounts. At the discontinuity the Fourier limit weights the two sides equally, giving</p><span class=\"fl-display\">\\frac{2+8}2=5</span><p>Assigning the isolated point a different value, even <span class=\"fl-inline\">100</span>, leaves the integrals defining all the coefficients unchanged.</p>",
     "heading": "Worked Example 26 - Jump midpoint",
     "kind": "example"
    },
@@ -389,7 +389,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Estimate the mean-square fraction captured by harmonics <i>1,3,5</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">F_3=\\frac8{\\pi^2}\\left(1+\\frac19+\\frac1{25}\\right)=0.933</span><p>About <i>93.3%</i> of mean square is captured, even though the corners remain visibly imperfect.</p>",
+    "body": "<p><b>Problem.</b> Estimate the fraction of the mean square of a unit square wave captured by harmonics <span class=\"fl-inline\">1</span>, <span class=\"fl-inline\">3</span> and <span class=\"fl-inline\">5</span>.</p><p><b>Solution.</b> The full mean square is one. Each odd harmonic <span class=\"fl-inline\">n</span> has amplitude <span class=\"fl-inline\">4/(n\\pi)</span> and therefore contributes half its square, <span class=\"fl-inline\">8/(n^2\\pi^2)</span>. The harmonics are orthogonal, so add those three contributions.</p><span class=\"fl-display\">F_3=\\frac8{\\pi^2}\\left(1+\\frac19+\\frac1{25}\\right)=0.933</span><p>About <span class=\"fl-inline\">93.3\\%</span> of the mean square is captured. The remaining <span class=\"fl-inline\">6.7\\%</span> can still produce visible changes near the jumps because mean square is an average over the entire period.</p>",
     "heading": "Worked Example 27 - Three-term square-wave energy",
     "kind": "example"
    },
@@ -399,7 +399,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> <i>v(t)=12+10cosω<sub>0</sub>t+4cos3ω<sub>0</sub>t</i> is across <i>R=8.0 Ω</i>. Find average power.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\langle v^2\\rangle=12^2+\\frac12(10^2+4^2)=202\\ \\mathrm V^2</span><p>Thus</p><span class=\"fl-display\">P=\\frac{202}{8.0}=25.25\\ \\mathrm W</span><p>The DC component contributes <i>144/8=18 W</i> by itself.</p>",
+    "body": "<p><b>Problem.</b> A voltage in volts given by <span class=\"fl-inline\">v(t)=12+10\\cos(\\omega_0 t)+4\\cos(3\\omega_0 t)</span> is applied across an <span class=\"fl-inline\">8.0\\,\\Omega</span> resistor. Find the average power.</p><p><b>Solution.</b> The instantaneous power is <span class=\"fl-inline\">v(t)^2/R</span>. Average the square over a full period. Constant voltage contributes its square, each harmonic contributes half its peak voltage squared and all mixed products average to zero.</p><span class=\"fl-display\">\\langle v^2\\rangle=12^2+\\frac12(10^2+4^2)=202\\ \\mathrm V^2</span><p>Divide by the resistance to convert mean-square voltage to watts.</p><span class=\"fl-display\">P=\\frac{202}{8.0}=25.25\\ \\mathrm W</span><p>As a check, the constant part supplies <span class=\"fl-inline\">144/8=18\\,\\mathrm W</span>. The two harmonics supply <span class=\"fl-inline\">50/8=6.25\\,\\mathrm W</span> and <span class=\"fl-inline\">8/8=1\\,\\mathrm W</span>. Their sum agrees with the total.</p>",
     "heading": "Worked Example 28 - Harmonic voltage power",
     "kind": "example"
    },
@@ -409,7 +409,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Use the cents formula for ratio <i>2</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">C=1200\\log_2 2=1200</span><p>The logarithmic measure adds intervals: multiplying frequency ratios adds their cent values.</p>",
+    "body": "<p><b>Problem.</b> Express a doubling of frequency in cents.</p><p><b>Solution.</b> Use the ratio of final to initial frequency. Its base-two logarithm counts octaves, and each octave contains <span class=\"fl-inline\">1200</span> cents. The input to the logarithm is dimensionless.</p><span class=\"fl-display\">C=1200\\log_2 2=1200</span><p>Two equal steps with frequency ratio <span class=\"fl-inline\">\\sqrt2</span> would each contribute <span class=\"fl-inline\">600</span> cents. Multiplying the ratios adds their logarithms, so the two steps give the same total.</p>",
     "heading": "Worked Example 29 - Octave check",
     "kind": "example"
    },
@@ -439,7 +439,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Inputs are <i>1.00</i> and <i>1.20 kHz</i>. Which cross frequencies appear from a quadratic term?</p><p><b>Solution.</b> The cross product generates</p><span class=\"fl-display\">1.20-1.00=0.20\\ \\mathrm{kHz}</span><p>and</p><span class=\"fl-display\">1.20+1.00=2.20\\ \\mathrm{kHz}</span><p>Separate square terms also create DC, <i>2.00 kHz</i>, and <i>2.40 kHz</i>.</p>",
+    "body": "<p><b>Problem.</b> Inputs are <i>1.00</i> and <i>1.20 kHz</i>. Which cross frequencies appear from a quadratic term?</p><p><b>Solution.</b> Squaring the sum of two cosines produces two separate squares and a mixed term. For the latter use</p><span class=\"fl-display\">2\\cos a\\cos b=\\cos(a-b)+\\cos(a+b).</span><p>The difference term has frequency</p><span class=\"fl-display\">1.20-1.00=0.20\\ \\mathrm{kHz}</span><p>and the sum term has frequency</p><span class=\"fl-display\">1.20+1.00=2.20\\ \\mathrm{kHz}</span><p>The separate squares give a constant and the doubled input frequencies <span class=\"fl-inline\">2.00</span> and <span class=\"fl-inline\">2.40\\,\\mathrm{kHz}</span>. Only the sum and difference terms disappear when either input is removed.</p>",
     "heading": "Worked Example 31 - Two-tone nonlinearity",
     "kind": "example"
    },
