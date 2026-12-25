@@ -129,40 +129,44 @@ Feynman.add('2-05', 'practice', {
     "It must equal the exterior potential at infinity.",
     "It alternates sign between atoms.",
     "It is constant, though the constant need not be zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>A student analyzing conductor potential claims: 'It always falls linearly with depth.' Which assessment is most precise?</p>",
+   "prompt": "<p>A student models potential versus depth <span class=\"fl-inline\">z</span> into a connected metal at electrostatic equilibrium by <span class=\"fl-inline\">\\phi(z)=\\phi_0+bz</span>. Which restriction follows?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because zero macroscopic interior field means zero potential gradient throughout the connected conductor",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">\\phi_0=0</span> with arbitrary <span class=\"fl-inline\">b</span>",
+    "<span class=\"fl-inline\">b=0</span> with <span class=\"fl-inline\">\\phi_0</span> set by the boundary conditions",
+    "<span class=\"fl-inline\">b&lt;0</span> for every positively charged conductor",
+    "<span class=\"fl-inline\">b&gt;0</span> for every grounded conductor"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>Immediately outside a charged conductor in vacuum, what is the normal field?</p>",
+   "prompt": "<p>At a smooth point of a conducting surface in electrostatic equilibrium, let <span class=\"fl-inline\">\\sigma</span> be its local surface charge density. What is the outward normal field component just outside in vacuum?</p>",
    "choices": [
-    "<i>E<sub>⊥</sub> =σ/(2ε<sub>0</sub>)</i> for the total field",
-    "<i>E<sub>⊥</sub> =0</i>",
-    "<i>E<sub>⊥</sub> =σ/ε<sub>0</sub></i>",
-    "<i>E<sub>⊥</sub> =ε<sub>0</sub>σ</i>"
-   ]
+    "<span class=\"fl-inline\">E_n=\\sigma/(2\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">E_n=0</span>",
+    "<span class=\"fl-inline\">E_n=\\sigma/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">E_n=\\epsilon_0\\sigma</span>"
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>A student analyzing surface boundary claims: '<i>E<sub>⊥</sub> =σ/(2ε<sub>0</sub>)</i> for the total field' Which assessment is most precise?</p>",
+   "prompt": "<p>Compare the field just outside a conductor with the field on one side of an isolated infinite nonconducting sheet. Both have the same positive local surface charge density, with vacuum outside. What is the ratio of the conductor field to the sheet field?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because the normal-field jump is <i>σ/ε<sub>0</sub></i> and the interior field is zero",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">2</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">4</span>"
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-15",
@@ -173,18 +177,20 @@ Feynman.add('2-05', 'practice', {
     "Gauss' law directly sets every tangent component.",
     "Surface charge always produces only half a field.",
     "Potential is discontinuous along the surface."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A student analyzing surface tangential field claims: 'Gauss' law directly sets every tangent component.' Which assessment is most precise?</p>",
+   "prompt": "<p>A student says Gauss's law directly fixes the tangent field just outside a conductor. Which construction actually establishes tangential continuity at a smooth static surface?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because a tiny electrostatic loop forbids a tangential jump and the conductor surface is equipotential",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "A pillbox with both faces parallel to the metal",
+    "A shrinking loop straddling the interface with long sides tangent to it",
+    "A large sphere enclosing the entire conductor",
+    "A line integral in the outward normal direction only"
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-17",
@@ -195,40 +201,44 @@ Feynman.add('2-05', 'practice', {
     "Every charge-free point is a minimum.",
     "The potential must vanish throughout the region.",
     "Only maxima, never minima, are allowed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>A student analyzing earnshaw reasoning claims: 'Every charge-free point is a minimum.' Which assessment is most precise?</p>",
+   "prompt": "<p>A student claims that every point in a charge-free electrostatic region is a potential minimum because <span class=\"fl-inline\">\\nabla^2\\phi=0</span>. Which test settles the claim?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because the principal curvatures sum to zero, preventing them all from having the sign of a strict extremum",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "A constant potential gives a strict minimum at each point.",
+    "A uniform nonzero field gives a linear potential with no interior minimum.",
+    "A zero sum of curvatures forces each curvature to be positive.",
+    "A finite interior potential must lie below all neighboring values."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
    "page": 7,
    "prompt": "<p>Why does classical electrostatics not provide a complete explanation of stable atoms?</p>",
    "choices": [
-    "Static point-charge equilibria and radiating classical orbits are unstable; quantum physics is required.",
+    "Static electric trapping fails in empty space, and classical orbiting charges radiate.",
     "Coulomb attraction is absent at atomic scales.",
     "Electrons have no charge in atoms.",
     "Gauss' law ceases to hold in vacuum."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>A student analyzing atomic stability claims: 'Coulomb attraction is absent at atomic scales.' Which assessment is most precise?</p>",
+   "prompt": "<p>Which feature of a simple quantum estimate can stabilize a hydrogen atom even though the electron and proton attract?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because the classical model is incomplete even though electromagnetic laws remain part of the interaction",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "The Coulomb interaction vanishes when the particles are close.",
+    "Localization makes the kinetic cost grow faster than the magnitude of the attraction.",
+    "The electron's charge changes sign in a bound state.",
+    "The electrostatic potential has a smooth minimum at a nonzero radius."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",

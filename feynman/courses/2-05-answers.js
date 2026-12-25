@@ -52,32 +52,32 @@ Feynman.add('2-05', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Zero macroscopic interior field means zero potential gradient throughout the connected conductor.</p>"
+  "why": "<p>Connect any two points through the metal. Along that path <span class=\"fl-inline\">\\mathbf E=0</span>, so the integral giving their potential difference vanishes. An isolated charged conductor can have a nonzero common potential. Grounding fixes the potential relative to the ground reference.</p>"
  },
  "MCQ-12": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The stated claim substitutes 'It always falls linearly with depth.' for the valid conclusion 'It is constant, though the constant need not be zero..' zero macroscopic interior field means zero potential gradient throughout the connected conductor.</p>"
+  "why": "<p>Write a proposed depth dependence as <span class=\"fl-inline\">\\phi(z)=\\phi_0+bz</span>. A nonzero slope gives <span class=\"fl-inline\">E_z=-b</span>, which would drive mobile charge. The only allowed slope in the conducting bulk at electrostatic equilibrium is zero. This restriction leaves the constant <span class=\"fl-inline\">\\phi_0</span> free until a reference and boundary conditions are supplied.</p>"
  },
  "MCQ-13": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The normal-field jump is <i>σ/ε<sub>0</sub></i> and the interior field is zero.</p>"
+  "why": "<p>A thin Gaussian pillbox straddling the conductor surface gives <span class=\"fl-inline\">E_{\\rm out,n}-E_{\\rm in,n}=\\sigma/\\epsilon_0</span>. The inner face is in metal where the field vanishes. The entire jump therefore appears in the outer normal component.</p>"
  },
  "MCQ-14": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The stated claim substitutes '<i>E<sub>⊥</sub> =σ/(2ε<sub>0</sub>)</i> for the total field' for the valid conclusion '<i>E<sub>⊥</sub> =σ/ε<sub>0</sub></i>.' the normal-field jump is <i>σ/ε<sub>0</sub></i> and the interior field is zero.</p>"
+  "why": "<p>Both pillboxes enclose <span class=\"fl-inline\">\\sigma A</span>. For a free uniform sheet in otherwise empty space, reflection symmetry splits the flux equally between the two faces. For the metal the inner face contributes zero, so the outer field is twice the single-sheet value.</p>"
  },
  "MCQ-15": {
   "answer": "A",
   "page": 11,
-  "why": "<p>A tiny electrostatic loop forbids a tangential jump and the conductor surface is equipotential.</p>"
+  "why": "<p>Run a rectangular loop along the surface with one long edge in the metal and the other just outside. Let its short edges shrink to zero. Zero circulation forces the tangential fields on the two long edges to agree. The interior edge has zero field, so the exterior tangent component vanishes too.</p>"
  },
  "MCQ-16": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The stated claim substitutes 'Gauss' law directly sets every tangent component.' for the valid conclusion 'Tangential continuity combines with the zero interior field..' a tiny electrostatic loop forbids a tangential jump and the conductor surface is equipotential.</p>"
+  "why": "<p>A pillbox measures the normal jump through its two faces. To test a tangent component, integrate along a narrow rectangle with long sides parallel to the surface. The electrostatic circulation vanishes, so there is no tangential jump. Together the two arguments determine the field just outside a smooth conductor.</p>"
  },
  "MCQ-17": {
   "answer": "A",
@@ -92,12 +92,12 @@ Feynman.add('2-05', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The classical model is incomplete even though electromagnetic laws remain part of the interaction.</p>"
+  "why": "<p>Static electric forces alone cannot produce a strict isolated energy minimum for a test charge in empty space. A classical orbit introduces another difficulty. The orbiting electron accelerates and would radiate energy. Quantum mechanics retains Coulomb attraction while supplying stationary bound states.</p>"
  },
  "MCQ-20": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The stated claim substitutes 'Coulomb attraction is absent at atomic scales.' for the valid conclusion 'Static point-charge equilibria and radiating classical orbits are unstable; quantum physics is required..' the classical model is incomplete even though electromagnetic laws remain part of the interaction.</p>"
+  "why": "<p>For a bound electron localized on a scale <span class=\"fl-inline\">a</span>, the momentum scale is of order <span class=\"fl-inline\">\\hbar/a</span>. The kinetic cost grows as <span class=\"fl-inline\">1/a^2</span>, while the attractive potential energy scales as <span class=\"fl-inline\">-1/a</span>. As the state shrinks the kinetic term eventually dominates. This model gives a finite energy-minimizing scale while retaining the attraction.</p>"
  },
  "MCQ-21": {
   "answer": "C",
