@@ -293,22 +293,24 @@ Feynman.add('2-15', 'practice', {
    "page": 11,
    "prompt": "<p>Which relation defines a vector potential for magnetic field?</p>",
    "choices": [
-    "<b><i>B</i></b> <i>=</i> ∇ <i>·</i> <b><i>A</i></b>",
-    "<b><i>B</i></b> <i>=∂</i> <b><i>A</i></b> <i>/∂ t</i> always",
-    "<b><i>B</i></b> <i>=-</i> ∇ <b><i>A</i></b>",
-    "<b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf B=\\nabla\\cdot\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\partial_t\\mathbf A</span> always",
+    "<span class=\"fl-inline\">\\mathbf B=-\\nabla\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 11,
    "prompt": "<p>Which is a gauge transformation of the vector potential?</p>",
    "choices": [
-    "<b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i>",
-    "<b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> <b><i>B</i></b>",
-    "<b><i>A</i></b> <i>'=χ</i> <b><i>B</i></b> for any <i>χ</i>",
-    "<b><i>A</i></b> <i>'=</i> ∇ <i>×</i> <b><i>A</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\chi</span>",
+    "<span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf A'=\\chi\\mathbf B</span> for any <span class=\"fl-inline\">\\chi</span>",
+    "<span class=\"fl-inline\">\\mathbf A'=\\nabla\\times\\mathbf A</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -319,7 +321,8 @@ Feynman.add('2-15', 'practice', {
     "Closed paths contain no vector potential.",
     "The closed integral of ∇ <i>χ</i> is zero.",
     "The gauge function must be zero everywhere."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -330,18 +333,20 @@ Feynman.add('2-15', 'practice', {
     "It must vanish for every path.",
     "It changes by the gauge-function difference between endpoints.",
     "It is always invariant by itself."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>Which magnetostatic source integral is valid in unbounded vacuum under a standard steady gauge?</p>",
+   "prompt": "<p>For localized steady currents in unbounded vacuum, which source integral gives the vector potential in Coulomb gauge with decay at infinity?</p>",
    "choices": [
-    "<b><i>A</i></b> <i>(</i> <b><i>r</i></b> <i>)=μ<sub>0</sub>(4π)<sup>−1</sup>∫</i> <b><i>j</i></b> <i>(</i> <b><i>r</i></b> <i>')/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'| dV'</i>",
-    "<b><i>A</i></b> <i>=</i> ∇ <i>·</i> <b><i>j</i></b>",
-    "<b><i>A</i></b> <i>=∫ B<sup>2</sup>dV</i>",
-    "<b><i>A</i></b> <i>=μ<sub>0</sub>ε<sub>0</sub></i> <b><i>j</i></b> pointwise"
-   ]
+    "<span class=\"fl-inline\">\\mathbf A(\\mathbf r)=\\dfrac{\\mu_0}{4\\pi}\\int\\dfrac{\\mathbf j(\\mathbf r')}{|\\mathbf r-\\mathbf r'|}\\,dV'</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\nabla\\cdot\\mathbf j</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\int B^2\\,dV</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\mu_0\\epsilon_0\\mathbf j</span> pointwise"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -352,7 +357,8 @@ Feynman.add('2-15', 'practice', {
     "Taking a curl may require off-axis knowledge of <b><i>A</i></b> even when symmetry fixes <b><i>B</i></b> directly.",
     "Magnetic field has one component in all problems.",
     "Gauge transformations forbid differentiation."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -363,7 +369,8 @@ Feynman.add('2-15', 'practice', {
     "It is the uniquely measurable magnetic field.",
     "It is gauge-dependent and not an observable by itself.",
     "It has no role in physical theory."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -374,7 +381,8 @@ Feynman.add('2-15', 'practice', {
     "It removes gauge invariance.",
     "A loop encircling the exclusion cannot be contracted to a point within the allowed region.",
     "It forces local magnetic field to be infinite."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",

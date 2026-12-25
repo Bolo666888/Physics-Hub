@@ -242,81 +242,81 @@ Feynman.add('2-15', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 19,
-  "why": "<p>A curl is divergence-free and reproduces magnetic field. The statement \"<b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>The vector potential is chosen so that <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>. Taking its divergence immediately enforces the magnetic flux law because the divergence of any smooth curl is zero.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf B=\\nabla\\cdot(\\nabla\\times\\mathbf A)=0.</span>",
   "other": {
-   "A": "<p>The option states \"<b><i>B</i></b> <i>=</i> ∇ <i>·</i> <b><i>A</i></b>.\" It conflicts with this controlling result: A curl is divergence-free and reproduces magnetic field. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"<b><i>B</i></b> <i>=∂</i> <b><i>A</i></b> <i>/∂ t</i> always.\" It conflicts with this controlling result: A curl is divergence-free and reproduces magnetic field. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<b><i>B</i></b> <i>=-</i> ∇ <b><i>A</i></b>.\" It conflicts with this controlling result: A curl is divergence-free and reproduces magnetic field. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Divergence produces a scalar. A magnetic field has three vector components.</p>",
+   "B": "<p>A changing vector potential contributes to the electric field through <span class=\"fl-inline\">-\\partial_t\\mathbf A</span>. A static potential can still have a nonzero curl.</p>",
+   "C": "<p>The full gradient of a vector contains a matrix of derivatives. The curl combines particular antisymmetric differences to form a vector.</p>"
   }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Adding a gradient leaves the curl unchanged. The statement \"<b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>At any fixed time a smooth gradient contributes zero curl. Consequently</p><span class=\"fl-display\">\\nabla\\times(\\mathbf A+\\nabla\\chi)=\\nabla\\times\\mathbf A=\\mathbf B.</span><p>For a time-dependent <span class=\"fl-inline\">\\chi</span>, also set <span class=\"fl-inline\">\\phi'=\\phi-\\partial_t\\chi</span> to keep the electric field unchanged.</p>",
   "other": {
-   "B": "<p>The option states \"<b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> <b><i>B</i></b>.\" It conflicts with this controlling result: Adding a gradient leaves the curl unchanged. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<b><i>A</i></b> <i>'=χ</i> <b><i>B</i></b> for any <i>χ</i>.\" It conflicts with this controlling result: Adding a gradient leaves the curl unchanged. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<b><i>A</i></b> <i>'=</i> ∇ <i>×</i> <b><i>A</i></b>.\" It conflicts with this controlling result: Adding a gradient leaves the curl unchanged. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>A magnetic field has different units from its potential, and adding a term with nonzero curl would change the field.</p>",
+   "C": "<p>Multiplication by an arbitrary scalar does not preserve the curl. A varying multiplier also introduces a gradient term.</p>",
+   "D": "<p>Taking the curl produces the magnetic field itself. Applying another curl generally gives a different vector.</p>"
   }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 20,
-  "why": "<p>A gradient contributes only endpoint differences, which cancel on a loop. The statement \"The closed integral of ∇ <i>χ</i> is zero.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>The change under <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\chi</span> is the line integral of a gradient. Begin and end at the same point <span class=\"fl-inline\">P</span>.</p><span class=\"fl-display\">\\oint_C\\nabla\\chi\\cdot d\\boldsymbol\\ell=\\chi(P)-\\chi(P)=0.</span><p>Single-valuedness makes both endpoint values agree even when the loop surrounds an excluded region.</p>",
   "other": {
-   "A": "<p>The option states \"The magnetic field changes by the same amount..\" It conflicts with this controlling result: A gradient contributes only endpoint differences, which cancel on a loop. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"Closed paths contain no vector potential..\" It conflicts with this controlling result: A gradient contributes only endpoint differences, which cancel on a loop. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"The gauge function must be zero everywhere..\" It conflicts with this controlling result: A gradient contributes only endpoint differences, which cancel on a loop. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>The magnetic field already stays fixed because the curl of the added gradient vanishes.</p>",
+   "B": "<p>A closed path can pass through points with nonzero vector potential. The added gradient integrates to zero along it.</p>",
+   "D": "<p>A nonconstant function such as <span class=\"fl-inline\">\\chi=x^2</span> gives a perfectly valid smooth gauge change.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 20,
-  "why": "<p>An open integral is not independently gauge invariant. The statement \"It changes by the gauge-function difference between endpoints.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>For an oriented path from <span class=\"fl-inline\">P</span> to <span class=\"fl-inline\">Q</span>, integrating <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\chi</span> gives</p><span class=\"fl-display\">\\int_P^Q(\\mathbf A'-\\mathbf A)\\cdot d\\boldsymbol\\ell=\\chi(Q)-\\chi(P).</span><p>Two open paths with the same endpoints acquire the same extra term, so their difference is invariant.</p>",
   "other": {
-   "A": "<p>The option states \"It becomes magnetic energy..\" It conflicts with this controlling result: An open integral is not independently gauge invariant. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"It must vanish for every path..\" It conflicts with this controlling result: An open integral is not independently gauge invariant. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"It is always invariant by itself..\" It conflicts with this controlling result: An open integral is not independently gauge invariant. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Integrating the potential along a path has units of magnetic flux. A gauge change supplies no energy factor.</p>",
+   "B": "<p>A straight segment parallel to a nonzero constant vector potential gives a nonzero integral.</p>",
+   "D": "<p>Choosing <span class=\"fl-inline\">\\chi=x</span> for endpoints at different <span class=\"fl-inline\">x</span> coordinates gives a nonzero change.</p>"
   }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 21,
-  "why": "<p>The steady vector potential has an inverse-distance current kernel. The statement \"<b><i>A</i></b> <i>(</i> <b><i>r</i></b> <i>)=μ<sub>0</sub>(4π)<sup>−1</sup>∫</i> <b><i>j</i></b> <i>(</i> <b><i>r</i></b> <i>')/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'| dV'</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>In the Coulomb gauge <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>, the magnetostatic equation <span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf j</span> reduces to <span class=\"fl-inline\">-\\nabla^2\\mathbf A=\\mu_0\\mathbf j</span>. Apply the three-dimensional Poisson solution to each component with decay at infinity.</p><span class=\"fl-display\">\\mathbf A(\\mathbf r)=\\frac{\\mu_0}{4\\pi}\\int\\frac{\\mathbf j(\\mathbf r')}{|\\mathbf r-\\mathbf r'|}\\,dV'.</span><p>Each source element contributes along its current direction with inverse-distance weight.</p>",
   "other": {
-   "B": "<p>The option states \"<b><i>A</i></b> <i>=</i> ∇ <i>·</i> <b><i>j</i></b>.\" It conflicts with this controlling result: The steady vector potential has an inverse-distance current kernel. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<b><i>A</i></b> <i>=∫ B<sup>2</sup>dV</i>.\" It conflicts with this controlling result: The steady vector potential has an inverse-distance current kernel. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<b><i>A</i></b> <i>=μ<sub>0</sub>ε<sub>0</sub></i> <b><i>j</i></b> pointwise.\" It conflicts with this controlling result: The steady vector potential has an inverse-distance current kernel. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>The divergence of a steady current is zero and scalar. The vector potential need not vanish.</p>",
+   "C": "<p>A volume integral of squared field is a scalar related to stored energy and lacks any current direction.</p>",
+   "D": "<p>A purely local proportionality would predict zero potential everywhere outside the current region, missing contributions from distant sources.</p>"
   }
  },
  "MCQ-30": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Computational convenience depends on geometry and desired output. The statement \"Taking a curl may require off-axis knowledge of <b><i>A</i></b> even when symmetry fixes <b><i>B</i></b> directly.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>For a uniform field <span class=\"fl-inline\">B_0\\hat{\\mathbf z}</span> one can use <span class=\"fl-inline\">\\mathbf A=B_0(-y,x,0)/2</span>. The potential vanishes on the axis but</p><span class=\"fl-display\">B_z=\\partial_xA_y-\\partial_yA_x=B_0.</span><p>Values restricted to the axis miss the transverse derivatives. When symmetry simplifies a direct field calculation it can save this extra work.</p>",
   "other": {
-   "A": "<p>The option states \"Vector potential never exists at a symmetry point..\" It conflicts with this controlling result: Computational convenience depends on geometry and desired output. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"Magnetic field has one component in all problems..\" It conflicts with this controlling result: Computational convenience depends on geometry and desired output. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"Gauge transformations forbid differentiation..\" It conflicts with this controlling result: Computational convenience depends on geometry and desired output. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>A regular vector potential can exist at the symmetry point. Its value there alone gives no spatial derivatives.</p>",
+   "C": "<p>General magnetic fields can have several components. A particular geometry may single out one on an axis.</p>",
+   "D": "<p>Smooth gauge transformations are compatible with differentiation. Their gradient contributions cancel in the curl.</p>"
   }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Only gauge-invariant combinations enter complete predictions. The statement \"It is gauge-dependent and not an observable by itself.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Choose <span class=\"fl-inline\">\\chi=\\mathbf c\\cdot\\mathbf r</span> with constant <span class=\"fl-inline\">\\mathbf c</span>. Locally the transformation adds <span class=\"fl-inline\">\\mathbf c</span> to <span class=\"fl-inline\">\\mathbf A</span> while leaving <span class=\"fl-inline\">\\mathbf B</span> unchanged. A single point value can therefore depend on convention even when the measured fields and loop phases agree.</p>",
   "other": {
-   "A": "<p>The option states \"It is always zero outside current..\" It conflicts with this controlling result: Only gauge-invariant combinations enter complete predictions. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"It is the uniquely measurable magnetic field..\" It conflicts with this controlling result: Only gauge-invariant combinations enter complete predictions. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"It has no role in physical theory..\" It conflicts with this controlling result: Only gauge-invariant combinations enter complete predictions. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Outside a current distribution, the potential can vary with position and can have nonzero circulation.</p>",
+   "B": "<p>The field is the curl of the potential. A vector and its spatial derivatives are distinct data.</p>",
+   "D": "<p>The potential enters the Hamiltonian and helps determine interference phases through gauge-invariant combinations.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Multiply connected geometry permits nonzero circulation despite local zero curl. The statement \"A loop encircling the exclusion cannot be contracted to a point within the allowed region.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>An ideal excluded flux tube leaves an accessible region with <span class=\"fl-inline\">\\nabla\\times\\mathbf A=0</span> locally. A loop that links the tube has no spanning disk wholly within that region. For a circle enclosing the flux <span class=\"fl-inline\">\\Phi</span> once,</p><span class=\"fl-display\">\\oint\\mathbf A\\cdot d\\boldsymbol\\ell=2\\pi r\\frac{\\Phi}{2\\pi r}=\\Phi.</span><p>A nonzero result is compatible with zero local field along the path.</p>",
   "other": {
-   "A": "<p>The option states \"Topology makes vacuum permeability vanish..\" It conflicts with this controlling result: Multiply connected geometry permits nonzero circulation despite local zero curl. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"It removes gauge invariance..\" It conflicts with this controlling result: Multiply connected geometry permits nonzero circulation despite local zero curl. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"It forces local magnetic field to be infinite..\" It conflicts with this controlling result: Multiply connected geometry permits nonzero circulation despite local zero curl. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>The obstruction concerns paths in space and is independent of the numerical value of vacuum permeability.</p>",
+   "B": "<p>A smooth single-valued gauge still leaves the closed integral invariant. The hole changes which paths can be contracted.</p>",
+   "D": "<p>The field can be exactly zero throughout the accessible exterior. The enclosed flux lies in the excluded region.</p>"
   }
  },
  "MCQ-33": {
