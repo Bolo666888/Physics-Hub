@@ -345,22 +345,22 @@ Feynman.add('2-33', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Light goes from <i>n<sub>1</sub>=1.50</i> to <i>n<sub>2</sub>=1.00</i>.</p><p><b>Plan.</b> Set the transmitted angle to ninety degrees.</p><p><b>Solution.</b> <i>sinθ<sub>c</sub>=2/3</i>, so <i>θ<sub>c</sub></i> is about <i>41.8<sup>°</sup></i>.</p><p><b>Interpretation.</b> Larger angles create an evanescent second-medium field.</p><p><b>Verification.</b> Critical angle exists only from higher to lower real index.</p><p><b>Extension.</b> Repeat for water to air.</p>",
+    "body": "<p><b>Problem.</b> Find the critical angle from glass of index 1.50 to air of index 1.00. Repeat for water with index 1.33.</p><p><b>Solution.</b> At the threshold the transmitted ray runs along the surface, so <span class=\"fl-inline\">\\sin\\theta_t=1</span> in Snell’s law.</p><span class=\"fl-display\">\\theta_c=\\sin^{-1}\\!\\left(\\frac{n_2}{n_1}\\right),\\qquad \\theta_{c,\\rm glass}=\\sin^{-1}(2/3)\\simeq41.8^\\circ.</span><p>For water the result is <span class=\"fl-inline\">\\sin^{-1}(1/1.33)\\simeq48.8^\\circ</span>. Both angles are measured from the normal.</p><p><b>Check.</b> The threshold below grazing incidence requires <span class=\"fl-inline\">n_1&gt;n_2</span> for lossless positive indices. Above it the transmitted normal wave number is imaginary.</p>",
     "heading": "Worked Example 9 - Critical angle",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find decay length above critical angle.</p><p><b>Plan.</b> Use the imaginary normal wave number.</p><p><b>Solution.</b> <i>ℓ=1/κ<sub>e</sub>=c/[ω√(n<sub>1</sub><sup>2</sup>sin<sup>2</sup>θ<sub>i</sub>-n<sub>2</sub><sup>2</sup>)]</i>.</p><p><b>Interpretation.</b> Penetration is finite even though normal transmitted power vanishes.</p><p><b>Verification.</b> The length grows near the critical angle.</p><p><b>Extension.</b> Compare <i>s</i> and <i>p</i> field amplitudes.</p>",
+    "body": "<p><b>Problem.</b> Find the penetration length in a lossless second medium above the critical angle. Do <span class=\"fl-inline\">s</span> and <span class=\"fl-inline\">p</span> polarizations have the same decay?</p><p><b>Solution.</b> Fix <span class=\"fl-inline\">k_\\parallel=n_1(\\omega/c)\\sin\\theta_i</span>. Then <span class=\"fl-inline\">k_{2z}^2=(n_2\\omega/c)^2-k_\\parallel^2&lt;0</span>. Choose <span class=\"fl-inline\">k_{2z}=i\\kappa_e</span> for decay into <span class=\"fl-inline\">z&gt;0</span>.</p><span class=\"fl-display\">\\ell=\\frac1{\\kappa_e}=\\frac{c}{\\omega\\sqrt{n_1^2\\sin^2\\theta_i-n_2^2}}.</span><p>The field amplitude falls by <span class=\"fl-inline\">1/e</span> in <span class=\"fl-inline\">\\ell</span> even though a lone evanescent wave carries no mean normal power in this lossless medium.</p><p><b>Check.</b> Both polarizations have the same <span class=\"fl-inline\">\\ell</span>, which diverges as <span class=\"fl-inline\">\\theta_i</span> approaches <span class=\"fl-inline\">\\theta_c</span> from above. Their boundary amplitudes generally differ. In the <span class=\"fl-inline\">xz</span> incidence plane <span class=\"fl-inline\">s</span> has only <span class=\"fl-inline\">E_y</span>, whereas <span class=\"fl-inline\">p</span> has <span class=\"fl-inline\">E_z=i(k_\\parallel/\\kappa_e)E_x</span> from transversality.</p>",
     "heading": "Worked Example 10 - Evanescent penetration",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A second high-index prism is separated by gap <i>d</i>.</p><p><b>Plan.</b> Compare gap width with evanescent decay length.</p><p><b>Solution.</b> The field at the second prism scales roughly as <span class=\"fl-inline\">e^{-\\kappa_e d}</span>, so transmitted power becomes appreciable for gaps of a few decay lengths or less.</p><p><b>Interpretation.</b> Near-field coupling converts the tail into a propagating wave.</p><p><b>Verification.</b> Transmission vanishes exponentially as the gap becomes large.</p><p><b>Extension.</b> Relate the effect to quantum tunneling mathematically.</p>",
+    "body": "<p><b>Problem.</b> A second high-index prism is placed across a gap of width <span class=\"fl-inline\">d</span> from a totally reflecting face. How does increasing the gap suppress transmission?</p><p><b>Solution.</b> An isolated evanescent tail falls as <span class=\"fl-inline\">e^{-\\kappa_e z}</span>. At a distant second face its amplitude has fallen by <span class=\"fl-inline\">e^{-\\kappa_e d}</span>. For a thick gap the leading transmitted power scales as</p><span class=\"fl-display\">T\\propto e^{-2\\kappa_e d}.</span><p>Adding one decay length then reduces power by a factor <span class=\"fl-inline\">e^{-2}\\simeq0.135</span>. For small gaps one must match both faces because the second prism changes the field throughout the gap.</p><p><b>Extension.</b> A quantum barrier with <span class=\"fl-inline\">V&gt;E</span> gives <span class=\"fl-inline\">\\psi''=[2m(V-E)/\\hbar^2]\\psi</span>. Its two exponential solutions obey the same matching logic as the two evanescent solutions in the optical gap.</p>",
     "heading": "Worked Example 11 - Frustrated total reflection",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A reflection coefficient is <i>r=-0.2</i>.</p><p><b>Plan.</b> Separate complex amplitude from power.</p><p><b>Solution.</b> The reflected field has a phase reversal and <i>R=|r|<sup>2</sup>=0.04</i>.</p><p><b>Interpretation.</b> Negative field amplitude never means negative power.</p><p><b>Verification.</b> Reflectance is nonnegative.</p><p><b>Extension.</b> Replace <i>r</i> by <i>0.2i</i> and compare power and phase.</p>",
+    "body": "<p><b>Problem.</b> Compare reflection coefficients <span class=\"fl-inline\">r=-0.2</span> and <span class=\"fl-inline\">r=0.2i</span> using one fixed polarization convention.</p><p><b>Solution.</b> Write each coefficient as <span class=\"fl-inline\">|r|e^{i\\phi}</span>. Their magnitudes agree, while their phases are <span class=\"fl-inline\">\\pi</span> and <span class=\"fl-inline\">\\pi/2</span> respectively.</p><span class=\"fl-display\">R=|-0.2|^2=|0.2i|^2=0.04.</span><p><b>Check.</b> A power meter sees the same 4% reflection. A coherent reference of unit amplitude distinguishes them. In units of the reference intensity, <span class=\"fl-inline\">|1-0.2|^2=0.64</span> while <span class=\"fl-inline\">|1+0.2i|^2=1.04</span>.</p>",
     "heading": "Worked Example 12 - Amplitude phase versus intensity",
     "kind": "example"
    },
@@ -386,7 +386,7 @@ Feynman.add('2-33', 'lessons', [
     "body": "<p><b>Question.</b> What does a negative Fresnel amplitude mean?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It means a phase reversal relative to the declared polarization basis, not negative intensity.</p>"
+    "answer": "<p><b>Answer.</b> A negative real coefficient adds a phase <span class=\"fl-inline\">\\pi</span> to the reflected component in the declared basis. Power uses <span class=\"fl-inline\">|r|^2</span>. Reversing a polarization basis vector also flips the component sign, so the basis matters when interpreting phase.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can a highly absorbing metal reflect strongly?</p>",
@@ -398,13 +398,13 @@ Feynman.add('2-33', 'lessons', [
     "body": "<p><b>Question.</b> Is the field zero outside a totally reflecting interface?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. A decaying evanescent field exists and can couple to nearby matter.</p>"
+    "answer": "<p><b>Answer.</b> No. The second medium can support <span class=\"fl-inline\">E(z)=E(0)e^{-\\kappa_e z}</span>. Its normal power flow averages to zero at a single lossless interface, but nearby material can couple to the field.</p>"
    },
    {
     "body": "<p><b>Question.</b> What makes reflection a surface property?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Layers, roughness, and transition profile affect matching even when the distant bulk indexes are unchanged.</p>"
+    "answer": "<p><b>Answer.</b> Reflection follows from matching fields through the interface. A thin layer introduces another reflected amplitude and a propagation phase. Roughness or a gradual transition also changes the result even with the same bulk indices.</p>"
    }
   ]
  },
