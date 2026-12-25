@@ -123,7 +123,7 @@ Feynman.add('1-46', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Maxwell imagined a gatekeeper sorting fast and slow molecules to create a temperature difference without apparent work. A spring-loaded trapdoor is a mechanical demon, but it fluctuates like the ratchet pawl and cannot sort indefinitely at one temperature. A finite controller must sense, store, act, and reset while coupled to physical degrees of freedom.</p><p>Modern information thermodynamics sharpens the accounting. Measurement can in principle be performed reversibly under ideal conditions; it is not correct to assign an unavoidable fixed heat cost to every observation. However, a cyclic finite-memory demon must restore its memory to a standard state. Erasing one unknown bit at temperature <i>T</i> has a minimum heat cost <i>kTln2</i> in the ideal limit. When controller, memory, and reservoirs are included, the second law survives.</p>",
+    "body": "<p>Maxwell imagined a gatekeeper sorting fast and slow molecules to create a temperature difference without apparent work. A spring-loaded trapdoor is a mechanical demon, but it fluctuates like the ratchet pawl and cannot sort indefinitely at one temperature. A finite controller must sense, store, act, and reset while coupled to physical degrees of freedom.</p><p>An observation can, in principle, correlate a blank register with a molecule's state reversibly. Reusing a finite register requires another step. The demon must restore its working memory, supply fresh blanks, or transfer the record elsewhere. Include these resources when deciding whether the device has completed a cycle.</p><p>Consider a symmetric memory whose bit is one with probability <span class=\"fl-inline\">p</span> and has no correlations available to the reset mechanism. Its logical entropy is</p><span class=\"fl-display\">S_{\\rm bit}=-k[p\\ln p+(1-p)\\ln(1-p)].</span><p>Resetting the memory to a known state removes that uncertainty. With no other entropy sink, the bath must gain at least <span class=\"fl-inline\">S_{\\rm bit}</span>. For equally probable inputs this gives <span class=\"fl-inline\">Q_{\\min}=kT\\ln 2</span> in the reversible limit. A biased bit can have a smaller entropy, so the state of the register before reset matters.</p>",
     "heading": "Maxwell's demon as a physical device",
     "major": true
    },
@@ -137,6 +137,12 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Information is represented by physical states. Thermodynamic cost depends on the physical operation and logical transformation. The robust statement is about cyclic processing and logically irreversible reset, not a universal energy assigned to an abstract bit.</p>"
+   },
+   {
+    "heading": "Self-check · Two identical records",
+    "kind": "check",
+    "body": "<p>Two registers contain identical copies of one unbiased bit. Each register separately looks random. If the reset mechanism can use both registers together, what is the ideal minimum heat for resetting the pair in a single bath at temperature <span class=\"fl-inline\">T</span>? Assume symmetric memory states and no other records.</p>",
+    "answer": "<p>The pair occupies only <span class=\"fl-inline\">00</span> or <span class=\"fl-inline\">11</span> with equal probabilities, so its joint entropy is <span class=\"fl-inline\">k\\ln 2</span>. A reversible controlled flip maps <span class=\"fl-inline\">11</span> to <span class=\"fl-inline\">10</span> while leaving <span class=\"fl-inline\">00</span> unchanged. The second register is then blank, and only the first requires erasure. The ideal joint heat cost is <span class=\"fl-inline\">kT\\ln2</span>.</p>"
    }
   ]
  },
@@ -219,7 +225,7 @@ Feynman.add('1-46', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>For two equilibrium states <i>i</i> and <i>j</i>, detailed balance states</p><span class=\"fl-display\">p_iw_{i\\to j}=p_jw_{j\\to i}</span><p>where <i>p<sub>i</sub></i> is equilibrium probability and <i>w</i> a transition rate. Equal opposing probability currents mean no stationary net circulation, even though transitions continue. The one-temperature ratchet is a physical example. Breaking detailed balance requires a nonequilibrium resource such as two temperatures, time-dependent driving, chemical free energy, or feedback with a fully accounted controller.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-46T-18-18.webp\" alt=\"At one temperature forward and backward fluctuation rates balance · tooth i · probability pi · tooth i+1 · probability pi+1 · forward fluctuation · reverse fluctuation\"></button><figcaption>Opposing probability currents cancel at equilibrium but become unequal when a maintained resource breaks detailed balance.</figcaption></figure>",
+    "body": "<p>Let <span class=\"fl-inline\">p_i</span> be the probability of occupying state <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">w_{i\\to j}</span> the transition rate conditional on being there. In an equilibrium jump model with time-reversal-even states, detailed balance requires</p><span class=\"fl-display\">p_iw_{i\\to j}=p_jw_{j\\to i}</span><p>Multiply each rate by the probability of occupying its starting state before comparing directions. Equal opposing currents allow continued jumps at equilibrium. In the unloaded one-temperature ratchet, each step between equivalent teeth balances its reverse.</p><p>Stationarity alone requires only that the total flow into each state equals its total outflow. A network with a return route can support a circulating current while these totals balance. Sustaining such a current in this motor requires a resource, such as a temperature difference, a chemical free-energy drop or a driven controller.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-46T-18-18.webp\" alt=\"At one temperature forward and backward fluctuation rates balance · tooth i · probability pi · tooth i+1 · probability pi+1 · forward fluctuation · reverse fluctuation\"></button><figcaption>Opposing probability currents cancel at equilibrium but become unequal when a maintained resource breaks detailed balance.</figcaption></figure>",
     "heading": "Detailed balance as zero probability current",
     "major": true
    },
@@ -243,6 +249,12 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Concept Check 6",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Visual disorder depends on human categories. Thermodynamic entropy is quantitatively related to multiplicity or phase-space measure under specified macroscopic constraints. Special correlations can make a visually mixed state low probability and low coarse-grained entropy for a chosen description.</p>"
+   },
+   {
+    "heading": "Self-check · Stationary but circulating",
+    "kind": "check",
+    "body": "<p>A three-state ring has equal state probabilities. From each state, the clockwise jump rate is <span class=\"fl-inline\">6\\,\\mathrm{s^{-1}}</span> and the counterclockwise rate is <span class=\"fl-inline\">3\\,\\mathrm{s^{-1}}</span>. Can the probabilities stay constant? Is this detailed balance?</p>",
+    "answer": "<p>Each state receives and loses <span class=\"fl-inline\">(6+3)/3=3</span> units of probability per second, so its probability can stay constant. On each edge, however, the clockwise current exceeds its reverse by <span class=\"fl-inline\">(6-3)/3=1\\,\\mathrm{s^{-1}}</span>. A sustained circulation violates detailed balance in this jump model.</p>"
    }
   ]
  },
