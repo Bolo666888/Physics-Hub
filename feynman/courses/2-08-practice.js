@@ -604,61 +604,71 @@ Feynman.add('2-08', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Discrete pair energy",
-   "prompt": "<p><b>(a) (3 points)</b> Write the unordered-pair expression and explain its reference state.</p><p><b>(b) (3 points)</b> Compute the energy of three specified charges symbolically.</p><p><b>(c) (3 points)</b> Show assembly-order independence.</p><p><b>(d) (3 points)</b> Discuss self-energy exclusion.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write the unordered-pair expression and explain its reference state.</p><p><b>(b) (3 points)</b> Compute the energy of three specified charges symbolically.</p><p><b>(c) (3 points)</b> Show assembly-order independence.</p><p><b>(d) (3 points)</b> Discuss self-energy exclusion.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 17,
    "title": "Continuous energy",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the one-half factor in <i>U=½∫ρφ dV</i>.</p><p><b>(b) (3 points)</b> Apply it to two separated charge clouds qualitatively.</p><p><b>(c) (3 points)</b> Explain potential-reference independence for zero net charge.</p><p><b>(d) (3 points)</b> Identify a divergence risk.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive the one-half factor in <i>U=½∫ρφ dV</i>.</p><p><b>(b) (3 points)</b> Apply it to two separated charge clouds qualitatively.</p><p><b>(c) (3 points)</b> Explain potential-reference independence for zero net charge.</p><p><b>(d) (3 points)</b> Identify a divergence risk.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "Uniform sphere assembly",
-   "prompt": "<p><b>(a) (3 points)</b> Find enclosed charge and shell charge at radius <i>r</i>.</p><p><b>(b) (3 points)</b> Derive the full energy integral.</p><p><b>(c) (3 points)</b> Express the result in terms of total <i>Q</i> and radius <i>a</i>.</p><p><b>(d) (3 points)</b> Compare with a shell.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Find enclosed charge and shell charge at radius <i>r</i>.</p><p><b>(b) (3 points)</b> Derive the full energy integral.</p><p><b>(c) (3 points)</b> Express the result in terms of total <i>Q</i> and radius <i>a</i>.</p><p><b>(d) (3 points)</b> Compare with a shell.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Capacitor charging",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <i>U=Q<sup>2</sup>/(2C)</i> from incremental work.</p><p><b>(b) (3 points)</b> Obtain the other two standard forms.</p><p><b>(c) (3 points)</b> Calculate energy for given <i>C</i> and <i>V</i>.</p><p><b>(d) (3 points)</b> State assumptions.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive <i>U=Q<sup>2</sup>/(2C)</i> from incremental work.</p><p><b>(b) (3 points)</b> Obtain the other two standard forms.</p><p><b>(c) (3 points)</b> Calculate energy for given <i>C</i> and <i>V</i>.</p><p><b>(d) (3 points)</b> State assumptions.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Parallel-plate force at fixed charge",
-   "prompt": "<p><b>(a) (3 points)</b> Write capacitance and energy versus spacing.</p><p><b>(b) (3 points)</b> Differentiate for force magnitude and direction.</p><p><b>(c) (3 points)</b> Express the answer using <i>σ</i> and field.</p><p><b>(d) (3 points)</b> Audit edge effects.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write capacitance and energy versus spacing.</p><p><b>(b) (3 points)</b> Differentiate for force magnitude and direction.</p><p><b>(c) (3 points)</b> Express the answer using <i>σ</i> and field.</p><p><b>(d) (3 points)</b> Audit edge effects.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Fixed-voltage energy ledger",
-   "prompt": "<p><b>(a) (3 points)</b> Find capacitor energy change when <i>C</i> changes at fixed <i>V</i>.</p><p><b>(b) (3 points)</b> Find source work.</p><p><b>(c) (3 points)</b> Infer mechanical work and force sign.</p><p><b>(d) (3 points)</b> Explain the apparent paradox.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Find capacitor energy change when <i>C</i> changes at fixed <i>V</i>.</p><p><b>(b) (3 points)</b> Find source work.</p><p><b>(c) (3 points)</b> Infer mechanical work and force sign.</p><p><b>(d) (3 points)</b> Explain the apparent paradox.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 18,
    "title": "Surface pressure",
-   "prompt": "<p><b>(a) (3 points)</b> Derive pressure using average field on a surface layer.</p><p><b>(b) (3 points)</b> Recover it from field-energy density.</p><p><b>(c) (3 points)</b> Compute a numerical pressure.</p><p><b>(d) (3 points)</b> State when the result needs modification.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive pressure using average field on a surface layer.</p><p><b>(b) (3 points)</b> Recover it from field-energy density.</p><p><b>(c) (3 points)</b> Compute a numerical pressure.</p><p><b>(d) (3 points)</b> State when the result needs modification.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 18,
    "title": "Ionic lattice sum",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the signs of nearest and next-nearest neighbors.</p><p><b>(b) (3 points)</b> Define the Madelung constant.</p><p><b>(c) (3 points)</b> Estimate energy from <i>α</i>, spacing, and charge.</p><p><b>(d) (3 points)</b> Explain missing ten-percent-scale physics.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the signs of nearest and next-nearest neighbors.</p><p><b>(b) (3 points)</b> Define the Madelung constant.</p><p><b>(c) (3 points)</b> Estimate energy from <i>α</i>, spacing, and charge.</p><p><b>(d) (3 points)</b> Explain missing ten-percent-scale physics.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Crystal equilibrium model",
-   "prompt": "<p><b>(a) (3 points)</b> Analyze <i>U=-A/a+B/a<sup>n</sup></i>.</p><p><b>(b) (3 points)</b> Find the equilibrium condition.</p><p><b>(c) (3 points)</b> Relate curvature to compressibility.</p><p><b>(d) (3 points)</b> Discuss limitations of the power law.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Analyze <i>U=-A/a+B/a<sup>n</sup></i>.</p><p><b>(b) (3 points)</b> Find the equilibrium condition.</p><p><b>(c) (3 points)</b> Relate curvature to compressibility.</p><p><b>(d) (3 points)</b> Discuss limitations of the power law.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Mirror nuclei",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why corresponding level patterns form a controlled comparison.</p><p><b>(b) (3 points)</b> Separate rest-mass and Coulomb contributions.</p><p><b>(c) (3 points)</b> Use a Coulomb shift to infer a radius symbolically.</p><p><b>(d) (3 points)</b> List structural corrections.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why corresponding level patterns form a controlled comparison.</p><p><b>(b) (3 points)</b> Separate rest-mass and Coulomb contributions.</p><p><b>(c) (3 points)</b> Use a Coulomb shift to infer a radius symbolically.</p><p><b>(d) (3 points)</b> List structural corrections.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
