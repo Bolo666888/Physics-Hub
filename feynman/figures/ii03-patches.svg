@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="398" viewBox="0 0 760 398" role="img" aria-labelledby="title description">
+<title id="title">Cancellation along an interior edge</title>
+<desc id="description">Two neighboring patches have normals pointing out of the page. Both boundaries run counterclockwise, so their shared edge is traversed upward once and downward once.</desc>
+<rect x="1" y="1" width="758" height="396" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="51" fill="#eff5ff" font-size="28" font-weight="620">Consistent counterclockwise traversal</text>
+<rect x="122" y="96" width="516" height="195" rx="1" fill="#202f43" stroke="#34455b" stroke-width="3"/>
+<path d="M380 83L380 300" fill="none" stroke="#aebed4" stroke-width="2.5" stroke-dasharray="7 8"/>
+<path d="M356 96L154.71 96" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M144 96L165.59 85.8L159.98 96L165.59 106.2Z" fill="#6ee3d2"/>
+<path d="M144 291L345.29 291" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M356 291L334.41 301.2L340.02 291L334.41 280.8Z" fill="#6ee3d2"/>
+<path d="M614 96L412.71 96" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M402 96L423.59 85.8L417.98 96L423.59 106.2Z" fill="#6ee3d2"/>
+<path d="M402 291L603.29 291" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M614 291L592.41 301.2L598.02 291L592.41 280.8Z" fill="#6ee3d2"/>
+<path d="M122 110L122 265.29" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M122 276L111.8 254.41L122 260.02L132.2 254.41Z" fill="#6ee3d2"/>
+<path d="M638 276L638 120.71" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M638 110L648.2 131.59L638 125.98L627.8 131.59Z" fill="#6ee3d2"/>
+<path d="M359 270L359 127.71" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M359 117L369.2 138.59L359 132.98L348.8 138.59Z" fill="#ffb66c"/>
+<path d="M401 117L401 259.29" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M401 270L390.8 248.41L401 254.02L411.2 248.41Z" fill="#ffb66c"/>
+<circle cx="236" cy="191" r="17" fill="none" stroke="#8cc6ff" stroke-width="3"/>
+<circle cx="236" cy="191" r="5" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="236" y="250" fill="#8cc6ff" font-size="23" font-weight="500">Normal</text>
+<circle cx="524" cy="191" r="17" fill="none" stroke="#8cc6ff" stroke-width="3"/>
+<circle cx="524" cy="191" r="5" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="250" fill="#8cc6ff" font-size="23" font-weight="500">Normal</text>
+<path d="M50 346L96 346" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<text x="116" y="355" fill="#eff5ff" font-size="24" font-weight="500" text-anchor="start">Outer rim</text>
+<path d="M345 346L391 346" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<text x="409" y="355" fill="#eff5ff" font-size="24" font-weight="500" text-anchor="start">Shared edge cancels</text>
+</g>
+</svg>

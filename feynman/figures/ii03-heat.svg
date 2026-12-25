@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="442" viewBox="0 0 760 442" role="img" aria-labelledby="title description">
+<title id="title">Energy balance for a control volume</title>
+<desc id="description">Five watts of heat enter and four watts leave. A two-watt heater inside the region raises the total rate of energy storage to three joules per second.</desc>
+<rect x="1" y="1" width="758" height="440" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="54" fill="#eff5ff" font-size="29" font-weight="620">Heat balance in a fixed region</text>
+<rect x="216" y="98" width="328" height="190" rx="12" fill="#202f43" stroke="#34455b" stroke-width="3"/>
+<text x="380" y="161" fill="#eff5ff" font-size="28" font-weight="610">Stored energy</text>
+<text x="380" y="227" fill="#ffb66c" font-size="27" font-weight="500">+3 J each second</text>
+<path d="M41 192L198.4 192" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M211 192L185.6 204L192.2 192L185.6 180Z" fill="#6ee3d2"/>
+<text x="119" y="157" fill="#6ee3d2" font-size="26" font-weight="610">5 W in</text>
+<path d="M549 192L706.4 192" fill="none" stroke="#8cc6ff" stroke-width="6"/>
+<path d="M719 192L693.6 204L700.2 192L693.6 180Z" fill="#8cc6ff"/>
+<text x="634" y="157" fill="#8cc6ff" font-size="26" font-weight="610">4 W out</text>
+<path d="M380 361L380 300.71" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M380 290L390.2 311.59L380 305.98L369.8 311.59Z" fill="#ffb66c"/>
+<text x="380" y="403" fill="#ffb66c" font-size="26" font-weight="500">Internal heater supplies 2 W</text>
+</g>
+</svg>
