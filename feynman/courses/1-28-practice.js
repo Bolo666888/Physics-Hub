@@ -9,7 +9,8 @@ Feynman.add('1-28', 'practice', {
     "Every electromagnetic field is static.",
     "Light is a propagating electromagnetic phenomenon.",
     "Charges can influence all distances instantaneously."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-28', 'practice', {
     "<i>1/r</i>.",
     "<i>1/r<sup>2</sup></i>.",
     "<i>1/r<sup>4</sup></i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-28', 'practice', {
     "<i>q(</i><b><i>E</i></b><i>+</i><b><i>B</i></b><i>×</i><b><i>v</i></b><i>)</i>.",
     "<i>q</i><b><i>E</i></b><i>+</i><b><i>v</i></b><i>/q</i>.",
     "<i>q(</i><b><i>E</i></b><i>+</i><b><i>v</i></b><i>×</i><b><i>B</i></b><i>)</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-28', 'practice', {
     "<b><i>E</i></b><i>=</i><b><i>E</i></b><i><sub>1</sub>+</i><b><i>E</i></b><i><sub>2</sub></i>.",
     "<i>E<sup>2</sup>=E<sub>1</sub><sup>2</sup>+E<sub>2</sub> <sup>2</sup></i> instantaneously.",
     "Only the stronger field survives."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-28', 'practice', {
     "The earlier source event whose light-speed influence reaches the observer now",
     "A delay introduced only by detectors",
     "The time after a wave has reflected"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-28', 'practice', {
     "<i>t<sub>r</sub>=r/c</i>.",
     "<i>t<sub>r</sub>=t-r(0)/c</i> in every case.",
     "<i>t<sub>r</sub>=t-R(t<sub>r</sub>)/c</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('1-28', 'practice', {
     "The <i>1/r<sup>3</sup></i> quasistatic term",
     "The <i>1/r<sup>2</sup></i> induction term",
     "A distance-independent term"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('1-28', 'practice', {
     "four times as large.",
     "eight times as large.",
     "unchanged."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('1-28', 'practice', {
     "<i>E<sup>2</sup>/c</i>.",
     "<i>ε<sub>0</sub>E</i>.",
     "<i>E/c</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('1-28', 'practice', {
     "The acceleration magnitude with no projection",
     "Only centripetal acceleration",
     "The component perpendicular to the line of sight"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -119,7 +129,8 @@ Feynman.add('1-28', 'practice', {
     "maximum.",
     "independent of distance.",
     "parallel to propagation."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -130,7 +141,8 @@ Feynman.add('1-28', 'practice', {
     "<i>q<sup>2</sup>a</i>.",
     "<i>q<sup>2</sup>a<sup>2</sup></i>.",
     "<i>a/r<sup>2</sup></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -141,7 +153,8 @@ Feynman.add('1-28', 'practice', {
     "<i>ε<sub>0</sub>cE<sub>0</sub><sup>2</sup></i>.",
     "<i>E<sub>0</sub><sup>2</sup>/(2c)</i>.",
     "<i>½ε<sub>0</sub>cE<sub>0</sub><sup>2</sup></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -152,7 +165,8 @@ Feynman.add('1-28', 'practice', {
     "Fields of many appropriately phased charges add coherently.",
     "Electrons in antennas have no inertia.",
     "A receiver creates energy absent from the incident field."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
@@ -175,7 +189,8 @@ Feynman.add('1-28', 'practice', {
     "<b><i>p</i></b><i>=Σ<sub>j</sub>q<sub>j</sub>/</i><b><i>r</i></b><i><sub>j</sub></i>.",
     "<b><i>p</i></b><i>=Σ<sub>j</sub>m<sub>j</sub></i><b><i>v</i></b><i><sub>j</sub></i>.",
     "<b><i>p</i></b><i>=</i><b><i>E</i></b><i>×</i><b><i>B</i></b>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -186,7 +201,8 @@ Feynman.add('1-28', 'practice', {
     "<i>sinθ</i>.",
     "<i>sin<sup>2</sup>θ</i>.",
     "<i>1/sinθ</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -197,7 +213,8 @@ Feynman.add('1-28', 'practice', {
     "<i>sin<sup>2</sup>θ</i>.",
     "<i>sinθ</i>.",
     "<i>cos<sup>2</sup>θ/r</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -208,7 +225,8 @@ Feynman.add('1-28', 'practice', {
     "<i>1/4</i>.",
     "<i>3/4</i>.",
     "zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -219,7 +237,8 @@ Feynman.add('1-28', 'practice', {
     "Its observer distance must be zero.",
     "It must contain only one electron.",
     "It must eliminate charge conservation."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -230,7 +249,8 @@ Feynman.add('1-28', 'practice', {
     "<i>ω<sup>2</sup></i>.",
     "<i>ω<sup>4</sup></i>.",
     "<i>1/ω<sup>2</sup></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -241,7 +261,8 @@ Feynman.add('1-28', 'practice', {
     "Axial radiation becomes intrinsically strongest.",
     "The receiver cannot respond to electric fields.",
     "Reflections add secondary fields to the direct field."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
@@ -264,7 +285,8 @@ Feynman.add('1-28', 'practice', {
     "<i>2I<sub>0</sub></i>.",
     "<i>I<sub>0</sub></i>.",
     "<i>8I<sub>0</sub></i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
@@ -275,7 +297,8 @@ Feynman.add('1-28', 'practice', {
     "one source field.",
     "twice one source field.",
     "rotated by <i>90°</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -298,7 +321,8 @@ Feynman.add('1-28', 'practice', {
     "<i>(m+½)λ</i>.",
     "<i>λ/4</i> only.",
     "independent of wavelength."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -333,7 +357,8 @@ Feynman.add('1-28', 'practice', {
     "an unpolarized field.",
     "linear polarization at <i>45°</i>.",
     "zero field."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -344,7 +369,8 @@ Feynman.add('1-28', 'practice', {
     "a stationary electric vector.",
     "circular polarization.",
     "necessarily random polarization."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -379,7 +405,8 @@ Feynman.add('1-28', 'practice', {
     "becomes negative.",
     "doubles each intensity.",
     "approaches zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
@@ -390,7 +417,8 @@ Feynman.add('1-28', 'practice', {
     "Electromagnetic energy is allowed to disappear briefly.",
     "Negative intensity cancels positive intensity.",
     "The Poynting vector is undefined during interference."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
@@ -401,7 +429,8 @@ Feynman.add('1-28', 'practice', {
     "only the individual dipole pattern.",
     "the sum of pattern magnitudes.",
     "the element pattern multiplied by the array interference factor."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
@@ -412,7 +441,8 @@ Feynman.add('1-28', 'practice', {
     "<i>1/3</i> and <i>1/3</i>.",
     "<i>1/9</i> and <i>1/81</i>.",
     "<i>1/3</i> and <i>1/9</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-38",
@@ -435,7 +465,8 @@ Feynman.add('1-28', 'practice', {
     "Measured amplitude does not approach a stable <i>1/r</i> trend as range increases.",
     "Source and receiver share frequency.",
     "The receiver uses a cable."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-40",
@@ -446,7 +477,8 @@ Feynman.add('1-28', 'practice', {
     "<b><i>E</i></b><i>×</i><span class=\"fl-inline\">\\hat{\\mathbf{u}}</span>.",
     "total intensity before polarization.",
     "<span class=\"fl-inline\">\\hat{\\mathbf{u}}</span><i>·</i><b><i>E</i></b> along its axis."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-41",
@@ -457,7 +489,8 @@ Feynman.add('1-28', 'practice', {
     "A source resistance measurement",
     "A static Coulomb-force measurement",
     "Arrival time of a known pulse envelope"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-42",
@@ -468,7 +501,8 @@ Feynman.add('1-28', 'practice', {
     "randomly oriented.",
     "mutually perpendicular.",
     "related only near the source."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-43",
@@ -479,7 +513,8 @@ Feynman.add('1-28', 'practice', {
     "along <b><i>a</i></b><i><sub>∥</sub></i>.",
     "along <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i><b><i>a</i></b>.",
     "opposite to the transverse acceleration component."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-44",
@@ -502,7 +537,8 @@ Feynman.add('1-28', 'practice', {
     "Increase detector averaging without measuring sources.",
     "Rotate both sources randomly.",
     "Assume the smaller intensity is detector noise."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
@@ -525,7 +561,8 @@ Feynman.add('1-28', 'practice', {
     "electromagnetic waves with slowly decaying far fields.",
     "the disappearance of magnetic fields.",
     "a variable vacuum light speed set by source motion."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-48",
@@ -548,7 +585,8 @@ Feynman.add('1-28', 'practice', {
     "<i>c=3.00000000×10<sup>8</sup> m s<sup>−1</sup></i>",
     "<i>c=299 792 458 km s<sup>−1</sup></i>",
     "A frequency-dependent value"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-50",
@@ -559,127 +597,148 @@ Feynman.add('1-28', 'practice', {
     "One indoor angle, maximum source power, and no background measurement",
     "Near-field placement and detector saturation",
     "Changing range and orientation simultaneously without calibration"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "FRQ-01",
    "page": 14,
    "title": "Maxwell synthesis and field scaling",
-   "prompt": "<p><b>(a) (3 points)</b> Explain what Maxwell synthesized and why the predicted wave speed connected electromagnetism with light.</p><p><b>(b) (3 points)</b> Distinguish static <i>1/r<sup>2</sup></i> electric-field amplitude, radiative <i>1/r</i> field amplitude, and radiative <i>1/r<sup>2</sup></i> intensity.</p><p><b>(c) (3 points)</b> A far field is <i>8.00 V m<sup>−1</sup></i> rms at <i>20.0 m</i>. Find field and intensity ratios at <i>100 m</i>.</p><p><b>(d) (3 points)</b> Explain how total power can remain constant across spheres despite decreasing intensity, and state two effects that would invalidate the simple comparison.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain what Maxwell synthesized and why the predicted wave speed connected electromagnetism with light.</p><p><b>(b) (3 points)</b> Distinguish static <i>1/r<sup>2</sup></i> electric-field amplitude, radiative <i>1/r</i> field amplitude, and radiative <i>1/r<sup>2</sup></i> intensity.</p><p><b>(c) (3 points)</b> A far field is <i>8.00 V m<sup>−1</sup></i> rms at <i>20.0 m</i>. Find field and intensity ratios at <i>100 m</i>.</p><p><b>(d) (3 points)</b> Explain how total power can remain constant across spheres despite decreasing intensity, and state two effects that would invalidate the simple comparison.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Lorentz force and wave geometry",
-   "prompt": "<p>A plane wave travels in <i>+x̂</i>. At one event,</p><span class=\"fl-display\">\\mathbf E=500\\hat{\\mathbf y}\\,\\mathrm{V\\,m^{-1}},\\qquad\\mathbf B=(500/c)\\hat{\\mathbf z}</span><p>An electron moves with <b><i>v</i></b><i>=0.0100c x̂</i>.</p><p><b>(a) (3 points)</b> Verify the field geometry and <i>E/B</i> ratio.</p><p><b>(b) (3 points)</b> Calculate electric and magnetic force vectors on the electron.</p><p><b>(c) (3 points)</b> Find the total force and compare magnetic to electric magnitude.</p><p><b>(d) (3 points)</b> Explain why the magnetic force does no instantaneous work and identify the approximation in treating the fields as a plane wave.</p>"
+   "prompt": "<p>A plane wave travels in <i>+x̂</i>. At one event,</p><span class=\"fl-display\">\\mathbf E=500\\hat{\\mathbf y}\\,\\mathrm{V\\,m^{-1}},\\qquad\\mathbf B=(500/c)\\hat{\\mathbf z}</span><p>An electron moves with <b><i>v</i></b><i>=0.0100c x̂</i>.</p><p><b>(a) (3 points)</b> Verify the field geometry and <i>E/B</i> ratio.</p><p><b>(b) (3 points)</b> Calculate electric and magnetic force vectors on the electron.</p><p><b>(c) (3 points)</b> Find the total force and compare magnetic to electric magnitude.</p><p><b>(d) (3 points)</b> Explain why the magnetic force does no instantaneous work and identify the approximation in treating the fields as a plane wave.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Retarded acceleration field",
-   "prompt": "<p>A positive charge <i>q=2.00 nC</i> has acceleration</p><span class=\"fl-display\">\\mathbf a=(3.00\\hat{\\mathbf x}+4.00\\hat{\\mathbf y})\\times10^{14}\\,\\mathrm{m\\,s^{-2}}</span><p>An observer lies <i>50.0 m</i> away along <i>+x̂</i>.</p><p><b>(a) (3 points)</b> Calculate the retarded delay and state which source time is sampled at observation time <i>t</i>.</p><p><b>(b) (3 points)</b> Find <b><i>a</i></b><i><sub>∥</sub></i> and <b><i>a</i></b><i><sub>⊥</sub></i>.</p><p><b>(c) (3 points)</b> Calculate the far electric-field vector using the double-cross-product form.</p><p><b>(d) (3 points)</b> Find the far magnetic-field direction and magnitude and state two validity conditions.</p>"
+   "prompt": "<p>A positive charge <i>q=2.00 nC</i> has acceleration</p><span class=\"fl-display\">\\mathbf a=(3.00\\hat{\\mathbf x}+4.00\\hat{\\mathbf y})\\times10^{14}\\,\\mathrm{m\\,s^{-2}}</span><p>An observer lies <i>50.0 m</i> away along <i>+x̂</i>.</p><p><b>(a) (3 points)</b> Calculate the retarded delay and state which source time is sampled at observation time <i>t</i>.</p><p><b>(b) (3 points)</b> Find <b><i>a</i></b><i><sub>∥</sub></i> and <b><i>a</i></b><i><sub>⊥</sub></i>.</p><p><b>(c) (3 points)</b> Calculate the far electric-field vector using the double-cross-product form.</p><p><b>(d) (3 points)</b> Find the far magnetic-field direction and magnitude and state two validity conditions.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Poynting flux and range",
-   "prompt": "<p>A far-zone sinusoidal wave has peak electric field <i>E<sub>0</sub>=15.0 V m<sup>−1</sup></i> at <i>r=30.0 m</i>.</p><p><b>(a) (3 points)</b> Calculate peak magnetic field and rms electric field.</p><p><b>(b) (3 points)</b> Calculate average intensity and power crossing a <i>0.0400 m<sup>2</sup></i> normally oriented aperture.</p><p><b>(c) (3 points)</b> Predict both quantities at <i>r=90.0 m</i> for the same aperture.</p><p><b>(d) (3 points)</b> Explain why a detector near its noise floor may give an apparent falloff slower than <i>1/r<sup>2</sup></i>.</p>"
+   "prompt": "<p>A far-zone sinusoidal wave has peak electric field <i>E<sub>0</sub>=15.0 V m<sup>−1</sup></i> at <i>r=30.0 m</i>.</p><p><b>(a) (3 points)</b> Calculate peak magnetic field and rms electric field.</p><p><b>(b) (3 points)</b> Calculate average intensity and power crossing a <i>0.0400 m<sup>2</sup></i> normally oriented aperture.</p><p><b>(c) (3 points)</b> Predict both quantities at <i>r=90.0 m</i> for the same aperture.</p><p><b>(d) (3 points)</b> Explain why a detector near its noise floor may give an apparent falloff slower than <i>1/r<sup>2</sup></i>.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Angular radiation and Larmor power",
-   "prompt": "<p>An electron has acceleration magnitude <i>a=5.00×10<sup>17</sup> m s<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Derive the <i>sinθ</i> field and <i>sin<sup>2</sup>θ</i> intensity angular factors from transverse projection.</p><p><b>(b) (3 points)</b> Calculate the ratio of intensity at <i>30.0°</i> to that at <i>90.0°</i>.</p><p><b>(c) (3 points)</b> Calculate the total nonrelativistic Larmor power.</p><p><b>(d) (3 points)</b> Explain why that total is independent of observer radius and give two limits of the Larmor model.</p>"
+   "prompt": "<p>An electron has acceleration magnitude <i>a=5.00×10<sup>17</sup> m s<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Derive the <i>sinθ</i> field and <i>sin<sup>2</sup>θ</i> intensity angular factors from transverse projection.</p><p><b>(b) (3 points)</b> Calculate the ratio of intensity at <i>30.0°</i> to that at <i>90.0°</i>.</p><p><b>(c) (3 points)</b> Calculate the total nonrelativistic Larmor power.</p><p><b>(d) (3 points)</b> Explain why that total is independent of observer radius and give two limits of the Larmor model.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Derive the dipole field",
-   "prompt": "<p>A short dipole moment is</p><span class=\"fl-display\">\\mathbf p(t)=p_0\\cos(\\omega t)\\,\\hat{\\mathbf z}</span><p><b>(a) (3 points)</b> Starting from the accelerated-charge far-field rule, justify replacing coherent charge accelerations by <span class=\"fl-inline\">\\ddot{\\mathbf p}</span>.</p><p><b>(b) (3 points)</b> Derive the peak far electric field as a function of <i>r,θ,p<sub>0</sub>,ω</i>.</p><p><b>(c) (3 points)</b> Derive the average intensity pattern and identify all distance and angular powers.</p><p><b>(d) (3 points)</b> Integrate over solid angle to obtain total radiated power, showing the angular integral.</p>"
+   "prompt": "<p>A short dipole moment is</p><span class=\"fl-display\">\\mathbf p(t)=p_0\\cos(\\omega t)\\,\\hat{\\mathbf z}</span><p><b>(a) (3 points)</b> Starting from the accelerated-charge far-field rule, justify replacing coherent charge accelerations by <span class=\"fl-inline\">\\ddot{\\mathbf p}</span>.</p><p><b>(b) (3 points)</b> Derive the peak far electric field as a function of <i>r,θ,p<sub>0</sub>,ω</i>.</p><p><b>(c) (3 points)</b> Derive the average intensity pattern and identify all distance and angular powers.</p><p><b>(d) (3 points)</b> Integrate over solid angle to obtain total radiated power, showing the angular integral.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Numerical dipole radiation",
-   "prompt": "<p>A short dipole has <i>p<sub>0</sub>=5.00×10<sup>−9</sup> C m</i>, <i>f=20.0 MHz</i>, and is observed at <i>r=200 m</i>.</p><p><b>(a) (3 points)</b> Calculate the equatorial peak electric field.</p><p><b>(b) (3 points)</b> Find peak field and average intensity at <i>θ=30.0°</i>.</p><p><b>(c) (3 points)</b> Calculate total radiated power.</p><p><b>(d) (3 points)</b> Compare equatorial intensity with the isotropic average at the same radius and interpret the ratio.</p>"
+   "prompt": "<p>A short dipole has <i>p<sub>0</sub>=5.00×10<sup>−9</sup> C m</i>, <i>f=20.0 MHz</i>, and is observed at <i>r=200 m</i>.</p><p><b>(a) (3 points)</b> Calculate the equatorial peak electric field.</p><p><b>(b) (3 points)</b> Find peak field and average intensity at <i>θ=30.0°</i>.</p><p><b>(c) (3 points)</b> Calculate total radiated power.</p><p><b>(d) (3 points)</b> Compare equatorial intensity with the isotropic average at the same radius and interpret the ratio.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Polarization and receiving dipole",
-   "prompt": "<p>A linearly polarized wave has rms electric field <i>12.0 V m<sup>−1</sup></i>. A short receiver's open-circuit voltage is <i>0.600 V</i> when aligned.</p><p><b>(a) (3 points)</b> Derive receiver voltage versus orientation angle <i>α</i>.</p><p><b>(b) (3 points)</b> Find voltage and relative matched power at <i>α=35.0°</i>.</p><p><b>(c) (3 points)</b> Two equal in-phase orthogonal fields are present. Determine resultant polarization direction and amplitude.</p><p><b>(d) (3 points)</b> Describe three reasons an experimentally cross-polarized receiver might not read zero.</p>"
+   "prompt": "<p>A linearly polarized wave has rms electric field <i>12.0 V m<sup>−1</sup></i>. A short receiver's open-circuit voltage is <i>0.600 V</i> when aligned.</p><p><b>(a) (3 points)</b> Derive receiver voltage versus orientation angle <i>α</i>.</p><p><b>(b) (3 points)</b> Find voltage and relative matched power at <i>α=35.0°</i>.</p><p><b>(c) (3 points)</b> Two equal in-phase orthogonal fields are present. Determine resultant polarization direction and amplitude.</p><p><b>(d) (3 points)</b> Describe three reasons an experimentally cross-polarized receiver might not read zero.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Dipole-pattern experiment",
-   "prompt": "<p><b>(a) (3 points)</b> Design a measurement of the field and power angular patterns of a short transmitting dipole.</p><p><b>(b) (3 points)</b> State how you would test polarization and detector linearity.</p><p><b>(c) (3 points)</b> Define a residual against the ideal pattern and identify an informative plot.</p><p><b>(d) (3 points)</b> Explain how near-field coupling, reflections, angular error, and noise alter different parts of the measured pattern.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Design a measurement of the field and power angular patterns of a short transmitting dipole.</p><p><b>(b) (3 points)</b> State how you would test polarization and detector linearity.</p><p><b>(c) (3 points)</b> Define a residual against the ideal pattern and identify an informative plot.</p><p><b>(d) (3 points)</b> Explain how near-field coupling, reflections, angular error, and noise alter different parts of the measured pattern.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Two coherent fields",
-   "prompt": "<p>Two equal parallel fields each have peak amplitude <i>E<sub>0</sub>=6.00 V m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Derive resultant peak amplitude as a function of relative phase <i>δ</i>.</p><p><b>(b) (3 points)</b> Calculate average intensity for <i>δ=0,π/2,π</i>.</p><p><b>(c) (3 points)</b> Explain why the in-phase intensity is four times one-source intensity rather than twice.</p><p><b>(d) (3 points)</b> Explain global energy conservation and one way source loading can change when a second radiator is added.</p>"
+   "prompt": "<p>Two equal parallel fields each have peak amplitude <i>E<sub>0</sub>=6.00 V m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Derive resultant peak amplitude as a function of relative phase <i>δ</i>.</p><p><b>(b) (3 points)</b> Calculate average intensity for <i>δ=0,π/2,π</i>.</p><p><b>(c) (3 points)</b> Explain why the in-phase intensity is four times one-source intensity rather than twice.</p><p><b>(d) (3 points)</b> Explain global energy conservation and one way source loading can change when a second radiator is added.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Path-difference pattern",
-   "prompt": "<p>Two equal in-phase point-like sources are separated by <i>d=1.50λ</i>. In the far zone, <i>Δ r=dsinθ</i>.</p><p><b>(a) (3 points)</b> Derive the equal-source array intensity factor.</p><p><b>(b) (3 points)</b> Find all constructive directions between <i>-90°</i> and <i>90°</i>.</p><p><b>(c) (3 points)</b> Find all destructive directions in the same range.</p><p><b>(d) (3 points)</b> Explain how an individual dipole element pattern can remove a formal array maximum.</p>"
+   "prompt": "<p>Two equal in-phase point-like sources are separated by <i>d=1.50λ</i>. In the far zone, <i>Δ r=dsinθ</i>.</p><p><b>(a) (3 points)</b> Derive the equal-source array intensity factor.</p><p><b>(b) (3 points)</b> Find all constructive directions between <i>-90°</i> and <i>90°</i>.</p><p><b>(c) (3 points)</b> Find all destructive directions in the same range.</p><p><b>(d) (3 points)</b> Explain how an individual dipole element pattern can remove a formal array maximum.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Cable delay and shifted fringes",
-   "prompt": "<p>Two coherent antennas operate at <span class=\"fl-inline\">f=150\\ \\mathrm{MHz}</span> with cable phase speed <span class=\"fl-inline\">2.00\\times10^8\\ \\mathrm{m/s}</span>. Begin with equal paths to the detector, then separate the sources sufficiently to vary the difference in free-space path lengths.</p><p><b>(a) (3 points)</b> Calculate free-space wavelength and guided wavelength.</p><p><b>(b) (3 points)</b> Find the shortest extra cable length that reverses source phase.</p><p><b>(c) (3 points)</b> A detector path difference contributes <i>+π/2</i>. What source phase produces a maximum there?</p><p><b>(d) (3 points)</b> Describe an experiment that separates cable phase delay from free-space propagation delay.</p>"
+   "prompt": "<p>Two coherent antennas operate at <span class=\"fl-inline\">f=150\\ \\mathrm{MHz}</span> with cable phase speed <span class=\"fl-inline\">2.00\\times10^8\\ \\mathrm{m/s}</span>. Begin with equal paths to the detector, then separate the sources sufficiently to vary the difference in free-space path lengths.</p><p><b>(a) (3 points)</b> Calculate free-space wavelength and guided wavelength.</p><p><b>(b) (3 points)</b> Find the shortest extra cable length that reverses source phase.</p><p><b>(c) (3 points)</b> A detector path difference contributes <i>+π/2</i>. What source phase produces a maximum there?</p><p><b>(d) (3 points)</b> Describe an experiment that separates cable phase delay from free-space propagation delay.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Vector interference and polarization ellipse",
-   "prompt": "<p>At one point,</p><span class=\"fl-display\">E_x=8.00\\cos(\\omega t)\\,\\mathrm{V\\,m^{-1}},\\quad E_y=4.00\\cos(\\omega t+\\pi/2)\\,\\mathrm{V\\,m^{-1}}</span><p><b>(a) (3 points)</b> Eliminate time to obtain the polarization curve.</p><p><b>(b) (3 points)</b> Identify polarization type, semiaxes, and handedness information.</p><p><b>(c) (3 points)</b> Find the time-average total intensity.</p><p><b>(d) (3 points)</b> Predict the rms response of a linear receiver at angle <i>α</i> and explain why orientation cannot produce a permanent null.</p>"
+   "prompt": "<p>At one point,</p><span class=\"fl-display\">E_x=8.00\\cos(\\omega t)\\,\\mathrm{V\\,m^{-1}},\\quad E_y=4.00\\cos(\\omega t+\\pi/2)\\,\\mathrm{V\\,m^{-1}}</span><p><b>(a) (3 points)</b> Eliminate time to obtain the polarization curve.</p><p><b>(b) (3 points)</b> Identify polarization type, semiaxes, and handedness information.</p><p><b>(c) (3 points)</b> Find the time-average total intensity.</p><p><b>(d) (3 points)</b> Predict the rms response of a linear receiver at angle <i>α</i> and explain why orientation cannot produce a permanent null.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Unequal-source interference",
-   "prompt": "<p>Two coherent waves have the same polarization at a detector. As their relative phase <span class=\"fl-inline\">\\delta</span> is varied, the separate source intensities remain <i>I<sub>1</sub>=16.0 W m<sup>−2</sup></i> and <i>I<sub>2</sub>=9.00 W m<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Derive <i>I(δ)</i>.</p><p><b>(b) (3 points)</b> Calculate <i>I<sub>max</sub></i> and <i>I<sub>min</sub></i>.</p><p><b>(c) (3 points)</b> Calculate fringe visibility.</p><p><b>(d) (3 points)</b> Give three distinct physical reasons a measured visibility could be lower than this prediction.</p>"
+   "prompt": "<p>Two coherent waves have the same polarization at a detector. As their relative phase <span class=\"fl-inline\">\\delta</span> is varied, the separate source intensities remain <i>I<sub>1</sub>=16.0 W m<sup>−2</sup></i> and <i>I<sub>2</sub>=9.00 W m<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Derive <i>I(δ)</i>.</p><p><b>(b) (3 points)</b> Calculate <i>I<sub>max</sub></i> and <i>I<sub>min</sub></i>.</p><p><b>(c) (3 points)</b> Calculate fringe visibility.</p><p><b>(d) (3 points)</b> Give three distinct physical reasons a measured visibility could be lower than this prediction.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Phase noise and partial coherence",
-   "prompt": "<p>Two equal sources each give intensity <i>I<sub>0</sub></i>. Their relative phase has average <i>mean(e<sup>iδ</sup>)=γ</i>.</p><p><b>(a) (3 points)</b> Derive the averaged intensity in terms of <i>Reγ</i>.</p><p><b>(b) (3 points)</b> If <i>|γ|=0.70</i>, find maximum, minimum, and visibility as controllable mean phase is scanned.</p><p><b>(c) (3 points)</b> Explain why independent random phase gives <i>2I<sub>0</sub></i> rather than zero.</p><p><b>(d) (3 points)</b> Design measurements that distinguish partial coherence from unequal amplitude and polarization mismatch.</p>"
+   "prompt": "<p>Two equal sources each give intensity <i>I<sub>0</sub></i>. Their relative phase has average <i>mean(e<sup>iδ</sup>)=γ</i>.</p><p><b>(a) (3 points)</b> Derive the averaged intensity in terms of <i>Reγ</i>.</p><p><b>(b) (3 points)</b> If <i>|γ|=0.70</i>, find maximum, minimum, and visibility as controllable mean phase is scanned.</p><p><b>(c) (3 points)</b> Explain why independent random phase gives <i>2I<sub>0</sub></i> rather than zero.</p><p><b>(d) (3 points)</b> Design measurements that distinguish partial coherence from unequal amplitude and polarization mismatch.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Element pattern and array factor",
-   "prompt": "<p>Two identical vertical short dipoles are separated horizontally by <i>d=λ</i> and driven in phase. Observe only in the horizontal plane.</p><p><b>(a) (3 points)</b> Explain why the individual element factor is constant and maximal in this plane.</p><p><b>(b) (3 points)</b> Derive the array intensity factor versus angle from broadside.</p><p><b>(c) (3 points)</b> Find maxima and nulls between <i>-90°</i> and <i>90°</i>.</p><p><b>(d) (3 points)</b> Rotate the observation cut into a plane containing the dipole axes. Explain qualitatively how element and array factors combine.</p>"
+   "prompt": "<p>Two identical vertical short dipoles are separated horizontally by <i>d=λ</i> and driven in phase. Observe only in the horizontal plane.</p><p><b>(a) (3 points)</b> Explain why the individual element factor is constant and maximal in this plane.</p><p><b>(b) (3 points)</b> Derive the array intensity factor versus angle from broadside.</p><p><b>(c) (3 points)</b> Find maxima and nulls between <i>-90°</i> and <i>90°</i>.</p><p><b>(d) (3 points)</b> Rotate the observation cut into a plane containing the dipole axes. Explain qualitatively how element and array factors combine.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Pulse retardation and multipath",
-   "prompt": "<p>A pulsed transmitter is observed by receivers at <i>r<sub>1</sub>=120 m</i> and <i>r<sub>2</sub>=720 m</i> on the same radial line.</p><p><b>(a) (3 points)</b> Predict the direct-path arrival-time difference.</p><p><b>(b) (3 points)</b> The measured difference is <i>2.40 μ s</i>. Find the excess equivalent free-space path.</p><p><b>(c) (3 points)</b> Give two electronic and two propagation explanations for the excess.</p><p><b>(d) (3 points)</b> Design a range-dependent timing plot that separates constant trigger offset from propagation slope and reflected paths.</p>"
+   "prompt": "<p>A pulsed transmitter is observed by receivers at <i>r<sub>1</sub>=120 m</i> and <i>r<sub>2</sub>=720 m</i> on the same radial line.</p><p><b>(a) (3 points)</b> Predict the direct-path arrival-time difference.</p><p><b>(b) (3 points)</b> The measured difference is <i>2.40 μ s</i>. Find the excess equivalent free-space path.</p><p><b>(c) (3 points)</b> Give two electronic and two propagation explanations for the excess.</p><p><b>(d) (3 points)</b> Design a range-dependent timing plot that separates constant trigger offset from propagation slope and reflected paths.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Far-zone and exponent test",
-   "prompt": "<p>An antenna has largest dimension <i>D=0.80 m</i> and operates at <i>λ=0.40 m</i>. Field amplitudes are <i>10.0 V m<sup>−1</sup></i> at <i>r=4.0 m</i> and <i>4.8 V m<sup>−1</sup></i> at <i>r=8.0 m</i>.</p><p><b>(a) (3 points)</b> Calculate the practical Fraunhofer distance <i>2D<sup>2</sup>/λ</i>.</p><p><b>(b) (3 points)</b> Estimate exponent <i>n</i> in <i>E ∝ r<sup>−n</sup></i>.</p><p><b>(c) (3 points)</b> Assess whether the two measurements support far-zone scaling.</p><p><b>(d) (3 points)</b> Propose a multi-range experiment with uncertainty and multipath controls.</p>"
+   "prompt": "<p>An antenna has largest dimension <i>D=0.80 m</i> and operates at <i>λ=0.40 m</i>. Field amplitudes are <i>10.0 V m<sup>−1</sup></i> at <i>r=4.0 m</i> and <i>4.8 V m<sup>−1</sup></i> at <i>r=8.0 m</i>.</p><p><b>(a) (3 points)</b> Calculate the practical Fraunhofer distance <i>2D<sup>2</sup>/λ</i>.</p><p><b>(b) (3 points)</b> Estimate exponent <i>n</i> in <i>E ∝ r<sup>−n</sup></i>.</p><p><b>(c) (3 points)</b> Assess whether the two measurements support far-zone scaling.</p><p><b>(d) (3 points)</b> Propose a multi-range experiment with uncertainty and multipath controls.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Radiation link and directivity",
-   "prompt": "<p>An ideal short dipole radiates total average power <i>P=2.00 W</i>. Its equatorial directivity is <i>D=1.50</i>. A receiving aperture <i>A=0.0100 m<sup>2</sup></i> is <i>100 m</i> away and perfectly aligned.</p><p><b>(a) (3 points)</b> Calculate equatorial intensity.</p><p><b>(b) (3 points)</b> Calculate ideal intercepted power.</p><p><b>(c) (3 points)</b> If polarization is rotated <i>45°</i>, find intercepted power.</p><p><b>(d) (3 points)</b> Name four link effects omitted from this simple estimate and explain which would change with distance.</p>"
+   "prompt": "<p>An ideal short dipole radiates total average power <i>P=2.00 W</i>. Its equatorial directivity is <i>D=1.50</i>. A receiving aperture <i>A=0.0100 m<sup>2</sup></i> is <i>100 m</i> away and perfectly aligned.</p><p><b>(a) (3 points)</b> Calculate equatorial intensity.</p><p><b>(b) (3 points)</b> Calculate ideal intercepted power.</p><p><b>(c) (3 points)</b> If polarization is rotated <i>45°</i>, find intercepted power.</p><p><b>(d) (3 points)</b> Name four link effects omitted from this simple estimate and explain which would change with distance.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Integrated radiation investigation",
-   "prompt": "<p>You must test the law</p><span class=\"fl-display\">\\mathbf E_\\mathrm{rad}\\propto\\frac{\\mathbf a_\\perp(t-r/c)}{r}</span><p>using a driven dipole pair and a movable vector-sensitive receiver.</p><p><b>(a) (3 points)</b> Specify measurements that separately test acceleration/frequency dependence, <i>1/r</i> scaling, transverse projection, and retardation.</p><p><b>(b) (3 points)</b> Specify how two sources test scalar phase addition and vector addition.</p><p><b>(c) (3 points)</b> Build an uncertainty and systematic-error budget with at least six entries and a control for each.</p><p><b>(d) (3 points)</b> State which observations would falsify the stated model within its regime and which would merely show that its far-zone, slow-motion, or coherence assumptions were violated.</p>"
+   "prompt": "<p>You must test the law</p><span class=\"fl-display\">\\mathbf E_\\mathrm{rad}\\propto\\frac{\\mathbf a_\\perp(t-r/c)}{r}</span><p>using a driven dipole pair and a movable vector-sensitive receiver.</p><p><b>(a) (3 points)</b> Specify measurements that separately test acceleration/frequency dependence, <i>1/r</i> scaling, transverse projection, and retardation.</p><p><b>(b) (3 points)</b> Specify how two sources test scalar phase addition and vector addition.</p><p><b>(c) (3 points)</b> Build an uncertainty and systematic-error budget with at least six entries and a control for each.</p><p><b>(d) (3 points)</b> State which observations would falsify the stated model within its regime and which would merely show that its far-zone, slow-motion, or coherence assumptions were violated.</p>",
+   "section": "2"
   }
  ],
  "reference": "<p>Unless stated otherwise, assume vacuum, nonrelativistic sources, sinusoidal steady motion and observations in the radiation zone.</p>"
