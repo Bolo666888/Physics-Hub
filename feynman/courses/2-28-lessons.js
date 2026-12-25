@@ -335,22 +335,22 @@ Feynman.add('2-28', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For periodic <i>x(t)</i>, relate average work from the <i>d<sup>3</sup>x/dt<sup>3</sup></i> term to Larmor power.</p><p><b>Plan.</b> Integrate by parts over a full period.</p><p><b>Solution.</b> <i>mean(-(d<sup>3</sup>x/dt<sup>3</sup>)(dx/dt))=mean((d<sup>2</sup>x/dt<sup>2</sup>)<sup>2</sup>)</i> because the average total derivative of <i>(dx/dt)(d<sup>2</sup>x/dt<sup>2</sup>)</i> vanishes.</p><p><b>Interpretation.</b> Average external work supplies positive radiated energy.</p><p><b>Verification.</b> The squared acceleration is nonnegative.</p><p><b>Extension.</b> Explain why the instantaneous powers need not match.</p>",
+    "body": "<p><b>Problem.</b> For smooth periodic one-dimensional motion, relate the work of the jerk term in the self-force to the Larmor power.</p><p><b>Solution.</b> Write <span class=\"fl-inline\">K=q^2/(6\\pi\\epsilon_0c^3)</span> and <span class=\"fl-inline\">F_r=K\\dot a</span>. Since <span class=\"fl-inline\">\\dot v=a</span>, integration by parts over a period gives</p><span class=\"fl-display\">W_r=K\\int_0^T v\\dot a\\,dt=K[va]_0^T-K\\int_0^T a^2\\,dt.</span><p>The endpoints agree. Thus <span class=\"fl-inline\">\\langle F_r v\\rangle=-K\\langle a^2\\rangle=-\\langle P_{\\rm rad}\\rangle</span>. Maintaining the periodic orbit requires the drive to replace this energy.</p><p><b>Check.</b> At a turning point <span class=\"fl-inline\">v=0</span>, the mechanical power is zero even if <span class=\"fl-inline\">a\\ne0</span>. The instantaneous difference is the derivative <span class=\"fl-inline\">K\\,d(va)/dt</span>, which accounts for reversible exchange with the near field.</p>",
     "heading": "Worked Example 7 - Periodic energy balance",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Audit a model that deletes every force caused by a particle's own field.</p><p><b>Plan.</b> Track both the divergent inertial term and the finite radiative term.</p><p><b>Solution.</b> The rule removes the infinity but also removes the radiation-reaction contribution required for energy conservation, and it prevents total local field from determining force.</p><p><b>Interpretation.</b> A successful repair must preserve observed radiation.</p><p><b>Verification.</b> Apply it to a radiating antenna element and locate the missing work.</p><p><b>Extension.</b> Propose an empirical criterion for any replacement theory.</p>",
+    "body": "<p><b>Problem.</b> A proposed model drops every force due to a charge’s own field but retains the usual radiation. Test its energy balance for a periodically driven charge.</p><p><b>Solution.</b> Dropping the self-force removes both the divergent inertia term and the finite radiation reaction. Take <span class=\"fl-inline\">x=X\\cos\\omega t</span>. The outgoing radiation still carries</p><span class=\"fl-display\">\\langle P_{\\rm rad}\\rangle=K\\langle a^2\\rangle=\\tfrac12 KX^2\\omega^4,\\qquad K=\\frac{q^2}{6\\pi\\epsilon_0c^3}.</span><p>If the only remaining force is <span class=\"fl-inline\">m\\dot v</span>, its work over the cycle is the change in kinetic energy, zero. The model predicts outgoing energy without identifying the source of the required work.</p><p><b>Experimental check.</b> For a steady radiating antenna compare the average drive power, after subtracting heating and other losses, with the outward electromagnetic flux. A replacement theory must account for both sides of that balance.</p>",
     "heading": "Worked Example 8 - A failed no-self-action rule",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Estimate the range of a mediator with rest energy <i>140 MeV</i>.</p><p><b>Plan.</b> Use <i>ℓ=</i>ℏ <i>c/(mc<sup>2</sup>)</i> and ℏ <i>c≈197 MeV fm</i>.</p><p><b>Solution.</b> <i>ℓ≈197/140 fm≈1.4 fm</i>.</p><p><b>Interpretation.</b> A pion-scale mediator naturally gives a nuclear distance.</p><p><b>Verification.</b> A heavier mediator would give a shorter range.</p><p><b>Extension.</b> Compare with the massless limit.</p>",
+    "body": "<p><b>Problem.</b> Estimate the range of a mediator with rest energy <span class=\"fl-inline\">140\\,\\mathrm{MeV}</span>. Compare with a massless mediator.</p><p><b>Solution.</b> In the Yukawa factor <span class=\"fl-inline\">e^{-r/\\ell}</span> the inverse length is <span class=\"fl-inline\">mc/\\hbar</span>. Use <span class=\"fl-inline\">\\hbar c</span> in matching energy–length units.</p><span class=\"fl-display\">\\ell=\\frac{\\hbar c}{mc^2}\\simeq\\frac{197\\,\\mathrm{MeV\\,fm}}{140\\,\\mathrm{MeV}}\\simeq1.4\\,\\mathrm{fm}.</span><p>At this distance the potential has fallen to <span class=\"fl-inline\">1/e</span> of its unscreened <span class=\"fl-inline\">1/r</span> value.</p><p><b>Check.</b> Doubling the mass halves the range. As <span class=\"fl-inline\">m\\to0</span>, <span class=\"fl-inline\">\\ell\\to\\infty</span> and at fixed distance the exponential tends to one, leaving the long-range <span class=\"fl-inline\">1/r</span> potential.</p>",
     "heading": "Worked Example 9 - Yukawa range",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Explain why a neutron may have electromagnetic energy despite zero net charge.</p><p><b>Plan.</b> Separate total charge from spatial charge and current distributions.</p><p><b>Solution.</b> Positive and negative internal contributions can integrate to zero while leaving nonzero electric-field energy, magnetic moment, and electromagnetic mass corrections.</p><p><b>Interpretation.</b> Integrated neutrality does not erase internal structure.</p><p><b>Verification.</b> A multipole expansion can begin beyond the monopole term.</p><p><b>Extension.</b> Name a measurement sensitive to internal charge distribution.</p>",
+    "body": "<p><b>Problem.</b> How can a neutron have electromagnetic energy despite its zero net charge?</p><p><b>Solution.</b> Net charge is a signed sum. In a classical illustration, concentric shells carrying <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">-q</span> at <span class=\"fl-inline\">b&gt;a</span> have zero external field but a nonzero field in between.</p><span class=\"fl-display\">U=\\frac{q^2}{8\\pi\\epsilon_0}\\left(\\frac1a-\\frac1b\\right)&gt;0.</span><p>Neutrality cancels the charge monopole without forcing all electromagnetic structure to vanish. The shell calculation illustrates this distinction. A neutron has internal charged constituents and a magnetic moment.</p><p><b>Check.</b> Elastic electron scattering at finite momentum transfer probes the neutron’s electric form factor. The value at zero transfer gives total charge, while variation with transfer carries information about internal structure.</p>",
     "heading": "Worked Example 10 - Neutral does not mean field-free",
     "kind": "example"
    },
@@ -382,13 +382,13 @@ Feynman.add('2-28', 'lessons', [
     "body": "<p><b>Question.</b> Why can average radiation loss agree with a higher-derivative self-force?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The difference in instantaneous power is a total derivative of reversible near-field energy, whose average vanishes for periodic motion.</p>"
+    "answer": "<p><b>Answer.</b> With <span class=\"fl-inline\">F_r=K\\dot a</span>, the product rule gives <span class=\"fl-inline\">F_rv=K\\,d(av)/dt-Ka^2</span>. The derivative integrates to zero over a period, leaving mechanical work equal to minus the radiated energy.</p>"
    },
    {
     "body": "<p><b>Question.</b> What happens to Yukawa range when mediator mass doubles?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The range halves because it is proportional to the inverse mediator mass.</p>"
+    "answer": "<p><b>Answer.</b> The range <span class=\"fl-inline\">\\ell=\\hbar/(mc)</span> halves. At the old distance <span class=\"fl-inline\">\\ell</span>, the suppression factor therefore changes from <span class=\"fl-inline\">e^{-1}</span> to <span class=\"fl-inline\">e^{-2}</span> with the same coupling.</p>"
    }
   ]
  },
