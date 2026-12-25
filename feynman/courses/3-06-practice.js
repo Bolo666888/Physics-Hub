@@ -604,13 +604,15 @@ Feynman.add('3-06', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Completeness and a basis transform",
-   "prompt": "<p>A normalized spin state is prepared in basis <i>S</i> and analyzed in a differently oriented complete basis <i>T</i>.</p><p><b>(a) (3 points)</b> Define the old and new spin components and write the old-basis completeness relation.</p><p><b>(b) (3 points)</b> Insert completeness to derive every new component as an overlap-weighted amplitude sum.</p><p><b>(c) (3 points)</b> Prove the overlap matrix is unitary and connect its norm preservation to analyzer counts.</p><p><b>(d) (3 points)</b> Rephase one old-basis ket and trace every compensating phase through the same detector amplitude.</p>"
+   "prompt": "<p>A normalized spin state is prepared in basis <i>S</i> and analyzed in a differently oriented complete basis <i>T</i>.</p><p><b>(a) (3 points)</b> Define the old and new spin components and write the old-basis completeness relation.</p><p><b>(b) (3 points)</b> Insert completeness to derive every new component as an overlap-weighted amplitude sum.</p><p><b>(c) (3 points)</b> Prove the overlap matrix is unitary and connect its norm preservation to analyzer counts.</p><p><b>(d) (3 points)</b> Rephase one old-basis ket and trace every compensating phase through the same detector amplitude.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Conjugate symmetry and inner products",
-   "prompt": "<p>Two normalized spinors have complex components in the same basis, and forward and reverse transition amplitudes are compared.</p><p><b>(a) (3 points)</b> Write the ordered forward and reverse amplitudes for the two normalized spinors.</p><p><b>(b) (3 points)</b> Derive conjugate symmetry from their component sums, showing exactly which coefficients are conjugated.</p><p><b>(c) (3 points)</b> Embed one overlap in a two-route amplitude and display the interference cross term before interpreting it.</p><p><b>(d) (3 points)</b> Apply independent global phases to the two spinors and identify what changes and what cannot change.</p>"
+   "prompt": "<p>Two normalized spinors have complex components in the same basis, and forward and reverse transition amplitudes are compared.</p><p><b>(a) (3 points)</b> Write the ordered forward and reverse amplitudes for the two normalized spinors.</p><p><b>(b) (3 points)</b> Derive conjugate symmetry from their component sums, showing exactly which coefficients are conjugated.</p><p><b>(c) (3 points)</b> Embed one overlap in a two-route amplitude and display the interference cross term before interpreting it.</p><p><b>(d) (3 points)</b> Apply independent global phases to the two spinors and identify what changes and what cannot change.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
@@ -623,7 +625,8 @@ Feynman.add('3-06', 'practice', {
    "id": "FRQ-04",
    "page": 15,
    "title": "Passive versus active z rotations",
-   "prompt": "<p>A fixed spin state is described in axes rotated through <i>φ</i>, then the physical spin is actively rotated through the same laboratory angle.</p><p><b>(a) (3 points)</b> Declare which object is rotated in each description and fix the right-handed sign convention.</p><p><b>(b) (3 points)</b> Derive the two opposite half-angle phase matrices.</p><p><b>(c) (3 points)</b> Apply both descriptions to a <i>+x</i> preparation at <i>φ=π/2</i> and reconcile their physical predictions.</p><p><b>(d) (3 points)</b> Identify the precise error produced by mixing the passive state components with an active analyzer geometry.</p>"
+   "prompt": "<p>A fixed spin state is described in axes rotated through <i>φ</i>, then the physical spin is actively rotated through the same laboratory angle.</p><p><b>(a) (3 points)</b> Declare which object is rotated in each description and fix the right-handed sign convention.</p><p><b>(b) (3 points)</b> Derive the two opposite half-angle phase matrices.</p><p><b>(c) (3 points)</b> Apply both descriptions to a <i>+x</i> preparation at <i>φ=π/2</i> and reconcile their physical predictions.</p><p><b>(d) (3 points)</b> Identify the precise error produced by mixing the passive state components with an active analyzer geometry.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",
