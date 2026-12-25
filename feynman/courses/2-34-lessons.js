@@ -35,6 +35,17 @@ Feynman.add('2-34', 'lessons', [
    {
     "body": "<p>Susceptibility distinguishes materials, enables magnetic levitation and separation, and connects microscopic atomic moments to bulk forces.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-05-15.webp\" alt=\"Dia Para Contrast · induced and permanent moments respond differently to an applied magnetic field\"></button><figcaption>Positive and negative weak susceptibilities lead to attraction toward and repulsion from high-field regions.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A sample of volume <span class=\"fl-inline\">2.0\\,\\mathrm{cm^3}</span> feels a force of <span class=\"fl-inline\">-32\\,\\mu\\mathrm N</span> along <span class=\"fl-inline\">x</span> in a region where <span class=\"fl-inline\">d(B^2)/dx=4.0\\,\\mathrm{T^2/m}</span>. Infer the volume susceptibility if the sample weakly perturbs the field.</p><p>The measured force points toward lower field magnitude, which already tells us the susceptibility is negative. Solve the energy-gradient expression for <span class=\"fl-inline\">\\chi_m</span>. Use <span class=\"fl-inline\">2.0\\times10^{-6}\\,\\mathrm{m^3}</span> for the volume.</p><span class=\"fl-display\">\\chi_m=\\frac{2\\mu_0F_x}{V\\,d(B^2)/dx}\\simeq-1.0\\times10^{-5}.</span><p>This small dimensionless result is consistent with the weak-response approximation. To isolate the sample force experimentally, the reading from an empty holder in the same field must be subtracted.</p>",
+    "heading": "Worked example - Finding susceptibility from a small force",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Reverse the current in the magnet, so that <span class=\"fl-inline\">\\mathbf B</span> reverses at every position. What force do you expect on this same sample under the linear model?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The induced magnetization reverses with the field. The energy depends on <span class=\"fl-inline\">B^2</span>, which is unchanged point by point, so its gradient and the force are unchanged. A permanently magnetized object whose moment is held fixed could behave differently.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-34', 'lessons', [
    {
     "body": "<p>Gyromagnetic ratios set atomic, electron-spin, and nuclear resonance frequencies and magnetic energy scales.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-07-14.webp\" alt=\"Moment Angular Momentum · B · torque makes the moment precess; resonance occurs when drive matches Larmor rate\"></button><figcaption>Charge sign fixes whether orbital magnetic moment is parallel or antiparallel to angular momentum.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A thin rim and a uniform disk each have mass <span class=\"fl-inline\">M</span>, total charge <span class=\"fl-inline\">Q</span> and radius <span class=\"fl-inline\">R</span>. The charge follows the mass distribution and both rotate at angular speed <span class=\"fl-inline\">\\omega</span>. How do their moments compare?</p><p>For a ring element of charge <span class=\"fl-inline\">dq</span> at radius <span class=\"fl-inline\">r</span>, one turn takes <span class=\"fl-inline\">2\\pi/\\omega</span>. The circulating current times the enclosed area gives</p><span class=\"fl-display\">d\\mu=\\frac{\\omega\\,dq}{2\\pi}\\pi r^2=\\frac{Q}{2M}r^2\\omega\\,dm.</span><p>Since <span class=\"fl-inline\">r^2\\omega\\,dm</span> is the element’s angular momentum, integrating gives <span class=\"fl-inline\">\\mu=(Q/2M)L</span> for either distribution. The rim has inertia <span class=\"fl-inline\">MR^2</span> and the disk has <span class=\"fl-inline\">MR^2/2</span>, so at equal speed the rim has twice the magnetic moment. The moment-to-angular-momentum ratio is identical.</p>",
+    "heading": "Worked example - Comparing a rotating charged rim with a charged disk",
+    "kind": "example"
+   },
+   {
+    "body": "<p>All charge on the disk migrates to its rim while its mass stays uniformly distributed and its angular speed is maintained. What happens to <span class=\"fl-inline\">\\mu/L</span>?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The angular momentum stays <span class=\"fl-inline\">MR^2\\omega/2</span>, while the magnetic moment rises to <span class=\"fl-inline\">QR^2\\omega/2</span>. Their ratio becomes <span class=\"fl-inline\">Q/M</span>, twice the original value. The common charge-to-mass ratio of each moving element was essential to the original derivation.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-34', 'lessons', [
    {
     "body": "<p>Precession is the basis of magnetic resonance, magnetometry, spin manipulation, and spectroscopic determination of <i>g</i>-factors.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-08-17.webp\" alt=\"Larmor Precession · B · torque makes the moment precess; resonance occurs when drive matches Larmor rate\"></button><figcaption>A perpendicular magnetic torque carries angular momentum around a cone without automatic alignment.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>At time zero <span class=\"fl-inline\">\\mathbf J</span> is along <span class=\"fl-inline\">+x</span> and the applied field is along <span class=\"fl-inline\">+z</span>. A detector sees the tip of <span class=\"fl-inline\">\\mathbf J</span> start moving toward <span class=\"fl-inline\">+y</span>. Which sign of <span class=\"fl-inline\">\\gamma</span> in <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span> is consistent with the observation?</p><p>Form the cross product first. With these directions <span class=\"fl-inline\">\\mathbf J\\times\\mathbf B</span> points toward <span class=\"fl-inline\">-y</span>. The torque equation gives</p><span class=\"fl-display\">\\frac{dJ_y}{dt}=-\\gamma J_xB.</span><p>A positive initial slope therefore requires <span class=\"fl-inline\">\\gamma&lt;0</span>. For <span class=\"fl-inline\">|\\gamma|=2.0\\times10^7\\,\\mathrm{rad/(s\\,T)}</span> and <span class=\"fl-inline\">B=0.010\\,\\mathrm T</span>, the precession speed is <span class=\"fl-inline\">2.0\\times10^5\\,\\mathrm{rad/s}</span>. A quarter turn takes about <span class=\"fl-inline\">7.85\\,\\mu\\mathrm s</span>.</p>",
+    "heading": "Worked example - Reading the sign of a gyromagnetic ratio",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Start the same moment at <span class=\"fl-inline\">30^\\circ</span> to the field. Does the precession frequency halve because the initial torque has halved?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The torque magnitude is proportional to <span class=\"fl-inline\">\\sin30^\\circ</span>, but so is the radius of the circle traced by the tip of <span class=\"fl-inline\">\\mathbf J</span>. Dividing the tip speed by that radius leaves <span class=\"fl-inline\">|\\gamma|B</span> unchanged. The component along the field stays constant in the absence of damping.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-34', 'lessons', [
    {
     "body": "<p>Atomic diamagnetism explains negative susceptibility in closed-shell materials and provides a scale for induced magnetic response.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-10-16.webp\" alt=\"Diamagnetic Orbit · induced and permanent moments respond differently to an applied magnetic field\"></button><figcaption>A changing field induces azimuthal electric motion whose magnetic moment opposes the applied field.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Six equally weighted positions lie a distance <span class=\"fl-inline\">r</span> from a nucleus along the positive and negative coordinate axes. Use them to model the angular average of <span class=\"fl-inline\">r_\\perp^2</span> when a weak field is turned on along <span class=\"fl-inline\">z</span>.</p><p>Four positions lie in the equatorial plane and have <span class=\"fl-inline\">r_\\perp^2=r^2</span>. The two polar positions lie on the field axis and have zero perpendicular radius. Consequently</p><span class=\"fl-display\">\\langle r_\\perp^2\\rangle=\\frac{4r^2+2(0)}6=\\frac{2r^2}3.</span><p>The same factor holds for a spherical distribution since <span class=\"fl-inline\">\\langle x^2\\rangle=\\langle y^2\\rangle=\\langle z^2\\rangle</span>. Insert it into the induction result for one electron.</p><span class=\"fl-display\">\\langle\\Delta\\mu_z\\rangle=-\\frac{e^2B}{6m_e}\\langle r^2\\rangle.</span><p>The negative sign comes from the induced circulation opposing the field change. The six positions serve only as a way to evaluate this second-moment average.</p>",
+    "heading": "Worked example - Averaging the diamagnetic response of a spherical cloud",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If every length in a spherically symmetric electron cloud is scaled up by 20 percent, how does the magnitude of this induced term change at the same field?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The mean square radius is multiplied by <span class=\"fl-inline\">1.20^2=1.44</span>. The induced diamagnetic moment is therefore 44 percent larger in magnitude in this model. Its direction remains opposite to the applied field.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-34', 'lessons', [
    {
     "body": "<p>It links orbital diamagnetism, precession, rotating-frame methods, and weak-field spectroscopic intuition.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An electron moves in a central binding field with a weak uniform magnetic field along <span class=\"fl-inline\">+z</span>. Which rotating frame removes the first-order magnetic deflection? Check the direction on a velocity pointing along <span class=\"fl-inline\">+x</span>.</p><p>To first order in <span class=\"fl-inline\">B</span>, group the magnetic and Coriolis forces as</p><span class=\"fl-display\">\\mathbf v\\times(q\\mathbf B+2m\\boldsymbol\\omega).</span><p>Set the bracket to zero. With <span class=\"fl-inline\">q=-e</span>, the required frame rotates along positive <span class=\"fl-inline\">z</span> at angular speed <span class=\"fl-inline\">eB/(2m_e)</span>. For the test velocity, the magnetic force points along <span class=\"fl-inline\">+y</span> and the Coriolis force toward <span class=\"fl-inline\">-y</span>. Their magnitudes agree.</p><p>The chosen angular speed is half the nonrelativistic cyclotron frequency. Terms such as the centrifugal force are quadratic in the frame speed, hence second order in this weak field.</p>",
+    "heading": "Worked example - Choosing the rotating frame for an electron",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Could the same rotating frame remove the first-order magnetic force on a positive ion and an electron together?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The required angular velocity is <span class=\"fl-inline\">-q\\mathbf B/(2m)</span> for each particle. Opposite charge signs already demand opposite directions, and different masses alter the magnitudes. A single rigidly rotating frame works for a collection only under the appropriate common charge-to-mass condition.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-34', 'lessons', [
    {
     "body": "<p>Bohr-van Leeuwen provides a clean dividing line between classical charged-particle dynamics and quantum equilibrium magnetism.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>At a fixed point a classical particle has energy <span class=\"fl-inline\">(p_x-qA_x)^2/(2m)</span> for one momentum component. Suppose <span class=\"fl-inline\">qA_x=p_*</span> at that point. Find the thermal averages of canonical momentum and velocity.</p><p>The equilibrium density in <span class=\"fl-inline\">p_x</span> is a Gaussian centered at <span class=\"fl-inline\">p_*</span>. Set <span class=\"fl-inline\">u=p_x-p_*</span>. The integral of <span class=\"fl-inline\">u</span> against the even Gaussian vanishes over the full real line. Thus</p><span class=\"fl-display\">\\langle p_x\\rangle=p_*,\\qquad \\langle v_x\\rangle=\\frac{\\langle p_x\\rangle-p_*}{m}=0.</span><p>The same translation of variables leaves the momentum integral’s normalization unchanged. Repeating it at every position and for each component explains how the classical equilibrium partition integral can lose its dependence on the applied vector potential.</p>",
+    "heading": "Worked example - How the canonical momentum distribution can shift without a current",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A numerical model samples only <span class=\"fl-inline\">-p_{\\max}&lt;p_x&lt;p_{\\max}</span>. Why might it appear to find a dependence on <span class=\"fl-inline\">A_x</span> even at equilibrium?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>After the substitution, the integration limits become <span class=\"fl-inline\">-p_{\\max}-p_*</span> and <span class=\"fl-inline\">p_{\\max}-p_*</span>. They are generally asymmetric about the Gaussian peak. The translation argument depended on integrating over all momenta. A finite cutoff can create an artificial response, so check convergence as the range grows.</p>"
    }
   ]
  },
@@ -269,6 +335,17 @@ Feynman.add('2-34', 'lessons', [
    {
     "body": "<p>Quantum state counting governs atomic spectra, magnetic resonance, selection rules, paramagnetism, and angular-momentum coupling.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-14-16.webp\" alt=\"Quantum Angular Momentum · a magnetic field splits allowed energy levels according to moment projection\"></button><figcaption>One j multiplet contains discrete component values while retaining the fixed magnitude square j(j+1) hbar squared.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A system has <span class=\"fl-inline\">j=2</span> and is prepared with <span class=\"fl-inline\">m_j=2</span>. Determine <span class=\"fl-inline\">\\langle J_x^2+J_y^2\\rangle</span> even though the <span class=\"fl-inline\">z</span> component has its largest allowed value.</p><p>Use the operator identity <span class=\"fl-inline\">\\mathbf J^2=J_x^2+J_y^2+J_z^2</span>. This state has definite total squared angular momentum and definite <span class=\"fl-inline\">J_z</span>.</p><span class=\"fl-display\">\\langle J_x^2+J_y^2\\rangle=[2(2+1)-2^2]\\hbar^2=2\\hbar^2.</span><p>Rotations about <span class=\"fl-inline\">z</span> leave the state unchanged up to a phase, so the two transverse mean squares are equal. Each is <span class=\"fl-inline\">\\hbar^2</span>. The means <span class=\"fl-inline\">\\langle J_x\\rangle</span> and <span class=\"fl-inline\">\\langle J_y\\rangle</span> vanish by symmetry. A zero mean is compatible with a spread of outcomes.</p>",
+    "heading": "Worked example - What remains transverse in a maximally projected state?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Keep <span class=\"fl-inline\">j=2</span> but prepare <span class=\"fl-inline\">m_j=0</span>. How large is each transverse mean square now? Does the angular momentum vanish?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The <span class=\"fl-inline\">z</span> contribution is zero and the total remains <span class=\"fl-inline\">6\\hbar^2</span>. Axial symmetry divides this into <span class=\"fl-inline\">3\\hbar^2</span> for each transverse component. A definite zero value of one projection leaves the total angular momentum quantum number unchanged.</p>"
    }
   ]
  },
@@ -308,6 +385,17 @@ Feynman.add('2-34', 'lessons', [
    {
     "body": "<p>Zeeman splitting underlies spectroscopy, Stern-Gerlach analysis, magnetometry, optical pumping, and magnetic resonance.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-16-19.webp\" alt=\"Zeeman Energy · a magnetic field splits allowed energy levels according to moment projection\"></button><figcaption>A weak field converts a degenerate angular-momentum multiplet into equally spaced magnetic sublevels.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A <span class=\"fl-inline\">j=3/2</span> level has a measured energy separation of <span class=\"fl-inline\">0.278\\,\\mathrm{meV}</span> between its highest and lowest magnetic substates at <span class=\"fl-inline\">B=1.00\\,\\mathrm T</span>. Estimate the positive factor <span class=\"fl-inline\">g</span> using <span class=\"fl-inline\">\\mu_B=0.0579\\,\\mathrm{meV/T}</span> and the linear Zeeman law.</p><p>There are four projections, from <span class=\"fl-inline\">-3/2</span> to <span class=\"fl-inline\">+3/2</span> in steps of one. The outer levels therefore span three equal gaps.</p><span class=\"fl-display\">E_{\\rm top}-E_{\\rm bottom}=3g\\mu_BB.</span><span class=\"fl-display\">g=\\frac{0.278}{3(0.0579)(1.00)}\\simeq1.60.</span><p>The single adjacent gap is about <span class=\"fl-inline\">0.0927\\,\\mathrm{meV}</span>. Counting levels instead of intervals would underestimate the inferred magnetic factor.</p>",
+    "heading": "Worked example - Extracting a magnetic factor from a multiplet span",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Reverse the field while keeping the laboratory <span class=\"fl-inline\">z</span> axis fixed. How do the order of labeled states and the total span change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The shift <span class=\"fl-inline\">g\\mu_B m_j B_z</span> changes sign for each fixed label. The <span class=\"fl-inline\">m_j=+3/2</span> state becomes lowest and <span class=\"fl-inline\">m_j=-3/2</span> highest for the reversed field. The total span depends on the magnitude of the field and is unchanged.</p>"
    }
   ]
  },
