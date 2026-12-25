@@ -604,31 +604,36 @@ Feynman.add('2-31', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Map an anisotropic response",
-   "prompt": "<p>A laboratory measures polarization for three independent applied fields in a linear crystal.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A linear crystal is tested with independent fields along <span class=\"fl-inline\">x,y,z</span>, each of magnitude <span class=\"fl-inline\">1\\,\\mathrm{V/m}</span>. The respective polarization vectors in <span class=\"fl-inline\">\\mathrm{pC/m^2}</span> are <span class=\"fl-inline\">(4,1,0)</span>, <span class=\"fl-inline\">(1,3,0)</span> and <span class=\"fl-inline\">(0,0,2)</span>.</p><p><b>(a) (3 points)</b> State the bulk linear law, its units and how to organize the observations.</p><p><b>(b) (3 points)</b> Recover the tensor and describe what to do for independent fields of arbitrary direction.</p><p><b>(c) (3 points)</b> Predict the response to <span class=\"fl-inline\">(2,-1,1)\\,\\mathrm{V/m}</span> and check alignment.</p><p><b>(d) (3 points)</b> Compare physically turning the crystal with changing the coordinate labels.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Forty-five-degree polarization",
-   "prompt": "<p>A two-axis crystal has unequal principal polarizabilities and receives a field equally split between them.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A planar crystal has principal polarizabilities <span class=\"fl-inline\">\\alpha_1&gt;0</span> and <span class=\"fl-inline\">\\alpha_2=2\\alpha_1</span>. The electric field has magnitude <span class=\"fl-inline\">E</span> and is directed halfway from axis 1 to axis 2.</p><p><b>(a) (3 points)</b> Resolve the field in the principal basis.</p><p><b>(b) (3 points)</b> Obtain the two components and magnitude of the polarization.</p><p><b>(c) (3 points)</b> Find the polarization angle and its tilt from the field.</p><p><b>(d) (3 points)</b> What happens as the principal values approach equality?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Passive tensor rotation",
-   "prompt": "<p>The same physical crystal is described by axes rotated with known orthogonal matrix <i>R</i>.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A passive change of orthonormal axes uses <span class=\"fl-inline\">\\mathbf v'=R\\mathbf v</span> with <span class=\"fl-inline\">R^TR=I</span>. An unchanged physical crystal obeys <span class=\"fl-inline\">\\mathbf P=\\boldsymbol\\alpha\\mathbf E</span>.</p><p><b>(a) (3 points)</b> Express <span class=\"fl-inline\">\\mathbf P'</span> in terms of the old response and invert the field transformation.</p><p><b>(b) (3 points)</b> Derive the component rule for the tensor.</p><p><b>(c) (3 points)</b> Prove invariance of the energy contraction and the eigenvalues, trace and determinant.</p><p><b>(d) (3 points)</b> How does the rule look if the sample itself is turned through the same physical angle?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Diagonal tensor in a tilted frame",
-   "prompt": "<p>A planar tensor has principal values <i>a</i> and <i>b</i> and the laboratory axes are tilted by <i>θ</i>.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>In a planar principal basis a response is <span class=\"fl-inline\">D=\\operatorname{diag}(a,b)</span>. The component change is <span class=\"fl-inline\">R=\\begin{pmatrix}\\cos\\theta&amp;-\\sin\\theta\\\\\\sin\\theta&amp;\\cos\\theta\\end{pmatrix}</span>.</p><p><b>(a) (3 points)</b> Write the laboratory tensor as a product.</p><p><b>(b) (3 points)</b> Calculate all its entries.</p><p><b>(c) (3 points)</b> Find the angles maximizing the magnitude of the cross response and the conditions for zero cross response.</p><p><b>(d) (3 points)</b> Check both trace and determinant.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Reciprocity from a work cycle",
-   "prompt": "<p>Fields along <i>x</i> and <i>y</i> are turned on and off in two different orders in a reversible dielectric.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>In a reversible linear dielectric, change <span class=\"fl-inline\">(E_x,E_y)</span> from <span class=\"fl-inline\">(0,0)</span> to <span class=\"fl-inline\">(X,Y)</span>. One path raises <span class=\"fl-inline\">E_x</span> first and then <span class=\"fl-inline\">E_y</span>. The other reverses that order. Use <span class=\"fl-inline\">du=\\mathbf E\\cdot d\\mathbf P</span>.</p><p><b>(a) (3 points)</b> Why should the integrated works agree?</p><p><b>(b) (3 points)</b> Compute each work without initially assuming reciprocity.</p><p><b>(c) (3 points)</b> Deduce the tensor constraint and extend it to three dimensions.</p><p><b>(d) (3 points)</b> Which step is unsafe for a hysteretic material?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
