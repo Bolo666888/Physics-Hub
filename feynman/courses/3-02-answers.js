@@ -312,32 +312,62 @@ Feynman.add('3-02', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 26,
-  "why": "<p>A smaller aperture selects a narrower spatial amplitude whose Fourier transform contains a wider range of wave numbers. In this item, that rule applies to Measurement of position and momentum because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <span class=\"fl-inline\">e^{-ik_0 x}</span> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product.</p>"
+  "why": "<p>For an ideal uniformly illuminated slit of width <span class=\"fl-inline\">a</span>, the outgoing amplitude contains <span class=\"fl-inline\">\\sin u/u</span>, with <span class=\"fl-inline\">u=ap_x/(2\\hbar)</span>. The first zero has <span class=\"fl-inline\">u=\\pi</span>, so</p><span class=\"fl-display\">|p_x|_{\\rm first\\ zero}=\\frac{2\\pi\\hbar}{a}=\\frac ha.</span><p>Halving <span class=\"fl-inline\">a</span> doubles this characteristic width. A sharp-edged slit has long momentum tails, so the first zero is a more useful measure here than the standard deviation.</p>",
+  "other": {
+   "A": "<p>The real-space opening narrows while its Fourier pattern broadens.</p>",
+   "B": "<p>Fixed wavelength keeps the total momentum fixed but permits a change in its transverse distribution. The minimum must still be accessible.</p>",
+   "D": "<p>A factor of four would arise on squaring a doubled momentum. This question asks for momentum itself.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Even before a first position measurement, no normalized state can have arbitrarily narrow canonical position and momentum distributions. In this item, that rule applies to Measurement of position and momentum because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <span class=\"fl-inline\">e^{-ik_0 x}</span> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product.</p>"
+  "why": "<p>Prepare two identical ensembles. Measure position on the first and momentum on the second, so no particle has undergone the other measurement. The predicted widths still obey <span class=\"fl-inline\">\\Delta x\\,\\Delta p\\ge\\hbar/2</span> because their amplitudes are Fourier partners. Instrumental errors and sequential disturbance can contribute additional spread.</p>",
+  "other": {
+   "A": "<p>Momentum measurements on a fresh ensemble still exhibit the spectral distribution of its state.</p>",
+   "C": "<p>Calibration can remove a bias or account for instrument response. It does not collapse a distribution of preparation outcomes to one value.</p>",
+   "D": "<p>Avoiding a sequential disturbance does not change the mathematical relation between the two state distributions.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 28,
-  "why": "<p>The ideal Bragg condition locates peaks, but finite coherent length and fluctuating site phases determine their width and intensity. In this item, that rule applies to Crystal diffraction because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Setting <i>n=1</i> gives the longest wavelength allowed for a chosen <i>d</i> and geometry. If <i>λ&gt;2d</i>, no first-order Bragg solution exists. Reversing the reciprocal vector corresponds to the symmetry-related momentum transfer. Peak width shrinks as the number of coherently illuminated planes grows.</p>"
+  "why": "<p>A finite train of <span class=\"fl-inline\">N</span> planes has a main peak of width proportional to <span class=\"fl-inline\">1/N</span> in phase. Thermal displacements also change the site phases. Their average can reduce the coherent peaks and add diffuse scattering. The two effects are distinct, and a reduction in peak height alone need not imply a smaller domain.</p>",
+  "other": {
+   "A": "<p>A shorter coherent sequence tolerates a wider range of phase errors and gives a broader peak.</p>",
+   "B": "<p>Different thermal displacements introduce phase differences between scattered waves.</p>",
+   "D": "<p>A common displacement contributes a common phase at fixed momentum transfer. It preserves the intensity of an isolated crystal.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 28,
-  "why": "<p>For <i>n=1</i>, the Bragg condition requires <i>λ≤2d</i>; higher order only increases the required path difference. In this item, that rule applies to Crystal diffraction because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Setting <i>n=1</i> gives the longest wavelength allowed for a chosen <i>d</i> and geometry. If <i>λ&gt;2d</i>, no first-order Bragg solution exists. Reversing the reciprocal vector corresponds to the symmetry-related momentum transfer. Peak width shrinks as the number of coherently illuminated planes grows.</p>"
+  "why": "<p>First-order constructive diffraction requires <span class=\"fl-inline\">\\sin\\theta=\\lambda/(2d)</span>. If <span class=\"fl-inline\">\\lambda&gt;2d</span>, this would exceed the largest possible sine, so there is no real angle. Higher positive orders require an even larger path difference and cannot rescue the proposed peak.</p>",
+  "other": {
+   "A": "<p>The path difference <span class=\"fl-inline\">2d\\sin\\theta</span> approaches zero at grazing incidence measured from the planes.</p>",
+   "B": "<p>Second order requires a path difference <span class=\"fl-inline\">2\\lambda</span> and makes the condition more restrictive.</p>",
+   "D": "<p>At <span class=\"fl-inline\">90^\\circ</span> the first-order condition requires exactly <span class=\"fl-inline\">\\lambda=2d</span>.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 29,
-  "why": "<p>Many crystallite orientations remove Bragg-eligible short-wavelength neutrons from the forward beam; sufficiently long wavelengths exceed the geometric cutoff for every relevant plane spacing. In this item, that rule applies to Crystal diffraction because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Setting <i>n=1</i> gives the longest wavelength allowed for a chosen <i>d</i> and geometry. If <i>λ&gt;2d</i>, no first-order Bragg solution exists. Reversing the reciprocal vector corresponds to the symmetry-related momentum transfer. Peak width shrinks as the number of coherently illuminated planes grows.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">d_{\\max}</span> be the largest spacing with nonzero scattering strength. For any positive order <span class=\"fl-inline\">n</span>,</p><span class=\"fl-display\">\\lambda=\\frac{2d\\sin\\theta}{n}\\le 2d_{\\max}.</span><p>Numerous crystallite orientations can scatter shorter wavelengths out of the forward beam. Longer wavelengths avoid this Bragg loss, improving their relative transmission. Absorption and other scattering can still reduce the transmitted beam.</p>",
+  "other": {
+   "A": "<p>Rotation changes the angle between planes and beam. It preserves the spacings themselves.</p>",
+   "B": "<p>Higher order lowers the longest allowed wavelength to <span class=\"fl-inline\">2d/n</span>.</p>",
+   "C": "<p>The mechanism considered is diffraction into other directions. It requires no complete absorption below the threshold.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 30,
-  "why": "<p>Reliable site information would alter the complete final states and suppress the coherent lattice cross terms. In this item, that rule applies to Crystal diffraction because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Setting <i>n=1</i> gives the longest wavelength allowed for a chosen <i>d</i> and geometry. If <i>λ&gt;2d</i>, no first-order Bragg solution exists. Reversing the reciprocal vector corresponds to the symmetry-related momentum transfer. Peak width shrinks as the number of coherently illuminated planes grows.</p>"
+  "why": "<p>For indistinguishable scattering sites the amplitude at a specified momentum transfer is <span class=\"fl-inline\">\\sum_j f_j e^{-i\\mathbf q\\cdot\\mathbf r_j}</span>. A Bragg maximum reflects alignment of many terms. A complete record naming the scattering atom would remove interference between different recorded sites from the unsorted pattern.</p>",
+  "other": {
+   "A": "<p>Coherent lattice scattering does not assign a privileged route through the first site.</p>",
+   "B": "<p>Many sites can contribute the same momentum transfer. The angle constrains the lattice geometry.</p>",
+   "D": "<p>An incoherent sum lacks the cross terms that give the enhanced Bragg maximum.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "D",

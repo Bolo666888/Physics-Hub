@@ -375,68 +375,74 @@ Feynman.add('3-02', 'practice', {
   {
    "id": "MCQ-32",
    "page": 13,
-   "prompt": "<p>An electron microscope reduces its aperture width to sharpen position selection. Which transferred prediction should be made for the outgoing momentum distribution?</p>",
+   "prompt": "<p>An electron aperture selects a uniformly illuminated rectangular slit. Its width is halved at fixed wavelength. How does the magnitude of the transverse momentum at the first diffraction minimum change in the ideal far field?</p>",
    "choices": [
-    "The outgoing momentum distribution narrows in the same ratio because position and momentum widths always change together.",
-    "The mean momentum must become zero, regardless of the incident beam, when the aperture is narrowed.",
-    "The narrower transmitted position state requires a broader wave-number and momentum distribution, apart from added instrumental blur.",
-    "Only the detector image changes; the transmitted state and its far-field diffraction are unaffected."
-   ]
+    "It halves.",
+    "It stays fixed.",
+    "It doubles.",
+    "It quadruples."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 13,
    "prompt": "<p>A claim says uncertainty is caused only by a clumsy first measurement. Which correction follows from the Fourier representation of the prepared state?</p>",
    "choices": [
-    "Improving the first detector eventually makes both intrinsic widths exactly zero, for this experiment's declared coherent alternatives.",
-    "The tradeoff is already present in the prepared state's Fourier widths; a real measurement can add error or disturbance but is not its sole cause.",
-    "The uncertainty inequality constrains only the two mean values, not the distributions around them, within the approximation named in the question.",
-    "If no observer reads the first apparatus, the product of intrinsic spreads can fall below ℏ<i>/2</i>, for the complete recorded event in this run."
-   ]
+    "An earlier position measurement is required before any momentum width can exist.",
+    "The prepared state already has linked Fourier widths, even across separately measured ensembles.",
+    "A perfectly calibrated detector removes the state’s momentum spread.",
+    "Two ideal measurements of incompatible quantities on separate copies must give zero spreads."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>Thermal motion and finite domains broaden a real diffraction peak. Which statement correctly limits the ideal infinite, elastic lattice model?</p>",
+   "prompt": "<p>A real crystal has finite coherent domains and thermally moving atoms. Which effects are missing from the ideal rigid infinite lattice model?</p>",
    "choices": [
-    "Every Bragg peak remains infinitely narrow; finite size and temperature can change only the total count rate.",
-    "Thermal motion changes the lattice spacing deterministically but cannot reduce coherence between site amplitudes.",
-    "Finite domain size broadens reciprocal peaks, while thermal displacement reduces coherent contrast and adds diffuse scattering.",
-    "A broadened peak proves that each particle identified one particular lattice plane, under the stated preparation and detector settings."
-   ]
+    "Smaller domains sharpen the principal diffraction peaks.",
+    "Thermal motion forces all plane amplitudes into phase.",
+    "Finite size broadens peaks, while thermal displacement can reduce their coherent intensity and add diffuse scattering.",
+    "Uniform translation of every atom in the crystal necessarily broadens every peak."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>A proposed first-order peak has <i>λ&gt;2d</i>. Which geometric check decides whether the proposed Bragg solution exists?</p>",
+   "prompt": "<p>A first-order Bragg peak is proposed with <span class=\"fl-inline\">\\lambda&gt;2d</span> for a plane spacing <span class=\"fl-inline\">d</span>. Which geometric check decides whether such a peak exists?</p>",
    "choices": [
-    "A first-order peak occurs at <i>θ=arcsin(2d/λ)</i> after inverting the Bragg ratio.",
-    "Choose <i>n=2</i> to restore a solution because increasing order reduces the required value of <i>sinθ</i>.",
-    "No first-order Bragg peak exists because <i>sinθ=λ/(2d)&gt;1</i> has no real angle.",
-    "Use the detector angle in <i>sin(2θ)=λ/(2d)</i>, which always supplies a first-order reflection."
-   ]
+    "Choose grazing incidence to make the path difference arbitrarily large.",
+    "Use second order to reduce the required path difference.",
+    "Compare <span class=\"fl-inline\">\\lambda</span> with the maximum path difference <span class=\"fl-inline\">2d</span> and reject the peak.",
+    "Set <span class=\"fl-inline\">\\theta=90^\\circ</span> for every wavelength above the threshold."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 14,
-   "prompt": "<p>A polycrystalline graphite block is placed in a slow-neutron beam. Which application of Bragg interference explains its wavelength filtering?</p>",
+   "prompt": "<p>In a polycrystalline graphite filter, what accounts for preferential forward transmission of neutrons with <span class=\"fl-inline\">\\lambda&gt;2d_{\\max}</span> in the elastic Bragg model?</p>",
    "choices": [
-    "Graphite transmits only the shortest wavelengths because every longer wavelength automatically finds a higher Bragg order, under the stated preparation and detector settings.",
-    "Microscopic pores mechanically pass neutrons whose physical diameter is smaller than a lattice opening, for this experiment's declared coherent alternatives.",
-    "Broadband nuclear absorption removes all wavelengths uniformly, independent of plane spacing and crystallite orientation, within the approximation named in the question.",
-    "Polycrystalline graphite acts as a long-pass filter: shorter wavelengths that meet Bragg conditions are side-scattered, while <i>λ&gt;2d<sub>max</sub></i> cannot satisfy first order and remains transmitted."
-   ]
+    "Random orientation increases the maximum spacing without limit.",
+    "Every long wavelength has a high-order Bragg reflection into the forward beam.",
+    "The crystallites absorb every neutron below the threshold.",
+    "Many shorter wavelengths can be diffracted out of the beam, while the longer ones exceed every Bragg cutoff."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 14,
-   "prompt": "<p>A report says a Bragg spot proves which particular atom scattered the neutron. Which misconception should be rejected?</p>",
+   "prompt": "<p>A detector records a neutron in a Bragg peak. What information does this event supply about the atom that scattered it?</p>",
    "choices": [
-    "The brightest spot tags the plane with the largest recoil, so its atom can be assigned after the event.",
-    "A reciprocal-lattice peak is independent of the basis and therefore contains no structural information, within the approximation named in the question.",
-    "A Bragg spot is produced by amplitudes from many indistinguishable sites and does not identify one atom or plane as the scatterer.",
-    "The peak survives unchanged even if orthogonal internal records label every candidate scattering site, for the complete recorded event in this run."
-   ]
+    "It selects the first atom along the incoming beam.",
+    "The outgoing angle labels a unique scattering atom.",
+    "The peak reflects coherent contributions from many sites and does not identify an individual atom.",
+    "Its intensity equals an incoherent sum over known scattering atoms."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
