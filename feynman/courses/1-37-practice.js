@@ -9,7 +9,8 @@ Feynman.add('1-37', 'practice', {
     "Electrons follow ordinary classical trajectories with unknown bounces.",
     "Localized events accumulate according to an interference probability distribution.",
     "Every electron is detected at both screen positions simultaneously."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-37', 'practice', {
     "a private picture of an unseen trajectory.",
     "detector brand alone.",
     "the observer's expectation."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-37', 'practice', {
     "the number of slits.",
     "Planck's constant.",
     "event frequency, not event size."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-37', 'practice', {
     "Quantum rules combine localized events with complex amplitudes, unlike either classical model.",
     "Particles and waves have identical classical mathematics.",
     "It predicts every individual click."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-37', 'practice', {
     "only the mean color of the apparatus.",
     "no reproducible information.",
     "exact hidden trajectories in this chapter's rules."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-37', 'practice', {
     "<i>P<sub>12</sub>=P<sub>1</sub>-P<sub>2</sub></i>.",
     "<i>P<sub>12</sub>=P<sub>1</sub>+P<sub>2</sub></i>.",
     "<i>P<sub>12</sub>=|P<sub>1</sub>+P<sub>2</sub>|<sup>2</sup></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -87,7 +93,8 @@ Feynman.add('1-37', 'practice', {
     "<i>N<sub>i</sub>N<sub>tot</sub>Δ x</i>",
     "<i>N<sub>i</sub>/N<sub>tot</sub></i>",
     "<i>N<sub>i</sub>/(N<sub>tot</sub>Δ x)</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -98,7 +105,8 @@ Feynman.add('1-37', 'practice', {
     "<i>N<sup>2</sup></i>",
     "<i>1/N<sup>2</sup></i>",
     "<i>1/√(N)</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -109,7 +117,8 @@ Feynman.add('1-37', 'practice', {
     "every bullet lands at the same <i>x</i>.",
     "bullet arrival times are periodic.",
     "their probability curve cannot be measured."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -120,7 +129,8 @@ Feynman.add('1-37', 'practice', {
     "Bullets interfere quantum mechanically.",
     "Each conditional curve is separately normalized and route frequencies must be included.",
     "Detector bins have no width."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -143,7 +153,8 @@ Feynman.add('1-37', 'practice', {
     "Intensities only",
     "Wavelength squares",
     "Detector probabilities after squaring"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -154,7 +165,8 @@ Feynman.add('1-37', 'practice', {
     "<i>I<sub>1</sub>-I<sub>2</sub></i>",
     "<i>2(I<sub>1</sub>+I<sub>2</sub>)</i>",
     "<i>2√(I<sub>1</sub>I<sub>2</sub>)cosδ</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
@@ -165,7 +177,8 @@ Feynman.add('1-37', 'practice', {
     "<i>4I<sub>0</sub></i>",
     "<i>2I<sub>0</sub></i>",
     "zero"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
@@ -176,7 +189,8 @@ Feynman.add('1-37', 'practice', {
     "twice the incoherent sum.",
     "ideal destructive cancellation at that point.",
     "an undefined result."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -199,7 +213,8 @@ Feynman.add('1-37', 'practice', {
     "<i>1/2</i>",
     "<i>2</i>",
     "<i>0</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -210,7 +225,8 @@ Feynman.add('1-37', 'practice', {
     "<i>2π</i>",
     "<i>π</i>",
     "<i>4π</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -221,7 +237,8 @@ Feynman.add('1-37', 'practice', {
     "zero.",
     "maximal negative.",
     "equal to <i>I<sub>1</sub>I<sub>2</sub></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -232,7 +249,8 @@ Feynman.add('1-37', 'practice', {
     "it is redistributed to other positions.",
     "detectors create negative events.",
     "normalization is optional."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -243,7 +261,8 @@ Feynman.add('1-37', 'practice', {
     "a continuous charge fluid.",
     "increasing electron mass at low rate.",
     "classical wave-height detection."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
@@ -254,7 +273,8 @@ Feynman.add('1-37', 'practice', {
     "prevents any statistical distribution.",
     "makes each electron divide into two screen charges.",
     "can still build an interference histogram."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
@@ -277,7 +297,8 @@ Feynman.add('1-37', 'practice', {
     "<i>dL/λ</i>",
     "<i>λ d/L</i>",
     "<i>λ L/d</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -300,7 +321,8 @@ Feynman.add('1-37', 'practice', {
     "<i>φ<sub>1</sub><sup>2</sup>+φ<sub>2</sub> <sup>2</sup></i> without absolute values.",
     "<i>|φ<sub>1</sub>+φ<sub>2</sub>|<sup>2</sup></i>.",
     "<i>|φ<sub>1</sub>|+|φ<sub>2</sub>|</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-28",
@@ -311,7 +333,8 @@ Feynman.add('1-37', 'practice', {
     "<i>0.18</i>",
     "<i>0.6</i>",
     "<i>0.09</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-29",
@@ -322,7 +345,8 @@ Feynman.add('1-37', 'practice', {
     "Absolute squares discard relative phase information.",
     "Probabilities are never normalized.",
     "Complex numbers cannot be added."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
@@ -345,7 +369,8 @@ Feynman.add('1-37', 'practice', {
     "changes Planck's constant.",
     "creates a distinguishable physical record correlated with the path.",
     "forces both slits closed."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-32",
@@ -356,7 +381,8 @@ Feynman.add('1-37', 'practice', {
     "Yes; consciousness creates every quantum event.",
     "Yes; otherwise photon momentum is zero.",
     "No, because path records always strengthen interference."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-33",
@@ -367,7 +393,8 @@ Feynman.add('1-37', 'practice', {
     "momentum of every photon.",
     "slit separation.",
     "the fraction of electrons that scatter a photon."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-34",
@@ -402,7 +429,8 @@ Feynman.add('1-37', 'practice', {
     "<i>1/2</i> always.",
     "one, permitting full coherence in the ideal symmetric case.",
     "infinite."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-37",
@@ -413,7 +441,8 @@ Feynman.add('1-37', 'practice', {
     "zero and no direct path cross term when the marker is ignored.",
     "two and doubled probability.",
     "<i>i</i> and negative counts."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-38",
@@ -436,7 +465,8 @@ Feynman.add('1-37', 'practice', {
     "reverses photon scattering.",
     "does not undo the physical environmental correlations.",
     "makes both path amplitudes zero."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-40",
@@ -447,7 +477,8 @@ Feynman.add('1-37', 'practice', {
     "add detector labels after measurement only.",
     "multiply ordinary probabilities.",
     "select the largest probability and discard the rest."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-41",
@@ -458,7 +489,8 @@ Feynman.add('1-37', 'practice', {
     "interfere every record regardless of orthogonality.",
     "square the sum of probabilities.",
     "add the corresponding probabilities."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-42",
@@ -469,7 +501,8 @@ Feynman.add('1-37', 'practice', {
     "<i>1/3</i>",
     "<i>1/2</i>",
     "<i>1/4</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-43",
@@ -480,7 +513,8 @@ Feynman.add('1-37', 'practice', {
     "It rules out a simple context-independent mixture of preassigned paths and landing points.",
     "It proves electrons have no charge.",
     "It determines which interpretation must be used."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
@@ -491,7 +525,8 @@ Feynman.add('1-37', 'practice', {
     "the numerical value of <i>h</i>.",
     "the electron's elementary charge.",
     "whether probabilities need normalization."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
@@ -502,7 +537,8 @@ Feynman.add('1-37', 'practice', {
     "all apparatus is massless.",
     "relevant initial and final conditions are specified without uncontrolled influences.",
     "no probability is used."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
@@ -513,7 +549,8 @@ Feynman.add('1-37', 'practice', {
     "<i>Δ x/Δ p<sub>x</sub>≥</i>ℏ<i>/2</i>",
     "<i>Δ xΔ p<sub>x</sub>=0</i>",
     "<i>Δ xΔ p<sub>x</sub>≥</i>ℏ<i>/2</i>"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-47",
@@ -560,127 +597,148 @@ Feynman.add('1-37', 'practice', {
     "Bullets have no de Broglie wavelength.",
     "Their detector clicks are too bright.",
     "Their wavelengths are tiny, fringes are extremely fine, and environmental decoherence and coarse resolution suppress observation."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",
    "page": 14,
    "title": "Classical bullets",
-   "prompt": "<p>Routes 1 and 2 occur with probabilities <i>0.60</i> and <i>0.40</i>. At a detector bin, <i>p(x|1)=0.08</i> and <i>p(x|2)=0.03</i>.</p><p><b>(a) (3 points)</b> Derive the law of total probability for the bin.</p><p><b>(b) (3 points)</b> Calculate the bin probability.</p><p><b>(c) (3 points)</b> Explain whole-event detection and why source rate does not change bullet size.</p><p><b>(d) (3 points)</b> State assumptions required for identifying this with the both-open distribution.</p>"
+   "prompt": "<p>Routes 1 and 2 occur with probabilities <i>0.60</i> and <i>0.40</i>. At a detector bin, <i>p(x|1)=0.08</i> and <i>p(x|2)=0.03</i>.</p><p><b>(a) (3 points)</b> Derive the law of total probability for the bin.</p><p><b>(b) (3 points)</b> Calculate the bin probability.</p><p><b>(c) (3 points)</b> Explain whole-event detection and why source rate does not change bullet size.</p><p><b>(d) (3 points)</b> State assumptions required for identifying this with the both-open distribution.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Counts and probability density",
-   "prompt": "<p>A run records <i>5000</i> events in bins of width <i>0.20 mm</i>; one bin contains <i>125</i>.</p><p><b>(a) (3 points)</b> Calculate probability mass in that bin.</p><p><b>(b) (3 points)</b> Calculate density in <i>mm<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Estimate Poisson count and relative uncertainties.</p><p><b>(d) (3 points)</b> Explain how to test whether a fringe modulation exceeds noise.</p>"
+   "prompt": "<p>A run records <i>5000</i> events in bins of width <i>0.20 mm</i>; one bin contains <i>125</i>.</p><p><b>(a) (3 points)</b> Calculate probability mass in that bin.</p><p><b>(b) (3 points)</b> Calculate density in <i>mm<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Estimate Poisson count and relative uncertainties.</p><p><b>(d) (3 points)</b> Explain how to test whether a fringe modulation exceeds noise.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Classical wave interference",
-   "prompt": "<p>Two coherent waves have <i>I<sub>1</sub>=9</i> and <i>I<sub>2</sub>=4</i>.</p><p><b>(a) (3 points)</b> Derive the phase-dependent total intensity.</p><p><b>(b) (3 points)</b> Find maximum and minimum intensities.</p><p><b>(c) (3 points)</b> Calculate visibility.</p><p><b>(d) (3 points)</b> Explain energy conservation across the full screen.</p>"
+   "prompt": "<p>Two coherent waves have <i>I<sub>1</sub>=9</i> and <i>I<sub>2</sub>=4</i>.</p><p><b>(a) (3 points)</b> Derive the phase-dependent total intensity.</p><p><b>(b) (3 points)</b> Find maximum and minimum intensities.</p><p><b>(c) (3 points)</b> Calculate visibility.</p><p><b>(d) (3 points)</b> Explain energy conservation across the full screen.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Electron wavelength and fringes",
-   "prompt": "<p>Electrons accelerated from rest through <span class=\"fl-inline\">150\\,\\mathrm V</span> in the nonrelativistic regime encounter slits separated by <span class=\"fl-inline\">1.00\\,\\mu\\mathrm m</span>, with a screen <i>1.00 m</i> away.</p><p><b>(a) (3 points)</b> Derive <i>p=√(2m<sub>e</sub> eV)</i> and <i>λ=h/p</i>.</p><p><b>(b) (3 points)</b> Calculate the wavelength.</p><p><b>(c) (3 points)</b> Calculate paraxial fringe spacing.</p><p><b>(d) (3 points)</b> State coherence, detector, and approximation requirements.</p>"
+   "prompt": "<p>Electrons accelerated from rest through <span class=\"fl-inline\">150\\,\\mathrm V</span> in the nonrelativistic regime encounter slits separated by <span class=\"fl-inline\">1.00\\,\\mu\\mathrm m</span>, with a screen <i>1.00 m</i> away.</p><p><b>(a) (3 points)</b> Derive <i>p=√(2m<sub>e</sub> eV)</i> and <i>λ=h/p</i>.</p><p><b>(b) (3 points)</b> Calculate the wavelength.</p><p><b>(c) (3 points)</b> Calculate paraxial fringe spacing.</p><p><b>(d) (3 points)</b> State coherence, detector, and approximation requirements.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Probability amplitudes",
-   "prompt": "<p>At one bin, <i>φ<sub>1</sub>=0.30</i> and <i>φ<sub>2</sub>=0.40e<sup>iπ/3</sup></i>.</p><p><b>(a) (3 points)</b> Calculate separate path probabilities.</p><p><b>(b) (3 points)</b> Calculate coherent combined probability weight.</p><p><b>(c) (3 points)</b> Calculate the incoherent sum and compare.</p><p><b>(d) (3 points)</b> Explain what information was lost by retaining only the separate probabilities.</p>"
+   "prompt": "<p>At one bin, <i>φ<sub>1</sub>=0.30</i> and <i>φ<sub>2</sub>=0.40e<sup>iπ/3</sup></i>.</p><p><b>(a) (3 points)</b> Calculate separate path probabilities.</p><p><b>(b) (3 points)</b> Calculate coherent combined probability weight.</p><p><b>(c) (3 points)</b> Calculate the incoherent sum and compare.</p><p><b>(d) (3 points)</b> Explain what information was lost by retaining only the separate probabilities.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "A dark fringe",
-   "prompt": "<p>At a detector point, <i>φ<sub>1</sub>=ae<sup>iθ</sup></i> and <i>φ<sub>2</sub>=-ae<sup>iθ</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the both-open probability.</p><p><b>(b) (3 points)</b> Calculate each one-open probability and their incoherent sum.</p><p><b>(c) (3 points)</b> Explain why closing one slit increases counts there.</p><p><b>(d) (3 points)</b> Explain why total normalization is not violated.</p>"
+   "prompt": "<p>At a detector point, <i>φ<sub>1</sub>=ae<sup>iθ</sup></i> and <i>φ<sub>2</sub>=-ae<sup>iθ</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the both-open probability.</p><p><b>(b) (3 points)</b> Calculate each one-open probability and their incoherent sum.</p><p><b>(c) (3 points)</b> Explain why closing one slit increases counts there.</p><p><b>(d) (3 points)</b> Explain why total normalization is not violated.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Unequal-path visibility",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <i>P<sub>max</sub></i> and <i>P<sub>min</sub></i> from path probabilities <i>P<sub>1</sub>,P<sub>2</sub></i>.</p><p><b>(b) (3 points)</b> Derive ideal visibility.</p><p><b>(c) (3 points)</b> Evaluate visibility for <i>P<sub>1</sub>=0.81</i>, <i>P<sub>2</sub>=0.09</i>.</p><p><b>(d) (3 points)</b> Explain how incoherent background and phase drift change the result.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive <i>P<sub>max</sub></i> and <i>P<sub>min</sub></i> from path probabilities <i>P<sub>1</sub>,P<sub>2</sub></i>.</p><p><b>(b) (3 points)</b> Derive ideal visibility.</p><p><b>(c) (3 points)</b> Evaluate visibility for <i>P<sub>1</sub>=0.81</i>, <i>P<sub>2</sub>=0.09</i>.</p><p><b>(d) (3 points)</b> Explain how incoherent background and phase drift change the result.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "One electron at a time",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why isolated clicks do not reveal the probability curve.</p><p><b>(b) (3 points)</b> Explain why low flux can still produce interference.</p><p><b>(c) (3 points)</b> Propose a data-acquisition and normalization procedure.</p><p><b>(d) (3 points)</b> List controls distinguishing interference from detector artifacts.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why isolated clicks do not reveal the probability curve.</p><p><b>(b) (3 points)</b> Explain why low flux can still produce interference.</p><p><b>(c) (3 points)</b> Propose a data-acquisition and normalization procedure.</p><p><b>(d) (3 points)</b> List controls distinguishing interference from detector artifacts.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Which-path photons",
-   "prompt": "<p><b>(a) (3 points)</b> Describe a photon-scattering path detector near two slits.</p><p><b>(b) (3 points)</b> Explain why the path-tagged electron distribution adds probabilities.</p><p><b>(c) (3 points)</b> Explain why no conscious observer is required.</p><p><b>(d) (3 points)</b> Identify recoil, entanglement, and record distinguishability as related but nonidentical descriptions.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Describe a photon-scattering path detector near two slits.</p><p><b>(b) (3 points)</b> Explain why the path-tagged electron distribution adds probabilities.</p><p><b>(c) (3 points)</b> Explain why no conscious observer is required.</p><p><b>(d) (3 points)</b> Identify recoil, entanglement, and record distinguishability as related but nonidentical descriptions.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Dimming the path light",
-   "prompt": "<p>At fixed wavelength, <i>70%</i> of electrons scatter a resolving photon and <i>30%</i> remain untagged.</p><p><b>(a) (3 points)</b> Explain what dimming changes and what it does not.</p><p><b>(b) (3 points)</b> Write the unconditioned mixture <span class=\"fl-inline\">P(x)</span>.</p><p><b>(c) (3 points)</b> Estimate maximum visibility if components have comparable mean levels.</p><p><b>(d) (3 points)</b> Explain what is seen after postselecting tagged and untagged subsets.</p>"
+   "prompt": "<p>At fixed wavelength, <i>70%</i> of electrons scatter a resolving photon and <i>30%</i> remain untagged.</p><p><b>(a) (3 points)</b> Explain what dimming changes and what it does not.</p><p><b>(b) (3 points)</b> Write the unconditioned mixture <span class=\"fl-inline\">P(x)</span>.</p><p><b>(c) (3 points)</b> Estimate maximum visibility if components have comparable mean levels.</p><p><b>(d) (3 points)</b> Explain what is seen after postselecting tagged and untagged subsets.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Changing photon wavelength",
-   "prompt": "<p><b>(a) (3 points)</b> Derive photon energy and momentum versus wavelength.</p><p><b>(b) (3 points)</b> Explain how longer wavelength changes recoil.</p><p><b>(c) (3 points)</b> Use diffraction to explain loss of slit resolution.</p><p><b>(d) (3 points)</b> State the complementarity lesson without reducing it only to a classical kick.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive photon energy and momentum versus wavelength.</p><p><b>(b) (3 points)</b> Explain how longer wavelength changes recoil.</p><p><b>(c) (3 points)</b> Use diffraction to explain loss of slit resolution.</p><p><b>(d) (3 points)</b> State the complementarity lesson without reducing it only to a classical kick.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Marker-state overlap",
-   "prompt": "<p>The combined electron-marker state is</p><span class=\"fl-display\">|\\Psi\\rangle=\\phi_1|1\\rangle|D_1\\rangle+\\phi_2|2\\rangle|D_2\\rangle</span><p><b>(a) (3 points)</b> Explain each factor and the role of entanglement.</p><p><b>(b) (3 points)</b> Show qualitatively how the cross term contains the complex overlap <i>γ</i> of marker states <i>D<sub>1</sub>,D<sub>2</sub></i>.</p><p><b>(c) (3 points)</b> Compare overlaps <i>1</i>, <i>0.60</i>, and <i>0</i>.</p><p><b>(d) (3 points)</b> Explain why ordinary deletion of a macroscopic record does not restore coherence.</p>"
+   "prompt": "<p>The combined electron-marker state is</p><span class=\"fl-display\">|\\Psi\\rangle=\\phi_1|1\\rangle|D_1\\rangle+\\phi_2|2\\rangle|D_2\\rangle</span><p><b>(a) (3 points)</b> Explain each factor and the role of entanglement.</p><p><b>(b) (3 points)</b> Show qualitatively how the cross term contains the complex overlap <i>γ</i> of marker states <i>D<sub>1</sub>,D<sub>2</sub></i>.</p><p><b>(c) (3 points)</b> Compare overlaps <i>1</i>, <i>0.60</i>, and <i>0</i>.</p><p><b>(d) (3 points)</b> Explain why ordinary deletion of a macroscopic record does not restore coherence.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Three operational principles",
-   "prompt": "<p><b>(a) (3 points)</b> State the Born rule.</p><p><b>(b) (3 points)</b> State the rule for indistinguishable alternatives.</p><p><b>(c) (3 points)</b> State the rule for distinguishable recorded alternatives.</p><p><b>(d) (3 points)</b> Apply all three to a two-slit detector event with and without a path marker.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> State the Born rule.</p><p><b>(b) (3 points)</b> State the rule for indistinguishable alternatives.</p><p><b>(c) (3 points)</b> State the rule for distinguishable recorded alternatives.</p><p><b>(d) (3 points)</b> Apply all three to a two-slit detector event with and without a path marker.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-14",
    "page": 16,
    "title": "Normalization and conditioning",
-   "prompt": "<p>Three mutually exclusive detector outcomes have raw amplitudes <i>1</i>, <i>i</i>, and <i>1+i</i>.</p><p><b>(a) (3 points)</b> Calculate raw weights.</p><p><b>(b) (3 points)</b> Normalize the outcome probabilities.</p><p><b>(c) (3 points)</b> Explain why amplitudes are not added across these final detector labels.</p><p><b>(d) (3 points)</b> State the total-probability relation for an ignored marker result <i>m</i>.</p>"
+   "prompt": "<p>Three mutually exclusive detector outcomes have raw amplitudes <i>1</i>, <i>i</i>, and <i>1+i</i>.</p><p><b>(a) (3 points)</b> Calculate raw weights.</p><p><b>(b) (3 points)</b> Normalize the outcome probabilities.</p><p><b>(c) (3 points)</b> Explain why amplitudes are not added across these final detector labels.</p><p><b>(d) (3 points)</b> State the total-probability relation for an ignored marker result <i>m</i>.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "What the experiment rules out",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the prediction of a context-independent preassigned path mixture.</p><p><b>(b) (3 points)</b> Compare it with the observed two-slit interference distribution.</p><p><b>(c) (3 points)</b> State the limited model therefore rejected.</p><p><b>(d) (3 points)</b> Explain why the result does not alone select one interpretation or establish every no-go theorem.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive the prediction of a context-independent preassigned path mixture.</p><p><b>(b) (3 points)</b> Compare it with the observed two-slit interference distribution.</p><p><b>(c) (3 points)</b> State the limited model therefore rejected.</p><p><b>(d) (3 points)</b> Explain why the result does not alone select one interpretation or establish every no-go theorem.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Numerical uncertainty",
-   "prompt": "<p>An electron state has <i>Δ x=0.20 nm</i>.</p><p><b>(a) (3 points)</b> Calculate the minimum <i>Δ p<sub>x</sub></i>.</p><p><b>(b) (3 points)</b> Compare it with momentum <i>m<sub>e</sub>v</i> at <i>v=1.0×10<sup>6</sup> m s<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Explain what the standard deviations mean operationally.</p><p><b>(d) (3 points)</b> State why the relation is not merely instrument carelessness.</p>"
+   "prompt": "<p>An electron state has <i>Δ x=0.20 nm</i>.</p><p><b>(a) (3 points)</b> Calculate the minimum <i>Δ p<sub>x</sub></i>.</p><p><b>(b) (3 points)</b> Compare it with momentum <i>m<sub>e</sub>v</i> at <i>v=1.0×10<sup>6</sup> m s<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Explain what the standard deviations mean operationally.</p><p><b>(d) (3 points)</b> State why the relation is not merely instrument carelessness.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Aperture localization",
-   "prompt": "<p>A beam passes through a slit of characteristic width <i>a</i>.</p><p><b>(a) (3 points)</b> Explain why localization scale is of order <i>a</i>.</p><p><b>(b) (3 points)</b> Use uncertainty to estimate transverse momentum spread.</p><p><b>(c) (3 points)</b> Relate this to diffraction angle for longitudinal momentum <i>p</i>.</p><p><b>(d) (3 points)</b> Explain the role of order-one constants and width definitions.</p>"
+   "prompt": "<p>A beam passes through a slit of characteristic width <i>a</i>.</p><p><b>(a) (3 points)</b> Explain why localization scale is of order <i>a</i>.</p><p><b>(b) (3 points)</b> Use uncertainty to estimate transverse momentum spread.</p><p><b>(c) (3 points)</b> Relate this to diffraction angle for longitudinal momentum <i>p</i>.</p><p><b>(d) (3 points)</b> Explain the role of order-one constants and width definitions.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Movable slit plate",
-   "prompt": "<p>Path discrimination requires plate momentum spread no larger than <i>5.0×10<sup>−29</sup> kg m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the plate's minimum position uncertainty.</p><p><b>(b) (3 points)</b> Explain how recoil could reveal the path.</p><p><b>(c) (3 points)</b> Explain how plate-position uncertainty shifts or randomizes fringes.</p><p><b>(d) (3 points)</b> Explain the opposite clamped-plate limit.</p>"
+   "prompt": "<p>Path discrimination requires plate momentum spread no larger than <i>5.0×10<sup>−29</sup> kg m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the plate's minimum position uncertainty.</p><p><b>(b) (3 points)</b> Explain how recoil could reveal the path.</p><p><b>(c) (3 points)</b> Explain how plate-position uncertainty shifts or randomizes fringes.</p><p><b>(d) (3 points)</b> Explain the opposite clamped-plate limit.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Macroscopic classical limit",
-   "prompt": "<p>A <i>1.0 g</i> object moves at <i>1.0 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate its de Broglie wavelength.</p><p><b>(b) (3 points)</b> Explain detector coarse graining.</p><p><b>(c) (3 points)</b> Explain environmental decoherence.</p><p><b>(d) (3 points)</b> State why the result is an effective classical limit, not failure of quantum theory.</p>"
+   "prompt": "<p>A <i>1.0 g</i> object moves at <i>1.0 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate its de Broglie wavelength.</p><p><b>(b) (3 points)</b> Explain detector coarse graining.</p><p><b>(c) (3 points)</b> Explain environmental decoherence.</p><p><b>(d) (3 points)</b> State why the result is an effective classical limit, not failure of quantum theory.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Integrated experimental analysis",
-   "prompt": "<p>Design a real two-path interference study using electrons, photons, neutrons, atoms, or molecules.</p><p><b>(a) (3 points)</b> Specify preparation, paths, phase control, and detector.</p><p><b>(b) (3 points)</b> Define complete events and predict coherent and path-marked distributions.</p><p><b>(c) (3 points)</b> Specify statistical analysis, visibility, normalization, and uncertainty checks.</p><p><b>(d) (3 points)</b> Identify decoherence sources, safety controls, model limits, and falsification criteria.</p>"
+   "prompt": "<p>Design a real two-path interference study using electrons, photons, neutrons, atoms, or molecules.</p><p><b>(a) (3 points)</b> Specify preparation, paths, phase control, and detector.</p><p><b>(b) (3 points)</b> Define complete events and predict coherent and path-marked distributions.</p><p><b>(c) (3 points)</b> Specify statistical analysis, visibility, normalization, and uncertainty checks.</p><p><b>(d) (3 points)</b> Identify decoherence sources, safety controls, model limits, and falsification criteria.</p>",
+   "section": "7"
   }
  ],
  "reference": "<p><span class=\"fl-inline\">h=6.626\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">\\hbar=1.055\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">m_e=9.11\\times10^{-31}\\,\\mathrm{kg}</span></p><p><span class=\"fl-inline\">1\\,\\mathrm{eV}=1.602\\times10^{-19}\\,\\mathrm J</span></p>"
