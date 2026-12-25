@@ -102,42 +102,82 @@ Feynman.add('1-39', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Energy conservation and the equation of state integrate to the stated power law. The decisive check is: isothermal and adiabatic compression have different curves.</p>"
+  "why": "<p>For fixed composition and constant heat capacities, <span class=\"fl-inline\">dU=d(PV)/(\\gamma-1)</span>. Substitute the reversible adiabatic work relation <span class=\"fl-inline\">dU=-P\\,dV</span> and expand the product.</p><span class=\"fl-display\">V\\,dP+\\gamma P\\,dV=0,</span><span class=\"fl-display\">\\frac{dP}{P}=-\\gamma\\frac{dV}{V}.</span><p>Integration gives <span class=\"fl-inline\">PV^\\gamma=\\mathrm{constant}</span>.</p>",
+  "other": {
+   "A": "<p>At fixed amount <span class=\"fl-inline\">PV</span> tracks absolute temperature, which changes during adiabatic compression.</p>",
+   "B": "<p>A fixed ratio <span class=\"fl-inline\">P/V</span> would make pressure decrease as the gas is compressed.</p>",
+   "D": "<p>Positive pressure and volume give a positive product for any finite real exponent.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 9,
-  "why": "<p>From <i>P<sub>2</sub>/P<sub>1</sub>=(V<sub>1</sub>/V<sub>2</sub>)<sup>γ</sup></i>, use <i>γ=5/3</i>. The decisive check is: invert the volume ratio correctly.</p>"
+  "why": "<p>Along a reversible adiabat, <span class=\"fl-inline\">P_2V_2^\\gamma=P_1V_1^\\gamma</span>. Use the initial volume divided by the final one in the pressure ratio.</p><span class=\"fl-display\">\\frac{P_2}{P_1}=\\left(\\frac{V_1}{V_2}\\right)^{5/3}</span><span class=\"fl-display\">=2^{5/3}\\simeq3.17.</span><p>The pressure more than doubles because the gas also warms.</p>",
+  "other": {
+   "A": "<p>A factor of two would apply at constant temperature.</p>",
+   "C": "<p>The reduction in volume increases the momentum flux at the walls.</p>",
+   "D": "<p>The reciprocal exponent converts a pressure ratio back to a volume ratio. Here the volume ratio is given.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The result follows from normal momentum transfer plus an angular average. The decisive check is: use momentum appropriate to the particle regime.</p>"
+  "why": "<p>In a dilute gas the pressure on a wall normal to <span class=\"fl-inline\">x</span> is <span class=\"fl-inline\">P=(N/V)\\langle p_xv_x\\rangle</span>. Isotropy gives equal averages for the three axes. Their sum is <span class=\"fl-inline\">\\langle\\mathbf p\\cdot\\mathbf v\\rangle</span>, which yields</p><span class=\"fl-display\">PV=\\frac{N}{3}\\langle\\mathbf p\\cdot\\mathbf v\\rangle.</span><p>This reasoning also works when momentum is relativistic.</p>",
+  "other": {
+   "B": "<p>A momentum alone has the wrong dimensions. Velocity supplies both the crossing rate and the missing factor of speed.</p>",
+   "C": "<p>A single wall measures one of the three equal terms that sum to the dot product.</p>",
+   "D": "<p>Rest energy can be large even when the gas pressure is small. A photon gas also has pressure despite zero rest mass per photon.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Momentum and velocity are parallel, with <i>pc=E</i>. The decisive check is: keep the factor of light speed consistent.</p>"
+  "why": "<p>For a photon in vacuum the momentum points along the propagation direction and has magnitude <span class=\"fl-inline\">E/c</span>. Taking the scalar product with its velocity gives</p><span class=\"fl-display\">\\mathbf p\\cdot\\mathbf v=\\frac Ec\\,c\\cos0=E.</span>",
+  "other": {
+   "B": "<p>The electric and magnetic fields are transverse. Photon momentum and propagation are parallel.</p>",
+   "C": "<p>This gives momentum magnitude before the factor of speed is included.</p>",
+   "D": "<p>Using <span class=\"fl-inline\">Ec</span> would count the speed without first converting energy to momentum.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Angular averaging of the normal momentum flux gives one third of energy density. The decisive check is: do not use a directed-beam formula for isotropic radiation.</p>"
+  "why": "<p>For isotropic radiation each direction contributes to pressure with a factor <span class=\"fl-inline\">\\cos^2\\theta</span> relative to normal incidence. One cosine comes from the crossing rate and one from normal momentum.</p><span class=\"fl-display\">\\langle\\cos^2\\theta\\rangle=\\frac12\\int_{-1}^1\\mu^2\\,d\\mu=\\frac13.</span><p>Thus <span class=\"fl-inline\">P=u/3</span> for radiation energy density <span class=\"fl-inline\">u</span>.</p>",
+  "other": {
+   "B": "<p>This would apply to the longitudinal momentum flux of a single beam traveling normally to the wall.</p>",
+   "C": "<p>Multiplication by three reverses the angular average. The given energy density already includes every direction.</p>",
+   "D": "<p>Opposite beams cancel the net energy current while their contributions to normal pressure add.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Since <i>PV=U/3=(γ-1)U</i>, <i>γ=4/3</i>. The decisive check is: distinguish gamma from gamma minus one.</p>"
+  "why": "<p>A photon gas has <span class=\"fl-inline\">U=3PV</span>. For a reversible compression without heat transfer, <span class=\"fl-inline\">dU=-P\\,dV</span>. Combining the two gives</p><span class=\"fl-display\">3V\\,dP+4P\\,dV=0.</span><p>The coefficient in <span class=\"fl-inline\">d\\ln P=-(4/3)d\\ln V</span> gives the adiabatic exponent <span class=\"fl-inline\">\\gamma=4/3</span>.</p>",
+  "other": {
+   "A": "<p>The nonrelativistic monatomic value follows from <span class=\"fl-inline\">U=3PV/2</span>.</p>",
+   "B": "<p>This is the ideal value for a rigid diatomic gas with rotations active and vibrations frozen.</p>",
+   "D": "<p>The ratio <span class=\"fl-inline\">PV/U=1/3</span> gives <span class=\"fl-inline\">\\gamma-1</span>. The pressure exponent is one larger.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Insert the radiation adiabatic exponent into the general power law. The decisive check is: radiation and monatomic matter store energy differently.</p>"
+  "why": "<p>In the radiation cavity <span class=\"fl-inline\">P=u/3</span>. The work done on compression increases the radiation energy <span class=\"fl-inline\">U=uV</span>, giving <span class=\"fl-inline\">V\\,du=-(4/3)u\\,dV</span>. Integrating yields <span class=\"fl-inline\">uV^{4/3}=\\mathrm{constant}</span> and therefore the same volume exponent for <span class=\"fl-inline\">P</span>.</p>",
+  "other": {
+   "A": "<p>That exponent describes monatomic matter with quadratic kinetic energy, while each photon has energy <span class=\"fl-inline\">pc</span>.</p>",
+   "B": "<p>Under compression the photon energy density and pressure increase as volume decreases.</p>",
+   "C": "<p>Radiation in a finite cavity with positive energy has positive pressure.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 12,
-  "why": "<p>A directed flux and an isotropic equilibrium field have different averages of normal momentum. The decisive check is: state radiation geometry before choosing a pressure formula.</p>"
+  "why": "<p>A normal beam with energy density <span class=\"fl-inline\">u_{\\rm beam}</span> carries energy flux <span class=\"fl-inline\">I=cu_{\\rm beam}</span>. Complete absorption transfers momentum flux <span class=\"fl-inline\">I/c=u_{\\rm beam}</span>. In an isotropic cavity the angular average of the two normal projection factors is <span class=\"fl-inline\">1/3</span>, giving <span class=\"fl-inline\">P=u/3</span>.</p>",
+  "other": {
+   "A": "<p>Photons have zero rest mass in both geometries.</p>",
+   "B": "<p>The speed <span class=\"fl-inline\">c</span> is common to all the directions in vacuum. Its projection onto the normal varies.</p>",
+   "C": "<p>Beam absorption transfers energy to the wall, and the lost beam momentum supplies the force. Both conservation laws hold.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",

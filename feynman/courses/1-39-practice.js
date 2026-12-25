@@ -125,33 +125,36 @@ Feynman.add('1-39', 'practice', {
    "page": 7,
    "prompt": "<p>Which law describes a reversible adiabatic ideal-gas path with constant <i>γ</i>?</p>",
    "choices": [
-    "<i>PV=constant</i> for every adiabatic path",
-    "<i>P/V=constant</i>",
-    "<i>PV<sup>γ</sup>=constant</i>",
-    "<i>P<sup>γ</sup> V=0</i>"
-   ]
+    "<span class=\"fl-inline\">PV=\\mathrm{constant}</span> for every adiabatic path",
+    "<span class=\"fl-inline\">P/V=\\mathrm{constant}</span>",
+    "<span class=\"fl-inline\">PV^\\gamma=\\mathrm{constant}</span>",
+    "<span class=\"fl-inline\">P^\\gamma V=0</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>Compressing a monatomic ideal gas adiabatically to half its volume changes pressure by a factor</p>",
+   "prompt": "<p>A classical monatomic ideal gas is compressed reversibly and adiabatically to half its initial volume. By what factor does the pressure change?</p>",
    "choices": [
-    "<i>2</i>",
-    "<i>2<sup>5/3</sup></i>",
-    "<i>1/2</i>",
-    "<i>2<sup>3/5</sup></i>"
-   ]
+    "<span class=\"fl-inline\">2</span>",
+    "<span class=\"fl-inline\">2^{5/3}</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">2^{3/5}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>The more general isotropic-particle pressure relation is</p>",
+   "prompt": "<p>Which kinetic pressure relation applies to <span class=\"fl-inline\">N</span> freely moving particles in an isotropic gas, including relativistic particles?</p>",
    "choices": [
-    "<i>PV=Nmean(</i><b><i>p</i></b> <i>·</i> <b><i>v</i></b><i>)/3</i>",
-    "<i>PV=Nmean(p)</i> with no velocity",
-    "<i>PV=3Nmean(</i><b><i>p</i></b> <i>·</i> <b><i>v</i></b><i>)</i>",
-    "<i>PV=Nmc<sup>2</sup></i> for every gas"
-   ]
+    "<span class=\"fl-inline\">PV=N\\langle\\mathbf p\\cdot\\mathbf v\\rangle/3</span>",
+    "<span class=\"fl-inline\">PV=N\\langle p\\rangle</span>",
+    "<span class=\"fl-inline\">PV=3N\\langle\\mathbf p\\cdot\\mathbf v\\rangle</span>",
+    "<span class=\"fl-inline\">PV=Nmc^2</span> for every gas"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -162,7 +165,8 @@ Feynman.add('1-39', 'practice', {
     "Zero",
     "<i>E/c</i>",
     "<i>Ec</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
@@ -173,29 +177,32 @@ Feynman.add('1-39', 'practice', {
     "<i>P=u</i>",
     "<i>P=3u</i>",
     "<i>P=0</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 8,
    "prompt": "<p>The adiabatic exponent of an equilibrated photon gas is</p>",
    "choices": [
-    "<i>5/3</i>",
-    "<i>7/5</i>",
-    "<i>4/3</i>",
-    "<i>1/3</i>"
-   ]
+    "<span class=\"fl-inline\">5/3</span>",
+    "<span class=\"fl-inline\">7/5</span>",
+    "<span class=\"fl-inline\">4/3</span>",
+    "<span class=\"fl-inline\">1/3</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which relation holds for adiabatic compression of a photon gas?</p>",
+   "prompt": "<p>Which relation applies to a reversible adiabatic compression of an equilibrium photon gas?</p>",
    "choices": [
-    "<i>PV<sup>5/3</sup>=constant</i>",
-    "<i>P/V=constant</i>",
-    "<i>PU=0</i>",
-    "<i>PV<sup>4/3</sup>=constant</i>"
-   ]
+    "<span class=\"fl-inline\">PV^{5/3}=\\mathrm{constant}</span>",
+    "<span class=\"fl-inline\">P/V=\\mathrm{constant}</span>",
+    "<span class=\"fl-inline\">PU=0</span>",
+    "<span class=\"fl-inline\">PV^{4/3}=\\mathrm{constant}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -206,7 +213,8 @@ Feynman.add('1-39', 'practice', {
     "The speed of light differs by direction.",
     "Energy conservation fails for the beam.",
     "Their angular distributions differ."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
