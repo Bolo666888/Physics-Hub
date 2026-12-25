@@ -459,12 +459,12 @@ Feynman.add('1-25', 'practice', {
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>A sinusoidal current has peak amplitude <i>I<sub>0</sub></i> through resistance <i>R</i>. Its average heating power is</p>",
+   "prompt": "<p>A sinusoidal current has peak amplitude <span class=\"fl-inline\">I_0</span> through resistance <span class=\"fl-inline\">R</span>. What is its average heating power?</p>",
    "choices": [
-    "<i>I<sub>0</sub>R</i>.",
-    "<i>I<sub>0</sub><sup>2</sup>R</i>.",
-    "<i>I<sub>0</sub><sup>2</sup>/(2R)</i>.",
-    "<i>I<sub>0</sub><sup>2</sup>R/2</i>."
+    "<span class=\"fl-inline\">I_0R</span>",
+    "<span class=\"fl-inline\">I_0^2R</span>",
+    "<span class=\"fl-inline\">I_0^2/(2R)</span>",
+    "<span class=\"fl-inline\">I_0^2R/2</span>"
    ],
    "section": "4"
   },

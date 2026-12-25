@@ -2,7 +2,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Writing <i>Â=|Â|e<sup>iθ</sup></i> gives <i>A=|Â|cos(ω t+θ)</i>, so <i>mean(A<sup>2</sup>)=|Â|<sup>2</sup>mean(cos<sup>2</sup>)=|Â|<sup>2</sup>/2</i>.</p><p>Equivalently, <i>A<sub>rms</sub>=|Â|/√(2)</i>. The hat denotes a complex peak phasor here, not an rms phasor.</p>",
+  "why": "<p>Write the peak phasor as <span class=\"fl-inline\">\\hat A=|\\hat A|e^{i\\theta}</span>. The physical signal is <span class=\"fl-inline\">|\\hat A|\\cos(\\omega t+\\theta)</span>. Square the real signal first,</p><span class=\"fl-display\">A(t)^2=\\tfrac12|\\hat A|^2[1+\\cos(2\\omega t+2\\theta)].</span><p>Only the constant part survives a full cycle. Thus <span class=\"fl-inline\">\\langle A^2\\rangle=|\\hat A|^2/2</span> and <span class=\"fl-inline\">A_{\\rm rms}=|\\hat A|/\\sqrt2</span>. Taking the real part after squaring the complex exponential would miss the constant term.</p>",
   "other": {
    "A": "<p><i>|Â|</i> is the peak amplitude, not the rms amplitude; using its square without the factor <i>1/2</i> doubles the mean square.</p>",
    "B": "<p>The sinusoid itself averages to zero, but its square is nonnegative and has a nonzero mean.</p>",

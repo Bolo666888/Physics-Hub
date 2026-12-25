@@ -382,7 +382,7 @@ Feynman.add('1-25', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 13,
-  "why": "<p><i>mean(I<sup>2</sup>)=I<sub>0</sub><sup>2</sup>/2</i>, so <i>mean(P)=Rmean(I<sup>2</sup>)=I<sub>0</sub><sup>2</sup>R/2</i>.</p><p>Equivalently, <i>I<sub>rms</sub>=I<sub>0</sub>/√(2)</i> and <i>mean(P)=I<sub>rms</sub><sup>2</sup>R</i>. Confusing peak and rms conventions produces a factor-of-two error.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">P(t)=RI(t)^2</span> with <span class=\"fl-inline\">I(t)=I_0\\cos\\omega t</span>. Since <span class=\"fl-inline\">\\cos^2\\omega t=(1+\\cos2\\omega t)/2</span>, the mean square current is <span class=\"fl-inline\">I_0^2/2</span>. Thus</p><span class=\"fl-display\">\\langle P\\rangle=R\\langle I^2\\rangle=\\tfrac12 R I_0^2.</span><p>The equivalent rms formula is <span class=\"fl-inline\">RI_{\\rm rms}^2</span>, where <span class=\"fl-inline\">I_{\\rm rms}=I_0/\\sqrt2</span>. Inserting the peak instead would double the heating estimate.</p>",
   "other": {
    "A": "<p>It has voltage rather than power dimensions.</p>",
    "B": "<p>It is maximum instantaneous power because it uses the peak current square without averaging.</p>",

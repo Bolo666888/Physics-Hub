@@ -332,7 +332,7 @@ Feynman.add('1-23', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The average of two in-phase peak-amplitude cosines contributes <i>mean(cos<sup>2</sup>)=1/2</i>.</p><p>Explicit amplitude convention prevents the common factor-of-two error.</p>",
+  "why": "<p>For in-phase sinusoids, let <span class=\"fl-inline\">V=V_0\\cos\\omega t</span> and <span class=\"fl-inline\">I=I_0\\cos\\omega t</span>. Multiply before averaging,</p><span class=\"fl-display\">VI=V_0I_0\\frac{1+\\cos(2\\omega t)}{2}.</span><p>Over a cycle the double-frequency term integrates to zero, giving <span class=\"fl-inline\">\\langle P\\rangle=V_0 I_0/2</span>. Using rms values already incorporates the two factors of <span class=\"fl-inline\">1/\\sqrt2</span>.</p>",
   "other": {
    "A": "<p>This would apply to rms values, not peak amplitudes.</p>",
    "C": "<p>It doubles rather than averages the product.</p>",

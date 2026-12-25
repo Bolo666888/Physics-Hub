@@ -399,12 +399,12 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-34",
    "page": 11,
-   "prompt": "<p>If <i>V<sub>0</sub></i> and <i>I<sub>0</sub></i> are peak amplitudes and are in phase, average power is</p>",
+   "prompt": "<p>A sinusoidal voltage and current have peak amplitudes <span class=\"fl-inline\">V_0</span> and <span class=\"fl-inline\">I_0</span> and are in phase. What is the average power?</p>",
    "choices": [
-    "<i>V<sub>0</sub>I<sub>0</sub></i>.",
-    "<span class=\"fl-inline\">\\tfrac12 V_0 I_0</span>.",
-    "<i>2V<sub>0</sub>I<sub>0</sub></i>.",
-    "<i>V<sub>0</sub>/I<sub>0</sub></i>."
+    "<span class=\"fl-inline\">V_0I_0</span>",
+    "<span class=\"fl-inline\">\\tfrac12 V_0I_0</span>",
+    "<span class=\"fl-inline\">2V_0I_0</span>",
+    "<span class=\"fl-inline\">V_0/I_0</span>"
    ],
    "section": "3"
   },

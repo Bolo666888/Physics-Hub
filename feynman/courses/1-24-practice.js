@@ -3,10 +3,10 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-01",
    "page": 5,
-   "prompt": "<p>If a real sinusoid is represented by <i>A(t)=Re[Â e<sup>iω t</sup>]</i>, what is its cycle mean square?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">A(t)=\\operatorname{Re}[\\hat A e^{i\\omega t}]</span> is a real sinusoid with <span class=\"fl-inline\">\\omega&gt;0</span>, what is its cycle mean square?</p>",
    "choices": [
-    "<i>|Â|<sup>2</sup></i>",
-    "<i>0</i>",
+    "<span class=\"fl-inline\">|\\hat A|^2</span>",
+    "<span class=\"fl-inline\">0</span>",
     "<span class=\"fl-inline\">\\tfrac12|\\hat A|^2</span>",
     "<span class=\"fl-inline\">\\tfrac14|\\hat A|^2</span>"
    ],
