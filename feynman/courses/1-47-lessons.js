@@ -107,7 +107,7 @@ Feynman.add('1-47', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Find the pressure level for <i>P<sub>rms</sub>=2.0×10<sup>−2</sup> Pa</i>.</p><p><b>Solution.</b> The amplitude ratio is <i>10<sup>3</sup></i>, so</p><span class=\"fl-display\">L_p=20\\log_{10}(10^3)=60\\ \\mathrm{dB}</span><p>Increasing pressure amplitude by a factor of ten adds <i>20 dB</i>. Doubling amplitude adds about <i>6.02 dB</i>.</p>",
+    "body": "<p><b>Problem.</b> Find the sound pressure level for <span class=\"fl-inline\">P_{\\rm rms}=2.0\\times10^{-2}\\,\\mathrm{Pa}</span> relative to <span class=\"fl-inline\">P_{\\rm ref}=2.0\\times10^{-5}\\,\\mathrm{Pa}</span>.</p><p><b>Solution.</b> Form the dimensionless ratio <span class=\"fl-inline\">P_{\\rm rms}/P_{\\rm ref}=10^3</span>. Each factor of ten in pressure gives twenty decibels, since the corresponding intensity varies as pressure squared at fixed impedance. Thus</p><span class=\"fl-display\">L_p=20\\log_{10}(10^3)=60\\ \\mathrm{dB}</span><p>Doubling the pressure adds <span class=\"fl-inline\">20\\log_{10}2\\simeq6.02\\,\\mathrm{dB}</span>, independently of the starting level.</p>",
     "heading": "Worked Example 4 - Pressure level",
     "kind": "example"
    },
@@ -137,7 +137,7 @@ Feynman.add('1-47', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A right-going sinusoidal displacement is <i>χ=Acos(kx-ω t)</i>. Show the pressure excess and find its amplitude.</p><p><b>Solution.</b> From mass conservation and the constitutive relation,</p><span class=\"fl-display\">P_e=-\\rho _0c_s^2\\frac{\\partial \\chi }{\\partial  x}=\\rho _0c_s^2kA\\sin (kx-\\omega  t)</span><p>Thus</p><span class=\"fl-display\">P_{e,\\max}=\\rho _0c_s^2kA=\\rho _0c_s\\omega  A</span><p>using <i>ω=c<sub>s</sub>k</i>. Pressure is shifted by one quarter cycle relative to displacement, while it is in phase with particle velocity for a right-going wave under the chosen signs.</p>",
+    "body": "<p><b>Problem.</b> A right-going sinusoidal displacement is <span class=\"fl-inline\">\\chi=A\\cos(kx-\\omega t)</span>. Find the pressure disturbance and its amplitude.</p><p><b>Solution.</b> A negative spatial slope compresses a parcel. Combine <span class=\"fl-inline\">\\rho_e=-\\rho_0\\chi_x</span> with <span class=\"fl-inline\">P_e=c_s^2\\rho_e</span> and differentiate at fixed time,</p><span class=\"fl-display\">P_e=-\\rho _0c_s^2\\frac{\\partial \\chi }{\\partial  x}=\\rho _0c_s^2kA\\sin (kx-\\omega  t)</span><p>Since <span class=\"fl-inline\">\\omega=c_sk</span>, the positive amplitude can be written in either form,</p><span class=\"fl-display\">P_{e,\\max}=\\rho _0c_s^2kA=\\rho _0c_s\\omega  A</span><p>The particle velocity is <span class=\"fl-inline\">u=\\chi_t=\\omega A\\sin(kx-\\omega t)</span>. Thus pressure is a quarter cycle out of phase with displacement and in phase with velocity. The latter result depends on the direction of travel.</p>",
     "heading": "Worked Example 6 - Pressure amplitude from displacement",
     "kind": "example"
    },
@@ -146,6 +146,17 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Concept Check 3",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Both factors are small first-order acoustic quantities, so their product is second order. Linear acoustics keeps only terms proportional to one small amplitude.</p>"
+   },
+   {
+    "heading": "Worked example - Direction of acoustic energy flow",
+    "kind": "example",
+    "body": "<p><b>Problem.</b> A single plane wave in air has rms pressure <span class=\"fl-inline\">0.200\\,\\mathrm{Pa}</span>. Given <span class=\"fl-inline\">\\rho_0=1.20\\,\\mathrm{kg/m^3}</span> and <span class=\"fl-inline\">c_s=340\\,\\mathrm{m/s}</span>, find the rms particle velocity and signed mean intensity for each direction of travel.</p><p><b>Solution.</b> Write a right-going displacement as <span class=\"fl-inline\">F(x-c_st)</span>. Then <span class=\"fl-inline\">u=-c_sF'</span> and <span class=\"fl-inline\">P_e=-\\rho_0c_s^2F'</span>, so <span class=\"fl-inline\">P_e=Zu</span> with <span class=\"fl-inline\">Z=\\rho_0c_s=408\\,\\mathrm{Pa\\,s/m}</span>. For <span class=\"fl-inline\">G(x+c_st)</span> the velocity changes sign at the same strain. The left-going relation is <span class=\"fl-inline\">P_e=-Zu</span>.</p><p>The rms speed is positive in both cases,</p><span class=\"fl-display\">u_{\\rm rms}=\\frac{0.200}{408}\\,\\mathrm{m/s}\\simeq4.90\\times10^{-4}\\,\\mathrm{m/s}.</span><p>The pressure force per area times particle velocity gives the energy crossing a unit area per unit time. Take the time average,</p><span class=\"fl-display\">I_x=\\langle P_eu\\rangle=\\pm\\frac{P_{\\rm rms}^2}{Z}</span><span class=\"fl-display\">\\simeq\\pm9.80\\times10^{-5}\\,\\mathrm{W/m^2}.</span><p>The plus sign denotes rightward transport. A pressure reading alone cannot distinguish these directions.</p>"
+   },
+   {
+    "heading": "Self-check · A pressure maximum at a wall",
+    "kind": "check",
+    "body": "<p>A wave like the one above reflects perfectly from a rigid wall. What rms pressure and normal velocity does a sensor at the wall measure? How much acoustic power per unit area crosses the wall?</p>",
+    "answer": "<p>The reflected pressure has the incident sign and the reflected velocity has the opposite sign. At the wall <span class=\"fl-inline\">P_{\\rm rms}=0.400\\,\\mathrm{Pa}</span> and <span class=\"fl-inline\">u=0</span> at every instant. Therefore <span class=\"fl-inline\">\\langle P_eu\\rangle=0</span>. Using the total pressure in <span class=\"fl-inline\">P_{\\rm rms}^2/Z</span> would wrongly treat two counterpropagating waves as a single traveling wave.</p>"
    }
   ]
  },
@@ -174,7 +185,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Releasing a pulse from rest"
    },
    {
-    "body": "<p><b>Problem.</b> Add <i>Acos(kx-ω t)</i> and <i>Acos(kx+ω t)</i>.</p><p><b>Solution.</b> The cosine identity gives</p><span class=\"fl-display\">\\chi =2A\\cos (kx)\\cos (\\omega  t)</span><p>Positions where <i>cos(kx)=0</i> are displacement nodes; positions where <i>|cos(kx)|=1</i> are antinodes. No envelope travels, although the standing pattern stores and exchanges energy locally.</p>",
+    "body": "<p><b>Problem.</b> Add the displacements <span class=\"fl-inline\">A\\cos(kx-\\omega t)</span> and <span class=\"fl-inline\">A\\cos(kx+\\omega t)</span> and locate the nodes.</p><p><b>Solution.</b> The waves have equal amplitudes and opposite velocities of propagation. Adding their cosines separates the spatial and temporal factors,</p><span class=\"fl-display\">\\chi =2A\\cos (kx)\\cos (\\omega  t)</span><p>The displacement vanishes for all times at <span class=\"fl-inline\">x=(2n+1)\\lambda/4</span> and has maximum amplitude at <span class=\"fl-inline\">x=n\\lambda/2</span> for integer <span class=\"fl-inline\">n</span>. Use the strain to find the pressure,</p><span class=\"fl-display\">P_e=-\\rho_0c_s^2\\chi_x</span><span class=\"fl-display\">=2\\rho_0c_s^2Ak\\sin(kx)\\cos(\\omega t).</span><p>The pressure nodes are the displacement antinodes. An ideal open end can lie at a pressure node and a rigid end at the nearest displacement node, one quarter wavelength away. Energy oscillates locally, with zero mean flux through any section.</p>",
     "heading": "Worked Example 8 - Opposite waves make a standing wave",
     "kind": "example"
    },
@@ -188,6 +199,17 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p><b>Answer.</b> In the linear approximation, no. Their displacements add during overlap, and afterward each continues with its original shape. Nonlinear high-amplitude waves can interact.</p>"
+   },
+   {
+    "heading": "Worked example - A partially reflecting interface",
+    "kind": "example",
+    "body": "<p><b>Problem.</b> A plane sound wave meets a second fluid at normal incidence. The second impedance is three times the first. What fraction of the incident pressure amplitude returns? What fraction of the incident power crosses the interface?</p><p><b>Solution.</b> At the boundary the pressures on the two sides agree. So do their normal velocities. Write <span class=\"fl-inline\">P_i,P_r,P_t</span> for signed incident, reflected and transmitted pressure amplitudes. The reflected component moves left, giving</p><span class=\"fl-display\">P_i+P_r=P_t,\\qquad\\frac{P_i-P_r}{Z_1}=\\frac{P_t}{Z_2}.</span><p>Eliminating <span class=\"fl-inline\">P_t</span> gives the pressure coefficient</p><span class=\"fl-display\">r=\\frac{P_r}{P_i}=\\frac{Z_2-Z_1}{Z_2+Z_1}=\\frac12.</span><p>The transmitted pressure is <span class=\"fl-inline\">(1+r)P_i=1.5P_i</span>. For lossless media the intensity includes the impedance of each medium. The transmitted fraction is</p><span class=\"fl-display\">\\frac{I_t}{I_i}=\\frac{Z_1}{Z_2}(1+r)^2=\\frac34.</span><p>The reflected power fraction is <span class=\"fl-inline\">r^2=1/4</span>. The sum is one even though the transmitted pressure amplitude exceeds the incident amplitude.</p>"
+   },
+   {
+    "heading": "Self-check · Reversing the interface",
+    "kind": "check",
+    "body": "<p>Send the wave from the high-impedance side of the same boundary. What changes in the reflected pressure? Does the same fraction of incident power get through?</p>",
+    "answer": "<p>Exchanging the impedances changes <span class=\"fl-inline\">r</span> to <span class=\"fl-inline\">-1/2</span>. A compression now reflects as a rarefaction. The transmitted pressure amplitude is <span class=\"fl-inline\">P_i/2</span>. The ratio of incident to transmitted impedance is now three, so <span class=\"fl-inline\">I_t/I_i=3(1/2)^2=3/4</span> as before. Equal impedances would give <span class=\"fl-inline\">r=0</span> from either side.</p>"
    }
   ]
  },
