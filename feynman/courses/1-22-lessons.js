@@ -145,8 +145,8 @@ Feynman.add('1-22', 'lessons', [
     "heading": "Successive roots build logarithms"
    },
    {
-    "body": "<p>Use approximate factors</p><span class=\"fl-display\">10^{1/4}\\approx1.77828,\\quad 10^{1/16}\\approx1.15478,\\quad 10^{1/32}\\approx1.07461,\\quad 10^{1/64}\\approx1.03663</span><p>Start at exponent <i>1/4</i>, product <i>1.77828</i>. Multiplying by the <i>1/16</i> factor gives <i>2.0535&gt;2</i>, so omit it. Multiplying instead by the <i>1/32</i> factor gives <i>1.91096&lt;2</i>, so include it; exponent is <i>0.28125</i>. Multiplying by the <i>1/64</i> factor gives <i>1.98096&lt;2</i>, so include it; exponent is <i>0.296875</i>. Further roots refine the value toward <i>0.30103</i>.</p><p><b>Check.</b> <i>10<sup>0.3</sup>≈1.995</i>, so the partial exponent is already in the correct neighborhood.</p>",
-    "heading": "Worked Example 10 - First binary decisions for log102",
+    "body": "<p><b>Problem.</b> Starting with <span class=\"fl-inline\">10^0=1</span>, which successive roots of ten should we multiply to approach <span class=\"fl-inline\">2</span> from below? Use the approximate factors</p><span class=\"fl-display\">10^{1/4}\\approx1.77828,\\quad 10^{1/16}\\approx1.15478,\\quad 10^{1/32}\\approx1.07461,\\quad 10^{1/64}\\approx1.03663</span><p>and <span class=\"fl-inline\">10^{1/8}\\approx1.33352</span>. Keep a running product <span class=\"fl-inline\">P</span> and exponent <span class=\"fl-inline\">r</span> so that <span class=\"fl-inline\">P=10^r</span> before rounding.</p><p><b>Solution.</b> Skip <span class=\"fl-inline\">\\sqrt{10}</span> because it already exceeds <span class=\"fl-inline\">2</span>. Accept <span class=\"fl-inline\">10^{1/4}</span>, giving <span class=\"fl-inline\">P\\approx1.77828</span> and <span class=\"fl-inline\">r=1/4</span>. Test the next two factors separately against that same accepted product.</p><span class=\"fl-display\">1.77828(1.33352)\\approx2.37137&gt;2,</span><span class=\"fl-display\">1.77828(1.15478)\\approx2.05352&gt;2.</span><p>Reject both <span class=\"fl-inline\">1/8</span> and <span class=\"fl-inline\">1/16</span>. The <span class=\"fl-inline\">1/32</span> trial now gives <span class=\"fl-inline\">1.91096&lt;2</span>, so keep it and increase <span class=\"fl-inline\">r</span> to <span class=\"fl-inline\">0.28125</span>. The <span class=\"fl-inline\">1/64</span> trial gives <span class=\"fl-inline\">1.98096&lt;2</span>. Keeping it yields</p><span class=\"fl-display\">r=\\frac14+\\frac1{32}+\\frac1{64}=0.296875.</span><p><b>Check.</b> The rejected <span class=\"fl-inline\">1/16</span> trial bounds the answer above by <span class=\"fl-inline\">1/4+1/16=0.3125</span>. The known value <span class=\"fl-inline\">\\log_{10}2\\approx0.30103</span> falls inside the interval, consistent with <span class=\"fl-inline\">10^{0.3}\\approx1.995</span>.</p>",
+    "heading": "Worked Example 10 - Finding the first binary digits of the base-ten logarithm of 2",
     "kind": "example"
    },
    {
@@ -162,6 +162,12 @@ Feynman.add('1-22', 'lessons', [
    {
     "body": "<p>An algorithm needs a stopping criterion tied to the intended use. For bisection, interval width directly bounds the root. For Newton iteration, compare successive estimates and verify the residual <i>x<sub>n</sub><sup>2</sup>-N</i>. For logarithm construction, maintain upper and lower exponent bounds or compare the running product with the target.</p><p>Stopping when displayed digits \"look stable\" can be misleading under rounding. Report the method, precision, and a residual or bracket. Extra calculator digits do not represent extra knowledge when inputs or models are less precise.</p>",
     "heading": "Error and stopping rules"
+   },
+   {
+    "heading": "Self-check - How far can a rejected digit move the estimate?",
+    "kind": "check",
+    "body": "<p>After the <span class=\"fl-inline\">1/64</span> step the exponent interval is <span class=\"fl-inline\">[0.296875,0.3125)</span>. The next trial product is about <span class=\"fl-inline\">2.017</span>. Which endpoint changes, and what is the new uncertainty in the lower estimate?</p>",
+    "answer": "<p>The <span class=\"fl-inline\">1/128</span> trial exceeds <span class=\"fl-inline\">2</span>, so the lower estimate stays fixed. The trial exponent sets the new upper bound <span class=\"fl-inline\">0.296875+1/128=0.3046875</span>. The remaining error is less than <span class=\"fl-inline\">1/128=0.0078125</span>, half the old interval width.</p>"
    }
   ]
  },
