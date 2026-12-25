@@ -646,37 +646,43 @@ Feynman.add('2-39', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Energy positivity",
-   "prompt": "<p>An isotropic quadratic elastic energy is proposed.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>An isotropic material has quadratic elastic energy density <span class=\"fl-inline\">W=\\mu e_{ij}e_{ij}+\\lambda(e_{kk})^2/2</span>, with repeated indices summed.</p><p><b>(a) (3 points)</b> Split the strain into volume and shape parts.</p><p><b>(b) (3 points)</b> Find the necessary and sufficient conditions for strictly positive energy at every nonzero strain.</p><p><b>(c) (3 points)</b> Explain what they imply for the two bulk wave speeds.</p><p><b>(d) (3 points)</b> What if one of the two independent energy coefficients is negative?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Local equation of motion",
-   "prompt": "<p>A small elastic volume is acted on by surface traction and body force.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A small material volume <span class=\"fl-inline\">V</span> has outward unit normal <span class=\"fl-inline\">\\mathbf n</span>, traction <span class=\"fl-inline\">t_i=\\sigma_{ij}n_j</span>, body force per volume <span class=\"fl-inline\">b_i</span> and density <span class=\"fl-inline\">\\rho</span>. Work to linear order.</p><p><b>(a) (3 points)</b> Write Newton's law in integral form.</p><p><b>(b) (3 points)</b> Use the divergence theorem to obtain a local displacement equation.</p><p><b>(c) (3 points)</b> Check the units and explain where the boundary loads enter.</p><p><b>(d) (3 points)</b> Formulate a static problem with a clamped part of the boundary and specified traction elsewhere.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Longitudinal wave",
-   "prompt": "<p>A plane displacement is parallel to its wavevector in a uniform isotropic solid.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>An infinite homogeneous isotropic solid with no body force has a longitudinal plane displacement <span class=\"fl-inline\">u_x=A e^{i(kx-\\omega t)}</span> with <span class=\"fl-inline\">u_y=u_z=0</span>. Use the real part for physical motion.</p><p><b>(a) (3 points)</b> Reduce the elastic equation to this polarization.</p><p><b>(b) (3 points)</b> Derive the dispersion relation.</p><p><b>(c) (3 points)</b> Find the wave speed and the associated density perturbation.</p><p><b>(d) (3 points)</b> Take the ideal fluid limit at fixed bulk modulus <span class=\"fl-inline\">K</span>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Transverse wave",
-   "prompt": "<p>A plane displacement is perpendicular to its wavevector.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A uniform isotropic solid with no body force carries a plane displacement <span class=\"fl-inline\">u_y=A e^{i(kx-\\omega t)}</span> with <span class=\"fl-inline\">u_x=u_z=0</span>.</p><p><b>(a) (3 points)</b> Compute its divergence and shear strain.</p><p><b>(b) (3 points)</b> Find the restoring force density and dispersion relation.</p><p><b>(c) (3 points)</b> Determine the speed and describe the other transverse polarization.</p><p><b>(d) (3 points)</b> What happens at zero shear modulus?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Interface reflection audit",
-   "prompt": "<p>An elastic wave meets a bonded interface between two isotropic materials.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A plane elastic wave meets a flat, perfectly bonded, massless interface between two uniform isotropic solids.</p><p><b>(a) (3 points)</b> State the mechanical boundary conditions.</p><p><b>(b) (3 points)</b> At normal incidence derive displacement reflection and transmission amplitudes for one polarization, writing <span class=\"fl-inline\">Z_j=\\rho_j c_j</span>.</p><p><b>(c) (3 points)</b> Check the energy flux.</p><p><b>(d) (3 points)</b> Explain which polarizations can mix at oblique incidence and why normal incidence is special.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Photoelastic model",
-   "prompt": "<p>A notched transparent plate is loaded and viewed between polarizers.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A notched transparent plate is viewed between polarizers. Its thickness is <span class=\"fl-inline\">5.0\\,\\mathrm{mm}</span> and the calibrated material fringe value is <span class=\"fl-inline\">10\\,\\mathrm{N/mm}</span> per order. Assume plane stress with negligible variation through the thickness.</p><p><b>(a) (3 points)</b> Explain what optical effect is measured.</p><p><b>(b) (3 points)</b> Find the magnitude of the principal stress difference at fringe order three.</p><p><b>(c) (3 points)</b> Interpret closely spaced fringes near the notch.</p><p><b>(d) (3 points)</b> How would you compare the result with a finite-element displacement calculation?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-13",
