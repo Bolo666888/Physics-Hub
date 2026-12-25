@@ -378,7 +378,8 @@ Feynman.add('1-37', 'practice', {
     "worsens the ability to resolve the two slits.",
     "raises photon momentum.",
     "guarantees full path knowledge."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-35",
@@ -389,7 +390,8 @@ Feynman.add('1-37', 'practice', {
     "<i>hλ</i>",
     "<i>λ/h</i>",
     "<i>hc/λ</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
@@ -416,13 +418,14 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>If only <i>30%</i> of an otherwise symmetric ensemble remains coherent and untagged, the unconditioned visibility is at most roughly</p>",
+   "prompt": "<p>A tagged, fringe-free subset makes up <span class=\"fl-inline\">70\\%</span> of the ensemble and an untagged coherent subset makes up <span class=\"fl-inline\">30\\%</span>. If their mean signals per event are equal, what is the maximum unconditioned fringe visibility?</p>",
    "choices": [
     "<i>100%</i>",
     "<i>70%</i>",
     "<i>3%</i>",
     "<i>30%</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",
@@ -515,13 +518,14 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Localizing a particle more narrowly generally requires</p>",
+   "prompt": "<p>For a family of minimum-uncertainty Gaussian packets with <span class=\"fl-inline\">\\Delta x\\,\\Delta p_x=\\hbar/2</span>, reducing the position spread requires</p>",
    "choices": [
-    "a broader momentum distribution.",
+    "a broader momentum distribution along the same axis.",
     "a smaller value of Planck's constant.",
-    "zero wave-number components.",
+    "a single wave-number component.",
     "a definite classical trajectory."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
@@ -532,7 +536,8 @@ Feynman.add('1-37', 'practice', {
     "<i>5.3×10<sup>−26</sup> kg m s<sup>−1</sup></i>",
     "<i>1.1×10<sup>−34</sup> kg m s<sup>−1</sup></i>",
     "<i>2.1×10<sup>−43</sup> kg m s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
@@ -543,7 +548,8 @@ Feynman.add('1-37', 'practice', {
     "no momentum conservation.",
     "a broad plate-position uncertainty that washes out fringe phase.",
     "infinite electron wavelength."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",

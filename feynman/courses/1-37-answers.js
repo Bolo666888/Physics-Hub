@@ -332,7 +332,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 15,
-  "why": "<p>It states the compensating limitation.</p>",
+  "why": "<p>At fixed collection angle the smallest separation resolved by a photon microscope scales as <span class=\"fl-inline\">\\lambda/\\mathrm{NA}</span>, where <span class=\"fl-inline\">\\mathrm{NA}</span> is its numerical aperture. Increasing <span class=\"fl-inline\">\\lambda</span> reduces the photon momentum <span class=\"fl-inline\">h/\\lambda</span>, but it broadens the image from each slit. Overlapping images make the two routes harder to distinguish.</p>",
   "other": {
    "A": "<p>Spatial resolution worsens with increasing wavelength.</p>",
    "C": "<p>Photon momentum decreases, not increases.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 16,
-  "why": "<p>For a photon,</p><span class=\"fl-display\">p=E/c=(hc/\\lambda )/c=h/\\lambda .</span><p>It follows both Planck and relativistic energy-momentum relations.</p>",
+  "why": "<p>For a vacuum photon use the frequency <span class=\"fl-inline\">c/\\lambda</span> in Planck’s energy relation. Since a massless particle has <span class=\"fl-inline\">E=pc</span>, dividing that energy by <span class=\"fl-inline\">c</span> gives</p><span class=\"fl-display\">p=E/c=(hc/\\lambda )/c=h/\\lambda .</span><p>A longer wavelength therefore reduces the momentum available for recoil in a path measurement.</p>",
   "other": {
    "B": "<p>It has wrong dimensions and wavelength trend.</p>",
    "C": "<p>It is the reciprocal of the correct expression times constants.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 17,
-  "why": "<p>If <i>30%</i> retains full fringes and <i>70%</i> contributes a comparable no-fringe background, the modulation is diluted to at most about <i>0.30</i> of full contrast.</p><p>It follows the weighted-mixture estimate.</p>",
+  "why": "<p>Normalize each subset to mean intensity one. The tagged subset is flat, while an ideal untagged subset varies as <span class=\"fl-inline\">1+\\cos\\delta</span>. Mixing before selecting any events gives</p><span class=\"fl-display\">I=0.70+0.30(1+\\cos\\delta).</span><p>The maximum and minimum are <span class=\"fl-inline\">1.30</span> and <span class=\"fl-inline\">0.70</span>. The visibility is therefore <span class=\"fl-inline\">(1.30-0.70)/(1.30+0.70)=0.30</span>. Incomplete coherence within the untagged subset lowers it further.</p>",
   "other": {
    "A": "<p>The incoherent majority prevents full unconditioned visibility.</p>",
    "B": "<p>It confuses tagged fraction with coherent fraction.</p>",
@@ -462,17 +462,17 @@ Feynman.add('1-37', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 19,
-  "why": "<p>A spatially narrow state needs many wave-number components. Since <i>p<sub>x</sub>=</i>ℏ <i>k<sub>x</sub></i>, greater wave-number width means greater momentum spread.</p><p>It gives the Fourier origin of uncertainty.</p>",
+  "why": "<p>The uncertainty relation implies <span class=\"fl-inline\">\\Delta p_x\\ge\\hbar/(2\\Delta x)</span>. Halving the position spread doubles the <b>minimum</b> momentum spread. A minimum-uncertainty Gaussian attains this bound, so squeezing it in position broadens its momentum distribution. For arbitrary states the bound alone does not compare their actual momentum widths.</p>",
   "other": {
    "B": "<p>Planck's constant is not adjustable.</p>",
-   "C": "<p>One wave number produces an extended plane wave, not localization.</p>",
+   "C": "<p>A single wave number would describe a delocalized plane wave. Localizing the packet requires a superposition over a range of wave numbers.</p>",
    "D": "<p>A trajectory does not remove the quantum width relation.</p>"
   }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Calculate</p><span class=\"fl-display\">\\Delta p_x\\ge\\frac{1.055\\times10^{-34}}{2(1.0\\times10^{-9})}=5.28\\times10^{-26}\\,\\mathrm{kg\\,m/s}.</span><p>It has the proper magnitude and momentum units.</p>",
+  "why": "<p>Use the state’s position standard deviation in the lower bound <span class=\"fl-inline\">\\hbar/(2\\Delta x)</span>. Dividing action by length leaves momentum units.</p><span class=\"fl-display\">\\Delta p_x\\ge\\frac{1.055\\times10^{-34}}{2(1.0\\times10^{-9})}=5.28\\times10^{-26}\\,\\mathrm{kg\\,m/s}.</span><p>The closest choice is <span class=\"fl-inline\">5.3\\times10^{-26}\\,\\mathrm{kg\\,m/s}</span>. This value is attainable for a minimum-uncertainty state.</p>",
   "other": {
    "A": "<p>It divides by the position incorrectly by another <i>10<sup>18</sup></i>.</p>",
    "C": "<p>It repeats the scale of ℏ without dividing by length.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-49": {
   "answer": "C",
   "page": 19,
-  "why": "<p>It explains why path precision removes visible interference.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">q</span> be the separation of the possible plate recoil momenta. Distinguishing them well requires <span class=\"fl-inline\">\\Delta P\\ll |q|</span>. The uncertainty relation then forces <span class=\"fl-inline\">\\Delta X\\ge\\hbar/(2\\Delta P)</span>. For a Gaussian plate state the phase spread <span class=\"fl-inline\">|q|\\Delta X/\\hbar</span> is large, so averaging over the unobserved plate coordinate suppresses the fringe modulation.</p>",
   "other": {
    "A": "<p>Narrow momentum and exact position would violate the uncertainty bound.</p>",
    "B": "<p>The proposal relies on momentum conservation.</p>",
