@@ -342,81 +342,81 @@ Feynman.add('2-20', 'answers', {
  "MCQ-35": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Novelty and consistency must operate together. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Imagine a field pattern, then ask what a detector would record. A proposed vacuum wave with a longitudinal oscillating electric field might look convincing, yet it fails the charge-free divergence law. A viable model must survive the equations and predict a measurable signal.</p>",
   "other": {
-   "A": "<p>Scientific proposals must confront existing knowledge. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>Vividness does not ensure physical consistency. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Abstract fields often require mathematics and instruments. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Scientific proposals must confront existing knowledge.</p>",
+   "B": "<p>Vividness does not ensure physical consistency.</p>",
+   "C": "<p>Abstract fields often require mathematics and instruments.</p>"
   }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 23,
-  "why": "<p>They are visualization tools rather than independently conserved objects. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>A field line is tangent to the instantaneous field. Add a uniform <span class=\"fl-inline\">y</span> field to an equal uniform <span class=\"fl-inline\">x</span> field. The resultant lines make <span class=\"fl-inline\">45^\\circ</span> with the original direction because the vectors add. The drawing changes without any material threads moving through space.</p>",
   "other": {
-   "A": "<p>Fields have measurable effects. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>The fields are vector quantities. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>They are useful within declared limits. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Fields have measurable effects.</p>",
+   "C": "<p>The fields are vector quantities.</p>",
+   "D": "<p>They are useful within declared limits.</p>"
   }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Analogy supports reasoning without importing every property of the surrogate. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>A stretched string and a vacuum wave can share the same one-dimensional equation. The string suggests how pulses reflect and interfere. Its mass density, tension and rest frame are extra mechanical properties that the common differential equation alone cannot establish for vacuum.</p>",
   "other": {
-   "A": "<p>Limited analogies can be powerful. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>That imports an unsupported mechanical property. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>Convenience is not evidence. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Limited analogies can be powerful.</p>",
+   "C": "<p>That imports an unsupported mechanical property.</p>",
+   "D": "<p>Convenience is not evidence.</p>"
   }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Calibration and geometry determine what combination of fields is observed. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>For a short dipole one possible response is <span class=\"fl-inline\">\\mathcal R[\\mathbf E,\\mathbf B]=\\ell_{\\rm eff}\\hat{\\mathbf a}\\cdot\\mathbf E</span>. The effective length converts a field projection to a voltage. Noise <span class=\"fl-inline\">\\eta</span> enters separately, so calibration helps infer the incident field from the measured voltage.</p>",
   "other": {
-   "A": "<p>Noise is represented separately by <i>η</i>. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>The response describes the instrument. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>It is a response operator, not a new field. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Noise is represented separately by <i>η</i>.</p>",
+   "B": "<p>The response describes the instrument.</p>",
+   "C": "<p>It is a response operator, not a new field.</p>"
   }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Calibrated instruments extend perception through an explicit measurement map. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Two sources can look the same color while containing different narrow spectral peaks. A calibrated intensity curve can resolve their wavelengths and relative heights if the instrument bandwidth allows it. Repeating the measurement at several angles can also reveal a directional pattern.</p>",
   "other": {
-   "B": "<p>Data still require interpretation and calibration. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Graphs can encode reproducible measurements. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>The measured spectral pattern is objective within uncertainty. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>Data still require interpretation and calibration.</p>",
+   "C": "<p>Graphs can encode reproducible measurements.</p>",
+   "D": "<p>The measured spectral pattern is objective within uncertainty.</p>"
   }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 25,
-  "why": "<p>The extra first-derivative term describes spherical geometric spreading. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>A radial gradient has component <span class=\"fl-inline\">\\partial_r\\psi</span>. Its flux through a sphere carries the area factor <span class=\"fl-inline\">4\\pi r^2</span>. Taking flux difference per shell volume gives, for <span class=\"fl-inline\">r&gt;0</span>,</p><span class=\"fl-display\">\\nabla^2\\psi=\\frac1{r^2}\\partial_r(r^2\\partial_r\\psi)</span><span class=\"fl-display\">=\\partial_r^2\\psi+\\frac2r\\partial_r\\psi.</span><p>As a check, <span class=\"fl-inline\">\\psi=r^2</span> yields <span class=\"fl-inline\">2+4=6</span>, matching the Cartesian calculation.</p>",
   "other": {
-   "B": "<p>Only special radial functions are harmonic. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>That omits the spherical geometry term. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>A derivative is missing and units are wrong. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>Only special radial functions are harmonic.</p>",
+   "C": "<p>That omits the spherical geometry term.</p>",
+   "D": "<p>A derivative is missing and units are wrong.</p>"
   }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 26,
-  "why": "<p>The radial Laplacian becomes <i>r<sup>−1</sup>∂<sub>r</sub><sup>2</sup>(rψ)</i>. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Differentiate the rescaled variable <span class=\"fl-inline\">u=r\\psi</span> twice with respect to radius,</p><span class=\"fl-display\">\\partial_r^2u=r\\partial_r^2\\psi+2\\partial_r\\psi=r\\nabla^2\\psi.</span><p>Also <span class=\"fl-inline\">\\partial_t^2u=r\\partial_t^2\\psi</span>. Multiplying the radial wave equation by <span class=\"fl-inline\">r</span> thus gives <span class=\"fl-inline\">\\partial_r^2u=c^{-2}\\partial_t^2u</span> for <span class=\"fl-inline\">r&gt;0</span>. The original field is recovered by division by <span class=\"fl-inline\">r</span>.</p>",
   "other": {
-   "A": "<p>The origin still requires special treatment. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>The propagation speed remains <i>c</i>. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>Time derivatives remain. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>The origin still requires special treatment.</p>",
+   "B": "<p>The propagation speed remains <i>c</i>.</p>",
+   "D": "<p>Time derivatives remain.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 26,
-  "why": "<p>A fixed retarded-time feature moves to larger radius at speed <i>c</i>. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>A feature of the reduced profile <span class=\"fl-inline\">r\\psi</span> has fixed argument <span class=\"fl-inline\">t-r/c=t_0</span>. Solving gives</p><span class=\"fl-display\">r=c(t-t_0).</span><p>It therefore moves outward at <span class=\"fl-inline\">c</span>. The amplitude factor <span class=\"fl-inline\">1/r</span> accounts for geometric spreading without changing the feature's travel speed.</p>",
   "other": {
-   "A": "<p>It has no traveling radial phase and wrong amplitude law. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>That represents inward motion. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>The spherical amplitude factor is inverted. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>It has no traveling radial phase and wrong amplitude law.</p>",
+   "B": "<p>That represents inward motion.</p>",
+   "D": "<p>The spherical amplitude factor is inverted.</p>"
   }
  },
  "MCQ-43": {

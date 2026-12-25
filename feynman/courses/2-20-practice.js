@@ -417,7 +417,8 @@ Feynman.add('2-20', 'practice', {
     "Any vivid picture that feels intuitive.",
     "Only direct unaided sensory images.",
     "Creative models constrained by established laws, quantitative predictions, and tests."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
@@ -428,7 +429,8 @@ Feynman.add('2-20', 'practice', {
     "They encode local vector directions and can change under superposition or representation.",
     "Because Maxwell equations contain no vectors.",
     "Because diagrams are never useful."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
@@ -439,7 +441,8 @@ Feynman.add('2-20', 'practice', {
     "Map shared equations and explicitly record where the physical correspondence fails.",
     "Infer a preferred rest frame from any wave sketch.",
     "Assume the medium literally exists because the picture is convenient."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
@@ -450,7 +453,8 @@ Feynman.add('2-20', 'practice', {
     "The source-free wave equation.",
     "A universal extra electromagnetic field.",
     "The detector response that maps fields to data."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
@@ -461,7 +465,8 @@ Feynman.add('2-20', 'practice', {
     "A proof that all models are literal pictures.",
     "Nothing physical because a graph is abstract.",
     "Only the artistic preference of the experimenter."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-40",
@@ -472,7 +477,8 @@ Feynman.add('2-20', 'practice', {
     "∇ <i><sup>2</sup>ψ=0</i> for every radial function.",
     "∇ <i><sup>2</sup>ψ=∂<sub>r</sub><sup>2</sup>ψ</i> only.",
     "∇ <i><sup>2</sup>ψ=(2/r)ψ</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
@@ -483,7 +489,8 @@ Feynman.add('2-20', 'practice', {
     "It changes the physical speed to <i>rc</i>.",
     "It makes <i>u</i> satisfy a one-dimensional wave equation.",
     "It removes all time dependence."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
@@ -494,7 +501,8 @@ Feynman.add('2-20', 'practice', {
     "<i>g(t+r/c)/r</i>",
     "<i>f(t-r/c)/r</i>",
     "<i>rf(t-r/c)</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
