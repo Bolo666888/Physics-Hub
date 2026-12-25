@@ -62,67 +62,67 @@ Feynman.add('2-37', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Favorable domains expand at the expense of others.</p>"
+  "why": "<p>Moving an existing wall can enlarge the volume already pointing toward the applied field. This often costs less energy at first than rotating moments in every domain away from an easy direction. Pinning and sample history determine how readily the wall moves.</p>"
  },
  "MCQ-14": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Walls depin in avalanches rather than moving continuously.</p>"
+  "why": "<p>A slowly varying applied field can leave a wall pinned until a local barrier is overcome. The wall can then move abruptly, changing the flux through a pickup coil. The resulting voltage pulses reveal discrete events in what may look like a smooth macroscopic curve.</p>"
  },
  "MCQ-15": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The integral <i>∮ H dB</i> has energy-density units.</p>"
+  "why": "<p>In a complete magnetic cycle the net energy supplied per volume is the magnitude of <span class=\"fl-inline\">\\oint H\\,dB</span>. Its units are <span class=\"fl-inline\">\\mathrm{J/m^3}</span>. A material returning to the same state stores no net extra energy after that cycle, so the loop measures dissipation.</p>"
  },
  "MCQ-16": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Softness describes ease of reversal.</p>"
+  "why": "<p>A magnetically soft material responds strongly to a small drive and is easy to reverse. Weak pinning and modest anisotropy can permit easy wall motion and a small coercive field. Magnetic softness refers to reversal behavior and need not imply low mechanical hardness.</p>"
  },
  "MCQ-17": {
   "answer": "B",
   "page": 11,
-  "why": "<p>High coercivity helps a permanent magnet resist demagnetization.</p>"
+  "why": "<p>A permanent magnet must preserve a substantial moment when the driving field is removed. Anisotropy and barriers against reverse-domain nucleation or growth can give it the necessary remanence and coercivity.</p>"
  },
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Recovery reduces pinning and residual stress.</p>"
+  "why": "<p>Plastic deformation can introduce dislocations and residual strain. These disturb the local wall energy and make magnetization harder to change. A suitable anneal can relieve internal stress and allow defects to rearrange, restoring a higher permeability.</p>"
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Magnetocrystalline anisotropy creates easy and hard directions.</p>"
+  "why": "<p>For cubic iron with easy directions along the cube edges, a <span class=\"fl-inline\">[100]</span> field can favor a domain already aligned with it. The <span class=\"fl-inline\">[110]</span> direction lies between two such axes. Reaching full alignment there requires rotation against the magnetocrystalline anisotropy.</p>"
  },
  "MCQ-20": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Long-range alternating order can yield zero net moment.</p>"
+  "why": "<p>Neighboring magnetic sublattices can be ordered in opposite directions so their equal moments cancel in the macroscopic average. A staggered moment, the difference of the sublattice magnetizations, remains nonzero even when the total vanishes.</p>"
  },
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The signed sublattice sum remains nonzero.</p>"
+  "why": "<p>Take the two ordered contributions to be <span class=\"fl-inline\">+M_A</span> and <span class=\"fl-inline\">-M_B</span>. Their signed sum is <span class=\"fl-inline\">M_A-M_B</span>. Unequal moment sizes or different numbers of magnetic ions on the sublattices can leave a net moment even with perfect antiparallel alignment.</p>"
  },
  "MCQ-22": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Lower electrical conductivity reduces circulating-current loss.</p>"
+  "why": "<p>An alternating flux induces circulating electric fields. A high-resistivity ferrite supports relatively small eddy currents for a given induced electric field. The associated Joule loss is reduced while the magnetic response can still guide flux.</p>"
  },
  "MCQ-23": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Modern crystallography corrects an older qualitative account.</p>"
+  "why": "<p>In the standard iron-garnet structure there are three tetrahedral iron ions and two octahedral iron ions per formula unit. Their ordered moments oppose one another. With equal ionic moments one iron moment per formula unit survives in the ideal count. Yttrium ions contribute essentially no permanent moment.</p>"
  },
  "MCQ-24": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Competing exchange can favor a finite turn angle.</p>"
+  "why": "<p>In a simple helix, successive layers have the same moment magnitude but a fixed angular advance. One example is <span class=\"fl-inline\">\\mathbf M_\\ell=M_0(\\cos\\ell\\phi,\\sin\\ell\\phi,0)</span>. The magnetic repeat is set by the turn angle <span class=\"fl-inline\">\\phi</span>.</p>"
  },
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Magnetic structure changes the scattering amplitude and interference.</p>"
+  "why": "<p>An electrically neutral neutron still carries a magnetic moment. It scatters from magnetic order, with phase differences determined by the moment positions. Periodic spin arrangements can therefore give coherent diffraction peaks even for zero net magnetization.</p>"
  },
  "MCQ-26": {
   "answer": "C",
@@ -187,67 +187,67 @@ Feynman.add('2-37', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Favorable domains expand at the expense of others. In the changed situation, Rotation of magnetization toward the field.</p>"
+  "why": "<p>Wall displacement can favor the best available easy-axis orientation. Reaching the larger hard-axis projection then requires the local magnetization to rotate away from that easy axis against the anisotropy energy.</p>"
  },
  "MCQ-39": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Walls depin in avalanches rather than moving continuously. In the changed situation, Defects, inclusions, grain boundaries, and residual stress.</p>"
+  "why": "<p>A defect or strained region can lower the energy of a wall sitting there. Moving away then costs energy. An applied field may have to exceed a local threshold before a jump occurs.</p>"
  },
  "MCQ-40": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The integral <i>∮ H dB</i> has energy-density units. In the changed situation, Multiply by specimen volume and cycle frequency.</p>"
+  "why": "<p>One traversal of the loop loses <span class=\"fl-inline\">V|\\oint H\\,dB|</span> joules for uniform volume <span class=\"fl-inline\">V</span>. There are <span class=\"fl-inline\">f</span> such traversals each second. The product <span class=\"fl-inline\">fV|\\oint H\\,dB|</span> is the average power in watts.</p>"
  },
  "MCQ-41": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Softness describes ease of reversal. In the changed situation, A low-loss transformer or high-permeability shield.</p>"
+  "why": "<p>Transformer cores undergo repeated reversals, for which narrow loops help limit energy loss. A magnetic shield can exploit high permeability to offer a low-reluctance path for flux. Frequency and saturation level also matter when choosing a material.</p>"
  },
  "MCQ-42": {
   "answer": "A",
   "page": 25,
-  "why": "<p>High coercivity helps a permanent magnet resist demagnetization. In the changed situation, Strong anisotropy and controlled obstacles to reversal.</p>"
+  "why": "<p>Strong anisotropy increases the cost of rotating away from an easy axis. Carefully controlled grains or precipitates can hinder nucleation and growth of reversed regions. The useful strategy depends on which reversal mechanism dominates.</p>"
  },
  "MCQ-43": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Recovery reduces pinning and residual stress. In the changed situation, Introduce dislocations and degrade high permeability.</p>"
+  "why": "<p>Plastic bending often creates dislocations and residual strains that couple to magnetization. More field can then be needed to move walls through the distorted regions. The initial permeability can fall and coercivity can rise.</p>"
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Magnetocrystalline anisotropy creates easy and hard directions. In the changed situation, <i>M<sub>s</sub>/√(2)</i>.</p>"
+  "why": "<p>Project onto the unit measurement axis using the dot product. The result is <span class=\"fl-inline\">M_s\\cos45^\\circ=M_s/\\sqrt2</span>. Equivalently the dot product of the normalized directions <span class=\"fl-inline\">[100]</span> and <span class=\"fl-inline\">[110]</span> equals <span class=\"fl-inline\">1/\\sqrt2</span>.</p>"
  },
  "MCQ-45": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Long-range alternating order can yield zero net moment. In the changed situation, Magnetic neutron diffraction.</p>"
+  "why": "<p>Magnetic neutron scattering responds to the periodic arrangement of magnetic moments. Alternating order can produce peaks at a different set of wave vectors from the ordinary lattice pattern. A uniform magnetometer measures the sum and can miss the alternation.</p>"
  },
  "MCQ-46": {
   "answer": "D",
   "page": 27,
-  "why": "<p>The signed sublattice sum remains nonzero. In the changed situation, The net moment cancels at that condition.</p>"
+  "why": "<p>At compensation <span class=\"fl-inline\">M_A=M_B</span> gives <span class=\"fl-inline\">M_A-M_B=0</span>. The two sublattices can retain large individual ordered moments. Further warming can reverse the sign of the net projection if they decrease at different rates.</p>"
  },
  "MCQ-47": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Lower electrical conductivity reduces circulating-current loss. In the changed situation, No; hysteresis and dynamic losses remain.</p>"
+  "why": "<p>Reduced conduction current addresses eddy-current loss. Irreversible wall motion, relaxation of the magnetization and resonances can still convert work into heat. The loss depends on frequency, field excursion and material.</p>"
  },
  "MCQ-48": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Modern crystallography corrects an older qualitative account. In the changed situation, Historical explanations must be separated from modern microscopic knowledge.</p>"
+  "why": "<p>The microscopic assignment predicts how selective substitution affects magnetization. Removing a moment from the minority iron sublattice can increase the net moment. Treating yttrium as a large magnetic carrier would give a different explanation of the same macroscopic observation.</p>"
  },
  "MCQ-49": {
   "answer": "D",
   "page": 29,
-  "why": "<p>Competing exchange can favor a finite turn angle. In the changed situation, A uniform component along the helix axis.</p>"
+  "why": "<p>Adding a constant component along the rotation axis lifts every tip of the rotating transverse moment by the same amount. The transverse components cancel over a full turn, but the axial component survives in the spatial average.</p>"
  },
  "MCQ-50": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Magnetic structure changes the scattering amplitude and interference. In the changed situation, Long-range magnetic Bragg peaks weaken or disappear.</p>"
+  "why": "<p>Coherent addition over many cells relies on ordered correlations. Loss of long-range order removes the associated sharp magnetic contribution. Structural Bragg peaks can remain, and short-range magnetic correlations may produce diffuse scattering.</p>"
  },
  "FRQ-01": {
   "page": 30,

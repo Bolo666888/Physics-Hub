@@ -147,68 +147,74 @@ Feynman.add('2-37', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>The first stage of magnetizing many multidomain crystals is often</p>",
+   "prompt": "<p>In many multidomain crystals, what often dominates the initial magnetization of a nearly demagnetized specimen?</p>",
    "choices": [
     "Growth of each electron moment without bound.",
     "Domain-wall motion.",
     "Loss of exchange order.",
     "Nuclear fission."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Barkhausen jumps are evidence of</p>",
+   "prompt": "<p>What do Barkhausen jumps during a slow magnetization sweep reveal?</p>",
    "choices": [
     "Discrete irreversible wall events and pinning release.",
     "Perfectly smooth reversible response.",
     "No domains.",
     "Only eddy currents in vacuum."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>The hysteresis-loop area is</p>",
+   "prompt": "<p>What does the area of a closed quasistatic <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H</span> hysteresis loop represent?</p>",
    "choices": [
     "Coercivity in amperes per meter.",
     "Energy dissipated per unit volume per cycle.",
     "Saturation moment per atom.",
     "Power without multiplying by frequency."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A magnetically soft material usually has</p>",
+   "prompt": "<p>Which pair of magnetic properties typically characterizes a magnetically soft multidomain material?</p>",
    "choices": [
     "A very wide loop by requirement.",
     "No exchange interaction.",
     "Zero saturation magnetization necessarily.",
     "Low coercivity and easy wall motion."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>A magnetically hard material is designed for</p>",
+   "prompt": "<p>Which behavior is the main design goal of a magnetically hard permanent-magnet material?</p>",
    "choices": [
     "Maximum reversible wall mobility.",
     "Stable remanence and resistance to reversal.",
     "Zero anisotropy.",
     "No domain barriers."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>Annealing a mechanically damaged soft alloy often</p>",
+   "prompt": "<p>What can a suitable stress-relief anneal do to a mechanically damaged soft magnetic alloy?</p>",
    "choices": [
     "Creates unlimited coercivity.",
     "Removes all magnetic moments.",
     "Changes <i>B</i> into <i>H</i>.",
     "Reduces defects and restores wall mobility."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
@@ -219,73 +225,80 @@ Feynman.add('2-37', 'practice', {
     "The field must rotate magnetization away from an easy axis.",
     "Flux conservation fails.",
     "Electron charge changes with direction."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>Antiferromagnetism has</p>",
+   "prompt": "<p>What pattern characterizes an ideal collinear, fully compensated antiferromagnet below its ordering temperature?</p>",
    "choices": [
     "No ordered moments at any temperature.",
     "Only parallel spins.",
     "A necessary large remanence.",
     "Ordered opposite sublattices that ideally cancel."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Ferrimagnetism differs because</p>",
+   "prompt": "<p>In a simple two-sublattice picture, what generally gives a ferrimagnet a net moment despite antiparallel order?</p>",
    "choices": [
     "All moments are random.",
     "Opposite sublattices have unequal moments or populations.",
     "It has no exchange.",
     "It is identical to diamagnetism."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Ferrites are valuable at high frequency partly because</p>",
+   "prompt": "<p>Why can a ferrite suppress one important source of core loss at high frequency compared with a conducting iron core?</p>",
    "choices": [
     "They have infinite conductivity.",
     "They cannot be magnetized.",
     "Their high resistivity suppresses eddy currents.",
     "They eliminate hysteresis in every case."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>In yttrium iron garnet, the modern origin of net moment is</p>",
+   "prompt": "<p>What accounts for the net moment of yttrium iron garnet in the modern ferrimagnetic picture?</p>",
    "choices": [
     "Unequal antiparallel iron sublattices; yttrium is essentially nonmagnetic.",
     "A giant yttrium orbital moment.",
     "Parallel moments on every ion.",
     "No iron magnetism."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>A helical magnet has</p>",
+   "prompt": "<p>Which pattern of local moments describes a simple helical magnet?</p>",
    "choices": [
     "A uniform direction in every layer.",
     "No local moments.",
     "Only a spatially varying magnitude with fixed direction.",
     "A magnetization direction that rotates from layer to layer."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>Magnetic neutron diffraction is sensitive because</p>",
+   "prompt": "<p>Why is neutron diffraction sensitive to an ordered arrangement of magnetic moments?</p>",
    "choices": [
     "Neutron spin and moment couple to ordered magnetic moments.",
     "Neutrons carry electric charge <i>+e</i>.",
     "Only x rays see lattice periodicity.",
     "Magnetic order cannot diffract waves."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-37', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>What often dominates nearer hard-axis saturation?</p>",
+   "prompt": "<p>Once favorable domains have grown as far as they can, what often dominates the approach to saturation in a field along a hard crystal axis?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Creation of more equal-volume domains opposed to the field.",
+    "A reversal of the electron's intrinsic magnetic moment magnitude.",
     "Rotation of magnetization toward the field.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Thermal elimination of exchange order throughout the specimen."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What tends to increase wall pinning?</p>",
+   "prompt": "<p>What microstructural features commonly make domain-wall motion less smooth by pinning the wall?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Complete removal of defects and spatially varying stresses.",
+    "A perfectly uniform wall energy independent of position.",
+    "A specimen containing no interfaces or spatial variations in wall properties.",
     "Defects, inclusions, grain boundaries, and residual stress."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>How does one obtain total hysteresis power?</p>",
+   "prompt": "<p>How is total average hysteresis power estimated from the energy per unit volume enclosed by a quasistatic loop that repeats unchanged?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Divide by both specimen volume and cycle frequency.",
+    "Divide the per-volume energy by frequency and multiply by volume.",
     "Multiply by specimen volume and cycle frequency.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Multiply by area of the specimen alone."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Which application often wants softness?</p>",
+   "prompt": "<p>Which application generally benefits from a magnetically soft material?</p>",
    "choices": [
     "A low-loss transformer or high-permeability shield.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A permanent magnet required to withstand a large opposing field.",
+    "A recording grain required to preserve its orientation against accidental reversal.",
+    "A magnetic latch required to retain a strong field after removal of the drive."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Which microstructural feature can help?</p>",
+   "prompt": "<p>Which microstructural strategy can increase resistance to magnetization reversal in a hard magnetic material?</p>",
    "choices": [
     "Strong anisotropy and controlled obstacles to reversal.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Remove all anisotropy and maximize reversible wall motion.",
+    "Keep every wall completely free of any pinning barrier.",
+    "Increase mobile wall density while minimizing every barrier to nucleation."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What can bending beyond the elastic limit do?</p>",
+   "prompt": "<p>What can bending a high-permeability alloy beyond its elastic limit do to the magnetic response?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It necessarily increases permeability by removing residual stresses.",
     "Introduce dislocations and degrade high permeability.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It cannot affect the domain structure because the chemical composition is unchanged.",
+    "It eliminates the interaction between magnetization and strain."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What projection arises from a 45-degree easy axis?</p>",
+   "prompt": "<p>A domain moment of magnitude <span class=\"fl-inline\">M_s</span> lies along an easy axis at <span class=\"fl-inline\">45^\\circ</span> to the measuring direction. What component is measured along that direction?</p>",
    "choices": [
-    "<i>M<sub>s</sub>/√(2)</i>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">M_s/\\sqrt2</span>.",
+    "<span class=\"fl-inline\">M_s/2</span>.",
+    "<span class=\"fl-inline\">\\sqrt2\\,M_s</span>.",
+    "<span class=\"fl-inline\">M_s</span> independently of orientation."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What probe directly reveals alternating order?</p>",
+   "prompt": "<p>Which measurement can directly reveal the alternating spatial pattern of ordered magnetic moments in a compensated antiferromagnet?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A measurement of total mass alone.",
+    "A measurement only of the average magnetic moment at zero applied field.",
     "Magnetic neutron diffraction.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A measurement of the specimen's external dimensions alone."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>What happens if the sublattice magnitudes become equal?</p>",
+   "prompt": "<p>If the two antiparallel sublattice contributions of a ferrimagnet become equal in magnitude at one temperature below its ordering point, what happens to the net moment?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It reaches the sum of both moment magnitudes.",
+    "It must be exactly half its saturation value.",
+    "Both sublattices must lose all local order at that temperature.",
     "The net moment cancels at that condition."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Does high resistivity guarantee zero loss?</p>",
+   "prompt": "<p>Does the large electrical resistivity of a magnetic ferrite guarantee zero magnetic power loss at finite frequency?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "No; hysteresis and dynamic losses remain.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes. Magnetic dissipation always requires a macroscopic conduction current.",
+    "Yes. Insulators have no magnetic moments to reverse.",
+    "No. Hysteretic and dynamic magnetic losses can remain.",
+    "No. High resistivity requires large eddy currents in every cycle."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Why state this correction?</p>",
+   "prompt": "<p>Why is it important to distinguish the historical explanation of yttrium iron garnet from the modern assignment of magnetic moments to crystallographic sites?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "Historical explanations must be separated from modern microscopic knowledge.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Both assignments make identical predictions for every site-selective substitution.",
+    "A net moment is sufficient proof that every ion carries a parallel magnetic moment.",
+    "The measured net moment alone cannot establish which ions carry it. Site-dependent evidence can test the proposed mechanism.",
+    "Knowing the number of metal ions determines their spin directions without reference to the crystal sites."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What does a conical state add?</p>",
+   "prompt": "<p>What additional component distinguishes a conical arrangement from a planar helix rotating about the same axis?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "A constant component perpendicular to the axis while the axial component remains zero.",
+    "A vanishing moment magnitude on every second layer.",
+    "An alternating axial component whose sum over a period must be zero.",
     "A uniform component along the helix axis."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>What happens above the ordering temperature?</p>",
+   "prompt": "<p>What usually happens to Bragg peaks specific to long-range magnetic order as a sample is warmed through its ordering temperature?</p>",
    "choices": [
     "Long-range magnetic Bragg peaks weaken or disappear.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "All structural Bragg peaks must disappear simultaneously.",
+    "The magnetic peaks always double in intensity as order is lost.",
+    "The same sharp magnetic pattern must remain because the number of atoms is unchanged."
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",
