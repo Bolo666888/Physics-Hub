@@ -141,6 +141,12 @@ Feynman.add('1-24', 'lessons', [
    {
     "body": "<p>An exponential envelope is evidence for a linear damping rate, but it is not proof of a unique microscopic mechanism. Coulomb friction can produce nearly linear amplitude decrease per cycle until sticking. Quadratic drag can give amplitude-dependent decay. Internal material loss may be described more naturally by a complex stiffness. Multiple modes can create beating that masquerades as nonexponential damping.</p><p>Plotting <i>ln</i> of peak amplitude versus time tests a single exponential: it should be a straight line. Curvature may indicate noise floor, changing damping, multiple modes, or an offset. Fit uncertainty must include peak-picking, timebase calibration, baseline, and the chosen fit interval.</p>",
     "heading": "Nonviscous and nonlinear decay"
+   },
+   {
+    "heading": "Self-check - A single crossing at critical damping",
+    "kind": "check",
+    "body": "<p>A critically damped oscillator has <span class=\"fl-inline\">\\omega_0=5.0\\ \\mathrm{s^{-1}}</span> and <span class=\"fl-inline\">x(0)=0.10\\ \\mathrm m</span>. Compare release from rest with a launch toward equilibrium at <span class=\"fl-inline\">v(0)=-1.0\\ \\mathrm{m/s}</span>. Does either trajectory cross zero? Could it cross more than once?</p>",
+    "answer": "<p>Differentiate <span class=\"fl-inline\">x=(C+Dt)e^{-\\omega_0t}</span> at <span class=\"fl-inline\">t=0</span>. Then <span class=\"fl-inline\">C=x(0)</span> and <span class=\"fl-inline\">D=v(0)+\\omega_0 C</span>. From rest, <span class=\"fl-inline\">D=+0.50\\ \\mathrm{m/s}</span> and the bracket stays positive. For the launch, <span class=\"fl-inline\">D=-0.50\\ \\mathrm{m/s}</span>, so</p><span class=\"fl-display\">t_{\\rm cross}=-C/D=0.20\\ \\mathrm s.</span><p>The exponential stays positive. A nonzero linear factor has at most one zero, so the second trajectory crosses once and then approaches equilibrium from below without ringing.</p>"
    }
   ]
  },
