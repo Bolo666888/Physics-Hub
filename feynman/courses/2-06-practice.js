@@ -3,90 +3,98 @@ Feynman.add('2-06', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which equation governs electrostatic potential where charge density is <i>ρ</i>?</p>",
+   "prompt": "<p>In vacuum with volume charge density <span class=\"fl-inline\">\\rho</span>, which equation governs the electrostatic potential?</p>",
    "choices": [
-    "∇ <i><sup>2</sup>φ=+ρ/ε<sub>0</sub></i>",
-    "∇ <i>φ=ρ/ε<sub>0</sub></i>",
-    "∇ <i><sup>2</sup>φ=-ρ/ε<sub>0</sub></i>",
-    "∇ <i>×φ=</i> <b><i>0</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\nabla^2\\phi=+\\rho/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\nabla\\phi=\\rho/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\nabla^2\\phi=-\\rho/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\nabla\\phi=\\rho/\\epsilon_0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>A student analyzing poisson equation claims: '∇ <i><sup>2</sup>φ=+ρ/ε<sub>0</sub></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A vacuum region has <span class=\"fl-inline\">\\phi=V_0-a(x^2+y^2+z^2)</span> with <span class=\"fl-inline\">a&gt;0</span>. What charge density is present?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because taking divergence of the negative potential gradient gives the Laplacian with a minus sign",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">-6a\\epsilon_0</span>",
+    "<span class=\"fl-inline\">+6a\\epsilon_0</span>",
+    "<span class=\"fl-inline\">-2a\\epsilon_0</span>",
+    "<span class=\"fl-inline\">0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>What equation holds in a charge-free electrostatic region?</p>",
    "choices": [
-    "<i>φ=0</i> everywhere",
-    "∇ <i>φ=</i> <b><i>0</i></b> everywhere",
-    "∇ <i><sup>2</sup>φ=0</i>",
-    "∇ <i><sup>2</sup>φ=1</i>"
-   ]
+    "<span class=\"fl-inline\">\\phi=0</span> everywhere",
+    "<span class=\"fl-inline\">\\nabla\\phi=\\mathbf0</span> everywhere",
+    "<span class=\"fl-inline\">\\nabla^2\\phi=0</span>",
+    "<span class=\"fl-inline\">\\nabla^2\\phi=1\\,\\mathrm{V/m^2}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>A student analyzing laplace equation claims: '<i>φ=0</i> everywhere' Which assessment is most precise?</p>",
+   "prompt": "<p>Two large plates at <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">x=d</span> are held at <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">V&gt;0</span>. Ignore edges and assume a charge-free gap. What is the potential at the midpoint?</p>",
    "choices": [
-    "The claim fails because zero volume charge makes the potential harmonic but need not make it constant or zero",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">V/2</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">V</span>",
+    "<span class=\"fl-inline\">V/4</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>What follows when potential is specified on the complete boundary of a Poisson problem?</p>",
+   "prompt": "<p>In a bounded region with a fixed charge density, what follows when the potential is specified on the entire boundary?</p>",
    "choices": [
     "A uniform field may always be added.",
     "At most one solution satisfies the equation and all boundary values.",
     "Only total charge can be determined.",
-    "Behavior at infinity may be ignored."
-   ]
+    "The potential remains free up to any additive constant."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A student analyzing dirichlet uniqueness claims: 'A uniform field may always be added.' Which assessment is most precise?</p>",
+   "prompt": "<p>Parallel plates at <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">x=d</span> have fixed potentials. A student adds <span class=\"fl-inline\">-E_0x</span> to the solution for some <span class=\"fl-inline\">E_0\\ne0</span>. Which statement identifies the issue?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because the difference of two candidates is harmonic and zero on the boundary, forcing it to vanish",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "The added term changes the volume charge density.",
+    "The added term gives a nonzero curl to the field.",
+    "The potential on the second plate changes by <span class=\"fl-inline\">-E_0d</span>.",
+    "Both boundary values and the electric field are unchanged."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Why does a pure normal-derivative boundary problem leave one potential constant free?</p>",
+   "prompt": "<p>Why can a constant be added to the solution of a compatible electrostatic problem prescribing only normal derivatives on the boundary?</p>",
    "choices": [
     "Adding a constant changes neither the derivatives nor the field.",
     "Every normal derivative is zero.",
     "Charge density may be changed afterward.",
     "A constant changes all potential differences."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>A student analyzing neumann constant claims: 'Every normal derivative is zero.' Which assessment is most precise?</p>",
+   "prompt": "<p>On the interval <span class=\"fl-inline\">0&lt;x&lt;L</span> the potential obeys <span class=\"fl-inline\">\\phi''=0</span> with outward normal derivatives <span class=\"fl-inline\">-a</span> at <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">+a</span> at <span class=\"fl-inline\">L</span>, where <span class=\"fl-inline\">a&gt;0</span>. Which family solves the problem?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because the gradient annihilates a constant and therefore preserves every prescribed normal derivative"
-   ]
+    "<span class=\"fl-inline\">\\phi=C</span>",
+    "<span class=\"fl-inline\">\\phi=-ax+C</span>",
+    "<span class=\"fl-inline\">\\phi=ax^2/L+C</span>",
+    "<span class=\"fl-inline\">\\phi=ax+C</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -97,18 +105,20 @@ Feynman.add('2-06', 'practice', {
     "From source midpoint to every observer.",
     "From the negative charge to the positive charge.",
     "Perpendicular to the separation."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>A student analyzing dipole direction claims: 'From positive to negative.' Which assessment is most precise?</p>",
+   "prompt": "<p>The charges <span class=\"fl-inline\">-q</span> and <span class=\"fl-inline\">+q</span> lie at <span class=\"fl-inline\">x=-2a</span> and <span class=\"fl-inline\">x=a</span>, with <span class=\"fl-inline\">a,q&gt;0</span>. What is the electric dipole moment?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because the convention is <b><i>p</i></b> <i>=q</i> <b><i>d</i></b> with <b><i>d</i></b> directed from negative to positive"
-   ]
+    "<span class=\"fl-inline\">-3qa\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">-qa\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">qa\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">3qa\\hat{\\mathbf x}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",

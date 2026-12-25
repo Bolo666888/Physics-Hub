@@ -2,52 +2,52 @@ Feynman.add('2-06', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Taking divergence of the negative potential gradient gives the Laplacian with a minus sign.</p>"
+  "why": "<p>Gauss's law in differential form is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0</span>. Substitute <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>. The divergence of a gradient is the Laplacian, giving</p><span class=\"fl-display\">-\\nabla^2\\phi=\\frac{\\rho}{\\epsilon_0}.</span><p>Moving the minus sign to the source gives Poisson's equation.</p>"
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The stated claim substitutes '∇ <i><sup>2</sup>φ=+ρ/ε<sub>0</sub></i>' for the valid conclusion '∇ <i><sup>2</sup>φ=-ρ/ε<sub>0</sub></i>.' taking divergence of the negative potential gradient gives the Laplacian with a minus sign.</p>"
+  "why": "<p>Each second derivative contributes <span class=\"fl-inline\">-2a</span>, so the Laplacian is <span class=\"fl-inline\">-6a</span>. The source density is <span class=\"fl-inline\">-\\epsilon_0\\nabla^2\\phi=6a\\epsilon_0</span>. As a check the field <span class=\"fl-inline\">2a\\mathbf r</span> points outward, as expected for positive charge.</p>"
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Zero volume charge makes the potential harmonic but need not make it constant or zero.</p>"
+  "why": "<p>Setting <span class=\"fl-inline\">\\rho=0</span> in Poisson's equation gives Laplace's equation. It constrains the sum of second derivatives. A potential linear in position has zero second derivatives and can still produce a uniform field imposed by external electrodes.</p>"
  },
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The stated claim substitutes '<i>φ=0</i> everywhere' for the valid conclusion '∇ <i><sup>2</sup>φ=0</i>.' zero volume charge makes the potential harmonic but need not make it constant or zero.</p>"
+  "why": "<p>With plane symmetry, Laplace's equation gives <span class=\"fl-inline\">d^2\\phi/dx^2=0</span>. The slope must be constant, so the solution joining the given endpoints is <span class=\"fl-inline\">\\phi(x)=Vx/d</span>. The halfway point is at <span class=\"fl-inline\">V/2</span>. A charge-free gap can sustain a nonzero potential gradient.</p>"
  },
  "MCQ-05": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The difference of two candidates is harmonic and zero on the boundary, forcing it to vanish.</p>"
+  "why": "<p>The difference between two solutions with identical sources is harmonic. If both also match the prescribed potential at every boundary point, their difference vanishes there. The maximum principle then makes it zero everywhere. Specifying only part of the boundary would leave the problem incomplete.</p>"
  },
  "MCQ-06": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The stated claim substitutes 'A uniform field may always be added.' for the valid conclusion 'At most one solution satisfies the equation and all boundary values..' the difference of two candidates is harmonic and zero on the boundary, forcing it to vanish.</p>"
+  "why": "<p>Adding a uniform field <span class=\"fl-inline\">E_0\\hat{\\mathbf x}</span> corresponds to adding <span class=\"fl-inline\">-E_0x+C</span> to the potential. Set <span class=\"fl-inline\">C=0</span> to preserve the left boundary. The change at the right boundary is then <span class=\"fl-inline\">-E_0d</span>. The new field solves the same source equation but violates the voltage data.</p>"
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The gradient annihilates a constant and therefore preserves every prescribed normal derivative.</p>"
+  "why": "<p>A uniform change <span class=\"fl-inline\">\\phi\\mapsto\\phi+C</span> leaves the normal derivative and all potential differences unchanged. In a connected region with compatible Neumann data and fixed sources, the gradient is unique. Specifying the potential at one point fixes the remaining constant.</p>"
  },
  "MCQ-08": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The stated claim substitutes 'Every normal derivative is zero.' for the valid conclusion 'Adding a constant changes neither the derivatives nor the field..' the gradient annihilates a constant and therefore preserves every prescribed normal derivative.</p>"
+  "why": "<p>The potential can be <span class=\"fl-inline\">\\phi=ax+C</span>. Its normal derivatives at <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">L</span> are <span class=\"fl-inline\">-a</span> and <span class=\"fl-inline\">+a</span>, respectively, because the two outward normals are opposite. Any common <span class=\"fl-inline\">C</span> works. Prescribing derivatives does not force them to vanish.</p>"
  },
  "MCQ-09": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The convention is <b><i>p</i></b> <i>=q</i> <b><i>d</i></b> with <b><i>d</i></b> directed from negative to positive.</p>"
+  "why": "<p>From <span class=\"fl-inline\">\\mathbf p=\\sum_i q_i\\mathbf r_i</span> the two contributions give <span class=\"fl-inline\">\\mathbf p=q(\\mathbf r_+-\\mathbf r_-)</span> for charges <span class=\"fl-inline\">\\pm q</span> with <span class=\"fl-inline\">q&gt;0</span>. The displacement starts at the negative charge and ends at the positive charge. Its product with <span class=\"fl-inline\">q</span> has units of coulomb meters.</p>"
  },
  "MCQ-10": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The stated claim substitutes 'From positive to negative.' for the valid conclusion 'From the negative charge to the positive charge..' the convention is <b><i>p</i></b> <i>=q</i> <b><i>d</i></b> with <b><i>d</i></b> directed from negative to positive.</p>"
+  "why": "<p>The two terms point the same way in the moment sum. The contribution of the negative charge is <span class=\"fl-inline\">(-q)(-2a)=2qa</span> and the contribution of the positive charge is <span class=\"fl-inline\">qa</span>. Their sum is <span class=\"fl-inline\">3qa</span> along <span class=\"fl-inline\">+x</span>. Translating the origin cannot change this moment since the total charge is zero.</p>"
  },
  "MCQ-11": {
   "answer": "A",
