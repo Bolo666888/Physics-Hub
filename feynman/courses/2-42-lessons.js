@@ -495,22 +495,22 @@ Feynman.add('2-42', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Compare an accelerometer on a table with one in an ideal freely falling capsule.</p><p><b>Plan.</b> Distinguish coordinate acceleration from proper acceleration.</p><p><b>Solution.</b> The supported instrument reads approximately <i>g</i> upward because the table pushes it off a geodesic; the freely falling instrument reads zero apart from tidal and nonideal effects.</p><p><b>Interpretation.</b> Weight is support force in the local relativistic description.</p><p><b>Verification.</b> Both descriptions recover falling relative to the ground.</p><p><b>Extension.</b> Consider an orbiting satellite.</p>",
+    "body": "<p><b>Problem.</b> Compare accelerometers on a table, in a falling capsule and in an orbiting satellite.</p><p><b>Solution.</b> An accelerometer measures proper acceleration from support or propulsion. Near Earth use the local low-speed relation <span class=\"fl-inline\">\\mathbf a_{\\rm read}\\simeq\\mathbf a_{\\rm coord}-\\mathbf g</span>. With upward positive,</p><span class=\"fl-display\">a_{\\rm table}=0-(-g)=g,\\qquad a_{\\rm fall}=(-g)-(-g)=0.</span><p>The table pushes the instrument away from free fall. Inside an ideal falling capsule the instrument and its test mass follow the same free motion locally.</p><p><b>Check.</b> A freely orbiting satellite also reads zero proper acceleration. Its nonzero centripetal acceleration in Earth-centered coordinates is the gravitational acceleration. Drag, thrust or tidal differences across a finite instrument can affect actual readings.</p>",
     "heading": "Worked Example 9 - Supported versus falling accelerometer",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Use <i>g<sub>00</sub>≈1+2Φ/c<sup>2</sup></i> for slow motion.</p><p><b>Plan.</b> Keep the leading time-time connection in the spatial geodesic equation.</p><p><b>Solution.</b> The equation reduces to <i>d<sup>2</sup></i> <b><i>x</i></b> <i>/dt<sup>2</sup>=-</i> ∇ <i>Φ</i>.</p><p><b>Interpretation.</b> Newton's gravitational acceleration is the weak-field limit of spacetime geometry.</p><p><b>Verification.</b> Test mass cancels.</p><p><b>Extension.</b> Identify terms neglected at relativistic speed.</p>",
+    "body": "<p><b>Problem.</b> Recover Newton’s acceleration from <span class=\"fl-inline\">g_{00}\\simeq1+2\\Phi/c^2</span> for a slow particle in a weak static field.</p><p><b>Solution.</b> Use <span class=\"fl-inline\">x^0=ct</span>, the positive-time metric convention and negligible mixed time–space components. To leading order <span class=\"fl-inline\">g^{ij}\\simeq-\\delta^{ij}</span>. The dominant spatial connection is</p><span class=\"fl-display\">\\Gamma^i{}_{00}=-\\tfrac12 g^{ij}\\partial_j g_{00}\\simeq\\frac{\\partial_i\\Phi}{c^2}.</span><p>Since <span class=\"fl-inline\">dt/d\\tau\\simeq1</span>, the spatial geodesic equation reduces to</p><span class=\"fl-display\">\\frac{d^2x^i}{dt^2}\\simeq-c^2\\Gamma^i{}_{00}=-\\partial_i\\Phi.</span><p><b>Check.</b> For <span class=\"fl-inline\">\\Phi=-GM/r</span> the acceleration points inward and contains no test mass. At relativistic speeds the velocity-dependent connection terms and the distinction between <span class=\"fl-inline\">t</span> and <span class=\"fl-inline\">\\tau</span> must be retained.</p>",
     "heading": "Worked Example 10 - Newtonian geodesic limit",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A region outside a spherical star contains no matter. Must spacetime be flat?</p><p><b>Plan.</b> Separate Ricci curvature from full Riemann curvature.</p><p><b>Solution.</b> Without cosmological constant, vacuum gives <i>R<sub>μν</sub>=0</i>, but Weyl curvature and tidal components of <span class=\"fl-inline\">R^\\rho{}_{\\sigma\\mu\\nu}</span> remain nonzero.</p><p><b>Interpretation.</b> The exterior gravitational field is curvature in vacuum.</p><p><b>Verification.</b> Far away, curvature decreases toward zero.</p><p><b>Extension.</b> Name another vacuum-curvature phenomenon.</p>",
+    "body": "<p><b>Problem.</b> A region outside a spherical star is empty. Must its spacetime be flat?</p><p><b>Solution.</b> Set <span class=\"fl-inline\">T_{\\mu\\nu}=0</span> and <span class=\"fl-inline\">\\Lambda=0</span>. Taking the trace of the four-dimensional Einstein equation gives <span class=\"fl-inline\">R-2R=0</span>, so <span class=\"fl-inline\">R=0</span> and then <span class=\"fl-inline\">R_{\\mu\\nu}=0</span>. This contraction leaves the Weyl curvature unconstrained by that algebraic equation.</p><p><b>Tidal check.</b> In the weak exterior field, the relative accelerations per separation along three principal directions are</p><span class=\"fl-display\">\\frac{GM}{r^3}(2,-1,-1).</span><p>The sum vanishes, yet the individual tidal effects remain at finite <span class=\"fl-inline\">r</span> and fall as <span class=\"fl-inline\">r^{-3}</span>. A gravitational wave traveling through vacuum is another example of curvature with vanishing Ricci tensor.</p>",
     "heading": "Worked Example 11 - Vacuum curvature",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Check the coupling multiplying stress-energy.</p><p><b>Plan.</b> Compare curvature units with energy-density units.</p><p><b>Solution.</b> The factor <i>G/c<sup>4</sup></i> converts <i>T<sub>μν</sub></i> to inverse-length-squared curvature; the geometric normalization is <i>8π G/c<sup>4</sup></i>.</p><p><b>Interpretation.</b> The small coupling explains weak curvature for ordinary densities.</p><p><b>Verification.</b> The Newtonian limit fixes the numerical factor.</p><p><b>Extension.</b> Include a cosmological constant with inverse-length-squared units.</p>",
+    "body": "<p><b>Problem.</b> Check the units of the gravitational coupling to stress-energy. What fixes its numerical factor?</p><p><b>Solution.</b> With time coordinate <span class=\"fl-inline\">ct</span>, stress-energy components in an orthonormal frame have energy-density units. Multiplying by <span class=\"fl-inline\">G/c^4</span> gives</p><span class=\"fl-display\">\\frac{\\mathrm{m^3/(kg\\,s^2)}}{\\mathrm{m^4/s^4}}\\frac{\\mathrm{kg}}{\\mathrm{m\\,s^2}}=\\mathrm{m^{-2}},</span><p>the dimensions of curvature. Dimensions alone leave the numerical multiplier free.</p><p><b>Newtonian check.</b> For slowly moving matter with negligible pressure and <span class=\"fl-inline\">\\Lambda=0</span>, the leading time component gives <span class=\"fl-inline\">G_{00}\\simeq2\\nabla^2\\Phi/c^2</span> and <span class=\"fl-inline\">T_{00}\\simeq\\rho c^2</span>. Matching <span class=\"fl-inline\">\\nabla^2\\Phi=4\\pi G\\rho</span> fixes the coupling at <span class=\"fl-inline\">8\\pi G/c^4</span>. A term <span class=\"fl-inline\">\\Lambda g_{\\mu\\nu}</span> on the geometric side requires <span class=\"fl-inline\">[\\Lambda]=\\mathrm{m^{-2}}</span>.</p>",
     "heading": "Worked Example 12 - Einstein-equation dimensions",
     "kind": "example"
    },
@@ -545,16 +545,16 @@ Feynman.add('2-42', 'lessons', [
     "answer": "<p><b>Answer.</b> A light ray in vacuum follows a null geodesic in geometric optics. Its proper time is zero along the entire path. Use an affine parameter to distinguish events on it.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Does vacuum Einstein curvature mean flat spacetime?</p>",
+    "body": "<p><b>Question.</b> Does the vacuum Einstein equation require flat spacetime?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Ricci curvature may vanish while Weyl and full Riemann curvature remain.</p>"
+    "answer": "<p><b>Answer.</b> Without a cosmological constant it sets <span class=\"fl-inline\">R_{\\mu\\nu}=0</span>. Flatness would require every component of the full Riemann tensor to vanish. Vacuum tidal fields can still stretch and compress neighboring free trajectories.</p>"
    },
    {
     "body": "<p><b>Question.</b> What sources Einstein's equation?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The full stress-energy tensor, including energy, momentum, pressure, and stress.</p>"
+    "answer": "<p><b>Answer.</b> The stress-energy tensor <span class=\"fl-inline\">T_{\\mu\\nu}</span> contains energy density, momentum and energy flux, pressure and shear stress. For slowly moving matter with modest pressure, <span class=\"fl-inline\">T_{00}\\simeq\\rho c^2</span> gives the dominant Newtonian source.</p>"
    }
   ]
  },
