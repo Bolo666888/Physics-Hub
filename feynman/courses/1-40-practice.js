@@ -243,24 +243,26 @@ Feynman.add('1-40', 'practice', {
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>The equilibrium distribution of one Cartesian velocity component is</p>",
+   "prompt": "<p>In a classical ideal gas at rest, the equilibrium distribution of a Cartesian velocity component is</p>",
    "choices": [
     "Uniform from minus infinity to infinity.",
     "Nonzero only at one speed.",
     "Gaussian in that component.",
     "Proportional to positive exponential kinetic energy."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>Why does the Maxwell speed distribution contain a factor <i>v<sup>2</sup></i>?</p>",
+   "prompt": "<p>Why does the Maxwell speed distribution contain a factor <span class=\"fl-inline\">v^2</span>?</p>",
    "choices": [
     "Kinetic energy is linear in speed.",
-    "Every molecule has two dimensions only.",
-    "A shell in three-dimensional velocity space has volume proportional to <i>v<sup>2</sup>dv</i>.",
-    "Normalization forbids an exponential."
-   ]
+    "A ring in two dimensions has circumference proportional to <span class=\"fl-inline\">v^2</span>.",
+    "A shell in three-dimensional velocity space has volume proportional to <span class=\"fl-inline\">v^2\\,dv</span>.",
+    "Normalization removes the exponential."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
@@ -271,51 +273,56 @@ Feynman.add('1-40', 'practice', {
     "Its maximum.",
     "Infinite.",
     "Negative."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 10,
-   "prompt": "<p>Which ordering is correct?</p>",
+   "prompt": "<p>For a Maxwell gas, how do the most probable speed <span class=\"fl-inline\">v_{\\rm mp}</span>, mean speed <span class=\"fl-inline\">\\langle v\\rangle</span> and root-mean-square speed <span class=\"fl-inline\">v_{\\rm rms}</span> compare?</p>",
    "choices": [
-    "<i>v<sub>rms</sub>&lt;mean(v)&lt;v<sub>mp</sub></i>",
-    "<i>v<sub>mp</sub>&lt;mean(v)&lt;v<sub>rms</sub></i>",
+    "<span class=\"fl-inline\">v_{\\rm rms}&lt;\\langle v\\rangle&lt;v_{\\rm mp}</span>",
+    "<span class=\"fl-inline\">v_{\\rm mp}&lt;\\langle v\\rangle&lt;v_{\\rm rms}</span>",
     "All three are identical.",
-    "<i>mean(v)&lt;v<sub>mp</sub>&lt;v<sub>rms</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\langle v\\rangle&lt;v_{\\rm mp}&lt;v_{\\rm rms}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
    "page": 10,
-   "prompt": "<p>Most-probable speed is</p>",
+   "prompt": "<p>What is the most probable speed in a classical Maxwell gas?</p>",
    "choices": [
-    "<i>√(3kT/m)</i>",
-    "<i>√(8kT/(π m))</i>",
-    "<i>√(2kT/m)</i>",
-    "<i>kT/m</i>"
-   ]
+    "<span class=\"fl-inline\">\\sqrt{3kT/m}</span>",
+    "<span class=\"fl-inline\">\\sqrt{8kT/(\\pi m)}</span>",
+    "<span class=\"fl-inline\">\\sqrt{2kT/m}</span>",
+    "<span class=\"fl-inline\">kT/m</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>Root-mean-square speed is</p>",
+   "prompt": "<p>What is the root-mean-square speed in a classical Maxwell gas?</p>",
    "choices": [
-    "<i>√(2kT/m)</i>",
-    "<i>√(3kT/m)</i>",
-    "<i>3kT/m</i>",
-    "<i>√(m/(3kT))</i>"
-   ]
+    "<span class=\"fl-inline\">\\sqrt{2kT/m}</span>",
+    "<span class=\"fl-inline\">\\sqrt{3kT/m}</span>",
+    "<span class=\"fl-inline\">3kT/m</span>",
+    "<span class=\"fl-inline\">\\sqrt{m/(3kT)}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>The molecules passing through a tiny aperture are biased toward</p>",
+   "prompt": "<p>In molecular flow through a tiny aperture, how does the sample crossing the hole differ from the gas on its inner side?</p>",
    "choices": [
     "Exactly zero normal speed.",
     "Lower mass only, independent of velocity.",
     "Larger outward normal speeds.",
     "The same unweighted bulk sample in every respect."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -326,29 +333,32 @@ Feynman.add('1-40', 'practice', {
     "Position only.",
     "Energy without a Jacobian in every variable.",
     "A finite velocity range to give a probability."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 11,
-   "prompt": "<p>For a classical quadratic degree of freedom, equipartition assigns mean energy</p>",
+   "prompt": "<p>What mean energy does classical equipartition assign to one independent quadratic term at temperature <span class=\"fl-inline\">T</span>?</p>",
    "choices": [
-    "<i>kT</i>",
-    "<i>2kT</i>",
-    "<i>kT/2</i>",
+    "<span class=\"fl-inline\">kT</span>",
+    "<span class=\"fl-inline\">2kT</span>",
+    "<span class=\"fl-inline\">kT/2</span>",
     "Zero at every nonzero temperature"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
    "page": 11,
-   "prompt": "<p>A monatomic ideal gas has classical <i>γ</i> equal to</p>",
+   "prompt": "<p>What is the classical heat-capacity ratio <span class=\"fl-inline\">\\gamma=C_P/C_V</span> for a monatomic ideal gas?</p>",
    "choices": [
-    "<i>7/5</i>",
-    "<i>9/7</i>",
-    "<i>5/3</i>",
-    "<i>1</i>"
-   ]
+    "<span class=\"fl-inline\">7/5</span>",
+    "<span class=\"fl-inline\">9/7</span>",
+    "<span class=\"fl-inline\">5/3</span>",
+    "<span class=\"fl-inline\">1</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",

@@ -202,52 +202,102 @@ Feynman.add('1-40', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Its density is proportional to <span class=\"fl-inline\">e^{-mv_x^2/(2kT)}</span>. The decisive check is: Boltzmann kinetic energy yields a normal component distribution.</p>"
+  "why": "<p>For a classical gas at rest, the energy of one component is <span class=\"fl-inline\">mv_x^2/2</span>. Its Boltzmann weight gives the normalized density</p><span class=\"fl-display\">f_x(u)=\\sqrt{\\frac{m}{2\\pi kT}}\\,e^{-mu^2/(2kT)}.</span><p>It is symmetric about zero with variance <span class=\"fl-inline\">kT/m</span>.</p>",
+  "other": {
+   "A": "<p>A constant positive density integrated over the entire real line would have infinite total probability.</p>",
+   "B": "<p>A fixed temperature specifies a mean energy, leaving a range of possible velocities.</p>",
+   "D": "<p>With a positive sign the density would grow at large <span class=\"fl-inline\">|v_x|</span> and could never be normalized.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Many velocity vectors share the same speed; the shell state count grows with radius squared. The decisive check is: distinguish a component distribution from a radial speed distribution.</p>"
+  "why": "<p>Collect all vectors whose lengths lie between <span class=\"fl-inline\">v</span> and <span class=\"fl-inline\">v+dv</span>. They form a spherical shell of volume</p><span class=\"fl-display\">d^3v_{\\rm shell}=4\\pi v^2\\,dv.</span><p>Multiplying the density per unit velocity volume by that shell volume counts all the directions at that speed.</p>",
+  "other": {
+   "A": "<p>Kinetic energy is quadratic in speed. It supplies the exponent and gives no count of directions.</p>",
+   "B": "<p>A two-dimensional ring has circumference <span class=\"fl-inline\">2\\pi v</span> and would supply only one power of speed.</p>",
+   "D": "<p>The exponential is essential to make the integral converge at high speed.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Although the Boltzmann factor is largest at zero, the velocity-space shell factor <i>v<sup>2</sup></i> vanishes there. The decisive check is: include density of states when converting variables.</p>"
+  "why": "<p>The Maxwell density per unit speed is <span class=\"fl-inline\">C v^2 e^{-mv^2/(2kT)}</span>. At <span class=\"fl-inline\">v=0</span> the exponential is one, while the shell factor is zero. A small positive interval near zero still contains some molecules.</p>",
+  "other": {
+   "B": "<p>The density per unit velocity-space volume peaks at the origin. The speed density includes the shrinking shell area.</p>",
+   "C": "<p>The exponential and normalization are finite at the origin and no inverse power of speed occurs.</p>",
+   "D": "<p>A probability density is nonnegative at every speed.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The positive high-speed tail raises the mean and raises the square-weighted RMS still further. The decisive check is: know which statistic weights the tail most.</p>"
+  "why": "<p>In units of <span class=\"fl-inline\">\\sqrt{kT/m}</span> the mode, mean and root-mean-square speed are respectively</p><span class=\"fl-display\">\\sqrt{2}&lt;\\sqrt{8/\\pi}&lt;\\sqrt{3}.</span><p>The high-speed tail pulls the mean above the peak. Squaring before averaging gives the fastest molecules extra weight.</p>",
+  "other": {
+   "A": "<p>The variance <span class=\"fl-inline\">\\langle v^2\\rangle-\\langle v\\rangle^2</span> is positive, so the root-mean-square speed exceeds the mean.</p>",
+   "C": "<p>Equality of mean and root-mean-square speeds would require every molecule to have the same speed.</p>",
+   "D": "<p>The mean coefficient <span class=\"fl-inline\">\\sqrt{8/\\pi}</span> exceeds the peak coefficient <span class=\"fl-inline\">\\sqrt 2</span>.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Differentiating the Maxwell speed density locates its peak. The decisive check is: do not confuse peak, mean, and RMS formulas.</p>"
+  "why": "<p>Maximize the speed density <span class=\"fl-inline\">f(v)</span> by differentiating its logarithm for <span class=\"fl-inline\">v&gt;0</span>. At the peak</p><span class=\"fl-display\">0=\\frac{d\\ln f}{dv}=\\frac{2}{v}-\\frac{mv}{kT}.</span><p>Thus <span class=\"fl-inline\">v_{\\rm mp}=\\sqrt{2kT/m}</span>. The density vanishes at zero and tends to zero at infinity.</p>",
+  "other": {
+   "A": "<p>This is the square root of the mean square, obtained from the three energy components.</p>",
+   "B": "<p>This is the integral of speed times probability density, which gives the mean speed.</p>",
+   "D": "<p>Energy divided by mass has units of speed squared.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Equipartition gives <i>mmean(v<sup>2</sup>)/2=3kT/2</i>. The decisive check is: take the square root after finding mean square.</p>"
+  "why": "<p>Three independent velocity components each contribute a mean square <span class=\"fl-inline\">kT/m</span>. Adding and then taking the square root gives</p><span class=\"fl-display\">v_{\\rm rms}=\\sqrt{\\langle v^2\\rangle}=\\sqrt{3kT/m}.</span>",
+  "other": {
+   "A": "<p>A factor two appears when locating the peak of the speed density. Its second moment counts three components.</p>",
+   "C": "<p>This gives <span class=\"fl-inline\">\\langle v^2\\rangle</span>. Taking its square root restores the units of speed.</p>",
+   "D": "<p>This expression has units of time per length, the reciprocal of a speed.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Crossing rate contains a factor of the normal component, so fast outward molecules are sampled more often. The decisive check is: flux distributions are speed weighted.</p>"
+  "why": "<p>In time <span class=\"fl-inline\">dt</span> an outgoing molecule with normal velocity <span class=\"fl-inline\">v_n&gt;0</span> can reach a hole from a layer of thickness <span class=\"fl-inline\">v_n\\,dt</span>. The sampled volume is <span class=\"fl-inline\">A v_n\\,dt</span>. Doubling <span class=\"fl-inline\">v_n</span> doubles the sampling weight at fixed bulk density in velocity space.</p>",
+  "other": {
+   "A": "<p>A molecule moving exactly parallel to the opening contributes zero normal flux.</p>",
+   "B": "<p>At any one molecular mass, particles have a range of normal velocities with different crossing rates.</p>",
+   "D": "<p>A random snapshot samples the particles present. A crossing count weights each velocity by the volume it sweeps toward the hole.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "D",
   "page": 19,
-  "why": "<p>A continuous density has units and probability comes from area or volume under it. The decisive check is: distinguish density from probability.</p>"
+  "why": "<p>A component density <span class=\"fl-inline\">f_x</span> has units of inverse speed. The probability of a reading in a bin is its area,</p><span class=\"fl-display\">P(a&lt;v_x&lt;b)=\\int_a^b f_x(u)\\,du.</span><p>The units cancel and a continuous density gives zero probability to one exact value.</p>",
+  "other": {
+   "A": "<p>A single point has zero width. A nonzero height of the density there does not create a finite probability.</p>",
+   "B": "<p>Integrating over positions alone leaves the dependence on velocity and its units.</p>",
+   "C": "<p>When changing variables to energy, include the factor relating velocity-bin width to energy-bin width and account for velocities with the same energy.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Each independent quadratic term contributes half the thermal energy scale. The decisive check is: count terms in the Hamiltonian, not names of coordinates.</p>"
+  "why": "<p>For a term <span class=\"fl-inline\">E=ax^2/2</span> with <span class=\"fl-inline\">a&gt;0</span>, the classical thermal distribution has <span class=\"fl-inline\">\\langle x^2\\rangle=kT/a</span>. Hence</p><span class=\"fl-display\">\\langle E\\rangle=\\tfrac12 a\\langle x^2\\rangle=\\tfrac12 kT.</span><p>Changing the stiffness changes the fluctuation size while leaving this mean fixed.</p>",
+  "other": {
+   "A": "<p>This is the combined energy of two quadratic terms, as in a one-dimensional harmonic oscillator.</p>",
+   "B": "<p>This would require four independent terms at <span class=\"fl-inline\">kT/2</span> apiece.</p>",
+   "D": "<p>For positive temperature the thermal fluctuations have a positive mean square.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Three active translational quadratic terms give <i>f=3</i> and <i>1+2/f=5/3</i>. The decisive check is: connect heat-capacity ratio to active degrees.</p>"
+  "why": "<p>Each of the three translational components contributes <span class=\"fl-inline\">k/2</span> to the heat capacity per atom at constant volume. Since <span class=\"fl-inline\">C_P-C_V=Nk</span> for an ideal sample,</p><span class=\"fl-display\">\\gamma=\\frac{C_P}{C_V}=\\frac{5Nk/2}{3Nk/2}=\\frac53.</span>",
+  "other": {
+   "A": "<p>Five quadratic terms would give this ratio, as in a rotating rigid linear molecule.</p>",
+   "B": "<p>This requires seven terms, as in a diatomic molecule with a fully excited vibration.</p>",
+   "D": "<p>At constant pressure, heating also supplies expansion work. That makes <span class=\"fl-inline\">C_P</span> greater than <span class=\"fl-inline\">C_V</span>.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "A",
