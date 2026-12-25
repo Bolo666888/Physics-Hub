@@ -180,7 +180,7 @@ Feynman.add('3-17', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Classically, an absorbing target receives torque divided by absorbed power equal to <i>1/ω</i> for circular polarization. Quantum mechanically, power transfers energy <i>N</i>ℏ<i>ω</i> per interval and torque transfers angular momentum <i>N</i>ℏ, reproducing the ratio. A linear polarization is a coherent equal-amplitude superposition of opposite helicities; zero mean <i>J<sub>z</sub></i> does not mean each photon occupies an <i>m=0</i> helicity state.</p>",
+    "body": "<p>A beam of angular frequency <span class=\"fl-inline\">\\omega</span> and power <span class=\"fl-inline\">P</span> supplies <span class=\"fl-inline\">P/(\\hbar\\omega)</span> photons per second on average. Let <span class=\"fl-inline\">p_R</span> and <span class=\"fl-inline\">p_L</span> be the probabilities for the two outcomes of a circular analyzer. For a beam without orbital angular momentum an ideal absorber takes up the full incoming angular momentum flux.</p><span class=\"fl-display\">\\mathcal T_z=\\frac{P}{\\hbar\\omega}(p_R-p_L)\\hbar.</span><p>Thus a pure right-circular beam gives <span class=\"fl-inline\">\\mathcal T_z/P=1/\\omega</span>. If a plate transmits the beam with reversed helicity at the same power, the outgoing flux has the opposite sign. Subtracting it doubles the torque.</p><p>A linear polarization has equal helicity weights and a definite relative phase. Individual circular measurements still yield <span class=\"fl-inline\">\\pm\\hbar</span>. A linear analyzer can distinguish this coherent state from an equal incoherent mixture even though both give zero mean torque.</p>",
     "heading": "Derivation"
    },
    {
@@ -214,6 +214,12 @@ Feynman.add('3-17', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Linear polarization has equal probabilities for the two helicities. The opposite helicity changes give equal and opposite mean transfers. Both the incident and outgoing average angular momentum along the beam are zero, so the net average torque vanishes.</p>"
+   },
+   {
+    "heading": "Self-check - Inferring polarization from torque",
+    "kind": "check",
+    "body": "<p>A circular analyzer passes three times as much power into its right port as its left. What torque would the whole beam give a perfect absorber? Could that measurement alone establish a definite relative phase?</p>",
+    "answer": "<p>The two fractions are <span class=\"fl-inline\">3/4</span> and <span class=\"fl-inline\">1/4</span>. The absorber receives <span class=\"fl-inline\">(3/4-1/4)P/\\omega=P/(2\\omega)</span>. The torque depends only on those fractions. Changing the phase or randomizing it leaves this result unchanged.</p>"
    }
   ]
  },
@@ -230,7 +236,7 @@ Feynman.add('3-17', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Spin-one-half rotation gives the overlaps <i>cos(θ/2)</i> and <i>sin(θ/2)</i>. Multiply them by reduced decay amplitudes <i>a</i> and <i>b</i>, then add absolute squares because the final proton spin states are distinguishable even if unobserved. Define <i>β=(|a|<sup>2</sup>+|b|<sup>2</sup>)/2</i> and <i>α=(|a|<sup>2</sup>-|b|<sup>2</sup>)/(|a|<sup>2</sup>+|b|<sup>2</sup>)</i>. If parity were conserved, opposite directions would be equivalent and the angular distribution would be isotropic, requiring equal magnitudes.</p>",
+    "body": "<p>The two proton spin states are orthogonal, so tracing over spin adds their probabilities. Use <span class=\"fl-inline\">\\cos^2(\\theta/2)=(1+\\cos\\theta)/2</span> and the corresponding minus sign for the sine squared. Write <span class=\"fl-inline\">A=|a|^2</span> and <span class=\"fl-inline\">B=|b|^2</span>.</p><span class=\"fl-display\">f(\\theta)=\\frac{A+B}{2}+\\frac{A-B}{2}\\cos\\theta.</span><p>The endpoints have values <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span>. Their average sets <span class=\"fl-inline\">\\beta</span>, and their normalized difference sets the asymmetry.</p><span class=\"fl-display\">\\beta=\\frac{A+B}{2},\\qquad \\alpha=\\frac{A-B}{A+B}.</span><p>Parity reverses the proton momentum while preserving the spin direction. A parity-symmetric distribution would give <span class=\"fl-inline\">A=B</span>. For hemisphere counts the average of <span class=\"fl-inline\">\\cos\\theta</span> within the forward hemisphere is only <span class=\"fl-inline\">1/2</span> under uniform solid-angle weighting, so its integrated asymmetry has an extra factor of two in the denominator.</p>",
     "heading": "Derivation"
    },
    {
@@ -264,6 +270,12 @@ Feynman.add('3-17', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The observed coefficient is the product of polarization and decay asymmetry. Dividing 0.60 by 0.75 gives <span class=\"fl-inline\">\\alpha=0.80</span>. For an unpolarized ensemble the directional term would average away even if the underlying decay violates parity.</p>"
+   },
+   {
+    "heading": "Self-check - Unequal detector efficiencies",
+    "kind": "check",
+    "body": "<p>A fully polarized sample gives 480 events in a narrow bin around <span class=\"fl-inline\">\\theta=0</span> and 300 in a matching bin around <span class=\"fl-inline\">\\pi</span>. The efficiencies are 80% and 50% respectively. Neglect the bin widths. What do these data imply for <span class=\"fl-inline\">\\alpha</span>?</p>",
+    "answer": "<p>Divide each count by its own efficiency before comparing the directions. Both corrected yields are 600, so <span class=\"fl-inline\">\\alpha=(600-600)/(600+600)=0</span> at this precision. These data alone cannot establish parity conservation. A zero value for one angular correlation leaves other tests open.</p>"
    }
   ]
  },
@@ -280,7 +292,7 @@ Feynman.add('3-17', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The convention is fixed first by <i>R<sub>y</sub>|+</i>⟩<i>=c|+</i>⟩<i>-s|-</i>⟩ and <i>R<sub>y</sub>|-</i>⟩<i>=s|+</i>⟩<i>+c|-</i>⟩. Composing two such spinors and restricting to the symmetric subspace gives the displayed spin-one columns, where the bullet runs over output rows <i>(+1,0,-1)</i> and the second label is the input column. Thus every sign and row is explicit rather than hidden in a list of magnitudes. About <i>z</i>, <i>R<sub>z</sub>|m</i>⟩<i>=e<sup>imφ</sup>|m</i>⟩; photon helicities about their own momentum acquire <i>e<sup>± iφ</sup></i>.</p>",
+    "body": "<p>The spin-half table sends <span class=\"fl-inline\">|+\\rangle</span> to <span class=\"fl-inline\">c|+\\rangle-s|-\\rangle</span> and <span class=\"fl-inline\">|-\\rangle</span> to <span class=\"fl-inline\">s|+\\rangle+c|-\\rangle</span>. Apply this rule to each factor of <span class=\"fl-inline\">|{+}{+}\\rangle</span>. The two cross terms combine into the normalized symmetric state <span class=\"fl-inline\">|0\\rangle=(|{+}{-}\\rangle+|{-}{+}\\rangle)/\\sqrt2</span>.</p><span class=\"fl-display\">R_y|1\\rangle=c^2|1\\rangle-\\sqrt2cs|0\\rangle+s^2|{-1}\\rangle.</span><p>Reading down the first column thus gives the three output amplitudes for the same input. Applying the rule to <span class=\"fl-inline\">|0\\rangle</span> gives coefficients <span class=\"fl-inline\">\\sqrt2cs</span>, <span class=\"fl-inline\">c^2-s^2</span> and <span class=\"fl-inline\">-\\sqrt2cs</span>. The two contributions to the middle coefficient subtract because the two spinors have opposite off-diagonal signs.</p><p>A turn of the axes about <span class=\"fl-inline\">z</span> instead multiplies each component by <span class=\"fl-inline\">e^{im\\phi}</span>. The two photon helicities consequently pick up opposite phases <span class=\"fl-inline\">e^{\\pm i\\phi}</span> about the beam axis.</p>",
     "heading": "Derivation"
    },
    {
@@ -310,10 +322,16 @@ Feynman.add('3-17', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>What would the final negative probability be if all three intermediate channels were recorded and the records ignored?</p>",
+    "body": "<p>What is the probability of measuring <span class=\"fl-inline\">m=-1</span> after the second turn if all three intermediate channels were recorded and the results ignored?</p>",
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The three alternatives now have distinct records. Add the squared magnitudes of their products to get <span class=\"fl-inline\">1/16+1/4+1/16=3/8</span>. The difference from unity is the interference lost when the intermediate projections became distinguishable.</p>"
+   },
+   {
+    "heading": "Self-check - Reversing a turn with a record",
+    "kind": "check",
+    "body": "<p>Prepare <span class=\"fl-inline\">m=0</span>, turn the axes by <span class=\"fl-inline\">\\pi/2</span> about <span class=\"fl-inline\">y</span>, then undo the turn. What is the return probability with and without an intermediate projective measurement whose outcome is ignored?</p>",
+    "answer": "<p>Without a measurement, the inverse matrix cancels the forward matrix, giving probability one. The first turn gives probabilities <span class=\"fl-inline\">(1/2,0,1/2)</span>. Each populated branch of the measured ensemble returns to zero with probability <span class=\"fl-inline\">1/2</span>.</p><span class=\"fl-display\">P_{\\rm return}=2\\left(\\frac12\\right)^2=\\frac12.</span><p>The record removes the cross term between the two return amplitudes.</p>"
    }
   ]
  },
