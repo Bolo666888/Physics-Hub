@@ -76,7 +76,9 @@ function inspect(value, where) {
   }
   assert.equal(tags.length, 0, where + ' unclosed tag');
   const legacy = value.replace(/<span class="fl-(?:display|inline)">[^<>]*<\/span>/g, ' ');
-  assert.doesNotMatch(legacy.replace(/<[^>]*>/g, ''), /[_^]/, where + ' unrendered index or power');
+  const prose = legacy.replace(/<[^>]*>/g, '');
+  assert.doesNotMatch(prose, /[_^]/, where + ' unrendered index or power');
+  assert.doesNotMatch(prose, /\b(?:a\s*bla|n\s+abla)\s*[·×]/i, where + ' broken nabla operator');
   assert.doesNotMatch(legacy, /<\/su[bp]>(?:\s|<\/?[ib]>)*<sub>|<\/sup>(?:\s|<\/?[ib]>)*<sup>/,
     where + ' split index or exponent');
   assert.doesNotMatch(legacy, /<\/i><\/b>\s*<i>(?:̂|-hat)|\w-tilde|<sub>direct-sum<\/sub>/,
