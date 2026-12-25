@@ -129,35 +129,38 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>What is the first-order short-time propagator for Hamiltonian <i>H</i>?</p>",
+   "prompt": "<p>For a smooth Hermitian Hamiltonian in the convention <span class=\"fl-inline\">i\\hbar\\dot C=HC</span>, which approximation agrees with evolution through first order in <span class=\"fl-inline\">\\Delta t</span>?</p>",
    "choices": [
-    "<i>I+HΔ t</i> with no factor of <i>i/</i>ℏ",
-    "<i>I-iHΔ t/</i>ℏ<i>+O(Δ t<sup>2</sup>)</i>",
-    "<i>H-iIΔ t/</i>ℏ",
-    "<i>|H|<sup>2</sup>Δ t</i>"
-   ]
+    "<span class=\"fl-inline\">I+H\\Delta t/\\hbar</span>",
+    "<span class=\"fl-inline\">I-iH\\Delta t/\\hbar</span>",
+    "<span class=\"fl-inline\">-iH\\Delta t/\\hbar</span>",
+    "<span class=\"fl-inline\">I-(H\\Delta t/\\hbar)^2/2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>Which component equation follows from the Hamiltonian matrix?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">H_{ij}=\\langle i|H|j\\rangle</span> in a fixed orthonormal basis. Which component equation follows from the Hamiltonian?</p>",
    "choices": [
-    "<i>i</i>ℏ<i>(d(C)/dt)<sub>i</sub>=Σ<sub>j</sub>H<sub>ij</sub>C<sub>j</sub></i>",
-    "<i>(d(C)/dt)<sub>i</sub>=|H<sub>ii</sub>|<sup>2</sup>C<sub>i</sub></i> only",
-    "<i>i</i>ℏ<i>(d(C)/dt)<sub>i</sub>=Σ<sub>j</sub>|H<sub>ij</sub>|<sup>2</sup></i>",
-    "<i>C<sub>i</sub>=H<sub>ii</sub></i> at every time"
-   ]
+    "<span class=\"fl-inline\">i\\hbar\\dot C_i=\\sum_j H_{ij}C_j</span>",
+    "<span class=\"fl-inline\">i\\hbar\\dot C_i=H_{ii}C_i</span> for every basis",
+    "<span class=\"fl-inline\">i\\hbar\\dot C_i=\\sum_j |H_{ij}|^2C_j</span>",
+    "<span class=\"fl-inline\">i\\hbar\\dot C_i=\\sum_jH_{ji}C_j</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>What condition on <i>H</i> guarantees norm conservation for every closed-system state?</p>",
+   "prompt": "<p>In a fixed orthonormal basis, which condition is necessary and sufficient for <span class=\"fl-inline\">i\\hbar\\dot C=HC</span> to conserve the norm for every state?</p>",
    "choices": [
-    "<i>H=-H</i><sup>†</sup>",
-    "<i>H<sub>ij</sub>≥0</i> for every entry",
-    "<i>H<sup>2</sup>=0</i>",
-    "<i>H=H</i><sup>†</sup>"
-   ]
+    "<span class=\"fl-inline\">H=-H^\\dagger</span>",
+    "<span class=\"fl-inline\">H_{ij}</span> real and nonnegative for all <span class=\"fl-inline\">i,j</span>",
+    "<span class=\"fl-inline\">H^2=0</span>",
+    "<span class=\"fl-inline\">H=H^\\dagger</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
@@ -409,35 +412,38 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>For constant <i>H</i>, what finite-time map follows?</p>",
+   "prompt": "<p>For constant <span class=\"fl-inline\">H</span> and <span class=\"fl-inline\">i\\hbar\\dot C=HC</span>, which exact map takes <span class=\"fl-inline\">C(0)</span> to <span class=\"fl-inline\">C(t)</span>?</p>",
    "choices": [
-    "<i>I+iHt/</i>ℏ.",
-    "<i>U(t)=</i><span class=\"fl-inline\">e^{-iHt/\\hbar}</span>",
-    "<i>H<sup>2</sup>t</i>.",
-    "<span class=\"fl-inline\">e^{-iIt/\\hbar}</span> independent of <i>H</i>."
-   ]
+    "<span class=\"fl-inline\">I+iHt/\\hbar</span>",
+    "<span class=\"fl-inline\">e^{-iHt/\\hbar}</span>",
+    "<span class=\"fl-inline\">\\cos(Ht/\\hbar)</span>",
+    "<span class=\"fl-inline\">e^{+iHt/\\hbar}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>If every off-diagonal Hamiltonian entry vanishes in a chosen basis, how does each component evolve?</p>",
+   "prompt": "<p>Suppose a time-independent Hermitian Hamiltonian has no off-diagonal entries in a chosen basis. How do the components evolve in this basis?</p>",
    "choices": [
     "Every component remains constant rather than acquiring phase.",
     "Each component evolves independently by its diagonal energy phase.",
     "All diagonal energies must be equal.",
     "The state instantly becomes one eigenbasis vector."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>If <i>H<sub>12</sub>=re<sup>iθ</sup></i>, what is <i>H<sub>21</sub></i>?</p>",
+   "prompt": "<p>If the Hamiltonian is Hermitian and <span class=\"fl-inline\">H_{12}=re^{i\\theta}</span> with real <span class=\"fl-inline\">r&gt;0</span>, what is <span class=\"fl-inline\">H_{21}</span>?</p>",
    "choices": [
-    "<i>re<sup>iθ</sup></i>.",
-    "<i>-re<sup>−iθ</sup></i>.",
-    "<i>r<sup>2</sup></i>.",
-    "<i>re<sup>−iθ</sup></i>"
-   ]
+    "<span class=\"fl-inline\">re^{i\\theta}</span>",
+    "<span class=\"fl-inline\">-re^{-i\\theta}</span>",
+    "<span class=\"fl-inline\">r^2</span>",
+    "<span class=\"fl-inline\">re^{-i\\theta}</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",

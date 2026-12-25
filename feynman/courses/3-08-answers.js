@@ -112,31 +112,31 @@ Feynman.add('3-08', 'answers', {
  "MCQ-12": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The generator has the phase factor <i>-i/</i>ℏ and reduces to identity at zero time.</p>",
+  "why": "<p>At zero time the state must be unchanged. Insert <span class=\"fl-inline\">\\dot C=-iHC/\\hbar</span> into <span class=\"fl-inline\">C(t+\\Delta t)=C(t)+\\dot C(t)\\Delta t+O(\\Delta t^2)</span> for smooth evolution. This gives</p><span class=\"fl-display\">U(t+\\Delta t,t)=I-\\frac{iH(t)\\Delta t}{\\hbar}+O(\\Delta t^2).</span><p>The correction is dimensionless and anti-Hermitian to first order, so the first-order changes in <span class=\"fl-inline\">U^\\dagger U</span> cancel.</p>",
   "other": {
-   "A": "<p>This has wrong dimensions and fails unitary phase evolution.</p>",
-   "C": "<p>The zero-time map must be identity.</p>",
-   "D": "<p>Squaring an operator does not give the defining first-order map.</p>"
+   "A": "<p>A real multiple of a Hermitian generator gives a first-order change of norm for a typical state.</p>",
+   "C": "<p>This would send every column to zero as the interval shrinks. The identity contribution must remain.</p>",
+   "D": "<p>This retains the quadratic term of the exponential but loses its linear phase change.</p>"
   }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Each row of the Hamiltonian acts on the component column.</p>",
+  "why": "<p>Apply <span class=\"fl-inline\">i\\hbar\\dot C=HC</span> to one row of the Hamiltonian in a fixed orthonormal basis. For a two-state system the first row gives</p><span class=\"fl-display\">i\\hbar\\dot C_1=H_{11}C_1+H_{12}C_2.</span><p>Each coupling multiplies the source component. Extending the row to all components gives the stated sum.</p>",
   "other": {
-   "B": "<p>Off-diagonal couplings can change populations.</p>",
-   "C": "<p>Matrix elements are amplitudes with energy units, not probabilities.</p>",
-   "D": "<p>Components are not generally equal to energies.</p>"
+   "B": "<p>This holds in a diagonal basis. An off-diagonal <span class=\"fl-inline\">H_{ij}</span> supplies an additional contribution from component <span class=\"fl-inline\">j</span>.</p>",
+   "C": "<p>Squaring the entries loses phase and produces energy squared on the right. The component equation is linear in <span class=\"fl-inline\">H</span>.</p>",
+   "D": "<p>This transposes the row and column labels. Complex Hermitian matrices generally have <span class=\"fl-inline\">H_{ji}=H_{ij}^*</span>.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 7,
-  "why": "<p>A Hermitian generator makes the time derivative of the norm cancel.</p>",
+  "why": "<p>Differentiate the probability sum using the evolution equation and its adjoint.</p><span class=\"fl-display\">\\frac d{dt}(C^\\dagger C)=\\frac i\\hbar C^\\dagger(H^\\dagger-H)C.</span><p>A Hermitian <span class=\"fl-inline\">H</span> makes the difference vanish for every column. Conversely, if this quadratic form vanishes for all states, the Hermitian matrix <span class=\"fl-inline\">i(H^\\dagger-H)</span> must be zero.</p>",
   "other": {
-   "A": "<p>The (-i) multiplying a Hermitian operator, not <i>H</i> itself, is anti-Hermitian.</p>",
-   "B": "<p>Matrix entries need not all be nonnegative.</p>",
-   "C": "<p>Nilpotence is unrelated to general unitary dynamics.</p>"
+   "A": "<p>The evolution generator <span class=\"fl-inline\">-iH/\\hbar</span> must be anti-Hermitian. That condition makes <span class=\"fl-inline\">H</span> Hermitian.</p>",
+   "B": "<p>A real matrix with unequal transposed entries need not preserve norm. Negative energies are also allowed.</p>",
+   "C": "<p>A matrix with only <span class=\"fl-inline\">H_{12}=1</span> has square zero and still transfers amplitude without a reciprocal term.</p>"
   }
  },
  "MCQ-15": {
@@ -362,31 +362,31 @@ Feynman.add('3-08', 'answers', {
  "MCQ-37": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Repeated infinitesimal unitary steps exponentiate.</p>",
+  "why": "<p>For constant <span class=\"fl-inline\">H</span>, divide <span class=\"fl-inline\">t</span> into <span class=\"fl-inline\">N</span> equal steps. The short-time equation gives the limit</p><span class=\"fl-display\">\\lim_{N\\to\\infty}\\left(I-\\frac{iHt}{N\\hbar}\\right)^N=e^{-iHt/\\hbar}.</span><p>Differentiating the exponential recovers the evolution equation. On an energy eigenvector it gives precisely the phase <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>.</p>",
   "other": {
-   "A": "<p>The sign must be negative for the Schrödinger convention.</p>",
-   "C": "<p>This has wrong operator order and dimensions.</p>",
-   "D": "<p>The evolution depends on <i>H</i>.</p>"
+   "A": "<p>This is only a linear approximation, with a sign appropriate to the inverse step.</p>",
+   "C": "<p>The even terms alone cannot yield the required first derivative at zero time.</p>",
+   "D": "<p>This is the inverse evolution for a time-independent Hamiltonian.</p>"
   }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 16,
-  "why": "<p>A diagonal Hamiltonian defines stationary basis directions.</p>",
+  "why": "<p>For a constant diagonal Hamiltonian each equation closes on one coefficient, <span class=\"fl-inline\">i\\hbar\\dot C_j=E_j C_j</span>. Integration gives</p><span class=\"fl-display\">C_j(t)=C_j(0)e^{-iE_jt/\\hbar}.</span><p>Each population stays fixed. If two occupied components have different energies, their relative phase can still change a measurement made in another basis.</p>",
   "other": {
-   "A": "<p>Each diagonal component gains its own phase.</p>",
-   "C": "<p>Diagonal energies can differ.</p>",
-   "D": "<p>Unitary evolution does not project.</p>"
+   "A": "<p>A nonzero energy generates a changing phase even when its probability stays constant.</p>",
+   "C": "<p>Diagonal form only removes coupling. It places no equality requirement on the energies.</p>",
+   "D": "<p>With no coupling, every initially occupied level retains its weight. Evolution alone does not select one level.</p>"
   }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Hermiticity complex-conjugates transposed entries.</p>",
+  "why": "<p>Hermiticity requires <span class=\"fl-inline\">H_{21}=H_{12}^*</span>. Complex conjugation reverses the phase and preserves the real magnitude. For instance, <span class=\"fl-inline\">H_{12}=ir</span> implies <span class=\"fl-inline\">H_{21}=-ir</span>, keeping both expectation values and the eigenenergies real.</p>",
   "other": {
-   "A": "<p>Hermiticity conjugates the off-diagonal entry.</p>",
-   "B": "<p>No extra minus sign is required.</p>",
-   "C": "<p>This has wrong units and phase.</p>"
+   "A": "<p>This works only when <span class=\"fl-inline\">H_{12}</span> is real. In general its imaginary part changes sign.</p>",
+   "B": "<p>An extra minus sign is the anti-Hermitian relation.</p>",
+   "C": "<p>Squaring the magnitude removes all phase information and has the wrong dimensions for a Hamiltonian entry.</p>"
   }
  },
  "MCQ-40": {
