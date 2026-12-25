@@ -509,11 +509,12 @@ Feynman.add('1-48', 'practice', {
    "page": 12,
    "prompt": "<p>For a free-particle probability-amplitude plane wave, the chapter relates energy and momentum to phase by</p>",
    "choices": [
-    "<i>E=</i>ℏ<i>ω</i> and <i>p=</i>ℏ <i>k</i>",
-    "<i>E=</i>ℏ <i>k</i> and <i>p=</i>ℏ<i>ω</i>",
-    "<i>E=mcω</i> and <i>p=mk</i>",
-    "<i>E=ω/k</i> and <i>p=dω/dk</i>"
-   ]
+    "<span class=\"fl-inline\">E=\\hbar\\omega</span> and <span class=\"fl-inline\">p=\\hbar k</span>",
+    "<span class=\"fl-inline\">E=\\hbar k</span> and <span class=\"fl-inline\">p=\\hbar\\omega</span>",
+    "<span class=\"fl-inline\">E=mc\\omega</span> and <span class=\"fl-inline\">p=mk</span>",
+    "<span class=\"fl-inline\">E=\\omega/k</span> and <span class=\"fl-inline\">p=d\\omega/dk</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
@@ -524,51 +525,56 @@ Feynman.add('1-48', 'practice', {
     "uniform probability density and definite momentum",
     "zero momentum and exact position",
     "a probability density equal to the complex amplitude"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>For relativistic free-particle dispersion, the packet group velocity is</p>",
+   "prompt": "<p>In one dimension, what is the group velocity of a narrow free-particle packet with mass <span class=\"fl-inline\">m&gt;0</span>, momentum <span class=\"fl-inline\">p</span> and positive total relativistic energy <span class=\"fl-inline\">E</span>?</p>",
    "choices": [
-    "<i>c<sup>2</sup>p/E</i>",
-    "<i>E/p</i>",
-    "<i>pc<sup>2</sup>/m</i>",
-    "always exactly <i>c</i>"
-   ]
+    "<span class=\"fl-inline\">c^2p/E</span>",
+    "<span class=\"fl-inline\">E/p</span>",
+    "<span class=\"fl-inline\">pc^2/m</span>",
+    "always exactly <span class=\"fl-inline\">c</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>For a massive relativistic plane wave and its narrow packet, which relation holds?</p>",
+   "prompt": "<p>For a massive relativistic free particle at nonzero momentum, using total energy in the plane-wave phase, which relation holds between phase and group velocities?</p>",
    "choices": [
-    "<i>v<sub>p</sub>=v<sub>g</sub></i> at every momentum",
-    "<i>v<sub>p</sub>+v<sub>g</sub>=c</i>",
-    "both velocities must exceed <i>c</i>",
-    "<i>v<sub>p</sub>v<sub>g</sub>=c<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">v_p=v_g</span> at every momentum",
+    "<span class=\"fl-inline\">v_p+v_g=c</span>",
+    "both velocities must exceed <span class=\"fl-inline\">c</span>",
+    "<span class=\"fl-inline\">v_pv_g=c^2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>A three-dimensional plane wave in a uniform scalar medium satisfies</p>",
+   "prompt": "<p>Which dispersion relation holds for a nonzero plane wave satisfying the three-dimensional scalar wave equation <span class=\"fl-inline\">\\partial_t^2\\psi=c^2\\nabla^2\\psi</span>?</p>",
    "choices": [
-    "<i>ω=c(k<sub>x</sub>+k<sub>y</sub>+k<sub>z</sub>)<sup>2</sup></i>",
-    "<i>ω<sup>2</sup>=c<sup>2</sup>k<sub>x</sub>k<sub>y</sub>k<sub>z</sub></i>",
-    "<i>ω<sup>2</sup>=c<sup>2</sup>(k<sub>x</sub><sup>2</sup>+k<sub>y</sub> <sup>2</sup>+k<sub>z</sub><sup>2</sup>)</i>",
-    "<i>ω=0</i> whenever one component of <b><i>k</i></b> is zero"
-   ]
+    "<span class=\"fl-inline\">\\omega=c(k_x+k_y+k_z)^2</span>",
+    "<span class=\"fl-inline\">\\omega^2=c^2 k_x k_y k_z</span>",
+    "<span class=\"fl-inline\">\\omega^2=c^2(k_x^2+k_y^2+k_z^2)</span>",
+    "<span class=\"fl-inline\">\\omega=0</span> whenever one component of <span class=\"fl-inline\">\\mathbf k</span> is zero"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>In the scalar three-dimensional wave equation, ∇ <i><sup>2</sup></i> represents</p>",
+   "prompt": "<p>In the scalar three-dimensional wave equation in Cartesian coordinates, what does <span class=\"fl-inline\">\\nabla^2</span> represent?</p>",
    "choices": [
     "the sum of second spatial derivatives",
     "one first derivative in time",
     "the absolute square of probability only",
     "multiplication by the coordinate vector"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
@@ -579,18 +585,20 @@ Feynman.add('1-48', 'practice', {
     "the pendulums moving in phase with little spring stretch",
     "one pendulum permanently at rest",
     "energy irreversibly lost each half-cycle"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>Coupled normal-mode frequencies are <i>10.0 Hz</i> and <i>10.2 Hz</i>. Starting with energy in one oscillator, the first complete transfer occurs after approximately</p>",
+   "prompt": "<p>Two identical weakly coupled oscillators have mode frequencies <span class=\"fl-inline\">10.0\\,\\mathrm{Hz}</span> and <span class=\"fl-inline\">10.2\\,\\mathrm{Hz}</span>. Displace only the first and release both from rest. In the weak-coupling approximation, when does the second oscillator first reach maximum envelope amplitude?</p>",
    "choices": [
     "<i>5.0 s</i>",
     "<i>0.10 s</i>",
     "<i>0.050 s</i>",
     "<i>2.5 s</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "FRQ-01",

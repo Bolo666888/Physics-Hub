@@ -422,7 +422,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 14,
-  "why": "<p>These quantum relations identify temporal phase rate with energy and spatial phase rate with momentum.</p><p><b>Independent check.</b> Substitute the quantum phase relations into the energy-momentum equation and check dimensions.</p>",
+  "why": "<p>A free-particle amplitude can be written as <span class=\"fl-inline\">\\psi=Ae^{i(px-Et)/\\hbar}</span>. Matching coefficients with the phase <span class=\"fl-inline\">kx-\\omega t</span> gives</p><span class=\"fl-display\">p=\\hbar k,\\qquad E=\\hbar\\omega.</span><p>Since <span class=\"fl-inline\">\\hbar</span> has units of action, dividing it by length gives momentum and dividing by time gives energy.</p>",
   "other": {
    "B": "<p>This swaps quantities with incompatible dimensions.</p>",
    "C": "<p>These are not the quantum phase relations.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Its absolute square is constant, while <i>p=</i>ℏ <i>k</i> fixes momentum.</p><p><b>Independent check.</b> Take the absolute square of the plane wave; all phase dependence cancels.</p>",
+  "why": "<p>Multiplying the plane wave by its complex conjugate cancels the phase,</p><span class=\"fl-display\">|\\psi|^2=|A|^2e^{-i(kx-\\omega t)}e^{i(kx-\\omega t)}=|A|^2.</span><p>The momentum <span class=\"fl-inline\">p=\\hbar k</span> is definite. A periodic box of length <span class=\"fl-inline\">L</span> gives uniform normalized density <span class=\"fl-inline\">1/L</span>. On an infinite line such a plane wave is an idealization, since a nonzero constant density has infinite integral.</p>",
   "other": {
    "A": "<p>Phase crests are not probability maxima because the magnitude is uniform.</p>",
    "C": "<p>A nonzero wave number gives momentum, and the state is delocalized.</p>",
@@ -442,17 +442,17 @@ Feynman.add('1-48', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Differentiating the quantum dispersion relation gives <i>dω/dk=c<sup>2</sup>k/ω=c<sup>2</sup>p/E</i>, equal to particle velocity.</p><p><b>Independent check.</b> Differentiate <i>ω</i> with respect to <i>k</i>, then replace ℏ <i>k</i> and ℏ<i>ω</i> by <i>p</i> and <i>E</i>.</p>",
+  "why": "<p>Differentiate the positive-energy relation <span class=\"fl-inline\">E^2=p^2c^2+m^2c^4</span> to get <span class=\"fl-inline\">2E\\,dE=2pc^2\\,dp</span>. With <span class=\"fl-inline\">E=\\hbar\\omega</span> and <span class=\"fl-inline\">p=\\hbar k</span>,</p><span class=\"fl-display\">v_g=\\frac{d\\omega}{dk}=\\frac{dE}{dp}=\\frac{pc^2}{E}.</span><p>Equivalently <span class=\"fl-inline\">v_g=c^2k/\\omega</span>. Using <span class=\"fl-inline\">p=\\gamma mv</span> and <span class=\"fl-inline\">E=\\gamma mc^2</span> gives the particle velocity <span class=\"fl-inline\">v</span>.</p>",
   "other": {
    "B": "<p>This is the phase velocity for the associated plane wave.</p>",
-   "C": "<p>This omits the total-energy denominator and is not generally bounded by <i>c</i>.</p>",
+   "C": "<p>The ratio <span class=\"fl-inline\">p/m</span> already has speed units. Multiplying by <span class=\"fl-inline\">c^2</span> gives the wrong dimensions.</p>",
    "D": "<p>Massive particles have subluminal group velocity depending on momentum.</p>"
   }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Since <i>v<sub>p</sub>=E/p</i> and <i>v<sub>g</sub>=c<sup>2</sup>p/E</i>, their product is <i>c<sup>2</sup></i>.</p><p><b>Independent check.</b> Multiply E over p by c squared p over E and cancel the common factors.</p>",
+  "why": "<p>With total relativistic energy, the monochromatic phase velocity is <span class=\"fl-inline\">\\omega/k=E/p</span>. The packet travels at <span class=\"fl-inline\">dE/dp=pc^2/E</span>. Multiplication gives</p><span class=\"fl-display\">v_pv_g=\\frac Ep\\,\\frac{pc^2}{E}=c^2.</span><p>For a massive particle <span class=\"fl-inline\">|v_g|&lt;c</span>, so <span class=\"fl-inline\">|v_p|&gt;c</span> at nonzero momentum. The crest alone carries no localized message.</p>",
   "other": {
    "A": "<p>Massive-particle dispersion is nonlinear, so the two generally differ.</p>",
    "B": "<p>No such sum rule follows.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-47": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Substitution into the three-dimensional wave equation equates temporal curvature with the sum of spatial curvatures.</p><p><b>Independent check.</b> Substitute the plane wave into all three spatial second derivatives and add their squares.</p>",
+  "why": "<p>For a plane wave <span class=\"fl-inline\">\\psi=Ae^{i(\\mathbf k\\cdot\\mathbf r-\\omega t)}</span>, each spatial second derivative contributes <span class=\"fl-inline\">-k_j^2\\psi</span>. The time derivative taken twice gives <span class=\"fl-inline\">-\\omega^2\\psi</span>. Substituting into <span class=\"fl-inline\">\\psi_{tt}=c^2\\nabla^2\\psi</span> gives</p><span class=\"fl-display\">\\omega^2=c^2(k_x^2+k_y^2+k_z^2).</span><p>A wave directed along <span class=\"fl-inline\">x</span> reduces to the one-dimensional relation when <span class=\"fl-inline\">k_y=k_z=0</span>.</p>",
   "other": {
    "A": "<p>This introduces cross terms and wrong dimensions.</p>",
    "B": "<p>The Laplacian produces a sum of squares, not a product.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-48": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The Laplacian is <i>∂<sub>x</sub><sup>2</sup>+∂<sub>y</sub><sup>2</sup>+∂<sub>z</sub><sup>2</sup></i> acting on the wave field.</p><p><b>Independent check.</b> Expand the Laplacian explicitly so no first derivative or coordinate multiplication is mistaken for it.</p>",
+  "why": "<p>Take the gradient of a scalar field and then its divergence. In Cartesian coordinates,</p><span class=\"fl-display\">\\nabla^2\\psi=\\partial_x^2\\psi+\\partial_y^2\\psi+\\partial_z^2\\psi.</span><p>For <span class=\"fl-inline\">\\psi=x^2+y^2+z^2</span> the three contributions are each two, so the result is six.</p>",
   "other": {
    "B": "<p>Temporal curvature appears separately on the other side.</p>",
    "C": "<p>The operator applies to classical and quantum wave fields, not only probabilities.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-49": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Equal motion leaves the coupling spring nearly unchanged, so only the single-pendulum restoring force sets the lower frequency.</p><p><b>Independent check.</b> Inspect spring extension in each symmetry pattern; extra restoring force identifies the higher mode.</p>",
+  "why": "<p>For identical pendulums coupled by a light spring, its extension to first order is proportional to <span class=\"fl-inline\">x_2-x_1</span>. The in-phase mode has <span class=\"fl-inline\">x_2=x_1</span>, giving no additional restoring force. In the opposite mode <span class=\"fl-inline\">x_2=-x_1</span>, the spring increases the restoring force and raises the frequency.</p>",
   "other": {
    "A": "<p>That is the higher-frequency antisymmetric mode.</p>",
    "C": "<p>A single normal mode has both coordinates in a fixed amplitude ratio.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-50": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The modal relative phase needs <i>π</i>, so transfer time is <i>1/[2(0.2 Hz)]=2.5 s</i>.</p><p><b>Independent check.</b> Use half the reciprocal frequency splitting because complete transfer needs a phase difference of pi.</p>",
+  "why": "<p>With the first oscillator displaced and both released from rest, the in-phase and opposite modes start with equal amplitudes. Their relative phase grows as <span class=\"fl-inline\">2\\pi\\Delta f\\,t</span>. The first envelope exchange occurs at a phase difference of <span class=\"fl-inline\">\\pi</span>, giving</p><span class=\"fl-display\">t_{\\rm transfer}=\\frac{1}{2\\Delta f}</span><span class=\"fl-display\">=\\frac{1}{2(10.2-10.0)}\\,\\mathrm s=2.5\\,\\mathrm s.</span><p>The initial envelope returns after the full beat period of <span class=\"fl-inline\">5.0\\,\\mathrm s</span>.</p>",
   "other": {
    "A": "<p>This is the full beat-return period rather than first transfer.</p>",
    "B": "<p>This uses the carrier period instead of the small splitting.</p>",
