@@ -667,19 +667,22 @@ Feynman.add('2-17', 'practice', {
    "id": "FRQ-10",
    "page": 19,
    "title": "Loaded generator: torque, voltage, and loss",
-   "prompt": "<p><b>(a) (3 points)</b> An ideal generator has emf <i>E(t)=E<sub>0</sub>sinω t</i> and drives resistance <i>R</i>. Derive instantaneous current and electrical power.</p><p><b>(b) (3 points)</b> Find average electrical power over a cycle and the average torque required at constant <i>ω</i>.</p><p><b>(c) (3 points)</b> Now include series winding resistance <i>r</i>. Find load power and copper loss in terms of rms emf.</p><p><b>(d) (3 points)</b> Explain, with an energy-flow account, why terminal voltage and required drive torque change when the load is connected.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> An ideal generator with one pole pair rotates at mechanical angular speed <span class=\"fl-inline\">\\omega&gt;0</span>, has emf <span class=\"fl-inline\">\\mathcal E(t)=\\mathcal E_0\\sin\\omega t</span> and drives resistance <i>R</i>. Derive instantaneous current and electrical power.</p><p><b>(b) (3 points)</b> Find average electrical power over a cycle and the average torque required at constant <i>ω</i>.</p><p><b>(c) (3 points)</b> Now include series winding resistance <i>r</i>. Find load power and copper loss in terms of rms emf.</p><p><b>(d) (3 points)</b> Explain, with an energy-flow account, why terminal voltage and required drive torque change when the load is connected.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 19,
    "title": "Sliding-bar dynamics and electromagnetic damping",
-   "prompt": "<p><b>(a) (3 points)</b> A bar of mass <i>m</i>, length <i>w</i>, and circuit resistance <i>R</i> slides in uniform perpendicular field <i>B</i>. Derive the drag coefficient <i>γ</i> in <i>F<sub>B</sub>=-γ v</i>.</p><p><b>(b) (3 points)</b> Released with speed <i>v<sub>0</sub></i> and no applied force, solve for <i>v(t)</i>.</p><p><b>(c) (3 points)</b> Find the total distance traveled in the ideal rail model and show that initial kinetic energy becomes Joule heat.</p><p><b>(d) (3 points)</b> A constant force <i>F<sub>0</sub></i> is applied instead. Find terminal speed and describe the transient.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A bar of mass <i>m</i>, length <i>w</i>, and circuit resistance <i>R</i> slides in uniform perpendicular field <i>B</i>. Derive the drag coefficient <i>γ</i> in <i>F<sub>B</sub>=-γ v</i>.</p><p><b>(b) (3 points)</b> Released with speed <i>v<sub>0</sub></i> and no applied force, solve for <i>v(t)</i>.</p><p><b>(c) (3 points)</b> Find the total distance traveled in the ideal rail model and show that initial kinetic energy becomes Joule heat.</p><p><b>(d) (3 points)</b> A constant force <i>F<sub>0</sub></i> is applied instead. Find terminal speed and describe the transient.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 19,
    "title": "Induction watt-hour meter as an energy integrator",
-   "prompt": "<p><b>(a) (3 points)</b> Explain how separate voltage- and current-related magnetic fluxes can produce average torque proportional to load power in an induction meter.</p><p><b>(b) (3 points)</b> Explain why eddy-current braking torque approximately proportional to disc speed makes rotation rate proportional to power.</p><p><b>(c) (3 points)</b> Show why total revolutions then measure energy rather than instantaneous power.</p><p><b>(d) (3 points)</b> Identify three nonidealities and describe a calibration test for at least one.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain how separate voltage- and current-related magnetic fluxes can produce average torque proportional to load power in an induction meter.</p><p><b>(b) (3 points)</b> Explain why eddy-current braking torque approximately proportional to disc speed makes rotation rate proportional to power.</p><p><b>(c) (3 points)</b> Show why total revolutions then measure energy rather than instantaneous power.</p><p><b>(d) (3 points)</b> Identify three nonidealities and describe a calibration test for at least one.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
