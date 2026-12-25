@@ -185,7 +185,7 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Insert the coordinate identity into ⟨<i>ψ|x̂|ψ</i>⟩; the delta kernel collapses the double integral. Multiplication by <i>x<sup>n</sup></i> similarly represents <i>x̂<sup>n</sup></i>. In three dimensions, each Cartesian component multiplies by its coordinate, and a function <i>f(</i> <b><i>r</i></b> <i>)</i> becomes multiplication by that function. Position operators commute with one another.</p>",
+    "body": "<p>Insert two position resolutions of the identity. The kernel contains <span class=\"fl-inline\">x\\delta(x-x')</span>, so the integral over the input coordinate selects one value of the wavefunction.</p><span class=\"fl-display\">\\int x\\delta(x-x')\\psi(x')\\,dx'=x\\psi(x).</span><p>Multiplying by <span class=\"fl-inline\">\\psi^*(x)</span> and integrating over the output coordinate gives the first moment for a normalized state. Replacing <span class=\"fl-inline\">x</span> by <span class=\"fl-inline\">x^n</span> yields the higher moments. In three dimensions a function <span class=\"fl-inline\">f(\\mathbf r)</span> acts by multiplying the wavefunction point by point. This explains why multiplication by different Cartesian components commutes.</p>",
     "heading": "Derivation"
    },
    {
@@ -219,6 +219,12 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>For <span class=\"fl-inline\">x'=x-R/3</span> the mean is <span class=\"fl-inline\">-R/3</span>. The second moment is <span class=\"fl-inline\">R^2/2+R^2/9=11R^2/18</span> because the original mean vanished. Subtracting the new mean squared restores variance <span class=\"fl-inline\">R^2/2</span>. An origin shift cannot change the spread.</p>"
+   },
+   {
+    "heading": "Self-check - A narrow window on the ring",
+    "kind": "check",
+    "body": "<p>For the uniform ring in the example, what fraction of measurements gives <span class=\"fl-inline\">|x|\\le R/2</span>? Would a uniform distribution along the diameter give the same fraction?</p>",
+    "answer": "<p>The condition <span class=\"fl-inline\">|\\cos\\phi|\\le1/2</span> selects <span class=\"fl-inline\">[\\pi/3,2\\pi/3]</span> and <span class=\"fl-inline\">[4\\pi/3,5\\pi/3]</span>. Their combined length is <span class=\"fl-inline\">2\\pi/3</span>, a third of a turn. A uniform distribution along the diameter would give <span class=\"fl-inline\">1/2</span>. The projection of a uniform ring concentrates more measurements near the two extremes.</p>"
    }
   ]
  },
@@ -235,7 +241,7 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Taylor expansion gives <i>ψ(x-a)=ψ(x)-aψ'(x)</i>, while the unitary exponential gives <i>ψ-iap̂ψ/</i>ℏ; comparison yields the derivative rule. Integration by parts shows Hermiticity when boundary terms vanish or match under the domain's boundary conditions. Acting on <i>e<sup>ikx</sup></i> gives eigenvalue ℏ <i>k</i>. Applying <i>xp-px</i> to an arbitrary test function leaves <i>i</i>ℏ<i>ψ</i>, proving the canonical commutator.</p>",
+    "body": "<p>For a small active shift compare <span class=\"fl-inline\">\\psi(x-a)=\\psi(x)-a\\psi'(x)+O(a^2)</span> with the generator expansion <span class=\"fl-inline\">\\psi-ia\\hat p\\psi/\\hbar+O(a^2)</span>. Equating the linear terms gives <span class=\"fl-inline\">\\hat p=-i\\hbar\\partial_x</span>. On <span class=\"fl-inline\">e^{ikx}</span> the two factors of <span class=\"fl-inline\">i</span> give the real eigenvalue <span class=\"fl-inline\">\\hbar k</span>.</p><p>To test the domain, integrate by parts on an interval.</p><span class=\"fl-display\">\\langle\\phi|p\\psi\\rangle-\\langle p\\phi|\\psi\\rangle=-i\\hbar[\\phi^*\\psi]_{\\rm ends}.</span><p>The boundary form must vanish for every allowed pair for symmetry. A self-adjoint realization also requires that the adjoint have the same domain. A common phase relating the two endpoint values gives such a choice on the usual domain of absolutely continuous functions with square-integrable derivative.</p><p>On smooth functions supported away from the endpoints the product rule gives <span class=\"fl-inline\">[x,p]\\psi=-i\\hbar x\\psi'+i\\hbar(x\\psi)'=i\\hbar\\psi</span>. For periodic states, check the domain before using this identity because multiplying by <span class=\"fl-inline\">x</span> can spoil periodicity.</p>",
     "heading": "Derivation"
    },
    {
@@ -269,6 +275,12 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The added phase increases each wave number by <span class=\"fl-inline\">2\\pi/L</span>. The two momenta become zero and <span class=\"fl-inline\">4\\pi\\hbar/L</span> with equal probability. The multiplying phase has unit magnitude everywhere, so the position density is unchanged.</p>"
+   },
+   {
+    "heading": "Self-check - Energy after the phase shift",
+    "kind": "check",
+    "body": "<p>Let <span class=\"fl-inline\">p_0=2\\pi\\hbar/L</span>. Compare the momentum spread and mean kinetic energy before and after multiplying the standing wave by <span class=\"fl-inline\">e^{i2\\pi x/L}</span>.</p>",
+    "answer": "<p>Initially the readings are <span class=\"fl-inline\">\\pm p_0</span> with equal weights. After the shift the two readings are <span class=\"fl-inline\">0,2p_0</span> and their mean is <span class=\"fl-inline\">p_0</span>. The deviations from that mean are again <span class=\"fl-inline\">\\pm p_0</span>, so the spread is unchanged. The mean square rises from <span class=\"fl-inline\">p_0^2</span> to <span class=\"fl-inline\">2p_0^2</span>, doubling the kinetic energy expectation.</p>"
    }
   ]
  },
@@ -285,7 +297,7 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>An infinitesimal rotation about z sends <i>x</i> and <i>y</i> into linear combinations whose action on a scalar wavefunction is generated by <i>x∂<sub>y</sub>-y∂<sub>x</sub></i>. Substituting momentum operators yields <i>L<sub>z</sub>=xp<sub>y</sub>-yp<sub>x</sub></i>. Canonical position-momentum commutators produce the cyclic angular algebra. Because <i>L<sup>2</sup></i> commutes with every component while distinct components do not commute, one may specify <i>l</i> and one chosen projection m simultaneously.</p>",
+    "body": "<p>For an active turn through <span class=\"fl-inline\">\\delta\\theta</span> about <span class=\"fl-inline\">z</span>, the amplitude at <span class=\"fl-inline\">(x,y)</span> comes from the old point <span class=\"fl-inline\">(x+y\\delta\\theta,y-x\\delta\\theta)</span> to first order. The linear change is <span class=\"fl-inline\">-\\delta\\theta(x\\partial_y-y\\partial_x)\\psi</span>. Compare it with <span class=\"fl-inline\">-i\\delta\\theta L_z\\psi/\\hbar</span>.</p><span class=\"fl-display\">L_z=-i\\hbar(x\\partial_y-y\\partial_x)=xp_y-yp_x.</span><p>Expanding <span class=\"fl-inline\">[L_x,L_y]</span> leaves just the canonical pairs with matching coordinate labels. They give <span class=\"fl-inline\">i\\hbar(xp_y-yp_x)</span>. In <span class=\"fl-inline\">[L^2,L_z]</span> the commutator of <span class=\"fl-inline\">L_x^2</span> with <span class=\"fl-inline\">L_z</span> cancels the one from <span class=\"fl-inline\">L_y^2</span>. This permits sharp <span class=\"fl-inline\">\\ell</span> and <span class=\"fl-inline\">m</span> for one chosen axis.</p>",
     "heading": "Derivation"
    },
    {
@@ -319,6 +331,12 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The total squared magnitude is still <span class=\"fl-inline\">6\\hbar^2</span>, and the <span class=\"fl-inline\">z</span> component now contributes zero. Rotational symmetry about <span class=\"fl-inline\">z</span> divides the remainder equally, giving <span class=\"fl-inline\">3\\hbar^2</span> per transverse variance. The commutator gives a lower bound. The actual product can be larger.</p>"
+   },
+   {
+    "heading": "Self-check - When is the commutator bound saturated?",
+    "kind": "check",
+    "body": "<p>Keep <span class=\"fl-inline\">\\ell=2</span> but now prepare <span class=\"fl-inline\">m=1</span>. Calculate the transverse uncertainty product and compare it with the commutator bound. Is the equality found for <span class=\"fl-inline\">m=2</span> automatic?</p>",
+    "answer": "<p>Subtract <span class=\"fl-inline\">\\langle L_z^2\\rangle=\\hbar^2</span> from <span class=\"fl-inline\">6\\hbar^2</span> and divide equally between the transverse directions. Their means are zero, so <span class=\"fl-inline\">\\Delta L_x\\Delta L_y=5\\hbar^2/2</span>. The bound is <span class=\"fl-inline\">\\hbar|\\langle L_z\\rangle|/2=\\hbar^2/2</span>. The product is five times the lower limit in this state.</p>"
    }
   ]
  },
@@ -335,7 +353,7 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Differentiating gives three terms. Schrödinger evolution turns the ket derivative into <i>-iH|ψ</i>⟩<i>/</i>ℏ and the bra derivative into <i>+i</i>⟨<i>ψ|H/</i>ℏ, yielding <i>(i/</i>ℏ<i>)</i>⟨ <i>HA-AH</i>⟩. For <i>H=p<sup>2</sup>/(2m)+V(x)</i>, canonical commutators give <i>[H,x]=-i</i>ℏ <i>p/m</i> and <i>[H,p]=i</i>ℏ <i>V'(x)</i>. Thus mean position and momentum satisfy equations resembling Hamilton's laws.</p>",
+    "body": "<p>The Schrödinger equation gives <span class=\"fl-inline\">|\\dot\\psi\\rangle=-iH|\\psi\\rangle/\\hbar</span>. Conjugating gives <span class=\"fl-inline\">\\langle\\dot\\psi|=i\\langle\\psi|H/\\hbar</span>. In differentiating the expectation these two contributions have opposite signs.</p><span class=\"fl-display\">\\langle\\dot\\psi|A|\\psi\\rangle+\\langle\\psi|A|\\dot\\psi\\rangle</span><span class=\"fl-display\">=\\frac{i}{\\hbar}\\langle HA-AH\\rangle.</span><p>The remaining term is <span class=\"fl-inline\">\\langle\\partial_t A\\rangle</span>. With <span class=\"fl-inline\">H=p^2/(2m)+V(x)</span> the commutators are <span class=\"fl-inline\">[H,x]=-i\\hbar p/m</span> and <span class=\"fl-inline\">[H,p]=i\\hbar V'(x)</span>. The resulting momentum derivative averages the force over the state. For a linear force it equals the force at the mean position exactly.</p>",
     "heading": "Derivation"
    },
    {
@@ -369,6 +387,12 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Subtracting <span class=\"fl-inline\">ut</span> shifts every position by the same amount and leaves its variance unchanged at each instant. For initially zero symmetrized position-momentum covariance, free motion gives <span class=\"fl-inline\">(\\Delta x_t)^2=(\\Delta x_0)^2+t^2(\\Delta p)^2/m^2</span>. The packet spreads around its fixed relative mean.</p>"
+   },
+   {
+    "heading": "Self-check - Following a uniformly accelerated packet",
+    "kind": "check",
+    "body": "<p>A particle in <span class=\"fl-inline\">V(x)=-Fx</span> starts with mean momentum <span class=\"fl-inline\">p_0</span>. Find a marker trajectory <span class=\"fl-inline\">b(t)</span> beginning at zero for which <span class=\"fl-inline\">\\langle x-b(t)\\rangle</span> is constant. Can a constant marker speed work when <span class=\"fl-inline\">F\\ne0</span>?</p>",
+    "answer": "<p>The momentum equation integrates to <span class=\"fl-inline\">\\langle p(t)\\rangle=p_0+Ft</span>. The derivative of the relative position mean is <span class=\"fl-inline\">(p_0+Ft)/m-\\dot b</span>. Set it equal to zero and integrate.</p><span class=\"fl-display\">b(t)=\\frac{p_0t}{m}+\\frac{Ft^2}{2m}.</span><p>The marker must accelerate at <span class=\"fl-inline\">F/m</span>. Only in the zero-force limit does one speed suffice.</p>"
    }
   ]
  },
