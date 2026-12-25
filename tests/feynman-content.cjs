@@ -124,6 +124,7 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
     const lessons = bundle(key, 'lessons');
     assert.equal(lessons.length, entry.lessons.length, key);
     const topics = new Set();
+    const exercises = new Map();
     assert.equal(new Set(lessons.map(l => l.id)).size, lessons.length, key);
     for (const lesson of lessons) {
       const id = key + '/' + lesson.id;
@@ -136,7 +137,7 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         assert(lesson.groups.some(g => g.kind === 'example'), id + ' needs a worked example');
         assert(lesson.groups.some(g => g.kind === 'check'), id + ' needs a self-check');
       }
-      for (const group of lesson.groups) {
+      for (const [i, group] of lesson.groups.entries()) {
         if (group.kind === 'example') {
           assert(group.heading?.trim() && group.body?.trim(), id + ' has an empty example');
           examples++;
@@ -146,6 +147,13 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
           assert.notEqual(group.answer.trim(), group.body.trim(), id + ' repeats the self-check as its answer');
           checks++;
         } else assert(!group.answer, id);
+        // Compare the whole exercise, so distinct questions can share a result.
+        if (group.kind === 'example' || group.kind === 'check') {
+          const where = id + '/' + (i + 1);
+          const content = JSON.stringify([group.kind, group.body.trim(), group.answer?.trim()]);
+          assert(!exercises.has(content), where + ' duplicates ' + group.kind + ' from ' + exercises.get(content));
+          exercises.set(content, where);
+        }
       }
       inspect(lesson, id);
     }
