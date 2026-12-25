@@ -625,25 +625,29 @@ Feynman.add('3-07', 'practice', {
    "id": "FRQ-04",
    "page": 15,
    "title": "Energy-origin invariance",
-   "prompt": "<p>Two laboratories use Hamiltonians <i>H</i> and <i>H+AI</i> for the same isolated system.</p><p><b>(a) (3 points)</b> Write both Hamiltonians and identify the identity offset.</p><p><b>(b) (3 points)</b> Factor the two evolution operators exactly.</p><p><b>(c) (3 points)</b> Prove equality of all closed transition probabilities and energy gaps.</p><p><b>(d) (3 points)</b> Apply the offset to only one interferometer arm and derive the measured relative phase.</p>"
+   "prompt": "<p>Two laboratories use Hamiltonians <i>H</i> and <i>H+AI</i> for the same isolated system.</p><p><b>(a) (3 points)</b> Write both Hamiltonians and identify the identity offset.</p><p><b>(b) (3 points)</b> Factor the two evolution operators exactly.</p><p><b>(c) (3 points)</b> Prove equality of all closed transition probabilities and energy gaps.</p><p><b>(d) (3 points)</b> Apply the offset to only one interferometer arm and derive the measured relative phase.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Free-particle phase",
-   "prompt": "<p>A massive particle has definite three-momentum <b><i>p</i></b> in free space.</p><p><b>(a) (3 points)</b> Begin in the rest frame and identify the four-vectors whose contraction is invariant.</p><p><b>(b) (3 points)</b> Lorentz-transform the scalar phase to derive <i>(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-Et)/</i>ℏ.</p><p><b>(c) (3 points)</b> Extract energy, momentum, wavelength, and the uniform plane-wave density.</p><p><b>(d) (3 points)</b> Explain why constructing a localized packet is an additional momentum superposition, not another boost.</p>"
+   "prompt": "<p>A massive particle has definite three-momentum <b><i>p</i></b> in free space.</p><p><b>(a) (3 points)</b> Begin in the rest frame and identify the four-vectors whose contraction is invariant.</p><p><b>(b) (3 points)</b> Lorentz-transform the scalar phase to derive <i>(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-Et)/</i>ℏ.</p><p><b>(c) (3 points)</b> Extract energy, momentum, wavelength, and the uniform plane-wave density.</p><p><b>(d) (3 points)</b> Explain why constructing a localized packet is an additional momentum superposition, not another boost.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Relativistic group velocity",
-   "prompt": "<p>A narrow packet is centered at momentum <i>p<sub>0</sub></i> with relativistic energy <i>E=√(p<sup>2</sup>c<sup>2</sup>+M<sup>2</sup>c<sup>4</sup>)</i>.</p><p><b>(a) (3 points)</b> Write the on-shell relativistic dispersion and define a narrow packet.</p><p><b>(b) (3 points)</b> Expand the phase about <i>p<sub>0</sub></i> and derive the envelope velocity.</p><p><b>(c) (3 points)</b> Show <i>dE/dp=pc<sup>2</sup>/E</i> equals the particle speed and has the correct limits.</p><p><b>(d) (3 points)</b> Contrast this group velocity with phase velocity and signal causality.</p>"
+   "prompt": "<p>A narrow packet is centered at momentum <i>p<sub>0</sub></i> with relativistic energy <i>E=√(p<sup>2</sup>c<sup>2</sup>+M<sup>2</sup>c<sup>4</sup>)</i>.</p><p><b>(a) (3 points)</b> Write the on-shell relativistic dispersion and define a narrow packet.</p><p><b>(b) (3 points)</b> Expand the phase about <i>p<sub>0</sub></i> and derive the envelope velocity.</p><p><b>(c) (3 points)</b> Show <i>dE/dp=pc<sup>2</sup>/E</i> equals the particle speed and has the correct limits.</p><p><b>(d) (3 points)</b> Contrast this group velocity with phase velocity and signal causality.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Wave-packet spreading",
-   "prompt": "<p>A minimum-uncertainty Gaussian has initial position standard deviation <i>σ<sub>0</sub></i>, mean position <i>x<sub>0</sub></i>, and mean momentum <i>p<sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Specify an initial one-dimensional Gaussian width and its momentum spread.</p><p><b>(b) (3 points)</b> Expand the free dispersion through second order and propagate the Gaussian.</p><p><b>(c) (3 points)</b> Derive the time-dependent variance and distinguish center motion from spreading.</p><p><b>(d) (3 points)</b> Change mass and take a linear-dispersion limit as independent checks.</p>"
+   "prompt": "<p>A minimum-uncertainty Gaussian has initial position standard deviation <i>σ<sub>0</sub></i>, mean position <i>x<sub>0</sub></i>, and mean momentum <i>p<sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Specify an initial one-dimensional Gaussian width and its momentum spread.</p><p><b>(b) (3 points)</b> Expand the free dispersion through second order and propagate the Gaussian.</p><p><b>(c) (3 points)</b> Derive the time-dependent variance and distinguish center motion from spreading.</p><p><b>(d) (3 points)</b> Change mass and take a linear-dispersion limit as independent checks.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
