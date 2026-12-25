@@ -519,13 +519,14 @@ Feynman.add('2-18', 'practice', {
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>Which coordinated gauge transformation leaves both fields unchanged?</p>",
+   "prompt": "<p>Which coordinated gauge transformation leaves both fields unchanged for every smooth scalar <span class=\"fl-inline\">\\chi(\\mathbf r,t)</span>?</p>",
    "choices": [
     "<b><i>A</i></b> <i>'=</i> <b><i>B</i></b> <i>, φ'=ρ</i>",
     "<b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ, φ'=φ-∂χ/∂ t</i>",
     "<b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ, φ'=φ</i>",
     "<b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>-∂χ/∂ t, φ'=φ+</i> ∇ <i>χ</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
@@ -536,29 +537,32 @@ Feynman.add('2-18', 'practice', {
     "∇ <i>·</i> <b><i>A</i></b> <i>=ρ/ε<sub>0</sub></i>",
     "∇ <i>×</i> <b><i>A</i></b> <i>=0</i>",
     "∇ <i>φ+∂</i> <b><i>A</i></b> <i>/∂ t=0</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>What sources the scalar-potential wave equation in Lorenz gauge?</p>",
+   "prompt": "<p>With the operator <span class=\"fl-inline\">\\nabla^2-c^{-2}\\partial_t^2</span> on the left, what sources the scalar-potential equation in Lorenz gauge?</p>",
    "choices": [
     "<i>-ρ/ε<sub>0</sub></i>",
     "<i>-μ<sub>0</sub></i> <b><i>j</i></b>",
     "<i>0</i> even where charge exists",
     "∇ <i>·</i> <b><i>B</i></b>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>What sources the vector-potential wave equation in Lorenz gauge?</p>",
+   "prompt": "<p>With the operator <span class=\"fl-inline\">\\nabla^2-c^{-2}\\partial_t^2</span> on the left, what sources the vector-potential equation in Lorenz gauge?</p>",
    "choices": [
     "<i>-ρ/ε<sub>0</sub></i>",
     "<b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
     "<i>-μ<sub>0</sub></i> <b><i>j</i></b>",
     "<i>-∂ρ/∂ t</i> only"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
@@ -569,7 +573,8 @@ Feynman.add('2-18', 'practice', {
     "<i>f(xt)</i>",
     "<i>f(x-ct)</i>",
     "<i>f(x+ct)</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
@@ -580,7 +585,8 @@ Feynman.add('2-18', 'practice', {
     "It permits zero or nonzero traveling solutions depending on initial and boundary data.",
     "Propagation speed is arbitrary.",
     "Both potentials must vanish identically."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
@@ -591,7 +597,8 @@ Feynman.add('2-18', 'practice', {
     "Instantaneous action across distance <i>R</i>.",
     "A gauge-dependent change in clock units.",
     "A signal arriving before it is emitted."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",

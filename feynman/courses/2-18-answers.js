@@ -432,71 +432,71 @@ Feynman.add('2-18', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 32,
-  "why": "<p>The added derivatives cancel in electric field and have zero magnetic curl.</p>",
+  "why": "<p>For a smooth scalar <span class=\"fl-inline\">\\chi</span>, add <span class=\"fl-inline\">\\nabla\\chi</span> to <span class=\"fl-inline\">\\mathbf A</span> and subtract <span class=\"fl-inline\">\\partial_t\\chi</span> from <span class=\"fl-inline\">\\phi</span>. The field changes are</p><span class=\"fl-display\">\\Delta\\mathbf B=\\nabla\\times\\nabla\\chi=0,</span><span class=\"fl-display\">\\Delta\\mathbf E=\\nabla\\partial_t\\chi-\\partial_t\\nabla\\chi=0.</span><p>The mixed derivatives cancel. The transformation works even when the gauge function varies in time.</p>",
   "other": {
-   "A": "<p>The option states \"<b><i>A</i></b> <i>'=</i> <b><i>B</i></b> <i>, φ'=ρ</i>.\" It conflicts with the controlling result: The added derivatives cancel in electric field and have zero magnetic curl. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ, φ'=φ</i>.\" It conflicts with the controlling result: The added derivatives cancel in electric field and have zero magnetic curl. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>-∂χ/∂ t, φ'=φ+</i> ∇ <i>χ</i>.\" It conflicts with the controlling result: The added derivatives cancel in electric field and have zero magnetic curl. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The magnetic field and charge density have different dimensions and roles from the vector and scalar potentials.</p>",
+   "C": "<p>This leaves a change <span class=\"fl-inline\">-\\partial_t\\nabla\\chi</span> in the electric field, generally nonzero for a time-dependent gauge function.</p>",
+   "D": "<p>A time derivative of a scalar cannot be subtracted from a vector. A spatial gradient cannot be added to a scalar.</p>"
   }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 32,
-  "why": "<p>This choice decouples scalar and vector potential wave equations.</p>",
+  "why": "<p>In the potential form of the magnetic curl equation a gradient multiplies a combination of the two potentials. The Lorenz gauge sets this combination to zero,</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf A+c^{-2}\\partial_t\\phi=0.</span><p>The remaining scalar and vector equations are separate wave equations driven by charge and current.</p>",
   "other": {
-   "B": "<p>The option states \"∇ <i>·</i> <b><i>A</i></b> <i>=ρ/ε<sub>0</sub></i>.\" It conflicts with the controlling result: This choice decouples scalar and vector potential wave equations. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"∇ <i>×</i> <b><i>A</i></b> <i>=0</i>.\" It conflicts with the controlling result: This choice decouples scalar and vector potential wave equations. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"∇ <i>φ+∂</i> <b><i>A</i></b> <i>/∂ t=0</i>.\" It conflicts with the controlling result: This choice decouples scalar and vector potential wave equations. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>Gauss's law sets the divergence of the electric field equal to <span class=\"fl-inline\">\\rho/\\epsilon_0</span>. It does not set the divergence of a vector potential to that value.</p>",
+   "C": "<p>Zero curl of <span class=\"fl-inline\">\\mathbf A</span> would require a vanishing magnetic field. Choosing a gauge cannot impose that physical restriction.</p>",
+   "D": "<p>The expression on the left is the negative electric field. Setting it to zero would rule out an electric wave.</p>"
   }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 33,
-  "why": "<p>Charge density is the scalar-potential source.</p>",
+  "why": "<p>Substitute <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span> into Gauss's law. Using <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=-c^{-2}\\partial_t\\phi</span> and multiplying through by minus one gives</p><span class=\"fl-display\">(\\nabla^2-c^{-2}\\partial_t^2)\\phi=-\\rho/\\epsilon_0.</span><p>With this choice of operator, the static limit correctly reproduces Poisson's equation.</p>",
   "other": {
-   "B": "<p>The option states \"<i>-μ<sub>0</sub></i> <b><i>j</i></b>.\" It conflicts with the controlling result: Charge density is the scalar-potential source. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<i>0</i> even where charge exists.\" It conflicts with the controlling result: Charge density is the scalar-potential source. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"∇ <i>·</i> <b><i>B</i></b>.\" It conflicts with the controlling result: Charge density is the scalar-potential source. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>The current density is a vector. It provides the source for the vector-potential equation.</p>",
+   "C": "<p>A charged region contributes even if all sources are stationary. In that limit the scalar potential still satisfies Poisson's equation.</p>",
+   "D": "<p>Magnetic divergence vanishes identically, even in a volume containing a net electric charge.</p>"
   }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 34,
-  "why": "<p>Current density is the vector-potential source.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> and expand the double curl in the Ampère–Maxwell equation. In Lorenz gauge the gradient of <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A</span> cancels the scalar-potential term, leaving</p><span class=\"fl-display\">(\\nabla^2-c^{-2}\\partial_t^2)\\mathbf A=-\\mu_0\\mathbf j.</span><p>Each Cartesian component is driven by the corresponding current component.</p>",
   "other": {
-   "A": "<p>The option states \"<i>-ρ/ε<sub>0</sub></i>.\" It conflicts with the controlling result: Current density is the vector-potential source. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"<b><i>E</i></b> <i>×</i> <b><i>B</i></b>.\" It conflicts with the controlling result: Current density is the vector-potential source. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<i>-∂ρ/∂ t</i> only.\" It conflicts with the controlling result: Current density is the vector-potential source. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>Charge density drives the scalar equation. It supplies no direction for the three components here.</p>",
+   "B": "<p>The field cross product determines energy flux. A free wave can carry this flux where the vector equation has zero local source.</p>",
+   "D": "<p>A steady current can source a magnetic field with no changing charge density. Continuity determines only the divergence of the current.</p>"
   }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 34,
-  "why": "<p>A constant phase <i>x-ct</i> moves toward increasing <i>x</i>.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">\\xi=x-ct</span>. A fixed feature moves along <span class=\"fl-inline\">x=\\xi+ct</span>, so it travels in the positive direction. Differentiating twice gives</p><span class=\"fl-display\">\\partial_x^2 f=f''(\\xi),\\qquad\\partial_t^2 f=c^2f''(\\xi).</span><p>These terms cancel in the one-dimensional homogeneous wave equation for any twice differentiable profile.</p>",
   "other": {
-   "A": "<p>The option states \"<i>f(x-c/t)</i>.\" It conflicts with the controlling result: A constant phase <i>x-ct</i> moves toward increasing <i>x</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"<i>f(xt)</i>.\" It conflicts with the controlling result: A constant phase <i>x-ct</i> moves toward increasing <i>x</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<i>f(x+ct)</i>.\" It conflicts with the controlling result: A constant phase <i>x-ct</i> moves toward increasing <i>x</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The quantity <span class=\"fl-inline\">c/t</span> has acceleration units and cannot be subtracted from a distance.</p>",
+   "B": "<p>A feature of constant <span class=\"fl-inline\">xt</span> moves like <span class=\"fl-inline\">1/t</span> for positive times. Its velocity generally changes with time.</p>",
+   "D": "<p>This also solves the wave equation, but a fixed argument <span class=\"fl-inline\">x+ct</span> moves toward decreasing <span class=\"fl-inline\">x</span>.</p>"
   }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 35,
-  "why": "<p>The equation does not force the unique zero solution.</p>",
+  "why": "<p>The zero function solves a homogeneous wave equation, and so does a traveling profile <span class=\"fl-inline\">f(x-ct)</span>. An incoming pulse can therefore cross the source-free region. Compatible initial data and boundary values select the actual solution.</p>",
   "other": {
-   "A": "<p>The option states \"Only static solutions are allowed..\" It conflicts with the controlling result: The equation does not force the unique zero solution. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"Propagation speed is arbitrary..\" It conflicts with the controlling result: The equation does not force the unique zero solution. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"Both potentials must vanish identically..\" It conflicts with the controlling result: The equation does not force the unique zero solution. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>A time-varying profile can have a nonzero second time derivative exactly balanced by its spatial curvature.</p>",
+   "C": "<p>The relative coefficients of the spatial and time derivatives set the characteristic wave speed in vacuum.</p>",
+   "D": "<p>A vanishing source term leaves the homogeneous solutions available. Even for zero fields the potential representation has gauge freedom.</p>"
   }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 35,
-  "why": "<p>Physical outgoing solutions use causal source history.</p>",
+  "why": "<p>A signal emitted at <span class=\"fl-inline\">t_s</span> and traveling a distance <span class=\"fl-inline\">R</span> at speed <span class=\"fl-inline\">c</span> arrives at <span class=\"fl-inline\">t=t_s+R/c</span>. Solving for the emission time gives</p><span class=\"fl-display\">t_s=t-R/c.</span><p>At <span class=\"fl-inline\">R=300\\,\\mathrm m</span> the observed response samples the source about one microsecond earlier.</p>",
   "other": {
-   "B": "<p>The option states \"Instantaneous action across distance <i>R</i>..\" It conflicts with the controlling result: Physical outgoing solutions use causal source history. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"A gauge-dependent change in clock units..\" It conflicts with the controlling result: Physical outgoing solutions use causal source history. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"A signal arriving before it is emitted..\" It conflicts with the controlling result: Physical outgoing solutions use causal source history. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>An instantaneous model would sample the source at observation time regardless of distance.</p>",
+   "C": "<p>The difference <span class=\"fl-inline\">R/c</span> is a physical flight time. Changing the potential representation does not change a clock's unit.</p>",
+   "D": "<p>For positive distance the emission time is earlier than the observation. An advanced argument would have the opposite sign.</p>"
   }
  },
  "FRQ-01": {
