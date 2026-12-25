@@ -674,25 +674,29 @@ Feynman.add('2-11', 'practice', {
    "id": "FRQ-11",
    "page": 19,
    "title": "Deriving Clausius-Mossotti",
-   "prompt": "<p>A simple isotropic nonpolar liquid contains <i>N</i> molecules per volume, each with polarizability volume <i>α</i>.</p><p><b>(a)</b> (3 points) Write the molecular response, polarization sum, and Lorentz local field.</p><p><b>(b)</b> (3 points) Solve the self-consistency equation for <i>P/(ε<sub>0</sub>E)</i>.</p><p><b>(c)</b> (3 points) Rearrange the result into the symmetric Clausius-Mossotti form.</p><p><b>(d)</b> (3 points) Recover the dilute limit and interpret the first correction.</p>"
+   "prompt": "<p>A simple isotropic nonpolar liquid contains <i>N</i> molecules per volume, each with polarizability volume <i>α</i>.</p><p><b>(a)</b> (3 points) Write the molecular response, polarization sum, and Lorentz local field.</p><p><b>(b)</b> (3 points) Solve the self-consistency equation for <i>P/(ε<sub>0</sub>E)</i>.</p><p><b>(c)</b> (3 points) Rearrange the result into the symmetric Clausius-Mossotti form.</p><p><b>(d)</b> (3 points) Recover the dilute limit and interpret the first correction.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 20,
    "title": "Gas-to-liquid prediction",
-   "prompt": "<p>A nonpolar substance has gas data <i>κ<sub>g</sub>-1=0.0020</i> at number density <i>N<sub>g</sub></i>. Its liquid number density is <i>400N<sub>g</sub></i>.</p><p><b>(a)</b> (3 points) Infer the molecular polarizability product <i>N<sub>g</sub>α</i> from the gas data.</p><p><b>(b)</b> (3 points) Find <i>N<sub>l</sub>α</i> for the liquid and predict <i>κ<sub>l</sub></i> with Clausius-Mossotti.</p><p><b>(c)</b> (3 points) Compare with the naive dilute scaling and explain the difference.</p><p><b>(d)</b> (3 points) List three assumptions that should accompany the prediction.</p>"
+   "prompt": "<p>A nonpolar substance has gas data <i>κ<sub>g</sub>-1=0.0020</i> at number density <i>N<sub>g</sub></i>. Its liquid number density is <i>400N<sub>g</sub></i>.</p><p><b>(a)</b> (3 points) Infer the molecular polarizability product <i>N<sub>g</sub>α</i> from the gas data.</p><p><b>(b)</b> (3 points) Find <i>N<sub>l</sub>α</i> for the liquid and predict <i>κ<sub>l</sub></i> with Clausius-Mossotti.</p><p><b>(c)</b> (3 points) Compare with the naive dilute scaling and explain the difference.</p><p><b>(d)</b> (3 points) List three assumptions that should accompany the prediction.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 20,
    "title": "Mean-field pole and collective instability",
-   "prompt": "<p>The Clausius-Mossotti susceptibility grows rapidly as <i>Nα/3</i> approaches one.</p><p><b>(a)</b> (3 points) Show mathematically why the linear mean-field susceptibility diverges at the pole.</p><p><b>(b)</b> (3 points) Explain why an infinite physical polarization is not the correct conclusion.</p><p><b>(c)</b> (3 points) Relate the feedback picture to the possibility of spontaneous order.</p><p><b>(d)</b> (3 points) Name experimental signatures that discriminate a phase transition from a fitting artifact.</p>"
+   "prompt": "<p>The Clausius-Mossotti susceptibility grows rapidly as <i>Nα/3</i> approaches one.</p><p><b>(a)</b> (3 points) Show mathematically why the linear mean-field susceptibility diverges at the pole.</p><p><b>(b)</b> (3 points) Explain why an infinite physical polarization is not the correct conclusion.</p><p><b>(c)</b> (3 points) Relate the feedback picture to the possibility of spontaneous order.</p><p><b>(d)</b> (3 points) Name experimental signatures that discriminate a phase transition from a fitting artifact.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 20,
    "title": "Ionic polarization in a solid",
-   "prompt": "<p>A crystal mode consists of oppositely charged sublattices with effective charge <i>q<sup>*</sup></i>, relative displacement <i>u</i>, stiffness <i>K</i>, and pair density <i>N</i>.</p><p><b>(a)</b> (3 points) Derive the static displacement and ionic polarization.</p><p><b>(b)</b> (3 points) Predict how response scales with effective charge and stiffness.</p><p><b>(c)</b> (3 points) Extend the model qualitatively to an oscillating field and identify the resonance range.</p><p><b>(d)</b> (3 points) Explain how low-frequency and optical permittivity separate ionic and electronic response.</p>"
+   "prompt": "<p>A crystal mode consists of oppositely charged sublattices with effective charge <i>q<sup>*</sup></i>, relative displacement <i>u</i>, stiffness <i>K</i>, and pair density <i>N</i>.</p><p><b>(a)</b> (3 points) Derive the static displacement and ionic polarization.</p><p><b>(b)</b> (3 points) Predict how response scales with effective charge and stiffness.</p><p><b>(c)</b> (3 points) Extend the model qualitatively to an oscillating field and identify the resonance range.</p><p><b>(d)</b> (3 points) Explain how low-frequency and optical permittivity separate ionic and electronic response.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
