@@ -9,7 +9,8 @@ Feynman.add('1-19', 'practice', {
     "<i>Σ<sub>i</sub> m<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub>/Σ<sub>i</sub> m<sub>i</sub></i>",
     "<i>Σ<sub>i</sub> m<sub>i</sub>/Σ<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub></i>",
     "<i>MΣ<sub>i</sub> m<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-19', 'practice', {
     "It lies on the rim because all mass is there.",
     "It exists only in uniform gravity.",
     "It can lie at the empty geometric center."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-19', 'practice', {
     "equal point masses at its boundary.",
     "its moment of inertia at the origin.",
     "its geometric center regardless of density."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-19', 'practice', {
     "<i>Y=0</i> regardless of other symmetry.",
     "Outline symmetry alone does not force <i>X=0</i>.",
     "The center of mass must be outside the shape."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-19', 'practice', {
     "the object is at rest.",
     "the gravitational field is effectively uniform over the body.",
     "the density is constant."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -76,7 +81,8 @@ Feynman.add('1-19', 'practice', {
     "nowhere; holes have no mass.",
     "vertically only.",
     "left, away from the removed material."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -87,7 +93,8 @@ Feynman.add('1-19', 'practice', {
     "falls through the available support region.",
     "passes through the object's geometric center only.",
     "is horizontal."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -98,7 +105,8 @@ Feynman.add('1-19', 'practice', {
     "Its inertia about every axis",
     "Its surface area",
     "Its internal kinetic energy"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
@@ -121,7 +129,8 @@ Feynman.add('1-19', 'practice', {
     "<i>∫λ dx/∫ xλ dx</i>.",
     "<i>∫ xλ(x) dx/∫λ(x) dx</i>.",
     "<i>L/2</i> for every <i>λ</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -132,7 +141,8 @@ Feynman.add('1-19', 'practice', {
     "assigning its would-be area or mass a negative sign in both numerator and denominator.",
     "moving the origin into the hole.",
     "applying the perpendicular-axis theorem."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -143,7 +153,8 @@ Feynman.add('1-19', 'practice', {
     "<i>H/2</i>.",
     "<i>H/4</i>.",
     "<i>H/3</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -154,7 +165,8 @@ Feynman.add('1-19', 'practice', {
     "<i>V=π d<sup>2</sup>A</i>.",
     "<i>V=(2π d)s</i>, where <i>s</i> is boundary length.",
     "<i>V=A/d</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -165,7 +177,8 @@ Feynman.add('1-19', 'practice', {
     "only the enclosed volume.",
     "generating curve length times distance traveled by its centroid.",
     "moment of inertia about the rotation axis."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -188,7 +201,8 @@ Feynman.add('1-19', 'practice', {
     "All wire mass lies on the outer arc rather than filling points nearer the diameter.",
     "Pappus applies only to the lamina.",
     "The wire's center must lie outside the circle."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -199,7 +213,8 @@ Feynman.add('1-19', 'practice', {
     "Spin it once and mark any point.",
     "Suspend it from two points and intersect the corresponding plumb lines.",
     "Find the darkest region."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -210,7 +225,8 @@ Feynman.add('1-19', 'practice', {
     "The area becomes negative.",
     "Every radius is equal.",
     "Swept differential volumes can overlap, violating the theorem's ordinary condition."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
@@ -221,7 +237,8 @@ Feynman.add('1-19', 'practice', {
     "<i>y=f(x)</i>.",
     "<i>y=0</i>.",
     "<i>y=2f(x)</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
@@ -232,7 +249,8 @@ Feynman.add('1-19', 'practice', {
     "<i>2:1</i>",
     "<i>3:1</i>",
     "<i>1:2</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-22",
@@ -243,7 +261,8 @@ Feynman.add('1-19', 'practice', {
     "the disk's moment of inertia only.",
     "the sphere surface area and arc length only.",
     "uniform gravitational acceleration."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-23",
@@ -254,7 +273,8 @@ Feynman.add('1-19', 'practice', {
     "<i>M∫ dm</i>.",
     "<i>∫ r<sub>⊥</sub><sup>2</sup> dm</i>.",
     "<i>∫ r<sup>2</sup> dV</i> without density."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
@@ -277,7 +297,8 @@ Feynman.add('1-19', 'practice', {
     "<i>2MR<sup>2</sup>/5</i>.",
     "<i>MR<sup>2</sup></i>.",
     "<i>ML<sup>2</sup>/12</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -288,7 +309,8 @@ Feynman.add('1-19', 'practice', {
     "<i>MR<sup>2</sup>/2</i>.",
     "<i>MR<sup>2</sup>/4</i>.",
     "<i>2MR<sup>2</sup>/3</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
@@ -299,7 +321,8 @@ Feynman.add('1-19', 'practice', {
     "<i>ML<sup>2</sup>/3</i>.",
     "<i>ML<sup>2</sup></i>.",
     "<i>MR<sup>2</sup>/2</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
@@ -310,7 +333,8 @@ Feynman.add('1-19', 'practice', {
     "<i>I<sub>z</sub>=I<sub>x</sub>+I<sub>y</sub></i>.",
     "<i>I=Md</i>.",
     "<i>I=I<sub>CM</sub>+Md<sup>2</sup></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -321,7 +345,8 @@ Feynman.add('1-19', 'practice', {
     "Both axes pass through arbitrary boundary points.",
     "The axes are parallel and the reference one passes through the center of mass.",
     "The body is a thin lamina."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
@@ -332,7 +357,8 @@ Feynman.add('1-19', 'practice', {
     "The parallel axis through the center of mass",
     "The farthest possible axis",
     "Every axis has the same inertia"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
@@ -343,7 +369,8 @@ Feynman.add('1-19', 'practice', {
     "<i>I<sub>x</sub>=I<sub>y</sub>+I<sub>z</sub></i>.",
     "<i>I<sub>z</sub>=I<sub>x</sub>-I<sub>y</sub></i>.",
     "<i>I<sub>x</sub>I<sub>y</sub>=I<sub>z</sub></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
@@ -354,7 +381,8 @@ Feynman.add('1-19', 'practice', {
     "It has no center of mass.",
     "Parallel axes cannot be drawn.",
     "<i>I<sub>x</sub></i> and <i>I<sub>y</sub></i> contain additional <i>z<sup>2</sup></i> contributions."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -377,7 +405,8 @@ Feynman.add('1-19', 'practice', {
     "<i>I=M/k<sup>2</sup></i>.",
     "<i>k=IM</i>.",
     "<i>I=k/M</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
@@ -388,7 +417,8 @@ Feynman.add('1-19', 'practice', {
     "ignore the hole's displaced axis.",
     "subtract the would-be material's inertia about the same final axis.",
     "subtract only the hole's mass, not its second moment."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
@@ -411,7 +441,8 @@ Feynman.add('1-19', 'practice', {
     "Plot applied torque versus measured angular acceleration after correcting friction.",
     "Plot mass versus time.",
     "Balance the body at one point."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
@@ -434,7 +465,8 @@ Feynman.add('1-19', 'practice', {
     "<i>Iω<sup>2</sup></i>.",
     "<i>Iω/2</i>.",
     "<i>Iω<sup>2</sup>/2</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
@@ -445,7 +477,8 @@ Feynman.add('1-19', 'practice', {
     "<i>K=I<sub>CM</sub>ω</i> only.",
     "<i>K=MV<sub>CM</sub><sup>2</sup>/2+I<sub>CM</sub>ω<sup>2</sup>/2</i>.",
     "<i>K=MV<sub>CM</sub>ω</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
@@ -456,7 +489,8 @@ Feynman.add('1-19', 'practice', {
     "<i>V<sub>CM</sub>=ω R</i>.",
     "<i>V<sub>CM</sub>=0</i>.",
     "<i>ω=0</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
@@ -467,7 +501,8 @@ Feynman.add('1-19', 'practice', {
     "<i>V<sub>CM</sub></i>.",
     "<i>2V<sub>CM</sub></i>.",
     "<i>ω/R</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
@@ -514,7 +549,8 @@ Feynman.add('1-19', 'practice', {
     "work.",
     "angular acceleration.",
     "moment of inertia."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-47",
@@ -525,7 +561,8 @@ Feynman.add('1-19', 'practice', {
     "<i>τθ</i>.",
     "<i>τω</i>.",
     "<i>Iα</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-48",
@@ -536,7 +573,8 @@ Feynman.add('1-19', 'practice', {
     "guarantees zero torque.",
     "makes the entire body instantaneously stationary.",
     "can provide torque while doing no work at that contact."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
@@ -566,121 +604,141 @@ Feynman.add('1-19', 'practice', {
    "id": "FRQ-01",
    "page": 15,
    "title": "Discrete center of mass and grouping",
-   "prompt": "<p>Masses <i>2.0</i>, <i>4.0</i>, and <i>6.0 kg</i> are at <i>(0,0)</i>, <i>(3.0,0)</i>, and <i>(0,4.0) m</i>.</p><p><b>(a)</b> Find total mass and center-of-mass coordinates. <b>(3 points)</b></p><p><b>(b)</b> Group the first two masses and find that subsystem's mass and center. <b>(3 points)</b></p><p><b>(c)</b> Use the grouping theorem with the third mass to reproduce the total center. <b>(3 points)</b></p><p><b>(d)</b> Shift the origin to <i>(1.0,1.0) m</i> and explain how the center coordinates transform. <b>(3 points)</b></p>"
+   "prompt": "<p>Masses <i>2.0</i>, <i>4.0</i>, and <i>6.0 kg</i> are at <i>(0,0)</i>, <i>(3.0,0)</i>, and <i>(0,4.0) m</i>.</p><p><b>(a)</b> Find total mass and center-of-mass coordinates. <b>(3 points)</b></p><p><b>(b)</b> Group the first two masses and find that subsystem's mass and center. <b>(3 points)</b></p><p><b>(c)</b> Use the grouping theorem with the third mass to reproduce the total center. <b>(3 points)</b></p><p><b>(d)</b> Shift the origin to <i>(1.0,1.0) m</i> and explain how the center coordinates transform. <b>(3 points)</b></p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 15,
    "title": "Composite rod and point mass",
-   "prompt": "<p>A uniform <i>6.0 kg</i>, <i>3.0 m</i> rod extends from <i>x=0</i> to <i>3.0 m</i>. A <i>3.0 kg</i> point mass is attached at <i>x=3.0 m</i>.</p><p><b>(a)</b> Find the rod's center and the combined center. <b>(3 points)</b></p><p><b>(b)</b> Find the support location that produces static balance in uniform gravity. <b>(3 points)</b></p><p><b>(c)</b> If the point mass moves to <i>x=2.0 m</i>, find the new center. <b>(3 points)</b></p><p><b>(d)</b> Explain which mass properties are and are not preserved by replacing the rod with a point at its center. <b>(3 points)</b></p>"
+   "prompt": "<p>A uniform <i>6.0 kg</i>, <i>3.0 m</i> rod extends from <i>x=0</i> to <i>3.0 m</i>. A <i>3.0 kg</i> point mass is attached at <i>x=3.0 m</i>.</p><p><b>(a)</b> Find the rod's center and the combined center. <b>(3 points)</b></p><p><b>(b)</b> Find the support location that produces static balance in uniform gravity. <b>(3 points)</b></p><p><b>(c)</b> If the point mass moves to <i>x=2.0 m</i>, find the new center. <b>(3 points)</b></p><p><b>(d)</b> Explain which mass properties are and are not preserved by replacing the rod with a point at its center. <b>(3 points)</b></p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Nonuniform rod",
-   "prompt": "<p>A rod occupies <i>0≤ x≤ L</i> with line density <i>λ(x)=λ<sub>0</sub>(1+2x/L)</i>.</p><p><b>(a)</b> Find total mass in terms of <i>λ<sub>0</sub>,L</i>. <b>(3 points)</b></p><p><b>(b)</b> Find the first moment about <i>x=0</i>. <b>(3 points)</b></p><p><b>(c)</b> Find <i>X<sub>CM</sub></i> and test its limiting direction against the density gradient. <b>(3 points)</b></p><p><b>(d)</b> Find the moment of inertia about an axis perpendicular to the rod through <i>x=0</i>. <b>(3 points)</b></p>"
+   "prompt": "<p>A rod occupies <i>0≤ x≤ L</i> with line density <i>λ(x)=λ<sub>0</sub>(1+2x/L)</i>.</p><p><b>(a)</b> Find total mass in terms of <i>λ<sub>0</sub>,L</i>. <b>(3 points)</b></p><p><b>(b)</b> Find the first moment about <i>x=0</i>. <b>(3 points)</b></p><p><b>(c)</b> Find <i>X<sub>CM</sub></i> and test its limiting direction against the density gradient. <b>(3 points)</b></p><p><b>(d)</b> Find the moment of inertia about an axis perpendicular to the rod through <i>x=0</i>. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Rectangular plate with a hole",
-   "prompt": "<p>A uniform <i>8a</i>-by-<i>4a</i> rectangular lamina is centered at the origin. A circular hole of radius <i>a</i> is centered at <i>(2a,0)</i>.</p><p><b>(a)</b> Use symmetry to determine one center coordinate. <b>(3 points)</b></p><p><b>(b)</b> Find the remaining center coordinate using negative area. <b>(3 points)</b></p><p><b>(c)</b> State the direction the center shifts and give a limiting check as the hole area tends to zero. <b>(3 points)</b></p><p><b>(d)</b> Explain why the geometric outline alone is insufficient after the cut. <b>(3 points)</b></p>"
+   "prompt": "<p>A uniform <i>8a</i>-by-<i>4a</i> rectangular lamina is centered at the origin. A circular hole of radius <i>a</i> is centered at <i>(2a,0)</i>.</p><p><b>(a)</b> Use symmetry to determine one center coordinate. <b>(3 points)</b></p><p><b>(b)</b> Find the remaining center coordinate using negative area. <b>(3 points)</b></p><p><b>(c)</b> State the direction the center shifts and give a limiting check as the hole area tends to zero. <b>(3 points)</b></p><p><b>(d)</b> Explain why the geometric outline alone is insufficient after the cut. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 16,
    "title": "Triangle and semicircle centroids",
-   "prompt": "<p>A uniform right triangle has base <i>B</i> on <i>y=0</i> and height <i>H</i>.</p><p><b>(a)</b> Derive its centroid height using horizontal strips. <b>(3 points)</b></p><p><b>(b)</b> State the median division measured from the opposite vertex. <b>(3 points)</b></p><p><b>(c)</b> Use Pappus in reverse to derive the centroid distance of a semicircular lamina from its diameter. <b>(3 points)</b></p><p><b>(d)</b> Explain why a semicircular wire has a different centroid and state its distance. <b>(3 points)</b></p>"
+   "prompt": "<p>A uniform right triangle has base <i>B</i> on <i>y=0</i> and height <i>H</i>.</p><p><b>(a)</b> Derive its centroid height using horizontal strips. <b>(3 points)</b></p><p><b>(b)</b> State the median division measured from the opposite vertex. <b>(3 points)</b></p><p><b>(c)</b> Use Pappus in reverse to derive the centroid distance of a semicircular lamina from its diameter. <b>(3 points)</b></p><p><b>(d)</b> Explain why a semicircular wire has a different centroid and state its distance. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 16,
    "title": "Pappus and a torus",
-   "prompt": "<p>A circle of radius <i>a</i> has center distance <i>R&gt;a</i> from a coplanar axis. It is revolved about that axis.</p><p><b>(a)</b> State why both Pappus theorems apply. <b>(3 points)</b></p><p><b>(b)</b> Find the torus volume. <b>(3 points)</b></p><p><b>(c)</b> Find the torus surface area. <b>(3 points)</b></p><p><b>(d)</b> Explain what fails geometrically if <i>R&lt;a</i> and the ordinary formulas are used without care. <b>(3 points)</b></p>"
+   "prompt": "<p>A circle of radius <i>a</i> has center distance <i>R&gt;a</i> from a coplanar axis. It is revolved about that axis.</p><p><b>(a)</b> State why both Pappus theorems apply. <b>(3 points)</b></p><p><b>(b)</b> Find the torus volume. <b>(3 points)</b></p><p><b>(c)</b> Find the torus surface area. <b>(3 points)</b></p><p><b>(d)</b> Explain what fails geometrically if <i>R&lt;a</i> and the ordinary formulas are used without care. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "Locating center of mass experimentally",
-   "prompt": "<p>Design an experiment to locate the center of mass of an irregular thin lamina.</p><p><b>(a)</b> Describe a two-suspension plumb-line method. <b>(3 points)</b></p><p><b>(b)</b> Explain the torque principle behind each line. <b>(3 points)</b></p><p><b>(c)</b> Identify two random and two systematic uncertainties. <b>(3 points)</b></p><p><b>(d)</b> Propose a support-reaction cross-check and explain what disagreement would imply. <b>(3 points)</b></p>"
+   "prompt": "<p>Design an experiment to locate the center of mass of an irregular thin lamina.</p><p><b>(a)</b> Describe a two-suspension plumb-line method. <b>(3 points)</b></p><p><b>(b)</b> Explain the torque principle behind each line. <b>(3 points)</b></p><p><b>(c)</b> Identify two random and two systematic uncertainties. <b>(3 points)</b></p><p><b>(d)</b> Propose a support-reaction cross-check and explain what disagreement would imply. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Point-mass inertias",
-   "prompt": "<p>Four identical <i>0.50 kg</i> masses occupy corners <i>(±0.30,±0.40) m</i>.</p><p><b>(a)</b> Find <i>I<sub>z</sub></i> about the normal axis through the center. <b>(3 points)</b></p><p><b>(b)</b> Find <i>I<sub>x</sub></i> and <i>I<sub>y</sub></i>. <b>(3 points)</b></p><p><b>(c)</b> Verify the perpendicular-axis theorem. <b>(3 points)</b></p><p><b>(d)</b> Move all masses to twice their coordinates and state how each inertia changes. <b>(3 points)</b></p>"
+   "prompt": "<p>Four identical <i>0.50 kg</i> masses occupy corners <i>(±0.30,±0.40) m</i>.</p><p><b>(a)</b> Find <i>I<sub>z</sub></i> about the normal axis through the center. <b>(3 points)</b></p><p><b>(b)</b> Find <i>I<sub>x</sub></i> and <i>I<sub>y</sub></i>. <b>(3 points)</b></p><p><b>(c)</b> Verify the perpendicular-axis theorem. <b>(3 points)</b></p><p><b>(d)</b> Move all masses to twice their coordinates and state how each inertia changes. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Uniform rod and parallel axes",
-   "prompt": "<p>A uniform rod has mass <i>3.0 kg</i> and length <i>2.0 m</i>.</p><p><b>(a)</b> Derive its inertia about a perpendicular center axis. <b>(3 points)</b></p><p><b>(b)</b> Use the parallel-axis theorem to find inertia about one end. <b>(3 points)</b></p><p><b>(c)</b> Find inertia about an axis <i>0.30 m</i> beyond one end. <b>(3 points)</b></p><p><b>(d)</b> Rank the three inertias and explain why the center-axis value is minimal. <b>(3 points)</b></p>"
+   "prompt": "<p>A uniform rod has mass <i>3.0 kg</i> and length <i>2.0 m</i>.</p><p><b>(a)</b> Derive its inertia about a perpendicular center axis. <b>(3 points)</b></p><p><b>(b)</b> Use the parallel-axis theorem to find inertia about one end. <b>(3 points)</b></p><p><b>(c)</b> Find inertia about an axis <i>0.30 m</i> beyond one end. <b>(3 points)</b></p><p><b>(d)</b> Rank the three inertias and explain why the center-axis value is minimal. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 17,
    "title": "Disk axes",
-   "prompt": "<p>A uniform disk has mass <i>5.0 kg</i> and radius <i>0.40 m</i>.</p><p><b>(a)</b> Find inertia about its central symmetry axis. <b>(3 points)</b></p><p><b>(b)</b> Use the perpendicular-axis theorem to find inertia about a diameter. <b>(3 points)</b></p><p><b>(c)</b> Find inertia about a tangent line in the disk's plane. <b>(3 points)</b></p><p><b>(d)</b> Find inertia about a perpendicular tangent axis and explain why it differs from part (c). <b>(3 points)</b></p>"
+   "prompt": "<p>A uniform disk has mass <i>5.0 kg</i> and radius <i>0.40 m</i>.</p><p><b>(a)</b> Find inertia about its central symmetry axis. <b>(3 points)</b></p><p><b>(b)</b> Use the perpendicular-axis theorem to find inertia about a diameter. <b>(3 points)</b></p><p><b>(c)</b> Find inertia about a tangent line in the disk's plane. <b>(3 points)</b></p><p><b>(d)</b> Find inertia about a perpendicular tangent axis and explain why it differs from part (c). <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Thick annulus",
-   "prompt": "<p>A uniform annulus has mass <i>6.0 kg</i>, inner radius <i>0.20 m</i>, and outer radius <i>0.50 m</i>.</p><p><b>(a)</b> Derive <i>I<sub>z</sub></i> by integrating rings. <b>(3 points)</b></p><p><b>(b)</b> Calculate its numerical value. <b>(3 points)</b></p><p><b>(c)</b> Find its radius of gyration. <b>(3 points)</b></p><p><b>(d)</b> Check the solid-disk and thin-ring limiting cases of the formula. <b>(3 points)</b></p>"
+   "prompt": "<p>A uniform annulus has mass <i>6.0 kg</i>, inner radius <i>0.20 m</i>, and outer radius <i>0.50 m</i>.</p><p><b>(a)</b> Derive <i>I<sub>z</sub></i> by integrating rings. <b>(3 points)</b></p><p><b>(b)</b> Calculate its numerical value. <b>(3 points)</b></p><p><b>(c)</b> Find its radius of gyration. <b>(3 points)</b></p><p><b>(d)</b> Check the solid-disk and thin-ring limiting cases of the formula. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Disk with an off-center hole",
-   "prompt": "<p>A uniform disk of radius <i>2a</i> and original mass <i>M<sub>0</sub></i> has a circular hole of radius <i>a</i> centered distance <i>a</i> from the original center.</p><p><b>(a)</b> Find the removed mass and remaining mass. <b>(3 points)</b></p><p><b>(b)</b> Find the hole's would-be inertia about the original central normal axis. <b>(3 points)</b></p><p><b>(c)</b> Find the remaining body's inertia about that same axis. <b>(3 points)</b></p><p><b>(d)</b> Explain why the remaining body's shifted center does not prevent this subtraction. <b>(3 points)</b></p>"
+   "prompt": "<p>A uniform disk of radius <i>2a</i> and original mass <i>M<sub>0</sub></i> has a circular hole of radius <i>a</i> centered distance <i>a</i> from the original center.</p><p><b>(a)</b> Find the removed mass and remaining mass. <b>(3 points)</b></p><p><b>(b)</b> Find the hole's would-be inertia about the original central normal axis. <b>(3 points)</b></p><p><b>(c)</b> Find the remaining body's inertia about that same axis. <b>(3 points)</b></p><p><b>(d)</b> Explain why the remaining body's shifted center does not prevent this subtraction. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Sphere assembled from shells",
-   "prompt": "<p>A uniform solid sphere has mass <i>M</i>, radius <i>R</i>, and density <i>ρ</i>.</p><p><b>(a)</b> Write <i>dm</i> for a spherical shell and its inertia contribution about a diameter. <b>(3 points)</b></p><p><b>(b)</b> Integrate to derive the solid-sphere inertia. <b>(3 points)</b></p><p><b>(c)</b> Compare it with a thin shell of the same <i>M,R</i>. <b>(3 points)</b></p><p><b>(d)</b> Explain the scaling of <i>I</i> when all linear dimensions double at fixed density. <b>(3 points)</b></p>"
+   "prompt": "<p>A uniform solid sphere has mass <i>M</i>, radius <i>R</i>, and density <i>ρ</i>.</p><p><b>(a)</b> Write <i>dm</i> for a spherical shell and its inertia contribution about a diameter. <b>(3 points)</b></p><p><b>(b)</b> Integrate to derive the solid-sphere inertia. <b>(3 points)</b></p><p><b>(c)</b> Compare it with a thin shell of the same <i>M,R</i>. <b>(3 points)</b></p><p><b>(d)</b> Explain the scaling of <i>I</i> when all linear dimensions double at fixed density. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-14",
    "page": 18,
    "title": "Torsion-pendulum measurement",
-   "prompt": "<p>A platform has period <i>1.20 s</i>. Adding two <i>0.150 kg</i> masses at radius <i>0.250 m</i> changes the period to <i>1.80 s</i>.</p><p><b>(a)</b> Derive the period-inertia relation for torsion constant <i>κ</i>. <b>(3 points)</b></p><p><b>(b)</b> Find the added inertia. <b>(3 points)</b></p><p><b>(c)</b> Use the period ratio to find the platform's original inertia. <b>(3 points)</b></p><p><b>(d)</b> Identify model assumptions and one multi-radius check. <b>(3 points)</b></p>"
+   "prompt": "<p>A platform has period <i>1.20 s</i>. Adding two <i>0.150 kg</i> masses at radius <i>0.250 m</i> changes the period to <i>1.80 s</i>.</p><p><b>(a)</b> Derive the period-inertia relation for torsion constant <i>κ</i>. <b>(3 points)</b></p><p><b>(b)</b> Find the added inertia. <b>(3 points)</b></p><p><b>(c)</b> Use the period ratio to find the platform's original inertia. <b>(3 points)</b></p><p><b>(d)</b> Identify model assumptions and one multi-radius check. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Flywheel energy and work",
-   "prompt": "<p>A flywheel has <i>I=1.50 kg m<sup>2</sup></i>. A motor torque <i>8.0 N m</i> and opposing friction torque <i>2.0 N m</i> act through <i>30 rad</i>, starting from rest.</p><p><b>(a)</b> Find motor, friction, and net work. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Find motor power at the final instant. <b>(3 points)</b></p><p><b>(d)</b> Write and verify the full energy ledger. <b>(3 points)</b></p>"
+   "prompt": "<p>A flywheel has <i>I=1.50 kg m<sup>2</sup></i>. A motor torque <i>8.0 N m</i> and opposing friction torque <i>2.0 N m</i> act through <i>30 rad</i>, starting from rest.</p><p><b>(a)</b> Find motor, friction, and net work. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Find motor power at the final instant. <b>(3 points)</b></p><p><b>(d)</b> Write and verify the full energy ledger. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Rolling race",
-   "prompt": "<p>A hoop, solid disk, and solid sphere of equal <i>M,R</i> roll without slipping from rest through height <i>h</i>.</p><p><b>(a)</b> Derive <i>V=√(2gh/(1+β))</i> for <i>I=β MR<sup>2</sup></i>. <b>(3 points)</b></p><p><b>(b)</b> Find <i>V<sup>2</sup>/(gh)</i> for each body. <b>(3 points)</b></p><p><b>(c)</b> Rank arrival times qualitatively and explain. <b>(3 points)</b></p><p><b>(d)</b> Compare total kinetic energies and translational fractions at the bottom. <b>(3 points)</b></p>"
+   "prompt": "<p>A hoop, solid disk, and solid sphere of equal <i>M,R</i> roll without slipping from rest through height <i>h</i>.</p><p><b>(a)</b> Derive <i>V=√(2gh/(1+β))</i> for <i>I=β MR<sup>2</sup></i>. <b>(3 points)</b></p><p><b>(b)</b> Find <i>V<sup>2</sup>/(gh)</i> for each body. <b>(3 points)</b></p><p><b>(c)</b> Rank arrival times qualitatively and explain. <b>(3 points)</b></p><p><b>(d)</b> Compare total kinetic energies and translational fractions at the bottom. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Rolling cylinder down an incline",
-   "prompt": "<p>A solid cylinder rolls without slipping down an incline of angle <i>θ</i>.</p><p><b>(a)</b> Draw or describe all forces and write translation and rotation equations. <b>(3 points)</b></p><p><b>(b)</b> Derive its center-of-mass acceleration. <b>(3 points)</b></p><p><b>(c)</b> Find the required static-friction magnitude and direction. <b>(3 points)</b></p><p><b>(d)</b> State the minimum <i>μ<sub>s</sub></i> needed and explain why ideal static friction does no work. <b>(3 points)</b></p>"
+   "prompt": "<p>A solid cylinder rolls without slipping down an incline of angle <i>θ</i>.</p><p><b>(a)</b> Draw or describe all forces and write translation and rotation equations. <b>(3 points)</b></p><p><b>(b)</b> Derive its center-of-mass acceleration. <b>(3 points)</b></p><p><b>(c)</b> Find the required static-friction magnitude and direction. <b>(3 points)</b></p><p><b>(d)</b> State the minimum <i>μ<sub>s</sub></i> needed and explain why ideal static friction does no work. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Changing inertia and the Coriolis side force",
-   "prompt": "<p>Two <i>2.0 kg</i> masses rotate at equal radius <i>0.60 m</i> with <i>ω<sub>i</sub>=3.0 rad s<sup>−1</sup></i>. They are pulled to radius <i>0.30 m</i>.</p><p><b>(a)</b> Find initial inertia, angular momentum, and energy. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Find final energy and internal work; explain why energy changes while angular momentum does not. <b>(3 points)</b></p><p><b>(d)</b> In a separate carousel held at constant angular speed <i>Ω</i>, a mass <i>m</i> slides radially at speed <i>v<sub>r</sub></i>. Starting from <i>L<sub>z</sub>=mΩ r<sup>2</sup></i>, derive the tangential guide force and state its direction for outward motion. <b>(3 points)</b></p>"
+   "prompt": "<p>Two <i>2.0 kg</i> masses rotate at equal radius <i>0.60 m</i> with <i>ω<sub>i</sub>=3.0 rad s<sup>−1</sup></i>. They are pulled to radius <i>0.30 m</i>.</p><p><b>(a)</b> Find initial inertia, angular momentum, and energy. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Find final energy and internal work; explain why energy changes while angular momentum does not. <b>(3 points)</b></p><p><b>(d)</b> In a separate carousel held at constant angular speed <i>Ω</i>, a mass <i>m</i> slides radially at speed <i>v<sub>r</sub></i>. Starting from <i>L<sub>z</sub>=mΩ r<sup>2</sup></i>, derive the tangential guide force and state its direction for outward motion. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-19",
    "page": 19,
    "title": "Physical pendulum",
-   "prompt": "<p>A uniform rod of length <i>1.20 m</i> pivots about one end and oscillates through small angles.</p><p><b>(a)</b> Find its center-of-mass distance and pivot inertia. <b>(3 points)</b></p><p><b>(b)</b> Derive the small-angle equation of motion. <b>(3 points)</b></p><p><b>(c)</b> Find the period using <i>g=9.80 m s<sup>−2</sup></i>. <b>(3 points)</b></p><p><b>(d)</b> Compare with a point mass at the rod center and diagnose the difference. <b>(3 points)</b></p>"
+   "prompt": "<p>A uniform rod of length <i>1.20 m</i> pivots about one end and oscillates through small angles.</p><p><b>(a)</b> Find its center-of-mass distance and pivot inertia. <b>(3 points)</b></p><p><b>(b)</b> Derive the small-angle equation of motion. <b>(3 points)</b></p><p><b>(c)</b> Find the period using <i>g=9.80 m s<sup>−2</sup></i>. <b>(3 points)</b></p><p><b>(d)</b> Compare with a point mass at the rod center and diagnose the difference. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Integrated measurement and model test",
-   "prompt": "<p>A rotor's inertia is measured by applying several torques and fitting <i>τ<sub>app</sub>=Iα+τ<sub>f</sub></i>. A separate CAD integral predicts a value <i>6%</i> lower.</p><p><b>(a)</b> Explain how slope and intercept are obtained and interpreted. <b>(3 points)</b></p><p><b>(b)</b> Identify two experimental and two modeling causes of disagreement. <b>(3 points)</b></p><p><b>(c)</b> Propose an energy-based independent measurement. <b>(3 points)</b></p><p><b>(d)</b> Explain how uncertainty and residual patterns should be used before concluding the CAD model is wrong. <b>(3 points)</b></p>"
+   "prompt": "<p>A rotor's inertia is measured by applying several torques and fitting <i>τ<sub>app</sub>=Iα+τ<sub>f</sub></i>. A separate CAD integral predicts a value <i>6%</i> lower.</p><p><b>(a)</b> Explain how slope and intercept are obtained and interpreted. <b>(3 points)</b></p><p><b>(b)</b> Identify two experimental and two modeling causes of disagreement. <b>(3 points)</b></p><p><b>(c)</b> Propose an energy-based independent measurement. <b>(3 points)</b></p><p><b>(d)</b> Explain how uncertainty and residual patterns should be used before concluding the CAD model is wrong. <b>(3 points)</b></p>",
+   "section": "3"
   }
  ],
  "reference": "<p>Unless specified, use rigid bodies of uniform density and fixed axes. Take rolling to mean rolling without slip on a stationary surface.</p>"
