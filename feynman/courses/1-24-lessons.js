@@ -27,10 +27,10 @@ Feynman.add('1-24', 'lessons', [
     "heading": "Phase space and energy contours"
    },
    {
-    "body": "<p>At <i>x=A/2</i>, is half the total energy potential?</p>",
+    "body": "<p>For a spring oscillator of amplitude <span class=\"fl-inline\">A</span>, is half the energy potential at <span class=\"fl-inline\">x=A/2</span>? Does the answer change on the return trip?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> No. The potential fraction is <i>x<sup>2</sup>/A<sup>2</sup>=1/4</i>. Energy depends on the square of displacement.</p>"
+    "answer": "<p>The potential energy is the area under the restoring-force magnitude graph between equilibrium and the chosen positive displacement. At half the amplitude both the base and height of this triangle are halved. The area is one quarter of its maximum. On returning through the same point, velocity reverses sign while both energies stay the same.</p>"
    },
    {
     "body": "<p>Why does energy conservation not determine whether the oscillator is moving left or right at a given <i>x</i>?</p>",

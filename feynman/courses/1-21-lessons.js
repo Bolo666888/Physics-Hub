@@ -70,10 +70,10 @@ Feynman.add('1-21', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>At <i>x=C/2</i>, is half of the total energy potential?</p>",
+    "body": "<p>In a simple harmonic oscillator of amplitude <span class=\"fl-inline\">C</span>, is half the total energy potential when <span class=\"fl-inline\">x=C/2</span>?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Because <i>U/E=x<sup>2</sup>/C<sup>2</sup></i>, the potential fraction is <i>1/4</i>. Energy depends quadratically on displacement.</p>"
+    "answer": "<p>At the turning point all the energy is potential, <span class=\"fl-inline\">E=kC^2/2</span>. At any displacement <span class=\"fl-inline\">U=kx^2/2</span>, giving</p><span class=\"fl-display\">\\frac{U}{E}=\\left(\\frac{x}{C}\\right)^2=\\frac14.</span><p>The other three quarters are kinetic. Equal sharing would require <span class=\"fl-inline\">|x|=C/\\sqrt2</span>.</p>"
    },
    {
     "body": "<p>Let a system have potential energy <i>U(x)</i> with a stable equilibrium at <i>x<sub>0</sub></i>. Stability requires <i>U'(x<sub>0</sub>)=0</i> and <i>U''(x<sub>0</sub>)&gt;0</i>. Write <i>q=x-x<sub>0</sub></i>. A Taylor expansion gives</p><span class=\"fl-display\">U(x_0+q)=U(x_0)+\\frac12U''(x_0)q^2+\\frac16U'''(x_0)q^3+\\cdots</span><p>For sufficiently small <i>q</i>, the quadratic term dominates. Then</p><span class=\"fl-display\">F=-\\frac{dU}{dx}\\approx-U''(x_0)q</span><p>The effective stiffness is <i>k<sub>eff</sub>=U''(x<sub>0</sub>)</i>. This argument explains why harmonic motion appears throughout physics: any smooth potential looks approximately parabolic near a nondegenerate minimum.</p><p>The phrase \"sufficiently small\" must be tested. A practical test measures period versus amplitude or examines residuals from a sinusoidal fit. A constant period within uncertainty supports the linear regime; a systematic trend signals nonlinear corrections.</p>",
@@ -116,7 +116,7 @@ Feynman.add('1-21', 'lessons', [
     "body": "<p>Two oscillators have the same frequency and amplitude. One reaches positive maximum displacement when the other crosses equilibrium moving positive. What is their phase difference?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> One quarter cycle, or <i>π/2</i> radians. The sign of the stated direction fixes which oscillator leads.</p>"
+    "answer": "<p>The first oscillator leads by a quarter cycle. Set <span class=\"fl-inline\">t=0</span> at the specified instant and write <span class=\"fl-inline\">x_1=A\\cos(\\omega t)</span> and <span class=\"fl-inline\">x_2=A\\sin(\\omega t)</span>. The positive slope of the second curve selects the positive sine. It reaches its first maximum <span class=\"fl-inline\">\\pi/2</span> radians later.</p>"
    },
    {
     "body": "<p>A rotating arrow of length <i>C</i> can represent amplitude and phase. Its horizontal projection is the real displacement. Adding two same-frequency oscillations becomes vector addition of their phasors. This is useful for driven systems and waves. The phasor is not necessarily a physical object rotating behind the oscillator; it is a compact representation of two real coefficients.</p><p>Suppose</p><span class=\"fl-display\">x_1=A\\cos\\omega t,\\quad x_2=B\\cos(\\omega t-\\delta)</span><p>Their sum is another sinusoid at the same frequency, with amplitude</p><span class=\"fl-display\">C=\\sqrt{A^2+B^2+2AB\\cos\\delta}</span><p>The phase follows from the components <i>A+Bcosδ</i> and <i>Bsinδ</i>. This closure under addition is another expression of linearity.</p>",

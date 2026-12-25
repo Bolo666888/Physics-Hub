@@ -26,7 +26,7 @@ Feynman.add('1-22', 'lessons', [
     "body": "<p>Does associativity imply commutativity?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Associativity changes grouping without changing order; commutativity changes order. Matrix multiplication is associative but generally not commutative.</p>"
+    "answer": "<p>No. Associativity lets us replace <span class=\"fl-inline\">(AB)C</span> by <span class=\"fl-inline\">A(BC)</span> without swapping factors. For an example where order matters, double a number and then add one. Starting from <span class=\"fl-inline\">3</span> gives <span class=\"fl-inline\">7</span>. Adding one and then doubling gives <span class=\"fl-inline\">8</span>. Function composition is associative, yet these functions do not commute.</p>"
    },
    {
     "body": "<p>Physical quantities carry dimensions. Terms may be added only when they have the same dimensions. Multiplication combines dimensions:</p><span class=\"fl-display\">[F][x]=(\\mathrm{kg\\,m\\,s^{-2}})(\\mathrm m)=\\mathrm{kg\\,m^2\\,s^{-2}}</span><p>the dimension of energy. An equation such as <i>v+t</i> is not physically meaningful because velocity and time cannot be added.</p><p>Dimension checking is a structural algebra test, not a substitute for the physical law. Two wrong expressions can share dimensions, but expressions with inconsistent dimensions cannot represent the same physical quantity.</p>",
@@ -58,7 +58,7 @@ Feynman.add('1-22', 'lessons', [
     "heading": "Reciprocal versus inverse function"
    },
    {
-    "body": "<p>Let <i>f(x)=x<sup>2</sup>-4</i> for <i>x≥0</i>. Set <i>y=x<sup>2</sup>-4</i>. Then</p><span class=\"fl-display\">x=\\sqrt{y+4}</span><p>so</p><span class=\"fl-display\">f^{-1}(y)=\\sqrt{y+4},\\quad y\\ge-4</span><p><b>Check.</b> <i>f<sup>−1</sup>(f(3))=√((9-4)+4)=3</i>. The nonnegative domain selects the positive root.</p>",
+    "body": "<p><b>Problem.</b> Find the inverse of <span class=\"fl-inline\">f(x)=x^2-4</span> for <span class=\"fl-inline\">x\\ge0</span>. Which values can be inputs to the inverse?</p><p><b>Solution.</b> Set <span class=\"fl-inline\">y=x^2-4</span>, then add four to obtain <span class=\"fl-inline\">x^2=y+4</span>. The original domain excludes a negative <span class=\"fl-inline\">x</span>, so use the nonnegative square root.</p><span class=\"fl-display\">x=\\sqrt{y+4}</span><p>The expression under the root must be nonnegative. Thus the range of the original function becomes the domain of the inverse.</p><span class=\"fl-display\">f^{-1}(y)=\\sqrt{y+4},\\quad y\\ge-4</span><p><b>Check.</b> Starting at <span class=\"fl-inline\">x=3</span> gives <span class=\"fl-inline\">f(3)=5</span> and then <span class=\"fl-inline\">f^{-1}(5)=3</span>. Without the domain restriction, <span class=\"fl-inline\">-3</span> would also map to <span class=\"fl-inline\">5</span> and the inverse could not choose between them.</p>",
     "heading": "Worked Example 5 - Invert with a domain",
     "kind": "example"
    },
@@ -175,7 +175,7 @@ Feynman.add('1-22', 'lessons', [
     "heading": "Arithmetic in rectangular form"
    },
    {
-    "body": "<p>Let <i>z=3+4i</i> and <i>w=1-2i</i>. Then</p><span class=\"fl-display\">zw=3-6i+4i-8i^2=11-2i</span><p>Also,</p><span class=\"fl-display\">\\frac zw=\\frac{(3+4i)(1+2i)}{1^2+2^2}=\\frac{-5+10i}5=-1+2i</span><p><b>Check.</b> Multiplying <i>(-1+2i)(1-2i)</i> returns <i>3+4i</i>.</p>",
+    "body": "<p><b>Problem.</b> Multiply and divide <span class=\"fl-inline\">z=3+4i</span> and <span class=\"fl-inline\">w=1-2i</span>. Check the quotient by multiplying it by <span class=\"fl-inline\">w</span>.</p><p><b>Solution.</b> Distribute the factors and use <span class=\"fl-inline\">i^2=-1</span>. The product of the two imaginary terms therefore contributes a positive real number.</p><span class=\"fl-display\">zw=3-6i+4i-8i^2=11-2i</span><p>For division, multiply top and bottom by the conjugate <span class=\"fl-inline\">\\bar w=1+2i</span>. This leaves the quotient unchanged while giving a real denominator <span class=\"fl-inline\">w\\bar w=|w|^2=5</span>.</p><span class=\"fl-display\">\\frac zw=\\frac{(3+4i)(1+2i)}{1^2+2^2}=\\frac{-5+10i}5=-1+2i</span><p><b>Check.</b> Multiplying the quotient by <span class=\"fl-inline\">w</span> gives <span class=\"fl-inline\">(-1+2i)(1-2i)=-1+4i-4i^2=3+4i</span>, recovering <span class=\"fl-inline\">z</span>.</p>",
     "heading": "Worked Example 11 - Multiply and divide",
     "kind": "example"
    },
