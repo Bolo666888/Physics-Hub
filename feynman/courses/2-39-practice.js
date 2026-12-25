@@ -688,25 +688,29 @@ Feynman.add('2-39', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Plastic unloading",
-   "prompt": "<p>A ductile specimen is loaded beyond yield and then unloaded.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A ductile specimen reaches strain <span class=\"fl-inline\">0.010</span> at tensile stress <span class=\"fl-inline\">300\\,\\mathrm{MPa}</span> beyond its initial yield point. Its unloading line has slope <span class=\"fl-inline\">200\\,\\mathrm{GPa}</span>. Assume no reverse yielding or delayed recovery.</p><p><b>(a) (3 points)</b> Split the peak strain into elastic and plastic parts.</p><p><b>(b) (3 points)</b> Determine the zero-stress intercept on unloading.</p><p><b>(c) (3 points)</b> Calculate the recovered work per volume and interpret the unrecovered work.</p><p><b>(d) (3 points)</b> How might hardening affect reloading in the same direction?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Maxwell relaxation",
-   "prompt": "<p>A spring and dashpot are in series under a sudden maintained strain.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A Maxwell element consists of a spring of modulus <span class=\"fl-inline\">Y</span> and dashpot of viscosity <span class=\"fl-inline\">\\eta</span> in series. A strain step <span class=\"fl-inline\">\\epsilon_0</span> is applied at <span class=\"fl-inline\">t=0</span> and held.</p><p><b>(a) (3 points)</b> Write the stress and strain constraints.</p><p><b>(b) (3 points)</b> Derive the differential equation for stress after the step.</p><p><b>(c) (3 points)</b> Find its initial value, decay and characteristic time.</p><p><b>(d) (3 points)</b> Replace the strain step by a constant stress applied to a relaxed element. Find the creep law.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Kelvin-Voigt creep",
-   "prompt": "<p>A spring and dashpot are in parallel under a step stress.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>An initially relaxed Kelvin–Voigt element has a spring of modulus <span class=\"fl-inline\">Y</span> in parallel with a dashpot of viscosity <span class=\"fl-inline\">\\eta</span>. Apply stress <span class=\"fl-inline\">\\sigma_0</span> at <span class=\"fl-inline\">t=0</span>.</p><p><b>(a) (3 points)</b> Relate the two element strains and stresses.</p><p><b>(b) (3 points)</b> Solve for strain with <span class=\"fl-inline\">\\epsilon(0)=0</span>.</p><p><b>(c) (3 points)</b> Check the initial slope and long-time limit.</p><p><b>(d) (3 points)</b> Remove the load at time <span class=\"fl-inline\">T</span> and give the recovery law.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Brittle failure orientation",
-   "prompt": "<p>A brittle rod is subjected to pure torsional shear.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>At the surface of a round rod in torsion the only nonzero stresses are <span class=\"fl-inline\">\\sigma_{z\\theta}=\\sigma_{\\theta z}=\\tau&gt;0</span> in axial and circumferential directions.</p><p><b>(a) (3 points)</b> Give the in-plane stress matrix.</p><p><b>(b) (3 points)</b> Find its principal values and directions.</p><p><b>(c) (3 points)</b> Predict the orientation of a crack that opens in tension.</p><p><b>(d) (3 points)</b> Explain how a shear or distortion-energy yield criterion changes the interpretation.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
