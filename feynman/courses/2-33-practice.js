@@ -3,13 +3,14 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>What equality follows from a stationary planar interface's time symmetry?</p>",
+   "prompt": "<p>A monochromatic wave strikes a stationary, time-independent linear interface. What equality follows from its time-translation symmetry?</p>",
    "choices": [
     "Their amplitudes are equal.",
     "All three waves have the same frequency.",
     "Their normal wave-vector components are equal.",
     "No reflected wave exists."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('2-33', 'practice', {
     "Only the magnitude.",
     "No component.",
     "The tangential component."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-03",
@@ -31,29 +33,32 @@ Feynman.add('2-33', 'practice', {
     "All wave-vector components reverse.",
     "The transmitted index is always one.",
     "Electric field must be normal."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>For a plane wave under the stated convention, what is <b><i>B</i></b>?</p>",
+   "prompt": "<p>A plane wave has phase <span class=\"fl-inline\">e^{i(\\mathbf k\\cdot\\mathbf r-\\omega t)}</span> with <span class=\"fl-inline\">\\omega&gt;0</span>. What is its magnetic field amplitude <span class=\"fl-inline\">\\mathbf B</span>?</p>",
    "choices": [
     "<b><i>B</i></b> <i>=ω</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b>.",
     "<b><i>B</i></b> <i>=</i> <b><i>E</i></b> <i>×</i> <b><i>k</i></b> <i>/ω</i>.",
     "<b><i>B</i></b> <i>=</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b> <i>/ω</i>.",
     "<b><i>B</i></b> <i>=</i> <b><i>k</i></b> <i>·</i> <b><i>E</i></b>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>Which statement defines <i>s</i> polarization?</p>",
+   "prompt": "<p>For a wave at oblique incidence, which statement defines s polarization?</p>",
    "choices": [
     "Its electric field lies in the plane of incidence.",
     "Its magnetic field vanishes.",
     "Its wave vector is perpendicular to the interface.",
     "Its electric field is perpendicular to the plane of incidence."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-33', 'practice', {
     "<i>H<sub>n</sub></i>.",
     "<i>D<sub>n</sub></i>.",
     "No normal field component."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-33', 'practice', {
     "<b><i>B</i></b><i><sub>t</sub></i> regardless of permeability.",
     "<b><i>H</i></b><i><sub>t</sub></i>.",
     "<i>E<sub>n</sub></i> only."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-33', 'practice', {
     "<i>E<sub>n</sub></i> regardless of surface charge.",
     "Only the total field magnitude.",
     "No component."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('2-33', 'practice', {
     "<i>(n<sub>1</sub>/n<sub>2</sub>)<sup>2</sup></i>.",
     "<i>[(n<sub>1</sub>-n<sub>2</sub>)/(n<sub>1</sub>+n<sub>2</sub>)]<sup>2</sup></i>.",
     "<i>n<sub>1</sub>-n<sub>2</sub></i> without squaring."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-10",
@@ -108,29 +117,32 @@ Feynman.add('2-33', 'practice', {
     "<i>(n<sub>1</sub>+n<sub>2</sub>)/(n<sub>1</sub>-n<sub>2</sub>)</i>.",
     "<i>sinθ<sub>i</sub>/sinθ<sub>t</sub></i>.",
     "<i>n<sub>1</sub>n<sub>2</sub></i> only."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Under the declared oriented p basis, what is <i>r<sub>p</sub></i>?</p>",
+   "prompt": "<p>For lossless nonmagnetic media, use the same <span class=\"fl-inline\">\\mathbf e_s</span> for all rays and <span class=\"fl-inline\">\\mathbf e_p=\\mathbf e_s\\times\\hat{\\mathbf k}</span> on each ray. What is the p-polarized reflection amplitude?</p>",
    "choices": [
     "<i>(n<sub>1</sub>cosθ<sub>i</sub>-n<sub>2</sub>cosθ<sub>t</sub>)/(n<sub>1</sub>cosθ<sub>i</sub>+n<sub>2</sub>cosθ<sub>t</sub>)</i>.",
     "<i>(n<sub>2</sub>cosθ<sub>i</sub>-n<sub>1</sub>cosθ<sub>t</sub>)/(n<sub>2</sub>cosθ<sub>i</sub>+n<sub>1</sub>cosθ<sub>t</sub>)</i>.",
     "<i>n<sub>1</sub>sinθ<sub>i</sub>-n<sub>2</sub>sinθ<sub>t</sub></i>.",
     "It equals one at every angle."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Why is transmitted power not generally <i>|t|<sup>2</sup></i>?</p>",
+   "prompt": "<p>Why is the transmitted normal power fraction generally different from the squared electric-field amplitude ratio <span class=\"fl-inline\">|t|^2</span>?</p>",
    "choices": [
     "Intensity can be negative.",
     "Normal Poynting flux includes medium admittance and propagation-angle factors.",
     "Frequency always doubles.",
     "Reflection has no magnetic field."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>What if the interface itself is time modulated?</p>",
+   "prompt": "<p>What can change if the properties of a linear optical interface are modulated periodically in time?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Only the propagation direction can change because a boundary can never exchange energy.",
     "Frequency conversion can occur because time-translation symmetry is broken.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "All output frequencies must equal the modulation frequency itself.",
+    "The optical frequency is conserved whenever the geometric plane stays fixed."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>What does this yield for real isotropic media?</p>",
+   "prompt": "<p>Conservation of tangential wave number at a uniform stationary plane separates two transparent isotropic media. Which relation between the incident and transmitted angles follows?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Equality of the two normal wave-number components.",
     "Snell's law.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Equality of the angles even when the two refractive indices differ.",
+    "Brewster's condition for every incident polarization and angle."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What selects the sign of the normal component?</p>",
+   "prompt": "<p>At a stationary interface between ordinary transparent media, which physical condition selects the reflected wave's normal wave-number sign in the incident medium?</p>",
    "choices": [
     "The reflected wave must carry energy away from the interface.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Its normal component must equal the transmitted one at every index contrast.",
+    "The reflected electric field must point along the interface normal.",
+    "The total wave vector must reverse even at oblique incidence."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What geometry follows?</p>",
+   "prompt": "<p>In an ordinary transparent isotropic medium, what directional relation follows from <span class=\"fl-inline\">\\mathbf B=\\mathbf k\\times\\mathbf E/\\omega</span> for a linearly polarized plane wave?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "<span class=\"fl-inline\">\\mathbf B</span> is parallel to <span class=\"fl-inline\">\\mathbf k</span>.",
+    "<span class=\"fl-inline\">\\mathbf B</span> and <span class=\"fl-inline\">\\mathbf E</span> are antiparallel.",
+    "<span class=\"fl-inline\">\\mathbf B</span> lies along the projection of <span class=\"fl-inline\">\\mathbf E</span> on <span class=\"fl-inline\">\\mathbf k</span>.",
     "<b><i>B</i></b> is perpendicular to <b><i>k</i></b> and <b><i>E</i></b>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>How is p polarization defined?</p>",
+   "prompt": "<p>At oblique incidence in a transparent isotropic medium, how is p polarization defined?</p>",
    "choices": [
     "Its electric field lies in the plane of incidence.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The electric field is perpendicular to the incidence plane.",
+    "The electric field points along the wave vector.",
+    "The magnetic field must vanish on the interface."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Can <i>E<sub>n</sub></i> jump?</p>",
+   "prompt": "<p>Two ordinary dielectrics with no free charge sheet have equal normal displacement <span class=\"fl-inline\">D_n</span> at their boundary. Can the normal electric field <span class=\"fl-inline\">E_n</span> jump?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "No. All components of <span class=\"fl-inline\">\\mathbf E</span> follow from continuity of <span class=\"fl-inline\">D_n</span>.",
     "Yes, when permittivity or normal polarization changes.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes, but only if the normal component of <span class=\"fl-inline\">\\mathbf B</span> jumps too.",
+    "No. Only a free sheet current can change <span class=\"fl-inline\">E_n</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>When is tangential B also continuous?</p>",
+   "prompt": "<p>At an interface with no free sheet current and isotropic magnetic media, what condition ensures continuity of tangential <span class=\"fl-inline\">\\mathbf B</span> for arbitrary tangential <span class=\"fl-inline\">\\mathbf H</span>?</p>",
    "choices": [
     "When permeability is the same on both sides.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Equal permittivity, regardless of the permeabilities.",
+    "A vanishing normal component of electric displacement alone.",
+    "Equal products <span class=\"fl-inline\">\\epsilon_1\\mu_1=\\epsilon_2\\mu_2</span> with different permeabilities."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What surface source would alter this in generalized electromagnetics?</p>",
+   "prompt": "<p>In a generalized sheet model, what kind of singular source can change the usual continuity condition for tangential <span class=\"fl-inline\">\\mathbf E</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A static electric surface charge alone.",
+    "An ordinary free electric sheet current with bounded magnetic flux density.",
     "An effective magnetic surface current or singular time-varying flux sheet.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A finite jump in electric permittivity with bounded fields."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>What happens if the indexes match?</p>",
+   "prompt": "<p>What happens to normal-incidence reflectance at a bare interface if the two lossless nonmagnetic media have exactly matching indices?</p>",
    "choices": [
     "Reflectance vanishes.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It reaches one because the interface has no optical contrast.",
+    "It remains at one quarter for every common index.",
+    "It equals the square of the common index."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>How is <i>R<sub>s</sub></i> obtained?</p>",
+   "prompt": "<p>For an s-polarized beam incident from a transparent medium, how is the reflected power fraction obtained from its complex electric-field reflection amplitude <span class=\"fl-inline\">r_s</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "<span class=\"fl-inline\">R_s=\\operatorname{Re}r_s</span>.",
+    "<span class=\"fl-inline\">R_s=|r_s|</span>.",
     "<i>R<sub>s</sub>=|r<sub>s</sub>|<sup>2</sup></i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">R_s=(\\operatorname{Im}r_s)^2</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>Why can its normal-incidence sign differ from <i>r<sub>s</sub></i>?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">\\mathbf e_p=\\mathbf e_s\\times\\hat{\\mathbf k}</span> for each ray, why does the normal-incidence limit of <span class=\"fl-inline\">r_p</span> have the opposite sign from <span class=\"fl-inline\">r_s</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A nonmagnetic isotropic interface reflects different powers for the two polarizations at normal incidence.",
+    "The p wave changes frequency on reflection.",
     "The reflected p basis vector reverses orientation, while reflectance remains the same.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The impedance seen by the p wave becomes negative at normal incidence."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What is the lossless nonmagnetic factor multiplying <i>|t|<sup>2</sup></i>?</p>",
+   "prompt": "<p>For propagating waves in two lossless nonmagnetic media, which factor multiplies <span class=\"fl-inline\">|t|^2</span> to give the transmitted power fraction when <span class=\"fl-inline\">t</span> is the ratio of full electric amplitudes?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "<span class=\"fl-inline\">n_1\\cos\\theta_i/(n_2\\cos\\theta_t)</span>.",
     "<i>n<sub>2</sub>cosθ<sub>t</sub>/(n<sub>1</sub>cosθ<sub>i</sub>)</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">n_2/n_1</span> at every angle.",
+    "<span class=\"fl-inline\">\\cos\\theta_i/\\cos\\theta_t</span> with no index factor."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",

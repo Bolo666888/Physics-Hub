@@ -2,62 +2,62 @@ Feynman.add('2-33', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Boundary conditions must hold at every time, so distinct frequencies cannot cancel identically.</p>"
+  "why": "<p>At a fixed point on a stationary linear interface the incident and scattered fields must satisfy the boundary conditions at every instant. Different harmonic time factors could not cancel for all times. The incident, reflected and transmitted components therefore share the same frequency.</p>"
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Phase must match at every position along the surface.</p>"
+  "why": "<p>Along a uniform plane the boundary conditions must hold at every tangential position. Matching the spatial phases requires equal <span class=\"fl-inline\">\\mathbf k_\\parallel</span> for the incident, reflected and transmitted waves. Normal phase variation can differ because the media change across the boundary.</p>"
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The reflected wave remains in medium one with the same frequency and wave-number magnitude.</p>"
+  "why": "<p>Incident and reflected waves occupy the same isotropic medium, so they share <span class=\"fl-inline\">|\\mathbf k|</span> at the common frequency. The common tangential component fixes the magnitude of the normal one. Reversing its sign gives equal angles to the normal and the reflected outgoing direction.</p>"
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Maxwell-Faraday becomes an algebraic cross-product relation.</p>"
+  "why": "<p>Faraday's law is <span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>. Inserting the plane-wave phase gives <span class=\"fl-inline\">i\\mathbf k\\times\\mathbf E=i\\omega\\mathbf B</span>. Cancel <span class=\"fl-inline\">i</span> and divide by <span class=\"fl-inline\">\\omega</span>. Reversing the cross product would reverse the magnetic field.</p>"
  },
  "MCQ-05": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The s direction is transverse to the incidence plane.</p>"
+  "why": "<p>At oblique incidence the surface normal and incident wave vector span a plane. The s direction is perpendicular to that plane, so its electric field is also tangent to the surface. Both polarizations share the same incident wave vector.</p>"
  },
  "MCQ-06": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Gauss's law for D makes its normal jump equal free surface charge.</p>"
+  "why": "<p>A thin pillbox gives <span class=\"fl-inline\">\\mathbf n\\cdot(\\mathbf D_2-\\mathbf D_1)=\\sigma_f</span>. Side-face contributions vanish with height. If there is no free surface charge, the normal displacement is continuous even when the polarization changes.</p>"
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Ampere-Maxwell law sets the tangential H jump equal to free surface current.</p>"
+  "why": "<p>Integrate the Ampère–Maxwell law around a narrow rectangular loop straddling the surface. A bounded displacement current contributes vanishing flux as the height goes to zero. With no free sheet current the parallel sides then require equal tangential <span class=\"fl-inline\">\\mathbf H</span>.</p>"
  },
  "MCQ-08": {
   "answer": "A",
   "page": 6,
-  "why": "<p>A shrinking Faraday loop makes tangential E continuous for finite magnetic flux.</p>"
+  "why": "<p>Apply Faraday's law to a thin loop crossing the boundary. For bounded time-changing magnetic field the flux derivative vanishes with the loop area. The two surviving line integrals cancel, requiring equal tangential components of <span class=\"fl-inline\">\\mathbf E</span>.</p>"
  },
  "MCQ-09": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Square the modulus of the normal-incidence amplitude mismatch.</p>"
+  "why": "<p>For fixed tangential electric directions, continuity at normal incidence gives <span class=\"fl-inline\">1+r=t</span> and <span class=\"fl-inline\">n_1(1-r)=n_2t</span>. Eliminate <span class=\"fl-inline\">t</span> to obtain <span class=\"fl-inline\">r=(n_1-n_2)/(n_1+n_2)</span>. The reflected and incident waves are in the same medium, so <span class=\"fl-inline\">R=|r|^2</span>.</p>"
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Tangential E and H matching gives the optical-admittance difference over sum.</p>"
+  "why": "<p>For s polarization the tangential electric field gives <span class=\"fl-inline\">1+r_s=t_s</span>. The tangential magnetic components contribute the normal direction cosines. With <span class=\"fl-inline\">Y_j=n_j\\cos\\theta_j</span> their equality gives <span class=\"fl-inline\">Y_1(1-r_s)=Y_2t_s</span>. Eliminate <span class=\"fl-inline\">t_s</span> to find</p><span class=\"fl-display\">r_s=\\frac{n_1\\cos\\theta_i-n_2\\cos\\theta_t}{n_1\\cos\\theta_i+n_2\\cos\\theta_t}.</span>"
  },
  "MCQ-11": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The p-polarized admittance and oriented basis give the stated coefficient.</p>"
+  "why": "<p>With <span class=\"fl-inline\">\\mathbf e_p=\\mathbf e_s\\times\\hat{\\mathbf k}</span>, the reflected tangential electric direction has the opposite sign. Boundary matching gives <span class=\"fl-inline\">(1-r_p)\\cos\\theta_i=t_p\\cos\\theta_t</span> and <span class=\"fl-inline\">n_1(1+r_p)=n_2t_p</span>. Eliminating <span class=\"fl-inline\">t_p</span> yields</p><span class=\"fl-display\">r_p=\\frac{n_2\\cos\\theta_i-n_1\\cos\\theta_t}{n_2\\cos\\theta_i+n_1\\cos\\theta_t}.</span>"
  },
  "MCQ-12": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Equal electric amplitudes can carry different normal power in different media and directions.</p>"
+  "why": "<p>For a propagating wave in a nonmagnetic transparent medium, the mean normal flux is proportional to <span class=\"fl-inline\">n|E|^2\\cos\\theta</span>. The amplitude coefficient compares electric magnitudes alone. Both the medium and the projection onto the interface normal can change at transmission.</p>"
  },
  "MCQ-13": {
   "answer": "A",
@@ -127,62 +127,62 @@ Feynman.add('2-33', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Boundary conditions must hold at every time, so distinct frequencies cannot cancel identically. In the changed situation, Frequency conversion can occur because time-translation symmetry is broken.</p>"
+  "why": "<p>A boundary parameter varying at angular frequency <span class=\"fl-inline\">\\Omega</span> multiplies the incident harmonic at <span class=\"fl-inline\">\\omega</span>. Products of the time factors contain sidebands at <span class=\"fl-inline\">\\omega\\pm\\Omega</span>. The modulation can supply or remove energy, allowing frequency conversion.</p>"
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Phase must match at every position along the surface. In the changed situation, Snell's law.</p>"
+  "why": "<p>The tangential magnitude is <span class=\"fl-inline\">(n\\omega/c)\\sin\\theta</span> when angles are measured from the normal. Equate it on both sides and cancel <span class=\"fl-inline\">\\omega/c</span> to obtain <span class=\"fl-inline\">n_1\\sin\\theta_i=n_2\\sin\\theta_t</span>.</p>"
  },
  "MCQ-28": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The reflected wave remains in medium one with the same frequency and wave-number magnitude. In the changed situation, The reflected wave must carry energy away from the interface.</p>"
+  "why": "<p>The reflected wave is the outgoing solution in medium 1. With the incident energy traveling toward the surface, the reflected Poynting vector must point back into medium 1. In an ordinary positive-index material this selects the corresponding sign of <span class=\"fl-inline\">k_\\perp</span>.</p>"
  },
  "MCQ-29": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Maxwell-Faraday becomes an algebraic cross-product relation. In the changed situation, <b><i>B</i></b> is perpendicular to <b><i>k</i></b> and <b><i>E</i></b>.</p>"
+  "why": "<p>The cross product has zero dot product with either factor. Thus the magnetic field is transverse to the propagation direction and orthogonal to the electric field. Their relative orientation gives forward energy flow along <span class=\"fl-inline\">\\mathbf k</span>.</p>"
  },
  "MCQ-30": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The s direction is transverse to the incidence plane. In the changed situation, Its electric field lies in the plane of incidence.</p>"
+  "why": "<p>The electric field must also be perpendicular to <span class=\"fl-inline\">\\mathbf k</span>. Within the plane containing the normal and <span class=\"fl-inline\">\\mathbf k</span>, this fixes the p direction up to sign. At oblique incidence it usually has both normal and tangential components.</p>"
  },
  "MCQ-31": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Gauss's law for D makes its normal jump equal free surface charge. In the changed situation, Yes, when permittivity or normal polarization changes.</p>"
+  "why": "<p>For linear isotropic media <span class=\"fl-inline\">\\epsilon_1E_{1n}=\\epsilon_2E_{2n}</span>. At nonzero <span class=\"fl-inline\">D_n</span> a change of permittivity therefore changes <span class=\"fl-inline\">E_n</span>. Equivalently a discontinuity of normal polarization can supply bound surface charge.</p>"
  },
  "MCQ-32": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Ampere-Maxwell law sets the tangential H jump equal to free surface current. In the changed situation, When permeability is the same on both sides.</p>"
+  "why": "<p>The common tangential field obeys <span class=\"fl-inline\">\\mathbf B_{1t}=\\mu_1\\mathbf H_t</span> and <span class=\"fl-inline\">\\mathbf B_{2t}=\\mu_2\\mathbf H_t</span>. Matching the permeabilities ensures equal tangential induction. Equal permittivities alone do not impose this condition.</p>"
  },
  "MCQ-33": {
   "answer": "C",
   "page": 20,
-  "why": "<p>A shrinking Faraday loop makes tangential E continuous for finite magnetic flux. In the changed situation, An effective magnetic surface current or singular time-varying flux sheet.</p>"
+  "why": "<p>A generalized magnetic current contributes directly to the loop integral of <span class=\"fl-inline\">\\mathbf E</span>. A singular changing magnetic flux can likewise survive the shrinking-loop limit. Ordinary electric sheet current instead enters the boundary condition on <span class=\"fl-inline\">\\mathbf H</span>.</p>"
  },
  "MCQ-34": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Square the modulus of the normal-incidence amplitude mismatch. In the changed situation, Reflectance vanishes.</p>"
+  "why": "<p>The numerator <span class=\"fl-inline\">n_1-n_2</span> then vanishes and the optical admittances match. The boundary equations accept <span class=\"fl-inline\">r=0</span> and <span class=\"fl-inline\">t=1</span>. All the incident power is transmitted in this ideal case.</p>"
  },
  "MCQ-35": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Tangential E and H matching gives the optical-admittance difference over sum. In the changed situation, <i>R<sub>s</sub>=|r<sub>s</sub>|<sup>2</sup></i>.</p>"
+  "why": "<p>Both waves are in the incident medium and make the same angle to the normal. Their admittance and angle factors cancel in the ratio of normal flux magnitudes. Only the absolute square of the electric amplitude ratio remains.</p>"
  },
  "MCQ-36": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The p-polarized admittance and oriented basis give the stated coefficient. In the changed situation, The reflected p basis vector reverses orientation, while reflectance remains the same.</p>"
+  "why": "<p>At normal incidence <span class=\"fl-inline\">\\hat{\\mathbf k}</span> reverses on reflection, so the reflected p unit vector reverses. Multiplying the signed coefficient by this reversed vector gives the same physical reflection law as for the fixed s direction. Both yield the same <span class=\"fl-inline\">R</span>.</p>"
  },
  "MCQ-37": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Equal electric amplitudes can carry different normal power in different media and directions. In the changed situation, <i>n<sub>2</sub>cosθ<sub>t</sub>/(n<sub>1</sub>cosθ<sub>i</sub>)</i>.</p>"
+  "why": "<p>Divide the transmitted normal flux <span class=\"fl-inline\">n_2|E_t|^2\\cos\\theta_t/(2Z_0)</span> by the incident one with <span class=\"fl-inline\">n_1,\\theta_i</span>. Here <span class=\"fl-inline\">Z_0</span> is the vacuum impedance. Cancellation gives the required admittance and projection ratio.</p>"
  },
  "MCQ-38": {
   "answer": "D",
