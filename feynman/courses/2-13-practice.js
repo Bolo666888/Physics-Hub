@@ -243,178 +243,194 @@ Feynman.add('2-13', 'practice', {
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Which statement about magnetic divergence is correct?</p>",
+   "prompt": "<p>Which local equation expresses the absence of magnetic monopoles in classical electromagnetism?</p>",
    "choices": [
     "∇ <i>·</i> <b><i>B</i></b> <i>=0</i>.",
     "Magnetic field must be zero inside every closed surface.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "The result is zero for every source, geometry, and reference frame."
-   ]
+    "The normal component of the magnetic field vanishes on every possible surface.",
+    "The curl of every magnetic field must vanish."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>Which consequence or diagnostic best follows from ∇ <i>·</i> <b><i>B</i></b> <i>=0</i>.</p>",
+   "prompt": "<p>∇ <i>·</i> <b><i>B</i></b> <i>=0</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
-    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "The flux through any open surface must also be zero.",
     "Magnetic field must be zero inside every closed surface.",
-    "The conclusion violates charge conservation in every possible circuit.",
+    "No electric current can cross a region with zero magnetic divergence.",
     "Net magnetic flux through a closed surface is zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>Which statement about magnetostatic curl is correct?</p>",
+   "prompt": "<p>How is the curl of the magnetic field related to a steady current in vacuum?</p>",
    "choices": [
     "∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b> for steady fields.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "The result is zero for every source, geometry, and reference frame.",
     "It remains complete for a charging capacitor without modification."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>Which consequence or diagnostic best follows from ∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b> for steady fields.</p>",
+   "prompt": "<p>∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b> for steady fields. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion violates charge conservation in every possible circuit.",
     "Its divergence requires ∇ <i>·</i> <b><i>j</i></b> <i>=0</i>.",
     "It remains complete for a charging capacitor without modification.",
     "The prediction must be independent of charge, current, distance, and reference frame."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>Which statement about Ampere circulation is correct?</p>",
+   "prompt": "<p>What determines the circulation of the magnetic field around an oriented closed loop in magnetostatics?</p>",
    "choices": [
     "<i>∮</i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I<sub>through</sub></i>.",
     "The result is zero for every source, geometry, and reference frame.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "All currents near the path count even if they do not thread it."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>Which consequence or diagnostic best follows from <i>∮</i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I<sub>through</sub></i>.</p>",
+   "prompt": "<p><i>∮</i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I<sub>through</sub></i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "All currents near the path count even if they do not thread it.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "The current is signed by the paired loop-surface orientation.",
     "The conclusion violates charge conservation in every possible circuit."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>Which statement about Ampere symmetry is correct?</p>",
+   "prompt": "<p>When does Ampère’s law let us find the magnetic field at a point directly from the circulation?</p>",
    "choices": [
     "Symmetry is needed to turn circulation into a simple local field value.",
     "Ampere's law guarantees constant <i>B</i> on every chosen loop.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "The result is zero for every source, geometry, and reference frame."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>Which consequence or diagnostic best follows from Symmetry is needed to turn circulation into a simple local field value.</p>",
+   "prompt": "<p>Symmetry is needed to turn circulation into a simple local field value. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "The conclusion violates charge conservation in every possible circuit.",
     "An off-center loop may have correct circulation without constant field magnitude.",
     "Ampere's law guarantees constant <i>B</i> on every chosen loop."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>Which statement about straight-wire field is correct?</p>",
+   "prompt": "<p>How does the field outside a very long straight current-carrying wire depend on distance from the axis?</p>",
    "choices": [
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "Outside a long straight wire, <i>B=μ<sub>0</sub>I/(2π r)</i>.",
     "The field falls as inverse square of distance.",
     "The result is zero for every source, geometry, and reference frame."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>Which consequence or diagnostic best follows from Outside a long straight wire, <i>B=μ<sub>0</sub>I/(2π r)</i>.</p>",
+   "prompt": "<p>Outside a long straight wire, <i>B=μ<sub>0</sub>I/(2π r)</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The field falls as inverse square of distance.",
     "The conclusion violates charge conservation in every possible circuit.",
     "Doubling distance halves the ideal field.",
     "The prediction must be independent of charge, current, distance, and reference frame."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>Which statement about parallel currents is correct?</p>",
+   "prompt": "<p>How do two long parallel wires interact when their currents run in the same direction?</p>",
    "choices": [
     "Long parallel currents in the same direction attract.",
     "Both same and opposite currents attract.",
     "The result is zero for every source, geometry, and reference frame.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>Which consequence or diagnostic best follows from Long parallel currents in the same direction attract.</p>",
+   "prompt": "<p>Long parallel currents in the same direction attract. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Both same and opposite currents attract.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "Reversing only one current makes them repel.",
     "The conclusion violates charge conservation in every possible circuit."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>Which statement about solenoid field is correct?</p>",
+   "prompt": "<p>What sets the magnetic field deep inside a long, tightly wound solenoid in vacuum?</p>",
    "choices": [
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "The ideal interior field is proportional to solenoid radius.",
     "The result is zero for every source, geometry, and reference frame.",
     "A long ideal solenoid has <i>B≈μ<sub>0</sub>nI</i> inside."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>Which consequence or diagnostic best follows from A long ideal solenoid has <i>B≈μ<sub>0</sub>nI</i> inside.</p>",
+   "prompt": "<p>A long ideal solenoid has <i>B≈μ<sub>0</sub>nI</i> inside. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Turns per length, not total turns alone, sets the ideal field.",
     "The conclusion violates charge conservation in every possible circuit.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "The ideal interior field is proportional to solenoid radius."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>Which statement about atomic magnetism is correct?</p>",
+   "prompt": "<p>How can a permanent magnet produce a field without a current supplied through external wires?</p>",
    "choices": [
     "Aligned microscopic electron moments can produce permanent magnetism.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "The result is zero for every source, geometry, and reference frame.",
     "Permanent magnets require isolated magnetic charge."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>Which consequence or diagnostic best follows from Aligned microscopic electron moments can produce permanent magnetism.</p>",
+   "prompt": "<p>Aligned microscopic electron moments can produce permanent magnetism. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "Permanent magnets require isolated magnetic charge.",
     "A uniformly magnetized bar is macroscopically current-like.",
     "The conclusion violates charge conservation in every possible circuit."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",

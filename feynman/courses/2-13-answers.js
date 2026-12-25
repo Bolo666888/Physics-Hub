@@ -202,161 +202,161 @@ Feynman.add('2-13', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Zero net flux permits nonzero entering and leaving flux. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Magnetic field lines have no isolated beginnings or endings in classical Maxwell theory. Any small closed volume has as much magnetic flux entering as leaving. Dividing the outward flux by the volume in the small-volume limit gives <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>.</p>",
   "other": {
-   "B": "<p>This option says \"Magnetic field must be zero inside every closed surface.\" That conflicts with the governing idea: Zero net flux permits nonzero entering and leaving flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Zero net flux permits nonzero entering and leaving flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Zero net flux permits nonzero entering and leaving flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>A nonzero uniform magnetic field can pass through the entire closed surface with equal incoming and outgoing flux.</p>",
+   "C": "<p>Equal inward and outward flux permits the field to cross individual patches of a closed surface.</p>",
+   "D": "<p>The divergence is zero. The curl can be nonzero inside a wire carrying current.</p>"
   }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Zero net flux permits nonzero entering and leaving flux. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Apply the divergence theorem to the entire enclosed volume. The flux <span class=\"fl-inline\">\\oint\\mathbf B\\cdot d\\mathbf A</span> is the volume integral of <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B</span> and hence vanishes. A uniform field crossing a box illustrates the cancellation between opposite faces.</p>",
   "other": {
-   "A": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Zero net flux permits nonzero entering and leaving flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"Magnetic field must be zero inside every closed surface.\" That conflicts with the governing idea: Zero net flux permits nonzero entering and leaving flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Zero net flux permits nonzero entering and leaving flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>A uniform field perpendicular to a single disk gives finite flux through that disk.</p>",
+   "B": "<p>A nonzero uniform magnetic field can pass through the entire closed surface with equal incoming and outgoing flux.</p>",
+   "C": "<p>A wire can carry current and produce a circulating field whose magnetic divergence is zero.</p>"
   }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The divergence of a curl is identically zero. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>In magnetostatics the circulation around a small oriented loop is <span class=\"fl-inline\">\\mu_0</span> times the current crossing it. Divide by the loop area and shrink the loop. Its normal curl component is <span class=\"fl-inline\">\\mu_0 j_n</span>, giving <span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf j</span>.</p>",
   "other": {
-   "B": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: The divergence of a curl is identically zero. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: The divergence of a curl is identically zero. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"It remains complete for a charging capacitor without modification.\" That conflicts with the governing idea: The divergence of a curl is identically zero. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>The displayed curl relation omits the changing electric field term and assumes magnetostatic conditions.</p>",
+   "C": "<p>Within a wire carrying steady current the curl can be nonzero even if the divergence is zero.</p>",
+   "D": "<p>During charging, the changing electric field contributes a displacement current in the capacitor gap.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The divergence of a curl is identically zero. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Take the divergence of both sides. The divergence of any smooth curl is zero, so <span class=\"fl-inline\">\\mu_0\\nabla\\cdot\\mathbf j=0</span>. Continuity then gives <span class=\"fl-inline\">\\partial_t\\rho=0</span>, consistent with steady conditions.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: The divergence of a curl is identically zero. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"It remains complete for a charging capacitor without modification.\" That conflicts with the governing idea: The divergence of a curl is identically zero. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: The divergence of a curl is identically zero. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>The vanishing current divergence is exactly what charge conservation requires in a steady state.</p>",
+   "C": "<p>During charging, the changing electric field contributes a displacement current in the capacitor gap.</p>",
+   "D": "<p>The curl scales with the local current density, which can change from point to point.</p>"
   }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Stokes' theorem links circulation to current flux. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>A spanning surface cuts across the currents threading the loop. Stokes’s theorem converts the surface integral of the magnetostatic curl into the circulation. Each current contributes with the sign set by the oriented normal, giving <span class=\"fl-inline\">\\oint\\mathbf B\\cdot d\\boldsymbol\\ell=\\mu_0 I_{\\rm through}</span>.</p>",
   "other": {
-   "B": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Stokes' theorem links circulation to current flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Stokes' theorem links circulation to current flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"All currents near the path count even if they do not thread it.\" That conflicts with the governing idea: Stokes' theorem links circulation to current flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>A loop threading one steady current has circulation <span class=\"fl-inline\">\\mu_0 I</span>, which can be nonzero.</p>",
+   "C": "<p>Choosing a traversal direction fixes the matching surface orientation and the sign of each current.</p>",
+   "D": "<p>An unlinked current can alter the local field while adding zero net circulation around this path.</p>"
   }
  },
  "MCQ-26": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Stokes' theorem links circulation to current flux. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Curl the fingers of the right hand along the direction of integration. The thumb gives the positive surface normal. Reversing the traversal reverses both the circulation and the signed current, preserving the equation.</p>",
   "other": {
-   "A": "<p>This option says \"All currents near the path count even if they do not thread it.\" That conflicts with the governing idea: Stokes' theorem links circulation to current flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Stokes' theorem links circulation to current flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Stokes' theorem links circulation to current flux. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>An unlinked current can alter the local field while adding zero net circulation around this path.</p>",
+   "B": "<p>The circulation scales with the net signed current even when several contributions partly cancel.</p>",
+   "D": "<p>Current conservation makes the answer independent of which spanning surface is used in the steady case.</p>"
   }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 21,
-  "why": "<p>An integral constraint alone does not determine its integrand. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Ampère’s law supplies one number, the integral of the tangential field around a loop. To replace that integral by <span class=\"fl-inline\">B</span> times the loop length, we need an independent reason that the field is tangent and has constant magnitude along the path.</p>",
   "other": {
-   "B": "<p>This option says \"Ampere's law guarantees constant <i>B</i> on every chosen loop.\" That conflicts with the governing idea: An integral constraint alone does not determine its integrand. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: An integral constraint alone does not determine its integrand. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: An integral constraint alone does not determine its integrand. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>The value of a line integral alone cannot specify its integrand at every point.</p>",
+   "C": "<p>The source symmetry must justify the choice of a path on which the field simplifies.</p>",
+   "D": "<p>A missing symmetry makes the local field harder to infer but does not force the circulation to vanish.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 22,
-  "why": "<p>An integral constraint alone does not determine its integrand. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Take a circle enclosing a straight wire with its center displaced from the wire. The distance to the wire varies, and the wire’s field is tangent to circles centered on the wire. The circulation is still <span class=\"fl-inline\">\\mu_0 I</span> even though the local tangential field varies.</p>",
   "other": {
-   "A": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: An integral constraint alone does not determine its integrand. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: An integral constraint alone does not determine its integrand. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"Ampere's law guarantees constant <i>B</i> on every chosen loop.\" That conflicts with the governing idea: An integral constraint alone does not determine its integrand. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Local field values depend on the position relative to the source even at fixed circulation.</p>",
+   "B": "<p>A nonuniform field around an off-center loop is fully compatible with a conserved steady current.</p>",
+   "D": "<p>The value of a line integral alone cannot specify its integrand at every point.</p>"
   }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Cylindrical circulation is spread over circumference <i>2π r</i>. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Cylindrical symmetry puts the field along circles centered on the wire with the same magnitude everywhere on each circle. Ampère’s law then reads <span class=\"fl-inline\">2\\pi r B=\\mu_0 I</span> outside the wire. Dividing by the circumference gives the inverse-distance law.</p>",
   "other": {
-   "A": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Cylindrical circulation is spread over circumference <i>2π r</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The field falls as inverse square of distance.\" That conflicts with the governing idea: Cylindrical circulation is spread over circumference <i>2π r</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Cylindrical circulation is spread over circumference <i>2π r</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>The result relies on cylindrical symmetry and observation far from the wire ends.</p>",
+   "C": "<p>An inverse-square field on a circle would give circulation decreasing as <span class=\"fl-inline\">1/r</span> despite the same enclosed current.</p>",
+   "D": "<p>A loop surrounding a long wire with nonzero current has a finite circulation.</p>"
   }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Cylindrical circulation is spread over circumference <i>2π r</i>. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>At twice the radius the integration path is twice as long while the enclosed current is unchanged. The tangential field must be half as large for the circulation to stay fixed.</p>",
   "other": {
-   "A": "<p>This option says \"The field falls as inverse square of distance.\" That conflicts with the governing idea: Cylindrical circulation is spread over circumference <i>2π r</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Cylindrical circulation is spread over circumference <i>2π r</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Cylindrical circulation is spread over circumference <i>2π r</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>An inverse-square field on a circle would give circulation decreasing as <span class=\"fl-inline\">1/r</span> despite the same enclosed current.</p>",
+   "B": "<p>Constant circulation for loops enclosing the same current is consistent with charge conservation.</p>",
+   "D": "<p>The result explicitly depends on the current and radial distance from the wire.</p>"
   }
  },
  "MCQ-31": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Apply the source-field rule and force rule consistently. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Each wire sits in the circular magnetic field of the other. For two currents along <span class=\"fl-inline\">+\\hat{\\mathbf z}</span> separated along <span class=\"fl-inline\">x</span>, the field of the left wire at the right wire points along <span class=\"fl-inline\">+\\hat{\\mathbf y}</span>. The force on the right wire points along <span class=\"fl-inline\">-\\hat{\\mathbf x}</span>, toward its neighbor.</p>",
   "other": {
-   "B": "<p>This option says \"Both same and opposite currents attract.\" That conflicts with the governing idea: Apply the source-field rule and force rule consistently. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Apply the source-field rule and force rule consistently. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Apply the source-field rule and force rule consistently. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>The sign of the product of directed currents changes when only one current reverses.</p>",
+   "C": "<p>Two separated parallel wires with nonzero currents exert a force on each other.</p>",
+   "D": "<p>The relative current directions determine whether the transverse force attracts or repels.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Apply the source-field rule and force rule consistently. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Reversing only the second current reverses the force it feels in the first wire’s field. It also reverses its own field at the first wire. Both forces now point away from the other wire, with the same magnitude per length <span class=\"fl-inline\">\\mu_0|I_1I_2|/(2\\pi d)</span>.</p>",
   "other": {
-   "A": "<p>This option says \"Both same and opposite currents attract.\" That conflicts with the governing idea: Apply the source-field rule and force rule consistently. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Apply the source-field rule and force rule consistently. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Apply the source-field rule and force rule consistently. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>The sign of the product of directed currents changes when only one current reverses.</p>",
+   "B": "<p>Doubling the separation halves the magnitude of the force per length for fixed currents.</p>",
+   "D": "<p>Steady currents with balanced inflow and outflow can exert mechanical forces while conserving charge.</p>"
   }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Use a rectangular Amperian loop and <i>N=nL</i>. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Choose a rectangular Ampère loop with length <span class=\"fl-inline\">L</span> inside the winding and its return side outside. In the long-solenoid limit the exterior contribution is negligible. The surface cuts <span class=\"fl-inline\">nL</span> turns, so <span class=\"fl-inline\">BL\\simeq\\mu_0 nLI</span>.</p>",
   "other": {
-   "A": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Use a rectangular Amperian loop and <i>N=nL</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The ideal interior field is proportional to solenoid radius.\" That conflicts with the governing idea: Use a rectangular Amperian loop and <i>N=nL</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Use a rectangular Amperian loop and <i>N=nL</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Negligible end effects and approximate axial symmetry are needed for the simple interior estimate.</p>",
+   "B": "<p>The ideal field depends on turns per unit length. Radius enters end corrections and total flux.</p>",
+   "C": "<p>The current from many turns adds to produce a nearly uniform nonzero interior field.</p>"
   }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Use a rectangular Amperian loop and <i>N=nL</i>. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>If <span class=\"fl-inline\">N</span> turns occupy length <span class=\"fl-inline\">\\ell</span>, their density is <span class=\"fl-inline\">n=N/\\ell</span>. Stretching the winding to twice the length at fixed turn count and current halves the ideal field, provided the solenoid stays long and tightly wound.</p>",
   "other": {
-   "B": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Use a rectangular Amperian loop and <i>N=nL</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Use a rectangular Amperian loop and <i>N=nL</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The ideal interior field is proportional to solenoid radius.\" That conflicts with the governing idea: Use a rectangular Amperian loop and <i>N=nL</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>Each turn can carry a steady closed current without any charge accumulating in the winding.</p>",
+   "C": "<p>The interior field is proportional to the current and the winding density.</p>",
+   "D": "<p>The ideal field depends on turns per unit length. Radius enters end corrections and total flux.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Magnetic moments may be modeled by loops without making spin literally classical rotation. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Electrons carry magnetic moments from spin and orbital motion. When many moments have a common orientation, their fields reinforce instead of averaging away. A magnet can retain a net moment even after an applied aligning field is removed.</p>",
   "other": {
-   "B": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Magnetic moments may be modeled by loops without making spin literally classical rotation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Magnetic moments may be modeled by loops without making spin literally classical rotation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"Permanent magnets require isolated magnetic charge.\" That conflicts with the governing idea: Magnetic moments may be modeled by loops without making spin literally classical rotation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>Moment orientation and sample boundaries determine how microscopic contributions combine.</p>",
+   "C": "<p>A sample with a net aligned moment can produce a measurable field outside itself.</p>",
+   "D": "<p>A bar has two poles as part of one dipolar field. No isolated magnetic charge is required.</p>"
   }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Magnetic moments may be modeled by loops without making spin literally classical rotation. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Represent aligned dipole moments by small current loops. Adjacent edges carry opposing effective currents that cancel in the interior of a uniformly magnetized sample. The remaining surface current produces the field of a bar magnet, like a solenoid winding.</p>",
   "other": {
-   "A": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Magnetic moments may be modeled by loops without making spin literally classical rotation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"Permanent magnets require isolated magnetic charge.\" That conflicts with the governing idea: Magnetic moments may be modeled by loops without making spin literally classical rotation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Magnetic moments may be modeled by loops without making spin literally classical rotation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Macroscopic field strength depends on the density of aligned moments and the shape of the sample.</p>",
+   "B": "<p>A bar has two poles as part of one dipolar field. No isolated magnetic charge is required.</p>",
+   "D": "<p>An equivalent surface current can form closed paths with no charge building up at a point.</p>"
   }
  },
  "MCQ-37": {
