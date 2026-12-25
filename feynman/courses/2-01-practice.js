@@ -709,31 +709,36 @@ Feynman.add('2-01', 'practice', {
    "id": "FRQ-16",
    "page": 21,
    "title": "Motor-coil torque",
-   "prompt": "<p>A rectangular coil of <i>N</i> turns, area <i>A</i>, and current <i>I</i> lies in a uniform magnetic field <i>B</i>. Its area normal makes angle <i>θ</i> with <b><i>B</i></b>.</p><p><b>(a) (3 points)</b> Explain why opposite sides can have zero net force but nonzero torque.</p><p><b>(b) (3 points)</b> State the torque magnitude.</p><p><b>(c) (3 points)</b> Find the orientations of maximum and zero torque.</p><p><b>(d) (3 points)</b> Describe the energy conversion in a driven motor.</p>"
+   "prompt": "<p>A rectangular coil of <i>N</i> turns, area <i>A</i>, and current <i>I</i> lies in a uniform magnetic field <i>B</i>. Its area normal makes angle <i>θ</i> with <b><i>B</i></b>.</p><p><b>(a) (3 points)</b> Explain why opposite sides can have zero net force but nonzero torque.</p><p><b>(b) (3 points)</b> State the torque magnitude.</p><p><b>(c) (3 points)</b> Find the orientations of maximum and zero torque.</p><p><b>(d) (3 points)</b> Describe the energy conversion in a driven motor.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 21,
    "title": "Transformer and ideal power",
-   "prompt": "<p>An ideal transformer has <i>N<sub>p</sub>=800</i>, <i>N<sub>s</sub>=200</i>, and primary rms voltage <i>240 V</i>. It supplies a <i>12 Ω</i> resistive load.</p><p><b>(a) (3 points)</b> Find the secondary voltage.</p><p><b>(b) (3 points)</b> Find the secondary current and output power.</p><p><b>(c) (3 points)</b> Find the ideal primary current.</p><p><b>(d) (3 points)</b> Explain why steady direct current would not maintain the output.</p>"
+   "prompt": "<p>An ideal transformer has <i>N<sub>p</sub>=800</i>, <i>N<sub>s</sub>=200</i>, and primary rms voltage <i>240 V</i>. It supplies a <i>12 Ω</i> resistive load.</p><p><b>(a) (3 points)</b> Find the secondary voltage.</p><p><b>(b) (3 points)</b> Find the secondary current and output power.</p><p><b>(c) (3 points)</b> Find the ideal primary current.</p><p><b>(d) (3 points)</b> Explain why steady direct current would not maintain the output.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 21,
    "title": "Electromagnetic-wave consistency",
-   "prompt": "<p>In a vacuum plane wave, electric field amplitude is <i>E<sub>0</sub>=300 V m<sup>−1</sup></i>. Use <i>c=3.0×10<sup>8</sup> m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Find magnetic field amplitude.</p><p><b>(b) (3 points)</b> State the relative directions of <b><i>E</i></b>, <b><i>B</i></b>, and propagation.</p><p><b>(c) (3 points)</b> Explain qualitatively how Faraday and Ampere-Maxwell laws support propagation.</p><p><b>(d) (3 points)</b> Predict what changes when wave frequency doubles in vacuum at fixed amplitude.</p>"
+   "prompt": "<p>In a vacuum plane wave, electric field amplitude is <i>E<sub>0</sub>=300 V m<sup>−1</sup></i>. Use <i>c=3.0×10<sup>8</sup> m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Find magnetic field amplitude.</p><p><b>(b) (3 points)</b> State the relative directions of <b><i>E</i></b>, <b><i>B</i></b>, and propagation.</p><p><b>(c) (3 points)</b> Explain qualitatively how Faraday and Ampere-Maxwell laws support propagation.</p><p><b>(d) (3 points)</b> Predict what changes when wave frequency doubles in vacuum at fixed amplitude.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-19",
    "page": 22,
    "title": "Maxwell-law classification",
-   "prompt": "<p>Four observations are made: net electric flux from a charged shell; zero net magnetic flux from a closed surface; voltage around a loop near changing magnetic flux; and magnetic circulation around a charging capacitor.</p><p><b>(a) (3 points)</b> Match the first observation to a law and identify its source.</p><p><b>(b) (3 points)</b> Match the second observation and state what it forbids classically.</p><p><b>(c) (3 points)</b> Match the third observation and explain its minus sign.</p><p><b>(d) (3 points)</b> Match the fourth observation and name both possible source terms.</p>"
+   "prompt": "<p>Four observations are made: net electric flux from a charged shell; zero net magnetic flux from a closed surface; voltage around a loop near changing magnetic flux; and magnetic circulation around a charging capacitor.</p><p><b>(a) (3 points)</b> Match the first observation to a law and identify its source.</p><p><b>(b) (3 points)</b> Match the second observation and state what it forbids classically.</p><p><b>(c) (3 points)</b> Match the third observation and explain its minus sign.</p><p><b>(d) (3 points)</b> Match the fourth observation and name both possible source terms.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-20",
    "page": 22,
    "title": "Integrated device explanation",
-   "prompt": "<p>A hand-crank emergency radio uses a rotating generator, a circuit, a loudspeaker, and an antenna that receives a broadcast.</p><p><b>(a) (3 points)</b> Trace mechanical input through the generator to electrical output using induction.</p><p><b>(b) (3 points)</b> Explain how the loudspeaker converts current to motion.</p><p><b>(c) (3 points)</b> Explain how the antenna receives information from an electromagnetic wave.</p><p><b>(d) (3 points)</b> Identify two approximations in a simplified device model and when they could fail.</p>"
+   "prompt": "<p>A hand-crank emergency radio uses a rotating generator, a circuit, a loudspeaker, and an antenna that receives a broadcast.</p><p><b>(a) (3 points)</b> Trace mechanical input through the generator to electrical output using induction.</p><p><b>(b) (3 points)</b> Explain how the loudspeaker converts current to motion.</p><p><b>(c) (3 points)</b> Explain how the antenna receives information from an electromagnetic wave.</p><p><b>(d) (3 points)</b> Identify two approximations in a simplified device model and when they could fail.</p>",
+   "section": "6"
   }
  ]
 });
