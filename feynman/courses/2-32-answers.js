@@ -2,62 +2,62 @@ Feynman.add('2-32', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Time differentiation gives minus i omega, so a velocity-proportional force supplies the stated term.</p>"
+  "why": "<p>In <span class=\"fl-inline\">\\ddot x+\\gamma\\dot x+\\omega_0^2x=qE_{\\rm loc}/m</span>, a time derivative of <span class=\"fl-inline\">e^{-i\\omega t}</span> brings down <span class=\"fl-inline\">-i\\omega</span>. Damping therefore contributes <span class=\"fl-inline\">-i\\gamma\\omega</span> alongside the real part <span class=\"fl-inline\">\\omega_0^2-\\omega^2</span>.</p>"
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Displacement is proportional to q times E and dipole moment is q times displacement.</p>"
+  "why": "<p>The field exerts force <span class=\"fl-inline\">q\\mathbf E_{\\rm loc}</span>, so the displacement is proportional to the charge <span class=\"fl-inline\">q</span>. The dipole is <span class=\"fl-inline\">\\mathbf p=q\\mathbf x</span>. Multiplying by charge a second time gives the <span class=\"fl-inline\">q^2</span> numerator in the polarizability.</p>"
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Damping produces an out-of-phase current and nonnegative average absorbed power.</p>"
+  "why": "<p>A complex response separates the dipole component in phase with the field from the component in quadrature. With <span class=\"fl-inline\">e^{-i\\omega t}</span> the cycle-averaged work rate on one dipole is <span class=\"fl-inline\">\\omega\\epsilon_0\\,\\operatorname{Im}\\alpha\\,|E_{\\rm loc}|^2/2</span>. This is positive for passive absorption.</p>"
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Spatial endings of dipole density leave uncanceled charge.</p>"
+  "why": "<p>A dipole distribution that points outward through a closed surface exposes more positive ends outside the enclosed region. The bound charge inside is <span class=\"fl-inline\">-\\oint\\mathbf P\\cdot d\\mathbf A</span>. The divergence theorem yields <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span> in the bulk.</p>"
  },
  "MCQ-05": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The two terms cancel because smooth space and time derivatives commute.</p>"
+  "why": "<p>A change of bound charge in any small volume must match the net outgoing polarization current. Their local sum is</p><span class=\"fl-display\">\\partial_t\\rho_b+\\nabla\\cdot\\mathbf J_b=-\\partial_t\\nabla\\cdot\\mathbf P+\\nabla\\cdot\\partial_t\\mathbf P=0 .</span>"
  },
  "MCQ-06": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The definition groups polarization with vacuum electric displacement.</p>"
+  "why": "<p>In SI, Gauss's law for the electric field reads <span class=\"fl-inline\">\\epsilon_0\\nabla\\cdot\\mathbf E=\\rho_f-\\nabla\\cdot\\mathbf P</span>. Moving the polarization term to the left combines the two fields under one divergence. The vector is <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>.</p>"
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The field of a spherical cavity adds one third of polarization over epsilon zero.</p>"
+  "why": "<p>A uniformly polarized sphere contributes an internal field <span class=\"fl-inline\">-\\mathbf P/(3\\epsilon_0)</span>. Carving out a spherical cavity removes this contribution. With the near-neighbor sum cancelling by symmetry, the field at the center is <span class=\"fl-inline\">\\mathbf E+\\mathbf P/(3\\epsilon_0)</span>.</p>"
  },
  "MCQ-08": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Collect polarization on both sides of its self-consistency equation.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span>, so <span class=\"fl-inline\">\\alpha</span> is a volume. Substitution into <span class=\"fl-inline\">\\mathbf P=N\\mathbf p</span> puts a term <span class=\"fl-inline\">N\\alpha\\mathbf P/3</span> on the right. Move it to the left and divide by the macroscopic field.</p><span class=\"fl-display\">\\chi=\\frac{N\\alpha}{1-N\\alpha/3}</span>"
  },
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The plane-wave Maxwell equations give index squared equal to relative permittivity when relative permeability is near one.</p>"
+  "why": "<p>The transverse wave equation gives <span class=\"fl-inline\">k^2=\\omega^2\\mu_0\\epsilon_0\\epsilon_r</span> in a uniform nonmagnetic material. With <span class=\"fl-inline\">k=\\widetilde n\\omega/c</span> and <span class=\"fl-inline\">c^{-2}=\\mu_0\\epsilon_0</span>, this becomes <span class=\"fl-inline\">\\widetilde n^2=\\epsilon_r</span>. Loss can make both sides complex.</p>"
  },
  "MCQ-10": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Local-field self-consistency yields the nonlinear Lorentz-Lorenz combination.</p>"
+  "why": "<p>Put <span class=\"fl-inline\">x=N\\alpha/3</span>. Lorentz self-consistency gives <span class=\"fl-inline\">\\chi=3x/(1-x)</span> and <span class=\"fl-inline\">\\widetilde n^2=1+\\chi</span>. Solving for <span class=\"fl-inline\">x</span> gives</p><span class=\"fl-display\">\\frac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\frac{N\\alpha}{3}.</span>"
  },
  "MCQ-11": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The spatial exponential becomes phase advance times exponential attenuation.</p>"
+  "why": "<p>Substitute <span class=\"fl-inline\">k=(n+i\\kappa)\\omega/c</span> into the spatial factor. Multiplication of <span class=\"fl-inline\">i</span> by <span class=\"fl-inline\">i\\kappa</span> gives <span class=\"fl-inline\">-\\kappa</span>. Thus a nonnegative imaginary part gives a non-growing field into <span class=\"fl-inline\">+z</span>, with strictly positive <span class=\"fl-inline\">\\kappa</span> required for decay.</p>"
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Intensity is the square of amplitude and doubles the exponent.</p>"
+  "why": "<p>At fixed frequency in a uniform medium the mean flux carried by one traveling wave scales as the squared field amplitude. The amplitude decays as <span class=\"fl-inline\">e^{-\\kappa\\omega z/c}</span>, so intensity has twice that exponent. The coefficient has units of inverse length.</p>"
  },
  "MCQ-13": {
   "answer": "D",
@@ -127,62 +127,62 @@ Feynman.add('2-32', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Time differentiation gives minus i omega, so a velocity-proportional force supplies the stated term. In the changed situation, Every imaginary response sign reverses consistently while physical attenuation stays the same.</p>"
+  "why": "<p>Complex conjugating every phasor leaves its physical real part unchanged. Differentiation now contributes <span class=\"fl-inline\">+i\\omega</span>. The sign of the imaginary response and the spatial phase convention must change together, so the measured decay and dissipated power are unchanged.</p>"
  },
  "MCQ-27": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Displacement is proportional to q times E and dipole moment is q times displacement. In the changed situation, No; the two charge factors form a positive square.</p>"
+  "why": "<p>A negative charge moves oppositely to a positive charge under the same field. The definition of the dipole then multiplies that reversed displacement by the reversed charge. The two sign changes cancel in <span class=\"fl-inline\">\\mathbf p</span>.</p>"
  },
  "MCQ-28": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Damping produces an out-of-phase current and nonnegative average absorbed power. In the changed situation, The ideal response becomes real.</p>"
+  "why": "<p>The imaginary term in <span class=\"fl-inline\">\\omega_0^2-\\omega^2-i\\gamma\\omega</span> tends to zero. The remaining real denominator is finite by the off-resonance assumption. Exactly at the pole this limiting argument fails.</p>"
  },
  "MCQ-29": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Spatial endings of dipole density leave uncanceled charge. In the changed situation, <b><i>J</i></b><i><sub>b</sub>=∂</i> <b><i>P</i></b> <i>/∂ t</i>.</p>"
+  "why": "<p>Shifting the charges changes the dipole moment per volume. Its rate of change is charge transported per area per time, so <span class=\"fl-inline\">\\mathbf J_P=\\partial_t\\mathbf P</span>. A magnetized medium may also contribute a curl of magnetization.</p>"
  },
  "MCQ-30": {
   "answer": "B",
   "page": 18,
-  "why": "<p>The two terms cancel because smooth space and time derivatives commute. In the changed situation, Take one time derivative and one spatial divergence.</p>"
+  "why": "<p>Differentiate the charge density in time and take the divergence of the current. Smoothness lets the time and spatial derivatives commute. The same mixed derivatives occur once with each sign.</p>"
  },
  "MCQ-31": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The definition groups polarization with vacuum electric displacement. In the changed situation, Free charge.</p>"
+  "why": "<p>The divergence of <span class=\"fl-inline\">\\mathbf P</span> cancels the bound volume charge in the electric-field equation. The same bookkeeping works for surface charges in integral form. Thus <span class=\"fl-inline\">\\nabla\\cdot\\mathbf D=\\rho_f</span>.</p>"
  },
  "MCQ-32": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The field of a spherical cavity adds one third of polarization over epsilon zero. In the changed situation, At long wavelength in isotropic or cubic surroundings.</p>"
+  "why": "<p>A wavelength much larger than the molecular spacing lets the distant material be treated as smoothly polarized. Cubic symmetry or an isotropic average can cancel the remaining discrete near-neighbor contribution. A strongly anisotropic environment needs a separate calculation.</p>"
  },
  "MCQ-33": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Collect polarization on both sides of its self-consistency equation. In the changed situation, <i>χ ≈ Nα</i>.</p>"
+  "why": "<p>Expand <span class=\"fl-inline\">(1-N\\alpha/3)^{-1}=1+N\\alpha/3+\\cdots</span>. The local-field correction first appears at order <span class=\"fl-inline\">(N\\alpha)^2</span> in <span class=\"fl-inline\">\\chi</span>. The leading term is dimensionless and vanishes as the density goes to zero.</p>"
  },
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The plane-wave Maxwell equations give index squared equal to relative permittivity when relative permeability is near one. In the changed situation, <i>ñ<sup>2</sup>=ε<sub>r</sub>μ<sub>r</sub></i>.</p>"
+  "why": "<p>In the wave equation the product <span class=\"fl-inline\">\\mu\\epsilon</span> replaces <span class=\"fl-inline\">\\mu_0\\epsilon_0</span>. Dividing by the vacuum product gives <span class=\"fl-inline\">\\widetilde n^2=\\mu_r\\epsilon_r</span>. The quotient of these responses enters the wave impedance.</p>"
  },
  "MCQ-35": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Local-field self-consistency yields the nonlinear Lorentz-Lorenz combination. In the changed situation, <i>n ≈ 1+Nα/2</i>.</p>"
+  "why": "<p>To first order <span class=\"fl-inline\">\\chi\\simeq N\\alpha</span>. The index is the positive square root of <span class=\"fl-inline\">1+\\chi</span>. Expanding the square root gives <span class=\"fl-inline\">n\\simeq1+N\\alpha/2</span>, which approaches the vacuum value at zero density.</p>"
  },
  "MCQ-36": {
   "answer": "B",
   "page": 21,
-  "why": "<p>The spatial exponential becomes phase advance times exponential attenuation. In the changed situation, <i>e<sup>−κω z/c</sup></i>.</p>"
+  "why": "<p>Factor the wave into <span class=\"fl-inline\">e^{-\\kappa\\omega z/c}</span> times an oscillatory term of unit modulus. The real part <span class=\"fl-inline\">n</span> determines phase accumulation. Squaring this amplitude factor would give an intensity ratio.</p>"
  },
  "MCQ-37": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Intensity is the square of amplitude and doubles the exponent. In the changed situation, <i>c/(2κω)</i>.</p>"
+  "why": "<p>Set <span class=\"fl-inline\">2\\kappa\\omega z/c=1</span> in the intensity exponent. This distance is half the field-amplitude decay length. It diverges as absorption goes to zero.</p>"
  },
  "MCQ-38": {
   "answer": "D",

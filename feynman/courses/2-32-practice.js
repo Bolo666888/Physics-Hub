@@ -9,7 +9,8 @@ Feynman.add('2-32', 'practice', {
     "<i>-iγω</i>.",
     "<i>+γ/ω</i> without an imaginary unit.",
     "No damping term can appear."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('2-32', 'practice', {
     "Damping squares every force.",
     "The electric field is squared first.",
     "One charge factor drives displacement and another forms the dipole."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-32', 'practice', {
     "A literally complex charge.",
     "Only spatial anisotropy.",
     "A violation of energy conservation."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('2-32', 'practice', {
     "<i>ρ<sub>b</sub>=∂<sub>t</sub></i> <b><i>P</i></b>.",
     "<i>ρ<sub>b</sub>=-</i> ∇ <i>·</i> <b><i>P</i></b>.",
     "<i>ρ<sub>b</sub>=</i> <b><i>P</i></b> <i><sup>2</sup></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('2-32', 'practice', {
     "<i>∂<sub>t</sub>ρ<sub>b</sub>+</i> ∇ <i>·</i> <b><i>J</i></b><i><sub>b</sub>=0</i>.",
     "Polarization current has zero divergence separately.",
     "Continuity does not apply in matter."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-32', 'practice', {
     "<b><i>D</i></b> <i>=</i> <b><i>B</i></b> <i>/μ<sub>0</sub></i>.",
     "<b><i>D</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>+</i> <b><i>P</i></b>.",
     "A microscopic force on one electron."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,18 +81,20 @@ Feynman.add('2-32', 'practice', {
     "<b><i>E</i></b><i><sub>loc</sub>=0</i> always.",
     "<b><i>E</i></b><i><sub>loc</sub>=</i> <b><i>B</i></b>.",
     "<b><i>E</i></b><i><sub>loc</sub>=</i> <b><i>E</i></b> <i>+</i> <b><i>P</i></b> <i>/(3ε<sub>0</sub>)</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>What susceptibility follows from local-field self-consistency?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span>, density <span class=\"fl-inline\">N</span> and <span class=\"fl-inline\">\\mathbf E_{\\rm loc}=\\mathbf E+\\mathbf P/(3\\epsilon_0)</span>, what is the susceptibility defined by <span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\chi\\mathbf E</span>?</p>",
    "choices": [
     "<i>χ=Nα(1-Nα/3)</i>.",
     "<i>χ=3/(Nα)</i> always.",
     "<i>χ=N+α</i>.",
     "<i>χ=Nα/(1-Nα/3)</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,40 +105,44 @@ Feynman.add('2-32', 'practice', {
     "<i>ñ<sup>2</sup>=ε<sub>r</sub></i>.",
     "<i>ñ=1/ε<sub>r</sub></i> always.",
     "They are unrelated."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>Which is the Clausius-Mossotti relation in this atomic-polarizability convention?</p>",
+   "prompt": "<p>In a nonmagnetic Lorentz-cavity model with <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span> and number density <span class=\"fl-inline\">N</span>, which is the Clausius–Mossotti relation expressed in terms of the index?</p>",
    "choices": [
     "<i>ñ=Nα</i> exactly.",
     "<i>(ñ<sup>2</sup>-1)/(ñ<sup>2</sup>+2)=Nα/3</i>.",
     "<i>(ñ-1)/(ñ+1)=3Nα</i>.",
     "<i>ñ<sup>2</sup>=-Nα</i> always."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Under <i>e<sup>i(kz-ω t)</sup></i>, which index gives passive decay into positive z?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span>, <span class=\"fl-inline\">k=\\widetilde n\\omega/c</span> and <span class=\"fl-inline\">n</span> the real part of the index, which sign convention describes a passive wave entering <span class=\"fl-inline\">z&gt;0</span>, including the lossless limit?</p>",
    "choices": [
     "<i>ñ=n+iκ</i> with <i>κ≥0</i>.",
     "<i>ñ=n-iκ</i> with no other change.",
     "<i>ñ=in</i> only.",
     "Only a negative real index can decay."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>What is the intensity absorption coefficient?</p>",
+   "prompt": "<p>A traveling wave has index <span class=\"fl-inline\">\\widetilde n=n+i\\kappa</span> under <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span>. Which coefficient <span class=\"fl-inline\">\\beta</span> appears in the intensity law <span class=\"fl-inline\">I(z)=I_0e^{-\\beta z}</span>?</p>",
    "choices": [
     "<i>β=κ c/ω</i>.",
     "<i>β=κω/(2c)</i>.",
     "<i>β=2κω/c</i>.",
     "<i>β=n</i> always."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>What changes under the opposite time convention?</p>",
+   "prompt": "<p>What changes if the same real optical fields are described by <span class=\"fl-inline\">e^{+i\\omega t}</span> in place of <span class=\"fl-inline\">e^{-i\\omega t}</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The medium begins to amplify waves since the damping rate must turn negative.",
     "Every imaginary response sign reverses consistently while physical attenuation stays the same.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only the real parts of all response coefficients reverse.",
+    "Damping disappears because the new time factor has unit magnitude."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Does the response depend on naming the carrier charge minus e?</p>",
+   "prompt": "<p>In the bound-oscillator model, does reversing the sign of the mobile charge at fixed magnitude, mass and restoring force change the dipole response?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "No; the two charge factors form a positive square.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes. Only the driving force changes sign.",
+    "Yes. The resonance frequency changes sign and the response becomes its reciprocal.",
+    "No. Driving force and dipole formation together give a positive charge square.",
+    "Yes. The real part reverses while the imaginary part remains fixed."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What happens as damping tends to zero away from resonance?</p>",
+   "prompt": "<p>For a bound oscillator at a fixed frequency away from resonance, what happens to <span class=\"fl-inline\">\\alpha</span> when the damping rate tends to zero?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It becomes purely imaginary at every frequency.",
     "The ideal response becomes real.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Its magnitude necessarily diverges at every nonzero frequency.",
+    "Its real part vanishes while the out-of-phase response stays finite."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What bound source accompanies time-changing polarization?</p>",
+   "prompt": "<p>In a nonmagnetic medium whose polarization changes with time, which current density is associated with that polarization?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "<span class=\"fl-inline\">\\mathbf J_b=-\\partial_t\\mathbf P</span>.",
+    "<span class=\"fl-inline\">\\mathbf J_b=\\nabla\\cdot\\mathbf P</span>.",
     "<b><i>J</i></b><i><sub>b</sub>=∂</i> <b><i>P</i></b> <i>/∂ t</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">\\mathbf J_b=\\epsilon_0\\partial_t\\mathbf E</span> even when <span class=\"fl-inline\">\\mathbf P</span> vanishes."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>How is the cancellation checked?</p>",
+   "prompt": "<p>For smooth <span class=\"fl-inline\">\\mathbf P</span>, how do you directly check continuity for <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span> and <span class=\"fl-inline\">\\mathbf J_b=\\partial_t\\mathbf P</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Take only a curl of the polarization current.",
     "Take one time derivative and one spatial divergence.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Assume separately that the polarization charge and current both vanish.",
+    "Differentiate the charge twice in space and the current twice in time."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Which charge appears in ∇ <i>·</i> <b><i>D</i></b>?</p>",
+   "prompt": "<p>Which charge density remains on the right side of Gauss's law for <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Bound charge alone.",
+    "All free and bound charge together.",
     "Free charge.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The negative of the polarization charge."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>When is this estimate most defensible?</p>",
+   "prompt": "<p>When is the spherical Lorentz-cavity estimate for a bound molecule's local field most defensible?</p>",
    "choices": [
     "At long wavelength in isotropic or cubic surroundings.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "At wavelengths shorter than the intermolecular spacing.",
+    "At a sharply structured interface with a specific adsorbed molecule.",
+    "Whenever the carriers are freely drifting through a metal, independent of local geometry."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What is the dilute limit?</p>",
+   "prompt": "<p>With atomic polarizability defined by <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span>, what is the leading susceptibility when <span class=\"fl-inline\">|N\\alpha|\\ll1</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "<span class=\"fl-inline\">\\chi\\simeq1+N\\alpha</span>.",
+    "<span class=\"fl-inline\">\\chi\\simeq(N\\alpha)^2/3</span>.",
     "<i>χ ≈ Nα</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">\\chi\\simeq3/(N\\alpha)</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>How is magnetic response included?</p>",
+   "prompt": "<p>In a homogeneous isotropic medium with local electric and magnetic responses, how is the refractive-index relation modified by relative permeability <span class=\"fl-inline\">\\mu_r</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "<span class=\"fl-inline\">\\widetilde n^2=\\epsilon_r/\\mu_r</span>.",
     "<i>ñ<sup>2</sup>=ε<sub>r</sub>μ<sub>r</sub></i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">\\widetilde n^2=\\epsilon_r+\\mu_r</span>.",
+    "<span class=\"fl-inline\">\\widetilde n=\\epsilon_r\\mu_r</span> for all frequencies."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>What appears at small density?</p>",
+   "prompt": "<p>In a transparent dilute gas, with <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span> and <span class=\"fl-inline\">|N\\alpha|\\ll1</span>, what is the leading approximation to the ordinary positive index?</p>",
    "choices": [
     "<i>n ≈ 1+Nα/2</i>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">n\\simeq N\\alpha</span>.",
+    "<span class=\"fl-inline\">n\\simeq1+N\\alpha</span>.",
+    "<span class=\"fl-inline\">n\\simeq1-N\\alpha/3</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>What is the amplitude factor?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\widetilde n=n+i\\kappa</span> and fields varying as <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span> with <span class=\"fl-inline\">k=\\widetilde n\\omega/c</span>, which factor gives the field amplitude at depth <span class=\"fl-inline\">z</span> relative to its initial value?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "<span class=\"fl-inline\">e^{+\\kappa\\omega z/c}</span>.",
     "<i>e<sup>−κω z/c</sup></i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">e^{-2\\kappa\\omega z/c}</span>.",
+    "<span class=\"fl-inline\">e^{-n\\omega z/c}</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What is the intensity e-folding length?</p>",
+   "prompt": "<p>For a wave with extinction coefficient <span class=\"fl-inline\">\\kappa&gt;0</span> and angular frequency <span class=\"fl-inline\">\\omega</span>, what distance reduces the intensity to <span class=\"fl-inline\">1/e</span> of its initial value?</p>",
    "choices": [
     "<i>c/(2κω)</i>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">c/(\\kappa\\omega)</span>.",
+    "<span class=\"fl-inline\">2\\kappa\\omega/c</span>.",
+    "<span class=\"fl-inline\">c/(2n\\omega)</span> with <span class=\"fl-inline\">n</span> the real refractive index."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
