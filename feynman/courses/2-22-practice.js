@@ -716,25 +716,29 @@ Feynman.add('2-22', 'practice', {
    "id": "FRQ-17",
    "page": 17,
    "title": "Mutual-inductance sign",
-   "prompt": "<p>Two coupled coils have specified dot markings and current references.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>Two magnetically coupled coils have self-inductances <span class=\"fl-inline\">L_1,L_2</span> and mutual inductance magnitude <span class=\"fl-inline\">M</span>. Both reference currents enter dotted terminals.</p><p><b>(a) (3 points)</b> State how you measure voltage and define positive flux linkage.</p><p><b>(b) (3 points)</b> Derive both sinusoidal voltage equations.</p><p><b>(c) (3 points)</b> Open the second winding and predict the phase of its voltage relative to the first current.</p><p><b>(d) (3 points)</b> Physically reverse one winding while keeping external reference arrows fixed. Which terms change sign?</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Decibel interpretation",
-   "prompt": "<p>A filter output voltage is one tenth its input with equal terminal resistances.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>The rms output voltage of a filter is one tenth its input voltage. The two terminal resistances are initially equal.</p><p><b>(a) (3 points)</b> Define the voltage ratio and the corresponding power ratio.</p><p><b>(b) (3 points)</b> Derive the relation between their decibel expressions.</p><p><b>(c) (3 points)</b> Calculate the signed gain and the attenuation magnitude.</p><p><b>(d) (3 points)</b> Repeat the power calculation when the output resistance is twice the input resistance and the measured voltage ratio stays fixed.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Measurement loading",
-   "prompt": "<p>An oscilloscope input is placed across a high-resistance source.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>A source of open-circuit voltage <span class=\"fl-inline\">V_s</span> and high series resistance <span class=\"fl-inline\">R_s</span> drives a measuring instrument modeled by <span class=\"fl-inline\">R_p</span> in parallel with <span class=\"fl-inline\">C_p</span>.</p><p><b>(a) (3 points)</b> Write the instrument admittance.</p><p><b>(b) (3 points)</b> Find the displayed voltage as a complex fraction of <span class=\"fl-inline\">V_s</span>.</p><p><b>(c) (3 points)</b> Compare the DC and high-frequency readings.</p><p><b>(d) (3 points)</b> Add a compensated divider to the model. Derive the condition for a constant voltage ratio across the two divider arms.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Lumped-model audit",
-   "prompt": "<p>A circuit occupies a substantial fraction of a wavelength.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>A circuit path has length <span class=\"fl-inline\">\\ell</span> comparable to the wavelength of a sinusoid traveling at speed <span class=\"fl-inline\">v</span>.</p><p><b>(a) (3 points)</b> Define a dimensionless measure of propagation delay.</p><p><b>(b) (3 points)</b> Derive the phase difference between the ends.</p><p><b>(c) (3 points)</b> Apply it at <span class=\"fl-inline\">\\ell=\\lambda/4</span> and explain what a distributed model describes.</p><p><b>(d) (3 points)</b> Halve the frequency or shorten the path. How can you check whether one node voltage is adequate?</p>",
+   "section": "3"
   }
  ]
 });
