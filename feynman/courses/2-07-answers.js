@@ -252,91 +252,91 @@ Feynman.add('2-07', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The growing exponential is excluded by the far-field boundary condition.</p>",
+  "why": "<p>Try <span class=\"fl-inline\">e^{kx}</span> in the differential equation. Matching coefficients gives <span class=\"fl-inline\">k^2=1/\\lambda_D^2</span>, with two real roots. For <span class=\"fl-inline\">x&gt;0</span> the positive root makes the potential grow. The boundary condition at infinity leaves</p><span class=\"fl-display\">\\phi(x)=\\phi(0)e^{-x/\\lambda_D}.</span>",
   "other": {
-   "A": "<p>Cosines solve the equation with the opposite sign. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>This diverges as distance grows. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>A quadratic has constant second derivative, not one proportional to itself. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Cosines solve the equation with the opposite sign.</p>",
+   "B": "<p>This diverges as distance grows.</p>",
+   "C": "<p>A quadratic has constant second derivative, not one proportional to itself.</p>"
   }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Separation of variables gives decay constant <i>2π/a</i> for <i>n=1</i>.</p>",
+  "why": "<p>One spatial period <span class=\"fl-inline\">a</span> corresponds to a phase change of <span class=\"fl-inline\">2\\pi</span>, so <span class=\"fl-inline\">k_1=2\\pi/a</span>. The bounded first harmonic varies as <span class=\"fl-inline\">e^{-k_1z}</span>. To divide its magnitude by <span class=\"fl-inline\">e</span>, increase the height by</p><span class=\"fl-display\">\\ell_1=\\frac1{k_1}=\\frac{a}{2\\pi}.</span>",
   "other": {
-   "A": "<p>This has units of inverse length, not length. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>This has a length but reverses the wavenumber relation by a large factor. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>This does not follow from the spatial wavenumber <i>2π/a</i>. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>This has units of inverse length, not length.</p>",
+   "B": "<p>At this height the exponent has magnitude <span class=\"fl-inline\">4\\pi^2</span> instead of one.</p>",
+   "D": "<p>This does not follow from the spatial wavenumber <i>2π/a</i>.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 19,
-  "why": "<p>It represents the average sheet contribution and has no periodic lateral wavenumber to cause exponential attenuation.</p>",
+  "why": "<p>The laterally uniform mode has zero wavenumber. Laplace's equation then gives <span class=\"fl-inline\">\\phi_0''(z)=0</span>, allowing a linear potential and hence a constant vertical field. Every bounded nonzero spatial harmonic decays exponentially with distance from the grid.</p>",
   "other": {
-   "A": "<p>Each nonzero mode decays with height, at a rate increasing with its index. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>The mean field need not vanish even when corrugations do. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>High spatial harmonics decay fastest. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Each nonzero mode decays with height, at a rate increasing with its index.</p>",
+   "B": "<p>The mean field need not vanish even when corrugations do.</p>",
+   "D": "<p>High spatial harmonics decay fastest.</p>"
   }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The vertical decay constant is <i>2π n/a</i>.</p>",
+  "why": "<p>A spatial mode of order <span class=\"fl-inline\">n&gt;0</span> has amplitude proportional to <span class=\"fl-inline\">e^{-2\\pi nz/a}</span>. The decay constant is therefore proportional to <span class=\"fl-inline\">n</span>. The third harmonic loses a factor of <span class=\"fl-inline\">e</span> in one third of the first harmonic's decay distance.</p>",
   "other": {
-   "B": "<p>The bounded half-space solution chooses the decaying branch. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Larger spatial wavenumber produces faster, not slower, attenuation. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>The harmonic index explicitly multiplies the exponent. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>The bounded half-space solution chooses the decaying branch.</p>",
+   "C": "<p>Larger spatial wavenumber produces faster, not slower, attenuation.</p>",
+   "D": "<p>The harmonic index explicitly multiplies the exponent.</p>"
   }
  },
  "MCQ-30": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The unknown boundary coefficient cancels when the same harmonic is divided at two heights.</p>",
+  "why": "<p>For the first harmonic write the magnitude as <span class=\"fl-inline\">M(z)=M_0e^{-2\\pi z/a}</span>. Division at two heights cancels the unknown surface amplitude and the common height factor.</p><span class=\"fl-display\">\\frac{M(z+\\Delta z)}{M(z)}=e^{-2\\pi\\Delta z/a}</span><p>The ratio lies below one for positive height change.</p>",
   "other": {
-   "A": "<p>This is the growing rather than decaying ratio. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>This is the exponent, not the exponential ratio. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>This algebraic ratio does not solve the separated Laplace equation. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>This is the growing rather than decaying ratio.</p>",
+   "C": "<p>This is the exponent, not the exponential ratio.</p>",
+   "D": "<p>This algebraic ratio does not solve the separated Laplace equation.</p>"
   }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Plasma frequency governs variation with time in the displacement oscillator.</p>",
+  "why": "<p>The oscillator uses the phase <span class=\"fl-inline\">\\omega_p t</span>, so <span class=\"fl-inline\">\\omega_p</span> has units of inverse time. The other quantities multiply lengths in dimensionless phases or decay exponents such as <span class=\"fl-inline\">2\\pi nz/a</span>.</p>",
   "other": {
-   "A": "<p>This is an inverse screening length. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>This is a lateral spatial wavenumber. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>This is the vertical decay constant linked to a spatial grid harmonic. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>This is an inverse screening length.</p>",
+   "C": "<p>This is a lateral spatial wavenumber.</p>",
+   "D": "<p>This is the vertical decay constant linked to a spatial grid harmonic.</p>"
   }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Negative restoring curvature in time gives sine and cosine solutions.</p>",
+  "why": "<p>Try <span class=\"fl-inline\">s(t)=s_0\\cos(\\omega_p t)</span> and differentiate twice. The second derivative equals <span class=\"fl-inline\">-\\omega_p^2s</span>, so the original displacement supplies a restoring acceleration. The opposite sign in the screening and grid equations instead produces real exponential factors.</p>",
   "other": {
-   "A": "<p>A constant solution is not an oscillator. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Positive proportional curvature gives exponentials. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>This grid separation equation also gives exponentials. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>A constant solution is not an oscillator.</p>",
+   "C": "<p>Positive proportional curvature gives exponentials.</p>",
+   "D": "<p>This grid separation equation also gives exponentials.</p>"
   }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Divide angular frequency by <i>2π</i>.</p>",
+  "why": "<p>Each cycle advances the oscillator phase by <span class=\"fl-inline\">2\\pi</span> radians. Divide the angular rate by the phase per cycle to obtain the number of cycles per second.</p><span class=\"fl-display\">f=\\frac{6.28\\times10^8}{2\\pi}\\,\\mathrm{Hz}\\simeq9.99\\times10^7\\,\\mathrm{Hz}</span><p>This corresponds to a period of about <span class=\"fl-inline\">10\\,\\mathrm{ns}</span>.</p>",
   "other": {
-   "B": "<p>This resembles taking a reciprocal and has the wrong scale. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>This multiplies by <i>2π</i> instead of dividing. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>This treats radians per second as cycles per second. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>The reciprocal of the angular rate is a time of about <span class=\"fl-inline\">1.59\\,\\mathrm{ns}</span> per radian. It cannot be a frequency.</p>",
+   "C": "<p>This multiplies by <i>2π</i> instead of dividing.</p>",
+   "D": "<p>This treats radians per second as cycles per second.</p>"
   }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Three e-folding lengths produce <i>e<sup>−3</sup></i>.</p>",
+  "why": "<p>Set the screened potential ratio <span class=\"fl-inline\">e^{-x/\\lambda_D}</span> equal to <span class=\"fl-inline\">e^{-3}</span>. Equality of the exponents gives <span class=\"fl-inline\">x/\\lambda_D=3</span>, which means three screening lengths.</p><span class=\"fl-display\">x=3(5.0\\,\\mathrm{nm})=15\\,\\mathrm{nm}</span>",
   "other": {
-   "B": "<p>This divides rather than multiplies by three. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Five lengths would give <i>e<sup>−5</sup></i>, not <i>e<sup>−3</sup></i>. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>One length gives only <i>e<sup>−1</sup></i>. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>This divides rather than multiplies by three.</p>",
+   "C": "<p>At <span class=\"fl-inline\">25\\,\\mathrm{nm}</span> the potential ratio would be <span class=\"fl-inline\">e^{-5}</span>, smaller than the requested value.</p>",
+   "D": "<p>One length gives only <i>e<sup>−1</sup></i>.</p>"
   }
  },
  "MCQ-35": {

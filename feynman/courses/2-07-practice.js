@@ -303,101 +303,110 @@ Feynman.add('2-07', 'practice', {
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>Which solution of <i>d<sup>2</sup>φ/dx<sup>2</sup>=φ/λ<sub>D</sub><sup>2</sup></i> is retained for <i>x&gt;0</i> when the disturbance must vanish at infinity?</p>",
+   "prompt": "<p>Which nonzero solution of <span class=\"fl-inline\">d^2\\phi/dx^2=\\phi/\\lambda_D^2</span> on <span class=\"fl-inline\">x&gt;0</span> vanishes at infinity, with <span class=\"fl-inline\">\\lambda_D&gt;0</span>?</p>",
    "choices": [
-    "<i>Acos(x/λ<sub>D</sub>)</i>",
-    "<i>A</i><span class=\"fl-inline\">e^{x/\\lambda_D}</span>",
-    "<i>Ax<sup>2</sup></i>",
-    "<i>A</i><span class=\"fl-inline\">e^{-x/\\lambda_D}</span>"
-   ]
+    "<span class=\"fl-inline\">A\\cos(x/\\lambda_D)</span>",
+    "<span class=\"fl-inline\">A e^{x/\\lambda_D}</span>",
+    "<span class=\"fl-inline\">Ax^2</span>",
+    "<span class=\"fl-inline\">A e^{-x/\\lambda_D}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>A grid has spacing <i>a</i>. What is the first harmonic's vertical e-folding length?</p>",
+   "prompt": "<p>A periodic grid of wires has spacing <span class=\"fl-inline\">a</span>. What is the vertical e-folding length of the first nonuniform potential harmonic in the charge-free half-space?</p>",
    "choices": [
-    "1/a",
-    "<i>2π a</i>",
-    "<i>a/(2π)</i>",
-    "<i>aπ/2</i>"
-   ]
+    "<span class=\"fl-inline\">1/a</span>",
+    "<span class=\"fl-inline\">2\\pi a</span>",
+    "<span class=\"fl-inline\">a/(2\\pi)</span>",
+    "<span class=\"fl-inline\">a\\pi/2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>Which grid component survives as a uniform far field?</p>",
+   "prompt": "<p>Above a periodic grid, which spatial mode can supply a nonzero uniform electric field far from the wires?</p>",
    "choices": [
     "Every nonzero harmonic with equal amplitude.",
     "No component can survive.",
     "The zero spatial harmonic.",
     "Only the highest harmonic."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-29",
    "page": 11,
-   "prompt": "<p>How does the <i>n=3</i> grid harmonic decay compared with <i>n=1</i>?</p>",
+   "prompt": "<p>Above a periodic grid, how does the third harmonic decay compared with the first?</p>",
    "choices": [
-    "Its exponent is three times as steep.",
+    "Its vertical decay constant is three times as large.",
     "It grows with height.",
     "It decays three times more slowly.",
     "It has exactly the same decay."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>One first-harmonic grid amplitude is measured at two heights separated by <i>Δ z</i>. Which expression gives their magnitude ratio?</p>",
+   "prompt": "<p>For a grid of spacing <span class=\"fl-inline\">a</span>, a nonzero first harmonic is measured at <span class=\"fl-inline\">z</span> and <span class=\"fl-inline\">z+\\Delta z</span> above the grid with <span class=\"fl-inline\">\\Delta z&gt;0</span>. What is the magnitude at <span class=\"fl-inline\">z+\\Delta z</span> divided by that at <span class=\"fl-inline\">z</span>?</p>",
    "choices": [
-    "<i>e<sup>2πΔ z/a</sup></i>",
-    "<i>e<sup>−2πΔ z/a</sup></i>",
-    "<i>2πΔ z/a</i>",
-    "<i>a/(2πΔ z)</i>"
-   ]
+    "<span class=\"fl-inline\">e^{2\\pi\\Delta z/a}</span>",
+    "<span class=\"fl-inline\">e^{-2\\pi\\Delta z/a}</span>",
+    "<span class=\"fl-inline\">2\\pi\\Delta z/a</span>",
+    "<span class=\"fl-inline\">a/(2\\pi\\Delta z)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>Which quantity is a temporal frequency rather than an inverse spatial scale?</p>",
+   "prompt": "<p>Which quantity is a temporal angular frequency, given grid spacing <span class=\"fl-inline\">a</span> and Debye length <span class=\"fl-inline\">\\lambda_D</span>?</p>",
    "choices": [
-    "<i>1/λ<sub>D</sub></i>",
-    "<i>ω<sub>p</sub></i>",
-    "<i>2π/a</i>",
-    "<i>2π n/a</i>"
-   ]
+    "<span class=\"fl-inline\">1/\\lambda_D</span>",
+    "<span class=\"fl-inline\">\\omega_p</span>",
+    "<span class=\"fl-inline\">2\\pi/a</span>",
+    "<span class=\"fl-inline\">2\\pi n/a</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>Which equation has oscillatory solutions in its independent variable?</p>",
+   "prompt": "<p>For positive <span class=\"fl-inline\">\\omega_p,\\lambda_D,a</span> and integer <span class=\"fl-inline\">n&gt;0</span>, which equation describes an oscillation in its indicated variable?</p>",
    "choices": [
-    "∇ <i><sup>2</sup>φ=0</i> with <i>φ</i> constant",
-    "<i>d<sup>2</sup>s/dt<sup>2</sup>=-ω<sub>p</sub><sup>2</sup>s</i>",
-    "<i>d<sup>2</sup>φ/dx<sup>2</sup>=φ/λ<sub>D</sub><sup>2</sup></i>",
-    "<i>d<sup>2</sup>F<sub>n</sub>/dz<sup>2</sup>=(2π n/a)<sup>2</sup>F<sub>n</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\nabla^2\\phi=0</span> with <span class=\"fl-inline\">\\phi</span> constant",
+    "<span class=\"fl-inline\">d^2s/dt^2=-\\omega_p^2s</span>",
+    "<span class=\"fl-inline\">d^2\\phi/dx^2=\\phi/\\lambda_D^2</span>",
+    "<span class=\"fl-inline\">d^2F_n/dz^2=(2\\pi n/a)^2F_n</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>A plasma has <i>ω<sub>p</sub>=6.28×10<sup>8</sup> s<sup>−1</sup></i>. What is its ordinary frequency?</p>",
+   "prompt": "<p>A plasma has <span class=\"fl-inline\">\\omega_p=6.28\\times10^8\\,\\mathrm{rad/s}</span>. What is its ordinary frequency to three significant figures?</p>",
    "choices": [
-    "<i>1.00×10<sup>8</sup> Hz</i>",
-    "<i>1.59×10<sup>−9</sup> Hz</i>",
-    "<i>3.94×10<sup>9</sup> Hz</i>",
-    "<i>6.28×10<sup>8</sup> Hz</i>"
-   ]
+    "<span class=\"fl-inline\">9.99\\times10^7\\,\\mathrm{Hz}</span>",
+    "<span class=\"fl-inline\">1.59\\times10^{-9}\\,\\mathrm{Hz}</span>",
+    "<span class=\"fl-inline\">3.94\\times10^9\\,\\mathrm{Hz}</span>",
+    "<span class=\"fl-inline\">6.28\\times10^8\\,\\mathrm{Hz}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 12,
-   "prompt": "<p>A Debye length is <i>5.0 nm</i>. At what distance does the linear potential fall to <i>e<sup>−3</sup></i> of its surface value?</p>",
+   "prompt": "<p>In planar linear screening with <span class=\"fl-inline\">\\lambda_D=5.0\\,\\mathrm{nm}</span>, at what distance does the potential fall to <span class=\"fl-inline\">e^{-3}</span> of its surface value?</p>",
    "choices": [
-    "<i>15 nm</i>",
-    "<i>1.67 nm</i>",
-    "<i>25 nm</i>",
-    "<i>5.0 nm</i>"
-   ]
+    "<span class=\"fl-inline\">15\\,\\mathrm{nm}</span>",
+    "<span class=\"fl-inline\">1.67\\,\\mathrm{nm}</span>",
+    "<span class=\"fl-inline\">25\\,\\mathrm{nm}</span>",
+    "<span class=\"fl-inline\">5.0\\,\\mathrm{nm}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
