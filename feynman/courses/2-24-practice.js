@@ -153,7 +153,8 @@ Feynman.add('2-24', 'practice', {
     "<i>β/ω<sup>2</sup></i>.",
     "<i>dω/dβ=c<sup>2</sup>β/ω</i>.",
     "<i>c<sup>2</sup>ω/β</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -164,7 +165,8 @@ Feynman.add('2-24', 'practice', {
     "<i>v<sub>p</sub>+v<sub>g</sub>=c</i>.",
     "<i>v<sub>p</sub>=v<sub>g</sub>=0</i>.",
     "<i>v<sub>p</sub>/v<sub>g</sub>=c</i> without units."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
@@ -175,7 +177,8 @@ Feynman.add('2-24', 'practice', {
     "The guide changes the vacuum speed of light for all signals.",
     "Energy is allowed to move infinitely fast.",
     "A phase crest is not a unique causal signal or energy packet."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
@@ -186,7 +189,8 @@ Feynman.add('2-24', 'practice', {
     "The disappearance of magnetic field.",
     "Interference of forward and reflected modal waves.",
     "Frequency-independent resistance."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
@@ -197,7 +201,8 @@ Feynman.add('2-24', 'practice', {
     "Twice the cutoff wavelength.",
     "One half of the guide wavelength.",
     "Zero."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
@@ -208,7 +213,8 @@ Feynman.add('2-24', 'practice', {
     "Reflection magnitude.",
     "The mode cutoff without frequency.",
     "The sign of every wall charge."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
@@ -219,18 +225,20 @@ Feynman.add('2-24', 'practice', {
     "The guide must be below cutoff.",
     "Power conservation has failed.",
     "It may be at a node or orthogonal to the local electric field."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>What must a lossless discontinuity satisfy?</p>",
+   "prompt": "<p>A closed, lossless waveguide discontinuity is in sinusoidal steady state. Which time-averaged power balance applies when all propagating modes are counted?</p>",
    "choices": [
     "It may create arbitrary net power.",
     "All reflection must be zero.",
     "Incident propagating power equals reflected plus transmitted propagating power.",
     "Evanescent fields must be absent."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
@@ -241,7 +249,8 @@ Feynman.add('2-24', 'practice', {
     "They satisfy local boundary conditions and store reactive energy near the feature.",
     "They are mathematical errors.",
     "They eliminate all propagating modes."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
@@ -252,7 +261,8 @@ Feynman.add('2-24', 'practice', {
     "It removes all cutoff behavior.",
     "It can reduce reflection and unwanted mode conversion over a band.",
     "It makes metal boundaries irrelevant."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
@@ -263,7 +273,8 @@ Feynman.add('2-24', 'practice', {
     "Both transverse indices must be nonzero.",
     "Exactly one must always be zero.",
     "Only negative indices are allowed."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-24",
@@ -274,18 +285,20 @@ Feynman.add('2-24', 'practice', {
     "Only frequency below every cutoff.",
     "A frequency at which all modes are degenerate.",
     "Frequency above desired-mode cutoff and below the lowest competing-mode cutoff."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>In the oblique-plane-wave picture, what are axial phase and energy speeds?</p>",
+   "prompt": "<p>In the plane-wave picture of a vacuum guide, each wave travels at angle <span class=\"fl-inline\">\\theta</span> to the guide axis. What are the axial phase and energy speeds?</p>",
    "choices": [
     "<i>v<sub>p</sub>=v<sub>g</sub>=csinθ</i>.",
     "<i>v<sub>p</sub>=ccosθ</i> and <i>v<sub>g</sub>=c/cosθ</i>.",
     "<i>v<sub>p</sub>=v<sub>g</sub>=0</i>.",
     "<i>v<sub>p</sub>=c/cosθ</i> and <i>v<sub>g</sub>=ccosθ</i>."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>Near cutoff, what happens to group velocity?</p>",
+   "prompt": "<p>As frequency approaches a mode’s cutoff from above in an ideal vacuum guide, what happens to its axial group velocity?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It diverges.",
     "It approaches zero.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It tends to the vacuum light speed.",
+    "It tends to a fixed negative value."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>Far above cutoff, what common limit do both approach?</p>",
+   "prompt": "<p>For a fixed propagating mode of a hollow vacuum guide far above cutoff, what limit do phase and group velocities approach?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Both approach zero.",
+    "Both approach <span class=\"fl-inline\">c</span> from above.",
     "<i>c</i>, from opposite sides.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Both approach <span class=\"fl-inline\">c</span> from below."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>Which velocity matches ideal energy transport for a narrowband mode?</p>",
+   "prompt": "<p>Which velocity equals the axial energy transport speed for a narrowband packet in one mode of a lossless vacuum guide?</p>",
    "choices": [
     "Group velocity.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The axial phase velocity.",
+    "The speed of a transverse phase crossing at the wall.",
+    "The free-space light speed at every drive frequency."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Minima do not reach zero. What does that imply?</p>",
+   "prompt": "<p>In a uniform lossless guide with one forward and one reflected wave of the same mode, a calibrated scan shows distinct maxima and nonzero minima. What does this imply?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Both waves have equal magnitudes.",
     "Forward and reflected magnitudes are unequal.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The reflected wave must be absent.",
+    "The guide must support at least two different propagating modes."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>The spacing is measured. What does it determine?</p>",
+   "prompt": "<p>You measure the spacing of adjacent maxima in a single-mode waveguide standing pattern. Which quantity can you determine from this spacing alone?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The magnitude of the load reflection coefficient.",
     "The magnitude of axial propagation constant.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The phase of the load reflection coefficient at its reference plane.",
+    "The absolute incident power."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What additional information locates complex reflection phase?</p>",
+   "prompt": "<p>With the guide wavelength and nonzero reflection magnitude known, what additional information determines the reflection phase modulo a full turn?</p>",
    "choices": [
-    "Node position relative to a calibrated reference plane.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The position of a field minimum relative to a calibrated reference plane.",
+    "The ratio of the same two extrema measured twice.",
+    "The absolute power of the source alone.",
+    "The distance between two successive maxima without a position reference."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>A magnetic loop is used instead. What does it sample?</p>",
+   "prompt": "<p>A small conducting loop replaces the electric probe. Which field quantity induces its signal?</p>",
    "choices": [
-    "Local magnetic flux.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The time derivative of magnetic flux through the loop.",
+    "The absolute electric potential at the center of the loop.",
+    "Only the electric field normal to the loop.",
+    "The total power in the guide regardless of orientation."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>Small loss is added. What extra term appears?</p>",
+   "prompt": "<p>A closed waveguide junction acquires a small resistive wall loss. Which extra term belongs in its time-averaged power balance?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "A permanent increase of stored energy every cycle.",
     "Dissipated power.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The local reactive energy itself, measured in joules.",
+    "A negative resistance supplying additional energy."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Far from the discontinuity, what happens to these components?</p>",
+   "prompt": "<p>Far from a single iris in an otherwise uniform waveguide, what happens to its evanescent field components?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Their amplitudes grow without bound.",
+    "They all become freely propagating at the same frequency.",
+    "They carry constant nonzero outgoing power to arbitrarily large distances.",
     "They decay, leaving the propagating modal content."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Near a modal degeneracy, what caution applies?</p>",
+   "prompt": "<p>A tapered guide brings two coupled modes close to the same axial wave number. What caution applies to a design meant to preserve one local mode?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Equal wave numbers automatically prevent mode conversion.",
+    "Any taper length becomes adequate when the two wave numbers approach each other.",
+    "Only the input impedance matters near the degeneracy.",
     "Adiabatic following can require a much longer and more careful transition."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
    "prompt": "<p>Can a rectangular TE mode have one zero index?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "No, both indices must be positive for every TE mode.",
+    "Yes, and the pair of zero indices gives the dominant TE mode.",
     "Yes, but not both.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes, but only when the cross section is square."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Operating frequency rises above a second cutoff. What becomes possible?</p>",
+   "prompt": "<p>A single-mode guide is driven above the next mode’s cutoff. What becomes possible?</p>",
    "choices": [
     "A second propagating mode can carry power and distort the field.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The original mode must disappear.",
+    "Both modes must carry equal power.",
+    "The new mode remains evanescent for every launch pattern."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>The bounce angle approaches one quarter turn near cutoff. What happens?</p>",
+   "prompt": "<p>Near cutoff the constituent waves travel almost perpendicular to the guide axis. How do the axial phase and energy speeds change?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Both speeds grow without bound.",
     "Phase speed grows and axial energy speed shrinks.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The phase speed falls to zero and the energy speed diverges.",
+    "Both speeds approach <span class=\"fl-inline\">c</span> from below."
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",

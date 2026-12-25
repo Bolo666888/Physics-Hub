@@ -62,67 +62,67 @@ Feynman.add('2-24', 'answers', {
  "MCQ-13": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Differentiate the modal dispersion at fixed transverse eigenvalue.</p>"
+  "why": "<p>A fixed guide mode obeys <span class=\"fl-inline\">\\omega^2=c^2(\\beta^2+k_c^2)</span>. Differentiate with <span class=\"fl-inline\">k_c</span> fixed to get <span class=\"fl-inline\">2\\omega\\,d\\omega=2c^2\\beta\\,d\\beta</span>. The packet speed is therefore <span class=\"fl-inline\">v_g=c^2\\beta/\\omega</span>.</p>"
  },
  "MCQ-14": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Multiplying their dispersion expressions cancels frequency and axial constant.</p>"
+  "why": "<p>A crest moves at <span class=\"fl-inline\">v_p=\\omega/\\beta</span>, while the slope of the dispersion curve gives <span class=\"fl-inline\">v_g=c^2\\beta/\\omega</span>. Multiplying cancels the wave number and angular frequency, leaving <span class=\"fl-inline\">v_pv_g=c^2</span>.</p>"
  },
  "MCQ-15": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Information requires modulation or a front composed of multiple frequencies.</p>"
+  "why": "<p>A sinusoidal crest repeats every wavelength. No particular crest marks the arrival of a change at the transmitter. To send a message, the source must introduce a modulation or a new wavefront, both subject to causal propagation.</p>"
  },
  "MCQ-16": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Oppositely directed axial phase factors add position-dependently.</p>"
+  "why": "<p>The two waves share a frequency but accumulate opposite axial phases. At some positions the fields reinforce. A quarter guide wavelength away their relative phase has shifted by <span class=\"fl-inline\">\\pi</span>, and they interfere destructively.</p>"
  },
  "MCQ-17": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Interference intensity repeats when round-trip phase advances one cycle.</p>"
+  "why": "<p>The relative phase of opposite waves changes by <span class=\"fl-inline\">2\\beta\\Delta z</span>. For one maximum to repeat this change must be <span class=\"fl-inline\">2\\pi</span>. Thus the spacing is <span class=\"fl-inline\">\\pi/\\beta=\\lambda_g/2</span>.</p>"
  },
  "MCQ-18": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Maxima and minima depend on the sum and difference of amplitude magnitudes.</p>"
+  "why": "<p>For a passive load, the ratio of maximum to minimum field amplitude is <span class=\"fl-inline\">S=(1+|\\Gamma|)/(1-|\\Gamma|)</span>. Solving gives <span class=\"fl-inline\">|\\Gamma|=(S-1)/(S+1)</span>. Moving the pattern along the line leaves this ratio unchanged.</p>"
  },
  "MCQ-19": {
   "answer": "D",
   "page": 14,
-  "why": "<p>A probe samples one local component and orientation.</p>"
+  "why": "<p>A small electric probe samples a local field component. Its induced voltage can be tiny when placed at a field node or rotated across the local polarization. A low reading at one point cannot establish the total guided power.</p>"
  },
  "MCQ-20": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Poynting's theorem enforces steady-state power balance.</p>"
+  "why": "<p>Integrate energy conservation over the bend or junction and average over one settled cycle. The net change of stored energy vanishes. For a closed, lossless junction the power incident in propagating modes must equal all outgoing propagating power.</p>"
  },
  "MCQ-21": {
   "answer": "B",
   "page": 15,
-  "why": "<p>A single propagating pattern lacks enough spatial freedom near a discontinuity.</p>"
+  "why": "<p>A sharp corner changes the allowed field shape over a short distance. The propagating modes alone may lack the spatial detail needed to enforce tangential boundary conditions. Decaying modes supply that detail and store energy locally.</p>"
  },
  "MCQ-22": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Slow field evolution follows a local mode with weaker scattering.</p>"
+  "why": "<p>A slowly varying cross section allows the field to adjust continuously to a local mode. When neighboring modes are well separated, the small scattered contributions can cancel in phase, reducing both reflection and unwanted conversion.</p>"
  },
  "MCQ-23": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The longitudinal electric-field boundary would otherwise make the solution trivial.</p>"
+  "why": "<p>For a rectangular TM mode, the longitudinal electric field must vanish on every side wall. It contains <span class=\"fl-inline\">\\sin(m\\pi x/a)\\sin(n\\pi y/b)</span>. If either index is zero this product vanishes everywhere and gives no nontrivial TM mode.</p>"
  },
  "MCQ-24": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Propagating modes are selected by their individual cutoff inequalities.</p>"
+  "why": "<p>Each mode has its own cutoff. In the interval above the lowest cutoff and below the next one, only the lowest mode has a real nonzero propagation constant. Local evanescent fields can still be present near discontinuities.</p>"
  },
  "MCQ-25": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The phase intersection sweeps along the axis while energy advances by the axial velocity projection.</p>"
+  "why": "<p>A constituent plane wave at angle <span class=\"fl-inline\">\\theta</span> to the axis has axial wave number <span class=\"fl-inline\">k\\cos\\theta</span>. Dividing <span class=\"fl-inline\">\\omega</span> by it gives <span class=\"fl-inline\">c/\\cos\\theta</span>. The axial component of its energy velocity, by contrast, is <span class=\"fl-inline\">c\\cos\\theta</span>.</p>"
  },
  "MCQ-26": {
   "answer": "B",
@@ -187,67 +187,67 @@ Feynman.add('2-24', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Differentiate the modal dispersion at fixed transverse eigenvalue. In the changed situation, It approaches zero.</p>"
+  "why": "<p>At cutoff the axial wave number <span class=\"fl-inline\">\\beta</span> tends to zero while <span class=\"fl-inline\">\\omega</span> tends to a positive value. The slope <span class=\"fl-inline\">d\\omega/d\\beta=c^2\\beta/\\omega</span> therefore vanishes. A narrow packet travels ever more slowly along the guide.</p>"
  },
  "MCQ-39": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Multiplying their dispersion expressions cancels frequency and axial constant. In the changed situation, <i>c</i>, from opposite sides.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">s=\\sqrt{1-(\\omega_c/\\omega)^2}</span>. Then <span class=\"fl-inline\">v_p=c/s</span> and <span class=\"fl-inline\">v_g=cs</span>. As the cutoff correction becomes small, <span class=\"fl-inline\">s</span> rises toward one. Phase speed approaches <span class=\"fl-inline\">c</span> from above and group speed approaches it from below.</p>"
  },
  "MCQ-40": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Information requires modulation or a front composed of multiple frequencies. In the changed situation, Group velocity.</p>"
+  "why": "<p>Average axial power divided by stored energy per unit length is the speed at which energy travels. For this mode it equals <span class=\"fl-inline\">c^2\\beta/\\omega</span>, the slope of the dispersion relation and hence the group velocity.</p>"
  },
  "MCQ-41": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Oppositely directed axial phase factors add position-dependently. In the changed situation, Forward and reflected magnitudes are unequal.</p>"
+  "why": "<p>If the two magnitudes are <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span>, the largest amplitude is <span class=\"fl-inline\">A+B</span> and the smallest is <span class=\"fl-inline\">|A-B|</span>. A nonzero minimum therefore requires unequal magnitudes, assuming the probe has no background offset.</p>"
  },
  "MCQ-42": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Interference intensity repeats when round-trip phase advances one cycle. In the changed situation, The magnitude of axial propagation constant.</p>"
+  "why": "<p>Let the measured separation be <span class=\"fl-inline\">d</span>. Then <span class=\"fl-inline\">\\lambda_g=2d</span>, giving <span class=\"fl-inline\">|\\beta|=2\\pi/(2d)=\\pi/d</span>. A translation of the entire pattern changes the reflection phase while leaving the spacing unchanged.</p>"
  },
  "MCQ-43": {
   "answer": "A",
   "page": 28,
-  "why": "<p>Maxima and minima depend on the sum and difference of amplitude magnitudes. In the changed situation, Node position relative to a calibrated reference plane.</p>"
+  "why": "<p>A minimum occurs where the incident and reflected fields are in phase opposition. Its location fixes the relative propagation phase <span class=\"fl-inline\">2\\beta z</span>. With a calibrated origin and a declared positive direction you can subtract that contribution to recover the load phase.</p>"
  },
  "MCQ-44": {
   "answer": "A",
   "page": 29,
-  "why": "<p>A probe samples one local component and orientation. In the changed situation, Local magnetic flux.</p>"
+  "why": "<p>Faraday’s law gives the loop emf as <span class=\"fl-inline\">-d\\Phi_B/dt</span>, where <span class=\"fl-inline\">\\Phi_B</span> is magnetic flux through the loop. Rotating the loop changes the projected area. Its largest signal occurs when the local field is parallel to the loop normal.</p>"
  },
  "MCQ-45": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Poynting's theorem enforces steady-state power balance. In the changed situation, Dissipated power.</p>"
+  "why": "<p>The incident power now feeds the reflected and transmitted waves as well as wall heating. In steady state <span class=\"fl-inline\">P_{\\rm in}=P_r+P_t+P_{\\rm loss}</span>. A positive deficit in measured outgoing power is consistent with dissipation once all channels are included.</p>"
  },
  "MCQ-46": {
   "answer": "D",
   "page": 30,
-  "why": "<p>A single propagating pattern lacks enough spatial freedom near a discontinuity. In the changed situation, They decay, leaving the propagating modal content.</p>"
+  "why": "<p>Each below-cutoff contribution decreases as <span class=\"fl-inline\">e^{-\\alpha z}</span> away from the disturbance. After several decay lengths <span class=\"fl-inline\">1/\\alpha</span> the local correction is small. A mode close to cutoff can require a longer settling distance.</p>"
  },
  "MCQ-47": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Slow field evolution follows a local mode with weaker scattering. In the changed situation, Adiabatic following can require a much longer and more careful transition.</p>"
+  "why": "<p>When <span class=\"fl-inline\">\\beta_1-\\beta_2</span> is small, the two modes slip in phase slowly. Conversion from successive parts of the taper can accumulate. Keeping the field in one local mode may require a longer transition or symmetry that suppresses coupling.</p>"
  },
  "MCQ-48": {
   "answer": "C",
   "page": 31,
-  "why": "<p>The longitudinal electric-field boundary would otherwise make the solution trivial. In the changed situation, Yes, but not both.</p>"
+  "why": "<p>For TE modes the longitudinal magnetic field has cosine factors. One can be constant while the other varies. For example <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> is allowed. A pair of zero indices cannot produce the required oscillating field in a hollow rectangular guide.</p>"
  },
  "MCQ-49": {
   "answer": "A",
   "page": 32,
-  "why": "<p>Propagating modes are selected by their individual cutoff inequalities. In the changed situation, A second propagating mode can carry power and distort the field.</p>"
+  "why": "<p>The next mode now has real axial wave number and can transport energy along the guide. Whether it is excited depends on the source and symmetry. If both modes are excited, their different phases can change the transverse pattern with distance.</p>"
  },
  "MCQ-50": {
   "answer": "B",
   "page": 32,
-  "why": "<p>The phase intersection sweeps along the axis while energy advances by the axial velocity projection. In the changed situation, Phase speed grows and axial energy speed shrinks.</p>"
+  "why": "<p>As <span class=\"fl-inline\">\\theta\\to90^\\circ</span>, the axial wave number <span class=\"fl-inline\">k\\cos\\theta</span> becomes tiny. The phase speed <span class=\"fl-inline\">c/\\cos\\theta</span> grows while the axial energy speed <span class=\"fl-inline\">c\\cos\\theta</span> falls toward zero. Their product stays <span class=\"fl-inline\">c^2</span>.</p>"
  },
  "FRQ-01": {
   "page": 33,
