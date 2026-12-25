@@ -405,22 +405,22 @@ Feynman.add('2-31', 'lessons', [
   "page": 17,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> A principal-basis response has <i>α<sub>x</sub>=4a</i>, <i>α<sub>y</sub>=a</i>, and <b><i>E</i></b> <i>=E<sub>0</sub>(</i> <b><i>e</i></b><i><sub>x</sub>+</i> <b><i>e</i></b><i><sub>y</sub>)/√(2)</i>. Find the direction of <b><i>P</i></b>.</p><p><b>Plan.</b> Apply each eigenvalue to its field component, then compare component ratio rather than assuming parallel vectors.</p><p><b>Solution.</b> <i>P<sub>x</sub>=4aE<sub>0</sub>/√(2)</i> and <i>P<sub>y</sub>=aE<sub>0</sub>/√(2)</i>, so <i>tanθ<sub>P</sub>=P<sub>y</sub>/P<sub>x</sub>=1/4</i>. The field is at <i>45<sup>°</sup></i>, but the polarization lies at <i>tan<sup>−1</sup>(1/4)</i> from the <i>x</i>-axis.</p><p><b>Interpretation.</b> Anisotropy changes direction as well as magnitude.</p><p><b>Verification.</b> If the eigenvalues were equal, the ratio would return to one and the vectors would align.</p><p><b>Extension.</b> Rotate the input field until <b><i>P</i></b> is parallel; only principal directions satisfy this when eigenvalues differ.</p>",
+    "body": "<p><b>Problem.</b> In a principal plane let <span class=\"fl-inline\">\\alpha_x=4a</span>, <span class=\"fl-inline\">\\alpha_y=a</span> with <span class=\"fl-inline\">a&gt;0</span> and <span class=\"fl-inline\">\\mathbf E=E_0(\\hat{\\mathbf x}+\\hat{\\mathbf y})/\\sqrt2</span>, <span class=\"fl-inline\">E_0&gt;0</span>. Find the direction of <span class=\"fl-inline\">\\mathbf P</span>.</p><p><b>Solution.</b> The two equal field components are multiplied by different principal values.</p><span class=\"fl-display\">\\mathbf P=\\frac{aE_0}{\\sqrt2}(4\\hat{\\mathbf x}+\\hat{\\mathbf y}),\\qquad \\tan\\theta_P=\\frac{P_y}{P_x}=\\frac14.</span><p>The field is at <span class=\"fl-inline\">45^\\circ</span> and the polarization at <span class=\"fl-inline\">14.0^\\circ</span> from <span class=\"fl-inline\">+x</span>, tilted toward the more responsive axis.</p><p><b>Extension.</b> Parallel vectors require <span class=\"fl-inline\">E_xP_y-E_yP_x=-3aE_xE_y=0</span>. Thus only the two principal axes work here. Equal principal coefficients would allow every direction.</p>",
     "heading": "Worked Example 1 - Polarization away from the field",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Rotate a two-dimensional diagonal tensor with principal values <i>a</i> and <i>b</i> through angle <i>θ</i>.</p><p><b>Plan.</b> Use the declared passive rule <i>α'=Rα R<sup>T</sup></i>.</p><p><b>Solution.</b> <i>α'<sub>xx</sub>=acos<sup>2</sup>θ+bsin<sup>2</sup>θ</i>, <i>α'<sub>yy</sub>=asin<sup>2</sup>θ+bcos<sup>2</sup>θ</i>, and <i>α'<sub>xy</sub>=(a-b)sinθcosθ</i>, up to the sign set by the precise basis-rotation orientation.</p><p><b>Interpretation.</b> Off-diagonal components can arise solely from viewing principal response in a tilted basis.</p><p><b>Verification.</b> The trace remains <i>a+b</i>, and the off-diagonal term vanishes at zero angle or for <i>a=b</i>.</p><p><b>Extension.</b> Set <i>θ=45<sup>°</sup></i> and identify the largest cross-coupling magnitude.</p>",
+    "body": "<p><b>Problem.</b> Express <span class=\"fl-inline\">\\alpha=\\operatorname{diag}(a,b)</span> after rotating the coordinate axes counterclockwise through <span class=\"fl-inline\">\\theta</span>. When is the cross term largest in magnitude?</p><p><b>Solution.</b> Put <span class=\"fl-inline\">c=\\cos\\theta</span> and <span class=\"fl-inline\">s=\\sin\\theta</span>. Using rows equal to the new unit axes in old components fixes the sign.</p><span class=\"fl-display\">R=\\begin{pmatrix}c&amp;s\\\\-s&amp;c\\end{pmatrix},\\qquad \\alpha'=R\\alpha R^{\\mathsf T}.</span><span class=\"fl-display\">\\alpha'=\\begin{pmatrix}ac^2+bs^2&amp;(b-a)sc\\\\(b-a)sc&amp;as^2+bc^2\\end{pmatrix}.</span><p><b>Check.</b> The trace stays <span class=\"fl-inline\">a+b</span>. Since <span class=\"fl-inline\">sc=\\sin(2\\theta)/2</span>, a <span class=\"fl-inline\">45^\\circ</span> turn makes both diagonal entries <span class=\"fl-inline\">(a+b)/2</span> and maximizes <span class=\"fl-inline\">|\\alpha'_{xy}|</span> at <span class=\"fl-inline\">|a-b|/2</span>. For <span class=\"fl-inline\">a=b</span> it vanishes at every angle.</p>",
     "heading": "Worked Example 2 - Rotate a diagonal tensor",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For <i>u=(α<sub>1</sub>E<sub>1</sub><sup>2</sup>+α<sub>2</sub>E<sub>2</sub><sup>2</sup>)/2=u<sub>0</sub></i>, compare its semi-axes.</p><p><b>Plan.</b> Set one component to zero at a time.</p><p><b>Solution.</b> The intercepts are <i>A<sub>1</sub>=√(2u<sub>0</sub>/α<sub>1</sub>)</i> and <i>A<sub>2</sub>=√(2u<sub>0</sub>/α<sub>2</sub>)</i>, so <i>A<sub>1</sub>/A<sub>2</sub>=√(α<sub>2</sub>/α<sub>1</sub>)</i>.</p><p><b>Interpretation.</b> A large response coefficient corresponds to a short constant-energy field axis.</p><p><b>Verification.</b> Substitution of either intercept returns <i>u<sub>0</sub></i>.</p><p><b>Extension.</b> Explain how a repeated eigenvalue produces circular symmetry in that plane.</p>",
+    "body": "<p><b>Problem.</b> At fixed positive energy <span class=\"fl-inline\">u_0</span>, compare the semi-axes of <span class=\"fl-inline\">\\alpha_1E_1^2+\\alpha_2E_2^2=2u_0</span> for positive principal coefficients.</p><p><b>Solution.</b> Set <span class=\"fl-inline\">E_2=0</span> to find the first intercept and <span class=\"fl-inline\">E_1=0</span> for the second. The positive lengths are</p><span class=\"fl-display\">A_i=\\sqrt{\\frac{2u_0}{\\alpha_i}},\\qquad \\frac{A_1}{A_2}=\\sqrt{\\frac{\\alpha_2}{\\alpha_1}}.</span><p>If <span class=\"fl-inline\">\\alpha_1=4\\alpha_2</span>, half the field along axis 1 produces the same energy as a field along axis 2.</p><p><b>Check.</b> For equal coefficients <span class=\"fl-inline\">\\alpha</span>, the equation reduces to <span class=\"fl-inline\">E_1^2+E_2^2=2u_0/\\alpha</span>. Every direction in that plane has the same intercept.</p>",
     "heading": "Worked Example 3 - Read an energy ellipse",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A two-dimensional tensor has entries <i>α<sub>xx</sub>=3a</i>, <i>α<sub>yy</sub>=a</i>, and <i>α<sub>xy</sub>=α<sub>yx</sub>=a</i>. Find its principal values.</p><p><b>Plan.</b> Solve the characteristic quadratic.</p><p><b>Solution.</b> The dimensionless matrix has trace four and determinant two, giving eigenvalues <i>2+√(2)</i> and <i>2-√(2)</i>, multiplied by <i>a</i>. Orthogonal eigenvectors give the principal directions.</p><p><b>Interpretation.</b> Diagonalization is the algebraic form of rotating to the energy ellipse axes.</p><p><b>Verification.</b> The eigenvalue sum and product reproduce trace and determinant.</p><p><b>Extension.</b> Use <i>tan 2θ=2α<sub>xy</sub>/(α<sub>xx</sub>-α<sub>yy</sub>)</i> to find the axis angle.</p>",
+    "body": "<p><b>Problem.</b> Find the principal values and axes of the symmetric response with <span class=\"fl-inline\">\\alpha_{xx}=3a</span>, <span class=\"fl-inline\">\\alpha_{yy}=a</span>, <span class=\"fl-inline\">\\alpha_{xy}=a</span> for <span class=\"fl-inline\">a&gt;0</span>.</p><p><b>Solution.</b> Divide by <span class=\"fl-inline\">a</span> and write the eigenvalue as <span class=\"fl-inline\">a\\lambda</span>. The characteristic equation is</p><span class=\"fl-display\">(3-\\lambda)(1-\\lambda)-1=\\lambda^2-4\\lambda+2=0.</span><p>The principal values are <span class=\"fl-inline\">a(2\\pm\\sqrt2)</span>. For the larger value, the first row gives <span class=\"fl-inline\">v_y/v_x=\\lambda-3=\\sqrt2-1</span>. The principal direction is <span class=\"fl-inline\">22.5^\\circ</span> from <span class=\"fl-inline\">+x</span>. The other axis is perpendicular.</p><p><b>Check.</b> The sum is <span class=\"fl-inline\">4a</span> and the product is <span class=\"fl-inline\">2a^2</span>, matching the trace and determinant. The double-angle formula gives <span class=\"fl-inline\">\\tan 2\\theta=2a/(3a-a)=1</span>, consistent with the chosen direction.</p>",
     "heading": "Worked Example 4 - Principal direction of a symmetric map",
     "kind": "example"
    },
@@ -465,28 +465,28 @@ Feynman.add('2-31', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Can a nonzero field along <i>x</i> produce polarization along <i>y</i>?</p>",
+    "body": "<p><b>Question.</b> Can a field directed entirely along <span class=\"fl-inline\">x</span> produce a <span class=\"fl-inline\">y</span> component of polarization?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. In a nonprincipal laboratory basis an off-diagonal component <i>α<sub>yx</sub></i> produces <i>P<sub>y</sub>=α<sub>yx</sub>E<sub>x</sub></i>; linearity does not require parallel input and output vectors.</p>"
+    "answer": "<p><b>Answer.</b> Yes. A tilted laboratory basis can give <span class=\"fl-inline\">P_y=\\alpha_{yx}E_x</span> with <span class=\"fl-inline\">\\alpha_{yx}\\ne0</span>. Along a principal axis that transverse component vanishes.</p>"
    },
    {
     "body": "<p><b>Question.</b> What remains invariant when the axes rotate?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The physical map, scalar contractions, eigenvalues, trace, and determinant remain invariant; the displayed components generally change.</p>"
+    "answer": "<p><b>Answer.</b> The physical map and scalar predictions are unchanged. Orthogonal similarity <span class=\"fl-inline\">\\alpha'=R\\alpha R^{\\mathsf T}</span> preserves eigenvalues and thus trace and determinant, even though individual components can change.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why does an equilibrium polarizability tensor become symmetric?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Path independence of reversible polarization work makes mixed response derivatives equal; otherwise a closed field cycle could yield net work.</p>"
+    "answer": "<p><b>Answer.</b> Reversible work around a closed rectangle in field space must vanish. The two orders of changing <span class=\"fl-inline\">E_x,E_y</span> differ in work by <span class=\"fl-inline\">(\\alpha_{yx}-\\alpha_{xy})E_xE_y</span>. Vanishing for all rectangles forces equal cross coefficients.</p>"
    },
    {
     "body": "<p><b>Question.</b> Is the longest energy-ellipsoid axis the most polarizable direction?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. At fixed energy its length is proportional to <i>1/√(α<sub>i</sub>)</i>, so it marks the smallest principal coefficient.</p>"
+    "answer": "<p><b>Answer.</b> No. For positive principal coefficients, the fixed-energy intercept is <span class=\"fl-inline\">\\sqrt{2u_0/\\alpha_i}</span>. A long intercept means that a larger field is needed for the same energy, identifying a smaller coefficient.</p>"
    },
    {
     "body": "<p><b>Question.</b> When are <b><i>L</i></b> and <b><i>ω</i></b> parallel?</p>",
