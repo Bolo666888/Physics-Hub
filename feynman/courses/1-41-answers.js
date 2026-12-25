@@ -202,52 +202,102 @@ Feynman.add('1-41', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The energy spacing is fixed by frequency and Planck's constant, while temperature controls populations rather than the allowed spacing.</p>"
+  "why": "<p>Measure energy from the oscillator ground level. Subtracting <span class=\"fl-inline\">E_0=\\hbar\\omega/2</span> from <span class=\"fl-inline\">(n+\\tfrac12)\\hbar\\omega</span> leaves <span class=\"fl-inline\">n\\hbar\\omega</span>. The temperature sets the relative populations of these equally spaced levels.</p>",
+  "other": {
+   "B": "<p>Changing the bath temperature changes the occupation probabilities while the oscillator frequency and spacing stay fixed.</p>",
+   "C": "<p>This is undefined for <span class=\"fl-inline\">n=0</span> and decreases with increasing excitation number.</p>",
+   "D": "<p>Even the classical thermal distribution suppresses high energies. Equal probability density over the whole real line cannot be normalized.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Boltzmann weights decrease by the exponential of the positive energy increment divided by thermal energy.</p>"
+  "why": "<p>Divide the two Boltzmann probabilities. Their common partition sum cancels and the spacing is the same for every adjacent pair,</p><span class=\"fl-display\">\\frac{p_{n+1}}{p_n}=e^{-(E_{n+1}-E_n)/(kT)}</span><span class=\"fl-display\">=e^{-\\hbar\\omega/(kT)}.</span>",
+  "other": {
+   "A": "<p>This would make occupation increase with energy and the sum over levels diverge.</p>",
+   "B": "<p>The gap divided by thermal energy belongs in the exponent. The population ratio approaches one when this quotient tends to zero.</p>",
+   "D": "<p>This gives zero for the first excited-to-ground ratio at every temperature, even in a hot bath.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 16,
-  "why": "<p>All nonnegative occupation numbers occur and each contributes one power of x. Since zero is less than x and x is less than one, the geometric sum converges.</p>"
+  "why": "<p>At positive temperature and frequency, <span class=\"fl-inline\">0&lt;x&lt;1</span>. The ground state supplies the first term, one, and all nonnegative integers are allowed. Subtract a shifted copy of the series,</p><span class=\"fl-display\">Z=1+x+x^2+\\cdots,\\qquad Z-xZ=1.</span><p>Hence <span class=\"fl-inline\">Z=1/(1-x)</span>.</p>",
+  "other": {
+   "A": "<p>Each state contributes a positive weight, so successive terms must have the same sign.</p>",
+   "B": "<p>This is the excited probability of a two-level system with weight ratio <span class=\"fl-inline\">x</span>. The oscillator sum already contains one from its ground state.</p>",
+   "C": "<p>The first excitation has energy <span class=\"fl-inline\">\\hbar\\omega</span> and weight <span class=\"fl-inline\">x</span>. There is no restriction to even occupation.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The normalized geometric distribution gives a Bose-like mean occupation of one over the exponential minus one, multiplied by the level spacing.</p>"
+  "why": "<p>Put <span class=\"fl-inline\">x=e^{-\\hbar\\omega/(kT)}</span>. Differentiating the partition sum <span class=\"fl-inline\">Z=1/(1-x)</span> counts the excitation number,</p><span class=\"fl-display\">\\langle n\\rangle=x\\frac{d\\ln Z}{dx}=\\frac{x}{1-x}.</span><p>Multiply by <span class=\"fl-inline\">\\hbar\\omega</span> and divide numerator and denominator by <span class=\"fl-inline\">x</span> to get the mean excitation energy.</p>",
+  "other": {
+   "A": "<p>This would leave one full quantum of thermal excitation in the limit of zero temperature.</p>",
+   "C": "<p>The positive exponent makes energy grow as the bath cools, even though the oscillator returns to its ground state.</p>",
+   "D": "<p>At positive temperature and frequency this denominator is negative, impossible for a mean excitation above the ground level.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Using the small-y expansion of the exponential makes the level spacing cancel, recovering classical equipartition.</p>"
+  "why": "<p>Expand <span class=\"fl-inline\">e^y-1=y+y^2/2+\\cdots</span>. The leading term cancels the gap between adjacent levels,</p><span class=\"fl-display\">\\frac{\\hbar\\omega}{e^y-1}\\simeq\\frac{\\hbar\\omega}{y}=kT.</span><p>This recovers the sum of the classical kinetic and potential contributions.</p>",
+  "other": {
+   "B": "<p>Many excitations are accessible when the gap is small compared with the thermal energy.</p>",
+   "C": "<p>This expression is of order <span class=\"fl-inline\">\\hbar\\omega</span> at small <span class=\"fl-inline\">y</span>. It omits the large mean occupation of order <span class=\"fl-inline\">1/y</span>.</p>",
+   "D": "<p>Only one power of <span class=\"fl-inline\">y</span> appears at leading order in <span class=\"fl-inline\">e^y-1</span>, and the numerator already supplies that power through <span class=\"fl-inline\">\\hbar\\omega=kTy</span>.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The large exponential in the denominator suppresses thermal occupation. Polynomial factors cannot overcome this decay.</p>"
+  "why": "<p>At large <span class=\"fl-inline\">y=\\hbar\\omega/(kT)</span>, write the exact average as</p><span class=\"fl-display\">\\langle E\\rangle=\\hbar\\omega\\frac{e^{-y}}{1-e^{-y}}.</span><p>The denominator approaches one. The first excited state then accounts for nearly all the thermal energy.</p>",
+  "other": {
+   "A": "<p>Classical equipartition requires many thermally accessible oscillator levels. Large gaps suppress their occupation.</p>",
+   "B": "<p>A positive exponent makes the excitation grow on cooling, when it should vanish.</p>",
+   "C": "<p>This expression decays as a power of the temperature and misses the exponential cost of reaching the first level.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The frequency-squared mode density multiplied by the energy quantum produces the cubic numerator, while occupation supplies the exponential denominator.</p>"
+  "why": "<p>In the lecture’s intensity convention the radiation spectrum is the product of a factor <span class=\"fl-inline\">\\omega^2/(\\pi^2c^2)</span> and the mean thermal energy per mode. Multiplying by the quantum <span class=\"fl-inline\">\\hbar\\omega</span> gives</p><span class=\"fl-display\">I(\\omega)=\\frac{\\hbar\\omega^3}{\\pi^2c^2(e^{\\hbar\\omega/(kT)}-1)}.</span>",
+  "other": {
+   "A": "<p>The density of modes grows quadratically with frequency. Inverting that dependence fails even in the classical limit.</p>",
+   "B": "<p>Both the number of modes and the energy of each quantum depend on frequency.</p>",
+   "D": "<p>An exponent must be dimensionless. Angular frequency needs a time scale such as <span class=\"fl-inline\">\\hbar/(kT)</span> to appear in an exponential.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Planck's law retains high-frequency modes but makes their equilibrium occupation exponentially rare.</p>"
+  "why": "<p>With <span class=\"fl-inline\">a=\\hbar/(kT)&gt;0</span>, the high-frequency tail is proportional to <span class=\"fl-inline\">\\omega^3e^{-a\\omega}</span>. Its convergence follows from the finite comparison integral</p><span class=\"fl-display\">\\int_0^\\infty\\omega^3 e^{-a\\omega}\\,d\\omega=\\frac{6}{a^4}.</span><p>Thermal excitation becomes rare even though modes remain available.</p>",
+  "other": {
+   "A": "<p>The speed of light is constant in the vacuum cavity model. The frequency dependence comes from the mode count and occupation.</p>",
+   "C": "<p>No visible-band boundary appears in the thermal spectrum. The numerator continues to grow as <span class=\"fl-inline\">\\omega^3</span>.</p>",
+   "D": "<p>The cavity still supports arbitrarily short wavelengths, but their mean occupation falls rapidly.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Quantum versus classical behavior is controlled by the dimensionless ratio of level spacing to thermal energy.</p>"
+  "why": "<p>Form the new dimensionless gap explicitly,</p><span class=\"fl-display\">\\frac{\\hbar(2\\omega)}{k(2T)}=\\frac{\\hbar\\omega}{kT}.</span><p>The occupation probabilities stay fixed even though each excitation now carries twice as much energy.</p>",
+  "other": {
+   "B": "<p>This would be the change if only the frequency doubled.</p>",
+   "C": "<p>This would be the change if only the absolute temperature doubled.</p>",
+   "D": "<p>Doubling a finite positive numerator and denominator preserves their positive ratio.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 20,
-  "why": "<p>The derivation tracks energy exchanged as excitations above the ground state. Modern questions about vacuum fluctuations require a different measurement discussion.</p>"
+  "why": "<p>The common shift <span class=\"fl-inline\">E_0=\\hbar\\omega/2</span> multiplies all Boltzmann weights and their partition sum by <span class=\"fl-inline\">e^{-E_0/(kT)}</span>. It cancels from normalized populations and from every transition energy <span class=\"fl-inline\">E_{n+1}-E_n</span>. The thermal calculation measures energy above that fixed ground state.</p>",
+  "other": {
+   "A": "<p>The usual oscillator ground energy is positive for <span class=\"fl-inline\">\\omega&gt;0</span>. Its sign is immaterial to cancellation of a common shift.</p>",
+   "B": "<p>A cavity has many nonzero frequencies, each with its own finite energy gap.</p>",
+   "D": "<p>The normalized ground-state probability is <span class=\"fl-inline\">1-e^{-\\hbar\\omega/(kT)}</span> for a single oscillator. It cannot exceed one.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "D",

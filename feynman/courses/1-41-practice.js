@@ -245,77 +245,84 @@ Feynman.add('1-41', 'practice', {
    "page": 8,
    "prompt": "<p>For the thermal excitation energy used in the lecture, quantized oscillator levels are</p>",
    "choices": [
-    "<i>E<sub>n</sub>=n</i>ℏ<i>ω</i> for nonnegative integer <i>n</i>.",
-    "<i>E<sub>n</sub>=nkT</i> with temperature-dependent spacing.",
-    "<i>E<sub>n</sub>=</i>ℏ<i>ω/n</i>.",
-    "continuous with every real energy equally probable."
-   ]
+    "<span class=\"fl-inline\">E_n=n\\hbar\\omega</span> for nonnegative integer <span class=\"fl-inline\">n</span>.",
+    "<span class=\"fl-inline\">E_n=nkT</span> with temperature-dependent spacing.",
+    "<span class=\"fl-inline\">E_n=\\hbar\\omega/n</span>.",
+    "Continuous with every real energy equally probable."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>The ratio of neighboring oscillator populations in thermal equilibrium is</p>",
+   "prompt": "<p>For a harmonic oscillator with angular frequency <span class=\"fl-inline\">\\omega&gt;0</span> at positive temperature, what is the ratio <span class=\"fl-inline\">p_{n+1}/p_n</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span>.",
-    "ℏ<i>ω/kT</i>.",
-    "<i>p<sub>n+1</sub>/p<sub>n</sub>=</i><span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>.",
-    "<i>n/(n+1)</i> independent of temperature."
-   ]
+    "<span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span>",
+    "<span class=\"fl-inline\">\\hbar\\omega/(kT)</span>",
+    "<span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>",
+    "<span class=\"fl-inline\">n/(n+1)</span> independent of temperature"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>If <i>x=</i><span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>, the oscillator partition sum without degeneracy is</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">x=e^{-\\hbar\\omega/(kT)}</span>, what is the partition sum for a nondegenerate harmonic oscillator using energies measured from the ground state?</p>",
    "choices": [
-    "<i>1-x+x<sup>2</sup>-...=1/(1+x)</i>.",
-    "<i>x/(1+x)</i>.",
-    "<i>1/(1-x<sup>2</sup>)</i> with only even levels.",
-    "<i>1+x+x<sup>2</sup>+...=1/(1-x)</i>."
-   ]
+    "<span class=\"fl-inline\">1-x+x^2-\\cdots=1/(1+x)</span>",
+    "<span class=\"fl-inline\">x/(1+x)</span>",
+    "<span class=\"fl-inline\">1/(1-x^2)</span> from only even levels",
+    "<span class=\"fl-inline\">1+x+x^2+\\cdots=1/(1-x)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 8,
    "prompt": "<p>The mean thermal excitation energy of a quantized harmonic oscillator is</p>",
    "choices": [
-    "<i>kT+</i>ℏ<i>ω</i> at every frequency.",
-    "ℏ<i>ω/(</i><span class=\"fl-inline\">e^{\\hbar\\omega/(kT)}</span><i>-1)</i>.",
-    "ℏ<i>ω </i><span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span>.",
-    "<i>kT/(1-</i><span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span><i>)</i>."
-   ]
+    "<span class=\"fl-inline\">kT+\\hbar\\omega</span> at every frequency",
+    "<span class=\"fl-inline\">\\hbar\\omega/(e^{\\hbar\\omega/(kT)}-1)</span>",
+    "<span class=\"fl-inline\">\\hbar\\omega e^{+\\hbar\\omega/(kT)}</span>",
+    "<span class=\"fl-inline\">kT/(1-e^{+\\hbar\\omega/(kT)})</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>When <i>y=</i>ℏ<i>ω/kT&lt;&lt;1</i>, the oscillator mean excitation energy approaches</p>",
+   "prompt": "<p>When <span class=\"fl-inline\">y=\\hbar\\omega/(kT)\\ll1</span>, what is the leading term in the oscillator’s mean excitation energy?</p>",
    "choices": [
-    "<i>kT</i>.",
-    "zero exactly.",
-    "ℏ<i>ω e<sup>y</sup></i>.",
-    "<i>kT/y<sup>2</sup></i>."
-   ]
+    "<span class=\"fl-inline\">kT</span>",
+    "Zero exactly",
+    "<span class=\"fl-inline\">\\hbar\\omega e^y</span>",
+    "<span class=\"fl-inline\">kT/y^2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>When ℏ<i>ω&gt;&gt; kT</i>, the mean excitation energy behaves approximately as</p>",
+   "prompt": "<p>When <span class=\"fl-inline\">\\hbar\\omega\\gg kT</span>, which expression approximates the mean excitation energy of a harmonic oscillator?</p>",
    "choices": [
-    "<i>kT</i> exactly.",
-    "ℏ<i>ω </i><span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span>.",
-    "<i>kT<sup>2</sup>/(</i>ℏ<i>ω)</i>.",
-    "ℏ<i>ω </i><span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>."
-   ]
+    "<span class=\"fl-inline\">kT</span> exactly",
+    "<span class=\"fl-inline\">\\hbar\\omega e^{+\\hbar\\omega/(kT)}</span>",
+    "<span class=\"fl-inline\">(kT)^2/(\\hbar\\omega)</span>",
+    "<span class=\"fl-inline\">\\hbar\\omega e^{-\\hbar\\omega/(kT)}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 9,
    "prompt": "<p>In the chapter's convention, Planck's spectrum contains which frequency dependence before the denominator?</p>",
    "choices": [
-    "A numerator proportional to <i>kT/ω<sup>2</sup></i>.",
+    "A numerator proportional to <span class=\"fl-inline\">kT/\\omega^2</span>.",
     "No frequency dependence at all.",
-    "A numerator proportional to ℏ<i>ω<sup>3</sup></i>.",
-    "A numerator proportional to <i>e<sup>−ω</sup></i> without constants."
-   ]
+    "A numerator proportional to <span class=\"fl-inline\">\\hbar\\omega^3</span>.",
+    "A numerator proportional to <span class=\"fl-inline\">e^{-\\omega}</span> without constants."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
@@ -326,18 +333,20 @@ Feynman.add('1-41', 'practice', {
     "The exponential denominator eventually dominates the cubic numerator.",
     "The numerator is identically zero above the visible range.",
     "Cavities contain no high-frequency modes."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>If both <i>T</i> and <i>ω</i> are doubled, the ratio ℏ<i>ω/kT</i></p>",
+   "prompt": "<p>If both <span class=\"fl-inline\">T</span> and <span class=\"fl-inline\">\\omega</span> are doubled, the ratio <span class=\"fl-inline\">\\hbar\\omega/(kT)</span></p>",
    "choices": [
     "is unchanged.",
     "doubles.",
     "is halved.",
     "becomes zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
@@ -348,7 +357,8 @@ Feynman.add('1-41', 'practice', {
     "Every oscillator has zero frequency.",
     "A temperature-independent ground-state offset does not change thermal occupation differences or exchangeable excitation energy.",
     "The ground state has infinite thermal population."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
