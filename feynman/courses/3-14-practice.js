@@ -716,25 +716,29 @@ Feynman.add('3-14', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Pnp carrier flow",
-   "prompt": "<p>A pnp transistor operates with forward-biased emitter-base and reverse-biased collector-base junctions.</p><p><b>(a) (3 points)</b> For a forward-active pnp transistor, label emitter, base, collector, majority carriers, and both junction-bias directions.</p><p><b>(b) (3 points)</b> Trace injected holes across the thin n base, separating the collected and recombined fractions.</p><p><b>(c) (3 points)</b> Derive <i>I<sub>C</sub>=α I<sub>E</sub></i> and <i>I<sub>E</sub>=I<sub>C</sub>+I<sub>B</sub></i>, then interpret <i>1-α</i>.</p><p><b>(d) (3 points)</b> Reverse all dopings and terminal polarities to construct the corresponding npn carrier-flow description.</p>"
+   "prompt": "<p>A pnp transistor operates with forward-biased emitter-base and reverse-biased collector-base junctions.</p><p><b>(a) (3 points)</b> For a forward-active pnp transistor, label emitter, base, collector, majority carriers, and both junction-bias directions.</p><p><b>(b) (3 points)</b> Trace injected holes across the thin n base, separating the collected and recombined fractions.</p><p><b>(c) (3 points)</b> Derive <i>I<sub>C</sub>=α I<sub>E</sub></i> and <i>I<sub>E</sub>=I<sub>C</sub>+I<sub>B</sub></i>, then interpret <i>1-α</i>.</p><p><b>(d) (3 points)</b> Reverse all dopings and terminal polarities to construct the corresponding npn carrier-flow description.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Gain relations",
-   "prompt": "<p>A transistor has measured common-base transport factor <i>α</i>.</p><p><b>(a) (3 points)</b> Starting from <i>I<sub>C</sub>=α I<sub>E</sub></i> and terminal-current conservation, derive <i>β=α/(1-α)</i>.</p><p><b>(b) (3 points)</b> Invert the relation to obtain <i>α=β/(β+1)</i> and evaluate one supplied numerical gain.</p><p><b>(c) (3 points)</b> Check the allowed ranges and quantify why a small decrease in <i>α</i> near one strongly lowers <i>β</i>.</p><p><b>(d) (3 points)</b> Include leakage or inconsistent current directions and explain how measured ratios can depart from the ideal identity.</p>"
+   "prompt": "<p>A forward-active transistor has common-base current gain <span class=\"fl-inline\">\\alpha</span> and common-emitter current gain <span class=\"fl-inline\">\\beta</span>. Use current magnitudes with <span class=\"fl-inline\">I_E=I_C+I_B</span>.</p><p><b>(a) (3 points)</b> Starting from <i>I<sub>C</sub>=α I<sub>E</sub></i> and terminal-current conservation, derive <i>β=α/(1-α)</i>.</p><p><b>(b) (3 points)</b> Invert the relation to obtain <i>α=β/(β+1)</i> and evaluate <span class=\"fl-inline\">\\alpha</span> for <span class=\"fl-inline\">\\beta=99</span>.</p><p><b>(c) (3 points)</b> Check the allowed ranges and quantify why a small decrease in <i>α</i> near one strongly lowers <i>β</i>.</p><p><b>(d) (3 points)</b> Include a collector leakage offset or a reversed current reference. Distinguish a transport parameter from a ratio of simultaneous terminal readings.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Base-width effect",
-   "prompt": "<p>Two otherwise identical transistors have different neutral-base widths.</p><p><b>(a) (3 points)</b> Relate neutral-base width and minority-carrier diffusion length to the probability that an injected carrier reaches the collector.</p><p><b>(b) (3 points)</b> Predict how a larger base width partitions emitter current between collector transport and base recombination.</p><p><b>(c) (3 points)</b> Use the <i>α</i>-<i>β</i> relation to show why the common-emitter gain changes more strongly than <i>α</i>.</p><p><b>(d) (3 points)</b> Make the base extremely thin and identify punch-through, base-width modulation, or transit effects that limit continued improvement.</p>"
+   "prompt": "<p>Two otherwise identical transistors have different neutral-base widths.</p><p><b>(a) (3 points)</b> Relate neutral-base width and minority-carrier diffusion length to the probability that an injected carrier reaches the collector.</p><p><b>(b) (3 points)</b> Predict how a larger base width partitions emitter current between collector transport and base recombination.</p><p><b>(c) (3 points)</b> Use the <i>α</i>-<i>β</i> relation to show why the common-emitter gain changes more strongly than <i>α</i>.</p><p><b>(d) (3 points)</b> Make the base extremely thin and identify punch-through, base-width modulation, or transit effects that limit continued improvement.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Transistor bias regions",
-   "prompt": "<p>The two junction biases of a bipolar transistor are varied independently.</p><p><b>(a) (3 points)</b> Classify cutoff, forward-active, saturation, and reverse-active operation by the biases of the emitter-base and collector-base junctions.</p><p><b>(b) (3 points)</b> Explain why the simple current-gain law applies best in forward-active operation.</p><p><b>(c) (3 points)</b> Predict terminal currents and stored-charge behavior when both junctions become forward biased in saturation.</p><p><b>(d) (3 points)</b> Use a switching transient to distinguish forward-active operation from saturation and explain why reverse-active performance is usually poorer.</p>"
+   "prompt": "<p>The two junction biases of a bipolar transistor are varied independently.</p><p><b>(a) (3 points)</b> Classify cutoff, forward-active, saturation, and reverse-active operation by the biases of the emitter-base and collector-base junctions.</p><p><b>(b) (3 points)</b> Explain why the simple current-gain law applies best in forward-active operation.</p><p><b>(c) (3 points)</b> Predict terminal currents and stored-charge behavior when both junctions become forward biased in saturation.</p><p><b>(d) (3 points)</b> Use a switching transient to distinguish forward-active operation from saturation and explain why reverse-active performance is usually poorer.</p>",
+   "section": "6"
   }
  ]
 });
