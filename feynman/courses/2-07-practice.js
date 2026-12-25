@@ -604,25 +604,29 @@ Feynman.add('2-07', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Boundary-value logic",
-   "prompt": "<p><b>(a) (3 points)</b> A charge-free region lies between conductors whose potentials are specified. Write the governing equation and identify the boundary data.</p><p><b>(b) (3 points)</b> Explain why a solution that satisfies both is unique under ordinary conditions.</p><p><b>(c) (3 points)</b> State how the electric field and induced surface charge would be recovered from the potential.</p><p><b>(d) (3 points)</b> Give two independent checks for a numerical solution.</p>"
+   "prompt": "<p>A connected, charge-free vacuum region is bounded by ideal conductors held at specified potentials.</p><p><b>(a) (3 points)</b> State the field equation and all boundary data needed, including the case of an exterior domain.</p><p><b>(b) (3 points)</b> Explain why two solutions with the same data must coincide.</p><p><b>(c) (3 points)</b> Recover the electric field and surface charge, specifying your normal convention.</p><p><b>(d) (3 points)</b> Describe two independent checks of a numerical solution.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Finite-difference relaxation",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the four-neighbor averaging rule from a centered finite-difference approximation to the two-dimensional Laplacian.</p><p><b>(b) (3 points)</b> Update a node whose neighbors are <i>12</i>, <i>8</i>, <i>4</i>, and <i>0</i> volts.</p><p><b>(c) (3 points)</b> Explain why repeated updates with fixed boundaries approach a harmonic solution.</p><p><b>(d) (3 points)</b> Design a convergence and mesh-refinement test.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive the four-neighbor averaging rule from a centered finite-difference approximation to the two-dimensional Laplacian.</p><p><b>(b) (3 points)</b> Update a node whose neighbors are <i>12</i>, <i>8</i>, <i>4</i>, and <i>0</i> volts.</p><p><b>(c) (3 points)</b> Explain why repeated updates with fixed boundaries approach a harmonic solution.</p><p><b>(d) (3 points)</b> Design a convergence and mesh-refinement test.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "Cauchy-Riemann to Laplace",
-   "prompt": "<p><b>(a) (3 points)</b> Write <i>F(ζ)=U+iV</i> and state the Cauchy-Riemann relations.</p><p><b>(b) (3 points)</b> Differentiate them to prove <i>U</i> satisfies the two-dimensional Laplace equation.</p><p><b>(c) (3 points)</b> Repeat the argument for <i>V</i>.</p><p><b>(d) (3 points)</b> Show that the level curves of <i>U</i> and <i>V</i> are orthogonal where gradients are nonzero.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write <i>F(ζ)=U+iV</i> and state the Cauchy-Riemann relations.</p><p><b>(b) (3 points)</b> Differentiate them to prove <i>U</i> satisfies the two-dimensional Laplace equation.</p><p><b>(c) (3 points)</b> Repeat the argument for <i>V</i>.</p><p><b>(d) (3 points)</b> Show that the level curves of <i>U</i> and <i>V</i> are orthogonal where gradients are nonzero.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Quadratic complex potential",
-   "prompt": "<p><b>(a) (3 points)</b> Expand <i>F(ζ)=Kζ<sup>2</sup></i> into real and imaginary parts.</p><p><b>(b) (3 points)</b> Take the real part as potential and calculate <b><i>E</i></b>.</p><p><b>(c) (3 points)</b> Describe both equipotential and field-line curve families.</p><p><b>(d) (3 points)</b> Explain the focusing and defocusing behavior of a quadrupole electrode set.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">F(\\zeta)=K\\zeta^2</span> for a nonzero real <span class=\"fl-inline\">K</span> and <span class=\"fl-inline\">\\zeta=x+iy</span>.</p><p><b>(a) (3 points)</b> Expand the real and imaginary parts.</p><p><b>(b) (3 points)</b> Use the real part as the potential to calculate <span class=\"fl-inline\">\\mathbf E</span>.</p><p><b>(c) (3 points)</b> Describe both families of equipotentials and field lines.</p><p><b>(d) (3 points)</b> Explain the focusing and defocusing action on a particle of charge <span class=\"fl-inline\">q</span>.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
