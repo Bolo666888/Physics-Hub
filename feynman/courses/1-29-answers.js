@@ -82,7 +82,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Dipole intensity varies as <i>sin<sup>2</sup>ϑ</i>. At <i>30°</i>, the factor is <i>(1/2)<sup>2</sup>=1/4</i>, so the intensity is <i>12.0/4=3.00 W m<sup>−2</sup></i>.</p>",
+  "why": "<p>The radiated field of an ideal short dipole is proportional to <span class=\"fl-inline\">\\sin\\vartheta</span>, where <span class=\"fl-inline\">\\vartheta</span> is measured from the dipole axis. Squaring and normalizing to the equatorial maximum gives</p><span class=\"fl-display\">I(30^\\circ)=I_{\\max}\\sin^230^\\circ</span><span class=\"fl-display\">=(12.0\\ \\mathrm{W/m^2})(1/2)^2=3.00\\ \\mathrm{W/m^2}.</span><p>The same radius is used in both directions, so the distance factor cancels.</p>",
   "other": {
    "B": "<p>This uses the field-amplitude factor <i>sin30°=1/2</i> directly on intensity. Intensity requires the square of that factor.</p>",
    "C": "<p>A value of <i>9.00</i> corresponds to a factor <i>3/4</i>, not <i>sin<sup>2</sup> 30°</i>. It may come from confusing complementary angles.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 8,
-  "why": "<p><i>λ=c/ν=(3.00×10<sup>8</sup>)/(75.0×10<sup>6</sup>)=4.00 m</i>. Lower radio frequency corresponds to longer wavelength.</p>",
+  "why": "<p>In vacuum the field travels one wavelength during one period. Convert megahertz to cycles per second, then use <span class=\"fl-inline\">\\lambda=c/\\nu</span>.</p><span class=\"fl-display\">\\lambda=\\frac{3.00\\times10^8\\ \\mathrm{m/s}}{75.0\\times10^6\\ \\mathrm{s^{-1}}}</span><span class=\"fl-display\">=4.00\\ \\mathrm m.</span><p>Halving the frequency at the same propagation speed would double the wavelength.</p>",
   "other": {
    "A": "<p><i>0.250 m</i> corresponds to roughly <i>1.20 GHz</i>, not <i>75.0 MHz</i>, in vacuum.</p>",
    "B": "<p>A <i>1.00 m</i> wavelength corresponds to about <i>300 MHz</i>, four times the specified frequency.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 9,
-  "why": "<p>A full wavelength corresponds to <i>2π</i> radians, so a quarter wavelength contributes <i>(1/4)(2π)=π/2</i>.</p>",
+  "why": "<p>The phase advances by a full turn per wavelength. Express the extra path as a fraction of a cycle and convert to radians.</p><span class=\"fl-display\">|\\Delta\\phi|=\\frac{2\\pi}{\\lambda}\\frac{\\lambda}{4}=\\frac\\pi2.</span><p>For the <span class=\"fl-inline\">e^{i(\\omega t-kr)}</span> convention the longer path lags by this angle.</p>",
   "other": {
    "A": "<p>A phase of <i>2π</i> corresponds to one full wavelength and is equivalent to zero phase modulo a cycle.</p>",
    "B": "<p>This treats the full cycle as <i>π</i> rather than <i>2π</i>, losing a factor of two.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-20": {
   "answer": "A",
   "page": 10,
-  "why": "<p>At broadside <i>Δ r=0</i> and <i>Δφ=0</i>. Equal fields double in amplitude and yield <i>I/I<sub>1</sub>=4</i>.</p>",
+  "why": "<p>Broadside is perpendicular to the line joining the sources. Equal propagation distances then leave the zero feed phase difference unchanged. For matching polarizations the fields add to <span class=\"fl-inline\">2E_1</span>, so</p><span class=\"fl-display\">\\frac I{I_1}=\\left|\\frac{2E_1}{E_1}\\right|^2=4.</span><p>The normalization uses the intensity of one source operating alone.</p>",
   "other": {
    "B": "<p>Broadside path lengths are equal, so in-phase transmitters do not acquire the half-cycle difference needed for cancellation.</p>",
    "C": "<p>A normalized value of two occurs for a <i>π/2</i> arrival phase or incoherent power addition, neither of which applies at broadside here.</p>",
@@ -202,17 +202,17 @@ Feynman.add('1-29', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 10,
-  "why": "<p>At endfire, <i>|Δ r|=d=λ/2</i>, so <i>Δφ=±π</i>. Equal fields cancel and the ideal normalized intensity is zero.</p>",
+  "why": "<p>At endfire the line of sight runs along the pair. The path difference has magnitude <span class=\"fl-inline\">d=\\lambda/2</span>, giving a phase lag of <span class=\"fl-inline\">\\pi</span>. Equal parallel fields therefore cancel.</p><span class=\"fl-display\">\\frac I{I_1}=|1+e^{i\\pi}|^2=0.</span><p>Here the zero is caused by the pair's relative phase. Each radiator contributes a nonzero field when driven separately.</p>",
   "other": {
    "B": "<p>Two is the quarter-cycle benchmark, but endfire path difference is <i>λ/2</i>, not <i>λ/4</i>.</p>",
-   "C": "<p>No equal-source phase difference produces normalized intensity one at this specific endfire geometry; substituting <i>π</i> gives zero.</p>",
+   "C": "<p>A ratio of one would require <span class=\"fl-inline\">\\cos\\Delta\\phi=-1/2</span>. The half-wavelength path difference gives <span class=\"fl-inline\">\\cos\\Delta\\phi=-1</span>.</p>",
    "D": "<p>Four is the broadside maximum. Endfire adds a half-wavelength path difference for a half-wave-spaced pair.</p>"
   }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The far-zone path difference is <i>dsinθ=(λ/2)sin30°=λ/4</i>, corresponding to a <i>π/2</i> propagation phase.</p>",
+  "why": "<p>Project the separation onto the observation direction. The angle is measured from broadside, so</p><span class=\"fl-display\">|\\Delta r|\\approx d\\sin30^\\circ=\\frac\\lambda2\\frac12=\\frac\\lambda4.</span><p>The corresponding phase lag is a quarter turn. This projection assumes the rays to the detector are nearly parallel.</p>",
   "other": {
    "A": "<p>This would be the endfire path difference, where <i>sinθ=1</i>, not the value at <i>30°</i>.</p>",
    "C": "<p>A full wavelength exceeds the physical spacing of <i>λ/2</i>, so it cannot be the projected path difference.</p>",

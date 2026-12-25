@@ -97,7 +97,8 @@ Feynman.add('1-29', 'practice', {
     "<i>6.00 W m<sup>−2</sup></i>",
     "<i>9.00 W m<sup>−2</sup></i>",
     "<i>10.4 W m<sup>−2</sup></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -130,7 +131,8 @@ Feynman.add('1-29', 'practice', {
     "<i>1.00 m</i>.",
     "<i>2.00 m</i>.",
     "<i>4.00 m</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -179,13 +181,14 @@ Feynman.add('1-29', 'practice', {
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Two source-to-detector paths differ by <i>λ/4</i>. What propagation phase difference does this produce?</p>",
+   "prompt": "<p>Two source-to-detector paths in a uniform medium differ by <span class=\"fl-inline\">\\lambda/4</span>. What is the magnitude of the propagation phase difference?</p>",
    "choices": [
     "<i>2π</i>",
     "<i>π/4</i>",
     "<i>π</i>",
     "<i>π/2</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -212,35 +215,38 @@ Feynman.add('1-29', 'practice', {
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Two equal in-phase sources are separated by <i>d=λ/2</i>. At broadside, their normalized intensity <i>I/I<sub>1</sub></i> is</p>",
+   "prompt": "<p>Two equal in-phase emitters are separated by <span class=\"fl-inline\">d=\\lambda/2</span>. Their fields have the same polarization at a broadside detector. What is <span class=\"fl-inline\">I/I_1</span> there, with <span class=\"fl-inline\">I_1</span> the intensity from one source?</p>",
    "choices": [
     "<i>4</i>.",
     "<i>0</i>.",
     "<i>2</i>.",
     "<i>1</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>For the same in-phase half-wave pair, what is the ideal normalized intensity at endfire?</p>",
+   "prompt": "<p>Two equal sources driven in phase are spaced by <span class=\"fl-inline\">d=\\lambda/2</span>. In the far zone along the line joining them each alone produces intensity <span class=\"fl-inline\">I_1&gt;0</span> with matching polarization. What is their ideal endfire intensity <span class=\"fl-inline\">I/I_1</span>?</p>",
    "choices": [
     "<i>0</i>",
     "<i>2</i>",
     "<i>1</i>",
     "<i>4</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>For an in-phase pair with <i>d=λ/2</i>, what is the path difference at <i>θ=30°</i> from broadside?</p>",
+   "prompt": "<p>In the far zone of an in-phase pair spaced by <span class=\"fl-inline\">d=\\lambda/2</span>, what is the magnitude of the path difference at <span class=\"fl-inline\">30^\\circ</span> from broadside?</p>",
    "choices": [
     "<i>λ/2</i>",
     "<i>λ/4</i>",
     "<i>λ</i>",
     "<i>2λ</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
