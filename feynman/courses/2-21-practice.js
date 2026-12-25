@@ -531,68 +531,74 @@ Feynman.add('2-21', 'practice', {
   {
    "id": "MCQ-45",
    "page": 17,
-   "prompt": "<p>Which statement best captures scalar potential for constant velocity?</p>",
+   "prompt": "<p>A charge moves uniformly along <span class=\"fl-inline\">x</span>. For <span class=\"fl-inline\">X=x-vt</span>, <span class=\"fl-inline\">b^2=y^2+z^2</span> and <span class=\"fl-inline\">\\beta=v/c</span>, which effective distance enters its laboratory Lorenz-gauge scalar potential <span class=\"fl-inline\">q/(4\\pi\\epsilon_0 D)</span>?</p>",
    "choices": [
-    "A uniformly moving charge retains a perfectly spherical Coulomb potential in every inertial frame.",
-    "The uniform-motion potential is anisotropic in laboratory coordinates and is the Lorentz transform of the spherical Coulomb potential in the charge's rest frame.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "<span class=\"fl-inline\">D=\\sqrt{X^2+b^2}</span>",
+    "<span class=\"fl-inline\">D=\\sqrt{X^2+(1-\\beta^2)b^2}</span>",
+    "<span class=\"fl-inline\">D=\\sqrt{(1-\\beta^2)X^2+b^2}</span>",
+    "<span class=\"fl-inline\">D=\\sqrt{X^2+b^2}/\\gamma</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 17,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about scalar potential for constant velocity?</p>",
+   "prompt": "<p>Two detectors are the same present distance from a uniformly moving charge. One lies on the motion axis and the other on the transverse plane. At <span class=\"fl-inline\">v=0.8c</span> what is <span class=\"fl-inline\">\\phi_{\\rm transverse}/\\phi_{\\rm axial}</span>?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that the expression describes eternal uniform motion in vacuum and does not include acceleration radiation or finite history.",
-    "Set v to zero for Coulomb form. Then compare equal present distances on the motion axis and transverse to it and verify the transverse-to-axial potential ratio gamma.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">3/5</span>",
+    "<span class=\"fl-inline\">5/3</span>",
+    "<span class=\"fl-inline\">25/9</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 17,
-   "prompt": "<p>Which statement best captures vector potential and fields of uniform motion?</p>",
+   "prompt": "<p>Which observation is consistent with a point charge moving at constant subluminal velocity in otherwise empty vacuum for all time?</p>",
    "choices": [
-    "Uniform motion gives an anisotropic inverse-square velocity field and a magnetic field, but no independent inverse-distance acceleration field and therefore no radiation from eternal inertial motion in vacuum.",
-    "Any magnetic field around a charge proves that the charge is radiating energy.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "An anisotropic inverse-square electric field and a magnetic field, with zero radiated power at infinity",
+    "A magnetic field that necessarily carries a nonzero radiated power to infinity",
+    "An isotropic Coulomb field about the charge in every frame, with zero magnetic field",
+    "A transverse inverse-distance wave whose amplitude is proportional to constant velocity"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 17,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about vector potential and fields of uniform motion?</p>",
+   "prompt": "<p>For a slowly moving point charge with constant velocity, which fields give the leading nonzero terms at a detector off the motion axis? Let <span class=\"fl-inline\">\\mathbf E_C</span> denote the Coulomb field about its present position.</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Take the low-speed limit and recover the Coulomb field plus the magnetic field of a slowly moving charge. Also verify that the field has no inverse-distance term whose flux could remain finite at infinity.",
-    "Ignore the restriction that the compact field relation is specific to constant velocity; accelerated motion adds independent radiation terms.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">\\mathbf E\\simeq\\mathbf E_C</span> and <span class=\"fl-inline\">\\mathbf B=0</span> to first order in speed",
+    "<span class=\"fl-inline\">\\mathbf E\\simeq\\mathbf E_C</span> and <span class=\"fl-inline\">\\mathbf B\\simeq\\mathbf v\\times\\mathbf E_C/c^2</span>",
+    "<span class=\"fl-inline\">\\mathbf E\\simeq\\mathbf E_C</span> and <span class=\"fl-inline\">\\mathbf B\\simeq\\mathbf E_C\\times\\mathbf v/c^2</span>",
+    "<span class=\"fl-inline\">\\mathbf E\\simeq\\mathbf E_C</span> and <span class=\"fl-inline\">B\\simeq E_C/c</span> independent of speed"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 18,
-   "prompt": "<p>Which statement best captures lorentz transformation emerging from maxwell theory?</p>",
+   "prompt": "<p>In the rest frame of a point charge the potential is <span class=\"fl-inline\">(\\phi'/c,\\mathbf0)</span>. Which relations follow in a frame where the charge moves at <span class=\"fl-inline\">+v\\hat{\\mathbf x}</span>, using the corresponding events and no additional gauge change?</p>",
    "choices": [
-    "The coordinate combination and amplitude factor in the moving potential match the Lorentz transformation and identify scalar and vector potentials as a four-vector.",
-    "The Lorentz transformation is an unrelated correction added to Maxwell theory after its equations fail at high speed.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "<span class=\"fl-inline\">\\phi=\\gamma\\phi'</span>, <span class=\"fl-inline\">A_x=v\\phi/c^2</span>",
+    "<span class=\"fl-inline\">\\phi=\\phi'</span>, <span class=\"fl-inline\">A_x=0</span>",
+    "<span class=\"fl-inline\">\\phi=\\phi'/\\gamma</span>, <span class=\"fl-inline\">A_x=v\\phi/c^2</span>",
+    "<span class=\"fl-inline\">\\phi=\\gamma\\phi'</span>, <span class=\"fl-inline\">A_x=-v\\phi/c^2</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 18,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about lorentz transformation emerging from maxwell theory?</p>",
+   "prompt": "<p>A light ray follows <span class=\"fl-inline\">x=ct</span> in the lab. Which pair checks both Lorentz propagation and the zero-speed limit of the potential transformed from a stationary charge?</p>",
    "choices": [
-    "Verify the low-speed limit and confirm that the interval-defining speed remains c.",
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that the schematic four-vector notation must be completed with consistent signs and units in a chosen metric convention.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">x'/t'=c</span> and <span class=\"fl-inline\">(\\phi,\\mathbf A)\\to(\\phi',\\mathbf0)</span>",
+    "<span class=\"fl-inline\">x'/t'=c-v</span> and <span class=\"fl-inline\">(\\phi,\\mathbf A)\\to(\\phi',\\mathbf0)</span>",
+    "<span class=\"fl-inline\">x'/t'=c</span> and <span class=\"fl-inline\">A_x\\to\\phi'/c</span> at zero speed",
+    "<span class=\"fl-inline\">x'/t'=\\gamma c</span> and <span class=\"fl-inline\">\\phi\\to0</span> at zero speed"
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",

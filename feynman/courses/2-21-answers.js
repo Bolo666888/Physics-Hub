@@ -442,61 +442,61 @@ Feynman.add('2-21', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 40,
-  "why": "<p>Substitute the causal retarded root into the Liénard-Wiechert denominator. Retarded variables disappear in favor of present coordinates relative to the uniformly moving charge, but the resulting equipotential geometry is not spherical in the lab frame. Writing X as x minus vt and rho squared as y squared plus z squared gives a denominator equal to the square root of X squared plus rho squared over gamma squared. At equal present distance from the charge, the transverse potential exceeds the axial potential by gamma; the invariant charge does not make the laboratory potential spherical. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\beta =\\frac vc,\\quad\\gamma =\\frac1{\\sqrt{1-\\beta ^2}},\\quad\\phi =\\frac q{4\\pi\\epsilon_0\\sqrt{(x-vt)^2+(1-\\beta ^2)(y^2+z^2)}}</span><p>Set v to zero for Coulomb form. Then compare equal present distances on the motion axis and transverse to it and verify the transverse-to-axial potential ratio gamma.</p>",
+  "why": "<p>Use the present displacement <span class=\"fl-inline\">X=x-vt</span> and <span class=\"fl-inline\">b^2=y^2+z^2</span>. The rest-frame radius is <span class=\"fl-inline\">r'=\\sqrt{\\gamma^2X^2+b^2}</span>. Transforming the rest-frame Coulomb potential as <span class=\"fl-inline\">\\phi=\\gamma\\phi'</span> gives</p><span class=\"fl-display\">\\beta =\\frac vc,\\quad\\gamma =\\frac1{\\sqrt{1-\\beta ^2}},\\quad\\phi =\\frac q{4\\pi\\epsilon_0\\sqrt{(x-vt)^2+(1-\\beta ^2)(y^2+z^2)}}</span><p>Dividing <span class=\"fl-inline\">r'</span> by <span class=\"fl-inline\">\\gamma</span> suppresses the transverse coordinate by <span class=\"fl-inline\">1/\\gamma</span> in the denominator. Fixed-potential contours are therefore contracted along the direction of motion.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>A spherical potential in the present lab coordinates misses the direction dependence of the transformed source.</p>",
+   "C": "<p>The factor belongs on the transverse coordinates after the time component of the potential has also been transformed.</p>",
+   "D": "<p>Scaling every coordinate equally would predict the same enhancement axially and transversely, inconsistent with the transformed rest radius.</p>"
   }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 41,
-  "why": "<p>Writing X as x minus vt and rho squared as y squared plus z squared gives a denominator equal to the square root of X squared plus rho squared over gamma squared. At equal present distance from the charge, the transverse potential exceeds the axial potential by gamma; the invariant charge does not make the laboratory potential spherical. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\beta =\\frac vc,\\quad\\gamma =\\frac1{\\sqrt{1-\\beta ^2}},\\quad\\phi =\\frac q{4\\pi\\epsilon_0\\sqrt{(x-vt)^2+(1-\\beta ^2)(y^2+z^2)}}</span><p>The uniform-motion potential is anisotropic in laboratory coordinates and is the Lorentz transform of the spherical Coulomb potential in the charge's rest frame.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">b=0</span> at the axial point and <span class=\"fl-inline\">X=0</span> at the transverse point, keeping <span class=\"fl-inline\">\\sqrt{X^2+b^2}=d</span> fixed.</p><span class=\"fl-display\">\\beta =\\frac vc,\\quad\\gamma =\\frac1{\\sqrt{1-\\beta ^2}},\\quad\\phi =\\frac q{4\\pi\\epsilon_0\\sqrt{(x-vt)^2+(1-\\beta ^2)(y^2+z^2)}}</span><p>The two denominators are <span class=\"fl-inline\">d</span> and <span class=\"fl-inline\">d\\sqrt{1-\\beta^2}</span>. The transverse-to-axial ratio is <span class=\"fl-inline\">\\gamma=1/\\sqrt{1-0.8^2}=5/3</span>. As <span class=\"fl-inline\">v\\to0</span> both potentials recover the same Coulomb value.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>Equal present radii do not imply equal scalar potentials in a moving frame.</p>",
+   "B": "<p>This is the ratio of effective distances. The potentials are inversely proportional to those distances.</p>",
+   "D": "<p>Squaring the Lorentz factor would give an extra power. The potential denominator contains a square root.</p>"
   }
  },
  "MCQ-47": {
   "answer": "A",
   "page": 42,
-  "why": "<p>For straight constant-velocity motion, retarded factors can be rewritten in terms of the present displacement R naught from the charge. The electric field points along that present displacement but is enhanced transversely and suppressed longitudinally relative to a Coulomb field at the same distance. The nonzero vector potential produces a magnetic field circulating about the motion axis. Both fields retain inverse-square amplitude; there is no separate inverse-distance radiation term. Magnetism can arise from viewing an electrostatic field in a moving frame. A local Poynting vector associated with the carried field does not by itself imply a nonzero radiated power through a sphere at infinity; for a point charge in inertial motion through vacuum, radiation requires acceleration. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf R_0=\\mathbf r-\\mathbf z(t),\\quad\\mathbf E=\\frac{q(1-\\beta ^2)\\mathbf R_0}{4\\pi\\epsilon_0[R_0^2-|\\boldsymbol\\beta \\times\\mathbf R_0|^2]^{3/2}},\\quad\\mathbf A=\\frac{\\mathbf v}{c^2}\\phi ,\\quad\\mathbf B=\\frac1{c^2}\\mathbf v\\times\\mathbf E</span><p>Take the low-speed limit and recover the Coulomb field plus the magnetic field of a slowly moving charge. Also verify that the field has no inverse-distance term whose flux could remain finite at infinity.</p>",
+  "why": "<p>For eternal uniform motion the field can be expressed with the separation <span class=\"fl-inline\">\\mathbf R_0</span> from the present charge position, even though the starting solution is retarded.</p><span class=\"fl-display\">\\mathbf R_0=\\mathbf r-\\mathbf z(t),\\quad\\mathbf E=\\frac{q(1-\\beta ^2)\\mathbf R_0}{4\\pi\\epsilon_0[R_0^2-|\\boldsymbol\\beta \\times\\mathbf R_0|^2]^{3/2}},\\quad\\mathbf A=\\frac{\\mathbf v}{c^2}\\phi ,\\quad\\mathbf B=\\frac1{c^2}\\mathbf v\\times\\mathbf E</span><p>The numerator grows as <span class=\"fl-inline\">R_0</span> and the denominator as <span class=\"fl-inline\">R_0^3</span> at fixed angle. Both fields thus decay as <span class=\"fl-inline\">R_0^{-2}</span>. The corresponding flux density falls as <span class=\"fl-inline\">R_0^{-4}</span>, leaving no finite radiated power at infinity.</p>",
   "other": {
-   "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "B": "<p>A local Poynting vector can accompany the moving field. Its inverse-fourth-power decay is too fast to sustain radiation through arbitrarily large spheres.</p>",
+   "C": "<p>Only the rest frame has this simple field everywhere. A moving observer generally measures a magnetic field and electric anisotropy.</p>",
+   "D": "<p>A constant velocity has no acceleration term to supply the free-space radiation wave. A start or stop would change the problem.</p>"
   }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 43,
-  "why": "<p>Magnetism can arise from viewing an electrostatic field in a moving frame. A local Poynting vector associated with the carried field does not by itself imply a nonzero radiated power through a sphere at infinity; for a point charge in inertial motion through vacuum, radiation requires acceleration. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf R_0=\\mathbf r-\\mathbf z(t),\\quad\\mathbf E=\\frac{q(1-\\beta ^2)\\mathbf R_0}{4\\pi\\epsilon_0[R_0^2-|\\boldsymbol\\beta \\times\\mathbf R_0|^2]^{3/2}},\\quad\\mathbf A=\\frac{\\mathbf v}{c^2}\\phi ,\\quad\\mathbf B=\\frac1{c^2}\\mathbf v\\times\\mathbf E</span><p>Uniform motion gives an anisotropic inverse-square velocity field and a magnetic field, but no independent inverse-distance acceleration field and therefore no radiation from eternal inertial motion in vacuum.</p>",
+  "why": "<p>With <span class=\"fl-inline\">\\beta\\ll1</span>, the correction to the Coulomb field in present-position coordinates begins at order <span class=\"fl-inline\">\\beta^2</span>.</p><span class=\"fl-display\">\\mathbf R_0=\\mathbf r-\\mathbf z(t),\\quad\\mathbf E=\\frac{q(1-\\beta ^2)\\mathbf R_0}{4\\pi\\epsilon_0[R_0^2-|\\boldsymbol\\beta \\times\\mathbf R_0|^2]^{3/2}},\\quad\\mathbf A=\\frac{\\mathbf v}{c^2}\\phi ,\\quad\\mathbf B=\\frac1{c^2}\\mathbf v\\times\\mathbf E</span><p>Write the leading electric field as <span class=\"fl-inline\">\\mathbf E_C</span>. Then <span class=\"fl-inline\">\\mathbf B\\simeq\\mathbf v\\times\\mathbf E_C/c^2</span> is first order in speed. Neither term falls as <span class=\"fl-inline\">1/R_0</span>, so the slow-motion limit retains no radiation from uniform motion.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>Off axis the cross product is generally nonzero and is already linear in speed.</p>",
+   "C": "<p>This reverses the magnetic direction. For positive charge moving along <span class=\"fl-inline\">+x</span>, a detector along <span class=\"fl-inline\">+y</span> sees <span class=\"fl-inline\">B_z&gt;0</span>.</p>",
+   "D": "<p>The traveling-wave ratio would leave a nonzero magnetic field at rest. Here <span class=\"fl-inline\">B/E</span> scales as <span class=\"fl-inline\">v\\sin\\theta/c^2</span>.</p>"
   }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 44,
-  "why": "<p>Compare the moving potential with the Coulomb potential phi prime expressed in the charge's rest-frame coordinates. The rest-frame longitudinal coordinate is x prime equal to gamma times x minus vt, the transverse coordinates are unchanged, and boosting the rest-frame four-potential produces both the factor phi equals gamma phi prime and the laboratory vector potential. Relativistic kinematics is woven into Maxwell equations; electric and magnetic descriptions mix under changes of inertial frame. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">A^\\mu =\\left(\\frac\\phi  c,\\mathbf A\\right),\\quad x'=\\gamma (x-vt),\\quad\\phi =\\gamma \\phi ',\\quad A_x=\\frac v{c^2}\\phi</span><p>Verify the low-speed limit and confirm that the interval-defining speed remains c.</p>",
+  "why": "<p>In the charge rest frame take <span class=\"fl-inline\">\\mathbf A'=0</span> and <span class=\"fl-inline\">\\phi'=q/(4\\pi\\epsilon_0r')</span>. A boost to the frame in which the charge moves along <span class=\"fl-inline\">+x</span> mixes the time and longitudinal components of the potential.</p><span class=\"fl-display\">A^\\mu =\\left(\\frac\\phi  c,\\mathbf A\\right),\\quad x'=\\gamma (x-vt),\\quad\\phi =\\gamma \\phi ',\\quad A_x=\\frac v{c^2}\\phi</span><p>Thus <span class=\"fl-inline\">\\phi/c=\\gamma\\phi'/c</span> and <span class=\"fl-inline\">A_x=\\gamma\\beta\\phi'/c</span>. The coordinate transformation and the change in amplitude are both required to reproduce the uniform-motion solution.</p>",
   "other": {
-   "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "B": "<p>The scalar potential is the time component times <span class=\"fl-inline\">c</span>. A boost generally changes that component and generates a spatial one.</p>",
+   "C": "<p>The boosted time component of a four-vector with zero rest spatial part is multiplied by <span class=\"fl-inline\">\\gamma</span>. The inverse factor here misses that transformation.</p>",
+   "D": "<p>This sign corresponds to the opposite motion of the source. The current of a positive charge here points along <span class=\"fl-inline\">+x</span>.</p>"
   }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 45,
-  "why": "<p>Relativistic kinematics is woven into Maxwell equations; electric and magnetic descriptions mix under changes of inertial frame. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">A^\\mu =\\left(\\frac\\phi  c,\\mathbf A\\right),\\quad x'=\\gamma (x-vt),\\quad\\phi =\\gamma \\phi ',\\quad A_x=\\frac v{c^2}\\phi</span><p>The coordinate combination and amplitude factor in the moving potential match the Lorentz transformation and identify scalar and vector potentials as a four-vector.</p>",
+  "why": "<p>For the same boost, the spacetime coordinates and potential transform consistently.</p><span class=\"fl-display\">A^\\mu =\\left(\\frac\\phi  c,\\mathbf A\\right),\\quad x'=\\gamma (x-vt),\\quad\\phi =\\gamma \\phi ',\\quad A_x=\\frac v{c^2}\\phi</span><p>With <span class=\"fl-inline\">t'=\\gamma(t-vx/c^2)</span> and <span class=\"fl-inline\">x=ct</span>, one has <span class=\"fl-inline\">x'=\\gamma(c-v)t=ct'</span>. The light signal still travels at <span class=\"fl-inline\">c</span>. As <span class=\"fl-inline\">\\beta\\to0</span>, <span class=\"fl-inline\">\\gamma\\to1</span>, <span class=\"fl-inline\">\\phi\\to\\phi'</span> and the generated vector potential vanishes.</p>",
   "other": {
-   "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "B": "<p>Using the same time in both frames leads to this Galilean speed. The Lorentz time transformation cancels the shift in the ray’s coordinate speed.</p>",
+   "C": "<p>The vector potential induced by the boost carries a factor of <span class=\"fl-inline\">v</span>. It must disappear at zero speed for this rest source.</p>",
+   "D": "<p>The coordinate ratio cancels the common <span class=\"fl-inline\">\\gamma</span> factor. A zero-speed boost is the identity and preserves the scalar potential.</p>"
   }
  },
  "FRQ-01": {
