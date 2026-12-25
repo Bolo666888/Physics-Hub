@@ -123,24 +123,26 @@ Feynman.add('2-10', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>What does <b><i>P</i></b> measure?</p>",
+   "prompt": "<p>What does the polarization vector <span class=\"fl-inline\">\\mathbf P</span> measure in a dielectric?</p>",
    "choices": [
     "Electric dipole moment per unit volume.",
     "Free charge per unit area.",
     "Force per unit test charge.",
     "Energy per unit polarization."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>A student analyzing polarization definition claims: 'Free charge per unit area.' Which assessment is most precise?</p>",
+   "prompt": "<p>Two groups of molecules in a sample have total dipole moments <span class=\"fl-inline\">(3,2,0)</span> and <span class=\"fl-inline\">(1,-2,0)</span> in units of <span class=\"fl-inline\">10^{-24}\\,\\mathrm{C\\,m}</span>. The sample volume is <span class=\"fl-inline\">2.0\\times10^{-21}\\,\\mathrm{m^3}</span>. What is its polarization in <span class=\"fl-inline\">\\mathrm{C/m^2}</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because coarse-grained molecular dipole moments add vectorially and are divided by representative volume"
-   ]
+    "<span class=\"fl-inline\">4.0\\times10^{-3}\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">2.0\\times10^{-3}\\hat{\\mathbf y}</span>",
+    "<span class=\"fl-inline\">\\mathbf0</span>",
+    "<span class=\"fl-inline\">2.0\\times10^{-3}\\hat{\\mathbf x}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -151,84 +153,92 @@ Feynman.add('2-10', 'practice', {
     "Always opposite the electric field.",
     "Tangentially to every material surface.",
     "From effective negative charge toward effective positive charge."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>A student analyzing polarization direction claims: 'From positive toward negative.' Which assessment is most precise?</p>",
+   "prompt": "<p>A neutral model molecule consists of a fixed charge <span class=\"fl-inline\">+q</span> and a cloud of charge <span class=\"fl-inline\">-q</span>. The negative center shifts by <span class=\"fl-inline\">-d\\hat{\\mathbf x}</span> relative to the positive center. What dipole moment is induced?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because the standard dipole convention sets direction from negative to positive charge",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">-qd\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">\\mathbf0</span>",
+    "<span class=\"fl-inline\">+qd\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">+qd\\hat{\\mathbf y}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>What is the isotropic linear constitutive relation for polarization?</p>",
+   "prompt": "<p>In SI units, which relation gives the induced polarization of a linear isotropic dielectric without permanent macroscopic polarization?</p>",
    "choices": [
-    "<b><i>P</i></b> <i>=χ<sub>e</sub></i> <b><i>E</i></b> <i>/ε<sub>0</sub></i>",
-    "<b><i>P</i></b> <i>=ε<sub>0</sub>χ<sub>e</sub></i> <b><i>E</i></b>",
-    "<b><i>P</i></b> <i>=ρ<sub>free</sub></i> <b><i>E</i></b>",
-    "<b><i>P</i></b> <i>=ε<sub>0</sub></i> ∇ <i>·</i> <b><i>E</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf P=\\chi_e\\mathbf E/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\chi_e\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\mathbf P=\\rho_{\\rm free}\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\nabla\\cdot\\mathbf E</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A student analyzing linear susceptibility claims: '<b><i>P</i></b> <i>=χ<sub>e</sub></i> <b><i>E</i></b> <i>/ε<sub>0</sub></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A dielectric has <span class=\"fl-inline\">\\chi_e=2.0</span> in a uniform field of <span class=\"fl-inline\">3.0\\times10^4\\,\\mathrm{V/m}</span>. With <span class=\"fl-inline\">\\epsilon_0=8.85\\times10^{-12}\\,\\mathrm{F/m}</span>, find the induced polarization magnitude in <span class=\"fl-inline\">\\mathrm{C/m^2}</span>.</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because electric susceptibility multiplies field with <i>ε<sub>0</sub></i> to produce dipole moment per volume",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">2.66\\times10^{-7}</span>",
+    "<span class=\"fl-inline\">5.31\\times10^{-7}</span>",
+    "<span class=\"fl-inline\">7.97\\times10^{-7}</span>",
+    "<span class=\"fl-inline\">6.00\\times10^4</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>For a linear isotropic dielectric, how are <i>κ</i> and <i>χ<sub>e</sub></i> related?</p>",
+   "prompt": "<p>How are the relative permittivity <span class=\"fl-inline\">\\kappa</span> and electric susceptibility <span class=\"fl-inline\">\\chi_e</span> related in a linear isotropic dielectric?</p>",
    "choices": [
-    "<i>κ=1+χ<sub>e</sub></i>",
-    "<i>κ=χ<sub>e</sub>-1</i>",
-    "<i>κ=1/χ<sub>e</sub></i>",
-    "<i>κ=ε<sub>0</sub>χ<sub>e</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\kappa=1+\\chi_e</span>",
+    "<span class=\"fl-inline\">\\kappa=\\chi_e-1</span>",
+    "<span class=\"fl-inline\">\\kappa=1/\\chi_e</span>",
+    "<span class=\"fl-inline\">\\kappa=\\epsilon_0\\chi_e</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>A student analyzing relative permittivity claims: '<i>κ=χ<sub>e</sub>-1</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A homogeneous isotropic dielectric has <span class=\"fl-inline\">\\kappa=4.5</span>. What is its electric susceptibility?</p>",
    "choices": [
-    "The claim fails because vacuum contribution one and material susceptibility add in <b><i>D</i></b> <i>=ε<sub>0</sub>(1+χ<sub>e</sub>)</i> <b><i>E</i></b>",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">3.5</span>",
+    "<span class=\"fl-inline\">5.5</span>",
+    "<span class=\"fl-inline\">4.5</span>",
+    "<span class=\"fl-inline\">1/4.5</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>Why may a molecule's local field differ from macroscopic <b><i>E</i></b>?</p>",
+   "prompt": "<p>Why may a molecule's local field differ from the macroscopic electric field <span class=\"fl-inline\">\\mathbf E</span>?</p>",
    "choices": [
     "Maxwell's equations forbid a macroscopic field.",
     "The local field has different physical units.",
     "Nearby discrete dipoles create microscopic variations removed by coarse graining.",
     "Only free charge produces local fields."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>A student analyzing local field caveat claims: 'Maxwell's equations forbid a macroscopic field.' Which assessment is most precise?</p>",
+   "prompt": "<p>In a linear model every molecule has induced moment <span class=\"fl-inline\">\\mathbf p=\\alpha\\mathbf E_{\\rm loc}</span> and the full local field is <span class=\"fl-inline\">1.20\\mathbf E</span>. For number density <span class=\"fl-inline\">n</span>, what susceptibility does this model predict?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because macroscopic averaging smooths near-neighbor structure that can matter to one molecule",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">n\\alpha/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">1.20n\\alpha/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">n\\alpha/(1.20\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">1+1.20n\\alpha/\\epsilon_0</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",

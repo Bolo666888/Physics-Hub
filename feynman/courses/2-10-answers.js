@@ -52,52 +52,52 @@ Feynman.add('2-10', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Coarse-grained molecular dipole moments add vectorially and are divided by representative volume.</p>"
+  "why": "<p>Average the dipole moments in a region large compared with molecular spacings but small on the scale of the macroscopic field variation.</p><span class=\"fl-display\">\\mathbf P=\\frac{\\sum_i\\mathbf p_i}{\\Delta V}.</span><p>The units are <span class=\"fl-inline\">\\mathrm{C\\,m/m^3}=\\mathrm{C/m^2}</span>. The matching units of surface charge density do not make <span class=\"fl-inline\">\\mathbf P</span> a free surface charge.</p>"
  },
  "MCQ-12": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The stated claim substitutes 'Free charge per unit area.' for the valid conclusion 'Electric dipole moment per unit volume..' coarse-grained molecular dipole moments add vectorially and are divided by representative volume.</p>"
+  "why": "<p>The opposite <span class=\"fl-inline\">y</span> components cancel in the vector sum, leaving <span class=\"fl-inline\">4.0\\times10^{-24}\\,\\mathrm{C\\,m}</span> along <span class=\"fl-inline\">+x</span>. Divide by <span class=\"fl-inline\">2.0\\times10^{-21}\\,\\mathrm{m^3}</span>. The result is <span class=\"fl-inline\">2.0\\times10^{-3}\\,\\mathrm{C/m^2}</span> in that direction.</p>"
  },
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The standard dipole convention sets direction from negative to positive charge.</p>"
+  "why": "<p>Define the moment as the sum of each signed charge times its position. For charges <span class=\"fl-inline\">\\pm q</span> this gives <span class=\"fl-inline\">\\mathbf p=q(\\mathbf r_+-\\mathbf r_-)</span>. The displacement ends at the positive center. It can be defined even when no applied field is present.</p>"
  },
  "MCQ-14": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The stated claim substitutes 'From positive toward negative.' for the valid conclusion 'From effective negative charge toward effective positive charge..' the standard dipole convention sets direction from negative to positive charge.</p>"
+  "why": "<p>The negative cloud moves in the negative <span class=\"fl-inline\">x</span> direction. The displacement from the negative center to the positive one therefore points in the positive <span class=\"fl-inline\">x</span> direction. Multiplying by <span class=\"fl-inline\">q&gt;0</span> gives <span class=\"fl-inline\">\\mathbf p=qd\\hat{\\mathbf x}</span>.</p>"
  },
  "MCQ-15": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Electric susceptibility multiplies field with <i>ε<sub>0</sub></i> to produce dipole moment per volume.</p>"
+  "why": "<p>Linear response makes polarization proportional to the field. Isotropy lets one scalar coefficient describe all directions in this model. The electric susceptibility <span class=\"fl-inline\">\\chi_e</span> is dimensionless in SI, so the factor <span class=\"fl-inline\">\\epsilon_0</span> gives the required units of charge per area.</p>"
  },
  "MCQ-16": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The stated claim substitutes '<b><i>P</i></b> <i>=χ<sub>e</sub></i> <b><i>E</i></b> <i>/ε<sub>0</sub></i>' for the valid conclusion '<b><i>P</i></b> <i>=ε<sub>0</sub>χ<sub>e</sub></i> <b><i>E</i></b>.' electric susceptibility multiplies field with <i>ε<sub>0</sub></i> to produce dipole moment per volume.</p>"
+  "why": "<p>Multiply the susceptibility and the field by <span class=\"fl-inline\">\\epsilon_0</span>.</p><span class=\"fl-display\">P=(8.85\\times10^{-12})(2.0)(3.0\\times10^4)</span><span class=\"fl-display\">\\simeq5.31\\times10^{-7}\\,\\mathrm{C/m^2}.</span><p>The displacement magnitude also includes the vacuum term <span class=\"fl-inline\">\\epsilon_0E</span>. Including that term would give <span class=\"fl-inline\">7.97\\times10^{-7}\\,\\mathrm{C/m^2}</span> after rounding.</p>"
  },
  "MCQ-17": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Vacuum contribution one and material susceptibility add in <b><i>D</i></b> <i>=ε<sub>0</sub>(1+χ<sub>e</sub>)</i> <b><i>E</i></b>.</p>"
+  "why": "<p>Start with <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span> and insert the linear isotropic law. The result is <span class=\"fl-inline\">\\mathbf D=\\epsilon_0(1+\\chi_e)\\mathbf E</span>. Comparing with <span class=\"fl-inline\">\\epsilon_0\\kappa\\mathbf E</span> gives <span class=\"fl-inline\">\\kappa=1+\\chi_e</span>. For vacuum <span class=\"fl-inline\">\\chi_e=0</span> and <span class=\"fl-inline\">\\kappa=1</span>.</p>"
  },
  "MCQ-18": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The stated claim substitutes '<i>κ=χ<sub>e</sub>-1</i>' for the valid conclusion '<i>κ=1+χ<sub>e</sub></i>.' vacuum contribution one and material susceptibility add in <b><i>D</i></b> <i>=ε<sub>0</sub>(1+χ<sub>e</sub>)</i> <b><i>E</i></b>.</p>"
+  "why": "<p>The relative permittivity includes a vacuum contribution of one. Therefore <span class=\"fl-inline\">\\chi_e=\\kappa-1=3.5</span>. The polarization is <span class=\"fl-inline\">3.5\\epsilon_0\\mathbf E</span> while the displacement is <span class=\"fl-inline\">4.5\\epsilon_0\\mathbf E</span>.</p>"
  },
  "MCQ-19": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Macroscopic averaging smooths near-neighbor structure that can matter to one molecule.</p>"
+  "why": "<p>The macroscopic field averages over many molecules. The field acting on one molecule depends on the positions and orientations of nearby dipoles as well as the more distant sources. Local variations can survive at a molecular site even when the averaged field is smooth.</p>"
  },
  "MCQ-20": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The stated claim substitutes 'Maxwell's equations forbid a macroscopic field.' for the valid conclusion 'Nearby discrete dipoles create microscopic variations removed by coarse graining..' macroscopic averaging smooths near-neighbor structure that can matter to one molecule.</p>"
+  "why": "<p>With number density <span class=\"fl-inline\">n</span> and polarizability <span class=\"fl-inline\">\\alpha</span>, the molecular model gives <span class=\"fl-inline\">P=n\\alpha E_{\\rm loc}</span> for aligned fields. If <span class=\"fl-inline\">E_{\\rm loc}=1.20E</span>, divide by <span class=\"fl-inline\">\\epsilon_0 E</span> to find <span class=\"fl-inline\">\\chi_e=1.20n\\alpha/\\epsilon_0</span>. Macroscopic field equations are consistent with a local-field correction.</p>"
  },
  "MCQ-21": {
   "answer": "C",
