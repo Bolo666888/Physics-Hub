@@ -147,68 +147,74 @@ Feynman.add('2-21', 'practice', {
   {
    "id": "MCQ-13",
    "page": 9,
-   "prompt": "<p>Which statement best captures outgoing spherical response of a point source?</p>",
+   "prompt": "<p>In vacuum a scalar point source of strength <span class=\"fl-inline\">S(t)</span> at the origin drives <span class=\"fl-inline\">L\\psi=-S(t)\\delta^{(3)}(\\mathbf r)</span>, where <span class=\"fl-inline\">L=\\nabla^2-c^{-2}\\partial_t^2</span>. With no free wave, which response is outgoing?</p>",
    "choices": [
-    "The inverse-radius factor represents dissipative loss of field energy into empty space.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior.",
-    "A localized point source produces an outgoing spherical response proportional to its retarded total strength divided by distance."
-   ]
+    "<span class=\"fl-inline\">S(t+r/c)/(4\\pi r)</span>",
+    "<span class=\"fl-inline\">S(t-r/c)/(4\\pi r^2)</span>",
+    "<span class=\"fl-inline\">S(t)/(4\\pi r)</span>",
+    "<span class=\"fl-inline\">S(t-r/c)/(4\\pi r)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 9,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about outgoing spherical response of a point source?</p>",
+   "prompt": "<p>A lossless outgoing spherical wave is sampled at radii <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">2r</span> at the same retarded phase. What are the ratios of field amplitude and total time-averaged radiated power through the larger sphere to those at the smaller one?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that the formula assumes an unbounded homogeneous medium, an outgoing condition, and observation outside the localized source.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions.",
-    "At fixed retarded phase, verify that doubling radius halves amplitude and that the integrated quadratic flux can remain constant."
-   ]
+    "<span class=\"fl-inline\">1/4</span> and <span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">1/4</span>",
+    "<span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">4</span>",
+    "<span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">1</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>Which statement best captures the source hidden at the spherical origin?</p>",
+   "prompt": "<p>A spherical field <span class=\"fl-inline\">\\psi=S(t-r/c)/(4\\pi r)</span> satisfies the source-free wave equation for every <span class=\"fl-inline\">r&gt;0</span>. For smooth <span class=\"fl-inline\">S</span> with <span class=\"fl-inline\">S(t)\\ne0</span>, what does the limit at the origin imply?</p>",
    "choices": [
-    "Because the wave equation is homogeneous for every radius one can calculate, no source or inner boundary is required.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior.",
-    "The outgoing spherical form solves the homogeneous equation only for positive radius; its singular origin carries the point source."
-   ]
+    "The homogeneous equation extends through the origin without a source",
+    "The field becomes finite once retardation is included",
+    "The source occupies a shell moving outward at speed <span class=\"fl-inline\">c</span>",
+    "A point source at the origin is encoded by the coefficient of <span class=\"fl-inline\">1/r</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about the source hidden at the spherical origin?</p>",
+   "prompt": "<p>For the outgoing field <span class=\"fl-inline\">\\psi=S(t-r/c)/(4\\pi r)</span> with smooth <span class=\"fl-inline\">S</span>, what is <span class=\"fl-inline\">\\lim_{r\\to0^+}\\oint \\nabla\\psi\\cdot d\\mathbf a</span> on an outward-oriented sphere?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that a real source has finite size, so the singular idealization must be replaced inside that size and at wavelengths that resolve it.",
-    "Integrate the corresponding flux over a small enclosing sphere and verify a finite limit rather than zero.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">+S(t)</span>",
+    "<span class=\"fl-inline\">-S(t)</span>",
+    "<span class=\"fl-inline\">-4\\pi S(t)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 10,
-   "prompt": "<p>Which statement best captures superposition over an extended source?</p>",
+   "prompt": "<p>A localized time-dependent source <span class=\"fl-inline\">s</span> occupies an extended region. Which prescription gives its retarded scalar wave at a fixed event <span class=\"fl-inline\">(1,t)</span> in free space?</p>",
    "choices": [
-    "All source elements may be evaluated at the same retarded time because the observer has only one clock.",
-    "Integrate each source element divided by its distance and evaluated at its own retarded time.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "Sum the current strengths, then delay the total by the center-to-observer travel time",
+    "Integrate <span class=\"fl-inline\">s(2,t-r_{12}/c)/(4\\pi r_{12})</span> over source volume",
+    "Integrate <span class=\"fl-inline\">s(2,t+r_{12}/c)/(4\\pi r_{12})</span> over source volume",
+    "Add the squared magnitudes of the delayed fields of the volume elements"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 10,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about superposition over an extended source?</p>",
+   "prompt": "<p>A monochromatic source extends a distance of order <span class=\"fl-inline\">a</span> about its center. Which conditions justify using both a common <span class=\"fl-inline\">1/R</span> factor and a common propagation phase for a general far observer?</p>",
    "choices": [
-    "For a source much smaller than its distance, expand distances and delays and identify when a common far-zone delay is justified.",
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that the integral presumes known sources in a linear homogeneous propagation region; conductors or interfaces require appropriate green functions or boundary fields.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">a/R\\ll1</span> and <span class=\"fl-inline\">\\omega a/c\\ll1</span>",
+    "<span class=\"fl-inline\">a/R\\ll1</span> alone, at any frequency",
+    "<span class=\"fl-inline\">\\omega a/c\\ll1</span> alone, at any distance",
+    "<span class=\"fl-inline\">R\\gg c/\\omega</span> alone, for any source size"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",

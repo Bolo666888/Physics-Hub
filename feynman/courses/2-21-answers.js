@@ -122,61 +122,61 @@ Feynman.add('2-21', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Away from the origin, multiplying a spherically symmetric field by r reduces the three-dimensional wave equation to a one-dimensional equation. At the origin, the distributional identity for the Laplacian of one over four pi r fixes both the minus sign and the four-pi normalization for a point source S of t times the three-dimensional delta function. The argument carries causal delay, while the inverse radius spreads a fixed signal over growing spherical area. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\left(\\nabla ^2-\\frac1{c^2}\\frac{\\partial ^2}{\\partial t^2}\\right)\\psi =-S(t)\\delta ^{(3)}(\\mathbf r),\\quad\\psi (\\mathbf r,t)=\\frac{S(t-r/c)}{4\\pi r}</span><p>At fixed retarded phase, verify that doubling radius halves amplitude and that the integrated quadratic flux can remain constant.</p>",
+  "why": "<p>For a spherical field at <span class=\"fl-inline\">r&gt;0</span>, the product <span class=\"fl-inline\">r\\psi</span> obeys the one-dimensional wave equation. An outward pulse has constant <span class=\"fl-inline\">t-r/c</span> as <span class=\"fl-inline\">r</span> increases. The integrated point source fixes its coefficient.</p><span class=\"fl-display\">\\left(\\nabla ^2-\\frac1{c^2}\\frac{\\partial ^2}{\\partial t^2}\\right)\\psi =-S(t)\\delta ^{(3)}(\\mathbf r),\\quad\\psi (\\mathbf r,t)=\\frac{S(t-r/c)}{4\\pi r}</span><p>The <span class=\"fl-inline\">1/r</span> amplitude is geometric spreading across growing spheres. A lossless medium can carry the same outward power through every shell.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "C": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>A fixed argument <span class=\"fl-inline\">t+r/c</span> moves toward smaller radii as time advances. This is the incoming branch.</p>",
+   "B": "<p>Squared field magnitude can fall as <span class=\"fl-inline\">1/r^2</span>. The outgoing spherical wave equation requires <span class=\"fl-inline\">r\\psi</span> to carry the undistorted waveform.</p>",
+   "C": "<p>An instantaneous expression ignores propagation time. It works here only if the source strength is constant.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The argument carries causal delay, while the inverse radius spreads a fixed signal over growing spherical area. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\left(\\nabla ^2-\\frac1{c^2}\\frac{\\partial ^2}{\\partial t^2}\\right)\\psi =-S(t)\\delta ^{(3)}(\\mathbf r),\\quad\\psi (\\mathbf r,t)=\\frac{S(t-r/c)}{4\\pi r}</span><p>A localized point source produces an outgoing spherical response proportional to its retarded total strength divided by distance.</p>",
+  "why": "<p>Compare corresponding points on the same outward pulse. The second reading is delayed by <span class=\"fl-inline\">r/c</span> between radii <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">2r</span>, so <span class=\"fl-inline\">S</span> is evaluated at the same source time.</p><span class=\"fl-display\">\\left(\\nabla ^2-\\frac1{c^2}\\frac{\\partial ^2}{\\partial t^2}\\right)\\psi =-S(t)\\delta ^{(3)}(\\mathbf r),\\quad\\psi (\\mathbf r,t)=\\frac{S(t-r/c)}{4\\pi r}</span><p>Doubling the radius halves the amplitude. The mean outward energy flux density of a harmonic far wave falls to one quarter, while the sphere area grows by four. The integrated power remains fixed.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "C": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>The factor <span class=\"fl-inline\">1/4</span> describes the local quadratic flux. Taking its square root gives the field amplitude ratio.</p>",
+   "B": "<p>The local flux is one quarter as large, but the integration area is four times as large.</p>",
+   "C": "<p>A constant amplitude across a growing sphere would require added power. The outgoing solution includes geometric dilution.</p>"
   }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Near the origin, a smooth retarded numerator approaches the instantaneous source strength and the field resembles a Coulomb potential. The ordinary derivative calculation excludes the singular point, where the Laplacian has a distributional contribution. An exterior homogeneous solution can still encode an interior source through singular behavior and flux. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">4\\pi r\\psi (\\mathbf r,t)\\to S(t)\\quad\\text{as }r\\to0</span><p>Integrate the corresponding flux over a small enclosing sphere and verify a finite limit rather than zero.</p>",
+  "why": "<p>For <span class=\"fl-inline\">r&gt;0</span> the radial equation acting on <span class=\"fl-inline\">S(t-r/c)/r</span> vanishes. Near zero a smooth <span class=\"fl-inline\">S</span> gives <span class=\"fl-inline\">\\psi=S(t)/(4\\pi r)+O(1)</span>.</p><span class=\"fl-display\">4\\pi r\\psi (\\mathbf r,t)\\to S(t)\\quad\\text{as }r\\to0</span><p>A regular finite field would instead have <span class=\"fl-inline\">r\\psi\\to0</span>. The singular coefficient identifies a point source even though the equation is homogeneous everywhere off that point.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "C": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>The exterior calculation excludes the point where <span class=\"fl-inline\">\\psi</span> diverges. A distributional source can be supported at that point.</p>",
+   "B": "<p>As <span class=\"fl-inline\">r</span> shrinks the numerator approaches a nonzero number, so the inverse-radius singularity remains.</p>",
+   "C": "<p>A pulse front travels outward. Its propagation through empty space does not move the source from the origin.</p>"
   }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 17,
-  "why": "<p>An exterior homogeneous solution can still encode an interior source through singular behavior and flux. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">4\\pi r\\psi (\\mathbf r,t)\\to S(t)\\quad\\text{as }r\\to0</span><p>The outgoing spherical form solves the homogeneous equation only for positive radius; its singular origin carries the point source.</p>",
+  "why": "<p>In a small sphere the singular part of the potential is fixed by</p><span class=\"fl-display\">4\\pi r\\psi (\\mathbf r,t)\\to S(t)\\quad\\text{as }r\\to0</span><p>For smooth <span class=\"fl-inline\">S</span>, the radial derivative starts with <span class=\"fl-inline\">-S(t)/(4\\pi r^2)</span>. Multiply by the outward area <span class=\"fl-inline\">4\\pi r^2</span> to get <span class=\"fl-inline\">-S(t)</span> in the limit. The integrated second time derivative of <span class=\"fl-inline\">\\psi</span> is of order <span class=\"fl-inline\">r^2</span> and vanishes there.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>The shrinking area cancels the inverse-square gradient. The contribution has a finite limit.</p>",
+   "B": "<p>The outward derivative of <span class=\"fl-inline\">1/r</span> is negative. A positive sign would apply to the flux of <span class=\"fl-inline\">-\\nabla\\psi</span>.</p>",
+   "D": "<p>The <span class=\"fl-inline\">4\\pi</span> from sphere area cancels the normalization already in <span class=\"fl-inline\">\\psi</span>.</p>"
   }
  },
  "MCQ-17": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Partition the source into small volume elements. Linearity makes the field of the sum equal the sum of their fields, but each element has a different distance to the observer and therefore a different emission time. The continuum limit is the retarded source integral. The observation event receives a coherent history-weighted sum over the entire source, not a snapshot taken at one universal earlier time. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\psi (1,t)=\\int\\frac{s(2,t-r_{12}/c)}{4\\pi r_{12}}\\,dV_2</span><p>For a source much smaller than its distance, expand distances and delays and identify when a common far-zone delay is justified.</p>",
+  "why": "<p>Consider the source in a volume element <span class=\"fl-inline\">dV_2</span> as a small emitter. Its strength is <span class=\"fl-inline\">s(2,t_r)dV_2</span> and it propagates over the distance <span class=\"fl-inline\">r_{12}</span> to observation point 1. Adding these responses gives</p><span class=\"fl-display\">\\psi (1,t)=\\int\\frac{s(2,t-r_{12}/c)}{4\\pi r_{12}}\\,dV_2</span><p>The observer fixes one reception time, but travel times depend on source position. Two contributions can arrive together after leaving at different times.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>A common delay discards internal phase differences and generally also misses the varying geometric factor.</p>",
+   "C": "<p>The positive sign samples the future source. A retarded contribution must originate earlier than reception.</p>",
+   "D": "<p>The wave equation is linear in amplitudes. An intensity sum would remove interference and yield different dimensions.</p>"
   }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The observation event receives a coherent history-weighted sum over the entire source, not a snapshot taken at one universal earlier time. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\psi (1,t)=\\int\\frac{s(2,t-r_{12}/c)}{4\\pi r_{12}}\\,dV_2</span><p>Integrate each source element divided by its distance and evaluated at its own retarded time.</p>",
+  "why": "<p>For an observer at <span class=\"fl-inline\">R\\mathbf n</span> and a source element at <span class=\"fl-inline\">\\mathbf y</span>, the distance is <span class=\"fl-inline\">r_{12}\\simeq R-\\mathbf n\\cdot\\mathbf y</span>. Apply this expansion to</p><span class=\"fl-display\">\\psi (1,t)=\\int\\frac{s(2,t-r_{12}/c)}{4\\pi r_{12}}\\,dV_2</span><p>The fractional error in the geometric denominator is of order <span class=\"fl-inline\">a/R</span>. The phase variation of a harmonic source can still reach order <span class=\"fl-inline\">\\omega a/c</span>. A common delay needs this second quantity to be small too, unless special geometry suppresses the projected path differences.</p>",
   "other": {
-   "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "B": "<p>Even far away, path differences of many wavelengths can produce a strongly directional interference pattern.</p>",
+   "C": "<p>Slow variation makes the delays less important but cannot make the distances equal for a detector close to the source.</p>",
+   "D": "<p>A detector many reduced wavelengths away can still be close to one edge of an extended source. Both size ratios matter.</p>"
   }
  },
  "MCQ-19": {
