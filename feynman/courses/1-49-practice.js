@@ -716,25 +716,29 @@ Feynman.add('1-49', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Generalized eigenvalue problem",
-   "prompt": "<p>A finite conservative system obeys <span class=\"fl-inline\">\\mathbf M\\ddot{\\mathbf x}+\\mathbf K\\mathbf x=\\mathbf0</span>, with symmetric positive mass matrix.</p><p><b>(a) (3 points)</b> Derive the generalized eigenvalue equation.</p><p><b>(b) (3 points)</b> State the determinant condition.</p><p><b>(c) (3 points)</b> Explain mode count for <i>N</i> degrees of freedom.</p><p><b>(d) (3 points)</b> Interpret a zero or negative eigenvalue.</p>"
+   "prompt": "<p>A finite conservative system with <span class=\"fl-inline\">N</span> independent coordinates obeys <span class=\"fl-inline\">M\\ddot{\\mathbf x}+K\\mathbf x=0</span>. Both matrices are real symmetric, and <span class=\"fl-inline\">M</span> is positive definite.</p><p><b>(a) (3 points)</b> Derive the generalized eigenvalue equation.</p><p><b>(b) (3 points)</b> State the determinant condition.</p><p><b>(c) (3 points)</b> Explain mode count for <i>N</i> degrees of freedom.</p><p><b>(d) (3 points)</b> Interpret a zero or negative eigenvalue.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Mode orthogonality and projection",
-   "prompt": "<p>Two modes satisfy <b><i>K</i></b> <b><i>a</i></b><i><sub>r</sub>=ω<sub>r</sub><sup>2</sup></i> <b><i>M</i></b> <b><i>a</i></b><i><sub>r</sub></i> with symmetric <b><i>K</i></b> <i>,</i> <b><i>M</i></b>.</p><p><b>(a) (3 points)</b> Derive mass orthogonality for distinct frequencies.</p><p><b>(b) (3 points)</b> Explain normalization freedom.</p><p><b>(c) (3 points)</b> Project <b><i>x</i></b><i><sub>0</sub></i> onto mass-normalized modes.</p><p><b>(d) (3 points)</b> Explain what changes for degeneracy.</p>"
+   "prompt": "<p>For real symmetric <span class=\"fl-inline\">K,M</span> with <span class=\"fl-inline\">M</span> positive definite, two real modes satisfy <span class=\"fl-inline\">K\\mathbf a_j=\\omega_j^2M\\mathbf a_j</span> for <span class=\"fl-inline\">j=r,s</span>. Assume the system has a complete set of such modes.</p><p><b>(a) (3 points)</b> Derive mass orthogonality for distinct frequencies.</p><p><b>(b) (3 points)</b> Explain normalization freedom.</p><p><b>(c) (3 points)</b> Project <b><i>x</i></b><i><sub>0</sub></i> onto mass-normalized modes.</p><p><b>(d) (3 points)</b> Explain what changes for degeneracy.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Forced-mode experiment",
-   "prompt": "<p>Design a safe experiment to measure the first four modes of a string and test both frequency scaling and spatial mode shapes.</p><p><b>(a) (3 points)</b> Specify apparatus, controls, and independent variables.</p><p><b>(b) (3 points)</b> Describe how to measure frequencies and node positions.</p><p><b>(c) (3 points)</b> Give two quantitative scaling tests.</p><p><b>(d) (3 points)</b> Identify uncertainties and signs of model breakdown.</p>"
+   "prompt": "<p>Design a safe experiment to measure the first four modes of a string and test both frequency scaling and spatial mode shapes.</p><p><b>(a) (3 points)</b> Specify apparatus, controls, and independent variables.</p><p><b>(b) (3 points)</b> Describe how to measure frequencies and node positions.</p><p><b>(c) (3 points)</b> Give two quantitative scaling tests.</p><p><b>(d) (3 points)</b> Identify uncertainties and signs of model breakdown.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Quantum mode connection",
-   "prompt": "<p>A quantum state is <i>ψ=c<sub>1</sub>φ<sub>1</sub></i><span class=\"fl-inline\">e^{-iE_1 t/\\hbar}</span><i>+c<sub>2</sub>φ<sub>2</sub></i><span class=\"fl-inline\">e^{-iE_2 t/\\hbar}</span>.</p><p><b>(a) (3 points)</b> Identify the modal analogy.</p><p><b>(b) (3 points)</b> Find the relative angular phase rate.</p><p><b>(c) (3 points)</b> State what happens if only one coefficient is nonzero.</p><p><b>(d) (3 points)</b> Give one important limit of the classical analogy.</p>"
+   "prompt": "<p>A time-independent Hamiltonian has energy eigenfunctions <span class=\"fl-inline\">\\phi_1,\\phi_2</span>. A state is <span class=\"fl-inline\">\\psi=c_1\\phi_1e^{-iE_1t/\\hbar}+c_2\\phi_2e^{-iE_2t/\\hbar}</span>.</p><p><b>(a) (3 points)</b> Identify the modal analogy.</p><p><b>(b) (3 points)</b> Find the relative angular phase rate.</p><p><b>(c) (3 points)</b> State what happens if only one coefficient is nonzero.</p><p><b>(d) (3 points)</b> Give one important limit of the classical analogy.</p>",
+   "section": "5"
   },
   {
    "id": "Extension",
