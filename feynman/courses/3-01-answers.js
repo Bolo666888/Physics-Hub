@@ -122,32 +122,62 @@ Feynman.add('3-01', 'answers', {
  "MCQ-13": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The relative phasor angle <i>δ=θ<sub>2</sub>-θ<sub>1</sub></i> sets the local intensity, while the magnitude ratio fixes the maximum visibility <i>2a<sub>1</sub>a<sub>2</sub>/(a<sub>1</sub><sup>2</sup>+a<sub>2</sub><sup>2</sup>)</i>. A common rotation of both phasors is unobservable; their separation controls the cross term and their balance controls how completely it can cancel. In this item, that rule applies to The interference of electron waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>For equal amplitudes the predicted minima can reach zero and <i>V=1</i>. If either amplitude vanishes, <i>V=0</i> and the formula becomes a one-path probability. Increasing momentum shortens <i>λ</i> and therefore reduces fringe spacing at fixed geometry.</p>"
+  "why": "<p>At fixed nonzero magnitudes <span class=\"fl-inline\">a_1,a_2</span>, varying the relative angle changes the count density between <span class=\"fl-inline\">(a_1-a_2)^2</span> and <span class=\"fl-inline\">(a_1+a_2)^2</span>. Their difference divided by their sum gives the ideal visibility,</p><span class=\"fl-display\">\\mathcal V=\\frac{2a_1a_2}{a_1^2+a_2^2}.</span><p>The ratio of the magnitudes sets this contrast. Sweeping the relative phase selects a point between the extremes.</p>",
+  "other": {
+   "A": "<p>Rotating the two phasors together preserves the length of their sum.</p>",
+   "B": "<p>A maximum requires alignment of the phasors, which depends on their relative angle.</p>",
+   "D": "<p>The magnitude sum sets the largest possible resultant, leaving the minimum unspecified.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Multiply the total amplitude by its complex conjugate. The self-products give the one-path probabilities; the mixed products form <i>2a<sub>1</sub>a<sub>2</sub>cosδ</i>. For slit separation <i>d</i>, screen distance <i>L</i>, and small transverse coordinate <i>x</i>, the far-field path difference is approximately <i>dx/L</i>. Adjacent maxima differ in phase by <i>2π</i>, so the fringe spacing is <i>Δ x≈λ L/d</i>. Unequal amplitudes prevent complete cancellation and give visibility <i>V=2a<sub>1</sub>a<sub>2</sub>/(a<sub>1</sub><sup>2</sup>+a<sub>2</sub><sup>2</sup>)</i>. In this item, that rule applies to The interference of electron waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>For equal amplitudes the predicted minima can reach zero and <i>V=1</i>. If either amplitude vanishes, <i>V=0</i> and the formula becomes a one-path probability. Increasing momentum shortens <i>λ</i> and therefore reduces fringe spacing at fixed geometry.</p>"
+  "why": "<p>Factor out the common phase <span class=\"fl-inline\">e^{i\\theta_1}</span>. Its absolute square is one, leaving <span class=\"fl-inline\">|a_1+a_2e^{i\\delta}|^2</span> with <span class=\"fl-inline\">\\delta=\\theta_2-\\theta_1</span>. Expanding gives</p><span class=\"fl-display\">P=a_1^2+a_2^2+2a_1a_2\\cos\\delta.</span><p>For equal magnitudes opposite phases give zero and aligned phases give four times the one-path value.</p>",
+  "other": {
+   "B": "<p>A common phase shift would change the phase sum and make the result depend on an arbitrary choice of reference.</p>",
+   "C": "<p>At zero relative angle the paths reinforce maximally. A sine term would be zero there.</p>",
+   "D": "<p>Both conjugate cross products contribute. Omitting the factor of two prevents complete cancellation for equal opposite phasors.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Multiply the total amplitude by its complex conjugate. The self-products give the one-path probabilities; the mixed products form <i>2a<sub>1</sub>a<sub>2</sub>cosδ</i>. For slit separation <i>d</i>, screen distance <i>L</i>, and small transverse coordinate <i>x</i>, the far-field path difference is approximately <i>dx/L</i>. Adjacent maxima differ in phase by <i>2π</i>, so the fringe spacing is <i>Δ x≈λ L/d</i>. Unequal amplitudes prevent complete cancellation and give visibility <i>V=2a<sub>1</sub>a<sub>2</sub>/(a<sub>1</sub><sup>2</sup>+a<sub>2</sub><sup>2</sup>)</i>. In this item, that rule applies to The interference of electron waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>For equal amplitudes the predicted minima can reach zero and <i>V=1</i>. If either amplitude vanishes, <i>V=0</i> and the formula becomes a one-path probability. Increasing momentum shortens <i>λ</i> and therefore reduces fringe spacing at fixed geometry.</p>"
+  "why": "<p>Multiplication by the conjugate gives the cross term <span class=\"fl-inline\">\\phi_1^*\\phi_2+\\phi_2^*\\phi_1=2a_1a_2\\cos\\delta</span>. For a magnitude ratio <span class=\"fl-inline\">2:1</span>, the maximum and minimum densities are proportional to <span class=\"fl-inline\">9</span> and <span class=\"fl-inline\">1</span>. The visibility is <span class=\"fl-inline\">(9-1)/(9+1)=0.8</span>.</p>",
+  "other": {
+   "B": "<p>This gives the background density without the cross term.</p>",
+   "C": "<p>The ratio contains relative phase but gives no total detector density and is undefined if the second path is closed.</p>",
+   "D": "<p>A common phase rotation can change the real part. Probability is invariant under that rotation.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Tracing over orthogonal photon records removes the off-diagonal electron coherence before any observer reads the record. In this item, that rule applies to Watching the electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Identical record states give full coherence; orthogonal record states give an incoherent sum. Intermediate overlap gives reduced visibility bounded by the available path distinguishability. Summing probabilities over all screen positions remains normalized because the joint evolution preserves norm.</p>"
+  "why": "<p>The interference term in the electron distribution is proportional to the overlap between the two outgoing photon states. Orthogonality makes that overlap zero. For the unsorted electron counts,</p><span class=\"fl-display\">P(x)=|\\phi_1(x)|^2+|\\phi_2(x)|^2.</span><p>Correlations with the photon remain in the joint state, even when the electron histogram alone shows no fringes.</p>",
+  "other": {
+   "A": "<p>Full interference would require indistinguishable photon records for the two routes up to a phase.</p>",
+   "B": "<p>A sign reversal could follow a relative phase of <span class=\"fl-inline\">\\pi</span>. Orthogonal records suppress the term instead.</p>",
+   "C": "<p>The photon state labels which path an electron took. It is not an extra route to the electron detector.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Square the norm of the joint state at screen position <i>x</i>. The cross term contains the overlap of the two detector records. When <i>|D<sub>1</sub></i>⟩<i>=|D<sub>2</sub></i>⟩, the apparatus contains no path information and the original interference survives. When ⟨ <i>D<sub>1</sub>|D<sub>2</sub></i>⟩<i>=0</i>, the records are perfectly distinguishable and the cross term vanishes. Scattering light is one physical way to create such records: spatial resolution requires photon momentum, and the outgoing photon states become path-correlated. The loss of fringes is therefore an interaction and correlation effect, not a mystical consequence of human eyesight. In this item, that rule applies to Watching the electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Identical record states give full coherence; orthogonal record states give an incoherent sum. Intermediate overlap gives reduced visibility bounded by the available path distinguishability. Summing probabilities over all screen positions remains normalized because the joint evolution preserves norm.</p>"
+  "why": "<p>At a fixed electron position, the remaining record state is <span class=\"fl-inline\">\\phi_1|D_1\\rangle+\\phi_2|D_2\\rangle</span>. Its norm squared gives the electron density. With <span class=\"fl-inline\">S=|\\phi_1|^2+|\\phi_2|^2</span> and <span class=\"fl-inline\">s=\\langle D_1|D_2\\rangle</span> this becomes</p><span class=\"fl-display\">P(x)=S+2\\operatorname{Re}(\\phi_1^*\\phi_2s).</span><p>The magnitude of <span class=\"fl-inline\">s</span> reduces the fringe contrast, while its phase can shift the fringes.</p>",
+  "other": {
+   "A": "<p>With orthogonal records this would remove all hits. Only the interference term disappears.</p>",
+   "C": "<p>The mixed terms are linear in the complex overlap and can be negative. Taking magnitudes loses their phase.</p>",
+   "D": "<p>This is the special case <span class=\"fl-inline\">s=1</span> and overlooks distinguishable records.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Square the norm of the joint state at screen position <i>x</i>. The cross term contains the overlap of the two detector records. When <i>|D<sub>1</sub></i>⟩<i>=|D<sub>2</sub></i>⟩, the apparatus contains no path information and the original interference survives. When ⟨ <i>D<sub>1</sub>|D<sub>2</sub></i>⟩<i>=0</i>, the records are perfectly distinguishable and the cross term vanishes. Scattering light is one physical way to create such records: spatial resolution requires photon momentum, and the outgoing photon states become path-correlated. The loss of fringes is therefore an interaction and correlation effect, not a mystical consequence of human eyesight. In this item, that rule applies to Watching the electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Identical record states give full coherence; orthogonal record states give an incoherent sum. Intermediate overlap gives reduced visibility bounded by the available path distinguishability. Summing probabilities over all screen positions remains normalized because the joint evolution preserves norm.</p>"
+  "why": "<p>Sum over all possible record outcomes. In an orthonormal record basis <span class=\"fl-inline\">|r\\rangle</span> the two-route cross term contains</p><span class=\"fl-display\">\\sum_r\\langle D_1|r\\rangle\\langle r|D_2\\rangle=\\langle D_1|D_2\\rangle=0.</span><p>Leaving the display unread performs this unsorted sum. Selecting a subset of records would define a different measurement.</p>",
+  "other": {
+   "B": "<p>Reading a display does not set the overlap. The physical interaction has already produced the two orthogonal states.</p>",
+   "C": "<p>The squared norm already yields a probability. Squaring probabilities again gives a different prediction.</p>",
+   "D": "<p>Removing the coupling changes the experiment. Ignoring a record after it is formed leaves the coupling in place.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "C",

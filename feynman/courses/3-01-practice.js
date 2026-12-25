@@ -147,68 +147,74 @@ Feynman.add('3-01', 'practice', {
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>Two electron-path phasors have fixed magnitudes but their angular separation changes across a screen. Which quantity controls the local fringe contrast?</p>",
+   "prompt": "<p>Two coherent electron-path phasors have fixed magnitudes as their phase separation varies. What sets the local count density and the ideal fringe visibility?</p>",
    "choices": [
-    "The common absolute phase of both paths fixes the bright and dark locations even when their relative angle is unchanged.",
-    "Only the sum of the one-path probabilities controls contrast, so changing the phasor angle cannot alter a screen count, within the approximation named in the question.",
-    "The relative phasor angle <i>δ=θ<sub>2</sub>-θ<sub>1</sub></i> sets the local intensity, while the magnitude ratio fixes the maximum visibility <i>2a<sub>1</sub>a<sub>2</sub>/(a<sub>1</sub> <sup>2</sup>+a<sub>2</sub> <sup>2</sup>)</i>.",
-    "The electron arrival rate alone fixes normalized visibility; lowering flux necessarily erases the fringes even with stable relative phase, for the complete recorded event in this run."
-   ]
+    "The common phase fixes both.",
+    "The magnitude ratio fixes the location of every maximum without phase information.",
+    "Relative phase selects the local density, and the magnitude ratio sets visibility.",
+    "The sum of the magnitudes alone fixes both."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>Path amplitudes are <i>a<sub>1</sub></i><span class=\"fl-inline\">e^{i\\theta_1}</span> and <i>a<sub>2</sub></i><span class=\"fl-inline\">e^{i\\theta_2}</span>. Which formula retains the observable relative phase while discarding a common phase?</p>",
+   "prompt": "<p>Two indistinguishable paths have amplitudes <span class=\"fl-inline\">a_1e^{i\\theta_1}</span> and <span class=\"fl-inline\">a_2e^{i\\theta_2}</span> with nonnegative <span class=\"fl-inline\">a_j</span>. Put <span class=\"fl-inline\">\\delta=\\theta_2-\\theta_1</span> and <span class=\"fl-inline\">S=a_1^2+a_2^2</span>. Which expression gives the count density?</p>",
    "choices": [
-    "<i>P=|a<sub>1</sub></i><span class=\"fl-inline\">e^{i\\theta_1}</span><i>+a<sub>2</sub></i><span class=\"fl-inline\">e^{i\\theta_2}</span><i>|<sup>2</sup>=a<sub>1</sub><sup>2</sup>+a<sub>2</sub><sup>2</sup>+2a<sub>1</sub>a<sub>2</sub>cosδ, δ=θ<sub>2</sub>-θ<sub>1</sub></i>",
-    "For The interference of electron waves, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
-    "Treat every relative phase in The interference of electron waves as one unobservable global phase and delete all cross terms from the prediction.",
-    "Replace the prepared The interference of electron waves state by simultaneous sharp classical values for every quantity, regardless of the apparatus."
-   ]
+    "<span class=\"fl-inline\">S+2a_1a_2\\cos\\delta</span>",
+    "<span class=\"fl-inline\">S+2a_1a_2\\cos(\\theta_1+\\theta_2)</span>",
+    "<span class=\"fl-inline\">S+2a_1a_2\\sin\\delta</span>",
+    "<span class=\"fl-inline\">S+a_1a_2\\cos\\delta</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
    "page": 8,
-   "prompt": "<p>Starting from <i>φ<sub>1</sub>+φ<sub>2</sub></i>, which algebraic step produces the cosine cross term and the unequal-path visibility?</p>",
+   "prompt": "<p>Starting with <span class=\"fl-inline\">\\phi_1+\\phi_2</span>, what algebraic step exposes the cosine cross term needed to calculate unequal-path fringe visibility?</p>",
    "choices": [
-    "Multiply the total amplitude by its complex conjugate, within the approximation named in the question.",
-    "In The interference of electron waves, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Delete the complex conjugate in the The interference of electron waves absolute square so that no two phase signs can cancel.",
-    "Infer the unmeasured The interference of electron waves result from the outcome a different, incompatible apparatus would have recorded."
-   ]
+    "Multiply the sum by its complex conjugate.",
+    "Add the separate squared magnitudes.",
+    "Divide the first complex amplitude by the second.",
+    "Replace the sum by its real part and square that number."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
    "page": 9,
    "prompt": "<p>A photon becomes correlated with slit 1 or slit 2 and the two outgoing photon states are orthogonal. What happens to the unsorted electron interference term?</p>",
    "choices": [
-    "The Watching the electrons detector uncovers one pre-existing classical route, so changing the measurement leaves that route and every count unchanged, under the stated preparation and detector settings.",
-    "All alternatives in Watching the electrons are exclusive ordinary events, so their probabilities must be added before any relative phase is retained, for this experiment's declared coherent alternatives.",
-    "The interference term remains unchanged until someone consciously reads the outgoing photon record.",
-    "The photon-state overlap is zero, so the electron cross term vanishes and the unsorted electron probability becomes an incoherent path sum."
-   ]
+    "It retains its original value.",
+    "It reverses sign at every point.",
+    "It doubles because the photon supplies a second amplitude.",
+    "It vanishes, leaving the sum of the two route probabilities."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>The two electron routes correlate with record states <i>|D<sub>1</sub></i>⟩ and <i>|D<sub>2</sub></i>⟩. Which expression shows how partial record overlap controls the screen probability?</p>",
+   "prompt": "<p>Electron routes of amplitudes <span class=\"fl-inline\">\\phi_1,\\phi_2</span> leave normalized records with overlap <span class=\"fl-inline\">s=\\langle D_1|D_2\\rangle</span>. Set <span class=\"fl-inline\">S=|\\phi_1|^2+|\\phi_2|^2</span>. What is the unsorted screen density?</p>",
    "choices": [
-    "For Watching the electrons, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition, for this experiment's declared coherent alternatives.",
-    "<i>|Ψ</i>⟩<i>=φ<sub>1</sub>|x</i>⟩<i>|D<sub>1</sub></i>⟩<i>+φ<sub>2</sub>|x</i>⟩<i>|D<sub>2</sub></i>⟩<i>, P(x)=|φ<sub>1</sub>|<sup>2</sup>+|φ<sub>2</sub>|<sup>2</sup>+2Re(φ<sub>1</sub><sup>*</sup>φ<sub>2</sub></i>⟨ <i>D<sub>1</sub>|D<sub>2</sub></i>⟩<i>)</i>",
-    "Treat every relative phase in Watching the electrons as one unobservable global phase and delete all cross terms from the prediction, within the approximation named in the question.",
-    "Replace the prepared Watching the electrons state by simultaneous sharp classical values for every quantity, regardless of the apparatus, for the complete recorded event in this run."
-   ]
+    "<span class=\"fl-inline\">S|s|^2</span>",
+    "<span class=\"fl-inline\">S+2\\operatorname{Re}(\\phi_1^*\\phi_2s)</span>",
+    "<span class=\"fl-inline\">S+2|\\phi_1\\phi_2|\\,|s|^2</span>",
+    "<span class=\"fl-inline\">|\\phi_1+\\phi_2|^2</span> for every <span class=\"fl-inline\">s</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
    "page": 9,
    "prompt": "<p>The apparatus record is never read, but its two path states are orthogonal. Which norm calculation explains why ignoring the display does not restore fringes?</p>",
    "choices": [
-    "Square the norm of the joint state at screen position <i>x</i>, for this experiment's declared coherent alternatives.",
-    "In Watching the electrons, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Delete the complex conjugate in the Watching the electrons absolute square so that no two phase signs can cancel.",
-    "Infer the unmeasured Watching the electrons result from the outcome a different, incompatible apparatus would have recorded."
-   ]
+    "Take the squared norm of the joint amplitude at the chosen electron position.",
+    "Replace the record overlap by one because no observer looks.",
+    "Add the two record probabilities and then square that sum.",
+    "Remove the record system from the initial dynamics while keeping the original path amplitudes unchanged."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
