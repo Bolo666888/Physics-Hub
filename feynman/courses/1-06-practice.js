@@ -429,7 +429,8 @@ Feynman.add('1-06', 'practice', {
     "<i>1</i>",
     "<i>0</i>",
     "It equals the width of the measurement bin."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
@@ -440,7 +441,8 @@ Feynman.add('1-06', 'practice', {
     "meters",
     "square meters",
     "inverse meters"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
@@ -451,7 +453,8 @@ Feynman.add('1-06', 'practice', {
     "<i>∫<sub>-∞</sub><sup>∞</sup>p(x) dx=1</i>.",
     "<i>∫<sub>-∞</sub><sup>∞</sup>x p(x) dx=1</i>.",
     "<i>p(x)=1</i> at its maximum."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
@@ -462,7 +465,8 @@ Feynman.add('1-06', 'practice', {
     "<i>20</i>",
     "<i>2.10</i>",
     "<i>1.90</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
@@ -473,7 +477,8 @@ Feynman.add('1-06', 'practice', {
     "Its median and a mandatory finite cutoff.",
     "Its mean <i>μ</i> and standard deviation <i>σ</i>.",
     "Its minimum and maximum possible values."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
@@ -484,7 +489,8 @@ Feynman.add('1-06', 'practice', {
     "<i>68.27%</i>",
     "<i>50%</i>",
     "<i>99.99%</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
@@ -495,7 +501,8 @@ Feynman.add('1-06', 'practice', {
     "It does not change.",
     "<i>3</i>",
     "<i>9</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
@@ -506,7 +513,8 @@ Feynman.add('1-06', 'practice', {
     "Speed has two possible signs.",
     "Every molecule accelerates uniformly from rest.",
     "Kinetic energy is proportional to <i>v<sup>2</sup></i>, so high speeds receive greater probability without limit."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
@@ -517,7 +525,8 @@ Feynman.add('1-06', 'practice', {
     "<i>Np(v)Δ v</i>.",
     "<i>p(v)/(NΔ v)</i>.",
     "<i>Np(v)/Δ v</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",

@@ -352,7 +352,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 9,
-  "why": "<p>A single point has zero width and therefore zero area under an ordinary continuous density.</p>",
+  "why": "<p>Probability is the area under a density over a specified interval. An interval reduced to one point has zero width.</p><span class=\"fl-display\">P(X=x_0)=\\int_{x_0}^{x_0}p(x)\\,dx=0.</span><p>The density itself may be large at <span class=\"fl-inline\">x_0</span>. A real instrument collects events in a finite bin around that point.</p>",
   "other": {
    "A": "<p>Density is probability per unit <i>x</i>, not point probability.</p>",
    "B": "<p>The total sample space, not one point, has probability one.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-37": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Inverse meters times <i>dx</i> in meters gives dimensionless probability.</p>",
+  "why": "<p>The product of density and a narrow bin width estimates the probability of an observation in the bin. That product must be dimensionless.</p><span class=\"fl-display\">[p(x)]\\, [dx]=1</span><span class=\"fl-display\">[p(x)]=\\mathrm{m}^{-1}.</span><p>Changing length units rescales the numerical density to keep the same area over the physical bin.</p>",
   "other": {
    "A": "<p>A density's units depend on the variable's units.</p>",
    "B": "<p>Then <i>p(x)dx</i> would have units of square meters.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Total probability over all possible values must equal one.</p>",
+  "why": "<p>All possible values of <span class=\"fl-inline\">X</span> together form a certain event. Adding their probabilities means integrating the density over its full domain.</p><span class=\"fl-display\">\\int_{-\\infty}^{\\infty}p(x)\\,dx=1.</span><p>For example, a density equal to two on <span class=\"fl-inline\">[0,1/2]</span> and zero elsewhere has area one despite its peak height of two.</p>",
   "other": {
    "A": "<p>Density is not probability and can exceed one over a narrow range.</p>",
    "C": "<p>This integral is the mean, not normalization.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Probability is area: <i>(2 m<sup>−1</sup>)(0.10 m)=0.20</i>.</p>",
+  "why": "<p>The density is constant across the bin, so its area is exactly the area of a rectangle.</p><span class=\"fl-display\">P=(2\\,\\mathrm{m}^{-1})(0.10\\,\\mathrm{m})=0.20.</span><p>The length units cancel. About twenty of every hundred observations are expected in the given interval.</p>",
   "other": {
    "B": "<p>Dividing by width produces an inverse-square unit.</p>",
    "C": "<p>Adding height and width is dimensionally invalid.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 10,
-  "why": "<p><i>μ</i> sets center and <i>σ</i> sets scale.</p>",
+  "why": "<p>A standard normal variable <span class=\"fl-inline\">Z</span> has zero mean and unit standard deviation. Any ordinary one-dimensional Gaussian can be obtained by scaling and shifting it.</p><span class=\"fl-display\">X=\\mu+\\sigma Z,\\qquad \\sigma&gt;0.</span><p>The mean sets the center and the standard deviation sets the width. Normalization then fixes the peak height.</p>",
   "other": {
    "A": "<p>Those parameters define a binomial experiment.</p>",
    "B": "<p>The median equals the mean for a Gaussian, and no finite cutoff is required.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The Gaussian central area within two standard deviations is about <i>95.45%</i>.</p>",
+  "why": "<p>Standardize the variable by subtracting the mean and dividing by <span class=\"fl-inline\">\\sigma</span>. The interval becomes <span class=\"fl-inline\">[-2,2]</span>. Using the standard normal cumulative distribution <span class=\"fl-inline\">\\Phi</span> and symmetry,</p><span class=\"fl-display\">P(-2\\le Z\\le 2)=2\\Phi(2)-1</span><span class=\"fl-display\">\\simeq 2(0.97725)-1=0.95450.</span><p>The remaining <span class=\"fl-inline\">4.55\\%</span> is divided equally between the two tails.</p>",
   "other": {
    "B": "<p><i>68.27%</i> is the one-standard-deviation area.</p>",
    "C": "<p>The central half occupies a narrower interval than <i>±2σ</i>.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 10,
-  "why": "<p><i>x<sub>rms</sub>=√(2Dt)</i>, so multiplying <i>t</i> by <i>9</i> multiplies rms distance by <i>3</i>.</p>",
+  "why": "<p>The mean square displacement grows linearly with time. To compare rms displacements at fixed diffusion coefficient, take the square root before forming the ratio.</p><span class=\"fl-display\">\\frac{x_{\\rm rms}(9t)}{x_{\\rm rms}(t)}</span><span class=\"fl-display\">=\\sqrt{\\frac{2D(9t)}{2Dt}}=3.</span>",
   "other": {
    "A": "<p>It squares the already linear time factor again.</p>",
    "B": "<p>Diffusion spreads with time.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 10,
-  "why": "<p>A spherical shell in three-dimensional velocity space has area proportional to <i>v<sup>2</sup></i>.</p>",
+  "why": "<p>Velocities with speeds between <span class=\"fl-inline\">v</span> and <span class=\"fl-inline\">v+dv</span> fill a thin spherical shell. Its volume in velocity space is</p><span class=\"fl-display\">d^3v_{\\rm shell}=4\\pi v^2\\,dv.</span><p>Multiplying by the isotropic density per unit velocity-space volume gives the speed probability in that shell. The thermal exponential suppresses the large-speed tail.</p>",
   "other": {
    "B": "<p>Speed is nonnegative; one-dimensional velocity has two signs.</p>",
    "C": "<p>Equilibrium molecules continually change velocity and are not uniformly accelerated from rest.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Interval probability is <i>p(v)Δ v</i>; multiply by population for expected count.</p>",
+  "why": "<p>First integrate the normalized speed density over the bin. If its value changes little across that width, the area is approximately <span class=\"fl-inline\">p(v)\\Delta v</span>. Sum the individual probabilities over the molecules.</p><span class=\"fl-display\">E[N_{\\rm bin}]\\simeq Np(v)\\Delta v.</span><p>Doubling a sufficiently narrow bin width approximately doubles its expected population.</p>",
   "other": {
    "A": "<p>It diverges where density is small and has no expectation basis.</p>",
    "C": "<p>More molecules should increase, not decrease, the count.</p>",
