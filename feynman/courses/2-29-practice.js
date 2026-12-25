@@ -604,31 +604,36 @@ Feynman.add('2-29', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Uniform magnetic circle",
-   "prompt": "<p>A particle enters a uniform magnetic field perpendicular to <b><i>B</i></b>.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A particle of mass <span class=\"fl-inline\">m</span> and nonzero charge <span class=\"fl-inline\">q</span> enters a uniform magnetic field at right angles to it. Ignore other forces and radiation.</p><p><b>(a) (3 points)</b> Use the work done by the field to identify what stays constant.</p><p><b>(b) (3 points)</b> Derive the orbit radius without assuming a low speed.</p><p><b>(c) (3 points)</b> Determine the initial turn for a positive charge moving along <span class=\"fl-inline\">+x</span> with the field along <span class=\"fl-inline\">+z</span>.</p><p><b>(d) (3 points)</b> Double the momentum or reverse the charge. What changes?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Helical trajectory",
-   "prompt": "<p>A particle has both parallel and perpendicular velocity components in uniform <i>B</i>.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A charged particle in a uniform magnetic field has nonzero velocity components parallel and perpendicular to the field.</p><p><b>(a) (3 points)</b> Identify the conserved quantities.</p><p><b>(b) (3 points)</b> Derive the angular frequency of its transverse motion.</p><p><b>(c) (3 points)</b> Give the radius and axial advance per turn.</p><p><b>(d) (3 points)</b> Add a uniform electric field along the magnetic field. How does the pitch change?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Relativistic electric acceleration",
-   "prompt": "<p>A charge begins at rest in a constant electric field.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A particle of mass <span class=\"fl-inline\">m</span> and charge <span class=\"fl-inline\">q</span> starts at rest in a constant uniform electric field <span class=\"fl-inline\">E</span> along <span class=\"fl-inline\">x</span>. Ignore radiation.</p><p><b>(a) (3 points)</b> Write and integrate the exact momentum equation.</p><p><b>(b) (3 points)</b> Use relativistic energy to obtain velocity.</p><p><b>(c) (3 points)</b> Find the late-time behavior of the speed and acceleration.</p><p><b>(d) (3 points)</b> Recover the early-time approximation.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Semicircle momentum analyzer",
-   "prompt": "<p>A detector records the exit coordinate after a <i>180<sup>°</sup></i> orbit.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>In a semicircular momentum analyzer, a particle enters a uniform field normally at a straight edge and returns to the same edge after <span class=\"fl-inline\">180^\\circ</span>. Let <span class=\"fl-inline\">x</span> be the magnitude of its displacement along the edge.</p><p><b>(a) (3 points)</b> Relate <span class=\"fl-inline\">x</span> to the orbit radius.</p><p><b>(b) (3 points)</b> Derive the momentum calibration.</p><p><b>(c) (3 points)</b> Take <span class=\"fl-inline\">|q|=1.60\\times10^{-19}\\,\\mathrm C</span>, <span class=\"fl-inline\">B=0.50\\,\\mathrm T</span> and <span class=\"fl-inline\">x=0.40\\,\\mathrm m</span>. Compute the momentum and explain how to tell the sign of charge.</p><p><b>(d) (3 points)</b> Estimate the fractional momentum width for <span class=\"fl-inline\">\\Delta x=1.0\\,\\mathrm{mm}</span> at fixed field.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Angular focusing geometry",
-   "prompt": "<p>Equal-momentum particles enter the same field edge at nearby angles.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A uniform field fills <span class=\"fl-inline\">y&gt;0</span>. Equal-momentum particles of the same charge enter at the origin with a small angle <span class=\"fl-inline\">\\alpha</span> to <span class=\"fl-inline\">+y</span>. At normal incidence they bend toward <span class=\"fl-inline\">+x</span>.</p><p><b>(a) (3 points)</b> Explain why all orbits have the same radius <span class=\"fl-inline\">R</span>.</p><p><b>(b) (3 points)</b> Locate the circle center and its second intersection with the edge <span class=\"fl-inline\">y=0</span>.</p><p><b>(c) (3 points)</b> Show that the leading displacement error is quadratic in <span class=\"fl-inline\">\\alpha</span>.</p><p><b>(d) (3 points)</b> Compare with the effect of a small momentum difference.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
