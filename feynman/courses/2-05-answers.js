@@ -82,12 +82,12 @@ Feynman.add('2-05', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The principal curvatures sum to zero, preventing them all from having the sign of a strict extremum.</p>"
+  "why": "<p>In a charge-free ball, the average potential on each concentric sphere equals the potential at its center. A strict minimum would place every point on a small sphere above that center value. A strict maximum would place them all below it. Either would change the average. This argument also covers points at which all second derivatives vanish.</p>"
  },
  "MCQ-18": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The stated claim substitutes 'Every charge-free point is a minimum.' for the valid conclusion 'A harmonic potential has no strict isolated maximum or minimum there..' the principal curvatures sum to zero, preventing them all from having the sign of a strict extremum.</p>"
+  "why": "<p>A uniform electric field is a counterexample. Its potential decreases steadily along the field, even though the region has no charge. More generally, a harmonic potential has the same value at a point as its average on any sufficiently small sphere centered there. This rules out a strict isolated minimum or maximum.</p>"
  },
  "MCQ-19": {
   "answer": "A",

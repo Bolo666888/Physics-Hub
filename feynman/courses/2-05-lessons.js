@@ -5,34 +5,40 @@ Feynman.add('2-05', 'lessons', [
   "page": 6,
   "groups": [
    {
-    "body": "<p>Understand why Gauss' source equation must be combined with zero curl and boundary data to determine an electrostatic field. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Understand why Gauss' source equation must be combined with zero curl and boundary data to determine an electrostatic field.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>Gauss' law identifies where field lines begin and end. The curl equation prevents static field lines from circulating with nonzero work. Boundaries encode electrodes, conductors, and behavior at infinity. All three are parts of one problem statement. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-06-17.webp\" alt=\"Conductor Equilibrium · Conductor · input · Equilibrium · relation · Equilibrium · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>Mobile charge rearranges until the conductor interior is field-free and the surface is equipotential.</figcaption></figure>",
+    "body": "<p>Gauss' law identifies where field lines begin and end. The curl equation prevents static field lines from circulating with nonzero work. Boundaries encode electrodes, conductors, and behavior at infinity. All three are parts of one problem statement.</p>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>The compact field equations are</p><span class=\"fl-display\">\\nabla \\cdot \\mathbf E=\\frac{\\rho }{\\epsilon_0 },\\quad \\nabla \\times\\mathbf E=\\mathbf 0</span><p>Equivalently, <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> and ∇ <i><sup>2</sup>φ=-ρ/ε<sub>0</sub></i>, supplemented by physical boundary conditions.</p><p>Divergence alone cannot distinguish fields that share the same sources but differ by a divergence-free addition. The zero-curl condition eliminates circulating electrostatic additions, while specified potentials or normal fields on boundaries select the physical solution. A uniqueness theorem formalizes this logic. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>The compact field equations are</p><span class=\"fl-display\">\\nabla \\cdot \\mathbf E=\\frac{\\rho }{\\epsilon_0 },\\quad \\nabla \\times\\mathbf E=\\mathbf 0</span><p>Equivalently, <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> and ∇ <i><sup>2</sup>φ=-ρ/ε<sub>0</sub></i>, supplemented by physical boundary conditions.</p><p>Divergence alone cannot distinguish fields that share the same sources but differ by a divergence-free addition. The zero-curl condition eliminates circulating electrostatic additions, while specified potentials or normal fields on boundaries select the physical solution. A uniqueness theorem formalizes this logic.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>This viewpoint explains why a Gaussian surface is powerful in high symmetry but insufficient for a lopsided charge distribution. The integral flux may be known while the field varies around the surface in an undetermined way. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>This viewpoint explains why a Gaussian surface is powerful in high symmetry but insufficient for a lopsided charge distribution. The integral flux may be known while the field varies around the surface in an undetermined way.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Saying 'Gauss' law gives the field' without demonstrating symmetry, zero curl, and the needed boundary behavior. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Saying 'Gauss' law gives the field' without demonstrating symmetry, zero curl, and the needed boundary behavior.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Compare a point charge alone with the same point charge plus an externally imposed uniform field. Explain why the two configurations have identical divergence away from boundaries but different physical fields.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. Both fields have the same local source divergence because the uniform addition has zero divergence. The uniform field also has zero curl, so a boundary condition-such as the field approaching zero at infinity-is needed to exclude it for the isolated-charge problem. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> Compare a point charge alone with the same point charge plus an externally imposed uniform field. Explain why the two configurations have identical divergence away from boundaries but different physical fields.</p><p><b>Solution.</b> A constant field <span class=\"fl-inline\">\\mathbf E_0</span> has zero divergence and curl. Adding it to the Coulomb field leaves both local equations intact and leaves the flux through every closed surface unchanged. To see the physical difference, compare the potentials.</p><span class=\"fl-display\">\\phi_1=\\frac{q}{4\\pi\\epsilon_0r},\\qquad \\phi_2=\\phi_1-\\mathbf E_0\\cdot\\mathbf r.</span><p>The extra term changes the force on a probe everywhere. Only the first field tends to zero at infinity. The other can model a region between large external electrodes. Boundary data specify which experiment is being described.</p>",
     "heading": "Worked Example 1 - Electrostatics is Gauss' law plus ...",
     "kind": "example"
+   },
+   {
+    "body": "<p>In a charge-free rectangular box two proposed potentials are <span class=\"fl-inline\">\\phi_1=0</span> and <span class=\"fl-inline\">\\phi_2=Ax</span>, with nonzero constant <span class=\"fl-inline\">A</span>. Do either the divergence or curl equations reject the second solution? What if all six walls are grounded?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Both potentials are harmonic and generate curl-free fields. The second corresponds to a uniform field <span class=\"fl-inline\">-A\\hat{\\mathbf x}</span>. Grounding requires zero potential at every point of every wall. The function <span class=\"fl-inline\">Ax</span> fails there, and uniqueness selects the zero solution. The local equations alone leave room for a field produced by sources outside the box.</p>"
    }
   ]
  },
@@ -42,34 +48,40 @@ Feynman.add('2-05', 'lessons', [
   "page": 9,
   "groups": [
    {
-    "body": "<p>Distinguish mechanical equilibrium of a charge from electrostatic field conditions and analyze stability using potential energy. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Distinguish mechanical equilibrium of a charge from electrostatic field conditions and analyze stability using potential energy.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>A zero field is analogous to a level tangent on an energy landscape. It can be a minimum, maximum, or saddle. Forces from gravity, springs, constraints, or material stresses may shift the equilibrium without changing the electric field law. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p>",
+    "body": "<p>A zero field is analogous to a level tangent on an energy landscape. It can be a minimum, maximum, or saddle. Forces from gravity, springs, constraints, or material stresses may shift the equilibrium without changing the electric field law.</p>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>For a particle of charge <i>q</i>, equilibrium requires</p><span class=\"fl-display\">\\mathbf F=q\\mathbf E+\\mathbf F_{\\mathrm{other}}=\\mathbf 0</span><p>If only electrostatic force acts and <i>q≠0</i>, then <b><i>E</i></b> <i>=</i> <b><i>0</i></b> at equilibrium. Stability requires a local minimum of total potential energy, not merely zero first derivative.</p><p>Expand a one-dimensional potential energy near an equilibrium point: <i>U(x)=U<sub>0</sub>+½ U''(x<sub>0</sub>)(x-x<sub>0</sub>)<sup>2</sup>+..</i> Positive curvature gives restoring force; negative curvature gives instability. In three dimensions, all independent curvatures must support a minimum for stable confinement. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>For a particle of charge <i>q</i>, equilibrium requires</p><span class=\"fl-display\">\\mathbf F=q\\mathbf E+\\mathbf F_{\\mathrm{other}}=\\mathbf 0</span><p>If only electrostatic force acts and <i>q≠0</i>, then <b><i>E</i></b> <i>=</i> <b><i>0</i></b> at equilibrium. Stability requires a local minimum of total potential energy, not merely zero first derivative.</p><p>Expand a one-dimensional potential energy near an equilibrium point: <i>U(x)=U<sub>0</sub>+½ U''(x<sub>0</sub>)(x-x<sub>0</sub>)<sup>2</sup>+..</i> Positive curvature gives restoring force; negative curvature gives instability. In three dimensions, all independent curvatures must support a minimum for stable confinement.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Equilibrium analysis underlies levitation, traps, and charge motion near electrodes. Pure static electric fields cannot generally create a stable three-dimensional trap for a free point charge in a charge-free region; time dependence, magnetic fields, or other forces can change that conclusion. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Equilibrium analysis underlies levitation, traps, and charge motion near electrodes. Pure static electric fields cannot generally create a stable three-dimensional trap for a free point charge in a charge-free region; time dependence, magnetic fields, or other forces can change that conclusion.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Calling every point with <b><i>E</i></b> <i>=0</i> stable, or ignoring non-electrical forces in the force ledger. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Calling every point with <b><i>E</i></b> <i>=0</i> stable, or ignoring non-electrical forces in the force ledger.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Near <i>x=0</i>, a charged bead has total potential energy <i>U(x)=U<sub>0</sub>+ax<sup>2</sup>+bx<sup>4</sup></i>. Classify the equilibrium for <i>a&gt;0</i>, <i>a&lt;0</i>, and <i>a=0,b&gt;0</i>.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. At the origin the first derivative vanishes. For <i>a&gt;0</i>, positive quadratic curvature gives stable equilibrium. For <i>a&lt;0</i>, the origin is unstable. When <i>a=0,b&gt;0</i>, the quartic term still produces a flat but stable minimum. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> Near <i>x=0</i>, a charged bead has total potential energy <i>U(x)=U<sub>0</sub>+ax<sup>2</sup>+bx<sup>4</sup></i>. Classify the equilibrium for <i>a&gt;0</i>, <i>a&lt;0</i>, and <i>a=0,b&gt;0</i>.</p><p><b>Solution.</b> Differentiate the total energy to find the force, then displace the bead slightly to the right.</p><span class=\"fl-display\">F_x=-\\frac{dU}{dx}=-2ax-4bx^3.</span><p>For <span class=\"fl-inline\">a&gt;0</span> the linear term points back toward zero for either sign of a sufficiently small displacement. For <span class=\"fl-inline\">a&lt;0</span> it points away. If <span class=\"fl-inline\">a=0</span> and <span class=\"fl-inline\">b&gt;0</span>, the cubic force still points back on both sides. This last minimum has zero curvature at its center, so a test using only the second derivative would miss it.</p>",
     "heading": "Worked Example 2 - Equilibrium in an electrostatic field",
     "kind": "example"
+   },
+   {
+    "body": "<p>A bead has <span class=\"fl-inline\">U(x)=U_0+bx^4</span> with <span class=\"fl-inline\">b&gt;0</span>. You double its small initial displacement and release it. By what factor does the initial restoring force grow, and can one assign a nonzero amplitude-independent small-oscillation frequency from the local curvature?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The force is <span class=\"fl-inline\">-4bx^3</span>. Doubling the displacement multiplies the magnitude by eight. At the origin <span class=\"fl-inline\">U''=0</span>, so the linearized equation has no restoring term. Stability comes from the cubic force, and the oscillation period depends on amplitude.</p>"
    }
   ]
  },
@@ -79,34 +91,40 @@ Feynman.add('2-05', 'lessons', [
   "page": 11,
   "groups": [
    {
-    "body": "<p>Derive the central properties of ideal conductors in electrostatic equilibrium. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Derive the central properties of ideal conductors in electrostatic equilibrium.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>Excess charge resides on surfaces because mobile charge rearranges until the interior force vanishes. This is an equilibrium conclusion for an ideal conductor, not a statement that conductors never contain microscopic charges or currents during transients. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-12-10.webp\" alt=\"Line Charge Gaussian · closed surface + · outward normal fixes the sign of flux\"></button><figcaption>A coaxial cylinder converts line-charge symmetry into the inverse-distance field.</figcaption></figure>",
+    "body": "<p>Excess charge resides on surfaces because mobile charge rearranges until the interior force vanishes. This is an equilibrium conclusion for an ideal conductor, not a statement that conductors never contain microscopic charges or currents during transients.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-06-17.webp\" alt=\"Conductor Equilibrium · Conductor · input · Equilibrium · relation · Equilibrium · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>Mobile charge rearranges until the conductor interior is field-free and the surface is equipotential.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>Inside the conducting material,</p><span class=\"fl-display\">\\mathbf E=\\mathbf 0,\\quad \\phi =\\text{constant},\\quad \\rho _{\\mathrm{bulk}}=0</span><p>At a smooth surface in vacuum, <i>E <sub>⊥,out</sub>-E <sub>⊥,in</sub>=σ/ε<sub>0</sub></i> and the tangential electrostatic field is continuous, so <b><i>E</i></b><i><sub>out</sub>=(σ/ε<sub>0</sub>)</i> <b><i>n</i></b> <i>-hat</i>.</p><p>If an interior field persisted, mobile charges would accelerate and the state would not be static. Zero field makes every path inside have zero potential difference. A thin Gaussian pillbox then converts the normal jump into surface charge density. A tiny rectangular loop gives tangential continuity; with zero inside tangential field, the outside field must be normal. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>Inside the conducting material,</p><span class=\"fl-display\">\\mathbf E=\\mathbf 0,\\quad \\phi =\\text{constant},\\quad \\rho _{\\mathrm{bulk}}=0</span><p>At a smooth surface in vacuum, <i>E <sub>⊥,out</sub>-E <sub>⊥,in</sub>=σ/ε<sub>0</sub></i> and the tangential electrostatic field is continuous, so <b><i>E</i></b><i><sub>out</sub>=(σ/ε<sub>0</sub>)</i> <b><i>n</i></b> <i>-hat</i>.</p><p>If an interior field persisted, mobile charges would accelerate and the state would not be static. Zero field makes every path inside have zero potential difference. A thin Gaussian pillbox then converts the normal jump into surface charge density. A tiny rectangular loop gives tangential continuity; with zero inside tangential field, the outside field must be normal.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>These rules predict equipotential electrodes, electrostatic shielding, and large fields where surface charge concentrates. They are also boundary conditions for solving Laplace's equation in the surrounding vacuum. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>These rules predict equipotential electrodes, electrostatic shielding, and large fields where surface charge concentrates. They are also boundary conditions for solving Laplace's equation in the surrounding vacuum.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Using <i>E=0</i> everywhere including just outside, or claiming that constant potential must equal zero. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Using <i>E=0</i> everywhere including just outside, or claiming that constant potential must equal zero.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> A smooth conductor surface carries local density <i>σ&gt;0</i>. Use a pillbox and a small loop to determine the immediately exterior normal and tangential field components.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. The pillbox gives <i>E <sub>⊥,out</sub>=σ/ε<sub>0</sub></i> because the interior field is zero. Tangential continuity gives <i>E <sub>∥,out</sub>=0</i>. Thus the field is outward and normal. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> A smooth conductor surface carries local density <i>σ&gt;0</i>. Use a pillbox and a small loop to determine the immediately exterior normal and tangential field components.</p><p><b>Solution.</b> Place one face of a thin pillbox just outside the surface and the other inside. The inner field is zero and the side area shrinks with the height. If the face area is <span class=\"fl-inline\">A</span>, Gauss’s law leaves</p><span class=\"fl-display\">E_{\\perp,\\rm out}A=\\frac{\\sigma A}{\\epsilon_0}.</span><p>Next shrink a rectangular loop across the same surface. Only its long sides parallel to the surface can contribute. Zero circulation requires equal tangential fields on the two sides. The inner one vanishes, so the field just outside is purely normal, <span class=\"fl-inline\">\\mathbf E_{\\rm out}=(\\sigma/\\epsilon_0)\\hat{\\mathbf n}</span>.</p>",
     "heading": "Worked Example 3 - Equilibrium with conductors",
     "kind": "example"
+   },
+   {
+    "body": "<p>An isolated metal sphere has positive surface charge. A small amount of negative charge is added while the sphere remains net positive. Which quantities change after the system settles, the internal electric field, the surface potential relative to infinity, or both?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The field within the metal returns to zero at equilibrium. The surface remains equipotential, but its value drops. With no external sources a sphere of radius <span class=\"fl-inline\">R</span> obeys <span class=\"fl-inline\">\\phi=Q/(4\\pi\\epsilon_0R)</span>. Reducing the net charge reduces that value and the exterior normal field together.</p>"
    }
   ]
  },
@@ -116,34 +134,40 @@ Feynman.add('2-05', 'lessons', [
   "page": 14,
   "groups": [
    {
-    "body": "<p>Explain why classical electrostatic equilibrium cannot by itself account for stable atoms and identify the role of quantum physics. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Explain why classical electrostatic equilibrium cannot by itself account for stable atoms and identify the role of quantum physics.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>The failure is informative: electrostatic attraction is real, but a complete atomic model requires quantum states, wave behavior, and uncertainty. Stability arises from the spectrum and structure of quantum mechanics, not a hidden classical static balance. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-15-11.webp\" alt=\"Sheet Charge Field · + · direction is tangent; density represents magnitude\"></button><figcaption>One sheet produces equal fields on both sides; opposite sheets add between and cancel outside.</figcaption></figure>",
+    "body": "<p>The failure is informative: electrostatic attraction is real, but a complete atomic model requires quantum states, wave behavior, and uncertainty. Stability arises from the spectrum and structure of quantum mechanics, not a hidden classical static balance.</p>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>In a charge-free region, ∇ <i><sup>2</sup>φ=0</i>. At a hypothetical three-dimensional local minimum of <i>φ</i>, all principal second derivatives would be nonnegative and at least one positive, contradicting their zero sum. This is one form of the electrostatic no-stable-trap argument.</p><p>For a positive test charge, stable equilibrium would require a local minimum of <i>qφ</i>; for a negative charge it would require a local maximum of <i>φ</i>. Harmonic functions have no strict interior extrema. Moreover, a classical orbiting electron radiates when accelerated, so a classical planetary atom is not stable dynamically either. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
-    "heading": "Mathematical development",
+    "body": "<p>In a charge-free neighborhood, <span class=\"fl-inline\">\\nabla^2\\phi=0</span>. The three principal curvatures sum to zero. If one is positive, another must be negative, ruling out a minimum. What if all three vanish? A function such as <span class=\"fl-inline\">x^4</span> shows why zero second derivatives alone cannot settle the question.</p><p>Average the potential on a sphere of radius <span class=\"fl-inline\">r</span> about a proposed trap. Write that average as <span class=\"fl-inline\">\\bar\\phi(r)</span>. Increase the radius at fixed angular directions. The rate of change of each sample is the outward derivative <span class=\"fl-inline\">-E_r</span>, giving</p><span class=\"fl-display\">\\frac{d\\bar\\phi}{dr}=-\\frac{1}{4\\pi r^2}\\oint\\mathbf E\\cdot d\\mathbf a=0.</span><p>Gauss’s law gives the last equality for every sphere lying completely within the charge-free neighborhood. As <span class=\"fl-inline\">r</span> tends to zero the average approaches the center value. Thus every such sphere averages to the center value. A strict minimum would require all nearby values to be larger, and a strict maximum would require all of them to be smaller. Both contradict this result.</p><p>This rules out a purely electrostatic, three-dimensional restoring trap for either sign of a point test charge. A classical orbit also faces a different difficulty. The accelerating electron radiates and loses mechanical energy.</p>",
+    "heading": "Why a flat minimum needs a stronger test",
     "major": true
    },
    {
-    "body": "<p>Earnshaw-type reasoning helps identify when feedback, time-varying fields, diamagnetism, or quantum constraints are essential in traps and matter. It also teaches the danger of forcing a classical model beyond its scale of validity. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Earnshaw-type reasoning helps identify when feedback, time-varying fields, diamagnetism, or quantum constraints are essential in traps and matter. It also teaches the danger of forcing a classical model beyond its scale of validity.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Concluding that Coulomb's law is false because classical atoms are unstable, or invoking centrifugal force as a permanent classical cure despite radiation. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Concluding that Coulomb's law is false because classical atoms are unstable, or invoking centrifugal force as a permanent classical cure despite radiation.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Use Laplace's equation to explain why a charge-free electrostatic potential cannot have a strict isolated minimum, then state why that result does not rule out quantum bound states.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. At an interior minimum the curvature sum would be positive, but ∇ <i><sup>2</sup>φ=0</i>. Quantum bound states are not classical point charges at rest in a potential minimum; their stability follows from wave-state energy eigenvalues and uncertainty. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> Use Laplace's equation to explain why a charge-free electrostatic potential cannot have a strict isolated minimum, then state why that result does not rule out quantum bound states.</p><p><b>Solution.</b> Laplace’s equation gives the spherical-average property derived above. At a strict isolated minimum, any sufficiently small sphere would have a larger average potential than its center. This contradicts the property even when curvature vanishes.</p><p>A quantum electron occupies a spatial state. Confining that state to a size <span class=\"fl-inline\">a</span> gives a momentum scale <span class=\"fl-inline\">\\hbar/a</span>. For one proton the approximate energy balance is</p><span class=\"fl-display\">E(a)\\sim\\frac{\\hbar^2}{2ma^2}-\\frac{e^2}{4\\pi\\epsilon_0a}.</span><p>The confinement cost grows faster than the attractive energy as <span class=\"fl-inline\">a</span> shrinks. A finite-size ground state is consistent with this balance. The estimate explains the scale without treating the electron as a stationary classical point.</p>",
     "heading": "Worked Example 4 - Stability of atoms",
     "kind": "example"
+   },
+   {
+    "body": "<p>Near a proposed trap, <span class=\"fl-inline\">\\phi=A(x^2+y^2-2z^2)</span> with <span class=\"fl-inline\">A&gt;0</span>. A positive charge displaced slightly along <span class=\"fl-inline\">x</span> returns toward the origin. Why can it escape in three dimensions?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The curvatures are <span class=\"fl-inline\">2A,2A,-4A</span>, which sum to zero. Along <span class=\"fl-inline\">z</span> the field is <span class=\"fl-inline\">E_z=4Az</span>, pointing away from the origin for either displacement sign. The energy therefore rises in the transverse plane and falls along the axis. A stable-looking slice through a saddle can conceal an unstable direction.</p>"
    }
   ]
  },
@@ -153,34 +177,40 @@ Feynman.add('2-05', 'lessons', [
   "page": 17,
   "groups": [
    {
-    "body": "<p>Use cylindrical symmetry and a coaxial Gaussian surface to obtain the field of an ideal infinite line charge. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Use cylindrical symmetry and a coaxial Gaussian surface to obtain the field of an ideal infinite line charge.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>The field spreads across cylindrical area proportional to distance, so it falls as <i>1/s</i>, more slowly than a point field. An infinite line has no finite potential reference at infinity, so potential differences are the natural quantities. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p>",
+    "body": "<p>The field spreads across cylindrical area proportional to distance, so it falls as <i>1/s</i>, more slowly than a point field. An infinite line has no finite potential reference at infinity, so potential differences are the natural quantities.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-12-10.webp\" alt=\"Line Charge Gaussian · closed surface + · outward normal fixes the sign of flux\"></button><figcaption>A coaxial cylinder converts line-charge symmetry into the inverse-distance field.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>For uniform line density <i>λ</i>,</p><span class=\"fl-display\">\\mathbf E(s)=\\frac{\\lambda }{2\\pi\\epsilon_0 s}\\hat{\\mathbf s},\\quad \\phi (s_2)-\\phi (s_1)=-\\frac{\\lambda }{2\\pi\\epsilon_0 }\\ln\\frac{s_2}{s_1}</span><p>The symbol <i>s</i> is perpendicular distance from the line.</p><p>A coaxial cylinder of radius <i>s</i> and length <i>L</i> has zero flux through its end caps because the radial field is tangent there. The curved-surface flux is <i>E(2π sL)</i>, and the enclosed charge is <i>λ L</i>. Canceling <i>L</i> gives the inverse-first-power field. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>For uniform line density <i>λ</i>,</p><span class=\"fl-display\">\\mathbf E(s)=\\frac{\\lambda }{2\\pi\\epsilon_0 s}\\hat{\\mathbf s},\\quad \\phi (s_2)-\\phi (s_1)=-\\frac{\\lambda }{2\\pi\\epsilon_0 }\\ln\\frac{s_2}{s_1}</span><p>The symbol <i>s</i> is perpendicular distance from the line.</p><p>A coaxial cylinder of radius <i>s</i> and length <i>L</i> has zero flux through its end caps because the radial field is tangent there. The curved-surface flux is <i>E(2π sL)</i>, and the enclosed charge is <i>λ L</i>. Canceling <i>L</i> gives the inverse-first-power field.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Long wires, coaxial cables away from their ends, and charged filaments can be approximated by the ideal line. End effects break translational symmetry and require a finite-line integral or numerical solution. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Long wires, coaxial cables away from their ends, and charged filaments can be approximated by the ideal line. End effects break translational symmetry and require a finite-line integral or numerical solution.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Using spherical area and obtaining <i>1/s<sup>2</sup></i>, or setting the infinite-line potential to zero at infinity without noticing the logarithmic divergence. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Using spherical area and obtaining <i>1/s<sup>2</sup></i>, or setting the infinite-line potential to zero at infinity without noticing the logarithmic divergence.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> An infinite line has <i>λ=2.0 nC m<sup>−1</sup></i>. Find the field magnitude at <i>s=5.0 cm</i> symbolically and state how it changes if distance doubles.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. The magnitude is <i>E=λ/(2πε<sub>0</sub>s)</i>. Doubling <i>s</i> halves the field. The direction is radially outward for positive <i>λ</i> and inward for negative <i>λ</i>. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> An infinite line has <i>λ=2.0 nC m<sup>−1</sup></i>. Find the field magnitude at <i>s=5.0 cm</i> symbolically and state how it changes if distance doubles.</p><p><b>Solution.</b> A coaxial cylinder has no flux through its ends. Its curved area is <span class=\"fl-inline\">2\\pi sL</span> and its enclosed charge is <span class=\"fl-inline\">\\lambda L</span>. The arbitrary length <span class=\"fl-inline\">L</span> cancels, giving</p><span class=\"fl-display\">E=\\frac{|\\lambda|}{2\\pi\\epsilon_0s}.</span><p>At <span class=\"fl-inline\">s=0.050\\,\\mathrm m</span>, substitute the given line density in coulombs per meter.</p><span class=\"fl-display\">E=\\frac{2.0\\times10^{-9}}{2\\pi(8.85\\times10^{-12})(0.050)}\\approx720\\,\\mathrm{V/m}.</span><p>The field points radially outward for this positive line. At twice the distance the same flux crosses twice the area, so the field falls to about <span class=\"fl-inline\">360\\,\\mathrm{V/m}</span>.</p>",
     "heading": "Worked Example 5 - The field of a line charge",
     "kind": "example"
+   },
+   {
+    "body": "<p>A positive infinite line creates a potential drop of 12 V between radii 1 cm and 2 cm. How large is the drop between 2 cm and 4 cm? Why is the answer compatible with a weaker field farther out?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The potential drop is proportional to <span class=\"fl-inline\">\\ln(s_2/s_1)</span>. Each interval has the same radius ratio, two, so both drops are 12 V. At corresponding points in the second interval the field is half as strong, while every corresponding path element is twice as long. The product in the voltage integral is unchanged.</p>"
    }
   ]
  },
@@ -190,34 +220,40 @@ Feynman.add('2-05', 'lessons', [
   "page": 19,
   "groups": [
    {
-    "body": "<p>Use planar symmetry to find fields of one infinite sheet and of parallel sheet pairs. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Use planar symmetry to find fields of one infinite sheet and of parallel sheet pairs.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>The ideal single-sheet field is independent of distance because the available planar area does not spread. The infinite energy and nonvanishing far field warn that an infinite sheet is an approximation to a finite plate near its center. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-20-10.webp\" alt=\"Spherical Shell Field · + · direction is tangent; density represents magnitude\"></button><figcaption>A charged spherical shell has zero interior field but a nonzero constant interior potential.</figcaption></figure>",
+    "body": "<p>The ideal single-sheet field is independent of distance because the available planar area does not spread. The infinite energy and nonvanishing far field warn that an infinite sheet is an approximation to a finite plate near its center.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-15-11.webp\" alt=\"Sheet Charge Field · + · direction is tangent; density represents magnitude\"></button><figcaption>One sheet produces equal fields on both sides; opposite sheets add between and cancel outside.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>An isolated infinite sheet gives</p><span class=\"fl-display\">|\\mathbf E|=\\frac{|\\sigma |}{2\\epsilon_0 }</span><p>on each side, normal to the plane. Two sheets superpose: opposite densities <i>+σ</i> and <i>-σ</i> give <i>|</i> <b><i>E</i></b> <i>|=σ/ε<sub>0</sub></i> between them and zero outside; equal signs cancel between and add outside.</p><p>A pillbox crossing one sheet has flux through two faces, <i>2EA</i>, and encloses <i>σ A</i>. This gives the factor one-half. For two sheets, draw the direction of each sheet's field in each spatial region before adding vectors. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>An isolated infinite sheet gives</p><span class=\"fl-display\">|\\mathbf E|=\\frac{|\\sigma |}{2\\epsilon_0 }</span><p>on each side, normal to the plane. Two sheets superpose: opposite densities <i>+σ</i> and <i>-σ</i> give <i>|</i> <b><i>E</i></b> <i>|=σ/ε<sub>0</sub></i> between them and zero outside; equal signs cancel between and add outside.</p><p>A pillbox crossing one sheet has flux through two faces, <i>2EA</i>, and encloses <i>σ A</i>. This gives the factor one-half. For two sheets, draw the direction of each sheet's field in each spatial region before adding vectors.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Parallel-plate capacitors exploit cancellation outside and addition inside. Fringing near edges becomes important when separation is not small compared with plate dimensions. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Parallel-plate capacitors exploit cancellation outside and addition inside. Fringing near edges becomes important when separation is not small compared with plate dimensions.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Forgetting that a nonconducting sheet has fields on both sides, or multiplying by two twice when combining opposite plates. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Forgetting that a nonconducting sheet has fields on both sides, or multiplying by two twice when combining opposite plates.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Two infinite sheets at <i>z=± d/2</i> carry <i>+σ</i> and <i>-σ</i>. Determine the field in all three regions and the potential difference from the negative to positive plate.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. Outside, the two sheet fields cancel. Between them, the field has magnitude <i>σ/ε<sub>0</sub></i> from positive to negative. Therefore <i>φ<sub>+</sub>-φ<sub>-</sub>=σ d/ε<sub>0</sub></i>. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> Two infinite sheets at <i>z=± d/2</i> carry <i>+σ</i> and <i>-σ</i>. Determine the field in all three regions and the potential difference from the negative to positive plate.</p><p><b>Solution.</b> Put <span class=\"fl-inline\">+\\sigma</span> on top at <span class=\"fl-inline\">z=d/2</span> and <span class=\"fl-inline\">-\\sigma</span> on the bottom. Each sheet supplies field magnitude <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span>, directed away from positive surface charge and toward negative surface charge. Above both sheets and below both sheets the directions oppose and the sum vanishes. Between them both contributions point down.</p><span class=\"fl-display\">\\mathbf E_{\\rm gap}=-\\frac{\\sigma}{\\epsilon_0}\\hat{\\mathbf z}.</span><p>Going upward through the gap from the negative to the positive plate raises the potential.</p><span class=\"fl-display\">\\phi_+-\\phi_-=-\\int_{-d/2}^{d/2} E_z\\,dz=\\frac{\\sigma d}{\\epsilon_0}.</span>",
     "heading": "Worked Example 6 - A sheet of charge; two sheets",
     "kind": "example"
+   },
+   {
+    "body": "<p>Two large parallel sheets carry densities <span class=\"fl-inline\">+\\sigma</span> above and <span class=\"fl-inline\">-\\sigma/2</span> below. Ignoring edge effects, what field remains above both sheets and what field is present between them?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Above both sheets, the positive one contributes <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span> upward and the negative one contributes <span class=\"fl-inline\">\\sigma/(4\\epsilon_0)</span> downward. The net is <span class=\"fl-inline\">\\sigma/(4\\epsilon_0)</span> upward. In the gap both contributions point down, so the field there has magnitude <span class=\"fl-inline\">3\\sigma/(4\\epsilon_0)</span>. Exact outside cancellation required equal charge magnitudes.</p>"
    }
   ]
  },
@@ -227,34 +263,40 @@ Feynman.add('2-05', 'lessons', [
   "page": 22,
   "groups": [
    {
-    "body": "<p>Apply Gauss' law to conducting and nonconducting spheres and distinguish field from potential inside a shell. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Apply Gauss' law to conducting and nonconducting spheres and distinguish field from potential inside a shell.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>A conductor and a prescribed uniform surface shell share this spherical result, although their charge behavior under perturbation differs. Zero interior field does not mean zero potential; it means spatially constant potential. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-23-17.webp\" alt=\"Inverse Square Test · Inverse · input · Square · relation · Test · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>Concentric-sphere flux tests convert a small exponent deviation into a measurable radial trend.</figcaption></figure>",
+    "body": "<p>A conductor and a prescribed uniform surface shell share this spherical result, although their charge behavior under perturbation differs. Zero interior field does not mean zero potential; it means spatially constant potential.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-20-10.webp\" alt=\"Spherical Shell Field · + · direction is tangent; density represents magnitude\"></button><figcaption>A charged spherical shell has zero interior field but a nonzero constant interior potential.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>A thin spherical shell of total charge <i>Q</i> has</p><span class=\"fl-display\">\\mathbf E=\\mathbf 0\\ (r&lt;R),\\quad \\mathbf E=\\frac Q{4\\pi\\epsilon_0r^2}\\hat{\\mathbf r}\\ (r&gt;R)</span><p>With zero potential at infinity, <i>φ=Q/(4πε<sub>0</sub>R)</i> throughout the interior.</p><p>A centered Gaussian sphere inside encloses zero charge; rotational symmetry makes the field uniform on that surface, so it vanishes. Outside, the Gaussian surface encloses all <i>Q</i>. Integrating the exterior field and enforcing potential continuity gives the constant interior potential. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>A thin spherical shell of total charge <i>Q</i> has</p><span class=\"fl-display\">\\mathbf E=\\mathbf 0\\ (r&lt;R),\\quad \\mathbf E=\\frac Q{4\\pi\\epsilon_0r^2}\\hat{\\mathbf r}\\ (r&gt;R)</span><p>With zero potential at infinity, <i>φ=Q/(4πε<sub>0</sub>R)</i> throughout the interior.</p><p>A centered Gaussian sphere inside encloses zero charge; rotational symmetry makes the field uniform on that surface, so it vanishes. Outside, the Gaussian surface encloses all <i>Q</i>. Integrating the exterior field and enforcing potential continuity gives the constant interior potential.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Spherical shells model shielding and isolate the distinction between local field and energy reference. Nested shells can be solved region by region using superposition. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Spherical shells model shielding and isolate the distinction between local field and energy reference. Nested shells can be solved region by region using superposition.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Setting the interior potential to zero automatically, or applying the outside point-charge formula at radii inside the shell. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Setting the interior potential to zero automatically, or applying the outside point-charge formula at radii inside the shell.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> A thin shell of radius <i>R</i> carries <i>Q</i>. Find the work required to move a test charge <i>q</i> from the center to just inside the surface.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. The potential is constant everywhere inside, so <i>Δφ=0</i> and the quasistatic electric work is zero. This remains true even though the common interior potential relative to infinity is nonzero. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> A thin shell of radius <i>R</i> carries <i>Q</i>. Find the work required to move a test charge <i>q</i> from the center to just inside the surface.</p><p><b>Solution.</b> Treat the test charge as small enough to leave the uniform shell unchanged. Every centered Gaussian sphere strictly inside encloses zero charge. Spherical symmetry then gives <span class=\"fl-inline\">E_r=0</span> at every interior radius. The entire displacement is through a region of zero field.</p><span class=\"fl-display\">W_{\\rm ext}=q[\\phi(R^-)-\\phi(0)]=0.</span><p>With the reference at infinity both endpoints have potential <span class=\"fl-inline\">Q/(4\\pi\\epsilon_0R)</span>. A move from infinity to the shell would generally require work even though this interior move does not.</p>",
     "heading": "Worked Example 7 - A sphere of charge; a spherical shell",
     "kind": "example"
+   },
+   {
+    "body": "<p>A hollow spherical shell and a uniformly charged solid sphere have the same positive <span class=\"fl-inline\">Q</span> and radius <span class=\"fl-inline\">R</span>. Which has the higher potential at the center relative to infinity?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Both have the same exterior field and surface potential. Inside the shell the potential stays constant. Inside the solid sphere an inward step goes against the outward field, so the potential rises. Its extra rise is</p><span class=\"fl-display\">\\phi(0)-\\phi(R)=\\int_0^R\\frac{Qr}{4\\pi\\epsilon_0R^3}\\,dr=\\frac{Q}{8\\pi\\epsilon_0R}.</span><p>The solid sphere’s central potential is therefore 1.5 times the shell’s.</p>"
    }
   ]
  },
@@ -264,34 +306,40 @@ Feynman.add('2-05', 'lessons', [
   "page": 25,
   "groups": [
    {
-    "body": "<p>Connect the inverse-square law to flux conservation and explain how experiments constrain possible deviations. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Connect the inverse-square law to flux conservation and explain how experiments constrain possible deviations.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>Experimental confirmation always has a scale range and uncertainty. 'Exactly' is a claim about the physical law; measurements bound deviation parameters rather than proving a real-number exponent with infinite precision. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p>",
+    "body": "<p>Experimental confirmation always has a scale range and uncertainty. 'Exactly' is a claim about the physical law; measurements bound deviation parameters rather than proving a real-number exponent with infinite precision.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-23-17.webp\" alt=\"Inverse Square Test · Inverse · input · Square · relation · Test · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>Concentric-sphere flux tests convert a small exponent deviation into a measurable radial trend.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>A common deviation model writes <i>E(r) ∝ r<sup>−(2+δ)</sup></i> or a screened form <i>φ(r) ∝ e<sup>−r/ℓ</sup>/r</i>. For a pure power, spherical flux scales as <i>r<sup>2</sup>E(r) ∝ r<sup>−δ</sup></i>, so nonzero <i>δ</i> would make flux depend on sphere radius in empty space.</p><p>Gauss' law in three spatial dimensions predicts constant flux through concentric empty spheres. Because area grows as <i>r<sup>2</sup></i>, an isolated point source then has <i>E ∝ 1/r<sup>2</sup></i>. A measured residual field inside a carefully shielded conductor can constrain departures from the inverse-square law or a finite photon range. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>A common deviation model writes <i>E(r) ∝ r<sup>−(2+δ)</sup></i> or a screened form <i>φ(r) ∝ e<sup>−r/ℓ</sup>/r</i>. For a pure power, spherical flux scales as <i>r<sup>2</sup>E(r) ∝ r<sup>−δ</sup></i>, so nonzero <i>δ</i> would make flux depend on sphere radius in empty space.</p><p>Gauss' law in three spatial dimensions predicts constant flux through concentric empty spheres. Because area grows as <i>r<sup>2</sup></i>, an isolated point source then has <i>E ∝ 1/r<sup>2</sup></i>. A measured residual field inside a carefully shielded conductor can constrain departures from the inverse-square law or a finite photon range.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Null experiments are powerful because the standard theory predicts zero. Geometry, leakage, patch potentials, and detector calibration must be controlled so a systematic offset is not mistaken for new physics. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Null experiments are powerful because the standard theory predicts zero. Geometry, leakage, patch potentials, and detector calibration must be controlled so a systematic offset is not mistaken for new physics.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Claiming one finite-precision experiment proves the exponent exactly, or assuming inverse-square behavior is independent of spatial dimension. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Claiming one finite-precision experiment proves the exponent exactly, or assuming inverse-square behavior is independent of spatial dimension.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Suppose <i>E(r)=Cr<sup>−(2+δ)</sup></i>. Derive the ratio of fluxes through spheres of radii <i>2R</i> and <i>R</i>, and expand for small <i>δ</i>.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. The ratio is <i>2<sup>−δ</sup></i>. For <i>|δ|&lt;&lt;1</i>, <i>2<sup>−δ</sup>=e<sup>−δln2</sup>≈1-δln2</i>. A measured radial flux change therefore directly constrains <i>δ</i>. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> Suppose <i>E(r)=Cr<sup>−(2+δ)</sup></i>. Derive the ratio of fluxes through spheres of radii <i>2R</i> and <i>R</i>, and expand for small <i>δ</i>.</p><p><b>Solution.</b> Each spherical flux is the field strength times the area. Taking a ratio removes the unknown constant <span class=\"fl-inline\">C</span> and any shared calibration factor.</p><span class=\"fl-display\">\\frac{\\Phi(2R)}{\\Phi(R)}=\\frac{4\\pi(2R)^2E(2R)}{4\\pi R^2E(R)}=2^{-\\delta}.</span><p>Use <span class=\"fl-inline\">2^{-\\delta}=\\exp(-\\delta\\ln2)</span>. For <span class=\"fl-inline\">|\\delta|\\ll1</span> the ratio is approximately <span class=\"fl-inline\">1-\\delta\\ln2</span>. A positive <span class=\"fl-inline\">\\delta</span> makes the outer flux smaller. A measurement consistent with one within tolerance <span class=\"fl-inline\">\\eta</span> constrains <span class=\"fl-inline\">|\\delta|</span> to about <span class=\"fl-inline\">\\eta/\\ln2</span> under this model.</p>",
     "heading": "Worked Example 8 - Is the field of a point charge exactly 1/r2?",
     "kind": "example"
+   },
+   {
+    "body": "<p>In the power-law model the outer-to-inner spherical flux ratio for a doubling of radius is <span class=\"fl-inline\">0.9993</span>. Estimate the sign and size of <span class=\"fl-inline\">\\delta</span>. What must be checked before interpreting the reading as a change in the force law?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The flux decreases outward, so the field falls slightly faster than inverse square. The first-order estimate gives <span class=\"fl-inline\">\\delta\\simeq0.0007/\\ln2\\approx0.0010</span>. Stray charge between the spheres, radius errors and unequal calibration can also cause a discrepancy. The model inference depends on controlling those effects and estimating measurement uncertainty.</p>"
    }
   ]
  },
@@ -301,34 +349,40 @@ Feynman.add('2-05', 'lessons', [
   "page": 27,
   "groups": [
    {
-    "body": "<p>Relate conductor surface geometry, surface charge density, exterior field, and electrostatic pressure. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Relate conductor surface geometry, surface charge density, exterior field, and electrostatic pressure.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>Surface charge generally becomes larger where curvature is sharp because the equipotential boundary must turn the surrounding potential rapidly. The normal field is correspondingly large, encouraging corona and breakdown. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-28-17.webp\" alt=\"Conductor Cavity · Conductor · input · Cavity · relation · Cavity · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>Gaussian and uniqueness arguments fix shielding and induced-charge totals in a conductor cavity.</figcaption></figure>",
+    "body": "<p>Surface charge generally becomes larger where curvature is sharp because the equipotential boundary must turn the surrounding potential rapidly. The normal field is correspondingly large, encouraging corona and breakdown.</p>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>Immediately outside a smooth conductor,</p><span class=\"fl-display\">\\mathbf E=\\frac{\\sigma }{\\epsilon_0 }\\hat{\\mathbf n},\\quad  u_E=\\frac{\\epsilon_0 E^2}2,\\quad  p_{\\mathrm{elec}}=\\frac{\\sigma ^2}{2\\epsilon_0 }=\\frac{\\epsilon_0 E^2}2</span><p>The factor one-half in the force uses the field of all other charge, excluding a surface element's singular self-field.</p><p>A pillbox gives the field jump. To find force on a small surface patch, average the fields immediately outside and inside after removing the patch's self-field; the effective external field is <i>σ/(2ε<sub>0</sub>)</i>. Multiplying by patch charge <i>σ dA</i> yields outward pressure <i>σ<sup>2</sup>/(2ε<sub>0</sub>)</i>. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>Immediately outside a smooth conductor,</p><span class=\"fl-display\">\\mathbf E=\\frac{\\sigma }{\\epsilon_0 }\\hat{\\mathbf n},\\quad  u_E=\\frac{\\epsilon_0 E^2}2,\\quad  p_{\\mathrm{elec}}=\\frac{\\sigma ^2}{2\\epsilon_0 }=\\frac{\\epsilon_0 E^2}2</span><p>The factor one-half in the force uses the field of all other charge, excluding a surface element's singular self-field.</p><p>A pillbox gives the field jump. To find force on a small surface patch, average the fields immediately outside and inside after removing the patch's self-field; the effective external field is <i>σ/(2ε<sub>0</sub>)</i>. Multiplying by patch charge <i>σ dA</i> yields outward pressure <i>σ<sup>2</sup>/(2ε<sub>0</sub>)</i>.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Electrostatic pressure estimates stresses on charged droplets and capacitor plates. High curvature explains lightning rods and field emission, while the constant-potential condition helps map unknown surface charge distributions. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Electrostatic pressure estimates stresses on charged droplets and capacitor plates. High curvature explains lightning rods and field emission, while the constant-potential condition helps map unknown surface charge distributions.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Using the full exterior field as the force-producing field on the same surface patch and thereby missing the one-half factor. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Using the full exterior field as the force-producing field on the same surface patch and thereby missing the one-half factor.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> A conductor surface has local density <i>σ</i>. Derive the outward force per area by separating the patch's own field from the field produced by the rest of the conductor.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. The discontinuity shows the patch contributes <i>σ/(2ε<sub>0</sub>)</i> on either side. Because the total inside field is zero, the rest of the conductor supplies <i>σ/(2ε<sub>0</sub>)</i> outward at the patch. Thus <i>F/dA=σ[σ/(2ε<sub>0</sub>)]</i>. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> A conductor surface has local density <i>σ</i>. Derive the outward force per area by separating the patch's own field from the field produced by the rest of the conductor.</p><p><b>Solution.</b> Locally approximate a very small, smooth patch by a flat sheet. Its own field points to opposite sides with signed outward components <span class=\"fl-inline\">\\pm\\sigma/(2\\epsilon_0)</span>. The field from the remaining charges varies continuously across the patch. The average of the limiting fields cancels the patch’s own contribution.</p><span class=\"fl-display\">E_{\\rm other}=\\frac{E_{\\rm out}+E_{\\rm in}}{2}=\\frac{\\sigma}{2\\epsilon_0}.</span><p>Multiply by the patch charge <span class=\"fl-inline\">\\sigma\\,dA</span> and divide by its area. The pressure is <span class=\"fl-inline\">\\sigma^2/(2\\epsilon_0)</span> outward for either sign. Using the full exterior field would count a force of the patch on itself.</p>",
     "heading": "Worked Example 9 - The fields of a conductor",
     "kind": "example"
+   },
+   {
+    "body": "<p>If the surface charge density on a conductor patch changes from <span class=\"fl-inline\">+\\sigma</span> to <span class=\"fl-inline\">-2\\sigma</span>, how do the exterior field and the mechanical pressure change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The signed exterior normal field is proportional to <span class=\"fl-inline\">\\sigma</span>. It reverses and doubles in magnitude. Pressure is proportional to <span class=\"fl-inline\">\\sigma^2</span> because both the charge on the patch and the field due to the remaining charges reverse. The pressure is four times larger and still points outward.</p>"
    }
   ]
  },
@@ -338,34 +392,40 @@ Feynman.add('2-05', 'lessons', [
   "page": 30,
   "groups": [
    {
-    "body": "<p>Analyze empty and charged cavities inside conductors using equilibrium, Gauss' law, and uniqueness. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Analyze empty and charged cavities inside conductors using equilibrium, Gauss' law, and uniqueness.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>A closed conductor shields an empty cavity from external static fields. With an internal charge the cavity field need not be zero and depends on geometry, but the surrounding conducting material remains field-free in equilibrium. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p>",
+    "body": "<p>A closed conductor shields an empty cavity from external static fields. With an internal charge the cavity field need not be zero and depends on geometry, but the surrounding conducting material remains field-free in equilibrium.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-28-17.webp\" alt=\"Conductor Cavity · Conductor · input · Cavity · relation · Cavity · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>Gaussian and uniqueness arguments fix shielding and induced-charge totals in a conductor cavity.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>For an empty closed cavity in a conductor at electrostatic equilibrium,</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{cavity}}=\\mathbf 0</span><p>when no charges are placed inside and no separate potentials are imposed on internal conductors. If a charge <i>q</i> is placed in a cavity, the net induced charge on the inner surface is <i>-q</i>.</p><p>The cavity wall is one equipotential. The constant potential is a solution of Laplace's equation inside an empty cavity, and uniqueness makes it the only solution. With an internal charge, a Gaussian surface lying in the conductor encloses zero net charge because its field is zero, so the enclosed inner-surface charge must cancel <i>q</i>. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>For an empty closed cavity in a conductor at electrostatic equilibrium,</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{cavity}}=\\mathbf 0</span><p>when no charges are placed inside and no separate potentials are imposed on internal conductors. If a charge <i>q</i> is placed in a cavity, the net induced charge on the inner surface is <i>-q</i>.</p><p>The cavity wall is one equipotential. The constant potential is a solution of Laplace's equation inside an empty cavity, and uniqueness makes it the only solution. With an internal charge, a Gaussian surface lying in the conductor encloses zero net charge because its field is zero, so the enclosed inner-surface charge must cancel <i>q</i>.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Faraday cages, shielded cables, and sensitive instruments exploit this boundary property. Apertures, finite conductivity, changing fields, and seams limit real shielding and introduce frequency dependence. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Faraday cages, shielded cables, and sensitive instruments exploit this boundary property. Apertures, finite conductivity, changing fields, and seams limit real shielding and introduce frequency dependence.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Using Gauss' law alone to claim the field in a charged or asymmetric cavity is zero, or forgetting that induced inner-surface charge has net <i>-q</i>. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Using Gauss' law alone to claim the field in a charged or asymmetric cavity is zero, or forgetting that induced inner-surface charge has net <i>-q</i>.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> A neutral isolated conductor contains a cavity. A point charge <i>q</i> is placed inside without touching. Find the net induced charges on the inner and outer surfaces.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. A Gaussian surface in the metal requires inner-surface charge <i>-q</i>. The conductor itself remains neutral, so its outer surface carries net <i>+q</i>. Their detailed distributions depend on geometry, but these totals do not. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> A neutral isolated conductor contains a cavity. A point charge <i>q</i> is placed inside without touching. Find the net induced charges on the inner and outer surfaces.</p><p><b>Solution.</b> Surround the cavity with a closed surface lying entirely in metal. The field on it vanishes, so Gauss’s law requires zero enclosed charge.</p><span class=\"fl-display\">q+Q_{\\rm inner}=0.</span><p>The inserted charge stays separate from the metal. The initially neutral, isolated conductor still has zero total charge.</p><span class=\"fl-display\">Q_{\\rm outer}=-Q_{\\rm inner}=+q.</span><p>These two statements use different information. The first follows from the equilibrium field in the metal, and the second from isolation. Moving the charge off center redistributes charge on the cavity wall while keeping its sum fixed.</p>",
     "heading": "Worked Example 10 - The field in a cavity of a conductor",
     "kind": "example"
+   },
+   {
+    "body": "<p>A conductor initially carrying total charge <span class=\"fl-inline\">-3q</span> has an empty cavity. A separate charge <span class=\"fl-inline\">+q</span> is lowered inside without contact. What are the new net charges on the two surfaces?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>A Gaussian surface in the metal around the cavity requires <span class=\"fl-inline\">Q_{\\rm inner}=-q</span>. The metal retains its initial total charge, so the outer surface holds <span class=\"fl-inline\">-3q-(-q)=-2q</span>. The exterior therefore need not be neutral even though the field in the metal vanishes.</p>"
    }
   ]
  },
