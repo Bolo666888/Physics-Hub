@@ -252,91 +252,91 @@ Feynman.add('2-16', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Lenz response and circuit phase produce a force drawing energy from the source.</p>",
+  "why": "<p>The alternating coil current induces a current in the ring. The ring's self-inductance makes part of that current opposite in phase to the coil current. With <span class=\"fl-inline\">z</span> increasing away from the coil and mutual inductance <span class=\"fl-inline\">M</span> positive and decreasing,</p><span class=\"fl-display\">\\langle F_z\\rangle=M'(z)\\langle I_{\\rm coil}I_{\\rm ring}\\rangle&gt;0.</span><p>Both factors on the right are negative. The ring rises when the average lift exceeds its weight, with energy supplied by the drive.</p>",
   "other": {
-   "A": "<p>A circulating current and magnetic interaction explain the effect. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>The main effect is induced current, not permanent ferromagnetism. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>The electromagnetic force changes, not gravity. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>A circulating current and magnetic interaction explain the effect.</p>",
+   "B": "<p>The main effect is induced current, not permanent ferromagnetism.</p>",
+   "C": "<p>The electromagnetic force changes, not gravity.</p>"
   }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The slot breaks the large closed current path and suppresses induced current.</p>",
+  "why": "<p>The induced emf can still appear across the gap, but a radial cut prevents current from circulating around the whole ring. The magnetic force associated with that current is suppressed. Smaller local eddy currents can remain within the metal.</p>",
   "other": {
-   "B": "<p>External flux can still vary; the ring simply cannot sustain the same circulation. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Reducing current cannot strengthen the same induction force. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>A cut does not remove material resistance. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>External flux can still vary; the ring simply cannot sustain the same circulation.</p>",
+   "C": "<p>Reducing current cannot strengthen the same induction force.</p>",
+   "D": "<p>A cut does not remove material resistance.</p>"
   }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 16,
-  "why": "<p>They follow closed paths set by field variation and conductor geometry.</p>",
+  "why": "<p>A changing magnetic flux produces a circulating electric field. In conducting material that field drives currents around available paths even without a winding. In a stationary conductor with scalar conductivity <span class=\"fl-inline\">\\sigma</span>, the local current density is <span class=\"fl-inline\">\\mathbf j=\\sigma\\mathbf E</span>.</p>",
   "other": {
-   "B": "<p>Bulk plates and disks support them without wire turns. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>They are currents in conductors, not immobile charge. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>No monopoles are required for electromagnetic induction. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>Bulk plates and disks support them without wire turns.</p>",
+   "C": "<p>They are currents in conductors, not immobile charge.</p>",
+   "D": "<p>No monopoles are required for electromagnetic induction.</p>"
   }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Thin insulated sheets reduce loop area and raise transverse resistance.</p>",
+  "why": "<p>The core's changing flux can drive currents in planes transverse to the flux. Insulated sheets arranged along the flux interrupt paths across sheets, confining currents to thinner loops. Smaller linked area reduces the induced emf and the insulation inhibits large currents, reducing Joule loss.</p>",
   "other": {
-   "A": "<p>Lamination targets core currents, not winding resistance. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>The core must still guide magnetic flux. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Useful linked flux must remain. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Lamination targets core currents, not winding resistance.</p>",
+   "C": "<p>The core must still guide magnetic flux.</p>",
+   "D": "<p>Useful linked flux must remain.</p>"
   }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Induced emf and current scale with speed, and force opposes that motion in the linear regime.</p>",
+  "why": "<p>In a simple low-speed model the induced emf is proportional to velocity and resistance dominates the loop impedance. Thus the induced current and braking force are linear in speed. For <span class=\"fl-inline\">\\gamma&gt;0</span>,</p><span class=\"fl-display\">F=-\\gamma v,\\qquad Fv=-\\gamma v^2\\le0.</span><p>The sign guarantees that the passive brake removes mechanical energy for either direction of motion.</p>",
   "other": {
-   "A": "<p>That would add mechanical energy in a passive brake. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>This diverges at zero and does not match linear induction. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>With no flux change, ordinary resistive eddy drag vanishes. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>That would add mechanical energy in a passive brake.</p>",
+   "B": "<p>This diverges at zero and does not match linear induction.</p>",
+   "C": "<p>With no flux change, ordinary resistive eddy drag vanishes.</p>"
   }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The induced currents dissipate energy through finite resistance.</p>",
+  "why": "<p>The brake opposes motion and reduces the moving body's kinetic energy. With negligible changes in field energy, the mechanical power removed equals the resistive loss,</p><span class=\"fl-display\">-\\mathbf F\\cdot\\mathbf v=\\int_V\\frac{|\\mathbf j|^2}{\\sigma}\\,dV.</span><p>The conductor heats even though there is no rubbing contact.</p>",
   "other": {
-   "A": "<p>The device removes speed. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Energy conservation requires a destination. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Circulating currents need not leave net charge. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>A braking force decreases kinetic energy. Speed itself is not an energy store.</p>",
+   "C": "<p>Energy conservation requires a destination.</p>",
+   "D": "<p>Circulating currents need not leave net charge.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 18,
-  "why": "<p>All three changes reduce eddy current and force.</p>",
+  "why": "<p>Currents must turn around the slot edges, so the original large paths cannot close through the cuts. The remaining paths typically link less changing flux and encounter more resistance. Smaller currents produce weaker braking and the oscillation lasts longer.</p>",
   "other": {
-   "A": "<p>They interrupt rather than strengthen paths. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>External field remains present. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Removing material makes it lighter, and mass change is not the primary electromagnetic reason. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>They interrupt rather than strengthen paths.</p>",
+   "B": "<p>External field remains present.</p>",
+   "D": "<p>Removing material makes it lighter, and mass change is not the primary electromagnetic reason.</p>"
   }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Zero resistance provides no Joule mechanism for current decay in the ideal closed path.</p>",
+  "why": "<p>When the externally applied emf stops, a closed loop of fixed inductance obeys <span class=\"fl-inline\">L\\,dI/dt+RI=0</span>. For <span class=\"fl-inline\">R=0</span> and <span class=\"fl-inline\">L&gt;0</span>,</p><span class=\"fl-display\">\\frac{dI}{dt}=0,\\qquad I(t)=I(t_0).</span><p>The finite current and magnetic energy at switch-off persist in the ideal model.</p>",
   "other": {
-   "A": "<p>Finite initial conditions and inductance set current; infinitesimal emf does not imply an unbounded final current in zero time. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>Instant disappearance would require a large emf and energy destination. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>No random reversal follows from zero resistance. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Finite initial conditions and inductance set current; infinitesimal emf does not imply an unbounded final current in zero time.</p>",
+   "B": "<p>Instant disappearance would require a large emf and energy destination.</p>",
+   "C": "<p>No random reversal follows from zero resistance.</p>"
   }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Their field and the magnet interact to produce repulsion.</p>",
+  "why": "<p>In a perfect conductor an initially zero magnetic flux through a fixed material loop stays zero. As the magnet approaches, induced currents oppose the attempted flux increase. Their field can repel the approaching magnet. The initial flux matters because ideal conductivity alone preserves whatever flux was present.</p>",
   "other": {
-   "A": "<p>The relevant currents are induced during the change. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>Magnetic force balances gravity; gravity remains. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>The ideal sheet has zero resistance. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>The relevant currents are induced during the change.</p>",
+   "B": "<p>Gravity continues to act. Repulsion is a separate force that can be weaker or stronger than the weight.</p>",
+   "D": "<p>The ideal sheet has zero resistance.</p>"
   }
  },
  "MCQ-35": {

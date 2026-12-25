@@ -309,7 +309,8 @@ Feynman.add('2-16', 'practice', {
     "Aluminum becomes permanently magnetized like iron.",
     "Gravity reverses when the switch closes.",
     "Induced ring current interacts with the nonuniform changing field to give average repulsion."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
@@ -320,7 +321,8 @@ Feynman.add('2-16', 'practice', {
     "The flux change becomes impossible.",
     "Lift necessarily doubles.",
     "The ring becomes a perfect conductor."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
@@ -331,7 +333,8 @@ Feynman.add('2-16', 'practice', {
     "Currents that exist only in wound coils.",
     "Static charges fixed on an insulator.",
     "Magnetic monopole streams."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -342,18 +345,20 @@ Feynman.add('2-16', 'practice', {
     "To interrupt large eddy-current loops and reduce heating.",
     "To make every magnetic field vanish.",
     "To eliminate Faraday induction in the secondary."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>At low speed, eddy-current braking force often approximately follows what relation?</p>",
+   "prompt": "<p>In a stationary magnetic field, what is the approximate low-speed eddy-current force on a resistive moving conductor? Let <span class=\"fl-inline\">\\gamma</span> be a positive drag coefficient and <span class=\"fl-inline\">v</span> a signed velocity.</p>",
    "choices": [
-    "<i>F=+γ v</i>",
-    "<i>F=γ/v</i>",
-    "<i>F</i> is constant at zero speed.",
-    "<i>F=-γ v</i>"
-   ]
+    "<span class=\"fl-inline\">F=+\\gamma v</span>",
+    "<span class=\"fl-inline\">F=\\gamma/v</span>",
+    "A constant nonzero force at rest.",
+    "<span class=\"fl-inline\">F=-\\gamma v</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
@@ -364,7 +369,8 @@ Feynman.add('2-16', 'practice', {
     "Mostly into Joule heating in the conductor.",
     "It disappears without transfer.",
     "It becomes net electric charge."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
@@ -375,29 +381,32 @@ Feynman.add('2-16', 'practice', {
     "The magnetic field can no longer exist in air.",
     "Slots break large loops, reduce linked flux, and increase effective path resistance.",
     "Slots make the plate heavier."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>In the ideal perfect-conductor limit, what happens to an induced current after the driving emf ceases?</p>",
+   "prompt": "<p>In an isolated perfect conducting loop with fixed positive inductance, what happens to an existing current after the external driving emf ceases?</p>",
    "choices": [
     "It always becomes infinite.",
     "It must vanish instantly.",
     "It reverses randomly.",
     "It persists."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 12,
-   "prompt": "<p>Why can a magnet be repelled by a perfect conducting sheet in the elementary model?</p>",
+   "prompt": "<p>Why can an approaching magnet be repelled by a perfect conducting sheet that was initially field free?</p>",
    "choices": [
     "The sheet has permanent like magnetic poles before the magnet arrives.",
     "The sheet removes gravity.",
     "Induced currents oppose the attempted change of flux into the sheet.",
     "The magnet consumes the sheet's resistance."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
