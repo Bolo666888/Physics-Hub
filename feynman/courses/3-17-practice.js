@@ -660,25 +660,29 @@ Feynman.add('3-17', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Photon helicity phase",
-   "prompt": "<p>A one-photon state propagates along <i>z</i>.</p><p><b>(a) (3 points)</b> Identify circular rotation eigenstates.</p><p><b>(b) (3 points)</b> Relate their phases to angular momentum.</p><p><b>(c) (3 points)</b> Construct a linear polarization.</p><p><b>(d) (3 points)</b> Compare a coherent superposition with a mixture.</p>"
+   "prompt": "<p>A one-photon state propagates along <i>z</i>.</p><p><b>(a) (3 points)</b> Identify circular rotation eigenstates.</p><p><b>(b) (3 points)</b> Relate their phases to angular momentum.</p><p><b>(c) (3 points)</b> Construct a linear polarization.</p><p><b>(d) (3 points)</b> Compare a coherent superposition with a mixture.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Optical torque",
-   "prompt": "<p>A circular beam of frequency <i>ω</i> is fully absorbed.</p><p><b>(a) (3 points)</b> Relate photon energy and angular momentum.</p><p><b>(b) (3 points)</b> Derive torque from power.</p><p><b>(c) (3 points)</b> Reverse helicity.</p><p><b>(d) (3 points)</b> State two limitations.</p>"
+   "prompt": "<p>A monochromatic circular beam of angular frequency <span class=\"fl-inline\">\\omega</span> and power <span class=\"fl-inline\">P</span> is fully absorbed. Assume no orbital angular momentum.</p><p><b>(a) (3 points)</b> Relate photon energy and angular momentum.</p><p><b>(b) (3 points)</b> Derive torque from power.</p><p><b>(c) (3 points)</b> Reverse helicity.</p><p><b>(d) (3 points)</b> State two limitations.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Photon state counting",
-   "prompt": "<p>Compare massless photons with a hypothetical massive spin-one particle.</p><p><b>(a) (3 points)</b> Count physical polarizations.</p><p><b>(b) (3 points)</b> Explain the missing photon longitudinal state.</p><p><b>(c) (3 points)</b> Classify linear polarization.</p><p><b>(d) (3 points)</b> Discuss the massive limit.</p>"
+   "prompt": "<p>Compare massless photons with a hypothetical massive spin-one particle.</p><p><b>(a) (3 points)</b> Count physical polarizations.</p><p><b>(b) (3 points)</b> Explain the missing photon longitudinal state.</p><p><b>(c) (3 points)</b> Classify linear polarization.</p><p><b>(d) (3 points)</b> Discuss the massive limit.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Spin-half rotation",
-   "prompt": "<p>A spin-up state is analyzed after a <i>y</i> rotation.</p><p><b>(a) (3 points)</b> Write component amplitudes.</p><p><b>(b) (3 points)</b> Find analyzer probabilities.</p><p><b>(c) (3 points)</b> Check special angles.</p><p><b>(d) (3 points)</b> Change a basis phase.</p>"
+   "prompt": "<p>A spin-half particle is up along <span class=\"fl-inline\">z</span>. Turn the axes through <span class=\"fl-inline\">\\theta</span> about <span class=\"fl-inline\">+y</span> in the chapter's passive convention, then use the new <span class=\"fl-inline\">z</span> basis.</p><p><b>(a) (3 points)</b> Write component amplitudes.</p><p><b>(b) (3 points)</b> Find analyzer probabilities.</p><p><b>(c) (3 points)</b> Check special angles.</p><p><b>(d) (3 points)</b> Change a basis phase.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
