@@ -202,11 +202,11 @@ Feynman.add('1-24', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Dividing the total log ratio by <i>N</i> gives per-cycle decrement.</p><p>Using several cycles improves signal separation when peaks are noisy.</p>",
+  "why": "<p>Over <span class=\"fl-inline\">N</span> full periods <span class=\"fl-inline\">T_d</span>, same-sign peak magnitudes fall by a factor <span class=\"fl-inline\">e^{-\\beta NT_d}</span>. Taking the logarithm of the earlier magnitude divided by the later one gives <span class=\"fl-inline\">N\\beta T_d</span>. The loss per cycle is therefore</p><span class=\"fl-display\">\\Lambda=\\frac1N\\ln\\left|\\frac{x_n}{x_{n+N}}\\right|=\\beta T_d.</span><p>Several cycles can separate the readings more clearly, provided the later peak stays above the noise.</p>",
   "other": {
    "A": "<p>It multiplies rather than averages the log loss per cycle.</p>",
    "C": "<p>Linear differences depend on amplitude scale.</p>",
-   "D": "<p>This is not a valid logarithm arrangement.</p>"
+   "D": "<p>With <span class=\"fl-inline\">N=1</span> this gives zero regardless of how much the peak decays. It takes the logarithm of the cycle count instead of the amplitude ratio.</p>"
   }
  },
  "MCQ-22": {
@@ -232,7 +232,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Energy is quadratic in amplitude, so the exponent doubles.</p><p>Thus the energy time constant is half the amplitude time constant.</p>",
+  "why": "<p>At corresponding turning points all the energy is in the spring. Its value is proportional to the square of the peak displacement.</p><span class=\"fl-display\">\\frac{E_{n+1}}{E_n}=\\left(e^{-\\beta T_d}\\right)^2=e^{-2\\beta T_d}.</span><p>Thus the energy envelope decays twice as fast as the amplitude envelope, with time constant <span class=\"fl-inline\">1/(2\\beta)</span>. The instantaneous energy between peaks need not be a pure exponential.</p>",
   "other": {
    "A": "<p>It decays more slowly than amplitude.</p>",
    "B": "<p>Passive energy cannot grow.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-25": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Finite current and voltage keep <i>v<sub>C</sub></i> and <i>i<sub>L</sub></i> continuous.</p><p>Impulsive ideal sources are an explicitly different limit.</p>",
+  "why": "<p>Integrate the capacitor and inductor laws over a short interval straddling the switch.</p><span class=\"fl-display\">\\Delta v_C=\\frac1C\\int i_C\\,dt,</span><span class=\"fl-display\">\\Delta i_L=\\frac1L\\int v_L\\,dt.</span><p>If the current and voltage stay bounded, both integrals vanish as the interval shrinks. An impulsive source could give a finite integral and would violate the assumption.</p>",
   "other": {
    "A": "<p>A resistor stores no state, so its voltage and current may jump.</p>",
    "C": "<p>Capacitor current and inductor voltage may change abruptly.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-28": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Setting <i>R/(2L)=1/√(LC)</i> gives <i>R=2√(L/C)</i>.</p><p>Total series resistance, not only the added resistor, controls the regime.</p>",
+  "why": "<p>At critical damping the two characteristic roots coincide, so <span class=\"fl-inline\">(R/2L)^2=1/(LC)</span>. Multiply by <span class=\"fl-inline\">4L^2</span> and take the positive root.</p><span class=\"fl-display\">R_{\\rm crit}=2\\sqrt{\\frac LC}.</span><p>The resistance in this condition includes every series loss represented by the model, including the source and winding resistances.</p>",
   "other": {
    "A": "<p>It has time units.</p>",
    "B": "<p>It has inverse-time units, not ohms.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-32": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The dominant overdamped root approaches zero magnitude as <i>R</i> becomes very large.</p><p>Large resistance restricts charge redistribution.</p>",
+  "why": "<p>The slow root of <span class=\"fl-inline\">Ls^2+Rs+1/C=0</span> becomes small for large <span class=\"fl-inline\">R</span>. Balancing the two terms that still matter gives</p><span class=\"fl-display\">Rs+\\frac1C\\approx0,\\qquad s\\approx-\\frac1{RC}.</span><p>The late settling time is then approximately <span class=\"fl-inline\">RC</span>. Increasing the resistance reduces the current available to redistribute charge and extends this slow tail.</p>",
   "other": {
    "A": "<p>More positive resistance does not recreate complex roots.</p>",
    "B": "<p>Inductor-current continuity still holds.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-47": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Each same-sign peak falls by factor two, so decrement is <i>ln2</i>.</p><p>Using all three peaks confirms a constant ratio.</p>",
+  "why": "<p>Each peak is half the previous one. Over the full two-cycle record the logarithmic amplitude ratio must therefore be divided by two.</p><span class=\"fl-display\">\\Lambda=\\frac12\\ln\\frac{4.0}{1.0}=\\ln 2.</span><p>Using just the first pair yields <span class=\"fl-inline\">\\ln(4.0/2.0)</span>, the same result. The third reading checks whether the decay ratio is constant.</p>",
   "other": {
    "A": "<p>Two is the amplitude ratio, not its logarithm.</p>",
    "C": "<p>It is the remaining fraction.</p>",
@@ -482,9 +482,9 @@ Feynman.add('1-24', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 14,
-  "why": "<p>At zero added resistor, real circuits retain winding, source, switch, and wiring loss.</p><p>The slope also checks the assumed inductance through <i>1/(2L)</i>.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">R_{\\rm fixed}</span> collect the series losses present before adding a resistor. The fitted rate in the underdamped regime should satisfy</p><span class=\"fl-display\">\\alpha=\\frac{R_{\\rm added}}{2L}+\\frac{R_{\\rm fixed}}{2L}.</span><p>The vertical intercept is a decay rate. Multiply it by <span class=\"fl-inline\">2L</span> to estimate the fixed resistance. The slope independently checks the assumed inductance.</p>",
   "other": {
-   "B": "<p>Capacitance sign is unrelated to the resistance-axis intercept.</p>",
+   "B": "<p>In this model the decay rate at zero added resistance depends on fixed losses and inductance. Capacitance enters the oscillation frequency.</p>",
    "C": "<p>Scope bandwidth does not create physical series resistance this way.</p>",
    "D": "<p>A ringing circuit stores energy.</p>"
   }

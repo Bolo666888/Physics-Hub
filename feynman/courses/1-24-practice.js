@@ -232,11 +232,12 @@ Feynman.add('1-24', 'practice', {
    "page": 9,
    "prompt": "<p>The logarithmic decrement from same-sign peaks <i>N</i> cycles apart is</p>",
    "choices": [
-    "<i>Nln|x<sub>n</sub>/x<sub>n+N</sub>|</i>.",
-    "<i>(1/N)ln|x<sub>n</sub>/x<sub>n+N</sub>|</i>.",
-    "<i>|x<sub>n</sub>-x<sub>n+N</sub>|/N</i>.",
-    "<i>ln N |x<sub>n</sub>/x<sub>n+N</sub>|</i>."
-   ]
+    "<span class=\"fl-inline\">N\\ln|x_n/x_{n+N}|</span>.",
+    "<span class=\"fl-inline\">\\frac1N\\ln|x_n/x_{n+N}|</span>.",
+    "<span class=\"fl-inline\">|x_n-x_{n+N}|/N</span>.",
+    "<span class=\"fl-inline\">(\\ln N)|x_n/x_{n+N}|</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-22",
@@ -265,22 +266,24 @@ Feynman.add('1-24', 'practice', {
    "page": 9,
    "prompt": "<p>If amplitude decays as <i>e<sup>−β t</sup></i>, the weak-damping energy envelope decays as</p>",
    "choices": [
-    "<i>e<sup>−β t/2</sup></i>.",
-    "<i>e<sup>+β t</sup></i>.",
+    "<span class=\"fl-inline\">e^{-\\beta t/2}</span>.",
+    "<span class=\"fl-inline\">e^{+\\beta t}</span>.",
     "a constant.",
-    "<i>e<sup>−2β t</sup></i>."
-   ]
+    "<span class=\"fl-inline\">e^{-2\\beta t}</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-25",
    "page": 10,
-   "prompt": "<p>Across a finite ideal switch step, which pair is continuous?</p>",
+   "prompt": "<p>For ideal circuit elements with finite currents and voltages at a switching step, which pair of quantities must remain continuous regardless of the circuit layout?</p>",
    "choices": [
     "Resistor voltage and resistor current.",
     "Capacitor voltage and inductor current.",
     "Capacitor current and inductor voltage.",
     "Every circuit voltage and current."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -307,13 +310,14 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-28",
    "page": 10,
-   "prompt": "<p>What is the critical series resistance?</p>",
+   "prompt": "<p>In a series RLC circuit, what total series resistance gives critical damping?</p>",
    "choices": [
-    "<i>√(LC)</i>",
-    "<i>2/√(LC)</i>",
-    "<i>√(L/C)/2</i>",
-    "<i>2√(L/C)</i>"
-   ]
+    "<span class=\"fl-inline\">\\sqrt{LC}</span>",
+    "<span class=\"fl-inline\">2/\\sqrt{LC}</span>",
+    "<span class=\"fl-inline\">\\sqrt{L/C}/2</span>",
+    "<span class=\"fl-inline\">2\\sqrt{L/C}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -351,13 +355,14 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-32",
    "page": 11,
-   "prompt": "<p>Far beyond critical damping, still increasing <i>R</i> can</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">C</span> fixed in a series RLC circuit already far into the overdamped regime, what can a further increase in <span class=\"fl-inline\">R</span> do?</p>",
    "choices": [
     "restore ringing.",
     "make current discontinuous.",
     "create a positive unstable root.",
     "make the slow return even more sluggish."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -516,13 +521,14 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-47",
    "page": 14,
-   "prompt": "<p>Successive same-sign RLC voltage deviations are <i>4.0</i>, <i>2.0</i>, and <i>1.0 V</i>. The per-cycle logarithmic decrement is</p>",
+   "prompt": "<p>Three consecutive positive voltage peaks above the final value in a series RLC ringdown are <span class=\"fl-inline\">4.0</span>, <span class=\"fl-inline\">2.0</span> and <span class=\"fl-inline\">1.0\\ \\mathrm V</span>. What is the per-cycle logarithmic decrement?</p>",
    "choices": [
-    "<i>2</i>.",
-    "<i>ln2</i>.",
-    "<i>1/2</i>.",
-    "<i>ln4</i>."
-   ]
+    "<span class=\"fl-inline\">2</span>.",
+    "<span class=\"fl-inline\">\\ln 2</span>.",
+    "<span class=\"fl-inline\">1/2</span>.",
+    "<span class=\"fl-inline\">\\ln 4</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-48",
@@ -538,13 +544,14 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-49",
    "page": 14,
-   "prompt": "<p>If fitted <i>α</i> versus added series resistance is linear with a nonzero intercept, the intercept most plausibly represents</p>",
+   "prompt": "<p>For an underdamped series RLC circuit with fixed <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">C</span>, a plot of the fitted decay rate <span class=\"fl-inline\">\\alpha</span> versus added resistance has a positive vertical intercept. What most plausibly causes it?</p>",
    "choices": [
     "unlisted source, winding, switch, and wiring resistance.",
     "negative capacitance.",
     "an infinite oscilloscope bandwidth.",
     "zero stored energy."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-50",
