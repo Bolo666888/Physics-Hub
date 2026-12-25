@@ -3,13 +3,14 @@ Feynman.add('2-07', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>Inside a charge-free region, which equation must the electrostatic potential satisfy?</p>",
+   "prompt": "<p>Inside a charge-free region of vacuum, which spatial equation must the electrostatic potential satisfy?</p>",
    "choices": [
-    "∇ <i><sup>2</sup>φ=-φ/ε<sub>0</sub></i>",
-    "<i>∂φ/∂ t=0</i> only",
-    "∇ <i>φ=0</i>",
-    "∇ <i><sup>2</sup>φ=0</i>"
-   ]
+    "<span class=\"fl-inline\">\\nabla^2\\phi=-\\phi/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\partial_t\\phi=0</span> alone",
+    "<span class=\"fl-inline\">\\nabla\\phi=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\nabla^2\\phi=0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('2-07', 'practice', {
     "The electric field is always zero outside a conductor.",
     "Laplace's equation applies only to spherical conductors.",
     "Boundary data are needed to select one harmonic solution."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-07', 'practice', {
     "<i>4 V</i>",
     "<i>12 V</i>",
     "<i>3 V</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -39,54 +42,59 @@ Feynman.add('2-07', 'practice', {
    "prompt": "<p>Which observation best validates a numerical electrostatic boundary solution?</p>",
    "choices": [
     "The largest field occurs at the center of every domain.",
-    "The residual shrinks under mesh refinement while boundary values remain satisfied.",
+    "The residual is small, the boundary values are satisfied and the fields converge under mesh refinement.",
     "The contour colors look smooth.",
     "All computed potentials are positive."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>For <i>F(ζ)=U+iV</i> analytic, which pair is a Cauchy-Riemann relation?</p>",
+   "prompt": "<p>For an analytic function <span class=\"fl-inline\">F(x+iy)=U(x,y)+iV(x,y)</span>, which pair gives the Cauchy–Riemann equations?</p>",
    "choices": [
-    "<i>U<sub>x</sub>=V<sub>y</sub></i> and <i>U<sub>y</sub>=-V<sub>x</sub></i>",
-    "<i>U<sub>x</sub>=-U<sub>y</sub></i> and <i>V<sub>x</sub>=-V<sub>y</sub></i>",
-    "<i>U=V</i> everywhere",
-    "<i>U<sub>x</sub>=V<sub>x</sub></i> and <i>U<sub>y</sub>=V<sub>y</sub></i>"
-   ]
+    "<span class=\"fl-inline\">U_x=V_y</span> and <span class=\"fl-inline\">U_y=-V_x</span>",
+    "<span class=\"fl-inline\">U_x=-U_y</span> and <span class=\"fl-inline\">V_x=-V_y</span>",
+    "<span class=\"fl-inline\">U=V</span> everywhere",
+    "<span class=\"fl-inline\">U_x=V_x</span> and <span class=\"fl-inline\">U_y=V_y</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>For <i>F(ζ)=ζ<sup>2</sup></i>, what is its real part?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">\\zeta=x+iy</span>, what is the real part of <span class=\"fl-inline\">F(\\zeta)=\\zeta^2</span>?</p>",
    "choices": [
-    "<i>x-y</i>",
-    "<i>x<sup>2</sup>-y<sup>2</sup></i>",
-    "<i>2xy</i>",
-    "<i>x<sup>2</sup>+y<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">x-y</span>",
+    "<span class=\"fl-inline\">x^2-y^2</span>",
+    "<span class=\"fl-inline\">2xy</span>",
+    "<span class=\"fl-inline\">x^2+y^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>If <i>U</i> and <i>V</i> are harmonic partners of an analytic function, their level curves normally meet at what angle?</p>",
+   "prompt": "<p>At a point where both gradients are nonzero, how do the level curves of the real and imaginary parts of an analytic function meet?</p>",
    "choices": [
     "Zero degrees.",
     "Forty-five degrees.",
     "A right angle.",
     "An angle determined only by units."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>For <i>φ=K(x<sup>2</sup>-y<sup>2</sup>)</i>, which field is correct?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\phi=K(x^2-y^2)</span> with constant <span class=\"fl-inline\">K</span>, which electric field is correct?</p>",
    "choices": [
-    "<b><i>E</i></b> <i>=-2Kx</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+2Ky</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>",
-    "<b><i>E</i></b> <i>=2Kx</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>-2Ky</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>",
-    "<b><i>E</i></b> <i>=K(x<sup>2</sup>-y<sup>2</sup>)</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span>",
-    "<b><i>E</i></b> <i>=-2Kx</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>-2Ky</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf E=-2Kx\\hat{\\mathbf x}+2Ky\\hat{\\mathbf y}</span>",
+    "<span class=\"fl-inline\">\\mathbf E=2Kx\\hat{\\mathbf x}-2Ky\\hat{\\mathbf y}</span>",
+    "<span class=\"fl-inline\">\\mathbf E=K(x^2-y^2)\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">\\mathbf E=-2Kx\\hat{\\mathbf x}-2Ky\\hat{\\mathbf y}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",

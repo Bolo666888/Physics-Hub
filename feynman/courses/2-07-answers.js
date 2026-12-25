@@ -2,81 +2,81 @@ Feynman.add('2-07', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Gauss's law and <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> reduce to Laplace's equation when volume charge density is zero.</p>",
+  "why": "<p>In charge-free vacuum Gauss's law reads <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span>. Substituting <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span> gives</p><span class=\"fl-display\">-\\nabla\\cdot\\nabla\\phi=-\\nabla^2\\phi=0 .</span><p>A linear potential, for instance, satisfies this equation while producing a nonzero uniform electric field.</p>",
   "other": {
-   "A": "<p>This invents a source proportional to potential and is dimensionally inconsistent without another coefficient. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>Time independence says the problem is static but does not impose the spatial field equation. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>This would require a spatially constant potential and is much stronger than charge-free electrostatics. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>This invents a source proportional to potential and is dimensionally inconsistent without another coefficient.</p>",
+   "B": "<p>Time independence says the problem is static but does not impose the spatial field equation.</p>",
+   "C": "<p>This would require a spatially constant potential and is much stronger than charge-free electrostatics.</p>"
   }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Many harmonic functions exist; conductor potentials, charges, symmetry, and far-field behavior identify the physical one.</p>",
+  "why": "<p>The potentials <span class=\"fl-inline\">\\phi=0</span> and <span class=\"fl-inline\">\\phi=kx</span> are both harmonic, yet their fields differ. Specifying conductor potentials and the outer or far-field boundary conditions distinguishes these candidates. For fixed Dirichlet data their difference must vanish by the maximum principle.</p>",
   "other": {
-   "A": "<p>Static electric boundary-value problems do not require a magnetic field to select the potential. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>Only the field inside an ideal electrostatic conductor is zero; exterior fields can be substantial. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>The equation is local and geometry independent; spherical symmetry merely makes some solutions easy. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Static electric boundary-value problems do not require a magnetic field to select the potential.</p>",
+   "B": "<p>Only the field inside an ideal electrostatic conductor is zero; exterior fields can be substantial.</p>",
+   "C": "<p>The equation is local and geometry independent; spherical symmetry merely makes some solutions easy.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The five-point Laplace stencil sets the node equal to the arithmetic mean <i>(8+4+0+0)/4=3</i>.</p>",
+  "why": "<p>Centered second differences on the square grid give four neighbor values minus four times the central potential. Set the sum to zero and solve for the center.</p><span class=\"fl-display\">\\phi_{\\rm new}=\\frac{8+4+0+0}{4}\\,\\mathrm V=3\\,\\mathrm V</span><p>It lies between the smallest and largest neighboring values, as required.</p>",
   "other": {
-   "A": "<p>This divides the sum by six even though the two-dimensional stencil has four nearest neighbors. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>This is the median-like middle value, not the required neighbor average. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>This adds rather than averages the neighbors and violates the maximum principle. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>This divides the sum by six even though the two-dimensional stencil has four nearest neighbors.</p>",
+   "B": "<p>One neighbor happens to be at 4 volts. Using it as the center would give a neighbor sum of 12 volts against a required 16 volts.</p>",
+   "C": "<p>This adds rather than averages the neighbors and violates the maximum principle.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Convergence and residual checks test the equation and boundary data independently.</p>",
+  "why": "<p>A small discrete residual tests the interior equation. Checking the prescribed potentials tests the boundaries independently. Finally, compare the field at fixed physical points on successive meshes. A solution can satisfy a coarse stencil accurately while still resolving the geometry poorly.</p>",
   "other": {
-   "A": "<p>No universal theorem puts the maximum field at the center; geometry controls it. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Visual smoothness can hide a wrong boundary, coarse mesh, or systematic discretization error. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Potential's additive reference and electrode signs make positivity irrelevant to correctness. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>No universal theorem puts the maximum field at the center; geometry controls it.</p>",
+   "C": "<p>Visual smoothness can hide a wrong boundary, coarse mesh, or systematic discretization error.</p>",
+   "D": "<p>Potential's additive reference and electrode signs make positivity irrelevant to correctness.</p>"
   }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 6,
-  "why": "<p>These derivative relations follow from the existence of a direction-independent complex derivative.</p>",
+  "why": "<p>A complex derivative computed along the real axis is <span class=\"fl-inline\">U_x+iV_x</span>. Taking the increment along the imaginary axis gives <span class=\"fl-inline\">(U_y+iV_y)/i=V_y-iU_y</span>. Equating the two real parts and the two imaginary parts gives</p><span class=\"fl-display\">U_x=V_y,\\qquad U_y=-V_x.</span>",
   "other": {
-   "B": "<p>These constrain each function separately and are not the analyticity conditions. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Analytic real and imaginary parts need not have equal values; they are linked through derivatives. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>This would make the gradients identical rather than rotated by ninety degrees. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>These constrain each function separately and are not the analyticity conditions.</p>",
+   "C": "<p>Analytic real and imaginary parts need not have equal values; they are linked through derivatives.</p>",
+   "D": "<p>This would make the gradients identical rather than rotated by ninety degrees.</p>"
   }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Expanding <i>(x+iy)<sup>2</sup></i> gives <i>x<sup>2</sup>-y<sup>2</sup>+2ixy</i>.</p>",
+  "why": "<p>Square the complex coordinate and separate the real and imaginary terms. The factor <span class=\"fl-inline\">i^2=-1</span> reverses the sign of the <span class=\"fl-inline\">y^2</span> term.</p><span class=\"fl-display\">(x+iy)^2=(x^2-y^2)+i(2xy)</span><p>The real part passes a second check since its Laplacian is <span class=\"fl-inline\">2-2=0</span>.</p>",
   "other": {
-   "A": "<p>This is linear and does not result from squaring the complex coordinate. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>This is the imaginary part, not the real part. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>This loses the factor <i>i<sup>2</sup>=-1</i> and is not harmonic away from a source. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>This is linear and does not result from squaring the complex coordinate.</p>",
+   "C": "<p>This is the imaginary part, not the real part.</p>",
+   "D": "<p>The squared modulus <span class=\"fl-inline\">x^2+y^2</span> has Laplacian four. It cannot be a harmonic real part in any open region.</p>"
   }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The Cauchy-Riemann relations make ∇ <i>U·</i> ∇ <i>V=0</i> wherever both gradients are defined and nonzero.</p>",
+  "why": "<p>The Cauchy–Riemann equations make the gradients orthogonal. Substitution gives</p><span class=\"fl-display\">\\nabla U\\cdot\\nabla V=V_y V_x-V_x V_y=0.</span><p>Each gradient is normal to its own contour. When neither gradient vanishes, rotating both normals by a right angle preserves the angle between them.</p>",
   "other": {
-   "A": "<p>That would make the two curve families tangent rather than orthogonal. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>No fixed forty-five-degree relation follows from analyticity. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Units do not determine geometry; the derivative relations do. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>That would make the two curve families tangent rather than orthogonal.</p>",
+   "B": "<p>No fixed forty-five-degree relation follows from analyticity.</p>",
+   "D": "<p>Units do not determine geometry; the derivative relations do.</p>"
   }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The electrostatic field is minus the gradient; the two derivatives have opposite signs.</p>",
+  "why": "<p>Differentiate with respect to one coordinate at a time, keeping the other fixed. The two partial derivatives are <span class=\"fl-inline\">2Kx</span> and <span class=\"fl-inline\">-2Ky</span>. Negating both gives</p><span class=\"fl-display\">\\mathbf E=-2Kx\\,\\hat{\\mathbf x}+2Ky\\,\\hat{\\mathbf y}.</span><p>The divergence check gives <span class=\"fl-inline\">-2K+2K=0</span>.</p>",
   "other": {
-   "B": "<p>This is the gradient rather than minus the gradient. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>This mistakes potential for a one-component field and has incorrect units and geometry. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>The derivative of <i>-Ky<sup>2</sup></i> is negative, so the extra minus in <i>-</i> ∇ <i>φ</i> makes the <i>y</i> component positive. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>This is the gradient rather than minus the gradient.</p>",
+   "C": "<p>This mistakes potential for a one-component field and has incorrect units and geometry.</p>",
+   "D": "<p>In <span class=\"fl-inline\">E_y=-\\partial_y\\phi</span> the outer minus sign cancels the sign of the <span class=\"fl-inline\">-Ky^2</span> derivative.</p>"
   }
  },
  "MCQ-09": {
