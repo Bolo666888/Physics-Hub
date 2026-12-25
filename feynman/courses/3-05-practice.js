@@ -660,25 +660,29 @@ Feynman.add('3-05', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "The three amplitude laws",
-   "prompt": "<p>A complete base <i>{|i</i>⟩<i>}</i> is used to analyze arbitrary states <i>|φ</i>⟩ and <i>|χ</i>⟩.</p><p><b>(a) (3 points)</b> State orthonormality, completeness in amplitude form, and conjugate reciprocity.</p><p><b>(b) (3 points)</b> Set <i>|φ</i>⟩<i>=|j</i>⟩ in completeness and show how orthonormality collapses the sum.</p><p><b>(c) (3 points)</b> Set <i>χ=φ</i>, use reciprocity, and derive <i>Σ<sub>i</sub>|</i>⟨ <i>i|φ</i>⟩<i>|<sup>2</sup>=1</i> for a normalized state.</p><p><b>(d) (3 points)</b> Explain why omitting one base state can look like probability loss and why a different complete basis gives the same inner product.</p>"
+   "prompt": "<p>A complete base <i>{|i</i>⟩<i>}</i> is used to analyze arbitrary states <i>|φ</i>⟩ and <i>|χ</i>⟩.</p><p><b>(a) (3 points)</b> State orthonormality, completeness in amplitude form, and conjugate reciprocity.</p><p><b>(b) (3 points)</b> Set <i>|φ</i>⟩<i>=|j</i>⟩ in completeness and show how orthonormality collapses the sum.</p><p><b>(c) (3 points)</b> Set <i>χ=φ</i>, use reciprocity, and derive <i>Σ<sub>i</sub>|</i>⟨ <i>i|φ</i>⟩<i>|<sup>2</sup>=1</i> for a normalized state.</p><p><b>(d) (3 points)</b> Explain why omitting one base state can look like probability loss and why a different complete basis gives the same inner product.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "State components, expectation, and phase",
-   "prompt": "<p>A prepared spin-one state has <i>S</i>-basis components proportional to <i>(1,i,2)</i>, ordered as <i>+S,0S,-S</i>.</p><p><b>(a) (3 points)</b> Normalize the state and find all direct <i>S</i>-basis probabilities.</p><p><b>(b) (3 points)</b> Using eigenvalues <i>+</i>ℏ<i>,0,-</i>ℏ, calculate ⟨ <i>S<sub>S</sub></i>⟩.</p><p><b>(c) (3 points)</b> Show that multiplying the full state by <i>e<sup>iγ</sup></i> changes no probability, and distinguish this from changing only the middle component's phase.</p><p><b>(d) (3 points)</b> A test ket has components <i>(1,1,-1)/√(3)</i>. Calculate the transmission probability.</p>"
+   "prompt": "<p>A prepared spin-one state has <i>S</i>-basis components proportional to <i>(1,i,2)</i>, ordered as <i>+S,0S,-S</i>.</p><p><b>(a) (3 points)</b> Normalize the state and find all direct <i>S</i>-basis probabilities.</p><p><b>(b) (3 points)</b> Using eigenvalues <i>+</i>ℏ<i>,0,-</i>ℏ, calculate ⟨ <i>S<sub>S</sub></i>⟩.</p><p><b>(c) (3 points)</b> Show that multiplying the full state by <i>e<sup>iγ</sup></i> changes no probability, and distinguish this from changing only the middle component's phase.</p><p><b>(d) (3 points)</b> A test ket has components <i>(1,1,-1)/√(3)</i>. Calculate the transmission probability.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "A controlled three-path phase",
-   "prompt": "<p>Three coherent channel products to one selected final output are initially <i>1/3,1/3,1/3</i>. The middle path acquires phase <i>e<sup>iδ</sup></i>.</p><p><b>(a) (3 points)</b> Find the original amplitude and probability.</p><p><b>(b) (3 points)</b> Derive the amplitude and probability for general <i>δ</i>.</p><p><b>(c) (3 points)</b> Evaluate the result at <i>δ=π</i> and compare it with the original.</p><p><b>(d) (3 points)</b> If independent phase noise fully destroys coherence while retaining every path, find the output probability from the self terms.</p>"
+   "prompt": "<p>Three coherent channel products to one selected final output are initially <i>1/3,1/3,1/3</i>. The middle path acquires phase <i>e<sup>iδ</sup></i>.</p><p><b>(a) (3 points)</b> Find the original amplitude and probability.</p><p><b>(b) (3 points)</b> Derive the amplitude and probability for general <i>δ</i>.</p><p><b>(c) (3 points)</b> Evaluate the result at <i>δ=π</i> and compare it with the original.</p><p><b>(d) (3 points)</b> If independent phase noise fully destroys coherence while retaining every path, find the output probability from the self terms.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Partial which-path records",
-   "prompt": "<p>Two channel amplitudes to one final detector are <i>a=b=1/2</i>. Their normalized apparatus records have real overlap ⟨ <i>D<sub>b</sub>|D<sub>a</sub></i>⟩<i>=g</i>, with <i>0≤ g≤1</i>.</p><p><b>(a) (3 points)</b> Write the joint state contribution and derive the detector probability after the records are ignored.</p><p><b>(b) (3 points)</b> Evaluate the probability for <i>g=1</i>, <i>g=1/2</i>, and <i>g=0</i>.</p><p><b>(c) (3 points)</b> Interpret the three cases in terms of interference visibility and distinguishability.</p><p><b>(d) (3 points)</b> Explain how conditioning on a superposition measurement of the record can reveal interference subsets even when the unsorted result has reduced contrast.</p>"
+   "prompt": "<p>Two channel amplitudes to one final detector are <i>a=b=1/2</i>. Their normalized apparatus records have real overlap ⟨ <i>D<sub>b</sub>|D<sub>a</sub></i>⟩<i>=g</i>, with <i>0≤ g≤1</i>.</p><p><b>(a) (3 points)</b> Write the joint state contribution and derive the detector probability after the records are ignored.</p><p><b>(b) (3 points)</b> Evaluate the probability for <i>g=1</i>, <i>g=1/2</i>, and <i>g=0</i>.</p><p><b>(c) (3 points)</b> Interpret the three cases in terms of interference visibility and distinguishability.</p><p><b>(d) (3 points)</b> Explain how conditioning on a superposition measurement of the record can reveal interference subsets even when the unsorted result has reduced contrast.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
