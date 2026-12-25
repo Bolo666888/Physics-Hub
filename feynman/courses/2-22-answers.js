@@ -62,67 +62,67 @@ Feynman.add('2-22', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The conjugate makes the result depend on voltage-current phase difference.</p>"
+  "why": "<p>Let the rms phasors have phases <span class=\"fl-inline\">\\phi_V</span> and <span class=\"fl-inline\">\\phi_I</span>. The conjugate in <span class=\"fl-inline\">S=\\tilde V\\tilde I^*</span> subtracts these phases. Its real part is the average power and its imaginary part is reactive power under the passive sign convention.</p>"
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Stored energy returns during the opposite part of the cycle.</p>"
+  "why": "<p>An ideal inductor or capacitor stores energy for part of the cycle and returns it later. Its current is in quadrature with its voltage, so the average of their product over a cycle is zero.</p>"
  },
  "MCQ-15": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Only the in-phase current contributes to average power.</p>"
+  "why": "<p>Average power is <span class=\"fl-inline\">P=V_{\\rm rms}I_{\\rm rms}\\cos\\phi</span>. Dividing by apparent power <span class=\"fl-inline\">V_{\\rm rms}I_{\\rm rms}</span> gives the power factor. The phase angle <span class=\"fl-inline\">\\phi</span> measures how much of the current is in phase with the voltage.</p>"
  },
  "MCQ-16": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Self-similarity produces an algebraic recurrence for input impedance.</p>"
+  "why": "<p>Call the impedance of the entire ladder <span class=\"fl-inline\">Z</span>. The remainder beyond its first cell has exactly the same construction, so it too has input impedance <span class=\"fl-inline\">Z</span>. Adding the first cell therefore produces an equation of the form <span class=\"fl-inline\">Z=F(Z)</span>.</p>"
  },
  "MCQ-17": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Algebra alone does not encode which branch connects to the passive limit.</p>"
+  "why": "<p>A quadratic may offer two algebraic values. A passive input cannot supply steady power, so its real part must be nonnegative. When that test alone is inconclusive, track the solution from a known limit, such as a ladder with small positive losses.</p>"
  },
  "MCQ-18": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The output is across the shunt capacitor in a series divider.</p>"
+  "why": "<p>With the output across the capacitor, the voltage divider gives <span class=\"fl-inline\">H=Z_C/(R+Z_C)</span>. Substitute <span class=\"fl-inline\">Z_C=1/(i\\omega C)</span> and multiply top and bottom by <span class=\"fl-inline\">i\\omega C</span> to obtain <span class=\"fl-inline\">H=1/(1+i\\omega RC)</span>.</p>"
  },
  "MCQ-19": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Half power means squared voltage ratio is one half for equal resistive loading.</p>"
+  "why": "<p>For the normalized RC low-pass response, <span class=\"fl-inline\">|H|^2=1/(1+\\omega^2R^2C^2)</span>. At <span class=\"fl-inline\">\\omega RC=1</span> this is <span class=\"fl-inline\">1/2</span>. Taking the positive square root gives a voltage ratio of <span class=\"fl-inline\">1/\\sqrt2</span>.</p>"
  },
  "MCQ-20": {
   "answer": "B",
   "page": 12,
-  "why": "<p>A series capacitor approaches an open at low frequency.</p>"
+  "why": "<p>A simple high-pass divider has a series capacitor and a resistor across the output. Slow variations see a large capacitive impedance, so the current through the resistor and the output voltage are both small.</p>"
  },
  "MCQ-21": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Finite networks have continuous frequency responses and loading matters.</p>"
+  "why": "<p>In a first-order filter the gain varies smoothly. One common reference is where the magnitude falls to <span class=\"fl-inline\">1/\\sqrt2</span> of its passband value. The source, load and chosen reference all matter when quoting a cutoff.</p>"
  },
  "MCQ-22": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Voltage ratios use twenty times the base-ten logarithm.</p>"
+  "why": "<p>For equal resistances, power varies as voltage squared. A voltage ratio of <span class=\"fl-inline\">0.1</span> gives a power ratio of <span class=\"fl-inline\">0.01</span>. Hence the level change is <span class=\"fl-inline\">10\\log_{10}(0.01)=-20\\,\\mathrm{dB}</span>. The attenuation magnitude is <span class=\"fl-inline\">20\\,\\mathrm{dB}</span>.</p>"
  },
  "MCQ-23": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Voltage and current transform inversely, so their ratio gains two turns-ratio factors.</p>"
+  "why": "<p>If <span class=\"fl-inline\">n=N_p/N_s</span>, the primary voltage is <span class=\"fl-inline\">n</span> times the secondary voltage. For currents directed into the primary and out of the secondary, <span class=\"fl-inline\">I_p=I_s/n</span>. Dividing gives <span class=\"fl-inline\">Z_{\\rm in}=n^2 Z_L</span>.</p>"
  },
  "MCQ-24": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Dot convention fixes relative induced-voltage polarity.</p>"
+  "why": "<p>With the reference arrows held fixed, reversing one winding’s dot changes the sign of the induced voltage due to the other winding. Both mutual terms change sign. The self-inductances depend on each coil’s own flux linkage and stay positive.</p>"
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Propagation delay and distributed storage then cannot be assigned to isolated nodes and branches.</p>"
+  "why": "<p>A lumped node is assigned one instantaneous voltage. If the propagation time across the structure is a significant fraction of a period, different locations see different phases. Then the distributed electric and magnetic fields matter.</p>"
  },
  "MCQ-26": {
   "answer": "D",
@@ -187,67 +187,67 @@ Feynman.add('2-22', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The conjugate makes the result depend on voltage-current phase difference. In the changed situation, Zero.</p>"
+  "why": "<p>Reactive power is <span class=\"fl-inline\">Q=V_{\\rm rms}I_{\\rm rms}\\sin(\\phi_V-\\phi_I)</span>. Equal phases make the sine zero. The circuit can still absorb positive average power because the cosine is then one.</p>"
  },
  "MCQ-39": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Stored energy returns during the opposite part of the cycle. In the changed situation, Positive average dissipation appears.</p>"
+  "why": "<p>The reactive part still returns all the energy it stores each cycle. The added resistor converts energy into heat at rate <span class=\"fl-inline\">I_{\\rm rms}^2R</span>, which is positive for any nonzero rms current.</p>"
  },
  "MCQ-40": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Only the in-phase current contributes to average power. In the changed situation, It approaches its minimum magnitude.</p>"
+  "why": "<p>At fixed real power and rms voltage, <span class=\"fl-inline\">I_{\\rm rms}=P/(V_{\\rm rms}\\cos\\phi)</span>. Increasing the power factor reduces the current needed for the same useful power. The minimum is <span class=\"fl-inline\">P/V_{\\rm rms}</span>.</p>"
  },
  "MCQ-41": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Self-similarity produces an algebraic recurrence for input impedance. In the changed situation, Reflection from the far end.</p>"
+  "why": "<p>The last cell sees the same impedance that another infinite stretch of ladder would present. A wave reaches the termination without seeing an impedance mismatch, so the backward wave is suppressed.</p>"
  },
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Algebra alone does not encode which branch connects to the passive limit. In the changed situation, It should approach continuously from the passive branch.</p>"
+  "why": "<p>Start with positive loss and choose the root that absorbs power and gives a decaying response into the ladder. Follow it continuously as loss decreases. This fixes the direction in which a propagating mode carries energy in the limit.</p>"
  },
  "MCQ-43": {
   "answer": "C",
   "page": 26,
-  "why": "<p>The output is across the shunt capacitor in a series divider. In the changed situation, One.</p>"
+  "why": "<p>At low frequency almost no current flows. The voltage drop across <span class=\"fl-inline\">R</span> tends to zero, so nearly the whole input appears across <span class=\"fl-inline\">C</span>. Equivalently, <span class=\"fl-inline\">1/|1+i\\omega RC|</span> approaches one.</p>"
  },
  "MCQ-44": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Half power means squared voltage ratio is one half for equal resistive loading. In the changed situation, A lag of one eighth cycle.</p>"
+  "why": "<p>At the break frequency <span class=\"fl-inline\">\\omega RC=1</span>, so <span class=\"fl-inline\">H=1/(1+i)</span>. The denominator has phase <span class=\"fl-inline\">+45^\\circ</span>. Its reciprocal has phase <span class=\"fl-inline\">-45^\\circ</span>, a lag of <span class=\"fl-inline\">45/360=1/8</span> cycle.</p>"
  },
  "MCQ-45": {
   "answer": "A",
   "page": 27,
-  "why": "<p>A series capacitor approaches an open at low frequency. In the changed situation, One.</p>"
+  "why": "<p>The series capacitor’s impedance tends to zero. The resistor then receives almost the full source voltage. The transfer function <span class=\"fl-inline\">i\\omega RC/(1+i\\omega RC)</span> tends to one.</p>"
  },
  "MCQ-46": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Finite networks have continuous frequency responses and loading matters. In the changed situation, The measured cutoff and phase can shift.</p>"
+  "why": "<p>A probe capacitance <span class=\"fl-inline\">C_p</span> changes the time constant to <span class=\"fl-inline\">R(C+C_p)</span>. The new cutoff <span class=\"fl-inline\">1/[2\\pi R(C+C_p)]</span> is lower. The phase also changes at a fixed nonzero frequency, even if the probe resistance is very large.</p>"
  },
  "MCQ-47": {
   "answer": "A",
   "page": 28,
-  "why": "<p>Voltage ratios use twenty times the base-ten logarithm. In the changed situation, Minus ten decibels.</p>"
+  "why": "<p>The ratio is already a power ratio. Use <span class=\"fl-inline\">10\\log_{10}(P_{\\rm out}/P_{\\rm in})</span>. Since <span class=\"fl-inline\">\\log_{10}(0.1)=-1</span>, the change is <span class=\"fl-inline\">-10\\,\\mathrm{dB}</span>. Another squaring would count the voltage-to-power conversion twice.</p>"
  },
  "MCQ-48": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Voltage and current transform inversely, so their ratio gains two turns-ratio factors. In the changed situation, It becomes four times as large.</p>"
+  "why": "<p>The reflected impedance contains the square of the turns ratio. Replacing <span class=\"fl-inline\">n</span> by <span class=\"fl-inline\">2n</span> gives <span class=\"fl-inline\">(2n)^2 Z_L=4n^2 Z_L</span>. The load’s impedance angle stays the same.</p>"
  },
  "MCQ-49": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Dot convention fixes relative induced-voltage polarity. In the changed situation, The physical predictions, after all sign definitions are transformed together.</p>"
+  "why": "<p>Reversing reference arrows replaces the signed current coordinates by their negatives. It leaves the actual charge motion, induced voltage between fixed terminals and stored magnetic energy unchanged. A prediction that changes under relabeling signals a sign error.</p>"
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Propagation delay and distributed storage then cannot be assigned to isolated nodes and branches. In the changed situation, The lumped approximation generally improves.</p>"
+  "why": "<p>The phase accumulated along a length <span class=\"fl-inline\">\\ell</span> is <span class=\"fl-inline\">2\\pi\\ell/\\lambda</span>. Halving <span class=\"fl-inline\">\\ell</span> at fixed wavelength halves that phase. The single-voltage description becomes more accurate when the resulting phase differences are small.</p>"
  },
  "FRQ-01": {
   "page": 31,

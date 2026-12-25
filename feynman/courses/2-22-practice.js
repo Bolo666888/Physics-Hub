@@ -153,7 +153,8 @@ Feynman.add('2-22', 'practice', {
     "<span class=\"fl-inline\">\\tilde{V}</span><span class=\"fl-inline\">\\tilde{I}</span>.",
     "<i>V/I</i>.",
     "<i>I/V</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-14",
@@ -164,7 +165,8 @@ Feynman.add('2-22', 'practice', {
     "Always negative.",
     "Zero.",
     "Equal to apparent power."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
@@ -175,7 +177,8 @@ Feynman.add('2-22', 'practice', {
     "The cosine of voltage-current phase difference.",
     "The impedance magnitude in ohms.",
     "The energy stored per volt."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -186,7 +189,8 @@ Feynman.add('2-22', 'practice', {
     "Kirchhoff's rules cease to apply immediately.",
     "Its termination is always a short.",
     "Removing one cell leaves an identical infinite remainder."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
@@ -197,18 +201,20 @@ Feynman.add('2-22', 'practice', {
     "By discarding all complex roots.",
     "By alphabetic order.",
     "By passivity and limiting behavior."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>What is the first-order RC low-pass transfer function?</p>",
+   "prompt": "<p>What is the first-order transfer function for an unloaded series RC low-pass filter with output across the capacitor, using <span class=\"fl-inline\">e^{i\\omega t}</span>?</p>",
    "choices": [
     "<i>1/(1+iω RC)</i>.",
     "<i>iω RC/(1+iω RC)</i>.",
     "<i>1+iω RC</i>.",
     "<i>R+C+iω</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-19",
@@ -219,7 +225,8 @@ Feynman.add('2-22', 'practice', {
     "Zero.",
     "Two.",
     "One half of power and voltage simultaneously."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-20",
@@ -230,7 +237,8 @@ Feynman.add('2-22', 'practice', {
     "It suppresses slowly varying input.",
     "It passes direct current unchanged.",
     "It has no phase response."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-21",
@@ -241,18 +249,20 @@ Feynman.add('2-22', 'practice', {
     "The frequency where all components dissipate no energy.",
     "A declared reference point on a continuous response.",
     "A universal point independent of source and load."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>For equal resistances, a voltage ratio of one tenth corresponds to what attenuation?</p>",
+   "prompt": "<p>For equal resistances, the output-to-input voltage ratio is one tenth. What is the signed level change in decibels?</p>",
    "choices": [
     "Minus twenty decibels.",
     "Minus ten decibels.",
     "Plus twenty decibels.",
     "Minus one decibel."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-23",
@@ -263,18 +273,20 @@ Feynman.add('2-22', 'practice', {
     "By its reciprocal regardless of port definition.",
     "By the square of the turns ratio.",
     "It leaves every load unchanged."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>What does reversing one coupled-coil dot change?</p>",
+   "prompt": "<p>With current and voltage references fixed, what changes in the coupled-coil equations when the relative winding polarity is reversed?</p>",
    "choices": [
     "The signs of mutual terms.",
     "Both self-inductances become negative.",
     "Frequency becomes zero.",
     "The coupling magnitude must exceed one."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-25",
@@ -285,7 +297,8 @@ Feynman.add('2-22', 'practice', {
     "Only at zero frequency.",
     "Whenever complex numbers are used.",
     "When phase changes appreciably across the structure."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>The current phase equals voltage phase. What is reactive power?</p>",
+   "prompt": "<p>In a sinusoidal circuit, current and voltage have the same phase. What is the reactive power?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It equals the apparent power.",
     "Zero.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It is negative and equal in magnitude to the real power.",
+    "It is one half of the apparent power."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>A small series resistance is added. What happens?</p>",
+   "prompt": "<p>A small positive series resistance is added to an ideal reactance carrying nonzero sinusoidal current. What happens to the average power absorbed by the combination?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Average absorption stays zero.",
+    "The combination delivers average power to the source.",
+    "The resistance affects only the stored energy.",
     "Positive average dissipation appears."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 11,
    "prompt": "<p>Power factor approaches one at fixed real power and voltage. What happens to required current?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It increases without limit.",
+    "It falls to zero.",
+    "It remains fixed because real power is fixed.",
     "It approaches its minimum magnitude."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>A finite ladder is terminated in the fixed-point value. What is reduced?</p>",
+   "prompt": "<p>A finite uniform ladder carrying a traveling wave is terminated in the input impedance of the corresponding infinite ladder. What is reduced?</p>",
    "choices": [
     "Reflection from the far end.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The propagation time through each cell.",
+    "The number of reactive elements per cell.",
+    "The frequency of the incident wave."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Loss tends to zero from positive values. What should the selected root do?</p>",
+   "prompt": "<p>In an infinite passive ladder, the loss in each cell is reduced smoothly toward zero. How should you select the limiting impedance root?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Switch branches whenever the imaginary part changes sign.",
+    "Choose the root with the largest magnitude at every step.",
+    "Set the real part to zero in every lossless passband.",
     "It should approach continuously from the passive branch."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Angular frequency approaches zero. What does gain approach?</p>",
+   "prompt": "<p>As the drive frequency tends to zero in an unloaded RC low-pass divider with output across the capacitor, what does the voltage-gain magnitude approach?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Zero.",
+    "One half.",
     "One.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The resistance in ohms."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What phase accompanies the ideal first-order break?</p>",
+   "prompt": "<p>What phase shift does an ideal first-order RC low-pass filter produce at its break frequency?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A lead of one eighth cycle.",
+    "A lag of one quarter cycle.",
     "A lag of one eighth cycle.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Zero phase shift."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>Frequency becomes very large in the ideal CR divider. What does gain approach?</p>",
+   "prompt": "<p>In an ideal CR high-pass divider with output across the resistor, what does the voltage-gain magnitude approach as frequency becomes very large?</p>",
    "choices": [
     "One.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Zero.",
+    "One half.",
+    "A value that grows in proportion to frequency."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>The output instrument adds capacitance. What may happen?</p>",
+   "prompt": "<p>A measuring instrument adds capacitance in parallel with the output of an RC low-pass filter. What can happen to the measured response?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Only the DC gain can change.",
     "The measured cutoff and phase can shift.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Adding capacitance necessarily raises the cutoff.",
+    "A probe of infinite resistance has no effect at any frequency."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Power ratio is one tenth. What is its level?</p>",
+   "prompt": "<p>If output power is one tenth of input power, what is the signed level change in decibels?</p>",
    "choices": [
     "Minus ten decibels.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Minus twenty decibels.",
+    "Plus ten decibels.",
+    "Minus one decibel."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Turns ratio doubles with the same secondary load. What happens to primary input impedance?</p>",
+   "prompt": "<p>The primary-to-secondary turns ratio of an ideal transformer doubles with its secondary load fixed. What happens to the primary input impedance?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It doubles.",
+    "It falls to one quarter of its former value.",
     "It becomes four times as large.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It is unchanged because the secondary load is unchanged."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Both current reference arrows also reverse consistently. What must be preserved?</p>",
+   "prompt": "<p>Both current reference arrows are reversed while the coupled coils and their physical connections stay fixed. If all equations are transformed consistently, what must be preserved?</p>",
    "choices": [
     "The physical predictions, after all sign definitions are transformed together.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Each current’s old numerical sign.",
+    "A reversal of the energy flow in both coils.",
+    "A negative value of each self-inductance."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>The physical size is halved at fixed frequency. What trend follows?</p>",
+   "prompt": "<p>A circuit’s linear dimensions are halved at fixed frequency in the same medium. How does this affect the validity of the lumped approximation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The approximation worsens because the wavelength is halved too.",
     "The lumped approximation generally improves.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The phase variation doubles.",
+    "Only the operating frequency can affect the approximation."
+   ],
+   "section": "3"
   },
   {
    "id": "FRQ-01",
