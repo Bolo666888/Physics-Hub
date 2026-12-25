@@ -709,31 +709,36 @@ Feynman.add('2-35', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Demagnetization numerical path",
-   "prompt": "<p>A salt is isolated at <i>B<sub>i</sub>,T<sub>i</sub></i> and slowly reduced to <i>B<sub>f</sub></i> in the ideal regime.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A salt is isolated at <span class=\"fl-inline\">B_i=1.20\\,\\mathrm T</span> and <span class=\"fl-inline\">T_i=1.20\\,\\mathrm K</span>. Its applied field is reduced reversibly to <span class=\"fl-inline\">B_f=0.050\\,\\mathrm T</span>. Assume independent moments and negligible other heat capacities initially.</p><p><b>(a) (3 points)</b> Explain why the spin entropy fixes a ratio of field to temperature.</p><p><b>(b) (3 points)</b> Calculate the ideal endpoint.</p><p><b>(c) (3 points)</b> Check the no-change limit and explain why extrapolation to zero field is unreliable.</p><p><b>(d) (3 points)</b> Repeat with the illustrative effective field <span class=\"fl-inline\">B_{\\rm eff}=\\sqrt{B^2+B_{\\rm int}^2}</span> and <span class=\"fl-inline\">B_{\\rm int}=0.030\\,\\mathrm T</span>.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Electron and nuclear stages",
-   "prompt": "<p>Design a conceptual two-stage demagnetization refrigerator.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A conceptual demagnetization refrigerator uses an electronic paramagnet followed by nuclear spins. Consider a representative nuclear moment about <span class=\"fl-inline\">10^{-3}</span> of the electronic one.</p><p><b>(a) (3 points)</b> Compare their Zeeman-to-thermal ratios at equal field and temperature.</p><p><b>(b) (3 points)</b> Describe the sequence of thermal contact and field changes in the two stages.</p><p><b>(c) (3 points)</b> What initial temperature would give the same nuclear polarization parameter as an electronic stage at <span class=\"fl-inline\">1\\,\\mathrm K</span> in the same field?</p><p><b>(d) (3 points)</b> Explain how weak spin–lattice coupling limits useful cooling.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Continuous-wave NMR",
-   "prompt": "<p>A water sample sits in a bias field while a transverse coil is driven and the field is slowly modulated.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>In an elementary continuous-wave NMR measurement, a transverse coil drives protons in water at <span class=\"fl-inline\">8.516\\,\\mathrm{MHz}</span>. The bias field is modulated slowly about a positive mean. Use <span class=\"fl-inline\">|\\gamma_p|/(2\\pi)=42.58\\,\\mathrm{MHz/T}</span> and neglect shielding.</p><p><b>(a) (3 points)</b> Find the resonance field.</p><p><b>(b) (3 points)</b> Under what condition does the modulation cross resonance twice per cycle?</p><p><b>(c) (3 points)</b> Explain how absorption appears in the circuit and how the field is calibrated.</p><p><b>(d) (3 points)</b> What can excessive modulation speed or amplitude do to the signal?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "NMR linewidth",
-   "prompt": "<p>A resonance line is broader than predicted from a measured intrinsic transverse relaxation time.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A weak-drive NMR sample has exponential intrinsic transverse decay time <span class=\"fl-inline\">T_2=80\\,\\mathrm{ms}</span>. The static field varies across the sample with a characteristic spread <span class=\"fl-inline\">2.0\\,\\mu\\mathrm T</span>. Use <span class=\"fl-inline\">|\\gamma|/(2\\pi)=42.58\\,\\mathrm{MHz/T}</span>.</p><p><b>(a) (3 points)</b> Derive the homogeneous absorption linewidth in hertz from the exponential decay.</p><p><b>(b) (3 points)</b> Estimate the frequency spread due to field variation.</p><p><b>(c) (3 points)</b> How can an echo distinguish static dephasing from irreversible transverse decay?</p><p><b>(d) (3 points)</b> Which width can be reduced by improving field uniformity?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "NMR field calibration",
-   "prompt": "<p>A nucleus with known gyromagnetic ratio resonates at a measured ordinary frequency <i>f<sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A nucleus resonates at ordinary frequency <span class=\"fl-inline\">f_0=21.29\\,\\mathrm{MHz}</span>. Its gyromagnetic magnitude is <span class=\"fl-inline\">2.675\\times10^8\\,\\mathrm{rad\\,s^{-1}\\,T^{-1}}</span>.</p><p><b>(a) (3 points)</b> Convert to angular frequency and identify where <span class=\"fl-inline\">2\\pi</span> enters.</p><p><b>(b) (3 points)</b> Calculate the field at the nucleus.</p><p><b>(c) (3 points)</b> What happens if the frequency doubles or the sample contains twice as many of these nuclei?</p><p><b>(d) (3 points)</b> If <span class=\"fl-inline\">B_{\\rm local}=(1-\\sigma_s)B_{\\rm applied}</span>, how does weak positive chemical shielding affect the inferred applied field?</p>",
+   "section": "6"
   }
  ]
 });
