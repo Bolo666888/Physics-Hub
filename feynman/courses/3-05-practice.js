@@ -125,22 +125,24 @@ Feynman.add('3-05', 'practice', {
    "page": 6,
    "prompt": "<p>At <i>α=π/2</i>, what is the coherent amplitude from <i>+S</i> through all <i>T</i> channels to final <i>0S</i> in the ideal balanced apparatus?</p>",
    "choices": [
-    "<i>1/√(2)</i>, retaining only one middle-channel magnitude.",
-    "<i>1/2</i>, adding the outer path probabilities instead of amplitudes.",
+    "<span class=\"fl-inline\">1/\\sqrt2</span>, adding the two outer path magnitudes.",
+    "<span class=\"fl-inline\">1/4</span>, adding the two outer path probabilities.",
     "Zero.",
     "One, because every wide-open apparatus sends every final channel all incident atoms."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Which identity correctly inserts a complete intermediate basis <i>{|i</i>⟩<i>}</i> into a transition amplitude?</p>",
+   "prompt": "<p>Which identity inserts a complete orthonormal intermediate basis <span class=\"fl-inline\">\\{|i\\rangle\\}</span> into a transition amplitude?</p>",
    "choices": [
     "⟨<i>χ|φ</i>⟩<i>=Σ<sub>i</sub>|</i>⟨<i>χ|i</i>⟩<i>|<sup>2</sup>|</i>⟨ <i>i|φ</i>⟩<i>|<sup>2</sup></i>.",
     "⟨<i>χ|φ</i>⟩<i>=Σ<sub>i</sub></i>⟨<i>χ|i</i>⟩⟨ <i>i|φ</i>⟩.",
     "⟨<i>χ|φ</i>⟩<i>=</i>⟨<i>χ|i</i>⟩<i>+</i>⟨ <i>i|φ</i>⟩ for one arbitrary <i>i</i>.",
     "⟨<i>χ|φ</i>⟩<i>=Σ<sub>i</sub></i>⟨ <i>i|χ</i>⟩⟨ <i>i|φ</i>⟩ without conjugating the first factor."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -151,7 +153,8 @@ Feynman.add('3-05', 'practice', {
     "Every pair has equal magnitude <i>1/√(3)</i> because the basis has three members.",
     "The amplitude is a classical conditional probability that must be squared again.",
     "Only neighboring channel labels are orthogonal; the two outer channels overlap."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -162,7 +165,8 @@ Feynman.add('3-05', 'practice', {
     "<i>|c<sub>+</sub>|<sup>2</sup>+|c<sub>-</sub>|<sup>2</sup></i>, the probability of the other channels.",
     "<i>|c<sub>0</sub>|<sup>2</sup></i>.",
     "<i>|c<sub>+</sub>+c<sub>0</sub>+c<sub>-</sub>|<sup>2</sup></i>, adding distinct final outcomes coherently."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
@@ -173,7 +177,8 @@ Feynman.add('3-05', 'practice', {
     "They are the same state because each component has the same magnitude.",
     "They are the same unpolarized mixture because both show three equal direct counts.",
     "They must be orthogonal because exactly one component has the opposite sign."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -414,18 +419,20 @@ Feynman.add('3-05', 'practice', {
     "<i>1/3</i>, because three paths contribute equally as probabilities.",
     "One.",
     "<i>√(3)</i>, obtained by adding three normalized path magnitudes."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 11,
    "prompt": "<p>For propagation from <i>|i</i>⟩ to <i>|f</i>⟩ through a complete basis <i>{|j</i>⟩<i>}</i>, what is the likely consequence of omitting one allowed term from <i>Σ<sub>j</sub></i>⟨ <i>f|j</i>⟩⟨ <i>j|i</i>⟩?</p>",
    "choices": [
-    "The reconstructed amplitude can be wrong and normalization can make probability appear to be lost.",
+    "A missing channel can change the predicted amplitude and reduce the total probability across a complete set of outputs.",
     "The remaining amplitudes automatically rescale themselves to give the exact same answer.",
     "Only a global phase changes, so every probability is guaranteed unchanged.",
     "The omitted state becomes distinguishable and therefore contributes twice."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
@@ -436,18 +443,20 @@ Feynman.add('3-05', 'practice', {
     "⟨<i>φ|χ</i>⟩<i>=-</i>⟨<i>χ|φ</i>⟩ for all spin-one states.",
     "⟨<i>φ|χ</i>⟩<i>=</i>⟨<i>χ|φ</i>⟩<i><sup>*</sup></i>.",
     "⟨<i>φ|χ</i>⟩<i>=|</i>⟨<i>χ|φ</i>⟩<i>|<sup>2</sup></i>, replacing amplitude by probability."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
    "prompt": "<p>Multiplying all three components by <i>e<sup>iγ</sup></i> has what effect on all measurement probabilities?</p>",
    "choices": [
-    "None; it is one common global phase.",
+    "It has no effect because the same phase multiplies the whole state.",
     "It rotates every analyzer physically through angle <i>γ</i>.",
     "It converts the pure state into an equal incoherent mixture.",
     "It multiplies every probability by <i>e<sup>2iγ</sup></i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
@@ -458,7 +467,8 @@ Feynman.add('3-05', 'practice', {
     "<i>1/3</i>, obtained by averaging the three path probabilities.",
     "<i>1</i>, because the component magnitudes match exactly.",
     "<i>0</i>, because one path has an opposite sign."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",

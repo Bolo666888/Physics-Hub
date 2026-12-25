@@ -102,17 +102,17 @@ Feynman.add('3-05', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The two nonzero outer-channel products have equal magnitudes and opposite signs, while the middle product is zero.</p>",
+  "why": "<p>For the lesson's right-angle rotation the <span class=\"fl-inline\">+S</span> column is <span class=\"fl-inline\">(1/2,-1/\\sqrt2,1/2)</span> and the <span class=\"fl-inline\">0S</span> column is <span class=\"fl-inline\">(1/\\sqrt2,0,-1/\\sqrt2)</span>. Multiply matching entries and add,</p><span class=\"fl-display\">\\mathcal A_{0S}=\\frac1{2\\sqrt2}+0-\\frac1{2\\sqrt2}=0.</span><p>The balanced intermediate apparatus restores the input, so this orthogonal output is dark.</p>",
   "other": {
-   "A": "<p>One path does not represent the complete sum.</p>",
-   "B": "<p>Probabilities cannot be substituted for signed products.</p>",
+   "A": "<p>The two outer contributions have opposite signs. Adding their magnitudes loses the relative phase.</p>",
+   "B": "<p>Each outer history has squared magnitude <span class=\"fl-inline\">1/8</span>. Their probability sum describes recorded paths, while this apparatus recombines them coherently.</p>",
    "D": "<p>Identity restores the input, so an orthogonal final state has zero amplitude.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Each complete channel contributes a product amplitude, and all channels are summed coherently.</p>",
+  "why": "<p>Orthonormality and completeness give <span class=\"fl-inline\">\\sum_i|i\\rangle\\langle i|=I</span>. Insert that operator between the final bra and prepared ket,</p><span class=\"fl-display\">\\langle\\chi|\\phi\\rangle=\\sum_i\\langle\\chi|i\\rangle\\langle i|\\phi\\rangle.</span><p>The product is the amplitude for one route. The coherent sum accounts for every intermediate channel exactly once.</p>",
   "other": {
    "A": "<p>That expression is an incoherent probability sum.</p>",
    "C": "<p>One arbitrary state is not a complete resolution.</p>",
@@ -122,7 +122,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 8,
-  "why": "<p>An ideal repeated filter perfectly distinguishes its mutually orthogonal base states.</p>",
+  "why": "<p>The Kronecker delta distinguishes equal indices from unequal ones,</p><span class=\"fl-display\">\\langle j|i\\rangle=\\begin{cases}1&amp;j=i,\\\\0&amp;j\\ne i.\\end{cases}</span><p>Squaring the modulus gives the same two numbers. The selected channel is certain in an immediate retest and all other channels are excluded.</p>",
   "other": {
    "B": "<p>Equal overlaps would not define an orthonormal basis.</p>",
    "C": "<p>The overlap is an amplitude, but its stated values already fix probabilities.</p>",
@@ -132,7 +132,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-14": {
   "answer": "C",
   "page": 8,
-  "why": "<p>A direct basis measurement projects onto <i>0S</i>, whose amplitude is <i>c<sub>0</sub></i>.</p>",
+  "why": "<p>Project the normalized input onto <span class=\"fl-inline\">\\langle0S|</span>. The positive and negative components vanish by orthogonality, leaving <span class=\"fl-inline\">\\langle0S|\\psi\\rangle=c_0</span>. The Born rule gives</p><span class=\"fl-display\">P(0S)=c_0^*c_0=|c_0|^2.</span><p>For example, <span class=\"fl-inline\">c_0=i/2</span> gives <span class=\"fl-inline\">1/4</span> even though the amplitude itself is imaginary.</p>",
   "other": {
    "A": "<p>Probabilities must be real and nonnegative.</p>",
    "B": "<p>That is one minus the requested probability.</p>",
@@ -142,7 +142,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-15": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The relative sign is invisible in direct populations but changes interference; their inner product is <i>1/3</i>, not one or zero.</p>",
+  "why": "<p>Each of the three direct counts has probability <span class=\"fl-inline\">1/3</span> in either state. Their overlap is <span class=\"fl-inline\">(1+1-1)/3=1/3</span>. Testing against the first state would therefore accept the first with probability one and the second with probability <span class=\"fl-inline\">1/9</span>. A coherent measurement reveals the relative sign.</p>",
   "other": {
    "B": "<p>Relative phases are part of a pure state.</p>",
    "C": "<p>Equal populations do not imply a mixture.</p>",
@@ -352,7 +352,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Completeness gives ⟨ <i>+S|+S</i>⟩<i>=1</i> when the wide-open device implements identity.</p>",
+  "why": "<p>To return to the original state the reverse amplitude is the conjugate of the outward one. Thus each path contributes a positive squared overlap to the return amplitude,</p><span class=\"fl-display\">\\mathcal A_{+S}=\\frac14+\\frac12+\\frac14=1.</span><p>Here the paths have no relative phase shifts and the common phase has been set to zero.</p>",
   "other": {
    "A": "<p>Cancellation depends on the chosen final state.</p>",
    "B": "<p>Equal path count does not imply probability averaging.</p>",
@@ -362,7 +362,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-37": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Completeness requires every base state; a missing channel removes a genuine alternative.</p>",
+  "why": "<p>Omitting channel <span class=\"fl-inline\">m</span> replaces the identity with <span class=\"fl-inline\">I-|m\\rangle\\langle m|</span>. The reconstructed amplitude becomes</p><span class=\"fl-display\">\\langle f|i\\rangle-\\langle f|m\\rangle\\langle m|i\\rangle.</span><p>If this omission is made for all final states, their total probability is <span class=\"fl-inline\">1-|\\langle m|i\\rangle|^2</span>. The omission is harmless to a particular amplitude only when its removed contribution vanishes.</p>",
   "other": {
    "B": "<p>No automatic rescaling follows.</p>",
    "C": "<p>The missing contribution need not be a common phase.</p>",
@@ -372,7 +372,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Reversing bra and ket complex-conjugates the inner product and preserves its magnitude.</p>",
+  "why": "<p>In an orthonormal basis <span class=\"fl-inline\">\\langle\\phi|\\chi\\rangle=\\sum_j\\phi_j^*\\chi_j</span>. Reverse the states and conjugate,</p><span class=\"fl-display\">\\langle\\chi|\\phi\\rangle^*=\\sum_j\\chi_j\\phi_j^*=\\langle\\phi|\\chi\\rangle.</span><p>A purely imaginary overlap such as <span class=\"fl-inline\">i/2</span> becomes <span class=\"fl-inline\">-i/2</span> on reversal. Either direction gives probability <span class=\"fl-inline\">1/4</span>.</p>",
   "other": {
    "A": "<p>Complex overlaps need not be real.</p>",
    "B": "<p>Antisymmetry is not a universal state-overlap rule.</p>",
@@ -382,7 +382,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Every outcome amplitude receives the same phase, which cancels in squared magnitude.</p>",
+  "why": "<p>Any final bra acts linearly on a prepared ket. Multiplying the entire ket by <span class=\"fl-inline\">e^{i\\gamma}</span> sends each amplitude <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">e^{i\\gamma}a</span>, so</p><span class=\"fl-display\">|e^{i\\gamma}a|^2=e^{-i\\gamma}e^{i\\gamma}|a|^2=|a|^2.</span><p>Only changing phases relative to one another could alter the interference.</p>",
   "other": {
    "B": "<p>A phase in state space is not automatically a spatial rotation.</p>",
    "C": "<p>Coherence is retained.</p>",
@@ -392,9 +392,9 @@ Feynman.add('3-05', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The amplitude is <i>(1+1-1)/3=1/3</i>, whose square is <i>1/9</i>.</p>",
+  "why": "<p>The matching products of test and preparation amplitudes are <span class=\"fl-inline\">1/3,1/3,-1/3</span>. Sum these before squaring,</p><span class=\"fl-display\">\\mathcal A=\\frac{1+1-1}{3}=\\frac13,</span><span class=\"fl-display\">P=|\\mathcal A|^2=\\frac19.</span><p>An incoherent mixture with the same direct populations would give <span class=\"fl-inline\">1/3</span> because its three contributions add as probabilities.</p>",
   "other": {
-   "B": "<p>That is the corresponding incoherent-mixture result.</p>",
+   "B": "<p>Adding three squared path magnitudes gives <span class=\"fl-inline\">3(1/9)=1/3</span>, which describes a mixture. The given preparation retains the negative relative amplitude.</p>",
    "C": "<p>Matching magnitudes does not guarantee matching phase.</p>",
    "D": "<p>The cancellation is only partial.</p>"
   }
