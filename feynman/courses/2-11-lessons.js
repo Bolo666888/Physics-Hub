@@ -46,7 +46,7 @@ Feynman.add('2-11', 'lessons', [
     "body": "<p><b>Question.</b> Can a gas of polar molecules have zero polarization even though every molecule has a permanent dipole?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. With no aligning influence, isotropically random directions sum to zero in a macroscopic averaging volume.</p>"
+    "answer": "<p><b>Answer.</b> Yes. Polarization is the vector dipole moment per volume. For an isotropic population every orientation is as likely as its opposite, so their contributions cancel in the average.</p><span class=\"fl-display\">\\mathbf P=n\\langle\\mathbf p\\rangle=\\mathbf 0.</span><p>The individual magnitudes can remain large. A finite sample can fluctuate about zero, and an applied field can bias the orientation distribution.</p>"
    },
    {
     "body": "<p><b>Separate neighboring ideas.</b> A permanent moment is a property of the zero-field charge arrangement, whereas an induced moment is the first response of that arrangement to a field. Both can contribute to the measured polarization, but their temperature and frequency signatures differ.</p><p><b>Audit a limiting case.</b> When the applied field tends to zero, induced moments vanish. Permanent molecular moments remain on individual molecules, but an isotropic ensemble still has zero vector average unless ordering persists spontaneously.</p><p><b>Connect theory to data.</b> Measure capacitance at several gas densities and temperatures. Density scaling indicates independent molecular contributions; a strong inverse-temperature part signals orientational polarization, while a nearly temperature-independent part points to electronic distortion.</p>",
@@ -220,7 +220,7 @@ Feynman.add('2-11', 'lessons', [
     "body": "<p><b>Question.</b> Is there one cavity field independent of the cavity's shape?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Bound charge depends on the surface normal. Parallel, perpendicular, spherical, and ellipsoidal cavities expose different depolarization factors.</p>"
+    "answer": "<p><b>Answer.</b> No. The bound surface charge is <span class=\"fl-inline\">\\sigma_b=\\mathbf P\\cdot\\hat{\\mathbf n}</span> with the normal pointing out of the polarized material. For a thin slot whose faces run parallel to <span class=\"fl-inline\">\\mathbf P</span>, the broad faces contribute almost no field. A perpendicular cut exposes the largest charge density. With surrounding polarization fixed, a spherical cavity gives the intermediate correction <span class=\"fl-inline\">\\mathbf P/(3\\epsilon_0)</span>.</p>"
    },
    {
     "body": "<p><b>Separate neighboring ideas.</b> The parallel slot measures the tangential macroscopic field, the perpendicular slot measures a field related to normal displacement, and the spherical cavity gives the Lorentz mean-field correction. Shape decides which bound surface charge is exposed.</p><p><b>Audit a limiting case.</b> When polarization tends to zero, every cavity result reduces to the same vacuum field. When the cavity becomes extremely needle-like or disk-like, the appropriate depolarization factor approaches zero or one along its principal axis.</p><p><b>Connect theory to data.</b> The cavity argument is usually tested indirectly: infer molecular polarizability from a dilute gas, predict a dense liquid's permittivity using the local-field correction, and compare the prediction with capacitance measurements.</p>",

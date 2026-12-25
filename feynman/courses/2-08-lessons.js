@@ -154,10 +154,10 @@ Feynman.add('2-08', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Why use <i>Z(Z-1)</i> rather than <i>Z<sup>2</sup></i> for a light nucleus?</p>",
+    "body": "<p><b>Question.</b> Why does the mutual Coulomb energy estimate for a light nucleus contain <span class=\"fl-inline\">Z(Z-1)</span> in place of <span class=\"fl-inline\">Z^2</span>?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Mutual electrostatic energy contains distinct proton pairs; no proton interacts with itself in that ledger.</p>"
+    "answer": "<p><b>Answer.</b> Each of the <span class=\"fl-inline\">Z</span> protons has <span class=\"fl-inline\">Z-1</span> other partners. This counts each pair twice, so the number of independent pairs is</p><span class=\"fl-display\">N_{\\rm pairs}=\\frac{Z(Z-1)}{2}.</span><p>The mutual energy must vanish for a single proton and contain just one pair for two protons. Keeping the self terms in <span class=\"fl-inline\">Z^2</span> fails that check. The fractional correction <span class=\"fl-inline\">1/Z</span> matters most for small nuclei.</p>"
    }
   ]
  },
@@ -190,7 +190,7 @@ Feynman.add('2-08', 'lessons', [
     "body": "<p><b>Question.</b> Can a charge-free region contain electrostatic energy?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Charge density may vanish while a field produced by remote charges crosses the region, giving positive <i>ε<sub>0</sub>E<sup>2</sup>/2</i>.</p>"
+    "answer": "<p><b>Answer.</b> Yes. Consider the vacuum between two large oppositely charged plates, far from their edges. There is no volume charge in the gap, yet the field there is nearly uniform. A small volume <span class=\"fl-inline\">\\Delta V</span> in the gap stores</p><span class=\"fl-display\">\\Delta U=\\frac{\\epsilon_0 E^2}{2}\\Delta V.</span><p>Zero charge density fixes the divergence of the field. Boundary charges can still produce a nonzero field throughout the gap.</p>"
    }
   ]
  },
@@ -216,10 +216,10 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Regularization is not a complete physical cure"
    },
    {
-    "body": "<p><b>Question.</b> Which end causes the point-charge energy divergence?</p>",
+    "body": "<p><b>Question.</b> Which integration limit causes the divergence of a point charge's electrostatic field energy?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The inner limit near zero radius. The contribution from infinitely distant shells converges.</p>"
+    "answer": "<p><b>Answer.</b> The field falls as <span class=\"fl-inline\">1/r^2</span>, so its energy density falls as <span class=\"fl-inline\">1/r^4</span>. A spherical shell has volume <span class=\"fl-inline\">4\\pi r^2\\,dr</span>, leaving an integral proportional to</p><span class=\"fl-display\">\\int_a^R\\frac{dr}{r^2}=\\frac1a-\\frac1R.</span><p>Sending <span class=\"fl-inline\">R</span> to infinity removes the second term. Sending the inner radius <span class=\"fl-inline\">a</span> to zero makes the first term unbounded. The divergence comes from the immediate neighborhood of the charge.</p>"
    }
   ]
  },
