@@ -674,31 +674,36 @@ Feynman.add('1-40', 'practice', {
    "id": "FRQ-11",
    "page": 18,
    "title": "Speed statistics",
-   "prompt": "<p>A gas has molecular mass <i>4.65×10<sup>−26</sup> kg</i> at <i>400 K</i>.</p><p><b>(a) (3 points)</b> Calculate most-probable speed.</p><p><b>(b) (3 points)</b> Calculate mean speed.</p><p><b>(c) (3 points)</b> Calculate RMS speed.</p><p><b>(d) (3 points)</b> Explain and verify their ordering.</p>"
+   "prompt": "<p>A gas has molecular mass <span class=\"fl-inline\">4.65\\times10^{-26}\\,\\mathrm{kg}</span> at <i>400 K</i>.</p><p><b>(a) (3 points)</b> Calculate most-probable speed.</p><p><b>(b) (3 points)</b> Calculate mean speed.</p><p><b>(c) (3 points)</b> Calculate RMS speed.</p><p><b>(d) (3 points)</b> Explain and verify their ordering.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 18,
    "title": "Effusive sampling",
-   "prompt": "<p>A tiny aperture connects an equilibrium gas to vacuum, with negligible collisions in the hole.</p><p><b>(a) (3 points)</b> Explain why crossing flux is weighted by positive <i>v<sub>x</sub></i>.</p><p><b>(b) (3 points)</b> Write the qualitative flux distribution from the bulk velocity density.</p><p><b>(c) (3 points)</b> Predict whether the effusing sample is faster or slower on average than the bulk.</p><p><b>(d) (3 points)</b> Design a time-of-flight test and list two corrections.</p>"
+   "prompt": "<p>A tiny aperture connects an equilibrium gas to vacuum, with negligible collisions in the hole.</p><p><b>(a) (3 points)</b> Explain why crossing flux is weighted by positive <i>v<sub>x</sub></i>.</p><p><b>(b) (3 points)</b> Write the qualitative flux distribution from the bulk velocity density.</p><p><b>(c) (3 points)</b> Predict whether the effusing sample is faster or slower on average than the bulk.</p><p><b>(d) (3 points)</b> Design a time-of-flight test and list two corrections.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 18,
    "title": "Monatomic calorimetry",
-   "prompt": "<p>Two moles of monatomic ideal gas are heated at constant volume from <i>300</i> to <i>350 K</i>.</p><p><b>(a) (3 points)</b> Derive molar <i>C<sub>V</sub></i> from equipartition.</p><p><b>(b) (3 points)</b> Calculate added heat.</p><p><b>(c) (3 points)</b> Find <i>C<sub>P</sub></i> and <i>γ</i>.</p><p><b>(d) (3 points)</b> State when these classical values may fail.</p>"
+   "prompt": "<p>Two moles of monatomic ideal gas are heated at constant volume from <i>300</i> to <i>350 K</i>.</p><p><b>(a) (3 points)</b> Derive molar <i>C<sub>V</sub></i> from equipartition.</p><p><b>(b) (3 points)</b> Calculate added heat.</p><p><b>(c) (3 points)</b> Find <i>C<sub>P</sub></i> and <i>γ</i>.</p><p><b>(d) (3 points)</b> State when these classical values may fail.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Diatomic mode count",
-   "prompt": "<p>Treat a linear diatomic molecule successively as translating only, as a rigid rotor, and as a vibrating rotor.</p><p><b>(a) (3 points)</b> Count <i>f</i> and <i>γ</i> for translation only.</p><p><b>(b) (3 points)</b> Count them with two rotations active.</p><p><b>(c) (3 points)</b> Count them with one harmonic vibration also active.</p><p><b>(d) (3 points)</b> Compare the trend with temperature-dependent measurements.</p>"
+   "prompt": "<p>Treat a linear diatomic molecule successively as translating only, as a rigid rotor, and as a vibrating rotor.</p><p><b>(a) (3 points)</b> Count <i>f</i> and <i>γ</i> for translation only.</p><p><b>(b) (3 points)</b> Count them with two rotations active.</p><p><b>(c) (3 points)</b> Count them with one harmonic vibration also active.</p><p><b>(d) (3 points)</b> Compare the trend with temperature-dependent measurements.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Quantum two-level heat storage",
-   "prompt": "<p>A system has energies <i>0</i> and <i>Δ</i>, each nondegenerate.</p><p><b>(a) (3 points)</b> Write the excited-state probability.</p><p><b>(b) (3 points)</b> Write mean energy.</p><p><b>(c) (3 points)</b> Explain low- and high-temperature heat-capacity behavior.</p><p><b>(d) (3 points)</b> Estimate the crossover condition.</p>"
+   "prompt": "<p>A system has energies <i>0</i> and <i>Δ</i>, each nondegenerate.</p><p><b>(a) (3 points)</b> Write the excited-state probability.</p><p><b>(b) (3 points)</b> Write mean energy.</p><p><b>(c) (3 points)</b> Explain low- and high-temperature heat-capacity behavior.</p><p><b>(d) (3 points)</b> Estimate the crossover condition.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
