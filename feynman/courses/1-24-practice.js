@@ -9,7 +9,8 @@ Feynman.add('1-24', 'practice', {
     "<i>0</i>",
     "<span class=\"fl-inline\">\\tfrac12|\\hat A|^2</span>",
     "<span class=\"fl-inline\">\\tfrac14|\\hat A|^2</span>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-24', 'practice', {
     "In general, <i>Re(z<sup>2</sup>)≠[Re(z)]<sup>2</sup></i>, and the former misses the constant mean-square contribution.",
     "Squaring a complex representative changes its dimensions.",
     "Taking a real part always changes the sinusoid's amplitude by a factor of two."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-24', 'practice', {
     "<i>cω x<sub>0</sub></i>",
     "<span class=\"fl-inline\">\\tfrac12 cx_0^2</span>",
     "<i>cω<sup>2</sup>x<sub>0</sub><sup>2</sup></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -66,7 +69,8 @@ Feynman.add('1-24', 'practice', {
     "<i>f<sub>0</sub></i>.",
     "<i>2f<sub>0</sub></i>.",
     "zero frequency only."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -77,7 +81,8 @@ Feynman.add('1-24', 'practice', {
     "Energy changes sign each half-cycle.",
     "Displacement has no sign.",
     "Kinetic energy contains <i>v<sup>2</sup></i>, so both velocity directions have the same energy."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -88,7 +93,8 @@ Feynman.add('1-24', 'practice', {
     "A straight decay line.",
     "An outward spiral.",
     "A hyperbola of constant power."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -111,7 +117,8 @@ Feynman.add('1-24', 'practice', {
     "<i>kg m s<sup>−1</sup></i>.",
     "<i>J s</i>.",
     "<i>N s m<sup>−1</sup></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -122,7 +129,8 @@ Feynman.add('1-24', 'practice', {
     "<i>r+2β+ω<sub>0</sub>=0</i>",
     "<i>r<sup>2</sup>-2β r-ω<sub>0</sub><sup>2</sup>=0</i>",
     "<i>r<sup>2</sup>+ω<sub>0</sub>r+2β=0</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -133,7 +141,8 @@ Feynman.add('1-24', 'practice', {
     "<i>c/(2m)</i>",
     "<i>k/c</i>",
     "<i>√(k/m)</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -144,7 +153,8 @@ Feynman.add('1-24', 'practice', {
     "<i>β=ω<sub>0</sub></i>.",
     "<i>β&lt;ω<sub>0</sub></i>.",
     "<i>c=0</i> only."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -155,7 +165,8 @@ Feynman.add('1-24', 'practice', {
     "<i>ω<sub>0</sub>+β</i>",
     "<i>ω<sub>0</sub>-β</i>",
     "<i>√(ω<sub>0</sub><sup>2</sup>-β<sup>2</sup>)</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -190,7 +201,8 @@ Feynman.add('1-24', 'practice', {
     "a growing exponential.",
     "a sinusoid inside an exponential envelope.",
     "a sum of two decaying real exponentials."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -225,7 +237,8 @@ Feynman.add('1-24', 'practice', {
     "It decays with the energy time constant.",
     "It fixes every peak time independently of phase.",
     "It bounds the oscillatory displacement magnitude."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
@@ -248,7 +261,8 @@ Feynman.add('1-24', 'practice', {
     "<i>β/ω<sub>0</sub></i>.",
     "<i>ω<sub>0</sub>/(2β)</i>.",
     "<i>ω<sub>0</sub>β</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-23",
@@ -259,7 +273,8 @@ Feynman.add('1-24', 'practice', {
     "no stored energy.",
     "a very fast monotonic return.",
     "a low natural frequency by definition."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-24",
@@ -294,7 +309,8 @@ Feynman.add('1-24', 'practice', {
     "damping.",
     "displacement.",
     "velocity."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
@@ -305,7 +321,8 @@ Feynman.add('1-24', 'practice', {
     "<i>α=L/(2R)</i>.",
     "<i>α=1/(2RC)</i>.",
     "<i>α=R/L</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
@@ -328,7 +345,8 @@ Feynman.add('1-24', 'practice', {
     "underdamped and oscillatory.",
     "critically damped.",
     "purely first order."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
@@ -339,7 +357,8 @@ Feynman.add('1-24', 'practice', {
     "<i>Q=R/(ω<sub>0</sub>L)</i>.",
     "<i>Q=ω<sub>0</sub>RC</i>.",
     "<i>Q=R√(C/L)</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
@@ -350,7 +369,8 @@ Feynman.add('1-24', 'practice', {
     "leaves decay unchanged.",
     "increases decay rate and reduces <i>Q</i>.",
     "increases damped frequency above <i>ω<sub>0</sub></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
@@ -373,7 +393,8 @@ Feynman.add('1-24', 'practice', {
     "zero.",
     "twice the source voltage.",
     "an indefinite sinusoid."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -384,7 +405,8 @@ Feynman.add('1-24', 'practice', {
     "Inductor energy continues driving current after the capacitor first reaches the source voltage.",
     "Resistance supplies extra energy.",
     "Kirchhoff's rule fails during switching."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
@@ -395,7 +417,8 @@ Feynman.add('1-24', 'practice', {
     "an immediate voltage equal to the source.",
     "<i>v<sub>C</sub>(0<sup>+</sup>)=0</i>.",
     "a negative time constant."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
@@ -406,7 +429,8 @@ Feynman.add('1-24', 'practice', {
     "immediate final current.",
     "infinite stored energy.",
     "zero voltage at every time."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
@@ -417,7 +441,8 @@ Feynman.add('1-24', 'practice', {
     "Round fast edges and suppress observed high-frequency content.",
     "Improve time resolution beyond the probe limit.",
     "Remove probe loading."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
@@ -428,7 +453,8 @@ Feynman.add('1-24', 'practice', {
     "Bandwidth matters only for DC.",
     "A high sample rate always lowers <i>Q</i>.",
     "Information filtered out before digitization cannot be restored by more samples."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
@@ -439,7 +465,8 @@ Feynman.add('1-24', 'practice', {
     "It is always an infinite impedance.",
     "It changes only plot color.",
     "A ground clip is safe on every node."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-40",
@@ -450,7 +477,8 @@ Feynman.add('1-24', 'practice', {
     "Differentiate source voltage only.",
     "Use <i>i=v<sub>R</sub>/R</i> with calibrated polarity and resistance.",
     "Multiply inductor voltage by <i>L</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-41",
@@ -461,7 +489,8 @@ Feynman.add('1-24', 'practice', {
     "<i>RC</i>.",
     "<i>C/R</i>.",
     "<i>1/(RC)</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-42",
@@ -472,7 +501,8 @@ Feynman.add('1-24', 'practice', {
     "<i>50.0%</i>.",
     "<i>100%</i>.",
     "<i>63.2%</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-43",
@@ -483,7 +513,8 @@ Feynman.add('1-24', 'practice', {
     "<i>LR</i>.",
     "<i>R/L</i>.",
     "<i>1/(LR)</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-44",
@@ -494,7 +525,8 @@ Feynman.add('1-24', 'practice', {
     "eliminates stored magnetic energy instantly.",
     "provides a current path and limits switch voltage, while changing decay.",
     "converts the circuit into an ideal undamped oscillator."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-45",
@@ -505,7 +537,8 @@ Feynman.add('1-24', 'practice', {
     "They are nonlinear.",
     "Their time constants have no units.",
     "Each has only one independent energy store and one first-order root."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-46",
@@ -516,7 +549,8 @@ Feynman.add('1-24', 'practice', {
     "Raw amplitude versus frequency only.",
     "Energy versus displacement at one instant.",
     "Trigger time versus sample number."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-47",
@@ -539,7 +573,8 @@ Feynman.add('1-24', 'practice', {
     "correct frequency and wrong amplitude only.",
     "clipping at each peak.",
     "a fitted damped frequency error."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-49",
@@ -562,73 +597,85 @@ Feynman.add('1-24', 'practice', {
     "Replace the RLC circuit with an RC circuit.",
     "Predict roots, acquire calibrated traces for several <i>R</i>, fit waveforms, and inspect residuals.",
     "Ignore probe and source impedance."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "FRQ-01",
    "page": 16,
    "title": "Oscillator energy",
-   "prompt": "<p>A <i>0.300 kg</i> mass on a <i>75.0 N m<sup>−1</sup></i> spring has amplitude <i>0.120 m</i>.</p><p><b>(a) (3 points)</b> Derive energy conservation from the equation of motion.</p><p><b>(b) (3 points)</b> Calculate total energy and maximum speed.</p><p><b>(c) (3 points)</b> Find both possible velocities at <i>x=0.0800 m</i>.</p><p><b>(d) (3 points)</b> Explain why energy cannot choose the velocity sign and give a phase or measurement check.</p>"
+   "prompt": "<p>A <i>0.300 kg</i> mass on a <i>75.0 N m<sup>−1</sup></i> spring has amplitude <i>0.120 m</i>.</p><p><b>(a) (3 points)</b> Derive energy conservation from the equation of motion.</p><p><b>(b) (3 points)</b> Calculate total energy and maximum speed.</p><p><b>(c) (3 points)</b> Find both possible velocities at <i>x=0.0800 m</i>.</p><p><b>(d) (3 points)</b> Explain why energy cannot choose the velocity sign and give a phase or measurement check.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Driven-oscillator averages and quality factor",
-   "prompt": "<p>A mechanical oscillator obeys <span class=\"fl-inline\">m\\ddot x+c\\dot x+m\\omega_0^2x=F(t)</span>. Its steady response is <i>x(t)=Re[x̂ e<sup>iω t</sup>]</i>, where <i>m=0.500 kg</i>, <i>ω<sub>0</sub>=20.0 rad s<sup>−1</sup></i>, <i>c=0.400 N s m<sup>−1</sup></i>, <i>ω=18.0 rad s<sup>−1</sup></i>, and <i>x<sub>0</sub>=|x̂|=0.0300 m</i>.</p><p><b>(a) (3 points)</b> Derive <i>mean(x<sup>2</sup>)=|x̂|<sup>2</sup>/2</i>. Explain why taking <i>Re[(x̂ e<sup>iω t</sup>)<sup>2</sup>]</i> is not a valid substitute for squaring the physical displacement.</p><p><b>(b) (3 points)</b> Calculate the cycle-average stored mechanical energy and the average power dissipated by viscous damping.</p><p><b>(c) (3 points)</b> With <i>γ=c/m</i>, calculate the energy-defined <i>Q</i> at the stated drive frequency and the corresponding resonant value. Interpret their closeness.</p><p><b>(d) (3 points)</b> In the electrical analogue, a resistor <i>R=12.0 Ω</i> carries sinusoidal current with peak amplitude <i>I<sub>0</sub>=0.250 A</i> at <i>f=1.00 kHz</i>. Calculate its average heating power and energy dissipated per cycle, then state the energy/work-per-cycle definition of <i>Q</i>.</p>"
+   "prompt": "<p>A mechanical oscillator obeys <span class=\"fl-inline\">m\\ddot x+c\\dot x+m\\omega_0^2x=F(t)</span>. Its steady response is <i>x(t)=Re[x̂ e<sup>iω t</sup>]</i>, where <i>m=0.500 kg</i>, <i>ω<sub>0</sub>=20.0 rad s<sup>−1</sup></i>, <i>c=0.400 N s m<sup>−1</sup></i>, <i>ω=18.0 rad s<sup>−1</sup></i>, and <i>x<sub>0</sub>=|x̂|=0.0300 m</i>.</p><p><b>(a) (3 points)</b> Derive <i>mean(x<sup>2</sup>)=|x̂|<sup>2</sup>/2</i>. Explain why taking <i>Re[(x̂ e<sup>iω t</sup>)<sup>2</sup>]</i> is not a valid substitute for squaring the physical displacement.</p><p><b>(b) (3 points)</b> Calculate the cycle-average stored mechanical energy and the average power dissipated by viscous damping.</p><p><b>(c) (3 points)</b> With <i>γ=c/m</i>, calculate the energy-defined <i>Q</i> at the stated drive frequency and the corresponding resonant value. Interpret their closeness.</p><p><b>(d) (3 points)</b> In the electrical analogue, a resistor <i>R=12.0 Ω</i> carries sinusoidal current with peak amplitude <i>I<sub>0</sub>=0.250 A</i> at <i>f=1.00 kHz</i>. Calculate its average heating power and energy dissipated per cycle, then state the energy/work-per-cycle definition of <i>Q</i>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 16,
    "title": "Impulsive start",
-   "prompt": "<p>A <i>0.800 kg</i> oscillator with <i>k=32.0 N m<sup>−1</sup></i> starts at equilibrium and rest. It receives impulse <i>J=0.400 N s</i>.</p><p><b>(a) (3 points)</b> Determine <i>x(0<sup>+</sup>)</i> and <i>v(0<sup>+</sup>)</i>.</p><p><b>(b) (3 points)</b> Find the energy and resulting ideal amplitude.</p><p><b>(c) (3 points)</b> Write the subsequent displacement with correct phase.</p><p><b>(d) (3 points)</b> State which state is discontinuous and explain a limitation of the impulse approximation.</p>"
+   "prompt": "<p>A <i>0.800 kg</i> oscillator with <i>k=32.0 N m<sup>−1</sup></i> starts at equilibrium and rest. It receives impulse <i>J=0.400 N s</i>.</p><p><b>(a) (3 points)</b> Determine <i>x(0<sup>+</sup>)</i> and <i>v(0<sup>+</sup>)</i>.</p><p><b>(b) (3 points)</b> Find the energy and resulting ideal amplitude.</p><p><b>(c) (3 points)</b> Write the subsequent displacement with correct phase.</p><p><b>(d) (3 points)</b> State which state is discontinuous and explain a limitation of the impulse approximation.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 16,
    "title": "Damped energy law",
-   "prompt": "<p>For <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=0</span>:</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">dE/dt=-c\\dot x^2</span>.</p><p><b>(b) (3 points)</b> Explain where in a cycle instantaneous loss is greatest and zero.</p><p><b>(c) (3 points)</b> Relate an <i>e<sup>−β t</sup></i> amplitude envelope to the weak-damping energy envelope.</p><p><b>(d) (3 points)</b> Describe a peak-data plot that tests exponential decay and two causes of curvature.</p>"
+   "prompt": "<p>For <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=0</span>:</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">dE/dt=-c\\dot x^2</span>.</p><p><b>(b) (3 points)</b> Explain where in a cycle instantaneous loss is greatest and zero.</p><p><b>(c) (3 points)</b> Relate an <i>e<sup>−β t</sup></i> amplitude envelope to the weak-damping energy envelope.</p><p><b>(d) (3 points)</b> Describe a peak-data plot that tests exponential decay and two causes of curvature.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Underdamped initial conditions",
-   "prompt": "<p>Let <i>m=0.500 kg</i>, <i>k=50.0 N m<sup>−1</sup></i>, <i>c=2.00 N s m<sup>−1</sup></i>, <i>x(0)=0.0600 m</i>, and <i>v(0)=-0.100 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>β</i>, and <i>ω<sub>d</sub></i>.</p><p><b>(b) (3 points)</b> Find <i>C</i> and <i>D</i> in the underdamped solution.</p><p><b>(c) (3 points)</b> Write <i>x(t)</i> and verify both initial conditions.</p><p><b>(d) (3 points)</b> State amplitude and energy envelope time constants and distinguish them.</p>"
+   "prompt": "<p>Let <i>m=0.500 kg</i>, <i>k=50.0 N m<sup>−1</sup></i>, <i>c=2.00 N s m<sup>−1</sup></i>, <i>x(0)=0.0600 m</i>, and <i>v(0)=-0.100 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>β</i>, and <i>ω<sub>d</sub></i>.</p><p><b>(b) (3 points)</b> Find <i>C</i> and <i>D</i> in the underdamped solution.</p><p><b>(c) (3 points)</b> Write <i>x(t)</i> and verify both initial conditions.</p><p><b>(d) (3 points)</b> State amplitude and energy envelope time constants and distinguish them.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Classify roots",
-   "prompt": "<p>A system has <i>m=0.200 kg</i> and <i>k=80.0 N m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i> and <i>c<sub>crit</sub></i>.</p><p><b>(b) (3 points)</b> Classify <i>c=4.00</i>, <i>8.00</i>, and <i>16.0 N s m<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> For <i>c=16.0</i>, calculate both characteristic roots.</p><p><b>(d) (3 points)</b> Use the slow root to explain why overdamping can be sluggish.</p>"
+   "prompt": "<p>A system has <i>m=0.200 kg</i> and <i>k=80.0 N m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i> and <i>c<sub>crit</sub></i>.</p><p><b>(b) (3 points)</b> Classify <i>c=4.00</i>, <i>8.00</i>, and <i>16.0 N s m<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> For <i>c=16.0</i>, calculate both characteristic roots.</p><p><b>(d) (3 points)</b> Use the slow root to explain why overdamping can be sluggish.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 17,
    "title": "Critical response",
-   "prompt": "<p>A critically damped oscillator has <i>ω<sub>0</sub>=5.00 s<sup>−1</sup></i>, <i>x(0)=0.100 m</i>, and <i>v(0)=0</i>.</p><p><b>(a) (3 points)</b> Derive the repeated-root solution form.</p><p><b>(b) (3 points)</b> Determine both constants.</p><p><b>(c) (3 points)</b> Find the time and value of any extremum after <i>t=0</i>.</p><p><b>(d) (3 points)</b> Compare its qualitative return with under- and overdamped cases and qualify \"fastest.\"</p>"
+   "prompt": "<p>A critically damped oscillator has <i>ω<sub>0</sub>=5.00 s<sup>−1</sup></i>, <i>x(0)=0.100 m</i>, and <i>v(0)=0</i>.</p><p><b>(a) (3 points)</b> Derive the repeated-root solution form.</p><p><b>(b) (3 points)</b> Determine both constants.</p><p><b>(c) (3 points)</b> Find the time and value of any extremum after <i>t=0</i>.</p><p><b>(d) (3 points)</b> Compare its qualitative return with under- and overdamped cases and qualify \"fastest.\"</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 17,
    "title": "Logarithmic decrement",
-   "prompt": "<p>Same-sign peaks are <i>12.0 mm</i> and, four cycles later, <i>6.00 mm</i>. The elapsed time is <i>0.320 s</i>.</p><p><b>(a) (3 points)</b> Find the per-cycle logarithmic decrement.</p><p><b>(b) (3 points)</b> Determine <i>T<sub>d</sub></i>, <i>ω<sub>d</sub></i>, and <i>β</i>.</p><p><b>(c) (3 points)</b> Determine <i>ω<sub>0</sub></i> and weak-damping <i>Q</i>.</p><p><b>(d) (3 points)</b> Give two uncertainties or model checks for this inference.</p>"
+   "prompt": "<p>Same-sign peaks are <i>12.0 mm</i> and, four cycles later, <i>6.00 mm</i>. The elapsed time is <i>0.320 s</i>.</p><p><b>(a) (3 points)</b> Find the per-cycle logarithmic decrement.</p><p><b>(b) (3 points)</b> Determine <i>T<sub>d</sub></i>, <i>ω<sub>d</sub></i>, and <i>β</i>.</p><p><b>(c) (3 points)</b> Determine <i>ω<sub>0</sub></i> and weak-damping <i>Q</i>.</p><p><b>(d) (3 points)</b> Give two uncertainties or model checks for this inference.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Ringdown settling",
-   "prompt": "<p>A mechanical mode has <i>f<sub>0</sub>=1.50 kHz</i> and <i>Q=300</i>.</p><p><b>(a) (3 points)</b> Estimate the amplitude decay time.</p><p><b>(b) (3 points)</b> Find the wait needed for the envelope to fall below <i>0.5%</i>.</p><p><b>(c) (3 points)</b> Estimate its frequency-domain full width.</p><p><b>(d) (3 points)</b> Explain the time-bandwidth connection and one reason measured values may disagree.</p>"
+   "prompt": "<p>A mechanical mode has <i>f<sub>0</sub>=1.50 kHz</i> and <i>Q=300</i>.</p><p><b>(a) (3 points)</b> Estimate the amplitude decay time.</p><p><b>(b) (3 points)</b> Find the wait needed for the envelope to fall below <i>0.5%</i>.</p><p><b>(c) (3 points)</b> Estimate its frequency-domain full width.</p><p><b>(d) (3 points)</b> Explain the time-bandwidth connection and one reason measured values may disagree.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Mechanical ringdown experiment",
-   "prompt": "<p>Design a release-and-record experiment for an unknown damped oscillator.</p><p><b>(a) (3 points)</b> Specify displacement/velocity measurements and initial-condition control.</p><p><b>(b) (3 points)</b> Give sampling, trigger, duration, and repeat procedures.</p><p><b>(c) (3 points)</b> Explain how to fit frequency and envelope with uncertainty.</p><p><b>(d) (3 points)</b> Match residual patterns to baseline, wrong frequency, multiple modes, and nonlinear damping.</p>"
+   "prompt": "<p>Design a release-and-record experiment for an unknown damped oscillator.</p><p><b>(a) (3 points)</b> Specify displacement/velocity measurements and initial-condition control.</p><p><b>(b) (3 points)</b> Give sampling, trigger, duration, and repeat procedures.</p><p><b>(c) (3 points)</b> Explain how to fit frequency and envelope with uncertainty.</p><p><b>(d) (3 points)</b> Match residual patterns to baseline, wrong frequency, multiple modes, and nonlinear damping.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Series RLC roots",
-   "prompt": "<p>A source-free series circuit has <i>L=50.0 mH</i>, <i>C=5.00 μF</i>, and <i>R=60.0 Ω</i>.</p><p><b>(a) (3 points)</b> Derive the charge characteristic equation.</p><p><b>(b) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>α</i>, and classify the response.</p><p><b>(c) (3 points)</b> Calculate <i>ω<sub>d</sub></i>, ring period, and <i>Q</i>.</p><p><b>(d) (3 points)</b> Calculate <i>R<sub>crit</sub></i> and predict the change if <i>R</i> is raised to it.</p>"
+   "prompt": "<p>A source-free series circuit has <i>L=50.0 mH</i>, <i>C=5.00 μF</i>, and <i>R=60.0 Ω</i>.</p><p><b>(a) (3 points)</b> Derive the charge characteristic equation.</p><p><b>(b) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>α</i>, and classify the response.</p><p><b>(c) (3 points)</b> Calculate <i>ω<sub>d</sub></i>, ring period, and <i>Q</i>.</p><p><b>(d) (3 points)</b> Calculate <i>R<sub>crit</sub></i> and predict the change if <i>R</i> is raised to it.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
@@ -641,7 +688,8 @@ Feynman.add('1-24', 'practice', {
    "id": "FRQ-13",
    "page": 18,
    "title": "RLC step response",
-   "prompt": "<p>A series circuit has <i>L=10.0 mH</i>, <i>C=10.0 μF</i>, <i>R=20.0 Ω</i>, and an initially uncharged capacitor. A <i>5.00 V</i> step is applied.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>α</i>, <i>ω<sub>d</sub></i>, and <i>Q</i>.</p><p><b>(b) (3 points)</b> Write <i>v<sub>C</sub>(t)</i> for zero initial current.</p><p><b>(c) (3 points)</b> Calculate first overshoot fraction, peak voltage, and peak time.</p><p><b>(d) (3 points)</b> Check initial and final values and identify one nonideal effect.</p>"
+   "prompt": "<p>A series circuit has <i>L=10.0 mH</i>, <i>C=10.0 μF</i>, <i>R=20.0 Ω</i>, and an initially uncharged capacitor. A <i>5.00 V</i> step is applied.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>α</i>, <i>ω<sub>d</sub></i>, and <i>Q</i>.</p><p><b>(b) (3 points)</b> Write <i>v<sub>C</sub>(t)</i> for zero initial current.</p><p><b>(c) (3 points)</b> Calculate first overshoot fraction, peak voltage, and peak time.</p><p><b>(d) (3 points)</b> Check initial and final values and identify one nonideal effect.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-14",
@@ -654,37 +702,43 @@ Feynman.add('1-24', 'practice', {
    "id": "FRQ-15",
    "page": 19,
    "title": "Oscilloscope plan",
-   "prompt": "<p>You must measure capacitor voltage and current during repeated RLC steps.</p><p><b>(a) (3 points)</b> Choose safe voltage/current sensing and discuss ground reference.</p><p><b>(b) (3 points)</b> Specify bandwidth, sample-rate, trigger, and record-length criteria.</p><p><b>(c) (3 points)</b> Explain probe/source loading and how to estimate total series resistance.</p><p><b>(d) (3 points)</b> Give calibration, repeat, and uncertainty steps that make fitted <i>Q</i> defensible.</p>"
+   "prompt": "<p>You must measure capacitor voltage and current during repeated RLC steps.</p><p><b>(a) (3 points)</b> Choose safe voltage/current sensing and discuss ground reference.</p><p><b>(b) (3 points)</b> Specify bandwidth, sample-rate, trigger, and record-length criteria.</p><p><b>(c) (3 points)</b> Explain probe/source loading and how to estimate total series resistance.</p><p><b>(d) (3 points)</b> Give calibration, repeat, and uncertainty steps that make fitted <i>Q</i> defensible.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Interpret two traces",
-   "prompt": "<p>In a series RLC step, channel 1 measures <i>v<sub>C</sub></i> and channel 2 measures <i>v<sub>R</sub></i> across a known resistor.</p><p><b>(a) (3 points)</b> State which state each channel represents and how to infer current.</p><p><b>(b) (3 points)</b> Predict both values at <i>0<sup>+</sup></i> for an initially uncharged, current-free circuit.</p><p><b>(c) (3 points)</b> Predict long-time values under a DC step.</p><p><b>(d) (3 points)</b> Explain phase and energy exchange during underdamped ringing and one trace artifact.</p>"
+   "prompt": "<p>In a series RLC step, channel 1 measures <i>v<sub>C</sub></i> and channel 2 measures <i>v<sub>R</sub></i> across a known resistor.</p><p><b>(a) (3 points)</b> State which state each channel represents and how to infer current.</p><p><b>(b) (3 points)</b> Predict both values at <i>0<sup>+</sup></i> for an initially uncharged, current-free circuit.</p><p><b>(c) (3 points)</b> Predict long-time values under a DC step.</p><p><b>(d) (3 points)</b> Explain phase and energy exchange during underdamped ringing and one trace artifact.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-17",
    "page": 19,
    "title": "RC extension",
-   "prompt": "<p>A <i>9.00 V</i> step charges <i>C=20.0 μF</i> through <i>R=15.0 kΩ</i>.</p><p><b>(a) (3 points)</b> Derive the charging equation and calculate <i>τ</i>.</p><p><b>(b) (3 points)</b> Find <i>v<sub>C</sub></i> and current at one time constant.</p><p><b>(c) (3 points)</b> Find time to reach <i>99.0%</i> of final voltage.</p><p><b>(d) (3 points)</b> Explain probe-loading and why this first-order trace cannot ring.</p>"
+   "prompt": "<p>A <i>9.00 V</i> step charges <i>C=20.0 μF</i> through <i>R=15.0 kΩ</i>.</p><p><b>(a) (3 points)</b> Derive the charging equation and calculate <i>τ</i>.</p><p><b>(b) (3 points)</b> Find <i>v<sub>C</sub></i> and current at one time constant.</p><p><b>(c) (3 points)</b> Find time to reach <i>99.0%</i> of final voltage.</p><p><b>(d) (3 points)</b> Explain probe-loading and why this first-order trace cannot ring.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "RL extension and protection",
-   "prompt": "<p>A <i>24.0 V</i> source drives <i>L=120 mH</i> through <i>R=48.0 Ω</i>.</p><p><b>(a) (3 points)</b> Derive current buildup, final current, and time constant.</p><p><b>(b) (3 points)</b> Calculate current and inductor voltage at one time constant.</p><p><b>(c) (3 points)</b> Explain what happens when the source is opened and how a flyback path changes it.</p><p><b>(d) (3 points)</b> Identify two nonideal parameters and why this first-order circuit cannot reproduce RLC ringing.</p>"
+   "prompt": "<p>A <i>24.0 V</i> source drives <i>L=120 mH</i> through <i>R=48.0 Ω</i>.</p><p><b>(a) (3 points)</b> Derive current buildup, final current, and time constant.</p><p><b>(b) (3 points)</b> Calculate current and inductor voltage at one time constant.</p><p><b>(c) (3 points)</b> Explain what happens when the source is opened and how a flyback path changes it.</p><p><b>(d) (3 points)</b> Identify two nonideal parameters and why this first-order circuit cannot reproduce RLC ringing.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Fit a measured ringdown",
-   "prompt": "<p>In a series RLC ringdown, four consecutive positive peaks above the final capacitor voltage are <span class=\"fl-inline\">3.20</span>, <span class=\"fl-inline\">2.40</span>, <span class=\"fl-inline\">1.80</span> and <span class=\"fl-inline\">1.35\\ \\mathrm V</span>, spaced by <span class=\"fl-inline\">0.500\\ \\mathrm{ms}</span>.</p><p><b>(a) (3 points)</b> Test whether peak ratios support one exponential and find <i>α</i>.</p><p><b>(b) (3 points)</b> Determine <i>ω<sub>d</sub></i>, <i>ω<sub>0</sub></i>, and <i>Q</i>.</p><p><b>(c) (3 points)</b> For <i>L=8.00 mH</i>, infer total <i>R</i> and <i>C</i>.</p><p><b>(d) (3 points)</b> Give a residual-based check and two uncertainty sources.</p>"
+   "prompt": "<p>In a series RLC ringdown, four consecutive positive peaks above the final capacitor voltage are <span class=\"fl-inline\">3.20</span>, <span class=\"fl-inline\">2.40</span>, <span class=\"fl-inline\">1.80</span> and <span class=\"fl-inline\">1.35\\ \\mathrm V</span>, spaced by <span class=\"fl-inline\">0.500\\ \\mathrm{ms}</span>.</p><p><b>(a) (3 points)</b> Test whether peak ratios support one exponential and find <i>α</i>.</p><p><b>(b) (3 points)</b> Determine <i>ω<sub>d</sub></i>, <i>ω<sub>0</sub></i>, and <i>Q</i>.</p><p><b>(c) (3 points)</b> For <i>L=8.00 mH</i>, infer total <i>R</i> and <i>C</i>.</p><p><b>(d) (3 points)</b> Give a residual-based check and two uncertainty sources.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Transient synthesis",
-   "prompt": "<p>Compare ideal mechanical energy exchange, damped mechanical ringdown, and switched series RLC response.</p><p><b>(a) (3 points)</b> Map state variables, energy stores, loss, and characteristic roots.</p><p><b>(b) (3 points)</b> Explain continuity at mechanical release and electrical switching.</p><p><b>(c) (3 points)</b> Connect <i>Q</i>, decay time, frequency width, overshoot, and changing resistance.</p><p><b>(d) (3 points)</b> Give a complete measurement and model-validation checklist, including why RC/RL are extensions rather than substitutes.</p>"
+   "prompt": "<p>Compare ideal mechanical energy exchange, damped mechanical ringdown, and switched series RLC response.</p><p><b>(a) (3 points)</b> Map state variables, energy stores, loss, and characteristic roots.</p><p><b>(b) (3 points)</b> Explain continuity at mechanical release and electrical switching.</p><p><b>(c) (3 points)</b> Connect <i>Q</i>, decay time, frequency width, overshoot, and changing resistance.</p><p><b>(d) (3 points)</b> Give a complete measurement and model-validation checklist, including why RC/RL are extensions rather than substitutes.</p>",
+   "section": "3"
   }
  ],
  "reference": "<p>Assume linear components and finite changes at switching unless the question states otherwise. For oscilloscope traces, use the voltage and time scales given in the problem.</p>"
