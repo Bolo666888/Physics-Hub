@@ -233,6 +233,17 @@ Feynman.add('1-19', 'lessons', [
     "heading": "Concept check 5",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. A ring has more mass at large radius than a disk, so about the symmetry axis it has twice the disk's inertia.</p>"
+   },
+   {
+    "heading": "Worked example - Measuring inertia with an unknown friction torque",
+    "kind": "example",
+    "body": "<p>A rotor spins in the same direction throughout two trials. Applied torques of <span class=\"fl-inline\">0.34</span> and <span class=\"fl-inline\">0.58\\ \\mathrm{N\\,m}</span> produce angular accelerations of <span class=\"fl-inline\">2.0</span> and <span class=\"fl-inline\">4.0\\ \\mathrm{rad/s^2}</span>. Estimate the inertia and the magnitude of a constant opposing friction torque. How could a torsion wire check the result?</p><p><b>Solution.</b> Write <span class=\"fl-inline\">\\tau_{\\rm app}=I\\alpha+\\tau_f</span> in each trial. Subtracting eliminates the unknown intercept.</p><span class=\"fl-display\">I=\\frac{0.58-0.34}{4.0-2.0}\\,\\mathrm{kg\\,m^2}</span><span class=\"fl-display\">=0.12\\ \\mathrm{kg\\,m^2}.</span><p>The first trial gives <span class=\"fl-inline\">\\tau_f=(0.34-0.12\\times2.0)\\,\\mathrm{N\\,m}=0.10\\ \\mathrm{N\\,m}</span>. The second gives the same result. Additional trials would test whether the points fall on a line.</p><p>Suspend the same rotor about the same axis with a calibrated wire and negligible damping. Restoring torque <span class=\"fl-inline\">-\\kappa\\theta</span> gives <span class=\"fl-inline\">I\\ddot\\theta=-\\kappa\\theta</span>, so</p><span class=\"fl-display\">T=2\\pi\\sqrt{\\frac I\\kappa},\\qquad I=\\frac{\\kappa T^2}{4\\pi^2}.</span><p>For <span class=\"fl-inline\">\\kappa=0.48\\ \\mathrm{N\\,m/rad}</span> the prediction is <span class=\"fl-inline\">T=\\pi\\ \\mathrm{s}</span>. A measured period would provide a separate estimate without using the original bearing friction.</p>"
+   },
+   {
+    "heading": "Self-check - Testing the calibration with a ring",
+    "kind": "check",
+    "body": "<p>Keep the torsion wire fixed and add a concentric thin ring of mass <span class=\"fl-inline\">1.0\\ \\mathrm{kg}</span> and radius <span class=\"fl-inline\">0.20\\ \\mathrm m</span> to the rotor of inertia <span class=\"fl-inline\">0.12\\ \\mathrm{kg\\,m^2}</span>. By what factor should the period change? Can the ratio be predicted without knowing <span class=\"fl-inline\">\\kappa</span>?</p>",
+    "answer": "<p>The ring contributes <span class=\"fl-inline\">MR^2=0.040\\ \\mathrm{kg\\,m^2}</span>. Since <span class=\"fl-inline\">T^2</span> is proportional to inertia for the same wire, <span class=\"fl-inline\">T'/T=\\sqrt{0.16/0.12}=2/\\sqrt3\\approx1.155</span>. The unknown torsion constant cancels in this ratio.</p>"
    }
   ]
  },
