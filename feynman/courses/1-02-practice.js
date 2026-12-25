@@ -638,7 +638,7 @@ Feynman.add('1-02', 'practice', {
    "id": "FRQ-15",
    "page": 18,
    "title": "Antimatter and annihilation bookkeeping",
-   "prompt": "<p><b>12 points · Recommended time: 15 minutes</b></p><p>An electron and a positron are initially at rest in their center-of-momentum frame and annihilate into two photons.</p><p><b>(a)</b> Explain why the positron is called the electron's antiparticle, naming two shared and two opposite properties. (3 points)</p><p><b>(b)</b> Explain why a single photon final state cannot conserve momentum in this initial frame. (2 points)</p><p><b>(c)</b> Using m<sub>ec</sub>^2=0.511 MeV, determine the total photon energy and the energy and wavelength of each photon when the two are emitted oppositely with equal energies. (4 points)</p><p><b>(d)</b> Explain why annihilation is conversion of forms of energy rather than disappearance of conserved bookkeeping. (3 points)</p>"
+   "prompt": "<p><b>12 points · Recommended time: 15 minutes</b></p><p>An electron and a positron are initially at rest in their center-of-momentum frame and annihilate into two photons.</p><p><b>(a)</b> Explain why the positron is called the electron's antiparticle, naming two shared and two opposite properties. (3 points)</p><p><b>(b)</b> Explain why a single photon final state cannot conserve momentum in this initial frame. (2 points)</p><p><b>(c)</b> Using <span class=\"fl-inline\">m_e c^2=0.511\\,\\mathrm{MeV}</span>, determine the total photon energy and the energy and wavelength of each photon when the two are emitted oppositely with equal energies. (4 points)</p><p><b>(d)</b> Explain why annihilation is conversion of forms of energy rather than disappearance of conserved bookkeeping. (3 points)</p>"
   },
   {
    "id": "FRQ-16",
