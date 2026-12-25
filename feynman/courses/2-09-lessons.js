@@ -47,7 +47,7 @@ Feynman.add('2-09', 'lessons', [
     "body": "<p><b>Question.</b> Does upward-increasing potential mean an upward field?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Field points toward decreasing potential, so the field is downward in the chosen coordinates.</p>"
+    "answer": "<p><b>Answer.</b> No. With <span class=\"fl-inline\">z</span> positive upward the vertical component is <span class=\"fl-inline\">E_z=-dV/dz</span>. If the potential increases by <span class=\"fl-inline\">100\\,\\mathrm V</span> over one meter, the average vertical field is <span class=\"fl-inline\">-100\\,\\mathrm{V/m}</span>. A positive test charge would feel a downward electric force.</p>"
    }
   ]
  },
@@ -98,7 +98,7 @@ Feynman.add('2-09', 'lessons', [
     "body": "<p><b>Question.</b> Why can positive and negative ions add rather than cancel in current?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Their charge signs and drift directions both reverse, leaving charge times velocity in the same conventional-current direction.</p>"
+    "answer": "<p><b>Answer.</b> Take the field direction as positive. A positive ion of charge <span class=\"fl-inline\">+e</span> drifts at <span class=\"fl-inline\">+u_+</span>, and a negative ion of charge <span class=\"fl-inline\">-e</span> drifts at <span class=\"fl-inline\">-u_-</span>. Their current densities add.</p><span class=\"fl-display\">j=n_+eu_++n_-(-e)(-u_-)</span><span class=\"fl-display\">=e(n_+u_++n_-u_-).</span><p>Equal densities can cancel the net charge density while leaving a current. Each negative ion moving backward transports conventional current forward.</p>"
    }
   ]
  },
@@ -127,7 +127,7 @@ Feynman.add('2-09', 'lessons', [
     "body": "<p><b>Question.</b> Would a purely local solar-day mechanism peak at the same universal time everywhere?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Universal-time synchronization suggests coupling through a shared upper-atmosphere potential and global generator distribution.</p>"
+    "answer": "<p><b>Answer.</b> No. Two stations <span class=\"fl-inline\">90^\\circ</span> apart in longitude reach local solar noon about six hours apart. A peak tied to local sunlight should shift in universal time between them. A common universal-time peak suggests a shared influence, such as a conducting upper atmosphere responding to the global distribution of storms. Compare many fair-weather records to reduce local effects.</p>"
    }
   ]
  },
@@ -166,10 +166,10 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Storm-cell life cycle"
    },
    {
-    "body": "<p><b>Question.</b> Is warm-below-cold automatically convectively unstable?</p>",
+    "body": "<p><b>Question.</b> If the air is warmer below and colder above, must the atmosphere be convectively unstable?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Compare a displaced parcel's adiabatic temperature with its environment at the new height.</p>"
+    "answer": "<p><b>Answer.</b> No. A rising parcel expands and cools. Compare it with the surrounding air at the new height. Suppose a dry parcel cools by <span class=\"fl-inline\">10\\,\\mathrm K</span> as it rises a kilometer while the surroundings cool by only <span class=\"fl-inline\">6\\,\\mathrm K</span>. It ends up <span class=\"fl-inline\">4\\,\\mathrm K</span> colder and denser at the same pressure, so buoyancy tends to restore it. Condensation can change the parcel's cooling rate.</p>"
    }
   ]
  },
@@ -202,7 +202,7 @@ Feynman.add('2-09', 'lessons', [
     "body": "<p><b>Question.</b> Is getting the observed charge sign enough to validate a storm electrification theory?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It must also supply charge magnitude, rate, altitude structure, phase dependence, and ion resources.</p>"
+    "answer": "<p><b>Answer.</b> No. Test the charge budget as well. If each encounter separates an effective charge <span class=\"fl-inline\">q_{\\rm eff}</span> and the encounter rate is <span class=\"fl-inline\">\\dot N</span>, the mechanism supplies</p><span class=\"fl-display\">I=q_{\\rm eff}\\dot N.</span><p>A mechanism can put the right sign at the top of a cloud yet be too slow to build up the observed charge. Compare the required current, layer altitudes, available charge carriers and conditions for water and ice with observations.</p>"
    }
   ]
  },
@@ -237,10 +237,10 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Dart leaders, repeated strokes, and branches"
    },
    {
-    "body": "<p><b>Question.</b> Does the bright return stroke initially travel from cloud to ground?</p>",
+    "body": "<p><b>Question.</b> For a typical downward negative cloud-to-ground flash, does the bright return-stroke front initially travel from cloud to ground?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The prepared leader travels downward, but after attachment the bright return-stroke front propagates upward along the channel.</p>"
+    "answer": "<p><b>Answer.</b> No. The stepped leader prepares a path downward. Once the connection is made, the lower part of the channel brightens first and the high-current front propagates upward. Compare the times when two different heights light up. The motion of this front is distinct from the drift of individual charges.</p>"
    }
   ]
  },
