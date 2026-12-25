@@ -590,7 +590,8 @@ Feynman.add('3-13', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Three-dimensional cubic band",
-   "prompt": "<p>A simple cubic lattice has one orbital and equal nearest-neighbor hopping along all axes.</p><p><b>(a) (3 points)</b> Write the three-index Bloch ansatz for a simple cubic lattice with one orbital per site.</p><p><b>(b) (3 points)</b> Sum the six nearest-neighbor contributions to derive the three-dimensional dispersion and velocity components.</p><p><b>(c) (3 points)</b> Evaluate the zone-center energy and total bandwidth of the cubic model with equal <i>A</i>.</p><p><b>(d) (3 points)</b> Set <i>A<sub>z</sub>=0</i> and state the resulting dispersion, velocity, and physical dimensional reduction.</p>"
+   "prompt": "<p>A simple cubic lattice has one orbital and equal nearest-neighbor hopping along all axes.</p><p><b>(a) (3 points)</b> Write the three-index Bloch ansatz for a simple cubic lattice with one orbital per site.</p><p><b>(b) (3 points)</b> Sum the six nearest-neighbor contributions to derive the three-dimensional dispersion and velocity components.</p><p><b>(c) (3 points)</b> Evaluate the zone-center energy and total bandwidth of the cubic model with equal <i>A</i>.</p><p><b>(d) (3 points)</b> Set <i>A<sub>z</sub>=0</i> and state the resulting dispersion, velocity, and physical dimensional reduction.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",

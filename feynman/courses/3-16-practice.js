@@ -572,7 +572,8 @@ Feynman.add('3-16', 'practice', {
    "id": "FRQ-04",
    "page": 15,
    "title": "Position histogram",
-   "prompt": "<p>A detector reports counts in unequal spatial bins for a prepared packet.</p><p><b>(a) (3 points)</b> Define the predicted probability for each bin.</p><p><b>(b) (3 points)</b> Explain a midpoint approximation and its error.</p><p><b>(c) (3 points)</b> Normalize predicted counts and compare with data.</p><p><b>(d) (3 points)</b> The detector's linear resolution is improved by a factor of two, so each local bin width is halved. Analyze what changes.</p>"
+   "prompt": "<p>A detector reports counts in unequal spatial bins for a prepared packet.</p><p><b>(a) (3 points)</b> Define the predicted probability for each bin.</p><p><b>(b) (3 points)</b> Explain a midpoint approximation and its error.</p><p><b>(c) (3 points)</b> Normalize predicted counts and compare with data.</p><p><b>(d) (3 points)</b> The detector's linear resolution is improved by a factor of two, so each local bin width is halved. Analyze what changes.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
@@ -590,7 +591,8 @@ Feynman.add('3-16', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Translation and momentum phase",
-   "prompt": "<p>A packet is displaced without receiving a force impulse.</p><p><b>(a) (3 points)</b> Write the translated wavefunction.</p><p><b>(b) (3 points)</b> Transform it to momentum space.</p><p><b>(c) (3 points)</b> Identify what a momentum detector sees.</p><p><b>(d) (3 points)</b> Superpose two displacements and predict a new feature.</p>"
+   "prompt": "<p>A packet is displaced without receiving a force impulse.</p><p><b>(a) (3 points)</b> Write the translated wavefunction.</p><p><b>(b) (3 points)</b> Transform it to momentum space.</p><p><b>(c) (3 points)</b> Identify what a momentum detector sees.</p><p><b>(d) (3 points)</b> Superpose two displacements and predict a new feature.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
