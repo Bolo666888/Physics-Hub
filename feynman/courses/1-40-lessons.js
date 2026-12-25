@@ -174,34 +174,40 @@ Feynman.add('1-40', 'lessons', [
     "body": ""
    },
    {
-    "body": "<p><b>Repair.</b> It assumes isothermal equilibrium, constant gravity, fixed composition, and ideal behavior. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 1: A barometric law predicts one exact profile for every atmosphere.",
-    "kind": "alert"
+    "body": "<p>A student fits one exponential to the density throughout a real atmosphere. Which assumptions would make that fit reliable? What plot would expose a changing scale height?</p>",
+    "heading": "Applying the barometric law",
+    "kind": "check",
+    "answer": "<p>The simple law assumes ideal behavior, hydrostatic equilibrium, nearly constant gravity, uniform temperature and a fixed molecular mass or mixture composition. Then</p><span class=\"fl-display\">\\ln\\frac{n(h)}{n(0)}=-\\frac{h}{H}.</span><p>Plot this logarithm against altitude. A straight line has constant slope <span class=\"fl-inline\">-1/H</span>. Curvature suggests checking the temperature profile, composition and flow before using a single scale height.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> They are suppressed, not forbidden, by Boltzmann factors. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 2: Higher-energy states are impossible at finite temperature.",
-    "kind": "alert"
+    "body": "<p>Two nondegenerate states are separated by <span class=\"fl-inline\">5kT</span>. The lower one contains about a million particles. Would an equilibrium sample necessarily have an empty upper state?</p>",
+    "heading": "A high-energy state",
+    "kind": "check",
+    "answer": "<p>The upper-to-lower ratio is <span class=\"fl-inline\">e^{-5}\\simeq0.00674</span>. The predicted upper count is about <span class=\"fl-inline\">6740</span>. A small relative probability can still produce many observations in a large sample. Individual counts fluctuate about that prediction.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Only differences matter; a common shift cancels during normalization. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 3: Absolute energy zero affects populations.",
-    "kind": "alert"
+    "body": "<p>A table lists three energies as <span class=\"fl-inline\">0</span>, <span class=\"fl-inline\">\\epsilon</span> and <span class=\"fl-inline\">2\\epsilon</span>. Another table uses <span class=\"fl-inline\">-2\\epsilon</span>, <span class=\"fl-inline\">-\\epsilon</span> and <span class=\"fl-inline\">0</span>. How would switching tables change the equilibrium probabilities?</p>",
+    "heading": "Changing the energy reference",
+    "kind": "check",
+    "answer": "<p>Every energy in the second table is lower by <span class=\"fl-inline\">2\\epsilon</span>. Each Boltzmann weight increases by the common factor <span class=\"fl-inline\">e^{2\\epsilon/(kT)}</span>. The sum used to normalize them increases by the same factor, so the probabilities and their ratios stay unchanged.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> It multiplies the weight because it counts distinct states of the same energy. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 4: Degeneracy belongs inside the energy exponent.",
-    "kind": "alert"
+    "body": "<p>A nondegenerate ground level lies below four states of equal energy by <span class=\"fl-inline\">\\Delta E=kT\\ln2</span>. What fraction of particles occupy the upper level if these are the only states?</p>",
+    "heading": "Counting distinct states",
+    "kind": "check",
+    "answer": "<p>Each upper state has weight <span class=\"fl-inline\">e^{-\\ln2}=1/2</span> relative to the ground state. There are four such states, so the upper weight is <span class=\"fl-inline\">4(1/2)=2</span>. The upper fraction is then</p><span class=\"fl-display\">\\frac{2}{1+2}=\\frac23.</span><p>Count the states by adding their weights. Multiplying the gap by four in the exponent would describe a different energy.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Extracting observables from enormous correlated configuration spaces remains difficult. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 5: A compact Boltzmann factor makes many-body liquids easy.",
-    "kind": "alert"
+    "body": "<p>The Boltzmann factor is a single exponential. Why does that simplicity fail to give the average separation of neighboring molecules in a dense liquid immediately?</p>",
+    "heading": "Finding an average in a liquid",
+    "kind": "check",
+    "answer": "<p>The energy depends on the positions of many molecules together. To find a pair separation distribution, sum or integrate over the positions of the other molecules with the appropriate statistical weights. Even for an isolated pair, a shell of radius <span class=\"fl-inline\">r</span> has a volume proportional to <span class=\"fl-inline\">r^2\\,dr</span>. In a liquid, correlations with neighbors further change which separations are likely.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> It preferentially selects an energetic outward-moving tail. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 6: Evaporation selects average-energy molecules.",
-    "kind": "alert"
+    "body": "<p>If every escaped molecule carried away exactly the average energy per molecule of the liquid, what would happen to the average energy left behind? How does actual evaporation differ?</p>",
+    "heading": "Which molecules evaporate?",
+    "kind": "check",
+    "answer": "<p>Removing the mean share would leave the mean unchanged. In evaporation, molecules reaching the surface with enough energy to overcome attraction and move outward are favored. Escape consumes energy and leaves the remaining liquid cooler in the absence of compensating heat flow. Collisions restore the high-energy tail as the liquid re-equilibrates.</p>"
    },
    {
     "body": "<p><b>Repair.</b> Speed includes a three-dimensional shell factor and is defined only for nonnegative values. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
