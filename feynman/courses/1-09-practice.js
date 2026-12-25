@@ -9,7 +9,8 @@ Feynman.add('1-09', 'practice', {
     "Its momentum",
     "Its speed",
     "Its kinetic energy"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-09', 'practice', {
     "Its mass decreases, but its weight is unchanged.",
     "Its mass and weight both decrease by the same factor.",
     "Its mass is unchanged, but its weight changes with the local gravitational field."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-09', 'practice', {
     "<i>mv/R<sup>2</sup></i>",
     "<i>mR/v<sup>2</sup></i>",
     "Zero"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -54,7 +57,8 @@ Feynman.add('1-09', 'practice', {
     "<i>(0,2) N</i>",
     "<i>(2,0) N</i>",
     "<i>(8,4) N</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-06",
@@ -65,7 +69,8 @@ Feynman.add('1-09', 'practice', {
     "<i>kg m s<sup>−1</sup></i>",
     "<i>kg m<sup>2</sup> s<sup>−2</sup></i>",
     "<i>m s<sup>−2</sup></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -76,7 +81,8 @@ Feynman.add('1-09', 'practice', {
     "A rocket's velocity is not a vector.",
     "Newton's laws apply only on planetary surfaces.",
     "Exhaust crosses the system boundary and carries momentum."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -99,7 +105,8 @@ Feynman.add('1-09', 'practice', {
     "<i>1 m s<sup>−1</sup></i>",
     "<i>-5 m s<sup>−1</sup></i>",
     "<i>7 m s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -110,7 +117,8 @@ Feynman.add('1-09', 'practice', {
     "Average velocity is zero, but average speed is positive.",
     "Average speed is zero, but average velocity is positive.",
     "Both equal the circumference divided by the elapsed time."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -121,7 +129,8 @@ Feynman.add('1-09', 'practice', {
     "<i>2t m s<sup>−2</sup></i>",
     "<i>4 m s<sup>−2</sup></i>",
     "<i>4t m s<sup>−2</sup></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
@@ -132,7 +141,8 @@ Feynman.add('1-09', 'practice', {
     "A puck at rest with zero net force",
     "A particle coasting in deep space",
     "A spring oscillator at a turning point"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -143,7 +153,8 @@ Feynman.add('1-09', 'practice', {
     "<i>10.0 N</i>",
     "<i>20.0 N</i>",
     "<i>-10.0 N</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -154,7 +165,8 @@ Feynman.add('1-09', 'practice', {
     "The object speeds up in <i>+x</i>.",
     "The object slows down while moving in <i>+x</i>.",
     "The object has zero net force."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -165,7 +177,8 @@ Feynman.add('1-09', 'practice', {
     "Horizontal and vertical speeds are both constant.",
     "Vertical acceleration becomes zero at the apex.",
     "Gravity changes only the horizontal velocity."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
@@ -176,7 +189,8 @@ Feynman.add('1-09', 'practice', {
     "Its <i>y</i>-component",
     "The signs of all components",
     "Its magnitude"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -187,7 +201,8 @@ Feynman.add('1-09', 'practice', {
     "<i>16 N m<sup>−1</sup></i>",
     "<i>4.0 N m<sup>−1</sup></i>",
     "<i>0.0625 N m<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
@@ -198,7 +213,8 @@ Feynman.add('1-09', 'practice', {
     "A leftward kinetic-friction force",
     "A rightward acceleration force",
     "The force the block exerts downward on the table"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
@@ -209,7 +225,8 @@ Feynman.add('1-09', 'practice', {
     "Its kinetic energy is zero.",
     "Its momentum is zero.",
     "Its spring force is zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
@@ -220,7 +237,8 @@ Feynman.add('1-09', 'practice', {
     "At every distance from a spherical planet",
     "Only for objects of one particular mass",
     "Only when an object is stationary"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
@@ -231,7 +249,8 @@ Feynman.add('1-09', 'practice', {
     "<i>F<sub>x</sub>&gt;0</i>, and its speed is increasing",
     "<i>F<sub>x</sub>&lt;0</i>, and its speed is decreasing",
     "<i>F<sub>x</sub>&gt;0</i>, and its speed is decreasing"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
@@ -242,7 +261,8 @@ Feynman.add('1-09', 'practice', {
     "Position only",
     "Position and velocity at the same initial time",
     "Force and mass only"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
@@ -277,7 +297,8 @@ Feynman.add('1-09', 'practice', {
     "Acceleration has inverse-time units.",
     "The force law becomes less accurate at later times.",
     "The number of accumulated steps is proportional to <i>1/Δ t</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-26",
@@ -288,7 +309,8 @@ Feynman.add('1-09', 'practice', {
     "<i>v<sub>1/2</sub>=v<sub>0</sub>+a<sub>0</sub>Δ t</i>",
     "<span class=\"fl-inline\">v_{1/2}=v_0-\\tfrac12 a_0(\\Delta t)^2</span>",
     "<i>v<sub>1/2</sub>=a<sub>0</sub>/v<sub>0</sub></i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-27",
@@ -311,7 +333,8 @@ Feynman.add('1-09', 'practice', {
     "The drift is a numerical artifact of the update method.",
     "Energy conservation does not apply to springs.",
     "The mass must be decreasing."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-29",
@@ -322,7 +345,8 @@ Feynman.add('1-09', 'practice', {
     "Every physical force has been included.",
     "The initial conditions are exact.",
     "The prediction is experimentally verified."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-30",
@@ -333,7 +357,8 @@ Feynman.add('1-09', 'practice', {
     "Velocity ceases to have components.",
     "The planet's mass becomes time-dependent.",
     "The acceleration changes rapidly as separation decreases."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-31",
@@ -344,7 +369,8 @@ Feynman.add('1-09', 'practice', {
     "<i>-3/5</i>",
     "<i>-6/5</i>",
     "<i>+6/25</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-32",
@@ -355,7 +381,8 @@ Feynman.add('1-09', 'practice', {
     "Differentiating <i>r<sup>2</sup></i> produces <i>r<sup>3</sup></i>.",
     "The radial unit vector contributes an additional factor <i>1/r</i>.",
     "The planet's mass contributes an additional <i>r</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-33",
@@ -378,7 +405,8 @@ Feynman.add('1-09', 'practice', {
     "<i>μ/r<sup>2</sup></i>",
     "<i>√(μ r)</i>",
     "<i>2π√(r<sup>3</sup>/μ)</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-35",
@@ -389,7 +417,8 @@ Feynman.add('1-09', 'practice', {
     "<i>4</i>",
     "<i>16</i>",
     "<i>8</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-36",
@@ -400,7 +429,8 @@ Feynman.add('1-09', 'practice', {
     "<i>ε&lt;0</i>",
     "<i>ε=0</i> only",
     "Any value, provided speed is nonzero"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-37",
@@ -411,7 +441,8 @@ Feynman.add('1-09', 'practice', {
     "Velocity vector",
     "Acceleration vector",
     "Distance from the center"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-38",
@@ -422,7 +453,8 @@ Feynman.add('1-09', 'practice', {
     "Orbital speed is constant.",
     "Acceleration magnitude is constant.",
     "A central force exerts zero torque about the center."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-39",
@@ -433,7 +465,8 @@ Feynman.add('1-09', 'practice', {
     "The vector direction of gravity",
     "The chosen length and time scales that make <i>GM</i> numerically one",
     "The need for initial conditions"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-40",
@@ -444,7 +477,8 @@ Feynman.add('1-09', 'practice', {
     "<i>+4.00</i>",
     "<i>-0.500</i>",
     "<i>-4.00</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-41",
@@ -455,7 +489,8 @@ Feynman.add('1-09', 'practice', {
     "The accelerated body's own mass <i>m<sub>i</sub></i>",
     "The largest mass only",
     "No mass cancels"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-42",
@@ -466,7 +501,8 @@ Feynman.add('1-09', 'practice', {
     "To make gravity independent of distance",
     "To eliminate the need for velocity",
     "To avoid an order-dependent mixture of old and newly updated states"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-43",
@@ -477,7 +513,8 @@ Feynman.add('1-09', 'practice', {
     "Stars have no mass in Newtonian mechanics.",
     "The planet exerts no force on the star.",
     "A fixed star would make the planet's gravity vanish."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
@@ -488,7 +525,8 @@ Feynman.add('1-09', 'practice', {
     "Numerical advancement in time",
     "Fitted observational data and relativistic dynamical modeling",
     "Cartesian components"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
@@ -499,7 +537,8 @@ Feynman.add('1-09', 'practice', {
     "Halving the integration time step and comparing outputs",
     "Measuring the central mass more accurately",
     "Including general relativity"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
@@ -510,7 +549,8 @@ Feynman.add('1-09', 'practice', {
     "<i>a<sub>x</sub>=-μ/r<sup>2</sup></i> without a direction factor",
     "<i>a<sub>x</sub>=-μ x/r<sup>2</sup></i>",
     "<i>a<sub>x</sub>=-μ x/r<sup>3</sup></i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
@@ -521,7 +561,8 @@ Feynman.add('1-09', 'practice', {
     "<i>N+mg=ma<sub>x</sub></i>",
     "<i>-kx-mg=0</i>",
     "<i>N-kx=mg</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-48",
@@ -556,127 +597,148 @@ Feynman.add('1-09', 'practice', {
     "The original step is not yet demonstrably converged.",
     "Angular momentum conservation proves the force model is complete.",
     "The halved-step result must be wrong."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",
    "page": 15,
    "title": "Momentum under a vector force",
-   "prompt": "<p>A <i>2.00 kg</i> puck initially has velocity <b><i>v</i></b><i><sub>0</sub>=(3.00</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>-1.00</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span><i>) m s<sup>−1</sup></i>. For <i>0≤ t≤2.00 s</i>, the net force is <b><i>F</i></b><i>(t)=(2.00t</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+3.00</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span><i>) N</i>.</p><p><b>(a)</b> [3 points] State Newton's second law in momentum form and compute <b><i>p</i></b><i><sub>0</sub></i>.</p><p><b>(b)</b> [3 points] Integrate the force to find <i>Δ</i><b><i>p</i></b> over the interval.</p><p><b>(c)</b> [3 points] Find the final velocity and speed.</p><p><b>(d)</b> [3 points] Explain, using vector reasoning, why neither the speed nor kinetic energy must change at a constant rate even though one force component is constant.</p>"
+   "prompt": "<p>A <i>2.00 kg</i> puck initially has velocity <b><i>v</i></b><i><sub>0</sub>=(3.00</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>-1.00</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span><i>) m s<sup>−1</sup></i>. For <i>0≤ t≤2.00 s</i>, the net force is <b><i>F</i></b><i>(t)=(2.00t</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+3.00</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span><i>) N</i>.</p><p><b>(a)</b> [3 points] State Newton's second law in momentum form and compute <b><i>p</i></b><i><sub>0</sub></i>.</p><p><b>(b)</b> [3 points] Integrate the force to find <i>Δ</i><b><i>p</i></b> over the interval.</p><p><b>(c)</b> [3 points] Find the final velocity and speed.</p><p><b>(d)</b> [3 points] Explain, using vector reasoning, why neither the speed nor kinetic energy must change at a constant rate even though one force component is constant.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 15,
    "title": "Mass, weight, and an inertial measurement",
-   "prompt": "<p>An astronaut brings a sealed <i>4.00 kg</i> instrument from Earth, where <i>g<sub>E</sub>=9.81 m s<sup>−2</sup></i>, to the Moon, where <i>g<sub>M</sub>=1.62 m s<sup>−2</sup></i>. A horizontal calibrated spring exerts <i>6.00 N</i> on it on a nearly frictionless track.</p><p><b>(a)</b> [3 points] Compute the instrument's weight on Earth and on the Moon.</p><p><b>(b)</b> [3 points] Compute its horizontal acceleration at each location and explain the result.</p><p><b>(c)</b> [3 points] Design a dynamic measurement of its inertial mass that does not use a local weight calibration. Name measured quantities.</p><p><b>(d)</b> [3 points] Identify two limitations or systematic errors in the proposed measurement and explain how each biases or broadens the result.</p>"
+   "prompt": "<p>An astronaut brings a sealed <i>4.00 kg</i> instrument from Earth, where <i>g<sub>E</sub>=9.81 m s<sup>−2</sup></i>, to the Moon, where <i>g<sub>M</sub>=1.62 m s<sup>−2</sup></i>. A horizontal calibrated spring exerts <i>6.00 N</i> on it on a nearly frictionless track.</p><p><b>(a)</b> [3 points] Compute the instrument's weight on Earth and on the Moon.</p><p><b>(b)</b> [3 points] Compute its horizontal acceleration at each location and explain the result.</p><p><b>(c)</b> [3 points] Design a dynamic measurement of its inertial mass that does not use a local weight calibration. Name measured quantities.</p><p><b>(d)</b> [3 points] Identify two limitations or systematic errors in the proposed measurement and explain how each biases or broadens the result.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Speed, velocity, and a parametric path",
-   "prompt": "<p>A particle's position is</p><span class=\"fl-display\">\\mathbf{r}(t)=(2.00t\\hat{\\mathbf i}+3.00t^2\\hat{\\mathbf j}-t^3\\hat{\\mathbf k})\\,\\mathrm m</span><p>with <i>t</i> in seconds.</p><p><b>(a)</b> [3 points] Derive <b><i>v</i></b><i>(t)</i> and <b><i>a</i></b><i>(t)</i>.</p><p><b>(b)</b> [3 points] Find the velocity and speed at <i>t=1.00 s</i>.</p><p><b>(c)</b> [3 points] Determine whether the particle is speeding up at <i>t=1.00 s</i>, justifying the answer with <b><i>v</i></b><i>·</i><b><i>a</i></b>.</p><p><b>(d)</b> [3 points] Sketch or carefully describe graphs of <i>v<sub>x</sub>(t)</i>, <i>v<sub>y</sub>(t)</i>, and <i>v<sub>z</sub>(t)</i> for <i>0≤ t≤2 s</i>, including signs and slopes.</p>"
+   "prompt": "<p>A particle's position is</p><span class=\"fl-display\">\\mathbf{r}(t)=(2.00t\\hat{\\mathbf i}+3.00t^2\\hat{\\mathbf j}-t^3\\hat{\\mathbf k})\\,\\mathrm m</span><p>with <i>t</i> in seconds.</p><p><b>(a)</b> [3 points] Derive <b><i>v</i></b><i>(t)</i> and <b><i>a</i></b><i>(t)</i>.</p><p><b>(b)</b> [3 points] Find the velocity and speed at <i>t=1.00 s</i>.</p><p><b>(c)</b> [3 points] Determine whether the particle is speeding up at <i>t=1.00 s</i>, justifying the answer with <b><i>v</i></b><i>·</i><b><i>a</i></b>.</p><p><b>(d)</b> [3 points] Sketch or carefully describe graphs of <i>v<sub>x</sub>(t)</i>, <i>v<sub>y</sub>(t)</i>, and <i>v<sub>z</sub>(t)</i> for <i>0≤ t≤2 s</i>, including signs and slopes.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Force components and projectile motion",
-   "prompt": "<p>A <i>0.500 kg</i> ball is launched from level ground at <i>18.0 m s<sup>−1</sup></i>, <i>40.0°</i> above horizontal. Air resistance is negligible.</p><p><b>(a)</b> [3 points] Draw or describe the free-body diagram after release and write the <i>x</i>- and <i>y</i>-component equations of motion.</p><p><b>(b)</b> [3 points] Find the time to the apex and the horizontal distance traveled by then.</p><p><b>(c)</b> [3 points] Find the velocity vector <i>1.50 s</i> after launch.</p><p><b>(d)</b> [3 points] Explain which conclusions fail if quadratic drag is appreciable, and identify how the component equations become coupled.</p>"
+   "prompt": "<p>A <i>0.500 kg</i> ball is launched from level ground at <i>18.0 m s<sup>−1</sup></i>, <i>40.0°</i> above horizontal. Air resistance is negligible.</p><p><b>(a)</b> [3 points] Draw or describe the free-body diagram after release and write the <i>x</i>- and <i>y</i>-component equations of motion.</p><p><b>(b)</b> [3 points] Find the time to the apex and the horizontal distance traveled by then.</p><p><b>(c)</b> [3 points] Find the velocity vector <i>1.50 s</i> after launch.</p><p><b>(d)</b> [3 points] Explain which conclusions fail if quadratic drag is appreciable, and identify how the component equations become coupled.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",
    "page": 16,
    "title": "Constant speed with changing momentum",
-   "prompt": "<p>A <i>900 kg</i> car travels at constant <i>20.0 m s<sup>−1</sup></i> on a circular track of radius <i>80.0 m</i>.</p><p><b>(a)</b> [3 points] Find the acceleration vector magnitude and direction.</p><p><b>(b)</b> [3 points] Find the net force magnitude and identify a plausible physical source on a level road.</p><p><b>(c)</b> [3 points] For a short interval <i>Δ t=0.100 s</i>, estimate the magnitude of the momentum change and the small turning angle.</p><p><b>(d)</b> [3 points] Draw or describe instantaneous <b><i>v</i></b>, <b><i>a</i></b>, and <b><i>F</i></b> vectors, and explain why the net force does zero instantaneous work in the ideal constant-speed model.</p>"
+   "prompt": "<p>A <i>900 kg</i> car travels at constant <i>20.0 m s<sup>−1</sup></i> on a circular track of radius <i>80.0 m</i>.</p><p><b>(a)</b> [3 points] Find the acceleration vector magnitude and direction.</p><p><b>(b)</b> [3 points] Find the net force magnitude and identify a plausible physical source on a level road.</p><p><b>(c)</b> [3 points] For a short interval <i>Δ t=0.100 s</i>, estimate the magnitude of the momentum change and the small turning angle.</p><p><b>(d)</b> [3 points] Draw or describe instantaneous <b><i>v</i></b>, <b><i>a</i></b>, and <b><i>F</i></b> vectors, and explain why the net force does zero instantaneous work in the ideal constant-speed model.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-06",
    "page": 16,
    "title": "Discovering a spring force law",
-   "prompt": "<p>A <i>0.750 kg</i> cart attached to an unknown spring is held at several displacements. A force sensor reports:</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>x</i> <b>(m)</b></th><th><i>-0.200</i></th><th><i>-0.100</i></th><th><i>0</i></th><th><i>+0.100</i></th><th><i>+0.200</i></th></tr><tr><th><span class=\"fl-inline\">F_x</span> (N)</th><td><i>+2.45</i></td><td><i>+1.18</i></td><td><i>+0.03</i></td><td><i>-1.22</i></td><td><i>-2.39</i></td></tr></table></div><p><b>(a)</b> [3 points] Describe the graph of <i>F<sub>x</sub></i> versus <i>x</i> and estimate <i>k</i> from a symmetric slope calculation.</p><p><b>(b)</b> [3 points] Write the dynamical equation and estimate the oscillator's angular frequency and period.</p><p><b>(c)</b> [3 points] Propose an experimental test for whether the force remains linear outside the measured range.</p><p><b>(d)</b> [3 points] Discuss the significance of the nonzero force at <i>x=0</i> and two ways to distinguish an offset from random noise or nonlinearity.</p>"
+   "prompt": "<p>A <i>0.750 kg</i> cart attached to an unknown spring is held at several displacements. A force sensor reports:</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>x</i> <b>(m)</b></th><th><i>-0.200</i></th><th><i>-0.100</i></th><th><i>0</i></th><th><i>+0.100</i></th><th><i>+0.200</i></th></tr><tr><th><span class=\"fl-inline\">F_x</span> (N)</th><td><i>+2.45</i></td><td><i>+1.18</i></td><td><i>+0.03</i></td><td><i>-1.22</i></td><td><i>-2.39</i></td></tr></table></div><p><b>(a)</b> [3 points] Describe the graph of <i>F<sub>x</sub></i> versus <i>x</i> and estimate <i>k</i> from a symmetric slope calculation.</p><p><b>(b)</b> [3 points] Write the dynamical equation and estimate the oscillator's angular frequency and period.</p><p><b>(c)</b> [3 points] Propose an experimental test for whether the force remains linear outside the measured range.</p><p><b>(d)</b> [3 points] Discuss the significance of the nonzero force at <i>x=0</i> and two ways to distinguish an offset from random noise or nonlinearity.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "What a dynamical equation means",
-   "prompt": "<p>Consider</p><span class=\"fl-display\">\\frac{d^2x}{dt^2}=-4x</span><p>with <i>x</i> in metres and <i>t</i> in seconds.</p><p><b>(a)</b> [3 points] Rewrite the equation as two first-order state equations and state the units of the coefficient <i>4</i>.</p><p><b>(b)</b> [3 points] Explain why <i>x(0)=0.20 m</i> alone does not determine a unique motion; give two distinct compatible initial states.</p><p><b>(c)</b> [3 points] For <i>x(0)=0.20 m</i>, <i>v(0)=0</i>, find the exact <i>x(t)</i>, <i>v(t)</i>, and period.</p><p><b>(d)</b> [3 points] At <i>t=0</i>, use a short-time expansion through order <i>t<sup>2</sup></i> to interpret how force, velocity, and position begin to evolve.</p>"
+   "prompt": "<p>Consider</p><span class=\"fl-display\">\\frac{d^2x}{dt^2}=-4x</span><p>with <i>x</i> in metres and <i>t</i> in seconds.</p><p><b>(a)</b> [3 points] Rewrite the equation as two first-order state equations and state the units of the coefficient <i>4</i>.</p><p><b>(b)</b> [3 points] Explain why <i>x(0)=0.20 m</i> alone does not determine a unique motion; give two distinct compatible initial states.</p><p><b>(c)</b> [3 points] For <i>x(0)=0.20 m</i>, <i>v(0)=0</i>, find the exact <i>x(t)</i>, <i>v(t)</i>, and period.</p><p><b>(d)</b> [3 points] At <i>t=0</i>, use a short-time expansion through order <i>t<sup>2</sup></i> to interpret how force, velocity, and position begin to evolve.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Forward-Euler oscillator",
-   "prompt": "<p>Apply forward Euler to <i>x''=-x</i> with <i>x<sub>0</sub>=1.000</i>, <i>v<sub>0</sub>=0</i>, and <i>Δ t=0.200</i>.</p><p><b>(a)</b> [3 points] Compute <i>(x<sub>1</sub>,v<sub>1</sub>)</i> and <i>(x<sub>2</sub>,v<sub>2</sub>)</i>, showing the acceleration used at each step.</p><p><b>(b)</b> [3 points] Compare <i>x<sub>2</sub></i> and <i>v<sub>2</sub></i> with the exact values at <i>t=0.400</i>. Give signed errors.</p><p><b>(c)</b> [3 points] Calculate <i>E<sub>n</sub>=(1)/(2)(x<sub>n</sub><sup>2</sup>+v<sub>n</sub><sup>2</sup>)</i> for <i>n=0,1,2</i> and describe the trend.</p><p><b>(d)</b> [3 points] Explain the expected global error scaling and propose a numerical test that would distinguish discretization drift from a physical energy source.</p>"
+   "prompt": "<p>Apply forward Euler to <i>x''=-x</i> with <i>x<sub>0</sub>=1.000</i>, <i>v<sub>0</sub>=0</i>, and <i>Δ t=0.200</i>.</p><p><b>(a)</b> [3 points] Compute <i>(x<sub>1</sub>,v<sub>1</sub>)</i> and <i>(x<sub>2</sub>,v<sub>2</sub>)</i>, showing the acceleration used at each step.</p><p><b>(b)</b> [3 points] Compare <i>x<sub>2</sub></i> and <i>v<sub>2</sub></i> with the exact values at <i>t=0.400</i>. Give signed errors.</p><p><b>(c)</b> [3 points] Calculate <i>E<sub>n</sub>=(1)/(2)(x<sub>n</sub><sup>2</sup>+v<sub>n</sub><sup>2</sup>)</i> for <i>n=0,1,2</i> and describe the trend.</p><p><b>(d)</b> [3 points] Explain the expected global error scaling and propose a numerical test that would distinguish discretization drift from a physical energy source.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-09",
    "page": 17,
    "title": "Half-step integration and convergence",
-   "prompt": "<p>For the same scaled oscillator <i>x''=-x</i>, use <i>x<sub>0</sub>=1.000</i>, <i>v<sub>0</sub>=0</i>, and <i>Δ t=0.200</i>.</p><p><b>(a)</b> [3 points] Initialize <i>v<sub>1/2</sub></i> and compute <i>x<sub>1</sub></i>.</p><p><b>(b)</b> [3 points] Compute <i>v<sub>3/2</sub></i> and <i>x<sub>2</sub></i>.</p><p><b>(c)</b> [3 points] Compare <i>x<sub>2</sub></i> with <i>cos(0.400)</i>, and compare the error with the preceding forward-Euler calculation's position error.</p><p><b>(d)</b> [3 points] If errors at a fixed time are <i>0.0120</i> for <i>Δ t=0.20</i> and <i>0.00310</i> for <i>Δ t=0.10</i>, assess whether the data support second-order convergence and predict the leading error at <i>Δ t=0.050</i>.</p>"
+   "prompt": "<p>For the same scaled oscillator <i>x''=-x</i>, use <i>x<sub>0</sub>=1.000</i>, <i>v<sub>0</sub>=0</i>, and <i>Δ t=0.200</i>.</p><p><b>(a)</b> [3 points] Initialize <i>v<sub>1/2</sub></i> and compute <i>x<sub>1</sub></i>.</p><p><b>(b)</b> [3 points] Compute <i>v<sub>3/2</sub></i> and <i>x<sub>2</sub></i>.</p><p><b>(c)</b> [3 points] Compare <i>x<sub>2</sub></i> with <i>cos(0.400)</i>, and compare the error with the preceding forward-Euler calculation's position error.</p><p><b>(d)</b> [3 points] If errors at a fixed time are <i>0.0120</i> for <i>Δ t=0.20</i> and <i>0.00310</i> for <i>Δ t=0.10</i>, assess whether the data support second-order convergence and predict the leading error at <i>Δ t=0.050</i>.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-10",
    "page": 17,
    "title": "Choosing a numerical method",
-   "prompt": "<p>Two programs integrate an ideal spring for <i>1000</i> periods. Program A uses forward Euler; Program B uses a staggered half-step velocity method. Both use the same small <i>Δ t</i>.</p><p><b>(a)</b> [3 points] Compare the time locations at which each program stores position and velocity.</p><p><b>(b)</b> [3 points] Predict and explain their typical long-time energy behavior.</p><p><b>(c)</b> [3 points] Design a fair computational comparison, naming at least three recorded diagnostics.</p><p><b>(d)</b> [3 points] Explain why excellent numerical conservation still does not validate the ideal-spring force model for a real apparatus.</p>"
+   "prompt": "<p>Two programs integrate an ideal spring for <i>1000</i> periods. Program A uses forward Euler; Program B uses a staggered half-step velocity method. Both use the same small <i>Δ t</i>.</p><p><b>(a)</b> [3 points] Compare the time locations at which each program stores position and velocity.</p><p><b>(b)</b> [3 points] Predict and explain their typical long-time energy behavior.</p><p><b>(c)</b> [3 points] Design a fair computational comparison, naming at least three recorded diagnostics.</p><p><b>(d)</b> [3 points] Explain why excellent numerical conservation still does not validate the ideal-spring force model for a real apparatus.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Deriving inverse-square components",
-   "prompt": "<p>A test particle at <b><i>r</i></b><i>=x</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+y</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span><i>+z</i><span class=\"fl-inline\">\\hat{\\mathbf{k}}</span> is attracted to a fixed mass <i>M</i> at the origin.</p><p><b>(a)</b> [3 points] Starting with magnitude <i>GMm/r<sup>2</sup></i>, derive the vector force and component accelerations.</p><p><b>(b)</b> [3 points] Verify dimensions and show that recombining the components gives acceleration magnitude <i>GM/r<sup>2</sup></i>.</p><p><b>(c)</b> [3 points] At <i>(x,y,z)=(2,-1,2)×10<sup>7</sup> m</i>, with <i>μ=GM=4.00×10<sup>14</sup> m<sup>3</sup> s<sup>−2</sup></i>, find <i>a<sub>x</sub>,a<sub>y</sub>,a<sub>z</sub></i>.</p><p><b>(d)</b> [3 points] Identify the conceptual and dimensional error in using <i>a<sub>x</sub>=-μ x/r<sup>2</sup></i>.</p>"
+   "prompt": "<p>A test particle at <b><i>r</i></b><i>=x</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+y</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span><i>+z</i><span class=\"fl-inline\">\\hat{\\mathbf{k}}</span> is attracted to a fixed mass <i>M</i> at the origin.</p><p><b>(a)</b> [3 points] Starting with magnitude <i>GMm/r<sup>2</sup></i>, derive the vector force and component accelerations.</p><p><b>(b)</b> [3 points] Verify dimensions and show that recombining the components gives acceleration magnitude <i>GM/r<sup>2</sup></i>.</p><p><b>(c)</b> [3 points] At <i>(x,y,z)=(2,-1,2)×10<sup>7</sup> m</i>, with <i>μ=GM=4.00×10<sup>14</sup> m<sup>3</sup> s<sup>−2</sup></i>, find <i>a<sub>x</sub>,a<sub>y</sub>,a<sub>z</sub></i>.</p><p><b>(d)</b> [3 points] Identify the conceptual and dimensional error in using <i>a<sub>x</sub>=-μ x/r<sup>2</sup></i>.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "First steps of a computed orbit",
-   "prompt": "<p>Use dimensionless <i>μ=1</i>, <i>Δ t=0.100</i>, <i>(x<sub>0</sub>,y<sub>0</sub>)=(0.500,0)</i>, and <i>(v<sub>x0</sub>,v<sub>y0</sub>)=(0,1.630)</i>.</p><p><b>(a)</b> [3 points] Compute <i>r<sub>0</sub>,a<sub>x0</sub>,a<sub>y0</sub></i> and initialize both half-step velocities.</p><p><b>(b)</b> [3 points] Advance to <i>x<sub>1</sub>,y<sub>1</sub></i>, then compute <i>r<sub>1</sub>,a<sub>x1</sub>,a<sub>y1</sub></i>.</p><p><b>(c)</b> [3 points] Advance the half-step velocities and obtain <i>x<sub>2</sub>,y<sub>2</sub></i>.</p><p><b>(d)</b> [3 points] Sketch the first three position points and acceleration arrows; explain how the vector force begins to bend the path and state one convergence check.</p>"
+   "prompt": "<p>Use dimensionless <i>μ=1</i>, <i>Δ t=0.100</i>, <i>(x<sub>0</sub>,y<sub>0</sub>)=(0.500,0)</i>, and <i>(v<sub>x0</sub>,v<sub>y0</sub>)=(0,1.630)</i>.</p><p><b>(a)</b> [3 points] Compute <i>r<sub>0</sub>,a<sub>x0</sub>,a<sub>y0</sub></i> and initialize both half-step velocities.</p><p><b>(b)</b> [3 points] Advance to <i>x<sub>1</sub>,y<sub>1</sub></i>, then compute <i>r<sub>1</sub>,a<sub>x1</sub>,a<sub>y1</sub></i>.</p><p><b>(c)</b> [3 points] Advance the half-step velocities and obtain <i>x<sub>2</sub>,y<sub>2</sub></i>.</p><p><b>(d)</b> [3 points] Sketch the first three position points and acceleration arrows; explain how the vector force begins to bend the path and state one convergence check.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Circular speed, escape, and orbit class",
-   "prompt": "<p>At radius <i>r=8.00×10<sup>6</sup> m</i> from a planet with <i>μ=3.20×10<sup>14</sup> m<sup>3</sup> s<sup>−2</sup></i>, a spacecraft is launched tangentially.</p><p><b>(a)</b> [3 points] Find circular speed and circular period.</p><p><b>(b)</b> [3 points] Find escape speed at that radius and derive its relation to circular speed.</p><p><b>(c)</b> [3 points] Classify launches at <i>5.00</i>, <i>6.50</i>, and <i>9.50 km s<sup>−1</sup></i> as circular, bound noncircular, parabolic boundary, or hyperbolic where possible.</p><p><b>(d)</b> [3 points] Explain how numerical energy monitoring could detect an unphysical transition between bound and unbound behavior.</p>"
+   "prompt": "<p>At radius <i>r=8.00×10<sup>6</sup> m</i> from a planet with <i>μ=3.20×10<sup>14</sup> m<sup>3</sup> s<sup>−2</sup></i>, a spacecraft is launched tangentially.</p><p><b>(a)</b> [3 points] Find circular speed and circular period.</p><p><b>(b)</b> [3 points] Find escape speed at that radius and derive its relation to circular speed.</p><p><b>(c)</b> [3 points] Classify launches at <i>5.00</i>, <i>6.50</i>, and <i>9.50 km s<sup>−1</sup></i> as circular, bound noncircular, parabolic boundary, or hyperbolic where possible.</p><p><b>(d)</b> [3 points] Explain how numerical energy monitoring could detect an unphysical transition between bound and unbound behavior.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-14",
    "page": 18,
    "title": "Central force and equal areas",
-   "prompt": "<p>A particle moves under a force <b><i>F</i></b><i>=f(r)</i><span class=\"fl-inline\">\\hat{\\mathbf{r}}</span>, with <i>f(r)</i> possibly negative.</p><p><b>(a)</b> [3 points] Show that torque about the origin vanishes and that angular momentum is conserved.</p><p><b>(b)</b> [3 points] Derive <i>dA/dt=h/2</i>, where <i>h=|</i><b><i>r</i></b><i>×</i><b><i>v</i></b><i>|</i>.</p><p><b>(c)</b> [3 points] A planet has periapsis distance <i>r<sub>p</sub></i> and speed <i>v<sub>p</sub></i>, and apoapsis distance <i>r<sub>a</sub>=4r<sub>p</sub></i>. Assuming velocity is perpendicular to radius at both points, find <i>v<sub>a</sub>/v<sub>p</sub></i>.</p><p><b>(d)</b> [3 points] Describe a graph or data test using numerically sampled <i>(x,y)</i> points to check equal areas and discuss finite-step error.</p>"
+   "prompt": "<p>A particle moves under a force <b><i>F</i></b><i>=f(r)</i><span class=\"fl-inline\">\\hat{\\mathbf{r}}</span>, with <i>f(r)</i> possibly negative.</p><p><b>(a)</b> [3 points] Show that torque about the origin vanishes and that angular momentum is conserved.</p><p><b>(b)</b> [3 points] Derive <i>dA/dt=h/2</i>, where <i>h=|</i><b><i>r</i></b><i>×</i><b><i>v</i></b><i>|</i>.</p><p><b>(c)</b> [3 points] A planet has periapsis distance <i>r<sub>p</sub></i> and speed <i>v<sub>p</sub></i>, and apoapsis distance <i>r<sub>a</sub>=4r<sub>p</sub></i>. Assuming velocity is perpendicular to radius at both points, find <i>v<sub>a</sub>/v<sub>p</sub></i>.</p><p><b>(d)</b> [3 points] Describe a graph or data test using numerically sampled <i>(x,y)</i> points to check equal areas and discuss finite-step error.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "From a fixed center to two and many bodies",
-   "prompt": "<p>A star of mass <i>M</i> and planet of mass <i>m=0.010M</i> are separated by <i>r</i>.</p><p><b>(a)</b> [3 points] Find the distances of star and planet from the barycenter in terms of <i>r</i>.</p><p><b>(b)</b> [3 points] Find the ratio of their acceleration magnitudes and explain why a fixed-star approximation can be useful but is not exact.</p><p><b>(c)</b> [3 points] Write the vector <i>N</i>-body acceleration equation for body <i>i</i> and explain which masses remain.</p><p><b>(d)</b> [3 points] Give a synchronized staggered-update outline and explain the error introduced by updating bodies sequentially with mixed-time positions.</p>"
+   "prompt": "<p>A star of mass <i>M</i> and planet of mass <i>m=0.010M</i> are separated by <i>r</i>.</p><p><b>(a)</b> [3 points] Find the distances of star and planet from the barycenter in terms of <i>r</i>.</p><p><b>(b)</b> [3 points] Find the ratio of their acceleration magnitudes and explain why a fixed-star approximation can be useful but is not exact.</p><p><b>(c)</b> [3 points] Write the vector <i>N</i>-body acceleration equation for body <i>i</i> and explain which masses remain.</p><p><b>(d)</b> [3 points] Give a synchronized staggered-update outline and explain the error introduced by updating bodies sequentially with mixed-time positions.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Inferring force from noisy motion data",
-   "prompt": "<p>Positions of a <i>1.20 kg</i> cart are measured every <i>Δ t=0.100 s</i>:</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>t</i> <b>(s)</b></th><th><i>0.0</i></th><th><i>0.1</i></th><th><i>0.2</i></th><th><i>0.3</i></th><th><i>0.4</i></th></tr><tr><th><i>x</i> (m)</th><td><i>0.2000</i></td><td><i>0.1901</i></td><td><i>0.1608</i></td><td><i>0.1134</i></td><td><i>0.0502</i></td></tr></table></div><p><b>(a)</b> [3 points] Use centered second differences to estimate acceleration at <i>t=0.1,0.2,0.3 s</i>.</p><p><b>(b)</b> [3 points] Infer net force at those times and assess whether <i>F<sub>x</sub>=-kx</i> is plausible; estimate <i>k</i>.</p><p><b>(c)</b> [3 points] If every position has independent uncertainty <i>±0.0010 m</i>, explain why acceleration uncertainty is amplified and estimate a conservative numerator-based bound.</p><p><b>(d)</b> [3 points] Propose a more robust analysis or experiment and identify one confounding force.</p>"
+   "prompt": "<p>Positions of a <i>1.20 kg</i> cart are measured every <i>Δ t=0.100 s</i>:</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>t</i> <b>(s)</b></th><th><i>0.0</i></th><th><i>0.1</i></th><th><i>0.2</i></th><th><i>0.3</i></th><th><i>0.4</i></th></tr><tr><th><i>x</i> (m)</th><td><i>0.2000</i></td><td><i>0.1901</i></td><td><i>0.1608</i></td><td><i>0.1134</i></td><td><i>0.0502</i></td></tr></table></div><p><b>(a)</b> [3 points] Use centered second differences to estimate acceleration at <i>t=0.1,0.2,0.3 s</i>.</p><p><b>(b)</b> [3 points] Infer net force at those times and assess whether <i>F<sub>x</sub>=-kx</i> is plausible; estimate <i>k</i>.</p><p><b>(c)</b> [3 points] If every position has independent uncertainty <i>±0.0010 m</i>, explain why acceleration uncertainty is amplified and estimate a conservative numerator-based bound.</p><p><b>(d)</b> [3 points] Propose a more robust analysis or experiment and identify one confounding force.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Testing the constant-g approximation",
-   "prompt": "<p>For a spherical Earth take <i>R=6.37×10<sup>6</sup> m</i> and surface <i>g<sub>0</sub>=9.81 m s<sup>−2</sup></i>.</p><p><b>(a)</b> [3 points] Derive <i>g(h)/g<sub>0</sub>=[R/(R+h)]<sup>2</sup></i>.</p><p><b>(b)</b> [3 points] Compute the percent decrease in <i>g</i> at <i>h=10.0 km</i> and <i>h=400 km</i>.</p><p><b>(c)</b> [3 points] Estimate the fall-time error direction if constant <i>g<sub>0</sub></i> is used for a very high downward fall, and explain physically.</p><p><b>(d)</b> [3 points] Design a measurement that could detect the variation and discuss two limitations, including one not caused by numerical integration.</p>"
+   "prompt": "<p>For a spherical Earth take <i>R=6.37×10<sup>6</sup> m</i> and surface <i>g<sub>0</sub>=9.81 m s<sup>−2</sup></i>.</p><p><b>(a)</b> [3 points] Derive <i>g(h)/g<sub>0</sub>=[R/(R+h)]<sup>2</sup></i>.</p><p><b>(b)</b> [3 points] Compute the percent decrease in <i>g</i> at <i>h=10.0 km</i> and <i>h=400 km</i>.</p><p><b>(c)</b> [3 points] Estimate the fall-time error direction if constant <i>g<sub>0</sub></i> is used for a very high downward fall, and explain physically.</p><p><b>(d)</b> [3 points] Design a measurement that could detect the variation and discuss two limitations, including one not caused by numerical integration.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Close approaches and adaptive computation",
-   "prompt": "<p>A comet is numerically propagated past a planet using point-mass gravity. Far away, a <i>600 s</i> fixed step gives stable results, but near closest approach the trajectory changes greatly under step halving.</p><p><b>(a)</b> [3 points] Explain why inverse-square dynamics creates the difficulty.</p><p><b>(b)</b> [3 points] Propose an adaptive step criterion based on local dynamical time, acceleration change, or embedded error estimation.</p><p><b>(c)</b> [3 points] Name three diagnostics that should be reported for the encounter and explain what each reveals.</p><p><b>(d)</b> [3 points] Discuss two physical-model limitations of point masses near close approach and why reducing <i>Δ t</i> cannot fix them.</p>"
+   "prompt": "<p>A comet is numerically propagated past a planet using point-mass gravity. Far away, a <i>600 s</i> fixed step gives stable results, but near closest approach the trajectory changes greatly under step halving.</p><p><b>(a)</b> [3 points] Explain why inverse-square dynamics creates the difficulty.</p><p><b>(b)</b> [3 points] Propose an adaptive step criterion based on local dynamical time, acceleration change, or embedded error estimation.</p><p><b>(c)</b> [3 points] Name three diagnostics that should be reported for the encounter and explain what each reveals.</p><p><b>(d)</b> [3 points] Discuss two physical-model limitations of point masses near close approach and why reducing <i>Δ t</i> cannot fix them.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 19,
    "title": "From classroom orbit to modern ephemeris",
-   "prompt": "<p>Compare a fixed-Sun Newtonian point-mass orbit with a modern precision planetary ephemeris.</p><p><b>(a)</b> [3 points] List three features shared by both approaches.</p><p><b>(b)</b> [3 points] Explain four refinements used or needed in precision work, including dynamics, observations, and standards.</p><p><b>(c)</b> [3 points] Distinguish numerical error, parameter/initial-state uncertainty, and model error with one orbit example of each.</p><p><b>(d)</b> [3 points] Design a validation workflow that compares a propagated trajectory with observations without claiming that a small residual proves the model uniquely correct.</p>"
+   "prompt": "<p>Compare a fixed-Sun Newtonian point-mass orbit with a modern precision planetary ephemeris.</p><p><b>(a)</b> [3 points] List three features shared by both approaches.</p><p><b>(b)</b> [3 points] Explain four refinements used or needed in precision work, including dynamics, observations, and standards.</p><p><b>(c)</b> [3 points] Distinguish numerical error, parameter/initial-state uncertainty, and model error with one orbit example of each.</p><p><b>(d)</b> [3 points] Design a validation workflow that compares a propagated trajectory with observations without claiming that a small residual proves the model uniquely correct.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Synthesis: test an unknown central-force model",
-   "prompt": "<p>An unknown planar central field is hypothesized to have</p><span class=\"fl-display\">\\mathbf a=-K\\frac{\\mathbf r}{r^{n+1}}</span><p>so its magnitude is <i>K/r<sup>n</sup></i>. You receive measured initial state, later positions, and their uncertainties.</p><p><b>(a)</b> [3 points] Derive <i>a<sub>x</sub>,a<sub>y</sub></i>, verify their dimensions in terms of <i>[K]</i>, and show that torque is zero for any <i>n</i>.</p><p><b>(b)</b> [3 points] Outline a numerical experiment that estimates <i>n</i> and <i>K</i> from the position data.</p><p><b>(c)</b> [3 points] Specify convergence, invariant, residual, and uncertainty checks that would make the inference credible.</p><p><b>(d)</b> [3 points] Explain why a best-fit <i>n≈2</i> does not by itself prove universal Newtonian gravity, and propose two further discriminating tests.</p>"
+   "prompt": "<p>An unknown planar central field is hypothesized to have</p><span class=\"fl-display\">\\mathbf a=-K\\frac{\\mathbf r}{r^{n+1}}</span><p>so its magnitude is <i>K/r<sup>n</sup></i>. You receive measured initial state, later positions, and their uncertainties.</p><p><b>(a)</b> [3 points] Derive <i>a<sub>x</sub>,a<sub>y</sub></i>, verify their dimensions in terms of <i>[K]</i>, and show that torque is zero for any <i>n</i>.</p><p><b>(b)</b> [3 points] Outline a numerical experiment that estimates <i>n</i> and <i>K</i> from the position data.</p><p><b>(c)</b> [3 points] Specify convergence, invariant, residual, and uncertainty checks that would make the inference credible.</p><p><b>(d)</b> [3 points] Explain why a best-fit <i>n≈2</i> does not by itself prove universal Newtonian gravity, and propose two further discriminating tests.</p>",
+   "section": "7"
   }
  ],
  "reference": "<p>Unless otherwise specified, use <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span> and an inertial frame. Treat masses as constant and speeds as nonrelativistic. Include only the forces in the model.</p>"
