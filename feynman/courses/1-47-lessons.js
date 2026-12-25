@@ -30,7 +30,7 @@ Feynman.add('1-47', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Tones of <i>440 Hz</i> and <i>443 Hz</i> are sounded together. Find the beat frequency and the time between loudness maxima.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_{\\mathrm{beat}}=3\\ \\mathrm{Hz},\\quad  T_{\\mathrm{beat}}=\\frac13\\ \\mathrm s=0.333\\ \\mathrm s</span><p>The pitch is heard near <i>441.5 Hz</i> while the loudness pulses three times per second.</p>",
+    "body": "<p><b>Problem.</b> Tones of <i>440 Hz</i> and <i>443 Hz</i> are sounded together. Find the beat frequency and the time between loudness maxima.</p><p><b>Solution.</b> Each second the faster oscillation completes three more cycles than the slower one. Their relative phase advances by <span class=\"fl-inline\">2\\pi</span> each time the faster oscillation gains a cycle, bringing the two signals back into phase. Use the frequency difference for the beat rate and its reciprocal for the interval.</p><span class=\"fl-display\">f_{\\mathrm{beat}}=3\\ \\mathrm{Hz},\\quad  T_{\\mathrm{beat}}=\\frac13\\ \\mathrm s=0.333\\ \\mathrm s</span><p>The rapidly oscillating part of the sum is at the mean frequency, <span class=\"fl-inline\">441.5\\,\\mathrm{Hz}</span>. The loudness reaches a maximum three times per second. Equal amplitudes allow complete cancellation at the intervening minima.</p>",
     "heading": "Worked Example 2 - Beat frequency",
     "kind": "example"
    },
@@ -62,7 +62,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "A compression can travel farther than a molecule"
    },
    {
-    "body": "<p><b>Problem.</b> Air has mean free path about <i>70 nm</i>. A <i>10 kHz</i> sound at <i>c<sub>s</sub>=343 m s<sup>−1</sup></i> has what wavelength and scale ratio <i>λ/ℓ<sub>mfp</sub></i>?</p><p><b>Solution.</b></p><span class=\"fl-display\">\\lambda =\\frac{c_s}f=0.0343\\ \\mathrm m</span><p>Thus</p><span class=\"fl-display\">\\frac{\\lambda }{\\ell_{\\mathrm{mfp}}}=\\frac{0.0343}{70\\times10^{-9}}=4.9\\times10^5</span><p>The continuum condition is excellent. Frequencies would need to be enormously higher before the wavelength approached the molecular scale at the same state.</p>",
+    "body": "<p><b>Problem.</b> Air has mean free path about <i>70 nm</i>. A <i>10 kHz</i> sound at <i>c<sub>s</sub>=343 m s<sup>−1</sup></i> has what wavelength and scale ratio <i>λ/ℓ<sub>mfp</sub></i>?</p><p><b>Solution.</b> The wave travels one wavelength in one period. Convert <span class=\"fl-inline\">10\\,\\mathrm{kHz}</span> to <span class=\"fl-inline\">10^4\\,\\mathrm{s^{-1}}</span>, then divide the propagation speed by this frequency.</p><span class=\"fl-display\">\\lambda =\\frac{c_s}f=0.0343\\ \\mathrm m</span><p>Compare this with the mean free path in the same length units.</p><span class=\"fl-display\">\\frac{\\lambda }{\\ell_{\\mathrm{mfp}}}=\\frac{0.0343}{70\\times10^{-9}}=4.9\\times10^5</span><p>A wavelength spans nearly half a million mean free paths. There is room to choose a fluid element large enough for molecular averaging and small enough to resolve the wave. This separation of scales supports the continuum description.</p>",
     "heading": "Worked Example 3 - Continuum scale check",
     "kind": "example"
    },
@@ -105,7 +105,7 @@ Feynman.add('1-47', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Air has <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i>. At an instant, <i>∂χ/∂ x=-2.0×10<sup>−5</sup></i>. Find excess density and interpret it.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\rho _e=-\\rho _0\\frac{\\partial \\chi }{\\partial  x}=+2.4\\times10^{-5}\\ \\mathrm{kg\\,m^{-3}}</span><p>The negative strain represents compression, so the positive density excess is correct. The fractional density change is only <i>2.0×10<sup>−5</sup></i>, consistent with linear acoustics.</p>",
+    "body": "<p><b>Problem.</b> Air has <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i>. At an instant, <i>∂χ/∂ x=-2.0×10<sup>−5</sup></i>. Find excess density and interpret it.</p><p><b>Solution.</b> Follow a thin slice of fixed mass and cross section. A small longitudinal strain <span class=\"fl-inline\">\\partial_x\\chi</span> changes its length by that fraction, so its density changes by the opposite fraction to first order. Thus <span class=\"fl-inline\">\\rho_e/\\rho_0\\simeq-\\partial_x\\chi</span>.</p><span class=\"fl-display\">\\rho _e=-\\rho _0\\frac{\\partial \\chi }{\\partial  x}=+2.4\\times10^{-5}\\ \\mathrm{kg\\,m^{-3}}</span><p>The negative strain shortens the slice. Its mass is packed into less space, explaining the positive excess. The fractional density change of <span class=\"fl-inline\">2.0\\times10^{-5}</span> is small enough for the linear approximation.</p>",
     "heading": "Worked Example 5 - Density from strain",
     "kind": "example"
    },
@@ -143,7 +143,7 @@ Feynman.add('1-47', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Verify <i>χ=Acos(kx-ω t)</i> and find the dispersion relation.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\chi _{xx}=-k^2\\chi ,\\quad \\chi _{tt}=-\\omega ^2\\chi</span><p>The equation <i>χ<sub>tt</sub>=c<sub>s</sub><sup>2</sup>χ<sub>xx</sub></i> requires</p><span class=\"fl-display\">\\omega ^2=c_s^2k^2,\\quad \\omega =c_sk</span><p>for positive frequency. Therefore <i>c<sub>s</sub>=ω/k=fλ</i>.</p>",
+    "body": "<p><b>Problem.</b> Test <span class=\"fl-inline\">\\chi=A\\cos(kx-\\omega t)</span> in the sound wave equation. Find the dispersion relation for a wave with <span class=\"fl-inline\">k&gt;0</span> and <span class=\"fl-inline\">\\omega&gt;0</span>.</p><p><b>Solution.</b> Each spatial derivative brings down a factor <span class=\"fl-inline\">k</span> and each time derivative a factor <span class=\"fl-inline\">-\\omega</span>. Differentiating the cosine twice reverses the sign.</p><span class=\"fl-display\">\\chi _{xx}=-k^2\\chi ,\\quad \\chi _{tt}=-\\omega ^2\\chi</span><p>Substitute these results into <span class=\"fl-inline\">\\chi_{tt}=c_s^2\\chi_{xx}</span>. For a nontrivial wave the coefficients of the same cosine must agree at every point.</p><span class=\"fl-display\">\\omega ^2=c_s^2k^2,\\quad \\omega =c_sk</span><p>A crest has constant phase <span class=\"fl-inline\">kx-\\omega t</span>, so its speed is <span class=\"fl-inline\">\\omega/k</span>. Using <span class=\"fl-inline\">\\omega=2\\pi f</span> and <span class=\"fl-inline\">k=2\\pi/\\lambda</span> gives <span class=\"fl-inline\">c_s=f\\lambda</span>. The linear relation means that all these wavenumbers propagate at the same speed in this model.</p>",
     "heading": "Worked Example 7 - Verifying a traveling sinusoid",
     "kind": "example"
    },
