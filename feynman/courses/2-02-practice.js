@@ -387,7 +387,7 @@ Feynman.add('2-02', 'practice', {
   {
    "id": "MCQ-33",
    "page": 13,
-   "prompt": "<p>In an insulated homogeneous rod, <span class=\"fl-inline\">T</span> has a smooth interior peak where <span class=\"fl-inline\">\\partial_x^2T&lt;0</span>. What does diffusion predict for the initial evolution?</p>",
+   "prompt": "<p>In an insulated homogeneous rod with no internal heat source, <span class=\"fl-inline\">T</span> has a smooth interior peak where <span class=\"fl-inline\">\\partial_x^2 T&lt;0</span>. What does diffusion predict for the initial evolution?</p>",
    "choices": [
     "The peak warms and the total thermal energy rises.",
     "The peak stays unchanged because <span class=\"fl-inline\">\\partial_xT=0</span>.",
@@ -399,7 +399,7 @@ Feynman.add('2-02', 'practice', {
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>A student expects a sharp concentration step to persist indefinitely in still fluid. Under ordinary diffusion with constant <span class=\"fl-inline\">D&gt;0</span>, how does the width of the spreading transition scale with time?</p>",
+   "prompt": "<p>A sharp concentration step begins to diffuse in still fluid with constant <span class=\"fl-inline\">D&gt;0</span>. Before distant boundaries matter, how does the width between two fixed concentration fractions scale with time?</p>",
    "choices": [
     "It remains zero.",
     "It decreases as <span class=\"fl-inline\">1/t</span>.",

@@ -272,42 +272,82 @@ Feynman.add('2-02', 'answers', {
  "MCQ-28": {
   "answer": "A",
   "page": 21,
-  "why": "<p>On a circle of radius <span class=\"fl-inline\">r</span> centered on the rotation axis the motion is tangential, so the outward flow vanishes. The circulation is <span class=\"fl-inline\">(\\Omega r)(2\\pi r)</span>. Dividing by <span class=\"fl-inline\">\\pi r^2</span> gives <span class=\"fl-inline\">2\\Omega</span>, while a wheel carried by the rotation spins at <span class=\"fl-inline\">\\Omega</span>.</p>"
+  "why": "<p>On a circle of radius <span class=\"fl-inline\">r</span> centered on the rotation axis the motion is tangential, so the outward flow vanishes. The circulation is <span class=\"fl-inline\">(\\Omega r)(2\\pi r)</span>. Dividing by <span class=\"fl-inline\">\\pi r^2</span> gives <span class=\"fl-inline\">2\\Omega</span>, while a wheel carried by the rotation spins at <span class=\"fl-inline\">\\Omega</span>.</p>",
+  "other": {
+   "B": "<p>Rigid rotation keeps all distances between material points fixed, ruling out any expansion. The wheel also turns with its surroundings.</p>",
+   "C": "<p>A shrinking patch would indicate negative planar divergence. A rigid rotation has unit area scale factor.</p>",
+   "D": "<p>Preserving area allows an entire patch to rotate. A marked spoke turns even while the patch keeps its size.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 22,
-  "why": "<p>The gradient points toward rising temperature. In an isotropic solid with positive thermal conductivity <span class=\"fl-inline\">k</span>, heat flows in the opposite direction. The minus sign implements that direction while <span class=\"fl-inline\">k</span> converts temperature slope to power per unit area.</p>"
+  "why": "<p>The gradient points toward rising temperature. In an isotropic solid with positive thermal conductivity <span class=\"fl-inline\">k</span>, heat flows in the opposite direction. The minus sign implements that direction while <span class=\"fl-inline\">k</span> converts temperature slope to power per unit area.</p>",
+  "other": {
+   "A": "<p>This would drive heat toward higher temperature because <span class=\"fl-inline\">\\nabla T</span> points uphill in temperature.</p>",
+   "C": "<p>For a given gradient a better conductor gives a larger heat flux. Division by <span class=\"fl-inline\">k</span> predicts the opposite dependence and has incorrect units.</p>",
+   "D": "<p>This introduces an extra temperature factor and points toward higher temperature for positive absolute <span class=\"fl-inline\">T</span>.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 22,
-  "why": "<p>With <span class=\"fl-inline\">T</span> increasing linearly along the rod, the slope is constant and positive. Fourier's law gives <span class=\"fl-inline\">h_x=-k\\,dT/dx&lt;0</span> for <span class=\"fl-inline\">k&gt;0</span>. Every cross section transmits heat toward decreasing <span class=\"fl-inline\">x</span> at the same rate for a uniform rod.</p>"
+  "why": "<p>With <span class=\"fl-inline\">T</span> increasing linearly along the rod, the slope is constant and positive. Fourier's law gives <span class=\"fl-inline\">h_x=-k\\,dT/dx&lt;0</span> for <span class=\"fl-inline\">k&gt;0</span>. Every cross section transmits heat toward decreasing <span class=\"fl-inline\">x</span> at the same rate for a uniform rod.</p>",
+  "other": {
+   "A": "<p>Temperature itself changes with <span class=\"fl-inline\">x</span>, but its gradient stays constant. The conducting flux depends on that gradient and points left.</p>",
+   "B": "<p>A constant slope makes the flux uniform. The slope must vanish for zero flux in this conducting rod.</p>",
+   "D": "<p>The magnitude is uniform here. The minus sign in <span class=\"fl-inline\">h_x=-k\\,dT/dx</span> makes the direction opposite to the temperature increase.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "D",
   "page": 23,
-  "why": "<p>During a short interval, energy increases by the heat generated inside and decreases by the net energy that leaves. Divide by volume and time to obtain the local rate. Both terms have units of watts per cubic meter.</p><span class=\"fl-display\">\\partial_t u=s-\\nabla\\cdot\\mathbf h</span>"
+  "why": "<p>During a short interval, energy increases by the heat generated inside and decreases by the net energy that leaves. Divide by volume and time to obtain the local rate. Both terms have units of watts per cubic meter.</p><span class=\"fl-display\">\\partial_t u=s-\\nabla\\cdot\\mathbf h</span>",
+  "other": {
+   "A": "<p>This adds net outward flow to stored energy. A region losing energy through its surface should lose stored energy when <span class=\"fl-inline\">s=0</span>.</p>",
+   "B": "<p>Both signs are reversed. With no transport it would make a positive source cool the material.</p>",
+   "C": "<p>The outflow sign is correct, but a positive generation rate supplies energy inside the volume.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Positive divergence means more energy leaves the volume than enters. In the absence of generation the thermal energy density must drop. Dividing that rate by the positive heat capacity per unit volume gives a negative temperature rate.</p>"
+  "why": "<p>Positive divergence means more energy leaves the volume than enters. In the absence of generation the thermal energy density must drop. Dividing that rate by the positive heat capacity per unit volume gives a negative temperature rate.</p>",
+  "other": {
+   "A": "<p>Positive divergence measures a net loss across the boundary, so a positive heat capacity gives a temperature decrease.</p>",
+   "B": "<p>A steady temperature would require equal incoming and outgoing heat rates in the absence of sources.</p>",
+   "C": "<p>The energy imbalance and heat capacity fix the sign of the change. The same initial temperature can occur in a cell gaining heat.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 24,
-  "why": "<p>With constant diffusivity and no sources the equation is <span class=\"fl-inline\">\\partial_t T=D\\nabla^2T</span>. A negative curvature sum gives cooling, while a positive sum gives warming. If no heat crosses the outer boundary, the total thermal energy is conserved as the temperature profile smooths.</p>"
+  "why": "<p>With constant diffusivity and no sources the equation is <span class=\"fl-inline\">\\partial_t T=D\\nabla^2T</span>. A negative curvature sum gives cooling, while a positive sum gives warming. If no heat crosses the outer boundary, the total thermal energy is conserved as the temperature profile smooths.</p>",
+  "other": {
+   "A": "<p>Negative curvature gives <span class=\"fl-inline\">\\partial_tT=D\\partial_x^2T&lt;0</span> at the peak. An insulated rod with no sources also cannot gain energy.</p>",
+   "B": "<p>Zero slope makes the instantaneous flux vanish at the peak itself. The flux on either side can still carry heat away.</p>",
+   "D": "<p>Insulation rules out heat transfer through the ends. The heat removed from the peak warms cooler parts of the rod.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 25,
-  "why": "<p>A concentration step produces diffusion from higher concentration toward lower concentration even when the bulk fluid is stationary. The characteristic smoothing length is proportional to <span class=\"fl-inline\">\\sqrt{Dt}</span>. Smoothing over twice the distance takes about four times as long.</p>"
+  "why": "<p>A concentration step produces diffusion from higher concentration toward lower concentration even when the bulk fluid is stationary. The characteristic smoothing length is proportional to <span class=\"fl-inline\">\\sqrt{Dt}</span>. Smoothing over twice the distance takes about four times as long.</p>",
+  "other": {
+   "A": "<p>A jump drives diffusion as soon as the two regions are in contact, creating a transition of nonzero width at any <span class=\"fl-inline\">t&gt;0</span>.</p>",
+   "B": "<p>A decreasing width would sharpen the boundary. Positive diffusivity smooths it by spreading material across the initial step.</p>",
+   "C": "<p>A width proportional to time would correspond to a fixed propagation speed. The product <span class=\"fl-inline\">Dt</span> has units of length squared.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The <span class=\"fl-inline\">x</span> curvature is <span class=\"fl-inline\">2</span>, the <span class=\"fl-inline\">y</span> curvature is <span class=\"fl-inline\">-2</span>, and the <span class=\"fl-inline\">z</span> curvature is zero. The Laplacian sums these values and vanishes. Meanwhile <span class=\"fl-inline\">\\nabla T=(2x,-2y,0)</span> can be nonzero away from the axis.</p>"
+  "why": "<p>The <span class=\"fl-inline\">x</span> curvature is <span class=\"fl-inline\">2</span>, the <span class=\"fl-inline\">y</span> curvature is <span class=\"fl-inline\">-2</span>, and the <span class=\"fl-inline\">z</span> curvature is zero. The Laplacian sums these values and vanishes. Meanwhile <span class=\"fl-inline\">\\nabla T=(2x,-2y,0)</span> can be nonzero away from the axis.</p>",
+  "other": {
+   "A": "<p>This would result from <span class=\"fl-inline\">x^2+y^2</span>. Here the <span class=\"fl-inline\">y</span> curvature has the opposite sign to the <span class=\"fl-inline\">x</span> curvature.</p>",
+   "C": "<p>This adds the two first derivatives. The Laplacian requires a second derivative along each coordinate.</p>",
+   "D": "<p>This is <span class=\"fl-inline\">|\\nabla T|^2</span> for the given field. It squares the slopes instead of differentiating them again.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "B",
