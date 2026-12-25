@@ -626,7 +626,7 @@ Feynman.add('1-30', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Thin-film experiment",
-   "prompt": "<p>A wedge film has slowly increasing thickness.</p><p><b>(a)</b> <b>[3 points]</b> Explain why reflected fringes appear across the wedge.</p><p><b>(b)</b> <b>[3 points]</b> Derive the thickness change between adjacent same-color bright fringes for one phase reversal.</p><p><b>(c)</b> <b>[3 points]</b> If <i>n=1.50</i> and <i>λ=600 nm</i>, calculate that thickness change.</p><p><b>(d)</b> <b>[3 points]</b> Design a measurement of wedge angle and identify one systematic uncertainty.</p>"
+   "prompt": "<p>A thin wedge film has slowly increasing thickness. Illuminate it at near-normal incidence and neglect the small angle between its surfaces when evaluating the optical path at each point.</p><p><b>(a)</b> <b>[3 points]</b> Explain why reflected fringes appear across the wedge.</p><p><b>(b)</b> <b>[3 points]</b> Derive the thickness change between adjacent same-color bright fringes for one phase reversal.</p><p><b>(c)</b> <b>[3 points]</b> If <i>n=1.50</i> and <i>λ=600 nm</i>, calculate that thickness change.</p><p><b>(d)</b> <b>[3 points]</b> Design a measurement of wedge angle and identify one systematic uncertainty.</p>"
   },
   {
    "id": "FRQ-14",
