@@ -3,13 +3,14 @@ Feynman.add('3-09', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which unperturbed ammonia state is the lower member of the doublet for coupling <i>-A</i>?</p>",
+   "prompt": "<p>In the localized basis the diagonal energies are <span class=\"fl-inline\">E_0</span> and the coupling is <span class=\"fl-inline\">-A</span>, with <span class=\"fl-inline\">A&gt;0</span>. Which unperturbed ammonia state lies lower?</p>",
    "choices": [
     "The antisymmetric state <i>|I</i>⟩ with energy <i>E<sub>0</sub>-A</i>.",
     "A localized state with energy <i>E<sub>0</sub>-2A</i>.",
     "The symmetric state <i>|II</i>⟩ with energy <i>E<sub>0</sub>-A</i>.",
     "Both parity states with identical energy <i>E<sub>0</sub></i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('3-09', 'practice', {
     "<i>ω<sub>0</sub>=2A/</i>ℏ",
     "<i>ω<sub>0</sub>=E<sub>0</sub>/</i>ℏ",
     "<i>ω<sub>0</sub>=2E<sub>0</sub>/</i>ℏ"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,29 +33,32 @@ Feynman.add('3-09', 'practice', {
     "It is <i>-μ</i> in the lower state only.",
     "Zero.",
     "It oscillates even in a stationary eigenstate."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Which static-field spectrum follows from diagonal shifts <i>±μE</i>?</p>",
+   "prompt": "<p>For an inversion doublet with tunneling element <span class=\"fl-inline\">-A</span>, which spectrum follows when a static field shifts the localized energies from <span class=\"fl-inline\">E_0</span> to <span class=\"fl-inline\">E_0\\pm\\mu E</span>?</p>",
    "choices": [
     "<i>E<sub>±</sub>=E<sub>0</sub>±(A+μE)</i> exactly",
     "<i>E<sub>±</sub>=E<sub>0</sub>±√(A<sup>2</sup>+μ<sup>2</sup>E<sup>2</sup>)</i>",
     "<i>E<sub>±</sub>=E<sub>0</sub>±μE</i> for every field",
     "<i>E<sub>±</sub>=E<sub>0</sub>±√(A+μE)</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>What is the leading weak-field Stark correction?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">|\\mu E|\\ll A</span> and <span class=\"fl-inline\">A&gt;0</span>, what is the leading Stark correction to the two ammonia energy levels relative to zero field?</p>",
    "choices": [
     "<i>±μ<sup>2</sup>E<sup>2</sup>/(2A)</i>",
     "<i>±μE</i>",
     "<i>μE/A</i>",
     "<i>± A<sup>2</sup>/(2μE)</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -284,51 +289,56 @@ Feynman.add('3-09', 'practice', {
     "The gap collapses to zero.",
     "Only the localized-state probabilities remain invariant; the spectrum changes.",
     "The same lower and upper energies; only displayed component signs and the coupling sign change."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>The coupling <i>A</i> is reduced by a factor of three. What happens to the line frequency?</p>",
+   "prompt": "<p>The zero-field inversion coupling <span class=\"fl-inline\">A&gt;0</span> is reduced by a factor of three. What happens to the line frequency?</p>",
    "choices": [
     "It increases by a factor of three.",
     "It is reduced by a factor of three.",
     "It remains <i>24 GHz</i> for every coupling.",
     "It decreases by a factor of nine."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Why can an electric field nevertheless drive the transition?</p>",
+   "prompt": "<p>Both zero-field ammonia parity states have zero mean dipole. Why can an oscillating electric field still drive the inversion transition?</p>",
    "choices": [
     "Because each parity state has diagonal dipole <i>+μ</i>.",
     "The off-diagonal dipole matrix element between the parity states is nonzero.",
     "Because a global phase supplies the missing energy.",
     "Because the electric field removes Hermiticity."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>At zero field, what values does the spectrum approach?</p>",
+   "prompt": "<p>As the static field on an ammonia inversion doublet is reduced to zero, which energies remain for nonzero coupling <span class=\"fl-inline\">-A</span> with <span class=\"fl-inline\">A&gt;0</span>?</p>",
    "choices": [
     "<i>E<sub>0</sub>±μE</i>.",
     "<i>E<sub>0</sub>±2A</i>.",
     "Two degenerate values <i>E<sub>0</sub></i>.",
     "<i>E<sub>0</sub>± A</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>The field direction is reversed while its magnitude is fixed. What happens to the weak shift?</p>",
+   "prompt": "<p>A weak static electric field on ammonia reverses direction at fixed magnitude. What happens to each energy branch's leading Stark shift?</p>",
    "choices": [
     "The two weak shifts exchange signs.",
     "It remains unchanged.",
     "Both shifts become linear in <i>E</i>.",
     "The lower branch disappears."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",

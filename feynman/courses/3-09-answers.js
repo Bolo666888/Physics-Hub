@@ -2,7 +2,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Equal localized components exploit the negative coupling to lower the energy.</p>",
+  "why": "<p>With <span class=\"fl-inline\">A&gt;0</span> the localized Hamiltonian has row sums <span class=\"fl-inline\">E_0-A</span>. Acting on the equal-component column therefore gives</p><span class=\"fl-display\">H|II\\rangle=(E_0-A)|II\\rangle.</span><p>The opposite-sign column has energy <span class=\"fl-inline\">E_0+A</span>, larger by <span class=\"fl-inline\">2A</span>.</p>",
   "other": {
    "A": "<p>The antisymmetric state has energy <i>E<sub>0</sub>+A</i>.</p>",
    "B": "<p>Localized states are not energy eigenstates when <i>A≠0</i>.</p>",
@@ -12,7 +12,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The frequency is the energy gap <i>2A</i> divided by ℏ.</p>",
+  "why": "<p>The phases of the two energy amplitudes separate at an angular rate given by the level spacing divided by <span class=\"fl-inline\">\\hbar</span>.</p><span class=\"fl-display\">\\omega_0=\\frac{(E_0+A)-(E_0-A)}{\\hbar}=\\frac{2A}{\\hbar}.</span><p>The ordinary line frequency in cycles per second is <span class=\"fl-inline\">2A/h</span>.</p>",
   "other": {
    "A": "<p>This uses only half the gap.</p>",
    "C": "<p>The common energy origin is not the transition gap.</p>",
@@ -22,19 +22,19 @@ Feynman.add('3-09', 'answers', {
  "MCQ-03": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Reflection parity makes the diagonal dipole expectation cancel.</p>",
+  "why": "<p>In either parity state the two opposite localized orientations have probabilities <span class=\"fl-inline\">1/2</span> each. Their dipole contributions sum to <span class=\"fl-inline\">\\mu/2-\\mu/2=0</span> despite the finite dipole magnitude in each configuration.</p>",
   "other": {
    "A": "<p>Opposite localized contributions cancel.</p>",
    "B": "<p>Neither parity state has one definite localized orientation.</p>",
-   "D": "<p>A stationary expectation is not forced to oscillate.</p>"
+   "D": "<p>All expectations of fixed operators are constant in a single stationary state.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The eigenvalue of the traceless two-state part is the magnitude of coupling and bias combined in quadrature.</p>",
+  "why": "<p>Subtract <span class=\"fl-inline\">E_0 I</span> and denote the remaining eigenvalue by <span class=\"fl-inline\">x</span>. Setting the determinant of the shifted matrix to zero gives</p><span class=\"fl-display\">(\\mu E-x)(-\\mu E-x)-A^2=0.</span><p>Thus <span class=\"fl-inline\">x=\\pm\\sqrt{A^2+\\mu^2E^2}</span>. Add the common energy back to obtain the two branches.</p>",
   "other": {
-   "A": "<p>This ignores state mixing except in an asymptotic limit.</p>",
+   "A": "<p>Adding the magnitudes would introduce a spurious linear shift at weak field. The bias and coupling enter different matrix entries.</p>",
    "C": "<p>It omits tunneling coupling.</p>",
    "D": "<p>The square-root argument has wrong dimensions.</p>"
   }
@@ -42,7 +42,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Expanding the exact square root at small field gives a quadratic correction.</p>",
+  "why": "<p>For <span class=\"fl-inline\">|\\mu E|\\ll A</span>, factor <span class=\"fl-inline\">A&gt;0</span> from the exact square root and expand in <span class=\"fl-inline\">(\\mu E/A)^2</span>.</p><span class=\"fl-display\">\\sqrt{A^2+\\mu^2E^2}\\simeq A+\\frac{\\mu^2E^2}{2A}.</span><p>Relative to zero field the upper level rises by the second term, and the lower falls by the same amount.</p>",
   "other": {
    "B": "<p>The first-order term vanishes by parity.</p>",
    "C": "<p>This expression is dimensionless.</p>",
@@ -252,7 +252,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 12,
-  "why": "<p>A basis phase convention cannot change the spectrum.</p>",
+  "why": "<p>Rephasing gives <span class=\"fl-inline\">H'=S^\\dagger H S</span> with <span class=\"fl-inline\">S=\\operatorname{diag}(1,-1)</span>. Each original eigenvector <span class=\"fl-inline\">v</span> becomes <span class=\"fl-inline\">S^\\dagger v</span> at the same eigenvalue, even though the coupling now reads <span class=\"fl-inline\">+A</span>.</p>",
   "other": {
    "A": "<p>A basis rephasing cannot exchange physical levels.</p>",
    "B": "<p>Unitary rephasing does not remove coupling.</p>",
@@ -262,7 +262,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-27": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The gap is proportional to <i>A</i>.</p>",
+  "why": "<p>At zero field the line frequency is <span class=\"fl-inline\">\\nu_0=2A/h</span>. Replacing <span class=\"fl-inline\">A</span> by <span class=\"fl-inline\">A/3</span> gives <span class=\"fl-inline\">\\nu_0/3</span>, so a line initially at <span class=\"fl-inline\">24\\,\\mathrm{GHz}</span> would move to <span class=\"fl-inline\">8\\,\\mathrm{GHz}</span> in this model.</p>",
   "other": {
    "A": "<p>The splitting is proportional to <i>A</i>.</p>",
    "C": "<p>The line measures the coupling.</p>",
@@ -272,7 +272,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Transition coupling is not the same as a diagonal expectation.</p>",
+  "why": "<p>In the chapter convention the field interaction is <span class=\"fl-inline\">\\mu E(t)D</span>, where <span class=\"fl-inline\">D=\\operatorname{diag}(1,-1)</span> in the localized basis. Acting on the symmetric ket gives</p><span class=\"fl-display\">D|II\\rangle=|I\\rangle,\\quad\\langle I|D|II\\rangle=1.</span><p>A time-varying field can transfer amplitude between the two parity states through this matrix element.</p>",
   "other": {
    "A": "<p>Parity-state diagonal dipoles vanish.</p>",
    "C": "<p>Energy comes from the driven field, not a global phase.</p>",
@@ -282,7 +282,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-29": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Setting <i>E=0</i> recovers the unperturbed doublet.</p>",
+  "why": "<p>Substituting zero field into <span class=\"fl-inline\">E_\\pm=E_0\\pm\\sqrt{A^2+\\mu^2E^2}</span> leaves the two levels <span class=\"fl-inline\">E_0\\pm A</span> for <span class=\"fl-inline\">A&gt;0</span>. Removing the external bias leaves tunneling intact.</p>",
   "other": {
    "A": "<p>The bias vanishes at zero field.</p>",
    "B": "<p>The unperturbed eigenvalues differ by <i>2A</i>, not <i>4A</i>.</p>",
@@ -292,7 +292,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-30": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The quadratic correction is even in the field.</p>",
+  "why": "<p>Replacing <span class=\"fl-inline\">E</span> by <span class=\"fl-inline\">-E</span> preserves <span class=\"fl-inline\">(\\mu E)^2</span>. Each branch therefore retains its quadratic energy shift. Reversal exchanges the favored localized side, even though both energies stay fixed.</p>",
   "other": {
    "A": "<p>The quadratic branch shift is even.</p>",
    "C": "<p>Weak parity-state shift has no linear term.</p>",
