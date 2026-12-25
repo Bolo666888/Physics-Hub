@@ -674,31 +674,36 @@ Feynman.add('2-30', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Plane pattern classification",
-   "prompt": "<p>Two wallpaper patterns share the same square lattice points but different oriented motifs.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>Two patterns have the same square array of centers. Pattern A has identical circular dots. Pattern B has identical arrows pointing along <span class=\"fl-inline\">+x</span>, each symmetric about its shaft.</p><p><b>(a) (3 points)</b> Compare the primitive translations.</p><p><b>(b) (3 points)</b> Test a quarter-turn, a mirror parallel to the arrows through a row, and a perpendicular mirror through a column.</p><p><b>(c) (3 points)</b> Can adding a translation restore a mirror that reverses the arrows? Identify the wallpaper groups.</p><p><b>(d) (3 points)</b> Replace each arrow by a circular dot. What symmetry returns?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Three-dimensional inversion",
-   "prompt": "<p>A structure maps <i>(x,y,z)</i> to <i>(-x,-y,-z)</i>.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>A three-dimensional crystal is invariant under <span class=\"fl-inline\">(x,y,z)\\mapsto(-x,-y,-z)</span>.</p><p><b>(a) (3 points)</b> Compare the determinant with that of a proper rotation and with planar inversion.</p><p><b>(b) (3 points)</b> Track a polar vector and a right-handed triad.</p><p><b>(c) (3 points)</b> Use the transformation of strain and polarization to test linear piezoelectricity.</p><p><b>(d) (3 points)</b> Would the same argument automatically apply to one free surface?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Cubic dielectric tensor",
-   "prompt": "<p>A cubic crystal has a linear dielectric susceptibility tensor.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>A crystal has quarter-turn symmetry about all three Cartesian axes. Its dielectric law is <span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\chi\\mathbf E</span>.</p><p><b>(a) (3 points)</b> Derive the invariance condition on <span class=\"fl-inline\">\\chi</span>.</p><p><b>(b) (3 points)</b> Use half-turns to constrain off-diagonal entries.</p><p><b>(c) (3 points)</b> Use quarter-turns to determine the remaining entries and predict the polarization direction.</p><p><b>(d) (3 points)</b> Does the same reasoning force a fourth-rank elastic tensor to have full isotropic symmetry?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Tetragonal tensor",
-   "prompt": "<p>A tetragonal crystal has a unique fourfold axis.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>A tetragonal crystal has a fourfold axis along <span class=\"fl-inline\">z</span> and twofold axes along <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span>. Consider its ordinary linear dielectric susceptibility <span class=\"fl-inline\">\\chi</span>.</p><p><b>(a) (3 points)</b> Use the transverse half-turns to constrain mixed entries.</p><p><b>(b) (3 points)</b> Apply a quarter-turn about <span class=\"fl-inline\">z</span>.</p><p><b>(c) (3 points)</b> Find the induced polarization for an electric field with equal <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">z</span> components.</p><p><b>(d) (3 points)</b> What freedom is gained on lowering the symmetry to orthorhombic while retaining the axial half-turns?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Coherent shear versus glide",
-   "prompt": "<p>Compare shearing a perfect plane at once with moving one edge dislocation.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>Compare coherent shear of an entire lattice plane with slip caused by an edge dislocation moving through the same plane.</p><p><b>(a) (3 points)</b> In a rigid-plane model take the energy per area to be <span class=\"fl-inline\">W(u)=W_0[1-\\cos(2\\pi u/b)]</span> for slip <span class=\"fl-inline\">u</span>. Find the resisting stress magnitude.</p><p><b>(b) (3 points)</b> Where is its maximum between neighboring minima and how does the total energy barrier scale with area?</p><p><b>(c) (3 points)</b> Explain how a dislocation lowers the stress needed to produce a full slip.</p><p><b>(d) (3 points)</b> Why might a small defect-poor whisker be unusually strong?</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
