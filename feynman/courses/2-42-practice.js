@@ -688,25 +688,29 @@ Feynman.add('2-42', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Rocket redshift",
-   "prompt": "<p>Two clocks are separated by height <i>H</i> in a rocket accelerating at <i>g</i>.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>Two stations in a rocket are separated by height <span class=\"fl-inline\">H</span> along its upward acceleration <span class=\"fl-inline\">g</span>. Work to first order in <span class=\"fl-inline\">gH/c^2\\ll1</span>. A pulse train travels upward from the lower station.</p><p><b>(a) (3 points)</b> Choose an inertial frame and estimate the flight time.</p><p><b>(b) (3 points)</b> Use the upper receiver's velocity change to obtain the frequency shift.</p><p><b>(c) (3 points)</b> Infer the relative rate of the two clocks and relate the result to a supported laboratory.</p><p><b>(d) (3 points)</b> Reverse the signal direction and check the sign.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Energy redshift argument",
-   "prompt": "<p>An atom changes between levels <i>E<sub>1</sub></i> and <i>E<sub>0</sub></i> at different heights.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>An atom has excited energy <span class=\"fl-inline\">E_1</span> and ground energy <span class=\"fl-inline\">E_0</span>. Compare a transition at the bottom and top of a small height <span class=\"fl-inline\">H</span> in uniform gravity. Neglect recoil and work to first order in <span class=\"fl-inline\">gH/c^2</span>.</p><p><b>(a) (3 points)</b> Find the difference in inertial masses of the two states.</p><p><b>(b) (3 points)</b> Calculate the extra work needed to lift the excited state.</p><p><b>(c) (3 points)</b> Use energy conservation to infer the frequency of a photon received above after emission below.</p><p><b>(d) (3 points)</b> Generalize to a weak static potential difference <span class=\"fl-inline\">\\Delta\\Phi</span>.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Clock-height estimate",
-   "prompt": "<p>Two optical clocks differ in elevation by a measured <i>H</i> near Earth.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>Two stationary optical clocks differ in elevation by <span class=\"fl-inline\">H=25.00\\pm0.02\\,\\mathrm m</span>. Use constant <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span> and <span class=\"fl-inline\">c=2.998\\times10^8\\,\\mathrm{m/s}</span>. Ignore motion and all uncertainties except that in <span class=\"fl-inline\">H</span>.</p><p><b>(a) (3 points)</b> Write the weak-field rate comparison with a clear sign convention.</p><p><b>(b) (3 points)</b> Evaluate the fractional difference.</p><p><b>(c) (3 points)</b> Find the accumulated time offset after one day.</p><p><b>(d) (3 points)</b> Propagate the height uncertainty to the fractional rate and daily offset.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Local inertial coordinates",
-   "prompt": "<p>A curved spacetime metric is examined at one event.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>At an event <span class=\"fl-inline\">P</span> in curved spacetime, use local inertial coordinates <span class=\"fl-inline\">X^\\mu</span> based on an orthonormal frame.</p><p><b>(a) (3 points)</b> Describe how to construct such coordinates from geodesics through <span class=\"fl-inline\">P</span>.</p><p><b>(b) (3 points)</b> State the metric expansion through quadratic order in the standard Riemann normal-coordinate convention.</p><p><b>(c) (3 points)</b> Explain why a freely falling observer can still measure curvature.</p><p><b>(d) (3 points)</b> Compare with accelerated coordinates in flat spacetime.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
