@@ -688,19 +688,22 @@ Feynman.add('1-39', 'practice', {
    "id": "FRQ-13",
    "page": 18,
    "title": "Process comparison",
-   "prompt": "<p>An ideal gas moves from <i>V<sub>1</sub></i> to <i>V<sub>1</sub>/3</i> either isothermally or reversibly adiabatically.</p><p><b>(a) (3 points)</b> Find the isothermal pressure ratio.</p><p><b>(b) (3 points)</b> Find the monatomic adiabatic pressure ratio.</p><p><b>(c) (3 points)</b> Compare final temperatures.</p><p><b>(d) (3 points)</b> Sketch both paths qualitatively on a <i>P-V</i> plane and explain the area meaning.</p>"
+   "prompt": "<p>A fixed amount of monatomic ideal gas starts at <span class=\"fl-inline\">(P_1,V_1,T_1)</span>. Compare two reversible compressions to <span class=\"fl-inline\">V_1/3</span>, one isothermal and one adiabatic.</p><p><b>(a) (3 points)</b> Find the isothermal pressure ratio.</p><p><b>(b) (3 points)</b> Find the monatomic adiabatic pressure ratio.</p><p><b>(c) (3 points)</b> Compare final temperatures.</p><p><b>(d) (3 points)</b> Sketch both paths qualitatively on a <i>P-V</i> plane and explain the area meaning.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Wall accommodation",
-   "prompt": "<p>Compare elastic reflection, sticking absorption, and thermal re-emission at a wall for the same incident molecular flux.</p><p><b>(a) (3 points)</b> Compare immediate normal impulse for elastic reflection and stopping.</p><p><b>(b) (3 points)</b> Explain how later re-emission affects long-time momentum balance.</p><p><b>(c) (3 points)</b> Predict how a moving wall changes molecular energy.</p><p><b>(d) (3 points)</b> Identify what the ideal piston derivation assumes.</p>"
+   "prompt": "<p>Compare elastic reflection, sticking absorption, and thermal re-emission at a wall for the same incident molecular flux.</p><p><b>(a) (3 points)</b> Compare immediate normal impulse for elastic reflection and stopping.</p><p><b>(b) (3 points)</b> Explain how later re-emission affects long-time momentum balance.</p><p><b>(c) (3 points)</b> Predict how a moving wall changes molecular energy.</p><p><b>(d) (3 points)</b> Identify what the ideal piston derivation assumes.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Pressure fluctuations",
-   "prompt": "<p>A detector averages <i>N<sub>c</sub></i> approximately independent molecular impacts in one interval.</p><p><b>(a) (3 points)</b> State the expected scaling of fractional counting fluctuations.</p><p><b>(b) (3 points)</b> Predict the effect of increasing averaging time by a factor of one hundred.</p><p><b>(c) (3 points)</b> Explain why mean pressure remains finite as fluctuations shrink.</p><p><b>(d) (3 points)</b> Describe one correlation that would invalidate the simple estimate.</p>"
+   "prompt": "<p>A detector averages <i>N<sub>c</sub></i> approximately independent molecular impacts in one interval.</p><p><b>(a) (3 points)</b> State the expected scaling of fractional counting fluctuations.</p><p><b>(b) (3 points)</b> Predict the effect of increasing averaging time by a factor of one hundred.</p><p><b>(c) (3 points)</b> Explain why mean pressure remains finite as fluctuations shrink.</p><p><b>(d) (3 points)</b> Describe one correlation that would invalidate the simple estimate.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-16",
