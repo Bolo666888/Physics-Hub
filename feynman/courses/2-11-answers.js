@@ -72,7 +72,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-08": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The model replaces the complicated internal binding by a harmonic stiffness.</p>",
+  "why": "<p>A small separation <span class=\"fl-inline\">x</span> of the charge centers raises the binding energy by approximately <span class=\"fl-inline\">Kx^2/2</span>. Its negative derivative is <span class=\"fl-inline\">-Kx</span>, a force pointing back toward equilibrium. The oscillator model identifies <span class=\"fl-inline\">K=m\\omega_0^2</span>.</p>",
   "other": {
    "B": "<p>The static electronic displacement is determined by electric and binding forces.</p>",
    "C": "<p>Collisions do not provide the restoring spring in this model.</p>",
@@ -82,7 +82,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The restoring constant is <i>mω<sub>0</sub><sup>2</sup></i>, so a larger natural frequency makes the cloud harder to distort.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">x</span> measure the separation along the induced moment, with <span class=\"fl-inline\">e&gt;0</span> the charge magnitude. Static balance gives <span class=\"fl-inline\">m\\omega_0^2x=eE_{\\rm loc}</span>. Multiplying by <span class=\"fl-inline\">e</span> gives</p><span class=\"fl-display\">p=ex=\\frac{e^2 E_{\\rm loc}}{m\\omega_0^2}.</span><p>At fixed charge and mass a higher natural frequency means a stiffer restoring force and a smaller polarizability.</p>",
   "other": {
    "A": "<p>It misses the squared frequency in the restoring constant.</p>",
    "B": "<p>That discards the connection between binding stiffness and response.</p>",
@@ -92,7 +92,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-10": {
   "answer": "A",
   "page": 9,
-  "why": "<p>In the independent-molecule limit, <i>κ-1=Nα</i>.</p>",
+  "why": "<p>In a dilute gas the local field is approximately the applied macroscopic field. The moment per molecule stays fixed and twice as many moments contribute per unit volume.</p><span class=\"fl-display\">\\kappa'-1\\simeq (2N)\\alpha\\simeq2(\\kappa-1).</span><p>For example, a relative permittivity of <span class=\"fl-inline\">1.001</span> would become about <span class=\"fl-inline\">1.002</span>.</p>",
   "other": {
    "B": "<p>That would ignore the additional polarizable molecules per volume.</p>",
    "C": "<p>The density appears to the first power, not squared.</p>",
@@ -102,7 +102,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 10,
-  "why": "<p>A divergent lossless amplitude signals omitted physics rather than an infinite atomic displacement.</p>",
+  "why": "<p>For a drive proportional to <span class=\"fl-inline\">e^{-i\\omega t}</span> the damped oscillator has a response proportional to</p><span class=\"fl-display\">\\frac{1}{\\omega_0^2-\\omega^2-i\\gamma\\omega}.</span><p>At <span class=\"fl-inline\">\\omega=\\omega_0</span> the damping term limits the amplitude and produces a phase lag that allows energy absorption. The undamped model has no bounded steady response there. Actual atomic transitions also have distinct frequencies and finite linewidths.</p>",
   "other": {
    "A": "<p>The coupling remains; energy transfer becomes especially effective.</p>",
    "B": "<p>The natural frequency still reflects the internal spectrum.</p>",
@@ -112,7 +112,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-12": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The factors of permittivity and field convert a volume into dipole moment.</p>",
+  "why": "<p>A dipole moment has units of charge times length, while <span class=\"fl-inline\">\\epsilon_0 E_{\\rm loc}</span> has units of charge per area. Dividing gives</p><span class=\"fl-display\">[\\alpha]=\\frac{\\mathrm{C\\,m}}{\\mathrm{C/m^2}}=\\mathrm{m^3}.</span><p>This result depends on including <span class=\"fl-inline\">\\epsilon_0</span> explicitly in the definition.</p>",
   "other": {
    "A": "<p>That would describe a rate, not static polarizability.</p>",
    "B": "<p>The product <i>Nα</i>, not <i>α</i> itself, is dimensionless.</p>",
@@ -122,7 +122,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Electrons have low inertia and electronic resonances commonly lie at optical or higher frequencies.</p>",
+  "why": "<p>A mechanism contributes its nearly static response when its characteristic time is short compared with the drive period. Displacing an electron cloud requires much less inertia than rotating a whole molecule or moving a domain wall. Electronic polarization can persist into the optical range.</p>",
   "other": {
    "A": "<p>Domain walls respond on much longer time scales than electronic clouds.</p>",
    "B": "<p>Defect motion is generally slow.</p>",
@@ -132,11 +132,11 @@ Feynman.add('2-11', 'answers', {
  "MCQ-14": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The induced moment follows the polarizability, which scales as the inverse square of binding frequency.</p>",
+  "why": "<p>The applied force stays fixed. Tripling <span class=\"fl-inline\">\\omega_0</span> multiplies the spring constant <span class=\"fl-inline\">m\\omega_0^2</span> by nine. The displacement and induced moment therefore fall in the same ratio.</p><span class=\"fl-display\">\\frac{p'}p=\\frac{m\\omega_0^2}{m(3\\omega_0)^2}=\\frac19.</span>",
   "other": {
    "A": "<p>Higher binding frequency reduces rather than enhances distortion.</p>",
    "C": "<p>This reverses the stiffness trend.</p>",
-   "D": "<p>This misses the square in <i>ω<sub>0</sub><sup>2</sup></i>.</p>"
+   "D": "<p>Inverse linear scaling would apply if the spring constant itself tripled. Here the frequency triples.</p>"
   }
  },
  "MCQ-15": {

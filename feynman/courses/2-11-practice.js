@@ -93,18 +93,20 @@ Feynman.add('2-11', 'practice', {
     "A magnetic force proportional to electron speed.",
     "Collisions that perfectly align the atom.",
     "A free charge reservoir at the electrodes."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>How does the static polarizability scale with the oscillator frequency <i>ω<sub>0</sub></i> in the simple model?</p>",
+   "prompt": "<p>How does static polarizability scale with the oscillator frequency <span class=\"fl-inline\">\\omega_0</span> at fixed mass and charge?</p>",
    "choices": [
-    "It is proportional to <i>1/ω<sub>0</sub></i>.",
-    "It is independent of <i>ω<sub>0</sub></i>.",
-    "It is proportional to <i>1/ω<sub>0</sub><sup>2</sup></i>.",
-    "It is proportional to <i>ω<sub>0</sub></i>."
-   ]
+    "As <span class=\"fl-inline\">1/\\omega_0</span>.",
+    "It is independent of <span class=\"fl-inline\">\\omega_0</span>.",
+    "As <span class=\"fl-inline\">1/\\omega_0^2</span>.",
+    "As <span class=\"fl-inline\">\\omega_0</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -115,7 +117,8 @@ Feynman.add('2-11', 'practice', {
     "It remains unchanged.",
     "It quadruples.",
     "It halves."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -125,19 +128,21 @@ Feynman.add('2-11', 'practice', {
     "Electric fields cease to exert forces near resonance.",
     "The natural frequency becomes independent of binding.",
     "The electron's charge becomes zero at resonance.",
-    "Damping, absorption, and the quantum spectrum prevent the ideal lossless divergence."
-   ]
+    "Real transitions have finite linewidths and can absorb energy, effects missing from a single lossless oscillator."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>In the polarizability-volume convention <b><i>p</i></b> <i>=ε<sub>0</sub>α</i> <b><i>E</i></b><i><sub>loc</sub></i>, what are the dimensions of <i>α</i>?</p>",
+   "prompt": "<p>In the convention <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span>, what are the dimensions of <span class=\"fl-inline\">\\alpha</span>?</p>",
    "choices": [
     "Inverse time.",
     "Dimensionless.",
     "Volume.",
     "Charge per area."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -148,7 +153,8 @@ Feynman.add('2-11', 'practice', {
     "Migration of trapped defects.",
     "Rotation of whole permanent molecules.",
     "Electronic polarization."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -159,7 +165,8 @@ Feynman.add('2-11', 'practice', {
     "One ninth of its former value.",
     "Three times its former value.",
     "One third of its former value."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
