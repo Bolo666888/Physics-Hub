@@ -52,51 +52,51 @@ Feynman.add('3-14', 'answers', {
  "MCQ-06": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The mass-action law links majority and minority carrier densities at thermal equilibrium. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>In thermal equilibrium the dilute electron and hole densities contain opposite factors involving the Fermi level <span class=\"fl-inline\">E_F</span>.</p><span class=\"fl-display\">n=N_c e^{(E_F-E_c)/(kT)},\\qquad p=N_v e^{(E_v-E_F)/(kT)}.</span><p>Multiplication cancels <span class=\"fl-inline\">E_F</span> and gives <span class=\"fl-inline\">np=N_cN_v e^{-E_g/(kT)}=n_i^2</span>. Both sides have units of density squared.</p>",
   "other": {
-   "A": "<p>The sum has density units whereas <i>n<sub>i</sub><sup>2</sup></i> has density-squared units. The mass-action law links majority and minority carrier densities at thermal equilibrium.</p>",
-   "B": "<p>An equilibrium density ratio is not forced to zero when both carrier types exist. The mass-action law links majority and minority carrier densities at thermal equilibrium.</p>",
-   "C": "<p>The product of two densities cannot equal an energy gap without additional dimensional factors. The mass-action law links majority and minority carrier densities at thermal equilibrium.</p>"
+   "A": "<p>The sum has density units whereas <i>n<sub>i</sub><sup>2</sup></i> has density-squared units.</p>",
+   "B": "<p>An equilibrium density ratio is not forced to zero when both carrier types exist.</p>",
+   "C": "<p>The product of two densities cannot equal an energy gap without additional dimensional factors.</p>"
   }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Donor and acceptor ionization exchange electrons with bands while the dopant cores remain fixed. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>A neutral donor can release a weakly bound electron to the conduction band. The electron carries charge <span class=\"fl-inline\">-e</span> and the donor left in the lattice carries <span class=\"fl-inline\">+e</span>. Their sum is zero although the mobile electron can now carry current.</p>",
   "other": {
-   "B": "<p>A mobile hole plus a negative fixed ion is acceptor ionization, the opposite dopant process. Donor and acceptor ionization exchange electrons with bands while the dopant cores remain fixed.</p>",
-   "C": "<p>Donor ionization transfers one electron; it does not create positrons. Donor and acceptor ionization exchange electrons with bands while the dopant cores remain fixed.</p>",
-   "D": "<p>An ionized donor necessarily changes both mobile and fixed charge populations. Donor and acceptor ionization exchange electrons with bands while the dopant cores remain fixed.</p>"
+   "B": "<p>A mobile hole plus a negative fixed ion is acceptor ionization, the opposite dopant process.</p>",
+   "C": "<p>Donor ionization transfers one electron; it does not create positrons.</p>",
+   "D": "<p>An ionized donor necessarily changes both mobile and fixed charge populations.</p>"
   }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Negative mobile electrons and acceptors balance positive holes and donors. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Positive charge comes from holes and ionized donors. Electrons and ionized acceptors supply negative charge. The net charge density is</p><span class=\"fl-display\">\\rho=e(p+N_D^+-n-N_A^-).</span><p>Setting <span class=\"fl-inline\">\\rho=0</span> puts <span class=\"fl-inline\">n+N_A^-</span> on one side and <span class=\"fl-inline\">p+N_D^+</span> on the other. With no dopants the relation reduces to <span class=\"fl-inline\">n=p</span>.</p>",
   "other": {
-   "A": "<p>Adding all populations ignores their charge signs; negative electrons and acceptors belong on the same side of neutrality. Negative mobile electrons and acceptors balance positive holes and donors.</p>",
-   "B": "<p>This sign arrangement does not balance positive and negative charge for arbitrary doping. Negative mobile electrons and acceptors balance positive holes and donors.</p>",
-   "D": "<p>Equality <i>n=p</i> is the intrinsic special case, not a rule under arbitrary dopants. Negative mobile electrons and acceptors balance positive holes and donors.</p>"
+   "A": "<p>Adding all populations ignores their charge signs; negative electrons and acceptors belong on the same side of neutrality.</p>",
+   "B": "<p>This sign arrangement does not balance positive and negative charge for arbitrary doping.</p>",
+   "D": "<p>Equal mobile densities are possible when the net ionized dopant charge is zero, including exact compensation. They need not be equal in a doped crystal.</p>"
   }
  },
  "MCQ-09": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Doping redistributes mobile and fixed charges while the macroscopic bulk remains nearly neutral. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>For donor-only material, <span class=\"fl-inline\">n-p=N_D^+</span> in a neutral bulk region. Thus the mobile charge density <span class=\"fl-inline\">e(p-n)=-eN_D^+</span> cancels the positive donor charge. An excess of electrons over holes identifies the majority carrier without implying a net sample charge.</p>",
   "other": {
-   "A": "<p>Every extra mobile electron is accompanied by a positive ionized donor, so the bulk is not left negatively charged. Doping redistributes mobile and fixed charges while the macroscopic bulk remains nearly neutral.</p>",
-   "C": "<p>An n-type semiconductor contains abundant electrons rather than none. Doping redistributes mobile and fixed charges while the macroscopic bulk remains nearly neutral.</p>",
-   "D": "<p>Bulk neutrality is required independently of whether a Hall field is present. Doping redistributes mobile and fixed charges while the macroscopic bulk remains nearly neutral.</p>"
+   "A": "<p>Every extra mobile electron is accompanied by a positive ionized donor, so the bulk is not left negatively charged.</p>",
+   "C": "<p>An n-type semiconductor contains abundant electrons rather than none.</p>",
+   "D": "<p>Bulk neutrality is required independently of whether a Hall field is present.</p>"
   }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Sideways charge accumulation continues until electric and magnetic transverse forces cancel. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>With a single carrier type, sideways deflection builds up charge at the edges. At steady state with the side contacts open the transverse drift vanishes, so</p><span class=\"fl-display\">q(\\mathbf E_H+\\mathbf v_d\\times\\mathbf B)=0.</span><p>The electric force from the accumulated charge balances the magnetic force while the longitudinal current continues.</p>",
   "other": {
-   "A": "<p>A second longitudinal current cannot cancel a transverse magnetic force component. Sideways charge accumulation continues until electric and magnetic transverse forces cancel.</p>",
-   "B": "<p>Changing the band gap does not supply the transverse electrostatic force balance. Sideways charge accumulation continues until electric and magnetic transverse forces cancel.</p>",
-   "C": "<p>A global quantum phase creates no transverse electric field. Sideways charge accumulation continues until electric and magnetic transverse forces cancel.</p>"
+   "A": "<p>A second longitudinal current cannot cancel a transverse magnetic force component.</p>",
+   "B": "<p>Changing the band gap does not supply the transverse electrostatic force balance.</p>",
+   "C": "<p>A global quantum phase creates no transverse electric field.</p>"
   }
  },
  "MCQ-11": {
@@ -302,51 +302,51 @@ Feynman.add('3-14', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The mass-action law links majority and minority carrier densities at thermal equilibrium. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>At fixed temperature mass action gives <span class=\"fl-inline\">p=n_i^2/n</span>. Raising <span class=\"fl-inline\">n</span> by a factor of ten therefore divides the hole density by ten. The minority population stays nonzero for finite <span class=\"fl-inline\">n</span> and positive <span class=\"fl-inline\">n_i</span>.</p>",
   "other": {
-   "B": "<p>Increasing <i>n</i> and <i>p</i> together by the same factor would increase their product and violate mass action at fixed temperature. The mass-action law links majority and minority carrier densities at thermal equilibrium.</p>",
-   "C": "<p>The minority population is small but finite at nonzero equilibrium temperature. The mass-action law links majority and minority carrier densities at thermal equilibrium.</p>",
-   "D": "<p>Minority holes are mobile band carriers, not a fixed-ion density. The mass-action law links majority and minority carrier densities at thermal equilibrium.</p>"
+   "B": "<p>Increasing <i>n</i> and <i>p</i> together by the same factor would increase their product and violate mass action at fixed temperature.</p>",
+   "C": "<p>The minority population is small but finite at nonzero equilibrium temperature.</p>",
+   "D": "<p>Minority holes are mobile band carriers, not a fixed-ion density.</p>"
   }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Donor and acceptor ionization exchange electrons with bands while the dopant cores remain fixed. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>An acceptor takes a valence electron. The fixed acceptor therefore gains charge <span class=\"fl-inline\">-e</span>, while the empty valence state contributes a mobile hole of charge <span class=\"fl-inline\">+e</span>. The two changes preserve the total charge.</p>",
   "other": {
-   "A": "<p>A mobile electron and positive core describe a donor, not an acceptor. Donor and acceptor ionization exchange electrons with bands while the dopant cores remain fixed.</p>",
-   "C": "<p>An acceptor that remains neutral has not produced the stated mobile hole. Donor and acceptor ionization exchange electrons with bands while the dopant cores remain fixed.</p>",
-   "D": "<p>One accepted valence electron does not fill the entire conduction band. Donor and acceptor ionization exchange electrons with bands while the dopant cores remain fixed.</p>"
+   "A": "<p>A mobile electron and positive core describe a donor, not an acceptor.</p>",
+   "C": "<p>An acceptor that remains neutral has not produced the stated mobile hole.</p>",
+   "D": "<p>One accepted valence electron does not fill the entire conduction band.</p>"
   }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Negative mobile electrons and acceptors balance positive holes and donors. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>For donors alone, neutrality gives <span class=\"fl-inline\">n=p+N_D</span>. In the extrinsic regime <span class=\"fl-inline\">p=n_i^2/n\\ll N_D</span>, so <span class=\"fl-inline\">n\\simeq N_D</span>. With <span class=\"fl-inline\">N_D=100n_i</span> the minority correction is only about one part in ten thousand of the donor density.</p>",
   "other": {
-   "B": "<p>No acceptors are present, so their concentration cannot set the majority electrons. Negative mobile electrons and acceptors balance positive holes and donors.</p>",
-   "C": "<p>A band-gap energy is not a carrier density. Negative mobile electrons and acceptors balance positive holes and donors.</p>",
-   "D": "<p>Ionized donors supply approximately one mobile electron each in the strong extrinsic limit. Negative mobile electrons and acceptors balance positive holes and donors.</p>"
+   "B": "<p>No acceptors are present, so their concentration cannot set the majority electrons.</p>",
+   "C": "<p>A band-gap energy is not a carrier density.</p>",
+   "D": "<p>Ionized donors supply approximately one mobile electron each in the strong extrinsic limit.</p>"
   }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Doping redistributes mobile and fixed charges while the macroscopic bulk remains nearly neutral. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">D=N_D^+-N_A^-</span>. Neutrality requires <span class=\"fl-inline\">n-p=D</span>. For instance, nine ionized donors and seven ionized acceptors per unit volume require only two excess electrons per unit volume. At exact compensation <span class=\"fl-inline\">n=p=n_i</span> in dilute equilibrium.</p>",
   "other": {
-   "A": "<p>Donors and acceptors neutralize one another first, leaving their net difference to set majority carriers. Doping redistributes mobile and fixed charges while the macroscopic bulk remains nearly neutral.</p>",
-   "B": "<p>Charge neutrality remains the governing bulk constraint in compensated material. Doping redistributes mobile and fixed charges while the macroscopic bulk remains nearly neutral.</p>",
-   "D": "<p>Thermal intrinsic carriers remain possible even at exact dopant compensation. Doping redistributes mobile and fixed charges while the macroscopic bulk remains nearly neutral.</p>"
+   "A": "<p>The two dopant populations enter neutrality with opposite signs. Their presence does not require two new filled bands.</p>",
+   "B": "<p>Charge neutrality remains the governing bulk constraint in compensated material.</p>",
+   "D": "<p>Thermal intrinsic carriers remain possible even at exact dopant compensation.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Sideways charge accumulation continues until electric and magnetic transverse forces cancel. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>For the usual transverse contact convention <span class=\"fl-inline\">V_H=R_H IB/t</span>, where <span class=\"fl-inline\">t</span> is the thickness along the field. Replacing <span class=\"fl-inline\">B</span> by <span class=\"fl-inline\">-B</span> reverses <span class=\"fl-inline\">V_H</span> at fixed current. Taking half the difference of the two readings removes any common voltage offset.</p>",
   "other": {
-   "B": "<p>The Hall contribution is odd in the magnetic field: with current fixed, reversing the field reverses the cross product and the voltage polarity. Sideways charge accumulation continues until electric and magnetic transverse forces cancel.</p>",
-   "C": "<p>A sign reversal changes polarity, not magnitude by a factor of two. Sideways charge accumulation continues until electric and magnetic transverse forces cancel.</p>",
-   "D": "<p>Materials with mobile carriers can have a nonzero Hall voltage. Sideways charge accumulation continues until electric and magnetic transverse forces cancel.</p>"
+   "B": "<p>The Hall contribution is odd in the magnetic field: with current fixed, reversing the field reverses the cross product and the voltage polarity.</p>",
+   "C": "<p>A sign reversal changes polarity, not magnitude by a factor of two.</p>",
+   "D": "<p>Materials with mobile carriers can have a nonzero Hall voltage.</p>"
   }
  },
  "MCQ-36": {

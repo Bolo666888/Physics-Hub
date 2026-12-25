@@ -63,57 +63,62 @@ Feynman.add('3-14', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What equilibrium product is fixed at one temperature?</p>",
+   "prompt": "<p>In a nondegenerate semiconductor at fixed temperature, which relation holds as doping shifts the equilibrium Fermi level?</p>",
    "choices": [
-    "The sum <i>n+p=n<sub>i</sub><sup>2</sup></i>, which has inconsistent density units",
-    "<i>n/p=0</i>",
-    "<i>np=E<sub>g</sub></i>",
-    "<i>np=n<sub>i</sub><sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">n+p=n_i^2</span>",
+    "<span class=\"fl-inline\">n/p=0</span>",
+    "<span class=\"fl-inline\">np=E_g</span>",
+    "<span class=\"fl-inline\">np=n_i^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What does an ionized donor supply?</p>",
+   "prompt": "<p>What results when a neutral donor releases its extra electron into the conduction band?</p>",
    "choices": [
     "A mobile conduction electron and a fixed positive donor ion.",
-    "A mobile hole plus a fixed negative ion, which describes an acceptor.",
+    "A mobile hole and a fixed negative ion.",
     "Two mobile positrons.",
     "No charge carriers or fixed charge."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 5,
    "prompt": "<p>Which equation expresses bulk charge neutrality with ionized dopants?</p>",
    "choices": [
-    "The unbalanced relation <i>n+p=N<sub>A</sub><sup>−</sup>+N<sub>D</sub><sup>+</sup></i>, which ignores charge signs",
-    "<i>n-p=N<sub>A</sub><sup>−</sup>+N<sub>D</sub><sup>+</sup></i> for every convention",
-    "<i>n+N<sub>A</sub><sup>−</sup>=p+N<sub>D</sub><sup>+</sup></i>",
-    "<i>n=p</i> despite arbitrary doping"
-   ]
+    "<span class=\"fl-inline\">n+p=N_A^-+N_D^+</span>",
+    "<span class=\"fl-inline\">n-p=N_A^-+N_D^+</span>",
+    "<span class=\"fl-inline\">n+N_A^-=p+N_D^+</span>",
+    "<span class=\"fl-inline\">n=p</span> for arbitrary doping"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Is a uniform n-type semiconductor negatively charged overall?</p>",
+   "prompt": "<p>Does n-type doping by itself leave the uniform bulk negatively charged?</p>",
    "choices": [
-    "Yes; doping adds electrons without any compensating fixed ions.",
-    "No; ionized positive donors balance the excess mobile electrons.",
-    "No; it contains no electrons.",
-    "Only when a Hall field is zero."
-   ]
+    "Yes, the mobile electrons have no compensating ions.",
+    "No, ionized donors balance the excess mobile electrons.",
+    "No, the bulk contains no electrons.",
+    "Only when the Hall field vanishes."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>What balances the magnetic Hall force in steady state?</p>",
+   "prompt": "<p>In a one-carrier sample with open side contacts, what balances the transverse magnetic force at steady state?</p>",
    "choices": [
     "A second longitudinal current with no transverse field.",
     "The band gap increasing until carriers stop.",
     "A global phase of the crystal wavefunction.",
     "A transverse electric Hall field created by surface charge."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -343,35 +348,38 @@ Feynman.add('3-14', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>If donor doping makes <i>n</i> much larger at fixed temperature, what happens to <i>p</i>?</p>",
+   "prompt": "<p>If donor doping increases <span class=\"fl-inline\">n</span> at fixed temperature in nondegenerate thermal equilibrium, how does <span class=\"fl-inline\">p</span> change?</p>",
    "choices": [
     "It decreases inversely so <i>np=n<sub>i</sub><sup>2</sup></i> remains fixed.",
     "It increases by the same factor.",
     "It is exactly zero.",
     "It becomes a fixed-ion density."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>What does an ionized acceptor produce?</p>",
+   "prompt": "<p>What results when a neutral acceptor captures an electron from the valence band?</p>",
    "choices": [
     "A mobile electron and fixed positive ion.",
     "A mobile hole and a fixed negative acceptor ion.",
     "Only a neutral atom.",
     "A filled conduction band."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>For fully ionized uncompensated n-type material with many donors, what is n approximately?</p>",
+   "prompt": "<p>For fully ionized donors with <span class=\"fl-inline\">N_D\\gg n_i</span> and no acceptors, what sets the approximate electron density in a nondegenerate semiconductor?</p>",
    "choices": [
     "The donor concentration.",
-    "The acceptor concentration, which is absent.",
+    "The acceptor concentration.",
     "The square root of the band gap.",
     "Exactly zero."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
@@ -382,18 +390,20 @@ Feynman.add('3-14', 'practice', {
     "Charge neutrality no longer applies.",
     "Their net ionized difference helps set the majority density.",
     "All carriers vanish at every temperature."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>What happens to Hall voltage if B reverses while current is fixed?</p>",
+   "prompt": "<p>In the linear Hall regime, what happens to a nonzero Hall voltage when <span class=\"fl-inline\">B</span> reverses at fixed current?</p>",
    "choices": [
     "It reverses sign.",
     "It remains unchanged.",
     "It doubles without reversing.",
     "It vanishes for every material."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
