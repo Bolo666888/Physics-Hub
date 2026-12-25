@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-labelledby="title description">
+<title id="title">Temperature slope and curvature</title>
+<desc id="description">On the left, a straight temperature profile carries equal heat into and out of a region. At a rounded peak heat flows away on both sides and the peak cools.</desc>
+<rect x="1" y="1" width="758" height="358" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="202" y="48" fill="#eff5ff" font-size="28" font-weight="620">Linear slope</text>
+<text x="562" y="48" fill="#eff5ff" font-size="28" font-weight="620">Curved peak</text>
+<path d="M382 26L382 330" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M65 270L65 82.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M65 76L71 88.7L65 85.4L59 88.7Z" fill="#aebed4"/>
+<path d="M65 270L341.7 270" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M348 270L335.3 276L338.6 270L335.3 264Z" fill="#aebed4"/>
+<text x="41" y="91" fill="#aebed4" font-size="25" font-weight="500">T</text>
+<text x="341" y="300" fill="#aebed4" font-size="25" font-weight="500">x</text>
+<path d="M65 101L324 236" fill="none" stroke="#ffb66c" stroke-width="4"/>
+<circle cx="195" cy="169" r="5" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M85 204L139.81 204" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M148 204L131.49 211.8L135.78 204L131.49 196.2Z" fill="#6ee3d2"/>
+<path d="M230 129L284.81 129" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M293 129L276.49 136.8L280.78 129L276.49 121.2Z" fill="#6ee3d2"/>
+<text x="195" y="328" fill="#6ee3d2" font-size="26" font-weight="600">Steady flow</text>
+<path d="M425 270L425 82.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M425 76L431 88.7L425 85.4L419 88.7Z" fill="#aebed4"/>
+<path d="M425 270L701.7 270" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M708 270L695.3 276L698.6 270L695.3 264Z" fill="#aebed4"/>
+<text x="401" y="91" fill="#aebed4" font-size="25" font-weight="500">T</text>
+<text x="701" y="300" fill="#aebed4" font-size="25" font-weight="500">x</text>
+<path d="M425 237L428.25 230.33L431.5 223.84L434.75 217.51L438 211.35L441.25 205.36L444.5 199.54L447.75 193.88L451 188.4L454.25 183.08L457.5 177.94L460.75 172.96L464 168.15L467.25 163.51L470.5 159.04L473.75 154.73L477 150.6L480.25 146.63L483.5 142.84L486.75 139.21L490 135.75L493.25 132.46L496.5 129.34L499.75 126.38L503 123.6L506.25 120.98L509.5 118.54L512.75 116.26L516 114.15L519.25 112.21L522.5 110.44L525.75 108.83L529 107.4L532.25 106.13L535.5 105.04L538.75 104.11L542 103.35L545.25 102.76L548.5 102.34L551.75 102.08L555 102L558.25 102.08L561.5 102.34L564.75 102.76L568 103.35L571.25 104.11L574.5 105.04L577.75 106.13L581 107.4L584.25 108.83L587.5 110.44L590.75 112.21L594 114.15L597.25 116.26L600.5 118.54L603.75 120.98L607 123.6L610.25 126.38L613.5 129.34L616.75 132.46L620 135.75L623.25 139.21L626.5 142.84L629.75 146.63L633 150.6L636.25 154.73L639.5 159.04L642.75 163.51L646 168.15L649.25 172.96L652.5 177.94L655.75 183.08L659 188.4L662.25 193.88L665.5 199.54L668.75 205.36L672 211.35L675.25 217.51L678.5 223.84L681.75 230.33L685 237" fill="none" stroke="#ffb66c" stroke-width="4"/>
+<circle cx="555" cy="102" r="5" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M503 102L442.19 102" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M434 102L450.51 94.2L446.22 102L450.51 109.8Z" fill="#6ee3d2"/>
+<path d="M607 102L667.81 102" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M676 102L659.49 109.8L663.78 102L659.49 94.2Z" fill="#6ee3d2"/>
+<path d="M555 120L555 177.18" fill="none" stroke="#8cc6ff" stroke-width="4"/>
+<path d="M555 186L546.6 168.22L555 172.84L563.4 168.22Z" fill="#8cc6ff"/>
+<text x="555" y="328" fill="#8cc6ff" font-size="26" font-weight="600">Peak cools</text>
+</g>
+</svg>

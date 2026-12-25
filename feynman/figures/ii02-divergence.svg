@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="327" viewBox="0 0 760 327" role="img" aria-labelledby="title description">
+<title id="title">Three types of flux balance</title>
+<desc id="description">Arrows cross all four sides outward for positive divergence and inward for negative divergence. Equal inflow and outflow give zero divergence.</desc>
+<rect x="1" y="1" width="758" height="325" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="136" y="53" fill="#eff5ff" font-size="26" font-weight="620">Outflow</text>
+<rect x="85" y="114" width="102" height="102" rx="2" fill="#202f43" stroke="#34455b" stroke-width="3"/>
+<path d="M156 165L212.55 165" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M222 165L202.95 174L207.9 165L202.95 156Z" fill="#6ee3d2"/>
+<path d="M136 185L136 241.55" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M136 251L127 231.95L136 236.9L145 231.95Z" fill="#6ee3d2"/>
+<path d="M116 165L59.45 165" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M50 165L69.05 156L64.1 165L69.05 174Z" fill="#6ee3d2"/>
+<path d="M136 145L136 88.45" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M136 79L145 98.05L136 93.1L127 98.05Z" fill="#6ee3d2"/>
+<text x="136" y="292" fill="#6ee3d2" font-size="27" font-weight="580">Positive</text>
+<path d="M258 28L258 302" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="380" y="53" fill="#eff5ff" font-size="26" font-weight="620">Inflow</text>
+<rect x="329" y="114" width="102" height="102" rx="2" fill="#202f43" stroke="#34455b" stroke-width="3"/>
+<path d="M466 165L409.45 165" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M400 165L419.05 156L414.1 165L419.05 174Z" fill="#ffb66c"/>
+<path d="M380 251L380 194.45" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M380 185L389 204.05L380 199.1L371 204.05Z" fill="#ffb66c"/>
+<path d="M294 165L350.55 165" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M360 165L340.95 174L345.9 165L340.95 156Z" fill="#ffb66c"/>
+<path d="M380 79L380 135.55" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M380 145L371 125.95L380 130.9L389 125.95Z" fill="#ffb66c"/>
+<text x="380" y="292" fill="#ffb66c" font-size="27" font-weight="580">Negative</text>
+<path d="M502 28L502 302" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="624" y="53" fill="#eff5ff" font-size="26" font-weight="620">Through-flow</text>
+<rect x="573" y="114" width="102" height="102" rx="2" fill="#202f43" stroke="#34455b" stroke-width="3"/>
+<path d="M542 126L697.18 126" fill="none" stroke="#8cc6ff" stroke-width="4"/>
+<path d="M706 126L688.22 134.4L692.84 126L688.22 117.6Z" fill="#8cc6ff"/>
+<path d="M542 152L697.18 152" fill="none" stroke="#8cc6ff" stroke-width="4"/>
+<path d="M706 152L688.22 160.4L692.84 152L688.22 143.6Z" fill="#8cc6ff"/>
+<path d="M542 178L697.18 178" fill="none" stroke="#8cc6ff" stroke-width="4"/>
+<path d="M706 178L688.22 186.4L692.84 178L688.22 169.6Z" fill="#8cc6ff"/>
+<path d="M542 204L697.18 204" fill="none" stroke="#8cc6ff" stroke-width="4"/>
+<path d="M706 204L688.22 212.4L692.84 204L688.22 195.6Z" fill="#8cc6ff"/>
+<text x="624" y="292" fill="#8cc6ff" font-size="27" font-weight="580">Zero</text>
+</g>
+</svg>

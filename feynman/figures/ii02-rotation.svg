@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="381" viewBox="0 0 760 381" role="img" aria-labelledby="title description">
+<title id="title">Curl of rigid rotation</title>
+<desc id="description">Tangential velocity arrows are longer on the outer circle. A counterclockwise fluid rotation at angular speed Ω has zero divergence and an upward curl of magnitude 2Ω.</desc>
+<rect x="1" y="1" width="758" height="379" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="217" y="50" fill="#eff5ff" font-size="28" font-weight="630">Rigid rotation</text>
+<path d="M415 27L415 353" fill="none" stroke="#34455b" stroke-width="2"/>
+<circle cx="215" cy="205" r="67" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M282 205L282 182.83" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M282 174.85L289.6 190.93L282 186.75L274.4 190.93Z" fill="#6ee3d2"/>
+<circle cx="282" cy="205" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M262.38 157.62L246.7 141.95" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M241.06 136.3L257.8 142.3L249.47 144.72L247.06 153.05Z" fill="#6ee3d2"/>
+<circle cx="262.38" cy="157.62" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M215 138L192.83 138" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M184.85 138L200.93 130.4L196.75 138L200.93 145.6Z" fill="#6ee3d2"/>
+<circle cx="215" cy="138" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M167.62 157.62L151.95 173.3" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M146.3 178.94L152.3 162.2L154.72 170.53L163.05 172.94Z" fill="#6ee3d2"/>
+<circle cx="167.62" cy="157.62" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M148 205L148 227.17" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M148 235.15L140.4 219.07L148 223.25L155.6 219.07Z" fill="#6ee3d2"/>
+<circle cx="148" cy="205" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M167.62 252.38L183.3 268.05" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M188.94 273.7L172.2 267.7L180.53 265.28L182.94 256.95Z" fill="#6ee3d2"/>
+<circle cx="167.62" cy="252.38" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M215 272L237.17 272" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M245.15 272L229.07 279.6L233.25 272L229.07 264.4Z" fill="#6ee3d2"/>
+<circle cx="215" cy="272" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M262.38 252.38L278.05 236.7" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M283.7 231.06L277.7 247.8L275.28 239.47L266.95 237.06Z" fill="#6ee3d2"/>
+<circle cx="262.38" cy="252.38" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<circle cx="215" cy="205" r="127" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M342 205L342 156.04" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M342 147.85L349.8 164.36L342 160.07L334.2 164.36Z" fill="#6ee3d2"/>
+<circle cx="342" cy="205" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M304.8 115.2L270.18 80.58" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M264.39 74.79L281.58 80.95L273.03 83.43L270.55 91.98Z" fill="#6ee3d2"/>
+<circle cx="304.8" cy="115.2" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M215 78L166.04 78" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M157.85 78L174.36 70.2L170.07 78L174.36 85.8Z" fill="#6ee3d2"/>
+<circle cx="215" cy="78" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M125.2 115.2L90.58 149.82" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M84.79 155.61L90.95 138.42L93.43 146.97L101.98 149.45Z" fill="#6ee3d2"/>
+<circle cx="125.2" cy="115.2" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M88 205L88 253.96" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M88 262.15L80.2 245.64L88 249.93L95.8 245.64Z" fill="#6ee3d2"/>
+<circle cx="88" cy="205" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M125.2 294.8L159.82 329.42" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M165.61 335.21L148.42 329.05L156.97 326.57L159.45 318.02Z" fill="#6ee3d2"/>
+<circle cx="125.2" cy="294.8" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M215 332L263.96 332" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M272.15 332L255.64 339.8L259.93 332L255.64 324.2Z" fill="#6ee3d2"/>
+<circle cx="215" cy="332" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M304.8 294.8L339.42 260.18" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M345.21 254.39L339.05 271.58L336.57 263.03L328.02 260.55Z" fill="#6ee3d2"/>
+<circle cx="304.8" cy="294.8" r="3.6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<circle cx="215" cy="205" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="576" y="75" fill="#aebed4" font-size="25" font-weight="500">Angular velocity</text>
+<text x="576" y="124" fill="#ffb66c" font-size="42" font-weight="620">Ω</text>
+<path d="M451 165L704 165" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="576" y="216" fill="#aebed4" font-size="25" font-weight="500">Curl magnitude</text>
+<text x="576" y="271" fill="#6ee3d2" font-size="42" font-weight="620">2Ω</text>
+<text x="576" y="330" fill="#eff5ff" font-size="25" font-weight="500">Zero divergence</text>
+</g>
+</svg>
