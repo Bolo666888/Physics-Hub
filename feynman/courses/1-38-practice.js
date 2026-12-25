@@ -604,13 +604,15 @@ Feynman.add('1-38', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Amplitude ledger",
-   "prompt": "<p>At one detector pixel, two indistinguishable routes contribute amplitudes <i>a</i> and <i>ae<sup>iφ</sup></i>.</p><p><b>(a) (3 points)</b> Derive the probability apart from an overall normalization.</p><p><b>(b) (3 points)</b> Evaluate it for <i>φ=0</i> and <i>φ=π</i>.</p><p><b>(c) (3 points)</b> Explain what changes if the routes become distinguishable.</p><p><b>(d) (3 points)</b> Identify one experimental control and one limitation of the two-route model.</p>"
+   "prompt": "<p>At one detector pixel, two indistinguishable routes contribute amplitudes <i>a</i> and <i>ae<sup>iφ</sup></i>.</p><p><b>(a) (3 points)</b> Derive the probability apart from an overall normalization.</p><p><b>(b) (3 points)</b> Evaluate it for <i>φ=0</i> and <i>φ=π</i>.</p><p><b>(c) (3 points)</b> Explain what changes if the routes become distinguishable.</p><p><b>(d) (3 points)</b> Identify one experimental control and one limitation of the two-route model.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Localized packet",
-   "prompt": "<p>A one-dimensional electron packet is prepared with <i>Δ x=0.50 nm</i>.</p><p><b>(a) (3 points)</b> Find the minimum standard deviation of momentum.</p><p><b>(b) (3 points)</b> Convert that bound into a speed spread using the electron mass.</p><p><b>(c) (3 points)</b> Predict both results if the width is halved.</p><p><b>(d) (3 points)</b> Explain why equality need not hold and propose a momentum-measurement method.</p>"
+   "prompt": "<p>A one-dimensional electron packet is prepared with <i>Δ x=0.50 nm</i>.</p><p><b>(a) (3 points)</b> Find the minimum standard deviation of momentum.</p><p><b>(b) (3 points)</b> Convert that bound into a spread of the velocity component <span class=\"fl-inline\">v_x</span> for a nonrelativistic packet.</p><p><b>(c) (3 points)</b> Predict both results if the width is halved.</p><p><b>(d) (3 points)</b> Explain why equality need not hold and propose a momentum-measurement method.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
