@@ -465,7 +465,7 @@ Feynman.add('1-42', 'answers', {
   "why": "<p>If pumping supplies atoms to an upper state at rate <span class=\"fl-inline\">P</span> and its lifetime is <span class=\"fl-inline\">\\tau</span>, neglecting stimulated depletion gives</p><span class=\"fl-display\">\\frac{dN_m}{dt}=P-\\frac{N_m}{\\tau}.</span><p>The steady value <span class=\"fl-inline\">P\\tau</span> grows with the lifetime until other losses or depletion matter.</p>",
   "other": {
    "B": "<p>A useful upper state still couples to the laser transition. A small spontaneous decay rate allows time for storage.</p>",
-   "C": "<p>Lifetime measures the transition probability per time and is independent of the chosen energy zero.</p>",
+   "C": "<p>For exponential decay the lifetime is the reciprocal of the total loss rate per atom, <span class=\"fl-inline\">\\tau=1/\\Gamma</span>. Changing the energy zero leaves the lifetime unchanged.</p>",
    "D": "<p>Inversion changes the balance between positive absorption and stimulated emission rates. Individual transition probabilities remain nonnegative.</p>"
   }
  },
