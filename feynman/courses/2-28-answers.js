@@ -2,62 +2,62 @@ Feynman.add('2-28', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>After the spherical volume factor, the integral behaves as <i>∫ r<sup>−2</sup>dr</i>.</p>"
+  "why": "<p>A Coulomb field scales as <span class=\"fl-inline\">1/r^2</span>. Its energy density scales as <span class=\"fl-inline\">1/r^4</span>, while a spherical layer has volume <span class=\"fl-inline\">4\\pi r^2dr</span>. Thus the energy integral contains <span class=\"fl-inline\">dr/r^2</span>. It converges at infinity and diverges as the inner radius approaches zero.</p>"
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The Coulomb field energy outside the shell integrates to <i>q<sup>2</sup>/(8πε<sub>0</sub>a)</i>.</p>"
+  "why": "<p>To assemble the shell, bring in charge <span class=\"fl-inline\">dq'</span> against the potential <span class=\"fl-inline\">q'/(4\\pi\\epsilon_0a)</span> created by charge already present. Integrating from zero to <span class=\"fl-inline\">q</span> gives <span class=\"fl-inline\">U=q^2/(8\\pi\\epsilon_0a)</span>. The radius appears in the denominator.</p>"
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Symmetry cancels transverse components while forward components add.</p>"
+  "why": "<p>To lowest order <span class=\"fl-inline\">\\mathbf B=\\mathbf v\\times\\mathbf E/c^2</span>. The field momentum density <span class=\"fl-inline\">\\epsilon_0\\mathbf E\\times\\mathbf B</span> has a nonnegative projection along <span class=\"fl-inline\">\\mathbf v</span>. Transverse contributions cancel by spherical symmetry, leaving net momentum along the motion.</p>"
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The angular integral produces the four-thirds factor.</p>"
+  "why": "<p>Take the velocity along <span class=\"fl-inline\">z</span>. The momentum density along <span class=\"fl-inline\">z</span> is <span class=\"fl-inline\">\\epsilon_0v E^2\\sin^2\\theta/c^2</span>. The spherical average of <span class=\"fl-inline\">\\sin^2\\theta</span> is <span class=\"fl-inline\">2/3</span>. Since <span class=\"fl-inline\">U_{\\rm em}=\\int\\epsilon_0 E^2\\,dV/2</span>, integration gives the factor <span class=\"fl-inline\">4/3</span>.</p>"
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>It is defined operationally from <b><i>P</i></b><i><sub>em</sub>=m<sub>em</sub></i> <b><i>v</i></b>.</p>"
+  "why": "<p>At low speed a momentum proportional to velocity has a coefficient with units of mass. Writing <span class=\"fl-inline\">\\mathbf P_{\\rm em}=m_{\\rm em}\\mathbf v</span> defines the electromagnetic contribution in this model. The measured inertia involves every part of the supported system.</p>"
  },
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Stabilizing stresses also carry energy and momentum.</p>"
+  "why": "<p>The electric pressure would drive the shell apart without a binding mechanism. The field subsystem therefore exchanges momentum with the supports. Relativity constrains the integrated energy and momentum of the entire isolated system, including the stresses that hold it together.</p>"
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Its name is historical; the definition is <i>q<sub>e</sub><sup>2</sup>/(4πε<sub>0</sub>m<sub>e</sub>c<sup>2</sup>)</i>.</p>"
+  "why": "<p>Combining the electrostatic scale <span class=\"fl-inline\">e^2/(4\\pi\\epsilon_0)</span> with the rest energy <span class=\"fl-inline\">m_ec^2</span> gives <span class=\"fl-inline\">r_e=e^2/(4\\pi\\epsilon_0m_ec^2)</span>. The units are length. A measured size would require separate experimental evidence about spatial structure.</p>"
  },
  "MCQ-08": {
   "answer": "B",
   "page": 6,
-  "why": "<p>A static charged shell requires inward stress to be mechanically stable.</p>"
+  "why": "<p>The field outside the shell exerts an outward pressure <span class=\"fl-inline\">\\epsilon_0 E_{\\rm out}^2/2</span>. A static shell requires an equal inward mechanical traction. Specifying that stabilizing stress is part of building a consistent extended-charge model.</p>"
  },
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Finite propagation time breaks instantaneous pairwise balance during changing motion.</p>"
+  "why": "<p>The signal from one part of an extended charge takes time to reach another. During acceleration the source velocity changes during that travel time. Simultaneous forces on the matter need not balance in pairs because electromagnetic fields also carry momentum.</p>"
  },
  "MCQ-10": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The near-field inertia scales as <i>1/a</i>.</p>"
+  "why": "<p>For a small charged shell the force contains <span class=\"fl-inline\">-m_{\\rm em}\\mathbf a</span> with <span class=\"fl-inline\">m_{\\rm em}=q^2/(6\\pi\\epsilon_0ac^2)</span> when <span class=\"fl-inline\">a</span> denotes the radius. This inertia grows as <span class=\"fl-inline\">1/a</span> at fixed charge. The coefficient of the next derivative stays finite.</p>"
  },
  "MCQ-11": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The Abraham-Lorentz term is proportional to <i>(d(</i> <b><i>a</i></b> <i>)/dt)</i>.</p>"
+  "why": "<p>The leading finite nonrelativistic reaction force is <span class=\"fl-inline\">\\mathbf F_r=K\\dot{\\mathbf a}</span>, with <span class=\"fl-inline\">K=q^2/(6\\pi\\epsilon_0c^3)</span>. Changes in acceleration matter. For sinusoidal motion, <span class=\"fl-inline\">\\dot{\\mathbf a}=-\\omega^2\\mathbf v</span>, so the force opposes the velocity.</p>"
  },
  "MCQ-12": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Their difference can be a total time derivative of bound-field energy.</p>"
+  "why": "<p>The charge can exchange energy with the nearby field as well as send energy outward. The instantaneous mechanical reaction power includes <span class=\"fl-inline\">K\\,d(\\mathbf a\\cdot\\mathbf v)/dt</span> in addition to <span class=\"fl-inline\">-P_{\\rm rad}</span>. The extra term accounts for reversible near-field storage.</p>"
  },
  "MCQ-13": {
   "answer": "A",
@@ -127,62 +127,62 @@ Feynman.add('2-28', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 15,
-  "why": "<p>After the spherical volume factor, the integral behaves as <i>∫ r<sup>−2</sup>dr</i>. In the changed situation, Keep <i>a&gt;0</i> and state it as a model parameter.</p>"
+  "why": "<p>The shell’s electric field vanishes inside and matches the point-charge field outside. The integral starts at the physical radius <span class=\"fl-inline\">a&gt;0</span>, giving <span class=\"fl-inline\">\\int_a^\\infty dr/r^2=1/a</span>. The divergence returns if this radius is sent to zero at fixed charge.</p>"
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The Coulomb field energy outside the shell integrates to <i>q<sup>2</sup>/(8πε<sub>0</sub>a)</i>. In the changed situation, It is halved.</p>"
+  "why": "<p>At fixed charge the energy varies as <span class=\"fl-inline\">1/a</span>. Replacing <span class=\"fl-inline\">a</span> by <span class=\"fl-inline\">2a</span> therefore gives <span class=\"fl-inline\">U(2a)=U(a)/2</span>. During a slow expansion the repelling charges can do work as the field energy falls.</p>"
  },
  "MCQ-28": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Symmetry cancels transverse components while forward components add. In the changed situation, Its direction is unchanged.</p>"
+  "why": "<p>Replacing <span class=\"fl-inline\">q</span> by <span class=\"fl-inline\">-q</span> reverses both <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span>. Their cross product stays the same at every point. Thus the total field momentum, which is proportional to <span class=\"fl-inline\">q^2</span>, has unchanged direction and magnitude.</p>"
  },
  "MCQ-29": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The angular integral produces the four-thirds factor. In the changed situation, The unsupported field subsystem is not closed and exhibits the four-thirds discrepancy.</p>"
+  "why": "<p>The field exerts outward stress on the shell. Its energy and momentum alone need not transform as a closed particle’s four-momentum. Direct integration gives <span class=\"fl-inline\">\\mathbf P_{\\rm em}=\\tfrac43(U_{\\rm em}/c^2)\\mathbf v</span>. A complete model also accounts for the stabilizing matter.</p>"
  },
  "MCQ-30": {
   "answer": "A",
   "page": 18,
-  "why": "<p>It is defined operationally from <b><i>P</i></b><i><sub>em</sub>=m<sub>em</sub></i> <b><i>v</i></b>. In the changed situation, Measure the total momentum response of the complete supported system.</p>"
+  "why": "<p>Deliver a known external impulse and measure the small change in the velocity of the complete system. The coefficient <span class=\"fl-inline\">\\Delta P_{\\rm total}/\\Delta v</span> includes field, material and binding contributions. Isolating the field momentum would omit some of them.</p>"
  },
  "MCQ-31": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Stabilizing stresses also carry energy and momentum. In the changed situation, The energy-momentum of the binding stresses and any mechanical matter.</p>"
+  "why": "<p>The supporting material has rest energy, and its stresses contribute to momentum density in a moving frame. For a static isolated system the integrated supporting stresses balance the field stresses. Keeping both restores the closed-system transformation law.</p>"
  },
  "MCQ-32": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Its name is historical; the definition is <i>q<sub>e</sub><sup>2</sup>/(4πε<sub>0</sub>m<sub>e</sub>c<sup>2</sup>)</i>. In the changed situation, That an electron has a spherical surface at that radius.</p>"
+  "why": "<p>The definition fixes a length scale. It contains no measurement of how the charge is distributed. A hollow shell and a solid sphere can have the same charge and mass yet different electrostatic energies at the same geometric radius.</p>"
  },
  "MCQ-33": {
   "answer": "D",
   "page": 20,
-  "why": "<p>A static charged shell requires inward stress to be mechanically stable. In the changed situation, They carry energy and momentum.</p>"
+  "why": "<p>Energy density, momentum density and stress are components of a single energy–momentum tensor. Changing frames mixes these components. A stress present in the rest frame can contribute to momentum in a moving frame, even for steady translation.</p>"
  },
  "MCQ-34": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Finite propagation time breaks instantaneous pairwise balance during changing motion. In the changed situation, Uniform velocity.</p>"
+  "why": "<p>With constant velocity the acceleration and all its derivatives vanish. The shell’s inertial and radiation-reaction terms both vanish. This allows a nonzero local outward electrostatic pressure whose vector sum over the sphere is zero.</p>"
  },
  "MCQ-35": {
   "answer": "B",
   "page": 21,
-  "why": "<p>The near-field inertia scales as <i>1/a</i>. In the changed situation, The finite radiation-reaction term proportional to <i>(d(a)/dt)</i>.</p>"
+  "why": "<p>In addition to the divergent acceleration term, the expansion contains <span class=\"fl-inline\">q^2\\dot{\\mathbf a}/(6\\pi\\epsilon_0c^3)</span>. Its coefficient is independent of the shell radius. Higher finite-size corrections vanish in the smooth-motion limit.</p>"
  },
  "MCQ-36": {
   "answer": "D",
   "page": 21,
-  "why": "<p>The Abraham-Lorentz term is proportional to <i>(d(</i> <b><i>a</i></b> <i>)/dt)</i>. In the changed situation, Its average work equals the Larmor radiated power after a total derivative is removed.</p>"
+  "why": "<p>By the product rule, <span class=\"fl-inline\">\\dot{\\mathbf a}\\cdot\\mathbf v</span> equals the derivative of <span class=\"fl-inline\">\\mathbf a\\cdot\\mathbf v</span> minus <span class=\"fl-inline\">|\\mathbf a|^2</span>. The derivative integrates to zero over a period. The mechanical power therefore has the opposite sign to the outward radiation flux.</p><span class=\"fl-display\">\\langle\\mathbf F_r\\cdot\\mathbf v\\rangle=-K\\langle|\\mathbf a|^2\\rangle=-\\langle P_{\\rm rad}\\rangle</span>"
  },
  "MCQ-37": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Their difference can be a total time derivative of bound-field energy. In the changed situation, Over a full period of periodic motion.</p>"
+  "why": "<p>Its integral is the final value of <span class=\"fl-inline\">\\mathbf a\\cdot\\mathbf v</span> minus its initial value. Both velocity and acceleration recur after a full period, so the endpoint contribution vanishes. The average reaction power then balances the radiated power with the opposite sign.</p>"
  },
  "MCQ-38": {
   "answer": "C",

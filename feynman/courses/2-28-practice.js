@@ -9,18 +9,20 @@ Feynman.add('2-28', 'practice', {
     "The upper limit <i>r→∞</i>.",
     "Every finite radius equally.",
     "Only the light cone."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>How does shell electrostatic energy scale with radius?</p>",
+   "prompt": "<p>At fixed total charge, how does the electrostatic field energy of a uniformly charged spherical shell scale with its radius?</p>",
    "choices": [
     "It is proportional to <i>a</i>.",
     "It is independent of <i>a</i>.",
     "It is proportional to <i>1/a<sup>3</sup></i>.",
     "It is proportional to <i>1/a</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-28', 'practice', {
     "Parallel to its velocity.",
     "Radially outward.",
     "Azimuthal around the velocity."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('2-28', 'practice', {
     "<b><i>P</i></b><i><sub>em</sub>=(U<sub>em</sub>/4c<sup>2</sup>)</i> <b><i>v</i></b>.",
     "<b><i>P</i></b><i><sub>em</sub>=U<sub>em</sub>c</i> <b><i>v</i></b>.",
     "<b><i>P</i></b><i><sub>em</sub>=(4/3)(U<sub>em</sub>/c<sup>2</sup>)</i> <b><i>v</i></b>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('2-28', 'practice', {
     "The shell's geometric volume.",
     "The coefficient relating field momentum to velocity.",
     "The energy radiated per cycle."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-28', 'practice', {
     "Relativity allows any factor.",
     "Energy has no inertia.",
     "Momentum is not conserved."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-28', 'practice', {
     "A measured hard boundary.",
     "The electron wavelength in every state.",
     "The radius of its orbit in any field."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-28', 'practice', {
     "Additional nonelectromagnetic stresses.",
     "Uniform translation.",
     "A gauge transformation."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('2-28', 'practice', {
     "Different elements respond to earlier states of other elements.",
     "The speed of light becomes infinite.",
     "Every pair force becomes attractive."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('2-28', 'practice', {
     "The particle charge.",
     "The acceleration-proportional electromagnetic inertia.",
     "The Yukawa range."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
@@ -119,7 +129,8 @@ Feynman.add('2-28', 'practice', {
     "Position only.",
     "The time integral of acceleration.",
     "The time derivative of acceleration."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -130,7 +141,8 @@ Feynman.add('2-28', 'practice', {
     "Near-field energy can be stored and returned.",
     "Radiation has no energy.",
     "Acceleration is dimensionless."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-28', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A model replaces the point by a shell of radius <i>a</i>. Which change regularizes the integral?</p>",
+   "prompt": "<p>A point charge is replaced by a uniformly charged thin shell of radius <span class=\"fl-inline\">a</span>. How does the model make the electrostatic energy integral finite?</p>",
    "choices": [
     "Keep <i>a&gt;0</i> and state it as a model parameter.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Cut off only the far end of the radial integral.",
+    "Set the potential equal to zero at the shell without changing the electric field.",
+    "Let the shell radius vanish at fixed nonzero charge."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
    "prompt": "<p>If the shell radius doubles at fixed charge, what happens to field energy?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It doubles.",
     "It is halved.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It is reduced to one quarter.",
+    "It stays constant because total charge is conserved."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>The charge sign is reversed but velocity is unchanged. What happens to total field momentum?</p>",
+   "prompt": "<p>A uniformly moving spherical charge reverses its charge sign at unchanged speed and direction in a comparison of two otherwise identical models. What happens to the total field momentum?</p>",
    "choices": [
     "Its direction is unchanged.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It reverses direction.",
+    "It vanishes because the electric field changes sign.",
+    "It becomes perpendicular to the original velocity."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>A student uses <i>U</i> <b><i>v</i></b> <i>/c<sup>2</sup></i> for the field alone. What issue should be raised?</p>",
+   "prompt": "<p>A student predicts <span class=\"fl-inline\">\\mathbf P=U_{\\rm em}\\mathbf v/c^2</span> for the field alone of a slowly moving charged shell. Which issue has been overlooked?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "The unsupported field subsystem is not closed and exhibits the four-thirds discrepancy."
-   ]
+    "The field momentum must vanish because the rest-frame field is electrostatic.",
+    "The discrepancy comes from the sign of the charge.",
+    "The rest-frame field energy must be multiplied by the volume of the shell.",
+    "The field alone exchanges stress with the shell, giving a four-thirds factor in this calculation."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>How would one measure the total inertial mass instead?</p>",
+   "prompt": "<p>How would you determine the total inertial mass of a complete supported charge distribution at low speed?</p>",
    "choices": [
     "Measure the total momentum response of the complete supported system.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Divide only the electrostatic field energy by <span class=\"fl-inline\">c^2</span>.",
+    "Measure the field momentum alone and differentiate it with respect to speed.",
+    "Determine only the net surface charge."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>What must be added before forming the total four-momentum?</p>",
+   "prompt": "<p>What must be included alongside the field contribution when constructing the total four-momentum of a stable charged shell?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Only the electrostatic potential at the center.",
+    "A second copy of the field energy with no momentum.",
+    "Only the far-zone energy radiated by uniform translation.",
     "The energy-momentum of the binding stresses and any mechanical matter."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Which observation would not follow merely from knowing <i>r<sub>e</sub></i>?</p>",
+   "prompt": "<p>Which conclusion about the electron does not follow from knowing its classical radius <span class=\"fl-inline\">r_e</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "That the length scale varies inversely with mass if the charge is fixed.",
     "That an electron has a spherical surface at that radius.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "That <span class=\"fl-inline\">r_e</span> can be compared dimensionally with a wavelength.",
+    "That <span class=\"fl-inline\">e^2/(4\\pi\\epsilon_0 r_e)</span> has units of energy."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Why do those stresses enter an inertia calculation?</p>",
+   "prompt": "<p>Why must the stresses holding a charged shell together enter its inertia calculation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "They change the speed of electromagnetic propagation in vacuum.",
+    "They remove the need to conserve total momentum.",
+    "They make the magnetic field outside the moving shell vanish.",
     "They carry energy and momentum."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>What motion makes the net self-force vanish in the simple expansion?</p>",
+   "prompt": "<p>For an isolated rigid spherical charge with no incoming radiation, which motion gives zero total translational self-force in the low-speed shell expansion?</p>",
    "choices": [
     "Uniform velocity.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Uniform circular motion at fixed nonzero speed.",
+    "A constant nonzero acceleration with a finite shell radius.",
+    "A velocity oscillating sinusoidally at nonzero amplitude."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>Which term survives the small-radius limit before mass renormalization?</p>",
+   "prompt": "<p>In the small-radius expansion for a charged shell, which self-force term has a finite nonzero coefficient as the radius tends to zero at fixed charge?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The finite radiation-reaction term proportional to <i>(d(a)/dt)</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The electromagnetic inertia term proportional to acceleration.",
+    "The radiation-reaction term proportional to the time derivative of acceleration.",
+    "The leading correction proportional to the radius times the fourth derivative of position.",
+    "A drag term proportional to velocity even for uniform translation."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>For sinusoidal motion, how is this term connected to radiation?</p>",
+   "prompt": "<p>For periodic sinusoidal motion, how does the average mechanical power of the Abraham–Lorentz reaction force compare with the mean positive Larmor radiation power?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "Its average work equals the Larmor radiated power after a total derivative is removed."
-   ]
+    "It equals the positive mean radiated power.",
+    "It vanishes because the cycle-averaged acceleration is zero.",
+    "It is negative with twice the magnitude of the mean radiated power.",
+    "It equals the negative of the mean radiated power."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>When does the total-derivative contribution average to zero?</p>",
+   "prompt": "<p>When averaging reaction power, which interval guarantees that the total derivative of <span class=\"fl-inline\">\\mathbf a\\cdot\\mathbf v</span> contributes zero?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Every interval during which speed increases.",
+    "Any interval that starts with zero velocity.",
     "Over a full period of periodic motion.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Any interval with equal endpoint positions but unrestricted endpoint velocities and accelerations."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
