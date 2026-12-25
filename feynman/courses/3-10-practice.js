@@ -183,46 +183,50 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>Which matrix represents <i>H=-μ</i> <b><i>B</i></b> <i>·</i> <b><i>σ</i></b> in the <i>z</i> basis?</p>",
+   "prompt": "<p>Which entries represent <span class=\"fl-inline\">H=-\\mu\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span> in the ordered <span class=\"fl-inline\">+z,-z</span> basis for an arbitrary real field?</p>",
    "choices": [
-    "<i>H<sub>11</sub>=H<sub>22</sub>=-μ B<sub>z</sub>, H<sub>12</sub>=0</i> for every field",
-    "<i>H<sub>11</sub>=-μ B<sub>z</sub>, H<sub>22</sub>=+μ B<sub>z</sub>, H<sub>12</sub>=-μ(B<sub>x</sub>-iB<sub>y</sub>)</i>",
-    "<i>H<sub>12</sub>=-μ B<sub>z</sub>, H<sub>11</sub>=-μ B<sub>x</sub></i>",
-    "<i>H<sub>12</sub>=-μ(B<sub>x</sub>+iB<sub>y</sub>)</i> and <i>H<sub>21</sub></i> identical without conjugation for every field orientation."
-   ]
+    "<span class=\"fl-inline\">H_{11}=H_{22}=-\\mu B_z</span>, <span class=\"fl-inline\">H_{12}=H_{21}=0</span>.",
+    "<span class=\"fl-inline\">H_{11}=-H_{22}=-\\mu B_z</span>, <span class=\"fl-inline\">H_{12}=H_{21}^*=-\\mu(B_x-iB_y)</span>.",
+    "<span class=\"fl-inline\">H_{11}=-H_{22}=-\\mu B_x</span>, <span class=\"fl-inline\">H_{12}=H_{21}^*=-\\mu(B_z-iB_y)</span>.",
+    "<span class=\"fl-inline\">H_{11}=-H_{22}=-\\mu B_z</span>, <span class=\"fl-inline\">H_{12}=H_{21}=-\\mu(B_x+iB_y)</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>What are the energies of the magnetic two-state Hamiltonian?</p>",
+   "prompt": "<p>What are the energy eigenvalues of <span class=\"fl-inline\">H=-\\mu\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span> with <span class=\"fl-inline\">\\mu&gt;0</span>?</p>",
    "choices": [
-    "<i>-/+μ B<sub>z</sub></i> for every field direction",
-    "<i>±μ|</i> <b><i>B</i></b> <i>|<sup>2</sup></i>",
-    "<i>-/+μ|</i> <b><i>B</i></b> <i>|</i>",
+    "<span class=\"fl-inline\">\\mp\\mu B_z</span> for all directions",
+    "<span class=\"fl-inline\">\\pm\\mu|\\mathbf B|^2</span>",
+    "<span class=\"fl-inline\">\\mp\\mu|\\mathbf B|</span>",
     "Both zero whenever <i>B<sub>y</sub>=0</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>Which spinor points along field angles <i>(θ,φ)</i> in the stated convention?</p>",
+   "prompt": "<p>For a general direction of polar angle <span class=\"fl-inline\">\\theta</span> and azimuth <span class=\"fl-inline\">\\phi</span>, which normalized <span class=\"fl-inline\">z</span>-basis spinor points along that direction?</p>",
    "choices": [
     "<i>cosθ|+z</i>⟩<i>+sinθ|-z</i>⟩",
     "<i>sin(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup>sin(θ/2)|-z</i>⟩ with no independent normalization correction.",
     "<i>cos(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup>sin(θ/2)|-z</i>⟩",
     "<i>cos(φ/2)|+z</i>⟩<i>+e<sup>iθ</sup>sin(φ/2)|-z</i>⟩"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>What is the gap of <i>H=-μ</i> <b><i>B</i></b> <i>·</i> <b><i>σ</i></b>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">H=-\\mu\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span>, take <span class=\"fl-inline\">\\mu&gt;0</span> and <span class=\"fl-inline\">B=|\\mathbf B|&gt;0</span>. What is the level gap?</p>",
    "choices": [
     "<i>μ B</i>",
     "<i>2μ B</i>",
     "<i>2μ B<sup>2</sup></i>",
     "<i>μ/B</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
@@ -233,7 +237,8 @@ Feynman.add('3-10', 'practice', {
     "The electron has positive electric charge.",
     "Its magnetic moment is opposite its spin because the electron charge is negative.",
     "Every convention assigns <i>μ&gt;0</i> as a signed vector coefficient."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-21",
@@ -478,19 +483,21 @@ Feynman.add('3-10', 'practice', {
     "They exchange because any nonzero <i>B<sub>z</sub></i> is off diagonal.",
     "They remain fixed while the two components acquire opposite phases.",
     "They both decay.",
-    "They become unequal probabilities even for a field-axis eigenstate without mixing."
-   ]
+    "They both approach <span class=\"fl-inline\">1/2</span> for any initial state."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>The magnetic field is reversed. What happens?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">H=-\\mu\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span> with <span class=\"fl-inline\">\\mu&gt;0</span>, compare the energy assignments before and after reversing a nonzero field. What changes?</p>",
    "choices": [
-    "The energy eigenstates swap their alignment relative to the fixed laboratory labels while the gap magnitude remains <i>2μ</i> <i>B</i>.",
+    "The upper and lower laboratory spin assignments exchange while the gap remains <span class=\"fl-inline\">2\\mu B</span>.",
     "The gap changes sign and becomes negative.",
     "The gap magnitude doubles.",
-    "Both eigenstates remain attached to the same laboratory spin labels."
-   ]
+    "The lower energy remains assigned to the same laboratory spin direction."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
@@ -501,18 +508,20 @@ Feynman.add('3-10', 'practice', {
     "<i>(|+z</i>⟩<i>+i|-z</i>⟩<i>)/√(2)</i>.",
     "<i>|+z</i>⟩.",
     "<i>(|+z</i>⟩<i>-|-z</i>⟩<i>)/√(2)</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>For <i>H=-μ</i> <b><i>B</i></b> <i>·</i> <b><i>σ</i></b>, what is the Bloch-vector precession-frequency magnitude?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">H=-\\mu\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span>, with <span class=\"fl-inline\">\\mu&gt;0</span> and <span class=\"fl-inline\">B=|\\mathbf B|</span>, what is the Bloch precession angular frequency in magnitude?</p>",
    "choices": [
     "<i>μ B/</i>ℏ.",
     "<i>2μ B/</i>ℏ",
     "<i>2</i>ℏ<i>/(μ B)</i>.",
     "<i>2μ B<sup>2</sup>/</i>ℏ."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
@@ -523,7 +532,8 @@ Feynman.add('3-10', 'practice', {
     "It stops for every reversed field.",
     "It reverses for fixed signed gyromagnetic ratio.",
     "Only the field-axis populations reverse while phase sense does not."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",

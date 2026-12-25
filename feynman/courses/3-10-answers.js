@@ -152,7 +152,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Expanding the three Pauli matrices gives diagonal longitudinal and complex transverse terms.</p>",
+  "why": "<p>The diagonal terms come from <span class=\"fl-inline\">\\sigma_z</span>. In the upper right, <span class=\"fl-inline\">\\sigma_x</span> contributes <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">\\sigma_y</span> contributes <span class=\"fl-inline\">-i</span>. Adding them with the field components gives</p><span class=\"fl-display\">H=-\\mu\\begin{pmatrix}B_z&amp;B_x-iB_y\\\\B_x+iB_y&amp;-B_z\\end{pmatrix}.</span><p>The lower-left entry is the complex conjugate of the upper-right entry for a real field.</p>",
   "other": {
    "A": "<p>Transverse fields must couple <i>z</i> states.</p>",
    "C": "<p>This permutes physical components incorrectly.</p>",
@@ -162,9 +162,9 @@ Feynman.add('3-10', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The Pauli dot product has eigenvalues <i>±|</i> <b><i>B</i></b> <i>|</i>.</p>",
+  "why": "<p>Anticommuting distinct Pauli matrices cancels the mixed terms in <span class=\"fl-inline\">H^2</span>.</p><span class=\"fl-display\">H^2=\\mu^2(B_x^2+B_y^2+B_z^2)I.</span><p>The trace is zero, so the two energies are opposite and have magnitude <span class=\"fl-inline\">\\mu|\\mathbf B|</span> for <span class=\"fl-inline\">\\mu&gt;0</span>.</p>",
   "other": {
-   "A": "<p>Only a field aligned with <i>z</i> has <i>B=B<sub>z</sub></i>.</p>",
+   "A": "<p>A transverse field gives a nonzero splitting even at <span class=\"fl-inline\">B_z=0</span>. The full magnitude is needed.</p>",
    "B": "<p>This has the wrong field dependence and units.</p>",
    "D": "<p>Fields in the <i>xz</i> plane still split levels.</p>"
   }
@@ -172,7 +172,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Spin one half uses polar half angles and the azimuth as a relative phase.</p>",
+  "why": "<p>The positive eigenvector of <span class=\"fl-inline\">\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma</span> obeys <span class=\"fl-inline\">c_-/c_+=e^{i\\phi}\\tan(\\theta/2)</span> away from the south pole. Normalization gives</p><span class=\"fl-display\">c=\\binom{\\cos(\\theta/2)}{e^{i\\phi}\\sin(\\theta/2)}.</span><p>The limiting state at <span class=\"fl-inline\">\\theta=\\pi</span> has only the lower component.</p>",
   "other": {
    "A": "<p>Full angles give incorrect directional probabilities.</p>",
    "B": "<p>This is not normalized except at special angles.</p>",
@@ -182,7 +182,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Subtracting <i>-μ B</i> from <i>+μ B</i> gives <i>2μ B</i>.</p>",
+  "why": "<p>The two energies lie a distance <span class=\"fl-inline\">\\mu B</span> on either side of their midpoint. The separation is <span class=\"fl-inline\">E_{\\rm high}-E_{\\rm low}=\\mu B-(-\\mu B)=2\\mu B</span>.</p>",
   "other": {
    "A": "<p>This is one projection magnitude, not the gap.</p>",
    "C": "<p>Energy is linear in field here.</p>",
@@ -192,7 +192,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The signed electron gyromagnetic ratio is negative.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\boldsymbol\\mu_e=\\gamma_e\\mathbf S</span> with <span class=\"fl-inline\">\\gamma_e&lt;0</span>. The moment is antiparallel to the spin. Minimizing <span class=\"fl-inline\">-\\boldsymbol\\mu_e\\cdot\\mathbf B</span> thus favors spin opposite the field for an electron.</p>",
   "other": {
    "A": "<p>Electron spin does carry a moment.</p>",
    "B": "<p>The physical electron charge is negative.</p>",
@@ -402,27 +402,27 @@ Feynman.add('3-10', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 18,
-  "why": "<p>The Hamiltonian is diagonal in that case.</p>",
+  "why": "<p>A purely longitudinal field gives <span class=\"fl-inline\">H=-\\mu B_z\\sigma_z</span>. Its evolution multiplies the components by <span class=\"fl-inline\">e^{\\pm i\\mu B_z t/\\hbar}</span>, both of unit magnitude. A transverse analyzer can still see the changing relative phase.</p>",
   "other": {
    "A": "<p>A longitudinal field is diagonal.</p>",
-   "C": "<p>Unitary evolution preserves populations and norm.</p>",
-   "D": "<p>A field-axis eigenstate remains an eigenstate.</p>"
+   "C": "<p>The isolated evolution has no decay channel. The diagonal phases leave both squared moduli fixed.</p>",
+   "D": "<p>A pure <span class=\"fl-inline\">+z</span> input remains entirely in <span class=\"fl-inline\">+z</span> and never approaches equal populations.</p>"
   }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The energy eigenstates swap their alignment relative to the fixed laboratory labels while the gap magnitude remains <i>2μ B</i>. The spectrum depends on magnitude but ordering follows direction.</p>",
+  "why": "<p>Reversal changes <span class=\"fl-inline\">H</span> into <span class=\"fl-inline\">-H</span> for the field-only Hamiltonian. Each fixed laboratory eigenket keeps its direction and acquires the opposite eigenvalue, interchanging the upper and lower assignments. The separation stays <span class=\"fl-inline\">2\\mu B</span>.</p>",
   "other": {
    "B": "<p>Only state labels exchange under reversal.</p>",
    "C": "<p>The magnitude stays <i>2μ B</i>.</p>",
-   "D": "<p>Alignment relative to the reversed field changes.</p>"
+   "D": "<p>Reversing <span class=\"fl-inline\">\\mathbf B</span> reverses the sign of its projection on a fixed spin direction and therefore reverses that state's energy.</p>"
   }
  },
  "MCQ-43": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Both half-angle magnitudes are equal and the relative phase is one.</p>",
+  "why": "<p>The half polar angle is <span class=\"fl-inline\">\\pi/4</span> and <span class=\"fl-inline\">e^{i\\phi}=1</span>. Both coordinates equal <span class=\"fl-inline\">1/\\sqrt2</span>. The exchange matrix <span class=\"fl-inline\">\\sigma_x</span> leaves this column unchanged, verifying the <span class=\"fl-inline\">+x</span> assignment.</p>",
   "other": {
    "B": "<p>This relative phase points along <i>+y</i>.</p>",
    "C": "<p>That is the north pole.</p>",
@@ -432,7 +432,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Relative phase rate is energy gap divided by ℏ.</p>",
+  "why": "<p>For a superposition of the field eigenstates, the two phase rates have opposite signs. Their difference has magnitude <span class=\"fl-inline\">2\\mu B/\\hbar</span>, the angular frequency of transverse precession. A field-axis eigenstate has no rotating transverse component.</p>",
   "other": {
    "A": "<p>This misses the energy-gap factor.</p>",
    "C": "<p>This has time units.</p>",
@@ -442,7 +442,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-45": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The torque or phase evolution changes sign with the field.</p>",
+  "why": "<p>The spin obeys <span class=\"fl-inline\">d\\langle\\mathbf S\\rangle/dt=\\gamma_e\\langle\\mathbf S\\rangle\\times\\mathbf B</span>. At fixed spin the field reversal negates this derivative and hence the sense of transverse motion, while <span class=\"fl-inline\">|\\gamma_e|B</span> is unchanged.</p>",
   "other": {
    "A": "<p>The signed phase rate reverses.</p>",
    "B": "<p>Nonzero reversed field still produces precession.</p>",
