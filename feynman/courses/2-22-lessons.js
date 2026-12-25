@@ -35,6 +35,17 @@ Feynman.add('2-22', 'lessons', [
    {
     "body": "<p>Impedance methods turn differential equations into simultaneous algebraic equations for audio networks, sensors, resonators, power systems, and matching circuits. A useful workflow is to choose one frequency, label reference directions, convert every element to impedance or admittance, solve the network, and only then recover amplitudes and phases of real time signals.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-05-15.webp\" alt=\"Impedance Phasor · real · reactive · complex-plane geometry keeps amplitude and phase together\"></button><figcaption>Voltage-current phasors for resistance, inductance, and capacitance under one convention.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>At <span class=\"fl-inline\">\\omega=1000\\,\\mathrm{rad/s}</span> a coil draws <span class=\"fl-inline\">2.00\\,\\mathrm A</span> rms from a <span class=\"fl-inline\">10.0\\,\\mathrm V</span> rms supply. Current lags voltage by <span class=\"fl-inline\">36.9^\\circ</span>. Can a series resistor and inductor describe this measurement?</p><p>Choose the voltage as the phase reference. The current phasor has a negative angle, so dividing voltage by current gives a positive impedance angle. Resolve the measured impedance into components.</p><span class=\"fl-display\">|Z|=\\frac{10.0}{2.00}\\,\\Omega=5.00\\,\\Omega,</span><span class=\"fl-display\">Z=5.00(\\cos36.9^\\circ+i\\sin36.9^\\circ)\\,\\Omega\\simeq(4.00+3.00i)\\,\\Omega.</span><p>Matching <span class=\"fl-inline\">Z=R+i\\omega L</span> gives <span class=\"fl-inline\">R=4.00\\,\\Omega</span> and <span class=\"fl-inline\">L=3.00\\,\\mathrm{mH}</span>. A resistance of 5 ohms alone would give the measured current magnitude but zero lag. The phase reading lets us separate storage from dissipation.</p>",
+    "heading": "Worked example - Identifying a coil from the phase lag",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Repeat the measurement at twice the angular frequency with the same rms voltage. Assuming the same series model, what current magnitude and phase do you predict?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The resistance remains 4 ohms and the inductive reactance doubles to 6 ohms. The impedance magnitude is <span class=\"fl-inline\">\\sqrt{4^2+6^2}\\,\\Omega=7.21\\,\\Omega</span>. The current is <span class=\"fl-inline\">10/7.21=1.39\\,\\mathrm A</span> rms and lags by <span class=\"fl-inline\">\\tan^{-1}(6/4)=56.3^\\circ</span>. The increased lag is a second test of the inductive model.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-22', 'lessons', [
    {
     "body": "<p>The model explains oscilloscope loading, signal-generator amplitude settings, sensor readout, amplifier interconnection, and power transfer. Measure open-circuit voltage and short-circuit current only when safe; their ratio gives an effective source impedance. A safer alternative uses two known loads and solves the divider equations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-07-18.webp\" alt=\"Generator Load · AC · network · equivalent seen here · terminal behavior can replace internal complexity\"></button><figcaption>A Thevenin generator drives a complex load, exposing internal voltage drop and phase.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A generator has a <span class=\"fl-inline\">50\\,\\Omega</span> series resistance and its dial promises <span class=\"fl-inline\">2.0\\,\\mathrm V</span> rms into a matched <span class=\"fl-inline\">50\\,\\Omega</span> load. A meter with a <span class=\"fl-inline\">1.0\\,\\mathrm{M\\Omega}</span> input reads almost 4 V when connected alone. Is the generator miscalibrated?</p><p>First recover the internal source voltage from the condition printed on the dial. With equal source and load resistances each carries half the voltage, so the open-circuit value is <span class=\"fl-inline\">4.0\\,\\mathrm V</span>. Now put the meter in place of the matched load.</p><span class=\"fl-display\">V_m=(4.0\\,\\mathrm V)\\frac{10^6}{10^6+50}\\simeq3.9998\\,\\mathrm V.</span><p>The meter draws too little current to produce an appreciable drop inside the generator. Both the dial and the reading agree with the same source model, provided the meter’s capacitance is negligible at the test frequency.</p>",
+    "heading": "Worked example - Why the generator display and meter disagree",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Leave the matched load in place and connect a second <span class=\"fl-inline\">50\\,\\Omega</span> input in parallel with it. What voltage do the two inputs share?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The two parallel inputs present <span class=\"fl-inline\">25\\,\\Omega</span> to the generator. The internal resistance is still <span class=\"fl-inline\">50\\,\\Omega</span>, so the loaded voltage is <span class=\"fl-inline\">4.0(25/75)=1.33\\,\\mathrm V</span> rms. Both inputs see that voltage. Each draws half the total load current.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-22', 'lessons', [
    {
     "body": "<p>Complex nodal analysis handles multi-branch filters, bridge circuits, sensor interfaces, and feedback networks efficiently. The reliable sequence is topology first, reference directions second, constitutive laws third, equations fourth, and numerical calculation last. Computer algebra can solve the linear system, but it cannot repair a missing branch or an invalid lumped approximation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-09-14.webp\" alt=\"Kirchhoff Phasor Network · real · reactive · complex-plane geometry keeps amplitude and phase together\"></button><figcaption>Complex node currents and loop voltages satisfy conservation in a lumped network.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>At one frequency the rms current entering a node is <span class=\"fl-inline\">5+0i</span> amperes. Two outgoing branch currents are <span class=\"fl-inline\">2+3i</span> and <span class=\"fl-inline\">1-i</span> amperes. Find the third outgoing current and interpret its phase.</p><p>All signals use the same time factor <span class=\"fl-inline\">e^{i\\omega t}</span>. Charge conservation must hold at every instant. At this frequency that requires separate balance of the cosine and sine coefficients, exactly what complex addition enforces.</p><span class=\"fl-display\">\\widetilde I_3=5-(2+3i)-(1-i)=2-2i\\ \\mathrm A.</span><p>The third branch carries <span class=\"fl-inline\">2\\sqrt2\\,\\mathrm A</span> rms at <span class=\"fl-inline\">-45^\\circ</span>. Adding the three outgoing phasors returns 5 A with zero imaginary part. Their magnitudes alone sum to more than 5 A because the peaks occur at different times.</p>",
+    "heading": "Worked example - Finding a missing branch current",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Two branches in parallel carry rms currents <span class=\"fl-inline\">+4i</span> A and <span class=\"fl-inline\">-4i</span> A. What would an ideal ammeter in the common feed read? Can either branch still store energy?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The feed current vanishes at every instant because the two phasors are opposite. At ideal parallel resonance an inductor and capacitor can carry those currents while exchanging energy through the common nodes. Real losses require a small in-phase feed current to maintain the oscillation.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-22', 'lessons', [
    {
     "body": "<p>Equivalent circuits simplify repeated load studies, measurement loading estimates, matching, fault analysis, and sensor calibration. They also expose which parameter is actually measurable at the port and keep a large schematic from obscuring the physical relation between source, internal impedance, and load.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-11-16.webp\" alt=\"Thevenin Equivalent · AC · network · equivalent seen here · terminal behavior can replace internal complexity\"></button><figcaption>A complicated linear two-terminal network and its terminally equivalent source model.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A linear one-port has an open-circuit voltage of 6 V. With independent sources set to zero, its port contains a <span class=\"fl-inline\">1.0\\,\\mathrm{k\\Omega}</span> resistor in parallel with a controlled current sink drawing <span class=\"fl-inline\">(0.50\\,\\mathrm{mS})V</span> for port voltage <span class=\"fl-inline\">V</span>. Find the equivalent resistance and the output into <span class=\"fl-inline\">2.0\\,\\mathrm{k\\Omega}</span>.</p><p>Keep the controlled source active and impose a 1 V test voltage. The resistor draws 1.0 mA and the controlled branch draws 0.50 mA. The port resistance is</p><span class=\"fl-display\">R_{\\rm th}=\\frac{1.0\\,\\mathrm V}{1.50\\,\\mathrm{mA}}\\simeq667\\,\\Omega.</span><p>Restore the independent sources. The equivalent 6 V source drives the new load through that resistance.</p><span class=\"fl-display\">V_L=6\\,\\mathrm V\\frac{2000}{2000+667}\\simeq4.50\\,\\mathrm V.</span><p>Opening the controlled branch during the test would erase part of the response to the test voltage.</p>",
+    "heading": "Worked example - Testing the port of a circuit with a controlled source",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the controlled source delivers <span class=\"fl-inline\">0.50\\,\\mathrm{mA}</span> into the positive port terminal at a 1 V test voltage, what input resistance does the test now give?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The controlled source supplies half of the resistor’s 1 mA demand. The external test source supplies only 0.50 mA, giving <span class=\"fl-inline\">R_{\\rm in}=1\\,\\mathrm V/(0.50\\,\\mathrm{mA})=2.0\\,\\mathrm{k\\Omega}</span>. Reversing the current arrow changed an addition of conductances into a subtraction.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-22', 'lessons', [
    {
     "body": "<p>Power-factor correction adds reactance that cancels unwanted source-current quadrature at a chosen frequency. Wattmeters measure the in-phase energy transfer, while voltage and current meters alone cannot determine it without phase information. Energy reasoning also checks whether a proposed equivalent circuit is passive and physically plausible.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-13-16.webp\" alt=\"Ac Power Triangle · real · reactive · complex-plane geometry keeps amplitude and phase together\"></button><figcaption>Real, reactive, and apparent power form a phase-sensitive right triangle.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A load draws <span class=\"fl-inline\">5.0\\,\\mathrm A</span> rms from <span class=\"fl-inline\">120\\,\\mathrm V</span> rms at a lagging power factor of 0.80. An ideal capacitor is connected in parallel. How much source current can it save at this frequency?</p><p>Take voltage as the real axis. The current’s in-phase component is <span class=\"fl-inline\">5(0.80)=4.0\\,\\mathrm A</span>. Its perpendicular component has magnitude <span class=\"fl-inline\">\\sqrt{5^2-4^2}=3.0\\,\\mathrm A</span>. Lag puts this component below the real axis.</p><span class=\"fl-display\">\\widetilde I_L=(4-3i)\\,\\mathrm A,\\qquad P=(120)(4)\\,\\mathrm W=480\\,\\mathrm W.</span><p>A capacitor supplying <span class=\"fl-inline\">+3i</span> amperes cancels the quadrature current at the source. The source now supplies 4 A, while the load still draws 5 A and receives 480 W. At 60 Hz the required capacitance is <span class=\"fl-inline\">3/(2\\pi\\cdot60\\cdot120)\\,\\mathrm F</span>, about <span class=\"fl-inline\">66\\,\\mu\\mathrm F</span>.</p>",
+    "heading": "Worked example - Reducing the current without reducing useful power",
+    "kind": "example"
+   },
+   {
+    "body": "<p>With the same feeder resistance, what fraction of the original feeder heating remains after that correction? Assume the load voltage stays fixed.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The feeder carries the source current. Its Joule loss changes from <span class=\"fl-inline\">5^2R</span> to <span class=\"fl-inline\">4^2R</span>, so <span class=\"fl-inline\">16/25=0.64</span> remains. The 36 percent saving applies to the feeder loss. The load’s own real power is unchanged.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-22', 'lessons', [
    {
     "body": "<p>Iterated networks model artificial transmission lines, delay structures, filters, and impedance transformers. The self-consistency method is also a general tool for recursive physical systems: identify the repeated remainder, write a fixed-point equation, and use physics to choose among algebraic solutions.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-14-14.webp\" alt=\"Ladder Filter · repeated cells become a distributed wave medium\"></button><figcaption>A repeated ladder links self-consistent input impedance with frequency filtering.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Each cell consists of a <span class=\"fl-inline\">1\\,\\mathrm{k\\Omega}</span> resistor in series followed by another <span class=\"fl-inline\">1\\,\\mathrm{k\\Omega}</span> resistor to ground. Find a terminating resistor that makes adding another cell invisible at the input.</p><p>Measure all resistances in kilohms and call the termination <span class=\"fl-inline\">x</span>. The shunt leg is in parallel with <span class=\"fl-inline\">x</span>, so one more cell changes the input to <span class=\"fl-inline\">1+x/(1+x)</span>. Demand that it equal <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">x=1+\\frac{x}{1+x},\\qquad x^2-x-1=0.</span><p>The passive solution is <span class=\"fl-inline\">x=(1+\\sqrt5)/2\\simeq1.618</span>. With this termination, the last cell and its load look like <span class=\"fl-inline\">1.618\\,\\mathrm{k\\Omega}</span>, so the argument repeats toward the input. The negative root would require an active termination.</p>",
+    "heading": "Worked example - Adding a section without changing the input",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Start with an open end instead. What input resistances do one and two cells give? Do they move toward the fixed value?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The first cell ends in just its own shunt, giving <span class=\"fl-inline\">1+1=2\\,\\mathrm{k\\Omega}</span>. The next sees that value in parallel with its shunt, giving <span class=\"fl-inline\">1+2/3=1.667\\,\\mathrm{k\\Omega}</span>. A third gives <span class=\"fl-inline\">1.625\\,\\mathrm{k\\Omega}</span>. The distant open end has progressively less influence on the input.</p>"
    }
   ]
  },
@@ -269,6 +335,17 @@ Feynman.add('2-22', 'lessons', [
    {
     "body": "<p>Plotting response on logarithmic axes exposes break frequencies and slopes. Filters isolate signals, suppress noise, shape feedback, and define measurement bandwidth. A disciplined design includes source and load impedances and checks time-domain consequences such as settling, overshoot, and pulse distortion.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A low-pass filter uses a <span class=\"fl-inline\">10\\,\\mathrm{k\\Omega}</span> series resistor and a <span class=\"fl-inline\">10\\,\\mathrm{nF}</span> shunt capacitor. A sensor with <span class=\"fl-inline\">10\\,\\mathrm{k\\Omega}</span> input resistance is connected across the capacitor. Find the low-frequency gain and the new corner frequency.</p><p>At zero frequency the capacitor draws no current. The two resistors divide the source voltage equally, giving gain <span class=\"fl-inline\">1/2</span>. To find the decay time, set the ideal source voltage to zero. Looking out from the capacitor, the two resistors are now in parallel.</p><span class=\"fl-display\">R_{\\rm eff}=5.0\\,\\mathrm{k\\Omega},\\qquad \\tau=R_{\\rm eff}C=50\\,\\mu\\mathrm s.</span><span class=\"fl-display\">H(i\\omega)=\\frac{1/2}{1+i\\omega\\tau},\\qquad f_c=\\frac1{2\\pi\\tau}\\simeq3.18\\,\\mathrm{kHz}.</span><p>Loading halves the low-frequency output and doubles the corner frequency. The corner is defined relative to the new passband gain.</p>",
+    "heading": "Worked example - How a measuring instrument moves a filter’s corner",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a 2.0 V rms input, what does the sensor read at the new corner? What is the output phase relative to the source?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The passband output is 1.0 V rms. At <span class=\"fl-inline\">\\omega\\tau=1</span> the denominator <span class=\"fl-inline\">1+i</span> has magnitude <span class=\"fl-inline\">\\sqrt2</span> and angle <span class=\"fl-inline\">45^\\circ</span>. Division gives <span class=\"fl-inline\">0.707\\,\\mathrm V</span> rms at <span class=\"fl-inline\">-45^\\circ</span>. Using the input voltage as the passband output would miss the resistive divider.</p>"
    }
   ]
  },
@@ -308,6 +385,17 @@ Feynman.add('2-22', 'lessons', [
    {
     "body": "<p>Transformers match loads, isolate circuits, reject common-mode signals, and move voltage-current levels. Coupled-inductor models also describe sensors and communication links. Always declare dots, current directions, and the frequency band before applying a two-port relation.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An ideal transformer connects a resistive <span class=\"fl-inline\">8\\,\\Omega</span> load to a source that should see <span class=\"fl-inline\">200\\,\\Omega</span>. Which winding needs more turns?</p><p>Let <span class=\"fl-inline\">n=N_p/N_s</span>. Equal flux per turn gives <span class=\"fl-inline\">V_p=nV_s</span>. For an ideal transformer input and output power agree, so the current magnitudes obey <span class=\"fl-inline\">I_p=I_s/n</span>. Divide voltage by current at the primary.</p><span class=\"fl-display\">Z_{\\rm in}=\\frac{V_p}{I_p}=n^2\\frac{V_s}{I_s}=n^2 Z_L.</span><p>Hence <span class=\"fl-inline\">n=\\sqrt{200/8}=5</span>, with more turns on the primary. A 10 V rms primary voltage gives 2 V on the secondary and a load current of 0.25 A. The primary draws 0.050 A. Both sides transfer 0.50 W.</p>",
+    "heading": "Worked example - Making an eight-ohm load look like two hundred ohms",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Keep the same transformer and replace the load with <span class=\"fl-inline\">(8+6i)\\,\\Omega</span>. Does the turns ratio remove the phase angle?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>At a fixed frequency the same voltage and current ratios apply to phasors with consistent terminal references. Multiplying the entire impedance by 25 gives <span class=\"fl-inline\">(200+150i)\\,\\Omega</span>. Its argument is unchanged because the multiplier is real and positive. Additional reactive compensation would be needed to present a purely real input.</p>"
    }
   ]
  },
