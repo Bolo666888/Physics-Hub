@@ -180,7 +180,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Set <i>a<sub>n</sub>=e<sup>iknb</sup></i> in the cyclic hopping equation to get <i>E=E<sub>0</sub>-2Acos kb</i>. Periodicity demands <i>k<sub>s</sub>=2π s/(6b)</i>. The levels are <i>E<sub>0</sub>-2A</i> for <i>s=0</i>, <i>E<sub>0</sub>-A</i> for <i>s=±1</i>, <i>E<sub>0</sub>+A</i> for <i>s=±2</i>, and <i>E<sub>0</sub>+2A</i> for <i>s=3</i>. Six electrons fill <i>s=0,±1</i>, two per spatial orbital, producing the stated total. The first empty pair is separated from the highest occupied pair by <i>2A</i>.</p>",
+    "body": "<p><b>Close the ring.</b> Let <span class=\"fl-inline\">a_n=e^{iknb}/\\sqrt6</span> with site spacing <span class=\"fl-inline\">b</span>. The one-electron recurrence reads <span class=\"fl-inline\">(E-E_0)a_n=-A(a_{n-1}+a_{n+1})</span>. At a site the two neighbor ratios are <span class=\"fl-inline\">e^{\\pm ikb}</span>, giving the cosine dispersion. Closing the sixth bond requires</p><span class=\"fl-display\">e^{6ikb}=1,\\qquad k_sb=2\\pi s/6.</span><p><b>Count the orbitals.</b> For <span class=\"fl-inline\">A&gt;0</span> the levels rise in the order</p><span class=\"fl-display\">\\begin{aligned}s=0 &amp;: E_0-2A,\\\\s=\\pm1 &amp;: E_0-A,\\\\s=\\pm2 &amp;: E_0+A,\\\\s=3 &amp;: E_0+2A.\\end{aligned}</span><p>There are six spatial orbitals. The label <span class=\"fl-inline\">-3</span> repeats <span class=\"fl-inline\">3</span> because the site phases differ only by integer full turns.</p><p><b>Fill the levels.</b> Six electrons doubly occupy <span class=\"fl-inline\">s=0,+1,-1</span>, with the two spins in each orbital opposite. The ground-state energy and the least costly promotion are</p><span class=\"fl-display\">E_{\\rm gs}=2(E_0-2A)+4(E_0-A)=6E_0-8A,</span><span class=\"fl-display\">\\Delta E=(E_0+A)-(E_0-A)=2A.</span><p>Only the total has a dependence on the common energy reference. The optical strength of a promotion also depends on the transition operator.</p>",
     "heading": "Derivation"
    },
    {
@@ -214,6 +214,12 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The removed contribution has real part <span class=\"fl-inline\">\\cos(\\pi/3)/6=1/12</span> on each bond. The real part falls uniformly to <span class=\"fl-inline\">2/3-1/12=7/12</span>. This estimate neglects relaxation and any choice of a different linear combination in the degenerate pair.</p>"
+   },
+   {
+    "heading": "Self-check - Weighing a doublet at one site",
+    "kind": "check",
+    "body": "<p>A weak perturbation adds <span class=\"fl-inline\">\\delta</span> to the energy of site zero. Each wave in the <span class=\"fl-inline\">s=\\pm1</span> pair has amplitude <span class=\"fl-inline\">1/\\sqrt6</span> there. What are the first-order shifts of the normalized sum and difference of these two waves?</p>",
+    "answer": "<p>The sum has amplitude <span class=\"fl-inline\">(1+1)/\\sqrt{12}=1/\\sqrt3</span> at the changed site and the difference has a node. In this basis the perturbation has no off-diagonal entry because the difference vanishes at site zero. The shifts are <span class=\"fl-inline\">\\delta/3</span> and zero. Their sum equals the two traveling-wave expectations <span class=\"fl-inline\">\\delta/6+\\delta/6</span>.</p>"
    }
   ]
  },
@@ -230,7 +236,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The fictitious endpoint conditions <i>a<sub>0</sub>=a<sub>N+1</sub>=0</i> select <i>s=1,...,N</i>. For butadiene, <i>N=4</i>: the four one-electron levels occur at angles <i>π/5,2π/5,3π/5,4π/5</i>, and four electrons fill the lowest two. Longer conjugated chains pack levels more closely, reducing the frontier-orbital gap and moving absorption toward visible wavelengths. Orbital amplitudes also indicate nodes and site-dependent electron density relevant to chemical attack.</p>",
+    "body": "<p><b>Where the nodes go.</b> For the first site the missing left neighbor is equivalent to <span class=\"fl-inline\">a_0=0</span>. The sine already has that node. At the far end, <span class=\"fl-inline\">\\sin[kb(N+1)]=0</span> leaves the <span class=\"fl-inline\">N</span> nonzero modes <span class=\"fl-inline\">s=1,\\ldots,N</span>. Each is normalized by</p><span class=\"fl-display\">a_n^{(s)}=\\sqrt{\\frac{2}{N+1}}\\sin\\frac{\\pi sn}{N+1}.</span><p>Inserting the sum of its two neighboring amplitudes into the hopping equation gives the stated energies.</p><p><b>Four sites.</b> Butadiene samples the cosine at <span class=\"fl-inline\">\\pi/5,2\\pi/5,3\\pi/5,4\\pi/5</span>. Its four electrons fill the first two spatial orbitals. The energy needed to move one electron from <span class=\"fl-inline\">s=2</span> to <span class=\"fl-inline\">s=3</span> is</p><span class=\"fl-display\">E_3-E_2=4A\\cos(2\\pi/5)\\simeq1.236A.</span><p><b>Longer chains.</b> At half filling of a uniform even chain, the frontier phases are <span class=\"fl-inline\">\\pi/2\\pm\\pi/[2(N+1)]</span>. Their separation narrows with length. If the transition is allowed, its absorption moves toward longer wavelength. The sine amplitudes also locate nodes where a strictly local perturbation has no direct coupling to that orbital.</p>",
     "heading": "Derivation"
    },
    {
@@ -264,6 +270,12 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The site-2 perturbation annihilates this vector because the amplitude there is zero, so the given orbital remains an exact eigenstate at <span class=\"fl-inline\">E_0</span>. At site 3 the probability is <span class=\"fl-inline\">1/3</span>. Its first-order energy shift is <span class=\"fl-inline\">\\delta/3</span>.</p>"
+   },
+   {
+    "heading": "Self-check - Translating a gap into a color shift",
+    "kind": "check",
+    "body": "<p>For two chains with the same hopping strength, the eight-site gap is about <span class=\"fl-inline\">0.695A</span> and the four-site gap is <span class=\"fl-inline\">1.236A</span>. If both transitions are allowed and the shorter chain absorbs at <span class=\"fl-inline\">260\\,\\mathrm{nm}</span>, what wavelength does the model predict for the longer chain?</p>",
+    "answer": "<p>Since <span class=\"fl-inline\">\\lambda=hc/\\Delta E</span>, the smaller gap gives the longer wavelength. The estimate is <span class=\"fl-inline\">260(1.236/0.695)\\,\\mathrm{nm}\\simeq462\\,\\mathrm{nm}</span>. This comparison assumes that extending the chain leaves the local hopping unchanged.</p>"
    }
   ]
  },
@@ -280,7 +292,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The first sum defines shells. Filling all states in an energy-separated group produces enhanced stability because the next particle must enter a higher shell. Simple oscillator-like state counts motivate sequences such as (2,6,10,14) in suitable molecular or model contexts, while actual atomic and nuclear sequences depend on degeneracy, central potentials, and spin-orbit splitting. In nuclei, a substantial spin-orbit term reorders levels and is essential for the empirical magic numbers. The omitted <i>H<sub>residual</sub></i> explains multiplet splittings, pairing, and collective motion.</p>",
+    "body": "<p><b>From angular momentum to capacity.</b> Diagonalize the one-particle part first. A level with total angular momentum <span class=\"fl-inline\">j</span> has <span class=\"fl-inline\">2j+1</span> magnetic projections. In a rotationally symmetric field, an unsplit orbital level with angular momentum <span class=\"fl-inline\">l</span> and two spin choices gives</p><span class=\"fl-display\">g_l=2(2l+1)=2,6,10,14,\\ldots</span><p>for <span class=\"fl-inline\">l=0,1,2,3,\\ldots</span>. These numbers count the capacities of individual subshells. To find a closure one also needs the order of the levels, the cumulative occupation and the next energy gap.</p><p><b>What spin–orbit coupling changes.</b> For <span class=\"fl-inline\">l&gt;0</span> the projections separate into groups with <span class=\"fl-inline\">j=l+1/2</span> and <span class=\"fl-inline\">j=l-1/2</span>. Their capacities are <span class=\"fl-inline\">2l+2</span> and <span class=\"fl-inline\">2l</span>. A strong splitting can reorder neighboring groups and move a large shell gap to a different particle number. This mechanism matters in nuclear shell models, where protons and neutrons have separate occupation counts.</p><p><b>Test the approximation.</b> In a fixed-orbital model the difference between successive addition energies is the spacing at the next vacancy,</p><span class=\"fl-display\">E(N+1)-2E(N)+E(N-1)</span><span class=\"fl-display\">=\\epsilon_{N+1}-\\epsilon_N.</span><p>Residual interactions can add pairing corrections, split configurations into multiplets or generate collective motion. Comparing several adjacent particle numbers helps separate such effects from a single large shell gap.</p>",
     "heading": "Derivation"
    },
    {
@@ -314,6 +326,12 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The <span class=\"fl-inline\">j=5/2</span> level moves downward and the <span class=\"fl-inline\">j=3/2</span> level moves upward. There are <span class=\"fl-inline\">2j+1=6</span> distinct complete states in the lower multiplet for this fixed radial and orbital shell. Exclusion allows one identical fermion in each.</p>"
+   },
+   {
+    "heading": "Self-check - A pairing contribution to a shell gap",
+    "kind": "check",
+    "body": "<p>In a simplified model the residual term lowers the energy of each even population by <span class=\"fl-inline\">P&gt;0</span> and leaves the odd populations unchanged. How does this change the difference of successive addition energies at an even <span class=\"fl-inline\">N</span>? What about an odd <span class=\"fl-inline\">N</span>?</p>",
+    "answer": "<p>For even <span class=\"fl-inline\">N</span> the residual contribution is <span class=\"fl-inline\">0-2(-P)+0=2P</span>. For odd <span class=\"fl-inline\">N</span> it is <span class=\"fl-inline\">-P-2(0)-P=-2P</span>. The alternating signal can make a single even filling look unusually stable even if the orbital spacings are smooth.</p>"
    }
   ]
  },
