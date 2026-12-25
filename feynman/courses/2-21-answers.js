@@ -2,21 +2,21 @@ Feynman.add('2-21', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Let the observer be at fixed position r and let z of t describe the source trajectory. The separation vector R points from the source's retarded position to the observer, so both its magnitude and direction must be evaluated at the unknown emission time. Solving the implicit light-cone equation locates the intersection of the source world line with the observer's past light cone. Retardation is a relation between two events. Replacing the retarded distance by the present separation generally changes both direction and delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf R(t_r)=\\mathbf r-\\mathbf z(t_r),\\quad R=|\\mathbf R|,\\quad\\mathbf n=\\frac{\\mathbf R}R,\\quad t_r=t-\\frac{R(t_r)}c</span><p>Insert the solved retarded time back into the light-cone condition and verify that the travel distance equals c times the elapsed time.</p>",
+  "why": "<p>Fix the observation event <span class=\"fl-inline\">(\\mathbf r,t)</span> and let <span class=\"fl-inline\">\\mathbf z(s)</span> be the trajectory of the point charge. A light-speed disturbance emitted at <span class=\"fl-inline\">t_r</span> travels the distance from the source then to the observer now.</p><span class=\"fl-display\">\\mathbf R(t_r)=\\mathbf r-\\mathbf z(t_r),\\quad R=|\\mathbf R|,\\quad\\mathbf n=\\frac{\\mathbf R}R,\\quad t_r=t-\\frac{R(t_r)}c</span><p>The unknown time appears on both sides. The arrival-time function <span class=\"fl-inline\">s+R(s)/c</span> increases strictly for a subluminal charge, so a past-light-cone intersection, when it exists, is unique.</p>",
   "other": {
-   "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "B": "<p>The charge may change position during propagation. The distance must be measured from the emission point.</p>",
+   "C": "<p>The retarded direction and source motion enter the field as well as the magnitude. Uniform motion has a special directional simplification.</p>",
+   "D": "<p>This is the advanced branch, excluded by the retarded boundary condition.</p>"
   }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Retardation is a relation between two events. Replacing the retarded distance by the present separation generally changes both direction and delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf R(t_r)=\\mathbf r-\\mathbf z(t_r),\\quad R=|\\mathbf R|,\\quad\\mathbf n=\\frac{\\mathbf R}R,\\quad t_r=t-\\frac{R(t_r)}c</span><p>The field at an observation event depends on the charge at the unique retarded event linked by a light-speed signal.</p>",
+  "why": "<p>Let the reception time be zero and count distances in light-seconds. At emission the approaching charge was farther than its current distance of six light-seconds.</p><span class=\"fl-display\">\\mathbf R(t_r)=\\mathbf r-\\mathbf z(t_r),\\quad R=|\\mathbf R|,\\quad\\mathbf n=\\frac{\\mathbf R}R,\\quad t_r=t-\\frac{R(t_r)}c</span><p>With delay <span class=\"fl-inline\">\\tau=-t_r</span> in seconds, <span class=\"fl-inline\">\\tau=6+\\tau/4</span>, so <span class=\"fl-inline\">\\tau=8</span>. Substitution gives an emission distance of eight light-seconds, just the distance light covers during the inferred delay.</p>",
   "other": {
-   "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "B": "<p>Six seconds earlier the charge was <span class=\"fl-inline\">7.5</span> light-seconds away. The present separation underestimates the light path.</p>",
+   "C": "<p>This solves the equation for a receding charge. An approaching charge was farther away at emission.</p>",
+   "D": "<p>In eight seconds the light travels eight light-seconds. The distance given here is the separation at reception.</p>"
   }
  },
  "MCQ-03": {
@@ -25,8 +25,8 @@ Feynman.add('2-21', 'answers', {
   "why": "<p>Let <span class=\"fl-inline\">\\mathbf n</span> point from the retarded charge position to the fixed observer, with <span class=\"fl-inline\">R</span> the retarded distance. Their values change with arrival time <span class=\"fl-inline\">t</span>. The field is</p><span class=\"fl-display\">\\mathbf E=\\frac{q}{4\\pi\\epsilon_0}\\left[\\frac{\\mathbf n}{R^2}+\\frac Rc\\frac d{dt}\\left(\\frac{\\mathbf n}{R^2}\\right)+\\frac1{c^2}\\frac{d^2\\mathbf n}{dt^2}\\right].</span><p>Differentiation uses the observer’s time. The first term and its delay correction scale as <span class=\"fl-inline\">1/R^2</span>. In the second derivative, a change in the velocity supplies an acceleration contribution of order <span class=\"fl-inline\">1/R</span>. With a static source both derivatives vanish, restoring Coulomb’s law.</p>",
   "other": {
    "A": "<p>A simple delay preserves inverse-square amplitude at every radius and cannot explain radiation of finite power to infinity.</p>",
-   "B": "<p>The retarded direction, distance and acceleration depend on source motion and viewing geometry.</p>",
-   "C": "<p>The static limit and the radial powers distinguish the full field from formulas that use the same symbols with incorrect derivatives.</p>"
+   "B": "<p>Uniform velocity can change the angular pattern of the inverse-square field. A uniformly moving charge in vacuum supplies no acceleration radiation.</p>",
+   "C": "<p>A derivative can act on the source direction or motion. The acceleration contribution from the second derivative decays more slowly than the static field.</p>"
   }
  },
  "MCQ-04": {
@@ -34,29 +34,29 @@ Feynman.add('2-21', 'answers', {
   "page": 7,
   "why": "<p>Compare field amplitudes at a common angle and the same emission phase. In the retarded expression</p><span class=\"fl-display\">\\mathbf E=\\frac{q}{4\\pi\\epsilon_0}\\left[\\frac{\\mathbf n}{R^2}+\\frac Rc\\frac d{dt}\\left(\\frac{\\mathbf n}{R^2}\\right)+\\frac1{c^2}\\frac{d^2\\mathbf n}{dt^2}\\right].</span><p>the terms with inverse-square dependence are reduced by <span class=\"fl-inline\">2^{-2}=1/4</span> when the detector distance doubles. The leading acceleration field has inverse-distance dependence, giving <span class=\"fl-inline\">2^{-1}=1/2</span>. This comparison uses amplitude. Radiation intensity falls to one quarter because it depends on the square of the field.</p>",
   "other": {
-   "B": "<p>A missing distance factor can leave all the familiar symbols present while predicting a wrong scaling.</p>",
-   "C": "<p>At a radiation node or too close to the source the total can be dominated by the inverse-square contribution.</p>",
-   "D": "<p>A comparison at two known radii gives a numerical test of a proposed law. Familiar phrasing supplies no measured ratio.</p>"
+   "B": "<p>This reverses the radial powers. The radiation term is the slower one to decay.</p>",
+   "C": "<p>Inverse-square scaling applies to radiation intensity. Its electric-field amplitude scales as <span class=\"fl-inline\">1/R</span>.</p>",
+   "D": "<p>These are the fractions of the squared amplitudes. The question compares the fields themselves.</p>"
   }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Resolve the retarded acceleration into components parallel and perpendicular to n, where n points from the retarded source position to the observer. The double cross product removes the longitudinal component; for a positive charge it is the negative of the usual transverse projection a minus n times n dot a. The magnetic radiation field is perpendicular to both line of sight and electric field. Radiation has an angular pattern: an oscillating charge is dark along its acceleration axis and strongest broadside. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac q{4\\pi\\epsilon_0c^2R}\\mathbf n\\times[\\mathbf n\\times\\mathbf a(t_r)],\\quad\\mathbf B_{\\mathrm{rad}}=\\frac1c\\mathbf n\\times\\mathbf E_{\\mathrm{rad}}</span><p>Set the observation direction parallel to the acceleration and confirm zero leading field; set it perpendicular and recover the maximum amplitude.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\mathbf a=\\mathbf a_\\parallel+\\mathbf a_\\perp</span> relative to the retarded line of sight <span class=\"fl-inline\">\\mathbf n</span>. The vector identity <span class=\"fl-inline\">\\mathbf n\\times(\\mathbf n\\times\\mathbf a)=\\mathbf n(\\mathbf n\\cdot\\mathbf a)-\\mathbf a</span> gives <span class=\"fl-inline\">-\\mathbf a_\\perp</span>.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac q{4\\pi\\epsilon_0c^2R}\\mathbf n\\times[\\mathbf n\\times\\mathbf a(t_r)],\\quad\\mathbf B_{\\mathrm{rad}}=\\frac1c\\mathbf n\\times\\mathbf E_{\\mathrm{rad}}</span><p>For a positive charge the leading electric radiation field is opposite the transverse acceleration. The magnetic field is perpendicular to both that electric field and the line of sight.</p>",
   "other": {
-   "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "B": "<p>A line-of-sight acceleration gives zero in the inner cross product. The leading wave is transverse.</p>",
+   "C": "<p>The second cross product supplies a minus sign for a positive charge. Reversing the charge would reverse this field.</p>",
+   "D": "<p>This would yield a longitudinal field on the axis. Only broadside does the full acceleration equal its transverse component.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Radiation has an angular pattern: an oscillating charge is dark along its acceleration axis and strongest broadside. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac q{4\\pi\\epsilon_0c^2R}\\mathbf n\\times[\\mathbf n\\times\\mathbf a(t_r)],\\quad\\mathbf B_{\\mathrm{rad}}=\\frac1c\\mathbf n\\times\\mathbf E_{\\mathrm{rad}}</span><p>Only the component of acceleration perpendicular to the retarded line of sight contributes to the leading nonrelativistic radiation field.</p>",
+  "why": "<p>The magnitude of the transverse projection of a fixed acceleration is <span class=\"fl-inline\">a|\\sin\\theta|</span>. At a common retarded distance the prefactor is the same for all three detectors.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac q{4\\pi\\epsilon_0c^2R}\\mathbf n\\times[\\mathbf n\\times\\mathbf a(t_r)],\\quad\\mathbf B_{\\mathrm{rad}}=\\frac1c\\mathbf n\\times\\mathbf E_{\\mathrm{rad}}</span><p>Consequently the axial detector sees no leading radiation, the <span class=\"fl-inline\">30^\\circ</span> detector sees half of the broadside field, and the broadside detector sees the maximum.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>This is a cosine projection along the sightline. The double cross product removes that projection.</p>",
+   "B": "<p>The <span class=\"fl-inline\">\\sin^2\\theta</span> pattern describes intensity. An electric-field meter measures the first power of <span class=\"fl-inline\">|\\sin\\theta|</span>.</p>",
+   "D": "<p>The distance is common, but the transverse acceleration changes with direction and vanishes on axis.</p>"
   }
  },
  "MCQ-07": {

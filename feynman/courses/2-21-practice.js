@@ -3,70 +3,74 @@ Feynman.add('2-21', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>Which statement best captures retarded position and observation event?</p>",
+   "prompt": "<p>A subluminal charge accelerates in vacuum. With retarded boundary conditions, which source event determines its field at <span class=\"fl-inline\">(\\mathbf r,t)</span> away from the charge?</p>",
    "choices": [
-    "The field at an observation event depends on the charge at the unique retarded event linked by a light-speed signal.",
-    "The field always points from the charge's present position and only its magnitude is delayed.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "The earlier event with <span class=\"fl-inline\">c(t-t_r)=|\\mathbf r-\\mathbf z(t_r)|</span>",
+    "The earlier event delayed by the present separation divided by <span class=\"fl-inline\">c</span>",
+    "The present source event, with only the field magnitude delayed",
+    "The later source event with <span class=\"fl-inline\">c(t_r-t)=|\\mathbf r-\\mathbf z(t_r)|</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about retarded position and observation event?</p>",
+   "prompt": "<p>A charge approaches a detector at <span class=\"fl-inline\">c/4</span>. At reception its present separation is six light-seconds. Which delay and emission distance satisfy the retarded-time equation?</p>",
    "choices": [
-    "Insert the solved retarded time back into the light-cone condition and verify that the travel distance equals c times the elapsed time.",
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that the construction assumes a subluminal source in vacuum and the retarded rather than advanced boundary condition.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">8</span> seconds and <span class=\"fl-inline\">8</span> light-seconds",
+    "<span class=\"fl-inline\">6</span> seconds and <span class=\"fl-inline\">6</span> light-seconds",
+    "<span class=\"fl-inline\">4.8</span> seconds and <span class=\"fl-inline\">4.8</span> light-seconds",
+    "<span class=\"fl-inline\">8</span> seconds and <span class=\"fl-inline\">6</span> light-seconds"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>Which statement best captures three contributions and two radial scalings in a moving-charge field?</p>",
+   "prompt": "<p>In the three-term expression for the electric field of a moving point charge, what distinguishes radiation at a large retarded distance <span class=\"fl-inline\">R</span>?</p>",
    "choices": [
     "All terms are just the static Coulomb field evaluated at a delayed time.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior.",
-    "The complete field has a retarded Coulomb contribution, a first-derivative correction, and a second-derivative contribution; the first two have overall inverse-square behavior, whereas the acceleration radiation has inverse-distance behavior."
+    "Uniform velocity produces an angle-independent <span class=\"fl-inline\">1/R</span> field",
+    "Each observation-time derivative increases the inverse power of <span class=\"fl-inline\">R</span> by one",
+    "The Coulomb and first-derivative terms scale as <span class=\"fl-inline\">1/R^2</span>, and the second derivative contains an acceleration field scaling as <span class=\"fl-inline\">1/R</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about three contributions and two radial scalings in a moving-charge field?</p>",
+   "prompt": "<p>At fixed direction and emission phase, double the retarded distance. What fractions of the separate inverse-square and radiation electric-field amplitudes remain, respectively?</p>",
    "choices": [
-    "Compare amplitudes after doubling distance: the combined inverse-square part falls to one quarter, while the inverse-distance radiation part falls to one half.",
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that the separation into zones is asymptotic; coefficients, wavelength, source size, and angle determine where one term actually dominates.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
+    "<span class=\"fl-inline\">1/4</span> and <span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">1/4</span>",
+    "<span class=\"fl-inline\">1/4</span> and <span class=\"fl-inline\">1/4</span>",
+    "<span class=\"fl-inline\">1/16</span> and <span class=\"fl-inline\">1/4</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which statement best captures transverse acceleration controls distant radiation?</p>",
+   "prompt": "<p>For a slowly moving positive charge, <span class=\"fl-inline\">\\mathbf n</span> points from the retarded source to a distant detector. Which vector sets the direction and dependence of the leading electric radiation field?</p>",
    "choices": [
-    "Only the component of acceleration perpendicular to the retarded line of sight contributes to the leading nonrelativistic radiation field.",
-    "The radiation field is strongest along the acceleration direction because that is where the charge moves.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "<span class=\"fl-inline\">-\\mathbf a_\\perp</span>",
+    "<span class=\"fl-inline\">\\mathbf a_\\parallel</span>",
+    "<span class=\"fl-inline\">+\\mathbf a_\\perp</span>",
+    "<span class=\"fl-inline\">-\\mathbf a</span> at every angle"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about transverse acceleration controls distant radiation?</p>",
+   "prompt": "<p>A nonrelativistic charge accelerates along a fixed axis. At equal retarded radius, what is the ratio of radiation field magnitudes at <span class=\"fl-inline\">0^\\circ</span>, <span class=\"fl-inline\">30^\\circ</span> and <span class=\"fl-inline\">90^\\circ</span> from the acceleration direction?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that this compact expression is the far-zone, nonrelativistic limit and omits velocity beaming and near-field terms.",
-    "Set the observation direction parallel to the acceleration and confirm zero leading field; set it perpendicular and recover the maximum amplitude.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">1:\\sqrt3/2:0</span>",
+    "<span class=\"fl-inline\">0:1/4:1</span>",
+    "<span class=\"fl-inline\">0:1/2:1</span>",
+    "<span class=\"fl-inline\">1:1:1</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
