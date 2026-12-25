@@ -604,42 +604,42 @@ Feynman.add('2-38', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Axial bar derivation",
-   "prompt": "<p>A uniform bar carries a small centered tensile force.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A uniform linear elastic bar of length <span class=\"fl-inline\">L</span>, area <span class=\"fl-inline\">A</span> and Young's modulus <span class=\"fl-inline\">Y</span> carries a small, centered tensile force <span class=\"fl-inline\">F</span>. Its sides are free.</p><p><b>(a) (3 points)</b> Define axial stress and strain away from the grips, with a sign convention.</p><p><b>(b) (3 points)</b> Derive the extension and the equivalent axial spring constant.</p><p><b>(c) (3 points)</b> Check dimensions, compare a bar twice as long under the same force and obtain the stored energy for gradual loading.</p><p><b>(d) (3 points)</b> How would you find the extension of a stepped bar carrying the same force through each segment? Identify a local limitation.</p>",
    "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Stress versus strength",
-   "prompt": "<p>Two specimens of the same alloy have different cross sections and lengths.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>Two straight specimens of the same alloy in the same condition have lengths <span class=\"fl-inline\">L_1,L_2</span> and cross-sectional areas <span class=\"fl-inline\">A_1,A_2</span>. Each carries the same small centered tension with free sides.</p><p><b>(a) (3 points)</b> Distinguish Young's modulus, specimen stiffness and material strength.</p><p><b>(b) (3 points)</b> Derive the ratios <span class=\"fl-inline\">k_2/k_1</span> and <span class=\"fl-inline\">\\sigma_2/\\sigma_1</span>.</p><p><b>(c) (3 points)</b> Compare the bars if the second has twice the area and half the length of the first.</p><p><b>(d) (3 points)</b> How might a notch affect the conclusion about stress, and how could you detect the effect?</p>",
    "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Poisson volume change",
-   "prompt": "<p>A bar undergoes small uniaxial strain <i>ε</i>.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>An isotropic bar with free lateral surfaces has small tensile strain <span class=\"fl-inline\">\\varepsilon</span> and Poisson ratio <span class=\"fl-inline\">\\nu</span>.</p><p><b>(a) (3 points)</b> Write the two transverse strains.</p><p><b>(b) (3 points)</b> Derive the first-order fractional volume change by multiplying the three length factors.</p><p><b>(c) (3 points)</b> Evaluate it for <span class=\"fl-inline\">\\varepsilon=0.001</span> and <span class=\"fl-inline\">\\nu=0.30</span>. Check the incompressible limit.</p><p><b>(d) (3 points)</b> What changes for a negative Poisson ratio, and what length measurements could test the prediction?</p>",
    "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Hydrostatic compression",
-   "prompt": "<p>An isotropic cube is under pressure <i>p</i> on all faces.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>An isotropic elastic cube of Young's modulus <span class=\"fl-inline\">Y</span> and Poisson ratio <span class=\"fl-inline\">\\nu</span> is subjected to a small positive hydrostatic pressure <span class=\"fl-inline\">p</span>.</p><p><b>(a) (3 points)</b> Identify the stress components using tension-positive signs.</p><p><b>(b) (3 points)</b> Superpose the direct and Poisson strains and obtain the fractional volume change.</p><p><b>(c) (3 points)</b> Derive the bulk modulus and check the signs using the stored energy density.</p><p><b>(d) (3 points)</b> Which measurements would you make if the cube were an anisotropic crystal?</p>",
    "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Pure shear modulus",
-   "prompt": "<p>A cube is loaded in uniform pure shear.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A cube of a linear isotropic solid carries uniform pure shear stress <span class=\"fl-inline\">\\tau</span> in the <span class=\"fl-inline\">xy</span> plane. Let <span class=\"fl-inline\">Y</span> and <span class=\"fl-inline\">\\nu</span> denote its Young's modulus and Poisson ratio.</p><p><b>(a) (3 points)</b> Describe the complementary tractions and define engineering shear strain <span class=\"fl-inline\">\\gamma</span>.</p><p><b>(b) (3 points)</b> Use principal directions at <span class=\"fl-inline\">45^\\circ</span> to derive the relation between <span class=\"fl-inline\">G</span>, <span class=\"fl-inline\">Y</span> and <span class=\"fl-inline\">\\nu</span>.</p><p><b>(c) (3 points)</b> Evaluate the elastic energy per volume symbolically. What lower bound on <span class=\"fl-inline\">\\nu</span> follows for positive <span class=\"fl-inline\">Y</span>?</p><p><b>(d) (3 points)</b> A measurement gives tensor strain <span class=\"fl-inline\">\\varepsilon_{xy}</span>. What conversion is needed and what error results if it is omitted?</p>",
    "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Laterally constrained strain",
-   "prompt": "<p>A block is compressed axially while both transverse strains are zero.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A homogeneous isotropic block is compressed along <span class=\"fl-inline\">z</span> in a rigid sleeve preventing both lateral strains. Use small strains and material constants <span class=\"fl-inline\">Y,\\nu</span>.</p><p><b>(a) (3 points)</b> State which stress components are equal and identify the imposed strains.</p><p><b>(b) (3 points)</b> Use the three-dimensional compliance relation to find the lateral stress and the constrained longitudinal modulus <span class=\"fl-inline\">M_L</span>.</p><p><b>(c) (3 points)</b> Evaluate <span class=\"fl-inline\">M_L/Y</span> for <span class=\"fl-inline\">\\nu=0.30</span> and compare with <span class=\"fl-inline\">\\nu=0</span>.</p><p><b>(d) (3 points)</b> As <span class=\"fl-inline\">\\nu</span> approaches one half from below, why does sleeve flexibility become important?</p>",
    "section": "2"
   },
   {
