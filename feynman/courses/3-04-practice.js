@@ -9,7 +9,8 @@ Feynman.add('3-04', 'practice', {
     "<i>f(θ)-f(π-θ)</i>.",
     "<i>f(θ)+f(π-θ)</i>.",
     "<i>2f(θ)f(π-θ)</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('3-04', 'practice', {
     "<i>2a<sup>2</sup></i>.",
     "<i>4a<sup>2</sup>sin<sup>2</sup>δ</i>.",
     "<i>2a<sup>2</sup>(1+cosδ)</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,29 +33,32 @@ Feynman.add('3-04', 'practice', {
     "As distinguishable, because it has internal structure.",
     "Its statistics changes with temperature alone.",
     "As a boson, because six exchange minus signs multiply to plus one."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>What does the nonrelativistic exchange-twice argument establish by itself?</p>",
+   "prompt": "<p>In ordinary three-dimensional space, assume a particle exchange acts by a scalar phase. What does applying that exchange twice establish on its own?</p>",
    "choices": [
     "The full relativistic spin-statistics theorem.",
     "That integer spin dynamically attracts particles.",
     "Only the symmetric or antisymmetric exchange alternatives in ordinary three dimensions.",
     "That every exchange phase is allowed in ordinary space without a topological restriction."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>Bosons occupy orthogonal one-particle states <i>|a</i>⟩ and <i>|b</i>⟩. Which normalized ket is correct?</p>",
+   "prompt": "<p>Two identical bosons occupy orthonormal one-particle states <span class=\"fl-inline\">|a\\rangle</span> and <span class=\"fl-inline\">|b\\rangle</span>, one in each. With <span class=\"fl-inline\">|ab\\rangle=|a\\rangle|b\\rangle</span>, which normalized ket is correct?</p>",
    "choices": [
-    "<i>(|a</i>⟩<i>|b</i>⟩<i>-|b</i>⟩<i>|a</i>⟩<i>)/√(2)</i>.",
-    "<i>(|a</i>⟩<i>|b</i>⟩<i>+|b</i>⟩<i>|a</i>⟩<i>)/√(2)</i>.",
-    "<i>(|a</i>⟩<i>|b</i>⟩<i>+|b</i>⟩<i>|a</i>⟩<i>)/2</i>, using equal arithmetic weights.",
-    "<i>|a</i>⟩<i>|b</i>⟩."
-   ]
+    "<span class=\"fl-inline\">(|ab\\rangle-|ba\\rangle)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">(|ab\\rangle+|ba\\rangle)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">(|ab\\rangle+|ba\\rangle)/2</span>",
+    "<span class=\"fl-inline\">|ab\\rangle</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -278,13 +283,14 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>At <i>90<sup>°</sup></i>, the two spatial amplitudes are both <i>a</i>. What is the spinless-fermion probability?</p>",
+   "prompt": "<p>Two identical fermions in the same spin state scatter at <span class=\"fl-inline\">90^\\circ</span>. Both spatial assignments have amplitude <span class=\"fl-inline\">a</span>. What is the coincidence probability for indistinguishable alternatives?</p>",
    "choices": [
     "The one-path value <i>|a|<sup>2</sup></i>, because the exchange route is omitted.",
     "<i>2|a|<sup>2</sup></i>.",
     "Zero, because <i>a-a=0</i>.",
     "<i>4|a|<sup>2</sup></i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
@@ -295,7 +301,8 @@ Feynman.add('3-04', 'practice', {
     "It doubles because the unused marker contributes another independent probability route.",
     "It changes sign but keeps its magnitude.",
     "It becomes a global phase."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
@@ -306,7 +313,8 @@ Feynman.add('3-04', 'practice', {
     "Helium-3, whose atom contains an odd total number of constituent fermions.",
     "Both isotopes, because electrons are fermions.",
     "Neither isotope, because atoms are always bosons."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
@@ -317,18 +325,20 @@ Feynman.add('3-04', 'practice', {
     "Exchange no longer changes a quantum state.",
     "All particles become distinguishable on a plane because each path is assumed to label its particle.",
     "The Pauli principle forces phase zero."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>If ⟨ <i>a|b</i>⟩<i>=s</i>, which denominator normalizes the same symmetric numerator?</p>",
+   "prompt": "<p>For normalized states with <span class=\"fl-inline\">\\langle a|b\\rangle=s</span>, which denominator normalizes the symmetric sum <span class=\"fl-inline\">|a\\rangle|b\\rangle+|b\\rangle|a\\rangle</span> for arbitrary overlap?</p>",
    "choices": [
     "<i>√(2(1-|s|<sup>2</sup>))</i>, because exchange is assumed to subtract the overlap.",
     "<i>1+|s|</i>.",
     "<i>√(2(1+|s|<sup>2</sup>))</i>.",
     "<i>√(2)</i> for every overlap."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",

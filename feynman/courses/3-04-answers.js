@@ -2,27 +2,27 @@ Feynman.add('3-04', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>The direct and exchanged assignments lead to the same complete event and bosonic exchange supplies a plus sign, so amplitudes add before squaring.</p>",
+  "why": "<p>The detectors record an unordered pair. One assignment has amplitude <span class=\"fl-inline\">f(\\theta)</span> and exchanging the two outgoing particles gives <span class=\"fl-inline\">f(\\pi-\\theta)</span>. For identical spin-zero bosons the complete state is symmetric, so</p><span class=\"fl-display\">\\mathcal A_B=f(\\theta)+f(\\pi-\\theta).</span><p>The rate is proportional to <span class=\"fl-inline\">|\\mathcal A_B|^2</span>. Squaring the terms separately would discard their interference.</p>",
   "other": {
    "A": "<p>This is a probability sum for distinguishable alternatives, not an amplitude.</p>",
-   "B": "<p>The minus sign is the fermion exchange rule.</p>",
+   "B": "<p>A difference describes an antisymmetric spatial combination, as for two fermions with the same spin state.</p>",
    "D": "<p>Successive processes multiply; these are alternative assignments and must be added.</p>"
   }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Expanding the absolute square of two equal amplitudes gives two self terms and a positive exchange cross term.</p>",
+  "why": "<p>Remove the common phase so that the two amplitudes are <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">ae^{i\\delta}</span>. Their coherent sum gives the rate factor</p><span class=\"fl-display\">|a+ae^{i\\delta}|^2</span><span class=\"fl-display\">=a^2(1+e^{i\\delta})(1+e^{-i\\delta})</span><span class=\"fl-display\">=2a^2(1+\\cos\\delta).</span><p>The result ranges from <span class=\"fl-inline\">4a^2</span> at equal phase to zero at opposite phase. Exchange fixes the plus sign, while the relative phase determines enhancement or suppression.</p>",
   "other": {
    "A": "<p>This has the fermionic sign.</p>",
    "B": "<p>This discards exchange interference.</p>",
-   "C": "<p>The phase dependence and normalization do not follow from the amplitude sum.</p>"
+   "C": "<p>At equal phase the two amplitudes reinforce. A factor <span class=\"fl-inline\">\\sin^2\\delta</span> would incorrectly give zero there.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Exchanging the composites permutes each constituent pair. An even number of fermion signs gives an overall symmetric state.</p>",
+  "why": "<p>For two identical composites in the same internal state, each of the six corresponding fermion pairs contributes a minus sign under interchange. The total exchange sign is</p><span class=\"fl-display\">(-1)^6=+1.</span><p>The intact composites thus exchange as bosons. Resolving or exciting internal degrees of freedom can require a more detailed model.</p>",
   "other": {
    "A": "<p>The product, not the identity of one constituent, determines the composite sign.</p>",
    "B": "<p>Unresolved identical composites still require exchange symmetry.</p>",
@@ -32,7 +32,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>From applying the exchange twice one obtains an exchange eigenvalue of plus or minus one; linking that sign to spin requires deeper relativistic theory.</p>",
+  "why": "<p>Suppose interchange in ordinary three-dimensional space multiplies this state by a scalar phase <span class=\"fl-inline\">\\eta</span>. Two interchanges restore the original assignment, so</p><span class=\"fl-display\">\\eta^2=1,\\qquad \\eta=\\pm1.</span><p>These signs distinguish symmetric and antisymmetric states. This reasoning alone supplies no rule relating the chosen sign to spin.</p>",
   "other": {
    "A": "<p>The spin-statistics theorem needs relativity and locality.</p>",
    "B": "<p>Statistics constrains amplitudes and is not an attraction.</p>",
@@ -42,10 +42,10 @@ Feynman.add('3-04', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The two product kets are orthogonal, so their symmetric sum has norm squared two.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">|ab\\rangle=|a\\rangle|b\\rangle</span>. Orthogonality gives <span class=\"fl-inline\">\\langle ab|ba\\rangle=0</span>, so the unsigned sum of the two normalized products has squared norm <span class=\"fl-inline\">1+1=2</span>. The unit symmetric state is</p><span class=\"fl-display\">|\\psi\\rangle=\\frac{|ab\\rangle+|ba\\rangle}{\\sqrt2}.</span><p>Swapping the slots leaves it unchanged.</p>",
   "other": {
-   "A": "<p>The minus sign makes the state fermionic.</p>",
-   "C": "<p>Division by two leaves norm one half.</p>",
+   "A": "<p>The minus sign reverses the ket under a swap. The two complete boson states require a symmetric sum.</p>",
+   "C": "<p>Dividing by two gives squared norm <span class=\"fl-inline\">2/4=1/2</span>. The norm itself would be <span class=\"fl-inline\">1/\\sqrt2</span>.</p>",
    "D": "<p>A single labelled product is not exchange symmetric.</p>"
   }
  },
@@ -252,7 +252,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 12,
-  "why": "<p>For a spinless fermion the exchanged amplitude has a minus sign. Equal alternatives cancel exactly.</p>",
+  "why": "<p>A common spin state is symmetric, so the spatial amplitude for identical fermions is antisymmetric. At <span class=\"fl-inline\">90^\\circ</span> the exchanged angle is also <span class=\"fl-inline\">90^\\circ</span>. Thus</p><span class=\"fl-display\">P_F\\propto|a-a|^2=0.</span><p>This cancellation requires indistinguishable alternatives and equal complex amplitudes. A distinguishable spin record would change the comparison.</p>",
   "other": {
    "A": "<p>One-path probability ignores the second indistinguishable assignment.</p>",
    "B": "<p>That is the distinguishable-particle probability sum.</p>",
@@ -262,17 +262,17 @@ Feynman.add('3-04', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Tracing over orthogonal records multiplies the cross term by their zero overlap.</p>",
+  "why": "<p>Write the state for the event as <span class=\"fl-inline\">a|m_1\\rangle+b|m_2\\rangle</span> with normalized marker states. Its squared norm contains the interference contribution</p><span class=\"fl-display\">2\\operatorname{Re}[a^*b\\langle m_1|m_2\\rangle].</span><p>Orthogonal markers give zero overlap even if nobody reads the record. The remaining count is proportional to <span class=\"fl-inline\">|a|^2+|b|^2</span>.</p>",
   "other": {
    "B": "<p>Distinguishability removes rather than enhances interference.</p>",
-   "C": "<p>A sign reversal requires fermionic exchange, not merely a record.</p>",
+   "C": "<p>A negative relative phase could reverse a coherent cross term. Orthogonal markers instead multiply it by zero.</p>",
    "D": "<p>A physical record distinguishes alternatives; it is not a common phase.</p>"
   }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Counting two electrons plus the nuclear nucleons gives odd parity for helium-3 and even parity for helium-4.</p>",
+  "why": "<p>Count the nucleons and the two bound electrons of each neutral atom. Helium-3 gives <span class=\"fl-inline\">3+2=5</span> fermions and exchange sign <span class=\"fl-inline\">(-1)^5=-1</span>. Helium-4 gives <span class=\"fl-inline\">4+2=6</span> and sign <span class=\"fl-inline\">+1</span>. Thus two intact helium-3 atoms obey Fermi statistics.</p>",
   "other": {
    "A": "<p>Helium-4 is the even-fermion bosonic isotope.</p>",
    "C": "<p>All constituents must be counted and their signs multiply.</p>",
@@ -282,7 +282,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 13,
-  "why": "<p>In two dimensions, continuous exchange paths need not reduce to the permutation group alone.</p>",
+  "why": "<p>Two successive exchanges can restore the particle positions in a plane yet leave one trajectory winding around the other. That winding cannot be removed continuously without crossing the excluded coincidence. The path can therefore carry a phase beyond the ordinary three-dimensional signs.</p>",
   "other": {
    "B": "<p>Exchange remains physically meaningful.</p>",
    "C": "<p>Lower dimension does not label identical particles.</p>",
@@ -292,10 +292,10 @@ Feynman.add('3-04', 'answers', {
  "MCQ-30": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The cross overlaps contribute twice the modulus squared of the one-particle overlap.</p>",
+  "why": "<p>The two products have unit norm. Their cross overlap is <span class=\"fl-inline\">\\langle ab|ba\\rangle=\\langle a|b\\rangle\\langle b|a\\rangle=|s|^2</span>, so</p><span class=\"fl-display\">\\big\\||ab\\rangle+|ba\\rangle\\big\\|^2=2+2|s|^2.</span><p>Divide by the square root. For identical states the denominator becomes two, exactly canceling the doubled numerator.</p>",
   "other": {
    "A": "<p>The plus superposition produces a plus overlap term.</p>",
-   "B": "<p>Norms involve squared overlap and a square root.</p>",
+   "B": "<p>Already at <span class=\"fl-inline\">s=0</span> this gives one. The orthogonal products instead require a factor of <span class=\"fl-inline\">\\sqrt2</span>.</p>",
    "D": "<p>The orthogonal-state denominator is not universal.</p>"
   }
  },
