@@ -425,22 +425,22 @@ Feynman.add('2-31', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Two equal masses <i>m</i> lie at <i>x=± a</i>. Find the inertia tensor about the origin.</p><p><b>Plan.</b> Insert both coordinates in <i>I<sub>ij</sub>=Σ m(r<sup>2</sup>δ<sub>ij</sub>-r<sub>i</sub>r<sub>j</sub>)</i>.</p><p><b>Solution.</b> <i>I<sub>xx</sub>=0</i>, <i>I<sub>yy</sub>=I<sub>zz</sub>=2ma<sup>2</sup></i>, and all off-diagonal entries vanish. Rotation about the line of the masses has zero ideal point-mass inertia.</p><p><b>Interpretation.</b> Inertia measures squared perpendicular distance from an axis.</p><p><b>Verification.</b> The trace is <i>4ma<sup>2</sup>=2Σ mr<sup>2</sup></i>.</p><p><b>Extension.</b> Move both masses a small equal distance in <i>y</i> and compute the product of inertia.</p>",
+    "body": "<p><b>Problem.</b> Two point masses <span class=\"fl-inline\">m</span> lie at <span class=\"fl-inline\">(\\pm a,0,0)</span>. Find the inertia tensor about the origin. What happens to the product of inertia if both masses move to <span class=\"fl-inline\">y=b</span>?</p><p><b>Solution.</b> In <span class=\"fl-inline\">I_{ij}=\\sum m(r^2\\delta_{ij}-r_i r_j)</span> the <span class=\"fl-inline\">x</span> entry of each mass is zero. The other two each receive <span class=\"fl-inline\">ma^2</span> per mass.</p><span class=\"fl-display\">I=\\operatorname{diag}(0,2ma^2,2ma^2).</span><p>The trace <span class=\"fl-inline\">4ma^2</span> agrees with <span class=\"fl-inline\">2\\sum mr^2</span>. The zero moment is for rotation about the line of the two point masses.</p><p><b>Extension.</b> At <span class=\"fl-inline\">(\\pm a,b,0)</span> the tensor entry <span class=\"fl-inline\">I_{xy}=-m(ab-ab)=0</span> still cancels. The diagonal entries become <span class=\"fl-inline\">2mb^2</span>, <span class=\"fl-inline\">2ma^2</span> and <span class=\"fl-inline\">2m(a^2+b^2)</span> about the original axes.</p>",
     "heading": "Worked Example 5 - Inertia of two point masses",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A body has principal moments <i>I<sub>1</sub>≠ I<sub>2</sub></i> and angular velocity components <i>(ω,ω,0)</i>. Compare <b><i>L</i></b> and <b><i>ω</i></b>.</p><p><b>Plan.</b> Apply the diagonal inertia tensor component by component.</p><p><b>Solution.</b> <b><i>L</i></b> <i>=(I<sub>1</sub>ω,I<sub>2</sub>ω,0)</i>. Its component ratio is <i>I<sub>2</sub>/I<sub>1</sub></i>, not one, so it is not parallel to <b><i>ω</i></b>.</p><p><b>Interpretation.</b> Only a principal-axis rotation or a degenerate pair guarantees alignment.</p><p><b>Verification.</b> For <i>I<sub>1</sub>=I<sub>2</sub></i>, alignment is restored.</p><p><b>Extension.</b> Compute <i>K</i> and verify <i>K=</i> <b><i>L</i></b> <i>·</i> <b><i>ω</i></b> <i>/2</i>.</p>",
+    "body": "<p><b>Problem.</b> A rigid body has principal moments <span class=\"fl-inline\">I_1\\ne I_2</span> and angular velocity <span class=\"fl-inline\">(\\omega,\\omega,0)</span> with <span class=\"fl-inline\">\\omega\\ne0</span>. Find its angular momentum and kinetic energy.</p><p><b>Solution.</b> Multiply by the diagonal inertia tensor to obtain</p><span class=\"fl-display\">\\mathbf L=(I_1\\omega,I_2\\omega,0),\\qquad \\boldsymbol\\omega\\times\\mathbf L=(I_2-I_1)\\omega^2\\hat{\\mathbf z}.</span><p>The nonzero cross product rules out alignment. It vanishes if the two moments are equal.</p><p><b>Check.</b> The kinetic energy from the two rotations is</p><span class=\"fl-display\">K=\\tfrac12 I_1\\omega^2+\\tfrac12 I_2\\omega^2=\\tfrac12\\boldsymbol\\omega\\cdot\\mathbf L.</span>",
     "heading": "Worked Example 6 - Misalignment of angular momentum",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Reflect polar vectors <b><i>a</i></b> and <b><i>b</i></b> through the origin. Determine the transformed cross product.</p><p><b>Plan.</b> Transform both inputs before forming the product.</p><p><b>Solution.</b> <i>(-</i> <b><i>a</i></b> <i>)×(-</i> <b><i>b</i></b> <i>)=</i> <b><i>a</i></b> <i>×</i> <b><i>b</i></b>. Thus the cross product is unchanged by inversion and is an axial vector.</p><p><b>Interpretation.</b> Handedness distinguishes axial from polar transformation laws.</p><p><b>Verification.</b> The rule <b><i>c</i></b> <i>'=det(R)R</i> <b><i>c</i></b> with <i>R=-I</i> gives <b><i>c</i></b> <i>'=</i> <b><i>c</i></b>.</p><p><b>Extension.</b> Contrast this with reflection in a single mirror plane.</p>",
+    "body": "<p><b>Problem.</b> Invert both polar vectors <span class=\"fl-inline\">\\mathbf a</span> and <span class=\"fl-inline\">\\mathbf b</span> through the origin. How does their cross product transform? Compare with a single mirror.</p><p><b>Solution.</b> Each input changes sign. Bilinearity therefore gives</p><span class=\"fl-display\">(-\\mathbf a)\\times(-\\mathbf b)=\\mathbf a\\times\\mathbf b=\\mathbf c.</span><p>The result is axial. Under an orthogonal transformation <span class=\"fl-inline\">R</span> it obeys <span class=\"fl-inline\">\\mathbf c'=\\det(R)R\\mathbf c</span>. For inversion <span class=\"fl-inline\">R=-I</span> the two minus signs cancel.</p><p><b>Mirror check.</b> Reflection through the <span class=\"fl-inline\">xy</span> plane has <span class=\"fl-inline\">R=\\operatorname{diag}(1,1,-1)</span> and determinant <span class=\"fl-inline\">-1</span>. The axial vector becomes <span class=\"fl-inline\">(-c_x,-c_y,c_z)</span>, leaving its normal component unchanged.</p>",
     "heading": "Worked Example 7 - Parity of a cross product",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Given diagonal stress <i>σ<sub>xx</sub>=p</i>, <i>σ<sub>yy</sub>=2p</i>, <i>σ<sub>zz</sub>=0</i>, find traction on a plane with <b><i>n</i></b> <i>=(</i> <b><i>e</i></b><i><sub>x</sub>+</i> <b><i>e</i></b><i><sub>y</sub>)/√(2)</i>.</p><p><b>Plan.</b> Use <i>t<sub>i</sub>=σ<sub>ij</sub>n<sub>j</sub></i>, then split traction into normal and shear parts.</p><p><b>Solution.</b> <b><i>t</i></b> <i>=(p</i> <b><i>e</i></b><i><sub>x</sub>+2p</i> <b><i>e</i></b><i><sub>y</sub>)/√(2)</i>. The normal component is <b><i>t</i></b> <i>·</i> <b><i>n</i></b> <i>=3p/2</i>; the remaining vector is shear traction.</p><p><b>Interpretation.</b> Even diagonal stress can produce shear traction on a nonprincipal plane.</p><p><b>Verification.</b> On coordinate planes the traction is purely normal.</p><p><b>Extension.</b> Find the shear magnitude and the plane on which it is maximal.</p>",
+    "body": "<p><b>Problem.</b> With <span class=\"fl-inline\">\\sigma=\\operatorname{diag}(p,2p,0)</span> for <span class=\"fl-inline\">p&gt;0</span>, find the traction on a plane normal to <span class=\"fl-inline\">\\mathbf n=(\\hat{\\mathbf x}+\\hat{\\mathbf y})/\\sqrt2</span>. Is its shear maximal?</p><p><b>Solution.</b> Multiply by the unit normal and subtract the normal projection.</p><span class=\"fl-display\">\\mathbf t=\\frac p{\\sqrt2}(1,2,0),\\qquad t_n=\\mathbf n\\cdot\\mathbf t=\\frac{3p}{2}.</span><span class=\"fl-display\">\\mathbf t_{\\rm shear}=\\mathbf t-t_n\\mathbf n=\\frac{p}{2\\sqrt2}(-1,1,0).</span><p>The shear magnitude is <span class=\"fl-inline\">p/2</span>. For normals in the <span class=\"fl-inline\">xy</span> plane it varies as <span class=\"fl-inline\">p|\\sin\\theta\\cos\\theta|</span>, largest at <span class=\"fl-inline\">45^\\circ</span> to the principal axes.</p><p><b>Extension.</b> In three dimensions the extreme principal stresses are <span class=\"fl-inline\">2p</span> and zero. The maximum shear is half their difference, <span class=\"fl-inline\">p</span>, attained for <span class=\"fl-inline\">\\mathbf n=(\\hat{\\mathbf y}\\pm\\hat{\\mathbf z})/\\sqrt2</span>. Indeed <span class=\"fl-inline\">|\\mathbf t_{\\rm shear}|^2=|\\sigma\\mathbf n|^2-t_n^2\\le 2pt_n-t_n^2\\le p^2</span>.</p>",
     "heading": "Worked Example 8 - Traction on an inclined plane",
     "kind": "example"
    },
@@ -489,22 +489,22 @@ Feynman.add('2-31', 'lessons', [
     "answer": "<p><b>Answer.</b> No. For positive principal coefficients, the fixed-energy intercept is <span class=\"fl-inline\">\\sqrt{2u_0/\\alpha_i}</span>. A long intercept means that a larger field is needed for the same energy, identifying a smaller coefficient.</p>"
    },
    {
-    "body": "<p><b>Question.</b> When are <b><i>L</i></b> and <b><i>ω</i></b> parallel?</p>",
+    "body": "<p><b>Question.</b> When are angular momentum and angular velocity parallel?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> They are parallel when the rotation is along a principal inertia axis or lies in a degenerate eigenspace.</p>"
+    "answer": "<p><b>Answer.</b> For nonzero angular momentum, alignment means <span class=\"fl-inline\">I\\boldsymbol\\omega=\\lambda\\boldsymbol\\omega</span>. The rotation must be about a principal direction. Any direction within a degenerate principal subspace qualifies.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why is torque unchanged by spatial inversion?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Both position and force are polar and reverse; their cross product is axial and remains unchanged.</p>"
+    "answer": "<p><b>Answer.</b> Both polar vectors reverse under inversion. Torque is axial, so <span class=\"fl-inline\">\\boldsymbol\\tau'=(-\\mathbf r)\\times(-\\mathbf F)=\\mathbf r\\times\\mathbf F</span>. Reflection in a single plane instead reverses the two tangential components.</p>"
    },
    {
     "body": "<p><b>Question.</b> Does diagonal stress imply zero shear on every plane?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It implies zero shear only on principal planes. An oblique plane can have traction with both normal and tangential components.</p>"
+    "answer": "<p><b>Answer.</b> No. A diagonal tensor sends a principal normal into its own direction. On an oblique plane unequal principal stresses can tilt the traction away from the normal. Only a scalar multiple of the identity gives zero shear on every plane.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why are <i>S/c</i> and (cg) equal in a vacuum field?</p>",
