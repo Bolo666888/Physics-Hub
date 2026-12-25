@@ -147,24 +147,26 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>Why does the weak-field quantum spin-half result lack the classical factor <i>1/3</i>?</p>",
+   "prompt": "<p>When <span class=\"fl-inline\">\\mu</span> denotes the maximum moment projection, why does the weak-field spin-half magnetization lack the classical fixed-length angular average factor <span class=\"fl-inline\">1/3</span>?</p>",
    "choices": [
     "Quantum moments are three times larger by definition.",
     "The Boltzmann factor is absent.",
     "Magnetization is not averaged in quantum theory.",
     "It has two discrete field projections rather than a continuous angular distribution."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Curie's law predicts weak-field susceptibility proportional to</p>",
+   "prompt": "<p>At fixed moment density in a weak field, how does Curie's law for noninteracting paramagnetic moments depend on absolute temperature?</p>",
    "choices": [
     "<i>1/T</i>.",
     "<i>T</i>.",
     "<i>T<sup>2</sup></i>.",
     "A temperature-independent constant in every paramagnet."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
@@ -175,18 +177,20 @@ Feynman.add('2-35', 'practice', {
     "It occurs only at <i>B=0</i>.",
     "It is caused by a continuous classical smear.",
     "It occurs when nearly all moments occupy the field-favored projection."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>In SI, the common constitutive definitions are</p>",
+   "prompt": "<p>Which pair of SI relations applies to an isotropic sample in the linear magnetic regime?</p>",
    "choices": [
     "<b><i>B</i></b> <i>=</i> <b><i>H</i></b> <i>/μ<sub>0</sub></i> always.",
     "<b><i>B</i></b> <i>=μ<sub>0</sub>(</i> <b><i>H</i></b> <i>+</i> <b><i>M</i></b> <i>)</i> and <b><i>M</i></b> <i>=χ<sub>m</sub></i> <b><i>H</i></b>.",
     "<b><i>M</i></b> <i>=μ<sub>0</sub></i> <b><i>B</i></b>.",
     "<b><i>H</i></b> <i>=</i> <b><i>B</i></b> <i>+μ<sub>0</sub></i> <b><i>M</i></b>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
@@ -197,18 +201,20 @@ Feynman.add('2-35', 'practice', {
     "Isolate before removing entropy to the bath.",
     "Drive continuous NMR saturation only.",
     "Magnetize while thermally connected so released heat can leave."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>In the ideal noninteracting regime, reversible demagnetization approximately preserves</p>",
+   "prompt": "<p>In reversible adiabatic demagnetization of independent moments with negligible other heat capacities and internal fields, which ratio stays approximately constant?</p>",
    "choices": [
     "<i>B/T</i>.",
     "<i>BT</i>.",
     "<i>B+T</i>.",
     "The temperature alone."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
@@ -219,7 +225,8 @@ Feynman.add('2-35', 'practice', {
     "Internal interactions and residual local fields become important.",
     "Magnetic moments become electric charges.",
     "Entropy must become negative."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
@@ -230,18 +237,20 @@ Feynman.add('2-35', 'practice', {
     "Nuclear moments are thousands of times larger.",
     "Nuclear moments have much smaller energy scales and become orderable only after precooling.",
     "The nuclear stage is isothermal by definition."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>The NMR resonance frequency for a fixed nucleus is proportional to</p>",
+   "prompt": "<p>In the simple Zeeman model, which quantity is proportional to the magnetic resonance frequency of a fixed nonzero-spin nucleus with a magnetic moment?</p>",
    "choices": [
     "The static magnetic field magnitude.",
     "The square of field in the weak regime.",
     "Sample volume only.",
     "The field gradient only."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
@@ -252,7 +261,8 @@ Feynman.add('2-35', 'practice', {
     "A permanent increase in nuclear charge.",
     "A change in radiofrequency power absorption near resonance.",
     "Zero response whenever nuclei have spin."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
@@ -263,7 +273,8 @@ Feynman.add('2-35', 'practice', {
     "A narrower homogeneous resonance line.",
     "A resonance frequency independent of field.",
     "A necessarily larger static gradient."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
@@ -274,18 +285,20 @@ Feynman.add('2-35', 'practice', {
     "Two equal NMR lines always.",
     "An infinite gyromagnetic ratio.",
     "A Stern-Gerlach triplet."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>Which conversion is correct?</p>",
+   "prompt": "<p>Which relation converts ordinary frequency <span class=\"fl-inline\">f</span> in cycles per second to angular frequency <span class=\"fl-inline\">\\omega</span> in radians per second?</p>",
    "choices": [
     "<i>ω=f/(2π)</i>.",
     "<i>ω=2π f</i>.",
     "<i>ω=2f</i>.",
     "<i>ω=f<sup>2</sup></i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>For general <i>j</i>, what mathematical object replaces the two-state tanh?</p>",
+   "prompt": "<p>For independent magnetic moments with general angular-momentum quantum number <span class=\"fl-inline\">j</span> and a linear Zeeman ladder, what function gives their equilibrium normalized magnetization?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A Langevin function from a continuous distribution for every finite <span class=\"fl-inline\">j</span>.",
+    "A single exponential with no saturation limit.",
     "A Brillouin function describes the allowed projection ladder.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A hyperbolic sine without a partition-function denominator."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What would interactions often change in Curie-Weiss behavior?</p>",
+   "prompt": "<p>In a simple Curie–Weiss description, how do interactions modify the temperature denominator of the paramagnetic law <span class=\"fl-inline\">\\chi=C/T</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The denominator becomes <span class=\"fl-inline\">T^2</span> for every material.",
     "The denominator becomes <i>T-Θ</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The denominator becomes <span class=\"fl-inline\">1/T</span> at all temperatures.",
+    "The temperature dependence disappears whenever moments interact."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>How can saturation be reached more easily?</p>",
+   "prompt": "<p>In the independent-moment model, which change brings a sample closer to positive paramagnetic saturation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Lower <span class=\"fl-inline\">B</span> or raise <span class=\"fl-inline\">T</span> at fixed value of the other variable.",
+    "Increase <span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">T</span> by exactly the same factor.",
+    "Reduce the sample volume and the number of moments by the same fraction at fixed <span class=\"fl-inline\">B,T</span>.",
     "Increase <i>B/T</i> by stronger field or lower temperature."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Why must a quoted susceptibility include a convention?</p>",
+   "prompt": "<p>Why should a quoted value of the magnetic susceptibility state whether the response is measured relative to <span class=\"fl-inline\">B</span> or to <span class=\"fl-inline\">H</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "<span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">H</span> both have units of tesla but must have opposite signs.",
+    "The convention determines whether the sample contains electrons.",
     "Some treatments use <i>M/B</i> while SI commonly uses <i>M/H</i>, so numerical units and factors differ.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">M/B</span> is always numerically identical to <span class=\"fl-inline\">M/H</span> in SI."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What follows after thermal isolation?</p>",
+   "prompt": "<p>After magnetizing a paramagnetic salt in contact with a bath, isolate it thermally. What next step cools a lattice of nonzero heat capacity while preserving internal equilibrium?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "Reduce the field quasi-statically so magnetic entropy grows at the expense of lattice energy."
-   ]
+    "Increase the field rapidly while keeping the lattice thermally isolated from the spins.",
+    "Hold the field fixed and wait for a spontaneous decrease of the total energy.",
+    "Reconnect the bath throughout the field reduction so the sample is constrained to its original temperature.",
+    "Reduce the field quasistatically, allowing the spin system to take up entropy as the lattice cools."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>If <i>B</i> is reduced to one quarter, what happens ideally to <i>T</i>?</p>",
+   "prompt": "<p>In an ideal spin-dominated reversible demagnetization, the field is reduced to one quarter of its initial positive value. How does the temperature change?</p>",
    "choices": [
     "The temperature falls to one quarter.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The temperature rises fourfold.",
+    "The temperature falls to one half.",
+    "The temperature remains at its original value because no heat enters."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What practical effect does a heat leak have?</p>",
+   "prompt": "<p>During an otherwise identical adiabatic demagnetization sweep to the same final field, what does a small positive heat leak usually do to the measured final temperature?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It lowers the temperature below the reversible ideal value.",
     "It raises the final temperature above the ideal estimate.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It leaves the final temperature fixed because the field endpoints are unchanged.",
+    "It exactly cancels the internal dipolar field."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What is required before a nuclear stage is effective?</p>",
+   "prompt": "<p>What preparation makes a nuclear-demagnetization stage effective for a given available magnetizing field?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Heat the sample until nuclear populations become exactly equal.",
     "The sample must first be precooled enough that nuclear Zeeman populations can be appreciably biased.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Remove the applied field before any magnetic ordering is established.",
+    "Prevent all thermal contact between nuclei and the rest of the sample during preparation."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>If field is swept at fixed drive frequency, when does resonance occur?</p>",
+   "prompt": "<p>In a field sweep at fixed drive angular frequency <span class=\"fl-inline\">\\omega</span>, when does a nucleus with angular gyromagnetic ratio <span class=\"fl-inline\">\\gamma_n</span> reach resonance?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "When <span class=\"fl-inline\">|\\gamma_n|B_0</span> equals the ordinary frequency in hertz with no conversion.",
+    "Only at zero bias field for any nonzero drive frequency.",
     "When the swept field makes <i>|γ<sub>n</sub>|B<sub>0</sub></i> equal the drive angular frequency.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "When the field gradient equals the drive frequency regardless of field magnitude."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Why can field modulation help?</p>",
+   "prompt": "<p>Why can small periodic modulation of the bias field make weak continuous-wave magnetic resonance easier to detect?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "It repeatedly sweeps through resonance and moves the weak signal to a detectable modulation frequency."
-   ]
+    "It forces all nuclei to acquire the same gyromagnetic ratio.",
+    "It makes the static field perfectly homogeneous throughout the sample.",
+    "It permanently increases the magnetic moment of each nucleus.",
+    "It shifts the field-dependent absorption signal to the known modulation frequency for sensitive detection."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What can static field inhomogeneity do?</p>",
+   "prompt": "<p>How can a static variation of the magnetic field across an NMR sample affect the measured resonance even when the intrinsic <span class=\"fl-inline\">T_2</span> is long?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It narrows every measured line below its homogeneous width.",
+    "It changes only the nuclear mass and leaves precession unchanged.",
     "It broadens the observed line even if intrinsic <i>T<sub>2</sub></i> is long.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It forces the intrinsic transverse coherence time to be infinite."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Can the material still show NMR from other nuclei?</p>",
+   "prompt": "<p>If one isotope in a sample has zero nuclear spin, can the sample still give an ordinary magnetic dipole NMR signal?</p>",
    "choices": [
     "Yes, other isotopes or elements with nonzero spin may resonate.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No. Any spin-zero isotope removes the magnetic moment of every other nucleus.",
+    "No. All isotopes of an element must have identical nuclear spin.",
+    "Yes, because a static magnetic field always creates a spin multiplet for the spin-zero nucleus itself."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>A line at <i>10 MHz</i> has what angular frequency?</p>",
+   "prompt": "<p>A resonance is measured at <span class=\"fl-inline\">10\\,\\mathrm{MHz}</span>. What is its angular frequency?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "Its angular frequency is <i>2π×10<sup>7</sup> s<sup>−1</sup></i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">10^7/(2\\pi)\\,\\mathrm{rad/s}</span>.",
+    "<span class=\"fl-inline\">2\\pi\\times10^7\\,\\mathrm{rad/s}</span>.",
+    "<span class=\"fl-inline\">10^7\\,\\mathrm{rad/s}</span>.",
+    "<span class=\"fl-inline\">2\\pi\\times10^6\\,\\mathrm{rad/s}</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",

@@ -62,67 +62,67 @@ Feynman.add('2-35', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 9,
-  "why": "<p>State counting changes the orientational average.</p>"
+  "why": "<p>At zero field a classical moment of fixed length <span class=\"fl-inline\">\\mu</span> has <span class=\"fl-inline\">\\langle\\mu_z^2\\rangle=\\mu^2/3</span> by isotropy. Two fixed quantum projections <span class=\"fl-inline\">\\pm\\mu</span> instead give <span class=\"fl-inline\">\\langle\\mu_z^2\\rangle=\\mu^2</span>. This variance multiplies <span class=\"fl-inline\">B/(k_BT)</span> in the weak-field mean per particle. The comparison uses the same maximum projection in both models.</p>"
  },
  "MCQ-14": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Thermal disorder competes with a fixed Zeeman bias.</p>"
+  "why": "<p>In weak fields <span class=\"fl-inline\">\\tanh x\\simeq x</span> for independent two-state moments, with <span class=\"fl-inline\">x=\\mu B/(k_BT)</span>. Then <span class=\"fl-inline\">M\\simeq N\\mu^2B/(k_BT)</span>. For weak magnetization <span class=\"fl-inline\">B\\simeq\\mu_0H</span>, so the SI susceptibility varies as <span class=\"fl-inline\">1/T</span>.</p>"
  },
  "MCQ-15": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Finite moment density places an upper bound on magnetization.</p>"
+  "why": "<p>At large positive <span class=\"fl-inline\">\\mu B/(k_BT)</span>, the Boltzmann weight of the lower-energy projection dominates. The average moment approaches the largest available field-directed component. Since there are finitely many moments per volume, their sum approaches a finite saturation magnetization.</p>"
  },
  "MCQ-16": {
   "answer": "B",
   "page": 10,
-  "why": "<p>These relations keep <i>H</i> and <i>M</i> in amperes per meter and <i>B</i> in tesla.</p>"
+  "why": "<p>In SI the definition <span class=\"fl-inline\">\\mathbf H=\\mathbf B/\\mu_0-\\mathbf M</span> gives <span class=\"fl-inline\">\\mathbf B=\\mu_0(\\mathbf H+\\mathbf M)</span>. For a linear isotropic response the dimensionless susceptibility is <span class=\"fl-inline\">\\chi_m=M/H</span>. The definition of <span class=\"fl-inline\">\\mathbf H</span> still applies outside that linear regime.</p>"
  },
  "MCQ-17": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Isothermal magnetization prepares a low magnetic entropy state.</p>"
+  "why": "<p>Raising the field while connected to a cold reservoir favors lower Zeeman states and reduces the spin entropy. The bath takes the released heat. This prepares the ordered state needed before thermal isolation and field reduction.</p>"
  },
  "MCQ-18": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Spin probabilities and entropy depend on the energy-to-thermal ratio.</p>"
+  "why": "<p>For independent moments with negligible lattice heat capacity the entropy is determined by the population ratios, which depend on <span class=\"fl-inline\">B/T</span>. A reversible isolated change keeps these ratios fixed, so lowering the level spacings lowers <span class=\"fl-inline\">T</span> in the same proportion.</p>"
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The effective splitting does not vanish with the external field alone.</p>"
+  "why": "<p>At small applied fields, interactions among the moments and internal magnetic fields can be as important as the external Zeeman scale. The entropy then depends on more than the applied <span class=\"fl-inline\">B/T</span>. Extrapolating the ideal law straight to zero temperature is unjustified.</p>"
  },
  "MCQ-20": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The smaller moment shifts the useful entropy reservoir to lower temperatures.</p>"
+  "why": "<p>Nuclear moments usually have much smaller Zeeman and mutual dipolar energy scales than electronic moments. They can remain useful at temperatures where the electronic stage is limited by interactions. Their weak splitting also makes preparation at sufficiently low initial temperature essential.</p>"
  },
  "MCQ-21": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Linear Zeeman splitting gives <i>ω<sub>0</sub>=|γ<sub>n</sub>|B<sub>0</sub></i>.</p>"
+  "why": "<p>For a fixed nuclear species in the simple Zeeman regime, adjacent energies differ by <span class=\"fl-inline\">\\hbar|\\gamma_n|B_0</span>. Equating this gap to the drive energy <span class=\"fl-inline\">\\hbar\\omega</span> gives <span class=\"fl-inline\">\\omega_0=|\\gamma_n|B_0</span>. The sign of the gyro ratio sets precession sense.</p>"
  },
  "MCQ-22": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Transitions change the loading of the radiofrequency circuit.</p>"
+  "why": "<p>A weak transverse radiofrequency field can transfer energy to the spin system near the transition frequency. With relaxation maintaining a population imbalance, this absorption changes the electrical load on the drive or pickup circuit as the field sweeps through resonance.</p>"
  },
  "MCQ-23": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Frequency width and phase-memory time are reciprocal scales.</p>"
+  "why": "<p>Exponential decay of transverse coherence as <span class=\"fl-inline\">e^{-t/T_2}</span> produces a Lorentzian absorption line. Its angular half-width at half maximum is <span class=\"fl-inline\">1/T_2</span>. A longer coherent signal therefore corresponds to a narrower homogeneous line in the weak-drive limit.</p>"
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Zero spin gives no permanent nuclear magnetic dipole in this model.</p>"
+  "why": "<p>A spin-zero nucleus has only <span class=\"fl-inline\">m=0</span> in its ground-state spin multiplet. There is no magnetic dipole proportional to spin and no adjacent Zeeman projections to connect. It cannot supply an ordinary nuclear magnetic dipole resonance in that state.</p>"
  },
  "MCQ-25": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Angular frequency counts radians while ordinary frequency counts cycles.</p>"
+  "why": "<p>Ordinary frequency <span class=\"fl-inline\">f</span> counts cycles per second. Each cycle spans <span class=\"fl-inline\">2\\pi</span> radians, so the phase rate is <span class=\"fl-inline\">\\omega=2\\pi f</span>. The equivalent resonance statements <span class=\"fl-inline\">hf=\\Delta E</span> and <span class=\"fl-inline\">\\hbar\\omega=\\Delta E</span> use the same conversion.</p>"
  },
  "MCQ-26": {
   "answer": "B",
@@ -187,67 +187,67 @@ Feynman.add('2-35', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 23,
-  "why": "<p>State counting changes the orientational average. In the changed situation, A Brillouin function describes the allowed projection ladder.</p>"
+  "why": "<p>The partition sum now contains <span class=\"fl-inline\">2j+1</span> projection weights. Taking its logarithmic field derivative and normalizing by the saturation moment gives the Brillouin function <span class=\"fl-inline\">B_j</span>. For <span class=\"fl-inline\">j=1/2</span> this reduces to the hyperbolic tangent with the usual saturation-moment argument.</p>"
  },
  "MCQ-39": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Thermal disorder competes with a fixed Zeeman bias. In the changed situation, The denominator becomes <i>T-Θ</i>.</p>"
+  "why": "<p>A mean field proportional to the magnetization gives <span class=\"fl-inline\">M=(C/T)(H+\\lambda M)</span>. Solving for <span class=\"fl-inline\">M/H</span> produces <span class=\"fl-inline\">C/(T-C\\lambda)</span>. The scale <span class=\"fl-inline\">\\Theta=C\\lambda</span> encodes the interaction within this approximation, valid in the paramagnetic regime.</p>"
  },
  "MCQ-40": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Finite moment density places an upper bound on magnetization. In the changed situation, Increase <i>B/T</i> by stronger field or lower temperature.</p>"
+  "why": "<p>The relative population bias depends on the Zeeman energy compared with thermal energy. Increasing <span class=\"fl-inline\">B/T</span> reduces the probability of occupying unfavorable states. Scaling both <span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">T</span> by the same factor leaves the ideal distribution unchanged.</p>"
  },
  "MCQ-41": {
   "answer": "C",
   "page": 25,
-  "why": "<p>These relations keep <i>H</i> and <i>M</i> in amperes per meter and <i>B</i> in tesla. In the changed situation, Some treatments use <i>M/B</i> while SI commonly uses <i>M/H</i>, so numerical units and factors differ.</p>"
+  "why": "<p>For a uniform linear sample <span class=\"fl-inline\">B=\\mu_0(1+\\chi_m)H</span>. It follows that <span class=\"fl-inline\">M/B=\\chi_m/[\\mu_0(1+\\chi_m)]</span>. The two ratios have different dimensions in SI. Even the weak-response approximation retains the factor of <span class=\"fl-inline\">\\mu_0</span>.</p>"
  },
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Isothermal magnetization prepares a low magnetic entropy state. In the changed situation, Reduce the field quasi-statically so magnetic entropy grows at the expense of lattice energy.</p>"
+  "why": "<p>Lower the field slowly enough to keep spins and lattice at a common temperature. The lattice loses entropy as it cools and the spins gain it. Total entropy stays fixed in the reversible limit. Only when the lattice contribution is negligible can spin entropy itself be treated as constant.</p>"
  },
  "MCQ-43": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Spin probabilities and entropy depend on the energy-to-thermal ratio. In the changed situation, The temperature falls to one quarter.</p>"
+  "why": "<p>The relation <span class=\"fl-inline\">B_i/T_i=B_f/T_f</span> gives <span class=\"fl-inline\">T_f=T_i B_f/B_i</span>. With a field ratio of <span class=\"fl-inline\">1/4</span>, the temperature ratio is also <span class=\"fl-inline\">1/4</span>. Finite lattice heat capacity would generally reduce the amount of cooling.</p>"
  },
  "MCQ-44": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The effective splitting does not vanish with the external field alone. In the changed situation, It raises the final temperature above the ideal estimate.</p>"
+  "why": "<p>Energy entering from warmer surroundings increases the sample entropy relative to the ideal isolated process. With positive heat capacity at the final field this gives a higher final temperature. Slower sweeps can also allow more time for heat to leak in.</p>"
  },
  "MCQ-45": {
   "answer": "B",
   "page": 27,
-  "why": "<p>The smaller moment shifts the useful entropy reservoir to lower temperatures. In the changed situation, The sample must first be precooled enough that nuclear Zeeman populations can be appreciably biased.</p>"
+  "why": "<p>At high temperature the ratio <span class=\"fl-inline\">\\mu_NB/(k_BT)</span> is small. A field then produces little change in nuclear populations or spin entropy. Precooling the sample, followed by magnetization with heat removal, creates a useful population bias for the isolated sweep.</p>"
  },
  "MCQ-46": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Linear Zeeman splitting gives <i>ω<sub>0</sub>=|γ<sub>n</sub>|B<sub>0</sub></i>. In the changed situation, When the swept field makes <i>|γ<sub>n</sub>|B<sub>0</sub></i> equal the drive angular frequency.</p>"
+  "why": "<p>The drive must match the precession rate in magnitude. Therefore <span class=\"fl-inline\">B_{\\rm res}=\\omega/|\\gamma_n|</span>. If a drive frequency in hertz is supplied, insert <span class=\"fl-inline\">\\omega=2\\pi f</span> before dividing by an angular gyro ratio.</p>"
  },
  "MCQ-47": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Transitions change the loading of the radiofrequency circuit. In the changed situation, It repeatedly sweeps through resonance and moves the weak signal to a detectable modulation frequency.</p>"
+  "why": "<p>Close to resonance, a small field variation changes the absorbed power in synchrony with the modulation. Phase-sensitive detection picks out that frequency and reduces unrelated background. In the small-modulation limit the first harmonic follows the slope of the absorption curve.</p>"
  },
  "MCQ-48": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Frequency width and phase-memory time are reciprocal scales. In the changed situation, It broadens the observed line even if intrinsic <i>T<sub>2</sub></i> is long.</p>"
+  "why": "<p>Each region precesses at its local <span class=\"fl-inline\">\\omega_0=|\\gamma_n|B_0</span>. A distribution of fields therefore produces a distribution of resonance frequencies. Their superposition broadens the line and can shorten the apparent free-induction time <span class=\"fl-inline\">T_2^*</span>.</p>"
  },
  "MCQ-49": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Zero spin gives no permanent nuclear magnetic dipole in this model. In the changed situation, Yes, other isotopes or elements with nonzero spin may resonate.</p>"
+  "why": "<p>Each nuclear species has its own spin and magnetic coupling. A different isotope or element with nonzero magnetic moment can have a Zeeman transition. Its abundance, population imbalance and resonance frequency determine whether its signal is observed.</p>"
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Angular frequency counts radians while ordinary frequency counts cycles. In the changed situation, Its angular frequency is <i>2π×10<sup>7</sup> s<sup>−1</sup></i>.</p>"
+  "why": "<p>Convert the prefix first. Ten megahertz is <span class=\"fl-inline\">10^7</span> cycles per second. Multiplying by <span class=\"fl-inline\">2\\pi</span> radians per cycle gives approximately <span class=\"fl-inline\">6.28\\times10^7\\,\\mathrm{rad/s}</span>.</p>"
  },
  "FRQ-01": {
   "page": 31,
