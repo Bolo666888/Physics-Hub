@@ -604,61 +604,71 @@ Feynman.add('2-09', 'practice', {
    "id": "FRQ-01",
    "page": 17,
    "title": "Fair-weather field, potential, and sign",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What does an upward increase of atmospheric potential say about the electric field and Earth's surface charge?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What does an upward increase of atmospheric potential say about the electric field and Earth's surface charge?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 17,
    "title": "Why a grounded person does not span the undisturbed air voltage",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does an upright person not simply acquire the undisturbed potential difference between head and feet?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does an upright person not simply acquire the undisturbed potential difference between head and feet?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 18,
    "title": "Measuring a field that the instrument perturbs",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can atmospheric potential gradient be measured without mistaking induced charge for the ambient field?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can atmospheric potential gradient be measured without mistaking induced charge for the ambient field?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 18,
    "title": "Vertical profile and ionospheric potential",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does the field weaken with altitude while potential continues to rise?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does the field weaken with altitude while potential continues to rise?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
    "page": 18,
    "title": "Atmospheric Ohm's law",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can poorly conducting air carry a persistent current?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can poorly conducting air carry a persistent current?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 18,
    "title": "Ion production and cosmic-ray evidence",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What observation showed that ground radioactivity could not be the only source of atmospheric ions?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What observation showed that ground radioactivity could not be the only source of atmospheric ions?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 19,
    "title": "Small ions, aerosol attachment, and mobility",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why can dirty air have lower electrical conductivity even when it contains many charged particles?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why can dirty air have lower electrical conductivity even when it contains many charged particles?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 19,
    "title": "Altitude, mean free path, and conductivity",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does atmospheric conductivity generally rise strongly with altitude?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does atmospheric conductivity generally rise strongly with altitude?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-09",
    "page": 19,
    "title": "From tiny current density to global power",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can a minuscule current per square meter add to a large global current?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can a minuscule current per square meter add to a large global current?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-10",
    "page": 19,
    "title": "The global electric circuit",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What closes the fair-weather current loop?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What closes the fair-weather current loop?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
