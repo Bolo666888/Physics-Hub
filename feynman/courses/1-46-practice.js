@@ -730,13 +730,15 @@ Feynman.add('1-46', 'practice', {
    "id": "FRQ-19",
    "page": 18,
    "title": "Heat leak and efficiency",
-   "prompt": "<p><b>(a) (3 points)</b> An ideal step engine absorbs <i>Q<sub>1,s</sub>=5.0 pJ</i>, rejects <i>3.5 pJ</i>, and does <i>1.5 pJ</i> of work. Find event efficiency.</p><p><b>(b) (3 points)</b> A parasitic <i>2.0 pJ</i> heat leak accompanies each net event. Find overall efficiency.</p><p><b>(c) (3 points)</b> Compare both with an appropriate Carnot ceiling if the temperatures are <i>500 K</i> and <i>350 K</i>.</p><p><b>(d) (3 points)</b> Explain why minimizing leaks does not guarantee finite power near reversibility.</p>"
+   "prompt": "<p>A tightly coupled engine has limiting transfers of <span class=\"fl-inline\">5.0\\,\\mathrm{pJ}</span> from the hot bath, <span class=\"fl-inline\">3.5\\,\\mathrm{pJ}</span> to the cold bath and <span class=\"fl-inline\">1.5\\,\\mathrm{pJ}</span> to the load per net forward step. Take <span class=\"fl-inline\">T_1=500\\,\\mathrm K</span> and <span class=\"fl-inline\">T_2=350\\,\\mathrm K</span>.</p><p><b>(a) (3 points)</b> Check energy conservation and calculate the ideal step efficiency.</p><p><b>(b) (3 points)</b> For comparison, add a parasitic transfer of <span class=\"fl-inline\">2.0\\,\\mathrm{pJ}</span> from hot to cold per net step. Find the overall efficiency.</p><p><b>(c) (3 points)</b> Compare both ratios with the Carnot ceiling and check the entropy effect of the leak.</p><p><b>(d) (3 points)</b> Explain why reducing leaks cannot ensure finite power at reversible stall.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Chapter synthesis",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the failure of the one-temperature ratchet in microscopic terms.</p><p><b>(b) (3 points)</b> Explain how two temperatures yield Carnot's reversible bound.</p><p><b>(c) (3 points)</b> Reconcile time-reversible mechanics with entropy increase.</p><p><b>(d) (3 points)</b> Give a five-ledger audit for any claimed molecular motor or demon.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain microscopically why an unloaded one-temperature ratchet has no steady drift.</p><p><b>(b) (3 points)</b> Obtain the reversible bound for the ideal two-temperature model.</p><p><b>(c) (3 points)</b> Reconcile reversible mechanics with macroscopic entropy increase.</p><p><b>(d) (3 points)</b> Specify five checks on a claimed molecular motor or sorting device, including what must be restored in a cycle.</p>",
+   "section": "5"
   }
  ],
  "reference": "<p>Use absolute temperature in kelvin.</p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p>"
