@@ -417,18 +417,20 @@ Feynman.add('2-26', 'practice', {
     "Only the electric magnitude.",
     "Nothing if tensor notation was used.",
     "Only whether gamma appears."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>What is the exact relativistic three-force law?</p>",
+   "prompt": "<p>Which equation gives the exact relativistic electromagnetic three-force law in the lab for a particle with fixed rest mass?</p>",
    "choices": [
-    "<i>d</i> <b><i>u</i></b> <i>/dτ=0</i> for every field",
-    "<i>m d</i> <b><i>u</i></b> <i>/dt=q</i> <b><i>E</i></b> at all speeds",
-    "<i>d(mc<sup>2</sup>)/dt=qB</i>",
-    "<i>d(γ<sub>u</sub>m</i> <b><i>u</i></b> <i>)/dt=q(</i> <b><i>E</i></b> <i>+</i> <b><i>u</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>"
-   ]
+    "<span class=\"fl-inline\">d\\mathbf u/d\\tau=\\mathbf0</span> for every field",
+    "<span class=\"fl-inline\">m\\,d\\mathbf u/dt=q\\mathbf E</span> at every speed",
+    "<span class=\"fl-inline\">d(mc^2)/dt=qB</span>",
+    "<span class=\"fl-inline\">\\dfrac{d(\\gamma_u m\\mathbf u)}{dt}=q(\\mathbf E+\\mathbf u\\times\\mathbf B)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
@@ -437,64 +439,70 @@ Feynman.add('2-26', 'practice', {
    "choices": [
     "The relative speed of any two observers.",
     "The speed of light.",
-    "The test particle velocity <b><i>u</i></b> in the field frame.",
-    "Always the source velocity <b><i>v</i></b>."
-   ]
+    "The test particle's velocity <span class=\"fl-inline\">\\mathbf u</span> in the frame where the fields are given.",
+    "Always the source velocity <span class=\"fl-inline\">\\mathbf v</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p>What is electromagnetic power delivered to a particle?</p>",
+   "prompt": "<p>Which formula gives the mechanical power delivered to a point charge by an electromagnetic field?</p>",
    "choices": [
-    "<i>dE/dt=q</i> <b><i>E</i></b> <i>·</i> <b><i>u</i></b>",
-    "<i>q</i> <b><i>B</i></b> <i>·</i> <b><i>u</i></b>",
-    "<i>qEc</i> in every case",
-    "<i>q|</i> <b><i>E</i></b> <i>×</i> <b><i>u</i></b> <i>|</i>"
-   ]
+    "<span class=\"fl-inline\">d\\mathcal E/dt=q\\mathbf E\\cdot\\mathbf u</span>",
+    "<span class=\"fl-inline\">q\\mathbf B\\cdot\\mathbf u</span>",
+    "<span class=\"fl-inline\">qEc</span> in every case",
+    "<span class=\"fl-inline\">q|\\mathbf E\\times\\mathbf u|</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 13,
-   "prompt": "<p>Why is <i>dP<sup>μ</sup>/dt</i> not a four-vector?</p>",
+   "prompt": "<p>Why does <span class=\"fl-inline\">dP^\\mu/dt</span> generally fail to transform as a four-vector?</p>",
    "choices": [
     "Four-momentum is not a four-vector.",
     "The numerator has too many units.",
     "Differentiation is forbidden in relativity.",
     "Coordinate time is frame dependent."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>How are proper and coordinate time related?</p>",
+   "prompt": "<p>How are the proper time of a massive particle and the lab time related at particle speed <span class=\"fl-inline\">u</span>?</p>",
    "choices": [
-    "<i>dτ=dt/γ<sub>u</sub></i>",
-    "<i>dτ=γ<sub>u</sub> dt</i>",
-    "<i>dτ=dt+γ<sub>u</sub></i>",
-    "<i>dτ=0</i> for massive particles"
-   ]
+    "<span class=\"fl-inline\">d\\tau=dt/\\gamma_u</span>",
+    "<span class=\"fl-inline\">d\\tau=\\gamma_u dt</span>",
+    "<span class=\"fl-inline\">d\\tau=dt+\\gamma_u</span>",
+    "<span class=\"fl-inline\">d\\tau=0</span> for massive particles"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>Which is the four-force?</p>",
+   "prompt": "<p>Which expression defines the four-force on a massive particle moving along its worldline?</p>",
    "choices": [
-    "<i>K<sup>μ</sup>=dP<sup>μ</sup>/dx</i>",
-    "<i>K<sup>μ</sup>=dP<sup>μ</sup>/dτ</i>",
-    "<i>K<sup>μ</sup>=P<sup>μ</sup>τ</i>",
-    "<i>K<sup>μ</sup>=d</i> <b><i>p</i></b> <i>/dt</i>"
-   ]
+    "<span class=\"fl-inline\">K^\\mu=dP^\\mu/dx</span>",
+    "<span class=\"fl-inline\">K^\\mu=dP^\\mu/d\\tau</span>",
+    "<span class=\"fl-inline\">K^\\mu=P^\\mu\\tau</span>",
+    "<span class=\"fl-inline\">K^\\mu=d\\mathbf p/dt</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>What are the spatial components of four-force relative to three-force?</p>",
+   "prompt": "<p>How do the spatial components <span class=\"fl-inline\">\\mathbf K</span> of four-force relate to the ordinary three-force <span class=\"fl-inline\">\\mathbf F</span> in the same frame?</p>",
    "choices": [
-    "<b><i>K</i></b> <i>=</i> <b><i>F</i></b> <i>/γ<sub>u</sub></i>",
-    "<b><i>K</i></b> <i>=0</i> always",
-    "<b><i>K</i></b> <i>=</i> <b><i>F</i></b> <i>+c</i>",
-    "<b><i>K</i></b> <i>=γ<sub>u</sub></i> <b><i>F</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf K=\\mathbf F/\\gamma_u</span>",
+    "<span class=\"fl-inline\">\\mathbf K=\\mathbf0</span> always",
+    "<span class=\"fl-inline\">\\mathbf K=\\mathbf F+c</span>",
+    "<span class=\"fl-inline\">\\mathbf K=\\gamma_u\\mathbf F</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",

@@ -342,9 +342,9 @@ Feynman.add('2-26', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Independent checks expose sign and event errors.</p><p><b>Reasoning path.</b> Use redundant verification. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Design a numerical residual. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>Transform the event along with the fields. Compare <span class=\"fl-inline\">E^2-c^2B^2</span> and <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B</span> in both frames, then apply the inverse boost. A useful electric residual in field units is</p><span class=\"fl-display\">R_E=|\\mathbf E_{\\rm back}-\\mathbf E| .</span><p>Test the magnetic residual separately. Both should fall to rounding error for an exact transformation of consistent data.</p>",
   "other": {
-   "B": "<p>It is not invariant.</p>",
+   "B": "<p>Electric magnitude can change even when both invariants are preserved. A small error in one magnitude test cannot certify the magnetic sign.</p>",
    "C": "<p>Index and convention errors remain possible.</p>",
    "D": "<p>Gamma can appear in an incorrect formula.</p>"
   }
@@ -352,17 +352,17 @@ Feynman.add('2-26', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Momentum, not <i>m</i> <b><i>u</i></b>, must be differentiated.</p><p><b>Reasoning path.</b> Differentiate relativistic momentum. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Take the low-speed limit. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>For a particle of fixed rest mass, the relativistic three-momentum is <span class=\"fl-inline\">\\mathbf p=\\gamma_u m\\mathbf u</span>. The lab Lorentz force gives its rate of change. When <span class=\"fl-inline\">u\\ll c</span>, <span class=\"fl-inline\">\\gamma_u\\simeq1</span> and the result reduces to</p><span class=\"fl-display\">m\\frac{d\\mathbf u}{dt}\\simeq q(\\mathbf E+\\mathbf u\\times\\mathbf B).</span>",
   "other": {
    "A": "<p>External fields accelerate the particle.</p>",
    "B": "<p>This omits relativistic momentum and magnetic force.</p>",
-   "C": "<p>Rest energy and magnetic field are misused.</p>"
+   "C": "<p>The force can change the particle's kinetic energy. Its rest energy is fixed, and <span class=\"fl-inline\">qB</span> does not have units of power.</p>"
   }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 20,
-  "why": "<p>It determines the magnetic part of the force.</p><p><b>Reasoning path.</b> Separate source, frame, and particle velocities. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Consider a stationary test charge. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The moving source determines the field at the event. Evaluate <span class=\"fl-inline\">q(\\mathbf E+\\mathbf u\\times\\mathbf B)</span> with the test particle's velocity measured in that same frame. A stationary test charge has no magnetic force even if the source moves.</p>",
   "other": {
    "A": "<p>The force uses the particle's local velocity.</p>",
    "B": "<p>A massive test charge generally has <i>u&lt;c</i>.</p>",
@@ -372,19 +372,19 @@ Feynman.add('2-26', 'answers', {
  "MCQ-38": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Magnetic force is perpendicular to velocity and does no work.</p><p><b>Reasoning path.</b> Dot the force with velocity. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Choose perpendicular electric field. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>Work per time is the force dotted with velocity. Since <span class=\"fl-inline\">(\\mathbf u\\times\\mathbf B)\\cdot\\mathbf u=0</span>, only the electric force contributes.</p><span class=\"fl-display\">\\frac{d\\mathcal E}{dt}=q\\mathbf E\\cdot\\mathbf u</span><p>If <span class=\"fl-inline\">\\mathbf E</span> is also perpendicular to <span class=\"fl-inline\">\\mathbf u</span>, the instantaneous power vanishes even when the force changes the direction of motion.</p>",
   "other": {
    "B": "<p>Magnetic field does not contribute this scalar power.</p>",
    "C": "<p>Orientation and particle speed matter.</p>",
-   "D": "<p>Power uses a dot product.</p>"
+   "D": "<p>A cross product would be largest when the electric force is perpendicular to the displacement, where the correct power is zero.</p>"
   }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The denominator selects one observer's slicing.</p><p><b>Reasoning path.</b> Inspect the differentiation parameter. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Replace it with proper time. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The numerator <span class=\"fl-inline\">dP^\\mu</span> transforms as a four-vector, but two observers use different coordinate-time increments between its endpoints. Dividing by the particle's common proper-time increment instead gives</p><span class=\"fl-display\">K^\\mu=\\frac{dP^\\mu}{d\\tau}=\\gamma_u\\frac{dP^\\mu}{dt}.</span>",
   "other": {
-   "A": "<p>It is a four-vector.</p>",
+   "A": "<p>Four-momentum and its differential both transform as four-vectors. The additional frame dependence enters through the chosen time interval.</p>",
    "B": "<p>Its components share momentum units.</p>",
    "C": "<p>Proper-time differentiation is covariant.</p>"
   }
@@ -392,7 +392,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 21,
-  "why": "<p>A moving clock accumulates less proper time than laboratory coordinate time.</p><p><b>Reasoning path.</b> Use the interval along the worldline. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Evaluate at <i>u=0.6c</i>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The invariant interval gives <span class=\"fl-inline\">c^2d\\tau^2=c^2dt^2-|\\mathbf u\\,dt|^2</span>. Divide by <span class=\"fl-inline\">c^2</span> and take the positive square root. At <span class=\"fl-inline\">u=0.6c</span>, <span class=\"fl-inline\">\\gamma_u=1.25</span> and <span class=\"fl-inline\">d\\tau=0.8\\,dt</span>.</p>",
   "other": {
    "B": "<p>The factor is inverted.</p>",
    "C": "<p>The units do not match.</p>",
@@ -402,7 +402,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Differentiation with respect to invariant proper time preserves four-vector character.</p><p><b>Reasoning path.</b> Use proper-time derivative. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Expand its components. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>Proper time is the particle's invariant clock reading, so differentiating the four-momentum by it gives a four-vector. For fixed rest mass, use <span class=\"fl-inline\">d\\mathcal E/dt=\\mathbf F\\cdot\\mathbf u</span> to expand the result.</p><span class=\"fl-display\">K^\\mu=\\gamma_u\\left(\\frac{\\mathbf F\\cdot\\mathbf u}{c},\\mathbf F\\right)</span>",
   "other": {
    "A": "<p>A chosen coordinate is not the worldline invariant parameter.</p>",
    "C": "<p>Multiplication is not momentum-change rate.</p>",
@@ -412,7 +412,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Because <i>d/dτ=γ<sub>u</sub> d/dt</i>.</p><p><b>Reasoning path.</b> Convert derivatives carefully. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Take the rest limit. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The spatial part of <span class=\"fl-inline\">P^\\mu</span> is <span class=\"fl-inline\">\\mathbf p</span>, while the three-force is <span class=\"fl-inline\">\\mathbf F=d\\mathbf p/dt</span>. Multiplying by <span class=\"fl-inline\">dt/d\\tau</span> gives</p><span class=\"fl-display\">\\mathbf K=\\frac{d\\mathbf p}{d\\tau}=\\gamma_u\\mathbf F .</span><p>At instantaneous rest <span class=\"fl-inline\">\\gamma_u=1</span>, so the two spatial vectors agree.</p>",
   "other": {
    "A": "<p>The conversion factor is inverted.</p>",
    "B": "<p>External fields can produce nonzero force.</p>",
