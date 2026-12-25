@@ -688,25 +688,29 @@ Feynman.add('1-47', 'practice', {
    "id": "FRQ-13",
    "page": 16,
    "title": "Temperature and travel-time experiment",
-   "prompt": "<p><b>(a) (3 points)</b> A pulse travels <i>100.0 m</i> through air at <i>293 K</i>, where <i>c<sub>s</sub>=343 m s<sup>−1</sup></i>. Find the travel time.</p><p><b>(b) (3 points)</b> Predict speed and travel time at <i>323 K</i> for unchanged composition.</p><p><b>(c) (3 points)</b> Find the arrival-time shift between the two states.</p><p><b>(d) (3 points)</b> Design a two-microphone experiment and name three systematic effects that must be controlled.</p>"
+   "prompt": "<p>Two receivers are <span class=\"fl-inline\">100.0\\,\\mathrm m</span> apart along the path of a sound pulse in still air. The sound speed is <span class=\"fl-inline\">343\\,\\mathrm{m/s}</span> at <span class=\"fl-inline\">293\\,\\mathrm K</span>.</p><p><b>(a) (3 points)</b> Find the travel time between receivers.</p><p><b>(b) (3 points)</b> Predict the speed and time at <span class=\"fl-inline\">323\\,\\mathrm K</span> with unchanged composition and <span class=\"fl-inline\">\\gamma</span>.</p><p><b>(c) (3 points)</b> Find the arrival-time shift and its direction.</p><p><b>(d) (3 points)</b> Design a two-microphone measurement and identify three systematic effects to control.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Gas composition and molecular speed",
-   "prompt": "<p><b>(a) (3 points)</b> At the same temperature compare helium <i>(γ=1.667, μ=0.00400 kg mol<sup>−1</sup>)</i> with air <i>(γ=1.40, μ=0.02897 kg mol<sup>−1</sup>)</i>. Find <i>c<sub>He</sub>/c<sub>air</sub></i>.</p><p><b>(b) (3 points)</b> If air speed is <i>343 m s<sup>−1</sup></i>, estimate helium speed.</p><p><b>(c) (3 points)</b> Derive <i>c<sub>s</sub>/v<sub>rms</sub>=√(γ/3)</i> for one molecular species.</p><p><b>(d) (3 points)</b> Explain why molecular random speeds do not carry a coherent sound pattern ballistically from source to receiver.</p>"
+   "prompt": "<p>At a common temperature, helium has <span class=\"fl-inline\">\\gamma=1.667</span>, <span class=\"fl-inline\">\\mu=0.00400\\,\\mathrm{kg/mol}</span> and air has <span class=\"fl-inline\">\\gamma=1.40</span>, <span class=\"fl-inline\">\\mu=0.02897\\,\\mathrm{kg/mol}</span>.</p><p><b>(a) (3 points)</b> Find <span class=\"fl-inline\">c_{\\rm He}/c_{\\rm air}</span>.</p><p><b>(b) (3 points)</b> Estimate the helium speed if air gives <span class=\"fl-inline\">343\\,\\mathrm{m/s}</span>.</p><p><b>(c) (3 points)</b> Derive <span class=\"fl-inline\">c_s/v_{\\rm rms}=\\sqrt{\\gamma/3}</span> for a gas of one molecular species.</p><p><b>(d) (3 points)</b> Explain why individual molecules do not carry a coherent sound pattern ballistically over macroscopic distances in this regime.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Liquid stiffness and impedance",
-   "prompt": "<p><b>(a) (3 points)</b> Water has <i>B<sub>S</sub>=2.20×10<sup>9</sup> Pa</i> and <i>ρ=998 kg m<sup>−3</sup></i>. Find its sound speed.</p><p><b>(b) (3 points)</b> Find its acoustic impedance and compare it with air impedance <i>412 Pa s m<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Calculate the normal-incidence pressure reflection coefficient from air to water in the elementary model.</p><p><b>(d) (3 points)</b> Explain why high water speed does not by itself determine the large reflection.</p>"
+   "prompt": "<p>Water has adiabatic bulk modulus <span class=\"fl-inline\">B_S=2.20\\times10^9\\,\\mathrm{Pa}</span> and density <span class=\"fl-inline\">998\\,\\mathrm{kg/m^3}</span>.</p><p><b>(a) (3 points)</b> Determine the sound speed.</p><p><b>(b) (3 points)</b> Find the water impedance and compare it with <span class=\"fl-inline\">Z_a=412\\,\\mathrm{Pa\\,s/m}</span> for air.</p><p><b>(c) (3 points)</b> Find the pressure reflection coefficient for a plane wave arriving normally from air. Treat both media as lossless.</p><p><b>(d) (3 points)</b> Explain why speed alone does not determine reflection.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Boundary reflection and a tube mode",
-   "prompt": "<p><b>(a) (3 points)</b> State the ideal pressure and displacement conditions at rigid closed and pressure-release open ends.</p><p><b>(b) (3 points)</b> For a tube closed at one end and open at the other, derive the fundamental wavelength in terms of length <i>L</i>.</p><p><b>(c) (3 points)</b> For <i>L=0.425 m</i> and <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>, find the fundamental frequency and next allowed resonance.</p><p><b>(d) (3 points)</b> Explain one real-end correction and how it changes the ideal frequency.</p>"
+   "prompt": "<p>A uniform tube is closed at one end and open at the other.</p><p><b>(a) (3 points)</b> State the pressure and displacement conditions at each ideal end.</p><p><b>(b) (3 points)</b> Derive the fundamental wavelength for length <span class=\"fl-inline\">L</span>.</p><p><b>(c) (3 points)</b> For <span class=\"fl-inline\">L=0.425\\,\\mathrm m</span> and <span class=\"fl-inline\">c_s=340\\,\\mathrm{m/s}</span>, calculate the fundamental frequency and next higher resonance.</p><p><b>(d) (3 points)</b> Explain a real-end correction and its effect on the frequency.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
