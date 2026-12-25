@@ -12,12 +12,12 @@ Feynman.add('1-40', 'lessons', [
     "heading": "Weighing the whole column"
    },
    {
-    "body": "<p><b>Problem.</b> Find the isothermal scale height for nitrogen molecules at <i>300 K</i>, using <i>m=4.65×10<sup>−26</sup> kg</i> and <i>g=9.81 m s<sup>−2</sup></i>.</p><p><b>Calculation.</b> Use <i>H=kT/(mg)</i>: <i>H=9.08×10<sup>3</sup> m</i>.</p><p><b>Interpretation.</b> Density drops by a factor <i>e</i> over about <i>9.1 km</i> in this idealized isothermal model.</p><p><b>Reasonableness check.</b> The scale resembles atmospheric heights but ignores the real temperature profile.</p>",
+    "body": "<p><b>Problem.</b> Find the isothermal scale height for nitrogen at <span class=\"fl-inline\">300\\,\\mathrm K</span> with molecular mass <span class=\"fl-inline\">4.65\\times10^{-26}\\,\\mathrm{kg}</span> and <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span>.</p><p><b>Solution.</b> At height <span class=\"fl-inline\">H</span> the density falls to <span class=\"fl-inline\">1/e</span> of its initial value. In the Boltzmann factor <span class=\"fl-inline\">\\exp[-mgH/(kT)]</span> this means <span class=\"fl-inline\">mgH=kT</span>. Compare the thermal energy per molecule with its weight.</p><span class=\"fl-display\">kT\\simeq4.142\\times10^{-21}\\,\\mathrm J,</span><span class=\"fl-display\">mg\\simeq4.562\\times10^{-25}\\,\\mathrm N.</span><span class=\"fl-display\">H=\\frac{kT}{mg}\\simeq9.08\\times10^3\\,\\mathrm m.</span><p>The ratio of joules to newtons is a length. The estimate of about <span class=\"fl-inline\">9.1\\,\\mathrm{km}</span> assumes a constant temperature and gravitational field throughout the column.</p>",
     "heading": "Worked Example 1 - Atmospheric scale height",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Using scale height <i>8.0 km</i>, find <i>n(12 km)/n(0)</i>.</p><p><b>Calculation.</b> The ratio is <i>e<sup>−12/8</sup>=e<sup>−1.5</sup>=0.223</i>.</p><p><b>Interpretation.</b> Ratios remove the unknown normalization and expose the exponential dependence.</p><p><b>Reasonableness check.</b> The result lies between zero and one and would be larger for a hotter atmosphere.</p>",
+    "body": "<p><b>Problem.</b> For an atmosphere of constant scale height <span class=\"fl-inline\">8.0\\,\\mathrm{km}</span>, find <span class=\"fl-inline\">n(12\\,\\mathrm{km})/n(0)</span>.</p><p><b>Solution.</b> The density profile is <span class=\"fl-inline\">n(h)=n(0)e^{-h/H}</span>. Forming the ratio cancels the unknown normalization. Use the same length unit for <span class=\"fl-inline\">h</span> and <span class=\"fl-inline\">H</span>.</p><span class=\"fl-display\">\\frac{n(12\\,\\mathrm{km})}{n(0)}=e^{-12/8}=e^{-1.5}</span><span class=\"fl-display\">\\simeq0.223.</span><p>The density lies between its values at one and two scale heights, <span class=\"fl-inline\">0.368</span> and <span class=\"fl-inline\">0.135</span> times the base density. A higher temperature would increase <span class=\"fl-inline\">H</span> and leave more molecules at this altitude for a fixed base density.</p>",
     "heading": "Worked Example 2 - Density ratio with height",
     "kind": "example"
    },
@@ -25,7 +25,7 @@ Feynman.add('1-40', 'lessons', [
     "body": "<p>Why does a heavier species have a smaller equilibrium scale height?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> Raising one heavy molecule by the same height costs more potential energy, producing stronger Boltzmann suppression.</p>"
+    "answer": "<p>One scale height is the distance over which the gravitational energy increase equals <span class=\"fl-inline\">kT</span>. A heavier molecule gains more energy per meter. Doubling its mass at fixed <span class=\"fl-inline\">T</span> and <span class=\"fl-inline\">g</span> halves <span class=\"fl-inline\">H=kT/(mg)</span> and makes the density drop faster with altitude.</p>"
    }
   ]
  },
@@ -42,12 +42,12 @@ Feynman.add('1-40', 'lessons', [
     "heading": "How the reservoir supplies the exponential"
    },
    {
-    "body": "<p><b>Problem.</b> Two nondegenerate states differ by <i>0.050 eV</i> at <i>300 K</i>. Find the upper-to-lower population ratio.</p><p><b>Calculation.</b> With <i>kT=0.02585 eV</i>, the ratio is <i>e<sup>−0.050/0.02585</sup>=0.145</i>.</p><p><b>Interpretation.</b> A gap near twice the thermal energy suppresses but does not eliminate the upper state.</p><p><b>Reasonableness check.</b> The ratio tends to one at high temperature and zero at low temperature.</p>",
+    "body": "<p><b>Problem.</b> Two nondegenerate levels differ by <span class=\"fl-inline\">0.050\\,\\mathrm{eV}</span> at <span class=\"fl-inline\">300\\,\\mathrm K</span>. Find the upper-to-lower population ratio in thermal equilibrium.</p><p><b>Solution.</b> Divide the two Boltzmann weights. Their shared normalization cancels, leaving only the gap <span class=\"fl-inline\">\\Delta E=E_1-E_0</span>. With <span class=\"fl-inline\">kT\\simeq0.025852\\,\\mathrm{eV}</span>,</p><span class=\"fl-display\">\\frac{N_1}{N_0}=e^{-\\Delta E/(kT)}</span><span class=\"fl-display\">=e^{-0.050/0.025852}\\simeq0.145.</span><p>That is about 14.5 particles in the upper level per 100 in the lower one. If these are the only levels, the upper fraction of the total is <span class=\"fl-inline\">0.145/(1+0.145)\\simeq0.127</span>. For a fixed positive gap the ratio tends to zero at low temperature and one at high temperature.</p>",
     "heading": "Worked Example 3 - Boltzmann population ratio",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Repeat the preceding comparison if the upper energy has degeneracy three and the lower energy degeneracy one.</p><p><b>Calculation.</b> The level-population ratio is <i>3e<sup>−0.050/0.02585</sup>=0.435</i>.</p><p><b>Interpretation.</b> More microstates can partially offset an energy penalty.</p><p><b>Reasonableness check.</b> The ratio is three times the nondegenerate result, not obtained by putting degeneracy inside the energy exponent.</p>",
+    "body": "<p><b>Problem.</b> At <span class=\"fl-inline\">300\\,\\mathrm K</span>, the lower level has one state and the upper level has three states at a common energy <span class=\"fl-inline\">0.050\\,\\mathrm{eV}</span> higher. Find the ratio of the total upper and lower populations.</p><p><b>Solution.</b> Each upper state has the same Boltzmann weight. Sum the three weights before dividing by the weight of the lower state.</p><span class=\"fl-display\">\\frac{N_1}{N_0}=\\frac{g_1}{g_0}e^{-\\Delta E/(kT)}</span><span class=\"fl-display\">=3e^{-0.050/0.025852}\\simeq0.434.</span><p>The count of distinct states multiplies the energy factor. Using the unrounded factor <span class=\"fl-inline\">0.14456</span> avoids rounding the final result too early. At very high temperature all four states become nearly equally populated, giving a level ratio approaching three.</p>",
     "heading": "Worked Example 4 - Degenerate upper level",
     "kind": "example"
    },
@@ -55,7 +55,7 @@ Feynman.add('1-40', 'lessons', [
     "body": "<p>Does adding a constant to all state energies change equilibrium populations?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> No. The common factor cancels from every normalized probability and ratio.</p>"
+    "answer": "<p>No. Shift every energy by <span class=\"fl-inline\">C</span>. Both the individual weight and the sum of all weights acquire the same factor <span class=\"fl-inline\">e^{-C/(kT)}</span>. With <span class=\"fl-inline\">Z</span> the original sum,</p><span class=\"fl-display\">P_i'=\\frac{e^{-C/(kT)}e^{-E_i/(kT)}}{e^{-C/(kT)}Z}=P_i.</span><p>An energy difference, such as the cost of raising one molecule through a height, is also unchanged.</p>"
    }
   ]
  },
