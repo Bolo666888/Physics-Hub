@@ -105,51 +105,56 @@ Feynman.add('2-20', 'practice', {
     "<i>ψ=0</i> only.",
     "<i>ψ=f(x-ct)+g(x+ct)</i>",
     "<i>ψ=f(x<sup>2</sup>-c<sup>2</sup>t<sup>2</sup>)</i> only."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>How can <i>2cos kxcosω t</i> satisfy the one-dimensional wave equation when <i>ω=ck</i>?</p>",
+   "prompt": "<p>How can <span class=\"fl-inline\">2\\cos(kx)\\cos(\\omega t)</span> satisfy the one-dimensional wave equation when <span class=\"fl-inline\">\\omega=ck</span> with <span class=\"fl-inline\">k&gt;0</span>?</p>",
    "choices": [
     "It is the sum of equal waves traveling in opposite directions.",
     "The speed must be infinite.",
     "It secretly has zero frequency.",
     "Standing waves violate the general solution."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>What does retarded time <i>t-x/c</i> represent?</p>",
+   "prompt": "<p>A source at the origin emits a pulse along positive <span class=\"fl-inline\">x</span>. At <span class=\"fl-inline\">x&gt;0</span>, what does the retarded time <span class=\"fl-inline\">t-x/c</span> represent?</p>",
    "choices": [
     "The earlier time associated with a signal that traveled distance <i>x</i> at speed <i>c</i>.",
     "A dimensionless phase by itself.",
     "A future source time.",
     "The observation time with no delay."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>For a single plane wave traveling along unit vector <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>, what is <b><i>B</i></b>?</p>",
+   "prompt": "<p>For a single traveling plane wave in vacuum with direction <span class=\"fl-inline\">\\hat{\\mathbf n}</span>, what is the magnetic field?</p>",
    "choices": [
     "<b><i>B</i></b> <i>=</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>E</i></b>",
     "<b><i>B</i></b> <i>=c</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i> <b><i>E</i></b>",
     "<b><i>B</i></b> <i>=</i> <b><i>E</i></b>",
     "<b><i>B</i></b> <i>=c<sup>−1</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i> <b><i>E</i></b>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>For a single traveling vacuum plane wave, what direction does <b><i>E</i></b> <i>×</i> <b><i>B</i></b> point?</p>",
+   "prompt": "<p>For a single traveling vacuum plane wave at a point with nonzero fields, which way does <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> point?</p>",
    "choices": [
     "Along the propagation direction.",
     "Opposite propagation in every convention.",
     "It has no direction because it is scalar.",
     "Along the electric field."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -160,18 +165,20 @@ Feynman.add('2-20', 'practice', {
     "<i>E<sub>0</sub>=B<sub>0</sub>/c</i>",
     "<i>E<sub>0</sub>=B<sub>0</sub></i>",
     "<i>E<sub>0</sub>=c<sup>2</sup>B<sub>0</sub><sup>2</sup></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>What dispersion relation follows for a harmonic vacuum plane wave?</p>",
+   "prompt": "<p>For a harmonic plane wave in vacuum, which relation gives its positive angular frequency?</p>",
    "choices": [
     "<i>ω=c/|</i> <b><i>k</i></b> <i>|</i>",
     "<i>ω=0</i> for all waves.",
     "<i>ω=c|</i> <b><i>k</i></b> <i>|</i>",
     "<i>ω=|</i> <b><i>k</i></b> <i>|/c</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -182,7 +189,8 @@ Feynman.add('2-20', 'practice', {
     "<i>λ=|</i> <b><i>k</i></b> <i>|/2π</i>",
     "<i>λ=c|</i> <b><i>k</i></b> <i>|</i>",
     "<i>λ=1/ω<sup>2</sup></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",

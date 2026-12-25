@@ -82,81 +82,81 @@ Feynman.add('2-20', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 9,
-  "why": "<p>It superposes arbitrary profiles moving in both directions. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Use the coordinates <span class=\"fl-inline\">u=x-ct</span> and <span class=\"fl-inline\">v=x+ct</span>. The one-dimensional wave equation becomes <span class=\"fl-inline\">4\\partial_u\\partial_v\\psi=0</span>. Integrate first in <span class=\"fl-inline\">v</span> and then in <span class=\"fl-inline\">u</span> to obtain</p><span class=\"fl-display\">\\psi(x,t)=f(x-ct)+g(x+ct).</span><p>Two independent functions allow the initial displacement and initial velocity to be specified.</p>",
   "other": {
-   "A": "<p>Separate arbitrary functions do not generally satisfy the equation. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>Many nonzero solutions exist. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>That is not the general form. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Separate arbitrary functions do not generally satisfy the equation.</p>",
+   "B": "<p>Many nonzero solutions exist.</p>",
+   "D": "<p>A function of <span class=\"fl-inline\">x^2-c^2t^2=uv</span> alone ties the two traveling coordinates together. Even the simple choice <span class=\"fl-inline\">\\psi=uv</span> has a nonzero mixed derivative.</p>"
   }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The cosine sum identity gives the two characteristic forms. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>The cosine addition formula gives</p><span class=\"fl-display\">2\\cos(kx)\\cos(\\omega t)</span><span class=\"fl-display\">=\\cos(kx-\\omega t)+\\cos(kx+\\omega t).</span><p>With <span class=\"fl-inline\">\\omega=ck</span>, the first term travels right and the second left. Their sum has fixed nodes wherever <span class=\"fl-inline\">\\cos(kx)=0</span>. Each term solves the linear equation, so their sum does too.</p>",
   "other": {
-   "B": "<p>Each constituent travels at <i>c</i>. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Its time dependence is nonzero. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>They are superpositions within it. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>Each constituent travels at <i>c</i>.</p>",
+   "C": "<p>Its time dependence is nonzero.</p>",
+   "D": "<p>They are superpositions within it.</p>"
   }
  },
  "MCQ-11": {
   "answer": "A",
   "page": 10,
-  "why": "<p>It encodes propagation delay between source history and observation. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>A feature observed at <span class=\"fl-inline\">x&gt;0</span> and time <span class=\"fl-inline\">t</span> left the origin at <span class=\"fl-inline\">t_s</span> satisfying <span class=\"fl-inline\">c(t-t_s)=x</span>. Hence</p><span class=\"fl-display\">t_s=t-\\frac{x}{c}.</span><p>For example, a detector <span class=\"fl-inline\">3\\,\\mathrm m</span> away observes the source about <span class=\"fl-inline\">10\\,\\mathrm{ns}</span> later.</p>",
   "other": {
-   "B": "<p>It has time units. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>That would be advanced rather than retarded. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>The subtraction is the travel delay. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>It has time units.</p>",
+   "C": "<p>That would be advanced rather than retarded.</p>",
+   "D": "<p>The subtraction is the travel delay.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 10,
-  "why": "<p>This enforces perpendicularity, right-handed orientation, and the vacuum amplitude ratio. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>For a harmonic vacuum wave, Faraday's law gives <span class=\"fl-inline\">\\mathbf k\\times\\mathbf E=\\omega\\mathbf B</span>. Put <span class=\"fl-inline\">\\mathbf k=(\\omega/c)\\hat{\\mathbf n}</span> and divide by <span class=\"fl-inline\">\\omega</span>,</p><span class=\"fl-display\">\\mathbf B=c^{-1}\\hat{\\mathbf n}\\times\\mathbf E.</span><p>The magnetic field is perpendicular to both vectors. All frequencies traveling in this direction in vacuum share the same relation.</p>",
   "other": {
-   "A": "<p>This is a scalar and transversality makes it zero. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>The magnitude factor is inverted. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>The fields have different units and directions. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>This is a scalar and transversality makes it zero.</p>",
+   "B": "<p>The magnitude factor is inverted.</p>",
+   "C": "<p>The fields have different units and directions.</p>"
   }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The field triad is right-handed and the cross product also gives energy-flow direction. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Substitute the magnetic field in the ordered cross product. Since <span class=\"fl-inline\">\\hat{\\mathbf n}\\cdot\\mathbf E=0</span>, the triple product simplifies to</p><span class=\"fl-display\">\\mathbf E\\times\\mathbf B</span><span class=\"fl-display\">=\\frac1c\\mathbf E\\times(\\hat{\\mathbf n}\\times\\mathbf E)=\\frac{E^2}{c}\\hat{\\mathbf n}.</span><p>Dividing by <span class=\"fl-inline\">\\mu_0</span> gives the Poynting vector, so energy flows forward even when both fields reverse sign.</p>",
   "other": {
-   "B": "<p>With physical fields it points along energy flow. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>The cross product is a vector. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>A cross product is perpendicular to both factors. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>With physical fields it points along energy flow.</p>",
+   "C": "<p>The cross product is a vector.</p>",
+   "D": "<p>A cross product is perpendicular to both factors.</p>"
   }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The speed factor converts the different field units. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Transversality makes the magnitude of <span class=\"fl-inline\">\\hat{\\mathbf n}\\times\\mathbf E</span> equal to <span class=\"fl-inline\">E</span>. Thus <span class=\"fl-inline\">B_0=E_0/c</span>, or</p><span class=\"fl-display\">E_0=cB_0.</span><p>A magnetic amplitude of <span class=\"fl-inline\">2\\,\\mathrm{\\mu T}</span> means an electric amplitude of about <span class=\"fl-inline\">600\\,\\mathrm{V/m}</span>. The units follow from <span class=\"fl-inline\">1\\,\\mathrm T=1\\,\\mathrm{V\\,s/m^2}</span>.</p>",
   "other": {
-   "B": "<p>The factor is inverted. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>This ignores the SI unit difference. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>This has wrong dimensions and scaling. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>The factor is inverted.</p>",
+   "C": "<p>This ignores the SI unit difference.</p>",
+   "D": "<p>This has wrong dimensions and scaling.</p>"
   }
  },
  "MCQ-15": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Substitution into the wave equation equates temporal and spatial phase rates. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Substitute a mode <span class=\"fl-inline\">e^{i(\\mathbf k\\cdot\\mathbf r-\\omega t)}</span> into the vacuum wave equation. The Laplacian gives <span class=\"fl-inline\">-|\\mathbf k|^2</span> times the mode and the time derivative twice gives <span class=\"fl-inline\">-\\omega^2</span> times it. For positive angular frequency,</p><span class=\"fl-display\">-|\\mathbf k|^2+\\frac{\\omega^2}{c^2}=0,</span><span class=\"fl-display\">\\omega=c|\\mathbf k|.</span>",
   "other": {
-   "A": "<p>This does not have frequency dimensions. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>Dynamic radiation has nonzero frequency. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>The speed factor is inverted dimensionally. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>This does not have frequency dimensions.</p>",
+   "B": "<p>Dynamic radiation has nonzero frequency.</p>",
+   "D": "<p>The speed factor is inverted dimensionally.</p>"
   }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Wave number counts radians of phase per unit length. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Move one wavelength along the wave vector while holding time fixed. The phase then advances by one full turn,</p><span class=\"fl-display\">|\\mathbf k|\\lambda=2\\pi,\\qquad \\lambda=\\frac{2\\pi}{|\\mathbf k|}.</span><p>Doubling the wave number halves the spacing of neighboring crests.</p>",
   "other": {
-   "B": "<p>The dependence is inverted. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>That combination is angular frequency. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>This has wrong dimensions. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>The dependence is inverted.</p>",
+   "C": "<p>That combination is angular frequency.</p>",
+   "D": "<p>This has wrong dimensions.</p>"
   }
  },
  "MCQ-17": {
