@@ -695,7 +695,7 @@ Feynman.add('2-15', 'practice', {
    "id": "FRQ-14",
    "page": 19,
    "title": "Minimal coupling and momentum",
-   "prompt": "<p><b>Context.</b> A nonrelativistic particle of charge <i>q</i> moves in prescribed electromagnetic potentials with Hamiltonian <i>H=(</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> <i>)<sup>2</sup>/(2m)+qφ</i>.</p><p><b>(a) (3 points)</b> Identify canonical and kinetic momentum and derive the velocity from Hamilton's equation.</p><p><b>(b) (3 points)</b> Explain how a gauge transformation changes canonical quantities while leaving mechanical velocity invariant.</p><p><b>(c) (3 points)</b> Write the electromagnetic contribution to phase along a spacetime path.</p><p><b>(d) (3 points)</b> Recover the qualitative Lorentz-force content and state why <b><i>A</i></b> is not merely a calculation trick.</p>",
+   "prompt": "<p><b>Context.</b> A nonrelativistic particle of charge <i>q</i> moves in prescribed electromagnetic potentials with Hamiltonian <span class=\"fl-inline\">H=(\\mathbf p-q\\mathbf A)^2/(2m)+q\\phi</span>.</p><p><b>(a) (3 points)</b> Identify canonical and kinetic momentum and derive the velocity from Hamilton's equation.</p><p><b>(b) (3 points)</b> Explain how a gauge transformation changes canonical quantities while leaving mechanical velocity invariant.</p><p><b>(c) (3 points)</b> Write the electromagnetic contribution to phase along a spacetime path.</p><p><b>(d) (3 points)</b> Recover the qualitative Lorentz-force content and state why <b><i>A</i></b> is not merely a calculation trick.</p>",
    "section": "5"
   },
   {
