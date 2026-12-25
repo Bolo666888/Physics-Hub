@@ -674,31 +674,36 @@ Feynman.add('2-34', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Limits of Larmor's theorem",
-   "prompt": "<p>A student applies the simple Larmor rotation to intrinsic electron spin in a strong nonuniform field inside a solid.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+   "prompt": "<p>A student tries to predict intrinsic electron spin dynamics in a solid with a strong, nonuniform magnetic field using only the orbital Larmor rotation.</p><p><b>(a) (3 points)</b> State the conditions needed for the elementary rotating-frame argument.</p><p><b>(b) (3 points)</b> Test the spin coupling and the field assumptions.</p><p><b>(c) (3 points)</b> Explain why a crystal can add further difficulties.</p><p><b>(d) (3 points)</b> Construct a reduced problem in which the orbital theorem does apply.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Bohr-van Leeuwen partition proof",
-   "prompt": "<p>Classical charges in a fixed container are in canonical equilibrium at temperature <i>T</i> with Hamiltonian <i>H=Σ<sub>a</sub>[</i> <b><i>p</i></b><i><sub>a</sub>-q<sub>a</sub></i> <b><i>A</i></b> <i>(</i> <b><i>r</i></b><i><sub>a</sub>)]<sup>2</sup>/(2m<sub>a</sub>)+V</i>.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+   "prompt": "<p>Classical charges in a fixed container are in canonical equilibrium. Let <span class=\"fl-inline\">V</span> depend only on positions. With no intrinsic moments the Hamiltonian is</p><span class=\"fl-display\">H=\\sum_a\\frac{|\\mathbf p_a-q_a\\mathbf A(\\mathbf r_a)|^2}{2m_a}+V</span><p><b>(a) (3 points)</b> Identify the integration variables and domain in the partition function.</p><p><b>(b) (3 points)</b> Remove the vector potential from the kinetic integrals and derive the magnetization.</p><p><b>(c) (3 points)</b> Explain why individual particle trajectories may still bend.</p><p><b>(d) (3 points)</b> Which two quantum features invalidate using this proof for real atoms?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Transient orbit versus classical equilibrium",
-   "prompt": "<p>One calculation predicts a current while a magnetic field is being turned on, but the Bohr-van Leeuwen theorem predicts zero equilibrium magnetization.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+   "prompt": "<p>During a magnetic-field ramp, a bound charged orbit develops an induced current. A separate classical equilibrium calculation for charges without intrinsic moments gives zero net magnetization.</p><p><b>(a) (3 points)</b> Identify the two different physical preparations.</p><p><b>(b) (3 points)</b> Explain the role of Faraday induction and the effect of summing only selected orbits.</p><p><b>(c) (3 points)</b> Show why full canonical equilibrium gives a different result.</p><p><b>(d) (3 points)</b> Give a classical example outside that equilibrium in which a magnetic moment persists.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Enumerating a quantum multiplet",
-   "prompt": "<p>A level has total angular-momentum quantum number <i>j=2</i>, and <i>z</i> is chosen as the measurement axis.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+   "prompt": "<p>A quantum level has <span class=\"fl-inline\">j=2</span>. Take <span class=\"fl-inline\">z</span> as the first measurement axis.</p><p><b>(a) (3 points)</b> List the possible <span class=\"fl-inline\">m_z</span> and <span class=\"fl-inline\">J_z</span> values.</p><p><b>(b) (3 points)</b> Count the states and calculate <span class=\"fl-inline\">J^2</span> and the angular momentum magnitude.</p><p><b>(c) (3 points)</b> What changes under a rotation of the measurement axis?</p><p><b>(d) (3 points)</b> For a state prepared with <span class=\"fl-inline\">m_z=2</span>, use symmetry to find <span class=\"fl-inline\">\\langle J_x\\rangle</span> and <span class=\"fl-inline\">\\langle J_x^2\\rangle</span>. Is <span class=\"fl-inline\">J_x</span> definite?</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Half-integer angular momentum",
-   "prompt": "<p>A spin-<i>3/2</i> level enters a Stern-Gerlach-type field gradient.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+   "prompt": "<p>Neutral atoms in a <span class=\"fl-inline\">j=3/2</span> level enter an ideal Stern–Gerlach measurement along <span class=\"fl-inline\">z</span>. Assume <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span> with fixed nonzero <span class=\"fl-inline\">\\gamma</span> and a field gradient along <span class=\"fl-inline\">z</span>.</p><p><b>(a) (3 points)</b> List every allowed <span class=\"fl-inline\">J_z</span> value.</p><p><b>(b) (3 points)</b> Determine the total angular momentum magnitude.</p><p><b>(c) (3 points)</b> Predict the number and spacing of possible force values and what sets the beam intensities.</p><p><b>(d) (3 points)</b> Compare with <span class=\"fl-inline\">j=1</span>.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
