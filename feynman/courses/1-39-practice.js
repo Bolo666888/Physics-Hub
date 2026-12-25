@@ -737,7 +737,7 @@ Feynman.add('1-39', 'practice', {
    "id": "FRQ-20",
    "page": 20,
    "title": "Synthesis derivation",
-   "prompt": "<p>Starting only from momentum transfer, isotropy, and thermal energy per component, reconstruct the ideal-gas law.</p><p><b>(a) (3 points)</b> Write pressure in terms of <i>mean(v<sub>x</sub><sup>2</sup>)</i>.</p><p><b>(b) (3 points)</b> Insert equipartition for that component.</p><p><b>(c) (3 points)</b> Convert number density to <i>N/V</i>.</p><p><b>(d) (3 points)</b> Audit the result with dimensions and two limiting cases.</p>",
+   "prompt": "<p>Starting only from momentum transfer, isotropy, and thermal energy per component, reconstruct the ideal-gas law.</p><p><b>(a) (3 points)</b> Write pressure in terms of the mean square normal velocity <span class=\"fl-inline\">\\langle v_x^2\\rangle</span>.</p><p><b>(b) (3 points)</b> Insert equipartition for that component.</p><p><b>(c) (3 points)</b> Convert number density to <i>N/V</i>.</p><p><b>(d) (3 points)</b> Audit the result with dimensions and two limiting cases.</p>",
    "section": "5"
   }
  ],
