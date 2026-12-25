@@ -295,12 +295,12 @@ Feynman.add('2-38', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A cantilever has end load <i>P=100 N</i>, <i>L=1.0 m</i>, <i>Y=200 GPa</i>, and <i>I=8.0×10<sup>−7</sup> m<sup>4</sup></i>. Find tip deflection.</p><p><b>Plan.</b> Use <i>PL<sup>3</sup>/(3YI)</i>.</p><p><b>Solution.</b> <i>w<sub>L</sub>≈2.08×10<sup>−4</sup> m</i>.</p><p><b>Interpretation.</b> A modest end load gives about <i>0.21 mm</i> deflection.</p><p><b>Verification.</b> The result scales with length cubed.</p><p><b>Extension.</b> Doubling depth can increase <i>I</i> dramatically.</p>",
+    "body": "<p><b>Problem.</b> A cantilever has tip load <span class=\"fl-inline\">P=100\\,\\mathrm N</span>, length <span class=\"fl-inline\">L=1.0\\,\\mathrm m</span>, <span class=\"fl-inline\">Y=200\\,\\mathrm{GPa}</span> and <span class=\"fl-inline\">I=8.0\\times10^{-7}\\,\\mathrm{m^4}</span>. Find the small tip deflection.</p><p><b>Solution.</b> Measure <span class=\"fl-inline\">x</span> from the clamp and take displacement positive along the load. Integrate <span class=\"fl-inline\">YIw''=P(L-x)</span> twice with <span class=\"fl-inline\">w(0)=w'(0)=0</span>.</p><span class=\"fl-display\">w(x)=\\frac{P}{YI}\\left(\\frac{Lx^2}{2}-\\frac{x^3}{6}\\right).</span><span class=\"fl-display\">w(L)=\\frac{PL^3}{3YI}=\\frac{100(1.0)^3}{3(200\\times10^9)(8.0\\times10^{-7})}\\,\\mathrm m\\simeq0.208\\,\\mathrm{mm}.</span><p><b>Check.</b> Doubling <span class=\"fl-inline\">L</span> multiplies this deflection by eight. For a rectangular section, doubling the depth at fixed width multiplies <span class=\"fl-inline\">I</span> by eight and cancels that increase.</p>",
     "heading": "Worked Example 9 - Cantilever tip deflection",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A rectangle has width <i>b=40 mm</i> and depth <i>h=80 mm</i>. Find centroidal <i>I</i> about the width axis.</p><p><b>Plan.</b> Use <i>I=bh<sup>3</sup>/12</i>.</p><p><b>Solution.</b> <i>I=1.71×10<sup>−6</sup> m<sup>4</sup></i>.</p><p><b>Interpretation.</b> Depth enters cubically.</p><p><b>Verification.</b> The units are length to the fourth.</p><p><b>Extension.</b> Rotating the section swaps width and depth and greatly reduces stiffness.</p>",
+    "body": "<p><b>Problem.</b> A rectangle is <span class=\"fl-inline\">40\\,\\mathrm{mm}</span> wide and <span class=\"fl-inline\">80\\,\\mathrm{mm}</span> deep. Find its second moment about the centroidal axis parallel to the width, then turn the section through <span class=\"fl-inline\">90^\\circ</span>.</p><p><b>Solution.</b> A strip at height <span class=\"fl-inline\">y</span> has area <span class=\"fl-inline\">b\\,dy</span>. Weight by the squared distance from the neutral axis.</p><span class=\"fl-display\">I=b\\int_{-h/2}^{h/2}y^2\\,dy=\\frac{bh^3}{12}=\\frac{0.040(0.080)^3}{12}\\,\\mathrm{m^4}\\simeq1.71\\times10^{-6}\\,\\mathrm{m^4}.</span><p><b>Extension.</b> After rotation <span class=\"fl-inline\">I'=hb^3/12</span>, so <span class=\"fl-inline\">I'/I=(b/h)^2=1/4</span>. The same material and area now give only one quarter the flexural rigidity about the fixed bending axis.</p>",
     "heading": "Worked Example 10 - Rectangular bending inertia",
     "kind": "example"
    },
@@ -315,7 +315,7 @@ Feynman.add('2-38', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A material has <i>Y=70 GPa</i>, <i>ν=0.33</i>, and <i>ρ=2700 kg/m<sup>3</sup></i>. Compare the ideal thin-rod speed <i>√(Y/ρ)</i> with the bulk speed <i>√(M<sub>L</sub>/ρ)</i>.</p><p><b>Plan.</b> Compute the constrained modulus before taking the second speed.</p><p><b>Solution.</b> The thin-rod value is about <i>5090 m/s</i>. With <i>M<sub>L</sub>=Y(1-ν)/[(1+ν)(1-2ν)]≈104 GPa</i>, the bulk value is about <i>6210 m/s</i>.</p><p><b>Interpretation.</b> Free lateral contraction makes a slender rod more compliant than an unbounded medium for a longitudinal disturbance.</p><p><b>Verification.</b> The bulk value is larger and both have speed units.</p><p><b>Extension.</b> At wavelengths comparable to transverse dimensions, guided-wave dispersion bridges these ideal limits.</p>",
+    "body": "<p><b>Problem.</b> For <span class=\"fl-inline\">Y=70\\,\\mathrm{GPa}</span>, <span class=\"fl-inline\">\\nu=0.33</span> and <span class=\"fl-inline\">\\rho=2700\\,\\mathrm{kg/m^3}</span>, compare the long-wave speed in a thin rod with the bulk longitudinal speed.</p><p><b>Solution.</b> In the slender rod the sides can contract, so <span class=\"fl-inline\">c_{\\rm rod}=\\sqrt{Y/\\rho}\\simeq5.09\\,\\mathrm{km/s}</span>. For a bulk longitudinal plane wave the transverse strains vanish. Use the constrained modulus</p><span class=\"fl-display\">M_L=\\frac{Y(1-\\nu)}{(1+\\nu)(1-2\\nu)}=\\frac{70(0.67)}{1.33(0.34)}\\,\\mathrm{GPa}\\simeq103.72\\,\\mathrm{GPa}.</span><span class=\"fl-display\">c_L=\\sqrt{\\frac{M_L}{\\rho}}\\simeq6.20\\,\\mathrm{km/s}.</span><p><b>Check.</b> The speed ratio <span class=\"fl-inline\">\\sqrt{M_L/Y}\\simeq1.22</span> exceeds one. When wavelengths approach the rod diameter, guided modes become dispersive and the simple slender-rod expression loses accuracy.</p>",
     "heading": "Worked Example 13 - Thin-rod versus bulk longitudinal speed",
     "kind": "example"
    },
@@ -358,7 +358,7 @@ Feynman.add('2-38', 'lessons', [
     "body": "<p><b>Question.</b> Why is an I-beam efficient?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It places material far from the neutral axis, increasing second moment of area and flexural rigidity.</p>"
+    "answer": "<p><b>Answer.</b> In <span class=\"fl-inline\">I=\\int y^2\\,dA</span>, material far from the neutral axis contributes most. The flanges put area at large <span class=\"fl-inline\">|y|</span>, while the web holds them apart and carries much of the shear.</p>"
    },
    {
     "body": "<p><b>Question.</b> Which <i>I</i> belongs in Euler buckling?</p>",
