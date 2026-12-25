@@ -582,25 +582,29 @@ Feynman.add('2-27', 'practice', {
    "id": "FRQ-05",
    "page": 17,
    "title": "Derivation of Poynting's theorem",
-   "prompt": "<p><b>(a) [3 points]</b> Use Ampere-Maxwell law to express <b><i>J</i></b> <i>·</i> <b><i>E</i></b>.</p><p><b>(b) [3 points]</b> Apply the vector identity.</p><p><b>(c) [3 points]</b> Use Faraday's law.</p><p><b>(d) [3 points]</b> Identify <i>u</i> and <b><i>S</i></b>.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Use Ampere-Maxwell law to express <b><i>J</i></b> <i>·</i> <b><i>E</i></b>.</p><p><b>(b) [3 points]</b> Apply the vector identity.</p><p><b>(c) [3 points]</b> Use Faraday's law.</p><p><b>(d) [3 points]</b> Identify <i>u</i> and <b><i>S</i></b>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Units and limiting cases",
-   "prompt": "<p><b>(a) [3 points]</b> Find units of <i>u</i>.</p><p><b>(b) [3 points]</b> Find units of <b><i>S</i></b>.</p><p><b>(c) [3 points]</b> Evaluate parallel static fields.</p><p><b>(d) [3 points]</b> Evaluate a source-free steady region.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Find units of <i>u</i>.</p><p><b>(b) [3 points]</b> Find units of <b><i>S</i></b>.</p><p><b>(c) [3 points]</b> Evaluate parallel static fields.</p><p><b>(d) [3 points]</b> Evaluate a source-free steady region.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 17,
    "title": "Energy conservation residual",
-   "prompt": "<p><b>(a) [3 points]</b> Define a finite-volume residual.</p><p><b>(b) [3 points]</b> List needed numerical data.</p><p><b>(c) [3 points]</b> State convergence expectation.</p><p><b>(d) [3 points]</b> Diagnose three possible nonzero causes.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Define a finite-volume residual.</p><p><b>(b) [3 points]</b> List needed numerical data.</p><p><b>(c) [3 points]</b> State convergence expectation.</p><p><b>(d) [3 points]</b> Diagnose three possible nonzero causes.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 18,
    "title": "Density-flux ambiguity",
-   "prompt": "<p><b>(a) [3 points]</b> State an admissible redistribution.</p><p><b>(b) [3 points]</b> Prove the balance is unchanged.</p><p><b>(c) [3 points]</b> Analyze the total energy boundary term.</p><p><b>(d) [3 points]</b> Explain what remains measurable.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> State an admissible redistribution.</p><p><b>(b) [3 points]</b> Prove the balance is unchanged.</p><p><b>(c) [3 points]</b> Analyze the total energy boundary term.</p><p><b>(d) [3 points]</b> Explain what remains measurable.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
