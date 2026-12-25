@@ -604,31 +604,36 @@ Feynman.add('2-30', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Primitive translations",
-   "prompt": "<p>A structure repeats under three noncoplanar translations.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>A structure repeats under three linearly independent primitive translations <span class=\"fl-inline\">\\mathbf a_1,\\mathbf a_2,\\mathbf a_3</span>. An A atom sits at each cell origin and a B atom at the relative position <span class=\"fl-inline\">\\boldsymbol\\tau</span>.</p><p><b>(a) (3 points)</b> Describe the lattice points using integers.</p><p><b>(b) (3 points)</b> Write the positions of both species.</p><p><b>(c) (3 points)</b> Explain whether the displacement from A to B must itself be a lattice translation.</p><p><b>(d) (3 points)</b> Replace <span class=\"fl-inline\">\\mathbf a_1</span> with <span class=\"fl-inline\">\\mathbf a_1+\\mathbf a_2</span>, leaving the other two unchanged. Prove that the lattice and primitive volume are preserved.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Cell-volume calculation",
-   "prompt": "<p>Three primitive vectors are specified in Cartesian components.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>A cell uses primitive vectors <span class=\"fl-inline\">\\mathbf a_1=(2,0,0)</span>, <span class=\"fl-inline\">\\mathbf a_2=(1,3,0)</span> and <span class=\"fl-inline\">\\mathbf a_3=(0,1,4)</span>, in ångströms.</p><p><b>(a) (3 points)</b> Identify a base, its area and its normal.</p><p><b>(b) (3 points)</b> Compute the volume by a scalar triple product.</p><p><b>(c) (3 points)</b> Interpret the volume and check the effect of exchanging the first two vectors.</p><p><b>(d) (3 points)</b> Double just the first translation. What volume and how many original lattice points belong to the new cell?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Bond-energy minimum",
-   "prompt": "<p>A model pair potential is <i>U=-A/r+B/r<sup>n</sup></i>.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>The pair potential is <span class=\"fl-inline\">U(r)=-A/r+B/r^n</span> with <span class=\"fl-inline\">A,B&gt;0</span>, <span class=\"fl-inline\">n&gt;1</span> and <span class=\"fl-inline\">r&gt;0</span>.</p><p><b>(a) (3 points)</b> Identify the attractive and repulsive forces.</p><p><b>(b) (3 points)</b> Find the stationary separation.</p><p><b>(c) (3 points)</b> Check stability and predict the effect of increasing <span class=\"fl-inline\">B</span> alone.</p><p><b>(d) (3 points)</b> Why can adding an angular interaction change the preferred crystal even if the isolated pair minimum stays fixed?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Kinetic crystal selection",
-   "prompt": "<p>Particles attach and detach from a growing interface.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>Particles arrive at a growing interface and can detach again. At one class of sites the observed attachment and loss rates over the same patch are <span class=\"fl-inline\">120</span> and <span class=\"fl-inline\">90</span> particles per second.</p><p><b>(a) (3 points)</b> Explain why a particle at a kink often stays longer than one on an open terrace.</p><p><b>(b) (3 points)</b> Compute the net addition over ten seconds at constant rates.</p><p><b>(c) (3 points)</b> How would the rates compare at coexistence?</p><p><b>(d) (3 points)</b> Explain one way stronger supersaturation can increase defects even as growth speeds up.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Nucleation competition",
-   "prompt": "<p>A small crystal embryo forms in a supercooled liquid.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>A spherical crystal embryo forms in a supercooled liquid. Model its free-energy change as <span class=\"fl-inline\">\\Delta G=-aR^3+bR^2</span>, where <span class=\"fl-inline\">a,b&gt;0</span>.</p><p><b>(a) (3 points)</b> Interpret both terms and give their coefficient units.</p><p><b>(b) (3 points)</b> Find and classify the nonzero stationary radius.</p><p><b>(c) (3 points)</b> Find the barrier height and explain the fate of embryos on each side of the maximum.</p><p><b>(d) (3 points)</b> What changes if a favorable substrate effectively halves <span class=\"fl-inline\">b</span> at fixed <span class=\"fl-inline\">a</span> in this model?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
