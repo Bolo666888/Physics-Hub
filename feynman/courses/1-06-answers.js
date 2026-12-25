@@ -442,7 +442,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Canonical position and momentum standard deviations obey the Kennard-Robertson lower bound.</p>",
+  "why": "<p>The commutator of one position component and its conjugate momentum is <span class=\"fl-inline\">[x,p_x]=i\\hbar</span>. Substitute this into the general spread inequality.</p><span class=\"fl-display\">\\sigma_x\\sigma_{p_x}\\ge\\frac{|\\langle[x,p_x]\\rangle|}{2}</span><span class=\"fl-display\">=\\frac{\\hbar}{2}.</span><p>Both sides have dimensions of action. The inequality gives a lower bound on the product.</p>",
   "other": {
    "A": "<p>The inequality direction is reversed.</p>",
    "C": "<p>Their ratio has the wrong dimensions and is not fixed.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-46": {
   "answer": "D",
   "page": 11,
-  "why": "<p><i>σ<sub>x</sub> mσ<sub>v</sub>≥ℏ/2</i> gives <i>σ<sub>x</sub>σ<sub>v</sub>≥ℏ/(2m)</i>.</p>",
+  "why": "<p>Multiplying a random variable by the positive constant <span class=\"fl-inline\">m</span> multiplies its standard deviation by <span class=\"fl-inline\">m</span>. With <span class=\"fl-inline\">p=mv</span>, substitute <span class=\"fl-inline\">\\sigma_p=m\\sigma_v</span> and divide by the mass.</p><span class=\"fl-display\">m\\sigma_x\\sigma_v\\ge\\frac{\\hbar}{2}</span><span class=\"fl-display\">\\sigma_x\\sigma_v\\ge\\frac{\\hbar}{2m}.</span><p>At fixed position spread the velocity bound is smaller for a heavier particle.</p>",
   "other": {
    "A": "<p>Quantum states cannot generally have both spreads zero.</p>",
    "B": "<p>Substitution <i>σ<sub>p</sub>=mσ<sub>v</sub></i> puts mass in the denominator after division.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-47": {
   "answer": "D",
   "page": 11,
-  "why": "<p>It limits which paired distributions can arise from one prepared quantum state.</p>",
+  "why": "<p>Prepare many copies of the same quantum state. Measure position on one ensemble and momentum on another. The two histograms must satisfy <span class=\"fl-inline\">\\sigma_x\\sigma_p\\ge\\hbar/2</span> even when no particle is measured twice. Their centers can both be zero.</p>",
   "other": {
    "A": "<p>It constrains standard deviations, not means; both means may be zero.</p>",
    "B": "<p>Instrument disturbance is a related but distinct problem; the standard relation is about state preparation spreads.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-48": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Gaussian minimum-uncertainty wave packets can saturate the bound, while other states exceed it.</p>",
+  "why": "<p>Take an unchirped Gaussian packet with spatial standard deviation <span class=\"fl-inline\">s</span>. Its Fourier transform gives a momentum spread <span class=\"fl-inline\">\\hbar/(2s)</span>.</p><span class=\"fl-display\">\\sigma_x\\sigma_p=s\\frac{\\hbar}{2s}=\\frac{\\hbar}{2}.</span><p>Both widths are finite. Adding a position-dependent quadratic phase preserves the spatial density while increasing the momentum spread above this minimum.</p>",
   "other": {
    "A": "<p>Two zero spreads would give product zero, violating the bound.</p>",
    "B": "<p>Saturating states exist.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-49": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A shell's available volume grows as <i>4π r<sup>2</sup>dr</i>, altering where radial probability peaks.</p>",
+  "why": "<p>The ground-state density per unit volume falls as <span class=\"fl-inline\">e^{-2r/a_0}</span>. Multiply by the spherical shell volume per unit radius to compare equally thick shells.</p><span class=\"fl-display\">P_r(r)\\propto r^2e^{-2r/a_0}.</span><p>For <span class=\"fl-inline\">r&gt;0</span> the logarithmic slope is <span class=\"fl-inline\">2/r-2/a_0</span>. It changes from positive to negative at <span class=\"fl-inline\">r=a_0</span>. At the origin the spatial density is largest but the shell area vanishes.</p>",
   "other": {
    "A": "<p><i>a<sub>0</sub></i> is a physical scale, not a measurement-dependent radius.</p>",
    "C": "<p>The three-dimensional density is normalized over volume.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Brightness or density depicts where position outcomes are likely across repeated preparations.</p>",
+  "why": "<p>Consider a small region <span class=\"fl-inline\">V</span> of the cloud. Its share of the observations is predicted by integrating the spatial density.</p><span class=\"fl-display\">P(V)=\\int_V|\\psi(\\mathbf r)|^2\\,d^3r.</span><p>Each detection records a position. Repeating the preparation and measurement builds up the pattern represented by the cloud.</p>",
   "other": {
    "A": "<p>The cloud encodes outcome probability, not divisible electron substance.</p>",
    "B": "<p>It is not a blurred record of a definite classical path.</p>",

@@ -537,7 +537,8 @@ Feynman.add('1-06', 'practice', {
     "<i>σ<sub>x</sub>σ<sub>p</sub>≥ℏ/2</i>",
     "<i>σ<sub>x</sub>/σ<sub>p</sub>=ℏ/2</i>",
     "<span class=\"fl-inline\">\\sigma_x+\\sigma_p\\ge\\hbar/2</span>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
@@ -548,7 +549,8 @@ Feynman.add('1-06', 'practice', {
     "<i>σ<sub>x</sub>σ<sub>v</sub>≥ mℏ/2</i>",
     "<i>σ<sub>x</sub>σ<sub>v</sub>≥2m/ℏ</i>",
     "<i>σ<sub>x</sub>σ<sub>v</sub>≥ℏ/(2m)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
@@ -559,7 +561,8 @@ Feynman.add('1-06', 'practice', {
     "The unavoidable mechanical kick from every position-measuring device.",
     "The accuracy of laboratory rulers but not quantum states.",
     "The simultaneous spreads of outcome distributions allowed for identically prepared quantum states."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
@@ -570,7 +573,8 @@ Feynman.add('1-06', 'practice', {
     "Equality is impossible for any normalized quantum state.",
     "Certain minimum-uncertainty states attain equality; many other states have a larger product.",
     "Every state must attain equality exactly."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
@@ -581,7 +585,8 @@ Feynman.add('1-06', 'practice', {
     "Radial shell probability includes the volume factor <i>4π r<sup>2</sup></i>, while spatial density does not.",
     "Probability density is not normalized in three dimensions.",
     "The electron alternates between two different classical orbits."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
@@ -592,7 +597,8 @@ Feynman.add('1-06', 'practice', {
     "A classical trajectory blurred by an imperfect camera.",
     "A visualization of the spatial probability density for position outcomes in repeated identically prepared measurements.",
     "A region outside which the electron has exactly zero probability in every atomic state."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",
