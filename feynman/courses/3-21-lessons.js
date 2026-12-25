@@ -12,7 +12,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Compare neighboring amplitudes with and without a magnetic field. A link from <b><i>r</i></b> to <b><i>r</i></b> <i>+</i> <b><i>a</i></b> acquires the line-integral phase. Expanding links to second order yields the covariant derivative <i>D=</i> ∇ <i>-iq</i> <b><i>A</i></b> <i>/</i>ℏ and kinetic operator <i>(-i</i>ℏ ∇ <i>-q</i> <b><i>A</i></b> <i>)<sup>2</sup>/(2m)</i>. Expanding the square requires operator order because derivatives act on A as well as on <i>ψ</i>.</p>",
+    "body": "<p>In one dimension compare neighboring amplitudes at a common point <span class=\"fl-inline\">x</span>. For the value at <span class=\"fl-inline\">x+a</span>, transport it back along the reverse link. The first-order product is</p><span class=\"fl-display\">e^{-(iq/\\hbar)\\int_x^{x+a}A(s)ds}\\psi(x+a)</span><span class=\"fl-display\">=\\psi(x)+aD_x\\psi(x)+O(a^2),\\quad D_x=\\partial_x-iqA/\\hbar.</span><p>Combining the two neighbors cancels the odd terms. After subtracting twice the central amplitude and dividing by <span class=\"fl-inline\">a^2</span>, the second-order term gives <span class=\"fl-inline\">D_x^2\\psi</span>. Thus the kinetic operator uses <span class=\"fl-inline\">-i\\hbar D_x=p_x-qA</span>. In particular,</p><span class=\"fl-display\">(p_x-qA)^2\\psi=-\\hbar^2\\psi''+iq\\hbar A'\\psi</span><span class=\"fl-display\">{}+2iq\\hbar A\\psi'+q^2A^2\\psi.</span><p>The derivative of <span class=\"fl-inline\">A</span> comes from the link phase itself. In three dimensions sum the corresponding ordered squares over axes.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>A spatially uniform gauge transformation shifts both potentials equally. A physical difference can contribute a relative phase <span class=\"fl-inline\">-q\\int(\\varphi_1-\\varphi_2)dt/\\hbar</span> in a gauge with vanishing path contributions from <span class=\"fl-inline\">\\mathbf A</span>. In another gauge, include the vector-potential terms too. The complete interference result remains unchanged.</p>"
+   },
+   {
+    "heading": "Self-check - Generating potentials without a field",
+    "kind": "check",
+    "body": "<p>Begin with both potentials zero and choose a gauge function <span class=\"fl-inline\">\\chi(x,t)=bxt</span> for constant <span class=\"fl-inline\">b</span>. Find the new potentials, electric field and phase-gradient contribution to mechanical momentum. Does the particle accelerate because of this change?</p>",
+    "answer": "<p>The new potentials are <span class=\"fl-inline\">A_x'=bt</span> and <span class=\"fl-inline\">\\varphi'=-bx</span>. Their electric contributions give <span class=\"fl-inline\">E_x=b-b=0</span>. The extra wavefunction phase <span class=\"fl-inline\">qbxt/\\hbar</span> increases the canonical phase momentum by <span class=\"fl-inline\">qbt</span>, canceled by <span class=\"fl-inline\">-qA'_x</span>. The gauge change produces no acceleration.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The scalar-potential terms cancel because they multiply density equally in the equation and conjugate. Covariant kinetic terms combine into <i>-</i> ∇ <i>·</i> <b><i>j</i></b>. Writing <i>ψ=√(ρ) e<sup>iθ</sup></i> gives <b><i>j</i></b> <i>=ρ(</i>ℏ ∇ <i>θ-q</i> <b><i>A</i></b> <i>)/m</i>. Both density and current are gauge invariant under the paired transformations.</p>",
+    "body": "<p>Form <span class=\"fl-inline\">i\\hbar\\partial_t(\\psi^*\\psi)=\\psi^*H\\psi-\\psi(H\\psi)^*</span>. Real multiplicative terms, including <span class=\"fl-inline\">q\\varphi</span> and <span class=\"fl-inline\">q^2|\\mathbf A|^2/(2m)</span>, cancel. The ordinary Laplacian uses the identity</p><span class=\"fl-display\">\\psi^*\\nabla^2\\psi-\\psi\\nabla^2\\psi^*</span><span class=\"fl-display\">=\\nabla\\cdot(\\psi^*\\nabla\\psi-\\psi\\nabla\\psi^*).</span><p>The terms linear in <span class=\"fl-inline\">\\mathbf A</span> supply <span class=\"fl-inline\">(q/m)\\nabla\\cdot(\\rho\\mathbf A)</span> to the density derivative. Together these contributions give the negative divergence of the current above.</p><p>Writing <span class=\"fl-inline\">\\psi=\\sqrt\\rho\\,e^{i\\theta}</span> cancels the two amplitude derivatives, leaving <span class=\"fl-inline\">\\mathbf j=\\rho(\\hbar\\nabla\\theta-q\\mathbf A)/m</span>. Shifting the phase and potential together preserves this combination and the measured flux.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,12 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>No. A negative current at the left boundary carries probability out to the left. A positive current at the right boundary carries it out to the right. Both contributions decrease the integrated probability, consistent with the two outward normals.</p>"
+   },
+   {
+    "heading": "Self-check - A current that varies in space",
+    "kind": "check",
+    "body": "<p>In a one-dimensional interval <span class=\"fl-inline\">0&lt;x&lt;L</span> the current at one instant is <span class=\"fl-inline\">j(x)=j_0(1-x/L)</span> with <span class=\"fl-inline\">j_0&gt;0</span>. What is the local density change? Check the total rate against the two endpoints.</p>",
+    "answer": "<p>The slope is <span class=\"fl-inline\">-j_0/L</span>, so continuity gives <span class=\"fl-inline\">\\partial_t\\rho=j_0/L</span> throughout the interval. Integrating over length <span class=\"fl-inline\">L</span> yields <span class=\"fl-inline\">dP/dt=j_0</span>. Directly, the left boundary supplies <span class=\"fl-inline\">j(0)=j_0</span> and the right removes <span class=\"fl-inline\">j(L)=0</span>, in agreement with the local calculation.</p>"
    }
   ]
  },
@@ -112,7 +124,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The classical minimally coupled Lagrangian gives canonical momentum <i>∂ L/∂</i> <b><i>v</i></b> <i>=m</i> <b><i>v</i></b> <i>+q</i> <b><i>A</i></b>. Quantization turns canonical momentum into the derivative generator. The Hamiltonian then uses <i>(</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> <i>)<sup>2</sup>/(2m)</i>. If A changes suddenly, the continuous wavefunction and its phase gradient cannot jump instantly, so canonical momentum initially persists while mechanical velocity changes.</p>",
+    "body": "<p>For <span class=\"fl-inline\">L=mv^2/2+q\\mathbf A\\cdot\\mathbf v-q\\varphi</span>, differentiating with respect to velocity gives <span class=\"fl-inline\">\\mathbf p_{\\rm can}=m\\mathbf v+q\\mathbf A</span>. Forming <span class=\"fl-inline\">\\mathbf p_{\\rm can}\\cdot\\mathbf v-L</span> cancels the term linear in <span class=\"fl-inline\">\\mathbf v</span>, leaving the Hamiltonian</p><span class=\"fl-display\">H=\\frac{(\\mathbf p_{\\rm can}-q\\mathbf A)^2}{2m}+q\\varphi.</span><p>Quantization turns the canonical momentum into the derivative generator of coordinate translations. The difference in the numerator determines velocity.</p><p>For a spatially uniform electric pulse represented with <span class=\"fl-inline\">\\nabla\\varphi=0</span>, the Hamiltonian is translation invariant. The canonical momentum stays fixed and the mechanical change is <span class=\"fl-inline\">-q\\Delta\\mathbf A</span>. A pure gauge change would alter the wavefunction phase as well, leaving velocity unchanged.</p>",
     "heading": "Derivation"
    },
    {
@@ -146,6 +158,12 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Now <span class=\"fl-inline\">\\pi_x=p_x+qBy</span> and <span class=\"fl-inline\">\\pi_y=p_y</span>. The term <span class=\"fl-inline\">qB[y,p_y]=i\\hbar qB</span> supplies exactly the same commutator. The uncertainty bound is independent of which of these gauges represents the uniform field.</p>"
+   },
+   {
+    "heading": "Self-check - Following an electron during a pulse",
+    "kind": "check",
+    "body": "<p>An electron begins with zero velocity in a gauge with <span class=\"fl-inline\">\\mathbf A=0</span>. A uniform electric pulse raises <span class=\"fl-inline\">A_x</span> to <span class=\"fl-inline\">A_0&gt;0</span> while <span class=\"fl-inline\">\\nabla\\varphi=0</span>. What are the final canonical and mechanical momenta along <span class=\"fl-inline\">x</span>? Check the direction with the electric force.</p>",
+    "answer": "<p>The canonical component remains at its initial zero. With <span class=\"fl-inline\">q=-e</span>, the mechanical result is <span class=\"fl-inline\">0-(-e)A_0=eA_0</span>. The integrated electric field is <span class=\"fl-inline\">-A_0</span> along <span class=\"fl-inline\">x</span>, so the negative electron charge gives a positive impulse, as required.</p>"
    }
   ]
  },
@@ -162,7 +180,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The polar form separates measurable density from phase. For independent identically occupied bosonic constituents, a common orbital produces a macroscopic field-like amplitude, while fermionic electrons require pairing or a more complete antisymmetric description. In a superconductor, the relevant coherent objects carry pair charge and have an extended collective phase; the order parameter is not the literal wavefunction of one localized electron.</p>",
+    "body": "<p>Write a one-particle amplitude as <span class=\"fl-inline\">\\sqrt\\rho\\,e^{i\\theta}</span>. The integral of <span class=\"fl-inline\">\\rho</span> over a region predicts the fraction of repeated detections there. Relative phase becomes visible when alternatives overlap. A common phase cancels in both the density and the current.</p><p>If <span class=\"fl-inline\">N</span> bosons occupy a common normalized orbital <span class=\"fl-inline\">u</span>, their number density is <span class=\"fl-inline\">N|u|^2</span>. It is useful to collect the number and the amplitude into a field <span class=\"fl-inline\">\\sqrt N\\,u</span>. For electrons one must still respect fermionic antisymmetry. In a conventional superconductor a collective order parameter describes correlations of electron pairs and the stiffness of their shared phase.</p>",
     "heading": "Derivation"
    },
    {
@@ -196,6 +214,12 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The absolute square is unchanged and the gradient of a constant phase is zero. With unchanged vector potential the current is also unchanged. A phase shift relative to a second coherent region can affect the current through a weak link between them.</p>"
+   },
+   {
+    "heading": "Self-check - Counting pairs and electrons",
+    "kind": "check",
+    "body": "<p>A condensate model normalizes its squared field to the number density of electron pairs. A region contains 1500 pairs in that description. What electron count and mobile charge does this represent? Does a uniform phase change alter these quantities?</p>",
+    "answer": "<p>Each pair contributes two electrons and charge <span class=\"fl-inline\">-2e</span>. The counts therefore correspond to 3000 electrons with mobile charge <span class=\"fl-inline\">-3000e</span>, excluding any background charge. A constant phase factor has unit magnitude and leaves both integrals unchanged.</p>"
    }
   ]
  },
