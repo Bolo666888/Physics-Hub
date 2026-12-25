@@ -35,6 +35,17 @@ Feynman.add('3-11', 'lessons', [
    {
     "body": "<p>Magnetic resonance, qubit Hamiltonians, polarization calculus, coupled molecular levels, and any Hermitian two-state model use the Pauli basis.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-05-21.webp\" alt=\"Pauli Bloch Axes · x · y · z · state · the three Pauli operators read the three components of one two-state geometry\"></button><figcaption>Pauli matrices provide three noncommuting operator axes plus the identity component.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An analyzer measures spin along <span class=\"fl-inline\">\\mathbf n=(3,4,0)/5</span>. Construct the positive-output projector and predict its transmission for a beam polarized along <span class=\"fl-inline\">+x</span>.</p><p>Let <span class=\"fl-inline\">N=(3\\sigma_x+4\\sigma_y)/5</span>. Since each Pauli matrix squares to the identity and the two anticommute, <span class=\"fl-inline\">N^2=(9+16)I/25=I</span>. Its possible eigenvalues are <span class=\"fl-inline\">\\pm1</span>. A linear expression that is one on the positive eigenstate and zero on the negative one is</p><span class=\"fl-display\">P_+=\\frac{I+N}{2}=\\frac12\\begin{pmatrix}1&amp;(3-4i)/5\\\\(3+4i)/5&amp;1\\end{pmatrix}.</span><p>The input has <span class=\"fl-inline\">\\langle\\sigma_x\\rangle=1</span> and <span class=\"fl-inline\">\\langle\\sigma_y\\rangle=0</span>. Taking the expectation gives <span class=\"fl-inline\">(1+3/5)/2=0.80</span>. The trace of the projector is one, appropriate for a single selected state.</p>",
+    "heading": "Worked example - Building an analyzer from the Pauli matrices",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What fraction passes for an input along negative <span class=\"fl-inline\">y</span>? Check the complementary output as well.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Now <span class=\"fl-inline\">\\langle N\\rangle=-4/5</span>. The positive projector has expectation <span class=\"fl-inline\">(1-4/5)/2=0.10</span>. The complementary projector <span class=\"fl-inline\">(I-N)/2</span> has expectation 0.90, and the two probabilities sum to one.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-11', 'lessons', [
    {
     "body": "<p>Operator methods support basis transformations, spectral decomposition, time evolution, expectation values, and later position-space quantum mechanics.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-07-16.webp\" alt=\"Operator Evolution · input state · two amplitudes · operator U · matrix action · output state · new amplitudes · basis changes the entries, not the physical operation · matrix multiplication makes a linear physical operation computationally explicit\"></button><figcaption>Completeness connects component evolution, matrix elements, and the abstract Hamiltonian operator.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Find an operator that takes <span class=\"fl-inline\">|-\\rangle</span> into <span class=\"fl-inline\">|+\\rangle</span> with amplitude one and takes <span class=\"fl-inline\">|+\\rangle</span> to zero. Use the action of <span class=\"fl-inline\">\\sigma_x</span> and <span class=\"fl-inline\">\\sigma_y</span> on the <span class=\"fl-inline\">z</span> basis.</p><p>The <span class=\"fl-inline\">x</span> matrix flips either input. The <span class=\"fl-inline\">y</span> matrix gives <span class=\"fl-inline\">i|-\\rangle</span> from <span class=\"fl-inline\">|+\\rangle</span> and <span class=\"fl-inline\">-i|+\\rangle</span> from <span class=\"fl-inline\">|-\\rangle</span>. Multiplying the latter operator by <span class=\"fl-inline\">i</span> makes its contribution cancel the first flip and reinforce the second.</p><span class=\"fl-display\">\\sigma_+=\\frac{\\sigma_x+i\\sigma_y}{2}=|+\\rangle\\langle-|.</span><p>This operator is useful in a transition amplitude. It cannot by itself describe the complete time evolution of an isolated spin because one normalized input is sent to the zero vector.</p>",
+    "heading": "Worked example - Combining spin operators to isolate one transition",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What does <span class=\"fl-inline\">\\sigma_+^\\dagger\\sigma_+</span> measure, and what changes if the order is reversed?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The adjoint maps <span class=\"fl-inline\">|+\\rangle</span> back to <span class=\"fl-inline\">|-\\rangle</span>. The product <span class=\"fl-inline\">\\sigma_+^\\dagger\\sigma_+=|-\\rangle\\langle-|</span> projects onto the initial state from which raising is possible. The reversed product projects onto <span class=\"fl-inline\">|+\\rangle</span> instead.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-11', 'lessons', [
    {
     "body": "<p>Pulse sequences, coherent control, avoided crossings, molecular spectroscopy, and qubit gates are organized by successive two-state rotations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-09-10.webp\" alt=\"Two State Precession · effective field · two energy eigenphases turn a state vector around the Hamiltonian axis\"></button><figcaption>Successive effective-field axes generate ordered rotations in representative two-state space.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A time-independent two-state Hamiltonian is <span class=\"fl-inline\">H=3J\\sigma_x+4J\\sigma_z</span>, with <span class=\"fl-inline\">J&gt;0</span>. Start in <span class=\"fl-inline\">|+z\\rangle</span>. Find the largest possible probability of reaching <span class=\"fl-inline\">|-z\\rangle</span> and the first time it is attained.</p><p>The generator vector has length <span class=\"fl-inline\">5J</span>. In the propagator, the identity and <span class=\"fl-inline\">\\sigma_z</span> terms cannot connect the two different <span class=\"fl-inline\">z</span> states. Only the <span class=\"fl-inline\">\\sigma_x</span> part contributes.</p><span class=\"fl-display\">\\begin{aligned}\\mathcal A_-&amp;=-i\\frac35\\sin(5Jt/\\hbar),\\\\P_-&amp;=\\frac9{25}\\sin^2(5Jt/\\hbar).\\end{aligned}</span><p>The maximum is 0.36 and first occurs at <span class=\"fl-inline\">t=\\pi\\hbar/(10J)</span>. On the Bloch sphere the motion preserves the component along the tilted rotation axis, preventing the initial vector from reaching its antipode.</p>",
+    "heading": "Worked example - Bounding population transfer with a tilted generator",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Turn off only the diagonal term <span class=\"fl-inline\">4J\\sigma_z</span>. What happens to the maximum transfer and its first arrival time?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The rotation axis is now transverse to the initial direction, so <span class=\"fl-inline\">P_-=\\sin^2(3Jt/\\hbar)</span> reaches one. Its first maximum is at <span class=\"fl-inline\">\\pi\\hbar/(6J)</span>. The smaller energy gap makes the oscillation slower while allowing complete transfer.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-11', 'lessons', [
    {
     "body": "<p>Polarimetry, wave plates, quantum communication, helicity measurements, and single-photon interference use changes between polarization bases.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-11-11.webp\" alt=\"Photon Polarization · filter · linear basis · linear and circular polarizations are coherent bases of the same two-state photon\"></button><figcaption>Linear and circular photon bases are linked by amplitudes and relative phases.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Use <span class=\"fl-inline\">|R\\rangle=(|x\\rangle+i|y\\rangle)/\\sqrt2</span> and <span class=\"fl-inline\">|L\\rangle=(|x\\rangle-i|y\\rangle)/\\sqrt2</span>. A photon is prepared in <span class=\"fl-inline\">(|R\\rangle+e^{i\\delta}|L\\rangle)/\\sqrt2</span>. What linear polarizer transmits it with certainty?</p><p>Expand the two circular states. The <span class=\"fl-inline\">x</span> coefficient is <span class=\"fl-inline\">(1+e^{i\\delta})/2</span> and the <span class=\"fl-inline\">y</span> coefficient is <span class=\"fl-inline\">i(1-e^{i\\delta})/2</span>. Factoring out the shared phase gives</p><span class=\"fl-display\">|\\psi\\rangle=e^{i\\delta/2}\\left[\\cos(\\delta/2)|x\\rangle+\\sin(\\delta/2)|y\\rangle\\right].</span><p>A polarizer at angle <span class=\"fl-inline\">\\delta/2</span> to <span class=\"fl-inline\">x</span> transmits it completely. For <span class=\"fl-inline\">\\delta=120^\\circ</span> the axis is <span class=\"fl-inline\">60^\\circ</span>, even though a circular analyzer sees equal right and left probabilities for every value of <span class=\"fl-inline\">\\delta</span>.</p>",
+    "heading": "Worked example - Reading a linear direction from circular amplitudes",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A plate increases only the phase of the left component by <span class=\"fl-inline\">\\pi</span>. What happens at the original matched linear polarizer?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The linear polarization rotates by <span class=\"fl-inline\">\\pi/2</span>. Its overlap with the original linear direction vanishes, so an ideal polarizer that was fully transmitting becomes completely blocking.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-11', 'lessons', [
    {
     "body": "<p>Flavor oscillations, unstable-state effective Hamiltonians, lifetime eigenstates, and interference tests all extend this two-state logic.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-13-15.webp\" alt=\"Kaon Mixing · K zero · strangeness + · anti-K zero · strangeness - · short decay long decay · mixing plus unequal decay widths · an effective non-Hermitian two-state model tracks oscillation and survival\"></button><figcaption>Flavor states split into short- and long-lived coherent combinations in the simplified model.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In the simplified neutral-kaon model, one eigencomponent acquires the factor <span class=\"fl-inline\">z=e^{-\\beta t}e^{-i\\alpha t}</span> while the other stays unchanged. For an initially tagged <span class=\"fl-inline\">K^0</span>, take an instant with <span class=\"fl-inline\">z=-1/2</span>. What fraction of the original beam is detected as <span class=\"fl-inline\">\\overline K^0</span>, and what fraction of survivors is that?</p><p>The two flavor amplitudes are <span class=\"fl-inline\">(z+1)/2</span> and <span class=\"fl-inline\">(z-1)/2</span>. At this instant they are <span class=\"fl-inline\">1/4</span> and <span class=\"fl-inline\">-3/4</span>.</p><span class=\"fl-display\">P_K=1/16,\\qquad P_{\\bar K}=9/16,\\qquad P_{\\rm surv}=10/16.</span><p>The converted fraction of the original beam is <span class=\"fl-inline\">9/16</span>. Among the undecayed particles the fraction is <span class=\"fl-inline\">(9/16)/(10/16)=0.90</span>. The remaining <span class=\"fl-inline\">6/16</span> of the initial probability belongs to decay products outside the two-state description.</p>",
+    "heading": "Worked example - Reporting conversion among the kaons that survive",
+    "kind": "example"
+   },
+   {
+    "body": "<p>In this model, let the decaying component become negligible. What limiting conversion fraction do you expect among survivors, and why is it different from the unconditional fraction?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Setting <span class=\"fl-inline\">z=0</span> gives <span class=\"fl-inline\">1/4</span> in each flavor and survival probability <span class=\"fl-inline\">1/2</span>. Half of the survivors therefore have the opposite flavor. This limit treats the longer-lived component as stable over the interval of interest.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-11', 'lessons', [
    {
     "body": "<p>Atomic spectra, coupled networks, molecular orbitals, numerical diagonalization, degenerate perturbation theory, and state propagation use the N-state eigenproblem.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-15-28.webp\" alt=\"N State Spectrum · state 1 · state 2 · state 3 · state 4 · state 5 · diagonalizing an N by N Hamiltonian finds stationary mixtures and their energies\"></button><figcaption>An N-state Hamiltonian is resolved into real-energy orthogonal modes when it is Hermitian.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Three basis states have the same diagonal energy <span class=\"fl-inline\">E_0</span> and every off-diagonal matrix element equals <span class=\"fl-inline\">J</span>. Find the stationary energies without expanding a cubic determinant.</p><p>Act on a column <span class=\"fl-inline\">(a,b,c)</span> and put <span class=\"fl-inline\">S=a+b+c</span>. The first component of the result is <span class=\"fl-inline\">(E_0-J)a+JS</span>, and the others follow by cyclic permutation. For the normalized equal column <span class=\"fl-inline\">(1,1,1)/\\sqrt3</span> every row adds two neighbor amplitudes, giving energy <span class=\"fl-inline\">E_0+2J</span>.</p><p>For every vector satisfying <span class=\"fl-inline\">S=0</span>, the common term vanishes and the energy is <span class=\"fl-inline\">E_0-J</span>. This one linear constraint leaves two independent states. The sum of the three energies is <span class=\"fl-inline\">3E_0</span>, matching the trace.</p>",
+    "heading": "Worked example - A degenerate subspace hidden in three coupled sites",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Starting with the first site occupied, what probability would an energy measurement assign to the doubly degenerate level for <span class=\"fl-inline\">J\\ne0</span>? Must you choose a particular pair of eigenvectors in that subspace?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The overlap with the unique symmetric eigenvector is <span class=\"fl-inline\">1/\\sqrt3</span>, giving probability <span class=\"fl-inline\">1/3</span>. Completeness places the remaining <span class=\"fl-inline\">2/3</span> in the degenerate subspace. Any orthonormal pair spanning it yields the same sum of probabilities.</p>"
    }
   ]
  },
