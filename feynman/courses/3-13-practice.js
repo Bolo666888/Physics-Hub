@@ -674,25 +674,29 @@ Feynman.add('3-13', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Defect matching",
-   "prompt": "<p>One site has on-site energy <i>E<sub>0</sub>+F</i>, and a Bloch wave arrives from the left.</p><p><b>(a) (3 points)</b> Write the incident-plus-reflected and transmitted scattering ansatz for one on-site defect <i>F</i> at <i>n=0</i>.</p><p><b>(b) (3 points)</b> Use the unique defect-site amplitude to derive <i>γ=1+β</i> and then solve for <i>β</i> and <i>γ</i>.</p><p><b>(c) (3 points)</b> Substitute both amplitudes into the defect recurrence and verify their <i>F=0</i> and <i>|F|&gt;&gt; A</i> limits.</p><p><b>(d) (3 points)</b> If the two bonds adjacent to the defect also change, identify the additional matching equations needed.</p>"
+   "prompt": "<p>One site has on-site energy <i>E<sub>0</sub>+F</i>, and a Bloch wave arrives from the left.</p><p><b>(a) (3 points)</b> Write the incident-plus-reflected and transmitted scattering ansatz for one on-site defect <i>F</i> at <i>n=0</i>.</p><p><b>(b) (3 points)</b> Use the unique defect-site amplitude to derive <i>γ=1+β</i> and then solve for <i>β</i> and <i>γ</i>.</p><p><b>(c) (3 points)</b> Substitute both amplitudes into the defect recurrence and verify their <i>F=0</i> and <i>|F|&gt;&gt; A</i> limits.</p><p><b>(d) (3 points)</b> If the two bonds adjacent to the defect also change, identify the additional matching equations needed.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Elastic flux audit",
-   "prompt": "<p>Reflection and transmission probabilities are inferred from the single-defect amplitudes.</p><p><b>(a) (3 points)</b> Define incident, reflected, and transmitted lattice currents for the single-defect state.</p><p><b>(b) (3 points)</b> Derive <i>R</i> and <i>T</i> from <i>β</i> and <i>γ</i> for identical asymptotic leads and prove <i>R+T=1</i>.</p><p><b>(c) (3 points)</b> Check <i>F=0</i>, <i>|F|&gt;&gt; A</i>, and the band-edge limit at fixed nonzero <i>F</i>.</p><p><b>(d) (3 points)</b> Explain how unequal outgoing velocity or an imaginary absorbing defect changes the flux formula.</p>"
+   "prompt": "<p>Reflection and transmission probabilities are inferred from the single-defect amplitudes.</p><p><b>(a) (3 points)</b> Define incident, reflected, and transmitted lattice currents for the single-defect state.</p><p><b>(b) (3 points)</b> Derive <i>R</i> and <i>T</i> from <i>β</i> and <i>γ</i> for identical asymptotic leads and prove <i>R+T=1</i>.</p><p><b>(c) (3 points)</b> Check <i>F=0</i>, <i>|F|&gt;&gt; A</i>, and the band-edge limit at fixed nonzero <i>F</i>.</p><p><b>(d) (3 points)</b> Explain how unequal outgoing velocity or an imaginary absorbing defect changes the flux formula.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Weak-defect expansion",
-   "prompt": "<p>The defect strength is small compared with the kinetic scale away from a band edge.</p><p><b>(a) (3 points)</b> Assume <i>|F|&lt;&lt;2A|sin(kb)|</i> and expand the reflection amplitude through first order in <i>F</i>.</p><p><b>(b) (3 points)</b> Derive the leading reflected probability and the first-order transmitted phase shift.</p><p><b>(c) (3 points)</b> Show why the approximation fails as a fixed defect approaches a band edge even when <i>F</i> is small.</p><p><b>(d) (3 points)</b> For two separated weak defects, state which reflection amplitudes must be added and which propagation phase separates them.</p>"
+   "prompt": "<p>The defect strength is small compared with the kinetic scale away from a band edge.</p><p><b>(a) (3 points)</b> Assume <i>|F|&lt;&lt;2A|sin(kb)|</i> and expand the reflection amplitude through first order in <i>F</i>.</p><p><b>(b) (3 points)</b> Derive the leading reflected probability and the first-order transmitted phase shift.</p><p><b>(c) (3 points)</b> Show why the approximation fails as a fixed defect approaches a band edge even when <i>F</i> is small.</p><p><b>(d) (3 points)</b> For two separated weak defects, state which reflection amplitudes must be added and which propagation phase separates them.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Strong-defect limit",
-   "prompt": "<p>The magnitude <i>|F|</i> is much larger than <i>A</i> for a wave inside the band.</p><p><b>(a) (3 points)</b> Take <i>|F|&gt;&gt; A</i> in the exact single-defect amplitudes and find the limiting <i>β</i> and <i>γ</i>.</p><p><b>(b) (3 points)</b> Determine the reflected phase and the leading transmitted-amplitude correction in powers of <i>A/F</i>.</p><p><b>(c) (3 points)</b> Verify <i>R→1</i>, <i>T→0</i>, and current remains conserved.</p><p><b>(d) (3 points)</b> Compare the strong on-site defect with a physically cut bond and state which phase-sensitive observation can distinguish their boundary conditions.</p>"
+   "prompt": "<p>The magnitude <i>|F|</i> is much larger than <i>A</i> for a wave inside the band.</p><p><b>(a) (3 points)</b> Take <i>|F|&gt;&gt; A</i> in the exact single-defect amplitudes and find the limiting <i>β</i> and <i>γ</i>.</p><p><b>(b) (3 points)</b> Determine the reflected phase and the leading transmitted-amplitude correction in powers of <i>A/F</i>.</p><p><b>(c) (3 points)</b> Verify <i>R→1</i>, <i>T→0</i>, and current remains conserved.</p><p><b>(d) (3 points)</b> Compare the strong on-site defect with a physically cut bond and state which phase-sensitive observation can distinguish their boundary conditions.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
