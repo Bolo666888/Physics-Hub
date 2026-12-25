@@ -455,17 +455,17 @@ Feynman.add('2-42', 'lessons', [
   "page": 18,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> On a sphere of radius <i>R</i>, find circumference of a geodesic circle of radius <i>r</i>.</p><p><b>Plan.</b> Use polar angle <i>θ=r/R</i>.</p><p><b>Solution.</b> <i>C=2π Rsin(r/R)</i>, smaller than <i>2π r</i> for <i>0&lt;r&lt;π R</i>.</p><p><b>Interpretation.</b> Internal circumference-radius measurements reveal positive curvature.</p><p><b>Verification.</b> For <i>r/R&lt;&lt;1</i>, <i>C≈2π r[1-r<sup>2</sup>/(6R<sup>2</sup>)]</i>.</p><p><b>Extension.</b> Compare with a negatively curved surface.</p>",
+    "body": "<p><b>Problem.</b> Find the circumference of a geodesic circle of radius <span class=\"fl-inline\">r</span> on a sphere of radius <span class=\"fl-inline\">R</span>. How does it compare with the flat result?</p><p><b>Solution.</b> Put the center at the north pole. Traveling arc length <span class=\"fl-inline\">r</span> along each meridian reaches polar angle <span class=\"fl-inline\">\\theta=r/R</span>. The parallel there has ordinary radius <span class=\"fl-inline\">R\\sin\\theta</span>, so</p><span class=\"fl-display\">C(r)=2\\pi R\\sin(r/R)\\simeq2\\pi r\\left(1-\\frac{r^2}{6R^2}\\right).</span><p>The approximation uses <span class=\"fl-inline\">r\\ll R</span>. The exact circumference is smaller than <span class=\"fl-inline\">2\\pi r</span> for <span class=\"fl-inline\">0&lt;r&lt;\\pi R</span>.</p><p><b>Extension.</b> On the hyperbolic plane with constant curvature <span class=\"fl-inline\">-1/R^2</span>, the corresponding circumference is <span class=\"fl-inline\">2\\pi R\\sinh(r/R)</span>. Its small-circle correction is <span class=\"fl-inline\">+r^2/(6R^2)</span> in the parentheses, increasing the circumference.</p>",
     "heading": "Worked Example 1 - Spherical circumference",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Construct a triangle from the north pole and two equatorial meridians separated by a quarter turn.</p><p><b>Plan.</b> Use great circles as geodesics.</p><p><b>Solution.</b> All three angles are <i>π/2</i>, so the sum is <i>3π/2</i> and the excess is <i>π/2</i>.</p><p><b>Interpretation.</b> Positive-curvature triangles exceed the Euclidean angle sum.</p><p><b>Verification.</b> The enclosed area is one eighth of a sphere, <i>A=π R<sup>2</sup>/2</i>, and <i>A/R<sup>2</sup>=π/2</i>.</p><p><b>Extension.</b> Shrink the triangle and track the excess.</p>",
+    "body": "<p><b>Problem.</b> Join the north pole to two equatorial points a quarter turn apart. Complete the triangle along the equator and find its angular excess and area.</p><p><b>Solution.</b> The meridians are great circles meeting at <span class=\"fl-inline\">\\pi/2</span>. Each meets the equator at a right angle as well. Hence</p><span class=\"fl-display\">\\alpha+\\beta+\\gamma-\\pi=3\\frac\\pi2-\\pi=\\frac\\pi2.</span><p>The triangle occupies an eighth of the sphere, so <span class=\"fl-inline\">A=4\\pi R^2/8=\\pi R^2/2</span>. The constant-curvature relation <span class=\"fl-inline\">A/R^2=\\pi/2</span> agrees.</p><p><b>Check.</b> Halving the longitude separation halves both area and excess. As any small geodesic triangle shrinks at fixed curvature, its excess tends to zero in proportion to its area.</p>",
     "heading": "Worked Example 2 - Three-right-angle triangle",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A sheet is rolled into a cylinder without stretching. Is its surface intrinsically curved?</p><p><b>Plan.</b> Test whether local distances can be unrolled isometrically.</p><p><b>Solution.</b> The cylinder has zero Gaussian curvature away from seams: unrolling preserves local distances and Euclidean triangles.</p><p><b>Interpretation.</b> Extrinsic bending is not intrinsic curvature.</p><p><b>Verification.</b> A sphere cannot be flattened this way.</p><p><b>Extension.</b> Discuss the global noncontractible loop around a complete cylinder.</p>",
+    "body": "<p><b>Problem.</b> A flat sheet is rolled into a cylinder without stretching. Does its surface acquire intrinsic curvature?</p><p><b>Solution.</b> Let <span class=\"fl-inline\">R</span> be the cylinder radius, <span class=\"fl-inline\">\\phi</span> its angle and <span class=\"fl-inline\">z</span> its axial coordinate. The unrolled distance around the cylinder is <span class=\"fl-inline\">x=R\\phi</span>.</p><span class=\"fl-display\">d\\ell^2=R^2d\\phi^2+dz^2=dx^2+dz^2.</span><p>This is a Euclidean metric on each unwrapped patch, so the Gaussian curvature is zero. The bending of the sheet in space is extrinsic. A sphere fails this test because its geodesic circumferences differ from their flat values.</p><p><b>Extension.</b> On the complete cylinder, <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">x+2\\pi R</span> label the same point at a given height. A loop winding once around it cannot contract to a point on the cylindrical surface even though the metric is locally flat.</p>",
     "heading": "Worked Example 3 - Cylinder audit",
     "kind": "example"
    },
@@ -518,13 +518,13 @@ Feynman.add('2-42', 'lessons', [
     "body": "<p><b>Question.</b> Can a cylinder be bent yet intrinsically flat?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. It is extrinsically curved but can be unrolled without changing its local metric.</p>"
+    "answer": "<p><b>Answer.</b> Yes. The arc-length coordinate <span class=\"fl-inline\">x=R\\phi</span> turns the cylinder’s metric into <span class=\"fl-inline\">dx^2+dz^2</span> on a patch. Unrolling that patch preserves lengths and angles despite the visible bending.</p>"
    },
    {
     "body": "<p><b>Question.</b> Can curvature be detected without looking from outside?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes, through internal circumference, angle, parallel-transport, or geodesic-deviation measurements.</p>"
+    "answer": "<p><b>Answer.</b> Yes. Measure a geodesic radius <span class=\"fl-inline\">r</span> and circumference <span class=\"fl-inline\">C</span> entirely on the surface. A small-circle deficit from <span class=\"fl-inline\">2\\pi r</span> indicates positive curvature. Geodesic triangle angles and parallel transport around a loop offer independent tests.</p>"
    },
    {
     "body": "<p><b>Question.</b> What remains after choosing a freely falling frame at one event?</p>",
