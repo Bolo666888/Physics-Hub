@@ -140,7 +140,7 @@ Feynman.add('1-48', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A medium obeys <i>ω=ck+α k<sup>2</sup></i>, where <i>c</i> is a speed and <i>α</i> has suitable units. Find phase and group velocities.</p><p><b>Solution.</b> For a component at <i>k</i>,</p><span class=\"fl-display\">v_p=\\frac{\\omega }k=c+ak,\\quad  v_g=\\frac{d\\omega }{dk}=c+2ak</span><p>They differ whenever <i>α k≠0</i>. Their units agree because <i>α k</i> must have units of speed.</p><p><b>Limit check.</b> When <i>α→0</i>, the relation becomes linear and both velocities become <i>c</i>.</p>",
+    "body": "<p><b>Problem.</b> A medium obeys <i>ω=ck+α k<sup>2</sup></i>, where <i>c</i> is a speed and <i>α</i> has suitable units. Find phase and group velocities.</p><p><b>Solution.</b> At <span class=\"fl-inline\">k&gt;0</span>, divide the dispersion relation by <span class=\"fl-inline\">k</span> for the phase velocity. For the group velocity use the local slope. Differentiating the quadratic term brings down the power of two, giving</p><span class=\"fl-display\">v_p=\\frac{\\omega }k=c+\\alpha k,\\quad v_g=\\frac{d\\omega }{dk}=c+2\\alpha k</span><p>The envelope gains on a crest at the signed rate <span class=\"fl-inline\">v_g-v_p=\\alpha k</span>. Since <span class=\"fl-inline\">\\alpha k^2</span> has units of inverse time, <span class=\"fl-inline\">[\\alpha]=\\mathrm{m^2/s}</span> and the difference is a velocity.</p><p><b>Limit check.</b> When <i>α→0</i>, the relation becomes linear and both velocities become <i>c</i>.</p>",
     "heading": "Worked Example 9 - Group velocity from a dispersion relation",
     "kind": "example"
    },
