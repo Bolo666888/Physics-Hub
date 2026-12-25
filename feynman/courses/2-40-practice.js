@@ -646,31 +646,36 @@ Feynman.add('2-40', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Nozzle acceleration",
-   "prompt": "<p>A steady incompressible stream passes through a gradually narrowing tube.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A horizontal nozzle gradually contracts from <span class=\"fl-inline\">A_1</span> to <span class=\"fl-inline\">A_2=A_1/2</span>. Steady water flow has density <span class=\"fl-inline\">1000\\,\\mathrm{kg/m^3}</span> and inlet speed <span class=\"fl-inline\">2.0\\,\\mathrm{m/s}</span>. Use a uniform speed at each section.</p><p><b>(a) (3 points)</b> Use continuity to predict the throat speed.</p><p><b>(b) (3 points)</b> Integrate the inviscid streamwise momentum equation.</p><p><b>(c) (3 points)</b> Calculate the ideal pressure drop.</p><p><b>(d) (3 points)</b> If the area then returns to <span class=\"fl-inline\">A_1</span> with a total mechanical loss of <span class=\"fl-inline\">1.5\\,\\mathrm{J/kg}</span> from inlet to outlet, how much pressure is lost overall?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Bernoulli from Euler",
-   "prompt": "<p>A steady inviscid constant-density flow moves under conservative force.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A steady inviscid fluid of uniform density moves under a conservative force <span class=\"fl-inline\">-\\nabla\\phi</span> per unit mass.</p><p><b>(a) (3 points)</b> Write Euler's equation and the identity for convective acceleration.</p><p><b>(b) (3 points)</b> Derive an equation for the gradient of the Bernoulli function.</p><p><b>(c) (3 points)</b> Show that it is constant along a streamline.</p><p><b>(d) (3 points)</b> What does zero vorticity add in a connected region?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Bernoulli from energy",
-   "prompt": "<p>Fluid crosses two sections of a steady stream tube.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>Consider a narrow, steady, lossless stream tube of incompressible fluid. Each of two sections has nearly uniform pressure and velocity. No shaft work is done.</p><p><b>(a) (3 points)</b> Determine the pressure work done on the fluid in time <span class=\"fl-inline\">dt</span>.</p><p><b>(b) (3 points)</b> Divide by the mass transported and account for kinetic and potential energies.</p><p><b>(c) (3 points)</b> State the resulting Bernoulli relation and explain why pressure contributes.</p><p><b>(d) (3 points)</b> For steady barotropic flow with varying density, what replaces <span class=\"fl-inline\">p/\\rho</span>?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Tank discharge",
-   "prompt": "<p>A broad reservoir drains through a small sharp-edged opening.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A broad open reservoir drains through a sharp-edged hole of area <span class=\"fl-inline\">2.0\\,\\mathrm{cm^2}</span> at depth <span class=\"fl-inline\">1.25\\,\\mathrm m</span>. Use <span class=\"fl-inline\">g=9.8\\,\\mathrm{m/s^2}</span> and a quasi-steady description.</p><p><b>(a) (3 points)</b> Set up the ideal energy balance between the free surface and the jet.</p><p><b>(b) (3 points)</b> Find the ideal exit speed and geometric volume rate.</p><p><b>(c) (3 points)</b> Explain why the measured rate may be smaller.</p><p><b>(d) (3 points)</b> Calculate the rate for a discharge coefficient of <span class=\"fl-inline\">0.62</span>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Pitot tube",
-   "prompt": "<p>A probe creates a stagnation point in a low-speed incompressible stream.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A Pitot probe brings a low-speed air stream to rest at its forward opening. A separate static port at the same height measures the undisturbed pressure. Use density <span class=\"fl-inline\">1.20\\,\\mathrm{kg/m^3}</span> and a pressure difference of <span class=\"fl-inline\">240\\,\\mathrm{Pa}</span>.</p><p><b>(a) (3 points)</b> Identify the two points to connect by Bernoulli's equation.</p><p><b>(b) (3 points)</b> Relate stagnation pressure to static pressure and upstream speed.</p><p><b>(c) (3 points)</b> Compute the speed and check its units.</p><p><b>(d) (3 points)</b> Why does the same inversion become inaccurate at appreciable Mach number?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
