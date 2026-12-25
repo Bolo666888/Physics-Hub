@@ -2,201 +2,201 @@ Feynman.add('2-13', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Use all fields and the particle velocity from the same frame. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>A stationary test charge measures the electric term <span class=\"fl-inline\">q\\mathbf E</span>. Giving it velocity <span class=\"fl-inline\">\\mathbf v</span> adds a transverse force <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>. Both fields and the velocity must be evaluated at the same event in one frame.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Use all fields and the particle velocity from the same frame. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The magnetic force is always parallel to velocity.\" That conflicts with the governing idea: Use all fields and the particle velocity from the same frame. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Use all fields and the particle velocity from the same frame. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>A stationary charge in a nonzero electric field already experiences a force.</p>",
+   "C": "<p>For a nonzero cross product the magnetic force is perpendicular to the velocity.</p>",
+   "D": "<p>The order and orientation of the two vectors determine the direction of the magnetic term.</p>"
   }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Use all fields and the particle velocity from the same frame. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>With the motion and the source fields unchanged, replacing <span class=\"fl-inline\">q</span> by <span class=\"fl-inline\">-q</span> multiplies the entire Lorentz force by <span class=\"fl-inline\">-1</span>. In contrast, reversing just the velocity reverses only the magnetic term.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Use all fields and the particle velocity from the same frame. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The magnetic force is always parallel to velocity.\" That conflicts with the governing idea: Use all fields and the particle velocity from the same frame. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Use all fields and the particle velocity from the same frame. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Changing the sign of a test charge compares two experiments and does not imply charge creation.</p>",
+   "B": "<p>For a nonzero cross product the magnetic force is perpendicular to the velocity.</p>",
+   "C": "<p>The force depends explicitly on the charge and on fields and velocity measured in a common frame.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 5,
-  "why": "<p>A cross product is perpendicular to the velocity. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Instantaneous power is force dotted with velocity. Since <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> is perpendicular to <span class=\"fl-inline\">\\mathbf v</span>, the magnetic contribution <span class=\"fl-inline\">q(\\mathbf v\\times\\mathbf B)\\cdot\\mathbf v</span> is zero, including the case of a vanishing cross product.</p>",
   "other": {
-   "B": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: A cross product is perpendicular to the velocity. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"Zero magnetic power requires zero magnetic force.\" That conflicts with the governing idea: A cross product is perpendicular to the velocity. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: A cross product is perpendicular to the velocity. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>A transverse force rotates the velocity vector. Power measures change in speed through the component along the motion.</p>",
+   "C": "<p>A centripetal force changes direction of motion while doing zero instantaneous work.</p>",
+   "D": "<p>For oblique motion the cross product is still perpendicular to the velocity, even though the force can be nonzero.</p>"
   }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 6,
-  "why": "<p>A cross product is perpendicular to the velocity. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>In a uniform field perpendicular to the initial velocity, the magnetic force continually turns the momentum. Without other forces the trajectory is circular. The speed stays constant because no kinetic energy is transferred by this transverse force.</p>",
   "other": {
-   "A": "<p>This option says \"Zero magnetic power requires zero magnetic force.\" That conflicts with the governing idea: A cross product is perpendicular to the velocity. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: A cross product is perpendicular to the velocity. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: A cross product is perpendicular to the velocity. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>A centripetal force changes direction of motion while doing zero instantaneous work.</p>",
+   "B": "<p>The turning rate depends on field strength and charge even when the magnetic power is zero.</p>",
+   "C": "<p>Turning a trajectory changes the momentum of a particle while leaving its electric charge intact.</p>"
   }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Derive units from <i>F=|q|vB</i>. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>For perpendicular motion the magnitude is <span class=\"fl-inline\">F=|q|vB</span>. Solve for <span class=\"fl-inline\">B</span> to get force divided by charge and speed. In SI this gives <span class=\"fl-inline\">\\mathrm T=\\mathrm{N\\,s/(C\\,m)}</span>.</p>",
   "other": {
-   "A": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Derive units from <i>F=|q|vB</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"One tesla is one newton per coulomb.\" That conflicts with the governing idea: Derive units from <i>F=|q|vB</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Derive units from <i>F=|q|vB</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>From <span class=\"fl-inline\">F=ILB</span>, field strength has units of force per current per length.</p>",
+   "C": "<p>A newton per coulomb measures electric field. Magnetic field requires division by speed as well.</p>",
+   "D": "<p>A joule per coulomb is a volt, which measures electric potential difference.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Derive units from <i>F=|q|vB</i>. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Multiplying <span class=\"fl-inline\">\\mathrm{N\\,s/(C\\,m)}</span> by <span class=\"fl-inline\">\\mathrm{m/s}</span> cancels time and length, leaving <span class=\"fl-inline\">\\mathrm{N/C}</span>. This is the unit of electric field, as required before adding <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> to <span class=\"fl-inline\">\\mathbf E</span>.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Derive units from <i>F=|q|vB</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"One tesla is one newton per coulomb.\" That conflicts with the governing idea: Derive units from <i>F=|q|vB</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Derive units from <i>F=|q|vB</i>. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Dimensional consistency of two force terms makes no change to charge conservation.</p>",
+   "B": "<p>A newton per coulomb measures electric field. Magnetic field requires division by speed as well.</p>",
+   "D": "<p>Equal dimensions permit addition but do not make the numerical forces independent of their sources.</p>"
   }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Carrier sign is already included in the formula. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>In a short time <span class=\"fl-inline\">dt</span> a surface of area <span class=\"fl-inline\">A</span> normal to the drift is crossed by carriers from a volume <span class=\"fl-inline\">Av\\,dt</span>. Multiplying by number density <span class=\"fl-inline\">n</span> and signed charge <span class=\"fl-inline\">q</span> gives <span class=\"fl-inline\">\\mathbf j=nq\\mathbf v</span> after division by area and time.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Carrier sign is already included in the formula. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Carrier sign is already included in the formula. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"Current direction always equals negative-carrier velocity.\" That conflicts with the governing idea: Carrier sign is already included in the formula. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Even an electrically neutral metal can carry current because electrons and ions have different velocities.</p>",
+   "B": "<p>The direction of drift and the sign of the charge both matter.</p>",
+   "C": "<p>A negative carrier’s signed charge reverses the direction of its contribution to conventional current.</p>"
   }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Carrier sign is already included in the formula. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>For electrons <span class=\"fl-inline\">q=-e</span>, so the current density is <span class=\"fl-inline\">-ne\\mathbf v_{\\rm drift}</span>. If electrons move to the left, conventional current points to the right. Moving negative charge left has the same charge-transfer sign as moving positive charge right.</p>",
   "other": {
-   "A": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Carrier sign is already included in the formula. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Carrier sign is already included in the formula. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"Current direction always equals negative-carrier velocity.\" That conflicts with the governing idea: Carrier sign is already included in the formula. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Changing either the charge per particle or its drift changes current density.</p>",
+   "B": "<p>The sign convention records which charge crosses a surface and is consistent with conservation.</p>",
+   "C": "<p>A negative carrier’s signed charge reverses the direction of its contribution to conventional current.</p>"
   }
  },
  "MCQ-09": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Current counts normal charge flow through a surface. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>During a short time only the normal displacement of carriers takes them from one side of a surface to the other. Add the signed contributions <span class=\"fl-inline\">\\mathbf j\\cdot\\hat{\\mathbf n}\\,dA</span> over the surface to obtain current in amperes.</p>",
   "other": {
-   "B": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Current counts normal charge flow through a surface. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Current counts normal charge flow through a surface. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"Only the tangential component of current density contributes.\" That conflicts with the governing idea: Current counts normal charge flow through a surface. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>A signed current requires a choice of positive surface normal.</p>",
+   "C": "<p>A uniform perpendicular current density across a flat area gives a finite current <span class=\"fl-inline\">jA</span>.</p>",
+   "D": "<p>Tangential motion is along the surface and transports no charge through it.</p>"
   }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Current counts normal charge flow through a surface. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Reversing <span class=\"fl-inline\">\\hat{\\mathbf n}</span> changes the sign of every dot product in the integral. The carriers continue moving as before. The numerical sign changes because we changed which way through the surface counts as positive.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Current counts normal charge flow through a surface. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"Only the tangential component of current density contributes.\" That conflicts with the governing idea: Current counts normal charge flow through a surface. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Current counts normal charge flow through a surface. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Changing the reference direction changes the bookkeeping sign and leaves the actual charge motion unchanged.</p>",
+   "B": "<p>Tangential motion is along the surface and transports no charge through it.</p>",
+   "C": "<p>The magnitude of the flux depends on the current density and on the chosen area.</p>"
   }
  },
  "MCQ-11": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Use an outward-normal inventory ledger. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>During <span class=\"fl-inline\">dt</span>, outward conventional current <span class=\"fl-inline\">I_{\\rm out}</span> carries signed charge <span class=\"fl-inline\">I_{\\rm out}\\,dt</span> out of the region. With no creation of charge inside, the change in enclosed charge is its negative. Thus <span class=\"fl-inline\">dQ_{\\rm in}/dt=-I_{\\rm out}</span>.</p>",
   "other": {
-   "A": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Use an outward-normal inventory ledger. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"Positive outward current increases enclosed positive charge.\" That conflicts with the governing idea: Use an outward-normal inventory ledger. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Use an outward-normal inventory ledger. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>The minus sign assumes an outward normal on a specified closed surface.</p>",
+   "B": "<p>Positive charge flowing outward is subtracted from the enclosed total.</p>",
+   "C": "<p>During discharge the net outward current and the rate of charge change can both be nonzero.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Use an outward-normal inventory ledger. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>A net outward current of <span class=\"fl-inline\">2\\,\\mathrm A</span> sustained for <span class=\"fl-inline\">3\\,\\mathrm s</span> lowers enclosed charge by <span class=\"fl-inline\">6\\,\\mathrm C</span>. The region can lose positive charge or gain negative charge. Both changes have the same sign.</p>",
   "other": {
-   "A": "<p>This option says \"Positive outward current increases enclosed positive charge.\" That conflicts with the governing idea: Use an outward-normal inventory ledger. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Use an outward-normal inventory ledger. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Use an outward-normal inventory ledger. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Positive charge flowing outward is subtracted from the enclosed total.</p>",
+   "C": "<p>The negative sign is needed for total charge inside and outside together to be conserved.</p>",
+   "D": "<p>The amount of charge lost is the time integral of the actual net outward current.</p>"
   }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 12,
-  "why": "<p>No local accumulation does not mean no flow. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>In any fixed small volume, the rate of increase of charge is the negative outward flux of current. The divergence theorem converts that flux to a volume integral of <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j</span>. Equality for every volume gives <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=-\\partial_t\\rho</span>.</p>",
   "other": {
-   "A": "<p>This option says \"Divergence-free current must vanish everywhere.\" That conflicts with the governing idea: No local accumulation does not mean no flow. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: No local accumulation does not mean no flow. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: No local accumulation does not mean no flow. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>A spatially uniform nonzero current has zero divergence because equal currents enter and leave.</p>",
+   "C": "<p>Charge can accumulate in time-dependent conditions, giving nonzero current divergence.</p>",
+   "D": "<p>Only when the local charge density is time-independent can we set its derivative to zero here.</p>"
   }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 12,
-  "why": "<p>No local accumulation does not mean no flow. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>In steady conditions <span class=\"fl-inline\">\\partial_t\\rho=0</span>, so <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=0</span>. A small region can still carry a large through-current if charge enters at exactly the rate at which it leaves.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: No local accumulation does not mean no flow. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: No local accumulation does not mean no flow. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"Divergence-free current must vanish everywhere.\" That conflicts with the governing idea: No local accumulation does not mean no flow. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>The vanishing steady divergence is a direct consequence of conserving charge in every small volume.</p>",
+   "C": "<p>Zero divergence constrains how current flows locally without prescribing a universal magnitude.</p>",
+   "D": "<p>A spatially uniform nonzero current has zero divergence because equal currents enter and leave.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Cross-product order determines direction. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Sum the magnetic forces <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> on all carriers per unit volume. Since their signed charge fluxes add to <span class=\"fl-inline\">\\mathbf j</span>, the magnetic force density is <span class=\"fl-inline\">\\mathbf f=\\mathbf j\\times\\mathbf B</span>. Its units are newtons per cubic meter.</p>",
   "other": {
-   "B": "<p>This option says \"It is <b><i>B</i></b> <i>×</i> <b><i>j</i></b> with the same sign.\" That conflicts with the governing idea: Cross-product order determines direction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Cross-product order determines direction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Cross-product order determines direction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>Swapping the two vectors changes the sign because the cross product is antisymmetric.</p>",
+   "C": "<p>The relative orientation of current and field fixes the force direction and its sine factor.</p>",
+   "D": "<p>A transverse field acting on a nonzero current produces a finite force density.</p>"
   }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Cross-product order determines direction. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>The cross product is linear in each input. Replacing <span class=\"fl-inline\">\\mathbf j</span> by <span class=\"fl-inline\">-\\mathbf j</span> reverses the force, as does reversing just <span class=\"fl-inline\">\\mathbf B</span>. Reversing both leaves the product unchanged.</p>",
   "other": {
-   "B": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Cross-product order determines direction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"It is <b><i>B</i></b> <i>×</i> <b><i>j</i></b> with the same sign.\" That conflicts with the governing idea: Cross-product order determines direction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Cross-product order determines direction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>Reversing a current or field changes force direction without creating or destroying charge.</p>",
+   "C": "<p>Swapping the two vectors changes the sign because the cross product is antisymmetric.</p>",
+   "D": "<p>Doubling the current density at fixed external field doubles the force density.</p>"
   }
  },
  "MCQ-17": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Integrate microscopic carrier force over wire volume. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>For a narrow wire with area <span class=\"fl-inline\">A</span>, integrate <span class=\"fl-inline\">\\mathbf j\\times\\mathbf B</span> over volume <span class=\"fl-inline\">A\\,d\\ell</span>. With the field nearly uniform across the wire, <span class=\"fl-inline\">jA=I</span> and the length vector points along conventional current. This gives <span class=\"fl-inline\">d\\mathbf F=I\\,d\\boldsymbol\\ell\\times\\mathbf B</span>.</p>",
   "other": {
-   "A": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Integrate microscopic carrier force over wire volume. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Integrate microscopic carrier force over wire volume. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"An additional electron-charge sign must always be inserted.\" That conflicts with the governing idea: Integrate microscopic carrier force over wire volume. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>The directed wire element must follow the stated current convention and the field must be known.</p>",
+   "C": "<p>A straight wire perpendicular to a uniform field has force magnitude <span class=\"fl-inline\">ILB</span>.</p>",
+   "D": "<p>Adding another minus sign for electrons counts their negative charge twice.</p>"
   }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Integrate microscopic carrier force over wire volume. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Electron drift and charge are both opposite in sign to the corresponding positive-carrier description. Their product is already included in conventional current. Once <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell</span> is specified, the external field gives the same force for either description.</p>",
   "other": {
-   "A": "<p>This option says \"An additional electron-charge sign must always be inserted.\" That conflicts with the governing idea: Integrate microscopic carrier force over wire volume. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Integrate microscopic carrier force over wire volume. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Integrate microscopic carrier force over wire volume. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Adding another minus sign for electrons counts their negative charge twice.</p>",
+   "B": "<p>A force transferred to the conductor by its carriers changes momentum while conserving charge.</p>",
+   "D": "<p>The force scales directly with the conventional current and the local magnetic field.</p>"
   }
  },
  "MCQ-19": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Use <i>∮ d</i> <b><i>ℓ</i></b> <i>=0</i> for a constant field. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>With one uniform external field, it can be taken outside the loop integral. The directed length elements sum to zero because the path closes. Thus the net force is <span class=\"fl-inline\">I(\\oint d\\boldsymbol\\ell)\\times\\mathbf B=0</span>.</p>",
   "other": {
-   "A": "<p>This option says \"Every segment has zero magnetic force.\" That conflicts with the governing idea: Use <i>∮ d</i> <b><i>ℓ</i></b> <i>=0</i> for a constant field. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Use <i>∮ d</i> <b><i>ℓ</i></b> <i>=0</i> for a constant field. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Use <i>∮ d</i> <b><i>ℓ</i></b> <i>=0</i> for a constant field. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>A segment at right angles to the field has the largest force for its length.</p>",
+   "B": "<p>In a gradient the fields on opposite sides differ, so the segment forces may fail to cancel.</p>",
+   "D": "<p>The integral adds directed lengths. Oppositely directed parts cancel in a uniform field.</p>"
   }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Use <i>∮ d</i> <b><i>ℓ</i></b> <i>=0</i> for a constant field. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Opposite sides of a rectangular loop can feel equal and opposite forces along different lines of action. Their vector sum vanishes, but their moments can add. The torque is <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf B</span> for magnetic moment <span class=\"fl-inline\">\\boldsymbol\\mu</span>.</p>",
   "other": {
-   "B": "<p>This option says \"Every segment has zero magnetic force.\" That conflicts with the governing idea: Use <i>∮ d</i> <b><i>ℓ</i></b> <i>=0</i> for a constant field. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Use <i>∮ d</i> <b><i>ℓ</i></b> <i>=0</i> for a constant field. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Use <i>∮ d</i> <b><i>ℓ</i></b> <i>=0</i> for a constant field. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>A segment at right angles to the field has the largest force for its length.</p>",
+   "C": "<p>The torque generally depends on current, loop area and orientation relative to the field.</p>",
+   "D": "<p>A steady closed current can exert a turning moment without any accumulation of charge.</p>"
   }
  },
  "MCQ-21": {

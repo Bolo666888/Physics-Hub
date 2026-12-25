@@ -3,222 +3,242 @@ Feynman.add('2-13', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>Which statement about Lorentz force is correct?</p>",
+   "prompt": "<p>How do electric and magnetic fields together determine the force on a moving test charge?</p>",
    "choices": [
     "The result is zero for every source, geometry, and reference frame.",
     "The electromagnetic force is <i>q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>.",
     "The magnetic force is always parallel to velocity.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>Which consequence or diagnostic best follows from The electromagnetic force is <i>q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>.</p>",
+   "prompt": "<p>The electromagnetic force is <i>q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion violates charge conservation in every possible circuit.",
     "The magnetic force is always parallel to velocity.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "Reversing the test charge reverses both electric and magnetic parts."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>Which statement about magnetic work is correct?</p>",
+   "prompt": "<p>What can a static magnetic field do to the kinetic energy of an ideal point charge?</p>",
    "choices": [
     "A static magnetic force has zero instantaneous power on an ideal point charge.",
-    "The result is zero for every source, geometry, and reference frame.",
+    "The magnetic force makes the charge speed up whenever it curves its path.",
     "Zero magnetic power requires zero magnetic force.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
-   ]
+    "Magnetic work is zero only for motion parallel to the field."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>Which consequence or diagnostic best follows from A static magnetic force has zero instantaneous power on an ideal point charge.</p>",
+   "prompt": "<p>A static magnetic force has zero instantaneous power on an ideal point charge. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Zero magnetic power requires zero magnetic force.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "The conclusion violates charge conservation in every possible circuit.",
     "It may change momentum direction while leaving speed unchanged."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which statement about magnetic-field unit is correct?</p>",
+   "prompt": "<p>Which SI units are equivalent to a tesla?</p>",
    "choices": [
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "One tesla is one newton per ampere squared.",
     "One tesla is one newton-second per coulomb-meter.",
     "One tesla is one newton per coulomb.",
-    "The result is zero for every source, geometry, and reference frame."
-   ]
+    "One tesla is one joule per coulomb."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>Which consequence or diagnostic best follows from One tesla is one newton-second per coulomb-meter.</p>",
+   "prompt": "<p>One tesla is one newton-second per coulomb-meter. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion violates charge conservation in every possible circuit.",
     "One tesla is one newton per coulomb.",
     "Velocity times tesla has electric-field units.",
     "The prediction must be independent of charge, current, distance, and reference frame."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>Which statement about current density is correct?</p>",
+   "prompt": "<p>How do the charge and drift velocity of one carrier species determine its current density?</p>",
    "choices": [
     "The result is zero for every source, geometry, and reference frame.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "Current direction always equals negative-carrier velocity.",
     "For one species, <b><i>j</i></b> <i>=nq</i> <b><i>v</i></b>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>Which consequence or diagnostic best follows from For one species, <b><i>j</i></b> <i>=nq</i> <b><i>v</i></b>.</p>",
+   "prompt": "<p>For one species, <b><i>j</i></b> <i>=nq</i> <b><i>v</i></b>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "The conclusion violates charge conservation in every possible circuit.",
     "Current direction always equals negative-carrier velocity.",
     "Electron conventional current points opposite electron drift."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>Which statement about current flux is correct?</p>",
+   "prompt": "<p>How is the signed current through an oriented surface related to current density?</p>",
    "choices": [
     "Current is <i>I=∫<sub>S</sub></i> <b><i>j</i></b> <i>· d</i> <b><i>a</i></b>.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "The result is zero for every source, geometry, and reference frame.",
     "Only the tangential component of current density contributes."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from Current is <i>I=∫<sub>S</sub></i> <b><i>j</i></b> <i>· d</i> <b><i>a</i></b>.</p>",
+   "prompt": "<p>Current is <i>I=∫<sub>S</sub></i> <b><i>j</i></b> <i>· d</i> <b><i>a</i></b>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion violates charge conservation in every possible circuit.",
     "Only the tangential component of current density contributes.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "Reversing the chosen surface normal reverses signed current."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>Which statement about integral continuity is correct?</p>",
+   "prompt": "<p>How does net outward current affect the charge enclosed by a fixed surface?</p>",
    "choices": [
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "Positive outward current increases enclosed positive charge.",
     "The result is zero for every source, geometry, and reference frame.",
     "Net outward current equals the negative rate of enclosed-charge change."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from Net outward current equals the negative rate of enclosed-charge change.</p>",
+   "prompt": "<p>Net outward current equals the negative rate of enclosed-charge change. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Positive outward current increases enclosed positive charge.",
     "Positive net outward current lowers the enclosed charge.",
     "The conclusion violates charge conservation in every possible circuit.",
     "The prediction must be independent of charge, current, distance, and reference frame."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>Which statement about local continuity is correct?</p>",
+   "prompt": "<p>What is the local statement of charge conservation?</p>",
    "choices": [
     "Divergence-free current must vanish everywhere.",
     "∇ <i>·</i> <b><i>j</i></b> <i>=-∂ρ/∂ t</i>.",
     "The result is zero for every source, geometry, and reference frame.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from ∇ <i>·</i> <b><i>j</i></b> <i>=-∂ρ/∂ t</i>.</p>",
+   "prompt": "<p>∇ <i>·</i> <b><i>j</i></b> <i>=-∂ρ/∂ t</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion violates charge conservation in every possible circuit.",
     "A steady current has divergence-free current density.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "Divergence-free current must vanish everywhere."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>Which statement about force density is correct?</p>",
+   "prompt": "<p>What is the magnetic force per unit volume on a current distribution?</p>",
    "choices": [
     "Magnetic force density is <b><i>j</i></b> <i>×</i> <b><i>B</i></b>.",
     "It is <b><i>B</i></b> <i>×</i> <b><i>j</i></b> with the same sign.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "The result is zero for every source, geometry, and reference frame."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>Which consequence or diagnostic best follows from Magnetic force density is <b><i>j</i></b> <i>×</i> <b><i>B</i></b>.</p>",
+   "prompt": "<p>Magnetic force density is <b><i>j</i></b> <i>×</i> <b><i>B</i></b>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Reversing either current or field reverses the force density.",
     "The conclusion violates charge conservation in every possible circuit.",
     "It is <b><i>B</i></b> <i>×</i> <b><i>j</i></b> with the same sign.",
     "The prediction must be independent of charge, current, distance, and reference frame."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which statement about wire force is correct?</p>",
+   "prompt": "<p>Which expression gives the magnetic force on a thin wire element carrying conventional current?</p>",
    "choices": [
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "A thin current element feels <i>d</i> <b><i>F</i></b> <i>=I d</i> <b><i>ℓ</i></b> <i>×</i> <b><i>B</i></b>.",
     "The result is zero for every source, geometry, and reference frame.",
     "An additional electron-charge sign must always be inserted."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>Which consequence or diagnostic best follows from A thin current element feels <i>d</i> <b><i>F</i></b> <i>=I d</i> <b><i>ℓ</i></b> <i>×</i> <b><i>B</i></b>.</p>",
+   "prompt": "<p>A thin current element feels <i>d</i> <b><i>F</i></b> <i>=I d</i> <b><i>ℓ</i></b> <i>×</i> <b><i>B</i></b>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "An additional electron-charge sign must always be inserted.",
     "The conclusion violates charge conservation in every possible circuit.",
     "The carrier sign and drift details enter through conventional current.",
     "The prediction must be independent of charge, current, distance, and reference frame."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 10,
-   "prompt": "<p>Which statement about closed loop force is correct?</p>",
+   "prompt": "<p>What force does a closed steady current loop experience in a spatially uniform external magnetic field?</p>",
    "choices": [
     "Every segment has zero magnetic force.",
-    "The result is zero for every source, geometry, and reference frame.",
+    "A closed loop has zero net magnetic force even in every spatially varying field.",
     "A closed current loop in a uniform magnetic field has zero net force.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
-   ]
+    "The net force is proportional to the loop perimeter times the field strength."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Which consequence or diagnostic best follows from A closed current loop in a uniform magnetic field has zero net force.</p>",
+   "prompt": "<p>A closed current loop in a uniform magnetic field has zero net force. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Separated forces may still produce a torque.",
     "Every segment has zero magnetic force.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "The conclusion violates charge conservation in every possible circuit."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
