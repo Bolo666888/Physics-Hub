@@ -219,79 +219,86 @@ Feynman.add('2-42', 'practice', {
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>What path does a free massive test particle follow?</p>",
+   "prompt": "<p>In general relativity, what worldline does a freely moving, structureless massive test particle follow?</p>",
    "choices": [
     "A null curve with zero proper time.",
     "A timelike geodesic.",
     "Any coordinate-straight line regardless of metric.",
     "A path fixed by its mass alone."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>Is a timelike geodesic always the globally longest path?</p>",
+   "prompt": "<p>Is every timelike geodesic segment guaranteed to give the greatest elapsed proper time among all timelike curves connecting its endpoints?</p>",
    "choices": [
     "Yes, for every global topology and endpoint.",
     "No geodesic extremizes anything.",
-    "No; it is stationary and locally maximal only under appropriate segment conditions.",
+    "No. Short enough segments are locally maximizing, but stationarity alone gives no global guarantee.",
     "Only light has proper time."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What path does light follow in geometric optics?</p>",
+   "prompt": "<p>What path does a light ray follow in vacuum in the geometric-optics approximation to general relativity?</p>",
    "choices": [
     "A timelike maximal-proper-time path.",
     "A null geodesic.",
     "A spacelike geodesic only.",
     "No metric-dependent path."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>What is the weak-field slow-motion limit of the geodesic equation?</p>",
+   "prompt": "<p>In a weak static gravitational field with Newtonian potential <span class=\"fl-inline\">\\Phi</span>, what is the leading coordinate acceleration of a slowly moving free test mass?</p>",
    "choices": [
-    "<i>d<sup>2</sup></i> <b><i>x</i></b> <i>/dt<sup>2</sup>=+</i> ∇ <i>Φ</i>.",
-    "<i>d</i> <b><i>x</i></b> <i>/dt=0</i> always.",
-    "∇ <i><sup>2</sup></i> <b><i>x</i></b> <i>=4π</i>.",
-    "<i>d<sup>2</sup></i> <b><i>x</i></b> <i>/dt<sup>2</sup>=-</i> ∇ <i>Φ</i>."
-   ]
+    "<span class=\"fl-inline\">d^2\\mathbf x/dt^2=+\\nabla\\Phi</span>.",
+    "<span class=\"fl-inline\">d\\mathbf x/dt=0</span> at every point.",
+    "<span class=\"fl-inline\">d^2\\mathbf x/dt^2=-2\\nabla\\Phi</span>.",
+    "<span class=\"fl-inline\">d^2\\mathbf x/dt^2=-\\nabla\\Phi</span>."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>What sources Einstein's field equation?</p>",
+   "prompt": "<p>Which local matter and radiation quantity appears on the source side of Einstein's field equation?</p>",
    "choices": [
     "Rest-mass density alone in every regime.",
     "The Christoffel symbols as matter.",
     "Coordinate labels.",
     "The stress-energy tensor."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>What identity underlies stress-energy conservation in Einstein gravity?</p>",
+   "prompt": "<p>Which geometric identity implies the vanishing covariant divergence of the Einstein tensor?</p>",
    "choices": [
-    "Bernoulli's theorem.",
-    "Stokes drag.",
+    "The symmetry of the metric alone.",
+    "The boundary condition of zero pressure.",
     "The contracted Bianchi identity.",
-    "Hooke's law."
-   ]
+    "The definition of proper time."
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>What Newtonian equation emerges from weak, slow Einstein gravity?</p>",
+   "prompt": "<p>What equation for the Newtonian potential <span class=\"fl-inline\">\\Phi</span> and mass density <span class=\"fl-inline\">\\rho</span> follows in the static weak-field limit of Einstein gravity with negligible pressure and zero cosmological constant?</p>",
    "choices": [
-    "∇ <i>×Φ=0</i> only.",
-    "<i>Φ=ρ c<sup>4</sup></i>.",
-    "∇ <i><sup>2</sup>Φ=0</i> even inside matter.",
-    "∇ <i><sup>2</sup>Φ=4π Gρ</i>."
-   ]
+    "<span class=\"fl-inline\">\\nabla^2\\Phi=-4\\pi G\\rho</span>.",
+    "<span class=\"fl-inline\">\\nabla^2\\Phi=8\\pi G\\rho</span>.",
+    "<span class=\"fl-inline\">\\nabla^2\\Phi=0</span> even inside matter of positive density.",
+    "<span class=\"fl-inline\">\\nabla^2\\Phi=4\\pi G\\rho</span>."
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-26",
@@ -512,79 +519,86 @@ Feynman.add('2-42', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What does an ideal free particle's accelerometer read?</p>",
+   "prompt": "<p>What proper acceleration does an ideal point accelerometer carried on a timelike geodesic measure?</p>",
    "choices": [
     "Zero.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The coordinate acceleration in every chart.",
+    "An acceleration proportional to the rest mass.",
+    "A nonzero acceleration whenever curvature is present."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What safer statement should be used?</p>",
+   "prompt": "<p>Which variational statement about a free massive particle is valid without assuming that its full trajectory is globally maximizing?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Every timelike geodesic minimizes elapsed proper time globally.",
+    "The first variation vanishes for any timelike path, including arbitrary accelerated ones.",
     "A free timelike path makes proper time stationary and is locally maximal on suitable short segments.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "An arbitrarily long geodesic must have more elapsed time than every competing route."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>What parameter replaces proper time along it?</p>",
+   "prompt": "<p>Which type of parameter can be used along a light ray to write the geodesic equation with zero covariant acceleration?</p>",
    "choices": [
     "An affine parameter.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The photon's own elapsed proper time.",
+    "An arbitrary nonlinear reparameterization of any affine parameter.",
+    "The proper time of a universal photon rest frame."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Does test mass appear in the resulting acceleration?</p>",
+   "prompt": "<p>Does the rest mass of a freely falling test particle appear in its leading acceleration in a given weak gravitational field?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "No."
-   ]
+    "Yes. It is proportional to the test mass.",
+    "Yes. It is inversely proportional to the test mass.",
+    "Only a particle of zero rest mass can accelerate gravitationally.",
+    "No. It is independent of the test particle's rest mass."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Can radiation curve spacetime?</p>",
+   "prompt": "<p>A pulse of electromagnetic radiation propagates in a vacuum region with no massive matter. Can the radiation contribute to spacetime curvature?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "No. Only matter with nonzero rest mass can gravitate.",
     "Yes, it carries stress-energy.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No. A traceless tensor must have every component equal to zero.",
+    "Yes, but only after radiation has been absorbed by massive particles."
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Why is this structural match important?</p>",
+   "prompt": "<p>Why is the contracted Bianchi identity important to the structure of Einstein's equation?</p>",
    "choices": [
     "The geometric field equation is compatible with local energy-momentum conservation.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It requires every stress-energy component to be constant in every coordinate system.",
+    "It makes the full Riemann tensor vanish whenever matter is present.",
+    "It guarantees a unique global conserved energy for any spacetime without additional conditions."
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>What familiar force law follows outside a spherical source?</p>",
+   "prompt": "<p>Outside an isolated spherical mass <span class=\"fl-inline\">M</span>, which gravitational acceleration follows from the Newtonian limit at radius <span class=\"fl-inline\">r</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "The inverse-square gravitational field."
-   ]
+    "<span class=\"fl-inline\">\\mathbf g=+GM\\hat{\\mathbf r}/r^2</span>.",
+    "<span class=\"fl-inline\">\\mathbf g=-GM\\hat{\\mathbf r}/r</span>.",
+    "Zero everywhere outside the source because the local matter density is zero.",
+    "<span class=\"fl-inline\">\\mathbf g=-GM\\hat{\\mathbf r}/r^2</span>."
+   ],
+   "section": "9"
   },
   {
    "id": "FRQ-01",

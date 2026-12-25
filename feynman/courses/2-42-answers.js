@@ -92,37 +92,37 @@ Feynman.add('2-42', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Extremizing timelike proper time yields geodesic motion.</p>"
+  "why": "<p>A massive test body has a timelike tangent. When no nongravitational force acts, the four-velocity is parallel transported along its own worldline. Its covariant derivative along the path vanishes, which is the geodesic equation.</p>"
  },
  "MCQ-20": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Conjugate points and global alternatives limit the slogan.</p>"
+  "why": "<p>The first variation of proper time vanishes on a geodesic between fixed endpoints. This is a local condition. A long geodesic can pass conjugate points or compete with a different path joining the same events. A global maximum needs additional information.</p>"
  },
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Maxwell rays follow the metric's null cones and geodesics.</p>"
+  "why": "<p>In vacuum and in the short-wavelength limit, the wave vector is null. As a gradient of the phase it has symmetric covariant derivatives. Its derivative along the ray is then proportional to the gradient of its vanishing squared norm. The ray is a null geodesic.</p>"
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>The time-time metric component reproduces Newtonian gravitational acceleration.</p>"
+  "why": "<p>For a weak static field and <span class=\"fl-inline\">x^0=ct</span>, write <span class=\"fl-inline\">g_{00}\\simeq1+2\\Phi/c^2</span>. The dominant spatial connection term is <span class=\"fl-inline\">\\Gamma^i_{00}\\simeq\\partial_i\\Phi/c^2</span>. Multiplying by <span class=\"fl-inline\">-c^2</span> in the slow-motion geodesic equation gives the Newtonian acceleration.</p>"
  },
  "MCQ-23": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Energy, momentum, pressure, and stress all gravitate.</p>"
+  "why": "<p>The source <span class=\"fl-inline\">T_{\\mu\\nu}</span> contains energy density, momentum density, stresses and energy flux. Rest mass is one contribution. The field equation relates this source to a geometric tensor while leaving room for curvature in vacuum as well.</p>"
  },
  "MCQ-24": {
   "answer": "C",
   "page": 14,
-  "why": "<p>∇ <i><sub>μ</sub> G<sup>μν</sup>=0</i> matches ∇ <i><sub>μ</sub> T<sup>μν</sup>=0</i>.</p>"
+  "why": "<p>The differential Bianchi identity for the Riemann tensor implies, after contraction, <span class=\"fl-inline\">\\nabla_\\mu G^{\\mu\\nu}=0</span>. With constant gravitational coupling, Einstein's equation then requires the same vanishing covariant divergence of the stress-energy tensor.</p>"
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The time-time field equation reduces to Poisson gravity.</p>"
+  "why": "<p>At low speeds and weak fields with negligible pressure relative to rest-energy density, the time component of the field equation reduces to Poisson's equation. The factor <span class=\"fl-inline\">4\\pi G</span> makes the flux of <span class=\"fl-inline\">-\\nabla\\Phi</span> through a sphere equal to <span class=\"fl-inline\">-4\\pi G</span> times its enclosed mass.</p>"
  },
  "MCQ-26": {
   "answer": "A",
@@ -217,37 +217,37 @@ Feynman.add('2-42', 'answers', {
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Extremizing timelike proper time yields geodesic motion. In the changed situation, Zero.</p>"
+  "why": "<p>Proper acceleration is the magnitude of the covariant rate of change of four-velocity. A geodesic has zero such derivative. Its coordinate velocity can nevertheless change, as for a body falling toward a star.</p>"
  },
  "MCQ-45": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Conjugate points and global alternatives limit the slogan. In the changed situation, A free timelike path makes proper time stationary and is locally maximal on suitable short segments.</p>"
+  "why": "<p>A sufficiently short timelike geodesic in a convex normal neighborhood gives the greatest proper time among nearby timelike curves with the same endpoints. Stationarity persists along longer segments even when that maximizing property fails.</p>"
  },
  "MCQ-46": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Maxwell rays follow the metric's null cones and geodesics. In the changed situation, An affine parameter.</p>"
+  "why": "<p>Proper time is constant on a null ray and cannot label its successive events. Choose an affine parameter <span class=\"fl-inline\">\\lambda</span> with tangent <span class=\"fl-inline\">k^\\mu=dx^\\mu/d\\lambda</span> satisfying <span class=\"fl-inline\">k^\\nu\\nabla_\\nu k^\\mu=0</span>. A linear rescaling plus an offset preserves this condition.</p>"
  },
  "MCQ-47": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The time-time metric component reproduces Newtonian gravitational acceleration. In the changed situation, No.</p>"
+  "why": "<p>The geodesic equation contains the geometry and the tangent to the path. The overall factor of mass in the point-particle action cancels during variation. Neglecting backreaction, particles with identical initial conditions have the same gravitational acceleration.</p>"
  },
  "MCQ-48": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Energy, momentum, pressure, and stress all gravitate. In the changed situation, Yes, it carries stress-energy.</p>"
+  "why": "<p>An electromagnetic wave carries energy, momentum and stress even though its quanta have zero rest mass. Its stress-energy tensor can be nonzero even with zero trace. It therefore contributes to Einstein's equation.</p>"
  },
  "MCQ-49": {
   "answer": "A",
   "page": 29,
-  "why": "<p>∇ <i><sub>μ</sub> G<sup>μν</sup>=0</i> matches ∇ <i><sub>μ</sub> T<sup>μν</sup>=0</i>. In the changed situation, The geometric field equation is compatible with local energy-momentum conservation.</p>"
+  "why": "<p>A geometric left side with identically zero covariant divergence must be paired with a compatible source. This gives <span class=\"fl-inline\">\\nabla_\\mu T^{\\mu\\nu}=0</span>, the local stress-energy balance law. A global conserved energy generally needs additional symmetry or boundary conditions.</p>"
  },
  "MCQ-50": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The time-time field equation reduces to Poisson gravity. In the changed situation, The inverse-square gravitational field.</p>"
+  "why": "<p>Integrate <span class=\"fl-inline\">\\nabla^2\\Phi=4\\pi G\\rho</span> over the ball. Spherical symmetry gives <span class=\"fl-inline\">4\\pi r^2\\,d\\Phi/dr=4\\pi GM</span>. Taking the negative gradient yields an inward acceleration of magnitude <span class=\"fl-inline\">GM/r^2</span>.</p>"
  },
  "FRQ-01": {
   "page": 30,
