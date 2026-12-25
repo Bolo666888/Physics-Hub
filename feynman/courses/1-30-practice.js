@@ -670,5 +670,6 @@ Feynman.add('1-30', 'practice', {
    "title": "Capstone diffraction audit",
    "prompt": "<p>A laboratory's measured first-order grating peak is wider and weaker than the ideal equal-source prediction.</p><p><b>(a)</b> <b>[3 points]</b> List measurements needed to predict angle, width, and ideal resolving power.</p><p><b>(b)</b> <b>[3 points]</b> Identify four physical causes that can broaden or weaken the peak.</p><p><b>(c)</b> <b>[3 points]</b> Design a graph-based test separating an array-width effect from a groove-element efficiency effect.</p><p><b>(d)</b> <b>[3 points]</b> State a quantitative decision rule for model adequacy and the next model refinement if edge illumination is nonuniform.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use coherent monochromatic fields, uniform illumination and scalar diffraction unless stated otherwise. Use the angle convention of the grating in each problem.</p><p><span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">\\epsilon_0=8.854\\times10^{-12}\\,\\mathrm{F/m}</span></p>"
 });

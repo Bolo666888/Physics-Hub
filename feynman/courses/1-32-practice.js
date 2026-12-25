@@ -670,5 +670,6 @@ Feynman.add('1-32', 'practice', {
    "title": "Atmospheric synthesis",
    "prompt": "<p>Construct a unified explanation of molecular scattering, haze, clouds, blue sky, and red sunset.</p><p><b>(a)</b> <b>[3 points]</b> Contrast Rayleigh, Thomson, and Mie regimes.</p><p><b>(b)</b> <b>[3 points]</b> Explain forward coherence versus off-axis random-phase addition in a gas.</p><p><b>(c)</b> <b>[3 points]</b> Trace energy and color for a high-Sun sideward view and a long sunset direct path.</p><p><b>(d)</b> <b>[3 points]</b> Design observations using wavelength, angle, and polarization to test the model and expose its limitations.</p>"
   }
- ]
+ ],
+ "reference": "<p>Assume sinusoidal currents and fields, nonrelativistic charges and far-zone observations unless stated otherwise.</p>"
 });

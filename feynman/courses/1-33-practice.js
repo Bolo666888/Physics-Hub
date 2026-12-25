@@ -670,5 +670,6 @@ Feynman.add('1-33', 'practice', {
    "title": "Identify an unknown polarization element",
    "prompt": "<p>An unknown transparent element may be a linear polarizer, a linear retarder, a reciprocal optical rotator, or a depolarizer.</p><p><b>(a)</b> <b>[3 points]</b> Propose an input-state set and analyzer sequence.</p><p><b>(b)</b> <b>[3 points]</b> State a distinctive observation for each candidate.</p><p><b>(c)</b> <b>[3 points]</b> Explain how wavelength and reverse-propagation tests improve identification.</p><p><b>(d)</b> <b>[3 points]</b> Give a data-analysis plan with controls, uncertainty, and a criterion for an inconclusive result.</p>"
   }
- ]
+ ],
+ "reference": "<p>Assume monochromatic light, ideal optical elements and nonmagnetic lossless media unless the problem states otherwise. Average the intensity over many optical cycles.</p><p><span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">h=6.626\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">\\hbar=1.055\\times10^{-34}\\,\\mathrm{J\\,s}</span></p>"
 });

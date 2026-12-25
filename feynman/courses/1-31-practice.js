@@ -670,5 +670,7 @@ Feynman.add('1-31', 'practice', {
    "title": "Unified experimental investigation",
    "prompt": "<p>Design an experiment to measure the real and imaginary refractive response of a dilute vapor across a resonance without assuming either is frequency independent.</p><p><b>(a) (3 points)</b> Specify observables for phase and attenuation, controls, and a frequency scan.</p><p><b>(b) (3 points)</b> Give equations that convert the observables into <i>n'(ω)-1</i> and <i>n''(ω)</i>.</p><p><b>(c) (3 points)</b> State expected qualitative graphs and a test connecting dispersion with absorption.</p><p><b>(d) (3 points)</b> Analyze at least four uncertainties or limitations and explain how you would reduce them.</p>"
   }
- ]
+ ],
+ "mcqReference": "<p>Unless stated otherwise, use normal incidence on a stationary linear medium of negligible magnetic response. Work in SI units.</p><p><span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">\\epsilon_0=8.85\\times10^{-12}\\,\\mathrm{F/m}</span></p><p><span class=\"fl-inline\">e=1.602\\times10^{-19}\\,\\mathrm C</span></p>",
+ "frqReference": "<p>Unless stated otherwise, use normal incidence on a stationary linear medium of negligible magnetic response.</p><p><span class=\"fl-inline\">c\\simeq 2.998\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">\\epsilon_0\\simeq 8.854\\times10^{-12}\\,\\mathrm{F/m}</span></p>"
 });
