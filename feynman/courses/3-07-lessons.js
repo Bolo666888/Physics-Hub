@@ -35,6 +35,17 @@ Feynman.add('3-07', 'lessons', [
    {
     "body": "<p>Energy phases determine spectroscopy, atomic clocks, quantum beats, Ramsey interferometry, and the distinction between stable levels and resonances.</p><p><b>Transfer task.</b> Starting from Atoms at rest; stationary states, change one apparatus setting or one model parameter in this application: Energy phases determine spectroscopy, atomic clocks, quantum beats, Ramsey interferometry, and the distinction between stable levels and resonances. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-05-12.webp\" alt=\"Stationary Phase · t0 t1 t2 · a stationary state&#x27;s measurable profile is fixed while its phase rotates\"></button><figcaption>A single energy component changes only by global phase while two energies develop an observable relative phase.</figcaption></figure><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-06-15.webp\" alt=\"Time Evolution Unitary · state at t state later · unitary U(t) · unitary evolution rotates state vectors without changing their norm\"></button><figcaption>Time-independent Hermitian evolution preserves norm while energy components accumulate different phases.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two orthogonal atomic states <span class=\"fl-inline\">|a\\rangle</span> and <span class=\"fl-inline\">|b\\rangle</span> have exactly the same energy <span class=\"fl-inline\">E</span>. The atom is prepared in <span class=\"fl-inline\">(|a\\rangle+i|b\\rangle)/\\sqrt2</span>. Does a filter matched to this preparation keep transmitting the atom after an arbitrary delay?</p><p>The Hamiltonian multiplies each component by <span class=\"fl-inline\">E</span>, so the entire column evolves by one common phase.</p><span class=\"fl-display\">|\\psi(t)\\rangle=e^{-iEt/\\hbar}\\frac{|a\\rangle+i|b\\rangle}{\\sqrt2}.</span><p>Its overlap with the initial state is <span class=\"fl-inline\">e^{-iEt/\\hbar}</span> and the return probability is one. Degeneracy allows a whole space of stationary states. Being a superposition of two named basis vectors does not by itself imply that any probabilities oscillate.</p>",
+    "heading": "Worked example - A superposition that stays stationary",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A perturbation raises only the energy of <span class=\"fl-inline\">|b\\rangle</span> by <span class=\"fl-inline\">\\epsilon&gt;0</span>. At what time does the state first become orthogonal to its initial preparation?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The return amplitude, apart from the original common phase, is <span class=\"fl-inline\">(1+e^{-i\\epsilon t/\\hbar})/2</span>. It first vanishes at <span class=\"fl-inline\">\\epsilon t/\\hbar=\\pi</span>, or <span class=\"fl-inline\">t=\\pi\\hbar/\\epsilon</span>. The splitting supplies the relative phase that had been absent.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-07', 'lessons', [
    {
     "body": "<p>Momentum phases govern matter-wave diffraction, wave packets, electron microscopy, atom interferometry, and semiclassical transport.</p><p><b>Transfer task.</b> Starting from Uniform motion, change one apparatus setting or one model parameter in this application: Momentum phases govern matter-wave diffraction, wave packets, electron microscopy, atom interferometry, and semiclassical transport. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-08-13.webp\" alt=\"Uniform Translation · earlier later · a uniform momentum phase gradient translates a wave packet\"></button><figcaption>Nearby momentum phases interfere to form a packet whose envelope moves at group velocity.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A narrow free packet has central momentum <span class=\"fl-inline\">p=\\gamma Mv</span> and total energy <span class=\"fl-inline\">E=\\gamma Mc^2</span>. Compare the phase of its central plane-wave component along the packet center <span class=\"fl-inline\">x=vt</span> with the phase of an atom at rest.</p><p>Insert the trajectory in the phase <span class=\"fl-inline\">(px-Et)/\\hbar</span> and use <span class=\"fl-inline\">1-v^2/c^2=1/\\gamma^2</span>.</p><span class=\"fl-display\">\\begin{aligned}\\Phi&amp;=\\frac{\\gamma M(v^2-c^2)t}{\\hbar}\\\\&amp;=-\\frac{Mc^2t}{\\gamma\\hbar}=-\\frac{Mc^2\\tau}{\\hbar}.\\end{aligned}</span><p>The phase is the rest-energy phase accumulated over the proper time <span class=\"fl-inline\">\\tau</span>. At <span class=\"fl-inline\">v=0.60c</span>, the moving center accumulates 0.80 times the magnitude of the rest phase in the same laboratory time. This comparison follows the center as it moves.</p>",
+    "heading": "Worked example - Following the phase along a moving atom",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A fixed laboratory position samples a time frequency <span class=\"fl-inline\">E/\\hbar</span> that increases with speed. Why is this consistent with the smaller phase change along the moving center?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>At a fixed position the spatial phase is constant. Along the center it changes at rate <span class=\"fl-inline\">pv/\\hbar</span>, partly canceling the time term <span class=\"fl-inline\">-E/\\hbar</span>. These are derivatives along different paths through spacetime, so their magnitudes can vary oppositely.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-07', 'lessons', [
    {
     "body": "<p>Barrier penetration explains alpha decay, scanning tunneling microscopy, semiconductor junctions, fusion probabilities, and molecular inversion.</p><p><b>Transfer task.</b> Starting from Potential energy; energy conservation, change one apparatus setting or one model parameter in this application: Barrier penetration explains alpha decay, scanning tunneling microscopy, semiconductor junctions, fusion probabilities, and molecular inversion. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-10-14.webp\" alt=\"Potential Phase Energy · position · potential · potential energy changes the local phase rate and therefore later interference\"></button><figcaption>Static potential changes local wavelength or produces evanescent decay while conserving temporal frequency.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A nonrelativistic particle travels through two interferometer arms. In one arm a smooth static plateau raises the potential by a small <span class=\"fl-inline\">V_0</span> for length <span class=\"fl-inline\">L</span>. The incident speed is <span class=\"fl-inline\">v</span> and the total energy is the same along both routes. Estimate the phase difference, neglecting reflection and short edge regions.</p><p>At fixed total energy the plateau reduces the local kinetic energy. Differentiating <span class=\"fl-inline\">p^2/(2M)+V=E</span> gives <span class=\"fl-inline\">v\\,\\Delta p\\simeq-V_0</span>. The time phases cancel when comparing the same endpoint event.</p><span class=\"fl-display\">\\Delta\\Phi\\simeq\\frac{\\Delta p\\,L}{\\hbar}=-\\frac{V_0 L}{\\hbar v}.</span><p>For <span class=\"fl-inline\">V_0=1.0</span> neV, <span class=\"fl-inline\">L=1.0</span> mm and <span class=\"fl-inline\">v=1000</span> m/s the result is about <span class=\"fl-inline\">-1.52</span> radians. The phase can be sizable even though the momentum recovers its initial value after the particle leaves the plateau.</p>",
+    "heading": "Worked example - A potential plateau as a phase plate",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the same plateau is placed in both otherwise equal arms, how does the output change? Assume the two packets still overlap.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Each arm acquires the same extra phase and the same delay. Their relative phase and output probabilities stay fixed. A comparison with a third route or an independent timing measurement could still reveal the common change.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-07', 'lessons', [
    {
     "body": "<p>The classical limit supports beam optics, atom deflection, molecular dynamics approximations, and semiclassical scattering. The explicit phase-gradient formula turns a measurable wavefront angle into the force law rather than merely assuming a trajectory.</p><p><b>Transfer task.</b> Starting from Forces; the classical limit, change one apparatus setting or one model parameter in this application: The classical limit supports beam optics, atom deflection, molecular dynamics approximations, and semiclassical scattering. The explicit phase-gradient formula turns a measurable wavefront angle into the force law rather than merely assuming a trajectory. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-12-14.webp\" alt=\"Classical Limit Force · position · V · for a narrow packet, the center accelerates approximately by the classical force\"></button><figcaption>A narrow packet in a smooth potential connects exact Ehrenfest averages to Newtonian force.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A particle moves locally in <span class=\"fl-inline\">V(x)=kx^2/2+\\alpha x^3/3</span>. At one instant its mean position is <span class=\"fl-inline\">X</span> and its position variance is <span class=\"fl-inline\">\\sigma^2</span>. What correction to the classical force evaluated at <span class=\"fl-inline\">X</span> appears in the equation for the mean momentum?</p><p>Differentiate the potential first, then take the expectation value. The quadratic part of the force requires the mean square, <span class=\"fl-inline\">\\langle x^2\\rangle=X^2+\\sigma^2</span>.</p><span class=\"fl-display\">\\frac{d\\langle p\\rangle}{dt}=-kX-\\alpha X^2-\\alpha\\sigma^2.</span><p>The last term measures the effect of finite width. Even a packet centered at the force zero <span class=\"fl-inline\">X=0</span> can begin to accelerate toward negative <span class=\"fl-inline\">x</span> for <span class=\"fl-inline\">\\alpha&gt;0</span>. Its two sides experience an asymmetric force. The cubic expression here describes the region sampled by the packet.</p>",
+    "heading": "Worked example - When packet width changes the mean force",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Set <span class=\"fl-inline\">\\alpha=0</span>. Does the mean now obey the classical equation even for a broad packet? Does that require the packet to remain narrow?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Yes, the force is linear and its expectation is exactly <span class=\"fl-inline\">-kX</span> for any state with the required finite moments. The centroid obeys <span class=\"fl-inline\">M\\ddot X=-kX</span>. Its motion alone places no requirement on the width, which may oscillate as the state evolves.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-07', 'lessons', [
    {
     "body": "<p>Spin precession enables magnetic resonance, muon lifetime experiments, magnetometry, Ramsey spectroscopy, and coherent qubit phase control.</p><p><b>Transfer task.</b> Starting from The \"precession\" of a spin one-half particle, change one apparatus setting or one model parameter in this application: Spin precession enables magnetic resonance, muon lifetime experiments, magnetometry, Ramsey spectroscopy, and coherent qubit phase control. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-14-20.webp\" alt=\"Spin Precession · field · opposite energy phases make the spin expectation precess about the field\"></button><figcaption>Opposite magnetic-energy phases rotate the transverse Bloch direction about the field.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Prepare an ensemble along <span class=\"fl-inline\">+x</span>. Each member experiences its own constant field <span class=\"fl-inline\">B_j</span> along <span class=\"fl-inline\">z</span> and evolves for time <span class=\"fl-inline\">\\tau</span>. Then apply an ideal half-turn about <span class=\"fl-inline\">x</span> to all spins and wait another <span class=\"fl-inline\">\\tau</span>. Why do the spins refocus?</p><p>Let <span class=\"fl-inline\">a_j=\\mu B_j\\tau/\\hbar</span>. After the first interval the two <span class=\"fl-inline\">z</span> components are <span class=\"fl-inline\">(e^{ia_j},e^{-ia_j})/\\sqrt2</span>. Up to a common phase the half-turn swaps them. The second interval multiplies the upper component by <span class=\"fl-inline\">e^{ia_j}</span> and the lower by <span class=\"fl-inline\">e^{-ia_j}</span>.</p><span class=\"fl-display\">\\frac1{\\sqrt2}(e^{ia_j}e^{-ia_j},e^{-ia_j}e^{ia_j})=\\frac1{\\sqrt2}(1,1).</span><p>Every member returns to positive <span class=\"fl-inline\">x</span> independently of its static offset. This spin echo reverses dephasing caused by the fixed spread of fields during the two intervals.</p>",
+    "heading": "Worked example - Canceling a spread of spin precession rates",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The field for one spin is <span class=\"fl-inline\">B_1</span> in the first interval and <span class=\"fl-inline\">B_2</span> in the second. What residual positive <span class=\"fl-inline\">x</span> probability does it give?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>After the swap and second interval the phases are opposite with magnitude set by <span class=\"fl-inline\">a_2-a_1=\\mu(B_2-B_1)\\tau/\\hbar</span>. Projection onto positive <span class=\"fl-inline\">x</span> gives <span class=\"fl-inline\">\\cos^2(a_2-a_1)</span>. Changes of the local field during the sequence can therefore reduce the echo.</p>"
    }
   ]
  },
