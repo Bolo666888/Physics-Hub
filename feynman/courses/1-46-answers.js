@@ -222,7 +222,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-23": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Reversing time reverses velocities while leaving second derivatives compatible with the same force law.</p><p><b>Diagnostic reasoning.</b> Time reversal changes momenta, not necessarily positions at the chosen reversal instant. For demon questions, include sensing, actuation, finite memory, and cyclic reset rather than assigning cost to observation by slogan. Test whether the proposed controller returns to its initial memory state; otherwise it is not yet a cycle. Information accounting is complete only when the controller can repeat without consuming untracked blank memory or work.</p>",
+  "why": "<p>Define the reversed trajectory by <span class=\"fl-inline\">y(t)=x(-t)</span>. It has velocity <span class=\"fl-inline\">-\\dot x(-t)</span> and acceleration <span class=\"fl-inline\">\\ddot x(-t)</span>. For a time-independent force that depends only on position,</p><span class=\"fl-display\">m\\ddot y(t)=m\\ddot x(-t)=F(y(t)).</span><p>So the reversed motion satisfies the same equation. At the reversal instant the position is preserved and the velocity is negated.</p>",
   "other": {
    "B": "<p>Spatial inversion is not the general time-reversal operation.</p>",
    "C": "<p>Adding a drift does not generally solve the same equations.</p>",
@@ -232,9 +232,9 @@ Feynman.add('1-46', 'answers', {
  "MCQ-24": {
   "answer": "B",
   "page": 10,
-  "why": "<p>One time derivative changes sign; two derivatives restore the sign.</p><p><b>Diagnostic reasoning.</b> Count time derivatives to determine parity under <i>t maps to -t</i>. For demon questions, include sensing, actuation, finite memory, and cyclic reset rather than assigning cost to observation by slogan. Test whether the proposed controller returns to its initial memory state; otherwise it is not yet a cycle. Information accounting is complete only when the controller can repeat without consuming untracked blank memory or work.</p>",
+  "why": "<p>Applying the chain rule once to <span class=\"fl-inline\">x(-t)</span> introduces a minus sign. Applying it twice introduces two,</p><span class=\"fl-display\">v_R(t)=-v(-t),\\quad a_R(t)=a(-t).</span><p>Compare at corresponding points of the original and reversed motions. The acceleration has the same direction and magnitude there.</p>",
   "other": {
-   "A": "<p>No such condition follows.</p>",
+   "A": "<p>A ball at its highest point can have zero velocity and still have downward acceleration in both movies.</p>",
    "C": "<p>Finite smooth trajectories remain finite.</p>",
    "D": "<p>Acceleration remains the second derivative of position.</p>"
   }
@@ -242,7 +242,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Energy, momentum, angular momentum, and other constraints limit which configurations can be visited.</p><p><b>Diagnostic reasoning.</b> Ergodic language must respect invariants and potentially enormous exploration times. For demon questions, include sensing, actuation, finite memory, and cyclic reset rather than assigning cost to observation by slogan. Test whether the proposed controller returns to its initial memory state; otherwise it is not yet a cycle. Information accounting is complete only when the controller can repeat without consuming untracked blank memory or work.</p>",
+  "why": "<p>A trajectory of an isolated system stays on its fixed-energy surface. Further constants of motion can restrict it to a smaller region. For example, an oscillator at a given energy cannot reach a position whose potential energy exceeds that energy. Sampling even the allowed region uniformly in time requires additional assumptions.</p>",
   "other": {
    "A": "<p>Absolute temperature is real in this setting.</p>",
    "B": "<p>Mechanics supplies trajectories; the issue is accessible state space.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Gate, sensor, memory, and reset are physical degrees of freedom that exchange energy and entropy.</p><p><b>Diagnostic reasoning.</b> Expand the system boundary until every sensing, actuation, and cyclic restoration step is included. For irreversible processes, compute endpoint entropy on a reversible comparison path and distinguish state change from actual heat. Double the accessible volume as a check that ideal-gas entropy grows by <i>Nkln2</i>, regardless of the actual irreversible path. The reversible comparison path calculates an endpoint entropy difference; it need not resemble the actual irreversible path.</p>",
+  "why": "<p>Sorting depends on a physical distinction recorded by a controller, even if the record lasts only until a gate moves. To repeat the process, include the sensor, gate, memory and any resources used to restore them. Leaving a growing record changes the controller's state and fails to complete a cycle.</p>",
   "other": {
    "B": "<p>Placing it outside physics merely hides the missing ledger.</p>",
    "C": "<p>Physical discrimination requires a coupled mechanism.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-27": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Landauer's ideal bound is <i>kTln2</i>.</p><p><b>Diagnostic reasoning.</b> The bound concerns erasure of uncertainty, not an energy permanently attached to the abstract symbol 0 or 1. For irreversible processes, compute endpoint entropy on a reversible comparison path and distinguish state change from actual heat. Double the accessible volume as a check that ideal-gas entropy grows by <i>Nkln2</i>, regardless of the actual irreversible path. The reversible comparison path calculates an endpoint entropy difference; it need not resemble the actual irreversible path.</p>",
+  "why": "<p>Initially the two equally probable logical states contribute entropy <span class=\"fl-inline\">k_B\\ln2</span>. Resetting to one known state removes that entropy from a symmetric memory. The bath must receive at least as much,</p><span class=\"fl-display\">\\frac{Q_{\\rm bath}}{T}\\ge k_B\\ln2,</span><span class=\"fl-display\">Q_{\\rm bath}\\ge k_BT\\ln2.</span><p>Equality is the ideal reversible limit for the combined memory and bath.</p>",
   "other": {
    "A": "<p>The units are not energy.</p>",
    "B": "<p>A logically irreversible cyclic reset has a nonzero ideal bound for an unknown bit.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The thermodynamic cost depends on the full protocol, with logically irreversible reset providing the standard bound.</p><p><b>Diagnostic reasoning.</b> Avoid replacing a complete information ledger with the slogan that looking always costs energy. For irreversible processes, compute endpoint entropy on a reversible comparison path and distinguish state change from actual heat. Double the accessible volume as a check that ideal-gas entropy grows by <i>Nkln2</i>, regardless of the actual irreversible path. The reversible comparison path calculates an endpoint entropy difference; it need not resemble the actual irreversible path.</p>",
+  "why": "<p>A reversible interaction can copy a classical bit into a known blank register while retaining the original. Resetting an unknown record without access to correlated information is a different operation. For an unbiased symmetric bit its ideal heat cost is <span class=\"fl-inline\">k_BT\\ln2</span> under the usual single-bath assumptions. The cost depends on the complete protocol.</p>",
   "other": {
    "A": "<p>No universal fixed dissipation applies to every measurement operation.</p>",
    "C": "<p>Information requires physical representation and processing.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-29": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Typical evolution from a constrained macrostate reaches vastly more numerous macrostates.</p><p><b>Diagnostic reasoning.</b> The direction is statistical and conditioned on a low-multiplicity preparation. For irreversible processes, compute endpoint entropy on a reversible comparison path and distinguish state change from actual heat. Double the accessible volume as a check that ideal-gas entropy grows by <i>Nkln2</i>, regardless of the actual irreversible path. The reversible comparison path calculates an endpoint entropy difference; it need not resemble the actual irreversible path.</p>",
+  "why": "<p>Start with an unusually constrained macrostate, such as all gas molecules in one half of a box. Once the partition opens, far more available microscopic configurations look mixed. Under ordinary mixing dynamics a typical initial state evolves toward those macrostates. The trajectories that unmix are allowed but require exceptional correlations.</p>",
   "other": {
    "A": "<p>Microscopic closed-system laws can be reversible even when effective friction appears after coarse graining.</p>",
    "B": "<p>Precisely reversed correlated trajectories are allowed.</p>",

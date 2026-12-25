@@ -267,13 +267,14 @@ Feynman.add('1-46', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>For position-dependent Newtonian forces, time reversal maps a solution <b><i>x</i></b> <i>(t)</i> to</p>",
+   "prompt": "<p>For Newtonian motion <span class=\"fl-inline\">m\\ddot x=F(x)</span>, which trajectory is the time reverse of a solution <span class=\"fl-inline\">x(t)</span> about <span class=\"fl-inline\">t=0</span>?</p>",
    "choices": [
-    "<b><i>x</i></b> <i>(-t)</i>",
-    "<i>-</i> <b><i>x</i></b> <i>(t)</i>",
-    "<b><i>x</i></b> <i>(t)+t</i>",
+    "<span class=\"fl-inline\">x(-t)</span>",
+    "<span class=\"fl-inline\">-x(t)</span>",
+    "<span class=\"fl-inline\">x(t)+v_0t</span> for arbitrary constant <span class=\"fl-inline\">v_0</span>",
     "no solution"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
@@ -284,7 +285,8 @@ Feynman.add('1-46', 'practice', {
     "changes sign twice and is unchanged",
     "becomes infinite",
     "is replaced by position"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -295,7 +297,8 @@ Feynman.add('1-46', 'practice', {
     "Mechanics has no solutions",
     "Entropy never changes",
     "Conservation laws and inaccessible phase-space regions restrict motion"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -306,29 +309,32 @@ Feynman.add('1-46', 'practice', {
     "it exists outside the universe",
     "it can see without interaction",
     "its memory is infinite by definition"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>The ideal minimum heat for erasing one maximally unknown bit at temperature <i>T</i> is</p>",
+   "prompt": "<p>A symmetric one-bit memory is equally likely to be in either state and has no correlated side information. At positive temperature <span class=\"fl-inline\">T</span>, what is the ideal minimum heat delivered to the bath on resetting the bit to a fixed value with the same memory hardware?</p>",
    "choices": [
-    "<i>k/T</i>",
+    "<span class=\"fl-inline\">k_B/T</span>",
     "zero under all conditions",
-    "<i>T/k</i>",
-    "<i>kTln2</i>"
-   ]
+    "<span class=\"fl-inline\">T/k_B</span>",
+    "<span class=\"fl-inline\">k_BT\\ln 2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
    "page": 9,
    "prompt": "<p>Which modern statement about measurement is most accurate?</p>",
    "choices": [
-    "Every observation must dissipate exactly <i>kTln2</i>",
-    "Measurement can be reversible in principle; cyclic memory reset carries the robust erasure bound",
+    "Every observation must dissipate exactly <span class=\"fl-inline\">k_BT\\ln 2</span>",
+    "Measurement can in principle be reversible. Resetting an unknown record without side information carries an erasure bound.",
     "Information is not physical",
     "A demon never needs memory"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -339,7 +345,8 @@ Feynman.add('1-46', 'practice', {
     "reverse trajectories are mathematically forbidden",
     "high-multiplicity macrostates represent overwhelmingly more microstates",
     "energy is destroyed"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
