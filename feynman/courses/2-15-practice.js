@@ -604,7 +604,7 @@ Feynman.add('2-15', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Rectangular loop torque",
-   "prompt": "<p><b>Context.</b> A rigid rectangular loop of sides <i>a</i> and <i>b</i> carries steady current <i>I</i> in a uniform field <b><i>B</i></b>. Its area normal makes angle <i>θ</i> with the field.</p><p><b>(a) (3 points)</b> Use the wire-force law to identify which sides form the torque-producing couple.</p><p><b>(b) (3 points)</b> Derive the torque magnitude and express the result using magnetic moment.</p><p><b>(c) (3 points)</b> Determine equilibrium orientations and classify their stability.</p><p><b>(d) (3 points)</b> Explain why net force can vanish while torque remains nonzero.</p>",
+   "prompt": "<p><b>Context.</b> A rigid rectangular loop of sides <i>a</i> and <i>b</i> carries steady current <i>I</i> in a uniform field <b><i>B</i></b>. Its area normal makes angle <i>θ</i> with the field. Take the loop in the <span class=\"fl-inline\">xy</span> plane with normal <span class=\"fl-inline\">+\\hat{\\mathbf z}</span>, sides <span class=\"fl-inline\">a</span> along <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">b</span> along <span class=\"fl-inline\">y</span>, and <span class=\"fl-inline\">\\mathbf B</span> in the <span class=\"fl-inline\">xz</span> plane with <span class=\"fl-inline\">B_x=B\\sin\\theta</span>.</p><p><b>(a) (3 points)</b> Use the wire-force law to identify which sides form the torque-producing couple.</p><p><b>(b) (3 points)</b> Derive the torque magnitude and express the result using magnetic moment.</p><p><b>(c) (3 points)</b> Determine equilibrium orientations and classify their stability.</p><p><b>(d) (3 points)</b> Explain why net force can vanish while torque remains nonzero.</p>",
    "section": "1"
   },
   {
@@ -625,7 +625,7 @@ Feynman.add('2-15', 'practice', {
    "id": "FRQ-04",
    "page": 17,
    "title": "Zero magnetic work and motor power",
-   "prompt": "<p><b>Context.</b> A conducting segment moves perpendicular to itself and to a steady magnetic field while an ideal source holds its current constant.</p><p><b>(a) (3 points)</b> Prove that the magnetic term does zero instantaneous work on each point charge.</p><p><b>(b) (3 points)</b> Decompose carrier motion into drift and bulk wire motion and explain mechanical power.</p><p><b>(c) (3 points)</b> Relate mechanical power magnitude to the ideal source exchange.</p><p><b>(d) (3 points)</b> Explain how resistance changes the energy ledger.</p>",
+   "prompt": "<p><b>Context.</b> A conducting segment of length <span class=\"fl-inline\">L</span> moves at speed <span class=\"fl-inline\">v</span> through a uniform steady magnetic field. The segment, velocity and field are mutually perpendicular. An ideal source holds the current <span class=\"fl-inline\">I</span> constant.</p><p><b>(a) (3 points)</b> Prove that the magnetic term does zero instantaneous work on each point charge.</p><p><b>(b) (3 points)</b> Decompose carrier motion into drift and bulk wire motion and explain mechanical power.</p><p><b>(c) (3 points)</b> Relate mechanical power magnitude to the ideal source exchange.</p><p><b>(d) (3 points)</b> Explain how resistance changes the energy ledger.</p>",
    "section": "2"
   },
   {
