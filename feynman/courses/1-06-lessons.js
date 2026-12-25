@@ -201,7 +201,7 @@ Feynman.add('1-06', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Map heads to <i>+1</i> and tails to <i>-1</i>. If <i>N<sub>H+NT</sub>=N</i>, then</p><span class=\"fl-display\">D=N_H-N_T=2N_H-N</span><p>Thus</p><span class=\"fl-display\">N_H-\\frac N2=\\frac D2</span><p>Since <i>D<sub>rms</sub>=√(N)</i>, the rms fluctuation of a fair-coin head count is <i>√(N)/2</i>, exactly the binomial standard deviation.</p><p>For a biased step, let <i>+s</i> occur with probability <i>p</i> and <i>-s</i> with <i>q=1-p</i>. One step has mean <i>s(p-q)=s(2p-1)</i> and variance <i>4s<sup>2</sup>pq</i>. After <i>N</i> independent steps,</p><span class=\"fl-display\">E[D_N]=Ns(2p-1)</span><span class=\"fl-display\">\\operatorname{Var}(D_N)=4Ns^2pq</span><p>This separates <b>drift</b>, which grows as <i>N</i>, from random spread, which grows as <i>√(N)</i>.</p>",
+    "body": "<p>Map heads to <i>+1</i> and tails to <i>-1</i>. If <span class=\"fl-inline\">N_H+N_T=N</span>, then</p><span class=\"fl-display\">D=N_H-N_T=2N_H-N</span><p>Thus</p><span class=\"fl-display\">N_H-\\frac N2=\\frac D2</span><p>Since <i>D<sub>rms</sub>=√(N)</i>, the rms fluctuation of a fair-coin head count is <i>√(N)/2</i>, exactly the binomial standard deviation.</p><p>For a biased step, let <i>+s</i> occur with probability <i>p</i> and <i>-s</i> with <i>q=1-p</i>. One step has mean <i>s(p-q)=s(2p-1)</i> and variance <i>4s<sup>2</sup>pq</i>. After <i>N</i> independent steps,</p><span class=\"fl-display\">E[D_N]=Ns(2p-1)</span><span class=\"fl-display\">\\operatorname{Var}(D_N)=4Ns^2pq</span><p>This separates <b>drift</b>, which grows as <i>N</i>, from random spread, which grows as <i>√(N)</i>.</p>",
     "heading": "Exact connection to head counts",
     "major": true
    },

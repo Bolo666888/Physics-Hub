@@ -584,7 +584,7 @@ Feynman.add('1-05', 'practice', {
    "id": "FRQ-06",
    "page": 16,
    "title": "Radioactive decay and logarithmic age",
-   "prompt": "<p>A radionuclide has half-life <i>T<sub>1/2</sub>=8.00 d</i>. A freshly prepared reference has net activity <i>6400 counts h<sup>−1</sup></i>.</p><p><b>(a)</b> Predict the net activity after <i>20.0 d</i>. <b>(3 points)</b></p><p><b>(b)</b> A sample instead measures <i>900 counts h<sup>−1</sup></i>. Infer its age using logarithms. <b>(3 points)</b></p><p><b>(c)</b> Determine the decay constant in <i>d<sup>−1</sup></i> and verify the age with <i>R=R<sub>0e</sub><sup>−λ t</sup></i>. <b>(3 points)</b></p><p><b>(d)</b> Explain why background subtraction and uncertainty in initial activity matter more as the sample becomes old. <b>(3</b> <b>points)</b></p>"
+   "prompt": "<p>A radionuclide has half-life <i>T<sub>1/2</sub>=8.00 d</i>. A freshly prepared reference has net activity <i>6400 counts h<sup>−1</sup></i>.</p><p><b>(a)</b> Predict the net activity after <i>20.0 d</i>. <b>(3 points)</b></p><p><b>(b)</b> A sample instead measures <i>900 counts h<sup>−1</sup></i>. Infer its age using logarithms. <b>(3 points)</b></p><p><b>(c)</b> Determine the decay constant in <i>d<sup>−1</sup></i> and verify the age with <span class=\"fl-inline\">R=R_0 e^{-\\lambda t}</span>. <b>(3 points)</b></p><p><b>(d)</b> Explain why background subtraction and uncertainty in initial activity matter more as the sample becomes old. <b>(3</b> <b>points)</b></p>"
   },
   {
    "id": "FRQ-07",

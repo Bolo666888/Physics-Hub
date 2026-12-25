@@ -313,9 +313,9 @@ Feynman.add('1-06', 'practice', {
    "page": 8,
    "prompt": "<p>If heads maps to <i>+1</i>, tails to <i>-1</i>, and <i>N<sub>H</sub></i> is the number of heads in <i>N</i> tosses, then the displacement is</p>",
    "choices": [
-    "<i>D=2N<sub>H-N</sub></i>.",
-    "<i>D=N-2N<sub>H+NT</sub></i>.",
-    "<i>D=N<sub>H-N</sub></i>.",
+    "<span class=\"fl-inline\">D=2N_H-N</span>.",
+    "<span class=\"fl-inline\">D=N-2N_H+N_T</span>.",
+    "<span class=\"fl-inline\">D=N_H-N</span>.",
     "<i>D=N<sub>H</sub>/2</i>."
    ]
   },
@@ -492,7 +492,7 @@ Feynman.add('1-06', 'practice', {
     "<i>σ<sub>x</sub>σ<sub>p</sub>≤ℏ/2</i>",
     "<i>σ<sub>x</sub>σ<sub>p</sub>≥ℏ/2</i>",
     "<i>σ<sub>x</sub>/σ<sub>p</sub>=ℏ/2</i>",
-    "<i>σ<sub>x+</sub>σ<sub>p</sub>≥ℏ/2</i>"
+    "<span class=\"fl-inline\">\\sigma_x+\\sigma_p\\ge\\hbar/2</span>"
    ]
   },
   {
