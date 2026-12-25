@@ -35,6 +35,17 @@ Feynman.add('2-37', 'lessons', [
    {
     "body": "<p>Exchange sign and magnitude determine Curie temperatures, spin-wave stiffness, domain-wall scales, and whether a material becomes ferro-, antiferro-, ferri-, or noncollinearly magnetic.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-37T-05-15.webp\" alt=\"Exchange Alignment · exchange favors local order while domains and walls control macroscopic response\"></button><figcaption>Quantum exchange and mean-field feedback favor ordered alignment without a literal enormous dipole field.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Take a row of identical classical unit spins with nearest-neighbor energy <span class=\"fl-inline\">-J\\cos\\theta</span> per bond, where <span class=\"fl-inline\">J&gt;0</span>. The left end points up and the right end points down. Compare one abrupt reversal with a smooth half-turn spread over 20 bonds.</p><p>An aligned bond has energy <span class=\"fl-inline\">-J</span>. Reversing just one bond raises its energy to <span class=\"fl-inline\">+J</span> and costs <span class=\"fl-inline\">2J</span>. If every bond instead turns through <span class=\"fl-inline\">\\pi/20</span>, the total cost relative to a perfectly aligned row becomes</p><span class=\"fl-display\">\\Delta E=20J[1-\\cos(\\pi/20)]\\simeq0.246J.</span><p>Even though more spins have moved, each small misalignment costs only about <span class=\"fl-inline\">J\\theta^2/2</span>. Exchange thus favors a broad domain wall. In a crystal, intermediate directions may be costly because of anisotropy. That competing effect can select a finite width.</p>",
+    "heading": "Worked example - The cost of twisting a row of spins",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the twist is distributed over 40 bonds, roughly how does the exchange cost change? Why would a calculation that counted only the number of affected bonds fail?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>For <span class=\"fl-inline\">N</span> equal turns the cost is approximately <span class=\"fl-inline\">NJ(\\pi/N)^2/2=J\\pi^2/(2N)</span>. Doubling the width roughly halves the cost to <span class=\"fl-inline\">0.123J</span>. Counting affected bonds alone misses the quadratic decrease of the penalty at each bond.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-37', 'lessons', [
    {
     "body": "<p>Calorimetry locates phase transitions, gyromagnetic experiments separate spin and orbital contributions, and critical measurements test universality and many-body theory.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-37T-07-14.webp\" alt=\"Curie Thermodynamics · temperature and field control alignment, susceptibility, entropy, and hysteresis\"></button><figcaption>Spontaneous magnetization, interaction energy, heat-capacity anomaly, and fluctuations evolve through the transition.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>After subtracting the lattice background from a heat-capacity measurement, a sample gives a nearly constant magnetic contribution <span class=\"fl-inline\">C_m=4.0\\,\\mathrm{J/(mol\\,K)}</span> between 100 K and 150 K. Estimate the heat and entropy gained per mole on slow warming through this range at zero field.</p><p>For a reversible step the heat is <span class=\"fl-inline\">C_m\\,dT</span>, and the entropy change is that heat divided by the temperature at which it is supplied. Integrate each separately.</p><span class=\"fl-display\">\\begin{aligned}Q_m&amp;=4.0(150-100)=200\\,\\mathrm{J/mol},\\\\ \\Delta S_m&amp;=4.0\\int_{100}^{150}\\frac{dT}{T}\\\\&amp;=4.0\\ln(1.5)\\simeq1.62\\,\\mathrm{J/(mol\\,K)}.\\end{aligned}</span><p>For one two-state moment per particle, full disorder relative to a single ordered state would yield <span class=\"fl-inline\">R\\ln2\\simeq5.76\\,\\mathrm{J/(mol\\,K)}</span>. The measured interval accounts for about 28 percent of that benchmark. Other temperatures may account for the rest.</p>",
+    "heading": "Worked example - Measuring the entropy lost to magnetic order",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Another interval from 200 K to 250 K has the same constant magnetic heat capacity. Will the same heat input give the same entropy increase?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The heat is again 200 J per mole. At the higher temperatures each joule supplies less entropy. The change is <span class=\"fl-inline\">4.0\\ln(250/200)=0.893\\,\\mathrm{J/(mol\\,K)}</span>. Measuring the area under <span class=\"fl-inline\">C_m/T</span> incorporates this weighting.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-37', 'lessons', [
    {
     "body": "<p>Domain and hysteresis physics governs transformers, permanent magnets, magnetic recording, sensors, motors, nondestructive testing, and noise from Barkhausen jumps.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-37T-09-12.webp\" alt=\"Hysteresis Loop · temperature and field control alignment, susceptibility, entropy, and hysteresis\"></button><figcaption>Domain-wall motion, rotation, pinning, remanence, and coercivity build a history-dependent loop.</figcaption></figure><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-37T-09-13.webp\" alt=\"Domains Wall Motion · exchange favors local order while domains and walls control macroscopic response\"></button><figcaption>Wall energy competes with stray-field and magnetoelastic energy as domains grow and close flux.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two oppositely directed domains fill a bar of uniform cross section. A wall perpendicular to the bar separates the fraction <span class=\"fl-inline\">f</span> magnetized along the field from the remaining fraction magnetized against it. Each domain has local magnitude <span class=\"fl-inline\">M_s</span>. A field sweep raises the average from <span class=\"fl-inline\">-0.40M_s</span> to <span class=\"fl-inline\">+0.50M_s</span>. How far has the wall traveled in a 2.0 mm bar?</p><p>Add the signed moments and divide by the total volume.</p><span class=\"fl-display\">\\frac{M}{M_s}=f-(1-f)=2f-1.</span><p>The positive domain initially occupies <span class=\"fl-inline\">(1-0.40)/2=0.30</span> of the bar. It ends at <span class=\"fl-inline\">(1+0.50)/2=0.75</span>. The wall has moved by <span class=\"fl-inline\">0.45(2.0)=0.90</span> mm. Large changes of bulk magnetization are possible while the spins deep inside each domain keep their original directions.</p>",
+    "heading": "Worked example - Following a moving domain wall",
+    "kind": "example"
+   },
+   {
+    "body": "<p>On removing the field the wall sticks at <span class=\"fl-inline\">f=0.65</span>. What remanence would be measured? Does the wall have to return to its original position to give zero magnetization?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The remanent magnetization is <span class=\"fl-inline\">(2\\times0.65-1)M_s=0.30M_s</span>. Zero magnetization requires equal volumes at <span class=\"fl-inline\">f=0.50</span>. The starting position had <span class=\"fl-inline\">f=0.30</span> and would restore a negative magnetization.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-37', 'lessons', [
    {
     "body": "<p>Processing and alloy design tailor motors, generators, transformers, inductors, shielding, recording media, field sensors, and permanent-magnet energy products.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-37T-11-12.webp\" alt=\"Soft Hard Magnets · exchange favors local order while domains and walls control macroscopic response\"></button><figcaption>Soft and hard magnetic microstructures occupy different reversal and application design spaces.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>For a cubic crystal keep only the first anisotropy constant <span class=\"fl-inline\">K_1=+48\\,\\mathrm{kJ/m^3}</span>. Compare a cube edge, a face diagonal and a body diagonal using direction cosines relative to the three edges.</p><p>The edge has cosines <span class=\"fl-inline\">(1,0,0)</span>, so every pairwise product of squares is zero. A face diagonal has squared cosines <span class=\"fl-inline\">(1/2,1/2,0)</span> and leaves just one product of <span class=\"fl-inline\">1/4</span>. The body diagonal gives three products of <span class=\"fl-inline\">1/9</span>.</p><span class=\"fl-display\">\\begin{aligned}u_{100}&amp;=0,\\\\u_{110}&amp;=K_1/4=12\\,\\mathrm{kJ/m^3},\\\\u_{111}&amp;=K_1/3=16\\,\\mathrm{kJ/m^3}.\\end{aligned}</span><p>The edge is easiest in this model. A uniformly magnetized cubic millimeter rotated from the edge to the body diagonal would store an extra <span class=\"fl-inline\">1.6\\times10^{-5}</span> J of anisotropy energy, neglecting changes in the field outside it.</p>",
+    "heading": "Worked example - Which way does a cubic crystal prefer to point?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose <span class=\"fl-inline\">K_1</span> changes sign with temperature while higher terms remain negligible. Which direction becomes easiest? Does this alone predict the coercive field?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The body diagonal now minimizes the energy because the coefficient multiplying <span class=\"fl-inline\">K_1</span> is largest there. Coercivity also depends on how reversal starts, how walls move and which defects pin them. A comparison of uniform orientations cannot determine it alone.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-37', 'lessons', [
    {
     "body": "<p>Ferrites and garnets serve microwave devices and transformer cores, antiferromagnets support spintronic functions, and spiral magnets illuminate frustration, multiferroicity, and emergent magnetic textures.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-37T-13-20.webp\" alt=\"Exotic Magnetic Order · exchange favors local order while domains and walls control macroscopic response\"></button><figcaption>Antiferromagnetic, ferrimagnetic, helical, and conical orders differ through sublattice cancellation and turn angle.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two antiparallel sublattices contribute 500 and 450 kA/m along opposite directions at 100 K. Over the next 100 K the first magnitude falls by 2.0 kA/m per kelvin and the second by 1.0 kA/m per kelvin. Locate the compensation temperature, taking the first sublattice as positive.</p><p>Write <span class=\"fl-inline\">t</span> for the number of kelvins above 100 K. Subtract the two positive magnitudes to get the signed total in kA/m.</p><span class=\"fl-display\">M_{\\rm net}=(500-2t)-(450-t)=50-t.</span><p>At <span class=\"fl-inline\">t=50</span> the two contributions are each 400 kA/m, so the net moment vanishes at 150 K. At 180 K it is <span class=\"fl-inline\">-30</span> kA/m. Magnetic order persists throughout this example, including the point where a bulk measurement reads zero.</p>",
+    "heading": "Worked example - A magnet whose net moment reverses on warming",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Could a single measurement of zero net moment at 150 K tell you whether the material had passed through its ordering temperature? What extra observation could distinguish the cases?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>No. Cancellation and loss of order both permit zero net moment. Magnetic diffraction can detect a periodic pattern of oppositely oriented moments. Persistence of peaks specific to long-range magnetic order at 150 K would support compensation between ordered sublattices.</p>"
    }
   ]
  },
