@@ -716,25 +716,29 @@ Feynman.add('3-18', 'practice', {
    "id": "FRQ-17",
    "page": 17,
    "title": "Deriving a rotation coefficient",
-   "prompt": "<p>The symmetric-spinor state is rotated about <i>y</i>.</p><p><b>(a) (3 points)</b> Rotate each factor.</p><p><b>(b) (3 points)</b> Classify routes to final <i>m'</i>.</p><p><b>(c) (3 points)</b> Explain factorial coefficients.</p><p><b>(d) (3 points)</b> Recover a low-spin case.</p>"
+   "prompt": "<p>The symmetric-spinor state is rotated about <i>y</i>.</p><p><b>(a) (3 points)</b> Rotate each factor.</p><p><b>(b) (3 points)</b> Classify routes to final <i>m'</i>.</p><p><b>(c) (3 points)</b> Explain factorial coefficients.</p><p><b>(d) (3 points)</b> Recover a low-spin case.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Photon parity completion",
-   "prompt": "<p>A right-helicity photon travels upward.</p><p><b>(a) (3 points)</b> Apply parity.</p><p><b>(b) (3 points)</b> Build eigen-combinations.</p><p><b>(c) (3 points)</b> Check parity twice.</p><p><b>(d) (3 points)</b> Connect to a material selection rule.</p>"
+   "prompt": "<p>A right-helicity photon travels upward.</p><p><b>(a) (3 points)</b> Apply parity.</p><p><b>(b) (3 points)</b> Build eigen-combinations.</p><p><b>(c) (3 points)</b> Check parity twice.</p><p><b>(d) (3 points)</b> Connect to a material selection rule.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Incomplete photon parity",
-   "prompt": "<p>A calculation assigns parity <i>+1</i> to one upward circular photon.</p><p><b>(a) (3 points)</b> Diagnose the error.</p><p><b>(b) (3 points)</b> Name the missing state.</p><p><b>(c) (3 points)</b> Repair the basis.</p><p><b>(d) (3 points)</b> State a detector implication.</p>"
+   "prompt": "<p>A calculation assigns parity <i>+1</i> to one upward circular photon.</p><p><b>(a) (3 points)</b> Diagnose the error.</p><p><b>(b) (3 points)</b> Name the missing state.</p><p><b>(c) (3 points)</b> Repair the basis.</p><p><b>(d) (3 points)</b> State a detector implication.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Integrated angular-momentum audit",
-   "prompt": "<p>A new radiative process involves prepared <i>j,m</i>, photon polarization, and a coupled daughter spin.</p><p><b>(a) (3 points)</b> Choose an angular-momentum basis.</p><p><b>(b) (3 points)</b> Construct amplitudes in order.</p><p><b>(c) (3 points)</b> Form detector probabilities.</p><p><b>(d) (3 points)</b> List validation tests.</p>"
+   "prompt": "<p>A new radiative process involves prepared <i>j,m</i>, photon polarization, and a coupled daughter spin.</p><p><b>(a) (3 points)</b> Choose an angular-momentum basis.</p><p><b>(b) (3 points)</b> Construct amplitudes in order.</p><p><b>(c) (3 points)</b> Form detector probabilities.</p><p><b>(d) (3 points)</b> List validation tests.</p>",
+   "section": "6"
   }
  ]
 });
