@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="454" viewBox="0 0 760 454" role="img" aria-labelledby="title description">
+<title id="title">Counting each interaction only once</title>
+<desc id="description">A six by six grid shows six excluded diagonal entries, fifteen proton pairs above the diagonal and their fifteen reverse orderings below it.</desc>
+<rect x="1" y="1" width="758" height="452" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="51" fill="#eff5ff" font-size="29" font-weight="620">Coulomb pairs among six protons</text>
+<text x="106" y="101" fill="#aebed4" font-size="21" font-weight="500">1</text>
+<text x="56" y="149" fill="#aebed4" font-size="21" font-weight="500">1</text>
+<rect x="86" y="121" width="40" height="40" rx="5" fill="#202f43" stroke="none" stroke-width="0"/>
+<path d="M98 133L114 149" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<path d="M114 133L98 149" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<rect x="136" y="121" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<rect x="186" y="121" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<rect x="236" y="121" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<rect x="286" y="121" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<rect x="336" y="121" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<text x="156" y="101" fill="#aebed4" font-size="21" font-weight="500">2</text>
+<text x="56" y="199" fill="#aebed4" font-size="21" font-weight="500">2</text>
+<rect x="86" y="171" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="136" y="171" width="40" height="40" rx="5" fill="#202f43" stroke="none" stroke-width="0"/>
+<path d="M148 183L164 199" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<path d="M164 183L148 199" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<rect x="186" y="171" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<rect x="236" y="171" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<rect x="286" y="171" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<rect x="336" y="171" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<text x="206" y="101" fill="#aebed4" font-size="21" font-weight="500">3</text>
+<text x="56" y="249" fill="#aebed4" font-size="21" font-weight="500">3</text>
+<rect x="86" y="221" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="136" y="221" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="186" y="221" width="40" height="40" rx="5" fill="#202f43" stroke="none" stroke-width="0"/>
+<path d="M198 233L214 249" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<path d="M214 233L198 249" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<rect x="236" y="221" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<rect x="286" y="221" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<rect x="336" y="221" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<text x="256" y="101" fill="#aebed4" font-size="21" font-weight="500">4</text>
+<text x="56" y="299" fill="#aebed4" font-size="21" font-weight="500">4</text>
+<rect x="86" y="271" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="136" y="271" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="186" y="271" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="236" y="271" width="40" height="40" rx="5" fill="#202f43" stroke="none" stroke-width="0"/>
+<path d="M248 283L264 299" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<path d="M264 283L248 299" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<rect x="286" y="271" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<rect x="336" y="271" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<text x="306" y="101" fill="#aebed4" font-size="21" font-weight="500">5</text>
+<text x="56" y="349" fill="#aebed4" font-size="21" font-weight="500">5</text>
+<rect x="86" y="321" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="136" y="321" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="186" y="321" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="236" y="321" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="286" y="321" width="40" height="40" rx="5" fill="#202f43" stroke="none" stroke-width="0"/>
+<path d="M298 333L314 349" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<path d="M314 333L298 349" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<rect x="336" y="321" width="40" height="40" rx="5" fill="#6ee3d2" stroke="none" stroke-width="0"/>
+<text x="356" y="101" fill="#aebed4" font-size="21" font-weight="500">6</text>
+<text x="56" y="399" fill="#aebed4" font-size="21" font-weight="500">6</text>
+<rect x="86" y="371" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="136" y="371" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="186" y="371" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="236" y="371" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="286" y="371" width="40" height="40" rx="5" fill="#34455b" stroke="none" stroke-width="0"/>
+<rect x="336" y="371" width="40" height="40" rx="5" fill="#202f43" stroke="none" stroke-width="0"/>
+<path d="M348 383L364 399" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<path d="M364 383L348 399" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<rect x="428" y="133" width="32" height="32" rx="4" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="0"/>
+<text x="478" y="158" fill="#eff5ff" font-size="24" font-weight="500" text-anchor="start">15 distinct pairs</text>
+<rect x="428" y="220" width="32" height="32" rx="4" fill="#34455b" stroke="#34455b" stroke-width="0"/>
+<text x="478" y="245" fill="#eff5ff" font-size="24" font-weight="500" text-anchor="start">15 reversed pairs</text>
+<rect x="428" y="307" width="32" height="32" rx="4" fill="#202f43" stroke="#202f43" stroke-width="0"/>
+<text x="478" y="332" fill="#eff5ff" font-size="24" font-weight="500" text-anchor="start">6 self-pairs</text>
+<path d="M436 315L452 331" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+<path d="M452 315L436 331" fill="none" stroke="#aebed4" stroke-width="2.4"/>
+</g>
+</svg>
