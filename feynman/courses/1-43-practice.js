@@ -123,13 +123,14 @@ Feynman.add('1-43', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>In the stationary-target model, mean free path is</p>",
+   "prompt": "<p>In a dilute gas of stationary targets of number density <span class=\"fl-inline\">n_0</span> and collision cross section <span class=\"fl-inline\">\\sigma_c</span>, what is the mean free path?</p>",
    "choices": [
-    "<i>l=σ<sub>c</sub>/n<sub>0</sub></i>.",
-    "<i>l=n<sub>0</sub>σ<sub>c</sub></i>.",
-    "<i>l=1/(n<sub>0</sub>σ<sub>c</sub>)</i>.",
-    "<i>l=n<sub>0</sub>/σ<sub>c</sub></i>."
-   ]
+    "<span class=\"fl-inline\">\\ell=\\sigma_c/n_0</span>",
+    "<span class=\"fl-inline\">\\ell=n_0\\sigma_c</span>",
+    "<span class=\"fl-inline\">\\ell=1/(n_0\\sigma_c)</span>",
+    "<span class=\"fl-inline\">\\ell=n_0/\\sigma_c</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -140,18 +141,20 @@ Feynman.add('1-43', 'practice', {
     "It is the time between collisions.",
     "It is an effective area that converts a swept distance and target density into collision probability.",
     "It is always the literal surface area of a sphere."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>For hard spheres of radii <i>r<sub>1</sub></i> and <i>r<sub>2</sub></i>, the geometric collision cross section is</p>",
+   "prompt": "<p>What is the geometric collision cross section for two hard spheres of radii <span class=\"fl-inline\">r_1</span> and <span class=\"fl-inline\">r_2</span>?</p>",
    "choices": [
-    "<i>π(r<sub>1</sub>+r<sub>2</sub>)<sup>2</sup></i>.",
-    "<i>4π(r<sub>1</sub><sup>2</sup>+r<sub>2</sub> <sup>2</sup>)</i>.",
-    "<i>π(r<sub>1</sub>-r<sub>2</sub>)<sup>2</sup></i> always.",
-    "<i>(r<sub>1</sub>+r<sub>2</sub>)<sup>3</sup></i>."
-   ]
+    "<span class=\"fl-inline\">\\pi(r_1+r_2)^2</span>",
+    "<span class=\"fl-inline\">4\\pi(r_1^2+r_2^2)</span>",
+    "<span class=\"fl-inline\">\\pi(r_1-r_2)^2</span>",
+    "<span class=\"fl-inline\">(r_1+r_2)^3</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -162,29 +165,32 @@ Feynman.add('1-43', 'practice', {
     "nine times as large.",
     "unchanged.",
     "one third as large."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>The distance survival law in the simple constant spatial hazard model is</p>",
+   "prompt": "<p>For constant collision probability per unit length <span class=\"fl-inline\">1/\\ell</span>, what is the survival probability <span class=\"fl-inline\">S(x)</span> of traveling at least a distance <span class=\"fl-inline\">x</span> without a collision?</p>",
    "choices": [
-    "<i>P(x)=e<sup>−x/l</sup></i>.",
-    "<i>P(x)=x/l</i> for all distances.",
-    "<i>P(x)=e<sup>+x/l</sup></i>.",
-    "<i>P(x)=l/x</i>."
-   ]
+    "<span class=\"fl-inline\">S(x)=e^{-x/\\ell}</span>",
+    "<span class=\"fl-inline\">S(x)=x/\\ell</span> for all distances",
+    "<span class=\"fl-inline\">S(x)=e^{x/\\ell}</span>",
+    "<span class=\"fl-inline\">S(x)=\\ell/x</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>Why can the exact identical-gas mean free path include a factor near <i>1/√(2)</i>?</p>",
+   "prompt": "<p>Why does the mean free path of identical hard spheres in a dilute Maxwell gas have a factor <span class=\"fl-inline\">1/\\sqrt2</span> compared with stationary targets?</p>",
    "choices": [
-    "Molecular radii become imaginary.",
+    "Each molecule has half its ordinary collision radius.",
     "Both test and target molecules move, changing the average relative speed.",
-    "The gas density is always doubled by observation.",
-    "Every collision is perfectly inelastic."
-   ]
+    "The gas has twice the stated number density.",
+    "Collisions must be perfectly inelastic."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -195,40 +201,44 @@ Feynman.add('1-43', 'practice', {
     "impossible because every cross section is a rigid disk.",
     "proof that density has no units.",
     "compatible with an effective interaction area determined by dynamics."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>Under complete momentum randomization at each collision, a weak constant force produces drift speed</p>",
+   "prompt": "<p>Collisions arrive as a stationary Poisson process with mean interval <span class=\"fl-inline\">\\tau</span> and erase the force-induced velocity. What is the steady drift under a weak constant force <span class=\"fl-inline\">F</span> on mass <span class=\"fl-inline\">m</span>?</p>",
    "choices": [
-    "<i>v<sub>d</sub>=Fτ/m</i>.",
-    "<i>v<sub>d</sub>=mFτ</i>.",
-    "<i>v<sub>d</sub>=τ/(mF)</i>.",
-    "<i>v<sub>d</sub>=F/(mτ)</i>."
-   ]
+    "<span class=\"fl-inline\">v_d=F\\tau/m</span>",
+    "<span class=\"fl-inline\">v_d=mF\\tau</span>",
+    "<span class=\"fl-inline\">v_d=\\tau/(mF)</span>",
+    "<span class=\"fl-inline\">v_d=F/(m\\tau)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>Why is the naive result <i>Fτ/(2m)</i> wrong for the drift?</p>",
+   "prompt": "<p>When exponential collisions with mean interval <span class=\"fl-inline\">\\tau</span> reset the drift, why does replacing the instantaneous drift by <span class=\"fl-inline\">F\\tau/(2m)</span> underestimate the result?</p>",
    "choices": [
     "Newton's second law is invalid between collisions.",
     "It treats all free flights as equal to their mean and samples their midpoints incorrectly.",
     "Thermal velocities are exactly zero.",
     "The force reverses after half a flight."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>Mobility per force in this chapter is</p>",
+   "prompt": "<p>With momentum relaxation time <span class=\"fl-inline\">\\tau_p</span>, what is the mechanical mobility <span class=\"fl-inline\">\\mu</span> per unit force?</p>",
    "choices": [
-    "<i>μ=F/v<sub>d</sub></i>.",
-    "<i>μ=m/τ<sub>p</sub></i>.",
-    "<i>μ=v<sub>d</sub>/F=τ<sub>p</sub>/m</i>.",
-    "<i>μ=qE/v<sub>d</sub></i>."
-   ]
+    "<span class=\"fl-inline\">\\mu=F/v_d</span>",
+    "<span class=\"fl-inline\">\\mu=m/\\tau_p</span>",
+    "<span class=\"fl-inline\">\\mu=v_d/F=\\tau_p/m</span>",
+    "<span class=\"fl-inline\">\\mu=qE/v_d</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",

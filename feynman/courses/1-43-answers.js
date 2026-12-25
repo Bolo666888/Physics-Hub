@@ -102,52 +102,102 @@ Feynman.add('1-43', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Target density times cross-sectional area has units of inverse length and is the collision probability per path length.</p>"
+  "why": "<p>Along a short path <span class=\"fl-inline\">dx</span> the swept volume is <span class=\"fl-inline\">\\sigma_c\\,dx</span>. Its expected number of target centers is <span class=\"fl-inline\">n_0\\sigma_c\\,dx</span>. Equate that to the first-order collision probability <span class=\"fl-inline\">dx/\\ell</span>,</p><span class=\"fl-display\">\\frac1\\ell=n_0\\sigma_c,\\qquad \\ell=\\frac1{n_0\\sigma_c}.</span>",
+  "other": {
+   "A": "<p>This quotient has units of length to the fifth power. A larger target area should shorten the path.</p>",
+   "B": "<p>The product is the probability per unit distance to leading order, with dimensions of inverse length.</p>",
+   "D": "<p>This expression has dimensions of inverse length to the fifth power and grows with target density.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The swept collision tube has volume cross section times distance; multiplying by number density gives a dimensionless expected encounter count.</p>"
+  "why": "<p>Multiply the swept distance by the cross section to get a volume. For randomly placed stationary centers the mean encounter count along length <span class=\"fl-inline\">x</span> is</p><span class=\"fl-display\">\\langle N\\rangle=n_0\\sigma_c x.</span><p>The count is dimensionless, so <span class=\"fl-inline\">\\sigma_c</span> must have units of area.</p>",
+  "other": {
+   "A": "<p>A molecular volume times a distance would have units of length to the fourth power.</p>",
+   "B": "<p>The mean collision time describes the duration between events and depends on speed as well as target density.</p>",
+   "D": "<p>A cross section counts trajectories that interact. Even a point projectile hitting a hard sphere samples its projected disk.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The test center collides when its impact parameter lies within the sum of the radii, defining a disk of that radius.</p>"
+  "why": "<p>In a frame centered on one sphere, contact first occurs when the centers are <span class=\"fl-inline\">r_1+r_2</span> apart. All incident trajectories with impact parameter below that sum lie in the collision disk,</p><span class=\"fl-display\">\\sigma_c=\\pi(r_1+r_2)^2.</span>",
+  "other": {
+   "B": "<p>Summing the full surface areas ignores the disk of allowed impact parameters.</p>",
+   "C": "<p>Equal spheres would have zero collision area under this formula even though they meet at center separation <span class=\"fl-inline\">2r</span>.</p>",
+   "D": "<p>Cubing a length gives volume. The relevant incident trajectories occupy a two-dimensional area.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The inverse-density relation means more targets shorten the mean distance to collision.</p>"
+  "why": "<p>For a fixed area <span class=\"fl-inline\">\\sigma_c</span>, tripling target density triples the expected encounters per unit distance. Inverting that rate gives</p><span class=\"fl-display\">\\frac{\\ell'}{\\ell}=\\frac{n_0}{3n_0}=\\frac13.</span>",
+  "other": {
+   "A": "<p>More targets shorten the typical free flight because each segment sweeps past more centers.</p>",
+   "B": "<p>The target count is linear in number density. There is no squared density in a single test particle’s collision probability.</p>",
+   "C": "<p>A fixed cross section fixes the size of the swept tube, but the number of targets inside it changes.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Collision probability per small distance is constant at one over mean free path, producing exponential survival in distance.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">S(x)</span> be the fraction of particles that reach distance <span class=\"fl-inline\">x</span> without a collision. Of these, a fraction <span class=\"fl-inline\">dx/\\ell</span> collide in the next short segment. Thus</p><span class=\"fl-display\">\\frac{dS}{dx}=-\\frac{S}{\\ell},\\qquad S(0)=1.</span><p>Its solution is <span class=\"fl-inline\">S(x)=e^{-x/\\ell}</span>.</p>",
+  "other": {
+   "B": "<p>For small <span class=\"fl-inline\">x</span> this estimates the probability of a collision. Survival starts at one.</p>",
+   "C": "<p>The increasing exponential exceeds one at positive <span class=\"fl-inline\">x</span>, while survival decreases.</p>",
+   "D": "<p>This expression is singular at zero and greater than one for distances less than <span class=\"fl-inline\">\\ell</span>.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The stationary-target derivation omits target motion; relative-velocity averaging supplies an order-one correction.</p>"
+  "why": "<p>Each velocity component in a Maxwell gas has variance <span class=\"fl-inline\">kT/m</span>. For two independent identical molecules the difference has twice that variance. The mean relative speed therefore exceeds the mean single-particle speed by <span class=\"fl-inline\">\\sqrt2</span>. With speed-independent hard-sphere cross section,</p><span class=\"fl-display\">\\ell=\\frac{\\bar v}{n\\sigma_c\\langle v_{\\rm rel}\\rangle}=\\frac1{\\sqrt2\\,n\\sigma_c}.</span>",
+  "other": {
+   "A": "<p>Changing the radius would change the squared geometric area. The correction remains with unchanged radii.</p>",
+   "C": "<p>Both calculations use the same target count per volume. Motion changes the relative rate of encounters.</p>",
+   "D": "<p>Elastic hard spheres already exhibit the correction. The approach velocities determine the number of encounters.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Long-range forces and quantum scattering make collision probability energy dependent.</p>"
+  "why": "<p>The effective scattering area describes which trajectories meet a specified collision criterion. For a monoenergetic beam crossing stationary dilute targets one can infer</p><span class=\"fl-display\">\\sigma_c(v)=\\frac1{n_0\\ell(v)}.</span><p>Forces can deflect a slow projectile more strongly than a fast one, and quantum scattering can also depend on energy.</p>",
+  "other": {
+   "A": "<p>A positive cross section can vary with speed while the path remains positive.</p>",
+   "B": "<p>The geometric disk is an idealization for hard spheres. Real interactions can extend beyond a nominal radius.</p>",
+   "C": "<p>Number density keeps units of inverse volume. A velocity-dependent area still has units of area.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Acceleration <i>F/m</i> multiplied by the mean age since randomization <i>τ</i> gives the force-induced mean velocity.</p>"
+  "why": "<p>The velocity increment after a time <span class=\"fl-inline\">a</span> since the last complete reset is <span class=\"fl-inline\">Fa/m</span>. At an independent observation time the mean age of an exponential flight process is <span class=\"fl-inline\">\\tau</span>. Averaging therefore gives</p><span class=\"fl-display\">v_d=\\frac Fm\\langle a\\rangle=\\frac{F\\tau}m.</span>",
+  "other": {
+   "B": "<p>The impulse <span class=\"fl-inline\">F\\tau</span> gives a momentum change. Divide by mass to obtain velocity.</p>",
+   "C": "<p>An inverse force would predict divergent drift as the drive is turned off.</p>",
+   "D": "<p>Dividing acceleration by time gives a rate of change of acceleration. Velocity accumulates over the waiting interval.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Random-time observations weight longer flights more heavily; the mean age is <i>τ</i> in the exponential reset model.</p>"
+  "why": "<p>A flight of duration <span class=\"fl-inline\">T</span> contributes drift displacement <span class=\"fl-inline\">FT^2/(2m)</span>. Divide the mean displacement per flight by the mean time per flight. For exponential durations <span class=\"fl-inline\">\\langle T^2\\rangle=2\\tau^2</span>, giving</p><span class=\"fl-display\">v_d=\\frac{F\\langle T^2\\rangle}{2m\\langle T\\rangle}=\\frac{F\\tau}{m}.</span><p>Longer flights occupy more of the observation time.</p>",
+  "other": {
+   "A": "<p>The derivation uses Newton’s law throughout each free flight. The error lies in the averaging.</p>",
+   "C": "<p>Thermal velocities can be large. Their signed average vanishes under unbiased randomization.</p>",
+   "D": "<p>The force stays constant. A midpoint estimate would work for fixed-length time intervals, unlike the exponential intervals here.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Mobility is response divided by applied force; its reciprocal is a friction coefficient.</p>"
+  "why": "<p>Define the momentum relaxation time <span class=\"fl-inline\">\\tau_p</span> by a drag coefficient <span class=\"fl-inline\">m/\\tau_p</span>. At terminal drift <span class=\"fl-inline\">F=(m/\\tau_p)v_d</span>, so the response per applied force is</p><span class=\"fl-display\">\\mu=\\frac{v_d}{F}=\\frac{\\tau_p}{m}.</span>",
+  "other": {
+   "A": "<p>Force per drift velocity measures drag, the reciprocal of mobility.</p>",
+   "B": "<p>Mass per relaxation time is the linear friction coefficient with units of kilograms per second.</p>",
+   "D": "<p>Since <span class=\"fl-inline\">qE</span> is the force, this is also the drag coefficient. The signed field mobility would instead be <span class=\"fl-inline\">v_d/E</span>.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
