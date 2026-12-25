@@ -261,7 +261,8 @@ Feynman.add('2-18', 'practice', {
     "Boundary conditions follow from charge continuity.",
     "Charge continuity follows from the field equations and serves as a consistency check.",
     "Magnetic divergence follows from Newtonian gravity."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
@@ -272,7 +273,8 @@ Feynman.add('2-18', 'practice', {
     "Measurements become irrelevant.",
     "Experimentally successful equations and their testable predictions.",
     "No part of the theory can remain."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
@@ -283,18 +285,20 @@ Feynman.add('2-18', 'practice', {
     "Charge continuity in a circuit.",
     "Radio-wave propagation in vacuum.",
     "Force on a classical moving charge."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>What is the magnetic magnitude on either side of an ideal infinite sheet with surface current <i>K</i>?</p>",
+   "prompt": "<p>An isolated infinite sheet in vacuum carries steady uniform surface current of magnitude <span class=\"fl-inline\">K</span>. With no applied field, what is the magnetic magnitude on each side?</p>",
    "choices": [
     "<i>B=μ<sub>0</sub>K<sup>2</sup>/2</i>",
     "<i>B=μ<sub>0</sub>K</i>",
     "<i>B=K/(2ε<sub>0</sub>)</i>",
     "<i>B=μ<sub>0</sub>K/2</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -305,29 +309,32 @@ Feynman.add('2-18', 'practice', {
     "Only magnetic field arrives instantly.",
     "The electric field arrives before every magnetic disturbance.",
     "The field remains at its earlier value until the front arrives."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>What relation follows from Faraday's law for a planar front moving at speed <i>v</i>?</p>",
+   "prompt": "<p>A plane step advances at speed <span class=\"fl-inline\">v</span> into a field-free region. Which magnitude relation follows directly from Faraday's law alone for the transverse fields behind the step?</p>",
    "choices": [
     "<i>E=B/v</i>",
     "<i>E=vB</i>",
     "<i>E=v/B</i>",
     "<i>E=c<sup>2</sup>B/v</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>What independent relation follows from the source-free Ampere-Maxwell law at the same front?</p>",
+   "prompt": "<p>A plane step of transverse fields moves at speed <span class=\"fl-inline\">v</span> into a field-free vacuum. Which magnitude relation follows directly from the Ampère–Maxwell law alone?</p>",
    "choices": [
     "<i>c<sup>2</sup>E=vB</i>",
     "<i>B=c<sup>2</sup>vE</i>",
     "<i>cB=v<sup>2</sup>E</i>",
     "<i>c<sup>2</sup>B=vE</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",

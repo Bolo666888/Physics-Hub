@@ -212,71 +212,71 @@ Feynman.add('2-18', 'answers', {
  "MCQ-22": {
   "answer": "C",
   "page": 17,
-  "why": "<p>A derived conservation law can still diagnose invalid sources or solutions.</p>",
+  "why": "<p>The divergence of any smooth curl vanishes. Taking the divergence of the magnetic curl law therefore gives</p><span class=\"fl-display\">0=\\nabla\\cdot\\mathbf j+\\epsilon_0\\partial_t(\\nabla\\cdot\\mathbf E).</span><p>Substitute Gauss's law to recover continuity. If specified charge and current fail that test, the field equations cannot all hold for those sources.</p>",
   "other": {
-   "A": "<p>The option states \"Every Maxwell equation can be deleted..\" It conflicts with the controlling result: A derived conservation law can still diagnose invalid sources or solutions. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"Boundary conditions follow from charge continuity..\" It conflicts with the controlling result: A derived conservation law can still diagnose invalid sources or solutions. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"Magnetic divergence follows from Newtonian gravity..\" It conflicts with the controlling result: A derived conservation law can still diagnose invalid sources or solutions. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>One derived relation among sources does not supply the two independent curl laws or the initial divergence constraints.</p>",
+   "B": "<p>A continuous current density does not tell us which fields are incident on the boundary or the potential imposed by a conductor.</p>",
+   "D": "<p>Magnetic divergence belongs to the electromagnetic equations and is independent of gravitational attraction.</p>"
   }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Auxiliary scaffolding need not be treated as an observed mechanism.</p>",
+  "why": "<p>An analogy may suggest an equation. The independent test comes from using that equation to predict a measurement. For example, the field equations predict a wave speed from electric and magnetic measurements without assigning gears or other moving parts to the vacuum.</p>",
   "other": {
-   "A": "<p>The option states \"Only the inventor's literal analogy..\" It conflicts with the controlling result: Auxiliary scaffolding need not be treated as an observed mechanism. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"Measurements become irrelevant..\" It conflicts with the controlling result: Auxiliary scaffolding need not be treated as an observed mechanism. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"No part of the theory can remain..\" It conflicts with the controlling result: Auxiliary scaffolding need not be treated as an observed mechanism. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>A successful prediction can be insensitive to details of the particular apparatus imagined during discovery.</p>",
+   "B": "<p>Measurements supply the evidence for retaining, revising or rejecting the prediction when the original analogy is set aside.</p>",
+   "D": "<p>One can test the wave-speed relation independently of any mechanical picture used to motivate its derivation.</p>"
   }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Microscopic quantum state evolution requires a quantum theory.</p>",
+  "why": "<p>The Maxwell–Lorentz model advances fields and particle trajectories. Interference between alternative paths of a single electron instead requires adding probability amplitudes before squaring. That additional rule belongs to quantum theory.</p>",
   "other": {
-   "B": "<p>The option states \"Charge continuity in a circuit..\" It conflicts with the controlling result: Microscopic quantum state evolution requires a quantum theory. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"Radio-wave propagation in vacuum..\" It conflicts with the controlling result: Microscopic quantum state evolution requires a quantum theory. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"Force on a classical moving charge..\" It conflicts with the controlling result: Microscopic quantum state evolution requires a quantum theory. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>Continuity follows from the electromagnetic field equations and accounts for charge stored on a capacitor plate.</p>",
+   "C": "<p>The source-free curl equations support transverse radio waves propagating at the vacuum speed of light.</p>",
+   "D": "<p>The electric and magnetic forces on a classical charge are exactly the terms supplied by the Lorentz law.</p>"
   }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 19,
-  "why": "<p>A narrow loop and symmetry split the magnetic jump equally.</p>",
+  "why": "<p>Put a narrow rectangular loop across the isolated sheet. The two long sides have opposite traversals and opposite fields, so their contributions add. If their length is <span class=\"fl-inline\">\\ell</span>, the steady enclosed current is <span class=\"fl-inline\">K\\ell</span>.</p><span class=\"fl-display\">2B\\ell=\\mu_0K\\ell,\\qquad B=\\mu_0K/2.</span>",
   "other": {
-   "A": "<p>The option states \"<i>B=μ<sub>0</sub>K<sup>2</sup>/2</i>.\" It conflicts with the controlling result: A narrow loop and symmetry split the magnetic jump equally. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"<i>B=μ<sub>0</sub>K</i>.\" It conflicts with the controlling result: A narrow loop and symmetry split the magnetic jump equally. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<i>B=K/(2ε<sub>0</sub>)</i>.\" It conflicts with the controlling result: A narrow loop and symmetry split the magnetic jump equally. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>Magnetic fields superpose linearly. Doubling the surface current doubles the field at each side.</p>",
+   "B": "<p>This is the magnitude of the tangential jump. Reflection symmetry assigns half the jump to each side.</p>",
+   "C": "<p>Electric permittivity appears in the electric field from surface charge. The magnetic circulation here is set by permeability and current.</p>"
   }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Maxwell evolution does not update arbitrarily distant points instantaneously.</p>",
+  "why": "<p>At distance <span class=\"fl-inline\">d</span> from the sheet the earliest change can arrive at <span class=\"fl-inline\">t=d/c</span> in vacuum. For <span class=\"fl-inline\">0&lt;t&lt;d/c</span> the fields keep their previous values. Switching on the source creates a moving front separating those two regions.</p>",
   "other": {
-   "A": "<p>The option states \"The full static sheet field appears immediately..\" It conflicts with the controlling result: Maxwell evolution does not update arbitrarily distant points instantaneously. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"Only magnetic field arrives instantly..\" It conflicts with the controlling result: Maxwell evolution does not update arbitrarily distant points instantaneously. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"The electric field arrives before every magnetic disturbance..\" It conflicts with the controlling result: Maxwell evolution does not update arbitrarily distant points instantaneously. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The static solution presupposes that the source has acted long enough for the disturbance to reach the observation point.</p>",
+   "B": "<p>The magnetic field changes at a finite-speed front coupled to an electric field change.</p>",
+   "C": "<p>A vacuum plane front carries the transverse changes of both fields together. The electric disturbance has no head start.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Electric circulation balances the growing magnetic-flux area.</p>",
+  "why": "<p>Let the front sweep across a fixed rectangle with transverse edge <span class=\"fl-inline\">\\ell</span>. In time <span class=\"fl-inline\">dt</span> the magnetized area increases by <span class=\"fl-inline\">\\ell v\\,dt</span>. Faraday's law therefore relates the circulation magnitude to the flux growth,</p><span class=\"fl-display\">E\\ell=B\\ell v,\\qquad E=vB.</span><p>The minus sign fixes the relative field directions for the chosen normal.</p>",
   "other": {
-   "A": "<p>The option states \"<i>E=B/v</i>.\" It conflicts with the controlling result: Electric circulation balances the growing magnetic-flux area. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<i>E=v/B</i>.\" It conflicts with the controlling result: Electric circulation balances the growing magnetic-flux area. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<i>E=c<sup>2</sup>B/v</i>.\" It conflicts with the controlling result: Electric circulation balances the growing magnetic-flux area. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The area gain per second is proportional to front speed. Dividing by speed reverses this dependence.</p>",
+   "C": "<p>Increasing the magnetic jump increases the flux change and the electric circulation in the same proportion.</p>",
+   "D": "<p>This relation uses the electric displacement term of the other curl law. The vacuum constants do not enter the swept magnetic flux.</p>"
   }
  },
  "MCQ-28": {
   "answer": "D",
   "page": 21,
-  "why": "<p>Magnetic circulation balances the growing electric-flux area.</p>",
+  "why": "<p>Choose a rectangle with one long edge of length <span class=\"fl-inline\">\\ell</span> parallel to the magnetic field behind the front. The electric flux grows at rate <span class=\"fl-inline\">E\\ell v</span> in magnitude, giving</p><span class=\"fl-display\">B\\ell=\\mu_0\\epsilon_0 E\\ell v.</span><p>Since <span class=\"fl-inline\">\\mu_0\\epsilon_0=1/c^2</span>, the magnetic circulation law gives <span class=\"fl-inline\">c^2B=vE</span> independently of Faraday's law.</p>",
   "other": {
-   "A": "<p>The option states \"<i>c<sup>2</sup>E=vB</i>.\" It conflicts with the controlling result: Magnetic circulation balances the growing electric-flux area. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"<i>B=c<sup>2</sup>vE</i>.\" It conflicts with the controlling result: Magnetic circulation balances the growing electric-flux area. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<i>cB=v<sup>2</sup>E</i>.\" It conflicts with the controlling result: Magnetic circulation balances the growing electric-flux area. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The factor <span class=\"fl-inline\">c^2</span> comes from dividing the magnetic circulation by <span class=\"fl-inline\">\\mu_0\\epsilon_0</span> and belongs on the magnetic side.</p>",
+   "B": "<p>The displacement contribution contains <span class=\"fl-inline\">\\mu_0\\epsilon_0=1/c^2</span>. Multiplying by <span class=\"fl-inline\">c^2</span> instead reverses that coefficient.</p>",
+   "C": "<p>The swept area grows by a length times <span class=\"fl-inline\">v\\,dt</span>. Only one power of speed enters the electric flux rate.</p>"
   }
  },
  "MCQ-29": {
