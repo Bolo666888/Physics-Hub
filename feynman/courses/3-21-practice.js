@@ -730,13 +730,15 @@ Feynman.add('3-21', 'practice', {
    "id": "FRQ-19",
    "page": 18,
    "title": "SQUID flux interference",
-   "prompt": "<p>A symmetric superconducting loop contains two identical Josephson junctions with negligible loop inductance.</p><p><b>(a) (3 points)</b> Relate the two gauge-invariant junction phase differences to enclosed flux.</p><p><b>(b) (3 points)</b> Add the two junction currents and derive the flux-dependent critical-current envelope.</p><p><b>(c) (3 points)</b> Show the periodicity in flux and locate destructive-interference points.</p><p><b>(d) (3 points)</b> Explain how finite inductance, junction asymmetry, or noise alters the ideal pattern.</p>"
+   "prompt": "<p>A symmetric superconducting loop contains two identical Josephson junctions with negligible loop inductance.</p><p><b>(a) (3 points)</b> Relate the two gauge-invariant junction phase differences to enclosed flux.</p><p><b>(b) (3 points)</b> Add the two junction currents and derive the flux-dependent critical-current envelope.</p><p><b>(c) (3 points)</b> Show the periodicity in flux and locate destructive-interference points.</p><p><b>(d) (3 points)</b> Explain how finite inductance, junction asymmetry, or noise alters the ideal pattern.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Integrated superconductivity model audit",
-   "prompt": "<p>A report claims that a superconductor is simply a perfect conductor made of noninteracting charge-<i>2e</i> point particles.</p><p><b>(a) (3 points)</b> Identify two useful truths hidden in the claim and four incorrect or incomplete assertions.</p><p><b>(b) (3 points)</b> Replace the claim with a coherent phase-and-current model that includes signed charge and gauge invariance.</p><p><b>(c) (3 points)</b> Use the corrected model to connect Meissner screening, flux quantization, and Josephson response.</p><p><b>(d) (3 points)</b> State four limits or missing ingredients of the chapter's effective description.</p>"
+   "prompt": "<p>A report claims that a superconductor is simply a perfect conductor made of noninteracting charge-<i>2e</i> point particles.</p><p><b>(a) (3 points)</b> Identify two useful truths hidden in the claim and four incorrect or incomplete assertions.</p><p><b>(b) (3 points)</b> Replace the claim with a coherent phase-and-current model that includes signed charge and gauge invariance.</p><p><b>(c) (3 points)</b> Use the corrected model to connect Meissner screening, flux quantization, and Josephson response.</p><p><b>(d) (3 points)</b> State four limits or missing ingredients of the chapter's effective description.</p>",
+   "section": "5"
   }
  ]
 });
