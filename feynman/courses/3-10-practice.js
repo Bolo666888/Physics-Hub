@@ -129,7 +129,8 @@ Feynman.add('3-10', 'practice', {
     "Their energies have different physical units.",
     "Probability conservation requires <i>S=1</i>.",
     "Overlap represents photon intensity."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -140,7 +141,8 @@ Feynman.add('3-10', 'practice', {
     "A classical alternation between Kekulé drawings.",
     "A nonzero transition dipole matrix element with the proper symmetry.",
     "A negative absolute energy."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -151,7 +153,8 @@ Feynman.add('3-10', 'practice', {
     "All oscillator strengths become zero.",
     "The molecule must emit rather than absorb visible light.",
     "Some electronic spacings decrease, often shifting absorption to longer wavelengths."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-14",
@@ -162,7 +165,8 @@ Feynman.add('3-10', 'practice', {
     "It decreased.",
     "It stayed fixed because color is classical.",
     "It became negative."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
@@ -173,7 +177,8 @@ Feynman.add('3-10', 'practice', {
     "Only the absolute ground energy controls intensity.",
     "Conjugation guarantees probability one absorption.",
     "Its transition dipole can be small or symmetry forbidden."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -408,13 +413,14 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>If <i>S=0</i>, what normalization does the equal sum use?</p>",
+   "prompt": "<p>Two normalized configurations have overlap <span class=\"fl-inline\">S=0</span>. Which positive factor multiplies their equal sum to give unit norm?</p>",
    "choices": [
-    "<i>1/√(2)</i>",
-    "<i>1/2</i>.",
-    "<i>1/√(2(1+S))</i> with <i>S=1</i>.",
-    "No normalization is required."
-   ]
+    "<span class=\"fl-inline\">1/\\sqrt2</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">\\sqrt2</span>",
+    "<span class=\"fl-inline\">1</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
@@ -425,7 +431,8 @@ Feynman.add('3-10', 'practice', {
     "All benzene absorption is impossible.",
     "The permanent ground-state dipole alone fixes intensity.",
     "That transition is dark within the toy model; richer electronic states or vibronic symmetry breaking are needed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
@@ -436,7 +443,8 @@ Feynman.add('3-10', 'practice', {
     "Effective delocalization shortens and absorption often blue-shifts.",
     "No spectral change can occur.",
     "Every transition becomes exactly forbidden."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
@@ -447,18 +455,20 @@ Feynman.add('3-10', 'practice', {
     "A change only in intensity with no wavelength shift.",
     "A negative absorption energy.",
     "A red shift."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>A vibration breaks the forbidding symmetry. What can happen?</p>",
+   "prompt": "<p>A molecular line has zero electric-dipole strength at the equilibrium geometry. A vibration breaks the forbidding symmetry. What can happen?</p>",
    "choices": [
     "The line must remain exactly dark.",
     "The gap alone forces unit oscillator strength.",
     "The molecule loses all stationary states.",
     "The line can borrow intensity through vibronic coupling."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",

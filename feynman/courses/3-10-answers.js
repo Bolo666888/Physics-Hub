@@ -102,7 +102,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Cross inner products contribute to the norm of their sum and difference.</p>",
+  "why": "<p>For normalized configurations <span class=\"fl-inline\">|A\\rangle,|B\\rangle</span> set <span class=\"fl-inline\">S=\\langle A|B\\rangle</span>. Expanding the norm includes both cross terms.</p><span class=\"fl-display\">\\|\\,|A\\rangle\\pm|B\\rangle\\,\\|^2=2\\pm2\\operatorname{Re}S.</span><p>The proper normalization factors therefore depend on their overlap, and reduce to <span class=\"fl-inline\">1/\\sqrt2</span> for orthogonal configurations.</p>",
   "other": {
    "B": "<p>Energy units are unrelated to state overlap.</p>",
    "C": "<p>If <i>S=1</i>, the difference can vanish.</p>",
@@ -112,7 +112,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-12": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Oscillator strength depends on the squared off-diagonal dipole.</p>",
+  "why": "<p>Energy matching selects a possible line. For light polarized along <span class=\"fl-inline\">\\mathbf e</span> the transition amplitude contains <span class=\"fl-inline\">\\langle f|\\mathbf e\\cdot\\hat{\\mathbf d}|i\\rangle</span>. If symmetry forces it to zero, the electric-dipole intensity also vanishes at this order.</p>",
   "other": {
    "A": "<p>Transitions can occur between zero-permanent-dipole states.</p>",
    "B": "<p>Classical drawing motion is not the mechanism.</p>",
@@ -122,7 +122,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Delocalization over a longer scale tends to pack levels more closely.</p>",
+  "why": "<p>As an illustration, in a box of length <span class=\"fl-inline\">L</span> the energies scale as <span class=\"fl-inline\">n^2/L^2</span>. For a fixed pair of levels a longer box reduces the gap and increases <span class=\"fl-inline\">\\lambda=hc/\\Delta E</span>. Real conjugated chains change occupation and geometry too, so this is a trend.</p>",
   "other": {
    "A": "<p>This is the opposite common trend.</p>",
    "B": "<p>Transition strength is not forced to vanish.</p>",
@@ -132,7 +132,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-14": {
   "answer": "B",
   "page": 8,
-  "why": "<p><i>Δ E=hc/λ</i> makes energy inverse to wavelength.</p>",
+  "why": "<p>For a photon in vacuum <span class=\"fl-inline\">\\Delta E=h\\nu=hc/\\lambda</span>. If the band moves from <span class=\"fl-inline\">450</span> to <span class=\"fl-inline\">600\\,\\mathrm{nm}</span>, for example, the new gap is <span class=\"fl-inline\">450/600=0.75</span> times the original one.</p>",
   "other": {
    "A": "<p>Higher energy means shorter wavelength.</p>",
    "C": "<p>Electronic color is quantum spectroscopy.</p>",
@@ -142,7 +142,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-15": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Energy matching and oscillator strength are separate requirements.</p>",
+  "why": "<p>A visible gap identifies which photon energy could drive the transition. The electric-dipole absorption strength also involves <span class=\"fl-inline\">|\\langle f|\\hat d|i\\rangle|^2</span>. A small or vanishing matrix element can leave very little visible absorption.</p>",
   "other": {
    "A": "<p>Visible molecular absorption is common.</p>",
    "B": "<p>Absolute energy origin is irrelevant.</p>",
@@ -352,17 +352,17 @@ Feynman.add('3-10', 'answers', {
  "MCQ-36": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The familiar orthogonal two-state result is recovered.</p>",
+  "why": "<p>The ket <span class=\"fl-inline\">N(|A\\rangle+|B\\rangle)</span> has squared norm <span class=\"fl-inline\">2|N|^2</span> when the two unit kets are orthogonal. Setting this to one gives <span class=\"fl-inline\">N=1/\\sqrt2</span> with the positive phase convention.</p>",
   "other": {
-   "B": "<p>The normalized equal sum uses inverse square root of two.</p>",
-   "C": "<p>Setting <i>S=1</i> makes the configurations identical.</p>",
-   "D": "<p>State vectors still require unit norm.</p>"
+   "B": "<p>Using <span class=\"fl-inline\">1/2</span> gives total squared norm <span class=\"fl-inline\">2(1/2)^2=1/2</span>.</p>",
+   "C": "<p>The sum has length <span class=\"fl-inline\">\\sqrt2</span>. Normalization divides by that length.</p>",
+   "D": "<p>Without a factor the squared norm is two.</p>"
   }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 16,
-  "why": "<p>A zero matrix element is a selection rule of the model.</p>",
+  "why": "<p>Within the two-configuration model the electric-dipole strength is proportional to the squared transition matrix element. Its zero predicts a dark line in that model. If the band is observed, test additional electronic configurations or vibrational coupling.</p>",
   "other": {
    "A": "<p>Zero transition dipole makes that toy line dark.</p>",
    "B": "<p>Other benzene states can absorb.</p>",
@@ -372,9 +372,9 @@ Feynman.add('3-10', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Twisting reduces overlap across a link and can divide the chromophore into shorter effectively conjugated segments, which commonly increases the frontier-orbital or optical gap. This is a conjugated-chain trend, not a universal rule that reducing coupling enlarges every two-state splitting.</p>",
+  "why": "<p>Twisting reduces overlap across a link and can divide a chromophore into shorter conjugated segments. A larger optical gap then often shifts the band toward shorter wavelength. A single isolated two-site splitting <span class=\"fl-inline\">2|J|</span> instead shrinks as its coupling weakens, so the many-site assumption matters.</p>",
   "other": {
-   "A": "<p>Broken conjugation commonly shortens the effective chromophore and increases its optical gap; this is not a universal rule for every two-state coupling.</p>",
+   "A": "<p>Breaking the conjugated path can raise the optical gap of a delocalized chain. A red shift would require a decreased gap.</p>",
    "C": "<p>Geometry changes coupling and spectrum.</p>",
    "D": "<p>Selection rules need not all become forbidden.</p>"
   }
@@ -382,7 +382,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Longer wavelength is conventionally called red-shifted.</p>",
+  "why": "<p>Blue to red means increasing wavelength. For the same spectral feature, <span class=\"fl-inline\">\\nu=c/\\lambda</span> and the photon energy both decrease. This displacement of the band is called a red shift.</p>",
   "other": {
    "A": "<p>Longer wavelength is a red shift.</p>",
    "B": "<p>The stated change concerns wavelength.</p>",
@@ -392,7 +392,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Symmetry breaking can make the matrix element nonzero.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">Q</span> be a vibrational coordinate that breaks the symmetry. If the unperturbed transition dipole is zero, the leading allowed term may be</p><span class=\"fl-display\">d_{fi}(Q)\\simeq Q\\,d'_{fi}(0).</span><p>A vibrational transition with a nonzero matrix element of <span class=\"fl-inline\">Q</span> can then give the electronic band measurable intensity.</p>",
   "other": {
    "A": "<p>Symmetry breaking can activate the line.</p>",
    "B": "<p>A gap does not force unit intensity.</p>",
