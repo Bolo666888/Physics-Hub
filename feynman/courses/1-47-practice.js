@@ -632,25 +632,29 @@ Feynman.add('1-47', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Mass conservation from a material element",
-   "prompt": "<p><b>(a) (3 points)</b> Take equilibrium labels <i>x</i> and <i>x+Δ x</i>. Write their displaced separation in terms of <i>χ</i>.</p><p><b>(b) (3 points)</b> Equate mass before and after displacement and write the exact local density relation.</p><p><b>(c) (3 points)</b> Linearize to show <i>ρ<sub>e</sub>=-ρ<sub>0</sub>∂χ/∂ x</i>.</p><p><b>(d) (3 points)</b> For <i>χ=Acos(kx-ω t)</i>, find <i>ρ<sub>e</sub></i> and identify where compression occurs.</p>"
+   "prompt": "<p>Consider one-dimensional motion of a fluid in a tube of uniform area <span class=\"fl-inline\">S</span>, initially at uniform density <span class=\"fl-inline\">\\rho_0</span>.</p><p><b>(a) (3 points)</b> Find the displaced separation of parcels labeled <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">x+\\Delta x</span> in terms of displacement <span class=\"fl-inline\">\\chi</span>.</p><p><b>(b) (3 points)</b> Use mass conservation to find the exact local density.</p><p><b>(c) (3 points)</b> Linearize to show <span class=\"fl-inline\">\\rho_e=-\\rho_0\\partial_x\\chi</span>.</p><p><b>(d) (3 points)</b> For <span class=\"fl-inline\">\\chi=A\\cos(kx-\\omega t)</span> with <span class=\"fl-inline\">A,k&gt;0</span>, find <span class=\"fl-inline\">\\rho_e</span> and identify compression.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Newton's law for a thin slab",
-   "prompt": "<p><b>(a) (3 points)</b> For a slab of area <i>S</i> and equilibrium width <i>Δ x</i>, write the pressure forces on its two faces.</p><p><b>(b) (3 points)</b> Take the small-width limit to obtain the force in terms of the pressure gradient.</p><p><b>(c) (3 points)</b> Apply Newton's second law to derive the local acceleration equation.</p><p><b>(d) (3 points)</b> If <i>P<sub>e</sub>=P<sub>a</sub>cos(kx-ω t)</i>, write the acceleration and state its direction at a point where <i>sin(kx-ω t)&gt;0</i>.</p>"
+   "prompt": "<p>A thin fluid slab has cross section <span class=\"fl-inline\">S</span>, equilibrium width <span class=\"fl-inline\">\\Delta x</span> and density <span class=\"fl-inline\">\\rho_0</span>. Work to first order in the disturbance.</p><p><b>(a) (3 points)</b> Write the pressure forces on its two faces.</p><p><b>(b) (3 points)</b> Take the small-width limit to obtain the net force in terms of the pressure gradient.</p><p><b>(c) (3 points)</b> Derive the local acceleration equation.</p><p><b>(d) (3 points)</b> For <span class=\"fl-inline\">P_e=P_a\\cos(kx-\\omega t)</span> with <span class=\"fl-inline\">k,P_a&gt;0</span>, find the acceleration and its direction when <span class=\"fl-inline\">\\sin(kx-\\omega t)&gt;0</span>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Complete derivation of the sound wave equation",
-   "prompt": "<p><b>(a) (3 points)</b> Linearize <i>P=P(ρ)</i> around equilibrium and define <i>κ</i>.</p><p><b>(b) (3 points)</b> Combine the constitutive relation with mass conservation to express pressure in terms of displacement strain.</p><p><b>(c) (3 points)</b> Insert the result into Newton's law and derive the displacement wave equation.</p><p><b>(d) (3 points)</b> Interpret the characteristic speed and list four assumptions used.</p>"
+   "prompt": "<p>Assume a uniform equilibrium state <span class=\"fl-inline\">(P_0,\\rho_0)</span> and a specified thermodynamic path for small disturbances.</p><p><b>(a) (3 points)</b> Linearize <span class=\"fl-inline\">P(\\rho)</span> and define <span class=\"fl-inline\">\\kappa</span>.</p><p><b>(b) (3 points)</b> Use mass conservation to express the pressure disturbance in terms of displacement.</p><p><b>(c) (3 points)</b> Derive the displacement wave equation from Newton's law.</p><p><b>(d) (3 points)</b> Interpret the characteristic speed and list four assumptions.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Sinusoidal verification and field phases",
-   "prompt": "<p><b>(a) (3 points)</b> Verify that <i>χ=Acos(kx-ω t)</i> solves the wave equation and derive its dispersion relation.</p><p><b>(b) (3 points)</b> Find particle velocity, density excess, and pressure excess.</p><p><b>(c) (3 points)</b> Show the pressure-to-particle-velocity ratio for the right-going wave.</p><p><b>(d) (3 points)</b> For <i>A=1.0 μ m</i>, <i>f=500 Hz</i>, <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>, and <i>ρ<sub>0</sub>=1.2 kg m<sup>−3</sup></i>, find peak particle speed and peak pressure.</p>"
+   "prompt": "<p>A right-going wave has <span class=\"fl-inline\">\\chi=A\\cos(kx-\\omega t)</span>, with <span class=\"fl-inline\">k,\\omega&gt;0</span>.</p><p><b>(a) (3 points)</b> Verify the displacement wave equation and obtain its dispersion relation.</p><p><b>(b) (3 points)</b> Find particle velocity, density excess and pressure excess.</p><p><b>(c) (3 points)</b> Relate pressure to particle velocity.</p><p><b>(d) (3 points)</b> For <span class=\"fl-inline\">A=1.0\\,\\mu\\mathrm m</span>, <span class=\"fl-inline\">f=500\\,\\mathrm{Hz}</span>, <span class=\"fl-inline\">c_s=340\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">\\rho_0=1.2\\,\\mathrm{kg/m^3}</span>, find peak particle speed and pressure.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
