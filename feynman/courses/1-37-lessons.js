@@ -264,7 +264,7 @@ Feynman.add('1-37', 'lessons', [
   "page": 17,
   "groups": [
    {
-    "body": "<p>For position and momentum along one direction,</p><span class=\"fl-display\">\\Delta x\\Delta p_x\\ge\\frac{\\hbar }2</span><p>Here <i>Δ x</i> and <i>Δ p<sub>x</sub></i> are standard deviations for a quantum state or equivalently for distributions obtained from repeated preparations. The relation is not simply a claim that measuring position mechanically bumps momentum, though measurement interactions can illustrate it. Even the initial state cannot have arbitrarily narrow distributions of both.</p><p>The inequality follows mathematically from noncommuting observables and Fourier structure. A narrow spatial wavefunction requires a broad range of wave numbers, and <i>p=</i>ℏ <i>k</i>. The exact lower bound is reached by special Gaussian states; many states have a larger product.</p>",
+    "body": "<p>For position and momentum along one direction,</p><span class=\"fl-display\">\\Delta x\\Delta p_x\\ge\\frac{\\hbar }2</span><p>Here <span class=\"fl-inline\">\\Delta x</span> and <span class=\"fl-inline\">\\Delta p_x</span> are standard deviations of outcomes for repeated preparations of the same state. One can measure position on one set of copies and momentum on another. The bound applies even before an apparatus imparts a kick.</p><p>The wave description connects momentum to wave number through <span class=\"fl-inline\">p_x=\\hbar k_x</span>. Localizing a packet limits how narrowly its wave numbers can be concentrated. The exact inequality follows from the Fourier transform or the position–momentum commutator. Special Gaussian states attain equality. For any other state the product can exceed the lower bound, so a change in the bound need not track a change in the measured spread.</p>",
     "heading": "Statistical statement",
     "major": true
    },
@@ -303,6 +303,17 @@ Feynman.add('1-37', 'lessons', [
     "heading": "Concept Check 8",
     "kind": "check",
     "answer": "<p>No. Prepare many copies of the same state. Measure position on one set and momentum on another. The standard deviations of these two distributions obey the inequality even in the ideal limit of negligible instrumental error.</p>"
+   },
+   {
+    "heading": "Worked example - A packet spreads while its momentum width stays fixed",
+    "kind": "example",
+    "body": "<p>A free particle starts in a minimum-uncertainty Gaussian packet of position width <span class=\"fl-inline\">\\sigma</span> and momentum width <span class=\"fl-inline\">\\hbar/(2\\sigma)</span>. Initially the position and momentum fluctuations have zero symmetrized covariance, meaning their mixed term in the variance vanishes. How wide is the packet after <span class=\"fl-inline\">t_0=2m\\sigma^2/\\hbar</span>?</p><p><b>Solution.</b> Without a force each momentum component keeps its weight. The position evolves as <span class=\"fl-inline\">x(t)=x(0)+p_x(0)t/m</span>, so the two uncorrelated contributions add in variance.</p><span class=\"fl-display\">(\\Delta x(t))^2=\\sigma^2+\\frac{t^2}{m^2}(\\Delta p_x)^2</span><span class=\"fl-display\">=\\sigma^2\\left[1+\\left(\\frac{t}{t_0}\\right)^2\\right].</span><p>At <span class=\"fl-inline\">t=t_0</span> the width is <span class=\"fl-inline\">\\sqrt2\\,\\sigma</span> and the momentum spread is still <span class=\"fl-inline\">\\hbar/(2\\sigma)</span>. Their product has increased to <span class=\"fl-inline\">\\hbar/\\sqrt2</span>. The later state obeys the same inequality even though it no longer attains equality.</p>"
+   },
+   {
+    "heading": "Self-check - Same position width, different momentum widths",
+    "kind": "check",
+    "body": "<p>Prepare a second minimum-uncertainty packet of width <span class=\"fl-inline\">\\sqrt2\\,\\sigma</span>. How does its momentum spread compare with that of the freely expanded packet at <span class=\"fl-inline\">t_0</span>?</p>",
+    "answer": "<p>The newly prepared packet attains the lower bound for that width.</p><span class=\"fl-display\">\\Delta p_{\\rm new}=\\frac{\\hbar}{2\\sqrt2\\,\\sigma}</span><span class=\"fl-display\">=\\frac{\\Delta p_{\\rm expanded}}{\\sqrt2}.</span><p>The expanded packet retains the original, larger momentum width. A position histogram by itself cannot tell us that the state is a minimum-uncertainty packet.</p>"
    }
   ]
  },
