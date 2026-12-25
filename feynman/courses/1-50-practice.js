@@ -604,25 +604,29 @@ Feynman.add('1-50', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Period, pitch, and level",
-   "prompt": "<p>A pressure waveform repeats exactly every <i>T=4.00 ms</i>. Its first three nonzero harmonic amplitudes are <i>A<sub>1</sub>=2.0</i>, <i>A<sub>2</sub>=0.80</i>, and <i>A<sub>4</sub>=0.40</i> in pressure units.</p><p><b>(a) (3 points)</b> Find the fundamental and the frequencies of the listed harmonics.</p><p><b>(b) (3 points)</b> Explain why the missing third harmonic does not destroy periodicity.</p><p><b>(c) (3 points)</b> If the whole waveform is multiplied by three, state what happens to frequency, normalized timbre, RMS, and mean square.</p><p><b>(d) (3 points)</b> Distinguish the ideal periodic model from real note attack, decay, and noise.</p>"
+   "prompt": "<p>A pressure waveform repeats exactly every <i>T=4.00 ms</i>. Its first three nonzero harmonic amplitudes are <i>A<sub>1</sub>=2.0</i>, <i>A<sub>2</sub>=0.80</i>, and <i>A<sub>4</sub>=0.40</i> in pressure units.</p><p><b>(a) (3 points)</b> Find the fundamental and the frequencies of the listed harmonics.</p><p><b>(b) (3 points)</b> Explain why the missing third harmonic does not destroy periodicity.</p><p><b>(c) (3 points)</b> If the whole waveform is multiplied by three, state what happens to frequency, normalized timbre, RMS, and mean square.</p><p><b>(d) (3 points)</b> Distinguish the ideal periodic model from real note attack, decay, and noise.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Plucked-string round trip",
-   "prompt": "<p>An ideal string of vibrating length <i>L=0.650 m</i> carries transverse waves at <i>c=260 m s<sup>−1</sup></i>. Both endpoints are fixed.</p><p><b>(a) (3 points)</b> Use a round-trip argument to find the fundamental period.</p><p><b>(b) (3 points)</b> Find the fundamental and fifth-harmonic frequencies and wavelengths.</p><p><b>(c) (3 points)</b> Predict all frequency changes if the vibrating length is halved.</p><p><b>(d) (3 points)</b> State assumptions and explain how stiffness could alter the ideal harmonic pattern.</p>"
+   "prompt": "<p>An ideal string of vibrating length <i>L=0.650 m</i> carries transverse waves at <i>c=260 m s<sup>−1</sup></i>. Both endpoints are fixed.</p><p><b>(a) (3 points)</b> Use a round-trip argument to find the fundamental period.</p><p><b>(b) (3 points)</b> Find the fundamental and fifth-harmonic frequencies and wavelengths.</p><p><b>(c) (3 points)</b> Predict all frequency changes if the vibrating length is halved.</p><p><b>(d) (3 points)</b> State assumptions and explain how stiffness could alter the ideal harmonic pattern.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Simple frequency ratios",
-   "prompt": "<p>Take <i>264 Hz</i> as a lower note. Use ideal just ratios <i>2:1</i>, <i>3:2</i>, and <i>5:4</i>.</p><p><b>(a) (3 points)</b> Calculate the octave, perfect fifth, and major third above the lower note.</p><p><b>(b) (3 points)</b> Identify one low-order harmonic coincidence for the fifth.</p><p><b>(c) (3 points)</b> Identify one low-order harmonic coincidence for the major third.</p><p><b>(d) (3 points)</b> Explain what these coincidences do and do not establish about consonance.</p>"
+   "prompt": "<p>Take <i>264 Hz</i> as a lower note. Use ideal just ratios <i>2:1</i>, <i>3:2</i>, and <i>5:4</i>.</p><p><b>(a) (3 points)</b> Calculate the octave, perfect fifth, and major third above the lower note.</p><p><b>(b) (3 points)</b> Identify one low-order harmonic coincidence for the fifth.</p><p><b>(c) (3 points)</b> Identify one low-order harmonic coincidence for the major third.</p><p><b>(d) (3 points)</b> Explain what these coincidences do and do not establish about consonance.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Reading a Fourier series",
-   "prompt": "<p>Let <i>f(t)=1+3cosω<sub>0</sub>t-4sinω<sub>0</sub>t+2cos2ω<sub>0</sub>t</i>.</p><p><b>(a) (3 points)</b> State the mean and all nonzero real coefficients.</p><p><b>(b) (3 points)</b> Convert the fundamental pair to amplitude-phase form <i>A<sub>1</sub>cos(ω<sub>0</sub>t-φ<sub>1</sub>)</i>.</p><p><b>(c) (3 points)</b> Find the mean square and RMS using Parseval.</p><p><b>(d) (3 points)</b> Describe what a time shift can change and what it must preserve.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">f(t)=1+3\\cos(\\omega_0t)-4\\sin(\\omega_0t)+2\\cos(2\\omega_0t)</span>.</p><p><b>(a) (3 points)</b> State the mean and all nonzero real coefficients.</p><p><b>(b) (3 points)</b> Convert the fundamental pair to amplitude-phase form <i>A<sub>1</sub>cos(ω<sub>0</sub>t-φ<sub>1</sub>)</i>.</p><p><b>(c) (3 points)</b> Find the mean square and RMS using Parseval.</p><p><b>(d) (3 points)</b> Describe what a time shift can change and what it must preserve.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
