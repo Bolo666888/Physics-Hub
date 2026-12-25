@@ -411,35 +411,38 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>What reciprocity relation holds for two fixed linear circuits?</p>",
+   "prompt": "<p>What reciprocity relation holds for two fixed, separate wire loops in vacuum with consistent winding orientations?</p>",
    "choices": [
-    "<i>M<sub>12</sub>M<sub>21</sub>=0</i>",
-    "<i>M<sub>12</sub>=M<sub>21</sub></i>",
-    "<i>M<sub>12</sub>=L<sub>1</sub>+L<sub>2</sub></i>",
-    "<i>M<sub>12</sub>=-M<sub>21</sub></i> for every orientation."
-   ]
+    "<span class=\"fl-inline\">M_{12}M_{21}=0</span>",
+    "<span class=\"fl-inline\">M_{12}=M_{21}</span>",
+    "<span class=\"fl-inline\">M_{12}=L_1+L_2</span>",
+    "<span class=\"fl-inline\">M_{12}=-M_{21}</span> for every orientation"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>Why is mutual-inductance reciprocity also required by an energy description?</p>",
+   "prompt": "<p>Why does reciprocity follow for a fixed lossless linear system whose flux linkages are derivatives of a smooth magnetic coenergy?</p>",
    "choices": [
     "Because the fields vanish outside wires.",
     "Because every coil has the same resistance.",
     "A single magnetic-energy function must have equal mixed derivatives.",
     "Because inductance is defined as current divided by voltage."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-37",
    "page": 13,
    "prompt": "<p>How is self-inductance defined for a linear fixed circuit?</p>",
    "choices": [
-    "By <i>L=RI</i>.",
-    "By <i>L=dI/dt</i> alone.",
-    "By flux linkage <i>λ=LI</i>.",
-    "By <i>L=I<sup>2</sup>R</i>."
-   ]
+    "<span class=\"fl-inline\">L=RI</span>",
+    "<span class=\"fl-inline\">L=dI/dt</span> alone",
+    "<span class=\"fl-inline\">\\lambda_{\\rm self}=LI</span>",
+    "<span class=\"fl-inline\">L=I^2R</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-38",
@@ -462,51 +465,56 @@ Feynman.add('2-17', 'practice', {
     "Velocity.",
     "Potential energy height.",
     "Position."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>In that same analogy, what corresponds to mechanical mass?</p>",
+   "prompt": "<p>In the mechanical analogy where voltage corresponds to force and current to velocity, which circuit parameter corresponds to mass?</p>",
    "choices": [
     "Resistance.",
     "Current.",
     "Inductance.",
     "Charge alone."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-41",
    "page": 14,
    "prompt": "<p>Why should one not call <i>LI</i> literal mechanical momentum?</p>",
    "choices": [
-    "The analogy matches mathematical structure, not the physical dimensions or ontology.",
+    "The equations have corresponding forms, while the quantities have different dimensions and physical meanings.",
     "Because inductance has no units.",
     "Because analogies are forbidden in physics.",
     "Because <i>LI</i> is always zero."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-42",
    "page": 14,
    "prompt": "<p>What energy is stored by a linear inductor carrying current <i>I</i>?</p>",
    "choices": [
-    "<i>U=L/I</i>",
-    "<i>U=LI</i>",
-    "<i>U=I<sup>2</sup>/L</i>",
-    "<i>U=½LI<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">U=L/I</span>",
+    "<span class=\"fl-inline\">U=LI</span>",
+    "<span class=\"fl-inline\">U=I^2/L</span>",
+    "<span class=\"fl-inline\">U=\\tfrac12 LI^2</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-43",
    "page": 14,
-   "prompt": "<p>Where is ideal inductive energy physically located?</p>",
+   "prompt": "<p>Where is magnetic energy stored by an ideal air-core inductor with steady current?</p>",
    "choices": [
     "Only in electron rest mass inside the wire.",
     "Nowhere, because magnetic forces do no work on point charges.",
     "Only in the battery chemistry after disconnecting it.",
     "In the electromagnetic field throughout the surrounding space."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-44",

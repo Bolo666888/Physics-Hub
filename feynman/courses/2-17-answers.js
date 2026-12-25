@@ -342,31 +342,31 @@ Feynman.add('2-17', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 24,
-  "why": "<p>The geometric coupling integral is symmetric when source and receiver labels are exchanged. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>In vacuum the mutual coefficient is proportional to the double integral over the two oriented loops,</p><span class=\"fl-display\">M=\\frac{\\mu_0}{4\\pi}\\oint_{C_1}\\oint_{C_2}</span><span class=\"fl-display\">{}\\frac{d\\boldsymbol\\ell_1\\cdot d\\boldsymbol\\ell_2}{|\\mathbf r_1-\\mathbf r_2|}.</span><p>The distance and the dot product are symmetric when the loop labels are exchanged. Hence <span class=\"fl-inline\">M_{12}=M_{21}</span> for consistent orientations.</p>",
   "other": {
-   "A": "<p>Separated circuits can have nonzero reciprocal coupling. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Mutual coupling is not generally the sum of self-inductances. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>A consistent dot or orientation convention permits a common signed mutual inductance. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Separated circuits can have nonzero reciprocal coupling.</p>",
+   "C": "<p>Mutual coupling is not generally the sum of self-inductances.</p>",
+   "D": "<p>A consistent dot or orientation convention permits a common signed mutual inductance.</p>"
   }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 25,
-  "why": "<p>If the quasistatic linear system has state function energy, differentiation in either current order gives the same coupling coefficient. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>In a lossless linear system at fixed geometry, magnetic coenergy <span class=\"fl-inline\">W'</span> equals stored magnetic energy. Its current derivatives give the flux linkages <span class=\"fl-inline\">\\lambda_i=\\partial W'/\\partial I_i</span>. Equality of mixed derivatives therefore implies</p><span class=\"fl-display\">\\frac{\\partial\\lambda_1}{\\partial I_2}=\\frac{\\partial\\lambda_2}{\\partial I_1}.</span><p>These derivatives are the mutual coefficients.</p>",
   "other": {
-   "A": "<p>Magnetic fields extend through space. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Reciprocity does not require equal resistance. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Inductance relates linkage to current and emf to current rate. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Magnetic fields extend through space.</p>",
+   "B": "<p>Reciprocity does not require equal resistance.</p>",
+   "D": "<p>Inductance relates linkage to current and emf to current rate.</p>"
   }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Self-linkage is proportional to the circuit's own current. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Isolate the linkage produced by the winding's own current. For fixed geometry and a linear magnetic response it is proportional to that current.</p><span class=\"fl-display\">\\lambda_{\\rm self}=LI,\\qquad L=\\frac{d\\lambda_{\\rm self}}{dI}.</span><p>The derivative gives the same constant even at <span class=\"fl-inline\">I=0</span>, where the ratio would be undefined.</p>",
   "other": {
-   "A": "<p>This has voltage units, not henries. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Current rate is not a geometric circuit property. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>That is resistive power. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>This has voltage units, not henries.</p>",
+   "B": "<p>Current rate is not a geometric circuit property.</p>",
+   "D": "<p>That is resistive power.</p>"
   }
  },
  "MCQ-38": {
@@ -382,51 +382,51 @@ Feynman.add('2-17', 'answers', {
  "MCQ-39": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Applied voltage changes current as force changes velocity in an inertial mass. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Compare the ideal inductor relation with Newton's law for a constant mass,</p><span class=\"fl-display\">V=L\\,\\frac{dI}{dt},\\qquad F=m\\,\\frac{dv}{dt}.</span><p>With voltage corresponding to force, current corresponds to velocity. The integrated current, charge, then plays the role of position.</p>",
   "other": {
-   "A": "<p>Resistance corresponds to damping. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Current is the evolving rate-like state variable here. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Capacitor charge is the closer positional analogue. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Resistance corresponds to damping.</p>",
+   "C": "<p>Current is the evolving rate-like state variable here.</p>",
+   "D": "<p>Capacitor charge is the closer positional analogue.</p>"
   }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Both multiply the rate of change of the velocity-like variable in the generalized force law. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>In the force–voltage analogy the same applied voltage produces a smaller current slope when <span class=\"fl-inline\">L</span> is larger, just as the same force produces smaller acceleration for larger mass. The energy comparison confirms the mapping,</p><span class=\"fl-display\">\\tfrac12 LI^2\\ \\longleftrightarrow\\ \\tfrac12 mv^2.</span>",
   "other": {
-   "A": "<p>Resistance maps to viscous damping. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Current maps to velocity. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Charge is an integrated electrical coordinate, not inertia parameter. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Resistance maps to viscous damping.</p>",
+   "B": "<p>Current maps to velocity.</p>",
+   "D": "<p>Charge is an integrated electrical coordinate, not inertia parameter.</p>"
   }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Flux linkage behaves like a generalized momentum in circuit equations, but it is not kilogram-meter-per-second motion of matter. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Integrating the voltage law for constant inductance gives <span class=\"fl-inline\">\\Delta(LI)=\\int V\\,dt</span>. It resembles the impulse relation <span class=\"fl-inline\">\\Delta(mv)=\\int F\\,dt</span>. The units distinguish the quantities,</p><span class=\"fl-display\">[LI]=\\mathrm{V\\,s}=\\mathrm{Wb},\\qquad [mv]=\\mathrm{kg\\,m/s}.</span><p>Flux linkage is a useful circuit analog of momentum.</p>",
   "other": {
-   "B": "<p>Inductance has henry units. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Analogies are useful when their limits are stated. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>It is generally nonzero when current flows. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Inductance has henry units.</p>",
+   "C": "<p>Analogies are useful when their limits are stated.</p>",
+   "D": "<p>It is generally nonzero when current flows.</p>"
   }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Integrating source power <i>LI dI/dt</i> from zero current gives the one-half factor. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>The passive input power is <span class=\"fl-inline\">P=iV=iL\\,di/dt</span> for an ideal linear inductor. Integrate from zero to the final current.</p><span class=\"fl-display\">U=\\int_0^I Li\\,di=\\tfrac12 LI^2.</span><p>The factor of one half accounts for building up the current from zero. Reversing the final current leaves the stored energy unchanged.</p>",
   "other": {
-   "A": "<p>This has neither correct scaling nor units. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>This is flux linkage and has the wrong units for energy. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>The dependence on inductance is reversed. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>This has neither correct scaling nor units.</p>",
+   "B": "<p>This is flux linkage and has the wrong units for energy.</p>",
+   "C": "<p>The dependence on inductance is reversed.</p>"
   }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The circuit formula summarizes field energy; it is not confined to copper alone. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>For a localized steady current distribution in vacuum, the circuit energy equals the integral of magnetic field energy,</p><span class=\"fl-display\">\\tfrac12 LI^2=\\int_{\\rm space}\\frac{B^2}{2\\mu_0}\\,dV.</span><p>In a long air-core solenoid most of this energy occupies the bore, even though charge flows mainly in the winding.</p>",
   "other": {
-   "A": "<p>The field extends beyond the conductor. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Sources do work while building the field. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>An isolated ideal current can retain field energy. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>The field extends beyond the conductor.</p>",
+   "B": "<p>Sources do work while building the field.</p>",
+   "C": "<p>An isolated ideal current can retain field energy.</p>"
   }
  },
  "MCQ-44": {
