@@ -147,24 +147,26 @@ Feynman.add('1-48', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>The AM waveform <i>A<sub>c</sub>[1+mcosω<sub>m</sub>t]cosω<sub>c</sub>t</i> has envelope extrema</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">A_c&gt;0</span> and <span class=\"fl-inline\">0\\le m\\le1</span>, what are the envelope extrema of <span class=\"fl-inline\">A_c[1+m\\cos(\\omega_mt)]\\cos(\\omega_ct)</span> in ordinary single-tone AM?</p>",
    "choices": [
-    "<i>A<sub>c</sub>m</i> and zero for every <i>m</i>",
-    "<i>A<sub>c</sub>(1+m)</i> and <i>A<sub>c</sub>(1-m)</i>",
-    "<i>A<sub>c</sub>(1+m<sup>2</sup>)</i> and <i>A<sub>c</sub></i>",
-    "<i>A<sub>c</sub>ω<sub>c</sub></i> and <i>A<sub>c</sub>ω<sub>m</sub></i>"
-   ]
+    "<span class=\"fl-inline\">A_cm</span> and zero for every <span class=\"fl-inline\">m</span>",
+    "<span class=\"fl-inline\">A_c(1+m)</span> and <span class=\"fl-inline\">A_c(1-m)</span>",
+    "<span class=\"fl-inline\">A_c(1+m^2)</span> and <span class=\"fl-inline\">A_c</span>",
+    "<span class=\"fl-inline\">A_c\\omega_c</span> and <span class=\"fl-inline\">A_c\\omega_m</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>An AM envelope ranges from <i>10 V</i> to <i>2 V</i>. The modulation index is</p>",
+   "prompt": "<p>A conventional single-tone AM signal without overmodulation has envelope extrema of <span class=\"fl-inline\">10\\,\\mathrm V</span> and <span class=\"fl-inline\">2\\,\\mathrm V</span>. What is its modulation index?</p>",
    "choices": [
     "<i>2/3</i>",
     "<i>1/5</i>",
     "<i>4</i>",
     "<i>6</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -175,7 +177,8 @@ Feynman.add('1-48', 'practice', {
     "<i>0&lt;m&lt;1</i>",
     "<i>m&gt;1</i>",
     "<i>ω<sub>m</sub>=ω<sub>c</sub>/2</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -186,18 +189,20 @@ Feynman.add('1-48', 'practice', {
     "<i>5.0 kHz</i> only",
     "<i>2.000 MHz</i> only",
     "<i>1.995 MHz</i> and <i>2.005 MHz</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>In single-tone AM, each sideband amplitude relative to carrier amplitude is</p>",
+   "prompt": "<p>For single-tone AM with modulation index <span class=\"fl-inline\">m</span> and a transmitted carrier, what is the ratio of each sideband amplitude to the carrier amplitude?</p>",
    "choices": [
-    "<i>m</i>",
-    "<i>m<sup>2</sup>/2</i>",
-    "<i>m/2</i>",
-    "<i>2m</i>"
-   ]
+    "<span class=\"fl-inline\">m</span>",
+    "<span class=\"fl-inline\">m^2/2</span>",
+    "<span class=\"fl-inline\">m/2</span>",
+    "<span class=\"fl-inline\">2m</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -208,7 +213,8 @@ Feynman.add('1-48', 'practice', {
     "<i>0.0625</i>",
     "<i>0.50</i>",
     "<i>0.125</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -219,7 +225,8 @@ Feynman.add('1-48', 'practice', {
     "<i>8 kHz</i>",
     "<i>4 kHz</i>",
     "the carrier frequency"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -230,7 +237,8 @@ Feynman.add('1-48', 'practice', {
     "translate the message to zero automatically",
     "produce all modulation harmonics",
     "lose the changing message"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -241,7 +249,8 @@ Feynman.add('1-48', 'practice', {
     "the message has no negative values",
     "a filter creates the missing frequencies from noise",
     "the two sidebands of a real message carry constrained, redundant spectral information"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -252,18 +261,20 @@ Feynman.add('1-48', 'practice', {
     "time reversal only",
     "perfect differentiation",
     "energy conservation failure"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>A linear time-invariant filter can</p>",
+   "prompt": "<p>With transients gone, a linear time-invariant filter driven by a sum of sinusoids can</p>",
    "choices": [
     "create a sideband from a lone carrier without time variation",
     "attenuate and phase-shift existing Fourier components",
     "make every waveform monochromatic without information loss",
     "change a frequency into its reciprocal"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",

@@ -122,7 +122,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The message cosine ranges from positive one to negative one, setting the two bracket extremes.</p><p><b>Independent check.</b> Evaluate the modulation bracket at cosine values plus one and minus one.</p>",
+  "why": "<p>The slowly varying multiplier ranges from <span class=\"fl-inline\">1-m</span> to <span class=\"fl-inline\">1+m</span> because the message cosine spans <span class=\"fl-inline\">[-1,1]</span>. At these depths the multiplier stays nonnegative, so</p><span class=\"fl-display\">E_{\\max}=A_c(1+m),\\qquad E_{\\min}=A_c(1-m).</span><p>At <span class=\"fl-inline\">m=0</span> both give the unmodulated carrier amplitude. At <span class=\"fl-inline\">m=1</span> the envelope just reaches zero.</p>",
   "other": {
    "A": "<p>The carrier baseline one was omitted.</p>",
    "C": "<p>Envelope amplitude depends linearly on <i>m</i>, not on its square.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-14": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The index is <i>(10-2)/(10+2)=8/12=2/3</i>.</p><p><b>Independent check.</b> Use the sum and difference of envelope extrema to recover carrier amplitude and depth.</p>",
+  "why": "<p>Add the extrema to recover twice the carrier amplitude. Subtract them to recover twice the amplitude variation,</p><span class=\"fl-display\">A_c=\\frac{10+2}{2}\\,\\mathrm V=6\\,\\mathrm V,\\qquad</span><span class=\"fl-display\">mA_c=\\frac{10-2}{2}\\,\\mathrm V=4\\,\\mathrm V.</span><p>The dimensionless modulation index is <span class=\"fl-inline\">m=4/6=2/3</span>. Substituting into <span class=\"fl-inline\">6(1\\pm m)</span> returns <span class=\"fl-inline\">10</span> and <span class=\"fl-inline\">2</span> volts.</p>",
   "other": {
    "B": "<p>This uses minimum divided by maximum, not modulation depth.</p>",
    "C": "<p>This is half the peak-to-peak difference in volts, not a dimensionless index.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-15": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Then the multiplier <i>1+mcosω<sub>m</sub>t</i> crosses zero and reverses sign, distorting simple envelope recovery.</p><p><b>Independent check.</b> Find when the envelope multiplier can become negative; that condition defines overmodulation.</p>",
+  "why": "<p>At a message trough the carrier multiplier reaches <span class=\"fl-inline\">1-m</span>. With <span class=\"fl-inline\">m=1</span> it only touches zero. When <span class=\"fl-inline\">m&gt;1</span> the multiplier becomes negative over a finite interval, shifting the carrier phase by <span class=\"fl-inline\">\\pi</span>. A simple envelope detector follows the absolute value and folds that interval upward.</p>",
   "other": {
    "A": "<p>That is an unmodulated carrier.</p>",
    "B": "<p>The envelope remains positive in this range.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Product-to-sum places components one message frequency below and above the carrier.</p><p><b>Independent check.</b> Place spectral lines symmetrically around the carrier at exactly the message-frequency offset.</p>",
+  "why": "<p>Multiplication by the tone produces sum and difference frequencies. Express the offset in the same units as the carrier, <span class=\"fl-inline\">5.0\\,\\mathrm{kHz}=0.0050\\,\\mathrm{MHz}</span>. The two lines lie at</p><span class=\"fl-display\">f_c\\pm f_m=(2.000\\pm0.005)\\,\\mathrm{MHz}.</span><p>Their midpoint is <span class=\"fl-inline\">2.000\\,\\mathrm{MHz}</span> and the spacing between them is <span class=\"fl-inline\">10.0\\,\\mathrm{kHz}</span>.</p>",
   "other": {
    "A": "<p>These are simple fractions and multiples, not modulation offsets.</p>",
    "B": "<p>The baseband tone is translated around the carrier.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The product-to-sum identity contributes a factor of one half to each translated cosine.</p><p><b>Independent check.</b> Apply product-to-sum carefully; each translated cosine receives the factor one half.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\omega_\\pm=\\omega_c\\pm\\omega_m</span>. The varying part of the amplitude-modulated signal is</p><span class=\"fl-display\">mA_c\\cos(\\omega_mt)\\cos(\\omega_ct)</span><span class=\"fl-display\">=\\frac{mA_c}{2}[\\cos(\\omega_+t)+\\cos(\\omega_-t)].</span><p>Both sidebands therefore have amplitude <span class=\"fl-inline\">mA_c/2</span>. Dividing by the carrier amplitude <span class=\"fl-inline\">A_c</span> gives <span class=\"fl-inline\">m/2</span> per sideband.</p>",
   "other": {
    "A": "<p>This omits the product-to-sum factor.</p>",
    "B": "<p>That resembles a combined power ratio, not amplitude ratio.</p>",
@@ -172,17 +172,17 @@ Feynman.add('1-48', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Power scales with squared amplitude, and <i>0.25<sup>2</sup>=0.0625</i>.</p><p><b>Independent check.</b> Square the sideband-to-carrier amplitude ratio because both waves see the same load.</p>",
+  "why": "<p>The mean power for a sinusoidal voltage of peak amplitude <span class=\"fl-inline\">A</span> across a resistance <span class=\"fl-inline\">R</span> is <span class=\"fl-inline\">A^2/(2R)</span>. The common denominator cancels,</p><span class=\"fl-display\">\\frac{P_{\\rm side}}{P_c}=\\left(\\frac{0.25A_c}{A_c}\\right)^2=0.0625.</span><p>Each sideband carries <span class=\"fl-inline\">6.25\\%</span> of the carrier power. Together the pair carries <span class=\"fl-inline\">12.5\\%</span> of that power.</p>",
   "other": {
    "A": "<p>This treats power as linear in amplitude.</p>",
-   "C": "<p>This does not follow from either amplitude or power scaling.</p>",
+   "C": "<p>A sideband amplitude ratio of <span class=\"fl-inline\">0.25</span> implies a modulation index of <span class=\"fl-inline\">0.50</span>, a different quantity from the power ratio.</p>",
    "D": "<p>This incorrectly doubles one sideband's power ratio.</p>"
   }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The spectrum extends eight kilohertz to both sides of the carrier, for a total span of sixteen.</p><p><b>Independent check.</b> Mark both edges of the band and subtract the lower edge from the upper edge.</p>",
+  "why": "<p>Frequencies up to the message limit <span class=\"fl-inline\">B</span> appear on both sides of the carrier. The upper and lower edges are <span class=\"fl-inline\">f_c+B</span> and <span class=\"fl-inline\">f_c-B</span>, so</p><span class=\"fl-display\">\\Delta f=(f_c+B)-(f_c-B)=2B.</span><p>With <span class=\"fl-inline\">B=8\\,\\mathrm{kHz}</span> the ideal channel needs <span class=\"fl-inline\">16\\,\\mathrm{kHz}</span> before allowing any guard interval.</p>",
   "other": {
    "B": "<p>This counts only one side of the carrier.</p>",
    "C": "<p>No halving occurs in occupied baseband offset.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-20": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The carrier is constant in the ideal model; message variation resides in its sidebands and their phase relationships.</p><p><b>Independent check.</b> Imagine zeroing both sidebands while retaining the carrier; no time-varying envelope remains.</p>",
+  "why": "<p>A varying real message contributes components at nonzero offsets from the carrier. Suppressing all those sidebands leaves only a sinusoid at <span class=\"fl-inline\">f_c</span>. Its envelope is constant, so the receiver has no time-varying message left to recover.</p>",
   "other": {
    "A": "<p>Rejecting sidebands removes rather than amplifies the modulation.</p>",
    "B": "<p>Frequency translation requires mixing, not carrier-only filtering.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Conjugate relationships allow one sideband to support reconstruction with an appropriate receiver reference.</p><p><b>Independent check.</b> Use conjugate symmetry of a real message to explain why the retained sideband is sufficient.</p>",
+  "why": "<p>A real message has Fourier components related by <span class=\"fl-inline\">M(-f)=M(f)^*</span>. After modulation, offsets <span class=\"fl-inline\">+f</span> and <span class=\"fl-inline\">-f</span> around a positive carrier encode this related pair. Keeping one sideband and using a suitable local reference allows reconstruction. A message spanning <span class=\"fl-inline\">0</span> to <span class=\"fl-inline\">B</span> then needs an ideal width <span class=\"fl-inline\">B</span> instead of <span class=\"fl-inline\">2B</span>.</p>",
   "other": {
    "A": "<p>The carrier need not become zero and this is not the bandwidth reason.</p>",
    "B": "<p>Real messages may be positive or negative deviations.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-22": {
   "answer": "A",
   "page": 8,
-  "why": "<p>In the frequency domain, multiplication shifts copies of the message spectrum around positive and negative carrier frequencies.</p><p><b>Independent check.</b> Write the carrier cosine as two exponentials and observe the two shifted message spectra.</p>",
+  "why": "<p>The cosine consists of two rotating factors,</p><span class=\"fl-display\">\\cos(2\\pi f_ct)=\\tfrac12(e^{2\\pi i f_ct}+e^{-2\\pi i f_ct}).</span><p>Multiplying a message by it shifts each Fourier component both ways. For a message spectrum <span class=\"fl-inline\">M(f)</span>, the product has spectrum</p><span class=\"fl-display\">Y(f)=\\tfrac12[M(f-f_c)+M(f+f_c)].</span><p>A single message tone gives a pair of lines around the positive carrier when <span class=\"fl-inline\">0&lt;f_m&lt;f_c</span>.</p>",
   "other": {
    "B": "<p>No general time reversal follows from multiplication by a cosine.</p>",
    "C": "<p>A derivative weights frequency; it does not simply translate a band.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Such a filter acts independently on each input frequency through its transfer function.</p><p><b>Independent check.</b> A linear time-invariant response multiplies each spectral component and cannot translate it.</p>",
+  "why": "<p>For a linear time-invariant filter in steady state, the output spectrum is</p><span class=\"fl-display\">Y(f)=H(f)X(f).</span><p>The magnitude of <span class=\"fl-inline\">H</span> sets the gain and its argument sets the phase shift at each frequency. If <span class=\"fl-inline\">X(f)</span> vanishes at a sideband, a finite filter response leaves it zero.</p>",
   "other": {
    "A": "<p>New frequencies require nonlinearity or time variation.</p>",
    "C": "<p>Removing components changes a general waveform and loses information.</p>",
