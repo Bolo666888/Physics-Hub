@@ -723,19 +723,22 @@ Feynman.add('3-13', 'practice', {
    "id": "FRQ-18",
    "page": 18,
    "title": "Scattering-pole continuation",
-   "prompt": "<p>The reflection denominator is extended from real to complex wave number.</p><p><b>(a) (3 points)</b> Continue the single-defect reflection denominator to complex <i>k</i> and write its pole equation.</p><p><b>(b) (3 points)</b> For <i>F&lt;0</i>, select the decaying physical branch and recover the same hyperbolic matching condition as the direct bound-state calculation.</p><p><b>(c) (3 points)</b> Insert the pole <i>k</i> into the dispersion and verify both the bound energy and the threshold limit.</p><p><b>(d) (3 points)</b> Explain why a growing-branch root is rejected and why multiband scattering requires an explicit sheet and channel label.</p>"
+   "prompt": "<p>The reflection denominator is extended from real to complex wave number.</p><p><b>(a) (3 points)</b> Continue the single-defect reflection denominator to complex <i>k</i> and write its pole equation.</p><p><b>(b) (3 points)</b> For <i>F&lt;0</i>, select the decaying physical branch and recover the same hyperbolic matching condition as the direct bound-state calculation.</p><p><b>(c) (3 points)</b> Insert the pole <i>k</i> into the dispersion and verify both the bound energy and the threshold limit.</p><p><b>(d) (3 points)</b> Explain why a growing-branch root is rejected and why multiband scattering requires an explicit sheet and channel label.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Two-defect interference",
-   "prompt": "<p>Two weak identical defects are separated by <i>L</i> lattice spacings.</p><p><b>(a) (3 points)</b> For two identical weak defects separated by <i>L</i> cells, list the two leading reflected paths from a left-incident wave.</p><p><b>(b) (3 points)</b> Include the round-trip phase and derive an amplitude proportional to <i>1+e<sup>2ikLb</sup></i>.</p><p><b>(c) (3 points)</b> Find the constructive and destructive conditions and explain why adding two reflection probabilities misses them.</p><p><b>(d) (3 points)</b> For strong defects, describe how repeated bounces are summed and how a transmission resonance can form between the defects.</p>"
+   "prompt": "<p>Two weak identical defects are separated by <i>L</i> lattice spacings.</p><p><b>(a) (3 points)</b> For two identical weak defects separated by <i>L</i> cells, list the two leading reflected paths from a left-incident wave.</p><p><b>(b) (3 points)</b> Include the round-trip phase and derive an amplitude proportional to <i>1+e<sup>2ikLb</sup></i>.</p><p><b>(c) (3 points)</b> Find the constructive and destructive conditions and explain why adding two reflection probabilities misses them.</p><p><b>(d) (3 points)</b> For strong defects, describe how repeated bounces are summed and how a transmission resonance can form between the defects.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Lattice-model synthesis",
-   "prompt": "<p>A packet encounters a tunable single-site imperfection in an engineered atomic chain.</p><p><b>(a) (3 points)</b> Design a packet-and-defect experiment that determines <i>A</i> from a clean chain and <i>F</i> from one independent defect measurement.</p><p><b>(b) (3 points)</b> Using only those fitted parameters, predict the packet velocity, reflected and transmitted weights, and impurity bound energy.</p><p><b>(c) (3 points)</b> Specify how varying <i>k</i> toward a band edge and varying negative <i>F</i> test the linked transport and localization predictions.</p><p><b>(d) (3 points)</b> Name observable signatures of long-range hopping, extra bands, inelastic loss, or uncontrolled multiple defects that would invalidate the one-band model.</p>"
+   "prompt": "<p>A packet encounters a tunable single-site imperfection in an engineered atomic chain.</p><p><b>(a) (3 points)</b> Design a packet-and-defect experiment that determines <i>A</i> from a clean chain and <i>F</i> from one independent defect measurement.</p><p><b>(b) (3 points)</b> Using only those fitted parameters, predict the packet velocity, reflected and transmitted weights, and impurity bound energy.</p><p><b>(c) (3 points)</b> Specify how varying <i>k</i> toward a band edge and varying negative <i>F</i> test the linked transport and localization predictions.</p><p><b>(d) (3 points)</b> Name observable signatures of long-range hopping, extra bands, inelastic loss, or uncontrolled multiple defects that would invalidate the one-band model.</p>",
+   "section": "8"
   }
  ]
 });
