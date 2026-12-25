@@ -632,25 +632,29 @@ Feynman.add('3-19', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "First three s-states and radial probability",
-   "prompt": "<p>A radial detector records equal-width shells for the <i>1s</i>, <i>2s</i>, and <i>3s</i> hydrogen states.</p><p><b>(a) (3 points)</b> State unnormalized amplitudes for the three states and count their radial nodes.</p><p><b>(b) (3 points)</b> Derive the location of the most probable <i>1s</i> radius while identifying the point of maximum density.</p><p><b>(c) (3 points)</b> Explain what the sign change across a <i>2s</i> node means and what it does not mean.</p><p><b>(d) (3 points)</b> Design a qualitative shell histogram that distinguishes <i>1s</i> from <i>2s</i> without measuring energy.</p>"
+   "prompt": "<p>A radial detector records equal-width shells for the <i>1s</i>, <i>2s</i>, and <i>3s</i> hydrogen states.</p><p><b>(a) (3 points)</b> State unnormalized amplitudes for the three states and count their radial nodes.</p><p><b>(b) (3 points)</b> Derive the location of the most probable <i>1s</i> radius while identifying the point of maximum density.</p><p><b>(c) (3 points)</b> Explain what the sign change across a <i>2s</i> node means and what it does not mean.</p><p><b>(d) (3 points)</b> Design a qualitative shell histogram that distinguishes <i>1s</i> from <i>2s</i> without measuring energy.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Rotations determine angular amplitudes",
-   "prompt": "<p>An <i>l=1</i> state is prepared with definite <i>m=0</i> about the laboratory z-axis, and position direction is later recorded.</p><p><b>(a) (3 points)</b> Explain why rotation amplitudes can determine the directional wavefunction from projection-zero information.</p><p><b>(b) (3 points)</b> Write the angular amplitude and obtain its normalized directional probability density.</p><p><b>(c) (3 points)</b> Predict the result after the prepared orbital is coherently rotated from z to x.</p><p><b>(d) (3 points)</b> Distinguish the rotated pure state from an incoherent mixture of <i>m=+1</i> and <i>m=-1</i>.</p>"
+   "prompt": "<p>An <i>l=1</i> state is prepared with definite <i>m=0</i> about the laboratory z-axis, and position direction is later recorded.</p><p><b>(a) (3 points)</b> Explain why rotation amplitudes can determine the directional wavefunction from projection-zero information.</p><p><b>(b) (3 points)</b> Write the angular amplitude and obtain its normalized directional probability density.</p><p><b>(c) (3 points)</b> Predict the result after the prepared orbital is coherently rotated from z to x.</p><p><b>(d) (3 points)</b> Distinguish the rotated pure state from an incoherent mixture of <i>m=+1</i> and <i>m=-1</i>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Parity and angular nodes",
-   "prompt": "<p>A set of s, p, and d orbitals is subjected to spatial inversion and then probed by an odd-parity electric-dipole operator.</p><p><b>(a) (3 points)</b> Derive or state the orbital parity rule and classify s, p, and d.</p><p><b>(b) (3 points)</b> Relate parity to the sign pattern and nodal plane of a real p-orbital.</p><p><b>(c) (3 points)</b> Use parity alone to decide which of the s-p, p-d, and s-d dipole matrix elements may be nonzero.</p><p><b>(d) (3 points)</b> Explain why parity is independent of the magnetic quantum number and of the chosen real-orbital basis.</p>"
+   "prompt": "<p>A set of s, p, and d orbitals is subjected to spatial inversion and then probed by an odd-parity electric-dipole operator.</p><p><b>(a) (3 points)</b> Derive or state the orbital parity rule and classify s, p, and d.</p><p><b>(b) (3 points)</b> Relate parity to the sign pattern and nodal plane of a real p-orbital.</p><p><b>(c) (3 points)</b> Use parity alone to decide which of the s-p, p-d, and s-d dipole matrix elements may be nonzero.</p><p><b>(d) (3 points)</b> Explain why parity is independent of the magnetic quantum number and of the chosen real-orbital basis.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Separation constant and centrifugal term",
-   "prompt": "<p>The spatial eigenfunction is separated as <i>F<sub>l</sub>(r)Y<sub>lm</sub>(θ,φ)</i> in the Coulomb equation.</p><p><b>(a) (3 points)</b> Explain why radial and angular expressions must equal a separation constant.</p><p><b>(b) (3 points)</b> Show that the angular eigenvalue is <i>l(l+1)</i> and write the resulting radial equation.</p><p><b>(c) (3 points)</b> Obtain the two leading power-law branches near the origin and select the physical one.</p><p><b>(d) (3 points)</b> Interpret the inverse-square term and compare an s-state with a d-state near the nucleus.</p>"
+   "prompt": "<p>The spatial eigenfunction is separated as <i>F<sub>l</sub>(r)Y<sub>lm</sub>(θ,φ)</i> in the Coulomb equation.</p><p><b>(a) (3 points)</b> Explain why radial and angular expressions must equal a separation constant.</p><p><b>(b) (3 points)</b> Show that the angular eigenvalue is <i>l(l+1)</i> and write the resulting radial equation.</p><p><b>(c) (3 points)</b> Obtain the two leading power-law branches near the origin and select the physical one.</p><p><b>(d) (3 points)</b> Interpret the inverse-square term and compare an s-state with a d-state near the nucleus.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
