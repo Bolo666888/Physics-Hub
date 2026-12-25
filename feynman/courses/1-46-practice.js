@@ -674,19 +674,22 @@ Feynman.add('1-46', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Mixing distinguishable and identical gases",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the ideal mixing entropy for one mole each of two distinguishable gases initially in equal halves.</p><p><b>(b) (3 points)</b> Give a reversible semipermeable-membrane comparison path.</p><p><b>(c) (3 points)</b> State the result if both sides contain the same ideal gas at the same state.</p><p><b>(d) (3 points)</b> Explain the counting principle behind the difference.</p>"
+   "prompt": "<p>Two equal chambers of volume <span class=\"fl-inline\">V</span> each contain one mole of ideal gas at the same temperature and pressure.</p><p><b>(a) (3 points)</b> Find the entropy change when the partition is removed for two distinguishable species.</p><p><b>(b) (3 points)</b> Give a reversible comparison path using selective membranes.</p><p><b>(c) (3 points)</b> Find the change if the gas is identical on the two sides.</p><p><b>(d) (3 points)</b> Explain the counting distinction.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Multiplicity and additivity",
-   "prompt": "<p><b>(a) (3 points)</b> Define macrostate, microstate, and multiplicity <i>Ω</i>.</p><p><b>(b) (3 points)</b> Explain why <i>S=klnΩ</i> is additive for independent systems.</p><p><b>(c) (3 points)</b> For five left-right particles, find total assignments and the multiplicity of exactly two left.</p><p><b>(d) (3 points)</b> Compare the all-left and most probable occupancy qualitatively.</p>"
+   "prompt": "<p>Five labeled particles independently choose left or right with equal probability.</p><p><b>(a) (3 points)</b> Define microstate, macrostate and multiplicity <span class=\"fl-inline\">\\Omega</span> for this model.</p><p><b>(b) (3 points)</b> Explain why <span class=\"fl-inline\">S=k_B\\ln\\Omega</span> is additive for independent systems.</p><p><b>(c) (3 points)</b> Count all assignments and those with exactly two particles left.</p><p><b>(d) (3 points)</b> Compare the all-left probability with the most probable occupancies.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Fluctuation probability",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <i>P<sub>B</sub>/P<sub>A</sub>=</i><span class=\"fl-inline\">e^{(S_B -S_A)/k}</span> from multiplicities.</p><p><b>(b) (3 points)</b> Find the ratio for a state lower by <i>15k</i>.</p><p><b>(c) (3 points)</b> Interpret the result for a nanosystem sampled many times.</p><p><b>(d) (3 points)</b> Explain why a comparable macroscopic fluctuation is effectively absent.</p>"
+   "prompt": "<p>Assume equally weighted accessible microstates at fixed energy.</p><p><b>(a) (3 points)</b> Use multiplicities to derive the ratio <span class=\"fl-inline\">P_B/P_A</span> from the Boltzmann entropies.</p><p><b>(b) (3 points)</b> Evaluate it for <span class=\"fl-inline\">S_B=S_A-15k_B</span>.</p><p><b>(c) (3 points)</b> For a small system in which A and B exhaust the possibilities, estimate the number of B observations in <span class=\"fl-inline\">10^7</span> independent samples.</p><p><b>(d) (3 points)</b> Explain why a comparable fractional fluctuation in a macroscopic sample is far less likely.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
