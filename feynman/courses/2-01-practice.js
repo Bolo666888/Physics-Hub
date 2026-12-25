@@ -604,31 +604,36 @@ Feynman.add('2-01', 'practice', {
    "id": "FRQ-01",
    "page": 18,
    "title": "Neutrality versus force strength",
-   "prompt": "<p>Two identical <i>0.50 kg</i> spheres are <i>0.20 m</i> apart. Each has an excess charge <i>+2.0 nC</i>. Use <i>k=8.99×10<sup>9</sup> N m<sup>2</sup> C<sup>−2</sup></i> and <i>G=6.67×10<sup>−11</sup> N m<sup>2</sup> kg<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the electric repulsion.</p><p><b>(b) (3 points)</b> Calculate the gravitational attraction and the ratio <i>F<sub>e</sub>/F<sub>g</sub></i>.</p><p><b>(c) (3 points)</b> Explain why the result does not imply that everyday neutral objects strongly repel.</p><p><b>(d) (3 points)</b> Predict how the ratio changes if separation doubles and both excess charges remain fixed.</p>"
+   "prompt": "<p>Two identical <i>0.50 kg</i> spheres are <i>0.20 m</i> apart. Each has an excess charge <i>+2.0 nC</i>. Use <i>k=8.99×10<sup>9</sup> N m<sup>2</sup> C<sup>−2</sup></i> and <i>G=6.67×10<sup>−11</sup> N m<sup>2</sup> kg<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the electric repulsion.</p><p><b>(b) (3 points)</b> Calculate the gravitational attraction and the ratio <i>F<sub>e</sub>/F<sub>g</sub></i>.</p><p><b>(c) (3 points)</b> Explain why the result does not imply that everyday neutral objects strongly repel.</p><p><b>(d) (3 points)</b> Predict how the ratio changes if separation doubles and both excess charges remain fixed.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 18,
    "title": "Lorentz-force vector audit",
-   "prompt": "<p>A particle with charge <i>+3.0 nC</i> moves with <b><i>v</i></b> <i>=2.0×10<sup>5</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i> m s<sup>−1</sup></i> in <b><i>E</i></b> <i>=400</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i> N C<sup>−1</sup></i> and <b><i>B</i></b> <i>=2.0×10<sup>−3</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span><i> T</i>.</p><p><b>(a) (3 points)</b> Find <b><i>v</i></b> <i>×</i> <b><i>B</i></b> in electric-field units.</p><p><b>(b) (3 points)</b> Find the total force vector.</p><p><b>(c) (3 points)</b> Repeat the force direction for a particle with charge <i>-3.0 nC</i> but the same velocity.</p><p><b>(d) (3 points)</b> Determine the speed at which the two field contributions would cancel if velocity were reversed.</p>"
+   "prompt": "<p>A particle with charge <i>+3.0 nC</i> moves with <b><i>v</i></b> <i>=2.0×10<sup>5</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i> m s<sup>−1</sup></i> in <b><i>E</i></b> <i>=400</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i> N C<sup>−1</sup></i> and <b><i>B</i></b> <i>=2.0×10<sup>−3</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span><i> T</i>.</p><p><b>(a) (3 points)</b> Find <b><i>v</i></b> <i>×</i> <b><i>B</i></b> in electric-field units.</p><p><b>(b) (3 points)</b> Find the total force vector.</p><p><b>(c) (3 points)</b> Repeat the force direction for a particle with charge <i>-3.0 nC</i> but the same velocity.</p><p><b>(d) (3 points)</b> Determine the speed at which the two field contributions would cancel if velocity were reversed.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 18,
    "title": "Superposition on an axis",
-   "prompt": "<p>Charges <i>+q</i> are at <i>x=± a</i>. An observation point lies at <i>(0,y)</i> with <i>y&gt;0</i>.</p><p><b>(a) (3 points)</b> Draw and label the two electric-field contributions at the observation point.</p><p><b>(b) (3 points)</b> Derive the total field in terms of <i>q</i>, <i>a</i>, and <i>y</i>.</p><p><b>(c) (3 points)</b> Find the leading behavior when <i>y&gt;&gt; a</i>.</p><p><b>(d) (3 points)</b> State how the result changes if the charge at <i>+a</i> becomes <i>-q</i>.</p>"
+   "prompt": "<p>Charges <i>+q</i> are at <i>x=± a</i>. An observation point lies at <i>(0,y)</i> with <i>y&gt;0</i>.</p><p><b>(a) (3 points)</b> Draw and label the two electric-field contributions at the observation point.</p><p><b>(b) (3 points)</b> Derive the total field in terms of <i>q</i>, <i>a</i>, and <i>y</i>.</p><p><b>(c) (3 points)</b> Find the leading behavior when <i>y&gt;&gt; a</i>.</p><p><b>(d) (3 points)</b> State how the result changes if the charge at <i>+a</i> becomes <i>-q</i>.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 18,
    "title": "Field map or particle path?",
-   "prompt": "<p>A diagram shows curved electric field lines becoming denser toward the right. A positive particle is released from rest at one marked point; a second particle crosses that point with substantial upward velocity.</p><p><b>(a) (3 points)</b> Explain what the line tangent and relative density encode.</p><p><b>(b) (3 points)</b> State the initial acceleration direction of the released positive particle.</p><p><b>(c) (3 points)</b> Explain why the moving particle need not follow the field line.</p><p><b>(d) (3 points)</b> Describe how the answers change for a negative particle.</p>"
+   "prompt": "<p>A diagram shows curved electric field lines becoming denser toward the right. A positive particle is released from rest at one marked point; a second particle crosses that point with substantial upward velocity.</p><p><b>(a) (3 points)</b> Explain what the line tangent and relative density encode.</p><p><b>(b) (3 points)</b> State the initial acceleration direction of the released positive particle.</p><p><b>(c) (3 points)</b> Explain why the moving particle need not follow the field line.</p><p><b>(d) (3 points)</b> Describe how the answers change for a negative particle.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 19,
    "title": "Flux through a box",
-   "prompt": "<p>A uniform electric field <b><i>E</i></b> <i>=E<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> crosses a rectangular box with side lengths <i>L<sub>x</sub>,L<sub>y</sub>,L<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Find the flux through the face at maximum <i>x</i>.</p><p><b>(b) (3 points)</b> Find the flux through the face at minimum <i>x</i>.</p><p><b>(c) (3 points)</b> Find total closed flux and infer enclosed net charge.</p><p><b>(d) (3 points)</b> Repeat the total-flux conclusion if the box rotates rigidly in the same uniform field.</p>"
+   "prompt": "<p>A uniform electric field <b><i>E</i></b> <i>=E<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> crosses a rectangular box with side lengths <i>L<sub>x</sub>,L<sub>y</sub>,L<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Find the flux through the face at maximum <i>x</i>.</p><p><b>(b) (3 points)</b> Find the flux through the face at minimum <i>x</i>.</p><p><b>(c) (3 points)</b> Find total closed flux and infer enclosed net charge.</p><p><b>(d) (3 points)</b> Repeat the total-flux conclusion if the box rotates rigidly in the same uniform field.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
