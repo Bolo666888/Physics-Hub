@@ -35,6 +35,17 @@ Feynman.add('3-12', 'lessons', [
    {
     "body": "<p>Coupled electron-nuclear spins, hyperfine qubits, and magnetic-resonance level diagrams begin with this product basis.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-06-21.webp\" alt=\"Product Spin Basis · up up · product state · up down · product state · down up · product state · down down · product state · four basis states = two choices times two choices · the product basis is convenient even when the energy eigenstates are mixtures\"></button><figcaption>Two spin-one-half factors form four ordered product basis states.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In electron-first order a hydrogen atom has spin state <span class=\"fl-inline\">(2|++\\rangle+i|+-\\rangle-|-+\\rangle)/\\sqrt6</span>. Find the probability that the electron is up along <span class=\"fl-inline\">z</span>, then find the proton state conditional on that electron result.</p><p>An up electron is compatible with two orthogonal proton records. The probability is the squared norm of the whole surviving proton column.</p><span class=\"fl-display\">P(e+)=|2/\\sqrt6|^2+|i/\\sqrt6|^2=5/6.</span><p>Divide the surviving column by <span class=\"fl-inline\">\\sqrt{5/6}</span>. The normalized proton state is <span class=\"fl-inline\">(2|+\\rangle+i|-\\rangle)/\\sqrt5</span>. The phase between the proton components remains available for a later measurement along another axis.</p>",
+    "heading": "Worked example - Measuring one spin while leaving the other unresolved",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What is the conditional probability for proton spin <span class=\"fl-inline\">+y</span> after selecting the up electron? Use <span class=\"fl-inline\">|+y\\rangle=(|+\\rangle+i|-\\rangle)/\\sqrt2</span>.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The conjugate bra contributes a factor <span class=\"fl-inline\">-i</span> on the lower component. The amplitude is <span class=\"fl-inline\">(2-i\\cdot i)/\\sqrt{10}=3/\\sqrt{10}</span>, giving probability <span class=\"fl-inline\">9/10</span>. Multiplying by <span class=\"fl-inline\">5/6</span> gives a joint probability of <span class=\"fl-inline\">3/4</span> per initial atom.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-12', 'lessons', [
    {
     "body": "<p>This model explains the hyperfine doublet and supplies the starting Hamiltonian for the hydrogen maser and 21-centimeter astronomy.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-07-23.webp\" alt=\"Hyperfine Hamiltonian · A 0 0 0 · 0 -A 2A 0 · 0 2A -A 0 · 0 0 0 A · hyperfine Hamiltonian in the product basis · only the opposite-spin pair mixes; parallel-spin states are already eigenstates\"></button><figcaption>The scalar hyperfine Hamiltonian couples only the two antiparallel product states.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Evaluate the hyperfine interaction <span class=\"fl-inline\">H=A\\boldsymbol\\sigma_e\\cdot\\boldsymbol\\sigma_p</span> for the product <span class=\"fl-inline\">|+-\\rangle</span> and for the singlet. Both preparations have opposite <span class=\"fl-inline\">z</span> readings. Do they give the same mean interaction energy?</p><p>For the product state, each component correlation factorizes. The <span class=\"fl-inline\">z</span> product is <span class=\"fl-inline\">-1</span> while each transverse average is zero, giving <span class=\"fl-inline\">\\langle H\\rangle=-A</span>. In the singlet the two spins give opposite results along every common axis. Each of the three component products has expectation <span class=\"fl-inline\">-1</span>.</p><span class=\"fl-display\">\\langle H\\rangle_S=A(-1-1-1)=-3A.</span><p>The lower singlet energy for <span class=\"fl-inline\">A&gt;0</span> reflects correlations along the other two axes that a single measurement along <span class=\"fl-inline\">z</span> misses.</p>",
+    "heading": "Worked example - Comparing a product spin state with an entangled one",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What is the mean interaction energy of an equal incoherent mixture of <span class=\"fl-inline\">|+-\\rangle</span> and <span class=\"fl-inline\">|-+\\rangle</span>? Does averaging the two opposite arrangements reproduce the singlet?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Each product state contributes <span class=\"fl-inline\">-A</span>, so their statistical average is <span class=\"fl-inline\">-A</span>. Mixing does not introduce the transverse correlations of a singlet. In particular both <span class=\"fl-inline\">\\sigma_{ex}\\sigma_{px}</span> and <span class=\"fl-inline\">\\sigma_{ey}\\sigma_{py}</span> have zero mean in the mixture.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-12', 'lessons', [
    {
     "body": "<p>Hyperfine spectroscopy and the neutral-hydrogen radio line use the triplet-singlet gap as a precise physical clock and astronomical tracer.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-09-16.webp\" alt=\"Triplet Singlet Levels · triplet: three states, E = A · singlet: one state, E = -3A · gap 4A · exchange symmetry organizes total spin · the 21-centimeter transition measures the hyperfine energy difference\"></button><figcaption>Exchange symmetry separates a threefold triplet from a singlet by an energy gap of four A.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>At zero field prepare <span class=\"fl-inline\">|+-\\rangle=(|T_0\\rangle+|S\\rangle)/\\sqrt2</span>. The two energies are <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">-3A</span>. Find the probability of the opposite product state <span class=\"fl-inline\">|-+\\rangle</span> after time <span class=\"fl-inline\">t</span>.</p><p>The target state has a minus sign between its triplet and singlet components. Evolve each energy component and then take the overlap.</p><span class=\"fl-display\">\\begin{aligned}\\mathcal A_{-+}&amp;=\\tfrac12(e^{-iAt/\\hbar}-e^{3iAt/\\hbar}),\\\\P_{-+}&amp;=\\sin^2(2At/\\hbar).\\end{aligned}</span><p>Writing <span class=\"fl-inline\">4A=h\\nu</span> gives <span class=\"fl-inline\">P_{-+}=\\sin^2(\\pi\\nu t)</span>. Full transfer first occurs at <span class=\"fl-inline\">t=1/(2\\nu)</span>, about 0.35 ns for <span class=\"fl-inline\">\\nu=1.42</span> GHz. The total <span class=\"fl-inline\">z</span> projection is zero throughout.</p>",
+    "heading": "Worked example - A pair of spins that exchange their projections",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At <span class=\"fl-inline\">t=1/(4\\nu)</span>, are equal probabilities for the two product outcomes evidence that the atom has become an incoherent mixture? How would the subsequent motion tell you?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The equal probabilities arise from coherent amplitudes that retain a definite relative phase. Continuing the evolution gives full transfer at <span class=\"fl-inline\">1/(2\\nu)</span>. An equal incoherent mixture in this two-dimensional sector is proportional to its identity and would keep equal populations under the same evolution.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-12', 'lessons', [
    {
     "body": "<p>Atomic clocks, field calibration, and magnetic-resonance selection rules are organized by the hyperfine-Zeeman diagram.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-10-23.webp\" alt=\"Zeeman Levels · m=+1 · m=0 · m=-1 · singlet · a magnetic field resolves projections and can mix the two m=0 states\"></button><figcaption>A z-directed magnetic field splits parallel states and produces an avoided crossing in the mixed block.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In a weak positive field the two parallel states have energies <span class=\"fl-inline\">A\\pm(\\mu-\\mu_p)B</span>. Suppose the frequencies from the lower mixed state <span class=\"fl-inline\">E_-</span> to each parallel state can both be measured. How can you separate information about field strength from the zero-field hyperfine interval?</p><p>Subtract the two frequencies. The common initial energy cancels exactly in the stated model.</p><span class=\"fl-display\">\\nu_{++}-\\nu_{--}=\\frac{2(\\mu-\\mu_p)B}{h}.</span><p>Averaging instead cancels the opposite linear shifts. With <span class=\"fl-inline\">\\mu'=\\mu+\\mu_p</span>, the mean is</p><span class=\"fl-display\">\\bar\\nu=\\frac{2A+\\sqrt{4A^2+(\\mu'B)^2}}h.</span><p>The average approaches <span class=\"fl-inline\">4A/h</span> at zero field. Its leading correction is quadratic, so it is less sensitive to small field variations near zero than either individual frequency.</p>",
+    "heading": "Worked example - Canceling the first-order field shift in a frequency comparison",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Expand the mean frequency to first nonzero order in <span class=\"fl-inline\">B</span>. What happens to the difference frequency and the residual shift when the field doubles in this regime?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The square root is <span class=\"fl-inline\">2A+(\\mu'B)^2/(4A)</span> to this order. The shift in the mean is <span class=\"fl-inline\">(\\mu'B)^2/(4Ah)</span>. Doubling the field doubles the difference of the two frequencies and quadruples the small shift in their mean.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-12', 'lessons', [
    {
     "body": "<p>Adiabatic state preparation, level anticrossings, and Breit-Rabi spectroscopy rely on field-dependent mixing coefficients.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-12-14.webp\" alt=\"Field State Crossover · field strength · energy · avoided crossing · weak-field total-spin labels evolve continuously into strong-field product labels\"></button><figcaption>Field-dependent eigenvectors interpolate continuously between total-spin and product-spin descriptions.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Take <span class=\"fl-inline\">A&gt;0</span> and choose the field so that <span class=\"fl-inline\">\\mu'B=1.5A</span> with <span class=\"fl-inline\">\\mu'=\\mu+\\mu_p</span>. For the upper eigenstate of the antiparallel block, find the probabilities of <span class=\"fl-inline\">|+-\\rangle</span> and <span class=\"fl-inline\">|-+\\rangle</span>.</p><p>The upper energy is <span class=\"fl-inline\">E=-A+\\sqrt{4A^2+(1.5A)^2}=1.5A</span>. The component ratio from the eigenvalue equation is</p><span class=\"fl-display\">\\frac{C_2}{C_3}=\\frac{1.5A+A+1.5A}{2A}=2.</span><p>Choose the amplitudes <span class=\"fl-inline\">2/\\sqrt5</span> and <span class=\"fl-inline\">1/\\sqrt5</span>. Their probabilities are <span class=\"fl-inline\">4/5</span> and <span class=\"fl-inline\">1/5</span>. Thus the average electron Pauli component is <span class=\"fl-inline\">4/5-1/5=3/5</span> while the proton component is <span class=\"fl-inline\">-3/5</span>, consistent with zero total projection.</p>",
+    "heading": "Worked example - Reading spin probabilities at an intermediate field",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Construct a normalized lower eigenvector in this block using orthogonality. What electron spin expectation does it give in units of <span class=\"fl-inline\">\\hbar</span>?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>A column proportional to <span class=\"fl-inline\">(1,-2)</span> is orthogonal to <span class=\"fl-inline\">(2,1)</span>. Dividing by <span class=\"fl-inline\">\\sqrt5</span> gives electron-up and electron-down probabilities <span class=\"fl-inline\">1/5</span> and <span class=\"fl-inline\">4/5</span>. The electron spin expectation is <span class=\"fl-inline\">\\hbar(1/5-4/5)/2=-3\\hbar/10</span>.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-12', 'lessons', [
    {
     "body": "<p>Vector-boson polarization, angular-momentum coupling, and triplet-state control use the spin-one representation derived from constituent spinors.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-13-19.webp\" alt=\"Spin One Rotation · m=+1 m=0 m=-1 · spin-one rotations follow from the symmetric composition of two spinors\"></button><figcaption>Common constituent rotations generate the three-dimensional spin-one matrix while leaving the singlet invariant.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Make an active <span class=\"fl-inline\">y</span> rotation through <span class=\"fl-inline\">\\theta</span> on each spin in the triplet state <span class=\"fl-inline\">|T_0\\rangle=(|+-\\rangle+|-+\\rangle)/\\sqrt2</span>. For either spin use <span class=\"fl-inline\">|+\\rangle\\mapsto c|+\\rangle+s|-\\rangle</span> and <span class=\"fl-inline\">|-\\rangle\\mapsto-s|+\\rangle+c|-\\rangle</span>, with <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>. How likely is a return to the middle state?</p><p>In each product there is a no-flip contribution <span class=\"fl-inline\">c^2</span> and a double-flip contribution <span class=\"fl-inline\">-s^2</span> to the symmetric middle projection. Adding the two normalized terms gives</p><span class=\"fl-display\">\\langle T_0|U\\otimes U|T_0\\rangle=c^2-s^2=\\cos\\theta.</span><p>The return probability is <span class=\"fl-inline\">\\cos^2\\theta</span>. The two outer probabilities are each <span class=\"fl-inline\">\\sin^2\\theta/2</span>. A right-angle turn empties the middle channel completely.</p>",
+    "heading": "Worked example - Producing the middle column of a spin-one rotation",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Rotate only the electron through <span class=\"fl-inline\">\\pi</span> about <span class=\"fl-inline\">z</span> while leaving the proton untouched. Does the triplet sector remain closed?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The electron-up component gains <span class=\"fl-inline\">-i</span> and the electron-down component gains <span class=\"fl-inline\">+i</span>. The original sum becomes <span class=\"fl-inline\">-i(|+-\\rangle-|-+\\rangle)/\\sqrt2</span>, a singlet up to phase. Closure of the triplet under common rotations relies on applying the same rotation to both spins.</p>"
    }
   ]
  },
