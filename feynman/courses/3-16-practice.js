@@ -688,25 +688,29 @@ Feynman.add('3-16', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Entangled configuration-space state",
-   "prompt": "<p>Two particles have a normalized joint wavefunction that does not factor.</p><p><b>(a) (3 points)</b> Define joint and marginal probabilities.</p><p><b>(b) (3 points)</b> Give a separability test.</p><p><b>(c) (3 points)</b> Describe a conditional distribution after one detection.</p><p><b>(d) (3 points)</b> Explain why no signal conclusion follows from correlation alone.</p>"
+   "prompt": "<p>Two particles have a normalized joint wavefunction that does not factor.</p><p><b>(a) (3 points)</b> Define joint and marginal probabilities.</p><p><b>(b) (3 points)</b> Give a separability test.</p><p><b>(c) (3 points)</b> Describe a conditional distribution after one detection.</p><p><b>(d) (3 points)</b> Explain why no signal conclusion follows from correlation alone.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Local Hamiltonian kernel",
-   "prompt": "<p>A position-space Hamiltonian contains kinetic and local potential pieces.</p><p><b>(a) (3 points)</b> Express the potential kernel.</p><p><b>(b) (3 points)</b> Recover multiplication by <i>V(x)</i>.</p><p><b>(c) (3 points)</b> Add the kinetic term.</p><p><b>(d) (3 points)</b> Contrast a nonlocal interaction.</p>"
+   "prompt": "<p>A position-space Hamiltonian contains kinetic and local potential pieces.</p><p><b>(a) (3 points)</b> Express the potential kernel.</p><p><b>(b) (3 points)</b> Recover multiplication by <i>V(x)</i>.</p><p><b>(c) (3 points)</b> Add the kinetic term.</p><p><b>(d) (3 points)</b> Contrast a nonlocal interaction.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Two-particle Schrödinger equation",
-   "prompt": "<p>Two masses interact through <i>U(</i> <b><i>r</i></b><i><sub>1</sub>-</i> <b><i>r</i></b><i><sub>2</sub>)</i>.</p><p><b>(a) (3 points)</b> Write the joint equation.</p><p><b>(b) (3 points)</b> Explain why product separation usually fails.</p><p><b>(c) (3 points)</b> Transform conceptually to center and relative coordinates.</p><p><b>(d) (3 points)</b> Identify an observable correlation.</p>"
+   "prompt": "<p>Two masses interact through <i>U(</i> <b><i>r</i></b><i><sub>1</sub>-</i> <b><i>r</i></b><i><sub>2</sub>)</i>.</p><p><b>(a) (3 points)</b> Write the joint equation.</p><p><b>(b) (3 points)</b> Explain why product separation usually fails.</p><p><b>(c) (3 points)</b> Transform conceptually to center and relative coordinates.</p><p><b>(d) (3 points)</b> Identify an observable correlation.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Stationary separation",
-   "prompt": "<p>A time-independent potential admits energy eigenstates.</p><p><b>(a) (3 points)</b> Separate time and space.</p><p><b>(b) (3 points)</b> Derive the stationary equation.</p><p><b>(c) (3 points)</b> Interpret a superposition of two energies.</p><p><b>(d) (3 points)</b> Change the energy zero and track observables.</p>"
+   "prompt": "<p>A time-independent potential admits energy eigenstates.</p><p><b>(a) (3 points)</b> Separate time and space.</p><p><b>(b) (3 points)</b> Derive the stationary equation.</p><p><b>(c) (3 points)</b> Interpret a superposition of two energies.</p><p><b>(d) (3 points)</b> Change the energy zero and track observables.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
