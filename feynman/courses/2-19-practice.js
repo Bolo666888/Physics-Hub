@@ -291,90 +291,98 @@ Feynman.add('2-19', 'practice', {
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>Which statement about the oscillator second variation is correct?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">L=(m\\dot x^2-kx^2)/2</span>, which integrand gives <span class=\"fl-inline\">\\delta^2 S=d^2S[x+\\epsilon\\eta]/d\\epsilon^2</span> at <span class=\"fl-inline\">\\epsilon=0</span>?</p>",
    "choices": [
-    "The oscillator second variation is always <i>∫(m(d(η)/dt)<sup>2</sup>+kη<sup>2</sup>)dt</i> and therefore positive.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "<i>δ<sup>2</sup>S=∫(m(d(η)/dt)<sup>2</sup>-kη<sup>2</sup>)dt</i>.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "<span class=\"fl-inline\">m\\dot\\eta^2+k\\eta^2</span>",
+    "<span class=\"fl-inline\">(m\\dot\\eta^2-k\\eta^2)/2</span>",
+    "<span class=\"fl-inline\">m\\dot\\eta^2-k\\eta^2</span>",
+    "<span class=\"fl-inline\">m\\dot x\\dot\\eta-kx\\eta</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: <i>δ<sup>2</sup>S=∫(m(d(η)/dt)<sup>2</sup>-kη<sup>2</sup>)dt</i>.</p>",
+   "prompt": "<p>Use the fixed-endpoint test <span class=\"fl-inline\">\\eta(t)=\\sin(2\\pi t/T)</span> for an oscillator with <span class=\"fl-inline\">\\omega=\\sqrt{k/m}</span>. At which duration does the second variation along this mode change from positive to negative?</p>",
    "choices": [
-    "A sine test variation changes sign classification when its temporal scale becomes long compared with the oscillator period.",
-    "The oscillator second variation is always <i>∫(m(d(η)/dt)<sup>2</sup>+kη<sup>2</sup>)dt</i> and therefore positive.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths."
-   ]
+    "<span class=\"fl-inline\">2\\pi/\\omega</span>",
+    "<span class=\"fl-inline\">\\pi/\\omega</span>",
+    "<span class=\"fl-inline\">\\pi/(2\\omega)</span>",
+    "It stays positive at every duration."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>Which statement about generalized coordinates is correct?</p>",
+   "prompt": "<p>Which condition permits a direct change from Cartesian to generalized coordinates while retaining the usual independent Euler–Lagrange equations?</p>",
    "choices": [
-    "The method works only in Cartesian coordinates because variations must be straight lines.",
-    "The Euler-Lagrange form is valid in any smooth independent coordinate system.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "Every generalized coordinate has to measure length.",
+    "The new coordinates give a smooth independent description of the allowed configurations.",
+    "The kinetic energy must be independent of all positions.",
+    "Every coordinate must be cyclic."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 12,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The Euler-Lagrange form is valid in any smooth independent coordinate system.</p>",
+   "prompt": "<p>A free particle is relabeled by <span class=\"fl-inline\">x=q^2</span> for <span class=\"fl-inline\">q&gt;0</span>. Why can a term in <span class=\"fl-inline\">\\dot q^2</span> appear in its equation of motion?</p>",
    "choices": [
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "Curvilinear geometric terms arise from coordinate factors in kinetic energy rather than from invented forces.",
-    "The method works only in Cartesian coordinates because variations must be straight lines.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared."
-   ]
+    "The transformation creates a new interaction.",
+    "The coordinate change makes the kinetic coefficient depend on <span class=\"fl-inline\">q</span>.",
+    "Energy must be dissipated during the change.",
+    "A free particle cannot use this coordinate."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>Which statement about planar polar coordinates is correct?</p>",
+   "prompt": "<p>What is the kinetic energy of a point mass moving in a plane in polar coordinates <span class=\"fl-inline\">(r,\\theta)</span>?</p>",
    "choices": [
-    "The kinetic energy is <i>m((d(r)/dt)<sup>2</sup>+(d(θ)/dt)<sup>2</sup>)/2</i>, independent of radius.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The kinetic energy is <i>m((d(r)/dt)<sup>2</sup>+r<sup>2</sup>(d(θ)/dt)<sup>2</sup>)/2</i>."
-   ]
+    "<span class=\"fl-inline\">m(\\dot r^2+\\dot\\theta^2)/2</span>",
+    "<span class=\"fl-inline\">m(\\dot r+r\\dot\\theta)^2/2</span>",
+    "<span class=\"fl-inline\">m(\\dot r^2-r^2\\dot\\theta^2)/2</span>",
+    "<span class=\"fl-inline\">m(\\dot r^2+r^2\\dot\\theta^2)/2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The kinetic energy is <i>m((d(r)/dt)<sup>2</sup>+r<sup>2</sup>(d(θ)/dt)<sup>2</sup>)/2</i>.</p>",
+   "prompt": "<p>For a planar particle with a velocity-independent potential <span class=\"fl-inline\">V(r,\\theta)</span>, which quantity is conjugate to the polar angle <span class=\"fl-inline\">\\theta</span>?</p>",
    "choices": [
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "The angular conjugate momentum is <i>mr<sup>2</sup>(d(θ)/dt)</i>.",
-    "The kinetic energy is <i>m((d(r)/dt)<sup>2</sup>+(d(θ)/dt)<sup>2</sup>)/2</i>, independent of radius.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared."
-   ]
+    "<span class=\"fl-inline\">mr\\dot\\theta</span>",
+    "<span class=\"fl-inline\">mr^2\\dot\\theta</span>",
+    "<span class=\"fl-inline\">m\\dot r</span>",
+    "<span class=\"fl-inline\">mr^2\\dot\\theta^2/2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>Which statement about a cyclic coordinate is correct?</p>",
+   "prompt": "<p>A generalized coordinate <span class=\"fl-inline\">q</span> is absent from <span class=\"fl-inline\">L</span> but its velocity can occur. Which quantity is necessarily conserved along a stationary path?</p>",
    "choices": [
-    "If <i>L</i> is independent of <i>q</i>, then <i>p<sub>q</sub>=∂ L/∂(d(q)/dt)</i> is conserved.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "A cyclic coordinate must have both <i>q=0</i> and <i>(d(q)/dt)=0</i>.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "<span class=\"fl-inline\">\\partial L/\\partial\\dot q</span>",
+    "<span class=\"fl-inline\">q</span>",
+    "<span class=\"fl-inline\">\\dot q</span>",
+    "<span class=\"fl-inline\">L</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-32",
    "page": 13,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: If <i>L</i> is independent of <i>q</i>, then <i>p<sub>q</sub>=∂ L/∂(d(q)/dt)</i> is conserved.</p>",
+   "prompt": "<p>A particle in a central potential has nonzero angular momentum. As its radius doubles, how does its angular speed change?</p>",
    "choices": [
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "The coordinate itself can evolve even though its conjugate momentum is constant.",
-    "A cyclic coordinate must have both <i>q=0</i> and <i>(d(q)/dt)=0</i>.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths."
-   ]
+    "It becomes zero.",
+    "It becomes one quarter as large.",
+    "It doubles.",
+    "It remains constant."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-33",

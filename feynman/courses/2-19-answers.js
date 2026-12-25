@@ -242,42 +242,82 @@ Feynman.add('2-19', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The potential contribution enters with a minus sign in <i>L=T-V</i>.</p>"
+  "why": "<p>Insert <span class=\"fl-inline\">x+\\epsilon\\eta</span> into both squares in the Lagrangian. The coefficient of <span class=\"fl-inline\">\\epsilon^2</span> is half the second derivative of the action with respect to <span class=\"fl-inline\">\\epsilon</span>, so</p><span class=\"fl-display\">\\delta^2 S=\\int_0^T(m\\dot\\eta^2-k\\eta^2)\\,dt.</span><p>The negative term comes from subtracting the elastic potential. The result depends on the shape of the perturbation.</p>",
+  "other": {
+   "A": "<p>Adding the two terms would correspond to varying the integral of the energy. The action contains their difference.</p>",
+   "B": "<p>This is the coefficient of <span class=\"fl-inline\">\\epsilon^2</span>. Differentiating twice gives an additional factor of two.</p>",
+   "D": "<p>This expression is linear in the variation and belongs to the first derivative.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 23,
-  "why": "<p>The potential contribution enters with a minus sign in <i>L=T-V</i>.</p>"
+  "why": "<p>The mode <span class=\"fl-inline\">\\eta=\\sin(2\\pi t/T)</span> has derivative <span class=\"fl-inline\">(2\\pi/T)\\cos(2\\pi t/T)</span>. Both squared trigonometric factors integrate to <span class=\"fl-inline\">T/2</span>, hence</p><span class=\"fl-display\">\\delta^2 S=\\frac{mT}{2}\\left[(2\\pi/T)^2-\\omega^2\\right].</span><p>The sign changes at <span class=\"fl-inline\">T=2\\pi/\\omega</span>. This second mode needs twice the interval of the first mode to reach zero curvature.</p>",
+  "other": {
+   "B": "<p>This is the threshold for <span class=\"fl-inline\">\\sin(\\pi t/T)</span>. The stated variation has twice that angular frequency at fixed duration.</p>",
+   "C": "<p>At this duration the test frequency is <span class=\"fl-inline\">4\\omega</span>, so the kinetic contribution still dominates.</p>",
+   "D": "<p>Increasing the time reduces the derivative of the test function until the negative potential term dominates.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 24,
-  "why": "<p>The action is a scalar description of the physical history, while its coordinate expression may change.</p>"
+  "why": "<p>A smooth invertible change <span class=\"fl-inline\">x=x(q)</span> relabels the same physical histories. Variations obey <span class=\"fl-inline\">\\delta x=(dx/dq)\\,\\delta q</span>. Where <span class=\"fl-inline\">dx/dq\\ne0</span>, varying <span class=\"fl-inline\">q</span> can probe every local variation of <span class=\"fl-inline\">x</span>. Rewriting the Lagrangian in the new coordinates preserves the Euler–Lagrange form.</p>",
+  "other": {
+   "A": "<p>Angles are legitimate generalized coordinates. Their units are reflected in the Lagrangian and conjugate momenta.</p>",
+   "C": "<p>Position-dependent kinetic coefficients are common in curved coordinates and enter the ordinary derivatives of <span class=\"fl-inline\">L</span>.</p>",
+   "D": "<p>A cyclic coordinate yields a conserved momentum. Cyclicity is unnecessary for using the variational equations.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 25,
-  "why": "<p>The action is a scalar description of the physical history, while its coordinate expression may change.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">x=q^2</span> on the branch <span class=\"fl-inline\">q&gt;0</span>. Even a free particle then has <span class=\"fl-inline\">L=2mq^2\\dot q^2</span>. The Euler–Lagrange equation simplifies to</p><span class=\"fl-display\">q\\ddot q+\\dot q^2=0.</span><p>Using <span class=\"fl-inline\">\\ddot x=2(q\\ddot q+\\dot q^2)</span> recovers zero physical acceleration. The extra term is geometric.</p>",
+  "other": {
+   "A": "<p>The trajectory in <span class=\"fl-inline\">x</span> is still a straight line at constant speed. No physical interaction has been introduced.</p>",
+   "C": "<p>The change is time independent, and the same conserved kinetic energy is expressed in new variables.</p>",
+   "D": "<p>On <span class=\"fl-inline\">q&gt;0</span> the mapping has a nonzero derivative and is invertible.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 26,
-  "why": "<p>The metric factor <i>r<sup>2</sup></i> converts angular rate into tangential speed.</p>"
+  "why": "<p>During <span class=\"fl-inline\">dt</span> the radial displacement is <span class=\"fl-inline\">dr</span> and the perpendicular arc displacement is <span class=\"fl-inline\">r\\,d\\theta</span>. The squared speed is their squared sum divided by <span class=\"fl-inline\">dt^2</span>. Multiplying by <span class=\"fl-inline\">m/2</span> gives</p><span class=\"fl-display\">T=\\tfrac12m(\\dot r^2+r^2\\dot\\theta^2).</span><p>With fixed radius only the tangential speed <span class=\"fl-inline\">r\\dot\\theta</span> remains.</p>",
+  "other": {
+   "A": "<p>Angular rate needs a factor of radius to have speed units.</p>",
+   "B": "<p>This introduces a cross term between orthogonal radial and tangential directions.</p>",
+   "C": "<p>Both components contribute positively to the squared speed. Pure rotation cannot give negative kinetic energy.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The metric factor <i>r<sup>2</sup></i> converts angular rate into tangential speed.</p><p>Euler-Lagrange consequence. It also respects the stated comparison class rather than silently changing endpoint or field boundary data. A direct substitution, dimensional check, or localized test variation supports it.</p>"
+  "why": "<p>The angular term in <span class=\"fl-inline\">L</span> is <span class=\"fl-inline\">mr^2\\dot\\theta^2/2</span> when the potential is velocity independent. Differentiate with respect to <span class=\"fl-inline\">\\dot\\theta</span> while holding <span class=\"fl-inline\">r</span> fixed.</p><span class=\"fl-display\">p_\\theta=mr^2\\dot\\theta.</span><p>This equals the angular momentum about the origin because the tangential momentum is <span class=\"fl-inline\">mr\\dot\\theta</span> and its lever arm is <span class=\"fl-inline\">r</span>.</p>",
+  "other": {
+   "A": "<p>This is tangential linear momentum. The angular momentum includes a further factor of the radius.</p>",
+   "C": "<p>Radial momentum is conjugate to <span class=\"fl-inline\">r</span>.</p>",
+   "D": "<p>This is the kinetic energy of the angular motion. Differentiation removes one power of angular velocity.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "A",
   "page": 27,
-  "why": "<p>The Euler-Lagrange equation becomes a conservation equation when the coordinate derivative vanishes.</p>"
+  "why": "<p>A cyclic coordinate does not appear explicitly in the Lagrangian. Consequently <span class=\"fl-inline\">\\partial L/\\partial q=0</span>. The equation <span class=\"fl-inline\">\\dot p_q=\\partial L/\\partial q</span> now integrates to a constant <span class=\"fl-inline\">p_q=\\partial L/\\partial\\dot q</span>, even when the coordinate itself changes.</p>",
+  "other": {
+   "B": "<p>The coordinate can advance steadily while its conjugate momentum stays constant.</p>",
+   "C": "<p>A position-dependent kinetic coefficient involving another coordinate can change the velocity at fixed momentum.</p>",
+   "D": "<p>The Lagrangian can change when other coordinates or time change.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The Euler-Lagrange equation becomes a conservation equation when the coordinate derivative vanishes.</p>"
+  "why": "<p>For a central potential the angle is cyclic, so <span class=\"fl-inline\">mr^2\\dot\\theta</span> is conserved. Setting <span class=\"fl-inline\">r'=2r</span> gives <span class=\"fl-inline\">4r^2\\dot\\theta'=r^2\\dot\\theta</span>. The angular speed drops by four while the angle can keep advancing.</p>",
+  "other": {
+   "A": "<p>Vanishing angular speed at a finite radius would require zero angular momentum.</p>",
+   "C": "<p>Doubling angular speed along with radius would multiply angular momentum by eight.</p>",
+   "D": "<p>Constant angular speed with doubled radius would quadruple the conserved angular momentum.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
