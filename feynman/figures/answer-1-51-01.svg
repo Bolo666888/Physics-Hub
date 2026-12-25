@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="612" viewBox="0 0 720 612" role="img" aria-labelledby="title description">
+<title id="title">The Mach envelope in a vertical plane</title>
+<desc id="description">Four sound circles expand from past positions. The aircraft is at the tip of their common tangents. A radius meets the upper tangent at 90 degrees. The lower tangent reaches an observer 4.00 km behind and 2.63 km below the tip.</desc>
+<rect x="1" y="1" width="718" height="610" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="33" y="49" fill="#8ec8ff" font-size="26" text-anchor="start" font-weight="650">Sound wavefronts</text>
+<path d="M147 61L180 121" fill="none" stroke="#8ec8ff" stroke-width="2"/>
+<path d="M50 530.3L679 530.3" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M52 284L606 284" fill="none" stroke="#b5c8df" stroke-width="2.5" stroke-dasharray="7 8"/>
+<circle cx="270" cy="284" r="184.8" fill="none" stroke="#8ec8ff" stroke-width="2.6"/>
+<circle cx="270" cy="284" r="6" fill="#8ec8ff" stroke="#101925" stroke-width="2"/>
+<path d="M270 284L371.64 129.66" fill="none" stroke="#ffbe78" stroke-width="3.5"/>
+<path d="M365.59 138.85L374.78 144.9L380.83 135.71" fill="none" stroke="#ffbe78" stroke-width="2.5"/>
+<text x="299" y="210" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="680">r</text>
+<circle cx="371.64" cy="129.66" r="6" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="354" cy="284" r="138.6" fill="none" stroke="#8ec8ff" stroke-width="2.6"/>
+<circle cx="354" cy="284" r="6" fill="#8ec8ff" stroke="#101925" stroke-width="2"/>
+<circle cx="438" cy="284" r="92.4" fill="none" stroke="#8ec8ff" stroke-width="2.6"/>
+<circle cx="438" cy="284" r="6" fill="#8ec8ff" stroke="#101925" stroke-width="2"/>
+<circle cx="522" cy="284" r="46.2" fill="none" stroke="#8ec8ff" stroke-width="2.6"/>
+<circle cx="522" cy="284" r="6" fill="#8ec8ff" stroke="#101925" stroke-width="2"/>
+<path d="M283 71.29L606 284L232 530.3" fill="none" stroke="#6ee3d2" stroke-width="4.7"/>
+<text x="382" y="48" fill="#6ee3d2" font-size="26" text-anchor="start" font-weight="620">Envelope</text>
+<path d="M373 46L322 96" fill="none" stroke="#6ee3d2" stroke-width="2"/>
+<path d="M606 284L606 530.3" fill="none" stroke="#ffbe78" stroke-width="2.5" stroke-dasharray="9 8"/>
+<path d="M588 530.3L588 512.3L606 512.3" fill="none" stroke="#ffbe78" stroke-width="2"/>
+<circle cx="606" cy="284" r="9" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<path d="M618 284L675.76 284" fill="none" stroke="#eff5ff" stroke-width="3"/>
+<path d="M686 284L670 291.68L673.52 284L670 276.32Z" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+<text x="640" y="217" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="640">Aircraft</text>
+<text x="640" y="246" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="550">now</text>
+<path d="M535 284L535 283.17L535.02 282.35L535.04 281.52L535.08 280.69L535.12 279.87L535.17 279.04L535.24 278.22L535.31 277.39L535.39 276.57L535.48 275.75L535.58 274.93L535.69 274.11L535.81 273.29L535.94 272.47L536.08 271.66L536.23 270.85L536.39 270.03L536.55 269.22L536.73 268.42L536.92 267.61L537.11 266.81L537.32 266.01L537.53 265.21L537.76 264.41L537.99 263.62L538.23 262.83L538.48 262.04L538.74 261.25L539.01 260.47L539.29 259.69L539.58 258.92L539.87 258.15L540.18 257.38L540.49 256.61L540.82 255.85L541.15 255.09L541.49 254.34L541.84 253.59L542.2 252.85L542.57 252.11L542.94 251.37L543.33 250.64L543.72 249.91L544.12 249.19L544.53 248.47L544.95 247.75L545.38 247.05L545.81 246.34L546.25 245.64L546.7 244.95" fill="none" stroke="#ffbe78" stroke-width="3"/>
+<text x="509" y="264" fill="#ffbe78" font-size="26" text-anchor="middle" font-weight="670">θ</text>
+<text x="644" y="394" fill="#ffbe78" font-size="27" text-anchor="middle" font-weight="550">H</text>
+<text x="204" y="513" fill="#eff5ff" font-size="25" text-anchor="end" font-weight="550">Observer</text>
+<circle cx="232" cy="530.3" r="8" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<path d="M232 539.3L232 582" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M606 539.3L606 582" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M346 570L239.68 570" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M232 570L244 564.24L241.36 570L244 575.76Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M492 570L598.32 570" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M606 570L594 575.76L596.64 570L594 564.24Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="419" y="579" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">4.00 km</text>
+</g>
+</svg>
