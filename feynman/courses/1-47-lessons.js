@@ -247,7 +247,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Clinic A - Exact mass conservation before linearization"
    },
    {
-    "body": "<p><b>Problem.</b> If <i>χ<sub>x</sub>=0.010</i>, compare exact density ratio <i>ρ/ρ<sub>0</sub></i> with the linear result.</p><p><b>Solution.</b> Exact:</p><span class=\"fl-display\">\\frac1{1.010}=0.990099</span><p>Linear: <i>1-0.010=0.990000</i>. The relative discrepancy is about <i>1.0×10<sup>−4</sup></i>, consistent with a second-order error.</p>",
+    "body": "<p><b>Problem.</b> If the longitudinal strain is <span class=\"fl-inline\">\\chi_x=0.010</span>, compare the exact density ratio <span class=\"fl-inline\">\\rho/\\rho_0</span> with the linear approximation.</p><p><b>Solution.</b> A slice of fixed cross-sectional area stretches by a factor <span class=\"fl-inline\">1+\\chi_x</span> while keeping its mass. Its density is therefore divided by that factor. The exact expression gives, to six decimal places,</p><span class=\"fl-display\">\\frac1{1.010}=0.990099</span><p>The first-order estimate is <span class=\"fl-inline\">1-\\chi_x=0.990000</span>. Let <span class=\"fl-inline\">r</span> denote the exact ratio and <span class=\"fl-inline\">r_1</span> its linear estimate. The fractional error simplifies before any rounding.</p><span class=\"fl-display\">\\frac{r-r_1}{r}=1-(1-\\chi_x)(1+\\chi_x)=\\chi_x^2.</span><p>The linear approximation is low by a fraction <span class=\"fl-inline\">1.0\\times10^{-4}</span>. Halving the strain would reduce this error by a factor of four.</p>",
     "heading": "Worked Example 14 - Linearization error",
     "kind": "example"
    },
@@ -333,7 +333,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Investigation 3 - Decibel arithmetic"
    },
    {
-    "body": "<p><b>Problem.</b> Two independent machines each produce <i>70 dB</i> at a microphone. Estimate the combined level if their signals are uncorrelated and equally intense.</p><p><b>Solution.</b> Intensities add to twice one intensity:</p><span class=\"fl-display\">L_{\\mathrm{total}}=70+10\\log_{10}2=73.0\\ \\mathrm{dB}</span><p>Adding decibel numbers directly would be wrong because levels are logarithms.</p>",
+    "body": "<p><b>Problem.</b> Two independent machines each produce <i>70 dB</i> at a microphone. Estimate the combined level if their signals are uncorrelated and equally intense.</p><p><b>Solution.</b> Write the sound level of one source as <span class=\"fl-inline\">L=10\\log_{10}(I/I_0)</span> in decibels. Uncorrelated pressure fluctuations have zero mean cross term, so the combined mean square pressure doubles. Equivalently, the total intensity in this model is <span class=\"fl-inline\">2I</span>.</p><span class=\"fl-display\">L_{\\rm total}-L=10\\log_{10}\\frac{2I}{I}.</span><span class=\"fl-display\">L_{\\mathrm{total}}=70+10\\log_{10}2=73.0\\ \\mathrm{dB}</span><p>The second machine adds about <span class=\"fl-inline\">3\\,\\mathrm{dB}</span>. Simply adding the two decibel readings would treat a logarithmic scale as linear. Coherent signals would also require a relative phase.</p>",
     "heading": "Worked Example 23 - Combining uncorrelated sources",
     "kind": "example"
    },
@@ -360,7 +360,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Investigation 6 - Deriving the ideal-gas adiabatic slope carefully"
    },
    {
-    "body": "<p><b>Problem.</b> In dry air with <i>γ=1.40</i> and <i>μ=0.02897 kg mol<sup>−1</sup></i>, a measured sound speed is <i>350 m s<sup>−1</sup></i>. Estimate temperature.</p><p><b>Solution.</b> Rearrange:</p><span class=\"fl-display\">T=\\frac{\\mu  c_s^2}{\\gamma  R}=\\frac{(0.02897)(350)^2}{(1.40)(8.314)}=305\\ \\mathrm{K}</span><p>Composition and humidity would need control for precision thermometry.</p>",
+    "body": "<p><b>Problem.</b> A measured sound speed in dry air is <span class=\"fl-inline\">350\\,\\mathrm{m/s}</span>. Estimate the temperature using <span class=\"fl-inline\">\\gamma=1.40</span> and molar mass <span class=\"fl-inline\">\\mu=0.02897\\,\\mathrm{kg/mol}</span>.</p><p><b>Solution.</b> For small adiabatic pressure variations in an ideal gas, <span class=\"fl-inline\">c_s^2=\\gamma P/\\rho</span>. Substitute <span class=\"fl-inline\">P/\\rho=RT/\\mu</span> and solve for the absolute temperature.</p><span class=\"fl-display\">T=\\frac{\\mu  c_s^2}{\\gamma  R}=\\frac{(0.02897)(350)^2}{(1.40)(8.314)}=305\\ \\mathrm{K}</span><p>The estimate corresponds to about <span class=\"fl-inline\">32^\\circ\\mathrm C</span>. Since <span class=\"fl-inline\">T</span> scales as <span class=\"fl-inline\">c_s^2</span> for fixed composition, a one percent speed error leads to about a two percent temperature error. Humidity and composition also affect the conversion through the molar mass and heat-capacity ratio.</p>",
     "heading": "Worked Example 26 - Inferring gas temperature from sound speed",
     "kind": "example"
    },
@@ -401,7 +401,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Investigation 11 - Boundary-condition map"
    },
    {
-    "body": "<p><b>Problem.</b> An ideal tube of length <i>L=0.85 m</i> is rigidly closed at one end and pressure-release open at the other. Estimate its lowest frequency at <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>.</p><p><b>Solution.</b> The tube fits one quarter wavelength:</p><span class=\"fl-display\">\\lambda _1=4L=3.40\\ \\mathrm m,\\quad  f_1=\\frac{340}{3.40}=100\\ \\mathrm{Hz}</span><p>The ideal model ignores open-end correction.</p>",
+    "body": "<p><b>Problem.</b> An ideal tube of length <span class=\"fl-inline\">L=0.85\\,\\mathrm m</span> is rigidly closed at one end and open at the other. Estimate its lowest resonance frequency for <span class=\"fl-inline\">c_s=340\\,\\mathrm{m/s}</span>.</p><p><b>Solution.</b> At the closed end the air displacement must vanish, leaving a pressure antinode. At the open end the pressure fluctuation is approximately zero. The nearest pressure node is one quarter wavelength from an antinode.</p><span class=\"fl-display\">\\lambda _1=4L=3.40\\ \\mathrm m,\\quad  f_1=\\frac{340}{3.40}=100\\ \\mathrm{Hz}</span><p>The next allowed pattern fits three quarters of a wavelength into the tube, giving <span class=\"fl-inline\">300\\,\\mathrm{Hz}</span>. An actual open end shifts the pressure node slightly outside the tube, lowering the resonant frequencies from the ideal estimates.</p>",
     "heading": "Worked Example 29 - Closed-open fundamental",
     "kind": "example"
    },
