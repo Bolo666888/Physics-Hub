@@ -8,7 +8,7 @@ const catalog = vm.runInNewContext(read('catalog') + '\nFeynmanCatalog');
 const context = vm.createContext({ Feynman: { add: (key, type, data) => ({ key, type, data }) } });
 const figures = new Set();
 let sections = 0, examples = 0, checks = 0, mcq = 0, frq = 0, extensions = 0;
-let expressions = 0, solutionDisplays = 0, needsExample = 0, needsCheck = 0;
+let expressions = 0, solutionDisplays = 0;
 
 function bundle(key, type) {
   const filename = 'courses/' + key + '-' + type;
@@ -64,19 +64,17 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         assert.equal(lesson.id, String(topics.size + 1), id);
         topics.add(lesson.id);
         sections++;
-        const example = lesson.groups.some(g => g.kind === 'example' && g.body?.trim());
-        const check = lesson.groups.some(g => g.kind === 'check' && g.answer?.trim());
-        if (index < 2) {
-          assert(example, id + ' needs a worked example');
-          assert(check, id + ' needs a self-check');
-        }
-        if (!example) needsExample++;
-        if (!check) needsCheck++;
+        assert(lesson.groups.some(g => g.kind === 'example'), id + ' needs a worked example');
+        assert(lesson.groups.some(g => g.kind === 'check'), id + ' needs a self-check');
       }
       for (const group of lesson.groups) {
-        if (group.kind === 'example') examples++;
+        if (group.kind === 'example') {
+          assert(group.heading?.trim() && group.body?.trim(), id + ' has an empty example');
+          examples++;
+        }
         if (group.kind === 'check') {
-          assert(group.body && group.answer && group.answer !== group.body, id);
+          assert(group.body?.trim() && group.answer?.trim(), id + ' has an empty self-check');
+          assert.notEqual(group.answer.trim(), group.body.trim(), id + ' repeats the self-check as its answer');
           checks++;
         } else assert(!group.answer, id);
       }
@@ -119,4 +117,4 @@ assert.equal(Object.keys(catalog).length, 115);
 assert.deepEqual([sections, mcq, frq, extensions, figures.size], [702, 5745, 2298, 1, 698]);
 console.log({ sections, examples, checks, mcq, frq, extensions, expressions, figures: figures.size });
 assert(solutionDisplays >= 2706, 'Missing worked solution equations');
-console.log({ solutionDisplays, needsExample, needsCheck });
+console.log({ solutionDisplays });

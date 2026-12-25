@@ -35,6 +35,17 @@ Feynman.add('3-21', 'lessons', [
    {
     "body": "<p>Minimal coupling governs magnetic interference, solids, superconductors, and flux-sensitive circuits.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-21T-05-18.webp\" alt=\"Vector Potential Path Phase · S D flux · path-dependent phase; loop difference measures enclosed flux · wavefunction phase and vector potential change with gauge, but their loop combination does not\"></button><figcaption>Link phases accumulate along paths and produce the covariant derivative in the continuum.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A charged particle experiences a scalar potential <span class=\"fl-inline\">\\varphi(t)=V_0</span> that is uniform everywhere in the region of interest, with <span class=\"fl-inline\">\\mathbf A=0</span>. Both fields vanish. Why does the wave function still acquire a time phase, and can it be removed?</p><p>A constant potential adds <span class=\"fl-inline\">qV_0</span> to every energy. Relative to a free solution <span class=\"fl-inline\">\\psi_0</span>, the solution is <span class=\"fl-inline\">\\psi=e^{-iqV_0t/\\hbar}\\psi_0</span>. Choose the gauge function <span class=\"fl-inline\">\\chi=V_0t</span>. Its spatial gradient vanishes, while its time derivative cancels the scalar potential.</p><span class=\"fl-display\">\\varphi'=V_0-\\partial_t\\chi=0,\\qquad\\mathbf A'=0.</span><p>The transformed wave function <span class=\"fl-inline\">e^{iq\\chi/\\hbar}\\psi</span> equals <span class=\"fl-inline\">\\psi_0</span>. The density and current agree in both descriptions. Only the common energy reference changed.</p>",
+    "heading": "Worked example - Removing a uniform scalar potential by a gauge choice",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If two coherent arms experience different potentials during a time interval, can the same spatially uniform gauge function remove the difference? What would an interference experiment test?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>A spatially uniform gauge transformation shifts both potentials equally. A physical difference can contribute a relative phase <span class=\"fl-inline\">-q\\int(\\varphi_1-\\varphi_2)dt/\\hbar</span> in a gauge with vanishing path contributions from <span class=\"fl-inline\">\\mathbf A</span>. In another gauge, include the vector-potential terms too. The complete interference result remains unchanged.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-21', 'lessons', [
    {
     "body": "<p>Continuity connects amplitudes to detector flux, transport, superflow, and conservation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-21T-06-18.webp\" alt=\"Probability Current · surface probability flow J · the continuity equation says probability lost from a volume crosses its boundary as current\"></button><figcaption>Density change balances divergence of the gauge-invariant probability current.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An ideal one-dimensional packet passes through a region <span class=\"fl-inline\">a&lt;x&lt;b</span>. For 0.020 s the current at the left boundary averages <span class=\"fl-inline\">3.0\\,\\mathrm{s^{-1}}</span> toward the right and at the right boundary averages <span class=\"fl-inline\">1.5\\,\\mathrm{s^{-1}}</span> toward the right. Initially the probability inside is 0.10. What is it at the end?</p><p>Integrate the continuity equation over space. The spatial derivative becomes an endpoint difference and the outward normals have opposite signs.</p><span class=\"fl-display\">\\frac{d}{dt}\\int_a^b \\rho\\,dx=j(a,t)-j(b,t).</span><p>The incoming probability is 0.060 and the outgoing probability is 0.030. The new value is <span class=\"fl-inline\">0.10+0.060-0.030=0.13</span>. A current density need not itself be a probability. Its time integral across the boundary measures signed probability transfer.</p>",
+    "heading": "Worked example - Accounting for probability in a detector region",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A reflected wave makes the average current at <span class=\"fl-inline\">a</span> negative during the next interval, while the current at <span class=\"fl-inline\">b</span> is positive. Can the probability inside still increase if there are no sources?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>No. A negative current at the left boundary carries probability out to the left. A positive current at the right boundary carries it out to the right. Both contributions decrease the integrated probability, consistent with the two outward normals.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-21', 'lessons', [
    {
     "body": "<p>The distinction controls magnetic forces, cyclotron motion, supercurrent, and gauge-invariant phase gradients.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-21T-07-23.webp\" alt=\"Canonical Mechanical Momentum · canonical p · phase gradient · minus q A · gauge correction · mechanical m v · physical motion · in a magnetic field canonical momentum and mass times velocity are different quantities\"></button><figcaption>Canonical phase momentum and mechanical velocity momentum separate in a vector potential.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A uniform field points along <span class=\"fl-inline\">z</span>. Choose <span class=\"fl-inline\">\\mathbf A=(0,Bx,0)</span> and write the mechanical momentum as <span class=\"fl-inline\">\\boldsymbol\\pi=\\mathbf p-q\\mathbf A</span>. Can <span class=\"fl-inline\">\\pi_x</span> and <span class=\"fl-inline\">\\pi_y</span> both be sharply specified?</p><p>In this gauge <span class=\"fl-inline\">\\pi_x=p_x</span> and <span class=\"fl-inline\">\\pi_y=p_y-qBx</span>. The two canonical momenta commute, while <span class=\"fl-inline\">[p_x,x]=-i\\hbar</span>. Therefore</p><span class=\"fl-display\">[\\pi_x,\\pi_y]=[p_x,p_y]-qB[p_x,x]=i\\hbar qB.</span><p>For nonzero <span class=\"fl-inline\">qB</span> the uncertainty relation gives <span class=\"fl-inline\">\\Delta\\pi_x\\,\\Delta\\pi_y\\ge\\hbar|qB|/2</span>. The magnetic field enters even though the chosen vector potential has only one nonzero component. It is the mechanical momentum that sets the velocity.</p>",
+    "heading": "Worked example - Why two mechanical momentum components need not commute",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Change to <span class=\"fl-inline\">\\mathbf A=(-By,0,0)</span>. Which canonical commutator now contributes? Does the resulting bound change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Now <span class=\"fl-inline\">\\pi_x=p_x+qBy</span> and <span class=\"fl-inline\">\\pi_y=p_y</span>. The term <span class=\"fl-inline\">qB[y,p_y]=i\\hbar qB</span> supplies exactly the same commutator. The uncertainty bound is independent of which of these gauges represents the uniform field.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-21', 'lessons', [
    {
     "body": "<p>Amplitude and phase explain interference, supercurrent, vortices, and macroscopic quantum behavior.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In a simplified bosonic model, <span class=\"fl-inline\">N</span> identical carriers share a normalized orbital <span class=\"fl-inline\">u(\\mathbf r)</span> in a volume <span class=\"fl-inline\">V</span>. It has constant magnitude <span class=\"fl-inline\">1/\\sqrt V</span>. Construct an amplitude whose squared magnitude is the mean number of carriers per volume. How many are expected in a small region of volume <span class=\"fl-inline\">V/20</span>?</p><p>Set <span class=\"fl-inline\">\\Psi=\\sqrt N\\,u</span>. The orbital of an individual carrier integrates to unit probability, while the collective density integrates to the number in the common state.</p><span class=\"fl-display\">\\int_V|\\Psi|^2\\,d^3r=N,\\qquad\\int_{V/20}|\\Psi|^2\\,d^3r=N/20.</span><p>For <span class=\"fl-inline\">N=10^6</span> the expected count is 50000. A single-carrier detection in the same region has probability <span class=\"fl-inline\">1/20</span>. In superconductivity the pair order parameter plays a related collective role. Its precise normalization depends on the effective theory being used.</p>",
+    "heading": "Worked example - Distinguishing one-particle normalization from condensate density",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Multiply the whole collective amplitude by <span class=\"fl-inline\">e^{i\\alpha}</span> for constant <span class=\"fl-inline\">\\alpha</span>. What happens to the number density and to the current? Where could a phase change become observable?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The absolute square is unchanged and the gradient of a constant phase is zero. With unchanged vector potential the current is also unchanged. A phase shift relative to a second coherent region can affect the current through a weak link between them.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-21', 'lessons', [
    {
     "body": "<p>Pair coherence underlies persistent currents, energy gaps, critical fields, magnetic screening, flux quantization, and Josephson devices.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A uniform superconducting wire has length <span class=\"fl-inline\">\\ell</span>, cross section <span class=\"fl-inline\">S</span>, pair number density <span class=\"fl-inline\">\\rho_s</span>, pair mass <span class=\"fl-inline\">m</span> and signed charge <span class=\"fl-inline\">q</span>. Assume the current density is uniform across the section. How much kinetic energy is stored when a steady current <span class=\"fl-inline\">I</span> flows?</p><p>There are <span class=\"fl-inline\">\\rho_s S\\ell</span> participating pairs and their velocity is <span class=\"fl-inline\">v=I/(q\\rho_s S)</span>. Insert this into the total kinetic energy.</p><span class=\"fl-display\">K=\\tfrac12 m\\rho_s S\\ell\\,v^2=\\tfrac12\\frac{m\\ell}{q^2\\rho_s S}I^2.</span><p>Comparing with <span class=\"fl-inline\">LI^2/2</span> identifies the kinetic inductance <span class=\"fl-inline\">L_k=m\\ell/(q^2\\rho_s S)</span>. The squared charge makes it positive for either sign of carrier. This energy is stored in motion in addition to any energy in the magnetic field around the wire.</p>",
+    "heading": "Worked example - The inductance stored in moving pairs",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the participating pair density halves while the total current is kept fixed, how do the drift speed and kinetic inductance change? Assume the current remains below the critical value.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The same current must be carried by half as many pairs per volume, so the speed doubles. The energy per pair quadruples while the number halves. Total kinetic energy and kinetic inductance therefore both double.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-21', 'lessons', [
    {
     "body": "<p>Magnetic levitation, shielding, penetration-depth measurements, critical-field studies, and superconducting resonators rely on Meissner screening.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-21T-11-15.webp\" alt=\"Meissner Penetration · field decays exponentially inside · surface supercurrents expel magnetic field over the London penetration depth\"></button><figcaption>Surface current produces exponential magnetic-field penetration over the London length.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A superconducting slab extends from <span class=\"fl-inline\">x=-a</span> to <span class=\"fl-inline\">x=+a</span>. A weak magnetic field <span class=\"fl-inline\">B_s</span> parallel to its faces is imposed at both surfaces. Within the London model, how much field remains at the center?</p><p>The equation <span class=\"fl-inline\">B''=B/\\lambda_L^2</span> has both growing and decaying exponential solutions on this finite interval. Reflection symmetry requires the even combination, so use a hyperbolic cosine and match either face.</p><span class=\"fl-display\">B(x)=B_s\\frac{\\cosh(x/\\lambda_L)}{\\cosh(a/\\lambda_L)}.</span><p>At <span class=\"fl-inline\">a=2\\lambda_L</span> the center field is <span class=\"fl-inline\">B_s/\\cosh2\\simeq0.266B_s</span>. A single half-space exponential would miss the contribution from the opposite surface. Screening becomes very effective deep inside a thick sample.</p>",
+    "heading": "Worked example - Screening in a film with two exposed faces",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Make the total thickness just <span class=\"fl-inline\">0.20\\lambda_L</span>. What fraction of the surface field reaches the middle? Does a large central field imply the sample has lost superconductivity?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Here <span class=\"fl-inline\">a/\\lambda_L=0.10</span>, giving <span class=\"fl-inline\">1/\\cosh(0.10)\\simeq0.995</span>. A film thin compared with the penetration depth can admit nearly the full parallel field even while remaining superconducting. The geometry leaves no point deep within a screened bulk.</p>"
    }
   ]
  },
@@ -269,6 +335,17 @@ Feynman.add('3-21', 'lessons', [
    {
     "body": "<p>Flux quanta stabilize persistent-current states and set the calibration of SQUIDs, vortices, and superconducting circuits.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-21T-12-19.webp\" alt=\"Flux Quantization Ring · n flux · phase winds by 2 pi n · single-valued pair phase quantizes trapped flux in units h divided by 2e\"></button><figcaption>Single-valued phase around a multiply connected ring quantizes fluxoid and limiting flux.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A thin superconducting ring has geometric inductance <span class=\"fl-inline\">L_g</span> and kinetic inductance <span class=\"fl-inline\">L_k</span>. Choose the positive winding label <span class=\"fl-inline\">n</span> so that <span class=\"fl-inline\">\\Phi_{\\rm ext}+(L_g+L_k)I=n\\Phi_0</span>. The magnetic flux through the hole is <span class=\"fl-inline\">\\Phi_{\\rm ext}+L_g I</span>. For <span class=\"fl-inline\">n=1</span>, zero external flux and <span class=\"fl-inline\">L_k=L_g</span>, find the actual flux.</p><p>Solve the winding condition for the persistent current and insert it in the magnetic contribution.</p><span class=\"fl-display\">I=\\frac{\\Phi_0}{2L_g},\\qquad\\Phi=L_gI=\\frac{\\Phi_0}{2}.</span><p>The remaining half of the quantized fluxoid comes from <span class=\"fl-inline\">L_kI</span>, the circulation of the moving pairs expressed in flux units. In a thick ring with negligible kinetic contribution the magnetic flux alone approaches an integer multiple of <span class=\"fl-inline\">\\Phi_0</span>.</p>",
+    "heading": "Worked example - Sharing a flux quantum between field and current",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Keep <span class=\"fl-inline\">n=1</span> and <span class=\"fl-inline\">L_k=L_g</span>, but apply an external flux of <span class=\"fl-inline\">\\Phi_0/2</span> while the ring remains in the same winding state. What are the current and total magnetic flux?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The external field supplies half of the required fluxoid. The current becomes <span class=\"fl-inline\">\\Phi_0/(4L_g)</span>, producing an additional <span class=\"fl-inline\">\\Phi_0/4</span> of magnetic flux. The total flux is <span class=\"fl-inline\">3\\Phi_0/4</span>. Adding <span class=\"fl-inline\">L_kI=\\Phi_0/4</span> recovers the quantized fluxoid.</p>"
    }
   ]
  },
@@ -308,6 +385,21 @@ Feynman.add('3-21', 'lessons', [
    {
     "body": "<p>Hydrodynamic equations describe supercurrents, plasma and sound modes, vortices, phase slips, and electromagnetic acceleration.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Write the amplitude as <span class=\"fl-inline\">\\sqrt\\rho\\,e^{i\\theta}</span> in a region where the density is positive and the phase is smooth. The real part of the minimally coupled wave equation gives</p><span class=\"fl-display\">\\hbar\\,\\partial_t\\theta=-\\frac{m v^2}{2}-q\\varphi-Q.</span><p>Take its gradient and differentiate <span class=\"fl-inline\">m\\mathbf v=\\hbar\\nabla\\theta-q\\mathbf A</span> in time. The potential derivatives combine into <span class=\"fl-inline\">q\\mathbf E</span>. The curl of the velocity is <span class=\"fl-inline\">-q\\mathbf B/m</span>, since the curl of a smooth phase gradient is zero. Use</p><span class=\"fl-display\">\\nabla(v^2/2)=(\\mathbf v\\cdot\\nabla)\\mathbf v+\\mathbf v\\times(\\nabla\\times\\mathbf v).</span><p>Moving the first term to the left gives the acceleration of a moving fluid element. The second gives the magnetic force. Density-dependent interaction energy would contribute a further gradient in a more complete condensate model.</p>",
+    "heading": "Getting the material derivative from the phase"
+   },
+   {
+    "body": "<p>Consider a one-dimensional density <span class=\"fl-inline\">\\rho=\\rho_0e^{-x^2/a^2}</span> at an instant when the velocity and electromagnetic fields vanish. Ignore other interactions in the model. What acceleration follows from the quantum potential?</p><p>The square root has the exponential factor <span class=\"fl-inline\">e^{-x^2/(2a^2)}</span>. Differentiating it twice and dividing by itself gives <span class=\"fl-inline\">x^2/a^4-1/a^2</span>. Hence</p><span class=\"fl-display\">Q=\\frac{\\hbar^2}{2m}\\left(\\frac1{a^2}-\\frac{x^2}{a^4}\\right),\\qquad -\\partial_x Q=\\frac{\\hbar^2 x}{ma^4}.</span><p>The acceleration is <span class=\"fl-inline\">\\hbar^2 x/(m^2a^4)</span>. It points outward on either side of the density maximum, consistent with the initial spreading of a free Gaussian packet.</p>",
+    "heading": "Worked example - A force from a nonuniform amplitude",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Double <span class=\"fl-inline\">a</span> and compare the acceleration at a point one width from the center in each case. Why does the factor differ from the comparison at a fixed coordinate?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>At <span class=\"fl-inline\">x=a</span> the acceleration is proportional to <span class=\"fl-inline\">1/a^3</span>, so it falls by a factor of eight. At a fixed nonzero <span class=\"fl-inline\">x</span> it scales as <span class=\"fl-inline\">1/a^4</span> and falls by a factor of sixteen. The first comparison moves the observation point too.</p>"
    }
   ]
  },
@@ -347,6 +439,17 @@ Feynman.add('3-21', 'lessons', [
    {
     "body": "<p>Josephson standards, SQUID magnetometers, qubits, microwave detectors, and precision phase metrology exploit these relations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-21T-15-24.webp\" alt=\"Josephson Interference · superconductor 1 superconductor 2 · two weak-link paths · phase difference drives Josephson current; two junction paths interfere periodically with flux\"></button><figcaption>Junction phase drives current, voltage drives phase, and two paths create flux interference.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two Josephson junctions in parallel have critical currents of 6 and 4 microamperes. Neglect the loop's self-inductance. An applied flux fixes the phase difference between their two junction phases to <span class=\"fl-inline\">\\phi=2\\pi\\Phi/\\Phi_0</span>. What is the largest possible total supercurrent at each flux?</p><p>Write the sum as <span class=\"fl-inline\">I_1\\sin\\delta+I_2\\sin(\\delta+\\phi)</span>. Expand the second sine and collect coefficients of <span class=\"fl-inline\">\\sin\\delta</span> and <span class=\"fl-inline\">\\cos\\delta</span>. The maximum over the common phase is the length of that coefficient pair.</p><span class=\"fl-display\">I_{\\max}=\\sqrt{I_1^2+I_2^2+2I_1I_2\\cos\\phi}.</span><p>At zero flux both currents can add to 10 microamperes. At half a flux quantum they oppose, leaving a maximum of 2 microamperes. The nonzero minimum directly reveals unequal junction strengths within the model.</p>",
+    "heading": "Worked example - Incomplete cancellation in a two-junction loop",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At one quarter of a flux quantum, is the maximum halfway between those two extreme currents? What is the period in applied flux?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>At <span class=\"fl-inline\">\\phi=\\pi/2</span> the cosine vanishes. The maximum is <span class=\"fl-inline\">\\sqrt{6^2+4^2}=\\sqrt{52}\\simeq7.21</span> microamperes, above the midpoint of 6. Increasing the flux by <span class=\"fl-inline\">\\Phi_0</span> adds a full <span class=\"fl-inline\">2\\pi</span> to the relative phase and restores the same maximum.</p>"
    }
   ]
  },
