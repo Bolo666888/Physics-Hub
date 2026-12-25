@@ -35,6 +35,17 @@ Feynman.add('3-06', 'lessons', [
    {
     "body": "<p>Change-of-basis amplitudes connect sequential Stern-Gerlach analyzers, polarization qubits, quantum gates, tomography, and any two-level measurement.</p><p><b>Transfer task.</b> Starting from Transforming amplitudes, change one apparatus setting or one model parameter in this application: Change-of-basis amplitudes connect sequential Stern-Gerlach analyzers, polarization qubits, quantum gates, tomography, and any two-level measurement. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-05-21.webp\" alt=\"Spinor Amplitude Transform · old amplitudes · a+, a- · unitary matrix · half-angle entries · new amplitudes · b+, b- · a unitary spinor transformation preserves total probability\"></button><figcaption>Overlap amplitudes transform one normalized spinor between two complete orthonormal bases.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A proposed transformation has real first row <span class=\"fl-inline\">(\\sqrt3/2,1/2)</span> and second row <span class=\"fl-inline\">(1/2,\\sqrt3/2)</span>. Each column gives probabilities summing to one for its own input. Can these be the amplitudes of a lossless change of spin basis?</p><p>Different orthogonal inputs must stay orthogonal. The proposed columns have inner product <span class=\"fl-inline\">\\sqrt3/2</span>, so they fail this test. Consider their equal superposition. The total output probability would become</p><span class=\"fl-display\">2\\left|\\frac{\\sqrt3+1}{2\\sqrt2}\\right|^2=1+\\frac{\\sqrt3}{2}.</span><p>It exceeds one. Replacing the lower left entry by <span class=\"fl-inline\">-1/2</span> makes the columns orthogonal and preserves every entry's magnitude. Predictions for superpositions now obey probability conservation.</p>",
+    "heading": "Worked example - Repairing an analyzer table from probability conservation",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Keeping the first row fixed, can the entire corrected second row be multiplied by <span class=\"fl-inline\">i</span> without spoiling unitarity? How must a later basis conversion handle the change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Yes. A common phase on one row preserves its norm and its zero inner product with the other row. It corresponds to choosing a phase convention for that output basis vector. Later overlap tables must use the matching inverse phase for that intermediate component.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-06', 'lessons', [
    {
     "body": "<p>Composition laws let a complicated analyzer orientation be built from rotations about convenient axes and underlie single-qubit gate synthesis.</p><p><b>Transfer task.</b> Starting from Transforming to a rotated coordinate system, change one apparatus setting or one model parameter in this application: Composition laws let a complicated analyzer orientation be built from rotations about convenient axes and underlie single-qubit gate synthesis. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-07-17.webp\" alt=\"Rotated Axes · laboratory rotated · coordinate rotation mixes up and down amplitudes through half angles\"></button><figcaption>Sequential rotated analyzers compose through an open intermediate basis in a fixed matrix order.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A spin-up beam faces a final filter whose positive axis points opposite to the initial axis. Insert positive-channel selectors that turn the axis through a total of <span class=\"fl-inline\">\\pi</span> in <span class=\"fl-inline\">N</span> equal steps, counting the final filter as the last step. What fraction survives?</p><p>For a spin-half state, each successive positive overlap has magnitude <span class=\"fl-inline\">\\cos[\\pi/(2N)]</span>. Selection prepares the input state for the next step. Multiply the conditional probabilities.</p><span class=\"fl-display\">P_N=\\left[\\cos^2\\!\\left(\\frac{\\pi}{2N}\\right)\\right]^N.</span><p>With one step no atoms pass. With two steps the fraction is <span class=\"fl-inline\">1/4</span>, and with four it is about 0.531. For many steps <span class=\"fl-inline\">\\ln P_N\\simeq-\\pi^2/(4N)</span>, so the ideal survival probability approaches one as the increments shrink.</p>",
+    "heading": "Worked example - Taking many small steps between crossed spin filters",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What happens if each intermediate stage simply re-expresses the unchanged state in new coordinates and keeps all channels coherent with no physical rotation?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The successive basis transformations multiply to the direct transformation from the initial to the final basis. The final positive state is orthogonal to the original one. Its probability stays zero. The increasing survival above depends on actually selecting a channel at each step.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-06', 'lessons', [
    {
     "body": "<p>Half-angle phase shifts appear in neutron interferometry, spin echo, qubit phase gates, geometric phases, and the topology of rotations.</p><p><b>Transfer task.</b> Starting from Rotations about the z-axis, change one apparatus setting or one model parameter in this application: Half-angle phase shifts appear in neutron interferometry, spin echo, qubit phase gates, geometric phases, and the topology of rotations. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-09-15.webp\" alt=\"Z Rotation Phase · up phase · down phase · a z rotation gives opposite phases to the two z-basis amplitudes\"></button><figcaption>A z-axis frame rotation gives opposite half-angle phases and the two-pi spinor sign.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Start with a state pointing along the laboratory <span class=\"fl-inline\">+x</span> direction, represented by <span class=\"fl-inline\">(1,1)/\\sqrt2</span> in the <span class=\"fl-inline\">z</span> basis. Turn the reference axes about <span class=\"fl-inline\">z</span> by <span class=\"fl-inline\">\\phi</span> while leaving the state fixed. What probability belongs to the new <span class=\"fl-inline\">+x'</span> direction?</p><p>With the passive convention of this section the new components are <span class=\"fl-inline\">(e^{i\\phi/2},e^{-i\\phi/2})/\\sqrt2</span>. In these coordinates a positive <span class=\"fl-inline\">x'</span> projection adds the components with equal weight.</p><span class=\"fl-display\">\\mathcal A_{+x'}=\\frac{e^{i\\phi/2}+e^{-i\\phi/2}}2=\\cos(\\phi/2).</span><p>At <span class=\"fl-inline\">\\phi=120^\\circ</span> the probability is <span class=\"fl-inline\">1/4</span>. The two <span class=\"fl-inline\">z</span> populations remain exactly equal. The transverse analyzer is sensitive to the relative phase between them.</p>",
+    "heading": "Worked example - Reading a passive turn with a transverse analyzer",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For <span class=\"fl-inline\">\\phi=90^\\circ</span> what does a positive <span class=\"fl-inline\">y'</span> analyzer record? Check by identifying where the new <span class=\"fl-inline\">y'</span> axis points in the laboratory.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>A positive quarter turn of the axes sends <span class=\"fl-inline\">y'</span> toward laboratory <span class=\"fl-inline\">-x</span>. The spin points along <span class=\"fl-inline\">+x</span>, so the positive <span class=\"fl-inline\">y'</span> probability is zero. In components the transformed state is proportional to <span class=\"fl-inline\">(1,-i)</span>, the negative <span class=\"fl-inline\">y'</span> eigenstate.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-06', 'lessons', [
    {
     "body": "<p>These rotations implement real-valued qubit gates, convert <i>z</i>-basis preparations into transverse superpositions, and calibrate Stern-Gerlach analyzers.</p><p><b>Transfer task.</b> Starting from Rotations of 180 and 90 about y, change one apparatus setting or one model parameter in this application: These rotations implement real-valued qubit gates, convert <i>z</i>-basis preparations into transverse superpositions, and calibrate Stern-Gerlach analyzers. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-11-16.webp\" alt=\"Y Rotation Half Angles · 0 deg 180 deg 360 deg · physical directions repeat after 360 degrees, while a spinor changes sign\"></button><figcaption>Half-angle sine and cosine amplitudes generate the standard y-axis channel mixing.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A normalized spinor has real components <span class=\"fl-inline\">C_+=3/5</span> and <span class=\"fl-inline\">C_-=4/5</span>. Through what positive angle should the coordinate axes turn about <span class=\"fl-inline\">y</span> to make the negative component vanish?</p><p>Use the second row of the passive transformation. Writing <span class=\"fl-inline\">s=\\sin(\\theta/2)</span> and <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> gives</p><span class=\"fl-display\">C'_-=-\\frac35s+\\frac45c=0.</span><p>Hence <span class=\"fl-inline\">\\tan(\\theta/2)=4/3</span> and <span class=\"fl-inline\">\\theta\\simeq106.26^\\circ</span>. In the chosen range <span class=\"fl-inline\">c=3/5</span> and <span class=\"fl-inline\">s=4/5</span>. The first component becomes <span class=\"fl-inline\">9/25+16/25=1</span>. In the new basis the original spin therefore points along the positive quantization axis.</p>",
+    "heading": "Worked example - Rotating a real spinor until one component disappears",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Now let the lower component be <span class=\"fl-inline\">4i/5</span>. Can any real rotation of the axes about <span class=\"fl-inline\">y</span> alone remove it?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The new lower component is <span class=\"fl-inline\">-3s/5+4ic/5</span>. Its real and imaginary parts could both vanish only if <span class=\"fl-inline\">s=c=0</span>, which is impossible. An additional change of azimuth can remove the relative phase before the real mixing step.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-06', 'lessons', [
    {
     "body": "<p>Axis conjugation is a standard technique for qubit control, composite pulses, and converting an available physical rotation into a desired logical gate.</p><p><b>Transfer task.</b> Starting from Rotations about x, change one apparatus setting or one model parameter in this application: Axis conjugation is a standard technique for qubit control, composite pulses, and converting an available physical rotation into a desired logical gate. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-12-14.webp\" alt=\"X Rotation · rotation about x mixes z-basis amplitudes with a relative imaginary phase\"></button><figcaption>Conjugating a z rotation by y quarter-turns creates an x rotation with imaginary mixing phase.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A spin points along <span class=\"fl-inline\">+y</span>, so its <span class=\"fl-inline\">z</span> components are <span class=\"fl-inline\">(1,i)/\\sqrt2</span>. The reference axes turn by a positive angle <span class=\"fl-inline\">\\alpha</span> about <span class=\"fl-inline\">x</span>. Which <span class=\"fl-inline\">z'</span> population grows at small positive angles?</p><p>The passive <span class=\"fl-inline\">x</span> transformation has diagonal elements <span class=\"fl-inline\">c=\\cos(\\alpha/2)</span> and off-diagonal elements <span class=\"fl-inline\">is=i\\sin(\\alpha/2)</span>. Multiplying the column gives</p><span class=\"fl-display\">C'_+=\\frac{c-s}{\\sqrt2},\\qquad C'_-=\\frac{i(c+s)}{\\sqrt2}.</span><p>The positive probability is <span class=\"fl-inline\">(1-\\sin\\alpha)/2</span>. The negative one grows, reaching one at <span class=\"fl-inline\">\\alpha=\\pi/2</span>. This agrees with geometry because the new positive <span class=\"fl-inline\">z'</span> direction then points along the old negative <span class=\"fl-inline\">y</span> axis.</p>",
+    "heading": "Worked example - Finding the sign of a quarter turn from a known input",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Physically rotate the spin by the same positive quarter turn about <span class=\"fl-inline\">x</span> while keeping the apparatus fixed. What changes in the calculation and result?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The active rotation uses the inverse matrix, with <span class=\"fl-inline\">-is</span> off the diagonal. The physical <span class=\"fl-inline\">+y</span> direction turns into <span class=\"fl-inline\">+z</span>. The positive detector now fires with certainty, the reverse of the passive prediction for <span class=\"fl-inline\">z'</span>.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-06', 'lessons', [
    {
     "body": "<p>Arbitrary spin rotations unify Stern-Gerlach prediction, magnetic resonance, qubit gates, state tomography, and geometric control.</p><p><b>Transfer task.</b> Starting from Arbitrary rotations, change one apparatus setting or one model parameter in this application: Arbitrary spin rotations unify Stern-Gerlach prediction, magnetic resonance, qubit gates, state tomography, and geometric control. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-14-16.webp\" alt=\"Bloch Sphere Rotation · state · every pure spin-one-half state is a point on the Bloch sphere\"></button><figcaption>An SU(2) spinor rotation maps two-to-one onto an ordinary Bloch-sphere rotation.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Actively rotate <span class=\"fl-inline\">|+z\\rangle</span> by <span class=\"fl-inline\">\\pi</span> about the unit direction <span class=\"fl-inline\">(\\hat{\\mathbf x}+\\hat{\\mathbf z})/\\sqrt2</span>. What state appears at the output, and which analyzer could confirm the direction in a single ideal setting?</p><p>For a half-turn the scalar cosine term vanishes. The operator is <span class=\"fl-inline\">-i(\\sigma_x+\\sigma_z)/\\sqrt2</span>. Acting on the initial state, <span class=\"fl-inline\">\\sigma_x</span> flips it and <span class=\"fl-inline\">\\sigma_z</span> leaves it unchanged.</p><span class=\"fl-display\">U|+z\\rangle=-\\frac{i}{\\sqrt2}\\left(|-z\\rangle+|+z\\rangle\\right).</span><p>Up to a common phase this is <span class=\"fl-inline\">|+x\\rangle</span>. A positive <span class=\"fl-inline\">x</span> filter transmits the whole beam. A <span class=\"fl-inline\">z</span> measurement would give equal probabilities and would miss the coherence between the two components.</p>",
+    "heading": "Worked example - A half-turn about a diagonal axis",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Apply the identical half-turn a second time. What does a spin analyzer see, and how could a coherent reference path reveal more?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The two turns give <span class=\"fl-inline\">U^2=-I</span>, so spin analysis alone recovers a positive <span class=\"fl-inline\">z</span> result with certainty. If only one interferometer arm underwent both rotations, its minus sign would be relative to the other arm and could shift the interference pattern by half a period.</p>"
    }
   ]
  },
