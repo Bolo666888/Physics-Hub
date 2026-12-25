@@ -286,22 +286,22 @@ Feynman.add('2-37', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A suspended specimen's magnetic moment reverses from <i>+μ<sub>tot</sub></i> to <i>-μ<sub>tot</sub></i> with gyromagnetic ratio <i>γ</i>. Find the electronic angular-momentum change.</p><p><b>Plan.</b> Use <i>μ=γ J</i> with signed quantities.</p><p><b>Solution.</b> <i>Δ J=(-μ<sub>tot</sub>-μ<sub>tot</sub>)/γ=-2μ<sub>tot</sub>/γ</i>. The body receives the opposite change.</p><p><b>Interpretation.</b> Magnetization reversal must conserve total angular momentum.</p><p><b>Verification.</b> The answer reverses sign if the reversal direction is reversed.</p><p><b>Extension.</b> Orbital contributions change the measured effective gyromagnetic ratio.</p>",
+    "body": "<p><b>Problem.</b> A suspended specimen’s magnetic moment reverses from <span class=\"fl-inline\">+\\mu_{\\rm tot}</span> to <span class=\"fl-inline\">-\\mu_{\\rm tot}</span>. With signed gyromagnetic ratio <span class=\"fl-inline\">\\gamma</span>, find the electronic and mechanical angular-momentum changes.</p><p><b>Solution.</b> Keep a fixed positive axis. Since <span class=\"fl-inline\">\\mu=\\gamma J</span>, the electronic change is</p><span class=\"fl-display\">\\Delta J_{\\rm el}=\\frac{-\\mu_{\\rm tot}-\\mu_{\\rm tot}}{\\gamma}=-\\frac{2\\mu_{\\rm tot}}{\\gamma}.</span><p>With negligible external angular impulse, the body gains <span class=\"fl-inline\">\\Delta J_{\\rm body}=2\\mu_{\\rm tot}/\\gamma</span>. For negative <span class=\"fl-inline\">\\gamma</span> the electronic change is positive and the body’s change is negative.</p><p><b>Check.</b> Reversing the process reverses both signs. If orbital and spin moments both contribute, the measured ratio depends on how much angular momentum each exchanges.</p>",
     "heading": "Worked Example 5 - Angular momentum transfer",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Why does splitting a uniformly magnetized block into two domains not continue without limit?</p><p><b>Plan.</b> Compare stray-field reduction with growing wall area and wall energy.</p><p><b>Solution.</b> Smaller domains can reduce magnetostatic energy, but each additional wall costs exchange and anisotropy energy. A finite optimum follows from their competition plus elastic and geometric terms.</p><p><b>Interpretation.</b> Domain scale is an energy compromise.</p><p><b>Verification.</b> If wall energy were zero, the continuum model would favor unrealistically fine domains.</p><p><b>Extension.</b> At nanometer dimensions a particle may become single-domain.</p>",
+    "body": "<p><b>Problem.</b> Why does subdividing a magnet into domains stop at a finite size? Estimate the preferred width in a simple stripe model.</p><p><b>Solution.</b> Smaller domains can reduce stray-field energy, while additional walls cost exchange and anisotropy energy. Illustrate the competition by an energy per exposed area <span class=\"fl-inline\">u(w)=Aw+C/w</span>, with <span class=\"fl-inline\">A,C&gt;0</span> and stripe width <span class=\"fl-inline\">w</span>.</p><span class=\"fl-display\">\\frac{du}{dw}=A-\\frac{C}{w^2}=0,\\qquad w_*=\\sqrt{C/A}.</span><p>Positive curvature <span class=\"fl-inline\">2C/w_*^3</span> confirms a minimum. Reducing wall cost <span class=\"fl-inline\">C</span> decreases the preferred width.</p><p><b>Check.</b> The model favors arbitrarily fine subdivision if walls cost nothing. In a small particle the cost of even one wall can exceed the stray-field saving, favoring a single domain. The actual geometry sets the relevant energy terms.</p>",
     "heading": "Worked Example 6 - Domain energy competition",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Domains initially lie along cubic <i>[100]</i>-type easy axes. What fraction of <i>M<sub>s</sub></i> projects on a <i>[110]</i> field before rotation?</p><p><b>Plan.</b> Take the cosine of the 45-degree angle.</p><p><b>Solution.</b> The projection is <i>M<sub>s</sub>cos45<sup>°</sup>=M<sub>s</sub>/√(2)</i>.</p><p><b>Interpretation.</b> The extrapolated intercept distinguishes domain growth from later rotation.</p><p><b>Verification.</b> For a <i>[111]</i> field the comparable easy-axis projection is <i>M<sub>s</sub>/√(3)</i>.</p><p><b>Extension.</b> Anisotropy constants determine the field needed for rotation.</p>",
+    "body": "<p><b>Problem.</b> A cubic magnet has easy axes of type <span class=\"fl-inline\">[100]</span>. After favorable domains have grown, but before their moments rotate, what fraction of <span class=\"fl-inline\">M_s</span> projects onto a field along <span class=\"fl-inline\">[110]</span>?</p><p><b>Solution.</b> Normalize <span class=\"fl-inline\">[110]</span> to <span class=\"fl-inline\">\\hat{\\mathbf h}=(1,1,0)/\\sqrt2</span>. The two most favorable easy directions are <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">+y</span>. If their fractions are <span class=\"fl-inline\">f</span> and <span class=\"fl-inline\">1-f</span>,</p><span class=\"fl-display\">\\frac{M_\\parallel}{M_s}=[f\\hat{\\mathbf x}+(1-f)\\hat{\\mathbf y}]\\cdot\\hat{\\mathbf h}=\\frac1{\\sqrt2}.</span><p>This value assumes that only these favored domains remain. Initially equal populations of all six signed axes would project to zero.</p><p><b>Check.</b> For a <span class=\"fl-inline\">[111]</span> field all three favorable axes project by <span class=\"fl-inline\">1/\\sqrt3</span>. Further increase toward saturation requires rotation away from the easy axes against the anisotropy energy.</p>",
     "heading": "Worked Example 7 - Projection along a hard direction",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A core encloses <i>120 J/m<sup>3</sup></i> per cycle, has volume <i>5.0×10<sup>−5</sup> m<sup>3</sup></i>, and runs at <i>400 Hz</i>. Find hysteresis power.</p><p><b>Plan.</b> Multiply loop energy density by volume and frequency.</p><p><b>Solution.</b> <i>P=(120)(5.0×10<sup>−5</sup>)(400)=2.4 W</i>.</p><p><b>Interpretation.</b> Domain irreversibility becomes heat.</p><p><b>Verification.</b> Joules per cycle times cycles per second gives watts.</p><p><b>Extension.</b> Eddy-current and dynamic excess loss must be added.</p>",
+    "body": "<p><b>Problem.</b> A core dissipates <span class=\"fl-inline\">120\\,\\mathrm{J/m^3}</span> per quasistatic cycle, has volume <span class=\"fl-inline\">5.0\\times10^{-5}\\,\\mathrm{m^3}</span> and runs at <span class=\"fl-inline\">400\\,\\mathrm{Hz}</span>. Estimate hysteresis power.</p><p><b>Solution.</b> Multiply the measured loop area by the volume to obtain the irreversible energy per traversal. Then multiply by the number of traversals per second.</p><span class=\"fl-display\">W_h=120(5.0\\times10^{-5})\\,\\mathrm J=6.0\\,\\mathrm{mJ},\\qquad P_h=fW_h=2.4\\,\\mathrm W.</span><p><b>Check.</b> One second contains 400 cycles and releases <span class=\"fl-inline\">2.4\\,\\mathrm J</span> from this contribution. Eddy-current and other rate-dependent losses may add to the estimate based on the quasistatic loop.</p>",
     "heading": "Worked Example 8 - Hysteresis heating",
     "kind": "example"
    },
@@ -347,13 +347,13 @@ Feynman.add('2-37', 'lessons', [
     "body": "<p><b>Question.</b> How can an unmagnetized sample contain spontaneous magnetization?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It can contain domains with strong local order whose vector moments cancel over the specimen.</p>"
+    "answer": "<p><b>Answer.</b> In equal volumes of domains magnetized along <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">-x</span>, the vector average vanishes. Each domain can still have magnitude <span class=\"fl-inline\">M_s</span> below the ordering temperature.</p>"
    },
    {
     "body": "<p><b>Question.</b> What are the two broad stages of magnetizing a multidomain crystal?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Favorable domains first grow by wall motion; at higher fields magnetization rotates toward the applied direction.</p>"
+    "answer": "<p><b>Answer.</b> First, moving walls increase the fraction of domains favorably aligned with the field. Once this route is exhausted, further magnetization requires the moments themselves to rotate away from their easy axes.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why does annealing often improve a soft magnet?</p>",
