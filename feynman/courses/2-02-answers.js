@@ -152,52 +152,52 @@ Feynman.add('2-02', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Positive outward divergence removes energy and lowers temperature when source (s) is absent.</p>"
+  "why": "<p>During a short interval, energy increases by the heat generated inside and decreases by the net energy that leaves. Divide by volume and time to obtain the local rate. Both terms have units of watts per cubic meter.</p><span class=\"fl-display\">\\partial_t u=s-\\nabla\\cdot\\mathbf h</span>"
  },
  "MCQ-32": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The proposal is repaired by starting from <i>c<sub>V</sub>∂<sub>t</sub>T=-</i> ∇ <i>·</i> <b><i>h</i></b> <i>+s.</i> Positive outward divergence removes energy and lowers temperature when source (s) is absent.</p>"
+  "why": "<p>Positive divergence means more energy leaves the volume than enters. In the absence of generation the thermal energy density must drop. Dividing that rate by the positive heat capacity per unit volume gives a negative temperature rate.</p>"
  },
  "MCQ-33": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Local maxima have negative Laplacian and decay; minima rise; total quantity is conserved under no-flux boundaries.</p>"
+  "why": "<p>With constant diffusivity and no sources the equation is <span class=\"fl-inline\">\\partial_t T=D\\nabla^2T</span>. A negative curvature sum gives cooling, while a positive sum gives warming. If no heat crosses the outer boundary, the total thermal energy is conserved as the temperature profile smooths.</p>"
  },
  "MCQ-34": {
   "answer": "D",
   "page": 25,
-  "why": "<p>The proposal is repaired by starting from <i>∂<sub>t</sub>T=D</i> ∇ <i><sup>2</sup>T.</i> Local maxima have negative Laplacian and decay; minima rise; total quantity is conserved under no-flux boundaries.</p>"
+  "why": "<p>A concentration step produces diffusion from higher concentration toward lower concentration even when the bulk fluid is stationary. The characteristic smoothing length is proportional to <span class=\"fl-inline\">\\sqrt{Dt}</span>. Smoothing over twice the distance takes about four times as long.</p>"
  },
  "MCQ-35": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Positive and negative directional curvatures can cancel even while slope is nonzero.</p>"
+  "why": "<p>The <span class=\"fl-inline\">x</span> curvature is <span class=\"fl-inline\">2</span>, the <span class=\"fl-inline\">y</span> curvature is <span class=\"fl-inline\">-2</span>, and the <span class=\"fl-inline\">z</span> curvature is zero. The Laplacian sums these values and vanishes. Meanwhile <span class=\"fl-inline\">\\nabla T=(2x,-2y,0)</span> can be nonzero away from the axis.</p>"
  },
  "MCQ-36": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The proposal is repaired by starting from ∇ <i><sup>2</sup>ψ=∂<sub>x</sub><sup>2</sup>ψ+∂<sub>y</sub><sup>2</sup>ψ+∂<sub>z</sub><sup>2</sup>ψ.</i> Positive and negative directional curvatures can cancel even while slope is nonzero.</p>"
+  "why": "<p>For <span class=\"fl-inline\">\\psi=x</span> the gradient is <span class=\"fl-inline\">(1,0,0)</span> with squared magnitude one. Every second derivative is zero, so <span class=\"fl-inline\">\\nabla^2\\psi=0</span>. This harmonic function has a slope even though its curvature sum vanishes.</p>"
  },
  "MCQ-37": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Locally there is no circulation density, and later the line integral depends only on endpoints on a suitable domain.</p>"
+  "why": "<p>The <span class=\"fl-inline\">z</span> component of the curl of a gradient is</p><span class=\"fl-display\">\\partial_x\\partial_y\\phi-\\partial_y\\partial_x\\phi.</span><p>The two mixed derivatives agree by smoothness. The other two components cancel by the same argument, regardless of the value of the Laplacian.</p>"
  },
  "MCQ-38": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>×</i> ∇ <i>ψ=</i> <b><i>0</i></b> <i>.</i> Locally there is no circulation density, and later the line integral depends only on endpoints on a suitable domain.</p>"
+  "why": "<p>Curl tests tiny loops in the domain. A loop winding around an excluded axis may have no spanning surface entirely in that domain. Nonzero circulation around such a loop rules out a single-valued potential even though the curl is zero everywhere accessible.</p>"
  },
  "MCQ-39": {
   "answer": "B",
   "page": 28,
-  "why": "<p>A field written as a curl is automatically locally source-free.</p>"
+  "why": "<p>In <span class=\"fl-inline\">\\nabla\\cdot(\\nabla\\times\\mathbf A)</span> each mixed second derivative occurs twice with opposite signs. For example, <span class=\"fl-inline\">\\partial_x\\partial_y A_z</span> cancels <span class=\"fl-inline\">-\\partial_y\\partial_x A_z</span>. Smoothness allows the derivative order to be interchanged.</p>"
  },
  "MCQ-40": {
   "answer": "C",
   "page": 29,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>·(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)=0.</i> A field written as a curl is automatically locally source-free.</p>"
+  "why": "<p>The vector potential <span class=\"fl-inline\">\\mathbf A=(0,x,0)</span> has <span class=\"fl-inline\">\\partial_x A_y=1</span>, so <span class=\"fl-inline\">\\nabla\\times\\mathbf A=(0,0,1)</span>. This field has magnitude one but zero divergence. A source-free magnetic field need not vanish.</p>"
  },
  "MCQ-41": {
   "answer": "D",

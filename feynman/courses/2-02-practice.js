@@ -363,112 +363,122 @@ Feynman.add('2-02', 'practice', {
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>Which statement most accurately applies <b>local energy conservation</b> to a tiny heated control volume?</p>",
+   "prompt": "<p>A small fixed volume of a stationary solid has thermal energy density <span class=\"fl-inline\">u</span>, heat-flow density <span class=\"fl-inline\">\\mathbf h</span> and heat generation rate <span class=\"fl-inline\">s</span> per unit volume. Which equation expresses energy conservation?</p>",
    "choices": [
-    "Positive outward flux divergence heats the volume.",
-    "Conservation uses curl of heat flux.",
-    "Storage depends on temperature gradient rather than flux imbalance.",
-    "Storage rate equals minus outward flux divergence, plus any internal source if present."
-   ]
+    "<span class=\"fl-inline\">\\partial_tu=s+\\nabla\\cdot\\mathbf h</span>",
+    "<span class=\"fl-inline\">\\partial_tu=\\nabla\\cdot\\mathbf h-s</span>",
+    "<span class=\"fl-inline\">\\partial_tu=-s-\\nabla\\cdot\\mathbf h</span>",
+    "<span class=\"fl-inline\">\\partial_tu=s-\\nabla\\cdot\\mathbf h</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>A student analyzes a region with inward and outward heat flux and proposes: \"Positive outward flux divergence heats the volume.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student says positive divergence of heat flow warms a region. A fixed cell has no internal heat source and loses more heat than it receives. What happens to its temperature for positive heat capacity?</p>",
    "choices": [
-    "Accept the proposal because Conservation uses curl of heat flux.",
-    "Replace it with Storage depends on temperature gradient rather than flux imbalance.",
-    "No conclusion is possible even after using <i>c<sub>V</sub>∂<sub>t</sub>T=-</i> ∇ <i>·</i> <b><i>h</i></b> <i>+s.</i>",
-    "Use Storage rate equals minus outward flux divergence, plus any internal source if present. Therefore, Positive outward divergence removes energy and lowers temperature when source (s) is absent."
-   ]
+    "It increases because divergence is positive.",
+    "It stays fixed because some heat enters.",
+    "Its trend depends on the absolute temperature only.",
+    "It falls because net outward flow drains energy."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-33",
    "page": 13,
-   "prompt": "<p>Which statement most accurately applies <b>diffusion equation</b> to a nonuniform temperature profile with constant properties?</p>",
+   "prompt": "<p>In an insulated homogeneous rod, <span class=\"fl-inline\">T</span> has a smooth interior peak where <span class=\"fl-inline\">\\partial_x^2T&lt;0</span>. What does diffusion predict for the initial evolution?</p>",
    "choices": [
-    "Diffusion preserves sharp discontinuities indefinitely.",
-    "Its natural timescale is (D/<i>L<sup>2</sup></i>).",
-    "Diffusion evolves a scalar according to its Laplacian, smoothing spatial variations on time (<i>L<sup>2</sup></i>/D).",
-    "A nonzero gradient alone fixes the local time derivative."
-   ]
+    "The peak warms and the total thermal energy rises.",
+    "The peak stays unchanged because <span class=\"fl-inline\">\\partial_xT=0</span>.",
+    "The peak cools and the total thermal energy stays fixed.",
+    "The peak cools because thermal energy leaves through the ends."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>A student analyzes a concentration profile spreading without flow and proposes: \"Diffusion preserves sharp discontinuities indefinitely.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student expects a sharp concentration step to persist indefinitely in still fluid. Under ordinary diffusion with constant <span class=\"fl-inline\">D&gt;0</span>, how does the width of the spreading transition scale with time?</p>",
    "choices": [
-    "Accept the proposal because Its natural timescale is (D/<i>L<sup>2</sup></i>).",
-    "Replace it with A nonzero gradient alone fixes the local time derivative.",
-    "No conclusion is possible even after using <i>∂<sub>t</sub>T=D</i> ∇ <i><sup>2</sup>T.</i>",
-    "Use Diffusion evolves a scalar according to its Laplacian, smoothing spatial variations on time (<i>L<sup>2</sup></i>/D). Therefore, Local maxima have negative Laplacian and decay; minima rise; total quantity is conserved under no-flux boundaries."
-   ]
+    "It remains zero.",
+    "It decreases as <span class=\"fl-inline\">1/t</span>.",
+    "It increases as <span class=\"fl-inline\">t</span>.",
+    "It increases as <span class=\"fl-inline\">\\sqrt{t}</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>Which statement most accurately applies <b>Laplacian</b> to a scalar field with opposing curvatures?</p>",
+   "prompt": "<p>A scalar field is <span class=\"fl-inline\">T=x^2-y^2</span>. What is its Cartesian Laplacian?</p>",
    "choices": [
-    "The Laplacian equals <i>|</i> ∇ <i>ψ|<sup>2</sup></i>.",
-    "The Laplacian is summed same-coordinate curvature, not gradient magnitude and not necessarily positive.",
-    "Zero Laplacian forces a constant scalar.",
-    "Laplacian output is a vector for a scalar input."
-   ]
+    "<span class=\"fl-inline\">4</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">2x-2y</span>",
+    "<span class=\"fl-inline\">4(x^2+y^2)</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>A student analyzes a harmonic potential region and proposes: \"The Laplacian equals <i>|</i> ∇ <i>ψ|<sup>2</sup></i>.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student claims <span class=\"fl-inline\">\\nabla^2\\psi=|\\nabla\\psi|^2</span>. For the harmonic field <span class=\"fl-inline\">\\psi=x</span>, which values result in the order written?</p>",
    "choices": [
-    "Accept the proposal because Zero Laplacian forces a constant scalar.",
-    "Use The Laplacian is summed same-coordinate curvature, not gradient magnitude and not necessarily positive. Therefore, Positive and negative directional curvatures can cancel even while slope is nonzero.",
-    "Replace it with Laplacian output is a vector for a scalar input.",
-    "No conclusion is possible even after using ∇ <i><sup>2</sup>ψ=∂<sub>x</sub><sup>2</sup>ψ+∂<sub>y</sub><sup>2</sup>ψ+∂<sub>z</sub><sup>2</sup>ψ.</i>"
-   ]
+    "<span class=\"fl-inline\">1,1</span>",
+    "<span class=\"fl-inline\">0,1</span>",
+    "<span class=\"fl-inline\">1,0</span>",
+    "<span class=\"fl-inline\">0,0</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-37",
    "page": 14,
-   "prompt": "<p>Which statement most accurately applies <b>curl of a gradient</b> to a smooth single-valued potential field?</p>",
+   "prompt": "<p>A field is <span class=\"fl-inline\">\\mathbf F=\\nabla\\phi</span> for a single-valued scalar with continuous second derivatives. What follows locally?</p>",
    "choices": [
-    "Every curl-free field is globally a gradient even across holes.",
-    "The identity says the gradient itself is zero.",
-    "A smooth gradient field has zero curl because continuous mixed partial derivatives cancel.",
-    "It follows from equal first derivatives rather than mixed derivatives."
-   ]
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf F=0</span> for every <span class=\"fl-inline\">\\phi</span>.",
+    "The magnitude of <span class=\"fl-inline\">\\mathbf F</span> is constant.",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf F=\\mathbf 0</span> at each point.",
+    "<span class=\"fl-inline\">\\mathbf F</span> is perpendicular to every gradient."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-38",
    "page": 14,
-   "prompt": "<p>A student analyzes two paths between the same endpoints and proposes: \"Every curl-free field is globally a gradient even across holes.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student concludes that every smooth curl-free field is globally a gradient, even in a region with holes. Which further check addresses the gap in the argument?</p>",
    "choices": [
-    "Accept the proposal because The identity says the gradient itself is zero.",
-    "Replace it with It follows from equal first derivatives rather than mixed derivatives.",
-    "No conclusion is possible even after using ∇ <i>×</i> ∇ <i>ψ=</i> <b><i>0</i></b> <i>.</i>",
-    "Use A smooth gradient field has zero curl because continuous mixed partial derivatives cancel. Therefore, Locally there is no circulation density, and later the line integral depends only on endpoints on a suitable domain."
-   ]
+    "Verify the field is nonzero near each hole.",
+    "Check that every component has the same units.",
+    "Compute the divergence at one regular point.",
+    "Check closed-loop integrals around the holes as well."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>Which statement most accurately applies <b>divergence of a curl</b> to a smooth vector field?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> with <span class=\"fl-inline\">\\mathbf A</span> twice continuously differentiable, which statement must hold?</p>",
    "choices": [
-    "A curl always has zero magnitude.",
-    "The divergence of any smooth curl is zero because mixed derivative terms cancel pairwise.",
-    "The divergence of a curl equals the Laplacian.",
-    "Singularities can be ignored because identities have no hypotheses."
-   ]
+    "<span class=\"fl-inline\">\\mathbf B</span> is constant.",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>.",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mathbf0</span>.",
+    "<span class=\"fl-inline\">|\\mathbf B|=0</span>."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>A student analyzes magnetic-field structure with no monopole source and proposes: \"A curl always has zero magnitude.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student thinks the absence of magnetic monopoles means the curl of any vector potential has zero magnitude. Which example gives a nonzero curl?</p>",
    "choices": [
-    "Accept the proposal because The divergence of a curl equals the Laplacian.",
-    "Replace it with Singularities can be ignored because identities have no hypotheses.",
-    "Use The divergence of any smooth curl is zero because mixed derivative terms cancel pairwise. Therefore, A field written as a curl is automatically locally source-free.",
-    "No conclusion is possible even after using ∇ <i>·(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)=0.</i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf A=(x,0,0)</span>",
+    "<span class=\"fl-inline\">\\mathbf A=(0,y,0)</span>",
+    "<span class=\"fl-inline\">\\mathbf A=(0,x,0)</span>",
+    "<span class=\"fl-inline\">\\mathbf A=(0,0,1)</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-41",
