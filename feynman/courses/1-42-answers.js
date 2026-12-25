@@ -402,52 +402,102 @@ Feynman.add('1-42', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Spontaneous and stimulated pathways are alternative positive rates and therefore add.</p>"
+  "why": "<p>Both spontaneous and stimulated emission remove atoms from the upper level. Their probabilities per unit time add. For an upper population <span class=\"fl-inline\">N_m</span>,</p><span class=\"fl-display\">R_\\downarrow=N_m(A_{mn}+B_{mn}I).</span><p>Divide by <span class=\"fl-inline\">N_m</span> for the rate per excited atom.</p>",
+  "other": {
+   "A": "<p>This would predict a negative decay rate at sufficiently large intensity, even though resonant illumination stimulates emission.</p>",
+   "C": "<p>The induced rate grows linearly with <span class=\"fl-inline\">I</span>. The spontaneous contribution stays finite in darkness.</p>",
+   "D": "<p>Multiplying coefficients misses the independent spontaneous channel and the dependence on intensity.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "B",
   "page": 27,
-  "why": "<p>The upper level costs positive energy and is Boltzmann suppressed.</p>"
+  "why": "<p>Divide the thermal weights for the two individual states. With an upper energy greater by <span class=\"fl-inline\">\\hbar\\omega&gt;0</span>, the ratio is</p><span class=\"fl-display\">\\frac{N_m}{N_n}=e^{-(E_m-E_n)/(kT)}=e^{-\\hbar\\omega/(kT)}.</span><p>It approaches one from below on heating.</p>",
+  "other": {
+   "A": "<p>Reversing the sign gives the lower-to-upper population ratio.</p>",
+   "C": "<p>Even the small-gap expansion starts with <span class=\"fl-inline\">1-\\hbar\\omega/(kT)</span>, since the excited state is suppressed.</p>",
+   "D": "<p>A ratio above one for this nondegenerate pair would be a population inversion.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Equal induced coefficients produce the exponential-minus-one denominator when the thermal population ratio is inserted.</p>"
+  "why": "<p>Put <span class=\"fl-inline\">x=\\hbar\\omega/(kT)</span>. Inserting <span class=\"fl-inline\">N_n/N_m=e^x</span> in the equilibrium rate balance gives</p><span class=\"fl-display\">I=\\frac{A_{mn}}{B_{nm}e^x-B_{mn}}.</span><p>For the denominator to be proportional to <span class=\"fl-inline\">e^x-1</span> at all temperatures, its two coefficients must have equal magnitudes and both physical <span class=\"fl-inline\">B</span> values are positive.</p>",
+  "other": {
+   "A": "<p>Without absorption the radiation cannot drive upward transitions to balance the downward ones.</p>",
+   "B": "<p>A negative stimulated rate is unphysical here and would give an exponential plus one in the denominator.</p>",
+   "D": "<p>Removing spontaneous decay eliminates the temperature-independent emission term that supplies the numerator.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 28,
-  "why": "<p>The coefficient ratio is an atomic and mode-frequency property fixed by Planck's cubic numerator, not by bath temperature.</p>"
+  "why": "<p>In the nondegenerate case, equating upward and downward rates yields <span class=\"fl-inline\">I=(A_{mn}/B_{mn})/(e^{\\hbar\\omega/(kT)}-1)</span>. Comparing the numerator with the lecture’s Planck intensity gives</p><span class=\"fl-display\">\\frac{A_{mn}}{B_{mn}}=\\frac{\\hbar\\omega^3}{\\pi^2c^2}.</span><p>The temperature affects the populations and intensity, leaving this coefficient ratio fixed for a given transition.</p>",
+  "other": {
+   "B": "<p>This has units of action and depends on the bath temperature.</p>",
+   "C": "<p>The numerator combines a quadratic count of modes and one power of frequency from the quantum energy.</p>",
+   "D": "<p>This dimensionless quantity is the relative thermal weight of two nondegenerate levels.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Solving detailed balance with absorption and spontaneous emission alone gives a different functional dependence; the stimulated term is necessary.</p>"
+  "why": "<p>Remove the stimulated downward term from the equilibrium equation. Absorption must then balance spontaneous emission alone, giving</p><span class=\"fl-display\">I=\\frac{A_{mn}}{B_{nm}}e^{-\\hbar\\omega/(kT)}.</span><p>This reproduces an exponential tail but misses the full Planck denominator at lower frequencies.</p>",
+  "other": {
+   "A": "<p>Spontaneous emission is independent of the incident field and remains in the reduced model.</p>",
+   "B": "<p>The energy gap <span class=\"fl-inline\">\\hbar\\omega</span> is a property of the atomic levels and still selects the resonant frequency.</p>",
+   "D": "<p>The speed of light still enters the electromagnetic mode count. The missing term concerns a transition rate.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 29,
-  "why": "<p>At positive equilibrium, lower states dominate. Pumping and metastable storage are used to reverse the relevant population difference.</p>"
+  "why": "<p>With total populations <span class=\"fl-inline\">N_m,N_n</span> and degeneracies <span class=\"fl-inline\">g_m,g_n</span>, gain requires more occupation per upper substate,</p><span class=\"fl-display\">\\frac{N_m}{g_m}&gt;\\frac{N_n}{g_n}.</span><p>Positive-temperature equilibrium gives the reverse inequality. A pump can build the necessary imbalance, especially if the upper state is long lived.</p>",
+  "other": {
+   "A": "<p>In ordinary positive-temperature equilibrium each upper substate has a smaller Boltzmann weight.</p>",
+   "B": "<p>Two empty levels have equal zero populations and provide no stimulated gain.</p>",
+   "D": "<p>A reversal of propagation direction can result from reflection and implies nothing about the atomic populations.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Slow spontaneous or nonradiative loss provides time for pumping to build inversion before stimulated depletion.</p>"
+  "why": "<p>If pumping supplies atoms to an upper state at rate <span class=\"fl-inline\">P</span> and its lifetime is <span class=\"fl-inline\">\\tau</span>, neglecting stimulated depletion gives</p><span class=\"fl-display\">\\frac{dN_m}{dt}=P-\\frac{N_m}{\\tau}.</span><p>The steady value <span class=\"fl-inline\">P\\tau</span> grows with the lifetime until other losses or depletion matter.</p>",
+  "other": {
+   "B": "<p>A useful upper state still couples to the laser transition. A small spontaneous decay rate allows time for storage.</p>",
+   "C": "<p>Lifetime measures the transition probability per time and is independent of the chosen energy zero.</p>",
+   "D": "<p>Inversion changes the balance between positive absorption and stimulated emission rates. Individual transition probabilities remain nonnegative.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 31,
-  "why": "<p>Both induced rates share the same simplified B coefficient, so their difference is controlled by the population difference.</p>"
+  "why": "<p>For equal degeneracies the two induced coefficients coincide. At weak intensity <span class=\"fl-inline\">I</span> the excess rate of photons added to the incident mode by induced processes is</p><span class=\"fl-display\">BI(N_m-N_n).</span><p>Positive material gain therefore requires <span class=\"fl-inline\">N_m&gt;N_n</span>. An operating cavity must also overcome optical losses.</p>",
+  "other": {
+   "A": "<p>An empty upper level contributes no stimulated emission. The lower population can still absorb.</p>",
+   "B": "<p>A positive thermal temperature puts more atoms in the lower level for this pair.</p>",
+   "C": "<p>Physical intensity and photon energy are positive. The sign of the net stimulated response comes from the population difference.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Equilibrium fixes ratios and functional relationships; one independent coefficient or microscopic theory is still needed to set the time scale.</p>"
+  "why": "<p>In a two-state system at equilibrium <span class=\"fl-inline\">p_1 k_{12}=p_2 k_{21}</span>. Multiplying both rate coefficients by five leaves this equality and the populations unchanged but makes relaxation five times faster. An independent lifetime or coupling sets the time scale.</p>",
+  "other": {
+   "A": "<p>The two populations fix a ratio of rates. A common multiplier remains undetermined.</p>",
+   "B": "<p>Different microscopic couplings can produce the same equilibrium populations with different lifetimes.</p>",
+   "D": "<p>Several paths and catalysts can respect the same equilibrium balance.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 32,
-  "why": "<p>The chapter's bare equality assumes comparable nondegenerate levels. With multiple magnetic or other substates, detailed balance relates statistically weighted coefficients.</p>"
+  "why": "<p>At high temperature each of the accessible substates approaches equal thermal weight. Hence <span class=\"fl-inline\">N_m/N_n\\to g_m/g_n</span>. Matching the leading induced rates in this limit requires</p><span class=\"fl-display\">g_n B_{nm}=g_m B_{mn}.</span><p>Equal degeneracies recover the simpler equality of coefficients.</p>",
+  "other": {
+   "A": "<p>Multiplicity changes state counts. The photon energy still equals the energy difference for the transition.</p>",
+   "B": "<p>An upper level can decay spontaneously even when it has several substates.</p>",
+   "C": "<p>Even at high temperature, equality of weight per substate generally gives unequal total level populations.</p>"
+  }
  },
  "FRQ-01": {
   "page": 33,

@@ -483,46 +483,50 @@ Feynman.add('1-42', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>The total ideal downward rate per upper-state atom is</p>",
+   "prompt": "<p>What is the total radiative downward rate per atom in upper level <span class=\"fl-inline\">m</span> for the transition to lower level <span class=\"fl-inline\">n</span> in a field with resonant intensity <span class=\"fl-inline\">I(\\omega)</span>?</p>",
    "choices": [
-    "<i>A<sub>mn</sub>-B<sub>mn</sub>I(ω)</i> for every intensity.",
-    "<i>A<sub>mn</sub>+B<sub>mn</sub>I(ω)</i>.",
-    "<i>B<sub>nm</sub>/I(ω)</i>.",
-    "<i>A<sub>mn</sub>B<sub>mn</sub></i> with no intensity."
-   ]
+    "<span class=\"fl-inline\">A_{mn}-B_{mn}I(\\omega)</span>",
+    "<span class=\"fl-inline\">A_{mn}+B_{mn}I(\\omega)</span>",
+    "<span class=\"fl-inline\">B_{nm}/I(\\omega)</span>",
+    "<span class=\"fl-inline\">A_{mn}B_{mn}</span> independent of intensity"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>For nondegenerate levels at positive thermal equilibrium, the upper-to-lower population ratio is</p>",
+   "prompt": "<p>For two nondegenerate levels separated by <span class=\"fl-inline\">\\hbar\\omega&gt;0</span> at thermal equilibrium with <span class=\"fl-inline\">T&gt;0</span>, what is the upper-to-lower population ratio?</p>",
    "choices": [
-    "<span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span>.",
-    "<span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>.",
-    "<i>1+</i>ℏ<i>ω/kT</i>.",
-    "greater than one at every temperature."
-   ]
+    "<span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span>",
+    "<span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>",
+    "<span class=\"fl-inline\">1+\\hbar\\omega/(kT)</span>",
+    "Greater than one at every temperature"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Matching Einstein detailed balance to Planck's law in the simplified nondegenerate treatment requires</p>",
+   "prompt": "<p>Matching Einstein’s rate balance to Planck’s law for nondegenerate lower and upper levels <span class=\"fl-inline\">n,m</span> requires which relation?</p>",
    "choices": [
-    "<i>B<sub>nm</sub>=0</i>.",
-    "<i>B<sub>mn</sub>=-B<sub>nm</sub></i>.",
-    "<i>B<sub>nm</sub>=B<sub>mn</sub></i>.",
-    "<i>A<sub>mn</sub>=0</i> at all frequencies."
-   ]
+    "<span class=\"fl-inline\">B_{nm}=0</span>",
+    "<span class=\"fl-inline\">B_{mn}=-B_{nm}</span>",
+    "<span class=\"fl-inline\">B_{nm}=B_{mn}</span>",
+    "<span class=\"fl-inline\">A_{mn}=0</span> at every frequency"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>In the chapter's intensity convention, <i>A<sub>mn</sub>/B<sub>mn</sub></i> scales as</p>",
+   "prompt": "<p>What is <span class=\"fl-inline\">A_{mn}/B_{mn}</span> in the chapter’s angular-frequency intensity convention?</p>",
    "choices": [
-    "ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>2</sup>)</i>.",
-    "<i>kT/ω</i>.",
-    "<i>ω<sup>−3</sup></i> with no constants.",
-    "<span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span> and therefore depends on temperature."
-   ]
+    "<span class=\"fl-inline\">\\hbar\\omega^3/(\\pi^2 c^2)</span>",
+    "<span class=\"fl-inline\">kT/\\omega</span>",
+    "<span class=\"fl-inline\">\\omega^{-3}</span> without other factors",
+    "<span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
@@ -533,18 +537,20 @@ Feynman.add('1-42', 'practice', {
     "The energy-level spacing itself.",
     "The denominator structure needed to reproduce Planck's minus-one term.",
     "The speed of light in vacuum."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>A population inversion is</p>",
+   "prompt": "<p>What is population inversion on a transition with upper and lower levels <span class=\"fl-inline\">m,n</span>?</p>",
    "choices": [
-    "the ordinary positive-temperature Boltzmann distribution.",
-    "a state with no atoms in any level.",
-    "a nonequilibrium condition with sufficiently more effective population in the upper laser level than the lower.",
-    "a reversal of photon momentum without atomic transitions."
-   ]
+    "The usual positive-temperature Boltzmann distribution.",
+    "An absence of atoms in both levels.",
+    "A greater upper than lower population per available substate.",
+    "Reversal of photon momentum without atomic transitions."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
@@ -555,7 +561,8 @@ Feynman.add('1-42', 'practice', {
     "it cannot interact with light under any condition.",
     "it has exactly zero energy.",
     "it makes absorption coefficients negative by definition."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
@@ -566,18 +573,20 @@ Feynman.add('1-42', 'practice', {
     "thermal equilibrium at any positive temperature.",
     "the radiation intensity to have negative energy.",
     "stimulated emission from the upper population to exceed absorption from the lower population."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
    "page": 13,
    "prompt": "<p>Detailed balance can determine which feature of transition rates?</p>",
    "choices": [
-    "Only the color of the cavity walls.",
-    "Every atomic wavefunction without additional theory.",
-    "Relations between opposing coefficients or rate ratios, but not every absolute microscopic rate by itself.",
+    "The absolute relaxation time from equilibrium populations alone.",
+    "Every atomic transition matrix element without additional theory.",
+    "Relations between opposing coefficients or rate ratios.",
     "A unique catalyst for every reaction."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
@@ -588,7 +597,8 @@ Feynman.add('1-42', 'practice', {
     "It removes spontaneous emission from every atom.",
     "It forces the upper and lower populations to be identical at all temperatures.",
     "The thermal population and number of available substates must be weighted consistently."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",
