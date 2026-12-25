@@ -62,7 +62,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-07": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The stages form <i>100+10+1+·s</i>, whose ratio is <i>0.1</i> and sum is <i>100/(1-0.1)</i>. Infinitely many terms do not imply an infinite total.</p>",
+  "why": "<p>Take stages of duration <span class=\"fl-inline\">100,10,1,\\ldots</span> in common time units. Each step lasts a tenth as long as the previous one. After <span class=\"fl-inline\">n</span> steps the elapsed time is <span class=\"fl-inline\">100(1-0.1^n)/(1-0.1)</span>. As <span class=\"fl-inline\">n</span> grows the remaining term tends to zero, giving a finite total of <span class=\"fl-inline\">1000/9</span> time units.</p>",
   "other": {
    "A": "<p>A smallest classical time is neither required nor established by the paradox. A continuous interval can be subdivided indefinitely while retaining finite measure.</p>",
    "B": "<p>The tortoise may maintain constant nonzero speed. Convergence, not forced stopping, explains the catch.</p>",

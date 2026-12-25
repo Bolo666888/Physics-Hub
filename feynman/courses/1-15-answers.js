@@ -252,7 +252,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 9,
-  "why": "<p>When <i>β&lt;&lt;1</i>, <i>γ=1+(1)/(2)β<sup>2</sup>+·s</i> approaches one, so <i>γ m</i><b><i>v</i></b><i>≈ m</i><b><i>v</i></b>.</p><p><b>Diagnostic note.</b> A successful deeper theory reproduces an older theory in its tested domain rather than making unrelated low-speed predictions.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\beta=v/c\\ll1</span> the expansion <span class=\"fl-inline\">\\gamma=1+\\tfrac12\\beta^2+\\cdots</span> gives <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v\\simeq m\\mathbf v</span>. The fractional correction is of order <span class=\"fl-inline\">v^2/c^2</span>.</p><p><b>Diagnostic note.</b> A successful deeper theory reproduces an older theory in its tested domain rather than making unrelated low-speed predictions.</p>",
   "other": {
    "A": "<p>The measured value of <i>c</i> does not change between classical and relativistic approximations.</p>",
    "C": "<p>Invariant mass does not decrease merely because speed is small.</p>",

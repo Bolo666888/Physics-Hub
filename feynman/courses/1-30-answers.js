@@ -352,7 +352,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Expanding <i>√(s<sup>2</sup>+h<sup>2</sup>)</i> gives <i>s+h<sup>2</sup>/(2s)+·s</i>.</p><p><b>Diagnostic note.</b> Quadratic phase distinguishes finite-distance Fresnel diffraction from a linear far-field phase ramp.</p>",
+  "why": "<p>Subtract the on-axis path <span class=\"fl-inline\">s</span> and rationalize the difference. The excess is <span class=\"fl-inline\">h^2/(\\sqrt{s^2+h^2}+s)</span>. For <span class=\"fl-inline\">|h|\\ll s</span> the denominator is approximately <span class=\"fl-inline\">2s</span>, giving the leading correction <span class=\"fl-inline\">h^2/(2s)</span>.</p><p><b>Diagnostic note.</b> Quadratic phase distinguishes finite-distance Fresnel diffraction from a linear far-field phase ramp.</p>",
   "other": {
    "A": "<p>It has area units, not length.</p>",
    "B": "<p>It is dimensionless.</p>",

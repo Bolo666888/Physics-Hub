@@ -174,7 +174,7 @@ Feynman.add('1-25', 'answers', {
   "page": 7,
   "why": "<p>Small radian magnitude makes the neglected cubic and higher terms small compared with the linear term.</p><p>At <i>10°=0.1745 rad</i>, the leading restoring-term error is roughly <i>θ<sup>2</sup>/6</i>, about <i>0.5%</i>.</p>",
   "other": {
-   "A": "<p>The Taylor series <i>sinθ=θ-θ<sup>3</sup>/6+·s</i> uses a dimensionless radian measure; numerical degrees cannot be inserted directly.</p>",
+   "A": "<p>The Taylor series <span class=\"fl-inline\">\\sin\\theta=\\theta-\\theta^3/6+\\cdots</span> uses a dimensionless radian measure; numerical degrees cannot be inserted directly.</p>",
    "B": "<p>Pendulum mass cancels from the ideal equation and does not control the approximation.</p>",
    "D": "<p>Damping changes the equation but is not what justifies replacing sine by its argument.</p>"
   }
