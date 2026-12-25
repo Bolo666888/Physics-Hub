@@ -195,13 +195,14 @@ Feynman.add('1-46', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>If <i>r<sub>+</sub>=80 s<sup>−1</sup></i>, <i>r<sub>-</sub>=50 s<sup>−1</sup></i>, and <i>θ=0.015 rad</i>, then <i>ω</i> is</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">r_+=80\\,\\mathrm{s^{-1}}</span>, <span class=\"fl-inline\">r_-=50\\,\\mathrm{s^{-1}}</span> and <span class=\"fl-inline\">\\theta=0.015\\,\\mathrm{rad}</span> per tooth, what is the mean angular velocity with forward motion counted positive?</p>",
    "choices": [
     "<i>0.45 rad s<sup>−1</sup></i>",
     "<i>1.95 rad s<sup>−1</sup></i>",
     "<i>30 rad s<sup>−1</sup></i>",
     "<i>-0.45 rad s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -212,7 +213,8 @@ Feynman.add('1-46', 'practice', {
     "Every heat transfer vanishes",
     "Entropy is infinite",
     "Mean angular velocity is zero"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -223,18 +225,20 @@ Feynman.add('1-46', 'practice', {
     "backward under the applied load",
     "zero for every nonzero load",
     "unrelated to the load"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>For <i>|Lθ|&lt;&lt; kT</i>, the factor <i>e<sup>−Lθ/(kT)</sup>-1</i> is approximately</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">|L\\theta|\\ll k_BT</span>, what is the leading term in <span class=\"fl-inline\">e^{-L\\theta/(k_BT)}-1</span>?</p>",
    "choices": [
-    "<i>-Lθ/(kT)</i>",
-    "<i>+Lθ/(kT)</i>",
-    "1",
-    "<i>(Lθ/kT)<sup>2</sup></i> only"
-   ]
+    "<span class=\"fl-inline\">-L\\theta/(k_BT)</span>",
+    "<span class=\"fl-inline\">+L\\theta/(k_BT)</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">(L\\theta/(k_BT))^2</span> only"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
@@ -245,7 +249,8 @@ Feynman.add('1-46', 'practice', {
     "Current has no thermal noise",
     "Nonlinear asymmetric response does not by itself create equilibrium dc power",
     "Voltage is a temperature"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-22",
@@ -256,7 +261,8 @@ Feynman.add('1-46', 'practice', {
     "must vanish by geometry",
     "becomes infinite",
     "can reverse direction"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-23",

@@ -162,7 +162,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 8,
-  "why": "<p><i>θ(r<sub>+</sub>-r<sub>-</sub>)=0.015(30)=0.45 rad s<sup>−1</sup></i>.</p><p><b>Diagnostic reasoning.</b> Net angular velocity is step size times directional rate difference. For mechanical reversibility, reverse every momentum and respect conservation-law restrictions on accessible phase space. Ask which exact correlations would have to be prepared to make the visible trajectory run backward. Time reversal is a statement about the complete microstate, including velocities and correlations that coarse observation omits.</p>",
+  "why": "<p>The expected excess of forward events is <span class=\"fl-inline\">80-50=30</span> per second. Each advances the axle through <span class=\"fl-inline\">0.015</span> radians, giving</p><span class=\"fl-display\">\\omega=\\theta(r_+-r_-)=0.45\\,\\mathrm{rad/s}.</span><p>The sum of rates would count all events, including pairs that cancel in the signed displacement.</p>",
   "other": {
    "B": "<p>This uses the sum of rates and therefore measures activity rather than drift.</p>",
    "C": "<p>This omits the step angle.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-18": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Power is <i>Lω</i>, and equal rates make <i>ω=0</i>.</p><p><b>Diagnostic reasoning.</b> Maximum efficiency and maximum power are different operating points. For mechanical reversibility, reverse every momentum and respect conservation-law restrictions on accessible phase space. Ask which exact correlations would have to be prepared to make the visible trajectory run backward. Time reversal is a statement about the complete microstate, including velocities and correlations that coarse observation omits.</p>",
+  "why": "<p>A forward event gives the load <span class=\"fl-inline\">L\\theta</span> and a backward event takes the same amount back. Their rates determine the mean power,</p><span class=\"fl-display\">\\mathcal P=L\\theta(r_+-r_-)=L\\omega.</span><p>At stall the two contributions cancel even if <span class=\"fl-inline\">L</span> is finite. Individual steps still transfer energy.</p>",
   "other": {
    "A": "<p>The reversible load can be finite.</p>",
    "B": "<p>Forward and backward heat exchanges continue microscopically.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The bracket <i>e<sup>−Lθ/(kT)</sup>-1</i> is negative.</p><p><b>Diagnostic reasoning.</b> An equilibrium bath cannot lift the load; the load instead drives biased relaxation. For mechanical reversibility, reverse every momentum and respect conservation-law restrictions on accessible phase space. Ask which exact correlations would have to be prepared to make the visible trajectory run backward. Time reversal is a statement about the complete microstate, including velocities and correlations that coarse observation omits.</p>",
+  "why": "<p>At a common temperature the pawl barrier cancels from the ratio of the two rates,</p><span class=\"fl-display\">\\frac{r_+}{r_-}=e^{-L\\theta/(k_BT)}&lt;1</span><p>for positive resisting torque <span class=\"fl-inline\">L</span> and tooth angle <span class=\"fl-inline\">\\theta</span>. The load tends to descend, supplying energy that is dissipated in the bath.</p>",
   "other": {
    "A": "<p>The load raises the forward barrier and favors reverse slip.</p>",
    "C": "<p>Only zero load gives equilibrium zero drift in this externally forced response expression.</p>",
@@ -192,9 +192,9 @@ Feynman.add('1-46', 'answers', {
  "MCQ-20": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The first-order Taylor expansion of <i>e<sup>−x</sup></i> is <i>1-x</i>, so subtracting one leaves <i>-x</i>.</p><p><b>Diagnostic reasoning.</b> Use the Taylor series and check that the approximation vanishes continuously at zero load. For mechanical reversibility, reverse every momentum and respect conservation-law restrictions on accessible phase space. Ask which exact correlations would have to be prepared to make the visible trajectory run backward. Time reversal is a statement about the complete microstate, including velocities and correlations that coarse observation omits.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">x=L\\theta/(k_BT)</span>. The expansion is <span class=\"fl-inline\">e^{-x}=1-x+x^2/2+\\cdots</span>. Subtract the constant term and keep the leading correction,</p><span class=\"fl-display\">e^{-x}-1\\simeq-x=-\\frac{L\\theta}{k_BT}.</span><p>The linear response changes sign when the applied torque is reversed.</p>",
   "other": {
-   "B": "<p>This has the wrong sign.</p>",
+   "B": "<p>For a positive resisting load the exponential is below one. A positive first-order term would predict the opposite.</p>",
    "C": "<p>The expression vanishes, not equals one, at zero load.</p>",
    "D": "<p>The linear term dominates for a sufficiently small nonzero load.</p>"
   }
@@ -202,7 +202,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Rectification requires a nonequilibrium signal or resource when the full circuit is included.</p><p><b>Diagnostic reasoning.</b> Do not confuse a nonlinear current-voltage curve with a free source of directed current. For demon questions, include sensing, actuation, finite memory, and cyclic reset rather than assigning cost to observation by slogan. Test whether the proposed controller returns to its initial memory state; otherwise it is not yet a cycle. Information accounting is complete only when the controller can repeat without consuming untracked blank memory or work.</p>",
+  "why": "<p>A diode can rectify an externally driven alternating signal. In a one-temperature circuit the diode and load also fluctuate. Counting only noise arriving from the source omits the reverse exchanges, just as a noiseless pawl would. At equilibrium no steady power is available to the load.</p>",
   "other": {
    "A": "<p>A passive equilibrium diode respects detailed balance.</p>",
    "B": "<p>Electrical components exhibit thermal and quantum noise.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Swapping the thermal bias swaps the favored direction in the model.</p><p><b>Diagnostic reasoning.</b> Direction is controlled by the temperature-weighted barriers, not a permanently preferred tooth orientation. For demon questions, include sensing, actuation, finite memory, and cyclic reset rather than assigning cost to observation by slogan. Test whether the proposed controller returns to its initial memory state; otherwise it is not yet a cycle. Information accounting is complete only when the controller can repeat without consuming untracked blank memory or work.</p>",
+  "why": "<p>At zero load the forward and reverse rates have the same positive barrier but use different bath temperatures. With a common attempt rate and <span class=\"fl-inline\">T_2&gt;T_1</span>,</p><span class=\"fl-display\">e^{-\\varepsilon/(k_BT_2)}&gt;e^{-\\varepsilon/(k_BT_1)}.</span><p>The hotter pawl initiates more backward steps. The mean angular velocity becomes negative with the original tooth direction defined as positive.</p>",
   "other": {
    "A": "<p>The hotter pawl lifts more often, favoring reverse motion.</p>",
    "B": "<p>Unequal temperatures break equilibrium balance.</p>",
