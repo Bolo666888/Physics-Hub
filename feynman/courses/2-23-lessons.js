@@ -315,12 +315,12 @@ Feynman.add('2-23', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Two nondegenerate ideal cavity modes are superposed.</p><p><b>Plan.</b> Use the self-adjoint Maxwell eigenproblem and its energy inner product.</p><p><b>Solution.</b> Multiply the mode equations crosswise, integrate, and apply conductor boundary terms. Distinct modes are orthogonal and their ideal energies add without a cross term after proper normalization.</p><p><b>Interpretation.</b> Distinct modes are orthogonal and their ideal energies add without a cross term after proper normalization.</p><p><b>Verification.</b> Check dimensions, conductor boundaries, frequency scaling, passivity, and an experimentally accessible limit.</p><p><b>Extension.</b> Loss or strong port coupling can make simple orthogonality approximate.</p>",
+    "body": "<p><b>Problem.</b> Two source-free modes of a closed, perfectly conducting cavity have different positive frequencies <span class=\"fl-inline\">\\omega_1</span> and <span class=\"fl-inline\">\\omega_2</span>. The filling is lossless, with real, positive, frequency-independent <span class=\"fl-inline\">\\epsilon</span> and <span class=\"fl-inline\">\\mu</span>. Why do their electric energies add without an integrated cross term?</p><p><b>Solution.</b> Each electric mode satisfies</p><span class=\"fl-display\">\\nabla\\times(\\mu^{-1}\\nabla\\times\\mathbf E_j)</span><span class=\"fl-display\">=\\omega_j^2\\epsilon\\mathbf E_j.</span><p>Multiply the second mode's equation by <span class=\"fl-inline\">\\mathbf E_1^*</span> using a dot product and integrate. Moving the outer curl onto <span class=\"fl-inline\">\\mathbf E_1^*</span> by integration by parts gives no surface term because the tangential electric field vanishes. Define</p><span class=\"fl-display\">S=\\int_V\\epsilon\\mathbf E_1^*\\cdot\\mathbf E_2\\,dV.</span><p>The integrated left side is the overlap of the two curls weighted by <span class=\"fl-inline\">1/\\mu</span>. Using the conjugated first equation to evaluate that same overlap gives <span class=\"fl-inline\">\\omega_1^2S</span>, while the second equation gives <span class=\"fl-inline\">\\omega_2^2S</span>. Hence</p><span class=\"fl-display\">(\\omega_2^2-\\omega_1^2)S=0.</span><p>The frequencies differ, so <span class=\"fl-inline\">S=0</span>. The curl overlap also vanishes, giving the corresponding magnetic orthogonality through Faraday's law.</p><p><b>Check.</b> At a particular point the fields may interfere. It is the volume integral of the cross term that vanishes. At equal frequencies the subtraction proves no such result, though one can choose an orthogonal basis. Losses or open ports can invalidate the boundary argument.</p>",
     "heading": "Worked Example 13 - Mode orthogonality",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An ideal cavity mode begins with maximum electric field and zero magnetic field.</p><p><b>Plan.</b> Use Maxwell evolution and total energy conservation.</p><p><b>Solution.</b> Faraday induction builds magnetic field as electric field falls; one quarter period later magnetic energy is maximal. Electric and magnetic energies alternate while their sum stays fixed.</p><p><b>Interpretation.</b> Electric and magnetic energies alternate while their sum stays fixed.</p><p><b>Verification.</b> Check dimensions, conductor boundaries, frequency scaling, passivity, and an experimentally accessible limit.</p><p><b>Extension.</b> Weak wall loss makes the total envelope decay slowly.</p>",
+    "body": "<p><b>Problem.</b> A single standing mode in an ideal cavity starts with all energy <span class=\"fl-inline\">U_0</span> in the electric field. Find both field energies at <span class=\"fl-inline\">T/8</span>, <span class=\"fl-inline\">T/4</span> and <span class=\"fl-inline\">T/2</span> for period <span class=\"fl-inline\">T</span>. What changes with weak wall loss?</p><p><b>Solution.</b> Choose the electric amplitude proportional to <span class=\"fl-inline\">\\cos\\omega t</span>. Faraday's law gives a magnetic amplitude proportional to <span class=\"fl-inline\">\\sin\\omega t</span> because the initial magnetic field is zero. The integrated energies depend on the squares of these amplitudes. Conservation fixes the peak of each at <span class=\"fl-inline\">U_0</span>.</p><span class=\"fl-display\">U_E=U_0\\cos^2(\\omega t),\\qquad</span><span class=\"fl-display\">U_B=U_0\\sin^2(\\omega t).</span><p>At <span class=\"fl-inline\">T/8</span> each stores half the energy. At <span class=\"fl-inline\">T/4</span> all the energy is magnetic. At <span class=\"fl-inline\">T/2</span> it is electric again, with the electric field reversed.</p><p><b>Check.</b> The sum stays <span class=\"fl-inline\">U_0</span> even though energy moves between the two forms twice per cycle. With weak loss and constant quality factor <span class=\"fl-inline\">Q</span>, the cycle-averaged total obeys <span class=\"fl-inline\">dU/dt=-\\omega U/Q</span>. Its envelope decays as <span class=\"fl-inline\">U_0e^{-\\omega t/Q}</span>.</p>",
     "heading": "Worked Example 14 - Electric-magnetic exchange",
     "kind": "example"
    },
@@ -358,19 +358,19 @@ Feynman.add('2-23', 'lessons', [
     "body": "<p><b>Question.</b> Why is high Q associated with narrow bandwidth?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Weak fractional energy loss per cycle gives long memory and a sharply frequency-selective response.</p>"
+    "answer": "<p><b>Answer.</b> A large <span class=\"fl-inline\">Q</span> means a small fraction of stored energy is lost per cycle. A drive can build a large coherent response over many cycles only if it remains close to resonance. For an isolated weakly damped mode the half-power width is <span class=\"fl-inline\">\\Delta\\omega\\approx\\omega_0/Q</span>. Doubling <span class=\"fl-inline\">Q</span> halves that width at fixed <span class=\"fl-inline\">\\omega_0</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why do amplitude and energy ringdown times differ?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Stored energy is proportional to squared field amplitude.</p>"
+    "answer": "<p><b>Answer.</b> If a field amplitude falls as <span class=\"fl-inline\">e^{-t/\\tau_A}</span>, its squared magnitude falls as <span class=\"fl-inline\">e^{-2t/\\tau_A}</span>. Energy is quadratic in the fields, so its decay time is <span class=\"fl-inline\">\\tau_U=\\tau_A/2</span>. Compare equal fractions of the two envelopes to measure these times.</p>"
    },
    {
     "body": "<p><b>Question.</b> What makes an equivalent LC description useful but limited?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It reproduces one mode's oscillator equation and port behavior, not the full spatial field or every mode.</p>"
+    "answer": "<p><b>Answer.</b> Near one isolated resonance a circuit with <span class=\"fl-inline\">1/\\sqrt{LC}=\\omega_0</span> reproduces the oscillator frequency. Coupling and loss parameters can also match the port response. Those measurements alone cannot locate a nodal plane or predict the frequencies of other spatial modes.</p>"
    }
   ]
  },
