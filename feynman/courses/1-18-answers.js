@@ -162,7 +162,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Perpendicular application gives <i>τ=rF=(0.50)(20)=10 N,m</i>.</p><p><b>Reasoning checkpoint:</b> Perpendicular force makes the sine factor one.</p>",
+  "why": "<p>Perpendicular application gives <i>τ=rF=(0.50)(20)=10 N·m</i>.</p><p><b>Reasoning checkpoint:</b> Perpendicular force makes the sine factor one.</p>",
   "other": {
    "A": "<p>Forty results from dividing force by radius, which is not the torque formula.</p>",
    "C": "<p>Adding force and distance is dimensionally meaningless.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 9,
-  "why": "<p><i>α=τ/I=6.0/2.0=3.0 rad,s<sup>−2</sup></i>.</p><p><b>Reasoning checkpoint:</b> Check that <i>N,m/(kg,m<sup>2</sup>)=s<sup>−2</sup></i>.</p>",
+  "why": "<p><i>α=τ/I=6.0/2.0=3.0 rad·s<sup>−2</sup></i>.</p><p><b>Reasoning checkpoint:</b> Check that <i>N·m/(kg·m<sup>2</sup>)=s<sup>−2</sup></i>.</p>",
   "other": {
    "A": "<p>Multiplying <i>Iτ</i> produces <i>12</i> but not the required acceleration.</p>",
    "B": "<p>This is approximately <i>I/τ</i>, the reciprocal of the correct relation.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 12,
-  "why": "<p><i>L=Iω=(0.50)(8.0)=4.0 kg,m<sup>2</sup>,s<sup>−1</sup></i>.</p><p><b>Reasoning checkpoint:</b> Angular momentum is linear in angular speed for a fixed-axis rigid body.</p>",
+  "why": "<p><i>L=Iω=(0.50)(8.0)=4.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>.</p><p><b>Reasoning checkpoint:</b> Angular momentum is linear in angular speed for a fixed-axis rigid body.</p>",
   "other": {
    "A": "<p>Sixteen is the rotational kinetic energy in joules, not angular momentum.</p>",
    "C": "<p>Adding inertia and angular speed has no physical meaning.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 13,
-  "why": "<p><i>Δ L=τΔ t=(-2.0)(3.0)=-6.0 kg,m<sup>2</sup>,s<sup>−1</sup></i>.</p><p><b>Reasoning checkpoint:</b> Preserve the sign when interpreting area under the torque-time graph.</p>",
+  "why": "<p><i>Δ L=τΔ t=(-2.0)(3.0)=-6.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>.</p><p><b>Reasoning checkpoint:</b> Preserve the sign when interpreting area under the torque-time graph.</p>",
   "other": {
    "B": "<p>This has the right magnitude but ignores the negative braking sign.</p>",
    "C": "<p>Dividing torque by time does not give angular impulse.</p>",

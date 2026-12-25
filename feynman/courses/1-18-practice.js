@@ -113,7 +113,7 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>A point at radius <i>0.40 m</i> rotates at <i>5.0 rad,s<sup>−1</sup></i>. Its speed is</p>",
+   "prompt": "<p>A point at radius <i>0.40 m</i> rotates at <i>5.0 rad·s<sup>−1</sup></i>. Its speed is</p>",
    "choices": [
     "<i>12.5 m s<sup>−1</sup></i>.",
     "<i>2.0 m s<sup>−1</sup></i>.",
@@ -181,9 +181,9 @@ Feynman.add('1-18', 'practice', {
    "page": 7,
    "prompt": "<p>A <i>20 N</i> force acts perpendicular to a <i>0.50 m</i> radius. The torque magnitude is</p>",
    "choices": [
-    "<i>40 N,m</i>.",
-    "<i>10 N,m</i>.",
-    "<i>20.5 N,m</i>.",
+    "<i>40 N·m</i>.",
+    "<i>10 N·m</i>.",
+    "<i>20.5 N·m</i>.",
     "<i>0</i>."
    ]
   },
@@ -245,7 +245,7 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Why are torque and energy not interchangeable even though both use <i>N,m</i>?</p>",
+   "prompt": "<p>Why are torque and energy not interchangeable even though both use <i>N·m</i>?</p>",
    "choices": [
     "Torque is tied to angular displacement through <i>dW=τ dθ</i>, while energy is a scalar transfer or state quantity.",
     "Torque has no dimensions.",
@@ -256,12 +256,12 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>A wheel has <i>I=2.0 kg,m<sup>2</sup></i> and net torque <i>6.0 N,m</i>. Its angular acceleration is</p>",
+   "prompt": "<p>A wheel has <i>I=2.0 kg·m<sup>2</sup></i> and net torque <i>6.0 N·m</i>. Its angular acceleration is</p>",
    "choices": [
-    "<i>12 rad,s<sup>−2</sup></i>.",
-    "<i>0.33 rad,s<sup>−2</sup></i>.",
-    "<i>8.0 rad,s<sup>−2</sup></i>.",
-    "<i>3.0 rad,s<sup>−2</sup></i>."
+    "<i>12 rad·s<sup>−2</sup></i>.",
+    "<i>0.33 rad·s<sup>−2</sup></i>.",
+    "<i>8.0 rad·s<sup>−2</sup></i>.",
+    "<i>3.0 rad·s<sup>−2</sup></i>."
    ]
   },
   {
@@ -443,12 +443,12 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>A disk has <i>I=0.50 kg,m<sup>2</sup></i> and <i>ω=8.0 rad,s<sup>−1</sup></i>. Its angular momentum is</p>",
+   "prompt": "<p>A disk has <i>I=0.50 kg·m<sup>2</sup></i> and <i>ω=8.0 rad·s<sup>−1</sup></i>. Its angular momentum is</p>",
    "choices": [
-    "<i>16 kg,m<sup>2</sup>,s<sup>−1</sup></i>.",
-    "<i>4.0 kg,m<sup>2</sup>,s<sup>−1</sup></i>.",
-    "<i>8.5 kg,m<sup>2</sup>,s<sup>−1</sup></i>.",
-    "<i>0.0625 kg,m<sup>2</sup>,s<sup>−1</sup></i>."
+    "<i>16 kg·m<sup>2</sup>·s<sup>−1</sup></i>.",
+    "<i>4.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>.",
+    "<i>8.5 kg·m<sup>2</sup>·s<sup>−1</sup></i>.",
+    "<i>0.0625 kg·m<sup>2</sup>·s<sup>−1</sup></i>."
    ]
   },
   {
@@ -465,11 +465,11 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>A constant braking torque <i>-2.0 N,m</i> acts for <i>3.0 s</i>. The angular-momentum change is</p>",
+   "prompt": "<p>A constant braking torque <i>-2.0 N·m</i> acts for <i>3.0 s</i>. The angular-momentum change is</p>",
    "choices": [
-    "<i>-6.0 kg,m<sup>2</sup>,s<sup>−1</sup></i>.",
-    "<i>+6.0 kg,m<sup>2</sup>,s<sup>−1</sup></i>.",
-    "<i>-0.67 kg,m<sup>2</sup>,s<sup>−1</sup></i>.",
+    "<i>-6.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>.",
+    "<i>+6.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>.",
+    "<i>-0.67 kg·m<sup>2</sup>·s<sup>−1</sup></i>.",
     "<i>0</i>."
    ]
   },
@@ -578,13 +578,13 @@ Feynman.add('1-18', 'practice', {
    "id": "FRQ-05",
    "page": 16,
    "title": "Constant angular acceleration",
-   "prompt": "<p>A wheel starts with <i>ω<sub>0</sub>=4.0 rad,s<sup>−1</sup></i> and has constant <i>α=-0.80 rad,s<sup>−2</sup></i>.</p><p><b>(a)</b> Find the stopping time. <b>(3 points)</b></p><p><b>(b)</b> Find angular displacement before stopping and express it in turns. <b>(3 points)</b></p><p><b>(c)</b> For a point at <i>r=0.30 m</i>, find its initial tangential speed and tangential acceleration. <b>(3 points)</b></p><p><b>(d)</b> Find its initial inward acceleration and explain why it is not included algebraically in the tangential stopping equation. <b>(3 points)</b></p>"
+   "prompt": "<p>A wheel starts with <i>ω<sub>0</sub>=4.0 rad·s<sup>−1</sup></i> and has constant <i>α=-0.80 rad·s<sup>−2</sup></i>.</p><p><b>(a)</b> Find the stopping time. <b>(3 points)</b></p><p><b>(b)</b> Find angular displacement before stopping and express it in turns. <b>(3 points)</b></p><p><b>(c)</b> For a point at <i>r=0.30 m</i>, find its initial tangential speed and tangential acceleration. <b>(3 points)</b></p><p><b>(d)</b> Find its initial inward acceleration and explain why it is not included algebraically in the tangential stopping equation. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-06",
    "page": 16,
    "title": "Velocity and acceleration from coordinates",
-   "prompt": "<p>A plate has <i>ω=6.0 rad,s<sup>−1</sup></i> and <i>α=2.0 rad,s<sup>−2</sup></i>, both positive. A point is at <i>(x,y)=(0.20,0.15) m</i>.</p><p><b>(a)</b> Calculate the velocity vector. <b>(3 points)</b></p><p><b>(b)</b> Calculate tangential and inward acceleration vectors. <b>(3 points)</b></p><p><b>(c)</b> Find total acceleration magnitude. <b>(3 points)</b></p><p><b>(d)</b> Verify the velocity is tangent and explain which quantities all points on the plate share. <b>(3 points)</b></p>"
+   "prompt": "<p>A plate has <i>ω=6.0 rad·s<sup>−1</sup></i> and <i>α=2.0 rad·s<sup>−2</sup></i>, both positive. A point is at <i>(x,y)=(0.20,0.15) m</i>.</p><p><b>(a)</b> Calculate the velocity vector. <b>(3 points)</b></p><p><b>(b)</b> Calculate tangential and inward acceleration vectors. <b>(3 points)</b></p><p><b>(c)</b> Find total acceleration magnitude. <b>(3 points)</b></p><p><b>(d)</b> Verify the velocity is tangent and explain which quantities all points on the plate share. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-07",
@@ -602,7 +602,7 @@ Feynman.add('1-18', 'practice', {
    "id": "FRQ-09",
    "page": 17,
    "title": "Motor, friction, work, and power",
-   "prompt": "<p>A flywheel has <i>I=1.50 kg,m<sup>2</sup></i>. A motor supplies <i>9.0 N,m</i>, while friction supplies constant torque <i>-1.5 N,m</i>. It starts from rest.</p><p><b>(a)</b> Find angular acceleration. <b>(3 points)</b></p><p><b>(b)</b> Find <i>ω</i> and <i>θ</i> after <i>4.0 s</i>. <b>(3 points)</b></p><p><b>(c)</b> Find work done by motor and by friction. <b>(3 points)</b></p><p><b>(d)</b> Find final rotational kinetic energy and motor power at <i>4.0 s</i>, then check the energy ledger. <b>(3 points)</b></p>"
+   "prompt": "<p>A flywheel has <i>I=1.50 kg·m<sup>2</sup></i>. A motor supplies <i>9.0 N·m</i>, while friction supplies constant torque <i>-1.5 N·m</i>. It starts from rest.</p><p><b>(a)</b> Find angular acceleration. <b>(3 points)</b></p><p><b>(b)</b> Find <i>ω</i> and <i>θ</i> after <i>4.0 s</i>. <b>(3 points)</b></p><p><b>(c)</b> Find work done by motor and by friction. <b>(3 points)</b></p><p><b>(d)</b> Find final rotational kinetic energy and motor power at <i>4.0 s</i>, then check the energy ledger. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-10",
@@ -620,25 +620,25 @@ Feynman.add('1-18', 'practice', {
    "id": "FRQ-12",
    "page": 17,
    "title": "Angular impulse from a graph description",
-   "prompt": "<p>External torque on a wheel rises linearly from <i>0</i> to <i>6.0 N,m</i> during <i>0≤ t≤ 2.0 s</i>, remains <i>6.0 N,m</i> until <i>t=5.0 s</i>, then falls linearly to zero at <i>t=6.0 s</i>.</p><p><b>(a)</b> Sketch the torque-time graph and calculate total angular impulse. <b>(3 points)</b></p><p><b>(b)</b> If initial <i>L=-4.0 kg,m<sup>2</sup>,s<sup>−1</sup></i>, find final <i>L</i>. <b>(3 points)</b></p><p><b>(c)</b> For constant <i>I=2.0 kg,m<sup>2</sup></i>, find initial and final angular velocities. <b>(3 points)</b></p><p><b>(d)</b> Explain why the final angular displacement cannot be found from angular impulse alone without more time information or integration. <b>(3 points)</b></p>"
+   "prompt": "<p>External torque on a wheel rises linearly from <i>0</i> to <i>6.0 N·m</i> during <i>0≤ t≤ 2.0 s</i>, remains <i>6.0 N·m</i> until <i>t=5.0 s</i>, then falls linearly to zero at <i>t=6.0 s</i>.</p><p><b>(a)</b> Sketch the torque-time graph and calculate total angular impulse. <b>(3 points)</b></p><p><b>(b)</b> If initial <i>L=-4.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>, find final <i>L</i>. <b>(3 points)</b></p><p><b>(c)</b> For constant <i>I=2.0 kg·m<sup>2</sup></i>, find initial and final angular velocities. <b>(3 points)</b></p><p><b>(d)</b> Explain why the final angular displacement cannot be found from angular impulse alone without more time information or integration. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-13",
    "page": 18,
    "title": "Skater and energy source",
-   "prompt": "<p>A skater changes moment of inertia from <i>4.5</i> to <i>1.8 kg,m<sup>2</sup></i> while spinning initially at <i>1.6 rad,s<sup>−1</sup></i>. External torque is negligible.</p><p><b>(a)</b> Find initial angular momentum. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Find initial and final rotational kinetic energies. <b>(3 points)</b></p><p><b>(d)</b> Explain the energy change and why it does not contradict angular-momentum conservation. <b>(3 points)</b></p>"
+   "prompt": "<p>A skater changes moment of inertia from <i>4.5</i> to <i>1.8 kg·m<sup>2</sup></i> while spinning initially at <i>1.6 rad·s<sup>−1</sup></i>. External torque is negligible.</p><p><b>(a)</b> Find initial angular momentum. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Find initial and final rotational kinetic energies. <b>(3 points)</b></p><p><b>(d)</b> Explain the energy change and why it does not contradict angular-momentum conservation. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-14",
    "page": 18,
    "title": "Tangential capture",
-   "prompt": "<p>A disk with <i>I=0.60 kg,m<sup>2</sup></i> rotates at <i>3.0 rad,s<sup>−1</sup></i>. A <i>0.20 kg</i> clay ball moving tangentially at <i>8.0 m s<sup>−1</sup></i> sticks at radius <i>0.50 m</i>, moving in the disk's positive sense.</p><p><b>(a)</b> Find initial angular momentum of disk and clay. <b>(3 points)</b></p><p><b>(b)</b> Find final inertia and angular speed. <b>(3 points)</b></p><p><b>(c)</b> Compare initial and final mechanical kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Identify the conserved system and explain why bearing impulse and energy loss are treated differently. <b>(3 points)</b></p>"
+   "prompt": "<p>A disk with <i>I=0.60 kg·m<sup>2</sup></i> rotates at <i>3.0 rad·s<sup>−1</sup></i>. A <i>0.20 kg</i> clay ball moving tangentially at <i>8.0 m s<sup>−1</sup></i> sticks at radius <i>0.50 m</i>, moving in the disk's positive sense.</p><p><b>(a)</b> Find initial angular momentum of disk and clay. <b>(3 points)</b></p><p><b>(b)</b> Find final inertia and angular speed. <b>(3 points)</b></p><p><b>(c)</b> Compare initial and final mechanical kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Identify the conserved system and explain why bearing impulse and energy loss are treated differently. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Radial landing on a turntable",
-   "prompt": "<p>A turntable has <i>I<sub>t</sub>=4.0 kg,m<sup>2</sup></i> and rotates at <i>2.0 rad,s<sup>−1</sup></i>. A <i>50 kg</i> person initially at rest steps radially onto <i>r=0.80 m</i>.</p><p><b>(a)</b> State the angular-momentum conservation equation and assumptions. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Calculate mechanical energy before and after. <b>(3 points)</b></p><p><b>(d)</b> Explain the role of static friction and why the person's initial linear momentum need not be conserved for the turntable-person subsystem. <b>(3 points)</b></p>"
+   "prompt": "<p>A turntable has <i>I<sub>t</sub>=4.0 kg·m<sup>2</sup></i> and rotates at <i>2.0 rad·s<sup>−1</sup></i>. A <i>50 kg</i> person initially at rest steps radially onto <i>r=0.80 m</i>.</p><p><b>(a)</b> State the angular-momentum conservation equation and assumptions. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Calculate mechanical energy before and after. <b>(3 points)</b></p><p><b>(d)</b> Explain the role of static friction and why the person's initial linear momentum need not be conserved for the turntable-person subsystem. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-16",
@@ -669,7 +669,7 @@ Feynman.add('1-18', 'practice', {
    "id": "FRQ-20",
    "page": 19,
    "title": "Integrated translation and rotation",
-   "prompt": "<p>An isolated dumbbell consists of two <i>2.0 kg</i> masses joined by a light adjustable connector. Its center of mass moves at <i>3.0 m s<sup>−1</sup></i>, and the masses are initially <i>1.0 m</i> apart while rotating at <i>4.0 rad,s<sup>−1</sup></i> about the center of mass. The separation is slowly reduced to <i>0.50 m</i>.</p><p><b>(a)</b> Find initial translational momentum and translational kinetic energy. <b>(3 points)</b></p><p><b>(b)</b> Find initial moment of inertia, angular momentum, and rotational kinetic energy. <b>(3 points)</b></p><p><b>(c)</b> Find final angular speed and rotational kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Explain which quantities remain fixed, where the rotational-energy change comes from, and why the center-of-mass motion is unaffected. <b>(3 points)</b></p>"
+   "prompt": "<p>An isolated dumbbell consists of two <i>2.0 kg</i> masses joined by a light adjustable connector. Its center of mass moves at <i>3.0 m s<sup>−1</sup></i>, and the masses are initially <i>1.0 m</i> apart while rotating at <i>4.0 rad·s<sup>−1</sup></i> about the center of mass. The separation is slowly reduced to <i>0.50 m</i>.</p><p><b>(a)</b> Find initial translational momentum and translational kinetic energy. <b>(3 points)</b></p><p><b>(b)</b> Find initial moment of inertia, angular momentum, and rotational kinetic energy. <b>(3 points)</b></p><p><b>(c)</b> Find final angular speed and rotational kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Explain which quantities remain fixed, where the rotational-energy change comes from, and why the center-of-mass motion is unaffected. <b>(3 points)</b></p>"
   }
  ],
  "reference": "<p>Unless otherwise specified, the axis is fixed in an inertial frame, perpendicular to the plane of motion. Take counterclockwise as positive and treat bodies as rigid and nonrelativistic.</p>"

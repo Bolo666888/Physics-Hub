@@ -58,7 +58,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A rotor begins at rest with constant <i>α=3.00 rad,s<sup>−2</sup></i> for <i>4.00 s</i>. Then</p><span class=\"fl-display\">\\omega=\\omega_0+\\alpha t=12.0\\ \\mathrm{rad\\,s^{-1}}</span><span class=\"fl-display\">\\Delta\\theta=\\omega_0t+\\frac12\\alpha t^2=24.0\\ \\mathrm{rad}</span><p>The number of turns is <i>24.0/(2π)=3.82</i>. A point at <i>r=0.250 m</i> has <i>v<sub>t</sub>=3.00 m s<sup>−1</sup></i>, <i>a<sub>t</sub>=0.750 m s<sup>−2</sup></i>, and final inward acceleration <i>a<sub>r</sub>=(12.0)<sup>2</sup>(0.250)=36.0 m s<sup>−2</sup></i>. The large radial acceleration despite modest tangential acceleration shows why the two components must not be combined conceptually.</p>",
+    "body": "<p>A rotor begins at rest with constant <i>α=3.00 rad·s<sup>−2</sup></i> for <i>4.00 s</i>. Then</p><span class=\"fl-display\">\\omega=\\omega_0+\\alpha t=12.0\\ \\mathrm{rad\\,s^{-1}}</span><span class=\"fl-display\">\\Delta\\theta=\\omega_0t+\\frac12\\alpha t^2=24.0\\ \\mathrm{rad}</span><p>The number of turns is <i>24.0/(2π)=3.82</i>. A point at <i>r=0.250 m</i> has <i>v<sub>t</sub>=3.00 m s<sup>−1</sup></i>, <i>a<sub>t</sub>=0.750 m s<sup>−2</sup></i>, and final inward acceleration <i>a<sub>r</sub>=(12.0)<sup>2</sup>(0.250)=36.0 m s<sup>−2</sup></i>. The large radial acceleration despite modest tangential acceleration shows why the two components must not be combined conceptually.</p>",
     "heading": "Worked example 4 - Starting a laboratory rotor",
     "kind": "example"
    },
@@ -68,7 +68,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A plate rotates counterclockwise at <i>5.00 rad,s<sup>−1</sup></i>. A bolt is at <i>(0.300,0.400) m</i> relative to the axis. Then</p><span class=\"fl-display\">v_x=-(5.00)(0.400)=-2.00\\ \\mathrm{m\\,s^{-1}}</span><span class=\"fl-display\">v_y=(5.00)(0.300)=1.50\\ \\mathrm{m\\,s^{-1}}</span><p>Its speed is <i>2.50 m s<sup>−1</sup></i>, also obtained from <i>r=0.500 m</i> and <i>v=ω r</i>. The dot product <i>(0.300)(-2.00)+(0.400)(1.50)=0</i> confirms that velocity is perpendicular to radius.</p>",
+    "body": "<p>A plate rotates counterclockwise at <i>5.00 rad·s<sup>−1</sup></i>. A bolt is at <i>(0.300,0.400) m</i> relative to the axis. Then</p><span class=\"fl-display\">v_x=-(5.00)(0.400)=-2.00\\ \\mathrm{m\\,s^{-1}}</span><span class=\"fl-display\">v_y=(5.00)(0.300)=1.50\\ \\mathrm{m\\,s^{-1}}</span><p>Its speed is <i>2.50 m s<sup>−1</sup></i>, also obtained from <i>r=0.500 m</i> and <i>v=ω r</i>. The dot product <i>(0.300)(-2.00)+(0.400)(1.50)=0</i> confirms that velocity is perpendicular to radius.</p>",
     "heading": "Worked example 5 - Velocity from coordinates",
     "kind": "example"
    },
@@ -78,7 +78,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A <i>30.0 N</i> force is applied <i>0.800 m</i> from a hinge at <i>40.0°</i> to the door's radial line. The torque magnitude is</p><span class=\"fl-display\">\\tau=(0.800)(30.0)\\sin40.0^\\circ\\approx15.4\\ \\mathrm{N\\,m}</span><p>Only the <i>30sin40°=19.3 N</i> tangential component twists the door. Applying the same force perpendicular to the door edge would give <i>24.0 N,m</i>; applying it toward the hinge would give zero.</p>",
+    "body": "<p>A <i>30.0 N</i> force is applied <i>0.800 m</i> from a hinge at <i>40.0°</i> to the door's radial line. The torque magnitude is</p><span class=\"fl-display\">\\tau=(0.800)(30.0)\\sin40.0^\\circ\\approx15.4\\ \\mathrm{N\\,m}</span><p>Only the <i>30sin40°=19.3 N</i> tangential component twists the door. Applying the same force perpendicular to the door edge would give <i>24.0 N·m</i>; applying it toward the hinge would give zero.</p>",
     "heading": "Worked example 6 - Opening a door",
     "kind": "example"
    },
@@ -98,7 +98,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A flywheel has <i>I=0.500 kg,m<sup>2</sup></i>. A motor supplies <i>4.00 N,m</i>, while bearing friction supplies <i>-0.600 N,m</i>. Net torque is <i>3.40 N,m</i>, so</p><span class=\"fl-display\">\\alpha=\\frac{3.40}{0.500}=6.80\\ \\mathrm{rad\\,s^{-2}}</span><p>Starting from rest, after <i>3.00 s</i>, <i>ω=20.4 rad,s<sup>−1</sup></i>. At that instant motor power is <i>P<sub>m</sub>=(4.00)(20.4)=81.6 W</i>, whereas friction removes <i>12.2 W</i>. Net power <i>69.4 W</i> equals the rate of change of rotational kinetic energy.</p>",
+    "body": "<p>A flywheel has <i>I=0.500 kg·m<sup>2</sup></i>. A motor supplies <i>4.00 N·m</i>, while bearing friction supplies <i>-0.600 N·m</i>. Net torque is <i>3.40 N·m</i>, so</p><span class=\"fl-display\">\\alpha=\\frac{3.40}{0.500}=6.80\\ \\mathrm{rad\\,s^{-2}}</span><p>Starting from rest, after <i>3.00 s</i>, <i>ω=20.4 rad·s<sup>−1</sup></i>. At that instant motor power is <i>P<sub>m</sub>=(4.00)(20.4)=81.6 W</i>, whereas friction removes <i>12.2 W</i>. Net power <i>69.4 W</i> equals the rate of change of rotational kinetic energy.</p>",
     "heading": "Worked example 8 - Constant motor torque",
     "kind": "example"
    },
@@ -127,7 +127,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A <i>0.200 kg</i> puck moves with <b><i>v</i></b><i>=(3.00,4.00) m s<sup>−1</sup></i> at <b><i>r</i></b><i>=(2.00,-1.00) m</i>. Its momentum is <i>(0.600,0.800) kg,m s<sup>−1</sup></i>, so</p><span class=\"fl-display\">L=xp_y-yp_x=(2.00)(0.800)-(-1.00)(0.600)=2.20\\ \\mathrm{kg\\,m^2\\,s^{-1}}</span><p>The positive sign means counterclockwise angular momentum. The particle need not follow a circle; angular momentum describes instantaneous going-around tendency about the chosen origin.</p>",
+    "body": "<p>A <i>0.200 kg</i> puck moves with <b><i>v</i></b><i>=(3.00,4.00) m s<sup>−1</sup></i> at <b><i>r</i></b><i>=(2.00,-1.00) m</i>. Its momentum is <i>(0.600,0.800) kg·m s<sup>−1</sup></i>, so</p><span class=\"fl-display\">L=xp_y-yp_x=(2.00)(0.800)-(-1.00)(0.600)=2.20\\ \\mathrm{kg\\,m^2\\,s^{-1}}</span><p>The positive sign means counterclockwise angular momentum. The particle need not follow a circle; angular momentum describes instantaneous going-around tendency about the chosen origin.</p>",
     "heading": "Worked example 9 - A particle passing an origin",
     "kind": "example"
    },
@@ -152,7 +152,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A <i>1.00 kg</i> particle at <i>(0,2.00) m</i> moves right at <i>5.00 m s<sup>−1</sup></i>. About the coordinate origin,</p><span class=\"fl-display\">L=0-(2.00)(5.00)=-10.0\\ \\mathrm{kg\\,m^2\\,s^{-1}}</span><p>About a new origin at <i>(0,1.00) m</i>, its relative <i>y</i> is <i>1.00 m</i>, so <i>L'=-5.00 kg,m<sup>2</sup>,s<sup>−1</sup></i>. Neither is \"the\" angular momentum without the origin label.</p>",
+    "body": "<p>A <i>1.00 kg</i> particle at <i>(0,2.00) m</i> moves right at <i>5.00 m s<sup>−1</sup></i>. About the coordinate origin,</p><span class=\"fl-display\">L=0-(2.00)(5.00)=-10.0\\ \\mathrm{kg\\,m^2\\,s^{-1}}</span><p>About a new origin at <i>(0,1.00) m</i>, its relative <i>y</i> is <i>1.00 m</i>, so <i>L'=-5.00 kg·m<sup>2</sup>·s<sup>−1</sup></i>. Neither is \"the\" angular momentum without the origin label.</p>",
     "heading": "Worked example 11 - Same particle, two origins",
     "kind": "example"
    },
@@ -180,7 +180,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A skater's moment of inertia changes from <i>3.20</i> to <i>1.20 kg,m<sup>2</sup></i> while external torque is negligible. If <i>ω<sub>1</sub>=2.00 rad,s<sup>−1</sup></i>, then</p><span class=\"fl-display\">\\omega_2=\\frac{I_1}{I_2}\\omega_1=\\frac{3.20}{1.20}(2.00)\\approx5.33\\ \\mathrm{rad\\,s^{-1}}</span><p>Initially <i>K<sub>1</sub>=(1)/(2)(3.20)(2.00)<sup>2</sup>=6.40 J</i>. Finally</p><span class=\"fl-display\">K_2=\\frac12(1.20)(16/3)^2\\approx17.1\\ \\mathrm J</span><p>The <i>10.7 J</i> increase comes from work done while pulling inward. Angular momentum conservation is compatible with energy transfer.</p>",
+    "body": "<p>A skater's moment of inertia changes from <i>3.20</i> to <i>1.20 kg·m<sup>2</sup></i> while external torque is negligible. If <i>ω<sub>1</sub>=2.00 rad·s<sup>−1</sup></i>, then</p><span class=\"fl-display\">\\omega_2=\\frac{I_1}{I_2}\\omega_1=\\frac{3.20}{1.20}(2.00)\\approx5.33\\ \\mathrm{rad\\,s^{-1}}</span><p>Initially <i>K<sub>1</sub>=(1)/(2)(3.20)(2.00)<sup>2</sup>=6.40 J</i>. Finally</p><span class=\"fl-display\">K_2=\\frac12(1.20)(16/3)^2\\approx17.1\\ \\mathrm J</span><p>The <i>10.7 J</i> increase comes from work done while pulling inward. Angular momentum conservation is compatible with energy transfer.</p>",
     "heading": "Worked example 12 - A skater pulls in her arms",
     "kind": "example"
    },
@@ -190,7 +190,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A uniform disk has <i>I<sub>d</sub>=0.400 kg,m<sup>2</sup></i> and rotates at <i>6.00 rad,s<sup>−1</sup></i>. A <i>0.200 kg</i> piece of putty moving tangentially at <i>5.00 m s<sup>−1</sup></i> strikes and sticks at <i>r=0.500 m</i>. Initial angular momentum is</p><span class=\"fl-display\">L_i=I_d\\omega_i+mrv=(0.400)(6.00)+(0.200)(0.500)(5.00)=2.90\\ \\mathrm{kg\\,m^2\\,s^{-1}}</span><p>Final inertia is</p><span class=\"fl-display\">I_f=0.400+(0.200)(0.500)^2=0.450\\ \\mathrm{kg\\,m^2}</span><p>Thus</p><span class=\"fl-display\">\\omega_f=\\frac{2.90}{0.450}\\approx6.44\\ \\mathrm{rad\\,s^{-1}}</span><p>Energy decreases from</p><span class=\"fl-display\">K_i=\\frac12(0.400)(6.00)^2+\\frac12(0.200)(5.00)^2=9.70\\ \\mathrm J</span><p>to <i>K<sub>f</sub>=(1)/(2)(0.450)(6.44)<sup>2</sup>=9.34 J</i>. The lost <i>0.36 J</i> is consistent with an inelastic capture.</p>",
+    "body": "<p>A uniform disk has <i>I<sub>d</sub>=0.400 kg·m<sup>2</sup></i> and rotates at <i>6.00 rad·s<sup>−1</sup></i>. A <i>0.200 kg</i> piece of putty moving tangentially at <i>5.00 m s<sup>−1</sup></i> strikes and sticks at <i>r=0.500 m</i>. Initial angular momentum is</p><span class=\"fl-display\">L_i=I_d\\omega_i+mrv=(0.400)(6.00)+(0.200)(0.500)(5.00)=2.90\\ \\mathrm{kg\\,m^2\\,s^{-1}}</span><p>Final inertia is</p><span class=\"fl-display\">I_f=0.400+(0.200)(0.500)^2=0.450\\ \\mathrm{kg\\,m^2}</span><p>Thus</p><span class=\"fl-display\">\\omega_f=\\frac{2.90}{0.450}\\approx6.44\\ \\mathrm{rad\\,s^{-1}}</span><p>Energy decreases from</p><span class=\"fl-display\">K_i=\\frac12(0.400)(6.00)^2+\\frac12(0.200)(5.00)^2=9.70\\ \\mathrm J</span><p>to <i>K<sub>f</sub>=(1)/(2)(0.450)(6.44)<sup>2</sup>=9.34 J</i>. The lost <i>0.36 J</i> is consistent with an inelastic capture.</p>",
     "heading": "Worked example 13 - Putty sticks to a disk",
     "kind": "example"
    },
@@ -200,7 +200,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A wheel initially has <i>L=18.0 kg,m<sup>2</sup>,s<sup>−1</sup></i>. A brake produces constant torque <i>-3.00 N,m</i>. The stopping time follows from</p><span class=\"fl-display\">0-18.0=(-3.00)t</span><p>so <i>t=6.00 s</i>. If <i>I=2.00 kg,m<sup>2</sup></i>, then <i>ω<sub>0</sub>=9.00 rad,s<sup>−1</sup></i>, <i>α=-1.50 rad,s<sup>−2</sup></i>, and the wheel turns <i>27.0 rad</i> before stopping. Brake work is <i>(-3.00)(27.0)=-81.0 J</i>, equal to the change from <i>K<sub>i</sub>=81.0 J</i> to zero.</p>",
+    "body": "<p>A wheel initially has <i>L=18.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>. A brake produces constant torque <i>-3.00 N·m</i>. The stopping time follows from</p><span class=\"fl-display\">0-18.0=(-3.00)t</span><p>so <i>t=6.00 s</i>. If <i>I=2.00 kg·m<sup>2</sup></i>, then <i>ω<sub>0</sub>=9.00 rad·s<sup>−1</sup></i>, <i>α=-1.50 rad·s<sup>−2</sup></i>, and the wheel turns <i>27.0 rad</i> before stopping. Brake work is <i>(-3.00)(27.0)=-81.0 J</i>, equal to the change from <i>K<sub>i</sub>=81.0 J</i> to zero.</p>",
     "heading": "Worked example 14 - Braking a wheel",
     "kind": "example"
    },
@@ -210,7 +210,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A turntable-person system initially has <i>I<sub>0</sub>=5.00 kg,m<sup>2</sup></i> and <i>ω<sub>0</sub>=1.50 rad,s<sup>−1</sup></i>. A second person of mass <i>60.0 kg</i>, initially at rest relative to the ground, steps radially onto the edge at <i>r=1.00 m</i>. Treat the person as a point mass and neglect external bearing torque. Initial <i>L=7.50 kg,m<sup>2</sup>,s<sup>−1</sup></i>; final inertia is <i>65.0 kg,m<sup>2</sup></i>, so</p><span class=\"fl-display\">\\omega_f=\\frac{7.50}{65.0}\\approx0.115\\ \\mathrm{rad\\,s^{-1}}</span><p>The rotational energy falls from <i>5.63 J</i> to <i>0.433 J</i>. Static friction brings the newcomer into co-rotation and converts mechanical energy internally. Large energy loss does not signal angular-momentum failure.</p>",
+    "body": "<p>A turntable-person system initially has <i>I<sub>0</sub>=5.00 kg·m<sup>2</sup></i> and <i>ω<sub>0</sub>=1.50 rad·s<sup>−1</sup></i>. A second person of mass <i>60.0 kg</i>, initially at rest relative to the ground, steps radially onto the edge at <i>r=1.00 m</i>. Treat the person as a point mass and neglect external bearing torque. Initial <i>L=7.50 kg·m<sup>2</sup>·s<sup>−1</sup></i>; final inertia is <i>65.0 kg·m<sup>2</sup></i>, so</p><span class=\"fl-display\">\\omega_f=\\frac{7.50}{65.0}\\approx0.115\\ \\mathrm{rad\\,s^{-1}}</span><p>The rotational energy falls from <i>5.63 J</i> to <i>0.433 J</i>. Static friction brings the newcomer into co-rotation and converts mechanical energy internally. Large energy loss does not signal angular-momentum failure.</p>",
     "heading": "Worked example 15 - Person steps onto a turntable",
     "kind": "example"
    },
