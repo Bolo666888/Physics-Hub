@@ -618,13 +618,15 @@ Feynman.add('1-38', 'practice', {
    "id": "FRQ-03",
    "page": 16,
    "title": "Slit preparation",
-   "prompt": "<p>Electrons of wavelength <i>0.080 nm</i> pass a <i>20 nm</i> slit and reach a screen <i>2.0 m</i> away.</p><p><b>(a) (3 points)</b> Estimate the first-minimum angle.</p><p><b>(b) (3 points)</b> Estimate the central diffraction width on the screen.</p><p><b>(c) (3 points)</b> Relate the angular spread to transverse momentum uncertainty.</p><p><b>(d) (3 points)</b> Discuss two reasons the uncertainty product is only an order estimate here.</p>"
+   "prompt": "<p>Electrons of wavelength <i>0.080 nm</i> pass a <i>20 nm</i> slit and reach a screen <i>2.0 m</i> away.</p><p><b>(a) (3 points)</b> Estimate the first-minimum angle.</p><p><b>(b) (3 points)</b> Estimate the central diffraction width on the screen.</p><p><b>(c) (3 points)</b> Relate the angular spread to transverse momentum uncertainty.</p><p><b>(d) (3 points)</b> Discuss two reasons the uncertainty product is only an order estimate here.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 16,
    "title": "Finite train resolution",
-   "prompt": "<p>A matter-wave pulse has spatial length <i>5.0 μm</i> and mean wavelength <i>0.10 nm</i>.</p><p><b>(a) (3 points)</b> Estimate <i>Δ k</i> using <i>2π/L</i>.</p><p><b>(b) (3 points)</b> Estimate relative wavelength resolution, and relate it to <i>1/(Nm)</i> for a grating whose sampled path span is <i>L=Nmλ</i>.</p><p><b>(c) (3 points)</b> Translate the spread into momentum uncertainty.</p><p><b>(d) (3 points)</b> Explain how changing the envelope affects numerical constants but not scaling.</p>"
+   "prompt": "<p>A matter-wave pulse has spatial length <i>5.0 μm</i> and mean wavelength <i>0.10 nm</i>.</p><p><b>(a) (3 points)</b> Estimate <i>Δ k</i> using <i>2π/L</i>.</p><p><b>(b) (3 points)</b> Estimate relative wavelength resolution, and relate it to <i>1/(Nm)</i> for a grating whose sampled path span is <i>L=Nmλ</i>.</p><p><b>(c) (3 points)</b> Translate the spread into momentum uncertainty.</p><p><b>(d) (3 points)</b> Explain how changing the envelope affects numerical constants but not scaling.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
