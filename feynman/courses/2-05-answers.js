@@ -2,52 +2,52 @@ Feynman.add('2-05', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Divergence fixes sources but curl and boundary conditions exclude additional source-free fields.</p>"
+  "why": "<p>Gauss's law determines <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E</span>. A static field also satisfies <span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf0</span>. Even both differential equations permit adding a uniform field if the boundaries are left unspecified. Prescribing the potential on a closed boundary of a regular simply connected region removes that freedom.</p>"
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The stated claim substitutes 'Only a larger Gaussian surface.' for the valid conclusion 'The zero-curl condition and appropriate boundary data..' divergence fixes sources but curl and boundary conditions exclude additional source-free fields.</p>"
+  "why": "<p>A uniform field <span class=\"fl-inline\">\\mathbf E_0</span> has both zero divergence and zero curl. Its flux through every closed surface is zero, including a larger one. The added potential <span class=\"fl-inline\">-\\mathbf E_0\\cdot\\mathbf r</span> varies along the walls. Prescribing the wall potential can therefore distinguish the fields.</p>"
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Source information alone need not specify circulation or externally imposed field components.</p>"
+  "why": "<p>If <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E_1=\\nabla\\cdot\\mathbf E_2</span>, then the difference has zero divergence. That leaves its other properties open. External electrodes can add a uniform field that changes the force on a probe while leaving every local divergence measurement unchanged.</p>"
  },
  "MCQ-04": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The stated claim substitutes 'Divergence determines every vector component automatically.' for the valid conclusion 'They can differ by a divergence-free field consistent with different boundaries..' source information alone need not specify circulation or externally imposed field components.</p>"
+  "why": "<p>The divergence is a sum of three diagonal derivatives. For the two candidates the sums are <span class=\"fl-inline\">a+0+0</span> and <span class=\"fl-inline\">0+a+0</span>. Yet at the specified point the second field vanishes and the first points along <span class=\"fl-inline\">+x</span>. Both are curl-free. Their boundary potentials differ.</p>"
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Force is <i>q</i> <b><i>E</i></b>, so a nonzero charge has zero force only where the field vanishes.</p>"
+  "why": "<p>The only force in this model is <span class=\"fl-inline\">\\mathbf F=q\\mathbf E_{\\rm ext}</span>. If <span class=\"fl-inline\">q\\ne0</span>, force balance requires zero external field at the particle. An arbitrary shift of the potential reference has no effect on that condition. Stability requires a separate test after displacement.</p>"
  },
  "MCQ-06": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The stated claim substitutes 'The potential must equal zero.' for the valid conclusion '<b><i>E</i></b> <i>=</i> <b><i>0</i></b> at its position.' force is <i>q</i> <b><i>E</i></b>, so a nonzero charge has zero force only where the field vanishes.</p>"
+  "why": "<p>At the origin the potential is zero, but its slope is <span class=\"fl-inline\">-b</span>. Thus <span class=\"fl-inline\">E_x=-d\\phi/dx=b</span> and <span class=\"fl-inline\">F_x=qb</span>. Moving the reference level can relocate a zero of potential without changing the force.</p>"
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Stability requires restoring behavior under small displacement, not just vanishing first derivative.</p>"
+  "why": "<p>Near a simple equilibrium <span class=\"fl-inline\">x_0</span>, the leading force is <span class=\"fl-inline\">F_x\\simeq-U''(x_0)(x-x_0)</span>. Positive curvature makes that force restoring. If the curvature vanishes, inspect higher orders. For example, <span class=\"fl-inline\">U=ax^4</span> with <span class=\"fl-inline\">a&gt;0</span> still gives a restoring force on both sides of zero.</p>"
  },
  "MCQ-08": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The stated claim substitutes 'The potential energy has a local maximum.' for the valid conclusion 'The potential energy has positive curvature or a higher-order local minimum..' stability requires restoring behavior under small displacement, not just vanishing first derivative.</p>"
+  "why": "<p>At <span class=\"fl-inline\">x=0</span> the force vanishes. Differentiating the energy gives <span class=\"fl-inline\">F_x=2ax</span>, which points right for <span class=\"fl-inline\">x&gt;0</span> and left for <span class=\"fl-inline\">x&lt;0</span>. Either displacement grows when the bead is released. The energy maximum is unstable.</p>"
  },
  "MCQ-09": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Any persistent interior field would drive mobile charge and contradict equilibrium.</p>"
+  "why": "<p>A persistent macroscopic field in the conducting material would drive mobile charges. During relaxation the charges redistribute until their induced field cancels the interior field. The potential is then constant throughout each connected piece, even when the exterior field is large.</p>"
  },
  "MCQ-10": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The stated claim substitutes 'Uniform and nonzero.' for the valid conclusion 'Zero..' any persistent interior field would drive mobile charge and contradict equilibrium.</p>"
+  "why": "<p>Integrate through the connected metal from one point to the other. The electrostatic field in the bulk is zero along the entire path.</p><span class=\"fl-display\">\\phi_B-\\phi_A=-\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell=0.</span><p>The conductor can still carry surface charge and have a nonzero potential relative to infinity.</p>"
  },
  "MCQ-11": {
   "answer": "D",

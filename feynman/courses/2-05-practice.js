@@ -3,24 +3,26 @@ Feynman.add('2-05', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>What must accompany Gauss' law to select an electrostatic field uniquely?</p>",
+   "prompt": "<p>In a bounded simply connected region with known charge density, what must accompany Gauss's law to select the electrostatic field uniquely?</p>",
    "choices": [
     "The zero-curl condition and appropriate boundary data.",
     "Only a larger Gaussian surface.",
     "A test charge of known mass.",
     "The statement that potential is positive."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>A student analyzing complete electrostatics claims: 'Only a larger Gaussian surface.' Which assessment is most precise?</p>",
+   "prompt": "<p>Two candidate fields in a box differ by a nonzero constant vector. A student proposes to distinguish them by measuring total flux through a larger closed surface inside the box. Which measurement would actually distinguish them?</p>",
    "choices": [
-    "The claim fails because divergence fixes sources but curl and boundary conditions exclude additional source-free fields",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "Potential differences between boundary points separated along the added field",
+    "Total outward flux through a larger cube",
+    "Total enclosed charge inferred from the original flux",
+    "Circulation around a closed path in the box"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,84 +33,92 @@ Feynman.add('2-05', 'practice', {
     "Only time-dependent fields possess divergence.",
     "They can differ by a divergence-free field consistent with different boundaries.",
     "A vector field has no boundary values."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>A student analyzing divergence ambiguity claims: 'Divergence determines every vector component automatically.' Which assessment is most precise?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">\\mathbf E_1=ax\\hat{\\mathbf x}</span> and <span class=\"fl-inline\">\\mathbf E_2=ay\\hat{\\mathbf y}</span> with <span class=\"fl-inline\">a&gt;0</span>. What does comparing the fields at <span class=\"fl-inline\">(L,0,0)</span> with <span class=\"fl-inline\">L&gt;0</span> reveal?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because source information alone need not specify circulation or externally imposed field components"
-   ]
+    "Only <span class=\"fl-inline\">\\mathbf E_1</span> has a nonzero divergence.",
+    "The two fields agree because their divergences agree.",
+    "Both fields have zero divergence.",
+    "They have equal divergence but different values at the point."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>If only electric force acts on a nonzero point charge, what is required at equilibrium?</p>",
+   "prompt": "<p>If only the electric force acts on an unconstrained point charge <span class=\"fl-inline\">q\\ne0</span>, what is required at equilibrium?</p>",
    "choices": [
-    "<b><i>E</i></b> <i>=</i> <b><i>0</i></b> at its position",
+    "The external field vanishes at its position.",
     "The potential must equal zero.",
     "The divergence must be positive.",
     "The charge must be positive."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A student analyzing mechanical equilibrium claims: 'The potential must equal zero.' Which assessment is most precise?</p>",
+   "prompt": "<p>A bead of charge <span class=\"fl-inline\">q&gt;0</span> can slide along the <span class=\"fl-inline\">x</span> axis. Its external potential is <span class=\"fl-inline\">\\phi(x)=-bx</span> with <span class=\"fl-inline\">b&gt;0</span>. Which statement describes <span class=\"fl-inline\">x=0</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because force is <i>q</i> <b><i>E</i></b>, so a nonzero charge has zero force only where the field vanishes"
-   ]
+    "The bead is in stable equilibrium.",
+    "The bead is in unstable equilibrium.",
+    "The force points toward <span class=\"fl-inline\">-x</span>.",
+    "The potential is zero and the force points toward <span class=\"fl-inline\">+x</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which condition distinguishes stable one-dimensional equilibrium from a mere force zero?</p>",
+   "prompt": "<p>An isolated equilibrium of a particle on a straight track has a smooth potential energy with a nonzero leading Taylor term beyond the constant. What indicates stability?</p>",
    "choices": [
     "The potential energy has a local maximum.",
     "The electric potential is assigned zero there.",
     "The field has a nonzero constant value.",
-    "The potential energy has positive curvature or a higher-order local minimum."
-   ]
+    "The potential energy has a positive quadratic term or a higher-order minimum there."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>A student analyzing stability claims: 'The potential energy has a local maximum.' Which assessment is most precise?</p>",
+   "prompt": "<p>A bead has potential energy <span class=\"fl-inline\">U=U_0-ax^2</span> near the origin with <span class=\"fl-inline\">a&gt;0</span>. Which statement follows when it is released slightly to the right of zero?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because stability requires restoring behavior under small displacement, not just vanishing first derivative"
-   ]
+    "It returns because the potential energy has a maximum.",
+    "It feels no force anywhere near the origin.",
+    "It oscillates about the origin with a restoring force <span class=\"fl-inline\">-2ax</span>.",
+    "It accelerates farther to the right."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What is the macroscopic electric field inside an ideal conductor in electrostatic equilibrium?</p>",
+   "prompt": "<p>What is the macroscopic electric field in the bulk material of an ideal conductor in electrostatic equilibrium?</p>",
    "choices": [
     "Uniform and nonzero.",
-    "<i>σ/(2ε<sub>0</sub>)</i> tangent to the surface.",
+    "A tangential field of magnitude <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span>",
     "Infinite wherever electrons exist.",
     "Zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>A student analyzing conductor interior claims: 'Uniform and nonzero.' Which assessment is most precise?</p>",
+   "prompt": "<p>An isolated metal sphere sits in a static external field and has reached equilibrium. Two points within the metal are separated by <span class=\"fl-inline\">d</span> along the direction of the initially applied field <span class=\"fl-inline\">E_0</span>. What is their potential difference?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because any persistent interior field would drive mobile charge and contradict equilibrium",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">E_0 d</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-E_0 d</span>",
+    "<span class=\"fl-inline\">E_0d/2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
