@@ -162,42 +162,82 @@ Feynman.add('2-01', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 14,
-  "why": "<p>For a flat patch of area <span class=\"fl-inline\">S</span> and unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span>, the flux is <span class=\"fl-inline\">\\Phi=ES\\cos\\theta</span> with <span class=\"fl-inline\">\\theta</span> measured from the normal. Edge-on to the field, the patch has <span class=\"fl-inline\">\\theta=90^\\circ</span> and zero flux. Reversing the normal changes the sign.</p>"
+  "why": "<p>For a flat patch of area <span class=\"fl-inline\">S</span> and unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span>, the flux is <span class=\"fl-inline\">\\Phi=ES\\cos\\theta</span> with <span class=\"fl-inline\">\\theta</span> measured from the normal. Edge-on to the field, the patch has <span class=\"fl-inline\">\\theta=90^\\circ</span> and zero flux. Reversing the normal changes the sign.</p>",
+  "other": {
+   "A": "<p>A field tangent to the patch gives no flux across it, even when that field is large.</p>",
+   "C": "<p>This gives the signed component only when the field points along the chosen normal. At right angles to that normal the flux vanishes.</p>",
+   "D": "<p>A constant field has no variation around the rim and can still cross the patch with nonzero flux.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 15,
-  "why": "<p>On a curved surface, neighboring patches can have different orientations. Give each patch a unit normal consistent with the chosen side, then add <span class=\"fl-inline\">\\mathbf E_i\\cdot\\hat{\\mathbf n}_i\\,\\Delta S_i</span>. A tangent component slides along the surface and gives zero contribution to this sum.</p>"
+  "why": "<p>On a curved surface, neighboring patches can have different orientations. Give each patch a unit normal consistent with the chosen side, then add <span class=\"fl-inline\">\\mathbf E_i\\cdot\\hat{\\mathbf n}_i\\,\\Delta S_i</span>. A tangent component slides along the surface and gives zero contribution to this sum.</p>",
+  "other": {
+   "A": "<p>Perimeter is a length. A flux element needs area and the part of the field crossing that area.</p>",
+   "B": "<p>Magnitudes alone count inward and outward crossings with the same sign and omit the projection factor.</p>",
+   "C": "<p>On a curved surface the local normal changes from patch to patch. One fixed direction cannot serve as the normal everywhere.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Gauss’s law gives <span class=\"fl-inline\">\\Phi_E=Q_{\\rm in}/\\epsilon_0</span>. For charges <span class=\"fl-inline\">+3q</span> and <span class=\"fl-inline\">-2q</span> inside, the flux is <span class=\"fl-inline\">q/\\epsilon_0</span>. A charge outside changes local field values, but the flux due to it enters and leaves in equal amounts.</p>"
+  "why": "<p>Gauss’s law gives <span class=\"fl-inline\">\\Phi_E=Q_{\\rm in}/\\epsilon_0</span>. For charges <span class=\"fl-inline\">+3q</span> and <span class=\"fl-inline\">-2q</span> inside, the flux is <span class=\"fl-inline\">q/\\epsilon_0</span>. A charge outside changes local field values, but the flux due to it enters and leaves in equal amounts.</p>",
+  "other": {
+   "A": "<p>A pair <span class=\"fl-inline\">+q,-q</span> contributes zero net flux. Adding magnitudes would incorrectly give <span class=\"fl-inline\">2q/\\epsilon_0</span>.</p>",
+   "C": "<p>A nearby exterior charge can dominate the local field, but its signed fluxes into and out of the surface balance.</p>",
+   "D": "<p>Multiplying by the largest value assumes the same field points outward everywhere. That misses both variation and inward flux.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Deforming the surface can change which patches see a strong field. Because it crosses no charge, it still surrounds exactly the same signed charge. The total flux therefore remains fixed. An outside source contributes zero net flux through either shape.</p>"
+  "why": "<p>Deforming the surface can change which patches see a strong field. Because it crosses no charge, it still surrounds exactly the same signed charge. The total flux therefore remains fixed. An outside source contributes zero net flux through either shape.</p>",
+  "other": {
+   "A": "<p>The nearby field can grow while contributions elsewhere compensate. No charge entered the region during the deformation.</p>",
+   "B": "<p>For a centered point charge, doubling a spherical radius quadruples the area and reduces the field to one quarter. The product stays fixed.</p>",
+   "D": "<p>Symmetry helps extract a field from a flux measurement. Gauss's law itself holds for irregular closed surfaces.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Part of this surface must cut the body of the magnet. Lines that emerge near the north end also cross back into the enclosed region inside the bar. With outward normals the two contributions have opposite signs.</p><span class=\"fl-display\">\\oint_S\\mathbf B\\cdot d\\mathbf A=0</span>"
+  "why": "<p>Part of this surface must cut the body of the magnet. Lines that emerge near the north end also cross back into the enclosed region inside the bar. With outward normals the two contributions have opposite signs.</p><span class=\"fl-display\">\\oint_S\\mathbf B\\cdot d\\mathbf A=0</span>",
+  "other": {
+   "A": "<p>Counting only the outward flux near the end leaves out the field entering through the cut in the magnet.</p>",
+   "B": "<p>Excluding the south end does not create an isolated magnetic source. All parts of the closed surface contribute.</p>",
+   "D": "<p>A closer surface changes local field strengths. The integral of <span class=\"fl-inline\">\\mathbf B\\cdot d\\mathbf A</span> over the whole surface remains zero.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 18,
-  "why": "<p>A tube of magnetic field that leaves the enclosed region must enter it too. The two cuts can have different areas and field strengths. It is the integrated normal component that balances. A bar magnet's north end is part of a dipole.</p>"
+  "why": "<p>A tube of magnetic field that leaves the enclosed region must enter it too. The two cuts can have different areas and field strengths. It is the integrated normal component that balances. A bar magnet's north end is part of a dipole.</p>",
+  "other": {
+   "A": "<p>The second crossing has the opposite sign because its field direction is inward relative to the outward normal.</p>",
+   "C": "<p>The field inside the magnet crosses the closing part of the surface and must be included in the integral.</p>",
+   "D": "<p>The sign of the normal projection distinguishes flux entering the region from flux leaving it.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The line element <span class=\"fl-inline\">d\\boldsymbol\\ell</span> points in the direction of travel. At each step, the dot product selects the tangent component with a sign. A field perpendicular to the path contributes zero even if it is strong.</p><span class=\"fl-display\">\\mathcal C=\\oint_C\\mathbf F\\cdot d\\boldsymbol\\ell</span>"
+  "why": "<p>The line element <span class=\"fl-inline\">d\\boldsymbol\\ell</span> points in the direction of travel. At each step, the dot product selects the tangent component with a sign. A field perpendicular to the path contributes zero even if it is strong.</p><span class=\"fl-display\">\\mathcal C=\\oint_C\\mathbf F\\cdot d\\boldsymbol\\ell</span>",
+  "other": {
+   "A": "<p>The outward component describes flow across the boundary in its plane. Circulation samples the component along the walk.</p>",
+   "C": "<p>A field pointing opposite to the direction of travel contributes negatively. Its magnitude alone would give the wrong sign.</p>",
+   "D": "<p>That is a surface flux. A circulation uses line elements along the boundary.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Reversing travel leaves the field at every point unchanged but reverses <span class=\"fl-inline\">d\\boldsymbol\\ell</span> in each dot product. A flux integral would instead need an area element and a choice of surface normal.</p>"
+  "why": "<p>Reversing travel leaves the field at every point unchanged but reverses <span class=\"fl-inline\">d\\boldsymbol\\ell</span> in each dot product. A flux integral would instead need an area element and a choice of surface normal.</p>",
+  "other": {
+   "B": "<p>The geometric area stays fixed, but the direction of each integration step changes sign.</p>",
+   "C": "<p>A closed path has zero net displacement. The field can still point along every step of that path.</p>",
+   "D": "<p>The known counterclockwise result already contains all the boundary information needed. Reversing the traversal negates the integral.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "C",
