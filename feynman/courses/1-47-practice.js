@@ -660,25 +660,29 @@ Feynman.add('1-47', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "D'Alembert solution and initial data",
-   "prompt": "<p><b>(a) (3 points)</b> State the general solution of <i>χ<sub>tt</sub>=c<sub>s</sub><sup>2</sup>χ<sub>xx</sub></i>.</p><p><b>(b) (3 points)</b> For initial displacement <i>χ(x,0)=h(x)</i> and zero initial velocity, determine the two traveling functions.</p><p><b>(c) (3 points)</b> Describe the later field and explain the half-amplitude result.</p><p><b>(d) (3 points)</b> If instead <i>χ(x,0)=0</i> and <i>χ<sub>t</sub>(x,0)=q(x)</i>, state a valid integral form of the solution.</p>"
+   "prompt": "<p>Work on an infinite line in a homogeneous medium with speed <span class=\"fl-inline\">c_s&gt;0</span>.</p><p><b>(a) (3 points)</b> State the general solution of <span class=\"fl-inline\">\\chi_{tt}=c_s^2\\chi_{xx}</span>.</p><p><b>(b) (3 points)</b> For <span class=\"fl-inline\">\\chi(x,0)=h(x)</span> and zero initial velocity, find the two traveling functions.</p><p><b>(c) (3 points)</b> Explain the later field and the factor of one half.</p><p><b>(d) (3 points)</b> If instead the initial displacement vanishes and <span class=\"fl-inline\">\\chi_t(x,0)=q(x)</span>, give an integral solution and check its initial data.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Standing waves and acoustic boundaries",
-   "prompt": "<p><b>(a) (3 points)</b> Add <i>Acos(kx-ω t)</i> and <i>Acos(kx+ω t)</i> to obtain a standing wave.</p><p><b>(b) (3 points)</b> Locate displacement nodes and antinodes.</p><p><b>(c) (3 points)</b> Relate displacement and pressure node locations in this ideal standing wave.</p><p><b>(d) (3 points)</b> For a tube closed at both ends with length <i>L=0.85 m</i> and <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>, find the fundamental frequency.</p>"
+   "prompt": "<p>Superpose the displacements <span class=\"fl-inline\">A\\cos(kx-\\omega t)</span> and <span class=\"fl-inline\">A\\cos(kx+\\omega t)</span>.</p><p><b>(a) (3 points)</b> Write the result as a standing wave.</p><p><b>(b) (3 points)</b> Locate its displacement nodes and antinodes.</p><p><b>(c) (3 points)</b> Relate pressure nodes to displacement nodes.</p><p><b>(d) (3 points)</b> A tube of length <span class=\"fl-inline\">0.85\\,\\mathrm m</span> is closed at both ends. Find its fundamental frequency for <span class=\"fl-inline\">c_s=340\\,\\mathrm{m/s}</span>.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Pressure, density, velocity, and energy ledger",
-   "prompt": "<p><b>(a) (3 points)</b> For a right-going plane wave, derive <i>P<sub>e</sub>=ρ<sub>0</sub>c<sub>s</sub>u</i> from a traveling displacement.</p><p><b>(b) (3 points)</b> Show that <i>ρ<sub>e</sub>=(ρ<sub>0</sub>/c<sub>s</sub>)u</i> and interpret the phase relations.</p><p><b>(c) (3 points)</b> Given <i>P<sub>rms</sub>=0.300 Pa</i>, <i>ρ<sub>0</sub>=1.18 kg m<sup>−3</sup></i>, and <i>c<sub>s</sub>=346 m s<sup>−1</sup></i>, find <i>u<sub>rms</sub></i> and <i>ρ<sub>e,rms</sub></i>.</p><p><b>(d) (3 points)</b> Find the average intensity and explain why it represents propagation rather than bulk airflow.</p>"
+   "prompt": "<p>Consider a right-going plane sound wave.</p><p><b>(a) (3 points)</b> Starting from a traveling displacement, derive <span class=\"fl-inline\">P_e=\\rho_0c_su</span>.</p><p><b>(b) (3 points)</b> Show that <span class=\"fl-inline\">\\rho_e=(\\rho_0/c_s)u</span> and interpret the phases.</p><p><b>(c) (3 points)</b> For <span class=\"fl-inline\">P_{\\rm rms}=0.300\\,\\mathrm{Pa}</span>, <span class=\"fl-inline\">\\rho_0=1.18\\,\\mathrm{kg/m^3}</span> and <span class=\"fl-inline\">c_s=346\\,\\mathrm{m/s}</span>, find rms velocity and density excess.</p><p><b>(d) (3 points)</b> Find mean intensity and explain how energy propagates without steady airflow.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Adiabatic ideal-gas sound speed",
-   "prompt": "<p><b>(a) (3 points)</b> Starting with <i>Pρ<sup>−γ</sup>=constant</i>, derive <i>(dP/dρ)<sub>S</sub></i>.</p><p><b>(b) (3 points)</b> Use the ideal-gas equation to express speed in terms of temperature and molar mass.</p><p><b>(c) (3 points)</b> Calculate the speed for <i>γ=1.40</i>, <i>T=293 K</i>, and <i>μ=0.02897 kg mol<sup>−1</sup></i>.</p><p><b>(d) (3 points)</b> Compare with the isothermal prediction and explain the physical difference.</p>"
+   "prompt": "<p>For a reversible adiabatic compression of an ideal gas with constant <span class=\"fl-inline\">\\gamma</span>, use <span class=\"fl-inline\">P\\rho^{-\\gamma}=\\mathrm{constant}</span>.</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">(\\partial P/\\partial\\rho)_S</span>.</p><p><b>(b) (3 points)</b> Express the sound speed in terms of absolute temperature and molar mass.</p><p><b>(c) (3 points)</b> Evaluate it for <span class=\"fl-inline\">\\gamma=1.40</span>, <span class=\"fl-inline\">T=293\\,\\mathrm K</span>, <span class=\"fl-inline\">\\mu=0.02897\\,\\mathrm{kg/mol}</span> and <span class=\"fl-inline\">R=8.314\\,\\mathrm{J/(mol\\,K)}</span>.</p><p><b>(d) (3 points)</b> Compare with the isothermal prediction and explain the physical difference.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
