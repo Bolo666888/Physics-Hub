@@ -123,13 +123,14 @@ Feynman.add('3-21', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>A vector potential changes suddenly while the wavefunction phase cannot jump instantly. What changes immediately?</p>",
+   "prompt": "<p>A physical pulse rapidly changes a spatially uniform <span class=\"fl-inline\">\\mathbf A</span> in a gauge with zero scalar potential. Suppose the phase gradient has no time to change appreciably. What happens during the pulse?</p>",
    "choices": [
     "Canonical and mechanical momenta both remain fixed because potentials cannot impart quantum impulse.",
     "The wavefunction density becomes negative wherever the new A points opposite to velocity.",
     "Only particle mass changes, preserving both momenta by redefining velocity.",
     "Mechanical momentum changes while canonical phase momentum initially remains fixed."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
@@ -140,7 +141,8 @@ Feynman.add('3-21', 'practice', {
     "The vector-potential terms produce a commutator proportional to B.",
     "Particle mass becomes an operator whose components fail to share eigenvectors.",
     "Probability normalization forces every pair of velocity components to be identical."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -151,7 +153,8 @@ Feynman.add('3-21', 'practice', {
     "The probability amplitude itself, including a measurable absolute phase at each point.",
     "The probability of a localized detection in the volume element.",
     "The number of distinct particles occupying the volume in one single-particle experiment."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -162,7 +165,8 @@ Feynman.add('3-21', 'practice', {
     "A classical scalar charge density with no phase or interference properties.",
     "The exact many-electron wavefunction written using only one three-dimensional coordinate.",
     "An order parameter encoding coherent pair density and phase."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
@@ -173,7 +177,8 @@ Feynman.add('3-21', 'practice', {
     "It carries charge magnitude <i>2e</i> and can join a coherent bosonic collective state.",
     "It is a tiny nonoverlapping molecule that must remain farther than one pair diameter from every other pair.",
     "It carries zero charge because opposite electron spins cancel electric charge."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -184,7 +189,8 @@ Feynman.add('3-21', 'practice', {
     "The electric field remains infinitely large while voltage becomes exactly zero.",
     "Phase rigidity and an energy gap suppress current-relaxing excitations.",
     "Cooper pairs have infinite mass and therefore cannot change their momentum."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
@@ -195,40 +201,44 @@ Feynman.add('3-21', 'practice', {
     "Magnetic flux present during cooling is always frozen exactly into every simply connected sample.",
     "The vector potential becomes identically zero in every possible gauge throughout the universe.",
     "Equilibrium magnetic field is expelled from the superconducting bulk."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
    "page": 7,
    "prompt": "<p>In the one-dimensional London model, how does magnetic field penetrate a superconducting half-space?</p>",
    "choices": [
-    "<i>B(x)=B(0)</i><span class=\"fl-inline\">e^{+x/\\lambda_L}</span>, growing without bound deep inside the sample.",
-    "<i>B(x)=B(0)</i><span class=\"fl-inline\">e^{-x/\\lambda_L}</span>.",
-    "<i>B(x)=B(0)(1-x/λ<sub>L</sub>)</i> at every depth, eventually becoming arbitrarily negative.",
-    "<i>B(x)=0</i> discontinuously at the surface for every finite superfluid density."
-   ]
+    "<span class=\"fl-inline\">B(x)=B(0)e^{x/\\lambda_L}</span>.",
+    "<span class=\"fl-inline\">B(x)=B(0)e^{-x/\\lambda_L}</span>.",
+    "<span class=\"fl-inline\">B(x)=B(0)(1-x/\\lambda_L)</span> at every depth.",
+    "<span class=\"fl-inline\">B(x)=0</span> for every <span class=\"fl-inline\">x&gt;0</span> at finite <span class=\"fl-inline\">\\lambda_L</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>What condition does single-valued superconducting phase impose around a closed loop?</p>",
+   "prompt": "<p>What condition does single-valuedness impose on the order-parameter phase along a closed loop on which its amplitude stays nonzero?</p>",
    "choices": [
-    "<i>∮</i> ∇ <i>θ· d</i> <b><i>l</i></b> <i>=2π n</i>.",
-    "<i>∮</i> ∇ <i>θ· d</i> <b><i>l</i></b> <i>=0</i> for every loop, including loops around a hole.",
-    "<i>∮ θ d</i> <b><i>l</i></b> <i>=h</i>, integrating phase itself into an action.",
-    "<i>∮</i> ∇ <i>θ· d</i> <b><i>l</i></b> <i>=2π/n</i>, allowing arbitrary fractional winding."
-   ]
+    "<span class=\"fl-inline\">\\oint\\nabla\\theta\\cdot d\\mathbf l=2\\pi n</span> for integer <span class=\"fl-inline\">n</span>.",
+    "<span class=\"fl-inline\">\\oint\\nabla\\theta\\cdot d\\mathbf l=0</span> for every loop.",
+    "<span class=\"fl-inline\">\\oint\\theta\\,dl=h</span>.",
+    "<span class=\"fl-inline\">\\oint\\nabla\\theta\\cdot d\\mathbf l=2\\pi/n</span> for arbitrary positive integer <span class=\"fl-inline\">n</span>."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-20",
    "page": 8,
    "prompt": "<p>What is the magnitude of the superconducting flux quantum for electron pairs?</p>",
    "choices": [
-    "<i>Φ<sub>0</sub>=h/e</i>, treating the mobile coherent charge as one unpaired electron.",
-    "<i>Φ<sub>0</sub>=2eh</i>, multiplying charge by action instead of dividing.",
-    "<i>Φ<sub>0</sub>=h/(2e)</i>.",
-    "<i>Φ<sub>0</sub>=</i>ℏ<i>/(4π e)</i>, losing the conversion from phase winding to one full cycle."
-   ]
+    "<span class=\"fl-inline\">\\Phi_0=h/e</span>.",
+    "<span class=\"fl-inline\">\\Phi_0=2eh</span>.",
+    "<span class=\"fl-inline\">\\Phi_0=h/(2e)</span>.",
+    "<span class=\"fl-inline\">\\Phi_0=\\hbar/(4\\pi e)</span>."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-21",

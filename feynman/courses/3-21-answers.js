@@ -102,101 +102,101 @@ Feynman.add('3-21', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 6,
-  "why": "<p>At the instant, <i>-i</i>ℏ ∇ <i>ψ</i> is continuous, while <i>p<sub>mech</sub>=p<sub>can</sub>-qA</i> changes by <i>-qΔ A</i>. Deeper check: Integrate the electric force over the rapid change and recover the mechanical-momentum impulse.</p>",
+  "why": "<p>In the stated gauge, take the phase gradient to be continuous during a very short pulse. The change in <span class=\"fl-inline\">\\boldsymbol\\pi=\\mathbf p_{\\rm can}-q\\mathbf A</span> is then <span class=\"fl-inline\">-q\\Delta\\mathbf A</span>.</p><p>For a spatially uniform pulse with negligible scalar-potential gradient, the electric impulse agrees.</p><span class=\"fl-display\">q\\int\\mathbf E\\,dt=-q\\int\\partial_t\\mathbf A\\,dt=-q\\Delta\\mathbf A.</span><p>A pure gauge change would transform the wavefunction phase as well and supply no physical impulse.</p>",
   "other": {
-   "A": "<p>A time-changing A produces an electric field and can impart mechanical impulse.</p>",
-   "B": "<p>Probability density remains nonnegative and is not set by vector direction.</p>",
-   "C": "<p>Mass is a fixed parameter in this model.</p>"
+   "A": "<p>A time-dependent vector potential in this gauge produces an electric field. That field supplies an impulse even if the magnetic field vanishes.</p>",
+   "B": "<p>The density is an absolute square. Reversing a current can leave the density unchanged.</p>",
+   "C": "<p>The pulse changes velocity through its electric force. No change in particle mass is required.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 6,
-  "why": "<p>With <b><i>π</i></b> <i>=</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b>, canonical commutators with coordinate-dependent A leave <i>i</i>ℏ <i>q</i> times the magnetic-field component. Deeper check: Connect the noncommutation to quantized cyclotron motion without deriving the full spectrum.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\pi_i=p_i-qA_i</span>. The canonical components commute and the potential components multiply, so only the cross commutators survive.</p><span class=\"fl-display\">[\\pi_x,\\pi_y]=i\\hbar q(\\partial_x A_y-\\partial_y A_x)</span><span class=\"fl-display\">=i\\hbar q B_z.</span><p>For uniform nonzero <span class=\"fl-inline\">B_z</span> these two transverse operators can be rescaled into a conjugate pair. Their squared sum in the kinetic energy has oscillator form, giving quantized cyclotron energy.</p>",
   "other": {
-   "A": "<p>Canonical derivatives still commute in ordinary Cartesian coordinates.</p>",
-   "C": "<p>Mass remains a scalar parameter.</p>",
-   "D": "<p>Normalization does not impose equality of velocity components.</p>"
+   "A": "<p>Ordinary mixed derivatives still commute on smooth test functions. The new terms arise from differentiating the potential.</p>",
+   "C": "<p>The commutator survives with a fixed scalar mass and depends on field and charge.</p>",
+   "D": "<p>Normalization fixes total probability and imposes no equality between velocity components.</p>"
   }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The Born rule predicts frequencies of localized outcomes from repeated identical preparations; density is not literal divisibility of one particle. Deeper check: Explain how many repetitions reconstruct the two-lobe density.</p>",
+  "why": "<p>Prepare the same normalized single-particle state <span class=\"fl-inline\">N</span> times. The expected count in a small detector cell is approximately <span class=\"fl-inline\">N|\\psi(\\mathbf r)|^2\\Delta V</span> if the density is nearly constant across the cell.</p><p>A two-lobe pattern emerges as the cell frequencies stabilize over many trials. Each trial gives one localized detection. A lobe carrying probability <span class=\"fl-inline\">p</span> has count fluctuations of order <span class=\"fl-inline\">\\sqrt{Np(1-p)}</span> for independent trials.</p>",
   "other": {
-   "A": "<p>Detection arrives in whole-particle charge units rather than fractional pieces of one event.</p>",
-   "B": "<p>The amplitude is <i>ψ</i>, while its absolute square discards absolute phase.</p>",
-   "D": "<p>A single-particle state does not count multiple particles.</p>"
+   "A": "<p>The same particle can be detected as a whole in either lobe. The weights specify the relative frequencies.</p>",
+   "B": "<p>The density is a squared magnitude and discards a common phase. An amplitude is complex and transforms under rephasing.</p>",
+   "D": "<p>A single-particle experiment gives one event or none in a specified cell. The probability is the expected cell occupancy, not an integer count in one run.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The complex field summarizes collective coherence of many overlapping pairs; its phase gradient controls current. Deeper check: Distinguish global phase convention from a measurable phase difference across a junction.</p>",
+  "why": "<p>In a condensate model the complex order parameter <span class=\"fl-inline\">\\sqrt{\\rho_s}e^{i\\theta}</span> summarizes the coherent carriers. Its squared magnitude can be normalized to a pair density. The combination <span class=\"fl-inline\">\\hbar\\nabla\\theta-q\\mathbf A</span> determines the flow.</p><p>A common constant phase shift cannot change a junction current. The gauge-invariant phase difference across the barrier, including its vector-potential integral, can.</p>",
   "other": {
-   "A": "<p>One electron cannot account for macroscopic pair density and stiffness.</p>",
-   "B": "<p>Removing phase would erase supercurrent, winding, and interference.</p>",
-   "C": "<p>An exact many-electron state depends on all particle coordinates or equivalent field variables.</p>"
+   "A": "<p>A one-electron probability density integrates to one. A condensate field describes a collective state.</p>",
+   "B": "<p>Two samples with the same density profile can have different phase gradients and different currents.</p>",
+   "C": "<p>The exact interacting state generally requires all electron coordinates and spins. The order parameter contains only selected collective information.</p>"
   }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Two correlated electrons contribute their charges while their combined quantum numbers permit bosonic collective behavior. Deeper check: Explain how the superfluid-density decrease affects penetration depth.</p>",
+  "why": "<p>Two electrons contribute <span class=\"fl-inline\">q_{\\rm pair}=(-e)+(-e)=-2e</span>. The conventional spin singlet has integer total spin, and overlapping pairs can share a macroscopic phase.</p><p>In the London relation <span class=\"fl-inline\">\\lambda_L^2=m/(\\mu_0\\rho_s q^2)</span>, a lower superfluid density increases the penetration length. Reducing <span class=\"fl-inline\">\\rho_s</span> to one-quarter at fixed carrier mass and charge doubles <span class=\"fl-inline\">\\lambda_L</span>.</p>",
   "other": {
-   "A": "<p>Pairing combines two electrons rather than changing one electron's charge.</p>",
-   "C": "<p>Conventional pairs are extended and strongly overlap in a dense electronic system.</p>",
-   "D": "<p>Spin cancellation does not cancel two equal negative electric charges.</p>"
+   "A": "<p>Cooling leaves each electron's charge unchanged. The coherent object contains two electrons.</p>",
+   "C": "<p>Conventional pairs can extend over many particle spacings and overlap strongly.</p>",
+   "D": "<p>Spin addition and electric charge addition are separate. Opposite spins do not remove either electron's charge.</p>"
   }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The coherent many-body state lacks accessible low-energy decay channels for the current under subcritical conditions. Deeper check: Discuss how temperature and sample geometry affect the phase-slip rate.</p>",
+  "why": "<p>A conventional superconducting current is tied to the collective phase. Below critical conditions the excitation gap suppresses low-energy quasiparticles and a change of winding requires a process such as a phase slip.</p><p>In a narrow wire, thermal activation over a free-energy barrier gives a rate factor <span class=\"fl-inline\">e^{-\\Delta F/(k_BT)}</span>. Warmer conditions favor activation, and a thinner cross section can lower the barrier. At low temperatures quantum phase slips can also matter.</p>",
   "other": {
-   "A": "<p>Interactions help create pairing and need not vanish.</p>",
-   "B": "<p>Zero resistance means no sustained voltage is required for steady current, not infinite field.</p>",
-   "D": "<p>Pairs have finite effective mass and respond dynamically.</p>"
+   "A": "<p>Interactions, including lattice-mediated attraction in conventional superconductors, help produce the paired state.</p>",
+   "B": "<p>Sustaining an ideal steady current requires no longitudinal voltage drop. A large driving field would change the motion.</p>",
+   "D": "<p>The carriers have finite inertia. The current can respond to applied fields.</p>"
   }
  },
  "MCQ-17": {
   "answer": "D",
   "page": 8,
-  "why": "<p>A perfect conductor can preserve initial flux, whereas a superconductor develops screening current and approaches a field-expelled equilibrium state. Deeper check: Explain why this thermodynamic history test separates superconductivity from ideal conductivity.</p>",
+  "why": "<p>Cool a simply connected sample in a sufficiently weak applied field. A perfectly conducting state could preserve its initial interior flux because zero electric field gives zero flux-change rate. A superconductor in equilibrium in the Meissner regime develops screening currents and expels the field from the bulk.</p><p>Comparing field cooling with cooling before applying the field distinguishes these mechanisms, provided trapping and vortices are absent.</p>",
   "other": {
-   "A": "<p>Persistent current is precisely possible after voltage is removed.</p>",
-   "B": "<p>Flux freezing is the perfect-conductor expectation that Meissner behavior goes beyond.</p>",
-   "C": "<p>Gauge choice can leave nonzero A even when bulk B is screened.</p>"
+   "A": "<p>A supercurrent may persist at zero voltage. The magnetic response distinguishes the equilibrium state.</p>",
+   "B": "<p>Retaining whatever flux was present describes ideal flux freezing. It misses expulsion upon entering the Meissner state.</p>",
+   "C": "<p>The vector potential is gauge dependent. The measured bulk magnetic field supplies the relevant test.</p>"
   }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The penetration equation has two exponentials; bounded bulk behavior selects the decaying solution with length <i>λ<sub>L</sub></i>. Deeper check: Compare penetration depth just below the transition with its low-temperature value.</p>",
+  "why": "<p>For <span class=\"fl-inline\">x&gt;0</span> into the sample the London equation is <span class=\"fl-inline\">B''=B/\\lambda_L^2</span>. The general solution contains both exponentials. Requiring bounded behavior deep inside removes the growing one, and the surface value fixes the other coefficient.</p><span class=\"fl-display\">B(x)=B(0)e^{-x/\\lambda_L}.</span><p>Just below the transition the superfluid density is small, so <span class=\"fl-inline\">\\lambda_L\\propto1/\\sqrt{\\rho_s}</span> is larger than at low temperature.</p>",
   "other": {
-   "A": "<p>The growing branch violates the thick-sample boundary condition.</p>",
-   "C": "<p>A linear approximation is valid only very near the surface and not globally.</p>",
-   "D": "<p>Finite penetration depth implies continuous nonzero field near the surface.</p>"
+   "A": "<p>The growing solution would be unbounded far from the applied field.</p>",
+   "C": "<p>This is the first-order surface expansion. It becomes inaccurate at depths comparable with the penetration length.</p>",
+   "D": "<p>Finite penetration gives a continuous decay in this model, with <span class=\"fl-inline\">B(\\lambda_L)=B(0)/e</span>.</p>"
   }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The order parameter must return to the same complex value, so its phase may change by any integer multiple of <i>2π</i>. Deeper check: Relate phase slips to voltage pulses through the phase-evolution relation.</p>",
+  "why": "<p>On a loop where the order parameter is nonzero, single-valuedness requires <span class=\"fl-inline\">e^{i\\Delta\\theta}=1</span>. Hence the phase can wind by <span class=\"fl-inline\">2\\pi n</span> with integer <span class=\"fl-inline\">n</span>.</p><p>Changing winding requires a breakdown of the phase description somewhere on the contour. For a <span class=\"fl-inline\">2\\pi</span> slip across a weak link, integrate <span class=\"fl-inline\">\\hbar\\dot\\delta=qV</span> to obtain a pulse area of magnitude <span class=\"fl-inline\">h/|q|</span>.</p>",
   "other": {
-   "B": "<p>Multiply connected loops can have nonzero integer winding.</p>",
-   "C": "<p>Phase is dimensionless and its direct line integral is not the winding relation.</p>",
-   "D": "<p>Single-valuedness selects integer multiples, not reciprocal fractions.</p>"
+   "B": "<p>A loop around a hole can carry nonzero integer winding even though the complex field returns to itself.</p>",
+   "C": "<p>Phase is dimensionless. Integrating the phase itself against length cannot yield an action.</p>",
+   "D": "<p>A fractional turn generally fails to restore the original complex amplitude.</p>"
   }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Zero-current phase winding gives <i>|q<sub>pair</sub>|Φ=nh</i>, and <i>|q<sub>pair</sub>|=2e</i>. Deeper check: Explain how the measured period supports charge-<i>2e</i> pairing.</p>",
+  "why": "<p>Deep in a thick superconducting ring the mechanical circulation can be neglected, leaving <span class=\"fl-inline\">q\\Phi=nh</span>. Adjacent windings then differ in flux magnitude by</p><span class=\"fl-display\">\\Phi_0=\\frac{h}{|q|}=\\frac{h}{2e}.</span><p>A measured period half that expected for charge magnitude <span class=\"fl-inline\">e</span> supports a coherently transported charge magnitude <span class=\"fl-inline\">2e</span>. If circulation is appreciable the exact integer condition applies to the fluxoid.</p>",
   "other": {
-   "A": "<p>An h/e period would correspond to coherent charge magnitude e in this simple derivation.</p>",
-   "B": "<p>The product has wrong flux dimensions.</p>",
-   "D": "<p>Since <i>h=2π</i>ℏ, one quantum is <i>2π</i>ℏ<i>/(2e)=h/(2e)</i>, not the smaller value.</p>"
+   "A": "<p>This is the period associated with one elementary charge in the same winding argument.</p>",
+   "B": "<p>Magnetic flux has units of action per charge. Multiplying by charge gives different units.</p>",
+   "D": "<p>A full phase turn supplies <span class=\"fl-inline\">2\\pi\\hbar=h</span>, so the factor of <span class=\"fl-inline\">2\\pi</span> belongs in the numerator when using <span class=\"fl-inline\">\\hbar</span>.</p>"
   }
  },
  "MCQ-21": {
