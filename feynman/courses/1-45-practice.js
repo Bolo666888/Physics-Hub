@@ -604,25 +604,29 @@ Feynman.add('1-45', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Two-variable calculus and state changes",
-   "prompt": "<p><b>(a) (3 points)</b> For <i>f(x,y)=x<sup>2</sup>y+e<sup>y</sup></i>, calculate both first partial derivatives.</p><p><b>(b) (3 points)</b> Evaluate them at <i>(x,y)=(2,0)</i>.</p><p><b>(c) (3 points)</b> Use the total differential to estimate <i>Δ f</i> for <i>Δ x=0.010</i>, <i>Δ y=-0.020</i>.</p><p><b>(d) (3 points)</b> Explain why a path that changes both variables cannot be described by only one partial derivative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> For <span class=\"fl-inline\">f(x,y)=x^2y+e^y</span>, calculate both first partial derivatives.</p><p><b>(b) (3 points)</b> Evaluate them at <span class=\"fl-inline\">(x,y)=(2,0)</span>.</p><p><b>(c) (3 points)</b> Use the total differential there to estimate <span class=\"fl-inline\">\\Delta f</span> for <span class=\"fl-inline\">\\Delta x=0.010</span> and <span class=\"fl-inline\">\\Delta y=-0.020</span>.</p><p><b>(d) (3 points)</b> Explain why one partial derivative generally cannot describe a path that changes both variables.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Internal-energy differential",
-   "prompt": "<p><b>(a) (3 points)</b> Write the total differential of <i>U(T,V)</i> and identify <i>C<sub>V</sub></i>.</p><p><b>(b) (3 points)</b> Given <i>C<sub>V</sub>=30.0 J K<sup>−1</sup></i> and <i>(∂ U/∂ V)<sub>T</sub>=2.00×10<sup>5</sup> J m<sup>−3</sup></i>, estimate <i>Δ U</i> for <i>Δ T=1.50 K</i>, <i>Δ V=2.00×10<sup>−5</sup> m<sup>3</sup></i>.</p><p><b>(c) (3 points)</b> State the first-law sign convention used in the chapter.</p><p><b>(d) (3 points)</b> Explain why <i>(∂ U/∂ V)<sub>T</sub></i> cannot generally be replaced by <i>-P</i>.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write the total differential of <span class=\"fl-inline\">U(T,V)</span> and identify <span class=\"fl-inline\">C_V</span>.</p><p><b>(b) (3 points)</b> Given <span class=\"fl-inline\">C_V=30.0\\,\\mathrm{J/K}</span> and <span class=\"fl-inline\">(\\partial U/\\partial V)_T=2.00\\times10^5\\,\\mathrm{J/m^3}</span>, estimate <span class=\"fl-inline\">\\Delta U</span> for <span class=\"fl-inline\">\\Delta T=1.50\\,\\mathrm K</span> and <span class=\"fl-inline\">\\Delta V=2.00\\times10^{-5}\\,\\mathrm{m^3}</span>.</p><p><b>(c) (3 points)</b> State the first-law sign convention used here.</p><p><b>(d) (3 points)</b> Explain why <span class=\"fl-inline\">(\\partial U/\\partial V)_T</span> cannot generally be replaced by <span class=\"fl-inline\">-P</span>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Infinitesimal Carnot derivation",
-   "prompt": "<p><b>(a) (3 points)</b> Describe the four boundaries of the narrow reversible cycle in the pressure-volume plane.</p><p><b>(b) (3 points)</b> Show that its geometric work is approximately <i>dP dV</i>.</p><p><b>(c) (3 points)</b> Use the reversible efficiency <i>dT/T</i> to derive <i>δ Q<sub>T</sub>=T(∂ P/∂ T)<sub>V</sub>dV</i>.</p><p><b>(d) (3 points)</b> Combine this result with the first law to derive <i>(∂ U/∂ V)<sub>T</sub>=T(∂ P/∂ T)<sub>V</sub>-P</i>.</p>"
+   "prompt": "<p>A reversible engine runs between <span class=\"fl-inline\">T</span> and <span class=\"fl-inline\">T-dT</span> with <span class=\"fl-inline\">dT&gt;0</span>. Take the hot leg to be an expansion by <span class=\"fl-inline\">dV&gt;0</span> and the thermal pressure slope to be positive.</p><p><b>(a) (3 points)</b> Describe the four boundaries of its narrow cycle in the pressure–volume plane.</p><p><b>(b) (3 points)</b> Show that its leading geometric work is <span class=\"fl-inline\">dP\\,dV</span> and specify how <span class=\"fl-inline\">dP</span> is measured.</p><p><b>(c) (3 points)</b> Use the reversible efficiency to derive <span class=\"fl-inline\">\\delta Q_T=T(\\partial P/\\partial T)_VdV</span>.</p><p><b>(d) (3 points)</b> Combine this with the first law to derive <span class=\"fl-inline\">(\\partial U/\\partial V)_T=T(\\partial P/\\partial T)_V-P</span>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Real-fluid equation of state",
-   "prompt": "<p><b>(a) (3 points)</b> For one mole with <i>P=RT/(V-b)-a/V<sup>2</sup></i>, calculate <i>(∂ P/∂ T)<sub>V</sub></i>.</p><p><b>(b) (3 points)</b> Use the fundamental identity to obtain <i>(∂ U/∂ V)<sub>T</sub></i>.</p><p><b>(c) (3 points)</b> Integrate the volume dependence to write the most general <i>U(T,V)</i>.</p><p><b>(d) (3 points)</b> Interpret why <i>a</i> remains while <i>b</i> cancels, and recover the ideal-gas limit.</p>"
+   "prompt": "<p>One mole obeys <span class=\"fl-inline\">P=RT/(V-b)-a/V^2</span> with constant <span class=\"fl-inline\">a,b</span> and <span class=\"fl-inline\">V&gt;b</span>.</p><p><b>(a) (3 points)</b> Calculate <span class=\"fl-inline\">(\\partial P/\\partial T)_V</span>.</p><p><b>(b) (3 points)</b> Obtain <span class=\"fl-inline\">(\\partial U/\\partial V)_T</span> from the thermal pressure identity.</p><p><b>(c) (3 points)</b> Integrate the volume dependence to find the general form of <span class=\"fl-inline\">U(T,V)</span>.</p><p><b>(d) (3 points)</b> Interpret why <span class=\"fl-inline\">a</span> remains while <span class=\"fl-inline\">b</span> cancels and recover the ideal-gas limit.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
