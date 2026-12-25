@@ -632,19 +632,22 @@ Feynman.add('3-06', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Deriving the z half angle",
-   "prompt": "<p>Assume a continuous diagonal transformation for passive rotations about <i>z</i>, with unchanged <i>z</i>-basis probabilities.</p><p><b>(a) (3 points)</b> Parameterize the most general continuous diagonal unitary consistent with unchanged <i>z</i> probabilities.</p><p><b>(b) (3 points)</b> Use composition and transverse analyzer consistency to determine the phase coefficient.</p><p><b>(c) (3 points)</b> Evaluate the resulting matrices at <i>2π</i> and <i>4π</i>.</p><p><b>(d) (3 points)</b> Replace the half-angle coefficient by one and show which analyzer prediction fails.</p>"
+   "prompt": "<p>Assume a continuous diagonal transformation for passive rotations about <i>z</i>, with unchanged <i>z</i>-basis probabilities.</p><p><b>(a) (3 points)</b> Parameterize the most general continuous diagonal unitary consistent with unchanged <i>z</i> probabilities.</p><p><b>(b) (3 points)</b> Use composition and transverse analyzer consistency to determine the phase coefficient.</p><p><b>(c) (3 points)</b> Evaluate the resulting matrices at <i>2π</i> and <i>4π</i>.</p><p><b>(d) (3 points)</b> Replace the half-angle coefficient by one and show which analyzer prediction fails.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Two-pi interferometry",
-   "prompt": "<p>A coherent particle beam splits into reference and spin-control arms. In the second arm, a calibrated magnetic pulse implements the active spin unitary <span class=\"fl-inline\">U_{\\hat{\\mathbf n}}</span><i>(2π)=-I</i>; ordinary dynamical path phase is separately matched to the reference.</p><p><b>(a) (3 points)</b> Specify a Hamiltonian-controlled physical <i>2π</i> spin rotation in only one coherent path and identify calibrated phases.</p><p><b>(b) (3 points)</b> Derive the relative path amplitude after the spin operation.</p><p><b>(c) (3 points)</b> Calculate both recombined-port probabilities as functions of an adjustable reference phase.</p><p><b>(d) (3 points)</b> Destroy path coherence and show algebraically why the spinor sign can no longer be observed.</p>"
+   "prompt": "<p>A coherent particle beam splits into reference and spin-control arms. In the second arm, a calibrated magnetic pulse implements the active spin unitary <span class=\"fl-inline\">U_{\\hat{\\mathbf n}}</span><i>(2π)=-I</i>; ordinary dynamical path phase is separately matched to the reference.</p><p><b>(a) (3 points)</b> Specify a Hamiltonian-controlled physical <i>2π</i> spin rotation in only one coherent path and identify calibrated phases.</p><p><b>(b) (3 points)</b> Derive the relative path amplitude after the spin operation.</p><p><b>(c) (3 points)</b> Calculate both recombined-port probabilities as functions of an adjustable reference phase.</p><p><b>(d) (3 points)</b> Destroy path coherence and show algebraically why the spinor sign can no longer be observed.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Y-axis half turn",
-   "prompt": "<p>Two identical analyzers differ by a passive <i>180<sup>°</sup></i> rotation about <i>y</i>.</p><p><b>(a) (3 points)</b> Use rotated-axis labels to determine which <i>z</i> channels exchange under a passive <i>180<sup>°</sup></i> turn.</p><p><b>(b) (3 points)</b> Derive the relative sign from continuity and the requirement that two half turns give <i>-I</i>.</p><p><b>(c) (3 points)</b> Apply the matrix twice and verify normalization and the <i>2π</i> endpoint.</p><p><b>(d) (3 points)</b> Rephase one basis ket and show why the relocated minus sign changes no closed probability.</p>"
+   "prompt": "<p>Two identical analyzers differ by a passive <i>180<sup>°</sup></i> rotation about <i>y</i>.</p><p><b>(a) (3 points)</b> Use rotated-axis labels to determine which <i>z</i> channels exchange under a passive <i>180<sup>°</sup></i> turn.</p><p><b>(b) (3 points)</b> Derive the relative sign from continuity and the requirement that two half turns give <i>-I</i>.</p><p><b>(c) (3 points)</b> Apply the matrix twice and verify normalization and the <i>2π</i> endpoint.</p><p><b>(d) (3 points)</b> Rephase one basis ket and show why the relocated minus sign changes no closed probability.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
