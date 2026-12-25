@@ -674,37 +674,43 @@ Feynman.add('2-41', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Cylinder regime map",
-   "prompt": "<p>A cylinder experiment sweeps Reynolds number over many decades.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>A long circular cylinder is held perpendicular to a steady stream. Speed is increased over a wide range with fluid properties and cylinder diameter fixed.</p><p><b>(a) (3 points)</b> Define the Reynolds number and drag coefficient and identify the source of wall vorticity.</p><p><b>(b) (3 points)</b> Describe the sequence from creeping flow to an irregular wake.</p><p><b>(c) (3 points)</b> Relate the sequence to the measured mean drag and lift fluctuations, including the drag crisis.</p><p><b>(d) (3 points)</b> Explain why onset values can differ between experiments.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Vortex-shedding force",
-   "prompt": "<p>An elastic cable sits in a Kármán wake.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>An elastic cable lies in the wake of a cylinder of diameter <span class=\"fl-inline\">D=0.10\\,\\mathrm m</span>. At <span class=\"fl-inline\">V=5.0\\,\\mathrm{m/s}</span> the measured Strouhal number is <span class=\"fl-inline\">0.20</span>. One cable mode has frequency <span class=\"fl-inline\">10\\,\\mathrm{Hz}</span>.</p><p><b>(a) (3 points)</b> Explain the alternating transverse forcing.</p><p><b>(b) (3 points)</b> Calculate the shedding frequency.</p><p><b>(c) (3 points)</b> Assess the possibility of a large response.</p><p><b>(d) (3 points)</b> Predict the effect of changing cable tension or fitting a helical strake to the cylinder.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Drag crisis",
-   "prompt": "<p>A smooth cylinder enters a regime where measured drag coefficient drops sharply.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>A smooth circular cylinder shows a sharp decline in drag coefficient as speed increases.</p><p><b>(a) (3 points)</b> Identify a change in the boundary layer that can cause it.</p><p><b>(b) (3 points)</b> Explain how momentum transfer affects separation in an adverse pressure gradient.</p><p><b>(c) (3 points)</b> Connect separation to base pressure and the total drag.</p><p><b>(d) (3 points)</b> Predict what surface roughness might change and propose a test.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Boundary-layer scaling",
-   "prompt": "<p>Flow of speed <i>V</i> passes a plate over length <i>L</i>.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>A uniform stream of speed <span class=\"fl-inline\">V</span> flows along a smooth flat plate. At distance <span class=\"fl-inline\">L</span> the attached layer is thin and laminar. Assume a negligible outer pressure gradient.</p><p><b>(a) (3 points)</b> Estimate advection and viscous diffusion of streamwise momentum.</p><p><b>(b) (3 points)</b> Balance the estimates to find a thickness scale <span class=\"fl-inline\">\\delta</span>.</p><p><b>(c) (3 points)</b> Obtain the relative thickness and wall shear in terms of Reynolds number.</p><p><b>(d) (3 points)</b> Explain the limitations near separation or transition.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Zero-viscosity singularity",
-   "prompt": "<p>A solver sets <i>η=0</i> before imposing a solid wall.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>A flow calculation sets <span class=\"fl-inline\">\\eta=0</span> before applying the boundary condition at a stationary solid wall. The outer stream has speed <span class=\"fl-inline\">V</span> and length scale <span class=\"fl-inline\">L</span>.</p><p><b>(a) (3 points)</b> Identify the lost spatial derivative and wall condition.</p><p><b>(b) (3 points)</b> Estimate the viscous acceleration for <span class=\"fl-inline\">\\delta^2\\sim\\nu L/V</span>.</p><p><b>(c) (3 points)</b> Compare the small-viscosity velocity field with the exact inviscid solution.</p><p><b>(d) (3 points)</b> Design a numerical comparison that resolves both the wall layer and the outer stream.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Vorticity diffusion",
-   "prompt": "<p>An initially sharp shear layer evolves in a viscous incompressible fluid.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>An initially narrow shear layer spreads in an incompressible Newtonian fluid of constant density with <span class=\"fl-inline\">\\nu=10^{-6}\\,\\mathrm{m^2/s}</span>. The body force is conservative.</p><p><b>(a) (3 points)</b> Take the curl of the momentum equation.</p><p><b>(b) (3 points)</b> Compare diffusion distance with advection at speed <span class=\"fl-inline\">0.10\\,\\mathrm{m/s}</span> after <span class=\"fl-inline\">1\\,\\mathrm s</span>.</p><p><b>(c) (3 points)</b> Explain how diffusion can matter even at small viscosity.</p><p><b>(d) (3 points)</b> Estimate a diffusion time across a <span class=\"fl-inline\">2\\,\\mathrm{mm}</span> gap.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
