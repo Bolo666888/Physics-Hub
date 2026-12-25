@@ -243,13 +243,14 @@ Feynman.add('3-18', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>For coupling spin one with spin one-half, which coefficient magnitudes commonly appear?</p>",
+   "prompt": "<p>Couple spin one and spin one-half at total projection <span class=\"fl-inline\">M=1/2</span>. Which two nonzero coefficient magnitudes occur when the coupled states are expanded in the product basis?</p>",
    "choices": [
-    "<i>2/3</i> and <i>1/3</i> as amplitudes.",
-    "<i>√(2/3)</i> and <i>√(1/3)</i>.",
-    "Only <i>1/√(2)</i> for all states.",
-    "Unnormalized integers two and one."
-   ]
+    "<span class=\"fl-inline\">2/3</span> and <span class=\"fl-inline\">1/3</span>.",
+    "<span class=\"fl-inline\">\\sqrt{2/3}</span> and <span class=\"fl-inline\">\\sqrt{1/3}</span>.",
+    "<span class=\"fl-inline\">1/\\sqrt2</span> for both.",
+    "<span class=\"fl-inline\">2</span> and <span class=\"fl-inline\">1</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
@@ -260,7 +261,8 @@ Feynman.add('3-18', 'practice', {
     "<i>2j+1</i>.",
     "An experimentally measured variable number.",
     "<i>2j</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-23",
@@ -271,18 +273,20 @@ Feynman.add('3-18', 'practice', {
     "It constructs the spin-<i>j</i> representation, not that every spin-<i>j</i> particle is composite.",
     "It replaces angular momentum by classical arrows.",
     "It makes constituent spinors directly observable in every system."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Why is <i>|R,↑</i>⟩ not a parity eigenstate?</p>",
+   "prompt": "<p>The arrows denote propagation along and against the <span class=\"fl-inline\">z</span> axis. Why is a single <span class=\"fl-inline\">|R,\\uparrow\\rangle</span> mode not a parity eigenstate?</p>",
    "choices": [
     "Parity leaves direction and helicity separately fixed.",
     "Parity maps it to a counterpropagating <i>|L,↓</i>⟩-type state.",
     "Circular photons have no parity transformation.",
     "It is already both even and odd."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-25",
@@ -293,62 +297,68 @@ Feynman.add('3-18', 'practice', {
     "Material parity is undefined whenever a photon is emitted.",
     "Both states must be odd.",
     "Initial and final material states have the same parity."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>At <i>θ=0</i>, which helicity survives?</p>",
+   "prompt": "<p>For the E1 transition <span class=\"fl-inline\">j=1,m=+1</span> to <span class=\"fl-inline\">j=0</span>, which photon helicity survives at <span class=\"fl-inline\">\\theta=0</span>?</p>",
    "choices": [
     "Left helicity only.",
     "Both with equal amplitude.",
     "Right helicity only.",
     "Neither because axial emission is forbidden."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>A circular analyzer selects only the right channel. What pattern does it see?</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">j=1,m=+1</span> emitter makes an E1 transition to <span class=\"fl-inline\">j=0</span>. What angular pattern does an ideal right-helicity analyzer see?</p>",
    "choices": [
-    "<i>1+cos<sup>2</sup>θ</i> unchanged.",
-    "<i>(1+cosθ)<sup>2</sup>/4</i> up to scale.",
-    "<i>sin<sup>2</sup>θ</i>.",
-    "Exactly one count at every angle."
-   ]
+    "<span class=\"fl-inline\">1+\\cos^2\\theta</span> up to scale.",
+    "<span class=\"fl-inline\">(1+\\cos\\theta)^2/4</span> up to scale.",
+    "<span class=\"fl-inline\">\\sin^2\\theta</span> up to scale.",
+    "An isotropic count rate."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What parity relation characterizes an ideal magnetic-dipole transition?</p>",
+   "prompt": "<p>A resolved gamma line between parity eigenstates contains an M1 component and might also contain E2. Which material parity relation does the M1 component require?</p>",
    "choices": [
     "The material parities are the same.",
     "They are necessarily opposite.",
     "Parity is always violated.",
     "Only the photon parity is compared."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>In the same declared geometry, at <i>θ=π/2</i>, what happens to the transverse in-plane analyzer channel <b><i>ε</i></b><i><sub>∥</sub> =(0,0,-1)</i>?</p>",
+   "prompt": "<p>An isotropic dipole scatters <span class=\"fl-inline\">x</span>-polarized light incident along <span class=\"fl-inline\">z</span> into the <span class=\"fl-inline\">xz</span> plane. At <span class=\"fl-inline\">\\theta=\\pi/2</span>, what happens to the channel <span class=\"fl-inline\">\\boldsymbol\\epsilon_\\parallel=(0,0,-1)</span>?</p>",
    "choices": [
     "Its amplitude is maximal.",
     "Its amplitude and probability vanish.",
     "Its probability is negative.",
     "Only its global phase changes."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>An anisotropic perturbation makes the two route magnitudes unequal. What occurs?</p>",
+   "prompt": "<p>Two coherent routes to a perpendicular scattering analyzer normally cancel. An anisotropic perturbation changes their relative magnitudes while keeping their opposite phases. What occurs?</p>",
    "choices": [
     "The perpendicular-channel null fills in.",
     "The cancellation remains exact by normalization.",
     "All scattering stops.",
     "The outgoing photon becomes longitudinal."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",

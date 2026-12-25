@@ -202,101 +202,101 @@ Feynman.add('3-18', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Ladder action and normalization yield square-root probabilities, not probabilities used directly as amplitudes. Deeper check: Check orthogonality of the two <i>M=1/2</i> totals.</p>",
+  "why": "<p>Lowering the stretched state gives relative coefficients <span class=\"fl-inline\">\\sqrt2:1</span> for the products <span class=\"fl-inline\">(0,+1/2)</span> and <span class=\"fl-inline\">(1,-1/2)</span>. Divide by the length <span class=\"fl-inline\">\\sqrt3</span>. In this order one allowed pair of coupled vectors is</p><span class=\"fl-display\">v_{3/2}=(\\sqrt{2/3},\\sqrt{1/3}),</span><span class=\"fl-display\">v_{1/2}=(\\sqrt{1/3},-\\sqrt{2/3}).</span><p>The inner product vanishes. Both vectors have unit norm, and their squared components give the two possible product probabilities.</p>",
   "other": {
-   "A": "<p>The alternative \"<i>2/3</i> and <i>1/3</i> as amplitudes\" combines coherent routes or detected polarization records incorrectly. In spin-one plus spin-half coefficients, the complete-event amplitude instead gives \"<i>√(2/3)</i> and <i>√(1/3)</i>.\"</p>",
-   "C": "<p>The absolute claim \"Only <i>1/√(2)</i> for all states\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from spin-one plus spin-half coefficients is \"<i>√(2/3)</i> and <i>√(1/3)</i>.\"</p>",
-   "D": "<p>The claim \"Unnormalized integers two and one\" changes a preparation, symmetry, or distinguishable final-state record that spin-one plus spin-half coefficients holds fixed. The explicit construction yields \"<i>√(2/3)</i> and <i>√(1/3)</i>.\"</p>"
+   "A": "<p>These numbers are probabilities. Their squares sum to <span class=\"fl-inline\">5/9</span>, so the proposed vector has insufficient norm.</p>",
+   "C": "<p>Equal weights would require equal lowering coefficients for the two spins. Here those coefficients differ by <span class=\"fl-inline\">\\sqrt2</span>.</p>",
+   "D": "<p>The vector has squared length five. Even after normalization its amplitude ratio would be two.</p>"
   }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 10,
-  "why": "<p>A fully symmetric product of <i>2j</i> two-component spinors has <i>2j+1</i> magnetic populations. Deeper check: Compute the number of placements.</p>",
+  "why": "<p>Each of <span class=\"fl-inline\">n</span> up spinors contributes <span class=\"fl-inline\">1/2</span> to the stretched projection. Setting <span class=\"fl-inline\">n/2=j</span> gives <span class=\"fl-inline\">n=2j</span>. For projection <span class=\"fl-inline\">m</span>, choose <span class=\"fl-inline\">j+m</span> up positions among those <span class=\"fl-inline\">2j</span> slots.</p><span class=\"fl-display\">N_m=\\binom{2j}{j+m}.</span><p>For <span class=\"fl-inline\">j=2,m=0</span> the six placements combine into one normalized symmetric state with equal coefficients <span class=\"fl-inline\">1/\\sqrt6</span>.</p>",
   "other": {
-   "A": "<p>The numerical or algebraic form \"<i>j</i>\" fails normalization or a special-angle check. Evaluating symmetric-spinor population count produces \"<i>2j</i>.\"</p>",
-   "B": "<p>The numerical or algebraic form \"<i>2j+1</i>\" fails normalization or a special-angle check. Evaluating symmetric-spinor population count produces \"<i>2j</i>.\"</p>",
-   "C": "<p>The claim \"An experimentally measured variable number\" changes a preparation, symmetry, or distinguishable final-state record that symmetric-spinor population count holds fixed. The explicit construction yields \"<i>2j</i>.\"</p>"
+   "A": "<p>For half-odd-integer <span class=\"fl-inline\">j</span> this would give a fractional number of factors.</p>",
+   "B": "<p>This counts the allowed values of <span class=\"fl-inline\">m</span>. The number of spinors is smaller by one.</p>",
+   "C": "<p>The construction fixes the number algebraically once the representation is chosen.</p>"
   }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Equivalent group representations can be built from abstract tensor factors without asserting a microscopic ontology. Deeper check: Give another mathematical realization of a representation.</p>",
+  "why": "<p>A symmetric tensor of <span class=\"fl-inline\">2j</span> spinors has one independent vector for each allowed up count. Rotations mix these <span class=\"fl-inline\">2j+1</span> vectors just as they mix a spin-<span class=\"fl-inline\">j</span> basis. For instance, the symmetric pair and the three spherical components of an ordinary vector both realize spin one.</p>",
   "other": {
-   "A": "<p>The absolute claim \"It proves all nuclei contain exactly <i>2j</i> electrons\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from representation versus compositeness is \"It constructs the spin-<i>j</i> representation, not that every spin-<i>j</i> particle is composite.\"</p>",
-   "C": "<p>The statement \"It replaces angular momentum by classical arrows\" violates angular-momentum addition or magnetic-substate counting. The construction in representation versus compositeness yields \"It constructs the spin-<i>j</i> representation, not that every spin-<i>j</i> particle is composite.\"</p>",
-   "D": "<p>The statement \"It makes constituent spinors directly observable in every system\" violates angular-momentum addition or magnetic-substate counting. The construction in representation versus compositeness yields \"It constructs the spin-<i>j</i> representation, not that every spin-<i>j</i> particle is composite.\"</p>"
+   "A": "<p>Total spin fixes how a system transforms. It cannot determine the numbers and species of particles inside a nucleus.</p>",
+   "C": "<p>The construction retains phases, linear superposition and noncommuting rotation generators.</p>",
+   "D": "<p>An operator on a formal tensor factor need not correspond to any separately accessible physical measurement.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Momentum reverses while axial angular momentum does not, so the helicity relative to motion changes. Deeper check: Apply parity twice.</p>",
+  "why": "<p>Helicity measures spin along momentum. Under parity the axial spin stays fixed and the momentum reverses, so <span class=\"fl-inline\">|R,\\uparrow\\rangle</span> maps into a different mode <span class=\"fl-inline\">|L,\\downarrow\\rangle</span> up to phase. Applying parity twice restores the original ket because <span class=\"fl-inline\">\\mathcal P^2=1</span>.</p><p>With phases chosen so inversion simply swaps the modes, their sum and difference are the two parity eigenvectors.</p>",
   "other": {
-   "A": "<p>The alternative \"Parity leaves direction and helicity separately fixed\" combines the wrong photon polarization or propagation-axis label. Applying complete photon parity state gives \"Parity maps it to a counterpropagating <i>|L,↓</i>⟩-type state.\"</p>",
-   "C": "<p>The alternative \"Circular photons have no parity transformation\" combines the wrong photon polarization or propagation-axis label. Applying complete photon parity state gives \"Parity maps it to a counterpropagating <i>|L,↓</i>⟩-type state.\"</p>",
-   "D": "<p>The claim \"It is already both even and odd\" assigns parity to an incomplete directional state or uses the wrong multipole rule. Under complete photon parity state, \"Parity maps it to a counterpropagating <i>|L,↓</i>⟩-type state\" follows.</p>"
+   "A": "<p>Inversion reverses momentum and hence the sign of its projection onto a fixed spin.</p>",
+   "C": "<p>Parity acts on circular modes by swapping the direction and the helicity. Being mapped to another mode is a valid transformation.</p>",
+   "D": "<p>A nonzero eigenket of parity can have only one eigenvalue. A traveling mode has components in both eigenspaces.</p>"
   }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The magnetic multipole operator is parity even for M1. Deeper check: Design a polarization observable for mixing.</p>",
+  "why": "<p>Both orbital and spin angular momentum are axial, so the M1 operator is even. Its matrix element satisfies <span class=\"fl-inline\">M_{fi}=\\pi_f\\pi_i M_{fi}</span>. A nonzero M1 line thus connects equal material parities.</p><p>To investigate an allowed M1 and E2 mixture from aligned nuclei, compare parallel and perpendicular linear counts versus angle. Their normalized difference can contain interference between the two amplitudes in each analyzer.</p>",
   "other": {
-   "A": "<p>The claim \"They must have opposite parity as in E1\" assigns parity to an incomplete directional state or uses the wrong multipole rule. Under multipole parity selection, \"Initial and final material states have the same parity\" follows.</p>",
-   "B": "<p>The alternative \"Material parity is undefined whenever a photon is emitted\" combines the wrong photon polarization or propagation-axis label. Applying multipole parity selection gives \"Initial and final material states have the same parity.\"</p>",
-   "C": "<p>The claim \"Both states must be odd\" assigns parity to an incomplete directional state or uses the wrong multipole rule. Under multipole parity selection, \"Initial and final material states have the same parity\" follows.</p>"
+   "A": "<p>An E1 operator contains a polar vector and changes sign under inversion. The M1 operator is even.</p>",
+   "B": "<p>Definite material parities can be assigned to the levels before and after emission when their Hamiltonian preserves inversion.</p>",
+   "C": "<p>Equal parity includes even-to-even as well as odd-to-odd transitions.</p>"
   }
  },
  "MCQ-26": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The right amplitude becomes <i>a</i> and the left becomes zero. Deeper check: Reverse initial <i>m</i>.</p>",
+  "why": "<p>On the forward axis the photon direction and the quantization axis coincide. The daughter carries no projection, so the photon must carry <span class=\"fl-inline\">+\\hbar</span> for the prepared <span class=\"fl-inline\">m=+1</span> state.</p><p>Substituting <span class=\"fl-inline\">\\cos\\theta=1</span> gives <span class=\"fl-inline\">(A_R,A_L)=(a,0)</span>. Reversing the initial projection to <span class=\"fl-inline\">m=-1</span> selects left helicity instead.</p>",
   "other": {
-   "A": "<p>The alternative \"Left helicity only\" combines the wrong photon polarization or propagation-axis label. Applying E1 spin-one rotation amplitudes gives \"Right helicity only.\"</p>",
-   "B": "<p>The alternative \"Both with equal amplitude\" combines coherent routes or detected polarization records incorrectly. In E1 spin-one rotation amplitudes, the complete-event amplitude instead gives \"Right helicity only.\"</p>",
-   "D": "<p>The claim \"Neither because axial emission is forbidden\" changes a preparation, symmetry, or distinguishable final-state record that E1 spin-one rotation amplitudes holds fixed. The explicit construction yields \"Right helicity only.\"</p>"
+   "A": "<p>A forward left-helicity photon carries the wrong projection for this initial state.</p>",
+   "B": "<p>Equal magnitudes occur at right angles, where the two half-angle factors agree.</p>",
+   "D": "<p>The axial node is associated with an initial <span class=\"fl-inline\">m=0</span> state. The present source can emit forward.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Polarization resolution prevents summing the left probability and retains the helicity-specific square. Deeper check: Compare forward and backward analyzer counts.</p>",
+  "why": "<p>The right-helicity filter retains the amplitude <span class=\"fl-inline\">a(1+\\cos\\theta)/2</span>. Square this component alone.</p><span class=\"fl-display\">I_R=|a|^2(1+\\cos\\theta)^2/4.</span><p>Relative to the forward rate, the rates at <span class=\"fl-inline\">90^\\circ</span> and <span class=\"fl-inline\">180^\\circ</span> are <span class=\"fl-inline\">1/4</span> and zero. The backward intensity in an unfiltered measurement is supplied by left helicity.</p>",
   "other": {
-   "A": "<p>The alternative \"<i>1+cos<sup>2</sup>θ</i> unchanged\" combines coherent routes or detected polarization records incorrectly. In polarization-resolved E1 emission, the complete-event amplitude instead gives \"<i>(1+cosθ)<sup>2</sup>/4</i> up to scale.\"</p>",
-   "C": "<p>The alternative \"<i>sin<sup>2</sup>θ</i>\" combines coherent routes or detected polarization records incorrectly. In polarization-resolved E1 emission, the complete-event amplitude instead gives \"<i>(1+cosθ)<sup>2</sup>/4</i> up to scale.\"</p>",
-   "D": "<p>The absolute claim \"Exactly one count at every angle\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from polarization-resolved E1 emission is \"<i>(1+cosθ)<sup>2</sup>/4</i> up to scale.\"</p>"
+   "A": "<p>This is the sum over both orthogonal helicities. The filter discards the left component.</p>",
+   "C": "<p>This would predict zero forward counts precisely where the right channel is strongest.</p>",
+   "D": "<p>Even after selection the overlap of the initial spin state with the photon-axis basis depends on direction.</p>"
   }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The magnetic dipole is axial and parity even. Deeper check: Diagnose a mixed-multipole line.</p>",
+  "why": "<p>M1 emission connects equal parities because the magnetic dipole is axial. An electric quadrupole contains two coordinate factors, so it is also even. When the angular momentum rules permit both, one resolved line can carry an M1 and E2 mixture without parity violation.</p>",
   "other": {
-   "B": "<p>The absolute claim \"They are necessarily opposite\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from E1 and M1 parity selection is \"The material parities are the same.\"</p>",
-   "C": "<p>The claim \"Parity is always violated\" assigns parity to an incomplete directional state or uses the wrong multipole rule. Under E1 and M1 parity selection, \"The material parities are the same\" follows.</p>",
-   "D": "<p>The alternative \"Only the photon parity is compared\" combines the wrong photon polarization or propagation-axis label. Applying E1 and M1 parity selection gives \"The material parities are the same.\"</p>"
+   "B": "<p>Opposite parities would make the matrix element of an even magnetic dipole vanish.</p>",
+   "C": "<p>A simultaneous E2 contribution obeys the same parity rule. Its presence alone gives no evidence of parity violation.</p>",
+   "D": "<p>The transformation of the transition operator relates the parities of both material levels.</p>"
   }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 13,
-  "why": "<p>At right angles the allowed in-plane polarization is along <i>-z</i>, orthogonal to the incident <i>x</i> polarization. Deeper check: Rotate the analyzer slightly from the null.</p>",
+  "why": "<p>At <span class=\"fl-inline\">\\theta=\\pi/2</span> the observation direction is <span class=\"fl-inline\">\\hat{\\mathbf x}</span>. The in-plane analyzer points along <span class=\"fl-inline\">-\\hat{\\mathbf z}</span>, so its overlap with the incident polarization is zero. The probability is the squared modulus of this zero.</p><p>Turning the analyzer toward <span class=\"fl-inline\">\\hat{\\mathbf y}</span> cannot help. Every transverse vector for this direction is perpendicular to <span class=\"fl-inline\">\\hat{\\mathbf x}</span>.</p>",
   "other": {
-   "A": "<p>The alternative \"Its amplitude is maximal\" combines coherent routes or detected polarization records incorrectly. In declared dipole-scattering geometry, the complete-event amplitude instead gives \"Its amplitude and probability vanish.\"</p>",
-   "C": "<p>The alternative \"Its probability is negative\" combines coherent routes or detected polarization records incorrectly. In declared dipole-scattering geometry, the complete-event amplitude instead gives \"Its amplitude and probability vanish.\"</p>",
-   "D": "<p>The absolute claim \"Only its global phase changes\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from declared dipole-scattering geometry is \"Its amplitude and probability vanish.\"</p>"
+   "A": "<p>Maximum overlap would require a transverse polarization parallel to <span class=\"fl-inline\">x</span>, unavailable in this direction.</p>",
+   "C": "<p>A projection probability is an absolute square and cannot fall below zero.</p>",
+   "D": "<p>A pure phase change would leave the count rate unchanged. This projection removes the amplitude.</p>"
   }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Breaking the route equality leaves a residual transverse amplitude. Deeper check: Use the null as a perturbation sensor.</p>",
+  "why": "<p>If the routes contribute <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">-(1+\\delta)A</span> to the same perpendicular analyzer, the residual amplitude is <span class=\"fl-inline\">-\\delta A</span>. The detector rate is proportional to <span class=\"fl-inline\">|\\delta|^2|A|^2</span>.</p><p>A dark background makes small departures from equality visible. This intensity alone cannot identify the sign of a real imbalance.</p>",
   "other": {
-   "B": "<p>The claim \"The cancellation remains exact by normalization\" changes a preparation, symmetry, or distinguishable final-state record that declared coherent polarization cancellation holds fixed. The explicit construction yields \"The perpendicular-channel null fills in.\"</p>",
-   "C": "<p>The alternative \"All scattering stops\" combines coherent routes or detected polarization records incorrectly. In declared coherent polarization cancellation, the complete-event amplitude instead gives \"The perpendicular-channel null fills in.\"</p>",
-   "D": "<p>The alternative \"The outgoing photon becomes longitudinal\" combines the wrong photon polarization or propagation-axis label. Applying declared coherent polarization cancellation gives \"The perpendicular-channel null fills in.\"</p>"
+   "B": "<p>A common normalization rescales both terms equally. It cannot repair an unequal magnitude ratio.</p>",
+   "C": "<p>A residual amplitude opens this channel. Other output directions may also continue to scatter.</p>",
+   "D": "<p>The analyzer still selects a transverse mode. A change in scattering strength cannot supply a longitudinal free photon.</p>"
   }
  },
  "MCQ-31": {
