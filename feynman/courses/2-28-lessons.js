@@ -35,6 +35,17 @@ Feynman.add('2-28', 'lessons', [
    {
     "body": "<p>The calculation is a prototype for cutoff dependence, model comparison, and the need to keep short-distance assumptions visible in any effective theory.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-28T-05-16.webp\" alt=\"Point Charge Energy · inner middle outer · point-charge field energy diverges as the inner radius shrinks\"></button><figcaption>Spherical field-energy shells reveal the inverse-radius divergence at the short-distance cutoff.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Compare two spheres of radius <span class=\"fl-inline\">a</span> and total charge <span class=\"fl-inline\">q</span>. One is a thin shell and the other has uniform volume charge. A detector outside reads the same field for both. Does the field energy also agree?</p><p>They share the exterior energy <span class=\"fl-inline\">U_{\\rm out}=q^2/(8\\pi\\epsilon_0a)</span>. Inside the shell the field vanishes. Inside the uniform sphere, the enclosed fraction at radius <span class=\"fl-inline\">r</span> is <span class=\"fl-inline\">(r/a)^3</span>, so Gauss’s law gives <span class=\"fl-inline\">E_r=qr/(4\\pi\\epsilon_0a^3)</span>. Integrate over interior shells.</p><span class=\"fl-display\">U_{\\rm in}=\\frac{q^2}{8\\pi\\epsilon_0 a^6}\\int_0^a r^4\\,dr=\\frac{q^2}{40\\pi\\epsilon_0a}.</span><p>The solid sphere stores an extra fifth of the shell’s energy. Comparing the exterior fields alone leaves that difference invisible. Both models still have energy proportional to <span class=\"fl-inline\">1/a</span>, because shrinking a fixed total charge increases the field near its surface.</p>",
+    "heading": "Worked example - The same exterior field with different stored energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If you want 90 percent of the shell’s exterior energy to lie between <span class=\"fl-inline\">a</span> and a measuring sphere of radius <span class=\"fl-inline\">R</span>, how large should <span class=\"fl-inline\">R</span> be?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Energy beyond <span class=\"fl-inline\">R</span> is <span class=\"fl-inline\">q^2/(8\\pi\\epsilon_0R)</span>. Relative to the entire exterior energy, this leaves a fraction <span class=\"fl-inline\">a/R</span> outside the measuring sphere. Set <span class=\"fl-inline\">a/R=0.10</span> to find <span class=\"fl-inline\">R=10a</span>. The infinitely extended tail contains finite energy.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-28', 'lessons', [
    {
     "body": "<p>Field momentum is measurable through recoil, forces, and conservation accounting. The method also illustrates why a distributed field can carry mechanical quantities.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-28T-06-18.webp\" alt=\"Moving Charge Momentum · v · the crossed electric and magnetic fields carry forward momentum\"></button><figcaption>Electric and magnetic fields of a slowly moving charge produce a forward momentum-density pattern.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Let a slowly moving spherical charge travel along <span class=\"fl-inline\">z</span>. At the same radius from its center, compare the forward momentum density at the pole with that at the equator. Then average over directions.</p><p>Insert <span class=\"fl-inline\">\\mathbf B=\\mathbf v\\times\\mathbf E/c^2</span> into <span class=\"fl-inline\">\\epsilon_0\\mathbf E\\times\\mathbf B</span>. The triple product removes the part of <span class=\"fl-inline\">\\mathbf v</span> parallel to the local radial field.</p><span class=\"fl-display\">g_z=\\frac{\\epsilon_0 v}{c^2}(E^2-E_z^2)=\\frac{\\epsilon_0 v E^2}{c^2}\\sin^2\\theta.</span><p>A pole contributes nothing in this approximation. The equator gives the largest contribution. To average over a sphere use <span class=\"fl-inline\">u=\\cos\\theta</span>, since an equal interval of <span class=\"fl-inline\">u</span> represents equal area.</p><span class=\"fl-display\">\\langle\\sin^2\\theta\\rangle=\\tfrac12\\int_{-1}^1(1-u^2)\\,du=\\frac23.</span><p>The energy density is <span class=\"fl-inline\">\\epsilon_0E^2/2</span>. Dividing the angle-averaged momentum density by that energy density therefore gives <span class=\"fl-inline\">4v/(3c^2)</span>, which is independent of radius and survives the radial integral.</p>",
+    "heading": "Worked example - Which parts of a spherical shell carry forward momentum?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Someone averages <span class=\"fl-inline\">\\sin^2\\theta</span> uniformly from 0 to <span class=\"fl-inline\">\\pi</span> and gets <span class=\"fl-inline\">1/2</span>. Which physical regions have been overrepresented?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Equal widths in polar angle cover much smaller surface areas near the poles. Giving them the same weight as equatorial bands overcounts directions with almost zero forward momentum. The area element <span class=\"fl-inline\">2\\pi r^2\\sin\\theta\\,d\\theta</span> corrects this bias.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-28', 'lessons', [
    {
     "body": "<p>The episode teaches how conservation laws constrain composite models and how an appealing interpretation can fail because an omitted subsystem carries stress and momentum.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-28T-08-16.webp\" alt=\"Electromagnetic Mass · electric magnetic inertia · energy and momentum contribute to system inertia\"></button><figcaption>Field energy, field momentum, mechanical support, and observed mass must be compared as one system.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Use the shell model to fit a particle of measured mass <span class=\"fl-inline\">m</span> in two ways. Define <span class=\"fl-inline\">r_* = q^2/(4\\pi\\epsilon_0mc^2)</span>. What radius would a fit to energy give? What radius would a fit to momentum give?</p><p>Setting the electric energy equal to <span class=\"fl-inline\">mc^2</span> gives</p><span class=\"fl-display\">\\frac{q^2}{8\\pi\\epsilon_0a_E}=mc^2,\\qquad a_E=\\frac{r_*}{2}.</span><p>Matching the coefficient of low-speed field momentum to <span class=\"fl-inline\">m</span> instead gives</p><span class=\"fl-display\">\\frac{q^2}{6\\pi\\epsilon_0a_Pc^2}=m,\\qquad a_P=\\frac{2r_*}{3}.</span><p>The two fitted radii differ by a factor <span class=\"fl-inline\">4/3</span>. There is only one shell in the model. Something that holds its repelling parts together must also enter the energy and momentum balance before we treat the object as a closed system.</p>",
+    "heading": "Worked example - Two proposed radii for the same mass",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A different spherically symmetric profile reduces the electrostatic energy by a fixed factor at each radius. Does this alone repair the discrepancy in the slow-motion field calculation?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>No. Changing the radial profile changes the common radial integral in both quantities. The factor <span class=\"fl-inline\">4/3</span> came from the angular average of the transverse field and the factor <span class=\"fl-inline\">1/2</span> in the energy density. Neither changes for a new spherical radial profile in the same approximation.</p>"
    }
   ]
  },
@@ -125,7 +158,7 @@ Feynman.add('2-28', 'lessons', [
     "body": "<p>Why can an accelerating extended charge exert a net retarded force on itself even though mutual forces cancel for rest or uniform motion?</p>"
    },
    {
-    "body": "<p>Represent the charge as a small distribution of size <i>a</i>. Electromagnetic influence between different elements propagates at <i>c</i>, so an element responds to the earlier state of the others. Expand the resulting one-dimensional self-force in time derivatives when motion changes slowly over the light-crossing time <i>a/c</i>.</p><span class=\"fl-display\">F_\\mathrm{self}=-m_\\mathrm{em}\\frac{d^2x}{dt^2}+\\frac{q^2}{6\\pi\\epsilon_0 c^3}\\frac{d^3x}{dt^3}+O\\left(\\frac a{c^4}\\frac{d^4x}{dt^4}\\right)</span>",
+    "body": "<p>Represent the charge as a small distribution of size <i>a</i>. Electromagnetic influence between different elements propagates at <i>c</i>, so an element responds to the earlier state of the others. Expand the resulting one-dimensional self-force in time derivatives when motion changes slowly over the light-crossing time <i>a/c</i>.</p><span class=\"fl-display\">F_\\mathrm{self}=-m_\\mathrm{em}\\frac{d^2x}{dt^2}+\\frac{q^2}{6\\pi\\epsilon_0 c^3}\\frac{d^3x}{dt^3}+O\\left(\\frac{q^2 a}{4\\pi\\epsilon_0c^4}\\frac{d^4x}{dt^4}\\right)</span>",
     "heading": "Building the model"
    },
    {
@@ -152,6 +185,17 @@ Feynman.add('2-28', 'lessons', [
    {
     "body": "<p>The self-force connects local dynamics, far-field radiation, and conservation. It is a classic test of whether a proposed modification preserves all three.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-28T-10-14.webp\" alt=\"Self Force Shell · retarded internal forces fail to cancel during acceleration\"></button><figcaption>Retarded forces between elements of an accelerating charged shell no longer cancel pairwise.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>After the inertial term is included in the measured mass, write the finite one-dimensional self-force as <span class=\"fl-inline\">F_r=K\\dot a</span>, with <span class=\"fl-inline\">K=q^2/(6\\pi\\epsilon_0c^3)</span>. Consider a smooth, nonrelativistic pulse <span class=\"fl-inline\">a(t)=a_0\\sin^2(\\pi t/T)</span> for <span class=\"fl-inline\">0&lt;t&lt;T</span>, zero outside. Here <span class=\"fl-inline\">a(t)</span> denotes acceleration.</p><p>The force changes sign at the pulse center. To find its net work, integrate by parts using <span class=\"fl-inline\">\\dot v=a</span>.</p><span class=\"fl-display\">W_r=K[av]_0^T-K\\int_0^T a^2\\,dt.</span><p>The endpoint term vanishes because the acceleration starts and ends at zero. The mean of <span class=\"fl-inline\">\\sin^4</span> over this half-cycle is <span class=\"fl-inline\">3/8</span>, so</p><span class=\"fl-display\">W_r=-\\frac38 K a_0^2T.</span><p>The work is negative and its magnitude equals the energy carried away by radiation. The pulse duration must be long compared with the light-crossing time of the model charge for the derivative expansion to be useful.</p>",
+    "heading": "Worked example - A brief acceleration pulse and the work of the self-force",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What is the impulse of this same finite self-force over the pulse? Is it consistent with the work just calculated?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The impulse is <span class=\"fl-inline\">K\\int_0^T\\dot a\\,dt=K[a(T)-a(0)]=0</span>. Work weights each force contribution by the instantaneous velocity. During the negative-force part of this pulse the particle’s velocity is greater, so cancellation in impulse still permits a nonzero negative work.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-28', 'lessons', [
    {
     "body": "<p>The audit framework applies broadly: list the success to preserve, the failure to repair, the new degrees of freedom, and a decisive experimental consequence.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-28T-11-20.webp\" alt=\"Maxwell Modification Attempt · candidate density · local allocation · added divergence · local allocation · same total balance · local allocation · local bookkeeping can shift while observable totals stay fixed\"></button><figcaption>Historical repair strategies trade self-action, linearity, causality, and renormalized parameters.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Could ordinary drag <span class=\"fl-inline\">F_d=-bv</span> replace the finite self-force <span class=\"fl-inline\">K\\dot a</span>? Test it on two small nonrelativistic oscillations with the same velocity amplitude <span class=\"fl-inline\">v_0</span> and angular frequencies <span class=\"fl-inline\">\\omega</span> and <span class=\"fl-inline\">2\\omega</span>.</p><p>For <span class=\"fl-inline\">v=v_0\\cos\\omega t</span>, differentiating twice gives <span class=\"fl-inline\">\\dot a=-\\omega^2v</span>. At the first frequency, the proposed drag fits the finite self-force exactly if <span class=\"fl-inline\">b=K\\omega^2</span>. Its mean power loss would be</p><span class=\"fl-display\">\\langle P_d\\rangle=\\tfrac12 b v_0^2.</span><p>At twice the frequency, Larmor power scales with the square of acceleration, giving <span class=\"fl-inline\">4K\\omega^2v_0^2/2</span>. The fitted drag still predicts the original rate. A single-frequency fit conceals the frequency dependence that a replacement law must reproduce.</p>",
+    "heading": "Worked example - Testing a friction substitute at two frequencies",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What would this same fitted drag predict during a long interval of uniform motion, and why is that a problem for an isolated charge in vacuum?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>At fixed nonzero velocity a positive constant <span class=\"fl-inline\">b</span> would keep extracting power <span class=\"fl-inline\">bv^2</span>. Uniform motion has <span class=\"fl-inline\">a=\\dot a=0</span>, so both the classical radiation power and the derivative self-force vanish. A velocity-only drag would also require specifying a preferred rest frame.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-28', 'lessons', [
    {
     "body": "<p>The range-mass relation is used throughout particle and nuclear physics to infer which degrees of freedom can act over a given distance.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-28T-13-19.webp\" alt=\"Nuclear Force Range · a massive mediator produces a short-range field\"></button><figcaption>Massless and massive mediator equations produce long-range and exponentially screened fields.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A spherically symmetric scalar field has the form <span class=\"fl-inline\">\\phi(r)=A e^{-r/\\ell}/r</span>. Its value at 3 fm is measured to be one ninth of its value at 1 fm. Estimate the range without knowing the source strength.</p><p>The field weakens even when the exponential is absent, simply because of the <span class=\"fl-inline\">1/r</span> factor. Multiply the samples by their respective radii to isolate the extra suppression.</p><span class=\"fl-display\">\\frac{3\\phi(3\\,\\mathrm{fm})}{\\phi(1\\,\\mathrm{fm})}=\\frac13=e^{-2\\,\\mathrm{fm}/\\ell}.</span><span class=\"fl-display\">\\ell=\\frac{2\\,\\mathrm{fm}}{\\ln3}\\simeq1.82\\,\\mathrm{fm}.</span><p>Using <span class=\"fl-inline\">\\hbar c\\simeq197\\,\\mathrm{MeV\\,fm}</span>, the mass-energy scale of this model is <span class=\"fl-inline\">\\hbar c/\\ell\\simeq108\\,\\mathrm{MeV}</span>. The data here are illustrative. Two samples determine a range under the assumed form but cannot establish that a single scalar field describes a real nuclear interaction.</p>",
+    "heading": "Worked example - Reading the range from two field samples",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Plot <span class=\"fl-inline\">\\ln|r\\phi(r)/(r_0\\phi(r_0))|</span> against <span class=\"fl-inline\">r</span> for several radii. What slope does the model predict, and what does a massless mediator give?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The normalized product inside the logarithm is <span class=\"fl-inline\">\\exp[-(r-r_0)/\\ell]</span>. The plot is a straight line with slope <span class=\"fl-inline\">-1/\\ell</span>. In the massless limit <span class=\"fl-inline\">\\ell</span> tends to infinity, leaving slope zero. Curvature in accurate data would call the single-range model into question.</p>"
    }
   ]
  },
