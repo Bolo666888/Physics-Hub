@@ -604,37 +604,43 @@ Feynman.add('2-40', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Hydrostatic column",
-   "prompt": "<p>A constant-density liquid fills a vertical tank open to pressure <i>p<sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A liquid of constant density <span class=\"fl-inline\">\\rho</span> fills a vertical tank open to pressure <span class=\"fl-inline\">p_0</span>. Let <span class=\"fl-inline\">z</span> increase upward and take the surface to be at <span class=\"fl-inline\">z=0</span>.</p><p><b>(a) (3 points)</b> Balance the forces on a horizontal slice.</p><p><b>(b) (3 points)</b> Find the pressure at depth <span class=\"fl-inline\">h</span>.</p><p><b>(c) (3 points)</b> Distinguish absolute and gauge pressure and explain the role of the boundary value.</p><p><b>(d) (3 points)</b> Generalize the calculation to positive density <span class=\"fl-inline\">\\rho(p)</span>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Hydrostatic integrability",
-   "prompt": "<p>A proposed static fluid has arbitrary spatially varying density in uniform gravity.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A smooth fluid of varying density is proposed to be at rest in uniform gravity <span class=\"fl-inline\">\\mathbf g=-g\\hat{\\mathbf z}</span>. No other forces act.</p><p><b>(a) (3 points)</b> Write the static force equation.</p><p><b>(b) (3 points)</b> Use its curl to test an arbitrary horizontal density variation.</p><p><b>(c) (3 points)</b> Explain the physical effect of misaligned pressure and density surfaces.</p><p><b>(d) (3 points)</b> Give a barotropic example and exhibit its hydrostatic profile.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Accelerating free surface",
-   "prompt": "<p>A liquid container accelerates horizontally with constant acceleration.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>An open container accelerates steadily in the <span class=\"fl-inline\">+x</span> direction with acceleration <span class=\"fl-inline\">a</span>. A constant-density liquid has settled relative to the container. Take <span class=\"fl-inline\">z</span> upward.</p><p><b>(a) (3 points)</b> Find the effective gravity in the container frame.</p><p><b>(b) (3 points)</b> Write the pressure differential and the free-surface condition.</p><p><b>(c) (3 points)</b> Determine the signed surface slope.</p><p><b>(d) (3 points)</b> Add a vertical frame acceleration <span class=\"fl-inline\">a_z</span> and state exactly when apparent weight vanishes.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Continuity derivation",
-   "prompt": "<p>Mass flows through an arbitrary fixed control volume.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A fixed control volume <span class=\"fl-inline\">V</span> with outward unit normal <span class=\"fl-inline\">\\mathbf n</span> is crossed by a single-phase fluid with no mass sources.</p><p><b>(a) (3 points)</b> Express the stored mass and outward mass flux.</p><p><b>(b) (3 points)</b> State the integral balance and use the divergence theorem.</p><p><b>(c) (3 points)</b> Obtain the local continuity equation and its material form.</p><p><b>(d) (3 points)</b> Specialize to incompressible motion and interpret the result.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Material derivative",
-   "prompt": "<p>A marked parcel moves through a nonuniform time-dependent velocity field.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A marked parcel moves through a time-dependent velocity field <span class=\"fl-inline\">\\mathbf v(\\mathbf x,t)</span>.</p><p><b>(a) (3 points)</b> Write its trajectory equation.</p><p><b>(b) (3 points)</b> Apply the chain rule to find the material derivative of velocity.</p><p><b>(c) (3 points)</b> In a steady nozzle with centerline speed <span class=\"fl-inline\">u(x)=U(1+x/L)</span>, find the acceleration at <span class=\"fl-inline\">x=0</span>.</p><p><b>(d) (3 points)</b> Apply the same derivative to <span class=\"fl-inline\">T(x,t)=T_0+bx+ct</span> there.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Euler equation",
-   "prompt": "<p>An inviscid parcel experiences pressure and a conservative body force.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>An inviscid fluid experiences pressure <span class=\"fl-inline\">p</span> and a conservative body force with potential <span class=\"fl-inline\">\\phi</span> per unit mass.</p><p><b>(a) (3 points)</b> Obtain the pressure force per volume from surface traction.</p><p><b>(b) (3 points)</b> Derive Euler's equation following a parcel.</p><p><b>(c) (3 points)</b> Explain how pressure enforces incompressibility.</p><p><b>(d) (3 points)</b> Add a viscous force density and give its form for an incompressible Newtonian fluid of constant viscosity.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
