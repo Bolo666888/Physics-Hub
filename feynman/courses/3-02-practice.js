@@ -375,7 +375,7 @@ Feynman.add('3-02', 'practice', {
   {
    "id": "MCQ-32",
    "page": 13,
-   "prompt": "<p>An electron aperture selects a uniformly illuminated rectangular slit. Its width is halved at fixed wavelength. How does the magnitude of the transverse momentum at the first diffraction minimum change in the ideal far field?</p>",
+   "prompt": "<p>An electron aperture selects a uniformly illuminated rectangular slit. Its width is halved at fixed wavelength, with both slit widths larger than the wavelength. How does the magnitude of the transverse momentum at the first diffraction minimum change in the ideal far field?</p>",
    "choices": [
     "It halves.",
     "It stays fixed.",

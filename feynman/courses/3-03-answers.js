@@ -52,7 +52,7 @@ Feynman.add('3-03', 'answers', {
  "MCQ-06": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The first route requires both steps, giving <span class=\"fl-inline\">ab=(1/2)i=i/2</span>. The second route contributes <span class=\"fl-inline\">c=-i/2</span> to the same unmarked event. Add the two complex numbers to obtain <span class=\"fl-inline\">A=ab+c=0</span>. The two chains cancel exactly at this output.</p>",
+  "why": "<p>The first route requires both steps, giving <span class=\"fl-inline\">ab=(1/\\sqrt2)(i/\\sqrt2)=i/2</span>. The second route contributes <span class=\"fl-inline\">c=-i/2</span> to the same unmarked event. Add the two complex numbers to obtain <span class=\"fl-inline\">A=ab+c=0</span>. The two chains cancel exactly at this output.</p>",
   "other": {
    "A": "<p>The two stages <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">b</span> must both occur along the first route. Their amplitudes multiply.</p>",
    "C": "<p>This would place the third amplitude after the first two as a third stage.</p>",

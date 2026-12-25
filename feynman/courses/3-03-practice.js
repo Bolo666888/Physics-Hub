@@ -63,9 +63,9 @@ Feynman.add('3-03', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>One chain to an output has successive amplitudes <span class=\"fl-inline\">a=1/2</span> and <span class=\"fl-inline\">b=i</span>. A coherent alternative contributes <span class=\"fl-inline\">c=-i/2</span>. Which expression gives the total output amplitude?</p>",
+   "prompt": "<p>One chain to an output has successive amplitudes <span class=\"fl-inline\">a=1/\\sqrt2</span> and <span class=\"fl-inline\">b=i/\\sqrt2</span>. A coherent alternative contributes <span class=\"fl-inline\">c=-i/2</span>. Which expression gives the total output amplitude?</p>",
    "choices": [
-    "<span class=\"fl-inline\">a+b+c=1/2+i/2</span>",
+    "<span class=\"fl-inline\">a+b+c=(1+i)/\\sqrt2-i/2</span>",
     "<span class=\"fl-inline\">ab+c=0</span>",
     "<span class=\"fl-inline\">abc=1/4</span>",
     "<span class=\"fl-inline\">|ab|^2+|c|^2=1/2</span>"
