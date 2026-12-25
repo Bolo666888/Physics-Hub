@@ -625,25 +625,29 @@ Feynman.add('2-12', 'practice', {
    "id": "FRQ-04",
    "page": 17,
    "title": "Inverse problem from a surface thermal scan",
-   "prompt": "<p><b>(a) (3 points)</b> A measured profile is fitted by <i>Δ T(ρ)=A/√(ρ<sup>2</sup>+a<sup>2</sup>)</i>. Show how its half-width determines <i>a</i>.</p><p><b>(b) (3 points)</b> Given <i>a</i>, derive source power <i>G</i> from the central rise if conductivity <i>K</i> is known.</p><p><b>(c) (3 points)</b> Give two independent checks that the point-source insulating-plane model is appropriate.</p><p><b>(d) (3 points)</b> Discuss why inferring both depth and conductivity from this temperature profile alone is not generally possible.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A measured profile is fitted by <i>Δ T(ρ)=A/√(ρ<sup>2</sup>+a<sup>2</sup>)</i>. Show how its half-width determines <i>a</i>.</p><p><b>(b) (3 points)</b> Given <i>a</i>, derive source power <i>G</i> from the central rise if conductivity <i>K</i> is known.</p><p><b>(c) (3 points)</b> Give two independent checks that the point-source insulating-plane model is appropriate.</p><p><b>(d) (3 points)</b> If both <span class=\"fl-inline\">G</span> and <span class=\"fl-inline\">K</span> are unknown, explain which parameters this profile alone can determine and why.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Derive membrane equilibrium",
-   "prompt": "<p><b>(a) (3 points)</b> Analyze a small rectangular membrane patch and explain how opposite-edge tensions create a vertical force involving second derivatives.</p><p><b>(b) (3 points)</b> Derive ∇ <i><sub>⊥</sub> ·(τ</i> ∇ <i><sub>⊥</sub> u)=-f</i>, stating the sign convention.</p><p><b>(c) (3 points)</b> Reduce the equation for constant tension and identify the electrostatic dictionary.</p><p><b>(d) (3 points)</b> List three assumptions or experimental imperfections limiting a membrane analog computer.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Analyze a small rectangular membrane patch and explain how opposite-edge tensions create a vertical force involving second derivatives.</p><p><b>(b) (3 points)</b> Derive <span class=\"fl-inline\">\\nabla_\\perp\\cdot(\\tau\\nabla_\\perp u)=-f</span>, stating the sign convention.</p><p><b>(c) (3 points)</b> Reduce the equation for constant tension and identify the electrostatic dictionary.</p><p><b>(d) (3 points)</b> List three assumptions or experimental imperfections limiting a membrane analog computer.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Circular membrane under uniform load",
-   "prompt": "<p><b>(a) (3 points)</b> A circular membrane of radius <i>R</i>, constant tension <i>τ</i>, and clamped height <i>u(R)=0</i> carries uniform upward load <i>f</i>. Use symmetry to propose a quadratic form.</p><p><b>(b) (3 points)</b> Determine its coefficient by substitution.</p><p><b>(c) (3 points)</b> Find center height and radial slope at the edge.</p><p><b>(d) (3 points)</b> Explain how the result maps to a uniformly charged cylinder in a two-dimensional electrostatic model and where the analogy ends.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A circular membrane of radius <i>R</i>, constant tension <i>τ</i>, and clamped height <i>u(R)=0</i> carries uniform upward load <i>f</i>. Use symmetry to propose a quadratic form.</p><p><b>(b) (3 points)</b> Determine its coefficient by substitution.</p><p><b>(c) (3 points)</b> Find center height and radial slope at the edge.</p><p><b>(d) (3 points)</b> Explain how the result maps to a uniformly charged cylinder in a two-dimensional electrostatic model and where the analogy ends.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 18,
    "title": "Membrane analog experiment",
-   "prompt": "<p><b>(a) (3 points)</b> Design a membrane setup representing two long electrodes with specified cross sections and potentials.</p><p><b>(b) (3 points)</b> Describe how potential and electric-field components would be measured from the membrane.</p><p><b>(c) (3 points)</b> Give a local mathematical check and a global boundary check for the measurements.</p><p><b>(d) (3 points)</b> Explain why a ball rolling on the membrane does not exactly reproduce electron motion.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Design a membrane setup representing two long electrodes with specified cross sections and potentials.</p><p><b>(b) (3 points)</b> Describe how potential and electric-field components would be measured from the membrane.</p><p><b>(c) (3 points)</b> Give a local mathematical check and a global boundary check for the measurements.</p><p><b>(d) (3 points)</b> Explain why a ball rolling on the membrane does not exactly reproduce electron motion.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
