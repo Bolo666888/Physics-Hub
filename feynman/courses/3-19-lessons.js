@@ -35,6 +35,17 @@ Feynman.add('3-19', 'lessons', [
    {
     "body": "<p>This setup supports atomic spectroscopy, separation in central potentials, orbital-angular-momentum classification, and controlled estimates of recoil or relativistic corrections.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-05-17.webp\" alt=\"Spherical Coordinates · x · y · z · theta · r · spherical coordinates separate radial Coulomb motion from angular momentum\"></button><figcaption>Spherical coordinates align Coulomb symmetry with radial and angular pieces of the Laplacian.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Suppose a fixed proton binds an electron in a spherically symmetric spatial state <span class=\"fl-inline\">\\psi=C e^{-r/a}</span>. Can one choose <span class=\"fl-inline\">a</span> so that the Schrödinger equation holds at every radius? For <span class=\"fl-inline\">r&gt;0</span> the radial Laplacian is <span class=\"fl-inline\">\\psi''+2\\psi'/r</span>.</p><p>Differentiate twice, insert the derivatives into the Hamiltonian and divide by the nonzero wave function.</p><span class=\"fl-display\">\\frac{H\\psi}{\\psi}=-\\frac{\\hbar^2}{2m_ea^2}+\\frac1r\\left(\\frac{\\hbar^2}{m_ea}-\\kappa\\right).</span><p>For an eigenstate this ratio must equal one constant energy. The coefficient of <span class=\"fl-inline\">1/r</span> therefore vanishes, selecting <span class=\"fl-inline\">a=\\hbar^2/(m_e\\kappa)=a_0</span>. The remaining constant is <span class=\"fl-inline\">-m_e\\kappa^2/(2\\hbar^2)</span>. The spatial variation of the kinetic term exactly cancels that of the potential.</p>",
+    "heading": "Worked example - Testing an exponential directly in the hydrogen equation",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Replace the proton by a fixed nucleus of charge <span class=\"fl-inline\">+2e</span> with only one bound electron. How do the exponential radius and binding energy change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The potential strength doubles to <span class=\"fl-inline\">2\\kappa</span>. The cancellation requires <span class=\"fl-inline\">a=a_0/2</span>, and the energy is four times as negative. This scaling applies to a single electron. A second electron would introduce repulsion and change the problem.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-19', 'lessons', [
    {
     "body": "<p>The method illustrates nondimensionalization, asymptotic factoring, power-series recurrences, boundary-induced quantization, radial probability distributions, and node counting.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-06-19.webp\" alt=\"S State Radial Functions · radius · radial amplitude · 1s 2s 3s · higher s states acquire radial nodes while remaining finite at the proton\"></button><figcaption>The first three s-state amplitudes terminate, decay, and acquire successive radial nodes.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Use the dimensionless radius <span class=\"fl-inline\">\\rho=r/a_0</span> and the regular series <span class=\"fl-inline\">f=e^{-\\alpha\\rho}\\sum a_k\\rho^k</span> for a hydrogen s state. Take <span class=\"fl-inline\">\\alpha=1/3</span> and set <span class=\"fl-inline\">a_1=1</span> temporarily. What radial polynomial follows?</p><p>In the recurrence, <span class=\"fl-inline\">k=1</span> gives <span class=\"fl-inline\">a_2=-2/3</span>. At <span class=\"fl-inline\">k=2</span> the multiplier is <span class=\"fl-inline\">-1/9</span>, giving <span class=\"fl-inline\">a_3=2/27</span>. At <span class=\"fl-inline\">k=3</span> the numerator vanishes, terminating the series. Divide <span class=\"fl-inline\">f</span> by <span class=\"fl-inline\">\\rho</span> to recover the shape of the radial wave function.</p><span class=\"fl-display\">R_{30}\\propto e^{-\\rho/3}\\left(1-\\frac{2\\rho}{3}+\\frac{2\\rho^2}{27}\\right).</span><p>The polynomial vanishes at <span class=\"fl-inline\">\\rho=(9\\pm3\\sqrt3)/2</span>, approximately 1.90 and 7.10. These two radii give spherical nodes. The overall normalization cannot change their positions.</p>",
+    "heading": "Worked example - Locating both radial nodes of the 3s orbital",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The reduced function <span class=\"fl-inline\">f</span> also vanishes at the origin. Why does that not count as a third node of the 3s spatial wave function?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The regular solution starts as <span class=\"fl-inline\">f\\sim\\rho</span>, so the ratio <span class=\"fl-inline\">f/\\rho</span> tends to a finite nonzero constant. The origin has vanishing shell probability because the shell area shrinks, even though the local s-state density there is nonzero.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-19', 'lessons', [
    {
     "body": "<p>Spherical harmonics organize atomic orbitals, angular emission patterns, selection-rule reasoning, multipoles, and rotations of degenerate quantum states.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-08-13.webp\" alt=\"Angular Orbitals · p-x p-y p-z · real p orbitals are linear combinations inside the degenerate l=1 subspace\"></button><figcaption>Spherical-harmonic phase patterns distinguish s, p, and d angular states from their probabilities.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>At fixed <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">\\theta</span>, the real angular dependence of a <span class=\"fl-inline\">d</span> orbital is proportional to <span class=\"fl-inline\">\\sin^2\\theta\\cos(2\\phi)</span>. Which <span class=\"fl-inline\">L_z</span> readings can occur, and with what probabilities?</p><p>Resolve the azimuthal factor using exponentials.</p><span class=\"fl-display\">\\cos(2\\phi)=\\tfrac12(e^{2i\\phi}+e^{-2i\\phi}).</span><p>The operator <span class=\"fl-inline\">-i\\hbar\\partial_\\phi</span> gives eigenvalues <span class=\"fl-inline\">+2\\hbar</span> and <span class=\"fl-inline\">-2\\hbar</span> on those terms. Their polar factors have the same norm, and the two azimuthal functions are orthogonal over a full turn. Normalizing the complete state therefore gives equal probabilities. The mean is zero while <span class=\"fl-inline\">\\langle L_z^2\\rangle=4\\hbar^2</span>.</p>",
+    "heading": "Worked example - Finding an angular momentum distribution without doing an integral",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Replace <span class=\"fl-inline\">\\cos(2\\phi)</span> by <span class=\"fl-inline\">\\sin(2\\phi)</span>. Do the probabilities change? Which feature of the orbital would reveal the difference?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The expansion now has a relative minus sign and a common phase, with the same magnitudes. The two <span class=\"fl-inline\">L_z</span> probabilities remain one half. The angular nodes rotate by <span class=\"fl-inline\">\\pi/4</span> around <span class=\"fl-inline\">z</span>, so a measurement of position can distinguish the two patterns.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-19', 'lessons', [
    {
     "body": "<p>The result supplies the complete orbital basis used in atomic structure, perturbation theory, spectroscopy, chemical bonding, and central-potential scattering.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-09-20.webp\" alt=\"Centrifugal Effective Potential · radius · effective potential · l &gt; 0 barrier · Coulomb tail · the l(l+1) centrifugal term suppresses high-l amplitude near the origin\"></button><figcaption>The positive inverse-square angular kinetic term suppresses high-l amplitude near the origin.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>For ideal hydrogen a radial function behaves as <span class=\"fl-inline\">r^l</span> times a decaying exponential and a polynomial of degree <span class=\"fl-inline\">n-l-1</span>. Which states in the <span class=\"fl-inline\">n=4</span> shell have exactly one positive radial node, and what are their energies?</p><p>The regular radial polynomials have <span class=\"fl-inline\">n-l-1</span> positive zeros. Setting <span class=\"fl-inline\">4-l-1=1</span> gives <span class=\"fl-inline\">l=2</span>, the <span class=\"fl-inline\">4d</span> subshell. There are five values <span class=\"fl-inline\">m=-2,-1,0,1,2</span>. Each has the same radial function and a different angular factor.</p><span class=\"fl-display\">E_4=-\\frac{13.6\\,\\mathrm{eV}}{4^2}\\simeq-0.850\\,\\mathrm{eV}.</span><p>The degeneracy in <span class=\"fl-inline\">m</span> follows from rotational symmetry. In the ideal Coulomb problem other <span class=\"fl-inline\">l</span> values in this shell also share the energy even though their radial nodes differ.</p>",
+    "heading": "Worked example - Selecting all hydrogen states with one radial node",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Which <span class=\"fl-inline\">n=4</span> subshell has no positive radial node, and how many one-electron states does it offer when spin is included?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Zero radial nodes requires <span class=\"fl-inline\">l=n-1=3</span>, giving <span class=\"fl-inline\">4f</span>. The seven allowed <span class=\"fl-inline\">m</span> values each admit two spin projections, for fourteen complete states. Vanishing at <span class=\"fl-inline\">r=0</span> from the factor <span class=\"fl-inline\">r^3</span> is excluded from the count of positive radial nodes.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-19', 'lessons', [
    {
     "body": "<p>Node counting and real-orbital construction guide chemical hybridization, transition amplitudes, field-induced splitting, and qualitative interpretation of atomic images.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-11-18.webp\" alt=\"Hydrogen Energy Levels · n=1 · n=2 · n=3 · n=4 · n=5 · ionization · Coulomb levels depend on n alone and crowd toward zero energy\"></button><figcaption>Allowed l multiplets and degeneracies assemble under each ideal Coulomb principal energy.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>For a hydrogen <span class=\"fl-inline\">1s</span> state the local density is <span class=\"fl-inline\">e^{-2r/a_0}/(\\pi a_0^3)</span>. Find the probability of a position measurement outside a sphere of radius <span class=\"fl-inline\">2a_0</span>.</p><p>Every direction is equivalent. Multiply the density by the shell volume <span class=\"fl-inline\">4\\pi r^2\\,dr</span> and change variables to <span class=\"fl-inline\">u=2r/a_0</span>. The lower limit becomes 4.</p><span class=\"fl-display\">\\begin{aligned}P(r&gt;2a_0)&amp;=\\tfrac12\\int_4^\\infty u^2e^{-u}\\,du\\\\&amp;=\\tfrac12(4^2+2\\cdot4+2)e^{-4}\\\\&amp;=13e^{-4}\\simeq0.238.\\end{aligned}</span><p>Integration by parts twice supplies the polynomial factor. Almost a quarter of the measurements lie beyond that radius, even though the local density there has fallen to <span class=\"fl-inline\">e^{-4}</span> times its central value. The large shell area matters.</p>",
+    "heading": "Worked example - How much of the ground state lies beyond two Bohr radii?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does a sphere of radius <span class=\"fl-inline\">a_0</span> contain most of the probability? Reuse the integral with its new lower limit.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>At <span class=\"fl-inline\">r=a_0</span> the variable <span class=\"fl-inline\">u</span> equals 2. The outside probability is <span class=\"fl-inline\">(1+2+2)e^{-2}\\simeq0.677</span>. Only about 32.3 percent lies inside. The most probable radial distance and the radius containing half of all observations are different statistics.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-19', 'lessons', [
    {
     "body": "<p>The model explains shell capacities, ionization trends, valence, noble gases, transition-metal exceptions, and why orbital penetration matters in chemical structure.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-12-18.webp\" alt=\"Periodic Shell Filling · 1s 2s 2p 3s 3p 4s/3d · filling order shaped by screening and penetration · subshell capacities and near-degeneracies organize periodic chemistry\"></button><figcaption>Screening, capacity, p-shell pairing, and close 4s-3d competition organize the first 36 elements.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An atom has a closed core and two electrons in an otherwise empty p subshell. Ignore energy splittings initially. How many distinct choices of occupied one-electron states are possible, and how many have both spins up along a specified axis?</p><p>For <span class=\"fl-inline\">l=1</span> the three spatial labels <span class=\"fl-inline\">m=-1,0,1</span> each allow two spin projections. The pair must occupy two distinct complete states, and swapping electron names does not create another occupation.</p><span class=\"fl-display\">N=\\binom62=15,\\qquad N_{\\uparrow\\uparrow}=\\binom32=3.</span><p>The three parallel-up choices necessarily use distinct spatial orbitals. The remaining twelve include three parallel-down choices and nine choices with opposite spin projections. Electron repulsion and angular-momentum coupling can split and mix these configurations.</p>",
+    "heading": "Worked example - Counting available states in a partially filled p subshell",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A p subshell now has four electrons. How many occupation patterns does it have? Can all four spins point up?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Choose the two unoccupied states out of six, giving <span class=\"fl-inline\">\\binom62=15</span> patterns again. Only three spin-up states exist, one for each <span class=\"fl-inline\">m</span>. At least one electron must therefore carry the down projection for this chosen axis.</p>"
    }
   ]
  },
