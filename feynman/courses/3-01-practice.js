@@ -146,9 +146,9 @@ Feynman.add('3-01', 'practice', {
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>Path amplitudes are <i>a<sub>1</sub>e<sup>iθ</sup><sub>1</sub></i> and <i>a<sub>2</sub>e<sup>iθ</sup><sub>2</sub></i>. Which formula retains the observable relative phase while discarding a common phase?</p>",
+   "prompt": "<p>Path amplitudes are <i>a<sub>1</sub></i><span class=\"fl-inline\">e^{i\\theta_1}</span> and <i>a<sub>2</sub></i><span class=\"fl-inline\">e^{i\\theta_2}</span>. Which formula retains the observable relative phase while discarding a common phase?</p>",
    "choices": [
-    "<i>P=|a<sub>1</sub>e<sup>iθ</sup><sub>1</sub>+a<sub>2</sub>e<sup>iθ</sup><sub>2</sub>|<sup>2</sup>=a<sub>1</sub><sup>2</sup>+a<sub>2</sub><sup>2</sup>+2a<sub>1</sub>a<sub>2</sub>cosδ, δ=θ<sub>2</sub>-θ<sub>1</sub></i>",
+    "<i>P=|a<sub>1</sub></i><span class=\"fl-inline\">e^{i\\theta_1}</span><i>+a<sub>2</sub></i><span class=\"fl-inline\">e^{i\\theta_2}</span><i>|<sup>2</sup>=a<sub>1</sub><sup>2</sup>+a<sub>2</sub><sup>2</sup>+2a<sub>1</sub>a<sub>2</sub>cosδ, δ=θ<sub>2</sub>-θ<sub>1</sub></i>",
     "For The interference of electron waves, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
     "Treat every relative phase in The interference of electron waves as one unobservable global phase and delete all cross terms from the prediction.",
     "Replace the prepared The interference of electron waves state by simultaneous sharp classical values for every quantity, regardless of the apparatus."
@@ -560,7 +560,7 @@ Feynman.add('3-01', 'practice', {
    "id": "FRQ-02",
    "page": 19,
    "title": "Coherent wave extrema",
-   "prompt": "<p>Two equal monochromatic wave amplitudes <i>Ae<sup>iθ</sup><sub>1</sub></i> and <i>Ae<sup>iθ</sup><sub>2</sub></i> reach a point.</p><p><b>(a) (3 points)</b> Write the total field from the two amplitudes and identify the relative phase <i>δ</i> that can affect intensity.</p><p><b>(b) (3 points)</b> Derive <i>I(δ)</i> by multiplying the field by its complex conjugate. Do not skip the cross terms.</p><p><b>(c) (3 points)</b> Find the maximum and minimum intensity and compare each with the one-path value <i>A<sup>2</sup></i> and the incoherent sum <i>2A<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Average the result for a uniformly fluctuating phase, then repeat the extrema calculation conceptually when the two path magnitudes are unequal.</p>"
+   "prompt": "<p>Two equal monochromatic wave amplitudes <i>A</i><span class=\"fl-inline\">e^{i\\theta_1}</span> and <i>A</i><span class=\"fl-inline\">e^{i\\theta_2}</span> reach a point.</p><p><b>(a) (3 points)</b> Write the total field from the two amplitudes and identify the relative phase <i>δ</i> that can affect intensity.</p><p><b>(b) (3 points)</b> Derive <i>I(δ)</i> by multiplying the field by its complex conjugate. Do not skip the cross terms.</p><p><b>(c) (3 points)</b> Find the maximum and minimum intensity and compare each with the one-path value <i>A<sup>2</sup></i> and the incoherent sum <i>2A<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Average the result for a uniformly fluctuating phase, then repeat the extrema calculation conceptually when the two path magnitudes are unequal.</p>"
   },
   {
    "id": "FRQ-03",
@@ -626,7 +626,7 @@ Feynman.add('3-01', 'practice', {
    "id": "FRQ-13",
    "page": 22,
    "title": "Phase averaging",
-   "prompt": "<p>A balanced interferometer has random relative phase <i>δ</i> with density <i>w(δ)</i>.</p><p><b>(a) (3 points)</b> Define the ensemble average over the phase density <i>w(δ)</i> and explain why probabilities, not amplitudes from different trials, are averaged.</p><p><b>(b) (3 points)</b> Starting with <i>P=(1+cosδ)/2</i>, express the mean probability and fringe visibility through ⟨ <i>e<sup>iδ</sup></i>⟩.</p><p><b>(c) (3 points)</b> Evaluate the uniform-phase and sharply peaked limits and interpret the complex phase average geometrically.</p><p><b>(d) (3 points)</b> For Gaussian phase noise of variance <i>s<sup>2</sup></i>, obtain the factor <i>e<sup>−s</sup><sub>2</sub><sup>/2</sup></i> and describe how measured visibility can estimate <i>s</i>.</p>"
+   "prompt": "<p>A balanced interferometer has random relative phase <i>δ</i> with density <i>w(δ)</i>.</p><p><b>(a) (3 points)</b> Define the ensemble average over the phase density <i>w(δ)</i> and explain why probabilities, not amplitudes from different trials, are averaged.</p><p><b>(b) (3 points)</b> Starting with <i>P=(1+cosδ)/2</i>, express the mean probability and fringe visibility through ⟨ <i>e<sup>iδ</sup></i>⟩.</p><p><b>(c) (3 points)</b> Evaluate the uniform-phase and sharply peaked limits and interpret the complex phase average geometrically.</p><p><b>(d) (3 points)</b> For Gaussian phase noise of variance <i>s<sup>2</sup></i>, obtain the factor <span class=\"fl-inline\">e^{-s^2/2}</span> and describe how measured visibility can estimate <i>s</i>.</p>"
   },
   {
    "id": "FRQ-14",

@@ -8,7 +8,7 @@ Feynman.add('3-02', 'lessons', [
     "body": "<p>How are the wave and particle viewpoints joined by a complex amplitude whose phase propagates but whose absolute square predicts localized detection statistics?</p>"
    },
    {
-    "body": "<p>For a free particle with definite momentum, use a plane-wave amplitude <i>ψ(</i> <b><i>r</i></b> <i>,t)=A e<sup>i(ω t-</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>)</sup></i>. This sign convention pairs <i>E=</i>ℏ<i>ω</i> with momentum <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b>; the opposite exponential convention is equivalent if used consistently. A plane wave is not position-normalizable and represents an ideal sharp-momentum limit. Physical localized preparations are wave packets formed by superposing wave vectors.</p>",
+    "body": "<p>For a free particle with definite momentum, use a plane-wave amplitude <i>ψ(</i> <b><i>r</i></b> <i>,t)=A </i><span class=\"fl-inline\">e^{i(\\omega t-\\mathbf{k}\\cdot\\mathbf{r})}</span>. This sign convention pairs <i>E=</i>ℏ<i>ω</i> with momentum <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b>; the opposite exponential convention is equivalent if used consistently. A plane wave is not position-normalizable and represents an ideal sharp-momentum limit. Physical localized preparations are wave packets formed by superposing wave vectors.</p>",
     "heading": "Preparation, assumptions, and notation"
    },
    {
@@ -78,7 +78,7 @@ Feynman.add('3-02', 'lessons', [
     "heading": "What we can measure"
    },
    {
-    "body": "<p>Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <i>e<sup>−ik</sup><sub>0</sub><sup>x</sup></i> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product.</p>",
+    "body": "<p>Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <span class=\"fl-inline\">e^{-ik_0 x}</span> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product.</p>",
     "heading": "Independent checks"
    },
    {
@@ -128,7 +128,7 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>In the Bragg construction, the ray reflected from the next plane travels an extra distance <i>2dsinθ</i>. Constructive interference requires that path difference to equal <i>nλ</i>. In the reciprocal-lattice description, summing phases <i>e<sup>−i</sup></i> <b><i><sup>q</sup></i></b> <i><sup>·</sup></i> <b><i><sup>R</sup></i></b> over lattice sites produces a large amplitude when momentum transfer <b><i>q</i></b> equals a reciprocal vector <b><i>G</i></b>. The two descriptions are geometrically equivalent for the chosen planes. Finite crystal size broadens the peaks; the basis of atoms inside a unit cell multiplies them by a structure factor.</p>",
+    "body": "<p>In the Bragg construction, the ray reflected from the next plane travels an extra distance <i>2dsinθ</i>. Constructive interference requires that path difference to equal <i>nλ</i>. In the reciprocal-lattice description, summing phases <span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot\\mathbf{R}}</span> over lattice sites produces a large amplitude when momentum transfer <b><i>q</i></b> equals a reciprocal vector <b><i>G</i></b>. The two descriptions are geometrically equivalent for the chosen planes. Finite crystal size broadens the peaks; the basis of atoms inside a unit cell multiplies them by a structure factor.</p>",
     "heading": "Derivation"
    },
    {
@@ -236,7 +236,7 @@ Feynman.add('3-02', 'lessons', [
     "body": "<p>How do stationary states, temporal phase, and boundary conditions produce discrete atomic energies and spectral transition frequencies?</p>"
    },
    {
-    "body": "<p>An energy eigenstate evolves by a phase <i>e<sup>−iEt/</sup></i><sup>ℏ</sup> in the more common Schrödinger sign convention; with the chapter's plane-wave convention the sign is reversed consistently. Its probability density is time independent. Spatial boundary and normalizability conditions select discrete energies for bound systems. Superpositions of energy states contain observable relative phases.</p>",
+    "body": "<p>An energy eigenstate evolves by a phase <span class=\"fl-inline\">e^{-iEt/\\hbar}</span> in the more common Schrödinger sign convention; with the chapter's plane-wave convention the sign is reversed consistently. Its probability density is time independent. Spatial boundary and normalizability conditions select discrete energies for bound systems. Superpositions of energy states contain observable relative phases.</p>",
     "heading": "Preparation, assumptions, and notation"
    },
    {
@@ -464,7 +464,7 @@ Feynman.add('3-02', 'lessons', [
     "major": true
    },
    {
-    "body": "<ul><li><b>2-1 Probability wave amplitudes:</b> <i>ψ(</i> <b><i>r</i></b> <i>,t)=A e<sup>i(ω t-</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>)</sup>, E=</i>ℏ<i>ω,</i> <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> <i>, P(</i> <b><i>r</i></b> <i>,t)=|ψ|<sup>2</sup></i></li><li><b>2-2 Measurement of position and momentum:</b> <i>ψ(x)=(1)/(√(2π))∫ a(k)e<sup>−ikx</sup> dk, Δ x Δ k≥½, Δ x Δ p≥(</i>ℏ<i>)/(2)</i></li><li><b>2-3 Crystal diffraction:</b> <i>2dsinθ=nλ,</i> <b><i>q</i></b> <i>=</i> <b><i>k</i></b><i><sub>f</sub>-</i> <b><i>k</i></b><i><sub>i</sub>=</i> <b><i>G</i></b> <i>, Δ</i> <b><i>p</i></b> <i>=</i>ℏ <b><i>G</i></b></li><li><b>2-4 The size of an atom:</b> <i>E(a)~(</i>ℏ<i><sup>2</sup>)/(2ma<sup>2</sup>)-(e<sup>2</sup>)/(4πε<sub>0</sub>a), a<sub>0</sub>=(4πε<sub>0</sub></i>ℏ<i><sup>2</sup>)/(me<sup>2</sup>)</i></li><li><b>2-5 Energy levels:</b> <i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩<i>, |n,t</i>⟩<i>=e<sup>−iE</sup><sub>n</sub><sup>t/</sup></i><sup>ℏ</sup><i>|n</i>⟩<i>, ω<sub>fi</sub><sup>signed</sup>=(E<sub>f</sub>-E<sub>i</sub>)/(</i>ℏ<i>)</i></li><li><b>2-6 Philosophical implications:</b> <i>P(a|P,M)=|</i>⟨ <i>a|ψ<sub>P</sub></i>⟩<i>|<sup>2</sup>, Σ<sub>a</sub> P(a|P,M)=1</i></li></ul>",
+    "body": "<ul><li><b>2-1 Probability wave amplitudes:</b> <i>ψ(</i> <b><i>r</i></b> <i>,t)=A </i><span class=\"fl-inline\">e^{i(\\omega t-\\mathbf{k}\\cdot\\mathbf{r})}</span><i>, E=</i>ℏ<i>ω,</i> <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> <i>, P(</i> <b><i>r</i></b> <i>,t)=|ψ|<sup>2</sup></i></li><li><b>2-2 Measurement of position and momentum:</b> <i>ψ(x)=(1)/(√(2π))∫ a(k)e<sup>−ikx</sup> dk, Δ x Δ k≥½, Δ x Δ p≥(</i>ℏ<i>)/(2)</i></li><li><b>2-3 Crystal diffraction:</b> <i>2dsinθ=nλ,</i> <b><i>q</i></b> <i>=</i> <b><i>k</i></b><i><sub>f</sub>-</i> <b><i>k</i></b><i><sub>i</sub>=</i> <b><i>G</i></b> <i>, Δ</i> <b><i>p</i></b> <i>=</i>ℏ <b><i>G</i></b></li><li><b>2-4 The size of an atom:</b> <i>E(a)~(</i>ℏ<i><sup>2</sup>)/(2ma<sup>2</sup>)-(e<sup>2</sup>)/(4πε<sub>0</sub>a), a<sub>0</sub>=(4πε<sub>0</sub></i>ℏ<i><sup>2</sup>)/(me<sup>2</sup>)</i></li><li><b>2-5 Energy levels:</b> <i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩<i>, |n,t</i>⟩<i>=</i><span class=\"fl-inline\">e^{-iE_n t/\\hbar}</span><i>|n</i>⟩<i>, ω<sub>fi</sub><sup>signed</sup>=(E<sub>f</sub>-E<sub>i</sub>)/(</i>ℏ<i>)</i></li><li><b>2-6 Philosophical implications:</b> <i>P(a|P,M)=|</i>⟨ <i>a|ψ<sub>P</sub></i>⟩<i>|<sup>2</sup>, Σ<sub>a</sub> P(a|P,M)=1</i></li></ul>",
     "heading": "Formula sheet",
     "major": true
    },

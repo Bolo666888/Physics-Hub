@@ -14,12 +14,12 @@ Feynman.add('3-02', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>For <i>ψ=Ae<sup>i(ω t-</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>)</sup></i>, which relations associate the temporal and spatial phase rates with particle energy and momentum?</p>",
+   "prompt": "<p>For <i>ψ=A</i><span class=\"fl-inline\">e^{i(\\omega t-\\mathbf{k}\\cdot\\mathbf{r})}</span>, which relations associate the temporal and spatial phase rates with particle energy and momentum?</p>",
    "choices": [
     "For Probability wave amplitudes, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition, within the approximation named in the question.",
     "Treat every relative phase in Probability wave amplitudes as one unobservable global phase and delete all cross terms from the prediction, for the complete recorded event in this run.",
     "Replace the prepared Probability wave amplitudes state by simultaneous sharp classical values for every quantity, regardless of the apparatus, under the stated preparation and detector settings.",
-    "<i>ψ(</i> <b><i>r</i></b> <i>,t)=A e<sup>i(ω t-</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>)</sup>, E=</i>ℏ<i>ω,</i> <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> <i>, P(</i> <b><i>r</i></b> <i>,t)=|ψ|<sup>2</sup></i>"
+    "<i>ψ(</i> <b><i>r</i></b> <i>,t)=A </i><span class=\"fl-inline\">e^{i(\\omega t-\\mathbf{k}\\cdot\\mathbf{r})}</span><i>, E=</i>ℏ<i>ω,</i> <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> <i>, P(</i> <b><i>r</i></b> <i>,t)=|ψ|<sup>2</sup></i>"
    ]
   },
   {
@@ -126,7 +126,7 @@ Feynman.add('3-02', 'practice', {
    "page": 7,
    "prompt": "<p>The whole crystal is translated without being rotated. Which check predicts what changes in the scattering amplitude and intensity?</p>",
    "choices": [
-    "Translation by <b><i>r</i></b><i><sub>0</sub></i> multiplies the crystal amplitude by <i>e<sup>−i</sup></i> <b><i><sup>q</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b><i><sub>0</sub></i>, so its absolute-square intensity and Bragg locations are unchanged.",
+    "Translation by <b><i>r</i></b><i><sub>0</sub></i> multiplies the crystal amplitude by <span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot\\mathbf{r}_0}</span>, so its absolute-square intensity and Bragg locations are unchanged.",
     "Translation changes every relative lattice phase by <b><i>q</i></b> <i>·</i> <b><i>r</i></b><i><sub>0</sub></i>, moving all reciprocal-lattice peaks to new momentum transfers, under the stated preparation and detector settings.",
     "Translation leaves the amplitude itself unchanged term by term, rather than multiplying the full sum by a common phase, for this experiment's declared coherent alternatives.",
     "Translation destroys coherent scattering because the detector can identify the crystal's new absolute position from each Bragg count, within the approximation named in the question."
@@ -192,7 +192,7 @@ Feynman.add('3-02', 'practice', {
    "page": 9,
    "prompt": "<p>For a transition from <i>i</i> to <i>f</i>, which convention distinguishes signed Bohr frequency from the positive frequency of an emitted photon?</p>",
    "choices": [
-    "<i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩<i>, |n,t</i>⟩<i>=e<sup>−iE</sup><sub>n</sub><sup>t/</sup></i><sup>ℏ</sup><i>|n</i>⟩<i>, ω<sub>fi</sub><sup>signed</sup>=(E<sub>f</sub>-E<sub>i</sub>)/(</i>ℏ<i>)</i>",
+    "<i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩<i>, |n,t</i>⟩<i>=</i><span class=\"fl-inline\">e^{-iE_n t/\\hbar}</span><i>|n</i>⟩<i>, ω<sub>fi</sub><sup>signed</sup>=(E<sub>f</sub>-E<sub>i</sub>)/(</i>ℏ<i>)</i>",
     "For Energy levels, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
     "Treat every relative phase in Energy levels as one unobservable global phase and delete all cross terms from the prediction.",
     "Replace the prepared Energy levels state by simultaneous sharp classical values for every quantity, regardless of the apparatus, under the stated preparation and detector settings."
@@ -267,7 +267,7 @@ Feynman.add('3-02', 'practice', {
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>For the convention <i>ψ=Ae<sup>i(ω t-</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>)</sup></i>, which particle relations are consistent?</p>",
+   "prompt": "<p>For the convention <i>ψ=A</i><span class=\"fl-inline\">e^{i(\\omega t-\\mathbf{k}\\cdot\\mathbf{r})}</span>, which particle relations are consistent?</p>",
    "choices": [
     "<i>E=</i>ℏ<i>ω</i> and <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b>.",
     "<i>E=ω/</i>ℏ and <b><i>p</i></b> <i>=</i> <b><i>k</i></b> <i>/</i>ℏ.",
@@ -489,7 +489,7 @@ Feynman.add('3-02', 'practice', {
    "page": 16,
    "prompt": "<p>A student says a stationary state vector has no time dependence at all. Which misconception should be corrected?</p>",
    "choices": [
-    "A stationary eigenstate retains the phase <i>e<sup>−iEt/</sup></i><sup>ℏ</sup>; its time-independent measurement probabilities do not imply a frozen state vector.",
+    "A stationary eigenstate retains the phase <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>; its time-independent measurement probabilities do not imply a frozen state vector.",
     "Stationary means the eigenvalue <i>E</i> must be zero so that the ket has no phase evolution.",
     "The probability density must oscillate at angular frequency <i>E/</i>ℏ whenever the ket phase evolves, within the approximation named in the question.",
     "A stationary bound state has zero kinetic energy because no classical orbit is visible, for the complete recorded event in this run."
@@ -566,7 +566,7 @@ Feynman.add('3-02', 'practice', {
    "id": "FRQ-03",
    "page": 18,
    "title": "Unchirped Gaussian Fourier pair",
-   "prompt": "<p>At <i>t=0</i>, a normalized one-dimensional state has Gaussian probability density with position standard deviation <i>σ<sub>x</sub></i>. Its phase is at most linear, <i>e<sup>−ik</sup><sub>0</sub><sup>x</sup></i>; there is no quadratic phase chirp.</p><p><b>(a) (3 points)</b> Write a normalized amplitude consistent with the stated probability width and identify the mean position and mean wave number.</p><p><b>(b) (3 points)</b> Fourier transform the unchirped amplitude, determine <i>σ<sub>k</sub></i> and <i>σ<sub>p</sub></i>, and evaluate <i>σ<sub>x</sub>σ<sub>p</sub></i>.</p><p><b>(c) (3 points)</b> Explain why the absence of a quadratic phase is essential to the minimum-uncertainty conclusion even though it does not change the initial position probability density.</p><p><b>(d) (3 points)</b> Multiply the state by <i>e<sup>iβ x</sup><sub>2</sub></i></p><p>. Derive the new momentum variance and state one measurement that detects the chirp.</p>"
+   "prompt": "<p>At <i>t=0</i>, a normalized one-dimensional state has Gaussian probability density with position standard deviation <i>σ<sub>x</sub></i>. Its phase is at most linear, <span class=\"fl-inline\">e^{-ik_0 x}</span>; there is no quadratic phase chirp.</p><p><b>(a) (3 points)</b> Write a normalized amplitude consistent with the stated probability width and identify the mean position and mean wave number.</p><p><b>(b) (3 points)</b> Fourier transform the unchirped amplitude, determine <i>σ<sub>k</sub></i> and <i>σ<sub>p</sub></i>, and evaluate <i>σ<sub>x</sub>σ<sub>p</sub></i>.</p><p><b>(c) (3 points)</b> Explain why the absence of a quadratic phase is essential to the minimum-uncertainty conclusion even though it does not change the initial position probability density.</p><p><b>(d) (3 points)</b> Multiply the state by <span class=\"fl-inline\">e^{i\\beta x^2}</span></p><p>. Derive the new momentum variance and state one measurement that detects the chirp.</p>"
   },
   {
    "id": "FRQ-04",
@@ -614,7 +614,7 @@ Feynman.add('3-02', 'practice', {
    "id": "FRQ-11",
    "page": 20,
    "title": "Energy-eigenstate time evolution",
-   "prompt": "<p>A time-independent Hamiltonian has normalized eigenstate <i>|n</i>⟩ with energy <i>E<sub>n</sub></i>.</p><p><b>(a) (3 points)</b> Start from the time-dependent Schrödinger equation for an energy eigenstate and state why only one phase factor is generated.</p><p><b>(b) (3 points)</b> Derive <i>|n,t</i>⟩<i>=e<sup>−iE</sup><sub>n</sub><sup>t/</sup></i><sup>ℏ</sup><i>|n</i>⟩ and show explicitly why a time-independent measurement probability loses that phase.</p><p><b>(c) (3 points)</b> Reconcile a changing state vector with stationary probability distributions and nonzero kinetic energy.</p><p><b>(d) (3 points)</b> Shift all energies by <i>C</i>, factor the resulting evolution, and contrast this global phase with the relative phase of a two-energy superposition.</p>"
+   "prompt": "<p>A time-independent Hamiltonian has normalized eigenstate <i>|n</i>⟩ with energy <i>E<sub>n</sub></i>.</p><p><b>(a) (3 points)</b> Start from the time-dependent Schrödinger equation for an energy eigenstate and state why only one phase factor is generated.</p><p><b>(b) (3 points)</b> Derive <i>|n,t</i>⟩<i>=</i><span class=\"fl-inline\">e^{-iE_n t/\\hbar}</span><i>|n</i>⟩ and show explicitly why a time-independent measurement probability loses that phase.</p><p><b>(c) (3 points)</b> Reconcile a changing state vector with stationary probability distributions and nonzero kinetic energy.</p><p><b>(d) (3 points)</b> Shift all energies by <i>C</i>, factor the resulting evolution, and contrast this global phase with the relative phase of a two-energy superposition.</p>"
   },
   {
    "id": "FRQ-12",
@@ -638,7 +638,7 @@ Feynman.add('3-02', 'practice', {
    "id": "FRQ-15",
    "page": 22,
    "title": "Absolute energy shift",
-   "prompt": "<p>Every Hamiltonian energy is shifted by a constant <i>C</i>.</p><p><b>(a) (3 points)</b> Represent the energy shift as <i>C</i> times the identity and state why it cannot alter eigenvectors or energy differences.</p><p><b>(b) (3 points)</b> Factor <i>e<sup>−iCt/</sup></i><sup>ℏ</sup> from the full evolution and prove that closed-system probabilities and transition frequencies are unchanged.</p><p><b>(c) (3 points)</b> Explain why forces derived from energy gradients are also unchanged and why this makes the nongravitational energy zero conventional.</p><p><b>(d) (3 points)</b> Contrast a common shift with a Stark shift that moves different levels by different amounts, then note why gravitational coupling requires extra care.</p>"
+   "prompt": "<p>Every Hamiltonian energy is shifted by a constant <i>C</i>.</p><p><b>(a) (3 points)</b> Represent the energy shift as <i>C</i> times the identity and state why it cannot alter eigenvectors or energy differences.</p><p><b>(b) (3 points)</b> Factor <span class=\"fl-inline\">e^{-iCt/\\hbar}</span> from the full evolution and prove that closed-system probabilities and transition frequencies are unchanged.</p><p><b>(c) (3 points)</b> Explain why forces derived from energy gradients are also unchanged and why this makes the nongravitational energy zero conventional.</p><p><b>(d) (3 points)</b> Contrast a common shift with a Stark shift that moves different levels by different amounts, then note why gravitational coupling requires extra care.</p>"
   },
   {
    "id": "FRQ-16",
