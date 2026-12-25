@@ -5,66 +5,72 @@ Feynman.add('2-04', 'practice', {
    "page": 4,
    "prompt": "<p>Which condition is required for a single-valued electrostatic potential in a simply connected region?</p>",
    "choices": [
-    "∇ <i>·</i> <b><i>E</i></b> <i>=0</i> everywhere",
-    "<b><i>E</i></b> <i>=</i> <b><i>0</i></b> everywhere",
-    "∇ <i>×</i> <b><i>E</i></b> <i>=</i> <b><i>0</i></b>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span> everywhere",
+    "<span class=\"fl-inline\">\\mathbf E=\\mathbf 0</span> everywhere",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf 0</span>",
     "Every charge must be mechanically unconstrained"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>A student analyzing electrostatic limit claims: ' ∇ <i>·</i> <b><i>E</i></b> <i>=0</i> everywhere' Which assessment is most precise?</p>",
+   "prompt": "<p>A student says zero divergence guarantees an electrostatic field. Test <span class=\"fl-inline\">\\mathbf E=(-ay,ax,0)</span> in a simply connected region, with <span class=\"fl-inline\">a&gt;0</span>. What do the derivatives show?</p>",
    "choices": [
-    "The claim fails because zero curl makes the closed-loop line integral vanish, whereas divergence is fixed by charge and a static field may be nonzero",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "Zero divergence and curl <span class=\"fl-inline\">2a\\hat{\\mathbf z}</span>",
+    "Zero divergence and zero curl",
+    "Divergence <span class=\"fl-inline\">2a</span> and zero curl",
+    "Divergence <span class=\"fl-inline\">-2a</span> and curl <span class=\"fl-inline\">-2a\\hat{\\mathbf z}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>A negative test charge is placed in a previously mapped electric field. Which statement is correct?</p>",
+   "prompt": "<p>A small negative test charge is placed in a previously mapped nonzero electric field. Assume the sources stay fixed. Which statement is correct?</p>",
    "choices": [
     "Both field and force reverse because the test charge is negative.",
     "The field disappears because negative charges cannot probe it.",
     "The force is always toward lower potential regardless of charge sign.",
     "The field is unchanged and the force points opposite to the field."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>A student analyzing field versus force claims: 'Both field and force reverse because the test charge is negative.' Which assessment is most precise?</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">+2.0\\,\\mathrm{nC}</span> test charge feels <span class=\"fl-inline\">6.0\\,\\mu\\mathrm N</span> to the right. Replace it with a <span class=\"fl-inline\">-1.0\\,\\mathrm{nC}</span> probe at the same point without disturbing the sources. Which directions follow?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because the source configuration defines the field, while multiplying by a negative test charge reverses only the force",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "Field left, force <span class=\"fl-inline\">3.0\\,\\mu\\mathrm N</span> right",
+    "Field right, force <span class=\"fl-inline\">3.0\\,\\mu\\mathrm N</span> left",
+    "Field right, force <span class=\"fl-inline\">6.0\\,\\mu\\mathrm N</span> left",
+    "Field left, force <span class=\"fl-inline\">6.0\\,\\mu\\mathrm N</span> right"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>For a source at <b><i>r</i></b> <i>'</i>, which vector factor gives its field at <b><i>r</i></b>?</p>",
+   "prompt": "<p>For a point charge <span class=\"fl-inline\">q</span> at <span class=\"fl-inline\">\\mathbf r'</span>, which factor multiplies <span class=\"fl-inline\">kq</span> to give its field at <span class=\"fl-inline\">\\mathbf r\\ne\\mathbf r'</span>?</p>",
    "choices": [
-    "<i>(</i> <b><i>r</i></b> <i>'-</i> <b><i>r</i></b> <i>)/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|<sup>2</sup></i>",
-    "<i>(</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>')/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|<sup>3</sup></i>",
-    "<i>(</i> <b><i>r</i></b> <i>+</i> <b><i>r</i></b> <i>')/|</i> <b><i>r</i></b> <i>+</i> <b><i>r</i></b> <i>'|<sup>3</sup></i>",
-    "<i>(</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>')/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|</i>"
-   ]
+    "<span class=\"fl-inline\">(\\mathbf r'-\\mathbf r)/|\\mathbf r-\\mathbf r'|^2</span>",
+    "<span class=\"fl-inline\">(\\mathbf r-\\mathbf r')/|\\mathbf r-\\mathbf r'|^3</span>",
+    "<span class=\"fl-inline\">(\\mathbf r+\\mathbf r')/|\\mathbf r+\\mathbf r'|^3</span>",
+    "<span class=\"fl-inline\">(\\mathbf r-\\mathbf r')/|\\mathbf r-\\mathbf r'|</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A student analyzing coulomb direction claims: '<i>(</i> <b><i>r</i></b> <i>'-</i> <b><i>r</i></b> <i>)/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|<sup>2</sup></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A charge <span class=\"fl-inline\">q&gt;0</span> at <span class=\"fl-inline\">x=a</span> produces a field at <span class=\"fl-inline\">x=4a</span> with <span class=\"fl-inline\">a&gt;0</span>. What is the signed <span class=\"fl-inline\">x</span> component?</p>",
    "choices": [
-    "The claim fails because the displacement must point from source to observation and include the inverse-square magnitude",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">kq/(9a^2)</span>",
+    "<span class=\"fl-inline\">-kq/(9a^2)</span>",
+    "<span class=\"fl-inline\">kq/(16a^2)</span>",
+    "<span class=\"fl-inline\">-kq/(3a^2)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,40 +81,44 @@ Feynman.add('2-04', 'practice', {
     "Average the fields before resolving components.",
     "Add their vector components, including charge signs.",
     "Compute pair forces among sources and call the sum the field."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>A student analyzing superposition claims: 'Add only their positive magnitudes.' Which assessment is most precise?</p>",
+   "prompt": "<p>Three point charges contribute fields of <span class=\"fl-inline\">8\\,\\mathrm{N/C}</span> east, <span class=\"fl-inline\">5\\,\\mathrm{N/C}</span> west and <span class=\"fl-inline\">4\\,\\mathrm{N/C}</span> north at one point. What is the net magnitude?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because electric field is linear and directional, so contributions add as vectors at the same observation point"
-   ]
+    "<span class=\"fl-inline\">17\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">7\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">3\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">5\\,\\mathrm{N/C}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>On the perpendicular bisector of two equal positive charges, which components cancel?</p>",
+   "prompt": "<p>Consider two equal positive point charges in a plane. At a point on their perpendicular bisector away from the midpoint, which components cancel?</p>",
    "choices": [
     "The components parallel to the line joining the charges cancel.",
     "All components cancel at every point.",
     "The perpendicular components cancel and parallel ones add.",
     "No components cancel because both charges are positive."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>A student analyzing equal-charge pair claims: 'All components cancel at every point.' Which assessment is most precise?</p>",
+   "prompt": "<p>Charges <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">(\\pm a,0)</span> are observed at <span class=\"fl-inline\">(0,a)</span> with <span class=\"fl-inline\">a&gt;0</span>. A student expects complete cancellation on the perpendicular bisector. What is the actual field?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because reflection symmetry reverses the component along the source axis while preserving the perpendicular component",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">\\mathbf 0</span>",
+    "<span class=\"fl-inline\">(kq/a^2)\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">[kq/(\\sqrt2a^2)]\\hat{\\mathbf y}</span>",
+    "<span class=\"fl-inline\">[2kq/a^2]\\hat{\\mathbf y}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",

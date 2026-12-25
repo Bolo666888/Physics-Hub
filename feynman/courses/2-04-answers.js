@@ -2,52 +2,52 @@ Feynman.add('2-04', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Zero curl makes the closed-loop line integral vanish, whereas divergence is fixed by charge and a static field may be nonzero.</p>"
+  "why": "<p>A single-valued potential gives <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>. Taking its curl gives zero wherever the potential is smooth. Conversely, in a simply connected region this curl condition makes the integral around every closed loop vanish. A nonzero divergence is allowed where charge is present.</p>"
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The stated claim substitutes ' ∇ <i>·</i> <b><i>E</i></b> <i>=0</i> everywhere' for the valid conclusion ' ∇ <i>×</i> <b><i>E</i></b> <i>=</i> <b><i>0</i></b>.' zero curl makes the closed-loop line integral vanish, whereas divergence is fixed by charge and a static field may be nonzero.</p>"
+  "why": "<p>Divergence measures sources. A source-free field can circulate. For this field, the two derivatives entering the divergence vanish. The curl in the <span class=\"fl-inline\">z</span> direction is <span class=\"fl-inline\">\\partial_xE_y-\\partial_yE_x=2a</span>. A rectangular loop in the plane therefore has nonzero circulation, excluding a static scalar potential.</p>"
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The source configuration defines the field, while multiplying by a negative test charge reverses only the force.</p>"
+  "why": "<p>The field is defined by the sources. For a sufficiently small probe the sources stay fixed, so changing the sign of the probe changes the force <span class=\"fl-inline\">\\mathbf F=q\\mathbf E</span> without changing the field. A negative charge is pushed toward increasing potential.</p>"
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The stated claim substitutes 'Both field and force reverse because the test charge is negative.' for the valid conclusion 'The field is unchanged and the force points opposite to the field..' the source configuration defines the field, while multiplying by a negative test charge reverses only the force.</p>"
+  "why": "<p>Divide the original force by the positive charge to recover the field.</p><span class=\"fl-display\">E_x=\\frac{6.0\\times10^{-6}\\,\\mathrm N}{2.0\\times10^{-9}\\,\\mathrm C}</span><span class=\"fl-display\">=3.0\\times10^3\\,\\mathrm{N/C}.</span><p>The replacement probe feels <span class=\"fl-inline\">F_x=(-1.0\\times10^{-9})E_x=-3.0\\,\\mu\\mathrm N</span>. Reversing the field as well as the probe charge would predict the wrong force direction.</p>"
  },
  "MCQ-05": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The displacement must point from source to observation and include the inverse-square magnitude.</p>"
+  "why": "<p>Define <span class=\"fl-inline\">\\mathbf R=\\mathbf r-\\mathbf r'</span> from source to observation point. The unit vector <span class=\"fl-inline\">\\hat{\\mathbf R}=\\mathbf R/R</span> supplies direction. Multiplication by <span class=\"fl-inline\">1/R^2</span> gives <span class=\"fl-inline\">\\mathbf R/R^3</span> with inverse-square magnitude. The charge sign enters separately through <span class=\"fl-inline\">kq</span>.</p>"
  },
  "MCQ-06": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The stated claim substitutes '<i>(</i> <b><i>r</i></b> <i>'-</i> <b><i>r</i></b> <i>)/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|<sup>2</sup></i>' for the valid conclusion '<i>(</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>')/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|<sup>3</sup></i>.' the displacement must point from source to observation and include the inverse-square magnitude.</p>"
+  "why": "<p>The observation point lies to the right of a positive source, so the field is positive along <span class=\"fl-inline\">x</span>. The separation is <span class=\"fl-inline\">3a</span> and the field falls as its inverse square. Using the reversed displacement over the squared distance would give both the wrong direction and the wrong units.</p>"
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Electric field is linear and directional, so contributions add as vectors at the same observation point.</p>"
+  "why": "<p>Evaluate every source field at the same observation point. Add the signed <span class=\"fl-inline\">x</span>, <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> components separately, then take the magnitude if needed. For example, two opposite contributions of equal magnitude give zero even though their individual magnitudes are positive.</p>"
  },
  "MCQ-08": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The stated claim substitutes 'Add only their positive magnitudes.' for the valid conclusion 'Add their vector components, including charge signs..' electric field is linear and directional, so contributions add as vectors at the same observation point.</p>"
+  "why": "<p>The eastward components leave <span class=\"fl-inline\">8-5=3\\,\\mathrm{N/C}</span>. The northward component is <span class=\"fl-inline\">4\\,\\mathrm{N/C}</span>. These components are perpendicular, giving magnitude <span class=\"fl-inline\">\\sqrt{3^2+4^2}=5\\,\\mathrm{N/C}</span>. Summing positive magnitudes would miss both cancellation and direction.</p>"
  },
  "MCQ-09": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Reflection symmetry reverses the component along the source axis while preserving the perpendicular component.</p>"
+  "why": "<p>Reflection through the perpendicular bisector exchanges the two equal sources. Their components along the source axis have opposite signs, and the components toward the observation point along the bisector have equal signs. At the midpoint all components vanish, so that special point is excluded here.</p>"
  },
  "MCQ-10": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The stated claim substitutes 'All components cancel at every point.' for the valid conclusion 'The components parallel to the line joining the charges cancel..' reflection symmetry reverses the component along the source axis while preserving the perpendicular component.</p>"
+  "why": "<p>At <span class=\"fl-inline\">(0,a)</span> each charge is a distance <span class=\"fl-inline\">\\sqrt2 a</span> away. The field from each has magnitude <span class=\"fl-inline\">kq/(2a^2)</span>, and its upward projection is that magnitude divided by <span class=\"fl-inline\">\\sqrt2</span>. Add the two upward projections. Only the horizontal components cancel.</p>"
  },
  "MCQ-11": {
   "answer": "B",
