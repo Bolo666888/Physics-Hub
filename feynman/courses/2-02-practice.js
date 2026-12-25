@@ -123,112 +123,122 @@ Feynman.add('2-02', 'practice', {
   {
    "id": "MCQ-11",
    "page": 7,
-   "prompt": "<p>Which statement most accurately applies <b>directional derivative</b> to temperature change along an oblique tunnel?</p>",
+   "prompt": "<p>A tunnel points in the direction <span class=\"fl-inline\">(3,4)</span> where the horizontal temperature gradient is <span class=\"fl-inline\">(5,0)\\,\\mathrm{K/m}</span>. How fast does temperature change per meter along the tunnel?</p>",
    "choices": [
-    "Use a cross product with the direction.",
-    "Project the gradient onto a unit direction to obtain change per distance along that direction.",
-    "A nonunit direction automatically gives change per metre.",
-    "Every direction has derivative equal to the gradient magnitude."
-   ]
+    "<span class=\"fl-inline\">15\\,\\mathrm{K/m}</span>",
+    "<span class=\"fl-inline\">3\\,\\mathrm{K/m}</span>",
+    "<span class=\"fl-inline\">4\\,\\mathrm{K/m}</span>",
+    "<span class=\"fl-inline\">5\\,\\mathrm{K/m}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 7,
-   "prompt": "<p>A student analyzes height gain along a hiking direction and proposes: \"Use a cross product with the direction.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A hiker wants height gain per horizontal meter in unit direction <span class=\"fl-inline\">\\hat{\\mathbf t}</span>. A friend suggests a cross product. Which expression gives the signed slope?</p>",
    "choices": [
-    "Use Project the gradient onto a unit direction to obtain change per distance along that direction. Therefore, Normalizing is essential; otherwise the dot product scales with an arbitrary direction-vector length.",
-    "Accept the proposal because A nonunit direction automatically gives change per metre.",
-    "Replace it with Every direction has derivative equal to the gradient magnitude.",
-    "No conclusion is possible even after using <span class=\"fl-inline\">D_{\\hat{\\mathbf s}}T=\\nabla T\\cdot\\hat{\\mathbf s}.</span>"
-   ]
+    "<span class=\"fl-inline\">\\nabla h\\cdot\\hat{\\mathbf t}</span>",
+    "<span class=\"fl-inline\">|\\nabla h\\times\\hat{\\mathbf t}|</span>",
+    "<span class=\"fl-inline\">|\\nabla h|</span>",
+    "<span class=\"fl-inline\">|\\nabla h\\cdot\\hat{\\mathbf t}|</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>Which statement most accurately applies <b>steepest ascent</b> to a hill represented by height contours?</p>",
+   "prompt": "<p>At a point on a hill with nonzero height gradient, which direction on a horizontal contour map gives the greatest local ascent per meter?</p>",
    "choices": [
-    "Steepest ascent is perpendicular to the gradient.",
-    "The gradient direction maximizes the directional derivative, and its magnitude is that maximum rate.",
-    "The maximum derivative is <i>|</i> ∇ <i>T|<sup>2</sup></i>.",
-    "Contour value, rather than contour spacing, alone sets steepness."
-   ]
+    "Along the contour toward its tightest bend.",
+    "Along the gradient toward larger heights.",
+    "Opposite the gradient toward lower heights.",
+    "Halfway between the gradient and the contour tangent."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>A student analyzes a chemical concentration landscape and proposes: \"Steepest ascent is perpendicular to the gradient.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student heads perpendicular to a nonzero concentration gradient in search of the fastest increase. What is the instantaneous rate of change in that direction?</p>",
    "choices": [
-    "Use The gradient direction maximizes the directional derivative, and its magnitude is that maximum rate. Therefore, The dot-product bound is saturated when the direction aligns with the gradient.",
-    "Accept the proposal because The maximum derivative is <i>|</i> ∇ <i>T|<sup>2</sup></i>.",
-    "Replace it with Contour value, rather than contour spacing, alone sets steepness.",
-    "No conclusion is possible even after using <span class=\"fl-inline\">\\max_{|\\hat{\\mathbf s}|=1}\\nabla T\\cdot\\hat{\\mathbf s}=|\\nabla T|.</span>"
-   ]
+    "Zero.",
+    "The maximum positive rate <span class=\"fl-inline\">|\\nabla c|</span>.",
+    "The maximum negative rate <span class=\"fl-inline\">-|\\nabla c|</span>.",
+    "Half the maximum positive rate."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 8,
-   "prompt": "<p>Which statement most accurately applies <b>nabla as operator</b> to a variable coefficient placed beside ∇?</p>",
+   "prompt": "<p>For two varying scalar fields <span class=\"fl-inline\">f</span> and <span class=\"fl-inline\">g</span>, which term is missing when a student replaces <span class=\"fl-inline\">\\nabla(fg)</span> by <span class=\"fl-inline\">f\\nabla g</span>?</p>",
    "choices": [
-    "<i>f</i> ∇ and ∇ <i>f</i> are always identical.",
-    "Nabla differentiates its declared right-hand operand; it is not an ordinary vector value that freely commutes with fields.",
-    "Nabla has a measurable magnitude before acting.",
-    "Differential operators obey ordinary commutative multiplication in every context."
-   ]
+    "<span class=\"fl-inline\">f\\nabla g</span>",
+    "<span class=\"fl-inline\">g\\nabla f</span>",
+    "<span class=\"fl-inline\">\\nabla f\\cdot\\nabla g</span>",
+    "<span class=\"fl-inline\">fg</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
    "page": 8,
-   "prompt": "<p>A student analyzes a product of density and velocity and proposes: \"<i>f</i> ∇ and ∇ <i>f</i> are always identical.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student moves a varying density <span class=\"fl-inline\">\\rho</span> outside a derivative in a mass flow <span class=\"fl-inline\">\\rho\\mathbf v</span>. Which expansion respects the operator order?</p>",
    "choices": [
-    "Accept the proposal because Nabla has a measurable magnitude before acting.",
-    "Replace it with Differential operators obey ordinary commutative multiplication in every context.",
-    "Use Nabla differentiates its declared right-hand operand; it is not an ordinary vector value that freely commutes with fields. Therefore, Moving a varying factor through the operator loses a product-rule term.",
-    "No conclusion is possible even after using ∇ <i>(fg)=f</i> ∇ <i>g+g</i> ∇ <i>f.</i>"
-   ]
+    "<span class=\"fl-inline\">\\nabla\\cdot(\\rho\\mathbf v)=\\rho\\nabla\\cdot\\mathbf v</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot(\\rho\\mathbf v)=\\mathbf v\\cdot\\nabla\\rho</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot(\\rho\\mathbf v)=\\rho\\nabla\\cdot\\mathbf v+\\mathbf v\\cdot\\nabla\\rho</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot(\\rho\\mathbf v)=\\rho\\nabla\\cdot\\mathbf v-\\mathbf v\\cdot\\nabla\\rho</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which statement most accurately applies <b>operator scope</b> to nested divergence and gradient expressions?</p>",
+   "prompt": "<p>A solid has spatially varying thermal conductivity <span class=\"fl-inline\">k</span>. Which expression equals <span class=\"fl-inline\">\\nabla\\cdot(k\\nabla T)</span> for a smooth temperature field?</p>",
    "choices": [
-    "Parentheses determine which fields a differential operator acts on, so scope must be fixed before algebraic rearrangement.",
-    "Only <b><i>A</i></b> is differentiated because divergence is a vector operation.",
-    "Parentheses never matter for ∇.",
-    "The extra term is <i>f</i> <b><i>A</i></b> <i>·</i> ∇ with no operand."
-   ]
+    "<span class=\"fl-inline\">k\\nabla^2 T+\\nabla k\\cdot\\nabla T</span>",
+    "<span class=\"fl-inline\">k\\nabla^2 T</span>",
+    "<span class=\"fl-inline\">T\\nabla^2 k</span>",
+    "<span class=\"fl-inline\">\\nabla k\\cdot\\nabla T</span> alone"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>A student analyzes a derivative applied to a product and proposes: \"Only <b><i>A</i></b> is differentiated because divergence is a vector operation.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student differentiates only <span class=\"fl-inline\">\\mathbf A</span> when taking the divergence of <span class=\"fl-inline\">f\\mathbf A</span>. Test this claim for <span class=\"fl-inline\">f=x</span> and <span class=\"fl-inline\">\\mathbf A=(1,0,0)</span>. What is <span class=\"fl-inline\">\\nabla\\cdot(f\\mathbf A)</span>?</p>",
    "choices": [
-    "Accept the proposal because Parentheses never matter for ∇.",
-    "Use Parentheses determine which fields a differential operator acts on, so scope must be fixed before algebraic rearrangement. Therefore, Both varying factors contribute to the local outflow of their product.",
-    "Replace it with The extra term is <i>f</i> <b><i>A</i></b> <i>·</i> ∇ with no operand.",
-    "No conclusion is possible even after using ∇ <i>·(f</i> <b><i>A</i></b> <i>)=</i> ∇ <i>f·</i> <b><i>A</i></b> <i>+f</i> ∇ <i>·</i> <b><i>A</i></b> <i>.</i>"
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">x</span>",
+    "<span class=\"fl-inline\">(1,0,0)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>Which statement most accurately applies <b>divergence</b> to a flow field near a source?</p>",
+   "prompt": "<p>A smooth flow has positive divergence near a source. Which measurement on a shrinking box tends to this value?</p>",
    "choices": [
-    "Divergence is the gradient of vector magnitude.",
-    "Positive field components guarantee positive divergence.",
-    "Divergence is a vector pointing outward.",
-    "Divergence is the limiting net outward flux per volume and is computed from matching component derivatives."
-   ]
+    "Mean speed over the six faces.",
+    "Circulation around one face divided by its area.",
+    "Total outward flux divided by the surface area.",
+    "Net outward flux divided by the volume."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
    "page": 9,
-   "prompt": "<p>A student analyzes heat flux through a tiny box and proposes: \"Divergence is the gradient of vector magnitude.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student identifies divergence with the gradient of heat-flow magnitude. Which quantity is actually the divergence of a heat-flow density <span class=\"fl-inline\">\\mathbf h</span> at a point?</p>",
    "choices": [
-    "Accept the proposal because Positive field components guarantee positive divergence.",
-    "Use Divergence is the limiting net outward flux per volume and is computed from matching component derivatives. Therefore, Positive divergence is local source-like expansion, negative divergence sink-like convergence.",
-    "Replace it with Divergence is a vector pointing outward.",
-    "No conclusion is possible even after using ∇ <i>·</i> <b><i>A</i></b> <i>=∂<sub>x</sub>A<sub>x</sub>+∂<sub>y</sub>A<sub>y</sub>+∂<sub>z</sub>A<sub>z</sub>.</i>"
-   ]
+    "A vector pointing toward stronger heat flow.",
+    "A signed scalar rate of net heat outflow per unit volume.",
+    "A vector pointing along the heat passing the point.",
+    "A positive scalar measuring all heat crossing a closed surface."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",

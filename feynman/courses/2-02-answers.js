@@ -52,52 +52,52 @@ Feynman.add('2-02', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Normalizing is essential; otherwise the dot product scales with an arbitrary direction-vector length.</p>"
+  "why": "<p>The vector <span class=\"fl-inline\">(3,4)</span> has length 5, so the unit tangent to the tunnel is <span class=\"fl-inline\">(3/5,4/5)</span>. A displacement of one meter along the tunnel advances only <span class=\"fl-inline\">3/5</span> of a meter in the direction of the gradient. The slope is</p><span class=\"fl-display\">D_{\\hat{\\mathbf t}}T=(5,0)\\cdot(3/5,4/5)=3\\,\\mathrm{K/m}.</span>"
  },
  "MCQ-12": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The proposal is repaired by starting from <span class=\"fl-inline\">D_{\\hat{\\mathbf s}}T=\\nabla T\\cdot\\hat{\\mathbf s}.</span> Normalizing is essential; otherwise the dot product scales with an arbitrary direction-vector length.</p>"
+  "why": "<p>A small horizontal step <span class=\"fl-inline\">ds</span> along unit vector <span class=\"fl-inline\">\\hat{\\mathbf t}</span> changes height by <span class=\"fl-inline\">dh=\\nabla h\\cdot\\hat{\\mathbf t}\\,ds</span>. The dot product gives a signed slope. A cross product would vanish along the steepest ascent, where the actual slope is largest.</p>"
  },
  "MCQ-13": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The dot-product bound is saturated when the direction aligns with the gradient.</p>"
+  "why": "<p>The slope along unit direction <span class=\"fl-inline\">\\hat{\\mathbf u}</span> is <span class=\"fl-inline\">|\\nabla h|\\cos\\theta</span> with <span class=\"fl-inline\">\\theta</span> measured from the gradient. Its largest value occurs for <span class=\"fl-inline\">\\theta=0</span>. The gradient crosses a height contour at right angles, pointing toward higher contours.</p>"
  },
  "MCQ-14": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The proposal is repaired by starting from <span class=\"fl-inline\">\\max_{|\\hat{\\mathbf s}|=1}\\nabla T\\cdot\\hat{\\mathbf s}=|\\nabla T|.</span> The dot-product bound is saturated when the direction aligns with the gradient.</p>"
+  "why": "<p>The dot product of perpendicular vectors is zero. Consequently a step perpendicular to <span class=\"fl-inline\">\\nabla c</span> produces zero first-order change in concentration. Finite straight steps can still change concentration if the level surface is curved.</p>"
  },
  "MCQ-15": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Moving a varying factor through the operator loses a product-rule term.</p>"
+  "why": "<p>Apply both expressions to a test field <span class=\"fl-inline\">g</span>. The operator <span class=\"fl-inline\">f\\nabla</span> differentiates <span class=\"fl-inline\">g</span> and then multiplies the result by <span class=\"fl-inline\">f</span>. In <span class=\"fl-inline\">\\nabla(fg)</span> the derivative also acts on <span class=\"fl-inline\">f</span>. Each Cartesian component obeys the ordinary product rule.</p><span class=\"fl-display\">\\nabla(fg)=f\\nabla g+g\\nabla f</span>"
  },
  "MCQ-16": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>(fg)=f</i> ∇ <i>g+g</i> ∇ <i>f.</i> Moving a varying factor through the operator loses a product-rule term.</p>"
+  "why": "<p>In Cartesian coordinates the <span class=\"fl-inline\">x</span> contribution is <span class=\"fl-inline\">\\partial_x(\\rho v_x)=v_x\\partial_x\\rho+\\rho\\partial_x v_x</span>. Add the corresponding <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> terms. Even a uniform velocity can transport a density that differs from place to place.</p>"
  },
  "MCQ-17": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Both varying factors contribute to the local outflow of their product.</p>"
+  "why": "<p>First take the gradient of the scalar <span class=\"fl-inline\">T</span>. Multiply the resulting vector by <span class=\"fl-inline\">k</span> and then take the divergence of that whole vector. Applying the product rule gives</p><span class=\"fl-display\">\\nabla\\cdot(k\\nabla T)=k\\nabla^2T+\\nabla k\\cdot\\nabla T.</span><p>The second term vanishes for constant conductivity.</p>"
  },
  "MCQ-18": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>·(f</i> <b><i>A</i></b> <i>)=</i> ∇ <i>f·</i> <b><i>A</i></b> <i>+f</i> ∇ <i>·</i> <b><i>A</i></b> <i>.</i> Both varying factors contribute to the local outflow of their product.</p>"
+  "why": "<p>The field <span class=\"fl-inline\">f\\mathbf A</span> is <span class=\"fl-inline\">(x,0,0)</span>, so its divergence is <span class=\"fl-inline\">\\partial_x x=1</span>. The term <span class=\"fl-inline\">f\\nabla\\cdot\\mathbf A</span> vanishes here. All the divergence comes from <span class=\"fl-inline\">\\mathbf A\\cdot\\nabla f</span>, the term that would be lost by ignoring the scalar factor.</p>"
  },
  "MCQ-19": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Positive divergence is local source-like expansion, negative divergence sink-like convergence.</p>"
+  "why": "<p>Pair the two faces perpendicular to each Cartesian axis. Their difference measures the corresponding component derivative. Dividing total outward flux by the box volume and shrinking the box gives</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf v=\\partial_x v_x+\\partial_y v_y+\\partial_z v_z.</span><p>A positive value signals local expansion.</p>"
  },
  "MCQ-20": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>·</i> <b><i>A</i></b> <i>=∂<sub>x</sub>A<sub>x</sub>+∂<sub>y</sub>A<sub>y</sub>+∂<sub>z</sub>A<sub>z</sub>.</i> Positive divergence is local source-like expansion, negative divergence sink-like convergence.</p>"
+  "why": "<p>Heat flux has units of watts per square meter. Its divergence measures net outward thermal power per cubic meter. The gradient of the flux magnitude would be a vector and could miss a change of direction that gives unequal inflow and outflow.</p>"
  },
  "MCQ-21": {
   "answer": "C",
