@@ -440,7 +440,7 @@ Feynman.add('1-10', 'practice', {
     "Its mass is <i>γ m</i> and changes with the observer.",
     "Its invariant mass is fixed, while <i>E=γ mc<sup>2</sup></i> and <b><i>p</i></b><i>=γ m</i><b><i>v</i></b>.",
     "Its momentum remains <i>m</i><b><i>v</i></b> at every speed.",
-    "Its kinetic energy is always <i>(1)/(2)mv<sup>2</sup></i>."
+    "Its kinetic energy is always <span class=\"fl-inline\">\\tfrac12 mv^2</span>."
    ],
    "section": "5"
   },
@@ -476,7 +476,7 @@ Feynman.add('1-10', 'practice', {
     "<i>E=pc+mc<sup>2</sup></i>",
     "<i>E<sup>2</sup>=p<sup>2</sup>+mc<sup>2</sup></i>",
     "<i>E<sup>2</sup>=(pc)<sup>2</sup>+(mc<sup>2</sup>)<sup>2</sup></i>",
-    "<i>E=(1)/(2)mv<sup>2</sup></i>"
+    "<span class=\"fl-inline\">E=\\tfrac12mv^2</span>"
    ],
    "section": "5"
   },
@@ -667,7 +667,7 @@ Feynman.add('1-10', 'practice', {
    "id": "FRQ-10",
    "page": 17,
    "title": "Center-of-mass energy decomposition",
-   "prompt": "<p>Two bodies of masses <i>m<sub>1</sub></i> and <i>m<sub>2</sub></i> have velocities <b><i>v</i></b><i><sub>1</sub></i> and <b><i>v</i></b><i><sub>2</sub></i>. Define <i>M=m<sub>1</sub>+m<sub>2</sub></i>, <b><i>V</i></b><i>=(m<sub>1</sub></i><b><i>v</i></b><i><sub>1</sub>+m<sub>2</sub></i><b><i>v</i></b><i><sub>2</sub>)/M</i>, and <span class=\"fl-inline\">\\mu=m_1m_2/M</span>.</p><p><b>(a)</b> Show that <i>m<sub>1</sub>(</i><b><i>v</i></b><i><sub>1</sub>−</i><b><i>V</i></b><i>)+m<sub>2</sub>(</i><b><i>v</i></b><i><sub>2</sub>−</i><b><i>V</i></b><i>)=0</i>. [2 points]</p><p><b>(b)</b> Expand the total kinetic energy and derive <i>K=(1)/(2)MV<sup>2</sup>+(1)/(2)μ|</i><b><i>v</i></b><i><sub>1</sub>−</i><b><i>v</i></b><i><sub>2</sub>|<sup>2</sup></i>. [3 points]</p><p><b>(c)</b> Use the decomposition to show that sticking produces the maximum translational kinetic-energy loss for a specified initial state. [3 points]</p><p><b>(d)</b> Apply the result to equal <i>2.0 kg</i> masses with velocities <i>+4.0 m/s</i> and <i>-2.0 m/s</i>: calculate both energy terms before sticking and interpret them physically. [4 points]</p>",
+   "prompt": "<p>Two bodies of masses <i>m<sub>1</sub></i> and <i>m<sub>2</sub></i> have velocities <b><i>v</i></b><i><sub>1</sub></i> and <b><i>v</i></b><i><sub>2</sub></i>. Define <i>M=m<sub>1</sub>+m<sub>2</sub></i>, <b><i>V</i></b><i>=(m<sub>1</sub></i><b><i>v</i></b><i><sub>1</sub>+m<sub>2</sub></i><b><i>v</i></b><i><sub>2</sub>)/M</i>, and <span class=\"fl-inline\">\\mu=m_1m_2/M</span>.</p><p><b>(a)</b> Show that <i>m<sub>1</sub>(</i><b><i>v</i></b><i><sub>1</sub>−</i><b><i>V</i></b><i>)+m<sub>2</sub>(</i><b><i>v</i></b><i><sub>2</sub>−</i><b><i>V</i></b><i>)=0</i>. [2 points]</p><p><b>(b)</b> Expand the total kinetic energy and derive <span class=\"fl-inline\">K=\\tfrac12 MV^2+\\tfrac12\\mu|\\mathbf v_1-\\mathbf v_2|^2</span>. [3 points]</p><p><b>(c)</b> Use the decomposition to show that sticking produces the maximum translational kinetic-energy loss for a specified initial state. [3 points]</p><p><b>(d)</b> Apply the result to equal <i>2.0 kg</i> masses with velocities <i>+4.0 m/s</i> and <i>-2.0 m/s</i>: calculate both energy terms before sticking and interpret them physically. [4 points]</p>",
    "section": "4"
   },
   {
@@ -737,7 +737,7 @@ Feynman.add('1-10', 'practice', {
    "id": "FRQ-20",
    "page": 19,
    "title": "Conservation-law synthesis and model critique",
-   "prompt": "<p>A student proposes this universal method: \"For any collision, conserve <i>mv</i> and <i>(1)/(2)mv<sup>2</sup></i>, solve for final speeds, and ignore fields because forces always cancel in pairs.\"</p><p><b>(a)</b> Identify two errors or missing qualifications in the statement. [2 points]</p><p><b>(b)</b> Rewrite the method as a correct decision sequence involving system boundary, external impulse, vector components, interaction type, and speed regime. [3 points]</p><p><b>(c)</b> Apply the corrected method qualitatively to each case: two lumps stick; a compressed spring explodes; two charges exchange momentum through a field. State which momentum and energy inventories are conserved. [3 points]</p><p><b>(d)</b> Design a compact experiment that distinguishes an elastic collision from an inelastic collision while testing momentum conservation. Specify measurements, calculations, uncertainty comparison, and at least two limitations. [4 points]</p>",
+   "prompt": "<p>A student proposes this universal method: \"For any collision, conserve <i>mv</i> and <span class=\"fl-inline\">\\tfrac12 mv^2</span>, solve for final speeds, and ignore fields because forces always cancel in pairs.\"</p><p><b>(a)</b> Identify two errors or missing qualifications in the statement. [2 points]</p><p><b>(b)</b> Rewrite the method as a correct decision sequence involving system boundary, external impulse, vector components, interaction type, and speed regime. [3 points]</p><p><b>(c)</b> Apply the corrected method qualitatively to each case: two lumps stick; a compressed spring explodes; two charges exchange momentum through a field. State which momentum and energy inventories are conserved. [3 points]</p><p><b>(d)</b> Design a compact experiment that distinguishes an elastic collision from an inelastic collision while testing momentum conservation. Specify measurements, calculations, uncertainty comparison, and at least two limitations. [4 points]</p>",
    "section": "4"
   }
  ],
