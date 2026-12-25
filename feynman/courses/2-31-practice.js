@@ -709,31 +709,36 @@ Feynman.add('2-31', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Piezoelectric inversion test",
-   "prompt": "<p>A proposed bulk law <i>E<sub>i</sub>=d<sub>ijk</sub>σ<sub>jk</sub></i> is assigned to a centrosymmetric crystal.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A proposed linear bulk law is <span class=\"fl-inline\">E_i=d_{ijk}\\sigma_{jk}</span>, with symmetric stress and a polar electric field in a centrosymmetric crystal. Use the convention <span class=\"fl-inline\">d_{ijk}=d_{ikj}</span>.</p><p><b>(a) (3 points)</b> Determine how each physical quantity transforms under inversion.</p><p><b>(b) (3 points)</b> Apply inversion to the proposed constitutive law.</p><p><b>(c) (3 points)</b> What follows for every independent coefficient and for bulk piezoelectricity?</p><p><b>(d) (3 points)</b> Could the same crystal give a surface response or a response after a structural transition?</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Assemble electromagnetic stress-energy",
-   "prompt": "<p>Vacuum fields have known energy density, Poynting vector, momentum density, and Maxwell stress.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>In vacuum take <span class=\"fl-inline\">x^0=ct</span>, metric <span class=\"fl-inline\">(+---)</span> and Maxwell stress <span class=\"fl-inline\">\\sigma^M</span> with traction <span class=\"fl-inline\">\\boldsymbol\\sigma^M\\mathbf n</span>. For <span class=\"fl-inline\">T^{\\mu\\nu}</span> let the first index give the direction of transport.</p><p><b>(a) (3 points)</b> Express field energy, Poynting flux, momentum density and stress in terms of <span class=\"fl-inline\">\\mathbf E,\\mathbf B</span>.</p><p><b>(b) (3 points)</b> Assemble the contravariant stress-energy tensor.</p><p><b>(c) (3 points)</b> Check dimensions and explain what changes under a Lorentz boost.</p><p><b>(d) (3 points)</b> If a reference defines its stress as the negative of <span class=\"fl-inline\">\\boldsymbol\\sigma^M</span>, how should the formulas be translated?</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Plane-wave momentum flow",
-   "prompt": "<p>A monochromatic plane wave in vacuum carries energy density <i>u</i> in the positive <i>z</i>-direction.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A monochromatic plane wave in vacuum travels along <span class=\"fl-inline\">+z</span>. Use cycle-averaged energy density <span class=\"fl-inline\">u</span> and <span class=\"fl-inline\">x^0=ct</span>.</p><p><b>(a) (3 points)</b> Obtain its Poynting flux and momentum density.</p><p><b>(b) (3 points)</b> Find the nonzero entries of the symmetric field stress-energy tensor.</p><p><b>(c) (3 points)</b> Calculate the pressure on an ideal absorber and a perfect mirror at normal incidence for intensity <span class=\"fl-inline\">I=600\\,\\mathrm{W/m^2}</span>, taking <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span>.</p><p><b>(d) (3 points)</b> Which entries change sign if the propagation direction reverses?</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Local four-momentum conservation",
-   "prompt": "<p>Fields exchange energy and momentum with charged matter in a finite region.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>Charged matter exchanges energy and momentum with electromagnetic fields in a finite region. Use <span class=\"fl-inline\">x^0=ct</span>, <span class=\"fl-inline\">f^\\nu=(\\mathbf J\\cdot\\mathbf E/c,\\mathbf f)</span> for the four-force density on matter, and <span class=\"fl-inline\">T^{ij}_{\\rm field}=-\\sigma^M_{ij}</span>.</p><p><b>(a) (3 points)</b> State the local exchange law and explain its sign.</p><p><b>(b) (3 points)</b> Derive its energy and momentum equations.</p><p><b>(c) (3 points)</b> Add the matter contribution and integrate over a fixed volume.</p><p><b>(d) (3 points)</b> Test the source-free equations with a pulse traveling along <span class=\"fl-inline\">+z</span>.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Convention audit",
-   "prompt": "<p>Two references disagree on the sign and index order of electromagnetic stress entries.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>Text A gives Maxwell traction <span class=\"fl-inline\">t_i=M_{ij}n_j</span> and writes <span class=\"fl-inline\">f_i=\\partial_j M_{ij}-\\partial_tg_i</span> for force density on matter. Text B lists a flux <span class=\"fl-inline\">\\Pi_{ji}</span> of momentum component <span class=\"fl-inline\">i</span> through direction <span class=\"fl-inline\">j</span>.</p><p><b>(a) (3 points)</b> Define a common normal and index convention and state the space-time convention used if reading from <span class=\"fl-inline\">T^{\\mu\\nu}</span>.</p><p><b>(b) (3 points)</b> Translate B's balance <span class=\"fl-inline\">\\partial_tg_i+\\partial_j\\Pi_{ji}=-f_i</span> to A's quantities.</p><p><b>(c) (3 points)</b> Explain how two component tables can disagree in appearance yet predict the same force.</p><p><b>(d) (3 points)</b> Test the signs with a normally incident traveling wave absorbed at a surface.</p>",
+   "section": "8"
   }
  ]
 });
