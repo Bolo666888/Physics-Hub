@@ -369,29 +369,32 @@ Feynman.add('3-19', 'practice', {
     "The Coulomb force itself contributes two powers of radius to every detection probability.",
     "All normalized three-dimensional wavefunctions must have amplitudes proportional to <i>r</i>.",
     "The angular integral is <i>4π r<sup>2</sup></i>, including radius because solid angle carries length units."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
    "page": 10,
    "prompt": "<p>How many radial nodes occur in a hydrogen <i>4d</i> orbital?</p>",
    "choices": [
-    "Two radial nodes because every d-state has two angular nodes that must also be spherical.",
+    "Two radial nodes.",
     "One radial node.",
-    "Four radial nodes because the principal quantum number counts radial zeros directly.",
-    "Nine radial nodes because a d-state belongs to the nine-state <i>n=3</i> manifold."
-   ]
+    "Four radial nodes.",
+    "Nine radial nodes."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 10,
    "prompt": "<p>How many spatial orbitals belong to an <i>f</i>-subshell before electron spin is counted?</p>",
    "choices": [
-    "Four spatial orbitals because the spectroscopic letter f is fourth in the sequence.",
-    "Eight spatial orbitals because positive and negative projections are doubled once more.",
+    "Four spatial orbitals.",
+    "Eight spatial orbitals.",
     "Seven spatial orbitals.",
-    "Fourteen spatial orbitals because two electron-spin values are already part of the spatial count."
-   ]
+    "Fourteen spatial orbitals."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-34",
@@ -402,29 +405,32 @@ Feynman.add('3-19', 'practice', {
     "When coherent amplitudes overlap and interfere.",
     "When the two lobe densities are added after each amplitude has already been squared.",
     "When a global minus sign is applied to the entire two-orbital wavefunction without changing relative phase."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
    "page": 11,
    "prompt": "<p>What is the parity of every orbital in a <i>d</i>-subshell?</p>",
    "choices": [
-    "Odd parity because the letter d follows the odd-parity p-subshell in energy order.",
-    "Mixed parity because the five magnetic projections respond differently to inversion.",
-    "No definite parity because real d-orbitals are superpositions of several complex <i>m</i>-states.",
+    "Odd parity.",
+    "It depends on the magnetic projection.",
+    "Real <span class=\"fl-inline\">d</span> orbitals have no definite parity.",
     "Even parity."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
    "prompt": "<p>A <i>p<sub>z</sub></i> orbital is rotated so its axis lies along <i>x</i>. Which plane becomes its angular node?</p>",
    "choices": [
-    "The <i>xy</i>-plane remains nodal because magnetic quantum numbers cannot rotate with an apparatus.",
-    "The <i>yz</i>-plane.",
-    "The <i>xz</i>-plane because every axis-oriented p-orbital must vanish in a plane containing its axis.",
-    "No plane remains nodal because rotating a state converts amplitude zeros into small positive probabilities."
-   ]
+    "The <span class=\"fl-inline\">xy</span> plane.",
+    "The <span class=\"fl-inline\">yz</span> plane.",
+    "The <span class=\"fl-inline\">xz</span> plane.",
+    "No plane remains nodal."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
@@ -435,7 +441,8 @@ Feynman.add('3-19', 'practice', {
     "A new radial Schrödinger equation with a different Coulomb constant for each projection.",
     "Rotation-matrix elements between the old and new <i>m</i>-bases.",
     "An arbitrary relabeling of <i>m</i> that cannot alter any measured projection statistics."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
@@ -446,18 +453,20 @@ Feynman.add('3-19', 'practice', {
     "It suppresses nonzero-<i>l</i> amplitude near the origin.",
     "It raises every point of the total potential by the same constant energy independent of radius.",
     "It removes angular kinetic energy so that high-<i>l</i> states become more concentrated at the nucleus."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
    "prompt": "<p>What is the lowest principal quantum number permitted for a hydrogen d-orbital?</p>",
    "choices": [
-    "<i>n=3</i>.",
-    "<i>n=1</i>, because all spectroscopic letters occur at every principal energy in the Coulomb problem.",
-    "<i>n=2</i>, because a d-orbital has two units of angular momentum and therefore matches <i>n=2</i>.",
-    "<i>n=5</i>, because a d-subshell has five spatial projections and the principal number must equal their count."
-   ]
+    "<span class=\"fl-inline\">n=3</span>.",
+    "<span class=\"fl-inline\">n=1</span>.",
+    "<span class=\"fl-inline\">n=2</span>.",
+    "<span class=\"fl-inline\">n=5</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
@@ -465,10 +474,11 @@ Feynman.add('3-19', 'practice', {
    "prompt": "<p>In the ideal Coulomb model, how many one-electron states including spin have <i>n=4</i>?</p>",
    "choices": [
     "Thirty-two states.",
-    "Sixteen states because the <i>n<sup>2</sup></i> spatial count already includes both spin orientations.",
-    "Eight states because only the four l-values and two spin values need be counted.",
-    "Sixty-four states because both positive and negative m-values must be doubled before spin is added."
-   ]
+    "Sixteen states.",
+    "Eight states.",
+    "Sixty-four states."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",

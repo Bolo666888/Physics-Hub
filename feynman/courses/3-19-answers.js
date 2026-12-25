@@ -302,101 +302,101 @@ Feynman.add('3-19', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Probability equals density times volume; a thin spherical shell has volume <i>4π r<sup>2</sup>dr</i>. Deeper check: Explain how a detector binned by equal volumes would display the same state differently.</p>",
+  "why": "<p>For a spherical density <span class=\"fl-inline\">D(r)</span> the probability in a thin shell is <span class=\"fl-inline\">D(r)\\,dV</span>. Differentiating the enclosed volume gives</p><span class=\"fl-display\">dV=d(4\\pi r^3/3)=4\\pi r^2\\,dr.</span><p>With equal small volumes the radial widths instead shrink approximately as <span class=\"fl-inline\">1/r^2</span> away from the center. Counts per bin then follow the density itself. For <span class=\"fl-inline\">1s</span> that makes the innermost bin the largest.</p>",
   "other": {
-   "B": "<p>The inverse-square force does not multiply the Born density when probabilities are counted.</p>",
-   "C": "<p>Regular s-state amplitudes need not be proportional to radius; the reduced function <i>f=rψ</i> is.</p>",
-   "D": "<p>The angular integral supplies <i>4π</i>, while the Jacobian supplies the separate <i>r<sup>2</sup></i> factor.</p>"
+   "B": "<p>The same volume factor appears for a particle in a spherical box with no Coulomb force.</p>",
+   "C": "<p>A regular <span class=\"fl-inline\">1s</span> amplitude is finite at the origin. The radial factor in the histogram comes from coordinates.</p>",
+   "D": "<p>Solid angle is dimensionless and integrates to <span class=\"fl-inline\">4\\pi</span>. The area element is <span class=\"fl-inline\">r^2d\\Omega</span>.</p>"
   }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 13,
-  "why": "<p>For <i>n=4</i> and <i>l=2</i>, the formula gives <i>4-2-1=1</i>. The two angular nodes are not radial shells. Deeper check: Compare the total nodal count for <i>4s</i>, <i>4p</i>, <i>4d</i>, and <i>4f</i>.</p>",
+  "why": "<p>For <span class=\"fl-inline\">4d</span>, <span class=\"fl-inline\">n=4</span> and <span class=\"fl-inline\">\\ell=2</span>, so <span class=\"fl-inline\">n-\\ell-1=1</span>. In the scaled variable <span class=\"fl-inline\">x=2r/(na_0)</span>, the radial polynomial is proportional to <span class=\"fl-inline\">6-x</span>. It vanishes at <span class=\"fl-inline\">r=12a_0</span>.</p><p>Across the real <span class=\"fl-inline\">4s,4p,4d,4f</span> orbitals each extra angular node replaces one of the three radial nodes of <span class=\"fl-inline\">4s</span>. All have three nodes in this counting convention.</p>",
   "other": {
-   "A": "<p>The two d-type angular nodes are directional surfaces, not extra spherical radial nodes.</p>",
-   "C": "<p>Principal number distributes node structure between radial and angular parts rather than equaling radial zeros.</p>",
-   "D": "<p>The <i>n=3</i> spatial degeneracy neither applies to <i>n=4</i> nor determines node count.</p>"
+   "A": "<p>A real <span class=\"fl-inline\">d</span> orbital has two angular nodes. They do not count as zeros of its radial polynomial.</p>",
+   "C": "<p>The principal number counts one more than the sum of radial and angular nodes.</p>",
+   "D": "<p>Nine is the number of spatial orbitals in the entire <span class=\"fl-inline\">n=3</span> shell, unrelated to the positive radial zeros of <span class=\"fl-inline\">4d</span>.</p>"
   }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 13,
-  "why": "<p>For <i>l=3</i>, the projections <i>m=-3,...,3</i> give <i>2l+1=7</i> independent spatial states. Deeper check: List the seven <i>m</i>-values and then state the full electron capacity.</p>",
+  "why": "<p>An <span class=\"fl-inline\">f</span> subshell has <span class=\"fl-inline\">\\ell=3</span>. The sequence from <span class=\"fl-inline\">-3</span> through <span class=\"fl-inline\">3</span> is <span class=\"fl-inline\">-3,-2,-1,0,1,2,3</span>. Each projection labels an independent spatial function. With the two spin projections for each spatial choice, the capacity becomes <span class=\"fl-inline\">7\\times2=14</span> electrons.</p>",
   "other": {
-   "A": "<p>The alphabetical position of the label does not equal the projection count.</p>",
-   "B": "<p>The seven values already include positive, zero, and negative projections exactly once.</p>",
-   "D": "<p>Fourteen is the electron capacity after multiplying the seven spatial orbitals by two spin states.</p>"
+   "A": "<p>The sequence <span class=\"fl-inline\">s,p,d,f</span> starts at <span class=\"fl-inline\">\\ell=0</span>. Its fourth member has <span class=\"fl-inline\">\\ell=3</span>, with several possible projections.</p>",
+   "B": "<p>There are three positive and three negative values plus just one zero. The zero projection has no distinct negative partner.</p>",
+   "D": "<p>Fourteen is the spin-orbital count. Spin has not yet been included in this question.</p>"
   }
  },
  "MCQ-34": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Relative phase controls constructive or destructive overlap when alternatives lead coherently to the same state or spatial region. Deeper check: Sketch constructive and destructive combinations of two facing lobes.</p>",
+  "why": "<p>At a point in the overlap region let the two contributions to one molecular amplitude be <span class=\"fl-inline\">u</span> and <span class=\"fl-inline\">v</span>. The two sign choices give</p><span class=\"fl-display\">|u\\pm v|^2=|u|^2+|v|^2\\pm2\\,\\mathrm{Re}(u^*v).</span><p>For equal real facing contributions the plus sign enhances density between the nuclei. The difference creates a node there. Changing the phase convention for a basis orbital also changes its expansion coefficient.</p>",
   "other": {
-   "A": "<p>Which-source information destroys the relevant coherence rather than revealing the original phase interference.</p>",
-   "C": "<p>Adding densities discards the cross term where lobe signs can matter.</p>",
-   "D": "<p>A global sign multiplies every amplitude equally and leaves all physical probabilities unchanged.</p>"
+   "A": "<p>A complete record of the alternative destroys the interference between those distinguishable histories.</p>",
+   "C": "<p>Summing densities omits the phase-sensitive term, so the two relative signs would give identical answers.</p>",
+   "D": "<p>Multiplying all components by the same minus sign leaves every relative phase unchanged.</p>"
   }
  },
  "MCQ-35": {
   "answer": "D",
   "page": 14,
-  "why": "<p>A d-state has <i>l=2</i>, so <i>(-1)<sup>2</sup>=+1</i> for every projection and every linear combination within the subshell. Deeper check: Use parity to compare the value of an electric-dipole matrix element between two d-states.</p>",
+  "why": "<p>Each basis function of a <span class=\"fl-inline\">d</span> subshell acquires <span class=\"fl-inline\">(-1)^2=+1</span> under inversion. Linearity gives the same result for every superposition within that subshell.</p><p>Consequently the integrand <span class=\"fl-inline\">\\psi_{d'}^*\\,\\mathbf r\\,\\psi_d</span> is odd. Contributions at <span class=\"fl-inline\">\\mathbf r</span> and <span class=\"fl-inline\">-\\mathbf r</span> cancel in the electric-dipole matrix element for states of definite <span class=\"fl-inline\">d</span> parity about the same center.</p>",
   "other": {
-   "A": "<p>Spectroscopic ordering does not alternate parity by energy label; the value follows <i>l</i>.</p>",
-   "B": "<p>All five <i>m</i>-states share the same <i>l</i> and therefore the same inversion eigenvalue.</p>",
-   "C": "<p>Superposing states with the same even parity preserves definite even parity.</p>"
+   "A": "<p>A <span class=\"fl-inline\">p</span> function is odd. Increasing <span class=\"fl-inline\">\\ell</span> by one reverses that sign.</p>",
+   "B": "<p>The parity operator gives the same eigenvalue for every <span class=\"fl-inline\">m</span> within a fixed <span class=\"fl-inline\">\\ell</span> sector.</p>",
+   "C": "<p>Superposing basis states of a common parity preserves their parity even when the combination has no definite <span class=\"fl-inline\">L_z</span>.</p>"
   }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 14,
-  "why": "<p>A real <i>p<sub>x</sub></i> amplitude is proportional to <i>x/r</i>, so it vanishes wherever <i>x=0</i>, namely the <i>yz</i>-plane. Deeper check: Express <i>p<sub>x</sub></i> as a coherent combination of the <i>m=±1</i> basis.</p>",
+  "why": "<p>Turning the orbital axis to <span class=\"fl-inline\">x</span> changes <span class=\"fl-inline\">z/r</span> to <span class=\"fl-inline\">x/r</span>. The numerator vanishes on the <span class=\"fl-inline\">yz</span> plane. In the usual phase convention one may also use</p><span class=\"fl-display\">\\frac{Y_{1,-1}-Y_{1,1}}{\\sqrt2}\\propto \\sin\\theta\\cos\\phi.</span><p>The coherent combination has the same node. An equal incoherent mixture would lose the <span class=\"fl-inline\">\\phi</span> dependence.</p>",
   "other": {
-   "A": "<p>The <i>xy</i>-plane is the node of <i>p<sub>z</sub></i>; the physical state can be coherently rotated.</p>",
-   "C": "<p>The nodal plane is perpendicular, not parallel, to the orbital axis.</p>",
-   "D": "<p>Unitary rotation carries nodal geometry into new nodal geometry without filling the zero.</p>"
+   "A": "<p>This was the plane normal to the old <span class=\"fl-inline\">z</span> axis. A physical rotation of the orbital moves its node too.</p>",
+   "C": "<p>The <span class=\"fl-inline\">xz</span> plane contains the new <span class=\"fl-inline\">x</span> axis, along which the angular magnitude is maximal.</p>",
+   "D": "<p>Rigid rotation carries a zero of the amplitude to another zero without filling it.</p>"
   }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 14,
-  "why": "<p>A unitary rotation acts inside the three-dimensional <i>l=1</i> subspace; its matrix elements are the transition amplitudes for new projections. Deeper check: Verify that the squared rotation amplitudes sum to one.</p>",
+  "why": "<p>Expand the original orbital in the new <span class=\"fl-inline\">L_z</span> basis by taking overlaps with each rotated basis ket. For an initial <span class=\"fl-inline\">m=0</span> and the chapter's <span class=\"fl-inline\">y</span> rotation the three amplitudes are</p><span class=\"fl-display\">(\\sin\\theta/\\sqrt2,\\cos\\theta,-\\sin\\theta/\\sqrt2).</span><p>Their squared magnitudes sum to <span class=\"fl-inline\">\\sin^2\\theta+\\cos^2\\theta=1</span>. A right-angle turn leaves the two extreme projections equally probable.</p>",
   "other": {
-   "A": "<p>Direction cosines can appear in amplitudes, but probabilities require coherent amplitude transformation and squaring.</p>",
-   "B": "<p>Rotating axes changes the angular basis, not the radial Coulomb interaction.</p>",
-   "D": "<p>Projection statistics generally change with axis even though the physical state itself has not been altered.</p>"
+   "A": "<p>Direction cosines can be negative. Probabilities come from the absolute squares of the projection amplitudes.</p>",
+   "B": "<p>Rotating the apparatus leaves the central potential and the radial quantum numbers unchanged.</p>",
+   "D": "<p>A change of measurement axis can transfer all the weight out of a formerly certain channel.</p>"
   }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The inverse-square angular kinetic contribution dominates near zero and selects regular behavior <i>R<sub>nl</sub>~ r<sup>l</sup></i>. Deeper check: Compare the short-range sensitivity of an s-state and a d-state.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\ell&gt;0</span> the positive angular kinetic term grows as <span class=\"fl-inline\">1/r^2</span>, faster than the attractive <span class=\"fl-inline\">1/r</span>. The regular radial solution therefore starts as <span class=\"fl-inline\">r^\\ell</span> near the origin.</p><p>For a small core of radius <span class=\"fl-inline\">b</span>, the probability inside scales as</p><span class=\"fl-display\">\\int_0^b r^2r^{2\\ell}\\,dr\\ \\propto\\ b^{2\\ell+3}.</span><p>That gives a seventh power for <span class=\"fl-inline\">d</span> and a third power for <span class=\"fl-inline\">s</span>, explaining the much weaker core sensitivity of a <span class=\"fl-inline\">d</span> electron.</p>",
   "other": {
-   "A": "<p>The term is kinematic radial bookkeeping, not a new Coulomb source.</p>",
-   "C": "<p>Its <i>1/r<sup>2</sup></i> dependence is strongly nonconstant.</p>",
-   "D": "<p>It is angular kinetic energy and pushes high-<i>l</i> probability outward rather than concentrating it centrally.</p>"
+   "A": "<p>The term arises from differentiating the angular wavefunction. Its coefficient depends on the state, even for a point nucleus.</p>",
+   "C": "<p>The coefficient multiplies <span class=\"fl-inline\">1/r^2</span> and becomes small at large radius.</p>",
+   "D": "<p>The angular kinetic contribution is positive. Its increasing strength with <span class=\"fl-inline\">\\ell</span> suppresses penetration into the core.</p>"
   }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 15,
-  "why": "<p>A d-orbital has <i>l=2</i>, and the condition <i>l≤ n-1</i> first permits it at <i>n=3</i>. Deeper check: Identify the lowest allowed n for f and g orbitals.</p>",
+  "why": "<p>A <span class=\"fl-inline\">d</span> orbital has <span class=\"fl-inline\">\\ell=2</span>. Set the number of radial nodes to its smallest value, zero, to find <span class=\"fl-inline\">n_{\\min}=\\ell+1=3</span>. The same argument gives <span class=\"fl-inline\">4f</span> and <span class=\"fl-inline\">5g</span> as the first allowed members of those series.</p>",
   "other": {
-   "B": "<p>The <i>n=1</i> manifold contains only <i>l=0</i>.</p>",
-   "C": "<p>At <i>n=2</i>, the maximum allowed value is <i>l=1</i>.</p>",
-   "D": "<p>Projection count does not determine principal quantum number.</p>"
+   "B": "<p>The first shell permits only <span class=\"fl-inline\">\\ell=0</span> and has one spatial state.</p>",
+   "C": "<p>At <span class=\"fl-inline\">n=2</span> the largest allowed <span class=\"fl-inline\">\\ell</span> is one, giving a <span class=\"fl-inline\">p</span> orbital.</p>",
+   "D": "<p>Five counts the possible <span class=\"fl-inline\">m</span> labels for a <span class=\"fl-inline\">d</span> orbital. A <span class=\"fl-inline\">5d</span> state is allowed but has two radial nodes already.</p>"
   }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The shell has <i>n<sup>2</sup>=16</i> spatial states, and two independent electron-spin projections give <i>32</i>. Deeper check: State which interactions can remove parts of this degeneracy.</p>",
+  "why": "<p>The <span class=\"fl-inline\">n=4</span> orbital choices <span class=\"fl-inline\">s,p,d,f</span> contribute <span class=\"fl-inline\">1,3,5,7</span> spatial states. Including the two independent spin labels gives</p><span class=\"fl-display\">2(1+3+5+7)=32.</span><p>For a spin-independent Coulomb Hamiltonian all have the same energy. Spin-orbit and other fine-structure terms or external fields can split portions of that degeneracy.</p>",
   "other": {
-   "B": "<p>Sixteen excludes spin by definition in the spatial sum.</p>",
-   "C": "<p>Counting only l-labels ignores their <i>2l+1</i> magnetic multiplicities.</p>",
-   "D": "<p>The <i>n<sup>2</sup></i> result already counts all signed m-values exactly once, so no extra doubling precedes spin.</p>"
+   "B": "<p>Sixteen is the dimension before attaching spin to each spatial state.</p>",
+   "C": "<p>Counting just the four values of <span class=\"fl-inline\">\\ell</span> misses their varying numbers of magnetic projections.</p>",
+   "D": "<p>The lists of <span class=\"fl-inline\">m</span> already include both signs. Doubling them again would count the same states twice.</p>"
   }
  },
  "MCQ-41": {
