@@ -660,25 +660,29 @@ Feynman.add('3-15', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Twist-induced conjugation break",
-   "prompt": "<p>One central bond of a conjugated chain is twisted until neighboring <i>p</i> orbitals barely overlap.</p><p><b>(a) (3 points)</b> Translate the twist into the hopping model.</p><p><b>(b) (3 points)</b> Predict the limiting eigenstate structure.</p><p><b>(c) (3 points)</b> Compare frontier gaps before and after the twist.</p><p><b>(d) (3 points)</b> Propose an optical test and one caveat.</p>"
+   "prompt": "<p>One central bond of a conjugated chain is twisted until neighboring <i>p</i> orbitals barely overlap.</p><p><b>(a) (3 points)</b> Translate the twist into the hopping model.</p><p><b>(b) (3 points)</b> Predict the limiting eigenstate structure.</p><p><b>(c) (3 points)</b> Compare frontier gaps before and after the twist.</p><p><b>(d) (3 points)</b> Propose an optical test and one caveat.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Closed-shell stability",
-   "prompt": "<p>A family of systems is described by one-particle levels separated into groups.</p><p><b>(a) (3 points)</b> Define a closed shell operationally.</p><p><b>(b) (3 points)</b> Construct addition and removal energy diagnostics.</p><p><b>(c) (3 points)</b> Explain why closure suggests but does not guarantee inertness.</p><p><b>(d) (3 points)</b> Describe how a residual interaction can modify the signature.</p>"
+   "prompt": "<p>A family of systems is described by one-particle levels separated into groups.</p><p><b>(a) (3 points)</b> Define a closed shell operationally.</p><p><b>(b) (3 points)</b> Construct addition and removal energy diagnostics.</p><p><b>(c) (3 points)</b> Explain why closure suggests but does not guarantee inertness.</p><p><b>(d) (3 points)</b> Describe how a residual interaction can modify the signature.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Nuclear subshell counting",
-   "prompt": "<p>A model orders nucleon levels by <i>j</i> and energy.</p><p><b>(a) (3 points)</b> Explain the (2j+1) degeneracy.</p><p><b>(b) (3 points)</b> Fill a sequence <i>j=1/2,3/2,5/2</i> for one species.</p><p><b>(c) (3 points)</b> Discuss proton-neutron counting.</p><p><b>(d) (3 points)</b> Explain how spin-orbit reordering changes closures.</p>"
+   "prompt": "<p>A model orders nucleon levels by <i>j</i> and energy.</p><p><b>(a) (3 points)</b> Explain the (2j+1) degeneracy.</p><p><b>(b) (3 points)</b> Fill a sequence <i>j=1/2,3/2,5/2</i> for one species.</p><p><b>(c) (3 points)</b> Discuss proton-neutron counting.</p><p><b>(d) (3 points)</b> Explain how spin-orbit reordering changes closures.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Testing a mean field",
-   "prompt": "<p>Measured levels roughly match a mean-field spectrum but show systematic multiplet splittings.</p><p><b>(a) (3 points)</b> Separate the reference Hamiltonian from the residual term.</p><p><b>(b) (3 points)</b> Explain what data the one-particle energies can fit.</p><p><b>(c) (3 points)</b> Infer what occupation-dependent splitting demonstrates.</p><p><b>(d) (3 points)</b> Outline a controlled model refinement.</p>"
+   "prompt": "<p>Measured levels roughly match a mean-field spectrum but show systematic multiplet splittings.</p><p><b>(a) (3 points)</b> Separate the reference Hamiltonian from the residual term.</p><p><b>(b) (3 points)</b> Explain what data the one-particle energies can fit.</p><p><b>(c) (3 points)</b> Infer what occupation-dependent splitting demonstrates.</p><p><b>(d) (3 points)</b> Outline a controlled model refinement.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-13",
