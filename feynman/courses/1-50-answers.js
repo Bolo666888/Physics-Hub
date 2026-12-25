@@ -2,7 +2,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Periodicity gives a fundamental and integer harmonics; real tones may vary slowly but retain organized spectral structure.</p><p><b>Transfer check.</b> Sketch one repeat of a tone and one nonrepeating trace; identify the feature that fixes a fundamental.</p>",
+  "why": "<p>For an ideal periodic tone, every part of the trace repeats after the shortest positive interval <span class=\"fl-inline\">T</span>. Its fundamental frequency is <span class=\"fl-inline\">1/T</span>. A repeating trace can have several peaks within one period, so compare the whole pattern. An irregular noise trace generally has no single interval that makes successive copies coincide.</p>",
   "other": {
    "A": "<p>Periodic nonsinusoidal tones contain many harmonics.</p>",
    "B": "<p>Amplitude concerns level, not tonal organization.</p>",
@@ -12,17 +12,17 @@ Feynman.add('1-50', 'answers', {
  "MCQ-02": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The fundamental is <i>f<sub>0</sub>=1/T=1/(2.50×10<sup>−3</sup> s)=400 Hz</i>.</p><p><b>Transfer check.</b> Convert milliseconds to seconds first, then multiply the proposed frequency by the period and verify the product is one.</p>",
+  "why": "<p>Convert the shortest period from milliseconds to seconds before taking its reciprocal,</p><span class=\"fl-display\">T=2.50\\times10^{-3}\\,\\mathrm s,\\qquad</span><span class=\"fl-display\">f_0=\\frac1T=400\\,\\mathrm{Hz}.</span><p>Multiplying <span class=\"fl-inline\">400\\,\\mathrm{s^{-1}}</span> by <span class=\"fl-inline\">0.00250\\,\\mathrm s</span> gives one cycle, as required.</p>",
   "other": {
    "A": "<p>This treats milliseconds as seconds and does not invert.</p>",
-   "B": "<p>This is not the reciprocal of the stated period.</p>",
-   "D": "<p>This misses the factor associated with milliseconds.</p>"
+   "B": "<p>At <span class=\"fl-inline\">250\\,\\mathrm{Hz}</span> one cycle takes <span class=\"fl-inline\">4.00\\,\\mathrm{ms}</span>.</p>",
+   "D": "<p>At <span class=\"fl-inline\">2500\\,\\mathrm{Hz}</span> the period would be only <span class=\"fl-inline\">0.400\\,\\mathrm{ms}</span>.</p>"
   }
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Normalized harmonic composition is a principal physical correlate of steady tone quality.</p><p><b>Transfer check.</b> Hold fundamental and RMS fixed while changing one normalized harmonic; predict which audible attribute changes.</p>",
+  "why": "<p>At a fixed fundamental, changing the relative amplitudes of the harmonics changes the waveform within each period. For example, moving some mean square from the fundamental to the third harmonic can change tone quality while keeping the total rms level and period fixed.</p>",
   "other": {
    "A": "<p>The same fundamental means the same basic period.</p>",
    "C": "<p>The RMS levels were specified as equal.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>A round trip covers <i>2L</i>, or equivalently one half-wavelength fits in the string.</p><p><b>Transfer check.</b> Check both dimensions and the fixed-end condition <i>λ<sub>1</sub>=2L</i>.</p>",
+  "why": "<p>Both fixed endpoints are displacement nodes. In the fundamental they are consecutive nodes, so <span class=\"fl-inline\">L=\\lambda_1/2</span>. Therefore</p><span class=\"fl-display\">f_1=\\frac{c}{\\lambda_1}=\\frac{c}{2L}.</span><p>This is also the inverse of the time <span class=\"fl-inline\">2L/c</span> needed for a pulse to make a round trip along the string.</p>",
   "other": {
    "B": "<p>This misses the factor of two from the fixed-end half wavelength.</p>",
    "C": "<p>This is four times the correct fundamental.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Since <i>f<sub>1</sub>=c/(2L)</i>, frequency is inversely proportional to length.</p><p><b>Transfer check.</b> Compare the old and new formulas as a ratio before inserting numbers.</p>",
+  "why": "<p>With fixed wave speed, the round-trip time is proportional to the length. Halving the length halves that time, giving</p><span class=\"fl-display\">\\frac{f'_1}{f_1}=\\frac{c/[2(L/2)]}{c/(2L)}=2.</span><p>A fundamental at <span class=\"fl-inline\">220\\,\\mathrm{Hz}</span> would rise to <span class=\"fl-inline\">440\\,\\mathrm{Hz}</span> under this change.</p>",
   "other": {
    "B": "<p>This reverses the length dependence.</p>",
    "C": "<p>No squared length appears.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-06": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Doubling frequency raises a tone by one octave in the ideal ratio description.</p><p><b>Transfer check.</b> State explicitly whether a ratio is higher-to-lower or lower-to-higher.</p>",
+  "why": "<p>An octave upward doubles the frequency. For example, <span class=\"fl-inline\">440/220=2</span>. The higher-to-lower frequency ratio is <span class=\"fl-inline\">2:1</span>, and the higher tone completes two cycles during one cycle of the lower tone.</p>",
   "other": {
    "A": "<p>This is the just perfect fifth.</p>",
    "B": "<p>This is the just perfect fourth.</p>",
@@ -62,7 +62,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-07": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Multiply by <i>3/2</i>: <i>440(3/2)=660 Hz</i>.</p><p><b>Transfer check.</b> Apply the interval ratio multiplicatively and verify the result lies between a fourth and an octave.</p>",
+  "why": "<p>An ascending just fifth has the higher-to-lower ratio <span class=\"fl-inline\">3/2</span>, giving</p><span class=\"fl-display\">f_{\\rm high}=\\tfrac32(440\\,\\mathrm{Hz})=660\\,\\mathrm{Hz}.</span><p>This lies between a just fourth at about <span class=\"fl-inline\">586.7\\,\\mathrm{Hz}</span> and the octave at <span class=\"fl-inline\">880\\,\\mathrm{Hz}</span>. The two tones complete three and two cycles in the same interval.</p>",
   "other": {
    "A": "<p>This uses the <i>5/4</i> major-third ratio.</p>",
    "B": "<p>This approximately uses <i>4/3</i>, a fourth.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Fourier's result represents suitable periodic waveforms by sinusoids at integer multiples of the fundamental.</p><p><b>Transfer check.</b> Give a nonsinusoidal periodic counterexample, such as a square wave, and identify its harmonic organization.</p>",
+  "why": "<p>A periodic square wave is a concrete case. A symmetric unit square wave has a fundamental and successively weaker odd harmonics at <span class=\"fl-inline\">3f_0,5f_0,\\ldots</span>. Their sum can describe the flat parts of the trace. At an ideal jump the Fourier series approaches the midpoint of the two limiting values.</p>",
   "other": {
    "A": "<p>Nonsinusoidal shape does not prevent exact repetition.</p>",
    "C": "<p>A deterministic repeating waveform is not random.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Mean square is quadratic: <i>mean((3f)<sup>2</sup>)=9mean(f<sup>2</sup>)</i>.</p><p><b>Transfer check.</b> Distinguish amplitude, RMS, and mean square by writing how each scales under <i>f maps to Kf</i>.</p>",
+  "why": "<p>A constant multiplier passes through averaging, and the square acts on the multiplier as well as on the signal,</p><span class=\"fl-display\">\\langle(Kf)^2\\rangle=K^2\\langle f^2\\rangle.</span><p>Setting <span class=\"fl-inline\">K=3</span> gives a factor of nine. Taking a square root afterward gives a factor of three in rms amplitude.</p>",
   "other": {
    "A": "<p>This is the amplitude scaling, not mean-square scaling.</p>",
    "B": "<p>No square root applies to mean square.</p>",
@@ -92,11 +92,11 @@ Feynman.add('1-50', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The three lines are the third, fourth, and fifth harmonics of <i>200 Hz</i>, and their indices have greatest common divisor one.</p><p><b>Transfer check.</b> Compute the greatest common divisor of the spectral lines and verify that the resulting harmonic indices share no common factor.</p>",
+  "why": "<p>The common fundamental must divide all three frequencies and therefore also the difference <span class=\"fl-inline\">800-600=200</span> hertz. Test that upper limit,</p><span class=\"fl-display\">(600,800,1000)=200(3,4,5).</span><p>The indices share no factor above one. The shortest shared period is <span class=\"fl-inline\">1/200\\,\\mathrm s=5\\,\\mathrm{ms}</span> even when there is no spectral line at <span class=\"fl-inline\">200\\,\\mathrm{Hz}</span>.</p>",
   "other": {
    "A": "<p>The higher components are not integer multiples of 600.</p>",
    "B": "<p>This is a common divisor, but it is not the greatest one and therefore does not give the shortest common period.</p>",
-   "C": "<p>This is a common multiple of the listed frequencies, not their fundamental spacing.</p>"
+   "C": "<p>The proposed fundamental exceeds every listed frequency. It is a multiple of <span class=\"fl-inline\">600</span> and <span class=\"fl-inline\">800</span> hertz, but <span class=\"fl-inline\">2400/1000=2.4</span> is not an integer.</p>"
   }
  },
  "MCQ-11": {

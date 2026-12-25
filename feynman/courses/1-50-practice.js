@@ -9,18 +9,20 @@ Feynman.add('1-50', 'practice', {
     "must have the largest possible amplitude",
     "contains no frequencies",
     "has a repeating waveform or stable spectral organization"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>A waveform repeats every <i>2.50 ms</i>. Its fundamental frequency is</p>",
+   "prompt": "<p>A waveform has shortest positive period <span class=\"fl-inline\">2.50\\,\\mathrm{ms}</span>. What is its fundamental frequency?</p>",
    "choices": [
     "<i>2.50 Hz</i>",
     "<i>250 Hz</i>",
     "<i>400 Hz</i>",
     "<i>2500 Hz</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,18 +33,20 @@ Feynman.add('1-50', 'practice', {
     "timbre or quality",
     "average level",
     "propagation speed in air"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>A plucked string of length <i>L</i> with fixed endpoints has fundamental frequency</p>",
+   "prompt": "<p>An ideal uniform string of length <span class=\"fl-inline\">L</span> with fixed ends has transverse wave speed <span class=\"fl-inline\">c</span>. What is its fundamental frequency?</p>",
    "choices": [
-    "<i>c/(2L)</i>",
-    "<i>c/L</i>",
-    "<i>2c/L</i>",
-    "<i>L/(2c)</i>"
-   ]
+    "<span class=\"fl-inline\">c/(2L)</span>",
+    "<span class=\"fl-inline\">c/L</span>",
+    "<span class=\"fl-inline\">2c/L</span>",
+    "<span class=\"fl-inline\">L/(2c)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,18 +57,20 @@ Feynman.add('1-50', 'practice', {
     "half as large",
     "four times as large",
     "unchanged"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>An octave corresponds ideally to the frequency ratio</p>",
+   "prompt": "<p>For two tones an octave apart, what is the ideal higher-to-lower frequency ratio?</p>",
    "choices": [
     "<i>3:2</i>",
     "<i>4:3</i>",
     "<i>5:4</i>",
     "<i>2:1</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,18 +81,20 @@ Feynman.add('1-50', 'practice', {
     "<i>586.7 Hz</i>",
     "<i>660 Hz</i>",
     "<i>880 Hz</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>A periodic waveform that is not sinusoidal</p>",
+   "prompt": "<p>A square-integrable periodic waveform that is not sinusoidal</p>",
    "choices": [
     "has no well-defined period",
-    "can be represented by a fundamental and harmonics",
+    "admits a Fourier series using a possible mean and integer harmonics of the fundamental",
     "is necessarily random noise",
     "must propagate at different speeds for each point"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -97,18 +105,20 @@ Feynman.add('1-50', 'practice', {
     "<i>√(3)</i>",
     "<i>9</i>",
     "<i>27</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>What is the greatest common fundamental frequency whose integer harmonics include <i>600,800,1000 Hz</i>?</p>",
+   "prompt": "<p>What is the greatest fundamental frequency whose integer harmonics include <span class=\"fl-inline\">600</span>, <span class=\"fl-inline\">800</span> and <span class=\"fl-inline\">1000</span> hertz?</p>",
    "choices": [
     "<i>600 Hz</i>",
     "<i>100 Hz</i>",
     "<i>2400 Hz</i>",
     "<i>200 Hz</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
