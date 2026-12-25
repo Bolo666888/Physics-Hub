@@ -123,35 +123,38 @@ Feynman.add('1-45', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>For a band with positive <i>(∂ F/∂ T)<sub>L</sub></i>, reversible isothermal extension <i>dL&gt;0</i> gives heat entering the band that is</p>",
+   "prompt": "<p>A band has positive tension slope <span class=\"fl-inline\">(\\partial F/\\partial T)_L</span>. For reversible isothermal extension with <span class=\"fl-inline\">dL&gt;0</span> and <span class=\"fl-inline\">T&gt;0</span>, the heat entering the band is</p>",
    "choices": [
     "negative",
     "positive",
     "zero for every band",
     "equal to <i>F dL</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>At <i>300 K</i>, <i>(∂ F/∂ T)<sub>L</sub>=0.020 N K<sup>−1</sup></i>, and a band lengthens isothermally by <i>0.050 m</i>. Its heat input is</p>",
+   "prompt": "<p>During a reversible isothermal extension of <span class=\"fl-inline\">0.050\\,\\mathrm m</span> at <span class=\"fl-inline\">300\\,\\mathrm K</span>, a band's tension slope <span class=\"fl-inline\">(\\partial F/\\partial T)_L</span> stays at <span class=\"fl-inline\">0.020\\,\\mathrm{N/K}</span>. What is the heat input to the band?</p>",
    "choices": [
     "<i>+0.30 J</i>",
     "<i>-6.0 J</i>",
     "<i>+6.0 J</i>",
     "<i>-0.30 J</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 6,
    "prompt": "<p>Enthalpy is defined as</p>",
    "choices": [
-    "<i>H=U-PV</i>",
-    "<i>H=U+PV</i>",
-    "<i>H=TS-U</i>",
-    "<i>H=Q+W</i>"
-   ]
+    "<span class=\"fl-inline\">H=U-PV</span>",
+    "<span class=\"fl-inline\">H=U+PV</span>",
+    "<span class=\"fl-inline\">H=TS-U</span>",
+    "<span class=\"fl-inline\">H=Q+W</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -162,29 +165,32 @@ Feynman.add('1-45', 'practice', {
     "<i>-Δ H</i>",
     "<i>Δ H</i>",
     "<i>PΔ V-Δ U</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>For an ideal gas, <i>(∂ H/∂ P)<sub>T</sub></i> is</p>",
+   "prompt": "<p>For a fixed amount of ideal gas, what is <span class=\"fl-inline\">(\\partial H/\\partial P)_T</span>?</p>",
    "choices": [
     "zero",
-    "<i>V</i>",
-    "<i>-V</i>",
-    "<i>RT/P<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">V</span>",
+    "<span class=\"fl-inline\">-V</span>",
+    "<span class=\"fl-inline\">RT/P^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A reversible cell has <i>E=1.20 V</i>, <i>(∂ E/∂ T)<sub>Z</sub>=-5.0×10<sup>−4</sup> V K<sup>−1</sup></i>, and <i>T=300 K</i>. Using the chapter's mapping, <i>(∂ U/∂ Z)<sub>T</sub></i> is</p>",
+   "prompt": "<p>For a reversible cell with no other work, let <span class=\"fl-inline\">Z</span> increase as charge is delivered, so <span class=\"fl-inline\">dU=\\delta Q-E\\,dZ</span>. Given <span class=\"fl-inline\">E=1.20\\,\\mathrm V</span>, <span class=\"fl-inline\">(\\partial E/\\partial T)_Z=-5.0\\times10^{-4}\\,\\mathrm{V/K}</span> and <span class=\"fl-inline\">T=300\\,\\mathrm K</span>, what is <span class=\"fl-inline\">(\\partial U/\\partial Z)_T</span>?</p>",
    "choices": [
     "<i>+1.35 J C<sup>−1</sup></i>",
     "<i>+1.05 J C<sup>−1</sup></i>",
     "<i>-1.05 J C<sup>−1</sup></i>",
     "<i>-1.35 J C<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -195,18 +201,20 @@ Feynman.add('1-45', 'practice', {
     "all gases are ideal",
     "the two scales are proportional and their units can be chosen to coincide",
     "Celsius zero is absolute zero"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>Why must kelvin rather than Celsius be used in <i>P<sub>2</sub>/P<sub>1</sub>=T<sub>2</sub>/T<sub>1</sub></i> for a constant-volume ideal gas?</p>",
+   "prompt": "<p>For a fixed amount of ideal gas at constant volume, why must <span class=\"fl-inline\">P_2/P_1=T_2/T_1</span> use kelvin temperatures when the readings are given in degrees Celsius?</p>",
    "choices": [
     "Kelvin has smaller degrees",
     "temperature ratios require a scale with a physical zero",
     "Celsius cannot measure negative values",
     "pressure is defined in kelvin"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -217,7 +225,8 @@ Feynman.add('1-45', 'practice', {
     "copy the previous formula's sign",
     "ignore the system boundary",
     "track the direction of mechanical energy across the chosen boundary"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
@@ -228,7 +237,8 @@ Feynman.add('1-45', 'practice', {
     "slow motion always violates the first law",
     "temperature becomes undefined",
     "length ceases to be a state variable"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",

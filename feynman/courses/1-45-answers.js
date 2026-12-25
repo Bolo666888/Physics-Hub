@@ -102,27 +102,27 @@ Feynman.add('1-45', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The rubber relation gives <i>δ Q<sub>T</sub>=-T(∂ F/∂ T)<sub>L</sub>dL&lt;0</i>, so heat leaves.</p><p><b>Diagnostic reasoning.</b> Start from the band's own first-law work sign rather than copying a gas formula mechanically. For generalized work, draw the energy arrow across the system boundary before deciding the sign of force times displacement. Reverse the displacement mentally: every correctly signed work and reversible-heat contribution should reverse while the state law remains consistent.</p>",
+  "why": "<p>Stretching work enters the band, so <span class=\"fl-inline\">dU=\\delta Q+F\\,dL</span>. Its analog of gas pressure is <span class=\"fl-inline\">-F</span>. The reversible isothermal heat is therefore</p><span class=\"fl-display\">\\delta Q_T=-T\\left(\\frac{\\partial F}{\\partial T}\\right)_L dL&lt;0.</span><p>The band releases heat on extension and absorbs it when the same path is reversed.</p>",
   "other": {
    "B": "<p>This misses the minus sign created by mapping pressure to negative tension.</p>",
-   "C": "<p>Zero would require a zero temperature coefficient, which ordinary rubber does not have.</p>",
+   "C": "<p>A zero heat transfer on this nonzero step would require vanishing temperature slope, contrary to the given positive slope.</p>",
    "D": "<p>Mechanical work and heat are distinct transfers and need not have equal magnitudes.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 6,
-  "why": "<p><i>Q=-T(∂ F/∂ T)<sub>L</sub>Δ L=-(300)(0.020)(0.050)=-0.30 J</i>.</p><p><b>Diagnostic reasoning.</b> A newton times a metre is a joule; the negative sign means heat leaves the chosen band system. For generalized work, draw the energy arrow across the system boundary before deciding the sign of force times displacement. Reverse the displacement mentally: every correctly signed work and reversible-heat contribution should reverse while the state law remains consistent.</p>",
+  "why": "<p>First multiply the tension slope by <span class=\"fl-inline\">T</span> to obtain a force of <span class=\"fl-inline\">6.0\\,\\mathrm N</span>. The reversible isothermal relation supplies a minus sign for heat entering the stretched band,</p><span class=\"fl-display\">Q_T=-(6.0\\,\\mathrm N)(0.050\\,\\mathrm m)</span><span class=\"fl-display\">=-0.30\\,\\mathrm J.</span><p>The negative sign means <span class=\"fl-inline\">0.30\\,\\mathrm J</span> leaves the band.</p>",
   "other": {
    "A": "<p>The magnitude is right but the heat-flow direction is reversed.</p>",
-   "B": "<p>This omits the length factor's decimal scale.</p>",
-   "C": "<p>Both magnitude and sign are inconsistent with the rubber relation.</p>"
+   "B": "<p>The product <span class=\"fl-inline\">-T(\\partial F/\\partial T)_L</span> is <span class=\"fl-inline\">-6.0\\,\\mathrm N</span>. Multiplying by the extension converts this force to energy.</p>",
+   "C": "<p>The number <span class=\"fl-inline\">6.0</span> describes the magnitude of the force coefficient. The heat also requires the extension and the sign for work on the band.</p>"
   }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Adding <i>PV</i> to internal energy produces the state function natural for pressure control.</p><p><b>Diagnostic reasoning.</b> Differentiate <i>U+PV</i> and use the first law to verify the useful form <i>dH=δ Q+VdP</i>. For generalized work, draw the energy arrow across the system boundary before deciding the sign of force times displacement. Reverse the displacement mentally: every correctly signed work and reversible-heat contribution should reverse while the state law remains consistent.</p>",
+  "why": "<p>Add the pressure–volume product to internal energy to form enthalpy. The product rule explains why this combination is useful,</p><span class=\"fl-display\">H=U+PV,\\qquad dH=dU+P\\,dV+V\\,dP.</span><p>For a simple compressible system the <span class=\"fl-inline\">P\\,dV</span> term cancels the expansion work in <span class=\"fl-inline\">dU</span>, making fixed-pressure heat calculations particularly direct.</p>",
   "other": {
    "A": "<p>This sign would not cancel the <i>-P dV</i> term when the product differential is added.</p>",
    "C": "<p>This is related to a free-energy combination, not enthalpy.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-14": {
   "answer": "C",
   "page": 7,
-  "why": "<p>With <i>dP=0</i>, <i>dH=δ Q</i>, so finite heat equals the enthalpy change under the stated conditions.</p><p><b>Diagnostic reasoning.</b> The equality is conditional: non-pressure work or uncontrolled kinetic changes require additional ledger terms. For generalized work, draw the energy arrow across the system boundary before deciding the sign of force times displacement. Reverse the displacement mentally: every correctly signed work and reversible-heat contribution should reverse while the state law remains consistent.</p>",
+  "why": "<p>For constant pressure and only expansion work, <span class=\"fl-inline\">W=P(V_2-V_1)</span>. The first law gives</p><span class=\"fl-display\">Q=\\Delta U+P\\Delta V</span><span class=\"fl-display\">=\\Delta(U+PV)=\\Delta H.</span><p>If pressure varies, the change in <span class=\"fl-inline\">PV</span> also contains the effect of <span class=\"fl-inline\">V\\,dP</span> and this argument no longer applies.</p>",
   "other": {
    "A": "<p>Internal energy omits the expansion-work contribution at constant pressure.</p>",
    "B": "<p>The sign is reversed for heat entering the system.</p>",
@@ -142,17 +142,17 @@ Feynman.add('1-45', 'answers', {
  "MCQ-15": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Because <i>V ∝ T</i> at fixed pressure, <i>T(∂ V/∂ T)<sub>P</sub>=V</i>, so the identity cancels.</p><p><b>Diagnostic reasoning.</b> Ideal-gas enthalpy depends on temperature alone, mirroring the volume independence of ideal-gas internal energy at fixed temperature. For generalized work, draw the energy arrow across the system boundary before deciding the sign of force times displacement. Reverse the displacement mentally: every correctly signed work and reversible-heat contribution should reverse while the state law remains consistent.</p>",
+  "why": "<p>For a fixed amount of ideal gas, <span class=\"fl-inline\">V=nRT/P</span>. At constant pressure <span class=\"fl-inline\">T(\\partial V/\\partial T)_P=V</span>, so</p><span class=\"fl-display\">\\left(\\frac{\\partial H}{\\partial P}\\right)_T=V-V=0.</span><p>The same result follows from <span class=\"fl-inline\">H=U(T)+nRT</span>. Once <span class=\"fl-inline\">T</span> is fixed, neither term changes with pressure.</p>",
   "other": {
    "B": "<p>This omits the thermal-expansion term.</p>",
    "C": "<p>This would require twice the thermal contribution rather than cancellation.</p>",
-   "D": "<p>The dimensions are volume per pressure, not energy per pressure.</p>"
+   "D": "<p>Energy divided by pressure has dimensions of volume. The quantity <span class=\"fl-inline\">RT/P^2</span> is molar volume divided by pressure.</p>"
   }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 7,
-  "why": "<p><i>T(∂ E/∂ T)<sub>Z</sub>-E=-0.15-1.20=-1.35 J C<sup>−1</sup></i>.</p><p><b>Diagnostic reasoning.</b> A volt is a joule per coulomb, so both terms are directly comparable; reaction direction fixes the overall sign convention. For enthalpy or cell questions, confirm which variable is controlled and keep state functions separate from heat and work transfers. Check the ideal-gas limit and then name one real mechanism, such as interaction energy or polarization, that breaks that simplification.</p>",
+  "why": "<p>With charge <span class=\"fl-inline\">Z</span> delivered to the load, electrical work leaves the cell. The reversible heat per unit charge is <span class=\"fl-inline\">T(\\partial E/\\partial T)_Z=-0.15\\,\\mathrm V</span>. Subtract the electrical work per unit charge,</p><span class=\"fl-display\">\\left(\\frac{\\partial U}{\\partial Z}\\right)_T=-0.15\\,\\mathrm V-1.20\\,\\mathrm V</span><span class=\"fl-display\">=-1.35\\,\\mathrm{J/C}.</span><p>Both transfers reduce the cell's internal energy in this convention.</p>",
   "other": {
    "A": "<p>Both the voltage term and the temperature-coefficient contribution have the wrong combined sign.</p>",
    "B": "<p>This subtracts the magnitude of the thermal term from a positive voltage but ignores the stated mapping.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The thermodynamic identity connects both scales, and a unit choice sets the proportionality constant to one.</p><p><b>Diagnostic reasoning.</b> The result is a bridge between a molecular definition and a substance-independent Carnot definition. For enthalpy or cell questions, confirm which variable is controlled and keep state functions separate from heat and work transfers. Check the ideal-gas limit and then name one real mechanism, such as interaction energy or polarization, that breaks that simplification.</p>",
+  "why": "<p>Write the gas law as <span class=\"fl-inline\">PV=nR\\theta</span> in terms of the kinetic temperature <span class=\"fl-inline\">\\theta</span>. For an ideal gas the internal energy is independent of volume at fixed temperature. The thermodynamic identity then implies</p><span class=\"fl-display\">T\\frac{d\\theta}{dT}=\\theta.</span><p>Thus <span class=\"fl-inline\">d\\ln\\theta=d\\ln T</span>, so the two temperatures differ by a constant factor. Choosing the same unit fixes that factor to one.</p>",
   "other": {
    "A": "<p>No particular material thermometer defines the thermodynamic scale.</p>",
    "B": "<p>Real gases deviate; the agreement concerns the ideal-gas limit and scale calibration.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Only an absolute scale makes proportional ratios meaningful and places zero at vanishing thermodynamic temperature.</p><p><b>Diagnostic reasoning.</b> Offsets cancel in temperature differences but not in ratios, logarithms, or reciprocal temperatures. For enthalpy or cell questions, confirm which variable is controlled and keep state functions separate from heat and work transfers. Check the ideal-gas limit and then name one real mechanism, such as interaction energy or polarization, that breaks that simplification.</p>",
+  "why": "<p>At fixed volume the pressure is proportional to the absolute temperature. Raising an ideal gas from <span class=\"fl-inline\">300</span> to <span class=\"fl-inline\">600\\,\\mathrm K</span> doubles its pressure. The same temperatures are <span class=\"fl-inline\">26.85</span> and <span class=\"fl-inline\">326.85\\,^\\circ\\mathrm C</span>, whose ratio differs from two because the Celsius scale has an additive offset.</p>",
   "other": {
    "A": "<p>Kelvin and Celsius degree intervals are equal in size.</p>",
    "C": "<p>Celsius can represent negative values; that is not the issue.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-19": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Following energy flow establishes whether the generalized work raises or lowers system energy.</p><p><b>Diagnostic reasoning.</b> A physical boundary ledger is more reliable than memorizing signs attached to different generalized coordinates. For enthalpy or cell questions, confirm which variable is controlled and keep state functions separate from heat and work transfers. Check the ideal-gas limit and then name one real mechanism, such as interaction energy or polarization, that breaks that simplification.</p>",
+  "why": "<p>Decide which body receives the mechanical energy. With work on the system counted positive, extension of a band under tension contributes <span class=\"fl-inline\">+F\\,dL</span>. Expansion of a gas against pressure contributes <span class=\"fl-inline\">-P\\,dV</span>. The displacement can be positive in both cases even though the transfers are opposite.</p>",
   "other": {
    "A": "<p>Generalized forces may be tension, voltage, surface tension, or other coefficients.</p>",
    "B": "<p>Letter substitution without an energy ledger is a common source of sign errors.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-20": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Rate reduction does not remove material hysteresis, internal friction, or other dissipation unless their limiting contribution vanishes.</p><p><b>Diagnostic reasoning.</b> Reversible means no entropy production in the limiting comparison, not simply long elapsed time. For enthalpy or cell questions, confirm which variable is controlled and keep state functions separate from heat and work transfers. Check the ideal-gas limit and then name one real mechanism, such as interaction energy or polarization, that breaks that simplification.</p>",
+  "why": "<p>Compare loading and unloading on a force–length plot. If tension on extension exceeds tension on return at the same length, the net work input is</p><span class=\"fl-display\">W_{\\rm in}=\\oint F\\,dL&gt;0.</span><p>A persistent loop at fixed temperature means energy is dissipated each cycle. Moving slowly can reduce rate-dependent losses while leaving hysteresis.</p>",
   "other": {
    "B": "<p>Energy conservation remains valid at every rate.</p>",
    "C": "<p>A slowly equilibrated band can have a well-defined temperature.</p>",
