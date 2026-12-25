@@ -27,7 +27,7 @@ Feynman.add('1-29', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>At time <i>t<sub>0</sub></i>, a particular zero crossing with positive outward slope is observed at <i>r=42.0 m</i>. What happens <i>25.0 ns</i> later in vacuum?</p><p>The feature travels</p><span class=\"fl-display\">\\Delta r=c\\Delta t=(2.9979\\times10^8)(25.0\\times10^{-9})=7.49\\ \\mathrm m</span><p>It appears near <i>49.5 m</i>. Its field amplitude is reduced by the geometric factor <i>42.0/49.5=0.849</i> if the <i>1/r</i> envelope is included. Locally the waveform shape and phase ordering are unchanged. A result that moved the feature inward would contradict the assumed outward-traveling retarded solution.</p>",
+    "body": "<p>At time <i>t<sub>0</sub></i>, a particular zero crossing with positive outward slope is observed at <i>r=42.0 m</i>. What happens <i>25.0 ns</i> later in vacuum?</p><p><b>Solution.</b> Follow the same phase of an outward wave. Its retarded time <span class=\"fl-inline\">t-r/c</span> is constant, so a later observation must be made farther out.</p><span class=\"fl-display\">\\Delta r=c\\Delta t=(2.9979\\times10^8)(25.0\\times10^{-9})=7.49\\ \\mathrm m</span><p>The crossing is now at <span class=\"fl-inline\">42.0+7.49\\simeq49.5\\,\\mathrm m</span>. The field at the crossing is still <b>zero</b>. For a radiating field proportional to <span class=\"fl-inline\">1/r</span>, it is the surrounding envelope that has fallen by the factor <span class=\"fl-inline\">42.0/49.5\\simeq0.849</span>. The positive slope identifies the same crossing and its magnitude scales by that factor as well.</p>",
     "heading": "Worked Example 3 - Reading a wave snapshot",
     "kind": "example"
    },
