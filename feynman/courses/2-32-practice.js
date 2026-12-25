@@ -709,31 +709,36 @@ Feynman.add('2-32', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Amplitude versus power",
-   "prompt": "<p>A field penetrates three skin depths.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A single traveling wave penetrates a uniform good conductor with field skin depth <span class=\"fl-inline\">\\delta</span>.</p><p><b>(a) (3 points)</b> Write the depth dependence of the peak electric field and the time-averaged inward energy flux.</p><p><b>(b) (3 points)</b> Calculate both ratios at <span class=\"fl-inline\">z=3\\delta</span>.</p><p><b>(c) (3 points)</b> At what depth is the intensity <span class=\"fl-inline\">1/e</span> of its entrance value?</p><p><b>(d) (3 points)</b> With real constant conductivity, find the local heating rate and the fraction of total heating in the first three skin depths of a half-space.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Plasma-frequency limit",
-   "prompt": "<p>A collisionless free-electron gas carries a high-frequency transverse field.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A nonmagnetic free-electron gas has carrier density <span class=\"fl-inline\">N</span>, mass <span class=\"fl-inline\">m</span>, charge <span class=\"fl-inline\">-e</span> and collision time <span class=\"fl-inline\">\\tau</span>. Ignore bound electrons.</p><p><b>(a) (3 points)</b> State when damping can be neglected in the Drude denominator <span class=\"fl-inline\">\\omega(\\omega+i/\\tau)</span>.</p><p><b>(b) (3 points)</b> Derive the collisionless wave number in terms of <span class=\"fl-inline\">\\omega_p</span>.</p><p><b>(c) (3 points)</b> Compare <span class=\"fl-inline\">\\omega=\\omega_p/2</span> and <span class=\"fl-inline\">\\omega=2\\omega_p</span> and discuss the high-frequency limit.</p><p><b>(d) (3 points)</b> If the density quadruples, where is the new edge?</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Compare frequency scales",
-   "prompt": "<p>A metal has known <i>τ</i>, <i>σ</i>, and <i>ω<sub>p</sub></i>.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A model metal has <span class=\"fl-inline\">\\tau=10^{-14}\\,\\mathrm s</span>, <span class=\"fl-inline\">\\omega_p=10^{16}\\,\\mathrm{s^{-1}}</span> and <span class=\"fl-inline\">\\sigma_0/\\epsilon_0=10^{18}\\,\\mathrm{s^{-1}}</span>. Ignore bound-electron effects.</p><p><b>(a) (3 points)</b> Identify three comparison frequencies and the roles they play.</p><p><b>(b) (3 points)</b> Check the low-frequency skin approximation at <span class=\"fl-inline\">\\omega=10^{10}\\,\\mathrm{s^{-1}}</span>.</p><p><b>(c) (3 points)</b> Compare the predicted waves at <span class=\"fl-inline\">10^{15}</span> and <span class=\"fl-inline\">10^{17}\\,\\mathrm{s^{-1}}</span>.</p><p><b>(d) (3 points)</b> Sketch the sequence of regimes in words, marking where the full complex response is needed.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Passive-branch audit",
-   "prompt": "<p>A numerical square root of complex permittivity returns two indexes.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A nonmagnetic medium in <span class=\"fl-inline\">z&gt;0</span> has <span class=\"fl-inline\">\\epsilon_r=-3+4i</span> at one positive frequency in the convention <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span>.</p><p><b>(a) (3 points)</b> Find both square roots for <span class=\"fl-inline\">\\widetilde n</span>.</p><p><b>(b) (3 points)</b> Choose the physical root for incidence from vacuum with no source deep in the medium.</p><p><b>(c) (3 points)</b> Find the field decay length and explain why the other root is rejected.</p><p><b>(d) (3 points)</b> Repeat the selection using <span class=\"fl-inline\">e^{i(\\omega t-k'z)}</span> for the same real wave.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Model-limit audit",
-   "prompt": "<p>A metal spectrum near an interband transition disagrees with bare Drude theory.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>The measured reflection and absorption of a metal show a spectral feature near an interband transition that a bare Drude fit misses. Use <span class=\"fl-inline\">e^{-i\\omega t}</span>.</p><p><b>(a) (3 points)</b> Separate the wave equation from the constitutive assumption being tested.</p><p><b>(b) (3 points)</b> List key assumptions of the bare model.</p><p><b>(c) (3 points)</b> Write a combined response with one damped bound resonance and explain how it affects the spectrum.</p><p><b>(d) (3 points)</b> Choose measurements that can distinguish the free-carrier and bound contributions.</p>",
+   "section": "6"
   }
  ]
 });
