@@ -554,25 +554,29 @@ Feynman.add('2-27', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Local charge balance",
-   "prompt": "<p><b>(a) [3 points]</b> Write differential continuity.</p><p><b>(b) [3 points]</b> Integrate it over a fixed volume.</p><p><b>(c) [3 points]</b> Interpret the outward sign.</p><p><b>(d) [3 points]</b> Construct a global-but-nonlocal counterexample.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Write differential continuity.</p><p><b>(b) [3 points]</b> Integrate it over a fixed volume.</p><p><b>(c) [3 points]</b> Interpret the outward sign.</p><p><b>(d) [3 points]</b> Construct a global-but-nonlocal counterexample.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Moving control volume",
-   "prompt": "<p><b>(a) [3 points]</b> State why the fixed-volume law is insufficient.</p><p><b>(b) [3 points]</b> Identify the boundary-motion contribution.</p><p><b>(c) [3 points]</b> Relate relative flux to accumulation.</p><p><b>(d) [3 points]</b> Give one physical example.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> State why the fixed-volume law is insufficient.</p><p><b>(b) [3 points]</b> Identify the boundary-motion contribution.</p><p><b>(c) [3 points]</b> Relate relative flux to accumulation.</p><p><b>(d) [3 points]</b> Give one physical example.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 16,
    "title": "Matter power density",
-   "prompt": "<p><b>(a) [3 points]</b> Start from Lorentz force.</p><p><b>(b) [3 points]</b> Dot with particle velocity.</p><p><b>(c) [3 points]</b> Sum over a charge distribution.</p><p><b>(d) [3 points]</b> Interpret positive and negative signs.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Start from Lorentz force.</p><p><b>(b) [3 points]</b> Dot with particle velocity.</p><p><b>(c) [3 points]</b> Sum over a charge distribution.</p><p><b>(d) [3 points]</b> Interpret positive and negative signs.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Integral field-energy balance",
-   "prompt": "<p><b>(a) [3 points]</b> Write the field-only integral equation.</p><p><b>(b) [3 points]</b> Convert to local form.</p><p><b>(c) [3 points]</b> Explain each sign.</p><p><b>(d) [3 points]</b> Add matter to obtain total conservation.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Write the field-only integral equation.</p><p><b>(b) [3 points]</b> Convert to local form.</p><p><b>(c) [3 points]</b> Explain each sign.</p><p><b>(d) [3 points]</b> Add matter to obtain total conservation.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
