@@ -10,7 +10,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A periodic pressure trace repeats every <i>2.50 ms</i>. Find fundamental frequency and angular frequency.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_0=\\frac1{2.50\\times10^{-3}\\ \\mathrm s}=400\\ \\mathrm{Hz}</span><span class=\"fl-display\">\\omega_0 =2\\pi f_0=2.513\\times10^3\\ \\mathrm{rad\\,s^{-1}}</span><p><b>Check.</b> Millisecond periods correspond to hundreds of hertz, consistent with an audible pitch.</p>",
+    "body": "<p><b>Problem.</b> A periodic pressure trace has shortest repeat time <span class=\"fl-inline\">2.50\\,\\mathrm{ms}</span>. Find its fundamental frequency and angular frequency.</p><p><b>Solution.</b> Convert the period to seconds. The number of complete repetitions per second is its reciprocal.</p><span class=\"fl-display\">f_0=\\frac1{2.50\\times10^{-3}\\ \\mathrm s}=400\\ \\mathrm{Hz}</span><p>The phase advances by <span class=\"fl-inline\">2\\pi</span> radians in one repetition. Multiply the cycle rate by this angle.</p><span class=\"fl-display\">\\omega_0 =2\\pi f_0=2.513\\times10^3\\ \\mathrm{rad\\,s^{-1}}</span><p>To check the conversion, multiply the angular frequency by <span class=\"fl-inline\">2.50\\,\\mathrm{ms}</span> in seconds. The result is about <span class=\"fl-inline\">6.28</span> radians, one full cycle.</p>",
     "heading": "Worked Example 1 - Period and pitch",
     "kind": "example"
    },
@@ -20,7 +20,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A string is <i>0.650 m</i> long and has wave speed <i>260 m s<sup>−1</sup></i>. Find repetition period and fundamental.</p><p><b>Solution.</b></p><span class=\"fl-display\">T=\\frac{2(0.650)}{260}=5.00\\ \\mathrm{ms},\\quad  f_0=200\\ \\mathrm{Hz}</span>",
+    "body": "<p><b>Problem.</b> An ideal string of length <span class=\"fl-inline\">0.650\\,\\mathrm m</span> is fixed at both ends. Its wave speed is <span class=\"fl-inline\">260\\,\\mathrm{m/s}</span>. Find the round-trip time and fundamental frequency.</p><p><b>Solution.</b> A pulse travels a distance <span class=\"fl-inline\">2L</span> to return to its starting position and direction. The two fixed-end reflections each reverse its sign, so the two reversals restore the original sign. Divide the round-trip distance by the wave speed, then invert the time.</p><span class=\"fl-display\">T=\\frac{2(0.650)}{260}=5.00\\ \\mathrm{ms},\\quad  f_0=200\\ \\mathrm{Hz}</span><p>The same result follows from the longest allowed wavelength, <span class=\"fl-inline\">\\lambda_1=2L=1.30\\,\\mathrm m</span>. A motion containing only higher modes can have a shorter repeat time.</p>",
     "heading": "Worked Example 2 - String repetition",
     "kind": "example"
    },
@@ -36,7 +36,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Two otherwise identical strings have lengths <i>0.60 m</i> and <i>0.40 m</i>. Find the higher-to-lower fundamental-frequency ratio.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{f_{\\mathrm{short}}}{f_{\\mathrm{long}}}=\\frac{L_{\\mathrm{long}}}{L_{\\mathrm{short}}}=\\frac{0.60}{0.40}=\\frac32</span><p>The interval is an ideal just fifth.</p>",
+    "body": "<p><b>Problem.</b> Two otherwise identical strings have lengths <i>0.60 m</i> and <i>0.40 m</i>. Find the higher-to-lower fundamental-frequency ratio.</p><p><b>Solution.</b> At the same tension and mass per length, both strings have the same wave speed. Each fundamental is <span class=\"fl-inline\">c/(2L)</span>, so the shorter string has the higher frequency. Divide the formulas and cancel <span class=\"fl-inline\">c/2</span>.</p><span class=\"fl-display\">\\frac{f_{\\mathrm{short}}}{f_{\\mathrm{long}}}=\\frac{L_{\\mathrm{long}}}{L_{\\mathrm{short}}}=\\frac{0.60}{0.40}=\\frac32</span><p>The shorter string completes three cycles while the longer one completes two. This frequency ratio is a just perfect fifth.</p>",
     "heading": "Worked Example 3 - String-length interval",
     "kind": "example"
    }
@@ -67,7 +67,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A harmonic has <i>a<sub>n</sub>=3</i> and <i>b<sub>n</sub>=4</i>. Write it as one shifted cosine.</p><p><b>Solution.</b> The amplitude is <i>A<sub>n</sub>=5</i>. With the convention above,</p><span class=\"fl-display\">\\phi _n=\\tan^{-1}(4/3)=53.13^\\circ</span><p>Thus the term is <i>5cos(nω<sub>0</sub>t-53.13<sup>°</sup>)</i>.</p>",
+    "body": "<p><b>Problem.</b> A harmonic has cosine coefficient <span class=\"fl-inline\">a_n=3</span> and sine coefficient <span class=\"fl-inline\">b_n=4</span>. Write the term as a single shifted cosine.</p><p><b>Solution.</b> Expand <span class=\"fl-inline\">A_n\\cos(n\\omega_0t-\\phi_n)</span>. Matching the two terms gives <span class=\"fl-inline\">A_n\\cos\\phi_n=3</span> and <span class=\"fl-inline\">A_n\\sin\\phi_n=4</span>. Squaring and adding gives <span class=\"fl-inline\">A_n=5</span>. Both coefficients are positive, placing the phase in the first quadrant.</p><span class=\"fl-display\">\\phi _n=\\tan^{-1}(4/3)=53.13^\\circ</span><p>The harmonic is <span class=\"fl-inline\">5\\cos(n\\omega_0t-53.13^\\circ)</span>. Its value at <span class=\"fl-inline\">t=0</span> is <span class=\"fl-inline\">3</span> and the initial slope is positive. The opposite sign in the phase would reverse that slope.</p>",
     "heading": "Worked Example 5 - Amplitude and phase",
     "kind": "example"
    },
@@ -83,7 +83,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A zero-mean square wave is odd and has half-wave antisymmetry. Which coefficient families can survive?</p><p><b>Solution.</b> Odd symmetry removes <i>a<sub>0</sub></i> and every <i>a<sub>n</sub></i>. Half-wave antisymmetry removes even <i>b<sub>n</sub></i>. Only odd-index sine coefficients can remain.</p>",
+    "body": "<p><b>Problem.</b> A zero-mean square wave is odd and has half-wave antisymmetry. Which coefficient families can survive?</p><p><b>Solution.</b> Integrate over an interval centered on zero. An odd waveform times a cosine is odd, so the mean and all cosine coefficients vanish. A sine can survive because the product of two odd functions is even.</p><p>Now compare points half a period apart. The signal changes sign, whereas the <span class=\"fl-inline\">n</span>th sine acquires a factor <span class=\"fl-inline\">(-1)^n</span>. For even <span class=\"fl-inline\">n</span> the two halves cancel. For odd <span class=\"fl-inline\">n</span> they reinforce. Only odd-index sine coefficients can remain.</p>",
     "heading": "Worked Example 6 - Symmetry forecast",
     "kind": "example"
    }
