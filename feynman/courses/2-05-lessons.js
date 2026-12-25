@@ -101,7 +101,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Inside the conducting material,</p><span class=\"fl-display\">\\mathbf E=\\mathbf 0,\\quad \\phi =\\text{constant},\\quad \\rho _{\\mathrm{bulk}}=0</span><p>At a smooth surface in vacuum, <i>E <sub>⊥,out</sub>-E <sub>⊥,in</sub>=σ/ε<sub>0</sub></i> and the tangential electrostatic field is continuous, so <b><i>E</i></b><i><sub>out</sub>=(σ/ε<sub>0</sub>)</i> <b><i>n</i></b> <i>-hat</i>.</p><p>If an interior field persisted, mobile charges would accelerate and the state would not be static. Zero field makes every path inside have zero potential difference. A thin Gaussian pillbox then converts the normal jump into surface charge density. A tiny rectangular loop gives tangential continuity; with zero inside tangential field, the outside field must be normal.</p>",
+    "body": "<p>Inside the conducting material,</p><span class=\"fl-display\">\\mathbf E=\\mathbf 0,\\quad \\phi =\\text{constant},\\quad \\rho _{\\mathrm{bulk}}=0</span><p>At a smooth surface in vacuum, <i>E <sub>⊥,out</sub>-E <sub>⊥,in</sub>=σ/ε<sub>0</sub></i> and the tangential electrostatic field is continuous, so <b><i>E</i></b><i><sub>out</sub>=(σ/ε<sub>0</sub>)</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.</p><p>If an interior field persisted, mobile charges would accelerate and the state would not be static. Zero field makes every path inside have zero potential difference. A thin Gaussian pillbox then converts the normal jump into surface charge density. A tiny rectangular loop gives tangential continuity; with zero inside tangential field, the outside field must be normal.</p>",
     "heading": "Mathematical development",
     "major": true
    },

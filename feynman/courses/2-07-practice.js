@@ -82,10 +82,10 @@ Feynman.add('2-07', 'practice', {
    "page": 7,
    "prompt": "<p>For <i>φ=K(x<sup>2</sup>-y<sup>2</sup>)</i>, which field is correct?</p>",
    "choices": [
-    "<b><i>E</i></b> <i>=-2Kx</i> <b><i>x</i></b> <i>̂+2Ky</i> <b><i>y</i></b> <i>̂</i>",
-    "<b><i>E</i></b> <i>=2Kx</i> <b><i>x</i></b> <i>̂-2Ky</i> <b><i>y</i></b> <i>̂</i>",
-    "<b><i>E</i></b> <i>=K(x<sup>2</sup>-y<sup>2</sup>)</i> <b><i>x</i></b> <i>̂</i>",
-    "<b><i>E</i></b> <i>=-2Kx</i> <b><i>x</i></b> <i>̂-2Ky</i> <b><i>y</i></b> <i>̂</i>"
+    "<b><i>E</i></b> <i>=-2Kx</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+2Ky</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>",
+    "<b><i>E</i></b> <i>=2Kx</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>-2Ky</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>",
+    "<b><i>E</i></b> <i>=K(x<sup>2</sup>-y<sup>2</sup>)</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span>",
+    "<b><i>E</i></b> <i>=-2Kx</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>-2Ky</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>"
    ]
   },
   {

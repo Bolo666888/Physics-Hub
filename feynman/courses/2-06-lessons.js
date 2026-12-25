@@ -58,7 +58,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For charges <i>+q</i> and <i>-q</i> separated by <b><i>d</i></b> from negative to positive, <b><i>p</i></b> <i>=q</i> <b><i>d</i></b>. Far away,</p><span class=\"fl-display\">\\phi =\\frac{\\mathbf p\\cdot \\hat{\\mathbf r}}{4\\pi\\epsilon_0r^2},\\quad \\mathbf E=\\frac{3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p}{4\\pi\\epsilon_0r^3}</span><p>Start from the exact two-charge potentials and expand <i>1/|</i> <b><i>r</i></b> <i>-/+</i> <b><i>d</i></b> <i>/2|</i> to first order in <i>d/r</i>. The monopole pieces cancel because total charge is zero. The surviving projection is <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-hat</i>. Differentiating the approximate potential gives the field.</p>",
+    "body": "<p>For charges <i>+q</i> and <i>-q</i> separated by <b><i>d</i></b> from negative to positive, <b><i>p</i></b> <i>=q</i> <b><i>d</i></b>. Far away,</p><span class=\"fl-display\">\\phi =\\frac{\\mathbf p\\cdot \\hat{\\mathbf r}}{4\\pi\\epsilon_0r^2},\\quad \\mathbf E=\\frac{3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p}{4\\pi\\epsilon_0r^3}</span><p>Start from the exact two-charge potentials and expand <i>1/|</i> <b><i>r</i></b> <i>-/+</i> <b><i>d</i></b> <i>/2|</i> to first order in <i>d/r</i>. The monopole pieces cancel because total charge is zero. The surviving projection is <b><i>p</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span>. Differentiating the approximate potential gives the field.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -101,7 +101,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A central example is</p><span class=\"fl-display\">\\mathbf E(\\mathbf r)=\\frac1{4\\pi\\epsilon_0r^3}[3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p]</span><p>A dot product selects a scalar projection, while vectors outside it retain direction.</p><p>Audit the expression in special orientations. With <b><i>r</i></b> <i>-hat parallel to</i> <b><i>p</i></b>, the bracket is <i>2</i> <b><i>p</i></b>. With <b><i>r</i></b> <i>-hat perpendicular to</i> <b><i>p</i></b>, the projection vanishes and the bracket is <i>-</i> <b><i>p</i></b>. These checks are faster than a full component expansion.</p>",
+    "body": "<p>A central example is</p><span class=\"fl-display\">\\mathbf E(\\mathbf r)=\\frac1{4\\pi\\epsilon_0r^3}[3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p]</span><p>A dot product selects a scalar projection, while vectors outside it retain direction.</p><p>Audit the expression in special orientations. With <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span><i> parallel to</i> <b><i>p</i></b>, the bracket is <i>2</i> <b><i>p</i></b>. With <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span><i> perpendicular to</i> <b><i>p</i></b>, the projection vanishes and the bracket is <i>-</i> <b><i>p</i></b>. These checks are faster than a full component expansion.</p>",
     "heading": "Mathematical development",
     "major": true
    },

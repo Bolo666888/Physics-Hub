@@ -27,7 +27,7 @@ Feynman.add('2-07', 'lessons', [
     "heading": "Direct, indirect, numerical, and analog strategies"
    },
    {
-    "body": "<p><b>Problem.</b> Show that <i>φ=K(x<sup>2</sup>-y<sup>2</sup>)</i> is charge-free and find its field.</p><p><b>Plan.</b> Evaluate the Laplacian and then minus the gradient.</p><p><b>Solution.</b> The second derivatives are <i>2K</i> and <i>-2K</i>, so ∇ <i><sup>2</sup>φ=0</i>. The field is <b><i>E</i></b> <i>=-2Kx</i> <b><i>x</i></b> <i>̂+2Ky</i> <b><i>y</i></b> <i>̂</i>.</p><p><b>Interpretation.</b> Field magnitude grows linearly away from the central null; the two axes have opposite focusing character.</p><p><b>Verification.</b> Taking the divergence of the field gives <i>-2K+2K=0</i>, consistent with zero volume charge.</p>",
+    "body": "<p><b>Problem.</b> Show that <i>φ=K(x<sup>2</sup>-y<sup>2</sup>)</i> is charge-free and find its field.</p><p><b>Plan.</b> Evaluate the Laplacian and then minus the gradient.</p><p><b>Solution.</b> The second derivatives are <i>2K</i> and <i>-2K</i>, so ∇ <i><sup>2</sup>φ=0</i>. The field is <b><i>E</i></b> <i>=-2Kx</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+2Ky</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>.</p><p><b>Interpretation.</b> Field magnitude grows linearly away from the central null; the two axes have opposite focusing character.</p><p><b>Verification.</b> Taking the divergence of the field gives <i>-2K+2K=0</i>, consistent with zero volume charge.</p>",
     "heading": "Worked Example 2 - Verify a harmonic polynomial",
     "kind": "example"
    }

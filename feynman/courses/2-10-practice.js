@@ -245,11 +245,11 @@ Feynman.add('2-10', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>What is bound surface charge on a dielectric with outward normal <b><i>n</i></b> <i>-hat</i>?</p>",
+   "prompt": "<p>What is bound surface charge on a dielectric with outward normal <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>?</p>",
    "choices": [
-    "<i>σ<sub>b</sub>=</i> <b><i>P</i></b> <i>·</i> <b><i>n</i></b> <i>-hat</i>",
+    "<i>σ<sub>b</sub>=</i> <b><i>P</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>",
     "<i>σ<sub>b</sub>=-|</i> <b><i>P</i></b> <i>|</i> always",
-    "<i>σ<sub>b</sub>=</i> <b><i>P</i></b> <i>×</i> <b><i>n</i></b> <i>-hat</i>",
+    "<i>σ<sub>b</sub>=</i> <b><i>P</i></b> <i>×</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>",
     "<i>σ<sub>b</sub>=ε<sub>0</sub>|</i> <b><i>E</i></b> <i>|</i> for every interface"
    ]
   },
@@ -423,16 +423,16 @@ Feynman.add('2-10', 'practice', {
    "page": 11,
    "prompt": "<p>What is the normal displacement jump across an interface?</p>",
    "choices": [
-    "<i>(</i> <b><i>D</i></b><i><sub>2</sub>+</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <b><i>n</i></b> <i>-hat=σ<sub>b</sub></i>",
+    "<i>(</i> <b><i>D</i></b><i><sub>2</sub>+</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=σ<sub>b</sub></i>",
     "<b><i>D</i></b><i><sub>2</sub>=</i> <b><i>D</i></b><i><sub>1</sub></i> even with free surface charge",
-    "<i>(</i> <b><i>E</i></b><i><sub>2</sub>-</i> <b><i>E</i></b><i><sub>1</sub>)·</i> <b><i>n</i></b> <i>-hat=0</i> always",
-    "<i>(</i> <b><i>D</i></b><i><sub>2</sub>-</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <b><i>n</i></b> <i>-hat=σ<sub>free</sub></i>"
+    "<i>(</i> <b><i>E</i></b><i><sub>2</sub>-</i> <b><i>E</i></b><i><sub>1</sub>)·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=0</i> always",
+    "<i>(</i> <b><i>D</i></b><i><sub>2</sub>-</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=σ<sub>free</sub></i>"
    ]
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>A student analyzing normal d boundary claims: '<i>(</i> <b><i>D</i></b><i><sub>2</sub>+</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <b><i>n</i></b> <i>-hat=σ<sub>b</sub></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A student analyzing normal d boundary claims: '<i>(</i> <b><i>D</i></b><i><sub>2</sub>+</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=σ<sub>b</sub></i>' Which assessment is most precise?</p>",
    "choices": [
     "The claim fails because a pillbox applied to displacement flux encloses deliberately supplied free surface charge",
     "The claim is fully correct; any difference is only a notation choice.",
@@ -590,25 +590,25 @@ Feynman.add('2-10', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Uniform polarized body: analytic model",
-   "prompt": "<p>A finite cylinder is uniformly polarized along its symmetry axis.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from bound-charge equivalence, derive or justify the relation <i>ρ<sub>b</sub>=0, σ<sub>b</sub>=</i> <b><i>P</i></b> <i>·</i> <b><i>n</i></b> <i>-hat</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions polarization is uniform and terminates sharply at the surface. Explain how the conclusion would change if one assumption failed.</p>"
+   "prompt": "<p>A finite cylinder is uniformly polarized along its symmetry axis.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from bound-charge equivalence, derive or justify the relation <i>ρ<sub>b</sub>=0, σ<sub>b</sub>=</i> <b><i>P</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions polarization is uniform and terminates sharply at the surface. Explain how the conclusion would change if one assumption failed.</p>"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Uniform polarized body: experimental audit",
-   "prompt": "<p>A finite cylinder is uniformly polarized along its symmetry axis. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>ρ<sub>b</sub>=0, σ<sub>b</sub>=</i> <b><i>P</i></b> <i>·</i> <b><i>n</i></b> <i>-hat</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with opposite end faces carry bound charge while the side carries none. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests replace uniform polarization by one that increases along the axis and find the bulk-sign change, and explain what outcome would support the electrostatic model.</p>"
+   "prompt": "<p>A finite cylinder is uniformly polarized along its symmetry axis. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>ρ<sub>b</sub>=0, σ<sub>b</sub>=</i> <b><i>P</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with opposite end faces carry bound charge while the side carries none. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests replace uniform polarization by one that increases along the axis and find the bulk-sign change, and explain what outcome would support the electrostatic model.</p>"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Nonuniform polarization: analytic model",
-   "prompt": "<p>A one-dimensional dielectric has <b><i>P</i></b> <i>(z)=P<sub>0</sub>(1-z/L)</i> <b><i>z</i></b> <i>-hat</i> in a stated slab.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from bound volume and surface charge formulas, derive or justify the relation <i>ρ<sub>b</sub>=-dP<sub>z</sub>/dz=P<sub>0</sub>/L</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the piecewise polarization and outward normals are explicitly defined. Explain how the conclusion would change if one assumption failed.</p>"
+   "prompt": "<p>A one-dimensional dielectric has <b><i>P</i></b> <i>(z)=P<sub>0</sub>(1-z/L)</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span> in a stated slab.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from bound volume and surface charge formulas, derive or justify the relation <i>ρ<sub>b</sub>=-dP<sub>z</sub>/dz=P<sub>0</sub>/L</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the piecewise polarization and outward normals are explicitly defined. Explain how the conclusion would change if one assumption failed.</p>"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Nonuniform polarization: experimental audit",
-   "prompt": "<p>A one-dimensional dielectric has <b><i>P</i></b> <i>(z)=P<sub>0</sub>(1-z/L)</i> <b><i>z</i></b> <i>-hat</i> in a stated slab. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>ρ<sub>b</sub>=-dP<sub>z</sub>/dz=P<sub>0</sub>/L</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with bulk and endpoint surface charges together conserve total bound charge. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests smooth the termination and show the integrated charge remains unchanged, and explain what outcome would support the electrostatic model.</p>"
+   "prompt": "<p>A one-dimensional dielectric has <b><i>P</i></b> <i>(z)=P<sub>0</sub>(1-z/L)</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span> in a stated slab. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>ρ<sub>b</sub>=-dP<sub>z</sub>/dz=P<sub>0</sub>/L</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with bulk and endpoint surface charges together conserve total bound charge. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests smooth the termination and show the integrated charge remains unchanged, and explain what outcome would support the electrostatic model.</p>"
   },
   {
    "id": "FRQ-11",
