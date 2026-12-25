@@ -28,7 +28,7 @@ Feynman.add('1-27', 'lessons', [
     "body": "<p>If ray tracing predicts a point image, must the physical image be a mathematical point?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Ray tracing neglects diffraction. Even a perfectly corrected finite aperture produces a diffraction pattern with nonzero width.</p>"
+    "answer": "<p>No. A finite aperture diffracts the light. Even when all the geometrical rays meet, waves from different parts of the opening produce a central spot and surrounding structure. For a circular aperture of diameter <span class=\"fl-inline\">D</span>, the first dark ring is at an angular radius of about <span class=\"fl-inline\">1.22\\lambda/D</span> in the small-angle limit.</p>"
    }
   ]
  },
@@ -131,10 +131,10 @@ Feynman.add('1-27', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>A lens has power <i>+5.0 D</i>. Is its magnification <i>5</i>?</p>",
+    "body": "<p>A thin lens has power <span class=\"fl-inline\">+5.0\\,\\mathrm D</span>. Is its magnification five?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Power is reciprocal focal length, so <i>f=0.200 m</i>. Magnification additionally depends on object position.</p>"
+    "answer": "<p>No. The power fixes <span class=\"fl-inline\">f=1/(5.0\\,\\mathrm{m^{-1}})=0.20\\,\\mathrm m</span> in air. Put an object <span class=\"fl-inline\">0.40\\,\\mathrm m</span> from this lens. The thin-lens equation places its image <span class=\"fl-inline\">0.40\\,\\mathrm m</span> on the other side, so the magnification is <span class=\"fl-inline\">-1</span>. Moving the object changes magnification while leaving the power fixed.</p>"
    }
   ]
  },

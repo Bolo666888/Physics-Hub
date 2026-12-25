@@ -137,7 +137,7 @@ Feynman.add('1-32', 'lessons', [
     "body": "<p>If energy has fallen to one quarter of its initial value, what fraction of the initial amplitude remains?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> One half. Oscillator energy is proportional to amplitude squared.</p>"
+    "answer": "<p>For an oscillator with unchanged stiffness, the energy at a turning point is <span class=\"fl-inline\">kA^2/2</span>. Divide the two energies, then take the positive square root because amplitude is a magnitude.</p><span class=\"fl-display\">\\frac{A}{A_0}=\\sqrt{\\frac{E}{E_0}}=\\sqrt{\\frac14}=\\frac12.</span>"
    }
   ]
  },
@@ -207,8 +207,8 @@ Feynman.add('1-32', 'lessons', [
     "heading": "The Thomson limit"
    },
    {
-    "body": "<span class=\"fl-display\">\\sigma _T=\\frac{8\\pi}3(2.818\\times10^{-15})^2=6.65\\times10^{-29}\\ \\mathrm m^2</span><p>The equivalent radius of a circle with that area is <i>√(σ<sub>T</sub>/π)=4.60×10<sup>−15</sup> m</i>, which is not the same as <i>r<sub>e</sub></i> and is not a literal electron radius. It is only another way to visualize an effective area.</p>",
-    "heading": "Worked Example 15 - Thomson cross section from re Using re=2.818×10-15 m,",
+    "body": "<p><b>Problem.</b> Use the classical electron radius <span class=\"fl-inline\">r_e=2.818\\times10^{-15}\\,\\mathrm m</span> to calculate the Thomson cross section. What disk radius would give that same area?</p><p><b>Solution.</b> In the low-energy limit, integrating the angular scattering pattern gives <span class=\"fl-inline\">\\sigma_T=(8\\pi/3)r_e^2</span>. Squaring the length converts it into the required area.</p><span class=\"fl-display\">\\sigma _T=\\frac{8\\pi}3(2.818\\times10^{-15})^2=6.65\\times10^{-29}\\ \\mathrm m^2</span><p>Now solve <span class=\"fl-inline\">\\pi R^2=\\sigma_T</span> for the positive radius.</p><span class=\"fl-display\">R=\\sqrt{\\frac83}\\,r_e\\approx4.60\\times10^{-15}\\,\\mathrm m.</span><p>The numerical factor explains why <span class=\"fl-inline\">R</span> differs from <span class=\"fl-inline\">r_e</span>. This equivalent disk visualizes an effective scattering area. It does not measure a material surface of the electron.</p>",
+    "heading": "Worked Example 15 - Thomson scattering area",
     "kind": "example"
    },
    {

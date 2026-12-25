@@ -227,7 +227,7 @@ Feynman.add('1-22', 'lessons', [
     "heading": "Periodicity"
    },
    {
-    "body": "<span class=\"fl-display\">e^{i\\pi}=\\cos\\pi+i\\sin\\pi=-1</span><p>so</p><span class=\"fl-display\">e^{i\\pi}+1=0</span><p>Also,</p><span class=\"fl-display\">e^{i\\pi/2}=i,\\quad e^{-i\\pi/2}=-i</span><p><b>Interpretation.</b> These identities unite exponential, trigonometric, and complex structures; they do not make the imaginary unit a measured direction in ordinary space.</p>",
+    "body": "<p><b>Problem.</b> Locate <span class=\"fl-inline\">e^{i\\pi}</span>, <span class=\"fl-inline\">e^{i\\pi/2}</span> and <span class=\"fl-inline\">e^{-i\\pi/2}</span> in the complex plane.</p><p><b>Solution.</b> Euler’s formula <span class=\"fl-inline\">e^{i\\theta}=\\cos\\theta+i\\sin\\theta</span> puts the result on the unit circle. Start at <span class=\"fl-inline\">1</span> and turn counterclockwise by half a revolution.</p><span class=\"fl-display\">e^{i\\pi}=\\cos\\pi+i\\sin\\pi=-1</span><p>Moving the result to the left gives the familiar identity</p><span class=\"fl-display\">e^{i\\pi}+1=0</span><p>A positive quarter turn instead lands on the upper imaginary axis. A negative quarter turn lands on the lower one.</p><span class=\"fl-display\">e^{i\\pi/2}=i,\\quad e^{-i\\pi/2}=-i</span><p>The two quarter-turn results are complex conjugates. Their product is one, consistent with adding their opposite angles. These directions belong to the complex plane and need not represent spatial directions.</p>",
     "heading": "Worked Example 14 - Euler values",
     "kind": "example"
    },
