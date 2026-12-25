@@ -94,7 +94,7 @@ Feynman.add('3-03', 'practice', {
    "prompt": "<p>For slit separation <i>d</i> and distant screen <i>L</i>, how does the path difference lead to the adjacent-fringe spacing?</p>",
    "choices": [
     "In The two-slit interference pattern, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Write <i>φ<sub>j</sub>=√(P<sub>j</sub>)e<sup>iθ</sup><sub>j</sub></i> and expand the absolute square, under the stated preparation and detector settings.",
+    "Write <i>φ<sub>j</sub>=√(P<sub>j</sub>)</i><span class=\"fl-inline\">e^{i\\theta_j}</span> and expand the absolute square, under the stated preparation and detector settings.",
     "Delete the complex conjugate in the The two-slit interference pattern absolute square so that no two phase signs can cancel.",
     "Infer the unmeasured The two-slit interference pattern result from the outcome a different, incompatible apparatus would have recorded."
    ]
@@ -150,7 +150,7 @@ Feynman.add('3-03', 'practice', {
    "choices": [
     "For Scattering from a crystal, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition, within the approximation named in the question.",
     "Treat every relative phase in Scattering from a crystal as one unobservable global phase and delete all cross terms from the prediction, for the complete recorded event in this run.",
-    "<i>A(</i> <b><i>q</i></b> <i>)=Σ<sub>n,s</sub>f<sub>s</sub>(</i> <b><i>q</i></b> <i>)e<sup>−i</sup></i> <b><i><sup>q</sup></i></b> <i><sup>·(</sup></i> <b><i><sup>R</sup></i></b><i><sub>n</sub><sup>+</sup></i> <b><i><sup>r</sup></i></b><i><sub>s</sub><sup>)</sup>=L(</i> <b><i>q</i></b> <i>)F(</i> <b><i>q</i></b> <i>), I(</i> <b><i>q</i></b> <i>) ∝ |A(</i> <b><i>q</i></b> <i>)|<sup>2</sup></i>",
+    "<i>A(</i> <b><i>q</i></b> <i>)=Σ<sub>n,s</sub>f<sub>s</sub>(</i> <b><i>q</i></b> <i>)</i><span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot(\\mathbf{R}_n +\\mathbf{r}_s)}</span><i>=L(</i> <b><i>q</i></b> <i>)F(</i> <b><i>q</i></b> <i>), I(</i> <b><i>q</i></b> <i>) ∝ |A(</i> <b><i>q</i></b> <i>)|<sup>2</sup></i>",
     "Replace the prepared Scattering from a crystal state by simultaneous sharp classical values for every quantity, regardless of the apparatus, under the stated preparation and detector settings."
    ]
   },
@@ -292,7 +292,7 @@ Feynman.add('3-03', 'practice', {
    "prompt": "<p>An intermediate basis ket is rephased while the physical apparatus is unchanged. Which invariance check must the complete transition amplitude pass?</p>",
    "choices": [
     "The phase entering <i>|j</i>⟩ cancels the inverse phase leaving it, so each complete chain and the final probability are unchanged.",
-    "Every chain acquires <i>e<sup>2iχ</sup><sub>j</sub></i>, doubling the observable phase of that intermediate state, for the complete recorded event in this run.",
+    "Every chain acquires <span class=\"fl-inline\">e^{2i\\chi_j}</span>, doubling the observable phase of that intermediate state, for the complete recorded event in this run.",
     "Only the final probability is invariant; each complete chain product changes in magnitude, under the stated preparation and detector settings.",
     "The rephasing removes interference by making different intermediate labels distinguishable, for this experiment's declared coherent alternatives."
    ]
@@ -425,7 +425,7 @@ Feynman.add('3-03', 'practice', {
    "choices": [
     "Every Bragg peak shifts by <b><i>r</i></b><i><sub>0</sub></i> in reciprocal space because real-space and reciprocal-space translations are identical.",
     "The intensity is multiplied by <i>|</i> <b><i>r</i></b><i><sub>0</sub>|<sup>2</sup></i> because all atomic coordinates increased, under the stated preparation and detector settings.",
-    "The amplitude gains <i>e<sup>−i</sup></i> <b><i><sup>q</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b><i><sub>0</sub></i>, a common unit phase, so every ordinary diffraction intensity is unchanged.",
+    "The amplitude gains <span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot\\mathbf{r}_0}</span>, a common unit phase, so every ordinary diffraction intensity is unchanged.",
     "Translation destroys the lattice sum unless <b><i>r</i></b><i><sub>0</sub></i> itself is a lattice vector, for this experiment's declared coherent alternatives."
    ]
   },
@@ -566,7 +566,7 @@ Feynman.add('3-03', 'practice', {
    "id": "FRQ-03",
    "page": 20,
    "title": "Intermediate basis rephasing",
-   "prompt": "<p>Every intermediate basis ket <i>|j</i>⟩ is redefined by phase <i>e<sup>iχ</sup><sub>j</sub></i>.</p><p><b>(a) (3 points)</b> Write the phase redefinition of <i>|j</i>⟩, its bra, and the two matrix elements adjacent to that intermediate state.</p><p><b>(b) (3 points)</b> Multiply the rephased entering and leaving elements and show explicitly that their phase factors cancel.</p><p><b>(c) (3 points)</b> Extend the cancellation to the sum over every intermediate label and explain why the detector probability is basis-convention invariant.</p><p><b>(d) (3 points)</b> Contrast this relabelling with a physical phase shifter, then demonstrate invariance of a closed-loop product.</p>"
+   "prompt": "<p>Every intermediate basis ket <i>|j</i>⟩ is redefined by phase <span class=\"fl-inline\">e^{i\\chi_j}</span>.</p><p><b>(a) (3 points)</b> Write the phase redefinition of <i>|j</i>⟩, its bra, and the two matrix elements adjacent to that intermediate state.</p><p><b>(b) (3 points)</b> Multiply the rephased entering and leaving elements and show explicitly that their phase factors cancel.</p><p><b>(c) (3 points)</b> Extend the cancellation to the sum over every intermediate label and explain why the detector probability is basis-convention invariant.</p><p><b>(d) (3 points)</b> Contrast this relabelling with a physical phase shifter, then demonstrate invariance of a closed-loop product.</p>"
   },
   {
    "id": "FRQ-04",

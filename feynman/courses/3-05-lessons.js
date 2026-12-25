@@ -256,7 +256,7 @@ Feynman.add('3-05', 'lessons', [
     "body": "<p>How do relative phases among three spin channels affect a final analyzer even when the separate-channel probabilities are unchanged?</p>"
    },
    {
-    "body": "<p>Let a coherent device split a state into spin-one basis channels, apply phases <i>e<sup>iφ</sup><sub>m</sub></i>, and recombine them before a final projection. The amplitude for final outcome <i>f</i> is the sum of channel products. Direct measurement of the separated channels sees only <i>|c<sub>m</sub>|<sup>2</sup></i>, but recombination exposes their relative phases through cross terms.</p><span class=\"fl-display\">\\sum_i\\langle  0S|iT\\rangle \\langle  iT|{+}S\\rangle =0,\\quad\\sum_i\\langle {+}S|iT\\rangle \\langle  iT|{+}S\\rangle =1</span>",
+    "body": "<p>Let a coherent device split a state into spin-one basis channels, apply phases <span class=\"fl-inline\">e^{i\\phi_m}</span>, and recombine them before a final projection. The amplitude for final outcome <i>f</i> is the sum of channel products. Direct measurement of the separated channels sees only <i>|c<sub>m</sub>|<sup>2</sup></i>, but recombination exposes their relative phases through cross terms.</p><span class=\"fl-display\">\\sum_i\\langle  0S|iT\\rangle \\langle  iT|{+}S\\rangle =0,\\quad\\sum_i\\langle {+}S|iT\\rangle \\langle  iT|{+}S\\rangle =1</span>",
     "heading": "Apparatus, states, and notation"
    },
    {
@@ -556,7 +556,7 @@ Feynman.add('3-05', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A three-state Hamiltonian is <i>H=E<sub>0</sub>I</i>. Find evolution.</p><p><b>Plan.</b> Solve Schrödinger evolution for a scalar Hamiltonian.</p><p><b>Calculation.</b> <i>|ψ(t)</i>⟩<i>=e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>|ψ(0)</i>⟩. All measurement probabilities are unchanged.</p><p><b>Interpretation.</b> One common energy shift supplies only global phase.</p><p><b>Check.</b> Unit norm is preserved.</p><p><b>Next step.</b> Unequal diagonal energies create observable relative phases after recombination.</p>",
+    "body": "<p><b>Problem.</b> A three-state Hamiltonian is <i>H=E<sub>0</sub>I</i>. Find evolution.</p><p><b>Plan.</b> Solve Schrödinger evolution for a scalar Hamiltonian.</p><p><b>Calculation.</b> <i>|ψ(t)</i>⟩<i>=</i><span class=\"fl-inline\">e^{-iE_0 t/\\hbar}</span><i>|ψ(0)</i>⟩. All measurement probabilities are unchanged.</p><p><b>Interpretation.</b> One common energy shift supplies only global phase.</p><p><b>Check.</b> Unit norm is preserved.</p><p><b>Next step.</b> Unequal diagonal energies create observable relative phases after recombination.</p>",
     "heading": "Worked Example 12 - Hamiltonian global phase",
     "kind": "example"
    },
