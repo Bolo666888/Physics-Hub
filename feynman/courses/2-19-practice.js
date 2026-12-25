@@ -116,7 +116,7 @@ Feynman.add('2-19', 'practice', {
    "prompt": "<p>Which statement about integration by parts is correct?</p>",
    "choices": [
     "Integration by parts proves that momentum vanishes at both endpoints.",
-    "The term <i>∫ p(d(η)/dt) dt</i> becomes <i>[pη]<sub>t</sub><sub>1</sub><sup>t</sup><sub>2</sub>-∫(d(p)/dt) η dt</i>.",
+    "The term <i>∫ p(d(η)/dt) dt</i> becomes <span class=\"fl-inline\">[p\\eta]_{t_1}^{t_2}</span><i>-∫(d(p)/dt) η dt</i>.",
     "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
     "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
    ]
@@ -124,7 +124,7 @@ Feynman.add('2-19', 'practice', {
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The term <i>∫ p(d(η)/dt) dt</i> becomes <i>[pη]<sub>t</sub><sub>1</sub><sup>t</sup><sub>2</sub>-∫(d(p)/dt) η dt</i>.</p>",
+   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The term <i>∫ p(d(η)/dt) dt</i> becomes <span class=\"fl-inline\">[p\\eta]_{t_1}^{t_2}</span><i>-∫(d(p)/dt) η dt</i>.</p>",
    "choices": [
     "Integration by parts proves that momentum vanishes at both endpoints.",
     "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
