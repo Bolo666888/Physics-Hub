@@ -411,46 +411,50 @@ Feynman.add('2-07', 'practice', {
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>At fixed concentration the temperature becomes four times larger. What happens to <i>λ<sub>D</sub></i> in the ideal formula?</p>",
+   "prompt": "<p>At fixed ion concentration and permittivity, the absolute temperature is quadrupled. What happens to <span class=\"fl-inline\">\\lambda_D</span> in the ideal screening model?</p>",
    "choices": [
     "It becomes one-fourth as large.",
     "It halves.",
     "It quadruples.",
     "It doubles."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>A grid's spacing is halved while height and harmonic index are fixed. How does the periodic attenuation exponent change?</p>",
+   "prompt": "<p>A grid's spacing is halved at fixed positive height and nonzero harmonic index. How does the magnitude of the attenuation exponent change?</p>",
    "choices": [
     "It becomes zero.",
     "It is unchanged.",
     "It doubles in magnitude.",
     "It halves."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>Which test distinguishes a harmonic potential from a merely smooth potential in two dimensions?</p>",
+   "prompt": "<p>Which condition is necessary and sufficient for a twice continuously differentiable potential to be harmonic in a two-dimensional region?</p>",
    "choices": [
-    "<i>∂<sup>2</sup>φ/∂ x<sup>2</sup>+∂<sup>2</sup>φ/∂ y<sup>2</sup>=0</i>",
-    "<i>∂φ/∂ x=∂φ/∂ y=0</i>",
-    "<i>φ&gt;0</i> everywhere",
-    "<i>∂<sup>2</sup>φ/∂ x<sup>2</sup>=∂<sup>2</sup>φ/∂ y<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\partial_x^2\\phi+\\partial_y^2\\phi=0</span>",
+    "<span class=\"fl-inline\">\\partial_x\\phi=\\partial_y\\phi=0</span>",
+    "<span class=\"fl-inline\">\\phi&gt;0</span> everywhere",
+    "<span class=\"fl-inline\">\\partial_x^2\\phi=\\partial_y^2\\phi</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p>Why do equipotentials and electrostatic field lines meet orthogonally?</p>",
+   "prompt": "<p>Why does a field line meet an equipotential at a right angle at a point where the electrostatic field is nonzero?</p>",
    "choices": [
     "Gauss's law requires every line to be circular.",
-    "The field is proportional to the negative gradient of potential.",
+    "The electric field is the negative gradient of the potential.",
     "Their potentials are both zero.",
     "They carry equal charge."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-39",
@@ -461,7 +465,8 @@ Feynman.add('2-07', 'practice', {
     "The pole can be ignored because all complex functions are harmonic.",
     "The pole must be treated as a singular source or excluded point.",
     "The entire potential must be constant."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-40",
@@ -472,18 +477,20 @@ Feynman.add('2-07', 'practice', {
     "Laplace's equation prohibits large fields.",
     "Finite curvature and material processes cut off the ideal mathematical singularity.",
     "All conductors have zero exterior field."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>Which boundary condition is appropriate far from a localized screened planar disturbance?</p>",
+   "prompt": "<p>Choose zero potential in the neutral bulk of an electrolyte occupying <span class=\"fl-inline\">x&gt;0</span>. Which condition must the screened perturbation from a charged plane at <span class=\"fl-inline\">x=0</span> satisfy?</p>",
    "choices": [
-    "<i>dφ/dx→∞</i>",
-    "<i>φ→∞</i>",
-    "<i>φ=φ<sub>0</sub></i> for all <i>x</i>",
-    "<i>φ→0</i> as <i>x→∞</i>"
-   ]
+    "<span class=\"fl-inline\">d\\phi/dx\\to\\infty</span>",
+    "<span class=\"fl-inline\">\\phi\\to\\infty</span>",
+    "<span class=\"fl-inline\">\\phi=\\phi_0\\ne0</span> everywhere",
+    "<span class=\"fl-inline\">\\phi\\to0</span> as <span class=\"fl-inline\">x\\to\\infty</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
@@ -494,7 +501,8 @@ Feynman.add('2-07', 'practice', {
     "Poisson's equation removes constants automatically.",
     "Both ions have zero charge.",
     "Temperature is set to zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",

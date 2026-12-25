@@ -342,81 +342,81 @@ Feynman.add('2-07', 'answers', {
  "MCQ-35": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The length is proportional to the square root of absolute temperature.</p>",
+  "why": "<p>With concentration and permittivity held fixed, compare the squared Debye lengths directly. Only the absolute temperature changes in <span class=\"fl-inline\">\\lambda_D^2=\\epsilon k_BT/(2n_0e^2)</span>, giving</p><span class=\"fl-display\">\\frac{\\lambda_D(4T)}{\\lambda_D(T)}=\\sqrt4=2.</span>",
   "other": {
-   "A": "<p>This both reverses the trend and misses the square root. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>This reverses the temperature trend. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>This ignores the square root. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>This both reverses the trend and misses the square root.</p>",
+   "B": "<p>This reverses the temperature trend.</p>",
+   "C": "<p>This ignores the square root.</p>"
   }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The exponent <i>2π nz/a</i> is inversely proportional to spacing.</p>",
+  "why": "<p>The <span class=\"fl-inline\">n</span>th periodic mode has exponential factor <span class=\"fl-inline\">e^{-2\\pi n z/a}</span>. Replacing <span class=\"fl-inline\">a</span> by <span class=\"fl-inline\">a/2</span> gives exponent <span class=\"fl-inline\">-4\\pi n z/a</span>, twice the original magnitude. The new attenuation factor is the square of the old one.</p>",
   "other": {
-   "A": "<p>A finite positive spacing never makes the exponent zero at nonzero height. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>Spacing sets the lateral wavenumber. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>This reverses the spacing dependence. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>A finite positive spacing never makes the exponent zero at nonzero height.</p>",
+   "B": "<p>Spacing sets the lateral wavenumber.</p>",
+   "D": "<p>This reverses the spacing dependence.</p>"
   }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Zero Laplacian is the defining local condition in a charge-free plane.</p>",
+  "why": "<p>Smoothness alone allows arbitrary curvatures. For a harmonic potential the two second derivatives must cancel at each point.</p><span class=\"fl-display\">\\partial_x^2\\phi+\\partial_y^2\\phi=0</span><p>For example <span class=\"fl-inline\">x^2-y^2</span> passes, while the equally smooth <span class=\"fl-inline\">x^2+y^2</span> has Laplacian four.</p>",
   "other": {
-   "B": "<p>This tests whether the potential is constant, not merely harmonic. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Potential sign is reference dependent and unrelated to harmonicity. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Equal curvatures need not cancel; harmonicity requires their sum to vanish. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>This tests whether the potential is constant, not merely harmonic.</p>",
+   "C": "<p>Potential sign is reference dependent and unrelated to harmonicity.</p>",
+   "D": "<p>Equal curvatures need not cancel; harmonicity requires their sum to vanish.</p>"
   }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 24,
-  "why": "<p>A gradient is normal to a level surface, and the field points opposite that gradient.</p>",
+  "why": "<p>Move through a small displacement <span class=\"fl-inline\">d\\boldsymbol\\ell</span> tangent to an equipotential. The potential change there is zero, hence</p><span class=\"fl-display\">0=d\\phi=-\\mathbf E\\cdot d\\boldsymbol\\ell .</span><p>Where the electric field is nonzero it must be perpendicular to every tangent to the equipotential.</p>",
   "other": {
-   "A": "<p>Gauss's law imposes divergence, not universal circular geometry. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Equipotentials can have any constant value. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Curves do not need charge to have orthogonal geometry. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Gauss's law imposes divergence, not universal circular geometry.</p>",
+   "C": "<p>Equipotentials can have any constant value.</p>",
+   "D": "<p>Curves do not need charge to have orthogonal geometry.</p>"
   }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Analytic harmonic reasoning applies only away from the singularity; the domain specification must reflect it.</p>",
+  "why": "<p>Near a simple pole a term proportional to <span class=\"fl-inline\">1/(\\zeta-\\zeta_0)</span> has derivative proportional to <span class=\"fl-inline\">1/(\\zeta-\\zeta_0)^2</span>. The corresponding field becomes singular. A regular charge-free solution cannot include that point without changing the domain or introducing a source.</p>",
   "other": {
-   "A": "<p>It commonly diverges rather than vanishes. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>Poles are precisely where the function is not analytic and fields may diverge. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>A singularity does not force constancy elsewhere. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Differentiating a pole increases its order. The ideal field can diverge as the point is approached.</p>",
+   "B": "<p>Poles are precisely where the function is not analytic and fields may diverge.</p>",
+   "D": "<p>A singularity does not force constancy elsewhere.</p>"
   }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 25,
-  "why": "<p>No real edge has zero radius down to arbitrarily small scales, and emission or breakdown may occur first.</p>",
+  "why": "<p>The ideal sharp-edge solution gives <span class=\"fl-inline\">|\\mathbf E|\\propto r^{-1/2}</span> as the distance to the edge decreases. A physical tip has finite curvature, so the ideal geometry ceases to apply near the tip. Emission or electrical breakdown can also change the field.</p>",
   "other": {
-   "A": "<p>Their real and imaginary parts encode real measurable potentials and curve families. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>It constrains divergence and curvature, not field magnitude. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Exterior normal fields are produced by surface charge. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Their real and imaginary parts encode real measurable potentials and curve families.</p>",
+   "B": "<p>Laplace's equation constrains the sum of curvatures. It places no universal upper bound on the magnitude of the gradient near a sharp boundary.</p>",
+   "D": "<p>Exterior normal fields are produced by surface charge.</p>"
   }
  },
  "MCQ-41": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Choosing the bulk potential as zero makes the perturbation vanish far from the charged surface.</p>",
+  "why": "<p>Far from the charged plane, the two ion populations return to their neutral bulk values. With bulk potential chosen as zero, a screened disturbance must vanish there. This excludes the solution proportional to <span class=\"fl-inline\">e^{x/\\lambda_D}</span>.</p>",
   "other": {
-   "A": "<p>A divergent far field is incompatible with screening. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>This contradicts return to neutral bulk and selects the growing solution. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>A constant nonzero perturbation has no screened decay and does not match the stated surface problem. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>A divergent far field is incompatible with screening.</p>",
+   "B": "<p>This contradicts return to neutral bulk and selects the growing solution.</p>",
+   "C": "<p>A constant nonzero perturbation has no screened decay and does not match the stated surface problem.</p>"
   }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 27,
-  "why": "<p>At zero potential their charges have equal magnitude and opposite sign.</p>",
+  "why": "<p>Set <span class=\"fl-inline\">u=e\\phi/(k_BT)</span> and use the same bulk density <span class=\"fl-inline\">n_0</span> for the two monovalent species. Their charge contributions have opposite signs.</p><span class=\"fl-display\">\\rho\\simeq en_0[(1-u)-(1+u)]</span><span class=\"fl-display\">=-2en_0u</span><p>The two constant terms cancel by bulk neutrality. The two terms linear in the potential reinforce one another.</p>",
   "other": {
-   "B": "<p>The cancellation occurs in forming charge density before substitution into Poisson's equation. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>They are charged; only their net bulk charge cancels. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>The linearization assumes finite temperature and small potential energy relative to it. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>The cancellation occurs in forming charge density before substitution into Poisson's equation.</p>",
+   "C": "<p>They are charged; only their net bulk charge cancels.</p>",
+   "D": "<p>The linearization assumes finite temperature and small potential energy relative to it.</p>"
   }
  },
  "MCQ-43": {
