@@ -674,31 +674,36 @@ Feynman.add('2-29', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Guide-field radial stability",
-   "prompt": "<p>A circular accelerator uses the lecture field index <i>n=(r/B)dB/dr</i>.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A particle of charge <span class=\"fl-inline\">q&gt;0</span> and momentum <span class=\"fl-inline\">p</span> circles at radius <span class=\"fl-inline\">R</span> in a vertical guide field <span class=\"fl-inline\">B(r)&gt;0</span>. Define <span class=\"fl-inline\">n=RB'(R)/B(R)</span>.</p><p><b>(a) (3 points)</b> Relate magnetic curvature to the design orbit.</p><p><b>(b) (3 points)</b> Compare the magnetic curvature at <span class=\"fl-inline\">R+x</span> with the curvature needed to stay at that radius.</p><p><b>(c) (3 points)</b> Derive the radial stability condition for a small displacement at fixed momentum.</p><p><b>(d) (3 points)</b> Convert it to the convention <span class=\"fl-inline\">n_c=-RB'(R)/B(R)</span> and discuss the boundary.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Guide-field vertical stability",
-   "prompt": "<p>The same guide field varies with radius in a current-free aperture.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A positive particle travels in the <span class=\"fl-inline\">-\\hat{\\boldsymbol\\phi}</span> direction on a circular orbit of radius <span class=\"fl-inline\">R</span> with <span class=\"fl-inline\">B_z(R,0)=B_0&gt;0</span>. The aperture is current-free, the field is static and the median plane is symmetric. Define <span class=\"fl-inline\">n=R(\\partial_r B_z)_0/B_0</span>.</p><p><b>(a) (3 points)</b> Infer the leading radial field at a small height <span class=\"fl-inline\">z</span>.</p><p><b>(b) (3 points)</b> Use the Lorentz force to derive the vertical equation with path length <span class=\"fl-inline\">s</span> as variable.</p><p><b>(c) (3 points)</b> Combine vertical stability with the radial condition <span class=\"fl-inline\">n&gt;-1</span>.</p><p><b>(d) (3 points)</b> Describe the motion at <span class=\"fl-inline\">n=0</span>.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Field-index convention audit",
-   "prompt": "<p>Two textbooks quote opposite signs for the stable field index.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>Two accelerator texts use <span class=\"fl-inline\">n_F=(R/B)dB/dr</span> and <span class=\"fl-inline\">n_c=-(R/B)dB/dr</span> at the orbit. Take <span class=\"fl-inline\">B(r)=B_0(R/r)^{0.4}</span> near <span class=\"fl-inline\">R</span>.</p><p><b>(a) (3 points)</b> Evaluate both indices.</p><p><b>(b) (3 points)</b> Convert the lecture stability interval <span class=\"fl-inline\">-1&lt;n_F&lt;0</span> into the other notation.</p><p><b>(c) (3 points)</b> Check stability and find the squared oscillation frequencies per unit orbit angle, <span class=\"fl-inline\">1+n_F</span> and <span class=\"fl-inline\">-n_F</span>.</p><p><b>(d) (3 points)</b> What if a designer mistakenly specifies <span class=\"fl-inline\">n_F=+0.4</span> for the same magnet?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Single quadrupole",
-   "prompt": "<p>A positive beam travels through a magnetic quadrupole.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A positive beam travels along <span class=\"fl-inline\">+z</span> in a normal quadrupole with <span class=\"fl-inline\">B_x=Gy</span>, <span class=\"fl-inline\">B_y=Gx</span>, <span class=\"fl-inline\">B_z=0</span> and <span class=\"fl-inline\">G&gt;0</span>.</p><p><b>(a) (3 points)</b> Check the local source-free field conditions.</p><p><b>(b) (3 points)</b> Find <span class=\"fl-inline\">F_x</span> and <span class=\"fl-inline\">F_y</span> to first order in displacement.</p><p><b>(c) (3 points)</b> Derive both slope changes for a short lens of length <span class=\"fl-inline\">\\ell</span>.</p><p><b>(d) (3 points)</b> Predict what happens to an initially parallel round beam and what reversing the magnet changes.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "FODO matrix stability",
-   "prompt": "<p>Thin focusing and defocusing lenses are separated by drifts.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>In one plane a cell consists of a drift <span class=\"fl-inline\">L</span>, a thin focusing lens of focal length <span class=\"fl-inline\">f&gt;0</span>, a second drift <span class=\"fl-inline\">L</span>, then a defocusing lens of focal length <span class=\"fl-inline\">-f</span>. Start just before the first drift and track <span class=\"fl-inline\">(x,x')</span>.</p><p><b>(a) (3 points)</b> Construct the transfer matrix in traversal order.</p><p><b>(b) (3 points)</b> Obtain its determinant, trace and eigenvalue equation.</p><p><b>(c) (3 points)</b> Derive the open stability interval and examine the upper boundary separately.</p><p><b>(d) (3 points)</b> Compare <span class=\"fl-inline\">L=f</span> with <span class=\"fl-inline\">L=3f</span> and explain the effect of increasing the spacing.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
