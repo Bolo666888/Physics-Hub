@@ -646,19 +646,22 @@ Feynman.add('2-17', 'practice', {
    "id": "FRQ-07",
    "page": 18,
    "title": "Numerical betatron ramp and energy audit",
-   "prompt": "<p><b>(a) (3 points)</b> A betatron orbit has radius <i>0.40 m</i>. The average enclosed field rises at <i>24 T s<sup>−1</sup></i>. Find the induced tangential electric-field magnitude at the orbit.</p><p><b>(b) (3 points)</b> Find the emf around one orbit and the energy gained in electron-volts by an electron per revolution, neglecting radiation.</p><p><b>(c) (3 points)</b> Find the required rate of change of local orbit field for fixed radius.</p><p><b>(d) (3 points)</b> State two effects that eventually limit or complicate the ideal calculation and explain how each enters the energy or orbit balance.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A betatron orbit has radius <i>0.40 m</i>. The average enclosed field rises at <i>24 T s<sup>−1</sup></i>. Find the induced tangential electric-field magnitude at the orbit.</p><p><b>(b) (3 points)</b> Find the emf around one orbit and the energy gained in electron-volts by an electron per revolution, neglecting radiation.</p><p><b>(c) (3 points)</b> Find the required rate of change of local orbit field for fixed radius.</p><p><b>(d) (3 points)</b> State two effects that eventually limit or complicate the ideal calculation and explain how each enters the energy or orbit balance.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 18,
    "title": "The charged-disc angular-momentum paradox",
-   "prompt": "<p><b>(a) (3 points)</b> Describe the apparent paradox when a charged disc surrounds a current-carrying solenoid whose current later decays.</p><p><b>(b) (3 points)</b> Write the electromagnetic momentum density and the corresponding expression for field angular momentum.</p><p><b>(c) (3 points)</b> Explain how the induced electric field transfers angular momentum as the magnetic flux decays.</p><p><b>(d) (3 points)</b> Discuss what a complete conservation audit must add when the decay is rapid or the support structure is allowed to move.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Describe the apparent paradox when a charged disc surrounds a current-carrying solenoid whose current later decays.</p><p><b>(b) (3 points)</b> Write the electromagnetic momentum density and the corresponding expression for field angular momentum.</p><p><b>(c) (3 points)</b> Explain how the induced electric field transfers angular momentum as the magnetic flux decays.</p><p><b>(d) (3 points)</b> Discuss what a complete conservation audit must add when the decay is rapid or the support structure is allowed to move.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Alternating-current generator waveform",
-   "prompt": "<p><b>(a) (3 points)</b> An <i>N</i>-turn coil of area <i>S</i> rotates with angular speed <i>ω</i> in uniform field <i>B</i>. Choose the zero of time and derive flux linkage and emf.</p><p><b>(b) (3 points)</b> Locate flux maxima, flux zeros, emf maxima, and emf zeros over one cycle and explain their quarter-cycle phase relation.</p><p><b>(c) (3 points)</b> Find the rms emf and evaluate it for <i>N=200</i>, <i>S=3.0×10<sup>−3</sup> m<sup>2</sup></i>, <i>B=0.50 T</i>, and <i>f=60 Hz</i>.</p><p><b>(d) (3 points)</b> Explain what changes when a resistive load is connected, including reaction torque and average power.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> An <i>N</i>-turn coil of area <i>S</i> rotates with angular speed <i>ω</i> in uniform field <i>B</i>. Choose the zero of time and derive flux linkage and emf.</p><p><b>(b) (3 points)</b> Locate flux maxima, flux zeros, emf maxima, and emf zeros over one cycle and explain their quarter-cycle phase relation.</p><p><b>(c) (3 points)</b> Find the rms emf and evaluate it for <i>N=200</i>, <i>S=3.0×10<sup>−3</sup> m<sup>2</sup></i>, <i>B=0.50 T</i>, and <i>f=60 Hz</i>.</p><p><b>(d) (3 points)</b> Explain what changes when a resistive load is connected, including reaction torque and average power.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
