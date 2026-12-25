@@ -653,32 +653,36 @@ Feynman.add('3-12', 'practice', {
    "id": "FRQ-08",
    "page": 16,
    "title": "Parallel-state slopes",
-   "prompt": "<p>The two parallel product states are tracked as B varies.</p><p><b>(a) (3 points)</b> Explain from total z projection why the hyperfine flip terms cannot mix either parallel product state with another basis ket.</p><p><b>(b) (3 points)</b> Derive the exact energies <i>E<sub>++</sub></i> and <i>E<sub>--</sub></i>, retaining the proton magnetic moment.</p><p><b>(c) (3 points)</b> Differentiate both energies with respect to B and interpret the two slopes as effective magnetic moments.</p><p><b>(d) (3 points)</b> Keep the laboratory ket labels fixed and reverse B. Relate each branch energy to the other branch without silently relabeling the states.</p>",
+   "prompt": "<p>The two parallel product states are tracked as B varies.</p><p><b>(a) (3 points)</b> Explain from total z projection why the hyperfine flip terms cannot mix either parallel product state with another basis ket.</p><p><b>(b) (3 points)</b> Derive the exact energies <i>E<sub>++</sub></i> and <i>E<sub>--</sub></i>, retaining the proton magnetic moment.</p><p><b>(c) (3 points)</b> Differentiate both energies with respect to B and infer the two effective magnetic moments from these slopes.</p><p><b>(d) (3 points)</b> Keep the laboratory ket labels fixed and reverse B. Relate each branch energy to the other branch without silently relabeling the states.</p>",
    "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Mixed-level avoided crossing",
-   "prompt": "<p>The zero-projection block has diagonal detuning proportional to B and off-diagonal coupling 2A.</p><p><b>(a) (3 points)</b> For the antiparallel block <i>(-A+μ'B,2A;2A,-A-μ'B)</i>, subtract its mean and write the remaining traceless matrix.</p><p><b>(b) (3 points)</b> Square the traceless matrix to derive both exact eigenvalues.</p><p><b>(c) (3 points)</b> Find the level separation as a function of B and prove that its minimum is 4|A| at B=0.</p><p><b>(d) (3 points)</b> Take the limit A approaching zero and explain how an avoided crossing becomes a true crossing of product-state energies.</p>"
+   "prompt": "<p>The zero-projection block has diagonal detuning proportional to B and off-diagonal coupling 2A.</p><p><b>(a) (3 points)</b> For the antiparallel block <i>(-A+μ'B,2A;2A,-A-μ'B)</i>, subtract its mean and write the remaining traceless matrix.</p><p><b>(b) (3 points)</b> Square the traceless matrix to derive both exact eigenvalues.</p><p><b>(c) (3 points)</b> Find the level separation as a function of B and prove that its minimum is 4|A| at B=0.</p><p><b>(d) (3 points)</b> Take the limit A approaching zero and explain how an avoided crossing becomes a true crossing of product-state energies.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Weak-field expansion",
-   "prompt": "<p>The field is much smaller than the hyperfine scale.</p><p><b>(a) (3 points)</b> Define the dimensionless weak-field parameter <i>x=μ'B/(2A)</i> and state the condition under which a power series is justified.</p><p><b>(b) (3 points)</b> For positive A, expand both mixed eigenvalues through order <i>B<sup>2</sup></i>.</p><p><b>(c) (3 points)</b> Use first-order perturbation theory to explain independently why neither mixed branch has a linear slope at B=0.</p><p><b>(d) (3 points)</b> Estimate the order of the first omitted fractional term and state when the exact square root must replace the expansion.</p>"
+   "prompt": "<p>The field is much smaller than the hyperfine scale.</p><p><b>(a) (3 points)</b> Define the dimensionless weak-field parameter <i>x=μ'B/(2A)</i> and state the condition under which a power series is justified.</p><p><b>(b) (3 points)</b> For positive A, expand both mixed eigenvalues through order <i>B<sup>2</sup></i>.</p><p><b>(c) (3 points)</b> Use first-order perturbation theory to explain independently why neither mixed branch has a linear slope at B=0.</p><p><b>(d) (3 points)</b> Estimate the order of the first omitted fractional term and state when the exact square root must replace the expansion.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Strong-field asymptotics",
-   "prompt": "<p>The Zeeman detuning is much larger than the hyperfine coupling.</p><p><b>(a) (3 points)</b> For <i>|μ'B|&gt;&gt;|A|</i>, explain why the antiparallel product basis is the useful zeroth-order basis.</p><p><b>(b) (3 points)</b> For large positive B, expand <i>E<sub>±</sub></i> through the leading correction proportional to <i>A<sup>2</sup>/(μ'B)</i>.</p><p><b>(c) (3 points)</b> Estimate the minority amplitude and probability in each normalized eigenstate and show their field scaling.</p><p><b>(d) (3 points)</b> Reverse B and determine which antiparallel product state becomes the dominant component of each continuously followed branch.</p>"
+   "prompt": "<p>The Zeeman detuning is much larger than the hyperfine coupling.</p><p><b>(a) (3 points)</b> For <i>|μ'B|&gt;&gt;|A|</i>, explain why the antiparallel product basis is the useful zeroth-order basis.</p><p><b>(b) (3 points)</b> For large positive B, expand <i>E<sub>±</sub></i> through the leading correction proportional to <i>A<sup>2</sup>/(μ'B)</i>.</p><p><b>(c) (3 points)</b> Estimate the minority amplitude and probability in each normalized eigenstate and show their field scaling.</p><p><b>(d) (3 points)</b> Reverse B and determine which antiparallel product state becomes the dominant component of each continuously followed branch.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Eigenvector ratio method",
-   "prompt": "<p>An exact mixed eigenvalue E has been obtained.</p><p><b>(a) (3 points)</b> For an exact mixed eigenvalue E, derive two algebraically equivalent formulas for <i>C<sub>2</sub>/C<sub>3</sub></i> from the two block rows.</p><p><b>(b) (3 points)</b> Choose a convenient global phase and express normalized coefficients <i>C<sub>2</sub>,C<sub>3</sub></i> in terms of the ratio.</p><p><b>(c) (3 points)</b> Substitute the normalized ratio into the unused block row and show that the remaining condition is the characteristic equation.</p><p><b>(d) (3 points)</b> Evaluate the ratio at B=0 and in both large-field directions, identifying the limiting singlet, triplet-zero, and product states.</p>"
+   "prompt": "<p>An exact mixed eigenvalue E has been obtained.</p><p><b>(a) (3 points)</b> For an exact mixed eigenvalue E, derive two algebraically equivalent formulas for <i>C<sub>2</sub>/C<sub>3</sub></i> from the two block rows.</p><p><b>(b) (3 points)</b> Choose a convenient global phase and express normalized coefficients <i>C<sub>2</sub>,C<sub>3</sub></i> in terms of the ratio.</p><p><b>(c) (3 points)</b> Substitute the normalized ratio into the unused block row and show that the remaining condition is the characteristic equation.</p><p><b>(d) (3 points)</b> Evaluate the ratio at B=0 and in both large-field directions, identifying the limiting singlet, triplet-zero, and product states.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
