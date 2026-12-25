@@ -716,25 +716,29 @@ Feynman.add('2-41', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Cylindrical Couette solution",
-   "prompt": "<p>Two coaxial cylinders rotate independently.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>Long coaxial cylinders have radii <span class=\"fl-inline\">a&lt;b</span> and angular velocities <span class=\"fl-inline\">\\Omega_i,\\Omega_o</span>. A Newtonian fluid between them has steady purely azimuthal velocity <span class=\"fl-inline\">u(r)</span>. Ignore end effects.</p><p><b>(a) (3 points)</b> Write the no-slip data and use steady angular momentum balance.</p><p><b>(b) (3 points)</b> Integrate for the velocity and determine both constants.</p><p><b>(c) (3 points)</b> Identify the torque-producing part of the profile.</p><p><b>(d) (3 points)</b> Recover the approximately linear velocity profile for a narrow gap.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Couette torque viscometer",
-   "prompt": "<p>Torque is measured on one cylinder in laminar annular flow.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>A laminar Couette viscometer has inner and outer radii <span class=\"fl-inline\">a&lt;b</span>, wetted length <span class=\"fl-inline\">L</span> and different angular speeds <span class=\"fl-inline\">\\Omega_i,\\Omega_o</span>. A calibrated torque magnitude <span class=\"fl-inline\">M</span> is measured after subtracting bearing friction.</p><p><b>(a) (3 points)</b> Compute shear stress for <span class=\"fl-inline\">v_\\theta=Ar+B/r</span>.</p><p><b>(b) (3 points)</b> Obtain the transmitted torque in terms of the geometry and rotation rates.</p><p><b>(c) (3 points)</b> Solve for dynamic viscosity and check the units.</p><p><b>(d) (3 points)</b> Explain the effect of end plates and how to estimate it.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Taylor-vortex onset",
-   "prompt": "<p>Inner-cylinder speed increases from a stable laminar base state.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>In a long annulus the outer cylinder is fixed and the inner speed rises from a stable laminar value.</p><p><b>(a) (3 points)</b> Define the specific angular momentum of a fluid ring.</p><p><b>(b) (3 points)</b> Displace the ring outward and derive the inviscid centrifugal stability test.</p><p><b>(c) (3 points)</b> Relate it to the first viscous instability of the inner-driven flow.</p><p><b>(d) (3 points)</b> Describe possible further transitions at higher speed.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Inner versus outer rotation",
-   "prompt": "<p>Two experiments have equal relative cylinder angular speed but swap which wall moves.</p><p><b>(a) (3 points)</b> Define the flow geometry, boundary conditions, and assumptions about Newtonian viscosity, density, steadiness, and scale.</p><p><b>(b) (3 points)</b> Derive the shear, Navier-Stokes, similarity, wake, boundary-layer, or Couette relation without omitting the material derivative.</p><p><b>(c) (3 points)</b> Apply the result with units and interpret drag, dissipation, stability, or regime.</p><p><b>(d) (3 points)</b> Change one control parameter, predict the transition or limiting behavior, and state one caveat or diagnostic.</p>"
+   "prompt": "<p>Two long Couette devices use the same fluid and radii <span class=\"fl-inline\">a&lt;b</span>. In one, the inner wall rotates at <span class=\"fl-inline\">\\Omega&gt;0</span> with the outer wall fixed. In the other, only the outer wall rotates at <span class=\"fl-inline\">\\Omega</span>.</p><p><b>(a) (3 points)</b> Compare the base shear magnitudes.</p><p><b>(b) (3 points)</b> Find the two angular momentum profiles.</p><p><b>(c) (3 points)</b> Compare the centrifugal responses despite equal relative angular speeds.</p><p><b>(d) (3 points)</b> Explain how to describe independent counter-rotation.</p>",
+   "section": "6"
   }
  ]
 });
