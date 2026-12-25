@@ -483,112 +483,122 @@ Feynman.add('3-15', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>A separate neutron and proton level both have <i>j=5/2</i>. How many particles can the two species hold in total if both subshells are filled?</p>",
+   "prompt": "<p>A neutron subshell and a proton subshell each have <span class=\"fl-inline\">j=5/2</span>. How many nucleons occupy both subshells when full?</p>",
    "choices": [
-    "Six total because protons and neutrons must share every state.",
-    "Ten total from <i>2j</i> for each species.",
-    "Twenty-four because spin must be counted again after <i>j</i>.",
-    "Twelve: six protons plus six neutrons."
-   ]
+    "<span class=\"fl-inline\">6</span>",
+    "<span class=\"fl-inline\">10</span>",
+    "<span class=\"fl-inline\">24</span>",
+    "<span class=\"fl-inline\">12</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Two configurations predicted degenerate by the mean field mix into separated symmetric and antisymmetric combinations. What caused this?</p>",
+   "prompt": "<p>Two degenerate mean-field configurations acquire a splitting and become equal-weight symmetric and antisymmetric combinations. Which correction gives this result?</p>",
    "choices": [
-    "The arbitrary naming order of the configurations.",
-    "A failure of energy conservation.",
-    "Fermions turning into distinguishable particles.",
-    "An off-diagonal residual-interaction matrix element between the configurations."
-   ]
+    "A permutation of the original configuration labels.",
+    "A common energy shift.",
+    "Unequal diagonal shifts with zero off-diagonal coupling.",
+    "A nonzero real off-diagonal residual coupling at equal diagonal energies."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Instead, one particular orbital energy rises by <i>δ</i>. What can change?</p>",
+   "prompt": "<p>In a fixed-particle system one orbital energy rises by <span class=\"fl-inline\">\\delta</span>. What can happen to configurations with different occupations of that orbital?</p>",
    "choices": [
-    "Nothing, because every energy change is conventional.",
-    "Configurations occupying that orbital shift relative to those that do not, so transitions and filling order may change.",
-    "Every configuration shifts by the same <i>δ</i> regardless of occupation.",
-    "Only the names of particle labels change."
-   ]
+    "The change cancels from every transition.",
+    "The configurations shift by different amounts and may reorder.",
+    "Every configuration gains exactly <span class=\"fl-inline\">\\delta</span>.",
+    "Only magnetic projection labels change."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-44",
    "page": 13,
-   "prompt": "<p>A weak real perturbation is introduced. Which basis is often most useful?</p>",
+   "prompt": "<p>Which basis gives the first-order energy shifts of a degenerate ring pair under a weak real perturbation <span class=\"fl-inline\">V</span>?</p>",
    "choices": [
-    "The combinations that diagonalize the perturbation within the degenerate subspace, frequently real standing waves.",
-    "A basis chosen without evaluating the perturbation must remain optimal.",
-    "Both states must be deleted to avoid ambiguity.",
-    "The perturbation cannot split a degenerate pair."
-   ]
+    "Eigenvectors of the perturbation projected onto the pair.",
+    "Any two unperturbed basis vectors, using only the diagonal entries of <span class=\"fl-inline\">V</span>.",
+    "Only the two original traveling waves, regardless of the perturbation.",
+    "Two arbitrary site-localized vectors outside the pair."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 13,
    "prompt": "<p>A reagent couples locally to a site where the frontier orbital has a node. What does the simple orbital picture predict?</p>",
    "choices": [
-    "The reaction rate is necessarily infinite.",
-    "All chemical channels are forbidden everywhere.",
-    "That coupling through this orbital is suppressed at that site relative to sites with large amplitude.",
-    "The orbital energy is automatically zero."
-   ]
+    "The coupling is maximal because the phase can change there.",
+    "Every reaction channel through that site is forbidden.",
+    "The direct local coupling through that frontier orbital vanishes in this model.",
+    "A node fixes the orbital's energy at zero."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>The exchange environment changes, altering the band curvature. What happens to the magnon?</p>",
+   "prompt": "<p>In a magnet whose exchange environment changes the small-<span class=\"fl-inline\">k</span> curvature, which property of the magnon changes directly?</p>",
    "choices": [
-    "Its effective mass and propagation change because quasiparticle properties are medium dependent.",
-    "Nothing can change because its mass is a universal vacuum constant.",
-    "The magnon becomes a named atom.",
-    "Its Bose symmetry necessarily becomes Fermi symmetry."
-   ]
+    "Its effective mass.",
+    "The number of lattice sites per unit volume.",
+    "The magnitude of the elementary charge.",
+    "Its exchange statistics."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Data are restricted to <i>kb&lt;&lt;1</i>. Which parameter can still be reliably extracted?</p>",
+   "prompt": "<p>One-magnon data resolve only the quadratic term at <span class=\"fl-inline\">|kb|\\ll1</span>. Which property can be extracted without assuming the full dispersion?</p>",
    "choices": [
-    "Every higher-neighbor exchange term uniquely and separately.",
-    "The curvature <i>Ab<sup>2</sup></i>, or equivalently the low-energy effective mass.",
-    "The exact zone-edge energy without any model assumption.",
-    "The two-magnon contact phase from one-magnon curvature alone."
-   ]
+    "Each higher-neighbor exchange strength separately.",
+    "The local curvature, equivalently the effective mass.",
+    "The exact zone-edge energy.",
+    "The phase of a two-magnon collision."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-48",
    "page": 13,
    "prompt": "<p>Residual pairing lowers configurations with paired particles. How can pairing modify the measured energy pattern around a mean-field shell gap?</p>",
    "choices": [
-    "It adds even-odd and configuration-dependent corrections while the underlying mean-field closure may remain visible.",
-    "It erases fermion statistics.",
-    "It shifts every nucleus by an identical unobservable constant.",
-    "It forces all single-particle gaps to zero."
-   ]
+    "It adds even–odd staggering to a sequence that can still show shell closures.",
+    "It lowers every system by an equal constant.",
+    "It changes which particles are fermions.",
+    "It forces the mean-field gap at every closure to disappear."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 14,
    "prompt": "<p>A model adopts exact isospin symmetry and regards proton and neutron as two internal states. What changes in counting language?</p>",
    "choices": [
-    "The total Hilbert-space dimension must halve.",
-    "Pauli antisymmetry ceases to apply.",
-    "Electric charge becomes experimentally unmeasurable in all settings.",
-    "One may describe a common spatial-spin shell with an additional two-valued isospin label, yielding the same total state count."
-   ]
+    "The total number of states falls to <span class=\"fl-inline\">2j+1</span>.",
+    "Antisymmetry applies only to the spatial factor.",
+    "The electric interaction becomes identical for proton and neutron pairs.",
+    "Each spatial-spin state gains a two-valued internal label with the same overall capacity as separate species counting."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>A measured state is a superposition of two nearby configurations. Does the observed superposition make the one-particle basis useless?</p>",
+   "prompt": "<p>What can a normalized two-configuration mixture tell us about the usefulness of a one-particle orbital basis?</p>",
    "choices": [
-    "Yes, any superposition proves the basis has zero mathematical value.",
-    "The state must be forced into whichever configuration has the shorter label.",
-    "No; the mixing coefficients and splitting can quantify the residual coupling in that basis.",
-    "Mixing means energy is not conserved."
-   ]
+    "The orbital basis must be discarded if both coefficients are nonzero.",
+    "Only the more heavily occupied configuration should be retained.",
+    "The basis can quantify residual coupling through mixing weights and the energy splitting.",
+    "Energy conservation requires each coefficient to be zero in turn."
+   ],
+   "section": "3"
   },
   {
    "id": "FRQ-01",

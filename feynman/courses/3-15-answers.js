@@ -402,101 +402,101 @@ Feynman.add('3-15', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 22,
-  "why": "<p>The species have separate occupation sets in the usual shell model. Since <i>j</i> already includes intrinsic spin, multiplying by another factor of two would double-count it. Deeper check: State when an isospin formulation changes the bookkeeping but not the total dimension.</p>",
+  "why": "<p>For <span class=\"fl-inline\">j=5/2</span> the allowed projections run in unit steps from <span class=\"fl-inline\">-5/2</span> to <span class=\"fl-inline\">+5/2</span>, giving six states. Each projection has a proton and a neutron slot,</p><span class=\"fl-display\">2(2j+1)=2(6)=12.</span><p>Using an isospin projection in place of the species name counts the same twelve complete states.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"Six total because protons and neutrons must share every state\" overreaches: the (2j+1) degeneracy rule changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Twelve: six protons plus six neutrons.\"</p>",
-   "B": "<p>Substituting the candidate \"Ten total from <i>2j</i> for each species\" into the equation or state count in the (2j+1) degeneracy rule fails its stated check. Direct evaluation gives \"Twelve: six protons plus six neutrons.\"</p>",
-   "C": "<p>For \"Twenty-four because spin must be counted again after <i>j</i>,\" the named mechanism is absent from the (2j+1) degeneracy rule or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Twelve: six protons plus six neutrons.\"</p>"
+   "A": "<p>Six is the capacity of one species at this <span class=\"fl-inline\">j</span>.</p>",
+   "B": "<p>The magnetic quantum number has <span class=\"fl-inline\">2j+1</span> possible values. Counting only <span class=\"fl-inline\">2j</span> omits one endpoint per species.</p>",
+   "C": "<p>Total <span class=\"fl-inline\">j</span> already incorporates spin. An additional spin multiplier would count each state twice.</p>"
   }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Diagonalizing a two-state matrix with nonzero coupling produces level repulsion and mixed eigenvectors. This is a standard observable footprint of omitted correlations. Deeper check: Infer the coupling magnitude from a simple two-level avoided crossing.</p>",
+  "why": "<p>In a phase convention with real <span class=\"fl-inline\">V</span>, two configurations of equal diagonal energy <span class=\"fl-inline\">E_0</span> have symmetric and antisymmetric eigenstates with energies <span class=\"fl-inline\">E_0+V</span> and <span class=\"fl-inline\">E_0-V</span>. The splitting <span class=\"fl-inline\">\\Delta E=2|V|</span> measures the coupling magnitude. An avoided gap of <span class=\"fl-inline\">6\\,\\mathrm{meV}</span> at equal diagonal energies would give <span class=\"fl-inline\">|V|=3\\,\\mathrm{meV}</span>.</p>",
   "other": {
-   "A": "<p>For \"The arbitrary naming order of the configurations,\" the named mechanism is absent from occupation-dependent residual interaction or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"An off-diagonal residual-interaction matrix element between the configurations.\"</p>",
-   "B": "<p>The assertion \"A failure of energy conservation\" invokes a prohibition that the Hamiltonian does not contain. Applying occupation-dependent residual interaction conserves the appropriate quantity and yields \"An off-diagonal residual-interaction matrix element between the configurations.\"</p>",
-   "C": "<p>The claim \"Fermions turning into distinguishable particles\" assigns the wrong exchange rule. Occupation-dependent residual interaction changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"An off-diagonal residual-interaction matrix element between the configurations.\"</p>"
+   "A": "<p>Relabeling configurations only permutes their matrix representation. It cannot create a gap.</p>",
+   "B": "<p>Adding a multiple of the identity leaves the eigenvalues equal.</p>",
+   "C": "<p>Different diagonal entries can separate the energies, but the original configurations would remain the eigenvectors.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 23,
-  "why": "<p>An orbital-specific perturbation is not proportional to the identity on configuration space. Its observable effect depends on the occupation number of that orbital. Deeper check: Distinguish a uniform site-energy shift from a single-site substitution in a ring.</p>",
+  "why": "<p>In the independent model the shift is <span class=\"fl-inline\">\\delta E=n_a\\delta</span> for occupation <span class=\"fl-inline\">n_a</span> of the changed orbital. A transition that adds one occupant to it gains <span class=\"fl-inline\">\\delta</span> in energy cost. A uniform change of every site energy at fixed particle number cancels in gaps, while a local substitution can also mix orbitals.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"Nothing, because every energy change is conventional\" overreaches: energy differences and identity shifts changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Configurations occupying that orbital shift relative to those that do not, so transitions and filling order may change.\"</p>",
-   "C": "<p>The absolute wording in \"Every configuration shifts by the same <i>δ</i> regardless of occupation\" overreaches: energy differences and identity shifts changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Configurations occupying that orbital shift relative to those that do not, so transitions and filling order may change.\"</p>",
-   "D": "<p>The mechanism \"Only the names of particle labels change\" replaces a coherent state description by a classical label or path. Under energy differences and identity shifts, amplitudes propagate and the valid conclusion is \"Configurations occupying that orbital shift relative to those that do not, so transitions and filling order may change.\"</p>"
+   "A": "<p>Cancellation requires equal occupation of the shifted orbital at both ends of the transition.</p>",
+   "C": "<p>A configuration with the orbital empty receives no direct shift from its energy.</p>",
+   "D": "<p>Changing the energy of an occupied orbital can affect measurable gaps even if all quantum labels stay fixed.</p>"
   }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Degenerate perturbation theory requires diagonalizing the added operator in the original subspace. Its eigenvectors identify the physical first-order patterns and shifts. Deeper check: Explain why basis freedom is not experimental indeterminacy.</p>",
+  "why": "<p>For degenerate ring modes let <span class=\"fl-inline\">P</span> project onto the pair. Diagonalize <span class=\"fl-inline\">PVP</span> to find the first-order shifts. A perturbation at one site favors real combinations with a node or an antinode there. If the eigenvalues split, the perturbed patterns are fixed up to phases even though the original basis was arbitrary.</p>",
   "other": {
-   "B": "<p>For \"A basis chosen without evaluating the perturbation must remain optimal,\" the named mechanism is absent from unitary freedom inside a degenerate subspace or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The combinations that diagonalize the perturbation within the degenerate subspace, frequently real standing waves.\"</p>",
-   "C": "<p>For \"Both states must be deleted to avoid ambiguity,\" the named mechanism is absent from unitary freedom inside a degenerate subspace or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The combinations that diagonalize the perturbation within the degenerate subspace, frequently real standing waves.\"</p>",
-   "D": "<p>For \"The perturbation cannot split a degenerate pair,\" the named mechanism is absent from unitary freedom inside a degenerate subspace or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The combinations that diagonalize the perturbation within the degenerate subspace, frequently real standing waves.\"</p>"
+   "B": "<p>Off-diagonal elements can be of the same order as the diagonal shifts and must be included.</p>",
+   "C": "<p>A real local defect can couple opposite traveling waves, selecting standing combinations.</p>",
+   "D": "<p>First-order degenerate perturbation theory requires vectors inside the original degenerate subspace.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 24,
-  "why": "<p>A local matrix element is proportional to the relevant orbital amplitude or density. A node weakens that particular channel, though other orbitals and interactions may still contribute. Deeper check: Name a limitation of predicting full chemical reactivity from one frontier orbital.</p>",
+  "why": "<p>A strictly local coupling <span class=\"fl-inline\">V=t|R\\rangle\\langle n|+\\mathrm{h.c.}</span> connects site <span class=\"fl-inline\">n</span> to a reagent orbital <span class=\"fl-inline\">R</span>. For an initial chain orbital <span class=\"fl-inline\">|\\psi\\rangle</span> orthogonal to <span class=\"fl-inline\">R</span> the transfer amplitude is <span class=\"fl-inline\">t\\langle n|\\psi\\rangle</span>. A node cancels that contribution. Other orbitals, geometry and correlations can still affect the reaction.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"The reaction rate is necessarily infinite\" overreaches: the operational meaning of orbital amplitude and nodes changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"That coupling through this orbital is suppressed at that site relative to sites with large amplitude.\"</p>",
-   "B": "<p>The absolute wording in \"All chemical channels are forbidden everywhere\" overreaches: the operational meaning of orbital amplitude and nodes changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"That coupling through this orbital is suppressed at that site relative to sites with large amplitude.\"</p>",
-   "D": "<p>For \"The orbital energy is automatically zero,\" the named mechanism is absent from the operational meaning of orbital amplitude and nodes or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"That coupling through this orbital is suppressed at that site relative to sites with large amplitude.\"</p>"
+   "A": "<p>The matrix element scales with the local amplitude, which vanishes even if the phase changes across the node.</p>",
+   "B": "<p>Another orbital can have nonzero weight on the same site, and a reagent can overlap several sites.</p>",
+   "D": "<p>Adding a constant to the orbital energies leaves the node position unchanged.</p>"
   }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 24,
-  "why": "<p>The dispersion is derived from the material Hamiltonian. Modifying exchange changes the collective mode while leaving the underlying spin degrees of freedom and exchange symmetry logic intact. Deeper check: Compare a magnon's effective mass in two regions of an inhomogeneous magnet.</p>",
+  "why": "<p>In two locally uniform magnetic regions the low-momentum masses satisfy</p><span class=\"fl-display\">\\frac{m_2^*}{m_1^*}=\\frac{A_1 b_1^2}{A_2 b_2^2}.</span><p>This follows from <span class=\"fl-inline\">m^*=\\hbar^2/E''(0)</span>. A different curvature changes the group velocity at given small wave number and can affect propagation across the interface.</p>",
   "other": {
-   "B": "<p>The absolute wording in \"Nothing can change because its mass is a universal vacuum constant\" overreaches: the collective and medium-dependent nature of a quasiparticle changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Its effective mass and propagation change because quasiparticle properties are medium dependent.\"</p>",
-   "C": "<p>The mechanism \"The magnon becomes a named atom\" replaces a coherent state description by a classical label or path. Under the collective and medium-dependent nature of a quasiparticle, amplitudes propagate and the valid conclusion is \"Its effective mass and propagation change because quasiparticle properties are medium dependent.\"</p>",
-   "D": "<p>The absolute wording in \"Its Bose symmetry necessarily becomes Fermi symmetry\" overreaches: the collective and medium-dependent nature of a quasiparticle changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Its effective mass and propagation change because quasiparticle properties are medium dependent.\"</p>"
+   "B": "<p>The exchange energy can change while the lattice spacing and site density remain fixed.</p>",
+   "C": "<p>The elementary charge is independent of the collective mode's dispersion.</p>",
+   "D": "<p>Altering the energetic cost of a spin wave does not impose a new exchange symmetry.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Low-<i>k</i> data determine only the local Taylor coefficients. Many microscopic dispersions can share the same curvature but differ far from the origin. Deeper check: Design a momentum range that could falsify nearest-neighbor exchange.</p>",
+  "why": "<p>For hopping to neighbors one and two spacings away, the excitation energy can contain the two contributions</p><span class=\"fl-display\">2A_1(1-\\cos q)+2A_2(1-\\cos 2q),</span><p>where <span class=\"fl-inline\">q=kb</span>. Near zero only the coefficient <span class=\"fl-inline\">A_1+4A_2</span> of <span class=\"fl-inline\">q^2</span> is fixed by curvature. At <span class=\"fl-inline\">q=\\pi</span> the second term vanishes. Data near that edge can test a nearest-neighbor fit made at small <span class=\"fl-inline\">q</span>.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"Every higher-neighbor exchange term uniquely and separately\" overreaches: the distinction between cosine dispersion and its quadratic limit changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"The curvature <i>Ab<sup>2</sup></i>, or equivalently the low-energy effective mass.\"</p>",
-   "C": "<p>For \"The exact zone-edge energy without any model assumption,\" the named mechanism is absent from the distinction between cosine dispersion and its quadratic limit or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The curvature <i>Ab<sup>2</sup></i>, or equivalently the low-energy effective mass.\"</p>",
-   "D": "<p>For \"The two-magnon contact phase from one-magnon curvature alone,\" the named mechanism is absent from the distinction between cosine dispersion and its quadratic limit or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The curvature <i>Ab<sup>2</sup></i>, or equivalently the low-energy effective mass.\"</p>"
+   "A": "<p>Several microscopic couplings can give the same coefficient of <span class=\"fl-inline\">k^2</span>.</p>",
+   "C": "<p>Higher powers of <span class=\"fl-inline\">k</span> can alter the zone edge while leaving the leading curvature unchanged.</p>",
+   "D": "<p>The collision phase needs a two-excitation interaction or boundary condition that the one-magnon measurement does not determine.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Pairing is an occupation-dependent residual term. It can strengthen or weaken local separation-energy signatures without invalidating the use of shell labels as a reference. Deeper check: Separate a mean-field gap signature from an even-odd pairing signature in hypothetical data.</p>",
+  "why": "<p>Let pairing lower an even system's energy by <span class=\"fl-inline\">\\Delta_p</span> compared with a smooth reference and leave its odd neighbor unchanged. Then <span class=\"fl-inline\">E(N)-E(N-1)</span> acquires alternating corrections <span class=\"fl-inline\">-\\Delta_p,+\\Delta_p</span>. A shell closure can still produce a separate larger jump at one particular filling.</p>",
   "other": {
-   "B": "<p>The claim \"It erases fermion statistics\" assigns the wrong exchange rule. The comparative prediction of a shell gap changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"It adds even-odd and configuration-dependent corrections while the underlying mean-field closure may remain visible.\"</p>",
-   "C": "<p>The absolute wording in \"It shifts every nucleus by an identical unobservable constant\" overreaches: the comparative prediction of a shell gap changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"It adds even-odd and configuration-dependent corrections while the underlying mean-field closure may remain visible.\"</p>",
-   "D": "<p>The absolute wording in \"It forces all single-particle gaps to zero\" overreaches: the comparative prediction of a shell gap changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"It adds even-odd and configuration-dependent corrections while the underlying mean-field closure may remain visible.\"</p>"
+   "B": "<p>The correction depends on how many particles can form pairs, so it varies with occupation.</p>",
+   "C": "<p>Correlations change the energies of antisymmetric many-fermion states while preserving the particle statistics.</p>",
+   "D": "<p>Pairing may blur a gap signature, but a large shell spacing can still be resolved.</p>"
   }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Repackaging species as an internal quantum number changes notation, not the requirement that complete one-nucleon states be distinct and antisymmetrized. Deeper check: Explain where Coulomb forces break exact isospin symmetry.</p>",
+  "why": "<p>Label each of <span class=\"fl-inline\">2j+1</span> angular states by either isospin projection. The full capacity becomes <span class=\"fl-inline\">2(2j+1)</span> while antisymmetry still applies to the complete labels. Electric repulsion singles out proton pairs, so adding the Coulomb interaction breaks exact isospin symmetry in the physical spectrum.</p>",
   "other": {
-   "A": "<p>For \"The total Hilbert-space dimension must halve,\" the named mechanism is absent from species-resolved shell occupation or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"One may describe a common spatial-spin shell with an additional two-valued isospin label, yielding the same total state count.\"</p>",
-   "B": "<p>The claim \"Pauli antisymmetry ceases to apply\" assigns the wrong exchange rule. Species-resolved shell occupation changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"One may describe a common spatial-spin shell with an additional two-valued isospin label, yielding the same total state count.\"</p>",
-   "C": "<p>The absolute wording in \"Electric charge becomes experimentally unmeasurable in all settings\" overreaches: species-resolved shell occupation changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"One may describe a common spatial-spin shell with an additional two-valued isospin label, yielding the same total state count.\"</p>"
+   "A": "<p>Counting <span class=\"fl-inline\">2j+1</span> alone omits the two distinct isospin projections.</p>",
+   "B": "<p>Exchange acts on spatial, spin and isospin labels together.</p>",
+   "C": "<p>Isospin is a symmetry assumption for the modeled interactions. Coulomb forces distinguish the charges.</p>"
   }
  },
  "MCQ-50": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Basis states need not be exact eigenstates to organize a calculation. A small matrix in the relevant configuration space often captures the correction transparently. Deeper check: State a criterion for when configuration expansion becomes impractically large.</p>",
+  "why": "<p>Two configurations can form an accurate basis for a mixed state <span class=\"fl-inline\">|\\psi\\rangle=c_1|1\\rangle+c_2|2\\rangle</span>. In an isolated two-state model the measured energy separation <span class=\"fl-inline\">\\Delta E</span> gives <span class=\"fl-inline\">|V|=\\Delta E\\,|c_1 c_2|</span> for normalized components. If many other configurations carry appreciable weight, enlarge the basis and check convergence of the predicted gaps.</p>",
   "other": {
-   "A": "<p>For \"Yes, any superposition proves the basis has zero mathematical value,\" the named mechanism is absent from the approximation as a tested reference representation or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"No; the mixing coefficients and splitting can quantify the residual coupling in that basis.\"</p>",
-   "B": "<p>The mechanism \"The state must be forced into whichever configuration has the shorter label\" replaces a coherent state description by a classical label or path. Under the approximation as a tested reference representation, amplitudes propagate and the valid conclusion is \"No; the mixing coefficients and splitting can quantify the residual coupling in that basis.\"</p>",
-   "D": "<p>For \"Mixing means energy is not conserved,\" the named mechanism is absent from the approximation as a tested reference representation or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"No; the mixing coefficients and splitting can quantify the residual coupling in that basis.\"</p>"
+   "A": "<p>A basis is useful precisely because its vectors can be combined to describe states with correlations.</p>",
+   "B": "<p>Near an avoided crossing even the smaller component can matter strongly for transition amplitudes.</p>",
+   "D": "<p>A stationary eigenstate can be a superposition of configurations of the approximate Hamiltonian with one definite total energy.</p>"
   }
  },
  "FRQ-01": {
