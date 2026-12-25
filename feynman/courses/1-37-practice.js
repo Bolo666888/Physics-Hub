@@ -572,7 +572,7 @@ Feynman.add('1-37', 'practice', {
    "id": "FRQ-04",
    "page": 14,
    "title": "Electron wavelength and fringes",
-   "prompt": "<p>Electrons accelerated nonrelativistically through <i>150 V</i> encounter slits separated by <i>1.00 μ m</i>, with a screen <i>1.00 m</i> away.</p><p><b>(a) (3 points)</b> Derive <i>p=√(2m<sub>e</sub> eV)</i> and <i>λ=h/p</i>.</p><p><b>(b) (3 points)</b> Calculate the wavelength.</p><p><b>(c) (3 points)</b> Calculate paraxial fringe spacing.</p><p><b>(d) (3 points)</b> State coherence, detector, and approximation requirements.</p>"
+   "prompt": "<p>Electrons accelerated from rest through <span class=\"fl-inline\">150\\,\\mathrm V</span> in the nonrelativistic regime encounter slits separated by <span class=\"fl-inline\">1.00\\,\\mu\\mathrm m</span>, with a screen <i>1.00 m</i> away.</p><p><b>(a) (3 points)</b> Derive <i>p=√(2m<sub>e</sub> eV)</i> and <i>λ=h/p</i>.</p><p><b>(b) (3 points)</b> Calculate the wavelength.</p><p><b>(c) (3 points)</b> Calculate paraxial fringe spacing.</p><p><b>(d) (3 points)</b> State coherence, detector, and approximation requirements.</p>"
   },
   {
    "id": "FRQ-05",
@@ -608,7 +608,7 @@ Feynman.add('1-37', 'practice', {
    "id": "FRQ-10",
    "page": 16,
    "title": "Dimming the path light",
-   "prompt": "<p>At fixed wavelength, <i>70%</i> of electrons scatter a resolving photon and <i>30%</i> remain untagged.</p><p><b>(a) (3 points)</b> Explain what dimming changes and what it does not.</p><p><b>(b) (3 points)</b> Write the unconditioned mixture (P(x)).</p><p><b>(c) (3 points)</b> Estimate maximum visibility if components have comparable mean levels.</p><p><b>(d) (3 points)</b> Explain what is seen after postselecting tagged and untagged subsets.</p>"
+   "prompt": "<p>At fixed wavelength, <i>70%</i> of electrons scatter a resolving photon and <i>30%</i> remain untagged.</p><p><b>(a) (3 points)</b> Explain what dimming changes and what it does not.</p><p><b>(b) (3 points)</b> Write the unconditioned mixture <span class=\"fl-inline\">P(x)</span>.</p><p><b>(c) (3 points)</b> Estimate maximum visibility if components have comparable mean levels.</p><p><b>(d) (3 points)</b> Explain what is seen after postselecting tagged and untagged subsets.</p>"
   },
   {
    "id": "FRQ-11",

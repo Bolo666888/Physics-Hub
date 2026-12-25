@@ -630,7 +630,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>To measure a bin probability near <i>0.10</i> with relative counting uncertainty about <i>2%</i>, the bin needs roughly <i>N<sub>i</sub>≈1/(0.02)<sup>2</sup>=2500</i> counts. If only one tenth of accepted events enter that bin, total accepted exposure should be about (25{,}000), before adding margin for background and model fitting.</p>",
+    "body": "<p>To measure a bin probability near <i>0.10</i> with relative counting uncertainty about <i>2%</i>, the bin needs roughly <i>N<sub>i</sub>≈1/(0.02)<sup>2</sup>=2500</i> counts. If only one tenth of accepted events enter that bin, total accepted exposure should be about 25,000, before adding margin for background and model fitting.</p>",
     "heading": "Worked Example 34 - Exposure planning",
     "kind": "example"
    },
