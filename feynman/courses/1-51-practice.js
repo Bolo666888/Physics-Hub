@@ -670,5 +670,6 @@ Feynman.add('1-51', 'practice', {
    "title": "Synthesis and model audit",
    "prompt": "<p>A student claims: \"Every wave moves material at its wave speed; all shocks conserve entropy; solids and fluids each have one sound speed; and longer water waves always travel slower.\"</p><p><b>(a) (3 points)</b> Correct the statement about pattern and material motion using one chapter example.</p><p><b>(b) (3 points)</b> Correct the shock statement using conservation and irreversibility.</p><p><b>(c) (3 points)</b> Correct the sound-speed statement using moduli and polarization.</p><p><b>(d) (3 points)</b> Correct the water-wave statement by comparing deep- and shallow-water limits, and give a compact regime-selection checklist.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span> and <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span> unless stated otherwise. The Mach angle is the cone’s half-angle measured from the line of motion.</p>"
 });

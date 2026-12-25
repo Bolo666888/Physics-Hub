@@ -670,5 +670,6 @@ Feynman.add('1-47', 'practice', {
    "title": "Comprehensive wave-model synthesis",
    "prompt": "<p><b>(a) (3 points)</b> Build a five-link explanation from molecular collisions to a propagating acoustic pressure signal.</p><p><b>(b) (3 points)</b> Derive the governing equation and its general one-dimensional solution in a uniform lossless medium.</p><p><b>(c) (3 points)</b> Connect a gas's thermodynamic state to speed and connect pressure measurement to particle velocity, density, intensity, and decibels.</p><p><b>(d) (3 points)</b> Give a structured validity audit for applying the model to a new acoustic problem.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use absolute temperature in kelvin.</p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p>"
 });

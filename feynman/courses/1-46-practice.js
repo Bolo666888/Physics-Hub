@@ -670,5 +670,6 @@ Feynman.add('1-46', 'practice', {
    "title": "Chapter synthesis",
    "prompt": "<p><b>(a) (3 points)</b> Explain the failure of the one-temperature ratchet in microscopic terms.</p><p><b>(b) (3 points)</b> Explain how two temperatures yield Carnot's reversible bound.</p><p><b>(c) (3 points)</b> Reconcile time-reversible mechanics with entropy increase.</p><p><b>(d) (3 points)</b> Give a five-ledger audit for any claimed molecular motor or demon.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use absolute temperature in kelvin.</p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p>"
 });
