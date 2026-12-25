@@ -483,35 +483,38 @@ Feynman.add('3-21', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Which event can destroy or relax a persistent-current sector?</p>",
+   "prompt": "<p>What can relax a superconducting ring from one persistent-current winding sector to another?</p>",
    "choices": [
-    "A gauge transformation that relabels the phase without changing any observable.",
-    "A phase slip or excitation that crosses the energy barrier between winding states.",
-    "A global multiplication of the order parameter by a constant unit phase.",
-    "An ideal measurement of current that returns its already prepared eigenvalue with certainty."
-   ]
+    "A smooth single-valued gauge change.",
+    "A phase slip or a vortex crossing the superconducting path.",
+    "A common constant phase added everywhere.",
+    "An ideal repeat measurement that leaves the prepared current state unchanged."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A material is cooled below its transition while a weak field is present. Which observation identifies Meissner behavior?</p>",
+   "prompt": "<p>A thick simply connected material is cooled through its transition in a weak magnetic field, with no trapped vortices. Which observation identifies Meissner behavior?</p>",
    "choices": [
     "The original bulk flux remains unchanged merely because resistance reaches zero.",
     "The field grows exponentially into the interior while surface current vanishes.",
     "The bulk field decays, leaving only a penetration layer.",
     "The magnetic field changes sign at every atomic layer with unchanged magnitude."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>How does increasing superfluid density affect <i>λ<sub>L</sub>=√(m/(μ<sub>0</sub>ρ<sub>s</sub>q<sup>2</sup>))</i>?</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">\\lambda_L=\\sqrt{m/(\\mu_0\\rho_s q^2)}</span>, how does increasing <span class=\"fl-inline\">\\rho_s</span> at fixed <span class=\"fl-inline\">m,q</span> affect the magnetic penetration depth?</p>",
    "choices": [
-    "It decreases the penetration depth.",
-    "It increases the depth linearly because more carriers transport magnetic field inward.",
-    "It leaves the depth unchanged because only pair charge appears in magnetic screening.",
-    "It makes the depth imaginary, converting exponential decay into oscillation."
-   ]
+    "It decreases.",
+    "It grows in direct proportion.",
+    "It stays fixed.",
+    "It becomes imaginary."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
@@ -522,18 +525,20 @@ Feynman.add('3-21', 'practice', {
     "A smooth gauge transformation changes the physical integer without modifying density.",
     "Continuous phase evolution with nonzero density changes n by an arbitrarily small amount.",
     "Multiplying the whole ring state by one global phase adds a unit of winding."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>How does the interference pattern change when enclosed flux increases by one <i>Φ<sub>0</sub></i>?</p>",
+   "prompt": "<p>For coherent electron-pair paths whose relative phase is controlled by flux, what happens when the flux increases by <span class=\"fl-inline\">\\Phi_0=h/(2e)</span> with all other conditions fixed?</p>",
    "choices": [
     "It reverses permanently because one flux quantum adds a phase of only <i>π</i>.",
     "It disappears because any nonzero quantized flux destroys pair coherence.",
     "It repeats with the same relative phase modulo <i>2π</i>.",
     "It doubles its frequency without returning to the previous junction amplitudes."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
@@ -544,7 +549,8 @@ Feynman.add('3-21', 'practice', {
     "Magnetic flux changes the pair charge from <i>2e</i> to a topology-dependent value.",
     "Every contractible loop automatically crosses a region of zero superconducting density.",
     "The hole makes the path noncontractible within the coherent material."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
@@ -555,7 +561,8 @@ Feynman.add('3-21', 'practice', {
     "Only the time change at one fixed laboratory point, with spatial transport excluded.",
     "A gauge transformation of the order-parameter phase rather than material motion.",
     "The probability of measuring velocity twice in immediate succession."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
@@ -566,7 +573,8 @@ Feynman.add('3-21', 'practice', {
     "Only when magnetic field equals the critical field exactly.",
     "Whenever charge q is negative, because the two signs cancel.",
     "For spatially uniform nonzero density."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
@@ -577,7 +585,8 @@ Feynman.add('3-21', 'practice', {
     "An oscillating supercurrent with frequency <i>2e|V|/h</i>.",
     "Zero current at every instant because dc voltage destroys phase immediately.",
     "A linearly growing current without bound because phase itself grows linearly."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-50",
@@ -588,7 +597,8 @@ Feynman.add('3-21', 'practice', {
     "A flux-dependent change in electron charge that alternates between e and 2e.",
     "Mechanical motion of the entire loop through space, even when enclosed flux is fixed.",
     "Coherent addition of the two tunneling amplitudes with a flux-set relative phase."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "FRQ-01",

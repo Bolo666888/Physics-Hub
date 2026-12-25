@@ -332,7 +332,7 @@ Feynman.add('3-21', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 13,
-  "why": "<p>For <span class=\"fl-inline\">j_x&gt;0</span> and electron charge <span class=\"fl-inline\">q=-e</span> with <span class=\"fl-inline\">e&gt;0</span>, the conventional current is <span class=\"fl-inline\">J_x=-e j_x&lt;0</span>. Two electrons moving together have charge <span class=\"fl-inline\">-2e</span> and give the same reversal relative to their pair flow.</p><p>With a positive hole variable, <span class=\"fl-inline\">J_x=+e j_{{\\rm hole},x}</span>. A hole moving left describes the same conventional current as a missing negative carrier moving right in the corresponding electron bookkeeping.</p>",
+  "why": "<p>For <span class=\"fl-inline\">j_x&gt;0</span> and electron charge <span class=\"fl-inline\">q=-e</span> with <span class=\"fl-inline\">e&gt;0</span>, the conventional current is <span class=\"fl-inline\">J_x=-e j_x&lt;0</span>. Two electrons moving together have charge <span class=\"fl-inline\">-2e</span> and give the same reversal relative to their pair flow.</p><p>In a nearly full band, an electron moving right into a vacancy leaves that vacancy to its left. Treating the left-moving vacancy as a hole of charge <span class=\"fl-inline\">+e</span> gives the same leftward conventional current.</p>",
   "other": {
    "B": "<p>This is the direction for a positive carrier moving with the stated probability flow.</p>",
    "C": "<p>A negative scalar reverses the flow direction, and multiplication by a nonzero charge preserves a nonzero magnitude.</p>",
@@ -402,101 +402,101 @@ Feynman.add('3-21', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Changing winding requires loss of phase rigidity locally, such as an order-parameter zero or vortex crossing. Deeper check: Discuss how temperature and sample geometry affect the phase-slip rate.</p>",
+  "why": "<p>As long as the order parameter stays nonzero all around the ring, its winding cannot change continuously. A phase slip locally suppresses the amplitude and permits a change of winding. A vortex crossing can have the same effect.</p><p>For thermal activation the probability rate contains <span class=\"fl-inline\">e^{-\\Delta F/(k_BT)}</span>. Raising the temperature or reducing the barrier at a narrow section increases the likelihood of relaxation.</p>",
   "other": {
-   "A": "<p>Gauge relabeling cannot change physical winding or current.</p>",
-   "C": "<p>Global phase leaves all phase gradients unchanged.</p>",
-   "D": "<p>A nondisturbing ideal result does not supply the required transition mechanism.</p>"
+   "A": "<p>A consistent gauge transformation preserves the physical current and fluxoid.</p>",
+   "C": "<p>A constant phase cancels between the two ends of any segment, leaving every winding unchanged.</p>",
+   "D": "<p>An unchanged current state has undergone no event that could carry it into another winding sector.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Screening currents oppose the applied field so the equilibrium interior approaches zero over the London depth. Deeper check: Explain why this thermodynamic history test separates superconductivity from ideal conductivity.</p>",
+  "why": "<p>In a simply connected sample cooled in a weak field, Meissner screening reduces the field in the bulk as the superconducting state forms. Near a flat surface it falls approximately as <span class=\"fl-inline\">B(0)e^{-x/\\lambda_L}</span>.</p><p>Ideal zero resistance alone can preserve flux present at the onset. Observing expulsion even after field cooling therefore tests the equilibrium response.</p>",
   "other": {
-   "A": "<p>Unchanged flux would demonstrate ideal flux freezing rather than expulsion.</p>",
-   "B": "<p>The bounded London solution decays inward and requires surface current.</p>",
-   "D": "<p>Simple London screening is smooth on its macroscopic length scale.</p>"
+   "A": "<p>Retaining the original bulk field is compatible with ideal flux freezing and misses the screening response.</p>",
+   "B": "<p>A growing field violates the bounded half-space solution and screening currents are needed to support the field gradient.</p>",
+   "D": "<p>The London solution decays over a penetration depth. It has no alternating sign from layer to layer.</p>"
   }
  },
  "MCQ-43": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The length scales as <i>1/√(ρ<sub>s</sub>)</i>, so greater current response screens field over a shorter distance. Deeper check: Compare penetration depth just below the transition with its low-temperature value.</p>",
+  "why": "<p>At fixed effective mass and charge, <span class=\"fl-inline\">\\lambda_L\\propto\\rho_s^{-1/2}</span>. Increasing <span class=\"fl-inline\">\\rho_s</span> by a factor of four shortens the decay length by a factor of two. At one old penetration depth the field then falls to <span class=\"fl-inline\">e^{-2}</span> of its surface value.</p><p>Just below the transition the superfluid density is typically lower and the penetration length larger than at low temperature.</p>",
   "other": {
-   "B": "<p>More superfluid carriers strengthen screening rather than carry field deeper.</p>",
-   "C": "<p>Density appears explicitly in the denominator.</p>",
-   "D": "<p>All quantities inside the square root are positive in this model.</p>"
+   "B": "<p>The density occurs in the denominator under a square root.</p>",
+   "C": "<p>The screening current at fixed mechanical velocity is proportional to the carrier density.</p>",
+   "D": "<p>All quantities inside the square root are positive, including the charge squared for negative carriers.</p>"
   }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Different integers are topological sectors while phase remains defined and nonzero; transition requires a singular point or broken coherent path. Deeper check: Relate phase slips to voltage pulses through the phase-evolution relation.</p>",
+  "why": "<p>In a fixed smooth gauge the map from the ring to the phase circle has integer winding while the order parameter is nonzero. A zero on the path makes the phase undefined and lets the winding change.</p><p>Across a weak link with <span class=\"fl-inline\">\\hbar\\dot\\delta=qV</span>, a signed <span class=\"fl-inline\">2\\pi</span> phase slip gives</p><span class=\"fl-display\">\\int V\\,dt=\\frac{\\hbar}{q}\\Delta\\delta.</span><p>The voltage pulse has area of magnitude <span class=\"fl-inline\">h/(2e)</span> for one pair slip. Reversing the slip reverses the pulse sign in a fixed convention.</p>",
   "other": {
-   "B": "<p>Gauge transformations preserve gauge-invariant winding and fluxoid.</p>",
-   "C": "<p>An integer cannot vary continuously within one nonsingular sector.</p>",
-   "D": "<p>A global phase has zero gradient and adds no winding.</p>"
+   "B": "<p>A smooth single-valued gauge function contributes a gradient whose integral around the loop is zero.</p>",
+   "C": "<p>A continuously changing integer must remain constant as long as the phase is defined on the loop.</p>",
+   "D": "<p>The added global phase has zero gradient, so it contributes no circulation.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Pair charge gives a closed-loop phase change <i>2πΦ/Φ<sub>0</sub></i>; adding one quantum adds <i>2π</i>. Deeper check: Explain how the measured period supports charge-<i>2e</i> pairing.</p>",
+  "why": "<p>The phase difference between the two paths changes by <span class=\"fl-inline\">q\\Delta\\Phi/\\hbar</span> for a chosen orientation. With <span class=\"fl-inline\">|q|=2e</span> and <span class=\"fl-inline\">\\Delta\\Phi=h/(2e)</span> this is <span class=\"fl-inline\">\\pm2\\pi</span>. The relative phase factor and hence the interference pattern repeat.</p><p>A period <span class=\"fl-inline\">h/(2e)</span> corresponds to twice the charge magnitude inferred from a period <span class=\"fl-inline\">h/e</span> under the same simple winding assumptions.</p>",
   "other": {
-   "A": "<p>Half a quantum adds <i>π</i>; a full quantum restores the phase.</p>",
-   "B": "<p>Flux periodicity is a signature of coherence rather than its destruction.</p>",
-   "D": "<p>Coherent amplitudes return to the same phase relation after one period.</p>"
+   "A": "<p>A phase of magnitude <span class=\"fl-inline\">\\pi</span> occurs for a half-quantum increase.</p>",
+   "B": "<p>A controlled phase shift changes interference without requiring loss of coherence.</p>",
+   "D": "<p>The coefficient of flux in the phase is fixed by the pair charge. A shift by one period leaves that coefficient unchanged.</p>"
   }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 17,
-  "why": "<p>A noncontractible loop cannot shrink to a point without leaving the superconducting region, so integer winding may be topologically protected. Deeper check: Draw contours in a ring and identify which support persistent fluxoid sectors.</p>",
+  "why": "<p>Draw one small circle entirely within the wall of a ring and a second contour that goes around its bore. In a vortex-free wall the first can shrink continuously to a point, where its winding is zero. The second would have to leave the coherent material, so it can retain nonzero winding.</p><p>These paths distinguish trivial circulation of the phase from a persistent fluxoid sector.</p>",
   "other": {
-   "A": "<p>Phase remains single valued modulo <i>2π</i> on the material.</p>",
-   "B": "<p>Topology does not alter fundamental charge.</p>",
-   "C": "<p>A regular vortex-free contractible loop lies entirely in nonzero density and has zero winding.</p>"
+   "A": "<p>The complex order parameter can be single-valued all around a hole while its phase advances through complete turns.</p>",
+   "B": "<p>The carrier charge is unchanged by the topology of the sample.</p>",
+   "C": "<p>A contractible contour can shrink through a region of strictly positive density precisely when no vortex obstructs the contraction.</p>"
   }
  },
  "MCQ-47": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The spatial advection term accounts for the element entering regions with different velocity or fields. Deeper check: Use the derivative to expand the acceleration of a one-dimensional velocity field.</p>",
+  "why": "<p>For a moving element at <span class=\"fl-inline\">x(t)</span> with <span class=\"fl-inline\">\\dot x=v(x,t)</span>, the chain rule differentiates both the explicit time and the position argument of the velocity.</p><span class=\"fl-display\">\\frac{dv(x(t),t)}{dt}=\\partial_t v+v\\,\\partial_x v.</span><p>For steady flow <span class=\"fl-inline\">v=bx</span> this equals <span class=\"fl-inline\">b^2x</span>. The element accelerates even though a probe at a fixed location sees a constant velocity.</p>",
   "other": {
-   "B": "<p>A fixed-point derivative would contain only <i>∂<sub>t</sub></i>.</p>",
-   "C": "<p>Gauge transformation is distinct from hydrodynamic advection.</p>",
-   "D": "<p>The expression is a differential operation, not a sequential measurement probability.</p>"
+   "B": "<p>The fixed-point derivative is just <span class=\"fl-inline\">\\partial_t</span>. The additional spatial derivative follows transport.</p>",
+   "C": "<p>A gauge transformation changes the phase convention. The material derivative follows a physical velocity field.</p>",
+   "D": "<p>The operator differentiates a field along a flow and carries units of inverse time.</p>"
   }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Constant <i>√(ρ)</i> has zero Laplacian, so Q is zero independent of phase or charge. Deeper check: Estimate the magnitude of Q for density varying on length L.</p>",
+  "why": "<p>For a constant positive density, <span class=\"fl-inline\">\\sqrt\\rho</span> is constant and its Laplacian vanishes. The curvature energy <span class=\"fl-inline\">Q=-\\hbar^2\\nabla^2\\sqrt\\rho/(2m\\sqrt\\rho)</span> is therefore zero. The positive-density condition keeps the denominator defined.</p><p>If the amplitude changes by a substantial fraction over a length <span class=\"fl-inline\">L</span>, the scale can instead be <span class=\"fl-inline\">\\hbar^2/(2mL^2)</span>.</p>",
   "other": {
-   "A": "<p>Phase winding affects velocity, not the density-curvature numerator directly.</p>",
-   "B": "<p>No critical-field condition appears in Q.</p>",
-   "C": "<p>Q contains no q and does not vanish by charge sign.</p>"
+   "A": "<p>Winding constrains phase circulation. The density can still vary near a vortex or a constriction.</p>",
+   "B": "<p>The expression depends on local amplitude curvature. It requires no special value of applied field.</p>",
+   "C": "<p>There is no factor of signed charge in the curvature energy.</p>"
   }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Voltage makes phase advance linearly, and the sine of that phase oscillates; its ideal unrectified time average is zero. Deeper check: Distinguish the zero-voltage dc effect from the constant-voltage ac effect.</p>",
+  "why": "<p>For constant voltage, the signed phase equation integrates to <span class=\"fl-inline\">\\delta(t)=\\delta_0+qVt/\\hbar</span>. Substitution gives</p><span class=\"fl-display\">J(t)=J_c\\sin(\\delta_0+qVt/\\hbar),</span><span class=\"fl-display\">f=\\frac{|qV|}{2\\pi\\hbar}=\\frac{2e|V|}{h}.</span><p>The ideal supercurrent averages to zero over a full cycle. At zero voltage the phase can be constant, supporting a dc supercurrent set by the initial phase.</p>",
   "other": {
-   "A": "<p>Current depends on sine of phase, not directly and constantly on voltage.</p>",
-   "C": "<p>Coherence can persist under a voltage while producing the ac effect.</p>",
-   "D": "<p>A bounded sine prevents unbounded growth.</p>"
+   "A": "<p>The voltage controls the phase rate. Multiplying a critical current by voltage would give power units.</p>",
+   "C": "<p>The voltage drives coherent phase evolution, allowing alternating positive and negative currents.</p>",
+   "D": "<p>Although the phase changes linearly, its sine stays between minus and plus one.</p>"
   }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The closed-loop phase is <i>2πΦ/Φ<sub>0</sub></i>; interference between junction paths changes the maximum net current periodically. Deeper check: Derive the symmetric two-junction envelope <i>2J<sub>c</sub>|cos(πΦ/Φ<sub>0</sub>)|</i>.</p>",
+  "why": "<p>For equal sinusoidal junctions with negligible loop self-inductance, let the phase difference between arms be <span class=\"fl-inline\">2\\gamma=2\\pi\\Phi/\\Phi_0</span> up to orientation. Their currents share the same mean phase <span class=\"fl-inline\">\\delta</span>.</p><span class=\"fl-display\">J=J_c[\\sin(\\delta+\\gamma)+\\sin(\\delta-\\gamma)]</span><span class=\"fl-display\">=2J_c\\sin\\delta\\cos\\gamma.</span><p>The critical magnitude is <span class=\"fl-inline\">2J_c|\\cos(\\pi\\Phi/\\Phi_0)|</span>. It is maximal at integer flux quanta and vanishes at half-integers in this symmetric idealization.</p>",
   "other": {
-   "A": "<p>Probability addition would remove the SQUID interference modulation.</p>",
-   "B": "<p>Fundamental pair charge remains fixed.</p>",
-   "C": "<p>Spatial translation of the apparatus is irrelevant to stationary enclosed flux in this model.</p>"
+   "A": "<p>Incoherent addition removes the phase information responsible for the modulation.</p>",
+   "B": "<p>Pair charge sets the flux period. Its value is constant throughout the sweep.</p>",
+   "C": "<p>A stationary loop in a variable applied field can exhibit the modulation. The flux through the loop is the control parameter.</p>"
   }
  },
  "FRQ-01": {
