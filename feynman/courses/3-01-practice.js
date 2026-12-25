@@ -716,25 +716,29 @@ Feynman.add('3-01', 'practice', {
    "id": "FRQ-17",
    "page": 23,
    "title": "Three coherent alternatives",
-   "prompt": "<p>Three paths contribute equal magnitude <i>a</i> with phases <i>0</i>, <i>2π/3</i>, and <i>4π/3</i>.</p><p><b>(a) (3 points)</b> Place the three equal amplitudes on a phasor diagram at the stated phases and identify the complete event to which they contribute.</p><p><b>(b) (3 points)</b> Evaluate the complex amplitude sum using the cube roots of unity and calculate the event probability.</p><p><b>(c) (3 points)</b> Explain why zero probability does not mean that every one-path amplitude vanished.</p><p><b>(d) (3 points)</b> Mark one path with an orthogonal record, recalculate the coherent pair and separate marked probability, then generalize the cancellation to <i>N</i> equally spaced phases.</p>"
+   "prompt": "<p>Three paths contribute equal magnitude <i>a</i> with phases <i>0</i>, <i>2π/3</i>, and <i>4π/3</i>.</p><p><b>(a) (3 points)</b> Place the three equal amplitudes on a phasor diagram at the stated phases and identify the complete event to which they contribute.</p><p><b>(b) (3 points)</b> Evaluate the complex amplitude sum using the cube roots of unity and calculate the event probability.</p><p><b>(c) (3 points)</b> Explain why zero probability does not mean that every one-path amplitude vanished.</p><p><b>(d) (3 points)</b> Mark one path with an orthogonal record, recalculate the coherent pair and separate marked probability, then generalize the cancellation to <i>N</i> equally spaced phases.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
    "page": 23,
    "title": "Probability statistics",
-   "prompt": "<p>A bin has predicted probability <i>p=0.25</i> for each of <i>N=1600</i> independent electrons.</p><p><b>(a) (3 points)</b> Identify the binomial random variable for <i>N</i> independent trials with event probability <i>p</i>, and state its mean and variance.</p><p><b>(b) (3 points)</b> Calculate the expected count, count standard deviation, and fraction standard error for the numbers in the scenario.</p><p><b>(c) (3 points)</b> Decide whether a measured count of 440 is surprising on the sampling scale and explain why such fluctuation does not modify the Born probability.</p><p><b>(d) (3 points)</b> Quadruple the number of electrons and predict the new count and fraction uncertainties. Outline a multi-bin goodness-of-fit test.</p>"
+   "prompt": "<p>A bin has predicted probability <i>p=0.25</i> for each of <i>N=1600</i> independent electrons.</p><p><b>(a) (3 points)</b> Identify the binomial random variable for <i>N</i> independent trials with event probability <i>p</i>, and state its mean and variance.</p><p><b>(b) (3 points)</b> Calculate the expected count, count standard deviation, and fraction standard error for the numbers in the scenario.</p><p><b>(c) (3 points)</b> Decide whether a measured count of 440 is surprising on the sampling scale and explain why such fluctuation does not modify the Born probability.</p><p><b>(d) (3 points)</b> Quadruple the number of electrons and predict the new count and fraction uncertainties. Outline a multi-bin goodness-of-fit test.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 24,
    "title": "Context and event definition",
-   "prompt": "<p>The same path state is measured in the path basis and, on another ensemble, in the <i>|±</i>⟩ recombination basis.</p><p><b>(a) (3 points)</b> Explain why path-basis detection and recombination-basis detection are different probability questions rather than simultaneous readings of one answer list.</p><p><b>(b) (3 points)</b> Calculate both path probabilities and both recombination probabilities for the stated state.</p><p><b>(c) (3 points)</b> Evaluate the two bases at <i>δ=0</i> and <i>δ=π/2</i>, checking normalization in each experiment.</p><p><b>(d) (3 points)</b> Insert a path-recording interaction before recombination. Derive the balanced unsorted outputs and describe how weak marking interpolates between the cases.</p>"
+   "prompt": "<p>Prepare <span class=\"fl-inline\">(|1\\rangle+e^{i\\delta}|2\\rangle)/\\sqrt2</span> on each trial. Use one ensemble to measure the path basis and another to measure the recombination basis <span class=\"fl-inline\">|\\pm\\rangle=(|1\\rangle\\pm|2\\rangle)/\\sqrt2</span>.</p><p><b>(a) (3 points)</b> Explain why path-basis detection and recombination-basis detection are different probability questions rather than simultaneous readings of one answer list.</p><p><b>(b) (3 points)</b> Calculate both path probabilities and both recombination probabilities for the stated state.</p><p><b>(c) (3 points)</b> Evaluate the two bases at <i>δ=0</i> and <i>δ=π/2</i>, checking normalization in each experiment.</p><p><b>(d) (3 points)</b> Insert a path-recording interaction before recombination. Derive the balanced unsorted outputs and describe how weak marking interpolates between the cases.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-20",
    "page": 24,
    "title": "Uncertainty means and spreads",
-   "prompt": "<p>Two packets share <i>Δ x</i> and <i>Δ p</i> but have different mean positions and momenta.</p><p><b>(a) (3 points)</b> Define centered position and momentum variances and explain why two packets may share them while having different means.</p><p><b>(b) (3 points)</b> Apply a spatial translation and a momentum boost to a packet. Show algebraically which moments change and which variances remain fixed.</p><p><b>(c) (3 points)</b> Use the result to correct the claim that uncertainty makes the packet center unknowable.</p><p><b>(d) (3 points)</b> Let a minimum-width Gaussian evolve freely. Derive or justify the growth of its position spread while showing that the uncertainty bound remains satisfied.</p>"
+   "prompt": "<p>Two packets share <i>Δ x</i> and <i>Δ p</i> but have different mean positions and momenta.</p><p><b>(a) (3 points)</b> Define centered position and momentum variances and explain why two packets may share them while having different means.</p><p><b>(b) (3 points)</b> Apply a spatial translation and a momentum boost to a packet. Show algebraically which moments change and which variances remain fixed.</p><p><b>(c) (3 points)</b> Use the result to correct the claim that uncertainty makes the packet center unknowable.</p><p><b>(d) (3 points)</b> Let a minimum-width Gaussian evolve freely. Derive or justify the growth of its position spread while showing that the uncertainty bound remains satisfied.</p>",
+   "section": "8"
   }
  ]
 });
