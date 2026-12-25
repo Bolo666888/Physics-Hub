@@ -632,25 +632,29 @@ Feynman.add('1-45', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Rubber-band thermodynamics",
-   "prompt": "<p><b>(a) (3 points)</b> Starting from work done on the band, write its first law using force <i>F</i> and length <i>L</i>.</p><p><b>(b) (3 points)</b> State the mapped isothermal heat relation.</p><p><b>(c) (3 points)</b> At <i>300 K</i>, <i>(∂ F/∂ T)<sub>L</sub>=0.015 N K<sup>−1</sup></i>, and <i>Δ L=0.100 m</i>. Find reversible heat input.</p><p><b>(d) (3 points)</b> Design controls that distinguish reversible thermodynamic response from hysteresis and rate-dependent heating.</p>"
+   "prompt": "<p>A band of length <span class=\"fl-inline\">L</span> is under external tension <span class=\"fl-inline\">F</span>.</p><p><b>(a) (3 points)</b> Write the first law for the band using work done on it.</p><p><b>(b) (3 points)</b> Give the reversible isothermal heat relation, including its sign.</p><p><b>(c) (3 points)</b> At <span class=\"fl-inline\">300\\,\\mathrm K</span> take <span class=\"fl-inline\">(\\partial F/\\partial T)_L=0.015\\,\\mathrm{N/K}</span> throughout an extension <span class=\"fl-inline\">\\Delta L=0.100\\,\\mathrm m</span>. Find the reversible heat input.</p><p><b>(d) (3 points)</b> Design controls to distinguish reversible behavior from hysteresis and rate-dependent heating.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Reversible electrochemical cell",
-   "prompt": "<p><b>(a) (3 points)</b> State the chapter relation connecting <i>(∂ U/∂ Z)<sub>T</sub></i>, cell voltage <i>E</i>, and its temperature coefficient.</p><p><b>(b) (3 points)</b> Evaluate it for <i>E=1.05 V</i>, <i>(∂ E/∂ T)<sub>Z</sub>=-3.00×10<sup>−4</sup> V K<sup>−1</sup></i>, and <i>T=298 K</i>.</p><p><b>(c) (3 points)</b> Convert the result to <i>kJ mol<sup>−1</sup></i> for one mole of singly charged transfer using <i>F<sub>A</sub>=96485 C mol<sup>−1</sup></i>.</p><p><b>(d) (3 points)</b> Explain why open-circuit equilibrium measurements are required.</p>"
+   "prompt": "<p>A reversible cell delivers charge <span class=\"fl-inline\">dZ&gt;0</span> at voltage <span class=\"fl-inline\">E</span>. Use a fixed-volume model with electrical work as the only work exchange.</p><p><b>(a) (3 points)</b> Relate <span class=\"fl-inline\">(\\partial U/\\partial Z)_T</span> to the voltage and its temperature coefficient.</p><p><b>(b) (3 points)</b> Evaluate it for <span class=\"fl-inline\">E=1.05\\,\\mathrm V</span>, <span class=\"fl-inline\">(\\partial E/\\partial T)_Z=-3.00\\times10^{-4}\\,\\mathrm{V/K}</span> and <span class=\"fl-inline\">T=298\\,\\mathrm K</span>.</p><p><b>(c) (3 points)</b> Convert to <span class=\"fl-inline\">\\mathrm{kJ/mol}</span> for one mole of singly charged transfers with <span class=\"fl-inline\">F_A=96485\\,\\mathrm{C/mol}</span>.</p><p><b>(d) (3 points)</b> Explain why an equilibrated open-circuit voltage is needed.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Enthalpy transformation",
-   "prompt": "<p><b>(a) (3 points)</b> Differentiate <i>PV</i> and combine it with <i>dU=δ Q-PdV</i> to derive <i>dH</i>.</p><p><b>(b) (3 points)</b> Explain when constant-pressure heat equals enthalpy change.</p><p><b>(c) (3 points)</b> Derive or state <i>(∂ H/∂ P)<sub>T</sub>=V-T(∂ V/∂ T)<sub>P</sub></i>.</p><p><b>(d) (3 points)</b> Show that <i>(∂ H/∂ P)<sub>T</sub>=0</i> for <i>V=nRT/P</i>.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">H=U+PV</span> for a closed simple compressible system.</p><p><b>(a) (3 points)</b> Differentiate <span class=\"fl-inline\">PV</span> and combine it with <span class=\"fl-inline\">dU=\\delta Q-P\\,dV</span> to derive <span class=\"fl-inline\">dH</span>.</p><p><b>(b) (3 points)</b> Explain when constant-pressure heat equals enthalpy change.</p><p><b>(c) (3 points)</b> Derive <span class=\"fl-inline\">(\\partial H/\\partial P)_T</span> in terms of <span class=\"fl-inline\">V</span> and its thermal response.</p><p><b>(d) (3 points)</b> Evaluate it for <span class=\"fl-inline\">V=nRT/P</span>.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Ideal-gas temperature scales",
-   "prompt": "<p><b>(a) (3 points)</b> Set <i>(∂ U/∂ V)<sub>T</sub>=0</i> and derive the differential equation for <i>P(T)</i> at fixed volume.</p><p><b>(b) (3 points)</b> Integrate the equation.</p><p><b>(c) (3 points)</b> A constant-volume thermometer reads <i>90.0 kPa</i> at <i>270 K</i>. Find its pressure at <i>330 K</i>.</p><p><b>(d) (3 points)</b> Explain why this connects kinetic and thermodynamic temperature and why Celsius ratios fail.</p>"
+   "prompt": "<p>A constant-volume thermometer contains a fixed amount of ideal gas.</p><p><b>(a) (3 points)</b> Use <span class=\"fl-inline\">(\\partial U/\\partial V)_T=0</span> to derive the differential equation for <span class=\"fl-inline\">P(T)</span> at fixed volume.</p><p><b>(b) (3 points)</b> Integrate between two equilibrium states.</p><p><b>(c) (3 points)</b> If the pressure is <span class=\"fl-inline\">90.0\\,\\mathrm{kPa}</span> at <span class=\"fl-inline\">270\\,\\mathrm K</span>, find it at <span class=\"fl-inline\">330\\,\\mathrm K</span>.</p><p><b>(d) (3 points)</b> Explain how the result connects kinetic and thermodynamic temperature and why Celsius ratios fail.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-09",
