@@ -152,52 +152,52 @@ Feynman.add('2-10', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Collecting vacuum field contribution and polarization makes its divergence track free charge.</p>"
+  "why": "<p>Gauss's law uses all charges, including <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span>. Move that term to the field side.</p><span class=\"fl-display\">\\epsilon_0\\nabla\\cdot\\mathbf E+\\nabla\\cdot\\mathbf P=\\rho_{\\rm free}.</span><p>Grouping the two divergences identifies <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>. The plus sign removes the bound charge from the source side of this equation.</p>"
  },
  "MCQ-32": {
   "answer": "A",
   "page": 21,
-  "why": "<p>The stated claim substitutes '<b><i>D</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>-</i> <b><i>P</i></b>' for the valid conclusion '<b><i>D</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>+</i> <b><i>P</i></b>.' collecting vacuum field contribution and polarization makes its divergence track free charge.</p>"
+  "why": "<p>The two terms are vectors with the same units, so add their signed components. In this region they are both along <span class=\"fl-inline\">+x</span>. Thus <span class=\"fl-inline\">D_x=3+2=5\\,\\mu\\mathrm{C/m^2}</span>. Subtracting polarization would give the wrong <span class=\"fl-inline\">1\\,\\mu\\mathrm{C/m^2}</span>.</p>"
  },
  "MCQ-33": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The definition of <b><i>D</i></b> algebraically absorbs the bound-charge divergence.</p>"
+  "why": "<p>Take the divergence of <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>. The first term gives the total density and the second subtracts the bound density.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf D=\\rho_{\\rm free}+\\rho_b-\\rho_b=\\rho_{\\rm free}.</span><p>Integrating over a volume therefore gives the free charge enclosed. There is no extra factor of <span class=\"fl-inline\">\\epsilon_0</span> in this displacement equation.</p>"
  },
  "MCQ-34": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The stated claim substitutes 'Bound charge only.' for the valid conclusion 'Free charge density..' the definition of <b><i>D</i></b> algebraically absorbs the bound-charge divergence.</p>"
+  "why": "<p>Gauss's law for <span class=\"fl-inline\">\\mathbf D</span> counts only free charge. Integrate over the volume to get <span class=\"fl-inline\">5.0\\,\\mathrm{nC}</span>. The smaller net value <span class=\"fl-inline\">3.0\\,\\mathrm{nC}</span> would give <span class=\"fl-inline\">\\epsilon_0</span> times the electric-field flux, which counts both kinds of charge.</p>"
  },
  "MCQ-35": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Displacement is bookkeeping for free charge, while Lorentz force and total-charge Gauss law use <b><i>E</i></b>.</p>"
+  "why": "<p>The electrostatic force on a small charge is <span class=\"fl-inline\">q\\mathbf E_{\\rm ext}</span> at its position, excluding its own field. Free and bound charges can both create this external field. At a molecular site the relevant local field can differ from a macroscopic average. The displacement has units of charge per area and cannot be inserted directly into the force law.</p>"
  },
  "MCQ-36": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The stated claim substitutes '<b><i>D</i></b> regardless of material' for the valid conclusion '<b><i>E</i></b>, sourced fundamentally by all charge.' displacement is bookkeeping for free charge, while Lorentz force and total-charge Gauss law use <b><i>E</i></b>.</p>"
+  "why": "<p>In this model <span class=\"fl-inline\">E=D/(\\kappa\\epsilon_0)</span>. The displacement is unchanged and the permittivity doubles, so the macroscopic field halves. The field force on the same ideal probe also halves. A rule using <span class=\"fl-inline\">qD</span> would miss the change and have incorrect units.</p>"
  },
  "MCQ-37": {
   "answer": "A",
   "page": 24,
-  "why": "<p>One scalar divergence equation cannot determine the vector fields or material response.</p>"
+  "why": "<p>The free-charge divergence is a single scalar constraint. It leaves the spatial pattern of the vector field underdetermined. The electrostatic condition <span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf0</span>, a relation between <span class=\"fl-inline\">\\mathbf D</span> and <span class=\"fl-inline\">\\mathbf E</span> and the source and boundary data together close the problem.</p>"
  },
  "MCQ-38": {
   "answer": "D",
   "page": 24,
-  "why": "<p>The stated claim substitutes 'Because free charge never exists.' for the valid conclusion 'A constitutive law, curl condition for <b><i>E</i></b>, and boundary data are still needed..' one scalar divergence equation cannot determine the vector fields or material response.</p>"
+  "why": "<p>In the charge-free interior the normal displacement is constant in this one-dimensional geometry. Neither the magnitude of that constant nor the electric field follows from zero divergence. For a homogeneous linear slab, a given voltage <span class=\"fl-inline\">V</span> across thickness <span class=\"fl-inline\">d</span> fixes <span class=\"fl-inline\">E=V/d</span> and the material law gives <span class=\"fl-inline\">D=\\epsilon E</span>.</p>"
  },
  "MCQ-39": {
   "answer": "D",
   "page": 25,
-  "why": "<p>A pillbox applied to displacement flux encloses deliberately supplied free surface charge.</p>"
+  "why": "<p>Orient the pillbox axis from material 1 to material 2. The flux through the two caps is <span class=\"fl-inline\">(D_{2n}-D_{1n})A</span> since the lower normal points back into medium 1. The free surface charge is <span class=\"fl-inline\">\\sigma_{\\rm free} A</span>. Dividing by area gives the signed jump.</p>"
  },
  "MCQ-40": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The stated claim substitutes '<i>(</i> <b><i>D</i></b><i><sub>2</sub>+</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=σ<sub>b</sub></i>' for the valid conclusion '<i>(</i> <b><i>D</i></b><i><sub>2</sub>-</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=σ<sub>free</sub></i>.' a pillbox applied to displacement flux encloses deliberately supplied free surface charge.</p>"
+  "why": "<p>Use the same normal for both reported components. The pillbox rule reads <span class=\"fl-inline\">D_{2n}=D_{1n}+\\sigma_{\\rm free}</span>. Substitution gives <span class=\"fl-inline\">-3.0+5.0=+2.0\\,\\mu\\mathrm{C/m^2}</span>. A positive sheet charge can reverse the normal component between the two sides.</p>"
  },
  "MCQ-41": {
   "answer": "B",

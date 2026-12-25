@@ -363,112 +363,122 @@ Feynman.add('2-10', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>How is electric displacement defined?</p>",
+   "prompt": "<p>How is electric displacement <span class=\"fl-inline\">\\mathbf D</span> defined in SI units?</p>",
    "choices": [
-    "<b><i>D</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>-</i> <b><i>P</i></b>",
-    "<b><i>D</i></b> <i>=</i> <b><i>E</i></b> <i>/ε<sub>0</sub></i>",
-    "<b><i>D</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>+</i> <b><i>P</i></b>",
-    "<b><i>D</i></b> <i>=ρ<sub>free</sub></i> <b><i>E</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E-\\mathbf P</span>",
+    "<span class=\"fl-inline\">\\mathbf D=\\mathbf E/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>",
+    "<span class=\"fl-inline\">\\mathbf D=\\rho_{\\rm free}\\mathbf E</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>A student analyzing displacement definition claims: '<b><i>D</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>-</i> <b><i>P</i></b>' Which assessment is most precise?</p>",
+   "prompt": "<p>At a point inside a dielectric the quantities <span class=\"fl-inline\">\\epsilon_0\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf P</span> point along <span class=\"fl-inline\">+x</span> and have magnitudes <span class=\"fl-inline\">3.0</span> and <span class=\"fl-inline\">2.0\\,\\mu\\mathrm{C/m^2}</span>, respectively. Find <span class=\"fl-inline\">D_x</span> in <span class=\"fl-inline\">\\mu\\mathrm{C/m^2}</span>.</p>",
    "choices": [
-    "The claim fails because collecting vacuum field contribution and polarization makes its divergence track free charge",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">5.0</span>",
+    "<span class=\"fl-inline\">1.0</span>",
+    "<span class=\"fl-inline\">-1.0</span>",
+    "<span class=\"fl-inline\">3.0</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Which charge appears in <b><i>a</i></b> <i>bla·</i> <b><i>D</i></b>?</p>",
+   "prompt": "<p>Which source appears on the right of the macroscopic equation for <span class=\"fl-inline\">\\nabla\\cdot\\mathbf D</span>?</p>",
    "choices": [
-    "Bound charge only.",
-    "Total charge divided by <i>ε<sub>0</sub></i>.",
-    "Free charge density.",
-    "No charge in matter."
-   ]
+    "Bound charge density only",
+    "Total charge density divided by <span class=\"fl-inline\">\\epsilon_0</span>",
+    "Free charge density",
+    "Zero for every material"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A student analyzing d gauss law claims: 'Bound charge only.' Which assessment is most precise?</p>",
+   "prompt": "<p>A closed surface within a dielectric encloses <span class=\"fl-inline\">+5.0\\,\\mathrm{nC}</span> of free charge and <span class=\"fl-inline\">-2.0\\,\\mathrm{nC}</span> of bound charge. What is <span class=\"fl-inline\">\\oint\\mathbf D\\cdot d\\mathbf a</span> with outward orientation?</p>",
    "choices": [
-    "The claim fails because the definition of <b><i>D</i></b> algebraically absorbs the bound-charge divergence",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">+5.0\\,\\mathrm{nC}</span>",
+    "<span class=\"fl-inline\">-2.0\\,\\mathrm{nC}</span>",
+    "<span class=\"fl-inline\">+3.0\\,\\mathrm{nC}</span>",
+    "<span class=\"fl-inline\">+7.0\\,\\mathrm{nC}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>Which field gives the force <i>q</i> <b><i>E</i></b> on a small test charge?</p>",
+   "prompt": "<p>Which field enters the electrostatic force law for a point test charge at rest, excluding its own field?</p>",
    "choices": [
-    "<b><i>D</i></b> regardless of material",
-    "<b><i>P</i></b> alone",
-    "<b><i>E</i></b>, sourced fundamentally by all charge",
+    "The displacement <span class=\"fl-inline\">\\mathbf D</span> alone",
+    "The polarization <span class=\"fl-inline\">\\mathbf P</span> alone",
+    "The electric field <span class=\"fl-inline\">\\mathbf E</span> at the test charge",
     "The scalar dielectric constant."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>A student analyzing fundamental field claims: '<b><i>D</i></b> regardless of material' Which assessment is most precise?</p>",
+   "prompt": "<p>In two homogeneous linear dielectrics the same displacement magnitude <span class=\"fl-inline\">D</span> is measured. The second has twice the permittivity. In a model where a probe responds to the macroscopic field, what is the second force magnitude relative to the first for the same charge?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because displacement is bookkeeping for free charge, while Lorentz force and total-charge Gauss law use <b><i>E</i></b>",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "Twice as large",
+    "Unchanged",
+    "Half as large",
+    "One quarter as large"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Why does <i>abla·</i> <b><i>D</i></b> <i>=ρ<sub>free</sub></i> not by itself solve a dielectric problem?</p>",
+   "prompt": "<p>Why is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf D=\\rho_{\\rm free}</span> alone insufficient to solve a general dielectric boundary problem?</p>",
    "choices": [
-    "A constitutive law, curl condition for <b><i>E</i></b>, and boundary data are still needed.",
+    "A constitutive law, the curl condition on <span class=\"fl-inline\">\\mathbf E</span> and boundary data are still needed.",
     "Because free charge never exists.",
     "Because <b><i>D</i></b> must always be zero.",
     "Because polarization has no relation to fields."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A student analyzing d closure claims: 'Because free charge never exists.' Which assessment is most precise?</p>",
+   "prompt": "<p>A homogeneous dielectric slab fills the gap of very large plane electrodes. The free volume charge in the slab vanishes. Which information would determine the uniform normal <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf D</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because one scalar divergence equation cannot determine the vector fields or material response"
-   ]
+    "Only the statement that no free volume charge is present",
+    "The signs of the electrode charges alone",
+    "A potential at a single point with no other reference",
+    "The plate voltage, gap and dielectric constitutive law"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What is the normal displacement jump across an interface?</p>",
+   "prompt": "<p>For a dielectric interface with normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span> pointing from medium 1 to medium 2, what condition follows from the displacement flux law?</p>",
    "choices": [
-    "<i>(</i> <b><i>D</i></b><i><sub>2</sub>+</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=σ<sub>b</sub></i>",
-    "<b><i>D</i></b><i><sub>2</sub>=</i> <b><i>D</i></b><i><sub>1</sub></i> even with free surface charge",
-    "<i>(</i> <b><i>E</i></b><i><sub>2</sub>-</i> <b><i>E</i></b><i><sub>1</sub>)·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=0</i> always",
-    "<i>(</i> <b><i>D</i></b><i><sub>2</sub>-</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=σ<sub>free</sub></i>"
-   ]
+    "<span class=\"fl-inline\">(\\mathbf D_2+\\mathbf D_1)\\cdot\\hat{\\mathbf n}=\\sigma_b</span>",
+    "<span class=\"fl-inline\">D_{2n}=D_{1n}</span> even with free surface charge",
+    "<span class=\"fl-inline\">(\\mathbf E_2-\\mathbf E_1)\\cdot\\hat{\\mathbf n}=0</span> always",
+    "<span class=\"fl-inline\">(\\mathbf D_2-\\mathbf D_1)\\cdot\\hat{\\mathbf n}=\\sigma_{\\rm free}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>A student analyzing normal d boundary claims: '<i>(</i> <b><i>D</i></b><i><sub>2</sub>+</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=σ<sub>b</sub></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>With the common normal pointing from medium 1 into medium 2, <span class=\"fl-inline\">D_{1n}=-3.0\\,\\mu\\mathrm{C/m^2}</span> and <span class=\"fl-inline\">\\sigma_{\\rm free}=+5.0\\,\\mu\\mathrm{C/m^2}</span>. What is <span class=\"fl-inline\">D_{2n}</span> in <span class=\"fl-inline\">\\mu\\mathrm{C/m^2}</span>?</p>",
    "choices": [
-    "The claim fails because a pillbox applied to displacement flux encloses deliberately supplied free surface charge",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">+2.0</span>",
+    "<span class=\"fl-inline\">+8.0</span>",
+    "<span class=\"fl-inline\">-8.0</span>",
+    "<span class=\"fl-inline\">-2.0</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
