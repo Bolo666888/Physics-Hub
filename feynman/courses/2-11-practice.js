@@ -441,7 +441,8 @@ Feynman.add('2-11', 'practice', {
     "Rotation of a permanent gas molecule.",
     "Free electrons flowing steadily through a wire.",
     "Distortion of only the electronic cloud."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-38",
@@ -452,18 +453,20 @@ Feynman.add('2-11', 'practice', {
     "Its response can depend on direction because the lattice lacks full rotational symmetry.",
     "Tensors are required only because SI units are used.",
     "A scalar is forbidden even in a cubic crystal."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>In the simple ionic spring model, how does ionic susceptibility change if stiffness <i>K</i> doubles?</p>",
+   "prompt": "<p>In the simple ionic spring model, how does the static ionic susceptibility change if stiffness <span class=\"fl-inline\">K</span> doubles while density, effective charge and the local-field factor are fixed?</p>",
    "choices": [
     "It is unchanged.",
     "It doubles.",
     "It is halved.",
     "It quadruples."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-40",
@@ -474,7 +477,8 @@ Feynman.add('2-11', 'practice', {
     "Atoms lose all electrons at optical frequency.",
     "Optical fields contain no electric component.",
     "Heavy ionic and slower mechanisms cannot follow optical oscillations, leaving mainly electronic response."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-41",
@@ -485,7 +489,8 @@ Feynman.add('2-11', 'practice', {
     "Assume the largest measured value is intrinsic.",
     "Ignore dielectric loss entirely.",
     "Measure complex permittivity across frequency and vary thickness or electrode material."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
@@ -496,7 +501,8 @@ Feynman.add('2-11', 'practice', {
     "The crystal has no atoms.",
     "The electric field is mechanically soft.",
     "The effective restoring force and frequency of a polarization-carrying lattice vibration become small."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",

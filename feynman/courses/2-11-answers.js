@@ -362,7 +362,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-37": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Oppositely charged ions shift under the field while lattice forces restore them.</p>",
+  "why": "<p>Oppositely charged ions feel forces in opposite directions. A relative shift <span class=\"fl-inline\">u</span> of their sublattices gives each cell a dipole change <span class=\"fl-inline\">q^*u</span>, where <span class=\"fl-inline\">q^*</span> is the effective charge. The crystal remains neutral and the ions remain bound to the lattice.</p>",
   "other": {
    "B": "<p>That is orientation polarization.</p>",
    "C": "<p>That is conduction current, not bound ionic polarization.</p>",
@@ -372,7 +372,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 26,
-  "why": "<p>A vector component of polarization can depend differently on field components along crystallographic axes.</p>",
+  "why": "<p>In a linear anisotropic crystal the response has components <span class=\"fl-inline\">D_i=\\sum_j\\epsilon_{ij}E_j</span>. For example, apply equal field components along two principal axes. If <span class=\"fl-inline\">\\epsilon_x\\ne\\epsilon_y</span>, then <span class=\"fl-inline\">D_x/D_y=\\epsilon_x/\\epsilon_y\\ne1</span>. The displacement and applied field point in different directions, which a single scalar cannot describe.</p>",
   "other": {
    "A": "<p>Electric field remains a vector.</p>",
    "C": "<p>The need follows from anisotropy, not the unit system.</p>",
@@ -382,7 +382,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-39": {
   "answer": "C",
   "page": 26,
-  "why": "<p>The displacement and polarization are inversely proportional to the restoring constant.</p>",
+  "why": "<p>For effective charge <span class=\"fl-inline\">q^*</span>, balance the forces to get <span class=\"fl-inline\">Ku=q^*E_{\\rm loc}</span>. The polarization is the number of responding units per volume times their induced moment.</p><span class=\"fl-display\">P_{\\rm ion}=Nq^*u=\\frac{N(q^*)^2}{K}E_{\\rm loc}.</span><p>With the local-to-applied field ratio fixed, doubling <span class=\"fl-inline\">K</span> halves the displacement and the ionic susceptibility.</p>",
   "other": {
    "A": "<p>Stiffness directly controls displacement.</p>",
    "B": "<p>That reverses the effect of a stiffer lattice.</p>",
@@ -392,7 +392,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 27,
-  "why": "<p>The accessible polarization mechanisms depend on the driving time scale.</p>",
+  "why": "<p>Far above an ionic resonance the inertial term dominates the lattice response. In a lossless model, the displacement amplitude scales as <span class=\"fl-inline\">1/|K-M\\omega^2|</span> for mode mass <span class=\"fl-inline\">M</span>. At optical frequencies below electronic resonances the electronic cloud can still respond, while the ionic contribution is small.</p>",
   "other": {
    "A": "<p><i>ε<sub>0</sub></i> is not a material response function.</p>",
    "B": "<p>Ordinary dispersion does not require ionization.</p>",
@@ -402,7 +402,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Intrinsic mechanisms and interfacial artifacts have different time scales and geometry dependence.</p>",
+  "why": "<p>The bulk capacitance of a uniform slab scales as <span class=\"fl-inline\">C=\\epsilon A/d</span>. At fixed frequency, converting measurements to <span class=\"fl-inline\">Cd/A</span> should give the same intrinsic permittivity for different thicknesses <span class=\"fl-inline\">d</span> and contacts. A strong contact dependence or low-frequency loss feature suggests an interfacial contribution worth investigating.</p>",
   "other": {
    "A": "<p>A single number cannot diagnose the mechanism.</p>",
    "B": "<p>Interfaces can mimic enormous low-frequency permittivity.</p>",
@@ -412,7 +412,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 28,
-  "why": "<p>A softer mode yields a larger displacement for a given field and can precede a polar structural transition.</p>",
+  "why": "<p>If the effective stiffness <span class=\"fl-inline\">K</span> decreases for a mode of fixed mass <span class=\"fl-inline\">M</span>, its natural frequency falls.</p><span class=\"fl-display\">\\omega_0^2=K/M,\\qquad u_{\\rm static}=q^*E_{\\rm loc}/K.</span><p>A field can then produce a large displacement. When this mode carries a dipole, its softening can signal an approaching polar structural transition.</p>",
   "other": {
    "A": "<p>The relevant mode decreases rather than increases in frequency.</p>",
    "B": "<p>Soft refers to small stiffness, not absence of matter.</p>",
