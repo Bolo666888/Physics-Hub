@@ -35,6 +35,17 @@ Feynman.add('3-16', 'lessons', [
    {
     "body": "<p>Use a measured low-momentum dispersion to infer <i>m</i>, and quantify finite-lattice corrections through the next term in the cosine expansion.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-16T-05-17.webp\" alt=\"Lattice Continuum Limit · spacing tends to zero · nearest-neighbor differences become the second derivative in the continuum limit\"></button><figcaption>Discrete amplitudes, their second difference, and the smooth continuum curvature limit.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Use a smooth wave <span class=\"fl-inline\">C_n=e^{iknb}</span> as a probe of the discrete kinetic energy. If <span class=\"fl-inline\">Ab^2=\\hbar^2/(2m)</span>, how close is the lattice energy above the band bottom to the continuum value at <span class=\"fl-inline\">kb=0.20</span>?</p><p>The exact shift is <span class=\"fl-inline\">2A[1-\\cos(kb)]</span>. Expand the cosine far enough to see the first term dropped by the differential equation.</p><span class=\"fl-display\">E-E_{\\min}=Ab^2k^2\\left[1-\\frac{(kb)^2}{12}+\\cdots\\right].</span><p>The leading factor is the continuum kinetic energy. At <span class=\"fl-inline\">kb=0.20</span> the relative correction is <span class=\"fl-inline\">-0.04/12\\simeq-0.0033</span>. The lattice prediction is about one third of a percent lower. This comparison expresses the smoothness requirement as a test on the phase accumulated between neighbors.</p>",
+    "heading": "Worked example - Quantifying the error in the continuum approximation",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Halve <span class=\"fl-inline\">b</span> at fixed physical <span class=\"fl-inline\">k</span> and keep the same continuum mass. How must <span class=\"fl-inline\">A</span> change, and what happens to the leading relative error?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The product <span class=\"fl-inline\">Ab^2</span> must stay fixed, so <span class=\"fl-inline\">A</span> quadruples. The leading relative correction scales with <span class=\"fl-inline\">b^2</span> and falls to one quarter of its old magnitude, about 0.083 percent. Reference all energies to the corresponding band bottom.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-16', 'lessons', [
    {
     "body": "<p>Convert a normalized analytical wavefunction into predicted histogram counts for finite detector bins and compare with sampling uncertainty.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-16T-06-21.webp\" alt=\"Wavefunction Density · position x · amplitude / density · wave function · probability density · phase lives in the wave function; outcome frequencies come from its squared magnitude\"></button><figcaption>A complex wavefunction, its density, and finite detector bins whose areas are probabilities.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>On <span class=\"fl-inline\">0&lt;x&lt;L</span> let <span class=\"fl-inline\">\\psi(x)=C x</span> with real positive <span class=\"fl-inline\">C</span>, and take the wave function zero elsewhere. Treat this as an ideal position distribution at one instant. Where must a dividing line be drawn so that half the detections lie on either side?</p><p>Normalize the squared amplitude and then integrate only up to the unknown position <span class=\"fl-inline\">a</span>.</p><span class=\"fl-display\">\\begin{aligned}1&amp;=C^2\\int_0^L x^2\\,dx=C^2L^3/3,\\\\P(x&lt;a)&amp;=C^2a^3/3=(a/L)^3.\\end{aligned}</span><p>Setting the probability to one half gives <span class=\"fl-inline\">a=L\\,2^{-1/3}\\simeq0.794L</span>. The rightmost 20.6 percent of the interval contains half the probability. It is the area under the squared amplitude that divides the outcomes equally.</p>",
+    "heading": "Worked example - Finding the median position in a tilted probability density",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What probability lies between <span class=\"fl-inline\">L/2</span> and <span class=\"fl-inline\">3L/4</span>? Would integrating the amplitude over that interval and then squaring give the same answer?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Subtract the two cumulative probabilities to get <span class=\"fl-inline\">(3/4)^3-(1/2)^3=19/64</span>. Different resolved positions are orthogonal outcomes of a position measurement. Summing amplitudes across them before squaring would describe a different coherent projection and would also require a properly normalized test function.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-16', 'lessons', [
    {
     "body": "<p>Predict how narrowing a Gaussian source changes its momentum histogram and verify the uncertainty product.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-16T-07-22.webp\" alt=\"Gaussian Fourier Pair · x · psi · p · phi · Fourier pair · narrow position and broad momentum widths multiply to the uncertainty scale\"></button><figcaption>A broad position Gaussian paired with a narrow momentum Gaussian and vice versa.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>At one instant take <span class=\"fl-inline\">\\psi(x)=e^{ip_0x/\\hbar}/\\sqrt L</span> for <span class=\"fl-inline\">|x|&lt;L/2</span> and zero outside. Find the first zeros of its momentum distribution using this chapter's Fourier convention.</p><p>The forward integral contains <span class=\"fl-inline\">e^{-i(p-p_0)x/\\hbar}</span>. The odd sine part integrates to zero. Writing <span class=\"fl-inline\">u=(p-p_0)L/(2\\hbar)</span> and evaluating the cosine integral gives</p><span class=\"fl-display\">\\phi(p)=\\sqrt L\\,\\frac{\\sin u}{u}.</span><p>The central value is <span class=\"fl-inline\">\\sqrt L</span> by continuity. The first zeros occur at <span class=\"fl-inline\">u=\\pm\\pi</span>, hence <span class=\"fl-inline\">p=p_0\\pm h/L</span>. The probability measure is <span class=\"fl-inline\">|\\phi(p)|^2\\,dp/(2\\pi\\hbar)</span>. Doubling the train length narrows the central peak while raising its height.</p>",
+    "heading": "Worked example - A finite train of matter waves",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Can you identify <span class=\"fl-inline\">h/L</span> with the momentum standard deviation of this abruptly truncated train? Check the tails of the squared transform.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>No. The quantity <span class=\"fl-inline\">h/L</span> measures the location of a first zero. The probability density has oscillatory tails falling only as <span class=\"fl-inline\">1/(p-p_0)^2</span>, so its second moment diverges. Smoothing the spatial edges can suppress these high-momentum tails.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-16', 'lessons', [
    {
     "body": "<p>Use delta-normalized kernels to change bases and replace an ideal point detector by a normalized resolution function.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-16T-09-19.webp\" alt=\"Delta Normalization · x · kernel · unit area, shrinking width · continuum basis states use delta normalization rather than ordinary unit norm\"></button><figcaption>A narrowing normalized sequence illustrating delta sifting rather than an ordinary infinite height.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A second observer labels each point by <span class=\"fl-inline\">y=2x</span>. How must the delta distribution and the wave function be rescaled so that both observers predict the same probability for a physical interval?</p><p>The delta must supply unit area when integrated over the variable used. Substituting <span class=\"fl-inline\">u=2(x-a)</span> in a test integral gives</p><span class=\"fl-display\">\\int f(x)\\delta(2x-2a)\\,dx=\\tfrac12 f(a).</span><p>Thus <span class=\"fl-inline\">\\delta(2x-2a)=\\delta(x-a)/2</span>. For ordinary normalized packets the same Jacobian enters the density. Since <span class=\"fl-inline\">dy=2dx</span>, equality of probabilities gives <span class=\"fl-inline\">\\psi_y(y)=\\psi_x(y/2)/\\sqrt2</span> with a common phase convention. The square root appears because probability is quadratic in amplitude.</p>",
+    "heading": "Worked example - Rescaling an exact position label",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the coordinate instead changes as <span class=\"fl-inline\">y=-3x</span>, does reversing the axis produce a negative probability density or a negative delta normalization?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Neither. Reversing the integration limits cancels the sign of the coordinate derivative. The density contains <span class=\"fl-inline\">|dx/dy|=1/3</span> and the amplitude magnitude acquires <span class=\"fl-inline\">1/\\sqrt3</span>. In general the delta scaling factor uses the absolute value of the derivative.</p>"
    }
   ]
  },
@@ -191,6 +235,21 @@ Feynman.add('3-16', 'lessons', [
    {
     "body": "<p>Write and interpret joint, marginal, and conditional probabilities for an interacting two-particle state.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-16T-10-20.webp\" alt=\"Many Particle Configuration Space · x1 · x2 · one point = one joint configuration · a many-particle wave function lives on configuration space, not ordinary three-space\"></button><figcaption>Two position coordinates forming configuration space, with joint and marginal distributions.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>For a real potential in one dimension, multiply the Schrödinger equation by <span class=\"fl-inline\">\\psi^*</span> and its conjugate by <span class=\"fl-inline\">\\psi</span>. Subtract the second equation from the first. The potential terms cancel point by point, and the second derivatives combine into a spatial derivative.</p><span class=\"fl-display\">\\begin{aligned}\\partial_t|\\psi|^2&amp;=-\\partial_x j,\\\\j&amp;=\\frac{\\hbar}{m}\\operatorname{Im}(\\psi^*\\partial_x\\psi).\\end{aligned}</span><p>Integration from <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">b</span> leaves <span class=\"fl-inline\">j(a)-j(b)</span> as the rate at which probability in the interval increases. This is the continuum counterpart of the incoming and outgoing link currents in the lattice model.</p>",
+    "heading": "A local conservation check"
+   },
+   {
+    "body": "<p>In a region of constant potential take a stationary scattering wave with spatial factor <span class=\"fl-inline\">\\psi(x)=A e^{ikx}+B e^{-ikx}</span>, <span class=\"fl-inline\">k&gt;0</span>. Can a density with fixed maxima and minima still transport probability?</p><p>Differentiate the two terms. The right-moving contribution brings down <span class=\"fl-inline\">ik</span> and the left-moving one <span class=\"fl-inline\">-ik</span>. In <span class=\"fl-inline\">\\psi^*\\partial_x\\psi</span> the cross terms combine to a real quantity and disappear on taking the imaginary part.</p><span class=\"fl-display\">j=\\frac{\\hbar k}{m}(|A|^2-|B|^2).</span><p>With <span class=\"fl-inline\">B=A/2</span> the net current is three quarters of the incident current. The density fringes stay in place because both components share the same time phase. A constant nonzero current enters and leaves any interval at equal rates.</p>",
+    "heading": "Worked example - A standing pattern with a nonzero current",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Double the reflected amplitude from <span class=\"fl-inline\">A/2</span> to <span class=\"fl-inline\">A</span>. What happens to the current and to the density at a constructive maximum?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The two traveling contributions now carry equal and opposite currents. The net is zero. At a constructive maximum the density rises from <span class=\"fl-inline\">|3A/2|^2</span> to <span class=\"fl-inline\">|2A|^2=4|A|^2</span>. A large local density alone does not indicate a large flow.</p>"
    }
   ]
  },
@@ -230,6 +289,17 @@ Feynman.add('3-16', 'lessons', [
    {
     "body": "<p>Use numerical shooting to locate energy eigenvalues, then test them by normalization, nodes, and stability under step-size refinement.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-16T-11-23.webp\" alt=\"Bound State Shooting · x · energy · E1 · E2 · E3 · only selected energies match both boundary conditions with a normalizable tail\"></button><figcaption>Oscillatory interior solutions, evanescent tails, and discrete energies selected by two-sided decay.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A symmetric finite well has <span class=\"fl-inline\">V=0</span> for <span class=\"fl-inline\">|x|&lt;a</span> and <span class=\"fl-inline\">V=V_0</span> outside. Seek an even state with <span class=\"fl-inline\">0&lt;E&lt;V_0</span>. Inside, use <span class=\"fl-inline\">C\\cos(kx)</span> with <span class=\"fl-inline\">k=\\sqrt{2mE}/\\hbar</span>. Outside on the right only the decaying exponential <span class=\"fl-inline\">D e^{-\\kappa(x-a)}</span> is admissible, with <span class=\"fl-inline\">\\kappa=\\sqrt{2m(V_0-E)}/\\hbar</span>.</p><p>Continuity at <span class=\"fl-inline\">a</span> gives <span class=\"fl-inline\">C\\cos(ka)=D</span>. Continuity of the derivative gives <span class=\"fl-inline\">-Ck\\sin(ka)=-\\kappa D</span>. Divide to eliminate the unknown magnitudes.</p><span class=\"fl-display\">k\\tan(ka)=\\kappa,\\qquad k^2+\\kappa^2=\\frac{2mV_0}{\\hbar^2}.</span><p>Only energies satisfying both equations work. Even parity supplies the matching condition at the other wall automatically. The exterior tail has a particular slope that a generic interior trial energy will miss.</p>",
+    "heading": "Worked example - Finding a bound-state condition by matching slopes",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Use an odd interior wave <span class=\"fl-inline\">C\\sin(kx)</span> instead. What replaces the matching condition? Why is there no odd solution with <span class=\"fl-inline\">0&lt;ka&lt;\\pi/2</span>?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The logarithmic derivative just inside is <span class=\"fl-inline\">k\\cot(ka)</span>, and outside it is <span class=\"fl-inline\">-\\kappa</span>. Hence <span class=\"fl-inline\">-k\\cot(ka)=\\kappa</span>. Below <span class=\"fl-inline\">\\pi/2</span> the cotangent is positive, so the left side is negative and cannot equal a positive decay constant.</p>"
    }
   ]
  },
