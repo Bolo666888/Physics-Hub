@@ -202,7 +202,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Opposite energy phases rotate transverse components while preserving eigenbasis populations.</p>",
+  "why": "<p>For a fixed uniform field, use its spin eigenbasis. The amplitudes evolve as <span class=\"fl-inline\">C_\\pm(t)=C_\\pm(0)e^{-iE_\\pm t/\\hbar}</span>. Each magnitude stays fixed while the phase difference changes, rotating the transverse expectation. This concerns the spin part of the motion.</p>",
   "other": {
    "A": "<p>Stern-Gerlach separation requires position-dependent energy.</p>",
    "B": "<p>Unitary evolution preserves norm.</p>",
@@ -212,7 +212,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-22": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Identity plus three real Pauli coefficients span all Hermitian two-by-two matrices.</p>",
+  "why": "<p>A Hermitian matrix has real diagonal entries <span class=\"fl-inline\">a,d</span> and conjugate off-diagonal entries <span class=\"fl-inline\">z,z^*</span>. Matching entries gives</p><span class=\"fl-display\">h_0=\\frac{a+d}2,\\quad h_z=\\frac{a-d}2,\\quad h_x=\\operatorname{Re}z,\\quad h_y=-\\operatorname{Im}z.</span><p>Here <span class=\"fl-inline\">z=H_{12}</span>. These four real numbers determine <span class=\"fl-inline\">h_0 I+\\mathbf h\\cdot\\boldsymbol\\sigma</span>.</p>",
   "other": {
    "A": "<p>This omits coupling and detuning.</p>",
    "C": "<p>Hermiticity makes eigenvalues real and coefficients can be chosen real.</p>",
@@ -222,7 +222,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-23": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The two eigenvalues differ by <i>2|</i> <b><i>h</i></b> <i>|</i>, and their relative phase sets rotation.</p>",
+  "why": "<p>The matrix <span class=\"fl-inline\">\\mathbf h\\cdot\\boldsymbol\\sigma</span> has eigenvalues <span class=\"fl-inline\">\\pm|\\mathbf h|</span>. The identity term shifts both levels together, leaving the angular rate</p><span class=\"fl-display\">\\omega=\\frac{(h_0+|\\mathbf h|)-(h_0-|\\mathbf h|)}{\\hbar}=\\frac{2|\\mathbf h|}{\\hbar}.</span><p>Only the component transverse to <span class=\"fl-inline\">\\mathbf h</span> moves.</p>",
   "other": {
    "A": "<p>This misses the eigenvalue gap factor.</p>",
    "B": "<p>The identity energy produces only global phase.</p>",
@@ -232,7 +232,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Classical surface-speed and structure analogies do not reproduce intrinsic spin.</p>",
+  "why": "<p>A spin measurement along any chosen axis gives projections <span class=\"fl-inline\">\\pm\\hbar/2</span>. The spinor and its operators describe this intrinsic angular momentum. Treating it as ordinary rotation of a charged surface adds an unsupported material radius and surface speed.</p>",
   "other": {
    "B": "<p>This is the quantum model.</p>",
    "C": "<p>Discrete outcomes are experimentally grounded.</p>",
@@ -242,7 +242,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Mathematical equivalence does not erase physical interpretation or omitted degrees of freedom.</p>",
+  "why": "<p>A common two-component equation determines how amplitudes evolve once its matrix is specified. A molecular transition uses an electric dipole matrix element, for example, while a spin analyzer projects onto a direction. Equal gaps alone cannot equate those measurements.</p>",
   "other": {
    "A": "<p>The microscopic mechanisms differ.</p>",
    "B": "<p>Every truncation has a domain.</p>",
@@ -452,7 +452,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-46": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The energy now varies with position.</p>",
+  "why": "<p>In an adiabatic magnetic gradient the spin energies depend on position. With <span class=\"fl-inline\">E_\\pm=\\mp\\mu B(\\mathbf r)</span> the branch forces are</p><span class=\"fl-display\">\\mathbf F_\\pm=-\\nabla E_\\pm=\\pm\\mu\\nabla B.</span><p>Different impulses can then correlate the spin and spatial wave packets while preserving joint norm.</p>",
   "other": {
    "A": "<p>A gradient couples internal energy to motion.</p>",
    "B": "<p>Magnetic moments feel field gradients.</p>",
@@ -462,7 +462,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The identity part shifts both energies equally.</p>",
+  "why": "<p>The term <span class=\"fl-inline\">h_0I</span> commutes with the traceless part and multiplies all amplitudes by <span class=\"fl-inline\">e^{-ih_0t/\\hbar}</span>. Multiplying by the conjugate to compute a probability cancels that factor, so every closed-system probability is unchanged.</p>",
   "other": {
    "B": "<p>Identity shifts both levels equally.</p>",
    "C": "<p>It cannot change the effective axis.</p>",
@@ -472,9 +472,9 @@ Feynman.add('3-10', 'answers', {
  "MCQ-48": {
   "answer": "B",
   "page": 20,
-  "why": "<p>An eigenstate lies on the rotation axis.</p>",
+  "why": "<p>For nonzero <span class=\"fl-inline\">\\mathbf h</span>, a Bloch vector parallel to <span class=\"fl-inline\">\\mathbf h</span> represents the eigenket of energy <span class=\"fl-inline\">h_0+|\\mathbf h|</span>. Evolution multiplies that ket by one phase. Equivalently, the cross product of the axis and the Bloch vector vanishes.</p>",
   "other": {
-   "A": "<p>An eigenstate lies on the rotation axis.</p>",
+   "A": "<p>There is no transverse component to trace out a circle, even though the Hamiltonian has a nonzero energy gap.</p>",
    "C": "<p>No instantaneous antipodal jump occurs.</p>",
    "D": "<p>Unitary evolution preserves norm.</p>"
   }
@@ -482,7 +482,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 21,
-  "why": "<p>The analogy summarizes equations but not ontology.</p>",
+  "why": "<p>Torque predicts how the mean spin direction turns. For example, the equation <span class=\"fl-inline\">\\dot{\\mathbf s}=\\gamma\\,\\mathbf s\\times\\mathbf B</span> describes precession of <span class=\"fl-inline\">\\mathbf s=\\langle\\mathbf S\\rangle</span>. A single analyzer still produces discrete results, and the spinor contains phase information beyond the arrow.</p>",
   "other": {
    "B": "<p>The vector is only an expectation-value analogy.</p>",
    "C": "<p>Noncommuting components are not jointly definite.</p>",
@@ -492,9 +492,9 @@ Feynman.add('3-10', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Two-state structure fixes kinematics but not ontology.</p>",
+  "why": "<p>For specified real coefficients and <span class=\"fl-inline\">\\mathbf h\\ne0</span>, the eigenenergies are <span class=\"fl-inline\">h_0\\pm|\\mathbf h|</span>. The eigenstates lie along opposite Bloch directions <span class=\"fl-inline\">\\pm\\hat{\\mathbf h}</span>, and a transverse component rotates at <span class=\"fl-inline\">2|\\mathbf h|/\\hbar</span>. To predict detector counts one also needs the preparation and the measurement operator.</p>",
   "other": {
-   "A": "<p>Kinematics does not supply microscopic interpretation.</p>",
+   "A": "<p>Distinct physical couplings can give the same numerical matrix. The detector is specified independently.</p>",
    "B": "<p>A two-state truncation has a domain.</p>",
    "D": "<p>Transition operators are additional data.</p>"
   }

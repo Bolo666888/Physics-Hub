@@ -243,13 +243,14 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What does a uniform magnetic field do to a transverse spin state?</p>",
+   "prompt": "<p>Consider only the spin Hamiltonian in a uniform, static, nonzero magnetic field. What happens to an initially transverse spin?</p>",
    "choices": [
     "It spatially separates spin components without a gradient.",
     "It changes total probability.",
     "It changes the relative phase and rotates the Bloch expectation about the field.",
     "It makes the field-axis populations oscillate in their own eigenbasis."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-22",
@@ -260,18 +261,20 @@ Feynman.add('3-10', 'practice', {
     "<i>H=h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b> with real <i>h<sub>0</sub>,</i> <b><i>h</i></b>.",
     "<i>H=</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b> with arbitrary complex eigenvalues",
     "<i>H=|h<sub>0</sub>|<sup>2</sup>+Σ<sub>i</sub>|h<sub>i</sub>|<sup>2</sup></i> as a scalar"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>At what angular rate does the Bloch vector rotate under <i>H=h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b>?</p>",
+   "prompt": "<p>For constant <span class=\"fl-inline\">H=h_0I+\\mathbf h\\cdot\\boldsymbol\\sigma</span> with <span class=\"fl-inline\">\\mathbf h\\ne0</span>, at what angular rate does a transverse Bloch component rotate?</p>",
    "choices": [
     "<i>|</i> <b><i>h</i></b> <i>|/</i>ℏ",
     "<i>2h<sub>0</sub>/</i>ℏ",
     "<i>|</i> <b><i>h</i></b> <i>|<sup>2</sup>/</i>ℏ",
     "<i>2|</i> <b><i>h</i></b> <i>|/</i>ℏ"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
@@ -282,7 +285,8 @@ Feynman.add('3-10', 'practice', {
     "A two-component spinor evolving under a Hermitian Hamiltonian.",
     "Discrete Stern-Gerlach outcomes.",
     "Relative phase causing transverse precession."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-25",
@@ -293,7 +297,8 @@ Feynman.add('3-10', 'practice', {
     "Any two-state Hamiltonian is exact at all energies.",
     "A matching energy spectrum guarantees matching transition strengths.",
     "They share matrix kinematics, but their basis states, couplings, observables, and validity limits are system specific."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-26",
@@ -538,57 +543,62 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>A field gradient is added. What new effect appears?</p>",
+   "prompt": "<p>A beam initially in a spin superposition enters a region where the magnetic field magnitude varies across the beam. What new effect can arise from its magnetic moment?</p>",
    "choices": [
     "Only a faster global phase.",
-    "No new effect because spin is neutral.",
+    "No force if the particle is electrically neutral.",
     "Loss of total normalization.",
     "Spin-dependent force can correlate the internal state with spatial paths."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>What does <i>h<sub>0</sub>I</i> do to closed-system probabilities?</p>",
+   "prompt": "<p>How does adding a constant <span class=\"fl-inline\">h_0 I</span> to the Hamiltonian affect a closed two-level system?</p>",
    "choices": [
     "It adds only a common phase.",
     "It changes the eigenvalue gap.",
     "It rotates the Bloch vector about a new axis.",
     "It changes transition probabilities even in a closed isolated system."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>The state is initially aligned with <b><i>h</i></b>. What trajectory follows?</p>",
+   "prompt": "<p>The Bloch vector is initially parallel to the fixed nonzero vector <span class=\"fl-inline\">\\mathbf h</span> in <span class=\"fl-inline\">H=h_0I+\\mathbf h\\cdot\\boldsymbol\\sigma</span>. What trajectory follows?</p>",
    "choices": [
     "It precesses at the maximum rate around itself.",
     "Its Bloch direction remains fixed while the ket gains only phase.",
     "It moves to the antipodal state immediately.",
     "It loses normalization."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What part of the classical analogy remains useful?</p>",
+   "prompt": "<p>Which part of a classical picture remains useful for electron spin in a uniform field?</p>",
    "choices": [
     "A vector precessing under torque can visualize expectation-value direction, if it is not treated as microscopic mechanism.",
     "The electron is literally an extended sphere after all.",
     "All three spin components become simultaneously definite.",
     "The half-angle and <i>4π</i> features disappear."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>A new physical system has <i>H=h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b>. What can be inferred without microscopic details?</p>",
+   "prompt": "<p>A system is modeled by a known constant <span class=\"fl-inline\">H=h_0I+\\mathbf h\\cdot\\boldsymbol\\sigma</span> with real coefficients and <span class=\"fl-inline\">\\mathbf h\\ne0</span>. What can be inferred before specifying its microscopic interpretation?</p>",
    "choices": [
     "The microscopic coupling mechanism and measured operator are determined uniquely.",
     "The model is guaranteed exact at arbitrary energy.",
     "Its two energies, gap, eigenstate axis, and ideal Bloch rotation can be inferred, but not the physical meaning of its observables.",
     "Every transition intensity follows from the gap alone."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",
