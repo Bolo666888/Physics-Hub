@@ -554,25 +554,29 @@ Feynman.add('2-25', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Lorentz boost and interval audit",
-   "prompt": "<p><b>(a) (3 points)</b> Transform an event <i>(ct,x,y,z)</i> under an <i>x</i>-boost.</p><p><b>(b) (3 points)</b> Prove directly that the <i>ct,x</i> contribution to the interval is unchanged.</p><p><b>(c) (3 points)</b> Classify a supplied positive, zero, or negative interval and state one operational consequence.</p><p><b>(d) (3 points)</b> Explain what data an observer must transform besides the coordinates when comparing a physical experiment.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">S'</span> move at <span class=\"fl-inline\">+v</span> along the <span class=\"fl-inline\">x</span> axis of <span class=\"fl-inline\">S</span>. Use the signature <span class=\"fl-inline\">(+,-,-,-)</span> and let the origins coincide at <span class=\"fl-inline\">t=t'=0</span>.</p><p><b>(a) (3 points)</b> Transform an event <span class=\"fl-inline\">(ct,x,y,z)</span> to <span class=\"fl-inline\">S'</span>.</p><p><b>(b) (3 points)</b> Prove directly that the <span class=\"fl-inline\">ct,x</span> contribution to the interval is unchanged.</p><p><b>(c) (3 points)</b> Classify intervals with <span class=\"fl-inline\">s^2=9,0,-9\\ \\mathrm{m^2}</span> and state one operational consequence of each classification. Use distinct events in the zero case.</p><p><b>(d) (3 points)</b> What other data must an observer transform when comparing descriptions of one physical experiment?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Four-velocity from proper time",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <i>dτ=dt/γ</i> for a massive particle.</p><p><b>(b) (3 points)</b> Obtain all components of four-velocity.</p><p><b>(c) (3 points)</b> Verify its invariant normalization.</p><p><b>(d) (3 points)</b> Relate four-velocity to an accelerometer or clock measurement and state the photon caveat.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive <i>dτ=dt/γ</i> for a massive particle.</p><p><b>(b) (3 points)</b> Obtain all components of four-velocity.</p><p><b>(c) (3 points)</b> Verify its invariant normalization.</p><p><b>(d) (3 points)</b> Relate four-velocity to an accelerometer or clock measurement and state the photon caveat.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 16,
    "title": "Four-momentum and mass shell",
-   "prompt": "<p><b>(a) (3 points)</b> Construct four-momentum from four-velocity.</p><p><b>(b) (3 points)</b> Derive the mass-shell invariant.</p><p><b>(c) (3 points)</b> Take nonrelativistic and massless limits.</p><p><b>(d) (3 points)</b> Explain why energy and momentum must be conserved together.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Construct four-momentum from four-velocity.</p><p><b>(b) (3 points)</b> Derive the mass-shell invariant.</p><p><b>(c) (3 points)</b> Take nonrelativistic and massless limits.</p><p><b>(d) (3 points)</b> Explain why energy and momentum must be conserved together.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Timelike, null, and spacelike data",
-   "prompt": "<p><b>(a) (3 points)</b> Compute the interval for two events.</p><p><b>(b) (3 points)</b> Find a frame in which timelike-separated events share a place or spacelike-separated events share a time.</p><p><b>(c) (3 points)</b> Explain why no subluminal signal joins spacelike events.</p><p><b>(d) (3 points)</b> Discuss which temporal orderings are invariant.</p>"
+   "prompt": "<p>Consider three pairs of events with separations <span class=\"fl-inline\">(c\\Delta t,\\Delta x)</span> equal to <span class=\"fl-inline\">(5,3)</span>, <span class=\"fl-inline\">(4,4)</span> and <span class=\"fl-inline\">(3,5)</span> in meters. The transverse separations vanish.</p><p><b>(a) (3 points)</b> Compute and classify each interval.</p><p><b>(b) (3 points)</b> Find the boost that brings the timelike pair to the same place and the boost that makes the spacelike pair simultaneous.</p><p><b>(c) (3 points)</b> Explain why no subluminal signal joins the spacelike pair.</p><p><b>(d) (3 points)</b> Which event orderings are invariant under physical boosts?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
