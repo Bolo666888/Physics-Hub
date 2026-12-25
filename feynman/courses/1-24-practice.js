@@ -25,7 +25,7 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-03",
    "page": 5,
-   "prompt": "<p>For the steady motion <i>x=x<sub>0</sub>cos(ω t-φ)</i> of an oscillator with viscous force <i>-c(d(x)/dt)</i>, what average power is dissipated?</p>",
+   "prompt": "<p>For the steady motion <i>x=x<sub>0</sub>cos(ω t-φ)</i> of an oscillator with viscous force <span class=\"fl-inline\">-c\\dot x</span>, what average power is dissipated?</p>",
    "choices": [
     "<i>(1)/(2)cω<sup>2</sup>x<sub>0</sub><sup>2</sup></i>",
     "<i>cω x<sub>0</sub></i>",
@@ -91,7 +91,7 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-09",
    "page": 6,
-   "prompt": "<p>For <i>m(d²(x)/dt²)+c(d(x)/dt)+kx=0</i>, the exact energy rate is</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=0</span>, the exact energy rate is</p>",
    "choices": [
     "<i>+cv<sup>2</sup></i>.",
     "<i>-cx<sup>2</sup></i>.",
@@ -560,7 +560,7 @@ Feynman.add('1-24', 'practice', {
    "id": "FRQ-02",
    "page": 16,
    "title": "Driven-oscillator averages and quality factor",
-   "prompt": "<p>A mechanical oscillator obeys <i>m(d²(x)/dt²)+c(d(x)/dt)+mω<sub>0</sub><sup>2</sup>x=F(t)</i>. Its steady response is <i>x(t)=Re[x̂ e<sup>iω t</sup>]</i>, where <i>m=0.500 kg</i>, <i>ω<sub>0</sub>=20.0 rad s<sup>−1</sup></i>, <i>c=0.400 N s m<sup>−1</sup></i>, <i>ω=18.0 rad s<sup>−1</sup></i>, and <i>x<sub>0</sub>=|x̂|=0.0300 m</i>.</p><p><b>(a) (3 points)</b> Derive <i>mean(x<sup>2</sup>)=|x̂|<sup>2</sup>/2</i>. Explain why taking <i>Re[(x̂ e<sup>iω t</sup>)<sup>2</sup>]</i> is not a valid substitute for squaring the physical displacement.</p><p><b>(b) (3 points)</b> Calculate the cycle-average stored mechanical energy and the average power dissipated by viscous damping.</p><p><b>(c) (3 points)</b> With <i>γ=c/m</i>, calculate the energy-defined <i>Q</i> at the stated drive frequency and the corresponding resonant value. Interpret their closeness.</p><p><b>(d) (3 points)</b> In the electrical analogue, a resistor <i>R=12.0 Ω</i> carries sinusoidal current with peak amplitude <i>I<sub>0</sub>=0.250 A</i> at <i>f=1.00 kHz</i>. Calculate its average heating power and energy dissipated per cycle, then state the energy/work-per-cycle definition of <i>Q</i>.</p>"
+   "prompt": "<p>A mechanical oscillator obeys <span class=\"fl-inline\">m\\ddot x+c\\dot x+m\\omega_0^2x=F(t)</span>. Its steady response is <i>x(t)=Re[x̂ e<sup>iω t</sup>]</i>, where <i>m=0.500 kg</i>, <i>ω<sub>0</sub>=20.0 rad s<sup>−1</sup></i>, <i>c=0.400 N s m<sup>−1</sup></i>, <i>ω=18.0 rad s<sup>−1</sup></i>, and <i>x<sub>0</sub>=|x̂|=0.0300 m</i>.</p><p><b>(a) (3 points)</b> Derive <i>mean(x<sup>2</sup>)=|x̂|<sup>2</sup>/2</i>. Explain why taking <i>Re[(x̂ e<sup>iω t</sup>)<sup>2</sup>]</i> is not a valid substitute for squaring the physical displacement.</p><p><b>(b) (3 points)</b> Calculate the cycle-average stored mechanical energy and the average power dissipated by viscous damping.</p><p><b>(c) (3 points)</b> With <i>γ=c/m</i>, calculate the energy-defined <i>Q</i> at the stated drive frequency and the corresponding resonant value. Interpret their closeness.</p><p><b>(d) (3 points)</b> In the electrical analogue, a resistor <i>R=12.0 Ω</i> carries sinusoidal current with peak amplitude <i>I<sub>0</sub>=0.250 A</i> at <i>f=1.00 kHz</i>. Calculate its average heating power and energy dissipated per cycle, then state the energy/work-per-cycle definition of <i>Q</i>.</p>"
   },
   {
    "id": "FRQ-03",
@@ -572,7 +572,7 @@ Feynman.add('1-24', 'practice', {
    "id": "FRQ-04",
    "page": 16,
    "title": "Damped energy law",
-   "prompt": "<p>For <i>m(d²(x)/dt²)+c(d(x)/dt)+kx=0</i>:</p><p><b>(a) (3 points)</b> Derive <i>dE/dt=-c(d(x)/dt)<sup>2</sup></i>.</p><p><b>(b) (3 points)</b> Explain where in a cycle instantaneous loss is greatest and zero.</p><p><b>(c) (3 points)</b> Relate an <i>e<sup>−β t</sup></i> amplitude envelope to the weak-damping energy envelope.</p><p><b>(d) (3 points)</b> Describe a peak-data plot that tests exponential decay and two causes of curvature.</p>"
+   "prompt": "<p>For <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=0</span>:</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">dE/dt=-c\\dot x^2</span>.</p><p><b>(b) (3 points)</b> Explain where in a cycle instantaneous loss is greatest and zero.</p><p><b>(c) (3 points)</b> Relate an <i>e<sup>−β t</sup></i> amplitude envelope to the weak-damping energy envelope.</p><p><b>(d) (3 points)</b> Describe a peak-data plot that tests exponential decay and two causes of curvature.</p>"
   },
   {
    "id": "FRQ-05",

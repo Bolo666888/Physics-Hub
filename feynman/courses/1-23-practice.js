@@ -93,16 +93,16 @@ Feynman.add('1-23', 'practice', {
    "page": 6,
    "prompt": "<p>Which equation models a viscously damped mass driven sinusoidally?</p>",
    "choices": [
-    "<i>m(d²(x)/dt²)-kx=c(d(x)/dt)</i>",
-    "<i>m(d(x)/dt)+kx=F<sub>0</sub>cosω t</i>",
-    "<i>m(d²(x)/dt²)+cx<sup>2</sup>+kx=0</i>",
-    "<i>m(d²(x)/dt²)+c(d(x)/dt)+kx=F<sub>0</sub>cosω t</i>"
+    "<span class=\"fl-inline\">m\\ddot x-kx=c\\dot x</span>",
+    "<span class=\"fl-inline\">m\\dot x+kx=F_0\\cos\\omega t</span>",
+    "<span class=\"fl-inline\">m\\ddot x+cx^2+kx=0</span>",
+    "<span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=F_0\\cos\\omega t</span>"
    ]
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>What are the SI units of <i>c</i> in the force <i>-c(d(x)/dt)</i>?</p>",
+   "prompt": "<p>What are the SI units of <i>c</i> in the force <span class=\"fl-inline\">-c\\dot x</span>?</p>",
    "choices": [
     "<i>N s m<sup>−1</sup></i>",
     "<i>N m<sup>−1</sup></i>",
@@ -572,7 +572,7 @@ Feynman.add('1-23', 'practice', {
    "id": "FRQ-04",
    "page": 15,
    "title": "Limiting behavior",
-   "prompt": "<p>For <i>m(d²(x)/dt²)+c(d(x)/dt)+kx=F<sub>0</sub>cosω t</i>, use the exact complex response.</p><p><b>(a) (3 points)</b> Derive the low-frequency amplitude and phase limits.</p><p><b>(b) (3 points)</b> Evaluate amplitude and phase at <i>ω<sub>0</sub>=√(k/m)</i>.</p><p><b>(c) (3 points)</b> Derive the leading high-frequency amplitude and phase limits.</p><p><b>(d) (3 points)</b> Explain physically which term balances the drive in each regime and identify one limitation of the viscous linear model.</p>"
+   "prompt": "<p>For <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=F_0\\cos\\omega t</span>, use the exact complex response.</p><p><b>(a) (3 points)</b> Derive the low-frequency amplitude and phase limits.</p><p><b>(b) (3 points)</b> Evaluate amplitude and phase at <i>ω<sub>0</sub>=√(k/m)</i>.</p><p><b>(c) (3 points)</b> Derive the leading high-frequency amplitude and phase limits.</p><p><b>(d) (3 points)</b> Explain physically which term balances the drive in each regime and identify one limitation of the viscous linear model.</p>"
   },
   {
    "id": "FRQ-05",
