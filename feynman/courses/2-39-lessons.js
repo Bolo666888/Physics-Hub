@@ -35,6 +35,17 @@ Feynman.add('2-39', 'lessons', [
    {
     "body": "<p>Strain gauges, digital image correlation, photoelastic models, seismology, and finite-element calculations all reconstruct or approximate this local symmetric field before a material law is applied.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-39T-05-12.webp\" alt=\"Strain Tensor · the symmetric strain tensor separates stretch, compression, and shear\"></button><figcaption>A displacement gradient separates into symmetric strain and antisymmetric rigid rotation.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Near one point a measured displacement in Cartesian coordinates is <span class=\"fl-inline\">u_x=0.002x+0.004y</span>, <span class=\"fl-inline\">u_y=-0.002x-0.001y</span> and <span class=\"fl-inline\">u_z=-0.001z</span>. Does a small marked cube keep its shape or volume?</p><p>The three diagonal derivatives give edge strains of <span class=\"fl-inline\">0.002,-0.001,-0.001</span>. Their sum is zero, so to first order the volume is unchanged. The mixed derivatives must be averaged to isolate the shear strain.</p><span class=\"fl-display\">e_{xy}=\\tfrac12(0.004-0.002)=0.001.</span><p>The angle between the original <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> edges decreases by approximately <span class=\"fl-inline\">2e_{xy}=0.002</span> radians. Both the unequal edge changes and the altered angle distort the cube. The other half of the displacement gradient, its antisymmetric part, describes a local rotation.</p>",
+    "heading": "Worked example - Distinguishing distortion from a volume change",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Add the displacement <span class=\"fl-inline\">(-0.003y,0.003x,0)</span> to the measured field. What changes in the strain and in the local rotation?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The added cross derivatives are equal and opposite, so they cancel in the strain. All three added diagonal derivatives also vanish. The added motion is a small positive rotation through 0.003 radians about <span class=\"fl-inline\">z</span>, canceling the original local rotation to first order.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-39', 'lessons', [
    {
     "body": "<p>Once measured, the stiffness tensor predicts multiaxial stress, acoustic speeds, energy storage, anisotropic deformation, and which specimen orientations are stiffest or most compliant.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-39T-07-14.webp\" alt=\"Elasticity Tensor · the symmetric strain tensor separates stretch, compression, and shear\"></button><figcaption>The fourth-rank stiffness maps six strains to six stresses, with energy and symmetry reducing its components.</figcaption></figure><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-39T-07-15.webp\" alt=\"Isotropic Moduli · stress · strain · slope measures stiffness; unloading reveals whether deformation is elastic\"></button><figcaption>Two independent isotropic moduli connect Lamé, bulk, shear, Young, and Poisson descriptions.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Suppose a report gives <span class=\"fl-inline\">\\sigma_x=Ae_x+Be_y</span> and <span class=\"fl-inline\">\\sigma_y=Ce_x+De_y</span> for two independently controlled normal strains. How can two different loading paths test whether a reversible strain energy exists?</p><p>First raise <span class=\"fl-inline\">e_x</span> from zero to <span class=\"fl-inline\">a</span> at <span class=\"fl-inline\">e_y=0</span>, then raise <span class=\"fl-inline\">e_y</span> to <span class=\"fl-inline\">b</span> at fixed <span class=\"fl-inline\">e_x=a</span>. The work per volume is the integral of each stress against its own strain increment.</p><span class=\"fl-display\">W_{xy}=\\tfrac12Aa^2+Cab+\\tfrac12Db^2.</span><p>Starting with the <span class=\"fl-inline\">y</span> strain instead gives</p><span class=\"fl-display\">W_{yx}=\\tfrac12Db^2+Bab+\\tfrac12Aa^2.</span><p>A single energy at the final strain requires <span class=\"fl-inline\">B=C</span>. This is a concrete instance of the symmetry that exchanges the two index pairs of the elastic tensor. It still allows <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">D</span> to differ in an anisotropic solid.</p>",
+    "heading": "Worked example - Testing whether measured stiffnesses can store elastic energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If <span class=\"fl-inline\">C-B=2.0</span> GPa and <span class=\"fl-inline\">a=b=0.001</span>, what work density would the two paths disagree by? What should be checked?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The difference is <span class=\"fl-inline\">(C-B)ab=2000\\,\\mathrm{J/m^3}</span>. Check the calibration and definitions of the measured components. If the difference persists, the assumed model of a passive reversible solid with stresses determined by this strain alone needs reconsideration.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-39', 'lessons', [
    {
     "body": "<p>Earthquake <i>P</i>- and <i>S</i>-waves, ultrasonic testing, acoustic microscopy, resonators, and numerical structural dynamics infer material properties from propagation and reflection of these modes.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-39T-09-13.webp\" alt=\"Elastic Waves · elastic disturbances propagate as longitudinal or transverse waves\"></button><figcaption>Divergence-free and curl-free displacement parts propagate as transverse and longitudinal elastic waves.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A disturbance in a homogeneous solid launches a longitudinal pulse at 6.0 km/s and a transverse pulse at 3.5 km/s. Both travel directly to a receiver. The slower pulse arrives 5.0 s later. Can the distance be obtained without knowing the launch time?</p><p>Write each arrival as the common launch time plus distance divided by speed. Subtract the earlier arrival from the later one to eliminate the unknown time.</p><span class=\"fl-display\">\\begin{aligned}\\Delta t&amp;=d\\left(\\frac1{c_T}-\\frac1{c_L}\\right),\\\\d&amp;=\\frac{5.0}{1/3.5-1/6.0}\\,\\mathrm{km}=42\\,\\mathrm{km}.\\end{aligned}</span><p>The transit times are 7.0 s and 12 s. Their difference checks the observation. Real layered media can bend the paths differently, in which case each transit time has to be integrated along its own ray.</p>",
+    "heading": "Worked example - Using two pulse arrivals to find a distance",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Would one reliable distance locate the source uniquely in three dimensions? What additional information could help?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>One distance constrains the source to a sphere centered on the receiver. Independent distances from other receivers reduce that set. Three spheres can still intersect in two points, so another receiver or knowledge of which side of a plane contains the source can resolve the ambiguity.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-39', 'lessons', [
    {
     "body": "<p>Creep-resistant turbines, polymer seals, earthquake damping, metal forming, bone mechanics, packaging films, and safe brittle structures all require a model beyond ideal Hooke law.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-39T-11-14.webp\" alt=\"Nonelastic Curve · stress · strain · slope measures stiffness; unloading reveals whether deformation is elastic\"></button><figcaption>Loading, unloading, yield, hysteresis, creep, relaxation, and fracture occupy distinct response regimes.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A wire 1.5 m long reaches an engineering strain of 0.0060 under a tensile stress of 240 MPa. On unloading, the curve follows a straight line with slope 200 GPa until the stress is zero. How much extension disappears and how much remains?</p><p>The recoverable strain equals the stress drop divided by the unloading slope. It need not equal the full strain attained during loading.</p><span class=\"fl-display\">\\begin{aligned}e_{\\rm rec}&amp;=\\frac{240\\times10^6}{200\\times10^9}=0.0012,\\\\e_{\\rm rem}&amp;=0.0060-0.0012=0.0048.\\end{aligned}</span><p>Of the original 9.0 mm extension, 1.8 mm disappears and 7.2 mm remains. If that extension persists after waiting, the wire has a permanent set. Time-dependent recovery would call for a more detailed description.</p>",
+    "heading": "Worked example - Reading a permanent set from an unloading curve",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Can the energy returned on unloading be calculated from the data? Can the total dissipated energy be found as well?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The triangular unloading area is <span class=\"fl-inline\">\\tfrac12(240\\,\\mathrm{MPa})(0.0012)=144\\,\\mathrm{kJ/m^3}</span>. The loading curve is needed to determine the work supplied. Separating dissipation from changes of internal stored energy may require additional measurements after plastic deformation.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-39', 'lessons', [
    {
     "body": "<p>Atomistic calculations, density-functional perturbations, molecular dynamics, and lattice models all extract elastic tensors by the same energy-curvature principle, with increasingly realistic interatomic physics.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-39T-13-24.webp\" alt=\"Elastic Constants · stress · strain · slope measures stiffness; unloading reveals whether deformation is elastic\"></button><figcaption>Projected extensions of axial and diagonal lattice bonds generate quadratic continuum stiffness.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A square network consists of unstressed springs of length <span class=\"fl-inline\">a</span> along its horizontal and vertical edges, with freely rotating joints. Shear the top of each cell sideways by <span class=\"fl-inline\">\\gamma a</span> relative to its bottom. Does the network have a nonzero linear shear modulus?</p><p>Horizontal edges retain their length. Each vertical edge becomes a sloping segment of length <span class=\"fl-inline\">a\\sqrt{1+\\gamma^2}</span>. Its extension starts at second order in the shear.</p><span class=\"fl-display\">\\Delta\\ell\\simeq\\frac{a\\gamma^2}{2},\\qquad U_b\\simeq\\frac{ka^2\\gamma^4}{8}.</span><p>The elastic energy lacks a term proportional to <span class=\"fl-inline\">\\gamma^2</span>, so the linear shear modulus is zero. The network can resist axial extension while remaining very soft in shear. This prediction exposes what is missing from an edge-only spring model.</p>",
+    "heading": "Worked example - A square lattice with no resistance to small shear",
+    "kind": "example"
+   },
+   {
+    "body": "<p>How would an unstressed spring along a rising diagonal change the leading power of the energy in <span class=\"fl-inline\">\\gamma</span>?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The diagonal has length <span class=\"fl-inline\">a\\sqrt{(1+\\gamma)^2+1}</span>. To first order its extension is <span class=\"fl-inline\">a\\gamma/\\sqrt2</span>, so its energy starts at <span class=\"fl-inline\">ka^2\\gamma^2/4</span>. A quadratic energy restores a finite linear shear stiffness for the imposed deformation.</p>"
    }
   ]
  },
