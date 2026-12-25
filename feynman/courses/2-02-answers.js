@@ -2,42 +2,82 @@ Feynman.add('2-02', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 4,
-  "why": "<p>An equation such as <span class=\"fl-inline\">\\nabla^2T=0</span> admits both constant and nonconstant solutions. The shape of the body and the temperatures or fluxes specified on its surface restrict which solution applies. Predicting scale, symmetries and a simple limiting case gives a physical check on any calculation.</p>"
+  "why": "<p>An equation such as <span class=\"fl-inline\">\\nabla^2T=0</span> admits both constant and nonconstant solutions. The shape of the body and the temperatures or fluxes specified on its surface restrict which solution applies. Predicting scale, symmetries and a simple limiting case gives a physical check on any calculation.</p>",
+  "other": {
+   "A": "<p>A constant may solve the local differential equation but cannot match two faces held at different temperatures.</p>",
+   "B": "<p>A boundary can break a symmetry of the equation. A hot spot on one side of a sphere selects a direction.</p>",
+   "C": "<p>Simplicity of the coordinate expression depends on the chosen axes. Agreement with physical boundary data is independent of that choice.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Knowing the symbols tells you what a program claims to solve. A smooth curve can still come from the wrong boundary condition or an inaccurate grid. Compare with a known case, check units and boundary values, then refine the grid to see whether the result settles.</p>"
+  "why": "<p>Knowing the symbols tells you what a program claims to solve. A smooth curve can still come from the wrong boundary condition or an inaccurate grid. Compare with a known case, check units and boundary values, then refine the grid to see whether the result settles.</p>",
+  "other": {
+   "B": "<p>Interpolation reuses the same computed temperatures. It can hide a sharp error near an edge without correcting it.</p>",
+   "C": "<p>A change in variable names leaves every computed value and every discrepancy intact.</p>",
+   "D": "<p>Separate normalizations can conceal a wrong overall temperature difference or a boundary mismatch.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 5,
-  "why": "<p>A thermometer at one physical point reads one temperature. Rotating the spatial axes changes the coordinates used to label that point. The formula for <span class=\"fl-inline\">T(x,y,z)</span> may change under that relabeling, while the temperature reading stays the same.</p>"
+  "why": "<p>A thermometer at one physical point reads one temperature. Rotating the spatial axes changes the coordinates used to label that point. The formula for <span class=\"fl-inline\">T(x,y,z)</span> may change under that relabeling, while the temperature reading stays the same.</p>",
+  "other": {
+   "A": "<p>A scalar has one value at each point. Temperatures at two different locations in the solid can differ.</p>",
+   "B": "<p>The axes can rotate without changing the temperature at the fixed position of the sensor.</p>",
+   "D": "<p>The direction of steepest temperature increase belongs to <span class=\"fl-inline\">\\nabla T</span>. Its magnitude has units of kelvins per metre and measures a slope.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Scalar describes how a value transforms at a fixed point. It places no requirement on values at other points. Two electrodes can maintain different values of the scalar potential <span class=\"fl-inline\">V</span>. The gradient then supplies direction through <span class=\"fl-inline\">\\mathbf E=-\\nabla V</span> in electrostatics.</p>"
+  "why": "<p>Scalar describes how a value transforms at a fixed point. It places no requirement on values at other points. Two electrodes can maintain different values of the scalar potential <span class=\"fl-inline\">V</span>. The gradient then supplies direction through <span class=\"fl-inline\">\\mathbf E=-\\nabla V</span> in electrostatics.</p>",
+  "other": {
+   "A": "<p>The components belong to the gradient of the potential. Potential itself is one number at a point for a fixed reference.</p>",
+   "B": "<p>A single constant throughout the gap would imply <span class=\"fl-inline\">\\mathbf E=-\\nabla V=\\mathbf0</span> there. Electrodes at different potentials cannot give this map.</p>",
+   "D": "<p>Changing the viewing direction at fixed position and potential reference leaves the scalar value unchanged.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The heat-flow vector <span class=\"fl-inline\">\\mathbf h</span> gives energy per time per area perpendicular to the flow. On a tilted patch, only the component across the patch contributes. Reversing the chosen normal reverses the sign of this contribution.</p><span class=\"fl-display\">\\frac{dP}{dA}=\\mathbf h\\cdot\\hat{\\mathbf n}</span>"
+  "why": "<p>The heat-flow vector <span class=\"fl-inline\">\\mathbf h</span> gives energy per time per area perpendicular to the flow. On a tilted patch, only the component across the patch contributes. Reversing the chosen normal reverses the sign of this contribution.</p><span class=\"fl-display\">\\frac{dP}{dA}=\\mathbf h\\cdot\\hat{\\mathbf n}</span>",
+  "other": {
+   "A": "<p>This value would predict positive flow even through a patch parallel to the heat flow.</p>",
+   "B": "<p>The cross product has magnitude <span class=\"fl-inline\">|\\mathbf h|\\sin\\theta</span>, which selects the component in the plane of the patch.</p>",
+   "C": "<p>Absolute value erases the difference between flow along the chosen normal and flow against it.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 7,
-  "why": "<p>For uniform velocity <span class=\"fl-inline\">\\mathbf v</span> and flat area <span class=\"fl-inline\">A</span>, the volume crossing per time is <span class=\"fl-inline\">Av\\cos\\theta</span>, where <span class=\"fl-inline\">\\theta</span> is measured from the normal. Rotating the normal from parallel to perpendicular changes the projection from <span class=\"fl-inline\">v</span> to zero, at fixed speed.</p>"
+  "why": "<p>For uniform velocity <span class=\"fl-inline\">\\mathbf v</span> and flat area <span class=\"fl-inline\">A</span>, the volume crossing per time is <span class=\"fl-inline\">Av\\cos\\theta</span>, where <span class=\"fl-inline\">\\theta</span> is measured from the normal. Rotating the normal from parallel to perpendicular changes the projection from <span class=\"fl-inline\">v</span> to zero, at fixed speed.</p>",
+  "other": {
+   "B": "<p>The expression <span class=\"fl-inline\">Av</span> assumes the velocity is parallel to the chosen normal. After the turn the two are perpendicular.</p>",
+   "C": "<p>A negative value of this size requires motion directly opposite the chosen normal. Tangential flow crosses neither way.</p>",
+   "D": "<p>Contact on both sides supplies no factor of one half. The flux counts fluid that passes from one side to the other.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Move a short distance along any tangent of an isotherm. The first-order change is <span class=\"fl-inline\">dT=\\nabla T\\cdot d\\mathbf r=0</span>. A nonzero vector perpendicular to every tangent lies along the surface normal. Its sense points toward hotter material.</p>"
+  "why": "<p>Move a short distance along any tangent of an isotherm. The first-order change is <span class=\"fl-inline\">dT=\\nabla T\\cdot d\\mathbf r=0</span>. A nonzero vector perpendicular to every tangent lies along the surface normal. Its sense points toward hotter material.</p>",
+  "other": {
+   "B": "<p>Along an isotherm the temperature stays constant. A tangent displacement therefore has zero first-order temperature change.</p>",
+   "C": "<p>This points along <span class=\"fl-inline\">-\\nabla T</span>, the direction of steepest decrease and of conductive heat flow in an isotropic material.</p>",
+   "D": "<p>A nonzero gradient cannot point in every direction in a tangent plane. Its dot product with each tangent vanishes.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 8,
-  "why": "<p>A tangent displacement on an equipotential has zero first-order change in <span class=\"fl-inline\">V</span>. If a nonzero gradient lay along that tangent, the dot product with the displacement would give a nonzero change. For a point charge the equipotentials are spheres and the gradients are radial.</p>"
+  "why": "<p>A tangent displacement on an equipotential has zero first-order change in <span class=\"fl-inline\">V</span>. If a nonzero gradient lay along that tangent, the dot product with the displacement would give a nonzero change. For a point charge the equipotentials are spheres and the gradients are radial.</p>",
+  "other": {
+   "B": "<p>The electric field of a point charge is radial. A stationary probe experiences a radial force whenever its charge is nonzero.</p>",
+   "C": "<p>Equipotential means equal values on one surface. For the usual reference at infinity a charged source gives <span class=\"fl-inline\">V=kq/r</span> on a sphere of finite radius.</p>",
+   "D": "<p>The radial derivative is <span class=\"fl-inline\">-kq/r^2</span> while every tangential derivative is zero. The direction of the displacement matters.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",
