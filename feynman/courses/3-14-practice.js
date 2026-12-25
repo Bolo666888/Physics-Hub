@@ -9,40 +9,44 @@ Feynman.add('3-14', 'practice', {
     "Occupied states with opposite velocities cancel, and no nearby unoccupied states accept a small shift.",
     "The filled band contains no electrons and therefore no charge.",
     "All occupied states have the same velocity but opposite charge."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What is a conduction-band electron?</p>",
+   "prompt": "<p>In a lightly excited intrinsic semiconductor, which description fits a conduction-band electron?</p>",
    "choices": [
     "A missing valence state with positive effective charge.",
     "An occupied state in a band that is otherwise nearly empty.",
     "A fixed ionized donor that cannot move through the lattice.",
     "Every electron in a completely filled core band."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>What is the two-carrier conductivity in the low-field model?</p>",
    "choices": [
-    "<i>σ=e(nμ<sub>n</sub>+pμ<sub>p</sub>)</i>",
-    "The difference <i>e(nμ<sub>n</sub>-pμ<sub>p</sub>)</i>, which can make conductivity negative",
-    "<i>σ=n+p</i> without charge or mobility",
-    "<i>σ=e/(nμ<sub>n</sub>+pμ<sub>p</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">\\sigma=e(n\\mu_n+p\\mu_p)</span>",
+    "<span class=\"fl-inline\">\\sigma=e(n\\mu_n-p\\mu_p)</span>",
+    "<span class=\"fl-inline\">\\sigma=n+p</span>",
+    "<span class=\"fl-inline\">\\sigma=e/(n\\mu_n+p\\mu_p)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
    "prompt": "<p>What does mobility equal in the simple relaxation-time model?</p>",
    "choices": [
-    "The inverse expression <i>m<sup>*</sup>/(|q|τ)</i>, which is resistive rather than mobility-like",
-    "<i>μ=|q|τ/m<sup>*</sup></i>",
-    "<i>μ=|q|m<sup>*</sup>τ</i>",
-    "<i>μ=τ/|q|</i>"
-   ]
+    "<span class=\"fl-inline\">\\mu=m^*/(|q|\\tau)</span>",
+    "<span class=\"fl-inline\">\\mu=|q|\\tau/m^*</span>",
+    "<span class=\"fl-inline\">\\mu=|q|m^*\\tau</span>",
+    "<span class=\"fl-inline\">\\mu=\\tau/|q|</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('3-14', 'practice', {
     "Their signs require one density to be negative.",
     "They are unrelated equilibrium variables.",
     "They are equal because thermal excitation creates electron-hole pairs."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -278,13 +283,14 @@ Feynman.add('3-14', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>What changes when one valence-band electron is removed?</p>",
+   "prompt": "<p>What changes when one electron is removed from a filled valence band?</p>",
    "choices": [
     "The crystal gains a real positron from the vacuum.",
     "Every remaining valence electron stops responding.",
     "The missing contribution can be represented as a mobile positive hole.",
     "The conduction band must become completely full."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
@@ -295,29 +301,32 @@ Feynman.add('3-14', 'practice', {
     "A free positive elementary particle unrelated to band filling.",
     "An additional conduction electron.",
     "A literal empty cavity between atoms."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>If the hole density vanishes, what remains?</p>",
+   "prompt": "<p>In the low-field drift model, what does the conductivity reduce to when the hole contribution can be neglected?</p>",
    "choices": [
-    "<i>σ=epμ<sub>p</sub></i>",
-    "Zero conductivity for every n.",
-    "<i>σ=enμ<sub>n</sub></i>",
-    "<i>σ=n/e</i>"
-   ]
+    "<span class=\"fl-inline\">\\sigma=ep\\mu_p</span>",
+    "<span class=\"fl-inline\">\\sigma=0</span> for every <span class=\"fl-inline\">n</span>",
+    "<span class=\"fl-inline\">\\sigma=en\\mu_n</span>",
+    "<span class=\"fl-inline\">\\sigma=n/e</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What happens to mobility if collision time increases at fixed mass?</p>",
+   "prompt": "<p>At fixed charge and effective mass, how does the mobility change when the momentum relaxation time increases?</p>",
    "choices": [
     "It decreases.",
     "It changes sign.",
     "It becomes independent of scattering.",
     "It increases."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
@@ -328,7 +337,8 @@ Feynman.add('3-14', 'practice', {
     "It remains exactly fixed.",
     "It rises strongly because excitation across the gap becomes more likely.",
     "It becomes a voltage."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",

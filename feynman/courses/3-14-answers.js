@@ -2,51 +2,51 @@ Feynman.add('3-14', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Current is the sum over occupied charge-velocity contributions, constrained by available states. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>In a band with <span class=\"fl-inline\">E(\\mathbf k)=E(-\\mathbf k)</span>, velocities are opposite at opposite wave vectors. The two occupied states contribute <span class=\"fl-inline\">-e[\\mathbf v(\\mathbf k)+\\mathbf v(-\\mathbf k)]/\\mathcal V=0</span>. A filled band contains every partner, leaving no vacant states for a small shift of the distribution.</p>",
   "other": {
-   "A": "<p>Band electrons are extended Bloch states and can have nonzero individual velocities; cancellation, not immobility, removes the total current. Current is the sum over occupied charge-velocity contributions, constrained by available states.</p>",
-   "C": "<p>A filled band contains its maximum allowed electron occupancy, not zero electrons. Current is the sum over occupied charge-velocity contributions, constrained by available states.</p>",
-   "D": "<p>The paired states have opposite velocities and the same electron charge, so their currents cancel. Current is the sum over occupied charge-velocity contributions, constrained by available states.</p>"
+   "A": "<p>Band electrons are extended Bloch states and can have nonzero individual velocities; cancellation, not immobility, removes the total current.</p>",
+   "C": "<p>A filled band contains its maximum allowed electron occupancy, not zero electrons.</p>",
+   "D": "<p>The paired states have opposite velocities and the same electron charge, so their currents cancel.</p>"
   }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Electron and hole quasiparticles are defined relative to the occupancies of different bands. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Promoting an electron across the gap occupies a state of the nearly empty upper band. A weak field can change that electron’s motion because neighboring states are available. The vacancy left in the lower band is counted separately.</p>",
   "other": {
-   "A": "<p>A missing valence state is the definition of a hole, not a conduction electron. Electron and hole quasiparticles are defined relative to the occupancies of different bands.</p>",
-   "C": "<p>An ionized donor core is fixed in the lattice and is not the mobile band state. Electron and hole quasiparticles are defined relative to the occupancies of different bands.</p>",
-   "D": "<p>Deep electrons in a completely filled core band do not define the sparse conduction carrier. Electron and hole quasiparticles are defined relative to the occupancies of different bands.</p>"
+   "A": "<p>A missing valence state is the definition of a hole, not a conduction electron.</p>",
+   "C": "<p>An ionized donor core is fixed in the lattice and is not the mobile band state.</p>",
+   "D": "<p>Deep electrons in a completely filled core band do not define the sparse conduction carrier.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Electron and hole conventional currents add even though their particle drift directions differ. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Take <span class=\"fl-inline\">e&gt;0</span> and positive mobilities. Electrons drift opposite to the field, so their negative charge makes their current parallel to it. Holes drift along the field.</p><span class=\"fl-display\">j=(-e)n(-\\mu_n E)+ep\\mu_p E.</span><p>Dividing by <span class=\"fl-inline\">E</span> gives <span class=\"fl-inline\">\\sigma=e(n\\mu_n+p\\mu_p)</span>. Both contributions are nonnegative.</p>",
   "other": {
-   "B": "<p>Electron and hole conventional currents add; subtracting them could make the passive conductivity negative. Electron and hole conventional currents add even though their particle drift directions differ.</p>",
-   "C": "<p>A density sum omits the elementary charge and mobility factors and has the wrong units. Electron and hole conventional currents add even though their particle drift directions differ.</p>",
-   "D": "<p>This reciprocal has resistivity-like behavior and does not equal conductivity. Electron and hole conventional currents add even though their particle drift directions differ.</p>"
+   "B": "<p>Electron and hole conventional currents add; subtracting them could make the passive conductivity negative.</p>",
+   "C": "<p>A density sum omits the elementary charge and mobility factors and has the wrong units.</p>",
+   "D": "<p>The proposed ratio decreases when either carrier density increases. With fixed mobilities, the conductivity must increase with the number of carriers.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Drift speed accumulated between collisions is proportional to force times relaxation time divided by mass. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>In steady drift the electric force balances the momentum lost to scattering per unit time, <span class=\"fl-inline\">qE=m^*v_d/\\tau</span>. Mobility is the magnitude of the response per unit field.</p><span class=\"fl-display\">\\mu=\\frac{|v_d|}{|E|}=\\frac{|q|\\tau}{m^*}.</span><p>The absolute value keeps <span class=\"fl-inline\">\\mu</span> positive for either carrier sign.</p>",
   "other": {
-   "A": "<p>This is proportional to the inverse mobility and has the wrong response to a longer relaxation time. Drift speed accumulated between collisions is proportional to force times relaxation time divided by mass.</p>",
-   "C": "<p>Multiplying by mass predicts heavier carriers move more easily, opposite the acceleration relation. Drift speed accumulated between collisions is proportional to force times relaxation time divided by mass.</p>",
-   "D": "<p>Tau divided by charge omits effective mass and has incompatible units. Drift speed accumulated between collisions is proportional to force times relaxation time divided by mass.</p>"
+   "A": "<p>This is proportional to the inverse mobility and has the wrong response to a longer relaxation time.</p>",
+   "C": "<p>Multiplying by mass predicts heavier carriers move more easily, opposite the acceleration relation.</p>",
+   "D": "<p>Tau divided by charge omits effective mass and has incompatible units.</p>"
   }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Pair creation supplies equal populations and Boltzmann activation controls their magnitude. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Each promotion across the gap adds one conduction electron and one valence hole. Recombination removes one of each. In a neutral intrinsic crystal there is no net ionized dopant charge, so <span class=\"fl-inline\">n=p</span>. Combining this with <span class=\"fl-inline\">np=n_i^2</span> gives <span class=\"fl-inline\">n=p=n_i</span>.</p>",
   "other": {
-   "A": "<p>The mobile electron density is not automatically the atomic density; only thermally promoted electrons occupy the conduction band. Pair creation supplies equal populations and Boltzmann activation controls their magnitude.</p>",
-   "B": "<p>Carrier density is nonnegative; charge sign does not make n or p negative. Pair creation supplies equal populations and Boltzmann activation controls their magnitude.</p>",
-   "C": "<p>Thermal pair creation links n and p instead of leaving them unrelated. Pair creation supplies equal populations and Boltzmann activation controls their magnitude.</p>"
+   "A": "<p>The mobile electron density is not automatically the atomic density; only thermally promoted electrons occupy the conduction band.</p>",
+   "B": "<p>Carrier density is nonnegative; charge sign does not make n or p negative.</p>",
+   "C": "<p>Thermal pair creation links n and p instead of leaving them unrelated.</p>"
   }
  },
  "MCQ-06": {
@@ -252,51 +252,51 @@ Feynman.add('3-14', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Current is the sum over occupied charge-velocity contributions, constrained by available states. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>The filled band starts with zero current. Removing the contribution <span class=\"fl-inline\">-e\\mathbf v/\\mathcal V</span> leaves <span class=\"fl-inline\">+e\\mathbf v/\\mathcal V</span> from the remaining states. This is precisely the current associated with a positive hole moving at velocity <span class=\"fl-inline\">\\mathbf v</span>.</p>",
   "other": {
-   "A": "<p>Removing an electron does not create its antiparticle; it changes occupancy relative to the filled band. Current is the sum over occupied charge-velocity contributions, constrained by available states.</p>",
-   "B": "<p>The remaining electrons still respond collectively; their missing partner contribution is what the hole represents. Current is the sum over occupied charge-velocity contributions, constrained by available states.</p>",
-   "D": "<p>Removing one valence electron does not fill the separate conduction band. Current is the sum over occupied charge-velocity contributions, constrained by available states.</p>"
+   "A": "<p>Removing an electron does not create its antiparticle; it changes occupancy relative to the filled band.</p>",
+   "B": "<p>The remaining electrons still respond collectively; their missing partner contribution is what the hole represents.</p>",
+   "D": "<p>Removing one valence electron does not fill the separate conduction band.</p>"
   }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Electron and hole quasiparticles are defined relative to the occupancies of different bands. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Take a filled valence band as the reference. Removing one electron leaves an available state that another valence electron can fill. Each such transfer moves the vacancy, accounting for a mobile positive charge even though the ions remain fixed.</p>",
   "other": {
-   "B": "<p>A hole has positive response but is not a free elementary positron. Electron and hole quasiparticles are defined relative to the occupancies of different bands.</p>",
-   "C": "<p>An additional conduction electron occupies the upper band rather than creating a valence vacancy. Electron and hole quasiparticles are defined relative to the occupancies of different bands.</p>",
-   "D": "<p>The vacancy is in band-state occupancy, not an empty geometric cavity. Electron and hole quasiparticles are defined relative to the occupancies of different bands.</p>"
+   "B": "<p>A hole has positive response but is not a free elementary positron.</p>",
+   "C": "<p>An additional conduction electron occupies the upper band rather than creating a valence vacancy.</p>",
+   "D": "<p>The vacancy is in band-state occupancy, not an empty geometric cavity.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Electron and hole conventional currents add even though their particle drift directions differ. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Setting <span class=\"fl-inline\">p=0</span> removes only the term <span class=\"fl-inline\">ep\\mu_p</span>. The electron current remains <span class=\"fl-inline\">j_n=en\\mu_n E</span>, so <span class=\"fl-inline\">\\sigma=en\\mu_n</span>. For example, doubling the electron density at fixed mobility now doubles the entire conductivity.</p>",
   "other": {
-   "A": "<p>When p vanishes, its term drops out rather than replacing the surviving electron term. Electron and hole conventional currents add even though their particle drift directions differ.</p>",
-   "B": "<p>A nonzero n and mobility still produce electron conductivity. Electron and hole conventional currents add even though their particle drift directions differ.</p>",
-   "D": "<p>Density divided by charge lacks the required mobility and conductivity units. Electron and hole conventional currents add even though their particle drift directions differ.</p>"
+   "A": "<p>When p vanishes, its term drops out rather than replacing the surviving electron term.</p>",
+   "B": "<p>A nonzero n and mobility still produce electron conductivity.</p>",
+   "D": "<p>Density divided by charge lacks the required mobility and conductivity units.</p>"
   }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Drift speed accumulated between collisions is proportional to force times relaxation time divided by mass. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Compare two samples with equal carrier charge and mass. The relaxation-time law gives <span class=\"fl-inline\">\\mu_2/\\mu_1=\\tau_2/\\tau_1</span>. If momentum takes twice as long to relax, the same weak field produces twice the drift speed.</p>",
   "other": {
-   "A": "<p>A longer time between momentum-relaxing collisions permits a larger drift velocity. Drift speed accumulated between collisions is proportional to force times relaxation time divided by mass.</p>",
-   "B": "<p>Mobility is defined as a positive magnitude; carrier sign is handled in drift direction or current. Drift speed accumulated between collisions is proportional to force times relaxation time divided by mass.</p>",
-   "C": "<p>The formula explicitly contains tau, so mobility depends on scattering. Drift speed accumulated between collisions is proportional to force times relaxation time divided by mass.</p>"
+   "A": "<p>A longer time between momentum-relaxing collisions permits a larger drift velocity.</p>",
+   "B": "<p>Mobility is defined as a positive magnitude; carrier sign is handled in drift direction or current.</p>",
+   "C": "<p>The formula explicitly contains tau, so mobility depends on scattering.</p>"
   }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Pair creation supplies equal populations and Boltzmann activation controls their magnitude. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>For constant positive gap and effective masses, <span class=\"fl-inline\">n_i\\propto T^{3/2}e^{-E_g/(2kT)}</span>. Increasing <span class=\"fl-inline\">T</span> both raises the prefactor and makes the exponent less negative. Equivalently,</p><span class=\"fl-display\">\\frac{d\\ln n_i}{dT}=\\frac{3}{2T}+\\frac{E_g}{2kT^2}&gt;0.</span><p>This concerns the carrier population. The mobility may change in the opposite direction.</p>",
   "other": {
-   "A": "<p>Higher temperature makes gap excitation more probable, so intrinsic density rises. Pair creation supplies equal populations and Boltzmann activation controls their magnitude.</p>",
-   "B": "<p>The Boltzmann factor changes strongly with temperature. Pair creation supplies equal populations and Boltzmann activation controls their magnitude.</p>",
-   "D": "<p>Carrier density has inverse-volume units and cannot become a voltage. Pair creation supplies equal populations and Boltzmann activation controls their magnitude.</p>"
+   "A": "<p>Higher temperature makes gap excitation more probable, so intrinsic density rises.</p>",
+   "B": "<p>The Boltzmann factor changes strongly with temperature.</p>",
+   "D": "<p>Carrier density has inverse-volume units and cannot become a voltage.</p>"
   }
  },
  "MCQ-31": {
