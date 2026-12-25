@@ -162,42 +162,82 @@ Feynman.add('2-03', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Add the small outflows from all the cells filling <span class=\"fl-inline\">V</span>. Internal faces cancel, leaving the flux through the outer boundary. For a smooth field the divergence theorem gives</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf A\\cdot d\\mathbf a=\\int_V\\nabla\\cdot\\mathbf A\\,dV.</span><p>This fixes a single total. Adding a uniform field changes the flux density on some faces while leaving the total unchanged.</p>"
+  "why": "<p>Add the small outflows from all the cells filling <span class=\"fl-inline\">V</span>. Internal faces cancel, leaving the flux through the outer boundary. For a smooth field the divergence theorem gives</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf A\\cdot d\\mathbf a=\\int_V\\nabla\\cdot\\mathbf A\\,dV.</span><p>This fixes a single total. Adding a uniform field changes the flux density on some faces while leaving the total unchanged.</p>",
+  "other": {
+   "A": "<p>Adding a constant field leaves the divergence unchanged but can alter the flux through a chosen open face.</p>",
+   "C": "<p>A uniform field can be added without changing the divergence. Its normal component at a given boundary point can be nonzero.</p>",
+   "D": "<p>The field <span class=\"fl-inline\">(-y,x,0)</span> has zero divergence and nonzero circulation around a circle centered on the <span class=\"fl-inline\">z</span>-axis. Adding such a field changes this measurement.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 15,
-  "why": "<p>A volume integral gives the flux of the complete closed surface. If the cap and original surface are both oriented outward, their fluxes add. Subtract the known cap contribution, retaining its sign.</p><span class=\"fl-display\">\\Phi_S=\\int_V\\nabla\\cdot\\mathbf A\\,dV-\\Phi_{\\rm cap}.</span><p>A negative cap flux increases the inferred outward flux through <span class=\"fl-inline\">S</span>.</p>"
+  "why": "<p>A volume integral gives the flux of the complete closed surface. If the cap and original surface are both oriented outward, their fluxes add. Subtract the known cap contribution, retaining its sign.</p><span class=\"fl-display\">\\Phi_S=\\int_V\\nabla\\cdot\\mathbf A\\,dV-\\Phi_{\\rm cap}.</span><p>A negative cap flux increases the inferred outward flux through <span class=\"fl-inline\">S</span>.</p>",
+  "other": {
+   "A": "<p>The volume integral accounts for both the open surface and the closing cap. This would work only for zero cap flux.</p>",
+   "B": "<p>Subtracting the total from the cap gives the negative of the outward flux through <span class=\"fl-inline\">S</span>, as if its normal were reversed.</p>",
+   "C": "<p>The cap's outward contribution is already in <span class=\"fl-inline\">Q</span>. Adding it again counts it twice.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The outward normals on the two faces point in opposite directions. For small edges, the difference in <span class=\"fl-inline\">A_x</span> is approximately <span class=\"fl-inline\">(\\partial_x A_x)\\Delta x</span>. Multiplying by the face area gives</p><span class=\"fl-display\">\\Delta\\Phi_x\\simeq(\\partial_x A_x)\\Delta V.</span><p>The other two pairs supply the other terms of the divergence. The argument works for unequal edge lengths.</p>"
+  "why": "<p>The outward normals on the two faces point in opposite directions. For small edges, the difference in <span class=\"fl-inline\">A_x</span> is approximately <span class=\"fl-inline\">(\\partial_x A_x)\\Delta x</span>. Multiplying by the face area gives</p><span class=\"fl-display\">\\Delta\\Phi_x\\simeq(\\partial_x A_x)\\Delta V.</span><p>The other two pairs supply the other terms of the divergence. The argument works for unequal edge lengths.</p>",
+  "other": {
+   "A": "<p>Opposite faces have opposite outward normals, so equal field values contribute with opposite signs. The change between faces is what survives.</p>",
+   "B": "<p>These two faces are separated along <span class=\"fl-inline\">x</span>. Variation along <span class=\"fl-inline\">y</span> runs across each face and does not measure the difference between them.</p>",
+   "C": "<p>The normal on either face points along the <span class=\"fl-inline\">x</span> axis. The tangential component <span class=\"fl-inline\">A_y</span> makes no contribution to its flux.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 16,
-  "why": "<p>One cell’s outward normal on the interface is the negative of the other’s. At each point the two flux densities are <span class=\"fl-inline\">\\mathbf A\\cdot\\hat{\\mathbf n}</span> and <span class=\"fl-inline\">-\\mathbf A\\cdot\\hat{\\mathbf n}</span>. The pair cancels even if the field varies across that face. Only faces on the external boundary survive the full sum.</p>"
+  "why": "<p>One cell’s outward normal on the interface is the negative of the other’s. At each point the two flux densities are <span class=\"fl-inline\">\\mathbf A\\cdot\\hat{\\mathbf n}</span> and <span class=\"fl-inline\">-\\mathbf A\\cdot\\hat{\\mathbf n}</span>. The pair cancels even if the field varies across that face. Only faces on the external boundary survive the full sum.</p>",
+  "other": {
+   "A": "<p>The same field points out of one cell and into the other at each point on the interface.</p>",
+   "B": "<p>Both cells integrate over the same shared area regardless of their volumes. Neither contribution has priority.</p>",
+   "D": "<p>Cancellation occurs point by point because the two normals are opposite. The field can vary across the face.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The transfer is outward from the first cell, so it counts as <span class=\"fl-inline\">+6\\,\\mathrm W</span> there. It enters the second cell, contributing <span class=\"fl-inline\">-6\\,\\mathrm W</span> to that cell’s outward flux. Their combined outward power from this interface is zero, even though the two cells can change temperature.</p>"
+  "why": "<p>The transfer is outward from the first cell, so it counts as <span class=\"fl-inline\">+6\\,\\mathrm W</span> there. It enters the second cell, contributing <span class=\"fl-inline\">-6\\,\\mathrm W</span> to that cell’s outward flux. Their combined outward power from this interface is zero, even though the two cells can change temperature.</p>",
+  "other": {
+   "A": "<p>This adds two unsigned magnitudes. It would count the same transfer as an outward loss from both cells.</p>",
+   "B": "<p>This is the outward contribution of the sending cell alone. It omits the neighbor's gain of <span class=\"fl-inline\">6\\,\\mathrm W</span>.</p>",
+   "D": "<p>This counts only the receiving cell. The sending cell supplies an equal positive contribution to the outward sum.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Each new internal face appears twice with opposite normals. On the exterior, the new boundary patches simply subdivide the original surface. Their integrals add to the old value. Numerical approximations may change with mesh size, even though this exact identity holds for every subdivision.</p>"
+  "why": "<p>Each new internal face appears twice with opposite normals. On the exterior, the new boundary patches simply subdivide the original surface. Their integrals add to the old value. Numerical approximations may change with mesh size, even though this exact identity holds for every subdivision.</p>",
+  "other": {
+   "A": "<p>Each small cell spans only part of the original volume. Dividing the region does not replicate the total source strength eight times.</p>",
+   "B": "<p>New shared faces occur with opposite normals, so adding signed fluxes gives zero on each internal interface.</p>",
+   "C": "<p>Only the internal faces are paired. The outer parts still cover the unpaired original boundary.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Heat flowing out reduces the thermal energy <span class=\"fl-inline\">U</span>. A volume source adds power. With heat-flux density <span class=\"fl-inline\">\\mathbf h</span>, outward area element <span class=\"fl-inline\">d\\mathbf a</span> and source power per volume <span class=\"fl-inline\">s</span>, the balance is</p><span class=\"fl-display\">\\frac{dU}{dt}=\\int_V s\\,dV-\\oint_{\\partial V}\\mathbf h\\cdot d\\mathbf a.</span><p>Both terms have units of watts. The temperature can vary within the volume.</p>"
+  "why": "<p>Heat flowing out reduces the thermal energy <span class=\"fl-inline\">U</span>. A volume source adds power. With heat-flux density <span class=\"fl-inline\">\\mathbf h</span>, outward area element <span class=\"fl-inline\">d\\mathbf a</span> and source power per volume <span class=\"fl-inline\">s</span>, the balance is</p><span class=\"fl-display\">\\frac{dU}{dt}=\\int_V s\\,dV-\\oint_{\\partial V}\\mathbf h\\cdot d\\mathbf a.</span><p>Both terms have units of watts. The temperature can vary within the volume.</p>",
+  "other": {
+   "A": "<p>This gives the negative of the storage rate. It predicts a loss when a heater supplies energy to a perfectly insulated region.</p>",
+   "C": "<p>A positive <span class=\"fl-inline\">H</span> carries energy out of the region. Adding it to <span class=\"fl-inline\">P</span> would treat heat loss as a second input.</p>",
+   "D": "<p>This assigns the source a negative sign. With the boundary insulated, positive <span class=\"fl-inline\">P</span> must increase <span class=\"fl-inline\">U</span>.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Every second the heater supplies <span class=\"fl-inline\">80\\,\\mathrm J</span> and the boundary lets <span class=\"fl-inline\">95\\,\\mathrm J</span> escape. The stored energy changes by <span class=\"fl-inline\">80-95=-15\\,\\mathrm J</span> each second. The heater slows the loss, but its power is too low to hold the total energy fixed.</p>"
+  "why": "<p>Every second the heater supplies <span class=\"fl-inline\">80\\,\\mathrm J</span> and the boundary lets <span class=\"fl-inline\">95\\,\\mathrm J</span> escape. The stored energy changes by <span class=\"fl-inline\">80-95=-15\\,\\mathrm J</span> each second. The heater slows the loss, but its power is too low to hold the total energy fixed.</p>",
+  "other": {
+   "A": "<p>The two transfers run in opposite directions, so their magnitudes must enter the balance with different signs.</p>",
+   "C": "<p>The magnitude of the difference is correct, but the outgoing power exceeds the input. The stored energy must decrease.</p>",
+   "D": "<p>This accounts only for the boundary loss. The heater replenishes <span class=\"fl-inline\">80\\,\\mathrm J</span> of energy each second.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "B",
