@@ -2,42 +2,42 @@ Feynman.add('2-42', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Metric relations, angles, and transport can reveal curvature internally.</p>"
+  "why": "<p>A surveyor on a surface can measure lengths along it and angles between geodesics. Those measurements determine relations such as the angle sum of a small geodesic triangle. Their departure from Euclidean predictions is independent of how the surface is drawn or embedded.</p>"
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The unrolling is a local distance-preserving map to a plane.</p>"
+  "why": "<p>A cylinder of radius <span class=\"fl-inline\">R</span> has line element <span class=\"fl-inline\">ds^2=R^2d\\theta^2+dz^2</span>. In a patch set <span class=\"fl-inline\">x=R\\theta</span> to obtain <span class=\"fl-inline\">ds^2=dx^2+dz^2</span>. Flattening the patch without stretching preserves all intrinsic distances and angles.</p>"
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p><i>C=2π Rsin(r/R)</i> and <i>sin x&lt;x</i> for positive <i>x</i>.</p>"
+  "why": "<p>With central angle <span class=\"fl-inline\">\\theta=r/R</span>, a geodesic circle on a sphere of radius <span class=\"fl-inline\">R</span> lies on a parallel of ordinary radius <span class=\"fl-inline\">R\\sin\\theta</span>. Its circumference is <span class=\"fl-inline\">2\\pi R\\sin(r/R)</span>. For positive small <span class=\"fl-inline\">\\theta</span> the sine is smaller than the angle.</p>"
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Spherical triangle excess is proportional to area for constant curvature.</p>"
+  "why": "<p>For a simple convex triangle of great-circle arcs on a sphere, the excess of its angle sum over <span class=\"fl-inline\">\\pi</span> equals its area divided by <span class=\"fl-inline\">R^2</span>. A nondegenerate triangle has positive area. One octant, for instance, has three right angles.</p>"
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>A transported vector's failure to return is proportional to curvature and area.</p>"
+  "why": "<p>Carry a vector parallel to itself around a small closed loop. The leading change comes from the failure of two covariant derivatives to commute. It depends on the vector and on the curvature tensor acting through the loop's oriented area.</p>"
  },
  "MCQ-06": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Riemann curvature is defined entirely by internal metric relations.</p>"
+  "why": "<p>The metric fixes lengths and angles and gives a rule for parallel transport. Comparing transports around small loops in different planes can reveal curvature within the three-dimensional geometry itself. An extra spatial direction is optional for visualization.</p>"
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The Riemann tensor couples tangent and separation vectors.</p>"
+  "why": "<p>A freely falling particle has zero proper acceleration. Yet two nearby free particles can change their separation because their geodesics sample differing gravitational conditions. The geodesic-deviation equation relates the relative acceleration to curvature and their separation.</p>"
  },
  "MCQ-08": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Vacuum exterior fields and gravitational waves can be Ricci-flat but curved.</p>"
+  "why": "<p>The Ricci tensor is a contraction of the Riemann tensor. In four spacetime dimensions this contraction loses information. With zero Ricci tensor the remaining curvature is the Weyl tensor, which can distort a small falling cloud even when its first-order tidal volume acceleration vanishes.</p>"
  },
  "MCQ-09": {
   "answer": "D",
@@ -127,42 +127,42 @@ Feynman.add('2-42', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Metric relations, angles, and transport can reveal curvature internally. In the changed situation, Yes, by internal geometric experiments.</p>"
+  "why": "<p>They can mark all points a fixed short geodesic distance from a center and measure the perimeter. Comparing the ratio of perimeter to radius at several scales with <span class=\"fl-inline\">2\\pi</span> detects local curvature. All lengths are measured on the surface.</p>"
  },
  "MCQ-27": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The unrolling is a local distance-preserving map to a plane. In the changed situation, Yes.</p>"
+  "why": "<p>Its outward normal changes direction as one goes around the cylinder. The principal curvatures have magnitudes <span class=\"fl-inline\">1/R</span> and zero. Their product, the intrinsic Gaussian curvature, vanishes even though the surface bends in one direction.</p>"
  },
  "MCQ-28": {
   "answer": "B",
   "page": 16,
-  "why": "<p><i>C=2π Rsin(r/R)</i> and <i>sin x&lt;x</i> for positive <i>x</i>. In the changed situation, The ratio <i>C/(2π r)</i> tends to one.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">x=r/R</span>. The ratio is <span class=\"fl-inline\">\\sin x/x=1-x^2/6+\\cdots</span>. Its limit is one, approached from below. Curvature appears in the first correction to the local Euclidean result.</p>"
  },
  "MCQ-29": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Spherical triangle excess is proportional to area for constant curvature. In the changed situation, The excess approaches zero.</p>"
+  "why": "<p>In radians the excess is <span class=\"fl-inline\">A/R^2</span>. With fixed <span class=\"fl-inline\">R</span>, shrinking a similar triangle to half its linear dimensions gives approximately a quarter of the excess. The angle sum therefore tends to <span class=\"fl-inline\">\\pi</span>.</p>"
  },
  "MCQ-30": {
   "answer": "B",
   "page": 17,
-  "why": "<p>A transported vector's failure to return is proportional to curvature and area. In the changed situation, Its sign reverses.</p>"
+  "why": "<p>Reversing the path reverses the oriented area. Equivalently, the new transport map is the inverse of the old one. To first order in area the inverse of <span class=\"fl-inline\">I+A</span> is <span class=\"fl-inline\">I-A</span>, so the change reverses sign.</p>"
  },
  "MCQ-31": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Riemann curvature is defined entirely by internal metric relations. In the changed situation, Geodesic deviation or small-loop transport.</p>"
+  "why": "<p>Compare neighboring geodesics starting with parallel tangents, or carry a vector around a small loop. Relative bending and the return direction test curvature. Using several starting directions matters because different planes can have different sectional curvatures.</p>"
  },
  "MCQ-32": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The Riemann tensor couples tangent and separation vectors. In the changed situation, Tidal relative acceleration.</p>"
+  "why": "<p>Near a spherical body, the nearer mass falls inward slightly faster than one farther away. Side-by-side trajectories also converge toward the center. A freely falling origin removes the common acceleration but leaves these tidal differences.</p>"
  },
  "MCQ-33": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Vacuum exterior fields and gravitational waves can be Ricci-flat but curved. In the changed situation, The vacuum outside a gravitating star.</p>"
+  "why": "<p>Outside a spherical, isolated, nonrotating star the ideal vacuum has zero stress-energy. Thus <span class=\"fl-inline\">R_{\\mu\\nu}=0</span> there. Nevertheless the radial and transverse tidal accelerations differ and are of order <span class=\"fl-inline\">GM/r^3</span> times separation. This is a vacuum example of Weyl curvature.</p>"
  },
  "MCQ-34": {
   "answer": "C",

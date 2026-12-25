@@ -3,57 +3,62 @@ Feynman.add('2-42', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>What makes curvature intrinsic?</p>",
+   "prompt": "<p>What makes a notion of curvature intrinsic to a space?</p>",
    "choices": [
     "It can be detected using measurements confined to the space.",
     "It requires viewing an embedding from outside.",
     "It is any curved coordinate line.",
-    "It is the color of a surface."
-   ]
+    "It equals the bend of any chosen coordinate grid."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Why is a cylinder intrinsically flat?</p>",
+   "prompt": "<p>Why is the lateral surface of a circular cylinder intrinsically flat away from its edges?</p>",
    "choices": [
     "It can be unrolled locally without stretching.",
     "It looks straight from every external direction.",
     "Its radius is infinite.",
     "It has no noncontractible loops."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>How does a small spherical-circle circumference compare with <i>2π r</i>?</p>",
+   "prompt": "<p>A circle on a sphere of radius <span class=\"fl-inline\">R</span> has small positive geodesic radius <span class=\"fl-inline\">r</span>. How does its circumference compare with the Euclidean value <span class=\"fl-inline\">2\\pi r</span>?</p>",
    "choices": [
     "It is always larger.",
-    "It is smaller for positive curvature.",
+    "It is smaller than <span class=\"fl-inline\">2\\pi r</span>.",
     "It is equal at every radius.",
     "It is zero for every radius."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>What is the angle sum of a positive-curvature geodesic triangle?</p>",
+   "prompt": "<p>A nondegenerate small geodesic triangle lies on a sphere of radius <span class=\"fl-inline\">R</span>. How does the sum of its interior angles compare with <span class=\"fl-inline\">\\pi</span>?</p>",
    "choices": [
-    "Always less than <i>π</i>.",
-    "Greater than <i>π</i>.",
-    "Exactly <i>π</i> for every size.",
+    "Less than <span class=\"fl-inline\">\\pi</span>.",
+    "Greater than <span class=\"fl-inline\">\\pi</span>.",
+    "Equal to <span class=\"fl-inline\">\\pi</span> for every size.",
     "Undefined."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>What does parallel-transport holonomy measure for a small loop?</p>",
+   "prompt": "<p>For a small closed loop in a curved space, what does the leading change in a parallel-transported vector measure?</p>",
    "choices": [
     "Only coordinate speed.",
     "Mass density directly in all theories.",
-    "Curvature projected through the loop plane.",
+    "The action of curvature on the vector, weighted by the oriented loop area.",
     "The loop perimeter alone."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -63,30 +68,33 @@ Feynman.add('2-42', 'practice', {
     "No, an external direction is mandatory.",
     "Only if time is absent.",
     "Only in drawings.",
-    "Yes."
-   ]
+    "Yes. Its metric defines curvature using only three-dimensional measurements."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What does geodesic deviation describe?</p>",
+   "prompt": "<p>What physical observation does geodesic deviation describe for nearby freely falling particles?</p>",
    "choices": [
     "Ordinary acceleration of one coordinate point only.",
-    "A change of units.",
+    "An arbitrary rescaling of coordinate labels.",
     "Relative acceleration of neighboring geodesics due to curvature.",
-    "Pressure in a fluid."
-   ]
+    "The support force on a particle fixed to a platform."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Does <i>R<sub>μν</sub>=0</i> imply all spacetime curvature vanishes?</p>",
+   "prompt": "<p>In four-dimensional spacetime, does <span class=\"fl-inline\">R_{\\mu\\nu}=0</span> imply that all components of spacetime curvature vanish?</p>",
    "choices": [
     "Yes, always.",
     "Only pressure remains.",
-    "No; Weyl and full Riemann curvature may remain.",
+    "No. The Weyl part of the Riemann tensor can remain nonzero.",
     "It implies infinite curvature."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -278,90 +286,98 @@ Feynman.add('2-42', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A surface is unavailable to outside observers. Can its inhabitants still test curvature?</p>",
+   "prompt": "<p>Can inhabitants confined to a two-dimensional surface test for intrinsic curvature without access to the surrounding space?</p>",
    "choices": [
-    "Yes, by internal geometric experiments.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes. They can compare geodesic circles or triangles using measurements on the surface.",
+    "No. They need an external normal vector at every point.",
+    "Only by measuring the shortest chord through the surrounding space.",
+    "No. Every metric can be made Euclidean throughout a neighborhood by changing coordinates."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Is the cylinder extrinsically bent?</p>",
+   "prompt": "<p>A sheet is rolled into a circular cylinder without stretching. Is the resulting surface extrinsically bent when viewed in ordinary three-dimensional space?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "Yes."
-   ]
+    "No. Vanishing Gaussian curvature forces every normal to be parallel.",
+    "Only if the sheet is stretched when rolled.",
+    "No, because a closed circumferential curve cannot be bent.",
+    "Yes. The surface normal turns around the circumference."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What happens as <i>r/R→0</i>?</p>",
+   "prompt": "<p>Which limit does <span class=\"fl-inline\">C/(2\\pi r)</span> approach as the geodesic radius <span class=\"fl-inline\">r</span> becomes very small compared with the sphere radius <span class=\"fl-inline\">R</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The ratio <i>C/(2π r)</i> tends to one.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Zero.",
+    "One.",
+    "<span class=\"fl-inline\">\\pi</span>.",
+    "Positive infinity."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What happens as the triangle shrinks?</p>",
+   "prompt": "<p>On a fixed sphere, what happens to the angular excess of a geodesic triangle as its area tends to zero?</p>",
    "choices": [
     "The excess approaches zero.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It stays fixed because the sphere's curvature stays fixed.",
+    "It increases without bound.",
+    "It tends to <span class=\"fl-inline\">\\pi</span> independently of the area."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>Reverse loop orientation. What happens to infinitesimal holonomy?</p>",
+   "prompt": "<p>What happens to the leading vector change from parallel transport when the same small loop is traversed in the reverse direction with the same initial vector?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It doubles in magnitude.",
     "Its sign reverses.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It stays identical even when nonzero.",
+    "It always vanishes in the reversed direction."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>What experiment can probe it?</p>",
+   "prompt": "<p>Which internal experiment can test for intrinsic curvature of a three-dimensional space?</p>",
    "choices": [
     "Geodesic deviation or small-loop transport.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Measuring a single coordinate distance with no geometrical comparison.",
+    "Checking whether the grid labels contain trigonometric functions.",
+    "Measuring an external radius in a required fourth spatial dimension."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>A freely falling frame removes common gravity. What may remain between separated particles?</p>",
+   "prompt": "<p>In a small freely falling laboratory, a common local gravitational acceleration is removed. What effect can still appear between separated freely falling test masses?</p>",
    "choices": [
     "Tidal relative acceleration.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A support force common to all freely falling particles.",
+    "An invariant coordinate acceleration at a single point.",
+    "A mandatory increase in the rest mass of each particle."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What familiar region illustrates this?</p>",
+   "prompt": "<p>In ordinary general relativity with zero cosmological constant, which region can have zero Ricci tensor but nonzero tidal curvature?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The vacuum outside a gravitating star.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Empty Minkowski spacetime in Cartesian coordinates.",
+    "The vacuum exterior of a spherical star of nonzero mass.",
+    "Empty Minkowski spacetime in rotating coordinates.",
+    "The interior of a uniform, nonrelativistic matter distribution of positive density."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
