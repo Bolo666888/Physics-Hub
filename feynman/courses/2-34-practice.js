@@ -709,31 +709,36 @@ Feynman.add('2-34', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Recovering the j(j+1) magnitude",
-   "prompt": "<p>Use rotational symmetry and the uniformly averaged <i>m<sub>j</sub></i> values of one <i>j</i> multiplet to infer the total angular-momentum magnitude.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+   "prompt": "<p>A single unpolarized <span class=\"fl-inline\">j</span> multiplet contains equal populations of all <span class=\"fl-inline\">m=-j,-j+1,\\ldots,j</span>.</p><p><b>(a) (3 points)</b> Explain why its three mean-square components are equal.</p><p><b>(b) (3 points)</b> Evaluate the discrete sum of <span class=\"fl-inline\">m^2</span> for either integer or half-integer <span class=\"fl-inline\">j</span> and infer <span class=\"fl-inline\">J^2</span>.</p><p><b>(c) (3 points)</b> Compare the largest projection with the total magnitude for finite <span class=\"fl-inline\">j&gt;0</span>.</p><p><b>(d) (3 points)</b> Determine both the absolute and relative gaps at large <span class=\"fl-inline\">j</span>.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Linear Zeeman multiplet",
-   "prompt": "<p>An electron-based atomic level has <i>j=1</i>, positive <i>g</i>, and a weak field <i>B</i> along <i>z</i>.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+   "prompt": "<p>An electron-based <span class=\"fl-inline\">j=1</span> level with positive <span class=\"fl-inline\">g</span> is in a weak field <span class=\"fl-inline\">\\mathbf B=B\\hat{\\mathbf z}</span> with <span class=\"fl-inline\">B&gt;0</span>. Take <span class=\"fl-inline\">\\boldsymbol\\mu=-g\\mu_B\\mathbf J/\\hbar</span>.</p><p><b>(a) (3 points)</b> List the projections and their magnetic moments along <span class=\"fl-inline\">z</span>.</p><p><b>(b) (3 points)</b> Compute the energy shifts and adjacent separation.</p><p><b>(c) (3 points)</b> Explain which state is lowest and why.</p><p><b>(d) (3 points)</b> Reverse the field while retaining the old laboratory labels, and also consider the zero-field limit.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Moment from an energy slope",
-   "prompt": "<p>A spectroscopic line from one magnetic substate has weak-field energy <i>U(B)=U<sub>0</sub>+α B</i>.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+   "prompt": "<p>Spectroscopy determines a single substate energy <span class=\"fl-inline\">U(B)=U_0+\\alpha B</span> relative to a field-independent reference. The field points along a fixed laboratory axis <span class=\"fl-inline\">z</span>.</p><p><b>(a) (3 points)</b> Relate the moment component to the measured slope.</p><p><b>(b) (3 points)</b> For the weak-field electron Zeeman formula, express <span class=\"fl-inline\">\\alpha</span> and <span class=\"fl-inline\">\\mu_z</span> in terms of <span class=\"fl-inline\">m_j</span>.</p><p><b>(c) (3 points)</b> Interpret a positive slope and explain the need for a known reference.</p><p><b>(d) (3 points)</b> Add a shift <span class=\"fl-inline\">\\beta B^2</span> and determine the induced contribution.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Field reversal and thermal scale",
-   "prompt": "<p>A <i>j</i> multiplet with positive <i>g</i> is in a field and weakly coupled to a heat bath at temperature <i>T</i>.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+   "prompt": "<p>An electron-based multiplet has <span class=\"fl-inline\">U_m=g\\mu_BmB</span> with <span class=\"fl-inline\">g&gt;0</span> in a field along a fixed axis. It is weakly coupled to a thermal bath at temperature <span class=\"fl-inline\">T</span>.</p><p><b>(a) (3 points)</b> Form the ratio of adjacent equilibrium populations and identify the dimensionless control parameter.</p><p><b>(b) (3 points)</b> Evaluate the ratio for <span class=\"fl-inline\">g\\mu_BB/(k_BT)=0.20</span> and describe the high-temperature limit.</p><p><b>(c) (3 points)</b> Reverse <span class=\"fl-inline\">B</span> and let the sample equilibrate again. Which projections are favored?</p><p><b>(d) (3 points)</b> What if the reversal is sudden and the relaxation channel is disconnected?</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Classical-quantum model audit",
-   "prompt": "<p>A report claims that a literal classical electron orbit, Larmor's theorem, and a continuous orientation distribution fully explain all atomic magnetism and Zeeman spectra.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+   "prompt": "<p>A report claims that a literal classical electron orbit, the Larmor frame and a continuous orientation distribution explain every atomic magnetic moment and Zeeman spectrum.</p><p><b>(a) (3 points)</b> State two reliable predictions of the orbital model and their conditions.</p><p><b>(b) (3 points)</b> Test its equilibrium prediction against the Bohr–van Leeuwen argument.</p><p><b>(c) (3 points)</b> Identify observations and formulas that require quantum states and spin.</p><p><b>(d) (3 points)</b> For a strong-field atom, describe a better calculation as the Zeeman energy approaches the spin–orbit energy.</p>",
+   "section": "6"
   }
  ]
 });
