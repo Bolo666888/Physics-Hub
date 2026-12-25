@@ -716,25 +716,29 @@ Feynman.add('2-24', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Adiabatic taper",
-   "prompt": "<p>A guide cross-section changes gradually between two uniform sizes.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A hollow guide changes smoothly from one uniform cross section to another. The input excites a single local mode.</p><p><b>(a) (3 points)</b> Identify the lengths that control whether a taper is gradual.</p><p><b>(b) (3 points)</b> Explain why slow variation can suppress reflection and conversion.</p><p><b>(c) (3 points)</b> Compare a smooth taper with an abrupt step.</p><p><b>(d) (3 points)</b> Discuss what changes near cutoff or nearly equal modal wave numbers.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 19,
    "title": "Mode cutoff ordering",
-   "prompt": "<p>A rectangular guide must operate only in TE10.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A vacuum rectangular guide of width <span class=\"fl-inline\">a=30\\,\\mathrm{mm}</span> and height <span class=\"fl-inline\">b=12\\,\\mathrm{mm}</span> must operate only in <span class=\"fl-inline\">\\mathrm{TE}_{10}</span>. Use <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span>.</p><p><b>(a) (3 points)</b> State the cutoff relation and allowed transverse indices.</p><p><b>(b) (3 points)</b> Calculate cutoffs for <span class=\"fl-inline\">\\mathrm{TE}_{10}</span>, <span class=\"fl-inline\">\\mathrm{TE}_{20}</span>, <span class=\"fl-inline\">\\mathrm{TE}_{01}</span> and the lowest TM mode.</p><p><b>(c) (3 points)</b> Find the single-mode frequency interval.</p><p><b>(d) (3 points)</b> Increase the height to <span class=\"fl-inline\">18\\,\\mathrm{mm}</span> and identify the new upper boundary.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 19,
    "title": "Mode overlap launcher",
-   "prompt": "<p>A source current pattern is used to excite one guide mode.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A launcher supplies a transverse current density directed along <span class=\"fl-inline\">y</span> and symmetric about <span class=\"fl-inline\">x=a/2</span>. Two guide modes have <span class=\"fl-inline\">y</span> fields proportional to <span class=\"fl-inline\">\\sin(\\pi x/a)</span> and <span class=\"fl-inline\">\\sin(2\\pi x/a)</span>.</p><p><b>(a) (3 points)</b> Write an overlap integral for coupling.</p><p><b>(b) (3 points)</b> Use symmetry to decide which mode cancels.</p><p><b>(c) (3 points)</b> Evaluate the width integrals for a uniform current.</p><p><b>(d) (3 points)</b> Explain how to excite the suppressed mode deliberately.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Oblique-wave interpretation",
-   "prompt": "<p>A guide mode is represented by plane-wave components at angle <i>θ</i> to the axis.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>Model a vacuum guide mode as plane-wave components at angles <span class=\"fl-inline\">\\pm\\theta</span> to its axis.</p><p><b>(a) (3 points)</b> Resolve the wave vector into transverse and axial components.</p><p><b>(b) (3 points)</b> Derive the axial phase speed and axial energy speed.</p><p><b>(c) (3 points)</b> Evaluate them at <span class=\"fl-inline\">\\theta=60^\\circ</span> and recover the guide dispersion relation.</p><p><b>(d) (3 points)</b> Explain the geometric meaning of cutoff.</p>",
+   "section": "8"
   }
  ]
 });
