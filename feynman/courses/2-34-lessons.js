@@ -425,22 +425,22 @@ Feynman.add('2-34', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Show ideal magnetic precession keeps <i>J</i> fixed.</p><p><b>Plan.</b> Differentiate <i>J<sup>2</sup></i>.</p><p><b>Solution.</b> <i>d(J<sup>2</sup>)/dt=2</i> <b><i>J</i></b> <i>·(</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b> <i>)=0</i> whenever <b><i>μ</i></b> <i>=γ</i> <b><i>J</i></b>, including both parallel and antiparallel moment-angular-momentum relations.</p><p><b>Interpretation.</b> The torque turns the vector without changing its length.</p><p><b>Verification.</b> The scalar triple product vanishes.</p><p><b>Extension.</b> Add a damping torque.</p>",
+    "body": "<p><b>Problem.</b> Show that ideal precession keeps the magnitude of <span class=\"fl-inline\">\\mathbf J</span> fixed. What would a damping torque change?</p><p><b>Solution.</b> For <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span>, take the scalar product of the torque equation with <span class=\"fl-inline\">\\mathbf J</span>.</p><span class=\"fl-display\">\\frac{dJ^2}{dt}=2\\gamma\\mathbf J\\cdot(\\mathbf J\\times\\mathbf B)=0.</span><p>In a static field <span class=\"fl-inline\">\\mathbf B\\cdot\\dot{\\mathbf J}=0</span> as well. Both the length and the cone angle remain fixed for either sign of <span class=\"fl-inline\">\\gamma</span>.</p><p><b>Extension.</b> An extra torque <span class=\"fl-inline\">\\boldsymbol\\tau_d</span> changes this derivative to <span class=\"fl-inline\">2\\mathbf J\\cdot\\boldsymbol\\tau_d</span>. A perpendicular damping torque can change the cone angle at fixed length. A term <span class=\"fl-inline\">-\\lambda\\mathbf J</span> would instead give <span class=\"fl-inline\">J(t)=J(0)e^{-\\lambda t}</span>.</p>",
     "heading": "Worked Example 5 - Torque preserves magnitude",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An electron cloud has isotropic <i>mean(r<sup>2</sup>)</i>.</p><p><b>Plan.</b> Use Faraday induction and spherical averaging.</p><p><b>Solution.</b> <i>mean(Δμ<sub>z</sub>)=-e<sup>2</sup>mean(r<sup>2</sup>) B/(6m<sub>e</sub>)</i>.</p><p><b>Interpretation.</b> The induced moment opposes the applied field.</p><p><b>Verification.</b> Larger clouds have a larger response magnitude.</p><p><b>Extension.</b> Sum over all electrons in an atom.</p>",
+    "body": "<p><b>Problem.</b> Estimate the weak-field induced moment of an isotropic electron cloud. How do several occupied electron orbits contribute?</p><p><b>Solution.</b> On a circle of radius <span class=\"fl-inline\">r_\\perp</span> Faraday’s law gives <span class=\"fl-inline\">E_\\phi=-(r_\\perp/2)\\dot B</span>. Integrate <span class=\"fl-inline\">m_e\\dot v_\\phi=-eE_\\phi</span> as the field rises from zero. The induced orbital moment is</p><span class=\"fl-display\">\\Delta\\mu_z=-\\frac{er_\\perp}{2}\\Delta v_\\phi=-\\frac{e^2r_\\perp^2}{4m_e}B.</span><p>Isotropy gives <span class=\"fl-inline\">\\langle x^2+y^2\\rangle=2\\langle r^2\\rangle/3</span>. In this orbital estimate the atomic contributions add,</p><span class=\"fl-display\">\\Delta\\mu_{z,\\rm atom}=-\\frac{e^2 B}{6m_e}\\sum_i\\langle r_i^2\\rangle.</span><p><b>Check.</b> The minus sign opposes the applied field. A larger cloud contributes more strongly because its induced moment depends on the squared radius.</p>",
     "heading": "Worked Example 6 - Induced diamagnetic moment",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Choose a rotating frame that cancels magnetic velocity force.</p><p><b>Plan.</b> Set <i>q</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>+2m</i> <b><i>v</i></b> <i>×</i> <b><i>ω</i></b> <i>=0</i>.</p><p><b>Solution.</b> <b><i>ω</i></b><i><sub>L</sub>=-q</i> <b><i>B</i></b> <i>/(2m)</i>.</p><p><b>Interpretation.</b> Weak-field motion is zero-field motion plus a slow rotation.</p><p><b>Verification.</b> The neglected centrifugal term is second order in field.</p><p><b>Extension.</b> Explain failure for particles with different <i>q/m</i>.</p>",
+    "body": "<p><b>Problem.</b> Choose a rotating frame that cancels the velocity-dependent magnetic force to first order in a weak uniform field.</p><p><b>Solution.</b> Add the magnetic and Coriolis forces in a frame rotating with angular velocity <span class=\"fl-inline\">\\boldsymbol\\omega</span>.</p><span class=\"fl-display\">q\\mathbf v\\times\\mathbf B+2m\\mathbf v\\times\\boldsymbol\\omega=\\mathbf v\\times(q\\mathbf B+2m\\boldsymbol\\omega).</span><p>Cancellation for all velocities requires <span class=\"fl-inline\">\\boldsymbol\\omega_L=-q\\mathbf B/(2m)</span>. In a central potential this leaves the original force law to first order.</p><p><b>Check.</b> The centrifugal term scales as <span class=\"fl-inline\">\\omega_L^2</span>, hence as <span class=\"fl-inline\">B^2</span>. Two particles with different <span class=\"fl-inline\">q/m</span> require different frame speeds, so one rotation cannot cancel both forces.</p>",
     "heading": "Worked Example 7 - Larmor cancellation",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Show the classical partition function loses vector-potential dependence.</p><p><b>Plan.</b> Shift canonical momentum at each position.</p><p><b>Solution.</b> With <b><i>p</i></b> <i>'=</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b>, the kinetic term is <i>p'<sup>2</sup>/(2m)</i> and the unit Jacobian leaves <i>Z(B)=Z(0)</i>.</p><p><b>Interpretation.</b> Complete classical thermal equilibrium has no magnetization.</p><p><b>Verification.</b> The momentum integration must cover all space.</p><p><b>Extension.</b> Identify why quantum discreteness blocks this argument.</p>",
+    "body": "<p><b>Problem.</b> Show why a static vector potential drops out of the ordinary classical orbital partition function.</p><p><b>Solution.</b> At each position consider the kinetic part of the momentum integral with <span class=\"fl-inline\">\\beta=1/(k_BT)</span>. Translate <span class=\"fl-inline\">\\mathbf p</span> by <span class=\"fl-inline\">q\\mathbf A(\\mathbf r)</span>.</p><span class=\"fl-display\">\\int_{\\mathbb R^3}e^{-\\beta|\\mathbf p-q\\mathbf A|^2/(2m)}\\,d^3p=\\int_{\\mathbb R^3}e^{-\\beta|\\mathbf p'|^2/(2m)}\\,d^3p'.</span><p>The Jacobian is one and the domain is unchanged. If the remaining potential is field independent, <span class=\"fl-inline\">Z(B)=Z(0)</span> and the equilibrium orbital magnetization vanishes.</p><p><b>Extension.</b> In quantum mechanics the kinetic momentum components need not commute. For example <span class=\"fl-inline\">[\\pi_x,\\pi_y]=i\\hbar qB_z</span>. A classical shift of three independent integration variables cannot remove that field dependence from the energy spectrum.</p>",
     "heading": "Worked Example 8 - Classical partition shift",
     "kind": "example"
    },
@@ -480,25 +480,25 @@ Feynman.add('2-34', 'lessons', [
     "body": "<p><b>Question.</b> Why does an isolated atomic moment precess instead of align?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The torque is perpendicular to angular momentum and changes direction without removing energy.</p>"
+    "answer": "<p><b>Answer.</b> In a static field the torque is perpendicular to both <span class=\"fl-inline\">\\mathbf J</span> and <span class=\"fl-inline\">\\mathbf B</span>. It changes the azimuth while preserving the projection on the field. Alignment needs a process that can remove magnetic energy.</p>"
    },
    {
     "body": "<p><b>Question.</b> Is the induced-orbit diamagnetic derivation a complete classical equilibrium theory?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It is a useful semiclassical response picture; full classical equilibrium cancels magnetization.</p>"
+    "answer": "<p><b>Answer.</b> No. The induced-orbit calculation follows a constrained response while the field is switched on. The full classical equilibrium calculation integrates over all canonical momenta, canceling this orbital magnetization in the stated model.</p>"
    },
    {
     "body": "<p><b>Question.</b> What does Larmor's theorem actually claim?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Within weak-field central-force classical mechanics, magnetic motion maps to zero-field motion in a rotating frame.</p>"
+    "answer": "<p><b>Answer.</b> For a charged particle in a central potential and weak uniform field, rotation at <span class=\"fl-inline\">-q\\mathbf B/(2m)</span> cancels the first-order magnetic force in the rotating frame. Terms quadratic in the field remain.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why does Bohr-van Leeuwen fail for real atoms?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Quantum states, spin, and discrete spectra invalidate the classical continuous phase-space argument.</p>"
+    "answer": "<p><b>Answer.</b> The classical proof assumes a continuous, unrestricted momentum integral and purely orbital coupling. Atomic spectra and spin can depend on the field. Their statistical sum cannot in general be made field independent by that translation.</p>"
    },
    {
     "body": "<p><b>Question.</b> How many substates belong to one <i>j</i> multiplet?</p>",
