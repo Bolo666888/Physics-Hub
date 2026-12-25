@@ -162,7 +162,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The exponential energy law reaches <span class=\"fl-inline\">W_0/e</span> when <span class=\"fl-inline\">\\omega t/Q=1</span>. Divide that time by a full period, taking care to convert radians to cycles.</p><span class=\"fl-display\">N=\\frac{Q/\\omega}{2\\pi/\\omega}=\\frac{Q}{2\\pi}.</span><p>For example, <span class=\"fl-inline\">Q=100</span> corresponds to nearly sixteen cycles of energy decay by a factor of <span class=\"fl-inline\">e</span>.</p>",
+  "why": "<p>The exponential energy law reaches <span class=\"fl-inline\">W_0/e</span> when <span class=\"fl-inline\">\\omega t/Q=1</span>. Divide that time by a full period, taking care to convert radians to cycles.</p><span class=\"fl-display\">N=\\frac{Q/\\omega}{2\\pi/\\omega}=\\frac{Q}{2\\pi}.</span><p>For example, when <span class=\"fl-inline\">Q=100</span> it takes nearly sixteen cycles for the energy to fall to <span class=\"fl-inline\">1/e</span> of its starting value.</p>",
   "other": {
    "A": "<p>This multiplies rather than divides by the radians per cycle and overcounts cycles by <i>4π<sup>2</sup></i>.</p>",
    "C": "<p><i>Q</i> measures radians of evolution to the energy decay scale, not cycles directly.</p>",
