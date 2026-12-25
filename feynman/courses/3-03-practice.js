@@ -716,25 +716,29 @@ Feynman.add('3-03', 'practice', {
    "id": "FRQ-17",
    "page": 24,
    "title": "Partial internal distinguishability",
-   "prompt": "<p>Two identical particles have pure internal states <i>|α</i>⟩, <i>|β</i>⟩ with overlap <i>s</i>.</p><p><b>(a) (3 points)</b> Write the internal-state overlap <i>s</i> and explain why it determines whether direct and exchange assignments are distinguishable.</p><p><b>(b) (3 points)</b> Show how tracing over the internal states weights the exchange cross term by <i>|s|<sup>2</sup></i>, with the statistics sign kept explicit.</p><p><b>(c) (3 points)</b> Evaluate the identical and orthogonal internal-state limits and relate each to a measurable coincidence rate.</p><p><b>(d) (3 points)</b> Replace the pure internal states by mixed density matrices and state an overlap measure that could be inferred from a bunching curve.</p>"
+   "prompt": "<p>Two identical particles have pure internal states <i>|α</i>⟩, <i>|β</i>⟩ with overlap <i>s</i>.</p><p><b>(a) (3 points)</b> Write the internal-state overlap <i>s</i> and explain why it determines whether direct and exchange assignments are distinguishable.</p><p><b>(b) (3 points)</b> Show how tracing over the internal states weights the exchange cross term by <i>|s|<sup>2</sup></i>, with the statistics sign kept explicit.</p><p><b>(c) (3 points)</b> Evaluate the identical and orthogonal internal-state limits and relate each to a measurable coincidence rate.</p><p><b>(d) (3 points)</b> Replace the pure internal states by mixed density matrices and state an overlap measure that could be inferred from a bunching curve.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-18",
    "page": 24,
    "title": "Exchange twice",
-   "prompt": "<p>Exchanging two identical particles multiplies a state amplitude by phase <i>η</i>.</p><p><b>(a) (3 points)</b> Apply one exchange and then the same exchange again, tracking the multiplicative phase <i>η</i>.</p><p><b>(b) (3 points)</b> Use return to the original configuration to derive <i>η<sup>2</sup>=1</i> and its two ordinary three-dimensional solutions.</p><p><b>(c) (3 points)</b> Identify the bosonic and fermionic exchange symmetries and explain why they are state-space rules rather than force laws.</p><p><b>(d) (3 points)</b> Contrast the topology of exchanges in two dimensions, then discuss when a composite particle behaves as a boson or fermion.</p>"
+   "prompt": "<p>Exchanging two identical particles multiplies a state amplitude by phase <i>η</i>.</p><p><b>(a) (3 points)</b> Apply one exchange and then the same exchange again, tracking the multiplicative phase <i>η</i>.</p><p><b>(b) (3 points)</b> Use return to the original configuration to derive <i>η<sup>2</sup>=1</i> and its two ordinary three-dimensional solutions.</p><p><b>(c) (3 points)</b> Identify the bosonic and fermionic exchange symmetries and explain why they are state-space rules rather than force laws.</p><p><b>(d) (3 points)</b> Contrast the topology of exchanges in two dimensions, then discuss when a composite particle behaves as a boson or fermion.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-19",
    "page": 25,
    "title": "Exchange without collision",
-   "prompt": "<p>Two identical particles travel disjoint arms and arrive at two detectors with direct and exchanged assignments.</p><p><b>(a) (3 points)</b> Draw direct and exchanged source-to-detector assignments for disjoint arms and state the condition under which the assignments remain indistinguishable.</p><p><b>(b) (3 points)</b> Write the statistics-signed sum of assignment products and explain why no local collision term appears.</p><p><b>(c) (3 points)</b> Identify the final mixing or detection statistic that can reveal exchange interference despite spatially separated propagation.</p><p><b>(d) (3 points)</b> Add orthogonal source labels and then propose a delayed-choice label measurement. Predict the unsorted and conditionally sorted coincidence data.</p>"
+   "prompt": "<p>Two identical particles travel disjoint arms and arrive at two detectors with direct and exchanged assignments.</p><p><b>(a) (3 points)</b> Draw direct and exchanged source-to-detector assignments for disjoint arms and state the condition under which the assignments remain indistinguishable.</p><p><b>(b) (3 points)</b> Write the statistics-signed sum of assignment products and explain why no local collision term appears.</p><p><b>(c) (3 points)</b> Identify the final mixing or detection statistic that can reveal exchange interference despite spatially separated propagation.</p><p><b>(d) (3 points)</b> Add orthogonal source labels and then propose a delayed-choice label measurement. Predict the unsorted and conditionally sorted coincidence data.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-20",
    "page": 25,
    "title": "Recorded versus unrecorded alternative",
-   "prompt": "<p>An intermediate marker has states <i>|D<sub>j</sub></i>⟩ correlated with quantum alternatives <i>j</i>.</p><p><b>(a) (3 points)</b> Write the joint system-marker state with amplitudes <i>A<sub>j</sub></i> and record states <i>|D<sub>j</sub></i>⟩.</p><p><b>(b) (3 points)</b> Take the norm for final event <i>f</i> and derive the double sum weighted by record-state overlaps.</p><p><b>(c) (3 points)</b> Evaluate identical-record and orthogonal-record limits, explaining why merely ignoring an existing record does not restore a coherent sum.</p><p><b>(d) (3 points)</b> Measure the marker in a superposition basis. Predict conditional interference subsets, prove that their unsorted marginal is preserved, and quantify partial overlap.</p>"
+   "prompt": "<p>An intermediate marker has states <i>|D<sub>j</sub></i>⟩ correlated with quantum alternatives <i>j</i>.</p><p><b>(a) (3 points)</b> Write the joint system-marker state with amplitudes <i>A<sub>j</sub></i> and record states <i>|D<sub>j</sub></i>⟩.</p><p><b>(b) (3 points)</b> Take the norm for final event <i>f</i> and derive the double sum weighted by record-state overlaps.</p><p><b>(c) (3 points)</b> Evaluate identical-record and orthogonal-record limits, explaining why merely ignoring an existing record does not restore a coherent sum.</p><p><b>(d) (3 points)</b> Measure the marker in a superposition basis. Predict conditional interference subsets, prove that their unsorted marginal is preserved, and quantify partial overlap.</p>",
+   "section": "1"
   }
  ]
 });
