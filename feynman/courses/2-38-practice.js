@@ -437,7 +437,7 @@ Feynman.add('2-38', 'practice', {
    "page": 11,
    "prompt": "<p>What happens to the polar second moment of a solid circular section when its radius doubles?</p>",
    "choices": [
-    "The polar moment increases by sixteen.",
+    "The polar second moment increases by a factor of sixteen.",
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
@@ -522,7 +522,7 @@ Feynman.add('2-38', 'practice', {
    "prompt": "<p>A cantilever supports the same point load at its free end. What does doubling the length do to the tip deflection if material and cross section stay fixed?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
-    "It increases deflection by eight.",
+    "The tip deflection increases by a factor of eight.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
    ],
