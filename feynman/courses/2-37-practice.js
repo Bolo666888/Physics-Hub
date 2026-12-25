@@ -3,134 +3,146 @@ Feynman.add('2-37', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Under <i>H=-J</i> <b><i>S</i></b><i><sub>i</sub>·</i> <b><i>S</i></b><i><sub>j</sub></i>, positive <i>J</i> favors</p>",
+   "prompt": "<p>For fixed spin magnitudes with pair energy <span class=\"fl-inline\">H=-J\\mathbf S_i\\cdot\\mathbf S_j</span>, what does positive <span class=\"fl-inline\">J</span> favor?</p>",
    "choices": [
     "Antiparallel alignment.",
     "Zero spin magnitude.",
     "Parallel alignment.",
     "Random alignment at every temperature."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Exchange alignment originates primarily from</p>",
+   "prompt": "<p>What is the main microscopic origin of the exchange interaction that can favor alignment of electron spins in a ferromagnet?</p>",
    "choices": [
     "Ordinary bar-magnet dipole attraction alone.",
     "Gravity between atoms.",
     "Quantum wavefunction symmetry and Coulomb energy.",
     "A macroscopic coil current."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>Why is pair interaction energy halved in mean field?</p>",
+   "prompt": "<p>Why does the total exchange energy contain a factor of one half when a mean-field expression sums each site's interaction with all its neighbors?</p>",
    "choices": [
     "Every spin has half a moment.",
     "Temperature is divided by two.",
     "External fields act only half the time.",
     "Each pair is otherwise counted once from each endpoint."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>The mean-field equation <i>m=tanh(am)</i> develops nonzero zero-field solutions when</p>",
+   "prompt": "<p>In the zero-field mean-field equation <span class=\"fl-inline\">m=\\tanh(am)</span> with <span class=\"fl-inline\">a&gt;0</span>, when do nonzero solutions first become possible?</p>",
    "choices": [
     "<i>a&lt;0</i> only.",
     "<i>a=0</i>.",
     "The hyperbolic tangent is removed.",
     "<i>a&gt;1</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>Mean field is least reliable</p>",
+   "prompt": "<p>In which regime is a simple uniform mean-field treatment of a continuous ferromagnetic transition especially unreliable?</p>",
    "choices": [
     "Very near the critical point where fluctuations become long ranged.",
     "At zero exchange where it reduces to independent spins.",
     "For dimensional unit checks.",
     "For naming magnetization."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A magnetic heat-capacity anomaly arises because</p>",
+   "prompt": "<p>What microscopic change produces a magnetic contribution to the heat-capacity anomaly near a magnetic ordering temperature?</p>",
    "choices": [
     "Magnetic moments lose electric charge.",
     "Specific heat measures only lattice expansion.",
     "The applied field must be infinite.",
     "Magnetic internal energy and correlations change with temperature."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>The Einstein-de Haas effect demonstrates transfer between</p>",
+   "prompt": "<p>The Einstein–de Haas effect demonstrates angular momentum transfer between which parts of a system?</p>",
    "choices": [
     "Magnetic angular momentum and mechanical rotation.",
     "Electric charge and mass only.",
     "Heat and chemical composition only.",
     "Domain area and gravity only."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Why can orbital motion affect a gyromagnetic measurement?</p>",
+   "prompt": "<p>Why can an orbital contribution affect the angular momentum inferred from an Einstein–de Haas measurement of a fixed magnetization change?</p>",
    "choices": [
     "Orbitals carry no angular momentum.",
     "Only nuclei can orbit.",
     "Orbital and spin moments have different angular-momentum-to-moment ratios.",
     "The lattice erases conservation."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>An unmagnetized ferromagnet below <i>T<sub>C</sub></i> may contain</p>",
+   "prompt": "<p>What can an initially unmagnetized ferromagnet contain at a temperature well below <span class=\"fl-inline\">T_C</span>?</p>",
    "choices": [
     "No local magnetic order.",
     "Only electric polarization.",
     "A uniform saturated moment necessarily.",
     "Strongly magnetized domains whose vector sum is small."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>A domain wall costs energy mainly because</p>",
+   "prompt": "<p>Why does a domain wall separating two favorable magnetization directions usually cost energy?</p>",
    "choices": [
     "Magnetization varies through exchange- and anisotropy-opposed directions.",
     "It contains free electric charge by definition.",
     "It eliminates every spin.",
     "It has infinite thickness."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Closure domains primarily reduce</p>",
+   "prompt": "<p>What energy contribution is primarily reduced by flux-closure domains near a ferromagnet's surface?</p>",
    "choices": [
     "The electron charge.",
     "The Curie temperature to zero.",
     "External stray-field energy.",
     "All wall energy."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Magnetostriction couples magnetism to</p>",
+   "prompt": "<p>Which mechanical quantities are coupled to magnetization by magnetostriction?</p>",
    "choices": [
     "Elastic strain and stress.",
     "Nuclear charge only.",
     "Vacuum permeability only.",
     "The speed of light only."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-37', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>What does negative <i>J</i> favor in the same convention?</p>",
+   "prompt": "<p>In the pair convention <span class=\"fl-inline\">H=-J\\mathbf S_i\\cdot\\mathbf S_j</span>, which relative orientation is energetically preferred for <span class=\"fl-inline\">J&lt;0</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Parallel alignment is favored.",
+    "Mutual perpendicularity always minimizes the energy.",
     "Antiparallel alignment is favored.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "All orientations are equally favored for every negative <span class=\"fl-inline\">J</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Why is it sometimes represented as a field?</p>",
+   "prompt": "<p>Why can a mean-field model represent the influence of neighboring exchange-coupled spins by an effective magnetic field?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "A mean field compactly expresses its average bias, without being a literal magnetostatic field.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Neighboring electron currents create a directly measurable vacuum field of exactly that strength.",
+    "An effective field summarizes the average aligning energy of exchange.",
+    "The exchange energy is independent of every neighboring spin.",
+    "Replacing spins by a field makes every fluctuation vanish in the actual material."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Is external-field Zeeman energy halved for the same reason?</p>",
+   "prompt": "<p>Should the external Zeeman sum <span class=\"fl-inline\">-\\sum_i\\boldsymbol\\mu_i\\cdot\\mathbf B_{\\rm ext}</span> be halved to avoid counting spin pairs twice?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "No; the external source is not a second site in the pair sum.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes. Every magnetic energy must contain a factor of one half.",
+    "No. The external source is outside the pair sum over spin sites.",
+    "Yes. Each site contributes once for spin and once for the external field.",
+    "Only when the applied field is along a crystal easy axis."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What does a small applied field do below the threshold temperature?</p>",
+   "prompt": "<p>In a ferromagnetic mean-field model below its critical temperature, what does a small applied field do to the two possible equilibrium signs of magnetization?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It restores exact symmetry between positive and negative magnetization.",
+    "It forces the moment of every site to vanish.",
     "It selects one of the symmetry-related signs.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It raises the energy of the sign aligned with the field."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>What often remains qualitatively useful?</p>",
+   "prompt": "<p>Even when a simple mean-field theory predicts inaccurate critical exponents for a three-dimensional ferromagnet, what qualitative prediction can still be useful?</p>",
    "choices": [
     "The existence of collective order and a susceptibility enhancement.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The exact line shape of every heat-capacity anomaly.",
+    "The exact transition temperature for every crystal with the same spin magnitude.",
+    "The complete wave-vector dependence of short-range correlations."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Can an anomaly persist above the mean-field transition?</p>",
+   "prompt": "<p>Can a magnetic heat-capacity contribution persist above a temperature at which long-range ferromagnetic order has disappeared?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "Yes; short-range correlations can survive above long-range order.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No. Zero net magnetization makes every pair energy exactly zero.",
+    "Yes. Short-range correlations can remain after long-range order disappears.",
+    "No. Magnetic heat capacity requires a permanent macroscopic moment in zero field.",
+    "Yes, but only when every spin remains fully aligned at all temperatures."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>What inverse phenomenon magnetizes a rotating body?</p>",
+   "prompt": "<p>Which reciprocal effect can magnetize a body as a consequence of mechanical rotation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The Hall effect.",
     "The Barnett effect.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The Barkhausen effect.",
+    "Magnetostriction."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What would a pure-spin model predict?</p>",
+   "prompt": "<p>In a gyromagnetic experiment on electrons, what would a model with an entirely spin-generated magnetic moment predict for the moment-to-angular-momentum ratio?</p>",
    "choices": [
     "A ratio close to the spin-only gyromagnetic value.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A ratio near the pure orbital value <span class=\"fl-inline\">-e/(2m_e)</span> with <span class=\"fl-inline\">g=1</span>.",
+    "A zero ratio because spin has no magnetic moment.",
+    "A ratio set by the proton mass independent of the electronic coupling."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>What can a small applied field initially do?</p>",
+   "prompt": "<p>What can a small applied field do initially in a multidomain ferromagnet with mobile walls?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It must destroy all magnetic ordering before any response occurs.",
     "Move walls so favorably oriented domains grow.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It immediately forces all domains to be equally sized.",
+    "It eliminates every local magnetic moment opposed to the applied direction."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>Why not make domains arbitrarily large?</p>",
+   "prompt": "<p>Since domain walls cost energy, why might a large ferromagnetic specimen still divide into smaller domains instead of becoming one uniform domain?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "A uniform domain always has the greatest exchange-energy penalty between parallel neighbors.",
     "Stray-field energy can then become too large.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Dividing the crystal eliminates all wall energy at once.",
+    "Small domains are required because a large domain would violate magnetic flux conservation."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>What competing cost can closure domains add?</p>",
+   "prompt": "<p>What energetic costs can offset the stray-field saving of forming closure domains?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "A required increase in the elementary electron charge.",
+    "A complete loss of magnetic order in the entire specimen.",
+    "An externally supplied current that must circulate through each domain.",
     "Additional wall and magnetoelastic energy."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>How can applied stress affect a hysteresis loop?</p>",
+   "prompt": "<p>How can applied stress change the hysteresis loop of a magnetostrictive alloy?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It changes the value of <span class=\"fl-inline\">\\mu_0</span> in vacuum.",
     "It changes anisotropy and wall energetics, shifting permeability and coercivity.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It makes the loop area vanish for every alloy and stress direction.",
+    "It changes only the measured applied current while leaving every domain energy unchanged."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",

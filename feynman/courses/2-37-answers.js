@@ -2,62 +2,62 @@ Feynman.add('2-37', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>The parallel dot product maximizes the negative energy term.</p>"
+  "why": "<p>For fixed spin magnitudes the pair energy is <span class=\"fl-inline\">-J S_iS_j\\cos\\theta</span>. When <span class=\"fl-inline\">J&gt;0</span>, increasing the dot product lowers the energy. Parallel moments give the lowest classical pair energy. The sign statement depends on the minus sign used in this Hamiltonian.</p>"
  },
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Pauli antisymmetry changes spatial probability and interaction energy.</p>"
+  "why": "<p>For electrons, exchange of two particle labels must reverse the sign of the total wavefunction. Different spin symmetries require different spatial correlations. Those correlations change the Coulomb and other electronic energy contributions, giving a spin-dependent energy even when ordinary magnetic dipole forces are small.</p>"
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>A pair sum over local energies double-counts.</p>"
+  "why": "<p>Summing a site's interaction with all its neighbors includes the pair <span class=\"fl-inline\">i,j</span>. When the sum reaches site <span class=\"fl-inline\">j</span> it includes <span class=\"fl-inline\">j,i</span> a second time. Multiplication by one half restores the sum over physically distinct pairs.</p>"
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The right-side slope at the origin must exceed one.</p>"
+  "why": "<p>Compare the line <span class=\"fl-inline\">m</span> with <span class=\"fl-inline\">f(m)=\\tanh(am)</span>. Their slopes at zero are <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">a</span>. For <span class=\"fl-inline\">a&gt;1</span> the curve initially rises above the line on the positive side but saturates below one, giving a positive intersection and its negative partner.</p>"
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Collective fluctuations omitted by averaging dominate near criticality.</p>"
+  "why": "<p>Mean field replaces the neighbors of a spin by an average magnetization. Near a continuous transition fluctuations on many length scales become correlated, so local conditions can depart strongly from that average. This affects quantitative critical behavior.</p>"
  },
  "MCQ-06": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Heat capacity is a temperature derivative of energy.</p>"
+  "why": "<p>A neighboring pair contributes an energy proportional to <span class=\"fl-inline\">-J\\langle\\mathbf S_i\\cdot\\mathbf S_j\\rangle</span>. As the correlations vary with temperature, so does magnetic energy. A rapid change gives a large magnetic contribution to the energy derivative and hence to heat capacity.</p>"
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Reversing microscopic angular momentum requires compensating body motion.</p>"
+  "why": "<p>Changing the magnetization changes the angular momentum carried by the microscopic magnetic degrees of freedom. With negligible external torque, mechanical angular momentum must change by the opposite amount. A suspended sample can therefore twist when its magnetization reverses.</p>"
  },
  "MCQ-08": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The measured ratio combines contributions.</p>"
+  "why": "<p>Orbital and spin magnetic moments carry different factors relating their moments to angular momentum. A mechanical measurement responds to total angular momentum transfer, while a magnetometer adds the magnetic moments. A mixture changes the measured ratio.</p>"
  },
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Domains reduce stray-field energy.</p>"
+  "why": "<p>Below <span class=\"fl-inline\">T_C</span> the moments within a domain can align strongly. Different domains can point along opposing directions, giving a small volume average and a reduced external field. An almost zero magnetometer reading alone cannot determine local order.</p>"
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Gradual rotation compromises exchange and anisotropy.</p>"
+  "why": "<p>Inside a wall neighboring moments are not quite parallel and some lie away from easy directions. Exchange penalizes abrupt spatial rotation, while anisotropy penalizes the region of unfavorable orientations. Their competition gives a finite wall width and energy per area.</p>"
  },
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Flux closure keeps field from occupying a large exterior volume.</p>"
+  "why": "<p>In closure domains the magnetization turns so that more of the flux returns inside the sample. This reduces surface-normal magnetization and the field outside. The energy saved comes primarily from the magnetostatic stray field.</p>"
  },
  "MCQ-12": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Crystal dimensions depend on magnetization direction.</p>"
+  "why": "<p>The preferred dimensions of a magnetostrictive crystal depend on the magnetization orientation. Rotating domains can produce strain, and applied stress can reciprocally favor one orientation over another. This couples magnetic configurations to elastic energy.</p>"
  },
  "MCQ-13": {
   "answer": "B",
@@ -127,62 +127,62 @@ Feynman.add('2-37', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The parallel dot product maximizes the negative energy term. In the changed situation, Antiparallel alignment is favored.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">J=-|J|</span>. The energy is now a positive multiplier of <span class=\"fl-inline\">\\cos\\theta</span>. Its minimum occurs for <span class=\"fl-inline\">\\theta=\\pi</span>. In a many-site lattice there may be geometrical constraints preventing every pair from attaining that minimum.</p>"
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Pauli antisymmetry changes spatial probability and interaction energy. In the changed situation, A mean field compactly expresses its average bias, without being a literal magnetostatic field.</p>"
+  "why": "<p>Replace neighbors in the exchange sum by their average. The energy of a remaining spin is then linear in that spin, the same mathematical form as a Zeeman term. The equivalent field encodes this energy bias.</p>"
  },
  "MCQ-28": {
   "answer": "B",
   "page": 16,
-  "why": "<p>A pair sum over local energies double-counts. In the changed situation, No; the external source is not a second site in the pair sum.</p>"
+  "why": "<p>The applied field is prescribed independently of the moments in this sum. Each site contributes exactly once. In contrast, an internal field formed from the other sites counts a given pair from both ends when one sums over all sites.</p>"
  },
  "MCQ-29": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The right-side slope at the origin must exceed one. In the changed situation, It selects one of the symmetry-related signs.</p>"
+  "why": "<p>In zero applied field the two signs have equal energy. A positive field lowers the energy of positive magnetization through the external magnetic coupling. An opposite field favors the other sign. Pinning or metastability can slow the change in a real sample.</p>"
  },
  "MCQ-30": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Collective fluctuations omitted by averaging dominate near criticality. In the changed situation, The existence of collective order and a susceptibility enhancement.</p>"
+  "why": "<p>Feedback between the average alignment and the local bias can explain why ordered states appear on cooling and why a small field produces an enhanced response near the transition. The precise exponents and temperature require a more detailed theory.</p>"
  },
  "MCQ-31": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Heat capacity is a temperature derivative of energy. In the changed situation, Yes; short-range correlations can survive above long-range order.</p>"
+  "why": "<p>Even when the average magnetization is zero, neighboring spins can remain correlated over short distances. Changes in these correlations still alter the exchange energy with temperature. A uniform mean field using only <span class=\"fl-inline\">M^2</span> can miss this contribution.</p>"
  },
  "MCQ-32": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Reversing microscopic angular momentum requires compensating body motion. In the changed situation, The Barnett effect.</p>"
+  "why": "<p>In the rotating frame the contribution <span class=\"fl-inline\">-\\boldsymbol\\Omega\\cdot\\mathbf J</span> biases angular momentum projections. Because the projections are tied to magnetic moments, rotation can produce magnetization. This is the Barnett effect.</p>"
  },
  "MCQ-33": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The measured ratio combines contributions. In the changed situation, A ratio close to the spin-only gyromagnetic value.</p>"
+  "why": "<p>The spin relation gives <span class=\"fl-inline\">\\gamma_s=-g_s e/(2m_e)</span>, with <span class=\"fl-inline\">g_s</span> near two. Its magnitude is consequently near <span class=\"fl-inline\">e/m_e</span>, twice the ideal orbital magnitude. A measured deviation can signal contributions beyond this simple coupling.</p>"
  },
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Domains reduce stray-field energy. In the changed situation, Move walls so favorably oriented domains grow.</p>"
+  "why": "<p>A field lowers the energy density of domains magnetized along it relative to opposing domains. The energy difference pushes their shared walls, increasing the volume of the lower-energy domains. This changes the net moment without needing every local moment to rotate.</p>"
  },
  "MCQ-35": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Gradual rotation compromises exchange and anisotropy. In the changed situation, Stray-field energy can then become too large.</p>"
+  "why": "<p>A uniformly magnetized specimen can create a strong magnetic field outside itself. Subdivision can reduce this magnetostatic energy. In a sufficiently large specimen the saved field energy can outweigh the cost of the added walls.</p>"
  },
  "MCQ-36": {
   "answer": "D",
   "page": 21,
-  "why": "<p>Flux closure keeps field from occupying a large exterior volume. In the changed situation, Additional wall and magnetoelastic energy.</p>"
+  "why": "<p>The closure pattern introduces extra interfaces across which spins turn. Magnetostriction can favor different strains in adjacent orientations, and elastic compatibility then costs energy. The preferred pattern minimizes the total of these contributions.</p>"
  },
  "MCQ-37": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Crystal dimensions depend on magnetization direction. In the changed situation, It changes anisotropy and wall energetics, shifting permeability and coercivity.</p>"
+  "why": "<p>Stress modifies the energy differences among domain orientations. The changed energy can favor wall motion in one direction and obstruct it in another. Initial permeability and coercive field can therefore shift. The sign depends on stress direction and magnetostriction.</p>"
  },
  "MCQ-38": {
   "answer": "C",
