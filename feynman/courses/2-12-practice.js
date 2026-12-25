@@ -681,19 +681,22 @@ Feynman.add('2-12', 'practice', {
    "id": "FRQ-12",
    "page": 19,
    "title": "Conditions for a velocity potential",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the divergence-free condition for steady incompressible constant-density flow from mass conservation.</p><p><b>(b) (3 points)</b> State the additional condition needed for a scalar velocity potential and define the sign convention.</p><p><b>(c) (3 points)</b> Derive the equation obeyed by the potential.</p><p><b>(d) (3 points)</b> Give one divergence-free flow that is not covered and explain why.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive the divergence-free condition for steady incompressible constant-density flow from mass conservation.</p><p><b>(b) (3 points)</b> State the additional condition needed for a scalar velocity potential and define the sign convention.</p><p><b>(c) (3 points)</b> Derive the equation obeyed by the potential.</p><p><b>(d) (3 points)</b> Give one divergence-free flow that is not covered and explain why.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 19,
    "title": "Construct flow past a sphere",
-   "prompt": "<p><b>(a) (3 points)</b> In the sphere-fixed frame, write the potential for uniform flow along the polar axis and propose an axisymmetric decaying correction.</p><p><b>(b) (3 points)</b> Apply the no-penetration boundary to determine the correction coefficient.</p><p><b>(c) (3 points)</b> Write the completed velocity potential and verify its far-field limit.</p><p><b>(d) (3 points)</b> Explain why the chosen angular dependence is essential to satisfying the boundary everywhere.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> In the sphere-fixed frame, write the potential for uniform flow along the polar axis and propose an axisymmetric decaying correction.</p><p><b>(b) (3 points)</b> Apply the no-penetration boundary to determine the correction coefficient.</p><p><b>(c) (3 points)</b> Write the completed velocity potential and verify its far-field limit.</p><p><b>(d) (3 points)</b> Explain why the chosen angular dependence is essential to satisfying the boundary everywhere.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Velocity components and model audit",
-   "prompt": "<p><b>(a) (3 points)</b> Differentiate the sphere potential to obtain radial and polar velocity components.</p><p><b>(b) (3 points)</b> Evaluate both components on the surface and locate stagnation points.</p><p><b>(c) (3 points)</b> Show that uniform flow is recovered far from the sphere.</p><p><b>(d) (3 points)</b> Compare the ideal boundary with a real viscous boundary and explain the likely consequence for drag.</p>"
+   "prompt": "<p>A stationary sphere of radius <span class=\"fl-inline\">a</span> is in an ideal stream of speed <span class=\"fl-inline\">v_0</span> along the polar axis. Use <span class=\"fl-inline\">\\psi=-v_0\\cos\\theta\\,(r+a^3/(2r^2))</span> and <span class=\"fl-inline\">\\mathbf v=-\\nabla\\psi</span>.</p><p><b>(a) (3 points)</b> Differentiate to find the radial and polar velocity components.</p><p><b>(b) (3 points)</b> Evaluate the components on the surface and locate the stagnation points.</p><p><b>(c) (3 points)</b> Show that uniform flow is recovered far from the sphere.</p><p><b>(d) (3 points)</b> Compare the ideal boundary with a real viscous boundary and explain the likely consequence for drag.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
