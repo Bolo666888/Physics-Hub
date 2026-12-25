@@ -202,34 +202,40 @@ Feynman.add('1-38', 'lessons', [
     "answer": "<p>The cell amplitude is <span class=\"fl-inline\">a(1+e^{i\\pi})=0</span>. Repeating that cell adds many copies of zero. The Bragg condition aligns the phases of contributions from successive cells, while interference within a cell can still eliminate the reflection.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Neutral neutrons also have de Broglie wavelength and scatter coherently from crystals. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 7: Only charged particles diffract.",
-    "kind": "alert"
+    "body": "<p>A neutron and an electron have the same momentum magnitude. A student expects only the electron to diffract because the neutron has zero net charge. How would the Bragg angles compare for the same crystal planes?</p>",
+    "heading": "Diffraction without electric charge",
+    "kind": "check",
+    "answer": "<p>Both have wavelength <span class=\"fl-inline\">h/p</span>. If both scatter coherently, a given order has the same Bragg angle for each. A neutron can interact with nuclei even though it is electrically neutral. The intensity of a reflection depends on the scattering amplitudes, so the two patterns can differ in brightness.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> It means total energy lies below a chosen separated-particle reference. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 8: Negative atomic energy means negative kinetic energy.",
-    "kind": "alert"
+    "body": "<p>A bound electron has total energy <span class=\"fl-inline\">-13.6\\,\\mathrm{eV}</span> and mean potential energy <span class=\"fl-inline\">-27.2\\,\\mathrm{eV}</span>. Does the negative total require a negative kinetic energy?</p>",
+    "heading": "The sign of a bound-state energy",
+    "kind": "check",
+    "answer": "<p>Use <span class=\"fl-inline\">E=\\langle K\\rangle+\\langle U\\rangle</span>.</p><span class=\"fl-display\">\\langle K\\rangle=-13.6\\,\\mathrm{eV}+27.2\\,\\mathrm{eV}</span><span class=\"fl-display\">=+13.6\\,\\mathrm{eV}.</span><p>The chosen zero is a separated electron and proton at rest. Negative total energy means that energy must be supplied to reach that reference.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Many-electron exclusion, bonding, and collective electrostatics are also essential. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 9: Uncertainty alone fully explains all solidity.",
-    "kind": "alert"
+    "body": "<p>The kinetic energy of an electron grows when it is localized more tightly. Is that observation alone enough to predict the spacing of atoms in a solid?</p>",
+    "heading": "What keeps a solid from collapsing?",
+    "kind": "check",
+    "answer": "<p>It explains one cost of confinement. A prediction also needs the attractions and repulsions of charges, the available electronic states and Pauli exclusion. Bonding can lower the energy at some separations. The equilibrium spacing minimizes the combined energy, so different materials can have different spacings despite obeying the same uncertainty relation.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Transition amplitudes and selection rules control strength. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 10: Every energy difference produces an equally intense line.",
-    "kind": "alert"
+    "body": "<p>An excited state can decay to two lower levels. A student says that both lines must be equally bright because both gaps are positive. Which additional information would you need?</p>",
+    "heading": "Two lines from the same upper state",
+    "kind": "check",
+    "answer": "<p>The gaps set the photon energies. To find the relative numbers of photons, compare the transition rates into the two lower states. Different coupling amplitudes or a symmetry selection rule can make one rate much smaller. To predict the power detected in each line, also include the photon energy and the instrument response.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> It predicts precise, falsifiable ensemble distributions and correlations. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 11: Quantum probability means physics predicts nothing.",
-    "kind": "alert"
+    "body": "<p>A model predicts probability <span class=\"fl-inline\">0.40</span> for a chosen outcome on each of <span class=\"fl-inline\">10\\,000</span> independent trials. If the model cannot predict the next individual hit, what numerical prediction can the experiment still test?</p>",
+    "heading": "A prediction about many hits",
+    "kind": "check",
+    "answer": "<p>The mean count is <span class=\"fl-inline\">10\\,000(0.40)=4000</span>. The expected standard deviation is</p><span class=\"fl-display\">\\sqrt{10\\,000(0.40)(0.60)}\\simeq49.</span><p>A result 500 counts above the mean would be over ten standard deviations away. Check independence, detector bias and preparation before drawing conclusions about the probability law. Correlations between outcomes can also be predicted and tested.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> It becomes extraordinarily accurate at relevant resolution but remains an approximation. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 12: Classical motion becomes exact for large objects.",
-    "kind": "alert"
+    "body": "<p>Increase the mass of a slowly moving object by a factor of a thousand while keeping its position spread fixed. What changes in the uncertainty bounds, and when could the classical description be adequate?</p>",
+    "heading": "How accurate is a classical trajectory?",
+    "kind": "check",
+    "answer": "<p>The momentum bound <span class=\"fl-inline\">\\hbar/(2\\Delta x)</span> stays fixed. The minimum velocity spread falls to one thousandth of its old value because <span class=\"fl-inline\">\\Delta v_x=\\Delta p_x/m</span>. At finite mass the bound is still positive. A trajectory can be accurate enough when the actual spread over the observation time is small compared with the experimental resolution.</p>"
    },
    {
     "body": "<ul><li>Mastery includes the ability to interpret a complex amplitude and obtain a probability density from its squared magnitude.</li><li>Mastery includes the ability to use the de Broglie and Planck relations to connect wave number and frequency with momentum and energy.</li><li>Mastery includes the ability to explain localization as superposition of wave numbers rather than as a hidden classical trajectory.</li><li>Mastery includes the ability to derive the position--momentum uncertainty scale from slit diffraction and distinguish width conventions.</li><li>Mastery includes the ability to relate finite spatial or temporal wave trains and grating resolving power to wave-number or frequency bandwidth.</li><li>Mastery includes the ability to apply Bragg's law with a clearly defined glancing angle, plane spacing, and diffraction order.</li><li>Mastery includes the ability to separate lattice selection of spot positions from unit-cell control of spot intensities.</li><li>Mastery includes the ability to estimate atomic size and binding by minimizing kinetic plus Coulomb energy.</li><li>Mastery includes the ability to interpret negative bound energy, ionization energy, discrete levels, and continuum states.</li><li>Mastery includes the ability to use transition energies and the Ritz combination principle to audit a line spectrum.</li><li>Mastery includes the ability to explain what measurement disturbance does and does not mean in quantum mechanics.</li><li>Mastery includes the ability to state when classical particle or wave pictures are useful approximations, and distinguish practical classical unpredictability from quantum indeterminacy.</li></ul>",
