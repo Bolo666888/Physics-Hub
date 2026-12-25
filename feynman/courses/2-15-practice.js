@@ -554,121 +554,141 @@ Feynman.add('2-15', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Rectangular loop torque",
-   "prompt": "<p><b>Context.</b> A rigid rectangular loop of sides <i>a</i> and <i>b</i> carries steady current <i>I</i> in a uniform field <b><i>B</i></b>. Its area normal makes angle <i>θ</i> with the field.</p><p><b>(a) (3 points)</b> Use the wire-force law to identify which sides form the torque-producing couple.</p><p><b>(b) (3 points)</b> Derive the torque magnitude and express the result using magnetic moment.</p><p><b>(c) (3 points)</b> Determine equilibrium orientations and classify their stability.</p><p><b>(d) (3 points)</b> Explain why net force can vanish while torque remains nonzero.</p>"
+   "prompt": "<p><b>Context.</b> A rigid rectangular loop of sides <i>a</i> and <i>b</i> carries steady current <i>I</i> in a uniform field <b><i>B</i></b>. Its area normal makes angle <i>θ</i> with the field.</p><p><b>(a) (3 points)</b> Use the wire-force law to identify which sides form the torque-producing couple.</p><p><b>(b) (3 points)</b> Derive the torque magnitude and express the result using magnetic moment.</p><p><b>(c) (3 points)</b> Determine equilibrium orientations and classify their stability.</p><p><b>(d) (3 points)</b> Explain why net force can vanish while torque remains nonzero.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Mechanical dipole potential",
-   "prompt": "<p><b>Context.</b> A maintained-current magnetic dipole of fixed magnitude rotates quasistatically in a uniform external field.</p><p><b>(a) (3 points)</b> Derive the reduced mechanical potential from torque.</p><p><b>(b) (3 points)</b> Use it to calculate the external work required to rotate from parallel to perpendicular.</p><p><b>(c) (3 points)</b> Explain why the result is not automatically the total energy change of all circuits and sources.</p><p><b>(d) (3 points)</b> Predict the effect of reversing current during the perpendicular configuration before release.</p>"
+   "prompt": "<p><b>Context.</b> A maintained-current magnetic dipole of fixed magnitude rotates quasistatically in a uniform external field.</p><p><b>(a) (3 points)</b> Derive the reduced mechanical potential from torque.</p><p><b>(b) (3 points)</b> Use it to calculate the external work required to rotate from parallel to perpendicular.</p><p><b>(c) (3 points)</b> Explain why the result is not automatically the total energy change of all circuits and sources.</p><p><b>(d) (3 points)</b> Predict the effect of reversing current during the perpendicular configuration before release.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "Dipole translation in a field gradient",
-   "prompt": "<p><b>Context.</b> A small rigid loop with constrained moment moves along <i>x</i> through an external field <i>B(x)</i> parallel to its moment.</p><p><b>(a) (3 points)</b> Derive the leading force by subtracting forces on opposite sides.</p><p><b>(b) (3 points)</b> Recover the same force from virtual work.</p><p><b>(c) (3 points)</b> Find the work done by the field between positions <i>x<sub>1</sub></i> and <i>x<sub>2</sub></i>.</p><p><b>(d) (3 points)</b> State the dipole and quasistatic assumptions and one correction when they fail.</p>"
+   "prompt": "<p><b>Context.</b> A small rigid loop with constrained moment moves along <i>x</i> through an external field <i>B(x)</i> parallel to its moment.</p><p><b>(a) (3 points)</b> Derive the leading force by subtracting forces on opposite sides.</p><p><b>(b) (3 points)</b> Recover the same force from virtual work.</p><p><b>(c) (3 points)</b> Find the work done by the field between positions <i>x<sub>1</sub></i> and <i>x<sub>2</sub></i>.</p><p><b>(d) (3 points)</b> State the dipole and quasistatic assumptions and one correction when they fail.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Zero magnetic work and motor power",
-   "prompt": "<p><b>Context.</b> A conducting segment moves perpendicular to itself and to a steady magnetic field while an ideal source holds its current constant.</p><p><b>(a) (3 points)</b> Prove that the magnetic term does zero instantaneous work on each point charge.</p><p><b>(b) (3 points)</b> Decompose carrier motion into drift and bulk wire motion and explain mechanical power.</p><p><b>(c) (3 points)</b> Relate mechanical power magnitude to the ideal source exchange.</p><p><b>(d) (3 points)</b> Explain how resistance changes the energy ledger.</p>"
+   "prompt": "<p><b>Context.</b> A conducting segment moves perpendicular to itself and to a steady magnetic field while an ideal source holds its current constant.</p><p><b>(a) (3 points)</b> Prove that the magnetic term does zero instantaneous work on each point charge.</p><p><b>(b) (3 points)</b> Decompose carrier motion into drift and bulk wire motion and explain mechanical power.</p><p><b>(c) (3 points)</b> Relate mechanical power magnitude to the ideal source exchange.</p><p><b>(d) (3 points)</b> Explain how resistance changes the energy ledger.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Two maintained circuits and source work",
-   "prompt": "<p><b>Context.</b> Two steady-current loops move relative to one another while ideal regulators maintain <i>I<sub>1</sub></i> and <i>I<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write the signed mutual flux relations and cross energy.</p><p><b>(b) (3 points)</b> Explain why relative motion induces electrical source work.</p><p><b>(c) (3 points)</b> Reconcile the positive prescribed-current cross energy with the negative reduced mechanical potential.</p><p><b>(d) (3 points)</b> Give a complete conservation statement for a quasistatic displacement.</p>"
+   "prompt": "<p><b>Context.</b> Two steady-current loops move relative to one another while ideal regulators maintain <i>I<sub>1</sub></i> and <i>I<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write the signed mutual flux relations and cross energy.</p><p><b>(b) (3 points)</b> Explain why relative motion induces electrical source work.</p><p><b>(c) (3 points)</b> Reconcile the positive prescribed-current cross energy with the negative reduced mechanical potential.</p><p><b>(d) (3 points)</b> Give a complete conservation statement for a quasistatic displacement.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Fixed-charge and fixed-voltage capacitor",
-   "prompt": "<p><b>Context.</b> A parallel-plate capacitor changes geometry under either isolated fixed charge or ideal fixed voltage.</p><p><b>(a) (3 points)</b> Derive the force-related energy change at fixed charge.</p><p><b>(b) (3 points)</b> Derive the reduced mechanical potential at fixed voltage, including source work.</p><p><b>(c) (3 points)</b> Show why both ensembles predict the same attraction for the same instantaneous state.</p><p><b>(d) (3 points)</b> Map the lesson to maintained-current magnetics.</p>"
+   "prompt": "<p><b>Context.</b> A parallel-plate capacitor changes geometry under either isolated fixed charge or ideal fixed voltage.</p><p><b>(a) (3 points)</b> Derive the force-related energy change at fixed charge.</p><p><b>(b) (3 points)</b> Derive the reduced mechanical potential at fixed voltage, including source work.</p><p><b>(c) (3 points)</b> Show why both ensembles predict the same attraction for the same instantaneous state.</p><p><b>(d) (3 points)</b> Map the lesson to maintained-current magnetics.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 18,
    "title": "Mutual energy from flux and vector potential",
-   "prompt": "<p><b>Context.</b> A circuit <i>C<sub>1</sub></i> carrying <i>I<sub>1</sub></i> is placed in the magnetostatic field of a separate circuit <i>C<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Build the arbitrary-loop interaction by tiling a spanning surface with small loops.</p><p><b>(b) (3 points)</b> Convert the flux integral to a vector-potential circulation.</p><p><b>(c) (3 points)</b> Explain gauge invariance of the closed circulation.</p><p><b>(d) (3 points)</b> State when reciprocity <i>I<sub>1</sub>Φ<sub>21</sub>=I<sub>2</sub>Φ<sub>12</sub></i> is expected.</p>"
+   "prompt": "<p><b>Context.</b> A circuit <i>C<sub>1</sub></i> carrying <i>I<sub>1</sub></i> is placed in the magnetostatic field of a separate circuit <i>C<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Build the arbitrary-loop interaction by tiling a spanning surface with small loops.</p><p><b>(b) (3 points)</b> Convert the flux integral to a vector-potential circulation.</p><p><b>(c) (3 points)</b> Explain gauge invariance of the closed circulation.</p><p><b>(d) (3 points)</b> State when reciprocity <i>I<sub>1</sub>Φ<sub>21</sub>=I<sub>2</sub>Φ<sub>12</sub></i> is expected.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 18,
    "title": "Distributed current energy and gauge audit",
-   "prompt": "<p><b>Context.</b> A localized, divergence-free steady current density generates its own vector potential in vacuum.</p><p><b>(a) (3 points)</b> Explain the origin of the factor one half in the source-potential energy.</p><p><b>(b) (3 points)</b> Show that the total integral is gauge invariant under suitable boundary conditions.</p><p><b>(c) (3 points)</b> Explain why its integrand is not a unique local energy density.</p><p><b>(d) (3 points)</b> Identify two ways the formula can fail or diverge.</p>"
+   "prompt": "<p><b>Context.</b> A localized, divergence-free steady current density generates its own vector potential in vacuum.</p><p><b>(a) (3 points)</b> Explain the origin of the factor one half in the source-potential energy.</p><p><b>(b) (3 points)</b> Show that the total integral is gauge invariant under suitable boundary conditions.</p><p><b>(c) (3 points)</b> Explain why its integrand is not a unique local energy density.</p><p><b>(d) (3 points)</b> Identify two ways the formula can fail or diverge.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Field energy and inductance",
-   "prompt": "<p><b>Context.</b> A localized linear magnetostatic current distribution is in vacuum.</p><p><b>(a) (3 points)</b> Transform the source-potential energy into the field-squared expression.</p><p><b>(b) (3 points)</b> Derive <i>U=LI<sup>2</sup>/2</i> by building current from zero.</p><p><b>(c) (3 points)</b> Explain how signed mutual terms coexist with positive total energy.</p><p><b>(d) (3 points)</b> State modifications needed for magnetic matter or infinite ideal geometries.</p>"
+   "prompt": "<p><b>Context.</b> A localized linear magnetostatic current distribution is in vacuum.</p><p><b>(a) (3 points)</b> Transform the source-potential energy into the field-squared expression.</p><p><b>(b) (3 points)</b> Derive <i>U=LI<sup>2</sup>/2</i> by building current from zero.</p><p><b>(c) (3 points)</b> Explain how signed mutual terms coexist with positive total energy.</p><p><b>(d) (3 points)</b> State modifications needed for magnetic matter or infinite ideal geometries.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Coupled-circuit energy matrix and stability",
-   "prompt": "<p><b>Context.</b> Two linear reciprocal circuits have self-inductances <i>L<sub>1</sub>,L<sub>2</sub>&gt;0</i>, signed mutual inductance <i>M</i>, and independently prescribed currents <i>I<sub>1</sub>,I<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write the complete magnetostatic energy and explain the coefficient of the mutual term.</p><p><b>(b) (3 points)</b> Use positivity for every current pair to derive a bound on <i>M</i>.</p><p><b>(c) (3 points)</b> Interpret equality in the bound and identify what makes the sign of <i>M</i> change.</p><p><b>(d) (3 points)</b> Explain why a negative mutual term need not imply negative total energy.</p>"
+   "prompt": "<p><b>Context.</b> Two linear reciprocal circuits have self-inductances <i>L<sub>1</sub>,L<sub>2</sub>&gt;0</i>, signed mutual inductance <i>M</i>, and independently prescribed currents <i>I<sub>1</sub>,I<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write the complete magnetostatic energy and explain the coefficient of the mutual term.</p><p><b>(b) (3 points)</b> Use positivity for every current pair to derive a bound on <i>M</i>.</p><p><b>(c) (3 points)</b> Interpret equality in the bound and identify what makes the sign of <i>M</i> change.</p><p><b>(d) (3 points)</b> Explain why a negative mutual term need not imply negative total energy.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Gauge transformation and observable audit",
-   "prompt": "<p><b>Context.</b> In a simply connected magnetostatic region, two descriptions are related by <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i>, where <i>χ</i> is smooth and single-valued.</p><p><b>(a) (3 points)</b> Show directly that both descriptions produce the same magnetic field.</p><p><b>(b) (3 points)</b> Compare open-path and closed-path integrals of the two vector potentials.</p><p><b>(c) (3 points)</b> Show why the steady-current total <i>½∫</i> <b><i>j</i></b> <i>·</i> <b><i>A</i></b> <i>dV</i> is unchanged for a localized divergence-free current.</p><p><b>(d) (3 points)</b> Classify a point value of <b><i>A</i></b>, magnetic flux, and a closed quantum phase as representation-dependent or observable.</p>"
+   "prompt": "<p><b>Context.</b> In a simply connected magnetostatic region, two descriptions are related by <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i>, where <i>χ</i> is smooth and single-valued.</p><p><b>(a) (3 points)</b> Show directly that both descriptions produce the same magnetic field.</p><p><b>(b) (3 points)</b> Compare open-path and closed-path integrals of the two vector potentials.</p><p><b>(c) (3 points)</b> Show why the steady-current total <i>½∫</i> <b><i>j</i></b> <i>·</i> <b><i>A</i></b> <i>dV</i> is unchanged for a localized divergence-free current.</p><p><b>(d) (3 points)</b> Classify a point value of <b><i>A</i></b>, magnetic flux, and a closed quantum phase as representation-dependent or observable.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 19,
    "title": "Vector potential outside a long solenoid",
-   "prompt": "<p><b>Context.</b> An ideal long solenoid of radius <i>R</i> carries steady current and has uniform interior field <i>B<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span> with negligible exterior magnetic field.</p><p><b>(a) (3 points)</b> Use circular symmetry and Stokes' theorem to find a convenient azimuthal vector potential for <i>r&lt;R</i>.</p><p><b>(b) (3 points)</b> Find the corresponding vector potential for <i>r&gt;R</i>.</p><p><b>(c) (3 points)</b> Verify the exterior curl is zero while the circulation is nonzero.</p><p><b>(d) (3 points)</b> Explain why the exterior potential cannot be dismissed as physically irrelevant in a coherent quantum experiment.</p>"
+   "prompt": "<p><b>Context.</b> An ideal long solenoid of radius <i>R</i> carries steady current and has uniform interior field <i>B<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span> with negligible exterior magnetic field.</p><p><b>(a) (3 points)</b> Use circular symmetry and Stokes' theorem to find a convenient azimuthal vector potential for <i>r&lt;R</i>.</p><p><b>(b) (3 points)</b> Find the corresponding vector potential for <i>r&gt;R</i>.</p><p><b>(c) (3 points)</b> Verify the exterior curl is zero while the circulation is nonzero.</p><p><b>(d) (3 points)</b> Explain why the exterior potential cannot be dismissed as physically irrelevant in a coherent quantum experiment.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 19,
    "title": "Choosing between B and A",
-   "prompt": "<p><b>Context.</b> A research team must solve three magnetostatic tasks: force on a wire in a known field, flux linkage of a complicated loop, and the phase difference of two coherent charged-particle paths.</p><p><b>(a) (3 points)</b> Choose the most direct primary representation for each task and justify it.</p><p><b>(b) (3 points)</b> Explain how symmetry can make a direct field calculation shorter at a special point.</p><p><b>(c) (3 points)</b> Explain how a vector-potential calculation can be shorter for flux, energy, or phase.</p><p><b>(d) (3 points)</b> Propose a cross-check that prevents gauge or sign mistakes in each representation.</p>"
+   "prompt": "<p><b>Context.</b> A research team must solve three magnetostatic tasks: force on a wire in a known field, flux linkage of a complicated loop, and the phase difference of two coherent charged-particle paths.</p><p><b>(a) (3 points)</b> Choose the most direct primary representation for each task and justify it.</p><p><b>(b) (3 points)</b> Explain how symmetry can make a direct field calculation shorter at a special point.</p><p><b>(c) (3 points)</b> Explain how a vector-potential calculation can be shorter for flux, energy, or phase.</p><p><b>(d) (3 points)</b> Propose a cross-check that prevents gauge or sign mistakes in each representation.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Minimal coupling and momentum",
-   "prompt": "<p><b>Context.</b> A nonrelativistic particle of charge <i>q</i> moves in prescribed electromagnetic potentials with Hamiltonian <i>H=(</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> <i>)<sup>2</sup>/(2m)+qφ</i>.</p><p><b>(a) (3 points)</b> Identify canonical and kinetic momentum and derive the velocity from Hamilton's equation.</p><p><b>(b) (3 points)</b> Explain how a gauge transformation changes canonical quantities while leaving mechanical velocity invariant.</p><p><b>(c) (3 points)</b> Write the electromagnetic contribution to phase along a spacetime path.</p><p><b>(d) (3 points)</b> Recover the qualitative Lorentz-force content and state why <b><i>A</i></b> is not merely a calculation trick.</p>"
+   "prompt": "<p><b>Context.</b> A nonrelativistic particle of charge <i>q</i> moves in prescribed electromagnetic potentials with Hamiltonian <i>H=(</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> <i>)<sup>2</sup>/(2m)+qφ</i>.</p><p><b>(a) (3 points)</b> Identify canonical and kinetic momentum and derive the velocity from Hamilton's equation.</p><p><b>(b) (3 points)</b> Explain how a gauge transformation changes canonical quantities while leaving mechanical velocity invariant.</p><p><b>(c) (3 points)</b> Write the electromagnetic contribution to phase along a spacetime path.</p><p><b>(d) (3 points)</b> Recover the qualitative Lorentz-force content and state why <b><i>A</i></b> is not merely a calculation trick.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Closed-path phase and magnetic flux",
-   "prompt": "<p><b>Context.</b> Two coherent paths from source <i>S</i> to detector <i>D</i> form a closed contour when one path is traversed forward and the other backward. The enclosed magnetic flux is <i>Φ<sub>B</sub></i>.</p><p><b>(a) (3 points)</b> Derive the magnetic relative phase in terms of a closed vector-potential circulation.</p><p><b>(b) (3 points)</b> Use Stokes' theorem to express the result through flux and determine its sign dependence.</p><p><b>(c) (3 points)</b> Find the flux period that returns the interference pattern to itself for charge magnitude <i>|q|</i>.</p><p><b>(d) (3 points)</b> Explain why the phase is observable although either open-path integral is gauge-dependent.</p>"
+   "prompt": "<p><b>Context.</b> Two coherent paths from source <i>S</i> to detector <i>D</i> form a closed contour when one path is traversed forward and the other backward. The enclosed magnetic flux is <i>Φ<sub>B</sub></i>.</p><p><b>(a) (3 points)</b> Derive the magnetic relative phase in terms of a closed vector-potential circulation.</p><p><b>(b) (3 points)</b> Use Stokes' theorem to express the result through flux and determine its sign dependence.</p><p><b>(c) (3 points)</b> Find the flux period that returns the interference pattern to itself for charge magnitude <i>|q|</i>.</p><p><b>(d) (3 points)</b> Explain why the phase is observable although either open-path integral is gauge-dependent.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 20,
    "title": "Aharonov-Bohm experiment and controls",
-   "prompt": "<p><b>Context.</b> A coherent electron beam is split around a magnetically shielded long solenoid and recombined on a position-sensitive detector.</p><p><b>(a) (3 points)</b> Predict the ideal signal as solenoid flux varies and explain the underlying phase.</p><p><b>(b) (3 points)</b> State why the result is not explained by a local classical magnetic force along the arms.</p><p><b>(c) (3 points)</b> Design at least three controls that distinguish flux phase from stray-field or electrostatic artifacts.</p><p><b>(d) (3 points)</b> Explain what the experiment establishes about potentials, gauge invariance, and topology.</p>"
+   "prompt": "<p><b>Context.</b> A coherent electron beam is split around a magnetically shielded long solenoid and recombined on a position-sensitive detector.</p><p><b>(a) (3 points)</b> Predict the ideal signal as solenoid flux varies and explain the underlying phase.</p><p><b>(b) (3 points)</b> State why the result is not explained by a local classical magnetic force along the arms.</p><p><b>(c) (3 points)</b> Design at least three controls that distinguish flux phase from stray-field or electrostatic artifacts.</p><p><b>(d) (3 points)</b> Explain what the experiment establishes about potentials, gauge invariance, and topology.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 20,
    "title": "Thin magnetic strip and the classical limit",
-   "prompt": "<p><b>Context.</b> A charged particle of longitudinal speed <i>v</i> crosses a narrow region of uniform transverse magnetic field <i>B</i> and width <i>w</i>. Deflection is small.</p><p><b>(a) (3 points)</b> Calculate the transverse classical impulse.</p><p><b>(b) (3 points)</b> Relate the same result to the transverse gradient of accumulated quantum phase.</p><p><b>(c) (3 points)</b> State the approximations that make the comparison valid.</p><p><b>(d) (3 points)</b> Explain how the result differs conceptually from an ideal field-free Aharonov-Bohm path.</p>"
+   "prompt": "<p><b>Context.</b> A charged particle of longitudinal speed <i>v</i> crosses a narrow region of uniform transverse magnetic field <i>B</i> and width <i>w</i>. Deflection is small.</p><p><b>(a) (3 points)</b> Calculate the transverse classical impulse.</p><p><b>(b) (3 points)</b> Relate the same result to the transverse gradient of accumulated quantum phase.</p><p><b>(c) (3 points)</b> State the approximations that make the comparison valid.</p><p><b>(d) (3 points)</b> Explain how the result differs conceptually from an ideal field-free Aharonov-Bohm path.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "Static and dynamic law classification",
-   "prompt": "<p><b>Context.</b> A student proposes using electrostatic and magnetostatic shortcuts in a device whose currents vary sinusoidally.</p><p><b>(a) (3 points)</b> Classify four relations: <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>, <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i>, ∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b>, and the Lorentz force.</p><p><b>(b) (3 points)</b> Write the general replacements for the two static-only field relations.</p><p><b>(c) (3 points)</b> Use charge conservation to explain why displacement current is necessary.</p><p><b>(d) (3 points)</b> Give a dimensionless criterion for a quasistatic approximation and explain what it does not prove.</p>"
+   "prompt": "<p><b>Context.</b> A student proposes using electrostatic and magnetostatic shortcuts in a device whose currents vary sinusoidally.</p><p><b>(a) (3 points)</b> Classify four relations: <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>, <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i>, ∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b>, and the Lorentz force.</p><p><b>(b) (3 points)</b> Write the general replacements for the two static-only field relations.</p><p><b>(c) (3 points)</b> Use charge conservation to explain why displacement current is necessary.</p><p><b>(d) (3 points)</b> Give a dimensionless criterion for a quasistatic approximation and explain what it does not prove.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Dynamic field energy and Poynting flux",
-   "prompt": "<p><b>Context.</b> A finite electromagnetic pulse travels through a source-free vacuum region where <i>ρ=0</i> and <b><i>j</i></b> <i>=0</i>.</p><p><b>(a) (3 points)</b> Write the local energy density and energy-flux vector.</p><p><b>(b) (3 points)</b> State Poynting's theorem and interpret it for the source-free region.</p><p><b>(c) (3 points)</b> Explain why a static source-potential energy formula cannot describe the pulse by itself.</p><p><b>(d) (3 points)</b> Propose a control-volume energy test for a numerical simulation of the pulse.</p>"
+   "prompt": "<p><b>Context.</b> A finite electromagnetic pulse travels through a source-free vacuum region where <i>ρ=0</i> and <b><i>j</i></b> <i>=0</i>.</p><p><b>(a) (3 points)</b> Write the local energy density and energy-flux vector.</p><p><b>(b) (3 points)</b> State Poynting's theorem and interpret it for the source-free region.</p><p><b>(c) (3 points)</b> Explain why a static source-potential energy formula cannot describe the pulse by itself.</p><p><b>(d) (3 points)</b> Propose a control-volume energy test for a numerical simulation of the pulse.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 21,
    "title": "Quasistatic capstone audit",
-   "prompt": "<p><b>Context.</b> A laboratory coil is moved and rotated near a driven source coil. A proposed analysis uses dipole force, mutual inductance, fixed-current energy, and instantaneous magnetostatic fields.</p><p><b>(a) (3 points)</b> Construct a system-boundary and reservoir ledger before any calculation.</p><p><b>(b) (3 points)</b> List the scale ratios and physical assumptions required for the proposed model.</p><p><b>(c) (3 points)</b> Give a calculation sequence that cross-checks force, energy, flux, and gauge invariance.</p><p><b>(d) (3 points)</b> Describe the first corrections needed when the quasistatic model fails.</p>"
+   "prompt": "<p><b>Context.</b> A laboratory coil is moved and rotated near a driven source coil. A proposed analysis uses dipole force, mutual inductance, fixed-current energy, and instantaneous magnetostatic fields.</p><p><b>(a) (3 points)</b> Construct a system-boundary and reservoir ledger before any calculation.</p><p><b>(b) (3 points)</b> List the scale ratios and physical assumptions required for the proposed model.</p><p><b>(c) (3 points)</b> Give a calculation sequence that cross-checks force, energy, flux, and gauge invariance.</p><p><b>(d) (3 points)</b> Describe the first corrections needed when the quasistatic model fails.</p>",
+   "section": "6"
   }
  ]
 });
