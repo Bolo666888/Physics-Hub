@@ -716,25 +716,29 @@ Feynman.add('2-39', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Bond-extension formula",
-   "prompt": "<p>A lattice bond <b><i>R</i></b> is carried by a homogeneous strain.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A lattice bond has initial vector <span class=\"fl-inline\">\\mathbf R</span> of length <span class=\"fl-inline\">R</span>. Its endpoints move with a small homogeneous displacement gradient <span class=\"fl-inline\">A</span>.</p><p><b>(a) (3 points)</b> Write their relative displacement and project it along the bond.</p><p><b>(b) (3 points)</b> Express the extension through the strain <span class=\"fl-inline\">e</span>.</p><p><b>(c) (3 points)</b> Obtain the energy contribution of an initially relaxed spring of stiffness <span class=\"fl-inline\">k</span>.</p><p><b>(d) (3 points)</b> Show how adding a small rigid rotation affects that result.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Cubic spring network",
-   "prompt": "<p>A cubic lattice includes axial and diagonal harmonic bonds.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A simple cubic lattice of spacing <span class=\"fl-inline\">a</span> has unstrained central springs of stiffness <span class=\"fl-inline\">k_a</span> along each nearest-neighbor axis and <span class=\"fl-inline\">k_d</span> along every face diagonal. Deform all sites affinely.</p><p><b>(a) (3 points)</b> Count distinct bonds per cell and find their extensions.</p><p><b>(b) (3 points)</b> Sum their energies per volume using tensor shear <span class=\"fl-inline\">e_{ij}</span>.</p><p><b>(c) (3 points)</b> Extract <span class=\"fl-inline\">C_{11},C_{12},C_{44}</span> for the cubic solid.</p><p><b>(d) (3 points)</b> Explain what can change when there are angular forces.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Cauchy-relation experiment",
-   "prompt": "<p>Measured <i>C<sub>12</sub></i> and <i>C<sub>44</sub></i> disagree with a central-force prediction.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A cubic crystal at negligible pressure has <span class=\"fl-inline\">C_{12}=80\\pm2\\,\\mathrm{GPa}</span> and <span class=\"fl-inline\">C_{44}=55\\pm2\\,\\mathrm{GPa}</span>, with independent standard uncertainties. A simple central-force model predicts equality.</p><p><b>(a) (3 points)</b> Separate the symmetry assumptions from the model assumptions.</p><p><b>(b) (3 points)</b> Explain which deformations probe the two constants.</p><p><b>(c) (3 points)</b> Quantify the discrepancy and interpret what it tests.</p><p><b>(d) (3 points)</b> Design a pressure or temperature comparison to distinguish candidate models.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Multiscale validity audit",
-   "prompt": "<p>A continuum elastic calculation is applied at wavelengths comparable with lattice spacing.</p><p><b>(a) (3 points)</b> Define the material element, kinematic or constitutive object, and all small-deformation assumptions.</p><p><b>(b) (3 points)</b> Derive the requested tensor, energy, equilibrium, wave, or microscopic relation with indices and signs declared.</p><p><b>(c) (3 points)</b> Apply the result, include units or polarization, and interpret what a measurement would show.</p><p><b>(d) (3 points)</b> Change one assumption, predict the consequence, and identify one limitation or independent check.</p>"
+   "prompt": "<p>A continuum model with constant elastic moduli is used for waves whose wavelength approaches the lattice spacing <span class=\"fl-inline\">a</span>.</p><p><b>(a) (3 points)</b> Describe the coarse-graining assumption.</p><p><b>(b) (3 points)</b> Identify spatial, amplitude and time scales to check.</p><p><b>(c) (3 points)</b> Illustrate dispersion using a one-dimensional chain of masses <span class=\"fl-inline\">m</span> with neighboring springs of stiffness <span class=\"fl-inline\">\\kappa</span>.</p><p><b>(d) (3 points)</b> Derive a measurable continuum limit of the chain.</p>",
+   "section": "5"
   }
  ]
 });
