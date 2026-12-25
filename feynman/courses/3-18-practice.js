@@ -123,24 +123,26 @@ Feynman.add('3-18', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>What is <i>R<sub>z</sub>(φ)|j,m</i>⟩?</p>",
+   "prompt": "<p>In the chapter's convention for a change of axes, what is <span class=\"fl-inline\">R_z(\\phi)|j,m\\rangle</span>?</p>",
    "choices": [
-    "<i>e<sup>ijφ</sup>|j,m+1</i>⟩.",
+    "<span class=\"fl-inline\">e^{ij\\phi}|j,m+1\\rangle</span>.",
     "A mixture of all <i>j</i> values.",
-    "The unchanged state for every <i>m</i>.",
-    "<i>e<sup>imφ</sup>|j,m</i>⟩."
-   ]
+    "The same ket with unit phase for every <span class=\"fl-inline\">m</span>.",
+    "<span class=\"fl-inline\">e^{im\\phi}|j,m\\rangle</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 6,
    "prompt": "<p>Which special Wigner coefficient equals a Legendre polynomial?</p>",
    "choices": [
-    "<span class=\"fl-inline\">d^{j}_{00}</span><i>(θ)=P<sub>j</sub>(cosθ)</i>.",
-    "<span class=\"fl-inline\">d^{j}_{jj}</span><i>=P<sub>0</sub></i> for every <i>j</i>.",
+    "<span class=\"fl-inline\">d^j_{00}(\\theta)=P_j(\\cos\\theta)</span> for integer <span class=\"fl-inline\">j</span>.",
+    "<span class=\"fl-inline\">d^j_{jj}(\\theta)=P_0(\\cos\\theta)</span> for every <span class=\"fl-inline\">j</span>.",
     "Every coefficient equals the same polynomial.",
-    "Only half-integer <i>m=0</i> coefficients."
-   ]
+    "Only the <span class=\"fl-inline\">m=0</span> coefficients for half-odd-integer <span class=\"fl-inline\">j</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -151,7 +153,8 @@ Feynman.add('3-18', 'practice', {
     "All integers from minus infinity to infinity.",
     "Only <i>t=0</i> for every rotation.",
     "Terms with negative factorials interpreted as negative probabilities."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-14",
@@ -170,11 +173,12 @@ Feynman.add('3-18', 'practice', {
    "page": 7,
    "prompt": "<p>For the aligned <i>j=2,m=0</i> gamma transition to a spin-zero daughter, what is the ideal angular shape?</p>",
    "choices": [
-    "<i>[(3cos<sup>2</sup>θ-1)/2]<sup>2</sup></i>.",
-    "<i>I<sub>γ</sub>(θ) ∝ sin<sup>2</sup>θcos<sup>2</sup>θ</i>.",
-    "<i>1+cos<sup>2</sup>θ</i>.",
-    "<i>cos<sup>2</sup>θ</i> only."
-   ]
+    "<span class=\"fl-inline\">[(3\\cos^2\\theta-1)/2]^2</span>.",
+    "<span class=\"fl-inline\">I_\\gamma\\propto\\sin^2\\theta\\cos^2\\theta</span>.",
+    "<span class=\"fl-inline\">1+\\cos^2\\theta</span>.",
+    "<span class=\"fl-inline\">\\cos^2\\theta</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -185,7 +189,8 @@ Feynman.add('3-18', 'practice', {
     "<i>j<sub>a</sub>+j<sub>b</sub>,j<sub>a</sub>+j<sub>b</sub>-1,...,|j<sub>a</sub>-j<sub>b</sub>|</i>.",
     "Every nonnegative number below <i>j<sub>a</sub>+j<sub>b</sub></i>.",
     "<i>|j<sub>a</sub>-j<sub>b</sub>|</i> only."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
@@ -196,7 +201,8 @@ Feynman.add('3-18', 'practice', {
     "The magnitudes <i>j<sub>a</sub><sup>2</sup>+j<sub>b</sub><sup>2</sup></i>.",
     "<i>M=m<sub>a</sub>+m<sub>b</sub></i>.",
     "The probabilities of the two projections."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
@@ -207,7 +213,8 @@ Feynman.add('3-18', 'practice', {
     "<i>(2j<sub>a</sub>+1)(2j<sub>b</sub>+1)</i>.",
     "One for every product basis state.",
     "<i>2j<sub>b</sub>+1</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
@@ -218,7 +225,8 @@ Feynman.add('3-18', 'practice', {
     "Two unrelated <i>J=1/2</i> sectors.",
     "Only one <i>J=1</i> state.",
     "A five-state <i>J=2</i> multiplet."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
@@ -229,7 +237,8 @@ Feynman.add('3-18', 'practice', {
     "The unique stretched product <i>|j<sub>a</sub>,j<sub>a</sub></i>⟩<i>|j<sub>b</sub>,j<sub>b</sub></i>⟩.",
     "The lowest state of each separate multiplet added incoherently.",
     "A parity eigenstate with no magnetic labels."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",

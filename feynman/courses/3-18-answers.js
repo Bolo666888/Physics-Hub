@@ -102,31 +102,31 @@ Feynman.add('3-18', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 6,
-  "why": "<p>A <i>z</i> rotation is diagonal in the <i>J<sub>z</sub></i> basis and attaches the generator eigenphase. Deeper check: Check group composition.</p>",
+  "why": "<p>The chapter rotates axes with <span class=\"fl-inline\">R_z(\\phi)=\\exp(+iJ_z\\phi/\\hbar)</span>. Acting on a <span class=\"fl-inline\">J_z</span> eigenket replaces the generator by <span class=\"fl-inline\">m\\hbar</span>. Two successive rotations multiply their phases.</p><span class=\"fl-display\">e^{im\\phi_2}e^{im\\phi_1}=e^{im(\\phi_1+\\phi_2)}.</span><p>A superposition can therefore develop a relative phase even though the projection probabilities stay fixed.</p>",
   "other": {
-   "A": "<p>The numerical or algebraic form \"<i>e<sup>ijφ</sup>|j,m+1</i>⟩\" fails normalization or a special-angle check. Evaluating arbitrary-spin rotation representation produces \"<i>e<sup>imφ</sup>|j,m</i>⟩.\"</p>",
-   "B": "<p>The absolute claim \"A mixture of all <i>j</i> values\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from arbitrary-spin rotation representation is \"<i>e<sup>imφ</sup>|j,m</i>⟩.\"</p>",
-   "C": "<p>The absolute claim \"The unchanged state for every <i>m</i>\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from arbitrary-spin rotation representation is \"<i>e<sup>imφ</sup>|j,m</i>⟩.\"</p>"
+   "A": "<p>Raising <span class=\"fl-inline\">m</span> requires a ladder operator. A rotation about <span class=\"fl-inline\">z</span> commutes with <span class=\"fl-inline\">J_z</span>.</p>",
+   "B": "<p>Rotations commute with <span class=\"fl-inline\">\\mathbf J^2</span>, so each <span class=\"fl-inline\">j</span> sector is preserved.</p>",
+   "C": "<p>A single eigenket acquires an overall phase, which need not equal one. For example <span class=\"fl-inline\">m=1</span> and <span class=\"fl-inline\">\\phi=\\pi</span> give a factor of <span class=\"fl-inline\">-1</span>.</p>"
   }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 7,
-  "why": "<p>For integer <i>j</i>, the zero-to-zero rotation amplitude reduces to the standard Legendre polynomial. Deeper check: Evaluate <i>j=1,2</i>.</p>",
+  "why": "<p>For integer <span class=\"fl-inline\">j</span>, rotating an axially symmetric <span class=\"fl-inline\">m=0</span> state and projecting back gives <span class=\"fl-inline\">d^j_{00}(\\theta)=P_j(\\cos\\theta)</span>. With <span class=\"fl-inline\">x=\\cos\\theta</span>, the first two nonconstant examples are</p><span class=\"fl-display\">d^1_{00}=x,\\qquad d^2_{00}=(3x^2-1)/2.</span><p>At a right angle the latter amplitude is <span class=\"fl-inline\">-1/2</span>, so the return probability is <span class=\"fl-inline\">1/4</span>.</p>",
   "other": {
-   "B": "<p>The absolute claim \"<span class=\"fl-inline\">d^{j}_{jj}</span><i>=P<sub>0</sub></i> for every <i>j</i>\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from Wigner-Legendre special case is \"<span class=\"fl-inline\">d^{j}_{00}</span><i>(θ)=P<sub>j</sub>(cosθ)</i>.\"</p>",
-   "C": "<p>The expression \"Every coefficient equals the same polynomial\" uses the wrong rotation component, finite-sum bound, or photon-helicity factor. Applying Wigner-Legendre special case gives \"<span class=\"fl-inline\">d^{j}_{00}</span><i>(θ)=P<sub>j</sub>(cosθ)</i>.\"</p>",
-   "D": "<p>The absolute claim \"Only half-integer <i>m=0</i> coefficients\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from Wigner-Legendre special case is \"<span class=\"fl-inline\">d^{j}_{00}</span><i>(θ)=P<sub>j</sub>(cosθ)</i>.\"</p>"
+   "B": "<p>The stretched-state overlap is <span class=\"fl-inline\">\\cos^{2j}(\\theta/2)</span> and varies with angle for <span class=\"fl-inline\">j&gt;0</span>.</p>",
+   "C": "<p>At zero angle the diagonal entries are one and the off-diagonal entries vanish. They cannot all be the same function.</p>",
+   "D": "<p>The magnetic labels for <span class=\"fl-inline\">j=1/2,3/2,\\ldots</span> skip zero.</p>"
   }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Factorial bounds encode the finite magnetic-state combinatorics and terminate the sum. Deeper check: Implement stable bounds.</p>",
+  "why": "<p>In this convention the factorials have arguments <span class=\"fl-inline\">j+m-t</span>, <span class=\"fl-inline\">t</span>, <span class=\"fl-inline\">m'-m+t</span> and <span class=\"fl-inline\">j-m'-t</span>. Enforce all four inequalities before computing any terms.</p><span class=\"fl-display\">\\max(0,m-m')\\le t\\le\\min(j+m,j-m').</span><p>The bounds are integers even for half-integer spin. For <span class=\"fl-inline\">j=2,m=1,m'=0</span> the loop visits only <span class=\"fl-inline\">t=1,2</span>.</p>",
   "other": {
-   "B": "<p>The absolute claim \"All integers from minus infinity to infinity\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from factorial bounds in Wigner coefficients is \"Only integer terms for which every factorial argument is nonnegative.\"</p>",
-   "C": "<p>The absolute claim \"Only <i>t=0</i> for every rotation\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from factorial bounds in Wigner coefficients is \"Only integer terms for which every factorial argument is nonnegative.\"</p>",
-   "D": "<p>The expression \"Terms with negative factorials interpreted as negative probabilities\" uses the wrong rotation component, finite-sum bound, or photon-helicity factor. Applying factorial bounds in Wigner coefficients gives \"Only integer terms for which every factorial argument is nonnegative.\"</p>"
+   "B": "<p>Counting spinor substitutions permits only a finite number of flips. Outside the bounds the factorials are undefined.</p>",
+   "C": "<p>A downward change of projection requires at least <span class=\"fl-inline\">m-m'</span> flips. Even an unchanged projection can receive several terms.</p>",
+   "D": "<p>Signs of valid terms track amplitudes. Negative factorial arguments identify impossible counts and never define probabilities.</p>"
   }
  },
  "MCQ-14": {
@@ -142,61 +142,61 @@ Feynman.add('3-18', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The helicity sum is proportional to <i>(1-x<sup>2</sup>)[P'<sub>2</sub>(x)]<sup>2</sup></i>, and <i>P'<sub>2</sub>(x)=3x</i>. Deeper check: Locate its four equal-angle lobes.</p>",
+  "why": "<p>The photon helicity sum contributes <span class=\"fl-inline\">(1-x^2)[P'_2(x)]^2</span> up to normalization. Differentiating <span class=\"fl-inline\">P_2=(3x^2-1)/2</span> gives <span class=\"fl-inline\">3x</span>. Hence</p><span class=\"fl-display\">I_\\gamma\\propto x^2(1-x^2)=\\tfrac14\\sin^2(2\\theta).</span><p>The maxima occur at <span class=\"fl-inline\">45^\\circ</span> and <span class=\"fl-inline\">135^\\circ</span> in polar angle. A full plane through the axis cuts those two cones in four lobes separated by <span class=\"fl-inline\">90^\\circ</span>.</p>",
   "other": {
-   "A": "<p>The alternative \"<i>[(3cos<sup>2</sup>θ-1)/2]<sup>2</sup></i>\" combines coherent routes or detected polarization records incorrectly. In spin-two transverse gamma pattern, the complete-event amplitude instead gives \"<i>I<sub>γ</sub>(θ) ∝ sin<sup>2</sup>θcos<sup>2</sup>θ</i>.\"</p>",
-   "C": "<p>The alternative \"<i>1+cos<sup>2</sup>θ</i>\" combines coherent routes or detected polarization records incorrectly. In spin-two transverse gamma pattern, the complete-event amplitude instead gives \"<i>I<sub>γ</sub>(θ) ∝ sin<sup>2</sup>θcos<sup>2</sup>θ</i>.\"</p>",
-   "D": "<p>The alternative \"<i>cos<sup>2</sup>θ</i> only\" combines coherent routes or detected polarization records incorrectly. In spin-two transverse gamma pattern, the complete-event amplitude instead gives \"<i>I<sub>γ</sub>(θ) ∝ sin<sup>2</sup>θcos<sup>2</sup>θ</i>.\"</p>"
+   "A": "<p>This uses the return amplitude for <span class=\"fl-inline\">m'=0</span>. The emitted transverse photon can carry only helicity <span class=\"fl-inline\">+1</span> or <span class=\"fl-inline\">-1</span>.</p>",
+   "C": "<p>This is the familiar dipole pattern from an oriented <span class=\"fl-inline\">j=1,m=1</span> state. It lacks the observed equatorial node.</p>",
+   "D": "<p>This factor alone retains polar maxima. Along the axis neither allowed helicity can match the prepared zero projection.</p>"
   }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Angular-momentum representations decompose into every unit-spaced value within the triangle range. Deeper check: Check dimensions.</p>",
+  "why": "<p>Start at the largest product projection <span class=\"fl-inline\">j_a+j_b</span>. Removing that multiplet leaves a highest weight one unit lower. Continue down to <span class=\"fl-inline\">|j_a-j_b|</span>. For <span class=\"fl-inline\">j_a=2,j_b=1</span>, this gives <span class=\"fl-inline\">3,2,1</span>.</p><span class=\"fl-display\">7+5+3=15=(2j_a+1)(2j_b+1).</span><p>The dimensions account for every independent product state exactly once.</p>",
   "other": {
-   "A": "<p>The absolute claim \"Only <i>j<sub>a</sub>+j<sub>b</sub></i>\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from angular-momentum triangle rule is \"<i>j<sub>a</sub>+j<sub>b</sub>,j<sub>a</sub>+j<sub>b</sub>-1,...,|j<sub>a</sub>-j<sub>b</sub>|</i>.\"</p>",
-   "C": "<p>The absolute claim \"Every nonnegative number below <i>j<sub>a</sub>+j<sub>b</sub></i>\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from angular-momentum triangle rule is \"<i>j<sub>a</sub>+j<sub>b</sub>,j<sub>a</sub>+j<sub>b</sub>-1,...,|j<sub>a</sub>-j<sub>b</sub>|</i>.\"</p>",
-   "D": "<p>The numerical or algebraic form \"<i>|j<sub>a</sub>-j<sub>b</sub>|</i> only\" fails normalization or a special-angle check. Evaluating angular-momentum triangle rule produces \"<i>j<sub>a</sub>+j<sub>b</sub>,j<sub>a</sub>+j<sub>b</sub>-1,...,|j<sub>a</sub>-j<sub>b</sub>|</i>.\"</p>"
+   "A": "<p>The stretched multiplet alone has too few states when both constituent spins are nonzero.</p>",
+   "C": "<p>The projections and hence the allowed totals come in unit steps with a lower bound fixed by the difference.</p>",
+   "D": "<p>The minimum omits the product with both spins maximally aligned whenever both spins are nonzero.</p>"
   }
  },
  "MCQ-17": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Projection along one common axis is the eigenvalue of <i>J<sub>az</sub>+J<sub>bz</sub></i>. Deeper check: List which <i>J</i> multiplets can contain that <i>M</i>.</p>",
+  "why": "<p>In a product eigenket the two <span class=\"fl-inline\">z</span> operators act on separate factors. Their sum has eigenvalue <span class=\"fl-inline\">\\hbar(m_a+m_b)</span>, so <span class=\"fl-inline\">M=m_a+m_b</span>.</p><p>Possible <span class=\"fl-inline\">J</span> sectors must lie in the triangle range and have <span class=\"fl-inline\">J\\ge |M|</span>. For <span class=\"fl-inline\">j_a=1,j_b=1/2</span> and <span class=\"fl-inline\">M=1/2</span> either <span class=\"fl-inline\">J=1/2</span> or <span class=\"fl-inline\">3/2</span> can contain this projection.</p>",
   "other": {
-   "A": "<p>The absolute claim \"<i>J=j<sub>a</sub>+j<sub>b</sub></i> for every product state\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from projection addition is \"<i>M=m<sub>a</sub>+m<sub>b</sub></i>.\"</p>",
-   "B": "<p>The numerical or algebraic form \"The magnitudes <i>j<sub>a</sub><sup>2</sup>+j<sub>b</sub><sup>2</sup></i>\" fails normalization or a special-angle check. Evaluating projection addition produces \"<i>M=m<sub>a</sub>+m<sub>b</sub></i>.\"</p>",
-   "D": "<p>The claim \"The probabilities of the two projections\" changes a preparation, symmetry, or distinguishable final-state record that projection addition holds fixed. The explicit construction yields \"<i>M=m<sub>a</sub>+m<sub>b</sub></i>.\"</p>"
+   "A": "<p>A nonstretched product can be a superposition of several total-spin eigenstates.</p>",
+   "B": "<p>The square of total angular momentum also contains <span class=\"fl-inline\">2\\mathbf J_a\\cdot\\mathbf J_b</span>, which couples product states.</p>",
+   "D": "<p>Both factor projections can be certain simultaneously. Adding their unit probabilities would give two.</p>"
   }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The allowed <i>J</i> values step from sum to difference inclusively, giving <i>2min(j<sub>a</sub>,j<sub>b</sub>)+1</i>. Deeper check: Verify the dimension sum.</p>",
+  "why": "<p>With <span class=\"fl-inline\">j_a\\ge j_b</span>, subtract the endpoints of the allowed series and include both ends. The count is <span class=\"fl-inline\">(j_a+j_b)-(j_a-j_b)+1=2j_b+1</span>.</p><p>The equally spaced dimensions <span class=\"fl-inline\">2J+1</span> average to <span class=\"fl-inline\">2j_a+1</span>. Multiplying their mean by the number of multiplets gives the required <span class=\"fl-inline\">(2j_a+1)(2j_b+1)</span> basis states.</p>",
   "other": {
-   "A": "<p>The numerical or algebraic form \"<i>j<sub>a</sub>+j<sub>b</sub></i>\" fails normalization or a special-angle check. Evaluating multiplet count produces \"<i>2j<sub>b</sub>+1</i>.\"</p>",
-   "B": "<p>The numerical or algebraic form \"<i>(2j<sub>a</sub>+1)(2j<sub>b</sub>+1)</i>\" fails normalization or a special-angle check. Evaluating multiplet count produces \"<i>2j<sub>b</sub>+1</i>.\"</p>",
-   "C": "<p>The absolute claim \"One for every product basis state\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from multiplet count is \"<i>2j<sub>b</sub>+1</i>.\"</p>"
+   "A": "<p>The largest angular momentum can be half-integral, while a number of multiplets must be an integer.</p>",
+   "B": "<p>This counts all magnetic substates together. A single <span class=\"fl-inline\">J</span> multiplet already contains <span class=\"fl-inline\">2J+1</span> of them.</p>",
+   "C": "<p>Product basis vectors can mix within one multiplet and contribute to several different multiplets.</p>"
   }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The four-dimensional product space decomposes into dimensions three plus one. Deeper check: Write the <i>M=0</i> combinations.</p>",
+  "why": "<p>The parallel products have <span class=\"fl-inline\">M=\\pm1</span> and must lie in <span class=\"fl-inline\">J=1</span>. Lowering the upper stretched state and normalizing fixes the symmetric middle state. Its orthogonal partner supplies the singlet.</p><span class=\"fl-display\">|1,0\\rangle=(|{+}{-}\\rangle+|{-}{+}\\rangle)/\\sqrt2</span><span class=\"fl-display\">|0,0\\rangle=(|{+}{-}\\rangle-|{-}{+}\\rangle)/\\sqrt2</span><p>Exchange preserves the first combination and reverses the sign of the second.</p>",
   "other": {
-   "B": "<p>The numerical or algebraic form \"Two unrelated <i>J=1/2</i> sectors\" fails normalization or a special-angle check. Evaluating one-half plus one-half Clebsch-Gordan states produces \"A symmetric triplet <i>J=1</i> and an antisymmetric singlet <i>J=0</i>.\"</p>",
-   "C": "<p>The absolute claim \"Only one <i>J=1</i> state\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from one-half plus one-half Clebsch-Gordan states is \"A symmetric triplet <i>J=1</i> and an antisymmetric singlet <i>J=0</i>.\"</p>",
-   "D": "<p>The statement \"A five-state <i>J=2</i> multiplet\" violates angular-momentum addition or magnetic-substate counting. The construction in one-half plus one-half Clebsch-Gordan states yields \"A symmetric triplet <i>J=1</i> and an antisymmetric singlet <i>J=0</i>.\"</p>"
+   "B": "<p>Adding two half-integer projections gives integer <span class=\"fl-inline\">M</span>. A spin-half multiplet would require half-integer <span class=\"fl-inline\">M</span>.</p>",
+   "C": "<p>A <span class=\"fl-inline\">J=1</span> multiplet has three states, leaving one more independent vector in the four-dimensional product space.</p>",
+   "D": "<p>The maximum available <span class=\"fl-inline\">M</span> is one, so no stretched <span class=\"fl-inline\">M=2</span> state exists.</p>"
   }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Maximum <i>M=j<sub>a</sub>+j<sub>b</sub></i> can belong only to <i>J=j<sub>a</sub>+j<sub>b</sub></i>, fixing the first coupled state. Deeper check: Construct the <i>J=3/2,M=1/2</i> state.</p>",
+  "why": "<p>Only the product of both highest weights can attain <span class=\"fl-inline\">M=j_a+j_b</span>. It is annihilated by <span class=\"fl-inline\">J_+</span> and starts the maximum-<span class=\"fl-inline\">J</span> ladder.</p><p>For <span class=\"fl-inline\">j_a=1</span> and <span class=\"fl-inline\">j_b=1/2</span>, apply <span class=\"fl-inline\">J_{a-}+J_{b-}</span>. In product notation <span class=\"fl-inline\">|m_a,m_b\\rangle</span>, the two coefficients before normalization are <span class=\"fl-inline\">\\sqrt2\\hbar</span> and <span class=\"fl-inline\">\\hbar</span>.</p><span class=\"fl-display\">|\\tfrac32,\\tfrac12\\rangle_{\\rm coupled}</span><span class=\"fl-display\">=\\sqrt{\\tfrac23}|0,+\\tfrac12\\rangle+\\sqrt{\\tfrac13}|1,-\\tfrac12\\rangle.</span>",
   "other": {
-   "A": "<p>The numerical or algebraic form \"An arbitrary <i>M=0</i> product\" fails normalization or a special-angle check. Evaluating Clebsch-Gordan ladder method produces \"The unique stretched product <i>|j<sub>a</sub>,j<sub>a</sub></i>⟩<i>|j<sub>b</sub>,j<sub>b</sub></i>⟩.\"</p>",
-   "C": "<p>The statement \"The lowest state of each separate multiplet added incoherently\" violates angular-momentum addition or magnetic-substate counting. The construction in Clebsch-Gordan ladder method yields \"The unique stretched product <i>|j<sub>a</sub>,j<sub>a</sub></i>⟩<i>|j<sub>b</sub>,j<sub>b</sub></i>⟩.\"</p>",
-   "D": "<p>The claim \"A parity eigenstate with no magnetic labels\" assigns parity to an incomplete directional state or uses the wrong multipole rule. Under Clebsch-Gordan ladder method, \"The unique stretched product <i>|j<sub>a</sub>,j<sub>a</sub></i>⟩<i>|j<sub>b</sub>,j<sub>b</sub></i>⟩\" follows.</p>"
+   "A": "<p>A zero projection may belong to several integer-spin multiplets and is absent altogether for half-integer totals.</p>",
+   "C": "<p>A single product of the lowest weights could start an upward ladder. An incoherent sum of separate states cannot supply that product.</p>",
+   "D": "<p>Parity leaves the magnetic projection unspecified, so it does not select the highest-weight state.</p>"
   }
  },
  "MCQ-21": {
