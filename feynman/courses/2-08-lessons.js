@@ -12,8 +12,8 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Pair energy and assembly work"
    },
    {
-    "body": "<p><b>Problem.</b> Charges <i>+q,+q,-q</i> lie at separations <i>a,a,2a</i>, with the like pair at <i>2a</i>. Find total energy.</p><p><b>Solution.</b> Add the three unordered pairs: two unlike pairs give <i>-kq<sup>2</sup>/a</i> each and the like pair gives <i>+kq<sup>2</sup>/(2a)</i>. Thus <i>U=-(3/2)kq<sup>2</sup>/a</i>.</p><p><b>Interpretation and check.</b> The negative total indicates binding relative to infinite separation in this prescribed geometry. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
-    "heading": "Worked Example 1 - Three-charge pair ledger",
+    "body": "<p><b>Problem.</b> Place <span class=\"fl-inline\">+q</span> at each end of a line segment of length <span class=\"fl-inline\">2a</span> and <span class=\"fl-inline\">-q</span> at its midpoint. Find the interaction energy relative to infinite separation. Use <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>.</p><p><b>Solution.</b> Bring in the first positive charge at no cost. The second requires work <span class=\"fl-inline\">kq^2/(2a)</span> against repulsion. At the midpoint the two positives produce a potential <span class=\"fl-inline\">2kq/a</span>. Bringing in the negative charge there contributes <span class=\"fl-inline\">-2kq^2/a</span>.</p><span class=\"fl-display\">U=\\frac{kq^2}{2a}-\\frac{2kq^2}{a}=-\\frac{3kq^2}{2a}.</span><p>The same sum counts one positive pair and two negative pairs exactly once each. The negative result means energy is released in assembling the specified geometry. Holding the charges there still requires constraints.</p>",
+    "heading": "Worked Example 1 - Assembling three charges",
     "kind": "example"
    },
    {
@@ -21,7 +21,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Continuous charge and the factor one half"
    },
    {
-    "body": "<p><b>Problem.</b> A uniform sphere keeps the same charge while its radius doubles. Find the energy ratio.</p><p><b>Solution.</b> Because <i>U</i> is proportional to <i>1/a</i>, the energy is halved.</p><p><b>Interpretation and check.</b> Expansion lowers repulsive assembly energy; the missing half can become mechanical work if the sphere is allowed to expand.</p>",
+    "body": "<p><b>Problem.</b> A uniformly charged solid sphere expands from radius <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">2a</span> at constant total charge <span class=\"fl-inline\">Q</span>, remaining uniform. What fraction of its initial electrostatic energy remains?</p><p><b>Solution.</b> Each pair of charge elements ends up twice as far apart, leaving half its original interaction energy. The exact uniform-sphere result has the same scaling.</p><span class=\"fl-display\">U(a)=\\frac{3kQ^2}{5a},\\qquad \\frac{U(2a)}{U(a)}=\\frac12.</span><p>The remaining half of the initial energy can be transferred to mechanical motion or extracted as work in a slow expansion. Holding the <b>charge density</b> fixed would instead increase the total charge eightfold and change the comparison.</p>",
     "heading": "Worked Example 2 - Uniform sphere scaling",
     "kind": "example"
    },
@@ -30,7 +30,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Building a uniform charged sphere"
    },
    {
-    "body": "<p><b>Problem.</b> Compare a charged shell and a uniform charged sphere with equal <i>Q</i> and radius <i>a</i>.</p><p><b>Solution.</b> The shell coefficient is <i>1/2</i>; the uniform volume coefficient is <i>3/5</i>. Their ratio is <i>(3/5)/(1/2)=6/5</i>.</p><p><b>Interpretation and check.</b> Volume charge places some pairs closer on average, raising the energy.</p>",
+    "body": "<p><b>Problem.</b> Compare a uniformly charged thin spherical shell and a uniformly charged solid sphere with the same total charge <span class=\"fl-inline\">Q</span> and radius <span class=\"fl-inline\">a</span>.</p><p><b>Solution.</b> By Gauss’s law their exterior fields coincide. The shell has zero interior field, so its energy <span class=\"fl-inline\">kQ^2/(2a)</span> is entirely exterior. The solid sphere also stores energy in its interior field <span class=\"fl-inline\">E=kQr/a^3</span>.</p><span class=\"fl-display\">U_{\\rm in}=\\int_0^a\\frac{\\epsilon_0 E^2}{2}\\,4\\pi r^2\\,dr=\\frac{kQ^2}{10a}.</span><p>Adding this contribution raises the coefficient from <span class=\"fl-inline\">1/2</span> to <span class=\"fl-inline\">3/5</span>. The solid sphere therefore has <span class=\"fl-inline\">(3/5)/(1/2)=6/5</span> times the shell energy. Spreading some of the charge through the volume increases the average inverse separation of charge pairs.</p>",
     "heading": "Worked Example 3 - Shell versus uniform volume",
     "kind": "example"
    },
@@ -55,7 +55,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Charging a capacitor"
    },
    {
-    "body": "<p><b>Problem.</b> A <i>4.0 μ F</i> capacitor is charged to <i>12 V</i>. Find stored energy.</p><p><b>Solution.</b> Use <i>U=CV<sup>2</sup>/2=(4.0×10<sup>−6</sup>)(144)/2=2.88×10<sup>−4</sup> J</i>.</p><p><b>Interpretation and check.</b> The energy is the area under the voltage-charge charging curve.</p>",
+    "body": "<p><b>Problem.</b> A <span class=\"fl-inline\">4.0\\,\\mu\\mathrm F</span> capacitor is charged from zero to <span class=\"fl-inline\">12\\,\\mathrm V</span>. Find the energy stored.</p><p><b>Solution.</b> As charge accumulates the voltage rises linearly, <span class=\"fl-inline\">V(q)=q/C</span>. A small added charge costs <span class=\"fl-inline\">V(q)\\,dq</span> in work. The area under the voltage–charge graph is a triangle with final charge <span class=\"fl-inline\">Q=CV=48\\,\\mu\\mathrm C</span> and height <span class=\"fl-inline\">12\\,\\mathrm V</span>.</p><span class=\"fl-display\">U=\\tfrac12 QV=\\tfrac12 CV^2=2.88\\times10^{-4}\\,\\mathrm J.</span><p>Using the final voltage for every increment would count twice the stored energy. The mean voltage during this accumulation, weighted by added charge, is <span class=\"fl-inline\">6\\,\\mathrm V</span>.</p>",
     "heading": "Worked Example 4 - Capacitor energy",
     "kind": "example"
    },
@@ -64,7 +64,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Virtual work at fixed charge"
    },
    {
-    "body": "<p><b>Problem.</b> Parallel plates have area <i>A</i>, spacing <i>d</i>, and isolated charge magnitude <i>Q</i>. Find attraction magnitude neglecting edges.</p><p><b>Solution.</b> With <i>C=ε<sub>0</sub>A/d</i>, <i>U=Q<sup>2</sup>d/(2ε<sub>0</sub>A)</i>. Differentiation gives <i>|F|=Q<sup>2</sup>/(2ε<sub>0</sub>A)=σ<sup>2</sup>A/(2ε<sub>0</sub>)</i>.</p><p><b>Interpretation and check.</b> Force is independent of spacing in the ideal fixed-charge infinite-plate approximation.</p>",
+    "body": "<p><b>Problem.</b> Isolated parallel plates of area <span class=\"fl-inline\">A</span> carry charges <span class=\"fl-inline\">\\pm Q</span> and are separated by a vacuum gap <span class=\"fl-inline\">d</span>. Find their attractive force, neglecting edge fields.</p><p><b>Solution.</b> Take increasing separation as positive. For fixed charge and <span class=\"fl-inline\">C=\\epsilon_0 A/d</span>, the stored energy is <span class=\"fl-inline\">Q^2/(2C)=Q^2d/(2\\epsilon_0 A)</span>. The force is the negative derivative at fixed <span class=\"fl-inline\">Q</span>.</p><span class=\"fl-display\">F_d=-\\left(\\frac{\\partial U}{\\partial d}\\right)_Q=-\\frac{Q^2}{2\\epsilon_0 A}.</span><p>The minus sign means attraction. The magnitude is <span class=\"fl-inline\">\\sigma^2A/(2\\epsilon_0)</span> for <span class=\"fl-inline\">\\sigma=Q/A</span>. In this approximation the field stays constant as the plates move, and the field volume increases linearly with the gap. That explains the constant force.</p>",
     "heading": "Worked Example 5 - Fixed-charge plate force",
     "kind": "example"
    },
