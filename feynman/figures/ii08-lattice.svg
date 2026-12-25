@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="457" viewBox="0 0 760 457" role="img" aria-labelledby="title description">
+<title id="title">Competing Coulomb contributions</title>
+<desc id="description">In a square slice through a cubic ionic lattice a central positive ion is surrounded by negative nearest neighbors. Diagonal neighbors in the same plane have positive charge and contribute a repulsive term.</desc>
+<rect x="1" y="1" width="758" height="455" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="48" fill="#eff5ff" font-size="28" font-weight="620">An alternating plane of ions</text>
+<path d="M401 76L401 411" fill="none" stroke="#34455b" stroke-width="2"/>
+<circle cx="69" cy="102" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="69" y="112" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="69" cy="173" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="69" y="183" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="69" cy="244" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="69" y="254" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="69" cy="315" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="69" y="325" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="69" cy="386" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="69" y="396" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="140" cy="102" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="140" y="112" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="140" cy="173" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="140" y="183" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="140" cy="244" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="140" y="254" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="140" cy="315" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="140" y="325" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="140" cy="386" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="140" y="396" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="211" cy="102" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="211" y="112" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="211" cy="173" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="211" y="183" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="211" cy="244" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="211" y="254" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="211" cy="315" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="211" y="325" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="211" cy="386" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="211" y="396" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="282" cy="102" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="282" y="112" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="282" cy="173" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="282" y="183" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="282" cy="244" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="282" y="254" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="282" cy="315" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="282" y="325" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="282" cy="386" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="282" y="396" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="353" cy="102" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="353" y="112" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="353" cy="173" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="353" y="183" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="353" cy="244" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="353" y="254" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="353" cy="315" r="23" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="353" y="325" fill="#101925" font-size="28" font-weight="640">−</text>
+<circle cx="353" cy="386" r="23" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="353" y="396" fill="#101925" font-size="28" font-weight="640">+</text>
+<circle cx="211" cy="244" r="29" fill="none" stroke="#eff5ff" stroke-width="2.5"/>
+<text x="442" y="132" fill="#eff5ff" font-size="25" font-weight="600" text-anchor="start">Central ion is +</text>
+<text x="442" y="197" fill="#8cc6ff" font-size="24" font-weight="500" text-anchor="start">Nearest neighbors</text>
+<text x="442" y="237" fill="#8cc6ff" font-size="28" font-weight="620" text-anchor="start">Attractive</text>
+<text x="442" y="313" fill="#ffb66c" font-size="24" font-weight="500" text-anchor="start">Diagonal neighbors</text>
+<text x="442" y="353" fill="#ffb66c" font-size="28" font-weight="620" text-anchor="start">Repulsive</text>
+</g>
+</svg>
