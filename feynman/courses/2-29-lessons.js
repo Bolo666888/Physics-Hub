@@ -446,22 +446,22 @@ Feynman.add('2-29', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> The lecture defines <i>n=(r/B)dB/dr</i>. State the stable interval.</p><p><b>Plan.</b> Combine radial and vertical conditions.</p><p><b>Solution.</b> Radial stability requires <i>n&gt;-1</i>; vertical stability requires <i>n&lt;0</i>; hence <i>-1&lt;n&lt;0</i>.</p><p><b>Interpretation.</b> The sign is opposite to a common modern convention.</p><p><b>Verification.</b> Write the definition beside the inequality.</p><p><b>Extension.</b> Convert to <i>n<sub>conv</sub>=-(r/B)dB/dr</i>.</p>",
+    "body": "<p><b>Problem.</b> Using <span class=\"fl-inline\">n=(r/B)\\,dB/dr</span> as defined in the lecture, find the stable interval for weak focusing. Convert to the opposite sign convention.</p><p><b>Solution.</b> In the linearized guide-field equations the squared oscillation frequencies in units of the orbital frequency squared are <span class=\"fl-inline\">1+n</span> radially and <span class=\"fl-inline\">-n</span> vertically. Both must be positive.</p><span class=\"fl-display\">1+n&gt;0,\\qquad -n&gt;0\\quad\\Longrightarrow\\quad -1&lt;n&lt;0.</span><p>At either endpoint a restoring coefficient vanishes. With the convention <span class=\"fl-inline\">n_{\\rm conv}=-(r/B)\\,dB/dr</span> the same condition reads <span class=\"fl-inline\">0&lt;n_{\\rm conv}&lt;1</span>.</p><p><b>Check.</b> A field varying as <span class=\"fl-inline\">r^{-1/2}</span> gives <span class=\"fl-inline\">n=-1/2</span>, making both coefficients <span class=\"fl-inline\">1/2</span>.</p>",
     "heading": "Worked Example 7 - Weak-focusing sign convention",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Explain qualitatively why a focusing-defocusing pair need not cancel.</p><p><b>Plan.</b> Compare displacement at the two lenses.</p><p><b>Solution.</b> The first kick changes the displacement at which the second kick acts, so their magnitudes differ and the cell can be stable.</p><p><b>Interpretation.</b> Sequence and drift are essential.</p><p><b>Verification.</b> Zero spacing would change the conclusion.</p><p><b>Extension.</b> Use a transfer-matrix trace to test a chosen spacing.</p>",
+    "body": "<p><b>Problem.</b> Why can equal focusing and defocusing thin lenses form a stable repeating cell? Use a drift of length <span class=\"fl-inline\">L</span> between each lens and the next, with focal-length magnitude <span class=\"fl-inline\">f</span>.</p><p><b>Solution.</b> In the column <span class=\"fl-inline\">(x,x')^{\\mathsf T}</span> a drift <span class=\"fl-inline\">R</span> changes the height at which the next kick occurs. Write the two kicks <span class=\"fl-inline\">F,D</span> as</p><span class=\"fl-display\">R=\\begin{pmatrix}1&amp;L\\\\0&amp;1\\end{pmatrix},\\qquad F,D=\\begin{pmatrix}1&amp;0\\\\\\mp1/f&amp;1\\end{pmatrix}.</span><p>Use the minus sign for <span class=\"fl-inline\">F</span>. The cell matrix is <span class=\"fl-inline\">M=DRFR</span>, with determinant one. Multiplication gives</p><span class=\"fl-display\">\\operatorname{Tr}M=2-(L/f)^2.</span><p>Hence <span class=\"fl-inline\">|\\operatorname{Tr}M|&lt;2</span> for <span class=\"fl-inline\">0&lt;L/f&lt;2</span>. At <span class=\"fl-inline\">L=f</span> the trace is one, so the eigenvalues lie on the unit circle. Swapping <span class=\"fl-inline\">F</span> and <span class=\"fl-inline\">D</span> in the other plane leaves the trace unchanged.</p><p><b>Check.</b> At <span class=\"fl-inline\">L=0</span> the two kicks act at identical height and <span class=\"fl-inline\">DF=I</span>. They then cancel exactly.</p>",
     "heading": "Worked Example 8 - Thin-lens FODO cell",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Uniform perpendicular fields have magnitudes <i>E</i> and <i>B</i>. Find guiding-center drift.</p><p><b>Plan.</b> Set constant-force part to zero.</p><p><b>Solution.</b> <b><i>v</i></b><i><sub>d</sub>=</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>/B<sup>2</sup></i>, with speed <i>E/B</i>.</p><p><b>Interpretation.</b> The drift is charge and mass independent.</p><p><b>Verification.</b> Substitute into <b><i>E</i></b> <i>+</i> <b><i>v</i></b><i><sub>d</sub>×</i> <b><i>B</i></b> <i>=0</i>.</p><p><b>Extension.</b> Describe opposite-charge trajectories.</p>",
+    "body": "<p><b>Problem.</b> Find the nonrelativistic guiding-center drift in uniform perpendicular electric and magnetic fields.</p><p><b>Solution.</b> Choose <span class=\"fl-inline\">\\mathbf v_d</span> perpendicular to <span class=\"fl-inline\">\\mathbf B</span> so that <span class=\"fl-inline\">\\mathbf E+\\mathbf v_d\\times\\mathbf B=0</span>. Cross with <span class=\"fl-inline\">\\mathbf B</span> on the right to obtain</p><span class=\"fl-display\">\\mathbf E\\times\\mathbf B-B^2\\mathbf v_d=0,\\qquad \\mathbf v_d=\\frac{\\mathbf E\\times\\mathbf B}{B^2}.</span><p>Its speed is <span class=\"fl-inline\">E/B</span>. The remainder <span class=\"fl-inline\">\\mathbf u=\\mathbf v-\\mathbf v_d</span> obeys <span class=\"fl-inline\">m\\dot{\\mathbf u}=q\\mathbf u\\times\\mathbf B</span>.</p><p><b>Check.</b> Changing the charge sign reverses the rotation of <span class=\"fl-inline\">\\mathbf u_\\perp</span>. The orbit center drifts in the same direction for both signs, and any parallel velocity is constant.</p>",
     "heading": "Worked Example 9 - Crossed-field drift",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A straight beam crosses perpendicular electric and magnetic fields without deflection.</p><p><b>Plan.</b> Balance electric and magnetic forces vectorially.</p><p><b>Solution.</b> The selected velocity satisfies <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>=0</i>; for orthogonal geometry <i>v=E/B</i>.</p><p><b>Interpretation.</b> Particles with other speeds deflect.</p><p><b>Verification.</b> Charge magnitude cancels.</p><p><b>Extension.</b> Reverse both fields and predict the selected beam.</p>",
+    "body": "<p><b>Problem.</b> A charged beam travels perpendicular to both fields of a velocity selector. Find the undeflected velocity and predict the effect of reversing both fields.</p><p><b>Solution.</b> Set <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)=0</span>. In the selected direction the forces oppose and their magnitudes balance.</p><span class=\"fl-display\">|q|E=|q|vB,\\qquad v=E/B.</span><p>The required direction is <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span>. Neither the charge magnitude nor its sign changes the selected velocity.</p><p><b>Check.</b> Reversing both fields preserves their cross product and ratio of magnitudes. The same beam goes straight through, while off-speed particles have their force reversed.</p>",
     "heading": "Worked Example 10 - Velocity selector",
     "kind": "example"
    },
@@ -493,13 +493,13 @@ Feynman.add('2-29', 'lessons', [
     "body": "<p><b>Question.</b> Why does equal focusing and defocusing not necessarily cancel?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The intervening drift changes the displacement at which the second force acts.</p>"
+    "answer": "<p><b>Answer.</b> A focusing kick changes the slope by <span class=\"fl-inline\">-x/f</span>. After a drift <span class=\"fl-inline\">L</span> the second lens sees a new height <span class=\"fl-inline\">x+L(x'-x/f)</span>, so its kick generally differs in magnitude from the first.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Do positive and negative particles share the same <b><i>E</i></b> <i>×</i> <b><i>B</i></b> drift?</p>",
+    "body": "<p><b>Question.</b> Do positive and negative particles share the same <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> drift?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Their gyro senses differ, but the guiding-center drift is independent of charge sign.</p>"
+    "answer": "<p><b>Answer.</b> Yes. The charge cancels in <span class=\"fl-inline\">\\mathbf E+\\mathbf v_d\\times\\mathbf B=0</span>. Its sign still controls the sense in which each particle circles its drifting center.</p>"
    }
   ]
  },
