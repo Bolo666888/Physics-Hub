@@ -604,25 +604,29 @@ Feynman.add('2-19', 'practice', {
    "id": "FRQ-01",
    "page": 17,
    "title": "Functionals and admissible paths",
-   "prompt": "<p><b>(a) (3 points)</b> Distinguish an ordinary function from an action functional and state the units of action.</p><p><b>(b) (3 points)</b> Construct a fixed-endpoint family <i>q<sub>ε</sub>=q+εη</i> and state the restrictions on <i>η</i>.</p><p><b>(c) (3 points)</b> Define the first variation <i>δ S[q;η]</i> using the family parameter.</p><p><b>(d) (3 points)</b> Explain why checking only one test function cannot establish stationarity.</p>"
+   "prompt": "<p>Consider the action <span class=\"fl-inline\">S[q]=\\int_{t_1}^{t_2}L(q,\\dot q,t)\\,dt</span> with fixed times and endpoint positions.</p><p><b>(a) (3 points)</b> Distinguish a function of numerical arguments from this functional and give the units of action.</p><p><b>(b) (3 points)</b> Construct a family <span class=\"fl-inline\">q_\\epsilon</span> through the proposed path. State the restrictions on the variation <span class=\"fl-inline\">\\eta</span>.</p><p><b>(c) (3 points)</b> Define the first variation using the family parameter.</p><p><b>(d) (3 points)</b> Explain why a single test function cannot establish stationarity. Give an example of a residual that one test could miss.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 17,
    "title": "General Euler-Lagrange derivation",
-   "prompt": "<p><b>(a) (3 points)</b> Vary <i>S=∫ L(q,(d(q)/dt),t)dt</i> to first order before integration by parts.</p><p><b>(b) (3 points)</b> Integrate the <i>(d(η)/dt)</i> term by parts and display the boundary contribution.</p><p><b>(c) (3 points)</b> Use fixed endpoints and the fundamental lemma to obtain the local equation.</p><p><b>(d) (3 points)</b> State how the result generalizes to several independent coordinates.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">S[q]=\\int_{t_1}^{t_2}L(q,\\dot q,t)\\,dt</span> and <span class=\"fl-inline\">q_\\epsilon=q+\\epsilon\\eta</span>.</p><p><b>(a) (3 points)</b> Vary the action to first order before integration by parts.</p><p><b>(b) (3 points)</b> Integrate the term involving <span class=\"fl-inline\">\\dot\\eta</span> by parts and display the boundary contribution.</p><p><b>(c) (3 points)</b> Use fixed endpoints and the fundamental lemma to obtain the local equation.</p><p><b>(d) (3 points)</b> State how the result generalizes to several independent coordinates.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "Free-particle path and velocity variance",
-   "prompt": "<p><b>(a) (3 points)</b> Write the free-particle action and derive its Euler-Lagrange equation.</p><p><b>(b) (3 points)</b> Solve the fixed-endpoint boundary-value problem between positions <i>x<sub>1</sub>,x<sub>2</sub></i> over duration <i>T</i>.</p><p><b>(c) (3 points)</b> Write <i>v=v̄+u(t)</i> and prove the uniform path globally minimizes the action.</p><p><b>(d) (3 points)</b> Explain why constant speed is not the same as the required constant signed velocity.</p>"
+   "prompt": "<p>A particle of mass <span class=\"fl-inline\">m&gt;0</span> moves freely in one dimension from <span class=\"fl-inline\">x(t_1)=x_1</span> to <span class=\"fl-inline\">x(t_2)=x_2</span> over <span class=\"fl-inline\">T=t_2-t_1&gt;0</span>.</p><p><b>(a) (3 points)</b> Write its action and derive the Euler–Lagrange equation.</p><p><b>(b) (3 points)</b> Solve the fixed-endpoint problem.</p><p><b>(c) (3 points)</b> Let <span class=\"fl-inline\">v=\\bar v+u(t)</span>. Show that the stationary path globally minimizes the action among paths of finite kinetic action.</p><p><b>(d) (3 points)</b> Explain the difference between constant speed and the required constant signed velocity.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 18,
    "title": "Uniform gravity with fixed endpoints",
-   "prompt": "<p><b>(a) (3 points)</b> For upward coordinate <i>y</i>, write <i>L</i> in a uniform gravitational field and derive the equation.</p><p><b>(b) (3 points)</b> Find the stationary path joining <i>y(0)=0</i> and <i>y(T)=0</i>.</p><p><b>(c) (3 points)</b> Find its maximum height and the time when that height occurs.</p><p><b>(d) (3 points)</b> Explain the kinetic-potential tradeoff without claiming that the two energies are minimized separately.</p>"
+   "prompt": "<p>A particle of mass <span class=\"fl-inline\">m</span> moves vertically in a uniform gravitational field of magnitude <span class=\"fl-inline\">g</span>. Take <span class=\"fl-inline\">y</span> positive upward.</p><p><b>(a) (3 points)</b> Write the Lagrangian and derive the equation of motion.</p><p><b>(b) (3 points)</b> Find the stationary path with <span class=\"fl-inline\">y(0)=y(T)=0</span>.</p><p><b>(c) (3 points)</b> Determine its peak time and height.</p><p><b>(d) (3 points)</b> Explain how kinetic and potential energy compete in the action. Use a fixed-endpoint variation to check the stationary balance.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
