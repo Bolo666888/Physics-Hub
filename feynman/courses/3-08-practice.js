@@ -582,13 +582,15 @@ Feynman.add('3-08', 'practice', {
    "id": "FRQ-04",
    "page": 15,
    "title": "Inner product in components",
-   "prompt": "<p>States have component columns <i>C</i> and <i>D</i> in one orthonormal basis.</p><p><b>(a) (3 points)</b> Label <i>C</i> as the prepared-state column and <i>D</i> as the outcome-state column, including which column becomes a conjugated row.</p><p><b>(b) (3 points)</b> Expand both states and use orthonormality to derive the ordered component sum.</p><p><b>(c) (3 points)</b> Verify conjugate symmetry and Cauchy-Schwarz, then identify the transition probability represented by the overlap.</p><p><b>(d) (3 points)</b> Apply one unitary basis change to both columns and prove the component inner product is unchanged.</p>"
+   "prompt": "<p>States have component columns <i>C</i> and <i>D</i> in one orthonormal basis.</p><p><b>(a) (3 points)</b> Label <i>C</i> as the prepared-state column and <i>D</i> as the outcome-state column, including which column becomes a conjugated row.</p><p><b>(b) (3 points)</b> Expand both states and use orthonormality to derive the ordered component sum.</p><p><b>(c) (3 points)</b> Verify conjugate symmetry and Cauchy-Schwarz, then identify the transition probability represented by the overlap.</p><p><b>(d) (3 points)</b> Apply one unitary basis change to both columns and prove the component inner product is unchanged.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Unitary basis transformation",
-   "prompt": "<p>Two analysts use bases related by unitary matrix <i>S</i>.</p><p><b>(a) (3 points)</b> Declare whether <i>S</i> changes coordinates passively or states actively and write the corresponding component convention.</p><p><b>(b) (3 points)</b> Transform both a state and an operator and prove the expectation value is invariant.</p><p><b>(c) (3 points)</b> Calculate the transformed expectation value and verify invariance of norm and eigenvalues.</p><p><b>(d) (3 points)</b> Replace <i>S</i> by an invertible nonunitary coordinate matrix and derive why a Gram metric is required.</p>"
+   "prompt": "<p>Two analysts use bases related by unitary matrix <i>S</i>.</p><p><b>(a) (3 points)</b> Declare whether <i>S</i> changes coordinates passively or states actively and write the corresponding component convention.</p><p><b>(b) (3 points)</b> Transform both a state and an operator and prove the expectation value is invariant.</p><p><b>(c) (3 points)</b> Calculate the transformed expectation value and verify invariance of norm and eigenvalues.</p><p><b>(d) (3 points)</b> Replace <i>S</i> by an invertible nonunitary coordinate matrix and derive why a Gram metric is required.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
