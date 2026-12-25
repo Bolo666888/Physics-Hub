@@ -217,37 +217,37 @@ Feynman.add('2-01', 'lessons', [
   "page": 15,
   "groups": [
    {
-    "body": "<p>A field begins as an efficient description of what a test charge would experience, but its physical role is deeper. Electromagnetic radiation crosses empty space, transports energy and momentum, and later acts on matter. A change at a source influences remote regions only after propagation. Energy can be localized in a field configuration and exchanged with particles. Calling a field 'real' is therefore shorthand for a web of operational facts, not a claim that it must resemble a mechanical fluid or elastic string.</p><p>The central claim is <b>fields are measurable local physical degrees of freedom that carry energy and momentum, not</b> <b>merely bookkeeping labels for distant forces</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>u<sub>em</sub>=½ε<sub>0</sub>E<sup>2</sup>+(1)/(2μ<sub>0</sub>)B<sup>2</sup>.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>A transmitter emits a short pulse and switches off. A distant receiver responds later. Between those events the pulse has left the transmitter but has yet to arrive at the receiver. Where is the energy during that interval? Maxwell’s theory assigns energy and momentum to the fields in the intervening space.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "A local experiment",
     "kind": "part",
-    "body": ""
+    "body": "<p>Imagine a row of small detectors at increasing distances from the source. Each responds to the field at its own position and time. In vacuum a change launched at the source reaches a detector at distance <span class=\"fl-inline\">r</span> no sooner than <span class=\"fl-inline\">r/c</span> later. The ordered arrival times let us track a disturbance across a region containing no intervening charges.</p>"
    },
    {
-    "body": "<p>The field at an event determines the immediate force there. Source changes reshape neighboring fields and the change propagates. This local chain replaces an unexplained instantaneous pull across empty space.</p>",
-    "heading": "Local carriers of influence"
+    "body": "<p>A parallel-plate capacitor with vacuum gap <span class=\"fl-inline\">d</span> and area <span class=\"fl-inline\">A</span> stores <span class=\"fl-inline\">U=CV^2/2</span>. Substitute <span class=\"fl-inline\">C=\\epsilon_0 A/d</span> and <span class=\"fl-inline\">V=Ed</span>. The result is proportional to the gap volume.</p><span class=\"fl-display\">U=\\frac12\\epsilon_0 E^2(Ad).</span><p>Dividing by volume suggests the electric part of the energy density. The general vacuum expression includes a magnetic contribution as well.</p><span class=\"fl-display\">u_{\\rm em}=\\frac{\\epsilon_0 E^2}{2}+\\frac{B^2}{2\\mu_0}.</span><p>Both terms are nonnegative. Either can be present at a point without a charged particle there. For a nonuniform field, integrate the density over the region of interest.</p>",
+    "heading": "Energy stored in a field"
    },
    {
-    "body": "<p>Electric and magnetic configurations possess energy density. Electromagnetic waves carry momentum and exert pressure. Particle energy alone is therefore not a complete conservation ledger.</p>",
-    "heading": "Energy and momentum in fields"
+    "body": "<p>A wave carries energy across an area. In vacuum the Poynting vector <span class=\"fl-inline\">\\mathbf S=(\\mathbf E\\times\\mathbf B)/\\mu_0</span> specifies its energy flux in watts per square metre. Absorbing light also gives a surface a push. Reversing the light by reflection reverses its momentum and can double the push compared with complete absorption at normal incidence. A momentum balance must include what the radiation carries.</p>",
+    "heading": "Energy and momentum in transit"
    },
    {
-    "body": "<p>Arrows, lines, potentials, and mathematical functions are representations. Their usefulness is judged by invariant predictions. No single mechanical analogy captures every field behavior, so operational definitions and field equations remain primary.</p>",
-    "heading": "Models and ontology"
+    "body": "<p>A drawing can change its arrow spacing, and different potentials can produce the same fields. The measured force on a specified charge, the energy received by a detector and the pressure on an absorber are reproducible. These observations give the field description its physical content without requiring a mechanical fluid or a stretched string in the vacuum.</p>",
+    "heading": "What a picture represents"
    },
    {
-    "body": "<p>When a conceptual question asks whether a field is real, translate it into testable claims: Can it propagate independently of its source region? Does it store or transport conserved quantities? Does a local detector respond predictably? Keep representation separate from observable. An arrow on paper is not the field, yet the mathematical field earns physical status through reproducible local effects.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>To test a statement about fields, identify a measurable quantity. Timing two receivers tests propagation. Discharging a capacitor into a resistor tests stored energy. Suspending a light mirror tests momentum transfer. Then compare the measured effect with the prediction for that detector and geometry.</p>",
+    "heading": "Connecting a claim to a test",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A region of volume <i>2.0×10<sup>−3</sup> m<sup>3</sup></i> contains an approximately uniform electric field <i>E=3.0×10<sup>4</sup> V m<sup>−1</sup></i> and negligible magnetic field. Estimate its field energy.</p><p><b>Plan.</b> Multiply the electric energy density by volume.</p><p><b>Solution.</b> The density is <i>u<sub>E</sub>=ε<sub>0</sub>E<sup>2</sup>/2≈(8.85×10<sup>−12</sup>)(9.0×10<sup>8</sup>)/2=3.98×10<sup>−3</sup> J m<sup>−3</sup></i>. The stored energy is <i>7.97×10<sup>−6</sup> J</i>.</p><p><b>Interpretation.</b> A field can carry a finite energy ledger even where no charge occupies the sampled volume.</p><p><b>Check.</b> Energy density is nonnegative and scales as the square of field magnitude.</p>",
+    "body": "<p><b>Problem.</b> A vacuum region of volume <span class=\"fl-inline\">2.0\\times10^{-3}\\,\\mathrm{m^3}</span> contains an approximately uniform electric field <span class=\"fl-inline\">E=3.0\\times10^4\\,\\mathrm{V/m}</span> and negligible magnetic field. Estimate the field energy there.</p><p><b>Solution.</b> Square the field before multiplying by <span class=\"fl-inline\">\\epsilon_0/2</span>. This gives the energy per volume.</p><span class=\"fl-display\">u_E=\\frac{\\epsilon_0 E^2}{2}\\simeq3.98\\times10^{-3}\\,\\mathrm{J/m^3}.</span><p>Since the field is uniform, multiply by the volume. Retaining the unrounded density gives <span class=\"fl-inline\">U\\simeq7.97\\times10^{-6}\\,\\mathrm J</span>. The charge producing this energy can lie entirely outside the region. Doubling the field at fixed volume would quadruple the energy.</p>",
     "heading": "Worked Example 9 - Energy stored in a uniform electric field",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A transmitter is <i>3.0×10<sup>8</sup> m</i> from a receiver. Estimate the earliest response time after the source changes.</p><p><b>Plan.</b> Use the electromagnetic propagation speed <i>c≈3.0×10<sup>8</sup> m s<sup>−1</sup></i>.</p><p><b>Solution.</b> The minimum delay is <i>t=d/c=(3.0×10<sup>8</sup>)/(3.0×10<sup>8</sup>)=1.0 s</i>.</p><p><b>Interpretation.</b> The intervening field evolution is essential; an instantaneous action-at-a-distance picture would predict no delay.</p><p><b>Check.</b> The distance is one light-second by construction, so the order of magnitude is exact.</p>",
+    "body": "<p><b>Problem.</b> A transmitter and receiver are separated by <span class=\"fl-inline\">3.0\\times10^8\\,\\mathrm m</span> in vacuum. Estimate the earliest time the receiver can respond to a new change at the transmitter.</p><p><b>Solution.</b> The first information about the change must cross the gap. For a direct vacuum path the earliest arrival time is the distance divided by the speed of light.</p><span class=\"fl-display\">\\Delta t_{\\min}=\\frac{3.0\\times10^8\\,\\mathrm m}{3.0\\times10^8\\,\\mathrm{m/s}}\\simeq1.0\\,\\mathrm s.</span><p>The distance is approximately one light-second. Electronics at the receiver can add delay. A reply sent immediately after reception could reach the original transmitter no earlier than about two seconds after the first signal.</p>",
     "heading": "Worked Example 10 - Causal delay",
     "kind": "example"
    },
@@ -270,37 +270,37 @@ Feynman.add('2-01', 'lessons', [
   "page": 18,
   "groups": [
    {
-    "body": "<p>Electromagnetism is both a fundamental theory and an engineering language. Static electric fields organize charge in capacitors and materials. Currents and magnetic fields produce mechanical force in motors. Changing magnetic flux produces electric circulation in generators and transformers. Coupled time-varying fields propagate as radio, microwaves, infrared, visible light, ultraviolet, and beyond. Sensors convert field effects into voltages or forces. Chemistry, condensed matter, electronics, and optics rely on electromagnetic interactions modified by quantum mechanics and material structure.</p><p>The central claim is <b>the same small set of field laws underlies material strength, circuits, motors, generators, radio,</b> <b>light, sensing, and much of modern instrumentation</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>sources and boundaries→(</i> <b><i>E</i></b> <i>,</i> <b><i>B</i></b> <i>)→</i> <b><i>F</i></b> <i>, energy, signals.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>A loudspeaker moves air when a changing current passes through its coil. A moving-coil microphone takes motion of the air and produces an electrical signal. Looking at what enters and leaves each device reveals how the same field laws organize motors, generators, sensing and communication.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "From charge motion to mechanical force",
     "kind": "part",
-    "body": ""
+    "body": "<p>In a straight wire segment of length <span class=\"fl-inline\">L</span>, charge carriers drift through an external magnetic field. Each feels the magnetic part of the Lorentz force. Their interactions with the material transfer momentum to the wire. For a uniform field the net force is</p><span class=\"fl-display\">\\mathbf F=I\\mathbf L\\times\\mathbf B,</span><p>where <span class=\"fl-inline\">\\mathbf L</span> points with conventional current. In a motor, forces on opposite sides of a coil create a torque. The magnet and its support also experience a reaction, and the electrical source supplies energy as the shaft turns.</p>"
    },
    {
-    "body": "<p>Motors and generators use the same coupling in opposite bookkeeping directions. A motor turns electrical input into mechanical output; a generator uses mechanical work to produce electromagnetic energy and current.</p>",
-    "heading": "Energy conversion"
+    "body": "<p>Move a conductor across a magnetic field. The magnetic force on the moving carriers separates charge along the conductor. If current flows through a load, the reaction force resists the motion. The mechanical driver supplies the electrical output. A transformer can instead couple two stationary coils. A changing common magnetic flux induces a voltage in each winding, proportional to its number of turns.</p>",
+    "heading": "From motion to an electrical signal"
    },
    {
-    "body": "<p>Changing electric and magnetic fields sustain one another and propagate. Frequency identifies a band, while antenna geometry and boundary conditions determine coupling and pattern.</p>",
-    "heading": "Signals and waves"
+    "body": "<p>An oscillating antenna current generates changing electric and magnetic fields. Far from the antenna the radiated part carries energy outward. A receiving antenna converts the electric field along its length into a signal. Radio, microwave, infrared, visible and ultraviolet radiation obey the same vacuum field laws. Their wavelengths and interactions with matter determine the practical detector.</p>",
+    "heading": "From a circuit to a wave"
    },
    {
-    "body": "<p>Conductors, insulators, magnets, and optical media respond through charge motion and polarization. Effective material laws simplify microscopic complexity but have limited ranges of frequency, field strength, and scale.</p>",
-    "heading": "Materials and approximation"
+    "body": "<p>In conductors mobile charges redistribute. In an insulator, bound charges can shift and polarize the material. Magnetic media respond through microscopic magnetic moments. These responses account for much of the behavior of circuits, optical systems and solids. Understanding the detailed response of atoms and bonds also requires quantum mechanics.</p>",
+    "heading": "Choosing a material description"
    },
    {
-    "body": "<p>For a device, draw an energy-and-signal chain. Name the source, field, coupling mechanism, material response, and output. Link each arrow to Lorentz force or one Maxwell law. State the approximation-steady current, quasistatic field, linear material, or radiating regime-and test whether the device dimensions and timescales support it.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Identify the source, the field that couples to matter, and the output force, voltage or power. For a device of length <span class=\"fl-inline\">L</span> compare its signal transit time <span class=\"fl-inline\">L/v</span> with the period of operation. If the transit time is small, a model with a single voltage or current for each component may work well. When the times become comparable, phase differences, reflection and radiation can matter. Also check whether the assumed material response stays linear over the operating range.</p>",
+    "heading": "When a circuit model is enough",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A straight <i>0.20 m</i> wire carries <i>3.0 A</i> perpendicular to a uniform <i>0.50 T</i> field. Find the magnetic force magnitude.</p><p><b>Plan.</b> Sum the Lorentz forces on drifting charges, using the macroscopic relation <i>F=ILB</i> for a perpendicular wire.</p><p><b>Solution.</b> The magnitude is <i>F=(3.0)(0.20)(0.50)=0.30 N</i>. The direction follows <b><i>L</i></b> <i>×</i> <b><i>B</i></b>, where <b><i>L</i></b> points with conventional current.</p><p><b>Interpretation.</b> This is the motor principle: microscopic transverse forces add to a mechanical force on the conductor.</p><p><b>Check.</b> Ampere metres times teslas gives newtons, and reversing current reverses the force.</p>",
+    "body": "<p><b>Problem.</b> A straight <span class=\"fl-inline\">0.20\\,\\mathrm m</span> wire carries <span class=\"fl-inline\">3.0\\,\\mathrm A</span> perpendicular to a uniform <span class=\"fl-inline\">0.50\\,\\mathrm T</span> field. Find the force magnitude.</p><p><b>Solution.</b> For carrier density <span class=\"fl-inline\">n</span>, cross-sectional area <span class=\"fl-inline\">A</span> and drift speed <span class=\"fl-inline\">v_d</span>, the wire contains <span class=\"fl-inline\">nAL</span> moving carriers of charge magnitude <span class=\"fl-inline\">|q|</span>. Their magnetic forces add. Use <span class=\"fl-inline\">I=nA|q|v_d</span> to replace the microscopic factors.</p><span class=\"fl-display\">F=(nAL)|q|v_dB=ILB=0.30\\,\\mathrm N.</span><p>The direction follows <span class=\"fl-inline\">\\mathbf L\\times\\mathbf B</span> with <span class=\"fl-inline\">\\mathbf L</span> along conventional current. Reversing the current reverses the force. In a motor, the forces on different sides of a coil act at different positions and can turn it.</p>",
     "heading": "Worked Example 11 - Force on a current-carrying wire",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An ideal transformer has <i>N<sub>p</sub>=500</i> primary turns and <i>N<sub>s</sub>=100</i> secondary turns. If the primary rms voltage is <i>120 V</i>, estimate the secondary voltage.</p><p><b>Plan.</b> Both coils link the same changing core flux, so induced voltage is proportional to turn count.</p><p><b>Solution.</b> The ratio is <i>V<sub>s</sub>/V<sub>p</sub>=N<sub>s</sub>/N<sub>p</sub>=0.20</i>. Thus <i>V<sub>s</sub>=24 V</i>.</p><p><b>Interpretation.</b> Faraday induction connects changing magnetic flux to circuit voltage; the core and geometry improve shared flux linkage.</p><p><b>Check.</b> A step-down voltage ratio below one is consistent with fewer secondary turns.</p>",
+    "body": "<p><b>Problem.</b> An ideal transformer has 500 primary turns and 100 secondary turns. The primary rms voltage is <span class=\"fl-inline\">120\\,\\mathrm V</span>. Estimate the secondary rms voltage.</p><p><b>Solution.</b> Each turn links the same varying flux <span class=\"fl-inline\">\\Phi</span> in the ideal core. Faraday’s law gives an emf per turn of <span class=\"fl-inline\">-d\\Phi/dt</span>. The windings therefore have the same voltage waveform per turn, up to their reference polarities. Their rms magnitudes obey</p><span class=\"fl-display\">\\frac{V_s}{V_p}=\\frac{N_s}{N_p}=\\frac{100}{500}=0.20.</span><p>The secondary gives <span class=\"fl-inline\">0.20(120)=24\\,\\mathrm V</span>. The smaller number of turns gives the smaller voltage. A constant flux would induce no voltage in either winding.</p>",
     "heading": "Worked Example 12 - Transformer scaling",
     "kind": "example"
    },
