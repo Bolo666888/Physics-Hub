@@ -93,18 +93,20 @@ Feynman.add('2-12', 'practice', {
     "The same total power crosses cylindrical area proportional to <i>r</i>.",
     "Temperature itself must scale as <i>1/r</i>.",
     "The source power grows with radius."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>Which expression is the thermal resistance of a homogeneous cylindrical layer?</p>",
+   "prompt": "<p>A long cylindrical layer of conductivity <span class=\"fl-inline\">K</span> and length <span class=\"fl-inline\">L</span> carries steady radial heat from radius <span class=\"fl-inline\">a</span> to radius <span class=\"fl-inline\">b&gt;a</span>. Which expression gives its thermal resistance?</p>",
    "choices": [
-    "<i>ln(b/a)/(2π KL)</i>",
-    "<i>K(b-a)/(2π L)</i>",
-    "<i>2π KLln(b/a)</i>",
-    "<i>(b-a)/(KA)</i>"
-   ]
+    "<span class=\"fl-inline\">\\ln(b/a)/(2\\pi KL)</span>",
+    "<span class=\"fl-inline\">K(b-a)/(2\\pi L)</span>",
+    "<span class=\"fl-inline\">2\\pi KL\\ln(b/a)</span>",
+    "<span class=\"fl-inline\">(b-a)/(KA)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -115,7 +117,8 @@ Feynman.add('2-12', 'practice', {
     "It doubles.",
     "It remains unchanged.",
     "It quadruples."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -126,7 +129,8 @@ Feynman.add('2-12', 'practice', {
     "<i>r<sup>2</sup></i>",
     "<i>1/r</i>",
     "<i>ln r</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -137,7 +141,8 @@ Feynman.add('2-12', 'practice', {
     "No image because insulation removes all temperature variation.",
     "An equal opposite-sign source.",
     "An equal same-sign source at the mirror point."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -148,18 +153,20 @@ Feynman.add('2-12', 'practice', {
     "It doubles it.",
     "It makes it zero.",
     "It halves it."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>For the surface profile <i>T-T<sub>∞</sub> ∝ 1/√(ρ<sup>2</sup>+a<sup>2</sup>)</i>, at what lateral distance is the rise half its central value?</p>",
+   "prompt": "<p>For a surface temperature rise proportional to <span class=\"fl-inline\">1/\\sqrt{\\rho^2+a^2}</span>, where <span class=\"fl-inline\">a&gt;0</span> is the source depth, at what lateral distance is the rise half its central value?</p>",
    "choices": [
-    "<i>ρ=2a</i>",
-    "<i>ρ=a</i>",
-    "<i>ρ=a/2</i>",
-    "<i>ρ=√(3) a</i>"
-   ]
+    "<span class=\"fl-inline\">\\rho=2a</span>",
+    "<span class=\"fl-inline\">\\rho=a</span>",
+    "<span class=\"fl-inline\">\\rho=a/2</span>",
+    "<span class=\"fl-inline\">\\rho=\\sqrt3\\,a</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -170,7 +177,8 @@ Feynman.add('2-12', 'practice', {
     "The second derivative of temperature only.",
     "Conductivity and temperature gradient separately.",
     "Only the tangential heat flux."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",

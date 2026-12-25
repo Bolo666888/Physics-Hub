@@ -72,81 +72,81 @@ Feynman.add('2-12', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Flux conservation over area <i>2π rL</i> gives inverse-radius scaling. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Surround a length <span class=\"fl-inline\">L</span> of the source by a coaxial cylinder of radius <span class=\"fl-inline\">r</span>. Neglecting end effects, all of the generated power <span class=\"fl-inline\">G</span> leaves through the curved surface.</p><span class=\"fl-display\">2\\pi rL\\,h_r=G,\\qquad h_r=\\frac{G}{2\\pi rL}.</span><p>Doubling the radius doubles the area sharing the same power and halves the flux.</p>",
   "other": {
-   "A": "<p>The ideal derivation assumes constant conductivity. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Integrating a <i>1/r</i> gradient produces a logarithmic temperature. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Outside the source, enclosed power is constant. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Conservation fixes the flux scaling even if conductivity varies radially. Conductivity determines the required temperature gradient.</p>",
+   "C": "<p>With constant conductivity, integrating a <span class=\"fl-inline\">1/r</span> gradient gives a logarithmic temperature difference.</p>",
+   "D": "<p>Outside the source, enclosed power is constant.</p>"
   }
  },
  "MCQ-09": {
   "answer": "A",
   "page": 8,
-  "why": "<p>It is the temperature drop divided by heat rate obtained from radial integration. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>At each radius, Fourier's law gives <span class=\"fl-inline\">-K\\,dT/dr=G/(2\\pi rL)</span>. Integrating from the inner radius <span class=\"fl-inline\">a</span> to the outer radius <span class=\"fl-inline\">b</span> gives</p><span class=\"fl-display\">R_{\\rm th}=\\frac{T(a)-T(b)}{G}</span><span class=\"fl-display\">=\\frac{1}{2\\pi KL}\\int_a^b\\frac{dr}{r}=\\frac{\\ln(b/a)}{2\\pi KL}.</span><p>The logarithm comes from the changing area through which heat passes.</p>",
   "other": {
-   "B": "<p>Conductivity belongs in the denominator of thermal resistance. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>This is proportional to conductance rather than resistance. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>That flat-slab expression uses a constant cross-sectional area, unlike a cylinder. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>Conductivity belongs in the denominator of thermal resistance.</p>",
+   "C": "<p>This has units of power per temperature. The conductance itself would divide <span class=\"fl-inline\">2\\pi KL</span> by the logarithm.</p>",
+   "D": "<p>That flat-slab expression uses a constant cross-sectional area, unlike a cylinder.</p>"
   }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The heat-rate formula is directly proportional to <i>K</i>. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>At fixed surface temperatures and radii the steady power through the cylindrical layer is</p><span class=\"fl-display\">G=\\frac{2\\pi KL[T(a)-T(b)]}{\\ln(b/a)}.</span><p>Only <span class=\"fl-inline\">K</span> changes. Replacing it by <span class=\"fl-inline\">2K</span> doubles the power, while the thermal resistance of the layer halves.</p>",
   "other": {
-   "A": "<p>That would describe the resistance, not the heat rate at fixed temperature difference. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Conductivity controls the gradient-to-flux response. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>There is no squared conductivity in the linear model. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>That would describe the resistance, not the heat rate at fixed temperature difference.</p>",
+   "C": "<p>Conductivity controls the gradient-to-flux response.</p>",
+   "D": "<p>There is no squared conductivity in the linear model.</p>"
   }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Inverse-square flux integrates to an inverse-distance scalar. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Outside a point source of power <span class=\"fl-inline\">G</span>, conservation gives <span class=\"fl-inline\">h_r=G/(4\\pi r^2)</span>. Use <span class=\"fl-inline\">h_r=-K\\,dT/dr</span> and fix the temperature at infinity.</p><span class=\"fl-display\">T(r)-T_\\infty=\\int_r^\\infty\\frac{G\\,ds}{4\\pi K s^2}</span><span class=\"fl-display\">=\\frac{G}{4\\pi Kr}.</span><p>One radial integration changes the inverse-square flux into an inverse-distance temperature rise.</p>",
   "other": {
-   "A": "<p>That is the flux scaling, not the temperature scaling. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>A quadratic profile occurs inside a uniform volume source, not outside a point source. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>A logarithm belongs to two-dimensional or cylindrical spreading. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>That is the flux scaling, not the temperature scaling.</p>",
+   "B": "<p>A quadratic profile occurs inside a uniform volume source, not outside a point source.</p>",
+   "D": "<p>A logarithm belongs to two-dimensional or cylindrical spreading.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The two normal gradient components cancel at the plane while their scalar contributions add. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Set the plane at <span class=\"fl-inline\">z=0</span>. Equal sources at <span class=\"fl-inline\">z=\\pm a</span> give a temperature even in <span class=\"fl-inline\">z</span>. Its derivative is odd and therefore zero on the plane. Fourier's law then gives zero normal flux everywhere on the insulating surface.</p>",
   "other": {
-   "A": "<p>It changes normalization but does not enforce pointwise normal cancellation. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>Insulation prevents normal flow, not tangential variation or a temperature rise. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>That construction makes the scalar vanish on the plane, the grounded Dirichlet condition. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>It changes normalization but does not enforce pointwise normal cancellation.</p>",
+   "B": "<p>Insulation prevents normal flow, not tangential variation or a temperature rise.</p>",
+   "C": "<p>Opposite signs produce a temperature rise odd in <span class=\"fl-inline\">z</span>, fixing the surface temperature instead of its normal derivative.</p>"
   }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The real and equal image sources are both distance <i>a</i> from the point and contribute equally. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>At the surface point above the source, both the real source and its same-sign image are a distance <span class=\"fl-inline\">a</span> away. Their temperature rises add.</p><span class=\"fl-display\">\\Delta T(0)=2\\frac{G}{4\\pi Ka}=\\frac{G}{2\\pi Ka}.</span><p>The normal derivatives cancel, although the scalar rise doubles.</p>",
   "other": {
-   "A": "<p>The same-sign image adds a second equal contribution. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>That would follow from opposite signs and a fixed-temperature boundary. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>The insulating boundary redirects rather than removes the ideal heat flow. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>The same-sign image adds a second equal contribution.</p>",
+   "C": "<p>That would follow from opposite signs and a fixed-temperature boundary.</p>",
+   "D": "<p>The insulating boundary redirects rather than removes the ideal heat flow.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Solving <i>a/√(ρ<sup>2</sup>+a<sup>2</sup>)=1/2</i> gives <i>ρ<sup>2</sup>=3a<sup>2</sup></i>. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Divide the rise at radius <span class=\"fl-inline\">\\rho</span> by its value at the center. The unknown power and conductivity cancel.</p><span class=\"fl-display\">\\frac{a}{\\sqrt{\\rho^2+a^2}}=\\frac12</span><span class=\"fl-display\">\\Longrightarrow\\quad \\rho^2+a^2=4a^2.</span><p>Hence <span class=\"fl-inline\">\\rho=\\sqrt3\\,a</span> since the lateral distance is nonnegative.</p>",
   "other": {
-   "A": "<p>This gives <i>1/√(5)</i>, smaller than one half. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>This gives <i>1/√(2)</i>, not one half. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Substitution gives a ratio larger than one half. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>This gives <i>1/√(5)</i>, smaller than one half.</p>",
+   "B": "<p>This gives <i>1/√(2)</i>, not one half.</p>",
+   "C": "<p>At <span class=\"fl-inline\">\\rho=a/2</span> the ratio is <span class=\"fl-inline\">2/\\sqrt5</span>, which is still close to the peak.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Thermal contact equilibrium and conservation require these two matches in the ideal interface model. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Perfect thermal contact gives <span class=\"fl-inline\">T_1=T_2</span>. A thin pillbox crossing the interface has no net generation or storage. Along the same normal direction on both sides this requires</p><span class=\"fl-display\">-K_1\\partial_nT_1=-K_2\\partial_nT_2.</span><p>The normal gradients can differ when the conductivities differ.</p>",
   "other": {
-   "B": "<p>No general interface law requires matching curvature. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Materials may have different conductivities, so their gradients adjust. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Normal flux conservation is the direct no-accumulation condition. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>No general interface law requires matching curvature.</p>",
+   "C": "<p>Materials may have different conductivities, so their gradients adjust.</p>",
+   "D": "<p>Normal flux conservation is the direct no-accumulation condition.</p>"
   }
  },
  "MCQ-16": {
