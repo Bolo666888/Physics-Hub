@@ -27,8 +27,8 @@ Feynman.add('3-21', 'practice', {
    "page": 4,
    "prompt": "<p>Under <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i>, how must a charge-q wavefunction transform in the stated convention?</p>",
    "choices": [
-    "<i>ψ'=e<sup>iqχ/</sup></i><sup>ℏ</sup><i>ψ</i>.",
-    "<i>ψ'=e<sup>−qχ/</sup></i><sup>ℏ</sup><i>ψ</i>, changing its magnitude rather than only its phase.",
+    "<i>ψ'=</i><span class=\"fl-inline\">e^{iq\\chi/\\hbar}</span><i>ψ</i>.",
+    "<i>ψ'=</i><span class=\"fl-inline\">e^{-q\\chi/\\hbar}</span><i>ψ</i>, changing its magnitude rather than only its phase.",
     "<i>ψ'=ψ+</i> ∇ <i>χ</i>, adding a vector-valued gradient to a scalar amplitude.",
     "<i>ψ'=ψ</i>, while canonical phase and vector potential change independently."
    ]
@@ -192,8 +192,8 @@ Feynman.add('3-21', 'practice', {
    "page": 7,
    "prompt": "<p>In the one-dimensional London model, how does magnetic field penetrate a superconducting half-space?</p>",
    "choices": [
-    "<i>B(x)=B(0)e<sup>+x/λ</sup><sub>L</sub></i>, growing without bound deep inside the sample.",
-    "<i>B(x)=B(0)e<sup>−x/λ</sup><sub>L</sub></i>.",
+    "<i>B(x)=B(0)</i><span class=\"fl-inline\">e^{+x/\\lambda_L}</span>, growing without bound deep inside the sample.",
+    "<i>B(x)=B(0)</i><span class=\"fl-inline\">e^{-x/\\lambda_L}</span>.",
     "<i>B(x)=B(0)(1-x/λ<sub>L</sub>)</i> at every depth, eventually becoming arbitrarily negative.",
     "<i>B(x)=0</i> discontinuously at the surface for every finite superfluid density."
    ]
@@ -596,7 +596,7 @@ Feynman.add('3-21', 'practice', {
    "id": "FRQ-08",
    "page": 15,
    "title": "Macroscopic order parameter",
-   "prompt": "<p>A superconductor is described by <i>Ψ(</i> <b><i>r</i></b> <i>)=√(ρ<sub>s</sub>(</i> <b><i>r</i></b> <i>))e<sup>iθ(</sup></i> <b><i><sup>r</sup></i></b> <i><sup>)</sup></i>.</p><p><b>(a) (3 points)</b> Interpret the amplitude and phase without calling Psi one giant electron.</p><p><b>(b) (3 points)</b> Derive the gauge-invariant superfluid velocity and charge current.</p><p><b>(c) (3 points)</b> Explain why a global phase is unobservable but phase gradients and differences matter.</p><p><b>(d) (3 points)</b> List three phenomena in the chapter that require macroscopic phase coherence.</p>"
+   "prompt": "<p>A superconductor is described by <i>Ψ(</i> <b><i>r</i></b> <i>)=√(ρ<sub>s</sub>(</i> <b><i>r</i></b> <i>))</i><span class=\"fl-inline\">e^{i\\theta(\\mathbf{r})}</span>.</p><p><b>(a) (3 points)</b> Interpret the amplitude and phase without calling Psi one giant electron.</p><p><b>(b) (3 points)</b> Derive the gauge-invariant superfluid velocity and charge current.</p><p><b>(c) (3 points)</b> Explain why a global phase is unobservable but phase gradients and differences matter.</p><p><b>(d) (3 points)</b> List three phenomena in the chapter that require macroscopic phase coherence.</p>"
   },
   {
    "id": "FRQ-09",
@@ -650,7 +650,7 @@ Feynman.add('3-21', 'practice', {
    "id": "FRQ-17",
    "page": 17,
    "title": "Two-mode Josephson coupling",
-   "prompt": "<p>Two bulk superconductors have amplitudes <i>Ψ<sub>1</sub>=√(ρ<sub>1</sub>)e<sup>iθ</sup><sub>1</sub></i> and <i>Ψ<sub>2</sub>=√(ρ<sub>2</sub>)e<sup>iθ</sup><sub>2</sub></i>, weakly coupled across a barrier.</p><p><b>(a) (3 points)</b> Explain why the physical phase difference must be gauge completed across the link.</p><p><b>(b) (3 points)</b> Use weak coherent coupling to motivate a sine current-phase relation.</p><p><b>(c) (3 points)</b> State the maximum zero-voltage current and its dependence on phase.</p><p><b>(d) (3 points)</b> Describe what increasing barrier thickness generally does to the coupling and critical current.</p>"
+   "prompt": "<p>Two bulk superconductors have amplitudes <i>Ψ<sub>1</sub>=√(ρ<sub>1</sub>)</i><span class=\"fl-inline\">e^{i\\theta_1}</span> and <i>Ψ<sub>2</sub>=√(ρ<sub>2</sub>)</i><span class=\"fl-inline\">e^{i\\theta_2}</span>, weakly coupled across a barrier.</p><p><b>(a) (3 points)</b> Explain why the physical phase difference must be gauge completed across the link.</p><p><b>(b) (3 points)</b> Use weak coherent coupling to motivate a sine current-phase relation.</p><p><b>(c) (3 points)</b> State the maximum zero-voltage current and its dependence on phase.</p><p><b>(d) (3 points)</b> Describe what increasing barrier thickness generally does to the coupling and critical current.</p>"
   },
   {
    "id": "FRQ-18",

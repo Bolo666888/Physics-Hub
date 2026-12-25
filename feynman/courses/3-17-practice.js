@@ -71,8 +71,8 @@ Feynman.add('3-17', 'practice', {
    "page": 5,
    "prompt": "<p>What phase does a <i>J<sub>z</sub>=m</i>ℏ eigenstate acquire under <i>R<sub>z</sub>(φ)</i> in the chapter convention?</p>",
    "choices": [
-    "<i>e<sup>−Et/</sup></i><sup>ℏ</sup>.",
-    "<i>e<sup>ipx/</sup></i><sup>ℏ</sup> with no angle.",
+    "<span class=\"fl-inline\">e^{-Et/\\hbar}</span>.",
+    "<span class=\"fl-inline\">e^{ipx/\\hbar}</span> with no angle.",
     "<i>e<sup>imφ</sup></i>.",
     "A real factor <i>mφ</i> without exponentiation."
    ]

@@ -168,11 +168,11 @@ Feynman.add('3-20', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>Using <i>T(a)=e<sup>−iap̂/</sup></i><sup>ℏ</sup>, how does translation act on a coordinate wavefunction?</p>",
+   "prompt": "<p>Using <i>T(a)=</i><span class=\"fl-inline\">e^{-ia\\hat p/\\hbar}</span>, how does translation act on a coordinate wavefunction?</p>",
    "choices": [
     "<i>(T(a)ψ)(x)=ψ(x+a)</i> under the same active-translation convention and exponent sign.",
     "<i>(T(a)ψ)(x)=ψ(x-a)</i>.",
-    "<i>(T(a)ψ)(x)=e<sup>−iax/</sup></i><sup>ℏ</sup><i>ψ(x)</i>, multiplying by a position-dependent translation probability.",
+    "<i>(T(a)ψ)(x)=</i><span class=\"fl-inline\">e^{-iax/\\hbar}</span><i>ψ(x)</i>, multiplying by a position-dependent translation probability.",
     "<i>(T(a)ψ)(x)=|ψ(x-a)|<sup>2</sup></i>, converting the amplitude into density during unitary motion."
    ]
   },
@@ -596,7 +596,7 @@ Feynman.add('3-20', 'practice', {
    "id": "FRQ-08",
    "page": 16,
    "title": "Translation generator and sign convention",
-   "prompt": "<p>Adopt <i>T(a)=e<sup>−ia p/</sup></i><sup>ℏ</sup> and the active translation rule <i>(T(a)ψ)(x)=ψ(x-a)</i>.</p><p><b>(a) (3 points)</b> Expand both sides to first order in a and derive the momentum operator.</p><p><b>(b) (3 points)</b> Apply the finite translation to a Gaussian centered at zero and locate its new center.</p><p><b>(c) (3 points)</b> Prove <i>T(a)T(b)=T(a+b)</i> and state why unitarity preserves normalization.</p><p><b>(d) (3 points)</b> Reverse the sign in the exponential and explain how the coordinate action must change for consistency.</p>"
+   "prompt": "<p>Adopt <i>T(a)=</i><span class=\"fl-inline\">e^{-iap/\\hbar}</span> and the active translation rule <i>(T(a)ψ)(x)=ψ(x-a)</i>.</p><p><b>(a) (3 points)</b> Expand both sides to first order in a and derive the momentum operator.</p><p><b>(b) (3 points)</b> Apply the finite translation to a Gaussian centered at zero and locate its new center.</p><p><b>(c) (3 points)</b> Prove <i>T(a)T(b)=T(a+b)</i> and state why unitarity preserves normalization.</p><p><b>(d) (3 points)</b> Reverse the sign in the exponential and explain how the coordinate action must change for consistency.</p>"
   },
   {
    "id": "FRQ-09",
