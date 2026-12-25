@@ -336,22 +336,22 @@ Feynman.add('2-35', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A selected upper beam enters an identical second analyzer aligned with the first. Predict the output.</p><p><b>Plan.</b> Treat the first analyzer as preparation of a definite projection along its axis.</p><p><b>Solution.</b> With no intervening perturbation, the selected state follows the corresponding branch of the second analyzer rather than splitting into both outcomes again.</p><p><b>Interpretation.</b> Repeated measurement along the same axis is repeatable in the ideal state-preparation model.</p><p><b>Verification.</b> Changing only the detector position cannot create a transition.</p><p><b>Extension.</b> A transverse resonant field between analyzers can repopulate the other branch.</p>",
+    "body": "<p><b>Problem.</b> A two-state beam selected in the upper branch enters an identical, aligned second analyzer. Predict the output and the effect of a resonant pulse between the analyzers.</p><p><b>Solution.</b> The transmitted state <span class=\"fl-inline\">|u\\rangle</span> is already an eigenstate of the second analyzer. With lower state <span class=\"fl-inline\">|l\\rangle</span> orthogonal to it,</p><span class=\"fl-display\">P(u\\mid u)=|\\langle u|u\\rangle|^2=1,\\qquad P(l\\mid u)=|\\langle l|u\\rangle|^2=0.</span><p>These probabilities apply to the selected atoms. Moving a detector alone cannot create a spin transition.</p><p><b>Extension.</b> An ideal transverse resonant <span class=\"fl-inline\">\\pi</span> pulse transfers the selected population to <span class=\"fl-inline\">|l\\rangle</span>. The second analyzer now sends that beam into the opposite branch.</p>",
     "heading": "Worked Example 5 - Analyzer sequence",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A resonant two-level system has <i>Ω<sub>1</sub>=2π(10 kHz)</i>. Find the duration of a first complete inversion.</p><p><b>Plan.</b> Set the resonant sine-squared argument to <i>π/2</i>.</p><p><b>Solution.</b> A pi pulse satisfies <i>Ω<sub>1</sub>τ=π</i>, giving <i>τ=π/Ω<sub>1</sub>=50 μ s</i>.</p><p><b>Interpretation.</b> Coherent control depends on both field amplitude and interaction time.</p><p><b>Verification.</b> Twice this duration returns the population in the ideal model.</p><p><b>Extension.</b> At nonzero detuning, the maximum inversion is reduced.</p>",
+    "body": "<p><b>Problem.</b> A resonantly driven two-level system has <span class=\"fl-inline\">\\Omega_1=2\\pi(10\\,\\mathrm{kHz})</span>. Find the shortest pulse giving complete inversion.</p><p><b>Solution.</b> At resonance <span class=\"fl-inline\">P_{\\rm flip}=\\sin^2(\\Omega_1\\tau/2)</span>. The first maximum has argument <span class=\"fl-inline\">\\pi/2</span>, so</p><span class=\"fl-display\">\\tau_\\pi=\\frac{\\pi}{\\Omega_1}=\\frac{1}{2(10^4\\,\\mathrm{s^{-1}})}=50\\,\\mu\\mathrm s.</span><p>At <span class=\"fl-inline\">100\\,\\mu\\mathrm s</span> the argument is <span class=\"fl-inline\">\\pi</span>, returning the population to its initial state.</p><p><b>Extension.</b> At detuning <span class=\"fl-inline\">\\Delta</span> the maximum possible flip probability becomes <span class=\"fl-inline\">\\Omega_1^2/(\\Omega_1^2+\\Delta^2)</span>. For <span class=\"fl-inline\">|\\Delta|=\\Omega_1</span> even an optimally timed pulse transfers only half the population.</p>",
     "heading": "Worked Example 6 - Rabi pulse area",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For <i>x=μ B/(k<sub>B</sub>T)=0.10</i>, express <i>M/(Nμ)</i> exactly and approximately.</p><p><b>Plan.</b> Use the hyperbolic tangent and its weak-field expansion.</p><p><b>Solution.</b> Exactly <i>M/(Nμ)=tanh(0.10)≈0.0997</i>; the linear approximation gives <i>0.100</i>.</p><p><b>Interpretation.</b> Only about ten percent of saturation appears even though every particle has a full moment.</p><p><b>Verification.</b> The result lies between zero and one.</p><p><b>Extension.</b> At <i>x=2</i>, the linear approximation would be impossible because it exceeds saturation.</p>",
+    "body": "<p><b>Problem.</b> For <span class=\"fl-inline\">x=\\mu B/(k_BT)=0.10</span>, compare the exact spin-half magnetization fraction with its weak-field approximation.</p><p><b>Solution.</b> The two thermal weights are <span class=\"fl-inline\">e^x</span> and <span class=\"fl-inline\">e^{-x}</span>. Divide their difference by their sum to find</p><span class=\"fl-display\">\\frac{M}{N\\mu}=\\frac{e^x-e^{-x}}{e^x+e^{-x}}=\\tanh(0.10)\\simeq0.09967.</span><p>The linear result is <span class=\"fl-inline\">0.100</span>. The first omitted term <span class=\"fl-inline\">-x^3/3</span> predicts the difference of about <span class=\"fl-inline\">0.00033</span>.</p><p><b>Check.</b> At <span class=\"fl-inline\">x=2</span> the linear result would be twice saturation. The exact fraction <span class=\"fl-inline\">\\tanh2\\simeq0.964</span> stays within the physical limit.</p>",
     "heading": "Worked Example 7 - Spin-half paramagnetic magnetization",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A weak-field independent-moment sample has susceptibility <i>0.012</i> at <i>4 K</i>. Estimate it at <i>12 K</i>.</p><p><b>Plan.</b> Use the inverse-temperature Curie scaling while holding field convention and composition fixed.</p><p><b>Solution.</b> The susceptibility becomes <i>0.012(4/12)=0.0040</i>.</p><p><b>Interpretation.</b> Thermal disorder weakens the response.</p><p><b>Verification.</b> Tripling temperature divides the slope by three.</p><p><b>Extension.</b> A nonzero Weiss temperature would change the denominator to <i>T-Θ</i>.</p>",
+    "body": "<p><b>Problem.</b> A sample of independent moments has weak-field susceptibility <span class=\"fl-inline\">0.012</span> at <span class=\"fl-inline\">4\\,\\mathrm K</span>. Estimate its susceptibility at <span class=\"fl-inline\">12\\,\\mathrm K</span>.</p><p><b>Solution.</b> In the Curie regime <span class=\"fl-inline\">\\chi T=C</span> at fixed composition. Eliminate the constant between the two measurements.</p><span class=\"fl-display\">\\chi(12\\,\\mathrm K)=0.012\\,\\frac{4}{12}=0.0040.</span><p>Tripling the temperature divides the initial susceptibility by three.</p><p><b>Extension.</b> With Curie–Weiss behavior the ratio becomes <span class=\"fl-inline\">(4\\,\\mathrm K-\\Theta)/(12\\,\\mathrm K-\\Theta)</span>. If <span class=\"fl-inline\">\\Theta=2\\,\\mathrm K</span> and both points obey that law, the same starting value would give <span class=\"fl-inline\">0.0024</span>.</p>",
     "heading": "Worked Example 8 - Curie-law temperature ratio",
     "kind": "example"
    },
@@ -391,13 +391,13 @@ Feynman.add('2-35', 'lessons', [
     "body": "<p><b>Question.</b> What creates the detector dip in the Rabi method?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> A resonant transition reverses or changes the analyzed projection, so the second inhomogeneous magnet no longer refocuses those atoms through the exit slit.</p>"
+    "answer": "<p><b>Answer.</b> The magnets are arranged to refocus atoms of a chosen projection through the exit slit. A resonant transition changes that projection. More atoms then miss the slit, reducing the detected beam at resonance.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why does Curie susceptibility increase on cooling?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The same Zeeman energy bias becomes larger relative to <i>k<sub>B</sub>T</i>, so the lower-energy projection gains a larger population excess.</p>"
+    "answer": "<p><b>Answer.</b> Cooling increases <span class=\"fl-inline\">x=\\mu B/(k_BT)</span> at fixed field. In the weak-field range the population imbalance is approximately <span class=\"fl-inline\">x</span>, so the slope of magnetization versus field rises in proportion to <span class=\"fl-inline\">1/T</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can magnetization not exceed <i>Nμ</i> in the two-state model?</p>",
