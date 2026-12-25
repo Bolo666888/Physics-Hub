@@ -666,25 +666,29 @@ Feynman.add('2-25', 'practice', {
    "id": "FRQ-17",
    "page": 19,
    "title": "Frame-dependent electric-magnetic split",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why <b><i>E</i></b> and <b><i>B</i></b> are not separate four-vectors.</p><p><b>(b) (3 points)</b> Use tensor component counting.</p><p><b>(c) (3 points)</b> Describe a boosted pure-electric configuration qualitatively.</p><p><b>(d) (3 points)</b> Identify quantities expected to remain invariant.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why <b><i>E</i></b> and <b><i>B</i></b> are not separate four-vectors.</p><p><b>(b) (3 points)</b> Use tensor component counting.</p><p><b>(c) (3 points)</b> Describe a boosted pure-electric configuration qualitatively.</p><p><b>(d) (3 points)</b> Identify quantities expected to remain invariant.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 19,
    "title": "Natural units and dimensional restoration",
-   "prompt": "<p><b>(a) (3 points)</b> Rewrite one boost and one momentum equation with <i>c=1</i>.</p><p><b>(b) (3 points)</b> Restore <i>c</i> using component units.</p><p><b>(c) (3 points)</b> Check a potential four-vector convention.</p><p><b>(d) (3 points)</b> Explain why random insertion of <i>c</i> is unsafe.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Rewrite one boost and one momentum equation with <i>c=1</i>.</p><p><b>(b) (3 points)</b> Restore <i>c</i> using component units.</p><p><b>(c) (3 points)</b> Check a potential four-vector convention.</p><p><b>(d) (3 points)</b> Explain why random insertion of <i>c</i> is unsafe.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Covariance versus solution selection",
-   "prompt": "<p><b>(a) (3 points)</b> Define Lorentz covariance operationally.</p><p><b>(b) (3 points)</b> Give two different solutions of the same covariant wave equation.</p><p><b>(c) (3 points)</b> Explain how causal preparation selects one.</p><p><b>(d) (3 points)</b> Describe a two-frame experimental audit.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define Lorentz covariance operationally.</p><p><b>(b) (3 points)</b> Give two different solutions of the same covariant wave equation.</p><p><b>(c) (3 points)</b> Explain how causal preparation selects one.</p><p><b>(d) (3 points)</b> Describe a two-frame experimental audit.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Comprehensive relativistic electrodynamics audit",
-   "prompt": "<p><b>(a) (3 points)</b> Given a proposed compact equation, classify every quantity and index.</p><p><b>(b) (3 points)</b> Check signs, units, and a simple-frame limit.</p><p><b>(c) (3 points)</b> Check source, gauge, and boundary compatibility.</p><p><b>(d) (3 points)</b> Propose one observable test and one numerical residual.</p>"
+   "prompt": "<p>In SI, consider the proposed Lorenz-gauge equation <span class=\"fl-inline\">\\partial_\\alpha\\partial^\\alpha A^\\nu=\\mu_0 J^\\nu</span> for an isolated source. Use the signature <span class=\"fl-inline\">(+,-,-,-)</span>.</p><p><b>(a) (3 points)</b> Classify each quantity and index.</p><p><b>(b) (3 points)</b> Check signs, units and the static limit for a localized charge at rest.</p><p><b>(c) (3 points)</b> Explain the source, gauge and boundary conditions needed for a physical solution.</p><p><b>(d) (3 points)</b> Propose an observable test and a numerical residual to check the result.</p>",
+   "section": "6"
   }
  ]
 });
