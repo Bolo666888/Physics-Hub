@@ -12,7 +12,7 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Fields as an operational force rule"
    },
    {
-    "body": "<p><b>Problem.</b> A proton moves at <i>3.0×10<sup>6</sup> m s<sup>−1</sup></i> perpendicular to <i>0.20 T</i>. Find magnetic-force magnitude.</p><p><b>Solution.</b> Use <i>F=evB</i>. The magnitude is <i>(1.602×10<sup>−19</sup>)(3.0×10<sup>6</sup>)(0.20)=9.61×10<sup>−14</sup> N</i>.</p><p><b>Interpretation and check.</b> Direction comes from conventional positive charge and the cross product; an electron would feel the opposite force.</p>",
+    "body": "<p><b>Problem.</b> A proton moves at <span class=\"fl-inline\">3.0\\times10^6\\,\\mathrm{m/s}</span> perpendicular to a <span class=\"fl-inline\">0.20\\,\\mathrm T</span> magnetic field. Find the magnetic force magnitude and explain how to determine its direction.</p><p><b>Solution.</b> The perpendicular component of the velocity is the entire speed. The cross product <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> therefore has magnitude <span class=\"fl-inline\">vB=6.0\\times10^5\\,\\mathrm{N/C}</span>. Multiply by the proton charge.</p><span class=\"fl-display\">F_B=evB=9.61\\times10^{-14}\\,\\mathrm N.</span><p>For example, if the proton moves along <span class=\"fl-inline\">+x</span> and the field points along <span class=\"fl-inline\">+y</span>, the force is along <span class=\"fl-inline\">+z</span>. An electron with the same velocity would feel the same magnitude directed along <span class=\"fl-inline\">-z</span>.</p>",
     "heading": "Worked Example 1 - Lorentz-force geometry",
     "kind": "example"
    },
@@ -21,7 +21,7 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Geometry, work, and magnetic deflection"
    },
    {
-    "body": "<p><b>Problem.</b> A charged particle moves exactly along <b><i>B</i></b>. What magnetic force and magnetic power result?</p><p><b>Solution.</b> The cross product vanishes because <i>sin 0=0</i>, so <b><i>F</i></b><i><sub>B</sub>=0</i> and <i>P<sub>B</sub>=0</i>.</p><p><b>Interpretation and check.</b> The result does not depend on charge magnitude or sign.</p>",
+    "body": "<p><b>Problem.</b> A charged particle moves exactly along the magnetic field. What magnetic force and magnetic power result?</p><p><b>Solution.</b> Separate the velocity into components parallel and perpendicular to the field. Here the perpendicular part vanishes, so the cross product is zero for either charge sign.</p><span class=\"fl-display\">\\mathbf F_B=q\\mathbf v\\times\\mathbf B=0,\\qquad P_B=\\mathbf F_B\\cdot\\mathbf v=0.</span><p>The second result is more general. Tilting the velocity makes the force nonzero, yet the force is still perpendicular to the instantaneous velocity. The magnetic field alone can bend the path while leaving the speed unchanged.</p>",
     "heading": "Worked Example 2 - Velocity parallel to field",
     "kind": "example"
    },
@@ -50,7 +50,7 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Current density from moving charge"
    },
    {
-    "body": "<p><b>Problem.</b> Electrons have number density <i>8.0×10<sup>28</sup> m<sup>−3</sup></i> and drift at <i>2.0×10<sup>−4</sup> m s<sup>−1</sup></i> toward negative <i>x</i>. Find conventional <i>j<sub>x</sub></i>.</p><p><b>Solution.</b> Using <i>j<sub>x</sub>=nqv<sub>x</sub></i> with <i>q=-e</i> and <i>v<sub>x</sub>&lt;0</i>, <i>j<sub>x</sub>=+2.56×10<sup>6</sup> A m<sup>−2</sup></i>.</p><p><b>Interpretation and check.</b> Signed carrier charge makes conventional current point opposite electron drift.</p>",
+    "body": "<p><b>Problem.</b> Electrons of number density <span class=\"fl-inline\">8.0\\times10^{28}\\,\\mathrm{m^{-3}}</span> drift toward negative <span class=\"fl-inline\">x</span> at <span class=\"fl-inline\">2.0\\times10^{-4}\\,\\mathrm{m/s}</span>. Find the conventional current density <span class=\"fl-inline\">j_x</span>.</p><p><b>Solution.</b> Each second the signed number crossing a unit area with normal <span class=\"fl-inline\">+x</span> is <span class=\"fl-inline\">nv_x=-1.6\\times10^{25}\\,\\mathrm{m^{-2}s^{-1}}</span>. Each carrier has charge <span class=\"fl-inline\">-1.602\\times10^{-19}\\,\\mathrm C</span>. The two negative signs give</p><span class=\"fl-display\">j_x=n(-e)v_x=+2.56\\times10^6\\,\\mathrm{A/m^2}.</span><p>This is positive conventional current. For a uniform flow through <span class=\"fl-inline\">1.0\\,\\mathrm{mm^2}</span> of wire it corresponds to <span class=\"fl-inline\">2.56\\,\\mathrm A</span>, despite the slow drift of each electron.</p>",
     "heading": "Worked Example 3 - Current from carrier drift",
     "kind": "example"
    },
@@ -63,7 +63,7 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Integral conservation of charge"
    },
    {
-    "body": "<p><b>Problem.</b> A closed region has <i>0.30 A</i> net current outward for <i>4.0 s</i>. Find its charge change.</p><p><b>Solution.</b> Integrating <i>dQ/dt=-I<sub>out</sub></i> gives <i>Δ Q=-1.2 C</i>.</p><p><b>Interpretation and check.</b> Positive outward flux reduces the stored charge.</p>",
+    "body": "<p><b>Problem.</b> A closed region has a steady net outward current of <span class=\"fl-inline\">0.30\\,\\mathrm A</span> for <span class=\"fl-inline\">4.0\\,\\mathrm s</span>. Find its change in charge.</p><p><b>Solution.</b> An outward conventional current removes positive charge from the inventory. With the surface normal pointing out, charge conservation gives <span class=\"fl-inline\">dQ/dt=-I_{\\rm out}</span>. Integrate over the stated interval.</p><span class=\"fl-display\">\\Delta Q=-\\int_0^{4.0\\,\\mathrm s}I_{\\rm out}\\,dt=-1.2\\,\\mathrm C.</span><p>Only the change is determined. A region initially containing <span class=\"fl-inline\">2.0\\,\\mathrm C</span> would end with <span class=\"fl-inline\">0.8\\,\\mathrm C</span>. An initially neutral one would end with <span class=\"fl-inline\">-1.2\\,\\mathrm C</span>.</p>",
     "heading": "Worked Example 4 - Charge inventory",
     "kind": "example"
    },
@@ -102,7 +102,7 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Force on a thin wire element"
    },
    {
-    "body": "<p><b>Problem.</b> A <i>0.40 m</i> straight segment carries <i>5.0 A</i> perpendicular to a uniform <i>0.30 T</i> field. Find force magnitude.</p><p><b>Solution.</b> The magnitude is <i>ILB=(5.0)(0.40)(0.30)=0.60 N</i>.</p><p><b>Interpretation and check.</b> Reverse either current or field to reverse the force.</p>",
+    "body": "<p><b>Problem.</b> A <span class=\"fl-inline\">0.40\\,\\mathrm m</span> straight wire segment carries <span class=\"fl-inline\">5.0\\,\\mathrm A</span> perpendicular to a uniform <span class=\"fl-inline\">0.30\\,\\mathrm T</span> magnetic field. Find the force magnitude.</p><p><b>Solution.</b> All elements of the straight wire have the same current direction. The local forces <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell\\times\\mathbf B</span> therefore add along one direction. Since the angle is <span class=\"fl-inline\">90^\\circ</span>,</p><span class=\"fl-display\">F=ILB=(5.0)(0.40)(0.30)\\,\\mathrm N=0.60\\,\\mathrm N.</span><p>The force lies perpendicular to both the conventional current and the field. Reversing either reverses the force. Reversing both leaves it unchanged.</p>",
     "heading": "Worked Example 5 - Wire force",
     "kind": "example"
    },
