@@ -667,19 +667,22 @@ Feynman.add('1-39', 'practice', {
    "id": "FRQ-10",
    "page": 18,
    "title": "Ideal-gas molecule count",
-   "prompt": "<p>A <i>2.00 L</i> tank is at <i>150 kPa</i> and <i>350 K</i>.</p><p><b>(a) (3 points)</b> Find the molecule count.</p><p><b>(b) (3 points)</b> Find amount in moles by a second route.</p><p><b>(c) (3 points)</b> If the gas is replaced by helium at unchanged <i>P,V,T</i>, what changes in count?</p><p><b>(d) (3 points)</b> List two reasons a real measurement might depart from the ideal value.</p>"
+   "prompt": "<p>A <i>2.00 L</i> tank is at <i>150 kPa</i> and <i>350 K</i>.</p><p><b>(a) (3 points)</b> Find the molecule count.</p><p><b>(b) (3 points)</b> Find amount in moles by a second route.</p><p><b>(c) (3 points)</b> If the gas is replaced by helium at unchanged <i>P,V,T</i>, what changes in count?</p><p><b>(d) (3 points)</b> List two reasons a real measurement might depart from the ideal value.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "RMS-speed experiment",
-   "prompt": "<p>Measure speed scales for neon and xenon at the same temperature.</p><p><b>(a) (3 points)</b> Derive the expected RMS-speed ratio in terms of molar masses.</p><p><b>(b) (3 points)</b> Evaluate it for <i>M<sub>Ne</sub>=20.2</i> and <i>M<sub>Xe</sub>=131.3 g mol<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Explain why a time-of-flight detector samples a distribution rather than one speed.</p><p><b>(d) (3 points)</b> Describe two systematic effects and a control.</p>"
+   "prompt": "<p>Measure speed scales for neon and xenon at the same temperature.</p><p><b>(a) (3 points)</b> Derive the expected RMS-speed ratio in terms of molar masses.</p><p><b>(b) (3 points)</b> Evaluate it for <i>M<sub>Ne</sub>=20.2</i> and <i>M<sub>Xe</sub>=131.3 g mol<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Explain why a time-of-flight detector samples a distribution rather than one speed.</p><p><b>(d) (3 points)</b> Describe two systematic effects and a control.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 18,
    "title": "Mixture and partial pressure",
-   "prompt": "<p>A vessel at <i>300 K</i> contains <i>1.0×10<sup>22</sup></i> helium atoms and <i>2.0×10<sup>22</sup></i> nitrogen molecules in <i>1.0 L</i>.</p><p><b>(a) (3 points)</b> Find each partial pressure.</p><p><b>(b) (3 points)</b> Find total pressure.</p><p><b>(c) (3 points)</b> Compare mean translational energies and RMS speeds qualitatively.</p><p><b>(d) (3 points)</b> State when Dalton addition would fail.</p>"
+   "prompt": "<p>A vessel at <i>300 K</i> contains <i>1.0×10<sup>22</sup></i> helium atoms and <i>2.0×10<sup>22</sup></i> nitrogen molecules in <i>1.0 L</i>.</p><p><b>(a) (3 points)</b> Find each partial pressure.</p><p><b>(b) (3 points)</b> Find total pressure.</p><p><b>(c) (3 points)</b> Compare mean translational energies and RMS speeds qualitatively.</p><p><b>(d) (3 points)</b> State when Dalton addition would fail.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
