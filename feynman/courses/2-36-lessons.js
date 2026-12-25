@@ -325,22 +325,22 @@ Feynman.add('2-36', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> At <i>H=200 A/m</i>, <i>B=0.80 T</i>, while the local slope is <i>dB/dH=1.0×10<sup>−3</sup> H/m</i>. Compare permeabilities.</p><p><b>Plan.</b> Compute the origin chord and retain the stated tangent.</p><p><b>Solution.</b> <i>μ<sub>ch</sub>=B/H=4.0×10<sup>−3</sup> H/m</i>, four times the differential value.</p><p><b>Interpretation.</b> Large-signal linkage and small-signal ripple see different material response.</p><p><b>Verification.</b> Both have henries per meter but answer different questions.</p><p><b>Extension.</b> Relative versions divide each by <i>μ<sub>0</sub></i>.</p>",
+    "body": "<p><b>Problem.</b> At <span class=\"fl-inline\">H=200\\,\\mathrm{A/m}</span> a core has <span class=\"fl-inline\">B=0.80\\,\\mathrm T</span> and <span class=\"fl-inline\">dB/dH=1.0\\times10^{-3}\\,\\mathrm{H/m}</span>. Compare its chord and differential permeabilities.</p><p><b>Solution.</b> The chord joins the origin to the operating point. The tangent gives the response to a small change on the same branch.</p><span class=\"fl-display\">\\mu_{\\rm ch}=\\frac{0.80}{200}\\,\\mathrm{H/m}=4.0\\times10^{-3}\\,\\mathrm{H/m}=4\\mu_{\\rm diff}.</span><p>For a small <span class=\"fl-inline\">1\\,\\mathrm{A/m}</span> increase in <span class=\"fl-inline\">H</span>, the tangent predicts <span class=\"fl-inline\">\\Delta B\\simeq1\\,\\mathrm{mT}</span>.</p><p><b>Check.</b> Dividing each value by <span class=\"fl-inline\">\\mu_0</span> gives dimensionless relative permeabilities of about 3180 and 796. Their ratio remains four.</p>",
     "heading": "Worked Example 5 - Chord versus differential permeability",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A core's <i>B</i>-<i>H</i> loop area is <i>180 J/m<sup>3</sup></i> per cycle. Its volume is <i>2.0×10<sup>−4</sup> m<sup>3</sup></i> and frequency is <i>60 Hz</i>. Find hysteresis power.</p><p><b>Plan.</b> Multiply energy density by volume and cycles per second.</p><p><b>Solution.</b> <i>P<sub>h</sub>=(180)(2.0×10<sup>−4</sup>)(60)=2.16 W</i>.</p><p><b>Interpretation.</b> Loop area becomes heat generation when cycled.</p><p><b>Verification.</b> Joules per cycle times cycles per second gives watts.</p><p><b>Extension.</b> Eddy-current loss must be added separately.</p>",
+    "body": "<p><b>Problem.</b> A quasistatic hysteresis loop encloses <span class=\"fl-inline\">180\\,\\mathrm{J/m^3}</span> per cycle. The core volume is <span class=\"fl-inline\">2.0\\times10^{-4}\\,\\mathrm{m^3}</span> and the frequency <span class=\"fl-inline\">60\\,\\mathrm{Hz}</span>. Find the hysteresis power.</p><p><b>Solution.</b> The loop area <span class=\"fl-inline\">|\\oint H\\,dB|</span> is energy lost per unit volume. Multiply first by volume and then by cycle rate.</p><span class=\"fl-display\">W_{\\rm cycle}=180(2.0\\times10^{-4})\\,\\mathrm J=0.036\\,\\mathrm J,\\qquad P_h=60W_{\\rm cycle}/\\mathrm s=2.16\\,\\mathrm W.</span><p><b>Check.</b> If the loop shape remains fixed, doubling the frequency doubles this power. Eddy-current losses require a separate estimate when starting from a quasistatic loop. A loop measured dynamically may already include them.</p>",
     "heading": "Worked Example 6 - Hysteresis energy",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A toroid has <i>N<sub>t</sub>=500</i>, <i>A=1.0×10<sup>−4</sup> m<sup>2</sup></i>, <i>l=0.20 m</i>, and <i>μ=2.0×10<sup>−3</sup> H/m</i>. Find <i>L</i>.</p><p><b>Plan.</b> Use the linear uniform-core formula.</p><p><b>Solution.</b> <i>L=μ N<sub>t</sub><sup>2</sup>A/l=0.25 H</i>.</p><p><b>Interpretation.</b> Turns squared strongly increases linkage per current.</p><p><b>Verification.</b> Henries per meter times square meters divided by meters gives henries.</p><p><b>Extension.</b> A bias near saturation would reduce incremental <i>L</i>.</p>",
+    "body": "<p><b>Problem.</b> A linear toroid has <span class=\"fl-inline\">N_t=500</span>, <span class=\"fl-inline\">A=1.0\\times10^{-4}\\,\\mathrm{m^2}</span>, <span class=\"fl-inline\">l=0.20\\,\\mathrm m</span> and <span class=\"fl-inline\">\\mu=2.0\\times10^{-3}\\,\\mathrm{H/m}</span>. Find its inductance.</p><p><b>Solution.</b> The winding produces <span class=\"fl-inline\">H=N_tI/l</span>. Each turn links flux <span class=\"fl-inline\">\\Phi=\\mu HA</span>, so the total linkage is <span class=\"fl-inline\">\\lambda=N_t\\Phi</span>.</p><span class=\"fl-display\">L=\\frac{\\lambda}{I}=\\frac{\\mu N_t^2 A}{l}=\\frac{(2.0\\times10^{-3})500^2(10^{-4})}{0.20}\\,\\mathrm H=0.25\\,\\mathrm H.</span><p><b>Check.</b> One factor of <span class=\"fl-inline\">N_t</span> creates the field and one counts linked turns. If bias reduces the differential permeability by a factor of five, the incremental inductance in this geometry falls to <span class=\"fl-inline\">0.050\\,\\mathrm H</span>.</p>",
     "heading": "Worked Example 7 - Linear toroidal inductance",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An ideal high-permeability core has <i>N<sub>t</sub>I=800 A</i> and gap <i>g=2.0 mm</i>. Estimate <i>B</i>.</p><p><b>Plan.</b> Neglect the core magnetomotive drop.</p><p><b>Solution.</b> <i>B≈μ<sub>0</sub>N<sub>t</sub>I/g≈0.503 T</i>.</p><p><b>Interpretation.</b> A small gap can consume nearly all ampere-turns.</p><p><b>Verification.</b> Doubling the gap would halve the field.</p><p><b>Extension.</b> Include core <i>H<sub>c</sub>l<sub>c</sub></i> using a measured <i>B</i>-<i>H</i> curve.</p>",
+    "body": "<p><b>Problem.</b> An electromagnet supplies <span class=\"fl-inline\">N_tI=800\\,\\mathrm A</span> across a <span class=\"fl-inline\">2.0\\,\\mathrm{mm}</span> gap and a high-permeability core. Estimate the gap field and include a finite core drop.</p><p><b>Solution.</b> With uniform cross section and negligible leakage, <span class=\"fl-inline\">N_tI=H_cl_c+Bg/\\mu_0</span>. Dropping the core term initially gives</p><span class=\"fl-display\">B\\simeq\\frac{\\mu_0N_tI}{g}\\simeq\\frac{(4\\pi\\times10^{-7})(800)}{0.0020}\\,\\mathrm T\\simeq0.503\\,\\mathrm T.</span><p>Doubling the gap then halves the field.</p><p><b>Extension.</b> Read <span class=\"fl-inline\">H_c(B)</span> on the measured core curve and solve <span class=\"fl-inline\">H_c(B)l_c+Bg/\\mu_0=800\\,\\mathrm A</span>. If the self-consistent core drop is <span class=\"fl-inline\">100\\,\\mathrm A</span>, the remaining <span class=\"fl-inline\">700\\,\\mathrm A</span> gives <span class=\"fl-inline\">B\\simeq0.440\\,\\mathrm T</span>.</p>",
     "heading": "Worked Example 8 - Gap-dominated field",
     "kind": "example"
    },
@@ -374,19 +374,19 @@ Feynman.add('2-36', 'lessons', [
     "body": "<p><b>Question.</b> What does the circulation of <span class=\"fl-inline\">\\mathbf H</span> count in modern SI?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> In steady conditions it gives the enclosed free current. For a fixed loop in a time-dependent field add <span class=\"fl-inline\">d\\int\\mathbf D\\cdot d\\mathbf A/dt</span> in the sense of the time derivative of the electric displacement flux. Magnetization current is incorporated in the definition of <span class=\"fl-inline\">\\mathbf H</span>.</p>"
+    "answer": "<p><b>Answer.</b> In steady conditions the circulation gives the enclosed free current. A time-varying electric displacement adds its flux derivative for a fixed loop.</p><span class=\"fl-display\">\\oint_{\\partial S}\\mathbf H\\cdot d\\boldsymbol\\ell=I_{\\rm free}+\\frac{d}{dt}\\int_S\\mathbf D\\cdot d\\mathbf A.</span><p>Magnetization current is incorporated in the definition of <span class=\"fl-inline\">\\mathbf H</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Can one number called permeability characterize a full ferromagnetic cycle?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The response is nonlinear and history-dependent, and chord, differential, initial, maximum, and effective permeabilities describe different operations.</p>"
+    "answer": "<p><b>Answer.</b> No. A hysteretic core can have different <span class=\"fl-inline\">B</span> values at the same <span class=\"fl-inline\">H</span> depending on its history. Even on one branch <span class=\"fl-inline\">B/H</span> and <span class=\"fl-inline\">dB/dH</span> can differ, so the measurement operation matters.</p>"
    },
    {
-    "body": "<p><b>Question.</b> What physical quantity is the area of a <i>B</i>-<i>H</i> loop?</p>",
+    "body": "<p><b>Question.</b> What physical quantity is represented by the area of a quasistatic <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H</span> loop?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Its magnitude is energy dissipated per unit volume in one quasistatic hysteresis cycle; multiplying by volume and frequency gives hysteresis power.</p>"
+    "answer": "<p><b>Answer.</b> Its magnitude <span class=\"fl-inline\">|\\oint H\\,dB|</span> gives energy dissipated per unit volume per cycle. Multiplying by core volume gives joules per cycle, and multiplying again by frequency gives average power.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can a short air gap dominate an electromagnet?</p>",
