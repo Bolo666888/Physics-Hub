@@ -12,7 +12,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The constant-force formula gives</p><span data-pending=\"1-14A-03-23\"></span><p>The positive sign agrees with the force having a forward component.</p>",
+  "why": "<p>The constant-force formula gives</p><span class=\"fl-display\">W=F\\Delta r\\cos\\theta=(50.0)(6.00)\\cos60^\\circ\\,\\mathrm{J}=150\\,\\mathrm{J}</span><p>The positive sign agrees with the force having a forward component.</p>",
   "other": {
    "B": "<p>Work would be zero if force and displacement were perpendicular. Here the angle is <i>60°</i>, whose cosine is <i>1/2</i>, not zero.</p>",
    "C": "<p><i>75.0 J</i> results from applying an extra factor of <i>1/2</i>. There is no kinetic-energy factor in constant-force work.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Along any smooth version of this stated path,</p><span data-pending=\"1-14A-04-21\"></span><p>Equivalently, use <i>y=x/2</i>, so <i>dy=dx/2</i>, and integrate <i>2x+3/2</i> from <i>0</i> to <i>2</i>.</p>",
+  "why": "<p>Along any smooth version of this stated path,</p><span class=\"fl-display\">W=\\int_0^2 2x\\,dx+\\int_0^1 3\\,dy=(4+3)\\,\\mathrm{J}=7\\,\\mathrm{J}</span><p>Equivalently, use <i>y=x/2</i>, so <i>dy=dx/2</i>, and integrate <i>2x+3/2</i> from <i>0</i> to <i>2</i>.</p>",
   "other": {
    "A": "<p><i>3 J</i> is only <i>∫ 3 dy=3(1-0)</i>, omitting the <i>x</i>-part.</p>",
    "C": "<p><i>10 J</i> incorrectly multiplies or otherwise combines the two component contributions rather than adding their line integrals.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Work is additive over forces:</p><span data-pending=\"1-14A-04-22\"></span><p>The cart's kinetic energy therefore increases by <i>120 J</i>.</p>",
+  "why": "<p>Work is additive over forces:</p><span class=\"fl-display\">W_\\mathrm{net}=(200-80+0+0)\\,\\mathrm{J}=120\\,\\mathrm{J}</span><p>The cart's kinetic energy therefore increases by <i>120 J</i>.</p>",
   "other": {
    "B": "<p><i>-120 J</i> reverses the sign after correctly finding the magnitude. The forward pull's positive work is larger than friction's negative work.</p>",
    "C": "<p><i>-280 J</i> assigns both contributions a negative sign. That is inconsistent with the pull being specified to do positive work.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>From work-energy,</p><span data-pending=\"1-14A-05-23\"></span><p>so <i>v<sub>f</sub><sup>2</sup>=36.0 m<sup>2</sup> s<sup>−2</sup></i> and <i>v<sub>f</sub>=6.00 m s<sup>−1</sup></i>. The positive work produces a physically sensible speed increase from rest.</p>",
+  "why": "<p>From work-energy,</p><span class=\"fl-display\">36.0\\,\\mathrm{J}=\\Delta K=\\frac12 (2.00\\,\\mathrm{kg})v_f^2</span><p>so <i>v<sub>f</sub><sup>2</sup>=36.0 m<sup>2</sup> s<sup>−2</sup></i> and <i>v<sub>f</sub>=6.00 m s<sup>−1</sup></i>. The positive work produces a physically sensible speed increase from rest.</p>",
   "other": {
    "B": "<p><i>3.00 m s<sup>−1</sup></i> follows from dividing <i>36</i> by <i>2m</i> without taking the correct kinetic-energy relationship.</p>",
    "C": "<p><i>4.24 m s<sup>−1</sup></i> would result from treating <i>36=(1)/(2)(4)v<sup>2</sup></i>, effectively doubling the stated mass.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Since <b><i>F</i></b><i><sub>net</sub>=</i><b><i>F</i></b><i><sub>g+</sub></i><b><i>F</i></b><i><sub>s+</sub></i><b><i>F</i></b><i><sub>c</sub></i>,</p><span data-pending=\"1-14A-08-22\"></span><p>For an ideal fixed constraint, one can then set <i>W<sub>c</sub>=0</i>.</p>",
+  "why": "<p>Since <b><i>F</i></b><i><sub>net</sub>=</i><b><i>F</i></b><i><sub>g+</sub></i><b><i>F</i></b><i><sub>s+</sub></i><b><i>F</i></b><i><sub>c</sub></i>,</p><span class=\"fl-display\">W_\\mathrm{net}=\\int(\\mathbf F_g+\\mathbf F_s+\\mathbf F_c)\\cdot d\\mathbf r=W_g+W_s+W_c</span><p>For an ideal fixed constraint, one can then set <i>W<sub>c</sub>=0</i>.</p>",
   "other": {
    "A": "<p>A constraint determines allowed geometry but does not replace all physical force work.</p>",
    "C": "<p>Work contributions add because integration and the dot product are linear. Multiplying works has units of energy cubed and no role here.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-22": {
   "answer": "C",
   "page": 9,
-  "why": "<p>For a conservative force,</p><span data-pending=\"1-14A-09-21\"></span><p>because the path returns to its initial configuration. The condition is equivalent to path independence in the ordinary domain considered.</p>",
+  "why": "<p>For a conservative force,</p><span class=\"fl-display\">\\oint \\mathbf F\\cdot d\\mathbf r=-\\Delta U=0</span><p>because the path returns to its initial configuration. The condition is equivalent to path independence in the ordinary domain considered.</p>",
   "other": {
    "A": "<p>Conservative closed-loop work cannot be positive; reversing the loop would change its sign and contradict path independence.</p>",
    "B": "<p>Dependence on path length is characteristic of forces such as constant kinetic friction, not conservative work.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The sign relation is</p><span data-pending=\"1-14A-10-23\"></span><p>Thus <i>+12 J=-(U<sub>B</sub>−U<sub>A</sub>)</i>, giving <i>U<sub>B</sub>−U<sub>A</sub>=-12 J</i>.</p>",
+  "why": "<p>The sign relation is</p><span class=\"fl-display\">W_{\\mathrm{cons},A\\to B}=U_A-U_B=-(U_B-U_A)</span><p>Thus <i>+12 J=-(U<sub>B</sub>−U<sub>A</sub>)</i>, giving <i>U<sub>B</sub>−U<sub>A</sub>=-12 J</i>.</p>",
   "other": {
    "A": "<p>Zero would apply only if the force did zero work or the endpoints had equal potential.</p>",
    "B": "<p>Adding a constant changes both <i>U<sub>A</sub></i> and <i>U<sub>B</sub></i> equally, so their difference remains fixed at <i>-12 J</i>.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 10,
-  "why": "<p>With upward height positive,</p><span data-pending=\"1-14A-10-24\"></span><p>Gravity would do <i>+58.8 J</i> of work, consistent with <i>W<sub>g</sub>=-Δ U<sub>g</sub></i>.</p>",
+  "why": "<p>With upward height positive,</p><span class=\"fl-display\">\\Delta U_g=mg\\Delta y=(2.00)(9.80)(-3.00)\\,\\mathrm{J}=-58.8\\,\\mathrm{J}</span><p>Gravity would do <i>+58.8 J</i> of work, consistent with <i>W<sub>g</sub>=-Δ U<sub>g</sub></i>.</p>",
   "other": {
    "B": "<p><i>6.00 J</i> incorrectly multiplies mass by distance without <i>g</i> and gives the wrong sign.</p>",
    "C": "<p><i>-6.00 J</i> has the downward sign but still omits gravitational acceleration.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-27": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Spring energy changes from</p><span data-pending=\"1-14A-11-18\"></span><p>to</p><span data-pending=\"1-14A-11-19\"></span><p>Thus <i>W<sub>s</sub>=U<sub>i-Uf</sub>=+8.00 J</i>. Relaxation releases stored potential energy.</p>",
+  "why": "<p>Spring energy changes from</p><span class=\"fl-display\">U_i=\\frac12 (200)(0.300)^2\\,\\mathrm{J}=9.00\\,\\mathrm{J}</span><p>to</p><span class=\"fl-display\">U_f=\\frac12 (200)(0.100)^2\\,\\mathrm{J}=1.00\\,\\mathrm{J}</span><p>Thus <i>W<sub>s</sub>=U<sub>i-Uf</sub>=+8.00 J</i>. Relaxation releases stored potential energy.</p>",
   "other": {
    "A": "<p><i>-4.00 J</i> contains both that factor error and the wrong work sign.</p>",
    "B": "<p><i>-8.00 J</i> is <i>Δ U<sub>s</sub></i>, not work by the spring.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Integrating attractive inverse-square force with <i>U(∞)=0</i> gives</p><span data-pending=\"1-14A-11-20\"></span><p>The negative value indicates that positive energy must be supplied to separate a bound pair to infinity.</p>",
+  "why": "<p>Integrating attractive inverse-square force with <i>U(∞)=0</i> gives</p><span class=\"fl-display\">U(r)=-\\frac{GMm}r</span><p>The negative value indicates that positive energy must be supplied to separate a bound pair to infinity.</p>",
   "other": {
    "A": "<p><i>+GMm/r</i> would give a repulsive radial force after applying <i>-dU/dr</i>, contrary to gravity.</p>",
    "C": "<p><i>-GMm/r<sup>2</sup></i> again has force rather than energy dimensions and differentiates to the wrong radial dependence.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-29": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Because <i>q<sub>1q2</sub>&gt;0</i>,</p><span data-pending=\"1-14A-12-18\"></span><p>As <i>r</i> increases, <i>U</i> decreases toward the chosen value <i>0</i> at infinity. The repulsive electric force does positive work during separation.</p>",
+  "why": "<p>Because <i>q<sub>1q2</sub>&gt;0</i>,</p><span class=\"fl-display\">U=\\frac{kq_1q_2}r&gt;0</span><p>As <i>r</i> increases, <i>U</i> decreases toward the chosen value <i>0</i> at infinity. The repulsive electric force does positive work during separation.</p>",
   "other": {
    "A": "<p>A negative potential energy occurs for unlike charges under this zero convention, not two positive charges.</p>",
    "B": "<p>Conservation of charge does not make potential energy constant; changing separation changes the interaction configuration.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Dotting the force with velocity gives</p><span data-pending=\"1-14A-15-18\"></span><p>It is nonpositive and represents the rate at which drag removes macroscopic kinetic energy from the object.</p>",
+  "why": "<p>Dotting the force with velocity gives</p><span class=\"fl-display\">P_d=(-b\\mathbf v)\\cdot \\mathbf v=-bv^2</span><p>It is nonpositive and represents the rate at which drag removes macroscopic kinetic energy from the object.</p>",
   "other": {
    "B": "<p><i>+bv<sup>2</sup></i> has the correct magnitude but would mean drag adds energy while opposing motion, contradicting the dot product.</p>",
    "C": "<p><i>bv</i> has force units, not power units, and the sign would be wrong for drag.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Starting from</p><span data-pending=\"1-14A-15-19\"></span><p>move <i>-Δ U</i> to the left:</p><span class=\"fl-display\">\\Delta(K+U)=W_{\\mathrm{nc}}</span><p>The sign of <i>W<sub>nc</sub></i> is the signed work on the chosen mechanical subsystem.</p>",
+  "why": "<p>Starting from</p><span class=\"fl-display\">\\Delta K=W_\\mathrm{cons}+W_\\mathrm{nc}=-\\Delta U+W_\\mathrm{nc}</span><p>move <i>-Δ U</i> to the left:</p><span class=\"fl-display\">\\Delta(K+U)=W_{\\mathrm{nc}}</span><p>The sign of <i>W<sub>nc</sub></i> is the signed work on the chosen mechanical subsystem.</p>",
   "other": {
    "A": "<p>The minus sign is not added a second time. A negative friction work directly produces a negative change in <i>K+U</i>.</p>",
    "B": "<p>Kinetic energy can change under either conservative or nonconservative work; the statement supplies no reason for it to remain zero.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-42": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Net work is</p><span data-pending=\"1-14A-15-21\"></span><p>Starting from rest, <i>K<sub>f</sub>=W<sub>net</sub>=13.6 J</i>. The result lies between zero and the frictionless value, as expected.</p>",
+  "why": "<p>Net work is</p><span class=\"fl-display\">W_\\mathrm{net}=mgh+W_f=[(1.00)(9.80)(2.00)-6.00]\\,\\mathrm{J}=13.6\\,\\mathrm{J}</span><p>Starting from rest, <i>K<sub>f</sub>=W<sub>net</sub>=13.6 J</i>. The result lies between zero and the frictionless value, as expected.</p>",
   "other": {
    "A": "<p><i>19.6 J=mgh</i> is the gravity work for the drop but ignores friction.</p>",
    "C": "<p><i>25.6 J</i> adds the magnitude of the negative friction work rather than its signed contribution.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-45": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Every interior point has the constant potential</p><span data-pending=\"1-14A-16-23\"></span><p>It matches the exterior result at the surface and has zero interior gradient, consistent with zero field.</p>",
+  "why": "<p>Every interior point has the constant potential</p><span class=\"fl-display\">\\Phi=-\\frac{GM}a</span><p>It matches the exterior result at the surface and has zero interior gradient, consistent with zero field.</p>",
   "other": {
    "A": "<p><i>-GM/r</i> applies outside the shell. Extending it inward would diverge at the center and incorrectly predict a nonzero field.</p>",
    "B": "<p>Gravity's potential is negative with the conventional zero at infinity; the positive sign would imply the wrong work needed for separation.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Because displacement A to B is along <b><i>E</i></b>,</p><span data-pending=\"1-14A-17-20\"></span><p>Electric potential decreases in the field direction.</p>",
+  "why": "<p>Because displacement A to B is along <b><i>E</i></b>,</p><span class=\"fl-display\">\\phi_B-\\phi_A=-\\mathbf E\\cdot \\Delta \\mathbf r=-(500)(0.200)\\,\\mathrm{V}=-100\\,\\mathrm{V}</span><p>Electric potential decreases in the field direction.</p>",
   "other": {
    "B": "<p><i>2500 V</i> divides field by distance instead of multiplying and also has the wrong sign.</p>",
    "C": "<p><i>-2500 V</i> retains that magnitude error even though it recognizes that potential falls along the field.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-47": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Moving along <b><i>E</i></b> gives <i>Δφ&lt;0</i>. Since <i>q&lt;0</i>,</p><span data-pending=\"1-14A-17-21\"></span><p>The electric force on a negative charge points opposite the field, so motion along the field is against the force and electric potential energy rises.</p>",
+  "why": "<p>Moving along <b><i>E</i></b> gives <i>Δφ&lt;0</i>. Since <i>q&lt;0</i>,</p><span class=\"fl-display\">\\Delta U=q\\Delta\\phi&gt;0</span><p>The electric force on a negative charge points opposite the field, so motion along the field is against the force and electric potential energy rises.</p>",
   "other": {
    "A": "<p>Electric fields generally do work. It is the magnetic force on a point charge that is always perpendicular to velocity.</p>",
    "B": "<p>Neither the final potential nor the charge is specified to make <i>U</i> zero.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 17,
-  "why": "<p>A cross product <b><i>v</i></b><i>×</i><b><i>B</i></b> is perpendicular to <b><i>v</i></b>. Hence</p><span data-pending=\"1-14A-18-16\"></span><p>The force can bend the trajectory while keeping speed and kinetic energy constant.</p>",
+  "why": "<p>A cross product <b><i>v</i></b><i>×</i><b><i>B</i></b> is perpendicular to <b><i>v</i></b>. Hence</p><span class=\"fl-display\">P_B=(q\\mathbf v\\times \\mathbf B)\\cdot \\mathbf v=0</span><p>The force can bend the trajectory while keeping speed and kinetic energy constant.</p>",
   "other": {
    "B": "<p>Magnetic field is a vector. In general electromagnetic descriptions it is associated with a vector potential, but that is not the zero-work reason.</p>",
    "C": "<p>A charged particle has ordinary kinetic energy <i>(1)/(2)mv<sup>2</sup></i>; magnetic deflection leaves it unchanged.</p>",
@@ -501,17 +501,17 @@ Feynman.add('1-14', 'answers', {
  },
  "FRQ-01": {
   "page": 21,
-  "why": "<p><b>(a)</b> For a constant force, endpoint displacement is sufficient:</p><span data-pending=\"1-14A-21-11\"></span><p><b>(b)</b> Add signed work contributions:</p><span data-pending=\"1-14A-21-12\"></span><p>The work-energy theorem gives</p><span data-pending=\"1-14A-21-13\"></span><p>The crate's kinetic energy increases even though the second force individually removes energy.</p><p><b>(c)</b> The magnitudes are</p><span data-pending=\"1-14A-21-14\"></span><p>Thus</p><span data-pending=\"1-14A-21-15\"></span><p>The acute angle confirms positive work.</p><p><b>(d)</b> A constant force can be taken outside the line integral, so <i>W=</i><b><i>F</i></b><i>·(</i><b><i>r</i></b><i><sub>f-</sub></i><b><i>r</i></b><i><sub>i</sub>)</i>; path length and mass do not enter. Endpoint displacement alone is insufficient when force varies along the path or when a nonconservative force's work depends on route.</p>",
+  "why": "<p><b>(a)</b> For a constant force, endpoint displacement is sufficient:</p><span class=\"fl-display\">W_a=\\mathbf F_a\\cdot \\Delta \\mathbf r=(12.0)(4.00)+(-5.00)(3.00)=(48.0-15.0)\\,\\mathrm{J}=33.0\\,\\mathrm{J}</span><p><b>(b)</b> Add signed work contributions:</p><span class=\"fl-display\">W_\\mathrm{net}=(33.0-18.0)\\,\\mathrm{J}=15.0\\,\\mathrm{J}</span><p>The work-energy theorem gives</p><span class=\"fl-display\">\\Delta K=W_\\mathrm{net}=+15.0\\,\\mathrm{J}</span><p>The crate's kinetic energy increases even though the second force individually removes energy.</p><p><b>(c)</b> The magnitudes are</p><span class=\"fl-display\">|\\mathbf F_a|=\\sqrt{12.0^2+(-5.00)^2}\\,\\mathrm{N}=13.0\\,\\mathrm{N},\\quad  |\\Delta \\mathbf r|=\\sqrt{4.00^2+3.00^2}\\,\\mathrm{m}=5.00\\,\\mathrm{m}</span><p>Thus</p><span class=\"fl-display\">\\cos\\theta=\\frac{33.0}{(13.0)(5.00)}\\approx0.5077,\\quad  \\theta\\approx59.5^\\circ</span><p>The acute angle confirms positive work.</p><p><b>(d)</b> A constant force can be taken outside the line integral, so <i>W=</i><b><i>F</i></b><i>·(</i><b><i>r</i></b><i><sub>f-</sub></i><b><i>r</i></b><i><sub>i</sub>)</i>; path length and mass do not enter. Endpoint displacement alone is insufficient when force varies along the path or when a nonconservative force's work depends on route.</p>",
   "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Dot-product setup (1); component products with signs (1); <i>33.0 J</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Adds signed work (1); <i>15.0 J</i> (1); identifies <i>Δ K</i> and sign (1)</td></tr><tr><th>(c)</th><td>3</td><td>Both magnitudes (1); cosine relation (1); <i>59.5°</i> and sign check (1)</td></tr><tr><th>(d)</th><td>3</td><td>Constant-force endpoint argument (1); mass explanation (1); valid insufficiency condition (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct use of <i>FΔ rcosθ</i> earns full credit if the angle is derived consistently. <b>Common errors:</b> Adding <i>-5</i> as <i>+5</i>; using total path length in place of displacement; treating the <i>-18 J</i> as a positive magnitude.</p>"
  },
  "FRQ-02": {
   "page": 22,
-  "why": "<p><b>(a)</b> With <i>x=t</i> and <i>y=t<sup>2</sup></i>,</p><span data-pending=\"1-14A-22-14\"></span><p>and</p><span data-pending=\"1-14A-22-15\"></span><p><b>(b)</b> The integrand is</p><span data-pending=\"1-14A-22-16\"></span><p>Therefore</p><span data-pending=\"1-14A-23-07\"></span><p><b>(c)</b> The cross-partial test gives</p><span data-pending=\"1-14A-23-08\"></span><p>They agree on the simply connected plane, so the field is conservative. Since <b><i>F</i></b><i>=-</i><b><i>∇</i></b> <i>U</i>,</p><span data-pending=\"1-14A-23-09\"></span><p>integrates to <i>U=-x<sup>2</sup>y+f(y)</i>. Matching</p><span data-pending=\"1-14A-23-10\"></span><p>gives <i>f'(y)=-3y<sup>2</sup></i>, hence</p><span data-pending=\"1-14A-23-11\"></span><p><b>(d)</b> The endpoints are <i>(0,0)</i> and <i>(1,1)</i>. Thus <i>U<sub>A</sub>=C</i> and <i>U<sub>B</sub>=C-2</i>, so</p><span data-pending=\"1-14A-23-12\"></span><p>Path independence follows from the single-valued potential on the plane.</p>",
+  "why": "<p><b>(a)</b> With <i>x=t</i> and <i>y=t<sup>2</sup></i>,</p><span class=\"fl-display\">\\frac{d\\mathbf r}{dt}=\\hat{\\mathbf i}+2t\\hat{\\mathbf j}</span><p>and</p><span class=\"fl-display\">\\mathbf F(t)=2t^3\\hat{\\mathbf i}+(t^2+3t^4)\\hat{\\mathbf j}</span><p><b>(b)</b> The integrand is</p><span class=\"fl-display\">\\mathbf F\\cdot \\frac{d\\mathbf r}{dt}=2t^3+2t(t^2+3t^4)=4t^3+6t^5</span><p>Therefore</p><span class=\"fl-display\">W=\\int_0^1(4t^3+6t^5)\\,dt=[t^4+t^6]_0^1=2.00\\,\\mathrm{J}</span><p><b>(c)</b> The cross-partial test gives</p><span class=\"fl-display\">\\frac{\\partial F_x}{\\partial y}=2x,\\quad  \\frac{\\partial F_y}{\\partial x}=2x</span><p>They agree on the simply connected plane, so the field is conservative. Since <b><i>F</i></b><i>=-</i><b><i>∇</i></b> <i>U</i>,</p><span class=\"fl-display\">\\frac{\\partial U}{\\partial x}=-2xy</span><p>integrates to <i>U=-x<sup>2</sup>y+f(y)</i>. Matching</p><span class=\"fl-display\">-\\frac{\\partial U}{\\partial y}=x^2+3y^2</span><p>gives <i>f'(y)=-3y<sup>2</sup></i>, hence</p><span class=\"fl-display\">U=-x^2y-y^3+C</span><p><b>(d)</b> The endpoints are <i>(0,0)</i> and <i>(1,1)</i>. Thus <i>U<sub>A</sub>=C</i> and <i>U<sub>B</sub>=C-2</i>, so</p><span class=\"fl-display\">W_{A\\to B}=U_A-U_B=2.00\\,\\mathrm{J}</span><p>Path independence follows from the single-valued potential on the plane.</p>",
   "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Path derivative (1); substitutes coordinates (1); both force components (1)</td></tr><tr><th>(b)</th><td>3</td><td>Dot product (1); correct integral (1); <i>2.00 J</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Cross-partial test (1); integrates one component (1); complete <i>U</i> (1)</td></tr><tr><th>(d)</th><td>3</td><td>Endpoint values (1); sign <i>UA-UB</i> (1); path-independence explanation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Integrating <i>dU=-</i><b><i>F</i></b><i>· d</i><b><i>r</i></b> in the opposite component order is equivalent. <b>Common errors:</b> Omitting the <i>2t</i> in <i>dy/dt</i>; using <i>W=Δ U</i>; declaring conservation from one computed path without a derivative or potential test.</p>"
  },
  "FRQ-03": {
   "page": 24,
-  "why": "<p><b>(a)</b> Net work is the area under the force-position graph:</p><span data-pending=\"1-14A-24-13\"></span><p><b>(b)</b> Initially,</p><span data-pending=\"1-14A-24-14\"></span><p>Thus <i>K<sub>f</sub>=K<sub>i+W</sub>=16.0 J</i>, and</p><span data-pending=\"1-14A-24-15\"></span><p><b>(c)</b> The average of this linear force over <i>0≤ x≤3</i> is</p><span data-pending=\"1-14A-24-16\"></span><p>Then <i>F<sub>avg</sub>Δ x=(5.00)(3.00)=15.0 J</i>, matching the integral.</p><p><b>(d)</b> The force reverses where <i>8.00-2.00x=0</i>, or <i>x=4.00 m</i>. It remains positive over the stated interval, so positive work and a speed increase are reasonable. Extrapolation beyond <i>x=4</i> would need the model to remain physically valid.</p>",
+  "why": "<p><b>(a)</b> Net work is the area under the force-position graph:</p><span class=\"fl-display\">W_\\mathrm{net}=\\int_0^3(8.00-2.00x)\\,dx=[8.00x-x^2]_0^3=(24.0-9.00)\\,\\mathrm{J}=15.0\\,\\mathrm{J}</span><p><b>(b)</b> Initially,</p><span class=\"fl-display\">K_i=\\frac12 (2.00)(1.00)^2\\,\\mathrm{J}=1.00\\,\\mathrm{J}</span><p>Thus <i>K<sub>f</sub>=K<sub>i+W</sub>=16.0 J</i>, and</p><span data-pending=\"1-14A-24-15\"></span><p><b>(c)</b> The average of this linear force over <i>0≤ x≤3</i> is</p><span data-pending=\"1-14A-24-16\"></span><p>Then <i>F<sub>avg</sub>Δ x=(5.00)(3.00)=15.0 J</i>, matching the integral.</p><p><b>(d)</b> The force reverses where <i>8.00-2.00x=0</i>, or <i>x=4.00 m</i>. It remains positive over the stated interval, so positive work and a speed increase are reasonable. Extrapolation beyond <i>x=4</i> would need the model to remain physically valid.</p>",
   "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Work integral (1); antiderivative (1); <i>15.0 J</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td><i>Ki</i> and <i>Kf</i> (1); speed relation (1); <i>4.00 m s-1</i></td></tr><tr><th>(1)</th></tr><tr><th>(c)</th><td>3</td><td>Endpoint forces (1); <i>5.00 N</i> (1); work check (1)</td></tr><tr><th>(d)</th><td>3</td><td>Solves <i>x=4.00 m</i> (1); sign over interval (1); model/scale discussion (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A trapezoid-area calculation for part (a) is fully valid because the force graph is linear. <b>Common errors:</b> Integrating with respect to time; setting final kinetic energy equal to work while forgetting <i>K<sub>i</sub></i>; taking <i>v=K/m</i>.</p>"
  },
  "FRQ-04": {
@@ -526,7 +526,7 @@ Feynman.add('1-14', 'answers', {
  },
  "FRQ-06": {
   "page": 27,
-  "why": "<p><b>(a)</b> The displacement of a block following a fixed smooth track is tangent to the track. The normal force is perpendicular to that tangent, so</p><span data-pending=\"1-14A-27-15\"></span><p>It nevertheless supplies radial acceleration and helps bend the velocity.</p><p><b>(b)</b> Choose gravitational potential zero at the loop bottom. The top is at height <i>2R</i>. Conservation gives</p><span data-pending=\"1-14A-27-16\"></span><p>so</p><span data-pending=\"1-14A-27-17\"></span><p>This expression requires <i>h≥2R</i> merely to reach the top.</p><p><b>(c)</b> At the top, inward is downward:</p><span data-pending=\"1-14A-28-10\"></span><p>Contact requires <i>N≥0</i>. At the threshold <i>N=0</i>, so</p><span data-pending=\"1-14A-28-11\"></span><p><b>(d)</b> Combine the threshold with energy:</p><span data-pending=\"1-14A-28-12\"></span><span data-pending=\"1-14A-28-13\"></span><p>Energy supplied the speed for an assumed track-following path, while radial dynamics determined whether the track could supply the necessary force without pulling the block.</p>",
+  "why": "<p><b>(a)</b> The displacement of a block following a fixed smooth track is tangent to the track. The normal force is perpendicular to that tangent, so</p><span class=\"fl-display\">dW_N=\\mathbf N\\cdot d\\mathbf r=0</span><p>It nevertheless supplies radial acceleration and helps bend the velocity.</p><p><b>(b)</b> Choose gravitational potential zero at the loop bottom. The top is at height <i>2R</i>. Conservation gives</p><span data-pending=\"1-14A-27-16\"></span><p>so</p><span data-pending=\"1-14A-27-17\"></span><p>This expression requires <i>h≥2R</i> merely to reach the top.</p><p><b>(c)</b> At the top, inward is downward:</p><span data-pending=\"1-14A-28-10\"></span><p>Contact requires <i>N≥0</i>. At the threshold <i>N=0</i>, so</p><span data-pending=\"1-14A-28-11\"></span><p><b>(d)</b> Combine the threshold with energy:</p><span data-pending=\"1-14A-28-12\"></span><span data-pending=\"1-14A-28-13\"></span><p>Energy supplied the speed for an assumed track-following path, while radial dynamics determined whether the track could supply the necessary force without pulling the block.</p>",
   "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Tangent displacement (1); normal force (1); zero dot product with directional role (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct height <i>2R</i> (1); energy equation (1); speed expression (1)</td></tr><tr><th>(c)</th><td>3</td><td>Radial equation (1); <i>N≥0</i> threshold (1); <i>vmin=√(gR)</i> (1)</td></tr><tr><th>(d)</th><td>3</td><td>Combines equations (1); <i>5R/2=3.00 m</i> (1); explains energy limitation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A force diagram with outward-positive signs earns full credit if the resulting contact condition is equivalent. <b>Common errors:</b> Setting <i>v<sub>t</sub>=0</i> at minimum release; using top height <i>R</i>; assuming energy conservation proves contact without checking <i>N</i>.</p>"
  },
  "FRQ-07": {
