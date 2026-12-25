@@ -21,7 +21,7 @@ Feynman.add('2-01', 'lessons', [
     "heading": "Why neutral matter can interact"
    },
    {
-    "body": "<p>Add the electric fields of the sources as vectors, and do the same for the magnetic fields. A particle with charge <span class=\"fl-inline\">q</span> and velocity <span class=\"fl-inline\">\\mathbf v</span> responds to the combined fields at its own position and time according to the Lorentz force law.</p><span class=\"fl-display\">\\mathbf F=q(\\mathbf E+\\mathbf v\\times\\mathbf B).</span><p>The electric term can accelerate a particle initially at rest. The magnetic term vanishes then. When the particle moves, the magnetic force is perpendicular to its velocity, so it changes the direction of the momentum without directly doing work.</p>",
+    "body": "<p>Add the electric fields of the sources as vectors, and do the same for the magnetic fields. A particle with charge <span class=\"fl-inline\">q</span> and velocity <span class=\"fl-inline\">\\mathbf v</span> responds to the combined fields at its own position and time according to the Lorentz force law.</p><span class=\"fl-display\">\\mathbf F=q(\\mathbf E+\\mathbf v\\times\\mathbf B).</span><p>The electric term can accelerate a particle initially at rest. The magnetic term vanishes then. When the particle moves, the magnetic force is perpendicular to its velocity, so it changes the direction of the momentum without directly doing work.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"424\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii01-forces.svg\" alt=\"For velocity and electric field to the right and magnetic field out of the page, a positive charge feels the electric force to the right and the magnetic force down. The diagonal total and both components reverse for a negative charge.\"></button><figcaption>The diagonal is the total force. The orange electric force and the green magnetic force both reverse when the charge changes sign.</figcaption></figure>",
     "heading": "Combining fields at the position of a charge"
    },
    {
@@ -46,7 +46,7 @@ Feynman.add('2-01', 'lessons', [
     "answer": "<p>The nonzero forces have equal magnitudes and opposite directions because the charges have opposite signs. If both particles are at rest or move along the field, the cross product vanishes and both forces are zero. For nonzero forces the electron’s smaller mass gives a much larger acceleration at low speeds.</p>"
    },
    {
-    "body": "<p>A magnetic field does not push every nearby charge. The magnetic term requires motion relative to the chosen frame, and it remains perpendicular to the instantaneous velocity. Another error is to say the field depends on the test charge. In the test-particle idealization the sources determine the field; changing the test charge changes the sampled force in proportion to that charge without redefining the background field.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-01T-07-16.webp\" alt=\"Lorentz Force Vectors · + · direction is tangent; density represents magnitude\"></button><figcaption>Electric and magnetic force components combine for positive and negative moving charges.</figcaption></figure>",
+    "body": "<p>A magnetic field does not push every nearby charge. The magnetic term requires motion relative to the chosen frame, and it remains perpendicular to the instantaneous velocity. Another error is to say the field depends on the test charge. In the test-particle idealization the sources determine the field; changing the test charge changes the sampled force in proportion to that charge without redefining the background field.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
    }
@@ -70,7 +70,7 @@ Feynman.add('2-01', 'lessons', [
     "heading": "Separating a magnetic contribution"
    },
    {
-    "body": "<p>An arrow drawn to scale records direction and magnitude at its tail. A field line is a curve whose tangent follows the field at each point. Drawing extra curves between existing ones changes the picture while leaving the field intact. Relative crowding can encode strength when a consistent convention is given.</p>",
+    "body": "<p>An arrow drawn to scale records direction and magnitude at its tail. A field line is a curve whose tangent follows the field at each point. Drawing extra curves between existing ones changes the picture while leaving the field intact. Relative crowding can encode strength when a consistent convention is given.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"386\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii01-field.svg\" alt=\"In the left panel the vector at twice the radius has one quarter of the length. In the right panel radial field lines have outward tangents at every point.\"></button><figcaption>Two representations of the field of one positive point charge. The short arrows at twice the radius are a quarter as long. The continuous curves show direction.</figcaption></figure>",
     "heading": "Reading arrows and field lines"
    },
    {
@@ -99,7 +99,7 @@ Feynman.add('2-01', 'lessons', [
     "answer": "<p><b>Answer.</b> Yes. The selected starting lines and overall number of curves are conventional. Both drawings are faithful if their tangents match the vector direction and their relative density encodes strength consistently.</p>"
    },
    {
-    "body": "<p>Field lines are not trajectories in general. A massive charged particle has inertia, and a magnetic force depends on velocity, so its path need not follow either electric or magnetic field lines. Lines also do not collide or exert forces on one another; those phrases are only visual shorthand for properties of the underlying vector function.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-01T-10-12.webp\" alt=\"Field Arrows Lines · + · direction is tangent; density represents magnitude\"></button><figcaption>Arrow samples and tangent field lines encode one vector field in complementary ways.</figcaption></figure>",
+    "body": "<p>Field lines are not trajectories in general. A massive charged particle has inertia, and a magnetic force depends on velocity, so its path need not follow either electric or magnetic field lines. Lines also do not collide or exert forces on one another; those phrases are only visual shorthand for properties of the underlying vector function.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
    }
@@ -123,7 +123,7 @@ Feynman.add('2-01', 'lessons', [
     "heading": "Flux through a surface"
    },
    {
-    "body": "<p>Follow a directed path <span class=\"fl-inline\">C</span>. On each small segment, only the component along the tangent contributes to the line integral. When the path closes, we call the result circulation.</p><span class=\"fl-display\">\\Gamma_A=\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell.</span><p>Reversing the walk changes every tangent sign. A uniform field gives zero circulation on a closed path because the directed displacements sum to zero. A field varying along the path can weight opposite displacements differently.</p>",
+    "body": "<p>Follow a directed path <span class=\"fl-inline\">C</span>. On each small segment, only the component along the tangent contributes to the line integral. When the path closes, we call the result circulation.</p><span class=\"fl-display\">\\Gamma_A=\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell.</span><p>Reversing the walk changes every tangent sign. A uniform field gives zero circulation on a closed path because the directed displacements sum to zero. A field varying along the path can weight opposite displacements differently.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"361\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii01-projections.svg\" alt=\"A vector with components 3 tangent to a patch and 4 along its normal contributes only 4 to flux per unit area. Circulation around a square samples the component along each directed edge.\"></button><figcaption>Flux samples the component along the surface normal. Circulation follows the arrows on the rim. The dot inside a circle marks a normal pointing toward you.</figcaption></figure>",
     "heading": "Circulation around a loop"
    },
    {
@@ -152,7 +152,7 @@ Feynman.add('2-01', 'lessons', [
     "answer": "<p><b>Answer.</b> No. Whatever enters through one side leaves through the opposite side. The closed-surface flux cancels to zero even though the field and the flux through individual faces are nonzero.</p>"
    },
    {
-    "body": "<p>Flux is not necessarily the flow of a substance. For a fluid velocity field it can represent volume flow rate, but for an electric field it is a mathematical surface integral with different units. Circulation also need not mean material circulating. Its value is defined by tangent projection and orientation for any vector field.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-01T-12-18.webp\" alt=\"Flux Closed Surface · closed surface + · outward normal fixes the sign of flux\"></button><figcaption>Signed normal components add to electric flux through open and closed surfaces.</figcaption></figure>",
+    "body": "<p>Flux is not necessarily the flow of a substance. For a fluid velocity field it can represent volume flow rate, but for an electric field it is a mathematical surface integral with different units. Circulation also need not mean material circulating. Its value is defined by tangent projection and orientation for any vector field.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
    }
