@@ -632,7 +632,7 @@ Feynman.add('1-32', 'practice', {
    "id": "FRQ-05",
    "page": 19,
    "title": "Harmonic charge and notation",
-   "prompt": "<p>A charge oscillates as <i>x=x<sub>0</sub>cosω t</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>mean(a<sup>2</sup>)</i> and average radiated power.</p><p><b>(b)</b> <b>[3 points]</b> If frequency triples and displacement amplitude halves, find the power ratio.</p><p><b>(c)</b> <b>[3 points]</b> Rewrite <i>P=2e<sub>hist</sub><sup>2</sup>a<sup>2</sup>/(3c<sup>3</sup>)</i> fully in SI.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the frequency scaling need not describe a fixed-input-power antenna.</p>",
+   "prompt": "<p>A charge oscillates as <i>x=x<sub>0</sub>cosω t</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive the cycle mean square acceleration <span class=\"fl-inline\">\\langle a^2\\rangle</span> and the average radiated power.</p><p><b>(b)</b> <b>[3 points]</b> If frequency triples and displacement amplitude halves, find the power ratio.</p><p><b>(c)</b> <b>[3 points]</b> Rewrite <i>P=2e<sub>hist</sub><sup>2</sup>a<sup>2</sup>/(3c<sup>3</sup>)</i> fully in SI.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the frequency scaling need not describe a fixed-input-power antenna.</p>",
    "section": "2"
   },
   {

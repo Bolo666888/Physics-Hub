@@ -702,7 +702,7 @@ Feynman.add('1-28', 'practice', {
    "id": "FRQ-15",
    "page": 17,
    "title": "Phase noise and partial coherence",
-   "prompt": "<p>Two equal sources each give intensity <i>I<sub>0</sub></i>. Their relative phase has average <i>mean(e<sup>iδ</sup>)=γ</i>.</p><p><b>(a) (3 points)</b> Derive the averaged intensity in terms of <i>Reγ</i>.</p><p><b>(b) (3 points)</b> If <i>|γ|=0.70</i>, find maximum, minimum, and visibility as controllable mean phase is scanned.</p><p><b>(c) (3 points)</b> Explain why independent random phase gives <i>2I<sub>0</sub></i> rather than zero.</p><p><b>(d) (3 points)</b> Design measurements that distinguish partial coherence from unequal amplitude and polarization mismatch.</p>",
+   "prompt": "<p>Two equal sources each give intensity <i>I<sub>0</sub></i>. Let <span class=\"fl-inline\">\\delta</span> be their relative phase and <span class=\"fl-inline\">\\gamma=\\langle e^{i\\delta}\\rangle</span> the mean of the corresponding unit phasor.</p><p><b>(a) (3 points)</b> Derive the averaged intensity in terms of <i>Reγ</i>.</p><p><b>(b) (3 points)</b> If <i>|γ|=0.70</i>, find maximum, minimum, and visibility as controllable mean phase is scanned.</p><p><b>(c) (3 points)</b> Explain why independent random phase gives <i>2I<sub>0</sub></i> rather than zero.</p><p><b>(d) (3 points)</b> Design measurements that distinguish partial coherence from unequal amplitude and polarization mismatch.</p>",
    "section": "4"
   },
   {

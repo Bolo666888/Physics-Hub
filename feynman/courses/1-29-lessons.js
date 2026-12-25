@@ -308,7 +308,7 @@ Feynman.add('1-29', 'lessons', [
     "heading": "Step 5: add phasors"
    },
    {
-    "body": "<p>For a linear power detector observing a sinusoid, output is proportional to <i>A<sub>R</sub><sup>2</sup></i>. If an absolute vacuum irradiance is requested, use <i>mean(S)=½cε<sub>0</sub>E<sub>0</sub><sup>2</sup></i>. If a normalized answer is requested, divide by a clearly named reference such as one-source intensity. Do not silently change the normalization from one source to the incoherent sum of two sources.</p>",
+    "body": "<p>For a linear power detector observing a sinusoid, output is proportional to <i>A<sub>R</sub><sup>2</sup></i>. If an absolute vacuum irradiance is requested, use <span class=\"fl-inline\">\\langle S\\rangle=\\tfrac12 c\\epsilon_0E_0^2</span> for a sinusoid with peak field <span class=\"fl-inline\">E_0</span>. If a normalized answer is requested, divide by a clearly named reference such as one-source intensity. Do not silently change the normalization from one source to the incoherent sum of two sources.</p>",
     "heading": "Step 6: convert the resultant to the detector output"
    },
    {
