@@ -416,17 +416,17 @@ Feynman.add('2-29', 'lessons', [
   "page": 16,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> A singly charged particle with momentum <i>p</i> enters perpendicular to uniform <i>B</i>. Find orbit radius.</p><p><b>Plan.</b> Use curvature without assuming nonrelativistic momentum.</p><p><b>Solution.</b> <i>R=p/(|q|B)</i>.</p><p><b>Interpretation.</b> The relation remains valid relativistically because <i>p=γ mv</i>.</p><p><b>Verification.</b> Increasing field tightens curvature.</p><p><b>Extension.</b> Determine curvature sense from the sign of charge.</p>",
+    "body": "<p><b>Problem.</b> A singly charged particle with momentum <span class=\"fl-inline\">p</span> enters a uniform magnetic field perpendicularly. Find its radius and bending direction.</p><p><b>Solution.</b> The field does no work. As the momentum turns through a small angle <span class=\"fl-inline\">d\\theta</span>, its change has magnitude <span class=\"fl-inline\">p\\,d\\theta</span>. Use <span class=\"fl-inline\">d\\theta/dt=v/R</span> in the force law.</p><span class=\"fl-display\">\\frac{pv}{R}=|q|vB,\\qquad R=\\frac{p}{|q|B}=\\frac{p}{eB}.</span><p>The result holds with <span class=\"fl-inline\">p=\\gamma mv</span>. Doubling <span class=\"fl-inline\">B</span> halves the radius at fixed momentum.</p><p><b>Direction check.</b> For <span class=\"fl-inline\">\\mathbf v</span> along <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">\\mathbf B</span> along <span class=\"fl-inline\">+z</span>, <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> points along <span class=\"fl-inline\">-y</span>. A positive charge bends toward <span class=\"fl-inline\">-y</span>, a negative one toward <span class=\"fl-inline\">+y</span>.</p>",
     "heading": "Worked Example 1 - Radius from momentum",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A particle has <i>v<sub>∥</sub></i> and <i>p<sub>⊥</sub></i> in uniform <i>B</i>.</p><p><b>Plan.</b> Combine cyclotron period with unchanged parallel motion.</p><p><b>Solution.</b> <i>R=p<sub>⊥</sub> /(|q|B)</i> and pitch <i>h=v<sub>∥</sub> (2πγ m/|q|B)</i>.</p><p><b>Interpretation.</b> Parallel and perpendicular motions separate.</p><p><b>Verification.</b> Pitch vanishes when <i>v<sub>∥</sub> =0</i>.</p><p><b>Extension.</b> Compare positive and negative charges.</p>",
+    "body": "<p><b>Problem.</b> A particle has parallel velocity <span class=\"fl-inline\">v_\\parallel</span> and transverse momentum <span class=\"fl-inline\">p_\\perp</span> in a uniform magnetic field. Find its orbit radius and axial advance per turn.</p><p><b>Solution.</b> The field leaves the parallel momentum and total speed unchanged. Only <span class=\"fl-inline\">\\mathbf p_\\perp</span> turns. For a nonzero transverse component,</p><span class=\"fl-display\">R=\\frac{p_\\perp}{|q|B},\\qquad T=\\frac{2\\pi R}{v_\\perp}=\\frac{2\\pi\\gamma m}{|q|B}.</span><span class=\"fl-display\">h=v_\\parallel T=\\frac{2\\pi p_\\parallel}{|q|B}.</span><p><b>Check.</b> Setting <span class=\"fl-inline\">v_\\parallel=0</span> gives a circle. Reversing the sign of the charge at fixed momentum and mass reverses the sense of rotation while keeping the radius and signed axial advance per turn unchanged.</p>",
     "heading": "Worked Example 2 - Helix pitch",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A detector lies distance <i>x</i> from the entrance along the field boundary.</p><p><b>Plan.</b> Identify <i>x</i> as orbit diameter.</p><p><b>Solution.</b> <i>p=|q|Bx/2</i>.</p><p><b>Interpretation.</b> Position becomes a calibrated momentum coordinate.</p><p><b>Verification.</b> Opposite signs appear on opposite sides.</p><p><b>Extension.</b> Propagate detector-width uncertainty.</p>",
+    "body": "<p><b>Problem.</b> A beam enters normally across a straight boundary into a uniform perpendicular magnetic field. After a semicircle the particle strikes a detector a distance <span class=\"fl-inline\">x</span> along that boundary. Infer its momentum and the effect of detector uncertainty.</p><p><b>Solution.</b> The entry and return points are opposite ends of a diameter. Substitute <span class=\"fl-inline\">R=x/2</span> into the bending law.</p><span class=\"fl-display\">p=\\frac{|q|Bx}{2},\\qquad \\sigma_p=\\frac{|q|B}{2}\\sigma_x.</span><p>For known <span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">|q|</span>, the fractional uncertainty is <span class=\"fl-inline\">\\sigma_x/x</span>. Opposite charge signs land on opposite sides of the entrance.</p><p><b>Extension.</b> If the hit position is uniform across a detector element of width <span class=\"fl-inline\">w</span>, its standard deviation is <span class=\"fl-inline\">w/\\sqrt{12}</span>. A <span class=\"fl-inline\">1.0\\,\\mathrm{mm}</span> element at <span class=\"fl-inline\">x=100\\,\\mathrm{mm}</span> gives <span class=\"fl-inline\">\\sigma_p/p\\simeq0.29\\%</span> from this effect alone.</p>",
     "heading": "Worked Example 3 - Semicircle spectrometer",
     "kind": "example"
    },
@@ -469,13 +469,13 @@ Feynman.add('2-29', 'lessons', [
     "body": "<p><b>Question.</b> Can a static magnetic field change a particle's kinetic energy?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Its force is perpendicular to velocity, so magnetic power <i>q</i> <b><i>v</i></b> <i>·(</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i> is zero.</p>"
+    "answer": "<p><b>Answer.</b> No. The magnetic power is <span class=\"fl-inline\">q\\mathbf v\\cdot(\\mathbf v\\times\\mathbf B)=0</span>. The field can turn the momentum without changing the speed. A simultaneous electric field can do work.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why is curvature a momentum analyzer?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The radius is <i>p<sub>⊥</sub> /(|q|B)</i>, valid even when <i>p≠ mv</i>.</p>"
+    "answer": "<p><b>Answer.</b> For a known charge magnitude and field, the measured radius gives <span class=\"fl-inline\">p_\\perp=|q|BR</span>. A perpendicular beam has <span class=\"fl-inline\">p_\\perp=p</span>, so the instrument measures total momentum even at relativistic speeds.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can two opposite electrostatic fringe impulses fail to cancel?</p>",
