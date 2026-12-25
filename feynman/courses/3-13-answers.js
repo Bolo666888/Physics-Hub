@@ -202,51 +202,51 @@ Feynman.add('3-13', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The defect matching equation fixes the complex amplitude; its absolute square is the reflection probability. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">C_0=1+\\beta=\\gamma</span> at the shifted site. Substituting the neighbors and <span class=\"fl-inline\">E-E_0=-2A\\cos(kb)</span> leaves</p><span class=\"fl-display\">2iA\\sin(kb)\\,\\beta=F(1+\\beta).</span><p>Collecting the terms in <span class=\"fl-inline\">\\beta</span> gives <span class=\"fl-inline\">\\beta=-F/[F-2iA\\sin(kb)]</span>. The reflected probability is the squared magnitude of this complex ratio.</p>",
   "other": {
-   "A": "<p>That real expression is <i>R=|β|<sup>2</sup></i>, not <i>β</i> itself. The defect matching equation fixes the complex amplitude; its absolute square is the reflection probability.</p>",
-   "B": "<p>The scattering amplitude must depend on <i>k</i> through <i>sin(kb)</i>. The defect matching equation fixes the complex amplitude; its absolute square is the reflection probability.</p>",
-   "D": "<p>A bare Bloch phase ignores the defect strength and matching equation. The defect matching equation fixes the complex amplitude; its absolute square is the reflection probability.</p>"
+   "A": "<p>That real expression is <i>R=|β|<sup>2</sup></i>, not <i>β</i> itself.</p>",
+   "B": "<p>An energy shift cannot be added to a dimensionless one. The scattering solution also depends on the wave number.</p>",
+   "D": "<p>A bare Bloch phase ignores the defect strength and matching equation.</p>"
   }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 10,
-  "why": "<p>A Hermitian elastic one-channel defect conserves current, and identical leads share speed. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>For real <span class=\"fl-inline\">F</span> and identical leads, put <span class=\"fl-inline\">s=2A\\sin(kb)</span>. The squared amplitudes give</p><span class=\"fl-display\">R=\\frac{F^2}{F^2+s^2},\\qquad T=\\frac{s^2}{F^2+s^2}.</span><p>Their numerators add to the common denominator, so the outgoing flux accounts for the full incident flux. With <span class=\"fl-inline\">F=0</span> the entire flux is transmitted.</p>",
   "other": {
-   "A": "<p><i>R-T=1</i> already fails the zero-defect limit <i>R=0</i>, <i>T=1</i>. A Hermitian elastic one-channel defect conserves current, and identical leads share speed.</p>",
-   "B": "<p><i>R+T=|F| F</i> has energy units, so it cannot equal a dimensionless probability sum. A Hermitian elastic one-channel defect conserves current, and identical leads share speed.</p>",
-   "D": "<p><i>R=T=1 R=T=1</i> would double the incident flux. A Hermitian elastic one-channel defect conserves current, and identical leads share speed.</p>"
+   "A": "<p><i>R-T=1</i> already fails the zero-defect limit <i>R=0</i>, <i>T=1</i>.</p>",
+   "B": "<p>The energy <span class=\"fl-inline\">|F|</span> has units, whereas the sum of current fractions is dimensionless.</p>",
+   "D": "<p>Unit reflection and unit transmission together would require twice the available incident current.</p>"
   }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The decaying hyperbolic solution lies outside the propagating cosine band. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">u=\\kappa b&gt;0</span> for the decaying tail. The bulk equation gives <span class=\"fl-inline\">E-E_0=-2A\\cosh u</span>, while matching requires <span class=\"fl-inline\">F=-2A\\sinh u</span>. Eliminate <span class=\"fl-inline\">u</span> with <span class=\"fl-inline\">\\cosh^2u-\\sinh^2u=1</span>.</p><span class=\"fl-display\">(E-E_0)^2=4A^2+F^2.</span><p>Only the negative root lies below the lower band edge, as an attractive shift requires.</p>",
   "other": {
-   "A": "<p>Real <i>k</i> in the band produces an extended propagating state, not a normalizable impurity state. The decaying hyperbolic solution lies outside the propagating cosine band.</p>",
-   "B": "<p>The plus square-root energy is the repulsive above-band state for <i>F&gt;0</i>. The decaying hyperbolic solution lies outside the propagating cosine band.</p>",
-   "C": "<p><i>E<sub>0</sub>+F</i> is only a strong-defect approximation, not the exact eigenvalue. The decaying hyperbolic solution lies outside the propagating cosine band.</p>"
+   "A": "<p>Real <i>k</i> in the band produces an extended propagating state, not a normalizable impurity state.</p>",
+   "B": "<p>The plus square-root energy is the repulsive above-band state for <i>F&gt;0</i>.</p>",
+   "C": "<p><i>E<sub>0</sub>+F</i> is only a strong-defect approximation, not the exact eigenvalue.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Imaginary wave number produces exponential behavior, and normalizability selects decay away from the defect. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Use the outward form <span class=\"fl-inline\">e^{ik|n|b}</span> so both sides use the distance from the origin. With <span class=\"fl-inline\">k=i\\kappa</span> this becomes <span class=\"fl-inline\">e^{-\\kappa |n|b}</span>. For <span class=\"fl-inline\">\\kappa&gt;0</span> the sum of squared amplitudes converges and <span class=\"fl-inline\">E=E_0-2A\\cosh(\\kappa b)</span> lies below the band.</p>",
   "other": {
-   "A": "<p>A real Brillouin-zone <i>k</i> gives oscillatory propagation rather than exponential localization. Imaginary wave number produces exponential behavior, and normalizability selects decay away from the defect.</p>",
-   "C": "<p>Using one sign of imaginary <i>k</i> on both spatial halves makes one tail grow; the signs must point away from the defect. Imaginary wave number produces exponential behavior, and normalizability selects decay away from the defect.</p>",
-   "D": "<p>Analytic continuation is precisely how the decaying lattice solution is obtained. Imaginary wave number produces exponential behavior, and normalizability selects decay away from the defect.</p>"
+   "A": "<p>A real Brillouin-zone <i>k</i> gives oscillatory propagation rather than exponential localization.</p>",
+   "C": "<p>With the absolute distance in the exponent, a negative imaginary part produces exponential growth on <b>both</b> sides.</p>",
+   "D": "<p>Analytic continuation is precisely how the decaying lattice solution is obtained.</p>"
   }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 11,
-  "why": "<p>A bound-state pole must satisfy the same Hamiltonian and physical boundary conditions. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>At a physical bound-state pole the matching equations have a nonzero solution even after the incoming wave is set to zero. The outgoing waves have continued into decaying tails. This gives a normalizable eigenstate of the same defect Hamiltonian.</p>",
   "other": {
-   "B": "<p>A denominator zero on a growing branch violates the bound-state boundary condition. A bound-state pole must satisfy the same Hamiltonian and physical boundary conditions.</p>",
-   "C": "<p>At a pole the scattering representation is singular; it does not require both physical probabilities to vanish. A bound-state pole must satisfy the same Hamiltonian and physical boundary conditions.</p>",
-   "D": "<p>A reciprocal-lattice relabeling is not a defect-induced spectral pole. A bound-state pole must satisfy the same Hamiltonian and physical boundary conditions.</p>"
+   "B": "<p>A denominator zero on a growing branch violates the bound-state boundary condition.</p>",
+   "C": "<p>At a pole the scattering representation is singular; it does not require both physical probabilities to vanish.</p>",
+   "D": "<p>A reciprocal-lattice relabeling is not a defect-induced spectral pole.</p>"
   }
  },
  "MCQ-26": {
@@ -452,51 +452,51 @@ Feynman.add('3-13', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The defect matching equation fixes the complex amplitude; its absolute square is the reflection probability. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>With <span class=\"fl-inline\">F=0</span> the chain is periodic through the origin. The matching equation becomes <span class=\"fl-inline\">2iA\\sin(kb)\\,\\beta=0</span>. Inside the band the prefactor is nonzero, forcing <span class=\"fl-inline\">\\beta=0</span> and <span class=\"fl-inline\">\\gamma=1</span>. At an exact band edge the incoming flux would vanish.</p>",
   "other": {
-   "B": "<p>Substituting <i>F=0</i> makes the numerator vanish, so <i>β</i> cannot become one. The defect matching equation fixes the complex amplitude; its absolute square is the reflection probability.</p>",
-   "C": "<p>Zero defect removes rather than creates a scattering pole, so <i>β</i> cannot diverge. The defect matching equation fixes the complex amplitude; its absolute square is the reflection probability.</p>",
-   "D": "<p><i>β</i> is the reflected amplitude, not the transmitted probability. The defect matching equation fixes the complex amplitude; its absolute square is the reflection probability.</p>"
+   "B": "<p>Substituting <i>F=0</i> makes the numerator vanish, so <i>β</i> cannot become one.</p>",
+   "C": "<p>Zero defect removes rather than creates a scattering pole, so <i>β</i> cannot diverge.</p>",
+   "D": "<p><i>β</i> is the reflected amplitude, not the transmitted probability.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 19,
-  "why": "<p>A Hermitian elastic one-channel defect conserves current, and identical leads share speed. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>With the same density normalization, a traveling wave carries current proportional to its group velocity times its squared amplitude. Thus <span class=\"fl-inline\">T=(|v_{\\rm out}|/|v_{\\rm in}|)|\\gamma|^2</span>. A local defect leaves the two leads identical, giving equal speeds at the same energy and a ratio of one.</p>",
   "other": {
-   "A": "<p>Velocity is essential to probability current in general interfaces. A Hermitian elastic one-channel defect conserves current, and identical leads share speed.</p>",
-   "C": "<p>Only band-edge states are stationary; generic incident and transmitted waves move. A Hermitian elastic one-channel defect conserves current, and identical leads share speed.</p>",
-   "D": "<p>The defect does not set every channel velocity to an arbitrary unit value. A Hermitian elastic one-channel defect conserves current, and identical leads share speed.</p>"
+   "A": "<p>Velocity is essential to probability current in general interfaces.</p>",
+   "C": "<p>A stationary scattering state can carry current. The velocity vanishes at the band edges, where ordinary incident flux ratios need special care.</p>",
+   "D": "<p>The defect does not set every channel velocity to an arbitrary unit value.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The decaying hyperbolic solution lies outside the propagating cosine band. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>For <span class=\"fl-inline\">|F|\\ll A</span>, expand the bound energy about zero shift.</p><span class=\"fl-display\">E_b=E_0-\\sqrt{4A^2+F^2}\\simeq E_0-2A-\\frac{F^2}{4A}.</span><p>The last term is negative and tends to zero quadratically. The state approaches the bottom of the band from below.</p>",
   "other": {
-   "B": "<p>The upper edge belongs to the positive-<i>F</i> alternating branch, not weak negative <i>F</i>. The decaying hyperbolic solution lies outside the propagating cosine band.</p>",
-   "C": "<p>The binding energy vanishes at the lower edge, not at the band center. The decaying hyperbolic solution lies outside the propagating cosine band.</p>",
-   "D": "<p>The level remains finite rather than running to negative infinity as <i>F→0<sup>−</sup></i>. The decaying hyperbolic solution lies outside the propagating cosine band.</p>"
+   "B": "<p>The upper edge belongs to the positive-<i>F</i> alternating branch, not weak negative <i>F</i>.</p>",
+   "C": "<p>The binding energy vanishes at the lower edge, not at the band center.</p>",
+   "D": "<p>The level remains finite rather than running to negative infinity as <i>F→0<sup>−</sup></i>.</p>"
   }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Imaginary wave number produces exponential behavior, and normalizability selects decay away from the defect. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>In the shallow limit <span class=\"fl-inline\">2A\\sinh(\\kappa b)=|F|</span> reduces to <span class=\"fl-inline\">2A\\kappa b\\simeq|F|</span>. The amplitude decay length is therefore</p><span class=\"fl-display\">\\xi=1/\\kappa\\simeq2Ab/|F|.</span><p>Halving a small attraction roughly doubles the distance over which the amplitude falls by a factor of <span class=\"fl-inline\">e</span>.</p>",
   "other": {
-   "A": "<p>Weak attraction gives <i>κ→0</i> and therefore a diverging localization length <i>1/κ</i>. Imaginary wave number produces exponential behavior, and normalizability selects decay away from the defect.</p>",
-   "B": "<p>Localization length changes continuously with <i>F</i>. Imaginary wave number produces exponential behavior, and normalizability selects decay away from the defect.</p>",
-   "C": "<p>The decay length is a real positive spatial scale on the physical branch. Imaginary wave number produces exponential behavior, and normalizability selects decay away from the defect.</p>"
+   "A": "<p>Weak attraction gives <i>κ→0</i> and therefore a diverging localization length <i>1/κ</i>.</p>",
+   "B": "<p>Localization length changes continuously with <i>F</i>.</p>",
+   "C": "<p>The decay length is a real positive spatial scale on the physical branch.</p>"
   }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 20,
-  "why": "<p>A bound-state pole must satisfy the same Hamiltonian and physical boundary conditions. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Check the sign of <span class=\"fl-inline\">\\operatorname{Im}k</span> in the outward factor <span class=\"fl-inline\">e^{ik|n|b}</span>. Only a positive imaginary part makes both tails decay. Then verify the sign of <span class=\"fl-inline\">F</span> in <span class=\"fl-inline\">F=2iA\\sin(kb)</span> to distinguish the lower and upper bound states.</p>",
   "other": {
-   "A": "<p>Every complex root still requires a normalizability and sheet test. A bound-state pole must satisfy the same Hamiltonian and physical boundary conditions.</p>",
-   "B": "<p>Real <i>k</i> inside the band describes scattering continuum states rather than a bound pole. A bound-state pole must satisfy the same Hamiltonian and physical boundary conditions.</p>",
-   "C": "<p>The defect equation is the condition that connects the pole to the Hamiltonian and cannot be discarded. A bound-state pole must satisfy the same Hamiltonian and physical boundary conditions.</p>"
+   "A": "<p>Every complex root still requires a normalizability and sheet test.</p>",
+   "B": "<p>Real <i>k</i> inside the band describes scattering continuum states rather than a bound pole.</p>",
+   "C": "<p>The defect equation is the condition that connects the pole to the Hamiltonian and cannot be discarded.</p>"
   }
  },
  "FRQ-01": {

@@ -243,57 +243,62 @@ Feynman.add('3-13', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What is the reflection amplitude for one defect?</p>",
+   "prompt": "<p>For hopping <span class=\"fl-inline\">-A</span>, a site shift <span class=\"fl-inline\">F</span> at <span class=\"fl-inline\">n=0</span> and unit incidence <span class=\"fl-inline\">e^{iknb}</span> from the left, what is the reflected amplitude multiplying <span class=\"fl-inline\">e^{-iknb}</span>?</p>",
    "choices": [
-    "The real probability formula <i>F<sup>2</sup>/[F<sup>2</sup>+4A<sup>2</sup>sin<sup>2</sup>(kb)]</i>",
-    "<i>β=1+F</i> independent of <i>k</i>",
-    "<i>β=-F/[F-2iAsin(kb)]</i>",
-    "<i>β=e<sup>ikb</sup></i> for every <i>F</i>"
-   ]
+    "<span class=\"fl-inline\">\\dfrac{F^2}{F^2+4A^2\\sin^2(kb)}</span>",
+    "<span class=\"fl-inline\">1+F</span>",
+    "<span class=\"fl-inline\">\\dfrac{-F}{F-2iA\\sin(kb)}</span>",
+    "<span class=\"fl-inline\">e^{ikb}</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>For real <i>F</i> in the same band, what relation checks flux conservation?</p>",
+   "prompt": "<p>For a real defect with identical leads, which relation checks conservation of incident probability current?</p>",
    "choices": [
-    "<i>R-T=1</i> even for zero defect",
-    "<i>R+T=|F|</i>",
-    "<i>R+T=1</i>",
-    "<i>R=T=1</i>"
-   ]
+    "<span class=\"fl-inline\">R-T=1</span>",
+    "<span class=\"fl-inline\">R+T=|F|</span>",
+    "<span class=\"fl-inline\">R+T=1</span>",
+    "<span class=\"fl-inline\">R=T=1</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>What is the bound-state energy for attractive <i>F</i>?</p>",
+   "prompt": "<p>In the infinite chain with hopping <span class=\"fl-inline\">-A</span> and an attractive site shift <span class=\"fl-inline\">F&lt;0</span>, what is the exact bound energy?</p>",
    "choices": [
-    "The inside-band value <i>E<sub>0</sub>-2Acos(kb)</i> with real <i>k</i>",
-    "<i>E<sub>0</sub>+√(4A<sup>2</sup>+F<sup>2</sup>)</i>",
-    "<i>E<sub>0</sub>+F</i> exactly for all strengths",
-    "<i>E<sub>0</sub>-√(4A<sup>2</sup>+F<sup>2</sup>)</i>"
-   ]
+    "<span class=\"fl-inline\">E_0-2A\\cos(kb)</span> for real <span class=\"fl-inline\">k</span>",
+    "<span class=\"fl-inline\">E_0+\\sqrt{4A^2+F^2}</span>",
+    "<span class=\"fl-inline\">E_0+F</span>",
+    "<span class=\"fl-inline\">E_0-\\sqrt{4A^2+F^2}</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>What wave number describes a below-band localized tail?</p>",
+   "prompt": "<p>For an outward factor <span class=\"fl-inline\">e^{ik|n|b}</span>, which wave number gives a normalizable tail below the band?</p>",
    "choices": [
-    "A real k anywhere inside the Brillouin zone, which remains propagating",
-    "<i>k=iκ</i> with <i>κ&gt;0</i> on the decaying branch.",
-    "<i>k=-iκ</i> on both sides so one tail grows",
-    "No wave-number continuation is possible."
-   ]
+    "A real <span class=\"fl-inline\">k</span> inside the first zone",
+    "<span class=\"fl-inline\">k=i\\kappa</span> with <span class=\"fl-inline\">\\kappa&gt;0</span>",
+    "<span class=\"fl-inline\">k=-i\\kappa</span> with <span class=\"fl-inline\">\\kappa&gt;0</span>",
+    "No continuation is possible."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>What does a physical pole of the scattering amplitude represent here?</p>",
+   "prompt": "<p>In the one-site lattice problem what does a scattering pole on the physical decaying branch represent?</p>",
    "choices": [
     "A no-incident-wave solution that decays away from the defect.",
     "Any algebraic denominator zero, including a spatially growing branch.",
     "A point where reflection and transmission probabilities must both vanish.",
     "A new reciprocal-lattice vector with no energy consequence."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-26",
@@ -538,57 +543,62 @@ Feynman.add('3-13', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>What happens to <i>β</i> when <i>F=0</i>?</p>",
+   "prompt": "<p>For a propagating state with <span class=\"fl-inline\">0&lt;kb&lt;\\pi</span>, what happens to the reflection amplitude <span class=\"fl-inline\">\\beta</span> when the site shift <span class=\"fl-inline\">F</span> vanishes?</p>",
    "choices": [
     "It becomes zero.",
     "It becomes one.",
     "It diverges.",
     "It becomes the transmitted probability."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Why are no velocity prefactors needed here?</p>",
+   "prompt": "<p>Why can an elastic single-site scattering problem with identical leads use <span class=\"fl-inline\">T=|\\gamma|^2</span> without an extra velocity factor?</p>",
    "choices": [
     "Velocity never enters quantum current.",
     "Incident and transmitted waves have equal speed magnitude in the same band.",
     "Both waves are stationary at every <i>k</i>.",
     "The defect makes all velocities equal to one."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Where does the energy approach as <i>F→0<sup>−</sup></i>?</p>",
+   "prompt": "<p>Which limit does the bound energy approach as the attractive site shift <span class=\"fl-inline\">F\\to0^-</span>?</p>",
    "choices": [
     "The lower band edge from below.",
     "The upper band edge from above.",
     "The exact band center.",
     "Negative infinity."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What happens to localization length for a weak attractive defect?</p>",
+   "prompt": "<p>What happens to the amplitude localization length as an attractive defect becomes very weak?</p>",
    "choices": [
     "It vanishes immediately.",
     "It is independent of F.",
     "It becomes a complex probability.",
     "It becomes large."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>What additional test is required after finding a pole equation?</p>",
+   "prompt": "<p>After solving the lattice scattering denominator equation for a candidate bound-state pole, which further test is required?</p>",
    "choices": [
     "Accept every complex root as a bound state.",
     "Require real k inside the band.",
     "Discard the defect equation.",
     "Choose the analytic branch that gives normalizable tails."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",
