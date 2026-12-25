@@ -688,25 +688,29 @@ Feynman.add('3-05', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Constructing an apparatus matrix",
-   "prompt": "<p>An apparatus <i>A</i> maps <i>|+</i>⟩ to <i>(|+</i>⟩<i>+|0</i>⟩<i>)/√(2)</i>, maps <i>|0</i>⟩ to <i>(|+</i>⟩<i>-|0</i>⟩<i>)/√(2)</i>, and maps <i>|-</i>⟩ to <i>e<sup>iφ</sup>|-</i>⟩.</p><p><b>(a) (3 points)</b> Write the three output columns and hence the full apparatus matrix as three row triples.</p><p><b>(b) (3 points)</b> Verify that the columns are orthonormal and interpret the result.</p><p><b>(c) (3 points)</b> Apply <i>A</i> to <i>(|+</i>⟩<i>+|-</i>⟩<i>)/√(2)</i>.</p><p><b>(d) (3 points)</b> Test the output with <i>(|+</i>⟩<i>+|-</i>⟩<i>)/√(2)</i> and derive the probability as a function of <i>φ</i>.</p>"
+   "prompt": "<p>An apparatus <i>A</i> maps <i>|+</i>⟩ to <i>(|+</i>⟩<i>+|0</i>⟩<i>)/√(2)</i>, maps <i>|0</i>⟩ to <i>(|+</i>⟩<i>-|0</i>⟩<i>)/√(2)</i>, and maps <i>|-</i>⟩ to <i>e<sup>iφ</sup>|-</i>⟩.</p><p><b>(a) (3 points)</b> Write the three output columns and hence the full apparatus matrix as three row triples.</p><p><b>(b) (3 points)</b> Verify that the columns are orthonormal and interpret the result.</p><p><b>(c) (3 points)</b> Apply <i>A</i> to <i>(|+</i>⟩<i>+|-</i>⟩<i>)/√(2)</i>.</p><p><b>(d) (3 points)</b> Test the output with <i>(|+</i>⟩<i>+|-</i>⟩<i>)/√(2)</i> and derive the probability as a function of <i>φ</i>.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "The double-sum apparatus rule",
-   "prompt": "<p>In the <i>S</i> basis, <i>|φ</i>⟩<i>=(|+</i>⟩<i>+i|0</i>⟩<i>)/√(2)</i>, <i>|χ</i>⟩<i>=(|+</i>⟩<i>+|0</i>⟩<i>)/√(2)</i>, and <i>A</i> is diagonal with entries <i>1,e<sup>iδ</sup>,-1</i>.</p><p><b>(a) (3 points)</b> Derive ⟨<i>χ|A|φ</i>⟩<i>=Σ<sub>i,j</sub></i>⟨<i>χ|j</i>⟩ <i>A<sub>ji</sub></i>⟨ <i>i|φ</i>⟩ by inserting completeness before and after <i>A</i>.</p><p><b>(b) (3 points)</b> Identify which index pairs survive for this diagonal apparatus.</p><p><b>(c) (3 points)</b> Calculate the final amplitude and probability as functions of <i>δ</i>.</p><p><b>(d) (3 points)</b> Evaluate the probability at <i>δ=π/2</i> and <i>δ=-π/2</i>, and interpret the phase sensitivity.</p>"
+   "prompt": "<p>In the <i>S</i> basis, <i>|φ</i>⟩<i>=(|+</i>⟩<i>+i|0</i>⟩<i>)/√(2)</i>, <i>|χ</i>⟩<i>=(|+</i>⟩<i>+|0</i>⟩<i>)/√(2)</i>, and <i>A</i> is diagonal with entries <i>1,e<sup>iδ</sup>,-1</i>.</p><p><b>(a) (3 points)</b> Derive ⟨<i>χ|A|φ</i>⟩<i>=Σ<sub>i,j</sub></i>⟨<i>χ|j</i>⟩ <i>A<sub>ji</sub></i>⟨ <i>i|φ</i>⟩ by inserting completeness before and after <i>A</i>.</p><p><b>(b) (3 points)</b> Identify which index pairs survive for this diagonal apparatus.</p><p><b>(c) (3 points)</b> Calculate the final amplitude and probability as functions of <i>δ</i>.</p><p><b>(d) (3 points)</b> Evaluate the probability at <i>δ=π/2</i> and <i>δ=-π/2</i>, and interpret the phase sensitivity.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Order of a swap and a phase device",
-   "prompt": "<p>Device <i>A</i> swaps <i>|+</i>⟩ and <i>|0</i>⟩ and leaves <i>|-</i>⟩ unchanged. Device <i>B</i> multiplies the ordered basis states by <i>1,i,-1</i>. The input is <i>(|+</i>⟩<i>+|-</i>⟩<i>)/√(2)</i>.</p><p><b>(a) (3 points)</b> Write <i>A</i> and <i>B</i> as row triples and state the product for <i>A</i> first, <i>B</i> second.</p><p><b>(b) (3 points)</b> Calculate the output of <i>BA</i> on the given input.</p><p><b>(c) (3 points)</b> Reverse the devices, calculate <i>AB|ψ</i>⟩, and show the two output states are not related by one global phase.</p><p><b>(d) (3 points)</b> Use the test state <i>(|0</i>⟩<i>+|-</i>⟩<i>)/√(2)</i> to compute a count probability for each order.</p>"
+   "prompt": "<p>Device <i>A</i> swaps <i>|+</i>⟩ and <i>|0</i>⟩ and leaves <i>|-</i>⟩ unchanged. Device <i>B</i> multiplies the ordered basis states by <i>1,i,-1</i>. The input is <i>(|+</i>⟩<i>+|-</i>⟩<i>)/√(2)</i>.</p><p><b>(a) (3 points)</b> Write <i>A</i> and <i>B</i> as row triples and state the product for <i>A</i> first, <i>B</i> second.</p><p><b>(b) (3 points)</b> Calculate the output of <i>BA</i> on the given input.</p><p><b>(c) (3 points)</b> Reverse the devices, calculate <i>AB|ψ</i>⟩, and show the two output states are not related by one global phase.</p><p><b>(d) (3 points)</b> Use the test state <i>(|0</i>⟩<i>+|-</i>⟩<i>)/√(2)</i> to compute a count probability for each order.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Changing representation with overlaps",
-   "prompt": "<p>The overlap matrix from <i>S</i> to <i>T</i> is the signed <i>y</i>-rotation at <i>α=π/2</i>. An <i>S</i>-basis state has components <i>(1,0,-1)/√(2)</i>.</p><p><b>(a) (3 points)</b> Derive <i>c'<sub>j</sub>=Σ<sub>i</sub></i>⟨ <i>jT|iS</i>⟩ <i>c<sub>i</sub></i> from completeness.</p><p><b>(b) (3 points)</b> Transform the specified component column into the <i>T</i> basis.</p><p><b>(c) (3 points)</b> Verify norm preservation and identify the certain <i>T</i>-basis outcome.</p><p><b>(d) (3 points)</b> Explain how the operator matrix of a fixed observable must change under the same passive convention.</p>"
+   "prompt": "<p>The overlap matrix from <i>S</i> to <i>T</i> is the signed <i>y</i>-rotation at <i>α=π/2</i>. An <i>S</i>-basis state has components <i>(1,0,-1)/√(2)</i>.</p><p><b>(a) (3 points)</b> Derive <i>c'<sub>j</sub>=Σ<sub>i</sub></i>⟨ <i>jT|iS</i>⟩ <i>c<sub>i</sub></i> from completeness.</p><p><b>(b) (3 points)</b> Transform the specified component column into the <i>T</i> basis.</p><p><b>(c) (3 points)</b> Verify norm preservation and identify the certain <i>T</i>-basis outcome.</p><p><b>(d) (3 points)</b> Explain how the operator matrix of a fixed observable must change under the same passive convention.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
