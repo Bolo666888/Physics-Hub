@@ -716,25 +716,29 @@ Feynman.add('2-19', 'practice', {
    "id": "FRQ-17",
    "page": 20,
    "title": "Field boundary terms and conductor surfaces",
-   "prompt": "<p><b>(a) (3 points)</b> Write the surface term produced when varying the electrostatic gradient energy.</p><p><b>(b) (3 points)</b> Explain why it vanishes on a conductor held at specified potential.</p><p><b>(c) (3 points)</b> State what kind of natural condition appears if the potential is free instead.</p><p><b>(d) (3 points)</b> Explain why boundary data are part of the variational principle, not an afterthought.</p>"
+   "prompt": "<p>In an electrostatic field region <span class=\"fl-inline\">V</span> let <span class=\"fl-inline\">\\mathbf n</span> point outward from the region and write <span class=\"fl-inline\">f=\\delta\\phi</span>.</p><p><b>(a) (3 points)</b> Find the surface term produced by varying the gradient energy.</p><p><b>(b) (3 points)</b> Explain why it vanishes on a conductor held at a specified potential.</p><p><b>(c) (3 points)</b> Determine the natural condition on a boundary where the potential is free to vary point by point. Explain how a surface term in the functional would change it.</p><p><b>(d) (3 points)</b> Explain why specifying the boundary data is part of defining the variational problem.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "Ritz approximation for a field",
-   "prompt": "<p><b>(a) (3 points)</b> Let <i>φ<sub>trial</sub>=φ<sub>0</sub>+a f</i>, with both functions satisfying the required boundary values. Express the stationary parameter condition.</p><p><b>(b) (3 points)</b> If <i>U(a)=U<sub>0</sub>+ca+da<sup>2</sup></i> with <i>d&gt;0</i>, find the best <i>a</i> and value.</p><p><b>(c) (3 points)</b> Explain why adding more admissible basis functions cannot worsen the best minimum value.</p><p><b>(d) (3 points)</b> State when an upper-bound interpretation is unavailable.</p>"
+   "prompt": "<p>In a fixed-potential electrostatic problem use <span class=\"fl-inline\">\\phi_{\\rm trial}=\\phi_0+a f</span>. The base field <span class=\"fl-inline\">\\phi_0</span> meets the prescribed boundary data and <span class=\"fl-inline\">f</span> vanishes there.</p><p><b>(a) (3 points)</b> Express stationarity in the single test direction <span class=\"fl-inline\">f</span>.</p><p><b>(b) (3 points)</b> If <span class=\"fl-inline\">U(a)=U_0+ca+da^2</span> with <span class=\"fl-inline\">d&gt;0</span>, find the optimal <span class=\"fl-inline\">a</span> and the minimum value.</p><p><b>(c) (3 points)</b> Explain why adding admissible basis functions cannot worsen the best minimum.</p><p><b>(d) (3 points)</b> State when the upper-bound interpretation fails and what quantity is bounded.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-19",
    "page": 21,
    "title": "Ohmic dissipation principle",
-   "prompt": "<p><b>(a) (3 points)</b> For homogeneous conductivity <i>σ</i>, write Joule power in terms of <b><i>J</i></b>.</p><p><b>(b) (3 points)</b> For a straight conductor with fixed total current, prove a uniform current density minimizes power among longitudinal distributions.</p><p><b>(c) (3 points)</b> List three assumptions required for that conclusion.</p><p><b>(d) (3 points)</b> Distinguish this result from stationary mechanical action.</p>"
+   "prompt": "<p>A straight conductor of length <span class=\"fl-inline\">\\ell</span> and constant cross-sectional area <span class=\"fl-inline\">A</span> has uniform scalar conductivity <span class=\"fl-inline\">\\sigma&gt;0</span>. The total steady current <span class=\"fl-inline\">I</span> is fixed.</p><p><b>(a) (3 points)</b> Express the Joule power in terms of current density.</p><p><b>(b) (3 points)</b> Prove that a uniform distribution minimizes power among longitudinal current densities satisfying the same constraint.</p><p><b>(c) (3 points)</b> State three assumptions needed for the comparison.</p><p><b>(d) (3 points)</b> Explain how this result differs from stationarity of mechanical action.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-20",
    "page": 21,
    "title": "Chapter capstone and the added note",
-   "prompt": "<p><b>(a) (3 points)</b> Create a five-entry audit for any claimed variational principle.</p><p><b>(b) (3 points)</b> Classify the free particle, long-interval oscillator, electrostatic potential, and steady Ohmic conductor as stationary, minimum, or conditional minimum.</p><p><b>(c) (3 points)</b> Explain the scientific status of the quantum-transport question in the added note.</p><p><b>(d) (3 points)</b> Connect the chapter's historical storytelling to a responsible problem-solving habit.</p>"
+   "prompt": "<p>Compare the lecture’s stationary-action principle with the added note on transport.</p><p><b>(a) (3 points)</b> Give five questions to ask when assessing a claimed variational principle.</p><p><b>(b) (3 points)</b> Classify the free particle, the long-interval harmonic oscillator, the fixed-potential electrostatic problem and a steady Ohmic conductor. Give a mathematical reason for each classification.</p><p><b>(c) (3 points)</b> Explain the scientific status of the proposed extension to quantum transport in the note.</p><p><b>(d) (3 points)</b> Use one example from the chapter to show how a historical motivation can be turned into a testable calculation.</p>",
+   "section": "2"
   }
  ]
 });
