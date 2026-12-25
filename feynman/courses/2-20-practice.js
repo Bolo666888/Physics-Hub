@@ -201,18 +201,20 @@ Feynman.add('2-20', 'practice', {
     "Random surfaces determined by amplitude.",
     "Planes perpendicular to <b><i>k</i></b>.",
     "Lines parallel to <b><i>E</i></b> only."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>What does the direction of <b><i>k</i></b> specify under phase <b><i>k</i></b> <i>·</i> <b><i>r</i></b> <i>-ω t</i>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\omega&gt;0</span> in the phase <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r-\\omega t</span>, what does the direction of the nonzero wave vector specify?</p>",
    "choices": [
     "The direction of phase propagation.",
     "The electric-field direction.",
     "The magnetic-field direction.",
     "The direction of every source current."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -223,29 +225,32 @@ Feynman.add('2-20', 'practice', {
     "One longitudinal component only.",
     "Six independent electric and magnetic components.",
     "Two transverse components."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>What produces linear polarization?</p>",
+   "prompt": "<p>For two nonzero same-frequency components along perpendicular transverse axes, which condition produces linear polarization?</p>",
    "choices": [
-    "Any two unrelated frequencies.",
+    "A fixed phase difference of <span class=\"fl-inline\">60^\\circ</span> with equal amplitudes.",
     "Equal components with a quarter-cycle phase difference.",
     "Transverse components oscillating in phase or antiphase so their ratio is fixed.",
     "A longitudinal electric component."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>What conditions produce circular polarization?</p>",
+   "prompt": "<p>For a monochromatic plane wave resolved on perpendicular transverse axes, what conditions produce circular polarization?</p>",
    "choices": [
     "One transverse component only.",
     "Equal amplitudes with identical phase.",
     "Equal transverse amplitudes and a quarter-cycle phase difference.",
     "Unequal amplitudes and zero phase difference."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-22",
@@ -256,7 +261,8 @@ Feynman.add('2-20', 'practice', {
     "A zero electric field.",
     "A scalar wave with no vector components.",
     "Only a static magnetic background."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-23",
@@ -267,7 +273,8 @@ Feynman.add('2-20', 'practice', {
     "Standing waves contain no magnetic field.",
     "Opposite traveling constituents have opposite magnetic signs before the fields are added.",
     "Maxwell equations stop applying in standing waves."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-24",
@@ -278,7 +285,8 @@ Feynman.add('2-20', 'practice', {
     "<b><i>S</i></b> <i>=μ<sub>0</sub><sup>−1</sup></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
     "<b><i>S</i></b> <i>=</i> ∇ <i>·</i> <b><i>E</i></b>",
     "<b><i>S</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-25",
@@ -289,7 +297,8 @@ Feynman.add('2-20', 'practice', {
     "They are equal.",
     "Magnetic energy is always zero.",
     "Electric energy is <i>c</i> times magnetic energy."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-26",

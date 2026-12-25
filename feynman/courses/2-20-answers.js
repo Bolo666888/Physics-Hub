@@ -162,91 +162,91 @@ Feynman.add('2-20', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The dot product is constant on such planes. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>At fixed <span class=\"fl-inline\">t</span> and phase <span class=\"fl-inline\">\\phi_0</span>, all positions satisfy <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r=\\omega t+\\phi_0</span>. Subtract this equation at two points on the same phase surface,</p><span class=\"fl-display\">\\mathbf k\\cdot(\\mathbf r_2-\\mathbf r_1)=0.</span><p>Every displacement within that surface is perpendicular to the same nonzero wave vector. The surface is a plane.</p>",
   "other": {
-   "A": "<p>A single plane-wave phase is not radial. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>The specified phase has planar geometry. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>The surface is two-dimensional and set by the wave vector. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>A single plane-wave phase is not radial.</p>",
+   "B": "<p>The specified phase has planar geometry.</p>",
+   "D": "<p>The surface is two-dimensional and set by the wave vector.</p>"
   }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Holding phase fixed moves along positive <b><i>k</i></b>. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Take a fixed phase <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r-\\omega t</span>. Its normal displacement obeys <span class=\"fl-inline\">|\\mathbf k|\\Delta s=\\omega\\Delta t</span>. For <span class=\"fl-inline\">\\omega&gt;0</span>, the normal speed is positive along <span class=\"fl-inline\">\\mathbf k</span>,</p><span class=\"fl-display\">v_{\\rm ph}=\\omega/|\\mathbf k|.</span><p>This is the velocity of a phase plane. The electric vector may oscillate along either transverse axis.</p>",
   "other": {
-   "B": "<p>Electric field is transverse to it. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Magnetic field is also transverse. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>Source geometry need not align with a remote wave vector. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>Electric field is transverse to it.</p>",
+   "C": "<p>Magnetic field is also transverse.</p>",
+   "D": "<p>Source geometry need not align with a remote wave vector.</p>"
   }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Zero divergence removes the longitudinal degree of freedom. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Resolve the electric amplitude along the wave vector and two perpendicular axes. The source-free equation <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf E_0=0</span> removes the parallel component. For example, if <span class=\"fl-inline\">\\mathbf k</span> points along <span class=\"fl-inline\">z</span>, one may choose <span class=\"fl-inline\">E_x,E_y</span> independently and then infer <span class=\"fl-inline\">\\mathbf B</span> from Faraday's law.</p>",
   "other": {
-   "A": "<p>One is constrained by transversality. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>Dynamic longitudinal vacuum plane waves are excluded. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Magnetic field is fixed once direction and transverse electric field are known. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>One is constrained by transversality.</p>",
+   "B": "<p>Dynamic longitudinal vacuum plane waves are excluded.</p>",
+   "C": "<p>Magnetic field is fixed once direction and transverse electric field are known.</p>"
   }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The electric vector remains on one line. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Suppose the transverse components are <span class=\"fl-inline\">E_x=a\\cos\\theta</span> and <span class=\"fl-inline\">E_y=b\\cos\\theta</span>. Then</p><span class=\"fl-display\">\\mathbf E=(a\\hat{\\mathbf x}+b\\hat{\\mathbf y})\\cos\\theta.</span><p>The vector changes length and sign along a fixed line. A phase difference of <span class=\"fl-inline\">\\pi</span> just replaces <span class=\"fl-inline\">b</span> with <span class=\"fl-inline\">-b</span>, giving another line.</p>",
   "other": {
-   "A": "<p>The tip generally does not remain on one fixed line. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>That produces circular polarization when amplitudes also match. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>That is not a vacuum plane-wave polarization. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>At a <span class=\"fl-inline\">60^\\circ</span> phase difference, one component is generally nonzero when the other crosses zero. The tip traces a nondegenerate ellipse.</p>",
+   "B": "<p>That produces circular polarization when amplitudes also match.</p>",
+   "D": "<p>That is not a vacuum plane-wave polarization.</p>"
   }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The squared components sum to constant magnitude while direction rotates. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">E_x=A\\cos\\theta</span> and <span class=\"fl-inline\">E_y=\\pm A\\sin\\theta</span> with <span class=\"fl-inline\">\\theta</span> changing uniformly in time. The two transverse components have equal amplitudes and are a quarter cycle apart,</p><span class=\"fl-display\">E_x^2+E_y^2=A^2.</span><p>The tip rotates at constant radius. Reversing the sign of the phase delay reverses the sense of rotation.</p>",
   "other": {
-   "A": "<p>That is linear along one axis. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>Their sum has a fixed direction. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>That is linear. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>That is linear along one axis.</p>",
+   "B": "<p>Their sum has a fixed direction.</p>",
+   "D": "<p>That is linear.</p>"
   }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Eliminating their common oscillation phase gives an ellipse; a line and a circle are limiting cases. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>One example uses <span class=\"fl-inline\">E_x=a\\cos\\theta</span> and <span class=\"fl-inline\">E_y=b\\sin\\theta</span> with unequal positive amplitudes. Eliminate the phase to obtain</p><span class=\"fl-display\">\\frac{E_x^2}{a^2}+\\frac{E_y^2}{b^2}=1.</span><p>This ellipse has semiaxes <span class=\"fl-inline\">a,b</span>. More general phase offsets can tilt the ellipse. Equal amplitudes in quadrature give a circle and in-phase components give a line.</p>",
   "other": {
-   "B": "<p>There is no polarization trajectory then. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>A scalar amplitude alone does not specify electromagnetic polarization. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>Polarization concerns the dynamic transverse electric field. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>There is no polarization trajectory then.</p>",
+   "C": "<p>A scalar amplitude alone does not specify electromagnetic polarization.</p>",
+   "D": "<p>Polarization concerns the dynamic transverse electric field.</p>"
   }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Interference places electric and magnetic nodes at different positions. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Take two equal waves polarized along <span class=\"fl-inline\">y</span> traveling in opposite <span class=\"fl-inline\">x</span> directions. For the same electric sign their magnetic components have opposite signs. Adding the fields yields</p><span class=\"fl-display\">E_y=2E_0\\cos(kx)\\cos(\\omega t),</span><span class=\"fl-display\">cB_z=2E_0\\sin(kx)\\sin(\\omega t).</span><p>At <span class=\"fl-inline\">x=0</span> the magnetic field vanishes permanently while the electric field oscillates. Each constituent separately obeys the single-wave amplitude relation.</p>",
   "other": {
-   "A": "<p>The field-ratio issue comes from superposition. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>Their magnetic field is generally nonzero. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>The superposition still obeys them. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>The field-ratio issue comes from superposition.</p>",
+   "B": "<p>Their magnetic field is generally nonzero.</p>",
+   "D": "<p>The superposition still obeys them.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The Poynting vector gives local energy flow per area. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>In vacuum the Poynting vector and the signed power through a surface are</p><span class=\"fl-display\">\\mathbf S=\\frac{\\mathbf E\\times\\mathbf B}{\\mu_0},\\qquad P=\\int_S\\mathbf S\\cdot d\\mathbf a.</span><p>For a uniform wave crossing a flat patch of area <span class=\"fl-inline\">A</span> at angle <span class=\"fl-inline\">\\theta</span> to the normal, <span class=\"fl-inline\">P=SA\\cos\\theta</span>. This checks both the direction and the watts-per-square-metre units.</p>",
   "other": {
-   "A": "<p>The fields cannot be added dimensionally. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>That describes charge density, not energy flux. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>This is scalar and vanishes for a plane wave. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>The fields cannot be added dimensionally.</p>",
+   "C": "<p>Electric divergence is proportional to charge density. It can vanish even when a vacuum wave transports energy.</p>",
+   "D": "<p>This is scalar and vanishes for a plane wave.</p>"
   }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Using <i>E=cB</i> and <i>c<sup>2</sup>=1/(μ<sub>0</sub>ε<sub>0</sub>)</i> makes the two terms identical. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Evaluate the magnetic contribution using <span class=\"fl-inline\">B=E/c</span> for this individual wave. Then</p><span class=\"fl-display\">u_B=\\frac{E^2}{2\\mu_0c^2}=\\frac{\\epsilon_0 E^2}{2}=u_E.</span><p>Each contribution supplies half the instantaneous total. At a field zero both densities vanish, so equality still holds even though a numerical ratio there would be undefined.</p>",
   "other": {
-   "A": "<p>Maxwell constraints fix it. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>The magnetic field is essential. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>The conversion constants make them equal. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Maxwell constraints fix it.</p>",
+   "C": "<p>The magnetic field is essential.</p>",
+   "D": "<p>The conversion constants make them equal.</p>"
   }
  },
  "MCQ-26": {
