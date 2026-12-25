@@ -604,25 +604,29 @@ Feynman.add('3-21', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "From path phase to minimal coupling",
-   "prompt": "<p>A charged particle moves on a fine spatial lattice whose hopping amplitudes acquire magnetic link phases.</p><p><b>(a) (3 points)</b> Write the phase on one oriented link and state how it changes when the link direction reverses.</p><p><b>(b) (3 points)</b> Explain how the product of link phases around a small loop is related to magnetic flux.</p><p><b>(c) (3 points)</b> Take the continuum viewpoint and identify the kinetic momentum and Hamiltonian.</p><p><b>(d) (3 points)</b> State two assumptions behind replacing a microscopic lattice band by a scalar effective mass.</p>"
+   "prompt": "<p>A charged particle moves on a fine spatial lattice whose hopping amplitudes acquire magnetic link phases.</p><p><b>(a) (3 points)</b> Write the phase on one oriented link and state how it changes when the link direction reverses.</p><p><b>(b) (3 points)</b> Explain how the product of link phases around a small loop is related to magnetic flux.</p><p><b>(c) (3 points)</b> Take the continuum viewpoint and identify the kinetic momentum and Hamiltonian.</p><p><b>(d) (3 points)</b> State two assumptions behind replacing a microscopic lattice band by a scalar effective mass.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Gauge-covariant Schrödinger equation",
-   "prompt": "<p>The potentials change by <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i> and <i>φ'=φ-∂<sub>t</sub>χ</i>.</p><p><b>(a) (3 points)</b> Find the wavefunction transformation consistent with signed charge q.</p><p><b>(b) (3 points)</b> Prove that covariant momentum acting on the transformed wavefunction differs only by the same phase.</p><p><b>(c) (3 points)</b> Verify the full time-dependent Schrödinger equation remains covariant, including the scalar potential.</p><p><b>(d) (3 points)</b> Identify three observable quantities that remain invariant and two intermediate quantities that do not.</p>"
+   "prompt": "<p>The potentials change by <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i> and <i>φ'=φ-∂<sub>t</sub>χ</i>.</p><p><b>(a) (3 points)</b> Find the wavefunction transformation consistent with signed charge q.</p><p><b>(b) (3 points)</b> Prove that covariant momentum acting on the transformed wavefunction differs only by the same phase.</p><p><b>(c) (3 points)</b> Verify the full time-dependent Schrödinger equation remains covariant, including the scalar potential.</p><p><b>(d) (3 points)</b> Identify three observable quantities that remain invariant and two intermediate quantities that do not.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Deriving probability continuity",
-   "prompt": "<p>A charge-q wavefunction obeys the magnetic Schrödinger equation with real scalar and vector potentials.</p><p><b>(a) (3 points)</b> Define probability density and outline the subtraction used to find its time derivative.</p><p><b>(b) (3 points)</b> Derive the gauge-covariant probability current.</p><p><b>(c) (3 points)</b> Integrate the local equation over a finite volume and interpret every sign.</p><p><b>(d) (3 points)</b> Explain what changes if an imaginary absorbing potential is deliberately introduced.</p>"
+   "prompt": "<p>A charge-q wavefunction obeys the magnetic Schrödinger equation with real scalar and vector potentials.</p><p><b>(a) (3 points)</b> Define probability density and outline the subtraction used to find its time derivative.</p><p><b>(b) (3 points)</b> Derive the gauge-covariant probability current.</p><p><b>(c) (3 points)</b> Integrate the local equation over a finite volume and interpret every sign.</p><p><b>(d) (3 points)</b> Explain what changes if an imaginary absorbing potential is deliberately introduced.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Phase-gradient current and gauge test",
-   "prompt": "<p>Write a nonvanishing wavefunction as <i>ψ=√(ρ) e<sup>iθ</sup></i> in a region with vector potential A.</p><p><b>(a) (3 points)</b> Substitute into the current and obtain a velocity field.</p><p><b>(b) (3 points)</b> Show explicitly that amplitude-gradient terms cancel.</p><p><b>(c) (3 points)</b> Verify velocity is unchanged by a gauge transformation.</p><p><b>(d) (3 points)</b> Construct a steady-density example with nonzero divergence-free current.</p>"
+   "prompt": "<p>Write a nonvanishing wavefunction as <i>ψ=√(ρ) e<sup>iθ</sup></i> in a region with vector potential A.</p><p><b>(a) (3 points)</b> Substitute into the current and obtain a velocity field.</p><p><b>(b) (3 points)</b> Show explicitly that amplitude-gradient terms cancel.</p><p><b>(c) (3 points)</b> Verify velocity is unchanged by a gauge transformation.</p><p><b>(d) (3 points)</b> Construct a steady-density example with nonzero divergence-free current.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
