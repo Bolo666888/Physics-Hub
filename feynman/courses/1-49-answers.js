@@ -222,7 +222,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Each sine factor enforces zero displacement on its pair of opposite edges.</p>",
+  "why": "<p>To vanish at both <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">x=a</span>, take the factor <span class=\"fl-inline\">\\sin(n\\pi x/a)</span>. The other two edges likewise require <span class=\"fl-inline\">\\sin(m\\pi y/b)</span>. Multiply them,</p><span class=\"fl-display\">X_{nm}(x,y)=\\sin\\frac{n\\pi x}{a}\\sin\\frac{m\\pi y}{b}.</span><p>Either zero factor forces the whole product to vanish, regardless of the coordinate along that edge.</p>",
   "other": {
    "A": "<p>Cosines do not vanish at the zero-coordinate edges and a sum does not enforce all four.</p>",
    "B": "<p>This does not generally vanish on both far edges with independent indices.</p>",
@@ -232,27 +232,27 @@ Feynman.add('1-49', 'answers', {
  "MCQ-24": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The Laplacian adds squared component wave numbers before the square root.</p>",
+  "why": "<p>A second derivative in <span class=\"fl-inline\">x</span> gives the factor <span class=\"fl-inline\">-(n\\pi/a)^2</span>, and one in <span class=\"fl-inline\">y</span> gives <span class=\"fl-inline\">-(m\\pi/b)^2</span>. Add the two curvatures in the wave equation, then take the positive frequency,</p><span class=\"fl-display\">\\omega_{nm}=\\pi c\\sqrt{(n/a)^2+(m/b)^2}.</span><p>Both squared terms have units of inverse length squared. Multiplying their combined square root by <span class=\"fl-inline\">c</span> gives inverse seconds.</p>",
   "other": {
    "A": "<p>Component wave numbers combine quadratically, not linearly.</p>",
    "C": "<p>A product has the wrong dimensions and geometry.</p>",
-   "D": "<p>Higher indices should raise, not lower, frequency.</p>"
+   "D": "<p>Dividing a speed by dimensionless indices leaves speed units and omits the dimensions of the membrane.</p>"
   }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The counts are <i>n-1</i> and <i>m-1</i> respectively.</p>",
+  "why": "<p>The horizontal-coordinate factor is <span class=\"fl-inline\">\\sin(3\\pi x/a)</span>, with interior zeros <span class=\"fl-inline\">x=a/3</span> and <span class=\"fl-inline\">2a/3</span>. These give two vertical lines. The other factor <span class=\"fl-inline\">\\sin(2\\pi y/b)</span> vanishes inside at <span class=\"fl-inline\">y=b/2</span>, giving one horizontal line.</p>",
   "other": {
    "A": "<p>This includes an extra line in each direction.</p>",
-   "B": "<p>The index roles are reversed and shifted.</p>",
+   "B": "<p>Swapping the two indices gives the line counts for the <span class=\"fl-inline\">(2,3)</span> mode.</p>",
    "C": "<p>The product <i>nm</i> counts regions, not nodal lines.</p>"
   }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The nodal grid divides the rectangle into <i>n</i> intervals by <i>m</i> intervals.</p>",
+  "why": "<p>There are <span class=\"fl-inline\">n-1</span> interior vertical lines and <span class=\"fl-inline\">m-1</span> interior horizontal lines. Along with the edges they form <span class=\"fl-inline\">n</span> columns and <span class=\"fl-inline\">m</span> rows. Crossing any single nodal line flips one sine's sign. Hence there are <span class=\"fl-inline\">nm</span> alternating regions, six for the <span class=\"fl-inline\">(3,2)</span> mode.</p>",
   "other": {
    "B": "<p>Adding interval counts does not count grid cells.</p>",
    "C": "<p>This counts intersections of interior nodal lines, not regions.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-27": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Interchanging axes leaves both the square domain and <i>1<sup>2</sup>+2<sup>2</sup></i> unchanged.</p>",
+  "why": "<p>For a square of side <span class=\"fl-inline\">a</span>, both index pairs give</p><span class=\"fl-display\">\\omega=\\frac{\\pi c}{a}\\sqrt{1^2+2^2}=\\frac{\\pi c\\sqrt5}{a}.</span><p>One mode has a horizontal midline node and the other has a vertical one. Independent mode shapes sharing a frequency are called degenerate.</p>",
   "other": {
    "A": "<p>They are distinct shapes despite equal frequency.</p>",
    "C": "<p>Their frequencies are equal.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-28": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The two side lengths weight the indices differently.</p>",
+  "why": "<p>Compare the squared frequencies to avoid taking two square roots,</p><span class=\"fl-display\">\\omega_{nm}^2-\\omega_{mn}^2</span><span class=\"fl-display\">=\\pi^2c^2(n^2-m^2)(a^{-2}-b^{-2}).</span><p>This vanishes for a square or for equal indices. For unequal sides and distinct positive indices, swapping the indices changes the frequency.</p>",
   "other": {
    "A": "<p>That symmetry exists only when side lengths match.</p>",
    "B": "<p>Vertical and horizontal nodal counts swap.</p>",
@@ -282,17 +282,17 @@ Feynman.add('1-49', 'answers', {
  "MCQ-29": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The resulting ordered values do not form one evenly spaced ladder.</p>",
+  "why": "<p>For a fixed square membrane the frequency is proportional to <span class=\"fl-inline\">\\sqrt{n^2+m^2}</span>. Compare the first two distinct values,</p><span class=\"fl-display\">\\frac{f_{12}}{f_{11}}=\\sqrt{\\frac{1+4}{1+1}}=\\sqrt{\\frac52}\\simeq1.58.</span><p>This noninteger ratio already rules out a spectrum composed entirely of integer multiples of the fundamental.</p>",
   "other": {
    "A": "<p>The fixed edges are exactly what select the modes.</p>",
    "B": "<p>Wave speed retains ordinary speed units.</p>",
-   "D": "<p>Only some symmetric index pairs share frequencies.</p>"
+   "D": "<p>Some modes share a frequency, while the <span class=\"fl-inline\">(1,1)</span> mode and the <span class=\"fl-inline\">(1,2)</span> mode have different frequencies.</p>"
   }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Boundary-selected wave numbers stay fixed while <i>ω=ck</i>.</p>",
+  "why": "<p>In a fixed cavity the geometry and boundary conditions select the allowed <span class=\"fl-inline\">k_j</span>. For a uniform nondispersive medium each nonzero resonance has <span class=\"fl-inline\">f_j=ck_j/(2\\pi)</span>. Doubling <span class=\"fl-inline\">c</span> therefore doubles all those frequencies and leaves their ratios unchanged.</p>",
   "other": {
    "B": "<p>This reverses the speed dependence.</p>",
    "C": "<p>Frequency is linear in wave speed for fixed geometry.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Changing mouth shape changes the acoustic filter while pitch can remain similar.</p>",
+  "why": "<p>The vibrating vocal folds provide a periodic source with many harmonics. The vocal tract responds more strongly near some frequencies than others. Moving the tongue or lips shifts its resonances and changes the relative strengths of the radiated harmonics. This allows different vowels at the same pitch.</p>",
   "other": {
    "A": "<p>The cords remain the source.</p>",
    "B": "<p>Resonances are frequency selective.</p>",
@@ -312,9 +312,9 @@ Feynman.add('1-49', 'answers', {
  "MCQ-32": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Second derivatives in the Laplacian contribute squared orthogonal components.</p>",
+  "why": "<p>Apply <span class=\"fl-inline\">\\partial_x^2+\\partial_y^2</span> to <span class=\"fl-inline\">e^{i(k_xx+k_yy)}</span>. Each second derivative multiplies the field by the negative square of its own component. The combined factor is <span class=\"fl-inline\">-(k_x^2+k_y^2)</span>, giving</p><span class=\"fl-display\">k^2=k_x^2+k_y^2.</span><p>Components of <span class=\"fl-inline\">3</span> and <span class=\"fl-inline\">4</span> inverse metres give a wave number of <span class=\"fl-inline\">5</span> inverse metres.</p>",
   "other": {
-   "A": "<p>This sum has wave-number units but misses Euclidean geometry.</p>",
+   "A": "<p>The sum has units of inverse length. The requested squared magnitude has units of inverse length squared.</p>",
    "C": "<p>The Laplacian does not multiply component curvatures.</p>",
    "D": "<p>Both spatial directions contribute with the same sign.</p>"
   }
@@ -322,11 +322,11 @@ Feynman.add('1-49', 'answers', {
  "MCQ-33": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Linearity and equal time dependence preserve a single-frequency solution.</p>",
+  "why": "<p>Suppose <span class=\"fl-inline\">X_1</span> and <span class=\"fl-inline\">X_2</span> satisfy the same linear homogeneous boundary conditions and <span class=\"fl-inline\">\\nabla^2X_j=-k^2X_j</span>. For <span class=\"fl-inline\">X=aX_1+bX_2</span>,</p><span class=\"fl-display\">\\nabla^2X=-k^2(aX_1+bX_2)=-k^2X.</span><p>The same <span class=\"fl-inline\">k</span> and frequency apply to the combined shape. Its nodal pattern can be different from either original pattern.</p>",
   "other": {
    "A": "<p>Both components accumulate the same phase rate.</p>",
    "C": "<p>Superposition remains valid.</p>",
-   "D": "<p>Only special cancelling coefficients would give zero.</p>"
+   "D": "<p>Two independent mode shapes can sum to the zero field only when both coefficients vanish. The question excludes that case.</p>"
   }
  },
  "MCQ-34": {

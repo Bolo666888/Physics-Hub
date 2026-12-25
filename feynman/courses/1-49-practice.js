@@ -267,46 +267,50 @@ Feynman.add('1-49', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>A rectangular membrane fixed on all edges has spatial modes proportional to</p>",
+   "prompt": "<p>A uniform rectangular membrane of sides <span class=\"fl-inline\">a,b</span> is fixed on all four edges. Which function gives the separated spatial modes for positive integers <span class=\"fl-inline\">n,m</span>?</p>",
    "choices": [
-    "<i>cos(nπ x/a)+cos(mπ y/b)</i>",
-    "<i>sin(nπ xy/ab)</i>",
-    "<i>sin(nπ x/a)sin(mπ y/b)</i>",
+    "<span class=\"fl-inline\">\\cos(n\\pi x/a)+\\cos(m\\pi y/b)</span>",
+    "<span class=\"fl-inline\">\\sin(n\\pi xy/(ab))</span>",
+    "<span class=\"fl-inline\">\\sin(n\\pi x/a)\\sin(m\\pi y/b)</span>",
     "a time function only"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 9,
-   "prompt": "<p>Rectangular membrane frequencies satisfy</p>",
+   "prompt": "<p>For a membrane with fixed edges of lengths <span class=\"fl-inline\">a,b</span> and isotropic wave speed <span class=\"fl-inline\">c</span>, which rule gives the natural angular frequencies?</p>",
    "choices": [
-    "<i>ω<sub>nm</sub>=π c(n/a+m/b)</i>",
-    "<i>ω<sub>nm</sub>=π c√((n/a)<sup>2</sup>+(m/b)<sup>2</sup>)</i>",
-    "<i>ω<sub>nm</sub>=π c nm/(ab)</i>",
-    "<i>ω<sub>nm</sub>=c/(n+m)</i>"
-   ]
+    "<span class=\"fl-inline\">\\omega_{nm}=\\pi c(n/a+m/b)</span>",
+    "<span class=\"fl-inline\">\\omega_{nm}=\\pi c\\sqrt{(n/a)^2+(m/b)^2}</span>",
+    "<span class=\"fl-inline\">\\omega_{nm}=\\pi c\\,nm/(ab)</span>",
+    "<span class=\"fl-inline\">\\omega_{nm}=c/(n+m)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>A membrane mode <i>(n,m)=(3,2)</i> has</p>",
+   "prompt": "<p>On a fixed rectangular membrane, <span class=\"fl-inline\">n</span> counts half-waves along horizontal <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">m</span> along vertical <span class=\"fl-inline\">y</span>. How many interior nodal lines occur in the separated <span class=\"fl-inline\">(3,2)</span> mode?</p>",
    "choices": [
     "3 vertical and 2 horizontal",
     "1 vertical and 2 horizontal",
-    "6 vertical and no horizontal",
-    "2 interior vertical and 1 interior horizontal nodal lines"
-   ]
+    "6 vertical and none horizontal",
+    "2 vertical and 1 horizontal"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>The number of sign-alternating regions in membrane mode <i>(n,m)</i> is</p>",
+   "prompt": "<p>In a separated sine-product mode <span class=\"fl-inline\">(n,m)</span> of a fixed rectangular membrane, how many regions of alternating displacement sign are there?</p>",
    "choices": [
-    "<i>nm</i>",
-    "<i>n+m</i>",
-    "<i>(n-1)(m-1)</i>",
-    "<i>n<sup>2</sup>+m<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">nm</span>",
+    "<span class=\"fl-inline\">n+m</span>",
+    "<span class=\"fl-inline\">(n-1)(m-1)</span>",
+    "<span class=\"fl-inline\">n^2+m^2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
@@ -317,18 +321,20 @@ Feynman.add('1-49', 'practice', {
     "degenerate",
     "necessarily separated by an octave",
     "forbidden"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>On a non-square rectangle, swapping <i>n</i> and <i>m</i> generally</p>",
+   "prompt": "<p>For a nonsquare rectangular membrane fixed on its edges, exchanging two different positive mode indices <span class=\"fl-inline\">n</span> and <span class=\"fl-inline\">m</span> in a separated mode</p>",
    "choices": [
     "leaves every frequency unchanged",
     "changes no nodal pattern",
     "changes the frequency",
     "makes the mode nonlinear"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -339,7 +345,8 @@ Feynman.add('1-49', 'practice', {
     "wave speed has no units",
     "two squared index contributions combine under a square root",
     "all modes are degenerate"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
@@ -350,7 +357,8 @@ Feynman.add('1-49', 'practice', {
     "fall by a factor of two",
     "rise by a factor of four",
     "remain unchanged"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
@@ -361,29 +369,32 @@ Feynman.add('1-49', 'practice', {
     "removes all overtones equally",
     "changes sound into light",
     "selectively enhances source harmonics near its resonances"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>In two-dimensional separation, <i>k<sup>2</sup></i> equals</p>",
+   "prompt": "<p>In a two-dimensional isotropic wave equation, how is the squared wave number <span class=\"fl-inline\">k^2</span> related to its Cartesian components?</p>",
    "choices": [
-    "<i>k<sub>x</sub>+k<sub>y</sub></i>",
-    "<i>k<sub>x</sub><sup>2</sup>+k<sub>y</sub> <sup>2</sup></i>",
-    "<i>k<sub>x</sub>k<sub>y</sub></i>",
-    "<i>k<sub>x</sub><sup>2</sup>-k<sub>y</sub> <sup>2</sup></i> always"
-   ]
+    "<span class=\"fl-inline\">k_x+k_y</span>",
+    "<span class=\"fl-inline\">k_x^2+k_y^2</span>",
+    "<span class=\"fl-inline\">k_xk_y</span>",
+    "<span class=\"fl-inline\">k_x^2-k_y^2</span> always"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Any linear combination of two degenerate mode shapes is</p>",
+   "prompt": "<p>For a fixed membrane, any nonzero real linear combination of two independent degenerate spatial modes is</p>",
    "choices": [
     "necessarily a different frequency",
     "also a mode at their shared frequency",
     "not a solution",
     "always the zero field"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
