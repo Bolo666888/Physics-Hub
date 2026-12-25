@@ -21,7 +21,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Continuous charge and the factor one half"
    },
    {
-    "body": "<p><b>Problem.</b> A uniform sphere keeps the same charge while its radius doubles. Find the energy ratio.</p><p><b>Solution.</b> Because <i>U</i> is proportional to <i>1/a</i>, the energy is halved.</p><p><b>Interpretation and check.</b> Expansion lowers repulsive assembly energy; the missing half can become mechanical work if the sphere is allowed to expand. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
+    "body": "<p><b>Problem.</b> A uniform sphere keeps the same charge while its radius doubles. Find the energy ratio.</p><p><b>Solution.</b> Because <i>U</i> is proportional to <i>1/a</i>, the energy is halved.</p><p><b>Interpretation and check.</b> Expansion lowers repulsive assembly energy; the missing half can become mechanical work if the sphere is allowed to expand.</p>",
     "heading": "Worked Example 2 - Uniform sphere scaling",
     "kind": "example"
    },
@@ -30,9 +30,15 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Building a uniform charged sphere"
    },
    {
-    "body": "<p><b>Problem.</b> Compare a charged shell and a uniform charged sphere with equal <i>Q</i> and radius <i>a</i>.</p><p><b>Solution.</b> The shell coefficient is <i>1/2</i>; the uniform volume coefficient is <i>3/5</i>. Their ratio is <i>(3/5)/(1/2)=6/5</i>.</p><p><b>Interpretation and check.</b> Volume charge places some pairs closer on average, raising the energy. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
+    "body": "<p><b>Problem.</b> Compare a charged shell and a uniform charged sphere with equal <i>Q</i> and radius <i>a</i>.</p><p><b>Solution.</b> The shell coefficient is <i>1/2</i>; the uniform volume coefficient is <i>3/5</i>. Their ratio is <i>(3/5)/(1/2)=6/5</i>.</p><p><b>Interpretation and check.</b> Volume charge places some pairs closer on average, raising the energy.</p>",
     "heading": "Worked Example 3 - Shell versus uniform volume",
     "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is there no one-half in an unordered pair sum?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The notation <i>i&lt;j</i> includes each pair once already. One half is needed only when the summation or integral includes both orders.</p>"
    }
   ]
  },
@@ -49,7 +55,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Charging a capacitor"
    },
    {
-    "body": "<p><b>Problem.</b> A <i>4.0 μ F</i> capacitor is charged to <i>12 V</i>. Find stored energy.</p><p><b>Solution.</b> Use <i>U=CV<sup>2</sup>/2=(4.0×10<sup>−6</sup>)(144)/2=2.88×10<sup>−4</sup> J</i>.</p><p><b>Interpretation and check.</b> The energy is the area under the voltage-charge charging curve. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
+    "body": "<p><b>Problem.</b> A <i>4.0 μ F</i> capacitor is charged to <i>12 V</i>. Find stored energy.</p><p><b>Solution.</b> Use <i>U=CV<sup>2</sup>/2=(4.0×10<sup>−6</sup>)(144)/2=2.88×10<sup>−4</sup> J</i>.</p><p><b>Interpretation and check.</b> The energy is the area under the voltage-charge charging curve.</p>",
     "heading": "Worked Example 4 - Capacitor energy",
     "kind": "example"
    },
@@ -58,7 +64,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Virtual work at fixed charge"
    },
    {
-    "body": "<p><b>Problem.</b> Parallel plates have area <i>A</i>, spacing <i>d</i>, and isolated charge magnitude <i>Q</i>. Find attraction magnitude neglecting edges.</p><p><b>Solution.</b> With <i>C=ε<sub>0</sub>A/d</i>, <i>U=Q<sup>2</sup>d/(2ε<sub>0</sub>A)</i>. Differentiation gives <i>|F|=Q<sup>2</sup>/(2ε<sub>0</sub>A)=σ<sup>2</sup>A/(2ε<sub>0</sub>)</i>.</p><p><b>Interpretation and check.</b> Force is independent of spacing in the ideal fixed-charge infinite-plate approximation. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
+    "body": "<p><b>Problem.</b> Parallel plates have area <i>A</i>, spacing <i>d</i>, and isolated charge magnitude <i>Q</i>. Find attraction magnitude neglecting edges.</p><p><b>Solution.</b> With <i>C=ε<sub>0</sub>A/d</i>, <i>U=Q<sup>2</sup>d/(2ε<sub>0</sub>A)</i>. Differentiation gives <i>|F|=Q<sup>2</sup>/(2ε<sub>0</sub>A)=σ<sup>2</sup>A/(2ε<sub>0</sub>)</i>.</p><p><b>Interpretation and check.</b> Force is independent of spacing in the ideal fixed-charge infinite-plate approximation.</p>",
     "heading": "Worked Example 5 - Fixed-charge plate force",
     "kind": "example"
    },
@@ -67,7 +73,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Fixed voltage and the source ledger"
    },
    {
-    "body": "<p><b>Problem.</b> At fixed <i>V</i>, capacitance increases by <i>Δ C</i>. Compare capacitor-energy increase, source work, and mechanical work.</p><p><b>Solution.</b> The capacitor gains <i>Δ U=V<sup>2</sup>Δ C/2</i>. The source supplies <i>VΔ Q=V<sup>2</sup>Δ C</i>. The remaining half becomes mechanical work by the electric force; external quasistatic work has the opposite sign.</p><p><b>Interpretation and check.</b> The source ledger resolves the apparent force reversal. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
+    "body": "<p><b>Problem.</b> At fixed <i>V</i>, capacitance increases by <i>Δ C</i>. Compare capacitor-energy increase, source work, and mechanical work.</p><p><b>Solution.</b> The capacitor gains <i>Δ U=V<sup>2</sup>Δ C/2</i>. The source supplies <i>VΔ Q=V<sup>2</sup>Δ C</i>. The remaining half becomes mechanical work by the electric force; external quasistatic work has the opposite sign.</p><p><b>Interpretation and check.</b> The source ledger resolves the apparent force reversal.</p>",
     "heading": "Worked Example 6 - Fixed-voltage source work",
     "kind": "example"
    },
@@ -76,9 +82,15 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Electrostatic pressure on a conductor"
    },
    {
-    "body": "<p><b>Problem.</b> A conductor surface has outside field <i>3.0×10<sup>6</sup> V m<sup>−1</sup></i>. Find vacuum electrostatic pressure.</p><p><b>Solution.</b> Use <i>p=ε<sub>0</sub>E<sup>2</sup>/2</i>, giving about <i>39.8 Pa</i>.</p><p><b>Interpretation and check.</b> Large field need not imply large macroscopic pressure because vacuum permittivity is small. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
+    "body": "<p><b>Problem.</b> A conductor surface has outside field <i>3.0×10<sup>6</sup> V m<sup>−1</sup></i>. Find vacuum electrostatic pressure.</p><p><b>Solution.</b> Use <i>p=ε<sub>0</sub>E<sup>2</sup>/2</i>, giving about <i>39.8 Pa</i>.</p><p><b>Interpretation and check.</b> Large field need not imply large macroscopic pressure because vacuum permittivity is small.</p>",
     "heading": "Worked Example 7 - Electrostatic pressure",
     "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Can capacitor attraction reverse merely because a battery is connected?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. What changes is the energy ledger: at fixed voltage the source transfers charge and does work. Omitting that work creates a false sign reversal.</p>"
    }
   ]
  },
@@ -95,7 +107,7 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Ionic binding and the Madelung sum"
    },
    {
-    "body": "<p><b>Problem.</b> For <i>e<sup>2</sup>/(4πε<sub>0</sub>a)=5.12 eV</i> and <i>α=1.7476</i>, estimate Coulomb energy per ion pair.</p><p><b>Solution.</b> The energy is <i>-α(5.12) eV≈-8.95 eV</i>.</p><p><b>Interpretation and check.</b> Corrections from short-range repulsion and vibration reduce the magnitude of dissociation energy. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
+    "body": "<p><b>Problem.</b> For <i>e<sup>2</sup>/(4πε<sub>0</sub>a)=5.12 eV</i> and <i>α=1.7476</i>, estimate Coulomb energy per ion pair.</p><p><b>Solution.</b> The energy is <i>-α(5.12) eV≈-8.95 eV</i>.</p><p><b>Interpretation and check.</b> Corrections from short-range repulsion and vibration reduce the magnitude of dissociation energy.</p>",
     "heading": "Worked Example 8 - Madelung estimate",
     "kind": "example"
    },
@@ -104,9 +116,10 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Why repulsion is needed for equilibrium"
    },
    {
-    "body": "<p><b>Problem.</b> Compare <i>Z<sup>2</sup></i> with <i>Z(Z-1)</i> for <i>Z=6</i>.</p><p><b>Solution.</b> The continuum factor is <i>36</i>, while distinct-pair counting gives <i>30</i>, a ratio <i>5/6</i>.</p><p><b>Interpretation and check.</b> Self-pair removal is a substantial correction for a light nucleus. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
-    "heading": "Worked Example 9 - Finite proton count",
-    "kind": "example"
+    "body": "<p><b>Question.</b> Does a negative ionic lattice energy imply the pure Coulomb model predicts the observed spacing?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Negative energy indicates binding relative to separation, but short-range repulsion is needed to create a finite equilibrium spacing.</p>"
    }
   ]
  },
@@ -123,17 +136,12 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Mirror nuclei as a controlled comparison"
    },
    {
-    "body": "<p><b>Problem.</b> Find the radius ratio for mass numbers <i>A=64</i> and <i>A=8</i>.</p><p><b>Solution.</b> The ratio is <i>(64/8)<sup>1/3</sup>=8<sup>1/3</sup>=2</i>.</p><p><b>Interpretation and check.</b> An eightfold nucleon count doubles radius because density is approximately constant. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
-    "heading": "Worked Example 10 - Nuclear radius scaling",
-    "kind": "example"
-   },
-   {
     "body": "<p>The fastest route is to declare the constraint before differentiating. What charge-counting correction is needed when only a few protons are present? A continuum sphere suggests a factor <i>Z<sup>2</sup></i>, but self-pairs do not contribute to mutual point-proton energy. For a finite count, use <i>Z(Z-1)</i> in the simple uniform estimate.</p><p><b>Derivation route.</b> Start from the uniform-sphere coefficient and replace the continuum squared charge by the number of ordered distinct proton partners, with the pair factor already represented. The central relation is</p><span class=\"fl-display\">U_C\\approx \\frac35\\frac{Z(Z-1)e^2}{4\\pi\\epsilon_0R}</span><p><b>Physical meaning.</b> The correction matters most for small <i>Z</i>; as <i>Z</i> grows, <i>Z(Z-1)</i> approaches <i>Z<sup>2</sup></i> relatively.</p><p><b>Evidence and verification.</b> Inverting an observed Coulomb displacement for <i>R</i> provides an independent scale to compare with scattering radii. Check that an energy scales quadratically with charge and that every Coulomb-scale expression has dimensions of charge times potential.</p><p><b>Model boundary.</b> Uniform charge and identical spatial wavefunctions are rough nuclear models; shell structure and deformation modify the coefficient. <b>Reasoning hazard:</b> Including <i>Z<sup>2</sup></i> for a small nucleus counts each proton as interacting with itself. A complete solution names the system boundary and says whether sources, supports, or surrounding fields belong to the energy ledger.</p>",
     "heading": "Coulomb energy of a finite nucleus"
    },
    {
-    "body": "<p><b>Problem.</b> Show that integrating <i>u<sub>E</sub></i> between parallel plates reproduces capacitor energy.</p><p><b>Solution.</b> With <i>E=V/d</i> and volume <i>Ad</i>, <i>U=(ε<sub>0</sub>/2)(V<sup>2</sup>/d<sup>2</sup>)(Ad)=ε<sub>0</sub>AV<sup>2</sup>/(2d)=CV<sup>2</sup>/2</i>.</p><p><b>Interpretation and check.</b> The charge and field descriptions agree when the same fringe-field approximation is used. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
-    "heading": "Worked Example 11 - Uniform capacitor field",
+    "body": "<p><b>Problem.</b> Compare <i>Z<sup>2</sup></i> with <i>Z(Z-1)</i> for <i>Z=6</i>.</p><p><b>Solution.</b> The continuum factor is <i>36</i>, while distinct-pair counting gives <i>30</i>, a ratio <i>5/6</i>.</p><p><b>Interpretation and check.</b> Self-pair removal is a substantial correction for a light nucleus.</p>",
+    "heading": "Worked Example 9 - Finite proton count",
     "kind": "example"
    },
    {
@@ -141,9 +149,15 @@ Feynman.add('2-08', 'lessons', [
     "heading": "Nuclear radius and density scaling"
    },
    {
-    "body": "<p><b>Problem.</b> Find classical exterior energy for charge <i>q</i> outside radius <i>r<sub>c</sub></i>.</p><p><b>Solution.</b> Integrating <i>(ε<sub>0</sub>/2)E<sup>2</sup> 4π r<sup>2</sup>dr</i> gives <i>q<sup>2</sup>/(8πε<sub>0</sub>r<sub>c</sub>)</i>.</p><p><b>Interpretation and check.</b> Halving the cutoff doubles the energy, exposing short-distance sensitivity. Recompute once using a second representation when possible, and verify that the sign matches whether external assembly work is required or released.</p>",
-    "heading": "Worked Example 12 - Cutoff self-energy",
+    "body": "<p><b>Problem.</b> Find the radius ratio for mass numbers <i>A=64</i> and <i>A=8</i>.</p><p><b>Solution.</b> The ratio is <i>(64/8)<sup>1/3</sup>=8<sup>1/3</sup>=2</i>.</p><p><b>Interpretation and check.</b> An eightfold nucleon count doubles radius because density is approximately constant.</p>",
+    "heading": "Worked Example 10 - Nuclear radius scaling",
     "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why use <i>Z(Z-1)</i> rather than <i>Z<sup>2</sup></i> for a light nucleus?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Mutual electrostatic energy contains distinct proton pairs; no proton interacts with itself in that ledger.</p>"
    }
   ]
  },
@@ -160,12 +174,23 @@ Feynman.add('2-08', 'lessons', [
     "heading": "From charge energy to field energy"
    },
    {
+    "body": "<p><b>Problem.</b> Show that integrating <i>u<sub>E</sub></i> between parallel plates reproduces capacitor energy.</p><p><b>Solution.</b> Away from the plate edges, <span class=\"fl-inline\">E=V/d</span> throughout a volume <span class=\"fl-inline\">Ad</span>. Uniform energy density makes the integral a multiplication.</p><span class=\"fl-display\">U=\\frac{\\epsilon_0}{2}\\left(\\frac{V}{d}\\right)^2Ad=\\frac{\\epsilon_0 A}{2d}V^2.</span><p>Identify <span class=\"fl-inline\">\\epsilon_0A/d</span> as the plate capacitance <span class=\"fl-inline\">C</span>. This yields <span class=\"fl-inline\">CV^2/2</span>, the same result as assembling charge by integrating the rising voltage <span class=\"fl-inline\">q/C</span> from <span class=\"fl-inline\">q=0</span> to <span class=\"fl-inline\">q=CV</span>. The gap contains no free charge. The field there accounts for the stored energy in this approximation.</p>",
+    "heading": "Worked Example 11 - Uniform capacitor field",
+    "kind": "example"
+   },
+   {
     "body": "<p>Separate the representation from the observable total. Why care where energy is located if total energy is enough for static calculations? Local conservation requires changes inside a region to be accounted for by flow through its boundary or work within it. Field energy provides the language later extended to moving electromagnetic energy.</p><p><b>Derivation route.</b> Partition all space into small volumes and demand a continuity equation in the dynamic theory; in electrostatics, first identify the stored density <i>u<sub>E</sub></i>. The central relation is</p><span class=\"fl-display\">u_E=\\frac12\\epsilon_0 E^2</span><p><b>Physical meaning.</b> The formula is not merely a computational trick. It makes it possible to track energy in empty space and is compatible with mass-energy as a source of gravitation.</p><p><b>Evidence and verification.</b> Electromagnetic waves carry energy through regions containing no material charge, motivating a field-local description. Check that an energy scales quadratically with charge and that every Coulomb-scale expression has dimensions of charge times potential.</p><p><b>Model boundary.</b> Electrostatics alone does not show the energy flux law; a complete statement needs time-dependent Maxwell equations. <b>Reasoning hazard:</b> Calling the field-energy location uniquely observable in every formal rearrangement overstates what a static integral identity alone proves. A complete solution names the system boundary and says whether sources, supports, or surrounding fields belong to the energy ledger.</p>",
     "heading": "Local conservation as a stronger idea"
    },
    {
     "body": "<p>The fastest route is to declare the constraint before differentiating. When does the charge-to-field transformation require an extra boundary contribution? Integration by parts always produces a surface term. It vanishes for localized charges only when the enclosing boundary is sent to infinity with adequate falloff.</p><p><b>Derivation route.</b> Track <i>∫</i> ∇ <i>·(φ</i> ∇ <i>φ)dV=∮ φ</i> ∇ <i>φ· d</i> <b><i>a</i></b> rather than discarding it automatically. The central relation is</p><span class=\"fl-display\">U=\\frac{\\epsilon_0 }2\\int E^2\\,dV-\\frac{\\epsilon_0 }2\\oint\\phi \\nabla \\phi \\cdot  d\\mathbf a</span><p><b>Physical meaning.</b> For a finite computational region or imposed boundary potential, the surface term can encode energy exchanged with external electrodes or sources outside the chosen volume.</p><p><b>Evidence and verification.</b> At large radius around localized net charge, <i>φ</i> scales as <i>1/R</i>, its gradient as <i>1/R<sup>2</sup></i>, and area as <i>R<sup>2</sup></i>, so the product decays as <i>1/R</i>. Check that an energy scales quadratically with charge and that every Coulomb-scale expression has dimensions of charge times potential.</p><p><b>Model boundary.</b> Nonlocalized fields, infinite capacitors, and periodic systems need a carefully chosen reference volume and boundary accounting. <b>Reasoning hazard:</b> Dropping a surface term because the integrand 'looks like a divergence' is not a valid argument. A complete solution names the system boundary and says whether sources, supports, or surrounding fields belong to the energy ledger.</p>",
     "heading": "Surface terms and finite domains"
+   },
+   {
+    "body": "<p><b>Question.</b> Can a charge-free region contain electrostatic energy?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Yes. Charge density may vanish while a field produced by remote charges crosses the region, giving positive <i>ε<sub>0</sub>E<sup>2</sup>/2</i>.</p>"
    }
   ]
  },
@@ -182,38 +207,13 @@ Feynman.add('2-08', 'lessons', [
     "heading": "The point-charge ultraviolet divergence"
    },
    {
+    "body": "<p><b>Problem.</b> Find classical exterior energy for charge <i>q</i> outside radius <i>r<sub>c</sub></i>.</p><p><b>Solution.</b> The volume of a thin shell is <span class=\"fl-inline\">4\\pi r^2\\,dr</span>, and the Coulomb field falls as <span class=\"fl-inline\">1/r^2</span>. Multiply the shell volume by <span class=\"fl-inline\">\\epsilon_0E^2/2</span>.</p><span class=\"fl-display\">dU=\\frac{q^2}{8\\pi\\epsilon_0}\\frac{dr}{r^2}.</span><span class=\"fl-display\">U_{\\rm out}=\\frac{q^2}{8\\pi\\epsilon_0}\\left[-\\frac1r\\right]_{r_c}^{\\infty}=\\frac{q^2}{8\\pi\\epsilon_0r_c}.</span><p>The contribution from infinity vanishes. The shell between <span class=\"fl-inline\">r_c</span> and <span class=\"fl-inline\">2r_c</span> alone contains half this exterior energy. Halving the cutoff adds as much as was already present, explaining the sensitivity to the inner boundary.</p>",
+    "heading": "Worked Example 12 - Cutoff self-energy",
+    "kind": "example"
+   },
+   {
     "body": "<p>Begin with a state-to-state energy ledger. What does assigning a finite radius to charge accomplish? A radius or cutoff makes the classical self-energy finite, but its value depends on the assumed internal charge distribution and does not by itself explain elementary-particle structure.</p><p><b>Derivation route.</b> Choose a model-thin shell or uniform sphere-compute its finite assembly energy, and examine how the result changes with radius and profile. The central relation is</p><span class=\"fl-display\">U_{\\mathrm{shell}}=\\frac12\\frac{q^2}{4\\pi\\epsilon_0a}</span><p><b>Physical meaning.</b> A cutoff is a transparent way to expose sensitivity to short-distance physics. It is not permission to treat the chosen radius as experimentally established.</p><p><b>Evidence and verification.</b> Uniform volume charge gives a coefficient <i>3/5</i>, whereas a shell gives <i>1/2</i>, both multiplying the same Coulomb scale. Check that an energy scales quadratically with charge and that every Coulomb-scale expression has dimensions of charge times potential.</p><p><b>Model boundary.</b> Quantum field theory treats particle self-energy with a more sophisticated framework; this chapter's classical model is a conceptual warning, not a modern particle model. <b>Reasoning hazard:</b> Subtracting an infinity without specifying what observable is held fixed hides rather than resolves the modeling issue. A complete solution names the system boundary and says whether sources, supports, or surrounding fields belong to the energy ledger.</p>",
     "heading": "Regularization is not a complete physical cure"
-   },
-   {
-    "body": "<p><b>Question.</b> Why is there no one-half in an unordered pair sum?</p>",
-    "heading": "Concept Check 1",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> The notation <i>i&lt;j</i> includes each pair once already. One half is needed only when the summation or integral includes both orders.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Can capacitor attraction reverse merely because a battery is connected?</p>",
-    "heading": "Concept Check 2",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> No. What changes is the energy ledger: at fixed voltage the source transfers charge and does work. Omitting that work creates a false sign reversal.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Does a negative ionic lattice energy imply the pure Coulomb model predicts the observed spacing?</p>",
-    "heading": "Concept Check 3",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Negative energy indicates binding relative to separation, but short-range repulsion is needed to create a finite equilibrium spacing.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Why use <i>Z(Z-1)</i> rather than <i>Z<sup>2</sup></i> for a light nucleus?</p>",
-    "heading": "Concept Check 4",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> Mutual electrostatic energy contains distinct proton pairs; no proton interacts with itself in that ledger.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Can a charge-free region contain electrostatic energy?</p>",
-    "heading": "Concept Check 5",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Charge density may vanish while a field produced by remote charges crosses the region, giving positive <i>ε<sub>0</sub>E<sup>2</sup>/2</i>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Which end causes the point-charge energy divergence?</p>",

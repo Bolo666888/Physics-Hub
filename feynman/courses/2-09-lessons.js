@@ -21,7 +21,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Why a grounded person does not span the undisturbed air voltage"
    },
    {
-    "body": "<p><b>Problem.</b> Why is <i>(100 V m<sup>−1</sup>)(1.8 m)</i> not the voltage across a grounded person's body?</p><p><b>Solution.</b> The person changes the boundary-value problem and becomes nearly equipotential with ground.</p><p><b>Interpretation and check.</b> The multiplication describes the air field before insertion, not the conductor after insertion. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
+    "body": "<p><b>Problem.</b> Why is <i>(100 V m<sup>−1</sup>)(1.8 m)</i> not the voltage across a grounded person's body?</p><p><b>Solution.</b> The person changes the boundary-value problem and becomes nearly equipotential with ground.</p><p><b>Interpretation and check.</b> The multiplication describes the air field before insertion, not the conductor after insertion.</p>",
     "heading": "Worked Example 2 - Undisturbed body voltage",
     "kind": "example"
    },
@@ -30,7 +30,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Measuring a field that the instrument perturbs"
    },
    {
-    "body": "<p><b>Problem.</b> A shielded plate of area <i>0.020 m<sup>2</sup></i> changes charge by <i>18 pC</i>. Estimate normal field.</p><p><b>Solution.</b> <i>E=Δ Q/(ε<sub>0</sub>A)≈102 V m<sup>−1</sup></i>.</p><p><b>Interpretation and check.</b> Geometry and shielding calibration determine the sign. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
+    "body": "<p><b>Problem.</b> A shielded plate of area <i>0.020 m<sup>2</sup></i> changes charge by <i>18 pC</i>. Estimate normal field.</p><p><b>Solution.</b> <i>E=Δ Q/(ε<sub>0</sub>A)≈102 V m<sup>−1</sup></i>.</p><p><b>Interpretation and check.</b> Geometry and shielding calibration determine the sign.</p>",
     "heading": "Worked Example 3 - Field-mill charge",
     "kind": "example"
    },
@@ -39,9 +39,15 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Vertical profile and ionospheric potential"
    },
    {
-    "body": "<p><b>Problem.</b> Approximate a field that falls linearly from <i>100 V m<sup>−1</sup></i> at ground to zero at <i>8.0 km</i>. Find potential rise.</p><p><b>Solution.</b> The area of the triangle is <i>(1/2)(100)(8000)=4.0×10<sup>5</sup> V</i>.</p><p><b>Interpretation and check.</b> A decreasing profile yields hundreds of kilovolts without constant field to high altitude. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
+    "body": "<p><b>Problem.</b> Approximate a field that falls linearly from <i>100 V m<sup>−1</sup></i> at ground to zero at <i>8.0 km</i>. Find potential rise.</p><p><b>Solution.</b> The area of the triangle is <i>(1/2)(100)(8000)=4.0×10<sup>5</sup> V</i>.</p><p><b>Interpretation and check.</b> A decreasing profile yields hundreds of kilovolts without constant field to high altitude.</p>",
     "heading": "Worked Example 4 - Column potential",
     "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Does upward-increasing potential mean an upward field?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Field points toward decreasing potential, so the field is downward in the chosen coordinates.</p>"
    }
   ]
  },
@@ -58,7 +64,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Atmospheric Ohm's law"
    },
    {
-    "body": "<p><b>Problem.</b> For <i>J=2.0 pA m<sup>−2</sup></i> and <i>E=100 V m<sup>−1</sup></i>, estimate <i>κ</i>.</p><p><b>Solution.</b> <i>κ=J/E=2.0×10<sup>−14</sup> S m<sup>−1</sup></i>.</p><p><b>Interpretation and check.</b> Air is a very weak but nonzero conductor. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
+    "body": "<p><b>Problem.</b> For <i>J=2.0 pA m<sup>−2</sup></i> and <i>E=100 V m<sup>−1</sup></i>, estimate <i>κ</i>.</p><p><b>Solution.</b> <i>κ=J/E=2.0×10<sup>−14</sup> S m<sup>−1</sup></i>.</p><p><b>Interpretation and check.</b> Air is a very weak but nonzero conductor.</p>",
     "heading": "Worked Example 5 - Conductivity",
     "kind": "example"
    },
@@ -67,17 +73,12 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Ion production and cosmic-ray evidence"
    },
    {
-    "body": "<p><b>Problem.</b> At fixed current density conductivity falls by factor <i>5</i>. What happens to field?</p><p><b>Solution.</b> Ohm's law gives a fivefold field increase.</p><p><b>Interpretation and check.</b> This explains strong local gradient variability in polluted or dusty air. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
-    "heading": "Worked Example 6 - Aerosol effect",
-    "kind": "example"
-   },
-   {
     "body": "<p>Why can dirty air have lower electrical conductivity even when it contains many charged particles? Fast small ions are efficient charge carriers. When they attach to aerosol particles, charge is transferred to much heavier, less mobile carriers, lowering conductivity.</p><p><b>Reasoning route.</b> Compare conductivity contributions <i>n|q|μ</i> before and after attachment while allowing number density and mobility to change separately. The compact relation is</p><span class=\"fl-display\">\\kappa\\propto n\\mu</span><p><b>Meaning and evidence.</b> More charged objects do not guarantee larger current; mobility can dominate. Coastal spray, dust, smoke, pollution, humidity, and nucleation alter the carrier population. At roughly common fair-weather current, a conductivity reduction produces a larger potential gradient near the surface.</p><p><b>Model audit.</b> Recombination, multiple charging, aerosol size spectra, ventilation, and radon sources require fuller balance equations. <b>Common trap:</b> Equating ion count with conductivity ignores charge magnitude and mobility. Before accepting a result, identify the measured quantity, the inferred quantity, the sign convention, and the spatial or temporal scale over which the approximation is used.</p>",
     "heading": "Small ions, aerosol attachment, and mobility"
    },
    {
-    "body": "<p><b>Problem.</b> Use <i>V=4.0×10<sup>5</sup> V</i> and <i>I=1.8×10<sup>3</sup> A</i>.</p><p><b>Solution.</b> <i>P=VI=7.2×10<sup>8</sup> W</i>, or <i>720 MW</i>.</p><p><b>Interpretation and check.</b> Global power coexists with tiny locally collectible current density. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
-    "heading": "Worked Example 7 - Global power",
+    "body": "<p><b>Problem.</b> At fixed current density conductivity falls by factor <i>5</i>. What happens to field?</p><p><b>Solution.</b> Ohm's law gives a fivefold field increase.</p><p><b>Interpretation and check.</b> This explains strong local gradient variability in polluted or dusty air.</p>",
+    "heading": "Worked Example 6 - Aerosol effect",
     "kind": "example"
    },
    {
@@ -85,18 +86,19 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Altitude, mean free path, and conductivity"
    },
    {
-    "body": "<p><b>Problem.</b> Environment cools <i>6 K km<sup>−1</sup></i>; a dry parcel cools <i>9.8 K km<sup>−1</sup></i>. Is a lifted parcel buoyant?</p><p><b>Solution.</b> It becomes colder than its environment and tends to sink, so the layer is dry stable.</p><p><b>Interpretation and check.</b> Compare parcel and environment at the same new altitude. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
-    "heading": "Worked Example 8 - Dry stability",
-    "kind": "example"
-   },
-   {
     "body": "<p>How can a minuscule current per square meter add to a large global current? Earth has enormous area. Integrating fair-weather current density across the applicable area yields a total of order kiloamperes and, with hundreds of kilovolts, substantial global electrical power.</p><p><b>Reasoning route.</b> Compute <i>I=∫ J<sub>n</sub> dA</i>, then <i>P=VI</i>, while excluding or separately treating disturbed-weather generator regions. The compact relation is</p><span class=\"fl-display\">I_{\\mathrm{global}}=\\int J_n\\,dA,\\quad  P\\approx  V_I I</span><p><b>Meaning and evidence.</b> Large power does not mean it is easily harvested locally: local current density is extremely small and any collector perturbs the field. Without a generator, Earth's charge would relax on a short timescale compared with the persistence of atmospheric electricity.</p><p><b>Model audit.</b> Current density is nonuniform; Earth area, fair-weather fraction, and simultaneous storm activity are time dependent. <b>Common trap:</b> Multiplying global voltage by a local electrode current and calling it an available power source ignores internal column resistance and perturbation. Before accepting a result, identify the measured quantity, the inferred quantity, the sign convention, and the spatial or temporal scale over which the approximation is used.</p>",
     "heading": "From tiny current density to global power"
    },
    {
-    "body": "<p><b>Problem.</b> A cloud property is <i>20</i> units, environment <i>10</i>, and entrained fraction <i>0.30</i>. Find mixture.</p><p><b>Solution.</b> <i>(0.70)(20)+(0.30)(10)=17</i> units.</p><p><b>Interpretation and check.</b> Mixing pulls the updraft toward environmental conditions. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
-    "heading": "Worked Example 9 - Entrainment mix",
+    "body": "<p><b>Problem.</b> Use <i>V=4.0×10<sup>5</sup> V</i> and <i>I=1.8×10<sup>3</sup> A</i>.</p><p><b>Solution.</b> <i>P=VI=7.2×10<sup>8</sup> W</i>, or <i>720 MW</i>.</p><p><b>Interpretation and check.</b> Global power coexists with tiny locally collectible current density.</p>",
+    "heading": "Worked Example 7 - Global power",
     "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can positive and negative ions add rather than cancel in current?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Their charge signs and drift directions both reverse, leaving charge times velocity in the same conventional-current direction.</p>"
    }
   ]
  },
@@ -113,7 +115,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "The global electric circuit"
    },
    {
-    "body": "<p><b>Problem.</b> A storm rebuilds <i>20 C</i> in <i>5 s</i>. Estimate current.</p><p><b>Solution.</b> <i>I~Δ Q/Δ t=4 A</i>.</p><p><b>Interpretation and check.</b> A viable charge-separation model must sustain amperes, not merely a detectable charge. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
+    "body": "<p><b>Problem.</b> A storm rebuilds <i>20 C</i> in <i>5 s</i>. Estimate current.</p><p><b>Solution.</b> <i>I~Δ Q/Δ t=4 A</i>.</p><p><b>Interpretation and check.</b> A viable charge-separation model must sustain amperes, not merely a detectable charge.</p>",
     "heading": "Worked Example 10 - Storm current",
     "kind": "example"
    },
@@ -122,9 +124,10 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Universal time as evidence for a shared upper node"
    },
    {
-    "body": "<p><b>Problem.</b> A leader step of <i>50 m</i> occurs over <i>1.0 μ s</i>. Find step speed.</p><p><b>Solution.</b> <i>v=5.0×10<sup>7</sup> m s<sup>−1</sup></i>, about one sixth of light speed.</p><p><b>Interpretation and check.</b> Pause time and moving-step duration are distinct. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
-    "heading": "Worked Example 11 - Leader speed",
-    "kind": "example"
+    "body": "<p><b>Question.</b> Would a purely local solar-day mechanism peak at the same universal time everywhere?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Universal-time synchronization suggests coupling through a shared upper-atmosphere potential and global generator distribution.</p>"
    }
   ]
  },
@@ -141,8 +144,8 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Dry adiabatic stability"
    },
    {
-    "body": "<p><b>Problem.</b> A triangular current pulse peaks at <i>20 kA</i> and lasts <i>2.0 ms</i>. Estimate charge.</p><p><b>Solution.</b> Area is <i>(1/2)(2.0×10<sup>4</sup>)(2.0×10<sup>−3</sup>)=20 C</i>.</p><p><b>Interpretation and check.</b> Peak current alone is not transferred charge; integrate the waveform. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
-    "heading": "Worked Example 12 - Stroke charge",
+    "body": "<p><b>Problem.</b> Environment cools <i>6 K km<sup>−1</sup></i>; a dry parcel cools <i>9.8 K km<sup>−1</sup></i>. Is a lifted parcel buoyant?</p><p><b>Solution.</b> It becomes colder than its environment and tends to sink, so the layer is dry stable.</p><p><b>Interpretation and check.</b> Compare parcel and environment at the same new altitude.</p>",
+    "heading": "Worked Example 8 - Dry stability",
     "kind": "example"
    },
    {
@@ -154,8 +157,19 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Entrainment corrects the isolated-parcel picture"
    },
    {
+    "body": "<p><b>Problem.</b> A cloud property is <i>20</i> units, environment <i>10</i>, and entrained fraction <i>0.30</i>. Find mixture.</p><p><b>Solution.</b> <i>(0.70)(20)+(0.30)(10)=17</i> units.</p><p><b>Interpretation and check.</b> Mixing pulls the updraft toward environmental conditions.</p>",
+    "heading": "Worked Example 9 - Entrainment mix",
+    "kind": "example"
+   },
+   {
     "body": "<p>How do updraft, ice growth, precipitation, downdraft, and anvil stage fit one evolving cell? A developing cell is updraft dominated; a mature cell contains strong rising and falling regions as precipitation forms; a dissipating cell loses the warm inflow while downdraft and high ice remnants persist.</p><p><b>Reasoning route.</b> Track mass, buoyancy, phase changes, and hydrometeor loading through time rather than treating the cloud as a static object. The compact relation is</p><span class=\"fl-display\">\\frac{dM_{\\mathrm{cell}}}{dt}=\\dot M_{\\mathrm{in}}-\\dot M_{\\mathrm{out}}</span><p><b>Meaning and evidence.</b> Falling ice and rain help initiate descending flow; entrained high-altitude air can become negatively buoyant as it descends. Surface outflow produces the cool gust front preceding rain. The appearance of precipitation, strong downdraft, and major electrification are temporally linked in the mature phase.</p><p><b>Model audit.</b> Multicell storms, supercells, shear, rotation, terrain, and mesoscale organization extend beyond a single isolated cell. <b>Common trap:</b> Assuming a cell's updraft and downdraft contain identical unmixed air obscures the mass replacement and energy source. Before accepting a result, identify the measured quantity, the inferred quantity, the sign convention, and the spatial or temporal scale over which the approximation is used.</p>",
     "heading": "Storm-cell life cycle"
+   },
+   {
+    "body": "<p><b>Question.</b> Is warm-below-cold automatically convectively unstable?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Compare a displaced parcel's adiabatic temperature with its environment at the new height.</p>"
    }
   ]
  },
@@ -178,6 +192,17 @@ Feynman.add('2-09', 'lessons', [
    {
     "body": "<p>What turns a qualitative story into a testable storm-electrification model? A model must predict sign, charge rate, altitude layers, dependence on temperature and phase, particle-size sorting, and response to field, while respecting limited ion supply.</p><p><b>Reasoning route.</b> Write a charge continuity budget for each particle class and couple it to measured vertical velocities, collision rates, and electric-field evolution. The compact relation is</p><span class=\"fl-display\">\\frac{\\partial \\rho _q}{\\partial  t}+\\nabla \\cdot \\mathbf J_q=S_q</span><p><b>Meaning and evidence.</b> Historical breaking-drop ideas fail when predicted sign or required liquid phase disagrees with storms. A limited mechanism can still teach which experimental discriminants matter. Laboratory collision experiments, instrumented balloons, radar hydrometeor classification, and in situ field measurements constrain different pieces of the budget.</p><p><b>Model audit.</b> No small set of bulk variables captures all turbulence, mixed-phase chemistry, and stochastic discharge initiation. <b>Common trap:</b> Adding ad hoc mechanisms until a sign matches, without checking current magnitude and resource depletion, is not an explanation. Before accepting a result, identify the measured quantity, the inferred quantity, the sign convention, and the spatial or temporal scale over which the approximation is used.</p>",
     "heading": "How to judge charge-separation theories"
+   },
+   {
+    "body": "<p>In a simplified cloud model, collisions separate <span class=\"fl-inline\">50\\,\\mathrm{pC}</span> per successful encounter. Only one encounter in five ultimately carries the charges to different layers. How many encounters per second would maintain a separation current of <span class=\"fl-inline\">2.0\\,\\mathrm A</span>?</p><p>The current counts the magnitude of positive charge delivered to one layer per second. The equal negative charge delivered to the other layer records the same separation event. Counting both would double the inferred current.</p><span class=\"fl-display\">q_{\\rm eff}=0.20(50\\times10^{-12}\\,\\mathrm C)=1.0\\times10^{-11}\\,\\mathrm C.</span><span class=\"fl-display\">\\dot N=\\frac{I}{q_{\\rm eff}}=2.0\\times10^{11}\\,\\mathrm{s^{-1}}.</span><p>A measured rate of <span class=\"fl-inline\">10^{10}</span> such encounters per second would account for only <span class=\"fl-inline\">0.10\\,\\mathrm A</span>. The proposed microscopic mechanism could have the correct charge sign yet supply just five percent of the required current. This calculation tests a hypothetical rate model, and real clouds require spatially resolved measurements.</p>",
+    "heading": "Worked example - Can a proposed charge carrier supply the storm current?",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Is getting the observed charge sign enough to validate a storm electrification theory?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. It must also supply charge magnitude, rate, altitude structure, phase dependence, and ion resources.</p>"
    }
   ]
  },
@@ -194,42 +219,22 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Stepped leader and channel preparation"
    },
    {
+    "body": "<p><b>Problem.</b> A leader step of <i>50 m</i> occurs over <i>1.0 μ s</i>. Find step speed.</p><p><b>Solution.</b> Convert the moving time to seconds before dividing.</p><span class=\"fl-display\">v_{\\rm step}=\\frac{50\\,\\mathrm m}{1.0\\times10^{-6}\\,\\mathrm s}=5.0\\times10^7\\,\\mathrm{m/s}.</span><p>This is about one sixth of the speed of light. A camera that averages over pauses between steps would report a much smaller speed. For example, if the leader paused for <span class=\"fl-inline\">49\\,\\mu\\mathrm s</span> after each such step, the average would be <span class=\"fl-inline\">50\\,\\mathrm m/(50\\,\\mu\\mathrm s)=10^6\\,\\mathrm{m/s}</span>. The two measurements cover different intervals.</p>",
+    "heading": "Worked Example 11 - Leader speed",
+    "kind": "example"
+   },
+   {
     "body": "<p>Why does the brightest motion appear to travel upward after ground connection? Once a conducting path connects cloud and ground, discharge begins near the attachment point and a high-current wave of channel neutralization propagates upward, producing intense light and heating.</p><p><b>Reasoning route.</b> Track which channel segment changes current and luminosity first rather than following individual electrons as though they travel the full channel instantly. The compact relation is</p><span class=\"fl-display\">\\Delta Q=\\int I(t)\\,dt</span><p><b>Meaning and evidence.</b> Peak current and total transferred charge describe different features of the pulse. Rapid heating expands air and launches the acoustic wave heard as thunder. Time-resolved photographs show the bright front progressing from ground toward cloud along the leader path.</p><p><b>Model audit.</b> Channel electrodynamics, distributed resistance, inductance, radiation, and shock-wave formation require more than a lumped wire analogy. <b>Common trap:</b> The apparent upward luminous front does not mean negative cloud charge is being transported upward from Earth. Before accepting a result, identify the measured quantity, the inferred quantity, the sign convention, and the spatial or temporal scale over which the approximation is used.</p>",
     "heading": "Return stroke, current, and thunder"
    },
    {
+    "body": "<p><b>Problem.</b> A triangular current pulse peaks at <i>20 kA</i> and lasts <i>2.0 ms</i>. Estimate charge.</p><p><b>Solution.</b> Current is the rate of charge transfer, so the charge magnitude is the area of the positive current pulse. A triangle occupies half the area of a rectangle of the same height and base.</p><span class=\"fl-display\">Q=\\tfrac12 I_{\\rm peak}\\Delta t=\\tfrac12(20{,}000\\,\\mathrm A)(0.0020\\,\\mathrm s)=20\\,\\mathrm C.</span><p>A rectangular pulse at that same peak for the full duration would transfer 40 C. A current trace tells us something a peak reading alone cannot.</p>",
+    "heading": "Worked Example 12 - Stroke charge",
+    "kind": "example"
+   },
+   {
     "body": "<p>Why can one visible flash flicker several times along nearly the same path? After a return stroke, residual ionization makes the old channel easier to reuse. A faster dart leader can descend more continuously, followed by another return stroke. Branch connections determine which paths brighten.</p><p><b>Reasoning route.</b> Treat a flash as a sequence of leader-return pairs rather than one continuous current. Use optical timing and current records to count strokes. The compact relation is</p><span class=\"fl-display\">Q_{\\mathrm{flash}}=\\sum_k\\int I_k(t)\\,dt</span><p><b>Meaning and evidence.</b> A branch that does not reach ground may brighten in an apparently downward direction as charge empties after the return front passes its junction. Another stroke may later choose a different grounded branch. Rotating or streak-camera images separate repeated luminous events in time and demonstrate path reuse.</p><p><b>Model audit.</b> Continuing current, recoil leaders, intracloud activity, and positive lightning add variants beyond the basic negative downward flash. <b>Common trap:</b> Counting one photographed channel as one current pulse ignores multiple strokes too close for unaided vision. Before accepting a result, identify the measured quantity, the inferred quantity, the sign convention, and the spatial or temporal scale over which the approximation is used.</p>",
     "heading": "Dart leaders, repeated strokes, and branches"
-   },
-   {
-    "body": "<p><b>Question.</b> Does upward-increasing potential mean an upward field?</p>",
-    "heading": "Concept Check 1",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Field points toward decreasing potential, so the field is downward in the chosen coordinates.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Why can positive and negative ions add rather than cancel in current?</p>",
-    "heading": "Concept Check 2",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> Their charge signs and drift directions both reverse, leaving charge times velocity in the same conventional-current direction.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Would a purely local solar-day mechanism peak at the same universal time everywhere?</p>",
-    "heading": "Concept Check 3",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Universal-time synchronization suggests coupling through a shared upper-atmosphere potential and global generator distribution.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Is warm-below-cold automatically convectively unstable?</p>",
-    "heading": "Concept Check 4",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Compare a displaced parcel's adiabatic temperature with its environment at the new height.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Is getting the observed charge sign enough to validate a storm electrification theory?</p>",
-    "heading": "Concept Check 5",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It must also supply charge magnitude, rate, altitude structure, phase dependence, and ion resources.</p>"
    },
    {
     "body": "<p><b>Question.</b> Does the bright return stroke initially travel from cloud to ground?</p>",
