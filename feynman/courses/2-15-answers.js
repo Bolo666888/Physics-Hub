@@ -82,81 +82,81 @@ Feynman.add('2-15', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The magnetic force changes direction of velocity rather than its magnitude. The statement \"<b><i>v</i></b> is perpendicular to <b><i>v</i></b> <i>×</i> <b><i>B</i></b>, so their dot product vanishes.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Power is the force component along the velocity times speed. For the magnetic part of the Lorentz force,</p><span class=\"fl-display\">P_B=q\\mathbf v\\cdot(\\mathbf v\\times\\mathbf B)=0.</span><p>The magnetic force can turn a trajectory without changing the speed of a point charge.</p>",
   "other": {
-   "B": "<p>The option states \"Magnetic force itself is always zero..\" It conflicts with this controlling result: The magnetic force changes direction of velocity rather than its magnitude. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"The charge has no kinetic energy..\" It conflicts with this controlling result: The magnetic force changes direction of velocity rather than its magnitude. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"Magnetic field is always perpendicular to electric field..\" It conflicts with this controlling result: The magnetic force changes direction of velocity rather than its magnitude. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>A moving charge with velocity across the field experiences a magnetic force of magnitude <span class=\"fl-inline\">|q|vB</span>.</p>",
+   "C": "<p>An orbiting charge has kinetic energy even when its speed remains constant.</p>",
+   "D": "<p>The electric and magnetic fields may have any relative orientation. The relevant perpendicularity involves the particle velocity.</p>"
   }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 9,
-  "why": "<p>A complete apparatus includes nonmagnetic forces and reservoirs. The statement \"Constraints, electric fields, and the current source exchange energy between drift and bulk motion.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Split a carrier's velocity into bulk motion <span class=\"fl-inline\">\\mathbf V</span> and drift <span class=\"fl-inline\">\\mathbf u</span>. Zero total magnetic power implies</p><span class=\"fl-display\">\\mathbf F_B\\cdot\\mathbf V=-\\mathbf F_B\\cdot\\mathbf u.</span><p>A moving wire can therefore receive mechanical power while the drift contribution has the opposite sign. Constraints transmit force to the wire and electric fields maintained by a source can sustain the current.</p>",
   "other": {
-   "A": "<p>The option states \"The wire must have zero current while moving..\" It conflicts with this controlling result: A complete apparatus includes nonmagnetic forces and reservoirs. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"Each carrier gains kinetic energy directly from its magnetic force..\" It conflicts with this controlling result: A complete apparatus includes nonmagnetic forces and reservoirs. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"The magnetic field creates energy from nothing..\" It conflicts with this controlling result: A complete apparatus includes nonmagnetic forces and reservoirs. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>The magnetic force on a wire segment is proportional to its current. Motion need not interrupt that current.</p>",
+   "C": "<p>For each carrier the dot product of its magnetic force with its full velocity is zero.</p>",
+   "D": "<p>Mechanical output must be balanced by an energy change elsewhere, for instance electrical work from a current regulator.</p>"
   }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The negative angular derivative gives the fixed-current torque. The statement \"<i>U<sub>mech</sub>=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Take <span class=\"fl-inline\">\\theta</span> positive away from alignment and keep the moment fixed in the loop. The mechanical potential must give the restoring torque by a negative angular derivative.</p><span class=\"fl-display\">-\\frac{\\partial}{\\partial\\theta}(-\\mu B\\cos\\theta)=-\\mu B\\sin\\theta.</span><p>This selects <span class=\"fl-inline\">U_{\\rm mech}=-\\boldsymbol\\mu\\cdot\\mathbf B</span> up to an additive constant.</p>",
   "other": {
-   "A": "<p>The option states \"<i>U<sub>mech</sub>=B<sup>2</sup>/μ</i>.\" It conflicts with this controlling result: The negative angular derivative gives the fixed-current torque. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>U<sub>mech</sub>=+</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>.\" It conflicts with this controlling result: The negative angular derivative gives the fixed-current torque. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<i>U<sub>mech</sub>=μ/B</i>.\" It conflicts with this controlling result: The negative angular derivative gives the fixed-current torque. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>At fixed field and moment magnitudes this has no angular dependence and predicts no aligning torque.</p>",
+   "C": "<p>The positive dot product gives the field interaction energy of prescribed currents. Using its negative derivative alone reverses the mechanical torque.</p>",
+   "D": "<p>Dividing moment by field gives the wrong units for energy and misses the orientation.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The two quantities use different system boundaries and constraints. The statement \"Current regulators do electrical work while geometry and mutual flux change.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Consider two maintained currents with changing mutual inductance <span class=\"fl-inline\">M</span> and fixed self-inductances. The field cross energy changes by <span class=\"fl-inline\">I_1I_2\\,dM</span>. Each source supplies this amount through the changing flux of the other loop. The remainder is available for mechanical work.</p><span class=\"fl-display\">dW_{\\rm mech}=2I_1I_2\\,dM-I_1I_2\\,dM</span><span class=\"fl-display\">=I_1I_2\\,dM=-dU_{\\rm mech}.</span><p>That is why the mechanical potential has the opposite geometry-dependent sign.</p>",
   "other": {
-   "A": "<p>The option states \"Magnetic field has negative units..\" It conflicts with this controlling result: The two quantities use different system boundaries and constraints. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"Mechanical energy is never conserved..\" It conflicts with this controlling result: The two quantities use different system boundaries and constraints. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"The cross product is noncommutative..\" It conflicts with this controlling result: The two quantities use different system boundaries and constraints. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>A sign difference between two energies comes from the work balance. Physical units cannot introduce such a sign.</p>",
+   "B": "<p>Conservation applies to the whole apparatus. Electrical energy can enter or leave its mechanical part.</p>",
+   "C": "<p>The energy contains a scalar product of fields. Reordering a vector cross product cannot account for source work.</p>"
   }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Fixed charge makes ordinary stored field energy the appropriate potential. The statement \"<i>U=Q<sup>2</sup>/(2C)</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Charging a linear capacitor at fixed geometry requires incremental work <span class=\"fl-inline\">V(q)\\,dq=(q/C)\\,dq</span>. Integrating gives</p><span class=\"fl-display\">U=\\int_0^Q\\frac qC\\,dq=\\frac{Q^2}{2C}.</span><p>Once isolated, the charge stays fixed during a displacement. The force follows from <span class=\"fl-inline\">-(\\partial U/\\partial x)_Q</span> with <span class=\"fl-inline\">C=C(x)</span>.</p>",
   "other": {
-   "A": "<p>The option states \"<i>U=QV<sup>2</sup></i>.\" It conflicts with this controlling result: Fixed charge makes ordinary stored field energy the appropriate potential. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>U=-CV<sup>2</sup>/2</i>.\" It conflicts with this controlling result: Fixed charge makes ordinary stored field energy the appropriate potential. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<i>U=C/(2Q<sup>2</sup>)</i>.\" It conflicts with this controlling result: Fixed charge makes ordinary stored field energy the appropriate potential. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Charge times voltage has energy units. A second power of voltage gives an extra factor with dimensions.</p>",
+   "C": "<p>The negative expression includes the effect of a voltage reservoir. The capacitor here is isolated.</p>",
+   "D": "<p>This scales inversely with the square of the charge and has units of inverse energy.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The voltage reservoir contributes <i>VdQ</i>, reversing the relevant derivative sign. The statement \"<i>U<sub>mech,V</sub>=-CV<sup>2</sup>/2</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>At fixed <span class=\"fl-inline\">V</span> a capacitance change draws charge <span class=\"fl-inline\">dQ=V\\,dC</span> from the supply. The supply delivers <span class=\"fl-inline\">V\\,dQ=V^2dC</span>, while the stored energy increases by half that amount.</p><span class=\"fl-display\">U_{\\rm mech,V}=U_{\\rm field}-VQ</span><span class=\"fl-display\">=\\tfrac12 CV^2-CV^2=-\\tfrac12 CV^2.</span><p>The negative derivative predicts a force toward larger capacitance.</p>",
   "other": {
-   "A": "<p>The option states \"<i>U<sub>mech,V</sub>=CV</i>.\" It conflicts with this controlling result: The voltage reservoir contributes <i>VdQ</i>, reversing the relevant derivative sign. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"<i>U<sub>mech,V</sub>=+CV<sup>2</sup>/2</i>.\" It conflicts with this controlling result: The voltage reservoir contributes <i>VdQ</i>, reversing the relevant derivative sign. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>U<sub>mech,V</sub>=Q<sup>2</sup>/(2C)</i> with <i>Q</i> fixed.\" It conflicts with this controlling result: The voltage reservoir contributes <i>VdQ</i>, reversing the relevant derivative sign. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>The product <span class=\"fl-inline\">CV</span> is the charge on the capacitor.</p>",
+   "B": "<p>This counts only the energy stored in the field and leaves out the electrical work done as charge flows.</p>",
+   "C": "<p>Holding <span class=\"fl-inline\">Q</span> fixed would generally change <span class=\"fl-inline\">V</span> during the motion, contradicting the prescribed voltage.</p>"
   }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Energy depends on displacement in this reversible ideal step. The statement \"It is unchanged while power halves and time doubles.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>For the same path and rate-independent force, halving the speed halves the instantaneous mechanical power <span class=\"fl-inline\">P=\\mathbf F\\cdot\\mathbf v</span> at each position. The time spent in each segment doubles, leaving the work unchanged.</p><span class=\"fl-display\">W=\\int P\\,dt=\\int\\mathbf F\\cdot d\\mathbf r.</span>",
   "other": {
-   "A": "<p>The option states \"It becomes zero in the slow limit..\" It conflicts with this controlling result: Energy depends on displacement in this reversible ideal step. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"It doubles because time doubles..\" It conflicts with this controlling result: Energy depends on displacement in this reversible ideal step. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"It halves because power halves..\" It conflicts with this controlling result: Energy depends on displacement in this reversible ideal step. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Power approaches zero as speed decreases, but the duration for a fixed displacement increases.</p>",
+   "B": "<p>Doubling the time would double the work only at unchanged power. The power also changes here.</p>",
+   "C": "<p>Half the power acts for twice as long. The two factors cancel in the time integral.</p>"
   }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Those choices determine the correct energy or coenergy. The statement \"The system boundary, controlled variables, and relevant reservoirs.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Define what can exchange energy with the moving part and what stays fixed. For example, varying capacitor spacing at fixed voltage includes source work, while at fixed charge no charge flows to a reservoir. These choices determine which potential to differentiate.</p>",
   "other": {
-   "B": "<p>The option states \"The chemical color of the source..\" It conflicts with this controlling result: Those choices determine the correct energy or coenergy. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"Only the numerical value of magnetic field..\" It conflicts with this controlling result: Those choices determine the correct energy or coenergy. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"Only whether coordinates are Cartesian..\" It conflicts with this controlling result: Those choices determine the correct energy or coenergy. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>Source appearance gives no information about the electrical work it performs during displacement.</p>",
+   "C": "<p>A single field value gives no variation with position or information about the controlling supply.</p>",
+   "D": "<p>Coordinates affect how a derivative is written. They do not identify which energy exchanges are permitted.</p>"
   }
  },
  "MCQ-17": {

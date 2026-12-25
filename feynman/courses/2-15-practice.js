@@ -101,11 +101,12 @@ Feynman.add('2-15', 'practice', {
    "page": 7,
    "prompt": "<p>Why is magnetic power on an ideal point charge zero?</p>",
    "choices": [
-    "<b><i>v</i></b> is perpendicular to <b><i>v</i></b> <i>×</i> <b><i>B</i></b>, so their dot product vanishes.",
+    "<span class=\"fl-inline\">\\mathbf v</span> is perpendicular to <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span>, so their dot product vanishes.",
     "Magnetic force itself is always zero.",
     "The charge has no kinetic energy.",
     "Magnetic field is always perpendicular to electric field."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -116,18 +117,20 @@ Feynman.add('2-15', 'practice', {
     "Constraints, electric fields, and the current source exchange energy between drift and bulk motion.",
     "Each carrier gains kinetic energy directly from its magnetic force.",
     "The magnetic field creates energy from nothing."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 8,
    "prompt": "<p>Which function predicts mechanical torque of a maintained-current loop?</p>",
    "choices": [
-    "<i>U<sub>mech</sub>=B<sup>2</sup>/μ</i>",
-    "<i>U<sub>mech</sub>=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>",
-    "<i>U<sub>mech</sub>=+</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>",
-    "<i>U<sub>mech</sub>=μ/B</i>"
-   ]
+    "<span class=\"fl-inline\">U_{\\rm mech}=B^2/\\mu</span>",
+    "<span class=\"fl-inline\">U_{\\rm mech}=-\\boldsymbol\\mu\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">U_{\\rm mech}=+\\boldsymbol\\mu\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">U_{\\rm mech}=\\mu/B</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -138,40 +141,44 @@ Feynman.add('2-15', 'practice', {
     "Mechanical energy is never conserved.",
     "The cross product is noncommutative.",
     "Current regulators do electrical work while geometry and mutual flux change."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
    "prompt": "<p>For an isolated capacitor with fixed charge, which stored energy is differentiated for force?</p>",
    "choices": [
-    "<i>U=QV<sup>2</sup></i>",
-    "<i>U=Q<sup>2</sup>/(2C)</i>",
-    "<i>U=-CV<sup>2</sup>/2</i>",
-    "<i>U=C/(2Q<sup>2</sup>)</i>"
-   ]
+    "<span class=\"fl-inline\">U=QV^2</span>",
+    "<span class=\"fl-inline\">U=Q^2/(2C)</span>",
+    "<span class=\"fl-inline\">U=-CV^2/2</span>",
+    "<span class=\"fl-inline\">U=C/(2Q^2)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
    "prompt": "<p>At fixed voltage, which reduced mechanical potential accounts for source work?</p>",
    "choices": [
-    "<i>U<sub>mech,V</sub>=CV</i>",
-    "<i>U<sub>mech,V</sub>=+CV<sup>2</sup>/2</i>",
-    "<i>U<sub>mech,V</sub>=Q<sup>2</sup>/(2C)</i> with <i>Q</i> fixed",
-    "<i>U<sub>mech,V</sub>=-CV<sup>2</sup>/2</i>"
-   ]
+    "<span class=\"fl-inline\">U_{\\rm mech,V}=CV</span>",
+    "<span class=\"fl-inline\">U_{\\rm mech,V}=+CV^2/2</span>",
+    "<span class=\"fl-inline\">U_{\\rm mech,V}=Q^2/(2C)</span> with <span class=\"fl-inline\">Q</span> fixed",
+    "<span class=\"fl-inline\">U_{\\rm mech,V}=-CV^2/2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>A wire moves through the same distance at half the speed in an ideal quasistatic setup. What happens to total exchanged energy?</p>",
+   "prompt": "<p>A wire follows the same path at half its original speed, with the same maintained current and the same quasistatic force at each position. What happens to the total mechanical work exchanged?</p>",
    "choices": [
     "It becomes zero in the slow limit.",
     "It doubles because time doubles.",
     "It halves because power halves.",
     "It is unchanged while power halves and time doubles."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -182,7 +189,8 @@ Feynman.add('2-15', 'practice', {
     "The chemical color of the source.",
     "Only the numerical value of magnetic field.",
     "Only whether coordinates are Cartesian."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
