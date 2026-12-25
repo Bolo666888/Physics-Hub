@@ -716,25 +716,29 @@ Feynman.add('3-05', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Phases from a z-axis rotation",
-   "prompt": "<p>A state starts as <i>(|+S</i>⟩<i>+|0S</i>⟩<i>+|-S</i>⟩<i>)/√(3)</i>. An apparatus rotation about the common <i>z</i>-axis supplies phases <i>e<sup>iβ</sup>,1,e<sup>−iβ</sup></i>.</p><p><b>(a) (3 points)</b> Write the transformed component column and its direct <i>S</i>-basis probabilities.</p><p><b>(b) (3 points)</b> Show that two such rotations through <i>β<sub>1</sub></i> and <i>β<sub>2</sub></i> compose to the same form with angle <i>β<sub>1</sub>+β<sub>2</sub></i>.</p><p><b>(c) (3 points)</b> For the final test <i>(|+S</i>⟩<i>+|0S</i>⟩<i>+|-S</i>⟩<i>)/√(3)</i>, derive the transmission probability.</p><p><b>(d) (3 points)</b> Evaluate the result at <i>β=0,π/2,π</i> and explain why fixed direct populations do not imply a stationary state.</p>"
+   "prompt": "<p>A state starts as <i>(|+S</i>⟩<i>+|0S</i>⟩<i>+|-S</i>⟩<i>)/√(3)</i>. An apparatus rotation about the common <i>z</i>-axis supplies phases <i>e<sup>iβ</sup>,1,e<sup>−iβ</sup></i>.</p><p><b>(a) (3 points)</b> Write the transformed component column and its direct <i>S</i>-basis probabilities.</p><p><b>(b) (3 points)</b> Show that two such rotations through <i>β<sub>1</sub></i> and <i>β<sub>2</sub></i> compose to the same form with angle <i>β<sub>1</sub>+β<sub>2</sub></i>.</p><p><b>(c) (3 points)</b> Keep the prepared beam fixed as the apparatus rotates. For the test with components in the rotated apparatus basis given by <i>(|+S</i>⟩<i>+|0S</i>⟩<i>+|-S</i>⟩<i>)/√(3)</i>, derive the transmission probability.</p><p><b>(d) (3 points)</b> Evaluate the result at <i>β=0,π/2,π</i> and explain why fixed populations need not give unchanged superposition-test probabilities.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Why the spin-one representation is vector-like",
-   "prompt": "<p>A spin-one state has magnetic-basis components <i>C<sub>+</sub>=1/√(2)</i>, <i>C<sub>0</sub>=0</i>, <i>C<sub>-</sub>=i/√(2)</i>.</p><p><b>(a) (3 points)</b> Use <i>C<sub>x</sub>=-(C<sub>+</sub>-C<sub>-</sub>)/√(2)</i>, <i>C<sub>y</sub>=-i(C<sub>+</sub>+C<sub>-</sub>)/√(2)</i>, and <i>C<sub>z</sub>=C<sub>0</sub></i> to find its vector-like components.</p><p><b>(b) (3 points)</b> Verify that the squared component magnitudes sum to one in both descriptions.</p><p><b>(c) (3 points)</b> Apply a <i>z</i>-rotation phase <i>C<sub>+</sub>→ e<sup>iβ</sup>C<sub>+</sub></i>, <i>C<sub>-</sub>→ e<sup>−iβ</sup>C<sub>-</sub></i> and state what should happen to <i>C<sub>x</sub>,C<sub>y</sub></i>.</p><p><b>(d) (3 points)</b> Explain precisely what \"vector particle\" means here and what classical-arrow claim it does not justify.</p>"
+   "prompt": "<p>A spin-one state has magnetic-basis components <i>C<sub>+</sub>=1/√(2)</i>, <i>C<sub>0</sub>=0</i>, <i>C<sub>-</sub>=i/√(2)</i>.</p><p><b>(a) (3 points)</b> Use <i>C<sub>x</sub>=-(C<sub>+</sub>-C<sub>-</sub>)/√(2)</i>, <i>C<sub>y</sub>=-i(C<sub>+</sub>+C<sub>-</sub>)/√(2)</i>, and <i>C<sub>z</sub>=C<sub>0</sub></i> to find its vector-like components.</p><p><b>(b) (3 points)</b> Verify that the squared component magnitudes sum to one in both descriptions.</p><p><b>(c) (3 points)</b> Apply a <i>z</i>-rotation phase <i>C<sub>+</sub>→ e<sup>iβ</sup>C<sub>+</sub></i>, <i>C<sub>-</sub>→ e<sup>−iβ</sup>C<sub>-</sub></i> and state what should happen to <i>C<sub>x</sub>,C<sub>y</sub></i>.</p><p><b>(d) (3 points)</b> Explain precisely what \"vector particle\" means here and what classical-arrow claim it does not justify.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Generalizing the machinery to n states",
-   "prompt": "<p>A system has <i>n</i> orthonormal base states and an apparatus <i>A</i> with amplitudes <i>A<sub>ji</sub></i>.</p><p><b>(a) (3 points)</b> State how many amplitudes specify a pure state and a general apparatus in that base.</p><p><b>(b) (3 points)</b> Write the <i>n</i>-state completeness and apparatus-amplitude formulas.</p><p><b>(c) (3 points)</b> Show that two apparatuses still compose by matrix multiplication and explain the index order.</p><p><b>(d) (3 points)</b> Discuss what changes when <i>n</i> is infinite and which spin-one-specific formulas must not be imported into a generic system.</p>"
+   "prompt": "<p>A system has <i>n</i> orthonormal base states and an apparatus <i>A</i> with amplitudes <i>A<sub>ji</sub></i>.</p><p><b>(a) (3 points)</b> State how many amplitudes specify a pure state and a general apparatus in that base.</p><p><b>(b) (3 points)</b> Write the <i>n</i>-state completeness and apparatus-amplitude formulas.</p><p><b>(c) (3 points)</b> Show that two apparatuses still compose by matrix multiplication and explain the index order.</p><p><b>(d) (3 points)</b> Discuss what changes when <i>n</i> is infinite and which spin-one-specific formulas must not be imported into a generic system.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Unpolarized mixture and basis independence",
-   "prompt": "<p>An unpolarized spin-one beam assigns probability <i>1/3</i> to each <i>S</i>-basis state. A final normalized test has <i>S</i>-basis overlaps <i>u<sub>+</sub>,u<sub>0</sub>,u<sub>-</sub></i>.</p><p><b>(a) (3 points)</b> Derive the final probability by averaging over the unknown pure preparation.</p><p><b>(b) (3 points)</b> Use test-state normalization to simplify the result.</p><p><b>(c) (3 points)</b> Prove that resolving the same mixture in a rotated <i>T</i> basis gives the same probability.</p><p><b>(d) (3 points)</b> Contrast the result with the coherent state <i>(|+S</i>⟩<i>+|0S</i>⟩<i>+|-S</i>⟩<i>)/√(3)</i> for overlaps <i>(1,1,-1)/√(3)</i>.</p>"
+   "prompt": "<p>An unpolarized spin-one beam assigns probability <i>1/3</i> to each <i>S</i>-basis state. A final normalized test has <i>S</i>-basis overlaps <i>u<sub>+</sub>,u<sub>0</sub>,u<sub>-</sub></i>.</p><p><b>(a) (3 points)</b> Derive the final probability by averaging over the unknown pure preparation.</p><p><b>(b) (3 points)</b> Use test-state normalization to simplify the result.</p><p><b>(c) (3 points)</b> Prove that resolving the same mixture in a rotated <i>T</i> basis gives the same probability.</p><p><b>(d) (3 points)</b> Contrast the result with the coherent state <i>(|+S</i>⟩<i>+|0S</i>⟩<i>+|-S</i>⟩<i>)/√(3)</i> for overlaps <i>(1,1,-1)/√(3)</i>.</p>",
+   "section": "8"
   }
  ]
 });
