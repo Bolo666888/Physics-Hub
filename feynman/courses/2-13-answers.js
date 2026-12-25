@@ -362,141 +362,141 @@ Feynman.add('2-13', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Electric and magnetic fields are frame-dependent parts of one interaction. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>In the lab a moving charge beside a neutral wire can experience a purely magnetic force. In its instantaneous rest frame the velocity term vanishes. The wire can now have a net charge density, so an electric field produces the force.</p>",
   "other": {
-   "A": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Electric and magnetic fields are frame-dependent parts of one interaction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"There is one privileged frame in which magnetic field must be defined.\" That conflicts with the governing idea: Electric and magnetic fields are frame-dependent parts of one interaction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Electric and magnetic fields are frame-dependent parts of one interaction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>The velocity of the observer relative to the source determines how the field components transform.</p>",
+   "B": "<p>A frame can simplify one source or particle motion without becoming a preferred frame for all experiments.</p>",
+   "D": "<p>A change of frame can replace a magnetic contribution by a nonzero electric one.</p>"
   }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Electric and magnetic fields are frame-dependent parts of one interaction. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>The two observers compare the same particle trajectory after transforming both space and time. The electric and magnetic contributions can change, and even the numerical three-force can differ. Correctly transformed predictions still describe the same deflection.</p>",
   "other": {
-   "B": "<p>This option says \"There is one privileged frame in which magnetic field must be defined.\" That conflicts with the governing idea: Electric and magnetic fields are frame-dependent parts of one interaction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Electric and magnetic fields are frame-dependent parts of one interaction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Electric and magnetic fields are frame-dependent parts of one interaction. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "B": "<p>A frame can simplify one source or particle motion without becoming a preferred frame for all experiments.</p>",
+   "C": "<p>Redistributing the electric and magnetic contributions does not change the conserved charge of the particle.</p>",
+   "D": "<p>The division into electric and magnetic forces depends on both the observer and the particle velocity.</p>"
   }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Separate invariant charge from frame-dependent density. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>The charge on an individual particle is unchanged by a boost. Density divides charge by the volume occupied at one time in the observer’s frame. Different observers use different simultaneous slices and can assign different volumes to the same moving collection.</p>",
   "other": {
-   "A": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Separate invariant charge from frame-dependent density. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Separate invariant charge from frame-dependent density. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"Each moving particle acquires a larger electric charge.\" That conflicts with the governing idea: Separate invariant charge from frame-dependent density. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Length contraction concerns the dimension parallel to the relative motion, so orientation matters.</p>",
+   "C": "<p>A collection of particles of one sign has nonzero charge density in every ordinary inertial frame.</p>",
+   "D": "<p>The same charge can occupy a shorter measured length. There is no need for a change in particle charge.</p>"
   }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Separate invariant charge from frame-dependent density. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>For a single population moving with speed <span class=\"fl-inline\">v</span>, a segment of rest length <span class=\"fl-inline\">L_0</span> has length <span class=\"fl-inline\">L_0/\\gamma_v</span> along the motion. Its transverse area and total charge are unchanged. Thus the measured density is <span class=\"fl-inline\">\\gamma_v\\rho_0</span>.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Separate invariant charge from frame-dependent density. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Separate invariant charge from frame-dependent density. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"Each moving particle acquires a larger electric charge.\" That conflicts with the governing idea: Separate invariant charge from frame-dependent density. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Counting the same collection gives the same total charge despite the difference in measured volume.</p>",
+   "B": "<p>Even for fixed particle charge, density depends on the frame in which the volume is measured.</p>",
+   "C": "<p>The same charge can occupy a shorter measured length. There is no need for a change in particle charge.</p>"
   }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Transform each carrier population or transform the four-current. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>The stationary positive ions and drifting electrons cancel in charge density in the laboratory. Their velocities differ, so a boost along the current changes their two densities by different factors. The cancellation can then fail even though each particle keeps its charge.</p>",
   "other": {
-   "A": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Transform each carrier population or transform the four-current. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Transform each carrier population or transform the four-current. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"Neutrality of a current is invariant under every boost.\" That conflicts with the governing idea: Transform each carrier population or transform the four-current. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>The component of current parallel to the boost determines whether the density changes from zero.</p>",
+   "B": "<p>A longitudinal boost of a neutral current gives a nonzero density when <span class=\"fl-inline\">u j_x\\ne0</span>.</p>",
+   "D": "<p>Local neutrality can change when a boost mixes the nonzero current with the density.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Transform each carrier population or transform the four-current. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>For a wire along <span class=\"fl-inline\">x</span> with <span class=\"fl-inline\">\\rho=0</span>, an observer moving along <span class=\"fl-inline\">+x</span> at speed <span class=\"fl-inline\">u</span> finds <span class=\"fl-inline\">\\rho'=-\\gamma_u u j_x/c^2</span>. Reversing the boost reverses the excess charge. A boost perpendicular to the current would leave the net density zero.</p>",
   "other": {
-   "A": "<p>This option says \"Neutrality of a current is invariant under every boost.\" That conflicts with the governing idea: Transform each carrier population or transform the four-current. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Transform each carrier population or transform the four-current. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Transform each carrier population or transform the four-current. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Local neutrality can change when a boost mixes the nonzero current with the density.</p>",
+   "B": "<p>Both the current and the observer velocity enter the transformed charge density.</p>",
+   "D": "<p>The population densities change with the measuring frame. Each carrier keeps its invariant charge.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 32,
-  "why": "<p>The source components transform as a relativistic four-vector. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>For one population with rest charge density <span class=\"fl-inline\">\\rho_0</span> and velocity <span class=\"fl-inline\">\\mathbf v</span>, the lab density is <span class=\"fl-inline\">\\gamma_v\\rho_0</span> and the current is <span class=\"fl-inline\">\\rho\\mathbf v</span>. Thus <span class=\"fl-inline\">(c\\rho,\\mathbf j)</span> equals <span class=\"fl-inline\">\\rho_0</span> times the four-velocity. Different populations add as four-vectors.</p>",
   "other": {
-   "A": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: The source components transform as a relativistic four-vector. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: The source components transform as a relativistic four-vector. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"Transverse current always mixes with density under an <i>x</i>-boost.\" That conflicts with the governing idea: The source components transform as a relativistic four-vector. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>One must specify the boost direction to identify the longitudinal current component.</p>",
+   "C": "<p>A stationary charged population has a nonzero time component even with no spatial current.</p>",
+   "D": "<p>Only the time component and the component along the boost mix in a pure boost along <span class=\"fl-inline\">x</span>.</p>"
   }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 33,
-  "why": "<p>The source components transform as a relativistic four-vector. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Under an <span class=\"fl-inline\">x</span> boost, the time component <span class=\"fl-inline\">c\\rho</span> mixes with <span class=\"fl-inline\">j_x</span> just as <span class=\"fl-inline\">ct</span> mixes with <span class=\"fl-inline\">x</span>. The two transverse components <span class=\"fl-inline\">j_y</span> and <span class=\"fl-inline\">j_z</span> remain unchanged for this boost.</p>",
   "other": {
-   "A": "<p>This option says \"Transverse current always mixes with density under an <i>x</i>-boost.\" That conflicts with the governing idea: The source components transform as a relativistic four-vector. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: The source components transform as a relativistic four-vector. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: The source components transform as a relativistic four-vector. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Only the time component and the component along the boost mix in a pure boost along <span class=\"fl-inline\">x</span>.</p>",
+   "C": "<p>The components of the four-current transform between frames even though the combination is covariant.</p>",
+   "D": "<p>The four-divergence equation for this current expresses charge conservation in all inertial frames.</p>"
   }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 33,
-  "why": "<p>Use the same boost sign convention as the coordinate transformation. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Apply the Lorentz transformation to the time component of <span class=\"fl-inline\">(c\\rho,j_x,j_y,j_z)</span>. It gives <span class=\"fl-inline\">c\\rho'=\\gamma_u(c\\rho-(u/c)j_x)</span>. Dividing by <span class=\"fl-inline\">c</span> supplies the second power of <span class=\"fl-inline\">c</span> in the denominator. At <span class=\"fl-inline\">u=0</span> the original density is recovered.</p>",
   "other": {
-   "A": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: Use the same boost sign convention as the coordinate transformation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The correct density term is <i>ρ-u j<sub>x</sub></i> without <i>c<sup>2</sup></i>.\" That conflicts with the governing idea: Use the same boost sign convention as the coordinate transformation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: Use the same boost sign convention as the coordinate transformation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>The minus sign specifies the transformation to a frame moving along the positive axis.</p>",
+   "C": "<p>Without division by <span class=\"fl-inline\">c^2</span>, the product <span class=\"fl-inline\">u j_x</span> has the wrong units for a charge density in SI.</p>",
+   "D": "<p>A source at rest with nonzero density has <span class=\"fl-inline\">\\rho'=\\gamma_u\\rho</span>, which is still nonzero.</p>"
   }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 34,
-  "why": "<p>Use the same boost sign convention as the coordinate transformation. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Since <span class=\"fl-inline\">j_x</span> has units <span class=\"fl-inline\">\\mathrm{C/(m^2\\,s)}</span> and <span class=\"fl-inline\">u/c^2</span> has units <span class=\"fl-inline\">\\mathrm{s/m}</span>, the product has units <span class=\"fl-inline\">\\mathrm{C/m^3}</span>. Only quantities with these same dimensions can be subtracted in a density transformation.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: Use the same boost sign convention as the coordinate transformation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: Use the same boost sign convention as the coordinate transformation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The correct density term is <i>ρ-u j<sub>x</sub></i> without <i>c<sup>2</sup></i>.\" That conflicts with the governing idea: Use the same boost sign convention as the coordinate transformation. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>The accompanying longitudinal current transformation ensures the continuity equation is preserved.</p>",
+   "B": "<p>The boost speed and the current parallel to it both occur in the expression.</p>",
+   "C": "<p>Without division by <span class=\"fl-inline\">c^2</span>, the product <span class=\"fl-inline\">u j_x</span> has the wrong units for a charge density in SI.</p>"
   }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 35,
-  "why": "<p>The magnetostatic equations are linear. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Magnetostatic equations in vacuum are linear in the fields and sources. Adding the vector solutions for two prescribed currents gives a field with the sum of their curls and zero divergence, subject to compatible boundary conditions.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: The magnetostatic equations are linear. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"Magnetic-field magnitudes always add as positive scalars.\" That conflicts with the governing idea: The magnetostatic equations are linear. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: The magnetostatic equations are linear. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Where the fields reinforce, the sum can exceed either field alone.</p>",
+   "B": "<p>The sum of magnitudes works only for fields pointing in the same direction.</p>",
+   "C": "<p>Boundary conditions and the directions of all contributions are needed to find the resulting vector.</p>"
   }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 35,
-  "why": "<p>The magnetostatic equations are linear. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>At the midpoint between equal parallel currents flowing in the same direction, the two fields have equal magnitudes but opposite directions. Their sum is zero there even though each wire alone produces a finite field.</p>",
   "other": {
-   "A": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: The magnetostatic equations are linear. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: The magnetostatic equations are linear. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"Magnetic-field magnitudes always add as positive scalars.\" That conflicts with the governing idea: The magnetostatic equations are linear. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Moving closer to one wire changes the relative magnitudes and can destroy cancellation.</p>",
+   "C": "<p>Adding two conserved steady current distributions gives another distribution with zero divergence.</p>",
+   "D": "<p>The sum of magnitudes works only for fields pointing in the same direction.</p>"
   }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 36,
-  "why": "<p>The handed rule is used once for source to field and again for field to force. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>Under spatial inversion a polar vector such as velocity changes sign. The cross product of two polar vectors is axial and keeps its sign under inversion. Magnetic field has this axial behavior, making <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> transform like a polar force.</p>",
   "other": {
-   "A": "<p>This option says \"A left-handed convention reverses every physical attraction into repulsion.\" That conflicts with the governing idea: The handed rule is used once for source to field and again for field to force. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The result is zero for every source, geometry, and reference frame.\" That conflicts with the governing idea: The handed rule is used once for source to field and again for field to force. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "D": "<p>This option says \"No orientation, boundary, symmetry, or steady-current condition is ever needed.\" That conflicts with the governing idea: The handed rule is used once for source to field and again for field to force. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Using opposite conventions consistently leaves the attraction or repulsion observable between the wires unchanged.</p>",
+   "B": "<p>Reflection changes how components are represented. It does not require zero field or force.</p>",
+   "D": "<p>The source rule and force rule must use the same orientation convention.</p>"
   }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 37,
-  "why": "<p>The handed rule is used once for source to field and again for field to force. The option preserves the required vector orientation, source relation, and reference-frame assumptions. It also survives a reversal test and a dimensional or limiting-case check.</p>",
+  "why": "<p>In a consistent change of handed convention the rule assigning a field direction around a current changes sign. The cross-product convention in the force law changes sign too. The two changes cancel in the predicted motion of a second wire.</p>",
   "other": {
-   "A": "<p>This option says \"A left-handed convention reverses every physical attraction into repulsion.\" That conflicts with the governing idea: The handed rule is used once for source to field and again for field to force. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "B": "<p>This option says \"The conclusion violates charge conservation in every possible circuit.\" That conflicts with the governing idea: The handed rule is used once for source to field and again for field to force. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>",
-   "C": "<p>This option says \"The prediction must be independent of charge, current, distance, and reference frame.\" That conflicts with the governing idea: The handed rule is used once for source to field and again for field to force. It either reverses a cross product, confuses zero divergence with zero field, omits a steady-current or symmetry condition, treats a frame-dependent density as invariant, or changes a convention at only one step.</p>"
+   "A": "<p>Using opposite conventions consistently leaves the attraction or repulsion observable between the wires unchanged.</p>",
+   "B": "<p>Changing a coordinate convention has no effect on the amount of electric charge in the system.</p>",
+   "C": "<p>Observed attraction is independent of handed convention, but its strength still depends on currents and separation.</p>"
   }
  },
  "FRQ-01": {

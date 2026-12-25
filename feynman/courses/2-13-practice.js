@@ -435,156 +435,170 @@ Feynman.add('2-13', 'practice', {
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>Which statement about frame dependence is correct?</p>",
+   "prompt": "<p>How can changing inertial frame alter the electric and magnetic contributions to the force on a charge?</p>",
    "choices": [
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "There is one privileged frame in which magnetic field must be defined.",
     "A force may be magnetic in one inertial frame and electric in another.",
     "The result is zero for every source, geometry, and reference frame."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p>Which consequence or diagnostic best follows from A force may be magnetic in one inertial frame and electric in another.</p>",
+   "prompt": "<p>A force may be magnetic in one inertial frame and electric in another. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The combined electromagnetic prediction remains consistent.",
     "There is one privileged frame in which magnetic field must be defined.",
     "The conclusion violates charge conservation in every possible circuit.",
     "The prediction must be independent of charge, current, distance, and reference frame."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>Which statement about charge invariance is correct?</p>",
+   "prompt": "<p>How does the invariance of a particle’s charge affect the density measured by a moving observer?</p>",
    "choices": [
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "Particle charge is invariant while charge density can change between frames.",
     "The result is zero for every source, geometry, and reference frame.",
     "Each moving particle acquires a larger electric charge."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>Which consequence or diagnostic best follows from Particle charge is invariant while charge density can change between frames.</p>",
+   "prompt": "<p>Particle charge is invariant while charge density can change between frames. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion violates charge conservation in every possible circuit.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "Each moving particle acquires a larger electric charge.",
     "Length contraction changes the occupied volume."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>Which statement about moving wire is correct?</p>",
+   "prompt": "<p>A long wire carries steady current but has zero net charge density in the laboratory. What might an observer moving along it measure?</p>",
    "choices": [
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "The result is zero for every source, geometry, and reference frame.",
     "A neutral current-carrying wire may be charged in a boosted frame.",
     "Neutrality of a current is invariant under every boost."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>Which consequence or diagnostic best follows from A neutral current-carrying wire may be charged in a boosted frame.</p>",
+   "prompt": "<p>A neutral current-carrying wire may be charged in a boosted frame. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Neutrality of a current is invariant under every boost.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "Positive and negative populations transform differently because their velocities differ.",
     "The conclusion violates charge conservation in every possible circuit."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-43",
    "page": 15,
-   "prompt": "<p>Which statement about four-current is correct?</p>",
+   "prompt": "<p>Which quantities form the electromagnetic four-current?</p>",
    "choices": [
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "Charge and current form <i>J<sup>μ</sup>=(cρ,</i> <b><i>j</i></b> <i>)</i>.",
     "The result is zero for every source, geometry, and reference frame.",
     "Transverse current always mixes with density under an <i>x</i>-boost."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>Which consequence or diagnostic best follows from Charge and current form <i>J<sup>μ</sup>=(cρ,</i> <b><i>j</i></b> <i>)</i>.</p>",
+   "prompt": "<p>Charge and current form <i>J<sup>μ</sup>=(cρ,</i> <b><i>j</i></b> <i>)</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Transverse current always mixes with density under an <i>x</i>-boost.",
     "A boost along <i>x</i> mixes density with longitudinal current.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "The conclusion violates charge conservation in every possible circuit."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>Which statement about density transformation is correct?</p>",
+   "prompt": "<p>A frame <span class=\"fl-inline\">S'</span> moves at speed <span class=\"fl-inline\">u</span> along the positive <span class=\"fl-inline\">x</span> axis of <span class=\"fl-inline\">S</span>. How is the charge density in <span class=\"fl-inline\">S'</span> related to the density and current in <span class=\"fl-inline\">S</span>?</p>",
    "choices": [
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "<i>ρ'=γ<sub>u</sub>(ρ-u j<sub>x</sub>/c<sup>2</sup>)</i> for the stated <i>x</i>-boost.",
     "The correct density term is <i>ρ-u j<sub>x</sub></i> without <i>c<sup>2</sup></i>.",
     "The result is zero for every source, geometry, and reference frame."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>Which consequence or diagnostic best follows from <i>ρ'=γ<sub>u</sub>(ρ-u j<sub>x</sub>/c<sup>2</sup>)</i> for the stated <i>x</i>-boost.</p>",
+   "prompt": "<p>For a frame moving at <span class=\"fl-inline\">+u</span> along the <span class=\"fl-inline\">x</span> axis, <span class=\"fl-inline\">\\rho'=\\gamma_u(\\rho-u j_x/c^2)</span>. What check supports this transformation?</p>",
    "choices": [
     "The conclusion violates charge conservation in every possible circuit.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "The correct density term is <i>ρ-u j<sub>x</sub></i> without <i>c<sup>2</sup></i>.",
     "The factor <i>c<sup>2</sup></i> makes the mixed terms dimensionally consistent."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>Which statement about magnetic superposition is correct?</p>",
+   "prompt": "<p>How should the magnetic fields of several prescribed steady currents in vacuum be combined?</p>",
    "choices": [
     "The result is zero for every source, geometry, and reference frame.",
     "Magnetic-field magnitudes always add as positive scalars.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
     "Fields from prescribed steady currents add vectorially."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 16,
-   "prompt": "<p>Which consequence or diagnostic best follows from Fields from prescribed steady currents add vectorially.</p>",
+   "prompt": "<p>Fields from prescribed steady currents add vectorially. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "Two nonzero fields may cancel at a point.",
     "The conclusion violates charge conservation in every possible circuit.",
     "Magnetic-field magnitudes always add as positive scalars."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
    "page": 16,
-   "prompt": "<p>Which statement about axial-vector handedness is correct?</p>",
+   "prompt": "<p>How do magnetic field and force behave under a reversal of spatial handedness?</p>",
    "choices": [
     "A left-handed convention reverses every physical attraction into repulsion.",
     "The result is zero for every source, geometry, and reference frame.",
     "Magnetic field is axial while force is polar.",
     "No orientation, boundary, symmetry, or steady-current condition is ever needed."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>Which consequence or diagnostic best follows from Magnetic field is axial while force is polar.</p>",
+   "prompt": "<p>Magnetic field is axial while force is polar. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "A left-handed convention reverses every physical attraction into repulsion.",
     "The conclusion violates charge conservation in every possible circuit.",
     "The prediction must be independent of charge, current, distance, and reference frame.",
     "Changing handed convention consistently leaves observed acceleration unchanged."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",
