@@ -604,31 +604,36 @@ Feynman.add('2-35', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Zeeman ladder",
-   "prompt": "<p>An atom with <i>j=3/2</i> is placed in a weak field and has signed gyromagnetic ratio <i>γ</i>.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>An atom in a <span class=\"fl-inline\">j=3/2</span> level has a nonzero signed gyromagnetic ratio <span class=\"fl-inline\">\\gamma</span>, with <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span>. A weak field points along <span class=\"fl-inline\">+z</span>.</p><p><b>(a) (3 points)</b> List the projection eigenvalues and the magnetic interaction.</p><p><b>(b) (3 points)</b> Calculate the four shifts in order of increasing <span class=\"fl-inline\">m</span> and their adjacent separation.</p><p><b>(c) (3 points)</b> Compare <span class=\"fl-inline\">\\gamma&gt;0</span> and <span class=\"fl-inline\">\\gamma&lt;0</span>, field reversal and zero field.</p><p><b>(d) (3 points)</b> When would extrapolating the ladder to stronger fields be unreliable?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Signed electron moment",
-   "prompt": "<p>A spin-one-half electron contribution is labeled by angular momentum up or down along a positive field.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>An electron spin contribution has <span class=\"fl-inline\">J_z=\\pm\\hbar/2</span> along a laboratory field <span class=\"fl-inline\">B_z&gt;0</span>. Use <span class=\"fl-inline\">\\boldsymbol\\mu=gq\\mathbf J/(2m_e)</span> with <span class=\"fl-inline\">q=-e</span> and <span class=\"fl-inline\">g&gt;0</span>.</p><p><b>(a) (3 points)</b> Compute the two moment projections.</p><p><b>(b) (3 points)</b> Determine the lower energy state and the level spacing.</p><p><b>(c) (3 points)</b> In a positive gradient <span class=\"fl-inline\">\\partial_z B_z&gt;0</span>, which way does the spin-up component's magnetic force point?</p><p><b>(d) (3 points)</b> Repeat the sign argument for a positive charge with positive <span class=\"fl-inline\">g</span>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Stern-Gerlach trajectory",
-   "prompt": "<p>A neutral atomic beam of speed <i>v</i> crosses a length <i>L</i> with nearly constant <i>∂ B<sub>z</sub>/∂ z</i>, then drifts a distance <i>D</i>.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A collimated neutral beam of atoms of mass <span class=\"fl-inline\">m_a</span> and speed <span class=\"fl-inline\">v</span> traverses a magnet of length <span class=\"fl-inline\">L</span> with nearly constant gradient <span class=\"fl-inline\">G=\\partial B_z/\\partial z</span>. The detector is a further distance <span class=\"fl-inline\">D</span> away in a field-free region. Assume fixed <span class=\"fl-inline\">\\mu_z</span>, small deflection and zero initial transverse velocity.</p><p><b>(a) (3 points)</b> Find the force, transverse acceleration and time in the magnet.</p><p><b>(b) (3 points)</b> Calculate the total deflection at the detector.</p><p><b>(c) (3 points)</b> Find the separation of the <span class=\"fl-inline\">\\pm\\mu</span> components if <span class=\"fl-inline\">\\mu G/m_a=500\\,\\mathrm{m/s^2}</span>, <span class=\"fl-inline\">v=500\\,\\mathrm{m/s}</span>, <span class=\"fl-inline\">L=0.10\\,\\mathrm m</span> and <span class=\"fl-inline\">D=0.50\\,\\mathrm m</span>.</p><p><b>(d) (3 points)</b> How do speed variations affect the pattern?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Uniform versus gradient field",
-   "prompt": "<p>Two magnets have the same central field magnitude; one is uniform and one has a strong vertical gradient.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>Two magnets have the same field <span class=\"fl-inline\">B_0\\hat{\\mathbf z}</span> at the center of a narrow neutral beam. The first is uniform and the second has a local vertical gradient <span class=\"fl-inline\">G</span>. Ignore edge forces and assume projections follow the local field adiabatically.</p><p><b>(a) (3 points)</b> Calculate the center energy difference for two moment projections.</p><p><b>(b) (3 points)</b> Compare their vertical forces in the two regions.</p><p><b>(c) (3 points)</b> Explain how the two geometries serve different purposes in a Rabi experiment.</p><p><b>(d) (3 points)</b> Why can a field zero disrupt this simple picture?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Sequential analyzers",
-   "prompt": "<p>A first Stern-Gerlach device selects one <i>z</i>-projection before a second analyzer.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A spin-half Stern–Gerlach device prepares the <span class=\"fl-inline\">+z</span> branch. Assume ideal projective analyzers and no intervening evolution unless specified.</p><p><b>(a) (3 points)</b> Predict the result of a second <span class=\"fl-inline\">z</span> measurement.</p><p><b>(b) (3 points)</b> In a separate trial, analyze the same preparation along <span class=\"fl-inline\">x</span>. Find the two probabilities.</p><p><b>(c) (3 points)</b> Insert an <span class=\"fl-inline\">x</span> analyzer, retain only its <span class=\"fl-inline\">+x</span> output and test it along <span class=\"fl-inline\">z</span>. What fraction of the initial <span class=\"fl-inline\">+z</span> beam reaches each final branch?</p><p><b>(d) (3 points)</b> Replace the intermediate analyzer by a resonant transverse pulse of rotation angle <span class=\"fl-inline\">\\theta</span>. What does a final <span class=\"fl-inline\">z</span> analyzer measure?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
