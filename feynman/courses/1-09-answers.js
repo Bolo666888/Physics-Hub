@@ -32,7 +32,7 @@ Feynman.add('1-09', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Differentiating <i>m</i><b><i>v</i></b> gives <i>m d</i><b><i>v</i></b><i>/dt+</i><b><i>v</i></b> <i>dm/dt=m</i><b><i>a</i></b><i>+</i><b><i>v</i></b> <i>dm/dt</i>.</p><p>The formal derivative is useful, but it is not by itself a complete rocket equation because ejected or accreted matter carries momentum across the chosen boundary. The safest general statement is <b><i>F</i></b><i><sub>net</sub>=d</i><b><i>p</i></b><i>/dt</i> for a correctly defined system.</p>",
+  "why": "<p>Apply the product rule to the two time-dependent factors of <span class=\"fl-inline\">\\mathbf p=m\\mathbf v</span>.</p><span class=\"fl-display\">\\frac{d\\mathbf p}{dt}=m\\mathbf a+\\mathbf v\\frac{dm}{dt}.</span><p>This is a derivative identity. A rocket also exchanges momentum with ejected material, so obtaining its acceleration from external forces requires accounting for momentum crossing the system boundary.</p>",
   "other": {
    "A": "<p><i>m</i><b><i>v</i></b> is momentum itself, not its time derivative.</p>",
    "B": "<p>The product rule does not multiply <i>dm/dt</i> by acceleration. It multiplies it by velocity.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-09', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 5,
-  "why": "<p>A changing direction means <i>Δ</i><b><i>p</i></b><i>≠0</i>, so <i>d</i><b><i>p</i></b><i>/dt≠0</i> even if <i>|</i><b><i>p</i></b><i>|</i> stays fixed.</p><p>Uniform circular motion is the standard example. The derivative points inward and is perpendicular to momentum. This is why a centripetal force can continuously turn an object without doing instantaneous work on it.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\mathbf p=p\\,\\hat{\\mathbf n}</span> with <span class=\"fl-inline\">p&gt;0</span> constant. If the unit direction is turning at that instant,</p><span class=\"fl-display\">\\frac{d\\mathbf p}{dt}=p\\frac{d\\hat{\\mathbf n}}{dt}\\ne\\mathbf0.</span><p>Differentiating <span class=\"fl-inline\">\\hat{\\mathbf n}\\cdot\\hat{\\mathbf n}=1</span> shows that this change is perpendicular to the momentum. In uniform circular motion it points inward.</p>",
   "other": {
    "A": "<p>Zero net force would make the entire momentum vector constant, not just its magnitude.</p>",
    "B": "<p>Constant mass is fully compatible with a turning momentum vector.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-09', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 9,
-  "why": "<p>It says the current acceleration <i>dv/dt</i> is <i>-ω<sup>2</sup></i> times the current displacement.</p><p>The equation is a local evolution rule. Repeated analytical or numerical integration turns that rule plus initial data into a global trajectory.</p>",
+  "why": "<p>The acceleration at an instant is fixed by the displacement at that instant, <span class=\"fl-inline\">dv/dt=-\\omega^2 x</span>. Two oscillators can pass through <span class=\"fl-inline\">x=0</span> in opposite directions and both have zero acceleration there. To predict a trajectory we also need an initial position and velocity.</p>",
   "other": {
    "A": "<p>The equation specifies a derivative, not an explicit time function <i>x(t)</i>.</p>",
    "C": "<p>It confuses velocity with its derivative. The left side is <i>dv/dt</i>, not <i>v</i>.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-09', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 9,
-  "why": "<p><i>v<sub>1</sub>=v<sub>0</sub>+a<sub>0</sub>Δ t=0+(-1.00)(0.10)=-0.10</i>.</p><p>The position update is <span class=\"fl-inline\">x_1=x_0+v_0\\Delta t=1.00</span> under forward Euler, illustrating its use of beginning-of-step values.</p>",
+  "why": "<p>Forward Euler evaluates the acceleration at the start of the step. From <span class=\"fl-inline\">a_0=-x_0=-1.00</span>,</p><span class=\"fl-display\">v_1=v_0+a_0\\Delta t=-0.10.</span><p>The position update also uses the old velocity, so <span class=\"fl-inline\">x_1=x_0+v_0\\Delta t=1.00</span> even though the updated velocity is negative.</p>",
   "other": {
    "A": "<p>It has the wrong sign; the initial acceleration is <i>-x<sub>0</sub>=-1.00</i>.</p>",
    "B": "<p>Velocity begins at zero but changes during the first step because acceleration is nonzero.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-09', 'answers', {
  "MCQ-27": {
   "answer": "C",
   "page": 10,
-  "why": "<p>If <i>E≈ C(Δ t)<sup>2</sup></i>, then <i>E(Δ t/2)≈ C(Δ t)<sup>2</sup>/4</i>.</p><p>The factor-of-four test works only once the steps are small enough that the leading second-order term dominates. Failure can indicate steps that are too coarse, nonsmooth dynamics, roundoff, or an implementation error.</p>",
+  "why": "<p>Compare errors at the same final time. If the leading term is <span class=\"fl-inline\">Ch^2</span> with <span class=\"fl-inline\">h=\\Delta t</span>, the unknown coefficient cancels.</p><span class=\"fl-display\">\\frac{|E(h/2)|}{|E(h)|}\\simeq\\frac{(h/2)^2}{h^2}=\\frac14.</span><p>Expect a fourfold reduction when the leading term dominates. A coarse step, a nonsmooth solution, roundoff or an update error can spoil this test.</p>",
   "other": {
    "A": "<p>A factor of two is characteristic of a first-order leading error.</p>",
    "B": "<p>A factor of eight would correspond to third-order scaling.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-09', 'answers', {
  "MCQ-33": {
   "answer": "D",
   "page": 11,
-  "why": "<p><b><i>τ</i></b><i>=</i><b><i>r</i></b><i>×</i><b><i>F</i></b><i>=0</i>, so <b><i>L</i></b> has constant direction; <b><i>r</i></b> and <b><i>v</i></b> remain in the plane perpendicular to it.</p><p>The special initial condition <i>z=v<sub>z</sub>=0</i> provides an equivalent component argument: <i>a<sub>z</sub>=0</i>, so the motion remains in the <i>xy</i>-plane.</p>",
+  "why": "<p>A central force has zero moment about the origin. The angular momentum vector <span class=\"fl-inline\">\\mathbf L=\\mathbf r\\times m\\mathbf v</span> is therefore constant. When <span class=\"fl-inline\">\\mathbf L\\ne0</span>, both position and velocity lie in the fixed plane perpendicular to it. The zero-angular-momentum limit is radial motion along a line.</p>",
   "other": {
    "A": "<p>Speed changes around an eccentric orbit.</p>",
    "B": "<p>Inverse-square force magnitude varies with radius.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-09', 'answers', {
  "MCQ-48": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Equal impulses give equal <i>Δ p</i>. From <i>v=p/m</i>, half the mass gives twice the final speed when both start at rest.</p><p>This illustrates why momentum form is often clearer: equal force histories guarantee equal momentum changes before mass is used to translate momentum into velocity.</p>",
+  "why": "<p>Integrating the same force history gives both carts the same impulse <span class=\"fl-inline\">\\mathbf J</span>. Since they start from rest, each finishes with momentum <span class=\"fl-inline\">\\mathbf J</span>.</p><span class=\"fl-display\">v_{\\rm light}=\\frac{|\\mathbf J|}{m}</span><span class=\"fl-display\">v_{\\rm heavy}=\\frac{|\\mathbf J|}{2m}.</span><p>The lighter cart therefore moves twice as fast, even though the momentum changes are equal.</p>",
   "other": {
    "A": "<p>Momentum change is impulse <i>∫</i><b><i>F</i></b> <i>dt</i>, independent of cart mass for the same force history.</p>",
    "B": "<p>The lighter cart also receives the same impulse.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-09', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Speed above circular makes the orbit extend outward; speed below escape keeps specific energy negative, producing a bound ellipse.</p><p>The initial point is typically periapsis when the velocity is tangential and greater than circular. The orbit remains bound but is not circular.</p>",
+  "why": "<p>A purely tangential launch has zero initial radial speed. The speed range implies</p><span class=\"fl-display\">\\frac{\\mu}{r}&lt;v^2&lt;\\frac{2\\mu}{r}.</span><p>The upper bound makes the specific energy <span class=\"fl-inline\">v^2/2-\\mu/r</span> negative. The lower bound gives <span class=\"fl-inline\">\\ddot r=v^2/r-\\mu/r^2&gt;0</span>, so this point is periapsis of a bound, noncircular ellipse.</p>",
   "other": {
    "B": "<p>A circular orbit requires exactly <i>v<sub>c</sub>=√(μ/r)</i> with tangential direction.</p>",
    "C": "<p>A parabolic path requires exactly escape speed and zero specific energy.</p>",

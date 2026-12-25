@@ -42,7 +42,8 @@ Feynman.add('1-09', 'practice', {
     "<i>d</i><b><i>p</i></b><i>/dt=(dm/dt)</i><b><i>a</i></b>",
     "<i>d</i><b><i>p</i></b><i>/dt=m</i><b><i>a</i></b><i>+</i><b><i>v</i></b> <i>dm/dt</i>",
     "<i>d</i><b><i>p</i></b><i>/dt=m</i><b><i>a</i></b> in every case"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -80,13 +81,14 @@ Feynman.add('1-09', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>An object's momentum has constant magnitude but changing direction. Which statement must be true?</p>",
+   "prompt": "<p>At a particular instant, an object's momentum has constant nonzero magnitude and its direction is turning at a nonzero rate. Which statement must be true?</p>",
    "choices": [
     "Its net force is zero.",
     "Its mass must be changing.",
     "Its momentum derivative is nonzero.",
     "Its speed must be increasing."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -251,7 +253,8 @@ Feynman.add('1-09', 'practice', {
     "It is a local rule relating the current position to the rate of velocity change.",
     "It says velocity always equals <i>-ω<sup>2</sup>x</i>.",
     "It specifies a unique motion without initial conditions."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
@@ -262,7 +265,8 @@ Feynman.add('1-09', 'practice', {
     "<i>0</i>",
     "<i>-1.00</i>",
     "<i>-0.10</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",
@@ -295,7 +299,8 @@ Feynman.add('1-09', 'practice', {
     "Eight",
     "Four",
     "Sixteen"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-28",
@@ -355,13 +360,14 @@ Feynman.add('1-09', 'practice', {
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>In a central-force problem, why does motion remain in one plane?</p>",
+   "prompt": "<p>A particle moves under a central force with nonzero angular momentum about the force center. Why does its motion remain in one plane?</p>",
    "choices": [
     "The speed is constant.",
     "The gravitational force has constant magnitude.",
     "The orbit must be circular.",
     "Torque about the center is zero, so angular momentum direction is constant."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-34",
@@ -520,24 +526,26 @@ Feynman.add('1-09', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>The same net force history acts on two initially resting carts, one twice as massive as the other. Which comparison is correct after the force ends?</p>",
+   "prompt": "<p>Two initially resting carts have masses <span class=\"fl-inline\">m</span> and <span class=\"fl-inline\">2m</span>. The same net force history gives each a nonzero impulse. Which comparison is correct after the force ends?</p>",
    "choices": [
     "The heavier cart has twice the momentum change.",
     "The lighter cart has twice the momentum change.",
     "Both have the same momentum change, but the lighter cart has twice the speed.",
     "Both have the same speed, but the heavier cart has twice the momentum."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>At a given radius, a planet's tangential speed is greater than circular speed but less than escape speed. With no other forces, what orbit type is expected?</p>",
+   "prompt": "<p>In a Newtonian point-mass field, a planet's velocity is purely tangential at radius <span class=\"fl-inline\">r</span>. Its speed is greater than circular speed and less than escape speed there. What orbit follows?</p>",
    "choices": [
     "A bound noncircular ellipse",
     "A circular orbit",
     "A parabolic escape trajectory",
     "A hyperbolic escape trajectory"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",
