@@ -356,22 +356,22 @@ Feynman.add('2-35', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A solid contains <i>6.0×10<sup>27</sup> m<sup>−3</sup></i> moments of <i>9.27×10<sup>−24</sup> A m<sup>2</sup></i>. Find <i>M<sub>sat</sub></i>.</p><p><b>Plan.</b> Multiply moment per particle by number density.</p><p><b>Solution.</b> The saturation magnetization is <i>M<sub>sat</sub>=Nμ=5.56×10<sup>4</sup> A/m</i>.</p><p><b>Interpretation.</b> This is a density of dipole moment, not a magnetic flux density.</p><p><b>Verification.</b> Ampere square meters per cubic meter gives amperes per meter.</p><p><b>Extension.</b> If only half the sites carry a moment, halve the result.</p>",
+    "body": "<p><b>Problem.</b> A solid contains <span class=\"fl-inline\">6.0\\times10^{27}</span> magnetic sites per cubic meter, each carrying <span class=\"fl-inline\">9.27\\times10^{-24}\\,\\mathrm{A\\,m^2}</span>. Find the saturation magnetization.</p><p><b>Solution.</b> At saturation every moment has its maximum projection along the field. Multiply the number density by the moment per site.</p><span class=\"fl-display\">M_{\\rm sat}=N\\mu=(6.0\\times10^{27})(9.27\\times10^{-24})\\,\\mathrm{A/m}\\simeq5.56\\times10^4\\,\\mathrm{A/m}.</span><p><b>Check.</b> Dipole moment divided by volume has units <span class=\"fl-inline\">\\mathrm{A/m}</span>. If only half of these sites carry a moment, the result drops to <span class=\"fl-inline\">2.78\\times10^4\\,\\mathrm{A/m}</span>.</p>",
     "heading": "Worked Example 9 - Saturation magnetization",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A salt begins at <i>1.2 K</i> and <i>3.0 T</i>. Estimate its temperature after reversible isolation and reduction to <i>0.15 T</i>.</p><p><b>Plan.</b> Preserve <i>B/T</i> in the ideal noninteracting regime.</p><p><b>Solution.</b> The estimate is <i>T<sub>f</sub>=1.2(0.15/3.0)=0.060 K</i>.</p><p><b>Interpretation.</b> Magnetic entropy absorbs lattice energy during the field reduction.</p><p><b>Verification.</b> A factor-of-twenty field reduction gives a factor-of-twenty temperature reduction.</p><p><b>Extension.</b> An internal field prevents continuing this linear rule to zero applied field.</p>",
+    "body": "<p><b>Problem.</b> A salt at <span class=\"fl-inline\">1.2\\,\\mathrm K</span> in <span class=\"fl-inline\">3.0\\,\\mathrm T</span> is thermally isolated. Estimate its temperature after reversible demagnetization to <span class=\"fl-inline\">0.15\\,\\mathrm T</span>.</p><p><b>Solution.</b> In the ideal independent-spin limit with negligible other entropy changes, fixed entropy fixes <span class=\"fl-inline\">B/T</span>. Hence</p><span class=\"fl-display\">T_f=T_i\\frac{B_f}{B_i}=(1.2\\,\\mathrm K)\\frac{0.15}{3.0}=0.060\\,\\mathrm K.</span><p>A twentyfold decrease in field gives a twentyfold decrease in temperature. In a real sample, energy can pass from the lattice into the spin system during cooling.</p><p><b>Extension.</b> With a residual scale <span class=\"fl-inline\">B_{\\rm int}</span>, a simple model replaces <span class=\"fl-inline\">B</span> by <span class=\"fl-inline\">\\sqrt{B^2+B_{\\rm int}^2}</span>. Taking the applied field to zero then leaves <span class=\"fl-inline\">T_i B_{\\rm int}/\\sqrt{B_i^2+B_{\\rm int}^2}</span>, a finite temperature for nonzero <span class=\"fl-inline\">B_{\\rm int}</span>.</p>",
     "heading": "Worked Example 10 - Ideal demagnetization ratio",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Protons resonate at <i>42.58 MHz</i> in <i>1.00 T</i>. Find the frequency at <i>3.00 T</i>.</p><p><b>Plan.</b> Use linear Larmor scaling for the same nucleus.</p><p><b>Solution.</b> The frequency is <i>127.74 MHz</i>.</p><p><b>Interpretation.</b> The precisely known proportionality can calibrate the magnet.</p><p><b>Verification.</b> The ratio of frequencies equals the ratio of fields.</p><p><b>Extension.</b> At fixed frequency, a chemical shift appears as a small field offset.</p>",
+    "body": "<p><b>Problem.</b> Protons resonate at <span class=\"fl-inline\">42.58\\,\\mathrm{MHz}</span> in <span class=\"fl-inline\">1.00\\,\\mathrm T</span>. Find the resonance at <span class=\"fl-inline\">3.00\\,\\mathrm T</span> in the same environment.</p><p><b>Solution.</b> The given frequency is in cycles per second. Use the slope <span class=\"fl-inline\">|\\gamma|/(2\\pi)=42.58\\,\\mathrm{MHz/T}</span> directly.</p><span class=\"fl-display\">f_0=(42.58\\,\\mathrm{MHz/T})(3.00\\,\\mathrm T)=127.74\\,\\mathrm{MHz}.</span><p><b>Check.</b> The frequency triples with the field. At fixed drive frequency, a shift of magnitude <span class=\"fl-inline\">425.8\\,\\mathrm{Hz}</span> corresponds to a compensating field change of magnitude <span class=\"fl-inline\">425.8/(42.58\\times10^6)\\,\\mathrm T=10\\,\\mu\\mathrm T</span>.</p>",
     "heading": "Worked Example 11 - Proton NMR field scaling",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A homogeneously broadened resonance has <i>T<sub>2</sub>=2.0 ms</i>. Estimate its angular-frequency scale.</p><p><b>Plan.</b> Use the order-of-magnitude inverse coherence time.</p><p><b>Solution.</b> The width scale is <i>Δω~1/T<sub>2</sub>=500 s<sup>−1</sup></i>, corresponding to about <i>80 Hz</i> after division by <i>2π</i>.</p><p><b>Interpretation.</b> Longer phase memory produces a narrower spectral line.</p><p><b>Verification.</b> Inverse seconds are radians per second for angular-frequency scale.</p><p><b>Extension.</b> Static field inhomogeneity can broaden the observed line beyond this value.</p>",
+    "body": "<p><b>Problem.</b> A weakly driven resonance has exponential transverse decay time <span class=\"fl-inline\">T_2=2.0\\,\\mathrm{ms}</span>. Estimate the angular half-width and the full frequency width at half maximum.</p><p><b>Solution.</b> The homogeneous Lorentzian absorption relative to its peak is <span class=\"fl-inline\">1/[1+(\\Delta\\omega T_2)^2]</span>. At half height the denominator is two.</p><span class=\"fl-display\">|\\Delta\\omega|=\\frac1{T_2}=500\\,\\mathrm{rad/s},\\qquad |\\Delta f|=\\frac{500}{2\\pi}\\,\\mathrm{Hz}\\simeq79.6\\,\\mathrm{Hz}.</span><p>The two half-height points lie on opposite sides. Their separation is <span class=\"fl-inline\">1/(\\pi T_2)\\simeq159\\,\\mathrm{Hz}</span>.</p><p><b>Check.</b> Doubling the coherence time halves both widths. Field inhomogeneity can broaden the measured line beyond this homogeneous prediction.</p>",
     "heading": "Worked Example 12 - Linewidth and coherence",
     "kind": "example"
    },
@@ -400,28 +400,28 @@ Feynman.add('2-35', 'lessons', [
     "answer": "<p><b>Answer.</b> Cooling increases <span class=\"fl-inline\">x=\\mu B/(k_BT)</span> at fixed field. In the weak-field range the population imbalance is approximately <span class=\"fl-inline\">x</span>, so the slope of magnetization versus field rises in proportion to <span class=\"fl-inline\">1/T</span>.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Why can magnetization not exceed <i>Nμ</i> in the two-state model?</p>",
+    "body": "<p><b>Question.</b> Why can magnetization never exceed <span class=\"fl-inline\">N\\mu</span> in the two-state model?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Each of the <i>N</i> particles contributes at most the field-directed component <i>μ</i>; once every one is in that state there is no further population imbalance available.</p>"
+    "answer": "<p><b>Answer.</b> Write <span class=\"fl-inline\">M=(N_+-N_-)\\mu</span> for the two number densities. Since <span class=\"fl-inline\">N_++N_-=N</span> and neither is negative, <span class=\"fl-inline\">|M|\\le N\\mu</span>. Equality requires every moment to have the same projection.</p>"
    },
    {
     "body": "<p><b>Question.</b> Is adiabatic demagnetization the same as removing the field at constant temperature?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. In the isolated reversible step entropy is nearly fixed and the sample cools; an isothermal step exchanges heat with a reservoir.</p>"
+    "answer": "<p><b>Answer.</b> No. In a reversible isolated field reduction the entropy stays fixed and the temperature can fall. At fixed temperature the increasing spin entropy requires heat input from a reservoir.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why is nuclear resonance observable despite small nuclear moments?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> An enormous ensemble contributes collectively to a sharply frequency-selective change in absorbed radiofrequency power.</p>"
+    "answer": "<p><b>Answer.</b> A macroscopic sample contains many nuclei. Even a small thermal population imbalance can yield a measurable net response when a radiofrequency field drives transitions close to the common resonance.</p>"
    },
    {
     "body": "<p><b>Question.</b> What factor must be checked when converting an NMR gyromagnetic ratio to frequency?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Determine whether it is stated for angular frequency or cycles per second; the conversion is <i>ω=2π f</i>.</p>"
+    "answer": "<p><b>Answer.</b> Check the units on the given ratio. A value in <span class=\"fl-inline\">\\mathrm{rad\\,s^{-1}\\,T^{-1}}</span> gives <span class=\"fl-inline\">\\omega_0</span>, so divide by <span class=\"fl-inline\">2\\pi</span> for <span class=\"fl-inline\">f_0</span>. A value in <span class=\"fl-inline\">\\mathrm{Hz/T}</span> already gives cycles per second per tesla.</p>"
    }
   ]
  },
