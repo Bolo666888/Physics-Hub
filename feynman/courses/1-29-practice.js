@@ -347,22 +347,24 @@ Feynman.add('1-29', 'practice', {
    "page": 12,
    "prompt": "<p>Two equal-amplitude sinusoids have relative phase <i>Δφ</i>. Their resultant amplitude magnitude is</p>",
    "choices": [
-    "<i>2A|cos(Δφ/2)|</i>.",
-    "<i>2A|cosΔφ|</i>.",
-    "<i>A|sin(Δφ/2)|</i>.",
-    "<i>A(1+Δφ)</i>."
-   ]
+    "<span class=\"fl-inline\">2A|\\cos(\\Delta\\phi/2)|</span>.",
+    "<span class=\"fl-inline\">2A|\\cos\\Delta\\phi|</span>.",
+    "<span class=\"fl-inline\">A|\\sin(\\Delta\\phi/2)|</span>.",
+    "<span class=\"fl-inline\">A(1+\\Delta\\phi)</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
    "page": 13,
    "prompt": "<p>Which expression is the squared magnitude of the sum of phasors <i>A<sub>1</sub></i><span class=\"fl-inline\">e^{i\\phi_1}</span> and <i>A<sub>2</sub></i><span class=\"fl-inline\">e^{i\\phi_2}</span>?</p>",
    "choices": [
-    "<i>A<sub>1</sub><sup>2</sup>+A<sub>2</sub> <sup>2</sup>+2A<sub>1</sub>A<sub>2</sub>cos(φ<sub>2</sub>-φ<sub>1</sub>)</i>",
-    "<i>A<sub>1</sub>A<sub>2</sub>sin(φ<sub>2</sub>-φ<sub>1</sub>)</i>",
-    "<i>A<sub>1</sub><sup>2</sup>+A<sub>2</sub> <sup>2</sup></i>",
-    "<i>(A<sub>1</sub>-A<sub>2</sub>)<sup>2</sup></i> for every phase"
-   ]
+    "<span class=\"fl-inline\">A_1^2+A_2^2+2A_1A_2\\cos(\\phi_2-\\phi_1)</span>",
+    "<span class=\"fl-inline\">A_1A_2\\sin(\\phi_2-\\phi_1)</span>",
+    "<span class=\"fl-inline\">A_1^2+A_2^2</span>",
+    "<span class=\"fl-inline\">(A_1-A_2)^2</span> for every phase"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
@@ -373,7 +375,8 @@ Feynman.add('1-29', 'practice', {
     "Zero",
     "<i>√(2)</i> times one amplitude",
     "One individual amplitude"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
@@ -384,7 +387,8 @@ Feynman.add('1-29', 'practice', {
     "<i>1</i>",
     "<i>8</i>",
     "<i>0</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -400,13 +404,14 @@ Feynman.add('1-29', 'practice', {
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>For equal sources with arrival phase <i>Δφ</i>, which normalized intensity formula is correct?</p>",
+   "prompt": "<p>Two equal fields with matching polarization arrive with relative phase <span class=\"fl-inline\">\\Delta\\phi</span>. If <span class=\"fl-inline\">I_1</span> is the intensity of one field alone, which formula gives the combined intensity ratio?</p>",
    "choices": [
-    "<i>I/I<sub>1</sub>=2cosΔφ</i>",
-    "<i>I/I<sub>1</sub>=1+cos<sup>2</sup>Δφ</i>",
-    "<i>I/I<sub>1</sub>=4sin<sup>2</sup>Δφ</i>",
-    "<i>I/I<sub>1</sub>=2+2cosΔφ</i>"
-   ]
+    "<span class=\"fl-inline\">I/I_1=2\\cos\\Delta\\phi</span>",
+    "<span class=\"fl-inline\">I/I_1=1+\\cos^2\\Delta\\phi</span>",
+    "<span class=\"fl-inline\">I/I_1=4\\sin^2\\Delta\\phi</span>",
+    "<span class=\"fl-inline\">I/I_1=2+2\\cos\\Delta\\phi</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
@@ -433,24 +438,26 @@ Feynman.add('1-29', 'practice', {
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>If two sources have random relative phase that samples a full cycle during detector averaging, what happens to the average interference cross term?</p>",
+   "prompt": "<p>Two parallel fields of fixed magnitude sample their relative phase uniformly over a full cycle during detector averaging. What happens to the average interference cross term?</p>",
    "choices": [
     "It averages toward zero.",
     "It reaches its maximum negative value.",
     "It doubles the one-source intensity.",
     "It reaches its maximum positive value."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>Two fully coherent beams have individual intensities <i>9</i> and <i>4</i> in common units. Their ideal fringe visibility is</p>",
+   "prompt": "<p>Two fully coherent beams of matching polarization have individual intensities <span class=\"fl-inline\">9</span> and <span class=\"fl-inline\">4</span> in common units. What ideal visibility results from a phase scan?</p>",
    "choices": [
     "<i>5/13</i>.",
     "<i>12/13</i>.",
     "<i>1</i>.",
     "<i>3/4</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",

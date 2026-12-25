@@ -302,7 +302,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Equal phasors form an isosceles triangle whose resultant magnitude is <i>2A|cos(Δφ/2)|</i>. The absolute value keeps amplitude nonnegative.</p>",
+  "why": "<p>Choose the first phasor as the reference. Factor the mean phase out of the sum.</p><span class=\"fl-display\">A(1+e^{i\\Delta\\phi})=2Ae^{i\\Delta\\phi/2}\\cos(\\Delta\\phi/2).</span><p>The exponential has unit magnitude, so the resultant amplitude is <span class=\"fl-inline\">2A|\\cos(\\Delta\\phi/2)|</span>. A negative cosine changes the phase by <span class=\"fl-inline\">\\pi</span> while the reported amplitude stays nonnegative.</p>",
   "other": {
    "B": "<p>The half-angle is required by the cosine addition identity. Using <i>cosΔφ</i> would incorrectly predict zero amplitude at <i>π/2</i>.</p>",
    "C": "<p>This has the wrong trigonometric function and lacks the factor of two. It would predict zero for in-phase fields.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Multiplying the phasor sum by its complex conjugate produces both squared amplitudes and <i>2A<sub>1</sub>A<sub>2</sub>cos(φ<sub>2</sub>-φ<sub>1</sub>)</i>.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">Z=A_1e^{i\\phi_1}+A_2e^{i\\phi_2}</span>. In <span class=\"fl-inline\">ZZ^*</span>, the diagonal products give <span class=\"fl-inline\">A_1^2+A_2^2</span>. The other terms have opposite phases <span class=\"fl-inline\">\\pm\\Delta\\phi</span>, where <span class=\"fl-inline\">\\Delta\\phi=\\phi_2-\\phi_1</span>. Adding that conjugate pair gives the interference term.</p><span class=\"fl-display\">|Z|^2=A_1^2+A_2^2+2A_1A_2\\cos\\Delta\\phi.</span>",
   "other": {
    "B": "<p>The magnitude squared involves the cosine of phase difference, not a lone sine product, and must include both self terms.</p>",
    "C": "<p>This omits the cross term. It applies only when the cosine term is zero or averages away.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-33": {
   "answer": "D",
   "page": 14,
-  "why": "<p>For equal <i>A</i>, <i>A<sub>R</sub>=2A|cos60°|=A</i>. Equivalently, the cosine-law cross term reduces <i>2A<sup>2</sup></i> to <i>A<sup>2</sup></i>.</p>",
+  "why": "<p>Resolve both phasors along their angle bisector. Each contributes <span class=\"fl-inline\">A\\cos60^\\circ=A/2</span> along the bisector, and their transverse parts cancel.</p><span class=\"fl-display\">A_R=2A\\cos60^\\circ=A.</span><p>The squared-magnitude formula confirms this result since <span class=\"fl-inline\">\\cos120^\\circ=-1/2</span>.</p>",
   "other": {
    "A": "<p><i>2A</i> occurs only when the phasors align at zero phase difference modulo <i>360°</i>.</p>",
    "B": "<p>Zero resultant requires a <i>180°</i> difference for equal amplitudes, not <i>120°</i>.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The triangle inequality gives <i>A<sub>min</sub>=|A<sub>1</sub>-A<sub>2</sub>|=|5-3|=2</i>, reached at phase difference <i>π</i>.</p>",
+  "why": "<p>With nonnegative magnitudes <span class=\"fl-inline\">5</span> and <span class=\"fl-inline\">3</span>, the cross term is most negative at relative phase <span class=\"fl-inline\">\\pi</span>. The smallest squared amplitude becomes</p><span class=\"fl-display\">A_{\\min}^2=5^2+3^2-2(5)(3)=4.</span><p>Taking the positive square root gives <span class=\"fl-inline\">2</span>, the difference of the field magnitudes. Unequal phasors cannot cancel completely.</p>",
   "other": {
    "B": "<p>A residual of one would correspond to amplitudes differing by one, such as five and four, not five and three.</p>",
    "C": "<p>Eight is the maximum resultant amplitude when the phasors align, not the minimum.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Squared phasor magnitude gives two self terms plus the cross term: <i>I/I<sub>1</sub>=1+1+2cosΔφ</i>.</p>",
+  "why": "<p>Divide the total field by the first field. The remaining phasor sum is <span class=\"fl-inline\">1+e^{i\\Delta\\phi}</span>. Multiplying by its conjugate gives</p><span class=\"fl-display\">\\frac I{I_1}=|1+e^{i\\Delta\\phi}|^2=2+2\\cos\\Delta\\phi.</span><p>The result ranges from zero for opposite phases to four for aligned phases. At a quarter turn the cross term vanishes, leaving two.</p>",
   "other": {
    "A": "<p>This omits the two self-intensity terms and can become negative, which is impossible for measured average intensity.</p>",
    "B": "<p>This expression has the wrong phase dependence and gives <i>2I<sub>1</sub></i> rather than <i>4I<sub>1</sub></i> at zero phase.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Uniform phase wandering makes the time average of <i>cosΔφ</i> approach zero, leaving the separate average intensities.</p>",
+  "why": "<p>For fixed nonzero field magnitudes and matching polarization, the only phase-dependent factor in the cross term is <span class=\"fl-inline\">\\cos\\delta</span>. A uniform distribution gives</p><span class=\"fl-display\">\\langle\\cos\\delta\\rangle=\\frac1{2\\pi}\\int_0^{2\\pi}\\cos\\delta\\,d\\delta=0.</span><p>The detector retains the two separate mean intensities. Merely visiting every phase would be insufficient if some phases were favored.</p>",
   "other": {
    "B": "<p>Maximum negative cross term requires stable opposition. Random sampling includes positive and negative cosine values.</p>",
    "C": "<p>The two self terms remain, but the cross term itself does not become their sum.</p>",
@@ -392,11 +392,11 @@ Feynman.add('1-29', 'answers', {
  "MCQ-40": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Field amplitudes are proportional to <i>3</i> and <i>2</i>. Thus <i>I<sub>max</sub>=25</i>, <i>I<sub>min</sub>=1</i>, and visibility is <i>(25-1)/(25+1)=12/13</i>.</p>",
+  "why": "<p>Convert intensities to field magnitudes in common units. They are <span class=\"fl-inline\">3</span> and <span class=\"fl-inline\">2</span>, so the extrema are <span class=\"fl-inline\">(3+2)^2=25</span> and <span class=\"fl-inline\">(3-2)^2=1</span>.</p><span class=\"fl-display\">\\mathcal V=\\frac{I_{\\max}-I_{\\min}}{I_{\\max}+I_{\\min}}</span><span class=\"fl-display\">=\\frac{25-1}{25+1}=\\frac{12}{13}.</span><p>The minimum is positive even for full coherence because one field is stronger.</p>",
   "other": {
-   "A": "<p><i>5/13</i> is not obtained from the visibility formula and substantially understates the contrast for amplitude ratio <i>3:2</i>.</p>",
+   "A": "<p>This is <span class=\"fl-inline\">(9-4)/(9+4)</span>, the imbalance between separate beams. The visibility instead uses the extrema measured with both beams present.</p>",
    "C": "<p>Unit visibility requires equal individual intensities and a zero minimum. The unequal amplitudes here leave a residual.</p>",
-   "D": "<p>Three quarters is a plausible guess based on intensity difference, but visibility uses fringe extremes or <i>2√(I<sub>1</sub>I<sub>2</sub>)/(I<sub>1</sub>+I<sub>2</sub>)</i>.</p>"
+   "D": "<p>The phase scan gives a peak-to-valley difference of <span class=\"fl-inline\">24</span> and an extrema sum of <span class=\"fl-inline\">26</span>. Their ratio exceeds three quarters.</p>"
   }
  },
  "MCQ-41": {
