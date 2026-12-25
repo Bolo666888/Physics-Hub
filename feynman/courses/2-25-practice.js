@@ -411,35 +411,38 @@ Feynman.add('2-25', 'practice', {
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>For a uniformly moving charge, what relation holds between laboratory potentials?</p>",
+   "prompt": "<p>A point charge moves uniformly with velocity <span class=\"fl-inline\">\\mathbf v</span>. Which lab relation follows by boosting its static Coulomb potentials without a further gauge change?</p>",
    "choices": [
-    "<b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>φ/c<sup>2</sup></i>",
-    "<b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>×</i> ∇ <i>φ</i>",
-    "<b><i>A</i></b> <i>=</i> <b><i>0</i></b> in every frame",
-    "<b><i>A</i></b> <i>=c<sup>2</sup></i> <b><i>v</i></b> <i>φ</i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/c^2</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\mathbf v\\times\\nabla\\phi</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\mathbf0</span> in every frame",
+    "<span class=\"fl-inline\">\\mathbf A=c^2\\mathbf v\\phi</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>For motion along <i>x</i>, what is <i>r'<sup>2</sup></i> at the same event?</p>",
+   "prompt": "<p>A charge passes the lab origin at <span class=\"fl-inline\">t=0</span> and moves at speed <span class=\"fl-inline\">v</span> along <span class=\"fl-inline\">+x</span>. What is the squared distance <span class=\"fl-inline\">r'^2</span> from the charge in its rest frame at the event <span class=\"fl-inline\">(ct,x,y,z)</span>?</p>",
    "choices": [
-    "<i>x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>-v<sup>2</sup>t<sup>2</sup></i>",
-    "<i>γ<sup>2</sup>(x-vt)<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup></i>",
-    "<i>(x-vt)<sup>2</sup>+γ<sup>2</sup>(y<sup>2</sup>+z<sup>2</sup>)</i>",
-    "<i>γ<sup>2</sup>(x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>)</i>"
-   ]
+    "<span class=\"fl-inline\">x^2+y^2+z^2-v^2t^2</span>",
+    "<span class=\"fl-inline\">\\gamma^2(x-vt)^2+y^2+z^2</span>",
+    "<span class=\"fl-inline\">(x-vt)^2+\\gamma^2(y^2+z^2)</span>",
+    "<span class=\"fl-inline\">\\gamma^2(x^2+y^2+z^2)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>Which term must be included with <i>-</i> ∇ <i>φ</i> to obtain the electric field of a moving charge?</p>",
+   "prompt": "<p>Which term accompanies <span class=\"fl-inline\">-\\nabla\\phi</span> in the electric field of a moving charge?</p>",
    "choices": [
-    "<i>-∂</i> <b><i>A</i></b> <i>/∂ t</i>",
-    "<b><i>v</i></b> <i>/c</i>",
-    "<i>∂ρ/∂ t</i>",
-    "<i>+</i> ∇ <i>×</i> <b><i>A</i></b>"
-   ]
+    "<span class=\"fl-inline\">-\\partial_t\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf v/c</span>",
+    "<span class=\"fl-inline\">\\partial_t\\rho</span>",
+    "<span class=\"fl-inline\">+\\nabla\\times\\mathbf A</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -450,18 +453,20 @@ Feynman.add('2-25', 'practice', {
     "The fixed straight trajectory lets retarded variables be eliminated exactly.",
     "Because relativity permits infinite signal speed.",
     "Because the charge has no past position."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 13,
-   "prompt": "<p>What happens to the boosted potentials as <i>v→0</i>?</p>",
+   "prompt": "<p>As <span class=\"fl-inline\">v\\to0</span> away from the source, what happens to the lab potentials obtained by boosting the static Coulomb solution?</p>",
    "choices": [
     "They reduce to Coulomb scalar potential with vanishing vector potential.",
     "Both potentials diverge.",
-    "The vector potential becomes larger than the scalar potential.",
+    "The vector potential approaches a finite nonzero value along the former direction of motion.",
     "The scalar potential vanishes."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
@@ -472,29 +477,32 @@ Feynman.add('2-25', 'practice', {
     "The measured Lorentz force.",
     "Their displayed values, while the derived fields remain fixed.",
     "The charge trajectory."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>What does Lorentz covariance mean for Maxwell equations?</p>",
+   "prompt": "<p>What does Lorentz covariance mean for Maxwell's equations?</p>",
    "choices": [
     "Transformed fields and sources satisfy equations of the same form.",
     "Only the rest frame has valid equations.",
     "Boundary conditions transform into no conditions.",
     "Every observer measures identical field components."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>Why do <b><i>E</i></b> and <b><i>B</i></b> not each become a four-vector by adding one component?</p>",
+   "prompt": "<p>Why would adding one time component to each of <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> fail to give two separate four-vectors?</p>",
    "choices": [
     "Four-vectors are forbidden in electromagnetism.",
     "They have no transformation laws.",
     "Together they occupy the six independent components of an antisymmetric tensor.",
     "Each already has four spatial components."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",

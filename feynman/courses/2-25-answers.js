@@ -342,81 +342,81 @@ Feynman.add('2-25', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 22,
-  "why": "<p>It follows from boosting the rest-frame four-potential. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>The static charge has <span class=\"fl-inline\">A'^\\mu=(\\phi'/c,\\mathbf0)</span>. The inverse boost gives <span class=\"fl-inline\">\\phi=\\gamma\\phi'</span> and <span class=\"fl-inline\">A_\\parallel=\\gamma\\beta\\phi'/c</span>. Eliminating <span class=\"fl-inline\">\\phi'</span> yields the vector relation in the lab.</p><span class=\"fl-display\">\\mathbf A=\\frac{\\mathbf v}{c^2}\\phi</span>",
   "other": {
-   "B": "<p>The direction and dimensions are wrong. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>A boost mixes scalar and vector components. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The factor is inverted dimensionally. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>The direction and dimensions are wrong.</p>",
+   "C": "<p>A boost mixes scalar and vector components.</p>",
+   "D": "<p>The factor is inverted dimensionally.</p>"
   }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Only the longitudinal coordinate is Lorentz contracted in the transformation. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>To evaluate the rest potential at the lab event, transform the event to the charge frame. Since <span class=\"fl-inline\">x'=\\gamma(x-vt)</span>, <span class=\"fl-inline\">y'=y</span> and <span class=\"fl-inline\">z'=z</span>, squaring and adding the spatial coordinates gives</p><span class=\"fl-display\">r'^2=\\gamma^2(x-vt)^2+y^2+z^2 .</span>",
   "other": {
-   "A": "<p>This is not the rest-frame spatial distance at the event. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>The gamma factor is placed on transverse coordinates. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The charge position and directional distinction are missing. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Expanding the transformed square produces a term proportional to <span class=\"fl-inline\">-2vtx</span>. This expression leaves it out.</p>",
+   "C": "<p>The gamma factor is placed on transverse coordinates.</p>",
+   "D": "<p>The charge position and directional distinction are missing.</p>"
   }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 23,
-  "why": "<p>The time-dependent vector potential contributes essentially. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Faraday's law requires <span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>. The scalar gradient has zero curl, so <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> calls for the additional term <span class=\"fl-inline\">-\\partial_t\\mathbf A</span> in the electric field. For uniform motion it corrects the longitudinal component.</p>",
   "other": {
-   "B": "<p>A dimensionless velocity cannot be added to electric field. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Source derivative is not directly added to the field definition. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>That produces magnetic field, not the missing electric term. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>A dimensionless velocity cannot be added to electric field.</p>",
+   "C": "<p>Source derivative is not directly added to the field definition.</p>",
+   "D": "<p>That produces magnetic field, not the missing electric term.</p>"
   }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 23,
-  "why": "<p>No information is propagating instantaneously; the rewrite is special to known uniform motion. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>For uniform velocity the present position is exactly <span class=\"fl-inline\">\\mathbf x_q(t_r)+\\mathbf v(t-t_r)</span>, where <span class=\"fl-inline\">t_r</span> is the retarded time. Replacing the two earlier quantities by this combination is an algebraic change of variables. A later acceleration cannot be inferred from that earlier tangent.</p>",
   "other": {
-   "A": "<p>Retardation is physical and gauge-consistent. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Relativity forbids that interpretation. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The charge has a well-defined history. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Retardation is physical and gauge-consistent.</p>",
+   "C": "<p>The light-travel delay is already encoded in the solution. The present-position formula does not send a new disturbance ahead of the light cone.</p>",
+   "D": "<p>The charge has a well-defined history.</p>"
   }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Gamma tends to one and the rest and lab frames coincide. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>As <span class=\"fl-inline\">v\\to0</span> at fixed observation distance, <span class=\"fl-inline\">\\gamma\\to1</span>, <span class=\"fl-inline\">\\phi\\to q/(4\\pi\\epsilon_0r)</span> and <span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/c^2\\to\\mathbf0</span>. This recovers the static field in the original Coulomb gauge choice.</p>",
   "other": {
-   "B": "<p>There is no low-speed divergence. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>It is proportional to <i>v/c<sup>2</sup></i>. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The static Coulomb field remains. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>There is no low-speed divergence.</p>",
+   "C": "<p>The boost-induced spatial potential is proportional to <span class=\"fl-inline\">v\\phi/c^2</span>. The scalar potential remains finite here, so the product tends to zero.</p>",
+   "D": "<p>The static Coulomb field remains.</p>"
   }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Potentials are gauge-dependent representatives. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Add a smooth gradient to <span class=\"fl-inline\">\\mathbf A</span> and subtract the corresponding time derivative from <span class=\"fl-inline\">\\phi</span>. The curl of the gradient is zero and the two changes in <span class=\"fl-inline\">\\mathbf E</span> cancel. Therefore a test charge at the same event and velocity feels the same force.</p>",
   "other": {
-   "A": "<p>Geometry is independent of electromagnetic gauge. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Gauge-invariant fields preserve the force. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Gauge choice does not move the source. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Geometry is independent of electromagnetic gauge.</p>",
+   "B": "<p>Gauge-invariant fields preserve the force.</p>",
+   "D": "<p>Gauge choice does not move the source.</p>"
   }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Observers disagree on components but agree on the geometric law. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Transform the observation event, source four-current and field tensor together. The primed fields then satisfy the primed form of the same local equation.</p><span class=\"fl-display\">\\partial'_\\mu F'^{\\mu\\nu}=\\mu_0J'^\\nu</span><p>For a particular experiment the source history, apparatus motion and boundary data must also describe the corresponding transformed setup.</p>",
   "other": {
-   "B": "<p>No inertial frame is preferred. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Physical data must also be transformed. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Electric and magnetic components mix. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>No inertial frame is preferred.</p>",
+   "C": "<p>Physical data must also be transformed.</p>",
+   "D": "<p>Electric and magnetic components mix.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Boosts mix electric and magnetic components in a tensor pattern. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>For an <span class=\"fl-inline\">x</span> boost, <span class=\"fl-inline\">E'_y=\\gamma(E_y-v B_z)</span>. The new electric component depends on a magnetic one. A single antisymmetric four-dimensional tensor has <span class=\"fl-inline\">4\\cdot3/2=6</span> independent entries, enough for all three components of each field.</p>",
   "other": {
-   "A": "<p>Four-current and four-potential are central examples. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>They have well-defined field transformations. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Each has three spatial components. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Four-current and four-potential are central examples.</p>",
+   "B": "<p>They have well-defined field transformations.</p>",
+   "D": "<p>Each has three spatial components.</p>"
   }
  },
  "MCQ-43": {
