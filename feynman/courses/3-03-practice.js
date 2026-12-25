@@ -449,66 +449,72 @@ Feynman.add('3-03', 'practice', {
    "page": 15,
    "prompt": "<p>Multiple scattering and absorption become strong in a thick crystal. Which limitation warns against the first-Born factorization?</p>",
    "choices": [
-    "Only the overall intensity scale changes; the factorized peak ratios remain exact at arbitrary thickness.",
-    "The single-scattering factorization can fail; one must include repeated paths, absorption, and possibly inelastic channels.",
-    "Strong absorption sharpens every reciprocal peak without altering phase or path weights.",
-    "Multiple scattering identifies one unique atom and therefore simplifies the amplitude to a single route."
-   ]
+    "Keep the thin-sample expression and increase the power of the number of cells.",
+    "Include repeated scattering and attenuation when the incident-wave approximation breaks down.",
+    "Treat absorption as a common phase of unit magnitude.",
+    "Change only the reciprocal vectors and leave all amplitudes unmodified."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 16,
-   "prompt": "<p>Every crystal atom is translated by the same vector. Which phase-and-intensity check must the scattering formula pass?</p>",
+   "prompt": "<p>Every atom in a crystal is translated by <span class=\"fl-inline\">\\mathbf r_0</span> under uniform plane-wave illumination. Using phases <span class=\"fl-inline\">e^{-i\\mathbf q\\cdot\\mathbf r_j}</span>, what is the effect on the far-field amplitude at fixed momentum transfer?</p>",
    "choices": [
-    "Every Bragg peak shifts by <b><i>r</i></b><i><sub>0</sub></i> in reciprocal space because real-space and reciprocal-space translations are identical.",
-    "The intensity is multiplied by <i>|</i> <b><i>r</i></b><i><sub>0</sub>|<sup>2</sup></i> because all atomic coordinates increased, under the stated preparation and detector settings.",
-    "The amplitude gains <span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot\\mathbf{r}_0}</span>, a common unit phase, so every ordinary diffraction intensity is unchanged.",
-    "Translation destroys the lattice sum unless <b><i>r</i></b><i><sub>0</sub></i> itself is a lattice vector, for this experiment's declared coherent alternatives."
-   ]
+    "The amplitude is identical for every possible displacement.",
+    "Each site acquires an independent phase.",
+    "A common phase <span class=\"fl-inline\">e^{-i\\mathbf q\\cdot\\mathbf r_0}</span> leaves the intensity unchanged.",
+    "The intensity acquires the same complex phase as the amplitude."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-40",
    "page": 16,
    "prompt": "<p>A basis with two atoms per cell is changed while the Bravais lattice stays fixed. Which crystallographic conclusion transfers from the structure factor?</p>",
    "choices": [
-    "Every reciprocal-lattice point moves because changing a basis atom changes all primitive translations, under the stated preparation and detector settings.",
-    "Only peak widths change; basis phases cannot alter a lattice-allowed intensity, for this experiment's declared coherent alternatives.",
-    "Basis contributions must be added as probabilities, so exact extinctions are impossible, within the approximation named in the question.",
-    "Reciprocal peak locations remain set by the Bravais lattice, while the altered basis changes intensities and can create or remove systematic absences."
-   ]
+    "Every allowed reciprocal vector must shift continuously with the basis.",
+    "The basis affects only the global phase of every reflection.",
+    "No systematic absence can depend on the relative positions of atoms.",
+    "Candidate peak positions stay fixed while intensities and extinctions can change."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-41",
    "page": 16,
-   "prompt": "<p>A report says a missing diffraction order means the corresponding atoms are absent. Which misconception should be rejected?</p>",
+   "prompt": "<p>A report infers that some atoms must be missing because one expected diffraction order has zero intensity. What alternative explanation should be checked?</p>",
    "choices": [
-    "A missing order proves that no reciprocal-lattice vector exists at that momentum transfer, for this experiment's declared coherent alternatives.",
-    "Thermal motion is the only possible cause of a systematic absence in an ideal periodic crystal, within the approximation named in the question.",
-    "A missing order can be a structure-factor cancellation among atoms that are present; it is not evidence that those atoms are absent.",
-    "Equal basis amplitudes always add constructively because their one-atom intensities are positive, for the complete recorded event in this run."
-   ]
+    "Every unit cell has necessarily disappeared.",
+    "A uniform translation has extinguished just that intensity.",
+    "Atoms that are present can cancel in the unit-cell structure factor.",
+    "A zero amplitude implies each site contribution was individually zero."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-42",
    "page": 17,
    "prompt": "<p>A realistic neutron model adds target-spin states. Which incident preparation, momentum transfer, and final record must be retained when refining the calculation?</p>",
    "choices": [
-    "Keep the incident neutron state and momentum-transfer geometry, but include the final target-spin record so site overlaps decide coherent peaks versus diffuse probability.",
-    "Use the same scalar lattice amplitude for spin-flip and no-flip events because the neutron momentum transfer is the only record.",
-    "Discard the Bravais lattice after adding spin, since internal states make positions irrelevant, for the complete recorded event in this run.",
-    "Change the source wavelength and crystal geometry simultaneously with the spin model, under the stated preparation and detector settings."
-   ]
+    "Keep the incident state and scattering geometry fixed and include the final target-spin states in the overlap calculation.",
+    "Replace the momentum transfer with a new value for every possible spin label by definition.",
+    "Discard all target spins because only the neutron detector is read.",
+    "Add every spin channel coherently even when the final states are orthogonal."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-43",
    "page": 17,
-   "prompt": "<p>Coherent imaging uses the same lattice-basis separation outside this ideal crystal example. Which part of the amplitude argument transfers?</p>",
+   "prompt": "<p>Under uniform coherent illumination and weak scattering, identical motifs repeat at known translations. Which part of the crystal structure-factor argument predicts the far-field image?</p>",
    "choices": [
-    "Replace every basis amplitude by its intensity before combining unit cells, for the complete recorded event in this run.",
-    "Infer an absolute sample origin from ordinary diffraction intensity without a reference wave, under the stated preparation and detector settings.",
-    "Assume every allowed reciprocal point has equal intensity independent of the motif, for this experiment's declared coherent alternatives.",
-    "Factor the coherent amplitude into translation and basis sums; lattice periodicity selects locations while relative basis phases encode structure."
-   ]
+    "Add the motif intensity once per translation without phase information.",
+    "The motif alone fixes the array of reciprocal-lattice vectors.",
+    "The translation pattern alone fixes every observed peak intensity.",
+    "Multiply the translated-array amplitude sum by the single-motif amplitude."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-44",

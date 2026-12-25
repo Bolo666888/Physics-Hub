@@ -372,32 +372,62 @@ Feynman.add('3-03', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 31,
-  "why": "<p>The first-Born model assumes weak elastic scattering in which each site contributes once to a common final channel. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>The simple factorization sums one scattering event per history under the same incident illumination at every repeated cell. In a thick sample a wave can scatter at one site and then at another. Attenuation also changes the amplitude reaching deeper cells. These additional paths and loss channels can modify peak strengths beyond the first Born result.</p>",
+  "other": {
+   "A": "<p>Repeated scattering introduces new phases and site sequences. A single universal power of the cell count cannot describe them.</p>",
+   "C": "<p>A unit phase cannot reduce the transmitted flux.</p>",
+   "D": "<p>The lattice can stay geometrically fixed while the wave field inside it changes.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 32,
-  "why": "<p>Only relative positions enter an absolute-square diffraction pattern without an external phase reference. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>For a translated site <span class=\"fl-inline\">\\mathbf r_j+\\mathbf r_0</span>, the extra factor <span class=\"fl-inline\">e^{-i\\mathbf q\\cdot\\mathbf r_0}</span> is independent of <span class=\"fl-inline\">j</span>. Pull it out of the sum. At fixed <span class=\"fl-inline\">\\mathbf q</span>,</p><span class=\"fl-display\">\\frac{A'}{A}=e^{-i\\mathbf q\\cdot\\mathbf r_0}\\quad(A\\ne0),\\qquad |A'|^2=|A|^2.</span><p>The phase may be observable against a separate reference even when the isolated crystal’s intensity is unchanged.</p>",
+  "other": {
+   "A": "<p>Only shifts with <span class=\"fl-inline\">\\mathbf q\\cdot\\mathbf r_0</span> an integer multiple of <span class=\"fl-inline\">2\\pi</span> leave a nonzero amplitude itself unchanged.</p>",
+   "B": "<p>All displacements are identical, so the relative phases between sites are preserved.</p>",
+   "D": "<p>Conjugation removes the phase from the intensity.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 32,
-  "why": "<p>The lattice factor and structure factor control different parts of the diffraction pattern. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>For a repeated two-atom basis,</p><span class=\"fl-display\">F(\\mathbf G)=f_1+f_2 e^{-i\\mathbf G\\cdot\\mathbf d}.</span><p>Changing the relative position <span class=\"fl-inline\">\\mathbf d</span> alters <span class=\"fl-inline\">|F|^2</span>. It can turn a zero into a peak or suppress a previous peak. If the Bravais lattice is fixed, the allowed reciprocal vectors calculated from its translations stay in place.</p>",
+  "other": {
+   "A": "<p>The translation vectors have not changed. They determine the reciprocal lattice.</p>",
+   "B": "<p>A relative shift of one atom changes its phase relative to the other, unlike a translation of the entire crystal.</p>",
+   "C": "<p>Equal amplitudes with relative phase <span class=\"fl-inline\">\\pi</span> can cancel within a cell.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 33,
-  "why": "<p>Lattice permission and basis amplitude are separate, and the basis sum can vanish. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>Two equal scatterers with relative phase <span class=\"fl-inline\">\\pi</span> contribute <span class=\"fl-inline\">f-f=0</span> at a selected reciprocal vector. At a different vector they may give <span class=\"fl-inline\">f+f=2f</span>. The absence is evidence about a particular Fourier component. Multiple reflections and a model of the basis are needed to infer which atoms are present.</p>",
+  "other": {
+   "A": "<p>One missing order is compatible with strong peaks at other orders in the same specimen.</p>",
+   "B": "<p>A uniform translation gives a phase of unit modulus and leaves every isolated intensity unchanged.</p>",
+   "D": "<p>Complex numbers can sum to zero although each has nonzero magnitude.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 34,
-  "why": "<p>Spin-flip and no-flip channels differ by the distinguishability of their complete crystal final states. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>Keep the incident neutron state and chosen momentum transfer fixed. With a target spin state <span class=\"fl-inline\">|s_n\\rangle</span> left by scattering at site <span class=\"fl-inline\">n</span>, the cross term for two sites is proportional to <span class=\"fl-inline\">A_m^*A_n\\langle s_m|s_n\\rangle</span>. Orthogonal spin records therefore convert those interfering alternatives into separate probability contributions.</p>",
+  "other": {
+   "B": "<p>Spin labels alone do not set the detector geometry. For an inelastic process apply the energy and momentum constraints for its channel.</p>",
+   "C": "<p>Even when the target is unobserved, its final states can carry distinct records.</p>",
+   "D": "<p>Orthogonal final states have zero inner product and therefore give no mixed term.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 34,
-  "why": "<p>That amplitude-level lattice-basis separation transfers to coherent imaging even when the reconstruction method differs. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>Write a repeated object as translated copies of a motif <span class=\"fl-inline\">g</span>. In coherent single-scattering imaging, translating each copy contributes a Fourier phase. The total amplitude is</p><span class=\"fl-display\">\\widetilde g(\\mathbf q)\\sum_n e^{-i\\mathbf q\\cdot\\mathbf R_n}.</span><p>The translation sum sets the array maxima. The motif’s Fourier transform weights them and can suppress some completely.</p>",
+  "other": {
+   "A": "<p>This would discard the interference between copies.</p>",
+   "B": "<p>The repeat translations determine the positions at which the array factor reinforces.</p>",
+   "C": "<p>A zero of the motif amplitude can remove an otherwise allowed peak.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
