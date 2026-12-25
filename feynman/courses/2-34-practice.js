@@ -149,11 +149,12 @@ Feynman.add('2-34', 'practice', {
    "page": 6,
    "prompt": "<p>For an isotropic electronic cloud, what relation is used in the elementary diamagnetic average?</p>",
    "choices": [
-    "<i>mean(r<sub>⊥</sub> <sup>2</sup>)=(2)/(3)mean(r<sup>2</sup>)</i>.",
-    "<i>mean(r<sub>⊥</sub> <sup>2</sup>)=(1)/(3)mean(r<sup>2</sup>)</i>.",
-    "<i>mean(r<sub>⊥</sub> <sup>2</sup>)=2mean(r<sup>2</sup>)</i>.",
-    "<i>mean(r<sub>⊥</sub> <sup>2</sup>)=0</i>."
-   ]
+    "<span class=\"fl-inline\">\\langle r_\\perp^2\\rangle=\\tfrac23\\langle r^2\\rangle</span>.",
+    "<span class=\"fl-inline\">\\langle r_\\perp^2\\rangle=\\tfrac13\\langle r^2\\rangle</span>.",
+    "<span class=\"fl-inline\">\\langle r_\\perp^2\\rangle=2\\langle r^2\\rangle</span>.",
+    "<span class=\"fl-inline\">\\langle r_\\perp^2\\rangle=0</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -164,7 +165,8 @@ Feynman.add('2-34', 'practice', {
     "<b><i>ω</i></b><i><sub>L</sub>=-(2m)/(q)</i> <b><i>B</i></b>.",
     "<b><i>ω</i></b><i><sub>L</sub>=0</i> for a charged particle.",
     "<b><i>ω</i></b><i><sub>L</sub>=-(q)/(2m)</i> <b><i>B</i></b>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
@@ -175,18 +177,20 @@ Feynman.add('2-34', 'practice', {
     "Only intrinsic spin with no orbital motion.",
     "Weak uniform field and particles sharing the same charge-to-mass ratio in central-force motion.",
     "A different charge-to-mass ratio for every particle is required."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>What does the Bohr-van Leeuwen theorem predict for a classical material in complete canonical thermal equilibrium?</p>",
+   "prompt": "<p>For classical charges with minimal magnetic coupling, no intrinsic moments and complete canonical equilibrium, what does the Bohr–van Leeuwen theorem predict?</p>",
    "choices": [
     "It must be strongly ferromagnetic.",
     "It has universal negative susceptibility.",
     "Its equilibrium magnetization is zero.",
     "Its magnetization is quantized in half-integers."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
@@ -197,7 +201,8 @@ Feynman.add('2-34', 'practice', {
     "Angular momentum quantum number <i>m<sub>j</sub></i>.",
     "Photon momentum.",
     "Canonical momentum."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
@@ -208,7 +213,8 @@ Feynman.add('2-34', 'practice', {
     "The orbit argument is a partial dynamical response picture, whereas the equilibrium theorem includes all phase-space and boundary cancellations.",
     "The equilibrium theorem applies only when <i>B=0</i>.",
     "Faraday's law is quantum mechanical."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
@@ -219,7 +225,8 @@ Feynman.add('2-34', 'practice', {
     "Every real number between <i>-j</i> and <i>j</i>.",
     "<i>-j<sup>2</sup>,-j<sup>2</sup>+1,...,j<sup>2</sup></i>.",
     "<i>-j,-j+1,...,j-1,j</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-20",
@@ -230,7 +237,8 @@ Feynman.add('2-34', 'practice', {
     "<i>2j+1</i>.",
     "<i>j<sup>2</sup></i>.",
     "An infinite continuum."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-21",
@@ -241,7 +249,8 @@ Feynman.add('2-34', 'practice', {
     "Only positive irrational numbers.",
     "Only even integers.",
     "Any negative real number."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-22",
@@ -252,7 +261,8 @@ Feynman.add('2-34', 'practice', {
     "<b><i>J</i></b> <i><sup>2</sup>=m<sub>j</sub><sup>2</sup></i>ℏ<i><sup>2</sup></i> for every state.",
     "<b><i>J</i></b> <i><sup>2</sup>=(2j+1)</i>ℏ.",
     "<b><i>J</i></b> <i><sup>2</sup>=j(j+1)</i>ℏ<i><sup>2</sup></i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-23",
@@ -263,29 +273,32 @@ Feynman.add('2-34', 'practice', {
     "It is exactly equal for every finite <i>j</i>.",
     "The total magnitude is zero.",
     "It is smaller than <i>√(j(j+1))</i>ℏ."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>In the simple weak-field Zeeman model with <b><i>μ</i></b> <i>=-gμ<sub>B</sub></i> <b><i>J</i></b> <i>/</i>ℏ, what is the energy of state <i>m<sub>j</sub></i>?</p>",
+   "prompt": "<p>In the weak-field Zeeman model with <span class=\"fl-inline\">\\boldsymbol\\mu=-g\\mu_B\\mathbf J/\\hbar</span> and <span class=\"fl-inline\">\\mathbf B=B\\hat{\\mathbf z}</span>, what is the energy shift of projection <span class=\"fl-inline\">m_j</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">U_{m_j}</span> <i>=gμ<sub>B</sub>m<sub>j</sub>B</i>.",
-    "<span class=\"fl-inline\">U_{m_j}</span> <i>=-gμ<sub>B</sub>m<sub>j</sub>B</i> under the stated electron-moment convention.",
-    "<span class=\"fl-inline\">U_{m_j}</span> <i>=gμ<sub>B</sub>B/m<sub>j</sub></i>.",
-    "<span class=\"fl-inline\">U_{m_j}</span> is independent of <i>m<sub>j</sub></i>."
-   ]
+    "<span class=\"fl-inline\">U_{m_j}=g\\mu_Bm_j B</span>.",
+    "<span class=\"fl-inline\">U_{m_j}=-g\\mu_Bm_j B</span>.",
+    "<span class=\"fl-inline\">U_{m_j}=g\\mu_B B/m_j</span>.",
+    "<span class=\"fl-inline\">U_{m_j}</span> is independent of <span class=\"fl-inline\">m_j</span>."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>What is the adjacent-level spacing in the simple linear Zeeman multiplet?</p>",
+   "prompt": "<p>For positive <span class=\"fl-inline\">gB</span> in the electron Zeeman law <span class=\"fl-inline\">U_{m_j}=g\\mu_Bm_j B</span>, what is the spacing between adjacent projections?</p>",
    "choices": [
     "<i>Δ U=gμ<sub>B</sub>/B</i>.",
     "<i>Δ U=gμ<sub>B</sub>B</i>.",
     "<i>Δ U=g<sup>2</sup>μ<sub>B</sub>B<sup>2</sup></i> in every weak field.",
     "<i>Δ U=0</i> for all <i>B</i>."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-34', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>What induced moment follows for one electron?</p>",
+   "prompt": "<p>In the elementary weak-field model, what moment does an isotropic bound electron acquire when a field <span class=\"fl-inline\">B</span> is slowly applied along <span class=\"fl-inline\">z</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "<i>mean(Δμ<sub>z</sub>)=-e<sup>2</sup>mean(r<sup>2</sup>) B/(6m<sub>e</sub>)</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">+e^2\\langle r^2\\rangle B/(6m_e)</span>.",
+    "<span class=\"fl-inline\">\\langle\\Delta\\mu_z\\rangle=-e^2\\langle r^2\\rangle B/(6m_e)</span>.",
+    "<span class=\"fl-inline\">-e^2\\langle r^2\\rangle B/(12m_e)</span>.",
+    "Zero because the mean position is zero."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>For an electron, how does the signed rotation compare with that for a positive charge?</p>",
+   "prompt": "<p>At the same mass and field, how does the signed Larmor rotation for an electron differ from that for a positive charge of equal magnitude?</p>",
    "choices": [
     "It reverses because <i>q</i> changes sign.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It has the same direction because the expression contains charge squared.",
+    "Its magnitude doubles because the electron has spin.",
+    "It becomes zero when the sign of the charge reverses."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>Why are centrifugal terms omitted in this approximation?</p>",
+   "prompt": "<p>Why are centrifugal terms neglected in the first-order weak-field form of Larmor's theorem?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The centrifugal acceleration is zero for every off-axis particle.",
     "They are second order in the small rotation rate and therefore in <i>B</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The Coriolis force is quadratic in velocity and already includes the centrifugal force.",
+    "The centrifugal force alternates sign with <span class=\"fl-inline\">B</span> and averages out."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Does the theorem deny classical cyclotron or precessional motion?</p>",
+   "prompt": "<p>Does zero equilibrium magnetization in the Bohr–van Leeuwen theorem exclude cyclotron motion or transient magnetic precession of individual classical charges?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "No; it concerns complete equilibrium magnetization, not every classical magnetic trajectory or transient."
-   ]
+    "Yes. A zero average proves the Lorentz force vanishes on every charge.",
+    "Yes. Every individual orbit must have zero area.",
+    "No. The theorem actually predicts a nonzero permanent orbital moment for each sample.",
+    "No. A zero equilibrium average can coexist with individual magnetic trajectories and transients."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What key property of the integration domain makes the shift harmless?</p>",
+   "prompt": "<p>What feature of the classical momentum integrals is crucial when shifting <span class=\"fl-inline\">\\mathbf p</span> by <span class=\"fl-inline\">q\\mathbf A(\\mathbf r)</span> in the equilibrium proof?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Each component has a finite fixed canonical cutoff.",
+    "All particle momenta are restricted to discrete energy shells.",
     "Each momentum integral covers the full momentum space.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The vector potential is constant throughout the container."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What ingredient allows real equilibrium material magnetism?</p>",
+   "prompt": "<p>Which additional physics allows real materials to have equilibrium magnetization beyond the classical minimal-coupling theorem?</p>",
    "choices": [
     "Quantum mechanics, including discrete states, statistics, and intrinsic moments.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A change of gauge for the same classical field.",
+    "Counting only closed bulk orbits while omitting equilibrium boundary trajectories.",
+    "Choosing a rotating coordinate frame for the same classical canonical ensemble."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What are the values for <i>j=3/2</i>?</p>",
+   "prompt": "<p>Which magnetic quantum numbers <span class=\"fl-inline\">m_j</span> occur for a state multiplet with <span class=\"fl-inline\">j=3/2</span>?</p>",
    "choices": [
     "<i>m<sub>j</sub>=-3/2,-1/2,1/2,3/2</i>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">-3/2,0,3/2</span>.",
+    "<span class=\"fl-inline\">-1,0,1</span>.",
+    "<span class=\"fl-inline\">-3,-2,-1,0,1,2,3</span>."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>How many substates does <i>j=2</i> have?</p>",
+   "prompt": "<p>How many distinct magnetic substates belong to a single <span class=\"fl-inline\">j=2</span> multiplet?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Two.",
+    "Four.",
     "Five.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Six."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Why is <i>2j+1</i> always an integer?</p>",
+   "prompt": "<p>Why is the number of substates <span class=\"fl-inline\">2j+1</span> always a whole number even for half-integer <span class=\"fl-inline\">j</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Every allowed <span class=\"fl-inline\">j</span> is itself an even integer.",
+    "A half-integer substate count must be rounded up.",
+    "The formula counts only positive projections.",
     "Because <i>2j</i> is an integer for both integer and half-integer <i>j</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>For <i>j=1/2</i>, what is <b><i>J</i></b> <i><sup>2</sup></i>?</p>",
+   "prompt": "<p>What is the eigenvalue of <span class=\"fl-inline\">J^2</span> for a <span class=\"fl-inline\">j=1/2</span> multiplet?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "<span class=\"fl-inline\">\\hbar^2/4</span>.",
+    "<span class=\"fl-inline\">\\hbar^2/2</span>.",
+    "<span class=\"fl-inline\">3\\hbar^2/2</span>.",
     "<i>3</i>ℏ<i><sup>2</sup>/4</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What happens to the relative difference as <i>j</i> becomes very large?</p>",
+   "prompt": "<p>As <span class=\"fl-inline\">j</span> increases without bound, how does the relative difference between the largest projection <span class=\"fl-inline\">j\\hbar</span> and the total magnitude <span class=\"fl-inline\">\\sqrt{j(j+1)}\\hbar</span> behave?</p>",
    "choices": [
     "It becomes small, supporting an approximate classical limit.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It stays at a fixed fraction of one half.",
+    "It grows without bound because the squared magnitudes differ by <span class=\"fl-inline\">j\\hbar^2</span>.",
+    "It becomes exactly zero at the first integer <span class=\"fl-inline\">j</span>."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>For positive <i>gB</i>, which <i>m<sub>j</sub></i> has the lower energy: <i>+j</i> or <i>-j</i>?</p>",
+   "prompt": "<p>In the electron convention <span class=\"fl-inline\">\\boldsymbol\\mu=-g\\mu_B\\mathbf J/\\hbar</span>, with <span class=\"fl-inline\">gB&gt;0</span> and <span class=\"fl-inline\">j&gt;0</span>, which projection has lower Zeeman energy, <span class=\"fl-inline\">+j</span> or <span class=\"fl-inline\">-j</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "<span class=\"fl-inline\">+j</span>.",
     "<i>-j</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Both have the same energy for every positive <span class=\"fl-inline\">B</span>.",
+    "The ordering reverses whenever <span class=\"fl-inline\">j</span> is half-integer."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>What happens to all substates at <i>B=0</i> in this model?</p>",
+   "prompt": "<p>Within one multiplet whose only splitting is the linear Zeeman effect, what happens to its substates at <span class=\"fl-inline\">B=0</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Only <span class=\"fl-inline\">m_j=0</span> remains allowed.",
     "They become degenerate.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "They are split by a constant <span class=\"fl-inline\">g\\mu_B</span> even at zero field.",
+    "The number of states falls to two regardless of <span class=\"fl-inline\">j</span>."
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",

@@ -62,72 +62,77 @@ Feynman.add('2-34', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Isotropy gives equal averages for <i>x<sup>2</sup>,y<sup>2</sup>,z<sup>2</sup></i>; the perpendicular radius contains two of the three equal Cartesian contributions.</p>"
+  "why": "<p>Choose the field as the <span class=\"fl-inline\">z</span> axis. Isotropy gives <span class=\"fl-inline\">\\langle x^2\\rangle=\\langle y^2\\rangle=\\langle z^2\\rangle=\\langle r^2\\rangle/3</span>. The transverse distance obeys <span class=\"fl-inline\">r_\\perp^2=x^2+y^2</span>, so its mean contains two equal contributions.</p>",
+  "other": {
+   "B": "<p>One Cartesian component contributes a third. The perpendicular radius includes both <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span>.</p>",
+   "C": "<p>Every point has <span class=\"fl-inline\">r_\\perp^2\\le r^2</span>, and averaging preserves that inequality.</p>",
+   "D": "<p>The mean transverse coordinates vanish by symmetry. Their squared values stay nonnegative and generally average to a positive number.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Setting <i>q</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>+2m</i> <b><i>v</i></b> <i>×</i> <b><i>ω</i></b> <i>=0</i> fixes the factor, sign, and charge-to-mass dependence.</p>"
+  "why": "<p>In the rotating frame the first-order velocity terms are <span class=\"fl-inline\">q\\mathbf v'\\times\\mathbf B-2m\\boldsymbol\\Omega\\times\\mathbf v'</span>. Write the first as <span class=\"fl-inline\">-q\\mathbf B\\times\\mathbf v'</span>. Cancellation for all velocities requires <span class=\"fl-inline\">2m\\boldsymbol\\Omega=-q\\mathbf B</span>.</p>"
  },
  "MCQ-15": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The first-order rotating-frame cancellation neglects centrifugal <i>B<sup>2</sup></i> terms and uses one common angular velocity.</p>"
+  "why": "<p>A single rotating frame can cancel the velocity-dependent magnetic force for all particles only if they share <span class=\"fl-inline\">q/m</span> and experience the same field. The weak-field assumption lets us discard quadratic terms. Rotationally invariant binding forces keep their form in the rotating description.</p>"
  },
  "MCQ-16": {
   "answer": "C",
   "page": 11,
-  "why": "<p>A shift of each canonical momentum removes vector-potential dependence from the classical partition function, making the free energy field independent.</p>"
+  "why": "<p>For classical mobile charges in full thermal equilibrium the magnetic vector potential shifts each canonical momentum integration variable. The partition function is unchanged by the applied field. Its free-energy derivative gives zero equilibrium orbital magnetization.</p>"
  },
  "MCQ-17": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The Hamiltonian contains <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> with <b><i>p</i></b> the canonical integration variable; translating that variable has unit Jacobian.</p>"
+  "why": "<p>For a particle with minimal coupling the kinetic energy is <span class=\"fl-inline\">(\\mathbf p-q\\mathbf A)^2/(2m)</span>, where <span class=\"fl-inline\">\\mathbf p</span> is canonical. At each fixed position change variables to <span class=\"fl-inline\">\\mathbf p'=\\mathbf p-q\\mathbf A</span>. This removes the vector potential from the Boltzmann weight without changing the volume element.</p>"
  },
  "MCQ-18": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Turning on a field can produce classical transient circulation, but promoting one part of that motion to equilibrium matter response omits compensating contributions.</p>"
+  "why": "<p>The induced-orbit calculation follows a selected bound motion while the field changes. Classical canonical equilibrium sums over every allowed momentum and position, including boundary trajectories. The latter average can cancel a contribution retained in the restricted calculation.</p>"
  },
  "MCQ-19": {
   "answer": "D",
   "page": 13,
-  "why": "<p>A component measurement in a <i>j</i> multiplet has equally spaced eigenvalues separated by one unit of ℏ, from <i>-j</i> through <i>+j</i>.</p>"
+  "why": "<p>The ladder operators change <span class=\"fl-inline\">m_j</span> by one while leaving <span class=\"fl-inline\">j</span> fixed. The upper and lower states terminate at <span class=\"fl-inline\">+j</span> and <span class=\"fl-inline\">-j</span>. This gives a finite sequence with the same integer or half-integer character as <span class=\"fl-inline\">j</span>.</p>"
  },
  "MCQ-20": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Counting unit steps from <i>-j</i> through <i>+j</i>, including both endpoints, gives <i>2j+1</i> states.</p>"
+  "why": "<p>There are <span class=\"fl-inline\">j-(-j)=2j</span> unit intervals from the lowest projection to the highest. Including both endpoints gives <span class=\"fl-inline\">2j+1</span> states. This also gives a single state for <span class=\"fl-inline\">j=0</span>.</p>"
  },
  "MCQ-21": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The allowed component sequence must advance by one from <i>-j</i> to <i>+j</i>, so <i>2j</i> is a nonnegative integer.</p>"
+  "why": "<p>The angular-momentum algebra gives a nonnegative maximum projection label <span class=\"fl-inline\">j</span>. Reaching the lowest value <span class=\"fl-inline\">-j</span> in a whole number of ladder steps requires <span class=\"fl-inline\">2j</span> to be a nonnegative integer. Thus <span class=\"fl-inline\">j</span> can be <span class=\"fl-inline\">0,1/2,1,3/2,\\ldots</span></p>"
  },
  "MCQ-22": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Rotationally symmetric quantum angular momentum has fixed magnitude <i>√(j(j+1))</i>ℏ, independent of <i>m<sub>j</sub></i>.</p>"
+  "why": "<p>On the highest state the raising operator annihilates the state. Using <span class=\"fl-inline\">J^2=J_-J_++J_z^2+\\hbar J_z</span> gives <span class=\"fl-inline\">(j^2+j)\\hbar^2</span> there. The ladder operators preserve <span class=\"fl-inline\">J^2</span>, so every state in the multiplet has the same eigenvalue.</p>"
  },
  "MCQ-23": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Since <i>j(j+1)&gt;j<sup>2</sup></i>, the quantum magnitude exceeds the largest component along any one chosen axis.</p>"
+  "why": "<p>Compare squares. The largest squared projection is <span class=\"fl-inline\">j^2\\hbar^2</span>, while <span class=\"fl-inline\">J^2</span> has eigenvalue <span class=\"fl-inline\">j(j+1)\\hbar^2</span>. The excess <span class=\"fl-inline\">j\\hbar^2</span> accounts for transverse fluctuations in the state of maximal <span class=\"fl-inline\">J_z</span>.</p>"
  },
  "MCQ-24": {
   "answer": "A",
   "page": 16,
-  "why": "<p><i>=gμ<sub>B</sub>m<sub>j</sub>B</i><b>.</b></p><p><span class=\"fl-inline\">U_{m_j}</span><i>=gμ<sub>B</sub>m<sub>j</sub>B</i>. This statement applies the controlling idea directly. Using <i>U=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>, <i>μ<sub>z</sub>=-gμ<sub>B</sub>m<sub>j</sub></i>, and a field along <i>z</i> gives the positive coefficient shown. It preserves the declared system, sign convention, dimensions, and domain of validity.</p>",
+  "why": "<p>The projected angular momentum is <span class=\"fl-inline\">J_z=m_j\\hbar</span>. The electron sign gives <span class=\"fl-inline\">\\mu_z=-g\\mu_Bm_j</span>. Insert it into the magnetic potential energy, keeping both minus signs.</p><span class=\"fl-display\">U_{m_j}=-\\mu_z B=g\\mu_Bm_jB</span>",
   "other": {
-   "B": "<p><span class=\"fl-inline\">U_{m_j}</span><i>=-gμ<sub>B</sub>m<sub>j</sub>B</i> under the stated electron-moment convention. This statement conflicts with the governing analysis. The first option loses the declared electron sign; the others invert the component or erase the splitting. The error may look plausible when one remembers a neighboring formula but omits the condition that makes it applicable.</p>",
-   "C": "<p><span class=\"fl-inline\">U_{m_j}</span><i>=gμ<sub>B</sub>B/m<sub>j</sub></i>. This statement conflicts with the governing analysis. The first option loses the declared electron sign; the others invert the component or erase the splitting. The error may look plausible when one remembers a neighboring formula but omits the condition that makes it applicable.</p>",
-   "D": "<p>The first option loses the declared electron sign; the others invert the component or erase the splitting.</p>"
+   "B": "<p>The electron moment already has a minus sign relative to <span class=\"fl-inline\">\\mathbf J</span>. A second minus sign in <span class=\"fl-inline\">U=-\\boldsymbol\\mu\\cdot\\mathbf B</span> cancels it.</p>",
+   "C": "<p>The component <span class=\"fl-inline\">J_z</span> is proportional to <span class=\"fl-inline\">m_j</span>, so its energy is linear in <span class=\"fl-inline\">m_j</span>. A reciprocal would also be singular for the allowed <span class=\"fl-inline\">m_j=0</span> of integer multiplets.</p>",
+   "D": "<p>For nonzero <span class=\"fl-inline\">gB</span> the field selects a direction and lifts the degeneracy. Two neighboring projections differ in energy by <span class=\"fl-inline\">g\\mu_B B</span>.</p>"
   }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Adjacent states differ by <i>Δ m<sub>j</sub>=1</i>, so their energies differ by one coefficient <i>gμ<sub>B</sub>B</i>.</p>"
+  "why": "<p>Subtract neighboring energies in the linear formula. The difference in projection numbers is exactly one, so <span class=\"fl-inline\">U_{m_j+1}-U_{m_j}=g\\mu_B B</span>. All adjacent intervals are the same under these assumptions.</p>"
  },
  "MCQ-26": {
   "answer": "B",
@@ -192,67 +197,67 @@ Feynman.add('2-34', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 24,
-  "why": "<p>Isotropy gives equal averages for <i>x<sup>2</sup>,y<sup>2</sup>,z<sup>2</sup></i>; the perpendicular radius contains two of the three equal Cartesian contributions. In the changed situation, <i>mean(Δμ<sub>z</sub>)=-e<sup>2</sup>mean(r<sup>2</sup>) B/(6m<sub>e</sub>)</i>.</p>"
+  "why": "<p>The fixed-radius result is <span class=\"fl-inline\">\\Delta\\mu_z=-e^2r_\\perp^2 B/(4m_e)</span>. Averaging replaces <span class=\"fl-inline\">r_\\perp^2</span> by <span class=\"fl-inline\">2\\langle r^2\\rangle/3</span>. The factor <span class=\"fl-inline\">2/3</span> changes the denominator from four to six and preserves the opposing sign.</p>"
  },
  "MCQ-39": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Setting <i>q</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>+2m</i> <b><i>v</i></b> <i>×</i> <b><i>ω</i></b> <i>=0</i> fixes the factor, sign, and charge-to-mass dependence. In the changed situation, It reverses because <i>q</i> changes sign.</p>"
+  "why": "<p>The required angular velocity is <span class=\"fl-inline\">-q\\mathbf B/(2m)</span>. With <span class=\"fl-inline\">q=-e</span> it points along <span class=\"fl-inline\">\\mathbf B</span>, while with <span class=\"fl-inline\">q=+e</span> it points opposite to <span class=\"fl-inline\">\\mathbf B</span>. Both angular speeds are <span class=\"fl-inline\">eB/(2m)</span>.</p>"
  },
  "MCQ-40": {
   "answer": "B",
   "page": 25,
-  "why": "<p>The first-order rotating-frame cancellation neglects centrifugal <i>B<sup>2</sup></i> terms and uses one common angular velocity. In the changed situation, They are second order in the small rotation rate and therefore in <i>B</i>.</p>"
+  "why": "<p>The needed frame rotation is proportional to <span class=\"fl-inline\">B</span>. The centrifugal acceleration <span class=\"fl-inline\">\\boldsymbol\\Omega\\times(\\boldsymbol\\Omega\\times\\mathbf r)</span> contains two such factors. Its magnitude is of order <span class=\"fl-inline\">B^2</span>, as is the magnetic correction from the frame velocity.</p>"
  },
  "MCQ-41": {
   "answer": "D",
   "page": 26,
-  "why": "<p>A shift of each canonical momentum removes vector-potential dependence from the classical partition function, making the free energy field independent. In the changed situation, No; it concerns complete equilibrium magnetization, not every classical magnetic trajectory or transient.</p>"
+  "why": "<p>A magnetic field still changes the direction of a moving charge through the Lorentz force. The theorem averages over the full equilibrium distribution, including trajectories near boundaries. A particular orbit or a prepared transient can still carry a moment.</p>"
  },
  "MCQ-42": {
   "answer": "C",
   "page": 27,
-  "why": "<p>The Hamiltonian contains <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> with <b><i>p</i></b> the canonical integration variable; translating that variable has unit Jacobian. In the changed situation, Each momentum integral covers the full momentum space.</p>"
+  "why": "<p>Translation by a fixed vector at a given position maps all of <span class=\"fl-inline\">\\mathbb R^3</span> back onto itself. Its Jacobian is one. A fixed cutoff on canonical momentum would generally move under the shift, invalidating this argument.</p>"
  },
  "MCQ-43": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Turning on a field can produce classical transient circulation, but promoting one part of that motion to equilibrium matter response omits compensating contributions. In the changed situation, Quantum mechanics, including discrete states, statistics, and intrinsic moments.</p>"
+  "why": "<p>Quantum spectra can change with field, and intrinsic spins carry magnetic moments. The equilibrium sum over quantum states can therefore depend on <span class=\"fl-inline\">B</span>. The continuous momentum translation used in the classical proof does not remove level shifts or spin energies.</p>"
  },
  "MCQ-44": {
   "answer": "A",
   "page": 28,
-  "why": "<p>A component measurement in a <i>j</i> multiplet has equally spaced eigenvalues separated by one unit of ℏ, from <i>-j</i> through <i>+j</i>. In the changed situation, <i>m<sub>j</sub>=-3/2,-1/2,1/2,3/2</i>.</p>"
+  "why": "<p>Start at <span class=\"fl-inline\">-3/2</span> and advance in unit steps until <span class=\"fl-inline\">+3/2</span>. The four values are <span class=\"fl-inline\">-3/2,-1/2,1/2,3/2</span>. Zero cannot occur in this half-integer multiplet.</p>"
  },
  "MCQ-45": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Counting unit steps from <i>-j</i> through <i>+j</i>, including both endpoints, gives <i>2j+1</i> states. In the changed situation, Five.</p>"
+  "why": "<p>The allowed values are <span class=\"fl-inline\">m_j=-2,-1,0,1,2</span>. Counting them gives five. They can have equal energies in zero field even though the projections are distinct.</p>"
  },
  "MCQ-46": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The allowed component sequence must advance by one from <i>-j</i> to <i>+j</i>, so <i>2j</i> is a nonnegative integer. In the changed situation, Because <i>2j</i> is an integer for both integer and half-integer <i>j</i>.</p>"
+  "why": "<p>For half-integer <span class=\"fl-inline\">j=k+1/2</span> with integer <span class=\"fl-inline\">k</span>, the count is <span class=\"fl-inline\">2k+2</span>. For integer <span class=\"fl-inline\">j</span> the count is odd. Both forms count a discrete set of allowed projections.</p>"
  },
  "MCQ-47": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Rotationally symmetric quantum angular momentum has fixed magnitude <i>√(j(j+1))</i>ℏ, independent of <i>m<sub>j</sub></i>. In the changed situation, <i>3</i>ℏ<i><sup>2</sup>/4</i>.</p>"
+  "why": "<p>Substitute <span class=\"fl-inline\">j=1/2</span> into <span class=\"fl-inline\">j(j+1)\\hbar^2</span>. The product <span class=\"fl-inline\">(1/2)(3/2)=3/4</span>. The smaller number <span class=\"fl-inline\">\\hbar^2/4</span> describes a squared projection in this multiplet.</p>"
  },
  "MCQ-48": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Since <i>j(j+1)&gt;j<sup>2</sup></i>, the quantum magnitude exceeds the largest component along any one chosen axis. In the changed situation, It becomes small, supporting an approximate classical limit.</p>"
+  "why": "<p>The projection-to-magnitude ratio is <span class=\"fl-inline\">\\sqrt{j/(j+1)}</span>. For large <span class=\"fl-inline\">j</span> this is approximately <span class=\"fl-inline\">1-1/(2j)</span>. The relative difference tends to zero although the absolute difference tends to <span class=\"fl-inline\">\\hbar/2</span>.</p>"
  },
  "MCQ-49": {
   "answer": "B",
   "page": 31,
-  "why": "<p>Using <i>U=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>, <i>μ<sub>z</sub>=-gμ<sub>B</sub>m<sub>j</sub></i>, and a field along <i>z</i> gives the positive coefficient shown. In the changed situation, <i>-j</i>.</p>"
+  "why": "<p>The coefficient of <span class=\"fl-inline\">m_j</span> in <span class=\"fl-inline\">U_{m_j}=g\\mu_Bm_j B</span> is positive. The lower projection <span class=\"fl-inline\">-j</span> has lower energy. Its moment points along the field because of the negative relation between the electron moment and angular momentum.</p>"
  },
  "MCQ-50": {
   "answer": "B",
   "page": 32,
-  "why": "<p>Adjacent states differ by <i>Δ m<sub>j</sub>=1</i>, so their energies differ by one coefficient <i>gμ<sub>B</sub>B</i>. In the changed situation, They become degenerate.</p>"
+  "why": "<p>Every energy shift contains a factor <span class=\"fl-inline\">B</span>. At zero field they all vanish and the original common energy is recovered. The <span class=\"fl-inline\">2j+1</span> projection states remain distinct possible states despite sharing that energy.</p>"
  },
  "FRQ-01": {
   "page": 33,
