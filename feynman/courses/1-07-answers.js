@@ -102,7 +102,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Each force is proportional to source mass, so the <i>4M</i> contribution has four times the magnitude.</p>",
+  "why": "<p>Let the equal distances be <span class=\"fl-inline\">r</span> and take the positive direction toward <span class=\"fl-inline\">4M</span>. The two attractions point in opposite directions, so subtract their magnitudes.</p><span class=\"fl-display\">F_{\\rm net}=\\frac{4GMm}{r^2}-\\frac{GMm}{r^2}</span><span class=\"fl-display\">=\\frac{3GMm}{r^2}.</span><p>The positive sign locates the resultant toward the larger source.</p>",
   "other": {
    "A": "<p>The equal center-to-center distances remove any distance advantage for <i>M</i>.</p>",
    "B": "<p>Equal distances do not cancel unequal source masses.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 5,
-  "why": "<p>This is the exterior part of the shell theorem and justifies treating spherical planets as central point masses externally.</p>",
+  "why": "<p>Decompose the spherical body into concentric shells. For a point outside every shell, each mass element <span class=\"fl-inline\">dM</span> grouped into a complete spherical shell contributes an inward field of magnitude <span class=\"fl-inline\">G\\,dM/r^2</span>. Adding the shell masses gives</p><span class=\"fl-display\">g_{\\rm out}(r)=\\frac{GM}{r^2}.</span><p>Inside the body, only shells at smaller radii contribute to the field.</p>",
   "other": {
    "A": "<p>Zero interior field requires a uniform spherical shell, not an arbitrary hollow shape.</p>",
    "B": "<p>The point-mass exterior result requires spherical symmetry.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Gravity makes the Moon depart inward from its instantaneous inertial tangent at every moment.</p>",
+  "why": "<p>Without gravity, the Moon would continue along its instantaneous tangent. In a short time <span class=\"fl-inline\">\\Delta t</span> the inward acceleration pulls its path below that tangent by approximately</p><span class=\"fl-display\">\\delta\\simeq\\frac12\\frac{GM_\\oplus}{r^2}(\\Delta t)^2.</span><p>For a circular orbit this matches the curvature of the path. The distance from Earth's center can stay constant during continuous free fall.</p>",
   "other": {
    "A": "<p>In an ideal orbit no periodic mechanism restores altitude after a literal cumulative drop.</p>",
    "C": "<p>Orbital speed never falls to zero in a bound nondegenerate orbit.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-14": {
   "answer": "C",
   "page": 5,
-  "why": "<p><i>v'/v=√(R/(4R))=1/2</i>.</p>",
+  "why": "<p>In a grazing circular orbit, <span class=\"fl-inline\">v^2/R=GM/R^2</span>. The mass stays fixed, so the square of the speed falls by a factor of four when the radius quadruples.</p><span class=\"fl-display\">\\frac{v'}{v}=\\sqrt{\\frac{R}{4R}}=\\frac12.</span>",
   "other": {
    "A": "<p>A larger radius at fixed mass gives a lower speed.</p>",
    "B": "<p>Speed scales as <i>R<sup>−1/2</sup></i>, not <i>R<sup>−1</sup></i>.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-15": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Equating gravity to centripetal force cancels satellite mass: <i>v=√(GM/r)</i> and <i>a=GM/r<sup>2</sup></i>.</p>",
+  "why": "<p>Gravity supplies the required centripetal force. With the satellite mass on both sides, division by that mass gives</p><span class=\"fl-display\">\\frac{GMm}{r^2}=\\frac{mv^2}{r}</span><span class=\"fl-display\">a=\\frac{GM}{r^2},\\qquad v=\\sqrt{\\frac{GM}{r}}.</span><p>Tripling the satellite mass triples the force and leaves the acceleration and circular speed unchanged in the test-body limit.</p>",
   "other": {
    "B": "<p>Although gravitational force triples, inertia triples too; speed does not.</p>",
    "C": "<p>Acceleration is independent of the test mass.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 6,
-  "why": "<p><i>T'/T=(9)<sup>3/2</sup>=(√(9))<sup>3</sup>=27</i>.</p>",
+  "why": "<p>Kepler's third law gives <span class=\"fl-inline\">T^2\\propto r^3</span> for circular orbits around one dominant mass. Form the ratio before taking a square root.</p><span class=\"fl-display\">\\frac{T'}{T}=\\sqrt{\\left(\\frac{9r}{r}\\right)^3}=27.</span><p>The circumference increases ninefold while the speed drops to one third, giving the same factor.</p>",
   "other": {
    "A": "<p>This uses <i>T∝√(r)</i>.</p>",
    "B": "<p>This assumes <i>T∝ r</i>.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Differentiating <i>GM/R<sup>2</sup></i> gives a magnitude <i>2GM/R<sup>3</sup></i>, then multiply by size <i>d</i>.</p>",
+  "why": "<p>Tidal acceleration is a difference between accelerations at nearby places. For a radial separation <span class=\"fl-inline\">d\\ll R</span>, approximate that difference by the local slope times <span class=\"fl-inline\">d</span>.</p><span class=\"fl-display\">|\\Delta g|\\simeq\\left|\\frac{d}{dR}\\frac{GM}{R^2}\\right|d</span><span class=\"fl-display\">=\\frac{2GMd}{R^3}.</span><p>The coefficient depends on direction. The extra inverse power of distance comes from the field gradient.</p>",
   "other": {
    "A": "<p>This has the central field's <i>1/R<sup>2</sup></i> denominator but misses the additional spatial derivative.</p>",
    "B": "<p>A larger body samples a larger field difference, not a smaller one.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Subtracting the acceleration of Earth's center leaves outward relative accelerations on both near and far sides.</p>",
+  "why": "<p>Subtract the acceleration of Earth's center from the Moon's pull at each point. Water on the near side falls toward the Moon faster than the center does. On the far side it falls more slowly and lags behind the center. These relative accelerations point away from the center at both ends of the line.</p>",
   "other": {
    "B": "<p>The Moon attracts solid Earth and ocean alike; differing mobility affects the response, not whether force exists.</p>",
    "C": "<p>The Sun also produces tides, but the opposite lunar bulge follows from the Moon's gradient.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-19": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Because Earth is much more massive, the barycenter lies inside Earth, roughly <i>4670 km</i> from its center.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">d</span> be the center-to-center separation and <span class=\"fl-inline\">x</span> the distance of the barycenter from Earth's center. Balance the two mass moments.</p><span class=\"fl-display\">M_\\oplus x=M_{\\rm M}(d-x)</span><span class=\"fl-display\">x=\\frac{M_{\\rm M}d}{M_\\oplus+M_{\\rm M}}.</span><p>With a mass ratio near <span class=\"fl-inline\">81.3</span> and <span class=\"fl-inline\">d\\simeq384\\,400\\,\\mathrm{km}</span>, this gives about <span class=\"fl-inline\">4\\,670\\,\\mathrm{km}</span>, within Earth's radius.</p>",
   "other": {
    "A": "<p>Earth's center accelerates and moves around the barycenter.</p>",
    "B": "<p>The midpoint is the barycenter only for equal masses.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-20": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Rearranging <i>g=GM<sub>⊕</sub>/R<sub>⊕</sub><sup>2</sup></i> gives <i>M<sub>⊕</sub>=gR<sub>⊕</sub><sup>2</sup>/G</i>.</p>",
+  "why": "<p>In the spherical, nonrotating approximation, equate the surface weight of a test body to its gravitational attraction. Cancel the test mass.</p><span class=\"fl-display\">mg=\\frac{GM_\\oplus m}{R_\\oplus^2}</span><span class=\"fl-display\">M_\\oplus=\\frac{gR_\\oplus^2}{G}.</span><p>The surface data first determine <span class=\"fl-inline\">GM_\\oplus</span>. A separate laboratory value of <span class=\"fl-inline\">G</span> converts that product into a mass.</p>",
   "other": {
    "A": "<p>Its dimensions are not mass and the radius dependence is inverted.</p>",
    "C": "<p>This is the reciprocal dependence on <i>G</i> and <i>g</i>.</p>",

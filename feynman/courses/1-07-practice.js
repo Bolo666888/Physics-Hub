@@ -129,7 +129,8 @@ Feynman.add('1-07', 'practice', {
     "Zero, because the distances are equal.",
     "Toward <i>4M</i>, because its contribution is four times larger.",
     "Perpendicular to the line joining the masses."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -140,7 +141,8 @@ Feynman.add('1-07', 'practice', {
     "The field outside any object equals that of a point at its geometric center.",
     "Gravity inside a uniform solid sphere varies as <i>1/r<sup>2</sup></i> down to <i>r=0</i>.",
     "A spherically symmetric body attracts an exterior mass as if its mass were concentrated at its center."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -151,7 +153,8 @@ Feynman.add('1-07', 'practice', {
     "Its trajectory continually curves away from the straight tangent it would follow without gravity.",
     "Its speed falls to zero once per orbit.",
     "Earth's surface expands outward beneath it."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -162,7 +165,8 @@ Feynman.add('1-07', 'practice', {
     "one fourth as large.",
     "one half as large.",
     "unchanged."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
@@ -173,7 +177,8 @@ Feynman.add('1-07', 'practice', {
     "three times the orbital speed and the same acceleration.",
     "the same orbital speed and one third the acceleration.",
     "one third the orbital speed and three times the acceleration."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
@@ -184,7 +189,8 @@ Feynman.add('1-07', 'practice', {
     "<i>9T</i>.",
     "<i>18T</i>.",
     "<i>27T</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -195,7 +201,8 @@ Feynman.add('1-07', 'practice', {
     "<i>GM/(dR<sup>2</sup>)</i>.",
     "<i>GMd/R<sup>3</sup></i>.",
     "<i>GMd<sup>2</sup>/R<sup>2</sup></i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
@@ -206,7 +213,8 @@ Feynman.add('1-07', 'practice', {
     "The Moon pulls only the oceans, not the solid Earth.",
     "One bulge is lunar and the opposite bulge is caused only by sunlight.",
     "Water is thrown outward by Earth's spin at exactly two longitudes."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
@@ -217,7 +225,8 @@ Feynman.add('1-07', 'practice', {
     "the point halfway between them, regardless of their masses.",
     "a point outside the Earth-Moon line.",
     "their common center of mass, located inside Earth but away from its center."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
@@ -228,7 +237,8 @@ Feynman.add('1-07', 'practice', {
     "<i>M<sub>⊕</sub>=gR<sub>⊕</sub><sup>2</sup>/G</i>",
     "<i>M<sub>⊕</sub>=GR<sub>⊕</sub><sup>2</sup>/g</i>",
     "<i>M<sub>⊕</sub>=gR<sub>⊕</sub>/G</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
