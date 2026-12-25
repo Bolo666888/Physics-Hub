@@ -162,8 +162,8 @@ Feynman.add('3-19', 'lessons', [
    {
     "heading": "Self-check - Is the stretched state parallel to the axis?",
     "kind": "check",
-    "body": "<p>Prepare <span class=\"fl-inline\">\\ell=2,m=2</span>. Find <span class=\"fl-inline\">L^2</span> and <span class=\"fl-inline\">L_z^2</span> and use the difference to determine <span class=\"fl-inline\">\\langle L_x^2+L_y^2\\rangle</span>. What are the two separate transverse second moments?</p>",
-    "answer": "<p>The squared magnitude is <span class=\"fl-inline\">6\\hbar^2</span>, and the squared projection is <span class=\"fl-inline\">4\\hbar^2</span>. Their difference is <span class=\"fl-inline\">2\\hbar^2</span>. Axial symmetry makes the two transverse second moments equal, so each is <span class=\"fl-inline\">\\hbar^2</span>. Even the maximum allowed projection leaves a nonzero transverse spread.</p>"
+    "body": "<p>Prepare the largest positive projection of a <span class=\"fl-inline\">4f</span> orbital. What fraction of its squared angular momentum lies in <span class=\"fl-inline\">L_z^2</span>? How does this fraction change for a general stretched state with <span class=\"fl-inline\">\\ell&gt;0</span>?</p>",
+    "answer": "<p>An <span class=\"fl-inline\">f</span> orbital has <span class=\"fl-inline\">\\ell=3</span> and the stretched state has <span class=\"fl-inline\">m=3</span>. The two eigenvalues are <span class=\"fl-inline\">L^2=12\\hbar^2</span> and <span class=\"fl-inline\">L_z^2=9\\hbar^2</span>, so the fraction is <span class=\"fl-inline\">3/4</span>. In general it is <span class=\"fl-inline\">\\ell^2/[\\ell(\\ell+1)]=\\ell/(\\ell+1)</span>. It approaches one for large <span class=\"fl-inline\">\\ell</span> but leaves transverse spread at every finite <span class=\"fl-inline\">\\ell&gt;0</span>.</p>"
    }
   ]
  },

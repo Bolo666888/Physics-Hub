@@ -444,7 +444,7 @@ Feynman.add('3-19', 'answers', {
   "page": 17,
   "why": "<p>The <span class=\"fl-inline\">1s</span> spatial labels are fixed to <span class=\"fl-inline\">(1,0,0)</span>. Only <span class=\"fl-inline\">m_s=+1/2</span> and <span class=\"fl-inline\">-1/2</span> remain. Three electrons confined to these two spin orbitals would repeat a column of the antisymmetrized determinant and make the state identically zero.</p><p>Greater nuclear attraction changes binding energies but supplies no extra spin label. Lithium therefore starts filling <span class=\"fl-inline\">2s</span>.</p>",
   "other": {
-   "A": "<p>Wavefunctions are available states, not a supply of probability consumed by detection.</p>",
+   "A": "<p>A detection samples a probability distribution. The number of independent spin orbitals follows from their quantum labels.</p>",
    "B": "<p>Adding an electron changes charge by <span class=\"fl-inline\">-e</span>. A normalized quantum state still has positive unit norm.</p>",
    "D": "<p>The nuclear attraction persists even in a filled shell. Exclusion limits which states another electron can occupy.</p>"
   }
