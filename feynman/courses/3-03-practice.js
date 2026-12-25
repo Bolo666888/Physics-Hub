@@ -375,68 +375,74 @@ Feynman.add('3-03', 'practice', {
   {
    "id": "MCQ-32",
    "page": 14,
-   "prompt": "<p>The detector is moved into the Fresnel regime and its pixels become wider than the predicted fringes. Which limitation invalidates the simple far-field formula?</p>",
+   "prompt": "<p>A screen is moved into the Fresnel regime, and its counting pixels are wider than the expected fringes. What calculation addresses both limits of the ideal far-field model?</p>",
    "choices": [
-    "Keep the Fraunhofer formula exactly and merely multiply all counts by the pixel width, under the stated preparation and detector settings.",
-    "Treat wide pixels as perfect which-slit detectors even though they only average final screen position, for this experiment's declared coherent alternatives.",
-    "Delete the slit amplitudes and add ray probabilities because the screen is closer, within the approximation named in the question.",
-    "Use Fresnel or exact propagation and convolve the resulting pattern with the pixel response; the simple far-field spacing and ideal visibility no longer suffice."
-   ]
+    "Evaluate only the ideal far-field formula at each pixel center.",
+    "Add the intensities of the two slits before propagating the fields.",
+    "Attribute all loss of contrast to a change of source coherence.",
+    "Use near-field propagation, then integrate the resulting density with the pixel response."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 14,
    "prompt": "<p>One slit is closed and then the two paths are balanced with unit coherence. Which endpoint checks should the visibility formula pass?</p>",
    "choices": [
-    "One open slit gives zero two-path visibility, while balanced coherent paths permit unit visibility and recover the one-slit pattern when either amplitude vanishes.",
-    "Closing one slit gives unit two-path visibility because the remaining intensity is perfectly stable, for this experiment's declared coherent alternatives.",
-    "Balanced coherent paths give zero visibility because their one-path probabilities are equal, within the approximation named in the question.",
-    "Unit coherence guarantees unit visibility even when one path amplitude is negligible, for the complete recorded event in this run."
-   ]
+    "Zero two-route visibility with one slit, then unit visibility for balanced coherent paths.",
+    "Unit visibility in both arrangements.",
+    "Zero visibility in both arrangements.",
+    "Unit visibility with one slit, then one half for balanced paths."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
    "page": 14,
-   "prompt": "<p>A phase sensor changes <i>L</i>, <i>λ</i>, or <i>d</i> one at a time. Which scaling conclusion transfers from the two-slit derivation?</p>",
+   "prompt": "<p>In the small-angle far field, screen distance <span class=\"fl-inline\">L</span>, wavelength <span class=\"fl-inline\">\\lambda</span> and slit separation <span class=\"fl-inline\">d</span> are doubled in three separate trials. Which factors multiply the fringe spacing in those trials, in that order?</p>",
    "choices": [
-    "Increasing <i>d</i> spreads the fringes farther apart because the geometric openings are farther apart.",
-    "Increasing <i>L</i> compresses the pattern because the detector samples a smaller angular range.",
-    "Changing <i>λ</i> alters only the envelope and never the two-center phase spacing, under the stated preparation and detector settings.",
-    "Fringe spacing grows with <i>L</i> and <i>λ</i>, falls with <i>d</i>, and the total normalized probability remains conserved."
-   ]
+    "<span class=\"fl-inline\">(1/2,2,2)</span>",
+    "<span class=\"fl-inline\">(2,1/2,2)</span>",
+    "<span class=\"fl-inline\">(2,2,2)</span>",
+    "<span class=\"fl-inline\">(2,2,1/2)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-35",
    "page": 14,
-   "prompt": "<p>A student calls a dark fringe a region repelling particles. Which misconception should be replaced by amplitude cancellation?</p>",
+   "prompt": "<p>A detector position is dark with two coherent routes open and bright when either one is closed. Which explanation fits the observation?</p>",
    "choices": [
-    "Particles reaching that coordinate are repelled sideways by a force centered on the dark band.",
-    "No geometric path connects either slit to a dark-fringe point, under the stated preparation and detector settings.",
-    "A dark fringe is cancellation of two allowed event amplitudes, not a forbidden route or a repulsive force.",
-    "Each slit individually has zero amplitude at every two-slit minimum, for this experiment's declared coherent alternatives."
-   ]
+    "The detector cannot respond at that location.",
+    "Both individual paths have zero amplitude there.",
+    "Nonzero route amplitudes cancel in the both-open experiment.",
+    "An extra force at the screen pushes particles away whenever a fringe forms."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-36",
    "page": 15,
-   "prompt": "<p>A refined near-field calculation is introduced. Which preparation, aperture geometry, and complete detector event must remain fixed for a controlled comparison?</p>",
+   "prompt": "<p>A near-field calculation replaces the far-field approximation. What must be held fixed to isolate the effect of that change?</p>",
    "choices": [
-    "Change wavelength, slit width, detector response, and propagation law together so the near-field result is visibly different.",
-    "Keep only the final far-field formula and reinterpret its symbols as near-field quantities, for this experiment's declared coherent alternatives.",
-    "Introduce a path detector while claiming to test only the propagation approximation, within the approximation named in the question.",
-    "Hold source state, aperture, and registered screen event fixed, then replace only the far-field propagation approximation by the near-field one."
-   ]
+    "Only the wavelength, while changing both slit widths.",
+    "Only the aperture, while switching to a different source state.",
+    "Only the source, while comparing a point density with the probability in a wide bin.",
+    "The preparation, geometry and measured detector event."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-37",
    "page": 15,
    "prompt": "<p>A quantum-control sequence has two coherent alternatives with a tunable phase. Which two-slit principle legitimately transfers to its output probabilities?</p>",
    "choices": [
-    "Add the sequence probabilities before the phase control because the alternatives occur at different times, for this experiment's declared coherent alternatives.",
-    "Treat the phase control as global even though it acts on only one alternative, within the approximation named in the question.",
-    "Require a mechanical force between the sequence branches to create a low-probability output, for the complete recorded event in this run.",
-    "Add the two coherent sequence amplitudes before squaring; a tunable relative phase then shifts output probabilities just as in the slit interferometer."
-   ]
+    "Multiply the alternative sequence probabilities.",
+    "Add only the probabilities and expect a phase-dependent fringe.",
+    "Add a common phase to both sequences to move the fringe.",
+    "Add the two coherent sequence amplitudes before squaring and scan their relative phase."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-38",

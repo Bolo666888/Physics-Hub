@@ -312,32 +312,62 @@ Feynman.add('3-03', 'answers', {
  "MCQ-32": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Near-field phase curvature and detector averaging are distinct corrections to the ideal Fraunhofer point-detector model. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>A near-field calculation retains the propagation phase across each finite aperture. An ordinary pixel then collects event probability over its active area. In one dimension, with a unit-efficiency pixel of width <span class=\"fl-inline\">w</span>,</p><span class=\"fl-display\">P_{\\rm pixel}=\\int_{x_0-w/2}^{x_0+w/2}|\\psi(x)|^2\\,dx.</span><p>A pixel spanning many oscillations can erase the measured contrast even when the underlying wave is fully coherent.</p>",
+  "other": {
+   "A": "<p>This misses both the changed diffraction geometry and the detector’s spatial average.</p>",
+   "B": "<p>Combining route intensities at the source removes the phase needed for propagation and interference.</p>",
+   "C": "<p>A wide pixel can average out an intact pattern without any loss of source coherence.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 27,
-  "why": "<p>The visibility formula and full probability must pass both endpoint configurations. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>With full path coherence the visibility is</p><span class=\"fl-display\">\\mathcal V=\\frac{2\\sqrt{P_1P_2}}{P_1+P_2}.</span><p>Closing slit two sets the numerator to zero if the first slit remains illuminated. Setting <span class=\"fl-inline\">P_1=P_2&gt;0</span> instead gives one. The one-slit diffraction envelope can still vary across the screen.</p>",
+  "other": {
+   "B": "<p>With one path absent the two-route cross term is zero.</p>",
+   "C": "<p>Equal coherent paths can cancel completely at a dark fringe, reaching full contrast.</p>",
+   "D": "<p>In the balanced case the numerator and denominator are equal, giving one.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The paraxial relation is <i>Δ x=λ L/d</i>. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>The near-axis far-field expression <span class=\"fl-inline\">\\Delta x=\\lambda L/d</span> is linear in wavelength and distance, and inversely proportional to separation. Doubling <span class=\"fl-inline\">L</span> or <span class=\"fl-inline\">\\lambda</span> doubles the spacing. Doubling <span class=\"fl-inline\">d</span> halves it. Wider fringes redistribute the normalized counts over space without changing their total probability.</p>",
+  "other": {
+   "A": "<p>Moving the screen farther away enlarges the spacing. Increasing slit separation has the opposite effect.</p>",
+   "B": "<p>Longer wavelengths require a larger angular change to accumulate a full cycle of relative phase.</p>",
+   "C": "<p>Doubling the slit separation doubles the phase gradient and halves the spacing.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Both geometric paths contribute, but their relative phase makes the total amplitude small. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>Call the route amplitudes at a detector <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">-a</span>. Together they give zero probability. Blocking one route while preserving the other gives <span class=\"fl-inline\">|a|^2&gt;0</span>. This prediction explains how removing a path can brighten a bin with no need for a mechanical repulsion at that location.</p>",
+  "other": {
+   "A": "<p>Positive single-route counts demonstrate that the detector responds.</p>",
+   "B": "<p>A zero contribution from either individual route would give no counts when only that route was open.</p>",
+   "D": "<p>The summed amplitude already predicts the disappearance and restoration of counts with no added interaction.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 29,
-  "why": "<p>A controlled comparison isolates the effect of phase curvature without changing the experiment being predicted. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>At a chosen screen distance, calculate the same bin probability from the same incident state and slit transmission function with two propagation kernels. For instance, compare <span class=\"fl-inline\">\\int_B|\\psi_{\\rm Fresnel}|^2dx</span> and <span class=\"fl-inline\">\\int_B|\\psi_{\\rm far}|^2dx</span>. Matching <span class=\"fl-inline\">B</span>, exposure and normalization makes the residual a test of the propagation approximation.</p>",
+  "other": {
+   "A": "<p>Changing the slit widths also changes the diffraction envelope.</p>",
+   "B": "<p>A different prepared state can change the phase and coherence of illumination.</p>",
+   "C": "<p>A density and a finite-bin probability are different quantities with different units in one dimension.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 30,
-  "why": "<p>The transferable element is phasor addition for indistinguishable alternatives, not literal spatial slits. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>Two unmarked control sequences with amplitudes <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">be^{i\\chi}</span> give a chosen output probability</p><span class=\"fl-display\">P(\\chi)=|a|^2+|b|^2+2\\operatorname{Re}(a^*be^{i\\chi}).</span><p>Adding <span class=\"fl-inline\">\\pi</span> to <span class=\"fl-inline\">\\chi</span> reverses only the cross term. Averaging the two settings recovers <span class=\"fl-inline\">|a|^2+|b|^2</span>, a useful check on the phase scan.</p>",
+  "other": {
+   "A": "<p>Each sequence is an alternative way to reach the output. The output does not require both to occur successively.</p>",
+   "B": "<p>The separate probabilities do not contain the relative phase.</p>",
+   "C": "<p>A common phase factors out of the sum with unit modulus.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
