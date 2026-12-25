@@ -670,5 +670,6 @@ Feynman.add('1-35', 'practice', {
    "title": "Integrated color investigation",
    "prompt": "<p>Design a study comparing photopic and scotopic ranking of four colored targets and testing one metameric pair.</p><p><b>(a) (3 points)</b> Specify stimuli, observers, apparatus, and adaptation protocol.</p><p><b>(b) (3 points)</b> State quantitative response and match measurements.</p><p><b>(c) (3 points)</b> Predict results using rods, cones, Purkinje shift, and metamerism.</p><p><b>(d) (3 points)</b> Identify confounds, ethical/safety controls, and criteria that would falsify your predictions.</p>"
   }
- ]
+ ],
+ "reference": "<p>Unless stated otherwise, assume a typical trichromatic observer in bright light with fixed adaptation. Mix lights additively and use the same normalization for all tristimulus coordinates.</p>"
 });

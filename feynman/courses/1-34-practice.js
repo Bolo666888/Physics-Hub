@@ -670,5 +670,7 @@ Feynman.add('1-34', 'practice', {
    "title": "Unified relativistic-radiation analysis",
    "prompt": "<p>An ultrarelativistic electron beam is magnetically bent, then sent into a thin target; detectors measure spectra, angles, and force.</p><p><b>(a) (3 points)</b> Predict synchrotron and bremsstrahlung signatures and their physical origins.</p><p><b>(b) (3 points)</b> Explain how detector motion would transform measured frequency and direction.</p><p><b>(c) (3 points)</b> Relate measured photon energy flux to target momentum transfer.</p><p><b>(d) (3 points)</b> Build a consistency checklist using energy-momentum conservation, phase invariance, units, and model limitations.</p>"
   }
- ]
+ ],
+ "mcqReference": "<p>Use SI units and vacuum propagation. Unless otherwise specified, <span class=\"fl-inline\">S'</span> moves with speed <span class=\"fl-inline\">v</span> in the positive <span class=\"fl-inline\">x</span> direction of <span class=\"fl-inline\">S</span>. Use <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span>.</p>",
+ "frqReference": "<p>Use SI units and vacuum propagation unless otherwise specified. The standard boost takes <span class=\"fl-inline\">S'</span> along positive <span class=\"fl-inline\">x</span> relative to <span class=\"fl-inline\">S</span>.</p><p><span class=\"fl-inline\">c\\simeq2.998\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">h=6.626\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">\\hbar\\simeq6.582\\times10^{-16}\\,\\mathrm{eV\\,s}</span></p><p><span class=\"fl-inline\">1\\,\\mathrm{eV}=1.602\\times10^{-19}\\,\\mathrm J</span></p>"
 });

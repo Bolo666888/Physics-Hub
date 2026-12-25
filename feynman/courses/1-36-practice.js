@@ -670,5 +670,6 @@ Feynman.add('1-36', 'practice', {
    "title": "Integrated visual system",
    "prompt": "<p>Design an artificial sensor inspired by the chapter for a small flying robot.</p><p><b>(a) (3 points)</b> Choose optical architecture, aperture/facet scale, and spectral channels.</p><p><b>(b) (3 points)</b> Specify adaptation, opponent, and center-surround processing.</p><p><b>(c) (3 points)</b> Specify spike-like event outputs and motion or edge channels.</p><p><b>(d) (3 points)</b> Give performance tests, tradeoffs, failure modes, and biological claims the design must not make.</p>"
   }
- ]
+ ],
+ "reference": "<p>Optical estimates may omit factors of order one unless the problem gives a specific resolution criterion.</p><p><span class=\"fl-inline\">h=6.626\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">1\\,\\mathrm{eV}=1.602\\times10^{-19}\\,\\mathrm J</span></p>"
 });
