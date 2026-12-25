@@ -660,25 +660,29 @@ Feynman.add('3-18', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Wigner formula audit",
-   "prompt": "<p>A general <span class=\"fl-inline\">d^{j}_{m'm}</span><i>(θ)</i> coefficient is to be evaluated in the chapter's declared spinor convention.</p><p><b>(a) (3 points)</b> State every factorial argument and the allowed <i>t</i> range.</p><p><b>(b) (3 points)</b> Identify the sign and both half-angle exponents.</p><p><b>(c) (3 points)</b> Give identity and normalization checks.</p><p><b>(d) (3 points)</b> Reduce the zero-to-zero case.</p>"
+   "prompt": "<p>A general <span class=\"fl-inline\">d^{j}_{m'm}</span><i>(θ)</i> coefficient is to be evaluated in the chapter's declared spinor convention.</p><p><b>(a) (3 points)</b> State every factorial argument and the allowed <i>t</i> range.</p><p><b>(b) (3 points)</b> Identify the sign and both half-angle exponents.</p><p><b>(c) (3 points)</b> Give identity and normalization checks.</p><p><b>(d) (3 points)</b> Reduce the zero-to-zero case.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Spin-two nuclear pattern",
-   "prompt": "<p>An aligned <i>j=2,m=0</i> nucleus emits a pure quadrupole gamma ray to a spin-zero daughter.</p><p><b>(a) (3 points)</b> Write the two allowed rotation amplitudes.</p><p><b>(b) (3 points)</b> Form the unpolarized intensity.</p><p><b>(c) (3 points)</b> Find all angular zeros.</p><p><b>(d) (3 points)</b> List two realistic corrections.</p>"
+   "prompt": "<p>An aligned <i>j=2,m=0</i> nucleus emits a pure quadrupole gamma ray to a spin-zero daughter.</p><p><b>(a) (3 points)</b> Write the two allowed rotation amplitudes.</p><p><b>(b) (3 points)</b> Form the unpolarized intensity.</p><p><b>(c) (3 points)</b> Find all angular zeros.</p><p><b>(d) (3 points)</b> List two realistic corrections.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Inferring nuclear spin",
-   "prompt": "<p>Acceptance-corrected gamma counts from an aligned <i>m=0</i> source are compared with helicity-summed pure-multipole hypotheses <i>I<sub>j</sub> ∝ 2(1-x<sup>2</sup>)[P'<sub>j</sub>(x)]<sup>2</sup>/[j(j+1)]</i>.</p><p><b>(a) (3 points)</b> Describe normalization and acceptance treatment.</p><p><b>(b) (3 points)</b> Compare nodes and lobes.</p><p><b>(c) (3 points)</b> Explain an ambiguity of intensity-only patterns.</p><p><b>(d) (3 points)</b> Add polarization information.</p>"
+   "prompt": "<p>Acceptance-corrected gamma counts from an aligned <i>m=0</i> source are compared with helicity-summed pure-multipole hypotheses <i>I<sub>j</sub> ∝ 2(1-x<sup>2</sup>)[P'<sub>j</sub>(x)]<sup>2</sup>/[j(j+1)]</i>.</p><p><b>(a) (3 points)</b> Describe normalization and acceptance treatment.</p><p><b>(b) (3 points)</b> Compare nodes and lobes.</p><p><b>(c) (3 points)</b> Explain an ambiguity of intensity-only patterns.</p><p><b>(d) (3 points)</b> Add polarization information.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Angular-momentum triangle",
-   "prompt": "<p>Subsystems have <i>j<sub>a</sub>=2,j<sub>b</sub>=1</i>.</p><p><b>(a) (3 points)</b> List allowed total <i>J</i>.</p><p><b>(b) (3 points)</b> Count multiplets.</p><p><b>(c) (3 points)</b> Verify dimensions.</p><p><b>(d) (3 points)</b> Give one stretched state.</p>"
+   "prompt": "<p>Subsystems have <i>j<sub>a</sub>=2,j<sub>b</sub>=1</i>.</p><p><b>(a) (3 points)</b> List allowed total <i>J</i>.</p><p><b>(b) (3 points)</b> Count multiplets.</p><p><b>(c) (3 points)</b> Verify dimensions.</p><p><b>(d) (3 points)</b> Give one stretched state.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
