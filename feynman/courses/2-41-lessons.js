@@ -330,22 +330,22 @@ Feynman.add('2-41', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Water with <i>ν=10<sup>−6</sup> m<sup>2</sup> s<sup>−1</sup></i> flows at <i>0.5 m s<sup>−1</sup></i> past a <i>2 cm</i> cylinder.</p><p><b>Plan.</b> Use <i>Re=VL/ν</i>.</p><p><b>Solution.</b> <i>Re=0.5(0.02)/10<sup>−6</sup>=10<sup>4</sup></i>.</p><p><b>Interpretation.</b> Inertia dominates the outer scale, but viscosity remains crucial at the wall.</p><p><b>Verification.</b> The number is dimensionless.</p><p><b>Extension.</b> Find the speed for <i>Re=1</i>.</p>",
+    "body": "<p><b>Problem.</b> Water with <span class=\"fl-inline\">\\nu=10^{-6}\\,\\mathrm{m^2/s}</span> flows at <span class=\"fl-inline\">0.5\\,\\mathrm{m/s}</span> past a cylinder of diameter <span class=\"fl-inline\">2\\,\\mathrm{cm}</span>. Find the Reynolds number and the speed giving <span class=\"fl-inline\">\\mathrm{Re}_D=1</span>.</p><p><b>Solution.</b> Use diameter <span class=\"fl-inline\">D=0.020\\,\\mathrm m</span> as the characteristic length. Then</p><span class=\"fl-display\">\\mathrm{Re}_D=\\frac{VD}{\\nu}=\\frac{0.5(0.020)}{10^{-6}}=10^4.</span><p>Inertia dominates on the outer scale. The thin region near the wall still has large velocity gradients.</p><p><b>Check.</b> At <span class=\"fl-inline\">\\mathrm{Re}_D=1</span> the speed would be <span class=\"fl-inline\">V=\\nu/D=5.0\\times10^{-5}\\,\\mathrm{m/s}</span>, a factor of ten thousand smaller.</p>",
     "heading": "Worked Example 6 - Reynolds estimate",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A one-tenth-scale incompressible model uses the same fluid as the full object. Match Reynolds number.</p><p><b>Plan.</b> Set <i>V<sub>m</sub>L<sub>m</sub>=V<sub>f</sub>L<sub>f</sub></i>.</p><p><b>Solution.</b> With <i>L<sub>m</sub>=L<sub>f</sub>/10</i>, the model speed must be <i>V<sub>m</sub>=10V<sub>f</sub></i>.</p><p><b>Interpretation.</b> Small models may require impractically high speed when fluid properties are fixed.</p><p><b>Verification.</b> Both Reynolds numbers match.</p><p><b>Extension.</b> Choose a different viscosity instead.</p>",
+    "body": "<p><b>Problem.</b> Match the Reynolds number of an incompressible flow using a geometrically similar one-tenth-scale model. What changes if the model speed is held to the full-scale speed?</p><p><b>Solution.</b> Equate the two inertia-to-viscosity ratios and solve for the speed ratio.</p><span class=\"fl-display\">\\frac{V_mL_m}{\\nu_m}=\\frac{V_fL_f}{\\nu_f},\\qquad \\frac{V_m}{V_f}=10\\frac{\\nu_m}{\\nu_f}.</span><p>In the same fluid, the model needs ten times the speed. This can make the assumed incompressible regime harder to maintain.</p><p><b>Extension.</b> To keep <span class=\"fl-inline\">V_m=V_f</span>, choose a fluid with <span class=\"fl-inline\">\\nu_m=\\nu_f/10</span>. It is the kinematic viscosity that appears in this comparison.</p>",
     "heading": "Worked Example 7 - Similarity scaling",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A small sphere of radius <i>a</i> settles slowly under effective downward force <i>F</i>.</p><p><b>Plan.</b> Balance force with Stokes drag.</p><p><b>Solution.</b> At terminal speed, <i>F=6πη aV<sub>t</sub></i>, so <i>V<sub>t</sub>=F/(6πη a)</i>.</p><p><b>Interpretation.</b> Creeping-flow drag is linear in speed.</p><p><b>Verification.</b> Higher viscosity lowers terminal speed.</p><p><b>Extension.</b> Insert buoyancy-corrected weight for <i>F</i>.</p>",
+    "body": "<p><b>Problem.</b> A small sphere of radius <span class=\"fl-inline\">a</span> settles under effective downward force <span class=\"fl-inline\">F</span>. Find its terminal speed in an unbounded Newtonian fluid at low Reynolds number.</p><p><b>Solution.</b> At terminal speed the acceleration vanishes and Stokes drag balances the effective force.</p><span class=\"fl-display\">6\\pi\\eta aV_t=F,\\qquad V_t=\\frac{F}{6\\pi\\eta a}.</span><p>If the sphere density is <span class=\"fl-inline\">\\rho_s&gt;\\rho</span>, subtract buoyancy from its weight. The resulting force is <span class=\"fl-inline\">4\\pi a^3(\\rho_s-\\rho)g/3</span>, so</p><span class=\"fl-display\">V_t=\\frac{2a^2(\\rho_s-\\rho)g}{9\\eta}.</span><p><b>Check.</b> The speed vanishes at neutral buoyancy and halves when viscosity doubles. Check <span class=\"fl-inline\">2aV_t/\\nu\\ll1</span> before using the creeping-flow estimate.</p>",
     "heading": "Worked Example 8 - Stokes settling",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A measured cylinder drag is <i>F<sub>D</sub></i>. Form <i>C<sub>D</sub></i>.</p><p><b>Plan.</b> Normalize with dynamic pressure and projected area.</p><p><b>Solution.</b> <i>C<sub>D</sub>=F<sub>D</sub>/(ρ V<sup>2</sup>Dl/2)</i>.</p><p><b>Interpretation.</b> The dimensionless value can be compared across matched regimes.</p><p><b>Verification.</b> Numerator and denominator are forces.</p><p><b>Extension.</b> Explain why <i>C<sub>D</sub></i> changes with Reynolds number.</p>",
+    "body": "<p><b>Problem.</b> A cylinder of diameter <span class=\"fl-inline\">D</span> and span <span class=\"fl-inline\">l</span> experiences cross-flow drag <span class=\"fl-inline\">F_D</span>. Form a dimensionless drag coefficient and explain when two results can be compared.</p><p><b>Solution.</b> Multiply dynamic pressure by the projected area <span class=\"fl-inline\">Dl</span> to obtain a force scale. Dividing the drag by it gives</p><span class=\"fl-display\">C_D=\\frac{F_D}{\\tfrac12\\rho V^2Dl}.</span><p>The denominator has units of pressure times area, so the ratio is dimensionless.</p><p><b>Check.</b> At fixed <span class=\"fl-inline\">C_D</span> and geometry, doubling speed quadruples drag. In the same fluid it also doubles <span class=\"fl-inline\">\\mathrm{Re}_D</span>. Changes in separation and wake pressure can change <span class=\"fl-inline\">C_D</span>, so this simple speed scaling requires comparable flow regimes.</p>",
     "heading": "Worked Example 9 - Cylinder drag coefficient",
     "kind": "example"
    },
@@ -391,13 +391,13 @@ Feynman.add('2-41', 'lessons', [
     "body": "<p><b>Question.</b> Does high Reynolds number permit viscosity to be erased everywhere?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Thin wall and wake regions develop large gradients that keep viscous effects finite.</p>"
+    "answer": "<p><b>Answer.</b> No. A large Reynolds number makes viscosity relatively small over the outer length <span class=\"fl-inline\">L</span>. Near a wall the relevant length can be a much thinner layer <span class=\"fl-inline\">\\delta</span>, making <span class=\"fl-inline\">\\nu V/\\delta^2</span> comparable to the inertial term.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can a turbulent boundary layer reduce cylinder pressure drag?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It can carry higher-momentum fluid toward the wall and delay separation, narrowing the wake.</p>"
+    "answer": "<p><b>Answer.</b> Turbulent mixing transports higher-momentum fluid toward the wall. The layer can then better resist an adverse pressure gradient and separate farther downstream. A narrower wake and higher rear pressure can lower pressure drag even if skin friction rises.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why is the zero-viscosity limit singular?</p>",
