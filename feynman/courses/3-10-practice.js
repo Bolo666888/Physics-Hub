@@ -660,25 +660,29 @@ Feynman.add('3-10', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Benzene resonance states",
-   "prompt": "<p>Two nonorthogonal Kekulé configurations have overlap <i>S</i> and equivalent diagonal energy.</p><p><b>(a) (3 points)</b> Normalize their symmetric and antisymmetric combinations.</p><p><b>(b) (3 points)</b> Explain the origin of resonance splitting.</p><p><b>(c) (3 points)</b> Relate the ground state to equal bond lengths.</p><p><b>(d) (3 points)</b> State why the two-state basis is quantitatively incomplete.</p>"
+   "prompt": "<p>Two nonorthogonal Kekulé configurations have overlap <i>S</i> and equivalent diagonal energy.</p><p><b>(a) (3 points)</b> Normalize their symmetric and antisymmetric combinations.</p><p><b>(b) (3 points)</b> Explain the origin of resonance splitting.</p><p><b>(c) (3 points)</b> Relate the ground state to equal bond lengths.</p><p><b>(d) (3 points)</b> State why the two-state basis is quantitatively incomplete.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Benzene optical-selection caveat",
-   "prompt": "<p>A naive two-Kekulé model predicts a partner roughly <i>3 eV</i> above the ground configuration, on a violet/near-ultraviolet scale, but gives zero electric-dipole matrix element.</p><p><b>(a) (3 points)</b> Distinguish transition energy from oscillator strength.</p><p><b>(b) (3 points)</b> Use symmetry to interpret the zero matrix element.</p><p><b>(c) (3 points)</b> Explain why observed absorption does not vindicate the two-state transition.</p><p><b>(d) (3 points)</b> Substitute one ring site and predict how unequal configuration energies affect amplitudes and selection rules.</p>"
+   "prompt": "<p>A naive two-Kekulé model predicts a partner roughly <i>3 eV</i> above the ground configuration, on a violet/near-ultraviolet scale, but gives zero electric-dipole matrix element.</p><p><b>(a) (3 points)</b> Distinguish transition energy from oscillator strength.</p><p><b>(b) (3 points)</b> Use symmetry to interpret the zero matrix element.</p><p><b>(c) (3 points)</b> Explain why observed absorption does not vindicate the two-state transition.</p><p><b>(d) (3 points)</b> Suppose a substitution at one ring site makes the two configuration energies unequal. Predict how the amplitudes change and what must be checked before declaring a formerly dark line allowed.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Conjugated-chain scaling",
-   "prompt": "<p>A dye model lengthens a delocalized pi-electron chain while keeping comparable local couplings.</p><p><b>(a) (3 points)</b> Identify the approximate model and its assumptions.</p><p><b>(b) (3 points)</b> Predict the qualitative gap trend.</p><p><b>(c) (3 points)</b> Convert the gap shift to wavelength.</p><p><b>(d) (3 points)</b> List three reasons a real dye may depart from the trend.</p>"
+   "prompt": "<p>A dye model lengthens a delocalized pi-electron chain while keeping comparable local couplings.</p><p><b>(a) (3 points)</b> Identify the approximate model and its assumptions.</p><p><b>(b) (3 points)</b> Predict the qualitative gap trend.</p><p><b>(c) (3 points)</b> Convert the gap shift to wavelength.</p><p><b>(d) (3 points)</b> List three reasons a real dye may depart from the trend.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Dye color and intensity",
-   "prompt": "<p>Two related resonance-dye structures, represented by magenta and malachite-green examples, move the effective charge center and redistribute configuration weights; a third chromophore has a visible gap but appears nearly colorless.</p><p><b>(a) (3 points)</b> State the two distinct requirements for a strong absorption band.</p><p><b>(b) (3 points)</b> Write the transition-dipole dependence of oscillator strength.</p><p><b>(c) (3 points)</b> Explain how a charge-center shift can change both gap and superposition weights.</p><p><b>(d) (3 points)</b> Explain perceived color under white illumination and why the nearly colorless molecule is possible.</p>"
+   "prompt": "<p>Two related resonance-dye structures, represented by magenta and malachite-green examples, move the effective charge center and redistribute configuration weights; a third chromophore has a visible gap but appears nearly colorless.</p><p><b>(a) (3 points)</b> State the two distinct requirements for a strong absorption band.</p><p><b>(b) (3 points)</b> Write the transition-dipole dependence of oscillator strength.</p><p><b>(c) (3 points)</b> Explain how a charge-center shift can change both gap and superposition weights.</p><p><b>(d) (3 points)</b> Explain perceived color under white illumination and why the nearly colorless molecule is possible.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
