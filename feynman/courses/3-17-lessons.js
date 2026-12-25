@@ -35,6 +35,17 @@ Feynman.add('3-17', 'lessons', [
    {
     "body": "<p>Use a measured multiplet degeneracy or forbidden transition to test the symmetry and then identify which perturbation lifts it.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-17T-05-18.webp\" alt=\"Symmetry Commutation · state Q then U · U then Q same result · a symmetry commutes with time evolution when applying the operations in either order agrees\"></button><figcaption>Two paths-transform then evolve or evolve then transform-meeting when the operators commute.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A two-site Hamiltonian has diagonal entries <span class=\"fl-inline\">E_0+\\delta</span> and <span class=\"fl-inline\">E_0-\\delta</span> and real off-diagonal entries <span class=\"fl-inline\">-J</span>. The swap <span class=\"fl-inline\">Q</span> exchanges <span class=\"fl-inline\">|1\\rangle</span> and <span class=\"fl-inline\">|2\\rangle</span>. Check the symmetry by acting in the two possible orders on <span class=\"fl-inline\">|1\\rangle</span>.</p><p>Applying the Hamiltonian before the swap leaves the original site energy attached to the swapped amplitude. Swapping first samples the other diagonal entry.</p><span class=\"fl-display\">\\begin{aligned}QH|1\\rangle&amp;=(E_0+\\delta)|2\\rangle-J|1\\rangle,\\\\HQ|1\\rangle&amp;=(E_0-\\delta)|2\\rangle-J|1\\rangle.\\end{aligned}</span><p>Their difference is <span class=\"fl-inline\">2\\delta|2\\rangle</span>. On <span class=\"fl-inline\">|2\\rangle</span> the difference is <span class=\"fl-inline\">-2\\delta|1\\rangle</span>. Thus the interchange is a symmetry precisely when the two site energies agree. Hopping between equivalent sites respects the symmetry.</p>",
+    "heading": "Worked example - Is interchanging two sites a symmetry?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At <span class=\"fl-inline\">\\delta=0</span>, is an initially localized state itself invariant under the swap? What does the symmetry predict about its motion?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The swap takes <span class=\"fl-inline\">|1\\rangle</span> to the distinct state <span class=\"fl-inline\">|2\\rangle</span>. Symmetry guarantees that evolution from site 2 is the swapped image of evolution from site 1. In particular the two transfer probabilities in opposite directions agree at each time.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-17', 'lessons', [
    {
     "body": "<p>Classify wavefunctions under inversion and predict which transition matrix elements vanish for a parity-even Hamiltonian.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-17T-06-19.webp\" alt=\"Parity Eigenstates · x · amplitude · even · odd · reflection eigenstates carry parity plus or minus one; degeneracy needs extra care\"></button><figcaption>Even and odd spatial wavefunctions under full inversion, with a degenerate-subspace caveat.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In a symmetric well two stationary spatial states <span class=\"fl-inline\">u(x)</span> and <span class=\"fl-inline\">v(x)</span> are both even under <span class=\"fl-inline\">x\\mapsto-x</span>. Can an electric dipole perturbation proportional to <span class=\"fl-inline\">x</span> connect them at first order?</p><p>The relevant matrix element is an integral over the complete symmetric domain. Under inversion the two wave functions are unchanged but <span class=\"fl-inline\">x</span> changes sign.</p><span class=\"fl-display\">D=\\int_{-\\infty}^{\\infty}u^*(x)xv(x)\\,dx=-D.</span><p>Thus <span class=\"fl-inline\">D=0</span>. Contributions at <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">-x</span> cancel in the transition amplitude before any probability is formed. This selection rule applies to two odd states as well because their two odd signs cancel each other.</p>",
+    "heading": "Worked example - A dipole transition that symmetry rules out",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If one of the two states is even and the other odd, does symmetry guarantee a nonzero transition? What if the perturbation is proportional to <span class=\"fl-inline\">x^2</span>?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Opposite parities make the dipole integrand even, so cancellation by parity is no longer required. The integral can still vanish for other reasons. For an <span class=\"fl-inline\">x^2</span> perturbation the same pair gives an odd integrand and the matrix element must vanish.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-17', 'lessons', [
    {
     "body": "<p>Use symmetry-breaking terms to predict forces, torques, splittings, and exchanged conserved quantities with an environment.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-17T-07-29.webp\" alt=\"Generator Phase Map · time shift · symmetry · energy · generator · space shift · symmetry · momentum · generator · rotation · symmetry · angular momentum · generator · continuous symmetries are generated by the observables that their dynamics conserve\"></button><figcaption>Rotation, space translation, and time translation mapped to angular momentum, momentum, and energy phases.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A particle moves in three dimensions under <span class=\"fl-inline\">H=\\mathbf p^2/(2m)+V(z)</span>, where <span class=\"fl-inline\">V</span> varies with height. Which components of momentum remain conserved, and does any component of angular momentum survive?</p><p>An arbitrary translation parallel to the <span class=\"fl-inline\">xy</span> plane leaves <span class=\"fl-inline\">V(z)</span> and the kinetic energy unchanged. Its generators <span class=\"fl-inline\">p_x</span> and <span class=\"fl-inline\">p_y</span> commute with <span class=\"fl-inline\">H</span>. By contrast the vertical momentum operator differentiates the potential when it acts on a product.</p><span class=\"fl-display\">[p_z,H]\\psi=-i\\hbar V'(z)\\psi.</span><p>This gives <span class=\"fl-inline\">d\\langle p_z\\rangle/dt=-\\langle V'(z)\\rangle</span>. Rotation about <span class=\"fl-inline\">z</span> also preserves <span class=\"fl-inline\">z</span> and the kinetic energy, so the orbital component <span class=\"fl-inline\">L_z</span> is conserved as well. These conclusions assume no extra boundaries that break the stated symmetries.</p>",
+    "heading": "Worked example - Finding conserved momentum components from a potential",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Add a quadratic term <span class=\"fl-inline\">k(x^2+y^2)/2</span> to the potential. Which of <span class=\"fl-inline\">p_x,p_y,L_z</span> is still conserved, and why?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Translations in either horizontal direction now change the distance from the axis and hence the potential. Rotations about <span class=\"fl-inline\">z</span> leave that distance fixed. Of the three listed quantities only <span class=\"fl-inline\">L_z</span> remains conserved in general.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-17', 'lessons', [
    {
     "body": "<p>Predict torque, polarization-analyzer statistics, and helicity correlations for prepared photon states.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-17T-09-15.webp\" alt=\"Photon Helicity · +h-bar -h-bar · linear polarization coherently superposes the two photon helicities; it is not zero spin\"></button><figcaption>Right and left circular fields, their rotation phases, and opposite torque transfer.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An ideal lossless half-wave plate receives a right-circular beam along <span class=\"fl-inline\">+z</span> and reverses its helicity without reversing its propagation. The incident power is 2.0 W and the optical frequency is <span class=\"fl-inline\">5.0\\times10^{14}</span> Hz. Estimate the torque on a stationary plate.</p><p>Each incoming photon carries <span class=\"fl-inline\">+\\hbar</span> along the beam in this convention and each outgoing photon carries <span class=\"fl-inline\">-\\hbar</span>. The plate gains <span class=\"fl-inline\">2\\hbar</span> per photon. The photon rate is the incident power divided by <span class=\"fl-inline\">\\hbar\\omega</span>.</p><span class=\"fl-display\">\\mathcal T_z=2\\hbar\\frac{P}{\\hbar\\omega}=\\frac{2P}{2\\pi f}\\simeq1.27\\times10^{-15}\\,\\mathrm{N\\,m}.</span><p>The factor of two arises because the transmitted light carries angular momentum of the opposite sign. A perfectly absorbing surface with no outgoing angular momentum would receive half as much for this beam.</p>",
+    "heading": "Worked example - The torque on a plate that reverses circular polarization",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What average torque would the same plate experience from a linearly polarized beam of the same power, assuming no orbital angular momentum?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Linear polarization has equal probabilities for the two helicities. The opposite helicity changes give equal and opposite mean transfers. Both the incident and outgoing average angular momentum along the beam are zero, so the net average torque vanishes.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-17', 'lessons', [
    {
     "body": "<p>Fit forward-backward counts to <i>α</i>, correct acceptance with control data, and test the parity-conserving null hypothesis.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-17T-10-23.webp\" alt=\"Lambda Decay Geometry · L · spin · proton · pion · cos angle · rate · an asymmetric decay distribution reveals parity violation after final spins are summed as probabilities\"></button><figcaption>Polarized Lambda⁰ decay axis, proton angle, and forward-backward asymmetry.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>For a fully polarized sample of <span class=\"fl-inline\">\\Lambda^0</span> particles let the proton yield per solid angle vary as <span class=\"fl-inline\">1+\\alpha\\cos\\theta</span>. A detector with uniform acceptance records 6500 protons in the forward hemisphere and 3500 backward. Infer <span class=\"fl-inline\">\\alpha</span>.</p><p>Use <span class=\"fl-inline\">u=\\cos\\theta</span>. The common azimuthal factor cancels, and the forward hemisphere covers <span class=\"fl-inline\">0&lt;u&lt;1</span>. Integrating over the two halves gives</p><span class=\"fl-display\">N_F\\propto1+\\alpha/2,\\qquad N_B\\propto1-\\alpha/2.</span><p>Their normalized difference is <span class=\"fl-inline\">\\alpha/2</span>, so the data give <span class=\"fl-inline\">\\alpha=2(6500-3500)/10000=0.60</span>. The factor of two appears because these are integrated hemispheres. The spin direction is axial under parity and the outgoing momentum is polar, so their correlation changes sign under inversion.</p>",
+    "heading": "Worked example - Estimating the decay asymmetry from hemisphere counts",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose the initial polarization magnitude were only 0.75 and the distribution were <span class=\"fl-inline\">1+0.75\\alpha\\cos\\theta</span>. What underlying asymmetry would the same counts imply?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The observed coefficient is the product of polarization and decay asymmetry. Dividing 0.60 by 0.75 gives <span class=\"fl-inline\">\\alpha=0.80</span>. For an unpolarized ensemble the directional term would average away even if the underlying decay violates parity.</p>"
    }
   ]
  },
@@ -203,7 +258,7 @@ Feynman.add('3-17', 'lessons', [
     "body": "<p>Which componentwise rotation rules are needed for spin-one-half, spin-one, and photon polarization calculations?</p>"
    },
    {
-    "body": "<p>Fix active <i>R<sub>y</sub></i>, spin-half basis order <i>(+,-)</i>, and spin-one row and column order <i>(+1,0,-1)</i>. Rotations about <i>z</i> attach phases <i>e<sup>imφ</sup></i>. Write <i>c=cos(θ/2)</i> and <i>s=sin(θ/2)</i>.</p><span class=\"fl-display\">d^1_{\\bullet,+1}=\\begin{pmatrix} c^2\\\\-\\sin \\theta /\\sqrt2\\\\s^2\\end{pmatrix},\\quad d^1_{\\bullet,0}=\\begin{pmatrix}\\sin \\theta /\\sqrt2\\\\\\cos \\theta \\\\-\\sin \\theta /\\sqrt2\\end{pmatrix},\\quad d^1_{\\bullet,-1}=\\begin{pmatrix} s^2\\\\\\sin \\theta /\\sqrt2\\\\c^2\\end{pmatrix}</span>",
+    "body": "<p>Use spin-half basis order <span class=\"fl-inline\">(+,-)</span> and spin-one order <span class=\"fl-inline\">(+1,0,-1)</span>. This table uses <span class=\"fl-inline\">R_y(\\theta)=\\exp(+iJ_y\\theta/\\hbar)</span> and <span class=\"fl-inline\">R_z(\\phi)|m\\rangle=e^{im\\phi}|m\\rangle</span>. It transforms components when the axes turn by the indicated angles. For an active right-handed turn of the state in fixed axes, reverse the angles. This is why the signs of the sine terms differ from the active rotation in Chapter 12. Write <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>.</p><span class=\"fl-display\">d^1_{\\bullet,+1}=\\begin{pmatrix} c^2\\\\-\\sin \\theta /\\sqrt2\\\\s^2\\end{pmatrix},\\quad d^1_{\\bullet,0}=\\begin{pmatrix}\\sin \\theta /\\sqrt2\\\\\\cos \\theta \\\\-\\sin \\theta /\\sqrt2\\end{pmatrix},\\quad d^1_{\\bullet,-1}=\\begin{pmatrix} s^2\\\\\\sin \\theta /\\sqrt2\\\\c^2\\end{pmatrix}</span>",
     "heading": "Building the model"
    },
    {
@@ -228,8 +283,19 @@ Feynman.add('3-17', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p>Use the rules to predict analyzer probabilities, decay angular factors, and polarization transformations without exposing matrix-source notation in the finished text.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-17T-11-22.webp\" alt=\"Rotation Matrix Summary · spin 1/2 · rotation matrix · spin 1 · rotation matrix · spin j · rotation matrix · the same rotation-group rules organize all spins, with dimension two j plus one\"></button><figcaption>Spin-one-half, spin-one, and photon basis states connected by componentwise rotation amplitudes.</figcaption></figure>",
+    "body": "<p>The same rotation can appear in different experiments. A beam selector reads the squared magnitude of one matrix element, while coherent recombination tests the relative phases of several elements. For a decay observed off the preparation axis, rotate into the observation direction before projecting onto the allowed final helicities.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-17T-11-22.webp\" alt=\"Rotation Matrix Summary · spin 1/2 · rotation matrix · spin 1 · rotation matrix · spin j · rotation matrix · the same rotation-group rules organize all spins, with dimension two j plus one\"></button><figcaption>Spin-one-half, spin-one, and photon basis states connected by componentwise rotation amplitudes.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Use the signed spin-one table for two successive changes of axes by <span class=\"fl-inline\">\\pi/2</span> about <span class=\"fl-inline\">y</span>. Start in the positive channel. What is the amplitude to reach the negative channel after both turns if all intermediate components remain coherent?</p><p>At a quarter turn the first column is <span class=\"fl-inline\">(1/2,-1/\\sqrt2,1/2)^{\\mathsf T}</span>. The final negative row of the second table is <span class=\"fl-inline\">(1/2,-1/\\sqrt2,1/2)</span>. Multiply the row and column, keeping the middle signs.</p><span class=\"fl-display\">\\mathcal A_{-\\leftarrow+}=\\tfrac14+\\tfrac12+\\tfrac14=1.</span><p>The probability is one, as expected for a total reversal of the quantization axis. The middle term represents an indistinguishable contribution to the same final amplitude.</p>",
+    "heading": "Worked example - Composing two spin-one quarter turns",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What would the final negative probability be if all three intermediate channels were recorded and the records ignored?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The three alternatives now have distinct records. Add the squared magnitudes of their products to get <span class=\"fl-inline\">1/16+1/4+1/16=3/8</span>. The difference from unity is the interference lost when the intermediate projections became distinguishable.</p>"
    }
   ]
  },
