@@ -52,52 +52,52 @@ Feynman.add('2-04', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Potential decreases in the field direction and is energy per charge, so no test-charge factor belongs in its definition.</p>"
+  "why": "<p>Moving a test charge from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B</span>, the field does work <span class=\"fl-inline\">q\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell</span>. The potential energy change is the negative of that work. Divide by <span class=\"fl-inline\">q</span> to get the potential change. The dot product accounts for whether a step is along, across or against the field.</p>"
  },
  "MCQ-12": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The stated claim substitutes '<i>+∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>' for the valid conclusion '<i>-∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>.' potential decreases in the field direction and is energy per charge, so no test-charge factor belongs in its definition.</p>"
+  "why": "<p>The segment parallel to the field contributes <span class=\"fl-inline\">(200)(0.030)=6.0\\,\\mathrm V</span> to the line integral. The transverse segment contributes zero because its tangent is perpendicular to the field. The potential change is the negative of that integral.</p>"
  },
  "MCQ-13": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The gradient removes an additive constant and observables depend on differences.</p>"
+  "why": "<p>Write the new potential as <span class=\"fl-inline\">\\phi'=\\phi+C</span>. The derivative of a constant is zero, so <span class=\"fl-inline\">\\mathbf E'=-\\nabla\\phi'=\\mathbf E</span>. The two copies of <span class=\"fl-inline\">C</span> also cancel in <span class=\"fl-inline\">\\phi'_B-\\phi'_A</span>. A fixed charge's assigned potential energy changes by the same amount <span class=\"fl-inline\">qC</span> at every point.</p>"
  },
  "MCQ-14": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The stated claim substitutes 'The electric field gains a uniform component.' for the valid conclusion 'No electric field, force, or potential difference changes..' the gradient removes an additive constant and observables depend on differences.</p>"
+  "why": "<p>Differentiating <span class=\"fl-inline\">bx</span> gives <span class=\"fl-inline\">b</span>, so <span class=\"fl-inline\">E_x=-b</span> both before and after the change. To add a uniform field along <span class=\"fl-inline\">x</span> one would have to change the slope of the potential. A vertical shift of its graph changes only the reference.</p>"
  },
  "MCQ-15": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Potential is defined as potential energy per unit charge with a consistent reference.</p>"
+  "why": "<p>The potential difference is the change in energy per unit charge. With the corresponding zero of energy, <span class=\"fl-inline\">U=q\\phi</span>. The units check is <span class=\"fl-inline\">\\mathrm{C}\\cdot\\mathrm{V}=\\mathrm J</span>. Dividing by charge again would give the wrong units, and multiplying field by charge gives force.</p>"
  },
  "MCQ-16": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The stated claim substitutes '<i>U=φ/q</i>' for the valid conclusion '<i>U=qφ</i>.' potential is defined as potential energy per unit charge with a consistent reference.</p>"
+  "why": "<p>Use <span class=\"fl-inline\">\\Delta U=q\\Delta\\phi</span>. Multiplication by a negative charge reverses the sign of the potential change.</p><span class=\"fl-display\">\\Delta U=(-2.0\\times10^{-6}\\,\\mathrm C)(3.0\\,\\mathrm V)</span><span class=\"fl-display\">=-6.0\\,\\mu\\mathrm J.</span><p>The field does positive work in this displacement. A negative particle can lose potential energy while moving to higher electric potential.</p>"
  },
  "MCQ-17": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The electric field is the negative spatial gradient of potential.</p>"
+  "why": "<p>The gradient points along the direction of steepest increase. The electrostatic field is <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>, so at this point it points toward decreasing <span class=\"fl-inline\">x</span>. A positive probe released there initially accelerates down the potential slope.</p>"
  },
  "MCQ-18": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The stated claim substitutes 'The electric field must point toward <i>+x</i>.' for the valid conclusion 'The electric field has a component toward <i>-x</i>..' the electric field is the negative spatial gradient of potential.</p>"
+  "why": "<p>As <span class=\"fl-inline\">x</span> increases, the potential rises. A centered difference gives the exact slope for this linear map.</p><span class=\"fl-display\">E_x=-\\frac{16-10}{0.030}\\,\\mathrm{V/m}=-200\\,\\mathrm{V/m}.</span><p>Leaving out the minus sign reverses the field. Leaving the separation in centimeters would change its numerical value by a factor of a hundred.</p>"
  },
  "MCQ-19": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Field depends on spatial derivatives, while the zero of potential is conventional.</p>"
+  "why": "<p>The value of a function at a point does not give its slope. Both <span class=\"fl-inline\">\\phi=0</span> everywhere and <span class=\"fl-inline\">\\phi=bx</span> vanish at the origin, yet their fields are <span class=\"fl-inline\">\\mathbf0</span> and <span class=\"fl-inline\">-b\\hat{\\mathbf x}</span>. To determine the charge density one needs the divergence of the field, not the local potential value.</p>"
  },
  "MCQ-20": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The stated claim substitutes 'The electric field is zero.' for the valid conclusion 'No conclusion about <b><i>E</i></b> follows from that value alone..' field depends on spatial derivatives, while the zero of potential is conventional.</p>"
+  "why": "<p>At the midpoint each charge lies a distance <span class=\"fl-inline\">a</span> away. The two scalar potentials are <span class=\"fl-inline\">kq/a</span> and <span class=\"fl-inline\">-kq/a</span>, so they cancel. Both fields point from the positive charge toward the negative one. Each contributes <span class=\"fl-inline\">kq/a^2</span> along <span class=\"fl-inline\">+x</span>.</p>"
  },
  "MCQ-21": {
   "answer": "D",

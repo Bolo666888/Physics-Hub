@@ -123,112 +123,122 @@ Feynman.add('2-04', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Which expression gives the electrostatic potential change from <i>A</i> to <i>B</i>?</p>",
+   "prompt": "<p>Which expression gives the electrostatic potential change <span class=\"fl-inline\">\\phi_B-\\phi_A</span>?</p>",
    "choices": [
-    "<i>+∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>",
-    "<i>-∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>",
-    "<i>q∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>",
-    "<i>∫<sub>A</sub><sup>B</sup>|</i> <b><i>E</i></b> <i>| dℓ</i> for every path"
-   ]
+    "<span class=\"fl-inline\">+\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell</span>",
+    "<span class=\"fl-inline\">-\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell</span>",
+    "<span class=\"fl-inline\">q\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell</span>",
+    "<span class=\"fl-inline\">\\int_A^B|\\mathbf E|\\,d\\ell</span> for every path"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>A student analyzing potential difference claims: '<i>+∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>' Which assessment is most precise?</p>",
+   "prompt": "<p>In a uniform field of <span class=\"fl-inline\">200\\,\\mathrm{V/m}</span> along <span class=\"fl-inline\">+x</span>, a route from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B</span> goes <span class=\"fl-inline\">3.0\\,\\mathrm{cm}</span> along <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">4.0\\,\\mathrm{cm}</span> along <span class=\"fl-inline\">+y</span>. What is <span class=\"fl-inline\">\\phi_B-\\phi_A</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because potential decreases in the field direction and is energy per charge, so no test-charge factor belongs in its definition"
-   ]
+    "<span class=\"fl-inline\">+6.0\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">-10\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">+14\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">-6.0\\,\\mathrm V</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What changes when a constant is added to <i>φ</i> everywhere?</p>",
+   "prompt": "<p>What happens if a spatially constant value is added to the electrostatic potential everywhere?</p>",
    "choices": [
     "The electric field gains a uniform component.",
     "Every charge experiences additional force.",
     "No electric field, force, or potential difference changes.",
     "Gauss' law acquires an extra enclosed charge."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>A student analyzing potential reference claims: 'The electric field gains a uniform component.' Which assessment is most precise?</p>",
+   "prompt": "<p>A potential map is given by <span class=\"fl-inline\">\\phi(x)=bx</span> with <span class=\"fl-inline\">b&gt;0</span>. A second map gives <span class=\"fl-inline\">\\phi'(x)=bx+C</span> for a constant <span class=\"fl-inline\">C</span>. What field does the second map predict?</p>",
    "choices": [
-    "The claim fails because the gradient removes an additive constant and observables depend on differences",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">E'_x=-b</span>",
+    "<span class=\"fl-inline\">E'_x=b</span>",
+    "<span class=\"fl-inline\">E'_x=0</span>",
+    "<span class=\"fl-inline\">E'_x=-2b</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>Which relation connects a charge's potential energy to electrostatic potential?</p>",
+   "prompt": "<p>Which relation connects the potential energy of a test charge <span class=\"fl-inline\">q</span> to an external electrostatic potential <span class=\"fl-inline\">\\phi</span> with matching zero references?</p>",
    "choices": [
-    "<i>U=φ/q</i>",
-    "<i>U=qφ</i>",
-    "<i>U=q|</i> <b><i>E</i></b> <i>|</i>",
-    "<i>U=-qφ</i> for every convention"
-   ]
+    "<span class=\"fl-inline\">U=\\phi/q</span>",
+    "<span class=\"fl-inline\">U=q\\phi</span>",
+    "<span class=\"fl-inline\">U=q|\\mathbf E|</span>",
+    "<span class=\"fl-inline\">U=-q\\phi</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A student analyzing energy and potential claims: '<i>U=φ/q</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A bead carrying <span class=\"fl-inline\">-2.0\\,\\mu\\mathrm C</span> moves to a point <span class=\"fl-inline\">3.0\\,\\mathrm V</span> higher in potential. How does its electrostatic potential energy change?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because potential is defined as potential energy per unit charge with a consistent reference"
-   ]
+    "It rises by <span class=\"fl-inline\">6.0\\,\\mu\\mathrm J</span>.",
+    "It falls by <span class=\"fl-inline\">1.5\\,\\mu\\mathrm J</span>.",
+    "It rises by <span class=\"fl-inline\">1.5\\,\\mu\\mathrm J</span>.",
+    "It falls by <span class=\"fl-inline\">6.0\\,\\mu\\mathrm J</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>A potential increases most rapidly toward <i>+x</i>. What can be inferred?</p>",
+   "prompt": "<p>At a point with nonzero gradient the potential increases most rapidly toward <span class=\"fl-inline\">+x</span>. What can be inferred?</p>",
    "choices": [
     "The electric field has a component toward <i>-x</i>.",
     "The electric field must point toward <i>+x</i>.",
     "The field is zero where potential is positive.",
     "Only the divergence, not direction, can be inferred."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>A student analyzing negative gradient claims: 'The electric field must point toward <i>+x</i>.' Which assessment is most precise?</p>",
+   "prompt": "<p>The potential varies linearly from <span class=\"fl-inline\">10\\,\\mathrm V</span> at <span class=\"fl-inline\">x=0</span> to <span class=\"fl-inline\">16\\,\\mathrm V</span> at <span class=\"fl-inline\">x=3.0\\,\\mathrm{cm}</span>. What is <span class=\"fl-inline\">E_x</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because the electric field is the negative spatial gradient of potential",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">+200\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">+2.0\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">-200\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">-2.0\\,\\mathrm{V/m}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>At a point where <i>φ=0</i>, which conclusion is always valid?</p>",
+   "prompt": "<p>At a point where <span class=\"fl-inline\">\\phi=0</span>, which conclusion is always valid?</p>",
    "choices": [
     "The electric field is zero.",
     "The charge density is zero.",
     "No conclusion about <b><i>E</i></b> follows from that value alone.",
     "The point is an equilibrium for every test charge."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>A student analyzing zero potential claims: 'The electric field is zero.' Which assessment is most precise?</p>",
+   "prompt": "<p>A charge <span class=\"fl-inline\">+q</span> is at <span class=\"fl-inline\">x=-a</span> and <span class=\"fl-inline\">-q</span> is at <span class=\"fl-inline\">x=a</span>, with <span class=\"fl-inline\">q,a&gt;0</span>. Take the potential to vanish at infinity. What are <span class=\"fl-inline\">\\phi</span> and <span class=\"fl-inline\">E_x</span> at the origin?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because field depends on spatial derivatives, while the zero of potential is conventional",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">0,\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ 2kq/a^2</span>",
+    "<span class=\"fl-inline\">2kq/a,\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ -2kq/a^2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
