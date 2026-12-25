@@ -292,7 +292,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-30": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Expanding sigma y gives conjugate imaginary couplings. With only By nonzero, the pair is purely imaginary and opposite in sign while retaining equal magnitude. Deeper check: Diagonalize for a field along y.</p>",
+  "why": "<p>A real nonzero coefficient <span class=\"fl-inline\">b</span> of <span class=\"fl-inline\">\\sigma_y</span> gives <span class=\"fl-inline\">H_{12}=-ib</span> and <span class=\"fl-inline\">H_{21}=ib</span> when the <span class=\"fl-inline\">x</span> coefficient vanishes. They are conjugates of equal magnitude. Adding a field along <span class=\"fl-inline\">z</span> can change the diagonal entries without changing this pair.</p>",
   "other": {
    "B": "<p>A nonzero y field produces nonzero imaginary off-diagonal couplings.</p>",
    "C": "<p>The pair is imaginary with opposite signs, not equal real numbers.</p>",
@@ -302,7 +302,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 12,
-  "why": "<p>By definition, column entries are the projections of the operator image. The entry <i>M<sub>ij</sub>=</i>⟨ <i>i|M|j</i>⟩ is precisely component i of the transformed basis ket <i>M|j</i>⟩. Deeper check: Transform one Pauli operator to the x basis.</p>",
+  "why": "<p>Apply the operator to <span class=\"fl-inline\">|j\\rangle</span> and insert the identity in a fixed orthonormal basis.</p><span class=\"fl-display\">M|j\\rangle=\\sum_i|i\\rangle\\langle i|M|j\\rangle=\\sum_i M_{ij}|i\\rangle.</span><p>Thus varying <span class=\"fl-inline\">i</span> with <span class=\"fl-inline\">j</span> fixed lists the components of this image. For example, column 1 of <span class=\"fl-inline\">\\sigma_x</span> is <span class=\"fl-inline\">(0,1)^T</span> because the operator sends the first ket to the second.</p>",
   "other": {
    "B": "<p>Column entries are amplitudes of an operator image, not probabilities of all possible measurements.</p>",
    "C": "<p>A general column contains components of one transformed basis ket, not a repeated eigenvalue.</p>",
@@ -312,7 +312,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-32": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The projection retains the full row of Hamiltonian couplings. Expanding the ket after projection leaves every j term in row k, including all off-diagonal transition couplings. Deeper check: Repeat in a non-energy basis.</p>",
+  "why": "<p>Expand <span class=\"fl-inline\">|\\psi\\rangle=\\sum_j C_j|j\\rangle</span> in the fixed basis. On the left <span class=\"fl-inline\">\\langle k|\\dot\\psi\\rangle=\\dot C_k</span>. The right side includes all elements of row <span class=\"fl-inline\">k</span>.</p><span class=\"fl-display\">i\\hbar\\dot C_k=\\sum_j\\langle k|H|j\\rangle C_j=\\sum_j H_{kj}C_j.</span><p>In the <span class=\"fl-inline\">z</span> basis with <span class=\"fl-inline\">H=h\\sigma_x</span>, this gives <span class=\"fl-inline\">i\\hbar\\dot C_1=h C_2</span> even though <span class=\"fl-inline\">H_{11}=0</span>.</p>",
   "other": {
    "A": "<p>Keeping only Hkk discards every off-diagonal coupling into component k.</p>",
    "B": "<p>This nonlinear probability expression has neither the component Schrödinger form nor the correct units.</p>",
@@ -322,17 +322,17 @@ Feynman.add('3-11', 'answers', {
  "MCQ-33": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Distinct Pauli components anticommute while preserving norm. Their anticommutation changes the operator sign but each ordered product remains unitary, so norms stay fixed. Deeper check: Connect the order to pulse sequencing.</p>",
+  "why": "<p>The Pauli products are <span class=\"fl-inline\">\\sigma_x\\sigma_y=i\\sigma_z</span> and <span class=\"fl-inline\">\\sigma_y\\sigma_x=-i\\sigma_z</span>. The two results differ by a minus sign. For one isolated output ket this overall sign preserves probabilities, while an interferometer can compare it to an unchanged reference arm.</p>",
   "other": {
-   "A": "<p>Anticommutation makes the reversed product the negative of the original product.</p>",
-   "C": "<p>Both orders are unitary, so reversal changes phase structure rather than norm.</p>",
-   "D": "<p>The reversed sequence remains a valid unitary operation and therefore produces a physical state.</p>"
+   "A": "<p>The two matrices anticommute. Their commutator is nonzero.</p>",
+   "C": "<p>The product of two unitary matrices preserves norm. The factor of two would violate that property.</p>",
+   "D": "<p>Each matrix is invertible and their product has inverse <span class=\"fl-inline\">\\sigma_x\\sigma_y</span>.</p>"
   }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Relative phase between the two energy components changes transverse expectations. A perpendicular ray contains equal axis-eigenstate weights; their growing phase difference produces circular Bloch motion at the energy-gap frequency. Deeper check: Calculate a transverse analyzer probability.</p>",
+  "why": "<p>Choose the energy axis as <span class=\"fl-inline\">z</span>. A perpendicular pure state has equal energy weights. The relative phase evolves at <span class=\"fl-inline\">\\Delta E/\\hbar</span>, so the transverse Bloch coordinates vary as a cosine and sine of this phase while the longitudinal component stays zero. Their radius is constant.</p>",
   "other": {
    "A": "<p>Unitary Bloch motion preserves the vector length; it is angular, not radial.</p>",
    "B": "<p>A perpendicular state contains both energy eigencomponents, whose changing relative phase moves the Bloch direction.</p>",

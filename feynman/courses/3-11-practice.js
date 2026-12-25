@@ -322,57 +322,62 @@ Feynman.add('3-11', 'practice', {
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>For this spin Hamiltonian, if <i>B<sub>x</sub>=0</i> and <i>B<sub>y</sub>≠0</i>, how are <i>H<sub>12</sub></i> and <i>H<sub>21</sub></i> related?</p>",
+   "prompt": "<p>In the <span class=\"fl-inline\">z</span> basis, take <span class=\"fl-inline\">H=h_0 I+\\alpha\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span> with real <span class=\"fl-inline\">\\alpha\\ne0</span>. If <span class=\"fl-inline\">B_x=0</span> and <span class=\"fl-inline\">B_y\\ne0</span>, how are <span class=\"fl-inline\">H_{12}</span> and <span class=\"fl-inline\">H_{21}</span> related?</p>",
    "choices": [
     "They are complex conjugates with opposite imaginary signs.",
     "They are both zero.",
     "They are equal real numbers.",
     "They differ in magnitude."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>For matrix elements <i>M<sub>ij</sub>=</i>⟨ <i>i|M̂|j</i>⟩, what does column <i>j</i> represent?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">M_{ij}=\\langle i|M|j\\rangle</span> in an orthonormal basis, what does column <span class=\"fl-inline\">j</span> represent?</p>",
    "choices": [
     "The components of the operator acting on the jth basis ket.",
     "The probabilities of every measurement.",
     "The jth eigenvalue repeated.",
     "The complex conjugate of the state."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Projecting <i>i</i>ℏ<i>|(d(ψ)/dt)</i>⟩<i>=H|ψ</i>⟩ with ⟨ <i>k|</i> gives what?</p>",
+   "prompt": "<p>In a fixed orthonormal basis, project <span class=\"fl-inline\">i\\hbar|\\dot\\psi\\rangle=H|\\psi\\rangle</span> with <span class=\"fl-inline\">\\langle k|</span>. Which equation holds for a general Hamiltonian?</p>",
    "choices": [
-    "<i>i</i>ℏ <i>C<sub>k</sub>=H<sub>kk</sub></i> only",
-    "<i>(d(C)/dt)<sub>k</sub>=|C<sub>k</sub>|<sup>2</sup></i>",
-    "<i>H|k</i>⟩<i>=0</i>",
-    "<i>i</i>ℏ<i>(d(C)/dt)<sub>k</sub>=Σ<sub>j</sub>H<sub>kj</sub>C<sub>j</sub></i>"
-   ]
+    "<span class=\"fl-inline\">i\\hbar\\dot C_k=H_{kk}C_k</span>",
+    "<span class=\"fl-inline\">\\dot C_k=|C_k|^2</span>",
+    "<span class=\"fl-inline\">H|k\\rangle=0</span>",
+    "<span class=\"fl-inline\">i\\hbar\\dot C_k=\\sum_jH_{kj}C_j</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>How does <i>σ<sub>y</sub>σ<sub>x</sub></i> compare with <i>σ<sub>x</sub>σ<sub>y</sub></i>?</p>",
+   "prompt": "<p>Which operator identity compares <span class=\"fl-inline\">\\sigma_y\\sigma_x</span> with the reversed product?</p>",
    "choices": [
-    "Nothing ever changes.",
-    "The result changes sign for distinct Pauli components.",
-    "Only the norm changes.",
-    "The state becomes unphysical."
-   ]
+    "<span class=\"fl-inline\">\\sigma_y\\sigma_x=\\sigma_x\\sigma_y</span>",
+    "<span class=\"fl-inline\">\\sigma_y\\sigma_x=-\\sigma_x\\sigma_y</span>",
+    "<span class=\"fl-inline\">\\sigma_y\\sigma_x=2\\sigma_x\\sigma_y</span>",
+    "<span class=\"fl-inline\">\\sigma_y\\sigma_x=0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A Bloch vector begins perpendicular to the axis. What is its motion?</p>",
+   "prompt": "<p>A pure state has its Bloch vector initially perpendicular to the axis of a constant two-state Hamiltonian with level gap <span class=\"fl-inline\">\\Delta E&gt;0</span>. What is its subsequent motion?</p>",
    "choices": [
     "It moves radially outward.",
     "It remains fixed for every Hamiltonian.",
-    "It rotates around that axis at the eigenvalue-gap frequency.",
+    "It rotates around that axis at angular speed <span class=\"fl-inline\">\\Delta E/\\hbar</span>.",
     "It jumps randomly between poles."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
