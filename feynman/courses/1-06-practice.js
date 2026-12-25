@@ -225,7 +225,8 @@ Feynman.add('1-06', 'practice', {
     "Mean <i>2.1</i>, variance <i>7</i>",
     "Mean <i>7</i>, variance <i>√(2.1)</i>",
     "Mean <i>3</i>, variance <i>7</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
@@ -236,7 +237,8 @@ Feynman.add('1-06', 'practice', {
     "<i>100</i>",
     "<i>10</i>",
     "<i>200</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
@@ -247,7 +249,8 @@ Feynman.add('1-06', 'practice', {
     "Both the count fluctuation and proportion fluctuation grow as <i>√(N)</i>.",
     "Both fluctuations disappear exactly after a finite threshold.",
     "Count fluctuation stays constant, while proportion fluctuation grows as <i>N</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-22",
@@ -258,7 +261,8 @@ Feynman.add('1-06', 'practice', {
     "A histogram's observed bin heights fluctuate; this alone does not overturn the fair-coin model.",
     "The theoretical fair-coin mode has permanently shifted to <i>16</i>.",
     "The next collection must overproduce <i>14</i> to compensate."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-23",
@@ -269,7 +273,8 @@ Feynman.add('1-06', 'practice', {
     "<i>1-C(5,4)(0.8)<sup>4</sup>(0.2)</i>",
     "<i>(0.8)<sup>4</sup>+(0.8)<sup>5</sup></i>",
     "<i>C(5,4)(0.8)<sup>4</sup>(0.2)+(0.8)<sup>5</sup></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-24",
@@ -280,7 +285,8 @@ Feynman.add('1-06', 'practice', {
     "When <i>n</i> is large enough that both <i>np</i> and <i>n(1-p)</i> are not small.",
     "Only when the number of trials is odd.",
     "Whenever the observed count happens to equal <i>np</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-25",
@@ -291,7 +297,8 @@ Feynman.add('1-06', 'practice', {
     "It removes all tail error even for tiny samples.",
     "It changes the binomial variance so the models become identical.",
     "It forces every discrete distribution to be symmetric."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-26",

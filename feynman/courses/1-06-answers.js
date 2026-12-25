@@ -182,7 +182,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 6,
-  "why": "<p><i>np=7</i> and <i>np(1-p)=10(0.7)(0.3)=2.1</i>.</p>",
+  "why": "<p>Write the count as a sum of ten independent indicators, each equal to one with probability <span class=\"fl-inline\">0.7</span> and zero otherwise. Add their means and variances separately.</p><span class=\"fl-display\">E[K]=10(0.7)=7</span><span class=\"fl-display\">\\operatorname{Var}(K)=10(0.7)(0.3)=2.1.</span><p>Only the standard deviation would require taking a square root.</p>",
   "other": {
    "B": "<p>It swaps the mean and variance.</p>",
    "C": "<p><i>√(2.1)</i> is the standard deviation, not variance.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 6,
-  "why": "<p><i>σ=√(400(1/2)(1/2))=√(100)=10</i>.</p>",
+  "why": "<p>Each fair head indicator contributes a variance of <span class=\"fl-inline\">(1/2)(1/2)=1/4</span>. Independent variances add across the 400 tosses.</p><span class=\"fl-display\">\\operatorname{Var}(K)=400/4=100</span><span class=\"fl-display\">\\sigma_K=\\sqrt{100}=10.</span><p>The expected number of heads is 200, and a typical deviation is about ten heads.</p>",
   "other": {
    "A": "<p><i>20=√(400)</i> omits the factor <i>√(pq)=1/2</i>.</p>",
    "B": "<p><i>100</i> is the variance, not the standard deviation.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 6,
-  "why": "<p><i>σ<sub>K</sub>∝√(N)</i> and <i>σ<sub>K/N</sub>=σ<sub>K</sub>/N∝1/√(N)</i>.</p>",
+  "why": "<p>For a fair coin, the head count has variance <span class=\"fl-inline\">N/4</span>. Dividing the random count by <span class=\"fl-inline\">N</span> also divides its standard deviation by <span class=\"fl-inline\">N</span>.</p><span class=\"fl-display\">\\sigma_K=\\frac{\\sqrt N}{2}</span><span class=\"fl-display\">\\sigma_{K/N}=\\frac{\\sigma_K}{N}=\\frac1{2\\sqrt N}.</span><p>Quadrupling the sample doubles the typical count error and halves the typical fraction error.</p>",
   "other": {
    "B": "<p>Dividing the count spread by <i>N</i> reverses its scaling.</p>",
    "C": "<p>Large fluctuations retain finite probability for every finite <i>N</i>.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-22": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The histogram is one random sample from the predicted distribution of histograms.</p>",
+  "why": "<p>Compare the two theoretical bin probabilities before judging the histogram. For thirty independent fair tosses,</p><span class=\"fl-display\">\\frac{P(K=16)}{P(K=15)}</span><span class=\"fl-display\">=\\frac{\\binom{30}{16}}{\\binom{30}{15}}=\\frac{15}{16}.</span><p>The probabilities are close enough that a finite set of games can easily reverse their order. The number of games and size of the excess matter.</p>",
   "other": {
    "A": "<p>Counts vary from game to game even under fairness.</p>",
    "C": "<p>A finite empirical mode can fluctuate away from the theoretical mode.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-23": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The disjoint cases <i>K=4</i> and <i>K=5</i> are added.</p>",
+  "why": "<p>Four successes allow five positions for the lone failure. Five successes have just one arrangement. These alternatives are mutually exclusive, so add their probabilities.</p><span class=\"fl-display\">P(K\\ge4)=5(0.8)^4(0.2)+(0.8)^5</span><span class=\"fl-display\">=0.40960+0.32768=0.73728.</span>",
   "other": {
    "A": "<p>It includes exactly four only.</p>",
    "B": "<p>This complement is \"not exactly four,\" not \"at least four.\"</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-24": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Adequate expected counts on both sides keep the binomial away from extreme skew and boundary effects.</p>",
+  "why": "<p>The expected numbers of successes and failures are <span class=\"fl-inline\">np</span> and <span class=\"fl-inline\">n(1-p)</span>. When both are large, the main mass of the distribution lies well inside the allowed count range. Even a thousand trials can give a poor Gaussian approximation if <span class=\"fl-inline\">p=0.001</span>, since the expected success count is only one.</p>",
   "other": {
    "A": "<p>At <i>p=0</i> or <i>1</i>, the distribution is degenerate, not bell-shaped.</p>",
    "C": "<p>Parity of <i>n</i> is irrelevant.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-25": {
   "answer": "A",
   "page": 7,
-  "why": "<p>A mass at integer <i>k</i> is represented by continuous area roughly from <i>k-0.5</i> to <i>k+0.5</i>.</p>",
+  "why": "<p>A continuous approximation assigns each integer a bar of width one centered on that count. To include the entire first and last bars for counts 45 through 55, integrate over</p><span class=\"fl-display\">44.5\\le x\\le55.5.</span><p>This interval has width eleven, matching the eleven included counts.</p>",
   "other": {
    "B": "<p>It improves but does not make the approximation exact.</p>",
    "C": "<p>The correction changes integration bounds, not variance.</p>",
