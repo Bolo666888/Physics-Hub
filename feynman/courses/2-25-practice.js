@@ -610,25 +610,29 @@ Feynman.add('2-25', 'practice', {
    "id": "FRQ-09",
    "page": 18,
    "title": "D'Alembertian convention audit",
-   "prompt": "<p><b>(a) (3 points)</b> Define the wave operator for <i>+---</i>.</p><p><b>(b) (3 points)</b> Apply it to a plane wave.</p><p><b>(c) (3 points)</b> Recover the lightlike dispersion relation.</p><p><b>(d) (3 points)</b> Translate the equation to the opposite-sign convention.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define the wave operator for <i>+---</i>.</p><p><b>(b) (3 points)</b> Apply it to a plane wave.</p><p><b>(c) (3 points)</b> Recover the lightlike dispersion relation.</p><p><b>(d) (3 points)</b> Translate the equation to the opposite-sign convention.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Lorenz gauge and residual freedom",
-   "prompt": "<p><b>(a) (3 points)</b> Write the gauge transformation of scalar and vector potentials.</p><p><b>(b) (3 points)</b> Show fields are unchanged.</p><p><b>(c) (3 points)</b> Derive the Lorenz condition in SI.</p><p><b>(d) (3 points)</b> Find the residual-gauge condition.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write the gauge transformation of scalar and vector potentials.</p><p><b>(b) (3 points)</b> Show fields are unchanged.</p><p><b>(c) (3 points)</b> Derive the Lorenz condition in SI.</p><p><b>(d) (3 points)</b> Find the residual-gauge condition.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Potential wave equations and source compatibility",
-   "prompt": "<p><b>(a) (3 points)</b> State the covariant Lorenz-gauge equation.</p><p><b>(b) (3 points)</b> Expand its scalar and vector components.</p><p><b>(c) (3 points)</b> Take its four-divergence.</p><p><b>(d) (3 points)</b> Explain the roles of Green function and boundary data.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> State the covariant Lorenz-gauge equation.</p><p><b>(b) (3 points)</b> Expand its scalar and vector components.</p><p><b>(c) (3 points)</b> Take its four-divergence.</p><p><b>(d) (3 points)</b> Explain the roles of Green function and boundary data.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 18,
    "title": "Boosting a Coulomb four-potential",
-   "prompt": "<p><b>(a) (3 points)</b> Write the rest-frame point-charge potentials.</p><p><b>(b) (3 points)</b> Apply an inverse boost to obtain lab <i>φ</i> and <i>A<sub>x</sub></i>.</p><p><b>(c) (3 points)</b> Express <i>r'</i> in lab coordinates.</p><p><b>(d) (3 points)</b> Check the low-speed and dimensional limits.</p>"
+   "prompt": "<p>A point charge <span class=\"fl-inline\">q</span> moves uniformly along the laboratory <span class=\"fl-inline\">x</span> axis at speed <span class=\"fl-inline\">v</span>. Its rest frame <span class=\"fl-inline\">S'</span> shares the lab origin at <span class=\"fl-inline\">t=t'=0</span>.</p><p><b>(a) (3 points)</b> Write the rest-frame point-charge potentials.</p><p><b>(b) (3 points)</b> Apply the inverse boost to find <span class=\"fl-inline\">\\phi</span> and <span class=\"fl-inline\">A_x</span> in the lab.</p><p><b>(c) (3 points)</b> Express <span class=\"fl-inline\">r'</span> at the observation event in lab coordinates.</p><p><b>(d) (3 points)</b> Check the low-speed and dimensional limits.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
