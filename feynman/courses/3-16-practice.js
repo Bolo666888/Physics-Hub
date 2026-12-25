@@ -243,13 +243,14 @@ Feynman.add('3-16', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>For constant <i>E&gt;V</i>, what kind of stationary spatial solution occurs?</p>",
+   "prompt": "<p>What spatial behavior solves the stationary equation in a region of constant potential <span class=\"fl-inline\">V</span> with <span class=\"fl-inline\">E&gt;V</span>?</p>",
    "choices": [
-    "Oscillatory waves with <i>k=√(2m(E-V))/</i>ℏ.",
-    "Only decaying exponentials.",
-    "A delta function at each turning point.",
-    "No solution because classical motion is allowed."
-   ]
+    "Oscillations with <span class=\"fl-inline\">k=\\sqrt{2m(E-V)}/\\hbar</span>.",
+    "Exponentials with real inverse length <span class=\"fl-inline\">\\sqrt{2m(E-V)}/\\hbar</span>.",
+    "An affine function <span class=\"fl-inline\">C+Dx</span>.",
+    "Oscillations with <span class=\"fl-inline\">k=\\sqrt{2m(E+V)}/\\hbar</span> for arbitrary <span class=\"fl-inline\">V</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
@@ -260,40 +261,44 @@ Feynman.add('3-16', 'practice', {
     "The energy zero can be chosen only at integers.",
     "A finite detector rounds every continuum into exact bound levels.",
     "Only isolated energies satisfy the differential equation, matching, decay, and normalization conditions simultaneously."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Which matching rule applies at a finite nonsingular potential step?</p>",
+   "prompt": "<p>At a finite, nonsingular potential step in the one-dimensional Schrödinger equation with constant mass, which quantities must be continuous?</p>",
    "choices": [
-    "The wavefunction must vanish at every step.",
-    "Both quantities may jump arbitrarily.",
-    "Only probability density, not amplitude, is matched.",
-    "Both the wavefunction and its first derivative are continuous."
-   ]
+    "The amplitude must vanish on both sides.",
+    "Only the derivative is continuous.",
+    "Only the probability density is continuous.",
+    "The amplitude and its first derivative are continuous."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>What distinguishes a bound state from a scattering state on an infinite line?</p>",
+   "prompt": "<p>For a finite potential well with equal constant asymptotes, how do bound and open-channel scattering energy eigenstates on the infinite line differ?</p>",
    "choices": [
-    "A bound state is square integrable and decays asymptotically; a scattering state is delta normalized with oscillatory asymptotes.",
-    "A bound state always has positive energy and a scattering state negative energy.",
-    "Only scattering states obey the Schrödinger equation.",
-    "A bound state has exactly zero amplitude in every forbidden region."
-   ]
+    "Bound eigenstates are square integrable. Scattering eigenstates have oscillatory tails and continuum normalization.",
+    "Bound energies must be positive and scattering energies negative.",
+    "Only scattering states solve the stationary equation.",
+    "A bound state vanishes throughout every finite forbidden region."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>What important physics is absent from the displayed scalar Schrödinger equation?</p>",
+   "prompt": "<p>Which feature requires extending the scalar, nonrelativistic Schrödinger equation with only a local scalar potential?</p>",
    "choices": [
-    "Spin, magnetic vector-potential coupling, relativity, and particle creation require additional structure.",
-    "No physical extension is ever needed.",
-    "Position dependence itself is absent.",
-    "Normalization cannot be represented."
-   ]
+    "Spin-dependent splitting in a magnetic field.",
+    "Interference of two position amplitudes.",
+    "Bound states of a scalar potential well.",
+    "Quantum tunneling through a finite barrier."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
@@ -304,7 +309,8 @@ Feynman.add('3-16', 'practice', {
     "It must increase by a factor of four.",
     "It remains unchanged.",
     "It must decrease by a factor of four."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
@@ -321,35 +327,38 @@ Feynman.add('3-16', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>A detector bin doubles its width where the density is nearly constant. How do expected counts change?</p>",
+   "prompt": "<p>A detector bin doubles its width where the position density is nearly constant. With the same exposure and efficiency, what happens to its expected count?</p>",
    "choices": [
-    "They approximately double.",
-    "They are unchanged because density is local.",
-    "They quadruple because amplitude is squared again.",
-    "They become invalid whenever the density has units."
-   ]
+    "It approximately doubles.",
+    "It stays fixed.",
+    "It approximately quadruples.",
+    "It falls to half."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>A normalized packet is multiplied by a constant <i>c</i>. What condition keeps it normalized?</p>",
+   "prompt": "<p>A normalized packet is multiplied by a complex constant <span class=\"fl-inline\">c</span>. What is the necessary and sufficient condition for it to remain normalized?</p>",
    "choices": [
-    "<i>c=0</i>.",
-    "<i>|c|=1</i>.",
-    "<i>|c|=2</i>.",
-    "Every complex <i>c</i> preserves the norm."
-   ]
+    "<span class=\"fl-inline\">c=0</span>",
+    "<span class=\"fl-inline\">|c|=1</span>",
+    "<span class=\"fl-inline\">|c|=2</span>",
+    "<span class=\"fl-inline\">\\operatorname{Re}c=1</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>What are the units of a two-particle wavefunction <i>ψ(x<sub>1</sub>,x<sub>2</sub>)</i> in one dimension per particle?</p>",
+   "prompt": "<p>What are the units of a normalized joint wavefunction <span class=\"fl-inline\">\\psi(x_1,x_2)</span> for two particles each moving on a line?</p>",
    "choices": [
-    "<i>L<sup>−1</sup></i>.",
-    "<i>L<sup>−1/2</sup></i>.",
-    "<i>L<sup>−2</sup></i>.",
-    "Dimensionless because there are two particles."
-   ]
+    "<span class=\"fl-inline\">L^{-1}</span>",
+    "<span class=\"fl-inline\">L^{-1/2}</span>",
+    "<span class=\"fl-inline\">L^{-2}</span>",
+    "<span class=\"fl-inline\">1</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",

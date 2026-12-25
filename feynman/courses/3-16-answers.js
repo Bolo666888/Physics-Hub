@@ -202,61 +202,61 @@ Feynman.add('3-16', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The stationary equation has <i>a''=-k<sup>2</sup>a</i>, giving sine, cosine, or traveling waves. Deeper check: Relate local wavelength to semiclassical motion.</p>",
+  "why": "<p>At <span class=\"fl-inline\">E&gt;V</span>, define <span class=\"fl-inline\">k=\\sqrt{2m(E-V)}/\\hbar</span>. Then <span class=\"fl-inline\">a''=-k^2a</span>, giving</p><span class=\"fl-display\">a(x)=Ce^{ikx}+De^{-ikx}.</span><p>The wavelength is <span class=\"fl-inline\">2\\pi/k=h/\\sqrt{2m(E-V)}</span>. For a slowly varying potential this gives a shorter local wavelength where the kinetic energy is greater, away from turning points.</p>",
   "other": {
-   "B": "<p>The mechanism proposed in \"Only decaying exponentials\" does not follow from allowed-region oscillation: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Oscillatory waves with <i>k=√(2m(E-V))/</i>ℏ.\"</p>",
-   "C": "<p>The statement \"A delta function at each turning point\" mishandles measure or normalization. With allowed-region oscillation, the normalized and dimensionally consistent result is \"Oscillatory waves with <i>k=√(2m(E-V))/</i>ℏ.\"</p>",
-   "D": "<p>The mechanism proposed in \"No solution because classical motion is allowed\" does not follow from allowed-region oscillation: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Oscillatory waves with <i>k=√(2m(E-V))/</i>ℏ.\"</p>"
+   "B": "<p>Real exponentials have positive curvature relative to the function. Here the differential equation gives a negative coefficient.</p>",
+   "C": "<p>A straight line has zero second derivative, appropriate when <span class=\"fl-inline\">E=V</span>.</p>",
+   "D": "<p>The kinetic energy is <span class=\"fl-inline\">E-V</span> and is unchanged if both energies are shifted by the same constant.</p>"
   }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 11,
-  "why": "<p>A second-order equation has limited constants; imposing acceptable behavior at both ends overconstrains generic trial energies. Deeper check: Use node counting to order bound levels.</p>",
+  "why": "<p>A solution decaying at one exterior end usually grows at the other. Only particular trial energies remove the unwanted tail after matching. For example, zero amplitudes at both walls of a box of width <span class=\"fl-inline\">L</span> demand <span class=\"fl-inline\">kL=n\\pi</span>, giving <span class=\"fl-inline\">E_n=n^2\\pi^2\\hbar^2/(2mL^2)</span>. The <span class=\"fl-inline\">n</span>th mode has <span class=\"fl-inline\">n-1</span> interior nodes.</p>",
   "other": {
-   "A": "<p>The absolute claim \"Quantum theory declares every energy discrete before a potential is specified\" extends beyond the stated model. Global boundary selection of eigenvalues supports only the restricted conclusion \"Only isolated energies satisfy the differential equation, matching, decay, and normalization conditions simultaneously.\"</p>",
-   "B": "<p>The mechanism proposed in \"The energy zero can be chosen only at integers\" does not follow from global boundary selection of eigenvalues: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Only isolated energies satisfy the differential equation, matching, decay, and normalization conditions simultaneously.\"</p>",
-   "C": "<p>The option \"A finite detector rounds every continuum into exact bound levels\" applies the wrong boundary or asymptotic condition. Under global boundary selection of eigenvalues, the sign of (E-V) and the stated matching conditions instead require \"Only isolated energies satisfy the differential equation, matching, decay, and normalization conditions simultaneously.\"</p>"
+   "A": "<p>A free particle on an infinite line has a continuum of allowed energies. The potential and boundary conditions matter.</p>",
+   "B": "<p>The energy reference is arbitrary. Moving it cannot convert a band of allowed energies into isolated values.</p>",
+   "C": "<p>Instrument resolution changes how a spectrum is recorded. The allowed eigenvalues are determined by the Hamiltonian and its domain.</p>"
   }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Integrating the Schrödinger equation across an infinitesimal interval leaves no finite source for a derivative jump. Deeper check: Derive the jump coefficient for strength <i>g</i>.</p>",
+  "why": "<p>For a finite step and constant mass, integrate the stationary equation across the interface. A bounded potential contributes a vanishing integral as the width shrinks, so <span class=\"fl-inline\">a'</span> is continuous. A jump in <span class=\"fl-inline\">a</span> would produce an unsupported singular derivative. In contrast, adding <span class=\"fl-inline\">g\\delta(x)</span> gives</p><span class=\"fl-display\">a'(0^+)-a'(0^-)=\\frac{2mg}{\\hbar^2}a(0).</span>",
   "other": {
-   "A": "<p>The absolute claim \"The wavefunction must vanish at every step\" extends beyond the stated model. Boundary matching from the differential equation supports only the restricted conclusion \"Both the wavefunction and its first derivative are continuous.\"</p>",
-   "B": "<p>The mechanism proposed in \"Both quantities may jump arbitrarily\" does not follow from boundary matching from the differential equation: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Both the wavefunction and its first derivative are continuous.\"</p>",
-   "C": "<p>The statement \"Only probability density, not amplitude, is matched\" mishandles measure or normalization. With boundary matching from the differential equation, the normalized and dimensionally consistent result is \"Both the wavefunction and its first derivative are continuous.\"</p>"
+   "A": "<p>A finite barrier generally has a nonzero evanescent amplitude at its boundary.</p>",
+   "B": "<p>A discontinuity in the amplitude would introduce a derivative of a delta in the kinetic term, with nothing to balance it.</p>",
+   "C": "<p>Equal densities allow different complex phases. The equation imposes stronger conditions on the amplitude itself.</p>"
   }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The distinction concerns asymptotic boundary conditions and normalization relative to the potential reference. Deeper check: Relate resonance width to lifetime.</p>",
+  "why": "<p>For a finite well with open exterior regions a bound eigenstate is normalized by integrating <span class=\"fl-inline\">|a|^2</span> over the full line. Scattering eigenstates retain traveling or standing waves in open channels and use continuum normalization. A decaying resonance is a different case. For an isolated exponential resonance, energy width <span class=\"fl-inline\">\\Gamma</span> corresponds to a lifetime <span class=\"fl-inline\">\\tau\\simeq\\hbar/\\Gamma</span>.</p>",
   "other": {
-   "B": "<p>The option \"A bound state always has positive energy and a scattering state negative energy\" applies the wrong boundary or asymptotic condition. Under asymptotic normalization classes, the sign of (E-V) and the stated matching conditions instead require \"A bound state is square integrable and decays asymptotically; a scattering state is delta normalized with oscillatory asymptotes.\"</p>",
-   "C": "<p>The option \"Only scattering states obey the Schrödinger equation\" applies the wrong boundary or asymptotic condition. Under asymptotic normalization classes, the sign of (E-V) and the stated matching conditions instead require \"A bound state is square integrable and decays asymptotically; a scattering state is delta normalized with oscillatory asymptotes.\"</p>",
-   "D": "<p>The option \"A bound state has exactly zero amplitude in every forbidden region\" applies the wrong boundary or asymptotic condition. Under asymptotic normalization classes, the sign of (E-V) and the stated matching conditions instead require \"A bound state is square integrable and decays asymptotically; a scattering state is delta normalized with oscillatory asymptotes.\"</p>"
+   "B": "<p>Shifting the potential and all energies together changes the signs of reported energies without changing confinement.</p>",
+   "C": "<p>Both kinds of eigenstate solve the same equation with different asymptotic conditions.</p>",
+   "D": "<p>Finite forbidden regions can contain exponentially decaying bound-state tails.</p>"
   }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The scalar nonrelativistic local equation has a declared domain; its success does not make omitted degrees of freedom nonexistent. Deeper check: Name an experiment requiring spin components.</p>",
+  "why": "<p>The equation <span class=\"fl-inline\">i\\hbar\\partial_t\\psi=[-\\hbar^2\\nabla^2/(2m)+V]\\psi</span> propagates a scalar amplitude at fixed particle number. A spin-half Stern–Gerlach experiment requires two spin components and magnetic-moment coupling. Orbital magnetic fields require a vector potential, and particle creation lies outside this fixed-particle model.</p>",
   "other": {
-   "B": "<p>The mechanism proposed in \"No physical extension is ever needed\" does not follow from the domain of the scalar position equation: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Spin, magnetic vector-potential coupling, relativity, and particle creation require additional structure.\"</p>",
-   "C": "<p>The mechanism proposed in \"Position dependence itself is absent\" does not follow from the domain of the scalar position equation: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Spin, magnetic vector-potential coupling, relativity, and particle creation require additional structure.\"</p>",
-   "D": "<p>The mechanism proposed in \"Normalization cannot be represented\" does not follow from the domain of the scalar position equation: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Spin, magnetic vector-potential coupling, relativity, and particle creation require additional structure.\"</p>"
+   "B": "<p>The linear equation already permits coherent sums with phase-dependent detection probabilities.</p>",
+   "C": "<p>Discrete eigenvalues can follow from matching scalar solutions to decaying tails.</p>",
+   "D": "<p>The scalar kinetic term permits evanescent amplitudes and a transmitted wave beyond a finite barrier.</p>"
   }
  },
  "MCQ-26": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Keeping <i>Ab<sup>2</sup></i> constant means <i>A' (b/2)<sup>2</sup>=Ab<sup>2</sup></i>, hence <i>A'=4A</i>. Deeper check: Find the leading finite-spacing error.</p>",
+  "why": "<p>For the same mass, <span class=\"fl-inline\">A'b'^2=Ab^2=\\hbar^2/(2m)</span>. Taking <span class=\"fl-inline\">b'=b/2</span> gives <span class=\"fl-inline\">A'=4A</span>. The next dispersion term at fixed mass is <span class=\"fl-inline\">-\\hbar^2 b^2 k^4/(24m)</span>, so the leading absolute error at fixed small <span class=\"fl-inline\">k</span> falls by a factor of four.</p>",
   "other": {
-   "A": "<p>The mechanism proposed in \"It must be halved\" does not follow from continuum coefficient matching: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It must increase by a factor of four.\"</p>",
-   "C": "<p>The mechanism proposed in \"It remains unchanged\" does not follow from continuum coefficient matching: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It must increase by a factor of four.\"</p>",
-   "D": "<p>The mechanism proposed in \"It must decrease by a factor of four\" does not follow from continuum coefficient matching: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It must increase by a factor of four.\"</p>"
+   "A": "<p>Halving <span class=\"fl-inline\">A</span> as well would leave only one eighth of the required curvature.</p>",
+   "C": "<p>A fixed <span class=\"fl-inline\">A</span> would give one quarter of the old kinetic coefficient and four times the mass.</p>",
+   "D": "<p>Dividing <span class=\"fl-inline\">A</span> by four would reduce <span class=\"fl-inline\">Ab^2</span> by a factor of sixteen.</p>"
   }
  },
  "MCQ-27": {
@@ -272,31 +272,31 @@ Feynman.add('3-16', 'answers', {
  "MCQ-28": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Integrating a nearly constant density gives <i>ρΔ x</i>, so bin width enters linearly. Deeper check: Estimate the correction when density has a slope.</p>",
+  "why": "<p>For <span class=\"fl-inline\">M</span> identically prepared trials and uniform detector efficiency, the expected count in <span class=\"fl-inline\">[x,x+h]</span> is proportional to</p><span class=\"fl-display\">M\\left[\\rho(x)h+\\tfrac12\\rho'(x)h^2+\\cdots\\right].</span><p>Doubling <span class=\"fl-inline\">h</span> doubles the leading term. For a bin extended from the same left endpoint, the correction due to the slope quadruples.</p>",
   "other": {
-   "B": "<p>The statement \"They are unchanged because density is local\" mishandles measure or normalization. With the position probability measure, the normalized and dimensionally consistent result is \"They approximately double.\"</p>",
-   "C": "<p>The mechanism proposed in \"They quadruple because amplitude is squared again\" does not follow from the position probability measure: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"They approximately double.\"</p>",
-   "D": "<p>The statement \"They become invalid whenever the density has units\" mishandles measure or normalization. With the position probability measure, the normalized and dimensionally consistent result is \"They approximately double.\"</p>"
+   "B": "<p>The local density stays fixed, but the detector collects events from a wider region.</p>",
+   "C": "<p>The density is already the squared amplitude. Contributions from disjoint position bins add as probabilities.</p>",
+   "D": "<p>A larger acceptance interval includes all the previous events plus any in the added interval.</p>"
   }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The norm becomes <i>|c|<sup>2</sup></i>; unit modulus changes only global phase. Deeper check: Explain how normalization changes in three dimensions.</p>",
+  "why": "<p>For a normalized input and a complex number <span class=\"fl-inline\">c</span>,</p><span class=\"fl-display\">\\int|c\\psi|^2 dx=|c|^2\\int|\\psi|^2 dx=|c|^2.</span><p>Keeping unit norm requires <span class=\"fl-inline\">|c|=1</span>. Such a constant supplies only a common phase. In three dimensions replacing <span class=\"fl-inline\">dx</span> by <span class=\"fl-inline\">d^3r</span> leaves the condition unchanged.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"<i>c=0</i>.\" Evaluating continuous-state normalization with its units and boundary conditions produces \"<i>|c|=1</i>.\"</p>",
-   "C": "<p>Substitution exposes the algebraic error in \"<i>|c|=2</i>.\" Evaluating continuous-state normalization with its units and boundary conditions produces \"<i>|c|=1</i>.\"</p>",
-   "D": "<p>The absolute claim \"Every complex <i>c</i> preserves the norm\" extends beyond the stated model. Continuous-state normalization supports only the restricted conclusion \"<i>|c|=1</i>.\"</p>"
+   "A": "<p>This gives the zero vector, which cannot describe a normalized state.</p>",
+   "C": "<p>A magnitude of two multiplies the total probability by four.</p>",
+   "D": "<p>For example <span class=\"fl-inline\">c=1+i</span> has real part one but doubles the total probability.</p>"
   }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The joint measure is <i>dx<sub>1</sub>dx<sub>2</sub></i>, so the squared amplitude has units <i>L<sup>−2</sup></i> and the amplitude has units <i>L<sup>−1</sup></i>. Deeper check: Generalize to <i>N</i> particles in three dimensions.</p>",
+  "why": "<p>Normalization on the plane of two position coordinates requires</p><span class=\"fl-display\">\\iint|\\psi(x_1,x_2)|^2\\,dx_1dx_2=1.</span><p>The two length factors demand <span class=\"fl-inline\">[\\psi]=L^{-1}</span>. More generally, <span class=\"fl-inline\">N</span> particles in three dimensions have <span class=\"fl-inline\">3N</span> length coordinates, giving <span class=\"fl-inline\">[\\psi]=L^{-3N/2}</span>.</p>",
   "other": {
-   "B": "<p>Substitution exposes the algebraic error in \"<i>L<sup>−1/2</sup></i>.\" Evaluating normalization with the integration measure with its units and boundary conditions produces \"<i>L<sup>−1</sup></i>.\"</p>",
-   "C": "<p>Substitution exposes the algebraic error in \"<i>L<sup>−2</sup></i>.\" Evaluating normalization with the integration measure with its units and boundary conditions produces \"<i>L<sup>−1</sup></i>.\"</p>",
-   "D": "<p>The mechanism proposed in \"Dimensionless because there are two particles\" does not follow from normalization with the integration measure: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"<i>L<sup>−1</sup></i>.\"</p>"
+   "B": "<p>This would compensate only one of the two differentials after taking the modulus squared.</p>",
+   "C": "<p>This is the dimension of the joint probability density, before taking its square root to find the amplitude units.</p>",
+   "D": "<p>A dimensionless amplitude would leave the norm integral with units of area.</p>"
   }
  },
  "MCQ-31": {
