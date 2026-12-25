@@ -31,7 +31,8 @@ Feynman.add('1-13', 'practice', {
     "The bead has no acceleration.",
     "The normal force cancels gravity.",
     "The normal force is perpendicular to the instantaneous displacement."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -152,7 +153,8 @@ Feynman.add('1-13', 'practice', {
     "Zero",
     "<i>GMm(r<sub>2</sub>−r<sub>1</sub>)</i>",
     "<span class=\"fl-inline\">+GMm(1/r_2-1/r_1)</span>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -234,13 +236,14 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>The total mechanical energy of a mass <i>m</i> in a circular orbit of radius <i>r</i> about fixed mass <i>M</i> is</p>",
+   "prompt": "<p>With potential energy zero at infinity, the total mechanical energy of a mass <span class=\"fl-inline\">m</span> in a circular orbit of radius <span class=\"fl-inline\">r</span> about fixed mass <span class=\"fl-inline\">M</span> is</p>",
    "choices": [
     "<i>-GMm/(2r)</i>",
     "<i>+GMm/(2r)</i>",
     "<i>-GMm/r</i>",
     "Zero"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-23",
@@ -251,7 +254,8 @@ Feynman.add('1-13', 'practice', {
     "<i>v<sub>esc</sub>=√(2) v<sub>c</sub></i>",
     "<i>v<sub>esc</sub>=2v<sub>c</sub></i>",
     "<i>v<sub>esc</sub>=v<sub>c</sub></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-24",
@@ -267,13 +271,14 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>For one-dimensional conservative motion with total energy <i>E</i>, a turning point occurs where</p>",
+   "prompt": "<p>Which condition must hold at an ordinary turning point of smooth one-dimensional conservative motion with total energy <span class=\"fl-inline\">E</span>?</p>",
    "choices": [
     "<i>U(x)=E</i> and <i>v=0</i>",
     "<i>U(x)=0</i> in every reference",
     "<i>F(x)=0</i> necessarily",
     "<i>T=E</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-26",
@@ -283,8 +288,9 @@ Feynman.add('1-13', 'practice', {
     "A vertical asymptote",
     "Any point where <i>U=0</i>",
     "A local maximum",
-    "A local minimum"
-   ]
+    "A strict local minimum"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-27",
@@ -295,7 +301,8 @@ Feynman.add('1-13', 'practice', {
     "It is gravitational.",
     "It is not representable by a single-valued global potential on that region.",
     "It conserves mechanical energy on every path."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-28",
@@ -317,7 +324,8 @@ Feynman.add('1-13', 'practice', {
     "<i>10</i>",
     "<i>20</i>",
     "<i>25</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
@@ -479,10 +487,11 @@ Feynman.add('1-13', 'practice', {
    "prompt": "<p>Why can gravitational field jump across an ideal infinitesimally thin massive shell while potential remains continuous?</p>",
    "choices": [
     "The gravitational constant changes at the surface.",
-    "A surface-density discontinuity changes the potential's derivative, while the potential itself matches.",
+    "The surface mass layer changes the normal derivative of the potential while the potential itself matches across the shell.",
     "Energy is destroyed in the shell.",
     "The shell theorem fails exactly at the surface."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",

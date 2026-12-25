@@ -22,7 +22,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-03": {
   "answer": "D",
   "page": 3,
-  "why": "<p>On a fixed frictionless track, <b><i>N</i></b><i>⊥ d</i><b><i>r</i></b>, so <i>dW<sub>N</sub>=</i><b><i>N</i></b><i>· d</i><b><i>r</i></b><i>=0</i>.</p><p><b>Diagnostic idea:</b> Zero work means perpendicular force-displacement geometry, not necessarily zero force or zero acceleration.</p>",
+  "why": "<p>A bead constrained to a fixed track moves along its tangent. At every point the normal reaction is perpendicular to that local displacement, giving</p><span class=\"fl-display\">dW_N=\\mathbf N\\cdot d\\mathbf r=0.</span><p>A large normal force can still change the direction of the velocity. Its zero work means it does not change the kinetic energy directly.</p>",
   "other": {
    "A": "<p>The normal force can be large and is often essential for centripetal acceleration.</p>",
    "B": "<p>The bead can accelerate by changing speed, direction, or both.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-14": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Since <i>r<sub>2</sub>&lt;r<sub>1</sub></i>, <span class=\"fl-inline\">1/r_2-1/r_1&gt;0</span>, so inward gravity does positive work.</p><p><b>Diagnostic idea:</b> Always check whether the kinetic energy should rise during inward fall.</p>",
+  "why": "<p>Use increasing <span class=\"fl-inline\">r</span> as positive. Integrate the negative radial force toward the smaller final radius.</p><span class=\"fl-display\">W_g=\\int_{r_1}^{r_2}-\\frac{GMm}{r^2}\\,dr</span><span class=\"fl-display\">=GMm\\left(\\frac1{r_2}-\\frac1{r_1}\\right).</span><p>The bracket is positive for inward motion. In free fall the gain in kinetic energy equals this work.</p>",
   "other": {
    "A": "<p>This is the negative of the gravitational work and equals <i>Δ U</i>.</p>",
    "B": "<p>Radial displacement has a force component; only circular tangential displacement gives zero work.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-22": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Circular motion gives <i>v<sub>c</sub><sup>2</sup>=GM/r</i>, so <i>T=GMm/(2r)</i> and <i>E=T+U=-GMm/(2r)</i>.</p><p><b>Diagnostic idea:</b> In a circular orbit, <i>T=-U/2</i> and <i>E=U/2=-T</i>.</p>",
+  "why": "<p>Equate the circular acceleration to gravity to obtain <span class=\"fl-inline\">v_c^2=GM/r</span>. With zero potential at infinity, the kinetic energy cancels only half the negative potential energy.</p><span class=\"fl-display\">E=\\frac{GMm}{2r}-\\frac{GMm}{r}</span><span class=\"fl-display\">=-\\frac{GMm}{2r}.</span><p>Thus <span class=\"fl-inline\">E=-T</span> for this bound circular orbit.</p>",
   "other": {
    "B": "<p>This has the correct magnitude but wrong sign; a circular orbit is bound.</p>",
    "C": "<p>This is gravitational potential energy alone, omitting positive kinetic energy.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 8,
-  "why": "<p><i>v<sub>c</sub>=√(GM/r)</i> and <i>v<sub>esc</sub>=√(2GM/r)=√(2) v<sub>c</sub></i>.</p><p><b>Diagnostic idea:</b> Escape raises total energy from <i>-GMm/(2r)</i> for circular motion to zero.</p>",
+  "why": "<p>Circular force balance gives <span class=\"fl-inline\">v_c^2=GM/r</span>. To reach infinity with vanishing final speed, a particle starts with exactly enough kinetic energy to cancel its negative potential energy.</p><span class=\"fl-display\">\\tfrac12 mv_{\\rm esc}^2=\\frac{GMm}{r}</span><span class=\"fl-display\">v_{\\rm esc}=\\sqrt{2}\\,v_c.</span><p>The kinetic energy doubles when going from the circular speed to the escape threshold.</p>",
   "other": {
    "A": "<p>Escape requires more, not less, speed than circular orbit.</p>",
    "C": "<p>Doubling speed would quadruple kinetic energy, exceeding the minimum escape requirement.</p>",
@@ -242,17 +242,17 @@ Feynman.add('1-13', 'answers', {
  "MCQ-25": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Since <i>T=E-U</i>, a turning point has <i>T=0</i>, <i>v=0</i>, and <i>U=E</i>.</p><p><b>Diagnostic idea:</b> Allowed regions satisfy <i>U≤ E</i>.</p>",
+  "why": "<p>At a smooth reversal, the signed velocity passes through zero. Energy conservation then requires</p><span class=\"fl-display\">T=E-U(x)=0.</span><p>This condition is necessary. To identify an ordinary turn, check that the slope of <span class=\"fl-inline\">U</span> is nonzero there, since an equilibrium at the top of a barrier can also satisfy <span class=\"fl-inline\">U=E</span>.</p>",
   "other": {
    "B": "<p>The zero of potential is arbitrary and need not coincide with a turning point.</p>",
-   "C": "<p>Force can be nonzero at a turning point; the particle then reverses acceleration direction.</p>",
+   "C": "<p>At the end of a spring's swing the restoring force is nonzero. The velocity reverses while the acceleration keeps pointing toward equilibrium.</p>",
    "D": "<p><i>T=E</i> occurs where <i>U=0</i> under a chosen reference, not generally at a turning point.</p>"
   }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Near a local minimum, forces point back toward the minimum for small displacements.</p><p><b>Diagnostic idea:</b> Stable equilibrium needs zero slope and positive curvature.</p>",
+  "why": "<p>At a strict minimum the potential rises on both sides, confining a particle of sufficiently small excess energy. A positive second derivative is sufficient for a smooth stationary point to be a minimum. Even a flat one can be stable.</p><span class=\"fl-display\">U=ax^4,\\qquad F=-4ax^3.</span><p>For <span class=\"fl-inline\">a&gt;0</span> this force restores the particle toward zero although <span class=\"fl-inline\">U''(0)=0</span>.</p>",
   "other": {
    "A": "<p>An asymptote says nothing by itself about local stability.</p>",
    "B": "<p>Shifting the potential reference moves the <i>U=0</i> level without changing dynamics.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-27": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Nonzero closed-loop work contradicts path independence, so no single-valued global <i>U</i> can represent the field on that region.</p><p><b>Diagnostic idea:</b> Closed-loop work is a decisive test for conservativeness.</p>",
+  "why": "<p>On a counterclockwise circle of radius <span class=\"fl-inline\">R</span> centered at the origin, the force is tangent to the circle with signed component <span class=\"fl-inline\">CR</span>. One circuit gives</p><span class=\"fl-display\">\\oint\\mathbf F\\cdot d\\mathbf r=2\\pi CR^2.</span><p>For nonzero <span class=\"fl-inline\">C</span> this cannot equal the negative change in a single-valued potential, since the initial and final positions coincide.</p>",
   "other": {
    "A": "<p>The force is generally nonzero; on a circle its magnitude is <i>|C|r</i>.</p>",
    "B": "<p>Fixed-source Newtonian gravity has zero circulation on closed paths.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-29": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The number is <i>C(5,2)=5(4)/2=10</i>.</p><p><b>Diagnostic idea:</b> For <i>N</i> objects, unordered pairs number <i>N(N-1)/2</i>.</p>",
+  "why": "<p>Pair the first particle with four others, the second with the three still uncounted, and so on. This gives <span class=\"fl-inline\">4+3+2+1=10</span>. In general each unordered pair appears twice in an ordered count, giving</p><span class=\"fl-display\">\\binom N2=\\frac{N(N-1)}2.</span>",
   "other": {
    "A": "<p>Five counts particles, not pair connections.</p>",
    "C": "<p><i>5(4)=20</i> counts each ordered pair twice.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 12,
-  "why": "<p>An ideal surface mass layer causes a discontinuity in the normal derivative of potential, while integrating the finite field leaves potential continuous.</p><p><b>Diagnostic idea:</b> Potential is one spatial integral smoother than field.</p>",
+  "why": "<p>A shell of radius <span class=\"fl-inline\">a</span> has zero field just inside and inward field <span class=\"fl-inline\">GM/a^2</span> just outside. Its potential approaches the same value from either side.</p><span class=\"fl-display\">\\Phi(a^-)=-GM/a=\\Phi(a^+).</span><p>The surface mass produces a finite jump in the normal derivative. Integrating a bounded field across a layer of vanishing thickness produces no potential step.</p>",
   "other": {
    "A": "<p><i>G</i> is universal and does not change at matter boundaries.</p>",
    "C": "<p>The jump is a spatial field feature, not energy destruction.</p>",
