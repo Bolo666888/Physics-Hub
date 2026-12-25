@@ -259,7 +259,7 @@ Feynman.add('1-41', 'practice', {
    "prompt": "<p>The mean thermal excitation energy of a quantized harmonic oscillator is</p>",
    "choices": [
     "<i>kT+</i>ℏ<i>ω</i> at every frequency.",
-    "ℏ<i>ω/(e</i><sup>ℏ</sup><i><sup>ω/kT</sup>-1)</i>.",
+    "ℏ<i>ω/(</i><span class=\"fl-inline\">e^{\\hbar\\omega/(kT)}</span><i>-1)</i>.",
     "ℏ<i>ω </i><span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span>.",
     "<i>kT/(1-</i><span class=\"fl-inline\">e^{+\\hbar\\omega/(kT)}</span><i>)</i>."
    ]
@@ -602,7 +602,7 @@ Feynman.add('1-41', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "- Planck spectrum limits",
-   "prompt": "<p>Use <i>I(ω)=</i>ℏ<i>ω<sup>3</sup>/[π<sup>2</sup>c<sup>2</sup>(e</i><sup>ℏ</sup><i><sup>ω/kT</sup>-1)]</i>.</p><p><b>(a) (3 points)</b> Derive its low-frequency approximation.</p><p><b>(b) (3 points)</b> Derive its high-frequency approximation.</p><p><b>(c) (3 points)</b> Explain why its total high-frequency contribution converges.</p><p><b>(d) (3 points)</b> Explain why the peak plotted per wavelength is not obtained by simply converting the frequency peak coordinate.</p>"
+   "prompt": "<p>Use <i>I(ω)=</i>ℏ<i>ω<sup>3</sup>/[π<sup>2</sup>c<sup>2</sup>(</i><span class=\"fl-inline\">e^{\\hbar\\omega/(kT)}</span><i>-1)]</i>.</p><p><b>(a) (3 points)</b> Derive its low-frequency approximation.</p><p><b>(b) (3 points)</b> Derive its high-frequency approximation.</p><p><b>(c) (3 points)</b> Explain why its total high-frequency contribution converges.</p><p><b>(d) (3 points)</b> Explain why the peak plotted per wavelength is not obtained by simply converting the frequency peak coordinate.</p>"
   },
   {
    "id": "FRQ-10",

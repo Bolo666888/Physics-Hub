@@ -149,9 +149,9 @@ Feynman.add('3-04', 'practice', {
    "prompt": "<p>For ℏ<i>ω&gt;&gt; k<sub>B</sub>T</i>, which factor controls the Planck tail?</p>",
    "choices": [
     "<i>k<sub>B</sub>T/(</i>ℏ<i>ω)</i>.",
-    "<i>e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/(k</sup><sub>B</sub><sup>T)</sup></i>.",
+    "<span class=\"fl-inline\">e^{+\\hbar\\omega/(k_B T)}</span>.",
     "<i>1+</i>ℏ<i>ω/(k<sub>B</sub>T)</i>.",
-    "<i>e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/(k</sup><sub>B</sub><sup>T)</sup></i>."
+    "<span class=\"fl-inline\">e^{-\\hbar\\omega/(k_B T)}</span>."
    ]
   },
   {
@@ -414,7 +414,7 @@ Feynman.add('3-04', 'practice', {
    "choices": [
     "ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>.",
     "<i>k<sub>B</sub>T/(π<sup>2</sup>c<sup>3</sup>ω)</i>.",
-    "ℏ<i>ω<sup>3</sup>e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/(k</sup><sub>B</sub><sup>T)</sup></i>.",
+    "ℏ<i>ω<sup>3</sup></i><span class=\"fl-inline\">e^{-\\hbar\\omega/(k_B T)}</span>.",
     "<i>k<sub>B</sub>Tω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>."
    ]
   },
