@@ -405,22 +405,22 @@ Feynman.add('2-34', 'lessons', [
   "page": 16,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> A small isotropic sample has <i>χ<sub>m</sub>&lt;0</i> in a field gradient.</p><p><b>Plan.</b> Use the gradient of the induced magnetic energy.</p><p><b>Solution.</b> <b><i>F</i></b> <i>≈ χ<sub>m</sub>V</i> ∇ <i>B<sup>2</sup>/(2μ<sub>0</sub>)</i>, so it moves toward smaller <i>B<sup>2</sup></i>.</p><p><b>Interpretation.</b> Negative susceptibility identifies diamagnetic repulsion.</p><p><b>Verification.</b> Reversing <i>B</i> leaves the force direction unchanged.</p><p><b>Extension.</b> Repeat for positive susceptibility.</p>",
+    "body": "<p><b>Problem.</b> A small, weakly magnetic sample of volume <span class=\"fl-inline\">V</span> and isotropic susceptibility <span class=\"fl-inline\">\\chi_m&lt;0</span> is placed in a field gradient. Which way does it move?</p><p><b>Solution.</b> For a linear induced moment the energy is approximately <span class=\"fl-inline\">U=-\\chi_m VB^2/(2\\mu_0)</span>. Taking its negative gradient gives</p><span class=\"fl-display\">\\mathbf F\\simeq\\frac{\\chi_m V}{2\\mu_0}\\nabla B^2.</span><p>Where <span class=\"fl-inline\">B^2</span> increases toward <span class=\"fl-inline\">+x</span>, the diamagnet feels a force toward <span class=\"fl-inline\">-x</span>. A paramagnet with <span class=\"fl-inline\">\\chi_m&gt;0</span> moves toward stronger fields.</p><p><b>Check.</b> Reversing the whole field leaves <span class=\"fl-inline\">B^2</span> unchanged. In a uniform field the net force vanishes for either sign of susceptibility.</p>",
     "heading": "Worked Example 1 - Force-sign test",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A charge <i>q</i> circles with radius <i>r</i> and speed <i>v</i>.</p><p><b>Plan.</b> Compare current times area with mechanical angular momentum.</p><p><b>Solution.</b> <i>μ=qvr/2</i> and <i>L=mvr</i>, so <b><i>μ</i></b> <i>=q</i> <b><i>L</i></b> <i>/(2m)</i>.</p><p><b>Interpretation.</b> The ratio is independent of orbit size and speed.</p><p><b>Verification.</b> For an electron the vectors are opposite.</p><p><b>Extension.</b> Replace the electron mass by proton mass.</p>",
+    "body": "<p><b>Problem.</b> A charge <span class=\"fl-inline\">q</span> circles at radius <span class=\"fl-inline\">r</span> and nonrelativistic speed <span class=\"fl-inline\">v</span>. Compare the orbital magnetic moment with the angular momentum.</p><p><b>Solution.</b> Choose the area normal along the mechanical angular momentum. One orbit takes <span class=\"fl-inline\">T=2\\pi r/v</span>, giving signed current <span class=\"fl-inline\">q/T</span>.</p><span class=\"fl-display\">\\mu=\\frac{q}{T}\\pi r^2=\\frac{qvr}{2},\\qquad \\mathbf{\\mu}_L=\\frac{q}{2m}\\mathbf L.</span><p>The radius and speed cancel in the ratio because <span class=\"fl-inline\">L=mvr</span>.</p><p><b>Check.</b> An electron’s orbital moment opposes <span class=\"fl-inline\">\\mathbf L</span>. At the same <span class=\"fl-inline\">\\mathbf L</span>, a proton’s orbital moment points along it and has the smaller magnitude by the factor <span class=\"fl-inline\">m_e/m_p</span>. This comparison concerns orbital motion only.</p>",
     "heading": "Worked Example 2 - Orbital gyromagnetic ratio",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Construct the natural electron orbital moment from ℏ.</p><p><b>Plan.</b> Insert one quantum of angular momentum into the orbital ratio.</p><p><b>Solution.</b> <i>μ<sub>B</sub>=e</i>ℏ<i>/(2m<sub>e</sub>)</i>.</p><p><b>Interpretation.</b> It is the characteristic atomic magnetic-moment scale.</p><p><b>Verification.</b> Its units are energy per tesla.</p><p><b>Extension.</b> Construct the nuclear magneton.</p>",
+    "body": "<p><b>Problem.</b> Construct the natural electron orbital moment using one unit <span class=\"fl-inline\">\\hbar</span> of angular momentum. Compare with the nuclear magneton.</p><p><b>Solution.</b> Multiply the magnitude of the orbital moment per angular momentum by <span class=\"fl-inline\">\\hbar</span>. For charge magnitude <span class=\"fl-inline\">e</span> the two mass choices give</p><span class=\"fl-display\">\\mu_B=\\frac{e\\hbar}{2m_e},\\qquad \\mu_N=\\frac{e\\hbar}{2m_p},\\qquad \\frac{\\mu_N}{\\mu_B}=\\frac{m_e}{m_p}\\simeq\\frac1{1836}.</span><p><b>Check.</b> The units are <span class=\"fl-inline\">\\mathrm{C\\,m^2/s}=\\mathrm{A\\,m^2}=\\mathrm{J/T}</span>. The energy scale is therefore <span class=\"fl-inline\">\\mu_BB</span> in a field of magnitude <span class=\"fl-inline\">B</span>. A particle’s intrinsic moment can include an additional dimensionless factor.</p>",
     "heading": "Worked Example 3 - Bohr magneton scale",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A level has <i>g=2</i> in uniform <i>B</i>.</p><p><b>Plan.</b> Use <i>|γ|=gμ<sub>B</sub>/</i>ℏ.</p><p><b>Solution.</b> <i>ω<sub>p</sub>=2μ<sub>B</sub>B/</i>ℏ.</p><p><b>Interpretation.</b> Precession frequency is linear in field.</p><p><b>Verification.</b> It vanishes as <i>B</i> tends to zero.</p><p><b>Extension.</b> Reverse the field and track direction.</p>",
+    "body": "<p><b>Problem.</b> An electron level has <span class=\"fl-inline\">g=2</span> in a uniform field. Find the angular frequency and direction of precession.</p><p><b>Solution.</b> Write <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span> with <span class=\"fl-inline\">\\gamma=-2\\mu_B/\\hbar</span>. Reverse the order of the torque cross product to identify the angular-velocity vector.</p><span class=\"fl-display\">\\dot{\\mathbf J}=\\gamma\\mathbf J\\times\\mathbf B=(-\\gamma\\mathbf B)\\times\\mathbf J.</span><span class=\"fl-display\">\\boldsymbol\\Omega=\\frac{2\\mu_B}{\\hbar}\\mathbf B,\\qquad \\omega_p=\\frac{2\\mu_B B}{\\hbar}.</span><p><b>Check.</b> Reversing the field reverses <span class=\"fl-inline\">\\boldsymbol\\Omega</span> without changing its magnitude. As <span class=\"fl-inline\">B</span> tends to zero, so does the frequency.</p>",
     "heading": "Worked Example 4 - Precession magnitude",
     "kind": "example"
    },
@@ -468,13 +468,13 @@ Feynman.add('2-34', 'lessons', [
     "body": "<p><b>Question.</b> Can one atom be both dia- and paramagnetic in different contributions?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Induced diamagnetism is widespread, while permanent moments add paramagnetism; the measured susceptibility is their sum.</p>"
+    "answer": "<p><b>Answer.</b> Yes. The induced orbital contribution opposes the applied field, while permanent moments can acquire a net alignment along it. In weak fields their susceptibilities add, and the larger contribution determines the observed sign.</p>"
    },
    {
     "body": "<p><b>Question.</b> For an electron orbit, are moment and angular momentum parallel?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The negative charge makes <b><i>μ</i></b><i><sub>L</sub>=-e</i> <b><i>L</i></b> <i>/(2m<sub>e</sub>)</i>.</p>"
+    "answer": "<p><b>Answer.</b> They are antiparallel for a nonzero electron orbit. The orbital relation <span class=\"fl-inline\">\\boldsymbol\\mu_L=q\\mathbf L/(2m)</span> has a negative coefficient for <span class=\"fl-inline\">q=-e</span>, because conventional current runs opposite the electron’s motion.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why does an isolated atomic moment precess instead of align?</p>",
