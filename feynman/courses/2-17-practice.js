@@ -604,19 +604,22 @@ Feynman.add('2-17', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Sliding bar: local force, flux, and power",
-   "prompt": "<p><b>(a) (3 points)</b> A conducting bar of length <i>w</i> slides right at speed <i>v</i> on stationary rails in uniform <b><i>B</i></b> into the page. Choose a loop orientation and derive the motional emf from the Lorentz force per charge.</p><p><b>(b) (3 points)</b> Derive the same emf from the rate of change of oriented magnetic flux and reconcile the sign with part (a).</p><p><b>(c) (3 points)</b> With total resistance <i>R</i>, find current magnitude and magnetic force on the bar. State the force direction.</p><p><b>(d) (3 points)</b> Show that the external mechanical power required at constant speed equals Joule heating, and explain why this does not mean magnetic force does work on an isolated point charge.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A conducting bar of length <i>w</i> slides right at speed <i>v</i> on stationary rails in uniform <b><i>B</i></b> into the page. Choose a loop orientation and derive the motional emf from the Lorentz force per charge.</p><p><b>(b) (3 points)</b> Derive the same emf from the rate of change of oriented magnetic flux and reconcile the sign with part (a).</p><p><b>(c) (3 points)</b> With total resistance <i>R</i>, find current magnitude and magnetic force on the bar. State the force direction.</p><p><b>(d) (3 points)</b> Show that the external mechanical power required at constant speed equals Joule heating, and explain why this does not mean magnetic force does work on an isolated point charge.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 17,
    "title": "A stationary loop in a changing magnetic field",
-   "prompt": "<p><b>(a) (3 points)</b> A circular imaginary loop of radius <i>a</i> surrounds a cylindrically symmetric field <i>B(t)</i> normal to its plane. Derive the tangential electric field for points with <i>r&lt;a</i> when the field is uniform over the enclosed disk.</p><p><b>(b) (3 points)</b> Derive the electric field for <i>r&gt;a</i> when the changing field is confined to radius <i>a</i>.</p><p><b>(c) (3 points)</b> Explain why the calculation remains meaningful with no wire present and why a single-valued electrostatic potential cannot represent this field globally.</p><p><b>(d) (3 points)</b> A resistive wire loop is placed at radius <i>r&gt;a</i>. Find its emf and current, then state the energy source for the Joule heat.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A circular imaginary loop of radius <i>a</i> surrounds a cylindrically symmetric field <i>B(t)</i> normal to its plane. Derive the tangential electric field for points with <i>r&lt;a</i> when the field is uniform over the enclosed disk.</p><p><b>(b) (3 points)</b> Derive the electric field for <i>r&gt;a</i> when the changing field is confined to radius <i>a</i>.</p><p><b>(c) (3 points)</b> Explain why the calculation remains meaningful with no wire present and why a single-valued electrostatic potential cannot represent this field globally.</p><p><b>(d) (3 points)</b> A resistive wire loop is placed at radius <i>r&gt;a</i>. Find its emf and current, then state the energy source for the Joule heat.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "When the flux rule is a theorem and when it is a mnemonic",
-   "prompt": "<p><b>(a) (3 points)</b> State the local expression for emf around a thin moving material circuit and interpret both terms.</p><p><b>(b) (3 points)</b> For a persistent material loop, explain how the local expression combines into <i>E=-dΦ<sub>B</sub>/dt</i>. You need not prove the full transport theorem, but identify its two contributions.</p><p><b>(c) (3 points)</b> Give a precise reason an arbitrarily redrawn spatial contour through sliding contacts need not obey that material-loop form.</p><p><b>(d) (3 points)</b> Construct a decision procedure for analyzing an unfamiliar induction apparatus and include a conservation check.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> State the local expression for emf around a thin moving material circuit and interpret both terms.</p><p><b>(b) (3 points)</b> For a persistent material loop, explain how the local expression combines into <i>E=-dΦ<sub>B</sub>/dt</i>. You need not prove the full transport theorem, but identify its two contributions.</p><p><b>(c) (3 points)</b> Give a precise reason an arbitrarily redrawn spatial contour through sliding contacts need not obey that material-loop form.</p><p><b>(d) (3 points)</b> Construct a decision procedure for analyzing an unfamiliar induction apparatus and include a conservation check.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
