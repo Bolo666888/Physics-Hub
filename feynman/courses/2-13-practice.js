@@ -604,61 +604,71 @@ Feynman.add('2-13', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Lorentz-force reconstruction",
-   "prompt": "<p><b>(a) (3 points)</b> State the operational Lorentz-force law and identify what is measured in one frame.</p><p><b>(b) (3 points)</b> For a particle with velocity perpendicular to a uniform magnetic field, derive the magnetic-force magnitude and direction procedure.</p><p><b>(c) (3 points)</b> Prove that the magnetic part does no instantaneous work.</p><p><b>(d) (3 points)</b> Explain what changes when the particle charge is reversed and what does not.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> State the operational Lorentz-force law and identify what is measured in one frame.</p><p><b>(b) (3 points)</b> For a particle with velocity perpendicular to a uniform magnetic field, derive the magnetic-force magnitude and direction procedure.</p><p><b>(c) (3 points)</b> Prove that the magnetic part does no instantaneous work.</p><p><b>(d) (3 points)</b> Explain what changes when the particle charge is reversed and what does not.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 17,
    "title": "Magnetic orbit and model limits",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the nonrelativistic radius of a charge moving perpendicular to a uniform magnetic field.</p><p><b>(b) (3 points)</b> Find how the radius changes when speed, charge magnitude, or field magnitude is doubled separately.</p><p><b>(c) (3 points)</b> Discuss the motion when velocity also has a component parallel to the field.</p><p><b>(d) (3 points)</b> Identify two assumptions whose failure requires a more advanced model.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive the nonrelativistic radius of a charge moving perpendicular to a uniform magnetic field.</p><p><b>(b) (3 points)</b> Find how the radius changes when speed, charge magnitude, or field magnitude is doubled separately.</p><p><b>(c) (3 points)</b> Discuss the motion when velocity also has a component parallel to the field.</p><p><b>(d) (3 points)</b> Identify two assumptions whose failure requires a more advanced model.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "Current density from carriers",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <b><i>j</i></b> <i>=ρ</i> <b><i>v</i></b> by considering charge swept through an oriented area.</p><p><b>(b) (3 points)</b> Extend the formula to several carrier species and explain conventional-current direction for electrons.</p><p><b>(c) (3 points)</b> Calculate current through a cross-section when current density is uniform but tilted relative to its normal.</p><p><b>(d) (3 points)</b> Explain why large thermal speeds need not imply a large net current.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive <b><i>j</i></b> <i>=ρ</i> <b><i>v</i></b> by considering charge swept through an oriented area.</p><p><b>(b) (3 points)</b> Extend the formula to several carrier species and explain conventional-current direction for electrons.</p><p><b>(c) (3 points)</b> Calculate current through a cross-section when current density is uniform but tilted relative to its normal.</p><p><b>(d) (3 points)</b> Explain why large thermal speeds need not imply a large net current.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Continuity from global to local",
-   "prompt": "<p><b>(a) (3 points)</b> Write an inventory equation for charge inside an arbitrary closed surface.</p><p><b>(b) (3 points)</b> Use the divergence theorem to obtain the differential continuity equation.</p><p><b>(c) (3 points)</b> Apply the result to a steady junction with three branches.</p><p><b>(d) (3 points)</b> Explain why a charging capacitor is not a complete magnetostatic circuit model.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write an inventory equation for charge inside an arbitrary closed surface.</p><p><b>(b) (3 points)</b> Use the divergence theorem to obtain the differential continuity equation.</p><p><b>(c) (3 points)</b> Apply the result to a steady junction with three branches.</p><p><b>(d) (3 points)</b> Explain why a charging capacitor is not a complete magnetostatic circuit model.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Force density to wire force",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <b><i>f</i></b> <i>=</i> <b><i>j</i></b> <i>×</i> <b><i>B</i></b> from carrier forces.</p><p><b>(b) (3 points)</b> Reduce the expression to the force on a thin wire element.</p><p><b>(c) (3 points)</b> Evaluate the vector direction for a specified current and field using components rather than a mnemonic.</p><p><b>(d) (3 points)</b> Explain how the lattice of a metal experiences force even though conduction carriers are mobile.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive <b><i>f</i></b> <i>=</i> <b><i>j</i></b> <i>×</i> <b><i>B</i></b> from carrier forces.</p><p><b>(b) (3 points)</b> Reduce the expression to the force on a thin wire element.</p><p><b>(c) (3 points)</b> Evaluate the vector direction for a specified current and field using components rather than a mnemonic.</p><p><b>(d) (3 points)</b> Explain how the lattice of a metal experiences force even though conduction carriers are mobile.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Closed loop in a uniform field",
-   "prompt": "<p><b>(a) (3 points)</b> Prove that a closed wire loop has zero net force in a spatially uniform magnetic field.</p><p><b>(b) (3 points)</b> Explain how a nonzero torque can coexist with zero net force.</p><p><b>(c) (3 points)</b> Predict what changes if the field has a spatial gradient.</p><p><b>(d) (3 points)</b> Give two vector checks that prevent a false net-force result.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Prove that a closed wire loop has zero net force in a spatially uniform magnetic field.</p><p><b>(b) (3 points)</b> Explain how a nonzero torque can coexist with zero net force.</p><p><b>(c) (3 points)</b> Predict what changes if the field has a spatial gradient.</p><p><b>(d) (3 points)</b> Give two vector checks that prevent a false net-force result.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 18,
    "title": "Magnetostatic equations and consistency",
-   "prompt": "<p><b>(a) (3 points)</b> State the two differential equations of magnetostatics and their physical interpretations.</p><p><b>(b) (3 points)</b> Take the divergence of the curl equation and connect it to continuity.</p><p><b>(c) (3 points)</b> Convert the divergence equation to an integral law.</p><p><b>(d) (3 points)</b> State precisely what the adjective steady requires.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> State the two differential equations of magnetostatics and their physical interpretations.</p><p><b>(b) (3 points)</b> Take the divergence of the curl equation and connect it to continuity.</p><p><b>(c) (3 points)</b> Convert the divergence equation to an integral law.</p><p><b>(d) (3 points)</b> State precisely what the adjective steady requires.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
    "page": 18,
    "title": "Ampere law from Stokes theorem",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the magnetostatic circulation law from the local curl equation.</p><p><b>(b) (3 points)</b> Explain the orientation convention connecting loop direction and surface normal.</p><p><b>(c) (3 points)</b> Show why two spanning surfaces give the same linked current for steady flow.</p><p><b>(d) (3 points)</b> Explain why the integral law alone does not determine local field.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive the magnetostatic circulation law from the local curl equation.</p><p><b>(b) (3 points)</b> Explain the orientation convention connecting loop direction and surface normal.</p><p><b>(c) (3 points)</b> Show why two spanning surfaces give the same linked current for steady flow.</p><p><b>(d) (3 points)</b> Explain why the integral law alone does not determine local field.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Straight-wire field",
-   "prompt": "<p><b>(a) (3 points)</b> Use symmetry to identify the direction and constancy of the field around a long straight wire.</p><p><b>(b) (3 points)</b> Derive the exterior field magnitude with Ampere's law.</p><p><b>(c) (3 points)</b> For a wire of radius <i>a</i> with uniform current density, derive the field at <i>r&lt;a</i>.</p><p><b>(d) (3 points)</b> Check continuity at the wire surface and identify idealization limits.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Use symmetry to identify the direction and constancy of the field around a long straight wire.</p><p><b>(b) (3 points)</b> Derive the exterior field magnitude with Ampere's law.</p><p><b>(c) (3 points)</b> For a wire of radius <i>a</i> with uniform current density, derive the field at <i>r&lt;a</i>.</p><p><b>(d) (3 points)</b> Check continuity at the wire surface and identify idealization limits.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Parallel-wire interaction",
-   "prompt": "<p><b>(a) (3 points)</b> Find the field made by wire 1 at wire 2 for two long parallel wires.</p><p><b>(b) (3 points)</b> Derive the force per length on wire 2 and its direction for parallel currents.</p><p><b>(c) (3 points)</b> Show what changes for antiparallel currents and when both currents reverse.</p><p><b>(d) (3 points)</b> Discuss action-reaction language and the role of the electromagnetic field.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Find the field made by wire 1 at wire 2 for two long parallel wires.</p><p><b>(b) (3 points)</b> Derive the force per length on wire 2 and its direction for parallel currents.</p><p><b>(c) (3 points)</b> Show what changes for antiparallel currents and when both currents reverse.</p><p><b>(d) (3 points)</b> Discuss action-reaction language and the role of the electromagnetic field.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
