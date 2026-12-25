@@ -730,13 +730,15 @@ Feynman.add('3-08', 'practice', {
    "id": "FRQ-19",
    "page": 18,
    "title": "Open versus closed descriptions",
-   "prompt": "<p>An inversion state collides with an environment that records which localized configuration occurred.</p><p><b>(a) (3 points)</b> Name the molecule and record kets and distinguish the closed joint state from the reduced molecular state.</p><p><b>(b) (3 points)</b> Write the entangled molecule-record state and trace out the record.</p><p><b>(c) (3 points)</b> Show that joint norm stays one while record overlap controls the reduced localized-oscillation contrast.</p><p><b>(d) (3 points)</b> Make the two record states identical and predict which coherence and oscillation terms are restored.</p>"
+   "prompt": "<p>An inversion state collides with an environment that records which localized configuration occurred.</p><p><b>(a) (3 points)</b> Name the molecule and record kets and distinguish the closed joint state from the reduced molecular state.</p><p><b>(b) (3 points)</b> Write the entangled molecule-record state and trace out the record.</p><p><b>(c) (3 points)</b> Show that the joint norm stays one. For subsequent unbiased tunneling with coupling <span class=\"fl-inline\">-A</span>, separate the record-dependent part of the side-1 oscillation from the part due to unequal populations.</p><p><b>(d) (3 points)</b> Make the two record states identical and predict which coherence and oscillation terms are restored.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Integrated chapter audit",
-   "prompt": "<p>A proposed solution uses <i>C<sup>T</sup>D</i>, adds propagators across successive times, and calls localized ammonia states stationary.</p><p><b>(a) (3 points)</b> Classify the proposed transpose, propagator-addition, and localized-eigenstate claims as three distinct errors before correcting them.</p><p><b>(b) (3 points)</b> Correct the inner product, propagator composition, and ammonia eigenbasis algebra explicitly.</p><p><b>(c) (3 points)</b> State how the three corrections restore conjugate symmetry, chronological composition, norm conservation, and the inversion gap.</p><p><b>(d) (3 points)</b> Choose an all-real special case, show how it hides the transpose error, and then add one complex component that exposes it.</p>"
+   "prompt": "<p>A proposed solution uses <i>C<sup>T</sup>D</i>, adds propagators across successive times, and calls localized ammonia states stationary.</p><p><b>(a) (3 points)</b> Classify the proposed transpose, propagator-addition, and localized-eigenstate claims as three distinct errors before correcting them.</p><p><b>(b) (3 points)</b> Correct the inner product, propagator composition, and ammonia eigenbasis algebra explicitly.</p><p><b>(c) (3 points)</b> State how the three corrections restore conjugate symmetry, chronological composition, norm conservation, and the inversion gap.</p><p><b>(d) (3 points)</b> Choose an all-real special case, show how it hides the transpose error, and then add one complex component that exposes it.</p>",
+   "section": "5"
   }
  ]
 });
