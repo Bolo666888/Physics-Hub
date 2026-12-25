@@ -362,7 +362,7 @@ Feynman.add('1-52', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Find the stationary points of <i>V(φ)=λ(φ<sup>2</sup>-v<sup>2</sup>)<sup>2</sup></i> and classify them for <i>v≠0</i>.</p><p><b>Solution.</b> Differentiate:</p><span class=\"fl-display\">\\frac{dV}{d\\phi }=4\\lambda \\phi (\\phi ^2-v^2)</span><p>The stationary points are <i>φ=0</i> and <i>φ=± v</i>. The second derivative is</p><span class=\"fl-display\">\\frac{d^2V}{d\\phi ^2}=4\\lambda (3\\phi ^2-v^2)</span><p>At <i>φ=0</i>, it equals <i>-4λ v<sup>2</sup>&lt;0</i>, so the point is a maximum. At <i>φ=± v</i>, it equals <i>8λ v<sup>2</sup>&gt;0</i>, so both are minima.</p><p><b>Interpretation.</b> The potential is exactly symmetric, yet either selected minimum has a nonzero signed order parameter.</p><p><b>Check.</b> The two minima have equal energy <i>V=0</i>; adding a small linear term would explicitly favor one.</p>",
+    "body": "<p><b>Problem.</b> Find the stationary points of <span class=\"fl-inline\">V(\\phi)=\\lambda(\\phi^2-v^2)^2</span> with <span class=\"fl-inline\">\\lambda&gt;0</span> and <span class=\"fl-inline\">v&gt;0</span>. Classify the points and the symmetry of each minimum.</p><p><b>Solution.</b> Differentiate once and factor,</p><span class=\"fl-display\">\\frac{dV}{d\\phi }=4\\lambda \\phi (\\phi ^2-v^2)</span><p>The stationary points are <span class=\"fl-inline\">\\phi=0</span> and <span class=\"fl-inline\">\\phi=\\pm v</span>. Differentiating again gives</p><span class=\"fl-display\">\\frac{d^2V}{d\\phi ^2}=4\\lambda (3\\phi ^2-v^2)</span><p>The curvature at the origin is <span class=\"fl-inline\">-4\\lambda v^2&lt;0</span>, so the origin is a maximum. At either <span class=\"fl-inline\">\\pm v</span> the curvature is <span class=\"fl-inline\">8\\lambda v^2&gt;0</span>, giving two minima with the same local stiffness.</p><p><b>Interpretation.</b> The potential is unchanged by <span class=\"fl-inline\">\\phi\\mapsto-\\phi</span>, yet each selected classical minimum has a nonzero signed order parameter and is exchanged with the other. This is the classical picture of spontaneous symmetry breaking.</p><p><b>Check.</b> Both minima have energy zero and the barrier has height <span class=\"fl-inline\">\\lambda v^4</span>. An applied bias <span class=\"fl-inline\">-h\\phi</span> for fixed <span class=\"fl-inline\">h&gt;0</span> would lower the positive side, breaking the symmetry explicitly.</p>",
     "heading": "Worked Example 16 - Symmetric law, asymmetric ground state",
     "kind": "example"
    },
@@ -376,6 +376,17 @@ Feynman.add('1-52', 'lessons', [
     "heading": "Concept Check 6",
     "kind": "check",
     "answer": "<p><b>Answer.</b> No. The law may be rotationally invariant while the material chooses one magnetization direction spontaneously. Other directions correspond to symmetry-related states. Crystal anisotropy or a residual field can add explicit breaking, so the real apparatus may contain both effects.</p>"
+   },
+   {
+    "heading": "Worked example - Splitting a degenerate pair",
+    "kind": "example",
+    "body": "<p>Two states <span class=\"fl-inline\">|1\\rangle</span> and <span class=\"fl-inline\">|2\\rangle</span> have energy <span class=\"fl-inline\">E_0</span> in a symmetric model. A weak interaction has zero diagonal entries and a real off-diagonal matrix element <span class=\"fl-inline\">\\delta=3.0\\,\\mathrm{keV}</span> in this basis. Does either energy move?</p><p><b>Solution.</b> Because the original states are degenerate, every normalized superposition is also an eigenstate of the unperturbed Hamiltonian. Find the combinations that diagonalize the new Hamiltonian,</p><span class=\"fl-display\">H=\\begin{pmatrix}E_0&amp;\\delta\\\\\\delta&amp;E_0\\end{pmatrix}.</span><p>Adding or subtracting the two columns gives</p><span class=\"fl-display\">H\\binom{1}{\\pm1}=(E_0\\pm\\delta)\\binom{1}{\\pm1}.</span><p>The normalized eigenstates are <span class=\"fl-inline\">(|1\\rangle\\pm|2\\rangle)/\\sqrt2</span>. The two shifts are <span class=\"fl-inline\">+3.0</span> and <span class=\"fl-inline\">-3.0\\,\\mathrm{keV}</span>, with a <span class=\"fl-inline\">6.0\\,\\mathrm{keV}</span> separation. Reading the diagonal entries before finding the preferred basis would miss the splitting entirely.</p><p><b>Check.</b> The eigenvalues sum to <span class=\"fl-inline\">2E_0</span>, the trace of the original matrix. Their mean has stayed fixed while the degeneracy has been lifted.</p>"
+   },
+   {
+    "heading": "Self-check · Is the sign of a splitting measurable?",
+    "kind": "check",
+    "body": "<p>Replace <span class=\"fl-inline\">\\delta</span> by <span class=\"fl-inline\">-\\delta</span> in the two-state Hamiltonian. Does the measured pair of energies change? What happens to the eigenvectors if the original basis is kept fixed?</p>",
+    "answer": "<p>The unordered energies remain <span class=\"fl-inline\">E_0\\pm|\\delta|</span>. For positive <span class=\"fl-inline\">\\delta</span> the symmetric combination lies higher. For negative <span class=\"fl-inline\">\\delta</span> the antisymmetric combination lies higher. Measuring the energy separation alone cannot identify which combination is higher. A measurement of exchange symmetry could do so if the action of exchange on the two basis states is fixed.</p>"
    }
   ]
  },
