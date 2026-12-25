@@ -295,17 +295,17 @@ Feynman.add('2-39', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A Maxwell element is suddenly held at strain <i>e<sub>0</sub></i>. Find stress history.</p><p><b>Plan.</b> Set <i>de/dt=0</i> after the step in the relaxation equation.</p><p><b>Solution.</b> <i>σ(t)=σ(0)</i><span class=\"fl-inline\">e^{-t/\\tau_R}</span>.</p><p><b>Interpretation.</b> Internal viscous rearrangement removes stress at fixed deformation.</p><p><b>Verification.</b> At long time the stress tends to zero.</p><p><b>Extension.</b> Contrast a Kelvin-Voigt solid at fixed strain.</p>",
+    "body": "<p><b>Problem.</b> A relaxed Maxwell element is suddenly extended to strain <span class=\"fl-inline\">e_0</span> and held there. Find the subsequent stress.</p><p><b>Solution.</b> The series dashpot cannot change its strain instantaneously under a finite stress, so the spring takes the initial extension and <span class=\"fl-inline\">\\sigma(0^+)=Ye_0</span>. After the step <span class=\"fl-inline\">\\dot e=0</span>.</p><span class=\"fl-display\">\\sigma+\\tau_R\\dot\\sigma=0,\\qquad \\sigma(t)=Ye_0e^{-t/\\tau_R},\\qquad \\tau_R=\\eta/Y.</span><p>After one relaxation time only <span class=\"fl-inline\">1/e</span> of the initial stress remains. The dashpot takes over the extension as the spring relaxes.</p><p><b>Check.</b> For a parallel Kelvin–Voigt element <span class=\"fl-inline\">\\sigma=Ye+\\eta\\dot e</span>. Once the strain is held fixed, the dashpot contributes zero and the spring maintains <span class=\"fl-inline\">Ye_0</span>. An ideal instantaneous step would also give an impulse during loading.</p>",
     "heading": "Worked Example 9 - Stress relaxation",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A loading-unloading curve encloses a finite loop. What does its area mean?</p><p><b>Plan.</b> Integrate incremental work per volume over the cycle.</p><p><b>Solution.</b> The dissipated energy density is <i>E<sub>diss</sub>=∮ σ de</i>, positive for a passive material with the physical traversal direction.</p><p><b>Interpretation.</b> Mechanical work becomes heat or internal structural change.</p><p><b>Verification.</b> Stress times strain is energy per volume.</p><p><b>Extension.</b> Predict the effect of cycle frequency in a viscoelastic solid.</p>",
+    "body": "<p><b>Problem.</b> What does the area enclosed by a stress–strain cycle measure? Show one example of how the loss depends on frequency.</p><p><b>Solution.</b> Work per volume increments by <span class=\"fl-inline\">\\sigma\\,de</span>. In a steady closed cycle the stored energy returns to its initial value, so the net area <span class=\"fl-inline\">\\oint\\sigma\\,de</span> is the dissipated energy density. Its units are <span class=\"fl-inline\">\\mathrm{Pa}=\\mathrm{J/m^3}</span>.</p><p><b>Example.</b> For a Kelvin–Voigt solid driven with <span class=\"fl-inline\">e=e_0\\sin\\omega t</span>, the elastic term integrates to zero. The viscous work is</p><span class=\"fl-display\">\\frac{W_{\\rm loss}}{V}=\\eta\\int_0^{2\\pi/\\omega}\\dot e^{\\,2}\\,dt=\\pi\\eta\\omega e_0^2.</span><p>Here doubling the frequency doubles the loss per cycle at fixed strain amplitude. Other relaxation laws can give a different frequency dependence.</p>",
     "heading": "Worked Example 10 - Hysteresis loss",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Why can a brittle cylindrical rod fracture on a slanted or helical surface under torsion?</p><p><b>Plan.</b> Transform pure shear into principal normal stresses.</p><p><b>Solution.</b> Pure shear has equal tensile and compressive principal stresses on directions rotated about forty-five degrees. A tension-sensitive brittle material cracks normal to the tensile direction.</p><p><b>Interpretation.</b> Failure orientation follows local principal stress, not merely the applied torque direction.</p><p><b>Verification.</b> Reversing torque swaps diagonal orientations.</p><p><b>Extension.</b> Contrast a ductile shear-controlled failure.</p>",
+    "body": "<p><b>Problem.</b> Why can a brittle circular rod under torsion fracture on an inclined or helical surface?</p><p><b>Solution.</b> In local axial and circumferential coordinates the surface stress is pure shear. Its principal directions follow from</p><span class=\"fl-display\">\\begin{pmatrix}0&amp;\\tau\\\\\\tau&amp;0\\end{pmatrix}\\binom{1}{\\pm1}=\\pm\\tau\\binom{1}{\\pm1}.</span><p>For positive <span class=\"fl-inline\">\\tau</span> the tensile direction is the <span class=\"fl-inline\">+45^\\circ</span> diagonal, with an equal compression on the other diagonal. A tension-sensitive crack tends to open perpendicular to the tensile direction. Following this geometry around the rod can give a helical trace.</p><p><b>Check.</b> Reversing torque interchanges the diagonals. Ductile failure can follow planes of large shear, producing a more nearly transverse break.</p>",
     "heading": "Worked Example 11 - Brittle torsional fracture",
     "kind": "example"
    },
@@ -358,7 +358,7 @@ Feynman.add('2-39', 'lessons', [
     "body": "<p><b>Question.</b> What is the difference between creep and stress relaxation?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Creep is strain growth at fixed stress; relaxation is stress decay at fixed strain.</p>"
+    "answer": "<p><b>Answer.</b> For creep, hold stress fixed and observe strain over time. For stress relaxation, hold strain fixed and observe stress. A Maxwell element creeps linearly after its initial jump in the first test and relaxes exponentially in the second.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can microscopic spring models be tested by elastic constants?</p>",
