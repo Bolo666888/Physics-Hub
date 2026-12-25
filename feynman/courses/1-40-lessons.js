@@ -210,34 +210,40 @@ Feynman.add('1-40', 'lessons', [
     "answer": "<p>Removing the mean share would leave the mean unchanged. In evaporation, molecules reaching the surface with enough energy to overcome attraction and move outward are favored. Escape consumes energy and leaves the remaining liquid cooler in the absence of compensating heat flow. Collisions restore the high-energy tail as the liquid re-equilibrates.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Speed includes a three-dimensional shell factor and is defined only for nonnegative values. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 7: A Gaussian velocity component and Maxwell speed have the same curve.",
-    "kind": "alert"
+    "body": "<p>A histogram of <span class=\"fl-inline\">v_x</span> for a stationary Maxwell gas peaks at zero. Should a histogram of speed <span class=\"fl-inline\">v</span> in equally wide bins also peak there?</p>",
+    "heading": "Zero component and zero speed",
+    "kind": "check",
+    "answer": "<p>No. Many molecules can have small <span class=\"fl-inline\">v_x</span> while moving rapidly along the other axes. Speed near zero requires all three components to be small. The number of vectors in a narrow shell is proportional to <span class=\"fl-inline\">4\\pi v^2\\,dv</span>. This factor makes the speed density vanish at zero and peak at a positive speed.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> They are different moments or features and have a fixed ordering. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 8: Most-probable, mean, and RMS speeds are interchangeable.",
-    "kind": "alert"
+    "body": "<p>You need three estimates from a Maxwell distribution. Which speed identifies the tallest narrow bin, which gives mean distance traveled per unit time, and which reproduces the mean kinetic energy?</p>",
+    "heading": "Choosing a speed statistic",
+    "kind": "check",
+    "answer": "<p>At equal bin widths the peak gives the most probable speed. Average the speed magnitudes for distance traveled per unit time. Use <span class=\"fl-inline\">\\sqrt{\\langle v^2\\rangle}</span> in <span class=\"fl-inline\">mv^2/2</span> to reproduce the mean kinetic energy. For a Maxwell gas the three values satisfy</p><span class=\"fl-display\">\\sqrt{\\frac{2kT}{m}}&lt;\\sqrt{\\frac{8kT}{\\pi m}}&lt;\\sqrt{\\frac{3kT}{m}}.</span><p>The distinctions persist at any positive temperature in the classical model.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Crossing flux weights larger outward normal velocities. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 9: An effusive beam is an unbiased bulk sample.",
-    "kind": "alert"
+    "body": "<p>Two groups of molecules moving toward a small hole have equal number densities. The first group has twice the normal velocity of the second. In the molecular-flow limit, how many molecules from each group escape in the same short interval?</p>",
+    "heading": "Which molecules reach a small opening?",
+    "kind": "check",
+    "answer": "<p>The first group contributes twice as many. In time <span class=\"fl-inline\">\\Delta t</span>, particles with outward component <span class=\"fl-inline\">v_x</span> can reach the aperture from a slab of thickness <span class=\"fl-inline\">v_x\\Delta t</span>. The count is proportional to <span class=\"fl-inline\">nA v_x\\Delta t</span>. Faster outward motion is overrepresented in the escaping flux compared with the gas inside.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> A harmonic vibration has kinetic and potential quadratic terms, totaling <i>kT</i>. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 10: A vibrational coordinate contributes only kT/2 classically.",
-    "kind": "alert"
+    "body": "<p>A classical bond vibration is modeled by <span class=\"fl-inline\">E=p^2/(2\\mu)+\\kappa x^2/2</span>. How much thermal energy does this one mode store on average?</p>",
+    "heading": "Counting the energy of a vibration",
+    "kind": "check",
+    "answer": "<p>Both terms are quadratic. Motion contributes <span class=\"fl-inline\">kT/2</span> and displacement contributes another <span class=\"fl-inline\">kT/2</span>. Together they give <span class=\"fl-inline\">kT</span> and a heat capacity of <span class=\"fl-inline\">k</span> per molecule in the classical regime. Counting only the kinetic term loses half of the energy.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Classical equipartition is stiffness independent; quantum level spacing causes freeze-out. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 11: Making a classical spring stiff freezes it out.",
-    "kind": "alert"
+    "body": "<p>At fixed temperature the stiffness of a harmonic spring increases by a factor of four. How does the classical mean potential energy change? Why can the quantum prediction differ?</p>",
+    "heading": "A stiffer spring",
+    "kind": "check",
+    "answer": "<p>Classically <span class=\"fl-inline\">\\langle x^2\\rangle=kT/\\kappa</span> falls by a factor of four. Multiplication by <span class=\"fl-inline\">\\kappa/2</span> leaves the mean potential energy at <span class=\"fl-inline\">kT/2</span>. In the quantum model the spacing <span class=\"fl-inline\">\\hbar\\sqrt{\\kappa/\\mu}</span> doubles. If this spacing becomes large compared with <span class=\"fl-inline\">kT</span>, thermal excitation is strongly suppressed.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> It identified a domain boundary and motivated a quantum extension while preserving valid classical limits. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 12: Classical failure erased all kinetic-theory successes.",
-    "kind": "alert"
+    "body": "<p>A diatomic gas obeys <span class=\"fl-inline\">PV=NkT</span> closely but has a lower heat capacity than a fully classical model predicts. Can one measurement agree with kinetic theory while the other exposes its limits?</p>",
+    "heading": "Where classical predictions survive",
+    "kind": "check",
+    "answer": "<p>Yes. The translational states can be close enough in energy for classical statistics to describe pressure. The vibrational spacing of the same molecules can be large compared with <span class=\"fl-inline\">kT</span>, suppressing vibrational heat capacity. Raising the temperature can restore the classical contribution from vibration while the gas remains dilute and the molecules stay intact.</p>"
    },
    {
     "body": "<ul><li>Mastery includes the ability to derive the isothermal barometric density law from hydrostatic balance and the ideal-gas law.</li><li>Mastery includes the ability to interpret scale height and predict its mass and temperature dependence.</li><li>Mastery includes the ability to derive and normalize Boltzmann weights for positions or discrete states.</li><li>Mastery includes the ability to use energy differences, degeneracy, and limiting cases to compare equilibrium populations.</li><li>Mastery includes the ability to explain evaporation and condensation through energy distributions and molecular interactions.</li><li>Mastery includes the ability to distinguish a simple Boltzmann principle from the hard many-body calculations it generates.</li><li>Mastery includes the ability to derive the Gaussian distribution of one velocity component and the Maxwell speed distribution.</li><li>Mastery includes the ability to distinguish most-probable, mean, and root-mean-square speeds.</li><li>Mastery includes the ability to explain flux weighting in effusion and why it differs from bulk sampling.</li><li>Mastery includes the ability to count active quadratic degrees of freedom and predict heat capacities and specific-heat ratios.</li><li>Mastery includes the ability to use quantum level spacings to explain temperature-dependent freeze-out.</li><li>Mastery includes the ability to describe how specific-heat and ultraviolet failures mark the boundary of classical equipartition.</li></ul>",
