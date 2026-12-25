@@ -604,19 +604,22 @@ Feynman.add('3-16', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Continuum-limit derivation",
-   "prompt": "<p>A sequence of finer lattices is meant to represent one free particle.</p><p><b>(a) (3 points)</b> Explain the smoothness and energy-reference assumptions.</p><p><b>(b) (3 points)</b> Derive the second-difference continuum equation.</p><p><b>(c) (3 points)</b> Match its coefficient to the particle mass and check dimensions.</p><p><b>(d) (3 points)</b> Retain the next lattice term and predict when it matters.</p>"
+   "prompt": "<p>A sequence of finer lattices is meant to represent one free particle.</p><p><b>(a) (3 points)</b> Explain the smoothness and energy-reference assumptions.</p><p><b>(b) (3 points)</b> Derive the second-difference continuum equation.</p><p><b>(c) (3 points)</b> Match its coefficient to the particle mass and check dimensions.</p><p><b>(d) (3 points)</b> Retain the next lattice term and predict when it matters.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Unitarity versus diffusion",
-   "prompt": "<p>Two equations share a second spatial derivative but have imaginary and real time coefficients.</p><p><b>(a) (3 points)</b> Identify what each equation evolves.</p><p><b>(b) (3 points)</b> Compare one Fourier mode in time.</p><p><b>(c) (3 points)</b> Use norm behavior to distinguish them.</p><p><b>(d) (3 points)</b> State an experiment or simulation that separates reversible interference from smoothing.</p>"
+   "prompt": "<p>Compare a free particle of mass <span class=\"fl-inline\">m&gt;0</span> with diffusion of a concentration of diffusivity <span class=\"fl-inline\">D&gt;0</span>. Use a periodic line for both equations.</p><p><b>(a) (3 points)</b> Identify what each equation evolves.</p><p><b>(b) (3 points)</b> Compare one Fourier mode in time.</p><p><b>(c) (3 points)</b> Use norm behavior to distinguish them.</p><p><b>(d) (3 points)</b> State an experiment or simulation that separates reversible interference from smoothing.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Discrete-to-continuous normalization",
-   "prompt": "<p>Cell amplitudes <i>C<sub>n</sub></i> describe successively smaller spatial bins.</p><p><b>(a) (3 points)</b> Relate <i>C<sub>n</sub></i> to <i>ψ(x<sub>n</sub>)</i>.</p><p><b>(b) (3 points)</b> Convert the discrete norm into an integral.</p><p><b>(c) (3 points)</b> Determine wavefunction units.</p><p><b>(d) (3 points)</b> Explain why point probability vanishes but density need not.</p>"
+   "prompt": "<p>Cell amplitudes <i>C<sub>n</sub></i> describe successively smaller spatial bins.</p><p><b>(a) (3 points)</b> Relate <i>C<sub>n</sub></i> to <i>ψ(x<sub>n</sub>)</i>.</p><p><b>(b) (3 points)</b> Convert the discrete norm into an integral.</p><p><b>(c) (3 points)</b> Determine wavefunction units.</p><p><b>(d) (3 points)</b> Explain why point probability vanishes but density need not.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
