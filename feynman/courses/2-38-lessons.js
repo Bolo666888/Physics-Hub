@@ -305,12 +305,12 @@ Feynman.add('2-38', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A column has <i>Y=200 GPa</i>, <i>I=5.0×10<sup>−6</sup> m<sup>4</sup></i>, and <i>L=3.0 m</i>, pinned at both ends. Find <i>P<sub>cr</sub></i>.</p><p><b>Plan.</b> Use effective length equal to actual length.</p><p><b>Solution.</b> <i>P<sub>cr</sub>=π<sup>2</sup>YI/L<sup>2</sup>≈1.10 MN</i>.</p><p><b>Interpretation.</b> Instability can occur before material crushing.</p><p><b>Verification.</b> Doubling length would reduce the value to one quarter.</p><p><b>Extension.</b> Fixed-fixed ideal restraint multiplies the load by four.</p>",
+    "body": "<p><b>Problem.</b> A straight, ideal column is pinned at both ends. Given <span class=\"fl-inline\">Y=200\\,\\mathrm{GPa}</span>, <span class=\"fl-inline\">I=5.0\\times10^{-6}\\,\\mathrm{m^4}</span> and <span class=\"fl-inline\">L=3.0\\,\\mathrm m</span>, find the first elastic buckling load.</p><p><b>Solution.</b> A pinned column has zero deflection at both ends. The first mode is proportional to <span class=\"fl-inline\">\\sin(\\pi x/L)</span>. Substitution in <span class=\"fl-inline\">YIw''+Pw=0</span> gives</p><span class=\"fl-display\">P_{\\rm cr}=\\frac{\\pi^2YI}{L^2}=\\frac{\\pi^2(200\\times10^9)(5.0\\times10^{-6})}{3.0^2}\\,\\mathrm N\\simeq1.10\\,\\mathrm{MN}.</span><p><b>Check.</b> Doubling the length reduces the predicted load to one quarter. Ideal fixed ends halve the effective length and raise the original value to about <span class=\"fl-inline\">4.39\\,\\mathrm{MN}</span>. Both comparisons assume the material remains elastic.</p>",
     "heading": "Worked Example 11 - Pinned Euler load",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Compare the Euler loads of equal pinned-pinned, fixed-fixed, and fixed-free columns.</p><p><b>Plan.</b> Use <i>P<sub>cr</sub> ∝ 1/K<sub>e</sub><sup>2</sup></i>.</p><p><b>Solution.</b> Relative to pinned <i>K<sub>e</sub>=1</i>, fixed-fixed <i>K<sub>e</sub>=1/2</i> carries four times the ideal load, while fixed-free <i>K<sub>e</sub>=2</i> carries one quarter.</p><p><b>Interpretation.</b> Connections control stability as strongly as material stiffness.</p><p><b>Verification.</b> More rotational restraint shortens effective length.</p><p><b>Extension.</b> Fixed-pinned gives about <i>1/0.699<sup>2</sup>≈2.05</i> times the pinned load.</p>",
+    "body": "<p><b>Problem.</b> Compare pinned–pinned, fixed–fixed and fixed–free Euler loads for otherwise identical ideal columns. Where does a fixed–pinned column fit?</p><p><b>Solution.</b> Put the effective length <span class=\"fl-inline\">K_eL</span> into Euler’s expression and divide by the pinned–pinned load.</p><span class=\"fl-display\">\\frac{P_{\\rm cr}}{P_{\\rm pinned}}=\\frac{1}{K_e^2}.</span><p>For pinned ends <span class=\"fl-inline\">K_e=1</span>, giving one. For fixed ends <span class=\"fl-inline\">K_e=1/2</span>, giving four. For a cantilever <span class=\"fl-inline\">K_e=2</span>, giving one quarter.</p><p><b>Extension.</b> The fixed–pinned value <span class=\"fl-inline\">K_e\\simeq0.699</span> gives <span class=\"fl-inline\">1/(0.699)^2\\simeq2.05</span>, intermediate between the pinned and fully fixed results.</p>",
     "heading": "Worked Example 12 - Boundary-factor comparison",
     "kind": "example"
    },
@@ -320,7 +320,7 @@ Feynman.add('2-38', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A pinned column has radius of gyration <i>r<sub>g</sub>=√(I/A)=20 mm</i>, <i>Y=200 GPa</i>, and yield stress <i>250 MPa</i>. Estimate the slenderness <i>L/r<sub>g</sub></i> at which Euler average stress equals yield.</p><p><b>Plan.</b> Set <i>π<sup>2</sup>Y/(L/r<sub>g</sub>)<sup>2</sup>=σ<sub>y</sub></i>.</p><p><b>Solution.</b> <i>L/r<sub>g</sub>=π√(Y/σ<sub>y</sub>)≈88.9</i>, corresponding to <i>L≈1.78 m</i>.</p><p><b>Interpretation.</b> Longer columns are governed increasingly by elastic instability; shorter ones approach material yielding or inelastic buckling.</p><p><b>Verification.</b> The ratio is dimensionless and grows with square root of modulus-to-strength ratio.</p><p><b>Extension.</b> Residual stress and code curves make the practical crossover gradual rather than sharp.</p>",
+    "body": "<p><b>Problem.</b> An ideal pinned column has radius of gyration <span class=\"fl-inline\">r_g=\\sqrt{I/A}=20\\,\\mathrm{mm}</span>, modulus <span class=\"fl-inline\">Y=200\\,\\mathrm{GPa}</span> and yield stress <span class=\"fl-inline\">250\\,\\mathrm{MPa}</span>. Estimate the slenderness at which the Euler average stress equals the yield stress.</p><p><b>Solution.</b> Divide <span class=\"fl-inline\">P_{\\rm cr}</span> by area and substitute <span class=\"fl-inline\">I/A=r_g^2</span>. Equating the two stresses gives</p><span class=\"fl-display\">\\sigma_y=\\frac{\\pi^2Y}{(L/r_g)^2},\\qquad \\frac L{r_g}=\\pi\\sqrt{\\frac{200000}{250}}\\simeq88.9.</span><p>Thus <span class=\"fl-inline\">L\\simeq88.9(0.020\\,\\mathrm m)=1.78\\,\\mathrm m</span>.</p><p><b>Check.</b> Increasing <span class=\"fl-inline\">L</span> lowers the elastic instability stress. For shorter columns the elastic formula may predict a stress above yield, outside its assumptions. Imperfections and inelastic response make the actual crossover gradual.</p>",
     "heading": "Worked Example 14 - Buckling slenderness crossover",
     "kind": "example"
    },
@@ -361,16 +361,16 @@ Feynman.add('2-38', 'lessons', [
     "answer": "<p><b>Answer.</b> In <span class=\"fl-inline\">I=\\int y^2\\,dA</span>, material far from the neutral axis contributes most. The flanges put area at large <span class=\"fl-inline\">|y|</span>, while the web holds them apart and carries much of the shear.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Which <i>I</i> belongs in Euler buckling?</p>",
+    "body": "<p><b>Question.</b> Which second moment <span class=\"fl-inline\">I</span> belongs in an Euler buckling calculation?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The smaller second moment for the likely lateral bending plane.</p>"
+    "answer": "<p><b>Answer.</b> Compare <span class=\"fl-inline\">YI/(K_eL)^2</span> for each possible bending mode. When effective lengths match, the smaller principal second moment controls. Bracing can change the effective lengths and switch the governing mode.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why do real columns deflect before the ideal Euler load?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Initial crookedness, eccentric load, residual stress, and imperfect supports break the ideal symmetric straight state.</p>"
+    "answer": "<p><b>Answer.</b> A crooked column or an off-center load already has a bending moment before the ideal bifurcation. The axial load amplifies the existing deflection. Residual stresses and imperfect restraints can shift the response further.</p>"
    }
   ]
  },
