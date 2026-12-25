@@ -350,22 +350,22 @@ Feynman.add('2-41', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Estimate laminar boundary-layer thickness after distance <i>L</i>.</p><p><b>Plan.</b> Balance convection and transverse diffusion.</p><p><b>Solution.</b> <i>δ~√(ν L/V)=L/√(Re<sub>L</sub>)</i>.</p><p><b>Interpretation.</b> The small-viscosity region becomes thin, not absent.</p><p><b>Verification.</b> Higher speed makes it thinner.</p><p><b>Extension.</b> Estimate wall shear scaling <i>η V/δ</i>.</p>",
+    "body": "<p><b>Problem.</b> Estimate the thickness of a developing laminar boundary layer a distance <span class=\"fl-inline\">L</span> from the leading edge. How does its wall shear scale?</p><p><b>Solution.</b> Along the plate the convective acceleration is of order <span class=\"fl-inline\">V^2/L</span>. Across a layer of thickness <span class=\"fl-inline\">\\delta</span> momentum diffuses at a rate of order <span class=\"fl-inline\">\\nu V/\\delta^2</span>. Equating the scales gives</p><span class=\"fl-display\">\\delta\\sim\\sqrt{\\frac{\\nu L}{V}}=\\frac{L}{\\sqrt{\\mathrm{Re}_L}}.</span><p><b>Extension.</b> The near-wall velocity gradient scales as <span class=\"fl-inline\">V/\\delta</span>, so <span class=\"fl-inline\">|\\tau_w|\\sim\\eta V\\sqrt{V/(\\nu L)}</span>. At fixed <span class=\"fl-inline\">L</span> and fluid properties, quadrupling the speed halves the thickness and increases this shear scale eightfold.</p>",
     "heading": "Worked Example 10 - Boundary-layer thickness",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> If <i>δ ∝ √(ν)</i>, estimate <i>ν∂<sub>y</sub><sup>2</sup>v</i>.</p><p><b>Plan.</b> Use <i>∂<sub>y</sub><sup>2</sup>v~ V/δ<sup>2</sup></i>.</p><p><b>Solution.</b> <i>ν V/δ<sup>2</sup></i> remains finite because <i>δ<sup>2</sup> ∝ ν</i>.</p><p><b>Interpretation.</b> Small viscosity can multiply large curvature.</p><p><b>Verification.</b> The balance matches outer inertial scale.</p><p><b>Extension.</b> Explain why dropping viscosity first loses no-slip.</p>",
+    "body": "<p><b>Problem.</b> If a boundary layer thins as <span class=\"fl-inline\">\\sqrt\\nu</span>, what happens to the viscous acceleration <span class=\"fl-inline\">\\nu\\partial_y^2v</span> in the layer?</p><p><b>Solution.</b> The velocity changes by order <span class=\"fl-inline\">V</span> over thickness <span class=\"fl-inline\">\\delta</span>. Use <span class=\"fl-inline\">\\delta^2\\sim\\nu L/V</span> to estimate</p><span class=\"fl-display\">\\nu|\\partial_y^2v|\\sim\\frac{\\nu V}{\\delta^2}\\sim\\frac{\\nu V}{\\nu L/V}=\\frac{V^2}{L}.</span><p>This stays comparable to the outer inertial scale even as viscosity decreases.</p><p><b>Check.</b> At fixed outer distance from the wall the large gradient can disappear as the layer shrinks. Setting <span class=\"fl-inline\">\\nu=0</span> before resolving it removes the highest spatial derivative, so the inviscid outer solution generally cannot satisfy both no penetration and no slip.</p>",
     "heading": "Worked Example 11 - Singular viscous term",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An annular base flow has no radial or axial velocity. Find its general tangential form.</p><p><b>Plan.</b> Use constant torque or solve the azimuthal viscous equation.</p><p><b>Solution.</b> <i>v<sub>θ</sub>=Ar+B/r</i>, with <i>A,B</i> fixed by <i>v<sub>θ</sub>(a)=aΩ<sub>a</sub></i> and <i>v<sub>θ</sub>(b)=bΩ<sub>b</sub></i>.</p><p><b>Interpretation.</b> Rigid rotation and free-vortex-like shear form the basis.</p><p><b>Verification.</b> Co-rotation gives <i>B=0</i>.</p><p><b>Extension.</b> Derive the torque from <i>B</i>.</p>",
+    "body": "<p><b>Problem.</b> A Newtonian fluid fills the gap <span class=\"fl-inline\">a&lt;r&lt;b</span> between cylinders rotating at <span class=\"fl-inline\">\\Omega_a,\\Omega_b</span>. Find the steady purely azimuthal base flow and the transmitted torque for length <span class=\"fl-inline\">l</span>.</p><p><b>Solution.</b> For angular speed <span class=\"fl-inline\">\\Omega=v_\\theta/r</span>, the shear stress is <span class=\"fl-inline\">\\tau_{r\\theta}=\\eta r\\,d\\Omega/dr</span>. Torque balance requires <span class=\"fl-inline\">2\\pi l r^2\\tau_{r\\theta}</span> constant. Thus <span class=\"fl-inline\">\\Omega'</span> is proportional to <span class=\"fl-inline\">r^{-3}</span>, giving <span class=\"fl-inline\">\\Omega=A+B/r^2</span>.</p><span class=\"fl-display\">v_\\theta=Ar+B/r,\\qquad B=\\frac{\\Omega_a-\\Omega_b}{a^{-2}-b^{-2}},\\qquad A=\\Omega_a-\\frac{B}{a^2}.</span><p><b>Check.</b> Substitution gives <span class=\"fl-inline\">\\tau_{r\\theta}=-2\\eta B/r^2</span> and torque magnitude <span class=\"fl-inline\">4\\pi\\eta l|B|</span>, independent of radius. Co-rotation gives <span class=\"fl-inline\">B=0</span> and zero torque.</p>",
     "heading": "Worked Example 12 - Cylindrical Couette profile",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Compare rapidly rotating inner and outer cylinders.</p><p><b>Plan.</b> Track angular momentum of a radially displaced ring.</p><p><b>Solution.</b> Inner-driven profiles can place lower angular momentum outside higher angular momentum, allowing centrifugal exchange and Taylor cells; outer-driven angular momentum often increases outward and is more stable.</p><p><b>Interpretation.</b> Relative speed alone does not set stability.</p><p><b>Verification.</b> The laminar base profiles may look equally simple while their perturbations behave differently.</p><p><b>Extension.</b> Describe the observed sequence to wavy and turbulent states.</p>",
+    "body": "<p><b>Problem.</b> Compare centrifugal stability when only the inner cylinder rotates and when only the outer cylinder rotates. Take the driven angular velocity positive.</p><p><b>Solution.</b> The specific angular momentum of the base flow is <span class=\"fl-inline\">j=rv_\\theta=Ar^2+B</span>. An outward-displaced ring approximately conserves <span class=\"fl-inline\">j</span>. If <span class=\"fl-inline\">j^2</span> decreases outward, it has excess centrifugal acceleration relative to its new surroundings and can move farther out.</p><span class=\"fl-display\">\\frac{d(j^2)}{dr}=4Arj.</span><p>For inner drive <span class=\"fl-inline\">j</span> falls from <span class=\"fl-inline\">a^2\\Omega_a</span> to zero, so <span class=\"fl-inline\">A&lt;0</span>. For outer drive it increases from zero to <span class=\"fl-inline\">b^2\\Omega_b</span>, so <span class=\"fl-inline\">A&gt;0</span>.</p><p><b>Check.</b> This inviscid sign test explains the contrast. Viscosity sets a finite onset threshold in the inner-driven case. With increasing speed, steady Taylor vortices can develop waves and then more irregular motion.</p>",
     "heading": "Worked Example 13 - Taylor instability intuition",
     "kind": "example"
    },
@@ -403,13 +403,13 @@ Feynman.add('2-41', 'lessons', [
     "body": "<p><b>Question.</b> Why is the zero-viscosity limit singular?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Viscosity multiplies the highest derivative and removing it changes differential order and admissible wall conditions.</p>"
+    "answer": "<p><b>Answer.</b> The viscosity multiplies the highest spatial derivative. Dropping it reduces the order of the equation and changes which wall conditions can be imposed. Thin layers can keep <span class=\"fl-inline\">\\nu\\partial_y^2v</span> finite even for very small <span class=\"fl-inline\">\\nu</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why do inner-driven and outer-driven Couette flow have different stability?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Centrifugal stability depends on the radial angular-momentum distribution, not merely relative rotation.</p>"
+    "answer": "<p><b>Answer.</b> Compare <span class=\"fl-inline\">j^2=(rv_\\theta)^2</span> at neighboring radii. An outward decrease favors radial interchange of fluid rings. Pure inner drive has this tendency, while pure outer drive gives an outward increase. Equal speed differences alone cannot distinguish them.</p>"
    }
   ]
  },
