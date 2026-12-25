@@ -604,61 +604,71 @@ Feynman.add('2-38', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Axial bar derivation",
-   "prompt": "<p>A uniform bar carries a small centered tensile force.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A uniform bar carries a small centered tensile force.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Stress versus strength",
-   "prompt": "<p>Two specimens of the same alloy have different cross sections and lengths.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>Two specimens of the same alloy have different cross sections and lengths.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Poisson volume change",
-   "prompt": "<p>A bar undergoes small uniaxial strain <i>ε</i>.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A bar undergoes small uniaxial strain <i>ε</i>.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Hydrostatic compression",
-   "prompt": "<p>An isotropic cube is under pressure <i>p</i> on all faces.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>An isotropic cube is under pressure <i>p</i> on all faces.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Pure shear modulus",
-   "prompt": "<p>A cube is loaded in uniform pure shear.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A cube is loaded in uniform pure shear.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Laterally constrained strain",
-   "prompt": "<p>A block is compressed axially while both transverse strains are zero.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A block is compressed axially while both transverse strains are zero.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Circular-shaft torque",
-   "prompt": "<p>A solid shaft of radius <i>a</i> and length <i>L</i> twists through <i>φ</i>.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A solid shaft of radius <i>a</i> and length <i>L</i> twists through <i>φ</i>.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Torsion energy",
-   "prompt": "<p>A linear torsion bar is slowly twisted by torque.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>A linear torsion bar is slowly twisted by torque.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Torsional wave equation",
-   "prompt": "<p>Twist angle varies along a circular shaft.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>Twist angle varies along a circular shaft.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Seismic wave constants",
-   "prompt": "<p>Both shear and bulk longitudinal speeds and density are measured.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>"
+   "prompt": "<p>Both shear and bulk longitudinal speeds and density are measured.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
