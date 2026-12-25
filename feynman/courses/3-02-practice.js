@@ -688,25 +688,29 @@ Feynman.add('3-02', 'practice', {
    "id": "FRQ-13",
    "page": 21,
    "title": "Photon transition wavelength",
-   "prompt": "<p>An atom makes a downward transition from <i>E<sub>i</sub></i> to <i>E<sub>f</sub></i>.</p><p><b>(a) (3 points)</b> Apply energy conservation to the downward transition and justify why the emitted photon energy is positive.</p><p><b>(b) (3 points)</b> Derive the angular frequency, ordinary frequency, and vacuum wavelength in terms of <i>E<sub>i</sub>-E<sub>f</sub></i>.</p><p><b>(c) (3 points)</b> Show that a common shift of all atomic levels cannot change the line, and state what spectroscopy therefore measures.</p><p><b>(d) (3 points)</b> Reverse the process to absorption, include selection-rule language, and estimate the sign of the leading atomic-recoil correction.</p>"
+   "prompt": "<p>An atom makes a downward transition from <i>E<sub>i</sub></i> to <i>E<sub>f</sub></i>.</p><p><b>(a) (3 points)</b> Apply energy conservation to the downward transition and justify why the emitted photon energy is positive.</p><p><b>(b) (3 points)</b> Derive the angular frequency, ordinary frequency, and vacuum wavelength in terms of <i>E<sub>i</sub>-E<sub>f</sub></i>.</p><p><b>(c) (3 points)</b> Show that a common shift of all atomic levels cannot change the line, and state what spectroscopy therefore measures.</p><p><b>(d) (3 points)</b> Reverse the process to absorption, include selection-rule language, and estimate the sign of the leading atomic-recoil correction.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 21,
    "title": "Bound levels and continuum",
-   "prompt": "<p>A finite attractive potential has several normalizable bound eigenstates and positive-energy scattering states.</p><p><b>(a) (3 points)</b> Contrast the boundary behavior and normalization of a bound eigenstate with those of a positive-energy scattering state.</p><p><b>(b) (3 points)</b> Explain why only selected negative energies admit decaying solutions while continuum solutions remain oscillatory and delta-normalized.</p><p><b>(c) (3 points)</b> Predict how level spacing and spatial extent behave as a bound level approaches the ionization threshold.</p><p><b>(d) (3 points)</b> Make the attractive well shallower until the highest level crosses threshold. Describe the fate of that state and how a continuum resonance might remain.</p>"
+   "prompt": "<p>A finite attractive potential has several normalizable bound eigenstates and positive-energy scattering states.</p><p><b>(a) (3 points)</b> Contrast the boundary behavior and normalization of a bound eigenstate with those of a positive-energy scattering state.</p><p><b>(b) (3 points)</b> Explain why only selected negative energies admit decaying solutions while continuum solutions remain oscillatory and delta-normalized.</p><p><b>(c) (3 points)</b> For a finite one-dimensional well with zero exterior potential, find the tail length as a bound level approaches the threshold. Must its spacing to the next lower level vanish?</p><p><b>(d) (3 points)</b> Make the attractive well shallower until the highest level crosses threshold. Describe the fate of that state and how a continuum resonance might remain.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 22,
    "title": "Absolute energy shift",
-   "prompt": "<p>Every Hamiltonian energy is shifted by a constant <i>C</i>.</p><p><b>(a) (3 points)</b> Represent the energy shift as <i>C</i> times the identity and state why it cannot alter eigenvectors or energy differences.</p><p><b>(b) (3 points)</b> Factor <span class=\"fl-inline\">e^{-iCt/\\hbar}</span> from the full evolution and prove that closed-system probabilities and transition frequencies are unchanged.</p><p><b>(c) (3 points)</b> Explain why forces derived from energy gradients are also unchanged and why this makes the nongravitational energy zero conventional.</p><p><b>(d) (3 points)</b> Contrast a common shift with a Stark shift that moves different levels by different amounts, then note why gravitational coupling requires extra care.</p>"
+   "prompt": "<p>Every Hamiltonian energy is shifted by a constant <i>C</i>.</p><p><b>(a) (3 points)</b> Represent the energy shift as <i>C</i> times the identity and state why it cannot alter eigenvectors or energy differences.</p><p><b>(b) (3 points)</b> Factor <span class=\"fl-inline\">e^{-iCt/\\hbar}</span> from the full evolution and prove that closed-system probabilities and transition frequencies are unchanged.</p><p><b>(c) (3 points)</b> Explain why forces derived from energy gradients are also unchanged and why this makes the nongravitational energy zero conventional.</p><p><b>(d) (3 points)</b> Contrast a common shift with a Stark shift that moves different levels by different amounts, then note why gravitational coupling requires extra care.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 22,
    "title": "Complementary arrangements",
-   "prompt": "<p>A two-path state can be measured with path detectors or with a recombiner revealing phase.</p><p><b>(a) (3 points)</b> Define the path basis and the recombination basis for a balanced two-path state. Explain what physical apparatus implements each question.</p><p><b>(b) (3 points)</b> Calculate the two path probabilities and the two recombination probabilities for a coherent equal-amplitude state of specified phase.</p><p><b>(c) (3 points)</b> Use the differing probability lists to explain why the outcomes are not one joint collection of pre-existing classical values.</p><p><b>(d) (3 points)</b> Introduce a continuously tunable path marker and derive or justify the expected visibility-distinguishability tradeoff.</p>"
+   "prompt": "<p>A two-path state can be measured with path detectors or with a recombiner revealing phase.</p><p><b>(a) (3 points)</b> Define the path basis and the recombination basis for a balanced two-path state. Explain what physical apparatus implements each question.</p><p><b>(b) (3 points)</b> Calculate the two path probabilities and the two recombination probabilities for a coherent equal-amplitude state of specified phase.</p><p><b>(c) (3 points)</b> Can the two lists alone rule out an abstract joint probability table? Use the projectors or a sequence of measurements to explain why these sharp measurements cannot be treated as a single reading of two undisturbed values.</p><p><b>(d) (3 points)</b> Introduce a continuously tunable path marker and derive or justify the expected visibility-distinguishability tradeoff.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
