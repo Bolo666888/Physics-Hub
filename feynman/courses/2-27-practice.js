@@ -610,25 +610,29 @@ Feynman.add('2-27', 'practice', {
    "id": "FRQ-09",
    "page": 18,
    "title": "Electrostatic energy identities",
-   "prompt": "<p><b>(a) [3 points]</b> Write source and field total forms.</p><p><b>(b) [3 points]</b> Sketch their equivalence.</p><p><b>(c) [3 points]</b> State boundary assumptions.</p><p><b>(d) [3 points]</b> Explain why local dynamic equivalence does not follow.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Write source and field total forms.</p><p><b>(b) [3 points]</b> Sketch their equivalence.</p><p><b>(c) [3 points]</b> State boundary assumptions.</p><p><b>(d) [3 points]</b> Explain why local dynamic equivalence does not follow.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Plane-wave energy",
-   "prompt": "<p><b>(a) [3 points]</b> State wave field relations.</p><p><b>(b) [3 points]</b> Find instantaneous <i>u</i> and <i>S</i>.</p><p><b>(c) [3 points]</b> Average a sinusoid.</p><p><b>(d) [3 points]</b> Connect flux to propagation speed.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> State wave field relations.</p><p><b>(b) [3 points]</b> Find instantaneous <i>u</i> and <i>S</i>.</p><p><b>(c) [3 points]</b> Average a sinusoid.</p><p><b>(d) [3 points]</b> Connect flux to propagation speed.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Charging capacitor",
-   "prompt": "<p><b>(a) [3 points]</b> Find stored energy and its rate.</p><p><b>(b) [3 points]</b> Use displacement current for rim <i>B</i>.</p><p><b>(c) [3 points]</b> Find Poynting direction.</p><p><b>(d) [3 points]</b> Integrate flux and compare.</p>"
+   "prompt": "<p>A circular parallel-plate capacitor of radius <span class=\"fl-inline\">a</span> and gap <span class=\"fl-inline\">h\\ll a</span> charges slowly in vacuum. Take <span class=\"fl-inline\">\\mathbf E=E(t)\\hat{\\mathbf z}</span> with <span class=\"fl-inline\">E,\\dot E&gt;0</span>. Neglect fringing and higher-order magnetic energy storage.</p><p><b>(a) (3 points)</b> Find the electric energy in the gap and its rate of change.</p><p><b>(b) (3 points)</b> Use the displacement current to find the magnetic field at the rim.</p><p><b>(c) (3 points)</b> Find the direction and magnitude of the Poynting vector there.</p><p><b>(d) (3 points)</b> Integrate the energy flux and compare with the stored-energy rate.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 19,
    "title": "Coaxial cable power",
-   "prompt": "<p><b>(a) [3 points]</b> Derive radial electric field.</p><p><b>(b) [3 points]</b> Derive azimuthal magnetic field.</p><p><b>(c) [3 points]</b> Find Poynting vector.</p><p><b>(d) [3 points]</b> Integrate to obtain circuit power.</p>"
+   "prompt": "<p>A long, ideal vacuum coaxial line has conductor radii <span class=\"fl-inline\">a&lt;b</span>. The inner conductor is at voltage <span class=\"fl-inline\">V</span> relative to the outer and carries steady current <span class=\"fl-inline\">I</span> along <span class=\"fl-inline\">+z</span>. The outer carries the return current.</p><p><b>(a) (3 points)</b> Derive the radial electric field between conductors.</p><p><b>(b) (3 points)</b> Derive the azimuthal magnetic field.</p><p><b>(c) (3 points)</b> Find the Poynting vector.</p><p><b>(d) (3 points)</b> Integrate over a transverse section to recover the circuit power.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
