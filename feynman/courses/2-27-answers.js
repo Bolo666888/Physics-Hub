@@ -2,7 +2,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 5,
-  "why": "<p>It specifies how the conserved quantity moves through intervening space.</p><p><b>Reasoning path.</b> Ask how a regional change is connected to transport. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Construct a globally constant but locally violating example. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Imagine charge in box A falls by <span class=\"fl-inline\">1\\,\\mathrm C</span> while the charge in a distant box B increases by the same amount. Their sum is fixed. If no current crosses either box, the changes violate local conservation in each box separately.</p>",
   "other": {
    "B": "<p>Density may change when flux crosses the boundary.</p>",
    "C": "<p>A total can remain fixed through disconnected loss and gain.</p>",
@@ -12,7 +12,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Density loss equals outward current divergence.</p><p><b>Reasoning path.</b> Match density change to flux divergence. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Integrate over a fixed volume. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Positive divergence measures net current leaving a small volume per unit volume. Its negative gives the local rate of charge accumulation. Integrating over a fixed volume and applying the divergence theorem gives</p><span class=\"fl-display\">\\frac{d}{dt}\\int_V\\rho\\,dV=-\\oint_{\\partial V}\\mathbf J\\cdot d\\mathbf a.</span>",
   "other": {
    "B": "<p>The sum has mismatched units and types.</p>",
    "C": "<p>The time derivative and units are missing.</p>",
@@ -22,9 +22,9 @@ Feynman.add('2-27', 'answers', {
  "MCQ-03": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Positive signed outward flux lowers enclosed charge.</p><p><b>Reasoning path.</b> Draw the outward normal. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Reverse the current direction. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>With the normal pointing out, the continuity equation sets the enclosed charge rate equal to minus the net outward current. For example, <span class=\"fl-inline\">+2\\,\\mathrm A</span> outward means <span class=\"fl-inline\">dQ/dt=-2\\,\\mathrm{C/s}</span>. Reversing every current reverses that rate.</p>",
   "other": {
-   "B": "<p>The sign is opposite.</p>",
+   "B": "<p>A positive increase would require negative net outward current. The sign convention here makes inflow negative.</p>",
    "C": "<p>No creation is implied.</p>",
    "D": "<p>The integral is explicitly positive.</p>"
   }
@@ -32,29 +32,29 @@ Feynman.add('2-27', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 6,
-  "why": "<p>A local current law avoids relying on frame-specific simultaneity.</p><p><b>Reasoning path.</b> Connect locality to spacetime structure. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Express continuity with four-current. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Suppose two events separated along <span class=\"fl-inline\">x</span> have <span class=\"fl-inline\">\\Delta t=0</span> and <span class=\"fl-inline\">\\Delta x\\ne0</span>. A frame moving along <span class=\"fl-inline\">x</span> assigns them a time difference</p><span class=\"fl-display\">\\Delta t'=-\\frac{\\gamma v\\Delta x}{c^2}.</span><p>The local relation <span class=\"fl-inline\">\\partial_\\mu J^\\mu=0</span> holds in every frame without relying on a simultaneous transfer between distant points.</p>",
   "other": {
    "A": "<p>Units are unrelated to the issue.</p>",
    "B": "<p>They transform events but do not forbid them.</p>",
-   "D": "<p>That is false for separated events.</p>"
+   "D": "<p>For separated events a boost along the separation changes their coordinate-time difference.</p>"
   }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 6,
-  "why": "<p>It equates outward surface flux with the volume integral of divergence.</p><p><b>Reasoning path.</b> Identify the geometry of the boundary. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> State required regularity. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>For a continuously differentiable current in a volume with a piecewise smooth closed boundary, use the divergence theorem with the outward normal.</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf J\\cdot d\\mathbf a=\\int_V\\nabla\\cdot\\mathbf J\\,dV</span><p>A singular source inside calls for a weak formulation or explicit treatment of the singularity.</p>",
   "other": {
    "A": "<p>No quadratic equation is involved.</p>",
    "B": "<p>It does not convert surface to volume.</p>",
-   "D": "<p>The relevant boundary is a closed surface.</p>"
+   "D": "<p>The circulation form of Stokes's theorem relates a line integral to a surface integral of a curl. Here the required volume integrand is a divergence.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Then the integrand must vanish locally, in the appropriate weak sense for singularities.</p><p><b>Reasoning path.</b> Shrink the control volume. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Discuss a point charge distributionally. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>A continuous residual that is positive at a point stays positive throughout some small neighborhood. Its integral there cannot be zero. The same argument excludes a negative value. For a point charge, use <span class=\"fl-inline\">\\rho=q\\delta^3(\\mathbf x-\\mathbf r(t))</span> and <span class=\"fl-inline\">\\mathbf J=\\rho\\dot{\\mathbf r}</span> in the integrated or distributional equation.</p>",
   "other": {
-   "A": "<p>One volume is insufficient.</p>",
+   "A": "<p>Opposing errors in two regions can cancel in one total. Repeating the test on small volumes prevents that cancellation from hiding a local violation.</p>",
    "B": "<p>Local inference uses arbitrary volumes.</p>",
    "D": "<p>Spatially varying fields can satisfy local balance.</p>"
   }
@@ -62,17 +62,17 @@ Feynman.add('2-27', 'answers', {
  "MCQ-07": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The fixed-volume derivative used in the simple balance no longer accounts for material swept by the boundary.</p><p><b>Reasoning path.</b> State whether the volume is fixed. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Invoke Reynolds transport theorem. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>A moving boundary of velocity <span class=\"fl-inline\">\\mathbf w</span> sweeps charge into or out of the volume. The Reynolds transport theorem adds that swept amount to the integral of the local rate, giving the relative-current form</p><span class=\"fl-display\">\\frac{dQ}{dt}=-\\oint_{\\partial V(t)}(\\mathbf J-\\rho\\mathbf w)\\cdot d\\mathbf a .</span><p>A surface moving with a single carrier population encloses a fixed amount when <span class=\"fl-inline\">\\mathbf J=\\rho\\mathbf w</span>.</p>",
   "other": {
    "A": "<p>Relative flux generally remains.</p>",
-   "C": "<p>A transport theorem preserves it.</p>",
+   "C": "<p>Local conservation remains valid. The set of points included in the integral changes with time, which changes how the rate is computed.</p>",
    "D": "<p>A moving surface still has normals.</p>"
   }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Two directional labels require two indices.</p><p><b>Reasoning path.</b> Count what is transported and through which direction. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Contrast energy flux. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>The component <span class=\"fl-inline\">\\Pi_{ij}</span> records transport of the <span class=\"fl-inline\">i</span> component of momentum through a plane normal to <span class=\"fl-inline\">j</span>. This allows sideways transfer as well as normal pressure. Energy is a scalar, so its flux <span class=\"fl-inline\">\\mathbf S</span> requires only the direction of crossing.</p>",
   "other": {
    "A": "<p>Stress and momentum flux are common tensor quantities.</p>",
    "B": "<p>Momentum is a vector.</p>",
@@ -82,7 +82,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Signs and exchange terms depend on what is counted.</p><p><b>Reasoning path.</b> Define the ledger before calculating. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Compare field-only and total subsystems. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Draw a closed surface and label its outward normal. If only field energy is counted, <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span> represents power transferred to matter per volume. Counting both fields and matter cancels that internal exchange, while material energy crossing the surface must still be included.</p>",
   "other": {
    "A": "<p>That must be justified.</p>",
    "B": "<p>Sources and accumulation may be present.</p>",

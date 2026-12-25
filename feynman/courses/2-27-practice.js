@@ -9,51 +9,56 @@ Feynman.add('2-27', 'practice', {
     "Local conservation forbids any density change.",
     "Global constancy always supplies a current.",
     "Local conservation applies only to the whole universe."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
    "prompt": "<p>Which equation expresses local charge conservation?</p>",
    "choices": [
-    "<i>∂<sub>t</sub>ρ+</i> ∇ <i>·</i> <b><i>J</i></b> <i>=0</i>",
-    "<i>ρ+</i> <b><i>J</i></b> <i>=0</i>",
-    "∇ <i>·</i> <b><i>J</i></b> <i>=ρ</i>",
-    "<i>∂<sub>t</sub>ρ=</i> ∇ <i>×</i> <b><i>J</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\partial_t\\rho+\\nabla\\cdot\\mathbf J=0</span>",
+    "<span class=\"fl-inline\">\\rho+\\mathbf J=0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf J=\\rho</span>",
+    "<span class=\"fl-inline\">\\partial_t\\rho=\\nabla\\times\\mathbf J</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>With outward normal, what does positive <i>∮</i> <b><i>J</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i> da</i> mean?</p>",
+   "prompt": "<p>With an outward normal, what does <span class=\"fl-inline\">\\oint_{\\partial V}\\mathbf J\\cdot\\hat{\\mathbf n}\\,da&gt;0</span> imply about signed charge inside a fixed volume?</p>",
    "choices": [
     "Net charge is leaving the volume.",
     "Enclosed charge must increase.",
     "Charge is necessarily created inside.",
     "The current vanishes."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>Why is distant simultaneous disappearance and appearance troublesome in relativity?</p>",
+   "prompt": "<p>A proposed model makes charge disappear here and reappear far away at the same instant, with no intervening current. Why is its appeal to simultaneity problematic in relativity?</p>",
    "choices": [
     "Charge has no units.",
     "Lorentz transformations forbid all distant events.",
     "Distant simultaneity depends on inertial frame.",
     "Every observer agrees on simultaneity."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>What mathematical tool converts surface flux to a volume term?</p>",
+   "prompt": "<p>Which theorem converts a closed outward flux into a volume integral of the current divergence?</p>",
    "choices": [
     "The quadratic formula.",
     "The chain rule.",
     "The divergence theorem.",
     "Stokes's theorem for a line integral only."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-27', 'practice', {
     "Only when the volume is the entire universe.",
     "When it holds for every sufficiently small volume and fields are regular enough.",
     "Only for constant densities."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-27', 'practice', {
     "Boundary motion adds a transport term.",
     "Conservation becomes invalid.",
     "The outward normal ceases to exist."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-27', 'practice', {
     "Momentum has no direction.",
     "Flux is always a scalar.",
     "Each of three momentum components can cross in three spatial directions."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('2-27', 'practice', {
     "Set every divergence to zero.",
     "Ignore matter crossing the surface.",
     "Declare the subsystem and orient the complete boundary."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
