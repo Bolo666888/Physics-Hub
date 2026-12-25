@@ -9,7 +9,8 @@ Feynman.add('1-34', 'practice', {
     "Its extrapolated position after detection",
     "The observer's own position when emission occurred",
     "The earlier source position whose signal reaches the observer at that event"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-34', 'practice', {
     "the second detector-time derivative of apparent transverse position",
     "longitudinal speed alone",
     "the square of source charge velocity"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-34', 'practice', {
     "<i>0.30Δτ</i>",
     "<i>0.70Δτ</i>",
     "<i>Δτ/0.70</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-34', 'practice', {
     "a geometric reparameterization that incorporates changing light-travel time",
     "a quantum probability trajectory",
     "a curve produced by superluminal charge motion"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-34', 'practice', {
     "<i>γ<sup>2</sup></i>",
     "<i>1/γ</i>",
     "<i>1/γ<sup>3</sup></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-34', 'practice', {
     "<i>1.33</i>",
     "<i>1.67</i>",
     "<i>2.50</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('1-34', 'practice', {
     "<i>p=|q|vBR</i>",
     "<i>p=BR/|q|</i>",
     "<i>p=|q|BR</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('1-34', 'practice', {
     "Momentum is always zero in a magnetic field.",
     "The magnetic force is perpendicular to velocity and does no work.",
     "The orbit radius cannot change."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('1-34', 'practice', {
     "<i>γ|q|B/m</i>",
     "<i>|q|B/m</i>",
     "<i>|q|γ m/B</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('1-34', 'practice', {
     "Every pulse is monochromatic.",
     "A narrow periodic pulse requires many high Fourier harmonics.",
     "Magnetic fields directly multiply photon frequency by <i>B</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -131,7 +141,8 @@ Feynman.add('1-34', 'practice', {
     "Perfect opacity at every wavelength",
     "No evidence of magnetic structure",
     "A polarized continuum with morphology consistent with relativistic charges in magnetic fields"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -142,7 +153,8 @@ Feynman.add('1-34', 'practice', {
     "Electric and magnetic vectors are always parallel.",
     "Polarization contains no directional information.",
     "Line-of-sight mixing and propagation effects can rotate or depolarize the signal."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -153,7 +165,8 @@ Feynman.add('1-34', 'practice', {
     "an uncharged particle moves uniformly in vacuum",
     "a photon rests inside a metal",
     "a magnetic field does steady positive work on a charge"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
@@ -164,7 +177,8 @@ Feynman.add('1-34', 'practice', {
     "<i>K/2</i> for every event",
     "unbounded",
     "no greater than approximately <i>K</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -175,7 +189,8 @@ Feynman.add('1-34', 'practice', {
     "changing path length and arrival-time compression",
     "aberration",
     "photon recoil"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
@@ -186,7 +201,8 @@ Feynman.add('1-34', 'practice', {
     "<i>√(1-β<sup>2</sup>)</i>",
     "<i>√((1+β)/(1-β))</i>",
     "<i>1+β<sup>2</sup></i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
@@ -197,7 +213,8 @@ Feynman.add('1-34', 'practice', {
     "<i>0.625</i>",
     "<i>1.600</i>",
     "<i>2.000</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
@@ -208,7 +225,8 @@ Feynman.add('1-34', 'practice', {
     "<i>1-β</i>",
     "<i>1+β<sup>2</sup></i>",
     "<i>β</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
@@ -255,7 +273,8 @@ Feynman.add('1-34', 'practice', {
     "Wavelength alone",
     "Phase <i>ω t-</i><b><i>k</i></b><i>·</i><b><i>r</i></b>",
     "The <i>x</i> component of wave vector alone"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-24",
@@ -266,7 +285,8 @@ Feynman.add('1-34', 'practice', {
     "<i>K<sup>μ</sup>=(c/ω,</i><b><i>k</i></b><i>)</i>",
     "<i>K<sup>μ</sup>=(ω,c</i><b><i>k</i></b><i><sup>2</sup>)</i>",
     "<i>K<sup>μ</sup>=(1/ω,1/</i><b><i>k</i></b><i>)</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-25",
@@ -277,7 +297,8 @@ Feynman.add('1-34', 'practice', {
     "<i>ω k=c</i>",
     "<i>(ω/c)<sup>2</sup>-k<sup>2</sup>=0</i>",
     "<i>ω<sup>2</sup>-k<sup>2</sup>=1</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-26",
@@ -288,7 +309,8 @@ Feynman.add('1-34', 'practice', {
     "<i>λ/|cosα|</i>",
     "<i>λ|sinα|</i>",
     "<i>2πλcosα</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-27",
@@ -299,7 +321,8 @@ Feynman.add('1-34', 'practice', {
     "a failure of telescopes to focus",
     "atmospheric refraction only",
     "the Lorentz-frame dependence of a light ray's measured direction"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-28",
@@ -310,7 +333,8 @@ Feynman.add('1-34', 'practice', {
     "<i>0.0206</i> arcseconds",
     "<i>2060</i> arcseconds",
     "<i>1.0</i> radian"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-29",
@@ -321,7 +345,8 @@ Feynman.add('1-34', 'practice', {
     "Parallax is independent of distance.",
     "Both are exactly the same angular effect.",
     "Aberration is primarily a velocity effect; parallax is a distance-dependent baseline effect."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-30",
@@ -332,7 +357,8 @@ Feynman.add('1-34', 'practice', {
     "<i>Ic</i>",
     "<i>I/c<sup>2</sup></i>",
     "<i>I/c</i>"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-31",
@@ -343,7 +369,8 @@ Feynman.add('1-34', 'practice', {
     "<i>I/c</i>",
     "<i>Ic</i>",
     "zero"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-32",
@@ -366,7 +393,8 @@ Feynman.add('1-34', 'practice', {
     "<i>hλ</i>",
     "<i>hc/λ</i>",
     "<i>λ/h</i>"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-34",
@@ -377,7 +405,8 @@ Feynman.add('1-34', 'practice', {
     "<i>2.48 eV</i>",
     "<i>24.8 eV</i>",
     "<i>248 eV</i>"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-35",
@@ -388,7 +417,8 @@ Feynman.add('1-34', 'practice', {
     "along <i>-x</i> with approximately equal magnitude",
     "perpendicular to <i>x</i>",
     "nowhere because photons have no momentum"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-36",
@@ -399,7 +429,8 @@ Feynman.add('1-34', 'practice', {
     "<i>P<sup>μ</sup>=ℏ K<sup>μ</sup></i>",
     "<i>P<sup>μ</sup>=c<sup>2</sup>K<sup>μ</sup></i>",
     "<i>P<sup>μ</sup>=0</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-37",
@@ -410,7 +441,8 @@ Feynman.add('1-34', 'practice', {
     "<i>± h</i>",
     "<i>±ℏ</i>",
     "<i>±ℏ /2</i>"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-38",
@@ -421,7 +453,8 @@ Feynman.add('1-34', 'practice', {
     "<i>1.50 GeV/c</i>",
     "<i>3.00 GeV/c</i>",
     "<i>10.0 GeV/c</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
@@ -432,7 +465,8 @@ Feynman.add('1-34', 'practice', {
     "<i>511</i>",
     "<i>1.00</i>",
     "<i>2.61×10<sup>5</sup></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-40",
@@ -455,7 +489,8 @@ Feynman.add('1-34', 'practice', {
     "<i>4</i>",
     "<i>6</i>",
     "<i>8</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-42",
@@ -478,7 +513,8 @@ Feynman.add('1-34', 'practice', {
     "<i>2.00</i>",
     "<i>3.00</i>",
     "<i>5.00</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
@@ -489,7 +525,8 @@ Feynman.add('1-34', 'practice', {
     "<i>1200 nm</i>",
     "<i>750 nm</i>",
     "<i>960 nm</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
@@ -500,7 +537,8 @@ Feynman.add('1-34', 'practice', {
     "chases the wavefronts and sees a redshift.",
     "sees no shift at any speed.",
     "measures light speed below <i>c</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
@@ -523,7 +561,8 @@ Feynman.add('1-34', 'practice', {
     "Both are necessarily single spectral lines.",
     "Both can be forward-beamed for relativistic particles, but their trajectory geometries differ.",
     "Both require a magnetic field to do positive work."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
@@ -534,7 +573,8 @@ Feynman.add('1-34', 'practice', {
     "Both may occur in one nebula.",
     "Both transport energy.",
     "One has discrete transition frequencies; the other is broad and can be polarized."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
@@ -545,7 +585,8 @@ Feynman.add('1-34', 'practice', {
     "zero",
     "<i>I/c</i>",
     "<i>Ic</i>"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-50",
@@ -556,25 +597,29 @@ Feynman.add('1-34', 'practice', {
     "Transform frequency but hold wave vector fixed, then set photon momentum to zero.",
     "Add velocities classically and allow measured light speed to change.",
     "Treat each effect as unrelated and choose signs from verbal \"toward\" descriptions."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "FRQ-01",
    "page": 15,
    "title": "Retarded time",
-   "prompt": "<p>A charge follows <i>x(τ)=acosΩτ</i> while moving toward a distant observer with constant line-of-sight speed <i>0.60c</i>.</p><p><b>(a) (3 points)</b> Derive the relation between a source interval <i>dτ</i> and detector interval <i>dt</i>.</p><p><b>(b) (3 points)</b> Express the apparent transverse motion <i>x'(t)</i>, ignoring the constant <i>R<sub>0</sub>/c</i>.</p><p><b>(c) (3 points)</b> Compare its apparent frequency with <i>Ω</i>, before applying internal time dilation.</p><p><b>(d) (3 points)</b> Explain why this geometrical result alone is not the Doppler shift of an atomic proper frequency.</p>"
+   "prompt": "<p>A charge follows <i>x(τ)=acosΩτ</i> while moving toward a distant observer with constant line-of-sight speed <i>0.60c</i>.</p><p><b>(a) (3 points)</b> Derive the relation between a source interval <i>dτ</i> and detector interval <i>dt</i>.</p><p><b>(b) (3 points)</b> Express the apparent transverse motion <i>x'(t)</i>, ignoring the constant <i>R<sub>0</sub>/c</i>.</p><p><b>(c) (3 points)</b> Compare its apparent frequency with <i>Ω</i>, before applying internal time dilation.</p><p><b>(d) (3 points)</b> Explain why this geometrical result alone is not the Doppler shift of an atomic proper frequency.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 15,
    "title": "Apparent curve and beaming",
-   "prompt": "<p>An electron moves in a circle with Lorentz factor <i>γ=200</i>.</p><p><b>(a) (3 points)</b> Explain the light-speed translation used to construct apparent motion.</p><p><b>(b) (3 points)</b> Estimate <i>1-β</i> and the beaming angle in radians and degrees.</p><p><b>(c) (3 points)</b> Explain why a distant observer receives a short pulse once per orbit.</p><p><b>(d) (3 points)</b> State two limitations of interpreting the apparent curve as a literal trajectory.</p>"
+   "prompt": "<p>An electron moves in a circle with Lorentz factor <i>γ=200</i>.</p><p><b>(a) (3 points)</b> Explain the light-speed translation used to construct apparent motion.</p><p><b>(b) (3 points)</b> Estimate <i>1-β</i> and the beaming angle in radians and degrees.</p><p><b>(c) (3 points)</b> Explain why a distant observer receives a short pulse once per orbit.</p><p><b>(d) (3 points)</b> State two limitations of interpreting the apparent curve as a literal trajectory.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Magnetic rigidity",
-   "prompt": "<p>A singly charged electron moves perpendicular to <i>B=1.50 T</i> on a circle of radius <i>R=2.00 m</i>.</p><p><b>(a) (3 points)</b> Derive <i>p=|q|BR</i>.</p><p><b>(b) (3 points)</b> Calculate <i>pc</i> in <i>GeV</i>.</p><p><b>(c) (3 points)</b> Calculate total energy and <i>γ</i>.</p><p><b>(d) (3 points)</b> Explain why the magnet bends but does not replenish radiated energy.</p>"
+   "prompt": "<p>A singly charged electron moves perpendicular to <i>B=1.50 T</i> on a circle of radius <i>R=2.00 m</i>.</p><p><b>(a) (3 points)</b> Derive <i>p=|q|BR</i>.</p><p><b>(b) (3 points)</b> Calculate <i>pc</i> in <i>GeV</i>.</p><p><b>(c) (3 points)</b> Calculate total energy and <i>γ</i>.</p><p><b>(d) (3 points)</b> Explain why the magnet bends but does not replenish radiated energy.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-04",
@@ -587,97 +632,113 @@ Feynman.add('1-34', 'practice', {
    "id": "FRQ-05",
    "page": 16,
    "title": "Pulses and Fourier content",
-   "prompt": "<p>A particle produces identical pulses of width <i>δ t</i> separated by orbital period <i>T</i>, with <i>δ t&lt;&lt; T</i>.</p><p><b>(a) (3 points)</b> Identify the harmonic spacing.</p><p><b>(b) (3 points)</b> Estimate the frequency scale to which appreciable content can extend.</p><p><b>(c) (3 points)</b> Compare the spectrum with a smooth sinusoidal orbit signal.</p><p><b>(d) (3 points)</b> Explain how a diffraction grating can spatially separate components of one short pulse.</p>"
+   "prompt": "<p>A particle produces identical pulses of width <i>δ t</i> separated by orbital period <i>T</i>, with <i>δ t&lt;&lt; T</i>.</p><p><b>(a) (3 points)</b> Identify the harmonic spacing.</p><p><b>(b) (3 points)</b> Estimate the frequency scale to which appreciable content can extend.</p><p><b>(c) (3 points)</b> Compare the spectrum with a smooth sinusoidal orbit signal.</p><p><b>(d) (3 points)</b> Explain how a diffraction grating can spatially separate components of one short pulse.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 16,
    "title": "Cosmic synchrotron diagnosis",
-   "prompt": "<p>An optically thin nebular region shows a featureless continuum, <i>30%</i> linear polarization, and spatially varying polarization angle.</p><p><b>(a) (3 points)</b> Explain why these observations support synchrotron radiation.</p><p><b>(b) (3 points)</b> Infer the simple projected magnetic-field direction from the electric-vector direction.</p><p><b>(c) (3 points)</b> Name three effects that complicate the inference.</p><p><b>(d) (3 points)</b> Propose two additional measurements that distinguish synchrotron radiation from thermal or dust-related continua.</p>"
+   "prompt": "<p>An optically thin nebular region shows a featureless continuum, <i>30%</i> linear polarization, and spatially varying polarization angle.</p><p><b>(a) (3 points)</b> Explain why these observations support synchrotron radiation.</p><p><b>(b) (3 points)</b> Infer the simple projected magnetic-field direction from the electric-vector direction.</p><p><b>(c) (3 points)</b> Name three effects that complicate the inference.</p><p><b>(d) (3 points)</b> Propose two additional measurements that distinguish synchrotron radiation from thermal or dust-related continua.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "Bremsstrahlung target",
-   "prompt": "<p>A <i>10.0 MeV</i> electron beam strikes a tungsten target.</p><p><b>(a) (3 points)</b> Explain the microscopic acceleration and forward beaming.</p><p><b>(b) (3 points)</b> Calculate the ideal shortest photon wavelength.</p><p><b>(c) (3 points)</b> Explain why most photons do not have the endpoint energy.</p><p><b>(d) (3 points)</b> Identify three real-target effects or safety considerations omitted by the simple model.</p>"
+   "prompt": "<p>A <i>10.0 MeV</i> electron beam strikes a tungsten target.</p><p><b>(a) (3 points)</b> Explain the microscopic acceleration and forward beaming.</p><p><b>(b) (3 points)</b> Calculate the ideal shortest photon wavelength.</p><p><b>(c) (3 points)</b> Explain why most photons do not have the endpoint energy.</p><p><b>(d) (3 points)</b> Identify three real-target effects or safety considerations omitted by the simple model.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Longitudinal Doppler derivation",
-   "prompt": "<p>A source with proper frequency <i>f<sub>0</sub></i> approaches directly at speed <i>β c</i>.</p><p><b>(a) (3 points)</b> Derive the arrival-time compression factor.</p><p><b>(b) (3 points)</b> include source time dilation and derive the full Doppler factor.</p><p><b>(c) (3 points)</b> Evaluate frequency and wavelength factors at <i>β=0.80</i>.</p><p><b>(d) (3 points)</b> Show the low-speed limit through first order and explain source-observer reciprocity.</p>"
+   "prompt": "<p>A source with proper frequency <i>f<sub>0</sub></i> approaches directly at speed <i>β c</i>.</p><p><b>(a) (3 points)</b> Derive the arrival-time compression factor.</p><p><b>(b) (3 points)</b> include source time dilation and derive the full Doppler factor.</p><p><b>(c) (3 points)</b> Evaluate frequency and wavelength factors at <i>β=0.80</i>.</p><p><b>(d) (3 points)</b> Show the low-speed limit through first order and explain source-observer reciprocity.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-09",
    "page": 17,
    "title": "Oblique Doppler shift",
-   "prompt": "<p>In <i>S</i>, a light ray propagates at <i>θ=60.0°</i> from <i>+x</i>. Frame <i>S'</i> moves at <i>+0.400c</i>.</p><p><b>(a) (3 points)</b> Derive <i>ω'=γω(1-βcosθ)</i> from phase invariance.</p><p><b>(b) (3 points)</b> Calculate <i>ω'/ω</i>.</p><p><b>(c) (3 points)</b> Decide whether the observer chases or meets the wavefronts and interpret the sign.</p><p><b>(d) (3 points)</b> Calculate the transformed wavelength using the vacuum light relation.</p>"
+   "prompt": "<p>In <i>S</i>, a light ray propagates at <i>θ=60.0°</i> from <i>+x</i>. Frame <i>S'</i> moves at <i>+0.400c</i>.</p><p><b>(a) (3 points)</b> Derive <i>ω'=γω(1-βcosθ)</i> from phase invariance.</p><p><b>(b) (3 points)</b> Calculate <i>ω'/ω</i>.</p><p><b>(c) (3 points)</b> Decide whether the observer chases or meets the wavefronts and interpret the sign.</p><p><b>(d) (3 points)</b> Calculate the transformed wavelength using the vacuum light relation.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-10",
    "page": 17,
    "title": "Wave four-vector",
-   "prompt": "<p>Let <i>K<sup>μ</sup>=(ω/c,k<sub>x</sub>,k<sub>y</sub>,k<sub>z</sub>)</i>.</p><p><b>(a) (3 points)</b> Explain why invariant phase implies <i>K<sup>μ</sup></i> is a four-vector.</p><p><b>(b) (3 points)</b> Write its transformation under an <i>x</i>-directed boost.</p><p><b>(c) (3 points)</b> Prove that a vacuum light wave remains null.</p><p><b>(d) (3 points)</b> Explain why transforming frequency without wave vector would violate relativity.</p>"
+   "prompt": "<p>Let <i>K<sup>μ</sup>=(ω/c,k<sub>x</sub>,k<sub>y</sub>,k<sub>z</sub>)</i>.</p><p><b>(a) (3 points)</b> Explain why invariant phase implies <i>K<sup>μ</sup></i> is a four-vector.</p><p><b>(b) (3 points)</b> Write its transformation under an <i>x</i>-directed boost.</p><p><b>(c) (3 points)</b> Prove that a vacuum light wave remains null.</p><p><b>(d) (3 points)</b> Explain why transforming frequency without wave vector would violate relativity.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Aberration",
-   "prompt": "<p>A ray in <i>S</i> propagates exactly along <i>+y</i>. Frame <i>S'</i> moves at <i>+0.600c</i>.</p><p><b>(a) (3 points)</b> Transform <i>ω,k<sub>x</sub>,k<sub>y</sub></i>.</p><p><b>(b) (3 points)</b> Find <i>θ'</i> measured from <i>+x</i>.</p><p><b>(c) (3 points)</b> Express the tilt away from the transverse direction and verify <i>sinα=β</i>.</p><p><b>(d) (3 points)</b> Explain why classical velocity addition gives only a low-speed approximation.</p>"
+   "prompt": "<p>A ray in <i>S</i> propagates exactly along <i>+y</i>. Frame <i>S'</i> moves at <i>+0.600c</i>.</p><p><b>(a) (3 points)</b> Transform <i>ω,k<sub>x</sub>,k<sub>y</sub></i>.</p><p><b>(b) (3 points)</b> Find <i>θ'</i> measured from <i>+x</i>.</p><p><b>(c) (3 points)</b> Express the tilt away from the transverse direction and verify <i>sinα=β</i>.</p><p><b>(d) (3 points)</b> Explain why classical velocity addition gives only a low-speed approximation.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Annual aberration experiment",
-   "prompt": "<p>Earth's orbital speed is <i>29.8 km s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the maximum aberration angle in radians and arcseconds.</p><p><b>(b) (3 points)</b> Predict the change six months later for a favorable star direction.</p><p><b>(c) (3 points)</b> Distinguish the aberration signature from parallax and proper motion.</p><p><b>(d) (3 points)</b> Design an observing strategy with controls and uncertainties.</p>"
+   "prompt": "<p>Earth's orbital speed is <i>29.8 km s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the maximum aberration angle in radians and arcseconds.</p><p><b>(b) (3 points)</b> Predict the change six months later for a favorable star direction.</p><p><b>(c) (3 points)</b> Distinguish the aberration signature from parallax and proper motion.</p><p><b>(d) (3 points)</b> Design an observing strategy with controls and uncertainties.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Radiation pressure",
-   "prompt": "<p>A <i>5.00 W</i> laser illuminates a normal <i>1.00 cm<sup>2</sup></i> target.</p><p><b>(a) (3 points)</b> Derive absorbed-light force from the driven-charge magnetic-force argument.</p><p><b>(b) (3 points)</b> Calculate intensity and force for a perfect absorber.</p><p><b>(c) (3 points)</b> Calculate force for a perfect mirror.</p><p><b>(d) (3 points)</b> Give a momentum-flux expression for a target with reflectance <i>R</i>, absorptance <i>A</i>, and forward transmittance <i>T</i>.</p>"
+   "prompt": "<p>A <i>5.00 W</i> laser illuminates a normal <i>1.00 cm<sup>2</sup></i> target.</p><p><b>(a) (3 points)</b> Derive absorbed-light force from the driven-charge magnetic-force argument.</p><p><b>(b) (3 points)</b> Calculate intensity and force for a perfect absorber.</p><p><b>(c) (3 points)</b> Calculate force for a perfect mirror.</p><p><b>(d) (3 points)</b> Give a momentum-flux expression for a target with reflectance <i>R</i>, absorptance <i>A</i>, and forward transmittance <i>T</i>.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-14",
    "page": 18,
    "title": "Photon energy-momentum",
-   "prompt": "<p>Consider a <i>400 nm</i> photon.</p><p><b>(a) (3 points)</b> Calculate frequency and angular frequency.</p><p><b>(b) (3 points)</b> Calculate energy in joules and electron-volts.</p><p><b>(c) (3 points)</b> Calculate momentum by two independent formulas.</p><p><b>(d) (3 points)</b> Verify the photon four-momentum invariant and explain the meaning of zero invariant mass.</p>"
+   "prompt": "<p>Consider a <i>400 nm</i> photon.</p><p><b>(a) (3 points)</b> Calculate frequency and angular frequency.</p><p><b>(b) (3 points)</b> Calculate energy in joules and electron-volts.</p><p><b>(c) (3 points)</b> Calculate momentum by two independent formulas.</p><p><b>(d) (3 points)</b> Verify the photon four-momentum invariant and explain the meaning of zero invariant mass.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Emission recoil",
-   "prompt": "<p>An atom of mass <i>3.00×10<sup>−26</sup> kg</i>, initially at rest, emits a <i>3.00 eV</i> photon.</p><p><b>(a) (3 points)</b> Calculate photon momentum and atom recoil speed.</p><p><b>(b) (3 points)</b> Calculate recoil kinetic energy.</p><p><b>(c) (3 points)</b> Compare recoil energy with photon energy and assess the approximation of neglecting recoil in the line energy.</p><p><b>(d) (3 points)</b> Explain how momentum conservation changes if photons are emitted isotropically by a large ensemble.</p>"
+   "prompt": "<p>An atom of mass <i>3.00×10<sup>−26</sup> kg</i>, initially at rest, emits a <i>3.00 eV</i> photon.</p><p><b>(a) (3 points)</b> Calculate photon momentum and atom recoil speed.</p><p><b>(b) (3 points)</b> Calculate recoil kinetic energy.</p><p><b>(c) (3 points)</b> Compare recoil energy with photon energy and assess the approximation of neglecting recoil in the line energy.</p><p><b>(d) (3 points)</b> Explain how momentum conservation changes if photons are emitted isotropically by a large ensemble.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Doppler-shifted photon",
-   "prompt": "<p>A source emits <i>2.50 eV</i> photons directly toward an observer while approaching at <i>0.600c</i>.</p><p><b>(a) (3 points)</b> Calculate observed photon energy and frequency factor.</p><p><b>(b) (3 points)</b> Calculate observed photon momentum.</p><p><b>(c) (3 points)</b> Use <i>P<sup>μ</sup>=ℏ K<sup>μ</sup></i> to explain why energy and momentum share the factor.</p><p><b>(d) (3 points)</b> Calculate the recession values at the same speed and verify reciprocity.</p>"
+   "prompt": "<p>A source emits <i>2.50 eV</i> photons directly toward an observer while approaching at <i>0.600c</i>.</p><p><b>(a) (3 points)</b> Calculate observed photon energy and frequency factor.</p><p><b>(b) (3 points)</b> Calculate observed photon momentum.</p><p><b>(c) (3 points)</b> Use <i>P<sup>μ</sup>=ℏ K<sup>μ</sup></i> to explain why energy and momentum share the factor.</p><p><b>(d) (3 points)</b> Calculate the recession values at the same speed and verify reciprocity.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Synchrotron measurement design",
-   "prompt": "<p>Design a laboratory study of synchrotron radiation versus electron energy at fixed orbit radius.</p><p><b>(a) (3 points)</b> Specify measured and controlled quantities.</p><p><b>(b) (3 points)</b> Predict beaming-angle and characteristic-frequency scalings.</p><p><b>(c) (3 points)</b> Describe plots that test the exponents.</p><p><b>(d) (3 points)</b> Analyze four uncertainties or systematic effects and give mitigations.</p>"
+   "prompt": "<p>Design a laboratory study of synchrotron radiation versus electron energy at fixed orbit radius.</p><p><b>(a) (3 points)</b> Specify measured and controlled quantities.</p><p><b>(b) (3 points)</b> Predict beaming-angle and characteristic-frequency scalings.</p><p><b>(c) (3 points)</b> Describe plots that test the exponents.</p><p><b>(d) (3 points)</b> Analyze four uncertainties or systematic effects and give mitigations.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-18",
    "page": 19,
    "title": "Mechanism comparison",
-   "prompt": "<p>Compare atomic line radiation, synchrotron radiation, and bremsstrahlung.</p><p><b>(a) (3 points)</b> Compare microscopic acceleration or transition mechanisms.</p><p><b>(b) (3 points)</b> Compare expected spectral forms.</p><p><b>(c) (3 points)</b> Compare polarization and angular patterns.</p><p><b>(d) (3 points)</b> Given an unknown cosmic source, propose an evidence table that discriminates the three.</p>"
+   "prompt": "<p>Compare atomic line radiation, synchrotron radiation, and bremsstrahlung.</p><p><b>(a) (3 points)</b> Compare microscopic acceleration or transition mechanisms.</p><p><b>(b) (3 points)</b> Compare expected spectral forms.</p><p><b>(c) (3 points)</b> Compare polarization and angular patterns.</p><p><b>(d) (3 points)</b> Given an unknown cosmic source, propose an evidence table that discriminates the three.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 19,
    "title": "Error diagnosis",
-   "prompt": "<p>A student writes <i>D=1/(1-β)</i>, <i>p<sub>mirror</sub>=I/c</i>, and <i>K<sup>μ</sup>=(ω,</i><b><i>k</i></b><i>)</i> with SI components.</p><p><b>(a) (3 points)</b> Diagnose and repair the Doppler expression.</p><p><b>(b) (3 points)</b> Diagnose and repair the mirror pressure.</p><p><b>(c) (3 points)</b> Diagnose and repair the wave four-vector units.</p><p><b>(d) (3 points)</b> Give a limiting or invariant check for each repair.</p>"
+   "prompt": "<p>A student writes <i>D=1/(1-β)</i>, <i>p<sub>mirror</sub>=I/c</i>, and <i>K<sup>μ</sup>=(ω,</i><b><i>k</i></b><i>)</i> with SI components.</p><p><b>(a) (3 points)</b> Diagnose and repair the Doppler expression.</p><p><b>(b) (3 points)</b> Diagnose and repair the mirror pressure.</p><p><b>(c) (3 points)</b> Diagnose and repair the wave four-vector units.</p><p><b>(d) (3 points)</b> Give a limiting or invariant check for each repair.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Unified relativistic-radiation analysis",
-   "prompt": "<p>An ultrarelativistic electron beam is magnetically bent, then sent into a thin target; detectors measure spectra, angles, and force.</p><p><b>(a) (3 points)</b> Predict synchrotron and bremsstrahlung signatures and their physical origins.</p><p><b>(b) (3 points)</b> Explain how detector motion would transform measured frequency and direction.</p><p><b>(c) (3 points)</b> Relate measured photon energy flux to target momentum transfer.</p><p><b>(d) (3 points)</b> Build a consistency checklist using energy-momentum conservation, phase invariance, units, and model limitations.</p>"
+   "prompt": "<p>An ultrarelativistic electron beam is magnetically bent, then sent into a thin target; detectors measure spectra, angles, and force.</p><p><b>(a) (3 points)</b> Predict synchrotron and bremsstrahlung signatures and their physical origins.</p><p><b>(b) (3 points)</b> Explain how detector motion would transform measured frequency and direction.</p><p><b>(c) (3 points)</b> Relate measured photon energy flux to target momentum transfer.</p><p><b>(d) (3 points)</b> Build a consistency checklist using energy-momentum conservation, phase invariance, units, and model limitations.</p>",
+   "section": "7"
   }
  ],
  "mcqReference": "<p>Use SI units and vacuum propagation. Unless otherwise specified, <span class=\"fl-inline\">S'</span> moves with speed <span class=\"fl-inline\">v</span> in the positive <span class=\"fl-inline\">x</span> direction of <span class=\"fl-inline\">S</span>. Use <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span>.</p>",
