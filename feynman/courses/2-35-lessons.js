@@ -35,6 +35,17 @@ Feynman.add('2-35', 'lessons', [
    {
     "body": "<p>Counting and measuring Zeeman components identifies angular momentum, magnetic moments, <i>g</i>-factors, and microscopic state structure in atomic, molecular, solid-state, and nuclear systems.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-35T-05-15.webp\" alt=\"Quantized States · a magnetic field splits allowed energy levels according to moment projection\"></button><figcaption>A spin-j system has 2j+1 equally spaced magnetic projections and weak-field Zeeman levels.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In a weak field a <span class=\"fl-inline\">j=3/2</span> system has shifts <span class=\"fl-inline\">E_m=mhf_*</span>, where <span class=\"fl-inline\">f_*=12\\,\\mathrm{MHz}</span>. A transverse drive can connect adjacent magnetic substates. How many distinct positive resonance frequencies does this ideal multiplet produce?</p><p>The four energies in units of <span class=\"fl-inline\">h</span> are <span class=\"fl-inline\">-18,-6,6,18</span> MHz. A detector responding to absorbed photons measures a difference between two energies. For any adjacent upward step,</p><span class=\"fl-display\">f_{\\rm abs}=\\frac{E_{m+1}-E_m}{h}=f_*.</span><p>There are three possible adjacent pairs and just one frequency, 12 MHz. Resolving the four projections spatially and resolving transitions spectroscopically answer different questions. The strength of the common line also depends on populations and transition matrix elements.</p>",
+    "heading": "Worked example - Four energy levels and one transition frequency",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A small extra energy <span class=\"fl-inline\">hm^2\\delta</span> shifts each level, with <span class=\"fl-inline\">\\delta=0.20\\,\\mathrm{MHz}</span>. What frequencies separate the three adjacent pairs now?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The additional contribution to a gap is <span class=\"fl-inline\">[(m+1)^2-m^2]\\delta=(2m+1)\\delta</span>. For starting labels <span class=\"fl-inline\">-3/2,-1/2,1/2</span> the shifts are <span class=\"fl-inline\">-0.40,0,+0.40</span> MHz. The three frequencies are 11.60, 12.00 and 12.40 MHz. Seeing them separately also requires sufficiently narrow lines.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-35', 'lessons', [
    {
     "body": "<p>The method measures atomic moments, prepares spin-polarized beams, illustrates quantum measurement, and supplies the state-selection stages of molecular-beam resonance.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-35T-07-14.webp\" alt=\"Stern Gerlach · an inhomogeneous field converts quantized magnetic projection into beam paths\"></button><figcaption>An inhomogeneous field maps discrete moment projections to separated neutral-atom trajectories.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A collimated neutral atomic beam gives a Stern–Gerlach splitting of 2.0 mm at speed <span class=\"fl-inline\">v</span>. A slower part of the same beam travels at <span class=\"fl-inline\">0.80v</span>. With magnet and screen positions fixed, how far apart do those two spots land?</p><p>Inside a magnet of length <span class=\"fl-inline\">L</span> the transit time is <span class=\"fl-inline\">L/v</span>. With force <span class=\"fl-inline\">F_z</span> the exit deflection speed is <span class=\"fl-inline\">F_zL/(m_av)</span>. During the subsequent drift both that speed and the available time contribute a factor <span class=\"fl-inline\">1/v</span>. The deflection accumulated inside the magnet has the same dependence.</p><span class=\"fl-display\">\\frac{s(0.80v)}{s(v)}=\\frac{1}{0.80^2}=1.5625.</span><p>The slower group therefore gives about 3.1 mm separation. A spread in speed broadens each spot even for a perfectly definite magnetic moment projection.</p>",
+    "heading": "Worked example - Separating a speed effect from a magnetic moment",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A narrow velocity selector passes atoms within one percent of the nominal speed. Approximately what fractional spread in deflection does that produce?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>From <span class=\"fl-inline\">s=Cv^{-2}</span> a small change gives <span class=\"fl-inline\">\\Delta s/s\\simeq-2\\Delta v/v</span>. A one percent increase in speed produces about a two percent decrease in deflection. The corresponding slow edge lands about two percent farther out.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-35', 'lessons', [
    {
     "body": "<p>Molecular-beam resonance measures moments and hyperfine constants, underlies atomic clocks and magnetic resonance methods, and provides a clean example of preparation, coherent manipulation, and state-selective detection.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-35T-09-14.webp\" alt=\"Rabi Beam · an inhomogeneous field converts quantized magnetic projection into beam paths\"></button><figcaption>State-selecting magnets, a uniform bias region, transverse drive, and an exit analyzer produce a resonance dip.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In a two-state molecular-beam experiment the resonant Rabi angular frequency is <span class=\"fl-inline\">\\Omega_1</span>. The applied frequency misses resonance by an angular detuning <span class=\"fl-inline\">\\Delta=\\Omega_1</span>. Can changing the time in the field give a complete flip?</p><p>The generalized oscillation rate is <span class=\"fl-inline\">\\Omega_{\\rm eff}=\\sqrt{\\Omega_1^2+\\Delta^2}=\\sqrt2\\,\\Omega_1</span>. Substitute this into the transition law before optimizing the time.</p><span class=\"fl-display\">P_{\\rm flip}=\\tfrac12\\sin^2\\left(\\frac{\\sqrt2\\Omega_1\\tau}{2}\\right).</span><p>The first maximum occurs at <span class=\"fl-inline\">\\tau=\\pi/(\\sqrt2\\Omega_1)</span> and reaches only <span class=\"fl-inline\">1/2</span>. Detuning changes the oscillation rate and restricts the size of the transition. Slowing the beam can change the pulse duration but cannot remove this ceiling.</p>",
+    "heading": "Worked example - Why waiting longer cannot fix a detuned drive",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The driving field amplitude is doubled at the same detuning. What is the new maximum probability if the interaction time can be adjusted?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The Rabi frequency doubles to <span class=\"fl-inline\">2\\Omega_1</span>, while <span class=\"fl-inline\">\\Delta</span> remains equal to the original <span class=\"fl-inline\">\\Omega_1</span>. The prefactor is now <span class=\"fl-inline\">4/(4+1)=0.80</span>. Choose a duration that makes the sine squared one. A complete resonant flip still requires zero detuning in this ideal constant-drive model.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-35', 'lessons', [
    {
     "body": "<p>Susceptibility versus temperature reveals moment density and effective moment, separates paramagnetic from ordered phases, and supplies the entropy reservoir used in magnetic refrigeration.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-35T-10-14.webp\" alt=\"Curie Paramagnetism · temperature and field control alignment, susceptibility, entropy, and hysteresis\"></button><figcaption>Boltzmann population imbalance gives Curie response at small B/T and saturation at large B/T.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A collection of independent two-state moments has energies <span class=\"fl-inline\">-\\mu B</span> and <span class=\"fl-inline\">+\\mu B</span>. A measurement finds 75 percent aligned with the field and 25 percent opposed. What is the ratio <span class=\"fl-inline\">\\mu B/(k_BT)</span>, and how close is the material to saturation?</p><p>The ratio of the two populations is three. Since the gap is <span class=\"fl-inline\">2\\mu B</span>, the Boltzmann weights give</p><span class=\"fl-display\">3=e^{2\\mu B/(k_BT)},\\qquad \\frac{\\mu B}{k_BT}=\\tfrac12\\ln3\\simeq0.549.</span><p>Each aligned moment contributes <span class=\"fl-inline\">+\\mu</span> and each opposed moment contributes <span class=\"fl-inline\">-\\mu</span>. Relative to full alignment the magnetization is <span class=\"fl-inline\">0.75-0.25=0.50</span>. Substitution in the exact hyperbolic tangent gives the same answer. The linear weak-field formula would give 0.549, an appreciable overestimate.</p>",
+    "heading": "Worked example - Inferring temperature from a population count",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The field stays fixed while the absolute temperature halves. What fraction of saturation does the exact two-state model now predict?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The exponent in the population ratio doubles, so the ratio is now <span class=\"fl-inline\">3^2=9</span>. Nine aligned moments for every opposed one give <span class=\"fl-inline\">(9-1)/(9+1)=0.80</span> of saturation. The magnetization increase slows as the opposed population runs out.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-35', 'lessons', [
    {
     "body": "<p>Adiabatic demagnetization reaches millikelvin temperatures with electronic moments and, in staged nuclear demagnetization, much lower spin temperatures for low-temperature physics.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-35T-12-16.webp\" alt=\"Adiabatic Demagnetization · temperature and field control alignment, susceptibility, entropy, and hysteresis\"></button><figcaption>Isothermal magnetization followed by isolated quasi-static demagnetization transfers entropy and cools a salt.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Model weak residual interactions in a paramagnet by an effective field <span class=\"fl-inline\">B_{\\rm eff}=\\sqrt{B^2+B_{\\rm int}^2}</span> with <span class=\"fl-inline\">B_{\\rm int}=0.030\\,\\mathrm T</span>. The salt starts at 1.20 K in 1.20 T. Estimate its final temperature after an ideal isolated, reversible sweep to zero applied field, using this model for the spin entropy.</p><p>Fixed spin entropy means fixed <span class=\"fl-inline\">B_{\\rm eff}/T</span>. The initial effective field is essentially 1.20 T and the final effective field is 0.030 T. Thus</p><span class=\"fl-display\">T_f=T_i\\frac{B_{\\rm int}}{\\sqrt{B_i^2+B_{\\rm int}^2}}\\simeq0.030\\,\\mathrm K.</span><p>Even a zero applied field leaves a scale for the energy splitting in this simplified estimate. Internal ordering, heat leaks and additional heat capacities can change the actual endpoint.</p>",
+    "heading": "Worked example - Diagnosing a limit to magnetic cooling",
+    "kind": "example"
+   },
+   {
+    "body": "<p>As the applied field falls from 0.030 T to zero, by what factor does the temperature change in this model?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The effective field falls from <span class=\"fl-inline\">\\sqrt2 B_{\\rm int}</span> to <span class=\"fl-inline\">B_{\\rm int}</span>. The temperature becomes <span class=\"fl-inline\">1/\\sqrt2</span> of its previous value. The last reduction of the applied field has much less effect than the ideal noninteracting law using <span class=\"fl-inline\">B</span> alone would predict.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-35', 'lessons', [
    {
     "body": "<p>NMR provides field calibration, molecular spectroscopy, materials characterization, and the physical basis of magnetic-resonance imaging, while the chapter's apparatus illustrates direct resonant power absorption.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-35T-14-22.webp\" alt=\"Nmr Resonance · B · torque makes the moment precess; resonance occurs when drive matches Larmor rate\"></button><figcaption>A transverse radiofrequency field drives nuclear transitions and changes absorbed power at the Larmor condition.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two small samples containing the same kind of nucleus lie 5.0 cm apart along a magnet’s axis. Their resonance frequencies differ by 2.13 kHz. Use <span class=\"fl-inline\">|\\gamma_n|/(2\\pi)=42.6\\,\\mathrm{MHz/T}</span> and assume equal chemical environments. What mean field gradient do they sample?</p><p>Subtract the two frequency equations. A common offset in the reference frequency drops out.</p><span class=\"fl-display\">|\\Delta B|=\\frac{2.13\\times10^3\\,\\mathrm{Hz}}{42.6\\times10^6\\,\\mathrm{Hz/T}}=5.0\\times10^{-5}\\,\\mathrm T.</span><p>Dividing by <span class=\"fl-inline\">0.050\\,\\mathrm m</span> gives a mean gradient magnitude of <span class=\"fl-inline\">1.0\\,\\mathrm{mT/m}</span>. The given calibration already uses cycles per second, so no additional factor of <span class=\"fl-inline\">2\\pi</span> is needed.</p>",
+    "heading": "Worked example - Using a split resonance to measure a field difference",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Both samples are moved together by 1 cm along a region of exactly constant gradient. What happens to the splitting and to the center frequency?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The two sites experience equal changes of field because they move the same distance through a constant gradient. The separation in frequency stays at 2.13 kHz. The common field shift has magnitude <span class=\"fl-inline\">10\\,\\mu\\mathrm T</span>, so the center frequency shifts by 426 Hz with sign set by the motion relative to the gradient.</p>"
    }
   ]
  },
@@ -299,10 +365,10 @@ Feynman.add('2-35', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Why does a weak field create <i>2j+1</i> lines rather than continuously many?</p>",
+    "body": "<p><b>Question.</b> Why can a weak field split a level of angular momentum <i>j</i> into <i>2j+1</i> magnetic sublevels?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> A component measurement has only the allowed <i>m</i> values; linear Zeeman energy maps those discrete projections to discrete energies.</p>"
+    "answer": "<p><b>Answer.</b> The magnetic quantum number <i>m</i> runs from <i>−j</i> to <i>j</i> in steps of one. A nonzero linear Zeeman shift makes the energy different for each of those projections. Observed spectral lines depend on the energy differences and which transitions are allowed. Several transitions can share one frequency.</p>"
    },
    {
     "body": "<p><b>Question.</b> Can a perfectly uniform magnetic field separate a neutral Stern-Gerlach beam?</p>",
