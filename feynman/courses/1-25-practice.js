@@ -670,5 +670,6 @@ Feynman.add('1-25', 'practice', {
    "title": "Integrated inverse problem",
    "prompt": "<p>A series RLC circuit has a resonance at <i>f<sub>0</sub>=1.00 kHz</i>. Its half-power frequencies are <i>950 Hz</i> and <i>1050 Hz</i>. The inductance is <i>L=10.0 mH</i>.</p><p><b>(a) (3 points)</b> Estimate <i>Q</i> and angular bandwidth.</p><p><b>(b) (3 points)</b> Calculate <i>C</i> and series resistance <i>R</i> using the light-damping series-RLC relations.</p><p><b>(c) (3 points)</b> Predict the amplitude ringdown factor after ten natural periods.</p><p><b>(d) (3 points)</b> Explain how frequency-sweep and ringdown estimates of <i>Q</i> could disagree, and give a plan for checking linearity and measurement loading.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use peak phasors with time dependence <span class=\"fl-inline\">e^{i\\omega t}</span>. Impedance calculations assume sinusoidal steady state. Unless stated otherwise, components are ideal and linear, and systems are stable.</p>"
 });

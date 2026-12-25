@@ -670,5 +670,6 @@ Feynman.add('1-21', 'practice', {
    "title": "Synthesis and limits",
    "prompt": "<p>A lightly damped laboratory oscillator is released from measured <i>x<sub>0</sub>,v<sub>0</sub></i>, then driven near its natural frequency. Its response grows, levels off, and its peak frequency shifts slightly when drive amplitude is doubled.</p><p><b>(a) (3 points)</b> Separate the roles of the homogeneous response, particular response, and initial conditions.</p><p><b>(b) (3 points)</b> Explain growth and leveling through energy input and loss.</p><p><b>(c) (3 points)</b> Interpret the amplitude-dependent frequency shift and name a suitable model extension.</p><p><b>(d) (3 points)</b> Give a complete evidence plan-including phase, residuals, parameter uncertainty, and an independent check-to decide whether the extended model is adequate.</p>"
   }
- ]
+ ],
+ "reference": "<p>Measure displacement from equilibrium at <span class=\"fl-inline\">x=0</span>. Use radians per second for angular frequency unless the problem gives a different convention.</p>"
 });

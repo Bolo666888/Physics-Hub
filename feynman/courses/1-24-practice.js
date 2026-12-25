@@ -670,5 +670,6 @@ Feynman.add('1-24', 'practice', {
    "title": "Transient synthesis",
    "prompt": "<p>Compare ideal mechanical energy exchange, damped mechanical ringdown, and switched series RLC response.</p><p><b>(a) (3 points)</b> Map state variables, energy stores, loss, and characteristic roots.</p><p><b>(b) (3 points)</b> Explain continuity at mechanical release and electrical switching.</p><p><b>(c) (3 points)</b> Connect <i>Q</i>, decay time, frequency width, overshoot, and changing resistance.</p><p><b>(d) (3 points)</b> Give a complete measurement and model-validation checklist, including why RC/RL are extensions rather than substitutes.</p>"
   }
- ]
+ ],
+ "reference": "<p>Assume linear components and finite changes at switching unless the question states otherwise. For oscilloscope traces, use the voltage and time scales given in the problem.</p>"
 });
