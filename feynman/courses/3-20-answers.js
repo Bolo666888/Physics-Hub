@@ -402,101 +402,101 @@ Feynman.add('3-20', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Both operations are exponentials of the same generator, so their exponents add and the arguments shift by <i>a+b</i>. Deeper check: Check the composition directly by acting on an arbitrary function.</p>",
+  "why": "<p>Apply the first shift to a function and then evaluate the result at <span class=\"fl-inline\">x-b</span>.</p><span class=\"fl-display\">(T(b)T(a)f)(x)=f((x-b)-a)=f(x-(a+b)).</span><p>Both exponentials use the same generator, so <span class=\"fl-inline\">T(b)T(a)=T(a+b)</span>. In particular <span class=\"fl-inline\">b=-a</span> recovers the input.</p>",
   "other": {
-   "A": "<p>Group parameters add for successive spatial displacements.</p>",
-   "C": "<p>Subtraction would require the second translation to have the opposite sign.</p>",
-   "D": "<p>Any operator commutes with itself, so collinear translations compose simply.</p>"
+   "A": "<p>The product of two displacements has units of area. It also incorrectly vanishes if one shift is zero.</p>",
+   "C": "<p>Subtracting <span class=\"fl-inline\">b</span> from the net displacement would describe a second shift in the reverse direction.</p>",
+   "D": "<p>Repeated shifts along the same line form a group, and the common generator commutes with itself.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Independent infinitesimal translations along x, y, and z supply the three gradient components. Deeper check: Extend the rule to total momentum of N particles.</p>",
+  "why": "<p>Compare <span class=\"fl-inline\">\\psi(\\mathbf r-\\mathbf a)</span> with the operator expansion for a small vector displacement. Matching the coefficient of each component of <span class=\"fl-inline\">\\mathbf a</span> gives <span class=\"fl-inline\">\\mathbf p=-i\\hbar\\nabla</span>.</p><p>For <span class=\"fl-inline\">N</span> particles a common translation changes every position, so the generator is</p><span class=\"fl-display\">\\mathbf P=-i\\hbar\\sum_{j=1}^{N}\\nabla_j.</span><p>One derivative per coordinate reproduces the full first-order Taylor change.</p>",
   "other": {
-   "A": "<p>The Laplacian enters kinetic energy and loses directional sign.</p>",
-   "B": "<p>The cross product generates rotations, not translations.</p>",
-   "D": "<p>Coordinate multiplication is not sensitive to phase gradients.</p>"
+   "A": "<p>This scalar operator is the square of the momentum magnitude.</p>",
+   "B": "<p>The cross product generates rotations about the origin and has units of angular momentum.</p>",
+   "D": "<p>A position multiplier cannot reproduce the directional derivative of an arbitrary packet.</p>"
   }
  },
  "MCQ-43": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Equal probabilities for <i>+</i>ℏ <i>k</i> and <i>-</i>ℏ <i>k</i> cancel in the signed mean while leaving nonzero variance. Deeper check: Compute the momentum variance of the standing wave.</p>",
+  "why": "<p>In the periodic box the two modes are orthogonal and have weights <span class=\"fl-inline\">1/2</span> each. Their signed mean is <span class=\"fl-inline\">(\\hbar k-\\hbar k)/2=0</span>. Both outcomes have the same squared magnitude.</p><span class=\"fl-display\">(\\Delta p)^2=\\langle p^2\\rangle-\\langle p\\rangle^2=\\hbar^2 k^2.</span><p>The particle has nonzero mean kinetic energy even though its mean momentum vanishes.</p>",
   "other": {
-   "B": "<p>Reality does not delete the negative-momentum component.</p>",
-   "C": "<p>Expectation averages signed outcomes rather than adding their magnitudes.</p>",
-   "D": "<p>The Hermitian momentum expectation is real.</p>"
+   "B": "<p>The negative traveling component has the same weight as the positive component.</p>",
+   "C": "<p>Adding magnitudes ignores both the relative signs of the eigenvalues and their probability weights.</p>",
+   "D": "<p>The momentum operator includes <span class=\"fl-inline\">-i\\hbar</span> and has real eigenvalues on these periodic modes.</p>"
   }
  },
  "MCQ-44": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Requiring <i>e<sup>ikL</sup>=1</i> gives <i>kL=2π n</i> and <i>p=</i>ℏ <i>k</i>. Deeper check: Explain how a different boundary phase changes the allowed momentum sequence.</p>",
+  "why": "<p>For <span class=\"fl-inline\">e^{ikx}</span>, periodicity requires <span class=\"fl-inline\">e^{ikL}=1</span>. The phase can wind through any integer number of complete turns, so <span class=\"fl-inline\">p_n=2\\pi n\\hbar/L</span> with <span class=\"fl-inline\">n\\in\\mathbb Z</span>.</p><p>Replacing periodicity by <span class=\"fl-inline\">\\psi(L)=e^{i\\gamma}\\psi(0)</span> shifts the sequence to <span class=\"fl-inline\">(2\\pi n+\\gamma)\\hbar/L</span> without changing the spacing.</p>",
   "other": {
-   "A": "<p>The proposed expression has incorrect momentum dimensions.</p>",
-   "B": "<p>Periodic equality quantizes the accumulated phase.</p>",
-   "C": "<p>Integer phase windings allow infinitely many nonzero momenta.</p>"
+   "A": "<p>Momentum is action divided by length. Increasing the box size reduces the separation of allowed momenta.</p>",
+   "B": "<p>A general real wavenumber fails the endpoint phase condition.</p>",
+   "C": "<p>Any integer winding returns to the same complex value at the end of the interval.</p>"
   }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Use <i>[A,BC]=[A,B]C+B[A,C]</i>: each of the two p factors contributes <i>i</i>ℏ <i>p</i>. Deeper check: Use the result to derive <i>d</i>⟨ <i>x</i>⟩<i>/dt</i> for a standard kinetic Hamiltonian.</p>",
+  "why": "<p>Commute <span class=\"fl-inline\">x</span> past each factor of <span class=\"fl-inline\">p</span> using <span class=\"fl-inline\">[x,p]=i\\hbar I</span>.</p><span class=\"fl-display\">[x,p^2]=[x,p]p+p[x,p]=2i\\hbar p.</span><p>With <span class=\"fl-inline\">H=p^2/(2m)+V(x)</span> the potential commutes with <span class=\"fl-inline\">x</span>. Hence <span class=\"fl-inline\">\\langle[x,H]\\rangle/(i\\hbar)=\\langle p\\rangle/m</span>, which gives the rate of change of the mean position.</p>",
   "other": {
-   "A": "<p>The result must be linear in p because both product terms leave one p.</p>",
-   "B": "<p>Even powers of a noncommuting operator generally remain noncommuting.</p>",
-   "C": "<p>No relation converts the remaining momentum factors into x in this calculation.</p>"
+   "A": "<p>Each elementary commutator replaces one momentum factor with a scalar, leaving just one momentum in each term.</p>",
+   "B": "<p>Both elementary commutators enter with the same sign, so their contributions add.</p>",
+   "C": "<p>Applying the commutator to a wavefunction leaves its first derivative. Multiplication by position would give a different operation.</p>"
   }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 17,
-  "why": "<p>A z-rotation shifts the azimuthal coordinate, so its infinitesimal generator differentiates with respect to <i>φ</i>. Deeper check: Apply <i>L<sub>z</sub></i> to <i>e<sup>imφ</sup></i> and identify the eigenvalue.</p>",
+  "why": "<p>A turn about <span class=\"fl-inline\">z</span> changes the azimuth <span class=\"fl-inline\">\\phi</span> while preserving <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">\\theta</span>. The active rotation of the orbital has argument <span class=\"fl-inline\">\\phi-\\delta</span>, giving <span class=\"fl-inline\">L_z=-i\\hbar\\partial_\\phi</span>.</p><span class=\"fl-display\">L_z e^{im\\phi}=m\\hbar e^{im\\phi}.</span><p>Single-valued orbital functions return to themselves under <span class=\"fl-inline\">\\phi\\to\\phi+2\\pi</span>, so <span class=\"fl-inline\">m</span> is integral.</p>",
   "other": {
-   "A": "<p>Radial differentiation generates changes in size, not z-axis rotations.</p>",
-   "C": "<p>Quantum projection is an operator and not multiplication by a classical direction cosine.</p>",
-   "D": "<p>The second derivative has eigenvalue <i>m<sup>2</sup></i>ℏ<i><sup>2</sup></i> and represents the squared component.</p>"
+   "A": "<p>Differentiating radius would change a spherically symmetric radial function under a rotation.</p>",
+   "C": "<p>Multiplication by a polar cosine generally mixes different orbital multiplets and does not yield the azimuthal eigenvalue.</p>",
+   "D": "<p>The second derivative with this coefficient gives <span class=\"fl-inline\">L_z^2</span> and loses the sign of <span class=\"fl-inline\">m</span>.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 17,
-  "why": "<p><i>L<sup>2</sup></i> commutes with every component, while distinct Cartesian components do not commute. Deeper check: Explain why specifying <i>l,m</i> does not specify sharp <i>L<sub>x</sub></i> and <i>L<sub>y</sub></i>.</p>",
+  "why": "<p>The angular momentum algebra gives <span class=\"fl-inline\">[L^2,L_z]=0</span>. The kets <span class=\"fl-inline\">|\\ell,m\\rangle</span> therefore carry sharp values <span class=\"fl-inline\">\\hbar^2\\ell(\\ell+1)</span> and <span class=\"fl-inline\">m\\hbar</span>.</p><p>For <span class=\"fl-inline\">\\ell&gt;0</span> the transverse second moments sum to <span class=\"fl-inline\">\\hbar^2[\\ell(\\ell+1)-m^2]&gt;0</span> and the transverse means vanish. By axial symmetry both transverse components have nonzero spread.</p>",
   "other": {
-   "A": "<p>Equal units do not imply operator compatibility.</p>",
-   "C": "<p>Nonzero l does not remove the component commutators.</p>",
-   "D": "<p>The angle-coordinate issue is subtler and <i>φ</i> is not a simple jointly sharp partner here.</p>"
+   "A": "<p>The commutator is <span class=\"fl-inline\">i\\hbar L_z</span>, so the two components have no complete common eigenbasis across all multiplets.</p>",
+   "C": "<p>Simultaneously sharp Cartesian components would require all three to annihilate the state, leaving only <span class=\"fl-inline\">\\ell=0</span>.</p>",
+   "D": "<p>Selecting a precise angle requires superposing angular waves. The angular Laplacian differentiates the azimuthal dependence.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The spatial s-state has zero orbital angular momentum, but electron spin remains a two-state intrinsic degree of freedom. Deeper check: Describe how a magnetic interaction can distinguish the two contributions.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\ell=0</span> the spatial wavefunction is unchanged by orbital rotations. The spin state can still be spin up or spin down along a chosen axis, with <span class=\"fl-inline\">S^2=3\\hbar^2/4</span>.</p><p>A magnetic interaction proportional to <span class=\"fl-inline\">L_z+g_s S_z</span> then produces a spin-dependent splitting even though the orbital term vanishes.</p>",
   "other": {
-   "B": "<p>For l=0, orbital <i>L<sup>2</sup></i> is zero.</p>",
-   "C": "<p>A component cannot be nonzero sharply when the total orbital magnitude is zero.</p>",
-   "D": "<p>The s label classifies only the orbital part and says nothing about intrinsic spin.</p>"
+   "B": "<p>Substituting <span class=\"fl-inline\">\\ell=0</span> into <span class=\"fl-inline\">\\ell(\\ell+1)\\hbar^2</span> gives exactly zero.</p>",
+   "C": "<p>The only allowed magnetic projection is <span class=\"fl-inline\">m=0</span>. A nonzero component is also incompatible with a zero sum of component squares.</p>",
+   "D": "<p>The letter <span class=\"fl-inline\">s</span> describes the orbital function and places no such restriction on the electron's intrinsic spin.</p>"
   }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The commutator of the potential with momentum yields the expectation of the negative gradient, the force. Deeper check: Derive both first-moment equations from canonical commutators.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">\\dot{\\langle A\\rangle}=(i/\\hbar)\\langle[H,A]\\rangle</span> for an observable without explicit time dependence. Acting on a test function gives <span class=\"fl-inline\">[V,p]\\psi=i\\hbar V'\\psi</span>. The kinetic term commutes with <span class=\"fl-inline\">p</span>.</p><span class=\"fl-display\">\\frac{d\\langle p\\rangle}{dt}=-\\langle V'(x)\\rangle.</span><p>Similarly <span class=\"fl-inline\">[p^2,x]=-2i\\hbar p</span> and <span class=\"fl-inline\">[V,x]=0</span> give <span class=\"fl-inline\">d\\langle x\\rangle/dt=\\langle p\\rangle/m</span>.</p>",
   "other": {
-   "A": "<p>Mechanical force is <i>-V'</i>, not <i>+V'</i>.</p>",
-   "B": "<p>Expectation and nonlinear function generally cannot be interchanged.</p>",
-   "C": "<p>⟨ <i>p</i>⟩<i>/m</i> is <i>d</i>⟨ <i>x</i>⟩<i>/dt</i>, a different Ehrenfest equation.</p>"
+   "A": "<p>The two factors of <span class=\"fl-inline\">i</span> supply the minus sign of the force.</p>",
+   "B": "<p>For a nonlinear force the average depends on more than the mean coordinate.</p>",
+   "C": "<p>The right side is a velocity. The derivative of momentum has the units of force.</p>"
   }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 18,
-  "why": "<p>For <i>V'=mω<sup>2</sup>x</i>, linearity gives ⟨ <i>V'</i>⟩<i>=mω<sup>2</sup></i>⟨ <i>x</i>⟩, so no higher moment enters. Deeper check: Explain why exact centroid closure still does not imply a point particle with zero wavepacket spread.</p>",
+  "why": "<p>With <span class=\"fl-inline\">V=m\\omega^2x^2/2</span> the force is linear, so <span class=\"fl-inline\">\\langle V'\\rangle=m\\omega^2\\langle x\\rangle</span>. Combining the first-moment equations gives</p><span class=\"fl-display\">\\frac{d^2\\langle x\\rangle}{dt^2}+\\omega^2\\langle x\\rangle=0.</span><p>The center follows the oscillator law even for an extended state. The ground state has center zero and position variance <span class=\"fl-inline\">\\hbar/(2m\\omega)</span>, which is positive.</p>",
   "other": {
-   "B": "<p>For quartic V the force involves ⟨ <i>x<sup>3</sup></i>⟩, which is not generally the cube of the mean.</p>",
-   "C": "<p>Nonlinear functions cannot ordinarily be evaluated at the expectation.</p>",
-   "D": "<p>Hard boundaries can create complex packet dynamics and do not universally close first moments.</p>"
+   "B": "<p>The quartic force involves <span class=\"fl-inline\">\\langle x^3\\rangle</span>, which can change while <span class=\"fl-inline\">\\langle x\\rangle</span> is fixed.</p>",
+   "C": "<p>Differentiability supplies a local force but cannot make an arbitrary nonlinear average a function of the first moments alone.</p>",
+   "D": "<p>The walls reverse momentum in a manner that depends on the wavefunction near the endpoints. They do not exert a linear restoring force.</p>"
   }
  },
  "FRQ-01": {

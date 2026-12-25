@@ -485,77 +485,84 @@ Feynman.add('3-20', 'practice', {
    "page": 12,
    "prompt": "<p>Apply translations by <i>a</i> and then <i>b</i>. What single translation gives the same result?</p>",
    "choices": [
-    "A translation by <i>ab</i>, because exponential operator parameters multiply directly.",
-    "A translation by <i>a+b</i>.",
-    "A translation by <i>a-b</i>, regardless of which displacement is applied first.",
-    "No single translation, because one-dimensional translation generators never commute with themselves."
-   ]
+    "A translation by <span class=\"fl-inline\">ab</span>.",
+    "A translation by <span class=\"fl-inline\">a+b</span>.",
+    "A translation by <span class=\"fl-inline\">a-b</span>.",
+    "No single translation is equivalent."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
    "prompt": "<p>What is the three-dimensional momentum operator in coordinate representation?</p>",
    "choices": [
-    "<i>-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup></i>, which is proportional to momentum squared rather than momentum.",
-    "<b><i>r</i></b> <i>×(-i</i>ℏ ∇ <i>)</i>, which is orbital angular momentum.",
-    "<i>-i</i>ℏ ∇.",
-    "<i>-i</i>ℏ <b><i>r</i></b>, which multiplies rather than differentiates spatial phase."
-   ]
+    "<span class=\"fl-inline\">-\\hbar^2\\nabla^2</span>.",
+    "<span class=\"fl-inline\">\\mathbf r\\times(-i\\hbar\\nabla)</span>.",
+    "<span class=\"fl-inline\">-i\\hbar\\nabla</span>.",
+    "<span class=\"fl-inline\">-i\\hbar\\mathbf r</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>A normalized standing wave combines equal amplitudes <i>e<sup>ikx</sup></i> and <i>e<sup>−ikx</sup></i>. What is its mean momentum?</p>",
+   "prompt": "<p>In a periodic box a normalized standing wave combines distinct allowed modes <span class=\"fl-inline\">e^{ikx}</span> and <span class=\"fl-inline\">e^{-ikx}</span> with equal amplitudes. What is its mean momentum?</p>",
    "choices": [
     "Zero.",
-    "ℏ <i>k</i>, because only the positive traveling component contributes to a real wavefunction.",
-    "<i>2</i>ℏ <i>k</i>, because the magnitudes of the two momenta add before averaging.",
-    "An imaginary value, because the two derivative eigenvalues have opposite signs."
-   ]
+    "<span class=\"fl-inline\">\\hbar k</span>.",
+    "<span class=\"fl-inline\">2\\hbar k</span>.",
+    "A nonzero imaginary value."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
    "prompt": "<p>Periodic wavefunctions satisfy <i>ψ(0)=ψ(L)</i>. Which momenta are compatible with single-valued plane waves?</p>",
    "choices": [
-    "<i>p<sub>n</sub>=n</i>ℏ <i>L</i>, multiplying rather than dividing by the system size.",
-    "Every real p, because periodic boundaries impose no phase restriction.",
-    "Only <i>p=0</i>, because any nonzero phase winding breaks endpoint equality.",
-    "<i>p<sub>n</sub>=2π n</i>ℏ<i>/L</i>."
-   ]
+    "<span class=\"fl-inline\">p_n=n\\hbar L</span>.",
+    "Every real <span class=\"fl-inline\">p</span>.",
+    "Only <span class=\"fl-inline\">p=0</span>.",
+    "<span class=\"fl-inline\">p_n=2\\pi n\\hbar/L</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 13,
    "prompt": "<p>Which result follows from the canonical relation for <i>[x,p<sup>2</sup>]</i>?</p>",
    "choices": [
-    "<i>[x,p<sup>2</sup>]=i</i>ℏ <i>p<sup>2</sup></i>, because one commutator contributes no product rule term.",
-    "<i>[x,p<sup>2</sup>]=0</i>, because squaring momentum removes its incompatibility with position.",
-    "<i>[x,p<sup>2</sup>]=-2</i>ℏ<i><sup>2</sup>x</i>, replacing both momenta by coordinates.",
-    "<i>[x,p<sup>2</sup>]=2i</i>ℏ <i>p</i>."
-   ]
+    "<span class=\"fl-inline\">[x,p^2]=i\\hbar p^2</span>.",
+    "<span class=\"fl-inline\">[x,p^2]=0</span>.",
+    "<span class=\"fl-inline\">[x,p^2]=-2\\hbar^2x</span>.",
+    "<span class=\"fl-inline\">[x,p^2]=2i\\hbar p</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
    "prompt": "<p>In spherical coordinates, how does <i>L<sub>z</sub></i> act on an orbital wavefunction?</p>",
    "choices": [
-    "<i>L<sub>z</sub>=-i</i>ℏ<i>∂<sub>r</sub></i>, differentiating radial distance instead of azimuth.",
-    "<i>L<sub>z</sub>=-i</i>ℏ<i>∂<sub>φ</sub></i>.",
-    "<i>L<sub>z</sub>=</i>ℏ<i>cosθ</i>, multiplying by a classical vector projection.",
-    "<i>L<sub>z</sub>=-</i>ℏ<i><sup>2</sup>∂<sub>φ</sub><sup>2</sup></i>, which measures <i>L<sub>z</sub><sup>2</sup></i> rather than <i>L<sub>z</sub></i>."
-   ]
+    "<span class=\"fl-inline\">L_z=-i\\hbar\\partial_r</span>.",
+    "<span class=\"fl-inline\">L_z=-i\\hbar\\partial_\\phi</span>.",
+    "<span class=\"fl-inline\">L_z=\\hbar\\cos\\theta</span>.",
+    "<span class=\"fl-inline\">L_z=-\\hbar^2\\partial_\\phi^2</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Which pair of angular-momentum observables can have simultaneous sharp values?</p>",
+   "prompt": "<p>Which observables can be given simultaneous sharp values in a complete orbital angular momentum basis for arbitrary <span class=\"fl-inline\">\\ell</span>?</p>",
    "choices": [
-    "<i>L<sub>x</sub></i> and <i>L<sub>y</sub></i> for every state, because they share the same physical units.",
-    "<i>L<sup>2</sup></i> and one chosen component such as <i>L<sub>z</sub></i>.",
-    "All three components whenever <i>l&gt;0</i>, since a larger vector supports more projections.",
-    "<i>L<sup>2</sup></i> and the azimuthal coordinate <i>φ</i> as ordinary commuting numbers."
-   ]
+    "<span class=\"fl-inline\">L_x</span> and <span class=\"fl-inline\">L_y</span>.",
+    "<span class=\"fl-inline\">L^2</span> and one component such as <span class=\"fl-inline\">L_z</span>.",
+    "All three Cartesian components.",
+    "<span class=\"fl-inline\">L^2</span> and the azimuthal coordinate <span class=\"fl-inline\">\\phi</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
@@ -566,18 +573,20 @@ Feynman.add('3-20', 'practice', {
     "Its orbital <i>L<sup>2</sup></i>, because every electron must orbit the nucleus with at least one unit.",
     "Its orbital <i>L<sub>z</sub></i> alone, while <i>L<sup>2</sup></i> remains exactly zero.",
     "No angular momentum of any kind, because s labels a complete absence of rotation generators."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
    "prompt": "<p>For <i>H=p<sup>2</sup>/(2m)+V(x)</i>, what does Ehrenfest's theorem give for mean momentum?</p>",
    "choices": [
-    "<i>d</i>⟨ <i>p</i>⟩<i>/dt=+</i>⟨ <i>V'(x)</i>⟩, reversing the force sign.",
-    "<i>d</i>⟨ <i>p</i>⟩<i>/dt=-V'(</i>⟨ <i>x</i>⟩<i>)</i> for every state and every potential.",
-    "<i>d</i>⟨ <i>p</i>⟩<i>/dt=</i>⟨ <i>p</i>⟩<i>/m</i>, confusing force with mean velocity.",
-    "<i>d</i>⟨ <i>p</i>⟩<i>/dt=-</i>⟨ <i>V'(x)</i>⟩."
-   ]
+    "<span class=\"fl-inline\">d\\langle p\\rangle/dt=+\\langle V'(x)\\rangle</span>.",
+    "<span class=\"fl-inline\">d\\langle p\\rangle/dt=-V'(\\langle x\\rangle)</span> in every potential.",
+    "<span class=\"fl-inline\">d\\langle p\\rangle/dt=\\langle p\\rangle/m</span>.",
+    "<span class=\"fl-inline\">d\\langle p\\rangle/dt=-\\langle V'(x)\\rangle</span>."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",
@@ -585,10 +594,11 @@ Feynman.add('3-20', 'practice', {
    "prompt": "<p>For which potential does the pair of first-moment equations close exactly as a classical oscillator for every state?</p>",
    "choices": [
     "A quadratic harmonic potential.",
-    "A quartic potential, because ⟨ <i>x<sup>3</sup></i>⟩ always equals ⟨ <i>x</i>⟩<i><sup>3</sup></i>.",
-    "Every differentiable potential, since expectations can always be moved through nonlinear functions.",
-    "A discontinuous infinite barrier only, because boundaries erase all higher moments."
-   ]
+    "A quartic potential.",
+    "Every differentiable potential.",
+    "An infinite square well."
+   ],
+   "section": "7"
   },
   {
    "id": "FRQ-01",
