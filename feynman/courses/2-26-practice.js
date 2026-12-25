@@ -303,79 +303,86 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>How many independent components does <i>F<sup>μν</sup></i> have?</p>",
+   "prompt": "<p>How many independent components does the antisymmetric electromagnetic field tensor <span class=\"fl-inline\">F^{\\mu\\nu}</span> have in four spacetime dimensions?</p>",
    "choices": [
     "Six.",
     "Four.",
     "Sixteen.",
     "Nine."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>Why can neither <b><i>E</i></b> nor <b><i>B</i></b> be completed by adding one component to make a four-vector?</p>",
+   "prompt": "<p>Why would appending one component to each of <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> fail to make them separate four-vectors?</p>",
    "choices": [
     "Four-vectors cannot describe physics.",
     "Each field already has six components.",
     "Their six components mix as one rank-two antisymmetric tensor.",
     "Both fields are invariant scalars."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>How does a rank-two tensor transform?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">x'^\\mu=\\Lambda^\\mu{}_\\nu x^\\nu</span>, how does the contravariant tensor <span class=\"fl-inline\">F^{\\mu\\nu}</span> transform?</p>",
    "choices": [
     "<span class=\"fl-inline\">F'^{\\mu\\nu}=\\Lambda^\\mu{}_\\alpha F^{\\alpha\\nu}</span> only",
     "<span class=\"fl-inline\">F'^{\\mu\\nu}=\\Lambda^\\mu{}_\\alpha\\Lambda^\\nu{}_\\beta F^{\\alpha\\beta}</span>",
     "<span class=\"fl-inline\">F'=F</span> component by component",
     "<span class=\"fl-inline\">F'^\\mu=\\Lambda^\\mu{}_\\nu F^\\nu</span>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
    "page": 11,
-   "prompt": "<p>Which combination is Lorentz invariant?</p>",
+   "prompt": "<p>Which expression is invariant for arbitrary fields under all Lorentz boosts?</p>",
    "choices": [
-    "<i>E<sub>x</sub></i> alone",
-    "<i>E<sup>2</sup>+c<sup>2</sup>B<sup>2</sup></i>",
-    "<i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i>",
-    "<i>E+cB</i>"
-   ]
+    "<span class=\"fl-inline\">E_x</span> alone",
+    "<span class=\"fl-inline\">E^2+c^2B^2</span>",
+    "<span class=\"fl-inline\">E^2-c^2B^2</span>",
+    "<span class=\"fl-inline\">E+cB</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>Which second field combination is invariant?</p>",
+   "prompt": "<p>Besides <span class=\"fl-inline\">E^2-c^2B^2</span>, which field combination is invariant under proper Lorentz transformations?</p>",
    "choices": [
-    "<i>|</i> <b><i>E</i></b> <i>|+c|</i> <b><i>B</i></b> <i>|</i>",
-    "<b><i>E</i></b> <i>·</i> <b><i>B</i></b>",
-    "<b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
-    "∇ <i>·</i> <b><i>E</i></b>"
-   ]
+    "<span class=\"fl-inline\">|\\mathbf E|+c|\\mathbf B|</span>",
+    "<span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf E</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>If <b><i>E</i></b> <i>·</i> <b><i>B</i></b> <i>≠0</i>, what follows?</p>",
+   "prompt": "<p>At an event where <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B\\ne0</span>, what follows for all inertial observers?</p>",
    "choices": [
     "The fields must be perpendicular.",
     "A plane-wave frame exists.",
     "Both fields vanish in every frame.",
     "No inertial frame can make either field vanish."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>If <b><i>E</i></b> <i>·</i> <b><i>B</i></b> <i>=0</i> and <i>E<sup>2</sup>&gt;c<sup>2</sup>B<sup>2</sup></i>, which frame may exist?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B=0</span> and <span class=\"fl-inline\">E^2&gt;c^2 B^2</span> at a given event, which frame can be found?</p>",
    "choices": [
-    "A frame where both are zero.",
-    "A frame with <b><i>E</i></b> <i>'=0</i>.",
-    "A frame with <b><i>B</i></b> <i>'=0</i>.",
+    "A frame where both fields vanish.",
+    "A frame with <span class=\"fl-inline\">\\mathbf E'=\\mathbf0</span>.",
+    "A frame with <span class=\"fl-inline\">\\mathbf B'=\\mathbf0</span>.",
     "Only a frame moving faster than light."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -386,18 +393,20 @@ Feynman.add('2-26', 'practice', {
     "The fields are parallel.",
     "Lorentz transformations do not apply to light.",
     "Both invariants are zero while the wave remains nonzero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 12,
-   "prompt": "<p>What low-speed term appears when moving through a magnetic field?</p>",
+   "prompt": "<p>In SI, what first-order contribution to the electric field is measured by an observer moving slowly with velocity <span class=\"fl-inline\">\\mathbf v</span> through a magnetic field?</p>",
    "choices": [
-    "<b><i>v</i></b> <i>×</i> <b><i>B</i></b> in the electric field",
-    "<b><i>v</i></b> <i>·</i> <b><i>B</i></b>",
-    "<b><i>B</i></b> <i>/c<sup>2</sup></i> added as a scalar",
-    "<i>γ<sup>2</sup></i> <b><i>E</i></b> only"
-   ]
+    "<span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf v\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">B/c^2</span> added as a scalar",
+    "<span class=\"fl-inline\">\\gamma^2\\mathbf E</span> alone"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",

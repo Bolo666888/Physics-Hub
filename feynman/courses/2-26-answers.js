@@ -252,7 +252,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 15,
-  "why": "<p>A four-dimensional antisymmetric tensor has <i>4·3/2=6</i> independent pairs.</p><p><b>Reasoning path.</b> Count distinct index pairs. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Map them to <b><i>E</i></b> <i>,</i> <b><i>B</i></b>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The four diagonal entries vanish and each off-diagonal entry fixes its reflected partner. That leaves <span class=\"fl-inline\">4\\cdot3/2=6</span> independent entries. In the convention <span class=\"fl-inline\">F^{0i}=-E_i/c</span>, three contain the electric field and <span class=\"fl-inline\">(F^{23},F^{31},F^{12})=-\\mathbf B</span> supplies the other three.</p>",
   "other": {
    "B": "<p>That is a four-vector count.</p>",
    "C": "<p>Antisymmetry removes diagonal and duplicate entries.</p>",
@@ -262,7 +262,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-27": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Boosts mix electric and magnetic parts with a six-component pattern.</p><p><b>Reasoning path.</b> Identify the transformation object. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Compare with angular momentum in three dimensions. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>A boost mixes, for example, <span class=\"fl-inline\">E_y</span> with <span class=\"fl-inline\">B_z</span>. This requires both sets of entries. In three dimensions the antisymmetric angular momentum array <span class=\"fl-inline\">L_{ij}=x_i p_j-x_j p_i</span> has just three independent spatial pairs. In spacetime the three additional time-space pairs give six.</p>",
   "other": {
    "A": "<p>Four-potential and four-current are examples.</p>",
    "B": "<p>Each three-field has three components.</p>",
@@ -272,17 +272,17 @@ Feynman.add('2-26', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Each index receives one Lorentz matrix.</p><p><b>Reasoning path.</b> Transform once per free index. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Expand one electric-magnetic pair. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>Both indices of <span class=\"fl-inline\">F^{\\mu\\nu}</span> are raised, so each receives one Lorentz transformation. For an <span class=\"fl-inline\">x</span> boost the <span class=\"fl-inline\">y</span> index stays fixed while the <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">1</span> entries mix.</p><span class=\"fl-display\">F'^{02}=\\gamma(F^{02}-\\beta F^{12})</span><span class=\"fl-display\">F'^{12}=\\gamma(F^{12}-\\beta F^{02})</span><p>This is the pair that mixes <span class=\"fl-inline\">E_y</span> and <span class=\"fl-inline\">B_z</span>.</p>",
   "other": {
    "A": "<p>The second index is not transformed.</p>",
-   "C": "<p>Only scalar contractions are invariant.</p>",
+   "C": "<p>A complete contraction such as <span class=\"fl-inline\">F_{\\mu\\nu}F^{\\mu\\nu}</span> is invariant. The individual entries generally change.</p>",
    "D": "<p>That is a vector transformation with one index.</p>"
   }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 16,
-  "why": "<p>It is proportional to a complete contraction of the field tensor.</p><p><b>Reasoning path.</b> Use tensor contractions. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Evaluate for a plane wave. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>Contract the field tensor with its lowered version. The mixed and spatial entries contribute with opposite signs.</p><span class=\"fl-display\">F_{\\mu\\nu}F^{\\mu\\nu}=2(B^2-E^2/c^2)</span><p>Multiplying by <span class=\"fl-inline\">-c^2/2</span> gives the required invariant. For a vacuum plane wave <span class=\"fl-inline\">E=cB</span>, so it vanishes at every phase.</p>",
   "other": {
    "A": "<p>A field component is frame dependent.</p>",
    "B": "<p>That is energy-density-like and changes under boosts.</p>",
@@ -292,17 +292,17 @@ Feynman.add('2-26', 'answers', {
  "MCQ-30": {
   "answer": "B",
   "page": 17,
-  "why": "<p>It is a pseudoscalar contraction of the field tensor and its dual.</p><p><b>Reasoning path.</b> Look for a complete scalar product. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Use it to rule out a pure-field frame. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The contraction of the field tensor with its dual is proportional to <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B</span>. This pseudoscalar is unchanged under boosts and ordinary rotations. A nonzero value immediately rules out every frame with a purely electric or purely magnetic field.</p>",
   "other": {
-   "A": "<p>This sum is not invariant.</p>",
+   "A": "<p>Even for a plane wave, where the sum is <span class=\"fl-inline\">2E</span>, the amplitude and this sum change under a boost along the wave.</p>",
    "C": "<p>That is a vector related to energy flow.</p>",
-   "D": "<p>It depends on sources and derivatives at the event.</p>"
+   "D": "<p>Gauss's law makes this proportional to the charge density, which can mix with current under a boost.</p>"
   }
  },
  "MCQ-31": {
   "answer": "D",
   "page": 17,
-  "why": "<p>A zero field would force the invariant dot product to zero.</p><p><b>Reasoning path.</b> Use invariants as impossibility tests. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Consider parallel fields. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>If one field vanished in some frame, the scalar product there would be zero. That contradicts invariance under boosts. For example, parallel nonzero fields give <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B=EB</span> and cannot be separated into a pure field by changing observers.</p>",
   "other": {
    "A": "<p>A nonzero dot product means they are not perpendicular.</p>",
    "B": "<p>Plane waves have zero dot invariant.</p>",
@@ -312,17 +312,17 @@ Feynman.add('2-26', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The configuration is electric dominated.</p><p><b>Reasoning path.</b> Classify by invariant sign. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Reverse the inequality. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>For perpendicular fields the velocity <span class=\"fl-inline\">\\mathbf v=c^2\\mathbf E\\times\\mathbf B/E^2</span> has speed <span class=\"fl-inline\">c^2B/E&lt;c</span> under the stated inequality. Its mixing term cancels the magnetic field. Reversing the inequality instead allows <span class=\"fl-inline\">\\mathbf v=\\mathbf E\\times\\mathbf B/B^2</span> to cancel the electric field.</p>",
   "other": {
    "A": "<p>The positive invariant forbids both zero.</p>",
    "B": "<p>That would make the first invariant negative.</p>",
-   "D": "<p>A suitable subluminal frame may exist.</p>"
+   "D": "<p>The required speed divided by <span class=\"fl-inline\">c</span> is <span class=\"fl-inline\">cB/E</span>, less than one for these fields.</p>"
   }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 18,
-  "why": "<p>A pure nonzero electric or magnetic field would have a nonzero first invariant.</p><p><b>Reasoning path.</b> Evaluate both invariants. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Apply a boost along propagation. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>In a vacuum plane wave <span class=\"fl-inline\">E=cB</span> and the fields are perpendicular. Removing one while preserving <span class=\"fl-inline\">E^2-c^2B^2=0</span> would force both to vanish. An invertible boost cannot erase a nonzero tensor. For a boost along propagation both amplitudes scale by the positive factor</p><span class=\"fl-display\">\\sqrt{\\frac{1-\\beta}{1+\\beta}},\\qquad |\\beta|&lt;1 .</span>",
   "other": {
    "A": "<p>They have transverse electric and magnetic fields.</p>",
    "B": "<p>They are perpendicular.</p>",
@@ -332,7 +332,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 18,
-  "why": "<p>It is the leading transverse electric-field mixing term.</p><p><b>Reasoning path.</b> Expand exact transformations for small beta. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Connect to motional emf. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>At low speed <span class=\"fl-inline\">\\gamma\\simeq1</span> and the leading change of electric field is <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span>. For a rod of length <span class=\"fl-inline\">L</span> aligned with this cross product and moving perpendicular to a uniform field, the motional emf has magnitude <span class=\"fl-inline\">vBL</span>.</p>",
   "other": {
    "B": "<p>A scalar cannot be added to electric field.</p>",
    "C": "<p>Vector structure and velocity are missing.</p>",
