@@ -604,19 +604,22 @@ Feynman.add('2-20', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Deriving the vacuum wave equations",
-   "prompt": "<p><b>(a) (3 points)</b> Write Maxwell's four equations in a region containing no charge or current.</p><p><b>(b) (3 points)</b> Take the curl of Maxwell-Faraday law and use a vector identity to derive the electric-field wave equation.</p><p><b>(c) (3 points)</b> Derive or state the corresponding magnetic-field wave equation.</p><p><b>(d) (3 points)</b> Explain why satisfying these second-order equations is necessary but not sufficient for a valid electromagnetic field.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write Maxwell's four equations in a region containing no charge or current.</p><p><b>(b) (3 points)</b> Take the curl of Maxwell-Faraday law and use a vector identity to derive the electric-field wave equation.</p><p><b>(c) (3 points)</b> Derive or state the corresponding magnetic-field wave equation.</p><p><b>(d) (3 points)</b> Explain why satisfying these second-order equations is necessary but not sufficient for a valid electromagnetic field.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Retarded source history from a current sheet",
-   "prompt": "<p><b>(a) (3 points)</b> Explain qualitatively how a switched infinite current sheet launches a plane field front moving at <i>c</i>.</p><p><b>(b) (3 points)</b> Use superposition of step changes to explain how an arbitrary source waveform is encoded in the distant field.</p><p><b>(c) (3 points)</b> A detector at <i>x=1.50 km</i> records a feature at <i>12.0 μ s</i>. Find the ideal source time.</p><p><b>(d) (3 points)</b> List four limitations of reconstructing a real source history from one detector.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain qualitatively how a switched infinite current sheet launches a plane field front moving at <i>c</i>.</p><p><b>(b) (3 points)</b> Use superposition of step changes to explain how an arbitrary source waveform is encoded in the distant field.</p><p><b>(c) (3 points)</b> A detector at <i>x=1.50 km</i> records a feature at <i>12.0 μ s</i>. Find the ideal source time.</p><p><b>(d) (3 points)</b> List four limitations of reconstructing a real source history from one detector.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "Plane-wave transversality and coupled components",
-   "prompt": "<p><b>(a) (3 points)</b> Assume fields depend only on <i>x,t</i>. Use divergence laws to constrain dynamic <i>E<sub>x</sub></i> and <i>B<sub>x</sub></i>.</p><p><b>(b) (3 points)</b> For <i>E<sub>y</sub>(x,t)</i> with other dynamic electric components zero, derive the two coupled equations for <i>E<sub>y</sub></i> and <i>B<sub>z</sub></i>.</p><p><b>(c) (3 points)</b> Eliminate one field to obtain the one-dimensional wave equation.</p><p><b>(d) (3 points)</b> Explain which additional static fields may be superposed and why they are not part of the propagating disturbance.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Assume fields depend only on <i>x,t</i>. Use divergence laws to constrain dynamic <i>E<sub>x</sub></i> and <i>B<sub>x</sub></i>.</p><p><b>(b) (3 points)</b> For <i>E<sub>y</sub>(x,t)</i> with other dynamic electric components zero, derive the two coupled equations for <i>E<sub>y</sub></i> and <i>B<sub>z</sub></i>.</p><p><b>(c) (3 points)</b> Eliminate one field to obtain the one-dimensional wave equation.</p><p><b>(d) (3 points)</b> Explain which additional static fields may be superposed and why they are not part of the propagating disturbance.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
