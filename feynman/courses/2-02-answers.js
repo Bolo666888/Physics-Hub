@@ -82,52 +82,102 @@ Feynman.add('2-02', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Differentiate one coordinate at a time while holding the others fixed. The term <span class=\"fl-inline\">3xy</span> contributes <span class=\"fl-inline\">3y</span> to the <span class=\"fl-inline\">x</span> derivative and <span class=\"fl-inline\">3x</span> to the <span class=\"fl-inline\">y</span> derivative. There is no <span class=\"fl-inline\">z</span> dependence. The three derivatives are components measured in kelvin per meter.</p>"
+  "why": "<p>Differentiate one coordinate at a time while holding the others fixed. The term <span class=\"fl-inline\">3xy</span> contributes <span class=\"fl-inline\">3y</span> to the <span class=\"fl-inline\">x</span> derivative and <span class=\"fl-inline\">3x</span> to the <span class=\"fl-inline\">y</span> derivative. There is no <span class=\"fl-inline\">z</span> dependence. The three derivatives are components measured in kelvin per meter.</p>",
+  "other": {
+   "A": "<p>The mixed term contributes <span class=\"fl-inline\">3y</span> to the <span class=\"fl-inline\">x</span> derivative as well as <span class=\"fl-inline\">3x</span> to the <span class=\"fl-inline\">y</span> derivative.</p>",
+   "C": "<p>When differentiating <span class=\"fl-inline\">3xy</span> with respect to <span class=\"fl-inline\">x</span>, the factor <span class=\"fl-inline\">y</span> stays fixed. This choice keeps the variable being differentiated instead.</p>",
+   "D": "<p>These are terms of the temperature itself, with units of kelvins. Gradient components require derivatives with respect to lengths.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The three partial derivatives form a vector. Adding the numbers alone gives the derivative along the particular displacement <span class=\"fl-inline\">(1,1,1)</span> per unit of its parameter. The full gradient lets you project onto any chosen unit direction to obtain change per distance.</p>"
+  "why": "<p>The three partial derivatives form a vector. Adding the numbers alone gives the derivative along the particular displacement <span class=\"fl-inline\">(1,1,1)</span> per unit of its parameter. The full gradient lets you project onto any chosen unit direction to obtain change per distance.</p>",
+  "other": {
+   "A": "<p>Taking absolute values loses which way concentration increases. A slope and its negative would then be indistinguishable.</p>",
+   "B": "<p>The steepest direction can be oblique. For example, slopes <span class=\"fl-inline\">(3,4,0)</span> give a maximum rate of <span class=\"fl-inline\">5</span>, larger than any individual component.</p>",
+   "D": "<p>Opposite directions have opposite directional derivatives. A single average would give the same value to both.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The vector <span class=\"fl-inline\">(3,4)</span> has length 5, so the unit tangent to the tunnel is <span class=\"fl-inline\">(3/5,4/5)</span>. A displacement of one meter along the tunnel advances only <span class=\"fl-inline\">3/5</span> of a meter in the direction of the gradient. The slope is</p><span class=\"fl-display\">D_{\\hat{\\mathbf t}}T=(5,0)\\cdot(3/5,4/5)=3\\,\\mathrm{K/m}.</span>"
+  "why": "<p>The vector <span class=\"fl-inline\">(3,4)</span> has length 5, so the unit tangent to the tunnel is <span class=\"fl-inline\">(3/5,4/5)</span>. A displacement of one meter along the tunnel advances only <span class=\"fl-inline\">3/5</span> of a meter in the direction of the gradient. The slope is</p><span class=\"fl-display\">D_{\\hat{\\mathbf t}}T=(5,0)\\cdot(3/5,4/5)=3\\,\\mathrm{K/m}.</span>",
+  "other": {
+   "A": "<p>The dot product with <span class=\"fl-inline\">(3,4)</span> gives the change per five metres along the tunnel. Divide it by the length of that vector to obtain change per metre.</p>",
+   "C": "<p>This uses the <span class=\"fl-inline\">y</span> component of the tunnel direction for a gradient that points entirely along <span class=\"fl-inline\">x</span>.</p>",
+   "D": "<p>The full <span class=\"fl-inline\">5\\,\\mathrm{K/m}</span> applies to motion directly along <span class=\"fl-inline\">+x</span>. The tunnel is inclined to that direction.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 11,
-  "why": "<p>A small horizontal step <span class=\"fl-inline\">ds</span> along unit vector <span class=\"fl-inline\">\\hat{\\mathbf t}</span> changes height by <span class=\"fl-inline\">dh=\\nabla h\\cdot\\hat{\\mathbf t}\\,ds</span>. The dot product gives a signed slope. A cross product would vanish along the steepest ascent, where the actual slope is largest.</p>"
+  "why": "<p>A small horizontal step <span class=\"fl-inline\">ds</span> along unit vector <span class=\"fl-inline\">\\hat{\\mathbf t}</span> changes height by <span class=\"fl-inline\">dh=\\nabla h\\cdot\\hat{\\mathbf t}\\,ds</span>. The dot product gives a signed slope. A cross product would vanish along the steepest ascent, where the actual slope is largest.</p>",
+  "other": {
+   "B": "<p>This magnitude uses the sine of the angle. It vanishes on the steepest uphill path, where the desired slope is greatest.</p>",
+   "C": "<p>The gradient magnitude gives the greatest possible ascent rate. A path along a contour instead has zero slope.</p>",
+   "D": "<p>Absolute value makes a descent positive and loses the requested distinction between climbing and descending.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The slope along unit direction <span class=\"fl-inline\">\\hat{\\mathbf u}</span> is <span class=\"fl-inline\">|\\nabla h|\\cos\\theta</span> with <span class=\"fl-inline\">\\theta</span> measured from the gradient. Its largest value occurs for <span class=\"fl-inline\">\\theta=0</span>. The gradient crosses a height contour at right angles, pointing toward higher contours.</p>"
+  "why": "<p>The slope along unit direction <span class=\"fl-inline\">\\hat{\\mathbf u}</span> is <span class=\"fl-inline\">|\\nabla h|\\cos\\theta</span> with <span class=\"fl-inline\">\\theta</span> measured from the gradient. Its largest value occurs for <span class=\"fl-inline\">\\theta=0</span>. The gradient crosses a height contour at right angles, pointing toward higher contours.</p>",
+  "other": {
+   "A": "<p>Staying on the contour preserves height. Its curvature in the map does not change that fact.</p>",
+   "C": "<p>This direction gives the greatest descent per metre, the minimum of the signed derivative.</p>",
+   "D": "<p>At <span class=\"fl-inline\">45^\\circ</span> the slope is <span class=\"fl-inline\">|\\nabla h|/\\sqrt2</span>. Only the component of the step along the gradient contributes.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The dot product of perpendicular vectors is zero. Consequently a step perpendicular to <span class=\"fl-inline\">\\nabla c</span> produces zero first-order change in concentration. Finite straight steps can still change concentration if the level surface is curved.</p>"
+  "why": "<p>The dot product of perpendicular vectors is zero. Consequently a step perpendicular to <span class=\"fl-inline\">\\nabla c</span> produces zero first-order change in concentration. Finite straight steps can still change concentration if the level surface is curved.</p>",
+  "other": {
+   "B": "<p>This requires a step parallel to the gradient in the direction of increasing concentration.</p>",
+   "C": "<p>This is the slope for a step directly opposite the gradient, at <span class=\"fl-inline\">180^\\circ</span>.</p>",
+   "D": "<p>Half the maximum would require <span class=\"fl-inline\">\\cos\\theta=1/2</span>, or <span class=\"fl-inline\">\\theta=60^\\circ</span>. The given direction makes <span class=\"fl-inline\">90^\\circ</span>.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Apply both expressions to a test field <span class=\"fl-inline\">g</span>. The operator <span class=\"fl-inline\">f\\nabla</span> differentiates <span class=\"fl-inline\">g</span> and then multiplies the result by <span class=\"fl-inline\">f</span>. In <span class=\"fl-inline\">\\nabla(fg)</span> the derivative also acts on <span class=\"fl-inline\">f</span>. Each Cartesian component obeys the ordinary product rule.</p><span class=\"fl-display\">\\nabla(fg)=f\\nabla g+g\\nabla f</span>"
+  "why": "<p>Apply both expressions to a test field <span class=\"fl-inline\">g</span>. The operator <span class=\"fl-inline\">f\\nabla</span> differentiates <span class=\"fl-inline\">g</span> and then multiplies the result by <span class=\"fl-inline\">f</span>. In <span class=\"fl-inline\">\\nabla(fg)</span> the derivative also acts on <span class=\"fl-inline\">f</span>. Each Cartesian component obeys the ordinary product rule.</p><span class=\"fl-display\">\\nabla(fg)=f\\nabla g+g\\nabla f</span>",
+  "other": {
+   "A": "<p>This term is already present. It accounts for the change of <span class=\"fl-inline\">g</span> with <span class=\"fl-inline\">f</span> held fixed.</p>",
+   "C": "<p>This dot product is a scalar. The missing contribution to a gradient must be a vector.</p>",
+   "D": "<p>The product has no derivative and gives a scalar with the wrong dimensions for a spatial gradient.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 13,
-  "why": "<p>In Cartesian coordinates the <span class=\"fl-inline\">x</span> contribution is <span class=\"fl-inline\">\\partial_x(\\rho v_x)=v_x\\partial_x\\rho+\\rho\\partial_x v_x</span>. Add the corresponding <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> terms. Even a uniform velocity can transport a density that differs from place to place.</p>"
+  "why": "<p>In Cartesian coordinates the <span class=\"fl-inline\">x</span> contribution is <span class=\"fl-inline\">\\partial_x(\\rho v_x)=v_x\\partial_x\\rho+\\rho\\partial_x v_x</span>. Add the corresponding <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> terms. Even a uniform velocity can transport a density that differs from place to place.</p>",
+  "other": {
+   "A": "<p>This omits the variation of density along the flow. For <span class=\"fl-inline\">\\rho=x</span> and <span class=\"fl-inline\">\\mathbf v=\\hat{\\mathbf x}</span> the divergence of the mass flux is one even though <span class=\"fl-inline\">\\nabla\\cdot\\mathbf v=0</span>.</p>",
+   "B": "<p>For a nonzero constant density, this expression vanishes even when nearby fluid elements move apart. It omits <span class=\"fl-inline\">\\rho\\nabla\\cdot\\mathbf v</span>.</p>",
+   "D": "<p>Both derivatives enter the product rule with plus signs. A minus sign may arise when a term is moved across an equation, but no rearrangement is needed here.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 14,
-  "why": "<p>First take the gradient of the scalar <span class=\"fl-inline\">T</span>. Multiply the resulting vector by <span class=\"fl-inline\">k</span> and then take the divergence of that whole vector. Applying the product rule gives</p><span class=\"fl-display\">\\nabla\\cdot(k\\nabla T)=k\\nabla^2T+\\nabla k\\cdot\\nabla T.</span><p>The second term vanishes for constant conductivity.</p>"
+  "why": "<p>First take the gradient of the scalar <span class=\"fl-inline\">T</span>. Multiply the resulting vector by <span class=\"fl-inline\">k</span> and then take the divergence of that whole vector. Applying the product rule gives</p><span class=\"fl-display\">\\nabla\\cdot(k\\nabla T)=k\\nabla^2T+\\nabla k\\cdot\\nabla T.</span><p>The second term vanishes for constant conductivity.</p>",
+  "other": {
+   "B": "<p>This would suffice for spatially constant <span class=\"fl-inline\">k</span>. A gradient in <span class=\"fl-inline\">k</span> can change the flux even when the temperature slope is constant.</p>",
+   "C": "<p>With uniform temperature the heat flux vanishes even if <span class=\"fl-inline\">k</span> has nonzero curvature. This expression need not vanish then.</p>",
+   "D": "<p>This leaves out the divergence of the gradient of <span class=\"fl-inline\">T</span>. For constant <span class=\"fl-inline\">k</span> and <span class=\"fl-inline\">T=x^2</span> the result should be <span class=\"fl-inline\">2k</span>.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The field <span class=\"fl-inline\">f\\mathbf A</span> is <span class=\"fl-inline\">(x,0,0)</span>, so its divergence is <span class=\"fl-inline\">\\partial_x x=1</span>. The term <span class=\"fl-inline\">f\\nabla\\cdot\\mathbf A</span> vanishes here. All the divergence comes from <span class=\"fl-inline\">\\mathbf A\\cdot\\nabla f</span>, the term that would be lost by ignoring the scalar factor.</p>"
+  "why": "<p>The field <span class=\"fl-inline\">f\\mathbf A</span> is <span class=\"fl-inline\">(x,0,0)</span>, so its divergence is <span class=\"fl-inline\">\\partial_x x=1</span>. The term <span class=\"fl-inline\">f\\nabla\\cdot\\mathbf A</span> vanishes here. All the divergence comes from <span class=\"fl-inline\">\\mathbf A\\cdot\\nabla f</span>, the term that would be lost by ignoring the scalar factor.</p>",
+  "other": {
+   "A": "<p>The divergence of <span class=\"fl-inline\">\\mathbf A</span> alone is zero. Multiplication by <span class=\"fl-inline\">x</span> creates a varying <span class=\"fl-inline\">x</span> component.</p>",
+   "C": "<p>This gives the first component of the product field before differentiating it.</p>",
+   "D": "<p>This is <span class=\"fl-inline\">\\nabla f</span>. The divergence contracts the derivative with the matching field component and returns one scalar.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "D",
