@@ -12,7 +12,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For two spins, <i>σ<sub>i</sub>·σ<sub>j</sub>=2P<sub>ij</sub>-1</i>, where <i>P<sub>ij</sub></i> exchanges them. After subtracting the aligned-state constant, write the exchange Hamiltonian as <i>-AΣ(P<sub>n,n+1</sub>-1)</i>. Acting on <i>|x<sub>n</sub></i>⟩, all distant bonds cancel; the left and right bonds move the reversal or return the diagonal term. Insert <i>|k</i>⟩<i>=Σ<sub>n</sub> </i><span class=\"fl-inline\">e^{ikx_n}</span><i>|x<sub>n</sub></i>⟩. Translating the summation index gives eigenvalue <i>-A(e<sup>ikb</sup>+e<sup>−ikb</sup>-2)</i>, hence the displayed cosine band. For <i>kb&lt;&lt;1</i>, <i>E ≈ Ab<sup>2</sup>k<sup>2</sup>=</i>ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sub>eff</sub>)</i>, so <i>m<sub>eff</sub>=</i>ℏ<i><sup>2</sup>/(2Ab<sup>2</sup>)</i>.</p>",
+    "body": "<p><b>From exchange to hopping.</b> For a pair of spin-half sites, <span class=\"fl-inline\">\\boldsymbol\\sigma_i\\cdot\\boldsymbol\\sigma_j=2P_{ij}-I</span>, where <span class=\"fl-inline\">P_{ij}</span> interchanges their spin states. Subtract the aligned energy and choose <span class=\"fl-inline\">A&gt;0</span>. The exchange operator becomes</p><span class=\"fl-display\">H=A\\sum_n(I-P_{n,n+1}).</span><p>On a state <span class=\"fl-inline\">|x_n\\rangle</span> with one reversed spin, every distant exchange leaves the ket unchanged. Each of the two touching bonds contributes <span class=\"fl-inline\">A|x_n\\rangle</span> and a neighboring ket with coefficient <span class=\"fl-inline\">-A</span>.</p><p><b>Fourier modes.</b> Put <span class=\"fl-inline\">x_n=nb</span>. On a ring of <span class=\"fl-inline\">N</span> sites the normalized wave is</p><span class=\"fl-display\">|k\\rangle=\\frac1{\\sqrt N}\\sum_n e^{ikx_n}|x_n\\rangle,</span><p>with <span class=\"fl-inline\">e^{ikNb}=1</span>. Shifting the summation index in the two hopping terms brings out opposite phases. The eigenvalue is</p><span class=\"fl-display\">E(k)=A(2-e^{ikb}-e^{-ikb})</span><span class=\"fl-display\">=2A[1-\\cos(kb)].</span><p><b>Mass and motion.</b> For <span class=\"fl-inline\">|kb|\\ll1</span> the two constant terms cancel, leaving <span class=\"fl-inline\">E\\simeq Ab^2k^2</span>. Comparing with <span class=\"fl-inline\">\\hbar^2k^2/(2m^*)</span> gives <span class=\"fl-inline\">m^*=\\hbar^2/(2Ab^2)</span>. For a narrow packet the exact group velocity is</p><span class=\"fl-display\">v_g=\\frac{1}{\\hbar}\\frac{dE}{dk}=\\frac{2Ab}{\\hbar}\\sin(kb).</span><p>The maximum speed occurs halfway from the center to the edge of the zone.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The sine is the same, so the group speed and transit time are unchanged. The cosine changes sign. The excitation energy increases from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">3A</span>. Motion is governed by the slope of the band, which can agree at points with different energies.</p>"
+   },
+   {
+    "heading": "Self-check - Inferring exchange from speed",
+    "kind": "check",
+    "body": "<p>Two chains have the same spacing. At the same small nonzero wave number the group speed in chain B is three times that in chain A. In this exchange model how do the effective masses and bandwidths compare?</p>",
+    "answer": "<p>The speed is proportional to the exchange strength at fixed <span class=\"fl-inline\">b,k</span>, so <span class=\"fl-inline\">A_B=3A_A</span>. The effective mass is inversely proportional to that strength, giving <span class=\"fl-inline\">m_B^*=m_A^*/3</span>. The bandwidth <span class=\"fl-inline\">4A</span> is three times as large in B.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For <i>n&gt;m+1</i>, the coefficient equation is <i>Ea<sub>mn</sub>=-A[a<sub>m-1,n</sub>+a<sub>m+1,n</sub>+a<sub>m,n-1</sub>+a<sub>m,n+1</sub>-4a<sub>mn</sub>]</i>, so either plane-wave assignment has the additive energy. At adjacency only the two outer bonds act, giving <i>Ea<sub>m,m+1</sub>=-A[a<sub>m-1,m+1</sub>+a<sub>m,m+2</sub>-2a<sub>m,m+1</sub>]</i>. Substitute the two-coefficient ansatz and set <i>z<sub>r</sub>=</i><span class=\"fl-inline\">e^{ik_r b}</span>; the contact equation gives the displayed ratio <i>A<sub>21</sub>/A<sub>12</sub></i>. Its phase for real <i>k<sub>1</sub>,k<sub>2</sub></i> is the elastic two-magnon scattering phase. Complex-conjugate momenta with real total momentum can instead make the relative amplitude decay with separation, producing a bound pair outside the two-magnon continuum. Thus exchange symmetry, additive bulk energy, and a nontrivial contact phase are compatible statements.</p>",
+    "body": "<p><b>Separated sites.</b> When <span class=\"fl-inline\">n&gt;m+1</span> each reversal has two active bonds. Collect the four neighboring configurations in the equation for <span class=\"fl-inline\">a_{mn}</span>,</p><span class=\"fl-display\">(E-4A)a_{mn}=-A(a_{m-1,n}+a_{m+1,n})</span><span class=\"fl-display\">\\qquad{}-A(a_{m,n-1}+a_{m,n+1}).</span><p>For <span class=\"fl-inline\">z_r=e^{ik_rb}</span> a product <span class=\"fl-inline\">z_1^mz_2^n</span> gives <span class=\"fl-inline\">E=4A-A(z_1+z_1^{-1}+z_2+z_2^{-1})</span>. Swapping the momenta gives the same sum <span class=\"fl-inline\">E(k_1)+E(k_2)</span>.</p><p><b>Contact.</b> For <span class=\"fl-inline\">n=m+1</span> the shared bond links equal spins and makes no contribution. Only two moves remain,</p><span class=\"fl-display\">(E-2A)a_{m,m+1}</span><span class=\"fl-display\">=-A(a_{m-1,m+1}+a_{m,m+2}).</span><p>Insert both traveling products and divide by the common factor <span class=\"fl-inline\">(z_1z_2)^m</span>. With <span class=\"fl-inline\">D_j=1+z_1z_2-2z_j</span> the resulting equation is</p><span class=\"fl-display\">D_2 A_{12}+D_1 A_{21}=0.</span><p>Thus <span class=\"fl-inline\">A_{21}/A_{12}=-D_2/D_1</span> when <span class=\"fl-inline\">D_1\\ne0</span>. For real wave numbers the two <span class=\"fl-inline\">D</span> factors differ only by phase. Contact changes how the assignments interfere without changing the incoming energy.</p><p><b>Bound pairs.</b> At fixed total momentum the relative separation can instead have an exponentially decaying amplitude. Opposite imaginary parts of <span class=\"fl-inline\">k_1,k_2</span> keep their sum real. Only a combination that satisfies the contact equation and decays at large separation represents a bound pair.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,12 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>With <span class=\"fl-inline\">z_2=1</span> the ratio is <span class=\"fl-inline\">-(i-1)/(1-i)=1</span>. The uniform reversal amplitude carries zero excitation energy in this isotropic model. Adding that uniform mode leaves the total energy at the first wave's value <span class=\"fl-inline\">2A</span>.</p>"
+   },
+   {
+    "heading": "Self-check - A decaying separation",
+    "kind": "check",
+    "body": "<p>A two-spin state has amplitude proportional to <span class=\"fl-inline\">(1/2)^{d-1}</span> for integer separation <span class=\"fl-inline\">d\\ge1</span> on a long chain. Once normalized over separation, what fraction of measurements finds the spins adjacent?</p>",
+    "answer": "<p>The probability ratio is <span class=\"fl-inline\">1/4</span> per extra site. The sum of the unnormalized weights is <span class=\"fl-inline\">1+1/4+1/16+\\cdots=4/3</span>. The first term therefore carries <span class=\"fl-inline\">3/4</span> of the total probability. The remaining quarter is spread over all larger separations.</p>"
    }
   ]
  },
@@ -112,7 +124,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>If product factors <i>ϕ<sub>α</sub>(i)</i> solve the separate one-particle problems, their product solves the sum Hamiltonian before statistics is imposed. Sum over particle permutations with plus signs for bosons or alternating signs for fermions. For two identical fermions, putting both in the same complete one-particle state makes the antisymmetrized combination vanish. Electrons can share a spatial orbital only because opposite spin makes their complete spin-orbital labels different.</p>",
+    "body": "<p><b>Add the orbital energies.</b> For orthonormal eigenstates <span class=\"fl-inline\">h|\\alpha\\rangle=\\epsilon_\\alpha|\\alpha\\rangle</span>, the sum <span class=\"fl-inline\">h(1)+h(2)</span> gives the product <span class=\"fl-inline\">|\\alpha\\beta\\rangle</span> energy <span class=\"fl-inline\">\\epsilon_\\alpha+\\epsilon_\\beta</span>. Interchanging the labels leaves that energy unchanged.</p><p><b>Enforce the exchange rule.</b> For distinct orbitals a normalized state of either exchange parity is</p><span class=\"fl-display\">|\\Psi_\\pm\\rangle=\\frac{|\\alpha\\beta\\rangle\\pm|\\beta\\alpha\\rangle}{\\sqrt2}.</span><p>The plus state is symmetric and the minus state antisymmetric. With more particles, sum over all permutations, using equal signs for bosons and the sign of the permutation for fermions.</p><p>If the two complete fermion labels coincide, the difference vanishes. Two electrons sharing one spatial orbital can still occupy distinct spin orbitals. The symmetric spatial product must be multiplied by the antisymmetric spin singlet. The additive energy assumption and this exchange rule answer different questions.</p>",
     "heading": "Derivation"
    },
    {
@@ -146,6 +158,12 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The first two addition energies are differences relative to <span class=\"fl-inline\">E_{00}</span>, so they remain 2 and 5 meV. The signs in <span class=\"fl-inline\">U</span> sum to zero and cancel the offset. The extra 1 meV is independent of the energy origin.</p>"
+   },
+   {
+    "heading": "Self-check - Counting two-electron states",
+    "kind": "check",
+    "body": "<p>Two spatial orbitals <span class=\"fl-inline\">a,b</span> each admit both spin directions. How many independent two-electron occupation patterns exist, and how many have both electrons in one spatial orbital?</p>",
+    "answer": "<p>Choose two of the four spin orbitals, giving <span class=\"fl-inline\">\\binom42=6</span> patterns. Two are double occupations, <span class=\"fl-inline\">a\\uparrow,a\\downarrow</span> or <span class=\"fl-inline\">b\\uparrow,b\\downarrow</span>. The other four choose one spin on <span class=\"fl-inline\">a</span> and one on <span class=\"fl-inline\">b</span>. Swapping electron labels adds no states.</p>"
    }
   ]
  },
