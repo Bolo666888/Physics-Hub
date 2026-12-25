@@ -210,7 +210,7 @@ Feynman.add('1-08', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A cart's measured velocities are</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>t (s)</i></th><th><b>0</b></th><th><b>1</b></th><th><b>2</b></th><th><b>3</b></th><th><b>4</b></th></tr><tr><th><i>vx (m s-1)</i></th><td>0.0</td><td>1.8</td><td>3.1</td><td>3.9</td><td>4.2</td></tr></table></div><p>With <i>h=1.0 s</i>,</p><span class=\"fl-display\">\\Delta x\\approx1.0\\left[\\frac{0.0+4.2}2+1.8+3.1+3.9\\right]=10.9\\ \\mathrm m</span><p>Units are <i>(m s<sup>−1</sup>)(s)=m</i>. The estimate is reasonable because the average velocity is <i>10.9/4=2.725 m s<sup>−1</sup></i>, between the minimum and maximum readings.</p>",
+    "body": "<p>A cart's measured velocities are</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>t (s)</i></th><th><b>0</b></th><th><b>1</b></th><th><b>2</b></th><th><b>3</b></th><th><b>4</b></th></tr><tr><th><span class=\"fl-inline\">v_x</span> (m/s)</th><td>0.0</td><td>1.8</td><td>3.1</td><td>3.9</td><td>4.2</td></tr></table></div><p>With <i>h=1.0 s</i>,</p><span class=\"fl-display\">\\Delta x\\approx1.0\\left[\\frac{0.0+4.2}2+1.8+3.1+3.9\\right]=10.9\\ \\mathrm m</span><p>Units are <i>(m s<sup>−1</sup>)(s)=m</i>. The estimate is reasonable because the average velocity is <i>10.9/4=2.725 m s<sup>−1</sup></i>, between the minimum and maximum readings.</p>",
     "heading": "Worked example 12: trapezoidal displacement from a sensor table",
     "kind": "example"
    },
