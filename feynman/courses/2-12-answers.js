@@ -2,71 +2,71 @@ Feynman.add('2-12', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 4,
-  "why": "<p>A local operator admits many solutions; geometry and boundary data select the physical one. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>On <span class=\"fl-inline\">0&lt;x&lt;L</span> the same equation <span class=\"fl-inline\">u''=0</span> admits every straight line <span class=\"fl-inline\">u=A+Bx</span>. Setting <span class=\"fl-inline\">u(0)=0</span> and <span class=\"fl-inline\">u(L)=1</span> selects <span class=\"fl-inline\">u=x/L</span>. Changing either the interval or an endpoint value changes the result. Match the region and boundary data as well as the operator and sources.</p>",
   "other": {
-   "A": "<p>Corresponding fields can have different units when the scale dictionary is explicit. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Changing a symbol does not alter a mathematical solution. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>An analogy relates mathematical structure and does not require identical microscopic carriers. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Corresponding fields can have different units when the scale dictionary is explicit.</p>",
+   "C": "<p>Changing a symbol does not alter a mathematical solution.</p>",
+   "D": "<p>An analogy relates mathematical structure and does not require identical microscopic carriers.</p>"
   }
  },
  "MCQ-02": {
   "answer": "C",
   "page": 4,
-  "why": "<p>It combines a gradient-response law with local conservation and permits a spatially varying coefficient. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Write the flux as <span class=\"fl-inline\">\\mathbf j=-c\\nabla u</span> and the steady conservation law as <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=s</span>. Substitution gives</p><span class=\"fl-display\">\\nabla\\cdot(c\\nabla u)=-s.</span><p>Only a spatially constant scalar coefficient can be taken outside this divergence without an additional term for general <span class=\"fl-inline\">u</span>.</p>",
   "other": {
-   "A": "<p>An algebraic proportionality ignores geometry, flux, and boundary data. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>A vector gradient cannot generally equal a scalar source. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>This temporal relation omits spatial transport and describes no boundary-value operator. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>An algebraic proportionality ignores geometry, flux, and boundary data.</p>",
+   "B": "<p>A vector gradient cannot generally equal a scalar source.</p>",
+   "D": "<p>This temporal relation omits spatial transport and describes no boundary-value operator.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Dirichlet data specify values such as temperature, height, or potential. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Prescribing <span class=\"fl-inline\">u=g</span> on the boundary fixes the field value at each boundary point. A membrane clamped to a specified height profile and a wall held at a specified temperature both give Dirichlet data.</p>",
   "other": {
-   "A": "<p>That is a Neumann-type condition. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>That is a property of the domain equation, not boundary data. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>A constant solution is much more restrictive than general Dirichlet data. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>That is a Neumann-type condition.</p>",
+   "B": "<p>That is a property of the domain equation, not boundary data.</p>",
+   "C": "<p>A constant solution is much more restrictive than general Dirichlet data.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 5,
-  "why": "<p>No thermal power crosses the plane, so the normal heat flux vanishes. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Imagine a thin pillbox touching the plane. Insulation prevents energy transfer across the face, so the outward heat flux there obeys</p><span class=\"fl-display\">\\hat{\\mathbf n}\\cdot\\mathbf h=-K\\frac{\\partial T}{\\partial n}=0.</span><p>For positive scalar conductivity the normal temperature gradient vanishes. Heat can still flow along the surface.</p>",
   "other": {
-   "A": "<p>Only the normal derivative at the surface is constrained; tangential variation may remain. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Insulation does not require zero temperature. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>A buried source can exist while the boundary remains insulating. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Only the normal derivative at the surface is constrained; tangential variation may remain.</p>",
+   "C": "<p>Insulation does not require zero temperature.</p>",
+   "D": "<p>A buried source can exist while the boundary remains insulating.</p>"
   }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Only then does the sum of individual responses solve the summed problem. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>If <span class=\"fl-inline\">Lu_i=s_i</span> and <span class=\"fl-inline\">Bu_i=g_i</span> with fixed linear operators, the sum solves</p><span class=\"fl-display\">L(u_1+u_2)=s_1+s_2,\\qquad</span><span class=\"fl-display\">B(u_1+u_2)=g_1+g_2.</span><p>For instance, adding two solutions that both equal one on a boundary gives a value of two there. Check that the summed data are the intended data.</p>",
   "other": {
-   "A": "<p>Superposition is not restricted to any particular geometry. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>Units belong to the dictionary and are irrelevant to linearity. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>A nonunit fixed coefficient can still give a linear equation. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Superposition is not restricted to any particular geometry.</p>",
+   "B": "<p>Units belong to the dictionary and are irrelevant to linearity.</p>",
+   "C": "<p>A nonunit fixed coefficient can still give a linear equation.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Heat flows down the temperature gradient with a magnitude proportional to conductivity. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>In an isotropic conductor the local heat flux is <span class=\"fl-inline\">\\mathbf h=-K\\nabla T</span>. For <span class=\"fl-inline\">K&gt;0</span>,</p><span class=\"fl-display\">\\mathbf h\\cdot\\nabla T=-K|\\nabla T|^2\\le0.</span><p>The sign sends heat toward lower temperature. Conductivity times temperature gradient has units of power per area.</p>",
   "other": {
-   "A": "<p>This lacks a gradient and has the wrong vector character. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>Divergence is set by sources, not directly by conductivity alone. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>The missing minus sign predicts heat flowing toward hotter regions. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>This lacks a gradient and has the wrong vector character.</p>",
+   "B": "<p>Divergence is set by sources, not directly by conductivity alone.</p>",
+   "D": "<p>The missing minus sign predicts heat flowing toward hotter regions.</p>"
   }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Net outward thermal power per volume equals local generation when stored energy is not changing. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>With no change in stored energy, the net power leaving a small volume equals the power generated inside it.</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf h\\cdot d\\mathbf A=\\int_V s\\,dV.</span><p>Apply the divergence theorem and shrink the volume about any regular point to get <span class=\"fl-inline\">\\nabla\\cdot\\mathbf h=s</span>. Both sides have units of <span class=\"fl-inline\">\\mathrm{W/m^3}</span>.</p>",
   "other": {
-   "B": "<p>It is zero only in source-free steady regions. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>This algebraic rule is neither conservation nor Fourier conduction. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>A vector temperature gradient cannot equal the scalar source rate. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>It is zero only in source-free steady regions.</p>",
+   "C": "<p>This algebraic rule is neither conservation nor Fourier conduction.</p>",
+   "D": "<p>A vector temperature gradient cannot equal the scalar source rate.</p>"
   }
  },
  "MCQ-08": {

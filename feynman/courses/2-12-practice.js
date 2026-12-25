@@ -3,24 +3,26 @@ Feynman.add('2-12', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>Which feature must be mapped in addition to a differential equation before two boundary-value problems have the same solution?</p>",
+   "prompt": "<p>Suppose two steady problems have matching operators, coefficients and sources. What else must correspond before one can transfer a unique solution between them?</p>",
    "choices": [
     "The numerical units must be the same.",
     "The domain and all boundary conditions.",
     "The names of the variables.",
     "The microscopic particles must be identical."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
    "prompt": "<p>Which general equation best represents the chapter's steady scalar analogs?</p>",
    "choices": [
-    "<i>u=cs</i> everywhere",
-    "∇ <i>u=s</i>",
-    "∇ <i>·(c</i> ∇ <i>u)=-s</i>",
-    "<i>∂ u/∂ t=s</i> only"
-   ]
+    "<span class=\"fl-inline\">u=cs</span> everywhere",
+    "<span class=\"fl-inline\">\\nabla u=s</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot(c\\nabla u)=-s</span>",
+    "<span class=\"fl-inline\">\\partial u/\\partial t=s</span> only"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,18 +33,20 @@ Feynman.add('2-12', 'practice', {
     "A statement that the source vanishes everywhere.",
     "A requirement that every derivative vanish.",
     "A prescribed value of the scalar field on the boundary."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
    "prompt": "<p>A perfectly insulating thermal plane imposes which ideal condition?</p>",
    "choices": [
-    "∇ <i>T=0</i> everywhere",
-    "<b><i>n</i></b> <i>·</i> <b><i>h</i></b> <i>=0</i>",
-    "<i>T=0</i>",
+    "<span class=\"fl-inline\">\\nabla T=0</span> everywhere",
+    "<span class=\"fl-inline\">\\hat{\\mathbf n}\\cdot\\mathbf h=0</span>",
+    "<span class=\"fl-inline\">T=0</span>",
     "The source power must vanish."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -53,29 +57,32 @@ Feynman.add('2-12', 'practice', {
     "All fields must have the same units across subjects.",
     "The coefficient must be numerically one.",
     "A linear operator and boundary data that combine consistently."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
    "prompt": "<p>For steady conduction, Fourier's law is which relation?</p>",
    "choices": [
-    "<b><i>h</i></b> <i>=K T</i>",
-    "∇ <i>·</i> <b><i>h</i></b> <i>=-K</i>",
-    "<b><i>h</i></b> <i>=-K</i> ∇ <i>T</i>",
-    "<b><i>h</i></b> <i>=K</i> ∇ <i>T</i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf h=KT</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf h=-K</span>",
+    "<span class=\"fl-inline\">\\mathbf h=-K\\nabla T</span>",
+    "<span class=\"fl-inline\">\\mathbf h=K\\nabla T</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 7,
    "prompt": "<p>In a steady region with heat production rate per volume <i>s</i>, what does conservation imply?</p>",
    "choices": [
-    "∇ <i>·</i> <b><i>h</i></b> <i>=s</i>",
-    "∇ <i>·</i> <b><i>h</i></b> <i>=0</i> always",
-    "<b><i>h</i></b> <i>=sT</i>",
-    "∇ <i>T=s</i>"
-   ]
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf h=s</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf h=0</span> always",
+    "<span class=\"fl-inline\">\\mathbf h=sT</span>",
+    "<span class=\"fl-inline\">\\nabla T=s</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
