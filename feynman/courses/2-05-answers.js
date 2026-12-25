@@ -102,52 +102,52 @@ Feynman.add('2-05', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Cylindrical area grows as <i>s</i>, so constant enclosed flux gives an inverse-first-power field.</p>"
+  "why": "<p>Choose a coaxial cylinder of radius <span class=\"fl-inline\">s</span> and length <span class=\"fl-inline\">L</span>. Its side has area <span class=\"fl-inline\">2\\pi sL</span>, and the end caps have no normal field. Gauss's law gives</p><span class=\"fl-display\">E_s(2\\pi sL)=\\frac{\\lambda L}{\\epsilon_0},</span><span class=\"fl-display\">E_s=\\frac{\\lambda}{2\\pi\\epsilon_0s}.</span><p>The circumference grows linearly with radius, so the field falls as <span class=\"fl-inline\">1/s</span>.</p>"
  },
  "MCQ-22": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The stated claim substitutes '<i>E ∝ 1/s<sup>2</sup></i>' for the valid conclusion '<i>E ∝ 1/s</i>.' cylindrical area grows as <i>s</i>, so constant enclosed flux gives an inverse-first-power field.</p>"
+  "why": "<p>A cylinder of twice the radius encloses the same line charge for fixed length and has twice the side area. Its field is half as large, so the second reading is <span class=\"fl-inline\">60\\,\\mathrm{N/C}</span>. A fall to one quarter would describe a point source at twice the distance.</p>"
  },
  "MCQ-23": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The radial field is normal to the curved side and tangent to the cap planes.</p>"
+  "why": "<p>The field is radial in the plane normal to the line. The end-cap normals point along the line, so their dot products with the field vanish. On the side the outward normal is radial and the signed flux is <span class=\"fl-inline\">E_s(2\\pi sL)</span>.</p>"
  },
  "MCQ-24": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The stated claim substitutes 'Only the two end caps.' for the valid conclusion 'Only the curved side; the end-cap flux is zero..' the radial field is normal to the curved side and tangent to the cap planes.</p>"
+  "why": "<p>Neither cap contributes. Doubling the length doubles both the side area and the enclosed charge. The radial field at a fixed radius stays the same, so the side flux doubles.</p>"
  },
  "MCQ-25": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Integrating <i>1/s</i> gives a logarithm, so only finite-radius potential differences are well behaved.</p>"
+  "why": "<p>The radial field tends to zero as <span class=\"fl-inline\">1/s</span>, but its integral to infinity diverges. Between finite positive radii the voltage is well defined.</p><span class=\"fl-display\">\\phi(s_2)-\\phi(s_1)=-\\frac{\\lambda}{2\\pi\\epsilon_0}\\ln\\frac{s_2}{s_1}.</span><p>As <span class=\"fl-inline\">s_2</span> grows without bound, the logarithm grows without bound. Fix the reference at a finite radius for the ideal infinite line.</p>"
  },
  "MCQ-26": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The stated claim substitutes 'Its field grows exponentially at infinity.' for the valid conclusion 'Its logarithmic potential difference does not approach a finite limit at infinity..' integrating <i>1/s</i> gives a logarithm, so only finite-radius potential differences are well behaved.</p>"
+  "why": "<p>With <span class=\"fl-inline\">E(s)=K/s</span> for <span class=\"fl-inline\">K&gt;0</span>, integrating from <span class=\"fl-inline\">s</span> to <span class=\"fl-inline\">2s</span> gives a drop <span class=\"fl-inline\">K\\ln2</span>. From <span class=\"fl-inline\">2s</span> to <span class=\"fl-inline\">4s</span> the ratio of the endpoints is again two. The weaker field is integrated over a longer distance, leaving the same drop.</p>"
  },
  "MCQ-27": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The pillbox has two equal flux faces sharing the source <i>σ A</i>.</p>"
+  "why": "<p>An isolated uniform sheet is symmetric under reflection through its plane. The fields above and below have equal magnitude and opposite directions. Each pillbox face contributes the same signed flux, giving <span class=\"fl-inline\">2EA=|\\sigma|A/\\epsilon_0</span> in magnitude. The two faces explain the factor of two.</p>"
  },
  "MCQ-28": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The stated claim substitutes '<i>|σ|/ε<sub>0</sub></i>' for the valid conclusion '<i>|σ|/(2ε<sub>0</sub>)</i>.' the pillbox has two equal flux faces sharing the source <i>σ A</i>.</p>"
+  "why": "<p>The expression <span class=\"fl-inline\">\\sigma/\\epsilon_0</span> is the jump in the signed normal field. In this case <span class=\"fl-inline\">E_z</span> changes from <span class=\"fl-inline\">-\\sigma/(2\\epsilon_0)</span> below to <span class=\"fl-inline\">+\\sigma/(2\\epsilon_0)</span> above. Its magnitude on one side is half the jump.</p>"
  },
  "MCQ-29": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The individual sheet fields add between opposite signs and cancel outside.</p>"
+  "why": "<p>Between the sheets each field points from the positive sheet toward the negative one. The two contributions have equal magnitude <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span> and add. Outside, one points away from the positive sheet and the other toward the negative sheet, in opposite directions.</p>"
  },
  "MCQ-30": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The stated claim substitutes 'Magnitude <i>σ/(2ε<sub>0</sub>)</i> everywhere' for the valid conclusion 'Magnitude <i>σ/ε<sub>0</sub></i> between and zero outside.' the individual sheet fields add between opposite signs and cancel outside.</p>"
+  "why": "<p>In the gap both fields point upward and add to <span class=\"fl-inline\">\\sigma/\\epsilon_0</span>. Above the upper sheet the positive sheet's field points up and the negative sheet's field points down, so they cancel. Doubling the gap doubles the voltage drop at fixed sheet charge but leaves these ideal fields unchanged.</p>"
  },
  "MCQ-31": {
   "answer": "C",

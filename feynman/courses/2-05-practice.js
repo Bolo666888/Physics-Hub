@@ -243,24 +243,26 @@ Feynman.add('2-05', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What is the radial dependence of an ideal infinite line-charge field?</p>",
+   "prompt": "<p>At a perpendicular distance <span class=\"fl-inline\">s&gt;0</span> from an infinite straight line of fixed uniform nonzero charge density, how does the field magnitude vary?</p>",
    "choices": [
-    "<i>E ∝ 1/s<sup>2</sup></i>",
-    "<i>E ∝ s</i>",
-    "<i>E ∝ 1/s</i>",
+    "<span class=\"fl-inline\">E\\propto 1/s^2</span>",
+    "<span class=\"fl-inline\">E\\propto s</span>",
+    "<span class=\"fl-inline\">E\\propto 1/s</span>",
     "It is independent of distance."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>A student analyzing line-charge symmetry claims: '<i>E ∝ 1/s<sup>2</sup></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>An ideal line charge produces <span class=\"fl-inline\">120\\,\\mathrm{N/C}</span> at a radial distance of <span class=\"fl-inline\">3.0\\,\\mathrm{cm}</span>. What magnitude should a probe read at <span class=\"fl-inline\">6.0\\,\\mathrm{cm}</span>?</p>",
    "choices": [
-    "The claim fails because cylindrical area grows as <i>s</i>, so constant enclosed flux gives an inverse-first-power field",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">60\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">30\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">120\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">240\\,\\mathrm{N/C}</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
@@ -269,20 +271,22 @@ Feynman.add('2-05', 'practice', {
    "choices": [
     "Only the two end caps.",
     "All pieces equally.",
-    "Only the curved side; the end-cap flux is zero.",
+    "Only the curved side carries flux.",
     "No piece because the field is tangent everywhere."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>A student analyzing line gaussian surface claims: 'Only the two end caps.' Which assessment is most precise?</p>",
+   "prompt": "<p>A coaxial Gaussian cylinder around a uniformly charged infinite line is lengthened from <span class=\"fl-inline\">L</span> to <span class=\"fl-inline\">2L</span> at fixed radius. What happens to its side flux and its cap flux?</p>",
    "choices": [
-    "The claim fails because the radial field is normal to the curved side and tangent to the cap planes",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "The side flux doubles and the cap flux stays zero.",
+    "Both contributions double from nonzero values.",
+    "The side flux stays zero and the cap flux doubles.",
+    "The side flux stays unchanged and the cap flux stays zero."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
@@ -293,62 +297,68 @@ Feynman.add('2-05', 'practice', {
     "Its logarithmic potential difference does not approach a finite limit at infinity.",
     "Potential cannot be defined for any line source.",
     "The line contains no charge per unit length."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A student analyzing line potential claims: 'Its field grows exponentially at infinity.' Which assessment is most precise?</p>",
+   "prompt": "<p>The potential drops by <span class=\"fl-inline\">5.0\\,\\mathrm V</span> in moving radially from <span class=\"fl-inline\">s</span> to <span class=\"fl-inline\">2s</span> away from an infinite positive line charge. What is <span class=\"fl-inline\">\\phi(4s)-\\phi(2s)</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because integrating <i>1/s</i> gives a logarithm, so only finite-radius potential differences are well behaved"
-   ]
+    "<span class=\"fl-inline\">+5.0\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">-2.5\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">-10\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">-5.0\\,\\mathrm V</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>What is the field magnitude on either side of one infinite nonconducting sheet?</p>",
+   "prompt": "<p>What field magnitude does a single infinite, uniformly charged nonconducting sheet of density <span class=\"fl-inline\">\\sigma</span> produce on either side in vacuum?</p>",
    "choices": [
-    "<i>|σ|/ε<sub>0</sub></i>",
-    "<i>|σ|/(4πε<sub>0</sub>r<sup>2</sup>)</i>",
-    "<i>|σ|/(2ε<sub>0</sub>)</i>",
+    "<span class=\"fl-inline\">|\\sigma|/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">|\\sigma|/(4\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">|\\sigma|/(2\\epsilon_0)</span>",
     "Zero on one side and nonzero on the other."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>A student analyzing single sheet claims: '<i>|σ|/ε<sub>0</sub></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>An isolated positive sheet at <span class=\"fl-inline\">z=0</span> produces <span class=\"fl-inline\">E_z=+300\\,\\mathrm{N/C}</span> just above it. What is <span class=\"fl-inline\">E_z(0^+)-E_z(0^-)</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because the pillbox has two equal flux faces sharing the source <i>σ A</i>",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">300\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">600\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-600\\,\\mathrm{N/C}</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>Two infinite sheets carry <i>+σ</i> and <i>-σ</i>. What field pattern results?</p>",
+   "prompt": "<p>Two infinite parallel nonconducting sheets in vacuum carry uniform surface charge densities <span class=\"fl-inline\">+\\sigma</span> and <span class=\"fl-inline\">-\\sigma</span> with <span class=\"fl-inline\">\\sigma&gt;0</span>. What field pattern results?</p>",
    "choices": [
-    "Magnitude <i>σ/(2ε<sub>0</sub>)</i> everywhere",
-    "Magnitude <i>σ/ε<sub>0</sub></i> between and zero outside",
+    "Magnitude <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span> everywhere",
+    "Magnitude <span class=\"fl-inline\">\\sigma/\\epsilon_0</span> between and zero outside",
     "Zero between and double outside",
     "An inverse-square field in every region"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>A student analyzing opposite sheets claims: 'Magnitude <i>σ/(2ε<sub>0</sub>)</i> everywhere' Which assessment is most precise?</p>",
+   "prompt": "<p>A positive infinite sheet at <span class=\"fl-inline\">z=0</span> and a negative one at <span class=\"fl-inline\">z=d</span> carry equal charge magnitudes <span class=\"fl-inline\">\\sigma</span> per area. They are moved to a separation <span class=\"fl-inline\">2d</span> with their charges fixed. What are the new signed fields <span class=\"fl-inline\">E_z</span> in the gap and above both sheets?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because the individual sheet fields add between opposite signs and cancel outside"
-   ]
+    "<span class=\"fl-inline\">\\sigma/(2\\epsilon_0),\\ \\sigma/(2\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">\\sigma/(2\\epsilon_0),\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ \\sigma/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\sigma/\\epsilon_0,\\ 0</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-31",
