@@ -48,7 +48,7 @@ Feynman.add('1-08', 'lessons', [
     "body": "<p>A runner completes a lap and returns to the starting line. What are displacement and distance traveled?</p>",
     "heading": "Concept check 1",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Displacement is zero because final and initial positions match. Distance traveled is the positive lap length.</p>"
+    "answer": "<p>Displacement is final position minus initial position, so it is zero. Distance adds the lengths of all the segments, giving one lap. On a <span class=\"fl-inline\">400\\,\\mathrm m</span> track the runner travels <span class=\"fl-inline\">400\\,\\mathrm m</span> even though the average velocity for the lap is zero.</p>"
    },
    {
     "body": "<p>Can the car table prove the car was stationary throughout minute 4-5 because its position changed by only <i>100 ft</i>?</p>",

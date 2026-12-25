@@ -123,10 +123,10 @@ Feynman.add('1-10', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If two skaters push apart from rest and one has twice the speed magnitude of the other, what mass relation follows in Newtonian mechanics?</p>",
+    "body": "<p>Two skaters push apart from rest on ice with negligible external horizontal impulse. One has twice the speed of the other. What mass relation follows in Newtonian mechanics?</p>",
     "heading": "Concept check 2",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Their momenta are equal and opposite, so <i>m<sub>1</sub>|v<sub>1</sub>|=m<sub>2</sub>|v<sub>2</sub>|</i>. The faster skater has half the mass.</p>"
+    "answer": "<p>Initial horizontal momentum is zero. Their final momenta must be equal in magnitude and opposite in direction. If the slower skater has speed <span class=\"fl-inline\">v</span>, then</p><span class=\"fl-display\">m_{\\rm fast}(2v)=m_{\\rm slow}v.</span><p>The faster skater has half the mass. Each receives the same magnitude of impulse from the other.</p>"
    }
   ]
  },
@@ -340,7 +340,7 @@ Feynman.add('1-10', 'lessons', [
     "body": "<p>Does a photon's zero invariant mass imply zero momentum?</p>",
     "heading": "Concept check 5",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> No. For a photon, <i>E=pc</i>, so nonzero energy implies nonzero momentum even though invariant mass is zero.</p>"
+    "answer": "<p>No. In <span class=\"fl-inline\">E^2=p^2c^2+m^2c^4</span>, setting <span class=\"fl-inline\">m=0</span> leaves <span class=\"fl-inline\">p=E/c</span> for positive energy. A photon absorbed by a surface therefore transfers momentum along its direction of travel. This is one way light can exert pressure.</p>"
    }
   ]
  },

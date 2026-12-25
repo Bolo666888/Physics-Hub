@@ -237,10 +237,10 @@ Feynman.add('1-11', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Vectors <b><i>A</i></b> and <b><i>B</i></b> share a common tail. Which way does <b><i>A</i></b><i>-</i><b><i>B</i></b> point?</p>",
+    "body": "<p>Distinct vectors <span class=\"fl-inline\">\\mathbf A</span> and <span class=\"fl-inline\">\\mathbf B</span> have a common tail. Which way does <span class=\"fl-inline\">\\mathbf A-\\mathbf B</span> point?</p>",
     "heading": "Concept check 5",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> From the head of <b><i>B</i></b> to the head of <b><i>A</i></b>, because adding that difference to <b><i>B</i></b> reaches <b><i>A</i></b>.</p>"
+    "answer": "<p>Draw an arrow from the head of <span class=\"fl-inline\">\\mathbf B</span> to the head of <span class=\"fl-inline\">\\mathbf A</span>. Calling that arrow <span class=\"fl-inline\">\\mathbf D</span>, the route along <span class=\"fl-inline\">\\mathbf B</span> then <span class=\"fl-inline\">\\mathbf D</span> ends at the head of <span class=\"fl-inline\">\\mathbf A</span>. Thus <span class=\"fl-inline\">\\mathbf B+\\mathbf D=\\mathbf A</span>, giving <span class=\"fl-inline\">\\mathbf D=\\mathbf A-\\mathbf B</span>. Reversing the arrow gives the opposite difference.</p>"
    }
   ]
  },

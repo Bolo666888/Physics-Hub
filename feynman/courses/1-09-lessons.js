@@ -167,10 +167,10 @@ Feynman.add('1-09', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>An experiment finds <i>a<sub>x</sub>=-5.0x</i> when <i>x</i> is in metres and acceleration in <i>m s<sup>−2</sup></i>. Is the spring constant necessarily <i>5.0 N m<sup>−1</sup></i>?</p>",
+    "body": "<p>A spring experiment gives <span class=\"fl-inline\">a_x=-(5.0\\,\\mathrm{s^{-2}})x</span>. Is the spring constant necessarily <span class=\"fl-inline\">5.0\\,\\mathrm{N/m}</span>?</p>",
     "heading": "Concept Check 4A",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The coefficient <i>5.0 s<sup>−2</sup></i> equals <i>k/m</i>. The mass must be known before <i>k</i> can be determined.</p>"
+    "answer": "<p>No. Combine <span class=\"fl-inline\">F_x=-kx</span> with <span class=\"fl-inline\">F_x=ma_x</span>. The slope of the acceleration graph is <span class=\"fl-inline\">-k/m</span>. For a <span class=\"fl-inline\">2.0\\,\\mathrm{kg}</span> mass the measured slope gives</p><span class=\"fl-display\">k=m(5.0\\,\\mathrm{s^{-2}})=10\\,\\mathrm{N/m}.</span><p>A <span class=\"fl-inline\">1.0\\,\\mathrm{kg}</span> mass would give the same slope with half that spring constant.</p>"
    },
    {
     "body": "<p>At the equilibrium point of an undamped spring oscillator, the spring force is zero. Must the cart be at rest?</p>",
