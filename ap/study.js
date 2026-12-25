@@ -58,7 +58,7 @@ const APStudy = (() => {
     const [group, n] = id.split('-');
     const source = definitions[id[0]];
     const set = group.includes('.') ? 'Set ' + group.slice(1) : '';
-    const part = group === 'b2a' ? 'Part 1' : group === 'b2b' ? 'Part 2' : '';
+    const part = group.endsWith('a') ? 'Part 1' : group.endsWith('b') ? 'Part 2' : '';
     const frq = 'frw'.includes(id[0]) || AP_BANK_FRQ.has(id);
     const kind = frq ? 'FRQ' : 'MCQ';
     const label = [source, set || part, kind + ' ' + n].filter(Boolean).join(' · ');
@@ -160,7 +160,7 @@ const APStudy = (() => {
       const lessons = c.units.reduce((sum, u) => sum + u.lessons.length, 0);
       const stats = `${c.units.length} units · ${lessons} lessons` + (total ? ` · ${count(total)} questions` : '');
       items.set(c.slug, {key: c.slug, theme: 'ap', title: c.title, group: 'AP Physics', url: c.url,
-        keywords: [c.short, c.level, c.intro, ...c.units.map(u => u.title)].join(' ')});
+        keywords: [c.short, c.level, c.intro, c.keywords, ...c.units.map(u => u.title)].join(' ')});
       grid.insertAdjacentHTML('beforeend', `
         <article class="course-card" data-course="${c.slug}">
           <a href="${c.url}">
@@ -334,26 +334,26 @@ const APStudy = (() => {
   // A classic script per unit works both on a static server and when index.html
   // is opened directly from a folder. Solution images are requested on reveal.
   const loading = new Map();
-  function loadUnit(number) {
-    if (window.apUnitData[number]) return Promise.resolve(window.apUnitData[number]);
-    if (!loading.has(number)) {
-      loading.set(number, new Promise((resolve, reject) => {
+  function loadUnit({bank, number}) {
+    if (window.apUnitData[bank]) return Promise.resolve(window.apUnitData[bank]);
+    if (!loading.has(bank)) {
+      loading.set(bank, new Promise((resolve, reject) => {
         const script = document.createElement('script');
-        script.src = `ap/bank/${number}/index.js`;
-        script.onload = () => resolve(window.apUnitData[number]);
+        script.src = `ap/bank/${bank}/index.js`;
+        script.onload = () => resolve(window.apUnitData[bank]);
         script.onerror = () => {
-          loading.delete(number);
+          loading.delete(bank);
           reject(new Error('Unable to load the questions in unit ' + number));
         };
         document.head.append(script);
       }));
     }
-    return loading.get(number);
+    return loading.get(bank);
   }
 
   function practiceSheet(u, id, size, solution = false) {
     const label = (solution ? 'Worked solution' : 'Original question') + ' · ' + question(id).label;
-    const file = `ap/bank/${u.number}/${id}-${solution ? 'a' : 'q'}.webp`;
+    const file = `ap/bank/${u.bank}/${id}-${solution ? 'a' : 'q'}.webp`;
     return `<button type="button" class="sheet" aria-label="Enlarge ${esc(label)}" title="Enlarge">
       <img src="${file}" width="${size[0]}" height="${size[1]}" alt="${esc(label)}"
         style="max-width:${Math.ceil(size[0]/1.62)}px">
@@ -508,7 +508,7 @@ const APStudy = (() => {
         <button type="button" aria-pressed="true">Reading view</button>
         <button type="button" aria-pressed="false">Original sheet</button>
       </div>` : ''}
-      ${repair(q.id)}
+      ${record.note ? `<div class="given-data">${prose(record.note)}</div>` : repair(q.id)}
       ${view ? `<div class="question-text">${readingPart(view, 0)}</div>` : ''}
       ${practiceSheet(u, q.id, record.prompt)}
       <div class="attempt">
@@ -573,7 +573,8 @@ const APStudy = (() => {
       let guide = '';
       if (record.guide) {
         const sheet = practiceSheet(u, q.id, record.guide, true);
-        guide = record.solution ? `<details class="source-guide"><summary>Original ${record.key ? 'answer explanation' : 'scoring guide'} ${icon('chevron')}</summary>${sheet}</details>` : sheet;
+        const note = record.guideNote ? `<div class="given-data">${prose(record.guideNote)}</div>` : '';
+        guide = record.solution ? `<details class="source-guide"><summary>Original ${record.key ? 'answer explanation' : 'scoring guide'} ${icon('chevron')}</summary>${note}${sheet}</details>` : sheet;
       }
       explanation.innerHTML = `
         <h3>${heading}</h3>
@@ -782,7 +783,7 @@ const APStudy = (() => {
       if (!id) rememberFilters(form, base + (matches[i]?.id || '') + suffix);
     }
     form.onsubmit = e => { e.preventDefault(); if (!wide.matches) menu.open = false; };
-    loadUnit(u.number).then(bank => {
+    loadUnit(u).then(bank => {
       if (!form.isConnected) return;
       // Share credit for identical prompts across worksheets and review units.
       for (const q of list) {

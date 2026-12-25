@@ -18,6 +18,7 @@ run('thermo-sketches');
 run('field-sketches');
 run('circuit-sketches');
 run('optics-sketches');
+run('em-sketches');
 run('bank/index');
 run('catalog');
 const courses = vm.runInContext('Object.values(AP_COURSES)',scope);
@@ -25,7 +26,7 @@ const topics = vm.runInContext('AP_TOPICS',scope);
 const repeats = vm.runInContext('AP_REPEATS',scope);
 const byCourse = {
   'physics-1': [8,50,1195], 'physics-2':[7,49,1692],
-  mechanics:[7,46,0], electricity:[6,39,0]
+  mechanics:[7,46,0], electricity:[6,39,941]
 };
 const totals = {mcq:0,frq:0,two:0,guides:0};
 const records = new Map(), locations = new Map();
@@ -71,7 +72,7 @@ function checkReading(id,q) {
   assert.equal(used.size,art.length,id+' unreferenced diagram');
   if(!art.length)return;
   const [unit,source,width,height]=sheet;
-  assert.equal(locations.get(source),unit,id+' diagram unit');
+  assert.equal(locations.get(source),String(unit),id+' diagram unit');
   // Some practice exam items share a higher-resolution figure with another
   // placement even though they have independently written solutions.
   assert.deepEqual(records.get(source).reading,q.reading,id+' diagram source');
@@ -126,7 +127,7 @@ for(const c of courses) {
       assert(l.lines.join(' ').split(/\s+/).length>=340,l.url+' unexpectedly short lesson');
       assert.equal(l.lines.filter(line=>line.startsWith('? ')).length,1,l.url+' needs exactly one self-check');
       assert(!/https?:|www\.|collegeboard\.org|\uFFFD/i.test(l.lines.join(' ')),l.url+' invalid text');
-      if(c.level==='Algebra')assert(u.questions.some(k=>topics[k]?.includes(l.number)),l.url+' has no practice');
+      if(u.bank!==null)assert(u.questions.some(k=>topics[k]?.includes(l.number)),l.url+' has no practice');
       for(const line of l.lines) {
         if(line.startsWith('? '))assert.equal(line.split(' | ').length,2,l.url);
         if(line.startsWith('~ ')) {
@@ -137,9 +138,9 @@ for(const c of courses) {
         checkLine(line,l.url);
       }
     }
-    if(c.level!=='Algebra'){assert(!u.questions.length);continue;}
-    run('bank/'+u.number+'/index');
-    const bank = scope.window.apUnitData[u.number];
+    if(u.bank===null){assert(!u.questions.length);continue;}
+    run('bank/'+u.bank+'/index');
+    const bank = scope.window.apUnitData[u.bank];
     assert.equal(Object.keys(bank).length,u.questions.length);
     for(const id of u.questions) {
       assert(!ids.has(id),'duplicate '+id);
@@ -149,7 +150,7 @@ for(const c of courses) {
       assert(q,id);
       unique(u.url+'/practice/'+id);
       records.set(id,q);
-      locations.set(id,u.number);
+      locations.set(id,u.bank);
       assert(topics[id]?.length,id+' missing topic');
       for(const number of [...topics[id],...(q.topics||[])]) assert(lessonNumbers.has(number),id+' invalid number '+number);
       const frq='frw'.includes(id[0])||vm.runInContext('AP_BANK_FRQ.has('+JSON.stringify(id)+')',scope);
@@ -161,6 +162,11 @@ for(const c of courses) {
       totals[frq?'frq':'mcq']++;
       if(q.key.length===2)totals.two++;
       if(q.guide)totals.guides++;
+      if(q.note)checkLine(q.note,id+' clarification');
+      if(q.guideNote) {
+        assert(q.guide,id+' note without guide');
+        checkLine(q.guideNote,id+' guide note');
+      }
       if(!q.solution) { missing++; assert.fail('Missing written walkthrough '+id); }
       const steps=q.solution.split(' | ');
       assert(steps.length>=2 && steps.every(step=>step.trim().length),id+' incomplete walkthrough');
@@ -170,7 +176,7 @@ for(const c of courses) {
       checkLine(q.solution,id);
       for(const [kind,dims] of [['q',q.prompt],['a',q.guide]]) {
         if(kind==='a'&&!dims) continue;
-        const file='ap/bank/'+u.number+'/'+id+'-'+kind+'.webp';
+        const file='ap/bank/'+u.bank+'/'+id+'-'+kind+'.webp';
         const buf=fs.readFileSync(file);
         assert.equal(buf.toString('ascii',8,12),'WEBP',id);
         assert(dims[0]>0&&dims[1]>0,id);
@@ -185,7 +191,7 @@ for(const c of courses) {
   assert.deepEqual([c.units.length,lessons,questions],byCourse[c.slug],c.title);
   console.log(c.title,c.units.length,'units',lessons,'lessons',questions,'bank questions',missing,'missing explanations');
 }
-assert.deepEqual(totals,{mcq:2561,frq:326,two:19,guides:1389});
+assert.deepEqual(totals,{mcq:3446,frq:382,two:19,guides:2002});
 assert.equal(Object.keys(topics).length,ids.size);
 for(const [id,q] of records) {
   checkReading(id,q);
@@ -193,7 +199,8 @@ for(const [id,q] of records) {
   // should still be reachable from each of its linked topic lessons.
   for(const lesson of [...topics[id],...(q.topics||[])]) {
     const number=parseInt(lesson,10);
-    const entries=scope.window.apUnitData[number];
+    const prefix=locations.get(id).startsWith('em/')?'em/':'';
+    const entries=scope.window.apUnitData[prefix+number];
     assert(Object.keys(entries).some(k=>topics[k].includes(lesson) &&
       (entries[k].ref||k)===(q.ref||id)),id+' unreachable from lesson '+lesson);
   }
@@ -204,8 +211,8 @@ for(const [id,q] of records) {
     assert.deepEqual(q.reading,records.get(q.ref).reading,'Mismatched reading '+id);
   }
 }
-assert.equal(copies,666);
-assert.equal(Object.keys(repeats).length,508);
+assert.equal(copies,710);
+assert.equal(Object.keys(repeats).length,552);
 // A mark follows the problem across lesson filters, duplicate worksheets
 // and review units. Every shared mark must refer to the same task and key.
 const progressId = id => {
@@ -234,6 +241,20 @@ assert.equal(examples.size,184);
 console.log(examples.size,'guided examples with hints,',helpTopics.size,'math refreshers');
 console.log(records.size,'reading views,',crops,'diagram crops,',records.size-copies,'distinct worked solutions');
 assert.equal(records.get('b15.8-4').key,'D');
+// Keep numbered placements and progress identities separate. The supplied
+// E&M exam draws from multiple units and repeats 40 bank questions.
+const em = [...records.keys()].filter(id => locations.get(id).startsWith('em/'));
+assert.equal(new Set(em.map(progressId)).size,897);
+assert.equal(em.filter(id=>id.startsWith('cem')).length,120);
+assert.equal(em.filter(id=>id.startsWith('rem')).length,12);
+assert.equal(em.filter(id=>!records.get(id).key).length,56);
+assert.equal(em.filter(id=>records.get(id).guide).length,613);
+for(let n=1;n<=40;n++)assert.match(progressId('eem-'+n),/^bem/);
+for(const [id,key] of Object.entries({'bem10-37':'E','bem10-43':'B','bem11-65':'E','bem13-90':'E'})) {
+  assert.equal(records.get(id).key,key,id+' verified key');
+  assert(records.get(id).guideNote,id+' missing explanation of source discrepancy');
+}
+assert.equal(records.get('bem11-88').reading.parts[1],'$V_0+QC-I^2R=0$');
 const drawings=vm.runInContext('APSolutionFigures',scope);
 let charts=0;
 for(const key of drawings.keys()) {
@@ -246,9 +267,9 @@ for(const key of drawings.keys()) {
   assert(!/NaN|undefined|Infinity|https?:/.test(markup),key+' invalid markup');
   if(markup.includes('slope-triangle'))charts++;
 }
-assert.equal(charts,28);
+assert.equal(charts,36);
 console.log(drawings.keys().length,'illustrated solution steps, including',charts,'experimental fits');
 console.log(totals);
-assert.equal(ids.size,2887);
+assert.equal(ids.size,3828);
 console.log(expressions,'math expressions,',figures.size,'interactive figures,',problems,'issues');
 assert.equal(problems,0);

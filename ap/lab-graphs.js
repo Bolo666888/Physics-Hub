@@ -121,4 +121,35 @@
   lab('r14-3',2,'Diffraction order m','Sine of angle to the central beam',ticks(0,5,1),ticks(0,1,.2),
     pairs([1,2,3,4,5],[13,22,38,51,80].map(theta=>Math.sin(theta*Math.PI/180))),
     'A step of one order changes the sine by the wavelength divided by the grating spacing.');
+
+  // Physics C E&M. The sphere and cylinder trials supply plotted points,
+  // so their coordinates are read to the precision of the printed grid.
+  lab('fem8-14',0,'Inverse separation squared (m⁻²)','Balance reading (μN)',
+    ticks(0,100,20),ticks(9000,13000,1000),
+    pairs([7.5,25,40,59,82.5],[9200,9700,10250,11450,12750]),
+    'Approximate readings from the first graph. The rightmost point is the closest approach of the two spheres.');
+  lab('rem8-3',2,'Charge product Q₁Q₂ (μC²)','Separation squared (m²)',
+    ticks(0,80,20),ticks(0,.24,.06),
+    pairs([4*2,6*2,8*4,10*6,12*6],[.13,.20,.31,.39,.46].map(square)),
+    'At fixed force, separation squared grows in proportion to the charge product. Convert μC² to C² before finding k.');
+  lab('rem9-3',2,'Position x (cm)','Potential difference (V)',
+    ticks(40,46,1),ticks(0,10,2),pairs([41,42,43,44,45],[9.65,7.55,6.05,3.55,2.25]),
+    'These measurements keep y fixed at 52 cm. The negative slope indicates a positive x-component of electric field.');
+  lab('rem10-3',3,'Reciprocal gap (m⁻¹)','Charge (nC)',
+    [0,100,200,300,400,500,550],ticks(0,5,1),
+    pairs([2,2.5,4,7,9.5].map(d=>1000/d),[4.13,3.54,2.00,1.14,.93]),
+    'Convert each gap from millimeters to meters before taking its reciprocal. The slope is ε₀ times the overlap area and the voltage.');
+  lab('bem11-6',3,'Current (A)','Potential difference (V)',
+    ticks(0,.5,.1),ticks(0,125,25),pairs([.05,.10,.20,.40,.50],[12,24,50,100,120]),
+    'The slope in volts per ampere estimates the filament resistance over the measured range.');
+  lab('bem11-21',3,'Supply emf (V)','Cylinder voltage (V)',
+    ticks(0,12,2),ticks(0,5,1),pairs([1.65,4.35,6.1,8.5,11.6],[1.08,1.50,3.20,4.13,4.98]),
+    'Approximate points read from the printed grid. The slope gives the fraction of the supply voltage across the cylinder.');
+  lab('bem12-80',4,'Current squared (A²)','Force per unit length (N/m)',
+    ticks(0,2500,500),[...ticks(0,.005,.001),[.0055,'']],
+    pairs([10,20,30,40,50].map(square),[2.2e-4,9.7e-4,1.6e-3,3.8e-3,5.0e-3]),
+    'Both wires carry the same current. Plotting its square gives a slope of μ₀ divided by 2π times the separation.');
+  lab('bem12-91',3,'Supply emf (V)','Magnetic field (10⁻⁵ T)',
+    ticks(0,10,2),ticks(0,25,5),pairs([1.48,2.94,4.36,5.81,7.31],[4.7,10.7,13.7,20.4,24.9]),
+    'Each vertical division of one unit represents 10⁻⁵ T. Convert the fitted slope to teslas per volt to calculate the resistance.');
 })();

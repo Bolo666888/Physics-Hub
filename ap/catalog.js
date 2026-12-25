@@ -2,7 +2,7 @@
 
 const AP_COURSES = {
   'physics-1': {
-    title: 'AP Physics 1', short: 'Physics 1', level: 'Algebra', first: 1,
+    title: 'AP Physics 1', short: 'Physics 1', level: 'Algebra', first: 1, bank: '',
     intro: 'Start with motion you can measure. Use graphs, forces and conservation laws to explain everything from a bouncing ball to water flowing through a pipe.',
     units: [
       ['Kinematics', 'How can a graph tell you when a moving object turns around?'],
@@ -16,7 +16,7 @@ const AP_COURSES = {
     ]
   },
   'physics-2': {
-    title: 'AP Physics 2', short: 'Physics 2', level: 'Algebra', first: 9,
+    title: 'AP Physics 2', short: 'Physics 2', level: 'Algebra', first: 9, bank: '',
     intro: 'Follow energy from microscopic collisions to electrical circuits, waves and atoms. Use the mechanics of Physics 1 to reason about systems you cannot see directly.',
     units: [
       ['Thermodynamics', 'How does the random motion of molecules move a piston?'],
@@ -42,7 +42,8 @@ const AP_COURSES = {
     ]
   },
   electricity: {
-    title: 'AP Physics C: Electricity and Magnetism', short: 'C E&M', level: 'Calculus', first: 8,
+    title: 'AP Physics C: Electricity and Magnetism', short: 'C E&M', level: 'Calculus', first: 8, bank: 'em/',
+    keywords: '物理C电磁题库 物理C电磁2025CB题库',
     intro: 'Build electric and magnetic fields from individual sources. Use symmetry, flux and circulation to move from continuous charge distributions to time-dependent circuits.',
     units: [
       ['Electric charges, fields and Gauss’s law', 'When does symmetry turn a surface integral into a simple product?'],
@@ -62,14 +63,17 @@ for (const [slug, course] of Object.entries(AP_COURSES)) {
   course.url = '#ap-physics/' + slug;
   course.units = course.units.map(([title, intro], index) => {
     const number = course.first + index;
-    const questions = course.level === 'Algebra' ? AP_SETS[number] : [];
+    // The algebra courses and C E&M use some of the same unit numbers.
+    // Use the bank path for data, keeping the printed number in every URL.
+    const bank = course.bank === undefined ? null : course.bank + number;
+    const questions = bank === null ? [] : AP_SETS[bank];
     // A few worksheets repeat questions whose matching lessons are all in a
     // different unit. Keep the source numbering and let students filter them.
     const reviews = new Set(questions.filter(id =>
       !AP_TOPICS[id].some(topic => parseInt(topic, 10) === number)));
     return {
       number, title, intro, slug, url: course.url + '/' + number, lessons: [],
-      questions, reviews
+      bank, questions, reviews
     };
   });
 }

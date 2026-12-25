@@ -130,6 +130,50 @@ async function checkPracticeProgress(page,visit) {
   assert.equal(await self.getAttribute('aria-pressed'),'true');
   await self.click();
   assert.equal(await mark(),'');
+  await page.setViewportSize({width:1280,height:900});
+  await visit('ap-physics');
+  await page.click('.search-trigger');
+  await page.fill('#query','物理C电磁题库');
+  await page.click('#results a[href="#ap-physics/electricity"]');
+  await page.waitForSelector('.units');
+  assert.equal(await page.locator('.unit-link').count(),6);
+  await page.click('.unit-link a[href="#ap-physics/electricity/8"]');
+  await page.click('.study-tabs a:nth-child(2)');
+  await page.waitForSelector('.problem .reveal');
+  assert.equal(await count(),'0 of 235 complete');
+  await page.selectOption('#filters [name=part]','Part 2');
+  assert.equal(await count(),'0 of 54 complete');
+  await page.click('#filters button[type=reset]');
+  await page.check('#filters [name=unique]');
+  assert.equal(await count(),'0 of 222 complete');
+  await page.selectOption('#filters [name=source]','Practice exam');
+  assert.equal(await count(),'0 of 9 complete');
+  await page.fill('#filters [name=words]','#6');
+  assert.equal(await count(),'0 of 1 complete');
+  assert.equal(await page.textContent('.problem h2'),'Practice exam · MCQ 6');
+  await page.click('.question-head .save');
+  await answer('C').click();
+  await grade(true);
+  await jump('electricity/8/practice/bem8a-108');
+  assert.equal(await mark(),'complete');
+  assert.equal(await count(),'2 of 235 complete');
+  await jump('physics-1/8/practice/b8-1');
+  assert.equal(await mark(),'');
+  await page.click('#navigation a[href="#bookmarks"]');
+  await page.click('#saved a[href="#ap-physics/electricity/8/practice/eem-6"]');
+  await page.waitForSelector('.problem .reveal');
+  await closed();
+  assert.equal(await mark(),'complete');
+  assert.equal(await page.locator('.answers :checked').count(),0);
+  await jump('electricity/10/practice/bem10-43');
+  await answer('A').click();
+  await grade(false);
+  await answer('B').click();
+  await grade(true);
+  await page.click('.reveal');
+  await page.click('.source-guide summary');
+  assert.match(await page.textContent('.source-guide .given-data'),/corrected result is B/);
+  console.log('E&M search, part filters, shared exam marks, bookmarks and corrected key passed');
   console.log('Practice grading, retries, filtered progress, shared questions and self-assessment passed');
 }
 
@@ -509,17 +553,18 @@ async function checkPracticeProgress(page,visit) {
       errors.push(...result.bad);
     }
     const widths=quick?[375]:[320,1190];
-    for(const width of widths)for(let unit=1;unit<=15;unit++) {
+    const banks=await page.evaluate(()=>Object.values(AP_COURSES).flatMap(c=>
+      c.units.filter(u=>u.questions.length).map(u=>({course:c.slug,unit:u.number}))));
+    for(const width of widths)for(const {course,unit} of banks) {
       await page.setViewportSize({width,height:824});
-      const course=unit<=8?'physics-1':'physics-2';
       await visit('ap-physics/'+course+'/'+unit+'/practice');
       await page.waitForSelector('.problem .reveal');
       const result=await page.evaluate(async({unit,course,quick})=>{
         const bad=[];
-        const bank=apUnitData[unit];
+        const u=AP_COURSES[course].units.find(u=>u.number===unit);
+        const bank=apUnitData[u.bank];
         const ids=Object.keys(bank);
         let guides=0,questions=0,linked=0,crops=0,workedDiagrams=0;
-        const u=AP_COURSES[course].units.find(u=>u.number===unit);
         for(const l of u.lessons) {
           const full=ids.filter(id=>AP_TOPICS[id].includes(l.number));
           const unique=ids.some(id=>AP_REPEATS[id]);
@@ -566,6 +611,8 @@ async function checkPracticeProgress(page,visit) {
           }
           for(const line of p.querySelectorAll('.reading-line'))expect(line.scrollWidth<=line.clientWidth+2,'text overflow');
           expect(answer.hidden && !answer.childNodes.length && !p.querySelector('img[src$="-a.webp"]'),'early answer');
+          if(q.note)expect(p.querySelector('.given-data')?.textContent.length>0,'missing clarification');
+          if(q.guideNote)expect(!p.textContent.includes(q.guideNote),'early key correction');
           const check=p.querySelector('.check-answer');
           const tile=document.querySelector('.numbers a[aria-current]');
           const feedback=p.querySelector('.check-result');
@@ -637,6 +684,7 @@ async function checkPracticeProgress(page,visit) {
               expect(!guide.getClientRects().length,'guide open by default');
               answer.querySelector('.source-guide summary').click();
               expect(guide.getClientRects().length,'guide did not open');
+              if(q.guideNote)expect(answer.querySelector('.source-guide .given-data')?.textContent.length>0,'missing guide note');
             }
             try{await guide.decode()}catch{bad.push(id+' guide decode')}
             expect(guide.naturalWidth===q.guide[0] && guide.naturalHeight===q.guide[1],'guide size');
@@ -653,11 +701,11 @@ async function checkPracticeProgress(page,visit) {
       },{unit,course,quick});
       for(const field of ['questions','guides','linked','crops','workedDiagrams'])stats[field]+=result[field];
       errors.push(...result.bad);
-      console.log(width+'px unit',unit,'questions',result.questions,'guide sheets',result.guides,'issues',result.bad.length,...result.bad.slice(0,5));
+      console.log(width+'px',course,'unit',unit,'questions',result.questions,'guide sheets',result.guides,'issues',result.bad.length,...result.bad.slice(0,5));
     }
     assert.equal(thirdParty.size,0,'Off-site requests '+[...thirdParty]);
-    assert.equal(stats.linked,99*widths.length);
-    if(!quick)assert.equal(stats.questions,2887*widths.length);
+    assert.equal(stats.linked,138*widths.length);
+    if(!quick)assert.equal(stats.questions,3828*widths.length);
     console.log('Inspected',stats,'errors',errors.length);
     if(errors.length)throw Error(errors.slice(0,60).join('\n'));
   } finally {

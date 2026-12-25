@@ -288,7 +288,7 @@ navigate(false);
 const finder = $('#finder');
 const query = $('#query');
 const results = $('#results');
-const normalize = text => text.toLowerCase().replace(/®/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const normalize = text => text.toLowerCase().replace(/®/g, '').replace(/[^a-z0-9\p{Script=Han}]+/gu, ' ').trim();
 
 function search() {
   const terms = normalize(query.value).split(' ');
