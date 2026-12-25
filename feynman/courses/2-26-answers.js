@@ -2,17 +2,17 @@ Feynman.add('2-26', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 5,
-  "why": "<p>A stationary point charge has the Coulomb scalar potential and no current-generated vector potential in this gauge.</p><p><b>Reasoning path.</b> Start in the source rest frame. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> State the electric field derived there. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>In the stationary Coulomb solution the current vanishes. Choose <span class=\"fl-inline\">\\mathbf A'=\\mathbf0</span> and integrate the radial field from infinity to get <span class=\"fl-inline\">\\phi'=q/(4\\pi\\epsilon_0r')</span>. Differentiating recovers the electric field, which points outward for <span class=\"fl-inline\">q&gt;0</span>.</p><span class=\"fl-display\">\\mathbf E'=-\\nabla'\\phi'=\\frac{q\\hat{\\mathbf r}'}{4\\pi\\epsilon_0 r'^2}</span>",
   "other": {
-   "A": "<p>The charge velocity is zero in its rest frame.</p>",
+   "A": "<p>Both potentials vanish, so their derivatives give zero field even near the charge.</p>",
    "B": "<p>Coulomb potential varies as inverse distance.</p>",
-   "D": "<p>This swaps field and potential roles.</p>"
+   "D": "<p>A static vector potential with zero scalar potential gives no electric field. The Coulomb field would be missing.</p>"
   }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The four-potential transforms as one Lorentz vector.</p><p><b>Reasoning path.</b> Transform the complete four-potential. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Reverse the boost and predict the sign. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>In the rest frame only the time entry <span class=\"fl-inline\">\\phi'/c</span> is nonzero. Boosting to a lab where the charge moves along <span class=\"fl-inline\">+x</span> gives <span class=\"fl-inline\">A_x=\\gamma\\beta\\phi'/c</span>. The inverse boost subtracts the mixing term and gives <span class=\"fl-inline\">A'_x=\\gamma(A_x-\\beta\\phi/c)=0</span>.</p>",
   "other": {
    "B": "<p>Gauge freedom does not demand nonzero components.</p>",
    "C": "<p>Magnetic field is frame dependent.</p>",
@@ -22,7 +22,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-03": {
   "answer": "C",
   "page": 6,
-  "why": "<p>It follows from boosting <i>A<sup>μ</sup>=(φ/c,</i> <b><i>A</i></b> <i>)</i>.</p><p><b>Reasoning path.</b> Use units and boost direction. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Take <i>v→0</i>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>For a charge moving along the boost, the lab components are <span class=\"fl-inline\">\\phi=\\gamma\\phi'</span> and <span class=\"fl-inline\">A_\\parallel=\\gamma(v/c)\\phi'/c</span>. Dividing eliminates both <span class=\"fl-inline\">\\gamma</span> and the unknown rest potential.</p><span class=\"fl-display\">\\mathbf A=\\frac{\\mathbf v}{c^2}\\phi</span><p>At fixed nonzero separation the vector potential tends to zero as the speed tends to zero.</p>",
   "other": {
    "A": "<p>A scalar cannot be crossed with a vector.</p>",
    "B": "<p>The dimensions and scaling are wrong.</p>",
@@ -32,7 +32,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-04": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Only the longitudinal event coordinate transforms with gamma.</p><p><b>Reasoning path.</b> Transform one spacetime event. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Evaluate on the transverse plane. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The field event has <span class=\"fl-inline\">x'=\\gamma(x-vt)</span>, <span class=\"fl-inline\">y'=y</span> and <span class=\"fl-inline\">z'=z</span> in the charge frame. Inserting these into the ordinary spatial distance there gives the longitudinal factor <span class=\"fl-inline\">\\gamma^2</span>. Directly beside the charge, <span class=\"fl-inline\">x=vt</span>, so <span class=\"fl-inline\">r'=\\sqrt{y^2+z^2}</span>.</p>",
   "other": {
    "B": "<p>Gamma is wrongly applied transversely.</p>",
    "C": "<p>The moving charge position is omitted.</p>",
@@ -42,7 +42,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-05": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The source-to-observer separation equals light travel distance.</p><p><b>Reasoning path.</b> Connect the source event by a null signal. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Solve it for a stationary charge. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>Trace the observation event back along its past light cone. The delay is the distance from the emission point to the observer divided by <span class=\"fl-inline\">c</span>. For a stationary charge at <span class=\"fl-inline\">\\mathbf x_0</span> this solves explicitly as</p><span class=\"fl-display\">t_r=t-\\frac{|\\mathbf x-\\mathbf x_0|}{c}.</span>",
   "other": {
    "A": "<p>That would imply instantaneous propagation.</p>",
    "B": "<p>The right side is dimensionless rather than time.</p>",
@@ -52,9 +52,9 @@ Feynman.add('2-26', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Known uniform motion links retarded and present positions algebraically.</p><p><b>Reasoning path.</b> Separate representation from propagation. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Explain why acceleration spoils the shortcut. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>During the light-travel interval a uniformly moving source covers exactly <span class=\"fl-inline\">\\mathbf v(t-t_r)</span>. Adding this displacement to its retarded position gives its current position. If the velocity changes, that extrapolation uses the wrong displacement, so the shortcut fails.</p>",
   "other": {
-   "B": "<p>They are generally different.</p>",
+   "B": "<p>Equality only occurs in special cases such as a stationary source. With nonzero constant speed and finite delay the two positions differ.</p>",
    "C": "<p>Causal propagation remains at <i>c</i>.</p>",
    "D": "<p>Lorenz-gauge retarded potentials are causal.</p>"
   }
@@ -62,9 +62,9 @@ Feynman.add('2-26', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 7,
-  "why": "<p>It packages retarded position and velocity for the potential formula.</p><p><b>Reasoning path.</b> Label actual, retarded, and projected points. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> State what data determine it. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>Extend the tangent to the trajectory at emission using the position and velocity at <span class=\"fl-inline\">t_r</span>. The result at observation time is</p><span class=\"fl-display\">\\mathbf x_{\\rm proj}=\\mathbf x_q(t_r)+\\mathbf v(t_r)(t-t_r).</span><p>Two trajectories agreeing up to emission can yield this same projected point and different actual positions at <span class=\"fl-inline\">t</span>.</p>",
   "other": {
-   "A": "<p>It refers to source history.</p>",
+   "A": "<p>The construction starts on the source worldline at the emission event. No change of detector coordinates is needed.</p>",
    "B": "<p>The real trajectory may bend after the retarded event.</p>",
    "C": "<p>It is a construction, not a signal.</p>"
   }
@@ -72,17 +72,17 @@ Feynman.add('2-26', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Retardation and the four-potential structure are additional physical assumptions.</p><p><b>Reasoning path.</b> Expose hidden assumptions. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> List the role of superposition. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>A single boost of the Coulomb solution handles a uniformly moving source. For general motion the wave equation and the causal boundary choice select earlier source events. Linearity then permits adding the retarded contributions of many charges to obtain the total potential.</p>",
   "other": {
    "A": "<p>That follows once the transformation law is accepted.</p>",
-   "B": "<p>That is Coulomb's law.</p>",
+   "B": "<p>The inverse-distance dependence is already part of the assumed static solution.</p>",
    "D": "<p>That is supplied by relativity.</p>"
   }
  },
  "MCQ-09": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The retarded arguments depend on the observation event.</p><p><b>Reasoning path.</b> Differentiate implicit retarded data. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Identify the far-zone term. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The emission time changes with the observation event. Differentiating the velocity in a retarded potential therefore introduces the acceleration at emission by the chain rule.</p><span class=\"fl-display\">\\partial_t\\mathbf v(t_r)=\\mathbf a(t_r)\\,\\partial_t t_r</span><p>For a point source the acceleration-dependent radiation field falls as <span class=\"fl-inline\">1/R</span> at large distance, whereas the velocity field falls as <span class=\"fl-inline\">1/R^2</span>.</p>",
   "other": {
    "B": "<p>The quantities have different dimensions and roles.</p>",
    "C": "<p>The radiation field is gauge invariant.</p>",

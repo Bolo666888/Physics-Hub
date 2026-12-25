@@ -3,13 +3,14 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>In the rest frame of a point charge, which potential pair is simplest?</p>",
+   "prompt": "<p>Which potential pair is the usual static Coulomb solution for a nonzero point charge at rest, with zero potential at infinity?</p>",
    "choices": [
-    "<i>φ'=0</i>, <b><i>A</i></b> <i>'=</i> <b><i>v</i></b> <i>φ'/c<sup>2</sup></i>",
-    "<i>φ'=q r'</i>, <b><i>A</i></b> <i>'=0</i>",
-    "<i>φ'=q/(4πε<sub>0</sub>r')</i>, <b><i>A</i></b> <i>'=0</i>",
-    "<i>φ'=0</i>, <b><i>A</i></b> <i>'=q</i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span><i>/r'</i>"
-   ]
+    "<span class=\"fl-inline\">\\phi'=0,\\ \\mathbf A'=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\phi'=q r',\\ \\mathbf A'=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\phi'=q/(4\\pi\\epsilon_0 r'),\\ \\mathbf A'=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\phi'=0,\\ \\mathbf A'=q\\hat{\\mathbf r}'/r'</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,40 +21,44 @@ Feynman.add('2-26', 'practice', {
     "Gauge invariance requires every component to be nonzero.",
     "The magnetic field is an invariant scalar.",
     "The charge accelerates during a boost."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>For a charge moving uniformly with <b><i>v</i></b>, which SI relation connects the potentials?</p>",
+   "prompt": "<p>For a uniformly moving charge with velocity <span class=\"fl-inline\">\\mathbf v</span>, which SI relation follows by boosting the static Coulomb potentials?</p>",
    "choices": [
-    "<b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>×φ</i>",
-    "<b><i>A</i></b> <i>=c<sup>2</sup></i> <b><i>v</i></b> <i>φ</i>",
-    "<b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>φ/c<sup>2</sup></i>",
-    "<b><i>A</i></b> <i>=φ/</i> <b><i>v</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf A=\\mathbf v\\times\\phi</span>",
+    "<span class=\"fl-inline\">\\mathbf A=c^2\\mathbf v\\phi</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/c^2</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\phi/\\mathbf v</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>For motion along <i>x</i>, which event relation is correct?</p>",
+   "prompt": "<p>A charge moves along the lab axis with <span class=\"fl-inline\">x_q=vt</span>. For a field event <span class=\"fl-inline\">(ct,x,y,z)</span>, which expression gives its squared spatial distance from the charge in the charge rest frame?</p>",
    "choices": [
-    "<i>r'<sup>2</sup>=γ<sup>2</sup>(x-vt)<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup></i>",
-    "<i>r'<sup>2</sup>=(x-vt)<sup>2</sup>+γ<sup>2</sup>(y<sup>2</sup>+z<sup>2</sup>)</i>",
-    "<i>r'<sup>2</sup>=x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup></i>",
-    "<i>r'<sup>2</sup>=γ<sup>2</sup>(x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>)</i>"
-   ]
+    "<span class=\"fl-inline\">r'^2=\\gamma^2(x-vt)^2+y^2+z^2</span>",
+    "<span class=\"fl-inline\">r'^2=(x-vt)^2+\\gamma^2(y^2+z^2)</span>",
+    "<span class=\"fl-inline\">r'^2=x^2+y^2+z^2</span>",
+    "<span class=\"fl-inline\">r'^2=\\gamma^2(x^2+y^2+z^2)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>What defines the retarded time?</p>",
+   "prompt": "<p>For an observation at <span class=\"fl-inline\">(t,\\mathbf x)</span> away from a charge following <span class=\"fl-inline\">\\mathbf x_q(t)</span>, what defines the retarded source time <span class=\"fl-inline\">t_r</span>?</p>",
    "choices": [
-    "<i>t<sub>r</sub>=t</i> for every source",
-    "<i>t-t<sub>r</sub>=v/c</i>",
-    "<i>t-t<sub>r</sub>=|</i> <b><i>x</i></b> <i>-</i> <b><i>x</i></b><i><sub>q</sub>(t<sub>r</sub>)|/c</i>",
-    "<i>t<sub>r</sub>=t+|</i> <b><i>x</i></b> <i>|/c</i>"
-   ]
+    "<span class=\"fl-inline\">t_r=t</span> for every source",
+    "<span class=\"fl-inline\">t-t_r=v/c</span>",
+    "<span class=\"fl-inline\">t-t_r=|\\mathbf x-\\mathbf x_q(t_r)|/c</span>",
+    "<span class=\"fl-inline\">t_r=t+|\\mathbf x|/c</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-26', 'practice', {
     "The retarded position equals the present position.",
     "Signals travel infinitely fast.",
     "All potentials are instantaneous in Lorenz gauge."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,29 +81,32 @@ Feynman.add('2-26', 'practice', {
     "The actual present position of the charge.",
     "A location measured faster than light.",
     "The point reached by extending the retarded velocity uniformly to the observation time."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>Which claim is not supplied by Coulomb's law and Lorentz transformations alone?</p>",
+   "prompt": "<p>Which input for an accelerated source requires an additional physical assumption beyond the static Coulomb solution and Lorentz boosts?</p>",
    "choices": [
     "Uniform source velocity can be assigned a gamma factor.",
     "A stationary point charge has inverse-distance potential.",
-    "That physical potentials use the causal retarded solution and depend on retarded source data.",
+    "The choice of retarded four-potentials determined by earlier source events.",
     "Lorentz boosts mix time and space."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>Why can fields contain acceleration terms when point-charge potentials have no explicit acceleration term?</p>",
+   "prompt": "<p>The usual retarded point-charge potentials depend on source position and velocity. How can the derived fields also contain acceleration?</p>",
    "choices": [
     "Differentiating retarded position and velocity brings in retarded acceleration.",
     "Acceleration is equal to scalar potential.",
     "Acceleration appears from a gauge error.",
     "The fields are unrelated to potentials."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
