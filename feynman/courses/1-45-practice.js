@@ -345,29 +345,32 @@ Feynman.add('1-45', 'practice', {
     "pressure must be zero",
     "the first law fails",
     "latent heat and the phase-volume difference change strongly and vanish at criticality"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>At <i>T=400 K</i>, <i>dP/dT=2.0×10<sup>5</sup> Pa K<sup>−1</sup></i>, and <i>Δ V=1.5×10<sup>−4</sup> m<sup>3</sup> mol<sup>−1</sup></i>. The latent heat is</p>",
+   "prompt": "<p>At <span class=\"fl-inline\">T=400\\,\\mathrm K</span> the coexistence slope is <span class=\"fl-inline\">2.0\\times10^5\\,\\mathrm{Pa/K}</span> and <span class=\"fl-inline\">\\Delta V=1.5\\times10^{-4}\\,\\mathrm{m^3/mol}</span>. What is the molar latent heat?</p>",
    "choices": [
     "<i>12 J mol<sup>−1</sup></i>",
     "<i>120 J mol<sup>−1</sup></i>",
     "<i>12 kJ mol<sup>−1</sup></i>",
     "<i>120 kJ mol<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Which assumption permits <i>V<sub>G</sub>-V<sub>L</sub>≈ RT/P</i> per mole?</p>",
+   "prompt": "<p>Which assumptions allow the molar volume change on vaporization to be written <span class=\"fl-inline\">V_G-V_L\\simeq RT/P</span>?</p>",
    "choices": [
     "the liquid is an ideal gas",
     "the vapor is ideal and its volume greatly exceeds the liquid volume",
     "latent heat is zero",
     "the two phase volumes are equal"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
@@ -378,7 +381,8 @@ Feynman.add('1-45', 'practice', {
     "thermodynamics always gives every integration constant",
     "microscopic models need not obey the second law",
     "the two approaches can never be compared"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -389,7 +393,8 @@ Feynman.add('1-45', 'practice', {
     "vapor becomes denser than liquid",
     "the positive-slope coexistence curve requires higher temperature for higher saturation pressure",
     "the gas constant increases"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -400,7 +405,8 @@ Feynman.add('1-45', 'practice', {
     "has no effect",
     "makes absolute temperature negative",
     "raises the melting temperature"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
@@ -411,7 +417,8 @@ Feynman.add('1-45', 'practice', {
     "the fixed temperature",
     "the saturation pressure",
     "the chemical identity"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",

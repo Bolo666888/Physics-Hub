@@ -282,7 +282,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-29": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The assumptions of constant latent heat, large vapor volume, and sharply distinct phases break down.</p><p><b>Diagnostic reasoning.</b> The exact local thermodynamic relation and its approximate integrated form have different domains of validity. For Clapeyron calculations, use a common molar basis, convert volumes to cubic metres, and test the sign from the density ordering. Invert the reported slope and its units as a second check, especially when a small phase-volume difference makes the direct slope steep.</p>",
+  "why": "<p>As the liquid and vapor become indistinguishable, both <span class=\"fl-inline\">V_G-V_L</span> and <span class=\"fl-inline\">L</span> tend to zero. Neglecting <span class=\"fl-inline\">V_L</span> and treating <span class=\"fl-inline\">L</span> as constant then breaks down. In the full ratio <span class=\"fl-inline\">L/[T(V_G-V_L)]</span>, vanishing numerator and denominator alone tell us neither the size nor the sign of the limiting slope.</p>",
   "other": {
    "A": "<p>Absolute temperature remains the proper scale.</p>",
    "B": "<p>Critical pressure is not zero.</p>",
@@ -292,27 +292,27 @@ Feynman.add('1-45', 'answers', {
  "MCQ-30": {
   "answer": "C",
   "page": 11,
-  "why": "<p><i>L=TΔ V(dP/dT)=400(1.5×10<sup>−4</sup>)(2.0×10<sup>5</sup>)=1.2×10<sup>4</sup> J</i>.</p><p><b>Diagnostic reasoning.</b> Multiply the three factors and convert joules to kilojoules only at the end. For Clapeyron calculations, use a common molar basis, convert volumes to cubic metres, and test the sign from the density ordering. Invert the reported slope and its units as a second check, especially when a small phase-volume difference makes the direct slope steep.</p>",
+  "why": "<p>Rearrange the Clapeyron slope to solve for the signed molar heat,</p><span class=\"fl-display\">L=T\\Delta V\\frac{dP}{dT}.</span><p>First multiply the slope by the molar volume change. Since <span class=\"fl-inline\">\\mathrm{Pa\\,m^3}=\\mathrm J</span>, the product is <span class=\"fl-inline\">30\\,\\mathrm{J/(mol\\,K)}</span>. Now multiply by <span class=\"fl-inline\">400\\,\\mathrm K</span> to obtain <span class=\"fl-inline\">12000\\,\\mathrm{J/mol}=12\\,\\mathrm{kJ/mol}</span>.</p>",
   "other": {
-   "A": "<p>This omits the pressure magnitude by three orders.</p>",
-   "B": "<p>This remains low by two orders.</p>",
-   "D": "<p>This is high by a factor of ten.</p>"
+   "A": "<p>The numerical result <span class=\"fl-inline\">12</span> belongs with kilojoules per mole. Reporting joules per mole loses a factor of <span class=\"fl-inline\">1000</span>.</p>",
+   "B": "<p>Multiplying the volume change by the slope already gives <span class=\"fl-inline\">30\\,\\mathrm{J/(mol\\,K)}</span>. A heat of <span class=\"fl-inline\">120\\,\\mathrm{J/mol}</span> would correspond to only <span class=\"fl-inline\">4\\,\\mathrm K</span>.</p>",
+   "D": "<p>The powers of ten in the product give <span class=\"fl-inline\">10^{-4}10^5=10</span>. Using <span class=\"fl-inline\">100</span> there overestimates the heat tenfold.</p>"
   }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Neglecting <i>V<sub>L</sub></i> and using the ideal-gas molar volume gives the approximation.</p><p><b>Diagnostic reasoning.</b> State both parts: vapor ideality and dominance of vapor volume over condensed-phase volume. For integrated vapor pressure, check that the ideal-vapor, negligible-liquid-volume, and constant-latent-heat assumptions are actually invoked. Repeat the prediction over a narrower temperature interval; improved linearity supports, but does not prove, the constant-property approximation.</p>",
+  "why": "<p>Start with the exact difference <span class=\"fl-inline\">\\Delta V=V_G(1-V_L/V_G)</span>. A small ratio <span class=\"fl-inline\">V_L/V_G</span> lets us keep only <span class=\"fl-inline\">V_G</span>. A separate ideal-gas approximation gives <span class=\"fl-inline\">V_G\\simeq RT/P</span> per mole. Both steps matter as the vapor becomes denser.</p>",
   "other": {
    "A": "<p>The condensed phase is not being modeled as an ideal gas.</p>",
-   "C": "<p>A zero latent heat would remove the ordinary first-order transition.</p>",
+   "C": "<p>Latent heat enters the slope formula separately. Its value cannot justify ignoring the liquid volume or imposing an ideal vapor equation of state.</p>",
    "D": "<p>Equal volumes make the approximation impossible rather than valid.</p>"
   }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 12,
-  "why": "<p>This captures their complementary strengths and the constraint that microscopic theories must satisfy thermodynamic laws.</p><p><b>Diagnostic reasoning.</b> Separate model-independent constraints from model-dependent numerical detail. For integrated vapor pressure, check that the ideal-vapor, negligible-liquid-volume, and constant-latent-heat assumptions are actually invoked. Repeat the prediction over a narrower temperature interval; improved linearity supports, but does not prove, the constant-property approximation.</p>",
+  "why": "<p>Thermodynamics relates the coexistence slope to measurable quantities through <span class=\"fl-inline\">dP/dT=L/(T\\Delta V)</span>. A molecular model might predict the values of <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">\\Delta V</span> from forces and structure. In equilibrium its predictions must satisfy the thermodynamic relation, providing a check on the model.</p>",
   "other": {
    "B": "<p>Thermodynamic differential relations often leave material constants undetermined.</p>",
    "C": "<p>Any valid microscopic model must reproduce macroscopic thermodynamic behavior in the appropriate limit.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Positive <i>dP<sub>sat</sub>/dT</i> means a higher imposed coexistence pressure corresponds to higher temperature.</p><p><b>Diagnostic reasoning.</b> Boiling occurs when saturation pressure matches the applied pressure, so the phase curve supplies the trend. For integrated vapor pressure, check that the ideal-vapor, negligible-liquid-volume, and constant-latent-heat assumptions are actually invoked. Repeat the prediction over a narrower temperature interval; improved linearity supports, but does not prove, the constant-property approximation.</p>",
+  "why": "<p>At boiling, the saturation pressure matches the imposed pressure. For ordinary vaporization both <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">V_G-V_L</span> are positive, so the Clapeyron slope <span class=\"fl-inline\">dP_{\\rm sat}/dT</span> is positive. Reaching a higher external pressure therefore requires a higher temperature.</p>",
   "other": {
    "A": "<p>Vaporization latent heat remains positive in the ordinary regime.</p>",
    "B": "<p>Vapor normally remains less dense than liquid.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Clapeyron gives positive <i>dP/dT</i>, so higher pressure corresponds to higher melting temperature.</p><p><b>Diagnostic reasoning.</b> Water is an important exception because its liquid is denser than its solid near ordinary pressure. For integrated vapor pressure, check that the ideal-vapor, negligible-liquid-volume, and constant-latent-heat assumptions are actually invoked. Repeat the prediction over a narrower temperature interval; improved linearity supports, but does not prove, the constant-property approximation.</p>",
+  "why": "<p>On melting, set <span class=\"fl-inline\">\\Delta V=V_L-V_S&gt;0</span>. Inverting the Clapeyron slope gives</p><span class=\"fl-display\">\\frac{dT_m}{dP}=\\frac{T_m\\Delta V}{L_f}&gt;0.</span><p>Pressure favors the more compact solid. A higher temperature is needed to bring the liquid back into equilibrium with it.</p>",
   "other": {
    "A": "<p>A positive volume change gives a positive, not negative, melting-curve slope.</p>",
    "B": "<p>Pressure couples to the nonzero phase-volume difference.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Additional volume converts liquid into vapor while both phases remain at the same coexistence conditions.</p><p><b>Diagnostic reasoning.</b> A flat pressure curve does not mean the state is unchanged; phase fraction and total volume evolve. For integrated vapor pressure, check that the ideal-vapor, negligible-liquid-volume, and constant-latent-heat assumptions are actually invoked. Repeat the prediction over a narrower temperature interval; improved linearity supports, but does not prove, the constant-property approximation.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">x</span> for the fraction of moles in the vapor. The molar volume on the plateau is a weighted average,</p><span class=\"fl-display\">V=(1-x)V_L+xV_G,</span><span class=\"fl-display\">x=\\frac{V-V_L}{V_G-V_L}.</span><p>Increasing <span class=\"fl-inline\">V</span> at fixed coexistence temperature raises <span class=\"fl-inline\">x</span> until the last liquid vanishes. The saturation pressure stays fixed throughout the two-phase segment.</p>",
   "other": {
    "B": "<p>The path is an isotherm by construction.</p>",
    "C": "<p>Pressure remains at its saturation value along the ideal equilibrium plateau.</p>",
