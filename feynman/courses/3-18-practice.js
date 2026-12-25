@@ -489,18 +489,20 @@ Feynman.add('3-18', 'practice', {
     "<i>J=1</i> only.",
     "<i>J=0,1,2</i>.",
     "<i>J=3/2</i> only."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A product has <i>m<sub>a</sub>=1,m<sub>b</sub>=-1/2</i>. What is <i>M</i>?</p>",
+   "prompt": "<p>A spin-one and a spin-half system are in a product state with <span class=\"fl-inline\">m_a=1</span> and <span class=\"fl-inline\">m_b=-1/2</span> along the same axis. What is <span class=\"fl-inline\">M</span>?</p>",
    "choices": [
     "<i>M=3/2</i>.",
     "<i>M=-1/2</i>.",
     "No total projection exists before coupling.",
     "<i>M=1/2</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
@@ -511,29 +513,32 @@ Feynman.add('3-18', 'practice', {
     "Seven.",
     "Twelve.",
     "Only the stretched <i>J=4</i> multiplet."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Two identical fermions share a symmetric spatial orbital. Which spin sector is allowed?</p>",
+   "prompt": "<p>Two identical spin-half fermions share a symmetric spatial state and have no other active internal labels. Which spin sector is allowed?</p>",
    "choices": [
     "The symmetric triplet only.",
     "Either sector with no exchange restriction.",
     "The antisymmetric singlet.",
     "No spin state."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>After lowering once, what determines relative coefficients?</p>",
+   "prompt": "<p>After lowering a coupled highest-weight product once, what determines the two relative coefficients before normalization?</p>",
    "choices": [
     "Equal probabilities by assumption.",
     "Photon parity alone.",
     "The known ladder square roots from each subsystem lowering operator.",
     "An arbitrary new normalization for each product."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
@@ -544,7 +549,8 @@ Feynman.add('3-18', 'practice', {
     "Normalization is lost inevitably.",
     "The two spins become distinguishable.",
     "Some displayed Clebsch-Gordan signs change, but physical probabilities remain consistent."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
@@ -555,40 +561,44 @@ Feynman.add('3-18', 'practice', {
     "<i>r=1,s=3</i>.",
     "<i>r=4,s=0</i>.",
     "<i>r=3,s=1</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A fundamental spin-two field is considered. Can the construction still derive its rotation coefficients?</p>",
+   "prompt": "<p>Can the symmetric-spinor construction give the rotation coefficients for a fundamental massive spin-two field in its rest frame?</p>",
    "choices": [
-    "Yes; representation mathematics is independent of physical compositeness.",
+    "Yes, the rotation representation depends on the spin label.",
     "No, only literal composites rotate.",
     "Only if parity is violated.",
     "The field must split into measured spin halves."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Which combinations have definite parity?</p>",
+   "prompt": "<p>Choose phases so inversion exchanges a pair of opposite direction-helicity modes. Which pure states within their span have definite parity?</p>",
    "choices": [
     "Normalized sums and differences of the direction-helicity partners.",
     "Either directional state alone.",
     "An incoherent mixture only.",
     "A photon number eigenstate regardless of direction."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>A line mixes E1 and M1 amplitudes. What can appear?</p>",
+   "prompt": "<p>Suppose parity mixing permits E1 and M1 amplitudes for the same resolved line. What can appear in a polarization measurement?</p>",
    "choices": [
     "The two amplitudes can never coexist.",
     "Interference and angular-polarization terms sensitive to their relative phase when final records overlap.",
     "All selection rules disappear.",
     "The photon becomes a parity eigenstate in one direction."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",

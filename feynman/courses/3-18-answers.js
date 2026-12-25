@@ -402,101 +402,101 @@ Feynman.add('3-18', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The sum and difference endpoints are <i>3/2</i> and <i>1/2</i>. Deeper check: Check dimensions.</p>",
+  "why": "<p>The largest projection is <span class=\"fl-inline\">1+1/2=3/2</span>. The lowest allowed total is <span class=\"fl-inline\">|1-1/2|=1/2</span>. One unit step connects them.</p><span class=\"fl-display\">(2\\cdot\\tfrac32+1)+(2\\cdot\\tfrac12+1)=4+2=6.</span><p>This agrees with the three spin-one choices times the two spin-half choices.</p>",
   "other": {
-   "B": "<p>The numerical or algebraic form \"<i>J=1</i> only\" fails normalization or a special-angle check. Evaluating angular-momentum triangle rule produces \"<i>J=3/2</i> and <i>J=1/2</i>.\"</p>",
-   "C": "<p>The numerical or algebraic form \"<i>J=0,1,2</i>\" fails normalization or a special-angle check. Evaluating angular-momentum triangle rule produces \"<i>J=3/2</i> and <i>J=1/2</i>.\"</p>",
-   "D": "<p>The numerical or algebraic form \"<i>J=3/2</i> only\" fails normalization or a special-angle check. Evaluating angular-momentum triangle rule produces \"<i>J=3/2</i> and <i>J=1/2</i>.\"</p>"
+   "B": "<p>An integer and a half-integer give half-integer projections, which a <span class=\"fl-inline\">J=1</span> multiplet lacks.</p>",
+   "C": "<p>These are the totals for two spin-one systems. The second spin here has only two substates.</p>",
+   "D": "<p>The stretched quartet covers four of the six states. Two more states form a doublet.</p>"
   }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The signed magnetic quantum numbers add arithmetically. Deeper check: List which <i>J</i> multiplets can contain that <i>M</i>.</p>",
+  "why": "<p>The signed projections add, so <span class=\"fl-inline\">M=1-1/2=1/2</span>. For spins one and one-half, both the <span class=\"fl-inline\">3/2</span> quartet and <span class=\"fl-inline\">1/2</span> doublet have a state at this projection. Knowing <span class=\"fl-inline\">M</span> does not separate those two contributions to the product.</p>",
   "other": {
-   "A": "<p>The numerical or algebraic form \"<i>M=3/2</i>\" fails normalization or a special-angle check. Evaluating projection addition produces \"<i>M=1/2</i>.\"</p>",
-   "B": "<p>The numerical or algebraic form \"<i>M=-1/2</i>\" fails normalization or a special-angle check. Evaluating projection addition produces \"<i>M=1/2</i>.\"</p>",
-   "C": "<p>The claim \"No total projection exists before coupling\" changes a preparation, symmetry, or distinguishable final-state record that projection addition holds fixed. The explicit construction yields \"<i>M=1/2</i>.\"</p>"
+   "A": "<p>This result would require the second spin to point up along the chosen axis.</p>",
+   "B": "<p>This retains only the second projection, omitting the first spin's full positive unit.</p>",
+   "C": "<p>The product is already an eigenket of <span class=\"fl-inline\">J_{az}+J_{bz}</span>, even if it has no sharp total <span class=\"fl-inline\">J</span>.</p>"
   }
  },
  "MCQ-43": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The smaller spin one yields <i>2(1)+1=3</i> values. Deeper check: Verify the dimension sum.</p>",
+  "why": "<p>The endpoints are <span class=\"fl-inline\">3+1=4</span> and <span class=\"fl-inline\">3-1=2</span>. The intervening <span class=\"fl-inline\">J=3</span> is also allowed, giving three multiplets. Their dimensions exhaust the original space.</p><span class=\"fl-display\">(2\\cdot4+1)+(2\\cdot3+1)+(2\\cdot2+1)</span><span class=\"fl-display\">=9+7+5=21=7\\cdot3.</span>",
   "other": {
-   "B": "<p>The claim \"Seven\" assigns parity to an incomplete directional state or uses the wrong multipole rule. Under multiplet count, \"Three, with <i>J=4,3,2</i>\" follows.</p>",
-   "C": "<p>The claim \"Twelve\" changes a preparation, symmetry, or distinguishable final-state record that multiplet count holds fixed. The explicit construction yields \"Three, with <i>J=4,3,2</i>.\"</p>",
-   "D": "<p>The statement \"Only the stretched <i>J=4</i> multiplet\" violates angular-momentum addition or magnetic-substate counting. The construction in multiplet count yields \"Three, with <i>J=4,3,2</i>.\"</p>"
+   "B": "<p>Seven is the number of magnetic substates of the first spin by itself.</p>",
+   "C": "<p>The total <span class=\"fl-inline\">J</span> range is only two units wide, so it cannot accommodate twelve unit-spaced multiplets.</p>",
+   "D": "<p>The stretched sector contains nine states. The remaining twelve fill the other two sectors.</p>"
   }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Total fermion antisymmetry requires the spin factor to be antisymmetric when space is symmetric. Deeper check: Write the <i>M=0</i> combinations.</p>",
+  "why": "<p>The exchange signs of the spatial and spin factors must multiply to <span class=\"fl-inline\">-1</span>. A symmetric orbital contributes <span class=\"fl-inline\">+1</span>, leaving a minus sign for spin.</p><span class=\"fl-display\">|\\chi\\rangle=(|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle)/\\sqrt2.</span><p>The plus combination has the same <span class=\"fl-inline\">M=0</span> but lies in the symmetric triplet. Swapping the particle labels distinguishes the two immediately.</p>",
   "other": {
-   "A": "<p>The claim \"The symmetric triplet only\" changes a preparation, symmetry, or distinguishable final-state record that one-half plus one-half Clebsch-Gordan states holds fixed. The explicit construction yields \"The antisymmetric singlet.\"</p>",
-   "B": "<p>The claim \"Either sector with no exchange restriction\" changes a preparation, symmetry, or distinguishable final-state record that one-half plus one-half Clebsch-Gordan states holds fixed. The explicit construction yields \"The antisymmetric singlet.\"</p>",
-   "D": "<p>The statement \"No spin state\" violates angular-momentum addition or magnetic-substate counting. The construction in one-half plus one-half Clebsch-Gordan states yields \"The antisymmetric singlet.\"</p>"
+   "A": "<p>A triplet would make the full product of space and spin symmetric under interchange.</p>",
+   "B": "<p>Exchange constrains the complete state even when the particles give opposite measured spin projections.</p>",
+   "D": "<p>The antisymmetric spin combination provides a valid two-particle state even when the orbitals coincide.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The total lowering operator is the sum of subsystem lowerings and acts coherently. Deeper check: Construct the <i>J=3/2,M=1/2</i> state.</p>",
+  "why": "<p>On a stretched spin-<span class=\"fl-inline\">j</span> factor, <span class=\"fl-inline\">J_-</span> gives <span class=\"fl-inline\">\\hbar\\sqrt{2j}</span> times the adjacent state. Acting with <span class=\"fl-inline\">J_{a-}+J_{b-}</span> on both highest weights gives two terms with relative amplitudes <span class=\"fl-inline\">\\sqrt{2j_a}:\\sqrt{2j_b}</span>.</p><p>For spins one and one-half, the normalized <span class=\"fl-inline\">J=3/2,M=1/2</span> state in the product basis is</p><span class=\"fl-display\">\\sqrt{2/3}|0,+1/2\\rangle+\\sqrt{1/3}|1,-1/2\\rangle.</span>",
   "other": {
-   "A": "<p>The claim \"Equal probabilities by assumption\" changes a preparation, symmetry, or distinguishable final-state record that Clebsch-Gordan ladder method holds fixed. The explicit construction yields \"The known ladder square roots from each subsystem lowering operator.\"</p>",
-   "B": "<p>The alternative \"Photon parity alone\" combines the wrong photon polarization or propagation-axis label. Applying Clebsch-Gordan ladder method gives \"The known ladder square roots from each subsystem lowering operator.\"</p>",
-   "D": "<p>The claim \"An arbitrary new normalization for each product\" changes a preparation, symmetry, or distinguishable final-state record that Clebsch-Gordan ladder method holds fixed. The explicit construction yields \"The known ladder square roots from each subsystem lowering operator.\"</p>"
+   "A": "<p>The two probabilities agree only when the lowering factors have equal magnitudes.</p>",
+   "B": "<p>The commutation relations determine the ladder factors in systems with or without radiation.</p>",
+   "D": "<p>One common normalization preserves the ratio fixed by the action of the total lowering operator.</p>"
   }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Basis rephasing is a convention propagated through coefficients. Deeper check: Check orthogonality of the two <i>M=1/2</i> totals.</p>",
+  "why": "<p>Multiplying a basis ket by <span class=\"fl-inline\">-1</span> multiplies its overlap with every coupled state by <span class=\"fl-inline\">-1</span>. For the <span class=\"fl-inline\">M=1/2</span> columns <span class=\"fl-inline\">(\\sqrt2,1)/\\sqrt3</span> and <span class=\"fl-inline\">(1,-\\sqrt2)/\\sqrt3</span>, reversing the first product changes their first entries together.</p><p>The dot product is still <span class=\"fl-inline\">(\\sqrt2-\\sqrt2)/3=0</span>. Consistently transformed operators and states give the same observable probabilities.</p>",
   "other": {
-   "A": "<p>The numerical or algebraic form \"The allowed <i>J</i> values change\" fails normalization or a special-angle check. Evaluating spin-one plus spin-half coefficients produces \"Some displayed Clebsch-Gordan signs change, but physical probabilities remain consistent.\"</p>",
-   "B": "<p>The claim \"Normalization is lost inevitably\" changes a preparation, symmetry, or distinguishable final-state record that spin-one plus spin-half coefficients holds fixed. The explicit construction yields \"Some displayed Clebsch-Gordan signs change, but physical probabilities remain consistent.\"</p>",
-   "C": "<p>The statement \"The two spins become distinguishable\" violates angular-momentum addition or magnetic-substate counting. The construction in spin-one plus spin-half coefficients yields \"Some displayed Clebsch-Gordan signs change, but physical probabilities remain consistent.\"</p>"
+   "A": "<p>The allowed irreducible representations depend on the two spins. Rephasing cannot add or remove one.</p>",
+   "B": "<p>A sign has unit magnitude, so the sum of squared magnitudes stays fixed.</p>",
+   "C": "<p>Choosing coordinates in the product space does not alter exchange symmetry or the species of the particles.</p>"
   }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Three plus and one minus abstract factors give net half-unit projection sum one. Deeper check: Compute the number of placements.</p>",
+  "why": "<p>There are <span class=\"fl-inline\">2j=4</span> positions. Their projection is <span class=\"fl-inline\">(r-s)/2=1</span>, so the up count exceeds the down count by two. Solving with <span class=\"fl-inline\">r+s=4</span> gives <span class=\"fl-inline\">(r,s)=(3,1)</span>.</p><p>The one down spinor has four possible positions, each with coefficient <span class=\"fl-inline\">1/2</span> in the normalized symmetric sum.</p>",
   "other": {
-   "A": "<p>The numerical or algebraic form \"<i>r=2,s=1</i>\" fails normalization or a special-angle check. Evaluating symmetric-spinor population count produces \"<i>r=3,s=1</i>.\"</p>",
-   "B": "<p>The numerical or algebraic form \"<i>r=1,s=3</i>\" fails normalization or a special-angle check. Evaluating symmetric-spinor population count produces \"<i>r=3,s=1</i>.\"</p>",
-   "C": "<p>The numerical or algebraic form \"<i>r=4,s=0</i>\" fails normalization or a special-angle check. Evaluating symmetric-spinor population count produces \"<i>r=3,s=1</i>.\"</p>"
+   "A": "<p>Three slots would describe the symmetric spin-<span class=\"fl-inline\">3/2</span> construction.</p>",
+   "B": "<p>One up and three down gives <span class=\"fl-inline\">m=-1</span>, with the projection reversed.</p>",
+   "C": "<p>Four up gives the stretched state with <span class=\"fl-inline\">m=2</span>.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The derivation concerns transformation law, not internal structure. Deeper check: Give another mathematical realization of a representation.</p>",
+  "why": "<p>A massive spin-two particle has five spin components in its rest frame. Four symmetric spinors give five independent up counts. Equivalently, a symmetric spatial tensor has six components and removing its trace leaves five, which transform in the same spin-two representation.</p>",
   "other": {
-   "B": "<p>The absolute claim \"No, only literal composites rotate\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from representation versus compositeness is \"Yes; representation mathematics is independent of physical compositeness.\"</p>",
-   "C": "<p>The claim \"Only if parity is violated\" assigns parity to an incomplete directional state or uses the wrong multipole rule. Under representation versus compositeness, \"Yes; representation mathematics is independent of physical compositeness\" follows.</p>",
-   "D": "<p>The statement \"The field must split into measured spin halves\" violates angular-momentum addition or magnetic-substate counting. The construction in representation versus compositeness yields \"Yes; representation mathematics is independent of physical compositeness.\"</p>"
+   "B": "<p>Elementary systems carry rotation representations even in the absence of compositeness.</p>",
+   "C": "<p>Proper rotations are defined independently of a theory's behavior under inversion.</p>",
+   "D": "<p>The spinor factors are a mathematical way to construct the matrix, without a physical splitting process.</p>"
   }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Parity exchanges the pair, so symmetric and antisymmetric combinations diagonalize the exchange. Deeper check: Apply parity twice.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\mathcal P|a\\rangle=|b\\rangle</span> and <span class=\"fl-inline\">\\mathcal P|b\\rangle=|a\\rangle</span> for the two orthogonal modes. Acting on a superposition exchanges its two coefficients.</p><span class=\"fl-display\">\\mathcal P\\frac{|a\\rangle\\pm|b\\rangle}{\\sqrt2}=\\pm\\frac{|a\\rangle\\pm|b\\rangle}{\\sqrt2}.</span><p>Applying the operator twice gives the initial state for either sign. The relative phase distinguishes the two eigenvalues.</p>",
   "other": {
-   "B": "<p>The claim \"Either directional state alone\" changes a preparation, symmetry, or distinguishable final-state record that complete photon parity state holds fixed. The explicit construction yields \"Normalized sums and differences of the direction-helicity partners.\"</p>",
-   "C": "<p>The claim \"An incoherent mixture only\" changes a preparation, symmetry, or distinguishable final-state record that complete photon parity state holds fixed. The explicit construction yields \"Normalized sums and differences of the direction-helicity partners.\"</p>",
-   "D": "<p>The alternative \"A photon number eigenstate regardless of direction\" combines the wrong photon polarization or propagation-axis label. Applying complete photon parity state gives \"Normalized sums and differences of the direction-helicity partners.\"</p>"
+   "B": "<p>Inversion carries either traveling ket into an orthogonal ket, so it cannot differ only by a sign.</p>",
+   "C": "<p>An equal statistical mixture can be invariant under inversion and still have weight in both parity sectors.</p>",
+   "D": "<p>The parity operator preserves photon number but acts within that number sector by changing the mode.</p>"
   }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Mixed multipoles provide coherent routes to suitable common final outcomes and relax a pure-rule classification. Deeper check: Design a polarization observable for mixing.</p>",
+  "why": "<p>Pure E1 and M1 require opposite parity relations. Suppose the material levels have parity admixtures and both amplitudes reach the same final state. In a geometry where the circular outputs have amplitudes <span class=\"fl-inline\">E+M</span> and <span class=\"fl-inline\">E-M</span>, the count difference is</p><span class=\"fl-display\">I_+-I_-=4\\,\\mathrm{Re}(E^*M)</span><p>in common intensity units. A helicity asymmetry then probes the relative phase. Summing these two counts erases that interference term.</p>",
   "other": {
-   "A": "<p>The alternative \"The two amplitudes can never coexist\" combines coherent routes or detected polarization records incorrectly. In multipole parity selection, the complete-event amplitude instead gives \"Interference and angular-polarization terms sensitive to their relative phase when final records overlap.\"</p>",
-   "C": "<p>The absolute claim \"All selection rules disappear\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from multipole parity selection is \"Interference and angular-polarization terms sensitive to their relative phase when final records overlap.\"</p>",
-   "D": "<p>The alternative \"The photon becomes a parity eigenstate in one direction\" combines the wrong photon polarization or propagation-axis label. Applying multipole parity selection gives \"Interference and angular-polarization terms sensitive to their relative phase when final records overlap.\"</p>"
+   "A": "<p>With definite parity and a parity-conserving interaction the two selection rules are incompatible. The premise allows parity admixtures.</p>",
+   "C": "<p>Angular momentum conservation and the requirement of a common detected final state still constrain interference.</p>",
+   "D": "<p>A directed traveling photon is still mapped to the opposite direction by parity. Mixing two multipole amplitudes does not reverse that momentum label.</p>"
   }
  },
  "FRQ-01": {
