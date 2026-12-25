@@ -3,46 +3,50 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which relation expresses completeness of a two-state basis?</p>",
+   "prompt": "<p>Which relation expresses completeness of the two orthonormal spin basis states?</p>",
    "choices": [
-    "<i>Σ<sub>i</sub>|i</i>⟩<i>=0</i>.",
-    "⟨ <i>+|-</i>⟩<i>=1</i>.",
-    "<i>Σ<sub>i=±</sub>|i</i>⟩⟨ <i>i|=I</i>.",
-    "<i>|+</i>⟩<i>=|-</i>⟩."
-   ]
+    "<span class=\"fl-inline\">\\sum_{i=\\pm}|i\\rangle=0</span>",
+    "<span class=\"fl-inline\">\\langle+|-\\rangle=1</span>",
+    "<span class=\"fl-inline\">\\sum_{i=\\pm}|i\\rangle\\langle i|=I</span>",
+    "<span class=\"fl-inline\">|+\\rangle=|-\\rangle</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
    "prompt": "<p>What does orthogonality require for the spin-up and spin-down states of one analyzer?</p>",
    "choices": [
-    "⟨ <i>+|-</i>⟩<i>=1</i>.",
-    "⟨ <i>+|-</i>⟩<i>=-1</i>.",
-    "⟨ <i>+|-</i>⟩<i>=0</i>.",
-    "⟨ <i>+|-</i>⟩<i>=i</i>."
-   ]
+    "<span class=\"fl-inline\">\\langle+|-\\rangle=1</span>",
+    "<span class=\"fl-inline\">\\langle+|-\\rangle=-1</span>",
+    "<span class=\"fl-inline\">\\langle+|-\\rangle=0</span>",
+    "<span class=\"fl-inline\">\\langle+|-\\rangle=i</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>How is the reverse transition amplitude related to the forward amplitude?</p>",
+   "prompt": "<p>What relation holds when the two states in a transition overlap are interchanged?</p>",
    "choices": [
-    "⟨<i>ψ|χ</i>⟩<i>=</i>⟨<i>χ|ψ</i>⟩<i><sup>*</sup></i>.",
-    "⟨<i>ψ|χ</i>⟩<i>=-</i>⟨<i>χ|ψ</i>⟩ always.",
+    "<span class=\"fl-inline\">\\langle\\psi|\\chi\\rangle=\\langle\\chi|\\psi\\rangle^*</span>",
+    "<span class=\"fl-inline\">\\langle\\psi|\\chi\\rangle=-\\langle\\chi|\\psi\\rangle</span> always",
     "The reverse amplitude is always zero.",
     "The two are equal without conjugation for every complex state."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>What are the coefficients in the basis transformation <i>C'<sub>j</sub>=Σ<sub>i</sub>R<sub>ji</sub>C<sub>i</sub></i>?</p>",
+   "prompt": "<p>In the basis change <span class=\"fl-inline\">C'_j=\\sum_i R_{ji}C_i</span> from analyzer <span class=\"fl-inline\">S</span> to analyzer <span class=\"fl-inline\">T</span>, what are the coefficients?</p>",
    "choices": [
-    "<i>R<sub>ji</sub>=|C<sub>i</sub>|<sup>2</sup></i>.",
+    "<span class=\"fl-inline\">R_{ji}=|C_i|^2</span>",
     "<i>R<sub>ji</sub></i> is a classical path count.",
-    "<i>R<sub>ji</sub>=δ<sub>ji</sub></i> for every pair of bases.",
-    "<i>R<sub>ji</sub>=</i>⟨ <i>j<sub>T</sub>|i<sub>S</sub></i>⟩."
-   ]
+    "<span class=\"fl-inline\">R_{ji}=\\delta_{ji}</span> for all pairs of bases",
+    "<span class=\"fl-inline\">R_{ji}=\\langle j_T|i_S\\rangle</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('3-06', 'practice', {
     "It must preserve normalization and all inner products.",
     "It must erase all relative phases.",
     "It must send every state to the same state."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -278,57 +283,62 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>What happens when the completeness operator acts on <i>|ψ</i>⟩?</p>",
+   "prompt": "<p>What does <span class=\"fl-inline\">|+\\rangle\\langle+|+|-\\rangle\\langle-|</span> return when applied to <span class=\"fl-inline\">|\\psi\\rangle</span> in the same two-state space?</p>",
    "choices": [
     "It annihilates every component of the state.",
     "It returns only the <i>+z</i> projection.",
-    "It returns <i>|ψ</i>⟩.",
+    "The original <span class=\"fl-inline\">|\\psi\\rangle</span>.",
     "It doubles the normalized ket."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>What is ⟨ <i>+|+</i>⟩ for a normalized basis state?</p>",
+   "prompt": "<p>What is <span class=\"fl-inline\">\\langle+|+\\rangle</span> for a normalized spin basis state?</p>",
    "choices": [
-    "<i>0</i>, because the state is orthogonal to itself.",
-    "<i>-1</i>, because spin is half-integer.",
-    "<i>|C<sub>+</sub>|<sup>2</sup></i>, which depends on the prepared state.",
-    "<i>1</i>."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-1</span>",
+    "<span class=\"fl-inline\">|C_+|^2</span> for an arbitrary input",
+    "<span class=\"fl-inline\">1</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>If the forward amplitude is <i>i/2</i>, what is the reverse?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">\\langle\\chi|\\psi\\rangle=i/2</span>, what is <span class=\"fl-inline\">\\langle\\psi|\\chi\\rangle</span>?</p>",
    "choices": [
-    "<i>+i/2</i>, with no conjugation.",
-    "<i>-i/2</i>.",
-    "<i>1/4</i>, the associated probability.",
-    "<i>-2i</i>, the reciprocal amplitude."
-   ]
+    "<span class=\"fl-inline\">+i/2</span>",
+    "<span class=\"fl-inline\">-i/2</span>",
+    "<span class=\"fl-inline\">1/4</span>",
+    "<span class=\"fl-inline\">-2i</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>For a unitary analyzer-basis transformation <i>C'=RC</i>, which matrix recovers the original column <i>C</i> from <i>C'</i>?</p>",
+   "prompt": "<p>For a unitary transformation <span class=\"fl-inline\">C'=RC</span>, which matrix applied to <span class=\"fl-inline\">C'</span> recovers <span class=\"fl-inline\">C</span>?</p>",
    "choices": [
-    "Use <i>R<sup>T</sup></i> even when entries are complex.",
-    "Apply the same <i>R</i> a second time for any rotation.",
-    "Take the reciprocal of each nonzero matrix entry.",
-    "<i>R</i><sup>†</sup>."
-   ]
+    "<span class=\"fl-inline\">R^{\\mathsf T}</span> for any complex <span class=\"fl-inline\">R</span>",
+    "<span class=\"fl-inline\">R</span> again in every case",
+    "The reciprocal of each nonzero entry",
+    "<span class=\"fl-inline\">R^\\dagger</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 10,
    "prompt": "<p>Which matrix equation directly verifies preservation of every inner product under a proposed analyzer-basis transformation?</p>",
    "choices": [
-    "<i>R</i><sup>†</sup> <i>R=I</i>.",
-    "<i>R<sup>2</sup>=I</i> for every allowed basis change.",
-    "<i>R</i><sup>†</sup><i>=R</i> for every rotation.",
-    "<i>det R=0</i>, so the map removes one channel."
-   ]
+    "<span class=\"fl-inline\">R^\\dagger R=I</span>",
+    "<span class=\"fl-inline\">R^2=I</span>",
+    "<span class=\"fl-inline\">R^\\dagger=R</span>",
+    "<span class=\"fl-inline\">\\det R=0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",

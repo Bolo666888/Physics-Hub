@@ -2,7 +2,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Completeness means resolving the identity through every mutually exclusive basis state.</p>",
+  "why": "<p>Each projector keeps one component and discards the other. In the ordered basis <span class=\"fl-inline\">|+\\rangle,|-\\rangle</span> the two matrices add to the identity.</p><span class=\"fl-display\">\\begin{pmatrix}1&amp;0\\\\0&amp;0\\end{pmatrix}+\\begin{pmatrix}0&amp;0\\\\0&amp;1\\end{pmatrix}=I.</span><p>The complete sum therefore recovers any vector in this two-dimensional space.</p>",
   "other": {
    "A": "<p>The sum of kets alone is not the identity operator.</p>",
    "B": "<p>Distinct orthonormal states have zero overlap.</p>",
@@ -12,7 +12,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Perfectly distinguishable basis outcomes have zero transition amplitude.</p>",
+  "why": "<p>Prepare spin down along the analyzer axis and test for spin up along that same axis. The up output has probability <span class=\"fl-inline\">|\\langle+|-\\rangle|^2=0</span>. Only a zero complex amplitude has zero squared magnitude, which is the orthogonality condition.</p>",
   "other": {
    "A": "<p>Unit overlap would make the states identical.</p>",
    "B": "<p>A minus sign is a phase, not orthogonality.</p>",
@@ -22,7 +22,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The quantum inner product is conjugate symmetric.</p>",
+  "why": "<p>In a common orthonormal basis <span class=\"fl-inline\">\\langle\\chi|\\psi\\rangle=\\sum_i\\chi_i^*\\psi_i</span>. Taking the complex conjugate exchanges the roles of the components and yields <span class=\"fl-inline\">\\langle\\psi|\\chi\\rangle</span>. Both overlaps therefore have the same magnitude even when their phases differ.</p>",
   "other": {
    "B": "<p>A universal minus sign has no basis.</p>",
    "C": "<p>Nonorthogonal transitions need not vanish.</p>",
@@ -32,7 +32,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Each coefficient is the amplitude for an old basis state to be found in a new basis state.</p>",
+  "why": "<p>Expand the input in the old basis, <span class=\"fl-inline\">|\\psi\\rangle=\\sum_i C_i|i_S\\rangle</span>. Project onto the new outcome <span class=\"fl-inline\">|j_T\\rangle</span> to get</p><span class=\"fl-display\">C'_j=\\langle j_T|\\psi\\rangle=\\sum_i\\langle j_T|i_S\\rangle C_i.</span><p>The new label indexes a row of the overlap matrix, and the old one indexes a column.</p>",
   "other": {
    "A": "<p>Probabilities cannot retain the phase needed for a basis change.</p>",
    "B": "<p>A path count is not a complex transition amplitude.</p>",
@@ -42,7 +42,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Unitary matrices preserve the geometry and total probability of the state space.</p>",
+  "why": "<p>A change of basis relabels the same physical preparation and analyzer. For any columns <span class=\"fl-inline\">u,v</span> their overlap transforms to <span class=\"fl-inline\">(Ru)^\\dagger(Rv)=u^\\dagger R^\\dagger Rv</span>. Requiring this to equal <span class=\"fl-inline\">u^\\dagger v</span> for every pair gives <span class=\"fl-inline\">R^\\dagger R=I</span>, including preservation of total probability when <span class=\"fl-inline\">u=v</span>.</p>",
   "other": {
    "A": "<p>Complex components are generally necessary.</p>",
    "C": "<p>Relative phases carry physical information.</p>",
@@ -252,7 +252,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The identity leaves the physical state unchanged while expanding it in that basis.</p>",
+  "why": "<p>Apply the projectors separately to <span class=\"fl-inline\">|\\psi\\rangle=a|+\\rangle+b|-\\rangle</span>. The first returns <span class=\"fl-inline\">a|+\\rangle</span> and the second <span class=\"fl-inline\">b|-\\rangle</span>. Their sum is the original state, including the relative phase of its two components.</p>",
   "other": {
    "A": "<p>A complete projector sum is the identity, not the zero operator.</p>",
    "B": "<p>Completeness includes both basis projectors.</p>",
@@ -262,7 +262,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-27": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Normalization gives unit self-overlap.</p>",
+  "why": "<p>The state <span class=\"fl-inline\">|+\\rangle</span> has components <span class=\"fl-inline\">(1,0)</span> in its own analyzer basis. Its overlap with itself is</p><span class=\"fl-display\">\\langle+|+\\rangle=1^*1+0^*0=1.</span><p>This is a property of the normalized basis state. An arbitrary input <span class=\"fl-inline\">|\\psi\\rangle</span> instead reaches that analyzer output with probability <span class=\"fl-inline\">|\\langle+|\\psi\\rangle|^2</span>.</p>",
   "other": {
    "A": "<p>A normalized state has unit self-overlap.</p>",
    "B": "<p>Half-integer spin does not make a norm negative.</p>",
@@ -272,7 +272,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Complex conjugation reverses the sign of the imaginary part.</p>",
+  "why": "<p>Swapping bra and ket conjugates the overlap. Thus <span class=\"fl-inline\">(i/2)^*=-i/2</span>. Both directions give probability <span class=\"fl-inline\">1/4</span>. The sign change is visible in an interference calculation even though either overlap alone has the same squared magnitude.</p>",
   "other": {
    "A": "<p>The reverse requires complex conjugation.</p>",
    "C": "<p>Probability is the absolute square, not the reverse amplitude.</p>",
@@ -282,7 +282,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-29": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Because <i>R</i><sup>†</sup> <i>R=I</i>, multiplying <i>C'</i> by the conjugate transpose returns <i>C</i>.</p>",
+  "why": "<p>Multiply <span class=\"fl-inline\">C'=RC</span> from the left by <span class=\"fl-inline\">R^\\dagger</span>. The product <span class=\"fl-inline\">R^\\dagger R</span> is the identity, so <span class=\"fl-inline\">R^\\dagger C'=C</span>. The complex conjugation matters even for a diagonal matrix whose entries are pure phases.</p>",
   "other": {
    "A": "<p>Transpose alone fails for complex entries.</p>",
    "B": "<p>A generic rotation is not self-inverse.</p>",
@@ -292,9 +292,9 @@ Feynman.add('3-06', 'answers', {
  "MCQ-30": {
   "answer": "A",
   "page": 13,
-  "why": "<p>This equation states that columns are orthonormal and the inverse exists.</p>",
+  "why": "<p>The entries of <span class=\"fl-inline\">R^\\dagger R</span> are inner products of the columns of <span class=\"fl-inline\">R</span>. Ones on the diagonal enforce unit length and zeros off the diagonal enforce orthogonality. Consequently every pair of transformed vectors has the same overlap as before.</p>",
   "other": {
-   "B": "<p>Only special half-turn maps square to identity up to sign.</p>",
+   "B": "<p>The unitary diagonal matrix <span class=\"fl-inline\">\\operatorname{diag}(1,i)</span> squares to <span class=\"fl-inline\">\\operatorname{diag}(1,-1)</span>, so a second application need not undo the first.</p>",
    "C": "<p>Unitary need not mean Hermitian.</p>",
    "D": "<p>A unitary matrix has nonzero determinant of unit modulus.</p>"
   }
