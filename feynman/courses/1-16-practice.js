@@ -670,5 +670,6 @@ Feynman.add('1-16', 'practice', {
    "title": "Relativistic-reaction synthesis",
    "prompt": "<p>A proposed calculation for an inelastic collision says, \"Add the incoming speeds, multiply each rest mass by <i>γ</i>, conserve those relativistic masses, and ignore outgoing recoil.\"</p><p><b>(a) [3 points]</b> Identify and correct three conceptual flaws.</p><p><b>(b) [3 points]</b> Give a covariant workflow based on incoming and outgoing four-momenta.</p><p><b>(c) [3 points]</b> List four independent checks on the algebra or physics of a final result.</p><p><b>(d) [3 points]</b> Explain how to translate a historically stated velocity-dependent-mass result into modern invariant-mass terminology without changing its empirical prediction.</p>"
   }
- ]
+ ],
+ "reference": "<p>Frames are inertial unless otherwise stated. Use the metric signature <span class=\"fl-inline\">(+,-,-,-)</span> and keep <span class=\"fl-inline\">c</span> explicit. The symbol <span class=\"fl-inline\">m</span> denotes invariant mass except where the question asks about historical terminology.</p><p><span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">m_pc^2=938.3\\,\\mathrm{MeV}</span></p><p><span class=\"fl-inline\">m_{\\pi^0}c^2=135.0\\,\\mathrm{MeV}</span></p><p><span class=\"fl-inline\">m_ec^2=0.511\\,\\mathrm{MeV}</span></p>"
 });

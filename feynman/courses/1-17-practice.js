@@ -670,5 +670,6 @@ Feynman.add('1-17', 'practice', {
    "title": "Spacetime and four-vector synthesis",
    "prompt": "<p>A student says, \"A four-vector is any four numbers; boosts are ordinary rotations; energy is invariant; and system mass is the sum of particle masses.\"</p><p><b>(a) [3 points]</b> Correct all four claims precisely.</p><p><b>(b) [3 points]</b> Give a unified workflow for an event-and-reaction problem from spacetime classification through four-momentum conservation.</p><p><b>(c) [3 points]</b> Explain invariant wave phase <i>k<sub>μ</sub> x<sup>μ</sup></i> and its connection to photon four-momentum.</p><p><b>(d) [3 points]</b> List four independent final audits involving signs, dimensions, inverse transformations, causal limits, or invariant norms.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use <span class=\"fl-inline\">(ct,x,y,z)</span> in that order with metric signature <span class=\"fl-inline\">(+,-,-,-)</span>. Keep <span class=\"fl-inline\">c</span> explicit and use invariant mass. Unless specified, <span class=\"fl-inline\">S'</span> moves at <span class=\"fl-inline\">+V</span> along the <span class=\"fl-inline\">x</span> axis relative to <span class=\"fl-inline\">S</span>.</p>"
 });

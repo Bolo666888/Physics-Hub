@@ -670,5 +670,6 @@ Feynman.add('1-15', 'practice', {
    "title": "Relativity synthesis",
    "prompt": "<p>A student claims, \"Relativity is only about strange clocks; mass really increases, simultaneity is just visual delay, and <i>E=mc<sup>2</sup></i> means momentum need not be conserved.\"</p><p><b>(a) [3 points]</b> Correct the clock and simultaneity claims using events and proper time.</p><p><b>(b) [3 points]</b> Correct the mass claim using invariant mass and four-momentum.</p><p><b>(c) [3 points]</b> Correct the mass-energy claim with a reaction example.</p><p><b>(d) [3 points]</b> Give a hierarchy for choosing Galilean mechanics, special relativity, and general relativity, including accuracy and domain limitations.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use the metric signature <span class=\"fl-inline\">(+,-,-,-)</span> and invariant mass. In the standard configuration <span class=\"fl-inline\">S'</span> travels in the positive <span class=\"fl-inline\">x</span> direction with speed <span class=\"fl-inline\">v</span> relative to <span class=\"fl-inline\">S</span>.</p><p><span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">m_ec^2=0.511\\,\\mathrm{MeV}</span></p><p><span class=\"fl-inline\">1\\,\\mathrm u\\,c^2=931.5\\,\\mathrm{MeV}</span></p><p><span class=\"fl-inline\">1\\,\\mathrm{eV}=1.602\\times10^{-19}\\,\\mathrm J</span></p>"
 });
