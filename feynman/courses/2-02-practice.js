@@ -674,31 +674,36 @@ Feynman.add('2-02', 'practice', {
    "id": "FRQ-11",
    "page": 20,
    "title": "Steady heat through a slab",
-   "prompt": "<p>A slab occupies (0&lt;x&lt;L), has boundary temperatures (T(0)=<i>T<sub>h</sub></i>) and (T(L)=<i>T<sub>c</sub></i>&lt;<i>T<sub>h</sub></i>), constant conductivity, and steady one-dimensional conduction.</p><p><b>(a) (3 points)</b> Write the steady differential equation.</p><p><b>(b) (3 points)</b> Solve for (T(x)).</p><p><b>(c) (3 points)</b> Find heat-flow density.</p><p><b>(d) (3 points)</b> Explain how flux can be nonzero while local temperature is steady.</p>"
+   "prompt": "<p>A source-free slab occupies <span class=\"fl-inline\">0&lt;x&lt;L</span>. Its faces are held at <span class=\"fl-inline\">T(0)=T_h</span> and <span class=\"fl-inline\">T(L)=T_c&lt;T_h</span>. Conduction is steady and one-dimensional, with constant conductivity <span class=\"fl-inline\">\\kappa</span>.</p><p><b>(a) (3 points)</b> Write the steady differential equation.</p><p><b>(b) (3 points)</b> Solve for <span class=\"fl-inline\">T(x)</span>.</p><p><b>(c) (3 points)</b> Find the heat-flow density.</p><p><b>(d) (3 points)</b> Explain how heat can flow while the local temperature remains steady.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-12",
    "page": 20,
    "title": "Sinusoidal diffusion mode",
-   "prompt": "<p>A periodic one-dimensional temperature perturbation is <i>T-T<sub>0</sub>=A<sub>0</sub>cos(kx)</i> at (t=0).</p><p><b>(a) (3 points)</b> Propose a separated form.</p><p><b>(b) (3 points)</b> Derive the amplitude equation.</p><p><b>(c) (3 points)</b> Solve for amplitude.</p><p><b>(d) (3 points)</b> Compare decay rates for wavelengths <i>λ</i> and <i>λ/2</i>.</p>"
+   "prompt": "<p>A periodic temperature perturbation starts at <span class=\"fl-inline\">T(x,0)-T_0=A_0\\cos(kx)</span> and obeys <span class=\"fl-inline\">\\partial_t T=D\\partial_x^2 T</span> with constant <span class=\"fl-inline\">D&gt;0</span>.</p><p><b>(a) (3 points)</b> Propose a separated form.</p><p><b>(b) (3 points)</b> Derive the amplitude equation.</p><p><b>(c) (3 points)</b> Find the amplitude at time <span class=\"fl-inline\">t</span>.</p><p><b>(d) (3 points)</b> Compare decay rates for wavelengths <span class=\"fl-inline\">\\lambda</span> and <span class=\"fl-inline\">\\lambda/2</span>.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 20,
    "title": "Laplacian versus gradient",
-   "prompt": "<p>Let <i>ψ=x<sup>2</sup>-y<sup>2</sup>+3x</i>.</p><p><b>(a) (3 points)</b> Find ∇ <i>ψ</i>.</p><p><b>(b) (3 points)</b> Find ∇ <i><sup>2</sup>ψ</i>.</p><p><b>(c) (3 points)</b> Explain how a nonzero gradient coexists with zero Laplacian.</p><p><b>(d) (3 points)</b> Determine whether a diffusion field with this instantaneous profile changes locally.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">\\psi=x^2-y^2+3x</span>.</p><p><b>(a) (3 points)</b> Find <span class=\"fl-inline\">\\nabla\\psi</span>.</p><p><b>(b) (3 points)</b> Find <span class=\"fl-inline\">\\nabla^2\\psi</span>.</p><p><b>(c) (3 points)</b> How can the gradient be nonzero while the Laplacian vanishes?</p><p><b>(d) (3 points)</b> For source-free diffusion with constant diffusivity, what is the instantaneous local rate of change where this profile holds?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 20,
    "title": "Curl of gradient identity",
-   "prompt": "<p>For <i>ψ=x<sup>2</sup>y+yz<sup>2</sup></i>, define <b><i>A</i></b> <i>=</i> ∇ <i>ψ</i>.</p><p><b>(a) (3 points)</b> Find <b><i>A</i></b>.</p><p><b>(b) (3 points)</b> Compute its curl.</p><p><b>(c) (3 points)</b> Explain the cancellation using mixed derivatives.</p><p><b>(d) (3 points)</b> State one circumstance requiring care before applying the identity globally.</p>"
+   "prompt": "<p>For <span class=\"fl-inline\">\\psi=x^2y+yz^2</span>, define <span class=\"fl-inline\">\\mathbf A=\\nabla\\psi</span>.</p><p><b>(a) (3 points)</b> Find <span class=\"fl-inline\">\\mathbf A</span>.</p><p><b>(b) (3 points)</b> Compute its curl.</p><p><b>(c) (3 points)</b> Explain the cancellation using mixed derivatives.</p><p><b>(d) (3 points)</b> Give one circumstance requiring care before drawing a global conclusion.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-15",
    "page": 20,
    "title": "Divergence of curl identity",
-   "prompt": "<p>Let <b><i>A</i></b> <i>=(yz)x̂+(xz)ŷ+(xy)ẑ</i>.</p><p><b>(a) (3 points)</b> Compute ∇ <i>×</i> <b><i>A</i></b>.</p><p><b>(b) (3 points)</b> Compute divergence of that result.</p><p><b>(c) (3 points)</b> Explain why the identity holds generally for smooth fields.</p><p><b>(d) (3 points)</b> Describe why a singular field demands separate domain analysis.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">\\mathbf A=(yz,xz,xy)</span>.</p><p><b>(a) (3 points)</b> Compute <span class=\"fl-inline\">\\nabla\\times\\mathbf A</span>.</p><p><b>(b) (3 points)</b> Compute the divergence of that result.</p><p><b>(c) (3 points)</b> Explain why the divergence of a curl vanishes generally for smooth fields.</p><p><b>(d) (3 points)</b> Why does a singular field require a separate analysis of the domain?</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
