@@ -255,22 +255,22 @@ Feynman.add('2-39', 'lessons', [
   "page": 13,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> A displacement field is <i>u<sub>x</sub>=α x, u<sub>y</sub>=-να y, u<sub>z</sub>=-να z</i>. Find strain and volume change.</p><p><b>Plan.</b> Differentiate each component and take the trace.</p><p><b>Solution.</b> The only nonzero strains are <i>e<sub>xx</sub>=α</i>, <i>e<sub>yy</sub>=e<sub>zz</sub>=-να</i>, and <i>e<sub>kk</sub>=α(1-2ν)</i>.</p><p><b>Interpretation.</b> The trace is the first-order fractional volume change.</p><p><b>Verification.</b> All shear components vanish by symmetry.</p><p><b>Extension.</b> Identify the incompressible value of <i>ν</i>.</p>",
+    "body": "<p><b>Problem.</b> The displacement is <span class=\"fl-inline\">\\mathbf u=(\\alpha x,-\\nu\\alpha y,-\\nu\\alpha z)</span>. Find the infinitesimal strain and fractional volume change.</p><p><b>Solution.</b> Each component depends only on its own coordinate. The gradient is diagonal and already symmetric, so</p><span class=\"fl-display\">e=\\operatorname{diag}(\\alpha,-\\nu\\alpha,-\\nu\\alpha),\\qquad \\frac{\\Delta V}{V}\\simeq\\operatorname{tr}e=\\alpha(1-2\\nu).</span><p>There is no shear.</p><p><b>Check.</b> Directly multiplying the three length factors gives <span class=\"fl-inline\">(1+\\alpha)(1-\\nu\\alpha)^2=1+\\alpha(1-2\\nu)+O(\\alpha^2)</span>. The first-order volume change vanishes at <span class=\"fl-inline\">\\nu=1/2</span>.</p>",
     "heading": "Worked Example 1 - Uniaxial strain",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Compare <i>u<sub>x</sub>=γ y</i> with <i>u<sub>x</sub>=Ω y, u<sub>y</sub>=-Ω x</i>.</p><p><b>Plan.</b> Compute symmetric and antisymmetric gradient parts.</p><p><b>Solution.</b> Simple shear has <i>e<sub>xy</sub>=γ/2</i>. The second field has <i>e<sub>ij</sub>=0</i> and <i>ω<sub>xy</sub>=Ω</i>, up to the declared sign convention.</p><p><b>Interpretation.</b> Similar-looking gradients can represent deformation or rigid rotation.</p><p><b>Verification.</b> Distances are unchanged to first order in the rotation field.</p><p><b>Extension.</b> Explain why finite rotations require nonlinear strain.</p>",
+    "body": "<p><b>Problem.</b> Compare simple shear <span class=\"fl-inline\">\\mathbf u=(\\gamma y,0)</span> with <span class=\"fl-inline\">\\mathbf u=(\\Omega y,-\\Omega x)</span>. Separate strain from rotation.</p><p><b>Solution.</b> Write <span class=\"fl-inline\">A_{ij}=\\partial_j u_i</span>, <span class=\"fl-inline\">e=(A+A^{\\mathsf T})/2</span> and <span class=\"fl-inline\">\\omega=(A-A^{\\mathsf T})/2</span>. In the two cases the gradients are</p><span class=\"fl-display\">A_{\\rm shear}=\\begin{pmatrix}0&amp;\\gamma\\\\0&amp;0\\end{pmatrix},\\qquad A_{\\rm rot}=\\begin{pmatrix}0&amp;\\Omega\\\\-\\Omega&amp;0\\end{pmatrix}.</span><p>The shear has <span class=\"fl-inline\">e_{xy}=\\omega_{xy}=\\gamma/2</span>. The second has <span class=\"fl-inline\">\\omega_{xy}=\\Omega</span> and zero infinitesimal strain.</p><p><b>Check.</b> For a separation <span class=\"fl-inline\">\\mathbf r</span>, its first-order squared-length change is <span class=\"fl-inline\">2\\mathbf r^{\\mathsf T}e\\mathbf r</span>. For finite rotations use the full strain <span class=\"fl-inline\">(F^{\\mathsf T}F-I)/2</span> with <span class=\"fl-inline\">F=I+A</span>. It vanishes exactly when <span class=\"fl-inline\">F</span> is a rotation.</p>",
     "heading": "Worked Example 2 - Simple shear versus rotation",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A planar strain matrix has <i>e<sub>xx</sub>=a, e<sub>yy</sub>=-a, e<sub>xy</sub>=b</i>. Find principal values.</p><p><b>Plan.</b> Diagonalize the symmetric matrix.</p><p><b>Solution.</b> The eigenvalues are <i>e<sub>±</sub>=±√(a<sup>2</sup>+b<sup>2</sup>)</i>, with orthogonal eigenvectors.</p><p><b>Interpretation.</b> Principal axes remove shear components locally.</p><p><b>Verification.</b> Their sum equals the zero trace.</p><p><b>Extension.</b> Relate the eigenvector angle to <i>a</i> and <i>b</i>.</p>",
+    "body": "<p><b>Problem.</b> A planar strain has <span class=\"fl-inline\">e_{xx}=a</span>, <span class=\"fl-inline\">e_{yy}=-a</span> and <span class=\"fl-inline\">e_{xy}=e_{yx}=b</span>. Find the principal strains and axes.</p><p><b>Solution.</b> Setting the determinant of <span class=\"fl-inline\">e-\\lambda I</span> to zero gives</p><span class=\"fl-display\">(a-\\lambda)(-a-\\lambda)-b^2=0,\\qquad \\lambda_\\pm=\\pm\\sqrt{a^2+b^2}.</span><p>For a unit direction at angle <span class=\"fl-inline\">\\theta</span> the normal strain is <span class=\"fl-inline\">a\\cos2\\theta+b\\sin2\\theta</span>. It is largest when <span class=\"fl-inline\">(\\cos2\\theta,\\sin2\\theta)</span> points along <span class=\"fl-inline\">(a,b)</span>.</p><p><b>Check.</b> Thus <span class=\"fl-inline\">2\\theta=\\operatorname{atan2}(b,a)</span> for the positive principal strain when <span class=\"fl-inline\">(a,b)\\ne(0,0)</span>. The perpendicular axis has the opposite strain, giving zero trace. If both vanish every direction is principal.</p>",
     "heading": "Worked Example 3 - Principal strains",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An isotropic solid has strain <i>e<sub>ij</sub>=εδ<sub>ij</sub></i>. Find stress.</p><p><b>Plan.</b> Insert the strain into the Lamé law.</p><p><b>Solution.</b> <i>σ<sub>ij</sub>=(3λ+2μ)εδ<sub>ij</sub>=3Kεδ<sub>ij</sub></i>.</p><p><b>Interpretation.</b> Bulk modulus connects pressure-like stress to volume strain.</p><p><b>Verification.</b> The volume strain is <i>3ε</i>.</p><p><b>Extension.</b> Reverse the sign for compression under a tensile-positive convention.</p>",
+    "body": "<p><b>Problem.</b> An isotropic solid undergoes strain <span class=\"fl-inline\">e_{ij}=\\varepsilon\\delta_{ij}</span>. Find the stress using a tension-positive convention.</p><p><b>Solution.</b> The three equal diagonal entries give <span class=\"fl-inline\">\\operatorname{tr}e=3\\varepsilon</span>. Insert this into the isotropic strain law.</p><span class=\"fl-display\">\\sigma_{ij}=\\lambda(\\operatorname{tr}e)\\delta_{ij}+2\\mu e_{ij}=(3\\lambda+2\\mu)\\varepsilon\\delta_{ij}.</span><p>Since <span class=\"fl-inline\">K=\\lambda+2\\mu/3</span>, every normal stress equals <span class=\"fl-inline\">3K\\varepsilon</span> and every shear stress vanishes.</p><p><b>Check.</b> In compression <span class=\"fl-inline\">\\varepsilon&lt;0</span>. The positive pressure is <span class=\"fl-inline\">p=-3K\\varepsilon=-K\\Delta V/V</span> to first order.</p>",
     "heading": "Worked Example 4 - Hydrostatic response",
     "kind": "example"
    },
@@ -328,19 +328,19 @@ Feynman.add('2-39', 'lessons', [
     "body": "<p><b>Question.</b> Why does a rigid translation create no strain?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Its displacement gradient vanishes, so both symmetric and antisymmetric local-gradient parts vanish.</p>"
+    "answer": "<p><b>Answer.</b> Each point moves by the same constant vector. Neighboring points keep their separation, so every derivative <span class=\"fl-inline\">\\partial_j u_i</span> vanishes. Both strain and the local rotation tensor are zero.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why are there six independent small-strain components?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The three-dimensional strain tensor is symmetric: three diagonal and three distinct off-diagonal components.</p>"
+    "answer": "<p><b>Answer.</b> Symmetrizing the displacement gradient gives <span class=\"fl-inline\">e_{ij}=e_{ji}</span>. There are three normal strains and one independent shear component for each plane <span class=\"fl-inline\">xy,yz,zx</span>, making six in total.</p>"
    },
    {
     "body": "<p><b>Question.</b> What does the trace of strain measure?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> To first order it is the fractional volume change.</p>"
+    "answer": "<p><b>Answer.</b> The trace <span class=\"fl-inline\">e_{xx}+e_{yy}+e_{zz}</span> is the first-order fractional volume change. A pure shear can distort a small cube while leaving this trace zero.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can a cubic crystal remain elastically anisotropic?</p>",
