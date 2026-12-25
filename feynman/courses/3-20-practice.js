@@ -245,55 +245,60 @@ Feynman.add('3-20', 'practice', {
    "page": 8,
    "prompt": "<p>Which coordinate expression represents orbital <i>L<sub>z</sub></i>?</p>",
    "choices": [
-    "<i>L<sub>z</sub>=-i</i>ℏ<i>(x∂<sub>x</sub>+y∂<sub>y</sub>)</i>, which generates radial scaling in the xy-plane.",
-    "<i>L<sub>z</sub>=-i</i>ℏ<i>(x∂<sub>y</sub>-y∂<sub>x</sub>)</i>.",
-    "<i>L<sub>z</sub>=-</i>ℏ<i><sup>2</sup>(∂<sub>x</sub><sup>2</sup>+∂<sub>y</sub> <sup>2</sup>)</i>, which is planar kinetic energy.",
-    "<i>L<sub>z</sub>=xp<sub>x</sub>+yp<sub>y</sub></i>, using a dot product rather than the rotational cross product."
-   ]
+    "<span class=\"fl-inline\">-i\\hbar(x\\partial_x+y\\partial_y)</span>.",
+    "<span class=\"fl-inline\">-i\\hbar(x\\partial_y-y\\partial_x)</span>.",
+    "<span class=\"fl-inline\">-\\hbar^2(\\partial_x^2+\\partial_y^2)</span>.",
+    "<span class=\"fl-inline\">-i\\hbar(x\\partial_y+y\\partial_x)</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
    "page": 8,
    "prompt": "<p>Which commutator belongs to orbital angular momentum?</p>",
    "choices": [
-    "<i>[L<sub>x</sub>,L<sub>y</sub>]=i</i>ℏ <i>L<sub>z</sub></i>.",
-    "<i>[L<sub>x</sub>,L<sub>y</sub>]=0</i>, because all three components describe one conserved vector.",
-    "<i>[L<sub>x</sub>,L<sub>y</sub>]=i</i>ℏ, omitting the third component required by rotational algebra.",
-    "<i>[L<sub>x</sub>,L<sub>y</sub>]=i</i>ℏ <i>L<sub>x</sub>L<sub>y</sub></i>, making the commutator quadratic in its inputs."
-   ]
+    "<span class=\"fl-inline\">[L_x,L_y]=i\\hbar L_z</span>.",
+    "<span class=\"fl-inline\">[L_x,L_y]=0</span>.",
+    "<span class=\"fl-inline\">[L_x,L_y]=i\\hbar I</span>.",
+    "<span class=\"fl-inline\">[L_x,L_y]=i\\hbar L_xL_y</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
    "prompt": "<p>Which statement correctly distinguishes orbital angular momentum from electron spin?</p>",
    "choices": [
-    "Spin is the classical rotation of a finite electron surface and equals <b><i>r</i></b> <i>×</i> <b><i>p</i></b> internally.",
-    "Orbital angular momentum permits half-integer l for a single-valued spatial wavefunction.",
-    "Orbital angular momentum is <b><i>r</i></b> <i>×</i> <b><i>p</i></b>; spin is intrinsic.",
-    "Spin and orbital angular momentum commute component by component because both are the same operator."
-   ]
+    "Spin is the motion of a classical surface of the electron.",
+    "A scalar orbital can have half-integer <span class=\"fl-inline\">\\ell</span> in ordinary three-dimensional space.",
+    "Orbital angular momentum is <span class=\"fl-inline\">\\mathbf r\\times\\mathbf p</span>, and spin is intrinsic.",
+    "<span class=\"fl-inline\">\\mathbf L</span> and <span class=\"fl-inline\">\\mathbf S</span> are two representations of the same observable on the electron."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Which equation gives the time derivative of an expectation for a possibly explicit-time-dependent operator <i>A</i>?</p>",
+   "prompt": "<p>For an operator <span class=\"fl-inline\">A</span> that may depend explicitly on time, which expression equals <span class=\"fl-inline\">d\\langle A\\rangle/dt</span>?</p>",
    "choices": [
-    "<i>d</i>⟨ <i>A</i>⟩<i>/dt=</i>⟨ <i>HA</i>⟩, omitting bra evolution, order reversal, and explicit dependence.",
-    "<i>d</i>⟨ <i>A</i>⟩<i>/dt=(1/i</i>ℏ<i>)</i>⟨<i>[A,H]</i>⟩<i>-</i>⟨<i>∂ A/∂ t</i>⟩, reversing both terms inconsistently.",
-    "<i>d</i>⟨ <i>A</i>⟩<i>/dt=0</i> for every Hermitian operator because observable outcomes are real.",
-    "<i>d</i>⟨ <i>A</i>⟩<i>/dt=(i/</i>ℏ<i>)</i>⟨<i>[H,A]</i>⟩<i>+</i>⟨<i>∂ A/∂ t</i>⟩."
-   ]
+    "<span class=\"fl-inline\">\\langle HA\\rangle</span>.",
+    "<span class=\"fl-inline\">\\langle[A,H]\\rangle/(i\\hbar)-\\langle\\partial_t A\\rangle</span>.",
+    "Zero for every Hermitian <span class=\"fl-inline\">A</span>.",
+    "<span class=\"fl-inline\">(i/\\hbar)\\langle[H,A]\\rangle+\\langle\\partial_t A\\rangle</span>."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>When is the expectation of an operator <i>A</i> guaranteed to be conserved for every evolving state?</p>",
+   "prompt": "<p>Which of these conditions is sufficient to conserve <span class=\"fl-inline\">\\langle A\\rangle</span> for every evolving state?</p>",
    "choices": [
     "Whenever A is Hermitian, even if it fails to commute with the Hamiltonian.",
     "Whenever one selected initial state has ⟨ <i>A</i>⟩<i>=0</i>.",
     "Whenever A and H have the same physical units, regardless of their ordered products.",
     "When <i>[H,A]=0</i> and <i>∂ A/∂ t=0</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-26",
@@ -301,10 +306,11 @@ Feynman.add('3-20', 'practice', {
    "prompt": "<p>A spin operator is written in two different orthonormal bases. Which feature must agree between the two matrices?</p>",
    "choices": [
     "Their eigenvalues.",
-    "Every entry in the same row and column position, including all off-diagonal phases.",
-    "The numerical components of an unchanged ket without transforming the component vector.",
-    "The physical units of basis coefficients, which must become different under a unitary change."
-   ]
+    "Their entries in every row and column.",
+    "The components of each unchanged physical ket.",
+    "The phases of their off-diagonal elements."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
@@ -315,18 +321,20 @@ Feynman.add('3-20', 'practice', {
     "Expand the ket and apply the operator term by term.",
     "Average all basis outputs with equal weights regardless of the input components.",
     "Diagonalize the input ket, because a state vector is itself an operator with eigenvalues."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
    "prompt": "<p>A matrix is Hermitian and has entry <i>A<sub>12</sub>=3+2i</i>. What must <i>A<sub>21</sub></i> equal?</p>",
    "choices": [
-    "<i>3+2i</i>, because Hermiticity requires reflection without complex conjugation.",
-    "<i>-3-2i</i>, because the off-diagonal partner must be the negative original entry.",
-    "<i>3-2i</i>.",
-    "<i>2+3i</i>, because the real and imaginary coefficients exchange under transposition."
-   ]
+    "<span class=\"fl-inline\">3+2i</span>.",
+    "<span class=\"fl-inline\">-3-2i</span>.",
+    "<span class=\"fl-inline\">3-2i</span>.",
+    "<span class=\"fl-inline\">2+3i</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
@@ -337,18 +345,20 @@ Feynman.add('3-20', 'practice', {
     "It has a nonreal diagonal entry.",
     "It contains a nonzero complex off-diagonal entry paired with its conjugate.",
     "Its expectation varies between different normalized preparations."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 10,
    "prompt": "<p>Which quantity directly measures the difference between applying <i>AB</i> and applying <i>BA</i>?</p>",
    "choices": [
-    "The commutator <i>[A,B]=AB-BA</i>.",
-    "The anticommutator <i>AB+BA</i>, which records only their ordered difference.",
-    "The product of eigenvalue lists, even when the operators have no common eigenvectors.",
-    "The norm of the input ket, which changes sign whenever the order is reversed."
-   ]
+    "The commutator <span class=\"fl-inline\">[A,B]=AB-BA</span>.",
+    "The anticommutator <span class=\"fl-inline\">AB+BA</span>.",
+    "The products of their eigenvalues.",
+    "The norm of the input ket."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",

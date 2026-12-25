@@ -202,101 +202,101 @@ Feynman.add('3-20', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 9,
-  "why": "<p>From <b><i>L</i></b> <i>=</i> <b><i>r</i></b> <i>×</i> <b><i>p</i></b>, <i>L<sub>z</sub>=xp<sub>y</sub>-yp<sub>x</sub></i>, and substituting derivatives gives the stated generator. Deeper check: Apply <i>L<sub>z</sub></i> to <i>e<sup>imφ</sup></i> and identify the eigenvalue.</p>",
+  "why": "<p>Take the <span class=\"fl-inline\">z</span> component of the cross product. Substituting the momentum derivatives gives</p><span class=\"fl-display\">L_z=xp_y-yp_x=-i\\hbar(x\\partial_y-y\\partial_x).</span><p>At fixed distance from the axis, <span class=\"fl-inline\">\\partial_\\phi x=-y</span> and <span class=\"fl-inline\">\\partial_\\phi y=x</span>, so this is <span class=\"fl-inline\">-i\\hbar\\partial_\\phi</span>. Applying it to <span class=\"fl-inline\">e^{im\\phi}</span> gives the eigenvalue <span class=\"fl-inline\">m\\hbar</span>.</p>",
   "other": {
-   "A": "<p>The plus scaling combination changes radius rather than rotating coordinates.</p>",
-   "C": "<p><i>L<sub>z</sub>=-</i>ℏ<i><sup>2</sup>(∂<sub>x</sub><sup>2</sup>+∂<sub>y</sub><sup>2</sup>)</i>, which is planar kinetic energy. Second derivatives correspond to momentum squared, not a rotation generator.</p>",
-   "D": "<p>Angular momentum uses the antisymmetric cross product.</p>"
+   "A": "<p>This differentiates along a radial dilation in the plane. It acts on a purely radial function, which an azimuthal derivative leaves unchanged.</p>",
+   "C": "<p>This is a sum of squared momenta with two derivatives and different units from angular momentum.</p>",
+   "D": "<p>An infinitesimal rotation requires opposite signs. This sum changes <span class=\"fl-inline\">x^2+y^2</span> by a term proportional to <span class=\"fl-inline\">xy</span>.</p>"
   }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Rotation generators obey the cyclic Lie algebra, so two component operations differ by an infinitesimal rotation about the third axis. Deeper check: Explain why specifying <i>l,m</i> does not specify sharp <i>L<sub>x</sub></i> and <i>L<sub>y</sub></i>.</p>",
+  "why": "<p>Expand <span class=\"fl-inline\">L_x=yp_z-zp_y</span> and <span class=\"fl-inline\">L_y=zp_x-xp_z</span>. The nonzero commutators leave</p><span class=\"fl-display\">[L_x,L_y]=-i\\hbar yp_x+i\\hbar xp_y=i\\hbar L_z.</span><p>In <span class=\"fl-inline\">|\\ell,m\\rangle</span> the transverse means vanish and each transverse variance is <span class=\"fl-inline\">\\hbar^2[\\ell(\\ell+1)-m^2]/2</span>. This is positive for <span class=\"fl-inline\">\\ell&gt;0</span>, even at <span class=\"fl-inline\">m=0</span>. The scalar <span class=\"fl-inline\">\\ell=0</span> is the exception.</p>",
   "other": {
-   "B": "<p>Components need not commute even when total angular momentum is conserved.</p>",
-   "C": "<p>The right side must have angular-momentum-squared units, supplied by ℏ <i>L<sub>z</sub></i>.</p>",
-   "D": "<p>The algebra closes linearly on generators rather than their product.</p>"
+   "B": "<p>Individual components can commute with the Hamiltonian while failing to commute with one another.</p>",
+   "C": "<p>A scalar right side has the wrong dimensions and would act nontrivially even on an <span class=\"fl-inline\">\\ell=0</span> state.</p>",
+   "D": "<p>The product would give three powers of action including <span class=\"fl-inline\">\\hbar</span>. The commutator on the left has two.</p>"
   }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Both transform as angular momenta, but only orbital motion is generated from spatial position and momentum; spin occupies a separate internal space. Deeper check: Describe how a magnetic interaction can distinguish the two contributions.</p>",
+  "why": "<p>Orbital rotations act on the spatial argument through <span class=\"fl-inline\">\\mathbf L=\\mathbf r\\times\\mathbf p</span>. Spin rotations act on an internal two-component space for an electron. Their generators commute across the two spaces, while each set obeys its own angular momentum algebra.</p><p>A weak magnetic field can probe their different magnetic moment factors. Even an <span class=\"fl-inline\">\\ell=0</span> electron can give a spin splitting with zero orbital contribution.</p>",
   "other": {
-   "A": "<p>A pointlike quantum spin is not modeled as a classically rotating charged sphere.</p>",
-   "B": "<p>Spatial orbital l is integer in the chapter's nonrelativistic scalar wavefunctions.</p>",
-   "D": "<p>Separate operators can be coupled, but they are not identical operations.</p>"
+   "A": "<p>A spin-half particle need not have a rotating surface or a prescribed internal orbit.</p>",
+   "B": "<p>A single-valued scalar orbital gives integer magnetic and orbital labels. The electron's half-integer spin comes from its internal state.</p>",
+   "D": "<p>An electron in an <span class=\"fl-inline\">s</span> orbital has zero orbital angular momentum and nonzero spin, separating the two observables.</p>"
   }
  },
  "MCQ-24": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Differentiating bra, operator, and ket gives the commutator term with <i>i/</i>ℏ plus the operator's explicit partial derivative. Deeper check: Derive both first-moment equations from canonical commutators.</p>",
+  "why": "<p>Differentiate the bra, operator and ket. The bra contributes <span class=\"fl-inline\">i\\langle HA\\rangle/\\hbar</span> and the ket contributes <span class=\"fl-inline\">-i\\langle AH\\rangle/\\hbar</span>. The explicit derivative adds <span class=\"fl-inline\">\\langle\\partial_t A\\rangle</span>.</p><p>For <span class=\"fl-inline\">H=p^2/(2m)+V(x)</span> the canonical relation gives <span class=\"fl-inline\">[H,x]=-i\\hbar p/m</span> and <span class=\"fl-inline\">[H,p]=i\\hbar V'(x)</span>. Substitution yields</p><span class=\"fl-display\">\\frac{d\\langle x\\rangle}{dt}=\\frac{\\langle p\\rangle}{m},\\quad \\frac{d\\langle p\\rangle}{dt}=-\\langle V'(x)\\rangle.</span>",
   "other": {
-   "A": "<p>Ket evolution alone misses the compensating bra term that creates the commutator.</p>",
-   "B": "<p>Although <i>(1/i</i>ℏ<i>)[A,H]</i> equals the commutator part, the explicit derivative must have a plus sign.</p>",
-   "C": "<p>Reality of an expectation does not imply time independence.</p>"
+   "A": "<p>This keeps only one product and misses both the evolution prefactor and the derivative of the operator.</p>",
+   "B": "<p>The reversed commutator together with <span class=\"fl-inline\">1/i</span> gives the correct commutator term. The explicit derivative must enter with a plus sign.</p>",
+   "C": "<p>A real expectation can vary with time. A moving wavepacket gives a simple example for position.</p>"
   }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Both terms in the Ehrenfest derivative vanish under these two conditions, yielding state-independent conservation. Deeper check: Explain why exact centroid closure still does not imply a point particle with zero wavepacket spread.</p>",
+  "why": "<p>A sufficient condition for conservation in every state is to make each term in the expectation derivative vanish. Commutation removes the dynamical term and time independence removes the explicit one.</p><p>For a free particle this conserves mean momentum. Its centroid follows <span class=\"fl-inline\">\\langle x(t)\\rangle=\\langle x(0)\\rangle+t\\langle p(0)\\rangle/m</span>, yet a distribution of momenta can broaden the packet around that trajectory.</p>",
   "other": {
-   "A": "<p>Hermiticity makes outcomes real but does not make the expectation constant.</p>",
-   "B": "<p>A zero initial mean can immediately change under dynamics.</p>",
-   "C": "<p>Dimensional agreement does not imply a symmetry or zero commutator.</p>"
+   "A": "<p>Hermiticity ensures a real mean. It places no condition on its time derivative.</p>",
+   "B": "<p>An initial value fixes a starting point. For example, a packet can start at zero mean position and move away.</p>",
+   "C": "<p>Equal dimensions say nothing about commutation. Two angular momentum components have the same units but generally fail to commute.</p>"
   }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Unitary similarity changes entries but preserves characteristic values and consistently calculated expectations. Deeper check: Demonstrate the invariance of ⟨<i>ψ|A|ψ</i>⟩ under a unitary basis change.</p>",
+  "why": "<p>If <span class=\"fl-inline\">Av=\\lambda v</span> and <span class=\"fl-inline\">U</span> is a unitary basis change, then</p><span class=\"fl-display\">(U^\\dagger A U)(U^\\dagger v)=\\lambda U^\\dagger v.</span><p>The same eigenvalue belongs to the transformed ket. Inserting <span class=\"fl-inline\">\\psi'=U^\\dagger\\psi</span> and <span class=\"fl-inline\">A'=U^\\dagger A U</span> into the expectation gives <span class=\"fl-inline\">\\psi^\\dagger A\\psi</span> after canceling the two identity factors.</p>",
   "other": {
-   "B": "<p>Off-diagonal entries and their phases are representation dependent.</p>",
-   "C": "<p>Ket components must transform along with the matrix to preserve the abstract state.</p>",
-   "D": "<p>A basis change does not alter the observable's physical units.</p>"
+   "B": "<p>A rotation can turn a diagonal spin matrix into one with nonzero off-diagonal elements.</p>",
+   "C": "<p>Ket coordinates must transform with the basis, even when the prepared state is unchanged.</p>",
+   "D": "<p>Rephasing the basis vectors can change a nonzero off-diagonal phase without affecting any spin eigenvalue.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Completeness supplies the input expansion, and linearity carries each complex coefficient to the corresponding output. Deeper check: Explain why knowing every column of a matrix is equivalent to knowing the full linear map in that basis.</p>",
+  "why": "<p>Write the input as <span class=\"fl-inline\">\\sum_j c_j|j\\rangle</span>. Each known output <span class=\"fl-inline\">A|j\\rangle</span> is a column, so form the same complex linear combination of those columns.</p><p>For <span class=\"fl-inline\">A|1\\rangle=|2\\rangle</span> and <span class=\"fl-inline\">A|2\\rangle=-|1\\rangle</span>, the input <span class=\"fl-inline\">(|1\\rangle+i|2\\rangle)/\\sqrt2</span> gives <span class=\"fl-inline\">(|2\\rangle-i|1\\rangle)/\\sqrt2</span>. The phase of the second coefficient survives the operation.</p>",
   "other": {
-   "A": "<p>An operator action is not an intervening projective measurement unless an apparatus is specified.</p>",
-   "C": "<p>Equal weighting ignores the prepared amplitudes and generally produces the wrong output.</p>",
-   "D": "<p>A ket is a vector rather than an operator to be diagonalized.</p>"
+   "A": "<p>A basis measurement changes a coherent superposition into a selected outcome and loses the other contributions.</p>",
+   "C": "<p>Equal averaging ignores the actual input weights and phases, so it cannot reproduce even arbitrary single-column choices.</p>",
+   "D": "<p>A ket can be expanded in a basis. Diagonalization applies to a linear map on a space.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Hermiticity requires <i>A<sub>21</sub>=A<sub>12</sub><sup>*</sup></i>, so only the imaginary sign reverses. Deeper check: State the corresponding restriction on every diagonal element.</p>",
+  "why": "<p>Hermiticity means <span class=\"fl-inline\">A_{ij}=A_{ji}^*</span>. Reflect the given entry across the diagonal and conjugate it.</p><span class=\"fl-display\">A_{21}=(3+2i)^*=3-2i.</span><p>A diagonal entry is reflected onto itself, so the same condition forces every <span class=\"fl-inline\">A_{ii}</span> to be real.</p>",
   "other": {
-   "A": "<p>Reflection across the diagonal includes complex conjugation.</p>",
-   "B": "<p>A minus conjugate condition would describe an anti-Hermitian relation instead.</p>",
-   "D": "<p>Transposition changes indices, not the roles of real and imaginary parts.</p>"
+   "A": "<p>This copies the imaginary part instead of reversing its sign under conjugation.</p>",
+   "B": "<p>Negating the whole entry also changes the real part, which must remain three.</p>",
+   "D": "<p>Conjugation preserves the coefficients of the real and imaginary axes in magnitude. It does not exchange those axes.</p>"
   }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A Hermitian matrix obeys <i>A<sub>ii</sub>=A<sub>ii</sub><sup>*</sup></i>, so every diagonal element must be real. Deeper check: Give an example of a unitary transformation that is not itself Hermitian.</p>",
+  "why": "<p>The diagonal element <span class=\"fl-inline\">A_{ii}=\\langle i|A|i\\rangle</span> is an expectation in a normalized basis state. For a Hermitian matrix it equals its own conjugate. Even one nonreal diagonal element rules out Hermiticity.</p><p>For instance <span class=\"fl-inline\">\\operatorname{diag}(1,i)</span> preserves the norm of every vector, yet its second diagonal entry changes to <span class=\"fl-inline\">-i</span> in the adjoint.</p>",
   "other": {
-   "A": "<p>Distinct real eigenvalues are normal for a nontrivial observable.</p>",
-   "C": "<p>Conjugate-paired off-diagonal entries satisfy Hermiticity exactly.</p>",
-   "D": "<p>Different states generally have different expectation values of the same observable.</p>"
+   "A": "<p>Hermitian observables can have several distinct real eigenvalues. Their distinct eigenspaces are orthogonal.</p>",
+   "C": "<p>Conjugate pairing across the diagonal is precisely the correct condition for those entries.</p>",
+   "D": "<p>Changing the prepared state changes the weights of the eigenvalues and can change the expectation.</p>"
   }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The commutator acting on a state is precisely the difference of the two ordered output states. Deeper check: Explain why <i>[A,B]=0</i> permits, but does not by itself construct, a common eigenbasis in degenerate cases.</p>",
+  "why": "<p>Subtract the two output vectors for the same input.</p><span class=\"fl-display\">A(B|\\psi\\rangle)-B(A|\\psi\\rangle)=[A,B]|\\psi\\rangle.</span><p>A nonzero commutator can still vanish on a particular ket. If two Hermitian matrices commute everywhere, each eigenspace of the first is invariant under the second. Diagonalize the second in any degenerate block to select joint eigenvectors.</p>",
   "other": {
-   "B": "<p>The anticommutator measures the ordered sum, not the difference.</p>",
-   "C": "<p>Separate eigenvalue lists cannot reconstruct products for noncommuting eigenbases.</p>",
-   "D": "<p>State norm is not a diagnostic for reversal of two general operations.</p>"
+   "B": "<p>The sum is unchanged when the operators are exchanged. An ordered difference must reverse sign.</p>",
+   "C": "<p>Eigenvalues alone omit the relative orientation of the two eigenbases that controls composition.</p>",
+   "D": "<p>Both calculations start with the same ket, so its norm contains no information about the order.</p>"
   }
  },
  "MCQ-31": {
