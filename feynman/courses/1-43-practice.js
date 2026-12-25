@@ -687,26 +687,30 @@ Feynman.add('1-43', 'practice', {
   {
    "id": "FRQ-13",
    "page": 17,
-   "title": "- Einstein relation by two routes",
-   "prompt": "<p>A dilute isotropic gas has representative speed <i>v</i>, flight time <i>τ</i>, particle mass <i>m</i>, and force mobility <i>μ</i>.</p><p><b>(a) (3 points)</b> Derive <i>D=μ kT</i> from kinetic estimates.</p><p><b>(b) (3 points)</b> Write drift and diffusion currents in an external force.</p><p><b>(c) (3 points)</b> Differentiate the Boltzmann equilibrium density.</p><p><b>(d) (3 points)</b> Use zero total current to derive the same relation without hard-sphere assumptions.</p>"
+   "title": "Einstein relation by two routes",
+   "prompt": "<p>A dilute isotropic gas at uniform temperature <span class=\"fl-inline\">T</span> has tracer mass <span class=\"fl-inline\">m</span>, rms speed <span class=\"fl-inline\">v</span> and force mobility <span class=\"fl-inline\">\\mu</span>. For the kinetic estimate take one speed-independent relaxation time <span class=\"fl-inline\">\\tau</span>.</p><p><b>(a) (3 points)</b> Derive <i>D=μ kT</i> from kinetic estimates.</p><p><b>(b) (3 points)</b> Write drift and diffusion currents in an external force.</p><p><b>(c) (3 points)</b> Differentiate the Boltzmann equilibrium density.</p><p><b>(d) (3 points)</b> Use zero total current to derive the same relation without hard-sphere assumptions.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
-   "title": "- Equilibrium in gravity",
-   "prompt": "<p>Dilute special particles of buoyant effective mass <i>m<sub>b</sub></i> are in a vertical fluid with coordinate <i>z</i> upward and force <i>F<sub>z</sub>=-m<sub>b</sub>g</i>.</p><p><b>(a) (3 points)</b> Write their equilibrium density profile.</p><p><b>(b) (3 points)</b> Differentiate it.</p><p><b>(c) (3 points)</b> Use drift-diffusion balance to recover the Einstein relation.</p><p><b>(d) (3 points)</b> Define the gravitational scale height and interpret its temperature dependence.</p>"
+   "title": "Equilibrium in gravity",
+   "prompt": "<p>A dilute tracer in an isothermal fluid has positive buoyant mass <span class=\"fl-inline\">m_b</span>. Let <span class=\"fl-inline\">z</span> increase upward and let the force be <span class=\"fl-inline\">F_z=-m_bg</span>.</p><p><b>(a) (3 points)</b> Write their equilibrium density profile.</p><p><b>(b) (3 points)</b> Differentiate it.</p><p><b>(c) (3 points)</b> Use drift-diffusion balance to recover the Einstein relation.</p><p><b>(d) (3 points)</b> Define the gravitational scale height and interpret its temperature dependence.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
-   "title": "- Diffusion equation and time scale",
-   "prompt": "<p>One-dimensional diffusion has constant <i>D</i>, no sources, and no convection.</p><p><b>(a) (3 points)</b> Derive the diffusion equation from Fick's law and continuity.</p><p><b>(b) (3 points)</b> Estimate the time to smooth a feature of width <i>L</i>.</p><p><b>(c) (3 points)</b> Evaluate the scale for <i>L=2.00 cm</i> and <i>D=1.00×10<sup>−5</sup> m<sup>2</sup> s<sup>−1</sup></i>.</p><p><b>(d) (3 points)</b> State two ways boundaries can change an exact solution.</p>"
+   "title": "Diffusion equation and time scale",
+   "prompt": "<p>Consider one-dimensional diffusion with constant <span class=\"fl-inline\">D&gt;0</span>, no sources and no convection.</p><p><b>(a) (3 points)</b> Derive the diffusion equation from Fick's law and continuity.</p><p><b>(b) (3 points)</b> Estimate the time to smooth a feature of width <i>L</i>.</p><p><b>(c) (3 points)</b> Evaluate the scale for <i>L=2.00 cm</i> and <i>D=1.00×10<sup>−5</sup> m<sup>2</sup> s<sup>−1</sup></i>.</p><p><b>(d) (3 points)</b> State two ways boundaries can change an exact solution.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
-   "title": "- Separating convection and diffusion",
-   "prompt": "<p>A colored tracer spreads in a gas while a weak bulk flow carries the entire cloud rightward.</p><p><b>(a) (3 points)</b> Write the total flux.</p><p><b>(b) (3 points)</b> Describe the motion of the cloud center and width for constant flow and diffusion.</p><p><b>(c) (3 points)</b> Explain how drift can mimic anomalous diffusion in an uncorrected mean-square displacement.</p><p><b>(d) (3 points)</b> Design a measurement that separates the two.</p>"
+   "title": "Separating convection and diffusion",
+   "prompt": "<p>A colored tracer spreads in a gas while a uniform flow carries the cloud rightward. Ignore walls, sources and losses. Take the flow speed <span class=\"fl-inline\">u</span> and diffusion coefficient <span class=\"fl-inline\">D</span> constant.</p><p><b>(a) (3 points)</b> Write the total flux.</p><p><b>(b) (3 points)</b> Describe the motion of the cloud center and width for constant flow and diffusion.</p><p><b>(c) (3 points)</b> Explain how drift can mimic anomalous diffusion in an uncorrected mean-square displacement.</p><p><b>(d) (3 points)</b> Design a measurement that separates the two.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
