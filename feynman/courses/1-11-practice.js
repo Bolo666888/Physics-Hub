@@ -569,10 +569,10 @@ Feynman.add('1-11', 'practice', {
    "page": 13,
    "prompt": "<p>Which is the vector projection of <b><i>A</i></b> onto nonzero <b><i>B</i></b>?</p>",
    "choices": [
-    "<b><i>A</i></b><i>-</i><b><i>B</i></b>",
-    "<i>(</i><b><i>A</i></b><i>·</i><b><i>B</i></b><i>)/(</i><b><i>B</i></b><i>·</i><b><i>B</i></b><i>)</i><b><i>B</i></b>",
-    "<i>(</i><b><i>A</i></b><i>·</i><b><i>B</i></b><i>)/|</i><b><i>B</i></b><i>|</i>",
-    "<i>(</i><b><i>A</i></b><i>·</i><b><i>B</i></b><i>)</i><b><i>B</i></b>"
+    "<span class=\"fl-inline\">\\mathbf A-\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\frac{\\mathbf A\\cdot\\mathbf B}{\\mathbf B\\cdot\\mathbf B}\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\frac{\\mathbf A\\cdot\\mathbf B}{|\\mathbf B|}</span>",
+    "<span class=\"fl-inline\">(\\mathbf A\\cdot\\mathbf B)\\mathbf B</span>"
    ],
    "section": "7"
   },
