@@ -3,24 +3,26 @@ Feynman.add('2-15', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>What is the magnetic moment of one planar loop with current <i>I</i> and oriented area <i>A</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>?</p>",
+   "prompt": "<p>A single planar loop carries current <span class=\"fl-inline\">I</span> and has oriented area <span class=\"fl-inline\">A\\hat{\\mathbf n}</span>. What is its magnetic moment?</p>",
    "choices": [
-    "<b><i>μ</i></b> <i>=IA</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>",
-    "<b><i>μ</i></b> <i>=A</i> <b><i>B</i></b>",
-    "<b><i>μ</i></b> <i>=I/A</i>",
-    "<b><i>μ</i></b> <i>=I</i> <b><i>B</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\boldsymbol\\mu=IA\\hat{\\mathbf n}</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\mu=A\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\mu=(I/A)\\hat{\\mathbf n}</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\mu=I\\mathbf B</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
    "prompt": "<p>What is the torque on a small magnetic dipole in a uniform external field?</p>",
    "choices": [
-    "<b><i>τ</i></b> <i>=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>",
-    "<b><i>τ</i></b> <i>=</i> <b><i>μ</i></b> <i>+</i> <b><i>B</i></b>",
-    "<b><i>τ</i></b> <i>=</i> ∇ <i>·</i> <b><i>B</i></b>",
-    "<b><i>τ</i></b> <i>=</i> <b><i>B</i></b> <i>×</i> <b><i>μ</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\mu\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\mu+\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\nabla\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\mathbf B\\times\\boldsymbol\\mu</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-15', 'practice', {
     "It cannot experience magnetic force on any segment.",
     "Its net force is zero, although its torque may be nonzero.",
     "Both net force and torque must be nonzero."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('2-15', 'practice', {
     "Every orientation has the same value.",
     "The moment perpendicular to the field.",
     "The moment antiparallel to the field."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which leading expression gives force on a constrained small dipole in a slowly varying external field?</p>",
+   "prompt": "<p>A small current loop with fixed magnetic moment is placed in a slowly varying static external field. What is the leading force on it?</p>",
    "choices": [
-    "<b><i>F</i></b> <i>≈</i> ∇ <i>(</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b> <i>)</i>",
-    "<b><i>F</i></b> <i>=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>",
-    "<b><i>F</i></b> <i>=</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>",
-    "<b><i>F</i></b> <i>=</i> ∇ <i>×</i> <b><i>B</i></b> for every dipole"
-   ]
+    "<span class=\"fl-inline\">\\mathbf F\\simeq\\nabla(\\boldsymbol\\mu\\cdot\\mathbf B)</span>",
+    "<span class=\"fl-inline\">\\mathbf F=\\boldsymbol\\mu\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf F=\\boldsymbol\\mu\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf F=\\nabla\\times\\mathbf B</span> for every dipole"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,18 +69,20 @@ Feynman.add('2-15', 'practice', {
     "Its magnitude doubles.",
     "It reverses once.",
     "It is unchanged."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
    "prompt": "<p>Which SI unit is equivalent to magnetic dipole moment?</p>",
    "choices": [
-    "<i>T m</i>",
-    "<i>J m<sup>−1</sup></i>",
-    "<i>C m<sup>−2</sup></i>",
-    "<i>A m<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\mathrm{T\\,m}</span>",
+    "<span class=\"fl-inline\">\\mathrm{J\\,m^{-1}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{C\\,m^{-2}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{A\\,m^2}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-15', 'practice', {
     "Only when the external field is exactly zero.",
     "Only when the loop current changes rapidly.",
     "When loop size is much smaller than the external-field variation length."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",

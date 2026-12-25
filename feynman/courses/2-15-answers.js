@@ -2,81 +2,81 @@ Feynman.add('2-15', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Moment is current times oriented area. The statement \"<b><i>μ</i></b> <i>=IA</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>For a planar loop, curl the fingers of the right hand in the current direction. The thumb gives the oriented normal. Multiplying the area vector by the current yields</p><span class=\"fl-display\">\\boldsymbol\\mu=IA\\hat{\\mathbf n}.</span><p>At fixed current the moment doubles if the enclosed area doubles.</p>",
   "other": {
-   "B": "<p>The option states \"<b><i>μ</i></b> <i>=A</i> <b><i>B</i></b>.\" It conflicts with this controlling result: Moment is current times oriented area. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<b><i>μ</i></b> <i>=I/A</i>.\" It conflicts with this controlling result: Moment is current times oriented area. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<b><i>μ</i></b> <i>=I</i> <b><i>B</i></b>.\" It conflicts with this controlling result: Moment is current times oriented area. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>Multiplying a field by area gives flux units. The loop can have a moment even with no external field.</p>",
+   "C": "<p>Current divided by area has the units of current density and predicts a smaller moment for a larger loop.</p>",
+   "D": "<p>This would align every moment with the external field independently of the orientation of the loop.</p>"
   }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The cross product gives the aligning torque and its direction. The statement \"<b><i>τ</i></b> <i>=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Forces on opposite sides of a loop form a couple. For angle <span class=\"fl-inline\">\\theta</span> between its moment and the field, the torque magnitude is <span class=\"fl-inline\">\\mu B\\sin\\theta</span>. Its direction turns the moment toward the field.</p><span class=\"fl-display\">\\boldsymbol\\tau=\\boldsymbol\\mu\\times\\mathbf B.</span><p>For a moment along <span class=\"fl-inline\">x</span> and a field along <span class=\"fl-inline\">y</span> the torque points along <span class=\"fl-inline\">z</span>.</p>",
   "other": {
-   "B": "<p>The option states \"<b><i>τ</i></b> <i>=</i> <b><i>μ</i></b> <i>+</i> <b><i>B</i></b>.\" It conflicts with this controlling result: The cross product gives the aligning torque and its direction. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<b><i>τ</i></b> <i>=</i> ∇ <i>·</i> <b><i>B</i></b>.\" It conflicts with this controlling result: The cross product gives the aligning torque and its direction. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<b><i>τ</i></b> <i>=</i> <b><i>B</i></b> <i>×</i> <b><i>μ</i></b>.\" It conflicts with this controlling result: The cross product gives the aligning torque and its direction. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>The two vectors have different units, and their sum would lie in their plane.</p>",
+   "C": "<p>The divergence of the magnetic field is a vanishing scalar. Torque is a vector and can be nonzero here.</p>",
+   "D": "<p>Swapping the factors reverses the torque. For the example in the solution it would point along negative <span class=\"fl-inline\">z</span>.</p>"
   }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Uniform-field segment forces cancel in translation but can form a couple. The statement \"Its net force is zero, although its torque may be nonzero.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>With a uniform <span class=\"fl-inline\">\\mathbf B</span>, factor the field out of the force integral for a steady loop current.</p><span class=\"fl-display\">\\mathbf F=I\\left(\\oint d\\boldsymbol\\ell\\right)\\times\\mathbf B=0.</span><p>The directed displacements sum to zero on a closed path. The forces act at different positions, however, so their moments can add.</p>",
   "other": {
-   "A": "<p>The option states \"Its net force is <i>IAB</i> along the field..\" It conflicts with this controlling result: Uniform-field segment forces cancel in translation but can form a couple. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"It cannot experience magnetic force on any segment..\" It conflicts with this controlling result: Uniform-field segment forces cancel in translation but can form a couple. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"Both net force and torque must be nonzero..\" It conflicts with this controlling result: Uniform-field segment forces cancel in translation but can form a couple. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p><span class=\"fl-inline\">IAB</span> has units of torque. A constant field gives no preferred side on which the loop experiences a larger translational force.</p>",
+   "B": "<p>A segment perpendicular to the field feels a force of magnitude <span class=\"fl-inline\">IB\\,d\\ell</span> even when the total force vanishes.</p>",
+   "D": "<p>In a uniform field the total force cancels. If the moment is also parallel to the field, the torque vanishes too.</p>"
   }
  },
  "MCQ-04": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The potential <i>-μ Bcosθ</i> is smallest at zero angle. The statement \"The moment parallel to the field.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Use the fixed-moment potential and choose zero energy at right angles.</p><span class=\"fl-display\">U_{\\rm mech}=-\\boldsymbol\\mu\\cdot\\mathbf B=-\\mu B\\cos\\theta.</span><p>At <span class=\"fl-inline\">\\theta=0</span> the cosine reaches its maximum, giving the lowest energy <span class=\"fl-inline\">-\\mu B</span>. A small tilt raises the energy.</p>",
   "other": {
-   "B": "<p>The option states \"Every orientation has the same value..\" It conflicts with this controlling result: The potential <i>-μ Bcosθ</i> is smallest at zero angle. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"The moment perpendicular to the field..\" It conflicts with this controlling result: The potential <i>-μ Bcosθ</i> is smallest at zero angle. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"The moment antiparallel to the field..\" It conflicts with this controlling result: The potential <i>-μ Bcosθ</i> is smallest at zero angle. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>Rotation from parallel to antiparallel changes the energy by <span class=\"fl-inline\">2\\mu B</span> for a nonzero moment and field.</p>",
+   "C": "<p>At a right angle the potential is zero in this convention and the torque has maximum magnitude.</p>",
+   "D": "<p>Opposite alignment gives zero torque but maximum energy. A small rotation away from that state lowers the energy.</p>"
   }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Translation depends on the gradient of the dipole-field scalar. The statement \"<b><i>F</i></b> <i>≈</i> ∇ <i>(</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b> <i>)</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Hold the dipole magnitude and orientation fixed while translating the small loop. Use <span class=\"fl-inline\">U_{\\rm mech}=-\\boldsymbol\\mu\\cdot\\mathbf B</span> and take its negative spatial gradient.</p><span class=\"fl-display\">\\mathbf F\\simeq\\nabla(\\boldsymbol\\mu\\cdot\\mathbf B).</span><p>For a moment fixed along <span class=\"fl-inline\">z</span>, the component <span class=\"fl-inline\">F_x</span> is <span class=\"fl-inline\">\\mu\\,\\partial_xB_z</span>.</p>",
   "other": {
-   "B": "<p>The option states \"<b><i>F</i></b> <i>=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>.\" It conflicts with this controlling result: Translation depends on the gradient of the dipole-field scalar. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<b><i>F</i></b> <i>=</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>.\" It conflicts with this controlling result: Translation depends on the gradient of the dipole-field scalar. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<b><i>F</i></b> <i>=</i> ∇ <i>×</i> <b><i>B</i></b> for every dipole.\" It conflicts with this controlling result: Translation depends on the gradient of the dipole-field scalar. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>A cross product of moment and field describes rotation, even in a uniform field where the net force is zero.</p>",
+   "C": "<p>The dot product gives an energy scale. Taking a spatial derivative supplies the inverse length needed for a force.</p>",
+   "D": "<p>Curl alone contains no dependence on the moment. A nonuniform field with zero curl can still exert a dipole force.</p>"
   }
  },
  "MCQ-06": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Both vectors in the cross product reverse, leaving their product unchanged. The statement \"It is unchanged.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Reversing the current reverses the magnetic moment of a fixed loop. Simultaneously reversing the external field introduces a second minus sign.</p><span class=\"fl-display\">(-\\boldsymbol\\mu)\\times(-\\mathbf B)=\\boldsymbol\\mu\\times\\mathbf B.</span><p>Both the direction and magnitude of a nonzero torque are preserved.</p>",
   "other": {
-   "A": "<p>The option states \"It becomes zero..\" It conflicts with this controlling result: Both vectors in the cross product reverse, leaving their product unchanged. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"Its magnitude doubles..\" It conflicts with this controlling result: Both vectors in the cross product reverse, leaving their product unchanged. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"It reverses once..\" It conflicts with this controlling result: Both vectors in the cross product reverse, leaving their product unchanged. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>The angle between the moment and field stays the same. A nonzero initial torque remains nonzero.</p>",
+   "B": "<p>Both magnitudes are unchanged. Two sign reversals supply a positive factor of one.</p>",
+   "C": "<p>Reversing just the current or just the field would reverse the torque. Here both reverse.</p>"
   }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Current times area has magnetic-moment units. The statement \"<i>A m<sup>2</sup></i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>A loop moment is current times area, so its SI units are <span class=\"fl-inline\">\\mathrm{A\\,m^2}</span>. The energy formula supplies a second check.</p><span class=\"fl-display\">\\frac{\\mathrm J}{\\mathrm T}=\\frac{\\mathrm{N\\,m}}{\\mathrm{N/(A\\,m)}}=\\mathrm{A\\,m^2}.</span>",
   "other": {
-   "A": "<p>The option states \"<i>T m</i>.\" It conflicts with this controlling result: Current times area has magnetic-moment units. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"<i>J m<sup>−1</sup></i>.\" It conflicts with this controlling result: Current times area has magnetic-moment units. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>C m<sup>−2</sup></i>.\" It conflicts with this controlling result: Current times area has magnetic-moment units. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>A tesla meter has units of force per current. It also occurs in the units of magnetic vector potential.</p>",
+   "B": "<p>A joule per meter is a newton, the unit of force.</p>",
+   "C": "<p>Charge per area is the unit of surface charge density and electric polarization.</p>"
   }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 8,
-  "why": "<p>A local Taylor expansion then makes higher multipoles small. The statement \"When loop size is much smaller than the external-field variation length.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Expand the external field about the center of a loop of size <span class=\"fl-inline\">d</span>. If the field varies over length <span class=\"fl-inline\">L</span>, successive spatial terms are generally suppressed by powers of <span class=\"fl-inline\">d/L</span>. For <span class=\"fl-inline\">d/L\\ll1</span> the dipole term captures the leading response unless symmetry makes it vanish.</p>",
   "other": {
-   "A": "<p>The option states \"When the loop is larger than every field scale..\" It conflicts with this controlling result: A local Taylor expansion then makes higher multipoles small. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"Only when the external field is exactly zero..\" It conflicts with this controlling result: A local Taylor expansion then makes higher multipoles small. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"Only when the loop current changes rapidly..\" It conflicts with this controlling result: A local Taylor expansion then makes higher multipoles small. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>If the field varies substantially across the loop, the neglected spatial moments can matter.</p>",
+   "B": "<p>A uniform nonzero field is a particularly simple case where the dipole torque is exact.</p>",
+   "C": "<p>Rapid changes can introduce induction and radiation effects. The spatial approximation depends on the loop size relative to field variation.</p>"
   }
  },
  "MCQ-09": {
