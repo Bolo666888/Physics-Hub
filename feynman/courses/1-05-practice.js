@@ -670,5 +670,6 @@ Feynman.add('1-05', 'practice', {
    "title": "Synthesis: what makes an indirect measurement trustworthy?",
    "prompt": "<p>Compare three cases: a short particle lifetime inferred from flight distance, a stellar distance inferred from parallax or brightness, and a nuclear size inferred from scattering.</p><p><b>(a)</b> For each case, identify the directly observed quantities and the model relation used to infer the target quantity. <b>(3</b> <b>points)</b></p><p><b>(b)</b> For each case, identify one major systematic effect or assumption that must be tested. <b>(3 points)</b></p><p><b>(c)</b> Explain how an overlapping method could cross-check each inference. <b>(3 points)</b></p><p><b>(d)</b> Write a concise argument addressing this claim: \"If time and distance depend on frame and are often measured indirectly, then they are subjective.\" <b>(3 points)</b></p>"
   }
- ]
+ ],
+ "frqReference": "<p><b>Constants</b></p><p><span class=\"fl-inline\">c=2.998\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">\\hbar=1.055\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><b>Astronomical units</b></p><p><span class=\"fl-inline\">1\\,\\mathrm{pc}=3.086\\times10^{16}\\,\\mathrm m</span></p><p>One arcsecond is <span class=\"fl-inline\">4.848\\times10^{-6}\\,\\mathrm{rad}</span>.</p>"
 });

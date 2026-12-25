@@ -670,5 +670,6 @@ Feynman.add('1-07', 'practice', {
    "title": "Synthesis: what makes a gravitational theory successful?",
    "prompt": "<p>A proposed theory matches <i>F∝1/r<sup>2</sup></i> for static point masses but also predicts composition-dependent free fall at <i>10<sup>−10</sup></i>, instantaneous field changes, and rapid drag on orbiting planets.</p><p><b>(a) [3 points]</b> Evaluate the theory against three specific modern or historical observations discussed in this chapter.</p><p><b>(b) [3 points]</b> Explain why matching Kepler's third law in circular orbits is not sufficient to validate the theory.</p><p><b>(c) [3 points]</b> Construct a hierarchy showing when you would use Kepler's empirical laws, Newtonian gravity, and general relativity for prediction.</p><p><b>(d) [3 points]</b> Identify one major open problem concerning gravity and explain what would count as progress without claiming the problem is already solved.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use <span class=\"fl-inline\">G=6.6743\\times10^{-11}\\,\\mathrm{N\\,m^2/kg^2}</span> and <span class=\"fl-inline\">c=2.9979\\times10^8\\,\\mathrm{m/s}</span>. Unless specified, neglect air resistance, deformation and relativistic corrections.</p>"
 });

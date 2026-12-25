@@ -670,5 +670,7 @@ Feynman.add('1-06', 'practice', {
    "title": "Integrated probability experiment",
    "prompt": "<p>A detector is exposed to <i>N=2500</i> independent particles. Each particle interacts with a thin target with probability <i>P<sub>C</sub>=0.004</i>. Given an interaction, the detector records it with efficiency <i>0.80</i>; it has no false counts.</p><p><b>(a) [2 points]</b> Find the probability that one incident particle produces a recorded count.</p><p><b>(b) [3 points]</b> Find the mean and standard deviation of the recorded count.</p><p><b>(c) [3 points]</b> Approximate the probability of recording zero events using <i>(1-r)<sup>N</sup>≈ e<sup>−Nr</sup></i>, where <i>r</i> is the single-particle recorded-count probability.</p><p><b>(d) [4 points]</b> Suppose the observed count is far larger than expected. Give four distinct assumptions or mechanisms to investigate before claiming new physics, and explain why \"far larger\" must be judged relative to a modeled fluctuation scale.</p>"
   }
- ]
+ ],
+ "mcqReference": "<p>Assume independent repetitions with the same fixed parameters unless the question describes a different model.</p>",
+ "frqReference": "<p><span class=\"fl-inline\">\\hbar=1.055\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">m_e=9.11\\times10^{-31}\\,\\mathrm{kg}</span></p>"
 });
