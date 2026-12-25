@@ -650,7 +650,8 @@ Feynman.add('3-10', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "General Bloch-vector dynamics",
-   "prompt": "<p>A two-state system has <i>H=h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b>.</p><p><b>(a) (3 points)</b> Identify the physical role of <i>h<sub>0</sub></i> and <b><i>h</i></b>.</p><p><b>(b) (3 points)</b> Derive eigenenergies and gap.</p><p><b>(c) (3 points)</b> Obtain the Bloch rotation axis and rate.</p><p><b>(d) (3 points)</b> Set the initial state parallel and perpendicular to <b><i>h</i></b>.</p>"
+   "prompt": "<p>A time-independent two-state Hamiltonian is <span class=\"fl-inline\">H=h_0I+\\mathbf h\\cdot\\boldsymbol\\sigma</span>, with real coefficients and <span class=\"fl-inline\">\\boldsymbol\\sigma</span> the Pauli matrices. Use <span class=\"fl-inline\">i\\hbar\\partial_t|\\psi\\rangle=H|\\psi\\rangle</span>.</p><p><b>(a) (3 points)</b> Identify the physical roles of <span class=\"fl-inline\">h_0</span> and <span class=\"fl-inline\">\\mathbf h</span>.</p><p><b>(b) (3 points)</b> Derive the two energies and their gap.</p><p><b>(c) (3 points)</b> Derive the axis and signed rotation law for the Bloch vector <span class=\"fl-inline\">\\mathbf r=\\langle\\boldsymbol\\sigma\\rangle</span>.</p><p><b>(d) (3 points)</b> Compare states with <span class=\"fl-inline\">\\mathbf r</span> initially parallel or perpendicular to <span class=\"fl-inline\">\\mathbf h</span>, and state the zero-field limit.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
