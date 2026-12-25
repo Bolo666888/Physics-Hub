@@ -152,9 +152,9 @@ Feynman.add('1-33', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Phase is wave number times optical-path difference: <i>Δφ=(2π/λ<sub>0</sub>)Δ nL</i>.</p><p><b>Diagnostic note.</b> Doubling either <i>L</i> or <i>Δ n</i> must double the relative phase.</p>",
+  "why": "<p>The eigenmodes accumulate phases <span class=\"fl-inline\">k_0n_1L</span> and <span class=\"fl-inline\">k_0n_2L</span> through the same plate. Subtract them, using the vacuum wave number <span class=\"fl-inline\">k_0=2\\pi/\\lambda_0</span>.</p><span class=\"fl-display\">\\delta=\\frac{2\\pi}{\\lambda_0}\\Delta n\\,L.</span><p>One vacuum wavelength of extra optical path gives a full <span class=\"fl-inline\">2\\pi</span> of relative phase.</p>",
   "other": {
-   "A": "<p>This has the phase factor inverted and is not dimensionless in the correct way.</p>",
+   "A": "<p>This ratio is dimensionless, but when <span class=\"fl-inline\">\\Delta n L=\\lambda_0</span> it gives <span class=\"fl-inline\">1/(2\\pi)</span> radians for a full cycle. One cycle is <span class=\"fl-inline\">2\\pi</span> radians.</p>",
    "B": "<p>Retardance grows with thickness and birefringence, rather than decreasing with their product.</p>",
    "C": "<p>This decreases with thickness and cannot describe accumulated phase.</p>"
   }
@@ -162,7 +162,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 8,
-  "why": "<p><i>L=λ<sub>0</sub>/(4|Δ n|)=600 nm/0.0400=15.0 μ m</i>.</p><p><b>Diagnostic note.</b> The optical-path difference is <i>0.0100(15.0 μ m)=150 nm=λ<sub>0</sub>/4</i>.</p>",
+  "why": "<p>A quarter-cycle lag requires the two optical paths to differ by <span class=\"fl-inline\">\\lambda_0/4=150\\,\\mathrm{nm}</span>. Divide that difference by the index contrast.</p><span class=\"fl-display\">L=\\frac{150\\,\\mathrm{nm}}{0.0100}=15.0\\,\\mu\\mathrm m.</span><p>Adding a full wave of path difference could preserve the relative phase but would require more material.</p>",
   "other": {
    "A": "<p>This is too small by a factor of ten and would give only <i>π/20</i> retardance.</p>",
    "B": "<p>This thickness gives <i>0.1</i> wave of path difference, not one quarter wave.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The input is <i>30°</i> from the fast axis, so reflection about that axis gives <i>20°-30°=-10°</i>.</p><p><b>Diagnostic note.</b> Equivalently, <i>ψ<sub>out</sub>=2α-ψ<sub>in</sub>=40°-50°=-10°</i>.</p>",
+  "why": "<p>Resolve the input along the plate axes. A half-wave delay reverses the sign of the perpendicular component relative to the fast-axis component, reflecting the line about the fast axis. Its angle relative to that axis changes from <span class=\"fl-inline\">+30^\\circ</span> to <span class=\"fl-inline\">-30^\\circ</span>.</p><span class=\"fl-display\">\\psi_{\\rm out}=2(20^\\circ)-50^\\circ=-10^\\circ.</span><p>A line has the same orientation after a half-turn, so this also reads <span class=\"fl-inline\">170^\\circ</span>.</p>",
   "other": {
    "A": "<p>This reflects the input around the laboratory zero rather than around the plate axis.</p>",
    "B": "<p>A half-wave plate generally changes a line not aligned with an eigenaxis.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-20": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Coherent projection gives <i>I/I<sub>1</sub>=sin<sup>2</sup>(2θ)sin<sup>2</sup>(δ/2)</i>.</p><p><b>Diagnostic note.</b> Either <i>θ=0</i> or <i>δ=0</i> must restore darkness, and the correct expression does both.</p>",
+  "why": "<p>The components along the plate axes acquire different phases. Project both onto the crossed analyzer. Up to a common phase their amplitudes combine as</p><span class=\"fl-display\">\\frac{E_A}{E_1}=\\sin\\theta\\cos\\theta(1-e^{i\\delta}).</span><p>Use <span class=\"fl-inline\">|1-e^{i\\delta}|^2=4\\sin^2(\\delta/2)</span> to obtain</p><span class=\"fl-display\">\\frac{I_A}{I_1}=\\sin^2(2\\theta)\\sin^2(\\delta/2).</span><p>Either an aligned eigenaxis or zero delay restores darkness.</p>",
   "other": {
    "A": "<p>This expression does not vanish at zero retardance for general <i>θ</i>, contradicting crossed-analyzer cancellation.</p>",
    "B": "<p>It lacks the doubled-axis-angle geometry and uses full rather than half retardance inside the sine.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-23": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Stress-induced <i>Δ n</i> integrated through thickness produces retardance and therefore fringe order.</p><p><b>Diagnostic note.</b> Converting color or order to stress requires thickness, wavelength, and a stress-optic coefficient.</p>",
+  "why": "<p>In a uniform plate the fringe order counts wavelengths in the difference between the two optical paths. For thickness <span class=\"fl-inline\">t</span> and calibrated stress-optic coefficient <span class=\"fl-inline\">C</span>,</p><span class=\"fl-display\">N_f=\\frac{\\Delta n\\,t}{\\lambda_0}</span><span class=\"fl-display\">=\\frac{Ct}{\\lambda_0}(\\sigma_1-\\sigma_2).</span><p>Adding the same compressive stress to both principal stresses leaves the order unchanged. Recovering a signed difference requires an axis convention and enough information to identify the order.</p>",
   "other": {
    "A": "<p>Pure hydrostatic stress does not generally set the in-plane principal-stress difference measured by this model.</p>",
    "B": "<p>Temperature can affect birefringence, but the calibrated photoelastic pattern is designed to report stress-induced path difference.</p>",

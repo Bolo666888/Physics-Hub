@@ -174,18 +174,20 @@ Feynman.add('1-33', 'practice', {
     "<i>2πλ<sub>0</sub>/(Δ nL)</i>.",
     "<i>λ<sub>0</sub>Δ n/(2π L)</i>.",
     "<i>2πΔ nL/λ<sub>0</sub></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
    "page": 7,
    "prompt": "<p>A material has <i>|Δ n|=0.0100</i> at <i>600 nm</i>. What is the thinnest quarter-wave thickness?</p>",
    "choices": [
-    "<i>1.50 μ m</i>",
-    "<i>6.00 μ m</i>",
-    "<i>60.0 μ m</i>",
-    "<i>15.0 μ m</i>"
-   ]
+    "<span class=\"fl-inline\">1.50\\,\\mu\\mathrm m</span>",
+    "<span class=\"fl-inline\">6.00\\,\\mu\\mathrm m</span>",
+    "<span class=\"fl-inline\">60.0\\,\\mu\\mathrm m</span>",
+    "<span class=\"fl-inline\">15.0\\,\\mu\\mathrm m</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -196,7 +198,8 @@ Feynman.add('1-33', 'practice', {
     "<i>50°</i>",
     "<i>-10°</i>, equivalent to <i>170°</i>",
     "<i>100°</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -218,7 +221,8 @@ Feynman.add('1-33', 'practice', {
     "<i>sin<sup>2</sup>θsin<sup>2</sup>δ</i>.",
     "<i>cos<sup>2</sup>(2θ)sin<sup>2</sup>(δ/2)</i>.",
     "<i>sin<sup>2</sup>(2θ)sin<sup>2</sup>(δ/2)</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -251,7 +255,8 @@ Feynman.add('1-33', 'practice', {
     "temperature independent of stress.",
     "the average of all three principal stresses.",
     "optical-path difference related to principal-stress difference."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
