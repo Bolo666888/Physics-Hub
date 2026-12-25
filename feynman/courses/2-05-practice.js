@@ -363,90 +363,98 @@ Feynman.add('2-05', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Two identical positive infinite sheets produce what field between them?</p>",
+   "prompt": "<p>Two parallel infinite sheets each carry the same uniform positive charge density <span class=\"fl-inline\">\\sigma</span>. What electric field do they produce between them?</p>",
    "choices": [
-    "<i>σ/ε<sub>0</sub></i> toward one plate",
-    "<i>2σ/ε<sub>0</sub></i> upward everywhere",
+    "<span class=\"fl-inline\">\\sigma/\\epsilon_0</span> toward the nearer sheet",
+    "<span class=\"fl-inline\">2\\sigma/\\epsilon_0</span> upward everywhere",
     "Zero by cancellation.",
     "An undefined field because Gauss' law fails."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>A student analyzing equal-sign sheets claims: '<i>σ/ε<sub>0</sub></i> toward one plate' Which assessment is most precise?</p>",
+   "prompt": "<p>Between two identical infinite positive sheets a probe is moved from the midpoint to a point only one tenth of the gap from one sheet. How does the net electric field change?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because between the sheets the equal magnitudes point in opposite directions",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "It points toward the nearer sheet.",
+    "It points toward the farther sheet.",
+    "It remains zero.",
+    "Its magnitude doubles at each halving of the distance."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What is the field inside a uniformly charged spherical shell?</p>",
+   "prompt": "<p>What field does an isolated, uniformly charged thin spherical shell of radius <span class=\"fl-inline\">R</span> produce at points strictly inside it?</p>",
    "choices": [
-    "<i>Q/(4πε<sub>0</sub>r<sup>2</sup>)</i> outward",
+    "<span class=\"fl-inline\">Q/(4\\pi\\epsilon_0r^2)</span> outward for positive <span class=\"fl-inline\">Q</span>",
     "A constant nonzero radial field.",
     "Zero only at the exact center.",
-    "Zero everywhere away from the shell."
-   ]
+    "Zero throughout the interior."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A student analyzing shell interior field claims: '<i>Q/(4πε<sub>0</sub>r<sup>2</sup>)</i> outward' Which assessment is most precise?</p>",
+   "prompt": "<p>A uniform shell of radius <span class=\"fl-inline\">R</span> carries charge <span class=\"fl-inline\">Q&gt;0</span>. A student applies the exterior point-charge formula at <span class=\"fl-inline\">r=R/2</span>. What is the correct magnitude there?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because an interior centered Gaussian sphere encloses no charge and symmetry fixes a constant radial magnitude",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">4kQ/R^2</span>",
+    "<span class=\"fl-inline\">kQ/R^2</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">kQ/(2R^2)</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>With zero potential at infinity, what is potential inside a charged spherical shell?</p>",
+   "prompt": "<p>With zero potential at infinity, what is the potential inside a uniformly charged thin spherical shell of radius <span class=\"fl-inline\">R</span> and nonzero total charge <span class=\"fl-inline\">Q</span>?</p>",
    "choices": [
     "Zero because the field is zero.",
-    "<i>Q/(4πε<sub>0</sub>r)</i>, varying with interior radius",
-    "The constant <i>Q/(4πε<sub>0</sub>R)</i>",
+    "<span class=\"fl-inline\">Q/(4\\pi\\epsilon_0r)</span> varying with interior radius",
+    "The constant <span class=\"fl-inline\">Q/(4\\pi\\epsilon_0R)</span>",
     "Infinite at every interior point."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>A student analyzing shell interior potential claims: 'Zero because the field is zero.' Which assessment is most precise?</p>",
+   "prompt": "<p>A uniform spherical shell is at <span class=\"fl-inline\">+60\\,\\mathrm V</span> relative to infinity. What is the potential at the center, and how much work does the field do moving a probe from the center to the inner surface?</p>",
    "choices": [
-    "The claim fails because zero field means constant potential, whose value matches the continuous surface potential",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">+60\\,\\mathrm V</span> and zero work",
+    "Zero potential and zero work",
+    "<span class=\"fl-inline\">+30\\,\\mathrm V</span> and positive work on a positive probe",
+    "<span class=\"fl-inline\">+60\\,\\mathrm V</span> and positive work on a positive probe"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>If <i>E ∝ r<sup>−(2+δ)</sup></i>, how does spherical flux scale?</p>",
+   "prompt": "<p>A proposed radial point-source law has <span class=\"fl-inline\">E_r\\propto r^{-(2+\\delta)}</span>. How would the flux through a concentric sphere scale?</p>",
    "choices": [
-    "<i>Φ<sub>E</sub> ∝ r<sup>2+δ</sup></i>",
-    "<i>Φ<sub>E</sub> ∝ r<sup>−2</sup></i> for every <i>δ</i>",
+    "<span class=\"fl-inline\">\\Phi_E\\propto r^{2+\\delta}</span>",
+    "<span class=\"fl-inline\">\\Phi_E\\propto r^{-2}</span> for every <span class=\"fl-inline\">\\delta</span>",
     "It is always exactly constant by geometry alone.",
-    "<i>Φ<sub>E</sub> ∝ r<sup>−δ</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\Phi_E\\propto r^{-\\delta}</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A student analyzing inverse-square flux claims: '<i>Φ<sub>E</sub> ∝ r<sup>2+δ</sup></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>In a hypothetical law <span class=\"fl-inline\">E_r\\propto r^{-2.01}</span>, what is the ratio <span class=\"fl-inline\">\\Phi_E(10r)/\\Phi_E(r)</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because multiplying field by spherical area <i>4π r<sup>2</sup></i> leaves the residual power <i>-δ</i>",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">10^{0.01}</span>",
+    "<span class=\"fl-inline\">10^{-0.01}</span>",
+    "<span class=\"fl-inline\">10^{-2.01}</span>",
+    "<span class=\"fl-inline\">1</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-39",
@@ -457,18 +465,20 @@ Feynman.add('2-05', 'practice', {
     "The exponent is exactly two to infinitely many digits.",
     "No information unless the result differs from theory.",
     "That spatial dimension is irrelevant."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>A student analyzing experimental exactness claims: 'The exponent is exactly two to infinitely many digits.' Which assessment is most precise?</p>",
+   "prompt": "<p>A flux ratio over a tenfold change in radius agrees with one to within <span class=\"fl-inline\">0.2\\%</span>, including calibration uncertainty. In the trial law <span class=\"fl-inline\">\\Phi_E\\propto r^{-\\delta}</span>, which approximate inference follows for small <span class=\"fl-inline\">\\delta</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because measurements constrain parameters with uncertainty rather than proving an exact real number"
-   ]
+    "<span class=\"fl-inline\">\\delta</span> must be exactly zero.",
+    "<span class=\"fl-inline\">|\\delta|\\lesssim2\\times10^{-5}</span>",
+    "The measurement imposes no restriction on <span class=\"fl-inline\">\\delta</span>.",
+    "<span class=\"fl-inline\">|\\delta|\\lesssim8.7\\times10^{-4}</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-41",

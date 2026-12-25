@@ -152,52 +152,52 @@ Feynman.add('2-05', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Between the sheets the equal magnitudes point in opposite directions.</p>"
+  "why": "<p>Each positive sheet produces a field directed away from its plane. Between the sheets those directions are opposite and each magnitude is <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span>. Their sum vanishes throughout the gap. Outside the two sheets the contributions reinforce.</p>"
  },
  "MCQ-32": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The stated claim substitutes '<i>σ/ε<sub>0</sub></i> toward one plate' for the valid conclusion 'Zero by cancellation..' between the sheets the equal magnitudes point in opposite directions.</p>"
+  "why": "<p>The isolated pair is symmetric about the midpoint plane. A positive sheet produces a distance-independent normal field. The fields cancel everywhere in the gap, including points much closer to one sheet. A nonzero net field appears outside the pair.</p>"
  },
  "MCQ-33": {
   "answer": "D",
   "page": 22,
-  "why": "<p>An interior centered Gaussian sphere encloses no charge and symmetry fixes a constant radial magnitude.</p>"
+  "why": "<p>For a concentric Gaussian sphere of radius <span class=\"fl-inline\">r&lt;R</span>, no shell charge is enclosed. Rotational symmetry makes the radial component constant over the Gaussian sphere. The relation <span class=\"fl-inline\">4\\pi r^2E_r=0</span> gives zero field for <span class=\"fl-inline\">0&lt;r&lt;R</span>, and symmetry also gives zero at the center.</p>"
  },
  "MCQ-34": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The stated claim substitutes '<i>Q/(4πε<sub>0</sub>r<sup>2</sup>)</i> outward' for the valid conclusion 'Zero everywhere away from the shell..' an interior centered Gaussian sphere encloses no charge and symmetry fixes a constant radial magnitude.</p>"
+  "why": "<p>The expression <span class=\"fl-inline\">kQ/r^2</span> assumes all <span class=\"fl-inline\">Q</span> is enclosed. Inside a uniform shell the entire shell is outside the Gaussian sphere, and spherical symmetry gives zero field. Moving the probe off center does not create enclosed charge or break the source symmetry.</p>"
  },
  "MCQ-35": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Zero field means constant potential, whose value matches the continuous surface potential.</p>"
+  "why": "<p>The exterior field integrates to <span class=\"fl-inline\">\\phi(R)=Q/(4\\pi\\epsilon_0R)</span> at the surface. In the interior <span class=\"fl-inline\">\\mathbf E=\\mathbf0</span>, so there is no additional change in potential on the way to the center. The potential retains the surface value throughout.</p>"
  },
  "MCQ-36": {
   "answer": "A",
   "page": 23,
-  "why": "<p>The stated claim substitutes 'Zero because the field is zero.' for the valid conclusion 'The constant <i>Q/(4πε<sub>0</sub>R)</i>.' zero field means constant potential, whose value matches the continuous surface potential.</p>"
+  "why": "<p>Zero interior field means zero potential difference between any two interior points. Since potential is continuous through an ordinary surface charge layer, the center and surface have the same potential relative to infinity.</p>"
  },
  "MCQ-37": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Multiplying field by spherical area <i>4π r<sup>2</sup></i> leaves the residual power <i>-δ</i>.</p>"
+  "why": "<p>The radial field is constant in magnitude on a sphere of radius <span class=\"fl-inline\">r</span>. The surface area contributes a factor <span class=\"fl-inline\">r^2</span>, so the powers combine as</p><span class=\"fl-display\">\\Phi_E\\propto r^2r^{-(2+\\delta)}=r^{-\\delta}.</span><p>Only <span class=\"fl-inline\">\\delta=0</span> makes the nonzero flux independent of radius in this trial model.</p>"
  },
  "MCQ-38": {
   "answer": "B",
   "page": 24,
-  "why": "<p>The stated claim substitutes '<i>Φ<sub>E</sub> ∝ r<sup>2+δ</sup></i>' for the valid conclusion '<i>Φ<sub>E</sub> ∝ r<sup>−δ</sup></i>.' multiplying field by spherical area <i>4π r<sup>2</sup></i> leaves the residual power <i>-δ</i>.</p>"
+  "why": "<p>For two radii the common normalization cancels. The flux ratio is <span class=\"fl-inline\">(r_2/r_1)^{-\\delta}=10^{-0.01}\\simeq0.977</span>. A slightly steeper field decay than inverse square leaves slightly less flux at larger radius.</p>"
  },
  "MCQ-39": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Measurements constrain parameters with uncertainty rather than proving an exact real number.</p>"
+  "why": "<p>A measured ratio agrees with a prediction only to the precision allowed by calibration, geometry and repeatability. Translate the uncertainty into a permitted range of exponents or other model parameters over the tested distances. Agreement still rules out some alternatives.</p>"
  },
  "MCQ-40": {
   "answer": "D",
   "page": 26,
-  "why": "<p>The stated claim substitutes 'The exponent is exactly two to infinitely many digits.' for the valid conclusion 'A bound on deviations over the tested scale range..' measurements constrain parameters with uncertainty rather than proving an exact real number.</p>"
+  "why": "<p>Taking logarithms of <span class=\"fl-inline\">\\Phi_E(10r)/\\Phi_E(r)=10^{-\\delta}</span> gives <span class=\"fl-inline\">\\delta=-\\ln[\\Phi_E(10r)/\\Phi_E(r)]/\\ln10</span>. A small fractional tolerance of <span class=\"fl-inline\">0.002</span> corresponds approximately to</p><span class=\"fl-display\">|\\delta|\\lesssim\\frac{0.002}{\\ln10}\\simeq8.7\\times10^{-4}.</span><p>This is a constraint within the assumed power law and distance range. A null result has finite resolving power.</p>"
  },
  "MCQ-41": {
   "answer": "B",
