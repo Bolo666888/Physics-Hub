@@ -674,31 +674,36 @@ Feynman.add('2-32', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Test a mixture model",
-   "prompt": "<p>Index and density are measured at several concentrations.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A transparent solution is measured at several solute concentrations at fixed temperature and frequency. In one sample <span class=\"fl-inline\">L=(n^2-1)/(n^2+2)=0.120</span>, <span class=\"fl-inline\">N_1\\alpha_1=0.300</span> for the solvent, and <span class=\"fl-inline\">N_2=2.0\\times10^{27}\\,\\mathrm{m^{-3}}</span> for the solute.</p><p><b>(a) (3 points)</b> Write the mixture test using the measured index and the known solvent contribution.</p><p><b>(b) (3 points)</b> Infer the solute volume polarizability in this sample.</p><p><b>(c) (3 points)</b> What would the model predict for a sample at twice the solute number density?</p><p><b>(d) (3 points)</b> Describe an uncertainty plot that could identify a breakdown of the model.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Drude conductivity",
-   "prompt": "<p>Carriers of density <i>N</i> have collision time <i>τ</i>.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A metal has mobile electrons of charge <span class=\"fl-inline\">-e</span>, mass <span class=\"fl-inline\">m</span>, number density <span class=\"fl-inline\">N</span> and momentum relaxation time <span class=\"fl-inline\">\\tau</span>. Apply a field proportional to <span class=\"fl-inline\">e^{-i\\omega t}</span>.</p><p><b>(a) (3 points)</b> Write and solve the relaxation equation for the drift velocity.</p><p><b>(b) (3 points)</b> Derive the frequency-dependent conductivity and its dc value.</p><p><b>(c) (3 points)</b> Compare the phase and magnitude at low and high frequencies.</p><p><b>(d) (3 points)</b> Double the collision rate at fixed density and mass. What happens to the dc conductivity and crossover frequency?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Metal permittivity",
-   "prompt": "<p>Drude current enters Ampere-Maxwell law.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A Drude current flows in an otherwise vacuum background. Use <span class=\"fl-inline\">e^{-i\\omega t}</span>, <span class=\"fl-inline\">\\gamma=1/\\tau</span>, <span class=\"fl-inline\">\\sigma=Ne^2/[m(\\gamma-i\\omega)]</span> and <span class=\"fl-inline\">\\omega_p^2=Ne^2/(m\\epsilon_0)</span>.</p><p><b>(a) (3 points)</b> Combine conduction and displacement current in the Ampère–Maxwell law.</p><p><b>(b) (3 points)</b> Obtain the complex effective relative permittivity.</p><p><b>(c) (3 points)</b> Separate real and imaginary parts and connect the latter to dissipation.</p><p><b>(d) (3 points)</b> Add a bound-electron background <span class=\"fl-inline\">\\epsilon_b(\\omega)</span>. How do the low-frequency and optical limits change?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Good-conductor wave number",
-   "prompt": "<p>A metal satisfies <i>ωτ&lt;&lt;1</i> and <i>σ&gt;&gt;ε<sub>0</sub>ω</i>.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A nonmagnetic metal has <span class=\"fl-inline\">\\omega\\tau\\ll1</span> and <span class=\"fl-inline\">\\sigma\\gg\\epsilon_0\\omega</span>. A wave with convention <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span> enters <span class=\"fl-inline\">z&gt;0</span>.</p><p><b>(a) (3 points)</b> Explain both inequalities and identify the neglected current.</p><p><b>(b) (3 points)</b> Derive <span class=\"fl-inline\">k^2</span> and choose the physical square root.</p><p><b>(c) (3 points)</b> Obtain the field skin depth and the phase change over that distance.</p><p><b>(d) (3 points)</b> Change the metal to the half-space <span class=\"fl-inline\">z&lt;0</span> and find the physical branch there.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Skin-depth shield",
-   "prompt": "<p>A shield must reduce field amplitude by a specified factor.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>In a one-dimensional attenuation model a nonmagnetic conducting layer should reduce field amplitude to <span class=\"fl-inline\">10^{-3}</span> of its value just inside the entrance. Take <span class=\"fl-inline\">\\sigma=5.8\\times10^7\\,\\mathrm{S/m}</span>, <span class=\"fl-inline\">f=1.0\\,\\mathrm{MHz}</span> and <span class=\"fl-inline\">\\mu_0\\simeq4\\pi\\times10^{-7}\\,\\mathrm{H/m}</span>. Assume the good-conductor regime.</p><p><b>(a) (3 points)</b> Derive the required thickness for an amplitude fraction <span class=\"fl-inline\">r</span>.</p><p><b>(b) (3 points)</b> Find the skin depth and model thickness.</p><p><b>(c) (3 points)</b> How does the result scale with conductivity, frequency and a stronger attenuation target?</p><p><b>(d) (3 points)</b> Which effects would a finite enclosure measurement also have to account for?</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
