@@ -146,16 +146,16 @@ Feynman.add('2-27', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Does ambiguity make total energy conservation optional?</p>",
+    "body": "<p><b>Question.</b> If more than one choice of local energy density and flux gives the same conservation law, can the total energy balance be ignored?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It concerns equivalent local density-flux assignments; net work and boundary transfer remain constrained.</p>"
+    "answer": "<p><b>Answer.</b> No. For any fixed region the rate of increase of field energy plus the net outward energy flux must equal the negative of the power delivered to matter. If a redefinition adds energy <span class=\"fl-inline\">F(t)</span> to the amount assigned to the region, it must subtract <span class=\"fl-inline\">dF/dt</span> from the outward flux. The measured work is unchanged.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Why is <i>ρφ/2</i> not adopted as general dynamic field-energy density?</p>",
+    "body": "<p><b>Question.</b> Why is <span class=\"fl-inline\">\\rho\\phi/2</span> unsuitable as a general local density of electromagnetic field energy?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Its static integral equivalence uses field equations and boundaries; it does not supply the general local dynamic balance.</p>"
+    "answer": "<p><b>Answer.</b> A light pulse can cross a vacuum region with <span class=\"fl-inline\">\\rho=0</span> everywhere in it. The proposed density would assign the pulse zero energy, even though it can do work on an absorber. The electrostatic equality between integrated charge energy and electric field energy uses a boundary term and static field equations. It gives no local formula for the energy of a traveling magnetic and electric field.</p>"
    }
   ]
  },
@@ -189,13 +189,13 @@ Feynman.add('2-27', 'lessons', [
     "body": "<p><b>Question.</b> Can a time-independent field have nonzero Poynting vector?</p>",
     "heading": "Concept Check 9",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. It may form divergence-free closed loops, producing no local accumulation or material work.</p>"
+    "answer": "<p><b>Answer.</b> Yes. For static crossed fields in a region without current, <span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span> can be nonzero. The energy balance there requires only <span class=\"fl-inline\">\\nabla\\cdot\\mathbf S=0</span>. As much energy leaves any small volume as enters it. A circulating flux is possible without changing the local stored energy.</p>"
    },
    {
     "body": "<p><b>Question.</b> Where does energy enter the idealized charging-capacitor gap?</p>",
     "heading": "Concept Check 10",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Through the cylindrical side surface, because axial electric and azimuthal magnetic fields give radially inward Poynting vector.</p>"
+    "answer": "<p><b>Answer.</b> Through the cylindrical side of the gap. For an increasing field along <span class=\"fl-inline\">+z</span>, the displacement current produces a magnetic field in the positive azimuthal direction. The Poynting vector points along</p><span class=\"fl-display\">\\hat{\\mathbf z}\\times\\hat{\\boldsymbol\\phi}=-\\hat{\\mathbf r}.</span><p>This is inward through the rim and tangent to the flat faces. When the capacitor discharges without reversing the electric field, the magnetic field reverses and the energy flows outward in this approximation.</p>"
    }
   ]
  },
@@ -229,13 +229,13 @@ Feynman.add('2-27', 'lessons', [
     "body": "<p><b>Question.</b> Why is momentum flux not represented by one vector?</p>",
     "heading": "Concept Check 11",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Momentum itself has three components, and each may cross surfaces in three directions, requiring two indices.</p>"
+    "answer": "<p><b>Answer.</b> A vector suffices to give momentum crossing one specified surface per unit area and time. To describe all surfaces, also record the surface orientation. For example, <span class=\"fl-inline\">x</span> momentum crossing a plane normal to <span class=\"fl-inline\">y</span> differs from <span class=\"fl-inline\">y</span> momentum crossing that same plane. A momentum flux tensor uses one index for the momentum component and one for the normal direction.</p>"
    },
    {
-    "body": "<p><b>Question.</b> What pressure does a perfectly absorbing surface receive from normal intensity <i>I</i>?</p>",
+    "body": "<p><b>Question.</b> A beam of intensity <span class=\"fl-inline\">I</span> strikes a perfectly absorbing surface at normal incidence. What pressure does it exert?</p>",
     "heading": "Concept Check 12",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> <i>I/c</i>, because absorbed energy <i>U</i> delivers momentum <i>U/c</i>.</p>"
+    "answer": "<p><b>Answer.</b> An area <span class=\"fl-inline\">A</span> absorbs energy <span class=\"fl-inline\">IA\\Delta t</span> in time <span class=\"fl-inline\">\\Delta t</span>. The incident light transfers momentum equal to that energy divided by <span class=\"fl-inline\">c</span>. Divide the impulse by time and area.</p><span class=\"fl-display\">P=\\frac{IA\\Delta t/c}{A\\Delta t}=\\frac{I}{c}.</span><p>The units are <span class=\"fl-inline\">\\mathrm{W/m^2}</span> divided by <span class=\"fl-inline\">\\mathrm{m/s}</span>, or <span class=\"fl-inline\">\\mathrm{N/m^2}</span>. A perfect mirror would reverse the normal momentum and double the pressure.</p>"
    }
   ]
  },
