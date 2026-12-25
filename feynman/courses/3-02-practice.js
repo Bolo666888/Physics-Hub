@@ -447,90 +447,98 @@ Feynman.add('3-02', 'practice', {
   {
    "id": "MCQ-38",
    "page": 14,
-   "prompt": "<p>A high-<i>Z</i> atom is treated with the one-electron nonrelativistic estimate. Which limitation warns that reduced mass, screening, relativity, and electron repulsion may matter?</p>",
+   "prompt": "<p>Which limitation matters when applying the simple hydrogen localization estimate to a many-electron atom of high nuclear charge <span class=\"fl-inline\">Z</span>?</p>",
    "choices": [
-    "Replace <i>a<sub>0</sub></i> by <i>a<sub>0</sub>/Z</i> and regard that single change as exact for every electron and every <i>Z</i>.",
-    "Using reduced mass automatically includes screening, electron correlation, and all relativistic corrections, for the complete recorded event in this run.",
-    "The Pauli principle removes electron-electron repulsion, so a one-electron Hamiltonian becomes exact for filled atoms.",
-    "The estimate omits screening, electron repulsion, finite nuclear mass, and relativistic effects that can be important at high nuclear charge."
-   ]
+    "The estimate becomes exact for all shells because the nuclear charge is large.",
+    "The binding energy can be corrected by changing only the energy zero.",
+    "All electrons move in the same unscreened Coulomb field with identical orbital sizes.",
+    "Screening, repulsion, relativistic motion and finite nuclear mass can change the prediction."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>The electron mass in the estimate is increased while all charges stay fixed. Which scaling check predicts the change in the characteristic radius?</p>",
+   "prompt": "<p>In a nonrelativistic estimate with a fixed, infinitely heavy nucleus, the orbiting particle’s mass doubles while all charges stay fixed. How does the characteristic radius change?</p>",
    "choices": [
-    "Because <i>a<sub>0</sub> ∝ 1/m</i>, increasing the mass decreases the characteristic radius in inverse proportion.",
-    "The radius increases with mass because a heavier particle always has a longer de Broglie wavelength.",
-    "The radius is unchanged because mass appears in kinetic energy but cancels completely during minimization.",
-    "Dimensional analysis requires the radius to grow as <i>m<sup>2</sup></i> when charge and ℏ are fixed."
-   ]
+    "It halves.",
+    "It doubles.",
+    "It grows by <span class=\"fl-inline\">\\sqrt2</span>.",
+    "It stays unchanged."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 15,
-   "prompt": "<p>A quantum dot confines a carrier by reducing its length scale. Which part of the atomic-size scaling argument transfers directly?</p>",
+   "prompt": "<p>A quantum dot is modeled as a fixed-shape hard-wall well with constant carrier effective mass. What happens to a corresponding confinement level spacing when all its lengths are halved?</p>",
    "choices": [
-    "A smaller dot lowers kinetic energy because the carrier travels a shorter distance before reflecting.",
-    "Confinement is supplied by a new outward uncertainty force whose magnitude is independent of effective mass.",
-    "Only Coulomb attraction can set a quantum-dot scale; boundary localization contributes no momentum spread, within the approximation named in the question.",
-    "Reducing the dot size raises confinement kinetic energy roughly as ℏ<i><sup>2</sup>/(2m<sup>*</sup>a<sup>2</sup>)</i> and widens level spacing."
-   ]
+    "It halves.",
+    "It stays fixed.",
+    "It doubles.",
+    "It quadruples."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 15,
-   "prompt": "<p>A solution introduces a literal outward 'uncertainty force.' Which misconception should be replaced by a kinetic-energy statement?</p>",
+   "prompt": "<p>A proposed atomic model adds a new outward force solely because position and momentum are uncertain. How does the localization estimate account for stability?</p>",
    "choices": [
-    "Localization broadens momentum and raises kinetic energy; no additional outward force is introduced.",
-    "The uncertainty force equals ℏ<i>/(2a)</i> and directly balances the Coulomb force.",
-    "Radiation pressure from a classically orbiting electron supplies the missing outward support.",
-    "Uncertainty gives every electron a deterministic outward trajectory between measurements."
-   ]
+    "A smaller radius raises the kinetic cost of momentum spread.",
+    "An extra repulsive electric charge appears near the nucleus.",
+    "The electron’s momentum variance goes to zero as the radius shrinks.",
+    "The Coulomb interaction reverses sign below one Bohr radius."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 15,
-   "prompt": "<p>A real excited level has finite lifetime and external-field shifts. Which limitation qualifies the ideal stationary-state picture?</p>",
+   "prompt": "<p>Which observation is compatible with extending the ideal stationary-level picture to an excited atom coupled to radiation and external fields?</p>",
    "choices": [
-    "Every excited energy eigenstate has infinite lifetime even after coupling to the radiation field is included.",
-    "An external field must shift every level by the same amount, so no spectral splitting can occur.",
-    "A finite linewidth proves that bound energies are continuous rather than quantized, under the stated preparation and detector settings.",
-    "Finite lifetime produces linewidth, and external fields, fine structure, and environmental coupling can shift or split the ideal levels."
-   ]
+    "Every spectral line must remain infinitely sharp.",
+    "A shorter lifetime necessarily narrows the natural line.",
+    "External fields can change intensity but never a transition frequency.",
+    "Finite lifetime can broaden a line, and fields can shift or split it."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 15,
    "prompt": "<p>Every energy eigenvalue is shifted upward by the same constant. Which check predicts the change in spectral line frequencies?</p>",
    "choices": [
-    "Every line frequency increases by <i>C/</i>ℏ because each level accumulates the additional phase, for the complete recorded event in this run.",
-    "Downward photon energies become negative after any positive common shift of the atomic levels, under the stated preparation and detector settings.",
-    "A common shift contributes only one global time phase, so every spectral energy difference and line frequency is unchanged.",
-    "All detector probabilities oscillate at <i>C/</i>ℏ because global phase is directly observable, for this experiment's declared coherent alternatives."
-   ]
+    "All angular frequencies rise by <span class=\"fl-inline\">C/\\hbar</span>.",
+    "All photon energies increase by <span class=\"fl-inline\">2C</span>.",
+    "Every level difference and spectral line frequency is unchanged.",
+    "Only transitions to the ground state shift."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 16,
-   "prompt": "<p>Three measured spectral lines are assigned to levels 0, 1, and 3. Which application of the Ritz combination principle tests that assignment?</p>",
+   "prompt": "<p>Define <span class=\"fl-inline\">\\omega_{ij}=(E_i-E_j)/\\hbar</span>. Which Ritz combination test links three assigned transitions among levels 0, 1 and 3?</p>",
    "choices": [
-    "Require <i>ω<sub>30</sub>=ω<sub>31</sub>-ω<sub>10</sub></i> because the intermediate level must always be subtracted twice.",
-    "Check whether the signed line frequencies satisfy <i>ω<sub>30</sub>=ω<sub>31</sub>+ω<sub>10</sub></i> within their uncertainties.",
-    "Multiply <i>ω<sub>31</sub></i> and <i>ω<sub>10</sub></i> to predict <i>ω<sub>30</sub></i>, since sequential transitions multiply.",
-    "Use the three line frequencies to determine the absolute common zero of all atomic energies."
-   ]
+    "<span class=\"fl-inline\">\\omega_{30}=\\omega_{31}-\\omega_{10}</span>",
+    "<span class=\"fl-inline\">\\omega_{30}=\\omega_{31}+\\omega_{10}</span>",
+    "<span class=\"fl-inline\">\\omega_{30}=\\omega_{31}\\omega_{10}</span>",
+    "<span class=\"fl-inline\">\\omega_{30}=(\\omega_{31}+\\omega_{10})/2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 16,
-   "prompt": "<p>A student says a stationary state vector has no time dependence at all. Which misconception should be corrected?</p>",
+   "prompt": "<p>In the usual Schrödinger convention, what makes a nonzero-energy eigenstate of a time-independent Hamiltonian stationary?</p>",
    "choices": [
-    "A stationary eigenstate retains the phase <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>; its time-independent measurement probabilities do not imply a frozen state vector.",
-    "Stationary means the eigenvalue <i>E</i> must be zero so that the ket has no phase evolution.",
-    "The probability density must oscillate at angular frequency <i>E/</i>ℏ whenever the ket phase evolves, within the approximation named in the question.",
-    "A stationary bound state has zero kinetic energy because no classical orbit is visible, for the complete recorded event in this run."
-   ]
+    "Its phase rotates while probabilities in any fixed measurement basis remain constant.",
+    "Its ket has zero time derivative.",
+    "Its energy eigenvalue oscillates in time.",
+    "Every superposition of different energies also has constant probabilities for every observable."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",

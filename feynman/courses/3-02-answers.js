@@ -372,42 +372,82 @@ Feynman.add('3-02', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 30,
-  "why": "<p>The one-electron nonrelativistic Coulomb balance is a scale model, not a complete many-electron high-<i>Z</i> calculation. In this item, that rule applies to The size of an atom because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The expression has energy dimensions. The stationary scale decreases with electron mass and increases with ℏ<i><sup>2</sup></i>. Substitution yields approximately <i>5.29×10<sup>−11</sup> m</i>. At the optimum, the virial relation makes potential energy about minus twice kinetic energy for a Coulomb potential.</p>"
+  "why": "<p>For a one-electron ion with a fixed point nucleus, replacing <span class=\"fl-inline\">K=e^2/(4\\pi\\epsilon_0)</span> by <span class=\"fl-inline\">ZK</span> in the estimate gives <span class=\"fl-inline\">a\\sim a_0/Z</span>. In a many-electron atom, repulsion and screening change the potential. Finite nuclear mass calls for the reduced mass in a two-body model, and tightly bound electrons at large <span class=\"fl-inline\">Z</span> can require relativistic dynamics.</p>",
+  "other": {
+   "A": "<p>Larger charge can increase the inner electrons’ characteristic speeds, making the nonrelativistic approximation less reliable.</p>",
+   "B": "<p>A common shift of energies cannot correct a predicted radius or change level separations.</p>",
+   "C": "<p>Other electrons alter the effective force, and different shells generally have different spatial distributions.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 31,
-  "why": "<p>Balancing ℏ<i><sup>2</sup>/(ma<sup>2</sup>)</i> with <i>C/a</i> gives <i>a=</i>ℏ<i><sup>2</sup>/(mC)</i>. In this item, that rule applies to The size of an atom because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The expression has energy dimensions. The stationary scale decreases with electron mass and increases with ℏ<i><sup>2</sup></i>. Substitution yields approximately <i>5.29×10<sup>−11</sup> m</i>. At the optimum, the virial relation makes potential energy about minus twice kinetic energy for a Coulomb potential.</p>"
+  "why": "<p>Minimizing <span class=\"fl-inline\">\\hbar^2/(2ma^2)-K/a</span> gives <span class=\"fl-inline\">a_*=\\hbar^2/(mK)</span>. At fixed <span class=\"fl-inline\">K</span> the radius varies inversely with the orbiting mass. Doubling it halves <span class=\"fl-inline\">a_*</span>, because a heavier particle has a smaller kinetic cost for the same momentum spread.</p>",
+  "other": {
+   "B": "<p>The kinetic-energy coefficient is inversely proportional to mass. A heavier particle can be confined more tightly.</p>",
+   "C": "<p>The square of momentum in the energy does not imply a square-root mass law for the minimizing radius.</p>",
+   "D": "<p>The stationary condition contains the mass as well as the Coulomb coupling.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 32,
-  "why": "<p>The same Fourier-localization cost used for atomic size transfers to a carrier confined by dot boundaries. In this item, that rule applies to The size of an atom because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The expression has energy dimensions. The stationary scale decreases with electron mass and increases with ℏ<i><sup>2</sup></i>. Substitution yields approximately <i>5.29×10<sup>−11</sup> m</i>. At the optimum, the virial relation makes potential energy about minus twice kinetic energy for a Coulomb potential.</p>"
+  "why": "<p>Confinement on a scale <span class=\"fl-inline\">L</span> gives a characteristic momentum <span class=\"fl-inline\">\\hbar/L</span> and kinetic scale <span class=\"fl-inline\">\\hbar^2/(2m^*L^2)</span>. In a fixed-shape infinite well every energy difference scales this way. Halving the dot size therefore increases the level spacing by a factor of four in this model.</p>",
+  "other": {
+   "A": "<p>Smaller dimensions force more rapid spatial variation of the confined state.</p>",
+   "B": "<p>The material mass is unchanged, but the permitted wave numbers change.</p>",
+   "C": "<p>Wave numbers double. Kinetic energy is quadratic in them, giving a larger factor.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 32,
-  "why": "<p>Atomic resistance to collapse follows from the state-dependent kinetic term and its <i>1/a<sup>2</sup></i> scaling. In this item, that rule applies to The size of an atom because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The expression has energy dimensions. The stationary scale decreases with electron mass and increases with ℏ<i><sup>2</sup></i>. Substitution yields approximately <i>5.29×10<sup>−11</sup> m</i>. At the optimum, the virial relation makes potential energy about minus twice kinetic energy for a Coulomb potential.</p>"
+  "why": "<p>Confinement over a scale <span class=\"fl-inline\">a</span> requires a momentum spread of order <span class=\"fl-inline\">\\hbar/a</span>. Even with zero mean momentum, <span class=\"fl-inline\">\\langle p^2\\rangle</span> is positive, so the kinetic energy rises roughly as <span class=\"fl-inline\">1/a^2</span>. The Hamiltonian’s existing kinetic term accounts for the competition with attraction.</p>",
+  "other": {
+   "B": "<p>The argument uses the electron and nuclear charges already present in the Coulomb potential.</p>",
+   "C": "<p>Tighter localization increases the lower bound on momentum spread.</p>",
+   "D": "<p>The attraction retains the same sign. Its inverse-radius growth is slower than the kinetic cost.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 33,
-  "why": "<p>The closed time-independent Hamiltonian gives ideal stationary states; real coupling adds widths and corrections. In this item, that rule applies to Energy levels because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Adding a constant to every energy changes only one global time phase and leaves transition frequencies unchanged. Downward transitions emit positive photon energy; upward transitions require absorption. Bound levels approach a continuum threshold as ionization is approached.</p>"
+  "why": "<p>An ideal infinite-lived eigenstate of an isolated time-independent Hamiltonian has a sharp energy. For an excited state whose population decays as <span class=\"fl-inline\">e^{-t/\\tau}</span> into a stable lower state, the decaying amplitude has envelope <span class=\"fl-inline\">e^{-t/(2\\tau)}</span>. Its spectral intensity has a natural full width at half maximum <span class=\"fl-inline\">\\Delta\\omega=1/\\tau</span>. External fields and interactions can also move or split the line.</p>",
+  "other": {
+   "A": "<p>A decaying excitation has finite coherence time and can give a range of photon frequencies.</p>",
+   "B": "<p>A shorter temporal envelope has a broader Fourier spectrum.</p>",
+   "C": "<p>Different energy shifts of the upper and lower states change their separation.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "C",
   "page": 34,
-  "why": "<p>Transition frequencies depend on <i>E<sub>f</sub>-E<sub>i</sub></i>, in which the added constant cancels. In this item, that rule applies to Energy levels because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Adding a constant to every energy changes only one global time phase and leaves transition frequencies unchanged. Downward transitions emit positive photon energy; upward transitions require absorption. Bound levels approach a continuum threshold as ionization is approached.</p>"
+  "why": "<p>If <span class=\"fl-inline\">E'_n=E_n+C</span>, the signed transition frequency becomes</p><span class=\"fl-display\">\\omega'_{fi}=\\frac{(E_f+C)-(E_i+C)}{\\hbar}=\\omega_{fi}.</span><p>The state acquires a common phase <span class=\"fl-inline\">e^{-iCt/\\hbar}</span> in the Schrödinger convention, but relative phases and spectral lines are unchanged.</p>",
+  "other": {
+   "A": "<p><span class=\"fl-inline\">C/\\hbar</span> shifts each energy phase rate equally and cancels from their difference.</p>",
+   "B": "<p>The two levels enter a photon energy with opposite signs.</p>",
+   "D": "<p>The ground level receives the same shift as all other levels.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 35,
-  "why": "<p>Energy differences telescope: <i>(E<sub>3</sub>-E<sub>0</sub>)=(E<sub>3</sub>-E<sub>1</sub>)+(E<sub>1</sub>-E<sub>0</sub>)</i>. In this item, that rule applies to Energy levels because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Adding a constant to every energy changes only one global time phase and leaves transition frequencies unchanged. Downward transitions emit positive photon energy; upward transitions require absorption. Bound levels approach a continuum threshold as ionization is approached.</p>"
+  "why": "<p>With signed frequencies, add the two neighboring energy differences. The intermediate energy cancels.</p><span class=\"fl-display\">\\hbar(\\omega_{31}+\\omega_{10})=(E_3-E_1)+(E_1-E_0)=E_3-E_0.</span><p>Thus <span class=\"fl-inline\">\\omega_{30}=\\omega_{31}+\\omega_{10}</span>. For measured lines, compare the residual with the combined measurement uncertainty.</p>",
+  "other": {
+   "A": "<p>Subtraction makes the intermediate energy appear twice with the same sign.</p>",
+   "C": "<p>A product of frequencies has units of inverse time squared.</p>",
+   "D": "<p>The sum, before any averaging, already gives the full energy difference divided by <span class=\"fl-inline\">\\hbar</span>.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 35,
-  "why": "<p>The common eigenstate phase cancels from probabilities for time-independent observables. In this item, that rule applies to Energy levels because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Adding a constant to every energy changes only one global time phase and leaves transition frequencies unchanged. Downward transitions emit positive photon energy; upward transitions require absorption. Bound levels approach a continuum threshold as ionization is approached.</p>"
+  "why": "<p>For energy <span class=\"fl-inline\">E</span> the state vector evolves as <span class=\"fl-inline\">|\\psi(t)\\rangle=e^{-iEt/\\hbar}|\\psi(0)\\rangle</span>. The projector <span class=\"fl-inline\">|\\psi(t)\\rangle\\langle\\psi(t)|</span> stays fixed because the two phases cancel. A superposition of distinct energies, by contrast, can acquire a measurable relative phase.</p>",
+  "other": {
+   "B": "<p>The derivative is <span class=\"fl-inline\">-iE|\\psi\\rangle/\\hbar</span> and is nonzero for <span class=\"fl-inline\">E\\ne0</span>.</p>",
+   "C": "<p>The eigenvalue stays fixed. The phase is the time-dependent factor.</p>",
+   "D": "<p>Different energy components accumulate different phases that can affect measurements outside the energy basis.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "B",
