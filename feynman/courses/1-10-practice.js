@@ -334,7 +334,8 @@ Feynman.add('1-10', 'practice', {
     "<i>-2.0 m/s</i>",
     "<i>-20 m/s</i>",
     "<i>+2.0 m/s</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -367,7 +368,8 @@ Feynman.add('1-10', 'practice', {
     "<i>0.73 km/s</i>",
     "<i>2.20 km/s</i>",
     "<i>4.0 km/s</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
@@ -378,7 +380,8 @@ Feynman.add('1-10', 'practice', {
     "doubles the ideal delta-v in every case",
     "adds exactly <i>2v<sub>e</sub></i>",
     "has no effect because momentum is conserved"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
@@ -400,7 +403,8 @@ Feynman.add('1-10', 'practice', {
     "<i>0.75mc</i>",
     "<i>1.25mc</i>",
     "<i>1.67mc</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
@@ -455,7 +459,8 @@ Feynman.add('1-10', 'practice', {
     "<i>7.0 GeV</i>",
     "<i>12 GeV</i>",
     "<i>5.0 GeV</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -499,18 +504,20 @@ Feynman.add('1-10', 'practice', {
     "<i>F=2P/c</i>",
     "<i>F=Pc</i>",
     "<i>F=P/c<sup>2</sup></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>The same beam is reflected straight backward by an ideal mirror. What ideal force does it exert?</p>",
+   "prompt": "<p>A beam of power <span class=\"fl-inline\">P</span> strikes a stationary ideal mirror normally and reflects straight backward. What force does the beam exert?</p>",
    "choices": [
     "<i>F=P/c<sup>2</sup></i>",
     "<i>F=P/c</i>",
     "<i>F=2P/c</i>",
     "Zero, because the photon speed is unchanged"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",

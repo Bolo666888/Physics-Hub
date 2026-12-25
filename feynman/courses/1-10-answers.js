@@ -154,7 +154,7 @@ Feynman.add('1-10', 'answers', {
   "page": 7,
   "why": "<p>The incoming cart provides all <span class=\"fl-inline\">6.0\\,\\mathrm{kg\\,m/s}</span> of the initial momentum. After sticking, that momentum belongs to the combined mass.</p><span class=\"fl-display\">v_f=\\frac{6.0\\,\\mathrm{kg\\,m/s}}{3.0\\,\\mathrm{kg}}</span><span class=\"fl-display\">=2.0\\,\\mathrm{m/s}.</span><p>The sign is positive, so the pair moves right. Multiplying their shared speed by the full mass recovers the incoming momentum.</p>",
   "other": {
-   "A": "<p>Keeping the projectile's speed ignores that its momentum is now shared by three kilograms of stuck mass.</p>",
+   "A": "<p>Keeping the incoming cart's speed would triple the momentum when the two carts stick. The same momentum is shared by three kilograms.</p>",
    "B": "<p>Dividing the incident momentum by only the target's <i>2.0 kg</i> gives <i>3.0 m/s</i>, but both carts move after sticking.</p>",
    "C": "<p>Dividing the incident velocity by the total mass is dimensionally unjustified and loses the incident mass factor.</p>"
   }
@@ -292,7 +292,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-30": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Zero initial momentum gives <i>(0.020)(300)+(3.0)v<sub>L</sub>=0</i>, so <i>v<sub>L</sub>=-6.0/3.0=-2.0 m/s</i>.</p><p><b>Diagnostic idea:</b> The heavier launcher has the smaller speed, yet the two momentum magnitudes are exactly equal under the model.</p>",
+  "why": "<p>Choose the projectile's direction as positive. Its final momentum is <span class=\"fl-inline\">+6.0\\,\\mathrm{kg\\,m/s}</span>. The launcher's recoil must bring the sum back to zero.</p><span class=\"fl-display\">v_L=-\\frac{m_pv_p}{m_L}</span><span class=\"fl-display\">=-\\frac{(0.020)(300)}{3.0}\\,\\mathrm{m/s}</span><span class=\"fl-display\">=-2.0\\,\\mathrm{m/s}.</span><p>The large launcher mass allows a much smaller speed to carry the opposing momentum.</p>",
   "other": {
    "A": "<p>The launcher must recoil opposite the positive projectile direction, so a positive velocity has the wrong sign.</p>",
    "C": "<p>This likely divides by an incorrect mass or shifts a decimal; its momentum magnitude <i>60 kg m/s</i> would greatly exceed the projectile's <i>6.0</i>.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 12,
-  "why": "<p><span class=\"fl-inline\">\\Delta v=v_e\\ln(M_i/M_f)</span> gives <span class=\"fl-inline\">(2.0)\\ln 3=2.197\\,\\mathrm{km/s}</span>, which rounds to <i>2.20 km/s</i>.</p><p><b>Diagnostic idea:</b> The logarithm makes delta-v grow slowly with mass ratio; check that <i>ln3≈1.10</i>.</p>",
+  "why": "<p>The ideal rocket equation accumulates the velocity change as the vehicle loses mass. For constant exhaust speed and negligible external forces it gives</p><span class=\"fl-display\">\\Delta v=v_e\\ln\\frac{M_i}{M_f}</span><span class=\"fl-display\">=(2.0\\,\\mathrm{km/s})\\ln3\\simeq2.20\\,\\mathrm{km/s}.</span><p>The logarithm is dimensionless. Its value is about <span class=\"fl-inline\">1.10</span>, so the gain is slightly larger than the exhaust speed.</p>",
   "other": {
    "A": "<p>Multiplying exhaust speed by mass ratio, <i>(2.0)(3.0)</i>, ignores the logarithm and overstates the ideal delta-v.</p>",
    "B": "<p>This resembles dividing by a logarithm or mass ratio. It is not the result of the rocket equation.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 12,
-  "why": "<p>New delta-v minus old delta-v is <i>v<sub>e</sub>[ln(2R)-ln R]=v<sub>e</sub>ln2</i>, where <i>R=M<sub>i</sub>/M<sub>f</sub></i>.</p><p><b>Diagnostic idea:</b> Each additional fixed factor in mass ratio adds a fixed amount of ideal delta-v, illustrating the demanding economics of carrying propellant to accelerate propellant.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">R=M_i/M_f</span>. Compare the velocity gains for <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">2R</span> at the same exhaust speed.</p><span class=\"fl-display\">\\Delta v(2R)-\\Delta v(R)</span><span class=\"fl-display\">=v_e[\\ln(2R)-\\ln R]=v_e\\ln2.</span><p>Every doubling gives the same additional speed. A rocket must carry extra propellant while accelerating the propellant it will use later.</p>",
   "other": {
    "B": "<p>The logarithm does not preserve simple multiplication: <i>ln(2R)ne2ln R</i> in general.</p>",
    "C": "<p>The added delta-v is about <i>0.693v<sub>e</sub></i>, not <i>2v<sub>e</sub></i>.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 13,
-  "why": "<p>At <i>0.60c</i>, <i>γ=1/√(1-0.36)=1.25</i>. Thus <i>p=γ mv=(1.25)m(0.60c)=0.75mc</i>.</p><p><b>Diagnostic idea:</b> Separate the two dimensionless factors: <i>p/(mc)=γβ</i>, not just <i>γ</i>.</p>",
+  "why": "<p>First obtain the dimensionless Lorentz factor from <span class=\"fl-inline\">\\beta=v/c=0.60</span>. Then multiply by the speed ratio to find momentum in units of <span class=\"fl-inline\">mc</span>.</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-0.60^2}}=1.25</span><span class=\"fl-display\">\\frac{p}{mc}=\\gamma\\beta=1.25(0.60)=0.75.</span><p>The momentum therefore exceeds the low-speed estimate <span class=\"fl-inline\">0.60mc</span>.</p>",
   "other": {
    "A": "<p><i>0.60mc</i> is the Newtonian value <i>mv</i>, which omits the Lorentz factor.</p>",
    "C": "<p><i>1.25</i> is <i>γ</i>, not <i>p/(mc)</i>; it must still be multiplied by <i>v/c=0.60</i>.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 14,
-  "why": "<p><i>E=√((3.0 GeV)<sup>2</sup>+(4.0 GeV)<sup>2</sup>)=5.0 GeV</i>, the familiar <i>3</i>-<i>4</i>-<i>5</i> triangle.</p><p><b>Diagnostic idea:</b> The answer must exceed the rest energy <i>4.0 GeV</i>; its excess, <i>1.0 GeV</i>, is kinetic energy.</p>",
+  "why": "<p>Use the energy-momentum invariant with both <span class=\"fl-inline\">pc</span> and <span class=\"fl-inline\">mc^2</span> in GeV. The positive energy is the hypotenuse of a right triangle with sides three and four.</p><span class=\"fl-display\">E=\\sqrt{(pc)^2+(mc^2)^2}</span><span class=\"fl-display\">=\\sqrt{3.0^2+4.0^2}\\,\\mathrm{GeV}=5.0\\,\\mathrm{GeV}.</span><p>The energy above the rest energy is <span class=\"fl-inline\">1.0\\,\\mathrm{GeV}</span>, the kinetic part.</p>",
   "other": {
    "A": "<p><i>1.0 GeV</i> is the kinetic energy after subtracting <i>mc<sup>2</sup></i> from the correct total, not the total energy itself.</p>",
    "B": "<p>Simply adding <i>pc</i> and <i>mc<sup>2</sup></i> ignores their quadrature relationship in the invariant equation.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 15,
-  "why": "<p>An absorbed energy <i>E</i> delivers momentum <i>E/c</i>. Per unit time, <i>F=dp/dt=(dE/dt)/c=P/c</i>.</p><p><b>Diagnostic idea:</b> Watts divided by meters per second reduce to newtons: <i>(J/s)/(m/s)=J/m=N</i>.</p>",
+  "why": "<p>In a time <span class=\"fl-inline\">\\Delta t</span>, the absorbed light delivers energy <span class=\"fl-inline\">P\\Delta t</span> and momentum <span class=\"fl-inline\">P\\Delta t/c</span> along its direction of travel. Divide by the interval to obtain force.</p><span class=\"fl-display\">F=\\frac{\\Delta p}{\\Delta t}=\\frac Pc.</span><p>The units are watts divided by meters per second, or joules per meter, equivalent to newtons.</p>",
   "other": {
    "B": "<p>The factor of two applies to ideal backward reflection, where photon momentum reverses, not to simple absorption.</p>",
    "C": "<p><i>Pc</i> has the wrong dimensions and enormously overstates the extremely small radiation force.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Each reflected photon changes momentum from <i>+p</i> to <i>-p</i>, a magnitude <i>2p</i>; therefore the mirror receives <i>F=2P/c</i>.</p><p><b>Diagnostic idea:</b> Radiation pressure is momentum transfer. Direction reversal doubles transfer compared with absorption at the same incident power.</p>",
+  "why": "<p>In time <span class=\"fl-inline\">\\Delta t</span> the incident light carries momentum <span class=\"fl-inline\">+P\\Delta t/c</span>. The reflected light carries <span class=\"fl-inline\">-P\\Delta t/c</span>. The mirror gains the momentum the light loses.</p><span class=\"fl-display\">\\Delta p_{\\rm mirror}=\\frac{2P\\Delta t}{c}</span><span class=\"fl-display\">F=\\frac{2P}{c}.</span><p>Reversing the beam delivers twice the force of absorption at equal incident power.</p>",
   "other": {
    "A": "<p>This has incorrect force dimensions and would correspond to converting power to an equivalent mass rate.</p>",
    "B": "<p><i>P/c</i> is the absorption result. It counts removal of incident momentum but not the equal opposite outgoing momentum.</p>",
