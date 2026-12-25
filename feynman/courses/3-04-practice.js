@@ -688,25 +688,29 @@ Feynman.add('3-04', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Stefan-Boltzmann scaling",
-   "prompt": "<p>Integrate the Planck energy density over all angular frequencies without evaluating the dimensionless integral numerically.</p><p><b>(a) (3 points)</b> Make the substitution <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i> and transform <i>dω</i>.</p><p><b>(b) (3 points)</b> Factor every dimensional constant and all temperature dependence out of the integral.</p><p><b>(c) (3 points)</b> Derive the <i>T<sup>4</sup></i> energy-density scaling and relate isotropic cavity energy density to outward surface flux.</p><p><b>(d) (3 points)</b> Explain how a frequency-dependent emissivity can spoil a simple <i>T<sup>4</sup></i> fit over a restricted measurement band.</p>"
+   "prompt": "<p>Integrate the Planck energy density over all angular frequencies without evaluating the dimensionless integral numerically.</p><p><b>(a) (3 points)</b> Make the substitution <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i> and transform <i>dω</i>.</p><p><b>(b) (3 points)</b> Factor every dimensional constant and all temperature dependence out of the integral.</p><p><b>(c) (3 points)</b> Derive the <i>T<sup>4</sup></i> energy-density scaling and relate isotropic cavity energy density to outward surface flux.</p><p><b>(d) (3 points)</b> Explain how a frequency-dependent emissivity can spoil a simple <i>T<sup>4</sup></i> fit over a restricted measurement band.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Helium degeneracy and interactions",
-   "prompt": "<p>A helium-4 sample at fixed density is cooled from <i>T<sub>1</sub>=4.0 K</i> to <i>T<sub>2</sub>=1.0 K</i>. At <i>T<sub>1</sub></i>, <i>nλ<sub>th</sub><sup>3</sup>=0.30</i>.</p><p><b>(a) (3 points)</b> Derive the temperature scaling of the thermal wavelength and degeneracy parameter.</p><p><b>(b) (3 points)</b> Calculate the parameter at <i>T<sub>2</sub></i> and interpret whether exchange is likely important.</p><p><b>(c) (3 points)</b> Explain why this calculation does not predict the exact lambda transition or a unit condensate fraction.</p><p><b>(d) (3 points)</b> Name two measurable consequences that require the interacting excitation spectrum rather than ideal-gas occupation alone.</p>"
+   "prompt": "<p>A helium-4 sample at fixed density is cooled from <i>T<sub>1</sub>=4.0 K</i> to <i>T<sub>2</sub>=1.0 K</i>. At <i>T<sub>1</sub></i>, <i>nλ<sub>th</sub><sup>3</sup>=0.30</i>.</p><p><b>(a) (3 points)</b> Derive the temperature scaling of the thermal wavelength and degeneracy parameter.</p><p><b>(b) (3 points)</b> Calculate the parameter at <i>T<sub>2</sub></i> and interpret whether exchange is likely important.</p><p><b>(c) (3 points)</b> Explain why this calculation does not predict the exact lambda transition or a unit condensate fraction.</p><p><b>(d) (3 points)</b> Name two measurable consequences that require the interacting excitation spectrum rather than ideal-gas occupation alone.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Quantized circulation",
-   "prompt": "<p>A helium-4 superfluid order parameter is <i>Ψ=|Ψ|e<sup>iφ</sup></i>, with velocity <b><i>v</i></b> <i>=(</i>ℏ<i>/m)</i> ∇ <i>φ</i>. A loop encloses one vortex.</p><p><b>(a) (3 points)</b> Use single-valuedness to derive the allowed phase change around the loop.</p><p><b>(b) (3 points)</b> Derive the circulation quantum and evaluate the speed at radius <i>r</i> for winding number one.</p><p><b>(c) (3 points)</b> For <i>r=1.0 mm</i>, use the helium-4 atomic mass <i>m<sub>4</sub>=6.6465×10<sup>−27</sup> kg</i> and <span class=\"fl-inline\">h=6.62607015\\times10^{-34}\\,\\mathrm{J\\,s}</span> to evaluate <i>h/(2π m<sub>4</sub>r)</i>, and state how the speed scales with radius.</p><p><b>(d) (3 points)</b> Explain how vortex nucleation supplies a dissipation channel above a critical flow condition.</p>"
+   "prompt": "<p>A helium-4 superfluid order parameter is <i>Ψ=|Ψ|e<sup>iφ</sup></i>, with velocity <b><i>v</i></b> <i>=(</i>ℏ<i>/m)</i> ∇ <i>φ</i>. A loop encloses one vortex.</p><p><b>(a) (3 points)</b> Use single-valuedness to derive the allowed phase change around the loop.</p><p><b>(b) (3 points)</b> Derive the circulation quantum and evaluate the speed at radius <i>r</i> for winding number one.</p><p><b>(c) (3 points)</b> For <i>r=1.0 mm</i>, use the helium-4 atomic mass <i>m<sub>4</sub>=6.6465×10<sup>−27</sup> kg</i> and <span class=\"fl-inline\">h=6.62607015\\times10^{-34}\\,\\mathrm{J\\,s}</span> to evaluate <i>h/(2π m<sub>4</sub>r)</i>, and state how the speed scales with radius.</p><p><b>(d) (3 points)</b> Explain how vortex nucleation supplies a dissipation channel above a critical flow condition.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Helium isotope statistics",
-   "prompt": "<p>Compare neutral helium-3 and helium-4 atoms at low energy, including their constituent parity and routes to superfluidity.</p><p><b>(a) (3 points)</b> Count constituent fermions and classify each atom.</p><p><b>(b) (3 points)</b> Explain why macroscopic occupation is directly permitted for helium-4 but not for unpaired helium-3 atoms.</p><p><b>(c) (3 points)</b> Describe the pairing step in helium-3 and compare its transition energy scale qualitatively with helium-4.</p><p><b>(d) (3 points)</b> Design an isotope-comparison observation that distinguishes statistics from nearly similar interatomic forces.</p>"
+   "prompt": "<p>Compare neutral helium-3 and helium-4 atoms at low energy, including their constituent parity and routes to superfluidity.</p><p><b>(a) (3 points)</b> Count constituent fermions and classify each atom.</p><p><b>(b) (3 points)</b> Explain why macroscopic occupation is directly permitted for helium-4 but not for unpaired helium-3 atoms.</p><p><b>(c) (3 points)</b> Describe the pairing step in helium-3 and compare its transition energy scale qualitatively with helium-4.</p><p><b>(d) (3 points)</b> Design an isotope-comparison observation that distinguishes statistics from nearly similar interatomic forces.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
