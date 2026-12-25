@@ -35,6 +35,17 @@ Feynman.add('3-20', 'lessons', [
    {
     "body": "<p>Operator language unifies rotations, translations, Hamiltonian evolution, measurement moments, and changes between coordinate and energy representations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-05-20.webp\" alt=\"Operator Representation Map · abstract A · basis independent · choose basis · take matrix elements · matrix Aij · basis dependent · one physical operator can have many matrices connected by basis transformations\"></button><figcaption>One abstract linear map appears as matrices, kernels, or differential rules in different bases.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An optical device transmits a horizontal input unchanged and a vertical input with amplitude <span class=\"fl-inline\">i/2</span>. The lost channel is monitored separately. Find the transmission probability for a photon whose input column in the horizontal and vertical basis is <span class=\"fl-inline\">(1,1)/\\sqrt2</span>.</p><p>The transmission operator is <span class=\"fl-inline\">A=\\operatorname{diag}(1,i/2)</span>. It sends the input to <span class=\"fl-inline\">(1,i/2)/\\sqrt2</span>. This column carries both the success probability and the relative phase of the transmitted state.</p><span class=\"fl-display\">P_{\\rm pass}=\\langle\\psi|A^\\dagger A|\\psi\\rangle=\\frac12\\left(1+\\frac14\\right)=\\frac58.</span><p>Divide by <span class=\"fl-inline\">\\sqrt{5/8}</span> to get the normalized transmitted column <span class=\"fl-inline\">(2,i)/\\sqrt5</span>. The transmission operator alone does not preserve norm because it describes one selected outcome of the larger device.</p>",
+    "heading": "Worked example - Recovering the probabilities of a lossy filter",
+    "kind": "example"
+   },
+   {
+    "body": "<p>An operator for the rejected channel has diagonal entries <span class=\"fl-inline\">0,\\sqrt3/2</span>. Show that the probabilities of transmission and rejection add to one for every normalized input.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>For the rejected channel <span class=\"fl-inline\">B^\\dagger B=\\operatorname{diag}(0,3/4)</span>. Adding <span class=\"fl-inline\">A^\\dagger A=\\operatorname{diag}(1,1/4)</span> gives the identity. Taking its expectation in any normalized state yields one. The specified input therefore has rejection probability <span class=\"fl-inline\">3/8</span>.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-20', 'lessons', [
    {
     "body": "<p>Energy expectations evaluate prepared superpositions, variational trial states, thermal mixtures, transition experiments, and energy uncertainty.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-06-22.webp\" alt=\"Energy Expectation Ensemble · prepare psi · repeat identically · E1 E2 E3 · outcome frequencies · the expectation is a probability-weighted ensemble mean, not generally one allowed outcome\"></button><figcaption>Energy eigenvalue frequencies combine into an ensemble mean and variance, not a new outcome.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An atom has ground energy 0 and its first excitation lies at 3.0 eV. All other excited states lie higher. An ensemble has mean energy 0.60 eV. What minimum fraction of energy measurements must give the ground value?</p><p>Call the total probability of an excited result <span class=\"fl-inline\">p_{\\rm exc}</span>. Each excited result contributes at least 3.0 eV, while a ground result contributes zero.</p><span class=\"fl-display\">0.60\\,\\mathrm{eV}=\\sum_n p_nE_n\\ge(3.0\\,\\mathrm{eV})p_{\\rm exc}.</span><p>Thus <span class=\"fl-inline\">p_{\\rm exc}\\le0.20</span> and the ground fraction is at least 0.80. Equality is possible if every excitation is in the first excited level. Higher-energy contributions require less total excited probability to reach the same mean.</p>",
+    "heading": "Worked example - What a measured mean can say about the ground state",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the only populated excited level is instead at 6.0 eV, what ground fraction follows? Does this determine the phase between energy components?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The excited probability is <span class=\"fl-inline\">0.60/6.0=0.10</span> and the ground fraction is 0.90. Energy populations determine the mean but carry no information about a relative phase. Even an incoherent mixture could give these same statistics.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-20', 'lessons', [
    {
     "body": "<p>Spatial energy functionals estimate atomic size, binding, molecular orbitals, confined states, and approximate many-body ground energies.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>For an infinite well on <span class=\"fl-inline\">0&lt;x&lt;L</span>, try the unnormalized wave function <span class=\"fl-inline\">u=x(L-x)</span>. It vanishes at both walls. How close does its energy expectation come to the true ground energy?</p><p>Inside the well <span class=\"fl-inline\">V=0</span>. Integration by parts leaves the integral of <span class=\"fl-inline\">|u'|^2</span> because the boundary values vanish. The two elementary integrals are</p><span class=\"fl-display\">\\int_0^L (L-2x)^2dx=\\frac{L^3}{3},\\qquad\\int_0^L x^2(L-x)^2dx=\\frac{L^5}{30}.</span><p>Dividing and including the kinetic coefficient gives <span class=\"fl-inline\">10\\hbar^2/(2mL^2)</span>. The exact ground coefficient is <span class=\"fl-inline\">\\pi^2\\simeq9.870</span>, so the polynomial is only about 1.3 percent high. The upper-bound property follows by expanding the trial state in exact energy eigenstates.</p>",
+    "heading": "Worked example - Bounding a box ground energy with a polynomial",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Would multiplying the trial function by a constant improve the estimate? What change would give the variational method more freedom?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>A nonzero constant cancels from the quotient because both integrals gain the same squared magnitude. Changing the shape can help. For instance use <span class=\"fl-inline\">u=x(L-x)[1+a x(L-x)/L^2]</span> and minimize the quotient over <span class=\"fl-inline\">a</span>. This family includes the original at <span class=\"fl-inline\">a=0</span>.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-20', 'lessons', [
    {
     "body": "<p>Position operators describe centroids, widths, multipole moments, wavepacket motion, spatial correlations, and coordinate-dependent potentials.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-09-18.webp\" alt=\"Position Momentum Actions · position action · multiply by x · momentum action · differentiate in x · multiplication and differentiation do not commute because the product rule adds a term\"></button><figcaption>Position multiplies while momentum differentiates, making their operation order observable.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A particle lies on a circular ring of radius <span class=\"fl-inline\">R</span> with uniform angular probability. A detector measures the Cartesian coordinate <span class=\"fl-inline\">x=R\\cos\\phi</span>. What mean and spread should it find?</p><p>Average the position operator and its square with measure <span class=\"fl-inline\">d\\phi/(2\\pi)</span>. The cosine integrates to zero over a turn. Its square has a constant part and a second harmonic whose integral vanishes.</p><span class=\"fl-display\">\\langle x^2\\rangle=\\frac{R^2}{2\\pi}\\int_0^{2\\pi}\\cos^2\\phi\\,d\\phi=\\frac{R^2}{2}.</span><p>Thus <span class=\"fl-inline\">\\Delta x=R/\\sqrt2</span>. A uniform angular density produces more observations per small interval of <span class=\"fl-inline\">x</span> near the extrema because the coordinate changes slowly there. The mean <span class=\"fl-inline\">x=0</span> is compatible with every particle remaining on the ring.</p>",
+    "heading": "Worked example - The position spread of a particle on a ring",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Shift the coordinate origin by <span class=\"fl-inline\">R/3</span> toward positive <span class=\"fl-inline\">x</span>. What are the new first and second moments, and how does the spread change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>For <span class=\"fl-inline\">x'=x-R/3</span> the mean is <span class=\"fl-inline\">-R/3</span>. The second moment is <span class=\"fl-inline\">R^2/2+R^2/9=11R^2/18</span> because the original mean vanished. Subtracting the new mean squared restores variance <span class=\"fl-inline\">R^2/2</span>. An origin shift cannot change the spread.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-20', 'lessons', [
    {
     "body": "<p>Momentum operators connect wavelength with motion, generate translations, build kinetic energy, define currents, and expose uncertainty through noncommutation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-10-20.webp\" alt=\"Translation Rotation Generators · psi psi · translation: p · rotation: L · momentum and angular momentum generate infinitesimal spatial transformations\"></button><figcaption>Infinitesimal translations and rotations expose momentum and angular-momentum generators.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>On a periodic interval of length <span class=\"fl-inline\">L</span> take the normalized functions <span class=\"fl-inline\">\\psi_\\pm=e^{\\pm i2\\pi x/L}/\\sqrt L</span>. What distinguishes their momentum measurements if their position distributions are identical?</p><p>Act with <span class=\"fl-inline\">-i\\hbar\\partial_x</span>. The two derivative signs give momenta <span class=\"fl-inline\">\\pm2\\pi\\hbar/L</span> with certainty. Now form the normalized equal sum, a standing wave. Its mean momentum is zero by the equal weights, but the squared operator gives</p><span class=\"fl-display\">\\langle p^2\\rangle=\\left(\\frac{2\\pi\\hbar}{L}\\right)^2.</span><p>The standard deviation is therefore <span class=\"fl-inline\">2\\pi\\hbar/L</span>. A zero average here conceals two possible nonzero momenta. The kinetic energy is the same for both traveling waves and their standing combination.</p>",
+    "heading": "Worked example - Two equal densities carrying opposite momenta",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Multiply the standing wave by <span class=\"fl-inline\">e^{i2\\pi x/L}</span>. Which momentum readings occur, and what changes in the position density at that instant?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The added phase increases each wave number by <span class=\"fl-inline\">2\\pi/L</span>. The two momenta become zero and <span class=\"fl-inline\">4\\pi\\hbar/L</span> with equal probability. The multiplying phase has unit magnitude everywhere, so the position density is unchanged.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-20', 'lessons', [
    {
     "body": "<p>Rotation generators organize atomic states, selection rules, rotational dynamics, magnetic moments, and transformation between measurement axes.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-11-22.webp\" alt=\"Commutator Order · x then p · p then x · subtract · commutator · i h-bar · times state · operator order leaves a measurable quantum remainder\"></button><figcaption>Two operation sequences differ by a commutator, with canonical and angular examples.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A particle is in the orbital state <span class=\"fl-inline\">|l=2,m=2\\rangle</span>. The value of <span class=\"fl-inline\">L_z</span> is exactly <span class=\"fl-inline\">2\\hbar</span>. Can both transverse components be zero? Calculate their variances.</p><p>The state is invariant up to phase under rotations about <span class=\"fl-inline\">z</span>. Hence the two transverse means vanish and their second moments are equal. Subtract the known <span class=\"fl-inline\">z</span> contribution from <span class=\"fl-inline\">L^2</span>.</p><span class=\"fl-display\">\\langle L_x^2+L_y^2\\rangle=[2(2+1)-2^2]\\hbar^2=2\\hbar^2.</span><p>Each transverse variance is <span class=\"fl-inline\">\\hbar^2</span>. Their standard deviations multiply to <span class=\"fl-inline\">\\hbar^2</span>, exactly the commutator bound <span class=\"fl-inline\">\\hbar|\\langle L_z\\rangle|/2</span>. A sharp maximal projection still leaves a measurable transverse spread.</p>",
+    "heading": "Worked example - Uncertainty in the transverse angular momentum",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Repeat for <span class=\"fl-inline\">l=2,m=0</span>. Does the zero lower bound from <span class=\"fl-inline\">\\langle L_z\\rangle=0</span> require the two transverse variances to vanish?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The total squared magnitude is still <span class=\"fl-inline\">6\\hbar^2</span>, and the <span class=\"fl-inline\">z</span> component now contributes zero. Rotational symmetry about <span class=\"fl-inline\">z</span> divides the remainder equally, giving <span class=\"fl-inline\">3\\hbar^2</span> per transverse variance. The commutator gives a lower bound. The actual product can be larger.</p>"
    }
   ]
  },
@@ -269,6 +335,17 @@ Feynman.add('3-20', 'lessons', [
    {
     "body": "<p>The theorem links quantum dynamics to forces, identifies conserved quantities, tracks wavepacket centers, and tests numerical time evolution.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-13-29.webp\" alt=\"Ehrenfest Flow · Hamiltonian · expectation · commutator · expectation · time change · expectation · x-dot = p/m; p-dot = force · Ehrenfest equations connect operator dynamics to classical-looking averages without hidden trajectories\"></button><figcaption>Hamiltonian commutators drive expectation values and connect centroids to force laws.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A free particle of mass <span class=\"fl-inline\">m</span> is described relative to a marker moving with constant speed <span class=\"fl-inline\">u</span>. Its position observable is <span class=\"fl-inline\">A(t)=x-utI</span>. Find how the measured mean changes and identify which part of the general evolution law describes the moving marker.</p><p>The free Hamiltonian is <span class=\"fl-inline\">p^2/(2m)</span>. The identity commutes with it, and the canonical relation gives <span class=\"fl-inline\">[H,x]=-i\\hbar p/m</span>. The observable also depends explicitly on time.</p><span class=\"fl-display\">\\frac{d\\langle A\\rangle}{dt}=\\frac{i}{\\hbar}\\langle[H,x]\\rangle-u=\\frac{\\langle p\\rangle}{m}-u.</span><p>Choosing <span class=\"fl-inline\">u=\\langle p\\rangle/m</span> makes the measured mean constant. This agreement would be missed by keeping only the commutator term. The free momentum distribution stays fixed, so the same marker speed works at later times.</p>",
+    "heading": "Worked example - The motion of a time-dependent measuring origin",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the mean is fixed in the marker frame, must the width there remain fixed too? Consider an initially uncorrelated packet with nonzero momentum variance.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Subtracting <span class=\"fl-inline\">ut</span> shifts every position by the same amount and leaves its variance unchanged at each instant. For initially zero symmetrized position-momentum covariance, free motion gives <span class=\"fl-inline\">(\\Delta x_t)^2=(\\Delta x_0)^2+t^2(\\Delta p)^2/m^2</span>. The packet spreads around its fixed relative mean.</p>"
    }
   ]
  },
