@@ -465,7 +465,8 @@ Feynman.add('1-07', 'practice', {
     "It is an excellent weak-field, slow-motion approximation, but not the complete relativistic theory.",
     "It remains exact for light and gravitational waves.",
     "It differs from relativity only by a new numerical value of <i>G</i>."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-40",
@@ -476,7 +477,8 @@ Feynman.add('1-07', 'practice', {
     "It violates energy conservation in every static situation.",
     "It predicts no attraction between stars.",
     "A change could transmit information faster than light, contrary to relativistic causality."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-41",
@@ -487,7 +489,8 @@ Feynman.add('1-07', 'practice', {
     "Photons acquire a permanent Newtonian rest mass near the Sun.",
     "Solar wind always refracts all wavelengths by the same relativistic angle.",
     "The Sun electrically charges every photon."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-42",
@@ -498,7 +501,8 @@ Feynman.add('1-07', 'practice', {
     "The existence of the Moon.",
     "The additional approximately <i>43</i> arcseconds per century of Mercury's perihelion advance.",
     "The fact that Mars has two moons."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-43",
@@ -509,7 +513,8 @@ Feynman.add('1-07', 'practice', {
     "<i>g/(hc<sup>2</sup>)</i>.",
     "<i>gh/c</i>.",
     "<i>gh/c<sup>2</sup></i>, with the higher clock running faster."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-44",
@@ -520,7 +525,8 @@ Feynman.add('1-07', 'practice', {
     "The speed of gravitational waves is consistent with the speed of light to within a few parts in <i>10<sup>15</sup></i>, allowing for emission timing.",
     "Gamma rays always leave a source exactly <i>1.7</i> seconds after gravitational waves.",
     "Newton's static inverse-square law is exact in neutron-star mergers."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-45",
@@ -531,7 +537,8 @@ Feynman.add('1-07', 'practice', {
     "It proves spacetime must be embedded in a fifth dimension.",
     "It uses ordinary downward gravity to make the sheet sag and represents space more readily than spacetime.",
     "It predicts no orbital motion at all."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-46",
@@ -542,7 +549,8 @@ Feynman.add('1-07', 'practice', {
     "A low-precision estimate of the Moon's period.",
     "Two kilogram masses in a classroom torsion balance.",
     "Precise timing and light propagation near a compact neutron star."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-47",
@@ -553,7 +561,8 @@ Feynman.add('1-07', 'practice', {
     "Candidate approaches exist, but no complete theory has achieved decisive experimental confirmation in the quantum-spacetime regime.",
     "It was completed by Cavendish.",
     "It is unnecessary for internal consistency because gravity has no quantum implications."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
@@ -564,7 +573,8 @@ Feynman.add('1-07', 'practice', {
     "<i>GM/r<sup>2</sup></i>",
     "<i>√(r/(GM))</i>",
     "<i>GMr</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
@@ -575,7 +585,8 @@ Feynman.add('1-07', 'practice', {
     "Declare the model permanently exact because it succeeded elsewhere.",
     "Add an unobservable cause that makes no new prediction.",
     "Check data and known effects, propose competing explanations, and test predictions that distinguish them."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
@@ -586,7 +597,8 @@ Feynman.add('1-07', 'practice', {
     "Speed becomes <i>v/4</i>; period becomes <i>4T</i>.",
     "Speed becomes <i>v/2</i>; period becomes <i>8T</i>.",
     "Speed becomes <i>v/2</i>; period becomes <i>4T</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",

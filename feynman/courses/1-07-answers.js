@@ -382,7 +382,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-39": {
   "answer": "B",
   "page": 10,
-  "why": "<p>General relativity reduces to Newtonian behavior in weak, slowly changing fields for slow bodies, with small corrections.</p>",
+  "why": "<p>Check the dimensionless ratios <span class=\"fl-inline\">GM/(rc^2)</span> and <span class=\"fl-inline\">v^2/c^2</span>. When both are small and the field changes slowly, the leading acceleration of a test body is Newtonian. Precision measurements can still detect the smaller relativistic corrections.</p>",
   "other": {
    "A": "<p>A limiting theory can remain extremely accurate in its domain.</p>",
    "C": "<p>Light and gravitational-wave propagation require relativistic treatment.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 10,
-  "why": "<p>If field changes were felt everywhere instantly, controllable signals could exceed <i>c</i>, conflicting with relativity.</p>",
+  "why": "<p>Imagine changing the arrangement of a source and monitoring a distant detector at separation <span class=\"fl-inline\">R</span>. An instantaneous change at the detector could convey a signal before the light-travel time <span class=\"fl-inline\">R/c</span>. Relativistic causality rules out that signaling mechanism.</p>",
   "other": {
    "A": "<p>Instantaneous Newtonian gravity readily permits circular orbits.</p>",
    "B": "<p>Static Newtonian systems can conserve a defined mechanical energy.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Light travels along null geodesics; a massive body's spacetime curvature changes those paths.</p>",
+  "why": "<p>A ray follows a locally straight lightlike path, called a null geodesic. Curvature near the Sun changes the direction inferred by a distant observer. For a weak field and impact parameter <span class=\"fl-inline\">b</span>, the leading angle is</p><span class=\"fl-display\">\\alpha\\simeq\\frac{4GM_\\odot}{bc^2}.</span><p>This predicts more deflection for a closer passage while the photon remains massless.</p>",
   "other": {
    "B": "<p>Photons remain particles with zero rest mass.</p>",
    "C": "<p>Plasma refraction can affect radio observations but is wavelength-dependent and is not the general-relativistic cause.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 10,
-  "why": "<p>General relativity supplies the additional perihelion advance that remained after the main Newtonian perturbations were modeled.</p>",
+  "why": "<p>Subtract the predicted planetary perturbations from Mercury's measured perihelion advance. The remaining advance is about <span class=\"fl-inline\">43</span> arcseconds per century. General relativity predicts an extra angle per orbit</p><span class=\"fl-display\">\\Delta\\varpi\\simeq\\frac{6\\pi GM_\\odot}{a(1-e^2)c^2}.</span><p>Accumulating these small advances over the orbits in a century accounts for the residual.</p>",
   "other": {
    "A": "<p>Rotation is not the relativistic residual at issue.</p>",
    "B": "<p>The Moon's existence is well within Newtonian gravity.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 11,
-  "why": "<p><i>Δ f/f≈ΔΦ/c<sup>2</sup>≈ gh/c<sup>2</sup></i>; higher gravitational potential corresponds to a faster clock rate.</p>",
+  "why": "<p>Raising a stationary clock increases its potential per unit mass by approximately <span class=\"fl-inline\">gh</span>. Divide the potential change by <span class=\"fl-inline\">c^2</span> to obtain the leading fractional rate shift.</p><span class=\"fl-display\">\\frac{\\Delta f}{f}\\simeq\\frac{\\Delta\\Phi}{c^2}\\simeq\\frac{gh}{c^2}.</span><p>The result is dimensionless and positive, so the higher clock gains time.</p>",
   "other": {
    "A": "<p>It is dimensionally the reciprocal of a small dimensionless shift and has the wrong sign logic.</p>",
    "B": "<p>It has units of <i>1/m<sup>2</sup></i>, not a dimensionless fraction.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The <i>1.7</i>-second arrival difference across about <i>40 Mpc</i>, with source-emission uncertainty, restricts the fractional speed difference to the <i>10<sup>−15</sup></i> scale.</p>",
+  "why": "<p>The light-travel time over about <span class=\"fl-inline\">40\\,\\mathrm{Mpc}</span> is roughly <span class=\"fl-inline\">4.1\\times10^{15}\\,\\mathrm s</span>. If the signals left together, a <span class=\"fl-inline\">1.7\\,\\mathrm s</span> arrival difference would correspond to</p><span class=\"fl-display\">\\frac{|\\Delta v|}{c}\\simeq\\frac{1.7}{4.1\\times10^{15}}</span><span class=\"fl-display\">\\simeq4.1\\times10^{-16}.</span><p>The two emissions could have started seconds apart. Allowing for this uncertainty gives a constraint at the <span class=\"fl-inline\">10^{-15}</span> scale and leaves equal propagation speeds consistent with the data.</p>",
   "other": {
    "A": "<p>The observation supports causal propagation near <i>c</i>, not instantaneous action.</p>",
    "C": "<p>The intrinsic emission delay can vary from event to event and is not known to be universally <i>1.7</i> seconds.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-45": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The analogy's sag is produced by the very gravitational field it is meant to explain, and time curvature is obscured.</p>",
+  "why": "<p>A ball rolls inward on a sagging sheet because Earth's gravity supplies a downhill acceleration. That demonstration already depends on gravity. It also leaves out the different rates of clocks at different heights, an essential part of spacetime geometry.</p>",
   "other": {
    "A": "<p>A two-dimensional sheet cannot faithfully display four-dimensional spacetime geometry.</p>",
    "B": "<p>General relativity is formulated intrinsically and does not require a literal external embedding dimension.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-46": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Compact-star fields and precision propagation/timing make spacetime curvature and relativity significant.</p>",
+  "why": "<p>For a fixed mass, decreasing the radius increases the compactness <span class=\"fl-inline\">GM/(Rc^2)</span>. Near a neutron star this ratio can be appreciable, affecting both clock rates and light paths. Those are precisely the effects a timing measurement would expose.</p>",
   "other": {
    "A": "<p>Slow short-range projectiles are accurately Newtonian at ordinary precision.</p>",
    "B": "<p>Newton's theory gives an excellent first estimate of the Moon's period.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-47": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Several research programs exist, but there is no decisively verified complete quantum-spacetime theory.</p>",
+  "why": "<p>Gravitational fields can be treated classically in many experiments involving quantum matter. A decisive test of a theory of quantum spacetime would need observations that distinguish its predictions from those of competing descriptions. The existence of candidate models alone cannot settle that comparison.</p>",
   "other": {
    "A": "<p>Coulomb's law is classical electromagnetism, not quantum gravity.</p>",
    "C": "<p>Cavendish performed classical weak-field measurements.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-48": {
   "answer": "A",
   "page": 12,
-  "why": "<p><i>[GM/r]=(m<sup>3</sup> s<sup>−2</sup>)/m=m<sup>2</sup> s<sup>−2</sup></i>; its square root is <i>m s<sup>−1</sup></i>.</p>",
+  "why": "<p>The product <span class=\"fl-inline\">GM</span> has dimensions of length cubed per time squared. Dividing once by a length leaves speed squared.</p><span class=\"fl-display\">[GM/r]=\\mathrm{m^2\\,s^{-2}}</span><span class=\"fl-display\">[\\sqrt{GM/r}]=\\mathrm{m\\,s^{-1}}.</span><p>Circular motion confirms the dimensional result through <span class=\"fl-inline\">v^2/r=GM/r^2</span>.</p>",
   "other": {
    "B": "<p><i>GM/r<sup>2</sup></i> has acceleration units.</p>",
    "C": "<p>It has units <i>s m<sup>−1</sup></i>, inverse speed.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-49": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Residuals become informative through validation, competing hypotheses, and discriminating predictions-as in light-time corrections or planetary perturbations.</p>",
+  "why": "<p>A residual measures the difference between a prediction and an observation. Check calibration and known perturbations first. An unseen planet is a useful hypothesis if it also predicts where to find the object, giving an observation independent of the original discrepancy.</p>",
   "other": {
    "A": "<p>Selectively discarding disagreement conceals information and biases the test.</p>",
    "B": "<p>Previous success does not guarantee universal exactness.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 12,
-  "why": "<p><i>v'/v=(4)<sup>−1/2</sup>=1/2</i>, while <i>T'/T=4<sup>3/2</sup>=8</i>.</p>",
+  "why": "<p>Circular force balance gives <span class=\"fl-inline\">v^2=GM/r</span>. Increasing the radius fourfold halves the speed, while the circumference becomes four times larger.</p><span class=\"fl-display\">\\frac{v'}{v}=\\sqrt{\\frac{r}{4r}}=\\frac12</span><span class=\"fl-display\">\\frac{T'}{T}=\\frac{r'}r\\frac{v}{v'}=4(2)=8.</span><p>This agrees with the period ratio from Kepler's third law.</p>",
   "other": {
    "A": "<p>Circular speed decreases with radius, and period grows faster than linearly.</p>",
    "B": "<p>Speed scales as <i>r<sup>−1/2</sup></i>, giving <i>v/2</i>, not <i>v/4</i>.</p>",
