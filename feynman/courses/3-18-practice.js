@@ -604,25 +604,29 @@ Feynman.add('3-18', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "E1 helicity pattern",
-   "prompt": "<p>A <i>j=1,m=1</i> state emits an E1 photon to a <i>j=0</i> daughter.</p><p><b>(a) (3 points)</b> Write helicity amplitudes.</p><p><b>(b) (3 points)</b> Sum the unobserved-polarization rate.</p><p><b>(c) (3 points)</b> Check three special angles.</p><p><b>(d) (3 points)</b> State the material parity rule.</p>"
+   "prompt": "<p>A <i>j=1,m=1</i> state emits an E1 photon to a <i>j=0</i> daughter.</p><p><b>(a) (3 points)</b> Write helicity amplitudes.</p><p><b>(b) (3 points)</b> Sum the unobserved-polarization rate.</p><p><b>(c) (3 points)</b> Check three special angles.</p><p><b>(d) (3 points)</b> State the material parity rule.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Polarization-resolved E1",
-   "prompt": "<p>The same transition is observed through a circular analyzer.</p><p><b>(a) (3 points)</b> Define the analyzer channel.</p><p><b>(b) (3 points)</b> Find its angular rate.</p><p><b>(c) (3 points)</b> Compare opposite helicity.</p><p><b>(d) (3 points)</b> Reverse initial <i>m</i>.</p>"
+   "prompt": "<p>Observe the <span class=\"fl-inline\">j=1,m=+1</span> to <span class=\"fl-inline\">j=0</span> E1 transition through an ideal circular analyzer.</p><p><b>(a) (3 points)</b> Define the selected right-helicity channel relative to the photon direction.</p><p><b>(b) (3 points)</b> Find its angular rate.</p><p><b>(c) (3 points)</b> Compare the left rate and determine the normalized difference.</p><p><b>(d) (3 points)</b> Reverse the initial projection and describe the change.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "E1 versus M1 parity",
-   "prompt": "<p>Two spectral lines have the same angular momentum change but different multipole character.</p><p><b>(a) (3 points)</b> State the E1 parity rule.</p><p><b>(b) (3 points)</b> State the M1 parity rule.</p><p><b>(c) (3 points)</b> Explain photon-state completeness.</p><p><b>(d) (3 points)</b> Propose a test of multipole mixing.</p>"
+   "prompt": "<p>Two spectral lines have the same angular momentum change but different multipole character.</p><p><b>(a) (3 points)</b> State the E1 parity rule.</p><p><b>(b) (3 points)</b> State the M1 parity rule.</p><p><b>(c) (3 points)</b> Explain photon-state completeness.</p><p><b>(d) (3 points)</b> Propose a test of multipole mixing.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Dipole scattering amplitude",
-   "prompt": "<p>A photon travels along <i>+z</i> with <b><i>ε</i></b><i><sub>in</sub>=x̂</i> and scatters into <span class=\"fl-inline\">\\hat{\\mathbf{k}}</span><i>'=(sinθ,0,cosθ)</i> in the <i>xz</i> plane. Analyze it in the transverse basis <b><i>ε</i></b><i><sub>∥</sub> =(cosθ,0,-sinθ)</i>, <b><i>ε</i></b><i><sub>⊥</sub> =ŷ</i>.</p><p><b>(a) (3 points)</b> Describe coherent intermediate routes.</p><p><b>(b) (3 points)</b> Obtain the in-plane amplitude.</p><p><b>(c) (3 points)</b> Find the perpendicular amplitude.</p><p><b>(d) (3 points)</b> Convert to intensity.</p>"
+   "prompt": "<p>A photon travels along <i>+z</i> with <b><i>ε</i></b><i><sub>in</sub>=x̂</i> and scatters into <span class=\"fl-inline\">\\hat{\\mathbf{k}}</span><i>'=(sinθ,0,cosθ)</i> in the <i>xz</i> plane. Analyze it in the transverse basis <b><i>ε</i></b><i><sub>∥</sub> =(cosθ,0,-sinθ)</i>, <b><i>ε</i></b><i><sub>⊥</sub> =ŷ</i>.</p><p><b>(a) (3 points)</b> Describe coherent intermediate routes.</p><p><b>(b) (3 points)</b> Obtain the in-plane amplitude.</p><p><b>(c) (3 points)</b> Find the perpendicular amplitude.</p><p><b>(d) (3 points)</b> Convert to intensity.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
