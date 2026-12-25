@@ -152,17 +152,17 @@ Feynman.add('3-06', 'answers', {
  "MCQ-16": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Complex relative phase distinguishes transverse directions while the matrix remains unitary.</p>",
+  "why": "<p>With <span class=\"fl-inline\">c=\\cos(\\alpha/2)</span> and <span class=\"fl-inline\">s=\\sin(\\alpha/2)</span> the passive <span class=\"fl-inline\">x</span> matrix is</p><span class=\"fl-display\">R_x=\\begin{pmatrix}c&amp;is\\\\is&amp;c\\end{pmatrix}.</span><p>The columns have overlap <span class=\"fl-inline\">cis-isc=0</span> and squared norms <span class=\"fl-inline\">c^2+s^2=1</span>. The imaginary factor distinguishes this transverse axis from the real <span class=\"fl-inline\">y</span> rotation in the same phase convention.</p>",
   "other": {
    "A": "<p>Probabilities are real absolute squares.</p>",
-   "B": "<p>The <i>i</i> terms are required for unitarity and axis geometry.</p>",
+   "B": "<p>In this matrix the conjugate imaginary terms cancel in the overlap of the columns, preserving orthogonality and normalization.</p>",
    "D": "<p>Deleting selected phases changes later interference.</p>"
   }
  },
  "MCQ-17": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Two spinor matrices differing by sign correspond to the same ordinary spatial rotation.</p>",
+  "why": "<p>A spin-half component has eigenvalue <span class=\"fl-inline\">\\pm\\hbar/2</span>. Exponentiating the rotation generator gives phases <span class=\"fl-inline\">e^{\\mp i\\theta/2}</span> for an active turn through <span class=\"fl-inline\">\\theta</span>. A full turn reverses both signs, while a second restores them. This is the two-to-one map from spinor rotations to ordinary spatial rotations.</p>",
   "other": {
    "A": "<p>It is not an instrumental defect.</p>",
    "B": "<p>No literal classical rotation rate is implied.</p>",
@@ -172,7 +172,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The projector onto <i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span> is <i>[I+</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>·</i> <b><i>σ</i></b> <i>]/2</i>.</p>",
+  "why": "<p>The projector onto spin up along <span class=\"fl-inline\">\\hat{\\mathbf a}</span> is <span class=\"fl-inline\">P_+=(I+\\hat{\\mathbf a}\\cdot\\boldsymbol\\sigma)/2</span>. Take its expectation value using <span class=\"fl-inline\">\\mathbf s=\\langle\\boldsymbol\\sigma\\rangle</span>,</p><span class=\"fl-display\">P({+}\\hat{\\mathbf a})=\\frac{1+\\mathbf s\\cdot\\hat{\\mathbf a}}{2}.</span><p>For unit <span class=\"fl-inline\">\\mathbf s</span> the dot product lies between minus one and one, so the result always lies in the probability interval.</p>",
   "other": {
    "B": "<p>A dot product may be negative and is not itself a probability.</p>",
    "C": "<p>The normalization and sign are wrong.</p>",
@@ -182,17 +182,17 @@ Feynman.add('3-06', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The half-angle magnitudes give the polar probabilities and their relative phase gives azimuth.</p>",
+  "why": "<p>Distribute the azimuthal phase symmetrically between the two entries,</p><span class=\"fl-display\">|\\hat{\\mathbf n},+\\rangle=\\begin{pmatrix}e^{-i\\phi/2}\\cos(\\theta/2)\\\\e^{i\\phi/2}\\sin(\\theta/2)\\end{pmatrix}.</span><p>The squared magnitudes sum to one and their difference is <span class=\"fl-inline\">\\cos\\theta</span>. The product <span class=\"fl-inline\">2C_+^*C_-=\\sin\\theta\\,e^{i\\phi}</span> supplies the two transverse Bloch components.</p>",
   "other": {
    "B": "<p>Full angles give wrong analyzer probabilities.</p>",
-   "C": "<p>This pair generally has norm two.</p>",
+   "C": "<p>Each exponential has magnitude one, so this pair has squared norm two and norm <span class=\"fl-inline\">\\sqrt2</span>. Its relative phase also doubles the azimuth.</p>",
    "D": "<p>A fixed pair cannot encode every direction.</p>"
   }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 9,
-  "why": "<p>One-basis populations omit the relative phase that another analyzer can reveal.</p>",
+  "why": "<p>Take the normalized columns <span class=\"fl-inline\">(1,1)^T/\\sqrt2</span> and <span class=\"fl-inline\">(1,-1)^T/\\sqrt2</span>. Their <span class=\"fl-inline\">z</span> counts are identical, yet their inner product is zero. They represent opposite <span class=\"fl-inline\">x</span> directions, so a positive <span class=\"fl-inline\">x</span> test accepts the first and rejects the second.</p>",
   "other": {
    "A": "<p>Tomography needs more than one basis.</p>",
    "C": "<p>Only a common phase is globally irrelevant.</p>",
@@ -402,7 +402,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-41": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Sine is odd, so the off-diagonal terms reverse sign and the new matrix is <i>R<sub>x</sub></i><sup>†</sup><i>(α)</i>.</p>",
+  "why": "<p>Cosine is even and sine is odd. Reversing the angle sends the common off-diagonal entry <span class=\"fl-inline\">i\\sin(\\alpha/2)</span> to <span class=\"fl-inline\">-i\\sin(\\alpha/2)</span>, giving</p><span class=\"fl-display\">R_x(-\\alpha)=R_x(\\alpha)^\\dagger.</span><p>Thus angle reversal preserves all entry magnitudes and yields the inverse unitary, as expected.</p>",
   "other": {
    "A": "<p>Odd sine terms reverse under angle reversal.</p>",
    "B": "<p>They are required for the inverse rotation.</p>",
@@ -412,7 +412,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-42": {
   "answer": "B",
   "page": 18,
-  "why": "<p>The covering map identifies opposite spinor matrices.</p>",
+  "why": "<p>A spatial rotation acts on the spin-vector operator by conjugation. The two minus signs in <span class=\"fl-inline\">(-U)\\sigma_j(-U)^\\dagger</span> cancel, so <span class=\"fl-inline\">U</span> and <span class=\"fl-inline\">-U</span> act identically. Any further common factor <span class=\"fl-inline\">e^{i\\gamma}</span> must obey <span class=\"fl-inline\">e^{2i\\gamma}=1</span> to keep determinant one. Only the two signs qualify.</p>",
   "other": {
    "A": "<p>The covering is two-to-one.</p>",
    "C": "<p>No fourfold ambiguity occurs.</p>",
@@ -422,7 +422,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Antiparallel unit vectors have dot product <i>-1</i>, so the positive analyzer channel is impossible.</p>",
+  "why": "<p>For a normalized axis and its opposite, <span class=\"fl-inline\">\\mathbf s\\cdot\\hat{\\mathbf a}=-|\\hat{\\mathbf a}|^2=-1</span>. Inserting the value gives</p><span class=\"fl-display\">P({+}\\hat{\\mathbf a})=\\frac{1-1}{2}=0.</span><p>The complementary negative channel has probability one, as expected for a state prepared opposite to the positive analyzer axis.</p>",
   "other": {
    "B": "<p>Antiparallel pure-state analyzers never give the positive outcome.</p>",
    "C": "<p>One half occurs for perpendicular axes.</p>",
@@ -432,9 +432,9 @@ Feynman.add('3-06', 'answers', {
  "MCQ-44": {
   "answer": "D",
   "page": 18,
-  "why": "<p>It is the absolute square of the first component.</p>",
+  "why": "<p>The spin-up state at polar angle <span class=\"fl-inline\">\\theta</span> has positive <span class=\"fl-inline\">z</span> amplitude <span class=\"fl-inline\">e^{-i\\phi/2}\\cos(\\theta/2)</span> in the symmetric convention. Its squared magnitude is</p><span class=\"fl-display\">P({+}z)=\\cos^2(\\theta/2)=\\frac{1+\\cos\\theta}{2}.</span><p>The azimuthal factor cancels. At <span class=\"fl-inline\">\\theta=\\pi</span> the probability vanishes.</p>",
   "other": {
-   "A": "<p>The amplitude must be squared.</p>",
+   "A": "<p>The full-angle cosine gives the difference <span class=\"fl-inline\">P({+}z)-P({-}z)</span>. It can be negative and is not the positive-channel probability.</p>",
    "B": "<p>This is the <i>-z</i> probability.</p>",
    "C": "<p>Azimuth changes relative phase, not <i>z</i>-population.</p>"
   }
@@ -442,7 +442,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Transverse overlaps mix the components and convert relative phase into probability.</p>",
+  "why": "<p>The <span class=\"fl-inline\">z</span> measurement determines <span class=\"fl-inline\">|C_+|^2</span> and <span class=\"fl-inline\">|C_-|^2</span>. The transverse tests also measure interference,</p><span class=\"fl-display\">P({+}x)=\\tfrac12+\\operatorname{Re}(C_+^*C_-),</span><span class=\"fl-display\">P({+}y)=\\tfrac12+\\operatorname{Im}(C_+^*C_-).</span><p>Together they determine the complex cross term and distinguish different relative phases when both components are nonzero.</p>",
   "other": {
    "B": "<p>The repeated histogram contains the same incomplete information.</p>",
    "C": "<p>Both states already have norm one.</p>",

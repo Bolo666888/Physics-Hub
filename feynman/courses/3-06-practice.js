@@ -189,7 +189,8 @@ Feynman.add('3-06', 'practice', {
     "They signal loss of normalization.",
     "They encode the relative phase associated with an azimuthal rotation distinct from the real <i>y</i>-axis mixing.",
     "They can always be deleted independently from each entry."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
@@ -200,7 +201,8 @@ Feynman.add('3-06', 'practice', {
     "The particle rotates at half the laboratory speed classically.",
     "Probabilities are defined as square roots of angles.",
     "Spin one-half is represented by <i>SU(2)</i>, which double-covers <i>SO(3)</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
@@ -211,7 +213,8 @@ Feynman.add('3-06', 'practice', {
     "<b><i>s</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span> without a shift.",
     "<i>[1-</i> <b><i>s</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>]/4</i>.",
     "Always <i>1/2</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
@@ -222,18 +225,20 @@ Feynman.add('3-06', 'practice', {
     "<i>(cosθ,sinθ)</i>.",
     "<i>(e<sup>−iφ</sup>,e<sup>iφ</sup>)</i> without normalization.",
     "<i>(1,1)</i> for every direction."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
    "page": 8,
    "prompt": "<p>Two normalized spinors have equal component magnitudes but different relative phases. Are they necessarily the same state?</p>",
    "choices": [
-    "Yes; probabilities in one basis determine the full state.",
-    "No; they can correspond to different azimuthal directions.",
-    "Yes; all complex phases are global.",
-    "No; because one must be unnormalized."
-   ]
+    "Equal populations in one basis determine the full state.",
+    "The spinors can describe different azimuthal directions.",
+    "All phases of a two-component state are global.",
+    "One of the spinors must have lost normalization."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
@@ -479,7 +484,8 @@ Feynman.add('3-06', 'practice', {
     "They vanish from both off-diagonal entries.",
     "Their signs reverse.",
     "Their magnitudes double while diagonal entries stay fixed."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -487,10 +493,11 @@ Feynman.add('3-06', 'practice', {
    "prompt": "<p>How many <i>SU(2)</i> elements map to a generic <i>SO(3)</i> rotation?</p>",
    "choices": [
     "Exactly one, because the covering map is one-to-one.",
-    "Two: <i>U</i> and <i>-U</i>.",
+    "Two elements, <span class=\"fl-inline\">U</span> and <span class=\"fl-inline\">-U</span>.",
     "Four unrelated spinor matrices.",
     "Infinitely many matrices differing by arbitrary relative phases."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
@@ -501,7 +508,8 @@ Feynman.add('3-06', 'practice', {
     "<i>1</i>, as if the axes were parallel.",
     "<i>1/2</i>, as if all orientations were unbiased.",
     "<i>-1</i>, using the dot product directly as probability."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
@@ -512,7 +520,8 @@ Feynman.add('3-06', 'practice', {
     "<i>sin<sup>2</sup>(θ/2)</i>, the opposite <i>z</i> outcome.",
     "<i>cos<sup>2</sup>φ</i>, making population depend on azimuth.",
     "<i>cos<sup>2</sup>(θ/2)</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
@@ -523,7 +532,8 @@ Feynman.add('3-06', 'practice', {
     "Repeating only the same <i>z</i>-basis histogram.",
     "Comparing the norms of the two normalized spinors.",
     "Attempting to measure the isolated global phase of either source."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
