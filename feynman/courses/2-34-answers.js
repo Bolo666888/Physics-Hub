@@ -17,7 +17,12 @@ Feynman.add('2-34', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>A charge completing a circle of radius <span class=\"fl-inline\">r</span> and speed <span class=\"fl-inline\">v</span> gives signed current <span class=\"fl-inline\">qv/(2\\pi r)</span>. Multiplication by area <span class=\"fl-inline\">\\pi r^2</span> gives <span class=\"fl-inline\">\\mu_L=qvr/2</span> along the positive orbital normal. Dividing by <span class=\"fl-inline\">L=mvr</span> gives <span class=\"fl-inline\">q/(2m)</span> with its sign.</p>"
+  "why": "<p>A charge completing a circle of radius <span class=\"fl-inline\">r</span> and speed <span class=\"fl-inline\">v</span> gives signed current <span class=\"fl-inline\">qv/(2\\pi r)</span>. Multiplication by area <span class=\"fl-inline\">\\pi r^2</span> gives <span class=\"fl-inline\">\\mu_L=qvr/2</span> along the positive orbital normal. Dividing by <span class=\"fl-inline\">L=mvr</span> gives <span class=\"fl-inline\">q/(2m)</span> with its sign.</p>",
+  "other": {
+   "A": "<p>Dividing angular momentum by magnetic moment gives this reciprocal. The requested factor is moment per unit angular momentum.</p>",
+   "B": "<p>At fixed orbit and speed a heavier particle carries more angular momentum with the same current. The ratio must decrease with mass.</p>",
+   "D": "<p>Reversing the circulation reverses both the current loop and the orbital angular momentum.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
@@ -52,7 +57,12 @@ Feynman.add('2-34', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Choose positive circulation about <span class=\"fl-inline\">+z</span> by the right-hand rule. A circle of radius <span class=\"fl-inline\">r_\\perp</span> encloses flux <span class=\"fl-inline\">\\pi r_\\perp^2B</span>. Faraday's law gives <span class=\"fl-inline\">2\\pi r_\\perp E_\\phi=-\\pi r_\\perp^2\\dot B</span>. Division yields <span class=\"fl-inline\">E_\\phi=-r_\\perp\\dot B/2</span>.</p>"
+  "why": "<p>Choose positive circulation about <span class=\"fl-inline\">+z</span> by the right-hand rule. A circle of radius <span class=\"fl-inline\">r_\\perp</span> encloses flux <span class=\"fl-inline\">\\pi r_\\perp^2B</span>. Faraday's law gives <span class=\"fl-inline\">2\\pi r_\\perp E_\\phi=-\\pi r_\\perp^2\\dot B</span>. Division yields <span class=\"fl-inline\">E_\\phi=-r_\\perp\\dot B/2</span>.</p>",
+  "other": {
+   "A": "<p>The ratio of disk area to loop circumference grows with radius. The positive circulation also has the wrong sign for increasing flux.</p>",
+   "B": "<p>Even a spatially uniform field changes the enclosed flux when its magnitude varies in time.</p>",
+   "D": "<p>Holding <span class=\"fl-inline\">B</span> steady removes the induced circulation. A term proportional to <span class=\"fl-inline\">B^2</span> would persist.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "A",
@@ -72,7 +82,12 @@ Feynman.add('2-34', 'answers', {
  "MCQ-14": {
   "answer": "D",
   "page": 10,
-  "why": "<p>In the rotating frame the first-order velocity terms are <span class=\"fl-inline\">q\\mathbf v'\\times\\mathbf B-2m\\boldsymbol\\Omega\\times\\mathbf v'</span>. Write the first as <span class=\"fl-inline\">-q\\mathbf B\\times\\mathbf v'</span>. Cancellation for all velocities requires <span class=\"fl-inline\">2m\\boldsymbol\\Omega=-q\\mathbf B</span>.</p>"
+  "why": "<p>In the rotating frame the first-order velocity terms are <span class=\"fl-inline\">q\\mathbf v'\\times\\mathbf B-2m\\boldsymbol\\Omega\\times\\mathbf v'</span>. Write the first as <span class=\"fl-inline\">-q\\mathbf B\\times\\mathbf v'</span>. Cancellation for all velocities requires <span class=\"fl-inline\">2m\\boldsymbol\\Omega=-q\\mathbf B</span>.</p>",
+  "other": {
+   "A": "<p>With this sign the Coriolis term reinforces the magnetic term. Its factor of two requires half the signed cyclotron rate in magnitude.</p>",
+   "B": "<p>The angular frequency scales as charge divided by mass times field. Inverting the charge-to-mass factor gives incorrect units.</p>",
+   "C": "<p>A stationary frame has no Coriolis force to cancel the magnetic force on a moving charge.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "C",

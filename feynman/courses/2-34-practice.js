@@ -41,10 +41,10 @@ Feynman.add('2-34', 'practice', {
    "page": 4,
    "prompt": "<p>What is the orbital gyromagnetic relation for a nonrelativistic particle of charge <i>q</i> and mass <i>m</i>?</p>",
    "choices": [
-    "<b><i>μ</i></b><i><sub>L</sub>=(2m)/(q)</i> <b><i>L</i></b>.",
-    "<b><i>μ</i></b><i><sub>L</sub>=q m</i> <b><i>L</i></b>.",
-    "<b><i>μ</i></b><i><sub>L</sub>=(q)/(2m)</i> <b><i>L</i></b>.",
-    "<b><i>μ</i></b><i><sub>L</sub></i> is independent of <b><i>L</i></b>."
+    "<span class=\"fl-inline\">\\boldsymbol\\mu_L=\\frac{2m}{q}\\mathbf L</span>.",
+    "<span class=\"fl-inline\">\\boldsymbol\\mu_L=qm\\mathbf L</span>.",
+    "<span class=\"fl-inline\">\\boldsymbol\\mu_L=\\frac q{2m}\\mathbf L</span>.",
+    "<span class=\"fl-inline\">\\boldsymbol\\mu_L</span> is independent of <span class=\"fl-inline\">\\mathbf L</span>."
    ],
    "section": "2"
   },
@@ -123,12 +123,12 @@ Feynman.add('2-34', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>A slowly increasing uniform <i>B</i> along <i>z</i> creates what azimuthal electric field at radius <i>r<sub>⊥</sub></i>?</p>",
+   "prompt": "<p>In an axially symmetric setup a uniform magnetic field along <span class=\"fl-inline\">+z</span> increases slowly. What is the induced azimuthal electric field at radius <span class=\"fl-inline\">r_\\perp</span> inside the field region, with <span class=\"fl-inline\">+\\phi</span> defined by the right-hand rule about <span class=\"fl-inline\">+z</span>?</p>",
    "choices": [
-    "<i>E<sub>φ</sub>=+(2)/(r<sub>⊥</sub> )(dB)/(dt)</i>.",
-    "<i>E<sub>φ</sub>=0</i> because <i>B</i> is spatially uniform.",
-    "<i>E<sub>φ</sub>=-(r<sub>⊥</sub> )/(2)(dB)/(dt)</i>.",
-    "<i>E<sub>φ</sub>=-r<sub>⊥</sub> B<sup>2</sup></i>."
+    "<span class=\"fl-inline\">E_\\phi=+\\frac{2}{r_\\perp}\\frac{dB}{dt}</span>.",
+    "<span class=\"fl-inline\">E_\\phi=0</span> because <span class=\"fl-inline\">B</span> is spatially uniform.",
+    "<span class=\"fl-inline\">E_\\phi=-\\frac{r_\\perp}{2}\\frac{dB}{dt}</span>.",
+    "<span class=\"fl-inline\">E_\\phi=-r_\\perp B^2</span>."
    ],
    "section": "4"
   },
@@ -161,10 +161,10 @@ Feynman.add('2-34', 'practice', {
    "page": 6,
    "prompt": "<p>What angular velocity makes the first-order magnetic force cancel the Coriolis force in Larmor's theorem?</p>",
    "choices": [
-    "<b><i>ω</i></b><i><sub>L</sub>=+(q)/(m)</i> <b><i>B</i></b>.",
-    "<b><i>ω</i></b><i><sub>L</sub>=-(2m)/(q)</i> <b><i>B</i></b>.",
-    "<b><i>ω</i></b><i><sub>L</sub>=0</i> for a charged particle.",
-    "<b><i>ω</i></b><i><sub>L</sub>=-(q)/(2m)</i> <b><i>B</i></b>."
+    "<span class=\"fl-inline\">\\boldsymbol\\omega_L=+\\frac q m\\mathbf B</span>.",
+    "<span class=\"fl-inline\">\\boldsymbol\\omega_L=-\\frac{2m}q\\mathbf B</span>.",
+    "<span class=\"fl-inline\">\\boldsymbol\\omega_L=0</span> for a charged particle.",
+    "<span class=\"fl-inline\">\\boldsymbol\\omega_L=-\\frac q{2m}\\mathbf B</span>."
    ],
    "section": "5"
   },
