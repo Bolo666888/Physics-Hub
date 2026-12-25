@@ -102,101 +102,101 @@ Feynman.add('3-19', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The probability is proportional to <i>cos<sup>2</sup>θ</i>, which vanishes at <i>θ=π/2</i> and peaks along the axis. Deeper check: Express <i>p<sub>x</sub></i> as a coherent combination of the <i>m=±1</i> basis.</p>",
+  "why": "<p>Away from a radial zero, the angular density of <span class=\"fl-inline\">p_z</span> is proportional to <span class=\"fl-inline\">\\cos^2\\theta</span>. It vanishes for <span class=\"fl-inline\">\\theta=\\pi/2</span>, which is the plane <span class=\"fl-inline\">z=0</span>.</p><p>In the usual spherical-harmonic phases, <span class=\"fl-inline\">(Y_{1,-1}-Y_{1,1})/\\sqrt2</span> instead gives the real <span class=\"fl-inline\">p_x</span> dependence <span class=\"fl-inline\">\\sin\\theta\\cos\\phi</span>. Its nodal plane is <span class=\"fl-inline\">x=0</span>.</p>",
   "other": {
-   "A": "<p>At the poles <i>|cosθ|=1</i>, so the angular density is maximal rather than canceled.</p>",
-   "B": "<p>Radial and angular factors multiply; a directional node does not erase all radii.</p>",
-   "C": "<p>Squaring removes sign but preserves every point where the amplitude itself is zero.</p>"
+   "A": "<p>The two poles have opposite amplitude signs but the same maximal squared magnitude.</p>",
+   "B": "<p>The angular factor depends only on direction. A spherical node at fixed radius would require the radial factor to vanish.</p>",
+   "C": "<p>Taking an absolute square preserves every zero of the original amplitude.</p>"
   }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 6,
-  "why": "<p>At a point on the axis, <b><i>r</i></b> is parallel to that axis, so the orbital component about it has eigenvalue zero; rotation amplitudes connect this fact to arbitrary directions. Deeper check: Verify that the squared rotation amplitudes sum to one.</p>",
+  "why": "<p>A point on the axis is unchanged by every rotation around it. An orbital eigenfunction with projection <span class=\"fl-inline\">m</span> acquires a phase <span class=\"fl-inline\">e^{im\\phi}</span> under the corresponding azimuthal change. Its value can remain nonzero at this fixed point for every <span class=\"fl-inline\">\\phi</span> only when <span class=\"fl-inline\">m=0</span>.</p><p>For <span class=\"fl-inline\">\\ell=1</span> the weights of the rotated zero-projection state are <span class=\"fl-inline\">\\sin^2\\theta/2,\\cos^2\\theta,\\sin^2\\theta/2</span>. Their sum is one.</p>",
   "other": {
-   "B": "<p>The full <i>L<sup>2</sup></i> may be nonzero even though one projection relevant at that location is zero.</p>",
-   "C": "<p>Probabilities are never negative; the vanishing follows the angular amplitude structure.</p>",
-   "D": "<p>Position geometry does not convert an orbital measurement into an intrinsic-spin measurement.</p>"
+   "B": "<p>A <span class=\"fl-inline\">p_z</span> state can have a nonzero value on the <span class=\"fl-inline\">z</span> axis while retaining <span class=\"fl-inline\">\\ell=1</span>.</p>",
+   "C": "<p>Every squared magnitude is nonnegative. Each nonzero-projection component vanishes separately on its own axis.</p>",
+   "D": "<p>This argument concerns a scalar spatial amplitude and holds in a model with spin omitted.</p>"
   }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The angular Laplacian eigenvalue is <i>-l(l+1)</i>, producing the radial centrifugal term <i>l(l+1)</i>ℏ<i><sup>2</sup>/(2m<sub>e</sub>r<sup>2</sup>)</i>. Deeper check: Compare the short-range sensitivity of an s-state and a d-state.</p>",
+  "why": "<p>The angular Laplacian obeys <span class=\"fl-inline\">\\Delta_\\Omega Y_{\\ell m}=-\\ell(\\ell+1)Y_{\\ell m}</span>. The kinetic energy contributes another minus sign and gives</p><span class=\"fl-display\">V_{\\rm cent}(r)=\\frac{\\hbar^2\\ell(\\ell+1)}{2m_e r^2}.</span><p>For an <span class=\"fl-inline\">s</span> state the barrier vanishes. For a <span class=\"fl-inline\">d</span> state its coefficient is six in units of <span class=\"fl-inline\">\\hbar^2/(2m_e)</span>, suppressing density and sensitivity to short-range perturbations.</p>",
   "other": {
-   "A": "<p>Quantum <i>L<sup>2</sup></i> has eigenvalue <i>l(l+1)</i>ℏ<i><sup>2</sup></i>, not the classical guess <i>l<sup>2</sup></i>ℏ<i><sup>2</sup></i>.</p>",
-   "B": "<p>The degeneracy count <i>2l+1</i> is distinct from the angular kinetic eigenvalue.</p>",
-   "C": "<p>Central-potential radial functions depend on <i>n,l</i>, not on the axis projection <i>m</i>.</p>"
+   "A": "<p>The largest projection squared omits the transverse contributions to the eigenvalue of <span class=\"fl-inline\">\\mathbf L^2</span>.</p>",
+   "B": "<p>This counts the number of projections and incorrectly predicts a barrier even at <span class=\"fl-inline\">\\ell=0</span>.</p>",
+   "C": "<p>A projection along one axis cannot determine a rotationally invariant radial term.</p>"
   }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Regularity sets the first radial power while termination sets the highest; together they require <i>0≤ l≤ n-1</i>. Deeper check: Identify the lowest allowed n for f and g orbitals.</p>",
+  "why": "<p>Factoring the regular power <span class=\"fl-inline\">r^\\ell</span> and exponential tail leaves a polynomial of degree <span class=\"fl-inline\">n-\\ell-1</span>. That degree cannot be negative, hence <span class=\"fl-inline\">0\\le\\ell\\le n-1</span>.</p><p>An <span class=\"fl-inline\">f</span> orbital has <span class=\"fl-inline\">\\ell=3</span> and first occurs at <span class=\"fl-inline\">n=4</span>. A <span class=\"fl-inline\">g</span> orbital has <span class=\"fl-inline\">\\ell=4</span> and first occurs at <span class=\"fl-inline\">n=5</span>.</p>",
   "other": {
-   "A": "<p>Hydrogen permits s-states with <i>l=0</i>, including the ground state.</p>",
-   "C": "<p>The principal number includes radial structure and is not identical to <i>l</i>.</p>",
-   "D": "<p>Although energy is <i>n</i>-only, the series still forbids <i>l≥ n</i>.</p>"
+   "A": "<p>This excludes the regular <span class=\"fl-inline\">s</span> solution while including a negative polynomial degree at the other endpoint.</p>",
+   "C": "<p>Principal and orbital labels are distinct. The <span class=\"fl-inline\">n=1</span> ground state has <span class=\"fl-inline\">\\ell=0</span>.</p>",
+   "D": "<p>Energy independence of <span class=\"fl-inline\">\\ell</span> within a shell does not override the radial boundary conditions.</p>"
   }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Summing <i>2l+1</i> from <i>l=0</i> to <i>n-1</i> gives <i>n<sup>2</sup></i> spatial states; spin doubles the total only afterward. Deeper check: State which interactions can remove parts of this degeneracy.</p>",
+  "why": "<p>Each allowed <span class=\"fl-inline\">\\ell</span> has <span class=\"fl-inline\">2\\ell+1</span> magnetic states. Sum over the full principal shell before counting spin.</p><span class=\"fl-display\">\\sum_{\\ell=0}^{n-1}(2\\ell+1)=n(n-1)+n=n^2.</span><p>Including both spin projections doubles the count. Fine structure can split levels with different total angular momentum, and an external magnetic field can resolve magnetic projections.</p>",
   "other": {
-   "A": "<p>The factor of two is a spin degeneracy and should not be called spatial.</p>",
-   "B": "<p>A shell contains several <i>l</i>-multiplets, so it is not one <i>2n+1</i> representation.</p>",
-   "C": "<p>Each allowed <i>(l,m)</i> labels a state; unordered-pair counting is irrelevant.</p>"
+   "A": "<p>The extra two counts spin. Each pair still uses the same spatial orbital.</p>",
+   "B": "<p>A shell contains several angular momenta, with maximum <span class=\"fl-inline\">\\ell=n-1</span>. It is not a single <span class=\"fl-inline\">\\ell=n</span> multiplet.</p>",
+   "C": "<p>This count gives zero for the ground shell, which contains exactly one spatial orbital.</p>"
   }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The inverse-square angular term admits powers <i>r<sup>l</sup></i> and <i>r<sup>−l-1</sup></i>; regularity and normalizability select <i>r<sup>l</sup></i>. Deeper check: Relate the conclusion to hyperfine or finite-nuclear-size sensitivity without calculating those corrections.</p>",
+  "why": "<p>Insert <span class=\"fl-inline\">R\\sim r^p</span> into the radial equation near zero. Balancing the most singular kinetic and angular terms gives</p><span class=\"fl-display\">p(p+1)=\\ell(\\ell+1).</span><p>The roots are <span class=\"fl-inline\">\\ell</span> and <span class=\"fl-inline\">-\\ell-1</span>. Regularity selects the first. For <span class=\"fl-inline\">\\ell=0</span> the singular <span class=\"fl-inline\">1/r</span> branch fails the physical origin condition even though its norm integral near zero is finite.</p><p>Only <span class=\"fl-inline\">s</span> states in this model can have nonzero density at the nucleus, which makes them sensitive to contact interactions.</p>",
   "other": {
-   "A": "<p>The negative-power branch diverges too strongly at the origin and is rejected.</p>",
-   "B": "<p>Only an s-state with <i>l=0</i> may approach a nonzero constant.</p>",
-   "D": "<p>The amplitude equation determines <i>r<sup>l</sup></i>; volume and squaring enter later when forming probability.</p>"
+   "A": "<p>The divergent root is incompatible with regularity of the physical Coulomb solution at the origin.</p>",
+   "B": "<p>Only <span class=\"fl-inline\">\\ell=0</span> permits a nonzero limiting value. For example, a <span class=\"fl-inline\">p</span> radial amplitude starts linearly.</p>",
+   "D": "<p>The leading radial shell probability behaves as <span class=\"fl-inline\">r^{2\\ell+2}</span>. The amplitude itself has the lower power <span class=\"fl-inline\">\\ell</span>.</p>"
   }
  },
  "MCQ-17": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The complex <i>m=±1</i> harmonics combine with controlled relative phase to make angular dependence proportional to <i>x/r</i>. Deeper check: Compare the state with an incoherent mixture that gives the same <i>L<sub>z</sub></i> probabilities.</p>",
+  "why": "<p>The real angular factor <span class=\"fl-inline\">x/r=\\sin\\theta\\cos\\phi</span> uses both <span class=\"fl-inline\">e^{i\\phi}</span> and <span class=\"fl-inline\">e^{-i\\phi}</span>. In the conventional spherical harmonic phases the normalized combination is</p><span class=\"fl-display\">p_x=(Y_{1,-1}-Y_{1,1})/\\sqrt2.</span><p>A mixture of the two projections with equal weights gives the same <span class=\"fl-inline\">L_z</span> counts. Its density is independent of <span class=\"fl-inline\">\\phi</span>, so it lacks the <span class=\"fl-inline\">x=0</span> nodal plane created by coherent cancellation.</p>",
   "other": {
-   "A": "<p>An <i>L<sub>z</sub></i> projection describes rotation about z, not a classical arrow along x.</p>",
-   "B": "<p>Changing to x orientation requires a unitary rotation or coherent basis change, not a label swap.</p>",
-   "D": "<p>An incoherent mixture lacks the cross term required for the oriented nodal-plane pattern.</p>"
+   "A": "<p>A pure <span class=\"fl-inline\">m=1</span> harmonic has an azimuthally uniform squared magnitude and definite positive <span class=\"fl-inline\">L_z</span>.</p>",
+   "B": "<p>Zero projection along <span class=\"fl-inline\">x</span> and zero projection along <span class=\"fl-inline\">z</span> are different states. Expanding one in the other basis requires a rotation.</p>",
+   "D": "<p>The coherence between the two components supplies the <span class=\"fl-inline\">\\cos^2\\phi</span> modulation in the measured density.</p>"
   }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Nonzero inner <i>2s</i> amplitude samples a larger effective nuclear charge inside the <i>1s</i> screening cloud, increasing binding relative to <i>2p</i>. Deeper check: Use the argument to anticipate qualitative s-p ordering at the start of a new period.</p>",
+  "why": "<p>A regular <span class=\"fl-inline\">2s</span> amplitude can reach the nucleus, whereas <span class=\"fl-inline\">2p</span> vanishes linearly there. Inside the screening cloud of the <span class=\"fl-inline\">1s</span> pair, the outer electron samples stronger nuclear attraction. Greater penetration tends to lower the <span class=\"fl-inline\">2s</span> energy.</p><p>The same argument favors the new <span class=\"fl-inline\">ns</span> orbital over <span class=\"fl-inline\">np</span> near the start of a period. Detailed ordering also depends on electron interactions.</p>",
   "other": {
-   "B": "<p>Adding electron-electron screening destroys rather than enforces the ideal Coulomb l-degeneracy.</p>",
-   "C": "<p>Probability is never negative; <i>2p</i> simply vanishes more strongly in the inner region.</p>",
-   "D": "<p>Both subshells permit the same two spin projections per spatial orbital; spin count is not the cause.</p>"
+   "B": "<p>The pure Coulomb model makes <span class=\"fl-inline\">2s</span> and <span class=\"fl-inline\">2p</span> degenerate. Core screening changes the radial potential and lifts that degeneracy.</p>",
+   "C": "<p>The <span class=\"fl-inline\">2p</span> probability density is zero at the origin and never negative anywhere.</p>",
+   "D": "<p>Both spatial orbitals allow two spin projections. The difference here comes from the radial overlap with the core.</p>"
   }
  },
  "MCQ-19": {
   "answer": "C",
   "page": 8,
-  "why": "<p>For <i>l=1</i>, there are <i>2l+1=3</i> spatial orbitals, and each accepts two opposite spin states, giving six. Deeper check: Derive the general capacity <i>2(2l+1)</i> from independent labels.</p>",
+  "why": "<p>Fix <span class=\"fl-inline\">n</span> and <span class=\"fl-inline\">\\ell</span>. The magnetic label has <span class=\"fl-inline\">2\\ell+1</span> choices, and independently <span class=\"fl-inline\">m_s=\\pm1/2</span> gives two choices. Each distinct spin orbital can hold one electron, so</p><span class=\"fl-display\">N_{\\max}=2(2\\ell+1).</span><p>For a <span class=\"fl-inline\">p</span> subshell, <span class=\"fl-inline\">\\ell=1</span> gives three spatial orbitals and six available spin orbitals.</p>",
   "other": {
-   "A": "<p>Pauli excludes identical spin orbitals, not opposite-spin occupation of one spatial orbital.</p>",
-   "B": "<p>Eight is a common outer-shell total for s plus p, not the capacity of p alone.</p>",
-   "D": "<p>Ten is the d-subshell capacity and uses <i>l=2</i>, not p.</p>"
+   "A": "<p>Three counts spatial orbitals. The two spin projections can occupy the same spatial factor.</p>",
+   "B": "<p>Eight includes a filled <span class=\"fl-inline\">s</span> subshell along with the six <span class=\"fl-inline\">p</span> electrons.</p>",
+   "D": "<p>Ten is the capacity for <span class=\"fl-inline\">\\ell=2</span>, which has five magnetic projections.</p>"
   }
  },
  "MCQ-20": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Fermion antisymmetry applies to the complete spatial-spin state; a symmetric shared spatial factor pairs with an antisymmetric spin singlet. Deeper check: Explain why lithium begins a new shell even though its nucleus has greater charge than helium.</p>",
+  "why": "<p>Two electrons in the same spatial factor have a symmetric spatial product. Their antisymmetric spin factor is</p><span class=\"fl-display\">\\chi=\\frac{|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle}{\\sqrt2}.</span><p>It uses the two distinct <span class=\"fl-inline\">1s</span> spin orbitals. A third electron would repeat a complete label, so in the ground-state filling picture lithium begins the <span class=\"fl-inline\">n=2</span> shell despite its greater nuclear charge.</p>",
   "other": {
-   "A": "<p>Exclusion is universal for identical electrons and is not switched off in helium.</p>",
-   "B": "<p>The <i>1s</i> orbital has no two permanent signed halves; amplitude phase does not partition particles.</p>",
-   "C": "<p>Quantum occupancy is not a hidden time-sharing mechanism between classical particles.</p>"
+   "A": "<p>The combined space and spin wavefunction still changes sign when the two electrons are exchanged.</p>",
+   "B": "<p>The hydrogenic <span class=\"fl-inline\">1s</span> spatial orbital has no angular nodal plane dividing regions of opposite sign.</p>",
+   "C": "<p>The two-electron wavefunction describes simultaneous occupation. No time sharing is needed.</p>"
   }
  },
  "MCQ-21": {

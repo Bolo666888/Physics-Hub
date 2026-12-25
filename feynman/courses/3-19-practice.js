@@ -125,66 +125,72 @@ Feynman.add('3-19', 'practice', {
    "page": 6,
    "prompt": "<p>For the <i>l=1,m=0</i> angular function proportional to <i>cosθ</i>, where is its angular probability zero?</p>",
    "choices": [
-    "Along both poles, where the cosine reaches its largest magnitude and the density must cancel.",
-    "On every surface of fixed radius because an angular eigenfunction cannot coexist with radial structure.",
-    "Nowhere, because squaring an amplitude removes all zeros as well as all negative signs.",
-    "In the equatorial plane <i>θ=π/2</i>."
-   ]
+    "Along both poles.",
+    "At every angle on a sphere of fixed nonzero radius.",
+    "Nowhere on the sphere.",
+    "In the equatorial plane <span class=\"fl-inline\">\\theta=\\pi/2</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Why does only a projection-zero angular component contribute exactly on a chosen observation axis?</p>",
+   "prompt": "<p>Why can a regular scalar orbital wavefunction be nonzero on the chosen observation axis only through its projection-zero component about that axis?</p>",
    "choices": [
-    "Orbital angular momentum about that axis is zero there.",
+    "Rotations around the axis leave the point fixed, so a nonzero value must have zero orbital projection there.",
     "The particle's total orbital angular momentum magnitude must vanish at every point on any axis.",
     "All nonzero magnetic projections have negative probabilities directly on the axis and cancel after squaring.",
     "A detector on an axis measures electron spin instead of spatial angular momentum."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What separation constant enters the hydrogen radial equation for orbital quantum number <i>l</i>?</p>",
+   "prompt": "<p>What positive or zero separation constant multiplies <span class=\"fl-inline\">\\hbar^2/(2m_e r^2)</span> in the hydrogen radial equation?</p>",
    "choices": [
-    "<i>l<sup>2</sup></i>, obtained by treating the quantum angular momentum as a classical vector of length <i>l</i>ℏ.",
-    "<i>2l+1</i>, because the radial barrier must equal the number of magnetic substates.",
-    "<i>m<sup>2</sup></i>, so the radial wavefunction changes whenever a projection is measured along another axis.",
-    "<i>l(l+1)</i>."
-   ]
+    "<span class=\"fl-inline\">\\ell^2</span>.",
+    "<span class=\"fl-inline\">2\\ell+1</span>.",
+    "<span class=\"fl-inline\">m^2</span>.",
+    "<span class=\"fl-inline\">\\ell(\\ell+1)</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
    "prompt": "<p>For a hydrogen state with principal quantum number <i>n</i>, what values of <i>l</i> are allowed?</p>",
    "choices": [
-    "<i>l=1,2,...,n</i>, because every orbit must carry at least one unit of angular momentum.",
-    "<i>l=0,1,...,n-1</i>.",
-    "Only <i>l=n</i>, since the principal number is defined to equal angular momentum.",
-    "Every nonnegative integer <i>l</i>, because energy depends only on <i>n</i> and imposes no radial restriction."
-   ]
+    "<span class=\"fl-inline\">\\ell=1,\\ldots,n</span>.",
+    "<span class=\"fl-inline\">\\ell=0,\\ldots,n-1</span>.",
+    "Only <span class=\"fl-inline\">\\ell=n</span>.",
+    "Every nonnegative integer <span class=\"fl-inline\">\\ell</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 7,
    "prompt": "<p>How many distinct spatial states share one ideal hydrogen energy with principal number <i>n</i>?</p>",
    "choices": [
-    "<i>2n<sup>2</sup></i> spatial states because electron spin is inseparable from the orbital count.",
-    "<i>2n+1</i> spatial states because the entire shell acts like one angular momentum multiplet.",
-    "<i>n(n-1)/2</i> spatial states because only unordered pairs of quantum numbers are physical.",
-    "<i>n<sup>2</sup></i> spatial states."
-   ]
+    "<span class=\"fl-inline\">2n^2</span> spatial states.",
+    "<span class=\"fl-inline\">2n+1</span> spatial states.",
+    "<span class=\"fl-inline\">n(n-1)/2</span> spatial states.",
+    "<span class=\"fl-inline\">n^2</span> spatial states."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
    "page": 7,
    "prompt": "<p>Which small-radius behavior is selected for a regular hydrogen radial function <i>R<sub>nl</sub>(r)</i>?</p>",
    "choices": [
-    "<i>R<sub>nl</sub>(r)</i> behaves as <i>r<sup>−l-1</sup></i>, because the singular branch maximizes attraction.",
-    "<i>R<sub>nl</sub>(r)</i> is constant near zero for every l because the Coulomb potential is central.",
-    "<i>R<sub>nl</sub>(r)</i> behaves as <i>r<sup>l</sup></i>.",
-    "<i>R<sub>nl</sub>(r)</i> behaves as <i>r<sup>2l+1</sup></i>, because probability rather than amplitude sets the power."
-   ]
+    "<span class=\"fl-inline\">R_{n\\ell}\\sim r^{-\\ell-1}</span>.",
+    "<span class=\"fl-inline\">R_{n\\ell}</span> approaches a nonzero constant for every <span class=\"fl-inline\">\\ell</span>.",
+    "<span class=\"fl-inline\">R_{n\\ell}\\sim r^\\ell</span>.",
+    "<span class=\"fl-inline\">R_{n\\ell}\\sim r^{2\\ell+1}</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
@@ -195,7 +201,8 @@ Feynman.add('3-19', 'practice', {
     "It is exactly the <i>m=0</i> state after merely renaming the z-coordinate without rotating amplitudes.",
     "It is a coherent combination of the <i>m=+1</i> and <i>m=-1</i> states.",
     "It is an incoherent half-and-half mixture whose lobe signs cannot produce interference."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -206,18 +213,20 @@ Feynman.add('3-19', 'practice', {
     "Hydrogen's exact <i>n</i>-only degeneracy forces 2s downward whenever a third electron is added.",
     "The 2p electron has negative probability at the nucleus and is electrostatically repelled.",
     "The <i>2s</i> state contains fewer spin orientations, so Pauli exclusion reduces its energy."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
    "page": 7,
    "prompt": "<p>What is the maximum number of electrons in a p-subshell?</p>",
    "choices": [
-    "Three electrons, because only one electron may occupy each of the three spatial p-orbitals.",
-    "Eight electrons, because a principal shell always follows the octet rule independently of l.",
+    "Three electrons.",
+    "Eight electrons.",
     "Six electrons.",
-    "Ten electrons, because the five d-like orientations are secretly included with p when spin is counted."
-   ]
+    "Ten electrons."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
@@ -228,7 +237,8 @@ Feynman.add('3-19', 'practice', {
     "One electron occupies the positive-amplitude half and the other the negative-amplitude half of 1s.",
     "The electrons alternate occupancy faster than observation, so they never share the orbital at one time.",
     "They have opposite spin states, making distinct spin orbitals."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
