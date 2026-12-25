@@ -35,6 +35,17 @@ Feynman.add('3-15', 'lessons', [
    {
     "body": "<p>Infer <i>A</i> from a measured long-wavelength curvature, predict a group velocity <i>v<sub>g</sub>=(2Ab/</i>ℏ<i>)sin kb</i>, and identify where continuum reasoning fails near the zone edge.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-05-12.webp\" alt=\"Spin Wave Chain · a slowly varying phase pattern makes one overturned spin propagate as a magnon\"></button><figcaption>A localized spin reversal and its two exchange-mediated hopping alternatives on a periodic chain.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A localized group of spin waves has wave numbers narrowly distributed around <span class=\"fl-inline\">k_0b=\\pi/3</span>. Take the exchange scale <span class=\"fl-inline\">A=10</span> meV and lattice spacing <span class=\"fl-inline\">b=0.30</span> nm. Estimate the time for its center to travel one micrometer in an ideal uniform chain.</p><p>The wave packet moves with the derivative of angular frequency, so differentiate <span class=\"fl-inline\">E(k)=2A[1-\\cos(kb)]</span> before inserting the central wave number.</p><span class=\"fl-display\">v_g=\\frac{2Ab}{\\hbar}\\sin(k_0b)=\\frac{\\sqrt3 Ab}{\\hbar}.</span><p>Using <span class=\"fl-inline\">\\hbar\\simeq0.658\\,\\mathrm{meV\\,ps}</span> gives <span class=\"fl-inline\">v_g\\simeq7.90</span> nm/ps. The transit time is <span class=\"fl-inline\">1000/7.90\\simeq127</span> ps. The excitation travels along the chain even though the atoms remain near their own sites.</p>",
+    "heading": "Worked example - Timing a spin-wave pulse along a chain",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Change the packet center to <span class=\"fl-inline\">k_0b=2\\pi/3</span>. Do the energy and group speed change by the same factor?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The sine is the same, so the group speed and transit time are unchanged. The cosine changes sign. The excitation energy increases from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">3A</span>. Motion is governed by the slope of the band, which can agree at points with different energies.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-15', 'lessons', [
    {
     "body": "<p>Use two-pulse spin dynamics or neutron spectra to look for phase shifts, continua, or bound features that differ from a simple sum of two dispersions.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-06-18.webp\" alt=\"Two Magnon Configuration · separated · adjacent · two magnons are nearly independent except when their overturned spins become neighbors\"></button><figcaption>The separated two-magnon region and the special adjacency boundary where contact corrections enter.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Choose <span class=\"fl-inline\">k_1b=\\pi/2</span> and <span class=\"fl-inline\">k_2b=-\\pi/2</span> for two spin deviations on a long chain. Their one-wave energies add to <span class=\"fl-inline\">4A</span>. Does the contact condition also permit equal coefficients for the two plane-wave assignments in the ordered region?</p><p>Insert <span class=\"fl-inline\">z_1=i</span>, <span class=\"fl-inline\">z_2=-i</span> and <span class=\"fl-inline\">z_1z_2=1</span> into the contact relation.</p><span class=\"fl-display\">\\frac{A_{21}}{A_{12}}=-\\frac{2+2i}{2-2i}=-i.</span><p>The coefficients have equal magnitudes but differ by a quarter turn in phase. The relative phase changes how the two waves interfere at a specified separation. Additive energy away from contact therefore does not imply that the two excitations propagate independently through an encounter.</p>",
+    "heading": "Worked example - Detecting interaction in the phase of two spin waves",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Keep <span class=\"fl-inline\">z_1=i</span> and put the other wave at <span class=\"fl-inline\">k_2=0</span>. What ratio follows, and what does the zero wave number mean for the energy?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>With <span class=\"fl-inline\">z_2=1</span> the ratio is <span class=\"fl-inline\">-(i-1)/(1-i)=1</span>. The uniform reversal amplitude carries zero excitation energy in this isotropic model. Adding that uniform mode leaves the total energy at the first wave's value <span class=\"fl-inline\">2A</span>.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-15', 'lessons', [
    {
     "body": "<p>Construct ground configurations and low excitations for bosons or fermions, then use discrepancies with spectra to diagnose which residual interaction matters.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-08-19.webp\" alt=\"Boson Fermion Symmetry · symmetric amplitude · bosons: plus on exchange · antisymmetric amplitude · fermions: minus on exchange · swap particle labels · independent-particle orbitals still require the correct exchange symmetry\"></button><figcaption>Symmetrized boson and antisymmetrized fermion two-orbital states, with the exclusion case highlighted.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two distinct orbitals can each contain zero or one spin-polarized fermion. A measured system has ground energies <span class=\"fl-inline\">E_{00}=0</span>, <span class=\"fl-inline\">E_{10}=2</span>, <span class=\"fl-inline\">E_{01}=5</span> and <span class=\"fl-inline\">E_{11}=8</span> meV for those occupations. Can fixed independent orbital energies fit all four measurements?</p><p>The separate additions determine the orbital energies uniquely as 2 and 5 meV. The model would then predict 7 meV for double occupation of the pair. A useful comparison that also cancels any common background energy is</p><span class=\"fl-display\">U=E_{11}-E_{10}-E_{01}+E_{00}=1\\,\\mathrm{meV}.</span><p>Adding the second fermion costs an extra 1 meV when the other orbital is occupied. A term <span class=\"fl-inline\">Un_1n_2</span> accounts for this residual in the two-orbital model. The measurement alone does not determine its microscopic origin.</p>",
+    "heading": "Worked example - Testing an independent-particle spectrum with four measurements",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If each recorded energy included a common 30 meV offset, what would the inferred orbital addition energies and interaction term become?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The first two addition energies are differences relative to <span class=\"fl-inline\">E_{00}</span>, so they remain 2 and 5 meV. The signs in <span class=\"fl-inline\">U</span> sum to zero and cancel the offset. The extra 1 meV is independent of the energy origin.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-15', 'lessons', [
    {
     "body": "<p>Use the level diagram to predict shell closure, excitation destinations, and how bond alternation or a substituted site splits degeneracies.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-09-27.webp\" alt=\"Benzene Energy Ring · 1 · 2 · 3 · 4 · 5 · 6 · bonding · antibonding · pair · pair · six pi electrons fill the three lowest delocalized ring orbitals\"></button><figcaption>Six allowed ring phases and the filled benzene pi-energy diagram.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In the six-site ring model each occupied orbital has amplitude <span class=\"fl-inline\">c_{ns}=e^{2\\pi ins/6}/\\sqrt6</span> at site <span class=\"fl-inline\">n</span>. The three occupied spatial orbitals have <span class=\"fl-inline\">s=0,+1,-1</span>, each filled by two spins. Evaluate the adjacent-site pi bond order, defined by the occupied sum of <span class=\"fl-inline\">c_{ns}^*c_{n+1,s}</span> including spin.</p><p>In each product the phase depending on the starting site cancels. The one-step phase for the positive wave number and its conjugate then add to a cosine.</p><span class=\"fl-display\">B_{n,n+1}=\\frac26\\left[1+2\\cos(\\pi/3)\\right]=\\frac23.</span><p>The same result holds on every bond, including the one closing the ring. This is the pi contribution in the simplified orbital model. A separate sigma bond also connects each carbon pair.</p>",
+    "heading": "Worked example - Calculating the pi bond order around a benzene ring",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Remove one electron from either traveling orbital with <span class=\"fl-inline\">s=\\pm1</span>. What happens to the real part of the adjacent-site bond order if the other orbitals are held fixed?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The removed contribution has real part <span class=\"fl-inline\">\\cos(\\pi/3)/6=1/12</span> on each bond. The real part falls uniformly to <span class=\"fl-inline\">2/3-1/12=7/12</span>. This estimate neglects relaxation and any choice of a different linear combination in the degenerate pair.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-15', 'lessons', [
    {
     "body": "<p>Compare butadiene with longer polyenes, explain why chlorophyll-like and carotenoid-like systems absorb visible light, and locate qualitative frontier-orbital density maxima.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-10-17.webp\" alt=\"Butadiene Open Chain · C C C C · open-chain boundary conditions set standing molecular orbitals and the optical gap\"></button><figcaption>Open-chain sine orbitals and occupations for a four-site butadiene model.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Consider five equally spaced conjugated sites with open ends. The allowed amplitudes are proportional to <span class=\"fl-inline\">\\sin(\\pi sn/6)</span> for <span class=\"fl-inline\">n=1,\\ldots,5</span>. Find an orbital with energy exactly equal to the site energy <span class=\"fl-inline\">E_0</span> and identify the sites where it vanishes.</p><p>The energy shift <span class=\"fl-inline\">-2A\\cos(\\pi s/6)</span> vanishes at <span class=\"fl-inline\">s=3</span>. Evaluating the sine at successive sites and normalizing gives</p><span class=\"fl-display\">\\mathbf c=\\frac1{\\sqrt3}(1,0,-1,0,1).</span><p>At each even site the two neighboring amplitudes cancel their contributions to the hopping equation. The odd sites have only zero neighbors. This pattern makes the energy independent of the common hopping magnitude. For five pi electrons this middle orbital would be singly occupied in the simplest filling picture.</p>",
+    "heading": "Worked example - A nonbonding orbital on an odd chain",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A weak perturbation raises only the site energy at site 2 by <span class=\"fl-inline\">\\delta</span>. What shift does this orbital have? What happens for the same perturbation at site 3 to first order?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The site-2 perturbation annihilates this vector because the amplitude there is zero, so the given orbital remains an exact eigenstate at <span class=\"fl-inline\">E_0</span>. At site 3 the probability is <span class=\"fl-inline\">1/3</span>. Its first-order energy shift is <span class=\"fl-inline\">\\delta/3</span>.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-15', 'lessons', [
    {
     "body": "<p>Use spectroscopic gaps, ionization trends, magnetic moments, and nucleon separation energies to test a chosen mean field and identify required residual terms.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-12-26.webp\" alt=\"Shell Closures · atomic shell · mean field levels · molecular shell · mean field levels · nuclear shell · mean field levels · a self-consistent average potential can organize complex many-body systems into useful orbitals\"></button><figcaption>Mean-field levels, degeneracies, and the shell-gap logic shared by molecular, atomic, and nuclear examples.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A particle has orbital angular momentum <span class=\"fl-inline\">l=2</span> and spin <span class=\"fl-inline\">s=1/2</span>. Add a mean-field term <span class=\"fl-inline\">\\lambda\\,\\mathbf L\\cdot\\mathbf S/\\hbar^2</span>. How does it split the ten states of the unsplit shell?</p><p>Use <span class=\"fl-inline\">\\mathbf J=\\mathbf L+\\mathbf S</span> and expand its square. The energy shift for a state of total angular momentum <span class=\"fl-inline\">j</span> is</p><span class=\"fl-display\">\\Delta E_j=\\frac{\\lambda}{2}[j(j+1)-l(l+1)-s(s+1)].</span><p>For <span class=\"fl-inline\">j=5/2</span> the shift is <span class=\"fl-inline\">+\\lambda</span> with six magnetic states. For <span class=\"fl-inline\">j=3/2</span> it is <span class=\"fl-inline\">-3\\lambda/2</span> with four. Their degeneracy-weighted shifts sum to <span class=\"fl-inline\">6\\lambda-6\\lambda=0</span>. The center of the shell stays fixed while new gaps can influence the filling order.</p>",
+    "heading": "Worked example - Resolving a shell with a spin-orbit term",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If <span class=\"fl-inline\">\\lambda&lt;0</span>, which level fills first? How many identical particles of one species can occupy it before the next level is required?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The <span class=\"fl-inline\">j=5/2</span> level moves downward and the <span class=\"fl-inline\">j=3/2</span> level moves upward. There are <span class=\"fl-inline\">2j+1=6</span> distinct complete states in the lower multiplet for this fixed radial and orbital shell. Exclusion allows one identical fermion in each.</p>"
    }
   ]
  },
