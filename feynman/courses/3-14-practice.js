@@ -688,25 +688,29 @@ Feynman.add('3-14', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Forward-bias injection",
-   "prompt": "<p>A p-n junction is forward biased by positive <i>V</i> in the declared convention.</p><p><b>(a) (3 points)</b> Define positive forward voltage and state how it changes the junction barrier and minority-carrier edge concentrations.</p><p><b>(b) (3 points)</b> Using the Boltzmann edge factor, derive <i>I=I<sub>s</sub>[e<sup>eV/(kT)</sup>-1]</i> after subtracting equilibrium counterflow.</p><p><b>(c) (3 points)</b> Check zero voltage, several thermal voltages forward, and the sign of differential conductance.</p><p><b>(d) (3 points)</b> Identify how depletion-region recombination, high-level injection, or series resistance changes a semilog forward-current plot.</p>"
+   "prompt": "<p>A p-n junction is forward biased by positive <i>V</i> in the declared convention.</p><p><b>(a) (3 points)</b> Define positive forward voltage and state how it changes the junction barrier and minority-carrier edge concentrations.</p><p><b>(b) (3 points)</b> Using the Boltzmann edge factor, derive <span class=\"fl-inline\">I=I_s[\\exp(eV/kT)-1]</span> after subtracting equilibrium counterflow.</p><p><b>(c) (3 points)</b> Check zero voltage, several thermal voltages forward, and the sign of differential conductance.</p><p><b>(d) (3 points)</b> Identify how depletion-region recombination, high-level injection, or series resistance changes a semilog forward-current plot.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Reverse-bias diode",
-   "prompt": "<p>The same ideal junction is biased moderately in reverse without breakdown.</p><p><b>(a) (3 points)</b> Take the ideal diode law at a reverse voltage satisfying <i>-eV&gt;&gt; kT</i> but below breakdown.</p><p><b>(b) (3 points)</b> Derive the limit <i>I≈-I<sub>s</sub></i> and identify the thermally supplied carriers responsible for that current.</p><p><b>(c) (3 points)</b> Check continuity as V approaches zero and distinguish saturation from zero reverse current.</p><p><b>(d) (3 points)</b> Increase reverse field into avalanche or tunneling breakdown and identify which ideal-law assumption fails.</p>"
+   "prompt": "<p>The same ideal junction is biased moderately in reverse without breakdown.</p><p><b>(a) (3 points)</b> Take the ideal diode law at a reverse voltage satisfying <span class=\"fl-inline\">-eV\\gg kT</span> but below breakdown.</p><p><b>(b) (3 points)</b> Derive the limit <i>I≈-I<sub>s</sub></i> and identify the thermally supplied carriers responsible for that current.</p><p><b>(c) (3 points)</b> Check continuity as V approaches zero and distinguish saturation from zero reverse current.</p><p><b>(d) (3 points)</b> Increase reverse field into avalanche or tunneling breakdown and identify which ideal-law assumption fails.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Diode small signal",
-   "prompt": "<p>A diode is biased at forward current <i>I<sub>Q</sub></i> and given a small voltage perturbation.</p><p><b>(a) (3 points)</b> At a forward operating point <i>(V<sub>Q</sub>,I<sub>Q</sub>)</i>, differentiate the ideal diode law to find small-signal conductance.</p><p><b>(b) (3 points)</b> In the strong-forward limit derive <i>r<sub>d</sub>≈ kT/(eI<sub>Q</sub>)</i>.</p><p><b>(c) (3 points)</b> Distinguish incremental resistance from the large-signal ratio <i>V<sub>Q</sub>/I<sub>Q</sub></i> and state the small-perturbation condition.</p><p><b>(d) (3 points)</b> Add series resistance and finite frequency; predict the measured resistance and the onset of capacitive or transit effects.</p>"
+   "prompt": "<p>A diode is biased at forward current <i>I<sub>Q</sub></i> and given a small voltage perturbation.</p><p><b>(a) (3 points)</b> At a forward operating point <i>(V<sub>Q</sub>,I<sub>Q</sub>)</i>, differentiate the ideal diode law to find small-signal conductance.</p><p><b>(b) (3 points)</b> In the strong-forward limit derive <i>r<sub>d</sub>≈ kT/(eI<sub>Q</sub>)</i>.</p><p><b>(c) (3 points)</b> Distinguish incremental resistance from the large-signal ratio <i>V<sub>Q</sub>/I<sub>Q</sub></i> and state the small-perturbation condition.</p><p><b>(d) (3 points)</b> Add series resistance and finite frequency; predict the measured resistance and the onset of capacitive or transit effects.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Photovoltaic operating point",
-   "prompt": "<p>Illumination adds a photocurrent opposite the diode's forward current.</p><p><b>(a) (3 points)</b> Add a light-generated current <i>I<sub>ph</sub></i> opposite the forward diode current and write the illuminated current-voltage law.</p><p><b>(b) (3 points)</b> Derive the short-circuit current and open-circuit voltage from that law.</p><p><b>(c) (3 points)</b> Predict how both observables scale with optical power and identify the external energy source.</p><p><b>(d) (3 points)</b> Add series resistance, shunt leakage, and recombination, and explain how each changes the fill factor or terminal curve.</p>"
+   "prompt": "<p>Illumination adds a photocurrent opposite the diode's forward current.</p><p><b>(a) (3 points)</b> Add a light-generated current <i>I<sub>ph</sub></i> opposite the forward diode current and write the illuminated current-voltage law.</p><p><b>(b) (3 points)</b> Derive the short-circuit current and open-circuit voltage from that law.</p><p><b>(c) (3 points)</b> Predict how both observables scale with optical power and identify the external energy source.</p><p><b>(d) (3 points)</b> Add series resistance, shunt leakage, and recombination, and explain how each changes the fill factor or terminal curve.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
