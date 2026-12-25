@@ -245,11 +245,12 @@ Feynman.add('3-05', 'practice', {
    "page": 8,
    "prompt": "<p>Which combinations of <i>C<sub>+</sub>,C<sub>0</sub>,C<sub>-</sub></i> transform like Cartesian vector components in the chapter?</p>",
    "choices": [
-    "<i>C<sub>x</sub>=-(C<sub>+</sub>-C<sub>-</sub>)/√(2), C<sub>y</sub>=-i(C<sub>+</sub>+C<sub>-</sub>)/√(2), C<sub>z</sub>=C<sub>0</sub></i>.",
+    "<span class=\"fl-inline\">C_x=(C_--C_+)/\\sqrt2</span>, <span class=\"fl-inline\">C_y=-i(C_++C_-)/\\sqrt2</span>, <span class=\"fl-inline\">C_z=C_0</span>.",
     "<i>C<sub>x</sub>=C<sub>+</sub>, C<sub>y</sub>=C<sub>0</sub>, C<sub>z</sub>=C<sub>-</sub></i>, merely renaming the magnetic labels.",
     "<i>C<sub>x</sub>=|C<sub>+</sub>|<sup>2</sup>, C<sub>y</sub>=|C<sub>0</sub>|<sup>2</sup>, C<sub>z</sub>=|C<sub>-</sub>|<sup>2</sup></i>, using probabilities.",
     "<i>C<sub>x</sub>=C<sub>y</sub>=C<sub>z</sub>=(C<sub>+</sub>+C<sub>0</sub>+C<sub>-</sub>)/3</i>, averaging all amplitudes."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-22",
@@ -260,18 +261,20 @@ Feynman.add('3-05', 'practice', {
     "Three state amplitudes and nine apparatus amplitudes for every possible system.",
     "<i>n</i> state amplitudes and <i>n<sup>2</sup></i> apparatus amplitudes.",
     "One state amplitude and <i>2n</i> real apparatus angles, independent of loss."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>An unpolarized spin-one furnace beam is modeled as equal probabilities for <i>+S,0S,-S</i>. Which final probability is correct for apparatus <i>A</i> and test <i>χ</i>?</p>",
+   "prompt": "<p>An unpolarized spin-one beam is the equal incoherent mixture of <span class=\"fl-inline\">+S,0S,-S</span>. For one incident atom, what is the joint probability of transmission by an apparatus with amplitude map <span class=\"fl-inline\">A</span> and success at test <span class=\"fl-inline\">\\chi</span>?</p>",
    "choices": [
     "<i>|(1)/(√(3))Σ<sub>i</sub></i>⟨<i>χ|A|iS</i>⟩<i>|<sup>2</sup></i>, a coherent sum.",
     "<i>(1)/(3)Σ<sub>i=+,0,-</sub>|</i>⟨<i>χ|A|iS</i>⟩<i>|<sup>2</sup></i>.",
     "<i>(1)/(3)|Σ<sub>i</sub></i>⟨<i>χ|A|iS</i>⟩<i>|</i>, without squaring.",
     "<i>Σ<sub>i</sub>|</i>⟨<i>χ|A|iS</i>⟩<i>|<sup>2</sup></i>, omitting the classical weights."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-24",
@@ -282,7 +285,8 @@ Feynman.add('3-05', 'practice', {
     "<i>1</i>, because the three squared overlaps sum to one before weighting.",
     "<i>0</i>, because the negative overlap cancels the two positive overlaps.",
     "<i>1/3</i>."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-25",
@@ -293,7 +297,8 @@ Feynman.add('3-05', 'practice', {
     "A complete incoherent sum over all three projectors, even though two paths are blocked.",
     "A unitary phase on each path, because selection never changes amplitude magnitude.",
     "The projector <i>|t</i>⟩⟨ <i>t|</i>, followed by normalization conditional on transmission."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -544,18 +549,20 @@ Feynman.add('3-05', 'practice', {
     "A particular linear combination of its three amplitudes transforms like a three-dimensional vector.",
     "Every qutrit automatically carries spatial-vector rotation laws regardless of implementation.",
     "Its three Stern-Gerlach probabilities are the three Cartesian coordinates of position."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
    "page": 13,
    "prompt": "<p>Can the number of base states in the general theory be infinite?</p>",
    "choices": [
-    "Yes; many physical representations require an infinite complete basis.",
+    "Yes. A complete quantum basis can contain infinitely many states.",
     "No; quantum mechanics permits at most three states because space has three dimensions.",
     "Only if every amplitude is equal and real.",
     "Only for classical probability distributions, never for quantum states."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
@@ -566,7 +573,8 @@ Feynman.add('3-05', 'practice', {
     "Changing basis physically randomizes any incoming pure state.",
     "The three transformation amplitudes are all identical numbers.",
     "Unitarity makes the complete sum of squared overlaps invariant, corresponding to the state <i>I/3</i>."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
@@ -577,7 +585,8 @@ Feynman.add('3-05', 'practice', {
     "A stable relative phase among the three preparation amplitudes.",
     "A different set of direct <i>S</i>-basis populations.",
     "A detector that permanently records which initial state occurred before all tests."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
@@ -587,8 +596,9 @@ Feynman.add('3-05', 'practice', {
     "The coherent identity sum with every cross term preserved.",
     "The same one-channel projector regardless of which record occurred.",
     "A common global phase multiplying the original pure state.",
-    "An incoherent mixture obtained by summing the three projected branch probabilities."
-   ]
+    "An incoherent sum <span class=\"fl-inline\">\\rho\\mapsto\\sum_j P_j\\rho P_j</span> of the three projected branches."
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",

@@ -202,7 +202,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 11,
-  "why": "<p>These signed complex combinations obey the ordinary Cartesian coordinate transformation under the stated spin-one rotations.</p>",
+  "why": "<p>The chapter uses the differences and sums of the outer components with a relative factor of <span class=\"fl-inline\">i</span>,</p><span class=\"fl-display\">C_x=\\frac{C_--C_+}{\\sqrt2},\\qquad C_y=-i\\frac{C_++C_-}{\\sqrt2},</span><span class=\"fl-display\">C_z=C_0.</span><p>For example, inserting <span class=\"fl-inline\">C_\\pm'=e^{\\pm i\\beta}C_\\pm</span> gives <span class=\"fl-inline\">C_x'=C_x\\cos\\beta+C_y\\sin\\beta</span> and <span class=\"fl-inline\">C_y'=-C_x\\sin\\beta+C_y\\cos\\beta</span>. These are the passive Cartesian rotation formulas.</p>",
   "other": {
    "B": "<p>Magnetic-basis components are not already Cartesian components.</p>",
    "C": "<p>Probabilities do not transform as a complex vector state.</p>",
@@ -212,7 +212,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-22": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The spin-one three-vector and three-by-three matrix generalize directly to <i>n</i> and <i>n</i> by <i>n</i>.</p>",
+  "why": "<p>Each of the <span class=\"fl-inline\">n</span> basis vectors contributes one complex coefficient to a state. A linear apparatus must specify <span class=\"fl-inline\">n</span> output coefficients for each of <span class=\"fl-inline\">n</span> independent inputs,</p><span class=\"fl-display\">A|i\\rangle=\\sum_{j=1}^n A_{ji}|j\\rangle.</span><p>This gives <span class=\"fl-inline\">n</span> state entries and <span class=\"fl-inline\">n^2</span> matrix entries. Normalization or unitarity can constrain their independent values.</p>",
   "other": {
    "A": "<p>A state is a vector, while a general map has two indices.</p>",
    "B": "<p>Three and nine are special to this chapter's dimension.</p>",
@@ -222,7 +222,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Classical ignorance about the pure input requires a weighted average of conditional probabilities.</p>",
+  "why": "<p>For a definite input <span class=\"fl-inline\">i</span> the test succeeds with probability <span class=\"fl-inline\">|\\langle\\chi|A|iS\\rangle|^2</span>. The unpolarized ensemble uses each input with weight <span class=\"fl-inline\">1/3</span>. Average the three conditional probabilities,</p><span class=\"fl-display\">P(\\chi)=\\frac13\\sum_i|\\langle\\chi|A|iS\\rangle|^2.</span><p>There are no fixed relative phases between the separately prepared members of the mixture.</p>",
   "other": {
    "A": "<p>That formula describes a phase-locked pure superposition.</p>",
    "C": "<p>Probability uses squared magnitudes of each conditional amplitude.</p>",
@@ -232,7 +232,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The mixture averages three probabilities: <i>(1)/(3)(1/3+1/3+1/3)=1/3</i>.</p>",
+  "why": "<p>Each of the three inputs has squared overlap <span class=\"fl-inline\">1/3</span> with the test. The classical input weights are also <span class=\"fl-inline\">1/3</span>, giving</p><span class=\"fl-display\">P=\\frac13\\left(\\frac13+\\frac13+\\frac13\\right)=\\frac13.</span><p>The negative sign would matter for a coherent superposition. It disappears from each separate conditional probability here.</p>",
   "other": {
    "A": "<p>The coherent amplitudes partially cancel to give that smaller value.</p>",
    "B": "<p>The classical weights contribute another factor one third.</p>",
@@ -242,7 +242,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 12,
-  "why": "<p>One-channel postselection retains only the selected component and prepares that base state.</p>",
+  "why": "<p>The selected branch is <span class=\"fl-inline\">P_t|\\psi\\rangle=|t\\rangle\\langle t|\\psi\\rangle</span>. Its squared norm is the probability <span class=\"fl-inline\">p=|\\langle t|\\psi\\rangle|^2</span>. If <span class=\"fl-inline\">p&gt;0</span>, the normalized transmitted ket is</p><span class=\"fl-display\">|\\psi_{\\rm out}\\rangle=\\frac{P_t|\\psi\\rangle}{\\sqrt p}.</span><p>It equals <span class=\"fl-inline\">|t\\rangle</span> up to a common phase. There is no transmitted state to normalize when <span class=\"fl-inline\">p=0</span>.</p>",
   "other": {
    "A": "<p>The selection changes a general input.</p>",
    "B": "<p>Blocked paths are not retained in the output mixture.</p>",
@@ -452,7 +452,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-46": {
   "answer": "B",
   "page": 21,
-  "why": "<p>The statement concerns the transformation law of amplitudes, not a permanent classical orientation.</p>",
+  "why": "<p>A spin-one system has a basis in which its three complex amplitudes transform with the ordinary three-dimensional rotation matrices. For instance, rotation about <span class=\"fl-inline\">z</span> mixes the Cartesian <span class=\"fl-inline\">x,y</span> amplitudes while preserving the <span class=\"fl-inline\">z</span> component. This transformation property does not assign a definite classical spin direction to every atom.</p>",
   "other": {
    "A": "<p>Quantum spin is not an ordinary arrow.</p>",
    "C": "<p>Generic qutrits need not realize spatial rotations.</p>",
@@ -462,7 +462,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 21,
-  "why": "<p>The chapter explicitly notes that the state count may be, and often is, infinite.</p>",
+  "why": "<p>Consider an ideal particle in a one-dimensional box. There is a different orthogonal stationary state for every positive integer <span class=\"fl-inline\">n</span>. A normalized superposition can have infinitely many coefficients provided</p><span class=\"fl-display\">\\sum_{n=1}^\\infty |c_n|^2=1.</span><p>The number of spatial coordinates alone cannot bound the dimension of the state space.</p>",
   "other": {
    "B": "<p>Hilbert-space dimension is not limited by spatial dimension.</p>",
    "C": "<p>No equal-amplitude condition is required.</p>",
@@ -472,9 +472,9 @@ Feynman.add('3-05', 'answers', {
  "MCQ-48": {
   "answer": "D",
   "page": 22,
-  "why": "<p>The maximally mixed state is proportional to identity and is unchanged by a unitary basis transformation.</p>",
+  "why": "<p>The density operator of the unpolarized spin-one mixture is</p><span class=\"fl-display\">\\rho=\\frac13\\sum_i |iS\\rangle\\langle iS|=\\frac I3.</span><p>A unitary change of basis produces <span class=\"fl-inline\">U\\rho U^\\dagger=UU^\\dagger/3=I/3</span>. Thus the same physical mixture is obtained by equally weighting any orthonormal triple.</p>",
   "other": {
-   "A": "<p>Pure states are generally basis dependent.</p>",
+   "A": "<p>The same pure ket generally has different component magnitudes in different bases. One basis can include that ket as its first vector.</p>",
    "B": "<p>A passive basis change does not randomize.</p>",
    "C": "<p>Unitary matrices need not have equal entries.</p>"
   }
@@ -482,7 +482,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-49": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Coherence preserves cross terms; the two sources can have identical direct populations.</p>",
+  "why": "<p>Both preparations can show <span class=\"fl-inline\">1/3</span> in each direct channel. For the coherent equal superposition, a projection back onto that same superposition has probability one. For the equal mixture it is <span class=\"fl-inline\">1/3</span>. Stable relative phases preserve the extra cross terms in the first experiment.</p>",
   "other": {
    "A": "<p>Particle count does not define coherence.</p>",
    "C": "<p>Both have one-third populations.</p>",
@@ -492,7 +492,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-50": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Orthogonal records distinguish the complete alternatives and remove their cross terms in the unsorted state.</p>",
+  "why": "<p>For orthogonal path records and channel projectors <span class=\"fl-inline\">P_j</span>, discarding the record gives the spin density operator</p><span class=\"fl-display\">\\rho_{\\rm out}=\\sum_jP_j\\rho P_j.</span><p>Terms <span class=\"fl-inline\">P_i\\rho P_j</span> with <span class=\"fl-inline\">i\\ne j</span> drop out because the marker overlap is zero. The populations survive and their sum is conserved. A subsequent test therefore adds probabilities from the three recorded branches.</p>",
   "other": {
    "A": "<p>Identity requires erased, balanced records.</p>",
    "B": "<p>All three branches remain, not one fixed branch.</p>",
