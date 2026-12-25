@@ -243,332 +243,362 @@ Feynman.add('2-08', 'practice', {
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Which statement about Madelung sign is correct?</p>",
+   "prompt": "<p>What is the sign of the Coulomb energy of a stable alternating ionic lattice relative to separated ions?</p>",
    "choices": [
     "No boundary condition or constraint is ever needed.",
     "Every neighboring pair contributes attraction.",
     "An alternating ionic lattice has negative leading Coulomb energy.",
     "The result is zero for every geometry and charge choice."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>Which consequence or diagnostic best follows from An alternating ionic lattice has negative leading Coulomb energy.</p>",
+   "prompt": "<p>An alternating ionic lattice has negative leading Coulomb energy. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of charge, distance, and geometry.",
     "Negative energy indicates binding relative to separated ions.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "Every neighboring pair contributes attraction."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>Which statement about Madelung geometry is correct?</p>",
+   "prompt": "<p>What determines the Madelung constant of an ionic crystal?</p>",
    "choices": [
     "It is a universal value for every ionic solid.",
     "The Madelung constant depends on lattice geometry.",
     "The result is zero for every geometry and charge choice.",
     "No boundary condition or constraint is ever needed."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>Which consequence or diagnostic best follows from The Madelung constant depends on lattice geometry.</p>",
+   "prompt": "<p>The Madelung constant depends on lattice geometry. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "It is a universal value for every ionic solid.",
     "Changing crystal structure changes the dimensionless sum.",
     "The result must be independent of charge, distance, and geometry."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>Which statement about crystal equilibrium is correct?</p>",
+   "prompt": "<p>What sets a finite equilibrium distance between ions in a crystal?</p>",
    "choices": [
     "No boundary condition or constraint is ever needed.",
     "Short-range repulsion is required for finite equilibrium spacing.",
     "The result is zero for every geometry and charge choice.",
     "Pure Coulomb attraction creates a stable minimum by itself."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>Which consequence or diagnostic best follows from Short-range repulsion is required for finite equilibrium spacing.</p>",
+   "prompt": "<p>Short-range repulsion is required for finite equilibrium spacing. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Pure Coulomb attraction creates a stable minimum by itself.",
     "The result must be independent of charge, distance, and geometry.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "Attraction and repulsion balance at an energy minimum."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>Which statement about mirror spectra is correct?</p>",
+   "prompt": "<p>What do similar excitation spectra of mirror nuclei suggest about nuclear forces?</p>",
    "choices": [
     "The result is zero for every geometry and charge choice.",
     "No boundary condition or constraint is ever needed.",
     "They prove proton charge is zero.",
     "Similar mirror-nucleus level patterns support approximate strong-force charge symmetry."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>Which consequence or diagnostic best follows from Similar mirror-nucleus level patterns support approximate strong-force charge symmetry.</p>",
+   "prompt": "<p>Similar mirror-nucleus level patterns support approximate strong-force charge symmetry. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "An overall offset can expose smaller Coulomb effects.",
     "The result must be independent of charge, distance, and geometry.",
     "They prove proton charge is zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>Which statement about proton counting is correct?</p>",
+   "prompt": "<p>How should proton pairs be counted when estimating the Coulomb energy of a small nucleus?</p>",
    "choices": [
     "It must use <i>Z<sup>2</sup>+Z</i>.",
     "No boundary condition or constraint is ever needed.",
     "The result is zero for every geometry and charge choice.",
     "A small-nucleus Coulomb estimate uses <i>Z(Z-1)</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>Which consequence or diagnostic best follows from A small-nucleus Coulomb estimate uses <i>Z(Z-1)</i>.</p>",
+   "prompt": "<p>A small-nucleus Coulomb estimate uses <i>Z(Z-1)</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of charge, distance, and geometry.",
     "It must use <i>Z<sup>2</sup>+Z</i>.",
     "It excludes proton self-pairs.",
     "The conclusion becomes impossible because electrostatic energy is not conserved."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>Which statement about nuclear radius is correct?</p>",
+   "prompt": "<p>How does nuclear radius depend on mass number if nuclear density is nearly constant?</p>",
    "choices": [
     "The result is zero for every geometry and charge choice.",
     "Approximately constant nuclear density gives <i>R ∝ A<sup>1/3</sup></i>.",
     "An eightfold mass number gives eight times the radius.",
     "No boundary condition or constraint is ever needed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>Which consequence or diagnostic best follows from Approximately constant nuclear density gives <i>R ∝ A<sup>1/3</sup></i>.</p>",
+   "prompt": "<p>Approximately constant nuclear density gives <i>R ∝ A<sup>1/3</sup></i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "An eightfold mass number gives twice the radius.",
     "The result must be independent of charge, distance, and geometry.",
     "An eightfold mass number gives eight times the radius.",
     "The conclusion becomes impossible because electrostatic energy is not conserved."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 13,
-   "prompt": "<p>Which statement about charge representation is correct?</p>",
+   "prompt": "<p>How can we express the total electrostatic energy in terms of a smooth localized charge density and its potential?</p>",
    "choices": [
     "For suitable localized sources, <i>U=½∫ρφ dV</i>.",
     "The result is zero for every geometry and charge choice.",
     "No boundary condition or constraint is ever needed.",
     "Charge-free space can never contain energy."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>Which consequence or diagnostic best follows from For suitable localized sources, <i>U=½∫ρφ dV</i>.</p>",
+   "prompt": "<p>For suitable localized sources, <i>U=½∫ρφ dV</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "The result must be independent of charge, distance, and geometry.",
     "Charge-free space can never contain energy.",
     "Charge-bearing volume elements provide a global energy ledger."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>Which statement about field representation is correct?</p>",
+   "prompt": "<p>How can we express the energy of a static field in vacuum as a volume integral?</p>",
    "choices": [
     "Vacuum field energy is <i>(ε<sub>0</sub>/2)∫ E<sup>2</sup>dV</i>.",
     "The result is zero for every geometry and charge choice.",
     "Only points with nonzero <i>ρ</i> contribute.",
     "No boundary condition or constraint is ever needed."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>Which consequence or diagnostic best follows from Vacuum field energy is <i>(ε<sub>0</sub>/2)∫ E<sup>2</sup>dV</i>.</p>",
+   "prompt": "<p>Vacuum field energy is <i>(ε<sub>0</sub>/2)∫ E<sup>2</sup>dV</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "A charge-free region may contribute if its field is nonzero.",
     "The result must be independent of charge, distance, and geometry.",
     "Only points with nonzero <i>ρ</i> contribute."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>Which statement about integration boundary is correct?</p>",
+   "prompt": "<p>What happens at the boundary when we convert the charge integral to a field integral?</p>",
    "choices": [
     "The charge-to-field derivation produces a surface term.",
     "The result is zero for every geometry and charge choice.",
     "No boundary condition or constraint is ever needed.",
     "Every divergence integral is automatically zero."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 14,
-   "prompt": "<p>Which consequence or diagnostic best follows from The charge-to-field derivation produces a surface term.</p>",
+   "prompt": "<p>The charge-to-field derivation produces a surface term. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "It vanishes at infinity only with adequate falloff.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "The result must be independent of charge, distance, and geometry.",
     "Every divergence integral is automatically zero."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>Which statement about local conservation is correct?</p>",
+   "prompt": "<p>What advantage does a local field-energy density offer when we consider changing fields?</p>",
    "choices": [
     "Static electrostatics alone supplies the full wave energy-flux law.",
     "No boundary condition or constraint is ever needed.",
     "Field-energy language supports local energy accounting.",
     "The result is zero for every geometry and charge choice."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>Which consequence or diagnostic best follows from Field-energy language supports local energy accounting.</p>",
+   "prompt": "<p>Field-energy language supports local energy accounting. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "Static electrostatics alone supplies the full wave energy-flux law.",
     "The result must be independent of charge, distance, and geometry.",
     "Later dynamics can describe energy flow through empty space."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>Which statement about point divergence is correct?</p>",
+   "prompt": "<p>Where does the ideal point-charge field give an infinite contribution to the energy integral?</p>",
    "choices": [
     "No boundary condition or constraint is ever needed.",
     "The divergence comes from infinite distance.",
     "Point-charge field energy diverges at small radius.",
     "The result is zero for every geometry and charge choice."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>Which consequence or diagnostic best follows from Point-charge field energy diverges at small radius.</p>",
+   "prompt": "<p>Point-charge field energy diverges at small radius. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of charge, distance, and geometry.",
     "The shell integrand behaves as <i>dr/r<sup>2</sup></i>.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "The divergence comes from infinite distance."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 15,
-   "prompt": "<p>Which statement about cutoff scaling is correct?</p>",
+   "prompt": "<p>How does the energy outside a small cutoff radius depend on that radius for a point charge?</p>",
    "choices": [
     "The result is zero for every geometry and charge choice.",
     "Exterior self-energy scales as <i>1/r<sub>c</sub></i>.",
     "Halving the cutoff halves energy.",
     "No boundary condition or constraint is ever needed."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>Which consequence or diagnostic best follows from Exterior self-energy scales as <i>1/r<sub>c</sub></i>.</p>",
+   "prompt": "<p>Exterior self-energy scales as <i>1/r<sub>c</sub></i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of charge, distance, and geometry.",
     "Halving the cutoff doubles energy.",
     "Halving the cutoff halves energy.",
     "The conclusion becomes impossible because electrostatic energy is not conserved."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>Which statement about regularization is correct?</p>",
+   "prompt": "<p>What can we infer from replacing an ideal point charge by a smooth finite sphere?</p>",
    "choices": [
     "No boundary condition or constraint is ever needed.",
     "It proves an elementary charge has that radius.",
     "The result is zero for every geometry and charge choice.",
     "A finite-radius charge model regularizes the classical integral."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>Which consequence or diagnostic best follows from A finite-radius charge model regularizes the classical integral.</p>",
+   "prompt": "<p>A finite-radius charge model regularizes the classical integral. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Its coefficient depends on the assumed distribution.",
     "The result must be independent of charge, distance, and geometry.",
     "It proves an elementary charge has that radius.",
     "The conclusion becomes impossible because electrostatic energy is not conserved."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>Which statement about energy dimensions is correct?</p>",
+   "prompt": "<p>Which statement correctly identifies the dimensions of electrostatic energy?</p>",
    "choices": [
     "Field squared alone always has joule units.",
     "Charge times potential has units of energy.",
     "No boundary condition or constraint is ever needed.",
     "The result is zero for every geometry and charge choice."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
    "page": 16,
-   "prompt": "<p>Which consequence or diagnostic best follows from Charge times potential has units of energy.</p>",
+   "prompt": "<p>Charge times potential has units of energy. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of charge, distance, and geometry.",
     "Field squared alone always has joule units.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "<i>ε<sub>0</sub>E<sup>2</sup></i> has units of energy density."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
    "page": 16,
-   "prompt": "<p>Which statement about system boundary is correct?</p>",
+   "prompt": "<p>What information must we specify to account for all energy transfers during an electrostatic experiment?</p>",
    "choices": [
     "The result is zero for every geometry and charge choice.",
     "No boundary condition or constraint is ever needed.",
     "A valid energy calculation names its system boundary.",
     "Every external reservoir may be ignored without consequence."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>Which consequence or diagnostic best follows from A valid energy calculation names its system boundary.</p>",
+   "prompt": "<p>A valid energy calculation names its system boundary. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Every external reservoir may be ignored without consequence.",
     "Sources and supports can exchange energy with the field system.",
     "The result must be independent of charge, distance, and geometry.",
     "The conclusion becomes impossible because electrostatic energy is not conserved."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "FRQ-01",

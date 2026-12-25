@@ -202,301 +202,301 @@ Feynman.add('2-08', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Distant like-ion terms partially offset nearest attraction. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>In an alternating lattice each ion is surrounded first by neighbors of the opposite sign. Further shells can add repulsion. Summing the signed interactions in neutral groups gives a negative total for a bound ionic lattice relative to free ions at infinity.</p>",
   "other": {
-   "A": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Distant like-ion terms partially offset nearest attraction. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"Every neighboring pair contributes attraction.\" That conflicts with the controlling principle: Distant like-ion terms partially offset nearest attraction. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Distant like-ion terms partially offset nearest attraction. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The reference is separated ions and the lattice sum must respect the arrangement of both signs.</p>",
+   "B": "<p>Like charges occur in more distant shells and add repulsive terms to the sum.</p>",
+   "D": "<p>Neutrality cancels net charge but does not cancel interactions at different distances.</p>"
   }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Distant like-ion terms partially offset nearest attraction. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Take the separated ions as the zero of energy. If the lattice energy is <span class=\"fl-inline\">-B</span> with <span class=\"fl-inline\">B&gt;0</span>, separating the ions reversibly requires a positive input <span class=\"fl-inline\">B</span>. This is the electrostatic contribution to binding. Short-range forces also affect the actual binding energy.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Distant like-ion terms partially offset nearest attraction. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Distant like-ion terms partially offset nearest attraction. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"Every neighboring pair contributes attraction.\" That conflicts with the controlling principle: Distant like-ion terms partially offset nearest attraction. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The magnitude of the binding scale contains the squared ionic charge divided by the spacing.</p>",
+   "C": "<p>The released binding energy can leave through vibrations or radiation when the lattice forms.</p>",
+   "D": "<p>Like charges occur in more distant shells and add repulsive terms to the sum.</p>"
   }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Factor the nearest-neighbor Coulomb scale from the geometric sum. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Factor out the energy scale <span class=\"fl-inline\">q^2/(4\\pi\\epsilon_0 a)</span>, where <span class=\"fl-inline\">a</span> is the nearest-neighbor spacing. Each remaining contribution depends on the sign, number of ions and distance in units of <span class=\"fl-inline\">a</span>. Their signed sum determines the Madelung constant.</p>",
   "other": {
-   "A": "<p>This option says \"It is a universal value for every ionic solid.\" That conflicts with the controlling principle: Factor the nearest-neighbor Coulomb scale from the geometric sum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Factor the nearest-neighbor Coulomb scale from the geometric sum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Factor the nearest-neighbor Coulomb scale from the geometric sum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Different structures have different shell populations and relative distances even for equal charge magnitudes.</p>",
+   "C": "<p>Positive and negative shells generally lie at unequal distances and need not cancel.</p>",
+   "D": "<p>A lattice geometry, distance convention and consistent summation over neutral material are needed.</p>"
   }
  },
  "MCQ-24": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Factor the nearest-neighbor Coulomb scale from the geometric sum. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Uniform expansion multiplies all distances and <span class=\"fl-inline\">a</span> by the same factor, leaving each ratio unchanged. Changing the crystal structure can change both the coordination number and the distance ratios, so the dimensionless constant can change.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Factor the nearest-neighbor Coulomb scale from the geometric sum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"It is a universal value for every ionic solid.\" That conflicts with the controlling principle: Factor the nearest-neighbor Coulomb scale from the geometric sum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Factor the nearest-neighbor Coulomb scale from the geometric sum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The dimensionless geometric factor is compatible with energy conservation during a structural change.</p>",
+   "B": "<p>Different structures have different shell populations and relative distances even for equal charge magnitudes.</p>",
+   "D": "<p>Factoring out the charge and length scales still leaves a dependence on relative positions.</p>"
   }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Compressibility probes curvature near the minimum. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>A purely attractive term <span class=\"fl-inline\">-A/a</span> decreases without bound as the spacing <span class=\"fl-inline\">a</span> shrinks. A repulsive term growing faster at small <span class=\"fl-inline\">a</span>, for example <span class=\"fl-inline\">B/a^n</span> with <span class=\"fl-inline\">B&gt;0</span> and <span class=\"fl-inline\">n&gt;1</span>, can turn the curve upward and produce a finite minimum.</p>",
   "other": {
-   "A": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Compressibility probes curvature near the minimum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Compressibility probes curvature near the minimum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"Pure Coulomb attraction creates a stable minimum by itself.\" That conflicts with the controlling principle: Compressibility probes curvature near the minimum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Equilibrium depends on the signs, strengths and distance dependence of the two terms.</p>",
+   "C": "<p>A zero derivative at one spacing does not imply zero energy or zero force everywhere.</p>",
+   "D": "<p>The derivative of <span class=\"fl-inline\">-A/a</span> is positive at every finite spacing for <span class=\"fl-inline\">A&gt;0</span> and cannot vanish.</p>"
   }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Compressibility probes curvature near the minimum. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>At the equilibrium spacing <span class=\"fl-inline\">a_0</span>, the derivative vanishes, giving <span class=\"fl-inline\">Aa_0^{n-1}=nB</span>. The curvature there is <span class=\"fl-inline\">(n-1)A/a_0^3&gt;0</span>. A small compression now gives an outward force, while a small expansion gives an inward one.</p>",
   "other": {
-   "A": "<p>This option says \"Pure Coulomb attraction creates a stable minimum by itself.\" That conflicts with the controlling principle: Compressibility probes curvature near the minimum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Compressibility probes curvature near the minimum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Compressibility probes curvature near the minimum. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The derivative of <span class=\"fl-inline\">-A/a</span> is positive at every finite spacing for <span class=\"fl-inline\">A&gt;0</span> and cannot vanish.</p>",
+   "B": "<p>Changing the relative strength of repulsion and attraction shifts the equilibrium spacing.</p>",
+   "C": "<p>A conservative potential with a minimum describes stable oscillations while conserving total mechanical energy.</p>"
   }
  },
  "MCQ-27": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Compare corresponding quantum states and remove rest-mass differences. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Mirror nuclei exchange proton and neutron numbers while keeping the total nucleon count fixed. Closely matching excitation patterns imply that much of the internal interaction changes little under that exchange. A different proton count still changes the electrostatic repulsion.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Compare corresponding quantum states and remove rest-mass differences. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Compare corresponding quantum states and remove rest-mass differences. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"They prove proton charge is zero.\" That conflicts with the controlling principle: Compare corresponding quantum states and remove rest-mass differences. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Similar spacings do not imply a zero difference between the absolute energies.</p>",
+   "B": "<p>One must identify corresponding nuclear states and specify the contributions included in the mass comparison.</p>",
+   "C": "<p>Electrical repulsion can shift a whole spectrum without destroying the similarity of its level spacings.</p>"
   }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Compare corresponding quantum states and remove rest-mass differences. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Align corresponding levels and compare their spacings separately from the displacement of the whole pattern. Correcting the absolute mass difference for the proton-neutron rest-mass change lets the remaining offset probe Coulomb energy, subject to smaller nuclear corrections.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Compare corresponding quantum states and remove rest-mass differences. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Compare corresponding quantum states and remove rest-mass differences. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"They prove proton charge is zero.\" That conflicts with the controlling principle: Compare corresponding quantum states and remove rest-mass differences. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Each nucleus has its own energy spectrum. Comparing the spectra involves no failure of conservation.</p>",
+   "C": "<p>The number of charged pairs and their spatial distribution affect the Coulomb offset.</p>",
+   "D": "<p>Electrical repulsion can shift a whole spectrum without destroying the similarity of its level spacings.</p>"
   }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The relative correction shrinks for large <i>Z</i>. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>With <span class=\"fl-inline\">Z</span> protons, each can be paired with <span class=\"fl-inline\">Z-1</span> others. This counts each pair in both orders, so there are <span class=\"fl-inline\">Z(Z-1)/2</span> distinct pairs. A uniform-sphere estimate of the mutual energy therefore scales as <span class=\"fl-inline\">Z(Z-1)</span>.</p>",
   "other": {
-   "A": "<p>This option says \"It must use <i>Z<sup>2</sup>+Z</i>.\" That conflicts with the controlling principle: The relative correction shrinks for large <i>Z</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: The relative correction shrinks for large <i>Z</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: The relative correction shrinks for large <i>Z</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The expression <span class=\"fl-inline\">Z^2+Z</span> predicts a nonzero mutual energy even for an isolated proton.</p>",
+   "B": "<p>The counting convention explicitly excludes a proton’s interaction with itself.</p>",
+   "C": "<p>Two protons already form one distinct electrostatic pair with positive mutual energy.</p>"
   }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 20,
-  "why": "<p>The relative correction shrinks for large <i>Z</i>. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Test <span class=\"fl-inline\">Z=1</span>. There are no other protons to repel the single proton, so the mutual contribution must vanish. The factor <span class=\"fl-inline\">Z(Z-1)</span> passes this test and approaches <span class=\"fl-inline\">Z^2</span> in relative accuracy for large <span class=\"fl-inline\">Z</span>.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: The relative correction shrinks for large <i>Z</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"It must use <i>Z<sup>2</sup>+Z</i>.\" That conflicts with the controlling principle: The relative correction shrinks for large <i>Z</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: The relative correction shrinks for large <i>Z</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The pair count fixes a factor. Mean inverse separation still sets the energy scale.</p>",
+   "B": "<p>The expression <span class=\"fl-inline\">Z^2+Z</span> predicts a nonzero mutual energy even for an isolated proton.</p>",
+   "D": "<p>Separating out one-body self-energies is consistent with conserving the full energy.</p>"
   }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Volume, not radius, scales with nucleon count. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>At approximately constant nucleon number density <span class=\"fl-inline\">n</span>, the mass number <span class=\"fl-inline\">A</span> is proportional to volume. For a nearly spherical nucleus <span class=\"fl-inline\">A=n(4\\pi R^3/3)</span>. Solving gives <span class=\"fl-inline\">R=(3A/4\\pi n)^{1/3}</span>.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Volume, not radius, scales with nucleon count. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"An eightfold mass number gives eight times the radius.\" That conflicts with the controlling principle: Volume, not radius, scales with nucleon count. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Volume, not radius, scales with nucleon count. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>A finite number of nucleons at finite density occupies a nonzero volume.</p>",
+   "C": "<p>An eightfold radius increase would multiply the volume by <span class=\"fl-inline\">8^3=512</span> at the same density.</p>",
+   "D": "<p>The cube-root scaling assumes similar shapes and essentially unchanged mean nucleon density.</p>"
   }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Volume, not radius, scales with nucleon count. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Take the ratio for two nuclei with equal mean number density. Their radii have ratio <span class=\"fl-inline\">(A_2/A_1)^{1/3}</span>. An eightfold increase in nucleons therefore gives a factor of two in radius, which restores the factor of eight in volume.</p>",
   "other": {
-   "B": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Volume, not radius, scales with nucleon count. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"An eightfold mass number gives eight times the radius.\" That conflicts with the controlling principle: Volume, not radius, scales with nucleon count. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Volume, not radius, scales with nucleon count. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>The radius depends on mass number and the shape used to infer volume.</p>",
+   "C": "<p>An eightfold radius increase would multiply the volume by <span class=\"fl-inline\">8^3=512</span> at the same density.</p>",
+   "D": "<p>The scaling follows from counting particles in a volume and makes no assumption of lost energy.</p>"
   }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Transforming representations does not change the total. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>For a smooth localized distribution, assemble the charge by adding the same fraction everywhere. The potential grows linearly with the amount assembled. The average potential during the process is half the final <span class=\"fl-inline\">\\phi</span>, giving <span class=\"fl-inline\">U=\\tfrac12\\int\\rho\\phi\\,dV</span>.</p>",
   "other": {
-   "B": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Transforming representations does not change the total. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Transforming representations does not change the total. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"Charge-free space can never contain energy.\" That conflicts with the controlling principle: Transforming representations does not change the total. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>The density may have zero net integral while remaining correlated with a nonuniform potential.</p>",
+   "C": "<p>The isolated-source expression fixes the potential reference and assumes a finite self-energy.</p>",
+   "D": "<p>A total calculated from the sources need not describe the local distribution of field energy.</p>"
   }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Transforming representations does not change the total. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Divide the charged matter into small elements <span class=\"fl-inline\">dq=\\rho\\,dV</span>. Add <span class=\"fl-inline\">\\phi\\,dq/2</span> over them to recover the total. This way of computing the total uses only the values of the potential at sources, even when a field extends far beyond them.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Transforming representations does not change the total. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Transforming representations does not change the total. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"Charge-free space can never contain energy.\" That conflicts with the controlling principle: Transforming representations does not change the total. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The integral measures reversible assembly work and so has a direct energy interpretation.</p>",
+   "B": "<p>The potential at one element is determined by the other elements and their separations.</p>",
+   "C": "<p>A total calculated from the sources need not describe the local distribution of field energy.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Energy density is tied to field magnitude, not local source density. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Substitute <span class=\"fl-inline\">\\rho=\\epsilon_0\\nabla\\cdot\\mathbf E</span> into the energy integral and integrate by parts. For isolated sources the distant boundary term vanishes. Since <span class=\"fl-inline\">\\nabla\\phi=-\\mathbf E</span>, the volume term becomes <span class=\"fl-inline\">(\\epsilon_0/2)\\int |\\mathbf E|^2\\,dV</span>.</p>",
   "other": {
-   "B": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Energy density is tied to field magnitude, not local source density. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"Only points with nonzero <i>ρ</i> contribute.\" That conflicts with the controlling principle: Energy density is tied to field magnitude, not local source density. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Energy density is tied to field magnitude, not local source density. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>A nonzero field in a region of finite volume contributes positive energy.</p>",
+   "C": "<p>Charge-free space can have nonzero electric field. Gauss’s law there only requires zero divergence.</p>",
+   "D": "<p>The derivation requires controlling the boundary term when converting from the source integral.</p>"
   }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 24,
-  "why": "<p>Energy density is tied to field magnitude, not local source density. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Between the plates of a vacuum capacitor the charge density is zero but the electric field is finite. Integrating <span class=\"fl-inline\">\\epsilon_0 E^2/2</span> over the gap volume <span class=\"fl-inline\">Ad</span> gives <span class=\"fl-inline\">CV^2/2</span> when <span class=\"fl-inline\">E=V/d</span> and <span class=\"fl-inline\">C=\\epsilon_0 A/d</span>.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Energy density is tied to field magnitude, not local source density. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Energy density is tied to field magnitude, not local source density. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"Only points with nonzero <i>ρ</i> contribute.\" That conflicts with the controlling principle: Energy density is tied to field magnitude, not local source density. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The field integral and charge integral give the same total under the stated boundary conditions.</p>",
+   "C": "<p>The geometry of the conductors determines both the field and the volume where it is appreciable.</p>",
+   "D": "<p>Charge-free space can have nonzero electric field. Gauss’s law there only requires zero divergence.</p>"
   }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Estimate potential, gradient, and area scaling at the boundary. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>The product rule gives <span class=\"fl-inline\">\\phi\\nabla\\cdot\\mathbf E=\\nabla\\cdot(\\phi\\mathbf E)+E^2</span>. The divergence theorem turns the first term into a surface integral of <span class=\"fl-inline\">\\phi\\mathbf E\\cdot d\\mathbf A</span>. Its value depends on the boundary.</p>",
   "other": {
-   "B": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Estimate potential, gradient, and area scaling at the boundary. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Estimate potential, gradient, and area scaling at the boundary. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"Every divergence integral is automatically zero.\" That conflicts with the controlling principle: Estimate potential, gradient, and area scaling at the boundary. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>A finite sphere around a net charge can carry finite potential and nonzero electric flux.</p>",
+   "C": "<p>The surface location and the asymptotic potential reference affect the boundary term.</p>",
+   "D": "<p>The divergence theorem replaces a volume integral by a flux, which need not vanish.</p>"
   }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Estimate potential, gradient, and area scaling at the boundary. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>For a localized source at large radius <span class=\"fl-inline\">R</span>, <span class=\"fl-inline\">\\phi</span> falls at least as <span class=\"fl-inline\">1/R</span> and <span class=\"fl-inline\">E</span> at least as <span class=\"fl-inline\">1/R^2</span> when the potential vanishes at infinity. The surface area grows as <span class=\"fl-inline\">R^2</span>, so the integral falls at least as <span class=\"fl-inline\">1/R</span>.</p>",
   "other": {
-   "B": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Estimate potential, gradient, and area scaling at the boundary. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Estimate potential, gradient, and area scaling at the boundary. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"Every divergence integral is automatically zero.\" That conflicts with the controlling principle: Estimate potential, gradient, and area scaling at the boundary. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>Retaining the boundary term makes the two energy calculations agree on finite domains.</p>",
+   "C": "<p>Flux involves the field, potential, area and orientation of the chosen surface.</p>",
+   "D": "<p>The divergence theorem replaces a volume integral by a flux, which need not vanish.</p>"
   }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Distinguish stored density from dynamical flux. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>A density assigns an energy to any chosen region by integration. In a changing electromagnetic field one can then compare the local change with energy crossing the surface and with work done on matter inside.</p>",
   "other": {
-   "A": "<p>This option says \"Static electrostatics alone supplies the full wave energy-flux law.\" That conflicts with the controlling principle: Distinguish stored density from dynamical flux. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Distinguish stored density from dynamical flux. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Distinguish stored density from dynamical flux. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Statics provides the electric energy density. The propagation and flux law also require time-dependent electromagnetic equations.</p>",
+   "B": "<p>A local balance needs a specified region so flow through its boundary can be counted.</p>",
+   "D": "<p>A region can contain energy in the field even if it contains no charged matter.</p>"
   }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Distinguish stored density from dynamical flux. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Consider a pulse crossing a vacuum region with no charges. Its electric and magnetic fields can store energy there temporarily. A dynamical balance explains the increase as the pulse enters and the decrease as it leaves through the far boundary.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Distinguish stored density from dynamical flux. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"Static electrostatics alone supplies the full wave energy-flux law.\" That conflicts with the controlling principle: Distinguish stored density from dynamical flux. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Distinguish stored density from dynamical flux. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Local conservation is precisely the requirement that changes match net flow and exchanges with matter.</p>",
+   "B": "<p>Statics provides the electric energy density. The propagation and flux law also require time-dependent electromagnetic equations.</p>",
+   "C": "<p>Energy crossing a surface depends on the strength and direction of the fields there.</p>"
   }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Inspect inner and outer limits separately. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>For a point charge the field strength scales as <span class=\"fl-inline\">r^{-2}</span>, so its square scales as <span class=\"fl-inline\">r^{-4}</span>. A spherical shell has volume <span class=\"fl-inline\">4\\pi r^2dr</span>. Its energy therefore scales as <span class=\"fl-inline\">dr/r^2</span>, which is nonintegrable at zero.</p>",
   "other": {
-   "A": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Inspect inner and outer limits separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"The divergence comes from infinite distance.\" That conflicts with the controlling principle: Inspect inner and outer limits separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Inspect inner and outer limits separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The lower integration limit controls whether the energy has a finite value.</p>",
+   "B": "<p>The large-distance tail is finite because its integral from <span class=\"fl-inline\">R</span> to infinity is proportional to <span class=\"fl-inline\">1/R</span>.</p>",
+   "D": "<p>The shell contribution is positive wherever the point charge produces a nonzero field.</p>"
   }
  },
  "MCQ-42": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Inspect inner and outer limits separately. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Integrating <span class=\"fl-inline\">r^{-2}</span> from a small inner radius <span class=\"fl-inline\">a</span> to an outer radius <span class=\"fl-inline\">R</span> gives <span class=\"fl-inline\">1/a-1/R</span>. As <span class=\"fl-inline\">R</span> grows the second term disappears. As <span class=\"fl-inline\">a</span> shrinks the first term grows without bound.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Inspect inner and outer limits separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Inspect inner and outer limits separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The divergence comes from infinite distance.\" That conflicts with the controlling principle: Inspect inner and outer limits separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Each shell’s energy is proportional to the squared charge and falls with the square of radius.</p>",
+   "C": "<p>An infinite cost for the ideal point limit signals a singular model, with no failure of conservation.</p>",
+   "D": "<p>The large-distance tail is finite because its integral from <span class=\"fl-inline\">R</span> to infinity is proportional to <span class=\"fl-inline\">1/R</span>.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The divergence is ultraviolet or short-distance. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Outside radius <span class=\"fl-inline\">r_c</span>, multiply the Coulomb field squared by <span class=\"fl-inline\">\\epsilon_0/2</span> and by shell volume <span class=\"fl-inline\">4\\pi r^2dr</span>. Integrating to infinity gives <span class=\"fl-inline\">U_{\\rm out}=q^2/(8\\pi\\epsilon_0 r_c)</span>. The inner limit sets the scale.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: The divergence is ultraviolet or short-distance. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"Halving the cutoff halves energy.\" That conflicts with the controlling principle: The divergence is ultraviolet or short-distance. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: The divergence is ultraviolet or short-distance. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>At finite cutoff a nonzero charge has strictly positive field energy outside the omitted ball.</p>",
+   "C": "<p>A smaller excluded ball includes extra shells of positive energy and therefore raises the total.</p>",
+   "D": "<p>One needs the value of the cutoff and the field assumed outside it.</p>"
   }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The divergence is ultraviolet or short-distance. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Compare the same charge at cutoff radii <span class=\"fl-inline\">r_c</span> and <span class=\"fl-inline\">r_c/2</span>. The newly included interval contributes as much energy as the original exterior, since <span class=\"fl-inline\">1/(r_c/2)-1/r_c=1/r_c</span>. The total doubles.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: The divergence is ultraviolet or short-distance. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"Halving the cutoff halves energy.\" That conflicts with the controlling principle: The divergence is ultraviolet or short-distance. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: The divergence is ultraviolet or short-distance. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The exterior energy scales quadratically with charge and inversely with the chosen radius.</p>",
+   "C": "<p>A smaller excluded ball includes extra shells of positive energy and therefore raises the total.</p>",
+   "D": "<p>Moving the integration boundary changes the region counted. It does not destroy stored energy.</p>"
   }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 29,
-  "why": "<p>Regularization exposes, but does not explain, short-distance sensitivity. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>A uniform solid sphere has enclosed charge proportional to <span class=\"fl-inline\">r^3</span> near its center. Its interior field is proportional to <span class=\"fl-inline\">r</span>, so the energy of a small shell scales as <span class=\"fl-inline\">r^4dr</span>. The lower limit is now harmless.</p>",
   "other": {
-   "A": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Regularization exposes, but does not explain, short-distance sensitivity. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"It proves an elementary charge has that radius.\" That conflicts with the controlling principle: Regularization exposes, but does not explain, short-distance sensitivity. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Regularization exposes, but does not explain, short-distance sensitivity. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The charge profile and the size of the distribution define the regularized model.</p>",
+   "B": "<p>Different assumed profiles give different inferred radii for the same energy. A model radius needs independent evidence.</p>",
+   "C": "<p>Making the integral finite leaves a nonzero contribution from the exterior field.</p>"
   }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Regularization exposes, but does not explain, short-distance sensitivity. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>A thin shell and a uniform solid sphere with equal charge and radius have identical exterior fields. The shell has no interior field, while the solid sphere does. Their energy coefficients in units of <span class=\"fl-inline\">kQ^2/a</span> are <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">3/5</span> respectively.</p>",
   "other": {
-   "B": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Regularization exposes, but does not explain, short-distance sensitivity. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"It proves an elementary charge has that radius.\" That conflicts with the controlling principle: Regularization exposes, but does not explain, short-distance sensitivity. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Regularization exposes, but does not explain, short-distance sensitivity. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>The result depends on charge, radius and the way the charge is distributed.</p>",
+   "C": "<p>Different assumed profiles give different inferred radii for the same energy. A model radius needs independent evidence.</p>",
+   "D": "<p>Finite assembly work is consistent with the energy stored in the final field.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Use unit checks to compare charge and field ledgers. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Potential is energy per unit charge. A volt is a joule per coulomb, so a charge times a potential difference is an energy. A factor such as the one half for charging a capacitor changes the amount without changing the units.</p>",
   "other": {
-   "A": "<p>This option says \"Field squared alone always has joule units.\" That conflicts with the controlling principle: Use unit checks to compare charge and field ledgers. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Use unit checks to compare charge and field ledgers. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Use unit checks to compare charge and field ledgers. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>In SI, field squared alone has units of volts squared per meter squared.</p>",
+   "C": "<p>Matching dimensions is necessary but cannot determine the boundary conditions or a numerical factor.</p>",
+   "D": "<p>A dimensional relation applies to every magnitude and does not assert that the energy vanishes.</p>"
   }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 31,
-  "why": "<p>Use unit checks to compare charge and field ledgers. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Permittivity in SI has units of farads per meter. Multiplying by squared field in volts squared per meter squared gives <span class=\"fl-inline\">\\mathrm{F\\,V^2/m^3}=\\mathrm{J/m^3}</span>. Integrating the energy density over a volume then gives joules.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Use unit checks to compare charge and field ledgers. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"Field squared alone always has joule units.\" That conflicts with the controlling principle: Use unit checks to compare charge and field ledgers. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Use unit checks to compare charge and field ledgers. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Dimensions constrain a formula but do not remove the physical dependence on charge and geometry.</p>",
+   "B": "<p>In SI, field squared alone has units of volts squared per meter squared.</p>",
+   "C": "<p>The unit conversion simply expresses the same energy in equivalent SI units.</p>"
   }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Apparent paradoxes often signal an omitted account. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Moving capacitor plates can change both field energy and mechanical energy. If a voltage source stays connected, charge also crosses the terminals. Naming the system decides which changes are internal and which must be counted as work crossing its boundary.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Apparent paradoxes often signal an omitted account. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Apparent paradoxes often signal an omitted account. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"Every external reservoir may be ignored without consequence.\" That conflicts with the controlling principle: Apparent paradoxes often signal an omitted account. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>A zero change of total energy can coexist with substantial transfers between the parts.</p>",
+   "B": "<p>Specifying isolation or connection to a battery is essential to deciding which transfers occur.</p>",
+   "D": "<p>Omitting the electrical input in a fixed-voltage experiment can give even the wrong force direction.</p>"
   }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 32,
-  "why": "<p>Apparent paradoxes often signal an omitted account. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>For a lossless capacitor at fixed voltage the battery supplies <span class=\"fl-inline\">V\\,dQ</span>. If a support extracts mechanical work <span class=\"fl-inline\">dW</span>, the balance is <span class=\"fl-inline\">V\\,dQ=dU_{\\rm field}+dW</span>. The same experiment can include the battery as an internal reservoir by counting its energy decrease.</p>",
   "other": {
-   "A": "<p>This option says \"Every external reservoir may be ignored without consequence.\" That conflicts with the controlling principle: Apparent paradoxes often signal an omitted account. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Apparent paradoxes often signal an omitted account. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Apparent paradoxes often signal an omitted account. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Omitting the electrical input in a fixed-voltage experiment can give even the wrong force direction.</p>",
+   "C": "<p>The work done in a plate displacement depends on the charge, plate area and electrical constraint.</p>",
+   "D": "<p>Allowing exchange across a boundary is how the conservation law applies to an open subsystem.</p>"
   }
  },
  "FRQ-01": {
