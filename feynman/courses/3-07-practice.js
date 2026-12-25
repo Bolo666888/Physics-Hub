@@ -723,19 +723,22 @@ Feynman.add('3-07', 'practice', {
    "id": "FRQ-18",
    "page": 18,
    "title": "Bloch precession",
-   "prompt": "<p>An arbitrary pure state <i>cos(θ/2)|+z</i>⟩<i>+</i><span class=\"fl-inline\">e^{i\\phi_0}</span><i>sin(θ/2)|-z</i>⟩ evolves under <i>H=-μ Bσ<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Parameterize the initial spinor by polar angle and azimuth.</p><p><b>(b) (3 points)</b> Evolve its component ratio and derive <i>dφ/dt=-2μ B/</i>ℏ for the declared convention.</p><p><b>(c) (3 points)</b> Describe the latitude trajectory and all conserved quantities.</p><p><b>(d) (3 points)</b> Add relaxation and dephasing separately and predict detector-count envelopes.</p>"
+   "prompt": "<p>An arbitrary pure state <i>cos(θ/2)|+z</i>⟩<i>+</i><span class=\"fl-inline\">e^{i\\phi_0}</span><i>sin(θ/2)|-z</i>⟩ evolves under <i>H=-μ Bσ<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Parameterize the initial spinor by polar angle and azimuth.</p><p><b>(b) (3 points)</b> Evolve its component ratio and derive <i>dφ/dt=-2μ B/</i>ℏ for the declared convention.</p><p><b>(c) (3 points)</b> Describe the latitude trajectory and all conserved quantities.</p><p><b>(d) (3 points)</b> Add relaxation and dephasing separately and predict detector-count envelopes.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Uniform field versus gradient",
-   "prompt": "<p>Compare a spin beam in a spatially uniform field <i>B</i> with the same beam in a field gradient, using <i>H=-μ B(z)σ<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Write the position-dependent spin energies for uniform and nonuniform <i>B(z)</i>.</p><p><b>(b) (3 points)</b> For arbitrary initial <i>C<sub>+</sub>(0),C<sub>-</sub>(0)</i>, derive both component phases and their ratio in a uniform field.</p><p><b>(c) (3 points)</b> Differentiate the nonuniform energies to obtain Stern-Gerlach forces and path entanglement.</p><p><b>(d) (3 points)</b> Specify coherent recombination and spin-echo conditions that can restore a phase signal.</p>"
+   "prompt": "<p>Compare a spin beam in a spatially uniform field <i>B</i> with the same beam in a field gradient, using <i>H=-μ B(z)σ<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Write the position-dependent spin energies for uniform and nonuniform <i>B(z)</i>.</p><p><b>(b) (3 points)</b> For arbitrary initial <i>C<sub>+</sub>(0),C<sub>-</sub>(0)</i>, derive both component phases and their ratio in a uniform field.</p><p><b>(c) (3 points)</b> Differentiate the nonuniform energies to obtain Stern-Gerlach forces and path entanglement.</p><p><b>(d) (3 points)</b> Specify coherent recombination and spin-echo conditions that can restore a phase signal.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Integrated time-evolution audit",
-   "prompt": "<p>A student claims that definite energy localizes a particle, a constant potential accelerates it, and spin precession occurs at <i>μ B/</i>ℏ.</p><p><b>(a) (3 points)</b> Diagnose the exact-rest localization, constant-potential force, and precession-frequency claims separately.</p><p><b>(b) (3 points)</b> Replace each claim with its correct amplitude or expectation-value equation.</p><p><b>(c) (3 points)</b> Derive explicit measurable predictions for packet translation, a one-arm constant-potential phase, and signed spin precession.</p><p><b>(d) (3 points)</b> Add finite localization, dephasing, and a potential gradient and state how all three ideal results change.</p>"
+   "prompt": "<p>A student claims that definite energy localizes a particle, a constant potential accelerates it, and spin precession occurs at <i>μ B/</i>ℏ.</p><p><b>(a) (3 points)</b> Diagnose the exact-rest localization, constant-potential force, and precession-frequency claims separately.</p><p><b>(b) (3 points)</b> Replace each claim with its correct amplitude or expectation-value equation.</p><p><b>(c) (3 points)</b> Derive explicit measurable predictions for packet translation, a one-arm constant-potential phase, and signed spin precession.</p><p><b>(d) (3 points)</b> Add finite localization, dephasing, and a potential gradient and state how all three ideal results change.</p>",
+   "section": "5"
   }
  ]
 });
