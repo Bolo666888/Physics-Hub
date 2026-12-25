@@ -716,25 +716,29 @@ Feynman.add('1-47', 'practice', {
    "id": "FRQ-17",
    "page": 17,
    "title": "Linearity and nonlinear failure",
-   "prompt": "<p><b>(a) (3 points)</b> Identify the small quantities discarded in deriving the linear acoustic equations.</p><p><b>(b) (3 points)</b> Explain why the sum of two linear solutions is also a solution.</p><p><b>(c) (3 points)</b> Describe how finite-amplitude compression can make a waveform steepen into a shock.</p><p><b>(d) (3 points)</b> Propose two measurements that would distinguish nonlinear distortion from ordinary attenuation.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Identify the small quantities discarded in deriving the linear acoustic equations.</p><p><b>(b) (3 points)</b> Explain why the sum of two linear solutions is also a solution.</p><p><b>(c) (3 points)</b> Describe how finite-amplitude compression can make a waveform steepen into a shock.</p><p><b>(d) (3 points)</b> Propose two measurements that would distinguish nonlinear distortion from ordinary attenuation.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Dispersion, attenuation, and spreading diagnosis",
-   "prompt": "<p><b>(a) (3 points)</b> Define dispersion, attenuation, and geometric spreading in operational terms.</p><p><b>(b) (3 points)</b> A pulse broadens but total measured spectral energy changes little. Identify the leading effect and justify it.</p><p><b>(c) (3 points)</b> A spherical wave's pressure amplitude falls by a factor of three when distance triples. Explain the result without invoking absorption.</p><p><b>(d) (3 points)</b> Design observations that distinguish material absorption from inverse-distance spreading.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define dispersion, attenuation, and geometric spreading in operational terms.</p><p><b>(b) (3 points)</b> A pulse broadens but total measured spectral energy changes little. Identify the leading effect and justify it.</p><p><b>(c) (3 points)</b> A spherical wave's pressure amplitude falls by a factor of three when distance triples. Explain the result without invoking absorption.</p><p><b>(d) (3 points)</b> Design observations that distinguish material absorption from inverse-distance spreading.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Experimental determination of sound speed and modulus",
-   "prompt": "<p><b>(a) (3 points)</b> Two microphones separated by <i>d=2.000 m</i> record a pulse delay <i>5.830 ms</i>. Find sound speed and an uncertainty estimate if distance uncertainty is <i>2 mm</i> and delay uncertainty is <i>5 μ s</i>.</p><p><b>(b) (3 points)</b> With density <i>1.205 kg m<sup>−3</sup></i>, infer the effective adiabatic bulk modulus.</p><p><b>(c) (3 points)</b> For dry air at <i>T=293 K</i>, use <i>γ=1.40</i> and <i>μ=0.02897 kg mol<sup>−1</sup></i> to compare the measured speed with the ideal-gas prediction; then list causes of discrepancy.</p><p><b>(d) (3 points)</b> Explain why multiple separations and both propagation directions improve the experiment.</p>"
+   "prompt": "<p>Two microphones are <span class=\"fl-inline\">2.000\\,\\mathrm m</span> apart along a pulse path and measure a delay of <span class=\"fl-inline\">5.830\\,\\mathrm{ms}</span>. Independent standard uncertainties are <span class=\"fl-inline\">2\\,\\mathrm{mm}</span> and <span class=\"fl-inline\">5\\,\\mu\\mathrm s</span>.</p><p><b>(a) (3 points)</b> Estimate the speed and its uncertainty.</p><p><b>(b) (3 points)</b> Infer the effective adiabatic modulus for density <span class=\"fl-inline\">1.205\\,\\mathrm{kg/m^3}</span>.</p><p><b>(c) (3 points)</b> Compare with dry air at <span class=\"fl-inline\">293\\,\\mathrm K</span> using <span class=\"fl-inline\">\\gamma=1.40</span>, <span class=\"fl-inline\">\\mu=0.02897\\,\\mathrm{kg/mol}</span> and <span class=\"fl-inline\">R=8.314\\,\\mathrm{J/(mol\\,K)}</span>. List possible discrepancies.</p><p><b>(d) (3 points)</b> Explain the benefits of multiple separations and both propagation directions.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Comprehensive wave-model synthesis",
-   "prompt": "<p><b>(a) (3 points)</b> Build a five-link explanation from molecular collisions to a propagating acoustic pressure signal.</p><p><b>(b) (3 points)</b> Derive the governing equation and its general one-dimensional solution in a uniform lossless medium.</p><p><b>(c) (3 points)</b> Connect a gas's thermodynamic state to speed and connect pressure measurement to particle velocity, density, intensity, and decibels.</p><p><b>(d) (3 points)</b> Give a structured validity audit for applying the model to a new acoustic problem.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Build a five-link explanation from molecular collisions to a propagating acoustic pressure signal.</p><p><b>(b) (3 points)</b> Derive the governing equation and its general one-dimensional solution in a uniform lossless medium.</p><p><b>(c) (3 points)</b> Connect a gas's thermodynamic state to speed and connect pressure measurement to particle velocity, density, intensity, and decibels.</p><p><b>(d) (3 points)</b> Give a structured validity audit for applying the model to a new acoustic problem.</p>",
+   "section": "3"
   }
  ],
  "reference": "<p>Use absolute temperature in kelvin.</p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p>"
