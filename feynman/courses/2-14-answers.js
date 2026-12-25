@@ -362,141 +362,141 @@ Feynman.add('2-14', 'answers', {
  "MCQ-37": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Oriented area gives both scale and direction. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>The area vector <span class=\"fl-inline\">\\mathbf S</span> is perpendicular to the loop and has magnitude equal to the enclosed area. The loop moment is <span class=\"fl-inline\">\\boldsymbol\\mu=I\\mathbf S</span>. Its units are <span class=\"fl-inline\">\\mathrm{A\\,m^2}</span>, consistent with torque <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf B</span>.</p>",
   "other": {
-   "B": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Oriented area gives both scale and direction. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Oriented area gives both scale and direction. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"Moment equals current times perimeter.\" That conflicts with the governing idea: Oriented area gives both scale and direction. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>A single loop with nonzero current and finite enclosed area has a nonzero moment.</p>",
+   "C": "<p>The directed area must be oriented consistently with the sense of the current.</p>",
+   "D": "<p>Current times perimeter has units of ampere meters and misses a length factor.</p>"
   }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Oriented area gives both scale and direction. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Curl the fingers of the right hand along conventional current. The thumb gives the moment direction. Reversing the current reverses this direction but leaves the loop area unchanged. The torque in a given external field therefore reverses as well.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Oriented area gives both scale and direction. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Oriented area gives both scale and direction. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"Moment equals current times perimeter.\" That conflicts with the governing idea: Oriented area gives both scale and direction. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The moment depends on both the current and the enclosed area of the loop.</p>",
+   "B": "<p>Changing the direction of a closed current reverses magnetic moment without destroying any charge.</p>",
+   "C": "<p>Current times perimeter has units of ampere meters and misses a length factor.</p>"
   }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 27,
-  "why": "<p>The leading far source property is magnetic moment. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>The common <span class=\"fl-inline\">1/R</span> contribution from a closed circuit cancels. The next term retains the enclosed oriented area through <span class=\"fl-inline\">\\boldsymbol\\mu=I\\mathbf S</span>. In the free-space gauge its direction is perpendicular to both the moment and the observation vector.</p>",
   "other": {
-   "B": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: The leading far source property is magnetic moment. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"It falls as <i>1/R</i> with a nonzero monopole term.\" That conflicts with the governing idea: The leading far source property is magnetic moment. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: The leading far source property is magnetic moment. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>This is the far-zone term of a particular source integral, with the observation distance large compared with loop size.</p>",
+   "C": "<p>The would-be inverse-distance term is proportional to the directed displacement around a closed loop and vanishes.</p>",
+   "D": "<p>At points off the moment axis the cross product is generally nonzero.</p>"
   }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 27,
-  "why": "<p>The leading far source property is magnetic moment. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>In the expression <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf R/R^3</span> the numerator has magnitude <span class=\"fl-inline\">\\mu R\\sin\\theta</span>. One power of distance cancels, giving a magnitude proportional to <span class=\"fl-inline\">\\sin\\theta/R^2</span>. At a fixed nonaxial angle, doubling distance divides this term by four.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: The leading far source property is magnetic moment. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: The leading far source property is magnetic moment. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"It falls as <i>1/R</i> with a nonzero monopole term.\" That conflicts with the governing idea: The leading far source property is magnetic moment. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The dipole term arises from a closed circulating current consistent with steady charge conservation.</p>",
+   "B": "<p>The moment contains current and loop area, and the potential also varies with observation distance and angle.</p>",
+   "C": "<p>The would-be inverse-distance term is proportional to the directed displacement around a closed loop and vanishes.</p>"
   }
  },
  "MCQ-41": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Curl adds an inverse length to dipole vector potential. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Away from the source the magnetic dipole term of the vector potential scales as <span class=\"fl-inline\">1/R^2</span>. Taking a curl introduces one more inverse length. At fixed angle the resulting magnetic field therefore scales as <span class=\"fl-inline\">1/R^3</span>.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Curl adds an inverse length to dipole vector potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"It is zero on the moment axis.\" That conflicts with the governing idea: Curl adds an inverse length to dipole vector potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Curl adds an inverse length to dipole vector potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The axial and equatorial fields are both nonzero for a dipole of nonzero moment.</p>",
+   "C": "<p>The potential can vanish on the axis while its spatial derivatives there produce a finite axial field.</p>",
+   "D": "<p>The dipole approximation requires a localized source and observation well beyond its size.</p>"
   }
  },
  "MCQ-42": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Curl adds an inverse length to dipole vector potential. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Use the dipole angular factor <span class=\"fl-inline\">3(\\boldsymbol\\mu\\cdot\\hat{\\mathbf R})\\hat{\\mathbf R}-\\boldsymbol\\mu</span>. On the axis it reduces to <span class=\"fl-inline\">2\\boldsymbol\\mu</span>. On the equator it is <span class=\"fl-inline\">-\\boldsymbol\\mu</span>. The radial factor is common at equal distances, giving a two-to-one magnitude ratio.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Curl adds an inverse length to dipole vector potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"It is zero on the moment axis.\" That conflicts with the governing idea: Curl adds an inverse length to dipole vector potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Curl adds an inverse length to dipole vector potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The field scales linearly with the dipole moment and falls as the inverse cube of distance.</p>",
+   "C": "<p>The potential can vanish on the axis while its spatial derivatives there produce a finite axial field.</p>",
+   "D": "<p>A steady circuit of conserved charge supplies the dipole moment and produces this spatial variation.</p>"
   }
  },
  "MCQ-43": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Source-free divergence and curl equations allow the same spatial solutions. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Both static fields contain the same direction factor <span class=\"fl-inline\">3(\\mathbf m\\cdot\\hat{\\mathbf R})\\hat{\\mathbf R}-\\mathbf m</span> divided by <span class=\"fl-inline\">R^3</span>, with the appropriate moment and physical constant. Both have twice the axial magnitude at the same radius as on the equator.</p>",
   "other": {
-   "A": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Source-free divergence and curl equations allow the same spatial solutions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Source-free divergence and curl equations allow the same spatial solutions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The analogy proves magnetic monopoles make an ordinary loop.\" That conflicts with the governing idea: Source-free divergence and curl equations allow the same spatial solutions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The comparison concerns the leading dipole fields outside localized sources in the static limit.</p>",
+   "B": "<p>The two fields can have matching angular dependence while both are nonzero.</p>",
+   "D": "<p>A current loop supplies the observed dipole field with no need for magnetic monopoles.</p>"
   }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Source-free divergence and curl equations allow the same spatial solutions. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>An electric dipole can consist of two opposite charges separated by a displacement. An ordinary magnetic dipole can be a closed current loop with an oriented area. Matching external angular patterns does not determine the internal sources uniquely.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Source-free divergence and curl equations allow the same spatial solutions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Source-free divergence and curl equations allow the same spatial solutions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The analogy proves magnetic monopoles make an ordinary loop.\" That conflicts with the governing idea: Source-free divergence and curl equations allow the same spatial solutions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The shape of the angular dependence is shared, but field strength depends on distance and moment magnitude.</p>",
+   "C": "<p>Separated electric charges and circulating electric current can both exist with conserved total charge.</p>",
+   "D": "<p>A current loop supplies the observed dipole field with no need for magnetic monopoles.</p>"
   }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Use <i>dV=S dℓ</i> and <i>I=jS</i>. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>For a thin wire, current density is nearly tangent to the circuit and the distance kernel changes little across the cross-section. Integrating the tangential current density over the section gives <span class=\"fl-inline\">I</span>. The remaining vector element is <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell'</span>.</p>",
   "other": {
-   "A": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Use <i>dV=S dℓ</i> and <i>I=jS</i>. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Use <i>dV=S dℓ</i> and <i>I=jS</i>. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The direction of the wire element can be discarded.\" That conflicts with the governing idea: Use <i>dV=S dℓ</i> and <i>I=jS</i>. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The wire must be thin on the distance scale over which the kernel varies, with a defined current direction.</p>",
+   "B": "<p>Cross-sectional integration gives the actual current, which can be nonzero around a closed loop.</p>",
+   "C": "<p>Replacing a directed tangent by a positive length would prevent opposite segments from cancelling correctly.</p>"
   }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Use <i>dV=S dℓ</i> and <i>I=jS</i>. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">dV'=dA'\\,d\\ell'</span> and perform the cross-sectional integral first. For a single steady circuit the result is <span class=\"fl-inline\">\\mathbf A=(\\mu_0 I/4\\pi)\\oint d\\boldsymbol\\ell'/R</span>. Each element keeps the tangent direction of the current.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Use <i>dV=S dℓ</i> and <i>I=jS</i>. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Use <i>dV=S dℓ</i> and <i>I=jS</i>. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The direction of the wire element can be discarded.\" That conflicts with the governing idea: Use <i>dV=S dℓ</i> and <i>I=jS</i>. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The same steady current passing through each successive section expresses continuity of charge.</p>",
+   "B": "<p>The line integral still depends on the current, path shape and distance from each element.</p>",
+   "D": "<p>Replacing a directed tangent by a positive length would prevent opposite segments from cancelling correctly.</p>"
   }
  },
  "MCQ-47": {
   "answer": "A",
   "page": 31,
-  "why": "<p>Define displacement from source to observation and keep cross-product order. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\mathbf R=\\mathbf r-\\mathbf r'</span> from source to observer, the gradient of <span class=\"fl-inline\">1/R</span> with respect to the observation point is <span class=\"fl-inline\">-\\hat{\\mathbf R}/R^2</span>. In the curl this vector crosses <span class=\"fl-inline\">d\\boldsymbol\\ell'</span>. Swapping the order absorbs the minus sign and gives the stated direction.</p>",
   "other": {
-   "B": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Define displacement from source to observation and keep cross-product order. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Define displacement from source to observation and keep cross-product order. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The correct order is always <b><i>R</i></b> <i>̂× d</i> <b><i>ℓ</i></b> <i>'</i>.\" That conflicts with the governing idea: Define displacement from source to observation and keep cross-product order. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>Both the source-to-observer displacement and the current direction fix the cross-product sign.</p>",
+   "C": "<p>A perpendicular element gives a maximal contribution at the same distance and current.</p>",
+   "D": "<p>The reversed order gives the opposite direction for a unit vector pointing from the source to the observer.</p>"
   }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 32,
-  "why": "<p>Define displacement from source to observation and keep cross-product order. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>The cross product has magnitude <span class=\"fl-inline\">d\\ell'\\sin\\theta</span>. A parallel or antiparallel source element has <span class=\"fl-inline\">\\sin\\theta=0</span> and gives no field at that observation point. Other elements of the same circuit can still contribute.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Define displacement from source to observation and keep cross-product order. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The correct order is always <b><i>R</i></b> <i>̂× d</i> <b><i>ℓ</i></b> <i>'</i>.\" That conflicts with the governing idea: Define displacement from source to observation and keep cross-product order. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Define displacement from source to observation and keep cross-product order. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The full contribution scales with current and inverse distance squared as well as the angle factor.</p>",
+   "C": "<p>The reversed order gives the opposite direction for a unit vector pointing from the source to the observer.</p>",
+   "D": "<p>The geometric cancellation of a cross product requires no change of current along the wire.</p>"
   }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 33,
-  "why": "<p>Both follow from the same steady-current Maxwell equations. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Take the curl of the vector potential integral with respect to the observation coordinate. The current element is independent of that coordinate. Differentiating just the inverse distance produces the cross product and inverse-square factor of the Biot–Savart law.</p>",
   "other": {
-   "A": "<p>This option says \"Biot-Savart makes vector potential physically meaningless.\" That conflicts with the governing idea: Both follow from the same steady-current Maxwell equations. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Both follow from the same steady-current Maxwell equations. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Both follow from the same steady-current Maxwell equations. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>An alternative way to compute the field leaves the vector potential useful for flux and symmetry calculations.</p>",
+   "B": "<p>Equivalence here assumes a consistent magnetostatic source, geometry and boundary description.</p>",
+   "C": "<p>A nonzero current loop gives a nonzero axial field by either route.</p>"
   }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 33,
-  "why": "<p>Both follow from the same steady-current Maxwell equations. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>On the axis of a circular loop the transverse Biot–Savart contributions cancel in pairs, leaving a simple field integral. For a solenoid with known confined flux the circulation of the potential may be easier. Both methods predict the same magnetic field with compatible boundary data.</p>",
   "other": {
-   "B": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Both follow from the same steady-current Maxwell equations. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"Biot-Savart makes vector potential physically meaningless.\" That conflicts with the governing idea: Both follow from the same steady-current Maxwell equations. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Both follow from the same steady-current Maxwell equations. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>Both calculations describe the same steady charge flow through the same complete circuit.</p>",
+   "C": "<p>An alternative way to compute the field leaves the vector potential useful for flux and symmetry calculations.</p>",
+   "D": "<p>Geometry determines which integrals simplify, and the field still changes with current and position.</p>"
   }
  },
  "FRQ-01": {

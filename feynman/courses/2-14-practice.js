@@ -435,156 +435,170 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>Which statement about magnetic moment is correct?</p>",
+   "prompt": "<p>Which expression gives the magnetic dipole moment of a single planar current loop?</p>",
    "choices": [
-    "<b><i>μ</i></b> <i>=I</i> <b><i>S</i></b> for a planar loop.",
+    "<span class=\"fl-inline\">\\boldsymbol\\mu=I\\mathbf S</span> for a planar loop with oriented area <span class=\"fl-inline\">\\mathbf S</span>.",
     "The result is zero for every current and observation point.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "Moment equals current times perimeter."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: <b><i>μ</i></b> <i>=I</i> <b><i>S</i></b> for a planar loop.</p>",
+   "prompt": "<p><span class=\"fl-inline\">\\boldsymbol\\mu=I\\mathbf S</span> for a planar loop with oriented area <span class=\"fl-inline\">\\mathbf S</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of current, distance, and source geometry.",
     "The conclusion requires electric charge to be destroyed.",
     "Moment equals current times perimeter.",
     "Reversing current reverses the moment."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>Which statement about dipole vector potential is correct?</p>",
+   "prompt": "<p>Far from a small steady current loop, what is the dipole term of the free-space vector potential?</p>",
    "choices": [
-    "<b><i>A</i></b><i><sub>dip</sub>=(μ<sub>0</sub>/4π)(</i> <b><i>μ</i></b> <i>×</i> <b><i>R</i></b> <i>/R<sup>3</sup>)</i>.",
+    "<span class=\"fl-inline\">\\displaystyle\\mathbf A_{\\rm dip}=\\frac{\\mu_0}{4\\pi}\\frac{\\boldsymbol\\mu\\times\\mathbf R}{R^3}</span>.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "It falls as <i>1/R</i> with a nonzero monopole term.",
     "The result is zero for every current and observation point."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: <b><i>A</i></b><i><sub>dip</sub>=(μ<sub>0</sub>/4π)(</i> <b><i>μ</i></b> <i>×</i> <b><i>R</i></b> <i>/R<sup>3</sup>)</i>.</p>",
+   "prompt": "<p><span class=\"fl-inline\">\\displaystyle\\mathbf A_{\\rm dip}=\\frac{\\mu_0}{4\\pi}\\frac{\\boldsymbol\\mu\\times\\mathbf R}{R^3}</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion requires electric charge to be destroyed.",
     "The result must be independent of current, distance, and source geometry.",
     "It falls as <i>1/R</i> with a nonzero monopole term.",
-    "It falls as <i>1/R<sup>2</sup></i> away from the loop."
-   ]
+    "Its magnitude falls as <span class=\"fl-inline\">1/R^2</span> at a fixed nonaxial angle."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>Which statement about dipole magnetic field is correct?</p>",
+   "prompt": "<p>How does the magnetic field of a localized dipole vary with distance at fixed angle in the far zone of a static source?</p>",
    "choices": [
     "The result is zero for every current and observation point.",
-    "Dipole magnetic field falls as <i>1/R<sup>3</sup></i>.",
+    "The static dipole magnetic field falls as <span class=\"fl-inline\">1/R^3</span> at fixed angle.",
     "It is zero on the moment axis.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Dipole magnetic field falls as <i>1/R<sup>3</sup></i>.</p>",
+   "prompt": "<p>At the same large radius from a steady magnetic dipole, how do the field magnitudes on the moment axis and in the equatorial plane compare?</p>",
    "choices": [
     "The result must be independent of current, distance, and source geometry.",
     "The same-radius axial magnitude is twice the equatorial magnitude.",
     "It is zero on the moment axis.",
     "The conclusion requires electric charge to be destroyed."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 14,
-   "prompt": "<p>Which statement about electric-magnetic dipole analogy is correct?</p>",
+   "prompt": "<p>How do the far fields of a static electric dipole and a magnetic dipole compare?</p>",
    "choices": [
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "The result is zero for every current and observation point.",
     "Far from sources, electric and magnetic dipole fields share an angular form.",
     "The analogy proves magnetic monopoles make an ordinary loop."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Far from sources, electric and magnetic dipole fields share an angular form.</p>",
+   "prompt": "<p>The static electric and magnetic dipole fields share their angular form far from the source. What can we infer about their physical origins?</p>",
    "choices": [
     "The result must be independent of current, distance, and source geometry.",
     "Their source mechanisms remain charge separation and current circulation respectively.",
     "The conclusion requires electric charge to be destroyed.",
     "The analogy proves magnetic monopoles make an ordinary loop."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>Which statement about thin-circuit reduction is correct?</p>",
+   "prompt": "<p>What replaces a volume element of current in the thin-wire approximation?</p>",
    "choices": [
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "The result is zero for every current and observation point.",
     "The direction of the wire element can be discarded.",
-    "For a fine wire, <b><i>j</i></b> <i>dV=I d</i> <b><i>ℓ</i></b>."
-   ]
+    "For a thin wire the cross-section reduces <span class=\"fl-inline\">\\mathbf j\\,dV'</span> to <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell'</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: For a fine wire, <b><i>j</i></b> <i>dV=I d</i> <b><i>ℓ</i></b>.</p>",
+   "prompt": "<p>For a thin wire the cross-section reduces <span class=\"fl-inline\">\\mathbf j\\,dV'</span> to <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell'</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion requires electric charge to be destroyed.",
     "The result must be independent of current, distance, and source geometry.",
     "The volume integral becomes a directed line integral.",
     "The direction of the wire element can be discarded."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>Which statement about Biot-Savart direction is correct?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">\\hat{\\mathbf R}</span> point from a wire element to the observation point and <span class=\"fl-inline\">d\\boldsymbol\\ell'</span> follow the current. Which cross product gives the direction of its Biot–Savart contribution?</p>",
    "choices": [
-    "<i>d</i> <b><i>B</i></b> <i>∝ d</i> <b><i>ℓ</i></b> <i>'×</i> <b><i>R</i></b> <i>̂</i>.",
+    "The Biot–Savart direction is given by <span class=\"fl-inline\">d\\boldsymbol\\ell'\\times\\hat{\\mathbf R}</span> for a unit vector from source to observer.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "The result is zero for every current and observation point.",
-    "The correct order is always <b><i>R</i></b> <i>̂× d</i> <b><i>ℓ</i></b> <i>'</i>."
-   ]
+    "The required order is <span class=\"fl-inline\">\\hat{\\mathbf R}\\times d\\boldsymbol\\ell'</span>."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-48",
    "page": 15,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: <i>d</i> <b><i>B</i></b> <i>∝ d</i> <b><i>ℓ</i></b> <i>'×</i> <b><i>R</i></b> <i>̂</i>.</p>",
+   "prompt": "<p>The Biot–Savart direction is given by <span class=\"fl-inline\">d\\boldsymbol\\ell'\\times\\hat{\\mathbf R}</span> for a unit vector from source to observer. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of current, distance, and source geometry.",
     "A collinear source element contributes zero at that point.",
-    "The correct order is always <b><i>R</i></b> <i>̂× d</i> <b><i>ℓ</i></b> <i>'</i>.",
+    "The required order is <span class=\"fl-inline\">\\hat{\\mathbf R}\\times d\\boldsymbol\\ell'</span>.",
     "The conclusion requires electric charge to be destroyed."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
    "page": 16,
-   "prompt": "<p>Which statement about method selection is correct?</p>",
+   "prompt": "<p>How are the vector-potential method and the Biot–Savart law related for localized steady currents in vacuum?</p>",
    "choices": [
     "Biot-Savart makes vector potential physically meaningless.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "The result is zero for every current and observation point.",
     "Vector-potential and Biot-Savart routes are equivalent in magnetostatics."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Vector-potential and Biot-Savart routes are equivalent in magnetostatics.</p>",
+   "prompt": "<p>Vector-potential and Biot-Savart routes are equivalent in magnetostatics. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The simpler route depends on geometry and available symmetry.",
     "The conclusion requires electric charge to be destroyed.",
     "Biot-Savart makes vector potential physically meaningless.",
     "The result must be independent of current, distance, and source geometry."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "FRQ-01",
