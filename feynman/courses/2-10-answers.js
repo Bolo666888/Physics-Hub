@@ -2,52 +2,52 @@ Feynman.add('2-10', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Relative permittivity multiplies the charge-to-voltage ratio for fixed geometry.</p>"
+  "why": "<p>In the ideal plate model the vacuum capacitance is <span class=\"fl-inline\">C_0=\\epsilon_0A/d</span>. Replacing vacuum everywhere by a uniform dielectric changes the permittivity to <span class=\"fl-inline\">\\kappa\\epsilon_0</span> with no change in <span class=\"fl-inline\">A</span> or <span class=\"fl-inline\">d</span>. Thus <span class=\"fl-inline\">C/C_0=\\kappa</span>. This ratio does not depend on whether a source remains connected.</p>"
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The stated claim substitutes '<i>C=C<sub>0</sub>/κ</i>' for the valid conclusion '<i>C=κ C<sub>0</sub></i>.' relative permittivity multiplies the charge-to-voltage ratio for fixed geometry.</p>"
+  "why": "<p>The measured capacitance is the free charge divided by voltage. With a vacuum value <span class=\"fl-inline\">2.0\\,\\mathrm{nF}</span> and a filled value <span class=\"fl-inline\">8.0\\,\\mathrm{nF}</span>, the ratio is <span class=\"fl-inline\">8.0/2.0=4.0</span>. Taking the reciprocal would imply a smaller capacitance despite the measured increase.</p>"
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Fixed free charge and increased capacitance require voltage to decrease by the same factor.</p>"
+  "why": "<p>Disconnecting the source fixes the free charge <span class=\"fl-inline\">Q_0</span> on each plate in magnitude. After insertion the capacitance is <span class=\"fl-inline\">\\kappa C_0</span>, so</p><span class=\"fl-display\">V=\\frac{Q_0}{\\kappa C_0}=\\frac{V_0}{\\kappa}.</span><p>The polarization lowers the field in the gap for the same free charge. A connected ideal voltage source would impose a different constraint.</p>"
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The stated claim substitutes 'It rises to <i>κ V<sub>0</sub></i>.' for the valid conclusion 'It falls to <i>V<sub>0</sub>/κ</i>..' fixed free charge and increased capacitance require voltage to decrease by the same factor.</p>"
+  "why": "<p>The free charge has no conducting path off the isolated plates. Tripling the capacitance therefore divides <span class=\"fl-inline\">V=Q/C</span> by three. The charge is unchanged and the voltage is <span class=\"fl-inline\">18/3=6\\,\\mathrm V</span>.</p>"
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The source supplies charge because <i>Q=CV</i> and capacitance rises at controlled voltage.</p>"
+  "why": "<p>The source holds <span class=\"fl-inline\">V_0</span> fixed and supplies extra free charge. The new plate charge is <span class=\"fl-inline\">Q=\\kappa C_0V_0=\\kappa Q_0</span>. The additional free charge came through the wire. Bound charge on the dielectric comes from polarization.</p>"
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The stated claim substitutes 'It falls to <i>Q<sub>0</sub>/κ</i>.' for the valid conclusion 'It rises to <i>κ Q<sub>0</sub></i>..' the source supplies charge because <i>Q=CV</i> and capacitance rises at controlled voltage.</p>"
+  "why": "<p>The original charge is <span class=\"fl-inline\">C_0V=10\\,\\mathrm{nC}</span>. Complete filling at fixed voltage brings it to <span class=\"fl-inline\">4C_0V=40\\,\\mathrm{nC}</span>. Subtract the initial charge to find the transferred amount, <span class=\"fl-inline\">30\\,\\mathrm{nC}</span>.</p>"
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>At fixed charge <i>U=Q<sup>2</sup>/(2C)</i>, so multiplying capacitance by <i>κ</i> divides energy by <i>κ</i>.</p>"
+  "why": "<p>Use the energy in terms of free charge because the capacitor is isolated. The capacitance grows by <span class=\"fl-inline\">\\kappa</span>, so</p><span class=\"fl-display\">U=\\frac{Q_0^2}{2\\kappa C_0}=\\frac{U_0}{\\kappa}.</span><p>In <span class=\"fl-inline\">CV^2/2</span> the voltage falls by <span class=\"fl-inline\">\\kappa</span> while the capacitance rises by <span class=\"fl-inline\">\\kappa</span>. Both energy formulas give the same result.</p>"
  },
  "MCQ-08": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The stated claim substitutes 'It rises to <i>κ U<sub>0</sub></i>.' for the valid conclusion 'It falls to <i>U<sub>0</sub>/κ</i>..' at fixed charge <i>U=Q<sup>2</sup>/(2C)</i>, so multiplying capacitance by <i>κ</i> divides energy by <i>κ</i>.</p>"
+  "why": "<p>At fixed charge doubling <span class=\"fl-inline\">C</span> halves the stored energy to <span class=\"fl-inline\">6.0\\,\\mu\\mathrm J</span>. The decrease of <span class=\"fl-inline\">6.0\\,\\mu\\mathrm J</span> can be delivered as mechanical work by the field during a slow, lossless insertion. No electrical energy crosses the disconnected terminals.</p>"
  },
  "MCQ-09": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Relative permittivity is dimensionless but is a constitutive response measured under specified conditions.</p>"
+  "why": "<p>Relative permittivity is a ratio to the vacuum permittivity and has no units. Treating it as one constant is an approximation for a specified material regime. Anisotropy can make the response depend on direction. Nonlinear or dispersive response can make a single scalar measured under one condition inadequate elsewhere.</p>"
  },
  "MCQ-10": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The stated claim substitutes 'It is one universal scalar for a material under all conditions.' for the valid conclusion 'It can depend on frequency, temperature, direction, and field strength..' relative permittivity is dimensionless but is a constitutive response measured under specified conditions.</p>"
+  "why": "<p>Compare the filled-to-vacuum ratios with all other settings matched. The two reproducible values are evidence of a directional response in the material. In a linear anisotropic crystal a tensor can relate field and displacement, so a single scalar cannot in general describe every orientation.</p>"
  },
  "MCQ-11": {
   "answer": "A",

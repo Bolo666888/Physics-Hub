@@ -3,112 +3,122 @@ Feynman.add('2-10', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>A linear dielectric completely fills a capacitor. How does its capacitance compare with vacuum?</p>",
+   "prompt": "<p>A homogeneous linear dielectric of relative permittivity <span class=\"fl-inline\">\\kappa</span> completely fills the field region of a capacitor of vacuum capacitance <span class=\"fl-inline\">C_0</span>. The geometry stays fixed. What capacitance results?</p>",
    "choices": [
-    "<i>C=C<sub>0</sub>/κ</i>",
-    "<i>C=κ C<sub>0</sub></i>",
-    "<i>C=C<sub>0</sub></i> for every material",
-    "<i>C=κ<sup>2</sup>C<sub>0</sub></i>"
-   ]
+    "<span class=\"fl-inline\">C=C_0/\\kappa</span>",
+    "<span class=\"fl-inline\">C=\\kappa C_0</span>",
+    "<span class=\"fl-inline\">C=C_0</span> for every material",
+    "<span class=\"fl-inline\">C=\\kappa^2 C_0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>A student analyzing dielectric capacitance claims: '<i>C=C<sub>0</sub>/κ</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>With unchanged plate geometry, a capacitor measures <span class=\"fl-inline\">2.0\\,\\mathrm{nF}</span> in vacuum and <span class=\"fl-inline\">8.0\\,\\mathrm{nF}</span> when completely filled by a linear dielectric. What is the relative permittivity?</p>",
    "choices": [
-    "The claim fails because relative permittivity multiplies the charge-to-voltage ratio for fixed geometry",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">4.0</span>",
+    "<span class=\"fl-inline\">0.25</span>",
+    "<span class=\"fl-inline\">6.0</span>",
+    "<span class=\"fl-inline\">16</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>A dielectric fills an isolated charged capacitor. What happens to voltage?</p>",
+   "prompt": "<p>A dielectric of <span class=\"fl-inline\">\\kappa&gt;1</span> completely fills an isolated charged capacitor without leakage. What happens to its voltage magnitude?</p>",
    "choices": [
-    "It rises to <i>κ V<sub>0</sub></i>.",
-    "It falls to <i>V<sub>0</sub>/κ</i>.",
+    "It rises to <span class=\"fl-inline\">\\kappa V_0</span>.",
+    "It falls to <span class=\"fl-inline\">V_0/\\kappa</span>.",
     "It remains fixed because charge is fixed.",
     "It becomes zero for every dielectric."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>A student analyzing isolated capacitor claims: 'It rises to <i>κ V<sub>0</sub></i>.' Which assessment is most precise?</p>",
+   "prompt": "<p>An isolated capacitor initially at <span class=\"fl-inline\">18\\,\\mathrm V</span> is filled by a linear dielectric of <span class=\"fl-inline\">\\kappa=3</span>. Which final voltage and free plate charge magnitude are consistent with no leakage?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because fixed free charge and increased capacitance require voltage to decrease by the same factor"
-   ]
+    "<span class=\"fl-inline\">54\\,\\mathrm V,\\ Q_0</span>",
+    "<span class=\"fl-inline\">18\\,\\mathrm V,\\ 3Q_0</span>",
+    "<span class=\"fl-inline\">6\\,\\mathrm V,\\ Q_0/3</span>",
+    "<span class=\"fl-inline\">6\\,\\mathrm V,\\ Q_0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>A voltage source remains attached while dielectric fills the capacitor. What happens to free plate charge?</p>",
+   "prompt": "<p>An ideal voltage source stays connected while a linear dielectric of <span class=\"fl-inline\">\\kappa&gt;1</span> fills the capacitor. What happens to the free plate charge magnitude?</p>",
    "choices": [
-    "It rises to <i>κ Q<sub>0</sub></i>.",
-    "It falls to <i>Q<sub>0</sub>/κ</i>.",
+    "It rises to <span class=\"fl-inline\">\\kappa Q_0</span>.",
+    "It falls to <span class=\"fl-inline\">Q_0/\\kappa</span>.",
     "It remains fixed.",
     "It becomes bound charge only."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A student analyzing fixed-voltage capacitor claims: 'It falls to <i>Q<sub>0</sub>/κ</i>.' Which assessment is most precise?</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">2.0\\,\\mathrm{nF}</span> capacitor stays at <span class=\"fl-inline\">5.0\\,\\mathrm V</span> while a dielectric of <span class=\"fl-inline\">\\kappa=4</span> fills it. How much additional positive free charge is supplied to the positive plate?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because the source supplies charge because <i>Q=CV</i> and capacitance rises at controlled voltage",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">2.5\\,\\mathrm{nC}</span>",
+    "<span class=\"fl-inline\">30\\,\\mathrm{nC}</span>",
+    "<span class=\"fl-inline\">40\\,\\mathrm{nC}</span>",
+    "<span class=\"fl-inline\">10\\,\\mathrm{nC}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>How does stored field energy change when dielectric fills an isolated capacitor?</p>",
+   "prompt": "<p>How does stored electrostatic energy change when a linear dielectric with <span class=\"fl-inline\">\\kappa&gt;1</span> completely fills an isolated charged capacitor?</p>",
    "choices": [
-    "It rises to <i>κ U<sub>0</sub></i>.",
-    "It remains <i>U<sub>0</sub></i>.",
-    "It falls to <i>U<sub>0</sub>/κ</i>.",
-    "It falls to <i>U<sub>0</sub>/κ<sup>2</sup></i>."
-   ]
+    "It rises to <span class=\"fl-inline\">\\kappa U_0</span>.",
+    "It remains <span class=\"fl-inline\">U_0</span>.",
+    "It falls to <span class=\"fl-inline\">U_0/\\kappa</span>.",
+    "It falls to <span class=\"fl-inline\">U_0/\\kappa^2</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>A student analyzing fixed-charge energy claims: 'It rises to <i>κ U<sub>0</sub></i>.' Which assessment is most precise?</p>",
+   "prompt": "<p>A charged capacitor stores <span class=\"fl-inline\">12\\,\\mu\\mathrm J</span> when disconnected. Filling it with a dielectric doubles its capacitance. Under ideal lossless conditions what are the final stored energy and the mechanical work delivered by the field?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because at fixed charge <i>U=Q<sup>2</sup>/(2C)</i>, so multiplying capacitance by <i>κ</i> divides energy by <i>κ</i>"
-   ]
+    "<span class=\"fl-inline\">24\\,\\mu\\mathrm J</span> and <span class=\"fl-inline\">-12\\,\\mu\\mathrm J</span>",
+    "<span class=\"fl-inline\">12\\,\\mu\\mathrm J</span> and zero",
+    "<span class=\"fl-inline\">3\\,\\mu\\mathrm J</span> and <span class=\"fl-inline\">9\\,\\mu\\mathrm J</span>",
+    "<span class=\"fl-inline\">6\\,\\mu\\mathrm J</span> and <span class=\"fl-inline\">6\\,\\mu\\mathrm J</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Which statement about <i>κ</i> is most accurate?</p>",
+   "prompt": "<p>Which statement about relative permittivity <span class=\"fl-inline\">\\kappa</span> is most accurate?</p>",
    "choices": [
     "It is one universal scalar for a material under all conditions.",
     "It must be less than one for ordinary passive static matter.",
     "It can depend on frequency, temperature, direction, and field strength.",
     "It has units of farads per metre."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>A student analyzing dielectric constant scope claims: 'It is one universal scalar for a material under all conditions.' Which assessment is most precise?</p>",
+   "prompt": "<p>A crystal fills the same capacitor in two orientations. At the same temperature and frequency, the measured capacitance ratios to vacuum are <span class=\"fl-inline\">4</span> and <span class=\"fl-inline\">6</span>, with negligible experimental error. What is the most direct inference?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because relative permittivity is dimensionless but is a constitutive response measured under specified conditions",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "Relative permittivity must be the dimensioned difference between the capacitances.",
+    "The response depends on orientation and may require a permittivity tensor.",
+    "A single scalar of <span class=\"fl-inline\">5</span> predicts both orientations exactly.",
+    "The free charge must have been held fixed in only one measurement."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
