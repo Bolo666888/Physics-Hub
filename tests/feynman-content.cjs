@@ -134,6 +134,9 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         if (solution.other) assert(!Object.hasOwn(solution.other, solution.answer), id);
       } else {
         assert(!q.choices && !solution.answer, id);
+        if (solution.why.includes('<b>(b)</b>')) {
+          assert(solution.why.includes('<b>(a)</b>'), id + ' missing first solution label');
+        }
         if (q.id === 'Extension') extensions++;
         else frq++;
       }
