@@ -6,8 +6,8 @@ Feynman.add('1-13', 'practice', {
    "prompt": "<p>A ball falls without air resistance through a small height near Earth. Which quantity remains constant?</p>",
    "choices": [
     "<i>mgh</i> alone",
-    "<i>(1)/(2)mv<sup>2</sup></i> alone",
-    "<i>(1)/(2)mv<sup>2</sup>+mgh</i>",
+    "<span class=\"fl-inline\">\\tfrac12mv^2</span> alone",
+    "<span class=\"fl-inline\">\\tfrac12mv^2+mgh</span>",
     "<i>v+h</i>"
    ],
    "section": "1"
@@ -221,8 +221,8 @@ Feynman.add('1-13', 'practice', {
    "page": 7,
    "prompt": "<p>The potential energy of an ideal spring displaced by <i>x</i> from equilibrium is</p>",
    "choices": [
-    "<i>(1)/(2)kx<sup>2</sup></i>",
-    "<i>-(1)/(2)kx<sup>2</sup></i>",
+    "<span class=\"fl-inline\">\\tfrac12kx^2</span>",
+    "<span class=\"fl-inline\">-\\tfrac12kx^2</span>",
     "<i>kx</i>",
     "<i>-kx</i>"
    ],
@@ -604,7 +604,7 @@ Feynman.add('1-13', 'practice', {
    "id": "FRQ-01",
    "page": 15,
    "title": "Energy of a falling body",
-   "prompt": "<p>A <i>0.80 kg</i> ball is released from rest <i>20.0 m</i> above a chosen zero level. Air resistance is negligible.</p><p><b>(a)</b> Starting from <i>T=(1)/(2)mv<sup>2</sup></i> and Newton's second law, derive <i>d(T+mgh)/dt=0</i> for upward coordinate <i>h</i>. [2 points]</p><p><b>(b)</b> Find the ball's speed and kinetic energy after it has fallen <i>12.0 m</i>. [3 points]</p><p><b>(c)</b> Repeat the energy calculation using a potential reference <i>U=0</i> at the release point, and show that the physical speed is unchanged. [3 points]</p><p><b>(d)</b> If measured speed is <i>14.8 m/s</i>, estimate the mechanical energy converted to other forms and discuss two plausible causes or measurement limitations. [4 points]</p>",
+   "prompt": "<p>A <i>0.80 kg</i> ball is released from rest <i>20.0 m</i> above a chosen zero level. Air resistance is negligible.</p><p><b>(a)</b> Starting from <span class=\"fl-inline\">T=\\tfrac12mv^2</span> and Newton's second law, derive <i>d(T+mgh)/dt=0</i> for upward coordinate <i>h</i>. [2 points]</p><p><b>(b)</b> Find the ball's speed and kinetic energy after it has fallen <i>12.0 m</i>. [3 points]</p><p><b>(c)</b> Repeat the energy calculation using a potential reference <i>U=0</i> at the release point, and show that the physical speed is unchanged. [3 points]</p><p><b>(d)</b> If measured speed is <i>14.8 m/s</i>, estimate the mechanical energy converted to other forms and discuss two plausible causes or measurement limitations. [4 points]</p>",
    "section": "1"
   },
   {
@@ -653,7 +653,7 @@ Feynman.add('1-13', 'practice', {
    "id": "FRQ-08",
    "page": 16,
    "title": "Spring energy",
-   "prompt": "<p>A <i>1.20 kg</i> block on a frictionless surface is attached to a spring with <i>k=180 N/m</i>. It is released from rest at <i>x=0.240 m</i>.</p><p><b>(a)</b> Derive <i>U<sub>s</sub>=(1)/(2)kx<sup>2</sup></i> from <i>F=-kx</i>. [2 points]</p><p><b>(b)</b> Calculate total mechanical energy and maximum speed. [3 points]</p><p><b>(c)</b> Find the speed at <i>x=0.100 m</i>. [3 points]</p><p><b>(d)</b> Sketch or describe <i>T(x)</i>, <i>U(x)</i>, and total energy from <i>-A</i> to <i>+A</i>; identify turning points and explain how damping would change the graph over successive cycles. [4 points]</p>",
+   "prompt": "<p>A <i>1.20 kg</i> block on a frictionless surface is attached to a spring with <i>k=180 N/m</i>. It is released from rest at <i>x=0.240 m</i>.</p><p><b>(a)</b> Derive <span class=\"fl-inline\">U_s=\\tfrac12kx^2</span> from <i>F=-kx</i>. [2 points]</p><p><b>(b)</b> Calculate total mechanical energy and maximum speed. [3 points]</p><p><b>(c)</b> Find the speed at <i>x=0.100 m</i>. [3 points]</p><p><b>(d)</b> Sketch or describe <i>T(x)</i>, <i>U(x)</i>, and total energy from <i>-A</i> to <i>+A</i>; identify turning points and explain how damping would change the graph over successive cycles. [4 points]</p>",
    "section": "2"
   },
   {
@@ -737,7 +737,7 @@ Feynman.add('1-13', 'practice', {
    "id": "FRQ-20",
    "page": 19,
    "title": "Conservation-law synthesis and model audit",
-   "prompt": "<p>A student writes: \"Energy is always <i>mgh+(1)/(2)mv<sup>2</sup></i>; every force has a potential; zero field means zero potential; and every body acts like a point mass.\"</p><p><b>(a)</b> Identify two false statements or missing qualifications. [2 points]</p><p><b>(b)</b> Rewrite the student's method as a correct decision sequence involving system, stores, transfers, force conservativeness, reference, and symmetry. [3 points]</p><p><b>(c)</b> Apply the corrected reasoning qualitatively to a sliding block, a spring oscillator, an orbit, and a test mass inside a shell. [3 points]</p><p><b>(d)</b> Design one laboratory investigation of energy conservation that includes measurements, a graph, uncertainty, a model comparison, and at least two limitations. [4 points]</p>",
+   "prompt": "<p>A student writes: \"Energy is always <span class=\"fl-inline\">mgh+\\tfrac12mv^2</span>; every force has a potential; zero field means zero potential; and every body acts like a point mass.\"</p><p><b>(a)</b> Identify two false statements or missing qualifications. [2 points]</p><p><b>(b)</b> Rewrite the student's method as a correct decision sequence involving system, stores, transfers, force conservativeness, reference, and symmetry. [3 points]</p><p><b>(c)</b> Apply the corrected reasoning qualitatively to a sliding block, a spring oscillator, an orbit, and a test mass inside a shell. [3 points]</p><p><b>(d)</b> Design one laboratory investigation of energy conservation that includes measurements, a graph, uncertainty, a model comparison, and at least two limitations. [4 points]</p>",
    "section": "3"
   }
  ],

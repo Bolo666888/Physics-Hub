@@ -2,17 +2,17 @@ Feynman.add('1-13', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>With uniform gravity and no drag, gravity is conservative and <i>(1)/(2)mv<sup>2</sup>+mgh</i> stays constant.</p><p><b>Diagnostic idea:</b> One energy store decreases by exactly the amount the other increases; neither store alone is conserved.</p>",
+  "why": "<p>With uniform gravity and no drag, gravity is conservative and <span class=\"fl-inline\">\\tfrac12mv^2+mgh</span> stays constant.</p><p><b>Diagnostic idea:</b> One energy store decreases by exactly the amount the other increases; neither store alone is conserved.</p>",
   "other": {
    "A": "<p>As the ball falls, height and <i>mgh</i> decrease, so gravitational potential energy alone is not constant.</p>",
-   "B": "<p>The ball speeds up, making <i>(1)/(2)mv<sup>2</sup></i> increase.</p>",
+   "B": "<p>The ball speeds up, making <span class=\"fl-inline\">\\tfrac12mv^2</span> increase.</p>",
    "D": "<p>Velocity and height have different units and cannot form an energy conservation sum.</p>"
   }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Differentiating <i>T=(1)/(2)m</i><b><i>v</i></b><i>·</i><b><i>v</i></b> and using <i>m d</i><b><i>v</i></b><i>/dt=</i><b><i>F</i></b><i><sub>net</sub></i> gives <i>dT/dt=</i><b><i>F</i></b><i><sub>net</sub>·</i><b><i>v</i></b>.</p><p><b>Diagnostic idea:</b> The dot product selects the force component that changes speed.</p>",
+  "why": "<p>Differentiating <span class=\"fl-inline\">T=\\tfrac12m\\mathbf v\\cdot\\mathbf v</span> and using <i>m d</i><b><i>v</i></b><i>/dt=</i><b><i>F</i></b><i><sub>net</sub></i> gives <i>dT/dt=</i><b><i>F</i></b><i><sub>net</sub>·</i><b><i>v</i></b>.</p><p><b>Diagnostic idea:</b> The dot product selects the force component that changes speed.</p>",
   "other": {
    "B": "<p>Force divided by speed has neither power units nor the correct direction dependence.</p>",
    "C": "<p>A cross product is a vector, whereas energy rate is a scalar; it also vanishes for a parallel force when power should be largest.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Work is the signed area, <i>(1)/(2)(4.0)(10)=20 N m=20 J</i>.</p><p><b>Diagnostic idea:</b> Force-position area is work; force-time area would instead be impulse.</p>",
+  "why": "<p>Work is the signed area, <span class=\"fl-inline\">\\tfrac12(4.0)(10)=20\\,\\mathrm{N\\,m}=20\\,\\mathrm J</span>.</p><p><b>Diagnostic idea:</b> Force-position area is work; force-time area would instead be impulse.</p>",
   "other": {
    "A": "<p>Base times height gives the enclosing rectangle, twice the triangular area.</p>",
    "B": "<p>Dividing height by base produces a slope, not work.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Integrating <i>F=-kx</i> gives <i>U=(1)/(2)kx<sup>2</sup>+C</i>; choosing zero at equilibrium sets <i>C=0</i>.</p><p><b>Diagnostic idea:</b> Potential is quadratic because work integrates a force linear in displacement.</p>",
+  "why": "<p>Integrating <i>F=-kx</i> gives <span class=\"fl-inline\">U=\\tfrac12kx^2+C</span>; choosing zero at equilibrium sets <i>C=0</i>.</p><p><b>Diagnostic idea:</b> Potential is quadratic because work integrates a force linear in displacement.</p>",
   "other": {
    "B": "<p>Its derivative would produce <i>F=+kx</i>, the wrong direction.</p>",
    "C": "<p><i>kx</i> has force units, not energy units.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-20": {
   "answer": "B",
   "page": 7,
-  "why": "<p><i>(1)/(2)kA<sup>2</sup>=(1)/(2)mv<sup>2</sup></i> gives <i>v=A√(k/m)=0.20(10)=2.0 m/s</i>.</p><p><b>Diagnostic idea:</b> At equilibrium all ideal spring energy is kinetic, but energy-not speed-is equated first.</p>",
+  "why": "<p><span class=\"fl-inline\">\\tfrac12kA^2=\\tfrac12mv^2</span> gives <i>v=A√(k/m)=0.20(10)=2.0 m/s</i>.</p><p><b>Diagnostic idea:</b> At equilibrium all ideal spring energy is kinetic, but energy-not speed-is equated first.</p>",
   "other": {
    "A": "<p>It corresponds to only <i>0.50 J</i>, less than the stored <i>2.0 J</i>.</p>",
    "C": "<p>This doubles the speed and quadruples the required energy.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 7,
-  "why": "<p><i>T=(1)/(2)mv<sup>2</sup></i> matches because speeds match, and <i>U=-GMm/r</i> matches because radii match.</p><p><b>Diagnostic idea:</b> Energy is scalar and discards information about velocity direction.</p>",
+  "why": "<p><span class=\"fl-inline\">T=\\tfrac12mv^2</span> matches because speeds match, and <i>U=-GMm/r</i> matches because radii match.</p><p><b>Diagnostic idea:</b> Energy is scalar and discards information about velocity direction.</p>",
   "other": {
    "A": "<p>Direction affects angular momentum but kinetic energy uses speed squared, not velocity direction.</p>",
    "B": "<p>Radial motion is unnecessary; any direction with the same speed at the same radius gives the same <i>T+U</i>.</p>",
@@ -536,7 +536,7 @@ Feynman.add('1-13', 'answers', {
  },
  "FRQ-08": {
   "page": 25,
-  "why": "<p><b>Model answer</b></p><p><b>(a)</b> Spring work from <i>0</i> to <i>x</i> is</p><span class=\"fl-display\">W_s=\\int_0^x(-kx')\\,dx'=-\\frac12 kx^2</span><p>Because <i>W<sub>s</sub>=-Δ U<sub>s</sub></i> and <i>U<sub>s</sub>(0)=0</i>,</p><span class=\"fl-display\">U_s(x)=\\frac12 kx^2</span><p><b>(b)</b> The initial turning point has zero speed, so all the mechanical energy is elastic. The greatest speed occurs at the minimum of the spring potential.</p><span class=\"fl-display\">E=\\frac12 kA^2=\\frac12 (180)(0.240)^2\\,\\mathrm{J}=5.184\\,\\mathrm{J}</span><p>At equilibrium <i>U=0</i>, so</p><span class=\"fl-display\">v_\\mathrm{max}=\\sqrt{\\frac{2E}m}=\\sqrt{\\frac{10.368}{1.20}}\\,\\mathrm{m/s}\\approx2.94\\,\\mathrm{m/s}</span><p><b>(c)</b> At <i>x=0.100 m</i>,</p><span class=\"fl-display\">U=0.900\\,\\mathrm{J},\\quad  T=(5.184-0.900)\\,\\mathrm{J}=4.284\\,\\mathrm{J}</span><span class=\"fl-display\">v=\\sqrt{\\frac{2(4.284)}{1.20}}\\,\\mathrm{m/s}\\approx2.67\\,\\mathrm{m/s}</span><p><b>(d)</b> <i>U(x)</i> is an upward parabola, <i>T(x)=E-(1)/(2)kx<sup>2</sup></i> is a downward parabola over the allowed interval, and total <i>E</i> is horizontal. Turning points are <i>x=± A=±0.240 m</i>, where <i>T=0</i>. With damping, mechanical energy and amplitude decrease each cycle; successive horizontal total-energy levels move downward while lost mechanical energy becomes internal/thermal energy.</p>",
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> Spring work from <i>0</i> to <i>x</i> is</p><span class=\"fl-display\">W_s=\\int_0^x(-kx')\\,dx'=-\\frac12 kx^2</span><p>Because <i>W<sub>s</sub>=-Δ U<sub>s</sub></i> and <i>U<sub>s</sub>(0)=0</i>,</p><span class=\"fl-display\">U_s(x)=\\frac12 kx^2</span><p><b>(b)</b> The initial turning point has zero speed, so all the mechanical energy is elastic. The greatest speed occurs at the minimum of the spring potential.</p><span class=\"fl-display\">E=\\frac12 kA^2=\\frac12 (180)(0.240)^2\\,\\mathrm{J}=5.184\\,\\mathrm{J}</span><p>At equilibrium <i>U=0</i>, so</p><span class=\"fl-display\">v_\\mathrm{max}=\\sqrt{\\frac{2E}m}=\\sqrt{\\frac{10.368}{1.20}}\\,\\mathrm{m/s}\\approx2.94\\,\\mathrm{m/s}</span><p><b>(c)</b> At <i>x=0.100 m</i>,</p><span class=\"fl-display\">U=0.900\\,\\mathrm{J},\\quad  T=(5.184-0.900)\\,\\mathrm{J}=4.284\\,\\mathrm{J}</span><span class=\"fl-display\">v=\\sqrt{\\frac{2(4.284)}{1.20}}\\,\\mathrm{m/s}\\approx2.67\\,\\mathrm{m/s}</span><p><b>(d)</b> <i>U(x)</i> is an upward parabola, <span class=\"fl-inline\">T(x)=E-\\tfrac12kx^2</span> is a downward parabola over the allowed interval, and total <i>E</i> is horizontal. Turning points are <i>x=± A=±0.240 m</i>, where <i>T=0</i>. With damping, mechanical energy and amplitude decrease each cycle; successive horizontal total-energy levels move downward while lost mechanical energy becomes internal/thermal energy.</p>",
   "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: integrates force (1); uses <i>W=-Δ U</i> (1).</li><li>(b) 3: total energy (1); equilibrium conversion (1); <i>2.94 m/s</i> (1).</li><li>(c) 3: potential/kinetic split (1); speed equation (1); <i>2.67 m/s</i> (1).</li><li>(d) 4: <i>U</i> shape (1); <i>T</i>/total shapes (1); turning points (1); damping evolution (1).</li></ul><p><b>Acceptable alternatives:</b> An accurately labeled sketch is preferable to prose for part (d).</p><p><b>Common errors:</b> Using <i>kx<sup>2</sup></i> without one-half; treating extension as path distance; adding rather than subtracting <i>U</i>; claiming damping destroys energy.</p>"
  },
  "FRQ-09": {
@@ -596,7 +596,7 @@ Feynman.add('1-13', 'answers', {
  },
  "FRQ-20": {
   "page": 38,
-  "why": "<p><b>Model answer</b></p><p><b>(a)</b> Any two: <i>mgh</i> is a near-surface approximation, not universal; kinetic energy may be only one of many stores; not every force is conservative; zero field means constant rather than zero potential; exact point-mass replacement requires spherical symmetry and an exterior point.</p><p><b>(b)</b> Declare system and states; inventory kinetic, appropriate potential, internal, chemical, radiation, and other stores; identify external work/heat/matter transfer; test whether each force is conservative before defining <i>U</i>; choose and state a reference; use the geometry-appropriate potential; invoke sheet or shell theorems only after checking symmetry; then solve and check units, signs, allowed energy, and limits.</p><p><b>(c)</b> A sliding block loses kinetic mechanical energy while block-floor internal energy rises. An ideal spring oscillator exchanges <i>(1)/(2)mv<sup>2</sup></i> and <i>(1)/(2)kx<sup>2</sup></i>. An ideal fixed-source orbit conserves <i>(1)/(2)mv<sup>2</sup>-GMm/r</i>. Inside a uniform thin shell, field is zero and potential is constant <i>-GM/a</i>; a resting test mass does not accelerate, though its reference potential is negative.</p><p><b>(d)</b> One example: release a cart from different spring compressions on a level track. Measure <i>m,k,x(t),v(t)</i> with calibrated photogates/video. Plot <i>T(t)</i>, <i>U<sub>s</sub>(t)</i>, and <i>T+U<sub>s</sub></i> with propagated uncertainties. Compare constant-energy and damped-energy models across repeated trials and time-step choices. Limitations include friction, spring mass/nonlinearity, velocity extraction, track tilt, air drag, sensor calibration, and energy in sound. A residual larger than uncertainty and correlated with path/time supports the richer model.</p>",
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> Any two: <i>mgh</i> is a near-surface approximation, not universal; kinetic energy may be only one of many stores; not every force is conservative; zero field means constant rather than zero potential; exact point-mass replacement requires spherical symmetry and an exterior point.</p><p><b>(b)</b> Declare system and states; inventory kinetic, appropriate potential, internal, chemical, radiation, and other stores; identify external work/heat/matter transfer; test whether each force is conservative before defining <i>U</i>; choose and state a reference; use the geometry-appropriate potential; invoke sheet or shell theorems only after checking symmetry; then solve and check units, signs, allowed energy, and limits.</p><p><b>(c)</b> A sliding block loses kinetic mechanical energy while block-floor internal energy rises. An ideal spring oscillator exchanges <span class=\"fl-inline\">\\tfrac12mv^2</span> and <span class=\"fl-inline\">\\tfrac12kx^2</span>. An ideal fixed-source orbit conserves <span class=\"fl-inline\">\\tfrac12mv^2-GMm/r</span>. Inside a uniform thin shell, field is zero and potential is constant <i>-GM/a</i>; a resting test mass does not accelerate, though its reference potential is negative.</p><p><b>(d)</b> One example: release a cart from different spring compressions on a level track. Measure <i>m,k,x(t),v(t)</i> with calibrated photogates/video. Plot <i>T(t)</i>, <i>U<sub>s</sub>(t)</i>, and <i>T+U<sub>s</sub></i> with propagated uncertainties. Compare constant-energy and damped-energy models across repeated trials and time-step choices. Limitations include friction, spring mass/nonlinearity, velocity extraction, track tilt, air drag, sensor calibration, and energy in sound. A residual larger than uncertainty and correlated with path/time supports the richer model.</p>",
   "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: two specific corrections (1 each).</li><li>(b) 3: boundary/stores/transfers (1); conservative/reference decision (1); symmetry/checks (1).</li><li>(c) 3: block (1); spring/orbit (1); shell (1).</li><li>(d) 4: measurements (1); energy graph/calculation (1); uncertainty/model comparison (1); two limitations (1).</li></ul><p><b>Acceptable alternatives:</b> A pendulum, rolling cart, falling object, or calorimetry experiment is acceptable if all requested design elements are explicit.</p><p><b>Common errors:</b> Merely restating \"energy is conserved\"; using <i>mgh</i> for orbit; calling friction potential energy; setting shell potential to zero because field vanishes; omitting uncertainty.</p>"
  }
 });
