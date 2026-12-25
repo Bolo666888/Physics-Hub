@@ -688,25 +688,29 @@ Feynman.add('1-50', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Complex Fourier representation",
-   "prompt": "<p>A real signal has <i>a<sub>0</sub>=2</i>, <i>a<sub>1</sub>=4</i>, <i>b<sub>1</sub>=-6</i>, <i>a<sub>2</sub>=0</i>, and <i>b<sub>2</sub>=8</i>, with all higher coefficients zero.</p><p><b>(a) (3 points)</b> Find <i>c<sub>0</sub>,c<sub>±1</sub>,c<sub>±2</sub></i> for <i>f=Σ c<sub>n</sub></i><span class=\"fl-inline\">e^{in\\omega_0 t}</span>.</p><p><b>(b) (3 points)</b> Verify conjugate symmetry.</p><p><b>(c) (3 points)</b> Use complex Parseval to find mean square.</p><p><b>(d) (3 points)</b> Explain the meaning of negative frequency here.</p>"
+   "prompt": "<p>A real signal has <span class=\"fl-inline\">a_0=2</span>, <span class=\"fl-inline\">a_1=4</span>, <span class=\"fl-inline\">b_1=-6</span>, <span class=\"fl-inline\">a_2=0</span> and <span class=\"fl-inline\">b_2=8</span>, with all higher coefficients zero.</p><p><b>(a) (3 points)</b> Find <i>c<sub>0</sub>,c<sub>±1</sub>,c<sub>±2</sub></i> for <i>f=Σ c<sub>n</sub></i><span class=\"fl-inline\">e^{in\\omega_0 t}</span>.</p><p><b>(b) (3 points)</b> Verify conjugate symmetry.</p><p><b>(c) (3 points)</b> Use complex Parseval to find mean square.</p><p><b>(d) (3 points)</b> Explain the meaning of negative frequency here.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Odd square-wave coefficients",
-   "prompt": "<p>Define <i>f(t)=1</i> for <i>0&lt;t&lt;T/2</i>, <i>f(t)=-1</i> for <i>-T/2&lt;t&lt;0</i>, and extend periodically.</p><p><b>(a) (3 points)</b> Use symmetry to eliminate coefficient families.</p><p><b>(b) (3 points)</b> Derive <i>b<sub>n</sub></i> and state which indices survive.</p><p><b>(c) (3 points)</b> Write the first three nonzero terms.</p><p><b>(d) (3 points)</b> Evaluate the limiting series at a continuity point and at a jump.</p>"
+   "prompt": "<p>Define <span class=\"fl-inline\">f(t)=1</span> for <span class=\"fl-inline\">0&lt;t&lt;T/2</span>, <span class=\"fl-inline\">f(t)=-1</span> for <span class=\"fl-inline\">-T/2&lt;t&lt;0</span> and extend periodically. Let <span class=\"fl-inline\">\\omega_0=2\\pi/T</span>.</p><p><b>(a) (3 points)</b> Use symmetry to eliminate coefficient families.</p><p><b>(b) (3 points)</b> Derive <i>b<sub>n</sub></i> and state which indices survive.</p><p><b>(c) (3 points)</b> Write the first three nonzero terms.</p><p><b>(d) (3 points)</b> Evaluate the limiting series at a continuity point and at a jump.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Gibbs phenomenon and convergence",
-   "prompt": "<p>A Fourier partial sum approximates a periodic signal that jumps from <i>-2</i> to <i>4</i>.</p><p><b>(a) (3 points)</b> State the limiting value exactly at the jump.</p><p><b>(b) (3 points)</b> Describe how ringing changes as more harmonics are included.</p><p><b>(c) (3 points)</b> Explain why persistent overshoot does not contradict mean-square convergence.</p><p><b>(d) (3 points)</b> Compare a sharp coefficient cutoff with smoothing or windowing.</p>"
+   "prompt": "<p>A Fourier partial sum approximates a piecewise smooth periodic signal with a jump from <span class=\"fl-inline\">-2</span> to <span class=\"fl-inline\">4</span>.</p><p><b>(a) (3 points)</b> State the limiting value exactly at the jump.</p><p><b>(b) (3 points)</b> Describe how ringing changes as more harmonics are included.</p><p><b>(c) (3 points)</b> Explain why persistent overshoot does not contradict mean-square convergence.</p><p><b>(d) (3 points)</b> Compare a sharp coefficient cutoff with smoothing or windowing.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Deriving Parseval",
-   "prompt": "<p>Let <i>f(t)=a<sub>0</sub>+Σ<sub>n≥1</sub>[a<sub>n</sub>cos nω<sub>0</sub>t+b<sub>n</sub>sin nω<sub>0</sub>t]</i>, with convergence sufficient to justify the operations.</p><p><b>(a) (3 points)</b> Square the series conceptually and explain why cross terms vanish on averaging.</p><p><b>(b) (3 points)</b> Derive Parseval's identity in this convention.</p><p><b>(c) (3 points)</b> Explain why harmonic phase does not enter total mean square.</p><p><b>(d) (3 points)</b> Interpret the omitted tail as truncation error.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">f(t)=a_0+\\sum_{n\\ge1}[a_n\\cos(n\\omega_0t)+b_n\\sin(n\\omega_0t)]</span> be a real Fourier series converging in mean square over one period.</p><p><b>(a) (3 points)</b> Square the series conceptually and explain why cross terms vanish on averaging.</p><p><b>(b) (3 points)</b> Derive Parseval's identity in this convention.</p><p><b>(c) (3 points)</b> Explain why harmonic phase does not enter total mean square.</p><p><b>(d) (3 points)</b> Interpret the omitted tail as truncation error.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
