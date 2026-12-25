@@ -355,22 +355,22 @@ Feynman.add('2-32', 'lessons', [
   "page": 15,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> Find <i>α(ω)</i> for one bound mode.</p><p><b>Plan.</b> Replace time derivatives using <i>e<sup>−iω t</sup></i>.</p><p><b>Solution.</b> The result is <i>α=q<sup>2</sup>/[ε<sub>0</sub>m(ω<sub>0</sub><sup>2</sup>-ω<sup>2</sup>-iγω)]</i>.</p><p><b>Interpretation.</b> The denominator combines restoring force, inertia, and loss.</p><p><b>Verification.</b> For <i>ω&gt;&gt;ω<sub>0</sub></i>, response scales as <i>-1/ω<sup>2</sup></i>.</p><p><b>Extension.</b> Reverse the phasor convention and every imaginary sign consistently.</p>",
+    "body": "<p><b>Problem.</b> Derive the polarizability of one damped bound charge with natural frequency <span class=\"fl-inline\">\\omega_0</span>. Use <span class=\"fl-inline\">p=\\epsilon_0\\alpha E_{\\rm loc}</span> and time factor <span class=\"fl-inline\">e^{-i\\omega t}</span>.</p><p><b>Solution.</b> Insert the harmonic displacement into <span class=\"fl-inline\">m(\\ddot x+\\gamma\\dot x+\\omega_0^2x)=qE_{\\rm loc}</span>. The velocity contributes <span class=\"fl-inline\">-i\\omega x</span> and the acceleration <span class=\"fl-inline\">-\\omega^2x</span>. Since <span class=\"fl-inline\">p=qx</span>,</p><span class=\"fl-display\">\\alpha(\\omega)=\\frac{q^2}{\\epsilon_0m(\\omega_0^2-\\omega^2-i\\gamma\\omega)}.</span><p><b>Check.</b> For <span class=\"fl-inline\">\\omega</span> far above <span class=\"fl-inline\">\\omega_0</span> and <span class=\"fl-inline\">\\gamma</span>, the response approaches <span class=\"fl-inline\">-q^2/(\\epsilon_0m\\omega^2)</span>. Switching to <span class=\"fl-inline\">e^{+i\\omega t}</span> conjugates the response and changes the damping term to <span class=\"fl-inline\">+i\\gamma\\omega</span>.</p>",
     "heading": "Worked Example 1 - Single damped resonance",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find <i>χ=P/(ε<sub>0</sub>E)</i> from the Lorentz cavity.</p><p><b>Plan.</b> Insert <i>E<sub>loc</sub>=E+P/(3ε<sub>0</sub>)</i>.</p><p><b>Solution.</b> Collecting <i>P</i> gives <i>χ=Nα/(1-Nα/3)</i>.</p><p><b>Interpretation.</b> Neighboring fixed dipoles modify the microscopic drive.</p><p><b>Verification.</b> The dilute limit is <i>Nα</i>.</p><p><b>Extension.</b> Explain why a small denominator warns of model breakdown.</p>",
+    "body": "<p><b>Problem.</b> Find <span class=\"fl-inline\">\\chi=P/(\\epsilon_0E)</span> for number density <span class=\"fl-inline\">N</span> of identical polarizable molecules in the Lorentz cavity approximation.</p><p><b>Solution.</b> Substitute the estimated local field into <span class=\"fl-inline\">P=\\epsilon_0N\\alpha E_{\\rm loc}</span>. The polarization then occurs on both sides.</p><span class=\"fl-display\">P=\\epsilon_0N\\alpha E+\\frac{N\\alpha}{3}P,\\qquad \\chi=\\frac{N\\alpha}{1-N\\alpha/3}.</span><p><b>Check.</b> In a dilute gas <span class=\"fl-inline\">|N\\alpha|\\ll1</span>, the result approaches <span class=\"fl-inline\">N\\alpha</span>. Near a zero of the denominator, small changes in the assumed local field have large effects. The independent linear dipole approximation needs reassessment there.</p>",
     "heading": "Worked Example 2 - Local-field self-consistency",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Expand the dense index relation for <i>Nα&lt;&lt;1</i>.</p><p><b>Plan.</b> Expand susceptibility, then the square root.</p><p><b>Solution.</b> <i>ñ<sup>2</sup> ≈ 1+Nα</i>, so <i>n ≈ 1+Nα/2</i>.</p><p><b>Interpretation.</b> The dense theory contains the gas result.</p><p><b>Verification.</b> Omitted terms are second order.</p><p><b>Extension.</b> Estimate the density where the quadratic correction reaches one percent.</p>",
+    "body": "<p><b>Problem.</b> Expand the Lorentz cavity index for small <span class=\"fl-inline\">x=N\\alpha</span>. For a transparent dilute medium, estimate when the quadratic correction reaches 1% of the leading change in index.</p><p><b>Solution.</b> Use the branch tending to one in vacuum. First expand the susceptibility, then match powers after squaring the proposed index.</p><span class=\"fl-display\">\\widetilde n^2=1+\\frac{x}{1-x/3}=1+x+\\frac{x^2}{3}+O(x^3).</span><span class=\"fl-display\">\\widetilde n=1+\\frac{x}{2}+\\frac{x^2}{24}+O(x^3).</span><p>The square of the linear term supplies <span class=\"fl-inline\">x^2/4</span>, leaving <span class=\"fl-inline\">x^2/12</span> for twice the quadratic term.</p><p><b>Extension.</b> For real positive <span class=\"fl-inline\">\\alpha</span> the ratio <span class=\"fl-inline\">(x^2/24)/(x/2)=x/12</span> reaches <span class=\"fl-inline\">0.01</span> at <span class=\"fl-inline\">x=0.12</span>, or <span class=\"fl-inline\">N\\simeq0.12/\\alpha</span>. This estimates the correction relative to <span class=\"fl-inline\">n-1</span> using only the first two powers.</p>",
     "heading": "Worked Example 3 - Rarefied-gas limit",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Verify charge conservation for polarization sources.</p><p><b>Plan.</b> Differentiate <i>ρ<sub>b</sub></i> and take the divergence of <b><i>J</i></b><i><sub>b</sub></i>.</p><p><b>Solution.</b> <i>∂<sub>t</sub>ρ<sub>b</sub>+</i> ∇ <i>·</i> <b><i>J</i></b><i><sub>b</sub>=-∂<sub>t</sub></i> ∇ <i>· P+</i> ∇ <i>·∂<sub>t</sub>P=0</i>.</p><p><b>Interpretation.</b> The bound sources are one consistent description.</p><p><b>Verification.</b> Smooth derivatives must commute.</p><p><b>Extension.</b> Integrate through an interface to find bound surface charge.</p>",
+    "body": "<p><b>Problem.</b> Verify charge conservation for polarization sources and find the bound surface charge where <span class=\"fl-inline\">\\mathbf P</span> jumps across an interface.</p><p><b>Solution.</b> Use <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span> and <span class=\"fl-inline\">\\mathbf J_b=\\partial_t\\mathbf P</span>. In a smooth region the derivatives commute, so</p><span class=\"fl-display\">\\partial_t\\rho_b+\\nabla\\cdot\\mathbf J_b=-\\partial_t(\\nabla\\cdot\\mathbf P)+\\nabla\\cdot\\partial_t\\mathbf P=0.</span><p><b>Interface check.</b> Integrate <span class=\"fl-inline\">-\\nabla\\cdot\\mathbf P</span> over a thin pillbox. With normal <span class=\"fl-inline\">\\mathbf n</span> from medium 1 into medium 2, the two caps give <span class=\"fl-inline\">\\sigma_b=(\\mathbf P_1-\\mathbf P_2)\\cdot\\mathbf n</span>. For vacuum outside medium 1 this reduces to its outward normal polarization.</p>",
     "heading": "Worked Example 4 - Bound-source continuity",
     "kind": "example"
    },
@@ -418,19 +418,19 @@ Feynman.add('2-32', 'lessons', [
     "body": "<p><b>Question.</b> Why is oscillator polarizability complex?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Damping shifts response phase; the complex number records both stored and absorbed response.</p>"
+    "answer": "<p><b>Answer.</b> Damping contributes <span class=\"fl-inline\">-i\\gamma\\omega</span> to the oscillator denominator for the chosen time convention. The resulting phase lag lets the drive transfer net energy each cycle. The real and imaginary parts encode the in-phase and quadrature responses.</p>"
    },
    {
     "body": "<p><b>Question.</b> Which field drives a fixed molecule in dense isotropic matter?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The Lorentz-cavity estimate is <i>E<sub>loc</sub>=E+P/(3ε<sub>0</sub>)</i>, not simply the macroscopic average.</p>"
+    "answer": "<p><b>Answer.</b> In the Lorentz spherical cavity approximation the local field is <span class=\"fl-inline\">E_{\\rm loc}=E+P/(3\\epsilon_0)</span>. The extra term represents the surrounding polarized material. It becomes small compared with the macroscopic field in the dilute limit.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Where is bound charge in ∇ <i>· D=ρ<sub>f</sub></i>?</p>",
+    "body": "<p><b>Question.</b> Where is the bound charge in <span class=\"fl-inline\">\\nabla\\cdot\\mathbf D=\\rho_f</span>?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It is included through <i>D=ε<sub>0</sub>E+P</i>, equivalent to <i>ρ<sub>b</sub>=-</i> ∇ <i>· P</i>.</p>"
+    "answer": "<p><b>Answer.</b> Expand <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span> and rearrange. The result <span class=\"fl-inline\">\\epsilon_0\\nabla\\cdot\\mathbf E=\\rho_f-\\nabla\\cdot\\mathbf P</span> includes <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span> alongside the free charge.</p>"
    },
    {
     "body": "<p><b>Question.</b> Does complex index imply a complex measured field?</p>",
