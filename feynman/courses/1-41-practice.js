@@ -659,26 +659,30 @@ Feynman.add('1-41', 'practice', {
   {
    "id": "FRQ-09",
    "page": 16,
-   "title": "- Planck spectrum limits",
-   "prompt": "<p>Use <i>I(ω)=</i>ℏ<i>ω<sup>3</sup>/[π<sup>2</sup>c<sup>2</sup>(</i><span class=\"fl-inline\">e^{\\hbar\\omega/(kT)}</span><i>-1)]</i>.</p><p><b>(a) (3 points)</b> Derive its low-frequency approximation.</p><p><b>(b) (3 points)</b> Derive its high-frequency approximation.</p><p><b>(c) (3 points)</b> Explain why its total high-frequency contribution converges.</p><p><b>(d) (3 points)</b> Explain why the peak plotted per wavelength is not obtained by simply converting the frequency peak coordinate.</p>"
+   "title": "Planck spectrum limits",
+   "prompt": "<p>Use the spectral intensity per angular frequency <span class=\"fl-inline\">I(\\omega)=\\hbar\\omega^3/[\\pi^2 c^2(e^{\\hbar\\omega/(kT)}-1)]</span>.</p><p><b>(a) (3 points)</b> Derive its low-frequency approximation.</p><p><b>(b) (3 points)</b> Derive its high-frequency approximation.</p><p><b>(c) (3 points)</b> Explain why its total high-frequency contribution converges.</p><p><b>(d) (3 points)</b> Explain why the peak plotted per wavelength is not obtained by simply converting the frequency peak coordinate.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
-   "title": "- Thermal quantum crossover",
-   "prompt": "<p>A mode has ℏ<i>ω/kT=0.50</i>.</p><p><b>(a) (3 points)</b> Calculate its mean excitation energy in units of <i>kT</i>.</p><p><b>(b) (3 points)</b> Calculate the classical percentage overestimate.</p><p><b>(c) (3 points)</b> Find the adjacent-level population ratio.</p><p><b>(d) (3 points)</b> Predict the effect on all three results if both frequency and temperature double.</p>"
+   "title": "Thermal quantum crossover",
+   "prompt": "<p>A harmonic mode has <span class=\"fl-inline\">y=\\hbar\\omega/(kT)=0.50</span>.</p><p><b>(a) (3 points)</b> Calculate its mean excitation energy in units of <i>kT</i>.</p><p><b>(b) (3 points)</b> Calculate the classical percentage overestimate and state which energy you use as the reference.</p><p><b>(c) (3 points)</b> Find the adjacent-level population ratio.</p><p><b>(d) (3 points)</b> Predict the effect on all three results if both frequency and temperature double.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 16,
-   "title": "- Random-walk derivation",
-   "prompt": "<p>A walker takes independent isotropic vectors <b><i>L</i></b><i><sub>j</sub></i> of fixed length <i>L</i>.</p><p><b>(a) (3 points)</b> Write the endpoint vector after <i>N</i> steps.</p><p><b>(b) (3 points)</b> Expand its squared magnitude.</p><p><b>(c) (3 points)</b> Justify the average of the cross terms.</p><p><b>(d) (3 points)</b> Find both root-mean-square displacement and path length.</p>"
+   "title": "Random-walk derivation",
+   "prompt": "<p>A walker takes independent isotropic steps <span class=\"fl-inline\">\\mathbf L_j</span> of fixed length <span class=\"fl-inline\">L</span>.</p><p><b>(a) (3 points)</b> Write the endpoint vector after <i>N</i> steps.</p><p><b>(b) (3 points)</b> Expand its squared magnitude.</p><p><b>(c) (3 points)</b> Justify the average of the cross terms.</p><p><b>(d) (3 points)</b> Find both root-mean-square displacement and path length.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
-   "title": "- Statistics of repeated walks",
-   "prompt": "<p>Each of 10,000 walkers takes <i>N=400</i> independent two-dimensional steps of length <i>L=0.50 mm</i>.</p><p><b>(a) (3 points)</b> Calculate the ensemble mean displacement vector expected by symmetry.</p><p><b>(b) (3 points)</b> Calculate the mean-square endpoint distance.</p><p><b>(c) (3 points)</b> Calculate the root-mean-square endpoint distance.</p><p><b>(d) (3 points)</b> Explain why the mean endpoint distance is not generally identical to the root-mean-square distance.</p>"
+   "title": "Statistics of repeated walks",
+   "prompt": "<p>Each of 10,000 independent walkers takes <span class=\"fl-inline\">N=400</span> independent isotropic steps in two dimensions, each of length <span class=\"fl-inline\">L=0.50\\,\\mathrm{mm}</span>.</p><p><b>(a) (3 points)</b> Calculate the ensemble mean displacement vector expected by symmetry.</p><p><b>(b) (3 points)</b> Calculate the mean-square endpoint distance.</p><p><b>(c) (3 points)</b> Calculate the root-mean-square endpoint distance.</p><p><b>(d) (3 points)</b> Explain why the mean endpoint distance is not generally identical to the root-mean-square distance.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
