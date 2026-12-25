@@ -212,7 +212,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-22": {
   "answer": "B",
   "page": 8,
-  "why": "<p>A shear modulus provides restoring stress for transverse displacement; at rest a fluid has <i>G=0</i>.</p><p>The ideal formula <i>v<sub>S</sub>=√(G/ρ)</i> makes the criterion explicit.</p>",
+  "why": "<p>A transverse displacement changes shape without compressing a small element to first order. A solid can supply the restoring shear stress <span class=\"fl-inline\">G\\partial_xu</span> for transverse displacement <span class=\"fl-inline\">u</span>. An ordinary fluid at rest has zero static shear modulus. Its finite bulk modulus still supports longitudinal sound.</p>",
   "other": {
    "A": "<p>Fluids have a bulk modulus and therefore can carry longitudinal sound.</p>",
    "C": "<p>Both fluids and solids have finite density.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 8,
-  "why": "<p>A transverse body wave is restored by shear rigidity, giving <i>v<sub>S</sub>=√(G/ρ)</i>.</p><p>Unit checking is decisive: modulus divided by density has units <i>m<sup>2</sup>/s<sup>2</sup></i>.</p>",
+  "why": "<p>For a transverse displacement <span class=\"fl-inline\">u(x,t)</span>, the shear stress is <span class=\"fl-inline\">\\tau=G\\partial_xu</span>. The stress difference across a thin slice gives the force per volume,</p><span class=\"fl-display\">\\rho u_{tt}=\\partial_x\\tau=G u_{xx}.</span><p>Comparing with the wave equation gives <span class=\"fl-inline\">v_S=\\sqrt{G/\\rho}</span>. The squared speed has units <span class=\"fl-inline\">\\mathrm{Pa}/(\\mathrm{kg/m^3})=\\mathrm{m^2/s^2}</span>.</p>",
   "other": {
    "A": "<p><i>√(K/ρ)</i> represents only a bulk-compression scale and omits shear geometry.</p>",
    "B": "<p>This is the P-wave speed in an isotropic solid.</p>",
@@ -232,20 +232,20 @@ Feynman.add('1-51', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 8,
-  "why": "<p><i>K+4G/3=36+24=60 GPa</i>, so <i>v<sub>P</sub>=√(60×10<sup>9</sup>/6000)=3.16 km/s</i>.</p><p>The P speed exceeds the S speed because longitudinal deformation draws on both bulk and shear stiffness.</p>",
+  "why": "<p>A longitudinal plane wave in an isotropic solid involves both volume change and shear strain. The longitudinal modulus is</p><span class=\"fl-display\">K+\\tfrac43G=(36+24)\\,\\mathrm{GPa}=60\\,\\mathrm{GPa}.</span><p>Convert the modulus to pascals before dividing by the density,</p><span class=\"fl-display\">v_P=\\sqrt{\\frac{60\\times10^9}{6000}}\\,\\mathrm{m/s}</span><span class=\"fl-display\">\\simeq3.16\\,\\mathrm{km/s}.</span>",
   "other": {
    "B": "<p><i>1.73 km/s</i> is the S-wave speed from <i>G</i> alone.</p>",
-   "C": "<p>This results from mishandling the gigapascal conversion.</p>",
+   "C": "<p>A speed near <span class=\"fl-inline\">7.75\\,\\mathrm{km/s}</span> would follow from the same modulus at density <span class=\"fl-inline\">1000\\,\\mathrm{kg/m^3}</span>, one sixth of the stated density.</p>",
    "D": "<p>It would require a modulus-to-density ratio ten times larger.</p>"
   }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 8,
-  "why": "<p><i>v<sub>S</sub>=√(18×10<sup>9</sup>/6000)=√(3.00×10<sup>6</sup>)=1.73 km/s</i>.</p><p>The pair <i>v<sub>P</sub>&gt;v<sub>S</sub>&gt;0</i> is internally consistent for the stated isotropic solid.</p>",
+  "why": "<p>Transverse motion uses the shear modulus alone. Substituting <span class=\"fl-inline\">G=18\\times10^9\\,\\mathrm{Pa}</span> gives</p><span class=\"fl-display\">v_S^2=\\frac G\\rho=3.00\\times10^6\\,\\mathrm{m^2/s^2},</span><span class=\"fl-display\">v_S\\simeq1.73\\,\\mathrm{km/s}.</span><p>The larger longitudinal modulus <span class=\"fl-inline\">K+4G/3</span> is consistent with <span class=\"fl-inline\">v_P&gt;v_S</span>.</p>",
   "other": {
-   "A": "<p><i>3.16 km/s</i> is the P-wave result from the preceding item.</p>",
-   "C": "<p>This corresponds to adding moduli incorrectly.</p>",
+   "A": "<p>A speed of <span class=\"fl-inline\">3.16\\,\\mathrm{km/s}</span> follows from the longitudinal modulus <span class=\"fl-inline\">60\\,\\mathrm{GPa}</span>.</p>",
+   "C": "<p>This speed would require <span class=\"fl-inline\">G=\\rho v_S^2\\simeq180\\,\\mathrm{GPa}</span>, ten times the given shear modulus.</p>",
    "D": "<p>The material has nonzero <i>G</i>, so it supports a shear wave.</p>"
   }
  },
@@ -262,7 +262,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 9,
-  "why": "<p>At <i>k=π/a</i>, the phase changes by <i>π</i> between neighboring sites, so adjacent atoms move oppositely.</p><p>The shortest distinct pattern is of order <i>2a</i>, not a continuum oscillation with limitless wave number.</p>",
+  "why": "<p>A chain displacement proportional to <span class=\"fl-inline\">e^{i(kja-\\omega t)}</span> gains a factor <span class=\"fl-inline\">e^{ika}</span> at the next site. At <span class=\"fl-inline\">k=\\pi/a</span> that factor is <span class=\"fl-inline\">-1</span>. Neighbors move oppositely, changing each spring length maximally for a given amplitude. The wavelength is <span class=\"fl-inline\">2a</span>, and <span class=\"fl-inline\">|\\sin(ka/2)|</span> reaches one.</p>",
   "other": {
    "B": "<p>The <i>k=0</i> translation has zero frequency because no spring changes length.</p>",
    "C": "<p>Discrete sampling supplies no distinct mode with wavelength arbitrarily below the spacing.</p>",
@@ -272,17 +272,17 @@ Feynman.add('1-51', 'answers', {
  "MCQ-28": {
   "answer": "C",
   "page": 9,
-  "why": "<p><i>ω<sub>max</sub>=2√(κ/m)=2√(2.50×10<sup>26</sup>)=3.16×10<sup>13</sup> rad/s</i>.</p><p>The radian is dimensionless; <i>√(N m<sup>−1</sup>/kg)=s<sup>−1</sup></i>.</p>",
+  "why": "<p>The maximum occurs where the sine factor in <span class=\"fl-inline\">\\omega=2\\sqrt{\\kappa/m}\\,|\\sin(ka/2)|</span> reaches unit magnitude. Here</p><span class=\"fl-display\">\\frac{\\kappa}{m}=\\frac{25}{1.00\\times10^{-25}}\\,\\mathrm{s^{-2}}</span><span class=\"fl-display\">=2.50\\times10^{26}\\,\\mathrm{s^{-2}}.</span><p>Taking the square root and doubling gives <span class=\"fl-inline\">\\omega_{\\max}\\simeq3.16\\times10^{13}\\,\\mathrm{rad/s}</span>. The result is angular frequency. Divide by <span class=\"fl-inline\">2\\pi</span> to get hertz.</p>",
   "other": {
    "A": "<p><i>5.00×10<sup>13</sup></i> results from replacing <i>√(2.50)</i> by <i>2.50</i> before applying the factor of two.</p>",
    "B": "<p>This is the raw ratio's mantissa used as though it were a frequency.</p>",
-   "D": "<p>It doubles an already excessive intermediate value.</p>"
+   "D": "<p>Squaring this value gives <span class=\"fl-inline\">10^{28}\\,\\mathrm{s^{-2}}</span>, ten times the required <span class=\"fl-inline\">4\\kappa/m</span>.</p>"
   }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The small-angle approximation reduces the sine dispersion to <i>ω≈ a√(κ/m) k</i>, a straight line.</p><p>Continuum sound is the long-wavelength limit of the discrete coupled-oscillator system.</p>",
+  "why": "<p>In the long-wave limit <span class=\"fl-inline\">|ka|\\ll1</span>, the argument of the lattice sine is small. On the positive-frequency branch,</p><span class=\"fl-display\">\\omega=2\\sqrt{\\kappa/m}\\,|\\sin(ka/2)|</span><span class=\"fl-display\">\\simeq a\\sqrt{\\kappa/m}\\,|k|.</span><p>For <span class=\"fl-inline\">k&gt;0</span>, the phase and group speeds therefore both approach <span class=\"fl-inline\">a\\sqrt{\\kappa/m}</span>. This is the continuum sound limit.</p>",
   "other": {
    "A": "<p>Atomic inertia remains finite at every wave number.</p>",
    "B": "<p>The spring constant is a fixed model parameter.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-30": {
   "answer": "B",
   "page": 9,
-  "why": "<p><i>v<sub>g</sub>=a√(κ/m)cos(ka/2)</i>, and <i>cos(π/2)=0</i>.</p><p>The atoms can oscillate rapidly in the alternating pattern while a narrow modulation transports essentially no envelope at the exact edge.</p>",
+  "why": "<p>On the branch <span class=\"fl-inline\">0&lt;k&lt;\\pi/a</span>, differentiate the dispersion law,</p><span class=\"fl-display\">v_g=\\frac{d\\omega}{dk}=a\\sqrt{\\kappa/m}\\cos(ka/2).</span><p>At the edge the cosine tends to zero while the frequency tends to <span class=\"fl-inline\">2\\sqrt{\\kappa/m}</span>. Neighboring atoms can oscillate rapidly even when a narrow packet advances very slowly.</p>",
   "other": {
    "A": "<p>The dispersion curve flattens rather than becoming vertical.</p>",
    "C": "<p>Elastic propagation in matter is not set by vacuum light speed.</p>",

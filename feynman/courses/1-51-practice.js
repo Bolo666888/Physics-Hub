@@ -261,18 +261,20 @@ Feynman.add('1-51', 'practice', {
     "Nonzero shear modulus",
     "Finite density",
     "A free surface"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>For an isotropic solid, which expression gives the shear-wave speed?</p>",
+   "prompt": "<p>A uniform isotropic solid has bulk modulus <span class=\"fl-inline\">K</span>, shear modulus <span class=\"fl-inline\">G</span> and mass density <span class=\"fl-inline\">\\rho</span>. What is its shear-wave speed?</p>",
    "choices": [
-    "<i>√(K/ρ)</i>",
-    "<i>√((K+4G/3)/ρ)</i>",
-    "<i>√(G/ρ)</i>",
-    "<i>√(ρ/G)</i>"
-   ]
+    "<span class=\"fl-inline\">\\sqrt{K/\\rho}</span>",
+    "<span class=\"fl-inline\">\\sqrt{(K+4G/3)/\\rho}</span>",
+    "<span class=\"fl-inline\">\\sqrt{G/\\rho}</span>",
+    "<span class=\"fl-inline\">\\sqrt{\\rho/G}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
@@ -283,7 +285,8 @@ Feynman.add('1-51', 'practice', {
     "<i>1.73 km/s</i>",
     "<i>7.75 km/s</i>",
     "<i>10.0 km/s</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -306,7 +309,8 @@ Feynman.add('1-51', 'practice', {
     "only a reflected S wave",
     "no transmitted wave because polarization cannot change",
     "reflected and transmitted P and S components"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
@@ -317,7 +321,8 @@ Feynman.add('1-51', 'practice', {
     "all atoms translating together with <i>k=0</i>",
     "wavelength much smaller than every atomic spacing",
     "zero angular frequency and maximum group speed"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
@@ -328,7 +333,8 @@ Feynman.add('1-51', 'practice', {
     "<i>2.50×10<sup>13</sup> rad/s</i>",
     "<i>3.16×10<sup>13</sup> rad/s</i>",
     "<i>1.00×10<sup>14</sup> rad/s</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -339,7 +345,8 @@ Feynman.add('1-51', 'practice', {
     "The spring stiffness becomes infinite.",
     "<i>sin(ka/2)≈ ka/2</i>, making <i>ω</i> proportional to <i>k</i>.",
     "Group velocity must vanish for all <i>k</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
@@ -350,7 +357,8 @@ Feynman.add('1-51', 'practice', {
     "zero",
     "the vacuum speed of light",
     "twice the phase velocity"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
