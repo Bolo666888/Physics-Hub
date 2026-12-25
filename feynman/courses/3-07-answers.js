@@ -202,7 +202,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The return amplitude is the sum of two opposite phases and equals a cosine; probability is its square.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">a=\\mu Bt/\\hbar</span>. After evolution the <span class=\"fl-inline\">+x</span> state has <span class=\"fl-inline\">z</span> components <span class=\"fl-inline\">(e^{ia},e^{-ia})^T/\\sqrt2</span>. Project onto the original positive <span class=\"fl-inline\">x</span> state,</p><span class=\"fl-display\">\\mathcal A_{+x}=\\tfrac12(e^{ia}+e^{-ia})=\\cos a.</span><p>The return probability is <span class=\"fl-inline\">\\cos^2a</span>. The negative channel receives <span class=\"fl-inline\">\\sin^2a</span>, so the total remains one.</p>",
   "other": {
    "A": "<p>A cosine can be negative and is an amplitude.</p>",
    "C": "<p>Closed uniform evolution is oscillatory, not decay.</p>",
@@ -212,7 +212,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The Bloch azimuth is the relative phase between components, whose energy separation is <i>2μ B</i>.</p>",
+  "why": "<p>The azimuth is the phase of <span class=\"fl-inline\">C_-/C_+</span>. Its time dependence is set by the <b>difference</b> between the two energies,</p><span class=\"fl-display\">\\dot\\phi=-\\frac{E_--E_+}{\\hbar}=-\\frac{2\\mu B}{\\hbar}.</span><p>For <span class=\"fl-inline\">\\mu B&gt;0</span> the positive angular frequency is <span class=\"fl-inline\">2\\mu B/\\hbar</span>. The negative derivative specifies the sense of rotation in this convention.</p>",
   "other": {
    "A": "<p>This is one component's phase rate, not the relative rate.</p>",
    "B": "<p>The units are time, not inverse time.</p>",
@@ -222,9 +222,9 @@ Feynman.add('3-07', 'answers', {
  "MCQ-23": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The signed relative phase rate reverses with <i>B</i>, while its absolute magnitude is unchanged.</p>",
+  "why": "<p>For a spin with a transverse component, the relative phase advances at the signed rate <span class=\"fl-inline\">-2\\mu B/\\hbar</span>. Substituting <span class=\"fl-inline\">-B</span> reverses this rate and preserves its magnitude. Thus the direction of precession reverses and its period remains <span class=\"fl-inline\">\\pi\\hbar/|\\mu B|</span>.</p>",
   "other": {
-   "B": "<p>Only zero field stops it.</p>",
+   "B": "<p>Reversal leaves the energy splitting nonzero. A transverse component continues to rotate.</p>",
    "C": "<p>Populations remain normalized.</p>",
    "D": "<p>Measured probabilities are real.</p>"
   }
@@ -232,7 +232,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-24": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Intrinsic spin is a quantum degree of freedom; the Bloch vector summarizes outcomes rather than a material surface.</p>",
+  "why": "<p>The precessing vector is built from expectations of the Pauli matrices. For example, <span class=\"fl-inline\">s_x+is_y=2C_+^*C_-</span> rotates as the two amplitudes acquire different phases. Directional count rates can follow a circle without specifying positions or velocities of material points on a surface.</p>",
   "other": {
    "A": "<p>Spin is angular momentum.</p>",
    "B": "<p>Magnetic coupling drives its phases.</p>",
@@ -242,7 +242,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-25": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The limit is an approximation derived within quantum evolution.</p>",
+  "why": "<p>For a narrow packet in a smooth potential, the mean force can be approximated by the force at the mean position. Then</p><span class=\"fl-display\">M\\ddot{\\mathbf R}\\simeq-\\nabla V(\\mathbf R),\\qquad \\mathbf R=\\langle\\mathbf r\\rangle.</span><p>This is Newton's equation for the center, valid while spreading and branching remain small on the force-variation scale.</p>",
   "other": {
    "B": "<p>The underlying theory remains quantum.</p>",
    "C": "<p>Coherence may survive unless physically suppressed.</p>",
@@ -452,7 +452,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The cosine argument first reaches <i>π/2</i>.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">a=\\mu Bt/\\hbar</span>. A zero requires <span class=\"fl-inline\">\\cos a=0</span> and the first positive solution for <span class=\"fl-inline\">\\mu B&gt;0</span> is <span class=\"fl-inline\">a=\\pi/2</span>. Thus</p><span class=\"fl-display\">t_0=\\frac{\\pi\\hbar}{2\\mu B}.</span><p>At this instant the two spin components differ in phase by <span class=\"fl-inline\">\\pi</span>, so the spin points along <span class=\"fl-inline\">-x</span>.</p>",
   "other": {
    "A": "<p>That is the quarter-direction time, when the state points along <i>-y</i>.</p>",
    "B": "<p>At this later time the <i>+x</i> probability has returned.</p>",
@@ -462,7 +462,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-47": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The angular frequency is linear in <i>B</i>; this question concerns frequency, not the first zero time, which would be halved.</p>",
+  "why": "<p>Hold <span class=\"fl-inline\">\\mu</span> fixed and compare the energy spacings in the two fields,</p><span class=\"fl-display\">\\frac{|\\omega_L(2B)|}{|\\omega_L(B)|}=\\frac{2|\\mu(2B)|}{2|\\mu B|}=2.</span><p>Doubling the field doubles the angular frequency. The period and the first zero time of the return signal are both halved.</p>",
   "other": {
    "A": "<p>The rate is directly proportional to field.</p>",
    "C": "<p>No square-law appears in the ideal splitting.</p>",
@@ -472,7 +472,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-48": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Cosine squared is even in <i>B</i>, though other phase-sensitive directional observables track the reversed sense.</p>",
+  "why": "<p>Starting from <span class=\"fl-inline\">+x</span>, reversal changes <span class=\"fl-inline\">a=\\mu Bt/\\hbar</span> to <span class=\"fl-inline\">-a</span>. The return signal is even, <span class=\"fl-inline\">\\cos^2(-a)=\\cos^2a</span>. A positive <span class=\"fl-inline\">y</span> test gives</p><span class=\"fl-display\">P_{+y}(B)=\\tfrac12[1-\\sin(2a)].</span><p>Its deviation from half reverses sign, revealing which way the spin turns.</p>",
   "other": {
    "A": "<p>Cosine squared is even rather than complementary.</p>",
    "B": "<p>Probabilities remain real.</p>",
@@ -482,7 +482,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 20,
-  "why": "<p>A spin-sensitive analyzer converts phase evolution to frequencies.</p>",
+  "why": "<p>With an initially transverse polarized beam, sort counts by time in the two <span class=\"fl-inline\">x</span> ports. For an initial <span class=\"fl-inline\">+x</span> spin, the ideal asymmetry is</p><span class=\"fl-display\">\\frac{N_+-N_-}{N_++N_-}\\simeq\\cos(2\\mu Bt/\\hbar).</span><p>Fit the time dependence to obtain the precession frequency. A common time-dependent loss cancels if it affects both channels equally.</p>",
   "other": {
    "B": "<p>Spin-insensitive totals contain no phase-to-direction conversion.</p>",
    "C": "<p>Global phase cannot be read alone.</p>",
@@ -492,7 +492,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-50": {
   "answer": "A",
   "page": 21,
-  "why": "<p>One mean can no longer represent all outcomes.</p>",
+  "why": "<p>Imagine two equal localized branches centered near <span class=\"fl-inline\">x=\\pm d</span> with negligible overlap. Their mean is zero, even though almost no particles are detected there. A single trajectory following the mean misses both branches and cannot predict later interference on recombination.</p>",
   "other": {
    "B": "<p>Normalization alone does not guarantee a trajectory.</p>",
    "C": "<p>Large mass helps but does not eliminate coherent branches by itself.</p>",
