@@ -620,7 +620,8 @@ Feynman.add('1-21', 'practice', {
    "id": "FRQ-12",
    "page": 17,
    "title": "Driven initial-value motion",
-   "prompt": "<p>For the system in FRQ-11, suppose <i>x(0)=0</i> and <i>v(0)=0</i> when the cosine drive is applied.</p><p><b>(a) (3 points)</b> Write the full homogeneous-plus-particular form.</p><p><b>(b) (3 points)</b> determine both homogeneous constants.</p><p><b>(c) (3 points)</b> Write the final motion and verify its initial values.</p><p><b>(d) (3 points)</b> Explain why two frequencies appear despite a single-frequency drive.</p>"
+   "prompt": "<p>An undamped <span class=\"fl-inline\">1.50\\,\\mathrm{kg}</span> oscillator has <span class=\"fl-inline\">k=96.0\\,\\mathrm{N/m}</span>. At <span class=\"fl-inline\">t=0</span> it is at rest at equilibrium when a force <span class=\"fl-inline\">F(t)=(3.00\\,\\mathrm N)\\cos(6.00t)</span> is switched on, with <span class=\"fl-inline\">t</span> in seconds.</p><p><b>(a) (3 points)</b> Write the full homogeneous-plus-particular form.</p><p><b>(b) (3 points)</b> Determine both homogeneous constants.</p><p><b>(c) (3 points)</b> Write the final motion and verify its initial values.</p><p><b>(d) (3 points)</b> Explain why two frequencies appear despite a single-frequency drive.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",

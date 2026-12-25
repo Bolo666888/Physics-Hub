@@ -626,7 +626,8 @@ Feynman.add('1-23', 'practice', {
    "id": "FRQ-13",
    "page": 18,
    "title": "Exact half-power points",
-   "prompt": "<p>For the circuit in the preceding problem:</p><p><b>(a) (3 points)</b> Derive the half-power condition <i>|ω L-1/(ω C)|=R</i>.</p><p><b>(b) (3 points)</b> Solve for both half-power angular frequencies.</p><p><b>(c) (3 points)</b> Verify that their separation is <i>R/L</i>.</p><p><b>(d) (3 points)</b> Calculate <i>Q</i> in two equivalent ways and comment on whether a narrow-band approximation is strong.</p>"
+   "prompt": "<p>A series RLC circuit has <span class=\"fl-inline\">R=30.0\\,\\Omega</span>, <span class=\"fl-inline\">L=80.0\\,\\mathrm{mH}</span> and <span class=\"fl-inline\">C=50.0\\,\\mu\\mathrm F</span>. Sweep the drive frequency while holding the peak voltage at <span class=\"fl-inline\">12.0\\,\\mathrm V</span>.</p><p><b>(a) (3 points)</b> Derive the half-power condition <i>|ω L-1/(ω C)|=R</i>.</p><p><b>(b) (3 points)</b> Solve for both half-power angular frequencies.</p><p><b>(c) (3 points)</b> Verify that their separation is <i>R/L</i>.</p><p><b>(d) (3 points)</b> Calculate <i>Q</i> in two equivalent ways and comment on whether a narrow-band approximation is strong.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-14",

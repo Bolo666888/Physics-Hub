@@ -620,7 +620,8 @@ Feynman.add('1-24', 'practice', {
    "id": "FRQ-12",
    "page": 18,
    "title": "RLC initial-value ringdown",
-   "prompt": "<p>For the circuit in the preceding problem, let <i>v<sub>C</sub>(0)=10.0 V</i> and <i>i(0)=0</i>.</p><p><b>(a) (3 points)</b> Write the underdamped capacitor-voltage form.</p><p><b>(b) (3 points)</b> Apply both initial conditions to find its coefficients.</p><p><b>(c) (3 points)</b> Write current <i>i=C dv<sub>C</sub>/dt</i> and evaluate its initial derivative.</p><p><b>(d) (3 points)</b> Check initial energy and state where it is dissipated.</p>"
+   "prompt": "<p>A source-free series circuit has <span class=\"fl-inline\">L=50.0\\,\\mathrm{mH}</span>, <span class=\"fl-inline\">C=5.00\\,\\mu\\mathrm F</span> and <span class=\"fl-inline\">R=60.0\\,\\Omega</span>. Initially <span class=\"fl-inline\">v_C(0)=10.0\\,\\mathrm V</span> and <span class=\"fl-inline\">i(0)=0</span>.</p><p><b>(a) (3 points)</b> Write the underdamped capacitor-voltage form.</p><p><b>(b) (3 points)</b> Apply both initial conditions to find its coefficients.</p><p><b>(c) (3 points)</b> Write current <i>i=C dv<sub>C</sub>/dt</i> and evaluate its initial derivative.</p><p><b>(d) (3 points)</b> Check initial energy and state where it is dissipated.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-13",
@@ -632,7 +633,8 @@ Feynman.add('1-24', 'practice', {
    "id": "FRQ-14",
    "page": 19,
    "title": "Change resistance and Q",
-   "prompt": "<p>Use the <i>L</i> and <i>C</i> in the preceding problem for total series resistances <i>20.0</i>, <i>63.2</i>, and <i>200 Ω</i>.</p><p><b>(a) (3 points)</b> Calculate <i>R<sub>crit</sub></i> and classify all three.</p><p><b>(b) (3 points)</b> For underdamped cases, calculate <i>Q</i>, <i>α</i>, and <i>ω<sub>d</sub></i>.</p><p><b>(c) (3 points)</b> For <i>200 Ω</i>, calculate both real roots and identify the slow time scale.</p><p><b>(d) (3 points)</b> Describe the three capacitor-voltage traces and explain why more resistance is not always faster.</p>"
+   "prompt": "<p>A series circuit has <span class=\"fl-inline\">L=10.0\\,\\mathrm{mH}</span> and <span class=\"fl-inline\">C=10.0\\,\\mu\\mathrm F</span>. Apply a <span class=\"fl-inline\">5.00\\,\\mathrm V</span> step from rest with an initially uncharged capacitor. Compare total series resistances of <span class=\"fl-inline\">20.0</span>, <span class=\"fl-inline\">63.2</span> and <span class=\"fl-inline\">200\\,\\Omega</span>.</p><p><b>(a) (3 points)</b> Calculate <i>R<sub>crit</sub></i> and classify all three.</p><p><b>(b) (3 points)</b> For underdamped cases, calculate <i>Q</i>, <i>α</i>, and <i>ω<sub>d</sub></i>.</p><p><b>(c) (3 points)</b> For <i>200 Ω</i>, calculate both real roots and identify the slow time scale.</p><p><b>(d) (3 points)</b> Describe the three capacitor-voltage traces and explain why more resistance is not always faster.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-15",
