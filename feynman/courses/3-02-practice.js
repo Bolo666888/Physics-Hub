@@ -291,79 +291,86 @@ Feynman.add('3-02', 'practice', {
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>For the convention <i>ψ=A</i><span class=\"fl-inline\">e^{i(\\omega t-\\mathbf{k}\\cdot\\mathbf{r})}</span>, which particle relations are consistent?</p>",
+   "prompt": "<p>The chapter writes a plane wave as <span class=\"fl-inline\">Ae^{i(\\omega t-kx)}</span>. For <span class=\"fl-inline\">\\psi=Ae^{i(6t/\\tau-2x/\\ell)}</span> with <span class=\"fl-inline\">\\tau,\\ell&gt;0</span>, what energy and momentum are assigned?</p>",
    "choices": [
-    "<i>E=</i>ℏ<i>ω</i> and <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b>.",
-    "<i>E=ω/</i>ℏ and <b><i>p</i></b> <i>=</i> <b><i>k</i></b> <i>/</i>ℏ.",
-    "<i>E=</i>ℏ <i>k</i> and <b><i>p</i></b> <i>=</i>ℏ<i>ω</i>.",
-    "Energy and momentum have no relation to phase rates."
-   ]
+    "<span class=\"fl-inline\">E=6\\hbar/\\tau,\\ p=2\\hbar/\\ell</span>",
+    "<span class=\"fl-inline\">E=6\\hbar/\\tau,\\ p=-2\\hbar/\\ell</span>",
+    "<span class=\"fl-inline\">E=6h/\\tau,\\ p=2h/\\ell</span>",
+    "<span class=\"fl-inline\">E=2\\hbar/\\tau,\\ p=6\\hbar/\\ell</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>The particle becomes relativistic while the same nonrelativistic dispersion <i>E=p<sup>2</sup>/(2m)</i> is retained. Which limitation identifies the failed part of the model?</p>",
+   "prompt": "<p>A free particle’s momentum becomes comparable with <span class=\"fl-inline\">mc</span>. What must be revised in a plane-wave treatment that uses <span class=\"fl-inline\">p^2/(2m)</span> for kinetic energy?</p>",
    "choices": [
-    "Keep <i>E=p<sup>2</sup>/(2m)</i> at every speed and repair relativity only by replacing ℏ with <i>h</i>.",
-    "Discard wave amplitudes entirely because relativistic particles cannot exhibit diffraction or interference, for the complete recorded event in this run.",
-    "The plane-wave amplitude idea survives, but relativistic energy-momentum dispersion must replace <i>E=p<sup>2</sup>/(2m)</i>.",
-    "Make all position outcomes equally likely because relativity removes every preparation-dependent probability, under the stated preparation and detector settings."
-   ]
+    "Abandon every complex amplitude.",
+    "Replace <span class=\"fl-inline\">p=\\hbar k</span> by <span class=\"fl-inline\">p=hk</span> at high momentum.",
+    "Use relativistic dispersion while retaining the plane-wave phase relations.",
+    "Keep the quadratic kinetic energy and merely add a constant rest energy at all momenta."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>The sign of <b><i>k</i></b> is reversed without changing <i>|A|</i>. Which independent check predicts the momentum and position probability changes?</p>",
+   "prompt": "<p>For a free plane wave with nonzero <span class=\"fl-inline\">k</span>, reverse the sign of <span class=\"fl-inline\">k</span> and keep <span class=\"fl-inline\">|A|</span> unchanged. What happens to the momentum and position density?</p>",
    "choices": [
-    "Both energy and <i>|ψ|<sup>2</sup></i> reverse sign when <i>k</i> changes sign, for the complete recorded event in this run.",
-    "Momentum reverses from <i>+</i>ℏ <i>k</i> to <i>-</i>ℏ <i>k</i>, while the constant plane-wave position probability remains unchanged.",
-    "Momentum is unchanged because the two waves have the same absolute-square position density.",
-    "The uniform density is reflected into a new nonuniform distribution centered at <i>-x</i>."
-   ]
+    "Both reverse sign.",
+    "Momentum reverses and the uniform density is unchanged.",
+    "Momentum is unchanged because the density is unchanged.",
+    "The position density becomes a standing wave."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 12,
-   "prompt": "<p>A neutron interferometer recombines two free-propagation routes. Which use of the probability-wave amplitude is justified?</p>",
+   "prompt": "<p>A neutron interferometer recombines two coherent free-propagation routes at one output without leaving a route record. How is the output probability calculated?</p>",
    "choices": [
-    "Square each arm amplitude before the recombiner and add the two probabilities, even when no path record exists.",
-    "Treat the amplitude as a literal neutron-mass density divided continuously between both arms, for this experiment's declared coherent alternatives.",
-    "Use the photon relation <i>E=pc</i> for the slow massive neutron in every propagation segment.",
-    "Add the two route amplitudes at recombination, retain their relative phase, and square only the total neutron amplitude."
-   ]
+    "Add the route probabilities with no cross term.",
+    "Multiply the amplitudes for the two alternative routes.",
+    "Add only their absolute values.",
+    "Add the complex amplitudes and take the absolute square of their sum."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>Someone calls <i>|ψ|<sup>2</sup></i> a literal continuous division of one particle's mass. Which chapter-specific misconception corrects that interpretation?</p>",
+   "prompt": "<p>Which statement gives the detection meaning of <span class=\"fl-inline\">|\\psi(\\mathbf r)|^2</span> for one particle in a normalized state?</p>",
    "choices": [
-    "The density <i>|ψ|<sup>2</sup></i> predicts event frequencies, but it omits phase and is not a literal continuous distribution of one particle's mass.",
-    "The density <i>|ψ|<sup>2</sup></i> contains the full phase, so the complex amplitude is unnecessary, for this experiment's declared coherent alternatives.",
-    "One particle's mass is physically divided in proportion to <i>|ψ|<sup>2</sup></i> and later reassembled at the detector, within the approximation named in the question.",
-    "A single localized click must reveal the complete spatial phase of the incoming state, for the complete recorded event in this run."
-   ]
+    "Its integral over a region predicts the fraction of detections there in repeated trials.",
+    "It is the fraction of the particle’s mass measured at each point in every trial.",
+    "It specifies every relative phase in the state.",
+    "It is the point probability at each location in a continuum."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>A real momentum analyzer has finite acceptance and blur. Which limitation separates instrumental width from the state's intrinsic Fourier width?</p>",
+   "prompt": "<p>With broad acceptance, a momentum analyzer has independent Gaussian blur of standard deviation 3 momentum units. The measured distribution has standard deviation 5. What intrinsic width follows?</p>",
    "choices": [
-    "Identify the entire measured width as intrinsic because an ideal uncertainty relation already includes detector blur.",
-    "Subtract the detector standard deviation linearly from the measured standard deviation for every Gaussian response.",
-    "Model the detector response separately; for independent Gaussian blur, measured variance is the sum of intrinsic and detector variances.",
-    "Assume any finite blur forces the intrinsic state to saturate <i>Δ xΔ p=</i>ℏ<i>/2</i>."
-   ]
+    "<span class=\"fl-inline\">2</span>",
+    "<span class=\"fl-inline\">\\sqrt{34}</span>",
+    "<span class=\"fl-inline\">4</span>",
+    "<span class=\"fl-inline\">5</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>A packet is translated and then multiplied by a linear phase. Which check predicts which means and widths change?</p>",
+   "prompt": "<p>With Fourier factors <span class=\"fl-inline\">e^{-ikx}</span> and <span class=\"fl-inline\">p=\\hbar k</span>, replace <span class=\"fl-inline\">\\psi(x)</span> by <span class=\"fl-inline\">e^{-ik_0x}\\psi(x-a)</span>. How do the position and momentum statistics change?</p>",
    "choices": [
-    "Translating the packet broadens its momentum distribution because a larger mean position requires larger <i>Δ p</i>.",
-    "Translation shifts mean position, linear phase shifts mean momentum, and neither operation changes the corresponding distribution widths.",
-    "Multiplying by a linear phase narrows the position density even though its absolute square is unchanged.",
-    "The two operations make both variances vanish because the new means are known exactly."
-   ]
+    "The means shift by <span class=\"fl-inline\">-a</span> and <span class=\"fl-inline\">-\\hbar k_0</span>.",
+    "The means shift by <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">\\hbar k_0</span> with both widths unchanged.",
+    "Only the position width changes.",
+    "Both means stay fixed because all phases are unobservable."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",

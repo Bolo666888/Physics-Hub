@@ -242,37 +242,72 @@ Feynman.add('3-02', 'answers', {
  "MCQ-25": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Planck's constant converts temporal phase rate to energy and spatial phase gradient to momentum. In this item, that rule applies to Philosophical implications because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence.</p>"
+  "why": "<p>The coefficients of <span class=\"fl-inline\">t</span> and <span class=\"fl-inline\">x</span> give the angular frequency <span class=\"fl-inline\">\\omega=6/\\tau</span> and wave number <span class=\"fl-inline\">k=2/\\ell</span> in the stated convention. Since <span class=\"fl-inline\">E=\\hbar\\omega</span> and <span class=\"fl-inline\">p=\\hbar k</span>, both are positive for this wave. A surface of fixed phase moves toward increasing <span class=\"fl-inline\">x</span>, consistent with the momentum sign.</p>",
+  "other": {
+   "B": "<p>The negative sign is already present in the phase convention. Matching <span class=\"fl-inline\">-kx</span> yields positive <span class=\"fl-inline\">k</span>.</p>",
+   "C": "<p>The coefficients measure phase in radians. Using <span class=\"fl-inline\">h</span> here introduces an extra factor of <span class=\"fl-inline\">2\\pi</span>.</p>",
+   "D": "<p>The coefficient of time fixes the energy and the coefficient of position fixes the momentum.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The limitation is dynamical, not a loss of quantum phase: nonrelativistic dispersion fails when speeds approach light speed or particle creation becomes relevant. In this item, that rule applies to Probability wave amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Dimensions give <i>[</i>ℏ<i>ω]=energy</i> and <i>[</i>ℏ <i>k]=momentum</i>. A global shift of the entire phase changes no probability. Reversing <b><i>k</i></b> reverses momentum. A packet made narrower in <b><i>r</i></b> must draw from a broader <b><i>k</i></b> distribution.</p>"
+  "why": "<p>The nonrelativistic kinetic energy is the leading correction above the rest energy at small momentum. For a free massive particle the positive relativistic energy is</p><span class=\"fl-display\">E=\\sqrt{m^2c^4+p^2c^2}.</span><p>Expanding for <span class=\"fl-inline\">p\\ll mc</span> gives <span class=\"fl-inline\">E\\simeq mc^2+p^2/(2m)</span>. At high momentum the group velocity <span class=\"fl-inline\">dE/dp=pc^2/E</span> approaches <span class=\"fl-inline\">c</span> instead of growing without limit.</p>",
+  "other": {
+   "A": "<p>Relativistic free motion also admits a description using energy and momentum modes.</p>",
+   "B": "<p>The factor <span class=\"fl-inline\">2\\pi</span> distinguishing <span class=\"fl-inline\">h</span> from <span class=\"fl-inline\">\\hbar</span> comes from using angular wave number, independent of speed.</p>",
+   "D": "<p>A constant leaves the slope <span class=\"fl-inline\">p/m</span> unchanged, so the high-momentum group velocity would still be incorrect.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The phase gradient changes sign but the absolute square of the constant-amplitude plane wave does not. In this item, that rule applies to Probability wave amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Dimensions give <i>[</i>ℏ<i>ω]=energy</i> and <i>[</i>ℏ <i>k]=momentum</i>. A global shift of the entire phase changes no probability. Reversing <b><i>k</i></b> reverses momentum. A packet made narrower in <b><i>r</i></b> must draw from a broader <b><i>k</i></b> distribution.</p>"
+  "why": "<p>Replace <span class=\"fl-inline\">k</span> by <span class=\"fl-inline\">-k</span> in <span class=\"fl-inline\">Ae^{i(\\omega t-kx)}</span>. The slope of the spatial phase changes sign and <span class=\"fl-inline\">p</span> becomes <span class=\"fl-inline\">-\\hbar k</span>. The position density remains <span class=\"fl-inline\">|A|^2</span> because the exponential has unit modulus in either case. A momentum measurement distinguishes these two states.</p>",
+  "other": {
+   "A": "<p>A probability density cannot acquire a negative sign.</p>",
+   "C": "<p>Density alone omits the spatial phase gradient that identifies the propagation direction.</p>",
+   "D": "<p>A standing wave would require a superposition of the two directions. Here one wave replaces the other.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The free-propagation amplitude transfers directly to neutron interferometry because the unrecorded routes lead to one complete output event. In this item, that rule applies to Probability wave amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Dimensions give <i>[</i>ℏ<i>ω]=energy</i> and <i>[</i>ℏ <i>k]=momentum</i>. A global shift of the entire phase changes no probability. Reversing <b><i>k</i></b> reverses momentum. A packet made narrower in <b><i>r</i></b> must draw from a broader <b><i>k</i></b> distribution.</p>"
+  "why": "<p>If the routes leave identical final spin and apparatus states, their amplitudes interfere at recombination. For equal contributions <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">Ae^{i\\delta}</span> the count density is <span class=\"fl-inline\">2|A|^2(1+\\cos\\delta)</span>. A phase change of <span class=\"fl-inline\">\\pi</span> exchanges the bright and dark outputs in a balanced interferometer.</p>",
+  "other": {
+   "A": "<p>That operation would miss the observed response to phase shifts.</p>",
+   "B": "<p>A product describes successive stages along a path. A neutron can reach the output through either branch here.</p>",
+   "C": "<p>Magnitudes alone force the constructive result even for opposite phases.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Interference requires phase information that an ordinary material density does not contain. In this item, that rule applies to Probability wave amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Dimensions give <i>[</i>ℏ<i>ω]=energy</i> and <i>[</i>ℏ <i>k]=momentum</i>. A global shift of the entire phase changes no probability. Reversing <b><i>k</i></b> reverses momentum. A packet made narrower in <b><i>r</i></b> must draw from a broader <b><i>k</i></b> distribution.</p>"
+  "why": "<p>In a normalized state, <span class=\"fl-inline\">\\int_R |\\psi|^2\\,dV</span> predicts the probability of detecting a particle in region <span class=\"fl-inline\">R</span>. A value of <span class=\"fl-inline\">0.30</span> predicts about 30 percent of many trials there. It does not split one particle’s measured charge or mass into fractions. States with the same initial density can have different phases and later evolve differently.</p>",
+  "other": {
+   "B": "<p>A localized ideal detection registers the particle as one event. The fraction describes repeated measurements.</p>",
+   "C": "<p>Taking an absolute square eliminates spatial phase information.</p>",
+   "D": "<p>A continuous position density has units of inverse volume. A finite-region probability requires an integral.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Finite acceptance and resolution contribute an instrumental distribution that must be deconvolved from the state distribution. In this item, that rule applies to Measurement of position and momentum because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <span class=\"fl-inline\">e^{-ik_0 x}</span> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product.</p>"
+  "why": "<p>If <span class=\"fl-inline\">p_{\\rm read}=p+\\epsilon</span> and the detector error is independent, the covariance vanishes. Thus <span class=\"fl-inline\">\\sigma_{\\rm read}^2=\\sigma_p^2+\\sigma_{\\rm det}^2</span>. Here</p><span class=\"fl-display\">\\sigma_p=\\sqrt{5^2-3^2}=4</span><p>in the given momentum units. A restrictive acceptance window would also distort the sample and needs a separate response model.</p>",
+  "other": {
+   "A": "<p>Direct subtraction treats the errors as aligned changes in width. Independent blur adds variances.</p>",
+   "B": "<p>Adding the detector variance again would describe further blurring.</p>",
+   "D": "<p>Ignoring the calibrated detector overestimates the state’s intrinsic spread.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 25,
-  "why": "<p>A rigid translation and a Fourier-space translation alter centers but preserve variances. In this item, that rule applies to Measurement of position and momentum because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <span class=\"fl-inline\">e^{-ik_0 x}</span> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product.</p>"
+  "why": "<p>Substitute <span class=\"fl-inline\">y=x-a</span> in the expectation of position. The translated packet has mean <span class=\"fl-inline\">\\bar x+a</span>. Multiplication by <span class=\"fl-inline\">e^{-ik_0x}</span> shifts each Fourier factor <span class=\"fl-inline\">e^{-ikx}</span> to <span class=\"fl-inline\">e^{-i(k+k_0)x}</span>, so <span class=\"fl-inline\">\\bar p</span> rises by <span class=\"fl-inline\">\\hbar k_0</span>. The two densities are simply translated, leaving their standard deviations unchanged.</p>",
+  "other": {
+   "A": "<p>The envelope is centered farther to the right for positive <span class=\"fl-inline\">a</span>, and the phase convention shifts its wave numbers upward by <span class=\"fl-inline\">k_0</span>.</p>",
+   "C": "<p>A rigid translation leaves the shape and width unchanged. The linear phase also preserves the position density.</p>",
+   "D": "<p>The added phase varies with position, so it changes the momentum distribution even though it has unit magnitude.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "C",
