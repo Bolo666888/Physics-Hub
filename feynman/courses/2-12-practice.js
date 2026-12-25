@@ -604,19 +604,22 @@ Feynman.add('2-12', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Build a complete analog dictionary",
-   "prompt": "<p><b>(a) (3 points)</b> A field <i>u</i> obeys ∇ <i>·(c</i> ∇ <i>u)=-s</i>. Define a flux that converts this to a conservation statement.</p><p><b>(b) (3 points)</b> Map the scalar, flux, coefficient, and source to steady heat conduction.</p><p><b>(c) (3 points)</b> Map Dirichlet and zero-Neumann boundary data to one thermal realization each.</p><p><b>(d) (3 points)</b> Explain two facts that cannot be inferred merely because the equation matches electrostatics.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A field <i>u</i> obeys ∇ <i>·(c</i> ∇ <i>u)=-s</i>. Define a flux that converts this to a conservation statement.</p><p><b>(b) (3 points)</b> Map the scalar, flux, coefficient, and source to steady heat conduction.</p><p><b>(c) (3 points)</b> Map Dirichlet and zero-Neumann boundary data to one thermal realization each.</p><p><b>(d) (3 points)</b> Explain two facts that cannot be inferred merely because the equation matches electrostatics.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 17,
    "title": "Cylindrical heat loss",
-   "prompt": "<p><b>(a) (3 points)</b> A long insulated pipe has inner radius <i>a</i>, outer radius <i>b</i>, length <i>L</i>, and steady outward heat rate <i>G</i>. Derive <i>h<sub>r</sub>(r)</i> from conservation.</p><p><b>(b) (3 points)</b> Use Fourier's law to derive the temperature profile for boundary values <i>T(a)=T<sub>1</sub></i> and <i>T(b)=T<sub>2</sub></i>.</p><p><b>(c) (3 points)</b> Obtain the heat-loss rate and define a cylindrical thermal resistance.</p><p><b>(d) (3 points)</b> Two materials meet at radius <i>c</i>, with conductivities <i>K<sub>1</sub></i> and <i>K<sub>2</sub></i>. Write the total resistance and state the interface conditions.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Model the insulation on a long pipe as a cylindrical shell with no internal heat production, inner radius <i>a</i>, outer radius <i>b</i>, length <i>L</i>, and steady outward heat rate <i>G</i>. Derive <i>h<sub>r</sub>(r)</i> from conservation.</p><p><b>(b) (3 points)</b> Use Fourier's law to derive the temperature profile for boundary values <i>T(a)=T<sub>1</sub></i> and <i>T(b)=T<sub>2</sub></i>.</p><p><b>(c) (3 points)</b> Obtain the heat-loss rate and define a cylindrical thermal resistance.</p><p><b>(d) (3 points)</b> Two materials meet at radius <i>c</i>, with conductivities <i>K<sub>1</sub></i> and <i>K<sub>2</sub></i>. Write the total resistance and state the interface conditions.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "Buried point heat source and image method",
-   "prompt": "<p><b>(a) (3 points)</b> A point source of power <i>G</i> is depth <i>a</i> below a plane bounding a homogeneous material of conductivity <i>K</i>. State the boundary condition for a perfectly insulating plane.</p><p><b>(b) (3 points)</b> Choose an image source and prove the boundary condition is satisfied.</p><p><b>(c) (3 points)</b> Derive the surface temperature rise as a function of lateral radius <i>ρ</i>, using <i>T<sub>∞</sub></i> as reference.</p><p><b>(d) (3 points)</b> Find the half-maximum radius and name two reasons a real surface may disagree.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A point source of power <i>G</i> is depth <i>a</i> below a plane bounding a homogeneous material of conductivity <i>K</i>. State the boundary condition for a perfectly insulating plane.</p><p><b>(b) (3 points)</b> Choose an image source and prove the boundary condition is satisfied.</p><p><b>(c) (3 points)</b> Derive the surface temperature rise as a function of lateral radius <i>ρ</i>, using <i>T<sub>∞</sub></i> as reference.</p><p><b>(d) (3 points)</b> Find the half-maximum radius and name two reasons a real surface may disagree.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
