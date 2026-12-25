@@ -243,112 +243,122 @@ Feynman.add('2-02', 'practice', {
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Which statement most accurately applies <b>zero divergence</b> to uniform through-flow across a tiny box?</p>",
+   "prompt": "<p>A uniform flow passes through a small closed box. What does zero divergence imply about this box?</p>",
    "choices": [
-    "Zero divergence forces every component to vanish.",
-    "Zero divergence forbids flux through any open surface.",
-    "Zero divergence means balanced local inflow and outflow, not zero field and not necessarily zero curl.",
-    "Zero divergence implies the field is a gradient."
-   ]
+    "The speed is zero at the center.",
+    "The flux through each individual face vanishes.",
+    "The total inflow and total outflow balance.",
+    "Flow must follow the boundary without crossing it."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>A student analyzes rigid rotation of an incompressible fluid and proposes: \"Zero divergence forces every component to vanish.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student argues that zero divergence forces every velocity component to vanish. Which field describes rigid rotation and provides a counterexample for <span class=\"fl-inline\">\\omega&gt;0</span>?</p>",
    "choices": [
-    "Accept the proposal because Zero divergence forbids flux through any open surface.",
-    "Replace it with Zero divergence implies the field is a gradient.",
-    "No conclusion is possible even after using ∇ <i>·</i> <b><i>A</i></b> <i>=0.</i>",
-    "Use Zero divergence means balanced local inflow and outflow, not zero field and not necessarily zero curl. Therefore, A field may carry material or energy steadily through a volume with no local accumulation."
-   ]
+    "<span class=\"fl-inline\">(\\omega x,\\omega y,0)</span>",
+    "<span class=\"fl-inline\">(\\omega x,0,0)</span>",
+    "<span class=\"fl-inline\">(0,-\\omega y,0)</span>",
+    "<span class=\"fl-inline\">(-\\omega y,\\omega x,0)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>Which statement most accurately applies <b>curl</b> to a tiny paddle wheel in a velocity field?</p>",
+   "prompt": "<p>A tiny paddle wheel with a fixed axle samples a smooth velocity field. Which local measure describes the tendency to spin about that axle?</p>",
    "choices": [
-    "Curl is a scalar source strength.",
-    "Any curved field line guarantees nonzero curl.",
-    "Curl uses normal components through a surface.",
-    "Curl is the limiting circulation per area vector, with direction set by the right-hand rule."
-   ]
+    "Velocity magnitude at the axle.",
+    "Net outward flux per unit volume.",
+    "Gradient of speed along the axle.",
+    "Component of curl along the axle."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
    "page": 10,
-   "prompt": "<p>A student analyzes circulation around shrinking loops and proposes: \"Curl is a scalar source strength.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student calls curl a scalar source strength. What does circulation divided by area measure as a planar loop shrinks to a regular point?</p>",
    "choices": [
-    "Accept the proposal because Any curved field line guarantees nonzero curl.",
-    "Replace it with Curl uses normal components through a surface.",
-    "No conclusion is possible even after using <i>(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)·n̂=∮</i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>/Δ a for a shrinking loop.</i>",
-    "Use Curl is the limiting circulation per area vector, with direction set by the right-hand rule. Therefore, It measures local rotational tendency through cross derivatives, not merely curved-looking lines."
-   ]
+    "The divergence at that point.",
+    "The speed at that point.",
+    "The magnitude of curl for any loop orientation.",
+    "The signed projection of curl on the loop normal."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>Which statement most accurately applies <b>curl orientation</b> to counterclockwise circulation in the (xy)-plane?</p>",
+   "prompt": "<p>For tiny loops in the <span class=\"fl-inline\">xy</span> plane, circulation per area approaches a positive value when counted counterclockwise as seen from <span class=\"fl-inline\">+z</span>. Which curl component is fixed by this observation?</p>",
    "choices": [
-    "Counterclockwise is positive from every viewpoint.",
-    "Curl direction lies tangent to the circulation plane.",
-    "Positive circulation and curl direction are linked by the right-hand rule, so reversing the normal reverses the signed circulation convention.",
-    "Reversing orientation changes curl as a physical field property."
-   ]
+    "A positive <span class=\"fl-inline\">x</span> component.",
+    "A negative <span class=\"fl-inline\">z</span> component.",
+    "A positive <span class=\"fl-inline\">z</span> component.",
+    "A negative <span class=\"fl-inline\">y</span> component."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>A student analyzes the same loop viewed from the opposite side and proposes: \"Counterclockwise is positive from every viewpoint.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A path is drawn counterclockwise when viewed along its normal toward the page. Another observer looks from the other side. What happens if the arrows on the path stay fixed?</p>",
    "choices": [
-    "Accept the proposal because Curl direction lies tangent to the circulation plane.",
-    "Replace it with Reversing orientation changes curl as a physical field property.",
-    "No conclusion is possible even after using <i>n̂→positive loop orientation.</i>",
-    "Use Positive circulation and curl direction are linked by the right-hand rule, so reversing the normal reverses the signed circulation convention. Therefore, Orientation is part of the definition rather than an afterthought."
-   ]
+    "It appears counterclockwise and the integral changes sign.",
+    "It appears clockwise and the integral changes sign.",
+    "It appears counterclockwise and the integral stays the same.",
+    "It appears clockwise and the integral stays the same."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>Which statement most accurately applies <b>rigid rotation</b> to velocity <b><i>v</i></b> <i>=</i> <b><i>Ω</i></b> <i>×</i> <b><i>r</i></b>?</p>",
+   "prompt": "<p>For rigid rotation <span class=\"fl-inline\">\\mathbf v=\\boldsymbol\\Omega\\times\\mathbf r</span> with constant angular velocity, which pair gives the divergence and curl?</p>",
    "choices": [
-    "Rigid rotation has positive divergence because points move.",
-    "Its curl equals <b><i>Ω</i></b> <i>/2</i>.",
-    "Rigid rotation has zero divergence and curl <i>2</i> <b><i>Ω</i></b>, separating expansion from rotation.",
-    "Zero divergence forbids any motion."
-   ]
+    "<span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">\\boldsymbol\\Omega</span>",
+    "<span class=\"fl-inline\">2|\\boldsymbol\\Omega|</span> and <span class=\"fl-inline\">\\mathbf0</span>",
+    "<span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">2\\boldsymbol\\Omega</span>",
+    "<span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">\\mathbf0</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>A student analyzes a rotating disk sampled with a tiny paddle wheel and proposes: \"Rigid rotation has positive divergence because points move.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student expects positive divergence on a rigidly rotating disk because points are moving. What do a tiny marked patch and an ideal paddle wheel moving with the disk reveal?</p>",
    "choices": [
-    "Use Rigid rotation has zero divergence and curl <i>2</i> <b><i>Ω</i></b>, separating expansion from rotation. Therefore, Material moves around without local volume expansion; the factor two follows the circulation-per-area definition.",
-    "Accept the proposal because Its curl equals <b><i>Ω</i></b> <i>/2</i>.",
-    "Replace it with Zero divergence forbids any motion.",
-    "No conclusion is possible even after using ∇ <i>·</i> <b><i>v</i></b> <i>=0,</i> ∇ <i>×</i> <b><i>v</i></b> <i>=2</i> <b><i>Ω</i></b> <i>.</i>"
-   ]
+    "Constant patch area and a spinning wheel.",
+    "Expanding patch area and a stationary wheel.",
+    "Shrinking patch area and a spinning wheel.",
+    "Constant patch area and a stationary wheel."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>Which statement most accurately applies <b>Fourier conduction</b> to heat flowing through an isotropic solid?</p>",
+   "prompt": "<p>A homogeneous isotropic solid conducts heat with <span class=\"fl-inline\">k&gt;0</span>. Which relation gives the heat-flow density <span class=\"fl-inline\">\\mathbf h</span>?</p>",
    "choices": [
-    "Heat flows in the direction of increasing temperature.",
-    "Heat-flow density points down the temperature gradient with magnitude proportional to conductivity.",
-    "Conductivity is a vector equal to the gradient.",
-    "A nonzero temperature gradient always means local temperature is changing."
-   ]
+    "<span class=\"fl-inline\">\\mathbf h=k\\nabla T</span>",
+    "<span class=\"fl-inline\">\\mathbf h=-k\\nabla T</span>",
+    "<span class=\"fl-inline\">\\mathbf h=-\\nabla T/k</span>",
+    "<span class=\"fl-inline\">\\mathbf h=kT\\nabla T</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>A student analyzes temperature varying linearly along a rod and proposes: \"Heat flows in the direction of increasing temperature.\" Which response gives the best correction?</p>",
+   "prompt": "<p>The temperature in a uniform rod increases linearly toward the right. A student predicts heat flows to the right. What does Fourier's law predict for constant conductivity?</p>",
    "choices": [
-    "Accept the proposal because Conductivity is a vector equal to the gradient.",
-    "Replace it with A nonzero temperature gradient always means local temperature is changing.",
-    "Use Heat-flow density points down the temperature gradient with magnitude proportional to conductivity. Therefore, Positive <i>κ</i> and the minus sign encode spontaneous hot-to-cold transport.",
-    "No conclusion is possible even after using <b><i>h</i></b> <i>=-κ</i> ∇ <i>T.</i>"
-   ]
+    "Flow to the right, growing stronger with <span class=\"fl-inline\">x</span>.",
+    "No heat flow because the slope is constant.",
+    "Uniform heat flow to the left.",
+    "Uniform heat flow to the right."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-31",

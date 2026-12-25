@@ -102,52 +102,52 @@ Feynman.add('2-02', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 16,
-  "why": "<p>A field may carry material or energy steadily through a volume with no local accumulation.</p>"
+  "why": "<p>For a uniform velocity the same volume per second enters and leaves opposite faces. The signed flux through the whole box is zero. Dividing by any box volume still gives zero, even though the speed at each point is nonzero.</p>"
  },
  "MCQ-22": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>·</i> <b><i>A</i></b> <i>=0.</i> A field may carry material or energy steadily through a volume with no local accumulation.</p>"
+  "why": "<p>Take <span class=\"fl-inline\">\\mathbf v=(-\\omega y,\\omega x,0)</span>. Both nonzero components depend on the other coordinate. Thus <span class=\"fl-inline\">\\partial_xv_x=\\partial_yv_y=0</span> and the divergence vanishes. A parcel can rotate while preserving its volume.</p>"
  },
  "MCQ-23": {
   "answer": "D",
   "page": 18,
-  "why": "<p>It measures local rotational tendency through cross derivatives, not merely curved-looking lines.</p>"
+  "why": "<p>On a small planar loop the circulation is approximately the normal component of curl times area. A tiny paddle wheel responds to this local rotation. For rigid rotation the angular velocity about its axle equals one half the corresponding curl component.</p>"
  },
  "MCQ-24": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The proposal is repaired by starting from <i>(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)·n̂=∮</i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>/Δ a for a shrinking loop.</i> It measures local rotational tendency through cross derivatives, not merely curved-looking lines.</p>"
+  "why": "<p>Choose a unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span> and traverse the boundary by the right-hand rule. In the limit of a shrinking planar loop,</p><span class=\"fl-display\">\\frac{\\oint\\mathbf v\\cdot d\\boldsymbol\\ell}{\\text{area}}\\to(\\nabla\\times\\mathbf v)\\cdot\\hat{\\mathbf n}.</span><p>Using three independent normals reveals three components. A scalar source strength would instead describe divergence.</p>"
  },
  "MCQ-25": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Orientation is part of the definition rather than an afterthought.</p>"
+  "why": "<p>Curl the fingers of your right hand counterclockwise as seen from <span class=\"fl-inline\">+z</span>. Your thumb points toward <span class=\"fl-inline\">+z</span>. With that normal, positive limiting circulation per area gives a positive <span class=\"fl-inline\">z</span> component of curl. The other components need separate measurements.</p>"
  },
  "MCQ-26": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The proposal is repaired by starting from <i>n̂→positive loop orientation.</i> Orientation is part of the definition rather than an afterthought.</p>"
+  "why": "<p>Moving the observer to the opposite side changes what the same path looks like. Both the directed line elements and the original normal remain fixed, so the integral is unchanged. Reversing the actual traversal would negate it.</p>"
  },
  "MCQ-27": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Material moves around without local volume expansion; the factor two follows the circulation-per-area definition.</p>"
+  "why": "<p>Choose the rotation axis along <span class=\"fl-inline\">z</span>. The velocity components are <span class=\"fl-inline\">v_x=-\\Omega y</span> and <span class=\"fl-inline\">v_y=\\Omega x</span>. Matching partial derivatives give zero divergence. The cross derivatives give <span class=\"fl-inline\">\\partial_xv_y-\\partial_yv_x=\\Omega-(-\\Omega)=2\\Omega</span>, with curl along the rotation axis.</p>"
  },
  "MCQ-28": {
   "answer": "A",
   "page": 21,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>·</i> <b><i>v</i></b> <i>=0,</i> ∇ <i>×</i> <b><i>v</i></b> <i>=2</i> <b><i>Ω</i></b> <i>.</i> Material moves around without local volume expansion; the factor two follows the circulation-per-area definition.</p>"
+  "why": "<p>On a circle of radius <span class=\"fl-inline\">r</span> centered on the rotation axis the motion is tangential, so the outward flow vanishes. The circulation is <span class=\"fl-inline\">(\\Omega r)(2\\pi r)</span>. Dividing by <span class=\"fl-inline\">\\pi r^2</span> gives <span class=\"fl-inline\">2\\Omega</span>, while a wheel carried by the rotation spins at <span class=\"fl-inline\">\\Omega</span>.</p>"
  },
  "MCQ-29": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Positive <i>κ</i> and the minus sign encode spontaneous hot-to-cold transport.</p>"
+  "why": "<p>The gradient points toward rising temperature. In an isotropic solid with positive thermal conductivity <span class=\"fl-inline\">k</span>, heat flows in the opposite direction. The minus sign implements that direction while <span class=\"fl-inline\">k</span> converts temperature slope to power per unit area.</p>"
  },
  "MCQ-30": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The proposal is repaired by starting from <b><i>h</i></b> <i>=-κ</i> ∇ <i>T.</i> Positive <i>κ</i> and the minus sign encode spontaneous hot-to-cold transport.</p>"
+  "why": "<p>With <span class=\"fl-inline\">T</span> increasing linearly along the rod, the slope is constant and positive. Fourier's law gives <span class=\"fl-inline\">h_x=-k\\,dT/dx&lt;0</span> for <span class=\"fl-inline\">k&gt;0</span>. Every cross section transmits heat toward decreasing <span class=\"fl-inline\">x</span> at the same rate for a uniform rod.</p>"
  },
  "MCQ-31": {
   "answer": "D",
