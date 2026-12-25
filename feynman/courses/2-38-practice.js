@@ -449,10 +449,10 @@ Feynman.add('2-38', 'practice', {
    "page": 11,
    "prompt": "<p>Where is the maximum torsional shear stress in a uniform solid circular shaft?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "At the centerline.",
     "At the outer surface.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "At exactly half the radius.",
+    "It has the same magnitude at all radii."
    ],
    "section": "3"
   },
@@ -461,10 +461,10 @@ Feynman.add('2-38', 'practice', {
    "page": 11,
    "prompt": "<p>What does quadrupling the density do to the shear-wave speed at fixed shear modulus <span class=\"fl-inline\">G</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It doubles the speed.",
+    "It reduces the speed to one quarter.",
     "It halves wave speed.",
-    "The chapter's governing relation cannot address this case at all."
+    "It increases the speed by a factor of four."
    ],
    "section": "3"
   },
@@ -474,9 +474,9 @@ Feynman.add('2-38', 'practice', {
    "prompt": "<p>Which seismic body waves typically arrive first at a station when both paths are through the same solid?</p>",
    "choices": [
     "Compressional P waves.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "Transverse S waves.",
+    "Both body waves together because they travel through the same solid.",
+    "The wave of smaller amplitude, regardless of polarization."
    ],
    "section": "3"
   },
@@ -485,9 +485,9 @@ Feynman.add('2-38', 'practice', {
    "page": 12,
    "prompt": "<p>How can the cross-sectional geometry of a beam raise bending rigidity without adding material?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Concentrate more of the area close to the neutral axis.",
+    "Shorten the beam while keeping the same cross section to increase <span class=\"fl-inline\">YI</span>.",
+    "Divide the same section into unconnected layers that can slide freely.",
     "Move area farther from the neutral axis."
    ],
    "section": "4"
@@ -497,10 +497,10 @@ Feynman.add('2-38', 'practice', {
    "page": 12,
    "prompt": "<p>What are the units of a beam cross section's second moment of area about its neutral axis?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Length squared.",
+    "Length cubed.",
     "Length to the fourth power.",
-    "The chapter's governing relation cannot address this case at all."
+    "Mass times length squared."
    ],
    "section": "4"
   },
@@ -510,9 +510,9 @@ Feynman.add('2-38', 'practice', {
    "prompt": "<p>Where are the magnitudes of axial stress greatest in a homogeneous beam under pure bending?</p>",
    "choices": [
     "At the farthest fibers.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "At the neutral axis.",
+    "At the cross-section centroid regardless of loading direction.",
+    "Equally throughout the cross section."
    ],
    "section": "4"
   },
@@ -521,10 +521,10 @@ Feynman.add('2-38', 'practice', {
    "page": 12,
    "prompt": "<p>A cantilever supports the same point load at its free end. What does doubling the length do to the tip deflection if material and cross section stay fixed?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The tip deflection doubles.",
     "The tip deflection increases by a factor of eight.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "The tip deflection increases by a factor of four.",
+    "The tip deflection falls to one eighth of its value."
    ],
    "section": "4"
   },
@@ -534,9 +534,9 @@ Feynman.add('2-38', 'practice', {
    "prompt": "<p>Which beam theory better describes a short, deep beam when transverse shear contributes appreciably to deflection?</p>",
    "choices": [
     "Timoshenko beam theory.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "Euler–Bernoulli theory with zero transverse shear strain.",
+    "One-dimensional Hooke's law for a purely axial bar.",
+    "Euler's ideal pin-ended buckling analysis alone."
    ],
    "section": "4"
   },
@@ -545,10 +545,10 @@ Feynman.add('2-38', 'practice', {
    "page": 13,
    "prompt": "<p>What happens to the Euler critical load of a pinned column when its length doubles at fixed material and section?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The critical load doubles.",
     "Critical load becomes one quarter.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "The critical load is halved.",
+    "The critical load falls to one eighth."
    ],
    "section": "5"
   },
@@ -557,10 +557,10 @@ Feynman.add('2-38', 'practice', {
    "page": 13,
    "prompt": "<p>How does the Euler buckling load of a fixed-free column compare with that of a pinned-pinned column of the same length, material and section?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The two critical loads are equal.",
     "It is one quarter for the same actual length and section.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "The fixed-free load is twice as large.",
+    "The fixed-free load is half as large."
    ],
    "section": "5"
   },
@@ -569,10 +569,10 @@ Feynman.add('2-38', 'practice', {
    "page": 13,
    "prompt": "<p>How does the critical load of an ideal fixed-fixed column compare with that of an otherwise identical pinned-pinned column?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It is one quarter as large.",
+    "It is twice as large.",
     "It is four times as large.",
-    "The chapter's governing relation cannot address this case at all."
+    "It is unchanged because the two physical lengths are equal."
    ],
    "section": "5"
   },
@@ -581,10 +581,10 @@ Feynman.add('2-38', 'practice', {
    "page": 13,
    "prompt": "<p>What can a lateral brace do to the Euler buckling load in the direction that it restrains?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Increase the unbraced length and reduce the critical load.",
     "Reduce effective length and raise critical load.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "Increase the Young's modulus of the column material.",
+    "Prevent buckling equally in all directions even if the brace restricts only one direction."
    ],
    "section": "5"
   },
@@ -594,9 +594,9 @@ Feynman.add('2-38', 'practice', {
    "prompt": "<p>What other failure mechanism can dominate when a column is short and stocky?</p>",
    "choices": [
     "Material yielding or crushing.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "Elastic Euler buckling at ever smaller loads as the column becomes shorter.",
+    "Loss of the cross section's second moment at any positive axial force.",
+    "A height-dependent resonance that requires no time-varying load."
    ],
    "section": "5"
   },
