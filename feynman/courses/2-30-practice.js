@@ -153,7 +153,8 @@ Feynman.add('2-30', 'practice', {
     "Every integer.",
     "Only 1 and 2.",
     "1, 2, 3, 4, and 6."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-14",
@@ -164,7 +165,8 @@ Feynman.add('2-30', 'practice', {
     "A reflection followed by a translation parallel to the mirror line.",
     "A translation perpendicular with no reflection.",
     "An inversion in time."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
@@ -175,7 +177,8 @@ Feynman.add('2-30', 'practice', {
     "A <i>90<sup>°</sup></i> rotation.",
     "A mirror about every line.",
     "No spatial operation."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -186,7 +189,8 @@ Feynman.add('2-30', 'practice', {
     "Seven.",
     "Fourteen.",
     "Two hundred thirty."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
@@ -197,18 +201,20 @@ Feynman.add('2-30', 'practice', {
     "Two hundred thirty.",
     "Fourteen.",
     "Exactly three."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>What constraint must a material tensor satisfy under a crystal symmetry <i>R</i>?</p>",
+   "prompt": "<p>What constraint must an ordinary second-rank dielectric susceptibility tensor satisfy under an orthogonal crystal symmetry <span class=\"fl-inline\">R</span>?</p>",
    "choices": [
     "<i>Rχ=0</i> always.",
     "<i>Rχ R<sup>T</sup>=χ</i>.",
     "<i>χ</i> must change sign for every rotation.",
     "No relation exists."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
@@ -219,7 +225,8 @@ Feynman.add('2-30', 'practice', {
     "Heat capacity.",
     "Every elastic modulus.",
     "A polar response that changes sign under inversion, such as ordinary piezoelectricity."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
@@ -230,7 +237,8 @@ Feynman.add('2-30', 'practice', {
     "Atoms have no bonds.",
     "Stress has no units.",
     "Every plane moves at once in reality."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-21",
@@ -241,7 +249,8 @@ Feynman.add('2-30', 'practice', {
     "The total number of atoms.",
     "Only grain color.",
     "The closure failure around a dislocation."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-22",
@@ -252,7 +261,8 @@ Feynman.add('2-30', 'practice', {
     "It makes shear modulus zero.",
     "It guarantees larger grains only.",
     "Solute or precipitate fields impede dislocation motion."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-23",
@@ -263,7 +273,8 @@ Feynman.add('2-30', 'practice', {
     "Removing all dislocations instantly.",
     "Strengthening caused by deformation-generated dislocation interactions.",
     "Changing charge sign."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-24",
@@ -274,7 +285,8 @@ Feynman.add('2-30', 'practice', {
     "It makes every surface perfectly flat.",
     "It removes all attachment sites.",
     "It stops diffusion."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-25",
@@ -285,7 +297,8 @@ Feynman.add('2-30', 'practice', {
     "It reproduces all quantum electron physics.",
     "It proves atoms are bubbles.",
     "It gives exact 3D elastic constants."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-30', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>Why can a quasicrystal show fivefold order?</p>",
+   "prompt": "<p>Why can a quasicrystal exhibit fivefold diffraction symmetry despite the restriction on rotations of a periodic lattice?</p>",
    "choices": [
     "It lacks ordinary translational periodicity.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Its primitive cell repeats only after five ordinary lattice spacings.",
+    "The trace of every rotation matrix becomes an integer in a sufficiently large cell.",
+    "Its pattern has no correlations beyond the nearest neighbors."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What results when the same glide is applied twice?</p>",
+   "prompt": "<p>What is the result of applying the same glide reflection with a nonzero shift twice in succession?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A reflection across the same line with twice the shift.",
+    "A half-turn about a point on the mirror.",
     "A pure translation.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The identity, since the glide translations cancel."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>Why is inversion distinct from rotation in three dimensions?</p>",
+   "prompt": "<p>Why is inversion through the origin in three dimensions different from a proper rotation?</p>",
    "choices": [
     "It reverses all three coordinates and cannot be made by proper rotations.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It sends just two of the three coordinates to their negatives.",
+    "It preserves handedness but leaves no axis of a half-turn fixed.",
+    "It changes the distance from the inverted point to the origin."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>How many three-dimensional space groups are there?</p>",
+   "prompt": "<p>Counting standard three-dimensional crystallographic space-group types, including screw axes and glide planes, how many are there?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Fourteen.",
     "Two hundred thirty.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Thirty-two.",
+    "Seventeen."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>How many crystal systems group them?</p>",
+   "prompt": "<p>How many conventional three-dimensional crystal systems are distinguished by the point symmetry of crystals?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Five.",
+    "Fourteen.",
+    "Thirty-two.",
     "Seven."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What does cubic symmetry imply for a second-rank dielectric tensor?</p>",
+   "prompt": "<p>What does cubic symmetry imply for the ordinary linear dielectric susceptibility tensor in zero external bias?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "All nine components are independently adjustable.",
     "It is proportional to the identity.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only the three off-diagonal pairs can be nonzero.",
+    "Only one axis must have a distinct susceptibility."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What can a phase transition that removes inversion enable?</p>",
+   "prompt": "<p>A transition removes inversion symmetry from a bulk crystal. Which new response may then become possible, subject to the remaining symmetries?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "A nonzero mass density for the first time.",
     "Previously forbidden polar couplings.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The disappearance of every linear dielectric response.",
+    "A spontaneous polarization of fixed nonzero magnitude in every noncentrosymmetric phase."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What would happen in a nearly defect-free whisker?</p>",
+   "prompt": "<p>What tensile or shear strength might be observed in a very small whisker with few defects and few sources of mobile dislocations?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It must yield at zero stress because there is no dislocation network.",
+    "It must have the same strength as a bulk sample with many easy glide sources.",
     "Strength can approach a much larger fraction of the ideal value.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It always reaches the ideal strength, regardless of surface flaws."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>What if the circuit encloses no dislocation?</p>",
+   "prompt": "<p>What happens to a lattice-step circuit compared with its perfect reference if it surrounds no dislocation in an otherwise ideal region?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Its closure failure must be one primitive translation.",
+    "Its closure failure grows in proportion to the circuit area.",
     "It closes in an ideal lattice.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It acquires a screw component set by the direction of traversal."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Why can annealing soften a work-hardened metal?</p>",
+   "prompt": "<p>Why can a suitable anneal soften a metal that was strengthened by cold work?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Recovery creates a dense new tangle of intersecting dislocations.",
     "Recovery and recrystallization reduce or rearrange obstructing defect structure.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Annealing permanently removes the bonding forces between all neighboring atoms.",
+    "The original dislocation arrangement is frozen in while the number of glide obstacles doubles."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What tradeoff often accompanies work hardening?</p>",
+   "prompt": "<p>Which common mechanical tradeoff accompanies extensive cold work at fixed composition?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A proportional increase in the elastic modulus and elongation to failure.",
+    "A necessary reduction in yield stress at the same temperature.",
     "Reduced ductility.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Loss of all elastic strain before yielding."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Can growth occur without screw dislocations?</p>",
+   "prompt": "<p>Can a nominally flat crystal face grow without any screw dislocations?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "No, because every advancing step must be attached to a screw dislocation.",
     "Yes, through island nucleation or rough growth at sufficient driving force.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes, but only when attachment and detachment are exactly balanced everywhere.",
+    "No, because an atom at a newly formed island edge can never have neighbors."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>What limitation must be stated?</p>",
+   "prompt": "<p>Which limitation matters when using a Bragg–Nye bubble raft to interpret the behavior of a real three-dimensional metal?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Individual neighbor exchanges are too small to observe.",
     "It is a two-dimensional classical dissipative model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The bubbles have exactly the same electronic interaction potential as metal ions.",
+    "A planar raft can reproduce every possible three-dimensional dislocation line orientation."
+   ],
+   "section": "9"
   },
   {
    "id": "FRQ-01",

@@ -62,67 +62,67 @@ Feynman.add('2-30', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The crystallographic restriction makes <i>2cosθ</i> integral.</p>"
+  "why": "<p>In a primitive lattice basis the matrix for a rotation symmetry has integer entries, since the images of both primitive vectors are lattice vectors. Its trace <span class=\"fl-inline\">2\\cos\\theta</span> must be an integer between <span class=\"fl-inline\">-2</span> and <span class=\"fl-inline\">2</span>. These five possibilities permit orders <span class=\"fl-inline\">1,2,3,4,6</span>.</p>"
  },
  "MCQ-14": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The combined operation can preserve patterns lacking either operation alone.</p>"
+  "why": "<p>Reflection flips one coordinate. Translation along the mirror then slides the reflected motif to its partner. For a mirror along <span class=\"fl-inline\">x</span>, a glide by <span class=\"fl-inline\">d</span> takes <span class=\"fl-inline\">(x,y)</span> to <span class=\"fl-inline\">(x+d,-y)</span>.</p>"
  },
  "MCQ-15": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Mapping <b><i>r</i></b> <i>→-</i> <b><i>r</i></b> rotates the plane by half a turn.</p>"
+  "why": "<p>In the plane, subtract the chosen center first. The map <span class=\"fl-inline\">(x,y)\\mapsto(-x,-y)</span> is exactly the matrix of a rotation by <span class=\"fl-inline\">\\pi</span>. Both basis directions reverse and the planar orientation is preserved.</p>"
  },
  "MCQ-16": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Translations combined with allowed point and glide operations yield seventeen.</p>"
+  "why": "<p>A wallpaper group records the translations, rotations, reflections and glides of a complete repeating pattern. The permitted combinations and relative positions of these operations give 17 types. The five plane Bravais types classify translation grids alone.</p>"
  },
  "MCQ-17": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Centering possibilities across seven crystal systems give fourteen.</p>"
+  "why": "<p>A Bravais lattice classifies a translation array, with equivalent choices of primitive vectors identified. The compatible lattice symmetries and centerings give fourteen three-dimensional types. A motif can reduce the symmetry of the fully decorated structure.</p>"
  },
  "MCQ-18": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The physical response is unchanged after a symmetry operation.</p>"
+  "why": "<p>For a linear relation <span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\chi\\mathbf E</span>, rotating every vector gives <span class=\"fl-inline\">R\\mathbf P=\\epsilon_0R\\chi R^T(R\\mathbf E)</span>. If the crystal is unchanged by <span class=\"fl-inline\">R</span>, this response must equal the original law for every applied field. Thus <span class=\"fl-inline\">R\\chi R^T=\\chi</span>.</p>"
  },
  "MCQ-19": {
   "answer": "D",
   "page": 12,
-  "why": "<p>An inversion-symmetric material cannot possess a nonzero inversion-odd equilibrium coefficient.</p>"
+  "why": "<p>Strain is unchanged under spatial inversion while polarization reverses. If the crystal is unchanged as well, the same strain would have to produce both <span class=\"fl-inline\">\\mathbf P</span> and <span class=\"fl-inline\">-\\mathbf P</span>. Its bulk linear piezoelectric response must vanish.</p>"
  },
  "MCQ-20": {
   "answer": "A",
   "page": 12,
-  "why": "<p>A dislocation lets bonds rearrange sequentially near its core.</p>"
+  "why": "<p>Coherent shear requires many bonds across an entire plane to pass through unfavorable configurations together. A moving dislocation advances the slipped region in steps. Only a narrow core makes the most costly rearrangement at any instant.</p>"
  },
  "MCQ-21": {
   "answer": "D",
   "page": 13,
-  "why": "<p>A reference step circuit fails to close by a lattice translation.</p>"
+  "why": "<p>Follow a circuit of lattice steps and compare it with the same steps in a perfect reference lattice. The vector required to account for the closure mismatch is the Burgers vector. Its sign depends on the chosen line sense and circuit convention.</p>"
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Obstacles raise the stress required for glide.</p>"
+  "why": "<p>Solute atoms can distort the lattice, and precipitates interrupt easy glide. The stress fields interact with the passing dislocation. Extra applied shear is needed to cut through, detach from or bow around these obstacles.</p>"
  },
  "MCQ-23": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Cold work increases dislocation density and entanglement.</p>"
+  "why": "<p>Plastic strain generates additional dislocations. Intersections, tangles and the associated stress fields restrict further motion, so more applied stress is needed for the next increment of plastic deformation.</p>"
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The ledge advances without disappearing after a layer completes.</p>"
+  "why": "<p>Following an atomic plane once around a screw dislocation changes height by a Burgers-vector step. Where the line meets the surface this creates a ledge. As atoms attach, the ledge winds around the core and provides new attachment sites.</p>"
  },
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The model is a controlled qualitative analog.</p>"
+  "why": "<p>Individual bubbles are large enough to follow. One can identify ordered regions, follow a row ending at an edge dislocation and watch a small sequence of neighbor changes advance a slip step. This makes the microscopic mechanism of deformation visible.</p>"
  },
  "MCQ-26": {
   "answer": "D",
@@ -187,67 +187,67 @@ Feynman.add('2-30', 'answers', {
  "MCQ-38": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The crystallographic restriction makes <i>2cosθ</i> integral. In the changed situation, It lacks ordinary translational periodicity.</p>"
+  "why": "<p>Fivefold rotation would give a noninteger trace <span class=\"fl-inline\">2\\cos72^\\circ</span> for a two-dimensional translation lattice. A quasicrystal can have long-range order without a two-vector repeating cell, so the integer-matrix argument does not apply.</p>"
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The combined operation can preserve patterns lacking either operation alone. In the changed situation, A pure translation.</p>"
+  "why": "<p>The second reflection restores the transverse coordinate. Both translations point along the mirror, so the longitudinal shifts add. The net map <span class=\"fl-inline\">(x,y)\\mapsto(x+2d,y)</span> is a translation by twice the glide distance.</p>"
  },
  "MCQ-40": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Mapping <b><i>r</i></b> <i>→-</i> <b><i>r</i></b> rotates the plane by half a turn. In the changed situation, It reverses all three coordinates and cannot be made by proper rotations.</p>"
+  "why": "<p>The inversion matrix <span class=\"fl-inline\">-I_3</span> has determinant <span class=\"fl-inline\">(-1)^3=-1</span> and reverses handedness. Every proper rotation has determinant <span class=\"fl-inline\">+1</span> and preserves handedness. A half-turn about <span class=\"fl-inline\">z</span>, for example, leaves <span class=\"fl-inline\">z</span> unchanged.</p>"
  },
  "MCQ-41": {
   "answer": "B",
   "page": 24,
-  "why": "<p>Translations combined with allowed point and glide operations yield seventeen. In the changed situation, Two hundred thirty.</p>"
+  "why": "<p>The conventional three-dimensional classification gives 230 types. A single Bravais lattice can support many different arrangements of rotations, reflections and fractional translations, so counting only the 14 translation lattices misses most of the possibilities.</p>"
  },
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Centering possibilities across seven crystal systems give fourteen. In the changed situation, Seven.</p>"
+  "why": "<p>The seven are triclinic, monoclinic, orthorhombic, tetragonal, trigonal, hexagonal and cubic. A crystal system can accommodate more than one choice of lattice centering. Cubic structures alone can be primitive, body-centered or face-centered.</p>"
  },
  "MCQ-43": {
   "answer": "B",
   "page": 25,
-  "why": "<p>The physical response is unchanged after a symmetry operation. In the changed situation, It is proportional to the identity.</p>"
+  "why": "<p>Half-turns about the coordinate axes change the sign of the mixed entries, forcing those entries to vanish. The rotations that exchange axes equate all three diagonal entries. The result is <span class=\"fl-inline\">\\chi_{ij}=\\chi_0\\delta_{ij}</span>.</p>"
  },
  "MCQ-44": {
   "answer": "B",
   "page": 26,
-  "why": "<p>An inversion-symmetric material cannot possess a nonzero inversion-odd equilibrium coefficient. In the changed situation, Previously forbidden polar couplings.</p>"
+  "why": "<p>The symmetry test that forced a polar response to an inversion-even input to vanish is gone. This can permit a piezoelectric coupling. Other symmetry operations still constrain the tensor, and a symmetry-allowed coupling can also be small.</p>"
  },
  "MCQ-45": {
   "answer": "C",
   "page": 27,
-  "why": "<p>A dislocation lets bonds rearrange sequentially near its core. In the changed situation, Strength can approach a much larger fraction of the ideal value.</p>"
+  "why": "<p>A sample with few active sources may have to nucleate a dislocation before it can slip. This requires more stress than moving an existing one. Surface imperfections can still initiate failure, so an ideal value is not guaranteed.</p>"
  },
  "MCQ-46": {
   "answer": "C",
   "page": 27,
-  "why": "<p>A reference step circuit fails to close by a lattice translation. In the changed situation, It closes in an ideal lattice.</p>"
+  "why": "<p>Opposite steps cancel in the reference lattice. Without a defect inside, the path can be shrunk to zero without encountering a mismatch. Its net Burgers vector is zero. Several enclosed dislocations with cancelling vectors can give the same result.</p>"
  },
  "MCQ-47": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Obstacles raise the stress required for glide. In the changed situation, Recovery and recrystallization reduce or rearrange obstructing defect structure.</p>"
+  "why": "<p>Thermal mobility lets dislocations rearrange into lower-energy configurations or annihilate with partners of opposite sign. Recrystallization can replace strained regions with grains having fewer tangles. Subsequent glide then faces less resistance.</p>"
  },
  "MCQ-48": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Cold work increases dislocation density and entanglement. In the changed situation, Reduced ductility.</p>"
+  "why": "<p>When additional slip is harder, a sample often accommodates less further plastic strain before necking or fracture. A tensile test can show an increased yield stress alongside a smaller elongation to failure.</p>"
  },
  "MCQ-49": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The ledge advances without disappearing after a layer completes. In the changed situation, Yes, through island nucleation or rough growth at sufficient driving force.</p>"
+  "why": "<p>A fluctuation can build a sufficiently large island on a terrace. Once it exceeds its critical size its perimeter acts as a growing step. At sufficiently high driving force many such islands can form, or the interface can become rough.</p>"
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>The model is a controlled qualitative analog. In the changed situation, It is a two-dimensional classical dissipative model.</p>"
+  "why": "<p>A single floating layer has surface forces, drag and planar neighbor geometry. It illustrates defect motion and packing well. Quantitative electronic bonding energies, three-dimensional slip systems and metal elastic constants require other information.</p>"
  },
  "FRQ-01": {
   "page": 30,
