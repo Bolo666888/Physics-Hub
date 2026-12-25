@@ -74,6 +74,17 @@ Feynman.add('1-38', 'lessons', [
     "heading": "Concept Check 3",
     "kind": "check",
     "answer": "<p><b>Resolution.</b> No. Scattering amplitudes inside the unit cell may cancel, and finite resolution, absorption, or disorder can also suppress a reflection.</p>"
+   },
+   {
+    "heading": "Worked example - Reading a weak peak in a two-site chain",
+    "kind": "example",
+    "body": "<p>A one-dimensional crystal repeats every <span class=\"fl-inline\">a</span>. Each cell has two sites, at <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">a/2</span>, with real scattering amplitudes <span class=\"fl-inline\">3f</span> and <span class=\"fl-inline\">2f</span>. In the single-scattering model take these amplitudes to be independent of angle. How bright is the first reflection compared with the second, after correcting for experimental geometry?</p><p><b>Solution.</b> At order <span class=\"fl-inline\">n</span> the wave-vector transfer is <span class=\"fl-inline\">q_n=2\\pi n/a</span>. Neighboring cells differ in phase by <span class=\"fl-inline\">2\\pi n</span>, so <span class=\"fl-inline\">N</span> cells give an amplitude factor <span class=\"fl-inline\">N</span> in either peak. Within a cell the phase difference is only <span class=\"fl-inline\">q_n a/2=n\\pi</span>.</p><span class=\"fl-display\">F_n=3f+2f e^{in\\pi}.</span><p>At the first peak the two contributions subtract, giving <span class=\"fl-inline\">F_1=f</span>. At the second they add, giving <span class=\"fl-inline\">F_2=5f</span>. The common factor <span class=\"fl-inline\">N^2</span> cancels from the peak intensity ratio.</p><span class=\"fl-display\">\\frac{I_1}{I_2}=\\frac{|F_1|^2}{|F_2|^2}=\\frac1{25}.</span><p>The first reflection is weak even though every cell contributes in phase with the next one.</p>"
+   },
+   {
+    "heading": "Self-check - When a smaller repeat becomes possible",
+    "kind": "check",
+    "body": "<p>Replace the second site by an identical copy of the first, with no other changes to the chain. Which orders disappear if they are still labeled using the original length <span class=\"fl-inline\">a</span>? How would you relabel the remaining peaks?</p>",
+    "answer": "<p>Now <span class=\"fl-inline\">F_n=3f[1+(-1)^n]</span>, so all odd orders vanish. The chain repeats after a translation of <span class=\"fl-inline\">a/2</span>. Writing <span class=\"fl-inline\">n=2m</span> for the surviving orders gives</p><span class=\"fl-display\">q_{2m}=\\frac{4\\pi m}{a}=\\frac{2\\pi m}{a/2}.</span><p>The old second peak is the new first peak. Extinction of the odd orders reflects the extra translation symmetry of this particular chain.</p>"
    }
   ]
  },
