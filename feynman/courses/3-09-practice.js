@@ -604,25 +604,29 @@ Feynman.add('3-09', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Parity states and transition dipole",
-   "prompt": "<p>Localized ammonia configurations have dipoles <i>±μ</i> and tunneling coupling <i>-A</i>.</p><p><b>(a) (3 points)</b> Construct the normalized parity states and assign their two energies.</p><p><b>(b) (3 points)</b> Transform the dipole matrix into the parity basis.</p><p><b>(c) (3 points)</b> Explain why zero permanent dipole does not forbid microwave absorption.</p><p><b>(d) (3 points)</b> Reverse one localized-state phase and identify invariant predictions.</p>"
+   "prompt": "<p>Localized ammonia configurations have dipoles <i>±μ</i> and tunneling coupling <i>-A</i>.</p><p><b>(a) (3 points)</b> Construct the normalized parity states and assign their two energies.</p><p><b>(b) (3 points)</b> Transform the dipole matrix into the parity basis.</p><p><b>(c) (3 points)</b> Explain why zero permanent dipole does not forbid microwave absorption.</p><p><b>(d) (3 points)</b> Reverse one localized-state phase and identify invariant predictions.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Static Stark spectrum",
-   "prompt": "<p>A fixed-orientation molecule sees static field <i>E</i>, with localized shifts <i>±μE</i>.</p><p><b>(a) (3 points)</b> Write every Hamiltonian element and state the sign convention.</p><p><b>(b) (3 points)</b> Derive both exact eigenenergies.</p><p><b>(c) (3 points)</b> Obtain weak- and strong-field limiting forms.</p><p><b>(d) (3 points)</b> Reverse the field and predict energies and orientation.</p>"
+   "prompt": "<p>A fixed-orientation molecule sees static field <i>E</i>, with localized shifts <i>±μE</i>.</p><p><b>(a) (3 points)</b> Write every Hamiltonian element and state the sign convention.</p><p><b>(b) (3 points)</b> Derive both exact eigenenergies.</p><p><b>(c) (3 points)</b> Obtain weak- and strong-field limiting forms.</p><p><b>(d) (3 points)</b> Reverse the field and predict energies and orientation.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Molecular beam selector",
-   "prompt": "<p>A collimated ammonia beam crosses a region where field magnitude increases upward.</p><p><b>(a) (3 points)</b> Identify which internal energy curves are relevant and why a gradient is required.</p><p><b>(b) (3 points)</b> Derive the force from the exact Stark energies.</p><p><b>(c) (3 points)</b> Give the weak-field force directions for upper and lower states.</p><p><b>(d) (3 points)</b> Remove the gradient but retain the field and predict the beam and internal effects.</p>"
+   "prompt": "<p>A collimated ammonia beam crosses a region where field magnitude increases upward.</p><p><b>(a) (3 points)</b> Identify which internal energy curves are relevant and why a gradient is required.</p><p><b>(b) (3 points)</b> Derive the force from the exact Stark energies.</p><p><b>(c) (3 points)</b> Give the weak-field force directions for upper and lower states.</p><p><b>(d) (3 points)</b> Remove the gradient but retain the field and predict the beam and internal effects.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Induced dipole",
-   "prompt": "<p>The exact static energies are measured as functions of field.</p><p><b>(a) (3 points)</b> Define the induced dipole operationally from an energy derivative.</p><p><b>(b) (3 points)</b> Differentiate the two exact energy branches.</p><p><b>(c) (3 points)</b> Interpret the weak- and strong-field limits.</p><p><b>(d) (3 points)</b> Explain why reversal changes orientation but not branch energy.</p>"
+   "prompt": "<p>The exact static energies are measured as functions of field.</p><p><b>(a) (3 points)</b> Define the induced dipole operationally from an energy derivative.</p><p><b>(b) (3 points)</b> Differentiate the two exact energy branches.</p><p><b>(c) (3 points)</b> Interpret the weak- and strong-field limits.</p><p><b>(d) (3 points)</b> Explain why reversal changes orientation but not branch energy.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
