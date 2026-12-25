@@ -716,25 +716,29 @@ Feynman.add('3-04', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Hydrogen, helium, and lithium shells",
-   "prompt": "<p>Use a simple independent-orbital picture with electron spin to compare the ground configurations and first ionization trends of hydrogen, helium, and lithium.</p><p><b>(a) (3 points)</b> List the occupied spin-orbitals for one, two, and three electrons, enforcing exclusion.</p><p><b>(b) (3 points)</b> Explain why two electrons may share the lowest spatial orbital but the third may not.</p><p><b>(c) (3 points)</b> Relate orbital promotion and screening to lithium's relatively weakly bound outer electron.</p><p><b>(d) (3 points)</b> Identify the next closed-shell atom after helium as neon and give its configuration. Then state the orbital begun by sodium and one limitation of the independent-orbital picture.</p>"
+   "prompt": "<p>Use a simple independent-orbital picture with electron spin to compare the ground configurations and first ionization trends of hydrogen, helium, and lithium.</p><p><b>(a) (3 points)</b> List the occupied spin-orbitals for one, two, and three electrons, enforcing exclusion.</p><p><b>(b) (3 points)</b> Explain why two electrons may share the lowest spatial orbital but the third may not.</p><p><b>(c) (3 points)</b> Relate orbital promotion and screening to lithium's relatively weakly bound outer electron.</p><p><b>(d) (3 points)</b> Identify the next closed-shell atom after helium as neon and give its configuration. Then state the orbital begun by sodium and one limitation of the independent-orbital picture.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Singlet, triplet, and bonding symmetry",
-   "prompt": "<p>Two electrons occupy spatial orbitals <i>a</i> and <i>b</i>. Construct total states with definite exchange symmetry and relate them to helium level splitting and a two-electron bond.</p><p><b>(a) (3 points)</b> Write the normalized spin singlet and one triplet state and state their exchange signs.</p><p><b>(b) (3 points)</b> Construct the required symmetric and antisymmetric spatial combinations of <i>a</i> and <i>b</i>.</p><p><b>(c) (3 points)</b> Pair spin and spatial factors to make the total state antisymmetric, and explain the resulting exchange-energy difference.</p><p><b>(d) (3 points)</b> Take <i>a=b</i> for one bonding orbital. Determine which spin sector survives and connect it to covalent bonding.</p>"
+   "prompt": "<p>Two electrons initially occupy distinct orthonormal spatial orbitals <i>a</i> and <i>b</i>. Construct total states with definite exchange symmetry and relate them to helium level splitting and a two-electron bond.</p><p><b>(a) (3 points)</b> Write the normalized spin singlet and one triplet state and state their exchange signs.</p><p><b>(b) (3 points)</b> Construct the required symmetric and antisymmetric spatial combinations of <i>a</i> and <i>b</i>.</p><p><b>(c) (3 points)</b> Pair spin and spatial factors to make the total state antisymmetric, and explain the resulting exchange-energy difference.</p><p><b>(d) (3 points)</b> Take <i>a=b</i> for one bonding orbital. Determine which spin sector survives and connect it to covalent bonding.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 19,
    "title": "Exchange, ferromagnetism, and nuclei",
-   "prompt": "<p>Compare two electrons in neighboring solid-state orbitals and two low-energy nucleons. Focus on what antisymmetry fixes and what the interaction Hamiltonian must still decide.</p><p><b>(a) (3 points)</b> Explain how parallel versus antiparallel electron spin constrains spatial symmetry and interaction expectation values.</p><p><b>(b) (3 points)</b> State why this can favor ferromagnetic alignment in some materials but not universally.</p><p><b>(c) (3 points)</b> For a symmetric low-angular-momentum spatial state of two identical nucleons, determine the required symmetry of the remaining spin-isospin factor.</p><p><b>(d) (3 points)</b> Explain why deuteron binding versus the absence of an analogous simple diproton bound state requires both symmetry and force details.</p>"
+   "prompt": "<p>Compare two electrons in neighboring solid-state orbitals and two low-energy nucleons. Focus on what antisymmetry fixes and what the interaction Hamiltonian must still decide.</p><p><b>(a) (3 points)</b> Explain how parallel versus antiparallel electron spin constrains spatial symmetry and interaction expectation values.</p><p><b>(b) (3 points)</b> State why this can favor ferromagnetic alignment in some materials but not universally.</p><p><b>(c) (3 points)</b> For a symmetric low-angular-momentum spatial state of two identical nucleons, determine the required symmetry of the remaining spin-isospin factor.</p><p><b>(d) (3 points)</b> Explain why deuteron binding versus the absence of an analogous simple diproton bound state requires both symmetry and force details.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Fermi momentum and degeneracy pressure",
-   "prompt": "<p>A zero-temperature, nonrelativistic, spin-one-half ideal Fermi gas has number density <i>n</i>. Use one state per phase-space cell and two spin states.</p><p><b>(a) (3 points)</b> Count occupied momentum states inside a Fermi sphere and derive the scaling <i>p<sub>F</sub> ∝</i> ℏ <i>n<sup>1/3</sup></i>.</p><p><b>(b) (3 points)</b> Use nonrelativistic kinetic energy to derive the density scaling of Fermi energy and energy density.</p><p><b>(c) (3 points)</b> Obtain the pressure scaling and explain why it persists at zero temperature without a repulsive pair potential.</p><p><b>(d) (3 points)</b> Replace the energy by the ultrarelativistic form <i>E≈ pc</i> and derive the changed pressure scaling.</p>"
+   "prompt": "<p>A zero-temperature, nonrelativistic, spin-one-half ideal Fermi gas has number density <i>n</i>. Use one state per phase-space cell and two spin states.</p><p><b>(a) (3 points)</b> Count occupied momentum states inside a Fermi sphere and derive the scaling <i>p<sub>F</sub> ∝</i> ℏ <i>n<sup>1/3</sup></i>.</p><p><b>(b) (3 points)</b> Use nonrelativistic kinetic energy to derive the density scaling of Fermi energy and energy density.</p><p><b>(c) (3 points)</b> Obtain the pressure scaling and explain why it persists at zero temperature without a repulsive pair potential.</p><p><b>(d) (3 points)</b> Replace the energy by the ultrarelativistic form <i>E≈ pc</i> and derive the changed pressure scaling.</p>",
+   "section": "7"
   }
  ]
 });
