@@ -96,7 +96,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Excess charge resides on surfaces because mobile charge rearranges until the interior force vanishes. This is an equilibrium conclusion for an ideal conductor, not a statement that conductors never contain microscopic charges or currents during transients.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-06-17.webp\" alt=\"Conductor Equilibrium · Conductor · input · Equilibrium · relation · Equilibrium · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>Mobile charge rearranges until the conductor interior is field-free and the surface is equipotential.</figcaption></figure>",
+    "body": "<p>Excess charge resides on surfaces because mobile charge rearranges until the interior force vanishes. This is an equilibrium conclusion for an ideal conductor, not a statement that conductors never contain microscopic charges or currents during transients.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"438\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii05-pillbox.svg\" alt=\"A box straddles the charged surface. Field arrows are normal to the surface outside and the field inside the conductor vanishes. The electric flux through the top is the only contribution.\"></button><figcaption>The blue box straddles a conductor’s surface. The field is tangent to the box sides and zero at its lower face. The surface charge enclosed sets the flux through its top.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -182,7 +182,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>The field spreads across cylindrical area proportional to distance, so it falls as <i>1/s</i>, more slowly than a point field. An infinite line has no finite potential reference at infinity, so potential differences are the natural quantities.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-12-10.webp\" alt=\"Line Charge Gaussian · closed surface + · outward normal fixes the sign of flux\"></button><figcaption>A coaxial cylinder converts line-charge symmetry into the inverse-distance field.</figcaption></figure>",
+    "body": "<p>The field spreads across cylindrical area proportional to distance, so it falls as <i>1/s</i>, more slowly than a point field. An infinite line has no finite potential reference at infinity, so potential differences are the natural quantities.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"455\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii05-line.svg\" alt=\"A charged line runs on the axis of a cylinder of radius s and length L. The field is normal to the curved wall and parallel to each flat end, so only the wall contributes.\"></button><figcaption>A coaxial cylinder surrounds a positive line charge. The field crosses its curved wall, while flux through each flat end vanishes.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -225,7 +225,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>The ideal single-sheet field is independent of distance because the available planar area does not spread. The infinite energy and nonvanishing far field warn that an infinite sheet is an approximation to a finite plate near its center.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-15-11.webp\" alt=\"Sheet Charge Field · + · direction is tangent; density represents magnitude\"></button><figcaption>One sheet produces equal fields on both sides; opposite sheets add between and cancel outside.</figcaption></figure>",
+    "body": "<p>The ideal single-sheet field is independent of distance because the available planar area does not spread. The infinite energy and nonvanishing far field warn that an infinite sheet is an approximation to a finite plate near its center.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"415\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii05-sheets.svg\" alt=\"A positive plane sends field equally outward on both sides. With an equal negative sheet below, the outward contributions cancel outside and reinforce downward between the sheets.\"></button><figcaption>The two fields reinforce between equal and opposite sheets. Outside, they point in opposite directions with equal magnitude.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },

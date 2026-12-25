@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="438" viewBox="0 0 760 438" role="img" aria-labelledby="title description">
+<title id="title">A pillbox across the boundary of a conductor</title>
+<desc id="description">A box straddles the charged surface. Field arrows are normal to the surface outside and the field inside the conductor vanishes. The electric flux through the top is the only contribution.</desc>
+<rect x="1" y="1" width="758" height="436" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="48" fill="#eff5ff" font-size="28" font-weight="630">A Gaussian pillbox at the surface</text>
+<rect x="42" y="240" width="676" height="125" rx="0" fill="#202f43" stroke="#34455b" stroke-width="0"/>
+<text x="70" y="340" fill="#aebed4" font-size="25" font-weight="500" text-anchor="start">Conductor</text>
+<text x="682" y="340" fill="#eff5ff" font-size="27" font-weight="500" text-anchor="end">E = 0</text>
+<path d="M42 240L718 240" fill="none" stroke="#ffb66c" stroke-width="3"/>
+<text x="71" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<text x="127" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<text x="183" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<text x="239" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<text x="295" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<text x="351" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<text x="407" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<text x="463" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<text x="519" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<text x="575" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<text x="631" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<text x="687" y="272" fill="#ffb66c" font-size="27" font-weight="500">+</text>
+<path d="M92 235L92 102.08" fill="none" stroke="#6ee3d2" stroke-width="4.7"/>
+<path d="M92 92L101.6 112.32L92 107.04L82.4 112.32Z" fill="#6ee3d2"/>
+<path d="M188 235L188 102.08" fill="none" stroke="#6ee3d2" stroke-width="4.7"/>
+<path d="M188 92L197.6 112.32L188 107.04L178.4 112.32Z" fill="#6ee3d2"/>
+<path d="M284 235L284 102.08" fill="none" stroke="#6ee3d2" stroke-width="4.7"/>
+<path d="M284 92L293.6 112.32L284 107.04L274.4 112.32Z" fill="#6ee3d2"/>
+<path d="M380 235L380 102.08" fill="none" stroke="#6ee3d2" stroke-width="4.7"/>
+<path d="M380 92L389.6 112.32L380 107.04L370.4 112.32Z" fill="#6ee3d2"/>
+<path d="M476 235L476 102.08" fill="none" stroke="#6ee3d2" stroke-width="4.7"/>
+<path d="M476 92L485.6 112.32L476 107.04L466.4 112.32Z" fill="#6ee3d2"/>
+<path d="M572 235L572 102.08" fill="none" stroke="#6ee3d2" stroke-width="4.7"/>
+<path d="M572 92L581.6 112.32L572 107.04L562.4 112.32Z" fill="#6ee3d2"/>
+<path d="M668 235L668 102.08" fill="none" stroke="#6ee3d2" stroke-width="4.7"/>
+<path d="M668 92L677.6 112.32L668 107.04L658.4 112.32Z" fill="#6ee3d2"/>
+<rect x="259" y="195" width="242" height="90" rx="3" fill="none" stroke="#8cc6ff" stroke-width="3"/>
+<text x="38" y="100" fill="#6ee3d2" font-size="27" font-weight="500" text-anchor="start">E</text>
+<text x="380" y="402" fill="#8cc6ff" font-size="25" font-weight="500">Only the upper face carries flux</text>
+</g>
+</svg>
