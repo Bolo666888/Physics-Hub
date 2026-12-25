@@ -122,7 +122,7 @@ Feynman.add('1-43', 'lessons', [
     "heading": "Counting the charge that reaches a plate"
    },
    {
-    "body": "<p>Let <i>n<sub>i</sub>=1.0×10<sup>16</sup> m<sup>−3</sup></i>, <i>|q|=e</i>, <i>μ=2.0×10<sup>14</sup> m s<sup>−1</sup> N<sup>−1</sup></i>, <i>A=1.0×10<sup>−3</sup> m<sup>2</sup></i>, and <i>b=0.020 m</i>. Then</p><span class=\"fl-display\">G=\\frac1R=n_iq^2\\mu \\frac Ab=2.57\\times10^{-9}\\ \\mathrm S</span><p>At <i>V=100 V</i>, the current is <i>2.57×10<sup>−7</sup> A</i>. Recombination, field nonuniformity, and space charge are neglected.</p>",
+    "body": "<p><b>Problem.</b> A gas has singly charged carriers of density <span class=\"fl-inline\">n_i=1.0\\times10^{16}\\,\\mathrm{m^{-3}}</span> and force mobility <span class=\"fl-inline\">\\mu=2.0\\times10^{14}\\,\\mathrm{s/kg}</span>. The plates have area <span class=\"fl-inline\">A=1.0\\times10^{-3}\\,\\mathrm{m^2}</span> and separation <span class=\"fl-inline\">b=0.020\\,\\mathrm m</span>. Find the conductance and the current at <span class=\"fl-inline\">100\\,\\mathrm V</span>.</p><p><b>Solution.</b> With <span class=\"fl-inline\">|q|=e\\simeq1.60218\\times10^{-19}\\,\\mathrm C</span>, the conductivity is <span class=\"fl-inline\">n_iq^2\\mu\\simeq5.13\\times10^{-8}\\,\\mathrm{S/m}</span>. The geometry factor is <span class=\"fl-inline\">A/b=0.050\\,\\mathrm m</span>. Multiplying gives</p><span class=\"fl-display\">G=\\frac1R=n_iq^2\\mu \\frac Ab=2.57\\times10^{-9}\\ \\mathrm S</span><p>Apply Ohm's law to this particular pair of plates,</p><span class=\"fl-display\">I=GV\\simeq2.57\\times10^{-7}\\,\\mathrm A.</span><p>As a check, the field is <span class=\"fl-inline\">5000\\,\\mathrm{V/m}</span> and the drift speed is <span class=\"fl-inline\">0.160\\,\\mathrm{m/s}</span>. Counting charge at rate <span class=\"fl-inline\">n_i |q| A|v_d|</span> gives the same current. We have neglected recombination, field nonuniformity and space charge.</p>",
     "heading": "Worked Example 4 -- Conductance of an ionized gas",
     "kind": "example"
    },
@@ -160,12 +160,12 @@ Feynman.add('1-43', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Use <i>l=vτ</i>, <i>μ=τ/m</i>, and classical equipartition <i>mv<sup>2</sup>=3kT</i>. Then</p><span class=\"fl-display\">D=\\frac13\\ell v=\\frac13v^2\\tau =\\mu  kT</span><p>The rough kinetic factors happen to combine into the exact linear-response coefficient. A stronger derivation balances fluxes in an external potential. Under force <i>F=-dU/dx</i>, drift flux is</p><span class=\"fl-display\">J_{\\mathrm{drift}}=n\\mu  F</span><p>At equilibrium <i>n=n<sub>0</sub>e<sup>−U/kT</sup></i>, so</p><span class=\"fl-display\">\\frac{dn}{dx}=\\frac{nF}{kT}</span><p>Zero total flux requires</p><span class=\"fl-display\">-D\\frac{dn}{dx}+n\\mu  F=0</span><p>Substitution gives</p><span class=\"fl-display\">D=\\mu  kT</span><p>This argument does not depend on a dilute hard-sphere gas and therefore applies to Brownian particles in liquids under appropriate equilibrium linear response.</p>",
+    "body": "<p>In a simple kinetic model take <span class=\"fl-inline\">v</span> to be the rms speed, <span class=\"fl-inline\">\\tau</span> a common relaxation time and <span class=\"fl-inline\">\\ell=v\\tau</span> the corresponding path scale. The force mobility is <span class=\"fl-inline\">\\mu=\\tau/m</span>. Classical equipartition gives <span class=\"fl-inline\">mv^2=3kT</span>, so</p><span class=\"fl-display\">D=\\frac13\\ell v=\\frac13v^2\\tau =\\mu  kT</span><p>A second argument explains why this relation survives beyond the kinetic estimate. Put a dilute tracer in a conservative potential <span class=\"fl-inline\">U(x)</span> at uniform temperature. With <span class=\"fl-inline\">F=-dU/dx</span> its directed number flux is</p><span class=\"fl-display\">J_{\\mathrm{drift}}=n\\mu  F</span><p>In equilibrium <span class=\"fl-inline\">n=n_0e^{-U/(kT)}</span>. Differentiating the exponent brings down <span class=\"fl-inline\">-U'/(kT)=F/(kT)</span>, giving</p><span class=\"fl-display\">\\frac{dn}{dx}=\\frac{nF}{kT}</span><p>Diffusion must supply an equal and opposite flux,</p><span class=\"fl-display\">-D\\frac{dn}{dx}+n\\mu  F=0</span><p>Substitute the equilibrium gradient and factor the result as <span class=\"fl-inline\">nF[\\mu-D/(kT)]=0</span>. This balance must hold for any weak applied force, including nonzero values. It follows that</p><span class=\"fl-display\">D=\\mu  kT</span><p>The derivation needs thermal equilibrium and a linear drift response. It also applies to dilute Brownian particles in liquids, where the hard-sphere picture of a molecular flight may be inappropriate.</p>",
     "heading": "Einstein relation",
     "major": true
    },
    {
-    "body": "<p>An ion has <i>D=1.20×10<sup>−5</sup> m<sup>2</sup> s<sup>−1</sup></i> at <i>300 K</i>. Its mobility per force is</p><span class=\"fl-display\">\\mu =\\frac D{kT}=2.90\\times10^{15}\\ \\mathrm{m\\,s^{-1}\\,N^{-1}}</span><p>For a singly charged ion, its electric-field mobility magnitude is <i>eμ=4.65×10<sup>−4</sup> m<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup></i>.</p>",
+    "body": "<p><b>Problem.</b> An ion has <span class=\"fl-inline\">D=1.20\\times10^{-5}\\,\\mathrm{m^2/s}</span> at <span class=\"fl-inline\">300\\,\\mathrm K</span>. Find its force mobility and its electric-field mobility magnitude for a single elementary charge.</p><p><b>Solution.</b> Use <span class=\"fl-inline\">k=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span>. At the given temperature <span class=\"fl-inline\">kT\\simeq4.142\\times10^{-21}\\,\\mathrm J</span>. Dividing the diffusion coefficient by this energy gives speed per newton,</p><span class=\"fl-display\">\\mu =\\frac D{kT}=2.90\\times10^{15}\\ \\mathrm{m\\,s^{-1}\\,N^{-1}}</span><p>For a singly charged ion multiply the unrounded result by <span class=\"fl-inline\">e=1.602176634\\times10^{-19}\\,\\mathrm C</span>,</p><span class=\"fl-display\">\\mu_E=\\frac{eD}{kT}</span><span class=\"fl-display\">\\simeq4.64\\times10^{-4}\\,\\mathrm{m^2/(V\\,s)}.</span><p>An ion of charge <span class=\"fl-inline\">-e</span> has drift component <span class=\"fl-inline\">-\\mu_E E</span> along the field axis.</p>",
     "heading": "Worked Example 6 -- Mobility from diffusion",
     "kind": "example"
    },
@@ -173,7 +173,7 @@ Feynman.add('1-43', 'lessons', [
     "body": "<p>Why can an equilibrium density gradient exist without diffusion erasing it?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> An external force produces an opposing drift flux. Individual particles still move, but total flux is zero when the Boltzmann gradient balances drift.</p>"
+    "answer": "<p>An external force supplies an opposing drift flux. Insert the equilibrium gradient <span class=\"fl-inline\">dn/dx=nF/(kT)</span> into Fick's law. Since <span class=\"fl-inline\">D=\\mu kT</span>, the diffusive flux is <span class=\"fl-inline\">-n\\mu F</span>, exactly canceling the drift flux <span class=\"fl-inline\">n\\mu F</span>. Particles still cross in both directions.</p>"
    },
    {
     "body": "<p>Particle conservation in one dimension is</p><span class=\"fl-display\">\\frac{\\partial n}{\\partial t}=-\\frac{\\partial J_x}{\\partial x}</span><p>For constant <i>D</i> and no convection,</p><span class=\"fl-display\">\\frac{\\partial n}{\\partial t}=D\\frac{\\partial^2 n}{\\partial x^2}</span><p>A point-like initial cloud spreads as a Gaussian whose variance is <i>2Dt</i> per coordinate. The equation explains how Fick's flux law changes a density field over time. Boundaries require flux or concentration conditions, and density-dependent <i>D</i> makes the equation nonlinear.</p>",
@@ -181,9 +181,15 @@ Feynman.add('1-43', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A concentration variation has length scale <i>L=1.0 cm</i> in a gas with <i>D=2.0×10<sup>−5</sup> m<sup>2</sup> s<sup>−1</sup></i>. The order-of-magnitude smoothing time is</p><span class=\"fl-display\">t_D\\sim\\frac{L^2}D=5.0\\ \\mathrm s</span><p>An exact coefficient depends on geometry and boundary conditions, but the <i>L<sup>2</sup></i> scaling is robust.</p>",
+    "body": "<p><b>Problem.</b> A concentration variation has length scale <span class=\"fl-inline\">L=1.0\\,\\mathrm{cm}</span> in a gas with <span class=\"fl-inline\">D=2.0\\times10^{-5}\\,\\mathrm{m^2/s}</span>. Estimate its smoothing time.</p><p><b>Solution.</b> A density change <span class=\"fl-inline\">\\delta n</span> spread over length <span class=\"fl-inline\">L</span> has curvature of order <span class=\"fl-inline\">\\delta n/L^2</span>. The diffusion equation predicts a rate of change of order <span class=\"fl-inline\">D\\delta n/L^2</span>. Divide the amplitude by this rate and use <span class=\"fl-inline\">L=0.010\\,\\mathrm m</span>.</p><span class=\"fl-display\">t_D\\sim\\frac{L^2}D=5.0\\ \\mathrm s</span><p>An exact coefficient depends on the initial profile and the boundaries. A feature of the same shape twice as wide in a correspondingly scaled apparatus takes about <span class=\"fl-inline\">20\\,\\mathrm s</span> to smooth by the same fraction.</p>",
     "heading": "Worked Example 7 -- Diffusion time scale",
     "kind": "example"
+   },
+   {
+    "heading": "Self-check · Diffusion time after a pressure change",
+    "kind": "check",
+    "body": "<p>At fixed temperature, double the pressure of an ideal dilute gas and halve the width of a concentration feature. With a constant collision area and no convection, how does its smoothing time change?</p>",
+    "answer": "<p>The density doubles, so <span class=\"fl-inline\">\\ell</span> and <span class=\"fl-inline\">D\\sim\\ell v/3</span> halve. In <span class=\"fl-inline\">t_D\\sim L^2/D</span> the squared width falls by a factor of four. The net time is half its original value.</p>"
    }
   ]
  },
