@@ -202,52 +202,102 @@ Feynman.add('1-42', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Dilution reduces electron-ion encounter probability and changes translational state availability, shifting equilibrium toward separated particles.</p>"
+  "why": "<p>With nuclei density <span class=\"fl-inline\">N</span> and ionized fraction <span class=\"fl-inline\">f</span>, neutrality gives <span class=\"fl-inline\">n_e=n_i=fN</span> and <span class=\"fl-inline\">n_a=(1-f)N</span>. At fixed temperature the Saha equation becomes</p><span class=\"fl-display\">\\frac{f^2}{1-f}=\\frac{K(T)}{N}.</span><p>Decreasing <span class=\"fl-inline\">N</span> raises the right side. The left side increases with <span class=\"fl-inline\">f</span> for <span class=\"fl-inline\">0&lt;f&lt;1</span>, so the fraction must rise.</p>",
+  "other": {
+   "A": "<p>Ionization changes an atom’s charge state while preserving its nucleus.</p>",
+   "B": "<p>A vanishing fraction would make the left side approach zero, the opposite of the required increase.</p>",
+   "C": "<p>With the fraction fixed, the ratio <span class=\"fl-inline\">n_en_i/n_a</span> would fall in proportion to <span class=\"fl-inline\">N</span> and violate the fixed-temperature condition.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 15,
-  "why": "<p>With <i>1-f</i> near one, solve the remaining square relation and keep the positive physical root.</p>"
+  "why": "<p>At small <span class=\"fl-inline\">f</span>, the neutral fraction <span class=\"fl-inline\">1-f</span> is close to one. Dividing <span class=\"fl-inline\">f^2N\\simeq K(T)</span> by <span class=\"fl-inline\">N</span> and choosing the nonnegative square root gives</p><span class=\"fl-display\">f\\simeq\\sqrt{\\frac{K(T)}{N}}.</span><p>This approximation is consistent only for <span class=\"fl-inline\">K(T)\\ll N</span>.</p>",
+  "other": {
+   "B": "<p>This would exceed one in the weak-ionization regime, where nuclei greatly outnumber the scale <span class=\"fl-inline\">K(T)</span>.</p>",
+   "C": "<p>Both <span class=\"fl-inline\">K</span> and <span class=\"fl-inline\">N</span> are densities. Their product cannot be a dimensionless fraction.</p>",
+   "D": "<p>This leaves units of volume and omits the square root required by <span class=\"fl-inline\">f^2</span>.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The number of possible unlike pairs per volume scales with the product of their densities when correlations are negligible.</p>"
+  "why": "<p>In a dilute uncorrelated gas each electron encounters ions at a rate <span class=\"fl-inline\">n_i\\langle\\sigma v_{\\rm rel}\\rangle</span>. Multiplying by the number of electrons per volume gives</p><span class=\"fl-display\">r_{\\rm rec}=n_e n_i\\langle\\sigma v_{\\rm rel}\\rangle.</span><p>At fixed velocity distribution, doubling both densities quadruples this two-body rate.</p>",
+  "other": {
+   "B": "<p>Recombination produces a neutral atom by capturing an electron on an ion.</p>",
+   "C": "<p>Doubling the electron population at fixed ion density doubles the number of candidate electrons in the volume.</p>",
+   "D": "<p>Without incident electrons this particular capture channel has zero rate.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Rare energetic events still provide the energy; dilution makes reverse recombination less frequent and expands free-particle state space.</p>"
+  "why": "<p>Ionizing one atom still costs its positive binding energy. At fixed temperature the thermal environment provides that energy. Dilution changes the number of possible separated states and reduces electron–ion encounters, so the new equilibrium can have a higher ionized fraction.</p>",
+  "other": {
+   "A": "<p>The ion and liberated electron carry compensating charges.</p>",
+   "C": "<p>The neutral atom provides the nucleus of the new ion.</p>",
+   "D": "<p>The temperature is held fixed. Energy transfer from a reservoir can occur without raising that temperature.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Quantitative ionization equilibrium requires correct quantum translational state counting and internal degeneracies.</p>"
+  "why": "<p>The factor multiplying <span class=\"fl-inline\">e^{-W/(kT)}</span> must have density units. In an ideal dilute gas the free electron contributes a translational state density proportional to <span class=\"fl-inline\">\\lambda_e^{-3}</span>, with</p><span class=\"fl-display\">\\lambda_e=\\frac{h}{\\sqrt{2\\pi m_e kT}}.</span><p>Statistical weights and internal partition functions also enter the balance for each stage.</p>",
+  "other": {
+   "A": "<p>Charge neutrality remains a separate constraint needed to solve for the populations.</p>",
+   "C": "<p>The thermal wavelength depends on temperature, as do the ionization exponential and internal state populations.</p>",
+   "D": "<p>A liquid’s reflection coefficient affects a surface flux. This balance concerns free and bound electronic states in a gas.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Saha is an equilibrium relation at a common temperature; driven creation and loss require explicit rate balance.</p>"
+  "why": "<p>A nonthermal radiation source can ionize a neutral atom at a rate <span class=\"fl-inline\">\\Gamma</span> set by its photon flux. If this dominates ionization and radiative recombination is the main loss, a steady state satisfies</p><span class=\"fl-display\">\\Gamma n_a=\\alpha(T)n_e n_i.</span><p>The ratio then depends on the external illumination as well as the gas temperature.</p>",
+  "other": {
+   "B": "<p>Changing photon flux can directly change the rate of ion production.</p>",
+   "C": "<p>Neutrality may equate the electron and ion densities, but it does not set the neutral density equal to them.</p>",
+   "D": "<p>A driven photon distribution need not supply the equilibrium ratio of forward and reverse transitions.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Each charge state has its own energy and statistical weight, and contributes a different amount to electron density.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">n_z</span> count nuclei in charge state <span class=\"fl-inline\">+ze</span>. With no external charges the coupled constraints are</p><span class=\"fl-display\">\\sum_z n_z=N,\\qquad n_e=\\sum_z z n_z.</span><p>Each adjacent pair of charge states also needs its own equilibrium ratio with the corresponding ionization energy and statistical factors.</p>",
+  "other": {
+   "A": "<p>A doubly ionized atom contributes two free electrons. Each stage needs a factor equal to its charge number.</p>",
+   "B": "<p>A change of charge state neither creates a nucleus nor changes the total electric charge.</p>",
+   "C": "<p>The remaining electrons see a different ion after each removal. The successive energy costs generally differ.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Rate equality eliminates the overall populations and leaves a temperature-dependent equilibrium constant.</p>"
+  "why": "<p>For a simple balance with an ionization rate <span class=\"fl-inline\">\\beta n_a</span> and a recombination rate <span class=\"fl-inline\">\\alpha n_e n_i</span>, equating the rates gives</p><span class=\"fl-display\">\\frac{n_e n_i}{n_a}=\\frac{\\beta(T)}{\\alpha(T)}.</span><p>Individual densities can vary with total density even while this equilibrium combination stays fixed.</p>",
+  "other": {
+   "A": "<p>Neutrality equates the free-electron and singly charged ion densities. The neutral population can be different.</p>",
+   "C": "<p>Thermal motion enters the rate coefficients and the counting of translational states.</p>",
+   "D": "<p>The equilibrium ratios are solved together with the constraint <span class=\"fl-inline\">n_a+n_i=N</span>.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Two free reactants contribute a concentration product, whereas the associated species contributes its own concentration.</p>"
+  "why": "<p>Each association needs one free A and one free B. For an elementary reversible association, balance the forward and reverse rates,</p><span class=\"fl-display\">k_f n_A n_B=k_r n_{AB}.</span><p>Dividing gives <span class=\"fl-inline\">n_A n_B/n_{AB}=k_r/k_f</span>. The association constant uses the reciprocal convention.</p>",
+  "other": {
+   "A": "<p>This is the association ratio. The question asks for free partners relative to bound pairs.</p>",
+   "B": "<p>Adding concentrations counts particles and omits the multiplicity of possible A–B encounters.</p>",
+   "C": "<p>The number of possible pairs is proportional to a product of reactant densities. The sum gives a nonzero partner count even if one species is absent.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Endpoint thermodynamics fixes equilibrium tendencies; the transition-state barrier controls rate sensitivity.</p>"
+  "why": "<p>Write the reactant, product and transition energies as <span class=\"fl-inline\">E_R,E_P,E^\\ddagger</span>. The forward and reverse barriers are measured from their own initial states, so</p><span class=\"fl-display\">E_{a,f}-E_{a,r}=E_P-E_R=\\Delta E.</span><p>A reaction can release energy overall while still requiring activation to begin.</p>",
+  "other": {
+   "B": "<p>The barrier measured from products defines the reverse activation energy. It does not give the endpoint difference.</p>",
+   "C": "<p>A collision frequency enters a kinetic prefactor. It supplies neither the energies of the states nor the height of the barrier.</p>",
+   "D": "<p>For <span class=\"fl-inline\">E_R=0</span>, <span class=\"fl-inline\">E_P=-1\\,\\mathrm{eV}</span> and <span class=\"fl-inline\">E^\\ddagger=2\\,\\mathrm{eV}</span> the reaction releases energy while the forward barrier remains <span class=\"fl-inline\">2\\,\\mathrm{eV}</span>.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "A",

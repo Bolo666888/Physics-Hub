@@ -245,110 +245,120 @@ Feynman.add('1-42', 'practice', {
    "page": 8,
    "prompt": "<p>At fixed temperature, decreasing total nuclei density in the simple Saha model tends to</p>",
    "choices": [
-    "turn every ion into two nuclei.",
-    "force the ionized fraction to zero.",
-    "leave the fraction exactly unchanged.",
-    "increase the ionized fraction."
-   ]
+    "Produce more nuclei per atom.",
+    "Drive the ionized fraction to zero.",
+    "Leave the fraction exactly unchanged.",
+    "Increase the ionized fraction."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>In the weak-ionization limit <i>f&lt;&lt;1</i>, <i>f<sup>2</sup>N ≈ K(T)</i> implies</p>",
+   "prompt": "<p>In the weak-ionization limit <span class=\"fl-inline\">f\\ll1</span>, which approximation follows from <span class=\"fl-inline\">f^2N\\simeq K(T)</span>?</p>",
    "choices": [
-    "<i>f ≈ √(K(T)/N)</i>.",
-    "<i>f ≈ N/K(T)</i>.",
-    "<i>f ≈ K(T)N</i>.",
-    "<i>f ≈ K(T)/N<sup>2</sup></i>."
-   ]
+    "<span class=\"fl-inline\">f\\simeq\\sqrt{K(T)/N}</span>",
+    "<span class=\"fl-inline\">f\\simeq N/K(T)</span>",
+    "<span class=\"fl-inline\">f\\simeq K(T)N</span>",
+    "<span class=\"fl-inline\">f\\simeq K(T)/N^2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Why is the recombination rate proportional to <i>n<sub>e</sub>n<sub>i</sub></i> in a simple dilute model?</p>",
+   "prompt": "<p>Why is a dilute two-body recombination rate proportional to <span class=\"fl-inline\">n_e n_i</span>?</p>",
    "choices": [
     "An electron and an ion must both be present to form an encounter pair.",
-    "Only neutral atoms can recombine with themselves.",
-    "The rate must be independent of density by definition.",
-    "Recombination requires no particles."
-   ]
+    "Each neutral atom recombines with itself.",
+    "The rate per volume is independent of the number of available electrons.",
+    "Each ion recombines at the same rate even if all free electrons are removed."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Dilution increases ionization fraction without</p>",
+   "prompt": "<p>Which quantity must still be supplied by the thermal environment even when dilution favors ionization at fixed temperature?</p>",
    "choices": [
-    "changing encounter statistics.",
-    "supplying the ionization energy to any one atom.",
-    "changing the equilibrium density relation.",
-    "allowing electrons to remain separated longer."
-   ]
+    "A net positive charge for the gas.",
+    "The energy required to ionize an atom.",
+    "Extra atomic nuclei for each ion.",
+    "A rise in the temperature of the entire gas."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>What does the full Saha equation add to the chapter's schematic <i>1/V<sub>a</sub></i> factor?</p>",
+   "prompt": "<p>What does the full Saha treatment add to the lecture’s schematic factor <span class=\"fl-inline\">1/V_a</span>?</p>",
    "choices": [
     "A prohibition against charge neutrality.",
     "Thermal wavelength, statistical weights, partition functions, and ionization-stage details.",
     "A rule that temperature has no effect.",
     "An exact surface reflection coefficient for liquids."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>If external radiation continuously photoionizes atoms without establishing thermal equilibrium, the ordinary thermal Saha fraction</p>",
+   "prompt": "<p>Atoms are continuously photoionized by an external source that maintains a nonthermal state. What follows for the ordinary thermal Saha prediction?</p>",
    "choices": [
-    "need not apply.",
-    "becomes independent of radiation intensity by definition.",
-    "forces all densities to be equal.",
-    "must remain exact because every ionization is thermal."
-   ]
+    "It need not give the actual ionized fraction.",
+    "The ionized fraction is always independent of the illumination.",
+    "The neutral, ion and electron densities must all be equal.",
+    "The thermal prediction remains exact because all ionization mechanisms give the same rates."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 9,
    "prompt": "<p>For multiply ionized atoms, a complete calculation requires</p>",
    "choices": [
-    "only the single equation <i>n<sub>e</sub>=n<sub>i</sub></i>.",
-    "no conservation laws.",
-    "setting every ionization energy equal.",
-    "separate population equations and charge constraints for each ionization stage."
-   ]
+    "Only <span class=\"fl-inline\">n_e=\\sum_{z\\ge1} n_z</span>.",
+    "No conservation equations once two stages are present.",
+    "The same ionization energy for every stage.",
+    "Separate population equations for the stages together with charge and nuclei conservation."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>The fact that <i>n<sub>e</sub>n<sub>i</sub>/n<sub>a</sub></i> depends only on temperature at equilibrium expresses</p>",
+   "prompt": "<p>In the dilute thermal model, what does the equilibrium condition <span class=\"fl-inline\">n_e n_i/n_a=K(T)</span> express?</p>",
    "choices": [
     "an equality of all three densities.",
     "a balance between ionization and recombination rates under fixed thermodynamic conditions.",
     "a claim that electrons have no kinetic energy.",
     "a violation of nuclei conservation."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>For <i>A+Bleftharpoons AB</i>, a dilute mass-action equilibrium relation involves</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">A+B\\rightleftharpoons AB</span> in a dilute gas, which density combination gives the dissociation equilibrium ratio?</p>",
    "choices": [
-    "a result independent of temperature and state counting.",
-    "only <i>n<sub>A</sub>+n<sub>B</sub>+n<sub>AB</sub></i> with no products.",
-    "the activation barrier alone with no state difference.",
-    "a ratio proportional to <i>n<sub>A</sub>n<sub>B</sub>/n<sub>AB</sub></i>."
-   ]
+    "<span class=\"fl-inline\">n_{AB}/(n_A n_B)</span>",
+    "<span class=\"fl-inline\">n_A+n_B+n_{AB}</span>",
+    "<span class=\"fl-inline\">n_{AB}/(n_A+n_B)</span>",
+    "<span class=\"fl-inline\">n_A n_B/n_{AB}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>Reaction energy differs from activation energy because reaction energy compares</p>",
+   "prompt": "<p>How does the reaction energy differ from the forward activation energy for a single barrier?</p>",
    "choices": [
-    "initial and final states, while activation energy measures the barrier from a starting state.",
-    "only particle masses, while activation energy measures charge.",
-    "two identical names for one mandatory constant.",
-    "temperatures, while activation energy measures volume."
-   ]
+    "Reaction energy compares endpoints. Activation energy measures the rise from the reactants to the barrier.",
+    "Both equal the barrier height measured from the products.",
+    "Both are fixed entirely by the collision frequency.",
+    "An exothermic reaction must have zero activation energy."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
