@@ -80,13 +80,14 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-08",
    "page": 6,
-   "prompt": "<p>If <i>T=2π√(m/k)</i>, which rearrangement is correct?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">T=2\\pi\\sqrt{m/k}</span> with <span class=\"fl-inline\">m,k,T&gt;0</span>, which rearrangement is correct?</p>",
    "choices": [
-    "<i>k=4π<sup>2</sup>m/T<sup>2</sup></i>",
-    "<i>k=T<sup>2</sup>m/(4π<sup>2</sup>)</i>",
-    "<i>k=2π m/T</i>",
-    "<i>k=T<sup>2</sup>/(4π<sup>2</sup>m)</i>"
-   ]
+    "<span class=\"fl-inline\">k=4\\pi^2m/T^2</span>",
+    "<span class=\"fl-inline\">k=T^2m/(4\\pi^2)</span>",
+    "<span class=\"fl-inline\">k=2\\pi m/T</span>",
+    "<span class=\"fl-inline\">k=T^2/(4\\pi^2m)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -240,7 +241,8 @@ Feynman.add('1-22', 'practice', {
     "Subtracting the same vector from both sides",
     "\"Dividing\" by an arbitrary vector factor",
     "Applying an invertible matrix inverse to both sides"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
@@ -278,24 +280,26 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-26",
    "page": 10,
-   "prompt": "<p>Newton's iteration for <i>√(N)</i> is</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">N&gt;0</span> and <span class=\"fl-inline\">x_n&gt;0</span>, which update is Newton's iteration for <span class=\"fl-inline\">\\sqrt N</span>?</p>",
    "choices": [
-    "<i>x<sub>n+1</sub>=x<sub>n</sub>-N/x<sub>n</sub></i>",
-    "<i>x<sub>n+1</sub>=Nx<sub>n</sub>/2</i>",
+    "<span class=\"fl-inline\">x_{n+1}=x_n-N/x_n</span>",
+    "<span class=\"fl-inline\">x_{n+1}=Nx_n/2</span>",
     "<span class=\"fl-inline\">x_{n+1}=\\tfrac12(x_n+N/x_n)</span>",
-    "<i>x<sub>n+1</sub>=x<sub>n</sub><sup>2</sup>-N</i>"
-   ]
+    "<span class=\"fl-inline\">x_{n+1}=x_n^2-N</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 10,
-   "prompt": "<p>If an estimate <i>x<sub>n</sub></i> of <i>√(N)</i> is too large, what is true of <i>N/x<sub>n</sub></i>?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">N&gt;0</span> and <span class=\"fl-inline\">x_n&gt;\\sqrt N</span>, where is <span class=\"fl-inline\">N/x_n</span> relative to the root?</p>",
    "choices": [
     "It is too small.",
     "It is also too large.",
     "It equals zero.",
     "It is undefined."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -306,7 +310,8 @@ Feynman.add('1-22', 'practice', {
     "Decimal digits are forbidden.",
     "Newton's method never converges.",
     "It provides evidence of numerical accuracy beyond visual digit stability."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -335,11 +340,12 @@ Feynman.add('1-22', 'practice', {
    "page": 11,
    "prompt": "<p>What does the sum of selected weights approach when the running product approaches <i>y&gt;0</i>?</p>",
    "choices": [
-    "<i>y<sup>2</sup></i>",
-    "<i>1/y</i>",
-    "<i>log<sub>10</sub>y</i>",
-    "<i>√(y)</i>"
-   ]
+    "<span class=\"fl-inline\">y^2</span>",
+    "<span class=\"fl-inline\">1/y</span>",
+    "<span class=\"fl-inline\">\\log_{10}y</span>",
+    "<span class=\"fl-inline\">\\sqrt y</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -520,13 +526,14 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-48",
    "page": 14,
-   "prompt": "<p>What is <i>d(e<sup>iω t</sup>)/dt</i>?</p>",
+   "prompt": "<p>For constant real <span class=\"fl-inline\">\\omega</span>, what is <span class=\"fl-inline\">\\frac{d}{dt}e^{i\\omega t}</span>?</p>",
    "choices": [
-    "<i>ω e<sup>iω t</sup></i>",
-    "<i>-ω<sup>2</sup>e<sup>iω t</sup></i>",
-    "<i>e<sup>iω t</sup>/(iω)</i>",
-    "<i>iω e<sup>iω t</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\omega e^{i\\omega t}</span>",
+    "<span class=\"fl-inline\">-\\omega^2e^{i\\omega t}</span>",
+    "<span class=\"fl-inline\">e^{i\\omega t}/(i\\omega)</span>",
+    "<span class=\"fl-inline\">i\\omega e^{i\\omega t}</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",

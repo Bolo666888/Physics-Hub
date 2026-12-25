@@ -72,7 +72,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-08": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Squaring after isolating the root gives <i>T<sup>2</sup>=4π<sup>2</sup>m/k</i>, hence <i>k=4π<sup>2</sup>m/T<sup>2</sup></i>.</p><p><b>Diagnostic connection:</b> Substitute the rearranged result back into the original relation and check <i>kg s<sup>−2</sup></i> units.</p>",
+  "why": "<p>Square the full relation and multiply by <span class=\"fl-inline\">k</span> to move the unknown out of the denominator.</p><span class=\"fl-display\">T^2k=4\\pi^2m,\\qquad k=\\frac{4\\pi^2m}{T^2}.</span><p>The result has units <span class=\"fl-inline\">\\mathrm{kg/s^2}=\\mathrm{N/m}</span>. For positive <span class=\"fl-inline\">m,k,T</span>, substitution recovers the starting period.</p>",
   "other": {
    "B": "<p>This places stiffness proportional to period squared, reversing the model's dependence.</p>",
    "C": "<p>It fails to square both the period factor and <i>2π</i>.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-22": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Ordinary vector division is not defined, and a shared-looking factor may not support cancellation.</p><p><b>Diagnostic connection:</b> Cancellation is multiplication by an inverse. If the relevant inverse or operation is undefined, the cancellation has no justification.</p>",
+  "why": "<p>A cancellation requires an operation that can undo the multiplication. For example, <span class=\"fl-inline\">\\hat{\\mathbf x}\\times\\hat{\\mathbf y}</span> equals <span class=\"fl-inline\">\\hat{\\mathbf x}\\times(\\hat{\\mathbf y}+\\hat{\\mathbf x})</span>, since the added parallel term contributes zero. Canceling <span class=\"fl-inline\">\\hat{\\mathbf x}</span> would wrongly identify two different vectors. By contrast, an invertible matrix can be canceled by applying its inverse on the correct side.</p>",
   "other": {
    "A": "<p>A known nonzero scalar has a reciprocal and can be canceled legitimately.</p>",
    "B": "<p>Vector addition has inverses, so subtracting the same vector is valid.</p>",
@@ -252,9 +252,9 @@ Feynman.add('1-22', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Newton's method for <i>x<sup>2</sup>-N=0</i> simplifies to the average of <i>x<sub>n</sub></i> and <i>N/x<sub>n</sub></i>.</p><p><b>Diagnostic connection:</b> Substitution into the general Newton formula <i>x<sub>n+1</sub>=x<sub>n</sub>-f(x<sub>n</sub>)/f'(x<sub>n</sub>)</i> verifies the update.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">f(x)=x^2-N</span> and slope <span class=\"fl-inline\">f'(x)=2x</span>. The tangent at <span class=\"fl-inline\">x_n</span> crosses the horizontal axis at</p><span class=\"fl-display\">x_{n+1}=x_n-\\frac{x_n^2-N}{2x_n}</span><span class=\"fl-display\">=\\frac12\\left(x_n+\\frac N{x_n}\\right).</span><p>A positive starting value keeps both terms positive. When <span class=\"fl-inline\">x_n=\\sqrt N</span> the two terms agree and the estimate stays fixed.</p>",
   "other": {
-   "A": "<p>It omits the derivative denominator and is not Newton's update.</p>",
+   "A": "<p>At the exact root this rule gives zero. A correct Newton step at a simple root must leave the root fixed.</p>",
    "B": "<p>This scales the estimate rather than balancing it with a reciprocal partner.</p>",
    "D": "<p>This expression is the residual, not the next estimate.</p>"
   }
@@ -262,7 +262,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 9,
-  "why": "<p>For positive values, <i>x<sub>n</sub>&gt;√(N)</i> implies <i>N/x<sub>n</sub>&lt;√(N)</i>.</p><p><b>Diagnostic connection:</b> Averaging the high and low partner explains the iteration geometrically and helps catch sign or reciprocal errors.</p>",
+  "why": "<p>A high positive estimate has a low reciprocal partner. Write <span class=\"fl-inline\">x_n=c\\sqrt N</span> with <span class=\"fl-inline\">c&gt;1</span>. Then <span class=\"fl-inline\">N/x_n=\\sqrt N/c&lt;\\sqrt N</span>. For example, with <span class=\"fl-inline\">N=9</span> and <span class=\"fl-inline\">x_n=4</span> the partner is <span class=\"fl-inline\">2.25</span>, on the other side of <span class=\"fl-inline\">3</span>.</p>",
   "other": {
    "B": "<p>Their product is fixed at <i>N</i>, placing them on opposite sides of the root.</p>",
    "C": "<p>Positive <i>N</i> divided by a finite positive estimate is not zero.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-28": {
   "answer": "D",
   "page": 10,
-  "why": "<p>A bracket or residual connects displayed digits to a quantitative error test.</p><p><b>Diagnostic connection:</b> Stable digits can be an artifact of rounding or finite precision; independent verification prevents false confidence.</p>",
+  "why": "<p>A bracket <span class=\"fl-inline\">[a,b]</span> bounds the error of its midpoint by <span class=\"fl-inline\">(b-a)/2</span>. For a positive trial value <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">N&gt;0</span>, factoring the square-root residual also gives an explicit error test.</p><span class=\"fl-display\">|x-\\sqrt N|=\\frac{|x^2-N|}{x+\\sqrt N}.</span><p>A small residual must be interpreted using the scale of the denominator. Unchanged displayed digits alone can just reflect rounding.</p>",
   "other": {
    "A": "<p>Irrational real numbers are ordered and can be bracketed.</p>",
    "B": "<p>Decimal approximations are useful when their precision is stated.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 10,
-  "why": "<p>If <i>10<sup>r</sup></i> approaches <i>y</i>, the accumulated exponent <i>r</i> approaches <i>log<sub>10</sub>y</i>.</p><p><b>Diagnostic connection:</b> Check by exponentiation: <i>10<sup>0.30103</sup></i> is approximately <i>2</i>.</p>",
+  "why": "<p>Each accepted factor adds its exponent to the running total <span class=\"fl-inline\">r</span>, giving a product <span class=\"fl-inline\">10^r</span>. If the product tends to <span class=\"fl-inline\">y&gt;0</span>, continuity of the logarithm gives <span class=\"fl-inline\">r\\to\\log_{10}y</span>. For instance, <span class=\"fl-inline\">10^{0.30103}\\approx2</span>.</p>",
   "other": {
    "A": "<p>Squaring the target is unrelated to the selected exponent total.</p>",
    "B": "<p>A reciprocal would require negating the logarithm, not summing positive selected weights.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-48": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Chain rule gives the factor <i>iω</i>.</p><p><b>Diagnostic connection:</b> Each derivative rotates phase by a quarter cycle and multiplies magnitude by <i>ω</i>.</p>",
+  "why": "<p>Apply the chain rule. The derivative of the exponent is <span class=\"fl-inline\">i\\omega</span>, so</p><span class=\"fl-display\">\\frac{d}{dt}e^{i\\omega t}=i\\omega e^{i\\omega t}.</span><p>For <span class=\"fl-inline\">\\omega&gt;0</span> the multiplier rotates the phasor by <span class=\"fl-inline\">+\\pi/2</span>. For <span class=\"fl-inline\">\\omega&lt;0</span> the rotation is <span class=\"fl-inline\">-\\pi/2</span>. In both cases the magnitude scales by <span class=\"fl-inline\">|\\omega|</span>. The derivative vanishes when <span class=\"fl-inline\">\\omega=0</span>.</p>",
   "other": {
    "A": "<p>It omits the imaginary unit from the chain-rule derivative.</p>",
    "B": "<p>This is the second derivative.</p>",
