@@ -262,11 +262,11 @@ Feynman.add('3-16', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 13,
-  "why": "<p>For <i>e<sup>ikx</sup></i>, the right side is <i>+Kk<sup>2</sup>ψ</i>, so <i>C(d(ψ)/dt)<sub>k</sub>=Kk<sup>2</sup>ψ<sub>k</sub></i>. Ordinary diffusion would require <i>i</i>ℏ to be replaced by <i>-C</i>, or an explicitly defined imaginary-time rotation with the decay sign. Deeper check: Show which negative-real substitution gives ordinary diffusion decay.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\psi(x,t)=a_k(t)e^{ikx}</span>. The second spatial derivative multiplies the mode by <span class=\"fl-inline\">-k^2</span>, canceling the minus sign on the right.</p><span class=\"fl-display\">C\\dot a_k=Kk^2 a_k</span><span class=\"fl-display\">a_k(t)=a_k(0)e^{Kk^2t/C}</span><p>Every nonzero wave number grows. The shortest wavelengths grow fastest, so this is backward diffusion. The uniform mode stays constant.</p>",
   "other": {
-   "B": "<p>Substitution exposes the algebraic error in \"It decays as <span class=\"fl-inline\">e^{-(K/C)k^2t}</span>.\" Evaluating the signed imaginary-versus-real time generator with its units and boundary conditions produces \"It grows as <span class=\"fl-inline\">e^{+(K/C)k^2t}</span>; this is backward diffusion, not smoothing.\"</p>",
-   "C": "<p>The mechanism proposed in \"It keeps constant magnitude by unitarity\" does not follow from the signed imaginary-versus-real time generator: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It grows as <span class=\"fl-inline\">e^{+(K/C)k^2t}</span>; this is backward diffusion, not smoothing.\"</p>",
-   "D": "<p>The option \"It becomes relativistic because the coefficient is real\" introduces or omits physics not contained in the scalar position equation. Keeping the model boundary in the signed imaginary-versus-real time generator gives \"It grows as <span class=\"fl-inline\">e^{+(K/C)k^2t}</span>; this is backward diffusion, not smoothing.\"</p>"
+   "B": "<p>Exponential decay requires the opposite sign. Replacing <span class=\"fl-inline\">i\\hbar</span> by <span class=\"fl-inline\">-C</span> would give ordinary diffusion with diffusivity <span class=\"fl-inline\">K/C</span>.</p>",
+   "C": "<p>In the original equation the growth rate is purely imaginary. The replacement makes that rate real and positive, so the squared norm of the mode grows.</p>",
+   "D": "<p>The time derivative is still first order. A wave equation with a second time derivative could give <span class=\"fl-inline\">\\omega^2\\propto k^2</span>. Here the real growth rate is proportional to <span class=\"fl-inline\">k^2</span>.</p>"
   }
  },
  "MCQ-28": {

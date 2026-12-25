@@ -289,13 +289,14 @@ Feynman.add('3-16', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>In <i>i</i>ℏ<i>∂<sub>t</sub>ψ=-K∂<sub>x</sub><sup>2</sup>ψ</i> with <i>K&gt;0</i>, replace the left coefficient <i>i</i>ℏ by a positive real constant <i>C</i>. What happens to a Fourier mode?</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">i\\hbar\\,\\partial_t\\psi=-K\\partial_x^2\\psi</span> with <span class=\"fl-inline\">K&gt;0</span>, replace <span class=\"fl-inline\">i\\hbar</span> by a real constant <span class=\"fl-inline\">C&gt;0</span>. What happens to a nonzero Fourier mode with wave number <span class=\"fl-inline\">k\\ne0</span>?</p>",
    "choices": [
-    "It grows as <span class=\"fl-inline\">e^{+(K/C)k^2t}</span>; this is backward diffusion, not smoothing.",
-    "It decays as <span class=\"fl-inline\">e^{-(K/C)k^2t}</span>.",
-    "It keeps constant magnitude by unitarity.",
-    "It becomes relativistic because the coefficient is real."
-   ]
+    "Its amplitude grows by a factor <span class=\"fl-inline\">e^{Kk^2t/C}</span>.",
+    "Its amplitude decays by a factor <span class=\"fl-inline\">e^{-Kk^2t/C}</span>.",
+    "Only its phase changes, as in unitary evolution.",
+    "Its time dependence becomes a wave oscillating at a frequency proportional to <span class=\"fl-inline\">\\lvert k\\rvert</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-28",
