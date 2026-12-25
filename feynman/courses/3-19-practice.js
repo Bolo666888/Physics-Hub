@@ -483,24 +483,26 @@ Feynman.add('3-19', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>A very short-range perturbation acts only at the nucleus. Which orbital class receives the leading first-order shift?</p>",
+   "prompt": "<p>In the nonrelativistic hydrogen model a weak scalar contact perturbation acts only at the nucleus. Which orbital class can receive a first-order shift?</p>",
    "choices": [
-    "Orbitals with the largest l, because their centrifugal energy is greatest at the origin.",
-    "Orbitals with <i>l=0</i>.",
-    "Every orbital in a fixed n shell equally, because Coulomb degeneracy fixes identical spatial density.",
-    "Only orbitals with <i>m=0</i>, because projection zero guarantees nonzero amplitude at the nucleus."
-   ]
+    "Only the highest <span class=\"fl-inline\">\\ell</span> in each shell.",
+    "Orbitals with <span class=\"fl-inline\">\\ell=0</span>.",
+    "Every orbital in a fixed <span class=\"fl-inline\">n</span> shell equally.",
+    "Every orbital with <span class=\"fl-inline\">m=0</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
    "prompt": "<p>An electron is prepared in a normalized real <i>p<sub>x</sub></i> orbital and <i>L<sub>z</sub></i> is measured. Which outcomes can occur?</p>",
    "choices": [
-    "Only zero, because the x-axis orbital must have zero angular momentum about every perpendicular axis.",
-    "Only <i>+</i>ℏ, because the positive x lobe selects positive circulation about z.",
-    "<i>+</i>ℏ and <i>-</i>ℏ with equal probabilities.",
-    "All three values <i>-</i>ℏ<i>,0,+</i>ℏ with equal probability because l equals one."
-   ]
+    "Only zero.",
+    "Only <span class=\"fl-inline\">+\\hbar</span>.",
+    "<span class=\"fl-inline\">+\\hbar</span> and <span class=\"fl-inline\">-\\hbar</span> with equal probabilities.",
+    "<span class=\"fl-inline\">-\\hbar,0,+\\hbar</span> with equal probabilities."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-43",
@@ -511,7 +513,8 @@ Feynman.add('3-19', 'practice', {
     "Greater penetration into the inner electron cloud.",
     "More angular nodes, because each node carries a localized negative electrostatic charge.",
     "A larger l-value, because the centrifugal term concentrates density near the nucleus."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
@@ -519,10 +522,11 @@ Feynman.add('3-19', 'practice', {
    "prompt": "<p>What is the maximum electron capacity of an <i>f</i>-subshell?</p>",
    "choices": [
     "Fourteen electrons.",
-    "Seven electrons because spin is forbidden once every magnetic projection has one occupant.",
-    "Eighteen electrons because an f-subshell must include the neighboring d-subshell as well.",
-    "Thirty-two electrons because every f-subshell has the full capacity of an <i>n=4</i> shell."
-   ]
+    "Seven electrons.",
+    "Eighteen electrons.",
+    "Thirty-two electrons."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
@@ -533,7 +537,8 @@ Feynman.add('3-19', 'practice', {
     "A third electron would require negative normalization so the total charge stays fixed.",
     "No unused <i>1s</i> spin orbital remains.",
     "The nucleus stops attracting at short range once the spatial orbital contains two detections."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
@@ -544,7 +549,8 @@ Feynman.add('3-19', 'practice', {
     "Nitrogen has a filled <i>2p</i> subshell while oxygen removes one electron from a closed <i>2s</i> subshell.",
     "Oxygen introduces a paired <i>2p</i> electron with extra repulsion.",
     "Oxygen's nuclear charge is smaller than nitrogen's after inner-shell screening is counted."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
@@ -555,7 +561,8 @@ Feynman.add('3-19', 'practice', {
     "Beryllium's nucleus contains no neutrons in the central-field approximation.",
     "A noble gas must contain an odd number of electrons so that every orbital has one occupant.",
     "Empty <i>2p</i> states remain in the same outer shell at accessible energies."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
@@ -566,7 +573,8 @@ Feynman.add('3-19', 'practice', {
     "Chromium violates Pauli exclusion by placing six electrons into one d spatial orbital.",
     "Hydrogen's exact degeneracy makes every distribution among 3d and 4s equally probable.",
     "The fourth principal shell disappears temporarily when the nuclear charge reaches twenty-four."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
@@ -577,7 +585,8 @@ Feynman.add('3-19', 'practice', {
     "Energy shifts depending on correlated two-electron motion beyond any one-particle average.",
     "A normalized one-electron orbital whose integrated probability equals one.",
     "An s-orbital with nonzero density near the nucleus and no angular node."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
@@ -588,7 +597,8 @@ Feynman.add('3-19', 'practice', {
     "The radial amplitude oscillates while the angular amplitude changes oppositely at every point.",
     "Its time factor is a global phase of unit magnitude.",
     "Time dependence is discarded by averaging over unknown classical orbital periods."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "FRQ-01",

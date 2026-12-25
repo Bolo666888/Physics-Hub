@@ -402,101 +402,101 @@ Feynman.add('3-19', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Only regular s-orbitals can have nonzero amplitude at <i>r=0</i>; all <i>l&gt;0</i> functions vanish there as <i>r<sup>l</sup></i>. Deeper check: Relate the conclusion to hyperfine or finite-nuclear-size sensitivity without calculating those corrections.</p>",
+  "why": "<p>For a contact perturbation <span class=\"fl-inline\">V'=g\\delta^3(\\mathbf r)</span>, the first-order matrix element is</p><span class=\"fl-display\">\\langle V'\\rangle=g|\\psi(0)|^2.</span><p>Regular orbitals start with <span class=\"fl-inline\">r^\\ell</span>, so only <span class=\"fl-inline\">s</span> orbitals survive at the center. Within a degenerate Coulomb shell all matrix elements involving <span class=\"fl-inline\">\\ell&gt;0</span> vanish. This explains the particular sensitivity of nonrelativistic <span class=\"fl-inline\">s</span> states to contact hyperfine interactions and the finite size of a small nucleus.</p>",
   "other": {
-   "A": "<p>Large-l orbitals are suppressed, not enhanced, at the nucleus.</p>",
-   "C": "<p>Equal energies do not imply equal position-space densities or equal contact matrix elements.</p>",
-   "D": "<p>Magnetic projection does not overcome the <i>r<sup>l</sup></i> radial zero for <i>l&gt;0</i>.</p>"
+   "A": "<p>The large centrifugal term suppresses high-<span class=\"fl-inline\">\\ell</span> density where the perturbation acts.</p>",
+   "C": "<p>Equal unperturbed energies do not imply equal probability densities at one point.</p>",
+   "D": "<p>A <span class=\"fl-inline\">p_z</span> orbital has <span class=\"fl-inline\">m=0</span>, yet its amplitude tends to zero at the origin.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The <i>p<sub>x</sub></i> state contains equal-magnitude <i>m=+1</i> and <i>m=-1</i> amplitudes and no <i>m=0</i> component. Deeper check: Compare the state with an incoherent mixture that gives the same <i>L<sub>z</sub></i> probabilities.</p>",
+  "why": "<p>Up to a phase, the real <span class=\"fl-inline\">p_x</span> state is <span class=\"fl-inline\">(|1,-1\\rangle-|1,+1\\rangle)/\\sqrt2</span> in the <span class=\"fl-inline\">L_z</span> basis. Squaring its three coefficients gives <span class=\"fl-inline\">(1/2,0,1/2)</span>, so the mean is zero and the variance is <span class=\"fl-inline\">\\hbar^2</span>.</p><p>An incoherent mixture could give these projection counts. It would lack the destructive interference on the <span class=\"fl-inline\">yz</span> plane that reveals the real orbital.</p>",
   "other": {
-   "A": "<p>Zero is not present in the <i>p<sub>x</sub></i> expansion even though the expectation of <i>L<sub>z</sub></i> is zero.</p>",
-   "B": "<p>Lobe phase does not pick one circulation sign; both projection amplitudes are present.</p>",
-   "D": "<p>The three outcomes are not equally represented because the <i>m=0</i> amplitude vanishes.</p>"
+   "A": "<p>Zero is the expectation value of <span class=\"fl-inline\">L_z</span>. It is absent from the actual outcomes of this state.</p>",
+   "B": "<p>The sign of a real lobe is an amplitude phase, with no preferred circulation about <span class=\"fl-inline\">z</span>.</p>",
+   "D": "<p>The <span class=\"fl-inline\">m=0</span> ket is <span class=\"fl-inline\">p_z</span> and is orthogonal to the prepared <span class=\"fl-inline\">p_x</span> orbital.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Penetration exposes an electron to less-screened nuclear charge and generally lowers its one-particle energy. Deeper check: Use the argument to anticipate qualitative s-p ordering at the start of a new period.</p>",
+  "why": "<p>The inner electrons screen the nucleus less effectively at small radii. A penetrating orbital places more weight where the change from the screened outer potential is strongly negative. In first-order language the quantity to compare is</p><span class=\"fl-display\">\\Delta E=\\int |\\psi(\\mathbf r)|^2\\Delta V(r)\\,d^3r.</span><p>A more negative shift generally favors <span class=\"fl-inline\">ns</span> over <span class=\"fl-inline\">np</span> near the start of a period, other effects being comparable.</p>",
   "other": {
-   "A": "<p>State count does not directly add attraction to each orbital.</p>",
-   "C": "<p>Nodes are zeros or phase changes of amplitude, not charged surfaces.</p>",
-   "D": "<p>Higher l increases centrifugal suppression near the center and usually reduces penetration.</p>"
+   "A": "<p>The multiplicity of equivalent orientations gives no extra attractive potential to one occupied orbital.</p>",
+   "C": "<p>A node is a place of vanishing amplitude and carries no localized charge.</p>",
+   "D": "<p>Increasing <span class=\"fl-inline\">\\ell</span> strengthens the short-distance angular barrier, which opposes penetration.</p>"
   }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 16,
-  "why": "<p>For <i>l=3</i>, seven spatial projections times two spin projections give <i>2(2l+1)=14</i>. Deeper check: Derive the general capacity <i>2(2l+1)</i> from independent labels.</p>",
+  "why": "<p>The Pauli principle allows one electron for each complete set <span class=\"fl-inline\">(n,\\ell,m,m_s)</span>. At fixed <span class=\"fl-inline\">n,\\ell</span> there are <span class=\"fl-inline\">2\\ell+1</span> possible <span class=\"fl-inline\">m</span> values and two choices of <span class=\"fl-inline\">m_s</span> for every one. For <span class=\"fl-inline\">f</span>, <span class=\"fl-inline\">\\ell=3</span>, so the product <span class=\"fl-inline\">2(2\\ell+1)</span> equals fourteen.</p>",
   "other": {
-   "B": "<p>Seven is only the number of spatial orbitals; opposite-spin partners remain allowed.</p>",
-   "C": "<p>Eighteen is not an f capacity and improperly combines unrelated subshells.</p>",
-   "D": "<p>Thirty-two counts all <i>4s,4p,4d,4f</i> states, not the isolated f-subshell.</p>"
+   "B": "<p>Seven is half filling, with a possible opposite-spin partner still available in each orbital.</p>",
+   "C": "<p>Eighteen is the capacity for <span class=\"fl-inline\">\\ell=4</span>, where there are nine magnetic projections.</p>",
+   "D": "<p>Thirty-two includes all four subshells in the fourth principal shell. Only fourteen belong to <span class=\"fl-inline\">4f</span>.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The one <i>1s</i> spatial state times two spin projections gives exactly two one-electron spin orbitals; a third identical electron must use another state. Deeper check: Explain why lithium begins a new shell even though its nucleus has greater charge than helium.</p>",
+  "why": "<p>The <span class=\"fl-inline\">1s</span> spatial labels are fixed to <span class=\"fl-inline\">(1,0,0)</span>. Only <span class=\"fl-inline\">m_s=+1/2</span> and <span class=\"fl-inline\">-1/2</span> remain. Three electrons confined to these two spin orbitals would repeat a column of the antisymmetrized determinant and make the state identically zero.</p><p>Greater nuclear attraction changes binding energies but supplies no extra spin label. Lithium therefore starts filling <span class=\"fl-inline\">2s</span>.</p>",
   "other": {
-   "A": "<p>Wavefunctions are state descriptions, not consumable spatial material.</p>",
-   "B": "<p>Normalization remains positive and does not enforce shell capacity.</p>",
-   "D": "<p>Nuclear attraction persists; exclusion, not disappearance of the Coulomb field, blocks the state.</p>"
+   "A": "<p>Wavefunctions are available states, not a supply of probability consumed by detection.</p>",
+   "B": "<p>Adding an electron changes charge by <span class=\"fl-inline\">-e</span>. A normalized quantum state still has positive unit norm.</p>",
+   "D": "<p>The nuclear attraction persists even in a filled shell. Exclusion limits which states another electron can occupy.</p>"
   }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Nitrogen can singly occupy all three 2p orbitals, while oxygen's fourth 2p electron must pair, increasing its removal tendency. Deeper check: Predict the analogous comparison between phosphorus and sulfur.</p>",
+  "why": "<p>Nitrogen has a half-filled <span class=\"fl-inline\">2p^3</span> subshell with three singly occupied orbitals. Oxygen's <span class=\"fl-inline\">2p^4</span> configuration contains a pair. Removing one of that pair relieves repulsion and leaves a half-filled subshell, helping offset the larger nuclear charge.</p><p>The comparison repeats for <span class=\"fl-inline\">3p^3</span> phosphorus and <span class=\"fl-inline\">3p^4</span> sulfur, where the first ionization energy also drops slightly.</p>",
   "other": {
-   "A": "<p>Oxygen remains in the second shell and has configuration ending <i>2p<sup>4</sup></i>, not <i>3s<sup>1</sup></i>.</p>",
-   "B": "<p>Nitrogen is half-filled <i>2p<sup>3</sup></i>, not closed <i>2p<sup>6</sup></i>, and oxygen ionizes from 2p.</p>",
-   "D": "<p>Oxygen has the larger nuclear charge; the anomaly arises from repulsion and pairing, not a smaller nucleus.</p>"
+   "A": "<p>In both neutral ground states the outer electrons occupy the second principal shell.</p>",
+   "B": "<p>A closed <span class=\"fl-inline\">2p</span> subshell holds six electrons. Nitrogen has three, and the first electron removed from oxygen comes from <span class=\"fl-inline\">2p</span>.</p>",
+   "D": "<p>Oxygen has an additional proton. Screening by electrons alters the field experienced by another electron without reducing the number of protons.</p>"
   }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 17,
-  "why": "<p>A filled s-subshell is not a full n-shell; higher p states remain chemically relevant and the outer electrons are less tightly bound. Deeper check: Compare the energetic costs of adding an electron to neon and to sodium.</p>",
+  "why": "<p>The <span class=\"fl-inline\">n=2</span> shell contains one <span class=\"fl-inline\">s</span> orbital and three <span class=\"fl-inline\">p</span> orbitals. Beryllium's two outer electrons occupy only the <span class=\"fl-inline\">2s</span> part. Accessible <span class=\"fl-inline\">2p</span> states allow the valence distribution to reorganize in bonding.</p><p>Neon has all eight second-shell spin orbitals occupied. A further electron would have to enter a higher shell, whereas sodium already offers an open <span class=\"fl-inline\">3s</span> spin orbital.</p>",
   "other": {
-   "A": "<p>The paired <i>2s</i> spins are opposite, as exclusion requires.</p>",
-   "B": "<p>Nuclear isotope composition is unrelated to the missing p-shell closure in this argument.</p>",
-   "C": "<p>Noble gases have even closed-shell electron counts, not an odd single-occupancy rule.</p>"
+   "A": "<p>The filled <span class=\"fl-inline\">2s</span> spatial orbital contains the two opposite spin projections.</p>",
+   "B": "<p>A central-field approximation changes how the electronic potential is represented. It leaves the nucleus intact.</p>",
+   "C": "<p>Filling every spatial orbital with a spin pair gives an even number of electrons.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Moving one electron can produce a favorable half-filled d pattern when 4s and 3d total energies are close; configurations require energy comparison. Deeper check: Apply the same total-energy logic to copper's approximate <i>3d<sup>10</sup>4s<sup>1</sup></i> configuration.</p>",
+  "why": "<p>Compare the total energies after allowing the orbitals to adjust. Changing <span class=\"fl-inline\">3d^44s^2</span> to <span class=\"fl-inline\">3d^54s^1</span> removes an <span class=\"fl-inline\">s</span> pair and permits one electron in each <span class=\"fl-inline\">d</span> orbital with parallel spins. Changes in exchange, screening and repulsion can offset the one-electron cost.</p><p>Copper also favors a rearrangement, from the simple filling guess <span class=\"fl-inline\">3d^94s^2</span> to <span class=\"fl-inline\">3d^{10}4s^1</span>. Both comparisons preserve the number of electrons.</p>",
   "other": {
-   "B": "<p>The five d orbitals receive one electron each, so Pauli exclusion is respected.</p>",
-   "C": "<p>Screened multi-electron atoms do not have hydrogen's exact degeneracy, and the alternatives are not equally weighted.</p>",
-   "D": "<p>The 4s orbital remains part of the state space and is singly occupied rather than disappearing.</p>"
+   "B": "<p>There are five distinct <span class=\"fl-inline\">d</span> spatial orbitals. The chromium arrangement obeys exclusion.</p>",
+   "C": "<p>Even in hydrogen, <span class=\"fl-inline\">3d</span> and <span class=\"fl-inline\">4s</span> have different principal quantum numbers and different energies.</p>",
+   "D": "<p>The occupied <span class=\"fl-inline\">4s</span> state is itself part of the fourth shell.</p>"
   }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Correlation is revealed when joint behavior or spectral corrections cannot be reproduced by adjusting a single-particle spherical potential. Deeper check: Name one computational improvement that retains explicit pair dependence.</p>",
+  "why": "<p>An independent central field assigns an energy contribution to each electron through a function of its own radius. The exact repulsion depends on <span class=\"fl-inline\">r_{12}=|\\mathbf r_1-\\mathbf r_2|</span>. Two electrons at the same individual radii can have very different separations and interaction energies.</p><p>A variational wavefunction containing an explicit factor such as <span class=\"fl-inline\">1+c r_{12}</span> lets the pair distribution adjust to this difference.</p>",
   "other": {
-   "A": "<p>The three p projections are a prediction of central rotational symmetry, not evidence against it.</p>",
-   "C": "<p>Normalization is required by quantum mechanics and says nothing specific about correlation.</p>",
-   "D": "<p>The stated s-orbital behavior is already contained in the central-field model.</p>"
+   "A": "<p>Three projections are precisely what spherical symmetry predicts for <span class=\"fl-inline\">\\ell=1</span>.</p>",
+   "C": "<p>Unit normalization is a consistency condition for a one-electron probability distribution.</p>",
+   "D": "<p>Nonzero central density is expected for a regular <span class=\"fl-inline\">s</span> orbital in a Coulomb field.</p>"
   }
  },
  "MCQ-50": {
   "answer": "C",
   "page": 18,
-  "why": "<p>For an energy eigenstate, multiplication by <span class=\"fl-inline\">e^{-iEt/\\hbar}</span> changes phase but leaves <i>|Ψ(</i> <b><i>r</i></b> <i>,t)|<sup>2</sup></i> unchanged. Deeper check: Contrast a single stationary state with a coherent superposition of two different energies.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\Psi=e^{-iEt/\\hbar}\\psi</span>, the complex conjugate contributes the inverse phase, giving</p><span class=\"fl-display\">|\\Psi(\\mathbf r,t)|^2=e^{iEt/\\hbar}e^{-iEt/\\hbar}|\\psi|^2=|\\psi|^2.</span><p>Two overlapping coherent components with different energies can develop a changing relative phase at angular frequency <span class=\"fl-inline\">|E_2-E_1|/\\hbar</span>. Their interference can make the local probability oscillate.</p>",
   "other": {
-   "A": "<p>Quantum phase evolution continues even when energy is sharp.</p>",
-   "B": "<p>No compensating radial-angular oscillation is required; the entire spatial function receives one phase.</p>",
-   "D": "<p>The constancy follows exactly from the state form, not from an ensemble average over hidden periods.</p>"
+   "A": "<p>The Schrödinger equation still evolves an energy eigenstate, with the energy setting its phase rate.</p>",
+   "B": "<p>Both radial and angular functions can remain fixed while the same phase multiplies the entire spatial amplitude.</p>",
+   "D": "<p>The equality holds at every instant, even for a detector with arbitrarily fine time resolution.</p>"
   }
  },
  "FRQ-01": {
