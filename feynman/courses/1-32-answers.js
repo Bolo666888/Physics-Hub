@@ -72,7 +72,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 6,
-  "why": "<p><i>P ∝ a<sup>2</sup></i>, so <i>aarrow2a</i> gives <i>Parrow4P</i>.</p>",
+  "why": "<p>For a fixed charge in the nonrelativistic regime, the Larmor formula gives <span class=\"fl-inline\">P\\propto a^2</span>. Doubling the acceleration magnitude multiplies the field amplitude by two and the radiated power by <span class=\"fl-inline\">P(2a)/P(a)=(2a)^2/a^2=4</span>.</p>",
   "other": {
    "A": "<p>Field amplitude doubles with acceleration, but power is quadratic in that field and therefore changes more strongly.</p>",
    "B": "<p>A factor of eight would be cubic in acceleration, whereas the Larmor formula contains <i>a<sup>2</sup></i>.</p>",

@@ -355,7 +355,7 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>For <i>p+parrow p+p+π<sup>0</sup></i> with one proton initially at rest, the threshold beam kinetic energy is closest to</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">p+p\\to p+p+\\pi^0</span> with one proton initially at rest, the threshold beam kinetic energy is closest to</p>",
    "choices": [
     "<i>280 MeV</i>",
     "<i>135 MeV</i>",
@@ -639,7 +639,7 @@ Feynman.add('1-16', 'practice', {
    "id": "FRQ-15",
    "page": 18,
    "title": "Pion-production threshold",
-   "prompt": "<p>Consider <i>p+parrow p+p+π<sup>0</sup></i> with one initial proton at rest.</p><p><b>(a) [3 points]</b> State the threshold condition in the center-of-momentum frame.</p><p><b>(b) [3 points]</b> Use invariant <i>s</i> to derive the threshold beam total energy.</p><p><b>(c) [3 points]</b> Calculate the threshold beam kinetic energy.</p><p><b>(d) [3 points]</b> Explain why simply supplying <i>135.0 MeV</i> of kinetic energy is insufficient and identify a likely experimental uncertainty.</p>"
+   "prompt": "<p>Consider <span class=\"fl-inline\">p+p\\to p+p+\\pi^0</span> with one initial proton at rest.</p><p><b>(a) [3 points]</b> State the threshold condition in the center-of-momentum frame.</p><p><b>(b) [3 points]</b> Use invariant <i>s</i> to derive the threshold beam total energy.</p><p><b>(c) [3 points]</b> Calculate the threshold beam kinetic energy.</p><p><b>(d) [3 points]</b> Explain why simply supplying <i>135.0 MeV</i> of kinetic energy is insufficient and identify a likely experimental uncertainty.</p>"
   },
   {
    "id": "FRQ-16",
