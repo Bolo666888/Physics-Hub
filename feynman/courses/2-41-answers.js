@@ -2,52 +2,52 @@ Feynman.add('2-41', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>No-slip includes tangential and normal velocity matching.</p>"
+  "why": "<p>For a macroscopic fluid adhering to a solid, the tangential velocity at contact matches the wall. An impermeable wall also prevents normal relative motion. Together these conditions fix the whole fluid velocity at the surface.</p>"
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>For a Newtonian fluid, <i>τ=η dv/dy</i>.</p>"
+  "why": "<p>In a parallel shear flow <span class=\"fl-inline\">v_x=u(y)</span> the tangential force per unit area on a plane normal to <span class=\"fl-inline\">y</span> is <span class=\"fl-inline\">\\tau_{xy}=\\eta\\,du/dy</span>. Equal translation of all layers leaves the derivative and hence the stress unchanged.</p>"
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Stress divided by inverse time gives pressure times time.</p>"
+  "why": "<p>Shear stress is measured in pascals. The derivative of speed with respect to distance has units of inverse seconds. Dividing stress by this rate gives <span class=\"fl-inline\">\\mathrm{Pa\\,s}</span>, equivalently <span class=\"fl-inline\">\\mathrm{kg/(m\\,s)}</span>.</p>"
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Dividing dynamic viscosity by density gives momentum diffusivity.</p>"
+  "why": "<p>Divide the viscous force per volume <span class=\"fl-inline\">\\eta\\nabla^2\\mathbf v</span> by density to get acceleration. The multiplier of the velocity Laplacian becomes <span class=\"fl-inline\">\\eta/\\rho</span>. This kinematic viscosity controls momentum diffusion.</p>"
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Deformation rate changes neighboring distances and dissipates.</p>"
+  "why": "<p>A Newtonian fluid resists the rate at which neighboring elements deform. The symmetric velocity gradient measures that deformation. The antisymmetric part describes local rigid rotation. For incompressible flow the symmetric part is traceless and its viscous stress is <span class=\"fl-inline\">2\\eta D</span>.</p>"
  },
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Taking divergence of Newtonian shear stress gives a velocity Laplacian.</p>"
+  "why": "<p>The viscous stress is <span class=\"fl-inline\">\\tau_{ij}=\\eta(\\partial_jv_i+\\partial_iv_j)</span>. Taking its divergence gives a Laplacian and a gradient of divergence. Constant <span class=\"fl-inline\">\\eta</span> permits it to be taken outside the derivatives and incompressibility removes the second term.</p>"
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>It combines material inertia, pressure, body force, and viscous diffusion.</p>"
+  "why": "<p>The force balance includes pressure, body force and the divergence of viscous stress. The acceleration on the left is <span class=\"fl-inline\">\\partial_t\\mathbf v+(\\mathbf v\\cdot\\nabla)\\mathbf v</span>. With constant viscosity and zero divergence the full momentum equation is</p><span class=\"fl-display\">\\rho\\frac{D\\mathbf v}{Dt}=-\\nabla p-\\rho\\nabla\\phi+\\eta\\nabla^2\\mathbf v.</span>"
  },
  "MCQ-08": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Pressure gradient balances radial viscous curvature with no-slip.</p>"
+  "why": "<p>In a straight pipe, a uniform axial pressure gradient drives the flow. Viscous stress balances this force and the shear rate grows linearly with radius. Integrating and imposing no slip gives <span class=\"fl-inline\">u(r)=u_{\\max}(1-r^2/R^2)</span>.</p>"
  },
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Integrating the parabolic profile supplies the fourth power.</p>"
+  "why": "<p>At fixed pressure drop, length and viscosity the center speed is proportional to <span class=\"fl-inline\">R^2</span>. Integrating over a cross section supplies a second factor of <span class=\"fl-inline\">R^2</span>. Poiseuille's law is</p><span class=\"fl-display\">Q=\\frac{\\pi R^4\\Delta p}{8\\eta L}.</span>"
  },
  "MCQ-10": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Area integration of the parabola gives half the maximum.</p>"
+  "why": "<p>Weight the speed by the area <span class=\"fl-inline\">2\\pi r\\,dr</span> of each annulus. The mean of the parabolic profile is</p><span class=\"fl-display\">\\frac{\\bar u}{u_{\\max}}=\\frac2{R^2}\\int_0^R(1-r^2/R^2)r\\,dr.</span><p>The integral equals <span class=\"fl-inline\">R^2/2-R^2/4=R^2/4</span>, giving a ratio of one half. A uniform average over radii would give too much weight to the fast central region.</p>"
  },
  "MCQ-11": {
   "answer": "D",
@@ -127,52 +127,52 @@ Feynman.add('2-41', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 15,
-  "why": "<p>No-slip includes tangential and normal velocity matching. In the changed situation, Zero in the wall frame.</p>"
+  "why": "<p>In the wall frame the solid has zero velocity. Impermeability sets the normal component to zero, and no slip sets both tangential components to zero. Fluid even a short distance away can move and sustain a shear stress.</p>"
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>For a Newtonian fluid, <i>τ=η dv/dy</i>. In the changed situation, It doubles.</p>"
+  "why": "<p>The relation <span class=\"fl-inline\">\\tau=\\eta\\,du/dy</span> is linear at fixed viscosity. Replacing the gradient by twice its value produces twice the stress. The local heating rate per volume, which contains another factor of the gradient, would quadruple.</p>"
  },
  "MCQ-28": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Stress divided by inverse time gives pressure times time. In the changed situation, Kinematic viscosity.</p>"
+  "why": "<p>Kinematic viscosity is <span class=\"fl-inline\">\\eta/\\rho</span>. Dividing <span class=\"fl-inline\">\\mathrm{kg/(m\\,s)}</span> by <span class=\"fl-inline\">\\mathrm{kg/m^3}</span> gives <span class=\"fl-inline\">\\mathrm{m^2/s}</span>. These are the units of a diffusivity, consistent with the spread of velocity changes by viscosity.</p>"
  },
  "MCQ-29": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Dividing dynamic viscosity by density gives momentum diffusivity. In the changed situation, It halves.</p>"
+  "why": "<p>Substitute <span class=\"fl-inline\">2\\rho</span> into <span class=\"fl-inline\">\\nu=\\eta/\\rho</span> without changing the numerator. The ratio is <span class=\"fl-inline\">1/2</span>. The same viscous force per volume now accelerates twice as much mass per volume.</p>"
  },
  "MCQ-30": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Deformation rate changes neighboring distances and dissipates. In the changed situation, Zero.</p>"
+  "why": "<p>For rotation about <span class=\"fl-inline\">z</span>, <span class=\"fl-inline\">v_x=-\\Omega y</span> and <span class=\"fl-inline\">v_y=\\Omega x</span>. The two cross derivatives cancel in the symmetric gradient and the diagonal derivatives vanish. The vorticity is nonzero, but neighboring particles retain their separation.</p>"
  },
  "MCQ-31": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Taking divergence of Newtonian shear stress gives a velocity Laplacian. In the changed situation, Where velocity curvature is very large, such as a boundary layer.</p>"
+  "why": "<p>If velocity changes by order <span class=\"fl-inline\">U</span> over a distance <span class=\"fl-inline\">\\delta</span>, the second derivative can be of order <span class=\"fl-inline\">U/\\delta^2</span>. The small thickness of a boundary layer can compensate the small factor <span class=\"fl-inline\">\\eta</span>. A uniform gradient alone would produce constant stress with zero divergence.</p>"
  },
  "MCQ-32": {
   "answer": "D",
   "page": 19,
-  "why": "<p>It combines material inertia, pressure, body force, and viscous diffusion. In the changed situation, Euler's equation.</p>"
+  "why": "<p>Dropping the viscous stress leaves <span class=\"fl-inline\">\\rho D\\mathbf v/Dt=-\\nabla p-\\rho\\nabla\\phi</span>. This is Euler's equation. The convective acceleration remains, and incompressibility must still be imposed.</p>"
  },
  "MCQ-33": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Pressure gradient balances radial viscous curvature with no-slip. In the changed situation, At the centerline.</p>"
+  "why": "<p>Symmetry gives zero slope at <span class=\"fl-inline\">r=0</span> and no slip gives zero speed at <span class=\"fl-inline\">r=R</span>. Between them the speed decreases quadratically with distance from the axis. The centerline therefore has the greatest speed.</p>"
  },
  "MCQ-34": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Integrating the parabolic profile supplies the fourth power. In the changed situation, It increases by a factor of sixteen.</p>"
+  "why": "<p>The speed profile at a given fraction of the radius scales up by four, and the cross-sectional area also increases by four. The product is <span class=\"fl-inline\">2^4=16</span> times the initial rate.</p>"
  },
  "MCQ-35": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Area integration of the parabola gives half the maximum. In the changed situation, <i>2 m s<sup>−1</sup></i>.</p>"
+  "why": "<p>For this profile the mean is half the maximum. The maximum is the centerline value, so the area-weighted mean is <span class=\"fl-inline\">4/2=2\\,\\mathrm{m/s}</span>. Multiplying this mean by pipe area gives the volume rate.</p>"
  },
  "MCQ-36": {
   "answer": "D",

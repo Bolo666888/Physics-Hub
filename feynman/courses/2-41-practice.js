@@ -3,101 +3,110 @@ Feynman.add('2-41', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>What boundary condition holds for an ordinary viscous fluid at a solid wall?</p>",
+   "prompt": "<p>What velocity boundary condition applies for an ordinary viscous fluid at an impermeable solid wall with no slip?</p>",
    "choices": [
     "Only normal velocity vanishes while tangential velocity is arbitrary.",
     "Fluid velocity equals wall velocity.",
     "Pressure must be zero.",
     "Vorticity must vanish."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What does dynamic viscosity relate in simple shear?</p>",
+   "prompt": "<p>In simple shear of a Newtonian fluid, what two quantities are proportional through the dynamic viscosity?</p>",
    "choices": [
     "Shear stress to velocity gradient.",
     "Pressure to density only.",
     "Speed to position without a derivative.",
     "Vorticity to mass."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>What are the SI units of dynamic viscosity?</p>",
    "choices": [
-    "<i>m<sup>2</sup> s<sup>−1</sup></i>.",
-    "<i>kg m<sup>−3</sup></i>.",
-    "<i>Pa s</i>.",
-    "<i>N m</i>."
-   ]
+    "<span class=\"fl-inline\">\\mathrm{m^2/s}</span>.",
+    "<span class=\"fl-inline\">\\mathrm{kg/m^3}</span>.",
+    "<span class=\"fl-inline\">\\mathrm{Pa\\,s}</span>.",
+    "<span class=\"fl-inline\">\\mathrm{N\\,m}</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>How is kinematic viscosity defined?</p>",
+   "prompt": "<p>How is kinematic viscosity <span class=\"fl-inline\">\\nu</span> defined in terms of dynamic viscosity <span class=\"fl-inline\">\\eta</span> and density <span class=\"fl-inline\">\\rho</span>?</p>",
    "choices": [
-    "<i>ν=ηρ</i>.",
-    "<i>ν=ρ/η</i>.",
-    "<i>ν=V/L</i>.",
-    "<i>ν=η/ρ</i>."
-   ]
+    "<span class=\"fl-inline\">\\nu=\\eta\\rho</span>.",
+    "<span class=\"fl-inline\">\\nu=\\rho/\\eta</span>.",
+    "<span class=\"fl-inline\">\\nu=\\eta/\\rho^2</span>.",
+    "<span class=\"fl-inline\">\\nu=\\eta/\\rho</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>Which velocity-gradient part produces Newtonian viscous shear?</p>",
+   "prompt": "<p>Which part of the velocity gradient determines the Newtonian viscous stress of an incompressible fluid?</p>",
    "choices": [
     "The antisymmetric rigid-rotation part only.",
     "The velocity itself only.",
     "The symmetric rate-of-deformation tensor.",
     "The pressure gradient only."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What is the incompressible constant-viscosity viscous force per volume?</p>",
+   "prompt": "<p>For an incompressible Newtonian fluid of constant dynamic viscosity <span class=\"fl-inline\">\\eta</span>, what is the viscous force per volume?</p>",
    "choices": [
-    "<i>η</i> ∇ <i><sup>2</sup></i> <b><i>v</i></b>.",
-    "<i>η</i> <b><i>v</i></b>.",
-    "∇ <i>× p</i>.",
-    "<i>ρ/</i> <b><i>v</i></b>."
-   ]
+    "<span class=\"fl-inline\">\\eta\\nabla^2\\mathbf v</span>.",
+    "<span class=\"fl-inline\">\\eta\\mathbf v</span>.",
+    "<span class=\"fl-inline\">\\eta\\nabla(\\nabla\\cdot\\mathbf v)</span> alone.",
+    "<span class=\"fl-inline\">(\\eta/\\rho)\\nabla^2\\mathbf v</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which equation is incompressible Navier-Stokes?</p>",
+   "prompt": "<p>In incompressible Navier–Stokes flow with constant dynamic viscosity and body-force potential <span class=\"fl-inline\">\\phi</span> per mass, what is the right side of <span class=\"fl-inline\">\\rho D\\mathbf v/Dt</span>?</p>",
    "choices": [
-    "<i>ρ</i> <b><i>v</i></b> <i>=-p+η</i>.",
-    "<i>∂<sub>t</sub>ρ=</i> ∇ <i>×</i> <b><i>v</i></b>.",
-    "∇ <i>p=0</i> always.",
-    "<i>ρ[∂<sub>t</sub></i> <b><i>v</i></b> <i>+(</i> <b><i>v</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b> <i>]=-</i> ∇ <i>p-ρ</i> ∇ <i>φ+η</i> ∇ <i><sup>2</sup></i> <b><i>v</i></b>."
-   ]
+    "<span class=\"fl-inline\">-\\nabla p-\\rho\\nabla\\phi-\\eta\\nabla^2\\mathbf v</span>.",
+    "<span class=\"fl-inline\">-\\nabla p+\\rho\\nabla\\phi+\\eta\\nabla^2\\mathbf v</span>.",
+    "<span class=\"fl-inline\">-\\nabla p-\\rho\\nabla\\phi+\\eta\\mathbf v</span>.",
+    "<span class=\"fl-inline\">-\\nabla p-\\rho\\nabla\\phi+\\eta\\nabla^2\\mathbf v</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>What is the fully developed pipe profile for Newtonian laminar flow?</p>",
+   "prompt": "<p>What is the axial velocity profile in fully developed, pressure-driven laminar flow of a Newtonian fluid in a fixed circular pipe with no slip?</p>",
    "choices": [
     "Parabolic.",
     "Uniform with a jump at the wall.",
     "Exponential in radius.",
     "Always turbulent."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>How does Poiseuille flow rate scale with pipe radius?</p>",
+   "prompt": "<p>How does the volume rate of laminar Poiseuille flow scale with pipe radius <span class=\"fl-inline\">R</span> at fixed pressure drop, length and dynamic viscosity?</p>",
    "choices": [
-    "<i>R</i>.",
-    "<i>R<sup>4</sup></i>.",
-    "<i>R<sup>2</sup></i> only.",
-    "<i>1/R<sup>4</sup></i>."
-   ]
+    "<span class=\"fl-inline\">R</span>.",
+    "<span class=\"fl-inline\">R^4</span>.",
+    "<span class=\"fl-inline\">R^2</span>.",
+    "<span class=\"fl-inline\">1/R^4</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('2-41', 'practice', {
     "One half.",
     "Twice.",
     "Zero."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -278,112 +288,122 @@ Feynman.add('2-41', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A stationary wall is used. What is adjacent fluid velocity?</p>",
+   "prompt": "<p>Fluid flows past a stationary, impermeable wall with no slip. What is the limiting fluid velocity right at the surface?</p>",
    "choices": [
     "Zero in the wall frame.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Equal to the uniform velocity far upstream.",
+    "Zero only in the normal direction, with unrestricted tangential motion.",
+    "Infinite whenever the boundary layer is thin."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>The gradient doubles at fixed <i>η</i>. What happens to stress?</p>",
+   "prompt": "<p>The positive velocity gradient of a simple Newtonian shear doubles while dynamic viscosity <span class=\"fl-inline\">\\eta</span> stays fixed. How does the shear stress change?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It halves.",
     "It doubles.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It quadruples.",
+    "It remains unchanged because viscosity is fixed."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Which quantity has <i>m<sup>2</sup> s<sup>−1</sup></i> units?</p>",
+   "prompt": "<p>Which fluid property has SI units <span class=\"fl-inline\">\\mathrm{m^2/s}</span>?</p>",
    "choices": [
     "Kinematic viscosity.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Dynamic viscosity.",
+    "Shear stress.",
+    "Mass density."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>Density doubles at fixed <i>η</i>. What happens to <i>ν</i>?</p>",
+   "prompt": "<p>Two fluids have the same dynamic viscosity. The second has twice the density. How does its kinematic viscosity compare with the first?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It doubles.",
     "It halves.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It quadruples.",
+    "It remains unchanged."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>A flow is pure rigid rotation. What is deviatoric viscous stress?</p>",
+   "prompt": "<p>A Newtonian fluid rotates rigidly with angular velocity <span class=\"fl-inline\">\\boldsymbol\\Omega</span>. What is its deviatoric viscous stress?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "A shear proportional to twice the rotation rate.",
     "Zero.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A shear increasing with radius as <span class=\"fl-inline\">\\eta\\Omega r</span>.",
+    "The entire radial pressure difference."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Where can this remain important for small <i>η</i>?</p>",
+   "prompt": "<p>Where can the viscous force per unit volume remain important even when <span class=\"fl-inline\">\\eta</span> is very small?</p>",
    "choices": [
     "Where velocity curvature is very large, such as a boundary layer.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Wherever the velocity is uniform throughout a neighborhood.",
+    "In rigid translation, simply because the speed is large.",
+    "Everywhere the pressure has a large absolute value."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Set <i>η=0</i>. What ideal equation remains?</p>",
+   "prompt": "<p>Set <span class=\"fl-inline\">\\eta=0</span> in the incompressible Navier–Stokes momentum equation. Which equation remains?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "The static hydrostatic equation alone.",
+    "The steady Stokes equation with no inertia.",
+    "The scalar heat equation.",
     "Euler's equation."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Where is pipe speed maximal?</p>",
+   "prompt": "<p>Where is the speed maximal in fully developed pressure-driven laminar flow in a stationary circular pipe?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "At the wall.",
     "At the centerline.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "At half the radius.",
+    "At every radius equally."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>Pipe radius doubles. What happens ideally to <i>Q</i> at fixed pressure drop?</p>",
+   "prompt": "<p>A circular pipe's radius doubles at fixed length, viscosity and pressure drop. Assuming fully developed flow remains laminar, what happens to the volume rate?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It doubles.",
+    "It quadruples.",
+    "It increases by a factor of eight.",
     "It increases by a factor of sixteen."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>Center speed is <i>4 m s<sup>−1</sup></i>. What is mean speed?</p>",
+   "prompt": "<p>A circular pipe has a fully developed laminar Poiseuille profile and a center speed of <span class=\"fl-inline\">4\\,\\mathrm{m/s}</span>. What is the cross-sectional mean speed?</p>",
    "choices": [
-    "<i>2 m s<sup>−1</sup></i>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">2\\,\\mathrm{m/s}</span>.",
+    "<span class=\"fl-inline\">4\\,\\mathrm{m/s}</span>.",
+    "<span class=\"fl-inline\">8/3\\,\\mathrm{m/s}</span>.",
+    "<span class=\"fl-inline\">1\\,\\mathrm{m/s}</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-36",
