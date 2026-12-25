@@ -91,9 +91,9 @@ Feynman.add('1-12', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Which claim about <i>f<sub>k</sub>≈mu<sub>kN</sub></i> is most accurate?</p>",
+   "prompt": "<p>Which claim about <span class=\"fl-inline\">f_k\\approx\\mu_kN</span> is most accurate?</p>",
    "choices": [
-    "<i>mu<sub>k</sub></i> is an exact constant determined only by two chemical names.",
+    "<i>μ<sub>k</sub></i> is an exact constant determined only by two chemical names.",
     "It applies equally to all speeds, temperatures, and loads.",
     "It is an empirical approximation whose coefficient depends on surface state and protocol.",
     "It follows directly from conservation of energy."
@@ -102,7 +102,7 @@ Feynman.add('1-12', 'practice', {
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>A block is just about to slide down an incline at angle <i>θ<sub>c</sub></i>. Under the elementary dry-friction model, <i>mu<sub>s</sub></i> is</p>",
+   "prompt": "<p>A block is just about to slide down an incline at angle <i>θ<sub>c</sub></i>. Under the elementary dry-friction model, <i>μ<sub>s</sub></i> is</p>",
    "choices": [
     "<i>tanθ<sub>c</sub></i>",
     "<i>sinθ<sub>c</sub></i>",
@@ -578,13 +578,13 @@ Feynman.add('1-12', 'practice', {
    "id": "FRQ-05",
    "page": 16,
    "title": "Inclined-plane friction experiment",
-   "prompt": "<p>A block begins sliding on an incline in six trials at <i>21.5°,22.0°,22.8°,21.9°,23.1°,</i> and <i>22.2°</i>.</p><p><b>(a)</b> [3 points] Derive <i>mu<sub>s</sub>=tanθ<sub>c</sub></i> from a free-body diagram.</p><p><b>(b)</b> [3 points] Estimate <i>mu<sub>s</sub></i> from the mean angle and give a range from the extreme angles.</p><p><b>(c)</b> [3 points] Predict the result of doubling block mass under the model, then name one reason the real result could differ.</p><p><b>(d)</b> [3 points] Improve the experimental protocol to separate angle uncertainty, spatial surface variation, and vibration effects.</p>"
+   "prompt": "<p>A block begins sliding on an incline in six trials at <i>21.5°,22.0°,22.8°,21.9°,23.1°,</i> and <i>22.2°</i>.</p><p><b>(a)</b> [3 points] Derive <i>μ<sub>s</sub>=tanθ<sub>c</sub></i> from a free-body diagram.</p><p><b>(b)</b> [3 points] Estimate <i>μ<sub>s</sub></i> from the mean angle and give a range from the extreme angles.</p><p><b>(c)</b> [3 points] Predict the result of doubling block mass under the model, then name one reason the real result could differ.</p><p><b>(d)</b> [3 points] Improve the experimental protocol to separate angle uncertainty, spatial surface variation, and vibration effects.</p>"
   },
   {
    "id": "FRQ-06",
    "page": 16,
    "title": "Friction with an angled pull",
-   "prompt": "<p>A <i>20.0 kg</i> crate slides on a level floor. It is pulled with <i>P=100 N</i> at <i>25.0°</i> above horizontal. Use <i>mu<sub>k</sub>=0.250</i>.</p><p><b>(a)</b> [3 points] Draw or describe the free-body diagram and calculate <i>N</i>.</p><p><b>(b)</b> [3 points] Find the friction magnitude and horizontal acceleration.</p><p><b>(c)</b> [3 points] Compare with a horizontal <i>100 N</i> pull and explain both changes.</p><p><b>(d)</b> [3 points] Explain why <i>mu<sub>k</sub></i> should not be called an exact material constant and propose one test of its constancy.</p>"
+   "prompt": "<p>A <i>20.0 kg</i> crate slides on a level floor. It is pulled with <i>P=100 N</i> at <i>25.0°</i> above horizontal. Use <i>μ<sub>k</sub>=0.250</i>.</p><p><b>(a)</b> [3 points] Draw or describe the free-body diagram and calculate <i>N</i>.</p><p><b>(b)</b> [3 points] Find the friction magnitude and horizontal acceleration.</p><p><b>(c)</b> [3 points] Compare with a horizontal <i>100 N</i> pull and explain both changes.</p><p><b>(d)</b> [3 points] Explain why <i>μ<sub>k</sub></i> should not be called an exact material constant and propose one test of its constancy.</p>"
   },
   {
    "id": "FRQ-07",
@@ -614,7 +614,7 @@ Feynman.add('1-12', 'practice', {
    "id": "FRQ-11",
    "page": 17,
    "title": "Electric field source and response",
-   "prompt": "<p>A charge <i>q<sub>1</sub>=+4.00 muC</i> is at <i>x=-0.300 m</i>, and <i>q<sub>2</sub>=-1.00 muC</i> is at <i>x=+0.300 m</i>. Use <i>k<sub>e</sub>=8.99×10<sup>9</sup> N m<sup>2</sup> C<sup>−2</sup></i>.</p><p><b>(a)</b> [3 points] Find each electric-field contribution at the origin, with direction.</p><p><b>(b)</b> [3 points] Find the total field at the origin.</p><p><b>(c)</b> [3 points] Find the force on a test charge <i>-2.00 nC</i> placed there.</p><p><b>(d)</b> [3 points] Explain the source-response separation and one limitation of treating the test charge as nonperturbing.</p>"
+   "prompt": "<p>A charge <i>q<sub>1</sub>=+4.00 μC</i> is at <i>x=-0.300 m</i>, and <i>q<sub>2</sub>=-1.00 μC</i> is at <i>x=+0.300 m</i>. Use <i>k<sub>e</sub>=8.99×10<sup>9</sup> N m<sup>2</sup> C<sup>−2</sup></i>.</p><p><b>(a)</b> [3 points] Find each electric-field contribution at the origin, with direction.</p><p><b>(b)</b> [3 points] Find the total field at the origin.</p><p><b>(c)</b> [3 points] Find the force on a test charge <i>-2.00 nC</i> placed there.</p><p><b>(d)</b> [3 points] Explain the source-response separation and one limitation of treating the test charge as nonperturbing.</p>"
   },
   {
    "id": "FRQ-12",

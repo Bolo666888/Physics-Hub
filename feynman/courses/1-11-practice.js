@@ -140,7 +140,7 @@ Feynman.add('1-11', 'practice', {
     "<i>v<sub>x</sub>'=v<sub>x</sub>−U</i> and <i>a<sub>x</sub>'=a<sub>x</sub></i>",
     "<i>v<sub>x</sub>'=v<sub>x</sub></i> and <i>a<sub>x</sub>'=a<sub>x</sub>−U</i>",
     "<i>x'=x</i> and <i>v<sub>x</sub>'=v<sub>x</sub></i>",
-    "<i>v<sub>x</sub>'=v<sub>x+U</sub></i> and <i>a<sub>x</sub>'=0</i>"
+    "<span class=\"fl-inline\">v'_x=v_x+U</span> and <i>a<sub>x</sub>'=0</i>"
    ]
   },
   {
@@ -403,7 +403,7 @@ Feynman.add('1-11', 'practice', {
    "choices": [
     "<b><i>F</i></b><i><sub>net</sub>=m</i><b><i>a</i></b>",
     "<b><i>F</i></b><i><sub>net</sub>=</i><b><i>a</i></b><i>/m</i>",
-    "<i>F<sub>x+Fy+Fz</sub>=ma<sub>x</sub></i>",
+    "<span class=\"fl-inline\">F_x+F_y+F_z=ma_x</span>",
     "<b><i>F</i></b><i><sub>net</sub>=m|</i><b><i>a</i></b><i>|</i>"
    ]
   },
@@ -478,10 +478,10 @@ Feynman.add('1-11', 'practice', {
    "page": 12,
    "prompt": "<p>Which expression is the Cartesian dot product?</p>",
    "choices": [
-    "<i>A<sub>x+Bx+Ay+By+Az+Bz</sub></i>",
+    "<span class=\"fl-inline\">A_x+B_x+A_y+B_y+A_z+B_z</span>",
     "<i>|</i><b><i>A</i></b><i>+</i><b><i>B</i></b><i>|</i>",
-    "<i>A<sub>xBx+AyBy+AzBz</sub></i>",
-    "<i>(A<sub>xBx</sub>,A<sub>yBy</sub>,A<sub>zBz</sub>)</i>"
+    "<span class=\"fl-inline\">A_xB_x+A_yB_y+A_zB_z</span>",
+    "<span class=\"fl-inline\">(A_xB_x,A_yB_y,A_zB_z)</span>"
    ]
   },
   {
@@ -602,7 +602,7 @@ Feynman.add('1-11', 'practice', {
    "id": "FRQ-09",
    "page": 17,
    "title": "Does a component recipe define a vector?",
-   "prompt": "<p>For a true two-dimensional vector <b><i>A</i></b>, someone defines <b><i>C</i></b> in every coordinate system by <i>C<sub>x</sub>=2A<sub>x</sub></i> and <i>C<sub>y</sub>=A<sub>y+1</sub></i>.</p><p><b>(a)</b> Explain the transformation-law test that <b><i>C</i></b> must pass to be a vector. <b>(3 points)</b></p><p><b>(b)</b> Use <b><i>A</i></b><i>=(0,0)</i> and a <i>90°</i> rotation of axes to show whether the rule passes. <b>(3 points)</b></p><p><b>(c)</b> Replace the rule with a closely related rule that does define a vector, and prove it briefly. <b>(3 points)</b></p><p><b>(d)</b> Explain why units, number of components, and an arrow-like drawing are each insufficient by themselves to establish vector status. <b>(3 points)</b></p>"
+   "prompt": "<p>For a true two-dimensional vector <b><i>A</i></b>, someone defines <b><i>C</i></b> in every coordinate system by <i>C<sub>x</sub>=2A<sub>x</sub></i> and <span class=\"fl-inline\">C_y=A_y+1</span>.</p><p><b>(a)</b> Explain the transformation-law test that <b><i>C</i></b> must pass to be a vector. <b>(3 points)</b></p><p><b>(b)</b> Use <b><i>A</i></b><i>=(0,0)</i> and a <i>90°</i> rotation of axes to show whether the rule passes. <b>(3 points)</b></p><p><b>(c)</b> Replace the rule with a closely related rule that does define a vector, and prove it briefly. <b>(3 points)</b></p><p><b>(d)</b> Explain why units, number of components, and an arrow-like drawing are each insufficient by themselves to establish vector status. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-10",

@@ -72,7 +72,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-08": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Static friction adjusts to <i>3 N</i> opposite the applied force, below its <i>12 N</i> limit.</p><p>The correct elementary statement is <i>0≤ f<sub>s</sub>≤mu<sub>sN</sub></i>, with equality at impending slip.</p>",
+  "why": "<p>Static friction adjusts to <i>3 N</i> opposite the applied force, below its <i>12 N</i> limit.</p><p>The correct elementary statement is <span class=\"fl-inline\">0\\le f_s\\le\\mu_s N</span>, with equality at impending slip.</p>",
   "other": {
    "A": "<p>Without friction, the unbalanced <i>3 N</i> force would accelerate the block.</p>",
    "B": "<p>Static friction does not equal \"maximum minus applied.\"</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 5,
-  "why": "<p><i>f<sub>k</sub>≈mu<sub>kN</sub></i> is a useful empirical approximation for defined conditions.</p><p>Reporting <i>mu<sub>k</sub></i> without conditions hides the very variables needed to reproduce the experiment.</p>",
+  "why": "<p><span class=\"fl-inline\">f_k\\approx\\mu_kN</span> is a useful empirical approximation for defined conditions.</p><p>Reporting <i>μ<sub>k</sub></i> without conditions hides the very variables needed to reproduce the experiment.</p>",
   "other": {
    "A": "<p>Surface chemistry, contamination, roughness, wear, and measurement protocol all matter.</p>",
    "B": "<p>Heating, vibration, lubrication, or regime change can invalidate the relation.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-10": {
   "answer": "A",
   "page": 5,
-  "why": "<p>At impending slip, <i>mgsinθ<sub>c</sub>=mu<sub>smgcos</sub>θ<sub>c</sub></i>, so <i>mu<sub>s</sub>=tanθ<sub>c</sub></i>.</p><p>The derivation assumes the only normal contributions are from weight and the surface and uses the elementary threshold model.</p>",
+  "why": "<p>At impending slip, <span class=\"fl-inline\">mg\\sin\\theta_c=\\mu_s mg\\cos\\theta_c</span>, so <i>μ<sub>s</sub>=tanθ<sub>c</sub></i>.</p><p>The derivation assumes the only normal contributions are from weight and the surface and uses the elementary threshold model.</p>",
   "other": {
    "B": "<p>It omits the normal-force cosine factor.</p>",
    "C": "<p>It omits the downslope sine factor.</p>",
@@ -102,7 +102,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The factor <i>mg</i> cancels in <i>tanθ<sub>c</sub>=mu<sub>s</sub></i>, if <i>mu<sub>s</sub></i> and contact state remain unchanged.</p><p>Real added load can alter deformation, heat, or surface condition; the unchanged angle is the model prediction to test.</p>",
+  "why": "<p>The factor <i>mg</i> cancels in <i>tanθ<sub>c</sub>=μ<sub>s</sub></i>, if <i>μ<sub>s</sub></i> and contact state remain unchanged.</p><p>Real added load can alter deformation, heat, or surface condition; the unchanged angle is the model prediction to test.</p>",
   "other": {
    "A": "<p>Both downslope weight and normal load scale with mass; their ratio does not double.</p>",
    "B": "<p>The same cancellation rules out halving.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 9,
-  "why": "<p>From <i>F=k<sub>eq1q2</sub>/r<sup>2</sup></i>, <i>[k<sub>e</sub>]=N m<sup>2</sup> C<sup>−2</sup></i>.</p><p>Dimensional checks distinguish the source-law constant from the field it produces.</p>",
+  "why": "<p>From <span class=\"fl-inline\">F=k_e|q_1q_2|/r^2</span>, <i>[k<sub>e</sub>]=N m<sup>2</sup> C<sup>−2</sup></i>.</p><p>Dimensional checks distinguish the source-law constant from the field it produces.</p>",
   "other": {
    "B": "<p><i>N C<sup>−1</sup></i> is electric-field unit.</p>",
    "C": "<p><i>C m<sup>−2</sup></i> is a surface charge-density unit.</p>",
@@ -526,7 +526,7 @@ Feynman.add('1-12', 'answers', {
  },
  "FRQ-06": {
   "page": 29,
-  "why": "<p><b>(a)</b> Forces are weight <i>mg</i> down, normal <i>N</i> up, pull <i>P</i> at <i>25°</i>, and kinetic friction opposite sliding. Vertical balance gives</p><span class=\"fl-display\">N+P\\sin25^\\circ-mg=0</span><span class=\"fl-display\">N=(20.0)(9.81)-(100)\\sin25^\\circ\\approx153.9\\,\\mathrm{N}</span><p><b>(b)</b></p><span class=\"fl-display\">f_k=\\mu_k N\\approx(0.250)(153.9)\\,\\mathrm{N}\\approx38.5\\,\\mathrm{N}</span><p>Horizontal pull is <i>Pcos25°=90.6 N</i>, so</p><span class=\"fl-display\">a_x\\approx\\frac{90.6-38.5}{20.0}\\,\\mathrm{m/s^2}\\approx2.61\\,\\mathrm{m/s^2}</span><p><b>(c)</b> For a horizontal pull,</p><span class=\"fl-display\">N=196.2\\,\\mathrm{N},\\quad  f_k\\approx49.1\\,\\mathrm{N}</span><span class=\"fl-display\">a_x=\\frac{100-49.05}{20.0}\\,\\mathrm{m/s^2}\\approx2.55\\,\\mathrm{m/s^2}</span><p>Angling reduces the forward component but also reduces normal load and friction; here the second effect slightly wins.</p><p><b>(d)</b> <i>mu<sub>k</sub></i> depends on contamination, wear, speed, temperature, humidity, vibration, and protocol. Repeat at several speeds and loads on randomized fresh track segments; plot <i>f/N</i> with uncertainty to test constancy.</p>",
+  "why": "<p><b>(a)</b> Forces are weight <i>mg</i> down, normal <i>N</i> up, pull <i>P</i> at <i>25°</i>, and kinetic friction opposite sliding. Vertical balance gives</p><span class=\"fl-display\">N+P\\sin25^\\circ-mg=0</span><span class=\"fl-display\">N=(20.0)(9.81)-(100)\\sin25^\\circ\\approx153.9\\,\\mathrm{N}</span><p><b>(b)</b></p><span class=\"fl-display\">f_k=\\mu_k N\\approx(0.250)(153.9)\\,\\mathrm{N}\\approx38.5\\,\\mathrm{N}</span><p>Horizontal pull is <i>Pcos25°=90.6 N</i>, so</p><span class=\"fl-display\">a_x\\approx\\frac{90.6-38.5}{20.0}\\,\\mathrm{m/s^2}\\approx2.61\\,\\mathrm{m/s^2}</span><p><b>(c)</b> For a horizontal pull,</p><span class=\"fl-display\">N=196.2\\,\\mathrm{N},\\quad  f_k\\approx49.1\\,\\mathrm{N}</span><span class=\"fl-display\">a_x=\\frac{100-49.05}{20.0}\\,\\mathrm{m/s^2}\\approx2.55\\,\\mathrm{m/s^2}</span><p>Angling reduces the forward component but also reduces normal load and friction; here the second effect slightly wins.</p><p><b>(d)</b> <i>μ<sub>k</sub></i> depends on contamination, wear, speed, temperature, humidity, vibration, and protocol. Repeat at several speeds and loads on randomized fresh track segments; plot <i>f/N</i> with uncertainty to test constancy.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> Complete force description (1); vertical equation (1); <i>N=153.9 N</i> (1).</li><li><b>(b), 3 points:</b> Friction <i>38.5 N</i> (1); horizontal component/net force (1); <i>2.61 m s<sup>−2</sup></i> (1).</li><li><b>(c), 3 points:</b> Horizontal-pull friction (1); acceleration <i>2.55</i> (1); two-effect explanation (1).</li><li><b>(d), 3 points:</b> Names dependence (1); controlled variation (1); ratio/residual test (1).</li></ul><p><b>Acceptable alternatives.</b> Slight rounding differences. <b>Common errors.</b> Using <i>N=mg</i> for the angled pull; setting friction equal to <i>μ mg</i>; adding rather than subtracting opposing friction.</p>"
  },
  "FRQ-07": {
@@ -551,7 +551,7 @@ Feynman.add('1-12', 'answers', {
  },
  "FRQ-11": {
   "page": 33,
-  "why": "<p><b>(a)</b> At the origin, the field from <i>+4.00 muC</i> at <i>-0.300 m</i> points <i>+x</i>:</p><span class=\"fl-display\">E_1=k_e\\frac{4.00\\times10^{-6}}{(0.300)^2}\\approx3.996\\times10^5\\,\\mathrm{N/C}</span><p>The field from the negative charge at <i>+0.300 m</i> points toward that charge, also <i>+x</i>:</p><span class=\"fl-display\">E_2\\approx9.99\\times10^4\\,\\mathrm{N/C}</span><p><b>(b)</b></p><span class=\"fl-display\">\\mathbf E_\\mathrm{tot}=\\frac{k_e(5.00\\times10^{-6})}{(0.300)^2}\\hat{\\mathbf i}\\approx(4.99444\\times10^5)\\hat{\\mathbf i}\\,\\mathrm{N/C}</span><p><b>(c)</b></p><span class=\"fl-display\">\\mathbf F=q_t\\mathbf E_\\mathrm{tot}\\approx(-2.00\\times10^{-9})(4.99444\\times10^5)\\hat{\\mathbf i}\\,\\mathrm N</span><span class=\"fl-display\">\\mathbf F\\approx-9.99\\times10^{-4}\\hat{\\mathbf i}\\,\\mathrm{N}</span><p><b>(d)</b> Source charges determine <b><i>E</i></b>; the test charge responds through <i>q<sub>t</sub></i><b><i>E</i></b>. The ideal test limit assumes adding <i>q<sub>t</sub></i> does not appreciably move, polarize, or redistribute the sources. A larger or nearby test charge could violate that assumption.</p>",
+  "why": "<p><b>(a)</b> At the origin, the field from <i>+4.00 μC</i> at <i>-0.300 m</i> points <i>+x</i>:</p><span class=\"fl-display\">E_1=k_e\\frac{4.00\\times10^{-6}}{(0.300)^2}\\approx3.996\\times10^5\\,\\mathrm{N/C}</span><p>The field from the negative charge at <i>+0.300 m</i> points toward that charge, also <i>+x</i>:</p><span class=\"fl-display\">E_2\\approx9.99\\times10^4\\,\\mathrm{N/C}</span><p><b>(b)</b></p><span class=\"fl-display\">\\mathbf E_\\mathrm{tot}=\\frac{k_e(5.00\\times10^{-6})}{(0.300)^2}\\hat{\\mathbf i}\\approx(4.99444\\times10^5)\\hat{\\mathbf i}\\,\\mathrm{N/C}</span><p><b>(c)</b></p><span class=\"fl-display\">\\mathbf F=q_t\\mathbf E_\\mathrm{tot}\\approx(-2.00\\times10^{-9})(4.99444\\times10^5)\\hat{\\mathbf i}\\,\\mathrm N</span><span class=\"fl-display\">\\mathbf F\\approx-9.99\\times10^{-4}\\hat{\\mathbf i}\\,\\mathrm{N}</span><p><b>(d)</b> Source charges determine <b><i>E</i></b>; the test charge responds through <i>q<sub>t</sub></i><b><i>E</i></b>. The ideal test limit assumes adding <i>q<sub>t</sub></i> does not appreciably move, polarize, or redistribute the sources. A larger or nearby test charge could violate that assumption.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> <i>E<sub>1</sub></i> magnitude/direction (1); <i>E<sub>2</sub></i> magnitude/direction (1); recognizes same direction (1).</li><li><b>(b), 3 points:</b> Vector addition (1); <i>4.99×10<sup>5</sup></i> (1); units/direction (1).</li><li><b>(c), 3 points:</b> Response law (1); magnitude (1); negative <i>x</i> direction (1).</li><li><b>(d), 3 points:</b> Source-response distinction (2); nonperturbing limitation (1).</li></ul><p><b>Acceptable alternatives.</b> Values rounded to <i>5.00×10<sup>5</sup> N C<sup>−1</sup></i>. <b>Common errors.</b> Canceling fields because source signs differ; pointing the negative-source field away; changing <b><i>E</i></b> direction because the test charge is negative.</p>"
  },
  "FRQ-12": {
@@ -561,7 +561,7 @@ Feynman.add('1-12', 'answers', {
  },
  "FRQ-13": {
   "page": 35,
-  "why": "<p><b>(a)</b> The distance from either mass to <i>(0,y)</i> is</p><span class=\"fl-display\">R=\\sqrt{a^2+y^2}</span><p>The <i>x</i>-components cancel. Each <i>y</i>-component is <i>-GMy/R<sup>3</sup></i>, so</p><span class=\"fl-display\">\\mathbf g(0,y)=-\\frac{2GMy}{(a^2+y^2)^{3/2}}\\hat{\\mathbf j}</span><p><b>(b)</b> For <i>y≪ a</i>,</p><span class=\"fl-display\">\\mathbf g\\approx-\\frac{2GM}{a^3}y\\hat{\\mathbf j}</span><p>linear toward the center plane. For <i>y≫ a</i> and positive <i>y</i>,</p><span class=\"fl-display\">\\mathbf g\\approx-\\frac{2GM}{y^2}\\hat{\\mathbf j},\\quad  y\\gg a</span><p>as if total mass <i>2M</i> were concentrated near the origin.</p><p><b>(c)</b> For two <i>+Q</i> charges, replace <i>-GM</i> by <i>+k<sub>eQ</sub></i>; the field points <i>+y</i> for <i>y&gt;0</i>. If one source is <i>-Q</i>, the vertical components cancel and the horizontal components add from positive toward negative, with direction set by which side holds <i>-Q</i>.</p><p><b>(d)</b> Superposition is exact within Newtonian gravity's linear field equation. In general relativity, spacetime geometry and field energy contribute nonlinearly, so simple addition is a weak-field approximation rather than an exact universal law.</p>",
+  "why": "<p><b>(a)</b> The distance from either mass to <i>(0,y)</i> is</p><span class=\"fl-display\">R=\\sqrt{a^2+y^2}</span><p>The <i>x</i>-components cancel. Each <i>y</i>-component is <i>-GMy/R<sup>3</sup></i>, so</p><span class=\"fl-display\">\\mathbf g(0,y)=-\\frac{2GMy}{(a^2+y^2)^{3/2}}\\hat{\\mathbf j}</span><p><b>(b)</b> For <i>y≪ a</i>,</p><span class=\"fl-display\">\\mathbf g\\approx-\\frac{2GM}{a^3}y\\hat{\\mathbf j}</span><p>linear toward the center plane. For <i>y≫ a</i> and positive <i>y</i>,</p><span class=\"fl-display\">\\mathbf g\\approx-\\frac{2GM}{y^2}\\hat{\\mathbf j},\\quad  y\\gg a</span><p>as if total mass <i>2M</i> were concentrated near the origin.</p><p><b>(c)</b> For two <i>+Q</i> charges, replace <i>-GM</i> by <span class=\"fl-inline\">+k_e Q</span>; the field points <i>+y</i> for <i>y&gt;0</i>. If one source is <i>-Q</i>, the vertical components cancel and the horizontal components add from positive toward negative, with direction set by which side holds <i>-Q</i>.</p><p><b>(d)</b> Superposition is exact within Newtonian gravity's linear field equation. In general relativity, spacetime geometry and field energy contribute nonlinearly, so simple addition is a weak-field approximation rather than an exact universal law.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> Common distance (1); cancellation (1); correct vector expression (1).</li><li><b>(b), 3 points:</b> Small-<i>y</i> limit (1); large-<i>y</i> limit (1); physical interpretation (1).</li><li><b>(c), 3 points:</b> Two-positive-charge analogy (1); opposite-charge component change (1); correct direction dependence (1).</li><li><b>(d), 3 points:</b> Newtonian exactness (1); GR nonlinearity (1); domain/weak-field statement (1).</li></ul><p><b>Acceptable alternatives.</b> Use binomial expansions explicitly. <b>Common errors.</b> Adding field magnitudes without canceling <i>x</i>; using <i>a<sup>2</sup>+y<sup>2</sup></i> rather than its <i>3/2</i> power; saying GR fields always superpose exactly.</p>"
  },
  "FRQ-14": {
