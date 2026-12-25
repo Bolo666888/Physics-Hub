@@ -414,7 +414,7 @@ Feynman.add('2-17', 'practice', {
    "choices": [
     "Both emfs vanish whenever either current changes.",
     "<i>E<sub>1</sub>=-R<sub>1</sub>I<sub>2</sub></i> and <i>E<sub>2</sub>=-R<sub>2</sub>I<sub>1</sub></i>",
-    "<i>E<sub>1</sub>=-L<sub>1</sub>(d(I)/dt)<sub>1</sub>-M(d(I)/dt)<sub>2</sub></i> and <i>E<sub>2</sub>=-M(d(I)/dt)<sub>1</sub>-L<sub>2</sub>(d(I)/dt)<sub>2</sub></i>",
+    "<span class=\"fl-inline\">\\mathcal E_1=-L_1\\dot I_1-M\\dot I_2</span> and <span class=\"fl-inline\">\\mathcal E_2=-M\\dot I_1-L_2\\dot I_2</span>",
     "<i>E<sub>1</sub>=L<sub>1</sub>I<sub>1</sub>+MI<sub>2</sub></i> and similarly for coil 2."
    ]
   },
