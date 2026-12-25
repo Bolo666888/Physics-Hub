@@ -42,7 +42,7 @@ Feynman.add('2-31', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Rigid rotation gives each mass velocity <span class=\"fl-inline\">\\boldsymbol\\omega\\times\\mathbf r_a</span>. Expand the angular momentum of one mass using a triple product.</p><span class=\"fl-display\">\\mathbf r\\times(\\boldsymbol\\omega\\times\\mathbf r)=r^2\\boldsymbol\\omega-\\mathbf r(\\mathbf r\\cdot\\boldsymbol\\omega)</span>"
+  "why": "<p>Rigid rotation gives each mass velocity <span class=\"fl-inline\">\\boldsymbol\\omega\\times\\mathbf r_a</span>. Expand the angular momentum of one mass using a triple product.</p><span class=\"fl-display\">\\mathbf r\\times(\\boldsymbol\\omega\\times\\mathbf r)=r^2\\boldsymbol\\omega-\\mathbf r(\\mathbf r\\cdot\\boldsymbol\\omega)</span><p>Multiply by <span class=\"fl-inline\">m_a</span> and sum over the masses. The coefficient of <span class=\"fl-inline\">\\omega_j</span> in <span class=\"fl-inline\">L_i</span> is <span class=\"fl-inline\">\\sum_a m_a(r_a^2\\delta_{ij}-r_{a,i}r_{a,j})</span>. For <span class=\"fl-inline\">i=j=z</span> this reduces to <span class=\"fl-inline\">\\sum_a m_a(x_a^2+y_a^2)</span>, the familiar axial moment.</p>"
  },
  "MCQ-10": {
   "answer": "A",
@@ -62,67 +62,67 @@ Feynman.add('2-31', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The contraction is taken with the normal on the second index.</p>"
+  "why": "<p>In <span class=\"fl-inline\">t_i=\\sum_j\\sigma_{ij}n_j</span>, take the outward unit normal to be <span class=\"fl-inline\">\\hat{\\mathbf y}</span>. Then <span class=\"fl-inline\">n_y=1</span> and only column <span class=\"fl-inline\">y</span> survives. That column lists all three traction components on the face normal to <span class=\"fl-inline\">y</span>.</p>"
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The volume-to-area ratio tends to zero with size.</p>"
+  "why": "<p>If the tetrahedron has size <span class=\"fl-inline\">h</span>, a bounded body force per volume contributes order <span class=\"fl-inline\">h^3</span>. Face tractions contribute order <span class=\"fl-inline\">h^2</span>. Dividing the momentum balance by face area and letting <span class=\"fl-inline\">h</span> tend to zero removes both the bounded body force and the inertia term.</p>"
  },
  "MCQ-15": {
   "answer": "B",
   "page": 10,
-  "why": "<p>An antisymmetric stress would exert a net torque on a shrinking element unless balanced by couple stresses.</p>"
+  "why": "<p>The shear tractions on opposite faces produce a torque proportional to <span class=\"fl-inline\">(\\sigma_{yx}-\\sigma_{xy})</span> times the element volume. With no independent couples or intrinsic angular momentum, the leading torque must vanish. The same argument about each axis gives <span class=\"fl-inline\">\\sigma_{ij}=\\sigma_{ji}</span>.</p>"
  },
  "MCQ-16": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Pressure produces equal compression in every normal direction.</p>"
+  "why": "<p>On every oriented face pressure supplies an inward traction of magnitude <span class=\"fl-inline\">p</span> per unit area. A linear map sending each unit normal <span class=\"fl-inline\">\\mathbf n</span> to <span class=\"fl-inline\">-p\\mathbf n</span> is <span class=\"fl-inline\">-pI</span>. Its diagonal entries are negative for positive pressure in the tension-positive convention.</p>"
  },
  "MCQ-17": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Spatial changes in momentum flux create a net force on a small volume.</p>"
+  "why": "<p>Opposite faces have opposite normals. For a stress varying with position, their unequal tractions leave a net force. Dividing by the element volume yields the contribution <span class=\"fl-inline\">\\sum_j\\partial_j\\sigma_{ij}</span> to force per volume. Under pure pressure it reduces to <span class=\"fl-inline\">-\\nabla p</span>.</p>"
  },
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Each directional slot must be expressed in the new basis.</p>"
+  "why": "<p>A Cartesian tensor must transform once for each free index. For a four-index tensor in orthonormal axes with <span class=\"fl-inline\">v'_i=R_{ij}v_j</span>, summing repeated indices gives</p><span class=\"fl-display\">C'_{ijkl}=R_{ia}R_{jb}R_{kc}R_{ld}C_{abcd}.</span>"
  },
  "MCQ-19": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Six symmetric components map through a symmetric six-by-six matrix.</p>"
+  "why": "<p>A symmetric strain and symmetric stress each have six independent components. The response acts between two six-dimensional spaces. For a quadratic elastic energy its matrix of second derivatives is symmetric. Counting the diagonal and one triangle gives <span class=\"fl-inline\">6+6(5)/2=21</span>.</p>"
  },
  "MCQ-20": {
   "answer": "A",
   "page": 12,
-  "why": "<p>An invariant linear coefficient cannot map an even input to an odd output when inversion remains a symmetry.</p>"
+  "why": "<p>Under inversion a polar electric field reverses while stress, with two spatial indices, is unchanged. In an inversion-symmetric crystal the same stress would then have to be both proportional to <span class=\"fl-inline\">\\mathbf E</span> and to <span class=\"fl-inline\">-\\mathbf E</span>. The linear coupling must vanish.</p>"
  },
  "MCQ-21": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The relation gives the correct momentum-energy ratio and SI dimensions.</p>"
+  "why": "<p>In vacuum <span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span> and <span class=\"fl-inline\">\\mathbf g=\\epsilon_0\\mathbf E\\times\\mathbf B</span>. Using <span class=\"fl-inline\">\\epsilon_0\\mu_0=1/c^2</span> gives <span class=\"fl-inline\">\\mathbf g=\\mathbf S/c^2</span>. The momentum follows the direction of energy transport.</p>"
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Mechanical stress can be read as momentum flow across oriented surfaces.</p>"
+  "why": "<p>In a local balance law, a spatial divergence measures the flux out through nearby faces. For fixed spatial momentum component <span class=\"fl-inline\">j</span>, <span class=\"fl-inline\">T^{ij}</span> describes its flow through a face normal to <span class=\"fl-inline\">i</span>. A beam along <span class=\"fl-inline\">x</span> carries <span class=\"fl-inline\">x</span> momentum through an <span class=\"fl-inline\">x</span> face.</p>"
  },
  "MCQ-23": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The field relations and angular-momentum balance create the symmetry.</p>"
+  "why": "<p>The spatial stress has terms <span class=\"fl-inline\">E_iE_j</span>, <span class=\"fl-inline\">B_iB_j</span> and <span class=\"fl-inline\">\\delta_{ij}</span>, all unchanged on interchanging the indices. For the time-space components the identity <span class=\"fl-inline\">\\mathbf S=c^2\\mathbf g</span> gives <span class=\"fl-inline\">S_i/c=cg_i</span>. These facts establish symmetry of the vacuum field tensor of energy and momentum.</p>"
  },
  "MCQ-24": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The sign records a convention linking traction force and field momentum conservation.</p>"
+  "why": "<p>With <span class=\"fl-inline\">f_i</span> the force on matter per volume, Maxwell traction gives <span class=\"fl-inline\">f_i=\\partial_j\\sigma^M_{ij}-\\partial_t g_i</span>. The field momentum law is <span class=\"fl-inline\">\\partial_tg_i+\\partial_j T^{ji}=-f_i</span>. Moving the stress divergence to the flux side gives <span class=\"fl-inline\">T^{ij}=-\\sigma^M_{ij}</span> by stress symmetry. In changing fields the time derivative is essential.</p>"
  },
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Vanishing divergence allows nonzero energy and momentum to flow while preserving local balance.</p>"
+  "why": "<p>Without exchange with matter each energy or momentum component obeys a local continuity law. In the sum <span class=\"fl-inline\">\\partial_\\mu T^{\\mu\\nu}</span> the time term tracks density change and the spatial terms track flux. Their sum vanishes even for a wave carrying nonzero energy and momentum.</p>"
  },
  "MCQ-26": {
   "answer": "D",
@@ -187,67 +187,67 @@ Feynman.add('2-31', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The contraction is taken with the normal on the second index. In the changed situation, The traction-force component.</p>"
+  "why": "<p>Holding <span class=\"fl-inline\">j</span> fixed selects a plane with normal <span class=\"fl-inline\">\\mathbf e_j</span>. Reading down its column changes the direction of the force component. For example, <span class=\"fl-inline\">\\sigma_{xy}</span> is the <span class=\"fl-inline\">x</span> force per area on the <span class=\"fl-inline\">+y</span> face.</p>"
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The volume-to-area ratio tends to zero with size. In the changed situation, <i>t<sub>i</sub>=σ<sub>ij</sub>n<sub>j</sub></i>.</p>"
+  "why": "<p>The projected coordinate-face areas are the inclined area times the corresponding direction cosines, with signs set by the normals. Balance of the leading face forces gives <span class=\"fl-inline\">\\mathbf t(\\mathbf n)=\\sum_j n_j\\mathbf t(\\mathbf e_j)=\\boldsymbol\\sigma\\mathbf n</span>.</p>"
  },
  "MCQ-40": {
   "answer": "D",
   "page": 24,
-  "why": "<p>An antisymmetric stress would exert a net torque on a shrinking element unless balanced by couple stresses. In the changed situation, Six.</p>"
+  "why": "<p>The three diagonal normal stresses are independent. The six off-diagonal shear entries occur in equal pairs, adding three more degrees of freedom. The result is <span class=\"fl-inline\">3+3=6</span>.</p>"
  },
  "MCQ-41": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Pressure produces equal compression in every normal direction. In the changed situation, <i>-p</i> <b><i>n</i></b>.</p>"
+  "why": "<p>Contract <span class=\"fl-inline\">\\sigma_{ij}=-p\\delta_{ij}</span> with <span class=\"fl-inline\">n_j</span>. The Kronecker delta selects <span class=\"fl-inline\">n_i</span>, giving <span class=\"fl-inline\">t_i=-pn_i</span>. The minus sign means inward compression and the tangential component is zero.</p>"
  },
  "MCQ-42": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Spatial changes in momentum flux create a net force on a small volume. In the changed situation, Force per volume.</p>"
+  "why": "<p>Stress is force divided by area, <span class=\"fl-inline\">\\mathrm{N/m^2}</span>. A spatial derivative introduces another inverse length. The result <span class=\"fl-inline\">\\mathrm{N/m^3}</span> can be added to a body force density such as <span class=\"fl-inline\">\\rho\\mathbf g</span>.</p>"
  },
  "MCQ-43": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Each directional slot must be expressed in the new basis. In the changed situation, Rank two.</p>"
+  "why": "<p>Each contraction pairs two indices and sums them away. Starting with six indices across the two tensors, the two pairings remove four. Only <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">j</span> remain, so the result transforms as a second-rank tensor.</p>"
  },
  "MCQ-44": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Six symmetric components map through a symmetric six-by-six matrix. In the changed situation, Two.</p>"
+  "why": "<p>Separate strain into a volume change and a traceless shape change. Isotropy allows a bulk modulus for the first and a shear modulus for the second. Equivalently the two Lamé parameters specify the whole law.</p>"
  },
  "MCQ-45": {
   "answer": "C",
   "page": 27,
-  "why": "<p>An invariant linear coefficient cannot map an even input to an odd output when inversion remains a symmetry. In the changed situation, Yes, because the surface can break the bulk inversion symmetry.</p>"
+  "why": "<p>At one face, a reversal of the normal would exchange the material with its surroundings. The face usually lacks that symmetry. A surface-specific coupling can then be allowed, though its magnitude depends on the remaining symmetry and microscopic structure.</p>"
  },
  "MCQ-46": {
   "answer": "A",
   "page": 27,
-  "why": "<p>The relation gives the correct momentum-energy ratio and SI dimensions. In the changed situation, <i>u/c</i>.</p>"
+  "why": "<p>The wave translates its energy at speed <span class=\"fl-inline\">c</span>, so <span class=\"fl-inline\">|\\mathbf S|=uc</span>. Divide by <span class=\"fl-inline\">c^2</span> to obtain <span class=\"fl-inline\">|\\mathbf g|=u/c</span>. A standing-wave superposition can have nonzero energy where the net energy flux vanishes.</p>"
  },
  "MCQ-47": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Mechanical stress can be read as momentum flow across oriented surfaces. In the changed situation, Energy flux and momentum density after the appropriate factors of c.</p>"
+  "why": "<p>With both indices raised and <span class=\"fl-inline\">x^0=ct</span>, <span class=\"fl-inline\">T^{i0}=S_i/c</span> describes energy flow and <span class=\"fl-inline\">T^{0i}=cg_i</span> describes momentum density. The factors of <span class=\"fl-inline\">c</span> put both in the units of energy density.</p>"
  },
  "MCQ-48": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The field relations and angular-momentum balance create the symmetry. In the changed situation, <i>T<sup>0i</sup>=T<sup>i0</sup></i>.</p>"
+  "why": "<p>In the indicated convention, <span class=\"fl-inline\">T^{i0}=S_i/c</span> and <span class=\"fl-inline\">T^{0i}=cg_i</span>. Since the two numbers are equal, interchanging the raised indices preserves the entry. Lowering just one index with metric signature <span class=\"fl-inline\">(+---)</span> can change the relative sign.</p>"
  },
  "MCQ-49": {
   "answer": "A",
   "page": 29,
-  "why": "<p>The sign records a convention linking traction force and field momentum conservation. In the changed situation, An explicit definition of stress, flux, metric, and index convention.</p>"
+  "why": "<p>First identify which quantity multiplies a surface normal and which one appears as an outward flux in a conservation law. Then check coordinate units, metric signature and index positions. Only after translating these definitions can the same physical force be compared.</p>"
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Vanishing divergence allows nonzero energy and momentum to flow while preserving local balance. In the changed situation, The negative four-force density on matter under the declared split.</p>"
+  "why": "<p>Local exchange is equal and opposite. Matter gains four-momentum at the rate <span class=\"fl-inline\">f^\\nu</span>, so the field has divergence <span class=\"fl-inline\">-f^\\nu</span>. Adding the field and matter tensors gives zero total divergence for a closed system.</p>"
  },
  "FRQ-01": {
   "page": 31,

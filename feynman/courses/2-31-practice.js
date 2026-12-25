@@ -153,7 +153,8 @@ Feynman.add('2-31', 'practice', {
     "The surface-normal component.",
     "Time.",
     "The tensor rank."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-14",
@@ -164,7 +165,8 @@ Feynman.add('2-31', 'practice', {
     "Stress has no units.",
     "They scale with volume while surface forces scale with area.",
     "The tetrahedron has no faces."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-15",
@@ -175,7 +177,8 @@ Feynman.add('2-31', 'practice', {
     "Local angular-momentum balance when independent couples are absent.",
     "A choice of diagonal coordinates at every point.",
     "The definition of pressure only."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-16",
@@ -186,7 +189,8 @@ Feynman.add('2-31', 'practice', {
     "<i>σ<sub>ij</sub>=0</i> for nonzero pressure.",
     "<i>σ<sub>ij</sub>=pε<sub>ijk</sub></i>.",
     "<i>σ<sub>ij</sub>=-pδ<sub>ij</sub></i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
@@ -197,7 +201,8 @@ Feynman.add('2-31', 'practice', {
     "A coordinate rotation only.",
     "The total mass directly.",
     "An antisymmetric scalar."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
@@ -208,7 +213,8 @@ Feynman.add('2-31', 'practice', {
     "With no factors because rank is even.",
     "By adding the rotation angle to every component.",
     "With one rotation factor for each of its four indices."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-19",
@@ -219,7 +225,8 @@ Feynman.add('2-31', 'practice', {
     "Because three dimensions has twenty-one axes.",
     "Stress and strain pair symmetries plus energy reciprocity reduce the count.",
     "Because all crystals are cubic."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-20",
@@ -230,7 +237,8 @@ Feynman.add('2-31', 'practice', {
     "Stress is always zero in crystals.",
     "All third-rank tensors vanish in every material.",
     "Electric fields are inversion-even."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-21",
@@ -241,7 +249,8 @@ Feynman.add('2-31', 'practice', {
     "<b><i>g</i></b> <i>=</i> <b><i>S</i></b> numerically in SI.",
     "<b><i>g</i></b> <i>=</i> <b><i>S</i></b> <i>/c<sup>2</sup></i>.",
     "<b><i>g</i></b> <i>=0</i> for a traveling wave."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-22",
@@ -252,7 +261,8 @@ Feynman.add('2-31', 'practice', {
     "Charge density.",
     "Temperature gradients.",
     "Fluxes of spatial momentum, with sign tied to the stress convention."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-23",
@@ -263,29 +273,32 @@ Feynman.add('2-31', 'practice', {
     "Every rank-two tensor is symmetric.",
     "Because electric field has one component.",
     "Because magnetic field vanishes."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>In the declared convention, why is <i>T<sup>ij</sup>=-</i><span class=\"fl-inline\">\\sigma^M_{ij}</span>?</p>",
+   "prompt": "<p>Define <span class=\"fl-inline\">\\boldsymbol\\sigma^M\\mathbf n</span> as Maxwell traction and <span class=\"fl-inline\">T^{ij}</span> as the outward electromagnetic momentum flux. Why does <span class=\"fl-inline\">T^{ij}=-\\sigma^M_{ij}</span> in this convention?</p>",
    "choices": [
     "Because momentum has no direction.",
-    "The Maxwell-stress sign is chosen so its divergence gives force on matter, while stress-energy uses outward momentum-flux convention.",
+    "Maxwell stress describes traction, while the spatial stress-energy components describe outward field momentum flux.",
     "Because all spatial components are negative numbers.",
     "Because SI requires every tensor to have a minus sign."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>What does source-free conservation state?</p>",
+   "prompt": "<p>What local equation describes conservation of the electromagnetic stress-energy tensor in a source-free vacuum region?</p>",
    "choices": [
     "<i>∂<sub>μ</sub> T<sup>μν</sup>=0</i>.",
     "<i>T<sup>μν</sup>=0</i> everywhere.",
     "<i>∂<sub>μ</sub> T<sup>μν</sup>=1</i>.",
     "Only energy, not momentum, is conserved."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-31', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>What does the first index label?</p>",
+   "prompt": "<p>Under the traction convention <span class=\"fl-inline\">t_i=\\sum_j\\sigma_{ij}n_j</span>, what does the first index of <span class=\"fl-inline\">\\sigma_{ij}</span> specify?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The surface-normal direction.",
+    "The position coordinate being differentiated.",
     "The traction-force component.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The direction of the displacement of the material."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What law follows for an arbitrary plane?</p>",
+   "prompt": "<p>In the shrinking-tetrahedron argument, let the <span class=\"fl-inline\">j</span>th stress column be the traction on the face with normal <span class=\"fl-inline\">\\mathbf e_j</span>. What law follows on a plane with unit normal <span class=\"fl-inline\">\\mathbf n</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "<span class=\"fl-inline\">t_i=\\sigma_{ii}</span> with no sum, for every plane.",
+    "<span class=\"fl-inline\">t_i=n_i\\sum_j\\sigma_{jj}</span> for every stress state.",
     "<i>t<sub>i</sub>=σ<sub>ij</sub>n<sub>j</sub></i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">t_i=\\sum_j\\sigma_{ij}n_j^2</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>How many independent components then remain?</p>",
+   "prompt": "<p>How many independent components remain in an ordinary symmetric three-dimensional Cauchy stress tensor?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Three.",
+    "Nine.",
+    "Five.",
     "Six."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>What is the traction on normal <b><i>n</i></b>?</p>",
+   "prompt": "<p>A fluid at rest has positive pressure <span class=\"fl-inline\">p</span>. With tension-positive stress, what is the traction on the surface with outward unit normal <span class=\"fl-inline\">\\mathbf n</span>?</p>",
    "choices": [
     "<i>-p</i> <b><i>n</i></b>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">+p\\mathbf n</span>.",
+    "A vector tangent to the surface with magnitude <span class=\"fl-inline\">p</span>.",
+    "Zero whenever the pressure is spatially uniform."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What is the SI unit of stress divergence?</p>",
+   "prompt": "<p>In SI, what is the physical dimension of the divergence of a stress field?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Force per length.",
     "Force per volume.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Force per area.",
+    "Energy per volume."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>After contracting two indices with a rank-two tensor, what rank remains?</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">\\sigma_{ij}=\\sum_{kl}C_{ijkl}\\epsilon_{kl}</span>, what rank is the result of contracting the last two indices of a rank-four tensor with a rank-two tensor?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Rank six.",
+    "Rank four.",
     "Rank two.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Rank zero."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>How many constants describe isotropic linear elasticity?</p>",
+   "prompt": "<p>How many independent constants describe a three-dimensional isotropic linear elastic solid with a quadratic strain energy?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "One, because all directions are equivalent.",
+    "Three, as in a general cubic material.",
+    "Twenty-one, because no rotations constrain the response.",
     "Two."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>Can a surface of such a crystal show inversion-breaking response?</p>",
+   "prompt": "<p>Can a free surface of a centrosymmetric crystal have a polar response forbidden in the bulk by inversion symmetry?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "No, a surface always has every space-group operation of the bulk.",
+    "No, stress is inversion-odd at every boundary.",
     "Yes, because the surface can break the bulk inversion symmetry.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes, because inversion symmetry forces a nonzero polarization."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>For a plane wave with energy density <i>u</i>, what is <i>g</i>?</p>",
+   "prompt": "<p>For a single traveling plane electromagnetic wave in vacuum with energy density <span class=\"fl-inline\">u</span>, what is the magnitude of its momentum density?</p>",
    "choices": [
     "<i>u/c</i>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">uc</span>.",
+    "<span class=\"fl-inline\">u/c^2</span>.",
+    "<span class=\"fl-inline\">u</span> in SI units."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>What do time-space components connect?</p>",
+   "prompt": "<p>In the vacuum stress-energy tensor with <span class=\"fl-inline\">x^0=ct</span>, what quantities do <span class=\"fl-inline\">T^{i0}</span> and <span class=\"fl-inline\">T^{0i}</span> connect?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Charge flux and electric potential.",
+    "Mass density and charge density alone.",
+    "Only the three diagonal mechanical pressures.",
     "Energy flux and momentum density after the appropriate factors of c."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What equality holds for mixed components?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">x^0=ct</span> and both indices raised, which relation connects the two time-space components of the symmetric electromagnetic stress-energy tensor?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "<span class=\"fl-inline\">T^{0i}=-T^{i0}</span> for any propagating field.",
     "<i>T<sup>0i</sup>=T<sup>i0</sup></i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">T^{0i}=c^2T^{i0}</span> in SI units.",
+    "<span class=\"fl-inline\">T^{0i}=0</span> even when the wave transports energy."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What must accompany any comparison between books?</p>",
+   "prompt": "<p>Two books appear to give opposite signs for the spatial electromagnetic stress-energy components. What must accompany a comparison of their formulas?</p>",
    "choices": [
     "An explicit definition of stress, flux, metric, and index convention.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "An assumption that writing the tensors in SI always fixes their signs.",
+    "A simultaneous reversal of both electric and magnetic fields to reverse the stress.",
+    "A replacement of each tensor component by its absolute value."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>With matter present, what appears on the right side?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">f^\\nu</span> be four-force density delivered by the field to matter. With matter present, what is the right side of <span class=\"fl-inline\">\\partial_\\mu T_{\\rm field}^{\\mu\\nu}</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "<span class=\"fl-inline\">+f^\\nu</span>, since the field supplies the force.",
     "The negative four-force density on matter under the declared split.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Zero for the field alone even in an absorbing material.",
+    "Only the charge density, independent of fields and currents."
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",
