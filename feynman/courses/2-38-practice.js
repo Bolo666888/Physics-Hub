@@ -702,42 +702,42 @@ Feynman.add('2-38', 'practice', {
    "id": "FRQ-15",
    "page": 17,
    "title": "Pinned Euler eigenvalue",
-   "prompt": "<p>A perfect pinned column carries centered compression.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A straight, ideal elastic column of length <span class=\"fl-inline\">L</span> and bending rigidity <span class=\"fl-inline\">YI</span> is pinned at both ends under a centered compressive load <span class=\"fl-inline\">P</span>.</p><p><b>(a) (3 points)</b> Form the linear equilibrium equation for a small lateral displacement <span class=\"fl-inline\">w(x)</span>.</p><p><b>(b) (3 points)</b> Apply the pin conditions to obtain the allowed buckling loads.</p><p><b>(c) (3 points)</b> Identify the first mode, its load and the pin-end curvature check.</p><p><b>(d) (3 points)</b> If an ideal lateral brace prevents displacement at the midpoint in this plane, which mode can now govern and what other direction should be checked?</p>",
    "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Effective-length factors",
-   "prompt": "<p>Equal columns have pinned-pinned, fixed-free, fixed-fixed, or fixed-pinned ends.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>Four ideal columns have the same <span class=\"fl-inline\">Y,I,L</span> and centered compression. Their ends are pinned–pinned, fixed–free, fixed–fixed and fixed–pinned.</p><p><b>(a) (3 points)</b> Define effective length <span class=\"fl-inline\">K_e L</span> by comparison with a pinned column.</p><p><b>(b) (3 points)</b> Relate the load ratio to <span class=\"fl-inline\">K_e</span> and identify each factor. For the mixed fixed–pinned case use the first positive root of <span class=\"fl-inline\">\\tan u=u</span>.</p><p><b>(c) (3 points)</b> Compare the four ideal loads relative to the pinned–pinned case and explain the role of restraint.</p><p><b>(d) (3 points)</b> If a nominally fixed joint is flexible, which information would you need to improve the estimate?</p>",
    "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Weak-axis buckling",
-   "prompt": "<p>A rectangular column can bend about either centroidal axis.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A uniform rectangular column of width <span class=\"fl-inline\">b</span> and height <span class=\"fl-inline\">h</span> has identical effective length in both lateral directions.</p><p><b>(a) (3 points)</b> Specify the two centroidal axes for possible bending.</p><p><b>(b) (3 points)</b> Integrate to obtain both area moments and their ratio.</p><p><b>(c) (3 points)</b> For <span class=\"fl-inline\">h=2b</span>, find the weaker mode, its buckling load and the direction of displacement.</p><p><b>(d) (3 points)</b> For pinned ends, what happens if an ideal midpoint brace restrains only the weaker displacement? Could the other mode then matter?</p>",
    "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Imperfection amplification",
-   "prompt": "<p>A column has initial sinusoidal crookedness before compression.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A pinned column of length <span class=\"fl-inline\">L</span> and rigidity <span class=\"fl-inline\">YI</span> has stress-free crookedness <span class=\"fl-inline\">w_0=a_0\\sin(\\pi x/L)</span>. Under centered compression <span class=\"fl-inline\">P</span> assume <span class=\"fl-inline\">w=a\\sin(\\pi x/L)</span> in the small-slope regime.</p><p><b>(a) (3 points)</b> Identify the curvature that produces the elastic moment.</p><p><b>(b) (3 points)</b> Use equilibrium to derive the amplitude in terms of <span class=\"fl-inline\">a_0</span> and the Euler load <span class=\"fl-inline\">P_{\\rm cr}</span>.</p><p><b>(c) (3 points)</b> Check the zero-load limit and calculate <span class=\"fl-inline\">a/a_0</span> at <span class=\"fl-inline\">P=0.80P_{\\rm cr}</span>.</p><p><b>(d) (3 points)</b> Why is the apparent divergence unreliable near the ideal critical load? What measurements could test the single-mode approximation?</p>",
    "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Euler versus yielding",
-   "prompt": "<p>A family of columns has the same section but varying length.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A family of columns has the same cross section, Young's modulus <span class=\"fl-inline\">Y</span>, compressive yield stress <span class=\"fl-inline\">\\sigma_y</span> and end factor <span class=\"fl-inline\">K_e</span>, but different lengths.</p><p><b>(a) (3 points)</b> Define the two nominal stresses to compare and select the applicable second moment <span class=\"fl-inline\">I</span>.</p><p><b>(b) (3 points)</b> Introduce the radius of gyration and derive the crossover slenderness between Euler stress and yield stress.</p><p><b>(c) (3 points)</b> Explain which limit is reached first on either side of this dimensionless ratio.</p><p><b>(d) (3 points)</b> Which effects complicate the intermediate range and how could you investigate them?</p>",
    "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Nonlinear elastica",
-   "prompt": "<p>A column deflects far beyond the small-slope regime without fracturing.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A planar inextensible elastic column under a compressive force <span class=\"fl-inline\">P</span> of fixed direction develops large rotations while its material strains stay small. Its bending rigidity is <span class=\"fl-inline\">YI</span>.</p><p><b>(a) (3 points)</b> Choose an arc-length coordinate and tangent angle and give the exact curvature.</p><p><b>(b) (3 points)</b> Combine moment balance and geometry to derive the nonlinear angle equation.</p><p><b>(c) (3 points)</b> Identify its pendulum analogue, check dimensions and the small-angle limit, and indicate how to recover end positions.</p><p><b>(d) (3 points)</b> Compare prescribed load and prescribed end shortening. What further analysis is needed to decide stability on a computed equilibrium branch?</p>",
    "section": "5"
   }
  ]
