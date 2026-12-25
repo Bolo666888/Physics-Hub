@@ -623,7 +623,8 @@ Feynman.add('1-44', 'practice', {
    "id": "FRQ-04",
    "page": 15,
    "title": "Equivalent second-law statements",
-   "prompt": "<p><b>(a) (3 points)</b> State the Kelvin-Planck form of the second law precisely.</p><p><b>(b) (3 points)</b> State the Clausius form precisely.</p><p><b>(c) (3 points)</b> Show how a Kelvin-Planck violation could produce a Clausius violation.</p><p><b>(d) (3 points)</b> Show the converse and identify why \"only net effect\" matters.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> State the Kelvin-Planck form of the second law precisely.</p><p><b>(b) (3 points)</b> State the Clausius form precisely.</p><p><b>(c) (3 points)</b> Show how a Kelvin-Planck violation could produce a Clausius violation.</p><p><b>(d) (3 points)</b> Show the converse and identify why \"only net effect\" matters.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
@@ -653,7 +654,8 @@ Feynman.add('1-44', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Reversible-engine comparison proof",
-   "prompt": "<p>Engine A is reversible. Engine B operates between the same reservoirs, absorbs the same <i>Q<sub>H</sub></i>, and is claimed to deliver more work.</p><p><b>(a) (3 points)</b> Describe how to run and size the two engines for a contradiction.</p><p><b>(b) (3 points)</b> Track the hot-reservoir exchange.</p><p><b>(c) (3 points)</b> Identify the combined device's remaining heat and work effects.</p><p><b>(d) (3 points)</b> Complete the proof and explain why all reversible engines share one efficiency.</p>"
+   "prompt": "<p>Engine A is reversible. Engine B operates between the same reservoirs, absorbs the same <i>Q<sub>H</sub></i>, and is claimed to deliver more work.</p><p><b>(a) (3 points)</b> Describe how to run and size the two engines for a contradiction.</p><p><b>(b) (3 points)</b> Track the hot-reservoir exchange.</p><p><b>(c) (3 points)</b> Identify the combined device's remaining heat and work effects.</p><p><b>(d) (3 points)</b> Complete the proof and explain why all reversible engines share one efficiency.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
