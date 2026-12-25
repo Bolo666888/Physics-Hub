@@ -20,6 +20,11 @@ Feynman.add('1-03', 'lessons', [
     "major": true
    },
    {
+    "body": "<p>A small motor lifts a <span class=\"fl-inline\">2.0\\,\\mathrm{kg}</span> load by <span class=\"fl-inline\">3.0\\,\\mathrm m</span> in <span class=\"fl-inline\">5.0\\,\\mathrm s</span>. A meter reads a steady electrical input of <span class=\"fl-inline\">20\\,\\mathrm W</span>. Can we decide how much the motor will warm up?</p><p>Start with an energy account. The load starts and ends at rest. The input is <span class=\"fl-inline\">Pt=100\\,\\mathrm J</span>, and gravity stores part of it.</p><span class=\"fl-display\">\\Delta U_g=mgh=(2.0)(9.8)(3.0)=58.8\\,\\mathrm J.</span><p>The remaining <span class=\"fl-inline\">41.2\\,\\mathrm J</span> could heat the motor, warm the cable or leave as sound. If all of it heats a motor with heat capacity <span class=\"fl-inline\">80\\,\\mathrm{J/K}</span>, its temperature rises by about <span class=\"fl-inline\">0.52\\,\\mathrm K</span>.</p><p>The conservation law fixed a budget. Locating the energy required a model of the apparatus. A smaller measured rise would give us a reason to look for energy elsewhere.</p>",
+    "heading": "Worked example - From an energy budget to a testable prediction",
+    "kind": "example"
+   },
+   {
     "body": "<p>Why is \"biology obeys physics\" different from \"a physicist can predict an animal from a list of particles\"?</p>",
     "heading": "Concept check 1",
     "kind": "check",
@@ -313,6 +318,11 @@ Feynman.add('1-03', 'lessons', [
     "body": "<p>Complex human behavior contains too many uncontrolled variables for every mechanistic question. The lecture even invokes a dog to dramatize how quickly behavior becomes complicated; that is rhetoric, not a scientific claim that dogs are uniformly simple or inexplicable. Carefully selected organisms, reflexes, neurons, or perceptual tasks can isolate a component. Work on simple nervous systems revealed conserved mechanisms of synaptic plasticity that could then be tested in mammals.</p><p>Reduction succeeds when the simpler case preserves the mechanism of interest. It fails when researchers generalize beyond what the model supports. Understanding a reflex is progress toward neuroscience, not a complete theory of a person.</p>",
     "heading": "Why simpler organisms and tasks matter",
     "major": true
+   },
+   {
+    "body": "<p>In a blinded test, a listener hears two intervals. A random choice puts a tone in exactly one interval. The listener must identify that interval even when unsure. What would nine correct answers in ten trials tell us?</p><p>A listener guessing independently has two choices on each trial. All <span class=\"fl-inline\">2^{10}=1024</span> patterns of right and wrong answers are equally likely. Just one gives ten correct, and ten patterns have a single mistake.</p><span class=\"fl-display\">P(\\text{at least 9 correct}\\mid\\text{guessing})=\\frac{10+1}{1024}\\approx0.0107.</span><p>If the stopping point and criterion were set in advance, this result is unusual under guessing. It supports the ability to distinguish the intervals. To connect that ability to the tone itself, repeat the experiment with the tone muted and check for other clues such as a relay click.</p>",
+    "heading": "Worked example - Can a listener detect a faint tone?",
+    "kind": "example"
    },
    {
     "body": "<p>What observation would count against the claim that a particular synaptic change is required for a learned response?</p>",

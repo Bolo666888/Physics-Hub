@@ -17,6 +17,11 @@ Feynman.add('1-07', 'lessons', [
     "heading": "What a planetary observation actually records"
    },
    {
+    "body": "<p>Two candidate orbits predict the same position tonight. In a month they predict angular displacements of <span class=\"fl-inline\">41'</span> and <span class=\"fl-inline\">47'</span>, where one arcminute is <span class=\"fl-inline\">1/60</span> of a degree. A telescope measures <span class=\"fl-inline\">46'</span> with an estimated uncertainty of <span class=\"fl-inline\">1'</span>. Which orbit deserves another test?</p><p>Subtract each prediction from the same measurement. The residuals are <span class=\"fl-inline\">+5'</span> and <span class=\"fl-inline\">-1'</span>, or five and one times the stated uncertainty. The second prediction agrees much better. Repeating the observation when the predictions diverge further gives the models a harder test.</p><p>Suppose the telescope adds <span class=\"fl-inline\">2'</span> to every absolute angle. It adds that offset at both dates, so it cancels in their difference. A changing offset could still bias the result. A nearby reference star lets us check for drift.</p>",
+    "heading": "Worked example - A discrepancy that survives a calibration check",
+    "kind": "example"
+   },
+   {
     "body": "<p>Why could a nearly circular model appear successful for a long time?</p>",
     "heading": "Concept check",
     "kind": "check",
@@ -94,6 +99,10 @@ Feynman.add('1-07', 'lessons', [
     "heading": "The polygon picture"
    },
    {
+    "body": "<p>Draw the two radius vectors a short time <span class=\"fl-inline\">\\Delta t</span> apart. Then draw the two velocities with their tails together. Each velocity is a right-angle turn from its own radius, so the angle between the velocities is also <span class=\"fl-inline\">\\Delta\\theta</span>. The tip of the velocity vector sweeps a circle of radius <span class=\"fl-inline\">v</span> in velocity space.</p><span class=\"fl-display\">|\\Delta\\mathbf v|=2v\\sin(\\Delta\\theta/2)\\simeq v\\Delta\\theta.</span><p>The planet travels an arc <span class=\"fl-inline\">v\\Delta t=r\\Delta\\theta</span>. Substitute this arc relation, divide by the elapsed time and take the limit.</p><span class=\"fl-display\">a=\\lim_{\\Delta t\\to0}\\frac{|\\Delta\\mathbf v|}{\\Delta t}=v\\frac{v}{r}.</span><p>One factor of <span class=\"fl-inline\">v</span> sets the length of the vector being turned. The other controls how quickly it turns. The change points inward at the midpoint of the arc, and that midpoint approaches the planet’s position as the interval shrinks.</p>",
+    "heading": "Where the factor of speed squared comes from"
+   },
+   {
     "body": "<p>A satellite travels in a circular orbit of radius <i>7.00×10<sup>6</sup> m</i> at <i>7.55×10<sup>3</sup> m s<sup>−1</sup></i>. Its inward acceleration is</p><span class=\"fl-display\">a_c=\\frac{(7.55\\times10^3)^2}{7.00\\times10^6}\\approx8.14\\ \\mathrm{m\\,s^{-2}}</span><p>Its speed can remain <i>7.55 km s<sup>−1</sup></i> while its velocity changes every instant.</p><p><b>Misconception - A force is needed in the direction of motion.</b> A force parallel to velocity changes speed; a force perpendicular to velocity changes direction. Gravity can bend a path without acting as an orbital \"engine.\"</p>",
     "heading": "Worked example 4 - Acceleration without changing speed",
     "kind": "example"
@@ -156,8 +165,22 @@ Feynman.add('1-07', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<ul><li>If Earth's mass doubled without changing its radius, what happens to surface <i>g</i>? It doubles.</li><li>If a circular orbital radius becomes four times larger around the same mass, what happens to speed? It becomes <i>1/2</i> as large.</li><li>Why are there approximately two tidal bulges? Tides concern differences from the acceleration of Earth's center, not merely the direction of the Moon's total pull.</li></ul>",
-    "heading": "Concept checks"
+    "body": "<p>If Earth's mass doubled without changing its radius, what happens to surface <i>g</i>?</p>",
+    "heading": "Self-check 1",
+    "kind": "check",
+    "answer": "<p>It doubles.</p><p>At fixed surface radius <span class=\"fl-inline\">R</span>, the factor <span class=\"fl-inline\">G/R^2</span> stays fixed in <span class=\"fl-inline\">g=GM/R^2</span>. Doubling <span class=\"fl-inline\">M</span> doubles the force per kilogram. A change in the radius would also enter through the square in the denominator.</p>"
+   },
+   {
+    "body": "<p>If a circular orbital radius becomes four times larger around the same mass, what happens to speed?</p>",
+    "heading": "Self-check 2",
+    "kind": "check",
+    "answer": "<p>It becomes <i>1/2</i> as large.</p><p>Equate <span class=\"fl-inline\">v^2/r</span> with <span class=\"fl-inline\">GM/r^2</span> and cancel one power of <span class=\"fl-inline\">r</span>. The speed varies as <span class=\"fl-inline\">r^{-1/2}</span>, so multiplying <span class=\"fl-inline\">r</span> by four divides <span class=\"fl-inline\">v</span> by two. The path is four times longer, so one orbit takes eight times as long.</p>"
+   },
+   {
+    "body": "<p>Why are there approximately two tidal bulges?</p>",
+    "heading": "Self-check 3",
+    "kind": "check",
+    "answer": "<p>Tides concern differences from the acceleration of Earth's center, not merely the direction of the Moon's total pull.</p><p>The near side accelerates toward the Moon faster than the center does. The far side accelerates toward it more slowly. Subtract the center’s acceleration and both residual accelerations point away from the center along the Earth–Moon line. This explains the equilibrium pattern. Coastlines and the dynamics of water alter the tides actually observed.</p>"
    },
    {
     "body": "<p>The same Newtonian situation can be described at three levels:</p><ul><li>The source mass <i>M</i> creates a field</li></ul><span class=\"fl-display\">\\mathbf g(\\mathbf r)=-\\frac{GM}{r^2}\\hat{\\mathbf r}</span><ul><li>A test mass <i>m</i> in that field experiences</li></ul><span class=\"fl-display\">\\mathbf F=m\\mathbf g</span><ul><li>The field can be derived from a gravitational potential per unit mass</li></ul><span class=\"fl-display\">\\Phi(r)=-\\frac{GM}r,\\quad \\mathbf g=-\\nabla\\Phi</span><p>The field belongs to the environment produced by the sources; the force also depends on the chosen test body. This distinction makes the cancellation of test mass transparent. Potential is especially useful because scalar contributions add without first resolving vector directions, after which a gradient recovers the field.</p><p>For a spherically symmetric source, surfaces of constant <i>Φ</i> are spheres. The field is perpendicular to those equipotential surfaces. A fluid at equilibrium tends to arrange its free surface along an equipotential; otherwise material would flow downhill in potential.</p>",
@@ -373,8 +396,22 @@ Feynman.add('1-07', 'lessons', [
     "heading": "Quantum gravity remains open"
    },
    {
-    "body": "<ul><li>Does light bend because photons have Newtonian rest mass? No. In general relativity, light follows geodesics in curved spacetime and carries energy-momentum despite zero rest mass.</li><li>Is Newtonian gravity useless after Einstein? No. It is the leading weak-field, slow-motion approximation.</li><li>Has quantum gravity been experimentally completed? No.</li></ul>",
-    "heading": "Concept checks"
+    "body": "<p>Does light bend because photons have Newtonian rest mass?</p>",
+    "heading": "Self-check 1",
+    "kind": "check",
+    "answer": "<p>No. In general relativity, light follows geodesics in curved spacetime and carries energy-momentum despite zero rest mass.</p><p>A freely falling observer measures light moving in a straight line locally at <span class=\"fl-inline\">c</span>. Comparing those local directions along an extended path requires the spacetime geometry. In a weak solar field the total bend varies as <span class=\"fl-inline\">1/b</span>, so doubling the closest approach <span class=\"fl-inline\">b</span> roughly halves the bend.</p>"
+   },
+   {
+    "body": "<p>Is Newtonian gravity useless after Einstein?</p>",
+    "heading": "Self-check 2",
+    "kind": "check",
+    "answer": "<p>No. It is the leading weak-field, slow-motion approximation.</p><p>Two small ratios help you decide when to use it. The orbital speed must be small compared with <span class=\"fl-inline\">c</span>, and <span class=\"fl-inline\">GM/(rc^2)</span> must be small compared with one. Near Earth both conditions hold for ordinary satellites. A precise clock comparison can still resolve a tiny correction after many orbits.</p>"
+   },
+   {
+    "body": "<p>Has quantum gravity been experimentally completed?</p>",
+    "heading": "Self-check 3",
+    "kind": "check",
+    "answer": "<p>No.</p><p>A candidate theory must reproduce tested gravity at large scales and quantum predictions where those apply. Recovering both limits is an important check. Choosing among candidates would also require a measurement on which their predictions differ.</p>"
    },
    {
     "body": "<p>Far from a slowly moving, weakly gravitating source, spacetime differs only slightly from flat spacetime. One component of the metric can be written schematically in terms of the Newtonian potential:</p><span class=\"fl-display\">g_{00}\\approx-\\left(1+\\frac{2\\Phi}{c^2}\\right),\\quad\\left|\\frac\\Phi{c^2}\\right|\\ll1</span><p>In this limit, the geodesic equation for a slowly moving body reduces to</p><span class=\"fl-display\">\\mathbf a\\approx-\\nabla\\Phi</span><p>which is Newtonian gravitational acceleration. This is why Newton's theory succeeds so widely: it is not an unrelated guess but the leading approximation of the deeper relativistic description in the appropriate regime.</p><p>Two dimensionless quantities help decide whether corrections may matter:</p><span class=\"fl-display\">\\varepsilon_\\Phi=\\frac{GM}{rc^2},\\quad\\varepsilon_v=\\frac{v^2}{c^2}</span><p>If both are tiny and the required accuracy is modest, Newtonian mechanics is usually sufficient. Near a neutron star or black hole, for light propagation over precision baselines, or for nanosecond clocks, small corrections can become essential.</p><p>The Schwarzschild radius</p><span class=\"fl-display\">r_s=\\frac{2GM}{c^2}</span><p>is another strength scale. For the Sun, <i>r<sub>s</sub></i> is about <i>2.95 km</i>, while the solar radius is roughly <i>6.96×10<sup>5</sup> km</i>; the exterior solar field at the surface is weak in relativistic terms. Light-bending and Mercury effects are small but measurable because astronomy supplies long distances, repeated orbits, and precise angles.</p>",

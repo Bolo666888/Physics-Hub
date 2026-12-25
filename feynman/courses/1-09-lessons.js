@@ -57,6 +57,10 @@ Feynman.add('1-09', 'lessons', [
     "heading": "Speed is the magnitude of velocity"
    },
    {
+    "body": "<p>A radar at the origin measures range <span class=\"fl-inline\">r=|\\mathbf r|</span>. To see which component of the velocity it detects, differentiate the identity <span class=\"fl-inline\">r^2=\\mathbf r\\cdot\\mathbf r</span>. The product rule gives two identical terms.</p><span class=\"fl-display\">2r\\frac{dr}{dt}=2\\mathbf r\\cdot\\mathbf v.</span><span class=\"fl-display\">\\frac{dr}{dt}=\\hat{\\mathbf r}\\cdot\\mathbf v\\quad(r&gt;0).</span><p>A target moving at <span class=\"fl-inline\">20\\,\\mathrm{m/s}</span> at <span class=\"fl-inline\">60^\\circ</span> to the outward radial direction increases its range at just <span class=\"fl-inline\">10\\,\\mathrm{m/s}</span>. Turn the velocity until it is perpendicular to the line of sight and the range slope vanishes. To recover the full velocity from a single station you also need how fast the viewing direction changes.</p>",
+    "heading": "What the slope of a range measurement tells you"
+   },
+   {
     "body": "<p>A drone has</p><span class=\"fl-display\">\\mathbf v=(6.00\\hat{\\mathbf i}-2.00\\hat{\\mathbf j}+3.00\\hat{\\mathbf k})\\ \\mathrm{m\\,s^{-1}}</span><p>Its speed is</p><span class=\"fl-display\">v=\\sqrt{6.00^2+(-2.00)^2+3.00^2}=\\sqrt{49.0}=7.00\\ \\mathrm{m\\,s^{-1}}</span><p>Over <i>0.500 s</i>, if the velocity is constant,</p><span class=\"fl-display\">\\Delta \\mathbf r=\\mathbf v\\Delta t=(3.00\\hat{\\mathbf i}-1.00\\hat{\\mathbf j}+1.50\\hat{\\mathbf k})\\ \\mathrm m</span><p>The distance traveled is</p><span class=\"fl-display\">\\Delta s=v\\Delta t=(7.00)(0.500)=3.50\\ \\mathrm m</span><p><b>Interpretation.</b> A negative component does not make speed negative. It indicates direction along that coordinate axis.</p><p><b>Reasonableness check.</b> The displacement magnitude is <i>√(3.00<sup>2</sup>+(-1.00)<sup>2</sup>+1.50<sup>2</sup>)=3.50 m</i>, matching the distance because the path segment is straight.</p>",
     "heading": "Worked Example 4 - Vector velocity versus speed",
     "kind": "example"
