@@ -302,7 +302,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Power divided by irradiance has units <i>W/(W m<sup>−2</sup>)=m<sup>2</sup></i>.</p>",
+  "why": "<p>By definition <span class=\"fl-inline\">P_{\\rm sc}=\\sigma I_{\\rm inc}</span>. Divide the scattered power by the incident irradiance to find the units.</p><span class=\"fl-display\">[\\sigma]=\\frac{\\mathrm W}{\\mathrm{W\\,m^{-2}}}=\\mathrm{m^2}.</span><p>It is the area of incident beam carrying as much power as the particle scatters. Its value can differ from the geometric area.</p>",
   "other": {
    "A": "<p>Watts measure scattered power, the numerator of the cross-section definition.</p>",
    "B": "<p>Inverse area can describe number density per area but not a scattering cross section.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-32": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Radiation field is proportional to acceleration, and reradiated power is proportional to acceleration amplitude squared.</p>",
+  "why": "<p>In sinusoidal motion <span class=\"fl-inline\">x=x_0\\cos\\omega t</span>, differentiation twice gives the acceleration amplitude <span class=\"fl-inline\">a_0=\\omega^2 x_0</span>. The nonrelativistic radiated power is proportional to <span class=\"fl-inline\">\\langle a^2\\rangle=a_0^2/2</span>. A static displacement contributes nothing to this average.</p>",
   "other": {
    "A": "<p>Reversing displacement sign changes phase but does not alone set radiated power.</p>",
    "C": "<p>A static offset has no oscillatory acceleration and therefore does not produce this radiation.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-33": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Without damping, the ideal linear oscillator denominator vanishes at resonance, predicting an unbounded steady response outside the model's validity.</p>",
+  "why": "<p>For a damping force <span class=\"fl-inline\">-m\\gamma\\dot x</span>, the squared response has denominator</p><span class=\"fl-display\">D=(\\omega_0^2-\\omega^2)^2+\\gamma^2\\omega^2.</span><p>At resonance the first term vanishes. A positive <span class=\"fl-inline\">\\gamma</span> leaves <span class=\"fl-inline\">\\gamma^2\\omega_0^2</span>, balancing the drive with loss and giving a finite steady amplitude. An undamped resonant drive would continually add energy.</p>",
   "other": {
    "A": "<p>Damping makes the resonant response finite, not identically zero.</p>",
    "B": "<p>The denominator remains a frequency-response factor; area units come from the prefactor.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Setting <i>ω<sub>0</sub>=0</i> makes the frequency factors cancel, yielding the constant low-energy free-electron Thomson cross section.</p>",
+  "why": "<p>For a free electron with negligible drag, <span class=\"fl-inline\">ma=q_e E</span>. At fixed incident intensity the acceleration amplitude is independent of frequency, so the radiated power per unit incident intensity is constant. In the classical low-energy limit this gives</p><span class=\"fl-display\">\\sigma_T=\\frac{8\\pi}{3}r_e^2.</span>",
   "other": {
    "A": "<p>A bound oscillator far below resonance gives Rayleigh's fourth-power dependence.</p>",
    "C": "<p>A large droplet requires finite-size scattering, often Mie theory.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 13,
-  "why": "<p>For <i>ω&lt;&lt;ω<sub>0</sub></i>, the denominator is nearly constant while acceleration supplies <i>ω<sup>2</sup></i>; power and cross section scale as <i>ω<sup>4</sup></i>.</p>",
+  "why": "<p>Far below resonance the displacement amplitude is approximately <span class=\"fl-inline\">|q_e|E_0/(m\\omega_0^2)</span>. It barely changes with frequency at fixed incident field. The radiation depends on acceleration, giving</p><span class=\"fl-display\">\\sigma\\propto\\frac{\\omega^4 x_0^2}{E_0^2}\\propto\\omega^4.</span><p>The two powers of frequency from differentiating twice are squared in the power.</p>",
   "other": {
    "B": "<p>This would predict more scattering at longer wavelength, opposite the Rayleigh trend.</p>",
    "C": "<p>Frequency squared is the acceleration-amplitude dependence before radiated power is squared.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 13,
-  "why": "<p><i>σ<sub>400</sub>/σ<sub>800</sub>=(800/400)<sup>4</sup>=2<sup>4</sup>=16</i>.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">\\omega=2\\pi c/\\lambda</span> for vacuum wavelengths. The Rayleigh dependence <span class=\"fl-inline\">\\omega^4</span> puts the longer wavelength in the numerator when the shorter wavelength is on top of the cross-section ratio.</p><span class=\"fl-display\">\\frac{\\sigma_{400}}{\\sigma_{800}}=\\left(\\frac{800}{400}\\right)^4=16.</span>",
   "other": {
    "A": "<p>Two is the wavelength ratio, not its fourth power.</p>",
    "B": "<p>Four squares the wavelength ratio only once.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Rayleigh scattering preferentially redirects shorter visible wavelengths from sunlight into lines of sight away from the solar disk.</p>",
+  "why": "<p>Away from the solar disk the observer receives sunlight that air molecules have redirected. For equal incident irradiance a molecule scatters <span class=\"fl-inline\">450\\,\\mathrm{nm}</span> light about <span class=\"fl-inline\">(650/450)^4\\simeq4.35</span> times as strongly as <span class=\"fl-inline\">650\\,\\mathrm{nm}</span> light. This favors blue in the scattered spectrum.</p>",
   "other": {
    "A": "<p>Small dispersion of phase speed does not generate the diffuse blue radiance.</p>",
    "B": "<p>Atmospheric molecules reradiate energy supplied by sunlight; they are not unilluminated blue emitters in this model.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-38": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The slanted sunset path has larger atmospheric column, selectively scattering more blue from the direct beam and enriching the transmitted red-orange portion.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\mathcal N</span> be the number of molecules per unit area along the path. In the scattering model the fraction remaining in the direct beam is</p><span class=\"fl-display\">T(\\lambda)=e^{-\\mathcal N\\sigma(\\lambda)}.</span><p>Near sunset <span class=\"fl-inline\">\\mathcal N</span> grows. The larger blue cross section then makes the blue transmission fall faster than the red transmission.</p>",
   "other": {
    "B": "<p>Solar surface temperature does not undergo a daily cooling tied to an observer's horizon.</p>",
    "C": "<p>The reddening occurs in the long atmospheric path, not because vacuum changes at sunset.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Forward reradiated fields retain organized phase with the incident wave and contribute to the resultant phase velocity and refractive index.</p>",
+  "why": "<p>For a molecule at <span class=\"fl-inline\">\\mathbf r</span>, the incident and outgoing path phases combine to give a position-dependent phase <span class=\"fl-inline\">(\\mathbf k_i-\\mathbf k_s)\\cdot\\mathbf r</span>. In the exact forward direction for elastic scattering the two wave vectors agree. Contributions from many molecules can then add with a common phase and shift the phase of the incident beam.</p>",
   "other": {
    "B": "<p>Random positions cancel many off-axis cross terms, so all directions are not equivalent.</p>",
    "C": "<p>Exact backscatter is not the direction that builds the transmitted refracted wave.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-40": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Off-axis phase differences vary with random positions and molecular motion, causing pairwise cosine terms to average approximately to zero.</p>",
+  "why": "<p>Off axis the phase difference of a pair contains <span class=\"fl-inline\">(\\mathbf k_i-\\mathbf k_s)\\cdot(\\mathbf r_1-\\mathbf r_2)</span>. Motion and random positions sample many values of this phase in a sufficiently large gas sample. When the detector averages over them, the cross terms wash out and the individual intensities remain.</p>",
   "other": {
    "A": "<p>Molecules remain charged systems; phase statistics, not loss of charge, justify intensity addition.</p>",
    "C": "<p>Incident electric fields accelerate bound charges, which is the origin of scattering.</p>",

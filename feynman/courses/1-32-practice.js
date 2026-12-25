@@ -368,7 +368,8 @@ Feynman.add('1-32', 'practice', {
     "<i>m<sup>−2</sup></i>",
     "<i>W m<sup>−2</sup></i>",
     "<i>m<sup>2</sup></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
@@ -379,7 +380,8 @@ Feynman.add('1-32', 'practice', {
     "Acceleration amplitude",
     "Static position offset",
     "Detector integration time alone"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
@@ -390,7 +392,8 @@ Feynman.add('1-32', 'practice', {
     "It changes area units into power units.",
     "It removes the incident field.",
     "It prevents an unphysical divergence of the undamped response."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
@@ -401,7 +404,8 @@ Feynman.add('1-32', 'practice', {
     "A free electron with <i>ω<sub>0</sub>=0</i> in the low-energy regime",
     "A large water droplet",
     "A resonant atom with zero damping"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -412,7 +416,8 @@ Feynman.add('1-32', 'practice', {
     "<i>ω<sup>−4</sup></i>.",
     "<i>ω<sup>2</sup></i>.",
     "<i>ω<sup>0</sup></i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -423,7 +428,8 @@ Feynman.add('1-32', 'practice', {
     "<i>4</i> times",
     "<i>8</i> times",
     "<i>16</i> times"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
@@ -434,7 +440,8 @@ Feynman.add('1-32', 'practice', {
     "Air emits blue light without illumination.",
     "Molecular scattering sends shorter wavelengths preferentially into sideward views.",
     "Red light cannot enter the atmosphere."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -445,7 +452,8 @@ Feynman.add('1-32', 'practice', {
     "The Sun's surface suddenly cools each evening.",
     "Vacuum changes the solar spectrum at the horizon.",
     "Blue photons slow down and arrive later."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
@@ -456,7 +464,8 @@ Feynman.add('1-32', 'practice', {
     "Every direction equally",
     "Only exact backscatter",
     "A direction along the electron's oscillation axis"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
@@ -467,7 +476,8 @@ Feynman.add('1-32', 'practice', {
     "Random positions and motion make pairwise cross terms average away.",
     "Every molecule has zero acceleration.",
     "The gas becomes a perfect crystal."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
