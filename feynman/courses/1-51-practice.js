@@ -677,7 +677,8 @@ Feynman.add('1-51', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Deep-water particle motion",
-   "prompt": "<p>Consider a small-amplitude deep-water gravity wave <i>y=Acos(kx-ω t)</i>.</p><p><b>(a) (3 points)</b> Describe horizontal and vertical parcel motions near the surface and their phase relation.</p><p><b>(b) (3 points)</b> Explain why motion amplitude decays approximately as <i>e<sup>kz</sup></i> for <i>z&lt;0</i>, and compare short and long waves.</p><p><b>(c) (3 points)</b> Distinguish parcel velocity, phase velocity, and net Stokes drift.</p><p><b>(d) (3 points)</b> Explain why incompressibility rules out a purely vertical parcel motion for the surface pattern.</p>"
+   "prompt": "<p>Consider a small-amplitude deep-water gravity wave <i>y=Acos(kx-ω t)</i>.</p><p><b>(a) (3 points)</b> Describe horizontal and vertical parcel motions near the surface and their phase relation.</p><p><b>(b) (3 points)</b> Explain why motion amplitude decays approximately as <i>e<sup>kz</sup></i> for <i>z&lt;0</i>, and compare short and long waves.</p><p><b>(c) (3 points)</b> Distinguish parcel velocity, phase velocity, and net Stokes drift.</p><p><b>(d) (3 points)</b> Explain why incompressibility rules out a purely vertical parcel motion for the surface pattern.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
@@ -707,19 +708,22 @@ Feynman.add('1-51', 'practice', {
    "id": "FRQ-18",
    "page": 18,
    "title": "Why a boat wake is not one cone",
-   "prompt": "<p>A boat moves steadily through deep water and generates a stationary pattern in its own frame.</p><p><b>(a) (3 points)</b> State the phase-matching idea required for a crest pattern to remain attached to the moving source.</p><p><b>(b) (3 points)</b> Explain the separate role of group velocity in locating energy.</p><p><b>(c) (3 points)</b> Use the dependence <i>v<sub>p</sub> ∝ √(λ)</i> to explain why multiple wavelengths and angles contribute.</p><p><b>(d) (3 points)</b> Compare the result with an ideal nondispersive acoustic Mach cone and name two real effects omitted from the ideal water model.</p>"
+   "prompt": "<p>A boat moves steadily through deep water and generates a stationary pattern in its own frame.</p><p><b>(a) (3 points)</b> State the phase-matching idea required for a crest pattern to remain attached to the moving source.</p><p><b>(b) (3 points)</b> Explain the separate role of group velocity in locating energy.</p><p><b>(c) (3 points)</b> Use the dependence <i>v<sub>p</sub> ∝ √(λ)</i> to explain why multiple wavelengths and angles contribute.</p><p><b>(d) (3 points)</b> Compare the result with an ideal nondispersive acoustic Mach cone and name two real effects omitted from the ideal water model.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Classifying an unknown wave experiment",
-   "prompt": "<p>A pulsed source travels through a medium. Measurements show: source speed <i>250 m/s</i>; long-wave phase speed <i>200 m/s</i>; packet speed <i>160 m/s</i>; and increasingly steep compressions at high amplitude.</p><p><b>(a) (3 points)</b> Calculate a long-wave Mach number and ideal cone half-angle.</p><p><b>(b) (3 points)</b> Identify the evidence for dispersion and for nonlinearity.</p><p><b>(c) (3 points)</b> Predict whether a detector should use phase or group speed for packet arrival and calculate arrival time over <i>800 m</i>.</p><p><b>(d) (3 points)</b> State why one cone angle may be inadequate for a broadband, high-amplitude pulse and propose two additional measurements.</p>"
+   "prompt": "<p>A pulsed source moves at <span class=\"fl-inline\">250\\,\\mathrm{m/s}</span>. In one long-wavelength band, a weak narrow packet travels at <span class=\"fl-inline\">160\\,\\mathrm{m/s}</span> while its crests move at <span class=\"fl-inline\">200\\,\\mathrm{m/s}</span>. With the initial shape fixed, increasing the amplitude makes the normalized compression front steepen more rapidly as it propagates.</p><p><b>(a) (3 points)</b> Calculate a long-wave Mach number and ideal cone half-angle.</p><p><b>(b) (3 points)</b> Identify the evidence for dispersion and for nonlinearity.</p><p><b>(c) (3 points)</b> Predict whether a detector should use phase or group speed for packet arrival and calculate arrival time over <i>800 m</i>.</p><p><b>(d) (3 points)</b> State why one cone angle may be inadequate for a broadband, high-amplitude pulse and propose two additional measurements.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Synthesis and model audit",
-   "prompt": "<p>A student claims: \"Every wave moves material at its wave speed; all shocks conserve entropy; solids and fluids each have one sound speed; and longer water waves always travel slower.\"</p><p><b>(a) (3 points)</b> Correct the statement about pattern and material motion using one chapter example.</p><p><b>(b) (3 points)</b> Correct the shock statement using conservation and irreversibility.</p><p><b>(c) (3 points)</b> Correct the sound-speed statement using moduli and polarization.</p><p><b>(d) (3 points)</b> Correct the water-wave statement by comparing deep- and shallow-water limits, and give a compact regime-selection checklist.</p>"
+   "prompt": "<p>A student claims: \"Every wave moves material at its wave speed; all shocks conserve entropy; solids and fluids each have one sound speed; and longer water waves always travel slower.\"</p><p><b>(a) (3 points)</b> Correct the statement about pattern and material motion using one chapter example.</p><p><b>(b) (3 points)</b> Correct the shock statement using conservation and irreversibility.</p><p><b>(c) (3 points)</b> Correct the sound-speed statement using moduli and polarization.</p><p><b>(d) (3 points)</b> Correct the water-wave statement by comparing deep- and shallow-water limits, and give a compact regime-selection checklist.</p>",
+   "section": "4"
   }
  ],
  "reference": "<p>Use <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span> and <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span> unless stated otherwise. The Mach angle is the cone’s half-angle measured from the line of motion.</p>"
