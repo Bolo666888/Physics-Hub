@@ -723,19 +723,22 @@ Feynman.add('3-12', 'practice', {
    "id": "FRQ-18",
    "page": 18,
    "title": "Singlet rotation proof",
-   "prompt": "<p>The antisymmetric state is subjected to one common spin rotation.</p><p><b>(a) (3 points)</b> Apply the same general spinor rotation U to both factors of <i>(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i> and expand all product terms.</p><p><b>(b) (3 points)</b> Show explicitly that the ++ and -- coefficients cancel and that the remaining antisymmetric coefficient is ad-bc.</p><p><b>(c) (3 points)</b> Use unitarity and unit determinant for a proper spin rotation to prove that the singlet ray is unchanged.</p><p><b>(d) (3 points)</b> Replace the common rotation by two different local rotations. Explain algebraically why triplet components can then appear.</p>"
+   "prompt": "<p>The antisymmetric state is subjected to one common spin rotation.</p><p><b>(a) (3 points)</b> Apply the same general spinor rotation U to both factors of <i>(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i> and expand all product terms.</p><p><b>(b) (3 points)</b> Show explicitly that the ++ and -- coefficients cancel and that the remaining antisymmetric coefficient is ad-bc.</p><p><b>(c) (3 points)</b> Use unitarity and unit determinant for a proper spin rotation to prove that the singlet ray is unchanged.</p><p><b>(d) (3 points)</b> Replace the common rotation by two different local rotations. Explain algebraically why triplet components can then appear.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 19,
    "title": "Representation decomposition",
-   "prompt": "<p>The four-dimensional product representation is to be decomposed under rotations.</p><p><b>(a) (3 points)</b> Construct <i>P<sub>T</sub>=(I+P)/2</i> and <i>P<sub>S</sub>=(I-P)/2</i>, and verify Hermiticity, idempotence, orthogonality, and completeness.</p><p><b>(b) (3 points)</b> Use the traces of the two projectors to obtain the dimensions of the triplet and singlet sectors.</p><p><b>(c) (3 points)</b> Express the zero-field Hamiltonian as <i>H=AP<sub>T</sub>-3AP<sub>S</sub></i> and recover all four energies.</p><p><b>(d) (3 points)</b> Give one explicit unequal local perturbation that mixes singlet and triplet-zero while preserving total z projection, and explain why total spin then ceases to label energy.</p>"
+   "prompt": "<p>The four-dimensional product representation is to be decomposed under rotations.</p><p><b>(a) (3 points)</b> Construct <i>P<sub>T</sub>=(I+P)/2</i> and <i>P<sub>S</sub>=(I-P)/2</i>, and verify Hermiticity, idempotence, orthogonality, and completeness.</p><p><b>(b) (3 points)</b> Use the traces of the two projectors to obtain the dimensions of the triplet and singlet sectors.</p><p><b>(c) (3 points)</b> Express the zero-field Hamiltonian as <i>H=AP<sub>T</sub>-3AP<sub>S</sub></i> and recover all four energies.</p><p><b>(d) (3 points)</b> Give one explicit unequal local perturbation that mixes singlet and triplet-zero while preserving total z projection, and explain why total spin then ceases to label energy.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Complete spectrum audit",
-   "prompt": "<p>An experimental plot contains four hyperfine-Zeeman branches.</p><p><b>(a) (3 points)</b> Classify the four hyperfine-Zeeman branches as two parallel straight branches and two mixed square-root branches, stating their limiting state characters.</p><p><b>(b) (3 points)</b> Write all four exact energies in terms of A, <i>μ</i>, <i>μ<sub>p</sub></i>, and B.</p><p><b>(c) (3 points)</b> Audit the spectrum by checking its trace, its B=0 degeneracies, its field-reversal symmetry, and the nonzero mixed minimum gap.</p><p><b>(d) (3 points)</b> List the additional quantities needed to predict observed line intensities and widths, beyond the four energy functions alone.</p>"
+   "prompt": "<p>An experimental plot contains four hyperfine-Zeeman branches.</p><p><b>(a) (3 points)</b> Classify the four hyperfine-Zeeman branches as two parallel straight branches and two mixed square-root branches, stating their limiting state characters.</p><p><b>(b) (3 points)</b> Write all four exact energies in terms of A, <i>μ</i>, <i>μ<sub>p</sub></i>, and B.</p><p><b>(c) (3 points)</b> Audit the spectrum by checking its trace, its B=0 degeneracies, its field-reversal symmetry, and the nonzero mixed minimum gap.</p><p><b>(d) (3 points)</b> List the additional quantities needed to predict observed line intensities and widths, beyond the four energy functions alone.</p>",
+   "section": "4"
   }
  ]
 });
