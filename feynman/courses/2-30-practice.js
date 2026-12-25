@@ -709,31 +709,36 @@ Feynman.add('2-30', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Burgers-vector construction",
-   "prompt": "<p>A step circuit encloses an edge dislocation.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>An edge dislocation runs along <span class=\"fl-inline\">z</span>. A closed circuit in the distorted crystal is copied step by step onto an ideal lattice of spacing <span class=\"fl-inline\">a</span>. The copy ends at <span class=\"fl-inline\">(-a,0,0)</span> relative to its start.</p><p><b>(a) (3 points)</b> State a convention for the closure vector and describe the reference test.</p><p><b>(b) (3 points)</b> Find <span class=\"fl-inline\">\\mathbf b</span> using the vector from the copied endpoint to its start.</p><p><b>(c) (3 points)</b> Why does smooth reshaping of the circuit leave the result unchanged if it crosses no defect?</p><p><b>(d) (3 points)</b> What would be different for a pure screw dislocation on the same line?</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Precipitation strengthening",
-   "prompt": "<p>Small hard particles are dispersed through a metal.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>A straight dislocation is pinned at hard particles a distance <span class=\"fl-inline\">L</span> apart. Model its line tension as <span class=\"fl-inline\">T</span> and let <span class=\"fl-inline\">b</span> be the magnitude of the Burgers vector. The applied shear stress <span class=\"fl-inline\">\\tau</span> exerts force <span class=\"fl-inline\">\\tau b</span> per unit length.</p><p><b>(a) (3 points)</b> Explain why particles obstruct slip.</p><p><b>(b) (3 points)</b> Balance forces on a circular arc of radius <span class=\"fl-inline\">R</span> to find the stress maintaining it.</p><p><b>(c) (3 points)</b> Estimate the stress for a semicircle between the pins and check its units.</p><p><b>(d) (3 points)</b> How does coarsening that doubles <span class=\"fl-inline\">L</span> affect this estimate? State an alternative mechanism for small particles.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Work hardening and recovery",
-   "prompt": "<p>A copper sample is cold worked and then annealed.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>A copper sample is cold worked, then annealed. Use the estimate <span class=\"fl-inline\">\\Delta\\tau=\\alpha G b\\sqrt{\\rho_d}</span> for extra flow stress, with dislocation length per volume <span class=\"fl-inline\">\\rho_d</span>.</p><p><b>(a) (3 points)</b> Explain the physical origin of cold-work hardening.</p><p><b>(b) (3 points)</b> Predict the change in <span class=\"fl-inline\">\\Delta\\tau</span> if cold work multiplies <span class=\"fl-inline\">\\rho_d</span> by nine.</p><p><b>(c) (3 points)</b> Distinguish recovery from recrystallization and predict the strength trend.</p><p><b>(d) (3 points)</b> What other structural change could occur during a long hot anneal? Suggest how to distinguish it experimentally.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Screw-dislocation spiral growth",
-   "prompt": "<p>A growing face contains a screw dislocation normal to the surface.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>A screw dislocation reaches a growing crystal face at right angles. Its Burgers vector has signed normal component <span class=\"fl-inline\">b</span>.</p><p><b>(a) (3 points)</b> Describe the height change around the core.</p><p><b>(b) (3 points)</b> Use <span class=\"fl-inline\">h(\\phi)=b\\phi/(2\\pi)</span> on one unwrapped sheet to calculate the change over a quarter-turn and a full turn.</p><p><b>(c) (3 points)</b> Why can growth proceed at weak supersaturation without repeatedly nucleating islands?</p><p><b>(d) (3 points)</b> What changes if supersaturation rises substantially or the sign of <span class=\"fl-inline\">b</span> reverses?</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Bubble-raft analog audit",
-   "prompt": "<p>A two-dimensional bubble raft displays grain boundaries and moving dislocations.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>A two-dimensional bubble raft displays grains, boundaries and mobile dislocations under shear.</p><p><b>(a) (3 points)</b> Map three visible features to their proposed atomic analogues.</p><p><b>(b) (3 points)</b> Describe an observation that would separate coherent shear from slip carried by a dislocation.</p><p><b>(c) (3 points)</b> Which conclusions transfer to metals and which quantitative ones require a different model?</p><p><b>(d) (3 points)</b> Compare with a three-dimensional colloidal crystal studied by particle tracking.</p>",
+   "section": "9"
   }
  ]
 });
