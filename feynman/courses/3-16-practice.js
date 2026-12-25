@@ -123,112 +123,122 @@ Feynman.add('3-16', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Which statement defines <i>δ(x-a)</i>?</p>",
+   "prompt": "<p>Which identity defines the Dirac distribution <span class=\"fl-inline\">\\delta(x-a)</span> on the real line for smooth test functions?</p>",
    "choices": [
-    "It is an ordinary function equal to infinity only at <i>a</i>.",
-    "Its integral is zero because one point has zero width.",
-    "It is a normalizable wavefunction whose square is always meaningful.",
-    "<i>∫ f(x)δ(x-a)dx=f(a)</i> for suitable test functions."
-   ]
+    "<span class=\"fl-inline\">\\int f(x)\\delta(x-a)\\,dx=f'(a)</span>",
+    "<span class=\"fl-inline\">\\int f(x)\\delta(x-a)\\,dx=0</span>",
+    "<span class=\"fl-inline\">\\int f(x)\\delta(x-a)\\,dx=f(-a)</span>",
+    "<span class=\"fl-inline\">\\int f(x)\\delta(x-a)\\,dx=f(a)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>What does ⟨ <i>x'|x</i>⟩<i>=δ(x-x')</i> mean?</p>",
+   "prompt": "<p>What does <span class=\"fl-inline\">\\langle x'|x\\rangle=\\delta(x-x')</span> express?</p>",
    "choices": [
-    "Each ket has ordinary finite norm one at an exact point.",
-    "The two positions have equal probability in every state.",
-    "The delta is the physical detector response of every apparatus.",
-    "Exact position basis kets are orthogonal in the distributional continuous-basis sense."
-   ]
+    "Each exact position ket has a finite norm of one.",
+    "Different positions have equal probability for every preparation.",
+    "Every detector has zero spatial width.",
+    "The basis has distributional orthogonality under position integration."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What are the units of <i>δ(x)</i>?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">x</span> is a length, what are the units of <span class=\"fl-inline\">\\delta(x)</span>?</p>",
    "choices": [
-    "Dimensionless.",
-    "<i>L<sup>−1</sup></i>.",
-    "<i>L</i>.",
-    "<i>L<sup>−1/2</sup></i>."
-   ]
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">L^{-1}</span>",
+    "<span class=\"fl-inline\">L</span>",
+    "<span class=\"fl-inline\">L^{-1/2}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Which expression represents three-dimensional position orthogonality?</p>",
+   "prompt": "<p>In Cartesian coordinates which expression represents <span class=\"fl-inline\">\\langle\\mathbf r'|\\mathbf r\\rangle</span> for a continuous position basis?</p>",
    "choices": [
-    "A single dimensionless Kronecker delta for continuous vectors.",
-    "<i>δ(x+y+z)</i> independent of the primed point.",
-    "⟨ <b><i>r</i></b> <i>'|</i> <b><i>r</i></b> ⟩<i>=δ(x-x')δ(y-y')δ(z-z')</i>.",
-    "One ordinary Gaussian with unspecified width."
-   ]
+    "<span class=\"fl-inline\">\\delta(x-x')+\\delta(y-y')+\\delta(z-z')</span>",
+    "<span class=\"fl-inline\">\\delta(x+y+z-x'-y'-z')</span>",
+    "<span class=\"fl-inline\">\\delta(x-x')\\delta(y-y')\\delta(z-z')</span>",
+    "<span class=\"fl-inline\">\\delta(r-r')</span> with <span class=\"fl-inline\">r=|\\mathbf r|</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>What is the correct configuration space for two particles in three dimensions?</p>",
+   "prompt": "<p>How many continuous position coordinates describe a joint state of two particles moving freely in three spatial dimensions?</p>",
    "choices": [
-    "One three-dimensional point shared by both particles.",
-    "Twelve-dimensional because amplitudes are complex.",
-    "Two unrelated wavefunctions that can never be correlated.",
-    "Six-dimensional, with coordinates <i>(</i> <b><i>r</i></b><i><sub>1</sub>,</i> <b><i>r</i></b><i><sub>2</sub>)</i>."
-   ]
+    "Three, the center-of-mass coordinates alone.",
+    "Twelve, because the amplitude is complex.",
+    "Nine, since the separation is an additional independent vector.",
+    "Six, given by <span class=\"fl-inline\">\\mathbf r_1,\\mathbf r_2</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>When is <i>ψ(x<sub>1</sub>,x<sub>2</sub>)</i> an independent product state?</p>",
+   "prompt": "<p>When is a normalized pure state <span class=\"fl-inline\">\\psi(x_1,x_2)</span> of two distinguishable particles a product state?</p>",
    "choices": [
-    "Whenever its joint density is normalized.",
-    "Whenever the particles are far apart at one instant.",
-    "For every solution of a linear Schrödinger equation.",
-    "When it can be written <i>φ(x<sub>1</sub>)χ(x<sub>2</sub>)</i> up to particle-symmetry requirements."
-   ]
+    "Whenever its joint probability integrates to one.",
+    "Whenever the particles have disjoint position ranges.",
+    "Whenever the evolution equation is linear.",
+    "When it can be written as <span class=\"fl-inline\">\\phi(x_1)\\chi(x_2)</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>How does a local potential appear in the Hamiltonian kernel?</p>",
+   "prompt": "<p>Which kernel gives a local multiplication operator <span class=\"fl-inline\">V</span> in the position basis?</p>",
    "choices": [
-    "It couples every <i>x</i> equally to every <i>x'</i>.",
-    "⟨ <i>x|V|x'</i>⟩<i>=V(x)δ(x-x')</i>.",
-    "It differentiates the wavefunction twice by itself.",
-    "It is a probability density rather than an energy operator."
-   ]
+    "<span class=\"fl-inline\">V(x)</span> with no position delta",
+    "<span class=\"fl-inline\">V(x)\\delta(x-x')</span>",
+    "<span class=\"fl-inline\">V(x)\\partial_x^2\\delta(x-x')</span>",
+    "<span class=\"fl-inline\">V(x)\\delta(x+x')</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>What sign does the one-dimensional kinetic operator have?</p>",
+   "prompt": "<p>For a nonrelativistic particle of mass <span class=\"fl-inline\">m&gt;0</span>, which position-space operator represents <span class=\"fl-inline\">p^2/(2m)</span> on a line?</p>",
    "choices": [
-    "<i>-</i>ℏ<i><sup>2</sup>∂<sub>x</sub><sup>2</sup>/(2m)</i>.",
-    "<i>+</i>ℏ<i><sup>2</sup>∂<sub>x</sub><sup>2</sup>/(2m)</i>.",
-    "<i>-i</i>ℏ<i>∂<sub>x</sub><sup>2</sup></i> with no mass.",
-    "A sign chosen separately for each state."
-   ]
+    "<span class=\"fl-inline\">-\\hbar^2\\partial_x^2/(2m)</span>",
+    "<span class=\"fl-inline\">+\\hbar^2\\partial_x^2/(2m)</span>",
+    "<span class=\"fl-inline\">-i\\hbar\\partial_x</span>",
+    "<span class=\"fl-inline\">-\\hbar^2\\partial_x^2/m</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>What time dependence belongs to a stationary energy <i>E</i>?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">i\\hbar\\partial_t\\psi=H\\psi</span>, which factor evolves an eigenstate of energy <span class=\"fl-inline\">E</span> from time zero?</p>",
    "choices": [
-    "<span class=\"fl-inline\">e^{+Et/\\hbar}</span> with exponential growth.",
-    "<span class=\"fl-inline\">e^{-ixt/\\hbar}</span>.",
-    "<span class=\"fl-inline\">e^{-iEt/\\hbar}</span>.",
-    "A real cosine only for every state."
-   ]
+    "<span class=\"fl-inline\">e^{Et/\\hbar}</span>",
+    "<span class=\"fl-inline\">e^{iEt/\\hbar}</span>",
+    "<span class=\"fl-inline\">e^{-iEt/\\hbar}</span>",
+    "<span class=\"fl-inline\">\\cos(Et/\\hbar)</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>For constant <i>V&gt;E</i>, what kind of stationary spatial solution occurs?</p>",
+   "prompt": "<p>What is the stationary spatial behavior in a region of constant potential <span class=\"fl-inline\">V&gt;E</span>?</p>",
    "choices": [
-    "Oscillations with real wave number <i>√(2m(V-E))/</i>ℏ.",
-    "Exponential or evanescent solutions with decay constant <i>√(2m(V-E))/</i>ℏ.",
-    "The wavefunction is identically zero throughout the region.",
-    "A time-growing solution required by energy conservation."
-   ]
+    "Oscillations with real wave number <span class=\"fl-inline\">\\sqrt{2m(V-E)}/\\hbar</span>.",
+    "Exponentials with inverse length <span class=\"fl-inline\">\\sqrt{2m(V-E)}/\\hbar</span>.",
+    "Identically zero amplitude throughout the region.",
+    "A linear function of position."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",

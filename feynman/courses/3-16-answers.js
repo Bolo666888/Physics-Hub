@@ -102,101 +102,101 @@ Feynman.add('3-16', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The delta is a distribution characterized by its action under integration and unit total weight. Deeper check: Approximate the delta by a normalized narrow Gaussian.</p>",
+  "why": "<p>A delta distribution is specified by its integral against a test function. One approximation of width <span class=\"fl-inline\">s</span> is</p><span class=\"fl-display\">g_s(x)=\\frac{e^{-(x-a)^2/(2s^2)}}{\\sqrt{2\\pi}s}.</span><p>Its total area is one. With <span class=\"fl-inline\">u=(x-a)/s</span>, the weighted average of <span class=\"fl-inline\">f(a+su)</span> tends to <span class=\"fl-inline\">f(a)</span> as <span class=\"fl-inline\">s\\to0^+</span>.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"It is an ordinary function equal to infinity only at <i>a</i>.\" Evaluating delta sifting and scaling with its units and boundary conditions produces \"<i>∫ f(x)δ(x-a)dx=f(a)</i> for suitable test functions.\"</p>",
-   "B": "<p>The mechanism proposed in \"Its integral is zero because one point has zero width\" does not follow from delta sifting and scaling: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"<i>∫ f(x)δ(x-a)dx=f(a)</i> for suitable test functions.\"</p>",
-   "C": "<p>The absolute claim \"It is a normalizable wavefunction whose square is always meaningful\" extends beyond the stated model. Delta sifting and scaling supports only the restricted conclusion \"<i>∫ f(x)δ(x-a)dx=f(a)</i> for suitable test functions.\"</p>"
+   "A": "<p>A derivative of the test function comes from a derivative of the delta, with a sign set by integration by parts.</p>",
+   "B": "<p>A smooth function equal to one near <span class=\"fl-inline\">a</span> has a unit integral against this distribution.</p>",
+   "C": "<p>The argument <span class=\"fl-inline\">x-a</span> vanishes at <span class=\"fl-inline\">a</span>. The reflected evaluation would require <span class=\"fl-inline\">x+a</span>.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Continuous labels require delta normalization so completeness and coefficient extraction work under integration. Deeper check: Compare box-normalized and delta-normalized plane waves.</p>",
+  "why": "<p>Exact position kets are generalized basis states. Expanding a packet gives</p><span class=\"fl-display\">\\langle x'|\\psi\\rangle=\\int\\delta(x'-x)\\psi(x)\\,dx</span><span class=\"fl-display\">=\\psi(x').</span><p>Likewise, plane waves normalized to one in a finite periodic box have Kronecker overlaps. The continuum convention here uses <span class=\"fl-inline\">2\\pi\\hbar\\delta(p-p')</span> instead.</p>",
   "other": {
-   "A": "<p>The mechanism proposed in \"Each ket has ordinary finite norm one at an exact point\" does not follow from continuous-basis orthogonality: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Exact position basis kets are orthogonal in the distributional continuous-basis sense.\"</p>",
-   "B": "<p>The statement \"The two positions have equal probability in every state\" mishandles measure or normalization. With continuous-basis orthogonality, the normalized and dimensionally consistent result is \"Exact position basis kets are orthogonal in the distributional continuous-basis sense.\"</p>",
-   "C": "<p>The statement \"The delta is the physical detector response of every apparatus\" mishandles measure or normalization. With continuous-basis orthogonality, the normalized and dimensionally consistent result is \"Exact position basis kets are orthogonal in the distributional continuous-basis sense.\"</p>"
+   "A": "<p>Evaluating a delta at zero is not a finite norm calculation. Ordinary unit normalization applies to suitable packets.</p>",
+   "B": "<p>A packet's coefficients determine the probabilities and can vary strongly across position.</p>",
+   "C": "<p>Basis normalization does not specify how a finite detector averages the density.</p>"
   }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Its integral against <i>dx</i> is dimensionless and equals one. Deeper check: Find units in momentum space.</p>",
+  "why": "<p>The identity <span class=\"fl-inline\">\\int\\delta(x)\\,dx=1</span> requires the delta to cancel the length measure. Equivalently, <span class=\"fl-inline\">\\delta(ax)=\\delta(x)/|a|</span> for nonzero real scale <span class=\"fl-inline\">a</span>. A momentum delta has units of inverse momentum because it is integrated against <span class=\"fl-inline\">dp</span>.</p>",
   "other": {
-   "A": "<p>The mechanism proposed in \"Dimensionless\" does not follow from delta normalization and dimensionality: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"<i>L<sup>−1</sup></i>.\"</p>",
-   "C": "<p>Substitution exposes the algebraic error in \"<i>L</i>.\" Evaluating delta normalization and dimensionality with its units and boundary conditions produces \"<i>L<sup>−1</sup></i>.\"</p>",
-   "D": "<p>Substitution exposes the algebraic error in \"<i>L<sup>−1/2</sup></i>.\" Evaluating delta normalization and dimensionality with its units and boundary conditions produces \"<i>L<sup>−1</sup></i>.\"</p>"
+   "A": "<p>The integrated weight is dimensionless. The integrand must compensate the units of <span class=\"fl-inline\">dx</span>.</p>",
+   "C": "<p>Multiplication by <span class=\"fl-inline\">dx</span> would then give area.</p>",
+   "D": "<p>This is the dimension of a normalizable one-dimensional position wavefunction, whose squared modulus is the density.</p>"
   }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The product delta sifts all three Cartesian coordinates and is also written <i>δ<sup>3</sup>(</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>')</i>. Deeper check: Write the radial delta consistent with spherical integration.</p>",
+  "why": "<p>The three independent deltas pick out <span class=\"fl-inline\">x',y',z'</span> successively in a volume integral. In spherical coordinates with <span class=\"fl-inline\">r'&gt;0</span>, the same distribution takes the form</p><span class=\"fl-display\">\\delta^{(3)}(\\mathbf r-\\mathbf r')=\\frac{\\delta(r-r')}{r^2}\\delta_\\Omega(\\Omega,\\Omega').</span><p>The angular delta has unit weight under <span class=\"fl-inline\">d\\Omega</span> and the radial denominator cancels the Jacobian <span class=\"fl-inline\">r^2</span>.</p>",
   "other": {
-   "A": "<p>The statement \"A single dimensionless Kronecker delta for continuous vectors\" mishandles measure or normalization. With three-dimensional completeness and measure, the normalized and dimensionally consistent result is \"⟨ <b><i>r</i></b> <i>'|</i> <b><i>r</i></b> ⟩<i>=δ(x-x')δ(y-y')δ(z-z')</i>.\"</p>",
-   "B": "<p>The statement \"<i>δ(x+y+z)</i> independent of the primed point\" mishandles measure or normalization. With three-dimensional completeness and measure, the normalized and dimensionally consistent result is \"⟨ <b><i>r</i></b> <i>'|</i> <b><i>r</i></b> ⟩<i>=δ(x-x')δ(y-y')δ(z-z')</i>.\"</p>",
-   "D": "<p>The mechanism proposed in \"One ordinary Gaussian with unspecified width\" does not follow from three-dimensional completeness and measure: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"⟨ <b><i>r</i></b> <i>'|</i> <b><i>r</i></b> ⟩<i>=δ(x-x')δ(y-y')δ(z-z')</i>.\"</p>"
+   "A": "<p>A sum constrains only one coordinate at a time and has units of inverse length instead of inverse volume.</p>",
+   "B": "<p>This imposes a single plane constraint and leaves two independent coordinates free.</p>",
+   "D": "<p>Fixing the radius alone leaves every direction on a sphere available.</p>"
   }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 8,
-  "why": "<p>A joint amplitude assigns one complex number to every simultaneous pair of positions, requiring six real coordinate labels. Deeper check: Contrast conditional and marginal distributions.</p>",
+  "why": "<p>A pair of positions requires three coordinates for each particle. The joint density <span class=\"fl-inline\">|\\psi(\\mathbf r_1,\\mathbf r_2)|^2</span> lives on this six-dimensional configuration space. Integrating out <span class=\"fl-inline\">\\mathbf r_2</span> gives a marginal for particle one. Fixing the second result and dividing the joint density by its nonzero marginal gives a conditional density.</p>",
   "other": {
-   "A": "<p>The mechanism proposed in \"One three-dimensional point shared by both particles\" does not follow from multiparticle configuration-space probability: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Six-dimensional, with coordinates <i>(</i> <b><i>r</i></b><i><sub>1</sub>,</i> <b><i>r</i></b><i><sub>2</sub>)</i>.\"</p>",
-   "B": "<p>The mechanism proposed in \"Twelve-dimensional because amplitudes are complex\" does not follow from multiparticle configuration-space probability: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Six-dimensional, with coordinates <i>(</i> <b><i>r</i></b><i><sub>1</sub>,</i> <b><i>r</i></b><i><sub>2</sub>)</i>.\"</p>",
-   "C": "<p>The absolute claim \"Two unrelated wavefunctions that can never be correlated\" extends beyond the stated model. Multiparticle configuration-space probability supports only the restricted conclusion \"Six-dimensional, with coordinates <i>(</i> <b><i>r</i></b><i><sub>1</sub>,</i> <b><i>r</i></b><i><sub>2</sub>)</i>.\"</p>"
+   "A": "<p>The center of mass leaves the relative position undetermined.</p>",
+   "B": "<p>The complex value assigned to a configuration does not double the number of independent input coordinates.</p>",
+   "C": "<p>The separation is already determined by the difference of the two position vectors.</p>"
   }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Factorization is a special rank-one structure. Normalization and linearity alone do not guarantee it. Deeper check: Give a separability check for a sampled amplitude table.</p>",
+  "why": "<p>A product state gives a sampled amplitude array <span class=\"fl-inline\">M_{ij}=\\phi(x_i)\\chi(y_j)</span> with rank one. Any two rows must therefore obey</p><span class=\"fl-display\">M_{ij}M_{kl}-M_{il}M_{kj}=0</span><p>for every pair of columns. A single nonzero minor rules out a product. A finite sample that passes this test cannot by itself establish factorization everywhere.</p>",
   "other": {
-   "A": "<p>The statement \"Whenever its joint density is normalized\" mishandles measure or normalization. With factorization versus entanglement, the normalized and dimensionally consistent result is \"When it can be written <i>φ(x<sub>1</sub>)χ(x<sub>2</sub>)</i> up to particle-symmetry requirements.\"</p>",
-   "B": "<p>The absolute claim \"Whenever the particles are far apart at one instant\" extends beyond the stated model. Factorization versus entanglement supports only the restricted conclusion \"When it can be written <i>φ(x<sub>1</sub>)χ(x<sub>2</sub>)</i> up to particle-symmetry requirements.\"</p>",
-   "C": "<p>The absolute claim \"For every solution of a linear Schrödinger equation\" extends beyond the stated model. Factorization versus entanglement supports only the restricted conclusion \"When it can be written <i>φ(x<sub>1</sub>)χ(x<sub>2</sub>)</i> up to particle-symmetry requirements.\"</p>"
+   "A": "<p>Entangled states also have unit norm.</p>",
+   "B": "<p>Separated regions can support correlated superpositions of different local wave packets.</p>",
+   "C": "<p>A linear equation permits sums of product states, which need not be products themselves.</p>"
   }
  },
  "MCQ-17": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The delta collapses the kernel integral to multiplication by <i>V(x)ψ(x)</i>. Deeper check: State the Hermiticity condition on <i>W</i>.</p>",
+  "why": "<p>A local scalar potential acts by multiplication. In kernel notation,</p><span class=\"fl-display\">\\int V(x)\\delta(x-x')\\psi(x')\\,dx'</span><span class=\"fl-display\">=V(x)\\psi(x).</span><p>For a general Hermitian kernel <span class=\"fl-inline\">W(x,x')=W^*(x',x)</span>, which requires a real <span class=\"fl-inline\">V</span> in this local case.</p>",
   "other": {
-   "A": "<p>The absolute claim \"It couples every <i>x</i> equally to every <i>x'</i>\" extends beyond the stated model. Hamiltonian kernels and locality supports only the restricted conclusion \"⟨ <i>x|V|x'</i>⟩<i>=V(x)δ(x-x')</i>.\"</p>",
-   "C": "<p>The mechanism proposed in \"It differentiates the wavefunction twice by itself\" does not follow from Hamiltonian kernels and locality: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"⟨ <i>x|V|x'</i>⟩<i>=V(x)δ(x-x')</i>.\"</p>",
-   "D": "<p>The statement \"It is a probability density rather than an energy operator\" mishandles measure or normalization. With Hamiltonian kernels and locality, the normalized and dimensionally consistent result is \"⟨ <i>x|V|x'</i>⟩<i>=V(x)δ(x-x')</i>.\"</p>"
+   "A": "<p>Integration would sample the integral of the state over all positions.</p>",
+   "C": "<p>Differentiating the kernel twice brings in a second derivative of the wavefunction.</p>",
+   "D": "<p>This evaluates the packet at the reflected coordinate <span class=\"fl-inline\">-x</span>.</p>"
   }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Acting on <i>e<sup>ikx</sup></i>, the negative second derivative gives the positive kinetic energy ℏ<i><sup>2</sup>k<sup>2</sup>/(2m)</i>. Deeper check: Derive the momentum operator and square it.</p>",
+  "why": "<p>The plane wave <span class=\"fl-inline\">e^{ipx/\\hbar}</span> is returned with eigenvalue <span class=\"fl-inline\">p</span> by <span class=\"fl-inline\">-i\\hbar\\partial_x</span>. Squaring this momentum operator gives</p><span class=\"fl-display\">T=\\frac{(-i\\hbar\\partial_x)^2}{2m}=-\\frac{\\hbar^2}{2m}\\partial_x^2.</span><p>On <span class=\"fl-inline\">e^{ikx}</span> its eigenvalue is <span class=\"fl-inline\">\\hbar^2k^2/(2m)</span>, nonnegative for positive mass.</p>",
   "other": {
-   "B": "<p>Substitution exposes the algebraic error in \"<i>+</i>ℏ<i><sup>2</sup>∂<sub>x</sub><sup>2</sup>/(2m)</i>.\" Evaluating the kinetic-energy curvature operator with its units and boundary conditions produces \"<i>-</i>ℏ<i><sup>2</sup>∂<sub>x</sub><sup>2</sup>/(2m)</i>.\"</p>",
-   "C": "<p>Substitution exposes the algebraic error in \"<i>-i</i>ℏ<i>∂<sub>x</sub><sup>2</sup></i> with no mass.\" Evaluating the kinetic-energy curvature operator with its units and boundary conditions produces \"<i>-</i>ℏ<i><sup>2</sup>∂<sub>x</sub><sup>2</sup>/(2m)</i>.\"</p>",
-   "D": "<p>The claim \"A sign chosen separately for each state\" uses the wrong Fourier phase, measure, or observable. Keeping the convention fixed through the kinetic-energy curvature operator gives \"<i>-</i>ℏ<i><sup>2</sup>∂<sub>x</sub><sup>2</sup>/(2m)</i>.\"</p>"
+   "B": "<p>The second derivative of <span class=\"fl-inline\">e^{ikx}</span> supplies <span class=\"fl-inline\">-k^2</span>, so this option gives a negative kinetic energy.</p>",
+   "C": "<p>This is the momentum operator and has momentum units.</p>",
+   "D": "<p>This gives twice the kinetic energy on a plane wave.</p>"
   }
  },
  "MCQ-19": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Separation in the time-dependent equation gives a pure phase whose angular frequency is <i>E/</i>ℏ. Deeper check: Relate a beat frequency to spectroscopy.</p>",
+  "why": "<p>For a separated wave <span class=\"fl-inline\">a(x)T(t)</span>, the time equation <span class=\"fl-inline\">i\\hbar\\dot T=ET</span> integrates to <span class=\"fl-inline\">T(t)=T(0)e^{-iEt/\\hbar}</span>. A single energy gives a fixed density. For two components a nonzero interference term beats at angular frequency <span class=\"fl-inline\">|E_2-E_1|/\\hbar</span>, the corresponding spectroscopic frequency scale.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"<span class=\"fl-inline\">e^{+Et/\\hbar}</span> with exponential growth.\" Evaluating stationary-state time evolution with its units and boundary conditions produces \"<span class=\"fl-inline\">e^{-iEt/\\hbar}</span>.\"</p>",
-   "B": "<p>Substitution exposes the algebraic error in \"<span class=\"fl-inline\">e^{-ixt/\\hbar}</span>.\" Evaluating stationary-state time evolution with its units and boundary conditions produces \"<span class=\"fl-inline\">e^{-iEt/\\hbar}</span>.\"</p>",
-   "D": "<p>The absolute claim \"A real cosine only for every state\" extends beyond the stated model. Stationary-state time evolution supports only the restricted conclusion \"<span class=\"fl-inline\">e^{-iEt/\\hbar}</span>.\"</p>"
+   "A": "<p>A real exponential changes the norm for nonzero real energy.</p>",
+   "B": "<p>This sign gives <span class=\"fl-inline\">-E</span> upon applying <span class=\"fl-inline\">i\\hbar\\partial_t</span>.</p>",
+   "D": "<p>A cosine alone is a sum of opposite temporal frequencies and does not satisfy the first-order time equation at general <span class=\"fl-inline\">E</span>.</p>"
   }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The stationary equation has positive <i>a''/a</i>, producing real exponentials. Boundary conditions decide which branch is retained. Deeper check: Compare with <i>E&gt;V</i>.</p>",
+  "why": "<p>For <span class=\"fl-inline\">V&gt;E</span> the stationary equation is <span class=\"fl-inline\">a''=\\kappa^2a</span> with <span class=\"fl-inline\">\\kappa=\\sqrt{2m(V-E)}/\\hbar</span>. Thus</p><span class=\"fl-display\">a(x)=Ce^{\\kappa x}+De^{-\\kappa x}.</span><p>A right-hand exterior tail retains only the decaying term. A finite barrier can require both. For <span class=\"fl-inline\">E&gt;V</span> the coefficient of <span class=\"fl-inline\">a</span> reverses sign and oscillations result.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"Oscillations with real wave number <i>√(2m(V-E))/</i>ℏ.\" Evaluating the sign of the stationary curvature with its units and boundary conditions produces \"Exponential or evanescent solutions with decay constant <i>√(2m(V-E))/</i>ℏ.\"</p>",
-   "C": "<p>The mechanism proposed in \"The wavefunction is identically zero throughout the region\" does not follow from the sign of the stationary curvature: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Exponential or evanescent solutions with decay constant <i>√(2m(V-E))/</i>ℏ.\"</p>",
-   "D": "<p>The mechanism proposed in \"A time-growing solution required by energy conservation\" does not follow from the sign of the stationary curvature: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Exponential or evanescent solutions with decay constant <i>√(2m(V-E))/</i>ℏ.\"</p>"
+   "A": "<p>The curvature equation has a positive coefficient, so its characteristic exponents are real.</p>",
+   "C": "<p>Finite forbidden regions can support a nonzero evanescent amplitude matched to neighboring waves.</p>",
+   "D": "<p>Linear solutions occur at the threshold <span class=\"fl-inline\">E=V</span> where the second derivative vanishes.</p>"
   }
  },
  "MCQ-21": {
