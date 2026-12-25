@@ -102,7 +102,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Cold-to-hot heat flow requires another effect such as work input.</p>",
+  "why": "<p>A transfer <span class=\"fl-inline\">Q&gt;0</span> from cold to hot with no other effect would change the entropy of the reservoirs by</p><span class=\"fl-display\">\\frac{Q}{T_H}-\\frac{Q}{T_C}&lt;0.</span><p>A refrigerator uses work to deliver additional energy to the hot reservoir, allowing a nonnegative total entropy change.</p>",
   "other": {
    "A": "<p>Dissipative work-to-heat conversion is permitted.</p>",
    "B": "<p>Expansion is not prohibited; its feasibility depends on constraints.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-12": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Couple a hypothetical one-reservoir engine or free cold-to-hot transporter to an ordinary allowed device; each violation can construct the other.</p><p>The coupling proof is stronger than a verbal resemblance because it shows that accepting one violation forces acceptance of the other.</p>",
+  "why": "<p>Suppose a cyclic engine could convert heat from a single reservoir entirely into work. Use its output to drive a refrigerator that returns heat to that same reservoir. The work cancels, leaving only heat transferred from cold to hot.</p><p>Conversely, suppose a device could return an ordinary engine's rejected heat from cold to hot for free. The cold exchange cancels. The combined device draws <span class=\"fl-inline\">Q_H-Q_C</span> from one reservoir and delivers it all as work, violating Kelvin–Planck.</p>",
   "other": {
    "B": "<p>The equivalence does not require an ideal gas.</p>",
    "C": "<p>Both statements assume energy conservation and add a direction restriction.</p>",
@@ -122,21 +122,21 @@ Feynman.add('1-44', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 6,
-  "why": "<p><i>Q<sub>H</sub>=Q<sub>C</sub>+W<sub>in</sub>=750+250=1000 J</i>.</p><p>The hot room receives both the energy removed from the compartment and the work supplied to the compressor.</p>",
+  "why": "<p>Both the energy removed from the cold space and the compressor work enter the refrigerator. Over a cycle its stored energy returns to its initial value, so the hot side receives</p><span class=\"fl-display\">Q_H=Q_C+W_{\\rm in}</span><span class=\"fl-display\">=750\\,\\mathrm J+250\\,\\mathrm J=1000\\,\\mathrm J.</span>",
   "other": {
    "A": "<p>Subtracting work from cold-side heat would violate the refrigerator energy ledger.</p>",
    "C": "<p>It omits the electrical work that ultimately becomes room heat.</p>",
-   "D": "<p><i>3000 J</i> is related to a coefficient ratio, not an energy balance.</p>"
+   "D": "<p>Rejecting <span class=\"fl-inline\">3000\\,\\mathrm J</span> would require <span class=\"fl-inline\">2250\\,\\mathrm J</span> of work for the stated cold-side transfer. The given input is only <span class=\"fl-inline\">250\\,\\mathrm J</span>.</p>"
   }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 6,
-  "why": "<p><i>COP<sub>R</sub>=Q<sub>C</sub>/W<sub>in</sub>=750/250=3.00</i>.</p><p>A COP above one is allowed because the device moves existing thermal energy in addition to converting work.</p>",
+  "why": "<p>For refrigeration the useful effect is heat removed from the cold space. Compare this transfer to the work supplied,</p><span class=\"fl-display\">\\mathrm{COP}_R=\\frac{Q_C}{W_{\\rm in}}=\\frac{750}{250}=3.00.</span><p>A value above one is possible because the supplied work moves energy already present in the cold space.</p>",
   "other": {
-   "A": "<p><i>W/Q<sub>C</sub></i> is the reciprocal of the requested refrigerator performance.</p>",
+   "A": "<p>The ratio <span class=\"fl-inline\">250/(750+250)=0.25</span> is the work input divided by the hot-side heat output. The reciprocal of the refrigerator coefficient would be <span class=\"fl-inline\">250/750=1/3</span>.</p>",
    "C": "<p><i>4.00</i> is the heat-pump coefficient <i>Q<sub>H</sub>/W<sub>in</sub></i>.</p>",
-   "D": "<p>This ratio does not correspond to the defined desired transfer over work.</p>"
+   "D": "<p>The ratio <span class=\"fl-inline\">1000/750</span> compares the hot and cold heat transfers. The work input must be the denominator.</p>"
   }
  },
  "MCQ-15": {
@@ -172,7 +172,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Work leaves the gas while no heat enters, so internal energy and ideal-gas temperature fall.</p><p>For the reversible ideal-gas path, <i>pV<sup>γ</sup></i> and <i>TV<sup>γ-1</sup></i> remain constant.</p>",
+  "why": "<p>An adiabatic path has <span class=\"fl-inline\">Q=0</span>. Expansion at positive pressure does work <span class=\"fl-inline\">W&gt;0</span>, so <span class=\"fl-inline\">\\Delta U=-W&lt;0</span>. The internal energy of an ideal gas increases with temperature, hence the gas cools.</p><p>For a reversible path with constant heat capacities this also follows from <span class=\"fl-inline\">TV^{\\gamma-1}=\\text{constant}</span>, since <span class=\"fl-inline\">\\gamma&gt;1</span>.</p>",
   "other": {
    "A": "<p>Adiabatic means <i>Q=0</i>, not constant temperature.</p>",
    "C": "<p>Expansion work is nonzero and internal energy does not rise.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-19": {
   "answer": "C",
   "page": 7,
-  "why": "<p><i>∮ p dV</i> is the positive enclosed area for a clockwise cycle.</p><p>State-function changes vanish around a cycle; path integrals such as work need not.</p>",
+  "why": "<p>Split the work integral into the expansion and compression portions. For a simple clockwise loop, expansion occurs on the upper branch and compression on the lower,</p><span class=\"fl-display\">W=\\oint p\\,dV</span><span class=\"fl-display\">=\\int_{V_{\\min}}^{V_{\\max}}(p_{\\rm upper}-p_{\\rm lower})\\,dV.</span><p>The difference is positive and measures the enclosed area. Reversing the cycle changes its sign.</p>",
   "other": {
    "A": "<p>Perimeter has incompatible units and no work interpretation.</p>",
    "B": "<p>Maximum pressure alone does not include volume change.</p>",
