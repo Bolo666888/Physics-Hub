@@ -417,7 +417,8 @@ Feynman.add('1-39', 'practice', {
     "Boltzmann's constant.",
     "Internal energy and heat capacity.",
     "The definition of volume."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -425,10 +426,11 @@ Feynman.add('1-39', 'practice', {
    "prompt": "<p>Why can an entire molecule be treated as one pressure-carrying particle?</p>",
    "choices": [
     "Its atoms have no relative motion.",
-    "Its center-of-mass translational energy equilibrates to <i>3kT/2</i>.",
+    "Its total momentum is set by its center-of-mass motion, which has mean translational energy <span class=\"fl-inline\">3k_BT/2</span> at equilibrium.",
     "Its mass is always one atomic unit.",
     "Internal forces supply net external momentum."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
@@ -439,7 +441,8 @@ Feynman.add('1-39', 'practice', {
     "A large molecule count by itself at fixed low density.",
     "High density where molecular size and attraction significantly affect states.",
     "Using kelvin units."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -450,7 +453,8 @@ Feynman.add('1-39', 'practice', {
     "Each impulse becomes exactly zero.",
     "Pressure loses units.",
     "Many nearly independent collision impulses are averaged."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-39",
@@ -461,18 +465,20 @@ Feynman.add('1-39', 'practice', {
     "Pressure depends on mean squared normal velocity, not mean signed velocity.",
     "Only gravity creates pressure.",
     "Positive and negative impulses cancel on the same wall."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-40",
    "page": 13,
-   "prompt": "<p>If wall collisions were perfectly sticking rather than elastic, impulse per normally incident molecule would be approximately</p>",
+   "prompt": "<p>A molecule with normal velocity <span class=\"fl-inline\">v_x&gt;0</span> sticks to a stationary massive wall. What impulse does the wall receive from this impact, excluding any later reemission?</p>",
    "choices": [
-    "<i>mv<sub>x</sub></i>, half the elastic reversal value.",
-    "<i>2mv<sub>x</sub></i>",
+    "<span class=\"fl-inline\">mv_x</span>, half the elastic reversal value.",
+    "<span class=\"fl-inline\">2mv_x</span>",
     "Zero",
-    "<i>mv<sub>x</sub><sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">mv_x^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-41",
@@ -483,18 +489,20 @@ Feynman.add('1-39', 'practice', {
     "Density changes the mass of each molecule.",
     "It changes the area unit.",
     "It eliminates isotropy."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>Which experiment would best test <i>P ∝ mean(v<sup>2</sup>)</i> at fixed density?</p>",
+   "prompt": "<p>Which experiment best tests <span class=\"fl-inline\">P\\propto\\langle v^2\\rangle</span> for one dilute gas at fixed number density?</p>",
    "choices": [
     "Change only container color.",
     "Measure one molecule once.",
-    "Vary absolute temperature and measure pressure after equilibration.",
+    "Vary the temperature in a sealed, rigid cell and measure pressure and the velocity distribution at equilibrium.",
     "Hold pressure fixed by moving the piston and claim no change."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-43",

@@ -342,42 +342,82 @@ Feynman.add('1-39', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Internal modes store energy but the translational center-of-mass impacts still give <i>PV=NkT</i> for an ideal gas. The decisive check is: separate pressure degrees from internal storage.</p>"
+  "why": "<p>A vibrational mode stores kinetic and potential energy in motion relative to the molecular center of mass. Exciting that mode changes <span class=\"fl-inline\">U(T)</span> and therefore <span class=\"fl-inline\">C_V=(\\partial U/\\partial T)_V</span>. Ideal translational pressure at fixed <span class=\"fl-inline\">N,V,T</span> still follows <span class=\"fl-inline\">PV=Nk_BT</span>.</p>",
+  "other": {
+   "A": "<p>At fixed temperature the center-of-mass velocity distribution already sets the ideal pressure.</p>",
+   "B": "<p>Boltzmann’s constant converts temperature into an energy scale for every species.</p>",
+   "D": "<p>The container volume is a geometric property and is unchanged by counting internal modes.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Internal forces cancel in total momentum, while wall collisions act on center-of-mass motion. The decisive check is: center-of-mass translation is distinct from internal motion.</p>"
+  "why": "<p>Sum the atomic momenta within one molecule. The contributions relative to its center of mass cancel, leaving <span class=\"fl-inline\">\\mathbf p=M\\mathbf V_{\\rm cm}</span>. Its three center-of-mass components carry mean kinetic energy <span class=\"fl-inline\">3k_BT/2</span>. Wall impulses change this total molecular momentum.</p>",
+  "other": {
+   "A": "<p>Atoms in the molecule can rotate and vibrate while the molecule as a whole translates.</p>",
+   "C": "<p>Molecules of many different masses share the same mean translational energy at equilibrium.</p>",
+   "D": "<p>Internal force pairs exchange momentum between the atoms. Their sum cannot impart an external impulse to the whole molecule.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Ideal behavior assumes particles occupy negligible volume and have negligible potential energy between collisions. The decisive check is: model validity depends on density and interaction scale.</p>"
+  "why": "<p>At high number density the available space per molecule decreases. The excluded volume of the molecules and the potential energy of their interactions can then be significant. With these effects, <span class=\"fl-inline\">PV/(Nk_BT)</span> can depart from one.</p>",
+  "other": {
+   "A": "<p>Weak interactions and a small occupied volume fraction support the dilute ideal-gas limit.</p>",
+   "B": "<p>Scaling the volume and count together at fixed low density leaves the typical intermolecular spacing unchanged.</p>",
+   "D": "<p>Kelvin is the temperature scale needed in the equation. Its use introduces no physical interactions.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Relative statistical fluctuations generally shrink with increasing event count. The decisive check is: smooth pressure emerges from discrete impacts statistically.</p>"
+  "why": "<p>If the count of similar, independent impulses has mean <span class=\"fl-inline\">N</span> and Poisson fluctuations, the standard deviation is <span class=\"fl-inline\">\\sqrt N</span>. The relative fluctuation is therefore <span class=\"fl-inline\">1/\\sqrt N</span>. Increasing the sampling interval to collect a hundred times as many events reduces the relative noise by a factor of ten.</p>",
+  "other": {
+   "A": "<p>The stable reading results from many collisions during the sample interval.</p>",
+   "B": "<p>Each impact still transfers finite momentum. The average becomes more precise.</p>",
+   "C": "<p>The units remain force per unit area at every sampling scale.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Opposite velocity directions cancel in the first moment but both contribute positively to <i>v<sub>x</sub><sup>2</sup></i> on their respective impacts. The decisive check is: distinguish first and second moments.</p>"
+  "why": "<p>Imagine equal numbers of molecules with <span class=\"fl-inline\">v_x=+u</span> and <span class=\"fl-inline\">v_x=-u</span>. Their mean velocity component vanishes, but</p><span class=\"fl-display\">\\langle v_x^2\\rangle=\\tfrac12(u^2+u^2)=u^2.</span><p>The two groups approach opposite walls. Each wall registers positive pressure <span class=\"fl-inline\">nmu^2</span> in this example.</p>",
+  "other": {
+   "A": "<p>Both groups have positive kinetic energy whenever <span class=\"fl-inline\">u\\ne0</span>.</p>",
+   "C": "<p>A gas in a closed container can exert pressure even in the absence of gravity.</p>",
+   "D": "<p>At one wall all incoming molecules carry momentum toward that wall. Impacts on the opposite wall act elsewhere.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Stopping changes momentum by one incoming momentum rather than reversing it through twice that amount. The decisive check is: boundary interaction affects momentum transfer.</p>"
+  "why": "<p>A molecule arriving normally has momentum <span class=\"fl-inline\">mv_x</span> toward the wall. If it sticks, its final normal momentum is zero. The wall gains <span class=\"fl-inline\">mv_x</span> in this impact. Elastic reversal would transfer <span class=\"fl-inline\">mv_x-(-mv_x)=2mv_x</span>.</p>",
+  "other": {
+   "B": "<p>This requires the molecule to leave the wall with the reversed initial speed.</p>",
+   "C": "<p>Bringing the molecule to rest removes its full incident momentum.</p>",
+   "D": "<p>Mass times speed squared is an energy scale. An impulse must have momentum units.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Collision flux is proportional to the population available in the near-wall slab. The decisive check is: separate collision count from impulse per collision.</p>"
+  "why": "<p>In a time interval <span class=\"fl-inline\">dt</span> the wall can be reached by molecules within distance <span class=\"fl-inline\">v_xdt</span> for an incoming speed component <span class=\"fl-inline\">v_x</span>. At fixed velocity distribution, doubling the number density doubles the number in every such layer. The impulse per collision stays the same, so the pressure doubles.</p>",
+  "other": {
+   "B": "<p>Changing how many molecules fit in a volume leaves the mass of each unchanged.</p>",
+   "C": "<p>The wall area and its measurement units stay fixed throughout the comparison.</p>",
+   "D": "<p>The velocity distribution can retain the same angular symmetry at both densities.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Temperature controls mean-square speed, while pressure provides a bulk readout. The decisive check is: design must control density and allow equilibrium.</p>"
+  "why": "<p>Use a rigid, sealed vessel to keep number density fixed. For each equilibrated temperature, measure the pressure and independently infer the velocity distribution, for example from Doppler broadening. Isotropy gives <span class=\"fl-inline\">\\langle v^2\\rangle=3\\langle v_x^2\\rangle</span>. The predicted slope of <span class=\"fl-inline\">P</span> against <span class=\"fl-inline\">\\langle v^2\\rangle</span> is <span class=\"fl-inline\">nm/3</span>.</p>",
+  "other": {
+   "A": "<p>A color change alone provides no controlled range of molecular speed distributions.</p>",
+   "B": "<p>A single measurement cannot establish the mean square speed of the ensemble.</p>",
+   "D": "<p>A moving piston can change number density while the experiment holds the variable being tested fixed.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "B",
