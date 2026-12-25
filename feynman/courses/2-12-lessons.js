@@ -117,6 +117,12 @@ Feynman.add('2-12', 'lessons', [
     "body": "<p><b>Problem.</b> A circular rod fixes height <i>u<sub>1</sub></i> at radius <i>a</i>, while a concentric frame fixes <i>u<sub>2</sub></i> at radius <i>b</i>. Find <i>u(r)</i> in the unloaded annulus.</p><p><b>Plan.</b> Use the axisymmetric harmonic form <i>Aln r+B</i>.</p><p><b>Solution.</b> The profile is <i>u(r)=u<sub>1</sub>+(u<sub>2</sub>-u<sub>1</sub>)ln(r/a)/ln(b/a)</i>.</p><p><b>Interpretation.</b> This is the two-dimensional coaxial-potential analog.</p><p><b>Verification.</b> It reproduces both boundary heights and has zero Laplacian for <i>a&lt;r&lt;b</i>. A complete solution should also name the domain and boundary condition, because the same local differential equation can describe many different arrangements.</p>",
     "heading": "Worked Example 7 - Logarithmic membrane profile",
     "kind": "example"
+   },
+   {
+    "body": "<p>A small-slope membrane has fixed edge height zero, uniform tension and a prescribed load per unit area. What happens to the deflection everywhere if the tension doubles with the same load? What boundary change would spoil this simple scaling?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>In the linear model, tension times the Laplacian of the deflection balances the load. Halving the deflection while doubling the tension preserves that equation and the zero edge height. Uniqueness then fixes the new shape. If an edge were held at a prescribed nonzero height, halving the whole solution would also halve that boundary height. Only the load-dependent part could be scaled this way.</p>"
    }
   ]
  },
@@ -230,10 +236,10 @@ Feynman.add('2-12', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> What transfers most safely between analog systems?</p>",
-    "heading": "Concept Check 5",
+    "body": "<p><b>Question.</b> Why do high spatial harmonics of a lamp array matter less far from the ceiling?</p>",
+    "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Dimensionless spatial shape, superposition, symmetry, and boundary-value theorems transfer after the dictionary is checked. Units, microscopic mechanisms, energy, and dynamics do not transfer automatically.</p>"
+    "answer": "<p><b>Answer.</b> A harmonic with index <i>n</i> decays as <i>e<sup>−2π nz/b</sup></i>. Larger <i>n</i> loses amplitude faster, leaving the mean and, at most, the first ripple.</p>"
    }
   ]
  },
@@ -251,10 +257,15 @@ Feynman.add('2-12', 'lessons', [
     "heading": "A hierarchy for responsible analog reasoning"
    },
    {
-    "body": "<p><b>Question.</b> Why do high spatial harmonics of a lamp array matter less far from the ceiling?</p>",
-    "heading": "Concept Check 6",
+    "body": "<p>A cylindrical annulus has inner radius <span class=\"fl-inline\">a</span> and outer radius <span class=\"fl-inline\">4a</span>. The inner and outer surfaces are held at 80 and 20 degrees on a linear temperature scale. Find the steady temperature at <span class=\"fl-inline\">2a</span> for constant conductivity, no internal heating and negligible end effects. Then use the result for a coaxial capacitor held at 80 V and 20 V.</p><p>Equal heat current crosses every cylindrical surface. Since the area is proportional to <span class=\"fl-inline\">r</span>, the temperature slope is proportional to <span class=\"fl-inline\">1/r</span>. Integrating and matching the two temperatures gives</p><span class=\"fl-display\">T(r)=80-60\\frac{\\ln(r/a)}{\\ln4}.</span><p>At <span class=\"fl-inline\">r=2a</span> the logarithm ratio is <span class=\"fl-inline\">1/2</span>, so the temperature is 50. The two equal radius ratios account for equal drops.</p><p>Electric potential in a uniform, charge-free annulus satisfies the same radial equation with the same boundary numbers. Its value at <span class=\"fl-inline\">2a</span> is therefore 50 V. The shared solution predicts the shape of the profile. Converting its slope into a heat current or a surface charge still requires the corresponding material constant.</p>",
+    "heading": "Worked example - One logarithm for two different experiments",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> What transfers most safely between analog systems?</p>",
+    "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> A harmonic with index <i>n</i> decays as <i>e<sup>−2π nz/b</sup></i>. Larger <i>n</i> loses amplitude faster, leaving the mean and, at most, the first ripple.</p>"
+    "answer": "<p><b>Answer.</b> Dimensionless spatial shape, superposition, symmetry, and boundary-value theorems transfer after the dictionary is checked. Units, microscopic mechanisms, energy, and dynamics do not transfer automatically.</p>"
    }
   ]
  },

@@ -12,7 +12,7 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Fields as an operational force rule"
    },
    {
-    "body": "<p><b>Problem.</b> A proton moves at <i>3.0×10<sup>6</sup> m s<sup>−1</sup></i> perpendicular to <i>0.20 T</i>. Find magnetic-force magnitude.</p><p><b>Solution.</b> Use <i>F=evB</i>. The magnitude is <i>(1.602×10<sup>−19</sup>)(3.0×10<sup>6</sup>)(0.20)=9.61×10<sup>−14</sup> N</i>.</p><p><b>Interpretation and check.</b> Direction comes from conventional positive charge and the cross product; an electron would feel the opposite force. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
+    "body": "<p><b>Problem.</b> A proton moves at <i>3.0×10<sup>6</sup> m s<sup>−1</sup></i> perpendicular to <i>0.20 T</i>. Find magnetic-force magnitude.</p><p><b>Solution.</b> Use <i>F=evB</i>. The magnitude is <i>(1.602×10<sup>−19</sup>)(3.0×10<sup>6</sup>)(0.20)=9.61×10<sup>−14</sup> N</i>.</p><p><b>Interpretation and check.</b> Direction comes from conventional positive charge and the cross product; an electron would feel the opposite force.</p>",
     "heading": "Worked Example 1 - Lorentz-force geometry",
     "kind": "example"
    },
@@ -21,7 +21,7 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Geometry, work, and magnetic deflection"
    },
    {
-    "body": "<p><b>Problem.</b> A charged particle moves exactly along <b><i>B</i></b>. What magnetic force and magnetic power result?</p><p><b>Solution.</b> The cross product vanishes because <i>sin 0=0</i>, so <b><i>F</i></b><i><sub>B</sub>=0</i> and <i>P<sub>B</sub>=0</i>.</p><p><b>Interpretation and check.</b> The result does not depend on charge magnitude or sign. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
+    "body": "<p><b>Problem.</b> A charged particle moves exactly along <b><i>B</i></b>. What magnetic force and magnetic power result?</p><p><b>Solution.</b> The cross product vanishes because <i>sin 0=0</i>, so <b><i>F</i></b><i><sub>B</sub>=0</i> and <i>P<sub>B</sub>=0</i>.</p><p><b>Interpretation and check.</b> The result does not depend on charge magnitude or sign.</p>",
     "heading": "Worked Example 2 - Velocity parallel to field",
     "kind": "example"
    },
@@ -30,9 +30,10 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Units and scale of magnetic field"
    },
    {
-    "body": "<p><b>Problem.</b> Electrons have number density <i>8.0×10<sup>28</sup> m<sup>−3</sup></i> and drift at <i>2.0×10<sup>−4</sup> m s<sup>−1</sup></i> toward negative <i>x</i>. Find conventional <i>j<sub>x</sub></i>.</p><p><b>Solution.</b> Using <i>j<sub>x</sub>=nqv<sub>x</sub></i> with <i>q=-e</i> and <i>v<sub>x</sub>&lt;0</i>, <i>j<sub>x</sub>=+2.56×10<sup>6</sup> A m<sup>−2</sup></i>.</p><p><b>Interpretation and check.</b> Signed carrier charge makes conventional current point opposite electron drift. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 3 - Current from carrier drift",
-    "kind": "example"
+    "body": "<p><b>Question.</b> Can a nonzero magnetic force transfer kinetic energy to a point charge?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Not by itself. The force is perpendicular to velocity, so its instantaneous power vanishes; it can still change the momentum direction.</p>"
    }
   ]
  },
@@ -49,8 +50,8 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Current density from moving charge"
    },
    {
-    "body": "<p><b>Problem.</b> A closed region has <i>0.30 A</i> net current outward for <i>4.0 s</i>. Find its charge change.</p><p><b>Solution.</b> Integrating <i>dQ/dt=-I<sub>out</sub></i> gives <i>Δ Q=-1.2 C</i>.</p><p><b>Interpretation and check.</b> Positive outward flux reduces the stored charge. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 4 - Charge inventory",
+    "body": "<p><b>Problem.</b> Electrons have number density <i>8.0×10<sup>28</sup> m<sup>−3</sup></i> and drift at <i>2.0×10<sup>−4</sup> m s<sup>−1</sup></i> toward negative <i>x</i>. Find conventional <i>j<sub>x</sub></i>.</p><p><b>Solution.</b> Using <i>j<sub>x</sub>=nqv<sub>x</sub></i> with <i>q=-e</i> and <i>v<sub>x</sub>&lt;0</i>, <i>j<sub>x</sub>=+2.56×10<sup>6</sup> A m<sup>−2</sup></i>.</p><p><b>Interpretation and check.</b> Signed carrier charge makes conventional current point opposite electron drift.</p>",
+    "heading": "Worked Example 3 - Current from carrier drift",
     "kind": "example"
    },
    {
@@ -58,17 +59,12 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Current as flux through a surface"
    },
    {
-    "body": "<p><b>Problem.</b> A <i>0.40 m</i> straight segment carries <i>5.0 A</i> perpendicular to a uniform <i>0.30 T</i> field. Find force magnitude.</p><p><b>Solution.</b> The magnitude is <i>ILB=(5.0)(0.40)(0.30)=0.60 N</i>.</p><p><b>Interpretation and check.</b> Reverse either current or field to reverse the force. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 5 - Wire force",
-    "kind": "example"
-   },
-   {
     "body": "<p>Separate the local law from the symmetry used to solve it. What does a net outward current imply about charge stored in a closed region? Charge cannot be created or destroyed in classical electromagnetism. Net outward current therefore equals the negative time rate of change of enclosed charge.</p><p><b>Derivation route.</b> Choose an outward normal on the closed boundary and define the enclosed charge as a volume integral. A positive outward flux must reduce that inventory. The central relation is</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf j\\cdot  d\\mathbf a=-\\frac d{dt}\\int_V \\rho \\,dV</span><p><b>Physical meaning.</b> The minus sign is an inventory statement. It is independent of the material mechanism carrying the charge.</p><p><b>Evidence and verification.</b> A capacitor plate losing positive charge has outward conventional current; its stored positive charge decreases at the same rate. Check orientation, dimensions, and one reversible change such as reversing the current, charge, velocity, or chosen surface normal.</p><p><b>Model boundary.</b> The statement assumes charge is a locally conserved quantity. Pair creation in particle physics still conserves total electric charge and fits the same continuity law. <b>Reasoning hazard:</b> Forgetting that the normal is outward reverses the inventory interpretation. A complete answer distinguishes a physical reversal from a change of sign convention and names the assumptions that make a steady-current approximation valid.</p>",
     "heading": "Integral conservation of charge"
    },
    {
-    "body": "<p><b>Problem.</b> Show that the net force on any closed current loop in a spatially uniform magnetic field is zero.</p><p><b>Solution.</b> Pull constant <b><i>B</i></b> outside the integral: <b><i>F</i></b> <i>=I(∮ d</i> <b><i>ℓ</i></b> <i>)×</i> <b><i>B</i></b> <i>=0</i>, because a closed path has zero vector displacement.</p><p><b>Interpretation and check.</b> Zero net force does not rule out a torque formed by separated forces. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 6 - Uniform-field closed loop",
+    "body": "<p><b>Problem.</b> A closed region has <i>0.30 A</i> net current outward for <i>4.0 s</i>. Find its charge change.</p><p><b>Solution.</b> Integrating <i>dQ/dt=-I<sub>out</sub></i> gives <i>Δ Q=-1.2 C</i>.</p><p><b>Interpretation and check.</b> Positive outward flux reduces the stored charge.</p>",
+    "heading": "Worked Example 4 - Charge inventory",
     "kind": "example"
    },
    {
@@ -76,9 +72,16 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Differential continuity and steady flow"
    },
    {
-    "body": "<p><b>Problem.</b> Find <i>B</i> at <i>5.0 cm</i> from a long wire carrying <i>8.0 A</i>.</p><p><b>Solution.</b> Use <i>B=μ<sub>0</sub>I/(2π r)</i>, giving <i>3.2×10<sup>−5</sup> T</i>.</p><p><b>Interpretation and check.</b> The ideal field is tangential and scales inversely with radius. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 7 - Ampere path around a wire",
-    "kind": "example"
+    "body": "<p><b>Question.</b> If electron drift points left, which way does conventional current point?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Right, because the electron charge is negative and <b><i>j</i></b> <i>=nq</i> <b><i>v</i></b>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does ∇ <i>·</i> <b><i>j</i></b> <i>=0</i> mean every carrier is motionless?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. It means no net charge accumulates locally in steady flow. A large constant current can be divergence-free.</p>"
    }
   ]
  },
@@ -95,17 +98,12 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Force density on a distributed current"
    },
    {
-    "body": "<p><b>Problem.</b> Parallel wires <i>0.10 m</i> apart carry <i>3.0 A</i> and <i>5.0 A</i> in the same direction. Find force per length.</p><p><b>Solution.</b> Use <i>F/L=μ<sub>0</sub>I<sub>1</sub>I<sub>2</sub>/(2π d)=3.0×10<sup>−5</sup> N m<sup>−1</sup></i>.</p><p><b>Interpretation and check.</b> Same-direction currents attract. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 8 - Two-wire force",
-    "kind": "example"
-   },
-   {
     "body": "<p>Begin by stating what is measured and in which frame. Why does the wire formula depend only on total current? For a narrow wire with nearly uniform current over cross-section, integrating force density reduces to current times a directed length element crossed with the magnetic field.</p><p><b>Derivation route.</b> Use <i>dV=A dℓ</i>, replace <i>jA</i> by current, and preserve the order of the cross product. The central relation is</p><span class=\"fl-display\">d\\mathbf F=I\\,d\\boldsymbol\\ell\\times\\mathbf B</span><p><b>Physical meaning.</b> Carrier number, carrier charge magnitude, and drift speed appear only through their product <i>I</i>. The direction follows conventional current, not electron drift.</p><p><b>Evidence and verification.</b> Wires carrying the same current respond alike in the same field even when their microscopic carrier densities differ. Check orientation, dimensions, and one reversible change such as reversing the current, charge, velocity, or chosen surface normal.</p><p><b>Model boundary.</b> If the field varies along the conductor, integrate <i>I d</i> <b><i>ℓ</i></b> <i>×</i> <b><i>B</i></b>. The expression describes an imposed external field unless self-force is handled carefully. <b>Reasoning hazard:</b> Reversing the cross-product order reverses the predicted force. A complete answer distinguishes a physical reversal from a change of sign convention and names the assumptions that make a steady-current approximation valid.</p>",
     "heading": "Force on a thin wire element"
    },
    {
-    "body": "<p><b>Problem.</b> A solenoid has (1200) turns per meter and carries <i>0.80 A</i>. Estimate its interior field.</p><p><b>Solution.</b> Use <i>B=μ<sub>0</sub>nI</i>, giving approximately <i>1.21×10<sup>−3</sup> T</i>.</p><p><b>Interpretation and check.</b> This neglects end and winding-spacing corrections. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 9 - Long solenoid",
+    "body": "<p><b>Problem.</b> A <i>0.40 m</i> straight segment carries <i>5.0 A</i> perpendicular to a uniform <i>0.30 T</i> field. Find force magnitude.</p><p><b>Solution.</b> The magnitude is <i>ILB=(5.0)(0.40)(0.30)=0.60 N</i>.</p><p><b>Interpretation and check.</b> Reverse either current or field to reverse the force.</p>",
+    "heading": "Worked Example 5 - Wire force",
     "kind": "example"
    },
    {
@@ -113,9 +111,15 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Force direction and complete circuits"
    },
    {
-    "body": "<p><b>Problem.</b> A carrier population has rest density magnitude <i>2.0 C m<sup>−3</sup></i> and moves with <i>γ=1.25</i>. Find its density magnitude in the laboratory.</p><p><b>Solution.</b> Length contraction gives <i>|ρ|=γ|ρ<sub>0</sub>|=2.5 C m<sup>−3</sup></i>.</p><p><b>Interpretation and check.</b> Particle charge is invariant; the occupied longitudinal volume changes. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 10 - Moving density",
+    "body": "<p><b>Problem.</b> Show that the net force on any closed current loop in a spatially uniform magnetic field is zero.</p><p><b>Solution.</b> Pull constant <b><i>B</i></b> outside the integral: <b><i>F</i></b> <i>=I(∮ d</i> <b><i>ℓ</i></b> <i>)×</i> <b><i>B</i></b> <i>=0</i>, because a closed path has zero vector displacement.</p><p><b>Interpretation and check.</b> Zero net force does not rule out a torque formed by separated forces.</p>",
+    "heading": "Worked Example 6 - Uniform-field closed loop",
     "kind": "example"
+   },
+   {
+    "body": "<p>A bent wire connects fixed endpoints A and B and carries steady current <span class=\"fl-inline\">I</span> through a uniform magnetic field. Will replacing the bend with a straight segment change the net force on this portion of the wire?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Integrate the force on directed current elements. A uniform field can be taken outside the integral.</p><span class=\"fl-display\">\\mathbf F=I\\left(\\int_A^B d\\boldsymbol\\ell\\right)\\times\\mathbf B=I(\\mathbf r_B-\\mathbf r_A)\\times\\mathbf B.</span><p>The net force is unchanged. Local forces and the torque can still differ because the force acts at different positions. In a nonuniform field the same simplification generally fails.</p>"
    }
   ]
  },
@@ -132,36 +136,27 @@ Feynman.add('2-13', 'lessons', [
     "heading": "The magnetostatic field equations"
    },
    {
-    "body": "<p><b>Problem.</b> In one frame, <i>ρ=0</i> and <i>j<sub>x</sub>=4.0 A m<sup>−2</sup></i>. For a low-speed boost <i>u</i>, determine the sign of <i>ρ'</i> when <i>u&gt;0</i>.</p><p><b>Solution.</b> The exact formula gives <i>ρ'=-γ<sub>u</sub> u j<sub>x</sub>/c<sup>2</sup></i>, so the transformed density is negative.</p><p><b>Interpretation and check.</b> A neutral current need not remain neutral in a moving frame. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 11 - Neutral current under a boost",
-    "kind": "example"
-   },
-   {
     "body": "<p>Treat the equation as a compact ledger, then audit its limits. What does zero magnetic divergence say-and not say? The net magnetic flux through every closed surface is zero. Field lines entering a volume must leave it; there is no observed magnetic monopole source in classical Maxwell theory.</p><p><b>Derivation route.</b> Integrate the divergence equation over a volume and use Gauss's theorem. The central relation is</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf B\\cdot  d\\mathbf a=0</span><p><b>Physical meaning.</b> A bar magnet's field does not begin at one pole and end at the other in the full picture; outside and inside portions join continuously.</p><p><b>Evidence and verification.</b> Cutting a bar magnet produces smaller dipoles rather than isolated north and south magnetic charges. Check orientation, dimensions, and one reversible change such as reversing the current, charge, velocity, or chosen surface normal.</p><p><b>Model boundary.</b> Zero divergence allows complicated open-looking trajectories within a plotted window; it does not require every visible segment to be a simple circle. <b>Reasoning hazard:</b> Equating zero net flux with zero field ignores cancellation between entering and leaving flux. A complete answer distinguishes a physical reversal from a change of sign convention and names the assumptions that make a steady-current approximation valid.</p>",
     "heading": "No magnetic charge and closed flux"
-   },
-   {
-    "body": "<p><b>Problem.</b> For one carrier population with <i>j<sub>x</sub>=ρ v</i>, boost with <i>u=v</i>. Show <i>j<sub>x</sub>'=0</i>.</p><p><b>Solution.</b> Substitution gives <i>j<sub>x</sub>'=γ<sub>v</sub>(j<sub>x</sub>-vρ)=0</i>.</p><p><b>Interpretation and check.</b> The same transformation returns the population to its rest frame. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 12 - Four-current rest check",
-    "kind": "example"
    },
    {
     "body": "<p>Begin by stating what is measured and in which frame. How does the local curl law become a practical integral statement? Stokes' theorem converts the circulation of magnetic field around an oriented closed path into the flux of its curl through a spanning surface, hence into the steady current threading that surface.</p><p><b>Derivation route.</b> Choose path orientation and matching surface normal by a consistent handed convention, apply Stokes' theorem, and integrate <b><i>j</i></b> <i>\\</i> over the surface. The central relation is</p><span class=\"fl-display\">\\oint_\\Gamma\\mathbf B\\cdot  d\\boldsymbol\\ell=\\mu_0 I_\\mathrm{through}</span><p><b>Physical meaning.</b> The signed enclosed current, not current merely near the path, controls circulation. Symmetry is still needed to convert the integral constraint into the field at each point.</p><p><b>Evidence and verification.</b> For steady current, any two surfaces sharing the same boundary intercept the same net current because their union encloses no accumulating charge. Check orientation, dimensions, and one reversible change such as reversing the current, charge, velocity, or chosen surface normal.</p><p><b>Model boundary.</b> For a charging capacitor, different spanning surfaces expose the incompleteness of magnetostatic Ampere law; the dynamic correction resolves it. <b>Reasoning hazard:</b> Assuming <i>B</i> is constant and tangent on an arbitrary loop turns an integral law into a false pointwise formula. A complete answer distinguishes a physical reversal from a change of sign convention and names the assumptions that make a steady-current approximation valid.</p>",
     "heading": "Ampere's circulation law"
    },
    {
-    "body": "<p><b>Problem.</b> Two equal long wires carry parallel currents. What is the magnetic field exactly midway between them?</p><p><b>Solution.</b> The fields there have equal magnitudes and opposite directions, so their vector sum is zero.</p><p><b>Interpretation and check.</b> The wires still attract because each wire sits at a point where the other's field is nonzero. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 13 - Magnetic superposition",
-    "kind": "example"
-   },
-   {
     "body": "<p>Separate the local law from the symmetry used to solve it. Why does Ampere's law not by itself solve every current geometry? A single circulation value constrains only an integral. To extract <i>B</i>, symmetry must establish the field direction and constancy along useful parts of the path.</p><p><b>Derivation route.</b> Identify rotations, translations, or reflections that leave the source unchanged; infer allowed field components; then choose an Amperian loop adapted to those symmetries. The central relation is</p><span class=\"fl-display\">\\oint\\mathbf B\\cdot  d\\boldsymbol\\ell\\ne B\\oint d\\ell\\quad\\text{unless symmetry justifies it}</span><p><b>Physical meaning.</b> Long straight wires and ideal solenoids are solvable because symmetry reduces an unknown field function to one constant on the chosen loop.</p><p><b>Evidence and verification.</b> An off-center loop around a straight wire still has the correct total circulation, but <i>B</i> is not constant along it. Check orientation, dimensions, and one reversible change such as reversing the current, charge, velocity, or chosen surface normal.</p><p><b>Model boundary.</b> Finite wires and finite solenoids lack the full ideal symmetry and require approximation or a more general source integral. <b>Reasoning hazard:</b> Choosing a circle because it is easy, without checking that it is centered on a symmetric source, is not a derivation. A complete answer distinguishes a physical reversal from a change of sign convention and names the assumptions that make a steady-current approximation valid.</p>",
     "heading": "Symmetry as the missing ingredient"
    },
    {
-    "body": "<p><b>Problem.</b> Predict what changes if every cross product is redefined by the opposite handed convention.</p><p><b>Solution.</b> The assigned direction of every axial magnetic field reverses, and the force cross-product convention reverses too; observable force and acceleration remain unchanged.</p><p><b>Interpretation and check.</b> Switching only one rule is inconsistent and produces a spurious reversal. Verify the dimensions and reverse one directed quantity to check the predicted sign.</p>",
-    "heading": "Worked Example 14 - Handedness audit",
+    "body": "<p><b>Problem.</b> Find <i>B</i> at <i>5.0 cm</i> from a long wire carrying <i>8.0 A</i>.</p><p><b>Solution.</b> Use <i>B=μ<sub>0</sub>I/(2π r)</i>, giving <i>3.2×10<sup>−5</sup> T</i>.</p><p><b>Interpretation and check.</b> The ideal field is tangential and scales inversely with radius.</p>",
+    "heading": "Worked Example 7 - Ampere path around a wire",
     "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> May Ampere's law be simplified to <i>B</i> times loop length for any loop?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. That step requires symmetry showing that the field is tangent and has constant magnitude along the contributing portions.</p>"
    }
   ]
  },
@@ -182,12 +177,28 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Forces between parallel currents"
    },
    {
+    "body": "<p><b>Problem.</b> Parallel wires <i>0.10 m</i> apart carry <i>3.0 A</i> and <i>5.0 A</i> in the same direction. Find force per length.</p><p><b>Solution.</b> Compute the field of the first wire at the location of the second. A circular Amperian path gives <span class=\"fl-inline\">B_1=\\mu_0 I_1/(2\\pi d)</span>. That field is perpendicular to the current in wire 2, so</p><span class=\"fl-display\">\\frac{F}{L}=I_2B_1=\\frac{\\mu_0I_1I_2}{2\\pi d}=3.0\\times10^{-5}\\,\\mathrm{N/m}.</span><p>For currents along <span class=\"fl-inline\">+z</span> and the second wire to the right of the first, <span class=\"fl-inline\">\\mathbf B_1</span> points along <span class=\"fl-inline\">+y</span> there. The force points along <span class=\"fl-inline\">-x</span>, toward wire 1. Reversing either current alone changes attraction to repulsion.</p>",
+    "heading": "Worked Example 8 - Two-wire force",
+    "kind": "example"
+   },
+   {
     "body": "<p>Begin by stating what is measured and in which frame. How does a tightly wound coil concentrate magnetic field? For a long ideal solenoid, symmetry and observation make the exterior field negligible and the interior field nearly uniform and axial. A rectangular Amperian loop then links turns times current.</p><p><b>Derivation route.</b> Let a loop run a length <i>L</i> inside, return outside, and cross the field at right angles on the short sides. If <i>N=nL</i> turns pierce the surface, set <i>B L=μ<sub>0</sub>NI</i>. The central relation is</p><span class=\"fl-display\">B_\\mathrm{inside}\\approx\\mu_0 nI</span><p><b>Physical meaning.</b> Field grows with turns per length and current, not total turns alone. Outside field lines spread and return so that magnetic divergence remains zero.</p><p><b>Evidence and verification.</b> A long solenoid's interior field is nearly independent of position away from the ends. Check orientation, dimensions, and one reversible change such as reversing the current, charge, velocity, or chosen surface normal.</p><p><b>Model boundary.</b> Finite solenoids have fringe fields and a nonzero exterior field; the approximation improves with large length-to-diameter ratio and tight winding. <b>Reasoning hazard:</b> Using total turns <i>N</i> without dividing by solenoid length gives incorrect dimensions. A complete answer distinguishes a physical reversal from a change of sign convention and names the assumptions that make a steady-current approximation valid.</p>",
     "heading": "Field inside a long solenoid"
    },
    {
+    "body": "<p><b>Problem.</b> A solenoid has (1200) turns per meter and carries <i>0.80 A</i>. Estimate its interior field.</p><p><b>Solution.</b> Along a long interior segment of length <span class=\"fl-inline\">\\ell</span>, the axial field is nearly constant. A rectangular loop with its return path well outside encloses current <span class=\"fl-inline\">n\\ell I</span>. The two short ends contribute negligible circulation, so <span class=\"fl-inline\">B\\ell\\simeq\\mu_0 n\\ell I</span>.</p><span class=\"fl-display\">B\\simeq\\mu_0 nI=(4\\pi\\times10^{-7})(1200)(0.80)\\,\\mathrm T\\simeq1.21\\times10^{-3}\\,\\mathrm T.</span><p>Near the ends the return field and the change of field along the path become appreciable. The long-solenoid estimate is most useful near the middle of a closely wound coil.</p>",
+    "heading": "Worked Example 9 - Long solenoid",
+    "kind": "example"
+   },
+   {
     "body": "<p>Separate the local law from the symmetry used to solve it. How can a bar magnet produce a field without an external battery? Microscopic electron magnetic moments act like persistent tiny current loops. In most matter their orientations cancel; in ferromagnets many align cooperatively, creating a macroscopic field equivalent in important respects to a surface current.</p><p><b>Derivation route.</b> Treat each magnetic moment as a small loop contribution and superpose. In a uniformly magnetized body, interior contributions largely cancel while an effective surface circulation remains. The central relation is</p><span class=\"fl-display\">\\text{aligned microscopic moments}\\implies\\text{effective macroscopic bound current}</span><p><b>Physical meaning.</b> A bar magnet resembles a finite solenoid because both are produced by organized current-like magnetic moments, not by magnetic charge.</p><p><b>Evidence and verification.</b> Breaking a magnet produces two smaller magnets, consistent with closed magnetic flux and aligned internal moments. Check orientation, dimensions, and one reversible change such as reversing the current, charge, velocity, or chosen surface normal.</p><p><b>Model boundary.</b> Electron spin is quantum mechanical and should not literally be pictured as a classical charged sphere rotating on its axis. The current-loop analogy predicts magnetic coupling but not microscopic spin structure. <b>Reasoning</b> <b>hazard:</b> Taking the classical spinning-electron picture literally creates incorrect size and speed inferences. A complete answer distinguishes a physical reversal from a change of sign convention and names the assumptions that make a steady-current approximation valid.</p>",
     "heading": "Atomic currents and permanent magnets"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is the field of a long wire proportional to <i>1/r</i>, not <i>1/r<sup>2</sup></i>?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The circulation is spread around a circumference proportional to <i>r</i>; Ampere's law fixes that circulation to the enclosed current.</p>"
    }
   ]
  },
@@ -208,6 +219,11 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Charge invariance and density change"
    },
    {
+    "body": "<p><b>Problem.</b> A carrier population has rest density magnitude <i>2.0 C m<sup>−3</sup></i> and moves with <i>γ=1.25</i>. Find its density magnitude in the laboratory.</p><p><b>Solution.</b> Tag a section of the carrier stream with rest length <span class=\"fl-inline\">L_0</span> and cross section <span class=\"fl-inline\">A</span>. At a common lab time its length is <span class=\"fl-inline\">L_0/\\gamma</span>, while its transverse area is still <span class=\"fl-inline\">A</span>. The charge of the tagged population is unchanged.</p><span class=\"fl-display\">|\\rho|=\\frac{|\\rho_0|AL_0}{AL_0/\\gamma}=\\gamma|\\rho_0|=2.5\\,\\mathrm{C/m^3}.</span><p>A wire generally contains more than one population. Apply the transformation to each signed density and its current before drawing conclusions about neutrality.</p>",
+    "heading": "Worked Example 10 - Moving density",
+    "kind": "example"
+   },
+   {
     "body": "<p>Begin by stating what is measured and in which frame. How does a neutral wire in one frame become charged in another? In the wire frame, stationary positive lattice charge cancels moving electron density. In the electron-comoving frame, positive charges are moving and contracted while electrons are at rest and have their rest density; the transformed magnitudes no longer cancel.</p><p><b>Derivation route.</b> Transform each population from its own rest relation. With <i>ρ<sub>-</sub>=-ρ<sub>+</sub></i> in the wire frame, combine <i>ρ<sub>+</sub>'=γρ<sub>+</sub></i> and <i>ρ<sub>-</sub>'=ρ<sub>-</sub>/γ</i>. The central relation is</p><span class=\"fl-display\">\\rho '=\\rho _+\\left(\\gamma -\\frac1\\gamma \\right)=\\gamma \\rho _+\\frac{v^2}{c^2}</span><p><b>Physical meaning.</b> The small positive density creates a radial electric field that supplies the particle's transverse force in its rest frame.</p><p><b>Evidence and verification.</b> At low drift speed the imbalance is of relative order <i>v<sup>2</sup>/c<sup>2</sup></i>, matching the smallness expected when magnetic effects are compared with strong electrostatic density scales. Check orientation, dimensions, and one reversible change such as reversing the current, charge, velocity, or chosen surface normal.</p><p><b>Model boundary.</b> This special derivation takes the external particle velocity equal to electron drift speed. General velocities are handled by four-current transformations. <b>Reasoning hazard:</b> Transforming only the electron density and leaving the moving lattice density unchanged violates relativity. A complete answer distinguishes a physical reversal from a change of sign convention and names the assumptions that make a steady-current approximation valid.</p>",
     "heading": "The moving-wire density imbalance"
    },
@@ -218,6 +234,12 @@ Feynman.add('2-13', 'lessons', [
    {
     "body": "<p>A sign-first calculation keeps the physics visible. What goes wrong when field lines are said to be carried bodily by a moving magnet? Field lines are visualization devices constructed from field values on a chosen frame's simultaneous slice. Because electric and magnetic fields mix under a frame change, the line pattern need not transform like a set of moving objects.</p><p><b>Derivation route.</b> Define fields as functions of position and time in a frame, then calculate forces locally. Speak of a traveling field pattern only as shorthand for changes occurring at successive events. The central relation is</p><span class=\"fl-display\">\\mathbf E=\\mathbf E(\\mathbf x,t),\\quad\\mathbf B=\\mathbf B(\\mathbf x,t)</span><p><b>Physical meaning.</b> An electromagnetic wave propagates as a pattern of field values, just as a string wave propagates without each piece of string moving with the wave speed.</p><p><b>Evidence and verification.</b> The wire frame may have no exterior electric field while another frame does, so there cannot be a frame-independent bundle of electric lines being transported. Check orientation, dimensions, and one reversible change such as reversing the current, charge, velocity, or chosen surface normal.</p><p><b>Model boundary.</b> Field-line animations are useful when their frame, time slice, and construction rule are clear. <b>Reasoning hazard:</b> Asking for the velocity of an individual field line usually has no invariant physical meaning. A complete answer distinguishes a physical reversal from a change of sign convention and names the assumptions that make a steady-current approximation valid.</p>",
     "heading": "Field lines are representations, not material threads"
+   },
+   {
+    "body": "<p><b>Question.</b> Can a wire neutral in its rest frame have nonzero charge density in another frame?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Yes. Positive and negative populations have different velocities, so their densities mix with current differently under a boost.</p>"
    }
   ]
  },
@@ -233,6 +255,22 @@ Feynman.add('2-13', 'lessons', [
    {
     "body": "<p>Begin by stating what is measured and in which frame. How do source components transform for a boost along one axis? A boost along <i>x</i> mixes <i>cρ</i> with <i>j<sub>x</sub></i>, while transverse current components remain unchanged for the stated coordinate transformation.</p><p><b>Derivation route.</b> Apply the standard four-vector boost with relative speed <i>u</i>, taking care that the signs match <i>x'=γ<sub>u</sub>(x-ut)</i>. The central relation is</p><span class=\"fl-display\">\\rho '=\\gamma _u\\left(\\rho -\\frac{uj_x}{c^2}\\right),\\quad j_x'=\\gamma _u(j_x-u\\rho ),\\quad j_y'=j_y,\\quad j_z'=j_z</span><p><b>Physical meaning.</b> A source that is purely charge in one frame generally has current in another; a neutral current can acquire charge density in a boosted frame.</p><p><b>Evidence and verification.</b> Setting <i>j<sub>x</sub>=ρ v</i> and boosting at <i>u=v</i> returns the carrier rest density and zero longitudinal current. Check orientation, dimensions, and one reversible change such as reversing the current, charge, velocity, or chosen surface normal.</p><p><b>Model boundary.</b> These equations transform sources, not yet the electric and magnetic fields; Maxwell's equations must then be solved or field transformations applied. <b>Reasoning hazard:</b> Using <i>u j<sub>x</sub></i> rather than <i>u j<sub>x</sub>/c<sup>2</sup></i> in the density formula fails dimensions. A complete answer distinguishes a physical reversal from a change of sign convention and names the assumptions that make a steady-current approximation valid.</p>",
     "heading": "Lorentz transformation of density and current"
+   },
+   {
+    "body": "<p><b>Problem.</b> In one frame, <i>ρ=0</i> and <i>j<sub>x</sub>=4.0 A m<sup>−2</sup></i>. For a low-speed boost <i>u</i>, determine the sign of <i>ρ'</i> when <i>u&gt;0</i>.</p><p><b>Solution.</b> For a frame moving at speed <span class=\"fl-inline\">u</span> in the positive <span class=\"fl-inline\">x</span> direction, charge density and longitudinal current density mix.</p><span class=\"fl-display\">\\rho'=\\gamma_u\\left(\\rho-\\frac{u j_x}{c^2}\\right)=-\\gamma_u\\frac{u j_x}{c^2}.</span><p>Both <span class=\"fl-inline\">u</span> and <span class=\"fl-inline\">j_x</span> are positive, so the density is negative. At low speed one may replace <span class=\"fl-inline\">\\gamma_u</span> by one. At <span class=\"fl-inline\">u=1000\\,\\mathrm{m/s}</span> the given current density produces about <span class=\"fl-inline\">-4.4\\times10^{-14}\\,\\mathrm{C/m^3}</span>. Its small size explains why the density change is easy to overlook.</p>",
+    "heading": "Worked Example 11 - Neutral current under a boost",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> For one carrier population with <i>j<sub>x</sub>=ρ v</i>, boost with <i>u=v</i>. Show <i>j<sub>x</sub>'=0</i>.</p><p><b>Solution.</b> Substitution gives <i>j<sub>x</sub>'=γ<sub>v</sub>(j<sub>x</sub>-vρ)=0</i>.</p><p><b>Interpretation and check.</b> The same transformation returns the population to its rest frame.</p>",
+    "heading": "Worked Example 12 - Four-current rest check",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Is electric charge itself changed by motion?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Individual charge and total charge are invariant; charge density changes because the occupied volume and simultaneity slice change.</p>"
    }
   ]
  },
@@ -254,46 +292,14 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Why two handed rules leave observations unchanged"
    },
    {
-    "body": "<p><b>Question.</b> Can a nonzero magnetic force transfer kinetic energy to a point charge?</p>",
-    "heading": "Concept Check 1",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> Not by itself. The force is perpendicular to velocity, so its instantaneous power vanishes; it can still change the momentum direction.</p>"
+    "body": "<p><b>Problem.</b> Two equal long wires carry parallel currents. What is the magnetic field exactly midway between them?</p><p><b>Solution.</b> The fields there have equal magnitudes and opposite directions, so their vector sum is zero.</p><p><b>Interpretation and check.</b> The wires still attract because each wire sits at a point where the other's field is nonzero.</p>",
+    "heading": "Worked Example 13 - Magnetic superposition",
+    "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> If electron drift points left, which way does conventional current point?</p>",
-    "heading": "Concept Check 2",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> Right, because the electron charge is negative and <b><i>j</i></b> <i>=nq</i> <b><i>v</i></b>.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Does ∇ <i>·</i> <b><i>j</i></b> <i>=0</i> mean every carrier is motionless?</p>",
-    "heading": "Concept Check 3",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It means no net charge accumulates locally in steady flow. A large constant current can be divergence-free.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> May Ampere's law be simplified to <i>B</i> times loop length for any loop?</p>",
-    "heading": "Concept Check 4",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> No. That step requires symmetry showing that the field is tangent and has constant magnitude along the contributing portions.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Why is the field of a long wire proportional to <i>1/r</i>, not <i>1/r<sup>2</sup></i>?</p>",
-    "heading": "Concept Check 5",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> The circulation is spread around a circumference proportional to <i>r</i>; Ampere's law fixes that circulation to the enclosed current.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Can a wire neutral in its rest frame have nonzero charge density in another frame?</p>",
-    "heading": "Concept Check 6",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Positive and negative populations have different velocities, so their densities mix with current differently under a boost.</p>"
-   },
-   {
-    "body": "<p><b>Question.</b> Is electric charge itself changed by motion?</p>",
-    "heading": "Concept Check 7",
-    "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Individual charge and total charge are invariant; charge density changes because the occupied volume and simultaneity slice change.</p>"
+    "body": "<p><b>Problem.</b> Predict what changes if every cross product is redefined by the opposite handed convention.</p><p><b>Solution.</b> The assigned direction of every axial magnetic field reverses, and the force cross-product convention reverses too; observable force and acceleration remain unchanged.</p><p><b>Interpretation and check.</b> Switching only one rule is inconsistent and produces a spurious reversal.</p>",
+    "heading": "Worked Example 14 - Handedness audit",
+    "kind": "example"
    },
    {
     "body": "<p><b>Question.</b> Would switching every right-hand convention to a left-hand convention reverse observed wire attraction?</p>",
