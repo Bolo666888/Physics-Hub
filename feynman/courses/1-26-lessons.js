@@ -232,6 +232,17 @@ Feynman.add('1-26', 'lessons', [
     "body": "<p>The elementary expression <i>t=∫ n ds/c</i> assumes a stationary medium characterized by a real scalar index at the frequency of interest. In a dispersive medium, <i>n</i> depends on frequency. Phase accumulation involves the phase index, while pulse or information timing requires group velocity and may be modified by absorption and reshaping. In an absorbing medium the index can be complex, and minimizing a simple real travel time is not a complete description. In anisotropic media, direction-dependent constitutive behavior replaces the scalar-index formula.</p><p>These qualifications do not make Fermat's principle useless. They identify the domain in which its elementary form is a controlled approximation and point toward broader variational formulations of wave propagation.</p>",
     "heading": "Scope of the optical-time form",
     "major": true
+   },
+   {
+    "heading": "Worked example - A reflected ray at a saddle",
+    "kind": "example",
+    "body": "<p>A source and receiver share the point <span class=\"fl-inline\">(0,h,0)</span> in air above a small concave mirror patch <span class=\"fl-inline\">y=x^2/(2R)</span>, with <span class=\"fl-inline\">R&gt;0</span>. The mirror is flat along <span class=\"fl-inline\">z</span>. A ray goes straight down to the vertex and returns along the normal. Must it be the shortest of the nearby reflected paths?</p><p><b>Solution.</b> Allow the reflection point to move to <span class=\"fl-inline\">(x,x^2/(2R),z)</span>. The two legs have equal length, so the round-trip path length <span class=\"fl-inline\">\\ell</span> satisfies</p><span class=\"fl-display\">\\frac{\\ell^2}{4}=x^2+z^2+\\left(h-\\frac{x^2}{2R}\\right)^2</span><span class=\"fl-display\">=h^2+(1-h/R)x^2+z^2+\\frac{x^4}{4R^2}.</span><p>There are no linear terms. Since <span class=\"fl-inline\">\\ell(0,0)=2h&gt;0</span>, both first derivatives of <span class=\"fl-inline\">\\ell</span> vanish at the vertex. This agrees with the law of reflection there.</p><p>Set <span class=\"fl-inline\">h=2R</span>. Small shifts in <span class=\"fl-inline\">x</span> shorten the path because the coefficient of <span class=\"fl-inline\">x^2</span> is negative. Shifts along <span class=\"fl-inline\">z</span> lengthen it. With a uniform light speed, the travel time has a saddle among these broken-line paths. The returning ray is stationary even though some neighboring trial paths take less time.</p>"
+   },
+   {
+    "heading": "Self-check - When the quadratic term disappears",
+    "kind": "check",
+    "body": "<p>Move the same source and receiver to <span class=\"fl-inline\">h=R</span>. What type of stationary point is the vertex now? Would inspecting only the quadratic term along <span class=\"fl-inline\">x</span> settle the question?</p>",
+    "answer": "<p>At <span class=\"fl-inline\">h=R</span> the <span class=\"fl-inline\">x^2</span> term vanishes. The exact excess in <span class=\"fl-inline\">\\ell^2/4</span> is <span class=\"fl-inline\">z^2+x^4/(4R^2)</span>, positive for every nonzero displacement. The vertex is a strict minimum in this family. Along <span class=\"fl-inline\">x</span> the first nonzero change is fourth order, so a zero second derivative alone would be inconclusive.</p>"
    }
   ]
  },
