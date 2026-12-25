@@ -171,35 +171,38 @@ Feynman.add('2-18', 'practice', {
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>Outside the active circular area, what ideal field follows from charging current <i>I</i> and circular symmetry?</p>",
+   "prompt": "<p>A circular vacuum capacitor of plate radius <span class=\"fl-inline\">R</span> charges at current <span class=\"fl-inline\">I&gt;0</span>. Neglect fringing and use the quasistatic approximation. What magnetic field magnitude follows in the gap plane for <span class=\"fl-inline\">r&gt;R</span>?</p>",
    "choices": [
     "<i>B=I/(2πε<sub>0</sub>r<sup>2</sup>)</i>",
     "<i>B=0</i> between capacitor plates",
     "<i>B=μ<sub>0</sub>Ir/(2π)</i>",
     "<i>B=μ<sub>0</sub>I/(2π r)</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>Inside a uniformly charged circular plate of radius <i>R</i>, how does the ideal magnetic field scale with <i>r&lt;R</i>?</p>",
+   "prompt": "<p>A circular vacuum capacitor of radius <span class=\"fl-inline\">R</span> charges uniformly at constant nonzero current. Neglect fringing. How does the magnetic field magnitude in the gap scale with radial distance <span class=\"fl-inline\">r&lt;R</span>?</p>",
    "choices": [
     "It is proportional to <i>1/r</i>.",
     "It decreases as <i>1/r<sup>2</sup></i>.",
     "It grows linearly with <i>r</i>.",
     "It is independent of <i>r</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 9,
    "prompt": "<p>Which statement best describes displacement current in a vacuum capacitor gap?</p>",
    "choices": [
-    "It is changing electric flux acting as a source of magnetic curl, not carrier transport across the gap.",
+    "A changing electric flux contributes to magnetic circulation without carrier transport across the gap.",
     "It is only a change of notation with no measurable field consequence.",
     "Electrons cross the vacuum instantaneously.",
     "It is a flow of magnetic monopoles."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -210,7 +213,8 @@ Feynman.add('2-18', 'practice', {
     "Charge stops being conserved.",
     "Magnetic divergence becomes nonzero.",
     "Self-propagating electromagnetic waves in source-free space."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
@@ -221,7 +225,8 @@ Feynman.add('2-18', 'practice', {
     "<b><i>F</i></b> <i>=q(</i> <b><i>B</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>)</i>",
     "<b><i>F</i></b> <i>=q</i> ∇ <i>·</i> <b><i>E</i></b>",
     "<b><i>F</i></b> <i>=ρ</i> <b><i>j</i></b>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -232,7 +237,8 @@ Feynman.add('2-18', 'practice', {
     "<b><i>p</i></b> <i>=m</i> <b><i>v</i></b> <i>(1-v<sup>2</sup>/c<sup>2</sup>)</i>",
     "<b><i>p</i></b> <i>=q</i> <b><i>A</i></b> in every gauge",
     "<b><i>p</i></b> <i>=m</i> <b><i>v</i></b> <i>/c<sup>2</sup></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -243,7 +249,8 @@ Feynman.add('2-18', 'practice', {
     "It replaces all boundary conditions.",
     "Maxwell's equations do not contain electric field.",
     "Fields alone do not specify how charged matter accelerates."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",

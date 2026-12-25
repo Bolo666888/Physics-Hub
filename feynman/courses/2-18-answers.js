@@ -142,71 +142,71 @@ Feynman.add('2-18', 'answers', {
  "MCQ-15": {
   "answer": "D",
   "page": 13,
-  "why": "<p>The Ampere-Maxwell loop encloses the full effective current.</p>",
+  "why": "<p>Take a circular path of radius <span class=\"fl-inline\">r&gt;R</span> in the gap. With uniform charging over the disk and negligible fringing, the path encloses the entire displacement current <span class=\"fl-inline\">I</span>. Symmetry makes <span class=\"fl-inline\">B</span> tangential and constant around the circle,</p><span class=\"fl-display\">2\\pi r B=\\mu_0 I,\\qquad B=\\frac{\\mu_0 I}{2\\pi r}.</span>",
   "other": {
-   "A": "<p>The option states \"<i>B=I/(2πε<sub>0</sub>r<sup>2</sup>)</i>.\" It conflicts with the controlling result: The Ampere-Maxwell loop encloses the full effective current. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"<i>B=0</i> between capacitor plates.\" It conflicts with the controlling result: The Ampere-Maxwell loop encloses the full effective current. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<i>B=μ<sub>0</sub>Ir/(2π)</i>.\" It conflicts with the controlling result: The Ampere-Maxwell loop encloses the full effective current. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The electric inverse-square form describes a different geometry and has the wrong units for a magnetic field produced by current.</p>",
+   "B": "<p>Although carriers do not cross the gap, changing electric flux through the enclosed disk produces circulation.</p>",
+   "C": "<p>Linear growth occurs inside the disk and needs a factor <span class=\"fl-inline\">1/R^2</span>. Here the enclosed current has already reached its full value.</p>"
   }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Enclosed changing flux is proportional to <i>r<sup>2</sup></i>, while circulation length is proportional to <i>r</i>.</p>",
+  "why": "<p>For <span class=\"fl-inline\">r&lt;R</span> only the area fraction <span class=\"fl-inline\">r^2/R^2</span> of the uniform changing flux contributes. The enclosed effective current is <span class=\"fl-inline\">I r^2/R^2</span>, so</p><span class=\"fl-display\">B=\\frac{\\mu_0 I}{2\\pi R^2}\\,r.</span><p>The field vanishes on the axis and meets the exterior value <span class=\"fl-inline\">\\mu_0I/(2\\pi R)</span> at the rim.</p>",
   "other": {
-   "A": "<p>The option states \"It is proportional to <i>1/r</i>..\" It conflicts with the controlling result: Enclosed changing flux is proportional to <i>r<sup>2</sup></i>, while circulation length is proportional to <i>r</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"It decreases as <i>1/r<sup>2</sup></i>..\" It conflicts with the controlling result: Enclosed changing flux is proportional to <i>r<sup>2</sup></i>, while circulation length is proportional to <i>r</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"It is independent of <i>r</i>..\" It conflicts with the controlling result: Enclosed changing flux is proportional to <i>r<sup>2</sup></i>, while circulation length is proportional to <i>r</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>Inverse-radius decay applies when the entire current is enclosed. Here a smaller loop encloses a smaller fraction.</p>",
+   "B": "<p>A spherical inverse-square flux law does not apply to the circulation around a circle.</p>",
+   "D": "<p>Constant field would make circulation proportional to the circumference. The enclosed changing flux grows with the area.</p>"
   }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 14,
-  "why": "<p>It shares the circulation role of current while remaining physically distinct from conduction.</p>",
+  "why": "<p>A changing electric field contributes <span class=\"fl-inline\">\\mathbf j_d=\\epsilon_0\\partial_t\\mathbf E</span> to the magnetic curl law. Across a vacuum gap its integral can equal the charging current in a lead even though electrons accumulate on the plates.</p>",
   "other": {
-   "B": "<p>The option states \"It is only a change of notation with no measurable field consequence..\" It conflicts with the controlling result: It shares the circulation role of current while remaining physically distinct from conduction. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"Electrons cross the vacuum instantaneously..\" It conflicts with the controlling result: It shares the circulation role of current while remaining physically distinct from conduction. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"It is a flow of magnetic monopoles..\" It conflicts with the controlling result: It shares the circulation role of current while remaining physically distinct from conduction. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>A probe of magnetic circulation in the gap can detect the contribution even where the conduction current vanishes.</p>",
+   "C": "<p>The ideal plates store opposite charges. Electron transport through the vacuum would require a separate conduction mechanism.</p>",
+   "D": "<p>This term involves the electric field derivative. Magnetic flux through a closed surface remains zero throughout the charging process.</p>"
   }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The two curl laws support finite-speed field propagation.</p>",
+  "why": "<p>In vacuum take the curl of Faraday's law and use the magnetic curl relation. Since <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span> in the region, this gives</p><span class=\"fl-display\">\\nabla^2\\mathbf E=\\mu_0\\epsilon_0\\partial_t^2\\mathbf E.</span><p>The equation admits pulses moving at <span class=\"fl-inline\">1/\\sqrt{\\mu_0\\epsilon_0}</span> without any local current. A corresponding wave equation holds for the magnetic field.</p>",
   "other": {
-   "A": "<p>The option states \"Electrostatic potential becomes the only field variable..\" It conflicts with the controlling result: The two curl laws support finite-speed field propagation. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"Charge stops being conserved..\" It conflicts with the controlling result: The two curl laws support finite-speed field propagation. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"Magnetic divergence becomes nonzero..\" It conflicts with the controlling result: The two curl laws support finite-speed field propagation. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>A purely electrostatic potential would give zero electric curl, excluding the wave's changing magnetic field.</p>",
+   "B": "<p>The added term enforces compatibility with charge conservation when the source density varies.</p>",
+   "C": "<p>Taking the divergence of Faraday's law shows <span class=\"fl-inline\">\\partial_t(\\nabla\\cdot\\mathbf B)=0</span>. An initially vanishing magnetic divergence remains zero.</p>"
   }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The Lorentz force combines electric and magnetic field effects.</p>",
+  "why": "<p>A point charge at rest feels <span class=\"fl-inline\">q\\mathbf E</span>. Motion adds a force perpendicular to both velocity and magnetic field,</p><span class=\"fl-display\">\\mathbf F=q(\\mathbf E+\\mathbf v\\times\\mathbf B).</span><p>Dotting with <span class=\"fl-inline\">\\mathbf v</span> leaves <span class=\"fl-inline\">q\\mathbf E\\cdot\\mathbf v</span>. Only the electric term does work on the particle in this frame.</p>",
   "other": {
-   "B": "<p>The option states \"<b><i>F</i></b> <i>=q(</i> <b><i>B</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>)</i>.\" It conflicts with the controlling result: The Lorentz force combines electric and magnetic field effects. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<b><i>F</i></b> <i>=q</i> ∇ <i>·</i> <b><i>E</i></b>.\" It conflicts with the controlling result: The Lorentz force combines electric and magnetic field effects. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<b><i>F</i></b> <i>=ρ</i> <b><i>j</i></b>.\" It conflicts with the controlling result: The Lorentz force combines electric and magnetic field effects. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>At rest this would predict a force proportional to the magnetic field even when the electric field vanishes.</p>",
+   "C": "<p>Divergence is a scalar. A uniform electric field has zero divergence yet accelerates a test charge.</p>",
+   "D": "<p>Density times current describes local source quantities and has the wrong dimensions for a single-particle force.</p>"
   }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Relativistic momentum grows with the Lorentz factor.</p>",
+  "why": "<p>For rest mass <span class=\"fl-inline\">m</span> write the mechanical momentum as <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v</span>. At <span class=\"fl-inline\">v=0.8c</span>,</p><span class=\"fl-display\">\\gamma=(1-0.8^2)^{-1/2}=5/3.</span><p>This gives <span class=\"fl-inline\">p=4mc/3</span> and the low-speed limit returns <span class=\"fl-inline\">p\\simeq mv</span>.</p>",
   "other": {
-   "B": "<p>The option states \"<b><i>p</i></b> <i>=m</i> <b><i>v</i></b> <i>(1-v<sup>2</sup>/c<sup>2</sup>)</i>.\" It conflicts with the controlling result: Relativistic momentum grows with the Lorentz factor. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<b><i>p</i></b> <i>=q</i> <b><i>A</i></b> in every gauge.\" It conflicts with the controlling result: Relativistic momentum grows with the Lorentz factor. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<b><i>p</i></b> <i>=m</i> <b><i>v</i></b> <i>/c<sup>2</sup></i>.\" It conflicts with the controlling result: Relativistic momentum grows with the Lorentz factor. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>Multiplication by <span class=\"fl-inline\">1-v^2/c^2</span> would send momentum to zero as speed approaches <span class=\"fl-inline\">c</span> from below.</p>",
+   "C": "<p>A gauge transformation can change <span class=\"fl-inline\">\\mathbf A</span> while leaving the trajectory unchanged. The canonical momentum includes both mechanical momentum and <span class=\"fl-inline\">q\\mathbf A</span>.</p>",
+   "D": "<p>Dividing <span class=\"fl-inline\">m\\mathbf v</span> by a speed squared gives the wrong dimensions and fails the low-speed limit.</p>"
   }
  },
  "MCQ-21": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The force law connects a field solution to mechanical response.</p>",
+  "why": "<p>Maxwell's equations determine the fields for given sources and data. To predict a trajectory one must also evolve the particle momentum,</p><span class=\"fl-display\">\\frac{d\\mathbf p}{dt}=q(\\mathbf E+\\mathbf v\\times\\mathbf B).</span><p>For example, opposite charges released from rest at the same point feel opposite electric forces.</p>",
   "other": {
-   "A": "<p>The option states \"The force law creates charge conservation..\" It conflicts with the controlling result: The force law connects a field solution to mechanical response. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"It replaces all boundary conditions..\" It conflicts with the controlling result: The force law connects a field solution to mechanical response. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"Maxwell's equations do not contain electric field..\" It conflicts with the controlling result: The force law connects a field solution to mechanical response. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>Taking the divergence of the magnetic curl law already gives continuity when combined with Gauss's law.</p>",
+   "B": "<p>Even a known force law leaves the initial particle state and the fields at the boundaries unspecified.</p>",
+   "C": "<p>Electric field appears in Gauss's law, Faraday's law and the displacement term of the magnetic curl law.</p>"
   }
  },
  "MCQ-22": {
