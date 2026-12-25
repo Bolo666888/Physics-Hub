@@ -243,68 +243,74 @@ Feynman.add('3-17', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Which spin-half amplitude gives the probability to remain up after a <i>y</i> rotation by <i>θ</i>?</p>",
+   "prompt": "<p>Starting in <span class=\"fl-inline\">|+z\\rangle</span>, what is the amplitude <span class=\"fl-inline\">\\langle+z|R_y(\\theta)|+z\\rangle</span> for spin one half?</p>",
    "choices": [
-    "<i>cosθ</i>.",
-    "<i>cos(θ/2)</i>.",
-    "<i>sin(θ/2)</i>.",
-    "One for every angle."
-   ]
+    "<span class=\"fl-inline\">\\cos\\theta</span>",
+    "<span class=\"fl-inline\">\\cos(\\theta/2)</span>",
+    "<span class=\"fl-inline\">\\sin(\\theta/2)</span>",
+    "<span class=\"fl-inline\">\\cos^2(\\theta/2)</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
    "page": 8,
    "prompt": "<p>What happens to a spin-half state under a <i>2π</i> rotation?</p>",
    "choices": [
-    "It becomes orthogonal to itself.",
-    "Its probability norm becomes negative.",
-    "It acquires helicity zero.",
-    "The state vector gains a global factor <i>-1</i>."
-   ]
+    "It becomes orthogonal to the input.",
+    "The probabilities of the two projections are interchanged.",
+    "The ket returns with factor <span class=\"fl-inline\">+1</span> for any initial state.",
+    "The ket gains a factor <span class=\"fl-inline\">-1</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>For spin one, what must the squared amplitudes in any rotation-matrix column sum to?</p>",
+   "prompt": "<p>For a spin-one rotation, what is the sum of squared moduli down a single column?</p>",
    "choices": [
-    "Three because there are three outcomes.",
-    "Zero because amplitudes cancel.",
-    "One.",
-    "The rotation angle in radians."
-   ]
+    "<span class=\"fl-inline\">3</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">\\cos^2\\theta</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
    "page": 8,
    "prompt": "<p>What must be declared before using a rotation table?</p>",
    "choices": [
-    "Only the numerical angle; all other choices are universal.",
-    "Basis order, basis phases, rotation axis, and active or passive convention.",
-    "The detector efficiency instead of the state basis.",
-    "A classical trajectory for each spin component."
-   ]
+    "The angle alone.",
+    "Basis order, phases, rotation axis and whether states or axes turn.",
+    "Only the eigenvalues of the rotation.",
+    "Only the probabilities in one input column."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>Why is the historical statement 'a massless neutrino has one helicity' not a general modern parity theorem?</p>",
+   "prompt": "<p>Why does the historical massless-neutrino discussion require care when applied to parity and weak interactions?</p>",
    "choices": [
-    "Every particle must have both helicities with equal weak rates.",
-    "Photon helicity proves neutrinos are spin one.",
-    "Historical conventions can replace experimental evidence.",
-    "Neutrino mass and weak-interaction chirality require a more careful modern treatment."
-   ]
+    "All weak processes must populate the two helicities equally.",
+    "Helicity and chirality agree exactly for any massive particle at any speed.",
+    "Spatial inversion leaves the spin projection on momentum unchanged.",
+    "Neutrino masses and the chiral structure of the weak current require distinguishing helicity from chirality."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A perturbation <i>ε V</i> is added with <i>[Q,V]≠0</i>. What follows?</p>",
+   "prompt": "<p>A symmetry of <span class=\"fl-inline\">H</span> has <span class=\"fl-inline\">[Q,H]=0</span>. Add <span class=\"fl-inline\">\\varepsilon V</span> with <span class=\"fl-inline\">\\varepsilon\\ne0</span> and <span class=\"fl-inline\">[Q,V]\\ne0</span>. Which consequence follows?</p>",
    "choices": [
-    "The symmetry is broken at order controlled by <i>ε</i>, allowing formerly forbidden mixing.",
-    "The symmetry remains exact for every nonzero <i>ε</i>.",
-    "Every conservation law disappears at once.",
-    "Only the notation for <i>Q</i> changes."
-   ]
+    "The old symmetry is broken and mixing between its sectors becomes possible.",
+    "The symmetry remains exact for sufficiently small <span class=\"fl-inline\">\\varepsilon</span>.",
+    "Every other conserved operator must now fail to commute.",
+    "Transition probabilities between all sectors start linearly in <span class=\"fl-inline\">\\varepsilon</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
@@ -315,7 +321,8 @@ Feynman.add('3-17', 'practice', {
     "Yes, it may mix states inside the same conserved eigenspace.",
     "Only if <i>Q</i> becomes nonunitary.",
     "Mixing changes <i>q</i> into a probability."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
@@ -326,7 +333,8 @@ Feynman.add('3-17', 'practice', {
     "No parity because sign changed.",
     "Zero parity.",
     "Odd parity, <i>-1</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-29",
@@ -337,18 +345,20 @@ Feynman.add('3-17', 'practice', {
     "Conclude parity is not conserved.",
     "Diagonalize parity within that energy subspace.",
     "Remove one state to eliminate degeneracy."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>Under the same inversion, how does linear momentum transform?</p>",
+   "prompt": "<p>How does the linear momentum operator transform under full spatial inversion?</p>",
    "choices": [
     "It remains unchanged like angular momentum.",
     "It becomes complex.",
     "Its magnitude must vanish.",
     "It reverses sign."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",

@@ -202,101 +202,101 @@ Feynman.add('3-17', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The spinor representation uses the half angle; squaring gives <i>cos<sup>2</sup>(θ/2)</i>. Deeper check: Evaluate a <i>2π</i> rotation at amplitude level.</p>",
+  "why": "<p>In the ordered spinor basis the chapter's axes rotation gives</p><span class=\"fl-display\">R_y(\\theta)|+\\rangle=\\cos(\\theta/2)|+\\rangle-\\sin(\\theta/2)|-\\rangle.</span><p>The up amplitude is <span class=\"fl-inline\">\\cos(\\theta/2)</span>, and the probability is its square. A full <span class=\"fl-inline\">2\\pi</span> rotation gives amplitude <span class=\"fl-inline\">-1</span> and probability one.</p>",
   "other": {
-   "A": "<p>The algebraic value in \"<i>cosθ</i>\" does not follow from the rotation phases or normalized probabilities. Evaluating spin-half rotation rule gives \"<i>cos(θ/2)</i>.\"</p>",
-   "C": "<p>The algebraic value in \"<i>sin(θ/2)</i>\" does not follow from the rotation phases or normalized probabilities. Evaluating spin-half rotation rule gives \"<i>cos(θ/2)</i>.\"</p>",
-   "D": "<p>The absolute wording in \"One for every angle\" ignores the stated degeneracy or convention. The restricted symmetry argument in spin-half rotation rule supports \"<i>cos(θ/2)</i>.\"</p>"
+   "A": "<p>A half turn sends the up state to a down state. This proposed amplitude would have magnitude one there.</p>",
+   "C": "<p>The sine supplies the magnitude of the flipped component, which vanishes for zero rotation.</p>",
+   "D": "<p>This is the return probability. Squaring erases the sign of the spinor amplitude.</p>"
   }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Each <i>m=±1/2</i> component gains the spinor sign; a lone global sign leaves probabilities unchanged. Deeper check: Explain the <i>4π</i> return.</p>",
+  "why": "<p>At <span class=\"fl-inline\">\\phi=2\\pi</span> the two eigenphases are <span class=\"fl-inline\">e^{i\\pi}=e^{-i\\pi}=-1</span>. Thus the entire spinor changes sign, and a second full turn gives <span class=\"fl-inline\">(-1)^2=+1</span>. The sign is invisible for a single isolated path but can be relative to an unrotated interferometer arm.</p>",
   "other": {
-   "A": "<p>The claim \"It becomes orthogonal to itself\" does not follow from spinor rotation phase: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The state vector gains a global factor <i>-1</i>.\"</p>",
-   "B": "<p>The claim \"Its probability norm becomes negative\" does not follow from spinor rotation phase: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The state vector gains a global factor <i>-1</i>.\"</p>",
-   "C": "<p>The statement \"It acquires helicity zero\" miscounts angular-momentum or polarization states. Using spinor rotation phase gives the physically allowed result \"The state vector gains a global factor <i>-1</i>.\"</p>"
+   "A": "<p>The overlap has magnitude one, so the initial and final rays coincide.</p>",
+   "B": "<p>Both components acquire the same phase. Their magnitudes are unchanged.</p>",
+   "C": "<p>An unchanged ray can have a sign change at the vector level. A <span class=\"fl-inline\">4\\pi</span> turn restores the vector itself.</p>"
   }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Unitarity preserves the norm of each rotated basis state. Deeper check: Check another column.</p>",
+  "why": "<p>For the <span class=\"fl-inline\">m=0</span> input column the weights add to</p><span class=\"fl-display\">\\tfrac12\\sin^2\\theta+\\cos^2\\theta+\\tfrac12\\sin^2\\theta=1.</span><p>For <span class=\"fl-inline\">m=+1</span>, put <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>. Its sum is <span class=\"fl-inline\">c^4+2c^2s^2+s^4=(c^2+s^2)^2=1</span>. This is column normalization of a unitary matrix.</p>",
   "other": {
-   "A": "<p>The claim \"Three because there are three outcomes\" does not follow from spin-one rotation normalization: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"One.\"</p>",
-   "B": "<p>The claim \"Zero because amplitudes cancel\" does not follow from spin-one rotation normalization: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"One.\"</p>",
-   "D": "<p>The claim \"The rotation angle in radians\" does not follow from spin-one rotation normalization: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"One.\"</p>"
+   "A": "<p>Three is the total over all three normalized columns together.</p>",
+   "B": "<p>Different orthogonal columns have zero inner product. The inner product of one column with itself is its squared norm.</p>",
+   "D": "<p>This is only one probability for an <span class=\"fl-inline\">m=0</span> input rotated about <span class=\"fl-inline\">y</span>. The other outcomes carry the remaining weight.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Matrix signs and placement depend on conventions although observables do not. Deeper check: Transform one matrix element under rephasing.</p>",
+  "why": "<p>With <span class=\"fl-inline\">|j\\rangle'=e^{i\\chi_j}|j\\rangle</span> the same rotation has entries</p><span class=\"fl-display\">R'_{ij}=e^{i(\\chi_j-\\chi_i)}R_{ij}.</span><p>A sign flip of one basis ket changes off-diagonal entries without changing the physics. The basis order, phases, axis and active or passive interpretation must all agree before two tables are compared.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"Only the numerical angle; all other choices are universal\" ignores the stated degeneracy or convention. The restricted symmetry argument in rotation-table convention audit supports \"Basis order, basis phases, rotation axis, and active or passive convention.\"</p>",
-   "C": "<p>The claim \"The detector efficiency instead of the state basis\" does not follow from rotation-table convention audit: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Basis order, basis phases, rotation axis, and active or passive convention.\"</p>",
-   "D": "<p>The statement \"A classical trajectory for each spin component\" miscounts angular-momentum or polarization states. Using rotation-table convention audit gives the physically allowed result \"Basis order, basis phases, rotation axis, and active or passive convention.\"</p>"
+   "A": "<p>An angle does not identify an axis or determine whether to use an operator or its inverse.</p>",
+   "C": "<p>The same eigenvalues can correspond to different matrices in the laboratory basis.</p>",
+   "D": "<p>One set of probabilities omits phases required for superpositions and the other input directions.</p>"
   }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The chapter's symmetry logic remains valuable, but modern neutrinos are not exactly massless and helicity is frame-dependent for massive particles. Deeper check: Distinguish helicity and chirality.</p>",
+  "why": "<p>Helicity is the projection of spin along momentum. For a massive particle a collinear boost can reverse its momentum without reversing its spin, changing the helicity. Chirality instead labels the components selected by the weak current. Neutrino oscillations require nonzero mass-squared differences, so the historical massless limit cannot establish a universal parity rule.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"Every particle must have both helicities with equal weak rates\" ignores the stated degeneracy or convention. The restricted symmetry argument in domain of the helicity approximation supports \"Neutrino mass and weak-interaction chirality require a more careful modern treatment.\"</p>",
-   "B": "<p>The statement \"Photon helicity proves neutrinos are spin one\" miscounts angular-momentum or polarization states. Using domain of the helicity approximation gives the physically allowed result \"Neutrino mass and weak-interaction chirality require a more careful modern treatment.\"</p>",
-   "C": "<p>The claim \"Historical conventions can replace experimental evidence\" does not follow from domain of the helicity approximation: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Neutrino mass and weak-interaction chirality require a more careful modern treatment.\"</p>"
+   "A": "<p>Equal helicity rates do not follow from angular momentum conservation. Weak interactions can distinguish chiral components.</p>",
+   "B": "<p>For a massive particle helicity can change under a boost. It cannot in general be equated with a chiral projection.</p>",
+   "C": "<p>Parity reverses momentum while preserving the axial spin, so their signed projection changes sign.</p>"
   }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The new commutator is <i>ε[Q,V]</i>, so amplitudes between old sectors can appear perturbatively. Deeper check: Relate a weak matrix element to a broken selection rule.</p>",
+  "why": "<p>For <span class=\"fl-inline\">H'=H+\\varepsilon V</span> and <span class=\"fl-inline\">[Q,H]=0</span>, the new commutator is</p><span class=\"fl-display\">[Q,H']=\\varepsilon[Q,V].</span><p>Between two different eigenvalue sectors a nonzero matrix element <span class=\"fl-inline\">V_{fi}</span> gives an initial transfer amplitude <span class=\"fl-inline\">-i\\varepsilon V_{fi}\\,dt/\\hbar</span>. Its probability starts at order <span class=\"fl-inline\">\\varepsilon^2</span> at fixed short time.</p>",
   "other": {
-   "B": "<p>The absolute wording in \"The symmetry remains exact for every nonzero <i>ε</i>\" ignores the stated degeneracy or convention. The restricted symmetry argument in symmetry commutation supports \"The symmetry is broken at order controlled by <i>ε</i>, allowing formerly forbidden mixing.\"</p>",
-   "C": "<p>The absolute wording in \"Every conservation law disappears at once\" ignores the stated degeneracy or convention. The restricted symmetry argument in symmetry commutation supports \"The symmetry is broken at order controlled by <i>ε</i>, allowing formerly forbidden mixing.\"</p>",
-   "D": "<p>The algebraic value in \"Only the notation for <i>Q</i> changes\" does not follow from the rotation phases or normalized probabilities. Evaluating symmetry commutation gives \"The symmetry is broken at order controlled by <i>ε</i>, allowing formerly forbidden mixing.\"</p>"
+   "B": "<p>A small nonzero commutator can give approximate conservation but does not satisfy exact commutation.</p>",
+   "C": "<p>A different conserved operator may commute with both <span class=\"fl-inline\">H</span> and <span class=\"fl-inline\">V</span>.</p>",
+   "D": "<p>A formerly forbidden amplitude can start linearly. Its squared magnitude then begins quadratically, and some matrix elements may still vanish.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Conservation fixes the sector, not an arbitrary basis inside it. Deeper check: Distinguish a label from a complete set of quantum numbers.</p>",
+  "why": "<p>Take <span class=\"fl-inline\">Q=qI</span> within a two-dimensional sector and <span class=\"fl-inline\">H=g\\sigma_x</span> there. These operators commute, yet starting in the first basis ket gives</p><span class=\"fl-display\">P_{1\\to2}(t)=\\sin^2(gt/\\hbar).</span><p>A single label <span class=\"fl-inline\">q</span> specifies the sector. Resolving a particular state inside it requires more information.</p>",
   "other": {
-   "A": "<p>The option \"No, a conserved label freezes every coefficient\" confuses conservation of a symmetry sector with invariance of every basis vector. Under conserved symmetry sector, the sector may mix while the supported conclusion remains \"Yes, it may mix states inside the same conserved eigenspace.\"</p>",
-   "C": "<p>The algebraic value in \"Only if <i>Q</i> becomes nonunitary\" does not follow from the rotation phases or normalized probabilities. Evaluating conserved symmetry sector gives \"Yes, it may mix states inside the same conserved eigenspace.\"</p>",
-   "D": "<p>The option \"Mixing changes <i>q</i> into a probability\" confuses conservation of a symmetry sector with invariance of every basis vector. Under conserved symmetry sector, the sector may mix while the supported conclusion remains \"Yes, it may mix states inside the same conserved eigenspace.\"</p>"
+   "A": "<p>Conservation of <span class=\"fl-inline\">q</span> restricts where the state can go. It does not require the Hamiltonian to be diagonal in the chosen basis.</p>",
+   "C": "<p>A unitary symmetry operator can act as a common phase throughout a multidimensional sector.</p>",
+   "D": "<p>The eigenvalue labels the sector. Probabilities describe the outcomes of measurements within or across sectors.</p>"
   }
  },
  "MCQ-28": {
   "answer": "D",
   "page": 13,
-  "why": "<p>The sign is the parity eigenvalue; global minus after one inversion returns to plus after two. Deeper check: Classify the first three symmetric-well states.</p>",
+  "why": "<p>If <span class=\"fl-inline\">P|\\psi\\rangle=-|\\psi\\rangle</span>, the parity eigenvalue is <span class=\"fl-inline\">-1</span> and applying <span class=\"fl-inline\">P</span> again gives <span class=\"fl-inline\">+|\\psi\\rangle</span>. In a symmetric one-dimensional well, the first excited bound state has one central node and this odd parity, between even ground and second excited states when those levels exist.</p>",
   "other": {
-   "A": "<p>The alternative \"Even parity, <i>+1</i>\" applies the wrong spatial transformation or eigenvalue rule. Under parity squared, the valid conclusion is \"Odd parity, <i>-1</i>.\"</p>",
-   "B": "<p>The alternative \"No parity because sign changed\" applies the wrong spatial transformation or eigenvalue rule. Under parity squared, the valid conclusion is \"Odd parity, <i>-1</i>.\"</p>",
-   "C": "<p>The alternative \"Zero parity\" applies the wrong spatial transformation or eigenvalue rule. Under parity squared, the valid conclusion is \"Odd parity, <i>-1</i>.\"</p>"
+   "A": "<p>An even state returns with the same sign under one inversion.</p>",
+   "B": "<p>A proportional result is precisely the eigenstate condition, including proportionality by <span class=\"fl-inline\">-1</span>.</p>",
+   "C": "<p>A zero eigenvalue would contradict <span class=\"fl-inline\">P^2=I</span> on a nonzero ket.</p>"
   }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Commuting Hermitian operators admit a common eigenbasis, but an arbitrary degenerate basis need not be common. Deeper check: Construct even and odd combinations of exchanged states.</p>",
+  "why": "<p>If <span class=\"fl-inline\">P</span> interchanges two orthonormal degenerate states <span class=\"fl-inline\">|a\\rangle</span> and <span class=\"fl-inline\">|b\\rangle</span>, then</p><span class=\"fl-display\">|\\pm\\rangle=\\frac{|a\\rangle\\pm|b\\rangle}{\\sqrt2}</span><p>have parity <span class=\"fl-inline\">\\pm1</span> and the original energy. Diagonalizing the restriction of <span class=\"fl-inline\">P</span> to the degenerate eigenspace finds these symmetry-adapted combinations.</p>",
   "other": {
-   "A": "<p>The alternative \"Assign every basis vector even parity without calculation\" applies the wrong spatial transformation or eigenvalue rule. Under nondegenerate and degenerate parity logic, the valid conclusion is \"Diagonalize parity within that energy subspace.\"</p>",
-   "B": "<p>The alternative \"Conclude parity is not conserved\" applies the wrong spatial transformation or eigenvalue rule. Under nondegenerate and degenerate parity logic, the valid conclusion is \"Diagonalize parity within that energy subspace.\"</p>",
-   "D": "<p>The claim \"Remove one state to eliminate degeneracy\" does not follow from nondegenerate and degenerate parity logic: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Diagonalize parity within that energy subspace.\"</p>"
+   "A": "<p>A degenerate space can include both signs. Assigning every state the same parity needs proof.</p>",
+   "B": "<p>Commutation guarantees preservation of the energy subspace under parity even when the initial basis mixes parity labels.</p>",
+   "D": "<p>Removing a ket changes the dimension of the physical energy subspace.</p>"
   }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Momentum is a polar vector and changes sign under inversion. Deeper check: Classify <b><i>S</i></b> <i>·</i> <b><i>p</i></b>.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\mathbf p=-i\\hbar\\nabla</span>, inversion changes the sign of each derivative by the chain rule. Therefore</p><span class=\"fl-display\">P\\mathbf pP^{-1}=-\\mathbf p.</span><p>Angular momentum and spin are axial vectors, so <span class=\"fl-inline\">\\mathbf S\\cdot\\mathbf p</span> changes sign while <span class=\"fl-inline\">\\mathbf p^2</span> is invariant.</p>",
   "other": {
-   "A": "<p>The option \"It remains unchanged like angular momentum\" assigns the wrong generator or transformation sign. Expanding the declared active operator in polar versus axial transformation instead gives \"It reverses sign.\"</p>",
-   "B": "<p>The claim \"It becomes complex\" does not follow from polar versus axial transformation: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"It reverses sign.\"</p>",
-   "C": "<p>The claim \"Its magnitude must vanish\" does not follow from polar versus axial transformation: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"It reverses sign.\"</p>"
+   "A": "<p>Orbital angular momentum contains both position and momentum. Their two signs cancel in its cross product.</p>",
+   "B": "<p>Inversion changes the vector direction without introducing complex conjugation.</p>",
+   "C": "<p>A nonzero momentum can reverse direction while retaining exactly the same magnitude.</p>"
   }
  },
  "MCQ-31": {
