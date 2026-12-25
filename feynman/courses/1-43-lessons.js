@@ -15,6 +15,10 @@ Feynman.add('1-43', 'lessons', [
     "major": true
    },
    {
+    "body": "<p>Suppose a molecule has gone three mean times without colliding. To find its chance of surviving one more mean time, count the survivors at four mean times and divide by the number still in flight at three.</p><span class=\"fl-display\">\\Pr(T&gt;4\\tau\\mid T&gt;3\\tau)=\\frac{e^{-4}}{e^{-3}}=e^{-1}.</span><p>The previous waiting time cancels. This memoryless property follows from a constant collision probability per unit time among the survivors. It can fail if the molecules have different persistent speeds. The unusually long flights may then select a slower group with a lower collision rate.</p>",
+    "heading": "Does a long flight make a collision overdue?"
+   },
+   {
     "body": "<p>If <i>τ=2.0 ns</i>, the probability of no collision for <i>5.0 ns</i> is</p><span class=\"fl-display\">P=e^{-5/2}=0.0821</span><p>The probability of at least one collision is <i>1-P=0.9179</i>. The conditional probability of surviving an additional <i>1.0 ns</i>, given survival to <i>5.0 ns</i>, is still <i>e<sup>−1/2</sup>=0.6065</i>.</p>",
     "heading": "Worked Example 1 -- Collision survival",
     "kind": "example"
@@ -41,6 +45,10 @@ Feynman.add('1-43', 'lessons', [
     "body": "<p>Let the background contain <i>n<sub>0</sub></i> targets per unit volume, each presenting effective collision cross section <i>σ<sub>c</sub></i>. In traveling distance <i>dx</i>, a test particle sweeps volume <i>σ<sub>c</sub>dx</i>. The expected number of target centers in that volume is <i>n<sub>0</sub>σ<sub>c</sub>dx</i>, which is the small collision probability:</p><span class=\"fl-display\">dP_{\\mathrm{coll}}=n_0\\sigma _c\\,dx</span><p>Compare with <i>dx/l</i>:</p><span class=\"fl-display\">\\frac1\\ell=n_0\\sigma _c,\\quad \\ell=\\frac1{n_0\\sigma _c}</span><p>For hard spheres of radii <i>r<sub>1</sub>,r<sub>2</sub></i>, a geometric estimate is</p><span class=\"fl-display\">\\sigma _c=\\pi(r_1+r_2)^2</span><p>An interaction cross section need not equal a literal hard outline. Long-range forces, energy-dependent scattering probability, and quantum waves can make it larger, smaller, or speed dependent.</p>",
     "heading": "Cross section and density",
     "major": true
+   },
+   {
+    "body": "<p>Freeze the target molecules and follow the center of a moving hard sphere. A collision occurs when the two centers come within <span class=\"fl-inline\">r_1+r_2</span>. Looking along the direction of travel, the allowed target centers therefore fill a disk of area <span class=\"fl-inline\">\\pi(r_1+r_2)^2</span>.</p><p>For equal spheres of radius <span class=\"fl-inline\">r</span>, the collision area is <span class=\"fl-inline\">4\\pi r^2</span>. Using the silhouette <span class=\"fl-inline\">\\pi r^2</span> of only the moving molecule would undercount encounters by four and overestimate the mean free path by the same factor. This geometric correction is separate from the effect of target motion.</p>",
+    "heading": "Why the cross section uses the sum of the radii"
    },
    {
     "body": "<p>For <i>n<sub>0</sub>=2.5×10<sup>25</sup> m<sup>−3</sup></i> and <i>σ<sub>c</sub>=4.0×10<sup>−19</sup> m<sup>2</sup></i>,</p><span class=\"fl-display\">\\ell=\\frac1{(2.5\\times10^{25})(4.0\\times10^{-19})}=1.0\\times10^{-7}\\ \\mathrm m</span><p>At representative speed <i>v=500 m s<sup>−1</sup></i>, the mean time is <i>l/v=2.0×10<sup>−10</sup> s</i>.</p>",
@@ -104,6 +112,10 @@ Feynman.add('1-43', 'lessons', [
     "major": true
    },
    {
+    "body": "<p>During a short time <span class=\"fl-inline\">\\Delta t</span>, positive carriers with drift speed <span class=\"fl-inline\">v_d</span> sweep through a slab of thickness <span class=\"fl-inline\">v_d\\Delta t</span> next to a plane inside the gas. The slab contains <span class=\"fl-inline\">n_i A v_d\\Delta t</span> ions on average. Multiplying by the charge and dividing by time gives the current.</p><span class=\"fl-display\">I=\\frac{q\\,n_i A v_d\\Delta t}{\\Delta t}=n_i q A v_d.</span><p>Random thermal motion carries ions through the plane in both directions. Those large opposing rates cancel on average. The small directed drift supplies their difference. This explains why inserting the much larger thermal speed into the current formula gives a misleading answer.</p>",
+    "heading": "Counting the charge that reaches a plate"
+   },
+   {
     "body": "<p>Let <i>n<sub>i</sub>=1.0×10<sup>16</sup> m<sup>−3</sup></i>, <i>|q|=e</i>, <i>μ=2.0×10<sup>14</sup> m s<sup>−1</sup> N<sup>−1</sup></i>, <i>A=1.0×10<sup>−3</sup> m<sup>2</sup></i>, and <i>b=0.020 m</i>. Then</p><span class=\"fl-display\">G=\\frac1R=n_iq^2\\mu \\frac Ab=2.57\\times10^{-9}\\ \\mathrm S</span><p>At <i>V=100 V</i>, the current is <i>2.57×10<sup>−7</sup> A</i>. Recombination, field nonuniformity, and space charge are neglected.</p>",
     "heading": "Worked Example 4 -- Conductance of an ionized gas",
     "kind": "example"
@@ -112,6 +124,12 @@ Feynman.add('1-43', 'lessons', [
     "body": "<p>If conventional electrical mobility is <i>μ<sub>E</sub>=v<sub>d</sub>/E</i>, then <i>μ<sub>E</sub>=|q|μ</i> and conductivity is <i>σ=n|q|μ<sub>E</sub></i> for one carrier sign. Both forms are correct within their definitions. Mixing them produces an erroneous extra factor of charge.</p>",
     "heading": "Misconception repair 2 -- Mobility conventions",
     "kind": "alert"
+   },
+   {
+    "body": "<p>A neutral gas has equal densities of singly charged positive and negative ions. The negative ions have twice the mobility per unit force of the positive ions. What fraction of the total current comes from the negative ions?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>For each species, reversing the charge reverses both the force and the drift. Hence <span class=\"fl-inline\">qv_d=\\mu q^2E</span> has the same sign for both species. Densities and charge magnitudes are equal, so the currents are in the ratio of mobilities. The negative ions carry two parts out of three. Electrical neutrality fixes the net charge density and still allows a current.</p>"
    }
   ]
  },

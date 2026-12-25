@@ -215,6 +215,12 @@ Feynman.add('1-44', 'lessons', [
     "body": "<p>A simple equilibrium state can often be described by two independent intensive or extensive variables once composition is fixed. One investigator may use <i>(T,V)</i>, another <i>(p,T)</i>, and another <i>(p,V)</i>. Equations of state translate between them. Internal energy and entropy can be expressed in any convenient coordinates:</p><span class=\"fl-display\">U=U(T,V),\\quad  S=S(T,V)</span><p>or, after a change of variables, as functions of <i>p</i> and <i>T</i>. Thermodynamics can seem difficult because notation changes with the problem, not because the laws themselves multiply. Always identify independent variables and avoid differentiating as though all state variables were independent.</p>",
     "heading": "State variables and coordinate choices",
     "major": true
+   },
+   {
+    "body": "<p>A reversible engine takes 600 J from a hot bath and rejects 400 J to an intermediate bath. A second reversible engine takes all 400 J and rejects 300 J to a cold bath at 300 K. What temperatures does this assign to the other baths? Would bypassing the middle bath change the hot temperature?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Work upward from the known bath. Reversibility gives a heat ratio equal to the absolute temperature ratio for each engine.</p><span class=\"fl-display\">T_M=300\\,\\mathrm K\\frac{400}{300}=400\\,\\mathrm K,</span><span class=\"fl-display\">T_H=400\\,\\mathrm K\\frac{600}{400}=600\\,\\mathrm K.</span><p>The intermediate heat cancels when the ratios are multiplied. A single reversible engine between the endpoint baths has the same <span class=\"fl-inline\">600/300</span> ratio. This consistency allows different reversible devices to define the same scale.</p>"
    }
   ]
  },

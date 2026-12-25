@@ -104,6 +104,12 @@ Feynman.add('1-42', 'lessons', [
     "body": "<p>Dilution shifts equilibrium because it changes encounter statistics and translational state counting. It does not lower the energy needed to ionize one atom. A rare ionization can persist longer when recombination partners are far apart.</p>",
     "heading": "Misconception repair 2 -- Low density creates energy",
     "kind": "alert"
+   },
+   {
+    "body": "<p>At fixed temperature a gas is weakly ionized. Its total density drops by a factor of 100 and it reaches equilibrium again. How do the ionized fraction and the number of free electrons per cubic meter change? Assume the final fraction is still small.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>For <span class=\"fl-inline\">f\\ll1</span> the neutral fraction <span class=\"fl-inline\">1-f</span> is nearly one. Write the temperature-dependent right side of the equilibrium law as <span class=\"fl-inline\">K</span>. Then</p><span class=\"fl-display\">f\\simeq\\sqrt{K/N},\\qquad n_e=fN\\simeq\\sqrt{KN}.</span><p>Reducing <span class=\"fl-inline\">N</span> by 100 increases <span class=\"fl-inline\">f</span> by ten and decreases <span class=\"fl-inline\">n_e</span> by ten. More of the remaining atoms are ionized, even as each cubic meter contains fewer free electrons. If the estimated fraction approaches one, the neutral fraction must be retained in the equation.</p>"
    }
   ]
  },
