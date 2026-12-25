@@ -279,35 +279,38 @@ Feynman.add('1-48', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>In the traveling wave <i>cos(kx-ω t)</i>, a fixed phase moves with speed</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">\\cos(kx-\\omega t)</span> with <span class=\"fl-inline\">k,\\omega&gt;0</span>, how fast does a fixed phase move?</p>",
    "choices": [
-    "<i>k/ω</i>",
-    "<i>d k/dω</i>",
-    "<i>ω/k</i>",
-    "<i>ω k</i>"
-   ]
+    "<span class=\"fl-inline\">k/\\omega</span>",
+    "<span class=\"fl-inline\">dk/d\\omega</span>",
+    "<span class=\"fl-inline\">\\omega/k</span>",
+    "<span class=\"fl-inline\">\\omega k</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>For two nearby traveling waves, the finite-difference envelope speed is</p>",
+   "prompt": "<p>For two nearby traveling waves with distinct wave numbers, which expression gives the signed velocity of the beat envelope?</p>",
    "choices": [
-    "<i>Δω/Δ k</i>",
-    "<i>Δ k/Δω</i>",
-    "<i>ω̄/k̄</i>",
-    "<i>ΔωΔ k</i>"
-   ]
+    "<span class=\"fl-inline\">\\Delta\\omega/\\Delta k</span>",
+    "<span class=\"fl-inline\">\\Delta k/\\Delta\\omega</span>",
+    "<span class=\"fl-inline\">\\bar\\omega/\\bar k</span>",
+    "<span class=\"fl-inline\">\\Delta\\omega\\,\\Delta k</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 9,
    "prompt": "<p>The narrow-band group velocity is</p>",
    "choices": [
-    "<i>dk/dω</i>",
-    "<i>ω/k</i>",
-    "<i>d<sup>2</sup>ω/dk<sup>2</sup></i>",
-    "<i>dω/dk</i>"
-   ]
+    "<span class=\"fl-inline\">dk/d\\omega</span>",
+    "<span class=\"fl-inline\">\\omega/k</span>",
+    "<span class=\"fl-inline\">d^2\\omega/dk^2</span>",
+    "<span class=\"fl-inline\">d\\omega/dk</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -318,40 +321,44 @@ Feynman.add('1-48', 'practice', {
     "its group velocity is infinite",
     "all components have <i>v<sub>p</sub>=v<sub>g</sub>=c</i>",
     "only one wave number can propagate"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>For <i>ω=ak<sup>2</sup></i> with <i>a&gt;0</i>, the phase and group velocities are</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\omega=ak^2</span> with <span class=\"fl-inline\">a,k&gt;0</span>, what are the phase and group velocities, in that order?</p>",
    "choices": [
-    "<i>2ak</i> and <i>ak</i>",
-    "<i>ak</i> and <i>2ak</i>",
-    "both <i>a</i>",
-    "both <i>ak<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">2ak</span> and <span class=\"fl-inline\">ak</span>",
+    "<span class=\"fl-inline\">ak</span> and <span class=\"fl-inline\">2ak</span>",
+    "both <span class=\"fl-inline\">a</span>",
+    "both <span class=\"fl-inline\">ak^2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>For deep-water dispersion <i>ω=√(gk)</i>, group velocity equals</p>",
+   "prompt": "<p>In deep water, gravity waves obey <span class=\"fl-inline\">\\omega=\\sqrt{gk}</span> for <span class=\"fl-inline\">k&gt;0</span>. How does group velocity compare with phase velocity?</p>",
    "choices": [
-    "<i>2v<sub>p</sub></i>",
-    "<i>v<sub>p</sub>/2</i>",
-    "<i>v<sub>p</sub></i>",
+    "<span class=\"fl-inline\">2v_p</span>",
+    "<span class=\"fl-inline\">v_p/2</span>",
+    "<span class=\"fl-inline\">v_p</span>",
     "zero"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>A localized pulse cannot be exactly monochromatic because</p>",
+   "prompt": "<p>Why must a nonzero pulse of finite duration at a fixed receiver have more than one frequency?</p>",
    "choices": [
     "monochromatic waves have zero amplitude",
     "frequency is not defined for waves",
     "group velocity forbids localization",
     "finite localization requires a range of frequencies or wave numbers"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -362,7 +369,8 @@ Feynman.add('1-48', 'practice', {
     "a constant overall phase",
     "the arithmetic mean frequency",
     "using radians instead of cycles"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -373,29 +381,32 @@ Feynman.add('1-48', 'practice', {
     "a vertical line through the point",
     "the line from the origin to that point",
     "the horizontal axis"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>On the same dispersion graph, group velocity is the slope of</p>",
+   "prompt": "<p>On a differentiable dispersion graph with wave number <span class=\"fl-inline\">k</span> on the horizontal axis and angular frequency <span class=\"fl-inline\">\\omega</span> on the vertical axis, group velocity is the slope of</p>",
    "choices": [
     "the origin-to-point line only",
     "the inverse graph's vertical intercept",
     "the tangent at the operating point",
     "the area under the curve"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>For <i>k=n(ω)ω/c</i>, the optical group velocity is</p>",
+   "prompt": "<p>In a transparent frequency range with <span class=\"fl-inline\">k=n(\\omega)\\omega/c</span> and nonzero <span class=\"fl-inline\">dk/d\\omega</span>, what is the optical group velocity?</p>",
    "choices": [
-    "<i>c/[n+ω(dn/dω)]</i>",
-    "<i>c/n</i> always",
-    "<i>cn</i>",
-    "<i>c dn/dω</i>"
-   ]
+    "<span class=\"fl-inline\">c/[n+\\omega(dn/d\\omega)]</span>",
+    "<span class=\"fl-inline\">c/n</span> always",
+    "<span class=\"fl-inline\">cn</span>",
+    "<span class=\"fl-inline\">c\\,dn/d\\omega</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",

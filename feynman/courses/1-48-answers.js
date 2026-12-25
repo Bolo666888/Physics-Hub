@@ -232,7 +232,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-24": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Setting <i>kx-ω t</i> constant and differentiating gives <i>dx/dt=ω/k</i>.</p><p><b>Independent check.</b> Hold the phase constant and solve directly for the trajectory of a crest.</p>",
+  "why": "<p>Track a particular crest by keeping <span class=\"fl-inline\">kx-\\omega t</span> equal to a fixed phase <span class=\"fl-inline\">\\phi_0</span>. Its trajectory and velocity are</p><span class=\"fl-display\">x(t)=\\frac{\\omega t+\\phi_0}{k},\\qquad v_p=\\frac{dx}{dt}=\\frac{\\omega}{k}.</span><p>Advancing by one period moves the crest by one wavelength, so this also equals <span class=\"fl-inline\">f\\lambda</span>.</p>",
   "other": {
    "A": "<p>This has units of inverse speed.</p>",
    "B": "<p>This is inverse group velocity in one dimension.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-25": {
   "answer": "A",
   "page": 9,
-  "why": "<p>A constant envelope phase satisfies <i>Δ k x-Δω t=constant</i>.</p><p><b>Independent check.</b> Hold the envelope's difference phase constant, preserving the order of numerator and denominator.</p>",
+  "why": "<p>The sum of two equal-amplitude waves contains the slow factor <span class=\"fl-inline\">\\cos[(\\Delta k\\,x-\\Delta\\omega\\,t)/2]</span>. Along any particular envelope maximum,</p><span class=\"fl-display\">\\Delta k\\,dx-\\Delta\\omega\\,dt=0.</span><p>The common half cancels and the speed with sign is <span class=\"fl-inline\">\\Delta\\omega/\\Delta k</span>. Reversing the component labels changes both signs, leaving this ratio fixed.</p>",
   "other": {
    "B": "<p>This is the reciprocal and has inverse-speed units.</p>",
    "C": "<p>This estimates carrier phase speed.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 9,
-  "why": "<p>It is the close-component limit of the envelope's difference quotient.</p><p><b>Independent check.</b> Take the close-component limit of the finite difference to recover the derivative.</p>",
+  "why": "<p>Two nearby components have envelope velocity <span class=\"fl-inline\">\\Delta\\omega/\\Delta k</span>. Bring them together at <span class=\"fl-inline\">k_0</span> on a differentiable dispersion curve,</p><span class=\"fl-display\">v_g=\\lim_{\\Delta k\\to0}\\frac{\\omega(k_0+\\Delta k)-\\omega(k_0)}{\\Delta k}</span><span class=\"fl-display\">=\\omega'(k_0).</span><p>For a narrow band this slope sets the translation speed to first order in bandwidth.</p>",
   "other": {
    "A": "<p>This is the reciprocal slope.</p>",
    "B": "<p>That is phase velocity.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-27": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Both the ratio and the derivative of the linear relation equal the same constant speed.</p><p><b>Independent check.</b> For a straight line through the origin, calculate both its secant and tangent slopes.</p>",
+  "why": "<p>A straight line <span class=\"fl-inline\">\\omega=ck</span> through the origin has the same slope from the origin and along its tangent,</p><span class=\"fl-display\">\\frac{\\omega}{k}=c,\\qquad \\frac{d\\omega}{dk}=c.</span><p>Every phase is <span class=\"fl-inline\">k(x-ct)</span>. A superposition on this branch translates unchanged because every component shares the same speed.</p>",
   "other": {
    "A": "<p>Nonzero frequencies are allowed.</p>",
    "B": "<p>The derivative is finite and equals <i>c</i>.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The ratio <i>ω/k</i> gives <i>ak</i>, while differentiation gives <i>2ak</i>.</p><p><b>Independent check.</b> Compare the ratio and derivative explicitly; their factor-of-two difference is diagnostic.</p>",
+  "why": "<p>Divide by <span class=\"fl-inline\">k</span> to follow one phase. Differentiate with respect to <span class=\"fl-inline\">k</span> to follow a narrow group,</p><span class=\"fl-display\">v_p=\\frac{ak^2}{k}=ak,\\qquad v_g=2ak.</span><p>For positive <span class=\"fl-inline\">k</span> a crest travels at half the speed of the envelope. Doubling <span class=\"fl-inline\">k</span> doubles both velocities.</p>",
   "other": {
    "A": "<p>This reverses the ratio and derivative.</p>",
    "C": "<p>The dimensions and <i>k</i>-dependence are wrong.</p>",
@@ -282,17 +282,17 @@ Feynman.add('1-48', 'answers', {
  "MCQ-29": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Differentiating the square-root relation gives half the ratio <i>ω/k</i>.</p><p><b>Independent check.</b> Differentiate the square root and compare the result with the phase-speed expression.</p>",
+  "why": "<p>Square the dispersion law to get <span class=\"fl-inline\">\\omega^2=gk</span>. Differentiating gives <span class=\"fl-inline\">2\\omega v_g=g</span>. Substitute <span class=\"fl-inline\">g=\\omega^2/k</span> to obtain</p><span class=\"fl-display\">v_g=\\frac{g}{2\\omega}=\\frac{\\omega}{2k}=\\frac{v_p}{2}.</span><p>The crests advance through a narrow group in this model.</p>",
   "other": {
    "A": "<p>The factor is inverted.</p>",
-   "C": "<p>That would require linear dispersion.</p>",
+   "C": "<p>A square-root curve has a smaller tangent slope than its slope from the origin at every positive <span class=\"fl-inline\">k</span>.</p>",
    "D": "<p>The dispersion curve has a positive slope.</p>"
   }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Components must interfere constructively in one region and destructively elsewhere, which one infinite sinusoid cannot do.</p><p><b>Independent check.</b> Try reconstructing a localized maximum from one infinite sinusoid; cancellation outside it is impossible.</p>",
+  "why": "<p>A single nonzero Fourier component oscillates for all time at a fixed receiver. To make the signal turn on and off, components with different frequencies must add during the pulse and largely cancel outside it. Shortening a given pulse shape broadens its frequency spectrum.</p>",
   "other": {
    "A": "<p>They can have any amplitude but extend indefinitely in the idealization.</p>",
    "B": "<p>Frequency is well defined for monochromatic waves.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Curvature makes different wave-number components translate at different envelope rates.</p><p><b>Independent check.</b> Examine the curvature: different tangent slopes across the occupied band predict spreading.</p>",
+  "why": "<p>The linear term in the expansion of <span class=\"fl-inline\">\\omega(k)</span> around <span class=\"fl-inline\">k_0</span> translates the envelope. The next term makes the group velocity vary,</p><span class=\"fl-display\">v_g(k)\\simeq v_g(k_0)+\\omega''(k_0)(k-k_0).</span><p>Across a bandwidth <span class=\"fl-inline\">\\Delta k</span>, this gives a velocity range of order <span class=\"fl-inline\">|\\omega''|\\Delta k</span>. Over time, different parts of the spectrum can separate appreciably.</p>",
   "other": {
    "B": "<p>A common phase cannot alter shape.</p>",
    "C": "<p>The mean sets carrier behavior, not differential spreading.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The slope of that secant is <i>ω/k</i>.</p><p><b>Independent check.</b> Use a ruler from the graph origin to the operating point to visualize the ratio.</p>",
+  "why": "<p>With horizontal coordinate <span class=\"fl-inline\">k</span> and vertical coordinate <span class=\"fl-inline\">\\omega</span>, draw a straight line from <span class=\"fl-inline\">(0,0)</span> to the chosen point. Its rise over run is</p><span class=\"fl-display\">\\frac{\\omega-0}{k-0}=\\frac{\\omega}{k}=v_p.</span><p>For example, <span class=\"fl-inline\">(k,\\omega)=(5\\,\\mathrm{m^{-1}},20\\,\\mathrm{s^{-1}})</span> gives <span class=\"fl-inline\">4\\,\\mathrm{m/s}</span> regardless of the local curvature.</p>",
   "other": {
    "A": "<p>That slope is group velocity.</p>",
    "B": "<p>A vertical line has undefined slope and no velocity meaning here.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The tangent slope is the derivative <i>dω/dk</i>.</p><p><b>Independent check.</b> Use a local tangent rather than an origin secant to visualize the derivative.</p>",
+  "why": "<p>The envelope velocity for two nearby points is the slope joining them. As their separation shrinks, this line approaches the tangent,</p><span class=\"fl-display\">v_g=\\lim_{\\Delta k\\to0}\\frac{\\Delta\\omega}{\\Delta k}=\\frac{d\\omega}{dk}.</span><p>For <span class=\"fl-inline\">\\omega=ak^2</span> the tangent slope is <span class=\"fl-inline\">2ak</span>, while the slope from the origin is <span class=\"fl-inline\">ak</span>.</p>",
   "other": {
    "A": "<p>That gives phase velocity.</p>",
    "B": "<p>No such construction is the group velocity.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Differentiate <i>k</i> with respect to <i>ω</i> and invert the result.</p><p><b>Independent check.</b> Differentiate the product of index and frequency before taking the reciprocal.</p>",
+  "why": "<p>Apply the product rule to <span class=\"fl-inline\">k=n(\\omega)\\omega/c</span>. Both the explicit frequency and the index may vary,</p><span class=\"fl-display\">\\frac{dk}{d\\omega}=\\frac{n+\\omega\\,dn/d\\omega}{c}.</span><p>Where this slope is finite and nonzero, invert it to get</p><span class=\"fl-display\">v_g=\\frac{c}{n+\\omega\\,dn/d\\omega}.</span><p>A constant index gives <span class=\"fl-inline\">v_g=c/n</span>, the same as the phase speed.</p>",
   "other": {
    "B": "<p>That is phase velocity and ignores material dispersion.</p>",
    "C": "<p>This has the wrong dependence even for constant index.</p>",
