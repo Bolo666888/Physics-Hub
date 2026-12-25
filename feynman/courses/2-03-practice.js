@@ -243,90 +243,98 @@ Feynman.add('2-03', 'practice', {
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Which statement most accurately applies <b>internal-face cancellation</b> to neighboring control volumes sharing a face?</p>",
+   "prompt": "<p>Heat flows at <span class=\"fl-inline\">6\\,\\mathrm W</span> from one cell to its neighbor through a common face. How much does that interface contribute to their combined net outward power?</p>",
    "choices": [
-    "Internal faces contribute twice with the same sign.",
-    "Cancellation assumes the field is zero on shared faces.",
-    "Shared-face flux appears with opposite outward normals and cancels when cell balances are summed.",
-    "Refining a mesh changes the physical outer flux."
-   ]
+    "<span class=\"fl-inline\">12\\,\\mathrm W</span>",
+    "<span class=\"fl-inline\">6\\,\\mathrm W</span>",
+    "<span class=\"fl-inline\">0\\,\\mathrm W</span>",
+    "<span class=\"fl-inline\">-6\\,\\mathrm W</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>A student analyzes a mesh refined into smaller cells and proposes: \"Internal faces contribute twice with the same sign.\" Which response gives the best correction?</p>",
+   "prompt": "<p>One cell is divided into eight smaller cells. A smooth physical field is unchanged and each flux integral is exact. What happens to the sum of net outward fluxes?</p>",
    "choices": [
-    "Accept the proposal because Cancellation assumes the field is zero on shared faces.",
-    "Replace it with Refining a mesh changes the physical outer flux.",
-    "No conclusion is possible even after using <i>Φ<sub>i→ j</sub>+Φ<sub>j→ i</sub>=0.</i>",
-    "Use Shared-face flux appears with opposite outward normals and cancels when cell balances are summed. Therefore, Internal transfer changes subsystems but not the combined system's total."
-   ]
+    "It increases eightfold.",
+    "It increases by twice the absolute flux through every new internal face.",
+    "It becomes zero because all faces are now paired.",
+    "It equals the original cell’s net outward flux."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>Which statement most accurately applies <b>heat control volume</b> to stored thermal energy in a fixed region?</p>",
+   "prompt": "<p>A fixed region receives internal heating power <span class=\"fl-inline\">P</span> and has signed outward heat flow <span class=\"fl-inline\">H</span>. With no other energy transfers, what is the storage rate <span class=\"fl-inline\">dU/dt</span>?</p>",
    "choices": [
-    "Positive outward flux increases stored energy.",
-    "Storage rate equals negative outward heat flux plus volume-source power.",
-    "A source must be integrated over surface area.",
-    "The balance requires uniform temperature."
-   ]
+    "<span class=\"fl-inline\">H-P</span>",
+    "<span class=\"fl-inline\">P-H</span>",
+    "<span class=\"fl-inline\">P+H</span>",
+    "<span class=\"fl-inline\">-P-H</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 10,
-   "prompt": "<p>A student analyzes a body with boundary heat loss and internal heater and proposes: \"Positive outward flux increases stored energy.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A heater supplies <span class=\"fl-inline\">80\\,\\mathrm W</span> to a solid that loses <span class=\"fl-inline\">95\\,\\mathrm W</span> through its boundary. With no other energy transfers, what is the instantaneous rate of change of thermal energy?</p>",
    "choices": [
-    "Accept the proposal because A source must be integrated over surface area.",
-    "Use Storage rate equals negative outward heat flux plus volume-source power. Therefore, The sign follows the outward-normal convention and energy conservation.",
-    "Replace it with The balance requires uniform temperature.",
-    "No conclusion is possible even after using <i>d∫<sub>V</sub>c<sub>V</sub>T dV/dt=-∮</i> <b><i>h</i></b> <i>· d</i> <b><i>a</i></b> <i>+∫<sub>V</sub>s dV.</i>"
-   ]
+    "<span class=\"fl-inline\">+175\\,\\mathrm W</span>",
+    "<span class=\"fl-inline\">-15\\,\\mathrm W</span>",
+    "<span class=\"fl-inline\">+15\\,\\mathrm W</span>",
+    "<span class=\"fl-inline\">-95\\,\\mathrm W</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>Which statement most accurately applies <b>diffusion local-global equivalence</b> to heat balance asserted for every control volume?</p>",
+   "prompt": "<p>A solid at rest with smooth fields has no internal sources. Energy balance holds for every fixed subvolume, with volumetric heat capacity <span class=\"fl-inline\">c_V</span> and heat-flux density <span class=\"fl-inline\">\\mathbf h</span>. Which local relation follows before specifying a conduction law?</p>",
    "choices": [
-    "Gauss's theorem supplies Fourier's material law.",
-    "Gauss's theorem converts the integral balance into <i>c<sub>V</sub>∂<sub>t</sub>T=-</i> ∇ <i>·</i> <b><i>h</i></b>, then Fourier's law gives diffusion.",
-    "The local equation contains no boundary information.",
-    "Diffusion changes total heat even under insulated boundaries."
-   ]
+    "<span class=\"fl-inline\">\\mathbf h=-\\kappa\\nabla T</span>",
+    "<span class=\"fl-inline\">c_V\\partial_t T=-\\nabla\\cdot\\mathbf h</span>",
+    "<span class=\"fl-inline\">c_V\\partial_t T=\\nabla\\cdot\\mathbf h</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf h=0</span> at all times"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>A student analyzes a smooth source-free temperature field and proposes: \"Gauss's theorem supplies Fourier's material law.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student says Gauss’s theorem alone gives the heat equation <span class=\"fl-inline\">\\partial_t T=(\\kappa/c_V)\\nabla^2T</span> in a source-free solid with constant properties. What additional physical input is needed beyond energy conservation?</p>",
    "choices": [
-    "Use Gauss's theorem converts the integral balance into <i>c<sub>V</sub>∂<sub>t</sub>T=-</i> ∇ <i>·</i> <b><i>h</i></b>, then Fourier's law gives diffusion. Therefore, Equality for arbitrary small volumes supports equality of smooth integrands.",
-    "Accept the proposal because The local equation contains no boundary information.",
-    "Replace it with Diffusion changes total heat even under insulated boundaries.",
-    "No conclusion is possible even after using <i>∂<sub>t</sub>T=(κ/c<sub>V</sub>)</i> ∇ <i><sup>2</sup>T.</i>"
-   ]
+    "Fourier’s relation between flux and temperature gradient.",
+    "A spherical boundary for every control volume.",
+    "Zero temperature gradient on every internal face.",
+    "A requirement that heat flow always point outward."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>Which statement most accurately applies <b>circulation orientation</b> to a counterclockwise polygonal loop?</p>",
+   "prompt": "<p>A polygonal path has circulation <span class=\"fl-inline\">+3\\,\\mathrm{m^2/s}</span> in a steady velocity field when followed counterclockwise. What is the circulation for the clockwise trip?</p>",
    "choices": [
-    "Circulation uses the surface normal component.",
-    "Reversal leaves circulation unchanged.",
-    "Circulation is a signed tangent line integral and reverses under path reversal.",
-    "All vector fields have positive counterclockwise circulation."
-   ]
+    "<span class=\"fl-inline\">0\\,\\mathrm{m^2/s}</span>",
+    "<span class=\"fl-inline\">+3\\,\\mathrm{m^2/s}</span>",
+    "<span class=\"fl-inline\">-3\\,\\mathrm{m^2/s}</span>",
+    "<span class=\"fl-inline\">+6\\,\\mathrm{m^2/s}</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>A student analyzes the same loop traversed clockwise and proposes: \"Circulation uses the surface normal component.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student wants to integrate the component of a vector field perpendicular to a flat disk to get circulation around its rim. What should be integrated instead for clockwise traversal?</p>",
    "choices": [
-    "Accept the proposal because Reversal leaves circulation unchanged.",
-    "Replace it with All vector fields have positive counterclockwise circulation.",
-    "No conclusion is possible even after using <i>Γ<sub>C</sub>=∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>.</i>",
-    "Use Circulation is a signed tangent line integral and reverses under path reversal. Therefore, The vector field stays fixed; only directed line elements reverse."
-   ]
+    "The component along the disk’s normal over its area.",
+    "The radial component times arc length.",
+    "The magnitude of the field times arc length.",
+    "The component along the clockwise tangent times arc length."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-29",

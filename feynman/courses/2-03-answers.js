@@ -112,42 +112,42 @@ Feynman.add('2-03', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Internal transfer changes subsystems but not the combined system's total.</p>"
+  "why": "<p>The transfer is outward from the first cell, so it counts as <span class=\"fl-inline\">+6\\,\\mathrm W</span> there. It enters the second cell, contributing <span class=\"fl-inline\">-6\\,\\mathrm W</span> to that cell’s outward flux. Their combined outward power from this interface is zero, even though the two cells can change temperature.</p>"
  },
  "MCQ-22": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The proposal is repaired by starting from <i>Φ<sub>i→ j</sub>+Φ<sub>j→ i</sub>=0.</i> Internal transfer changes subsystems but not the combined system's total.</p>"
+  "why": "<p>Each new internal face appears twice with opposite normals. On the exterior, the new boundary patches simply subdivide the original surface. Their integrals add to the old value. Numerical approximations may change with mesh size, even though this exact identity holds for every subdivision.</p>"
  },
  "MCQ-23": {
   "answer": "B",
   "page": 18,
-  "why": "<p>The sign follows the outward-normal convention and energy conservation.</p>"
+  "why": "<p>Heat flowing out reduces the thermal energy <span class=\"fl-inline\">U</span>. A volume source adds power. With heat-flux density <span class=\"fl-inline\">\\mathbf h</span>, outward area element <span class=\"fl-inline\">d\\mathbf a</span> and source power per volume <span class=\"fl-inline\">s</span>, the balance is</p><span class=\"fl-display\">\\frac{dU}{dt}=\\int_V s\\,dV-\\oint_{\\partial V}\\mathbf h\\cdot d\\mathbf a.</span><p>Both terms have units of watts. The temperature can vary within the volume.</p>"
  },
  "MCQ-24": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The proposal is repaired by starting from <i>d∫<sub>V</sub>c<sub>V</sub>T dV/dt=-∮</i> <b><i>h</i></b> <i>· d</i> <b><i>a</i></b> <i>+∫<sub>V</sub>s dV.</i> The sign follows the outward-normal convention and energy conservation.</p>"
+  "why": "<p>Every second the heater supplies <span class=\"fl-inline\">80\\,\\mathrm J</span> and the boundary lets <span class=\"fl-inline\">95\\,\\mathrm J</span> escape. The stored energy changes by <span class=\"fl-inline\">80-95=-15\\,\\mathrm J</span> each second. The heater slows the loss, but its power is too low to hold the total energy fixed.</p>"
  },
  "MCQ-25": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Equality for arbitrary small volumes supports equality of smooth integrands.</p>"
+  "why": "<p>Use the divergence theorem to turn outward surface flow into a volume integral. Source-free energy balance then reads</p><span class=\"fl-display\">\\int_V(c_V\\partial_t T+\\nabla\\cdot\\mathbf h)\\,dV=0.</span><p>If the continuous integrand were positive or negative at a point, it would have that sign in a sufficiently small neighborhood. The balance would fail for that neighborhood. Thus the integrand must vanish pointwise.</p>"
  },
  "MCQ-26": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The proposal is repaired by starting from <i>∂<sub>t</sub>T=(κ/c<sub>V</sub>)</i> ∇ <i><sup>2</sup>T.</i> Equality for arbitrary small volumes supports equality of smooth integrands.</p>"
+  "why": "<p>The divergence theorem applies to any smooth flux field. It tells us how to express its net outflow locally. A separate material law relates the flux to the temperature gradient. For an isotropic conductor, substitution of Fourier’s law gives</p><span class=\"fl-display\">c_V\\partial_t T=\\nabla\\cdot(\\kappa\\nabla T).</span><p>Only for spatially uniform conductivity can <span class=\"fl-inline\">\\kappa</span> be taken outside the divergence in general.</p>"
  },
  "MCQ-27": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The vector field stays fixed; only directed line elements reverse.</p>"
+  "why": "<p>On each edge the directed element <span class=\"fl-inline\">d\\boldsymbol\\ell</span> reverses, while the field at that position stays fixed. Each dot product changes sign. Reversing the order of the edges does nothing further to their sum.</p><span class=\"fl-display\">\\Gamma_{-C}=-\\Gamma_C.</span>"
  },
  "MCQ-28": {
   "answer": "D",
   "page": 21,
-  "why": "<p>The proposal is repaired by starting from <i>Γ<sub>C</sub>=∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>.</i> The vector field stays fixed; only directed line elements reverse.</p>"
+  "why": "<p>A directed element is <span class=\"fl-inline\">d\\boldsymbol\\ell=\\hat{\\mathbf t}\\,ds</span>, where <span class=\"fl-inline\">\\hat{\\mathbf t}</span> points along the walk. Only the component along that tangent contributes. For example, a purely vertical field has zero circulation around a horizontal loop even if it carries substantial flux through the enclosed area.</p>"
  },
  "MCQ-29": {
   "answer": "A",
