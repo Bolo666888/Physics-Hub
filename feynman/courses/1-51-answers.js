@@ -432,7 +432,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-44": {
   "answer": "C",
   "page": 13,
-  "why": "<p>For <i>kh&lt;&lt;1</i>, <i>tanh(kh)≈ kh</i>, giving <i>ω<sup>2</sup>≈ ghk<sup>2</sup></i> and <i>v<sub>p</sub>≈√(gh)</i>.</p><p>The shallow result is nearly nondispersive because wavelength cancels from the speed.</p>",
+  "why": "<p>For <span class=\"fl-inline\">kh\\ll1</span> expand <span class=\"fl-inline\">\\tanh(kh)</span> to first order in <span class=\"fl-inline\">kh</span>. The dispersion law becomes</p><span class=\"fl-display\">\\omega^2=gk\\tanh(kh)\\simeq ghk^2.</span><p>For positive <span class=\"fl-inline\">k</span> both <span class=\"fl-inline\">\\omega/k</span> and <span class=\"fl-inline\">d\\omega/dk</span> approach <span class=\"fl-inline\">\\sqrt{gh}</span>. The leading speed depends on depth and is independent of wavelength.</p>",
   "other": {
    "A": "<p><i>√(g/k)</i> is the deep-water phase speed.</p>",
    "B": "<p><i>g/k</i> is speed squared and belongs to neither requested limit as written.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-45": {
   "answer": "C",
   "page": 13,
-  "why": "<p><i>v≈√(gh)=√(9.81(4.00))=6.26 m/s</i>.</p><p>The result applies only if the wavelength is long enough that <i>kh&lt;&lt;1</i>.</p>",
+  "why": "<p>When <span class=\"fl-inline\">kh\\ll1</span> the squared wave speed is <span class=\"fl-inline\">gh</span>. With <span class=\"fl-inline\">h=4.00\\,\\mathrm m</span>,</p><span class=\"fl-display\">v^2=9.81(4.00)\\,\\mathrm{m^2/s^2}=39.24\\,\\mathrm{m^2/s^2}.</span><p>Taking the positive root gives <span class=\"fl-inline\">v\\simeq6.26\\,\\mathrm{m/s}</span>. Quadrupling the depth would double the speed if the wave remained long compared with the depth.</p>",
   "other": {
    "A": "<p>It takes <i>√(h)</i> but omits <i>g</i>.</p>",
    "B": "<p>It repeats the depth as a speed.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-46": {
   "answer": "B",
   "page": 13,
-  "why": "<p>From <i>g</i> and <i>λ</i>, the only speed scale is proportional to <i>√(gλ)</i>; dynamics fixes the coefficient.</p><p>Dimensional reasoning narrows possibilities and checks units, but it cannot replace the boundary-value calculation.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">v=Cg^a\\lambda^b</span> with dimensionless <span class=\"fl-inline\">C</span>. Matching powers of time and length gives</p><span class=\"fl-display\">-2a=-1,\\qquad a+b=1.</span><p>Thus <span class=\"fl-inline\">a=b=1/2</span>. Only the wave dynamics can fix <span class=\"fl-inline\">C</span>. Inserting <span class=\"fl-inline\">k=2\\pi/\\lambda</span> into <span class=\"fl-inline\">v_p^2=g/k</span> gives <span class=\"fl-inline\">C=1/\\sqrt{2\\pi}</span> for the phase speed.</p>",
   "other": {
    "A": "<p>Dimensional analysis cannot determine pure numerical constants such as <i>2π</i>.</p>",
    "C": "<p>Density cancels for ideal gravity waves because it scales both inertia and restoring pressure.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-47": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Deep gravity-capillary waves satisfy <i>ω<sup>2</sup>=gk+σ k<sup>3</sup>/ρ</i>.</p><p>The <i>k<sup>3</sup></i> term eventually dominates at high wave number, so surface tension controls very short waves.</p>",
+  "why": "<p>At small slopes the curvature of a sinusoidal displacement of amplitude <span class=\"fl-inline\">a</span> scales as <span class=\"fl-inline\">k^2a</span>. The associated restoring pressure has amplitude <span class=\"fl-inline\">\\sigma k^2a</span>. The moving mass per unit area scales as <span class=\"fl-inline\">\\rho/k</span> in deep water. Dividing pressure by this mass and then by <span class=\"fl-inline\">a</span> explains the cubic dependence in</p><span class=\"fl-display\">\\omega^2=gk+\\frac{\\sigma}{\\rho}k^3.</span><p>The terms become equal at <span class=\"fl-inline\">k=\\sqrt{\\rho g/\\sigma}</span>. Capillarity dominates at larger wave numbers.</p>",
   "other": {
    "A": "<p><i>ρ g/k</i> is not the capillary contribution to angular frequency squared.</p>",
    "B": "<p><i>σ k/ρ</i> has speed-squared dimensions rather than inverse-time-squared dimensions.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-48": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Different water wavelengths have different phase and group velocities; a steady source excites components satisfying directional phase matching.</p><p>One acoustic Mach angle assumes a single nondispersive speed. That assumption fails for the full gravity-wave wake.</p>",
+  "why": "<p>A Fourier component of a steady wake must keep its phase at the moving hull. With boat velocity <span class=\"fl-inline\">\\mathbf U</span> this requires</p><span class=\"fl-display\">\\omega(\\mathbf k)=\\mathbf k\\cdot\\mathbf U.</span><p>Thus <span class=\"fl-inline\">v_p(k)=U\\cos\\alpha</span> where <span class=\"fl-inline\">\\alpha</span> is the angle between <span class=\"fl-inline\">\\mathbf k</span> and <span class=\"fl-inline\">\\mathbf U</span>. Different wavelengths select different directions. Energy travels at the group velocity, so the observed wake also depends on the motion of packets relative to the hull.</p>",
   "other": {
    "B": "<p>A hull exerts pressure and shear forces on water and thereby generates disturbances.</p>",
    "C": "<p>Gravity and surface tension provide restoring forces.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-49": {
   "answer": "B",
   "page": 14,
-  "why": "<p>In deep water <i>v<sub>g</sub> ∝ √(λ)</i>, so long components overtake short ones during a shared journey.</p><p>An observer often sees slow, long-period swell first and progressively shorter-period motion later.</p>",
+  "why": "<p>For deep-water swell the energy travels with the packet at</p><span class=\"fl-display\">v_g=\\tfrac12\\sqrt{\\frac{g\\lambda}{2\\pi}}.</span><p>Compare two packets emitted together and traveling the same distance. A fourfold increase in wavelength doubles the group speed and halves the arrival time. Longer waves therefore arrive first.</p>",
   "other": {
    "A": "<p>Simultaneous arrival would indicate negligible dispersion over the band.</p>",
    "C": "<p>Parcel attachment to crests is false and would not diagnose wavelength-dependent speed.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Regime selection, explicit velocity naming, governing physics, and independent checks form a transferable method.</p><p>The best calculation is not only numerically accurate; it states why its model applies and what limiting case would expose a mistake.</p>",
+  "why": "<p>For a swell arrival, first check whether the depth permits the deep-water approximation, then identify the envelope as the object being timed. Choose the group speed from the appropriate dispersion law and check that distance divided by speed has units of time. In the long-wave shallow limit the calculation should recover travel time <span class=\"fl-inline\">L/\\sqrt{gh}</span>.</p>",
   "other": {
    "A": "<p>A memorized formula may refer to the wrong velocity or asymptotic regime.</p>",
    "B": "<p>Shocks are nonlinear and water or lattice waves can be dispersive.</p>",

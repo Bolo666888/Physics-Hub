@@ -521,11 +521,12 @@ Feynman.add('1-51', 'practice', {
    "page": 12,
    "prompt": "<p>In the shallow-water long-wave limit <i>kh&lt;&lt;1</i>, the phase speed is approximately</p>",
    "choices": [
-    "<i>√(g/k)</i>",
-    "<i>g/k</i>",
-    "<i>√(gh)</i>",
-    "<i>gh</i>"
-   ]
+    "<span class=\"fl-inline\">\\sqrt{g/k}</span>",
+    "<span class=\"fl-inline\">g/k</span>",
+    "<span class=\"fl-inline\">\\sqrt{gh}</span>",
+    "<span class=\"fl-inline\">gh</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
@@ -536,7 +537,8 @@ Feynman.add('1-51', 'practice', {
     "<i>4.00 m/s</i>",
     "<i>6.26 m/s</i>",
     "<i>39.2 m/s</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
@@ -547,18 +549,20 @@ Feynman.add('1-51', 'practice', {
     "It predicts the scale <i>√(gλ)</i> but not its dimensionless numerical factor.",
     "It requires density to remain in the final phase-speed formula.",
     "It shows wavelength cannot affect speed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-47",
    "page": 13,
    "prompt": "<p>Adding surface tension <i>σ</i> to the deep-water model changes the dispersion relation to include</p>",
    "choices": [
-    "<i>ρ g/k</i>",
-    "<i>σ k/ρ</i>",
-    "<i>σ/(ρ k<sup>3</sup>)</i>",
-    "<i>σ k<sup>3</sup>/ρ</i>"
-   ]
+    "<span class=\"fl-inline\">\\rho g/k</span>",
+    "<span class=\"fl-inline\">\\sigma k/\\rho</span>",
+    "<span class=\"fl-inline\">\\sigma/(\\rho k^3)</span>",
+    "<span class=\"fl-inline\">\\sigma k^3/\\rho</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-48",
@@ -569,18 +573,20 @@ Feynman.add('1-51', 'practice', {
     "Boats do not exert forces on water.",
     "Water has no restoring force.",
     "Group velocity always equals zero behind a boat."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Which observation is the clearest signature of dispersion in a distant swell?</p>",
+   "prompt": "<p>Two narrow packets of deep-water gravity waves leave a storm together. Which observation most directly indicates dispersion after they travel the same distance?</p>",
    "choices": [
     "Every wavelength arrives at exactly the same time.",
     "Long components arrive before shorter components after the same journey.",
     "All fluid parcels move permanently with one crest.",
     "Wave amplitude is measured in metres."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-50",
@@ -591,7 +597,8 @@ Feynman.add('1-51', 'practice', {
     "Assume every disturbance is linear and nondispersive.",
     "Identify the regime and velocity, choose the governing law, then check units and limits.",
     "Ignore the medium whenever the source is moving."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",
