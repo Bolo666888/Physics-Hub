@@ -52,6 +52,8 @@ function inspect(value, where) {
   for (const [, kind, text] of formulas) {
     assert(text.trim(), where);
     const tex = text.replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
+    assert.doesNotMatch(tex, /\\partial\s+[txyz](?:\^2|\^\{2\})?\s*\\(?:phi|mathbf|vec|psi|rho|sigma)\b/,
+      where + ' missing index on a partial derivative');
     try {
       katex.renderToString(tex, { displayMode: kind === 'display', throwOnError: true, strict: 'ignore', trust: false });
     } catch (error) {
