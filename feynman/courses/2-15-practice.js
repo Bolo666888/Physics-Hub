@@ -495,68 +495,74 @@ Feynman.add('2-15', 'practice', {
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>A charge crosses a thin field strip of width <i>w</i>. What transverse impulse appears in the weak classical limit?</p>",
+   "prompt": "<p>A particle of charge <span class=\"fl-inline\">q</span> crosses a uniform magnetic strip of width <span class=\"fl-inline\">w</span> at normal incidence, with <span class=\"fl-inline\">\\mathbf v\\perp\\mathbf B</span> and <span class=\"fl-inline\">B=|\\mathbf B|</span>. For weak deflection, what is the signed impulse along the initial <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> direction?</p>",
    "choices": [
-    "<i>Δ p<sub>⊥</sub> =0</i> for every strip",
-    "<i>Δ p<sub>⊥</sub> =qBw</i>",
-    "<i>Δ p<sub>⊥</sub> =qB/w</i>",
-    "<i>Δ p<sub>⊥</sub> =qvBw</i>"
-   ]
+    "<span class=\"fl-inline\">\\Delta p_\\perp=0</span> for every strip",
+    "<span class=\"fl-inline\">\\Delta p_\\perp=qBw</span>",
+    "<span class=\"fl-inline\">\\Delta p_\\perp=qB/w</span>",
+    "<span class=\"fl-inline\">\\Delta p_\\perp=qvBw</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 14,
    "prompt": "<p>What is the general relation between electric field and potentials?</p>",
    "choices": [
-    "<b><i>E</i></b> <i>=∂φ/∂ t</i>",
-    "<b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂</i> <b><i>A</i></b> <i>/∂ t</i>",
-    "<b><i>E</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>",
-    "<b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> always"
-   ]
+    "<span class=\"fl-inline\">\\mathbf E=\\partial_t\\phi</span>",
+    "<span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf E=\\nabla\\times\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span> always"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 15,
    "prompt": "<p>Which law replaces ∇ <i>×</i> <b><i>E</i></b> <i>=0</i> in general dynamics?</p>",
    "choices": [
-    "∇ <i>×</i> <b><i>E</i></b> <i>=</i> <b><i>B</i></b>",
-    "∇ <i>×</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>",
-    "∇ <i>×</i> <b><i>E</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b>",
-    "∇ <i>×</i> <b><i>E</i></b> <i>=-∂</i> <b><i>B</i></b> <i>/∂ t</i>"
-   ]
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\rho/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mu_0\\mathbf j</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>What term completes Ampere's law for a changing electric field?</p>",
+   "prompt": "<p>What term must be added to <span class=\"fl-inline\">\\mu_0\\mathbf j</span> on the right of the SI magnetic curl equation when the electric field changes in time?</p>",
    "choices": [
-    "<i>ρ</i> <b><i>E</i></b>",
-    "<i>B<sup>2</sup>/(2μ<sub>0</sub>)</i>",
-    "<i>μ<sub>0</sub>ε<sub>0</sub> ∂</i> <b><i>E</i></b> <i>/∂ t</i>",
-    "<i>-</i> ∇ <i>φ</i>"
-   ]
+    "<span class=\"fl-inline\">\\rho\\mathbf E</span>",
+    "<span class=\"fl-inline\">B^2/(2\\mu_0)</span>",
+    "<span class=\"fl-inline\">\\mu_0\\epsilon_0\\partial_t\\mathbf E</span>",
+    "<span class=\"fl-inline\">-\\nabla\\phi</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>Why is <i>½∫</i> <b><i>j</i></b> <i>·</i> <b><i>A</i></b> <i>dV</i> not a general dynamical energy formula?</p>",
+   "prompt": "<p>Why does <span class=\"fl-inline\">\\tfrac12\\int\\mathbf j\\cdot\\mathbf A\\,dV</span> fail as a general formula for electromagnetic energy in time-dependent problems?</p>",
    "choices": [
     "Vector potential cannot exist in dynamics.",
     "The factor one half changes with time units.",
     "Fields can carry and transport energy through source-free regions during radiation.",
     "Current density vanishes in static problems."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>A plane electromagnetic wave travels through source-free vacuum. What is true?</p>",
+   "prompt": "<p>A nonzero traveling plane electromagnetic wave propagates through source-free vacuum. Which statement describes its time-averaged energy transport?</p>",
    "choices": [
     "Its electric curl is zero at every instant.",
     "It is electrostatic potential only.",
-    "It has nonzero field energy and Poynting flux although local <i>ρ</i> and <b><i>j</i></b> vanish.",
+    "It has positive mean field energy density and a net Poynting flux although local <span class=\"fl-inline\">\\rho</span> and <span class=\"fl-inline\">\\mathbf j</span> vanish.",
     "It has zero energy because there are no local sources."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
@@ -567,18 +573,20 @@ Feynman.add('2-15', 'practice', {
     "All time derivatives vanish exactly.",
     "Magnetic field is exactly uniform.",
     "The device is necessarily quantum mechanical."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 16,
    "prompt": "<p>Which statement is general in classical electromagnetism rather than static only?</p>",
    "choices": [
-    "<b><i>E</i></b> <i>=-</i> ∇ <i>φ</i>",
-    "<b><i>F</i></b> <i>=q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>",
-    "∇ <i>×</i> <b><i>E</i></b> <i>=0</i>",
-    "∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b> without displacement current"
-   ]
+    "<span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>",
+    "<span class=\"fl-inline\">\\mathbf F=q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=0</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf j</span> without displacement current"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
@@ -589,7 +597,8 @@ Feynman.add('2-15', 'practice', {
     "Assume every drawn field is static.",
     "Use any energy formula without controlled variables.",
     "State sources and reservoirs, estimate dynamic scale ratios, solve reduced laws, then check conservation, gauge invariance, and limits."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",

@@ -412,91 +412,91 @@ Feynman.add('2-15', 'answers', {
  "MCQ-42": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Force <i>qvB</i> acts for time <i>w/v</i>, matching the phase-gradient result. The statement \"<i>Δ p<sub>⊥</sub> =qBw</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>In the small-deflection limit, the speed across the strip stays close to <span class=\"fl-inline\">v</span>, so the transit time is <span class=\"fl-inline\">w/v</span>. Project the force along the direction of <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> and retain the sign of <span class=\"fl-inline\">q</span>.</p><span class=\"fl-display\">\\Delta p_\\perp\\simeq qvB\\,\\frac wv=qBw.</span><p>For paths separated transversely by <span class=\"fl-inline\">dy</span>, the flux difference has magnitude <span class=\"fl-inline\">Bw\\,|dy|</span>. The phase gradient multiplied by <span class=\"fl-inline\">\\hbar</span> gives the same impulse magnitude.</p>",
   "other": {
-   "A": "<p>The option states \"<i>Δ p<sub>⊥</sub> =0</i> for every strip.\" It conflicts with this controlling result: Force <i>qvB</i> acts for time <i>w/v</i>, matching the phase-gradient result. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>Δ p<sub>⊥</sub> =qB/w</i>.\" It conflicts with this controlling result: Force <i>qvB</i> acts for time <i>w/v</i>, matching the phase-gradient result. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<i>Δ p<sub>⊥</sub> =qvBw</i>.\" It conflicts with this controlling result: Force <i>qvB</i> acts for time <i>w/v</i>, matching the phase-gradient result. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>A magnetic field can turn the momentum even though it does no work on the charge.</p>",
+   "C": "<p>A wider strip increases the time spent in the field. Dividing by width predicts the opposite trend.</p>",
+   "D": "<p>Force times width has units of energy. For impulse the transit time supplies another factor of <span class=\"fl-inline\">1/v</span>.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The time derivative supplies nonconservative induced electric field. The statement \"<b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂</i> <b><i>A</i></b> <i>/∂ t</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Insert <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> into Faraday's law. This gives <span class=\"fl-inline\">\\nabla\\times(\\mathbf E+\\partial_t\\mathbf A)=0</span>. Locally, the quantity in parentheses is a negative gradient.</p><span class=\"fl-display\">\\mathbf E=-\\nabla\\phi-\\frac{\\partial\\mathbf A}{\\partial t}.</span><p>Both terms must transform together under a time-dependent gauge change.</p>",
   "other": {
-   "A": "<p>The option states \"<b><i>E</i></b> <i>=∂φ/∂ t</i>.\" It conflicts with this controlling result: The time derivative supplies nonconservative induced electric field. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<b><i>E</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>.\" It conflicts with this controlling result: The time derivative supplies nonconservative induced electric field. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> always.\" It conflicts with this controlling result: The time derivative supplies nonconservative induced electric field. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>A time derivative of a scalar remains scalar and has units of potential per time.</p>",
+   "C": "<p>The curl of the vector potential is the magnetic field.</p>",
+   "D": "<p>A pure scalar gradient cannot produce the circulation associated with changing magnetic flux.</p>"
   }
  },
  "MCQ-44": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Faraday's law gives circulation from changing magnetic field. The statement \"∇ <i>×</i> <b><i>E</i></b> <i>=-∂</i> <b><i>B</i></b> <i>/∂ t</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>For a fixed loop the electric circulation equals the negative rate of change of magnetic flux.</p><span class=\"fl-display\">\\oint_C\\mathbf E\\cdot d\\boldsymbol\\ell=-\\frac{d}{dt}\\int_S\\mathbf B\\cdot d\\mathbf a.</span><p>Applying Stokes' theorem for arbitrary fixed surfaces yields <span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>. The minus sign sets the induced circulation relative to the changing flux.</p>",
   "other": {
-   "A": "<p>The option states \"∇ <i>×</i> <b><i>E</i></b> <i>=</i> <b><i>B</i></b>.\" It conflicts with this controlling result: Faraday's law gives circulation from changing magnetic field. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"∇ <i>×</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>.\" It conflicts with this controlling result: Faraday's law gives circulation from changing magnetic field. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"∇ <i>×</i> <b><i>E</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b>.\" It conflicts with this controlling result: Faraday's law gives circulation from changing magnetic field. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>A constant magnetic field can be present with zero electric circulation. Its rate of change is what enters this law.</p>",
+   "B": "<p>Charge density divided by <span class=\"fl-inline\">\\epsilon_0</span> is the divergence of the electric field, a scalar.</p>",
+   "C": "<p>The current density enters the magnetic curl equation. Faraday's law relates electric curl to magnetic induction.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Displacement current makes the curl equation consistent with charge conservation. The statement \"<i>μ<sub>0</sub>ε<sub>0</sub> ∂</i> <b><i>E</i></b> <i>/∂ t</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>In vacuum the complete equation is</p><span class=\"fl-display\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf j+\\mu_0\\epsilon_0\\partial_t\\mathbf E.</span><p>Take the divergence. The left side vanishes and Gauss's law converts the last term to <span class=\"fl-inline\">\\mu_0\\partial_t\\rho</span>. The result <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j+\\partial_t\\rho=0</span> is precisely charge conservation.</p>",
   "other": {
-   "A": "<p>The option states \"<i>ρ</i> <b><i>E</i></b>.\" It conflicts with this controlling result: Displacement current makes the curl equation consistent with charge conservation. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"<i>B<sup>2</sup>/(2μ<sub>0</sub>)</i>.\" It conflicts with this controlling result: Displacement current makes the curl equation consistent with charge conservation. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<i>-</i> ∇ <i>φ</i>.\" It conflicts with this controlling result: Displacement current makes the curl equation consistent with charge conservation. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Charge density times field is an electric force density.</p>",
+   "B": "<p>This is a scalar magnetic energy density. The curl equation requires a vector with units of field per length.</p>",
+   "D": "<p>The negative potential gradient contributes to the electric field but contains no time derivative to account for charge accumulation.</p>"
   }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Static source-potential identities omit independent field propagation. The statement \"Fields can carry and transport energy through source-free regions during radiation.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>The static conversion uses <span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf j</span> and a vanishing remote surface term. Dynamics adds displacement current and allows energy to flow through a boundary. A radiation pulse propagating in vacuum can have positive field energy in a region where <span class=\"fl-inline\">\\mathbf j=0</span> throughout.</p>",
   "other": {
-   "A": "<p>The option states \"Vector potential cannot exist in dynamics..\" It conflicts with this controlling result: Static source-potential identities omit independent field propagation. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"The factor one half changes with time units..\" It conflicts with this controlling result: Static source-potential identities omit independent field propagation. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"Current density vanishes in static problems..\" It conflicts with this controlling result: Static source-potential identities omit independent field propagation. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Time-dependent scalar and vector potentials are valid and together determine the fields.</p>",
+   "B": "<p>The factor of one half is dimensionless. Changing time units cannot restore the missing field dynamics.</p>",
+   "D": "<p>Steady currents can be nonzero and produce time-independent magnetic fields.</p>"
   }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 32,
-  "why": "<p>General energy is stored in fields and transported through space. The statement \"It has nonzero field energy and Poynting flux although local <i>ρ</i> and <b><i>j</i></b> vanish.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>In a plane wave in vacuum the fields are transverse and <span class=\"fl-inline\">E=cB</span>. Electric and magnetic terms therefore contribute equally to the instantaneous energy density.</p><span class=\"fl-display\">u=\\frac{\\epsilon_0E^2}{2}+\\frac{B^2}{2\\mu_0}=\\epsilon_0E^2,</span><span class=\"fl-display\">\\mathbf S=\\frac{\\mathbf E\\times\\mathbf B}{\\mu_0},\\qquad |\\mathbf S|=cu.</span><p>A nonzero traveling wave transports energy on average through a region free of charges and currents.</p>",
   "other": {
-   "A": "<p>The option states \"Its electric curl is zero at every instant..\" It conflicts with this controlling result: General energy is stored in fields and transported through space. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"It is electrostatic potential only..\" It conflicts with this controlling result: General energy is stored in fields and transported through space. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"It has zero energy because there are no local sources..\" It conflicts with this controlling result: General energy is stored in fields and transported through space. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>The magnetic field varies in time, requiring nonzero electric curl over parts of the cycle.</p>",
+   "B": "<p>An electrostatic potential alone cannot generate a traveling field with time-dependent magnetic flux.</p>",
+   "D": "<p>The absence of local sources removes the work term <span class=\"fl-inline\">\\mathbf j\\cdot\\mathbf E</span> there. Energy can still enter and leave the region.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 32,
-  "why": "<p>The light-crossing phase variation is a small parameter. The statement \"Retardation across a device may be small enough for a quasistatic approximation.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>The transit time across a device of size <span class=\"fl-inline\">L</span> in vacuum is <span class=\"fl-inline\">L/c</span>. For angular frequency <span class=\"fl-inline\">\\omega</span> the phase changes during transit by</p><span class=\"fl-display\">\\eta=\\frac{\\omega L}{c}=\\frac{2\\pi L}{\\lambda}.</span><p>A small phase difference supports neglecting propagation delay across the device. The size of any induction or displacement-current term still needs its own check.</p>",
   "other": {
-   "B": "<p>The option states \"All time derivatives vanish exactly..\" It conflicts with this controlling result: The light-crossing phase variation is a small parameter. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"Magnetic field is exactly uniform..\" It conflicts with this controlling result: The light-crossing phase variation is a small parameter. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"The device is necessarily quantum mechanical..\" It conflicts with this controlling result: The light-crossing phase variation is a small parameter. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>Slow variation can leave appreciable time derivatives, especially in an induction measurement.</p>",
+   "C": "<p>A static field near a small coil can vary sharply in space even when <span class=\"fl-inline\">\\eta=0</span>.</p>",
+   "D": "<p>The ratio compares propagation time with a classical oscillation scale and contains no quantum criterion.</p>"
   }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 33,
-  "why": "<p>The Lorentz force is general, while several curl and potential shortcuts are static. The statement \"<b><i>F</i></b> <i>=q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Evaluate both fields at the charge's position and at the current time. The classical force law retains the same form for steady and varying fields.</p><span class=\"fl-display\">\\mathbf F=q(\\mathbf E+\\mathbf v\\times\\mathbf B).</span><p>The field equations must still include induction and displacement current where applicable.</p>",
   "other": {
-   "A": "<p>The option states \"<b><i>E</i></b> <i>=-</i> ∇ <i>φ</i>.\" It conflicts with this controlling result: The Lorentz force is general, while several curl and potential shortcuts are static. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"∇ <i>×</i> <b><i>E</i></b> <i>=0</i>.\" It conflicts with this controlling result: The Lorentz force is general, while several curl and potential shortcuts are static. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b> without displacement current.\" It conflicts with this controlling result: The Lorentz force is general, while several curl and potential shortcuts are static. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Time-dependent vector potentials can contribute an extra term <span class=\"fl-inline\">-\\partial_t\\mathbf A</span>.</p>",
+   "C": "<p>Changing magnetic flux produces a circulating electric field by Faraday's law.</p>",
+   "D": "<p>This omits the time-dependent electric contribution needed, for example, in the gap of a charging capacitor.</p>"
   }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 34,
-  "why": "<p>A controlled approximation declares its domain and independent checks. The statement \"State sources and reservoirs, estimate dynamic scale ratios, solve reduced laws, then check conservation, gauge invariance, and limits.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>First specify which currents are maintained and what boundaries and sources supply energy. Compare the transit time with the time scale of the drive and estimate the terms to be neglected. After solving, check the boundary conditions, energy balance, gauge independence of observables and the static limit.</p>",
   "other": {
-   "A": "<p>The option states \"Ignore boundaries when dimensions are correct..\" It conflicts with this controlling result: A controlled approximation declares its domain and independent checks. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"Assume every drawn field is static..\" It conflicts with this controlling result: A controlled approximation declares its domain and independent checks. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"Use any energy formula without controlled variables..\" It conflicts with this controlling result: A controlled approximation declares its domain and independent checks. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>Fields can have the right units while failing the required boundary conditions at every point.</p>",
+   "B": "<p>A snapshot of field lines gives no bound on the rate of change of their sources.</p>",
+   "C": "<p>Holding current fixed can involve source work. An energy derivative without the constraint can predict the wrong sign of force.</p>"
   }
  },
  "FRQ-01": {
