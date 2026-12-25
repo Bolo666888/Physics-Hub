@@ -508,6 +508,7 @@ const Feynman = (() => {
     const active = nlist.querySelector('[aria-current]');
     nlist.scrollTop = active.offsetTop - nlist.offsetTop - nlist.offsetHeight / 2;
     typeset(pane);
+    const choices = pane.querySelector('.fl-choices');
     const controls = () => [...pane.querySelectorAll('.fl-choices input')];
     const selected = () => controls().find(input => input.checked)?.value || '';
     const toggle = disclosure('Show answer and explanation', async panel => {
@@ -533,21 +534,30 @@ const Feynman = (() => {
         active.classList.add('fl-attempt');
         active.setAttribute('aria-label', q.id + ', reviewed');
         progress();
-        controls().forEach(input => { input.disabled = true; });
-        clear.hidden = multiple || !textarea?.value;
-        if (multiple) note.textContent = 'Hide the answer to try again.';
+        if (choices) {
+          choices.disabled = true;
+          clear.hidden = true;
+          note.textContent = 'Hide the answer to try again.';
+        }
       };
     }, 'fl-full');
     pane.querySelector('.fl-solution').append(toggle);
-    function status(value, savedLocally = true) {
+    let savedLocally = true;
+    function status(value) {
       clear.hidden = !value;
       note.textContent = value ? (savedLocally ? 'Saved in this browser' : 'Saved for this tab') :
         (multiple ? 'Choose an option before checking, or reveal the solution.' : 'Your working stays in this browser.');
     }
-    function record(value) { status(value, write(choiceKey, value)); }
+    function record(value) {
+      savedLocally = write(choiceKey, value);
+      status(value);
+    }
     if (multiple) {
       controls().forEach(input => input.onchange = () => record(input.value));
-      toggle.oncollapse = () => status(selected());
+      toggle.oncollapse = () => {
+        choices.disabled = false;
+        status(selected());
+      };
     } else {
       textarea.value = preferred;
       textarea.oninput = () => record(textarea.value);
