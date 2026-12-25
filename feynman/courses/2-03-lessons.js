@@ -201,33 +201,33 @@ Feynman.add('2-03', 'lessons', [
   "page": 13,
   "groups": [
    {
-    "body": "<p>Circulation closes the path and asks whether tangent contributions favor one traversal sense. It is built from the same vector line integral as work but returns to the starting point. A constant field has zero closed circulation because endpoint displacement is zero, while a swirling field can have nonzero circulation. Orientation must be declared; clockwise and counterclockwise values are negatives.</p><p>The central claim is <b>circulation is the oriented closed line integral of the tangential field and diagnoses net rotational</b> <b>tendency along a loop</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>Γ<sub>C</sub>=∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Walk once around a closed track in a wind. On each short stretch, ask how much wind is blowing along the direction of travel. A tailwind adds a positive contribution, a headwind adds a negative one, and a crosswind adds zero. Weight each by the distance traveled, then add the contributions around the loop. This signed sum is the <b>circulation</b> of the velocity field.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "Closing the path",
     "kind": "part",
-    "body": ""
+    "body": "<p>For a directed loop <span class=\"fl-inline\">C</span> with unit tangent <span class=\"fl-inline\">\\hat{\\mathbf t}</span>, the displacement is <span class=\"fl-inline\">d\\boldsymbol\\ell=\\hat{\\mathbf t}\\,ds</span>. The small circle on the integral reminds us that the final point is the starting point.</p><span class=\"fl-display\">\\Gamma_C=\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell=\\oint_C A_t\\,ds.</span><p>Returning to the starting point makes the sum of the vector displacements vanish. It need not cancel the integral, because each displacement may be weighted by a different field. A circulating flow can push in the direction of travel all the way around a circle.</p>"
    },
    {
-    "body": "<p>For polygons, integrate each directed side and add. Corners do not create extra terms; they merely change tangent direction.</p>",
-    "heading": "Piecewise boundary sums"
+    "body": "<p>On a horizontal edge, only <span class=\"fl-inline\">A_x\\,dx</span> contributes in the plane. If the path runs toward smaller <span class=\"fl-inline\">x</span>, the limits go from larger to smaller. On a vertical edge use <span class=\"fl-inline\">A_y\\,dy</span> with its own limits. A corner changes the tangent but has zero length and contributes no extra term for a bounded field.</p>",
+    "heading": "Following a polygon one edge at a time"
    },
    {
-    "body": "<p>Circulation uses a line tangent; flux uses a surface normal. The quantities have different dimensional elements and answer different geometric questions even when the same field appears.</p>",
-    "heading": "Circulation versus flux"
+    "body": "<p>For a flat circular disk, a field along its axis can cross the whole disk while having zero component along the rim. A field tangent to the rim can circulate while threading no flux through the disk. Circulation has units of field times length. Flux has units of field times area.</p>",
+    "heading": "Circulation and flux measure different components"
    },
    {
-    "body": "<p>Draw a traversal arrow. Parameterize each smooth segment in that direction. Evaluate the field on the path and compute tangent dot products. Add all segments. Reverse the result as a sign check. If the loop bounds a convenient surface and curl is simpler, prepare to use Stokes's theorem-but only with compatible orientation.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Draw a traversal arrow first. Write each contribution in that direction and add them with their signs. Reversing every arrow must negate the answer. If the field is tangent everywhere with constant signed magnitude, perimeter times that component is enough. For a varying field, a simpler calculation may come from integrating its curl through a spanning surface.</p>",
+    "heading": "Choosing and checking the orientation",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> For <b><i>A</i></b> <i>=-yx̂+xŷ</i>, find counterclockwise circulation around <i>0≤ x≤ a,0≤ y≤ b</i>.</p><p><b>Plan.</b> Integrate four oriented sides.</p><p><b>Solution.</b> Bottom contributes (0); right contributes (ab); top contributes (ab); left contributes (0). Total is (2ab).</p><p><b>Interpretation.</b> The result equals constant curl <i>2ẑ</i> times area (ab).</p><p><b>Check.</b> Clockwise traversal gives (-2ab).</p>",
+    "body": "<p><b>Problem.</b> Find the counterclockwise circulation of <span class=\"fl-inline\">\\mathbf A=(-y,x,0)</span> around the rectangle <span class=\"fl-inline\">0\\le x\\le a</span>, <span class=\"fl-inline\">0\\le y\\le b</span> viewed from <span class=\"fl-inline\">+z</span>.</p><p><b>Solution.</b> Start at the origin. Along the bottom <span class=\"fl-inline\">y=0</span>, so <span class=\"fl-inline\">-y\\,dx=0</span>. On the right, <span class=\"fl-inline\">x=a</span> and the path rises from zero to <span class=\"fl-inline\">b</span>, contributing <span class=\"fl-inline\">\\int_0^b a\\,dy=ab</span>. Along the top <span class=\"fl-inline\">y=b</span> but <span class=\"fl-inline\">x</span> decreases.</p><span class=\"fl-display\">\\int_a^0(-b)\\,dx=ab.</span><p>The left side has <span class=\"fl-inline\">x=0</span> and contributes zero. The total is <span class=\"fl-inline\">2ab</span>. This agrees with curl <span class=\"fl-inline\">2\\hat{\\mathbf z}</span> integrated over area <span class=\"fl-inline\">ab</span>. Clockwise traversal would give <span class=\"fl-inline\">-2ab</span>.</p>",
     "heading": "Worked Example 9 - Rectangle circulation",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Show that a constant vector <b><i>A</i></b><i><sub>0</sub></i> has zero circulation around any closed piecewise smooth path.</p><p><b>Plan.</b> Factor the constant vector out of the integral.</p><p><b>Solution.</b> <i>∮</i> <b><i>A</i></b><i><sub>0</sub>· d</i> <b><i>r</i></b> <i>=</i> <b><i>A</i></b><i><sub>0</sub>·∮ d</i> <b><i>r</i></b> <i>=</i> <b><i>A</i></b><i><sub>0</sub>·(</i> <b><i>r</i></b><i><sub>f</sub>-</i> <b><i>r</i></b><i><sub>i</sub>)=0</i>.</p><p><b>Interpretation.</b> Nonzero local field is compatible with zero circulation.</p><p><b>Check.</b> The result follows solely from path closure, not from the loop's shape.</p>",
+    "body": "<p><b>Problem.</b> Show that a constant vector field <span class=\"fl-inline\">\\mathbf A_0</span> has zero circulation around any closed piecewise smooth path.</p><p><b>Solution.</b> Every small displacement is dotted with exactly the same vector. Add the displacements first, then take a single dot product.</p><span class=\"fl-display\">\\oint_C\\mathbf A_0\\cdot d\\mathbf r=\\mathbf A_0\\cdot(\\mathbf r_f-\\mathbf r_i)=0.</span><p>The cancellation follows from the equality of the endpoints, regardless of loop shape or the size of the field. On a path that stops short, the same calculation gives the projection of the net displacement onto the field times its magnitude.</p>",
     "heading": "Worked Example 10 - Constant field around a loop",
     "kind": "example"
    },
@@ -250,33 +250,33 @@ Feynman.add('2-03', 'lessons', [
   "page": 16,
   "groups": [
    {
-    "body": "<p>On a tiny square, differences between tangential field values on opposite edges produce one component of curl times area. Tile a finite surface with tiny oriented patches. Every shared interior edge is traversed in opposite directions by its two neighboring patches, so its line integrals cancel. Only the outer boundary survives. The result is Stokes's theorem, valid for any smooth spanning surface with the same consistently oriented boundary.</p><p>The central claim is <b>circulation around a surface boundary equals the flux of curl through that surface because</b> <b>shared interior edge integrals cancel</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>∮ <sub>∂ S</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub>(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)· d</i> <b><i>a</i></b> <i>.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Circulation around a small square measures the imbalance of the tangential field on opposite edges. Dividing by the area makes the result local. A large loop can then be assembled from many small ones because the two traversals of a shared edge cancel.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "Following four edges",
     "kind": "part",
-    "body": ""
+    "body": "<p>Consider a small rectangle in the <span class=\"fl-inline\">xy</span> plane. Choose the normal <span class=\"fl-inline\">+\\hat{\\mathbf z}</span> and go counterclockwise as viewed from above. The bottom edge runs to the right, the top to the left. Their sum is the lower value of <span class=\"fl-inline\">A_x</span> minus the upper one, times the width.</p><span class=\"fl-display\">\\Gamma_{\\rm bottom+top}\\simeq-\\partial_y A_x\\,\\Delta y\\,\\Delta x.</span><p>The right edge runs upward and the left downward. Their sum is <span class=\"fl-inline\">+\\partial_x A_y\\,\\Delta x\\,\\Delta y</span>. The opposite signs of the cross derivatives come directly from the traversal arrows.</p>"
    },
    {
-    "body": "<p>Opposite-edge differences become cross derivatives, and right-hand orientation assigns the curl component normal to the patch.</p>",
-    "heading": "Tiny-loop derivation"
+    "body": "<p>Add the two pairs and divide by the area. Shrink the rectangle around the point. The ratio approaches</p><span class=\"fl-display\">\\lim_{\\Delta S\\to0}\\frac{\\Gamma}{\\Delta S}=\\partial_x A_y-\\partial_y A_x=(\\nabla\\times\\mathbf A)_z.</span><p>Repeating the experiment in other planes gives the other components. A patch with an arbitrary unit normal measures the projection of the curl along that normal.</p>",
+    "heading": "Curl as circulation per area"
    },
    {
-    "body": "<p>Different surfaces sharing a boundary give the same curl flux when the field is smooth throughout the region between them, because both equal the one boundary circulation.</p>",
-    "heading": "Surface independence and orientation"
+    "body": "<p>Tile a smooth surface with consistently oriented patches. On a common edge the field is the same but the two line elements point in opposite directions. Adding all the local circulations leaves only the integral along the boundary. The patch areas times the local normal curls become a surface integral.</p><span class=\"fl-display\">\\oint_{\\partial S}\\mathbf A\\cdot d\\boldsymbol\\ell=\\int_S(\\nabla\\times\\mathbf A)\\cdot d\\mathbf a.</span><p>Two spanning surfaces produce the same curl flux if the field is smooth on a neighborhood of each and both induce the same boundary direction. Both integrals equal the same circulation.</p>",
+    "heading": "From the small rectangle to Stokes’ theorem"
    },
    {
-    "body": "<p>Mark the surface normal first, then curl the right-hand fingers to obtain positive boundary traversal. Compute either boundary circulation or surface curl flux, whichever is simpler. If changing the spanning surface, inspect the swept region for singularities. For piecewise surfaces, orient adjacent patches consistently so internal edges cancel.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Point the right thumb along the chosen normal. The curled fingers give the positive traversal of a small patch. Continue this orientation across the surface. For a region with a hole, the inner rim runs in the opposite sense to the outer rim when viewed from the same side. Check any replacement surface for singularities before using it.</p>",
+    "heading": "Putting the right hand to work",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> For <b><i>A</i></b> <i>=(-y/2)x̂+(x/2)ŷ</i>, find counterclockwise circulation around a radius-(R) circle.</p><p><b>Plan.</b> Compute curl and use the upward disk.</p><p><b>Solution.</b> ∇ <i>×</i> <b><i>A</i></b> <i>=ẑ</i>. Therefore circulation is <i>int<sub>S</sub>1,da=π R<sup>2</sup></i>.</p><p><b>Interpretation.</b> The field is tangent with magnitude (R/2), so direct circumference multiplication also gives (pi <i>R<sup>2</sup></i>).</p><p><b>Check.</b> Both routes confirm orientation and scaling.</p>",
+    "body": "<p><b>Problem.</b> For <span class=\"fl-inline\">\\mathbf A=(-y/2,x/2,0)</span> compute the circulation around a circle of radius <span class=\"fl-inline\">R</span> centered at the origin in the <span class=\"fl-inline\">xy</span> plane. Traverse counterclockwise as seen from <span class=\"fl-inline\">+z</span>.</p><p><b>Solution.</b> Choose the upward disk. The normal curl is <span class=\"fl-inline\">\\partial_x(x/2)-\\partial_y(-y/2)=1</span>. Stokes’ theorem gives</p><span class=\"fl-display\">\\Gamma=\\int_{\\rm disk}1\\,da=\\pi R^2.</span><p>As a direct check, the field on the rim is tangent in the chosen direction with constant magnitude <span class=\"fl-inline\">R/2</span>. The product <span class=\"fl-inline\">(R/2)(2\\pi R)</span> gives the same result. One power of <span class=\"fl-inline\">R</span> comes from the field and one from the perimeter.</p>",
     "heading": "Worked Example 11 - Stokes on a disk",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A loop bounds both a flat surface and a bulging surface. The vector field is smooth between them. Compare the two curl fluxes.</p><p><b>Plan.</b> Apply Stokes to each surface with the same boundary direction.</p><p><b>Solution.</b> Each curl flux equals the identical boundary circulation, so the values are equal despite different local normals and areas.</p><p><b>Interpretation.</b> The equality reflects divergence of curl being zero in the intervening smooth volume.</p><p><b>Check.</b> If a singularity lies between the surfaces, the smoothness argument must be revisited.</p>",
+    "body": "<p><b>Problem.</b> A loop bounds a flat surface and a bulging surface. The field is smooth on and between them. Compare the flux of the curl through the two surfaces.</p><p><b>Solution.</b> Orient both surfaces to induce the same direction around the loop. Each flux equals the circulation around that loop, so the fluxes are equal even though the local normals and surface areas differ.</p><p>For a second proof, reverse the flat surface to close the bulging one. The net outward flux is the difference of the original two fluxes, and Gauss’s theorem gives</p><span class=\"fl-display\">\\Phi_{\\rm bulge}-\\Phi_{\\rm flat}=\\int_V\\nabla\\cdot(\\nabla\\times\\mathbf A)\\,dV=0.</span><p>The volume proof requires regularity throughout the enclosed volume. If it contains a singularity, check the hypotheses on each surface individually before relying on the boundary argument.</p>",
     "heading": "Worked Example 12 - Tilted spanning surface",
     "kind": "example"
    },
