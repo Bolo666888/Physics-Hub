@@ -25,7 +25,7 @@ Feynman.add('1-07', 'lessons', [
     "body": "<p>Why could a nearly circular model appear successful for a long time?</p>",
     "heading": "Concept check",
     "kind": "check",
-    "answer": "<p>Because a low-eccentricity ellipse differs only slightly from a circle, so limited-precision data may not reveal the discrepancy.</p>"
+    "answer": "<p>An ellipse with small eccentricity <span class=\"fl-inline\">e</span> ranges from <span class=\"fl-inline\">a(1-e)</span> to <span class=\"fl-inline\">a(1+e)</span> in distance from a focus. At <span class=\"fl-inline\">e=0.01</span> those extremes differ from <span class=\"fl-inline\">a</span> by only one percent. If observational errors are comparable to the signal, the small systematic departures from a circular model are easy to miss.</p>"
    }
   ]
  },
@@ -56,7 +56,7 @@ Feynman.add('1-07', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>For objects of negligible mass orbiting the Sun, use Earth as the reference:</p><span class=\"fl-display\">\\left(\\frac T{1\\ \\mathrm{yr}}\\right)^2=\\left(\\frac a{1\\ \\mathrm{AU}}\\right)^3</span><p>At <i>a=4.00 AU</i>,</p><span class=\"fl-display\">T=\\sqrt{4.00^3}\\ \\mathrm{yr}=8.00\\ \\mathrm{yr}</span>",
+    "body": "<p><b>Problem.</b> A small body orbits the Sun with semimajor axis <span class=\"fl-inline\">4.00\\,\\mathrm{AU}</span>. Find its orbital period using Earth as the reference.</p><p><b>Solution.</b> For negligible orbiting masses, the ratio <span class=\"fl-inline\">T^2/a^3</span> is the same for both objects because they orbit the same central mass. Divide the two versions of Kepler’s law to cancel that constant.</p><span class=\"fl-display\">\\left(\\frac T{1\\ \\mathrm{yr}}\\right)^2=\\left(\\frac a{1\\ \\mathrm{AU}}\\right)^3</span><p>Quadrupling the semimajor axis multiplies the squared period by <span class=\"fl-inline\">4^3=64</span>. The period itself is positive, so</p><span class=\"fl-display\">T=\\sqrt{4.00^3}\\ \\mathrm{yr}=8.00\\ \\mathrm{yr}</span><p>For an elliptical orbit use the semimajor axis. The instantaneous distance to the Sun varies during the orbit.</p>",
     "heading": "Worked example 2 - Kepler's third law in Solar units",
     "kind": "example"
    },
@@ -111,7 +111,7 @@ Feynman.add('1-07', 'lessons', [
     "body": "<p>At one instant, a circular satellite's velocity points east. Which way does its acceleration point?</p>",
     "heading": "Concept check",
     "kind": "check",
-    "answer": "<p>Toward Earth's center, not necessarily east, west, up, or down in a fixed terrestrial sense.</p>"
+    "answer": "<p>The acceleration points toward Earth’s center in the spherical Earth model. The velocity points along the tangent, so a small change of velocity points inward, perpendicular to that tangent. An eastward acceleration would instead increase the speed at this instant.</p>"
    }
   ]
  },
@@ -146,7 +146,7 @@ Feynman.add('1-07', 'lessons', [
     "heading": "Newton's mountain: falling around Earth"
    },
    {
-    "body": "<p>Using <i>GM<sub>⊕</sub>=3.9860×10<sup>14</sup> m<sup>3</sup> s<sup>−2</sup></i> and <i>R<sub>⊕</sub>=6.371×10<sup>6</sup> m</i>, the ideal surface-skimming value is</p><span class=\"fl-display\">v=\\sqrt{\\frac{3.9860\\times10^{14}}{6.371\\times10^6}}\\approx7.91\\times10^3\\ \\mathrm{m\\,s^{-1}}</span><p>This is about <i>7.9 km s<sup>−1</sup></i>. A real orbit cannot skim through the atmosphere without enormous drag, and Earth's rotation and non-sphericity refine mission calculations.</p>",
+    "body": "<p><b>Problem.</b> Estimate the speed for a circular orbit at Earth’s mean radius, ignoring the atmosphere. Use <span class=\"fl-inline\">GM_\\oplus=3.9860\\times10^{14}\\,\\mathrm{m^3/s^2}</span> and <span class=\"fl-inline\">R_\\oplus=6.371\\times10^6\\,\\mathrm m</span>.</p><p><b>Solution.</b> Gravity supplies the required inward acceleration. Equating <span class=\"fl-inline\">v^2/R_\\oplus</span> to <span class=\"fl-inline\">GM_\\oplus/R_\\oplus^2</span> cancels one power of radius. Take the positive square root to obtain the speed.</p><span class=\"fl-display\">v=\\sqrt{\\frac{3.9860\\times10^{14}}{6.371\\times10^6}}\\approx7.91\\times10^3\\ \\mathrm{m\\,s^{-1}}</span><p>The result is about <span class=\"fl-inline\">7.9\\,\\mathrm{km/s}</span>. At twice the orbital radius this circular speed would fall by a factor of <span class=\"fl-inline\">\\sqrt2</span>. A real orbit at the surface would encounter enormous drag, and Earth’s rotation and departure from spherical symmetry matter in planning an actual orbit.</p>",
     "heading": "Worked example 6 - Near-Earth orbital speed",
     "kind": "example"
    },
@@ -155,7 +155,7 @@ Feynman.add('1-07', 'lessons', [
     "heading": "Two tidal bulges"
    },
    {
-    "body": "<p>The ratio of lunar to solar tidal strength at Earth is approximately</p><span class=\"fl-display\">\\frac{M_{\\mathrm{Moon}}/R_{\\mathrm{Moon}}^3}{M_\\odot/R_\\odot^3}</span><p>Using <i>M<sub>Moon</sub>=7.35×10<sup>22</sup> kg</i>, <i>R<sub>Moon</sub>=3.84×10<sup>8</sup> m</i>, <i>M<sub>☉</sub>=1.99×10<sup>30</sup> kg</i>, and <i>R<sub>☉</sub>=1.496×10<sup>11</sup> m</i>,</p><span class=\"fl-display\">\\frac{7.35\\times10^{22}/(3.84\\times10^8)^3}{1.99\\times10^{30}/(1.496\\times10^{11})^3}\\approx2.18</span><p>The Sun pulls Earth much more strongly overall, but the Moon's field changes more sharply across Earth, so its tide-generating effect is about twice as large.</p>",
+    "body": "<p><b>Problem.</b> The Sun exerts a much stronger total attraction on Earth than the Moon does. Which body produces the larger tidal acceleration across Earth?</p><p><b>Solution.</b> Compare the gravitational acceleration on the near side with that at Earth’s center. Differentiating <span class=\"fl-inline\">GM/R^2</span> gives a magnitude of <span class=\"fl-inline\">2GM/R^3</span> for the radial change per meter. The factor of two and Earth’s radius cancel in the lunar-to-solar ratio. Here each <span class=\"fl-inline\">R</span> denotes the distance from Earth to the attracting body.</p><span class=\"fl-display\">\\frac{M_{\\mathrm{Moon}}/R_{\\mathrm{Moon}}^3}{M_\\odot/R_\\odot^3}</span><p>Using <i>M<sub>Moon</sub>=7.35×10<sup>22</sup> kg</i>, <i>R<sub>Moon</sub>=3.84×10<sup>8</sup> m</i>, <i>M<sub>☉</sub>=1.99×10<sup>30</sup> kg</i>, and <i>R<sub>☉</sub>=1.496×10<sup>11</sup> m</i>,</p><span class=\"fl-display\">\\frac{7.35\\times10^{22}/(3.84\\times10^8)^3}{1.99\\times10^{30}/(1.496\\times10^{11})^3}\\approx2.18</span><p>The lunar tide-generating effect is about twice as large. The extra inverse power of distance makes the nearby Moon particularly effective. Local ocean depths and coastlines also influence the observed tide height.</p>",
     "heading": "Worked example 7 - Why the Moon raises stronger tides than the Sun",
     "kind": "example"
    },
