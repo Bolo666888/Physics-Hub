@@ -584,7 +584,7 @@ Feynman.add('1-20', 'practice', {
    "id": "FRQ-06",
    "page": 17,
    "title": "Spatial rigid-point kinematics",
-   "prompt": "<p>At one instant, <span class=\"fl-inline\">\\boldsymbol\\omega=(0,0,4)\\ \\mathrm{rad\\,s^{-1}}</span>, <span class=\"fl-inline\">\\dot{\\boldsymbol\\omega}=(0,0,2)\\ \\mathrm{rad\\,s^{-2}}</span>, and <span class=\"fl-inline\">\\mathbf r=(0.30,0.40,0.50)\\ \\mathrm m</span>.</p><p><b>(a)</b> Find point velocity. <b>(3 points)</b></p><p><b>(b)</b> Find tangential acceleration. <b>(3 points)</b></p><p><b>(c)</b> Find inward acceleration and total acceleration. <b>(3 points)</b></p><p><b>(d)</b> Verify geometric directions and explain why <i>z</i> does not affect speed about the <i>z</i>-axis. <b>(3 points)</b></p>"
+   "prompt": "<p>A rigid body rotates about a point fixed at the origin. At one instant, <span class=\"fl-inline\">\\boldsymbol\\omega=(0,0,4)\\ \\mathrm{rad\\,s^{-1}}</span>, <span class=\"fl-inline\">\\dot{\\boldsymbol\\omega}=(0,0,2)\\ \\mathrm{rad\\,s^{-2}}</span>, and <span class=\"fl-inline\">\\mathbf r=(0.30,0.40,0.50)\\ \\mathrm m</span>.</p><p><b>(a)</b> Find point velocity. <b>(3 points)</b></p><p><b>(b)</b> Find tangential acceleration. <b>(3 points)</b></p><p><b>(c)</b> Find inward acceleration and total acceleration. <b>(3 points)</b></p><p><b>(d)</b> Verify geometric directions and explain why <i>z</i> does not affect speed about the <i>z</i>-axis. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-07",
@@ -639,7 +639,7 @@ Feynman.add('1-20', 'practice', {
    "id": "FRQ-15",
    "page": 19,
    "title": "Tensor energy and power",
-   "prompt": "<p>The same body has <b><i>ω</i></b><i>=(1,2,3) rad s<sup>−1</sup></i>. At one instant torque is <i>(4,-1,2) N m</i>.</p><p><b>(a)</b> Find angular momentum. <b>(3 points)</b></p><p><b>(b)</b> Find rotational kinetic energy two equivalent ways. <b>(3 points)</b></p><p><b>(c)</b> Find instantaneous power. <b>(3 points)</b></p><p><b>(d)</b> Explain why <i>Lω/2</i> using magnitudes is generally invalid. <b>(3 points)</b></p>"
+   "prompt": "<p>A rigid body has principal moments <span class=\"fl-inline\">(2,3,5)\\ \\mathrm{kg\\,m^2}</span>. In these principal axes, its angular velocity is <span class=\"fl-inline\">\\boldsymbol\\omega=(1,2,3)\\ \\mathrm{rad/s}</span> and the torque at the same instant is <span class=\"fl-inline\">\\boldsymbol\\tau=(4,-1,2)\\ \\mathrm{N\\,m}</span>.</p><p><b>(a)</b> Find angular momentum. <b>(3 points)</b></p><p><b>(b)</b> Find rotational kinetic energy two equivalent ways. <b>(3 points)</b></p><p><b>(c)</b> Find instantaneous power. <b>(3 points)</b></p><p><b>(d)</b> Explain why <i>Lω/2</i> using magnitudes is generally invalid. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-16",
