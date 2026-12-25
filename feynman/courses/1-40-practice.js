@@ -123,13 +123,14 @@ Feynman.add('1-40', 'practice', {
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>If an upper energy has degeneracy <i>g</i>, its total level population is proportional to</p>",
+   "prompt": "<p>An energy level <span class=\"fl-inline\">E</span> has degeneracy <span class=\"fl-inline\">g</span>. Its total equilibrium population at temperature <span class=\"fl-inline\">T</span> is proportional to</p>",
    "choices": [
-    "<i>e<sup>−gE/(kT)</sup></i>",
-    "<i>g e<sup>−E/(kT)</sup></i>",
-    "<i>E/g</i>",
-    "<i>g/E</i>"
-   ]
+    "<span class=\"fl-inline\">e^{-gE/(kT)}</span>",
+    "<span class=\"fl-inline\">g\\,e^{-E/(kT)}</span>",
+    "<span class=\"fl-inline\">E/g</span>",
+    "<span class=\"fl-inline\">g/E</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -140,7 +141,8 @@ Feynman.add('1-40', 'practice', {
     "Measured in kelvin.",
     "Equal to force.",
     "Dimensionless."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -148,43 +150,47 @@ Feynman.add('1-40', 'practice', {
    "prompt": "<p>Why is a simple equilibrium Boltzmann density impossible for a force that does nonzero work around a closed loop?</p>",
    "choices": [
     "No single-valued potential energy exists and continual driving prevents equilibrium.",
-    "Temperature becomes a vector.",
-    "All densities must be zero.",
-    "The ideal-gas law changes sign."
-   ]
+    "The force changes a scalar temperature into a vector.",
+    "The density must vanish at just one point on the loop.",
+    "The pressure must be negative in the driven region."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>At very high temperature compared with a fixed energy gap, two nondegenerate state populations become</p>",
+   "prompt": "<p>At equilibrium with <span class=\"fl-inline\">kT\\gg\\Delta E&gt;0</span>, how do the populations of two nondegenerate levels separated by <span class=\"fl-inline\">\\Delta E</span> compare?</p>",
    "choices": [
     "Nearly equal.",
     "Separated by an infinite ratio.",
     "Both exactly zero.",
-    "Independent of normalization but always opposite in sign."
-   ]
+    "In a fixed ratio of two to one."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 8,
-   "prompt": "<p>At very low temperature, an excited state with a positive gap is</p>",
+   "prompt": "<p>As <span class=\"fl-inline\">T\\to0</span> from above, a single excited state separated from a ground state by a fixed positive gap is</p>",
    "choices": [
     "More populated than the ground state solely because it is higher.",
     "Exponentially suppressed.",
     "Equally populated in all cases.",
     "Assigned negative probability."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>A molecular pair potential is strongly positive at very short range mainly because</p>",
+   "prompt": "<p>A molecular pair potential has a negative minimum and rises steeply to large positive values as the separation decreases further. Why does it rise?</p>",
    "choices": [
-    "All molecules attract without limit.",
+    "Attractive forces keep increasing without bound.",
     "Close overlap is energetically unfavorable and produces strong repulsion.",
-    "Temperature becomes negative.",
-    "The separation has no physical meaning."
-   ]
+    "The minimum itself is the point of maximum repulsion.",
+    "A change of energy zero produces a new force."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -195,7 +201,8 @@ Feynman.add('1-40', 'practice', {
     "The attractive potential changes sign by definition.",
     "Entropy and state count never matter.",
     "Their lower potential energy gains a larger Boltzmann advantage relative to <i>kT</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -206,18 +213,20 @@ Feynman.add('1-40', 'practice', {
     "The lowest-energy molecules deep in the liquid.",
     "The high-energy tail near the surface.",
     "A population with no distribution."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>Why does evaporation cool the remaining liquid?</p>",
+   "prompt": "<p>Why does net evaporation cool a liquid when no heat enters from the surroundings?</p>",
    "choices": [
-    "They carry negative kinetic energy.",
+    "Escaping molecules carry negative kinetic energy.",
     "Escaping molecules carry above-average energy, reducing the mean energy left behind.",
-    "The liquid gains the same energy without exchange.",
-    "Temperature is unrelated to molecular energy."
-   ]
+    "The remaining molecules gain the energy spent on escape.",
+    "Collisions prevent the remaining liquid from reaching a new temperature."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -225,10 +234,11 @@ Feynman.add('1-40', 'practice', {
    "prompt": "<p>Why is a many-body liquid hard even though its equilibrium weight has a simple exponential form?</p>",
    "choices": [
     "The energy depends on an enormous number of correlated coordinates whose integrals are difficult.",
-    "The Boltzmann factor contains no variables.",
-    "Pair forces never exist.",
-    "Probability cannot describe more than two particles."
-   ]
+    "The exponential is independent of molecular positions.",
+    "A pair potential makes every pair statistically independent.",
+    "Knowing a single molecule’s energy fixes every pair distance."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",

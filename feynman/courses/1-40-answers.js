@@ -102,52 +102,102 @@ Feynman.add('1-40', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Each of the <i>g</i> microstates contributes the same Boltzmann weight. The decisive check is: degeneracy multiplies a weight rather than energy.</p>"
+  "why": "<p>The energy <span class=\"fl-inline\">E</span> labels a level shared by <span class=\"fl-inline\">g</span> different states. Add their probabilities to obtain</p><span class=\"fl-display\">p(E)=\\sum_{j=1}^{g}\\frac{e^{-E/(kT)}}{Z}=\\frac{g e^{-E/(kT)}}{Z}.</span><p>Two states at exactly the same energy contribute twice the single-state weight.</p>",
+  "other": {
+   "A": "<p>Multiplying <span class=\"fl-inline\">E</span> by <span class=\"fl-inline\">g</span> treats alternative states as if the system had to occupy them all at once.</p>",
+   "C": "<p>This reduces the population as the number of equal-energy possibilities increases.</p>",
+   "D": "<p>This would diverge when the chosen energy zero coincides with the level.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Both <i>E</i> and <i>kT</i> are energies, so their ratio has no units. The decisive check is: dimensional analysis catches missing constants.</p>"
+  "why": "<p>The exponential has a power series beginning <span class=\"fl-inline\">1+x+x^2/2</span>. Its terms must have compatible units. In <span class=\"fl-inline\">x=-E/(kT)</span> the joules cancel because <span class=\"fl-inline\">k</span> is energy per kelvin.</p>",
+  "other": {
+   "A": "<p>Energy is the numerator. It must be divided by the thermal energy to enter the exponential.</p>",
+   "B": "<p><span class=\"fl-inline\">E/k</span> has units of kelvin. Dividing once more by <span class=\"fl-inline\">T</span> removes those units.</p>",
+   "C": "<p>Force times displacement can supply an energy change. A force alone has the wrong dimensions.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Integrating <i>Fdx</i> would give path-dependent density ratios, an inconsistency for equilibrium. The decisive check is: equilibrium needs conservative external work.</p>"
+  "why": "<p>At fixed <span class=\"fl-inline\">T</span> the equilibrium condition is <span class=\"fl-inline\">kT\\,d\\ln n=\\mathbf F\\cdot d\\mathbf r</span>. Return to the starting point along a closed loop. A positive, single-valued density requires</p><span class=\"fl-display\">kT\\oint d\\ln n=0.</span><p>Nonzero loop work contradicts this condition. A driven steady flow could still have a time-independent density.</p>",
+  "other": {
+   "B": "<p>The force already carries directional information. The problem arises on integrating around a loop at fixed scalar temperature.</p>",
+   "C": "<p>Inserting a zero into a positive Boltzmann density would require a singular potential and would leave the work inconsistency unresolved.</p>",
+   "D": "<p>A gas can have positive pressure during circulation. The obstruction concerns equilibrium force balance.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 10,
-  "why": "<p>When <i>Δ E/(kT)&lt;&lt;1</i>, the exponential ratio approaches one. The decisive check is: test the high-temperature limit.</p>"
+  "why": "<p>Put <span class=\"fl-inline\">x=\\Delta E/(kT)</span>. For a fixed gap and high <span class=\"fl-inline\">T</span>, <span class=\"fl-inline\">x</span> is small and</p><span class=\"fl-display\">\\frac{p_u}{p_l}=e^{-x}\\simeq 1-x.</span><p>The upper level is still slightly less populated at finite positive temperature.</p>",
+  "other": {
+   "B": "<p>A very large lower-to-upper ratio requires <span class=\"fl-inline\">\\Delta E\\gg kT</span>, the opposite limit.</p>",
+   "C": "<p>Each level retains a positive weight at finite temperature. Other levels can dilute both probabilities without changing this ratio.</p>",
+   "D": "<p>The two levels have the same multiplicity, so there is no factor two when the Boltzmann factors approach equality.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The Boltzmann factor tends to zero as <i>T→0</i> for fixed positive gap. The decisive check is: test the low-temperature limit.</p>"
+  "why": "<p>For fixed <span class=\"fl-inline\">\\Delta E&gt;0</span>, the ratio of the excited-state weight to the ground-state weight is <span class=\"fl-inline\">e^{-\\Delta E/(kT)}</span>. At <span class=\"fl-inline\">kT=\\Delta E/10</span> this is already about <span class=\"fl-inline\">4.54\\times10^{-5}</span>.</p>",
+  "other": {
+   "A": "<p>Raising the energy lowers its Boltzmann weight at positive temperature.</p>",
+   "C": "<p>Equal populations require a negligible gap relative to <span class=\"fl-inline\">kT</span>. Cooling makes the gap more significant.</p>",
+   "D": "<p>An exponential approaches zero from above and cannot produce a negative probability.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Realistic potentials prevent classical collapse and usually have an intermediate attractive minimum. The decisive check is: read qualitative force behavior from potential shape.</p>"
+  "why": "<p>Bringing the molecules closer on the repulsive side of the well raises the energy sharply. Here <span class=\"fl-inline\">dU/dr&lt;0</span>, so the radial force <span class=\"fl-inline\">-dU/dr</span> points toward larger separation. At the minimum the force vanishes.</p>",
+  "other": {
+   "A": "<p>A purely attractive force would lower the potential as the molecules approach.</p>",
+   "C": "<p>The derivative at a smooth minimum is zero. Repulsion appears on the small-separation side.</p>",
+   "D": "<p>A constant added to <span class=\"fl-inline\">U</span> leaves its slope unchanged, so it cannot create a steep rise.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The same energy difference produces stronger exponential discrimination at smaller <i>T</i>. The decisive check is: compare energy scale with thermal scale.</p>"
+  "why": "<p>Suppose binding lowers the energy by <span class=\"fl-inline\">\\epsilon&gt;0</span>. With fixed counts <span class=\"fl-inline\">g_b,g_f</span> of bound and free configurations in a two-energy model,</p><span class=\"fl-display\">\\frac{p_b}{p_f}=\\frac{g_b}{g_f}e^{\\epsilon/(kT)}.</span><p>Cooling enlarges the exponential advantage even if free configurations are more numerous.</p>",
+  "other": {
+   "A": "<p>The distribution of kinetic energies narrows as the temperature falls. Individual molecules keep moving at finite <span class=\"fl-inline\">T</span>.</p>",
+   "B": "<p>The same attractive well can be used at both temperatures. The ratio of its depth to <span class=\"fl-inline\">kT</span> changes.</p>",
+   "C": "<p>The number of configurations multiplies each weight and can strongly favor the unbound phase.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Escape requires sufficient outward energy to overcome molecular attraction. The decisive check is: evaporation is a tail-selection process.</p>"
+  "why": "<p>An escaping molecule must reach the surface moving outward and do work against its neighbors’ attraction. Increasing the escape energy by <span class=\"fl-inline\">kT</span> reduces a simple Boltzmann escape factor by <span class=\"fl-inline\">e^{-1}</span>, even at fixed temperature.</p>",
+  "other": {
+   "A": "<p>A stationary molecule cannot cross the surface without receiving energy and outward momentum.</p>",
+   "B": "<p>Deep, strongly bound molecules have more interactions to escape and must first reach the interface.</p>",
+   "D": "<p>A distribution of molecular energies makes evaporation possible even when the mean energy is below the escape threshold.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Subsequent collisions re-equilibrate the lower-energy remainder at reduced temperature if no heat enters. The decisive check is: apply conditional sampling to energy.</p>"
+  "why": "<p>In a simple energy-selection model let <span class=\"fl-inline\">N</span> molecules have average energy <span class=\"fl-inline\">\\bar E</span>. Remove one carrying <span class=\"fl-inline\">E_{\\rm out}&gt;\\bar E</span>. The change of the remaining mean is</p><span class=\"fl-display\">\\bar E'-\\bar E=\\frac{\\bar E-E_{\\rm out}}{N-1}&lt;0.</span><p>In a liquid, escape also costs binding energy. With no incoming heat, collisions redistribute the remaining energy at a lower temperature.</p>",
+  "other": {
+   "A": "<p>Kinetic energy in this model is <span class=\"fl-inline\">mv^2/2\\ge0</span>. Binding can make potential energy negative.</p>",
+   "C": "<p>The energy needed to overcome cohesion comes from the liquid if the surroundings supply none.</p>",
+   "D": "<p>Collisions are what restore a thermal distribution after the most energetic molecules have preferentially left.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Writing a formal distribution is not the same as extracting phase behavior and correlations. The decisive check is: separate compact laws from computational complexity.</p>"
+  "why": "<p>Even for pair forces the total energy can involve every separation,</p><span class=\"fl-display\">U=\\sum_{i&lt;j}u(|\\mathbf r_i-\\mathbf r_j|).</span><p>Moving one molecule changes many terms. The Boltzmann weight therefore couples the coordinates in the integral for a measurable average.</p>",
+  "other": {
+   "B": "<p>The potential energy inside the exponential varies as the configuration changes.</p>",
+   "C": "<p>The pairs <span class=\"fl-inline\">(1,2)</span> and <span class=\"fl-inline\">(1,3)</span> share molecule 1. Their coordinates cannot generally be integrated independently.</p>",
+   "D": "<p>Many geometries share the same energy. A distribution over configurations is needed to infer pair correlations.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "C",
