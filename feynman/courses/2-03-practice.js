@@ -639,31 +639,36 @@ Feynman.add('2-03', 'practice', {
    "id": "FRQ-06",
    "page": 18,
    "title": "Gauss theorem on a sphere",
-   "prompt": "<p>A field is <b><i>A</i></b> <i>=krr̂=k(xx̂+yŷ+zẑ)</i>. Consider a sphere of radius <i>R</i>.</p><p><b>(a) (3 points)</b> Compute divergence.</p><p><b>(b) (3 points)</b> Use Gauss's theorem for flux.</p><p><b>(c) (3 points)</b> Verify directly on the sphere.</p><p><b>(d) (3 points)</b> Explain the scaling with <i>R</i>.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">\\mathbf A=kr\\hat{\\mathbf r}=k(x,y,z)</span> for constant <span class=\"fl-inline\">k</span>. Consider a sphere of radius <span class=\"fl-inline\">R</span> centered at the origin.</p><p><b>(a) (3 points)</b> Compute the divergence.</p><p><b>(b) (3 points)</b> Use Gauss’s theorem to find the outward flux.</p><p><b>(c) (3 points)</b> Verify by direct surface integration.</p><p><b>(d) (3 points)</b> Explain the scaling with <span class=\"fl-inline\">R</span>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 19,
    "title": "Cube flux by two routes",
-   "prompt": "<p>For <b><i>A</i></b> <i>=x<sup>2</sup>x̂+y<sup>2</sup>ŷ+z<sup>2</sup>ẑ</i>, consider cube <i>0≤ x,y,z≤ a</i>.</p><p><b>(a) (3 points)</b> Compute divergence.</p><p><b>(b) (3 points)</b> Evaluate its volume integral.</p><p><b>(c) (3 points)</b> Compute surface flux directly.</p><p><b>(d) (3 points)</b> Compare the routes and identify zero-contribution faces.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">\\mathbf A=(x^2,y^2,z^2)</span> in the cube <span class=\"fl-inline\">0\\le x,y,z\\le a</span>.</p><p><b>(a) (3 points)</b> Compute <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A</span>.</p><p><b>(b) (3 points)</b> Evaluate its integral over the volume.</p><p><b>(c) (3 points)</b> Find the net outward flux directly from the faces.</p><p><b>(d) (3 points)</b> Compare both results and identify the faces with zero flux.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 19,
    "title": "Volume with a cavity",
-   "prompt": "<p>A smooth field has constant divergence <i>s</i> in the material between concentric spheres of radii <i>a&lt;b</i>.</p><p><b>(a) (3 points)</b> State normals on outer and inner boundaries for the shell volume.</p><p><b>(b) (3 points)</b> Find total boundary flux.</p><p><b>(c) (3 points)</b> Relate this total to flux values reported with each sphere's own outward-from-center normal.</p><p><b>(d) (3 points)</b> Give the result for <i>s=0</i>.</p>"
+   "prompt": "<p>A smooth field has constant divergence <span class=\"fl-inline\">s</span> in the material between concentric spheres of radii <span class=\"fl-inline\">0&lt;a&lt;b</span>.</p><p><b>(a) (3 points)</b> State the shell’s outward normals on both boundaries.</p><p><b>(b) (3 points)</b> Find its total outward flux.</p><p><b>(c) (3 points)</b> Relate this to fluxes measured using each sphere’s own outward-from-center normal.</p><p><b>(d) (3 points)</b> What follows for <span class=\"fl-inline\">s=0</span>?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 19,
    "title": "Integral heat balance",
-   "prompt": "<p>A fixed region has constant volumetric heat capacity <i>c<sub>V</sub></i>, outward heat flux <b><i>h</i></b>, and uniform source density <i>s</i>.</p><p><b>(a) (3 points)</b> Write stored thermal energy.</p><p><b>(b) (3 points)</b> Write its rate balance.</p><p><b>(c) (3 points)</b> Convert boundary flux to a volume integral.</p><p><b>(d) (3 points)</b> Infer the local equation for smooth fields and arbitrary volumes.</p>"
+   "prompt": "<p>A fixed region <span class=\"fl-inline\">V</span> has constant volumetric heat capacity <span class=\"fl-inline\">c_V</span>, heat-flux density <span class=\"fl-inline\">\\mathbf h</span> and uniform source power per volume <span class=\"fl-inline\">s</span>. Use the outward normal.</p><p><b>(a) (3 points)</b> Write the stored thermal energy relative to a fixed reference.</p><p><b>(b) (3 points)</b> Write its rate balance.</p><p><b>(c) (3 points)</b> Convert the boundary term to a volume integral.</p><p><b>(d) (3 points)</b> Infer the local equation for smooth fields when the balance holds for arbitrary subvolumes.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 19,
    "title": "Diffusion and insulated boundaries",
-   "prompt": "<p>A source-free body satisfies <i>∂<sub>t</sub>T=D</i> ∇ <i><sup>2</sup>T</i> and ∇ <i>T·n̂=0</i> on its boundary.</p><p><b>(a) (3 points)</b> Integrate the diffusion equation over volume.</p><p><b>(b) (3 points)</b> Use Gauss's theorem.</p><p><b>(c) (3 points)</b> Show the mean temperature is constant.</p><p><b>(d) (3 points)</b> Explain what can still change inside.</p>"
+   "prompt": "<p>A fixed, source-free body satisfies <span class=\"fl-inline\">\\partial_t T=D\\nabla^2T</span> with constant <span class=\"fl-inline\">D&gt;0</span> and <span class=\"fl-inline\">\\nabla T\\cdot\\hat{\\mathbf n}=0</span> on its outer boundary.</p><p><b>(a) (3 points)</b> Integrate the diffusion equation over its volume.</p><p><b>(b) (3 points)</b> Apply Gauss’s theorem.</p><p><b>(c) (3 points)</b> Show that the mean temperature is conserved.</p><p><b>(d) (3 points)</b> Explain what can still change inside.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
