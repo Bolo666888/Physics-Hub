@@ -302,7 +302,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 10,
-  "why": "<p>In stable isotropic material, <i>v<sub>P</sub>=√((K+4G/3)/ρ)</i> exceeds <i>v<sub>S</sub>=√(G/ρ)</i>.</p><p>The time difference grows with path length and can therefore help locate an earthquake.</p>",
+  "why": "<p>Consider equal paths through an isotropic solid. Subtracting the squared speeds gives</p><span class=\"fl-display\">v_P^2-v_S^2=\\frac{K+G/3}{\\rho}&gt;0</span><p>for positive bulk modulus <span class=\"fl-inline\">K</span>, shear modulus <span class=\"fl-inline\">G</span> and density <span class=\"fl-inline\">\\rho</span>. The same distance takes less time at <span class=\"fl-inline\">v_P</span>. The delay grows with distance when the speeds are constant.</p>",
   "other": {
    "A": "<p>Arrival order is controlled mainly by speed and path, not guaranteed amplitude.</p>",
    "B": "<p>S waves propagate in solids, including Earth's mantle, but not through an ordinary fluid body.</p>",
@@ -312,11 +312,11 @@ Feynman.add('1-51', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 10,
-  "why": "<p><i>D=60/(1/5.0-1/8.0)=60/0.075=800 km</i>.</p><p>Checking gives <i>t<sub>P</sub>=100 s</i> and <i>t<sub>S</sub>=160 s</i>, exactly a <i>60 s</i> difference.</p>",
+  "why": "<p>Both pulses leave together and cover the same distance <span class=\"fl-inline\">D</span>. Subtract their travel times to remove the unknown origin time,</p><span class=\"fl-display\">\\Delta t=D\\left(\\frac1{v_S}-\\frac1{v_P}\\right).</span><p>The delay per kilometre is <span class=\"fl-inline\">0.200-0.125=0.075\\,\\mathrm{s/km}</span>. Thus <span class=\"fl-inline\">D=60/0.075=800\\,\\mathrm{km}</span>. The two travel times are <span class=\"fl-inline\">100\\,\\mathrm{s}</span> and <span class=\"fl-inline\">160\\,\\mathrm{s}</span>.</p>",
   "other": {
-   "B": "<p>Multiplying the time by the reciprocal-speed difference reverses the algebra.</p>",
-   "C": "<p>This is <i>v<sub>P</sub>Δ t</i>, ignoring the S arrival.</p>",
-   "D": "<p>It comes from adding rather than subtracting the reciprocal speeds.</p>"
+   "B": "<p><span class=\"fl-inline\">(8-5)\\times60</span> gives the separation the waves gain during a common <span class=\"fl-inline\">60\\,\\mathrm{s}</span> of travel. The given interval instead runs between their arrivals.</p>",
+   "C": "<p><span class=\"fl-inline\">480\\,\\mathrm{km}</span> is the distance the faster wave travels in <span class=\"fl-inline\">60\\,\\mathrm{s}</span>. At that range the arrivals would differ by only <span class=\"fl-inline\">36\\,\\mathrm{s}</span>.</p>",
+   "D": "<p>This distance gives <span class=\"fl-inline\">1300(1/5-1/8)=97.5\\,\\mathrm{s}</span> of delay, longer than observed.</p>"
   }
  },
  "MCQ-33": {
@@ -342,7 +342,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Spectral peaks show frequencies at which the planet responds strongly-its normal modes.</p><p>Peak positions constrain elastic structure; widths and amplitudes contain damping and excitation information.</p>",
+  "why": "<p>After a large earthquake, several free oscillations can persist together. Fourier analysis separates them by frequency. A narrow peak marks a sustained component in the record. Comparing its frequency with predicted normal modes constrains the density and elastic properties of the Earth.</p>",
   "other": {
    "A": "<p>A complicated time trace can contain many coherent sinusoidal components.</p>",
    "B": "<p>Mode frequencies belong to Earth as an oscillator, not to one geographic source location.</p>",

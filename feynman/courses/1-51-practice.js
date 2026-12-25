@@ -369,7 +369,8 @@ Feynman.add('1-51', 'practice', {
     "S waves travel only through air",
     "P waves begin earlier at the source",
     "the longitudinal elastic speed usually exceeds the transverse speed"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
@@ -380,7 +381,8 @@ Feynman.add('1-51', 'practice', {
     "<i>180 km</i>",
     "<i>480 km</i>",
     "<i>1300 km</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -391,7 +393,8 @@ Feynman.add('1-51', 'practice', {
     "The liquid outer core blocks direct S body waves, while the inner core is solid.",
     "The whole core is liquid because P waves cannot enter it.",
     "The core structure is known from drilling samples."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -402,18 +405,20 @@ Feynman.add('1-51', 'practice', {
     "every seismometer converts light to S waves",
     "transverse waves always travel through fluids faster than P waves",
     "arrival time contains no path information"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>Distinct peaks in a long seismometer record's Fourier power spectrum most directly indicate</p>",
+   "prompt": "<p>After a large earthquake, distinct narrow peaks in a long record of the free oscillations of the Earth most directly indicate</p>",
    "choices": [
     "that the time record was already sinusoidal",
     "that earthquakes occur only at one location",
     "normal-mode frequencies that were preferentially excited",
     "a failure of linear superposition"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
@@ -424,7 +429,8 @@ Feynman.add('1-51', 'practice', {
     "all elastic moduli vanishing",
     "a perfectly nonrotating spherical Earth",
     "rotation or structural asymmetry lifting a degeneracy"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
