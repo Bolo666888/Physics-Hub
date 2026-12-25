@@ -483,112 +483,122 @@ Feynman.add('2-10', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>What happens to tangential <b><i>E</i></b> across an electrostatic interface?</p>",
+   "prompt": "<p>At a regular electrostatic boundary between two dielectric media, what happens to the tangential electric field?</p>",
    "choices": [
-    "It jumps by <i>σ<sub>free</sub>/ε<sub>0</sub></i>.",
-    "It is continuous when no singular time-varying magnetic flux is present.",
+    "It jumps by <span class=\"fl-inline\">\\sigma_{\\rm free}/\\epsilon_0</span>.",
+    "It is continuous across the interface.",
     "It must vanish on every dielectric surface.",
-    "It equals tangential <b><i>D</i></b> in all matter."
-   ]
+    "It equals the tangential displacement in both media."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A student analyzing tangential e boundary claims: 'It jumps by <i>σ<sub>free</sub>/ε<sub>0</sub></i>.' Which assessment is most precise?</p>",
+   "prompt": "<p>At a flat dielectric interface <span class=\"fl-inline\">\\epsilon_2=2\\epsilon_1</span> and the tangential electric field in medium 1 is <span class=\"fl-inline\">3.0\\,\\mathrm{V/m}</span>. Choose matching positive tangent directions. What is <span class=\"fl-inline\">E_{2t}</span> and how does <span class=\"fl-inline\">D_{2t}</span> compare with <span class=\"fl-inline\">D_{1t}</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because a shrinking electrostatic loop has zero circulation and therefore no tangential field jump",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">6.0\\,\\mathrm{V/m}</span> and <span class=\"fl-inline\">D_{2t}=D_{1t}</span>",
+    "<span class=\"fl-inline\">3.0\\,\\mathrm{V/m}</span> and <span class=\"fl-inline\">D_{2t}=2D_{1t}</span>",
+    "<span class=\"fl-inline\">1.5\\,\\mathrm{V/m}</span> and <span class=\"fl-inline\">D_{2t}=D_{1t}</span>",
+    "Zero for both quantities"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>When may a point-charge field be written with <i>ε=κε<sub>0</sub></i> in the denominator?</p>",
+   "prompt": "<p>When can the macroscopic electric field of an isolated point charge be obtained simply by replacing <span class=\"fl-inline\">\\epsilon_0</span> by <span class=\"fl-inline\">\\epsilon=\\kappa\\epsilon_0</span> in Coulomb's vacuum field?</p>",
    "choices": [
     "In an infinite homogeneous linear isotropic dielectric under the constitutive assumptions.",
     "Near every arbitrary interface and nonlinear material.",
     "Only in vacuum.",
     "Whenever free charge is zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>A student analyzing homogeneous dielectric coulomb law claims: 'Near every arbitrary interface and nonlinear material.' Which assessment is most precise?</p>",
+   "prompt": "<p>A point charge in a linear dielectric is brought close to a planar interface with a second dielectric of different permittivity. Why can the infinite-medium formula fail?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because the simple scaling presumes uniform material response and no boundary polarization geometry",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "Charge is no longer conserved at the interface.",
+    "The boundary induces a polarization pattern that generally breaks spherical symmetry.",
+    "The displacement has zero divergence at the point charge.",
+    "The field of every charge is uniform in a dielectric."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What is the quasistatic energy of a scalar induced dipole <b><i>p</i></b> <i>=α</i> <b><i>E</i></b>?</p>",
+   "prompt": "<p>For a linearly induced dipole <span class=\"fl-inline\">p=\\alpha E</span> in a prescribed external field, what is its effective mechanical potential energy relative to zero field?</p>",
    "choices": [
-    "<i>U=-α E<sup>2</sup></i>",
-    "<i>U=+½α E<sup>2</sup></i>",
-    "<i>U=-α E</i>",
-    "<i>U=-½α E<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">-\\alpha E^2</span>",
+    "<span class=\"fl-inline\">+\\tfrac12\\alpha E^2</span>",
+    "<span class=\"fl-inline\">-\\alpha E</span>",
+    "<span class=\"fl-inline\">-\\tfrac12\\alpha E^2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>A student analyzing induced dipole energy claims: '<i>U=-α E<sup>2</sup></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A polarizable bead in a prescribed field has induced moment <span class=\"fl-inline\">p=\\alpha E</span>. The field magnitude increases from <span class=\"fl-inline\">E_0</span> to <span class=\"fl-inline\">2E_0</span>. What is the change in its effective potential energy?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because the induced moment grows from zero during field assembly, producing the factor one-half",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">-3\\alpha E_0^2</span>",
+    "<span class=\"fl-inline\">-\\alpha E_0^2/2</span>",
+    "<span class=\"fl-inline\">-3\\alpha E_0^2/2</span>",
+    "<span class=\"fl-inline\">+3\\alpha E_0^2/2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>How does a small neutral polarizable object move in a nonuniform electrostatic field?</p>",
+   "prompt": "<p>A small neutral bead with positive scalar polarizability is released where the magnitude of a slowly varying electrostatic field has a nonzero gradient. Which way is its electric force?</p>",
    "choices": [
-    "Always toward smaller <i>E<sup>2</sup></i>.",
+    "Toward smaller <span class=\"fl-inline\">E^2</span>",
     "It feels no force because its net charge is zero.",
     "Perpendicular to every field gradient.",
-    "Toward larger <i>E<sup>2</sup></i> for positive scalar polarizability."
-   ]
+    "Toward larger <span class=\"fl-inline\">E^2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A student analyzing neutral dielectric force claims: 'Always toward smaller <i>E<sup>2</sup></i>.' Which assessment is most precise?</p>",
+   "prompt": "<p>On a symmetry axis the field is <span class=\"fl-inline\">\\mathbf E=(E_0+bx)\\hat{\\mathbf x}</span> near <span class=\"fl-inline\">x=0</span>, with <span class=\"fl-inline\">E_0,b&gt;0</span>. What axial force acts there on a small bead with induced moment <span class=\"fl-inline\">\\mathbf p=\\alpha\\mathbf E</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because unequal forces on induced opposite charges give <b><i>F</i></b> <i>≈½α</i> ∇ <i>E<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">-\\alpha E_0b</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">\\alpha E_0b/2</span>",
+    "<span class=\"fl-inline\">+\\alpha E_0b</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What direction is a free dielectric slab pulled when partially inserted into a capacitor?</p>",
+   "prompt": "<p>A dielectric slab with <span class=\"fl-inline\">\\kappa&gt;1</span> partially fills a parallel-plate capacitor. Further insertion increases capacitance. Which way is the slab pulled by the electric force, whether the capacitor is isolated or held at fixed voltage?</p>",
    "choices": [
     "Out of the capacitor for every control condition.",
     "Toward greater insertion because that increases capacitance.",
     "No direction because the slab is neutral.",
     "Toward smaller capacitance only at fixed voltage."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>A student analyzing dielectric insertion claims: 'Out of the capacitor for every control condition.' Which assessment is most precise?</p>",
+   "prompt": "<p>Insertion distance <span class=\"fl-inline\">x</span> increases into a capacitor held at <span class=\"fl-inline\">10\\,\\mathrm V</span>. Locally <span class=\"fl-inline\">dC/dx=2.0\\,\\mathrm{nF/m}</span>. What is the signed electric force on the slab?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because both fixed-charge and source-inclusive fixed-voltage energy ledgers favor larger capacitance"
-   ]
+    "<span class=\"fl-inline\">-1.0\\times10^{-7}\\,\\mathrm N</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">+2.0\\times10^{-7}\\,\\mathrm N</span>",
+    "<span class=\"fl-inline\">+1.0\\times10^{-7}\\,\\mathrm N</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",

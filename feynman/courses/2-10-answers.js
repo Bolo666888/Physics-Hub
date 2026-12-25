@@ -202,52 +202,52 @@ Feynman.add('2-10', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 26,
-  "why": "<p>A shrinking electrostatic loop has zero circulation and therefore no tangential field jump.</p>"
+  "why": "<p>Draw a thin rectangular loop straddling a smooth interface. The short sides give vanishing contributions as the height shrinks. The two long sides run in opposite directions, so zero electrostatic circulation gives <span class=\"fl-inline\">(E_{2t}-E_{1t})L=0</span>. Free surface charge affects the normal jump of <span class=\"fl-inline\">\\mathbf D</span>.</p>"
  },
  "MCQ-42": {
   "answer": "B",
   "page": 27,
-  "why": "<p>The stated claim substitutes 'It jumps by <i>σ<sub>free</sub>/ε<sub>0</sub></i>.' for the valid conclusion 'It is continuous when no singular time-varying magnetic flux is present..' a shrinking electrostatic loop has zero circulation and therefore no tangential field jump.</p>"
+  "why": "<p>A tangential component of the electric field is continuous even in the presence of a free surface charge. The two displacement components instead obey <span class=\"fl-inline\">D_{it}=\\epsilon_i E_t</span>. Doubling the permittivity doubles the tangential displacement at fixed <span class=\"fl-inline\">E_t</span>.</p>"
  },
  "MCQ-43": {
   "answer": "A",
   "page": 27,
-  "why": "<p>The simple scaling presumes uniform material response and no boundary polarization geometry.</p>"
+  "why": "<p>For a point free charge in a uniform unbounded isotropic medium, spherical symmetry gives <span class=\"fl-inline\">D_r=q/(4\\pi r^2)</span>. Dividing by the constant permittivity gives <span class=\"fl-inline\">E_r=q/(4\\pi\\epsilon r^2)</span>. Nearby material boundaries or direction-dependent response can break that symmetry.</p>"
  },
  "MCQ-44": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The stated claim substitutes 'Near every arbitrary interface and nonlinear material.' for the valid conclusion 'In an infinite homogeneous linear isotropic dielectric under the constitutive assumptions..' the simple scaling presumes uniform material response and no boundary polarization geometry.</p>"
+  "why": "<p>A material interface imposes continuity of the tangential electric field and a normal displacement jump fixed by free surface charge. With different permittivities a radial Coulomb field simply divided by one constant generally fails those conditions. The polarization charge on the interface modifies the field.</p>"
  },
  "MCQ-45": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The induced moment grows from zero during field assembly, producing the factor one-half.</p>"
+  "why": "<p>The dipole grows as the external field turns on. Using <span class=\"fl-inline\">dU=-p\\,dE</span> for a reversible, linearly induced dipole, integrate the changing moment.</p><span class=\"fl-display\">U(E)-U(0)=-\\int_0^E\\alpha E'\\,dE'=-\\tfrac12\\alpha E^2.</span><p>Using the final moment for the entire interval gives twice that magnitude. A permanent moment held fixed during the change would obey a different energy law.</p>"
  },
  "MCQ-46": {
   "answer": "C",
   "page": 29,
-  "why": "<p>The stated claim substitutes '<i>U=-α E<sup>2</sup></i>' for the valid conclusion '<i>U=-½α E<sup>2</sup></i>.' the induced moment grows from zero during field assembly, producing the factor one-half.</p>"
+  "why": "<p>During the change the induced moment runs linearly from <span class=\"fl-inline\">\\alpha E_0</span> to <span class=\"fl-inline\">2\\alpha E_0</span>. Its average is <span class=\"fl-inline\">3\\alpha E_0/2</span>. Multiply by the negative field increment to get <span class=\"fl-inline\">\\Delta U=-(3/2)\\alpha E_0^2</span>. Equivalently, subtract the effective energies at the two endpoints.</p>"
  },
  "MCQ-47": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Unequal forces on induced opposite charges give <b><i>F</i></b> <i>≈½α</i> ∇ <i>E<sup>2</sup></i>.</p>"
+  "why": "<p>Apply <span class=\"fl-inline\">\\mathbf F=-\\nabla U</span> to <span class=\"fl-inline\">U=-\\alpha E^2/2</span>. The force is <span class=\"fl-inline\">\\alpha\\nabla(E^2)/2</span>. For positive polarizability it points toward greater field magnitude. A uniform field can polarize the object without producing this net force.</p>"
  },
  "MCQ-48": {
   "answer": "D",
   "page": 30,
-  "why": "<p>The stated claim substitutes 'Always toward smaller <i>E<sup>2</sup></i>.' for the valid conclusion 'Toward larger <i>E<sup>2</sup></i> for positive scalar polarizability..' unequal forces on induced opposite charges give <b><i>F</i></b> <i>≈½α</i> ∇ <i>E<sup>2</sup></i>.</p>"
+  "why": "<p>Differentiate the square of the field along the axis. At the origin <span class=\"fl-inline\">d(E^2)/dx=2E_0b</span>. Multiplication by <span class=\"fl-inline\">\\alpha/2</span> gives <span class=\"fl-inline\">F_x=\\alpha E_0 b</span>. The sign is positive because the field grows stronger toward increasing <span class=\"fl-inline\">x</span>.</p>"
  },
  "MCQ-49": {
   "answer": "B",
   "page": 31,
-  "why": "<p>Both fixed-charge and source-inclusive fixed-voltage energy ledgers favor larger capacitance.</p>"
+  "why": "<p>At fixed <span class=\"fl-inline\">Q</span>, moving to larger capacitance lowers <span class=\"fl-inline\">Q^2/(2C)</span>. At fixed <span class=\"fl-inline\">V</span>, the source supplies <span class=\"fl-inline\">V^2\\,dC</span> while storage rises by <span class=\"fl-inline\">V^2\\,dC/2</span>. The difference is work delivered by the field. Both descriptions predict a pull toward greater insertion when <span class=\"fl-inline\">dC/dx&gt;0</span>.</p>"
  },
  "MCQ-50": {
   "answer": "D",
   "page": 32,
-  "why": "<p>The stated claim substitutes 'Out of the capacitor for every control condition.' for the valid conclusion 'Toward greater insertion because that increases capacitance..' both fixed-charge and source-inclusive fixed-voltage energy ledgers favor larger capacitance.</p>"
+  "why": "<p>With voltage fixed, the mechanical work supplied by the field is <span class=\"fl-inline\">F_x\\,dx=V^2\\,dC/2</span>. The capacitance increases in the positive direction. Substituting <span class=\"fl-inline\">dC/dx=2.0\\times10^{-9}\\,\\mathrm{F/m}</span> gives</p><span class=\"fl-display\">F_x=\\tfrac12(10)^2(2.0\\times10^{-9})\\,\\mathrm N</span><span class=\"fl-display\">=+1.0\\times10^{-7}\\,\\mathrm N.</span><p>The negative of this value would be the holding force needed for slow insertion.</p>"
  },
  "FRQ-01": {
   "page": 32,
