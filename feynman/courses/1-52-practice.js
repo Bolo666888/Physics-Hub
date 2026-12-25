@@ -153,7 +153,8 @@ Feynman.add('1-52', 'practice', {
     "linear momentum",
     "energy",
     "parity"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -164,29 +165,32 @@ Feynman.add('1-52', 'practice', {
     "every generalized coordinate",
     "only electric charge",
     "the number of particles in every effective model"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>If a system is invariant only under rotations about the <i>z</i>-axis, the guaranteed conserved quantity is</p>",
+   "prompt": "<p>If the only continuous rotational symmetry of a system is rotation about the <span class=\"fl-inline\">z</span>-axis, which angular quantity is guaranteed to be conserved?</p>",
    "choices": [
-    "all three components of <b><i>L</i></b>",
-    "the <i>x</i>-coordinate",
-    "<i>L<sub>z</sub></i>",
+    "all three components of <span class=\"fl-inline\">\\mathbf L</span>",
+    "the <span class=\"fl-inline\">x</span>-coordinate",
+    "<span class=\"fl-inline\">L_z</span>",
     "parity"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A continuous global transformation <i>ψ maps to e<sup>iα</sup>ψ</i> is associated with</p>",
+   "prompt": "<p>What follows from invariance of a complex field action under the continuous global transformation <span class=\"fl-inline\">\\psi\\mapsto e^{i\\alpha}\\psi</span>, with no net flux through the boundary?</p>",
    "choices": [
     "automatic parity conservation",
     "a universal change of all probabilities",
     "loss of energy conservation",
     "a conserved internal charge"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -197,7 +201,8 @@ Feynman.add('1-52', 'practice', {
     "Parity changes no quantity",
     "Parity is discrete and is not connected infinitesimally to the identity",
     "Noether's theorem applies only to gravity"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -208,7 +213,8 @@ Feynman.add('1-52', 'practice', {
     "Total momentum can remain conserved when radiation momentum is included",
     "Radiation cannot carry momentum",
     "Every material component must keep its own momentum"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",

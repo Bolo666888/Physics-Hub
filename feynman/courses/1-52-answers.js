@@ -122,7 +122,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Noether's theorem pairs homogeneity of space with a conserved generator of translations: total momentum of a closed system.</p><p><b>Reasoning path:</b> A simultaneous translation changes neither interparticle separations nor a closed system's Lagrangian. The coordinate generating that common shift is cyclic, so its conjugate quantity is the total linear momentum, including every matter and field contribution.</p><p><b>Transfer check:</b> In a two-body potential <i>V(</i> <b><i>r</i></b><i><sub>1</sub>-</i> <b><i>r</i></b><i><sub>2</sub>)</i>, shift both positions and identify the cyclic center coordinate.</p>",
+  "why": "<p>For an isolated pair, translating both particles leaves the separation <span class=\"fl-inline\">\\mathbf r_1-\\mathbf r_2</span> and hence their interaction unchanged. Introduce the center of mass <span class=\"fl-inline\">\\mathbf R</span> and total mass <span class=\"fl-inline\">M</span>. The Lagrangian has no dependence on <span class=\"fl-inline\">\\mathbf R</span> itself, so its conjugate momentum obeys</p><span class=\"fl-display\">\\frac{d}{dt}\\left(M\\dot{\\mathbf R}\\right)=\\frac{\\partial L}{\\partial\\mathbf R}=0.</span><p>Here <span class=\"fl-inline\">M\\dot{\\mathbf R}=\\mathbf p_1+\\mathbf p_2</span>. The individual momenta may still change through internal forces.</p>",
   "other": {
    "A": "<p>Charge is associated with an internal phase symmetry, not ordinary spatial translation.</p>",
    "C": "<p>Energy is associated with continuous time translation.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-14": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Time homogeneity makes <span class=\"fl-inline\">E=\\sum_i\\dot q_i(\\partial L/\\partial\\dot q_i)-L</span> constant along solutions.</p><p><b>Reasoning path:</b> No explicit calendar time means the Lagrangian is unchanged under a continuous shift of the time origin. The corresponding Noether quantity is energy. Coordinates and momenta may each vary while their energy combination stays constant.</p><p><b>Transfer check:</b> Differentiate the Noether energy and use the Euler-Lagrange equations plus <i>∂L/∂ t=0</i>.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">p_i=\\partial L/\\partial\\dot q_i</span> and <span class=\"fl-inline\">E=\\sum_i p_i\\dot q_i-L</span>. Differentiate. The terms <span class=\"fl-inline\">p_i\\ddot q_i</span> cancel the contributions from differentiating <span class=\"fl-inline\">L</span> with respect to the velocities. The remainder is</p><span class=\"fl-display\">\\dot E=\\sum_i\\left(\\dot p_i-\\frac{\\partial L}{\\partial q_i}\\right)\\dot q_i-\\frac{\\partial L}{\\partial t}.</span><p>The parentheses vanish by the Euler–Lagrange equations. With no explicit time dependence, <span class=\"fl-inline\">\\dot E=0</span>. The coordinates and velocities can still evolve.</p>",
   "other": {
    "B": "<p>Coordinates can evolve even while energy is conserved.</p>",
    "C": "<p>Charge is tied to an internal phase symmetry.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-15": {
   "answer": "C",
   "page": 7,
-  "why": "<p>One continuous rotational parameter supplies conservation of its corresponding generator, the <i>z</i>-component of angular momentum.</p><p><b>Reasoning path:</b> One continuous symmetry parameter gives one conserved generator. Axial symmetry permits arbitrary rotation angle about <i>z</i>, so the azimuthal coordinate is cyclic and <i>L<sub>z</sub></i> is conserved; no statement about <i>L<sub>x</sub></i> or <i>L<sub>y</sub></i> follows.</p><p><b>Transfer check:</b> Write the Lagrangian in cylindrical coordinates and check that <i>φ</i> is cyclic.</p>",
+  "why": "<p>An axial rotation adds a constant to the azimuth <span class=\"fl-inline\">\\phi</span>. For a particle in a potential <span class=\"fl-inline\">V(r,z)</span>, the Lagrangian may contain <span class=\"fl-inline\">\\dot\\phi</span> but has no explicit <span class=\"fl-inline\">\\phi</span>. Thus</p><span class=\"fl-display\">\\dot p_\\phi=\\frac{\\partial L}{\\partial\\phi}=0,\\qquad p_\\phi=mr^2\\dot\\phi=L_z.</span><p>A force along the axis can exert torque about the other axes, so no corresponding argument fixes <span class=\"fl-inline\">L_x</span> or <span class=\"fl-inline\">L_y</span>.</p>",
   "other": {
    "A": "<p>That requires full rotational symmetry, not axial symmetry alone.</p>",
    "B": "<p>A coordinate is not the rotational generator and need not be constant.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 7,
-  "why": "<p>When the action is invariant under a constant phase parameter, Noether's theorem produces the corresponding charge current and total charge.</p><p><b>Reasoning path:</b> A common phase factor cancels from absolute-square probabilities, so the transformation is physically invisible when it is global. In the quantum theory, the continuous generator is an internal charge, historically identified here with electric-charge conservation.</p><p><b>Transfer check:</b> Take the absolute square after a common phase multiplication, then identify the continuous parameter.</p>",
+  "why": "<p>A constant phase <span class=\"fl-inline\">\\alpha</span> leaves the local density unchanged because</p><span class=\"fl-display\">|e^{i\\alpha}\\psi|^2=e^{-i\\alpha}e^{i\\alpha}|\\psi|^2=|\\psi|^2.</span><p>For a continuous global symmetry of the <b>action</b>, Noether's theorem gives a current with <span class=\"fl-inline\">\\partial_t\\rho+\\nabla\\cdot\\mathbf j=0</span>. Integrating over space conserves the associated charge when the net boundary flux vanishes. The density check alone would be insufficient to establish invariance of the whole action.</p>",
   "other": {
    "A": "<p>Reflection is a separate discrete operation.</p>",
    "B": "<p>A global phase leaves absolute-square probabilities unchanged.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Noether's usual construction differentiates with respect to a continuous parameter; parity instead yields transformation labels and selection rules when conserved.</p><p><b>Reasoning path:</b> The usual Noether proof expands a transformation to first order in a small continuous parameter. Parity offers no infinitesimal step from the identity to full inversion. If parity is exact, it instead classifies states and constrains transitions.</p><p><b>Transfer check:</b> Ask whether a continuous path of parity operations begins at the identity; the answer is no.</p>",
+  "why": "<p>The usual Noether construction differentiates a family of symmetries at the identity. In three spatial dimensions the identity has determinant <span class=\"fl-inline\">+1</span> and inversion <span class=\"fl-inline\">-I</span> has determinant <span class=\"fl-inline\">-1</span>. The determinant of a continuous path of orthogonal matrices cannot jump between these values. Parity can still supply discrete quantum labels and selection rules when it is a symmetry.</p>",
   "other": {
    "A": "<p>Parity is a well-defined physical symmetry test even though weak interactions violate it.</p>",
    "B": "<p>It reverses polar vectors and pseudoscalars.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Conservation applies to a sufficiently closed system and includes momentum carried by fields and matter across the boundary.</p><p><b>Reasoning path:</b> Define the system boundary before applying a conservation claim. A material object can recoil while radiation carries the compensating momentum through the boundary. Omitting the field converts a redistribution within the closed system into a false appearance of nonconservation.</p><p><b>Transfer check:</b> Draw a boundary and add the momentum flux crossing it to the material ledger.</p>",
+  "why": "<p>Draw a boundary around the emitter. If it sends out a pulse of energy <span class=\"fl-inline\">E</span> along <span class=\"fl-inline\">+x</span> into vacuum, the radiation carries momentum <span class=\"fl-inline\">E/c</span> in that direction. With no other momentum transfer,</p><span class=\"fl-display\">\\Delta p_{\\rm matter}=-E/c,\\qquad \\Delta p_{\\rm total}=0.</span><p>A boundary that counts only matter misses the outward flux. Including the field restores the closed-system balance.</p>",
   "other": {
    "A": "<p>A subsystem exchange does not test the closed-system symmetry.</p>",
    "C": "<p>Electromagnetic and other fields carry momentum.</p>",
