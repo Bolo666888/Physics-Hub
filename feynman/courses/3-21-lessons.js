@@ -412,11 +412,11 @@ Feynman.add('3-21', 'lessons', [
     "body": "<p>How does weak coupling between two superconductors convert a phase difference into current and voltage into phase evolution?</p>"
    },
    {
-    "body": "<p>Across a thin barrier, coherent pair tunneling couples the two order parameters. The gauge-invariant phase difference <i>δ</i> controls the supercurrent <i>J=J<sub>c</sub>sinδ</i>. A voltage difference changes phase at <i>(d(δ)/dt)=q<sub>pair</sub>V/</i>ℏ; in magnitude the Josephson frequency is <i>2e|V|/h</i> cycles per second. Magnetic flux changes phase across an extended junction and modulates its net critical current.</p><span class=\"fl-display\">J=J_c\\sin \\delta ,\\quad\\frac{d\\delta }{dt}=\\frac{q_\\mathrm{pair} V}\\hbar ,\\quad f_J=\\frac{2e|V|}h</span>",
+    "body": "<p>Coherent pair tunneling through a thin barrier couples two superconductors. Write their order parameters as <span class=\"fl-inline\">c_j=\\sqrt{n_j}\\,e^{i\\theta_j}</span>. For pair charge <span class=\"fl-inline\">q=q_{\\rm pair}</span>, compare the phases along a path from side 1 to side 2 using</p><span class=\"fl-display\">\\delta=\\theta_2-\\theta_1-\\frac{q}{\\hbar}\\int_1^2\\mathbf A\\cdot d\\mathbf l .</span><p>Choose the voltage orientation so the pair energy on side 1 exceeds that on side 2 by <span class=\"fl-inline\">qV</span> in a gauge with zero line integral. In the ideal junction, the supercurrent and phase obey</p><span class=\"fl-display\">J=J_c\\sin \\delta ,\\quad\\frac{d\\delta }{dt}=\\frac{q_\\mathrm{pair} V}\\hbar ,\\quad f_J=\\frac{2e|V|}h</span><p>Here <span class=\"fl-inline\">e&gt;0</span> and <span class=\"fl-inline\">|q|=2e</span>. The frequency counts cycles per second. Magnetic flux can make the phase vary across an extended junction, so currents from different paths can reinforce or cancel.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Model two macroscopic amplitudes with weak off-diagonal coupling. Particle transfer is proportional to the sine of their relative phase, while the difference of phase-evolution equations is set by electrochemical potential. A constant nonzero voltage makes <i>δ</i> advance linearly, so the ideal supercurrent oscillates with zero time average unless circuitry or irradiation phase-locks it. Two paths around a loop add coherently and become flux sensitive.</p>",
+    "body": "<p>In the gauge just described, let the weak coupling be <span class=\"fl-inline\">-K</span> with <span class=\"fl-inline\">K&gt;0</span>. The equation for side 2 is <span class=\"fl-inline\">i\\hbar\\dot c_2=E_2c_2-Kc_1</span>. The diagonal term only rotates <span class=\"fl-inline\">c_2</span>. The transfer term gives</p><span class=\"fl-display\">\\begin{aligned}\\dot n_2&amp;=2\\operatorname{Re}(c_2^*\\dot c_2)\\\\&amp;=\\frac{2K}{\\hbar}\\sqrt{n_1n_2}\\sin\\delta.\\end{aligned}</span><p>The other side loses the same number of pairs. For large reservoirs the densities remain nearly fixed, so the prefactor sets the critical current scale. The energy terms give <span class=\"fl-inline\">\\dot\\theta_j=-E_j/\\hbar</span> in the uncoupled reservoirs. Taking their difference with <span class=\"fl-inline\">E_1-E_2=qV</span> gives</p><span class=\"fl-display\">\\delta(t)=\\delta_0+\\frac{qV}{\\hbar}t</span><p>for constant voltage. At nonzero voltage the sine averages to zero over a full cycle. A second path around a loop carries another phase, so the two currents can interfere.</p>",
     "heading": "Derivation"
    },
    {
@@ -424,12 +424,18 @@ Feynman.add('3-21', 'lessons', [
     "heading": "What we can measure"
    },
    {
-    "body": "<p>Use signed charge for phase direction and magnitude for frequency. At V=0 the phase can be constant. Check <i>2π f=(d(δ)/dt)</i> and require gauge-invariant phase differences including line integrals of A.</p>",
+    "body": "<p>Changing <span class=\"fl-inline\">\\mathbf A</span> by <span class=\"fl-inline\">\\nabla\\chi</span> shifts the endpoint phase difference by <span class=\"fl-inline\">q(\\chi_2-\\chi_1)/\\hbar</span>. The line integral contributes exactly the opposite change to <span class=\"fl-inline\">\\delta</span>. This cancellation makes the prediction independent of gauge.</p><p>Reversing <span class=\"fl-inline\">V</span> reverses the direction of phase evolution. A frequency measurement counts complete turns in either direction, so <span class=\"fl-inline\">2\\pi f_J=|\\dot\\delta|</span>. At zero voltage the phase can remain constant and still support a steady current.</p>",
     "heading": "Independent checks"
    },
    {
     "body": "<p>Capacitance, resistance, noise, quasiparticles, junction geometry, and strong coupling modify the ideal two-mode relations.</p>",
     "heading": "Domain of validity"
+   },
+   {
+    "heading": "Self-check - Voltage reversal at a junction",
+    "kind": "check",
+    "body": "<p>Two ideal junctions start at <span class=\"fl-inline\">\\delta_0=\\pi/2</span>. Apply constant voltages of equal magnitude and opposite sign. At what fraction of a period does the first current zero occur in each junction?</p>",
+    "answer": "<p>The phases move in opposite directions at speed <span class=\"fl-inline\">\\omega=|qV|/\\hbar</span>. Both currents follow <span class=\"fl-inline\">J_c\\sin(\\pi/2\\pm\\omega t)=J_c\\cos(\\omega t)</span>. The first zeros occur at <span class=\"fl-inline\">\\omega t=\\pi/2</span>, one quarter of a period, when one phase reaches <span class=\"fl-inline\">0</span> and the other reaches <span class=\"fl-inline\">\\pi</span>.</p>"
    },
    {
     "body": "<p>A constant dc voltage does not produce a constant ideal Josephson supercurrent. It produces steadily advancing phase and an ac current.</p>",
