@@ -632,19 +632,22 @@ Feynman.add('2-07', 'practice', {
    "id": "FRQ-05",
    "page": 17,
    "title": "Fractional power and a conductor edge",
-   "prompt": "<p><b>(a) (3 points)</b> Write <i>F=Cζ<sup>p</sup></i> in polar form and identify its real and imaginary parts.</p><p><b>(b) (3 points)</b> Derive the radial scaling of field magnitude.</p><p><b>(c) (3 points)</b> For <i>p=1/2</i>, state the scaling and explain the mathematical singularity.</p><p><b>(d) (3 points)</b> Name two physical effects that limit the divergence near a real edge.</p>"
+   "prompt": "<p>Near an ideal conducting edge take <span class=\"fl-inline\">F=C\\zeta^p</span>, with <span class=\"fl-inline\">C</span> real and nonzero and <span class=\"fl-inline\">p&gt;0</span>. Use its real part as the electrostatic potential.</p><p><b>(a) (3 points)</b> Write the complex power in polar form on one branch and identify both parts.</p><p><b>(b) (3 points)</b> Derive the radial scaling of the electric field magnitude.</p><p><b>(c) (3 points)</b> Specialize to <span class=\"fl-inline\">p=1/2</span> and explain the mathematical singularity.</p><p><b>(d) (3 points)</b> Name two physical effects that limit the divergence near a real edge.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Logarithmic and reciprocal complex fields",
-   "prompt": "<p><b>(a) (3 points)</b> Write <i>lnζ</i> in polar form and interpret its two real curve families.</p><p><b>(b) (3 points)</b> Explain why it is associated with a line-source-like potential.</p><p><b>(c) (3 points)</b> Describe qualitatively what <i>1/ζ</i> represents in two dimensions.</p><p><b>(d) (3 points)</b> State the singularities and branch issues that must be included in the domain.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write <i>lnζ</i> in polar form and interpret its two real curve families.</p><p><b>(b) (3 points)</b> Explain why it is associated with a line-source-like potential.</p><p><b>(c) (3 points)</b> Describe qualitatively what <i>1/ζ</i> represents in two dimensions.</p><p><b>(d) (3 points)</b> State the singularities and branch issues that must be included in the domain.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 17,
    "title": "Density from a displacement map",
-   "prompt": "<p><b>(a) (3 points)</b> Map an initial electron slice from width <i>dx</i> to its displaced width and conserve particle number.</p><p><b>(b) (3 points)</b> Linearize to obtain the perturbed number density.</p><p><b>(c) (3 points)</b> Subtract the fixed positive background to obtain charge density.</p><p><b>(d) (3 points)</b> Explain why a rigid translation creates no bulk charge and list two assumptions.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Map an initial electron slice from width <i>dx</i> to its displaced width and conserve particle number.</p><p><b>(b) (3 points)</b> Linearize to obtain the perturbed number density.</p><p><b>(c) (3 points)</b> Combine the electron charge with the fixed positive background to obtain the net charge density.</p><p><b>(d) (3 points)</b> Explain why a rigid translation creates no bulk charge and list two assumptions.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
