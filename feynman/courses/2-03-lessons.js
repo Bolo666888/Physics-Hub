@@ -5,33 +5,33 @@ Feynman.add('2-03', 'lessons', [
   "page": 4,
   "groups": [
    {
-    "body": "<p>A line integral is the limit of a sum along a curve. For a scalar integrand (f,ds), each value is weighted by segment length. For a vector integrand <b><i>A</i></b> <i>· d</i> <b><i>r</i></b>, only the tangent component contributes and path orientation matters. When <b><i>A</i></b> <i>=</i> ∇ <i>ψ</i>, each infinitesimal dot product is <i>dψ</i>, so all intermediate changes telescope. The result depends only on endpoints, not the route.</p><p>The central claim is <b>integrating the gradient along any smooth path gives the scalar's endpoint difference, making</b> <b>gradient-field work path independent</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>∫<sub>1</sub><sup>2</sup></i> ∇ <i>ψ· d</i> <b><i>r</i></b> <i>=ψ(2)-ψ(1).</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Imagine sliding a bead along a curved wire. The same path enters two different measurements. To find the wire’s mass, multiply the mass per length at each point by the small length there and add. Turning the wire around leaves the mass unchanged. To find work done on the bead, multiply the force along the wire by the signed displacement. Pulling against the motion counts as negative work.</p><p>The two integrals use the unsigned length <span class=\"fl-inline\">ds</span> and the directed displacement <span class=\"fl-inline\">d\\mathbf r</span>, respectively. This distinction determines whether reversing the trip matters.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "From a sum over segments to a line integral",
     "kind": "part",
-    "body": ""
+    "body": "<p>Break the path into short directed chords <span class=\"fl-inline\">\\Delta\\mathbf r_i</span>. A field nearly constant along one chord contributes <span class=\"fl-inline\">\\mathbf A_i\\cdot\\Delta\\mathbf r_i</span>. As the chords become shorter, the sum approaches the line integral. Components perpendicular to the local tangent drop out at every step.</p>"
    },
    {
-    "body": "<p>Parameterize a path <b><i>r</i></b> <i>(u)</i>; then <i>d</i> <b><i>r</i></b> <i>=</i> <b><i>r</i></b> <i>'(u)du</i>. A vector line integral sums tangent projections and changes sign under reversed traversal.</p>",
-    "heading": "Line-integral construction"
+    "body": "<p>Choose <span class=\"fl-inline\">\\mathbf r(u)</span> with <span class=\"fl-inline\">\\mathbf r(a)=P</span> and <span class=\"fl-inline\">\\mathbf r(b)=Q</span>. The tangent is <span class=\"fl-inline\">\\mathbf r'(u)</span>, whose magnitude accounts for the length covered per unit parameter. The two measurements become</p><span class=\"fl-display\">\\int_C f\\,ds=\\int_a^b f(\\mathbf r(u))\\,|\\mathbf r'(u)|\\,du,</span><span class=\"fl-display\">\\int_C\\mathbf A\\cdot d\\mathbf r=\\int_a^b\\mathbf A(\\mathbf r(u))\\cdot\\mathbf r'(u)\\,du.</span><p>A faster parameterization gives a larger tangent over a shorter parameter interval, leaving the integral unchanged. Traversing the path backward reverses the tangent, so only the directed integral changes sign.</p>",
+    "heading": "Following a path with one parameter"
    },
    {
-    "body": "<p>For a smooth single-valued scalar, ∇ <i>ψ· d</i> <b><i>r</i></b> <i>=dψ</i>, so the integral telescopes to endpoint difference. Every closed-loop integral of such a gradient is zero.</p>",
-    "heading": "Gradient theorem and path independence"
+    "body": "<p>When <span class=\"fl-inline\">\\mathbf A=\\nabla\\psi</span> for a smooth, single-valued scalar on the path, the chain rule converts the dot product into an ordinary derivative.</p><span class=\"fl-display\">\\nabla\\psi(\\mathbf r(u))\\cdot\\mathbf r'(u)=\\frac{d}{du}\\psi(\\mathbf r(u)).</span><p>Integrate from <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">b</span>. The gain on one segment ends where the next begins, so all the intermediate values cancel in the sum of differences.</p><span class=\"fl-display\">\\int_P^Q\\nabla\\psi\\cdot d\\mathbf r=\\psi(Q)-\\psi(P).</span><p>A closed trip has identical endpoints and gives zero. For an electrostatic field <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>, the <b>minus</b> sign makes the integral the starting potential minus the ending potential.</p>",
+    "heading": "Why a gradient needs only the endpoints"
    },
    {
-    "body": "<p>Choose and orient a path, write a parameterization with limits, compute <i>d</i> <b><i>r</i></b>, evaluate the field on the path, and take the dot product before integrating. If the field is recognized as a gradient, find its scalar potential and use endpoints, then verify by one direct path when learning. Check reversal and units.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Mark the start, finish and direction before substituting. If you recognize a scalar potential, check all its partial derivatives against the field. Otherwise insert both the path and its tangent, take the dot product and integrate in one variable. A work integral must have units of force times length. A reversed trip provides a sign check.</p>",
+    "heading": "Choosing a route through the calculation",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Evaluate <i>∫<sub>C</sub>(yx̂+xŷ)· d</i> <b><i>r</i></b> along <b><i>r</i></b> <i>(t)=(t,t<sup>2</sup>)</i>, <i>0≤ t≤1</i>.</p><p><b>Plan.</b> Substitute the path and its tangent.</p><p><b>Solution.</b> On the path, <b><i>A</i></b> <i>=t<sup>2</sup>x̂+tŷ</i> and <i>d</i> <b><i>r</i></b> <i>=(x̂+2tŷ)dt</i>. The dot product is <i>3t<sup>2</sup> dt</i>, so the integral is <i>1</i>.</p><p><b>Interpretation.</b> The field is ∇ <i>(xy)</i>, and endpoint change is (1-0=1).</p><p><b>Check.</b> The direct and potential routes agree.</p>",
+    "body": "<p><b>Problem.</b> Evaluate the line integral of <span class=\"fl-inline\">\\mathbf A=y\\hat{\\mathbf x}+x\\hat{\\mathbf y}</span> along <span class=\"fl-inline\">\\mathbf r(t)=(t,t^2)</span> from <span class=\"fl-inline\">t=0</span> to <span class=\"fl-inline\">t=1</span>.</p><p><b>Solution.</b> The field on the curve is <span class=\"fl-inline\">(t^2,t)</span>. The tangent is <span class=\"fl-inline\">(1,2t)</span>, so the displacement has a vertical component <span class=\"fl-inline\">2t\\,dt</span> as well as the horizontal component <span class=\"fl-inline\">dt</span>. Both contribute.</p><span class=\"fl-display\">\\int_C\\mathbf A\\cdot d\\mathbf r=\\int_0^1(t^2+2t^2)\\,dt=[t^3]_0^1=1.</span><p>For an independent check, <span class=\"fl-inline\">\\partial_x(xy)=y</span> and <span class=\"fl-inline\">\\partial_y(xy)=x</span>, so <span class=\"fl-inline\">\\mathbf A=\\nabla(xy)</span>. The product <span class=\"fl-inline\">xy</span> increases from zero at <span class=\"fl-inline\">(0,0)</span> to one at <span class=\"fl-inline\">(1,1)</span>, giving the same integral.</p>",
     "heading": "Worked Example 1 - A parametrized line integral",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For <i>ψ=x<sup>2</sup>+y<sup>2</sup></i>, compare <i>∫</i> ∇ <i>ψ· d</i> <b><i>r</i></b> from ((0,0)) to ((1,2)) along any two paths.</p><p><b>Plan.</b> Use the endpoint theorem, then state why route does not matter.</p><p><b>Solution.</b> The value is (psi(1,2)-psi(0,0)=5) for every smooth path in the domain.</p><p><b>Interpretation.</b> The local gradient is conservative and stores all path information in endpoint scalar values.</p><p><b>Check.</b> The reverse trip gives (-5), and a closed return makes total zero.</p>",
+    "body": "<p><b>Problem.</b> For <span class=\"fl-inline\">\\psi=x^2+y^2</span> compare <span class=\"fl-inline\">\\int_C\\nabla\\psi\\cdot d\\mathbf r</span> from <span class=\"fl-inline\">(0,0)</span> to <span class=\"fl-inline\">(1,2)</span> on a straight line and on a route along two coordinate directions.</p><p><b>Solution.</b> On the straight path <span class=\"fl-inline\">(t,2t)</span> the gradient is <span class=\"fl-inline\">(2t,4t)</span> and the tangent is <span class=\"fl-inline\">(1,2)</span>. The dot product is <span class=\"fl-inline\">10t</span>, giving <span class=\"fl-inline\">\\int_0^1 10t\\,dt=5</span>.</p><p>On the broken path, first move to <span class=\"fl-inline\">(1,0)</span> along <span class=\"fl-inline\">x</span>, then increase <span class=\"fl-inline\">y</span> to two. Only one component contributes on each leg.</p><span class=\"fl-display\">\\int_0^1 2x\\,dx+\\int_0^2 2y\\,dy=1+4=5.</span><p>Both integrals give <span class=\"fl-inline\">\\psi(1,2)-\\psi(0,0)=5</span>. Any piecewise smooth route has this value. Returning by either path gives <span class=\"fl-inline\">-5</span>, so the full loop has integral zero.</p>",
     "heading": "Worked Example 2 - Two paths, one potential",
     "kind": "example"
    },
@@ -54,33 +54,33 @@ Feynman.add('2-03', 'lessons', [
   "page": 7,
   "groups": [
    {
-    "body": "<p>A curved surface is approximated by small planar patches. Each patch carries an oriented vector area <i>d</i> <b><i>a</i></b> <i>=n̂ da</i>. The dot product selects the signed normal component. For an open surface either normal may be declared positive; for a closed surface outward is conventional. A parameterization <b><i>r</i></b> <i>(u,v)</i> supplies vector area through a cross product. Flux measures crossing, not tangential sliding.</p><p>The central claim is <b>surface flux is the oriented sum of normal field components over infinitesimal area elements</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>Φ=∫<sub>S</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Hold a hoop in a stream and imagine a thin film spanning it. To measure the volume passing through the film, count only fluid motion across it. A patch of area <span class=\"fl-inline\">da</span> with normal speed <span class=\"fl-inline\">v_n</span> sweeps out a signed volume <span class=\"fl-inline\">v_n\\,dt\\,da</span> in time <span class=\"fl-inline\">dt</span>. A fast stream sliding along the film contributes zero.</p><p>Adding the contributions gives the flux. For a velocity field its units are volume per time. For an electric field the geometry is identical, even though no material needs to cross the surface.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "Giving each patch a direction",
     "kind": "part",
-    "body": ""
+    "body": "<p>Choose a positive side and attach a unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span> to each patch. Its vector area is <span class=\"fl-inline\">d\\mathbf a=\\hat{\\mathbf n}\\,da</span>. If <span class=\"fl-inline\">\\mathbf A</span> makes angle <span class=\"fl-inline\">\\theta</span> with this normal, its signed crossing component is <span class=\"fl-inline\">|\\mathbf A|\\cos\\theta</span>.</p><span class=\"fl-display\">\\Phi=\\int_S\\mathbf A\\cdot d\\mathbf a=\\int_S(\\mathbf A\\cdot\\hat{\\mathbf n})\\,da.</span><p>The normal varies on a curved surface, so the field must be projected locally before the pieces are added.</p>"
    },
    {
-    "body": "<p>The ordered cross product <i>∂<sub>u</sub></i> <b><i>r</i></b> <i>×∂<sub>v</sub></i> <b><i>r</i></b> <i>du dv</i> encodes both local area and normal. Reversing parameter order reverses flux sign.</p>",
-    "heading": "Vector area and orientation"
+    "body": "<p>Describe the surface by <span class=\"fl-inline\">\\mathbf r(u,v)</span>. A small rectangle in the parameter plane maps to a parallelogram with edges <span class=\"fl-inline\">\\partial_u\\mathbf r\\,du</span> and <span class=\"fl-inline\">\\partial_v\\mathbf r\\,dv</span>. The magnitude of their cross product is its area and the direction is normal to both edges.</p><span class=\"fl-display\">d\\mathbf a=(\\partial_u\\mathbf r\\times\\partial_v\\mathbf r)\\,du\\,dv.</span><p>Check the direction at a convenient point. If it is opposite the requested orientation, reverse the order of the cross product. This formula already contains the area factor, so multiplying by a second surface-area factor would double count it.</p>",
+    "heading": "Constructing vector area"
    },
    {
-    "body": "<p>An open surface needs an explicit normal convention. A closed surface uses outward normals that vary over the boundary. Uniform fields have zero total closed flux because vector areas cancel.</p>",
+    "body": "<p>For a disk either side can be declared positive. For the boundary of a volume the conventional normal points outward from the volume. Then outflow adds and inflow subtracts. A spatially uniform field crosses a closed surface with zero net flux. Looking along the field, each little projected area where the field enters is balanced by one where it leaves.</p>",
     "heading": "Open and closed surfaces"
    },
    {
-    "body": "<p>Parameterize the surface or divide it into symmetric pieces. Draw the positive normal. Compute vector area before the dot product. Use symmetry only when the normal component and magnitude are controlled. For closed surfaces, verify every face is outward and keep negative entry contributions.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Sketch a few normals. Choose a parameterization or divide the boundary into simpler faces. Compute the oriented vector area, dot it with the field evaluated <b>on</b> the surface, and only then integrate. Replacing this integral by area times a single normal component is exact when that component is constant.</p>",
+    "heading": "Setting up a flux calculation",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A uniform <b><i>A</i></b> <i>=5ẑ</i> crosses a radius-(R) disk whose normal makes angle <i>60<sup>°</sup></i> with (+z). Find flux.</p><p><b>Plan.</b> Use constant-field projection times area.</p><p><b>Solution.</b> <i>Φ=Acos60<sup>°</sup> π R<sup>2</sup>=(5/2)π R<sup>2</sup></i>.</p><p><b>Interpretation.</b> Tilting reduces projected area; reversing the disk normal reverses the sign.</p><p><b>Check.</b> The magnitude lies below <i>5π R<sup>2</sup></i>, the aligned maximum.</p>",
+    "body": "<p><b>Problem.</b> A uniform field <span class=\"fl-inline\">\\mathbf A=5\\hat{\\mathbf z}</span> crosses a disk of radius <span class=\"fl-inline\">R</span>. Its chosen normal makes an angle of <span class=\"fl-inline\">60^\\circ</span> with <span class=\"fl-inline\">+z</span>. Find the signed flux.</p><p><b>Solution.</b> The component along the normal is <span class=\"fl-inline\">5\\cos60^\\circ=5/2</span> everywhere on the disk. Factor that constant out of the integral.</p><span class=\"fl-display\">\\Phi=\\int_S\\mathbf A\\cdot\\hat{\\mathbf n}\\,da=\\frac52\\pi R^2.</span><p>Equivalently, the disk viewed along the field presents half its full area. The flux is half the aligned maximum <span class=\"fl-inline\">5\\pi R^2</span>. Reversing the normal reverses the sign while keeping the magnitude fixed.</p>",
     "heading": "Worked Example 3 - Flux through a disk",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For surface (z=x+y) above <i>0≤ x,y≤1</i>, oriented upward, and <b><i>A</i></b> <i>=hat z</i>, find flux.</p><p><b>Plan.</b> Use <i>d</i> <b><i>a</i></b> <i>=(-z<sub>x</sub>,-z<sub>y</sub>,1)dxdy</i>.</p><p><b>Solution.</b> The upward vector area is ((-1,-1,1)dxdy). Dotting with <i>ẑ</i> gives (dxdy), so flux is (1).</p><p><b>Interpretation.</b> For a vertical field, flux through the tilted surface equals flux through its horizontal projection.</p><p><b>Check.</b> Reversing orientation gives (-1).</p>",
+    "body": "<p><b>Problem.</b> Find the upward flux of <span class=\"fl-inline\">\\mathbf A=\\hat{\\mathbf z}</span> through the patch <span class=\"fl-inline\">z=x+y</span> above <span class=\"fl-inline\">0\\le x,y\\le1</span>.</p><p><b>Solution.</b> Parameterize by <span class=\"fl-inline\">\\mathbf r(x,y)=(x,y,x+y)</span>. The tangent vectors <span class=\"fl-inline\">(1,0,1)</span> and <span class=\"fl-inline\">(0,1,1)</span> have cross product <span class=\"fl-inline\">(-1,-1,1)</span>. Its positive last component confirms the upward orientation.</p><span class=\"fl-display\">\\Phi=\\int_0^1\\int_0^1(0,0,1)\\cdot(-1,-1,1)\\,dx\\,dy=1.</span><p>The patch has area <span class=\"fl-inline\">\\sqrt3</span> but the vertical component of its unit normal is <span class=\"fl-inline\">1/\\sqrt3</span>. Their product gives the area of its horizontal projection. Choosing the downward side would give <span class=\"fl-inline\">-1</span>.</p>",
     "heading": "Worked Example 4 - Flux through a graph surface",
     "kind": "example"
    },
@@ -91,8 +91,8 @@ Feynman.add('2-03', 'lessons', [
     "answer": "<p><b>Answer.</b> Yes. If the field is tangent everywhere, its normal component vanishes. Positive and negative contributions may also cancel over a nonuniform surface.</p>"
    },
    {
-    "body": "<p>Surface area alone is insufficient. Flux requires the signed normal component at each point. The scalar integral <i>∫ |</i> <b><i>A</i></b> <i>|,da</i> generally differs from <i>∫</i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b>.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-03T-09-12.webp\" alt=\"Flux Surface Orientation · closed surface + · outward normal fixes the sign of flux\"></button><figcaption>Vector area, normal projection, and orientation determine signed flux through a surface.</figcaption></figure>",
-    "heading": "Misconception clinic",
+    "body": "<p>The scalar integral <span class=\"fl-inline\">\\int_S|\\mathbf A|\\,da</span> adds the full magnitude at every point. The flux <span class=\"fl-inline\">\\int_S\\mathbf A\\cdot d\\mathbf a</span> keeps track of the angle and direction at each patch. A surface with as much entering as leaving can have a large first integral and zero net flux.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-03T-09-12.webp\" alt=\"Flux Surface Orientation · closed surface + · outward normal fixes the sign of flux\"></button><figcaption>Vector area, normal projection, and orientation determine signed flux through a surface.</figcaption></figure>",
+    "heading": "Why absolute values give a different measurement",
     "kind": "alert"
    }
   ]
