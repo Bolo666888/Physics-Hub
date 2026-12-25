@@ -688,25 +688,29 @@ Feynman.add('2-19', 'practice', {
    "id": "FRQ-13",
    "page": 19,
    "title": "Lorentz force from a particle action",
-   "prompt": "<p><b>(a) (3 points)</b> Start with <i>L=mv<sup>2</sup>/2+q</i> <b><i>v</i></b> <i>·</i> <b><i>A</i></b> <i>-qφ</i> and compute <i>∂ L/∂ v<sub>i</sub></i>.</p><p><b>(b) (3 points)</b> Compute <i>∂ L/∂ x<sub>i</sub></i>, keeping the spatial dependence of the potentials.</p><p><b>(c) (3 points)</b> Combine the Euler-Lagrange terms into electric and magnetic fields.</p><p><b>(d) (3 points)</b> Explain why a position-only potential cannot represent a general magnetic force.</p>"
+   "prompt": "<p>Use the nonrelativistic SI Lagrangian <span class=\"fl-inline\">L=mv^2/2+q\\mathbf v\\cdot\\mathbf A(\\mathbf x,t)-q\\phi(\\mathbf x,t)</span>. Sum over repeated Cartesian indices.</p><p><b>(a) (3 points)</b> Calculate <span class=\"fl-inline\">\\partial L/\\partial v_i</span> and its total derivative along the path.</p><p><b>(b) (3 points)</b> Calculate <span class=\"fl-inline\">\\partial L/\\partial x_i</span> at fixed velocity.</p><p><b>(c) (3 points)</b> Combine the Euler–Lagrange terms into the electric and magnetic fields, showing the cross-product identity.</p><p><b>(d) (3 points)</b> Explain why an ordinary position-only potential cannot reproduce a general magnetic force.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-14",
    "page": 20,
    "title": "Relativistic action and its limit",
-   "prompt": "<p><b>(a) (3 points)</b> Write the free relativistic Lagrangian and calculate its momentum.</p><p><b>(b) (3 points)</b> Add electromagnetic coupling with the chapter's sign convention.</p><p><b>(c) (3 points)</b> Expand the free term for <i>v&lt;&lt; c</i> through order <i>v<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Explain why the Lagrangian is not the relativistic energy.</p>"
+   "prompt": "<p>For a point particle of mass <span class=\"fl-inline\">m</span> with speed <span class=\"fl-inline\">v&lt;c</span>, take <span class=\"fl-inline\">S_0=-mc^2\\int d\\tau</span> in terms of proper time.</p><p><b>(a) (3 points)</b> Write the free Lagrangian in laboratory time and derive its momentum.</p><p><b>(b) (3 points)</b> Add the electromagnetic interaction with the chapter’s SI sign convention.</p><p><b>(c) (3 points)</b> Expand the free Lagrangian for <span class=\"fl-inline\">v\\ll c</span> through the quadratic term.</p><p><b>(d) (3 points)</b> Derive the free relativistic energy and explain why it differs from the Lagrangian.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-15",
    "page": 20,
    "title": "Global law, local law, and quantum phase",
-   "prompt": "<p><b>(a) (3 points)</b> Show why stationarity of a whole path implies stationarity of an interior segment with its segment endpoints fixed.</p><p><b>(b) (3 points)</b> Explain how this resolves the apparent foresight problem in classical mechanics.</p><p><b>(c) (3 points)</b> State the phase associated with a path in the quantum bridge and the role of ℏ.</p><p><b>(d) (3 points)</b> Explain why stationary paths dominate a classical limit without saying that all other paths vanish.</p>"
+   "prompt": "<p>Consider a classical path with an additive action <span class=\"fl-inline\">S=\\int L(q,\\dot q,t)\\,dt</span>.</p><p><b>(a) (3 points)</b> Show why stationarity on the full path implies stationarity on any interior segment with fixed segment endpoints.</p><p><b>(b) (3 points)</b> Explain how a local equation follows and how initial data enter the classical description.</p><p><b>(c) (3 points)</b> State the phase assigned to a path in the quantum amplitude and check the role and units of <span class=\"fl-inline\">\\hbar</span>.</p><p><b>(d) (3 points)</b> Use a small variation to explain stationary-phase reinforcement without discarding the contributions of other paths.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-16",
    "page": 20,
    "title": "Electrostatic field variation",
-   "prompt": "<p><b>(a) (3 points)</b> Write the electrostatic functional for specified <i>ρ</i> and fixed boundary potential.</p><p><b>(b) (3 points)</b> Vary <i>φ</i> by <i>f</i> and find the first-order integrand before spatial integration by parts.</p><p><b>(c) (3 points)</b> Use the divergence theorem and boundary condition to derive Poisson's equation.</p><p><b>(d) (3 points)</b> Explain why the same calculation is a field version of Euler-Lagrange.</p>"
+   "prompt": "<p>In a region <span class=\"fl-inline\">V</span> of vacuum the volume charge density <span class=\"fl-inline\">\\rho</span> is specified and the boundary potential is fixed.</p><p><b>(a) (3 points)</b> Write a functional whose stationary point gives electrostatics.</p><p><b>(b) (3 points)</b> Set <span class=\"fl-inline\">\\phi_\\epsilon=\\phi+\\epsilon f</span> and calculate the first variation before integrating by parts.</p><p><b>(c) (3 points)</b> Use the divergence theorem and boundary data to derive Poisson’s equation.</p><p><b>(d) (3 points)</b> Explain how the calculation generalizes the particle Euler–Lagrange derivation.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-17",
