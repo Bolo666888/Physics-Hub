@@ -69,7 +69,7 @@ Feynman.add('1-46', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A reversible ratchet operates between <i>T<sub>1</sub>=500 K</i> and <i>T<sub>2</sub>=300 K</i>, taking <i>2.00 pJ</i> from the hot side per net forward event. Find heat rejected and work.</p><p><b>Solution.</b> Reversibility requires</p><span class=\"fl-display\">Q_2=Q_1\\frac{T_2}{T_1}=1.20\\ \\mathrm{pJ}</span><p>Therefore <i>W=Q<sub>1</sub>-Q<sub>2</sub>=0.80 pJ</i> and <i>η=0.40</i>.</p><p><b>Check.</b> The result equals <i>1-300/500</i>.</p>",
+    "body": "<p><b>Problem.</b> A reversible ratchet operates between <i>T<sub>1</sub>=500 K</i> and <i>T<sub>2</sub>=300 K</i>, taking <i>2.00 pJ</i> from the hot side per net forward event. Find heat rejected and work.</p><p><b>Solution.</b> Let <span class=\"fl-inline\">Q_1</span> and <span class=\"fl-inline\">Q_2</span> denote positive amounts absorbed and rejected. In the reversible limit the hot reservoir loses entropy <span class=\"fl-inline\">Q_1/T_1</span> and the cold reservoir gains <span class=\"fl-inline\">Q_2/T_2</span>. The two changes sum to zero, giving</p><span class=\"fl-display\">Q_2=Q_1\\frac{T_2}{T_1}=1.20\\ \\mathrm{pJ}</span><p>Energy conservation leaves <span class=\"fl-inline\">W=Q_1-Q_2=0.80\\,\\mathrm{pJ}</span> for the load. The efficiency is <span class=\"fl-inline\">W/Q_1=0.40</span>, which agrees with <span class=\"fl-inline\">1-T_2/T_1</span>. This limiting efficiency says nothing about the number of steps per second.</p>",
     "heading": "Worked Example 4 - Reversible efficiency",
     "kind": "example"
    },
@@ -117,7 +117,7 @@ Feynman.add('1-46', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Estimate the minimum ideal heat associated with erasing one bit at <i>300 K</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">Q_{\\min}=kT\\ln2=(1.380649\\times10^{-23})(300)(0.693)=2.87\\times10^{-21}\\ \\mathrm J</span><p>Erasing <i>10<sup>12</sup></i> bits at this ideal limit would release <i>2.87 nJ</i>. Real electronics dissipate much more.</p>",
+    "body": "<p><b>Problem.</b> Estimate the least heat transferred to a reservoir at <span class=\"fl-inline\">300\\,\\mathrm K</span> in an ideal reset of an initially unbiased bit.</p><p><b>Solution.</b> A memory with two equally likely logical states has entropy <span class=\"fl-inline\">k\\ln 2</span> associated with that choice. Resetting to a known state removes that entropy from the memory. With no other entropy sink, the reservoir must gain at least as much. In the reversible limit <span class=\"fl-inline\">Q_{\\min}/T=k\\ln 2</span>, so</p><span class=\"fl-display\">Q_{\\min}=kT\\ln2=(1.380649\\times10^{-23})(300)(0.693)=2.87\\times10^{-21}\\ \\mathrm J</span><p>For <span class=\"fl-inline\">10^{12}</span> independent unbiased bits this gives <span class=\"fl-inline\">2.87\\,\\mathrm{nJ}</span>. The estimate assumes an ideal operation without extra dissipation. A bit already known to be in the target state needs no such reduction in uncertainty.</p>",
     "heading": "Worked Example 8 - Landauer scale",
     "kind": "example"
    },
@@ -145,7 +145,7 @@ Feynman.add('1-46', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> One mole of ideal gas expands isothermally from <i>10.0 L</i> to <i>25.0 L</i>. Find <i>Δ S</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\Delta S=R\\ln(2.50)=(8.314)(0.9163)=7.62\\ \\mathrm{J\\,K^{-1}}</span><p>The sign is positive because more positional microstates become accessible.</p>",
+    "body": "<p><b>Problem.</b> One mole of ideal gas expands isothermally from <i>10.0 L</i> to <i>25.0 L</i>. Find <i>Δ S</i>.</p><p><b>Solution.</b> Entropy is a state function, so choose a reversible isothermal path between the same endpoints. The internal energy of an ideal gas stays fixed and the heat absorbed equals the work <span class=\"fl-inline\">P\\,dV</span> at each step. Substituting <span class=\"fl-inline\">P=RT/V</span> for one mole gives</p><span class=\"fl-display\">\\Delta S=\\int_{V_i}^{V_f}\\frac{P\\,dV}{T}=R\\ln\\frac{V_f}{V_i}.</span><p>Both volumes are in liters so the ratio is dimensionless.</p><span class=\"fl-display\">\\Delta S=R\\ln(2.50)=(8.314)(0.9163)=7.62\\ \\mathrm{J\\,K^{-1}}</span><p>The entropy increases because more positions are accessible. A reversible compression along the reverse path would give the same magnitude with the opposite sign.</p>",
     "heading": "Worked Example 9 - Expansion entropy",
     "kind": "example"
    },
@@ -193,7 +193,7 @@ Feynman.add('1-46', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Macrostate B has <i>10<sup>20</sup></i> times as many microstates as macrostate A. Find <i>S<sub>B</sub>-S<sub>A</sub></i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\Delta S=k\\ln(10^{20})=20k\\ln10=6.36\\times10^{-22}\\ \\mathrm{J\\,K^{-1}}</span><p>The value is small only because the example describes a microscopic count ratio compared with macroscopic multiplicities, whose logarithms scale with roughly <i>10<sup>23</sup></i> particles.</p>",
+    "body": "<p><b>Problem.</b> Macrostate B has <i>10<sup>20</sup></i> times as many microstates as macrostate A. Find <i>S<sub>B</sub>-S<sub>A</sub></i>.</p><p><b>Solution.</b> Use Boltzmann’s expression <span class=\"fl-inline\">S=k\\ln\\Omega</span> for each macrostate. Subtracting the two logarithms gives <span class=\"fl-inline\">S_B-S_A=k\\ln(\\Omega_B/\\Omega_A)</span>, so the given ratio is enough.</p><span class=\"fl-display\">\\Delta S=k\\ln(10^{20})=20k\\ln10=6.36\\times10^{-22}\\ \\mathrm{J\\,K^{-1}}</span><p>The large multiplicity ratio translates into about <span class=\"fl-inline\">46k</span>. The entropy is small in joules per kelvin because the logarithm grows slowly and <span class=\"fl-inline\">k</span> is a microscopic unit. For a macroscopic gas the logarithm of the multiplicity can scale with the number of particles.</p>",
     "heading": "Worked Example 12 - Entropy difference from multiplicity",
     "kind": "example"
    },
@@ -203,7 +203,7 @@ Feynman.add('1-46', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Compare a macrostate lower in entropy by <i>25k</i> with the equilibrium macrostate.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{P_{\\mathrm{low}}}{P_{\\mathrm{eq}}}=e^{-25}=1.39\\times10^{-11}</span><p>Such a fluctuation may be observable if an experiment samples trillions of independent microscopic trials. A decrease involving <i>25k</i> is not remotely comparable with a macroscopic decrease involving roughly <i>10<sup>20</sup>k</i> or more.</p>",
+    "body": "<p><b>Problem.</b> At fixed total energy, compare the probability of a macrostate lower in entropy by <span class=\"fl-inline\">25k</span> with that of the equilibrium macrostate. Assume equally probable accessible microstates.</p><p><b>Solution.</b> In this ensemble the probability of each macrostate is proportional to its multiplicity. Inverting <span class=\"fl-inline\">S=k\\ln\\Omega</span> gives <span class=\"fl-inline\">\\Omega=e^{S/k}</span>. The ratio therefore contains the entropy difference divided by <span class=\"fl-inline\">k</span> in its exponent.</p><span class=\"fl-display\">\\frac{P_{\\mathrm{low}}}{P_{\\mathrm{eq}}}=e^{-25}=1.39\\times10^{-11}</span><p>The negative sign matters. The lower-entropy state is rarer by a factor of about <span class=\"fl-inline\">7.2\\times10^{10}</span>. Over many independent trials such a fluctuation may be detectable. An entropy deficit of <span class=\"fl-inline\">10^{20}k</span> would suppress the ratio far more strongly.</p>",
     "heading": "Worked Example 13 - Probability of a fluctuation",
     "kind": "example"
    },
@@ -213,7 +213,7 @@ Feynman.add('1-46', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> State A has equilibrium probability <i>0.20</i>, state B has probability <i>0.80</i>, and <i>w<sub>A→ B</sub>=40 s<sup>−1</sup></i>. Find the reverse rate required by detailed balance.</p><p><b>Solution.</b></p><span class=\"fl-display\">(0.20)(40)=(0.80)w_{B\\to A}</span><p>so <i>w<sub>B→ A</sub>=10 s<sup>−1</sup></i>. Events in each direction occur at current <i>8 s<sup>−1</sup></i>, giving zero net current.</p>",
+    "body": "<p><b>Problem.</b> State A has equilibrium probability <i>0.20</i>, state B has probability <i>0.80</i>, and <i>w<sub>A→ B</sub>=40 s<sup>−1</sup></i>. Find the reverse rate required by detailed balance.</p><p><b>Solution.</b> A transition can begin in <span class=\"fl-inline\">A</span> only when <span class=\"fl-inline\">A</span> is occupied. The average forward event rate is therefore <span class=\"fl-inline\">P_A w_{A\\to B}</span>. Detailed balance equates this with the corresponding reverse event rate, giving</p><span class=\"fl-display\">(0.20)(40)=(0.80)w_{B\\to A}</span><p>Divide by <span class=\"fl-inline\">0.80</span> to get <span class=\"fl-inline\">w_{B\\to A}=10\\,\\mathrm{s^{-1}}</span>. The system spends four times as long in <span class=\"fl-inline\">B</span> on average, which compensates for the fourfold smaller rate while in that state. The two event rates are each <span class=\"fl-inline\">8\\,\\mathrm{s^{-1}}</span>, leaving zero net current.</p>",
     "heading": "Worked Example 14 - Detailed-balance rates",
     "kind": "example"
    },
