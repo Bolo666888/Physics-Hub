@@ -104,10 +104,10 @@ Feynman.add('1-14', 'practice', {
    "page": 5,
    "prompt": "<p>A path is parameterized by <b><i>r</i></b><i>(t)</i>. Which integral correctly computes work from <i>t<sub>a</sub></i> to <i>t<sub>b</sub></i>?</p>",
    "choices": [
-    "<i>∫<sub>t</sub><sub>a</sub><sup>t</sup><sub>b</sub></i><b><i>F</i></b><i>(</i><b><i>r</i></b><i>(t),t)·(d</i><b><i>r</i></b><i>)/(dt) dt</i>",
-    "<i>∫<sub>t</sub><sub>a</sub><sup>t</sup><sub>b</sub></i><b><i>F</i></b><i>×</i><b><i>v</i></b> <i>dt</i>",
-    "<i>∫<sub>t</sub><sub>a</sub><sup>t</sup><sub>b</sub></i><b><i>F</i></b> <i>dt</i>",
-    "<i>∫<sub>t</sub><sub>a</sub><sup>t</sup><sub>b</sub>Fv<sup>2</sup> dt</i>"
+    "<span class=\"fl-inline\">\\int_{t_a}^{t_b}\\mathbf F(\\mathbf r(t),t)\\cdot\\frac{d\\mathbf r}{dt}\\,dt</span>",
+    "<span class=\"fl-inline\">\\int_{t_a}^{t_b}\\mathbf F\\times\\mathbf v\\,dt</span>",
+    "<span class=\"fl-inline\">\\int_{t_a}^{t_b}\\mathbf F\\,dt</span>",
+    "<span class=\"fl-inline\">\\int_{t_a}^{t_b}Fv^2\\,dt</span>"
    ]
   },
   {

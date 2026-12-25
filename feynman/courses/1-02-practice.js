@@ -124,7 +124,7 @@ Feynman.add('1-02', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>A nearly neutral object contains <i>N</i> protons and initially <i>N</i> electrons. It gains one electron. What are its net charge and the magnitude of its number imbalance relative to the proton count, <i>|N<sub>p-N</sub><sub>e</sub>|/N<sub>p</sub></i>?</p>",
+   "prompt": "<p>A nearly neutral object contains <i>N</i> protons and initially <i>N</i> electrons. It gains one electron. What are its net charge and the magnitude of its number imbalance relative to the proton count, <span class=\"fl-inline\">|N_p-N_e|/N_p</span>?</p>",
    "choices": [
     "<i>+e</i> and <i>1/(N+1)</i>",
     "<i>-Ne</i> and <i>1/N</i>",

@@ -280,10 +280,10 @@ Feynman.add('1-08', 'practice', {
    "page": 9,
    "prompt": "<p>Which expression gives one-dimensional displacement from <i>t<sub>0</sub></i> to <i>t<sub>1</sub></i>?</p>",
    "choices": [
-    "<i>∫<sub>t</sub><sub>0</sub><sup>t</sup><sub>1</sub>x dt</i>",
-    "<i>v<sub>x</sub>(t<sub>1</sub>)-v<sub>x</sub>(t<sub>0</sub>)</i>",
-    "<i>∫<sub>t</sub><sub>0</sub><sup>t</sup><sub>1</sub>v<sub>x</sub> dt</i>",
-    "<i>∫<sub>t</sub><sub>0</sub><sup>t</sup><sub>1</sub>|v<sub>x</sub>| dt</i>"
+    "<span class=\"fl-inline\">\\int_{t_0}^{t_1} x\\,dt</span>",
+    "<span class=\"fl-inline\">v_x(t_1)-v_x(t_0)</span>",
+    "<span class=\"fl-inline\">\\int_{t_0}^{t_1}v_x\\,dt</span>",
+    "<span class=\"fl-inline\">\\int_{t_0}^{t_1}|v_x|\\,dt</span>"
    ]
   },
   {
