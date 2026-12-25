@@ -305,66 +305,72 @@ Feynman.add('3-03', 'practice', {
    "page": 12,
    "prompt": "<p>The intermediate alternatives form a continuous coordinate and the system interacts with an uncontrolled environment. Which limitation requires integrals or an enlarged state description?</p>",
    "choices": [
-    "Keep a two-term discrete sum regardless of the continuum and discard every environmental state, within the approximation named in the question.",
-    "Make all continuous alternatives equally probable before calculating any propagation amplitude, for the complete recorded event in this run.",
-    "Replace the discrete intermediate sum by an integral and include the environment or its reduced density matrix when it carries path records.",
-    "Replace the interacting open system by one definite classical trajectory because unitarity is inconvenient, under the stated preparation and detector settings."
-   ]
+    "Replace every integral by the value on the most probable path.",
+    "Keep a closed one-channel amplitude whenever the environment is unread.",
+    "Use the continuous resolution of identity and include the environment or the system’s reduced state.",
+    "Normalize each infinitesimal path probability to one."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 12,
    "prompt": "<p>An intermediate basis ket is rephased while the physical apparatus is unchanged. Which invariance check must the complete transition amplitude pass?</p>",
    "choices": [
-    "The phase entering <i>|j</i>⟩ cancels the inverse phase leaving it, so each complete chain and the final probability are unchanged.",
-    "Every chain acquires <span class=\"fl-inline\">e^{2i\\chi_j}</span>, doubling the observable phase of that intermediate state, for the complete recorded event in this run.",
-    "Only the final probability is invariant; each complete chain product changes in magnitude, under the stated preparation and detector settings.",
-    "The rephasing removes interference by making different intermediate labels distinguishable, for this experiment's declared coherent alternatives."
-   ]
+    "The two phase factors for each intermediate label cancel.",
+    "Every chain picks up <span class=\"fl-inline\">e^{2i\\chi_j}</span>.",
+    "Only a common rephasing of all intermediate states is permitted.",
+    "The observed probability changes with the choice of basis phases."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 12,
-   "prompt": "<p>A quantum circuit inserts another coherent gate between preparation and readout. Which use of matrix multiplication transfers from the composition law?</p>",
+   "prompt": "<p>A quantum circuit applies <span class=\"fl-inline\">U</span> and then <span class=\"fl-inline\">V</span> to a column state. An unmeasured coherent gate <span class=\"fl-inline\">G</span> is inserted between them. Which matrix now acts on the input?</p>",
    "choices": [
-    "Multiply the added gate matrix in temporal order and continue summing over every unmeasured intermediate index.",
-    "Add the new gate matrix to the old product because alternative time stages use the amplitude sum rule.",
-    "Square the state components before the new gate so that it acts on probabilities.",
-    "Reverse all matrix order without changing the definition of row and column indices, within the approximation named in the question."
-   ]
+    "<span class=\"fl-inline\">VGU</span>",
+    "<span class=\"fl-inline\">UGV</span>",
+    "<span class=\"fl-inline\">G+VU</span>",
+    "<span class=\"fl-inline\">GVU</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 13,
-   "prompt": "<p>A student decides whether to add or multiply by glancing at the drawing rather than identifying stages and alternatives. Which misconception explains the mistake?</p>",
+   "prompt": "<p>A diagram shows several routes and a detector with two orthogonal final records. Which rule decides whether quantities should be added or multiplied?</p>",
    "choices": [
-    "Multiply every branch shown in parallel and add every stage shown in series, regardless of measurements.",
-    "Use probability addition for all forks because a fork always represents mutually exclusive classical paths.",
-    "Add all amplitude magnitudes and discard their phases before inspecting the final record, for the complete recorded event in this run.",
-    "Multiply successive stages within each alternative, add amplitudes only across indistinguishable alternatives, and add probabilities for distinct complete records."
-   ]
+    "Multiply all arrows shown anywhere in the diagram.",
+    "Add amplitudes for every history regardless of its final record.",
+    "Convert every arrow to a probability before composing stages.",
+    "Multiply along histories, sum amplitudes for indistinguishable histories, and add probabilities over distinct recorded outcomes."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 13,
-   "prompt": "<p>A refined multistage model adds a record degree of freedom. Which preparation, event definition, and amplitude structure must be preserved first?</p>",
+   "prompt": "<p>A two-route calculation is refined by attaching a marker state to each history. Which comparison isolates the effect of the new record on a specified output?</p>",
    "choices": [
-    "Preserve only the old numerical probability and ignore the new record degree of freedom, within the approximation named in the question.",
-    "Change the input, dynamics, detector, and environment simultaneously so no old chain remains identifiable, for the complete recorded event in this run.",
-    "Attach a classical route label but leave the original coherent cross term unchanged by definition, under the stated preparation and detector settings.",
-    "Keep the same input state and complete final event, multiply along each enlarged chain, and let record-state overlaps decide the cross terms."
-   ]
+    "Change the source and the marker together.",
+    "Hold the count rate fixed by renormalizing each route separately.",
+    "Replace the old output by a different detector bin without changing the calculation.",
+    "Keep the source and output definition fixed, retain each chain amplitude, and include marker overlaps."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",
    "page": 13,
-   "prompt": "<p>A path-integral calculation replaces the discrete intermediate sum by an integral. Which feature of the original composition law remains unchanged?</p>",
+   "prompt": "<p>In a closed quantum system an unobserved intermediate position is continuous. What replaces the discrete composition rule for a propagator <span class=\"fl-inline\">K</span>?</p>",
    "choices": [
-    "Assign an ordinary probability to each path before integration and omit all phase cancellation, for the complete recorded event in this run.",
-    "Multiply propagation amplitudes along each continuous path, sum them coherently over the unobserved paths, and square only for the specified final event.",
-    "Select the shortest classical path with probability one and discard every other amplitude, under the stated preparation and detector settings.",
-    "Integrate only amplitude magnitudes because complex phases have no role in the continuum, for this experiment's declared coherent alternatives."
-   ]
+    "Integrate the product of the two transition probabilities.",
+    "Integrate the product of the two propagation amplitudes.",
+    "Multiply the separate integrals over unrelated intermediate coordinates.",
+    "Keep only the intermediate point with largest amplitude magnitude."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-32",

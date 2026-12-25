@@ -252,32 +252,62 @@ Feynman.add('3-03', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The product-and-sum law survives, but a continuous basis and uncontrolled correlations require the appropriate mathematical representation. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>For a continuous intermediate position the completeness relation is <span class=\"fl-inline\">I=\\int |x\\rangle\\langle x|\\,dx</span>. A chain sum then becomes an integral. If the environment can distinguish the alternatives, keep the corresponding final environment vectors. Sum the probabilities over an orthonormal set of those unobserved outcomes, or trace them out to obtain the system’s reduced state.</p>",
+  "other": {
+   "A": "<p>Selecting one path cannot in general reproduce interference between paths.</p>",
+   "B": "<p>Unread records can still reduce coherence through correlations with the system.</p>",
+   "D": "<p>A continuous basis requires an integral over amplitudes with a consistent measure. Infinitesimal route probabilities need not even be defined for coherent histories.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Rephasing an intermediate basis vector is a coordinate convention, not a physical phase shifter. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>A basis change <span class=\"fl-inline\">|j\\rangle\\to e^{i\\chi_j}|j\\rangle</span> changes the bra by the conjugate factor. In the product along that chain the factors cancel,</p><span class=\"fl-display\">\\langle f|V|j\\rangle e^{i\\chi_j}e^{-i\\chi_j}\\langle j|U|i\\rangle.</span><p>The transition amplitude is unchanged term by term. Physically inserting a phase plate in one arm would have a different effect.</p>",
+  "other": {
+   "B": "<p>This treats a bra as though it transformed like a ket. Its phase is conjugated.</p>",
+   "C": "<p>Each intermediate projector is unchanged independently of the phase chosen for any other projector.</p>",
+   "D": "<p>Changing mathematical labels without changing the apparatus leaves observables fixed.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Matrix multiplication is the component form of multiplying along a chain and adding coherent alternatives. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>With the input represented by a column, the first matrix to act is on the right. Inserting <span class=\"fl-inline\">G</span> after <span class=\"fl-inline\">U</span> and before <span class=\"fl-inline\">V</span> replaces <span class=\"fl-inline\">VU</span> with <span class=\"fl-inline\">VGU</span>. For each output,</p><span class=\"fl-display\">(VGU)_{fi}=\\sum_{j,k}V_{fk}G_{kj}U_{ji}.</span><p>The two sums are coherent because neither intermediate stage records its result.</p>",
+  "other": {
+   "B": "<p>This reverses the order of the first and last gates for column states.</p>",
+   "C": "<p>Addition would describe a superposition of different operations and misses the inserted stage.</p>",
+   "D": "<p>Here <span class=\"fl-inline\">G</span> would act after both original gates.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 24,
-  "why": "<p>The physical distinction between stage and alternative, not the drawing's appearance, selects the operation. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>First specify the recorded outcome. A pair of successive transitions in one history contributes a product. Different histories arriving at that same complete final state contribute a coherent sum. If a detector ignores a label that is physically recorded in orthogonal states, sum the corresponding probabilities over that label.</p>",
+  "other": {
+   "A": "<p>Some arrows belong to alternative histories. Their simultaneous occurrence is not required.</p>",
+   "B": "<p>This invents cross terms between orthogonal final states.</p>",
+   "C": "<p>Squaring every transition prematurely can erase interference between unmeasured branches.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Adding a physical record refines the state space without discarding the original composition grammar. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>To isolate the effect of recording, keep the preparation, route dynamics and specified detector event fixed while adding the marker interaction. The final amplitude at that event becomes a record-space vector <span class=\"fl-inline\">a|D_1\\rangle+b|D_2\\rangle</span>. In its norm squared, <span class=\"fl-inline\">2\\operatorname{Re}(a^*b\\langle D_1|D_2\\rangle)</span> tests how much interference remains.</p>",
+  "other": {
+   "A": "<p>A new source can change the incident route weights and phases independently of recording.</p>",
+   "B": "<p>Renormalizing each branch can eliminate real changes in the relative populations.</p>",
+   "C": "<p>A different bin can have different propagation phases and probabilities even with no marker.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Replacing a discrete index by a path integral changes the size of the alternative set, not the ordered composition rules. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>For an unobserved position <span class=\"fl-inline\">x</span> at an intermediate time, the propagation kernel obeys</p><span class=\"fl-display\">K(f,i)=\\int K(f,x)K(x,i)\\,dx.</span><p>The first and second parts of a path still contribute a product. The integral sums amplitudes over all intermediate positions. Repeating these insertions gives the composition underlying a path integral.</p>",
+  "other": {
+   "A": "<p>Probabilities inside the integral would describe an intermediate position record, losing coherent cross terms.</p>",
+   "C": "<p>The same intermediate point must connect the two propagation stages.</p>",
+   "D": "<p>A large individual amplitude can be cancelled by neighboring contributions. The full coherent integral is required.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "D",
