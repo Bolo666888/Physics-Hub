@@ -3,90 +3,98 @@ Feynman.add('2-19', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>Which statement about the action functional is correct?</p>",
+   "prompt": "<p>What is the input and output of the mechanical action functional for one coordinate over a fixed time interval?</p>",
    "choices": [
-    "Action is the instantaneous kinetic energy at the final endpoint.",
-    "Action assigns one scalar <i>S[q]</i> to an entire admissible path <i>q(t)</i>.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "The final velocity alone determines an energy.",
+    "One admissible path <span class=\"fl-inline\">q(t)</span> determines one scalar <span class=\"fl-inline\">S[q]</span>.",
+    "An initial position determines the entire path without any other information.",
+    "A path determines one force value at each time."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Action assigns one scalar <i>S[q]</i> to an entire admissible path <i>q(t)</i>.</p>",
+   "prompt": "<p>Two smooth paths coincide except inside <span class=\"fl-inline\">a&lt;t&lt;b</span>. For <span class=\"fl-inline\">L(q,\\dot q,t)</span>, which part of the action must be recalculated to find the change?</p>",
    "choices": [
-    "Changing the path only in one subinterval changes only that portion when the Lagrangian is local in time.",
-    "Action is the instantaneous kinetic energy at the final endpoint.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared."
-   ]
+    "Only the integral from <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">b</span>.",
+    "Only the final kinetic energy.",
+    "The contributions before <span class=\"fl-inline\">a</span> and after <span class=\"fl-inline\">b</span>, omitting the middle.",
+    "None, because the endpoints coincide."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>Which statement about fixed-endpoint variations is correct?</p>",
+   "prompt": "<p>A variation <span class=\"fl-inline\">q_\\epsilon(t)=q(t)+\\epsilon\\eta(t)</span> must keep both endpoint positions at their specified times. What condition on <span class=\"fl-inline\">\\eta</span> enforces exactly that restriction?</p>",
    "choices": [
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "An admissible test function obeys <i>η(t<sub>1</sub>)=η(t<sub>2</sub>)=0</i>.",
-    "Admissibility requires <i>(d(η)/dt)(t<sub>1</sub>)=(d(η)/dt)(t<sub>2</sub>)=0</i> but places no restriction on <i>η</i>."
-   ]
+    "<span class=\"fl-inline\">\\eta(t_1)=\\eta(t_2)</span> with any common value",
+    "<span class=\"fl-inline\">\\int_{t_1}^{t_2}\\eta(t)\\,dt=0</span>",
+    "<span class=\"fl-inline\">\\eta(t_1)=\\eta(t_2)=0</span>",
+    "<span class=\"fl-inline\">\\dot\\eta(t_1)=\\dot\\eta(t_2)=0</span> alone"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: An admissible test function obeys <i>η(t<sub>1</sub>)=η(t<sub>2</sub>)=0</i>.</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">0\\le t\\le T</span>, add <span class=\"fl-inline\">\\epsilon\\sin(\\pi t/T)</span> to a path with <span class=\"fl-inline\">\\epsilon\\ne0</span>. What changes at the two endpoints?</p>",
    "choices": [
-    "Endpoint velocities may still vary because only the positions at the stated times are fixed.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "Admissibility requires <i>(d(η)/dt)(t<sub>1</sub>)=(d(η)/dt)(t<sub>2</sub>)=0</i> but places no restriction on <i>η</i>."
-   ]
+    "Both positions stay fixed and the two velocity changes have opposite signs.",
+    "The positions change by opposite amounts.",
+    "Both positions and velocities remain fixed.",
+    "Both velocities increase by the same amount."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which statement about the first variation is correct?</p>",
+   "prompt": "<p>Given <span class=\"fl-inline\">F(\\epsilon)=S[q+\\epsilon\\eta]</span>, which quantity defines the first variation at <span class=\"fl-inline\">q</span> in the direction <span class=\"fl-inline\">\\eta</span>?</p>",
    "choices": [
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "<i>δ S</i> is the derivative of <i>S[q+εη]</i> with respect to <i>ε</i> at zero.",
-    "The first variation is the finite difference between two arbitrarily distant paths."
-   ]
+    "<span class=\"fl-inline\">F(0)</span>",
+    "<span class=\"fl-inline\">F(1)-F(0)</span>",
+    "<span class=\"fl-inline\">F'(0)</span>",
+    "<span class=\"fl-inline\">F''(0)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: <i>δ S</i> is the derivative of <i>S[q+εη]</i> with respect to <i>ε</i> at zero.</p>",
+   "prompt": "<p>The directional derivative of the action vanishes for one nonzero admissible <span class=\"fl-inline\">\\eta</span>. What further test is required to establish stationarity?</p>",
    "choices": [
-    "Stationarity requires this derivative to vanish for every admissible variation direction.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "The first variation is the finite difference between two arbitrarily distant paths.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared."
-   ]
+    "Show it vanishes for every admissible variation.",
+    "Repeat only with <span class=\"fl-inline\">2\\eta</span>.",
+    "Show that the action itself is zero.",
+    "Verify that this variation has positive second derivative."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>Which statement about stationary versus minimum action is correct?</p>",
+   "prompt": "<p>What can be inferred from vanishing first variation alone for a general differentiable action functional?</p>",
    "choices": [
-    "A stationary path can be a minimum, maximum, or saddle of the action.",
-    "Every physical classical path is the unique global action minimum for all endpoint times.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "The path is stationary and its classification still requires more information.",
+    "It is the unique global minimum.",
+    "It must be a strict maximum.",
+    "Every nearby path has exactly the same action."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: A stationary path can be a minimum, maximum, or saddle of the action.</p>",
+   "prompt": "<p>Two admissible perturbations of the same stationary path give opposite signs for the second variation. What does this tell you?</p>",
    "choices": [
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "The second variation, not the Euler-Lagrange equation alone, helps classify the stationary path.",
-    "Every physical classical path is the unique global action minimum for all endpoint times."
-   ]
+    "The path minimizes the action because it solves the Euler–Lagrange equation.",
+    "The negative direction proves a strict maximum.",
+    "The path is a saddle.",
+    "The first variation must have been nonzero."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",

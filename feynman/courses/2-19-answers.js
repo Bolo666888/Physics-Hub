@@ -2,42 +2,82 @@ Feynman.add('2-19', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 4,
-  "why": "<p>A functional takes a function as input; it is not an ordinary function of one path value.</p>"
+  "why": "<p>To evaluate the action, supply the whole path, compute the Lagrangian along it and integrate over the stated times.</p><span class=\"fl-display\">S[q]=\\int_{t_1}^{t_2}L(q(t),\\dot q(t),t)\\,dt.</span><p>The result is one number with units of energy times time. Two paths sharing their endpoints may have different actions.</p>",
+  "other": {
+   "A": "<p>Final velocity determines the final kinetic energy for a known constant mass. It does not tell us the kinetic or potential energy throughout the interval.</p>",
+   "C": "<p>Specifying one initial position does not usually determine a motion. Evaluating the functional starts with a proposed path.</p>",
+   "D": "<p>A time series of forces would be a function of time. Integrating the Lagrangian produces a single scalar.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 4,
-  "why": "<p>A functional takes a function as input; it is not an ordinary function of one path value.</p>"
+  "why": "<p>Split the time integral at <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">b</span>. The paths and their velocities agree on the two outer pieces. Those contributions cancel in the difference, leaving</p><span class=\"fl-display\">S[q_2]-S[q_1]=\\int_a^b(L_2-L_1)\\,dt.</span><p>The local dependence on position and velocity is essential to this argument.</p>",
+  "other": {
+   "B": "<p>The two final velocities agree, yet the speed in the middle may differ.</p>",
+   "C": "<p>The outer contributions are precisely the terms that cancel.</p>",
+   "D": "<p>Equal endpoints restrict the paths being compared. They do not fix the integral between those endpoints.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The comparison class determines which boundary terms vanish.</p>"
+  "why": "<p>Substitute <span class=\"fl-inline\">q_\\epsilon=q+\\epsilon\\eta</span> at each endpoint. The changes are <span class=\"fl-inline\">\\epsilon\\eta(t_1)</span> and <span class=\"fl-inline\">\\epsilon\\eta(t_2)</span>. To keep both positions fixed for all sufficiently small <span class=\"fl-inline\">\\epsilon</span>, each endpoint value of <span class=\"fl-inline\">\\eta</span> must vanish.</p>",
+  "other": {
+   "A": "<p>A common nonzero value moves both endpoints by the same amount. It fixes only their difference.</p>",
+   "B": "<p>Zero area allows nonzero values of opposite sign at the two ends.</p>",
+   "D": "<p>Vanishing derivatives would hold for any constant displacement, including one that shifts both endpoints.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The comparison class determines which boundary terms vanish.</p>"
+  "why": "<p>At <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">T</span> the sine vanishes. Differentiate to see what happens to velocity.</p><span class=\"fl-display\">\\delta\\dot q=\\epsilon\\frac{\\pi}{T}\\cos(\\pi t/T).</span><p>The changes at the ends are <span class=\"fl-inline\">+\\epsilon\\pi/T</span> and <span class=\"fl-inline\">-\\epsilon\\pi/T</span>. Fixing endpoint positions leaves the endpoint slopes free.</p>",
+  "other": {
+   "B": "<p>The displacement is proportional to <span class=\"fl-inline\">\\sin0</span> and <span class=\"fl-inline\">\\sin\\pi</span>, both zero.</p>",
+   "C": "<p>A zero of a sine need not be a zero of its derivative. Here both endpoint slopes change.</p>",
+   "D": "<p>The two relevant cosines are <span class=\"fl-inline\">+1</span> and <span class=\"fl-inline\">-1</span>, so the velocity changes oppose each other.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 7,
-  "why": "<p>A first variation extracts the term linear in a small path deformation.</p>"
+  "why": "<p>Restrict the action to the one-parameter family and write <span class=\"fl-inline\">F(\\epsilon)=S[q+\\epsilon\\eta]</span>. The first variation in direction <span class=\"fl-inline\">\\eta</span> is the linear coefficient in the local expansion,</p><span class=\"fl-display\">F(\\epsilon)=F(0)+\\epsilon\\,\\delta S[q;\\eta]+O(\\epsilon^2).</span><p>Thus <span class=\"fl-inline\">\\delta S[q;\\eta]=F'(0)</span> when this expansion exists.</p>",
+  "other": {
+   "A": "<p>The value at zero is the action of the reference path itself.</p>",
+   "B": "<p>A finite change includes higher powers of the displacement. It coincides with the derivative only in special cases.</p>",
+   "D": "<p>The second derivative measures quadratic response after the linear term has been extracted.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 8,
-  "why": "<p>A first variation extracts the term linear in a small path deformation.</p>"
+  "why": "<p>For a stationary path the first variation must vanish in <b>every</b> admissible direction. A single direction can miss a change. For example, <span class=\"fl-inline\">F(x,y)=x</span> has zero derivative along <span class=\"fl-inline\">y</span> at the origin and derivative one along <span class=\"fl-inline\">x</span> there.</p>",
+  "other": {
+   "B": "<p>Scaling a direction scales its first variation. It does not probe an independent change of shape.</p>",
+   "C": "<p>Adding a fixed constant to the Lagrangian changes the action value without changing its first variation for fixed times.</p>",
+   "D": "<p>Curvature along one direction leaves the slopes along other directions undetermined.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Vanishing first-order change is weaker than an ordering of all neighboring action values.</p>"
+  "why": "<p>Stationarity removes the linear term in each admissible direction. Quadratic changes may increase the action, decrease it, have mixed signs or vanish. The simple functions <span class=\"fl-inline\">x^2</span>, <span class=\"fl-inline\">-x^2</span> and <span class=\"fl-inline\">x^2-y^2</span> all have zero gradient at the origin but different local behavior.</p>",
+  "other": {
+   "B": "<p>Zero slopes give no global comparison, and they do not even guarantee a local minimum.</p>",
+   "C": "<p>A positive quadratic change in any allowed direction rules out a maximum without spoiling stationarity.</p>",
+   "D": "<p>The first-order change can vanish while a quadratic change remains.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Vanishing first-order change is weaker than an ordering of all neighboring action values.</p>"
+  "why": "<p>Along a stationary path the second variation sets the leading change when it is nonzero.</p><span class=\"fl-display\">\\Delta S=\\tfrac12\\epsilon^2\\delta^2S[q;\\eta]+o(\\epsilon^2).</span><p>Opposite signs for two allowed directions give nearby paths above and below the reference action. That establishes a saddle.</p>",
+  "other": {
+   "A": "<p>The negative quadratic change provides nearby paths with smaller action.</p>",
+   "B": "<p>The positive direction gives larger action, ruling out a maximum.</p>",
+   "D": "<p>Curvature is independent of the vanishing of the first derivative. A saddle has zero first variation.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "D",
