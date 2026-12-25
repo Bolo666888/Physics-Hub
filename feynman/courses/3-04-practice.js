@@ -249,18 +249,20 @@ Feynman.add('3-04', 'practice', {
     "Pauli exclusion alone creates a universal magnetic force.",
     "Aligned spins allow unlimited occupation of one orbital.",
     "Ferromagnetism requires particles to be bosons."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Why can a proton-neutron deuteron bind in a low-energy channel although no directly analogous two-proton diproton bound state exists?</p>",
+   "prompt": "<p>In the isospin description, why is a deuteron-like spin-triplet channel with even orbital angular momentum available to a proton and neutron but forbidden to two protons?</p>",
    "choices": [
-    "Proton-neutron internal labels permit spin-spatial combinations forbidden to two identical protons.",
+    "The proton–neutron pair can occupy an antisymmetric isospin state unavailable to two protons.",
     "The neutron is a boson.",
     "Pauli exclusion removes the nuclear force between protons.",
     "Electric charge alone fully explains the channel difference."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-23",
@@ -271,18 +273,20 @@ Feynman.add('3-04', 'practice', {
     "Distinct momentum states must be filled up to a larger Fermi momentum.",
     "A new Pauli pair potential grows at short range.",
     "Every fermion moves into the same zero-momentum state."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Two bosons with identical internal states reach the same output mode. What correlation is expected relative to distinguishable particles?</p>",
+   "prompt": "<p>Two identical bosons enter distinct input modes of a lossless linear mixer, with complete overlap in their other degrees of freedom. For a common output accessible from both inputs, what happens to the coincidence probability relative to distinguishable particles?</p>",
    "choices": [
     "Enhanced coincidence, or bunching.",
     "Suppressed coincidence, or antibunching.",
     "Exactly unchanged coincidence in every state.",
     "A deterministic classical attraction."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-25",
@@ -293,7 +297,8 @@ Feynman.add('3-04', 'practice', {
     "Three and four, respectively.",
     "Three and three, respectively.",
     "<i>√(3)</i> and <i>2</i>, respectively."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -544,7 +549,8 @@ Feynman.add('3-04', 'practice', {
     "Only the sign of the electron charge.",
     "Its orbital structure and interaction-dependent exchange energies.",
     "Only the room temperature."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
@@ -555,18 +561,20 @@ Feynman.add('3-04', 'practice', {
     "It must also be symmetric.",
     "It may have arbitrary symmetry.",
     "It must vanish for every spin."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>How does nonrelativistic degeneracy pressure scale with number density?</p>",
+   "prompt": "<p>How does the pressure of a three-dimensional ideal nonrelativistic Fermi gas at zero temperature scale with number density <span class=\"fl-inline\">n</span>?</p>",
    "choices": [
     "As <i>n</i>.",
     "As <i>n<sup>4/3</sup></i>.",
     "As <i>n<sup>5/3</sup></i>.",
     "As <i>n<sup>2</sup></i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
@@ -577,7 +585,8 @@ Feynman.add('3-04', 'practice', {
     "It is reduced to zero for perfectly orthogonal polarization records.",
     "It changes from bosonic to fermionic.",
     "It remains perfect because both particles are bosons."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-50",
@@ -588,7 +597,8 @@ Feynman.add('3-04', 'practice', {
     "<i>e<sup>−3</sup></i>, because the occupation is already in the Wien regime.",
     "<i>e<sup>3</sup></i>, because occupation grows with energy.",
     "One, because each mode carries one photon."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",

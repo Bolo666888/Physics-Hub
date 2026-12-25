@@ -202,17 +202,17 @@ Feynman.add('3-04', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Spin alignment fixes spatial symmetry; the resulting interaction energy can favor one alignment in a material-dependent way.</p>",
+  "why": "<p>In a pair with parallel spins the spin state is symmetric, so the orbital part must be antisymmetric. This changes how often the electrons are close together and hence their interaction energy. Spin alignment is favored only if the full energy balance in the material rewards it.</p>",
   "other": {
    "B": "<p>There is no universal Pauli force independent of the Hamiltonian.</p>",
    "C": "<p>Parallel-spin electrons remain limited by exclusion.</p>",
-   "D": "<p>Ferromagnets are electronic fermion systems.</p>"
+   "D": "<p>Electronic spins can order ferromagnetically while every electron still obeys fermionic exchange.</p>"
   }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The proton and neutron can occupy an allowed combined isospin, spin, and spatial state, while identical nucleons face stricter total antisymmetry.</p>",
+  "why": "<p>For the deuteron's even-parity spatial state the spin triplet is symmetric and the isospin singlet is antisymmetric. Their product has the required negative exchange sign. Two protons have symmetric isospin, so an even orbital requires a spin singlet. The nuclear interaction determines binding within the allowed channels.</p>",
   "other": {
    "B": "<p>Both proton and neutron are fermions.</p>",
    "C": "<p>The nuclear interaction remains present; exclusion constrains states.</p>",
@@ -222,19 +222,19 @@ Feynman.add('3-04', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 11,
-  "why": "<p>More particles per volume require occupation of higher momenta even without thermal excitation or pair repulsion.</p>",
+  "why": "<p>Each momentum state holds two spin projections. At zero temperature the occupied states fill a sphere of radius <span class=\"fl-inline\">p_F</span> with</p><span class=\"fl-display\">n=\\frac{p_F^3}{3\\pi^2\\hbar^3}.</span><p>On compression the available states below a fixed momentum decrease, so the same particles must occupy higher momenta. Their greater momentum flux raises the pressure even at zero temperature.</p>",
   "other": {
    "A": "<p>The classical expression <i>nk<sub>B</sub>T</i> vanishes at zero temperature and cannot explain degeneracy pressure.</p>",
    "C": "<p>Exclusion changes state filling rather than adding a potential.</p>",
-   "D": "<p>Common occupation is the bosonic, not fermionic, pattern.</p>"
+   "D": "<p>A single momentum state provides just two spin slots for this gas. A macroscopic number of identical fermions must fill many states.</p>"
   }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The symmetric exchange amplitude reinforces coincident assignments.</p>",
+  "why": "<p>With indistinguishable particles and overlapping inputs, the equal positive exchange contributions add coherently for the same output mode. For two different occupied input modes the normalized creation step from one to two particles in that output has amplitude factor <span class=\"fl-inline\">\\sqrt2</span>, so the probability is enhanced by two.</p>",
   "other": {
-   "B": "<p>Antibunching is associated with fermionic cancellation in the same complete state.</p>",
+   "B": "<p>For these independent input occupations the two exchange assignments into one mode reinforce. Antibunching would require different conditions.</p>",
    "C": "<p>Exchange can change coincidences when wave packets overlap.</p>",
    "D": "<p>The effect is interference, not a new force.</p>"
   }
@@ -242,11 +242,11 @@ Feynman.add('3-04', 'answers', {
  "MCQ-25": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Absorption scales as <i>n</i>, while emission contains the stimulated <i>n</i> plus the spontaneous one.</p>",
+  "why": "<p>In a number state the field factors in the rates are <span class=\"fl-inline\">n</span> for absorption and <span class=\"fl-inline\">n+1</span> for emission. Both are linear in <span class=\"fl-inline\">n</span>, so averaging a thermal distribution gives</p><span class=\"fl-display\">\\langle n\\rangle=3,\\qquad \\langle n+1\\rangle=4.</span><p>The extra one represents spontaneous emission and survives even for an empty mode.</p>",
   "other": {
    "A": "<p>This reverses annihilation and creation factors.</p>",
    "C": "<p>This drops spontaneous emission.</p>",
-   "D": "<p>These are amplitude factors, not the requested rates.</p>"
+   "D": "<p>Taking square roots of the averaged factors would not give the requested rates. In a definite number state it is the matrix element that contains a square root.</p>"
   }
  },
  "MCQ-26": {
@@ -452,7 +452,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Statistics constrains allowed states, but the Hamiltonian determines which allowed state has lower energy.</p>",
+  "why": "<p>Compare the energy of an aligned state with that of a competing spin arrangement using the same material Hamiltonian. Changing band occupation or orbital overlap changes the kinetic and exchange contributions. Fermi statistics restricts both trial states, yet their energy ordering depends on the solid.</p>",
   "other": {
    "A": "<p>Parity alone cannot determine a band-structure energy.</p>",
    "B": "<p>Charge sign is shared by magnetic and nonmagnetic solids.</p>",
@@ -462,7 +462,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The total fermion state must change sign, so a symmetric spatial factor requires an antisymmetric complement.</p>",
+  "why": "<p>Write the total sign as <span class=\"fl-inline\">\\eta_{\\rm space}\\eta_{\\rm spin,isospin}=-1</span>. For a symmetric orbital, <span class=\"fl-inline\">\\eta_{\\rm space}=+1</span> and the internal sign must be negative. Two protons in such an orbital have symmetric isospin and therefore require an antisymmetric spin singlet.</p>",
   "other": {
    "B": "<p>Symmetric times symmetric violates total antisymmetry.</p>",
    "C": "<p>Exchange symmetry fixes the combined sign.</p>",
@@ -472,7 +472,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-48": {
   "answer": "C",
   "page": 20,
-  "why": "<p>State counting gives <i>p<sub>F</sub> ∝ n<sup>1/3</sup></i>, energy density <i>∝ n<sup>5/3</sup></i>, and the same pressure scaling.</p>",
+  "why": "<p>In three dimensions the radius of the occupied momentum sphere scales as <span class=\"fl-inline\">p_F\\propto n^{1/3}</span>. For a nonrelativistic gas <span class=\"fl-inline\">E_F=p_F^2/(2m)</span>, giving</p><span class=\"fl-display\">P=\\frac25 nE_F\\propto n^{5/3}.</span><p>Increasing the density by a factor of eight therefore raises the degeneracy pressure by a factor of 32.</p>",
   "other": {
    "A": "<p>Linear scaling omits the increasing Fermi energy.</p>",
    "B": "<p>The <i>n<sup>4/3</sup></i> form is the ultrarelativistic limit.</p>",
@@ -482,7 +482,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-49": {
   "answer": "B",
   "page": 21,
-  "why": "<p>The total alternatives carry orthogonal records, so the exchange cross term vanishes in the unsorted coincidence.</p>",
+  "why": "<p>If the two polarization states are <span class=\"fl-inline\">|u\\rangle</span> and <span class=\"fl-inline\">|v\\rangle</span>, the exchanged two-slot records have overlap</p><span class=\"fl-display\">\\langle uv|vu\\rangle=|\\langle u|v\\rangle|^2.</span><p>Orthogonal input polarizations make this factor zero. An unsorted measurement that preserves those records has no exchange interference even though the particles remain identical bosons.</p>",
   "other": {
    "A": "<p>Which-particle information reduces interference.</p>",
    "C": "<p>Internal distinguishability does not change particle species.</p>",
@@ -492,7 +492,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-50": {
   "answer": "B",
   "page": 21,
-  "why": "<p>At <i>x=3</i>, the exponential tail <i>1/(e<sup>3</sup>-1)≈ e<sup>−3</sup></i> is the appropriate estimate.</p>",
+  "why": "<p>Evaluate the occupation at <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)=3</span> and expose the leading exponential,</p><span class=\"fl-display\">\\bar n=\\frac{e^{-3}}{1-e^{-3}}\\simeq0.0524.</span><p>The Wien estimate <span class=\"fl-inline\">e^{-3}\\simeq0.0498</span> is about five percent low. The low-frequency prediction <span class=\"fl-inline\">1/3</span> is far too large at this energy.</p>",
   "other": {
    "A": "<p>The <i>1/x</i> approximation requires <i>x&lt;&lt;1</i>.</p>",
    "C": "<p>Thermal occupation decreases with energy.</p>",
