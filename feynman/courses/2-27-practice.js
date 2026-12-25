@@ -507,68 +507,74 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-43",
    "page": 14,
-   "prompt": "<p>What is electromagnetic momentum density?</p>",
+   "prompt": "<p>In vacuum, how is the electromagnetic momentum density <span class=\"fl-inline\">\\mathbf g</span> related to the Poynting vector?</p>",
    "choices": [
-    "<b><i>g</i></b> <i>=u</i> <b><i>S</i></b>",
-    "<b><i>g</i></b> <i>=</i> <b><i>S</i></b> <i>/c</i>",
-    "<b><i>g</i></b> <i>=c<sup>2</sup></i> <b><i>S</i></b>",
-    "<b><i>g</i></b> <i>=</i> <b><i>S</i></b> <i>/c<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf g=u\\mathbf S</span>",
+    "<span class=\"fl-inline\">\\mathbf g=\\mathbf S/c</span>",
+    "<span class=\"fl-inline\">\\mathbf g=c^2\\mathbf S</span>",
+    "<span class=\"fl-inline\">\\mathbf g=\\mathbf S/c^2</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 14,
-   "prompt": "<p>Which equivalent field expression gives momentum density?</p>",
+   "prompt": "<p>Which field expression gives electromagnetic momentum density in vacuum in SI?</p>",
    "choices": [
-    "<b><i>g</i></b> <i>=ε<sub>0</sub>(E<sup>2</sup>+B<sup>2</sup>)</i>",
-    "<b><i>g</i></b> <i>=μ<sub>0</sub></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
-    "<b><i>g</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
-    "<b><i>g</i></b> <i>=</i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf g=\\epsilon_0(E^2+B^2)</span>",
+    "<span class=\"fl-inline\">\\mathbf g=\\mu_0\\mathbf E\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf g=\\epsilon_0\\mathbf E\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf g=\\mathbf E\\cdot\\mathbf B</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>What momentum does a light pulse of energy <i>U</i> carry?</p>",
+   "prompt": "<p>A collimated light pulse of total energy <span class=\"fl-inline\">U</span> travels in one direction in vacuum. What is its momentum magnitude?</p>",
    "choices": [
-    "<i>U/c</i>",
-    "<i>U/c<sup>2</sup></i>",
+    "<span class=\"fl-inline\">U/c</span>",
+    "<span class=\"fl-inline\">U/c^2</span>",
     "Zero.",
-    "<i>Uc</i>"
-   ]
+    "<span class=\"fl-inline\">Uc</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>What pressure does a normally incident perfectly absorbing beam of intensity <i>I</i> exert?</p>",
+   "prompt": "<p>A beam of intensity <span class=\"fl-inline\">I</span> in vacuum hits a perfectly absorbing surface at normal incidence. Neglecting reradiation, what pressure does it exert?</p>",
    "choices": [
-    "<i>I/c</i>",
-    "<i>I/c<sup>2</sup></i>",
-    "<i>2I/c</i>",
-    "<i>Ic</i>"
-   ]
+    "<span class=\"fl-inline\">I/c</span>",
+    "<span class=\"fl-inline\">I/c^2</span>",
+    "<span class=\"fl-inline\">2I/c</span>",
+    "<span class=\"fl-inline\">Ic</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>Why does perfect reflection ideally double radiation pressure?</p>",
+   "prompt": "<p>At normal incidence in vacuum, why does a perfect stationary mirror experience twice the radiation pressure of a perfect absorber?</p>",
    "choices": [
-    "The normal momentum reverses rather than merely being absorbed.",
+    "Reflection reverses the normal momentum, while absorption stops it.",
     "The speed of light doubles.",
     "The reflected energy doubles.",
     "The field momentum vanishes before impact."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 15,
-   "prompt": "<p>What object describes electromagnetic momentum flux?</p>",
+   "prompt": "<p>Which object supplies all components of electromagnetic momentum flux through an arbitrarily oriented surface in vacuum?</p>",
    "choices": [
     "Poynting vector with no further structure.",
     "The scalar potential alone.",
     "Charge density.",
     "The Maxwell stress tensor."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
@@ -579,7 +585,8 @@ Feynman.add('2-27', 'practice', {
     "Charge changes sign under motion.",
     "Field momentum change and momentum flux through the boundary.",
     "Momentum conservation is abandoned."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
@@ -590,7 +597,8 @@ Feynman.add('2-27', 'practice', {
     "Yes, and matter may contain compensating hidden mechanical momentum.",
     "No, because electric and magnetic fields cannot coexist.",
     "Only if energy is not conserved."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",

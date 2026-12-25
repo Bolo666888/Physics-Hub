@@ -422,27 +422,27 @@ Feynman.add('2-27', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Energy flux divided by <i>c<sup>2</sup></i> gives momentum per volume.</p><p><b>Reasoning path.</b> Check units and relativity. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Rewrite as <i>ε<sub>0</sub></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>In vacuum the momentum per unit volume is the energy flux divided by <span class=\"fl-inline\">c^2</span>. Substituting the field expression and using <span class=\"fl-inline\">1/(\\mu_0 c^2)=\\epsilon_0</span> gives</p><span class=\"fl-display\">\\mathbf g=\\frac{\\mathbf S}{c^2}=\\epsilon_0\\mathbf E\\times\\mathbf B.</span><p>The SI units are momentum per cubic meter.</p>",
   "other": {
    "A": "<p>The product has incorrect dimensions.</p>",
-   "B": "<p>That gives the wrong units.</p>",
+   "B": "<p>Energy flux divided by one power of <span class=\"fl-inline\">c</span> has units of pressure. Momentum density requires one more inverse power.</p>",
    "C": "<p>The factor is inverted.</p>"
   }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Using <b><i>S</i></b> <i>=ε<sub>0</sub>c<sup>2</sup></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> and dividing by <i>c<sup>2</sup></i> gives it.</p><p><b>Reasoning path.</b> Combine Poynting vector with <i>c<sup>−2</sup></i>. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Find the direction in a wave. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>In a traveling plane wave, the momentum density points along <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span>, in the direction of propagation. The coefficient follows from substituting <span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span> into <span class=\"fl-inline\">\\mathbf g=\\mathbf S/c^2</span>.</p>",
   "other": {
    "A": "<p>This is not a vector and mixes units.</p>",
-   "B": "<p>The SI coefficient is wrong.</p>",
+   "B": "<p>The coefficient is <span class=\"fl-inline\">1/(\\mu_0c^2)</span> after converting flux to momentum density. This equals <span class=\"fl-inline\">\\epsilon_0</span>.</p>",
    "D": "<p>This is a scalar.</p>"
   }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 23,
-  "why": "<p>For radiation, momentum density integrated over the pulse gives energy divided by <i>c</i>.</p><p><b>Reasoning path.</b> Relate flux, density, and propagation speed. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Calculate impulse on an absorber. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>For energy density <span class=\"fl-inline\">u</span> moving in one direction, <span class=\"fl-inline\">S=cu</span> and <span class=\"fl-inline\">g=S/c^2=u/c</span>. Integrate over the pulse volume to find</p><span class=\"fl-display\">P=\\int\\frac{u}{c}\\,dV=\\frac Uc .</span><p>A target that fully absorbs the pulse receives this much forward impulse in the absence of other momentum transfers.</p>",
   "other": {
    "B": "<p>That resembles mass equivalent, not photon momentum.</p>",
    "C": "<p>Light transfers momentum.</p>",
@@ -452,9 +452,9 @@ Feynman.add('2-27', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Absorbed energy per area per time delivers momentum divided by <i>c</i>.</p><p><b>Reasoning path.</b> Divide energy flux by <i>c</i>. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Compare with perfect reflection. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>A surface element of area <span class=\"fl-inline\">A</span> intercepts energy <span class=\"fl-inline\">IA\\Delta t</span> in time <span class=\"fl-inline\">\\Delta t</span>. Complete absorption transfers momentum <span class=\"fl-inline\">IA\\Delta t/c</span>. Dividing by the area and the time gives</p><span class=\"fl-display\">p_{\\rm abs}=\\frac Ic .</span><p>A perfect mirror would reverse the incoming momentum and receive twice the pressure.</p>",
   "other": {
-   "B": "<p>One extra factor of <i>c</i> is present.</p>",
+   "B": "<p>This is the incident momentum per unit volume. Pressure is momentum crossing unit area per unit time, which brings in the speed <span class=\"fl-inline\">c</span>.</p>",
    "C": "<p>That is the ideal reflecting value.</p>",
    "D": "<p>The speed factor is inverted.</p>"
   }
@@ -462,29 +462,29 @@ Feynman.add('2-27', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Momentum change is twice the incident normal momentum.</p><p><b>Reasoning path.</b> Compute incoming minus outgoing momentum. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Treat partial reflectance. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>An incident packet carries forward momentum <span class=\"fl-inline\">U/c</span>. Reversing it gives the beam a momentum change of <span class=\"fl-inline\">-2U/c</span>. For an opaque surface reflecting fraction <span class=\"fl-inline\">R</span> and absorbing the rest, the pressure is</p><span class=\"fl-display\">p=\\frac{I}{c}[(1-R)+2R]=(1+R)\\frac Ic .</span><p>The mirror limit <span class=\"fl-inline\">R=1</span> doubles the absorber pressure at the same intensity.</p>",
   "other": {
    "B": "<p>It remains <i>c</i>.</p>",
-   "C": "<p>Energy need not double.</p>",
+   "C": "<p>Reflection from an ideal stationary surface preserves the reflected packet's energy. Its momentum direction reverses.</p>",
    "D": "<p>The incident beam carries momentum.</p>"
   }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Two indices record momentum component and transport direction.</p><p><b>Reasoning path.</b> Distinguish density from flux of a vector quantity. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Write its traction on a surface. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>The flux must specify both the transported momentum component and the surface orientation. With the convention <span class=\"fl-inline\">\\mathbf f=\\nabla\\cdot\\mathbf T-\\partial_t\\mathbf g</span>, the Maxwell stress gives the traction</p><span class=\"fl-display\">t_i=\\sum_j T_{ij}n_j .</span><p>The outward field momentum flux per unit area is the negative of this traction.</p>",
   "other": {
    "A": "<p>It gives energy flux and momentum density, not full momentum flux.</p>",
-   "B": "<p>It does not encode momentum flux.</p>",
+   "B": "<p>The scalar potential alone cannot encode magnetic stress or distinguish the different directions of momentum crossing a surface.</p>",
    "C": "<p>That is a scalar source.</p>"
   }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Particles alone are not a closed subsystem.</p><p><b>Reasoning path.</b> Complete the matter-plus-field ledger. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Connect to stress tensor. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Over a fixed region containing the particles, the net force on matter can be balanced by a field momentum change and a stress integral.</p><span class=\"fl-display\">\\mathbf F_m=\\oint\\mathbf T\\cdot d\\mathbf a-\\frac{d\\mathbf P_f}{dt}</span><p>Accounting for both contributions allows conservation even if the simultaneous particle forces fail to cancel.</p>",
   "other": {
-   "A": "<p>Retarded electromagnetic forces need not be.</p>",
+   "A": "<p>Forces on separated charges use different retarded source events. They can have transverse magnetic components that do not cancel pairwise.</p>",
    "B": "<p>Charge is invariant.</p>",
    "D": "<p>Total local conservation remains.</p>"
   }
@@ -492,11 +492,11 @@ Feynman.add('2-27', 'answers', {
  "MCQ-50": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Crossed static fields can give nonzero <i>ε<sub>0</sub></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>.</p><p><b>Reasoning path.</b> Evaluate the field momentum density. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Imagine slowly switching off the magnet. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Stationary crossed fields can give <span class=\"fl-inline\">\\mathbf g=\\epsilon_0\\mathbf E\\times\\mathbf B\\ne\\mathbf0</span>. If the integrated field momentum is nonzero in a closed system with fixed center of energy, internal mechanical momentum compensates it. Slowly reducing the magnet current changes the stored momentum. Include impulses on the charge, magnet and supports in the balance.</p>",
   "other": {
    "A": "<p>Fields themselves carry momentum.</p>",
    "C": "<p>They can coexist and cross.</p>",
-   "D": "<p>A closed ledger can conserve both.</p>"
+   "D": "<p>Field and matter contributions can sum to a constant total momentum while the energy is also conserved.</p>"
   }
  },
  "FRQ-01": {
