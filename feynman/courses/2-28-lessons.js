@@ -320,17 +320,17 @@ Feynman.add('2-28', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Form a length from <i>q<sub>e</sub>,m<sub>e</sub>,c,ε<sub>0</sub></i> by comparing electrostatic and rest-energy scales.</p><p><b>Plan.</b> Set <i>q<sub>e</sub><sup>2</sup>/(4πε<sub>0</sub>r<sub>e</sub>)=m<sub>e</sub>c<sup>2</sup></i>.</p><p><b>Solution.</b> <i>r<sub>e</sub>=q<sub>e</sub><sup>2</sup>/(4πε<sub>0</sub>m<sub>e</sub>c<sup>2</sup>)≈2.82 fm</i>.</p><p><b>Interpretation.</b> The result is a classical scale, not a measured electron surface.</p><p><b>Verification.</b> The units reduce to length.</p><p><b>Extension.</b> Compare <i>r<sub>e</sub></i> with the electron Compton wavelength.</p>",
+    "body": "<p><b>Problem.</b> Form a length from <span class=\"fl-inline\">q_e,m_e,c,\\epsilon_0</span> by comparing the Coulomb and rest-energy scales. How does it compare with the Compton wavelength?</p><p><b>Solution.</b> Define <span class=\"fl-inline\">r_e</span> by <span class=\"fl-inline\">q_e^2/(4\\pi\\epsilon_0r_e)=m_ec^2</span>. Using the Coulomb constant times <span class=\"fl-inline\">q_e^2</span> in energy–length units gives</p><span class=\"fl-display\">r_e=\\frac{q_e^2}{4\\pi\\epsilon_0m_ec^2}\\simeq\\frac{1.44\\,\\mathrm{MeV\\,fm}}{0.511\\,\\mathrm{MeV}}\\simeq2.82\\,\\mathrm{fm}.</span><p>This classical length follows from the chosen energy comparison. No physical electron surface was assumed.</p><p><b>Extension.</b> Write <span class=\"fl-inline\">\\alpha=q_e^2/(4\\pi\\epsilon_0\\hbar c)</span>. Then <span class=\"fl-inline\">r_e=\\alpha\\hbar/(m_ec)</span>, about <span class=\"fl-inline\">1/137</span> of the reduced Compton wavelength, or <span class=\"fl-inline\">\\alpha/(2\\pi)</span> times the ordinary wavelength <span class=\"fl-inline\">h/(m_ec)</span>.</p>",
     "heading": "Worked Example 4 - Nominal classical electron radius",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Compare field-inferred mass from momentum with energy divided by <i>c<sup>2</sup></i>.</p><p><b>Plan.</b> Use the two derived expressions for the same unsupported shell.</p><p><b>Solution.</b> <i>m<sub>P</sub>=(4/3)U/c<sup>2</sup></i>, whereas <i>m<sub>U</sub>=U/c<sup>2</sup></i>; their ratio is <i>4/3</i>.</p><p><b>Interpretation.</b> Missing stress energy and momentum invalidate the field-only comparison.</p><p><b>Verification.</b> Adding an unspecified mechanical mass alone does not repair covariance unless its stresses are included.</p><p><b>Extension.</b> Describe what a closed-system energy-momentum tensor must include.</p>",
+    "body": "<p><b>Problem.</b> Compare masses inferred from energy and momentum for the electromagnetic field of the same spherical shell.</p><p><b>Solution.</b> Define <span class=\"fl-inline\">m_U=U_{\\rm em}/c^2</span> and <span class=\"fl-inline\">m_P=P_{\\rm em}/v</span> at small nonzero speed. Substituting the two field integrals gives</p><span class=\"fl-display\">\\frac{m_P}{m_U}=\\frac{q^2/(6\\pi\\epsilon_0ac^2)}{q^2/(8\\pi\\epsilon_0ac^2)}=\\frac43.</span><p>Both masses scale as <span class=\"fl-inline\">1/a</span>, so changing the radius cannot fix the discrepancy.</p><p><b>Check.</b> Electric pressure would expand the shell. A closed system must include the matter that supports it, along with its energy, momentum and stresses. Adding the same scalar mass to both expressions leaves their difference <span class=\"fl-inline\">U_{\\rm em}/(3c^2)</span> unchanged.</p>",
     "heading": "Worked Example 5 - The four-thirds mismatch",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Define the electron time scale <i>τ=q<sub>e</sub><sup>2</sup>/(6πε<sub>0</sub>m<sub>e</sub>c<sup>3</sup>)</i>.</p><p><b>Plan.</b> Divide the finite self-force coefficient by observed mass.</p><p><b>Solution.</b> <i>τ</i> is of order <i>10<sup>−23</sup> s</i>, extraordinarily short on laboratory mechanical scales.</p><p><b>Interpretation.</b> Reduction of order is accurate when external forces vary slowly compared with <i>τ</i>.</p><p><b>Verification.</b> The combination has units of time.</p><p><b>Extension.</b> Predict why runaway solutions vary on an unphysical ultrashort scale.</p>",
+    "body": "<p><b>Problem.</b> Evaluate the electron time scale <span class=\"fl-inline\">\\tau=q_e^2/(6\\pi\\epsilon_0m_ec^3)</span>. What time dependence does it give to the free runaway solution?</p><p><b>Solution.</b> Factor out the classical radius to expose a light-travel time.</p><span class=\"fl-display\">\\tau=\\frac{2r_e}{3c}\\simeq\\frac{2(2.82\\times10^{-15}\\,\\mathrm m)}{3(3.00\\times10^8\\,\\mathrm{m/s})}=6.27\\times10^{-24}\\,\\mathrm s.</span><p>With no external force, the truncated equation <span class=\"fl-inline\">m_ea=m_e\\tau\\dot a</span> gives <span class=\"fl-inline\">\\dot a=a/\\tau</span> and hence <span class=\"fl-inline\">a(t)=a(0)e^{t/\\tau}</span>.</p><p><b>Check.</b> A nonzero free acceleration grows by a factor <span class=\"fl-inline\">e</span> in one <span class=\"fl-inline\">\\tau</span>. This solution varies far too rapidly for a slow-variation approximation. For smooth applied forces varying on a scale <span class=\"fl-inline\">T\\gg\\tau</span>, reduction of order instead treats the correction perturbatively.</p>",
     "heading": "Worked Example 6 - Radiation-reaction timescale",
     "kind": "example"
    },
@@ -367,16 +367,16 @@ Feynman.add('2-28', 'lessons', [
     "answer": "<p><b>Answer.</b> No. At fixed velocity both <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> reverse when the charge changes sign. The two signs cancel in <span class=\"fl-inline\">\\epsilon_0\\mathbf E\\times\\mathbf B</span>, so the momentum density and its integral are unchanged.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Is <i>r<sub>e</sub></i> an experimentally observed hard electron radius?</p>",
+    "body": "<p><b>Question.</b> Is <span class=\"fl-inline\">r_e</span> an experimentally observed hard electron radius?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It is a classical length assembled from constants and marks a useful energy scale.</p>"
+    "answer": "<p><b>Answer.</b> No. The equation <span class=\"fl-inline\">q_e^2/(4\\pi\\epsilon_0 r_e)=m_ec^2</span> defines an energy comparison. A shell self-energy calculation includes a factor of one half and would give a different inferred radius.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why are Poincaré stresses relevant to relativity?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> They carry energy and momentum needed to make the supported charged body a closed system with covariant total energy-momentum.</p>"
+    "answer": "<p><b>Answer.</b> The electric field pushes the charge outward. The supporting stresses balance that force, and under a boost those stresses contribute to momentum. Relativistic energy and momentum must be computed for the complete supported system.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can average radiation loss agree with a higher-derivative self-force?</p>",
