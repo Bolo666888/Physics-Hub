@@ -29,7 +29,8 @@ const AP_COURSES = {
     ]
   },
   mechanics: {
-    title: 'AP Physics C: Mechanics', short: 'C Mechanics', level: 'Calculus', first: 1,
+    title: 'AP Physics C: Mechanics', short: 'C Mechanics', level: 'Calculus', first: 1, bank: 'mc/',
+    keywords: '物理C力学题库 物理C力学CB题库 APc力学',
     intro: 'Connect the slope of a curve to motion at an instant. Then use derivatives, integrals and differential equations to build mechanical models from Newton’s laws.',
     units: [
       ['Kinematics', 'How can a changing acceleration predict a complete trajectory?'],
@@ -63,7 +64,7 @@ for (const [slug, course] of Object.entries(AP_COURSES)) {
   course.url = '#ap-physics/' + slug;
   course.units = course.units.map(([title, intro], index) => {
     const number = course.first + index;
-    // The algebra courses and C E&M use some of the same unit numbers.
+    // The algebra and calculus courses share unit numbers.
     // Use the bank path for data, keeping the printed number in every URL.
     const bank = course.bank === undefined ? null : course.bank + number;
     const questions = bank === null ? [] : AP_SETS[bank];

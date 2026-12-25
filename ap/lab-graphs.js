@@ -122,6 +122,51 @@
     pairs([1,2,3,4,5],[13,22,38,51,80].map(theta=>Math.sin(theta*Math.PI/180))),
     'A step of one order changes the sine by the wavelength divided by the grating spacing.');
 
+  // Physics C Mechanics. In the ramp and pivoted-rod experiments the
+  // measurements are read from the original grids rather than a table.
+  lab('rmc1-3',2,'Launch angle (°)','arcsin(gD / v₀²) (°)',
+    ticks(0,30,5),ticks(0,70,10),
+    pairs([2,10,18,24,30],[.335,.690,1.070,1.320,1.520].map(d=>Math.asin(9.8*d/square(4.1))*180/Math.PI)),
+    'Both angles use degrees. The slope is closer to two than to one, which supports the double-angle model.');
+  lab('bmc2-60',4,'sin θ','Acceleration (m/s²)',ticks(0,.5,.1),ticks(0,6,1),
+    pairs([.087,.166,.25,.35,.5],[1.46,2.64,2.94,3.82,5.92]),
+    'The intercept measures acceleration on level ground. The slope estimates the gravitational acceleration.');
+  lab('rmc2-3',3,'Extension cubed (m³)','Force (N)',ticks(0,.15,.03),ticks(0,.4,.1),
+    pairs([.197,.341,.429,.517].map(x=>x**3),[.03,.09,.21,.33]),
+    'The slope gives the coefficient of the cubic term. A small intercept helps check the model.');
+  lab('rmc3-3',3,'Reciprocal mass (kg⁻¹)','Final position (m)',ticks(0,20,4),ticks(0,4.5,.9),
+    pairs([.05,.08,.1,.2,.35].map(inverse),[4.11,2.357,1.84,1.325,.776]),
+    'The horizontal travel starts at the launcher. Its starting coordinate appears as the vertical intercept.');
+  lab('rmc4-3',3,'Initial speed squared (m²/s²)','Sum of final speeds squared (m²/s²)',
+    ticks(0,100,20),ticks(0,70,10),
+    [[2,.47,1.68],[4,.89,3.41],[6,1.20,4.90],[8,1.62,6.38],[10,1.59,7.89]]
+      .map(([v,u,w])=>[square(v),square(u)+square(w)]),
+    'The carts have equal mass. The slope estimates the fraction of kinetic energy retained after impact.');
+  lab('bmc5-50',3,'Rod length (m)','Speed squared (m²/s²)',ticks(0,1.5,.25),ticks(0,45,9),
+    pairs([.25,.5,.75,1,1.25,1.5],[2.7,3.8,4.6,5.2,5.8,6.3].map(square)),
+    'The tip moves faster on a longer rod. Divide the slope by three to estimate g.');
+  lab('rmc5-3',3,'Number of spokes','Time for eight turns, squared (s²)',
+    ticks(0,8,2),ticks(0,300,60),pairs([2,4,6,8],[10.8,12.9,15.2,16.5].map(square)),
+    'Extrapolate to zero spokes. The intercept measures the contribution of the wheel alone.');
+  lab('rmc6-3',3,'Launch offset y (m)','Angular speed (rad/s)',ticks(0,.18,.03),ticks(0,2.5,.5),
+    pairs([.160,.110,.065,.015],[2.244,1.428,.924,.205]),
+    'The offset changes the incoming angular momentum while the final rotational inertia stays fixed.');
+  lab('bmc7-6',2,'Disk inertia (kg·m²)','Period squared (s²)',ticks(0,.10,.02),ticks(0,14,2),
+    pairs([.025,.036,.049,.064,.081],[5,7.2,8.7,11.1,12.9]),
+    'The rod contributes inertia even when the disk is removed. Let the fitted line cross above zero.');
+  lab('bmc7-43',3,'Square root of extension (√m)','Restoring force (N)',ticks(0,.40,.08),ticks(0,18,3),
+    pairs([.021,.034,.053,.075,.092,.123].map(Math.sqrt),[6,8,10,12,14,16]),
+    'Taking the square root of each measured extension makes the slope equal to k.');
+  lab('bmc7-57',1,'Pivot distance squared, d² (m²)','T²d (s²·m)',ticks(0,.30,.05),ticks(0,1.6,.4),
+    pairs([.01,.04,.09,.16,.21,.25],[.29,.50,.75,1,1.2,1.42]),
+    'These coordinates are approximate readings from the printed grid. The intercept depends on rod length.');
+  lab('bmc7-73',3,'Rod length (m)','Period squared (s²)',ticks(0,2.5,.5),ticks(0,7,1),
+    pairs([.5,1,1.5,2,2.5],[1.2,1.6,2,2.3,2.6].map(square)),
+    'The pivot stays one third of the way along each rod. The fitted line passes close to the origin.');
+  lab('rmc7-3',3,'String length (m)','Period squared (s²)',ticks(0,.5,.1),ticks(0,8,2),
+    pairs([.48,.35,.2,.1,.05],[27.2,24.1,18.3,13.3,10.1].map(t=>square(t/10))),
+    'Divide the time for ten oscillations by ten before squaring. The slope gives 4π² divided by local gravity.');
+
   // Physics C E&M. The sphere and cylinder trials supply plotted points,
   // so their coordinates are read to the precision of the printed grid.
   lab('fem8-14',0,'Inverse separation squared (m⁻²)','Balance reading (μN)',

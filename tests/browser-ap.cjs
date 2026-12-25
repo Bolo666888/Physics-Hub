@@ -174,6 +174,61 @@ async function checkPracticeProgress(page,visit) {
   await page.click('.source-guide summary');
   assert.match(await page.textContent('.source-guide .given-data'),/corrected result is B/);
   console.log('E&M search, part filters, shared exam marks, bookmarks and corrected key passed');
+
+  await visit('ap-physics');
+  assert.match(await page.textContent('[data-course=mechanics] .course-stats'),/985 questions/);
+  await page.click('.search-trigger');
+  await page.fill('#query','物理C力学题库');
+  await page.click('#results a[href="#ap-physics/mechanics"]');
+  await page.waitForSelector('.units');
+  assert.equal(await page.locator('.unit-link').count(),7);
+  await page.click('.unit-link a[href="#ap-physics/mechanics/6"]');
+  await page.click('.study-tabs a:nth-child(2)');
+  await page.waitForSelector('.problem .reveal');
+  assert.equal(await count(),'0 of 106 complete');
+  await page.selectOption('#filters [name=category]','local');
+  assert.equal(await count(),'0 of 93 complete');
+  await page.selectOption('#filters [name=category]','review');
+  assert.equal(await count(),'0 of 13 complete');
+  assert.equal(await page.textContent('.problem h2'),'Question bank · MCQ 8');
+  assert.match(await page.getAttribute('.related-lesson','href'),/^#ap-physics\/mechanics\/5\//);
+  await answer('D').click();
+  await grade(true);
+  await jump('mechanics/5/practice/bmc5-38');
+  assert.equal(await mark(),'complete');
+  await jump('physics-1/5/practice/b5-38');
+  assert.equal(await mark(),'');
+  await jump('mechanics/7/practice');
+  await page.check('#filters [name=unique]');
+  assert.equal(await count(),'0 of 97 complete');
+  await page.selectOption('#filters [name=source]','Practice exam');
+  await page.selectOption('#filters [name=kind]','FRQ');
+  assert.equal(await count(),'0 of 2 complete');
+  await page.fill('#filters [name=words]','#3');
+  assert.equal(await page.textContent('.problem h2'),'Practice exam · FRQ 3');
+  await page.click('.question-head .save');
+  await page.click('.reveal');
+  await page.click('.slope summary');
+  assert.match(await page.textContent('.slope div'),/48\.84/);
+  await self.click();
+  await jump('mechanics/7/practice/bmc7-43');
+  assert.equal(await mark(),'complete');
+  await page.click('.reveal');
+  assert.equal(await page.locator('.slope-triangle').count(),1);
+  await page.click('#navigation a[href="#bookmarks"]');
+  await page.click('#saved a[href="#ap-physics/mechanics/7/practice/wmc-3"]');
+  await page.waitForSelector('.problem .reveal');
+  await closed();
+  assert.equal(await mark(),'complete');
+  await jump('mechanics/7/practice/cmc7-18');
+  await answer('A').click();
+  await grade(false);
+  await answer('B').click();
+  await grade(true);
+  await page.click('.reveal');
+  await page.click('.source-guide summary');
+  assert.match(await page.textContent('.source-guide .given-data'),/ratios of B to D/);
+  console.log('Mechanics search, cross-unit reviews, shared exam marks and corrected key passed');
   console.log('Practice grading, retries, filtered progress, shared questions and self-assessment passed');
 }
 
@@ -704,8 +759,8 @@ async function checkPracticeProgress(page,visit) {
       console.log(width+'px',course,'unit',unit,'questions',result.questions,'guide sheets',result.guides,'issues',result.bad.length,...result.bad.slice(0,5));
     }
     assert.equal(thirdParty.size,0,'Off-site requests '+[...thirdParty]);
-    assert.equal(stats.linked,138*widths.length);
-    if(!quick)assert.equal(stats.questions,3828*widths.length);
+    assert.equal(stats.linked,184*widths.length);
+    if(!quick)assert.equal(stats.questions,4813*widths.length);
     console.log('Inspected',stats,'errors',errors.length);
     if(errors.length)throw Error(errors.slice(0,60).join('\n'));
   } finally {

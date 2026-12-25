@@ -14,6 +14,7 @@ run('electricity-models');
 run('solution-figures');
 run('lab-graphs');
 run('mechanics-sketches');
+run('mc-sketches');
 run('thermo-sketches');
 run('field-sketches');
 run('circuit-sketches');
@@ -26,7 +27,7 @@ const topics = vm.runInContext('AP_TOPICS',scope);
 const repeats = vm.runInContext('AP_REPEATS',scope);
 const byCourse = {
   'physics-1': [8,50,1195], 'physics-2':[7,49,1692],
-  mechanics:[7,46,0], electricity:[6,39,941]
+  mechanics:[7,46,985], electricity:[6,39,941]
 };
 const totals = {mcq:0,frq:0,two:0,guides:0};
 const records = new Map(), locations = new Map();
@@ -91,7 +92,8 @@ for(const c of courses) {
   let lessons=0, questions=0, missing=0;
   for(const u of c.units) {
     unique(u.url);
-    const reviewCount = c.level === 'Algebra' ? {4:77,6:10,9:1,10:3,14:2}[u.number] || 0 : 0;
+    const reviewCount = c.level === 'Algebra' ? {4:77,6:10,9:1,10:3,14:2}[u.number] || 0 :
+      c.slug === 'mechanics' && u.number === 6 ? 13 : 0;
     assert.equal(u.reviews.size,reviewCount,u.url+' review count');
     assert(u.lessons.length>=4,u.url);
     for(const l of u.lessons) {
@@ -191,7 +193,7 @@ for(const c of courses) {
   assert.deepEqual([c.units.length,lessons,questions],byCourse[c.slug],c.title);
   console.log(c.title,c.units.length,'units',lessons,'lessons',questions,'bank questions',missing,'missing explanations');
 }
-assert.deepEqual(totals,{mcq:3446,frq:382,two:19,guides:2002});
+assert.deepEqual(totals,{mcq:4363,frq:450,two:19,guides:2710});
 assert.equal(Object.keys(topics).length,ids.size);
 for(const [id,q] of records) {
   checkReading(id,q);
@@ -199,7 +201,7 @@ for(const [id,q] of records) {
   // should still be reachable from each of its linked topic lessons.
   for(const lesson of [...topics[id],...(q.topics||[])]) {
     const number=parseInt(lesson,10);
-    const prefix=locations.get(id).startsWith('em/')?'em/':'';
+    const prefix=locations.get(id).replace(/\d+$/,'');
     const entries=scope.window.apUnitData[prefix+number];
     assert(Object.keys(entries).some(k=>topics[k].includes(lesson) &&
       (entries[k].ref||k)===(q.ref||id)),id+' unreachable from lesson '+lesson);
@@ -211,8 +213,8 @@ for(const [id,q] of records) {
     assert.deepEqual(q.reading,records.get(q.ref).reading,'Mismatched reading '+id);
   }
 }
-assert.equal(copies,710);
-assert.equal(Object.keys(repeats).length,552);
+assert.equal(copies,766);
+assert.equal(Object.keys(repeats).length,595);
 // A mark follows the problem across lesson filters, duplicate worksheets
 // and review units. Every shared mark must refer to the same task and key.
 const progressId = id => {
@@ -241,6 +243,25 @@ assert.equal(examples.size,184);
 console.log(examples.size,'guided examples with hints,',helpTopics.size,'math refreshers');
 console.log(records.size,'reading views,',crops,'diagram crops,',records.size-copies,'distinct worked solutions');
 assert.equal(records.get('b15.8-4').key,'D');
+// Mechanics has 13 cross-unit review placements. The exam repeats all
+// 40 MCQs and its first three FRQs. Its final chain problem is unique.
+const mechanics = [...records.keys()].filter(id => locations.get(id).startsWith('mc/'));
+assert.equal(new Set(mechanics.map(progressId)).size,929);
+assert.equal(mechanics.filter(id=>id.startsWith('bmc')).length,775);
+assert.equal(mechanics.filter(id=>id.startsWith('cmc')).length,138);
+assert.equal(mechanics.filter(id=>id.startsWith('rmc')).length,28);
+assert.equal(mechanics.filter(id=>!records.get(id).key).length,68);
+assert.equal(mechanics.filter(id=>records.get(id).guide).length,708);
+for(let n=1;n<=40;n++)assert.match(progressId('emc-'+n),/^bmc/);
+for(let n=1;n<=3;n++)assert.match(progressId('wmc-'+n),/^bmc/);
+assert.equal(progressId('emc-32'),'bmc3-111');
+assert.equal(progressId('wmc-4'),'wmc-4');
+assert.equal(locations.get('wmc-4'),'mc/3');
+assert.equal(records.get('bmc2-5').reading.art.length,6);
+for(const [id,key] of Object.entries({'bmc2-3':'D','cmc7-18':'B'})) {
+  assert.equal(records.get(id).key,key,id+' verified key');
+  assert(records.get(id).guideNote,id+' missing explanation of source discrepancy');
+}
 // Keep numbered placements and progress identities separate. The supplied
 // E&M exam draws from multiple units and repeats 40 bank questions.
 const em = [...records.keys()].filter(id => locations.get(id).startsWith('em/'));
@@ -267,9 +288,9 @@ for(const key of drawings.keys()) {
   assert(!/NaN|undefined|Infinity|https?:/.test(markup),key+' invalid markup');
   if(markup.includes('slope-triangle'))charts++;
 }
-assert.equal(charts,36);
+assert.equal(charts,49);
 console.log(drawings.keys().length,'illustrated solution steps, including',charts,'experimental fits');
 console.log(totals);
-assert.equal(ids.size,3828);
+assert.equal(ids.size,4813);
 console.log(expressions,'math expressions,',figures.size,'interactive figures,',problems,'issues');
 assert.equal(problems,0);
