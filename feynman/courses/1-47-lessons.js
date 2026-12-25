@@ -351,7 +351,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Investigation 5 - Measuring sound speed by time of flight"
    },
    {
-    "body": "<p><b>Problem.</b> Microphones are <i>1.500 m</i> apart and pulse delay is <i>4.37 ms</i>. Estimate speed. If distance uncertainty is <i>2 mm</i> and timing uncertainty <i>0.01 ms</i>, estimate fractional uncertainty by quadrature.</p><p><b>Solution.</b></p><span class=\"fl-display\">c_s=\\frac{1.500}{0.00437}=343.2\\ \\mathrm{m\\,s^{-1}}</span><p>The fractional uncertainty is</p><span class=\"fl-display\">\\sqrt{\\left(\\frac{0.002}{1.500}\\right)^2+\\left(\\frac{0.00001}{0.00437}\\right)^2}=0.00265</span><p>or <i>0.265</i> percent. The absolute uncertainty is about <i>0.91 m s<sup>−1</sup></i>.</p>",
+    "body": "<p><b>Problem.</b> Microphones are <i>1.500 m</i> apart and pulse delay is <i>4.37 ms</i>. Estimate speed. If distance uncertainty is <i>2 mm</i> and timing uncertainty <i>0.01 ms</i>, estimate fractional uncertainty by quadrature.</p><p><b>Solution.</b> Assume the pulse travels along the line between the microphones. The delay is the travel time for the additional distance between them. Express the delay in seconds and calculate <span class=\"fl-inline\">c_s=d/t</span>.</p><span class=\"fl-display\">c_s=\\frac{1.500}{0.00437}=343.2\\ \\mathrm{m\\,s^{-1}}</span><p>For small independent errors, the relative variances in a quotient add. Use <span class=\"fl-inline\">\\sigma_d=0.002\\,\\mathrm m</span> and <span class=\"fl-inline\">\\sigma_t=0.00001\\,\\mathrm s</span>. The fractional standard uncertainty is</p><span class=\"fl-display\">\\sqrt{\\left(\\frac{0.002}{1.500}\\right)^2+\\left(\\frac{0.00001}{0.00437}\\right)^2}=0.00265</span><p>This is <span class=\"fl-inline\">0.265\\%</span>. Multiplying by the measured speed gives about <span class=\"fl-inline\">0.91\\,\\mathrm{m/s}</span>. The timing term is larger than the distance term, so improving the timing would have the greater effect here.</p>",
     "heading": "Worked Example 25 - Time-of-flight measurement",
     "kind": "example"
    },
@@ -369,7 +369,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Investigation 7 - Why density \"cancels\" without disappearing"
    },
    {
-    "body": "<p><b>Problem.</b> Fluid A has <i>B<sub>A</sub>=1.5 GPa</i>, <i>ρ<sub>A</sub>=900 kg m<sup>−3</sup></i>. Fluid B has <i>B<sub>B</sub>=2.4 GPa</i>, <i>ρ<sub>B</sub>=1200 kg m<sup>−3</sup></i>. Compare speeds.</p><p><b>Solution.</b></p><span class=\"fl-display\">c_A=\\sqrt{1.5\\times10^9/900}=1291\\ \\mathrm{m\\,s^{-1}}</span><span class=\"fl-display\">c_B=\\sqrt{2.4\\times10^9/1200}=1414\\ \\mathrm{m\\,s^{-1}}</span><p>Fluid B is denser but sufficiently stiffer that sound is faster.</p>",
+    "body": "<p><b>Problem.</b> Fluid A has <i>B<sub>A</sub>=1.5 GPa</i>, <i>ρ<sub>A</sub>=900 kg m<sup>−3</sup></i>. Fluid B has <i>B<sub>B</sub>=2.4 GPa</i>, <i>ρ<sub>B</sub>=1200 kg m<sup>−3</sup></i>. Compare speeds.</p><p><b>Solution.</b> Divide each adiabatic bulk modulus by the corresponding density before taking the square root. Convert the moduli from gigapascals to pascals so each ratio is in square meters per second squared.</p><span class=\"fl-display\">c_A=\\sqrt{1.5\\times10^9/900}=1291\\ \\mathrm{m\\,s^{-1}}</span><span class=\"fl-display\">c_B=\\sqrt{2.4\\times10^9/1200}=1414\\ \\mathrm{m\\,s^{-1}}</span><p>From A to B the stiffness increases by a factor of <span class=\"fl-inline\">1.6</span> and the density by a factor of <span class=\"fl-inline\">4/3</span>. Thus <span class=\"fl-inline\">c_B/c_A=\\sqrt{1.2}\\approx1.095</span>. Fluid B carries the wave about <span class=\"fl-inline\">9.5\\%</span> faster despite its greater density.</p>",
     "heading": "Worked Example 27 - Comparing two fluids",
     "kind": "example"
    },
@@ -388,7 +388,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Investigation 9 - Phase speed and group speed"
    },
    {
-    "body": "<p><b>Problem.</b> A hypothetical medium has <i>ω=ak<sup>2</sup></i>. Find phase and group speeds.</p><p><b>Solution.</b></p><span class=\"fl-display\">v_p=ak,\\quad  v_g=2ak=2v_p</span><p>Different wave numbers travel with different speeds, so an arbitrary pulse will not retain the simple shape <i>f(x-vt)</i>.</p>",
+    "body": "<p><b>Problem.</b> A hypothetical medium has dispersion relation <span class=\"fl-inline\">\\omega=ak^2</span> with <span class=\"fl-inline\">a&gt;0</span>. For <span class=\"fl-inline\">k&gt;0</span>, find the phase and group speeds.</p><p><b>Solution.</b> Follow one crest of a single sinusoid to get <span class=\"fl-inline\">v_p=\\omega/k</span>. For the envelope of a narrow band of nearby wavenumbers use the slope <span class=\"fl-inline\">v_g=d\\omega/dk</span>. Divide the quadratic by <span class=\"fl-inline\">k</span> in the first case and differentiate it in the second.</p><span class=\"fl-display\">v_p=ak,\\quad  v_g=2ak=2v_p</span><p>Here the envelope moves twice as fast as a crest at the central wavenumber. Because the group speed itself varies with <span class=\"fl-inline\">k</span>, a packet containing a range of wavenumbers generally spreads.</p>",
     "heading": "Worked Example 28 - A dispersive comparison",
     "kind": "example"
    },
@@ -451,7 +451,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Investigation 17 - Energy density balance"
    },
    {
-    "body": "<p><b>Problem.</b> For <i>P<sub>rms</sub>=0.0632 Pa</i>, <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i>, and <i>c<sub>s</sub>=343 m s<sup>−1</sup></i>, find average acoustic energy density.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\langle u\\rangle=\\frac{(0.0632)^2}{(1.20)(343)^2}=2.83\\times10^{-8}\\ \\mathrm{J\\,m^{-3}}</span><p>Multiplying by <i>343 m s<sup>−1</sup></i> gives intensity <i>9.70×10<sup>−6</sup> W m<sup>−2</sup></i>, a useful independent check.</p>",
+    "body": "<p><b>Problem.</b> For <i>P<sub>rms</sub>=0.0632 Pa</i>, <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i>, and <i>c<sub>s</sub>=343 m s<sup>−1</sup></i>, find average acoustic energy density.</p><p><b>Solution.</b> In a traveling plane wave, the mean energy crossing a unit area per second equals the mean energy per volume multiplied by <span class=\"fl-inline\">c_s</span>. Thus <span class=\"fl-inline\">\\langle u\\rangle=I/c_s</span>. Substitution of <span class=\"fl-inline\">I=P_{\\rm rms}^2/(\\rho_0c_s)</span> supplies the second factor of <span class=\"fl-inline\">c_s</span> in the denominator.</p><span class=\"fl-display\">\\langle u\\rangle=\\frac{(0.0632)^2}{(1.20)(343)^2}=2.83\\times10^{-8}\\ \\mathrm{J\\,m^{-3}}</span><p>Multiplying by <span class=\"fl-inline\">343\\,\\mathrm{m/s}</span> recovers <span class=\"fl-inline\">9.70\\times10^{-6}\\,\\mathrm{W/m^2}</span>. A pure standing wave can store energy even with zero net average flux, so that last conversion depends on the traveling-wave assumption.</p>",
     "heading": "Worked Example 33 - Acoustic energy density",
     "kind": "example"
    },
@@ -464,7 +464,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Investigation 19 - A frequency-wavelength map"
    },
    {
-    "body": "<p><b>Problem.</b> A <i>680 Hz</i> tone travels at <i>340 m s<sup>−1</sup></i>. Find <i>λ</i>, <i>ω</i>, and <i>k</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\lambda =\\frac{340}{680}=0.500\\ \\mathrm m</span><span class=\"fl-display\">\\omega =2\\pi(680)=4.27\\times10^3\\ \\mathrm{rad\\,s^{-1}}</span><span class=\"fl-display\">k=\\frac{2\\pi}{0.500}=12.57\\ \\mathrm{rad\\,m^{-1}}</span><p>Then <i>ω/k=340 m s<sup>−1</sup></i>, closing the conversion.</p>",
+    "body": "<p><b>Problem.</b> A <i>680 Hz</i> tone travels at <i>340 m s<sup>−1</sup></i>. Find <i>λ</i>, <i>ω</i>, and <i>k</i>.</p><p><b>Solution.</b> First find the distance traveled in one period. Divide the propagation speed by the number of cycles per second.</p><span class=\"fl-display\">\\lambda =\\frac{340}{680}=0.500\\ \\mathrm m</span><p>One cycle corresponds to <span class=\"fl-inline\">2\\pi</span> radians. The angular frequency measures phase change per second.</p><span class=\"fl-display\">\\omega =2\\pi(680)=4.27\\times10^3\\ \\mathrm{rad\\,s^{-1}}</span><p>The wavenumber measures phase change per meter, with a full cycle in one wavelength.</p><span class=\"fl-display\">k=\\frac{2\\pi}{0.500}=12.57\\ \\mathrm{rad\\,m^{-1}}</span><p>The ratio <span class=\"fl-inline\">\\omega/k</span> returns <span class=\"fl-inline\">340\\,\\mathrm{m/s}</span>. Dividing angular frequency by ordinary spatial frequency instead would leave an extra factor of <span class=\"fl-inline\">2\\pi</span>.</p>",
     "heading": "Worked Example 34 - Complete wave conversion",
     "kind": "example"
    },

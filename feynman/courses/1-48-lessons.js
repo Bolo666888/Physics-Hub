@@ -69,7 +69,7 @@ Feynman.add('1-48', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> An AM envelope has maximum amplitude <i>9.0 V</i> and minimum amplitude <i>3.0 V</i>. Find <i>A<sub>c</sub></i> and <i>m</i>.</p><p><b>Solution.</b> From <i>A<sub>max</sub>=A<sub>c</sub>(1+m)</i> and <i>A<sub>min</sub>=A<sub>c</sub>(1-m)</i>,</p><span class=\"fl-display\">A_c=\\frac{A_{\\max}+A_{\\min}}2=6.0\\ \\mathrm V</span><span class=\"fl-display\">m=\\frac{A_{\\max}-A_{\\min}}{A_{\\max}+A_{\\min}}=\\frac{6.0}{12.0}=0.500</span><p><b>Check.</b> The predicted bounds are <i>6(1.5)=9</i> and <i>6(0.5)=3</i> volts.</p>",
+    "body": "<p><b>Problem.</b> An AM envelope has maximum amplitude <i>9.0 V</i> and minimum amplitude <i>3.0 V</i>. Find <i>A<sub>c</sub></i> and <i>m</i>.</p><p><b>Solution.</b> For ordinary amplitude modulation without overmodulation, the envelope extremes are <span class=\"fl-inline\">A_c(1+m)</span> and <span class=\"fl-inline\">A_c(1-m)</span>. Adding them cancels the modulation terms and gives twice the carrier amplitude.</p><span class=\"fl-display\">A_c=\\frac{A_{\\max}+A_{\\min}}2=6.0\\ \\mathrm V</span><p>Subtracting the extremes gives <span class=\"fl-inline\">2A_c m</span>. Divide this difference by their sum to eliminate <span class=\"fl-inline\">A_c</span>.</p><span class=\"fl-display\">m=\\frac{A_{\\max}-A_{\\min}}{A_{\\max}+A_{\\min}}=\\frac{6.0}{12.0}=0.500</span><p>The envelope swings by half the carrier amplitude on either side of its center. Substitution gives <span class=\"fl-inline\">6(1+0.5)=9</span> and <span class=\"fl-inline\">6(1-0.5)=3</span> volts, matching the measured bounds.</p>",
     "heading": "Worked Example 5 - Modulation depth from an oscilloscope",
     "kind": "example"
    },
