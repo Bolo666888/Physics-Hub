@@ -490,17 +490,17 @@ Feynman.add('2-30', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Compare coherent plane shear with dislocation glide.</p><p><b>Plan.</b> Count how many bonds cross barriers simultaneously.</p><p><b>Solution.</b> Coherent shear moves an entire row together; a moving dislocation rearranges only a small core region sequentially, greatly lowering required stress.</p><p><b>Interpretation.</b> Plastic deformation is collective but localized.</p><p><b>Verification.</b> The final lattice translation can be the same in both pictures.</p><p><b>Extension.</b> Explain why obstacles strengthen.</p>",
+    "body": "<p><b>Problem.</b> Compare shifting a whole atomic plane coherently with moving a dislocation across the same plane. Why can obstacles strengthen the crystal?</p><p><b>Solution.</b> In coherent shear many bonds cross their energy barriers at once. During glide only atoms near the moving core need rearrange at a given instant. Once the defect sweeps the plane, both routes can leave the same permanent shift <span class=\"fl-inline\">b</span>.</p><p>For a line segment of length <span class=\"fl-inline\">L</span> moving a distance <span class=\"fl-inline\">s</span> under resolved shear stress <span class=\"fl-inline\">\\tau</span>, the slipped area is <span class=\"fl-inline\">Ls</span>. The stress does work</p><span class=\"fl-display\">W=\\tau(Ls)b,\\qquad F=\\frac{W}{s}=\\tau bL.</span><p><b>Check.</b> An obstacle requiring force <span class=\"fl-inline\">F_*</span> to release that segment needs a stress of order <span class=\"fl-inline\">F_* /(bL)</span>. Pinning therefore raises the stress required for continuing glide.</p>",
     "heading": "Worked Example 8 - Why dislocations soften perfect slip",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Explain why bending copper repeatedly hardens it and heating can soften it.</p><p><b>Plan.</b> Track dislocation density and mobility.</p><p><b>Solution.</b> Cold work creates and entangles dislocations, impeding further glide; annealing enables recovery and recrystallization that reduce stored defect structure.</p><p><b>Interpretation.</b> Strength depends on defect mobility, not merely defect count.</p><p><b>Verification.</b> The trend depends on adequate annealing temperature and time.</p><p><b>Extension.</b> Compare solid-solution hardening.</p>",
+    "body": "<p><b>Problem.</b> Why does repeatedly bending copper harden it, and how can heating soften it? Compare this with solid-solution hardening.</p><p><b>Solution.</b> Plastic bends multiply dislocations. Intersections and tangles shorten their free glide distances, so another permanent bend requires greater applied stress. A suitable anneal allows rearrangement and annihilation of defects during recovery. Recrystallization can replace strained regions with new grains of low dislocation density.</p><p><b>Check.</b> Raising the temperature briefly need not produce complete recovery or recrystallization. The time and temperature matter. In solid-solution hardening, strain fields around solute atoms impede glide even when the dislocation density is low.</p>",
     "heading": "Worked Example 9 - Work hardening and annealing",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Explain why a spiral surface step can persist.</p><p><b>Plan.</b> Follow one circuit around the screw core.</p><p><b>Solution.</b> The surface height changes by the screw component of the Burgers vector, so the ledge winds around the core and remains as growth advances.</p><p><b>Interpretation.</b> A defect removes repeated two-dimensional nucleation barriers.</p><p><b>Verification.</b> A spiral hillock is a possible signature.</p><p><b>Extension.</b> Describe growth at high supersaturation without a screw source.</p>",
+    "body": "<p><b>Problem.</b> Why can a spiral surface step persist at a screw dislocation? Estimate the growth over 100 turns for a single step <span class=\"fl-inline\">0.25\\,\\mathrm{nm}</span> high.</p><p><b>Solution.</b> A circuit around the core changes the surface height by the normal component of the Burgers vector. The ledge winds around the core, so each turn leaves a new attachment step. At a fixed point one passage adds height <span class=\"fl-inline\">h</span>.</p><span class=\"fl-display\">\\Delta H=Nh=100(0.25\\,\\mathrm{nm})=25\\,\\mathrm{nm}.</span><p><b>Check.</b> If the step passes twice per second, the normal growth rate is <span class=\"fl-inline\">h\\nu=0.50\\,\\mathrm{nm/s}</span>. At high supersaturation, two-dimensional islands can also nucleate on terraces and supply new steps without a screw source.</p>",
     "heading": "Worked Example 10 - Screw-dislocation growth",
     "kind": "example"
    },
@@ -532,13 +532,13 @@ Feynman.add('2-30', 'lessons', [
     "body": "<p><b>Question.</b> Do dislocations necessarily weaken metals?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Mobile dislocations enable yielding, but impurities and other defects that impede their motion can strengthen a metal.</p>"
+    "answer": "<p><b>Answer.</b> Mobile dislocations let slip advance at lower stress than simultaneous plane shear. Dislocations that obstruct one another, or are pinned by solutes, require greater stress to move. Mobility determines how readily the metal yields.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can a screw dislocation accelerate crystal growth?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It supplies a persistent surface step with favorable attachment sites.</p>"
+    "answer": "<p><b>Answer.</b> A screw dislocation intersecting the surface can supply a ledge that winds around its core. Atoms can keep joining the step without having to nucleate a new island after every layer.</p>"
    }
   ]
  },
