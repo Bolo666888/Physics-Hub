@@ -99,90 +99,98 @@ Feynman.add('2-19', 'practice', {
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>Which statement about variation of a velocity-dependent Lagrangian is correct?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">L(q,\\dot q,t)</span> and <span class=\"fl-inline\">q_\\epsilon=q+\\epsilon\\eta</span>, which expression is the coefficient of <span class=\"fl-inline\">\\epsilon</span> in the Lagrangian? Subscripts denote partial derivatives.</p>",
    "choices": [
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "Both <i>∂ L/∂ q</i> and <i>∂ L/∂(d(q)/dt)</i> must vanish separately on every physical path.",
-    "The linearized integrand contains both <i>(∂ L/∂ q)η</i> and <i>(∂ L/∂(d(q)/dt))(d(η)/dt)</i>."
-   ]
+    "<span class=\"fl-inline\">L_q\\eta</span>",
+    "<span class=\"fl-inline\">L_{\\dot q}\\dot\\eta</span>",
+    "<span class=\"fl-inline\">L_q\\dot\\eta+L_{\\dot q}\\eta</span>",
+    "<span class=\"fl-inline\">L_q\\eta+L_{\\dot q}\\dot\\eta</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The linearized integrand contains both <i>(∂ L/∂ q)η</i> and <i>(∂ L/∂(d(q)/dt))(d(η)/dt)</i>.</p>",
+   "prompt": "<p>A student tries to vary <span class=\"fl-inline\">\\eta(t)</span> and <span class=\"fl-inline\">\\dot\\eta(t)</span> independently throughout the interval. Why should the velocity term be integrated by parts instead?</p>",
    "choices": [
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "Integration by parts is needed because <i>η</i> and <i>(d(η)/dt)</i> are not independent.",
-    "Both <i>∂ L/∂ q</i> and <i>∂ L/∂(d(q)/dt)</i> must vanish separately on every physical path.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths."
-   ]
+    "The operation sets every endpoint momentum to zero.",
+    "The two functions are linked by differentiation.",
+    "Both partial derivatives of <span class=\"fl-inline\">L</span> already vanish on the path.",
+    "Integration by parts changes stationarity into a minimum."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>Which statement about integration by parts is correct?</p>",
+   "prompt": "<p>Write <span class=\"fl-inline\">B=[p\\eta]_{t_1}^{t_2}</span> and <span class=\"fl-inline\">J=\\int_{t_1}^{t_2}\\dot p\\,\\eta\\,dt</span>. Before imposing boundary conditions, what is <span class=\"fl-inline\">\\int_{t_1}^{t_2}p\\dot\\eta\\,dt</span>?</p>",
    "choices": [
-    "Integration by parts proves that momentum vanishes at both endpoints.",
-    "The term <i>∫ p(d(η)/dt) dt</i> becomes <span class=\"fl-inline\">[p\\eta]_{t_1}^{t_2}</span><i>-∫(d(p)/dt) η dt</i>.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "<span class=\"fl-inline\">B+J</span>",
+    "<span class=\"fl-inline\">B-J</span>",
+    "<span class=\"fl-inline\">-B-J</span>",
+    "<span class=\"fl-inline\">-J</span> in all cases"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The term <i>∫ p(d(η)/dt) dt</i> becomes <span class=\"fl-inline\">[p\\eta]_{t_1}^{t_2}</span><i>-∫(d(p)/dt) η dt</i>.</p>",
+   "prompt": "<p>Positions at both endpoint times are held fixed. What eliminates <span class=\"fl-inline\">[p\\eta]_{t_1}^{t_2}</span> in the action variation?</p>",
    "choices": [
-    "Integration by parts proves that momentum vanishes at both endpoints.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "Fixed endpoint positions remove the bracketed term without forcing endpoint momentum to zero."
-   ]
+    "Both endpoint momenta have to vanish.",
+    "The momentum has to be constant along every path.",
+    "The endpoint velocity variations vanish by definition.",
+    "The endpoint position variations vanish."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>Which statement about the Euler-Lagrange equation is correct?</p>",
+   "prompt": "<p>Which local equation follows from stationarity of <span class=\"fl-inline\">\\int L(q,\\dot q,t)\\,dt</span> for all smooth fixed-endpoint variations? Subscripts denote partial derivatives.</p>",
    "choices": [
-    "Stationarity gives <i>∂ L/∂ q=∂ L/∂(d(q)/dt)=0</i> at each time.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "Stationarity gives <i>d(∂ L/∂(d(q)/dt))/dt-∂ L/∂ q=0</i>.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "<span class=\"fl-inline\">L_q=L_{\\dot q}=0</span>",
+    "<span class=\"fl-inline\">\\dfrac{d}{dt}L_{\\dot q}+L_q=0</span>",
+    "<span class=\"fl-inline\">\\dfrac{d}{dt}L_{\\dot q}-L_q=0</span>",
+    "<span class=\"fl-inline\">\\dfrac{d}{dt}L_q-L_{\\dot q}=0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-14",
    "page": 9,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Stationarity gives <i>d(∂ L/∂(d(q)/dt))/dt-∂ L/∂ q=0</i>.</p>",
+   "prompt": "<p>A smooth mechanical system has three independent generalized coordinates and a regular Lagrangian. How many Euler–Lagrange equations follow from varying the coordinates?</p>",
    "choices": [
-    "Stationarity gives <i>∂ L/∂ q=∂ L/∂(d(q)/dt)=0</i> at each time.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "There is one such equation for every independent generalized coordinate."
-   ]
+    "One, because the action is a scalar.",
+    "Two, one per endpoint.",
+    "Six, one per coordinate and velocity.",
+    "Three, one per independent coordinate."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>Which statement about the fundamental lemma is correct?</p>",
+   "prompt": "<p>A continuous function <span class=\"fl-inline\">R</span> satisfies <span class=\"fl-inline\">\\int R(t)\\eta(t)\\,dt=0</span> for every smooth test function supported strictly inside the time interval. Which conclusion does the fundamental lemma justify?</p>",
    "choices": [
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "If <i>∫ R(t)η(t)dt=0</i> for every smooth localized test function, then <i>R(t)=0</i> in the interior.",
-    "A zero average residual for one constant test function proves the residual vanishes pointwise."
-   ]
+    "<span class=\"fl-inline\">R</span> must be positive somewhere and negative elsewhere.",
+    "Only the average of <span class=\"fl-inline\">R</span> is constrained.",
+    "<span class=\"fl-inline\">R</span> vanishes throughout the interior.",
+    "<span class=\"fl-inline\">R</span> may be any constant."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: If <i>∫ R(t)η(t)dt=0</i> for every smooth localized test function, then <i>R(t)=0</i> in the interior.</p>",
+   "prompt": "<p>The residual <span class=\"fl-inline\">R(t)=t-1/2</span> has zero average on <span class=\"fl-inline\">[0,1]</span>. Which test will detect a nonzero first variation <span class=\"fl-inline\">\\int_0^1R\\eta\\,dt</span>?</p>",
    "choices": [
-    "A narrow bump can probe the sign of the residual near any chosen time.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "A zero average residual for one constant test function proves the residual vanishes pointwise."
-   ]
+    "A nonnegative, nonzero smooth bump supported in <span class=\"fl-inline\">(0.7,0.8)</span>.",
+    "<span class=\"fl-inline\">\\eta=t(1-t)</span>",
+    "<span class=\"fl-inline\">\\eta=\\sin(\\pi t)</span>",
+    "The zero variation."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-17",

@@ -82,42 +82,82 @@ Feynman.add('2-19', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 10,
-  "why": "<p>A path variation changes both coordinate and velocity in a linked way.</p>"
+  "why": "<p>Differentiating <span class=\"fl-inline\">q_\\epsilon=q+\\epsilon\\eta</span> with respect to time gives <span class=\"fl-inline\">\\dot q_\\epsilon=\\dot q+\\epsilon\\dot\\eta</span>. At fixed <span class=\"fl-inline\">t</span>, apply the chain rule to both arguments.</p><span class=\"fl-display\">\\left.\\frac{dL}{d\\epsilon}\\right|_0=L_q\\eta+L_{\\dot q}\\dot\\eta.</span><p>Each change multiplies the partial derivative with respect to its own argument.</p>",
+  "other": {
+   "A": "<p>A position change also changes velocity for a time-dependent perturbation. This drops the velocity term.</p>",
+   "B": "<p>This would suffice for a cyclic coordinate, but a general Lagrangian depends on position as well.</p>",
+   "C": "<p>The two variations have been interchanged. A change of velocity multiplies <span class=\"fl-inline\">L_{\\dot q}</span>.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A path variation changes both coordinate and velocity in a linked way.</p>"
+  "why": "<p>Once the function <span class=\"fl-inline\">\\eta(t)</span> has been chosen its derivative is fixed. For example, setting <span class=\"fl-inline\">\\eta</span> identically zero also eliminates <span class=\"fl-inline\">\\dot\\eta</span>. Integration by parts puts both interior contributions against the same arbitrary function and separates out the endpoint term.</p>",
+  "other": {
+   "A": "<p>Integration by parts displays a boundary contribution. Its value depends on the endpoint conditions.</p>",
+   "C": "<p>For a moving free particle <span class=\"fl-inline\">L_{\\dot q}=m\\dot q</span> need not vanish even on the stationary path.</p>",
+   "D": "<p>Rewriting the first variation preserves the stationarity condition. It supplies no second-order information.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The operation transfers the derivative from the arbitrary test function and exposes boundary data.</p>"
+  "why": "<p>Apply the product rule <span class=\"fl-inline\">d(p\\eta)/dt=\\dot p\\,\\eta+p\\dot\\eta</span>. Solve for the last term and integrate.</p><span class=\"fl-display\">\\int_{t_1}^{t_2}p\\dot\\eta\\,dt=[p\\eta]_{t_1}^{t_2}-\\int_{t_1}^{t_2}\\dot p\\,\\eta\\,dt.</span><p>The minus sign comes from moving the momentum derivative to the other side.</p>",
+  "other": {
+   "A": "<p>The product rule yields the sum of the two integrals equal to <span class=\"fl-inline\">B</span>. Isolating the required one subtracts <span class=\"fl-inline\">J</span>.</p>",
+   "C": "<p>The endpoint evaluation enters as upper minus lower, with no extra overall minus sign.</p>",
+   "D": "<p>This expression omits the bracket before any reason has been given for it to vanish.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The operation transfers the derivative from the arbitrary test function and exposes boundary data.</p>"
+  "why": "<p>Each endpoint product contains the variation of the endpoint position. Since <span class=\"fl-inline\">\\eta(t_1)=\\eta(t_2)=0</span>, both products vanish for any finite momenta. A free particle crossing a finite displacement provides an example with constant nonzero momentum.</p>",
+  "other": {
+   "A": "<p>A nonzero momentum can multiply a zero displacement at either end.</p>",
+   "B": "<p>Even a time-dependent momentum has zero endpoint products if each displacement vanishes.</p>",
+   "C": "<p>The bracket contains <span class=\"fl-inline\">\\eta</span>, and fixed position does not require its derivative to vanish.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The fundamental lemma converts the integral residual into a local differential equation.</p>"
+  "why": "<p>Once the endpoints are fixed, the variation reduces to</p><span class=\"fl-display\">\\delta S=\\int_{t_1}^{t_2}\\left(L_q-\\frac{d}{dt}L_{\\dot q}\\right)\\eta\\,dt.</span><p>Arbitrary smooth interior variations force the bracket to vanish pointwise for a smooth path. Rearranging gives the Euler–Lagrange equation.</p>",
+  "other": {
+   "A": "<p>The two partial derivatives enter one equation because the position and velocity variations are linked.</p>",
+   "B": "<p>This reverses the force sign. For <span class=\"fl-inline\">L=m\\dot q^2/2-V(q)</span> it would predict <span class=\"fl-inline\">m\\ddot q=+V'(q)</span>.</p>",
+   "D": "<p>Integration by parts transfers a time derivative to the velocity derivative <span class=\"fl-inline\">L_{\\dot q}</span>.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The fundamental lemma converts the integral residual into a local differential equation.</p>"
+  "why": "<p>Hold every coordinate but <span class=\"fl-inline\">q_i</span> fixed and vary only that coordinate. The resulting equation is</p><span class=\"fl-display\">\\frac{d}{dt}\\frac{\\partial L}{\\partial\\dot q_i}=\\frac{\\partial L}{\\partial q_i}.</span><p>Repeat for each independent coordinate. These equations can be coupled even though the variations can be chosen separately.</p>",
+  "other": {
+   "A": "<p>A scalar function can have several independent directional derivatives, one along each coordinate.</p>",
+   "B": "<p>Endpoints provide data for the solution. Their number does not count the interior equations of motion.</p>",
+   "C": "<p>Each velocity variation is already fixed by its corresponding coordinate variation.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Arbitrary local test functions supply much more information than one global average.</p>"
+  "why": "<p>If a continuous residual <span class=\"fl-inline\">R</span> were positive at some interior time, continuity would give an interval where it stays positive. A nonnegative smooth bump supported there would have <span class=\"fl-inline\">\\int R\\eta\\,dt&gt;0</span>. The same argument with reversed sign rules out a negative residual.</p>",
+  "other": {
+   "A": "<p>A sign change is unnecessary. A bump can isolate any interval of one sign, defeating cancellation elsewhere.</p>",
+   "B": "<p>Arbitrarily localized tests give much more information than a single integral over the whole interval.</p>",
+   "D": "<p>A nonzero constant times a bump with positive area has nonzero integral.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Arbitrary local test functions supply much more information than one global average.</p>"
+  "why": "<p>The unweighted integral of <span class=\"fl-inline\">R(t)=t-1/2</span> vanishes on <span class=\"fl-inline\">[0,1]</span> because the two halves cancel. Near <span class=\"fl-inline\">t=3/4</span>, however, the residual is positive. A nonnegative bump with nonzero area supported in that region gives a positive integral and detects the failure.</p>",
+  "other": {
+   "B": "<p>This shape is symmetric about <span class=\"fl-inline\">1/2</span>. Its product with the antisymmetric residual integrates to zero.</p>",
+   "C": "<p>This sine has the same value at <span class=\"fl-inline\">t</span> and <span class=\"fl-inline\">1-t</span>, so the weighted contributions on opposite sides cancel.</p>",
+   "D": "<p>The zero test yields zero for every residual and cannot discriminate between them.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "B",
