@@ -614,13 +614,15 @@ Feynman.add('1-22', 'practice', {
    "id": "FRQ-11",
    "page": 18,
    "title": "Successive roots construct a logarithm",
-   "prompt": "<p>Use base <i>10</i> and factors <i>10<sup>1/4</sup>=1.77828</i>, <i>10<sup>1/8</sup>=1.33352</i>, <i>10<sup>1/16</sup>=1.15478</i>, <i>10<sup>1/32</sup>=1.07461</i>, and <i>10<sup>1/64</sup>=1.03663</i> to approach <i>2</i>.</p><p><b>(a) (3 points)</b> Explain why factors have binary fractional exponent labels.</p><p><b>(b) (3 points)</b> Make include/exclude decisions through the <i>1/64</i> factor and record the running product.</p><p><b>(c) (3 points)</b> Give the resulting lower exponent approximation to <i>log<sub>10</sub>2</i> and compare with <i>0.30103</i>.</p><p><b>(d) (3 points)</b> Explain why continuing successive roots converges and how an upper bound could be maintained.</p>"
+   "prompt": "<p>Use base <i>10</i> and factors <i>10<sup>1/4</sup>=1.77828</i>, <i>10<sup>1/8</sup>=1.33352</i>, <i>10<sup>1/16</sup>=1.15478</i>, <i>10<sup>1/32</sup>=1.07461</i>, and <i>10<sup>1/64</sup>=1.03663</i> to approach <i>2</i>.</p><p><b>(a) (3 points)</b> Explain why factors have binary fractional exponent labels.</p><p><b>(b) (3 points)</b> Make include/exclude decisions through the <i>1/64</i> factor and record the running product.</p><p><b>(c) (3 points)</b> Give the resulting lower exponent approximation to <i>log<sub>10</sub>2</i> and compare with <i>0.30103</i>.</p><p><b>(d) (3 points)</b> Explain why continuing successive roots converges and how an upper bound could be maintained.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 18,
    "title": "Design a root/logarithm computation",
-   "prompt": "<p>You must compute <i>log<sub>10</sub>7</i> without a built-in logarithm, using square roots and multiplication.</p><p><b>(a) (3 points)</b> Describe the table of successive roots to generate.</p><p><b>(b) (3 points)</b> Give the binary include/exclude algorithm and its invariant.</p><p><b>(c) (3 points)</b> Define a stopping rule tied to exponent or product error.</p><p><b>(d) (3 points)</b> Identify rounding, overflow/underflow, and input-precision limitations and propose checks.</p>"
+   "prompt": "<p>You must compute <i>log<sub>10</sub>7</i> without a built-in logarithm, using square roots and multiplication.</p><p><b>(a) (3 points)</b> Describe the table of successive roots to generate.</p><p><b>(b) (3 points)</b> Give the binary include/exclude algorithm and its invariant.</p><p><b>(c) (3 points)</b> Define a stopping rule tied to exponent or product error.</p><p><b>(d) (3 points)</b> Identify rounding, overflow/underflow, and input-precision limitations and propose checks.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
