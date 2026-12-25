@@ -201,7 +201,8 @@ Feynman.add('3-11', 'practice', {
     "Their electric charges have opposite signs.",
     "They have visibly different tracks despite both being neutral.",
     "They cannot share any decay products."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
@@ -212,29 +213,32 @@ Feynman.add('3-11', 'practice', {
     "The normalized sum and difference of particle and antiparticle states.",
     "Two unnormalized identical sums.",
     "Any pair of nonorthogonal states."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
    "page": 7,
    "prompt": "<p>If <i>2A=</i>ℏ<i>(α-iβ)</i>, with <i>α</i> and <i>β</i> measured in inverse time, how does the affected amplitude vary?</p>",
    "choices": [
-    "<i>e<sup>+β t</sup></i>",
-    "<i>e<sup>−iβ t</sup>e<sup>−α t</sup></i>",
-    "<i>e<sup>−2β t</sup></i> as an amplitude",
-    "<i>e<sup>−iα t</sup>e<sup>−β t</sup></i>"
-   ]
+    "<span class=\"fl-inline\">e^{+\\beta t}</span>",
+    "<span class=\"fl-inline\">e^{-i\\beta t}e^{-\\alpha t}</span>",
+    "<span class=\"fl-inline\">e^{-2\\beta t}</span>",
+    "<span class=\"fl-inline\">e^{-i\\alpha t}e^{-\\beta t}</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>Why need reverse effective amplitudes not be complex conjugates in the reduced kaon model?</p>",
+   "prompt": "<p>Why can the reverse entries <span class=\"fl-inline\">H_{12}</span> and <span class=\"fl-inline\">H_{21}</span> in the effective neutral-kaon Hamiltonian fail to be complex conjugates?</p>",
    "choices": [
     "Complex conjugation is never used in quantum mechanics.",
     "Decay lets probability leave the retained subspace, so its effective Hamiltonian need not be Hermitian.",
     "The kaons have electric charge.",
     "The basis states are not normalized."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
@@ -245,18 +249,20 @@ Feynman.add('3-11', 'practice', {
     "<i>1</i>",
     "<i>1/2</i>",
     "<i>1/4</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
    "page": 8,
    "prompt": "<p>What equation determines stationary energies in an N-state model?</p>",
    "choices": [
-    "<i>Σ<sub>i</sub>|C<sub>i</sub>|<sup>2</sup>=E</i>",
-    "<i>H+EI=0</i> entry by entry",
-    "<i>dE/dt=1</i>",
-    "<i>Det(H-EI)=0</i>"
-   ]
+    "<span class=\"fl-inline\">\\sum_i |C_i|^2=E</span>",
+    "<span class=\"fl-inline\">H+EI=0</span> entry by entry",
+    "<span class=\"fl-inline\">dE/dt=1</span>",
+    "<span class=\"fl-inline\">\\det(H-EI)=0</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
@@ -266,8 +272,9 @@ Feynman.add('3-11', 'practice', {
     "Every matrix entry is positive.",
     "All eigenvectors are real.",
     "⟨ <i>n|H|n</i>⟩ equals both <i>E<sub>n</sub></i> and <i>E<sub>n</sub><sup>*</sup></i> for a normalized eigenstate.",
-    "The determinant has no complex coefficients."
-   ]
+    "The characteristic polynomial has real coefficients, which alone guarantees real roots."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",

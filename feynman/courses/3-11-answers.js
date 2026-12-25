@@ -162,17 +162,17 @@ Feynman.add('3-11', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Both are neutral, but reaction products can reveal the strangeness state. Because both states are neutral, a flavor-specific strong reaction and its accompanying strange particle provide the operational tag. Deeper check: Track later conversion.</p>",
+  "why": "<p>A strong production reaction can tag <span class=\"fl-inline\">K^0</span> by its accompanying strangeness <span class=\"fl-inline\">-1</span> particle. Later, a flavor-sensitive interaction in matter can instead detect <span class=\"fl-inline\">\\bar K^0</span>. Weak mixing between preparation and analysis makes such conversion possible without any change in electric charge.</p>",
   "other": {
    "B": "<p>Both flavor states are electrically neutral, so electric-charge sign cannot distinguish them.</p>",
    "C": "<p>Neutral kaons leave no oppositely charged tracks; their matter reactions identify flavor.</p>",
-   "D": "<p>The two flavor states can connect to common weak-decay products, which is what permits mixing.</p>"
+   "D": "<p>Both flavors can feed common weak decay channels. A decay mode shared by both cannot uniquely identify the initial flavor.</p>"
   }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Symmetric equal diagonal and off-diagonal structure is diagonal in parity-like sum and difference combinations. Acting with the all-ones matrix gives eigenvalue two on the sum and zero on the difference, immediately diagonalizing the coupling. Deeper check: Explain why coherence matters.</p>",
+  "why": "<p>In the flavor basis let <span class=\"fl-inline\">H_{\\rm eff}=A\\begin{pmatrix}1&amp;1\\\\1&amp;1\\end{pmatrix}</span> with <span class=\"fl-inline\">A\\ne0</span>. Direct action on the normalized combinations gives</p><span class=\"fl-display\">H_{\\rm eff}\\frac{\\binom11}{\\sqrt2}=2A\\frac{\\binom11}{\\sqrt2},\\quad H_{\\rm eff}\\frac{\\binom1{-1}}{\\sqrt2}=0.</span><p>A pure initial flavor contains both modes coherently. Their relative phase matters when recombining into a flavor amplitude.</p>",
   "other": {
    "A": "<p>The off-diagonal coupling mixes the two flavor kets, so neither flavor ket alone is an eigenstate.</p>",
    "C": "<p>Two identical unnormalized sums provide only one direction and cannot form an eigenbasis.</p>",
@@ -182,7 +182,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-19": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The real part of the energy generates phase and the negative imaginary part generates amplitude decay after division by ℏ. Dividing the complex energy by ℏ gives the dimensionless exponent <i>-iα t-β t</i>, separating oscillation from attenuation. Deeper check: Relate beta to mean lifetime.</p>",
+  "why": "<p>For the affected eigenmode substitute the complex energy into the time factor.</p><span class=\"fl-display\">e^{-i(2A)t/\\hbar}=e^{-i(\\alpha-i\\beta)t}=e^{-i\\alpha t}e^{-\\beta t}.</span><p>When <span class=\"fl-inline\">\\beta&gt;0</span>, the survival probability of this mode is <span class=\"fl-inline\">e^{-2\\beta t}</span>. Its mean lifetime is therefore <span class=\"fl-inline\">1/(2\\beta)</span>.</p>",
   "other": {
    "A": "<p>The negative imaginary energy produces decay, so a positive exponential has the wrong sign.</p>",
    "B": "<p>This swaps the roles of alpha and beta: alpha controls phase and beta controls attenuation.</p>",
@@ -192,9 +192,9 @@ Feynman.add('3-11', 'answers', {
  "MCQ-20": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The usual Hermitian relation applies to a closed retained space, not automatically to a lossy reduction. A projected subsystem can have a non-Hermitian generator because eliminating decay channels turns their probability flux into an imaginary energy part. Deeper check: Compare conditional and unconditional probabilities.</p>",
+  "why": "<p>Eliminating the decay products gives a generator for the surviving amplitudes. In the simplified model <span class=\"fl-inline\">H_{12}=H_{21}=A</span> can be complex, so the two entries need not be conjugate. For an initial <span class=\"fl-inline\">K^0</span> the retained probability is</p><span class=\"fl-display\">S(t)=P_K+P_{\\bar K}=\\frac{1+e^{-2\\beta t}}2.</span><p>The unconditional <span class=\"fl-inline\">\\bar K^0</span> probability is <span class=\"fl-inline\">P_{\\bar K}</span>, while its fraction among survivors is <span class=\"fl-inline\">P_{\\bar K}/S(t)</span>.</p>",
   "other": {
-   "A": "<p>Complex conjugacy remains essential for closed Hermitian systems; only the reduced lossy generator relaxes it.</p>",
+   "A": "<p>A closed-system Hamiltonian is Hermitian. Transition amplitudes still require complex conjugation when computing probabilities in the reduced model too.</p>",
    "C": "<p>Both neutral-kaon flavor kets have zero electric charge, so charge cannot explain non-Hermiticity.</p>",
    "D": "<p>The flavor basis is normalized; probability loss arises from omitted decay channels.</p>"
   }
@@ -202,17 +202,17 @@ Feynman.add('3-11', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 9,
-  "why": "<p>At preparation, the antiparticle amplitudes from the two eigencomponents cancel. At zero time both eigencomponents have equal phase and their anti-kaon contributions have opposite signs, giving exact cancellation. Deeper check: Find the first nonzero short-time term.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">f=e^{-(\\beta+i\\alpha)t}</span>. Starting in <span class=\"fl-inline\">K^0</span> gives antiparticle amplitude <span class=\"fl-inline\">(f-1)/2</span>, zero at <span class=\"fl-inline\">t=0</span>. For small positive time, <span class=\"fl-inline\">f-1\\simeq-(\\beta+i\\alpha)t</span>, so</p><span class=\"fl-display\">P_{\\bar K^0}(t)=\\frac{\\alpha^2+\\beta^2}{4}t^2+O(t^3).</span><p>The probability begins quadratically unless both rates vanish.</p>",
   "other": {
-   "B": "<p>A freshly tagged K zero has destructive antiparticle amplitude, so unit conversion at zero time is impossible.</p>",
-   "C": "<p>One-half would describe an incoherent flavor mixture, not the prepared pure K zero state.</p>",
+   "B": "<p>The freshly tagged flavor is orthogonal to the antiparticle flavor.</p>",
+   "C": "<p>The equal weights are in the propagation basis. They interfere in the flavor basis.</p>",
    "D": "<p>The one-quarter value ignores exact cancellation between the two lifetime components at preparation.</p>"
   }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 9,
-  "why": "<p>A nonzero homogeneous eigenvector exists only when the coefficient matrix is singular. A nonzero stationary vector exists precisely when H minus EI is singular, so its ordinary matrix determinant must vanish. Deeper check: Handle a repeated root.</p>",
+  "why": "<p>A stationary column <span class=\"fl-inline\">v\\ne0</span> obeys <span class=\"fl-inline\">(H-EI)v=0</span>. The matrix must have a nontrivial null space, hence zero determinant. If a root repeats, solve for the full null space. For Hermitian <span class=\"fl-inline\">H</span> its dimension equals the root multiplicity.</p>",
   "other": {
    "A": "<p>State normalization is dimensionless and cannot equal an energy eigenvalue equation.</p>",
    "B": "<p>The stationary equation is a vector null-space condition with H minus EI, not H plus EI entry by entry.</p>",
@@ -222,7 +222,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The adjoint relation and Hermiticity equate the eigenvalue to its conjugate. Hermiticity lets the same expectation value equal the eigenvalue and its complex conjugate, forcing equality without requiring real components. Deeper check: Prove the result explicitly.</p>",
+  "why": "<p>For <span class=\"fl-inline\">H|n\\rangle=E_n|n\\rangle</span> and <span class=\"fl-inline\">\\langle n|n\\rangle=1</span>, take the adjoint and use <span class=\"fl-inline\">H^\\dagger=H</span>.</p><span class=\"fl-display\">E_n=\\langle n|H|n\\rangle=\\langle n|H^\\dagger|n\\rangle=E_n^*.</span><p>Thus the imaginary part vanishes even if the eigenvector has complex components.</p>",
   "other": {
    "A": "<p>Hermitian matrices may have negative entries; positivity of every entry is neither required nor sufficient.</p>",
    "B": "<p>Hermitian eigenvectors can have complex components even though their eigenvalues are real.</p>",
