@@ -202,7 +202,7 @@ Feynman.add('1-31', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Characteristic transition frequencies and strengths are the physical basis of compositional spectroscopy.</p>",
+  "why": "<p>A photon of frequency <span class=\"fl-inline\">\\nu</span> supplies energy <span class=\"fl-inline\">h\\nu</span>. A dip at one frequency can have several explanations. A series of dips matching the allowed level spacings of one species, <span class=\"fl-inline\">h\\nu_j=E_j-E_i</span>, gives much stronger evidence for its presence. Populations and path length also affect the depths.</p>",
   "other": {
    "B": "<p>Uniform absorption would produce no line fingerprint and is contrary to resonant response.</p>",
    "C": "<p>Source temperature shapes the continuum and populations, but the absorber's energy levels determine line frequencies.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-31', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Use <i>Δφ=2π(n-1)L/λ<sub>0</sub></i>:</p><span class=\"fl-display\">L=\\frac{(0.10)(600\\times10^{-9}\\,\\mathrm{m})}{2\\pi (2.0\\times10^{-4})}=4.77\\times10^{-5}\\,\\mathrm{m}=47.7\\,\\mu\\mathrm m.</span><p>It follows from isolating <i>L</i> with consistent SI units.</p>",
+  "why": "<p>An extra phase of <span class=\"fl-inline\">0.10</span> rad represents <span class=\"fl-inline\">0.10/(2\\pi)</span> cycles. Each cycle requires one extra vacuum wavelength of optical path, so <span class=\"fl-inline\">(n-1)L=\\lambda_0\\Delta\\phi/(2\\pi)</span>.</p><span class=\"fl-display\">L=\\frac{(0.10)(600\\times10^{-9}\\,\\mathrm{m})}{2\\pi (2.0\\times10^{-4})}=4.77\\times10^{-5}\\,\\mathrm{m}=47.7\\,\\mu\\mathrm m.</span><p>As a scale check, the full cycle would require <span class=\"fl-inline\">3.0\\,\\mathrm{mm}</span>. Only about <span class=\"fl-inline\">1.6\\%</span> of that length is needed here.</p>",
   "other": {
    "A": "<p>It is smaller by a factor one hundred and would add only <i>0.001 rad</i>.</p>",
    "B": "<p>It is smaller by a factor ten and would add <i>0.010 rad</i>.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-31', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 17,
-  "why": "<p>It identifies the local-field and interaction issue hidden by the independent dilute approximation.</p>",
+  "why": "<p>An isolated dipole obeys <span class=\"fl-inline\">p=\\alpha_p E_{\\rm local}</span>. In a dense material each neighbor radiates a field at that dipole, so <span class=\"fl-inline\">P=N\\alpha_p E_{\\rm local}</span> cannot generally be evaluated by inserting the macroscopic field. Neighboring atoms can also change the resonance frequencies themselves.</p>",
   "other": {
    "A": "<p>Solids contain bound and often mobile charges whose response creates their optical properties.</p>",
    "B": "<p>Maxwell's equations apply to solids as well as gases, with appropriate constitutive relations.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-31', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 18,
-  "why": "<p>With no restoring frequency, the denominator becomes <i>-ω<sup>2</sup></i>. Defining <i>ω<sub>p</sub><sup>2</sup>=Nq<sub>e</sub><sup>2</sup>/(ε<sub>0</sub>m)</i>,</p><span class=\"fl-display\">n-1\\simeq-\\frac{Nq_e^2}{2\\epsilon_0 m\\omega ^2}=-\\frac{\\omega _p^2}{2\\omega ^2}.</span><p>This is the weak-response expansion of the ideal plasma relation.</p><p>It has the negative sign and factor one half obtained from the free-electron oscillator.</p>",
+  "why": "<p>With no restoring force and negligible damping, <span class=\"fl-inline\">\\chi_e=-\\omega_p^2/\\omega^2</span>, where <span class=\"fl-inline\">\\omega_p^2=Nq_e^2/(\\epsilon_0 m)</span>. Expand <span class=\"fl-inline\">n=\\sqrt{1+\\chi_e}</span> only when <span class=\"fl-inline\">\\omega\\gg\\omega_p</span>.</p><span class=\"fl-display\">n-1\\simeq-\\frac{Nq_e^2}{2\\epsilon_0 m\\omega ^2}=-\\frac{\\omega _p^2}{2\\omega ^2}.</span><p>As a check, at <span class=\"fl-inline\">\\omega=5\\omega_p</span> the estimate <span class=\"fl-inline\">n=0.980</span> agrees with <span class=\"fl-inline\">\\sqrt{0.96}</span> to three significant figures.</p>",
   "other": {
    "B": "<p>A free electron's acceleration response above the plasma scale gives a negative, not positive, index correction.</p>",
    "C": "<p>The ideal relation is <i>n<sup>2</sup>=1-ω<sub>p</sub><sup>2</sup>/ω<sup>2</sup></i>, not a simple ratio.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-31', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 19,
-  "why": "<p>It states how phase coherence among microscopic radiators produces the macroscopic refraction condition.</p>",
+  "why": "<p>Compare two radiators a distance <span class=\"fl-inline\">d</span> apart along a uniform interface. The incident wave drives them with a relative phase <span class=\"fl-inline\">k_{1\\parallel}d</span>. Propagation to a distant observer contributes <span class=\"fl-inline\">-k_{2\\parallel}d</span>. The two phases cancel for every separation when</p><span class=\"fl-display\">k_{1\\parallel}=k_{2\\parallel}.</span><p>Adding over the whole plane then reinforces the refracted beam. A mismatch makes successive strips cancel.</p>",
   "other": {
    "A": "<p>Random phases would eliminate the well-defined refracted beam rather than produce Snell's law.</p>",
    "B": "<p>Many charges across the interface contribute coherently; restricting the model to one atom loses directional selection.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-31', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 20,
-  "why": "<p>It states the causal basis for the real-imaginary connection.</p>",
+  "why": "<p>A causal medium responds to earlier fields. For instance, a damped resonance leaves a decaying oscillation after a short drive. Its Fourier transform supplies both the in-phase and the out-of-phase response. The Kramers–Kronig relations connect those parts across the spectrum, so loss outside a transparent window can influence its index.</p>",
   "other": {
    "B": "<p>Energy conservation permits and causal matter generally requires frequency-dependent index.</p>",
    "C": "<p>Snell's law relates angles and phase indices; it does not prescribe spectral line spacing.</p>",

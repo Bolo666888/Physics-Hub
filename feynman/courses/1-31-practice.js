@@ -230,7 +230,8 @@ Feynman.add('1-31', 'practice', {
     "Every substance absorbs all frequencies equally.",
     "Only a source's temperature determines line locations.",
     "Absorption removes the need for quantum mechanics."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
@@ -325,11 +326,12 @@ Feynman.add('1-31', 'practice', {
    "page": 9,
    "prompt": "<p>A gas has <i>n-1=2.0×10<sup>−4</sup></i> at <i>λ<sub>0</sub>=600 nm</i>. What thickness produces <i>Δφ=0.10 rad</i>?</p>",
    "choices": [
-    "<i>0.48 μ m</i>",
-    "<i>4.8 μ m</i>",
-    "<i>0.48 mm</i>",
-    "<i>47.7 μ m</i>"
-   ]
+    "<span class=\"fl-inline\">0.48\\,\\mu\\mathrm m</span>",
+    "<span class=\"fl-inline\">4.8\\,\\mu\\mathrm m</span>",
+    "<span class=\"fl-inline\">0.48\\,\\mathrm{mm}</span>",
+    "<span class=\"fl-inline\">47.7\\,\\mu\\mathrm m</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",
@@ -439,18 +441,20 @@ Feynman.add('1-31', 'practice', {
     "Maxwell's equations apply only to gases.",
     "Frequency cannot be defined in solids.",
     "The microscopic local field and interactions differ from the applied macroscopic field."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-41",
    "page": 12,
    "prompt": "<p>Setting <i>ω<sub>0</sub>=0</i> in the one-oscillator model gives, for weak response,</p>",
    "choices": [
-    "<i>n-1≈-ω<sub>p</sub><sup>2</sup>/(2ω<sup>2</sup>)</i>",
-    "<i>n-1≈+ω<sub>p</sub><sup>2</sup>/(2ω<sup>2</sup>)</i>",
-    "<i>n=ω/ω<sub>p</sub></i>",
-    "<i>n-1=ω<sub>p</sub>/ω</i>"
-   ]
+    "<span class=\"fl-inline\">n-1\\simeq-\\omega_p^2/(2\\omega^2)</span>",
+    "<span class=\"fl-inline\">n-1\\simeq+\\omega_p^2/(2\\omega^2)</span>",
+    "<span class=\"fl-inline\">n=\\omega/\\omega_p</span>",
+    "<span class=\"fl-inline\">n-1=\\omega_p/\\omega</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-42",
@@ -505,7 +509,8 @@ Feynman.add('1-31', 'practice', {
     "Only the nearest atom contributes.",
     "Radiation from driven charges adds coherently only in directions satisfying the interface phase relation.",
     "Refraction is caused by an intensity discontinuity alone."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-47",
@@ -538,7 +543,8 @@ Feynman.add('1-31', 'practice', {
     "Energy conservation requires a frequency-independent index.",
     "Snell's law forces all absorption lines to be equally spaced.",
     "Babinet's principle removes the imaginary response."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-50",
