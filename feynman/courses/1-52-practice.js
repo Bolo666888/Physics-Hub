@@ -513,7 +513,8 @@ Feynman.add('1-52', 'practice', {
     "energy to negative energy",
     "a process only to itself without any transformation",
     "rotations to scale changes"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-44",
@@ -524,7 +525,8 @@ Feynman.add('1-52', 'practice', {
     "CP is violated in particular weak-interaction systems",
     "CP violation proves energy nonconservation",
     "CP violation means particles and antiparticles have different spatial dimensions"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-45",
@@ -535,7 +537,8 @@ Feynman.add('1-52', 'practice', {
     "parity must be separately conserved",
     "CP must be separately exact",
     "antiparticles must have negative mass"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-46",
@@ -546,7 +549,8 @@ Feynman.add('1-52', 'practice', {
     "the strong interaction does not act on either particle",
     "approximate means no observable consequences",
     "strong interactions treat them similarly while electromagnetic effects and quark-mass differences distinguish them"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-47",
@@ -555,20 +559,22 @@ Feynman.add('1-52', 'practice', {
    "choices": [
     "choosing one of two equal minima of a symmetric double well",
     "rotating every part of an isolated central-force system",
-    "adding a term <i>-</i> <b><i>h</i></b> <i>·</i> <b><i>M</i></b> that selects a direction in the law",
+    "adding a term <span class=\"fl-inline\">-\\mathbf h\\cdot\\mathbf M</span> with a fixed nonzero field <span class=\"fl-inline\">\\mathbf h</span> that selects a direction",
     "expressing the same scalar in new coordinates"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>For <i>V(φ)=λ(φ<sup>2</sup>-v<sup>2</sup>)<sup>2</sup></i> with <i>v≠0</i>, spontaneous breaking occurs because</p>",
+   "prompt": "<p>For the classical potential <span class=\"fl-inline\">V(\\phi)=\\lambda(\\phi^2-v^2)^2</span> with <span class=\"fl-inline\">\\lambda&gt;0</span> and <span class=\"fl-inline\">v&gt;0</span>, why does selecting a ground state illustrate spontaneous symmetry breaking?</p>",
    "choices": [
-    "the law is invariant under <i>φ maps to -φ</i> but either minimum <i>φ=± v</i> is not",
+    "the law is invariant under <span class=\"fl-inline\">\\phi\\mapsto-\\phi</span> but each minimum <span class=\"fl-inline\">\\phi=\\pm v</span> is exchanged with the other",
     "the potential has only one minimum at zero",
     "the equation contains a linear tilt",
     "the transformation changes the value of the potential"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-49",
@@ -579,7 +585,8 @@ Feynman.add('1-52', 'practice', {
     "<i>2.5×10<sup>−3</sup></i>",
     "<i>2.5</i>",
     "<i>400</i>"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-50",
@@ -590,7 +597,8 @@ Feynman.add('1-52', 'practice', {
     "Assume every discrepancy is experimental error",
     "Check one coordinate component without transforming the apparatus",
     "Specify the operation and transformed object, separate the law from state and boundaries, and name the interaction domain"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "FRQ-01",

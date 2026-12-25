@@ -422,7 +422,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Combining <i>C</i> and <i>P</i> paired handed matter processes with oppositely handed antimatter processes even though each operation separately could fail.</p><p><b>Reasoning path:</b> The historical proposal retained equivalence only after performing both transformations: mirror the geometry and replace every particle by its antiparticle. It therefore paired a handed matter clock with the oppositely handed antimatter clock, rather than restoring <i>C</i> or <i>P</i> separately.</p><p><b>Transfer check:</b> Apply particle-antiparticle replacement and then mirror every polar quantity.</p>",
+  "why": "<p>Start with an electron emitted along <span class=\"fl-inline\">+z</span>. Charge conjugation replaces it with a positron, and spatial inversion reverses the direction to <span class=\"fl-inline\">-z</span>. Apply the same operations to the parent, the other products and the rest of the experiment. The historical CP hypothesis predicted equal probabilities for these corresponding processes, even when P alone failed.</p>",
   "other": {
    "B": "<p>CP does not negate the physical energy of a state.</p>",
    "C": "<p>The proposal explicitly combines two transformations.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Neutral-kaon and later measurements established that the historical CP rescue is approximate rather than exact.</p><p><b>Reasoning path:</b> Later neutral-kaon and other weak-interaction measurements found CP-odd effects. This is a modern-context update to the lecture-era discussion. It means CP is an excellent organizing approximation in many settings, not an exact universal symmetry.</p><p><b>Transfer check:</b> Distinguish the historical lecture-era expectation from post-1964 evidence.</p>",
+  "why": "<p>An exact CP symmetry would require equal probabilities for a process and its fully CP-transformed counterpart. Weak decays of neutral kaons supplied evidence against exact CP symmetry, followed by tests in other systems. This limits the historical proposal to an approximation in suitable settings. It does not remove the independent requirement of energy conservation.</p>",
   "other": {
    "A": "<p>This is contradicted by measured CP-violating decays and oscillations.</p>",
    "C": "<p>The two symmetry statements are independent.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 17,
-  "why": "<p>CPT maps particles to antiparticles with linked spacetime reversal and constrains their spectra and decay widths to match.</p><p><b>Reasoning path:</b> CPT is a combined theorem under stated quantum-field assumptions; it does not force each factor to be a separate symmetry. Equal particle-antiparticle masses and lifetimes are testable consequences. Observed <i>P</i> and CP violation can coexist with CPT.</p><p><b>Transfer check:</b> Do not infer a factor symmetry from the combined product; test the stated CPT consequence directly.</p>",
+  "why": "<p>Under the usual CPT assumptions, a particle and its antiparticle have the same rest mass and total decay width <span class=\"fl-inline\">\\Gamma</span>. The proper lifetime of an unstable state is</p><span class=\"fl-display\">\\tau=\\frac{\\hbar}{\\Gamma}.</span><p>Equal total widths therefore give equal lifetimes. Two corresponding partial decay rates may differ through CP violation while their respective totals agree. Invariance of the combined operation does not imply invariance of every factor separately.</p>",
   "other": {
    "B": "<p>CPT can hold even when <i>P</i> is violated.</p>",
    "C": "<p>CP violation is compatible with CPT when time-reversal behavior compensates appropriately.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-46": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Neglecting smaller terms reveals an isospin organization, and measured splittings quantify the broken part.</p><p><b>Reasoning path:</b> Treating proton and neutron as an isospin pair isolates the dominant strong interaction, which is nearly unchanged by their interchange. Electric charge and quark-mass differences belong to smaller breaking terms and account for measured deviations.</p><p><b>Transfer check:</b> Write <i>H=H<sub>0</sub>+ε H<sub>1</sub></i> and identify which interactions belong in the small term.</p>",
+  "why": "<p>In the isospin limit set the up and down quark masses equal and omit electromagnetic interactions. The strong Hamiltonian then treats proton and neutron as two components of one multiplet. Restoring the quark mass difference and the electric interaction shifts their energies differently. These small splittings measure departures from the symmetric model.</p>",
   "other": {
    "A": "<p>The proton is charged and the neutron is neutral.</p>",
    "B": "<p>Both participate strongly in nuclear interactions.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-47": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The external-field term is not invariant under rotating only the system relative to fixed <b><i>h</i></b>, so the governing energy explicitly prefers an orientation.</p><p><b>Reasoning path:</b> Explicit breaking is visible in the governing expression before any solution is chosen. The fixed vector <b><i>h</i></b> remains an external directional standard when the system is rotated, so the term <i>-</i> <b><i>h</i></b> <i>·</i> <b><i>M</i></b> selects an orientation.</p><p><b>Transfer check:</b> Inspect the equation itself for an object that remains fixed while the candidate operation is applied.</p>",
+  "why": "<p>Hold an applied field <span class=\"fl-inline\">\\mathbf h</span> fixed and rotate the magnetization <span class=\"fl-inline\">\\mathbf M</span>. For a nonzero field, turning <span class=\"fl-inline\">\\mathbf M</span> from parallel to antiparallel changes the field energy from <span class=\"fl-inline\">-hM</span> to <span class=\"fl-inline\">+hM</span>. The term in the energy function itself selects a direction. Rotating the field together with the magnetization would describe a different test.</p>",
   "other": {
    "A": "<p>That is the standard spontaneous-breaking example.</p>",
    "B": "<p>That applies a symmetry rather than breaking it.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-48": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The potential has two equal symmetry-related minima, and a realized state selects one sign without an explicitly asymmetric term.</p><p><b>Reasoning path:</b> Evaluate the potential at symmetry-related field values: <i>V(φ)=V(-φ)</i>. For positive <i>λ</i>, the two minima at <i>φ=± v</i> have equal energy. A realized state chooses one and is asymmetric even though the law contains no tilt.</p><p><b>Transfer check:</b> Differentiate the potential, find <i>0,± v</i>, and classify them with the second derivative.</p>",
+  "why": "<p>The potential is even in <span class=\"fl-inline\">\\phi</span>. Its first two derivatives are</p><span class=\"fl-display\">V'=4\\lambda\\phi(\\phi^2-v^2),</span><span class=\"fl-display\">V''=4\\lambda(3\\phi^2-v^2).</span><p>At zero the curvature is <span class=\"fl-inline\">-4\\lambda v^2&lt;0</span>. At <span class=\"fl-inline\">\\pm v</span> it is <span class=\"fl-inline\">8\\lambda v^2&gt;0</span>. Thus there are two equal minima exchanged by sign reversal. Selecting one as the classical ground state breaks the symmetry of the state while leaving the potential even.</p>",
   "other": {
    "B": "<p>Zero is a maximum when <i>v≠0</i> and <i>λ&gt;0</i>.</p>",
    "C": "<p>No linear term appears in the stated symmetric potential.</p>",
@@ -482,17 +482,17 @@ Feynman.add('1-52', 'answers', {
  "MCQ-49": {
   "answer": "B",
   "page": 18,
-  "why": "<p>The ratio is <i>0.050/20.0=0.0025</i>, showing a quarter-percent correction to the dominant symmetric scale.</p><p><b>Reasoning path:</b> A fractional breaking measure compares the small spread with the dominant scale, not with its reciprocal. Here <i>0.050/20.0=0.0025=2.5×10<sup>−3</sup></i>, or <i>0.25%</i>. The small dimensionless result justifies using the symmetric pattern as a first approximation.</p><p><b>Transfer check:</b> Divide the spread by the central energy and express the dimensionless result in scientific notation.</p>",
+  "why": "<p>Use the full spread as the numerator and the typical level energy as the denominator. The units cancel,</p><span class=\"fl-display\">\\delta=\\frac{0.050\\,\\mathrm{MeV}}{20.0\\,\\mathrm{MeV}}=2.5\\times10^{-3}.</span><p>Multiplying by <span class=\"fl-inline\">100</span> gives <span class=\"fl-inline\">0.25\\%</span>. As a check, this fraction of <span class=\"fl-inline\">20.0\\,\\mathrm{MeV}</span> recovers the stated <span class=\"fl-inline\">0.050\\,\\mathrm{MeV}</span> span.</p>",
   "other": {
-   "A": "<p>This reverses or badly mis-scales the ratio.</p>",
+   "A": "<p>A fraction of <span class=\"fl-inline\">0.40</span> would give a spread of <span class=\"fl-inline\">8.0\\,\\mathrm{MeV}</span>.</p>",
    "C": "<p>The MeV units cancel, but the decimal placement is three orders of magnitude too large.</p>",
-   "D": "<p>This resembles the inverse ratio and does not represent a small spread.</p>"
+   "D": "<p>This is the inverse ratio, <span class=\"fl-inline\">20.0/0.050</span>. It counts how many spreads fit into the reference energy.</p>"
   }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 18,
-  "why": "<p>This procedure exposes partial transformations, environmental asymmetry, spontaneous choices, approximations, and genuine explicit violations.</p><p><b>Reasoning path:</b> A credible audit names exactly what is transformed and what is held fixed. It then checks the full law, initial state, boundaries, and environment in the relevant interaction domain. This separates genuine violation from convention, history, approximation, and partial transformation.</p><p><b>Transfer check:</b> Use the four-part protocol: operation, object, invariant criterion, and domain.</p>",
+  "why": "<p>First specify the operation, the full system it acts on, the prediction to compare and the domain of the proposed symmetry. For a mirror test of a chiral sample, reflect the sample and the optical apparatus together. If only the detector is moved, a changed reading can reflect the changed preparation. Once the controls match, compare the observed result with the transformed prediction and the expected accuracy of the law.</p>",
   "other": {
    "A": "<p>Visual balance is neither necessary nor sufficient for invariance of a law.</p>",
    "B": "<p>Some discrepancies reveal real broken symmetries and require controlled investigation.</p>",
