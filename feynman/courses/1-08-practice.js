@@ -379,7 +379,7 @@ Feynman.add('1-08', 'practice', {
    "page": 10,
    "prompt": "<p>Which position formula applies for constant one-dimensional acceleration <i>a</i> with initial conditions <i>x<sub>0</sub></i> and <i>v<sub>0</sub></i> at <i>t=0</i>?</p>",
    "choices": [
-    "<i>x=x<sub>0+</sub>(1)/(2)v<sub>0t</sub><sup>2</sup>+at</i>",
+    "<span class=\"fl-inline\">x=x_0+\\tfrac12 v_0t^2+at</span>",
     "<i>x=x<sub>0</sub>+v<sub>0</sub>t+(1)/(2)at<sup>2</sup></i>",
     "<i>x=v<sub>0</sub>+at</i>",
     "<i>x=x<sub>0</sub>+at<sup>2</sup></i>"
