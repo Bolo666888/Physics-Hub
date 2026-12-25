@@ -12,7 +12,7 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Insert completeness between the bra and the transformed ket: ⟨ <i>i|A|ψ</i>⟩<i>=Σ<sub>j</sub></i>⟨ <i>i|A|j</i>⟩⟨ <i>j|ψ</i>⟩. This is matrix multiplication. The adjoint reverses bras and kets and complex conjugates amplitudes. Observables are represented by Hermitian operators <i>A=A</i><sup>†</sup>, which have real expectation values and orthogonal eigenvectors for distinct eigenvalues. Linearity preserves coherent superpositions: <i>A(c<sub>1</sub>|ψ<sub>1</sub></i>⟩<i>+c<sub>2</sub>|ψ<sub>2</sub></i>⟩<i>)=c<sub>1</sub>A|ψ<sub>1</sub></i>⟩<i>+c<sub>2</sub>A|ψ<sub>2</sub></i>⟩.</p>",
+    "body": "<p>Expand the input as <span class=\"fl-inline\">|\\psi\\rangle=\\sum_j|j\\rangle\\langle j|\\psi\\rangle</span>. Linearity preserves each complex coefficient as the operator acts. Project the resulting ket onto the output direction <span class=\"fl-inline\">i</span>.</p><span class=\"fl-display\">\\langle i|A|\\psi\\rangle=\\sum_j\\langle i|A|j\\rangle\\langle j|\\psi\\rangle.</span><p>Thus column <span class=\"fl-inline\">j</span> represents <span class=\"fl-inline\">A|j\\rangle</span>. The matrix product <span class=\"fl-inline\">AB</span> uses each column of <span class=\"fl-inline\">B</span> as an input to <span class=\"fl-inline\">A</span>. Taking the adjoint reverses the order of a product because conjugating an inner product exchanges the two kets.</p><p>In finite dimensions a Hermitian matrix gives a real expectation since <span class=\"fl-inline\">\\langle\\psi|A|\\psi\\rangle^*=\\langle\\psi|A^\\dagger|\\psi\\rangle</span>. For eigenvectors <span class=\"fl-inline\">u,v</span> with different eigenvalues, <span class=\"fl-inline\">(a_u-a_v)\\langle u|v\\rangle=0</span>, so the eigenvectors are orthogonal.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>For the rejected channel <span class=\"fl-inline\">B^\\dagger B=\\operatorname{diag}(0,3/4)</span>. Adding <span class=\"fl-inline\">A^\\dagger A=\\operatorname{diag}(1,1/4)</span> gives the identity. Taking its expectation in any normalized state yields one. The specified input therefore has rejection probability <span class=\"fl-inline\">3/8</span>.</p>"
+   },
+   {
+    "heading": "Self-check - Testing the phase after transmission",
+    "kind": "check",
+    "body": "<p>For the filter above, feed the normalized transmitted photon <span class=\"fl-inline\">(2,i)^\\mathsf T/\\sqrt5</span> to an analyzer selecting <span class=\"fl-inline\">(1,i)^\\mathsf T/\\sqrt2</span>. What fraction passes this analyzer? What fraction of the original inputs passes both devices?</p>",
+    "answer": "<p>Conjugate the analyzer coefficients. The overlap is <span class=\"fl-inline\">(2+(-i)i)/\\sqrt{10}=3/\\sqrt{10}</span>. The conditional probability is <span class=\"fl-inline\">9/10</span>. The original beam also has to survive the first device, so the joint probability is <span class=\"fl-inline\">(5/8)(9/10)=9/16</span>.</p>"
    }
   ]
  },
@@ -58,11 +64,11 @@ Feynman.add('3-20', 'lessons', [
     "body": "<p>How does a state expanded in energy eigenstates determine an ensemble's mean energy without asserting that each member carries the mean?</p>"
    },
    {
-    "body": "<p>Let <i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩ and <i>|ψ</i>⟩<i>=Σ<sub>n</sub> C<sub>n</sub>|n</i>⟩, with <i>Σ<sub>n</sub>|C<sub>n</sub>|<sup>2</sup>=1</i>. An ideal energy measurement returns <i>E<sub>n</sub></i> with probability <i>|C<sub>n</sub>|<sup>2</sup></i>. The expectation is the probability-weighted mean ⟨ <i>E</i>⟩<i>=Σ<sub>n</sub>|C<sub>n</sub>|<sup>2</sup>E<sub>n</sub>=</i>⟨<i>ψ|H|ψ</i>⟩. A single result need not equal this number. The variance ⟨ <i>H<sup>2</sup></i>⟩<i>-</i>⟨ <i>H</i>⟩<i><sup>2</sup></i> distinguishes a sharp-energy state from a superposition with the same mean.</p><span class=\"fl-display\">\\langle  H\\rangle =\\frac{\\langle \\psi |H|\\psi \\rangle }{\\langle \\psi |\\psi \\rangle }=\\sum_n p_n E_n,\\quad p_n=\\frac{|C_n|^2}{\\sum_j|C_j|^2}</span>",
+    "body": "<p>Choose orthonormal energy eigenkets with <span class=\"fl-inline\">H|n\\rangle=E_n|n\\rangle</span> and expand <span class=\"fl-inline\">|\\psi\\rangle=\\sum_n C_n|n\\rangle</span>. For a normalized state the basis weights sum to one. If several kets share the same energy, add their weights to get the probability for that energy outcome.</p><p>The mean is an average over repeated preparations. It can lie between allowed energies. The ratio form below also covers a nonzero unnormalized ket.</p><span class=\"fl-display\">\\langle  H\\rangle =\\frac{\\langle \\psi |H|\\psi \\rangle }{\\langle \\psi |\\psi \\rangle }=\\sum_n p_n E_n,\\quad p_n=\\frac{|C_n|^2}{\\sum_j|C_j|^2}</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Expand bra and ket in the energy basis. The matrix element ⟨ <i>m|H|n</i>⟩<i>=E<sub>n</sub>δ<sub>mn</sub></i> removes cross terms, leaving the weighted sum. The ratio form is valid for an unnormalized trial vector because numerator and denominator scale equally. A stationary energy eigenstate has zero energy variance. A coherent superposition generally has time-dependent relative phases, but its energy probabilities and mean remain constant when <i>H</i> is time independent.</p>",
+    "body": "<p>Expanding the bra and ket gives <span class=\"fl-inline\">\\langle m|H|n\\rangle=E_n\\delta_{mn}</span>. Only equal indices survive, so the numerator is <span class=\"fl-inline\">\\sum_n |C_n|^2E_n</span>. Rescaling the ket multiplies both parts of the ratio by the same squared magnitude.</p><p>A second application of <span class=\"fl-inline\">H</span> gives the second moment. Subtracting the squared mean yields</p><span class=\"fl-display\">(\\Delta E)^2=\\sum_n p_n(E_n-\\langle H\\rangle)^2.</span><p>The variance vanishes exactly when all populated components have one energy, including an arbitrary combination within a degenerate eigenspace. With time-independent <span class=\"fl-inline\">H</span> the coefficients acquire phases <span class=\"fl-inline\">e^{-iE_nt/\\hbar}</span>, preserving every energy weight and hence both moments.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,12 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The excited probability is <span class=\"fl-inline\">0.60/6.0=0.10</span> and the ground fraction is 0.90. Energy populations determine the mean but carry no information about a relative phase. Even an incoherent mixture could give these same statistics.</p>"
+   },
+   {
+    "heading": "Self-check - Same mean, different spreads",
+    "kind": "check",
+    "body": "<p>Compare the two ways of obtaining a <span class=\"fl-inline\">0.60\\,\\mathrm{eV}</span> mean with ground energy zero. One preparation has 20% at <span class=\"fl-inline\">3.0\\,\\mathrm{eV}</span>, the other has 10% at <span class=\"fl-inline\">6.0\\,\\mathrm{eV}</span>. Each puts its remaining probability at zero. Which has the greater variance?</p>",
+    "answer": "<p>The second moments in <span class=\"fl-inline\">\\mathrm{eV}^2</span> are <span class=\"fl-inline\">0.20(3)^2=1.80</span> and <span class=\"fl-inline\">0.10(6)^2=3.60</span>. Subtract <span class=\"fl-inline\">0.60^2=0.36</span> from each. The variances are <span class=\"fl-inline\">1.44</span> and <span class=\"fl-inline\">3.24\\,\\mathrm{eV}^2</span>. Rarer but larger excitations give the second preparation a wider spread.</p>"
    }
   ]
  },
@@ -112,7 +124,7 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Insert position completeness on both sides of <i>H</i> or act directly with the coordinate representation. Boundary terms vanish for suitable bound states or periodic conditions. Expanding any trial state in exact energy eigenstates gives ⟨ <i>H</i>⟩<i>=Σ<sub>n</sub> p<sub>n</sub>E<sub>n</sub>≥ E<sub>0</sub></i>. Therefore minimizing the Rayleigh quotient over a chosen trial family yields an upper bound to the true ground energy. The equality case occurs only when the trial state lies entirely in the ground eigenspace.</p>",
+    "body": "<p>In position coordinates, integrate the second derivative term by parts. A decaying bound state or a periodic cell with matching derivatives cancels the surface contribution, leaving the nonnegative gradient integral above.</p><p>For the variational bound, resolve the normalized trial ket into energy eigenstates. Subtract the lowest energy <span class=\"fl-inline\">E_0</span> before averaging.</p><span class=\"fl-display\">\\langle H\\rangle-E_0=\\sum_n p_n(E_n-E_0)\\ge0.</span><p>Any continuum contribution is nonnegative as well. Equality requires the whole trial state to lie in the ground eigenspace. Minimizing over trial shapes therefore gives an upper bound on <span class=\"fl-inline\">E_0</span>, and adding shapes while keeping all the old choices can only maintain or improve it.</p>",
     "heading": "Derivation"
    },
    {
@@ -146,6 +158,17 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>A nonzero constant cancels from the quotient because both integrals gain the same squared magnitude. Changing the shape can help. For instance use <span class=\"fl-inline\">u=x(L-x)[1+a x(L-x)/L^2]</span> and minimize the quotient over <span class=\"fl-inline\">a</span>. This family includes the original at <span class=\"fl-inline\">a=0</span>.</p>"
+   },
+   {
+    "heading": "Worked example - Optimizing the box trial function",
+    "kind": "example",
+    "body": "<p>How much does the extra shape parameter suggested in the preceding check improve the ground energy bound? Use <span class=\"fl-inline\">y=x/L</span>, <span class=\"fl-inline\">v=y(1-y)</span> and <span class=\"fl-inline\">u=v(1+av)</span> with real <span class=\"fl-inline\">a</span>.</p><p><b>Solution.</b> The two wall values remain zero. In units of <span class=\"fl-inline\">\\hbar^2/(2mL^2)</span> the energy is <span class=\"fl-inline\">Q=\\int_0^1|u'|^2dy/\\int_0^1|u|^2dy</span>. Since <span class=\"fl-inline\">u'=(1-2y)(1+2av)</span>, integrating the polynomials gives</p><span class=\"fl-display\">\\int_0^1 |u'|^2dy=\\frac13+\\frac{2a}{15}+\\frac{2a^2}{105},</span><span class=\"fl-display\">\\int_0^1 |u|^2dy=\\frac1{30}+\\frac{a}{70}+\\frac{a^2}{630}.</span><p>Multiply both by 630 and differentiate the quotient.</p><span class=\"fl-display\">Q(a)=\\frac{12a^2+84a+210}{a^2+9a+21},</span><span class=\"fl-display\">Q'(a)=\\frac{6(4a^2+14a-21)}{(a^2+9a+21)^2}.</span><p>The derivative changes from negative to positive at <span class=\"fl-inline\">a=(-7+\\sqrt{133})/4\\simeq1.13314</span>. The other root is a maximum, and the large-<span class=\"fl-inline\">|a|</span> limit is 12. The minimum is <span class=\"fl-inline\">9.86975</span>, about <span class=\"fl-inline\">0.00147\\%</span> above <span class=\"fl-inline\">\\pi^2</span>. The original coefficient was 10. A single change in shape removes most of the energy error.</p>"
+   },
+   {
+    "heading": "Self-check - Checking an easy trial value",
+    "kind": "check",
+    "body": "<p>Set <span class=\"fl-inline\">a=1</span> instead of using the optimal value. Does this already improve on the original trial function? Can this value be lower than the exact ground coefficient?</p>",
+    "answer": "<p>Substitution gives <span class=\"fl-inline\">Q(1)=306/31\\simeq9.87097</span>, so <span class=\"fl-inline\">\\pi^2&lt;Q(1)&lt;10</span>. This trial function meets both boundary conditions and has finite kinetic energy, so its expectation must be at least the exact ground energy.</p>"
    }
   ]
  },
