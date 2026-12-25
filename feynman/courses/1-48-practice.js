@@ -638,7 +638,7 @@ Feynman.add('1-48', 'practice', {
    "id": "FRQ-15",
    "page": 17,
    "title": "Three-dimensional plane-wave verification",
-   "prompt": "<p>A scalar field is <i>u=Ae<sup>i(</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−ω t)</sup></i> with <b><i>k</i></b> <i>=(2,-2,1) m<sup>−1</sup></i> in a medium of speed <i>300 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Write the three-dimensional scalar wave equation.</p><p><b>(b) (3 points)</b> Substitute the plane wave and derive its dispersion relation.</p><p><b>(c) (3 points)</b> Calculate <i>|</i> <b><i>k</i></b> <i>|</i>, <i>λ</i>, <i>ω</i>, and <i>f</i>.</p><p><b>(d) (3 points)</b> Describe the wavefront orientation and propagation direction.</p>"
+   "prompt": "<p>A scalar field is <i>u=A</i><span class=\"fl-inline\">e^{i(\\mathbf{k}\\cdot\\mathbf{r}-\\omega t)}</span> with <b><i>k</i></b> <i>=(2,-2,1) m<sup>−1</sup></i> in a medium of speed <i>300 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Write the three-dimensional scalar wave equation.</p><p><b>(b) (3 points)</b> Substitute the plane wave and derive its dispersion relation.</p><p><b>(c) (3 points)</b> Calculate <i>|</i> <b><i>k</i></b> <i>|</i>, <i>λ</i>, <i>ω</i>, and <i>f</i>.</p><p><b>(d) (3 points)</b> Describe the wavefront orientation and propagation direction.</p>"
   },
   {
    "id": "FRQ-16",

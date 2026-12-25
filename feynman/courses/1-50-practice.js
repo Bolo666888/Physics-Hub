@@ -377,7 +377,7 @@ Feynman.add('1-50', 'practice', {
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>In the two-sided convention <i>f(t)=Σ<sub>k=-∞</sub><sup>∞</sup>c<sub>k</sub>e<sup>ikω</sup><sub>0</sub><sup>t</sup></i>, if <i>a<sub>n</sub>=6</i> and <i>b<sub>n</sub>=-8</i>, the positive-index coefficient is</p>",
+   "prompt": "<p>In the two-sided convention <i>f(t)=Σ<sub>k=-∞</sub><sup>∞</sup>c<sub>k</sub></i><span class=\"fl-inline\">e^{ik\\omega_0 t}</span>, if <i>a<sub>n</sub>=6</i> and <i>b<sub>n</sub>=-8</i>, the positive-index coefficient is</p>",
    "choices": [
     "<i>6-8i</i>",
     "<i>c<sub>n</sub>=3+4i</i>",
@@ -626,7 +626,7 @@ Feynman.add('1-50', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Complex Fourier representation",
-   "prompt": "<p>A real signal has <i>a<sub>0</sub>=2</i>, <i>a<sub>1</sub>=4</i>, <i>b<sub>1</sub>=-6</i>, <i>a<sub>2</sub>=0</i>, and <i>b<sub>2</sub>=8</i>, with all higher coefficients zero.</p><p><b>(a) (3 points)</b> Find <i>c<sub>0</sub>,c<sub>±1</sub>,c<sub>±2</sub></i> for <i>f=Σ c<sub>n</sub>e<sup>inω</sup><sub>0</sub><sup>t</sup></i>.</p><p><b>(b) (3 points)</b> Verify conjugate symmetry.</p><p><b>(c) (3 points)</b> Use complex Parseval to find mean square.</p><p><b>(d) (3 points)</b> Explain the meaning of negative frequency here.</p>"
+   "prompt": "<p>A real signal has <i>a<sub>0</sub>=2</i>, <i>a<sub>1</sub>=4</i>, <i>b<sub>1</sub>=-6</i>, <i>a<sub>2</sub>=0</i>, and <i>b<sub>2</sub>=8</i>, with all higher coefficients zero.</p><p><b>(a) (3 points)</b> Find <i>c<sub>0</sub>,c<sub>±1</sub>,c<sub>±2</sub></i> for <i>f=Σ c<sub>n</sub></i><span class=\"fl-inline\">e^{in\\omega_0 t}</span>.</p><p><b>(b) (3 points)</b> Verify conjugate symmetry.</p><p><b>(c) (3 points)</b> Use complex Parseval to find mean square.</p><p><b>(d) (3 points)</b> Explain the meaning of negative frequency here.</p>"
   },
   {
    "id": "FRQ-14",

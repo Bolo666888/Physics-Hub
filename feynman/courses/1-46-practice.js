@@ -126,9 +126,9 @@ Feynman.add('1-46', 'practice', {
    "page": 6,
    "prompt": "<p>Which expression is the modeled forward rate?</p>",
    "choices": [
-    "<i>τ e<sup>+(ε+Lθ)/(kT</sup><sub>1</sub><sup>)</sup></i>",
-    "<i>e<sup>−ε/(kT</sup><sub>2</sub><sup>)</sup></i>",
-    "<i>τ<sup>−1</sup>e<sup>−(ε+Lθ)/(kT</sup><sub>1</sub><sup>)</sup></i>",
+    "<i>τ </i><span class=\"fl-inline\">e^{+(\\epsilon+L\\theta)/(kT_1)}</span>",
+    "<span class=\"fl-inline\">e^{-\\epsilon/(kT_2)}</span>",
+    "<i>τ<sup>−1</sup></i><span class=\"fl-inline\">e^{-(\\epsilon+L\\theta)/(kT_1)}</span>",
     "<i>Lθ/τ</i>"
    ]
   },
@@ -626,7 +626,7 @@ Feynman.add('1-46', 'practice', {
    "id": "FRQ-13",
    "page": 16,
    "title": "Fluctuation probability",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <i>P<sub>B</sub>/P<sub>A</sub>=e<sup>(S</sup><sub>B</sub><sup>−S</sup><sub>A</sub><sup>)/k</sup></i> from multiplicities.</p><p><b>(b) (3 points)</b> Find the ratio for a state lower by <i>15k</i>.</p><p><b>(c) (3 points)</b> Interpret the result for a nanosystem sampled many times.</p><p><b>(d) (3 points)</b> Explain why a comparable macroscopic fluctuation is effectively absent.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive <i>P<sub>B</sub>/P<sub>A</sub>=</i><span class=\"fl-inline\">e^{(S_B -S_A)/k}</span> from multiplicities.</p><p><b>(b) (3 points)</b> Find the ratio for a state lower by <i>15k</i>.</p><p><b>(c) (3 points)</b> Interpret the result for a nanosystem sampled many times.</p><p><b>(d) (3 points)</b> Explain why a comparable macroscopic fluctuation is effectively absent.</p>"
   },
   {
    "id": "FRQ-14",
@@ -638,7 +638,7 @@ Feynman.add('1-46', 'practice', {
    "id": "FRQ-15",
    "page": 17,
    "title": "Trajectory entropy and rate ratio",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <i>r<sub>+</sub>/r<sub>-</sub>=e<sup>Δ S</sup><sub>res</sub><sup>/k</sup></i> for one ratchet step.</p><p><b>(b) (3 points)</b> Evaluate the ratio for <i>Δ S<sub>res</sub>=4k</i>.</p><p><b>(c) (3 points)</b> Interpret reverse events.</p><p><b>(d) (3 points)</b> State one qualification needed for a full fluctuation theorem.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive <i>r<sub>+</sub>/r<sub>-</sub>=</i><span class=\"fl-inline\">e^{\\Delta S_{\\rm res}/k}</span> for one ratchet step.</p><p><b>(b) (3 points)</b> Evaluate the ratio for <i>Δ S<sub>res</sub>=4k</i>.</p><p><b>(c) (3 points)</b> Interpret reverse events.</p><p><b>(d) (3 points)</b> State one qualification needed for a full fluctuation theorem.</p>"
   },
   {
    "id": "FRQ-16",

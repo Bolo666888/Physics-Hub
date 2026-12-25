@@ -668,7 +668,7 @@ Feynman.add('1-49', 'practice', {
    "id": "FRQ-20",
    "page": 19,
    "title": "Quantum mode connection",
-   "prompt": "<p>A quantum state is <i>ψ=c<sub>1</sub>φ<sub>1</sub>e<sup>−iE</sup><sub>1</sub><sup>t/</sup></i><sup>ℏ</sup><i>+c<sub>2</sub>φ<sub>2</sub>e<sup>−iE</sup><sub>2</sub><sup>t/</sup></i><sup>ℏ</sup>.</p><p><b>(a) (3 points)</b> Identify the modal analogy.</p><p><b>(b) (3 points)</b> Find the relative angular phase rate.</p><p><b>(c) (3 points)</b> State what happens if only one coefficient is nonzero.</p><p><b>(d) (3 points)</b> Give one important limit of the classical analogy.</p>"
+   "prompt": "<p>A quantum state is <i>ψ=c<sub>1</sub>φ<sub>1</sub></i><span class=\"fl-inline\">e^{-iE_1 t/\\hbar}</span><i>+c<sub>2</sub>φ<sub>2</sub></i><span class=\"fl-inline\">e^{-iE_2 t/\\hbar}</span>.</p><p><b>(a) (3 points)</b> Identify the modal analogy.</p><p><b>(b) (3 points)</b> Find the relative angular phase rate.</p><p><b>(c) (3 points)</b> State what happens if only one coefficient is nonzero.</p><p><b>(d) (3 points)</b> Give one important limit of the classical analogy.</p>"
   },
   {
    "id": "Extension",
