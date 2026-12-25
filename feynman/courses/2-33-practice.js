@@ -709,31 +709,36 @@ Feynman.add('2-33', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Critical-angle derivation",
-   "prompt": "<p>Light travels from real <i>n<sub>1</sub>&gt;n<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>Light travels toward a flat boundary from a transparent medium of real index <span class=\"fl-inline\">n_1</span> to a second one with <span class=\"fl-inline\">n_2&lt;n_1</span>. Measure angles from the normal.</p><p><b>(a) (3 points)</b> Identify the limiting direction of a propagating transmitted wave.</p><p><b>(b) (3 points)</b> Derive the critical angle from tangential phase matching.</p><p><b>(c) (3 points)</b> Explain why swapping the two media removes the critical angle for this geometry.</p><p><b>(d) (3 points)</b> Evaluate the threshold for <span class=\"fl-inline\">n_1=1.50</span> and <span class=\"fl-inline\">n_2=1.00</span>. Classify incidence at <span class=\"fl-inline\">40^\\circ</span> and <span class=\"fl-inline\">45^\\circ</span>.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Evanescent normal wave number",
-   "prompt": "<p>Incidence exceeds the critical angle.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>A monochromatic wave of vacuum wavelength <span class=\"fl-inline\">600\\,\\mathrm{nm}</span> strikes a glass–air interface from index <span class=\"fl-inline\">n_1=1.50</span> at <span class=\"fl-inline\">45^\\circ</span>. Air of index <span class=\"fl-inline\">n_2=1.00</span> occupies <span class=\"fl-inline\">z&gt;0</span>.</p><p><b>(a) (3 points)</b> Determine the tangential wave number and use the air dispersion relation to find the sign of <span class=\"fl-inline\">k_{2z}^2</span>.</p><p><b>(b) (3 points)</b> Choose the root for <span class=\"fl-inline\">e^{i(k_{2z}z-\\omega t)}</span> and calculate the amplitude penetration length.</p><p><b>(c) (3 points)</b> Why does a nonzero field in air carry no mean normal power here?</p><p><b>(d) (3 points)</b> Take the limit toward the critical angle from above.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "TIR phase and polarization",
-   "prompt": "<p>Both s and p components undergo total internal reflection.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>A linearly polarized wave with equal in-phase s and p amplitudes undergoes total internal reflection from <span class=\"fl-inline\">n_1=1.50</span> into <span class=\"fl-inline\">n_2=1.00</span> at <span class=\"fl-inline\">45^\\circ</span>. Use <span class=\"fl-inline\">\\mathbf e_p=\\mathbf e_s\\times\\hat{\\mathbf k}</span> for every ray and the decaying branch <span class=\"fl-inline\">n_2\\cos\\theta_t=i\\sqrt{0.125}</span>.</p><p><b>(a) (3 points)</b> Explain why the Fresnel coefficients have unit magnitude.</p><p><b>(b) (3 points)</b> Calculate their complex values and the phase difference <span class=\"fl-inline\">\\phi_p-\\phi_s</span>.</p><p><b>(c) (3 points)</b> Classify the reflected polarization.</p><p><b>(d) (3 points)</b> What retardance results from two identical reflections in the same plane with consistent bases?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Frustrated total reflection",
-   "prompt": "<p>Two high-index prisms are separated by a low-index gap.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>Two identical transparent high-index prisms are separated by a low-index gap of width <span class=\"fl-inline\">d</span>. The angle gives total internal reflection for an isolated prism face. Write the normal wave number in the gap as <span class=\"fl-inline\">i\\kappa_e</span> with <span class=\"fl-inline\">\\kappa_e&gt;0</span>.</p><p><b>(a) (3 points)</b> List the field amplitudes needed after specifying the incident beam.</p><p><b>(b) (3 points)</b> Explain how the two interfaces determine the gap solution and its large-gap scaling.</p><p><b>(c) (3 points)</b> Why is normal power transfer now possible?</p><p><b>(d) (3 points)</b> What happens as <span class=\"fl-inline\">d</span> tends to zero?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Interface-model audit",
-   "prompt": "<p>A measured reflectance differs from a bare-interface Fresnel prediction.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>An optical sample gives a smaller specular reflectance than the bare-interface Fresnel prediction.</p><p><b>(a) (3 points)</b> List the physical assumptions behind that prediction.</p><p><b>(b) (3 points)</b> Which sample and instrument properties would you check before inferring a new bulk index?</p><p><b>(c) (3 points)</b> Explain how both roughness and a transparent surface film can lower specular reflection.</p><p><b>(d) (3 points)</b> Propose two measurements to discriminate between these mechanisms.</p>",
+   "section": "4"
   }
  ]
 });
