@@ -2,101 +2,101 @@ Feynman.add('3-20', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>The abstract operator is the linear map; matrices, kernels, and differential expressions are representations after bases and domains are specified. Deeper check: Demonstrate the invariance of ⟨<i>ψ|A|ψ</i>⟩ under a unitary basis change.</p>",
+  "why": "<p>An operator specifies how each ket in its domain is mapped. Choose new orthonormal basis vectors as the columns of <span class=\"fl-inline\">U</span> in the old basis. Then <span class=\"fl-inline\">\\psi'=U^\\dagger\\psi</span> and <span class=\"fl-inline\">A'=U^\\dagger A U</span>.</p><span class=\"fl-display\">{\\psi'}^\\dagger A'\\psi'=\\psi^\\dagger UU^\\dagger A UU^\\dagger\\psi</span><span class=\"fl-display\">=\\psi^\\dagger A\\psi.</span><p>The expectation is unchanged because state and operator coordinates transform together.</p>",
   "other": {
-   "A": "<p>Matrix entries transform when the basis changes even though the physical mapping does not.</p>",
-   "B": "<p>Eigenvalues alone do not determine how a general input state is transformed.</p>",
-   "D": "<p>Quantum operators act linearly on state amplitudes before measurement probabilities are formed.</p>"
+   "A": "<p>A diagonal matrix can acquire off-diagonal entries in a rotated basis. Its entries represent the map in specific coordinates.</p>",
+   "B": "<p>Different projectors can share the eigenvalues zero and one but select different directions in state space.</p>",
+   "D": "<p>A linear operator acts on amplitudes and can combine relative phases that probabilities alone have discarded.</p>"
   }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>A linear map preserves addition and complex scalar multiplication, including the phases of coefficients. Deeper check: Explain why knowing every column of a matrix is equivalent to knowing the full linear map in that basis.</p>",
+  "why": "<p>Linearity means that both addition and multiplication by any complex scalar pass through the map unchanged. Expand a ket in a fixed basis.</p><span class=\"fl-display\">A|\\psi\\rangle=\\sum_j\\psi_j A|j\\rangle.</span><p>The image of <span class=\"fl-inline\">|j\\rangle</span> is the <span class=\"fl-inline\">j</span>th matrix column. In finite dimensions those columns determine the image of every input vector.</p>",
   "other": {
-   "B": "<p>Squaring coefficients converts amplitudes into probabilities and destroys the required coherent phase information.</p>",
-   "C": "<p>Dropping the coefficients fails scalar multiplication except in a special numerical case.</p>",
-   "D": "<p>Multiplying coefficients and replacing two kets by an undefined sum does not satisfy either linearity condition.</p>"
+   "B": "<p>Squared magnitudes erase phases. With <span class=\"fl-inline\">c_1=i</span> and <span class=\"fl-inline\">c_2=0</span> the output should still carry the factor <span class=\"fl-inline\">i</span>.</p>",
+   "C": "<p>Setting one coefficient to zero should eliminate the corresponding ket from the output.</p>",
+   "D": "<p>If <span class=\"fl-inline\">c_2=0</span> this rule would annihilate every input of the form <span class=\"fl-inline\">c_1|\\psi\\rangle</span>, even for the identity.</p>"
   }
  },
  "MCQ-03": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Taking the adjoint reverses bra and ket order and complex conjugates the scalar matrix element. Deeper check: State the corresponding restriction on every diagonal element.</p>",
+  "why": "<p>Use the defining inner-product relation for an adjoint and take the complex conjugate of the scalar.</p><span class=\"fl-display\">\\langle i|A^\\dagger|j\\rangle=\\langle j|A|i\\rangle^*=A_{ji}^*.</span><p>For Hermitian <span class=\"fl-inline\">A</span> the diagonal therefore satisfies <span class=\"fl-inline\">A_{ii}=A_{ii}^*</span>, so each diagonal entry is real. An arbitrary operator need not have real diagonal entries.</p>",
   "other": {
-   "A": "<p>Complex conjugation alone gives the entrywise conjugate, not the conjugate transpose.</p>",
-   "C": "<p>Transposition alone fails whenever matrix elements are complex.</p>",
-   "D": "<p>Only special anti-Hermitian operators acquire a minus sign under adjoint.</p>"
+   "A": "<p>Conjugation alone leaves the input and output indices in their original order.</p>",
+   "C": "<p>A transpose alone fails for complex entries. For instance a diagonal <span class=\"fl-inline\">i</span> must become <span class=\"fl-inline\">-i</span>.</p>",
+   "D": "<p>Negating the matrix agrees with its adjoint only for an anti-Hermitian operator.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Using <i>A=A</i><sup>†</sup>, ⟨<i>ψ|A|ψ</i>⟩<i><sup>*</sup>=</i>⟨<i>ψ|A</i><sup>†</sup><i>|ψ</i>⟩, so the scalar is real. Deeper check: Give an example of a unitary transformation that is not itself Hermitian.</p>",
+  "why": "<p>Conjugation interchanges the outer states and takes the adjoint of the operator. For a normalized state and <span class=\"fl-inline\">A^\\dagger=A</span> this gives</p><span class=\"fl-display\">\\langle\\psi|A|\\psi\\rangle^*=\\langle\\psi|A^\\dagger|\\psi\\rangle=\\langle A\\rangle.</span><p>A number equal to its conjugate is real. Unitarity alone gives a different condition. For example <span class=\"fl-inline\">U=iI</span> obeys <span class=\"fl-inline\">U^\\dagger U=I</span> but <span class=\"fl-inline\">U^\\dagger=-U</span>.</p>",
   "other": {
-   "A": "<p>Hermitian matrices may have complex off-diagonal entries and states may have complex amplitudes.</p>",
-   "C": "<p>Hermiticity permits many distinct real eigenvalues and nonzero variances.</p>",
-   "D": "<p>An expectation is a quadratic form, not generally the absolute square of an operator.</p>"
+   "A": "<p>Imaginary off-diagonal entries are possible in conjugate pairs, as in the Pauli matrix <span class=\"fl-inline\">\\sigma_y</span>.</p>",
+   "C": "<p>The matrix <span class=\"fl-inline\">\\operatorname{diag}(1,-1)</span> is Hermitian and has two distinct eigenvalues.</p>",
+   "D": "<p>Squaring an observable changes the moment being measured. The mean itself is real without this step.</p>"
   }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Function composition is read from the state outward: <i>B</i> transforms the ket and <i>A</i> acts on the resulting ket. Deeper check: Explain why <i>[A,B]=0</i> permits, but does not by itself construct, a common eigenbasis in degenerate cases.</p>",
+  "why": "<p>Read <span class=\"fl-inline\">AB|\\psi\\rangle</span> as <span class=\"fl-inline\">A(B|\\psi\\rangle)</span>. For instance <span class=\"fl-inline\">B</span> can prepare a new direction that <span class=\"fl-inline\">A</span> then projects out. Interchanging the steps can change the result.</p><p>For commuting Hermitian matrices, <span class=\"fl-inline\">B</span> maps each eigenspace of <span class=\"fl-inline\">A</span> into itself. Within a degenerate eigenspace one must still choose vectors diagonalizing <span class=\"fl-inline\">B</span> to construct a common eigenbasis.</p>",
   "other": {
-   "A": "<p>Operator composition follows right-to-left application, unlike a verbal reading order.</p>",
-   "B": "<p>Symmetrization defines a different operator and does not replace the ordered product.</p>",
-   "C": "<p>Operator multiplication is generally noncommutative.</p>"
+   "A": "<p>That sequence is written <span class=\"fl-inline\">BA|\\psi\\rangle</span>.</p>",
+   "B": "<p>Symmetrization averages two possible orders. A single product specifies one of them.</p>",
+   "C": "<p>A spin projection followed by a rotation generally differs from the same steps in reverse.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Energy measurement probabilities are <i>|C<sub>n</sub>|<sup>2</sup></i>, so the expectation is their normalized weighted eigenvalue sum. Deeper check: Describe a repeated-measurement histogram whose average approaches the expectation.</p>",
+  "why": "<p>In an orthonormal energy basis, projecting onto each basis ket gives <span class=\"fl-inline\">C_n</span>. For repeated energy measurements on identically prepared copies, the relative frequency of an energy approaches the sum of <span class=\"fl-inline\">|C_n|^2</span> over its eigenspace.</p><span class=\"fl-display\">\\langle E\\rangle=\\sum_n |C_n|^2E_n.</span><p>If the only energies are 1 and 5 with probabilities <span class=\"fl-inline\">3/4</span> and <span class=\"fl-inline\">1/4</span>, the histogram mean approaches 2 even though no individual run gives 2.</p>",
   "other": {
-   "A": "<p>Complex amplitudes are not probabilities and can make the proposed sum nonreal.</p>",
-   "B": "<p>Coherently adding distinct measurement outcomes is not the Born rule for an energy expectation.</p>",
-   "D": "<p>Unoccupied eigenstates receive zero weight rather than an equal census weight.</p>"
+   "A": "<p>Unpaired amplitudes can be complex and acquire a global phase without changing any measured frequency.</p>",
+   "B": "<p>This has energy squared units and introduces cross terms between distinct energy outcomes.</p>",
+   "D": "<p>Uniform weighting is justified only when the preparation gives equal weights in the selected list.</p>"
   }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Dividing by the norm cancels arbitrary scaling and converts component magnitudes into normalized probabilities. Deeper check: Explain why the same invariance makes normalization convenient but not logically mandatory in variational work.</p>",
+  "why": "<p>Normalize by dividing the ket and its bra by <span class=\"fl-inline\">\\sqrt{\\langle\\chi|\\chi\\rangle}</span>. Their two factors yield</p><span class=\"fl-display\">\\langle A\\rangle=\\frac{\\langle\\chi|A|\\chi\\rangle}{\\langle\\chi|\\chi\\rangle}.</span><p>Rescaling by any nonzero <span class=\"fl-inline\">c</span> multiplies numerator and denominator by the same <span class=\"fl-inline\">|c|^2</span>. This is why variational trial functions may retain arbitrary scale when minimizing the energy quotient.</p>",
   "other": {
-   "A": "<p>The unnormalized numerator changes by <i>|c|<sup>2</sup></i> under <i>|χ</i>⟩<i>→ c|χ</i>⟩.</p>",
-   "B": "<p>The inverted ratio has reciprocal units and is not an expectation of A.</p>",
-   "D": "<p>Removing the numerator's magnitude destroys its physical scale rather than normalizing the state.</p>"
+   "A": "<p>Doubling the ket would multiply this expression by four without changing the physical state.</p>",
+   "B": "<p>The inverted quotient has reciprocal units and is undefined for a perfectly valid zero mean.</p>",
+   "D": "<p>Dividing by the magnitude discards the size of the mean and can give a zero denominator.</p>"
   }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Variance is the mean squared deviation from the mean and equals zero exactly for support within one energy eigenspace. Deeper check: Construct two different normalized states with identical sharp energy in a degenerate subspace.</p>",
+  "why": "<p>For normalized <span class=\"fl-inline\">|\\psi\\rangle</span>, the variance is a squared norm.</p><span class=\"fl-display\">(\\Delta E)^2=\\|(H-\\langle H\\rangle)|\\psi\\rangle\\|^2</span><span class=\"fl-display\">=\\langle H^2\\rangle-\\langle H\\rangle^2.</span><p>It vanishes precisely when the state is in one energy eigenspace. If orthonormal <span class=\"fl-inline\">|a\\rangle,|b\\rangle</span> have the same energy <span class=\"fl-inline\">E</span>, then both <span class=\"fl-inline\">(|a\\rangle\\pm|b\\rangle)/\\sqrt2</span> are distinct normalized states with sharp energy <span class=\"fl-inline\">E</span>.</p>",
   "other": {
-   "A": "<p>The sum of moments is positive even in most eigenstates and is not a squared deviation.</p>",
-   "B": "<p>A nonzero eigenvalue can be perfectly sharp.</p>",
-   "C": "<p>Norm error and energy uncertainty are separate quantities.</p>"
+   "A": "<p>An eigenstate of energy <span class=\"fl-inline\">E</span> gives <span class=\"fl-inline\">2E^2</span> here, which need not vanish.</p>",
+   "B": "<p>A balanced mixture of energies <span class=\"fl-inline\">+E</span> and <span class=\"fl-inline\">-E</span> has zero mean but a finite spread for nonzero <span class=\"fl-inline\">E</span>.</p>",
+   "C": "<p>Every normalized state makes this expression zero regardless of energy spread.</p>"
   }
  },
  "MCQ-09": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Each coefficient gains only a unit-magnitude factor <span class=\"fl-inline\">e^{-iE_n t/\\hbar}</span>, leaving its energy-basis magnitude unchanged. Deeper check: Derive the phase oscillation frequency from the two energies.</p>",
+  "why": "<p>With a fixed Hamiltonian each coefficient evolves as <span class=\"fl-inline\">C_n(t)=C_n(0)e^{-iE_nt/\\hbar}</span>. The modulus squared is unchanged. For a pair of occupied levels the coherence evolves as</p><span class=\"fl-display\">C_m^*(t)C_n(t)=C_m^*(0)C_n(0)e^{-i(E_n-E_m)t/\\hbar}.</span><p>The angular frequency <span class=\"fl-inline\">|E_n-E_m|/\\hbar</span> can therefore appear in measurements that mix those levels.</p>",
   "other": {
-   "A": "<p>Distinct energies accumulate different phases, so their relative phase changes.</p>",
-   "B": "<p>Off-diagonal observables can detect the evolving relative phase.</p>",
-   "D": "<p>Interference between energy components can make spatial density time dependent.</p>"
+   "A": "<p>Distinct energy eigenvalues drive distinct phase rates. Only the populations stay fixed in the energy basis.</p>",
+   "B": "<p>An observable with a nonzero matrix element between occupied levels can detect their changing relative phase.</p>",
+   "D": "<p>Overlapping spatial wavefunctions can give an oscillating interference contribution to the density.</p>"
   }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Substitution of <b><i>p</i></b> <i>=-i</i>ℏ ∇ into <i>p<sup>2</sup>/(2m)</i> produces the negative Laplacian plus multiplicative potential energy. Deeper check: Apply the operator to a plane wave and recover <i>E=p<sup>2</sup>/(2m)</i>.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">\\mathbf p=-i\\hbar\\nabla</span> in <span class=\"fl-inline\">H=\\mathbf p^2/(2m)+V</span>. Two derivatives produce the Laplacian and the factor <span class=\"fl-inline\">(-i)^2=-1</span> gives its sign.</p><span class=\"fl-display\">H\\psi=-\\frac{\\hbar^2}{2m}\\nabla^2\\psi+V\\psi.</span><p>For <span class=\"fl-inline\">V=0</span>, <span class=\"fl-inline\">\\nabla^2e^{i\\mathbf k\\cdot\\mathbf r}=-k^2e^{i\\mathbf k\\cdot\\mathbf r}</span> gives <span class=\"fl-inline\">E=\\hbar^2 k^2/(2m)=p^2/(2m)</span>.</p>",
   "other": {
-   "A": "<p>The first derivative represents momentum, not <i>p<sup>2</sup>/(2m)</i>, and has wrong energy dimensions.</p>",
-   "B": "<p>The stated signs would make free kinetic expectations nonpositive and reverse the potential.</p>",
-   "D": "<p>A force-related expression cannot replace the full kinetic-plus-potential Hamiltonian.</p>"
+   "A": "<p>The gradient term is a vector momentum. It cannot be added to a scalar potential energy.</p>",
+   "B": "<p>The proposed kinetic term would give a negative energy for a free plane wave of nonzero momentum.</p>",
+   "D": "<p>For zero potential this expression would vanish even for a moving free particle.</p>"
   }
  },
  "MCQ-11": {

@@ -9,29 +9,32 @@ Feynman.add('3-20', 'practice', {
     "A list containing only the possible measurement outcomes and no information about eigenvectors.",
     "A linear map from input states to output states.",
     "A classical instruction applied separately to probabilities after all amplitudes have been squared."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
    "prompt": "<p>Which equation expresses linearity of an operator <i>A</i>?</p>",
    "choices": [
-    "<i>A(c<sub>1</sub>|ψ</i>⟩<i>+c<sub>2</sub>|φ</i>⟩<i>)=c<sub>1</sub>A|ψ</i>⟩<i>+c<sub>2</sub>A|φ</i>⟩.",
-    "<i>A(c<sub>1</sub>|ψ</i>⟩<i>+c<sub>2</sub>|φ</i>⟩<i>)=|c<sub>1</sub>|<sup>2</sup>A|ψ</i>⟩<i>+|c<sub>2</sub>|<sup>2</sup>A|φ</i>⟩.",
-    "<i>A(c<sub>1</sub>|ψ</i>⟩<i>+c<sub>2</sub>|φ</i>⟩<i>)=A|ψ</i>⟩<i>+A|φ</i>⟩ for arbitrary coefficients.",
-    "<i>A(c<sub>1</sub>|ψ</i>⟩<i>+c<sub>2</sub>|φ</i>⟩<i>)=c<sub>1</sub>c<sub>2</sub>A|ψ+φ</i>⟩ whenever the states overlap."
-   ]
+    "<span class=\"fl-inline\">A(c_1|\\psi\\rangle+c_2|\\phi\\rangle)=c_1A|\\psi\\rangle+c_2A|\\phi\\rangle</span>.",
+    "<span class=\"fl-inline\">A(c_1|\\psi\\rangle+c_2|\\phi\\rangle)=|c_1|^2A|\\psi\\rangle+|c_2|^2A|\\phi\\rangle</span>.",
+    "<span class=\"fl-inline\">A(c_1|\\psi\\rangle+c_2|\\phi\\rangle)=A|\\psi\\rangle+A|\\phi\\rangle</span>.",
+    "<span class=\"fl-inline\">A(c_1|\\psi\\rangle+c_2|\\phi\\rangle)=c_1c_2 A(|\\psi\\rangle+|\\phi\\rangle)</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>For matrix elements <i>A<sub>ij</sub>=</i>⟨ <i>i|A|j</i>⟩, what is <i>(A</i><sup>†</sup><i>)<sub>ij</sub></i>?</p>",
    "choices": [
-    "<i>A<sub>ij</sub><sup>*</sup></i>, with no interchange of the input and output labels.",
-    "<i>A<sub>ji</sub><sup>*</sup></i>.",
-    "<i>A<sub>ji</sub></i>, with indices exchanged but every complex phase retained unchanged.",
-    "<i>-A<sub>ij</sub></i>, because taking an adjoint always reverses the physical operation's sign."
-   ]
+    "<span class=\"fl-inline\">A_{ij}^*</span>.",
+    "<span class=\"fl-inline\">A_{ji}^*</span>.",
+    "<span class=\"fl-inline\">A_{ji}</span>.",
+    "<span class=\"fl-inline\">-A_{ij}</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,51 +45,56 @@ Feynman.add('3-20', 'practice', {
     "Its expectation equals its own complex conjugate.",
     "Hermiticity forces the observable to have one identical eigenvalue in every prepared state.",
     "The imaginary part is removed by taking an absolute square of the operator before measurement."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
    "prompt": "<p>In the product <i>AB|ψ</i>⟩, which operation acts on the state first?</p>",
    "choices": [
-    "<i>A</i> acts first because written symbols must be executed from left to right.",
-    "Both act simultaneously, so the product is always equal to the symmetrized sum <i>(AB+BA)/2</i>.",
-    "The order is meaningless for every pair of quantum operators because matrices are ordinary numbers.",
-    "<i>B</i> acts first."
-   ]
+    "<span class=\"fl-inline\">A</span> acts first.",
+    "The product means <span class=\"fl-inline\">(AB+BA)/2</span>.",
+    "The order is irrelevant for all operator pairs.",
+    "<span class=\"fl-inline\">B</span> acts first."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
    "prompt": "<p>A normalized state is <i>|ψ</i>⟩<i>=Σ<sub>n</sub> C<sub>n</sub>|E<sub>n</sub></i>⟩. Which formula gives its mean energy?</p>",
    "choices": [
-    "⟨ <i>E</i>⟩<i>=Σ<sub>n</sub> C<sub>n</sub>E<sub>n</sub></i>, retaining unpaired complex amplitudes as probabilities.",
-    "⟨ <i>E</i>⟩<i>=|Σ<sub>n</sub> C<sub>n</sub>E<sub>n</sub>|<sup>2</sup></i>, squaring an energy-weighted amplitude.",
-    "⟨ <i>E</i>⟩<i>=Σ<sub>n</sub>|C<sub>n</sub>|<sup>2</sup>E<sub>n</sub></i>.",
-    "⟨ <i>E</i>⟩<i>=Σ<sub>n</sub> E<sub>n</sub>/N</i>, averaging every Hamiltonian eigenvalue regardless of preparation."
-   ]
+    "<span class=\"fl-inline\">\\langle E\\rangle=\\sum_n C_n E_n</span>.",
+    "<span class=\"fl-inline\">\\langle E\\rangle=|\\sum_n C_n E_n|^2</span>.",
+    "<span class=\"fl-inline\">\\langle E\\rangle=\\sum_n |C_n|^2 E_n</span>.",
+    "<span class=\"fl-inline\">\\langle E\\rangle=\\sum_n E_n/N</span> for every preparation in an <span class=\"fl-inline\">N</span>-state basis."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
    "prompt": "<p>How is ⟨ <i>A</i>⟩ computed for a nonzero but unnormalized state <i>|χ</i>⟩?</p>",
    "choices": [
-    "⟨<i>χ|A|χ</i>⟩ alone, regardless of how the vector is rescaled.",
-    "⟨<i>χ|χ</i>⟩<i>/</i>⟨<i>χ|A|χ</i>⟩, because normalization requires reversing the quotient.",
-    "⟨<i>χ|A|χ</i>⟩<i>/</i>⟨<i>χ|χ</i>⟩.",
-    "⟨<i>χ|A|χ</i>⟩<i>/|</i>⟨<i>χ|A|χ</i>⟩<i>|</i>, which keeps only the phase of the numerator."
-   ]
+    "<span class=\"fl-inline\">\\langle\\chi|A|\\chi\\rangle</span>.",
+    "<span class=\"fl-inline\">\\langle\\chi|\\chi\\rangle/\\langle\\chi|A|\\chi\\rangle</span>.",
+    "<span class=\"fl-inline\">\\langle\\chi|A|\\chi\\rangle/\\langle\\chi|\\chi\\rangle</span>.",
+    "<span class=\"fl-inline\">\\langle\\chi|A|\\chi\\rangle/|\\langle\\chi|A|\\chi\\rangle|</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 5,
    "prompt": "<p>Which quantity tests whether an energy expectation is also a sharp energy?</p>",
    "choices": [
-    "⟨ <i>H</i>⟩<i><sup>2</sup>+</i>⟨ <i>H<sup>2</sup></i>⟩, which vanishes for every normalized eigenstate.",
-    "<i>|</i>⟨ <i>H</i>⟩<i>|</i>, because only zero mean energy can be sharp.",
-    "⟨<i>ψ|ψ</i>⟩<i>-1</i>, which measures energy spread after normalization.",
-    "<i>(Δ E)<sup>2</sup>=</i>⟨ <i>H<sup>2</sup></i>⟩<i>-</i>⟨ <i>H</i>⟩<i><sup>2</sup></i>."
-   ]
+    "<span class=\"fl-inline\">\\langle H\\rangle^2+\\langle H^2\\rangle</span>.",
+    "<span class=\"fl-inline\">|\\langle H\\rangle|</span>.",
+    "<span class=\"fl-inline\">\\langle\\psi|\\psi\\rangle-1</span>.",
+    "<span class=\"fl-inline\">(\\Delta E)^2=\\langle H^2\\rangle-\\langle H\\rangle^2</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -97,18 +105,20 @@ Feynman.add('3-20', 'practice', {
     "The expectation of every observable, including those with off-diagonal energy-basis elements.",
     "The probability of each energy outcome.",
     "The position probability density for every possible superposition of stationary states."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 6,
    "prompt": "<p>What is the coordinate-space Hamiltonian for one nonrelativistic particle in a scalar potential?</p>",
    "choices": [
-    "<i>H=-i</i>ℏ ∇ <i>+V(</i> <b><i>r</i></b> <i>)</i>, using momentum rather than kinetic energy.",
-    "<i>H=+</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>/(2m)-V(</i> <b><i>r</i></b> <i>)</i>, reversing both physical signs.",
-    "<i>H=-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>/(2m)+V(</i> <b><i>r</i></b> <i>)</i>.",
-    "<i>H=x</i> ∇ <i>V</i>, omitting the state-independent kinetic operator entirely."
-   ]
+    "<span class=\"fl-inline\">H=-i\\hbar\\nabla+V(\\mathbf r)</span>.",
+    "<span class=\"fl-inline\">H=+\\hbar^2\\nabla^2/(2m)-V(\\mathbf r)</span>.",
+    "<span class=\"fl-inline\">H=-\\hbar^2\\nabla^2/(2m)+V(\\mathbf r)</span>.",
+    "<span class=\"fl-inline\">H=x\\nabla V</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
