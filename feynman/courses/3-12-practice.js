@@ -123,13 +123,14 @@ Feynman.add('3-12', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Which states remain unmixed by the hyperfine interaction plus a z field?</p>",
+   "prompt": "<p>Which product basis kets remain exact eigenstates for nonzero isotropic hyperfine coupling and an arbitrary longitudinal field?</p>",
    "choices": [
     "Only the two antiparallel products.",
     "No state at all.",
     "Every arbitrary superposition.",
     "The two parallel product states."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -137,21 +138,23 @@ Feynman.add('3-12', 'practice', {
    "prompt": "<p>Why must the electron and proton Zeeman terms have carefully tracked signs?</p>",
    "choices": [
     "Hermiticity demands equal positive signs.",
-    "Their magnetic moments have different charge and magnitude conventions.",
+    "The electron moment is antiparallel to its spin and the proton moment is parallel to its spin.",
     "Both particles are electrically neutral.",
     "Signs never affect eigenvectors."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
    "page": 6,
    "prompt": "<p>What causes the mixed zero-projection levels to avoid crossing?</p>",
    "choices": [
-    "The choice of graph paper.",
-    "Normalization of energies.",
+    "A common energy offset in the middle block.",
+    "The opposite slopes of the uncoupled diagonal entries alone.",
     "The nonzero off-diagonal hyperfine coupling.",
-    "A vanishing interaction."
-   ]
+    "Choosing orthogonal product states as basis vectors."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -162,18 +165,20 @@ Feynman.add('3-12', 'practice', {
     "Identical linear shifts.",
     "No shift to every order.",
     "Exponential decay."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>What happens to the mixed eigenstates at very strong field?</p>",
+   "prompt": "<p>Within the fixed four-spin-state model, what happens to the two zero-projection eigenstates when <span class=\"fl-inline\">|(\\mu+\\mu_p)B|\\gg 2|A|</span>?</p>",
    "choices": [
     "They become the same normalized ket.",
     "They leave the four-state space.",
     "They approach the two antiparallel product states.",
     "They remain exactly equal mixtures."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -414,29 +419,32 @@ Feynman.add('3-12', 'practice', {
     "The x-y hyperfine terms flip both spins while preserving total z projection.",
     "Their total z projection differs.",
     "The identity operator swaps them."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>If B reverses, what happens to each Zeeman contribution?</p>",
+   "prompt": "<p>Reverse the static longitudinal field while keeping the product labels fixed. What happens to each nonzero diagonal Zeeman contribution?</p>",
    "choices": [
-    "It squares itself and stays positive.",
-    "Only A changes.",
-    "The tensor-product order reverses.",
+    "Its sign is unchanged because the mixed eigenvalues are even in <span class=\"fl-inline\">B</span>.",
+    "Only the electron contribution changes sign.",
+    "Only the proton contribution changes sign.",
     "It reverses sign."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>If the coupling A were set to zero, what would happen?</p>",
+   "prompt": "<p>In the hydrogen spin model, what would happen to the zero-projection avoided crossing if the hyperfine coupling <span class=\"fl-inline\">A</span> were set to zero?</p>",
    "choices": [
     "The avoided gap would grow.",
     "All fields would vanish.",
     "The product-state levels could cross when their diagonal energies coincide.",
     "The Hilbert space would become one-dimensional."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
@@ -447,18 +455,20 @@ Feynman.add('3-12', 'practice', {
     "Their energies are undefined.",
     "They have no spin constituents.",
     "The field is automatically zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>How large is the minority amplitude parametrically?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">|\\mu'B|\\gg 2A&gt;0</span>, with <span class=\"fl-inline\">\\mu'=\\mu+\\mu_p</span>, what is the leading magnitude of the smaller product-basis amplitude in a mixed eigenstate?</p>",
    "choices": [
-    "Of order <i>μ'B/A</i> and growing",
-    "Exactly one for all fields.",
-    "An unrelated wavelength.",
-    "Of order <i>A/(μ'B)</i>."
-   ]
+    "<span class=\"fl-inline\">|\\mu'B|/A</span>",
+    "<span class=\"fl-inline\">1/\\sqrt2</span>",
+    "<span class=\"fl-inline\">A^2/(\\mu'B)^2</span>",
+    "<span class=\"fl-inline\">A/|\\mu'B|</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",

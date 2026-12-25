@@ -102,37 +102,37 @@ Feynman.add('3-12', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The parallel kets have extremal total z projection and no partner in the same sector, so they remain one-dimensional blocks. Independent check: Inspect the Hamiltonian's first and fourth columns; neither contains an off-diagonal entry.</p>",
+  "why": "<p>The outer products <span class=\"fl-inline\">|++\\rangle</span> and <span class=\"fl-inline\">|--\\rangle</span> have unique total <span class=\"fl-inline\">z</span> projections <span class=\"fl-inline\">+\\hbar</span> and <span class=\"fl-inline\">-\\hbar</span>. The first and fourth Hamiltonian columns have no off-diagonal entries. Only the two zero-projection products have a partner in their own sector.</p>",
   "other": {
    "A": "<p>The antiparallel products are precisely the pair coupled by the transverse hyperfine terms.</p>",
    "B": "<p>The parallel products remain exact eigenstates, so at least two states stay unmixed.</p>",
-   "C": "<p>Only eigenstates or special superpositions remain stationary; arbitrary superpositions generally evolve.</p>"
+   "C": "<p>A general superposition contains several energy phases. In particular, the two antiparallel products are coupled.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The signed magnetic energies reflect distinct electron and proton moments; replacing them by one common sign changes the physical Hamiltonian. Independent check: Evaluate all four diagonal magnetic energies with fixed ket labels and compare their signs.</p>",
+  "why": "<p>For positive moment magnitudes the magnetic term is <span class=\"fl-inline\">\\mu B\\sigma_{ez}-\\mu_p B\\sigma_{pz}</span>. In electron-first order its diagonal entries are</p><span class=\"fl-display\">(d,b,-b,-d),\\quad d=(\\mu-\\mu_p)B,\\quad b=(\\mu+\\mu_p)B.</span><p>Using a common sign would exchange the roles of the sum and difference.</p>",
   "other": {
    "A": "<p>Hermiticity requires real diagonal energies, not equal signs for physically different moments.</p>",
-   "C": "<p>Both particles carry magnetic moments; neither term vanishes because hydrogen is neutral overall.</p>",
+   "C": "<p>Hydrogen as a whole is neutral. Its constituents carry opposite charges and both have spin magnetic moments.</p>",
    "D": "<p>Zeeman signs alter diagonal detuning and therefore change the mixed eigenvectors.</p>"
   }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The off-diagonal element 2A mixes equal-symmetry states and keeps their eigenvalue separation nonzero. Independent check: At B=0, calculate the mixed separation from the exact roots and obtain 4|A|.</p>",
+  "why": "<p>With <span class=\"fl-inline\">b=(\\mu+\\mu_p)B</span>, the coupled pair is separated by</p><span class=\"fl-display\">E_+-E_-=2\\sqrt{4A^2+b^2}.</span><p>At <span class=\"fl-inline\">b=0</span> the two product energies coincide on the diagonal, yet the off-diagonal <span class=\"fl-inline\">2A</span> leaves a minimum gap <span class=\"fl-inline\">4|A|</span>.</p>",
   "other": {
-   "A": "<p>Graphing choices cannot create a physical avoided crossing.</p>",
-   "B": "<p>Energy normalization shifts or rescales a graph but does not couple states.</p>",
-   "D": "<p>A vanishing interaction permits a crossing instead of avoiding it.</p>"
+   "A": "<p>Equal offsets translate both curves together, preserving their separation.</p>",
+   "B": "<p>Opposite diagonal slopes allow the bare energies to meet. A nonzero coupling is required to keep them apart here.</p>",
+   "D": "<p>Orthogonal basis kets can still have equal energies. The matrix element between them controls the avoided crossing.</p>"
   }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The exact roots are even in B, so their leading departure from the zero-field values is quadratic and opposite on the two branches. Independent check: Differentiate each exact square-root energy at B=0 and obtain zero.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">b=(\\mu+\\mu_p)B</span> and expand near zero for <span class=\"fl-inline\">A&gt;0</span>.</p><span class=\"fl-display\">\\sqrt{4A^2+b^2}=2A+\\frac{b^2}{4A}+O(B^4).</span><p>Substituting into <span class=\"fl-inline\">-A\\pm\\sqrt{4A^2+b^2}</span> gives opposite quadratic shifts. The derivative of either root vanishes at <span class=\"fl-inline\">B=0</span>.</p>",
   "other": {
    "B": "<p>The two mixed branches have zero linear slope at the origin, not identical linear shifts.</p>",
    "C": "<p>Their exact square roots produce nonzero even-order corrections.</p>",
@@ -142,7 +142,7 @@ Feynman.add('3-12', 'answers', {
  "MCQ-15": {
   "answer": "C",
   "page": 7,
-  "why": "<p>When diagonal Zeeman detuning dominates 2A, each eigenvector aligns with one antiparallel product basis direction. Independent check: Divide every block entry by the large detuning and identify the surviving diagonal basis vectors.</p>",
+  "why": "<p>Subtract the mean energy and divide by <span class=\"fl-inline\">|b|</span>, where <span class=\"fl-inline\">b=(\\mu+\\mu_p)B</span>. The off-diagonal entries <span class=\"fl-inline\">2A/|b|</span> vanish in the large-field limit, while the diagonal entries approach opposite signs. The eigenvectors therefore approach the two product columns.</p>",
   "other": {
    "A": "<p>Orthogonal eigenstates cannot become the same normalized ket.</p>",
    "B": "<p>Increasing field changes eigenvectors within the same four-dimensional space.</p>",
@@ -352,7 +352,7 @@ Feynman.add('3-12', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Both antiparallel kets have total z projection zero, and the transverse terms connect them by flipping both spins. Independent check: Apply the x and y products to either antiparallel ket and recover the other one.</p>",
+  "why": "<p>Consider <span class=\"fl-inline\">|+-\\rangle</span>. The <span class=\"fl-inline\">x</span> product gives <span class=\"fl-inline\">|-+\\rangle</span>, and the <span class=\"fl-inline\">y</span> product gives <span class=\"fl-inline\">i(-i)|-+\\rangle</span>. Adding them gives the matrix element <span class=\"fl-inline\">2A</span> for a simultaneous spin flip within the zero-projection sector.</p>",
   "other": {
    "A": "<p>A magnetic field changes diagonal energies but does not destroy normalization.</p>",
    "C": "<p>Both antiparallel products have total z projection zero, so this claim reverses the conservation argument.</p>",
@@ -362,17 +362,17 @@ Feynman.add('3-12', 'answers', {
  "MCQ-37": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Every Zeeman term is linear in directed B, so reversing B reverses its contribution. Independent check: Substitute minus B into the Hamiltonian and confirm that every Zeeman diagonal entry reverses.</p>",
+  "why": "<p>For fixed laboratory spin labels the entire Zeeman operator is <span class=\"fl-inline\">B(\\mu\\sigma_{ez}-\\mu_p\\sigma_{pz})</span>. Substituting <span class=\"fl-inline\">-B</span> negates every diagonal contribution. The exact mixed energies can still be even in <span class=\"fl-inline\">B</span> because they depend on its square.</p>",
   "other": {
-   "A": "<p>A linear Zeeman term changes sign under field reversal; it does not remain positive by squaring.</p>",
-   "B": "<p>The internal hyperfine constant A is not reversed with the external field.</p>",
-   "C": "<p>Reversing a physical field does not reorder tensor factors.</p>"
+   "A": "<p>A diagonal entry and an eigenvalue of the complete coupled block can have different field dependence.</p>",
+   "B": "<p>The proton term contains the same directed field, so it changes sign as well.</p>",
+   "C": "<p>The electron contribution also depends linearly on the field and reverses.</p>"
   }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 14,
-  "why": "<p>When A vanishes the coupling and minimum gap vanish together, allowing the diagonal product levels to cross. Independent check: Set A to zero in the two-by-two block and observe that it becomes diagonal.</p>",
+  "why": "<p>Setting <span class=\"fl-inline\">A=0</span> leaves the antiparallel block <span class=\"fl-inline\">\\operatorname{diag}(b,-b)</span>, where <span class=\"fl-inline\">b=(\\mu+\\mu_p)B</span>. Both the coupling and the minimum gap vanish. The two product levels meet at zero field without any mixing.</p>",
   "other": {
    "A": "<p>Removing A removes the gap rather than making it larger.</p>",
    "B": "<p>Setting the spin coupling to zero does not eliminate the applied magnetic field.</p>",
@@ -382,21 +382,21 @@ Feynman.add('3-12', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The zero-field mixed states have zero expectation of the diagonal Zeeman operator, which removes the first-order term. Independent check: Evaluate the zero-field expectation of the magnetic operator in both equal-weight combinations.</p>",
+  "why": "<p>Both zero-field states have equal probabilities on <span class=\"fl-inline\">|+-\\rangle</span> and <span class=\"fl-inline\">|-+\\rangle</span>. The diagonal shifts therefore average to <span class=\"fl-inline\">b/2-b/2=0</span>. The field preserves total <span class=\"fl-inline\">z</span> projection, so the other two zero-field triplet members introduce no first-order mixing with <span class=\"fl-inline\">T_0</span>.</p>",
   "other": {
-   "B": "<p>The singlet and triplet-zero contain two spin constituents even though their mean projections cancel.</p>",
-   "C": "<p>The relevant eigenvalues are well defined at zero field.</p>",
+   "B": "<p>Their energies <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">-3A</span> are well defined. A zero slope is compatible with a nonzero energy.</p>",
+   "C": "<p>Each contains a spin-one-half electron and a spin-one-half proton. The average magnetic shifts cancel.</p>",
    "D": "<p>The first-order coefficient vanishes by expectation value, not by assuming the applied field is zero.</p>"
   }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 14,
-  "why": "<p>First-order eigenvector mixing is the off-diagonal coupling divided by the detuning, of order <i>A/(μ'B)</i>. Independent check: Solve one block row to leading order and compare the small coefficient with A divided by detuning.</p>",
+  "why": "<p>For <span class=\"fl-inline\">b=\\mu' B&gt;0</span> and <span class=\"fl-inline\">b\\gg2A&gt;0</span>, the upper level approaches the first product ket. The other row gives</p><span class=\"fl-display\">\\frac{C_3}{C_2}=\\frac{2A}{\\sqrt{4A^2+b^2}+b}\\simeq\\frac{A}{b}.</span><p>For either sign of field the minority amplitude magnitude scales as <span class=\"fl-inline\">A/|b|</span>, while the minority probability scales as <span class=\"fl-inline\">A^2/b^2</span>.</p>",
   "other": {
    "A": "<p><i>μ'B/A</i> grows with field and therefore describes the inverse of the small mixing parameter.</p>",
-   "B": "<p>The minority amplitude tends toward zero, not one.</p>",
-   "C": "<p>A wavelength has neither the units nor the role of a dimensionless mixing amplitude.</p>"
+   "B": "<p>Equal weights occur at zero field and shrink asymmetrically with increasing bias.</p>",
+   "C": "<p>This gives the leading minority probability after squaring the amplitude.</p>"
   }
  },
  "MCQ-41": {
