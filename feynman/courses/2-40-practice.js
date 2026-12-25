@@ -709,31 +709,36 @@ Feynman.add('2-40', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Kelvin theorem derivation",
-   "prompt": "<p>A closed contour is made of the same particles in inviscid barotropic flow.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A smooth inviscid fluid is barotropic, with <span class=\"fl-inline\">\\rho=\\rho(p)&gt;0</span>, and subject to a potential force <span class=\"fl-inline\">-\\nabla\\phi</span> per mass. A closed curve follows the same fluid particles.</p><p><b>(a) (3 points)</b> Parameterize the moving loop and differentiate its circulation.</p><p><b>(b) (3 points)</b> Evaluate the contribution from the changing line element.</p><p><b>(c) (3 points)</b> Use Euler's equation to prove Kelvin's theorem.</p><p><b>(d) (3 points)</b> Identify the term that can spoil the proof in a viscous fluid.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Vorticity equation",
-   "prompt": "<p>An incompressible inviscid flow has nonzero vorticity.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>Consider a smooth inviscid incompressible flow of uniform density with conservative body forces and vorticity <span class=\"fl-inline\">\\boldsymbol\\omega=\\nabla\\times\\mathbf v</span>.</p><p><b>(a) (3 points)</b> Take the curl of the momentum equation.</p><p><b>(b) (3 points)</b> Expand the result to obtain a material derivative.</p><p><b>(c) (3 points)</b> Explain the geometrical meaning of the surviving velocity-gradient term.</p><p><b>(d) (3 points)</b> Specialize to planar flow independent of the normal coordinate.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Vortex-tube stretching",
-   "prompt": "<p>A material vortex tube lengthens in an incompressible ideal fluid.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A thin material vortex tube stretches uniformly to three times its initial length in an ideal incompressible fluid of constant density with conservative forcing. Its vorticity is nearly uniform on each small cross section.</p><p><b>(a) (3 points)</b> Identify the conserved volume and flux.</p><p><b>(b) (3 points)</b> Find the new cross-sectional area.</p><p><b>(c) (3 points)</b> Determine the change in vorticity and connect it to angular momentum.</p><p><b>(d) (3 points)</b> What can viscosity change?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Baroclinic generation",
-   "prompt": "<p>Pressure and density gradients are not parallel in a compressible fluid.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>An initially irrotational inviscid fluid has nonparallel pressure and density gradients. All body forces are conservative.</p><p><b>(a) (3 points)</b> Identify the assumption violated in the barotropic circulation argument.</p><p><b>(b) (3 points)</b> Compute the curl of the pressure acceleration.</p><p><b>(c) (3 points)</b> Find the initial direction of vorticity production for density increasing along <span class=\"fl-inline\">+x</span> and pressure increasing along <span class=\"fl-inline\">+y</span>.</p><p><b>(d) (3 points)</b> Give a physical example of the mechanism.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Dry-water validity audit",
-   "prompt": "<p>An ideal solution is compared with flow past a real solid body.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A noncirculating potential-flow prediction is compared with a real water stream past a fixed smooth cylinder.</p><p><b>(a) (3 points)</b> State the ideal wall condition and the corresponding viscous one.</p><p><b>(b) (3 points)</b> Describe how circulation, the shape of the exterior domain and mechanical energy enter the ideal prediction.</p><p><b>(c) (3 points)</b> Explain which observations might agree with the ideal model and which can disagree.</p><p><b>(d) (3 points)</b> Design a measurement testing both regions.</p>",
+   "section": "4"
   }
  ]
 });
