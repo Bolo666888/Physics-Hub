@@ -299,41 +299,41 @@ Feynman.add('2-03', 'lessons', [
   "page": 18,
   "groups": [
    {
-    "body": "<p>Integral theorems translate local zeros into boundary independence. If curl vanishes over every spanning surface in a simply connected region, every closed circulation vanishes and line integrals are path independent, allowing a scalar potential. If divergence vanishes, closed flux is zero and field lines do not begin or end inside; locally a vector potential can represent the field as a curl. Holes and singularities can preserve nonzero loop or flux invariants despite pointwise zeros away from excluded sets.</p><p>The central claim is <b>curl-free fields admit scalar potentials locally, while divergence-free fields admit vector</b> <b>potentials locally, with global conclusions depending on domain topology</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is ∇ <i>×</i> <b><i>A</i></b> <i>=0 ⇒</i> <b><i>A</i></b> <i>=</i> ∇ <i>ψ locally;</i> ∇ <i>·</i> <b><i>B</i></b> <i>=0 ⇒</i> <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>C</i></b> <i>locally.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Suppose you measure zero curl around every sufficiently small loop. Can you conclude that any two paths joining the same points give the same line integral? The answer depends on whether a loop formed from those paths can be spanned inside the region where the field is known. A missing point or line can make the difference.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "Testing two different sorts of source",
     "kind": "part",
-    "body": ""
+    "body": "<p>Curl measures oriented circulation per small area. Divergence measures net outward flux per small volume. A uniform field has both derivatives zero. The field <span class=\"fl-inline\">(x,y,z)</span> has zero curl and positive divergence. The field <span class=\"fl-inline\">(-y,x,0)</span> has zero divergence and nonzero curl. Computing one derivative alone gives no general information about the other.</p>"
    },
    {
-    "body": "<p>Path independence lets one define <i>ψ(</i> <b><i>r</i></b> <i>)</i> by integrating from a reference point. Smooth simply connected domains prevent inequivalent loops from winding around excluded structure.</p>",
-    "heading": "Curl-free potential fields"
+    "body": "<p>Fix a reference point <span class=\"fl-inline\">P</span> and try to assign a number to any point <span class=\"fl-inline\">Q</span> by integrating the field.</p><span class=\"fl-display\">\\psi(Q)=\\psi(P)+\\int_P^Q\\mathbf A\\cdot d\\mathbf r.</span><p>Two choices of path give numbers differing by the circulation around one path followed by the reverse of the other. For a smooth curl-free field in a simply connected region this circulation vanishes by Stokes’ theorem. The number is therefore single-valued.</p><p>Extending the path by a short <span class=\"fl-inline\">x</span> step adds <span class=\"fl-inline\">A_x\\,dx</span> to first order, giving <span class=\"fl-inline\">\\partial_x\\psi=A_x</span>. The same argument along <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> establishes <span class=\"fl-inline\">\\mathbf A=\\nabla\\psi</span>. The construction always works in a sufficiently small ball avoiding any singularities.</p>",
+    "heading": "Building a scalar potential from paths"
    },
    {
-    "body": "<p>Zero divergence means no local source or sink. A vector-potential curl representation automatically satisfies the condition, but the potential is not unique.</p>",
-    "heading": "Divergence-free solenoidal fields"
+    "body": "<p>For a smooth field with <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>, the flux through a closed surface vanishes whenever the enclosed volume lies in the domain. Locally one can write <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf C</span>. A curl automatically has zero divergence because mixed second derivatives cancel in pairs.</p><span class=\"fl-display\">\\nabla\\times(\\mathbf C+\\nabla\\chi)=\\nabla\\times\\mathbf C.</span><p>This identity explains why the vector potential is not unique. For a <b>global</b> potential, also check closed surfaces around excluded regions. A radial inverse-square field has zero divergence away from the origin but nonzero flux through a sphere around that missing point. A smooth single vector potential covering that whole sphere would give zero flux by Stokes’ theorem.</p>",
+    "heading": "Vector potentials and closed flux"
    },
    {
-    "body": "<p>Compute the relevant local derivative. State the domain and excluded sets. For curl-free fields, compare loop classes and seek a scalar potential by integrating components consistently. For divergence-free fields, check closed flux and, if useful, construct a vector potential. Distinguish local existence from global single-valued existence.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Write down the domain and mark missing points, axes or surfaces. Test the derivatives where the field is smooth. For a scalar potential integrate one component and retain an arbitrary function of the other coordinates until they too have been matched. A nonzero circulation around an allowed closed path rules out a global single-valued scalar. For a vector potential take the curl and compare all components, then check whether the expression covers the entire required domain.</p>",
+    "heading": "Checking a proposed potential",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> For <b><i>A</i></b> <i>=(2xy)x̂+(x<sup>2</sup>+3y<sup>2</sup>)ŷ</i>, find a potential.</p><p><b>Plan.</b> Integrate the <i>x</i>-component with respect to <i>x</i>, then match the <i>y</i>-component.</p><p><b>Solution.</b> From <i>∂<sub>x</sub>ψ=2xy</i>, <i>ψ=x<sup>2</sup>y+g(y)</i>. Matching <i>∂<sub>y</sub>ψ=x<sup>2</sup>+g'(y)=x<sup>2</sup>+3y<sup>2</sup></i> gives <i>g=y<sup>3</sup>+constant</i>.</p><p><b>Interpretation.</b> The field is path independent on the whole plane.</p><p><b>Check.</b> Cross derivatives <i>2x</i> agree, confirming zero curl.</p>",
+    "body": "<p><b>Problem.</b> Find a scalar <span class=\"fl-inline\">\\psi</span> whose gradient is <span class=\"fl-inline\">\\mathbf A=(2xy,x^2+3y^2)</span> in the plane.</p><p><b>Solution.</b> Integrating <span class=\"fl-inline\">\\partial_x\\psi=2xy</span> while holding <span class=\"fl-inline\">y</span> fixed gives <span class=\"fl-inline\">\\psi=x^2y+g(y)</span>. A function of <span class=\"fl-inline\">y</span> is allowed because its <span class=\"fl-inline\">x</span> derivative vanishes. Now match the other component.</p><span class=\"fl-display\">\\partial_y\\psi=x^2+g'(y)=x^2+3y^2.</span><p>Thus <span class=\"fl-inline\">g'(y)=3y^2</span> and <span class=\"fl-inline\">\\psi=x^2y+y^3+C</span>. Differentiating either field component with respect to the other coordinate gives <span class=\"fl-inline\">2x</span>, as required for zero curl. This polynomial potential is single-valued everywhere, so line integrals depend only on endpoints.</p>",
     "heading": "Worked Example 13 - Finding a scalar potential",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> In the punctured plane, <b><i>A</i></b> <i>=(-yx̂+xŷ)/(x<sup>2</sup>+y<sup>2</sup>)</i>. Discuss curl and circulation around a circle centered at the origin.</p><p><b>Plan.</b> Compute away from the origin and then integrate a winding loop.</p><p><b>Solution.</b> Curl is zero for <i>r&gt;0</i>, yet on a circle <b><i>A</i></b> <i>=φ̂/r</i>, so circulation is <i>2π</i>. The origin is excluded and the loop cannot shrink through it.</p><p><b>Interpretation.</b> Local curl-free behavior does not guarantee a global single-valued potential on a multiply connected domain.</p><p><b>Check.</b> A loop not winding around the origin can have zero circulation.</p>",
+    "body": "<p><b>Problem.</b> On the plane with the origin removed, consider <span class=\"fl-inline\">\\mathbf A=(-y,x)/(x^2+y^2)</span>. Find its curl and circulation around a counterclockwise circle centered at the origin.</p><p><b>Solution.</b> Write <span class=\"fl-inline\">r^2=x^2+y^2</span>. The two cross derivatives coincide at every allowed point.</p><span class=\"fl-display\">\\partial_x A_y=\\frac{y^2-x^2}{r^4}=\\partial_y A_x.</span><p>The local curl vanishes. But along a circle of radius <span class=\"fl-inline\">R</span>, the field is <span class=\"fl-inline\">\\hat{\\boldsymbol\\phi}/R</span> and the displacement is <span class=\"fl-inline\">R\\hat{\\boldsymbol\\phi}\\,d\\phi</span>. Hence</p><span class=\"fl-display\">\\oint\\mathbf A\\cdot d\\mathbf r=\\int_0^{2\\pi}d\\phi=2\\pi.</span><p>A flat disk spanning this loop contains the excluded origin. Stokes’ theorem on that disk would require the missing field value and regularity there. The polar angle is a local potential, but it changes by <span class=\"fl-inline\">2\\pi</span> after a turn. A loop with zero net winding has zero circulation.</p>",
     "heading": "Worked Example 14 - Curl-free around a hole",
     "kind": "example"
    },
    {
-    "body": "<p>Does a divergence-free field have zero flux through every open surface?</p>",
+    "body": "<p>If the divergence of a smooth field vanishes in a whole ball, must the flux through a flat disk in that ball vanish? How does the answer change for the boundary of the ball?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It has zero net flux through closed surfaces. Flux can enter one part and leave another, and an individual open surface can have nonzero flux.</p>"
+    "answer": "<p>A uniform field normal to the disk gives nonzero flux through it. On the closed sphere the incoming and outgoing fluxes cancel. The divergence theorem applies because the field is defined throughout the enclosed ball.</p>"
    },
    {
     "body": "<p>The words 'curl-free' and 'divergence-free' are not synonyms. One concerns loop circulation and scalar potentials; the other concerns closed flux and vector potentials. A field can satisfy either, both, or neither.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-03T-20-12.webp\" alt=\"Topology Curl Divergence · oriented path · reverse the path and the circulation changes sign\"></button><figcaption>A punctured domain separates local curl-free behavior from global path independence.</figcaption></figure>",
@@ -348,33 +348,33 @@ Feynman.add('2-03', 'lessons', [
   "page": 20,
   "groups": [
    {
-    "body": "<p>The chapter's results form a coherent boundary calculus. A gradient integrated along a one-dimensional path becomes values on its zero-dimensional endpoints. Divergence integrated over a three-dimensional volume becomes flux on its two-dimensional boundary. Curl integrated over a two-dimensional surface becomes circulation on its one-dimensional boundary. Orientation and cancellation make the pattern work. These theorems translate between local field equations and finite measurements.</p><p>The central claim is <b>the three central integral theorems pair local derivatives with boundaries of the next dimension</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>∫</i> ∇ <i>ψ· d</i> <b><i>r</i></b> <i>=Δψ, ∫<sub>V</sub></i> ∇ <i>·</i> <b><i>A</i></b> <i>dV=∮ <sub>∂ V</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>, ∫<sub>S</sub></i> ∇ <i>×</i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>=∮ <sub>∂ S</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>A path ends in points, a surface ends in curves, and a volume is enclosed by surfaces. Each integral theorem replaces a sum of local changes by a measurement on the corresponding boundary. Neighboring pieces contribute opposite signs on what they share.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "Matching the derivative to the geometry",
     "kind": "part",
-    "body": ""
+    "body": "<p><b>Along a path</b>, the projection of a gradient gives the change of a scalar. The two ends carry opposite signs.</p><span class=\"fl-display\">\\int_P^Q\\nabla\\psi\\cdot d\\mathbf r=\\psi(Q)-\\psi(P).</span><p><b>Across a surface</b>, the normal component of curl sums the circulation of little loops. Shared edges cancel, leaving the oriented rim.</p><span class=\"fl-display\">\\int_S(\\nabla\\times\\mathbf A)\\cdot d\\mathbf a=\\oint_{\\partial S}\\mathbf A\\cdot d\\boldsymbol\\ell.</span><p><b>Inside a volume</b>, divergence adds the net outward flux of little cells. Shared faces cancel, leaving the outward surface.</p><span class=\"fl-display\">\\int_V\\nabla\\cdot\\mathbf A\\,dV=\\oint_{\\partial V}\\mathbf A\\cdot d\\mathbf a.</span>"
    },
    {
-    "body": "<p>Each theorem connects an interior derivative with data on the oriented boundary. Applying a boundary twice gives nothing because endpoints cancel, closed surfaces have no boundary, and closed boundary curves close.</p>",
-    "heading": "Boundary hierarchy"
+    "body": "<p>The rim of a disk is a loop with no loose endpoints. The surface of a ball has no rim. In each case taking the boundary of a boundary leaves nothing. This geometric cancellation is reflected in the two differential identities</p><span class=\"fl-display\">\\nabla\\times\\nabla\\psi=0,\\qquad \\nabla\\cdot(\\nabla\\times\\mathbf A)=0.</span><p>To see the second, integrate the left side over a small volume. Gauss turns it into flux of a curl through a closed surface. Stokes turns that flux into a circulation around its boundary, which is empty. Smoothness lets the argument apply to arbitrarily small volumes.</p>",
+    "heading": "Taking a boundary twice"
    },
    {
-    "body": "<p>Integral methods excel when symmetry or boundary data simplify one side; differential methods excel for local evolution and general computation. They are equivalent under the theorem hypotheses.</p>",
-    "heading": "Method selection"
+    "body": "<p>For an endpoint change, try a scalar potential. For a prescribed circulation, compare a direct line integral with the flux of the curl. For a total outward flow, compare boundary data with the divergence throughout the volume. The local equations are especially useful when a field evolves or when numerical methods resolve many small cells.</p>",
+    "heading": "Which calculation is easier?"
    },
    {
-    "body": "<p>Classify the domain dimension and boundary: path/endpoints, volume/closed surface, or surface/boundary loop. Match gradient, divergence, or curl. Declare orientation. Choose the side with simpler known data. Check theorem hypotheses and singularities. Finally translate the mathematical result back into change, net outflow, or circulation.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Name the orientation, mark singularities and confirm that the field is defined on the integration region. Check dimensions. The extra length factor in an area or volume integral cancels the inverse length introduced by the derivative. Report whether the number represents a scalar difference, a circulation or a net outflow.</p>",
+    "heading": "Before interpreting the answer",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> You know ∇ <i>·</i> <b><i>A</i></b> <i>=6</i> throughout a sphere of radius (R) and want total outward flux. Which route is shortest?</p><p><b>Plan.</b> Match a volume divergence to a closed boundary flux.</p><p><b>Solution.</b> Gauss's theorem gives <i>Phi=∫<sub>V</sub>6,dV=6(4π R<sup>3</sup>/3)=8π R<sup>3</sup></i>.</p><p><b>Interpretation.</b> No pointwise boundary field is needed.</p><p><b>Check.</b> The result scales as divergence times volume.</p>",
+    "body": "<p><b>Problem.</b> The divergence of a smooth field <span class=\"fl-inline\">\\mathbf A</span> is 6 throughout a ball of radius <span class=\"fl-inline\">R</span>. Find the total outward flux through the sphere. Must the normal field be the same everywhere?</p><p><b>Solution.</b> The specified quantity is a volume density of outward flux. Integrate it over the ball and use the divergence theorem.</p><span class=\"fl-display\">\\Phi=\\int_V6\\,dV=6\\frac{4\\pi R^3}{3}=8\\pi R^3.</span><p>Dividing by the area gives the mean normal component <span class=\"fl-inline\">2R</span>. The pointwise value can vary. Adding a constant vector to the field changes its projection at many points on the sphere while leaving its divergence and total flux unchanged.</p>",
     "heading": "Worked Example 15 - Choosing the theorem",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For smooth (psi), explain why applying Stokes to <b><i>A</i></b> <i>=</i> ∇ <i>ψ</i> gives zero around every contractible loop.</p><p><b>Plan.</b> Combine curl-of-gradient identity with Stokes.</p><p><b>Solution.</b> The surface integrand is ∇ <i>×</i> ∇ <i>ψ=0</i>, so boundary circulation vanishes. This agrees with the gradient theorem because the loop's start and end coincide.</p><p><b>Interpretation.</b> Two independent theorems reveal the same boundary-of-boundary cancellation.</p><p><b>Check.</b> A singular or multivalued (psi) would require renewed domain analysis.</p>",
+    "body": "<p><b>Problem.</b> For a smooth, single-valued scalar <span class=\"fl-inline\">\\psi</span>, show in two ways that <span class=\"fl-inline\">\\mathbf A=\\nabla\\psi</span> has zero circulation around a contractible loop in its domain.</p><p><b>Solution.</b> First choose an oriented spanning surface <span class=\"fl-inline\">S</span> in the domain. Each component of the curl contains the difference of equal mixed derivatives. Stokes’ theorem gives</p><span class=\"fl-display\">\\oint_{\\partial S}\\nabla\\psi\\cdot d\\boldsymbol\\ell=\\int_S(\\nabla\\times\\nabla\\psi)\\cdot d\\mathbf a=0.</span><p>Alternatively, the gradient theorem gives <span class=\"fl-inline\">\\psi(P)-\\psi(P)=0</span> at the common start and finish. This second argument works for any closed loop on which the same single-valued potential is defined, even if a hole prevents filling the loop with a surface. A multivalued angle requires extra care.</p>",
     "heading": "Worked Example 16 - A nested consistency check",
     "kind": "example"
    },
