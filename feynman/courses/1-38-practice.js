@@ -653,13 +653,15 @@ Feynman.add('1-38', 'practice', {
    "id": "FRQ-08",
    "page": 17,
    "title": "Hydrogen scale derivation",
-   "prompt": "<p>Use <i>E(a)=</i>ℏ<i><sup>2</sup>/(2ma<sup>2</sup>)-e<sup>2</sup>/(4πε<sub>0</sub>a)</i>.</p><p><b>(a) (3 points)</b> Differentiate and derive the minimizing radius.</p><p><b>(b) (3 points)</b> Show the stationary point is a minimum.</p><p><b>(c) (3 points)</b> Evaluate the energy algebraically at that radius.</p><p><b>(d) (3 points)</b> State why the argument is insightful but not a complete quantum solution.</p>"
+   "prompt": "<p>For a hydrogen atom with a fixed proton, use the estimate <span class=\"fl-inline\">E(a)=\\hbar^2/(2ma^2)-e^2/(4\\pi\\epsilon_0 a)</span>, where <span class=\"fl-inline\">m</span> is the electron mass and <span class=\"fl-inline\">a&gt;0</span> is a trial length.</p><p><b>(a) (3 points)</b> Differentiate and derive the minimizing radius.</p><p><b>(b) (3 points)</b> Show the stationary point is a minimum.</p><p><b>(c) (3 points)</b> Evaluate the energy algebraically at that radius.</p><p><b>(d) (3 points)</b> State why the argument is insightful but not a complete quantum solution.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Compression of electronic matter",
-   "prompt": "<p>A simple localization model assigns electronic kinetic energy per particle proportional to <i>1/a<sup>2</sup></i>.</p><p><b>(a) (3 points)</b> Find the energy factor when spacing changes from <i>a</i> to <i>0.80a</i>.</p><p><b>(b) (3 points)</b> Compare with a Coulomb term proportional to <i>-1/a</i>.</p><p><b>(c) (3 points)</b> Explain why the total need not decrease without bound.</p><p><b>(d) (3 points)</b> Identify the additional many-electron principle and one model limitation.</p>"
+   "prompt": "<p>A simple localization model assigns electronic kinetic energy per particle proportional to <i>1/a<sup>2</sup></i>.</p><p><b>(a) (3 points)</b> Find the energy factor when spacing changes from <i>a</i> to <i>0.80a</i>.</p><p><b>(b) (3 points)</b> Compare with a Coulomb term proportional to <i>-1/a</i>.</p><p><b>(c) (3 points)</b> Explain why the total need not decrease without bound.</p><p><b>(d) (3 points)</b> Identify the additional many-electron principle and one model limitation.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
