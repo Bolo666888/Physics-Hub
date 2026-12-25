@@ -153,7 +153,8 @@ Feynman.add('2-33', 'practice', {
     "<i>R<sub>q</sub>-T<sub>q</sub>=1</i>.",
     "<i>R<sub>q</sub>=T<sub>q</sub></i> always.",
     "<i>R<sub>q</sub>+T<sub>q</sub>=0</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -164,18 +165,20 @@ Feynman.add('2-33', 'practice', {
     "Energy flows into the source.",
     "A phase reversal relative to the declared field basis.",
     "The interface violates Maxwell equations."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>When does p-polarized reflection vanish for lossless nonmagnetic media?</p>",
+   "prompt": "<p>At which angle does p-polarized reflection vanish for a bare interface between two distinct transparent, nonmagnetic media?</p>",
    "choices": [
     "<i>sinθ<sub>B</sub>=n<sub>1</sub>/n<sub>2</sub></i> for every direction.",
     "<i>θ<sub>B</sub>=0</i> always.",
     "<i>tanθ<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i>.",
     "At the s-polarization critical angle only."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
@@ -186,29 +189,32 @@ Feynman.add('2-33', 'practice', {
     "It makes frequency zero.",
     "It creates infinite surface charge.",
     "A slow transition avoids a sharp impedance mismatch and lets the wave adapt continuously."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>At normal incidence into a metal, what is the amplitude coefficient?</p>",
+   "prompt": "<p>At normal incidence from a transparent medium of real index <span class=\"fl-inline\">n_1</span> into a nonmagnetic metal of index <span class=\"fl-inline\">\\widetilde n_2</span>, what is the electric reflection amplitude in one fixed tangential direction?</p>",
    "choices": [
     "<i>r=n<sub>1</sub>+ñ<sub>2</sub></i>.",
     "<i>r=ñ<sub>2</sub>/n<sub>1</sub></i> always.",
     "<i>r=0</i> for every metal.",
     "<i>r=(n<sub>1</sub>-ñ<sub>2</sub>)/(n<sub>1</sub>+ñ<sub>2</sub>)</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>What happens when a metal's extinction coefficient becomes very large?</p>",
+   "prompt": "<p>For fixed real indices <span class=\"fl-inline\">n_1,n&gt;0</span>, how does normal-incidence reflectance change when the metal index <span class=\"fl-inline\">n+i\\kappa</span> has increasingly large <span class=\"fl-inline\">\\kappa</span>?</p>",
    "choices": [
     "Reflectance approaches a large negative number.",
     "Its normal-incidence reflectance approaches one.",
     "All incident power necessarily enters and is absorbed.",
     "The boundary disappears."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
@@ -219,7 +225,8 @@ Feynman.add('2-33', 'practice', {
     "<i>A=1-R</i>.",
     "<i>A=R<sup>2</sup></i> always.",
     "<i>A=0</i> for every conductor."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
@@ -230,18 +237,20 @@ Feynman.add('2-33', 'practice', {
     "<i>sinθ<sub>c</sub>=n<sub>1</sub>/n<sub>2</sub></i>.",
     "<i>cosθ<sub>c</sub>=n<sub>2</sub>/n<sub>1</sub></i> always.",
     "<i>θ<sub>c</sub>=90<sup>°</sup></i> for every pair."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Above critical angle, what is the transmitted normal wave number?</p>",
+   "prompt": "<p>Above the critical angle at an ideal lossless interface, what is the nature of the transmitted normal wave number?</p>",
    "choices": [
     "Equal to the incident normal component.",
     "Pure imaginary in the ideal lossless case.",
     "Zero for every angle.",
     "A negative real number only."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
@@ -252,18 +261,20 @@ Feynman.add('2-33', 'practice', {
     "Yes, the same power as a propagating transmitted wave.",
     "It has no field energy anywhere.",
     "It always supplies gain."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>How does evanescent penetration behave near the critical angle?</p>",
+   "prompt": "<p>As incidence approaches the critical angle from above in two lossless media, what happens to the field-amplitude penetration depth?</p>",
    "choices": [
     "It vanishes abruptly.",
     "It is independent of angle.",
     "It grows because the decay constant tends to zero.",
     "It becomes a negative length."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
@@ -274,7 +285,8 @@ Feynman.add('2-33', 'practice', {
     "A failure of Maxwell equations.",
     "Reflection from a perfectly isolated single interface.",
     "Absorption that requires no second body."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",
@@ -285,7 +297,8 @@ Feynman.add('2-33', 'practice', {
     "The speed of light in vacuum changes.",
     "Boundary conditions no longer apply.",
     "Multiple interface amplitudes interfere and the transition impedance changes."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>What changes for an absorbing second medium?</p>",
+   "prompt": "<p>At a bare interface leading into a passive absorbing half-space, what changes in the power balance as the wave penetrates the second medium?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "The flux entering the material must equal the flux at every deeper plane.",
+    "The reflection coefficient alone must become purely imaginary.",
+    "The normal energy flux is no longer defined in the second medium.",
     "Some entering energy is dissipated, and the full Poynting-flux balance must include absorption."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What is reflectance for <i>r=-0.3</i>?</p>",
+   "prompt": "<p>A wave has electric-field reflection amplitude <span class=\"fl-inline\">r=-0.30</span> at a bare interface. What fraction of incident power is reflected?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "<span class=\"fl-inline\">-0.09</span>.",
+    "<span class=\"fl-inline\">0.30</span>.",
     "<i>0.09</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">0.70</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>What is the reflected polarization at that angle for mixed incident light?</p>",
+   "prompt": "<p>Light containing nonzero s and p components strikes a bare interface between distinct transparent nonmagnetic indices at the Brewster angle. What is the reflected polarization?</p>",
    "choices": [
     "Purely s polarized.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Purely p polarized.",
+    "Circularly polarized regardless of the input phase.",
+    "The same s and p power ratio as the incident beam."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>What device uses a related engineered transition?</p>",
+   "prompt": "<p>Which optical device deliberately shapes the transition between the incident medium and a substrate to reduce reflected light?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A uniform opaque stop blocking the entire incident beam.",
+    "A plane mirror designed for maximum return at the operating wavelength.",
     "An antireflection coating or impedance taper.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A rotating polarizer placed after the reflected light has left the interface."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>How is reflectance computed?</p>",
+   "prompt": "<p>For a complex electric reflection coefficient <span class=\"fl-inline\">r</span> at a metal surface illuminated from a transparent medium, how is reflectance computed?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "<span class=\"fl-inline\">R=r^2</span> for every complex <span class=\"fl-inline\">r</span>.",
+    "<span class=\"fl-inline\">R=\\operatorname{Re}r</span>.",
+    "<span class=\"fl-inline\">R=|1+r|^2</span>.",
     "<i>R=|r|<sup>2</sup></i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Does this mean the material is lossless?</p>",
+   "prompt": "<p>If a metal with large finite extinction coefficient reflects nearly all normally incident light, does that establish that the metal is lossless?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "No; the small field that enters can still dissipate strongly.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes. Near-unit reflectance forces zero local electric current.",
+    "No. The small fraction of power that enters can still be absorbed over a short distance.",
+    "Yes. Any positive extinction coefficient would force zero reflection.",
+    "No. All incident power must also be absorbed inside the metal."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What changes for a thin film?</p>",
+   "prompt": "<p>A metal film is thin enough to transmit measurable light. What correction is needed when inferring absorption from its measured reflectance?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Set <span class=\"fl-inline\">A=1-R</span> independently of thickness.",
+    "Add transmitted power to the loss, giving <span class=\"fl-inline\">A=1-R+T</span>.",
+    "Take the absorbed fraction to be the square of the amplitude transmission coefficient.",
     "Nonzero transmission must also be included."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>From which side must light arrive?</p>",
+   "prompt": "<p>For total internal reflection at a single bare interface between positive, transparent, isotropic media, from which side must light arrive?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "From the lower-index side at an angle close to grazing.",
+    "From either medium provided the two indices are unequal.",
+    "From the side with the smaller angle of refraction at fixed tangential wave number.",
     "From the higher-index medium."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>What spatial behavior follows?</p>",
+   "prompt": "<p>A transmitted wave in a lossless half-space <span class=\"fl-inline\">z&gt;0</span> has <span class=\"fl-inline\">k_{2z}=i\\kappa_e</span> with <span class=\"fl-inline\">\\kappa_e&gt;0</span> and spatial factor <span class=\"fl-inline\">e^{ik_{2z}z}</span>. What normal spatial behavior follows?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "A traveling wave with constant magnitude in the normal direction.",
     "An exponentially decaying evanescent field.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Exponential growth for positive depth.",
+    "Complete disappearance of the electric and magnetic fields at the surface."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>What is the reflection magnitude?</p>",
+   "prompt": "<p>For ideal total internal reflection at a single interface with no absorption or second nearby body, what is the magnitude of the electric reflection coefficient?</p>",
    "choices": [
     "One.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Zero.",
+    "Strictly between zero and one because an evanescent field exists.",
+    "Greater than one because the evanescent wave stores energy."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What happens farther above the critical angle?</p>",
+   "prompt": "<p>At fixed frequency and indices, what happens to evanescent penetration as the angle measured from the normal moves farther above the critical angle toward grazing?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "The decay constant vanishes and the penetration depth diverges.",
+    "The normal wave number becomes real a second time.",
+    "The penetration length stays fixed because the material indices have not changed.",
     "The decay constant grows and penetration shrinks."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>How does coupling vary with gap width?</p>",
+   "prompt": "<p>For frustrated total internal reflection in the weak-coupling limit, how does the transmitted power change as the low-index gap width <span class=\"fl-inline\">d</span> increases at fixed incidence?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It increases exponentially with gap width.",
+    "It varies only with the sign of the gap width.",
+    "It remains independent of separation whenever the outer materials have equal index.",
     "It decreases approximately exponentially with width."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>Can a suitable coating suppress one wavelength's reflection?</p>",
+   "prompt": "<p>Can a lossless single-layer coating between two different transparent media eliminate normal-incidence reflection at a chosen vacuum wavelength?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "No. Only absorption can reduce the reflected beam to zero.",
     "Yes, through amplitude and phase cancellation.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes. Any half-wave layer necessarily cancels all reflection, independent of index.",
+    "No. Matching the phase always prevents the amplitudes from matching."
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",

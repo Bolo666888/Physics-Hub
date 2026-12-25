@@ -62,67 +62,67 @@ Feynman.add('2-33', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 9,
-  "why": "<p>No absorption or gain leaves reflected plus transmitted normal power equal to incident power.</p>"
+  "why": "<p>In a steady state there is no net accumulation of energy at a lossless boundary. Equating the incoming normal power with the sum of outgoing normal powers and dividing by the incident value gives <span class=\"fl-inline\">R_q+T_q=1</span> separately for each polarization <span class=\"fl-inline\">q</span>.</p>"
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Power depends on modulus squared, while amplitude sign encodes phase.</p>"
+  "why": "<p>A negative real coefficient has argument <span class=\"fl-inline\">\\pi</span> modulo <span class=\"fl-inline\">2\\pi</span>. In the stated amplitude basis the reflected field oscillates with opposite sign. The reflected power involves its absolute square, so a negative amplitude still gives positive reflectance.</p>"
  },
  "MCQ-15": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Set the p-amplitude numerator to zero and use Snell's law.</p>"
+  "why": "<p>The p numerator vanishes for <span class=\"fl-inline\">n_2\\cos\\theta_i=n_1\\cos\\theta_t</span>. Together with Snell's law and distinct indices this yields <span class=\"fl-inline\">\\theta_i+\\theta_t=90^\\circ</span>. Replace <span class=\"fl-inline\">\\sin\\theta_t</span> with <span class=\"fl-inline\">\\cos\\theta_i</span> in Snell's law to find <span class=\"fl-inline\">\\tan\\theta_B=n_2/n_1</span>.</p>"
  },
  "MCQ-16": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Reflection arises from coherent mismatch; distributing a small change over many phases can suppress backward amplitude.</p>"
+  "why": "<p>At a sharp step, the forward wave on one side usually cannot satisfy both field boundary conditions by itself. A smooth transition spreads small reflections over many positions with different phases. If the impedance varies slowly on a wavelength scale and there is no turning point, the backward contributions can largely cancel.</p>"
  },
  "MCQ-17": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The Fresnel difference-over-sum remains valid with a complex index.</p>"
+  "why": "<p>With a fixed tangential electric direction, a normal-incidence boundary still requires <span class=\"fl-inline\">1+r=t</span> and <span class=\"fl-inline\">n_1(1-r)=\\widetilde n_2t</span>. Elimination gives <span class=\"fl-inline\">r=(n_1-\\widetilde n_2)/(n_1+\\widetilde n_2)</span>. Its phase can be neither zero nor <span class=\"fl-inline\">\\pi</span> in a metal.</p>"
  },
  "MCQ-18": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The complex-index mismatch makes numerator and denominator moduli nearly equal.</p>"
+  "why": "<p>At a nonmagnetic metal surface with <span class=\"fl-inline\">\\widetilde n_2=n+i\\kappa</span>, the same <span class=\"fl-inline\">\\kappa^2</span> term appears above and below the line.</p><span class=\"fl-display\">R=\\frac{(n_1-n)^2+\\kappa^2}{(n_1+n)^2+\\kappa^2}</span><p>At fixed <span class=\"fl-inline\">n_1,n</span> the two terms dominate equally as <span class=\"fl-inline\">\\kappa</span> becomes large, so <span class=\"fl-inline\">R</span> tends to one.</p>"
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>There is no far-side transmitted power, so incident power splits into reflection and absorption.</p>"
+  "why": "<p>Normalize incident power to one. A thick opaque sample has negligible outgoing transmission. With all reflection included, conservation gives <span class=\"fl-inline\">A=1-R</span>. The absorption of a good mirror can therefore be small despite a large local extinction coefficient.</p>"
  },
  "MCQ-20": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Set the transmitted angle to ninety degrees in Snell's law.</p>"
+  "why": "<p>The critical direction is reached when the transmitted ray is grazing, <span class=\"fl-inline\">\\theta_t=90^\\circ</span>. Snell's law then gives <span class=\"fl-inline\">n_1\\sin\\theta_c=n_2</span>. A critical angle below <span class=\"fl-inline\">90^\\circ</span> requires <span class=\"fl-inline\">n_2/n_1&lt;1</span>.</p>"
  },
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The tangential component exceeds the second medium's total propagation wave number.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">k_0=\\omega/c</span>. The transmitted normal component obeys <span class=\"fl-inline\">k_{2z}^2=k_0^2(n_2^2-n_1^2\\sin^2\\theta_i)</span>. Above critical incidence the expression in parentheses is negative. The physical root in <span class=\"fl-inline\">z&gt;0</span> for <span class=\"fl-inline\">e^{ik_{2z}z}</span> is positive imaginary.</p>"
  },
  "MCQ-22": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The relevant field components are in quadrature for the normal flux, giving zero time average.</p>"
+  "why": "<p>The tangential electric and magnetic factors that enter the normal Poynting flux are in quadrature for a single decaying evanescent wave in a lossless medium. Their cycle average in that direction vanishes. A real tangential wave number still allows energy flow parallel to the surface.</p>"
  },
  "MCQ-23": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The square root controlling decay approaches zero at threshold.</p>"
+  "why": "<p>The field penetration length is <span class=\"fl-inline\">1/\\kappa_e</span> with <span class=\"fl-inline\">\\kappa_e=(\\omega/c)\\sqrt{n_1^2\\sin^2\\theta_i-n_2^2}</span>. Approaching critical incidence from above makes the square root tend to zero. The ideal plane-wave decay length grows without bound.</p>"
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>A finite low-index gap supports evanescent coupling between two propagating regions.</p>"
+  "why": "<p>A second high-index body within the evanescent tail changes the boundary conditions. Both decaying and returning gap fields are then present. Together they can transport real normal power through the gap into a propagating wave in the second body.</p>"
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Reflection is determined by the entire interfacial structure and phase accumulation.</p>"
+  "why": "<p>Each film interface produces a reflected amplitude. The wave returning from the lower boundary accumulates a round-trip phase through the coating. Varying the layer index or thickness changes both the amplitude matching and the phase of the sum.</p>"
  },
  "MCQ-26": {
   "answer": "B",
@@ -187,67 +187,67 @@ Feynman.add('2-33', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 23,
-  "why": "<p>No absorption or gain leaves reflected plus transmitted normal power equal to incident power. In the changed situation, Some entering energy is dissipated, and the full Poynting-flux balance must include absorption.</p>"
+  "why": "<p>With no absorbing sheet, the flux just inside is still the incident flux minus the reflected flux. It decreases with depth as energy is dissipated. Over a finite layer the appropriate accounting is <span class=\"fl-inline\">R+T_{\\rm out}+A=1</span>, where <span class=\"fl-inline\">A</span> is the absorbed fraction within it.</p>"
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Power depends on modulus squared, while amplitude sign encodes phase. In the changed situation, <i>0.09</i>.</p>"
+  "why": "<p>The ratio of reflected to incident normal flux magnitudes is <span class=\"fl-inline\">|r|^2=(-0.30)^2=0.090</span>. This is nine percent. The phase reversal affects interference with other fields.</p>"
  },
  "MCQ-40": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Set the p-amplitude numerator to zero and use Snell's law. In the changed situation, Purely s polarized.</p>"
+  "why": "<p>At <span class=\"fl-inline\">\\theta_B</span> the reflected p amplitude is zero. The s coefficient remains nonzero for distinct indices, so the reflected electric field points perpendicular to the incidence plane. Pure p input alone would leave no reflected beam in this idealization.</p>"
  },
  "MCQ-41": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Reflection arises from coherent mismatch; distributing a small change over many phases can suppress backward amplitude. In the changed situation, An antireflection coating or impedance taper.</p>"
+  "why": "<p>A graded antireflection coating can transform the optical admittance gradually. A discrete thin film achieves a related effect by combining reflections with carefully chosen relative phases. Both approaches alter the wave matching at the entrance.</p>"
  },
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>The Fresnel difference-over-sum remains valid with a complex index. In the changed situation, <i>R=|r|<sup>2</sup></i>.</p>"
+  "why": "<p>The incident and reflected waves share the same propagation medium. The power fraction is therefore <span class=\"fl-inline\">r r^*=(\\operatorname{Re}r)^2+(\\operatorname{Im}r)^2</span>. Simply squaring <span class=\"fl-inline\">r</span> can produce a complex number.</p>"
  },
  "MCQ-43": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The complex-index mismatch makes numerator and denominator moduli nearly equal. In the changed situation, No; the small field that enters can still dissipate strongly.</p>"
+  "why": "<p>A large impedance mismatch lets little power enter. The transmitted field can still decay over a short distance and deposit that power as heat. In an opaque passive metal the net absorbed fraction is <span class=\"fl-inline\">1-R</span>, small in this limit.</p>"
  },
  "MCQ-44": {
   "answer": "D",
   "page": 26,
-  "why": "<p>There is no far-side transmitted power, so incident power splits into reflection and absorption. In the changed situation, Nonzero transmission must also be included.</p>"
+  "why": "<p>Account for power exiting the far surface. If <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">T</span> capture all outgoing light and the substrate contribution is separated, <span class=\"fl-inline\">A=1-R-T</span>. Ignoring the transmitted beam would overestimate the absorbed power by <span class=\"fl-inline\">T</span>.</p>"
  },
  "MCQ-45": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Set the transmitted angle to ninety degrees in Snell's law. In the changed situation, From the higher-index medium.</p>"
+  "why": "<p>The transmitted sine required by phase matching is <span class=\"fl-inline\">(n_1/n_2)\\sin\\theta_i</span>. It can exceed one only if <span class=\"fl-inline\">n_1&gt;n_2</span> and incidence is sufficiently oblique. Arrival from the denser optical medium is necessary.</p>"
  },
  "MCQ-46": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The tangential component exceeds the second medium's total propagation wave number. In the changed situation, An exponentially decaying evanescent field.</p>"
+  "why": "<p>The exponent becomes <span class=\"fl-inline\">-\\kappa_e z</span>. The field decreases exponentially into the second medium while the unchanged tangential component still produces phase variation along the interface. The field itself need not vanish at the boundary.</p>"
  },
  "MCQ-47": {
   "answer": "A",
   "page": 28,
-  "why": "<p>The relevant field components are in quadrature for the normal flux, giving zero time average. In the changed situation, One.</p>"
+  "why": "<p>No mean energy leaves through the second half-space, so the reflected power fraction is one. Since <span class=\"fl-inline\">R=|r|^2</span>, the magnitude is one. The phase can still vary with angle and polarization.</p>"
  },
  "MCQ-48": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The square root controlling decay approaches zero at threshold. In the changed situation, The decay constant grows and penetration shrinks.</p>"
+  "why": "<p>The tangential wave number increases with <span class=\"fl-inline\">\\sin\\theta_i</span>. The normal decay constant then increases. Its reciprocal decreases toward the finite grazing limit <span class=\"fl-inline\">c/(\\omega\\sqrt{n_1^2-n_2^2})</span>.</p>"
  },
  "MCQ-49": {
   "answer": "D",
   "page": 29,
-  "why": "<p>A finite low-index gap supports evanescent coupling between two propagating regions. In the changed situation, It decreases approximately exponentially with width.</p>"
+  "why": "<p>The amplitude reaching the far interface scales as <span class=\"fl-inline\">e^{-\\kappa_e d}</span>. At sufficiently large separation the transmitted power therefore scales approximately as <span class=\"fl-inline\">e^{-2\\kappa_e d}</span>, with a coefficient set by angle, indices and polarization.</p>"
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Reflection is determined by the entire interfacial structure and phase accumulation. In the changed situation, Yes, through amplitude and phase cancellation.</p>"
+  "why": "<p>For positive real indices, choose <span class=\"fl-inline\">n_f=\\sqrt{n_1n_2}</span> and <span class=\"fl-inline\">d=\\lambda_0/(4n_f)</span>. The interface reflection coefficients match and the round-trip phase is <span class=\"fl-inline\">\\pi</span>. Their contributions cancel in the numerator of the full film reflection amplitude.</p>"
  },
  "FRQ-01": {
   "page": 31,
