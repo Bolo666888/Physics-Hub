@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-labelledby="title description">
+<title id="title">Electric field and equipotential spacing</title>
+<desc id="description">Parallel lines labeled 25, 20, 15 and 10 volts are two millimetres apart. The electric field crosses them at right angles from higher to lower potential.</desc>
+<rect x="1" y="1" width="758" height="428" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="48" fill="#eff5ff" font-size="29" font-weight="620">Equal potential steps</text>
+<path d="M111 126L111 322" fill="none" stroke="#34455b" stroke-width="4"/>
+<text x="111" y="102" fill="#ffb66c" font-size="26" font-weight="500">25 V</text>
+<path d="M290 126L290 322" fill="none" stroke="#34455b" stroke-width="4"/>
+<text x="290" y="102" fill="#ffb66c" font-size="26" font-weight="500">20 V</text>
+<path d="M469 126L469 322" fill="none" stroke="#34455b" stroke-width="4"/>
+<text x="469" y="102" fill="#ffb66c" font-size="26" font-weight="500">15 V</text>
+<path d="M648 126L648 322" fill="none" stroke="#34455b" stroke-width="4"/>
+<text x="648" y="102" fill="#ffb66c" font-size="26" font-weight="500">10 V</text>
+<path d="M111 173L280.55 173" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M290 173L270.95 182L275.9 173L270.95 164Z" fill="#6ee3d2"/>
+<path d="M290 173L459.55 173" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M469 173L449.95 182L454.9 173L449.95 164Z" fill="#6ee3d2"/>
+<path d="M469 173L638.55 173" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M648 173L628.95 182L633.9 173L628.95 164Z" fill="#6ee3d2"/>
+<path d="M111 248L280.55 248" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M290 248L270.95 257L275.9 248L270.95 239Z" fill="#6ee3d2"/>
+<path d="M290 248L459.55 248" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M469 248L449.95 257L454.9 248L449.95 239Z" fill="#6ee3d2"/>
+<path d="M469 248L638.55 248" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M648 248L628.95 257L633.9 248L628.95 239Z" fill="#6ee3d2"/>
+<path d="M111 267h19v-19" fill="none" stroke="#eff5ff" stroke-width="2.4"/>
+<path d="M111 341v18m0-9h179m0 9v-18" fill="none" stroke="#aebed4" stroke-width="2"/>
+<text x="200" y="393" fill="#aebed4" font-size="25" font-weight="500">2.0 mm</text>
+<path d="M369 374L414.18 374" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M423 374L405.22 382.4L409.84 374L405.22 365.6Z" fill="#6ee3d2"/>
+<text x="446" y="383" fill="#6ee3d2" font-size="26" font-weight="500" text-anchor="start">Electric field</text>
+</g>
+</svg>

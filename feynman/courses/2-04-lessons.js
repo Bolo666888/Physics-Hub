@@ -225,7 +225,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Positive charge is a source of outward electric flux and negative charge a sink. Divergence measures local net outward flux per unit volume, not whether the vector field itself is large.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-04T-16-11.webp\" alt=\"Gauss Law Surface · closed surface + · outward normal fixes the sign of flux\"></button><figcaption>A closed Gaussian surface relates net outward flux to enclosed charge.</figcaption></figure>",
+    "body": "<p>Positive charge is a source of outward electric flux and negative charge a sink. Divergence measures local net outward flux per unit volume, not whether the vector field itself is large.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"438\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii04-gauss.svg\" alt=\"A cross section shows a spherical Gaussian surface at radius r. Only the enclosed charge determines its net flux. The small dots represent samples of a smooth radial density.\"></button><figcaption>The green circle is a cross section of the Gaussian sphere. Only the orange charge contributes to the net flux. The dots sample a continuous spherical distribution.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -268,7 +268,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>The center field vanishes by rotational symmetry, not because nearby charge is absent. Outside, the entire spherically symmetric distribution behaves exactly like a point charge at its center. Inside, outer shells make zero net field but contribute a constant to potential.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-04T-19-10.webp\" alt=\"Charged Sphere Field · + · direction is tangent; density represents magnitude\"></button><figcaption>The field of a uniform charged sphere is linear inside and inverse-square outside.</figcaption></figure>",
+    "body": "<p>The center field vanishes by rotational symmetry, not because nearby charge is absent. Outside, the entire spherically symmetric distribution behaves exactly like a point charge at its center. Inside, outer shells make zero net field but contribute a constant to potential.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"476\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii04-sphere.svg\" alt=\"The field is zero at the center, half its surface value at half the radius, and one quarter of its surface value at twice the radius. It is continuous at the surface.\"></button><figcaption>Inside the sphere, enclosed charge grows as the cube of radius, making the field grow linearly. Outside, enclosed charge is fixed and the field falls as the inverse square.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -311,7 +311,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Line density is drawn proportional to field magnitude by convention, but the number of lines is arbitrary. Lines begin on positive charge or at infinity and end on negative charge or at infinity. They cannot cross at a regular point because the field has only one direction there.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-04T-22-12.webp\" alt=\"Field Lines Equipotentials · steepest increase · position\"></button><figcaption>Field lines cross equipotential curves orthogonally and never intersect at regular points.</figcaption></figure>",
+    "body": "<p>Line density is drawn proportional to field magnitude by convention, but the number of lines is arbitrary. Lines begin on positive charge or at infinity and end on negative charge or at infinity. They cannot cross at a regular point because the field has only one direction there.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"430\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii04-spacing.svg\" alt=\"Parallel lines labeled 25, 20, 15 and 10 volts are two millimetres apart. The electric field crosses them at right angles from higher to lower potential.\"></button><figcaption>A drop of five volts over two millimetres gives a field of 2,500 volts per metre toward the right.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
