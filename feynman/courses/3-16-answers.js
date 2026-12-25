@@ -2,101 +2,101 @@ Feynman.add('3-16', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The second difference contributes <i>b<sup>2</sup>∂<sub>x</sub><sup>2</sup></i>, so its hopping coefficient must compensate. Matching the kinetic term fixes both magnitude and units. Deeper check: Find the leading finite-spacing error.</p>",
+  "why": "<p>After removing the constant energy, expand the centered difference on a smooth wave,</p><span class=\"fl-display\">\\psi(x+b)-2\\psi(x)+\\psi(x-b)</span><span class=\"fl-display\">=b^2\\psi''+\\tfrac{b^4}{12}\\psi^{(4)}+\\cdots.</span><p>Multiplication by <span class=\"fl-inline\">-A</span> identifies <span class=\"fl-inline\">Ab^2=\\hbar^2/(2m)</span>. At fixed mass the leading error in the kinetic term is <span class=\"fl-inline\">-\\hbar^2b^2\\psi^{(4)}/(24m)</span>.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"Only <i>A/b</i>, regardless of dimensions.\" Evaluating continuum coefficient matching with its units and boundary conditions produces \"<i>Ab<sup>2</sup>=</i>ℏ<i><sup>2</sup>/(2m)</i>.\"</p>",
-   "C": "<p>The mechanism proposed in \"The separate divergent on-site reference must be observable\" does not follow from continuum coefficient matching: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"<i>Ab<sup>2</sup>=</i>ℏ<i><sup>2</sup>/(2m)</i>.\"</p>",
-   "D": "<p>Substitution exposes the algebraic error in \"No parameter needs scaling when <i>b</i> changes.\" Evaluating continuum coefficient matching with its units and boundary conditions produces \"<i>Ab<sup>2</sup>=</i>ℏ<i><sup>2</sup>/(2m)</i>.\"</p>"
+   "A": "<p>The kinetic coefficient has units of energy times length squared. This ratio has units of energy per length.</p>",
+   "C": "<p>Symmetric hopping cancels first derivatives, leaving a term proportional to the square of the spacing.</p>",
+   "D": "<p>A fixed hopping makes <span class=\"fl-inline\">Ab^2</span> tend to zero and removes the desired kinetic coefficient.</p>"
   }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Diffusion has a real decay generator that smooths a density. Schrödinger evolution is unitary; curvature changes complex phase and amplitude while preserving total norm. Deeper check: Show which negative-real substitution gives ordinary diffusion decay.</p>",
+  "why": "<p>For a free Fourier mode the time factor is <span class=\"fl-inline\">e^{-i\\hbar k^2t/(2m)}</span>, which has unit magnitude. Under the formal substitution <span class=\"fl-inline\">t=-i\\tau</span> it becomes <span class=\"fl-inline\">e^{-\\hbar k^2\\tau/(2m)}</span>. The latter is a real diffusion factor that damps short wavelengths.</p>",
   "other": {
-   "A": "<p>The statement \"It always makes every density uniform\" mishandles measure or normalization. With the signed imaginary-versus-real time generator, the normalized and dimensionally consistent result is \"Its imaginary time coefficient generates norm-preserving reversible phase evolution.\"</p>",
-   "B": "<p>The mechanism proposed in \"Its second derivative has no spatial units\" does not follow from the signed imaginary-versus-real time generator: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Its imaginary time coefficient generates norm-preserving reversible phase evolution.\"</p>",
-   "C": "<p>The mechanism proposed in \"It forbids interference between different spatial regions\" does not follow from the signed imaginary-versus-real time generator: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Its imaginary time coefficient generates norm-preserving reversible phase evolution.\"</p>"
+   "A": "<p>The quantum factor rotates a complex amplitude at fixed modulus, so mode weights are preserved.</p>",
+   "B": "<p>Both equations have a second spatial derivative. Its coefficient in the time-evolution equation matters.</p>",
+   "C": "<p>Relative phases evolve deterministically and can be detected through interference.</p>"
   }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 3,
-  "why": "<p>The wavefunction is an amplitude density with units <i>L<sup>−1/2</sup></i>; squaring and multiplying by <i>dx</i> produces a dimensionless probability. Deeper check: Estimate the correction when density has a slope.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">\\rho=|\\psi|^2</span>. For a smooth density, integration over a small positive interval gives</p><span class=\"fl-display\">P=\\int_x^{x+h}\\rho(u)\\,du</span><span class=\"fl-display\">=\\rho(x)h+\\tfrac12\\rho'(x)h^2+O(h^3).</span><p>Thus <span class=\"fl-inline\">|\\psi(x)|^2 dx</span> is the first-order probability, with a slope correction for a finite bin.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"<i>|ψ(x)|<sup>2</sup></i> without a spatial measure.\" Evaluating the position probability measure with its units and boundary conditions produces \"<i>|ψ(x)|<sup>2</sup>dx</i> to first order.\"</p>",
-   "B": "<p>Substitution exposes the algebraic error in \"<i>ψ(x)dx</i>, even when complex.\" Evaluating the position probability measure with its units and boundary conditions produces \"<i>|ψ(x)|<sup>2</sup>dx</i> to first order.\"</p>",
-   "D": "<p>The statement \"Exactly one whenever the density exceeds one numerically\" mishandles measure or normalization. With the position probability measure, the normalized and dimensionally consistent result is \"<i>|ψ(x)|<sup>2</sup>dx</i> to first order.\"</p>"
+   "A": "<p>This is probability per length. It must be integrated over the detector interval.</p>",
+   "B": "<p>A complex amplitude times a width can be complex or negative, unlike a probability.</p>",
+   "D": "<p>This scales as the square of the detector width and has an extra length dimension.</p>"
   }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Probabilities add over disjoint intervals, producing an integral of density. Pointwise amplitude bounds are neither required nor sufficient. Deeper check: Explain how normalization changes in three dimensions.</p>",
+  "why": "<p>Disjoint position bins have probabilities that add. Summing and taking the continuum limit requires</p><span class=\"fl-display\">\\int_{-\\infty}^{\\infty}|\\psi(x)|^2\\,dx=1.</span><p>In three dimensions the same rule uses <span class=\"fl-inline\">d^3r=dx\\,dy\\,dz</span>. A narrow wave can have a large peak with the same integrated weight.</p>",
   "other": {
-   "A": "<p>The absolute claim \"<i>∫ψ(x)dx=1</i> for every complex state\" extends beyond the stated model. Continuous-state normalization supports only the restricted conclusion \"<i>∫<sub>-∞</sub><sup>∞</sup>|ψ(x)|<sup>2</sup>dx=1</i>.\"</p>",
-   "B": "<p>The absolute claim \"<i>|ψ(x)|≤1</i> at every point\" extends beyond the stated model. Continuous-state normalization supports only the restricted conclusion \"<i>∫<sub>-∞</sub><sup>∞</sup>|ψ(x)|<sup>2</sup>dx=1</i>.\"</p>",
-   "D": "<p>Substitution exposes the algebraic error in \"<i>Σ<sub>x</sub>|ψ(x)|<sup>2</sup>=1</i> over uncountably many points.\" Evaluating continuous-state normalization with its units and boundary conditions produces \"<i>∫<sub>-∞</sub><sup>∞</sup>|ψ(x)|<sup>2</sup>dx=1</i>.\"</p>"
+   "A": "<p>A normalized odd wavefunction can integrate to zero while its squared magnitude integrates to one.</p>",
+   "B": "<p>The wavefunction carries units. Even a numerical upper bound in selected units would not fix the total weight.</p>",
+   "D": "<p>Squaring a complex amplitude without conjugation would make the integral depend on a global phase.</p>"
   }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The product <i>|ψ|<sup>2</sup>dx</i> must be dimensionless, so <i>|ψ|<sup>2</sup></i> has inverse-length units. Deeper check: Generalize to <i>N</i> particles in three dimensions.</p>",
+  "why": "<p>A one-dimensional detector probability <span class=\"fl-inline\">|\\psi|^2dx</span> is dimensionless. Thus <span class=\"fl-inline\">[\\psi]^2=L^{-1}</span> and <span class=\"fl-inline\">[\\psi]=L^{-1/2}</span>. For <span class=\"fl-inline\">N</span> particles in three dimensions the normalization volume has units <span class=\"fl-inline\">L^{3N}</span>, so the joint amplitude has units <span class=\"fl-inline\">L^{-3N/2}</span>.</p>",
   "other": {
-   "B": "<p>Substitution exposes the algebraic error in \"<i>L<sup>−1</sup></i>.\" Evaluating normalization with the integration measure with its units and boundary conditions produces \"<i>L<sup>−1/2</sup></i>.\"</p>",
-   "C": "<p>The absolute claim \"Dimensionless in every continuous basis\" extends beyond the stated model. Normalization with the integration measure supports only the restricted conclusion \"<i>L<sup>−1/2</sup></i>.\"</p>",
-   "D": "<p>Substitution exposes the algebraic error in \"<i>L<sup>1/2</sup></i>.\" Evaluating normalization with the integration measure with its units and boundary conditions produces \"<i>L<sup>−1/2</sup></i>.\"</p>"
+   "B": "<p>This is the dimension of the probability density <span class=\"fl-inline\">|\\psi|^2</span>.</p>",
+   "C": "<p>A discrete site amplitude can be dimensionless. A continuum amplitude must compensate the length measure.</p>",
+   "D": "<p>With this dimension the norm integral would have units of area.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Inserting position completeness into ⟨ <i>p|ψ</i>⟩ gives the overlap ⟨ <i>p|x</i>⟩<i>=</i><span class=\"fl-inline\">e^{-ipx/\\hbar}</span> and integration over <i>x</i>. Deeper check: Derive the inverse transform.</p>",
+  "why": "<p>Insert the position identity into <span class=\"fl-inline\">\\langle p|\\psi\\rangle</span>. The overlap <span class=\"fl-inline\">\\langle p|x\\rangle=e^{-ipx/\\hbar}</span> gives</p><span class=\"fl-display\">\\phi(p)=\\int e^{-ipx/\\hbar}\\psi(x)\\,dx.</span><p>Conversely, inserting momentum completeness into <span class=\"fl-inline\">\\langle x|\\psi\\rangle</span> gives the inverse</p><span class=\"fl-display\">\\psi(x)=\\int\\frac{dp}{2\\pi\\hbar}e^{ipx/\\hbar}\\phi(p).</span>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"<i>∫|ψ(x)|<sup>2</sup></i><span class=\"fl-inline\">e^{-ipx/\\hbar}</span><i>dx</i>.\" Evaluating the declared position-momentum Fourier convention with its units and boundary conditions produces \"<i>φ(p)=∫ </i><span class=\"fl-inline\">e^{-ipx/\\hbar}</span><i>ψ(x)dx</i>.\"</p>",
-   "B": "<p>Substitution exposes the algebraic error in \"<i>∫ </i><span class=\"fl-inline\">e^{+ipx/\\hbar}</span><i>ψ(x)dp</i>.\" Evaluating the declared position-momentum Fourier convention with its units and boundary conditions produces \"<i>φ(p)=∫ </i><span class=\"fl-inline\">e^{-ipx/\\hbar}</span><i>ψ(x)dx</i>.\"</p>",
-   "D": "<p>Substitution exposes the algebraic error in \"<i>ψ(p)</i> with no basis transformation.\" Evaluating the declared position-momentum Fourier convention with its units and boundary conditions produces \"<i>φ(p)=∫ </i><span class=\"fl-inline\">e^{-ipx/\\hbar}</span><i>ψ(x)dx</i>.\"</p>"
+   "A": "<p>Transforming the density erases the position-dependent phase that can shift the momentum distribution.</p>",
+   "B": "<p>The positive sign belongs to <span class=\"fl-inline\">\\langle x|p\\rangle</span>. The requested projection uses its complex conjugate.</p>",
+   "D": "<p>Here <span class=\"fl-inline\">p</span> labels the result. The completeness integral must run over <span class=\"fl-inline\">x</span>.</p>"
   }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The unnormalized plane-wave overlap places the completeness factor in the momentum measure. This makes Parseval normalization match the position norm. Deeper check: Check dimensions of both momentum amplitudes.</p>",
+  "why": "<p>The identity <span class=\"fl-inline\">\\int |p\\rangle\\langle p|\\,dp/(2\\pi\\hbar)=I</span> gives</p><span class=\"fl-display\">dP=|\\phi(p)|^2\\frac{dp}{2\\pi\\hbar}.</span><p>The unscaled transform has units <span class=\"fl-inline\">L^{1/2}</span>, and <span class=\"fl-inline\">dp/\\hbar</span> has units <span class=\"fl-inline\">L^{-1}</span>. Rescaling to <span class=\"fl-inline\">\\tilde\\phi=\\phi/\\sqrt{2\\pi\\hbar}</span> gives units of inverse square root of momentum and <span class=\"fl-inline\">dP=|\\tilde\\phi|^2dp</span>.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"<i>|φ(p)|<sup>2</sup>dp</i> with no prefactor.\" Evaluating Parseval normalization in one convention with its units and boundary conditions produces \"<i>|φ(p)|<sup>2</sup>dp/(2π</i>ℏ<i>)</i>.\"</p>",
-   "B": "<p>Substitution exposes the algebraic error in \"<i>φ(p)dp/(2π</i>ℏ<i>)</i>.\" Evaluating Parseval normalization in one convention with its units and boundary conditions produces \"<i>|φ(p)|<sup>2</sup>dp/(2π</i>ℏ<i>)</i>.\"</p>",
-   "D": "<p>Substitution exposes the algebraic error in \"<i>|φ(p)|<sup>2</sup>dx</i>.\" Evaluating Parseval normalization in one convention with its units and boundary conditions produces \"<i>|φ(p)|<sup>2</sup>dp/(2π</i>ℏ<i>)</i>.\"</p>"
+   "A": "<p>This measure requires a prefactor in the transform itself, absent from the stated convention.</p>",
+   "B": "<p>Probability uses the modulus squared of the amplitude to remove its arbitrary overall phase.</p>",
+   "D": "<p>The bin is in momentum, so the integration variable is <span class=\"fl-inline\">p</span> and its measure must match that basis.</p>"
   }
  },
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>A change of variable gives <span class=\"fl-inline\">e^{-ipx_0 /\\hbar}</span><i>φ(p)</i>. This phase has unit modulus. Deeper check: Relate fringe spacing to separation.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">u=x-x_0</span> in the Fourier transform. Then</p><span class=\"fl-display\">\\phi_{\\rm new}(p)=e^{-ipx_0/\\hbar}\\phi(p).</span><p>The modulus is unchanged. If the original and translated packets are coherently combined, their relative phase can give momentum fringes spaced by <span class=\"fl-inline\">2\\pi\\hbar/|x_0|</span>.</p>",
   "other": {
-   "A": "<p>The claim \"It shifts every momentum by <i>x<sub>0</sub></i>\" uses the wrong Fourier phase, measure, or observable. Keeping the convention fixed through Fourier translation phase gives \"It multiplies the momentum amplitude by a phase and leaves its absolute square unchanged.\"</p>",
-   "C": "<p>The statement \"It narrows the momentum density by <i>x<sub>0</sub></i>\" mishandles measure or normalization. With Fourier translation phase, the normalized and dimensionally consistent result is \"It multiplies the momentum amplitude by a phase and leaves its absolute square unchanged.\"</p>",
-   "D": "<p>The mechanism proposed in \"It destroys normalization because position changed\" does not follow from Fourier translation phase: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It multiplies the momentum amplitude by a phase and leaves its absolute square unchanged.\"</p>"
+   "A": "<p>A shift in position gives a phase in momentum space. A position-dependent phase in real space can instead give a momentum shift.</p>",
+   "C": "<p>Every momentum weight stays fixed, including those that determine the variance.</p>",
+   "D": "<p>A translated packet alone has the same momentum peaks. A coherent superposition would be a different preparation.</p>"
   }
  },
  "MCQ-09": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The added phase combines with the Fourier kernel as <i>p-p<sub>0</sub></i>, translating <i>φ</i> in momentum. Deeper check: Predict the position fringes after overlap.</p>",
+  "why": "<p>Combining the added phase with the Fourier kernel gives <span class=\"fl-inline\">e^{-i(p-p_0)x/\\hbar}</span> and hence</p><span class=\"fl-display\">\\phi_{\\rm new}(p)=\\phi(p-p_0).</span><p>The position density is unchanged. Superposing the original and shifted-momentum waves in the same region can give position fringes spaced by <span class=\"fl-inline\">2\\pi\\hbar/|p_0|</span> for <span class=\"fl-inline\">p_0\\ne0</span>.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"It translates the packet in position by <i>p<sub>0</sub></i>.\" Evaluating spatial phase gradients and momentum displacement with its units and boundary conditions produces \"It shifts the momentum distribution by <i>p<sub>0</sub></i>.\"</p>",
-   "C": "<p>The claim \"It changes only a global phase\" uses the wrong Fourier phase, measure, or observable. Keeping the convention fixed through spatial phase gradients and momentum displacement gives \"It shifts the momentum distribution by <i>p<sub>0</sub></i>.\"</p>",
-   "D": "<p>The mechanism proposed in \"It forces exact position localization\" does not follow from spatial phase gradients and momentum displacement: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It shifts the momentum distribution by <i>p<sub>0</sub></i>.\"</p>"
+   "A": "<p>Multiplication by a unit-modulus phase leaves <span class=\"fl-inline\">|\\psi(x)|^2</span> fixed.</p>",
+   "C": "<p>A peak originally at <span class=\"fl-inline\">p_c</span> occurs where <span class=\"fl-inline\">p-p_0=p_c</span>, which places it at <span class=\"fl-inline\">p_c+p_0</span>.</p>",
+   "D": "<p>The width of a translated distribution is unchanged.</p>"
   }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Fourier transformation gives <i>Δ p=</i>ℏ<i>/(2σ)</i> when <i>Δ x=σ</i>. Prefactor conventions do not change physical widths. Deeper check: Explain how a chirp raises the product.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\psi\\propto e^{-x^2/(4\\sigma^2)}</span> the density has variance <span class=\"fl-inline\">\\sigma^2</span>, and the transformed amplitude is proportional to <span class=\"fl-inline\">e^{-\\sigma^2p^2/\\hbar^2}</span>. Comparing its squared modulus with a Gaussian gives</p><span class=\"fl-display\">\\Delta p=\\frac{\\hbar}{2\\sigma},\\quad \\Delta x\\Delta p=\\frac\\hbar2.</span><p>A phase <span class=\"fl-inline\">e^{iax^2}</span> adds <span class=\"fl-inline\">4a^2\\hbar^2\\sigma^2</span> to the momentum variance while leaving position weights unchanged.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"ℏ.\" Evaluating the Gaussian Fourier-width product with its units and boundary conditions produces \"ℏ<i>/2</i>.\"</p>",
-   "B": "<p>The mechanism proposed in \"Zero because both distributions are Gaussian\" does not follow from the Gaussian Fourier-width product: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"ℏ<i>/2</i>.\"</p>",
-   "D": "<p>The absolute claim \"<i>2π</i>ℏ for every transform convention\" extends beyond the stated model. The gaussian fourier-width product supports only the restricted conclusion \"ℏ<i>/2</i>.\"</p>"
+   "A": "<p>The extra factor of two can arise from reading a width off the amplitude before squaring it.</p>",
+   "B": "<p>A packet with finite position width needs a nonzero spread of momentum components.</p>",
+   "D": "<p>Fourier conventions move normalization factors between kernels and measures. They leave the physical standard deviations fixed.</p>"
   }
  },
  "MCQ-11": {

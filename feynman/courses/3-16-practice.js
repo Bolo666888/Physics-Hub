@@ -3,112 +3,122 @@ Feynman.add('3-16', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which combination must remain finite as a nearest-neighbor lattice approaches a free-particle continuum?</p>",
+   "prompt": "<p>For hopping <span class=\"fl-inline\">-A</span> between sites spaced by <span class=\"fl-inline\">b</span>, which matching condition gives a finite free-particle mass <span class=\"fl-inline\">m</span> as <span class=\"fl-inline\">b\\to0</span>?</p>",
    "choices": [
-    "Only <i>A/b</i>, regardless of dimensions.",
-    "<i>Ab<sup>2</sup>=</i>ℏ<i><sup>2</sup>/(2m)</i>.",
-    "The separate divergent on-site reference must be observable.",
-    "No parameter needs scaling when <i>b</i> changes."
-   ]
+    "<span class=\"fl-inline\">A/b=\\hbar^2/(2m)</span>",
+    "<span class=\"fl-inline\">Ab^2=\\hbar^2/(2m)</span>",
+    "<span class=\"fl-inline\">Ab=\\hbar^2/(2m)</span>",
+    "<span class=\"fl-inline\">A</span> remains fixed and nonzero."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Why is the continuum Schrödinger equation not ordinary diffusion?</p>",
+   "prompt": "<p>What distinguishes free Schrödinger evolution in real time from ordinary diffusion?</p>",
    "choices": [
-    "It always makes every density uniform.",
-    "Its second derivative has no spatial units.",
-    "It forbids interference between different spatial regions.",
-    "Its imaginary time coefficient generates norm-preserving reversible phase evolution."
-   ]
+    "Both equations exponentially damp every nonzero Fourier mode.",
+    "Only the diffusion equation contains a second spatial derivative.",
+    "Schrödinger evolution removes the relative phase of interfering waves.",
+    "The imaginary coefficient gives reversible phase evolution and preserves the norm."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>For a regular wavefunction, what is the probability of detection in <i>x</i> to <i>x+dx</i>?</p>",
+   "prompt": "<p>For smooth <span class=\"fl-inline\">\\psi</span>, what gives the probability in <span class=\"fl-inline\">[x,x+dx]</span> to first order in the interval width?</p>",
    "choices": [
-    "<i>|ψ(x)|<sup>2</sup></i> without a spatial measure.",
-    "<i>ψ(x)dx</i>, even when complex.",
-    "<i>|ψ(x)|<sup>2</sup>dx</i> to first order.",
-    "Exactly one whenever the density exceeds one numerically."
-   ]
+    "<span class=\"fl-inline\">|\\psi(x)|^2</span>",
+    "<span class=\"fl-inline\">\\psi(x)\\,dx</span>",
+    "<span class=\"fl-inline\">|\\psi(x)|^2\\,dx</span>",
+    "<span class=\"fl-inline\">|\\psi(x)\\,dx|^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
    "page": 4,
    "prompt": "<p>Which condition normalizes a one-dimensional wavefunction?</p>",
    "choices": [
-    "<i>∫ψ(x)dx=1</i> for every complex state.",
-    "<i>|ψ(x)|≤1</i> at every point.",
-    "<i>∫<sub>-∞</sub><sup>∞</sup>|ψ(x)|<sup>2</sup>dx=1</i>.",
-    "<i>Σ<sub>x</sub>|ψ(x)|<sup>2</sup>=1</i> over uncountably many points."
-   ]
+    "<span class=\"fl-inline\">\\int\\psi(x)\\,dx=1</span>",
+    "<span class=\"fl-inline\">|\\psi(x)|\\le1</span> for every <span class=\"fl-inline\">x</span>",
+    "<span class=\"fl-inline\">\\int_{-\\infty}^\\infty|\\psi(x)|^2\\,dx=1</span>",
+    "<span class=\"fl-inline\">\\int_{-\\infty}^\\infty\\psi(x)^2\\,dx=1</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>What are the units of <i>ψ(x)</i> in one dimension?</p>",
+   "prompt": "<p>What are the dimensions of a normalized position wavefunction in one spatial dimension?</p>",
    "choices": [
-    "<i>L<sup>−1/2</sup></i>.",
-    "<i>L<sup>−1</sup></i>.",
-    "Dimensionless in every continuous basis.",
-    "<i>L<sup>1/2</sup></i>."
-   ]
+    "<span class=\"fl-inline\">L^{-1/2}</span>",
+    "<span class=\"fl-inline\">L^{-1}</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">L^{1/2}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>Under the chapter convention, which expression is the momentum amplitude?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">\\langle x|p\\rangle=e^{ipx/\\hbar}</span>, which expression gives <span class=\"fl-inline\">\\phi(p)=\\langle p|\\psi\\rangle</span>?</p>",
    "choices": [
-    "<i>∫|ψ(x)|<sup>2</sup></i><span class=\"fl-inline\">e^{-ipx/\\hbar}</span><i>dx</i>.",
-    "<i>∫ </i><span class=\"fl-inline\">e^{+ipx/\\hbar}</span><i>ψ(x)dp</i>.",
-    "<i>φ(p)=∫ </i><span class=\"fl-inline\">e^{-ipx/\\hbar}</span><i>ψ(x)dx</i>.",
-    "<i>ψ(p)</i> with no basis transformation."
-   ]
+    "<span class=\"fl-inline\">\\int e^{-ipx/\\hbar}|\\psi(x)|^2\\,dx</span>",
+    "<span class=\"fl-inline\">\\int e^{ipx/\\hbar}\\psi(x)\\,dx</span>",
+    "<span class=\"fl-inline\">\\int e^{-ipx/\\hbar}\\psi(x)\\,dx</span>",
+    "<span class=\"fl-inline\">\\int e^{-ipx/\\hbar}\\psi(x)\\,dp</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What momentum probability accompanies <i>φ(p)</i> in the chapter convention?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\phi(p)=\\int e^{-ipx/\\hbar}\\psi(x)\\,dx</span>, which expression gives the probability in an infinitesimal momentum bin?</p>",
    "choices": [
-    "<i>|φ(p)|<sup>2</sup>dp</i> with no prefactor.",
-    "<i>φ(p)dp/(2π</i>ℏ<i>)</i>.",
-    "<i>|φ(p)|<sup>2</sup>dp/(2π</i>ℏ<i>)</i>.",
-    "<i>|φ(p)|<sup>2</sup>dx</i>."
-   ]
+    "<span class=\"fl-inline\">|\\phi(p)|^2\\,dp</span>",
+    "<span class=\"fl-inline\">\\phi(p)\\,dp/(2\\pi\\hbar)</span>",
+    "<span class=\"fl-inline\">|\\phi(p)|^2\\,dp/(2\\pi\\hbar)</span>",
+    "<span class=\"fl-inline\">|\\phi(p)|^2\\,dx</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>How does translating <i>ψ(x)</i> by <i>x<sub>0</sub></i> affect momentum probability?</p>",
+   "prompt": "<p>How does the translation <span class=\"fl-inline\">\\psi(x)\\to\\psi(x-x_0)</span> affect momentum probability?</p>",
    "choices": [
-    "It shifts every momentum by <i>x<sub>0</sub></i>.",
-    "It multiplies the momentum amplitude by a phase and leaves its absolute square unchanged.",
-    "It narrows the momentum density by <i>x<sub>0</sub></i>.",
-    "It destroys normalization because position changed."
-   ]
+    "It shifts the distribution toward larger momentum.",
+    "It changes the amplitude by a phase and leaves the momentum density unchanged.",
+    "It decreases the momentum variance.",
+    "It adds a new momentum peak for every nonzero displacement."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What does multiplying <i>ψ(x)</i> by <span class=\"fl-inline\">e^{ip_0 x/\\hbar}</span> do?</p>",
+   "prompt": "<p>What does multiplying <span class=\"fl-inline\">\\psi(x)</span> by <span class=\"fl-inline\">e^{ip_0x/\\hbar}</span> do?</p>",
    "choices": [
-    "It translates the packet in position by <i>p<sub>0</sub></i>.",
-    "It shifts the momentum distribution by <i>p<sub>0</sub></i>.",
-    "It changes only a global phase.",
-    "It forces exact position localization."
-   ]
+    "It translates the position density.",
+    "It shifts the momentum distribution by <span class=\"fl-inline\">+p_0</span>.",
+    "It shifts the momentum distribution by <span class=\"fl-inline\">-p_0</span>.",
+    "It sharpens the momentum distribution without moving its center."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>For a normalized minimum-uncertainty Gaussian with <i>Δ x=σ</i>, what is <i>Δ xΔ p</i>?</p>",
+   "prompt": "<p>For an unchirped minimum-uncertainty Gaussian with <span class=\"fl-inline\">\\Delta x=\\sigma</span>, what is <span class=\"fl-inline\">\\Delta x\\Delta p</span>?</p>",
    "choices": [
-    "ℏ.",
-    "Zero because both distributions are Gaussian.",
-    "ℏ<i>/2</i>.",
-    "<i>2π</i>ℏ for every transform convention."
-   ]
+    "<span class=\"fl-inline\">\\hbar</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">\\hbar/2</span>",
+    "<span class=\"fl-inline\">2\\pi\\hbar</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
