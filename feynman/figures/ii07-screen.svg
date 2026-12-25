@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="467" viewBox="0 0 760 467" role="img" aria-labelledby="title description">
+<title id="title">Exponential decay of the screened potential</title>
+<desc id="description">In the linear planar model the potential remaining after one screening length is about 37 percent of the surface value. After two lengths it is about 14 percent.</desc>
+<rect x="1" y="1" width="758" height="465" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="52" fill="#eff5ff" font-size="28" font-weight="630">Fraction of surface potential</text>
+<path d="M115 340L115 83.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M115 77L121 89.7L115 86.4L109 89.7Z" fill="#aebed4"/>
+<path d="M115 340L691.7 340" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M698 340L685.3 346L688.6 340L685.3 334Z" fill="#aebed4"/>
+<text x="83" y="118" fill="#aebed4" font-size="24" font-weight="500" text-anchor="end">1</text>
+<text x="115" y="377" fill="#aebed4" font-size="24" font-weight="500">0</text>
+<path d="M115 255.39L251 255.39" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M251 255.39L251 340" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="83" y="263.39" fill="#aebed4" font-size="24" font-weight="500" text-anchor="end">0.37</text>
+<text x="251" y="377" fill="#aebed4" font-size="24" font-weight="500">1</text>
+<path d="M115 308.87L387 308.87" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M387 308.87L387 340" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="83" y="316.87" fill="#aebed4" font-size="24" font-weight="500" text-anchor="end">0.14</text>
+<text x="387" y="377" fill="#aebed4" font-size="24" font-weight="500">2</text>
+<text x="523" y="377" fill="#aebed4" font-size="24" font-weight="500">3</text>
+<text x="659" y="377" fill="#aebed4" font-size="24" font-weight="500">4</text>
+<path d="M115 110L121.8 121.22L128.6 131.89L135.4 142.04L142.2 151.69L149 160.88L155.8 169.61L162.6 177.92L169.4 185.83L176.2 193.35L183 200.5L189.8 207.3L196.6 213.77L203.4 219.93L210.2 225.79L217 231.36L223.8 236.65L230.6 241.69L237.4 246.49L244.2 251.05L251 255.39L257.8 259.51L264.6 263.44L271.4 267.17L278.2 270.73L285 274.1L291.8 277.32L298.6 280.37L305.4 283.28L312.2 286.05L319 288.68L325.8 291.18L332.6 293.56L339.4 295.83L346.2 297.98L353 300.03L359.8 301.98L366.6 303.84L373.4 305.6L380.2 307.28L387 308.87L393.8 310.39L400.6 311.84L407.4 313.21L414.2 314.52L421 315.76L427.8 316.94L434.6 318.07L441.4 319.13L448.2 320.15L455 321.12L461.8 322.04L468.6 322.92L475.4 323.75L482.2 324.54L489 325.3L495.8 326.01L502.6 326.7L509.4 327.34L516.2 327.96L523 328.55L529.8 329.11L536.6 329.64L543.4 330.14L550.2 330.62L557 331.08L563.8 331.52L570.6 331.93L577.4 332.32L584.2 332.7L591 333.05L597.8 333.39L604.6 333.72L611.4 334.02L618.2 334.31L625 334.59L631.8 334.85L638.6 335.11L645.4 335.34L652.2 335.57L659 335.79" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<circle cx="115" cy="110" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<circle cx="251" cy="255.39" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<circle cx="387" cy="308.87" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<text x="503" y="149" fill="#6ee3d2" font-size="28" font-weight="500">φ / φ₀ = exp(−x / λ<tspan dy="6" font-size="18">D</tspan><tspan dy="-6">)</tspan></text>
+<text x="380" y="427" fill="#aebed4" font-size="24" font-weight="500">Distance in Debye lengths</text>
+</g>
+</svg>
