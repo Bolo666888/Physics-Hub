@@ -5,34 +5,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 6,
   "groups": [
    {
-    "body": "<p>Formulate electrostatics as Poisson or Laplace boundary-value problems and use uniqueness and extremum properties. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Formulate electrostatics as Poisson or Laplace boundary-value problems and use uniqueness and extremum properties.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>A harmonic potential is constrained by its neighborhood and cannot possess a strict interior maximum or minimum. Charges and boundaries create the electrostatic structure; the source-free solution smoothly communicates their influence through the region. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p>",
+    "body": "<p>A harmonic potential is constrained by its neighborhood and cannot possess a strict interior maximum or minimum. Charges and boundaries create the electrostatic structure; the source-free solution smoothly communicates their influence through the region.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-09-14.webp\" alt=\"Laplace Poisson Boundary + + + - - - · - + · - + · - + · boundary conditions determine field and stored energy\"></button><figcaption>Poisson's equation combines sources with boundary data; Laplace's equation controls the source-free region.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>In electrostatics, <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i>, so Gauss' law becomes</p><span class=\"fl-display\">\\nabla ^2\\phi =-\\frac{\\rho }{\\epsilon_0 }</span><p>In charge-free space, ∇ <i><sup>2</sup>φ=0</i>. Dirichlet data prescribe <i>φ</i> on a boundary; Neumann data prescribe its normal derivative, with an additive constant left free.</p><p>Taking the divergence of <i>-</i> ∇ <i>φ</i> supplies both the Laplacian and the minus sign. To prove uniqueness for fixed boundary potential, subtract two candidate solutions. Their difference is harmonic and zero on the boundary. The maximum principle or an energy integral forces that difference to vanish everywhere. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>In electrostatics, <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i>, so Gauss' law becomes</p><span class=\"fl-display\">\\nabla ^2\\phi =-\\frac{\\rho }{\\epsilon_0 }</span><p>In charge-free space, ∇ <i><sup>2</sup>φ=0</i>. Dirichlet data prescribe <i>φ</i> on a boundary; Neumann data prescribe its normal derivative, with an additive constant left free.</p><p>Taking the divergence of <i>-</i> ∇ <i>φ</i> supplies both the Laplacian and the minus sign. To prove uniqueness for fixed boundary potential, subtract two candidate solutions. Their difference is harmonic and zero on the boundary. The maximum principle or an energy integral forces that difference to vanish everywhere.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Boundary-value thinking unifies electrode design, shielding, capacitance, and image methods. A guessed potential satisfying the field equation, every boundary value, and the infinity condition is exact when uniqueness applies. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Boundary-value thinking unifies electrode design, shielding, capacitance, and image methods. A guessed potential satisfying the field equation, every boundary value, and the infinity condition is exact when uniqueness applies.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Checking only the differential equation while ignoring boundary values, or claiming a pure Neumann problem fixes the additive potential constant. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Checking only the differential equation while ignoring boundary values, or claiming a pure Neumann problem fixes the additive potential constant.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Show that <i>φ(x,y)=V<sub>0</sub>xy/L<sup>2</sup></i> is harmonic, find its field, and explain why an added constant changes no Neumann data.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. Both second derivatives vanish, so ∇ <i><sup>2</sup>φ=0</i>. The field is <b><i>E</i></b> <i>=-(V<sub>0</sub>/L<sup>2</sup>)(y</i> <b><i>x</i></b> <i>-hat+x</i> <b><i>y</i></b> <i>-hat)</i>. A constant has zero gradient and leaves all normal derivatives unchanged. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> Show that <i>φ(x,y)=V<sub>0</sub>xy/L<sup>2</sup></i> is harmonic, find its field, and explain why an added constant changes no Neumann data.</p><p><b>Solution.</b> Differentiate along <span class=\"fl-inline\">x</span> with <span class=\"fl-inline\">y</span> fixed, then along <span class=\"fl-inline\">y</span> with <span class=\"fl-inline\">x</span> fixed.</p><span class=\"fl-display\">\\partial_x\\phi=\\frac{V_0y}{L^2},\\qquad\\partial_y\\phi=\\frac{V_0x}{L^2}.</span><p>The first expression has no <span class=\"fl-inline\">x</span> left and the second has no <span class=\"fl-inline\">y</span> left. Both pure second derivatives vanish. There is no <span class=\"fl-inline\">z</span> dependence, so the Laplacian is zero. The electric field is</p><span class=\"fl-display\">\\mathbf E=-\\frac{V_0}{L^2}(y\\hat{\\mathbf x}+x\\hat{\\mathbf y}).</span><p>Adding a constant changes neither first derivative. The normal derivative is a projection of this same gradient onto the boundary normal, so every prescribed Neumann value is unchanged.</p>",
     "heading": "Worked Example 1 - Equations of the electrostatic potential",
     "kind": "example"
+   },
+   {
+    "body": "<p>A solver returns two potentials that differ by 7 V everywhere. Can both satisfy the same boundary data if you prescribed the outward field at every point? What if you grounded one surface?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Adding 7 V leaves every derivative unchanged, so the two solutions give identical outward fields and can satisfy the same compatible Neumann data. Grounding fixes an actual potential value. At the grounded boundary the two answers would differ by 7 V, so at most one satisfies that condition.</p>"
    }
   ]
  },
@@ -42,34 +48,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 8,
   "groups": [
    {
-    "body": "<p>Describe an electric dipole, derive its far potential and field, and interpret the angular dependence. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Describe an electric dipole, derive its far potential and field, and interpret the angular dependence.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>Dipole potential falls as <i>1/r<sup>2</sup></i> and its field as <i>1/r<sup>3</sup></i>, faster than a net-charge field. On the axis the field is <i>2p/(4πε<sub>0</sub>r<sup>3</sup>)</i> with <b><i>p</i></b>; on the equatorial plane it is <i>p/(4πε<sub>0</sub>r<sup>3</sup>)</i> opposite <b><i>p</i></b>. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-09-14.webp\" alt=\"Laplace Poisson Boundary + + + - - - · - + · - + · - + · boundary conditions determine field and stored energy\"></button><figcaption>Poisson's equation combines sources with boundary data; Laplace's equation controls the source-free region.</figcaption></figure>",
+    "body": "<p>Dipole potential falls as <i>1/r<sup>2</sup></i> and its field as <i>1/r<sup>3</sup></i>, faster than a net-charge field. On the axis the field is <i>2p/(4πε<sub>0</sub>r<sup>3</sup>)</i> with <b><i>p</i></b>; on the equatorial plane it is <i>p/(4πε<sub>0</sub>r<sup>3</sup>)</i> opposite <b><i>p</i></b>.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-12-12.webp\" alt=\"Electric Dipole Geometry · + - · direction is tangent; density represents magnitude\"></button><figcaption>Dipole moment points from negative to positive and produces distinct axial and equatorial fields.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>For charges <i>+q</i> and <i>-q</i> separated by <b><i>d</i></b> from negative to positive, <b><i>p</i></b> <i>=q</i> <b><i>d</i></b>. Far away,</p><span class=\"fl-display\">\\phi =\\frac{\\mathbf p\\cdot \\hat{\\mathbf r}}{4\\pi\\epsilon_0r^2},\\quad \\mathbf E=\\frac{3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p}{4\\pi\\epsilon_0r^3}</span><p>Start from the exact two-charge potentials and expand <i>1/|</i> <b><i>r</i></b> <i>-/+</i> <b><i>d</i></b> <i>/2|</i> to first order in <i>d/r</i>. The monopole pieces cancel because total charge is zero. The surviving projection is <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-hat</i>. Differentiating the approximate potential gives the field. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>For charges <i>+q</i> and <i>-q</i> separated by <b><i>d</i></b> from negative to positive, <b><i>p</i></b> <i>=q</i> <b><i>d</i></b>. Far away,</p><span class=\"fl-display\">\\phi =\\frac{\\mathbf p\\cdot \\hat{\\mathbf r}}{4\\pi\\epsilon_0r^2},\\quad \\mathbf E=\\frac{3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p}{4\\pi\\epsilon_0r^3}</span><p>Start from the exact two-charge potentials and expand <i>1/|</i> <b><i>r</i></b> <i>-/+</i> <b><i>d</i></b> <i>/2|</i> to first order in <i>d/r</i>. The monopole pieces cancel because total charge is zero. The surviving projection is <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-hat</i>. Differentiating the approximate potential gives the field.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Dipoles approximate polar molecules and separated charge clouds. In an external field, <i>U=-</i> <b><i>p</i></b> <i>·</i> <b><i>E</i></b> and <b><i>τ</i></b> <i>=</i> <b><i>p</i></b> <i>×</i> <b><i>E</i></b>. A nonuniform field can also exert a net force. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Dipoles approximate polar molecules and separated charge clouds. In an external field, <i>U=-</i> <b><i>p</i></b> <i>·</i> <b><i>E</i></b> and <b><i>τ</i></b> <i>=</i> <b><i>p</i></b> <i>×</i> <b><i>E</i></b>. A nonuniform field can also exert a net force.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Defining <b><i>p</i></b> from positive to negative, or applying the far formula when <i>r</i> is comparable with <i>d</i>. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Defining <b><i>p</i></b> from positive to negative, or applying the far formula when <i>r</i> is comparable with <i>d</i>.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> A dipole <b><i>p</i></b> <i>=p</i> <b><i>z</i></b> <i>-hat</i> is observed at equal radius on its axis and equatorial plane. Compare field magnitudes and directions.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. The axial field is <i>2p</i> <b><i>z</i></b> <i>-hat/(4πε<sub>0</sub>r<sup>3</sup>)</i>. The equatorial field is <i>-p</i> <b><i>z</i></b> <i>-hat/(4πε<sub>0</sub>r<sup>3</sup>)</i>. Thus the axial magnitude is twice the equatorial one. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> A point dipole <span class=\"fl-inline\">\\mathbf p=p\\hat{\\mathbf z}</span> is observed at the same distance <span class=\"fl-inline\">r</span> on its positive axis and on its equatorial plane. Compare the fields.</p><p><b>Solution.</b> On the positive axis <span class=\"fl-inline\">\\hat{\\mathbf r}=\\hat{\\mathbf z}</span>, so the dot product in the field law is <span class=\"fl-inline\">p</span>. The vector in the numerator becomes <span class=\"fl-inline\">(3p-p)\\hat{\\mathbf z}</span>. At the equator the dot product vanishes, leaving only <span class=\"fl-inline\">-\\mathbf p</span>.</p><span class=\"fl-display\">\\mathbf E_{\\rm axis}=\\frac{2\\mathbf p}{4\\pi\\epsilon_0 r^3},\\qquad \\mathbf E_{\\rm eq}=-\\frac{\\mathbf p}{4\\pi\\epsilon_0r^3}.</span><p>The axial field is twice as large and points the other way. An equatorial observer is the same distance from the two source charges. Their potentials cancel there while their field components parallel to the dipole add.</p>",
     "heading": "Worked Example 2 - The electric dipole",
     "kind": "example"
+   },
+   {
+    "body": "<p>You double the distance from an ideal dipole along its positive axis. By what factors do the potential relative to infinity and the field magnitude change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>With direction fixed, the angular factors are unchanged. The potential falls as <span class=\"fl-inline\">1/r^2</span> and becomes one quarter as large. The field is a spatial derivative and falls as <span class=\"fl-inline\">1/r^3</span>, becoming one eighth as large. For a physical pair of charges this scaling applies far from the pair compared with its separation.</p>"
    }
   ]
  },
@@ -79,34 +91,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 11,
   "groups": [
    {
-    "body": "<p>Read coordinate-free vector expressions geometrically and use symmetry before expanding components. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Read coordinate-free vector expressions geometrically and use symmetry before expanding components.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>A vector equation is not three unrelated scalar formulas. It preserves rotational meaning and keeps source orientation distinct from observation direction. Coordinates are introduced after axes have been chosen to fit the geometry. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-12-12.webp\" alt=\"Electric Dipole Geometry · + - · direction is tangent; density represents magnitude\"></button><figcaption>Dipole moment points from negative to positive and produces distinct axial and equatorial fields.</figcaption></figure>",
+    "body": "<p>A vector equation is not three unrelated scalar formulas. It preserves rotational meaning and keeps source orientation distinct from observation direction. Coordinates are introduced after axes have been chosen to fit the geometry.</p>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>A central example is</p><span class=\"fl-display\">\\mathbf E(\\mathbf r)=\\frac1{4\\pi\\epsilon_0r^3}[3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p]</span><p>A dot product selects a scalar projection, while vectors outside it retain direction.</p><p>Audit the expression in special orientations. With <b><i>r</i></b> <i>-hat parallel to</i> <b><i>p</i></b>, the bracket is <i>2</i> <b><i>p</i></b>. With <b><i>r</i></b> <i>-hat perpendicular to</i> <b><i>p</i></b>, the projection vanishes and the bracket is <i>-</i> <b><i>p</i></b>. These checks are faster than a full component expansion. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>A central example is</p><span class=\"fl-display\">\\mathbf E(\\mathbf r)=\\frac1{4\\pi\\epsilon_0r^3}[3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p]</span><p>A dot product selects a scalar projection, while vectors outside it retain direction.</p><p>Audit the expression in special orientations. With <b><i>r</i></b> <i>-hat parallel to</i> <b><i>p</i></b>, the bracket is <i>2</i> <b><i>p</i></b>. With <b><i>r</i></b> <i>-hat perpendicular to</i> <b><i>p</i></b>, the projection vanishes and the bracket is <i>-</i> <b><i>p</i></b>. These checks are faster than a full component expansion.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Vector notation simplifies multipole fields, forces, torques, and gradients. It also exposes dimensions: the projection has dipole-moment units, while the inverse-cube factor supplies spatial scaling. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Vector notation simplifies multipole fields, forces, torques, and gradients. It also exposes dimensions: the projection has dipole-moment units, while the inverse-cube factor supplies spatial scaling.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Treating a dot product as a vector, dropping unit vectors, or comparing two vector formulas only by magnitudes. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Treating a dot product as a vector, dropping unit vectors, or comparing two vector formulas only by magnitudes.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Evaluate <i>3(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-hat)</i> <b><i>r</i></b> <i>-hat-</i> <b><i>p</i></b> when the angle is <i>0</i>, <i>90<sup>°</sup></i>, and <i>180<sup>°</sup></i>.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. At <i>0</i> the result is <i>2</i> <b><i>p</i></b>; at <i>90<sup>°</sup></i> it is <i>-</i> <b><i>p</i></b>. At <i>180<sup>°</sup></i>, both the projection and <b><i>r</i></b> <i>-hat</i> reverse, again giving <i>2</i> <b><i>p</i></b>. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> Evaluate <span class=\"fl-inline\">3(\\mathbf p\\cdot\\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p</span> when the angle between <span class=\"fl-inline\">\\mathbf p</span> and <span class=\"fl-inline\">\\hat{\\mathbf r}</span> is <span class=\"fl-inline\">0^\\circ</span>, <span class=\"fl-inline\">90^\\circ</span> or <span class=\"fl-inline\">180^\\circ</span>.</p><p><b>Solution.</b> Split the moment into its projection <span class=\"fl-inline\">\\mathbf p_\\parallel=(\\mathbf p\\cdot\\hat{\\mathbf r})\\hat{\\mathbf r}</span> and the remainder <span class=\"fl-inline\">\\mathbf p_\\perp</span>. The expression becomes</p><span class=\"fl-display\">3\\mathbf p_\\parallel-\\mathbf p=2\\mathbf p_\\parallel-\\mathbf p_\\perp.</span><p>On either end of the axis the parallel projection equals the entire vector. Reversing the radial unit vector changes the sign twice in the projection. The result is <span class=\"fl-inline\">2\\mathbf p</span> for both <span class=\"fl-inline\">0^\\circ</span> and <span class=\"fl-inline\">180^\\circ</span>. At a right angle the parallel projection is zero, giving <span class=\"fl-inline\">-\\mathbf p</span>.</p>",
     "heading": "Worked Example 3 - Remarks on vector equations",
     "kind": "example"
+   },
+   {
+    "body": "<p>The radial direction at a point is <span class=\"fl-inline\">\\hat{\\mathbf x}</span> and <span class=\"fl-inline\">\\mathbf p=p_0(\\hat{\\mathbf x}+2\\hat{\\mathbf y})</span>. What direction does the dipole field have there?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The radial projection is <span class=\"fl-inline\">p_0\\hat{\\mathbf x}</span> and the perpendicular part is <span class=\"fl-inline\">2p_0\\hat{\\mathbf y}</span>. Double the radial part and reverse the perpendicular part. For <span class=\"fl-inline\">p_0&gt;0</span> the result is along <span class=\"fl-inline\">(\\hat{\\mathbf x}-\\hat{\\mathbf y})/\\sqrt2</span>, at <span class=\"fl-inline\">45^\\circ</span> below the positive <span class=\"fl-inline\">x</span> axis. A dot product alone would have lost the transverse part.</p>"
    }
   ]
  },
@@ -116,34 +134,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 14,
   "groups": [
    {
-    "body": "<p>Express a point-dipole potential as a directional derivative of the monopole Green function. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Express a point-dipole potential as a directional derivative of the monopole Green function.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>A dipole is the first spatial derivative of a monopole pattern. This anticipates the multipole hierarchy: quadrupoles involve second derivatives, and each additional derivative brings faster radial decay and finer angular structure. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p>",
+    "body": "<p>A dipole is the first spatial derivative of a monopole pattern. This anticipates the multipole hierarchy: quadrupoles involve second derivatives, and each additional derivative brings faster radial decay and finer angular structure.</p>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>Since ∇ <i>(1/r)=-</i> <b><i>r</i></b> <i>/r<sup>3</sup></i>,</p><span class=\"fl-display\">\\phi _{\\mathrm{dip}}=-\\mathbf p\\cdot \\nabla \\left(\\frac1{4\\pi\\epsilon_0r}\\right)=\\frac{\\mathbf p\\cdot \\mathbf r}{4\\pi\\epsilon_0r^3}</span><p>The dipole field is then <i>-</i> ∇ <i>φ<sub>dip</sub></i>.</p><p>Regard two shifted monopole potentials as a finite difference. In the small-separation limit it becomes a directional derivative along <b><i>d</i></b>. Differentiating with respect to source location is the negative of differentiating with respect to observation coordinate, accounting for the sign. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>Since ∇ <i>(1/r)=-</i> <b><i>r</i></b> <i>/r<sup>3</sup></i>,</p><span class=\"fl-display\">\\phi _{\\mathrm{dip}}=-\\mathbf p\\cdot \\nabla \\left(\\frac1{4\\pi\\epsilon_0r}\\right)=\\frac{\\mathbf p\\cdot \\mathbf r}{4\\pi\\epsilon_0r^3}</span><p>The dipole field is then <i>-</i> ∇ <i>φ<sub>dip</sub></i>.</p><p>Regard two shifted monopole potentials as a finite difference. In the small-separation limit it becomes a directional derivative along <b><i>d</i></b>. Differentiating with respect to source location is the negative of differentiating with respect to observation coordinate, accounting for the sign.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Gradient representations reuse known Green functions and boundary solutions. Differentiating a point-source image solution with respect to source position can construct an appropriately oriented dipole solution. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Gradient representations reuse known Green functions and boundary solutions. Differentiating a point-source image solution with respect to source position can construct an appropriately oriented dipole solution.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Losing the sign between source and observation derivatives, or differentiating <i>1/r</i> as if <i>r</i> were a single Cartesian coordinate. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Losing the sign between source and observation derivatives, or differentiating <i>1/r</i> as if <i>r</i> were a single Cartesian coordinate.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Starting with <i>G=1/(4πε<sub>0</sub>r)</i>, calculate <i>-p ∂ G/∂ z</i> and identify the angular form.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. Because <i>∂(1/r)/∂ z=-z/r<sup>3</sup></i>, the result is <i>pz/(4πε<sub>0</sub>r<sup>3</sup>)=pcosθ/(4πε<sub>0</sub>r<sup>2</sup>)</i>, the dipole potential. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> Starting with <span class=\"fl-inline\">G=1/(4\\pi\\epsilon_0r)</span>, calculate <span class=\"fl-inline\">-p\\,\\partial G/\\partial z</span> and identify the angular dependence.</p><p><b>Solution.</b> Keep <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> fixed as <span class=\"fl-inline\">z</span> changes. The distance satisfies <span class=\"fl-inline\">r^2=x^2+y^2+z^2</span>, so <span class=\"fl-inline\">\\partial r/\\partial z=z/r</span>. Use the chain rule twice.</p><span class=\"fl-display\">\\partial_z(1/r)=-\\frac{1}{r^2}\\frac{z}{r}=-\\frac{z}{r^3}.</span><span class=\"fl-display\">-p\\,\\partial_z G=\\frac{pz}{4\\pi\\epsilon_0 r^3}=\\frac{p\\cos\\theta}{4\\pi\\epsilon_0 r^2}.</span><p>The sign changes across the equatorial plane. This is precisely the far potential of a dipole directed along positive <span class=\"fl-inline\">z</span>.</p>",
     "heading": "Worked Example 4 - The dipole potential as a gradient",
     "kind": "example"
+   },
+   {
+    "body": "<p>For a dipole along <span class=\"fl-inline\">z</span>, the potential vanishes everywhere on <span class=\"fl-inline\">z=0</span>. Which components of the gradient must vanish there, and which component can remain? Exclude the origin.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Moving within the plane leaves the potential zero, so both tangential derivatives vanish. Moving in <span class=\"fl-inline\">z</span> changes the numerator of <span class=\"fl-inline\">pz/(4\\pi\\epsilon_0r^3)</span> to first order. At <span class=\"fl-inline\">z=0</span> this leaves <span class=\"fl-inline\">\\partial_z\\phi=p/(4\\pi\\epsilon_0r^3)</span>. The electric field is normal to the plane and directed opposite to the dipole moment.</p>"
    }
   ]
  },
@@ -153,34 +177,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 16,
   "groups": [
    {
-    "body": "<p>Develop a localized source's far-field expansion and identify its leading nonzero moment. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Develop a localized source's far-field expansion and identify its leading nonzero moment.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>At large distance the observer loses detailed source information. Net charge dominates when nonzero; otherwise a nonzero dipole dominates. If symmetry cancels both, a quadrupole or higher moment becomes the leading signature. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-17-10.webp\" alt=\"Multipole Far Field · + · direction is tangent; density represents magnitude\"></button><figcaption>Monopole, dipole, and higher moments retain progressively finer source information and decay faster.</figcaption></figure>",
+    "body": "<p>At large distance the observer loses detailed source information. Net charge dominates when nonzero; otherwise a nonzero dipole dominates. If symmetry cancels both, a quadrupole or higher moment becomes the leading signature.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-17-10.webp\" alt=\"Multipole Far Field · + · direction is tangent; density represents magnitude\"></button><figcaption>Monopole, dipole, and higher moments retain progressively finer source information and decay faster.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>For source size small compared with <i>r</i>,</p><span class=\"fl-display\">\\phi (\\mathbf r)=\\frac1{4\\pi\\epsilon_0}\\left[\\frac Qr+\\frac{\\mathbf p\\cdot \\hat{\\mathbf r}}{r^2}+O(r^{-3})\\right],\\quad  Q=\\int\\rho \\,d^3r',\\quad \\mathbf p=\\int\\mathbf r'\\rho \\,d^3r'</span><p>Expand <i>1/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|</i> in powers of <i>r'/r</i>. The zeroth term integrates to total charge and the first to dipole moment. Shifting the origin by <b><i>a</i></b> changes the dipole by <i>-Q</i> <b><i>a</i></b>, so a neutral distribution's dipole is origin independent. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>For source size small compared with <i>r</i>,</p><span class=\"fl-display\">\\phi (\\mathbf r)=\\frac1{4\\pi\\epsilon_0}\\left[\\frac Qr+\\frac{\\mathbf p\\cdot \\hat{\\mathbf r}}{r^2}+O(r^{-3})\\right],\\quad  Q=\\int\\rho \\,d^3r',\\quad \\mathbf p=\\int\\mathbf r'\\rho \\,d^3r'</span><p>Expand <i>1/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|</i> in powers of <i>r'/r</i>. The zeroth term integrates to total charge and the first to dipole moment. Shifting the origin by <b><i>a</i></b> changes the dipole by <i>-Q</i> <b><i>a</i></b>, so a neutral distribution's dipole is origin independent.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Multipole reasoning explains why neutral molecules still interact and why distant measurements recover only a few source moments. Approximation error is organized by the small ratio of source size to observation distance. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Multipole reasoning explains why neutral molecules still interact and why distant measurements recover only a few source moments. Approximation error is organized by the small ratio of source size to observation distance.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Calling the dipole contribution leading when total charge is nonzero, or ignoring origin dependence for a charged distribution. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Calling the dipole contribution leading when total charge is nonzero, or ignoring origin dependence for a charged distribution.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> A compact distribution has <i>Q=0</i> but <b><i>p</i></b> <i>≠0</i>. Show why an origin shift leaves its leading far term unchanged.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. The moment change is <i>-Q</i> <b><i>a</i></b>, which vanishes. The leading potential is therefore the origin-independent dipole term proportional to <i>1/r<sup>2</sup></i>, and its field scales as <i>1/r<sup>3</sup></i>. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> A compact distribution has <i>Q=0</i> but <b><i>p</i></b> <i>≠0</i>. Show why an origin shift leaves its leading far term unchanged.</p><p><b>Solution.</b> Move the coordinate origin by <span class=\"fl-inline\">\\mathbf a</span>, keeping the charges fixed. The position of each charge in the new coordinates is <span class=\"fl-inline\">\\mathbf r_i-\\mathbf a</span>. Its contribution to the moment changes by <span class=\"fl-inline\">-q_i\\mathbf a</span>.</p><span class=\"fl-display\">\\mathbf p'=\\sum_i q_i(\\mathbf r_i-\\mathbf a)=\\mathbf p-Q\\mathbf a.</span><p>For a neutral distribution this gives <span class=\"fl-inline\">\\mathbf p'=\\mathbf p</span>. At a distant physical point the shift of the radial coordinates affects terms of higher order in <span class=\"fl-inline\">1/r</span>. The nonzero dipole still gives the leading potential, proportional to <span class=\"fl-inline\">1/r^2</span>, and field, proportional to <span class=\"fl-inline\">1/r^3</span>.</p>",
     "heading": "Worked Example 5 - The dipole approximation for an arbitrary distribution",
     "kind": "example"
+   },
+   {
+    "body": "<p>Place <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">x=\\pm a</span> and <span class=\"fl-inline\">-2q</span> at the origin. Which of the monopole and dipole terms survive? Does their absence imply zero potential everywhere?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The total charge is <span class=\"fl-inline\">q+q-2q=0</span> and the moments <span class=\"fl-inline\">qa</span> and <span class=\"fl-inline\">-qa</span> cancel. Both terms vanish. A probe close to either positive charge still sees a large positive contribution, so the field cannot vanish everywhere. The quadrupole term generally leads at long range, with potential of order <span class=\"fl-inline\">1/r^3</span>.</p>"
    }
   ]
  },
@@ -190,34 +220,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 19,
   "groups": [
    {
-    "body": "<p>Pose conductor problems using equipotential boundaries, normal derivatives, surface charge, and uniqueness. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Pose conductor problems using equipotential boundaries, normal derivatives, surface charge, and uniqueness.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>Constant conductor potential does not imply uniform surface charge. Charge redistributes to enforce the boundary value, with large normal gradients and charge concentrations often appearing at tightly curved regions. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p>",
+    "body": "<p>Constant conductor potential does not imply uniform surface charge. Charge redistributes to enforce the boundary value, with large normal gradients and charge concentrations often appearing at tightly curved regions.</p>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>On a conductor surface <i>S</i>,</p><span class=\"fl-display\">\\phi |_S=V_0,\\quad \\mathbf E_\\parallel=0,\\quad \\sigma =\\epsilon_0 E_{\\perp,\\mathrm{out}}=-\\epsilon_0 \\left.\\frac{\\partial \\phi }{\\partial  n}\\right|_{\\mathrm{out}}</span><p>In adjacent charge-free space, ∇ <i><sup>2</sup>φ=0</i>.</p><p>Solve Laplace's equation with each connected conductor at its prescribed constant potential and with the correct infinity condition. Then take the outward normal derivative to recover <i>σ</i>. If total conductor charges are specified, unknown potentials follow through capacitance coefficients. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>On a conductor surface <i>S</i>,</p><span class=\"fl-display\">\\phi |_S=V_0,\\quad \\mathbf E_\\parallel=0,\\quad \\sigma =\\epsilon_0 E_{\\perp,\\mathrm{out}}=-\\epsilon_0 \\left.\\frac{\\partial \\phi }{\\partial  n}\\right|_{\\mathrm{out}}</span><p>In adjacent charge-free space, ∇ <i><sup>2</sup>φ=0</i>.</p><p>Solve Laplace's equation with each connected conductor at its prescribed constant potential and with the correct infinity condition. Then take the outward normal derivative to recover <i>σ</i>. If total conductor charges are specified, unknown potentials follow through capacitance coefficients.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>The framework underlies capacitance matrices, electrostatic sensors, shielding, and boundary-element computation. A numerical solution should be checked for boundary residual, charge conservation, and mesh convergence. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>The framework underlies capacitance matrices, electrostatic sensors, shielding, and boundary-element computation. A numerical solution should be checked for boundary residual, charge conservation, and mesh convergence.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Assuming surface charge is uniform simply because a conductor is one equipotential. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Assuming surface charge is uniform simply because a conductor is one equipotential.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> A numerical solution gives <i>φ</i> outside a smooth conductor. Explain how to obtain <i>σ</i> and audit its sign.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. Use <i>σ=-ε<sub>0</sub>∂φ/∂ n</i>. For positive <i>σ</i>, potential decreases moving outward, so the outward derivative is negative and the formula returns a positive density. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> A numerical solution gives <i>φ</i> outside a smooth conductor. Explain how to obtain <i>σ</i> and audit its sign.</p><p><b>Solution.</b> Let <span class=\"fl-inline\">\\hat{\\mathbf n}</span> point from the conductor into the vacuum. Read the surface potential <span class=\"fl-inline\">V_s</span> and the potential a short distance <span class=\"fl-inline\">h</span> outward. A one-sided estimate is</p><span class=\"fl-display\">\\sigma\\simeq-\\epsilon_0\\frac{\\phi(\\mathbf r+h\\hat{\\mathbf n})-V_s}{h}.</span><p>If the potential falls outward, the field points out and the density is positive. Reversing the normal would reverse that inference. Halve <span class=\"fl-inline\">h</span> and refine the mesh to see whether the result settles. As a separate check, integrating the inferred density over the whole surface should recover its total charge.</p>",
     "heading": "Worked Example 6 - The fields of charged conductors",
     "kind": "example"
+   },
+   {
+    "body": "<p>A conductor has potential 10.0 V. A point just outside is at 10.2 V, a distance 1.0 mm along the outward normal. Estimate the surface charge density assuming the slope is nearly constant across that step.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The outward potential slope is <span class=\"fl-inline\">+200\\,\\mathrm{V/m}</span>. The normal field is therefore <span class=\"fl-inline\">-200\\,\\mathrm{V/m}</span> and points toward the metal. In vacuum,</p><span class=\"fl-display\">\\sigma\\simeq\\epsilon_0 E_n=-1.77\\times10^{-9}\\,\\mathrm{C/m^2}.</span><p>A positive potential relative to the chosen reference does not fix the sign of the local charge density.</p>"
    }
   ]
  },
@@ -227,34 +263,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 21,
   "groups": [
    {
-    "body": "<p>Use fictitious charges outside a physical region to satisfy conductor boundary values, then justify the construction by uniqueness. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Use fictitious charges outside a physical region to satisfy conductor boundary values, then justify the construction by uniqueness.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>An image is not a hidden charge in a conductor. It is a compact representation of the induced surface charge's field in a selected region. The mathematical field inside the excluded conductor is not part of the physical claim. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-22-16.webp\" alt=\"Image Charge Plane · Image · input · Charge · relation · Plane · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>An opposite mirror charge enforces zero potential on a grounded plane and reproduces induced force.</figcaption></figure>",
+    "body": "<p>An image is not a hidden charge in a conductor. It is a compact representation of the induced surface charge's field in a selected region. The mathematical field inside the excluded conductor is not part of the physical claim.</p>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>An image candidate has the form</p><span class=\"fl-display\">\\phi (\\mathbf r)=\\frac1{4\\pi\\epsilon_0}\\Bigg(\\sum_{\\mathrm{real}}\\frac{q_i}{|\\mathbf r-\\mathbf r_i|}+\\sum_{\\mathrm{image}}\\frac{q'_j}{|\\mathbf r-\\mathbf r'_j|}\\Bigg)</span><p>with every image singularity outside the region in which the answer is claimed.</p><p>Choose images so the candidate has the correct real-source singularities, satisfies the potential equation in the physical region, matches every conductor boundary value, and has correct behavior at infinity. Uniqueness then makes the candidate equal to the physical solution there. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>An image candidate has the form</p><span class=\"fl-display\">\\phi (\\mathbf r)=\\frac1{4\\pi\\epsilon_0}\\Bigg(\\sum_{\\mathrm{real}}\\frac{q_i}{|\\mathbf r-\\mathbf r_i|}+\\sum_{\\mathrm{image}}\\frac{q'_j}{|\\mathbf r-\\mathbf r'_j|}\\Bigg)</span><p>with every image singularity outside the region in which the answer is claimed.</p><p>Choose images so the candidate has the correct real-source singularities, satisfies the potential equation in the physical region, matches every conductor boundary value, and has correct behavior at infinity. Uniqueness then makes the candidate equal to the physical solution there.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Images solve certain plane, sphere, and intersecting-boundary geometries and yield forces or induced density. Energy requires care because the induced charge pattern changes as the real charge is assembled or moved. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Images solve certain plane, sphere, and intersecting-boundary geometries and yield forces or induced density. Energy requires care because the induced charge pattern changes as the real charge is assembled or moved.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Treating image charges as physical sources, or using the candidate potential in a region containing an image singularity. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Treating image charges as physical sources, or using the candidate potential in a region containing an image singularity.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> List the source, equation, boundary, and infinity checks needed to accept an image construction.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. The real singularities must be correct, all images must lie outside the physical region, the differential equation must hold inside it, every boundary value must match, and the infinity condition must be correct. Uniqueness then supplies the proof. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> List the source, equation, boundary, and infinity checks needed to accept an image construction.</p><p><b>Solution.</b> Take the region above a grounded plane. For a real charge at height <span class=\"fl-inline\">a</span> choose an opposite image at depth <span class=\"fl-inline\">a</span> below the plane. In the physical half-space only the real charge is singular, and the potential obeys Laplace’s equation everywhere else.</p><p>At a boundary point a transverse distance <span class=\"fl-inline\">\\rho</span> from the axis, both distances are <span class=\"fl-inline\">s=\\sqrt{\\rho^2+a^2}</span>. Thus</p><span class=\"fl-display\">\\phi(\\rho,0)=\\frac{1}{4\\pi\\epsilon_0}\\left(\\frac{q}{s}-\\frac{q}{s}\\right)=0.</span><p>The potential also tends to zero at infinity. A second solution with the same sources and boundary data would differ by a harmonic function with zero boundary values and zero limit at infinity. Uniqueness makes that difference zero. The continuation below the plane is only a calculational device.</p>",
     "heading": "Worked Example 7 - The method of images",
     "kind": "example"
+   },
+   {
+    "body": "<p>An image construction gets the potential exactly right on the grounded boundary and at infinity, but places an extra image inside the region where the field is required. Why can uniqueness fail to justify it?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The image inserts a new singularity in the solution region. A small Gaussian surface around it encloses fictitious charge and has a nonzero flux absent from the actual problem. The two solutions now obey different source equations. Boundary agreement alone is insufficient for the uniqueness argument.</p>"
    }
   ]
  },
@@ -264,34 +306,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 24,
   "groups": [
    {
-    "body": "<p>Solve a grounded-plane problem with one opposite image and derive force, induced density, and assembly energy correctly. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Solve a grounded-plane problem with one opposite image and derive force, induced density, and assembly energy correctly.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>For a positive real charge, negative induced charge is densest directly below it and spreads laterally. A grounded reservoir can supply the net induced charge. The image force on the real particle is exact despite the image being fictional. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p>",
+    "body": "<p>For a positive real charge, negative induced charge is densest directly below it and spreads laterally. A grounded reservoir can supply the net induced charge. The image force on the real particle is exact despite the image being fictional.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-22-16.webp\" alt=\"Image Charge Plane · Image · input · Charge · relation · Plane · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>An opposite mirror charge enforces zero potential on a grounded plane and reproduces induced force.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>For <i>q</i> at height <i>a</i> over a grounded plane, mirror <i>-q</i> to <i>-a</i>:</p><span class=\"fl-display\">\\phi (\\rho ,z)=\\frac q{4\\pi\\epsilon_0}\\Bigg[\\frac1{\\sqrt{\\rho ^2+(z-a)^2}}-\\frac1{\\sqrt{\\rho ^2+(z+a)^2}}\\Bigg],\\quad  z&gt;0</span><p>The force magnitude is <i>q<sup>2</sup>/(16πε<sub>0</sub>a<sup>2</sup>)</i>.</p><p>At <i>z=0</i>, the two distances are equal, so potential vanishes everywhere on the plane. The real charge feels the image field across separation <i>2a</i>. The normal derivative gives <i>σ(ρ)=-qa/[2π(ρ<sup>2</sup>+a<sup>2</sup>)<sup>3/2</sup>]</i>, whose integral is <i>-q</i>. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>For <i>q</i> at height <i>a</i> over a grounded plane, mirror <i>-q</i> to <i>-a</i>:</p><span class=\"fl-display\">\\phi (\\rho ,z)=\\frac q{4\\pi\\epsilon_0}\\Bigg[\\frac1{\\sqrt{\\rho ^2+(z-a)^2}}-\\frac1{\\sqrt{\\rho ^2+(z+a)^2}}\\Bigg],\\quad  z&gt;0</span><p>The force magnitude is <i>q<sup>2</sup>/(16πε<sub>0</sub>a<sup>2</sup>)</i>.</p><p>At <i>z=0</i>, the two distances are equal, so potential vanishes everywhere on the plane. The real charge feels the image field across separation <i>2a</i>. The normal derivative gives <i>σ(ρ)=-qa/[2π(ρ<sup>2</sup>+a<sup>2</sup>)<sup>3/2</sup>]</i>, whose integral is <i>-q</i>.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>The construction models charges near large electrodes and surface probes. Physical electrostatic energy equals one-half the naive real-image pair interaction because induced charge is built progressively as the source is brought in. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>The construction models charges near large electrodes and surface probes. Physical electrostatic energy equals one-half the naive real-image pair interaction because induced charge is built progressively as the source is brought in.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Using separation <i>a</i> instead of <i>2a</i> in the force, or assigning the full real-image interaction energy to the physical assembly. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Using separation <i>a</i> instead of <i>2a</i> in the force, or assigning the full real-image interaction energy to the physical assembly.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> A positive charge <i>q</i> is held at height <i>a</i>. Find its force and the plane's total induced charge.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. The image <i>-q</i> is <i>2a</i> away, so <b><i>F</i></b> <i>=-q<sup>2</sup></i> <b><i>z</i></b> <i>-hat/(16πε<sub>0</sub>a<sup>2</sup>)</i>. Integrating the induced density gives <i>-q</i>. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> A positive charge <i>q</i> is held at height <i>a</i>. Find its force and the plane's total induced charge.</p><p><b>Solution.</b> The force on the real charge comes from the image field, evaluated at the position of the real charge. The separation is <span class=\"fl-inline\">2a</span> and the signs are opposite, giving</p><span class=\"fl-display\">\\mathbf F=-\\frac{q^2}{16\\pi\\epsilon_0 a^2}\\hat{\\mathbf z}.</span><p>For the total induced charge, differentiate the potential on the vacuum side of the plane. Both terms contribute equally there.</p><span class=\"fl-display\">\\sigma(\\rho)=-\\frac{qa}{2\\pi(\\rho^2+a^2)^{3/2}}.</span><p>Integrate over concentric rings using <span class=\"fl-inline\">dA=2\\pi\\rho\\,d\\rho</span>. A ring farther out has more area but a smaller density.</p><span class=\"fl-display\">Q_{\\rm ind}=-qa\\int_0^\\infty\\frac{\\rho\\,d\\rho}{(\\rho^2+a^2)^{3/2}}.</span><p>The antiderivative of the integrand is <span class=\"fl-inline\">-1/\\sqrt{\\rho^2+a^2}</span>. The integral is <span class=\"fl-inline\">1/a</span>, leaving <span class=\"fl-inline\">Q_{\\rm ind}=-q</span> at every height.</p>",
     "heading": "Worked Example 8 - A point charge near a conducting plane",
     "kind": "example"
+   },
+   {
+    "body": "<p>How large a disk centered directly below a charge at height <span class=\"fl-inline\">a</span> contains half the induced charge on a grounded plane? A useful first step is to integrate the ring density out to a finite radius <span class=\"fl-inline\">R</span>.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Stopping the integral at <span class=\"fl-inline\">R</span> gives</p><span class=\"fl-display\">Q(R)=-q\\left(1-\\frac{a}{\\sqrt{R^2+a^2}}\\right).</span><p>Set the factor in parentheses to <span class=\"fl-inline\">1/2</span>. The square root must equal <span class=\"fl-inline\">2a</span>, so <span class=\"fl-inline\">R=\\sqrt3\\,a</span>. Bringing the charge closer concentrates the induced charge near the foot of the perpendicular while leaving its total unchanged.</p>"
    }
   ]
  },
@@ -301,34 +349,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 26,
   "groups": [
    {
-    "body": "<p>Construct the grounded-sphere image and distinguish grounded from isolated-neutral sphere constraints. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Construct the grounded-sphere image and distinguish grounded from isolated-neutral sphere constraints.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>Grounding fixes the potential and permits net induced charge. An isolated neutral sphere instead constrains net charge to zero; an additional central image cancels the inversion image's total charge while shifting the sphere to another constant potential. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-27-12.webp\" alt=\"Image Charge Sphere · + · direction is tangent; density represents magnitude\"></button><figcaption>A grounded sphere is represented by an interior inversion image with linked magnitude and position.</figcaption></figure>",
+    "body": "<p>Grounding fixes the potential and permits net induced charge. An isolated neutral sphere instead constrains net charge to zero; an additional central image cancels the inversion image's total charge while shifting the sphere to another constant potential.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-27-12.webp\" alt=\"Image Charge Sphere · + · direction is tangent; density represents magnitude\"></button><figcaption>A grounded sphere is represented by an interior inversion image with linked magnitude and position.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>For grounded sphere radius <i>R</i> and external charge <i>q</i> at center distance <i>a&gt;R</i>,</p><span class=\"fl-display\">q'=-q\\frac Ra,\\quad  b=\\frac{R^2}a</span><p>with the image placed inside on the center-to-charge line at radius <i>b</i>.</p><p>For points on the sphere, the ratio of distances to the real and inversion-point image is constant. The chosen charge ratio cancels potential everywhere on the spherical boundary. Correct exterior singularities and infinity behavior then allow uniqueness to prove the solution. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>For grounded sphere radius <i>R</i> and external charge <i>q</i> at center distance <i>a&gt;R</i>,</p><span class=\"fl-display\">q'=-q\\frac Ra,\\quad  b=\\frac{R^2}a</span><p>with the image placed inside on the center-to-charge line at radius <i>b</i>.</p><p>For points on the sphere, the ratio of distances to the real and inversion-point image is constant. The chosen charge ratio cancels potential everywhere on the spherical boundary. Correct exterior singularities and infinity behavior then allow uniqueness to prove the solution.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>The result describes attraction to spherical electrodes and approaches the plane behavior when source-surface separation is much smaller than the sphere radius. Curvature matters when that scale separation fails. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>The result describes attraction to spherical electrodes and approaches the plane behavior when source-surface separation is much smaller than the sphere radius. Curvature matters when that scale separation fails.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Using the grounded image system for a neutral isolated sphere without adding the charge required by neutrality. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Using the grounded image system for a neutral isolated sphere without adding the charge required by neutrality.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Verify that <i>b</i> lies inside and determine the large-<i>a</i> behavior of <i>q'</i> and <i>b</i>.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. Since <i>a&gt;R</i>, <i>b=R<sup>2</sup>/a&lt;R</i>. As <i>a→∞</i>, both <i>|q'|=|q|R/a</i> and <i>b</i> approach zero, so the induced response weakens. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> Verify that <i>b</i> lies inside and determine the large-<i>a</i> behavior of <i>q'</i> and <i>b</i>.</p><p><b>Solution.</b> The charge lies at <span class=\"fl-inline\">a&gt;R</span>, so <span class=\"fl-inline\">b=R^2/a&lt;R</span>. To verify the image, pick an arbitrary point on the sphere at polar angle <span class=\"fl-inline\">\\theta</span>. Write <span class=\"fl-inline\">s</span> for its distance to the real charge and <span class=\"fl-inline\">s'</span> for its distance to the image. The cosine rule gives</p><span class=\"fl-display\">s^2=R^2+a^2-2Ra\\cos\\theta,</span><span class=\"fl-display\">{s'}^2=R^2+b^2-2Rb\\cos\\theta=\\frac{R^2}{a^2}s^2.</span><p>Thus <span class=\"fl-inline\">s'/s=R/a</span> at every surface point. The choice <span class=\"fl-inline\">q'=-qR/a</span> makes <span class=\"fl-inline\">q/s+q'/s'=0</span> on the whole conductor. As <span class=\"fl-inline\">a</span> increases, both the image magnitude and its distance from the center shrink in proportion to <span class=\"fl-inline\">1/a</span>.</p>",
     "heading": "Worked Example 9 - A point charge near a conducting sphere",
     "kind": "example"
+   },
+   {
+    "body": "<p>How can the grounded-sphere image construction be modified for an isolated sphere that must remain electrically neutral?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Keep the inversion image <span class=\"fl-inline\">q'=-qR/a</span>. Add a second image of charge <span class=\"fl-inline\">-q'</span> at the center. It adds the same potential at every surface point, preserving the equipotential condition while allowing the surface voltage to float. The two images have zero net charge, so a surface just outside the sphere measures zero enclosed charge.</p>"
    }
   ]
  },
@@ -338,34 +392,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 29,
   "groups": [
    {
-    "body": "<p>Define capacitance, derive the parallel-plate approximation, and connect charge, voltage, field, energy, and mechanical constraints. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Define capacitance, derive the parallel-plate approximation, and connect charge, voltage, field, energy, and mechanical constraints.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>Capacitance is a geometry-and-medium proportionality, not an amount of charge. Increasing area raises capacitance, while increasing separation lowers it. The response to motion differs according to whether charge or voltage is controlled. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-30-11.webp\" alt=\"Parallel Plate Capacitor + + + - - - · boundary conditions determine field and stored energy\"></button><figcaption>Charge, nearly uniform field, voltage, capacitance, and energy form one consistent plate model.</figcaption></figure>",
+    "body": "<p>Capacitance is a geometry-and-medium proportionality, not an amount of charge. Increasing area raises capacitance, while increasing separation lowers it. The response to motion differs according to whether charge or voltage is controlled.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-30-11.webp\" alt=\"Parallel Plate Capacitor + + + - - - · boundary conditions determine field and stored energy\"></button><figcaption>Charge, nearly uniform field, voltage, capacitance, and energy form one consistent plate model.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>For conductors carrying <i>± Q</i>,</p><span class=\"fl-display\">C=\\frac Q{\\Delta V},\\quad  C_{\\mathrm{pp}}\\approx \\frac{\\epsilon_0 A}d,\\quad  U=\\frac{Q^2}{2C}=\\frac12 C(\\Delta V)^2=\\frac12 Q\\Delta V</span><p>Between ideal plates, <i>E≈Δ V/d</i>.</p><p>Opposite large sheets give <i>E=σ/ε<sub>0</sub>=Q/(ε<sub>0</sub>A)</i>. Multiplying by <i>d</i> gives <i>Δ V=Qd/(ε<sub>0</sub>A)</i>, hence <i>C=ε<sub>0</sub>A/d</i>. Energy gains a factor one-half because assembly voltage rises linearly from zero to its final value. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>For conductors carrying <i>± Q</i>,</p><span class=\"fl-display\">C=\\frac Q{\\Delta V},\\quad  C_{\\mathrm{pp}}\\approx \\frac{\\epsilon_0 A}d,\\quad  U=\\frac{Q^2}{2C}=\\frac12 C(\\Delta V)^2=\\frac12 Q\\Delta V</span><p>Between ideal plates, <i>E≈Δ V/d</i>.</p><p>Opposite large sheets give <i>E=σ/ε<sub>0</sub>=Q/(ε<sub>0</sub>A)</i>. Multiplying by <i>d</i> gives <i>Δ V=Qd/(ε<sub>0</sub>A)</i>, hence <i>C=ε<sub>0</sub>A/d</i>. Energy gains a factor one-half because assembly voltage rises linearly from zero to its final value.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Capacitors store field energy, shape signals, and exert useful forces. Fringing makes the simple formula approximate when plate dimensions are not much larger than separation; exact capacitance is still defined by <i>Q/Δ V</i>. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Capacitors store field energy, shape signals, and exert useful forces. Fringing makes the simple formula approximate when plate dimensions are not much larger than separation; exact capacitance is still defined by <i>Q/Δ V</i>.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Using <i>U=QΔ V</i> without the assembly factor one-half, or forgetting the voltage source in a fixed-voltage mechanical energy ledger. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Using <i>U=QΔ V</i> without the assembly factor one-half, or forgetting the voltage source in a fixed-voltage mechanical energy ledger.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> A parallel-plate capacitor remains connected to a fixed-voltage source while its separation increases. Predict changes in capacitance, charge, and capacitor field energy.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. Because <i>C=ε<sub>0</sub>A/d</i>, <i>C</i> falls. At fixed voltage, <i>Q=CV</i> and <i>U=½CV<sup>2</sup></i> also fall; charge and energy exchange with the source. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> A parallel-plate capacitor remains connected to a fixed-voltage source while its separation increases. Predict changes in capacitance, charge, and capacitor field energy.</p><p><b>Solution.</b> Suppose the separation doubles while still small compared with the plate dimensions. The source fixes <span class=\"fl-inline\">V</span>, so <span class=\"fl-inline\">E\\simeq V/d</span> halves. From the plate formula,</p><span class=\"fl-display\">C'=\\frac{C}{2},\\qquad Q'=C'V=\\frac{Q}{2},</span><span class=\"fl-display\">U'=\\tfrac12 C'V^2=\\frac{U}{2}.</span><p>The source receives charge <span class=\"fl-inline\">Q/2</span>, gaining energy <span class=\"fl-inline\">VQ/2=U</span>. Half comes from the loss of stored field energy and half from the external work needed to pull the attracting plates apart. This is why the field energy can decrease even though an external agent is doing positive work.</p>",
     "heading": "Worked Example 10 - Condensers; parallel plates",
     "kind": "example"
+   },
+   {
+    "body": "<p>This time the source is disconnected before you double the plate separation. With negligible leakage and fringing, what happens to the field, voltage and energy?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The charge is fixed and the plate area stays the same, so <span class=\"fl-inline\">E=Q/(\\epsilon_0A)</span> remains constant. Doubling the gap doubles <span class=\"fl-inline\">V=Ed</span>. Since <span class=\"fl-inline\">U=QV/2</span>, the energy also doubles. The extra energy is exactly the mechanical work done against attraction when no electrical energy crosses to a source.</p>"
    }
   ]
  },
@@ -375,34 +435,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 32,
   "groups": [
    {
-    "body": "<p>Explain how strong local fields make an insulating medium conductive and why geometry and environment determine thresholds. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Explain how strong local fields make an insulating medium conductive and why geometry and environment determine thresholds.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>Breakdown is a change in the material-plus-field response, not a failure of electrostatics. The ideal insulating solution often predicts where its own assumptions first become inconsistent as the local maximum field rises. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p>",
+    "body": "<p>Breakdown is a change in the material-plus-field response, not a failure of electrostatics. The ideal insulating solution often predicts where its own assumptions first become inconsistent as the local maximum field rises.</p>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>A carrier's energy gain between collisions is estimated by</p><span class=\"fl-display\">\\Delta K\\sim eE\\ell</span><p>where <i>ℓ</i> is its mean distance between collisions. When gained energy supports ionization, carrier multiplication can become an avalanche. In vacuum, high surface field can produce quantum field emission.</p><p>An accelerated electron can ionize a molecule and create additional carriers. Pressure changes both collision distance and target density, so breakdown voltage is not a universal constant times gap. Surface curvature enhances local field and can initiate discharge below an average <i>V/d</i> estimate. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>A carrier's energy gain between collisions is estimated by</p><span class=\"fl-display\">\\Delta K\\sim eE\\ell</span><p>where <i>ℓ</i> is its mean distance between collisions. When gained energy supports ionization, carrier multiplication can become an avalanche. In vacuum, high surface field can produce quantum field emission.</p><p>An accelerated electron can ionize a molecule and create additional carriers. Pressure changes both collision distance and target density, so breakdown voltage is not a universal constant times gap. Surface curvature enhances local field and can initiate discharge below an average <i>V/d</i> estimate.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>Practical insulation uses rounded electrodes, clean surfaces, suitable pressure, adequate spacing, and chosen dielectrics. Corona, sparks, arcs, and lightning share ionization ingredients but differ in geometry and time development. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>Practical insulation uses rounded electrodes, clean surfaces, suitable pressure, adequate spacing, and chosen dielectrics. Corona, sparks, arcs, and lightning share ionization ingredients but differ in geometry and time development.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Quoting one breakdown field for every pressure, waveform, gap, and surface, or continuing to apply an insulating solution after a conducting channel forms. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Quoting one breakdown field for every pressure, waveform, gap, and surface, or continuing to apply an insulating solution after a conducting channel forms.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Two equal-gap devices have the same applied voltage, but one has a sharp tip. Predict which breaks down first and why average field is inadequate.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. The sharp device generally fails first because curvature concentrates surface charge and raises local <i>E</i>. Breakdown begins at the local maximum, not at the average <i>V/d</i>. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> Two equal-gap devices have the same applied voltage, but one has a sharp tip. Predict which breaks down first and why average field is inadequate.</p><p><b>Solution.</b> The gap average <span class=\"fl-inline\">V/d</span> is fixed by the integral of the field along a crossing. A large local peak is compatible with the same average if other parts of the path have a smaller field. A sharp conductor concentrates surface charge, so the normal field <span class=\"fl-inline\">|\\sigma|/\\epsilon_0</span> can be largest near the tip.</p><p>To compare the devices, write <span class=\"fl-inline\">E_{\\rm peak}=\\beta V/d</span>, where <span class=\"fl-inline\">\\beta</span> describes the geometry. At equal <span class=\"fl-inline\">V</span> and <span class=\"fl-inline\">d</span> the larger <span class=\"fl-inline\">\\beta</span> gives larger peak field. With otherwise identical gas conditions the sharper device is therefore likely to start local ionization first. A local discharge need not immediately bridge the full gap.</p>",
     "heading": "Worked Example 11 - High-voltage breakdown",
     "kind": "example"
+   },
+   {
+    "body": "<p>Two idealized gas regions have the same field strength. In region B a carrier typically travels twice as far between collisions as in region A. How does the estimated energy gain per flight change? Does that alone determine the breakdown voltage?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The estimate <span class=\"fl-inline\">eE\\ell</span> doubles with the flight length. Breakdown also requires enough ionizing collisions and carrier production to sustain multiplication over the available gap. A longer free path gives more energy per flight but fewer encounters per unit distance. The single-flight energy estimate cannot settle the full threshold.</p>"
    }
   ]
  },
@@ -412,34 +478,40 @@ Feynman.add('2-06', 'lessons', [
   "page": 34,
   "groups": [
    {
-    "body": "<p>Connect sharp-tip electrostatics and quantum field emission to a magnified projection of surface structure. This section is best learned as a chain of claims: identify the physical system, state the electrostatic assumptions, translate those assumptions into a field or potential equation, and then test the result against symmetry, dimensions, and boundary behavior. That chain prevents a familiar mistake in electromagnetism: manipulating a correct formula in a geometry for which its hidden assumptions are false.</p>",
+    "body": "<p>Connect sharp-tip electrostatics and quantum field emission to a magnified projection of surface structure.</p>",
     "heading": "Learning focus",
     "major": true
    },
    {
-    "body": "<p>Brightness is not a direct photograph of surface height. It depends on local work function, adsorbates, field, trajectory mapping, and detector response. The electrostatic field is classical, while emission through the barrier is quantum mechanical. An electric field is operationally the force per unit positive test charge in the limit that the test charge does not disturb the sources. A potential is an energy-per-charge comparison between states. Neither description is merely a drawing convention. The field tells how a local probe accelerates; the potential organizes the same information through spatial change. In electrostatics the two descriptions are mutually consistent, and a correct explanation should be able to move between them.</p>",
+    "body": "<p>Brightness is not a direct photograph of surface height. It depends on local work function, adsorbates, field, trajectory mapping, and detector response. The electrostatic field is classical, while emission through the barrier is quantum mechanical.</p>",
     "heading": "Physical picture",
     "major": true
    },
    {
-    "body": "<p>For a sharp conducting tip of radius <i>R</i>, the apex field scales roughly as</p><span class=\"fl-display\">E_{\\mathrm{tip}}\\sim\\beta \\frac VR</span><p>where <i>β</i> encodes the full electrode geometry. Electrons tunnel from high-field regions and follow diverging trajectories toward a distant screen.</p><p>One conductor potential requires a steep normal gradient near a small-radius apex. The field thins the surface barrier enough for quantum tunneling. A narrow bundle of neighboring emission sites expands to a much larger separation at the fluorescent screen, creating projection magnification. Each symbol carries a physical instruction. Vector arrows or bold symbols specify direction; a differential volume, area, or length says how sources or paths are accumulated; and a subscript states what is being held fixed. Before integrating, one should predict the allowed direction of the answer from symmetry. Before differentiating, one should identify which coordinate dependence is genuine and which is absent by symmetry. Afterward, dimensions and a limiting case provide independent checks.</p>",
+    "body": "<p>For a sharp conducting tip of radius <i>R</i>, the apex field scales roughly as</p><span class=\"fl-display\">E_{\\mathrm{tip}}\\sim\\beta \\frac VR</span><p>where <i>β</i> encodes the full electrode geometry. Electrons tunnel from high-field regions and follow diverging trajectories toward a distant screen.</p><p>One conductor potential requires a steep normal gradient near a small-radius apex. The field thins the surface barrier enough for quantum tunneling. A narrow bundle of neighboring emission sites expands to a much larger separation at the fluorescent screen, creating projection magnification.</p>",
     "heading": "Mathematical development",
     "major": true
    },
    {
-    "body": "<p>The instrument displays atomic-scale surface changes and shows how boundary-value electrostatics designs a measurement. Calibration must separate geometric magnification from changes in emission probability. A good solution begins with a sketch that marks source coordinates, observation coordinates, outward normals, and any distances that can vary. Then it states the law before substituting numbers. If symmetry makes a component vanish, give the symmetry operation that reverses that component while leaving the source unchanged. If a Gaussian surface is used, explain why the magnitude is constant on the relevant pieces and why the remaining pieces contribute zero flux. Merely drawing a cylinder or sphere does not make Gauss' law algebraically useful.</p>",
+    "body": "<p>The instrument displays atomic-scale surface changes and shows how boundary-value electrostatics designs a measurement. Calibration must separate geometric magnification from changes in emission probability.</p>",
     "heading": "How to use the result",
     "major": true
    },
    {
-    "body": "<p>The main trap here is: Explaining tunneling as ordinary classical over-the-barrier motion, or interpreting every bright region as a taller surface atom. To avoid it, use a three-column audit. In the first column write the physical claim, such as symmetry, equilibrium, or path independence. In the second write the mathematical consequence, such as a vanishing component, constant potential, or zero circulation. In the third write the observable implication. If the three columns do not agree, the error is conceptual rather than algebraic.</p>",
+    "body": "<p>Explaining tunneling as ordinary classical over-the-barrier motion, or interpreting every bright region as a taller surface atom.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> A tip radius decreases at roughly fixed voltage and surrounding geometry. Predict the apex field, emission sensitivity, and projection magnification.</p><p><b>Solution.</b> Begin by naming the symmetry and the region of space. Use the defining relation from this section, retain symbols until the final step, and compare both sides dimensionally. The local field increases approximately as <i>1/R</i>, strongly enhancing tunneling. The smaller emitting region and diverging trajectories generally increase magnification, though exact values require the complete boundary and emission model. The sign refers to the chosen outward normal or coordinate direction, so reversing that convention reverses the signed component but not the underlying physical prediction.</p>",
+    "body": "<p><b>Problem.</b> A tip radius decreases at roughly fixed voltage and surrounding geometry. Predict the apex field, emission sensitivity, and projection magnification.</p><p><b>Solution.</b> For comparable geometry use <span class=\"fl-inline\">E_{\\rm tip}\\sim\\beta V/R</span>. Halving <span class=\"fl-inline\">R</span> approximately doubles the local field if the shape factor stays fixed. The stronger field narrows the barrier through which surface electrons tunnel, so the emission can change much more sharply than the field.</p><p>Two points separated by an arc <span class=\"fl-inline\">s</span> near the apex launch electrons along directions separated by roughly <span class=\"fl-inline\">s/R</span>. A screen a distance <span class=\"fl-inline\">D</span> away then shows a spacing of order <span class=\"fl-inline\">Ds/R</span>. The estimated magnification <span class=\"fl-inline\">D/R</span> doubles in this comparison. Real trajectories depend on the full electrode geometry, and brightness also depends on the surface material.</p>",
     "heading": "Worked Example 12 - The field-emission microscope",
     "kind": "example"
+   },
+   {
+    "body": "<p>Two tips have the same shape factor and screen distance. Both the voltage and the tip radius of the second are half those of the first. Compare the estimated apex fields and geometric magnifications.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The ratio <span class=\"fl-inline\">V/R</span> is unchanged, so the estimated apex fields agree. At fixed screen distance <span class=\"fl-inline\">D</span>, the ratio <span class=\"fl-inline\">D/R</span> doubles. Similar local fields can therefore accompany different projected image sizes. This estimate assumes similar trajectories and gives no guarantee that the two surfaces emit equally.</p>"
    }
   ]
  },
