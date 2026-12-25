@@ -102,7 +102,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Integrating over a period eliminates every nonzero harmonic and leaves <i>a<sub>0</sub></i>.</p><p><b>Transfer check.</b> Integrate the series over a full period and check which terms survive.</p>",
+  "why": "<p>Integrate the series over one period. Every nonconstant sine and cosine completes an integer number of cycles and integrates to zero. The constant term contributes <span class=\"fl-inline\">Ta_0</span>, giving</p><span class=\"fl-display\">a_0=\\frac1T\\int_0^T f(t)\\,dt.</span><p>In the alternative convention with constant term <span class=\"fl-inline\">a_0/2</span>, the symbol <span class=\"fl-inline\">a_0</span> would be twice the mean.</p>",
   "other": {
    "B": "<p>That belongs to a different constant-term convention.</p>",
    "C": "<p>A waveform may have a nonzero offset.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-12": {
   "answer": "B",
   "page": 7,
-  "why": "<p>One cycle is <i>2π</i> radians and takes time <i>T</i>.</p><p><b>Transfer check.</b> Check angular-frequency units and verify that <i>ω<sub>0</sub>T=2π</i>.</p>",
+  "why": "<p>The fundamental phase advances by one full turn in one period, so <span class=\"fl-inline\">\\omega_0T=2\\pi</span>. Divide by <span class=\"fl-inline\">T</span>,</p><span class=\"fl-display\">\\omega_0=\\frac{2\\pi}{T}=2\\pi f_0.</span><p>The ordinary frequency <span class=\"fl-inline\">f_0</span> counts cycles per second, while <span class=\"fl-inline\">\\omega_0</span> measures radians per second.</p>",
   "other": {
    "A": "<p>This has units of time.</p>",
    "C": "<p>This has incorrect units and lacks <i>2π</i>.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Fourier-series harmonics occur at positive integer multiples of the fundamental.</p><p><b>Transfer check.</b> Multiply the proposed harmonic frequency by its period and confirm that harmonic <i>n</i> completes <i>n</i> cycles in <i>T</i>.</p>",
+  "why": "<p>The fifth harmonic completes five cycles while the fundamental completes one. Its period is <span class=\"fl-inline\">T/5</span>, giving <span class=\"fl-inline\">f_5=5/T=5f_0</span>. For example, the fifth harmonic of a <span class=\"fl-inline\">200\\,\\mathrm{Hz}</span> tone lies at <span class=\"fl-inline\">1000\\,\\mathrm{Hz}</span>.</p>",
   "other": {
    "B": "<p>This is a subharmonic, not the fifth harmonic.</p>",
    "C": "<p>Harmonic indexing is multiplicative, not an additive hertz offset.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-14": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The cosine and sine coefficients are perpendicular components of one amplitude-phase vector.</p><p><b>Transfer check.</b> Square the proposed amplitude and compare it with <i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup></i>.</p>",
+  "why": "<p>Expand the shifted cosine with <span class=\"fl-inline\">\\theta=n\\omega_0t</span>. Matching coefficients in <span class=\"fl-inline\">A_n\\cos(\\theta-\\phi_n)</span> gives</p><span class=\"fl-display\">a_n=A_n\\cos\\phi_n,\\qquad b_n=A_n\\sin\\phi_n.</span><p>Squaring and adding eliminates the phase. The nonnegative amplitude is <span class=\"fl-inline\">A_n=\\sqrt{a_n^2+b_n^2}</span>. A pair <span class=\"fl-inline\">(3,4)</span> therefore gives amplitude five.</p>",
   "other": {
    "A": "<p>A simple sum is not invariant under changing time origin.</p>",
    "B": "<p>This is amplitude squared, not amplitude.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-15": {
   "answer": "D",
   "page": 7,
-  "why": "<p>A time shift changes harmonic phases by <i>nω<sub>0</sub>t<sub>0</sub></i> while preserving <i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup></i>.</p><p><b>Transfer check.</b> Write the coefficient rotation or complex phase factor and confirm its magnitude is one.</p>",
+  "why": "<p>Take a delay <span class=\"fl-inline\">g(t)=f(t-t_0)</span>. At harmonic <span class=\"fl-inline\">n</span> put <span class=\"fl-inline\">\\theta=n\\omega_0t_0</span> and expand the shifted sine and cosine,</p><span class=\"fl-display\">a'_n=a_n\\cos\\theta-b_n\\sin\\theta,</span><span class=\"fl-display\">b'_n=a_n\\sin\\theta+b_n\\cos\\theta.</span><p>This is a rotation. Squaring and adding cancels the mixed terms, leaving <span class=\"fl-inline\">(a'_n)^2+(b'_n)^2=a_n^2+b_n^2</span>. Reversing the shift reverses the rotation.</p>",
   "other": {
    "A": "<p>Translation in time does not change spectral frequencies.</p>",
    "B": "<p>One origin rarely makes all harmonic phases cosine-only.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 8,
-  "why": "<p>An even function times an odd sine is odd and integrates to zero over a symmetric period.</p><p><b>Transfer check.</b> Check parity of <i>f(t)sin(nω<sub>0</sub>t)</i> on a symmetric period.</p>",
+  "why": "<p>On the symmetric interval <span class=\"fl-inline\">[-T/2,T/2]</span>, an even <span class=\"fl-inline\">f(t)</span> times the odd function <span class=\"fl-inline\">\\sin(n\\omega_0t)</span> is odd. Contributions at <span class=\"fl-inline\">t</span> and <span class=\"fl-inline\">-t</span> cancel, so</p><span class=\"fl-display\">b_n=\\frac2T\\int_{-T/2}^{T/2}f(t)\\sin(n\\omega_0t)\\,dt=0.</span><p>The cosine at the first harmonic is itself even, so this symmetry still allows odd harmonic indices.</p>",
   "other": {
    "A": "<p>Cosines have even parity and can project onto an even waveform.</p>",
    "C": "<p>Even time symmetry and even harmonic index are different ideas.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 8,
-  "why": "<p>An odd function has zero symmetric average, and its product with an even cosine remains odd.</p><p><b>Transfer check.</b> Check the mean and cosine projections separately; oddness alone says nothing about which sine indices vanish.</p>",
+  "why": "<p>Oddness gives <span class=\"fl-inline\">f(-t)=-f(t)</span>, so the integral of <span class=\"fl-inline\">f</span> over a symmetric period vanishes. Multiplying by an even cosine preserves oddness and gives <span class=\"fl-inline\">a_n=0</span> as well. An odd function can contain both <span class=\"fl-inline\">\\sin(\\omega_0t)</span> and <span class=\"fl-inline\">\\sin(2\\omega_0t)</span>, so its sine indices need not all be odd.</p>",
   "other": {
    "A": "<p>Odd functions are naturally represented by sines.</p>",
    "B": "<p>The constant projection is zero for an odd waveform.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Opposite half-periods cancel the DC and every even-index projection.</p><p><b>Transfer check.</b> Pair the two half-period integrals and keep parity in time distinct from parity of the harmonic index.</p>",
+  "why": "<p>Pair each point in the first half-period with its partner at <span class=\"fl-inline\">t+T/2</span>. The signal gains a factor <span class=\"fl-inline\">-1</span>. A sine or cosine of index <span class=\"fl-inline\">n</span> gains <span class=\"fl-inline\">(-1)^n</span>, so the paired projection has the multiplier</p><span class=\"fl-display\">1-(-1)^n.</span><p>This is zero for even <span class=\"fl-inline\">n</span>, including the constant at <span class=\"fl-inline\">n=0</span>. Odd-index terms can survive regardless of their phase.</p>",
   "other": {
    "B": "<p>Odd indices are compatible with the sign reversal.</p>",
    "C": "<p>The symmetry selects indices, not one universal phase.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-19": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Phase determines how harmonic peaks and zero crossings align even when amplitudes match.</p><p><b>Transfer check.</b> Construct two same-magnitude spectra with different phases and compare one diagnostic time-domain value.</p>",
+  "why": "<p>Compare <span class=\"fl-inline\">f=\\cos\\theta+\\tfrac12\\cos(2\\theta)</span> and <span class=\"fl-inline\">g=\\cos\\theta-\\tfrac12\\cos(2\\theta)</span>. The second harmonic has shifted by <span class=\"fl-inline\">\\pi</span>. At <span class=\"fl-inline\">\\theta=0</span> the values are <span class=\"fl-inline\">1.5</span> and <span class=\"fl-inline\">0.5</span>, while both mean squares are <span class=\"fl-inline\">(1+1/4)/2=5/8</span>. The harmonic magnitudes fix the mean square for a given mean, but relative phases affect the shape.</p>",
   "other": {
    "A": "<p>Amplitude spectrum alone does not determine the waveform.</p>",
    "B": "<p>Parseval depends on magnitudes, not phases.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-20": {
   "answer": "B",
   "page": 9,
-  "why": "<p><i>cos[ω<sub>0</sub>(t-T/4)]=cos(ω<sub>0</sub>t-π/2)=sinω<sub>0</sub>t</i>.</p><p><b>Transfer check.</b> Substitute <i>t-T/4</i> before using a trigonometric identity; do not shift every harmonic by the same phase angle.</p>",
+  "why": "<p>A delay means evaluating the old waveform at an earlier time. With <span class=\"fl-inline\">\\omega_0T=2\\pi</span>,</p><span class=\"fl-display\">\\cos[\\omega_0(t-T/4)]</span><span class=\"fl-display\">=\\cos(\\omega_0t-\\pi/2)=\\sin(\\omega_0t).</span><p>At the same delay the second harmonic shifts by <span class=\"fl-inline\">\\pi</span>, so it reverses sign. The phase shift scales with the harmonic index.</p>",
   "other": {
    "A": "<p>That is a half-period delay.</p>",
    "C": "<p>That corresponds to the opposite quarter shift.</p>",

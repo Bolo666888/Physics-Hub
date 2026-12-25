@@ -123,24 +123,26 @@ Feynman.add('1-50', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>In <i>f(t)=a<sub>0</sub>+Σ<sub>n≥1</sub>[a<sub>n</sub>cos(nω<sub>0</sub>t)+b<sub>n</sub>sin(nω<sub>0</sub>t)]</i>, <i>a<sub>0</sub></i> is</p>",
+   "prompt": "<p>A real Fourier series is written <span class=\"fl-inline\">f(t)=a_0+\\sum_{n\\ge1}[a_n\\cos(n\\omega_0t)+b_n\\sin(n\\omega_0t)]</span>. What is <span class=\"fl-inline\">a_0</span>?</p>",
    "choices": [
     "the time average of <i>f</i> in this convention",
     "twice the time average",
     "always zero",
     "the fundamental amplitude"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 6,
    "prompt": "<p>The angular fundamental is related to period by</p>",
    "choices": [
-    "<i>ω<sub>0</sub>=T/(2π)</i>",
-    "<i>ω<sub>0</sub>=2π/T</i>",
-    "<i>ω<sub>0</sub>=1/T<sup>2</sup></i>",
-    "<i>ω<sub>0</sub>=2π T</i>"
-   ]
+    "<span class=\"fl-inline\">\\omega_0=T/(2\\pi)</span>",
+    "<span class=\"fl-inline\">\\omega_0=2\\pi/T</span>",
+    "<span class=\"fl-inline\">\\omega_0=1/T^2</span>",
+    "<span class=\"fl-inline\">\\omega_0=2\\pi T</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -151,18 +153,20 @@ Feynman.add('1-50', 'practice', {
     "<i>f<sub>0</sub>/5</i>",
     "<i>f<sub>0</sub>+5 Hz</i>",
     "<i>25f<sub>0</sub></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>For <i>a<sub>n</sub>cos nω<sub>0</sub>t+b<sub>n</sub>sin nω<sub>0</sub>t=A<sub>n</sub>cos(nω<sub>0</sub>t-φ<sub>n</sub>)</i>, the amplitude is</p>",
+   "prompt": "<p>Write <span class=\"fl-inline\">a_n\\cos(n\\omega_0t)+b_n\\sin(n\\omega_0t)</span> as <span class=\"fl-inline\">A_n\\cos(n\\omega_0t-\\phi_n)</span>. What is the nonnegative amplitude <span class=\"fl-inline\">A_n</span>?</p>",
    "choices": [
-    "<i>a<sub>n</sub>+b<sub>n</sub></i>",
-    "<i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub> <sup>2</sup></i>",
-    "<i>A<sub>n</sub>=√(a<sub>n</sub><sup>2</sup>+b<sub>n</sub> <sup>2</sup>)</i>",
-    "<i>|a<sub>n</sub>-b<sub>n</sub>|</i>"
-   ]
+    "<span class=\"fl-inline\">a_n+b_n</span>",
+    "<span class=\"fl-inline\">a_n^2+b_n^2</span>",
+    "<span class=\"fl-inline\">\\sqrt{a_n^2+b_n^2}</span>",
+    "<span class=\"fl-inline\">\\lvert a_n-b_n\\rvert</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -173,7 +177,8 @@ Feynman.add('1-50', 'practice', {
     "sets every sine coefficient to zero",
     "changes the total mean square",
     "rotates each sine-cosine coefficient pair without changing its length"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -184,7 +189,8 @@ Feynman.add('1-50', 'practice', {
     "all sine coefficients vanish",
     "only even harmonic indices survive",
     "the mean must vanish"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
@@ -195,40 +201,44 @@ Feynman.add('1-50', 'practice', {
     "only the constant survives",
     "all harmonic amplitudes are equal",
     "the mean and all cosine coefficients vanish"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>Half-wave antisymmetry <i>f(t+T/2)=-f(t)</i> forces</p>",
+   "prompt": "<p>For a periodic waveform with <span class=\"fl-inline\">f(t+T/2)=-f(t)</span>, which Fourier components must vanish?</p>",
    "choices": [
-    "all even harmonics and the mean to vanish",
-    "all odd harmonics to vanish",
-    "all phases to equal zero",
-    "the waveform to be sinusoidal"
-   ]
+    "all even harmonics and the mean",
+    "all odd harmonics",
+    "all harmonics with nonzero phase",
+    "all harmonics above the fundamental"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>Two periodic waveforms can have identical harmonic magnitudes but different phases. They then</p>",
+   "prompt": "<p>Two periodic waveforms have the same mean, harmonic frequencies and harmonic magnitudes, but different phases. They</p>",
    "choices": [
     "must be identical",
     "must have different total mean squares",
     "can have different time-domain shapes",
     "must have different fundamentals"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>A quarter-period delay of <i>cosω<sub>0</sub>t</i> gives</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\omega_0=2\\pi/T</span>, what is the result of delaying <span class=\"fl-inline\">\\cos(\\omega_0t)</span> by <span class=\"fl-inline\">T/4</span>?</p>",
    "choices": [
-    "<i>-cosω<sub>0</sub>t</i>",
-    "<i>sinω<sub>0</sub>t</i>",
-    "<i>-sinω<sub>0</sub>t</i>",
-    "<i>cos2ω<sub>0</sub>t</i>"
-   ]
+    "<span class=\"fl-inline\">-\\cos(\\omega_0t)</span>",
+    "<span class=\"fl-inline\">\\sin(\\omega_0t)</span>",
+    "<span class=\"fl-inline\">-\\sin(\\omega_0t)</span>",
+    "<span class=\"fl-inline\">\\cos(2\\omega_0t)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
