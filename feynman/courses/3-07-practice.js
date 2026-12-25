@@ -695,25 +695,29 @@ Feynman.add('3-07', 'practice', {
    "id": "FRQ-14",
    "page": 17,
    "title": "Phase-front deflection",
-   "prompt": "<p>A high-momentum beam of longitudinal momentum <i>p</i> and speed <i>v</i> crosses a strip of width <i>w</i> where <i>V(y)</i> varies slowly.</p><p><b>(a) (3 points)</b> Compute the transit time through a strip of width <i>w</i> at speed <i>v</i>.</p><p><b>(b) (3 points)</b> Derive the accumulated phase <i>-V(y)w/(</i>ℏ <i>v)</i> and its transverse gradient.</p><p><b>(c) (3 points)</b> Convert the wave-number gradient to <i>δθ=-wV'(y)/(pv)</i> and match it to impulse.</p><p><b>(d) (3 points)</b> Shrink the device below a wavelength and identify which approximations fail.</p>"
+   "prompt": "<p>A high-momentum beam of longitudinal momentum <i>p</i> and speed <i>v</i> crosses a strip of width <i>w</i> where <i>V(y)</i> varies slowly.</p><p><b>(a) (3 points)</b> Compute the transit time through a strip of width <i>w</i> at speed <i>v</i>.</p><p><b>(b) (3 points)</b> Derive the accumulated phase <i>-V(y)w/(</i>ℏ <i>v)</i> and its transverse gradient.</p><p><b>(c) (3 points)</b> Convert the wave-number gradient to <i>δθ=-wV'(y)/(pv)</i> and match it to impulse.</p><p><b>(d) (3 points)</b> Shrink the device below a wavelength and identify which approximations fail.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Broad split packet",
-   "prompt": "<p>A wave packet encounters a symmetric barrier and separates into reflected and transmitted branches.</p><p><b>(a) (3 points)</b> Write reflected and transmitted branch projectors and conditional probabilities.</p><p><b>(b) (3 points)</b> Express the total mean position in terms of branch weights and conditional means.</p><p><b>(c) (3 points)</b> Explain how the total mean can lie where no detection occurs while Ehrenfest remains valid.</p><p><b>(d) (3 points)</b> Entangle branches with environmental records and derive the condition for suppressed interference.</p>"
+   "prompt": "<p>A wave packet encounters a symmetric barrier and separates into reflected and transmitted branches.</p><p><b>(a) (3 points)</b> Write reflected and transmitted branch projectors and conditional probabilities.</p><p><b>(b) (3 points)</b> Express the total mean position in terms of branch weights and conditional means.</p><p><b>(c) (3 points)</b> Explain how the total mean can lie where no detection occurs while Ehrenfest remains valid.</p><p><b>(d) (3 points)</b> Entangle branches with environmental records and derive the condition for suppressed interference.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Spin phases in a z field",
-   "prompt": "<p>A <i>+x</i> spin enters a uniform <i>+z</i>-directed field described by <i>H=-μ Bσ<sub>z</sub></i>, with <i>μ B&gt;0</i>.</p><p><b>(a) (3 points)</b> Resolve <i>+x</i> into <i>z</i>-energy states under <i>H=-μ Bσ<sub>z</sub></i>.</p><p><b>(b) (3 points)</b> Evolve both components and derive the signed Bloch azimuth in the standard spinor convention.</p><p><b>(c) (3 points)</b> Calculate <i>+x,+y,-y</i> probabilities and identify the first quarter-cycle direction.</p><p><b>(d) (3 points)</b> Reverse <i>B</i> and state which signals change and which remain even.</p>"
+   "prompt": "<p>A <i>+x</i> spin enters a uniform <i>+z</i>-directed field described by <i>H=-μ Bσ<sub>z</sub></i>, with <i>μ B&gt;0</i>.</p><p><b>(a) (3 points)</b> Resolve <i>+x</i> into <i>z</i>-energy states under <i>H=-μ Bσ<sub>z</sub></i>.</p><p><b>(b) (3 points)</b> Evolve both components and derive the signed Bloch azimuth in the standard spinor convention.</p><p><b>(c) (3 points)</b> Calculate <i>+x,+y,-y</i> probabilities and identify the first quarter-cycle direction.</p><p><b>(d) (3 points)</b> Reverse <i>B</i> and state which signals change and which remain even.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Transverse return probability",
-   "prompt": "<p>Use the evolved state from a <i>+x</i> preparation to predict a later <i>+x</i> measurement.</p><p><b>(a) (3 points)</b> Identify the two coherent <i>z</i>-basis routes to a <i>+x</i> detector event.</p><p><b>(b) (3 points)</b> Add their amplitudes and obtain the return and complementary probabilities.</p><p><b>(c) (3 points)</b> Relate the probability period to the signed Bloch precession rate.</p><p><b>(d) (3 points)</b> Insert complete and partial dephasing and derive the loss of contrast.</p>"
+   "prompt": "<p>Use the evolved state from a <i>+x</i> preparation to predict a later <i>+x</i> measurement.</p><p><b>(a) (3 points)</b> Identify the two coherent <i>z</i>-basis routes to a <i>+x</i> detector event.</p><p><b>(b) (3 points)</b> Add their amplitudes and obtain the return and complementary probabilities.</p><p><b>(c) (3 points)</b> Relate the probability period to the signed Bloch precession rate.</p><p><b>(d) (3 points)</b> Insert complete and partial dephasing and derive the loss of contrast.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
