@@ -604,25 +604,29 @@ Feynman.add('2-16', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Current-loop motor",
-   "prompt": "<p><b>(a) (3 points)</b> A rectangular <i>N</i>-turn coil of area <i>A</i> carries current <i>I</i> in uniform field <b><i>B</i></b>. Explain why net force may vanish while torque does not.</p><p><b>(b) (3 points)</b> Derive torque magnitude in terms of angle <i>θ</i> between coil normal and field.</p><p><b>(c) (3 points)</b> Explain why a commutator is needed for sustained dc rotation.</p><p><b>(d) (3 points)</b> Construct an energy balance for a loaded motor and explain back emf.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A rectangular <i>N</i>-turn coil of area <i>A</i> carries current <i>I</i> in uniform field <b><i>B</i></b>. Explain why net force may vanish while torque does not.</p><p><b>(b) (3 points)</b> Derive torque magnitude in terms of angle <i>θ</i> between coil normal and field.</p><p><b>(c) (3 points)</b> Explain why a commutator is needed for sustained dc rotation.</p><p><b>(d) (3 points)</b> Construct an energy balance for a loaded motor and explain back emf.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Moving-coil galvanometer design",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the equilibrium deflection-current relation for magnetic torque constant <i>K<sub>m</sub></i> and restoring torsion constant <i>k<sub>s</sub></i>.</p><p><b>(b) (3 points)</b> Explain how turns, area, field, and spring stiffness affect sensitivity.</p><p><b>(c) (3 points)</b> Describe how damping changes transient response without changing ideal static calibration.</p><p><b>(d) (3 points)</b> Explain how the same movement can be adapted as an ammeter and voltmeter.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive the equilibrium deflection-current relation for magnetic torque constant <i>K<sub>m</sub></i> and restoring torsion constant <i>k<sub>s</sub></i>.</p><p><b>(b) (3 points)</b> Explain how turns, area, field, and spring stiffness affect sensitivity.</p><p><b>(c) (3 points)</b> Describe how damping changes transient response without changing ideal static calibration.</p><p><b>(d) (3 points)</b> Explain how the same movement can be adapted as an ammeter and voltmeter.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 16,
    "title": "Motional generator on rails",
-   "prompt": "<p><b>(a) (3 points)</b> A rod of length <i>ℓ</i> slides at speed <i>v</i> on conducting rails in uniform perpendicular field <i>B</i>. Derive motional emf.</p><p><b>(b) (3 points)</b> With total circuit resistance <i>R</i>, find current and magnetic force magnitude on the rod.</p><p><b>(c) (3 points)</b> Show that mechanical input power equals resistor heating in the ideal steady-speed model.</p><p><b>(d) (3 points)</b> Determine how polarity and force change if motion reverses.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A rod of length <i>ℓ</i> slides at speed <i>v</i> on conducting rails in uniform perpendicular field <i>B</i>. Derive motional emf.</p><p><b>(b) (3 points)</b> With total circuit resistance <i>R</i>, find current and magnetic force magnitude on the rod.</p><p><b>(c) (3 points)</b> Show that mechanical input power equals resistor heating in the ideal steady-speed model.</p><p><b>(d) (3 points)</b> Determine how polarity and force change if motion reverses.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Rotating-coil generator",
-   "prompt": "<p><b>(a) (3 points)</b> Write flux linkage for an <i>N</i>-turn coil of area <i>A</i> rotating at angular speed <i>ω</i> in uniform <i>B</i>.</p><p><b>(b) (3 points)</b> Differentiate to find emf and state its phase relative to flux.</p><p><b>(c) (3 points)</b> Compare slip-ring and split-ring terminal outputs.</p><p><b>(d) (3 points)</b> Explain load reaction torque and conservation of energy.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write flux linkage for an <i>N</i>-turn coil of area <i>A</i> rotating at angular speed <i>ω</i> in uniform <i>B</i>.</p><p><b>(b) (3 points)</b> Differentiate to find emf and state its phase relative to flux.</p><p><b>(c) (3 points)</b> Compare slip-ring and split-ring terminal outputs.</p><p><b>(d) (3 points)</b> Explain load reaction torque and conservation of energy.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
