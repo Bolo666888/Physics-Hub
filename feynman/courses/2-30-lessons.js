@@ -455,22 +455,22 @@ Feynman.add('2-30', 'lessons', [
   "page": 17,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> Given primitive vectors <b><i>a</i></b><i><sub>1</sub>,</i> <b><i>a</i></b><i><sub>2</sub>,</i> <b><i>a</i></b><i><sub>3</sub></i>, find cell volume.</p><p><b>Plan.</b> Use the scalar triple product.</p><p><b>Solution.</b> <i>V<sub>c</sub>=|</i> <b><i>a</i></b><i><sub>1</sub>·(</i> <b><i>a</i></b><i><sub>2</sub>×</i> <b><i>a</i></b><i><sub>3</sub>)|</i>.</p><p><b>Interpretation.</b> The magnitude is independent of handedness.</p><p><b>Verification.</b> Coplanar vectors give zero and cannot span a 3D lattice.</p><p><b>Extension.</b> Change to another primitive basis with determinant one.</p>",
+    "body": "<p><b>Problem.</b> Given primitive vectors <span class=\"fl-inline\">\\mathbf a_1,\\mathbf a_2,\\mathbf a_3</span>, find the cell volume. Does replacing <span class=\"fl-inline\">\\mathbf a_1</span> by <span class=\"fl-inline\">\\mathbf a_1+\\mathbf a_2</span> change it?</p><p><b>Solution.</b> Use the face spanned by <span class=\"fl-inline\">\\mathbf a_2,\\mathbf a_3</span> as the base. The magnitude of their cross product gives its area. Dotting with <span class=\"fl-inline\">\\mathbf a_1</span> supplies the signed perpendicular height factor.</p><span class=\"fl-display\">V_c=|\\mathbf a_1\\cdot(\\mathbf a_2\\times\\mathbf a_3)|.</span><p>The replacement adds <span class=\"fl-inline\">\\mathbf a_2\\cdot(\\mathbf a_2\\times\\mathbf a_3)=0</span>. This integer shear has determinant one and leaves the primitive volume unchanged.</p><p><b>Check.</b> Swapping two vectors changes only the sign inside the absolute value. Coplanar vectors give zero volume and cannot span a three-dimensional lattice.</p>",
     "heading": "Worked Example 1 - Primitive cell volume",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Count lattice points in conventional BCC and FCC cells.</p><p><b>Plan.</b> Weight sites by the number of cells sharing them.</p><p><b>Solution.</b> BCC has <i>8/8+1=2</i>; FCC has <i>8/8+6/2=4</i>.</p><p><b>Interpretation.</b> Boundary atoms are shared bookkeeping objects.</p><p><b>Verification.</b> Counts support density calculations.</p><p><b>Extension.</b> Count a simple cubic cell.</p>",
+    "body": "<p><b>Problem.</b> Count the lattice points in conventional simple cubic, body-centered cubic and face-centered cubic cells.</p><p><b>Solution.</b> Eight cells share a corner, two share each face center, and one owns the body center. Thus</p><span class=\"fl-display\">\\begin{aligned}N_{\\rm SC}&amp;=8(1/8)=1,\\\\N_{\\rm BCC}&amp;=8(1/8)+1=2,\\\\N_{\\rm FCC}&amp;=8(1/8)+6(1/2)=4.\\end{aligned}</span><p><b>Check.</b> For conventional side <span class=\"fl-inline\">a</span> the primitive volumes are respectively <span class=\"fl-inline\">a^3,a^3/2,a^3/4</span>. If each lattice point carries a basis of two atoms, the atom counts double while the lattice-point counts stay fixed.</p>",
     "heading": "Worked Example 2 - Atoms per cubic cell",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find the hard-sphere packing fraction of FCC.</p><p><b>Plan.</b> Relate sphere radius to face diagonal and use four atoms per cell.</p><p><b>Solution.</b> With <i>4r=√(2)a</i>, <i>η=4(4π r<sup>3</sup>/3)/a<sup>3</sup>=π/(3√(2))≈0.7405</i>.</p><p><b>Interpretation.</b> HCP has the same ideal fraction.</p><p><b>Verification.</b> The value is below one.</p><p><b>Extension.</b> Compare with BCC.</p>",
+    "body": "<p><b>Problem.</b> Find the ideal hard-sphere packing fractions of FCC and BCC crystals.</p><p><b>Solution.</b> In FCC the touching line runs along a face diagonal through a face center. Thus <span class=\"fl-inline\">4r=\\sqrt2a</span> and the four spheres per conventional cell occupy the fraction</p><span class=\"fl-display\">\\eta_{\\rm FCC}=\\frac{4(4\\pi r^3/3)}{a^3}=\\frac{\\pi}{3\\sqrt2}\\simeq0.7405.</span><p>In BCC the touching line is the body diagonal. With <span class=\"fl-inline\">4r=\\sqrt3a</span> and two spheres per cell,</p><span class=\"fl-display\">\\eta_{\\rm BCC}=\\frac{2(4\\pi r^3/3)}{a^3}=\\frac{\\sqrt3\\pi}{8}\\simeq0.6802.</span><p><b>Check.</b> Both fractions are independent of scale and below one. Ideal HCP has the same fraction as FCC because it stacks equally dense layers with the same separation.</p>",
     "heading": "Worked Example 3 - FCC close-packing fraction",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Distinguish FCC and HCP layer sequences.</p><p><b>Plan.</b> Track whether the third close-packed layer repeats the first.</p><p><b>Solution.</b> ABCABC stacking is FCC; ABAB stacking is HCP.</p><p><b>Interpretation.</b> Equal local coordination does not imply equal translational symmetry.</p><p><b>Verification.</b> Both give twelve nearest neighbors.</p><p><b>Extension.</b> Describe a stacking fault.</p>",
+    "body": "<p><b>Problem.</b> Distinguish FCC and HCP by tracing close-packed layers. How would a stacking fault show up?</p><p><b>Solution.</b> Label the first layer <span class=\"fl-inline\">A</span> and the next layer of occupied hollows <span class=\"fl-inline\">B</span>. A third layer directly above the first gives <span class=\"fl-inline\">ABAB\\ldots</span> for HCP. Filling the other set of hollows gives <span class=\"fl-inline\">ABCABC\\ldots</span> for FCC.</p><p><b>Check.</b> Both have <span class=\"fl-inline\">6+3+3=12</span> nearest neighbors per interior atom. The sequence <span class=\"fl-inline\">ABCABABC</span> locally returns from <span class=\"fl-inline\">B</span> to <span class=\"fl-inline\">A</span> where perfect FCC would put <span class=\"fl-inline\">C</span>. This changes the stacking sequence while retaining close-packed neighboring layers.</p>",
     "heading": "Worked Example 4 - ABC versus AB stacking",
     "kind": "example"
    },
@@ -508,13 +508,13 @@ Feynman.add('2-30', 'lessons', [
     "body": "<p><b>Question.</b> Is a Bravais lattice the complete crystal structure?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Not generally. The crystal is a Bravais lattice plus a basis attached consistently to every lattice point.</p>"
+    "answer": "<p><b>Answer.</b> A Bravais lattice specifies equivalent translations. A crystal also needs the basis, the atoms and their positions attached to each lattice point. For example, four FCC points per conventional cell with a two-atom basis give eight atoms.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can FCC and HCP have the same packing fraction but different properties?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> They have different layer sequences and symmetries despite identical ideal local packing density.</p>"
+    "answer": "<p><b>Answer.</b> Both arrangements use the same dense layers and spacing. The third layer returns to the first registry in HCP but occupies a new one in FCC. This changes longer-range symmetry and can change which slip systems are available.</p>"
    },
    {
     "body": "<p><b>Question.</b> Can a periodic two-dimensional lattice have exact fivefold rotational symmetry?</p>",
