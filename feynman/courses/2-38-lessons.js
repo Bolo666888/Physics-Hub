@@ -35,6 +35,17 @@ Feynman.add('2-38', 'lessons', [
    {
     "body": "<p>Stress-strain laws underlie structural design, vibration, acoustics, geophysics, material testing, finite-element models, and the torsion, bending, and buckling analyses that follow.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-05-16.webp\" alt=\"Hooke Law · stress · strain · slope measures stiffness; unloading reveals whether deformation is elastic\"></button><figcaption>Force and extension become geometry-independent stress and strain linked by material modulus.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A small square patch stretches by 0.10 percent in <span class=\"fl-inline\">x</span> and contracts by 0.030 percent in <span class=\"fl-inline\">y</span>, with no shear in these axes. What fractional change would a strain gauge running along a diagonal measure?</p><p>Let each side initially be <span class=\"fl-inline\">a</span>. The diagonal grows from <span class=\"fl-inline\">a\\sqrt2</span> to a length <span class=\"fl-inline\">d</span> given by the two new side lengths. Divide the squares first, keeping only first-order changes.</p><span class=\"fl-display\">\\begin{aligned}\\frac{d^2}{2a^2}&amp;=\\frac{(1+\\varepsilon_x)^2+(1+\\varepsilon_y)^2}{2}\\\\&amp;\\simeq1+\\varepsilon_x+\\varepsilon_y.\\end{aligned}</span><p>Taking the square root halves the small correction. The diagonal strain is <span class=\"fl-inline\">(0.0010-0.00030)/2=0.00035</span>, or 350 microstrain. Contraction of the transverse side partly offsets extension of the longitudinal side.</p>",
+    "heading": "Worked example - Measuring strain with a diagonal gauge",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Would a gauge on the other diagonal give the same reading? What deformation would make the two readings differ to first order?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>With sides remaining perpendicular, both diagonals have the same length. A small shear changes the corner angle, lengthening one diagonal and shortening the other. In tensor notation the two readings then differ by <span class=\"fl-inline\">2\\varepsilon_{xy}</span> in magnitude if <span class=\"fl-inline\">\\varepsilon_{xy}</span> is taken positive.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-38', 'lessons', [
    {
     "body": "<p>Modulus conversions interpret compression tests, confined soils, acoustic-wave measurements, rubber response, pressure vessels, seismic data, and multidirectional loading.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-07-14.webp\" alt=\"Uniform Strains · the symmetric strain tensor separates stretch, compression, and shear\"></button><figcaption>Hydrostatic, shear, and constrained strains connect Y,nu,K,G, and the longitudinal modulus.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An isotropic layer is pressed between rigid plates while a close-fitting sleeve prevents strain along either lateral direction. Take Poisson's ratio <span class=\"fl-inline\">\\nu=0.30</span> and axial stress <span class=\"fl-inline\">\\sigma_z=-70</span> MPa. Find the stress from the sleeve well away from edges, assuming uniform deformation.</p><p>Symmetry makes the two lateral stresses equal to <span class=\"fl-inline\">s</span>. Superpose the direct strain in the <span class=\"fl-inline\">x</span> direction with the two transverse Poisson contributions. The sleeve forces their sum to vanish.</p><span class=\"fl-display\">0=Y\\varepsilon_x=s-\\nu(s+\\sigma_z).</span><p>It follows that <span class=\"fl-inline\">s=\\nu\\sigma_z/(1-\\nu)=-30</span> MPa. For <span class=\"fl-inline\">Y=200</span> GPa, the axial strain is</p><span class=\"fl-display\">\\varepsilon_z=\\frac{\\sigma_z-2\\nu s}{Y}=\\frac{-52}{200000}=-0.00026.</span><p>The sleeve provides an inward stress and reduces the axial compression that would have occurred with free sides.</p>",
+    "heading": "Worked example - A plate that cannot spread sideways",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Remove the sleeve while holding the same axial stress and allowing free lateral expansion. What strains would replace these values?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>With <span class=\"fl-inline\">s=0</span>, the axial strain is <span class=\"fl-inline\">-70/200000=-0.00035</span>. Both transverse strains become <span class=\"fl-inline\">-\\nu\\varepsilon_z=+0.000105</span>. The outward motion is the Poisson response that the sleeve had suppressed.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-38', 'lessons', [
    {
     "body": "<p>These results size drive shafts and torsion fibers, determine torsional resonances, interpret seismological S waves, and extract elastic constants from wave speeds.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-08-14.webp\" alt=\"Torsion Bar · torque produces a twist gradient and shear stress that grows with radius\"></button><figcaption>Circular-shaft strain grows with radius and integrates to torque through the polar second moment.</figcaption></figure><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-09-12.webp\" alt=\"Shear Wave · elastic disturbances propagate as longitudinal or transverse waves\"></button><figcaption>Torque imbalance or transverse displacement produces a shear wave with speed sqrt(G/rho).</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A long solid circular shaft of radius <span class=\"fl-inline\">a</span> is bored along its axis to an inner radius <span class=\"fl-inline\">a/2</span>. How much mass is saved and what happens to the twist under a fixed torque, within linear elasticity?</p><p>The cross-sectional area loses a quarter of its original value, so a uniform shaft loses 25 percent of its mass. The contribution of a ring to the polar second moment carries an additional factor <span class=\"fl-inline\">r^2</span> because shear strain and torque arm each increase with radius.</p><span class=\"fl-display\">\\begin{aligned}J_{\\rm tube}&amp;=\\int_{a/2}^{a}r^2(2\\pi r)\\,dr\\\\&amp;=\\frac{\\pi a^4}{2}\\left(1-\\frac1{16}\\right).\\end{aligned}</span><p>At fixed length, torque and shear modulus, the twist is proportional to <span class=\"fl-inline\">1/J</span>. It grows by a factor <span class=\"fl-inline\">16/15</span>, or only about 6.7 percent.</p>",
+    "heading": "Worked example - Removing material from the center of a shaft",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does the long-wavelength torsional pulse travel more slowly through the uniform tube because its torsional stiffness has fallen?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>For a circular tube the restoring torque and the rotational inertia per unit length both contain the same polar second moment. It cancels from the wave speed <span class=\"fl-inline\">\\sqrt{G/\\rho}</span>. In the uniform, small-amplitude model the transit time is unchanged.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-38', 'lessons', [
    {
     "body": "<p>Beam theory predicts bridge, floor, cantilever, instrument, aircraft, and machine deflections and provides the flexural rigidity used in vibration and stability analysis.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-11-12.webp\" alt=\"Bent Beam · bending couples curvature to a tension-compression stress gradient\"></button><figcaption>Linear fiber strain about a neutral axis produces moment-curvature and load-deflection relations.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two identical rectangular strips, each of width <span class=\"fl-inline\">b</span> and thickness <span class=\"fl-inline\">h</span>, are stacked and bent about an axis parallel to their width. Compare the moment needed for a given small curvature when the strips slide freely and when they are bonded along their entire length.</p><p>With free slip each strip bends about its own middle surface. Their moments add. Perfect bonding instead forces both to follow one continuous longitudinal strain profile, with the neutral surface at the join.</p><span class=\"fl-display\">\\begin{aligned}I_{\\rm slip}&amp;=2\\frac{bh^3}{12},\\\\I_{\\rm bonded}&amp;=\\frac{b(2h)^3}{12}=4I_{\\rm slip}.\\end{aligned}</span><p>Because <span class=\"fl-inline\">M_b=YI\\kappa</span>, the bonded pair requires four times the moment for the same curvature. Shear transmitted by the bond allows material farther from the shared neutral surface to carry larger longitudinal stresses.</p>",
+    "heading": "Worked example - Why two loose strips bend so easily",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Using the same strips and the same applied bending moment, how does the maximum axial stress in the bonded pair compare with that in the freely sliding pair?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The curvature falls by a factor of four. The farthest fiber is twice as far from its neutral surface, at <span class=\"fl-inline\">h</span> instead of <span class=\"fl-inline\">h/2</span>. Since <span class=\"fl-inline\">|\\sigma|=Y|\\kappa y|</span>, the largest stress is half as great in the bonded pair.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-38', 'lessons', [
    {
     "body": "<p>Euler stability guides columns, struts, frames, launch vehicles, aircraft panels, microstructures, and any design trading mass against compressive stiffness.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-13-22.webp\" alt=\"Buckling · above a boundary-dependent critical load, the straight state buckles\"></button><figcaption>Boundary-dependent sinusoidal modes set Euler effective length and the first critical load.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A slender, pinned column can buckle about two axes. Its larger second moment is three times its smaller one. It would buckle at 12 kN in the weaker direction. An ideal lateral brace at midheight prevents displacement in that direction only. What is the new first buckling load?</p><p>The lowest weak-direction mode now needs a node at the midpoint. Two half-waves fit in the original length. Halving the effective length multiplies the Euler load by four.</p><span class=\"fl-display\">P_{\\rm weak,braced}=4(12)=48\\,\\mathrm{kN}.</span><p>The other mode can still bow over the full length. Its larger value of <span class=\"fl-inline\">I</span> gives <span class=\"fl-inline\">P_{\\rm other}=3(12)=36</span> kN. The smaller of the two candidates wins. The column first loses stability at 36 kN by bending in the unbraced direction, assuming an ideal elastic column and a rigid brace.</p>",
+    "heading": "Worked example - Bracing a column in only one direction",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the second moment for the unbraced mode were six times the smaller one, what mode would appear first? What shape would you see?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The unbraced direction would require 72 kN. The braced direction still admits a mode at 48 kN. The two halves bow in opposite senses, giving a smooth shape that passes through the original axis at the midpoint.</p>"
    }
   ]
  },
