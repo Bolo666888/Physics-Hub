@@ -709,31 +709,36 @@ Feynman.add('2-03', 'practice', {
    "id": "FRQ-16",
    "page": 21,
    "title": "Constructing a vector potential",
-   "prompt": "<p>A uniform field is <b><i>B</i></b> <i>=B<sub>0</sub>ẑ</i>.</p><p><b>(a) (3 points)</b> Verify divergence-free behavior.</p><p><b>(b) (3 points)</b> Propose <b><i>C</i></b> <i>=(B<sub>0</sub>/2)(-yx̂+xŷ)</i>.</p><p><b>(c) (3 points)</b> Compute its curl.</p><p><b>(d) (3 points)</b> Explain nonuniqueness of the vector potential.</p>"
+   "prompt": "<p>A uniform field is <span class=\"fl-inline\">\\mathbf B=B_0\\hat{\\mathbf z}</span>.</p><p><b>(a) (3 points)</b> Verify that it has zero divergence.</p><p><b>(b) (3 points)</b> Choose a vector potential of the form <span class=\"fl-inline\">\\mathbf C=\\alpha(-y,x,0)</span> and propose <span class=\"fl-inline\">\\alpha</span>.</p><p><b>(c) (3 points)</b> Compute its curl to check your choice.</p><p><b>(d) (3 points)</b> Explain why the potential is not unique.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
    "page": 21,
    "title": "Inverse-square singular source",
-   "prompt": "<p>For <b><i>A</i></b> <i>=Cr̂/r<sup>2</sup></i>, consider concentric spheres of radii <i>a</i> and <i>b&gt;a</i>.</p><p><b>(a) (3 points)</b> Find flux through each sphere with outward-from-center normals.</p><p><b>(b) (3 points)</b> Compute divergence for <i>r&gt;0</i>.</p><p><b>(c) (3 points)</b> Apply Gauss to the shell <i>a&lt;r&lt;b</i>.</p><p><b>(d) (3 points)</b> Reconcile the shell result with nonzero sphere flux.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">\\mathbf A=C\\hat{\\mathbf r}/r^2</span> for <span class=\"fl-inline\">r&gt;0</span> and constant <span class=\"fl-inline\">C\\ne0</span>. Consider concentric spheres of radii <span class=\"fl-inline\">0&lt;a&lt;b</span> about the origin.</p><p><b>(a) (3 points)</b> Find each flux using the outward-from-center normal.</p><p><b>(b) (3 points)</b> Compute the divergence for <span class=\"fl-inline\">r&gt;0</span>.</p><p><b>(c) (3 points)</b> Apply Gauss’s theorem to the shell <span class=\"fl-inline\">a&lt;r&lt;b</span>.</p><p><b>(d) (3 points)</b> Reconcile the shell balance with the nonzero individual fluxes.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
    "page": 21,
    "title": "Comparing theorem dimensions",
-   "prompt": "<p>Three tasks are posed: find scalar change between endpoints from a known gradient; find closed flux from known divergence; find loop circulation from known curl.</p><p><b>(a) (3 points)</b> State the theorem for the endpoint task.</p><p><b>(b) (3 points)</b> State the theorem for the closed-flux task.</p><p><b>(c) (3 points)</b> State the theorem for the circulation task.</p><p><b>(d) (3 points)</b> Give one orientation rule shared by the last two.</p>"
+   "prompt": "<p>Three tasks use a known gradient, a known divergence and a known curl, respectively. Assume smooth fields and admissible domains.</p><p><b>(a) (3 points)</b> State the theorem for finding a scalar change between endpoints.</p><p><b>(b) (3 points)</b> State the theorem for finding net outward flux through a closed surface.</p><p><b>(c) (3 points)</b> State the theorem for finding circulation around a loop.</p><p><b>(d) (3 points)</b> Explain how to assign consistent orientations in the last two cases.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-19",
    "page": 21,
    "title": "Method-choice challenge",
-   "prompt": "<p>For <b><i>A</i></b> <i>=(3xx̂+3yŷ+3zẑ)</i>, find total outward flux through an irregular closed volume of known volume <i>V<sub>0</sub></i>, but unknown detailed surface shape.</p><p><b>(a) (3 points)</b> Compute divergence.</p><p><b>(b) (3 points)</b> Find total flux.</p><p><b>(c) (3 points)</b> Explain why surface shape is unnecessary.</p><p><b>(d) (3 points)</b> State whether the theorem determines <b><i>A</i></b> <i>·n̂</i> at each boundary point.</p>"
+   "prompt": "<p>The field <span class=\"fl-inline\">\\mathbf A=(3x,3y,3z)</span> crosses an irregular closed boundary enclosing volume <span class=\"fl-inline\">V_0</span>. The detailed shape is unknown.</p><p><b>(a) (3 points)</b> Compute its divergence.</p><p><b>(b) (3 points)</b> Find the total outward flux.</p><p><b>(c) (3 points)</b> Explain why the shape is unnecessary.</p><p><b>(d) (3 points)</b> Does the theorem determine <span class=\"fl-inline\">\\mathbf A\\cdot\\hat{\\mathbf n}</span> at every boundary point?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-20",
    "page": 21,
    "title": "Local and global synthesis",
-   "prompt": "<p>A smooth vector field in a simply connected region has both ∇ <i>·</i> <b><i>A</i></b> <i>=0</i> and ∇ <i>×</i> <b><i>A</i></b> <i>=0</i>.</p><p><b>(a) (3 points)</b> State the closed-flux consequence.</p><p><b>(b) (3 points)</b> State the closed-circulation consequence.</p><p><b>(c) (3 points)</b> Describe a scalar-potential representation.</p><p><b>(d) (3 points)</b> Does the field have to vanish? Give a counterexample or conditions needed.</p>"
+   "prompt": "<p>A smooth vector field in a simply connected region has <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span> and <span class=\"fl-inline\">\\nabla\\times\\mathbf A=\\mathbf0</span>.</p><p><b>(a) (3 points)</b> State the closed-flux consequence, specifying the required domain.</p><p><b>(b) (3 points)</b> State the closed-circulation consequence.</p><p><b>(c) (3 points)</b> Construct a scalar potential and find its Laplacian.</p><p><b>(d) (3 points)</b> Must the field vanish? Supply a counterexample or suitable additional conditions.</p>",
+   "section": "7"
   }
  ]
 });
