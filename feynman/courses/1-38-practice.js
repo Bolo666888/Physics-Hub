@@ -688,13 +688,15 @@ Feynman.add('1-38', 'practice', {
    "id": "FRQ-13",
    "page": 18,
    "title": "Global versus relative phase",
-   "prompt": "<p>A normalized state is <i>ψ=N(φ<sub>1</sub>+e<sup>iα</sup>φ<sub>2</sub>)</i>, where <i>N</i> is the normalization factor and the components overlap spatially.</p><p><b>(a) (3 points)</b> Show why multiplying all of <i>ψ</i> by <i>e<sup>iβ</sup></i> changes no probability.</p><p><b>(b) (3 points)</b> Identify the interference term that depends on <i>α</i>.</p><p><b>(c) (3 points)</b> State what happens if the components have disjoint support.</p><p><b>(d) (3 points)</b> Propose a measurement that can reveal relative phase.</p>"
+   "prompt": "<p>A normalized state is <i>ψ=N(φ<sub>1</sub>+e<sup>iα</sup>φ<sub>2</sub>)</i>, where <i>N</i> is the normalization factor and the components overlap spatially.</p><p><b>(a) (3 points)</b> Show why multiplying all of <i>ψ</i> by <i>e<sup>iβ</sup></i> changes no probability.</p><p><b>(b) (3 points)</b> Identify the interference term that depends on <i>α</i>.</p><p><b>(c) (3 points)</b> State what happens if the components have disjoint support.</p><p><b>(d) (3 points)</b> Propose a measurement that can reveal relative phase.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Classical-limit scale",
-   "prompt": "<p>A <i>2.0 g</i> bead is localized to <i>1.0 μm</i>.</p><p><b>(a) (3 points)</b> Compute the minimum momentum spread.</p><p><b>(b) (3 points)</b> Compute the corresponding speed spread.</p><p><b>(c) (3 points)</b> Compare with a typical laboratory speed resolution of <i>10<sup>−6</sup> m s<sup>−1</sup></i>.</p><p><b>(d) (3 points)</b> Explain why classical mechanics works without claiming exact zero uncertainty.</p>"
+   "prompt": "<p>A <span class=\"fl-inline\">2.0\\,\\mathrm g</span> bead is prepared with position standard deviation <span class=\"fl-inline\">\\Delta x=1.0\\,\\mu\\mathrm m</span>.</p><p><b>(a) (3 points)</b> Compute the minimum momentum spread along <span class=\"fl-inline\">x</span>.</p><p><b>(b) (3 points)</b> Compute the corresponding spread of <span class=\"fl-inline\">v_x</span>.</p><p><b>(c) (3 points)</b> Compare it with a laboratory velocity resolution of <span class=\"fl-inline\">10^{-6}\\,\\mathrm{m/s}</span>.</p><p><b>(d) (3 points)</b> Explain why classical mechanics can work without claiming exactly zero uncertainty.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
