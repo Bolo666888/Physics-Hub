@@ -632,25 +632,29 @@ Feynman.add('3-14', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Acceptor compensation",
-   "prompt": "<p>A semiconductor contains both fully ionized donors and acceptors with acceptors in excess.</p><p><b>(a) (3 points)</b> For fully ionized <i>N<sub>A</sub>&gt;N<sub>D</sub></i>, write the compensated neutrality equation and the mass-action relation.</p><p><b>(b) (3 points)</b> Solve for the positive hole and electron densities in terms of the net acceptor density and <i>n<sub>i</sub></i>.</p><p><b>(c) (3 points)</b> Show that <i>p≈ N<sub>A</sub>-N<sub>D</sub></i> and <i>n≈ n<sub>i</sub><sup>2</sup>/p</i> in the strongly extrinsic p-type limit.</p><p><b>(d) (3 points)</b> Increase donors through exact compensation and predict the Hall-sign trend and when a one-carrier approximation becomes unreliable.</p>"
+   "prompt": "<p>A semiconductor contains both fully ionized donors and acceptors with acceptors in excess.</p><p><b>(a) (3 points)</b> For fully ionized <i>N<sub>A</sub>&gt;N<sub>D</sub></i>, write the compensated neutrality equation and the mass-action relation.</p><p><b>(b) (3 points)</b> Solve for the positive hole and electron densities in terms of the net acceptor density and <i>n<sub>i</sub></i>.</p><p><b>(c) (3 points)</b> Show that <i>p≈ N<sub>A</sub>-N<sub>D</sub></i> and <i>n≈ n<sub>i</sub><sup>2</sup>/p</i> in the strongly extrinsic p-type limit.</p><p><b>(d) (3 points)</b> Increase donors through exact compensation and predict the Hall-sign trend and when a one-carrier approximation becomes unreliable.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Temperature regimes",
-   "prompt": "<p>A doped semiconductor is cooled from an intrinsic high-temperature regime to very low temperature.</p><p><b>(a) (3 points)</b> Identify the freeze-out, extrinsic, and intrinsic temperature regimes of one donor-doped semiconductor and state the dominant carrier source in each.</p><p><b>(b) (3 points)</b> Explain qualitatively how carrier density and mobility can vary in opposite directions across those regimes.</p><p><b>(c) (3 points)</b> Predict the corresponding conductivity and Hall-density signatures without treating the whole curve as one activation law.</p><p><b>(d) (3 points)</b> For degenerate donor doping, identify which Boltzmann and full-ionization assumptions must be replaced.</p>"
+   "prompt": "<p>A doped semiconductor is cooled from an intrinsic high-temperature regime to very low temperature.</p><p><b>(a) (3 points)</b> Identify the freeze-out, extrinsic, and intrinsic temperature regimes of one donor-doped semiconductor and state the dominant carrier source in each.</p><p><b>(b) (3 points)</b> Explain qualitatively how carrier density and mobility can vary in opposite directions across those regimes.</p><p><b>(c) (3 points)</b> Predict the corresponding conductivity and Hall-density signatures without treating the whole curve as one activation law.</p><p><b>(d) (3 points)</b> For degenerate donor doping, identify which Boltzmann and full-ionization assumptions must be replaced.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Hall-field geometry",
-   "prompt": "<p>Current flows along x, magnetic field along positive z, and one carrier type dominates.</p><p><b>(a) (3 points)</b> With current along +x and magnetic field along +z, draw electron and hole drift directions and write <b><i>E</i></b><i><sub>H</sub>=-</i> <b><i>v</i></b><i><sub>d</sub>×</i> <b><i>B</i></b>.</p><p><b>(b) (3 points)</b> Combine <b><i>j</i></b> <i>=Nq</i> <b><i>v</i></b><i><sub>d</sub></i> with transverse force balance to derive <i>R<sub>H</sub>=E<sub>y</sub>/(j<sub>x</sub>B<sub>z</sub>)=1/(qN)</i>.</p><p><b>(c) (3 points)</b> Predict the measured Hall-voltage changes when current alone, field alone, and both are reversed.</p><p><b>(d) (3 points)</b> If both electrons and holes conduct, explain why carrier mobilities enter and why the sign need not identify the more numerous species.</p>"
+   "prompt": "<p>Current flows along x, magnetic field along positive z, and one carrier type dominates.</p><p><b>(a) (3 points)</b> With current along +x and magnetic field along +z, draw electron and hole drift directions and write <b><i>E</i></b><i><sub>H</sub>=-</i> <b><i>v</i></b><i><sub>d</sub>×</i> <b><i>B</i></b>.</p><p><b>(b) (3 points)</b> Combine <b><i>j</i></b> <i>=Nq</i> <b><i>v</i></b><i><sub>d</sub></i> with transverse force balance to derive <i>R<sub>H</sub>=E<sub>y</sub>/(j<sub>x</sub>B<sub>z</sub>)=1/(qN)</i>.</p><p><b>(c) (3 points)</b> Predict the measured Hall-voltage changes when current alone, field alone, and both are reversed.</p><p><b>(d) (3 points)</b> If both electrons and holes conduct, explain why carrier mobilities enter and why the sign need not identify the more numerous species.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Hall density and mobility",
-   "prompt": "<p>A one-carrier sample has measured Hall coefficient and conductivity.</p><p><b>(a) (3 points)</b> Given a measured one-carrier <i>R<sub>H</sub></i> and conductivity <i>σ</i>, determine carrier sign and density.</p><p><b>(b) (3 points)</b> Derive the mobility formula <i>μ=σ|R<sub>H</sub>|</i> and state its SI units.</p><p><b>(c) (3 points)</b> Substitute the inferred <i>N</i> and mobility back into both transport formulas as an independent consistency check.</p><p><b>(d) (3 points)</b> If the two reconstructions disagree with another density probe, list the multicarrier or geometric effects that invalidate the one-carrier inference.</p>"
+   "prompt": "<p>A one-carrier sample has measured Hall coefficient and conductivity.</p><p><b>(a) (3 points)</b> Given a measured one-carrier <i>R<sub>H</sub></i> and conductivity <i>σ</i>, determine carrier sign and density.</p><p><b>(b) (3 points)</b> Derive the mobility formula <i>μ=σ|R<sub>H</sub>|</i> and state its SI units.</p><p><b>(c) (3 points)</b> Substitute the inferred <i>N</i> and mobility back into both transport formulas as an independent consistency check.</p><p><b>(d) (3 points)</b> If the two reconstructions disagree with another density probe, list the multicarrier or geometric effects that invalidate the one-carrier inference.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
