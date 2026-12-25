@@ -604,31 +604,36 @@ Feynman.add('2-02', 'practice', {
    "id": "FRQ-01",
    "page": 17,
    "title": "From equation to understanding",
-   "prompt": "<p>A field mode satisfies <i>dA/dt=-γ A</i> with <i>γ&gt;0</i>.</p><p><b>(a) (3 points)</b> Predict the evolution without solving.</p><p><b>(b) (3 points)</b> Solve for (A(t)) from (A(0)=<i>A<sub>0</sub></i>).</p><p><b>(c) (3 points)</b> Identify the characteristic time and its units.</p><p><b>(d) (3 points)</b> Explain what additional information would be needed if this mode were one part of a spatial field.</p>"
+   "prompt": "<p>A field mode satisfies <span class=\"fl-inline\">dA/dt=-\\gamma A</span> with <span class=\"fl-inline\">\\gamma&gt;0</span>.</p><p><b>(a) (3 points)</b> Predict the evolution without solving.</p><p><b>(b) (3 points)</b> Solve for <span class=\"fl-inline\">A(t)</span> from <span class=\"fl-inline\">A(0)=A_0</span>.</p><p><b>(c) (3 points)</b> Identify the characteristic time and its units.</p><p><b>(d) (3 points)</b> What additional information would you need if this mode were one part of a spatial field?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 18,
    "title": "Scalar contours and heat flow",
-   "prompt": "<p>A plate has <i>T(x,y)=300+4x-3y K</i>, with coordinates in metres and conductivity <i>κ=2.0 W m<sup>−1</sup>K<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Find and sketch the gradient.</p><p><b>(b) (3 points)</b> Write the level-curve family.</p><p><b>(c) (3 points)</b> Find heat-flow density.</p><p><b>(d) (3 points)</b> Find heat power per area across a patch with normal <i>x̂</i>.</p>"
+   "prompt": "<p>A plate has <span class=\"fl-inline\">T(x,y)=300+4x-3y</span> in kelvin, with coordinates in meters and thermal conductivity <span class=\"fl-inline\">\\kappa=2.0\\,\\mathrm{W/(m\\,K)}</span>.</p><p><b>(a) (3 points)</b> Find and sketch the gradient.</p><p><b>(b) (3 points)</b> Write the level-curve family.</p><p><b>(c) (3 points)</b> Find the heat-flow density.</p><p><b>(d) (3 points)</b> Find the signed heat power per area across a patch with normal <span class=\"fl-inline\">\\hat{\\mathbf x}</span>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-03",
    "page": 18,
    "title": "Flux through an oblique patch",
-   "prompt": "<p>A uniform heat-flow field is <b><i>h</i></b> <i>=(120x̂-50ŷ+40ẑ) W m<sup>−2</sup></i>. A patch has area <i>0.030 m<sup>2</sup></i> and normal <i>(2x̂+ŷ+2ẑ)/3</i>.</p><p><b>(a) (3 points)</b> Verify the normal is a unit vector.</p><p><b>(b) (3 points)</b> Calculate signed heat power through the patch.</p><p><b>(c) (3 points)</b> State the result for the opposite normal.</p><p><b>(d) (3 points)</b> Find the maximum possible magnitude through any patch of this area.</p>"
+   "prompt": "<p>A uniform heat-flow field has components <span class=\"fl-inline\">\\mathbf h=(120,-50,40)\\,\\mathrm{W/m^2}</span>. A flat patch has area <span class=\"fl-inline\">0.030\\,\\mathrm{m^2}</span> and normal <span class=\"fl-inline\">(2,1,2)/3</span>.</p><p><b>(a) (3 points)</b> Verify that the normal is a unit vector.</p><p><b>(b) (3 points)</b> Calculate the signed heat power through the patch.</p><p><b>(c) (3 points)</b> State the result for the opposite normal.</p><p><b>(d) (3 points)</b> Find the maximum possible magnitude through any flat patch of this area.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 18,
    "title": "Gradient and directional change",
-   "prompt": "<p>For <i>ψ=x<sup>2</sup>y+yz<sup>2</sup></i>, consider the point <i>(1,2,-1)</i>.</p><p><b>(a) (3 points)</b> Compute ∇ <i>ψ</i>.</p><p><b>(b) (3 points)</b> Evaluate it at the point.</p><p><b>(c) (3 points)</b> Find the directional derivative toward vector <span class=\"fl-inline\">2\\hat{\\mathbf x}-\\hat{\\mathbf y}+2\\hat{\\mathbf z}</span>.</p><p><b>(d) (3 points)</b> Find the unit direction of steepest decrease.</p>"
+   "prompt": "<p>For <span class=\"fl-inline\">\\psi=x^2y+yz^2</span>, consider the point <span class=\"fl-inline\">(1,2,-1)</span>.</p><p><b>(a) (3 points)</b> Compute <span class=\"fl-inline\">\\nabla\\psi</span>.</p><p><b>(b) (3 points)</b> Evaluate it at the point.</p><p><b>(c) (3 points)</b> Find the directional derivative in the direction <span class=\"fl-inline\">(2,-1,2)</span>.</p><p><b>(d) (3 points)</b> Find the unit direction of steepest decrease.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",
    "page": 18,
    "title": "Gradient under rotation",
-   "prompt": "<p>At a point ∇ <i>T=3x̂+4ŷ</i>. The rotated axes are <i>x̂'=(x̂+ŷ)/√(2)</i> and <i>ŷ'=(-x̂+ŷ)/√(2)</i>.</p><p><b>(a) (3 points)</b> Find the (x') component.</p><p><b>(b) (3 points)</b> Find the (y') component.</p><p><b>(c) (3 points)</b> Verify magnitude invariance.</p><p><b>(d) (3 points)</b> Explain why (T) remains a scalar although its formula in coordinates changes.</p>"
+   "prompt": "<p>At a point <span class=\"fl-inline\">\\nabla T=(3,4)</span> in a fixed Cartesian basis. The rotated unit vectors are <span class=\"fl-inline\">\\hat{\\mathbf x}'=(1,1)/\\sqrt2</span> and <span class=\"fl-inline\">\\hat{\\mathbf y}'=(-1,1)/\\sqrt2</span>.</p><p><b>(a) (3 points)</b> Find the <span class=\"fl-inline\">x'</span> component.</p><p><b>(b) (3 points)</b> Find the <span class=\"fl-inline\">y'</span> component.</p><p><b>(c) (3 points)</b> Verify magnitude invariance.</p><p><b>(d) (3 points)</b> Explain why <span class=\"fl-inline\">T</span> remains a scalar although its coordinate formula changes.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
