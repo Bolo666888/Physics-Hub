@@ -28,7 +28,7 @@ Feynman.add('1-50', 'lessons', [
     "body": "<p>Does every periodic waveform have to be sinusoidal?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> No. Periodicity requires repetition, not a sine shape. Fourier analysis represents the general repeating shape as many sinusoidal harmonics.</p>"
+    "answer": "<p>A waveform is periodic if a single shift <span class=\"fl-inline\">T&gt;0</span> reproduces it at all times. A rectangular pulse repeated every <span class=\"fl-inline\">T</span> is periodic even though each pulse has flat parts and jumps. Its Fourier representation uses many harmonics, each of which gains an integer multiple of <span class=\"fl-inline\">2\\pi</span> in phase over <span class=\"fl-inline\">T</span>.</p>"
    },
    {
     "body": "<p>For equal strings under equal tension and density, frequency is inversely proportional to length. Length ratio <i>2:1</i> gives frequency ratio <i>1:2</i>, an octave. Length ratio <i>3:2</i> gives frequency ratio <i>2:3</i>, corresponding inversely to a musical fifth when ordered from lower to higher as <i>3:2</i>.</p><p>Pythagoras' discovery connected experiment, numerical relationship, and aesthetic response. Physics explains the vibrations and frequency coincidences; it does not deduce a universal theory of beauty from them.</p>",
@@ -57,7 +57,7 @@ Feynman.add('1-50', 'lessons', [
     "heading": "Extracting just one frequency"
    },
    {
-    "body": "<p><b>Problem.</b> For</p><span class=\"fl-display\">f(t)=2+3\\cos \\omega_0  t-\\sin 2\\omega_0  t</span><p>list the nonzero coefficients.</p><p><b>Solution.</b> <i>a<sub>0</sub>=2</i>, <i>a<sub>1</sub>=3</i>, and <i>b<sub>2</sub>=-1</i>. All other listed coefficients are zero. The second harmonic has amplitude one and a phase represented by the negative sine sign.</p>",
+    "body": "<p><b>Problem.</b> List the nonzero real Fourier coefficients of the following waveform, using <span class=\"fl-inline\">a_0</span> for the mean.</p><span class=\"fl-display\">f(t)=2+3\\cos \\omega_0  t-\\sin 2\\omega_0  t</span><p><b>Solution.</b> The argument determines the index and the trigonometric function picks the coefficient family. The constant gives <span class=\"fl-inline\">a_0=2</span>. The first cosine gives <span class=\"fl-inline\">a_1=3</span>, and the negative second sine gives <span class=\"fl-inline\">b_2=-1</span>. The other coefficients vanish.</p><p><b>Check.</b> The second harmonic has positive amplitude one. For the convention <span class=\"fl-inline\">A_2\\cos(2\\omega_0t-\\phi_2)</span> choose <span class=\"fl-inline\">\\phi_2=-\\pi/2</span>, since <span class=\"fl-inline\">\\cos(2\\omega_0t+\\pi/2)=-\\sin(2\\omega_0t)</span>. The sign of a coefficient carries phase information.</p>",
     "heading": "Worked Example 4 - Reading a short series",
     "kind": "example"
    },
@@ -75,7 +75,7 @@ Feynman.add('1-50', 'lessons', [
     "body": "<p>Can two waveforms have the same harmonic amplitudes but different shapes?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> Yes. Different harmonic phases can move peaks and alter time structure while leaving every <i>A<sub>n</sub></i> unchanged. Human steady-tone timbre may be less phase-sensitive than a microphone waveform, but the mathematical functions differ.</p>"
+    "answer": "<p>Yes. Write <span class=\"fl-inline\">\\theta=\\omega_0t</span> and compare</p><span class=\"fl-display\">f=\\cos\\theta+\\cos(2\\theta),\\qquad</span><span class=\"fl-display\">g=\\cos\\theta-\\cos(2\\theta).</span><p>Each has unit amplitudes at the first two harmonics. Yet at <span class=\"fl-inline\">\\theta=0</span> the first signal is two and the second is zero. At <span class=\"fl-inline\">\\theta=\\pi/2</span> the values are <span class=\"fl-inline\">-1</span> and <span class=\"fl-inline\">+1</span>. Their traces differ even when a listener finds the sustained tones hard to distinguish.</p>"
    },
    {
     "body": "<p>A time shift <i>t→ t-t<sub>0</sub></i> leaves each harmonic amplitude <i>A<sub>n</sub></i> unchanged but rotates its cosine and sine coefficients by phase <i>nω<sub>0</sub>t<sub>0</sub></i>. The spectrum's magnitude is independent of time origin, while phase spectrum records alignment.</p><p>If a function is even about the chosen origin, <i>f(-t)=f(t)</i>, all sine coefficients vanish. If it is odd, <i>f(-t)=-f(t)</i>, the constant and cosine coefficients vanish. If it has half-wave antisymmetry,</p><span class=\"fl-display\">f(t+T/2)=-f(t)</span><p>all even harmonics vanish.</p>",
@@ -100,7 +100,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Tone A has amplitudes <i>A<sub>1</sub>=1,A<sub>2</sub>=0.10,A<sub>3</sub>=0.05</i>. Tone B has <i>A<sub>1</sub>=1,A<sub>2</sub>=0.60,A<sub>3</sub>=0.40</i>. Which is spectrally richer?</p><p><b>Solution.</b> Tone B has much stronger upper harmonics relative to its fundamental and is therefore richer by this spectral definition. This does not uniquely predict subjective preference.</p>",
+    "body": "<p><b>Problem.</b> Two tones have harmonic amplitudes <span class=\"fl-inline\">(1,0.10,0.05)</span> and <span class=\"fl-inline\">(1,0.60,0.40)</span> at indices one through three. Which has stronger upper harmonics relative to the fundamental?</p><p><b>Solution.</b> Compare the upper harmonics' combined mean square to that of the fundamental. The common factor <span class=\"fl-inline\">1/2</span> for squared sinusoids cancels, leaving</p><span class=\"fl-display\">R=\\frac{A_2^2+A_3^2}{A_1^2}.</span><p>For tone A, <span class=\"fl-inline\">R_A=0.10^2+0.05^2=0.0125</span>. For tone B, <span class=\"fl-inline\">R_B=0.60^2+0.40^2=0.52</span>. The second tone has much stronger upper partials by this measure. This calculation alone cannot determine a listener's preference.</p>",
     "heading": "Worked Example 7 - Comparing spectra",
     "kind": "example"
    },
@@ -126,7 +126,7 @@ Feynman.add('1-50', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Fundamentals are <i>300</i> and <i>452 Hz</i>. Compare the lower note's third harmonic with the upper note's second.</p><p><b>Solution.</b> They are <i>900</i> and <i>904 Hz</i>, producing a <i>4 Hz</i> difference. If both harmonics are strong and resolved together, their interference can produce four strength fluctuations per second.</p>",
+    "body": "<p><b>Problem.</b> Fundamentals are <span class=\"fl-inline\">300</span> and <span class=\"fl-inline\">452</span> hertz. Compare the lower note's third harmonic with the upper note's second.</p><p><b>Solution.</b> The two partials are at <span class=\"fl-inline\">3(300)=900</span> and <span class=\"fl-inline\">2(452)=904</span> hertz. Their relative phase changes by one turn every</p><span class=\"fl-display\">T_b=\\frac{1}{904-900}\\,\\mathrm s=0.25\\,\\mathrm s.</span><p>When these components overlap in one detection channel, the intensity varies four times per second. The variation is weak if either partial has small amplitude.</p><p><b>Check.</b> Lowering the upper fundamental to <span class=\"fl-inline\">450\\,\\mathrm{Hz}</span> moves its second harmonic down by <span class=\"fl-inline\">4\\,\\mathrm{Hz}</span>. The two partials then coincide and the beat disappears.</p>",
     "heading": "Worked Example 9 - Roughness from detuning",
     "kind": "example"
    },
@@ -144,6 +144,12 @@ Feynman.add('1-50', 'lessons', [
     "body": "<p>If a piano key is held silently so its damper is lifted, sounding a lower note can excite the undamped string when one of the lower note's harmonics matches its natural frequency. After damping the original string, the sympathetically excited string can continue ringing. This demonstrates physical harmonic content and resonant coupling.</p><p>The effect depends on spectral amplitude, coupling through the soundboard and air, damping, and tuning. Failure to hear it does not prove the harmonic is absent; the coupling may be weak or the environment noisy.</p>",
     "heading": "Sympathetic resonance",
     "major": true
+   },
+   {
+    "heading": "Self-check · Equal beat rates",
+    "kind": "check",
+    "body": "<p>With the lower fundamental still at <span class=\"fl-inline\">300\\,\\mathrm{Hz}</span>, the same partial pair produces four beats per second. Find both possible upper fundamentals. Which one is indicated if raising the upper frequency slightly slows the beating?</p>",
+    "answer": "<p>The measurement gives an absolute difference,</p><span class=\"fl-display\">|2f-900\\,\\mathrm{Hz}|=4\\,\\mathrm{Hz}.</span><p>The two candidates are <span class=\"fl-inline\">448</span> and <span class=\"fl-inline\">452</span> hertz. Increasing <span class=\"fl-inline\">448\\,\\mathrm{Hz}</span> moves the second harmonic up toward <span class=\"fl-inline\">900\\,\\mathrm{Hz}</span>. Increasing <span class=\"fl-inline\">452\\,\\mathrm{Hz}</span> moves it farther away. Slower beats therefore select <span class=\"fl-inline\">448\\,\\mathrm{Hz}</span>.</p>"
    }
   ]
  },
@@ -458,7 +464,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Signal A is</p><span class=\"fl-display\">p_A=2\\cos \\omega_0  t+0.8\\cos 2\\omega_0  t</span><p>and signal B is</p><span class=\"fl-display\">p_B=6\\cos \\omega_0  t+2.4\\cos 2\\omega_0  t</span><p>Both have the same fundamental and the same harmonic ratio <i>0.8/2=2.4/6=0.4</i>. Signal B is three times A, so its mean square is nine times as large. Within the steady linear model, pitch and normalized timbre are unchanged; level changes.</p>",
+    "body": "<p><b>Problem.</b> Compare the pitch, normalized harmonic balance and mean square of the two pressure signals</p><span class=\"fl-display\">p_A=2\\cos \\omega_0  t+0.8\\cos 2\\omega_0  t</span><span class=\"fl-display\">p_B=6\\cos \\omega_0  t+2.4\\cos 2\\omega_0  t</span><p><b>Solution.</b> Both have fundamental angular frequency <span class=\"fl-inline\">\\omega_0</span>. The second-to-first amplitude ratio is <span class=\"fl-inline\">0.8/2=2.4/6=0.4</span> in both cases, and the phases match. In fact <span class=\"fl-inline\">p_B=3p_A</span>. Averaging the squares gives</p><span class=\"fl-display\">\\langle p_A^2\\rangle=(2^2+0.8^2)/2=2.32,</span><span class=\"fl-display\">\\langle p_B^2\\rangle=9(2.32)=20.88</span><p>in squared pressure units. The normalized steady waveform and nominal pitch agree, while the rms pressure triples.</p>",
     "heading": "Worked Example 32 - What changed?",
     "kind": "example"
    },
