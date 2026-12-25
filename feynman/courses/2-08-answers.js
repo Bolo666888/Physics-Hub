@@ -2,201 +2,201 @@ Feynman.add('2-08', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Ordered double sums require a compensating one half. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Bring each charge in from infinity after the preceding ones are in place. When charge <span class=\"fl-inline\">j</span> arrives it interacts with each charge <span class=\"fl-inline\">i</span> already present. The restriction <span class=\"fl-inline\">i&lt;j</span> records exactly these contributions without any self-interactions.</p>",
   "other": {
-   "B": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Ordered double sums require a compensating one half. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"It requires an additional factor of two.\" That conflicts with the controlling principle: Ordered double sums require a compensating one half. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Ordered double sums require a compensating one half. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>Two equal charges a finite distance apart already give a nonzero contribution.</p>",
+   "C": "<p>Doubling an unordered sum counts each pair once from each end and doubles the energy.</p>",
+   "D": "<p>A reference for the potential energy and a prescription excluding self-interaction are still needed.</p>"
   }
  },
  "MCQ-02": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Ordered double sums require a compensating one half. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>For three charges the list is <span class=\"fl-inline\">(1,2),(1,3),(2,3)</span>. Interchanging labels gives the same energy for each pair. Only a sum over both orders with <span class=\"fl-inline\">i\\ne j</span> needs a compensating factor of one half.</p>",
   "other": {
-   "A": "<p>This option says \"It requires an additional factor of two.\" That conflicts with the controlling principle: Ordered double sums require a compensating one half. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Ordered double sums require a compensating one half. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Ordered double sums require a compensating one half. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Doubling an unordered sum counts each pair once from each end and doubles the energy.</p>",
+   "B": "<p>The counting rule comes from pair symmetry and is compatible with conservation of total energy.</p>",
+   "D": "<p>The number of pairs depends on the number of charges. Their energies depend on charges and separations.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The sign follows the charge product. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>With zero interaction energy at infinity, two charges at separation <span class=\"fl-inline\">r</span> have <span class=\"fl-inline\">U=kq_1q_2/r</span>, with <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>. Opposite signs make the product negative. Their attraction does positive work as they approach.</p>",
   "other": {
-   "A": "<p>This option says \"Their mutual energy is always positive.\" That conflicts with the controlling principle: The sign follows the charge product. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: The sign follows the charge product. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: The sign follows the charge product. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>A positive interaction energy with this reference describes like charges. Opposite charges have a negative product.</p>",
+   "B": "<p>The product of two nonzero charges at finite separation gives a nonzero interaction.</p>",
+   "C": "<p>The sign of the energy is meaningful here because the zero at infinity was specified.</p>"
   }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The sign follows the charge product. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>For slow separation the work supplied from outside is the increase in potential energy. Going from <span class=\"fl-inline\">-k|q_1q_2|/r</span> to zero therefore costs <span class=\"fl-inline\">k|q_1q_2|/r</span>. Starting twice as close costs twice as much.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: The sign follows the charge product. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"Their mutual energy is always positive.\" That conflicts with the controlling principle: The sign follows the charge product. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: The sign follows the charge product. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>External work during separation accounts for the rise in potential energy and preserves energy balance.</p>",
+   "B": "<p>A positive interaction energy with this reference describes like charges. Opposite charges have a negative product.</p>",
+   "D": "<p>The work scales with the product of charge magnitudes and inversely with initial separation.</p>"
   }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Test the formula on two discrete charges. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Imagine increasing the final density <span class=\"fl-inline\">\\rho</span> by a common assembly factor from zero to one. At fraction <span class=\"fl-inline\">\\lambda</span> the potential is <span class=\"fl-inline\">\\lambda\\phi</span>. Adding the next increment costs <span class=\"fl-inline\">\\int \\lambda\\phi\\,\\rho\\,dV\\,d\\lambda</span>. Integrating <span class=\"fl-inline\">\\lambda</span> gives one half.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Test the formula on two discrete charges. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Test the formula on two discrete charges. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The one half comes from a spherical volume formula.\" That conflicts with the controlling principle: Test the formula on two discrete charges. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>A smooth, nonzero charged distribution in isolation generally requires positive energy to assemble.</p>",
+   "B": "<p>A prescribed external potential contributes separately because its sources are already in place.</p>",
+   "C": "<p>The same factor occurs for any shape because it comes from counting interactions.</p>"
   }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Test the formula on two discrete charges. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>The potential at each small element includes the effects of all the others. In the integral <span class=\"fl-inline\">\\int\\rho\\phi\\,dV</span> the interaction between two different elements enters from both ends. Halving the integral counts that interaction once.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Test the formula on two discrete charges. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Test the formula on two discrete charges. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The one half comes from a spherical volume formula.\" That conflicts with the controlling principle: Test the formula on two discrete charges. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Doubling the charge density also doubles its own potential, quadrupling the energy at unchanged geometry.</p>",
+   "C": "<p>The factor ensures agreement between the stored energy and the work done during assembly.</p>",
+   "D": "<p>The same factor occurs for any shape because it comes from counting interactions.</p>"
   }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The inverse-radius scaling follows from Coulomb assembly. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Let the final radius be <span class=\"fl-inline\">a</span>. Within radius <span class=\"fl-inline\">r</span>, uniform density gives <span class=\"fl-inline\">q(r)=Q(r/a)^3</span>. Adding a shell <span class=\"fl-inline\">dq</span> costs <span class=\"fl-inline\">kq(r)\\,dq/r</span>, where <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>. Integration gives <span class=\"fl-inline\">U=3kQ^2/(5a)</span>.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: The inverse-radius scaling follows from Coulomb assembly. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"Doubling radius doubles the energy.\" That conflicts with the controlling principle: The inverse-radius scaling follows from Coulomb assembly. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: The inverse-radius scaling follows from Coulomb assembly. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Like-signed shells repel and require positive work to assemble at any finite radius.</p>",
+   "B": "<p>The radius is in the denominator when the specified total charge is held fixed.</p>",
+   "C": "<p>A fixed density during expansion and a fixed total charge are different constraints.</p>"
   }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The inverse-radius scaling follows from Coulomb assembly. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>With the total charge held fixed every separation grows in proportion to the radius. Each pair contribution falls inversely with that separation, so <span class=\"fl-inline\">U(2a)/U(a)=1/2</span>. Holding density fixed would change the total charge too.</p>",
   "other": {
-   "B": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: The inverse-radius scaling follows from Coulomb assembly. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: The inverse-radius scaling follows from Coulomb assembly. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"Doubling radius doubles the energy.\" That conflicts with the controlling principle: The inverse-radius scaling follows from Coulomb assembly. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>The squared charge and inverse radius appear explicitly in the assembly energy.</p>",
+   "C": "<p>As the sphere expands, electric forces can transfer the lost field energy into mechanical work.</p>",
+   "D": "<p>The radius is in the denominator when the specified total charge is held fixed.</p>"
   }
  },
  "MCQ-09": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Charge distribution affects average inverse separation. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Outside the two spheres the fields are identical by Gauss’s law. A uniformly charged shell has zero field inside. The solid sphere has a nonzero interior field almost everywhere, so its extra interior field energy is positive.</p>",
   "other": {
-   "B": "<p>This option says \"The shell has the larger coefficient.\" That conflicts with the controlling principle: Charge distribution affects average inverse separation. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Charge distribution affects average inverse separation. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Charge distribution affects average inverse separation. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>Only the solid sphere has field energy inside the common outer radius.</p>",
+   "C": "<p>The comparison assumes equal total charge, equal outer radius and specified radial profiles.</p>",
+   "D": "<p>The two exterior energy contributions agree but their positive interior energy difference remains.</p>"
   }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Charge distribution affects average inverse separation. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>A shell of radius <span class=\"fl-inline\">a</span> has potential <span class=\"fl-inline\">kQ/a</span> at its surface and energy <span class=\"fl-inline\">kQ^2/(2a)</span>. Dividing the uniform solid sphere’s coefficient <span class=\"fl-inline\">3/5</span> by the shell’s <span class=\"fl-inline\">1/2</span> gives <span class=\"fl-inline\">6/5</span>. The excess is one fifth of the shell energy.</p>",
   "other": {
-   "A": "<p>This option says \"The shell has the larger coefficient.\" That conflicts with the controlling principle: Charge distribution affects average inverse separation. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Charge distribution affects average inverse separation. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Charge distribution affects average inverse separation. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Only the solid sphere has field energy inside the common outer radius.</p>",
+   "B": "<p>The extra energy equals the work required to move some charge inward against the repulsion.</p>",
+   "D": "<p>The ratio cancels the shared charge and radius factors. Each separate energy still contains them.</p>"
   }
  },
  "MCQ-11": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Integrate <i>V(q)dq</i>, not final <i>VQ</i>. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>At intermediate charge <span class=\"fl-inline\">q</span> the voltage is <span class=\"fl-inline\">q/C</span>. Moving an additional <span class=\"fl-inline\">dq</span> onto the capacitor requires work <span class=\"fl-inline\">(q/C)\\,dq</span>. Integrating from zero to <span class=\"fl-inline\">Q</span> gives <span class=\"fl-inline\">U=Q^2/(2C)</span>, the area under the voltage-versus-charge line.</p>",
   "other": {
-   "A": "<p>This option says \"Every charge element crosses the final voltage.\" That conflicts with the controlling principle: Integrate <i>V(q)dq</i>, not final <i>VQ</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Integrate <i>V(q)dq</i>, not final <i>VQ</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Integrate <i>V(q)dq</i>, not final <i>VQ</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Using the final voltage throughout gives the full enclosing rectangle, twice the triangular area.</p>",
+   "B": "<p>A charged capacitor has a nonzero field between the plates and stores energy there.</p>",
+   "C": "<p>The derivation assumes a linear capacitance with fixed geometry throughout charging.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Integrate <i>V(q)dq</i>, not final <i>VQ</i>. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>The earliest increments go onto almost uncharged plates and cost little work. The voltage increases linearly from zero to <span class=\"fl-inline\">V=Q/C</span>, so the average voltage during reversible charging is <span class=\"fl-inline\">V/2</span>. Multiplication by <span class=\"fl-inline\">Q</span> gives the stored energy.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Integrate <i>V(q)dq</i>, not final <i>VQ</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"Every charge element crosses the final voltage.\" That conflicts with the controlling principle: Integrate <i>V(q)dq</i>, not final <i>VQ</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Integrate <i>V(q)dq</i>, not final <i>VQ</i>. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>At constant capacitance, doubling the final charge quadruples the area under the charging curve.</p>",
+   "C": "<p>Using the final voltage throughout gives the full enclosing rectangle, twice the triangular area.</p>",
+   "D": "<p>A constant-voltage source can supply more energy than is stored, with the balance dissipated in the circuit.</p>"
   }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Use <i>Q=CV</i> before interpreting derivatives. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Use the linear relation <span class=\"fl-inline\">Q=CV</span>. Replacing one factor of <span class=\"fl-inline\">Q</span> in <span class=\"fl-inline\">Q^2/(2C)</span> by <span class=\"fl-inline\">CV</span> gives <span class=\"fl-inline\">QV/2</span>. Replacing the remaining <span class=\"fl-inline\">Q</span> gives <span class=\"fl-inline\">CV^2/2</span>. No physical change has taken place.</p>",
   "other": {
-   "A": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Use <i>Q=CV</i> before interpreting derivatives. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"The three forms predict different stored energies.\" That conflicts with the controlling principle: Use <i>Q=CV</i> before interpreting derivatives. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Use <i>Q=CV</i> before interpreting derivatives. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>Changing a plate separation requires knowing whether the plates remain connected to a source.</p>",
+   "B": "<p>The expressions are algebraically identical whenever the same state satisfies <span class=\"fl-inline\">Q=CV</span>.</p>",
+   "C": "<p>All three expressions are positive for finite positive capacitance and nonzero voltage.</p>"
   }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Use <i>Q=CV</i> before interpreting derivatives. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>For an isolated capacitor write <span class=\"fl-inline\">Q^2/(2C)</span> to see how changing <span class=\"fl-inline\">C</span> affects energy at fixed <span class=\"fl-inline\">Q</span>. With a voltage source attached, <span class=\"fl-inline\">CV^2/2</span> displays the change at fixed <span class=\"fl-inline\">V</span>. Include source work when inferring a mechanical force.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Use <i>Q=CV</i> before interpreting derivatives. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Use <i>Q=CV</i> before interpreting derivatives. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The three forms predict different stored energies.\" That conflicts with the controlling principle: Use <i>Q=CV</i> before interpreting derivatives. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The field energy is the same in each description. The external energy exchange depends on the process.</p>",
+   "B": "<p>Stored energy depends on capacitance, which in turn depends on the conductors’ geometry.</p>",
+   "D": "<p>The expressions are algebraically identical whenever the same state satisfies <span class=\"fl-inline\">Q=CV</span>.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Declare whether force is by the field or by the external agent. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">x</span> increase in the chosen positive direction. With no charge supplied from outside, electric work <span class=\"fl-inline\">F_x\\,dx</span> comes out of stored energy. Therefore <span class=\"fl-inline\">F_x=-(\\partial U/\\partial x)_Q</span>. The sign follows from energy balance.</p>",
   "other": {
-   "B": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Declare whether force is by the field or by the external agent. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Declare whether force is by the field or by the external agent. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The force is plus the gradient by definition in every convention.\" That conflicts with the controlling principle: Declare whether force is by the field or by the external agent. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>For parallel plates the slope of energy versus gap is finite at nonzero charge.</p>",
+   "C": "<p>If a source supplies charge during the motion, it also contributes work to the balance.</p>",
+   "D": "<p>The positive energy slope gives the external holding force in a slow displacement.</p>"
   }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Declare whether force is by the field or by the external agent. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>A small displacement in the force direction gives positive electric work and a decrease in stored energy. For parallel plates <span class=\"fl-inline\">C=\\epsilon_0 A/x</span> with gap <span class=\"fl-inline\">x</span>. Then <span class=\"fl-inline\">U=Q^2x/(2\\epsilon_0 A)</span> increases with gap, so the electric force closes the gap.</p>",
   "other": {
-   "B": "<p>This option says \"The force is plus the gradient by definition in every convention.\" That conflicts with the controlling principle: Declare whether force is by the field or by the external agent. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Declare whether force is by the field or by the external agent. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Declare whether force is by the field or by the external agent. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>The positive energy slope gives the external holding force in a slow displacement.</p>",
+   "C": "<p>Mechanical energy gained by the plates accounts for the drop in stored electric energy.</p>",
+   "D": "<p>The fixed-charge force for large parallel plates scales as <span class=\"fl-inline\">Q^2/A</span> even where it is gap-independent.</p>"
   }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Track field, source, and mechanics separately. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Since <span class=\"fl-inline\">Q=CV</span>, an increase <span class=\"fl-inline\">dC</span> at fixed voltage requires a charge transfer <span class=\"fl-inline\">dQ=V\\,dC</span>. The battery supplies <span class=\"fl-inline\">V\\,dQ=V^2\\,dC</span>, while the increase in field energy is only <span class=\"fl-inline\">V^2\\,dC/2</span>.</p>",
   "other": {
-   "B": "<p>This option says \"Connecting a battery reverses capacitor attraction.\" That conflicts with the controlling principle: Track field, source, and mechanics separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Track field, source, and mechanics separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Track field, source, and mechanics separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>The battery supplies charge as the gap closes. The opposite charges on the plates still attract.</p>",
+   "C": "<p>Fixed voltage is maintained by an external source, and that condition determines its work.</p>",
+   "D": "<p>A change in capacitance at nonzero fixed voltage generally requires nonzero charge transfer.</p>"
   }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Track field, source, and mechanics separately. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Subtract the field energy increase from the battery work. The balance <span class=\"fl-inline\">V^2\\,dC/2</span> is positive mechanical work when the capacitance grows. Since bringing parallel plates closer increases capacitance, the force remains attractive.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Track field, source, and mechanics separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Track field, source, and mechanics separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"Connecting a battery reverses capacitor attraction.\" That conflicts with the controlling principle: Track field, source, and mechanics separately. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>For a given capacitance change the mechanical work is proportional to the square of voltage.</p>",
+   "B": "<p>Battery work equals the sum of the increase in stored energy and the mechanical output.</p>",
+   "D": "<p>The battery supplies charge as the gap closes. The opposite charges on the plates still attract.</p>"
   }
  },
  "MCQ-19": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Average the fields on the two sides of the surface layer. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>A charged surface element feels the field from all other charges. Remove its own sheet field by averaging the fields just inside and outside. The interior field is zero, so the effective field is <span class=\"fl-inline\">E/2</span>. Multiplying by <span class=\"fl-inline\">\\sigma=\\epsilon_0 E</span> gives the outward pressure.</p>",
   "other": {
-   "A": "<p>This option says \"No boundary condition or constraint is ever needed.\" That conflicts with the controlling principle: Average the fields on the two sides of the surface layer. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "B": "<p>This option says \"It is <i>ε<sub>0</sub>E<sup>2</sup></i> without one half.\" That conflicts with the controlling principle: Average the fields on the two sides of the surface layer. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"The result is zero for every geometry and charge choice.\" That conflicts with the controlling principle: Average the fields on the two sides of the surface layer. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "A": "<p>The zero interior field and the surface jump condition are essential to the average-field argument.</p>",
+   "B": "<p>Using the full outside field makes the surface element act on itself and doubles the force.</p>",
+   "D": "<p>A nonzero field immediately outside the conductor exerts a finite normal stress.</p>"
   }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Average the fields on the two sides of the surface layer. The option states the governing idea under the constraint named in the question. It also survives charge-scaling, dimensional, and limiting-case checks.</p>",
+  "why": "<p>Moving a large plate by a small distance sweeps out a volume equal to area times displacement. At fixed charge the field stays constant. The energy change per swept volume is <span class=\"fl-inline\">\\epsilon_0 E^2/2</span>, just the force per area in magnitude.</p>",
   "other": {
-   "B": "<p>This option says \"The conclusion becomes impossible because electrostatic energy is not conserved.\" That conflicts with the controlling principle: Average the fields on the two sides of the surface layer. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "C": "<p>This option says \"The result must be independent of charge, distance, and geometry.\" That conflicts with the controlling principle: Average the fields on the two sides of the surface layer. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>",
-   "D": "<p>This option says \"It is <i>ε<sub>0</sub>E<sup>2</sup></i> without one half.\" That conflicts with the controlling principle: Average the fields on the two sides of the surface layer. It either deletes a needed energy account, changes the constraint, loses a scale factor, or claims an unphysical universality.</p>"
+   "B": "<p>Equating work per swept volume to field energy density is a direct use of energy conservation.</p>",
+   "C": "<p>The pressure quadruples when the local electric field doubles.</p>",
+   "D": "<p>Using the full outside field makes the surface element act on itself and doubles the force.</p>"
   }
  },
  "MCQ-21": {

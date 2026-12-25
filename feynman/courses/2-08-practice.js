@@ -3,222 +3,242 @@ Feynman.add('2-08', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>Which statement about unordered pair counting is correct?</p>",
+   "prompt": "<p>How should we count unordered pairs in the electrostatic energy of a collection of point charges?</p>",
    "choices": [
     "An unordered pair sum uses <i>i&lt;j</i>.",
     "The result is zero for every geometry and charge choice.",
     "It requires an additional factor of two.",
     "No boundary condition or constraint is ever needed."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>Which consequence or diagnostic best follows from An unordered pair sum uses <i>i&lt;j</i>.</p>",
+   "prompt": "<p>An unordered pair sum uses <i>i&lt;j</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "It requires an additional factor of two.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "It includes each interaction exactly once.",
     "The result must be independent of charge, distance, and geometry."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>Which statement about pair-energy sign is correct?</p>",
+   "prompt": "<p>What sign does the interaction energy of opposite charges have if it vanishes at infinite separation?</p>",
    "choices": [
     "Their mutual energy is always positive.",
     "The result is zero for every geometry and charge choice.",
     "No boundary condition or constraint is ever needed.",
     "Two opposite charges contribute negative mutual energy."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>Which consequence or diagnostic best follows from Two opposite charges contribute negative mutual energy.</p>",
+   "prompt": "<p>Two opposite charges contribute negative mutual energy. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "Their mutual energy is always positive.",
     "Separating them to infinity requires positive work.",
     "The result must be independent of charge, distance, and geometry."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which statement about continuous factor is correct?</p>",
+   "prompt": "<p>What factor belongs in the energy integral for a continuous distribution and its own potential?</p>",
    "choices": [
     "The result is zero for every geometry and charge choice.",
     "No boundary condition or constraint is ever needed.",
     "The one half comes from a spherical volume formula.",
     "Continuous charge energy contains <i>½∫ρφ dV</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>Which consequence or diagnostic best follows from Continuous charge energy contains <i>½∫ρφ dV</i>.</p>",
+   "prompt": "<p>Continuous charge energy contains <i>½∫ρφ dV</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of charge, distance, and geometry.",
     "The one half removes double counting by total potential.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "The one half comes from a spherical volume formula."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>Which statement about uniform sphere is correct?</p>",
+   "prompt": "<p>How does the energy of a uniformly charged solid sphere of fixed charge depend on its radius?</p>",
    "choices": [
     "The result is zero for every geometry and charge choice.",
     "Doubling radius doubles the energy.",
     "No boundary condition or constraint is ever needed.",
     "A uniform charged sphere has <i>U=(3/5)Q<sup>2</sup>/(4πε<sub>0</sub>a)</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>Which consequence or diagnostic best follows from A uniform charged sphere has <i>U=(3/5)Q<sup>2</sup>/(4πε<sub>0</sub>a)</i>.</p>",
+   "prompt": "<p>A uniform charged sphere has <i>U=(3/5)Q<sup>2</sup>/(4πε<sub>0</sub>a)</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Doubling radius at fixed charge halves the energy.",
     "The result must be independent of charge, distance, and geometry.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "Doubling radius doubles the energy."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>Which statement about sphere profile is correct?</p>",
+   "prompt": "<p>Compare a uniformly charged solid sphere with a thin spherical shell of the same radius and total charge. Which stores more electrostatic energy?</p>",
    "choices": [
     "A uniform volume sphere has more energy than a same-radius charged shell.",
     "The shell has the larger coefficient.",
     "No boundary condition or constraint is ever needed.",
     "The result is zero for every geometry and charge choice."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from A uniform volume sphere has more energy than a same-radius charged shell.</p>",
+   "prompt": "<p>A uniform volume sphere has more energy than a same-radius charged shell. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The shell has the larger coefficient.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "Their coefficient ratio is <i>6/5</i>.",
     "The result must be independent of charge, distance, and geometry."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>Which statement about capacitor charging is correct?</p>",
+   "prompt": "<p>How much energy is stored after a linear capacitor has been charged from zero?</p>",
    "choices": [
     "Every charge element crosses the final voltage.",
     "The result is zero for every geometry and charge choice.",
     "No boundary condition or constraint is ever needed.",
     "Linear-capacitor energy is <i>Q<sup>2</sup>/(2C)</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from Linear-capacitor energy is <i>Q<sup>2</sup>/(2C)</i>.</p>",
+   "prompt": "<p>Linear-capacitor energy is <i>Q<sup>2</sup>/(2C)</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of charge, distance, and geometry.",
     "The voltage rises during charge transfer.",
     "Every charge element crosses the final voltage.",
     "The conclusion becomes impossible because electrostatic energy is not conserved."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>Which statement about equivalent capacitor forms is correct?</p>",
+   "prompt": "<p>How do the expressions for capacitor energy in terms of charge and voltage compare?</p>",
    "choices": [
     "No boundary condition or constraint is ever needed.",
     "The three forms predict different stored energies.",
     "The result is zero for every geometry and charge choice.",
     "<i>Q<sup>2</sup>/(2C)</i>, <i>QV/2</i>, and <i>CV<sup>2</sup>/2</i> describe one state."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from <i>Q<sup>2</sup>/(2C)</i>, <i>QV/2</i>, and <i>CV<sup>2</sup>/2</i> describe one state.</p>",
+   "prompt": "<p><i>Q<sup>2</sup>/(2C)</i>, <i>QV/2</i>, and <i>CV<sup>2</sup>/2</i> describe one state. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "The result must be independent of charge, distance, and geometry.",
     "The best form depends on the fixed variable.",
     "The three forms predict different stored energies."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>Which statement about fixed charge force is correct?</p>",
+   "prompt": "<p>How do we obtain the electric force from the energy when the conductor’s charge is fixed?</p>",
    "choices": [
     "At fixed isolated charge, electric force is minus the energy gradient.",
     "The result is zero for every geometry and charge choice.",
     "No boundary condition or constraint is ever needed.",
     "The force is plus the gradient by definition in every convention."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>Which consequence or diagnostic best follows from At fixed isolated charge, electric force is minus the energy gradient.</p>",
+   "prompt": "<p>At fixed isolated charge, electric force is minus the energy gradient. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The system moves toward lower stored energy.",
     "The force is plus the gradient by definition in every convention.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "The result must be independent of charge, distance, and geometry."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which statement about fixed voltage ledger is correct?</p>",
+   "prompt": "<p>What must we account for if we change the plate spacing while a battery holds the voltage fixed?</p>",
    "choices": [
     "A battery exchanges energy when capacitance changes at fixed voltage.",
     "Connecting a battery reverses capacitor attraction.",
     "No boundary condition or constraint is ever needed.",
     "The result is zero for every geometry and charge choice."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>Which consequence or diagnostic best follows from A battery exchanges energy when capacitance changes at fixed voltage.</p>",
+   "prompt": "<p>A battery exchanges energy when capacitance changes at fixed voltage. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of charge, distance, and geometry.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "Battery work must be included in mechanical balance.",
     "Connecting a battery reverses capacitor attraction."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 10,
-   "prompt": "<p>Which statement about surface pressure is correct?</p>",
+   "prompt": "<p>What is the outward electric pressure on a conducting surface in vacuum?</p>",
    "choices": [
     "No boundary condition or constraint is ever needed.",
     "It is <i>ε<sub>0</sub>E<sup>2</sup></i> without one half.",
     "Vacuum electrostatic pressure is <i>ε<sub>0</sub>E<sup>2</sup>/2</i>.",
     "The result is zero for every geometry and charge choice."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Which consequence or diagnostic best follows from Vacuum electrostatic pressure is <i>ε<sub>0</sub>E<sup>2</sup>/2</i>.</p>",
+   "prompt": "<p>Vacuum electrostatic pressure is <i>ε<sub>0</sub>E<sup>2</sup>/2</i>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "It equals the local vacuum field-energy density.",
     "The conclusion becomes impossible because electrostatic energy is not conserved.",
     "The result must be independent of charge, distance, and geometry.",
     "It is <i>ε<sub>0</sub>E<sup>2</sup></i> without one half."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
