@@ -632,25 +632,29 @@ Feynman.add('3-20', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Energy expectation in coordinate space",
-   "prompt": "<p>A particle in one dimension has a differentiable, normalizable trial wavefunction <i>ψ(x)</i> and Hamiltonian <i>H=-</i>ℏ<i><sup>2</sup>d<sup>2</sup>/(2m dx<sup>2</sup>)+V(x)</i>.</p><p><b>(a) (3 points)</b> Write the normalized Rayleigh quotient and identify the kinetic and potential pieces.</p><p><b>(b) (3 points)</b> Integrate the kinetic piece by parts and state the required boundary condition.</p><p><b>(c) (3 points)</b> Prove the resulting kinetic expectation is nonnegative.</p><p><b>(d) (3 points)</b> Explain why a complex local phase can increase kinetic energy without altering position density.</p>"
+   "prompt": "<p>A particle on the line has <span class=\"fl-inline\">H=-\\hbar^2\\partial_x^2/(2m)+V(x)</span> with real <span class=\"fl-inline\">V</span>. Take a nonzero, sufficiently smooth trial function <span class=\"fl-inline\">\\psi</span> of finite norm and energy.</p><p><b>(a) (3 points)</b> Write the Rayleigh quotient, identifying the kinetic and potential parts.</p><p><b>(b) (3 points)</b> Integrate the kinetic part by parts and state the boundary condition needed for the gradient formula.</p><p><b>(c) (3 points)</b> Prove nonnegativity under that condition.</p><p><b>(d) (3 points)</b> Explain how a local phase can increase the kinetic expectation at fixed density.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Variational estimate and upper bound",
-   "prompt": "<p>A one-parameter normalized trial family <i>ψ<sub>a</sub></i> gives <i>E(a)=C/a<sup>2</sup>-D/a</i>, with <i>C,D&gt;0</i>, for an attractive atomic Hamiltonian.</p><p><b>(a) (3 points)</b> Interpret the two scaling terms physically and state the variational guarantee.</p><p><b>(b) (3 points)</b> Find the optimal a and minimum trial energy.</p><p><b>(c) (3 points)</b> Check the stationary point and dimensions, and explain why the result cannot lie below the exact ground energy.</p><p><b>(d) (3 points)</b> Describe how enlarging the trial family with an additional shape parameter affects the best bound.</p>"
+   "prompt": "<p>A one-parameter normalized trial family <i>ψ<sub>a</sub></i> gives <i>E(a)=C/a<sup>2</sup>-D/a</i>, with <i>C,D&gt;0</i>, for an attractive atomic Hamiltonian.</p><p><b>(a) (3 points)</b> Interpret the two scaling terms physically and state the variational guarantee.</p><p><b>(b) (3 points)</b> Find the optimal a and minimum trial energy.</p><p><b>(c) (3 points)</b> Check the stationary point and dimensions, and explain why the result cannot lie below the exact ground energy.</p><p><b>(d) (3 points)</b> Describe how enlarging the trial family with an additional shape parameter affects the best bound.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Position kernel and moments",
-   "prompt": "<p>A normalized one-dimensional wavefunction is measured repeatedly for position, and the operator is represented in the continuous position basis.</p><p><b>(a) (3 points)</b> Derive the kernel ⟨ <i>x|x̂|x'</i>⟩ from the position eigenvalue relation.</p><p><b>(b) (3 points)</b> Use the kernel to reduce the double-integral expression for ⟨ <i>x</i>⟩.</p><p><b>(c) (3 points)</b> Define variance and show why an even density can have zero mean but nonzero width.</p><p><b>(d) (3 points)</b> Translate the packet by a and determine the new mean and variance.</p>"
+   "prompt": "<p>Use the continuous position basis for a normalized one-dimensional packet with finite position variance. Measurements are made on identically prepared copies.</p><p><b>(a) (3 points)</b> Derive the kernel <span class=\"fl-inline\">\\langle x|\\hat x|x'\\rangle</span> from the eigenvalue equation.</p><p><b>(b) (3 points)</b> Reduce the double integral for <span class=\"fl-inline\">\\langle x\\rangle</span>.</p><p><b>(c) (3 points)</b> Define the variance and explain how an even density can have zero mean and nonzero width.</p><p><b>(d) (3 points)</b> Translate the packet by <span class=\"fl-inline\">a</span> and determine its new mean and variance.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Translation generator and sign convention",
-   "prompt": "<p>Adopt <i>T(a)=</i><span class=\"fl-inline\">e^{-iap/\\hbar}</span> and the active translation rule <i>(T(a)ψ)(x)=ψ(x-a)</i>.</p><p><b>(a) (3 points)</b> Expand both sides to first order in a and derive the momentum operator.</p><p><b>(b) (3 points)</b> Apply the finite translation to a Gaussian centered at zero and locate its new center.</p><p><b>(c) (3 points)</b> Prove <i>T(a)T(b)=T(a+b)</i> and state why unitarity preserves normalization.</p><p><b>(d) (3 points)</b> Reverse the sign in the exponential and explain how the coordinate action must change for consistency.</p>"
+   "prompt": "<p>Adopt <i>T(a)=</i><span class=\"fl-inline\">e^{-iap/\\hbar}</span> and the active translation rule <i>(T(a)ψ)(x)=ψ(x-a)</i>.</p><p><b>(a) (3 points)</b> Expand both sides to first order in a and derive the momentum operator.</p><p><b>(b) (3 points)</b> Apply the finite translation to a Gaussian centered at zero and locate its new center.</p><p><b>(c) (3 points)</b> Prove <i>T(a)T(b)=T(a+b)</i> and state why unitarity preserves normalization.</p><p><b>(d) (3 points)</b> Reverse the sign in the exponential and explain how the coordinate action must change for consistency.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-09",
