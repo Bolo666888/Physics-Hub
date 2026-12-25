@@ -120,7 +120,7 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>Far from an isolated source, curvature approaches zero in an asymptotically flat model. At one event a freely falling frame can remove connection-like gravitational acceleration, but not tidal relative acceleration across a finite laboratory. Vacuum <i>R<sub>μν</sub>=0</i> must not be confused with <i>R<sup>μ</sup> <sub>ναβ</sub>=0</i>.</p>",
+    "body": "<p>Far from an isolated source, curvature approaches zero in an asymptotically flat model. At one event a freely falling frame can remove connection-like gravitational acceleration, but not tidal relative acceleration across a finite laboratory. In vacuum with zero cosmological constant, <span class=\"fl-inline\">R_{\\mu\\nu}=0</span>. Flatness requires all components of <span class=\"fl-inline\">R^\\mu{}_{\\nu\\alpha\\beta}</span> to vanish, a stronger condition.</p>",
     "heading": "Independent checks"
    },
    {
@@ -505,7 +505,7 @@ Feynman.add('2-42', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A region outside a spherical star contains no matter. Must spacetime be flat?</p><p><b>Plan.</b> Separate Ricci curvature from full Riemann curvature.</p><p><b>Solution.</b> Without cosmological constant, vacuum gives <i>R<sub>μν</sub>=0</i>, but Weyl curvature and tidal components of <i>R<sup>ρ</sup> <sub>σμν</sub></i> remain nonzero.</p><p><b>Interpretation.</b> The exterior gravitational field is curvature in vacuum.</p><p><b>Verification.</b> Far away, curvature decreases toward zero.</p><p><b>Extension.</b> Name another vacuum-curvature phenomenon.</p>",
+    "body": "<p><b>Problem.</b> A region outside a spherical star contains no matter. Must spacetime be flat?</p><p><b>Plan.</b> Separate Ricci curvature from full Riemann curvature.</p><p><b>Solution.</b> Without cosmological constant, vacuum gives <i>R<sub>μν</sub>=0</i>, but Weyl curvature and tidal components of <span class=\"fl-inline\">R^\\rho{}_{\\sigma\\mu\\nu}</span> remain nonzero.</p><p><b>Interpretation.</b> The exterior gravitational field is curvature in vacuum.</p><p><b>Verification.</b> Far away, curvature decreases toward zero.</p><p><b>Extension.</b> Name another vacuum-curvature phenomenon.</p>",
     "heading": "Worked Example 11 - Vacuum curvature",
     "kind": "example"
    },

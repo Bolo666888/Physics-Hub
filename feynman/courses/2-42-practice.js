@@ -578,13 +578,15 @@ Feynman.add('2-42', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Parallel transport",
-   "prompt": "<p>A vector is carried around a small closed loop in a curved space.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>A vector is carried around a small closed loop in a curved space.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Geodesic deviation",
-   "prompt": "<p>Two nearby freely falling test bodies start with parallel velocities.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>Two nearby freely falling test bodies start with parallel velocities.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-07",
