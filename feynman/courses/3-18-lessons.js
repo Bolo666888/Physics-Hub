@@ -12,7 +12,7 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Rotate the initial spin-one state into the photon-axis basis. Only components compatible with photon helicity <i>+1</i> or <i>-1</i> contribute when the daughter has <i>j=0</i>. The spin-one rotation coefficients give the two displayed amplitudes. If polarization is unobserved, the helicity final states are orthogonal, so <i>I=|A<sub>R</sub>|<sup>2</sup>+|A<sub>L</sub>|<sup>2</sup>=|a|<sup>2</sup>(1+cos<sup>2</sup>θ)/2</i>. Electric-dipole radiation changes the material parity because the electric dipole operator is parity odd; magnetic-dipole radiation instead connects equal parities.</p>",
+    "body": "<p>Resolve the prepared <span class=\"fl-inline\">|1,1\\rangle</span> along the emission direction. The spin-zero daughter takes no projection, so the transverse photon picks out the extreme rows of the rotation column. They have magnitudes <span class=\"fl-inline\">\\cos^2(\\theta/2)</span> and <span class=\"fl-inline\">\\sin^2(\\theta/2)</span>. The E1 coupling fixes the relative sign in the chosen polarization basis.</p><p>For a detector that accepts both polarizations, the final helicities are orthogonal. With <span class=\"fl-inline\">u=\\cos\\theta</span> the sum is</p><span class=\"fl-display\">I=|a|^2\\frac{(1+u)^2+(1-u)^2}{4}</span><span class=\"fl-display\">=\\tfrac12|a|^2(1+u^2).</span><p>The odd terms cancel only in the sum. Each circular output has a preferred direction. Material parity gives a separate test because the electric dipole reverses under inversion, while the magnetic dipole is unchanged.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The cosine changes sign, so the magnitudes of the two helicity amplitudes interchange. The total intensity stays fixed because it depends on <span class=\"fl-inline\">\\cos^2\\theta</span>. The right fraction becomes 0.10 and the left fraction 0.90.</p>"
+   },
+   {
+    "heading": "Self-check - Collecting a whole hemisphere",
+    "kind": "check",
+    "body": "<p>For the same prepared emitter, a detector covers the entire forward hemisphere with uniform efficiency and selects right helicity. What fraction of all forward photons passes the filter?</p>",
+    "answer": "<p>Weight by solid angle, so the integration variable is <span class=\"fl-inline\">u=\\cos\\theta</span> on <span class=\"fl-inline\">[0,1]</span>. Dropping common factors, the two integrated weights are</p><span class=\"fl-display\">\\int_0^1(1+u)^2\\,du=7/3,\\quad \\int_0^1(1-u)^2\\,du=1/3.</span><p>The right fraction is <span class=\"fl-inline\">7/(7+1)=7/8</span>. A detector aimed exactly forward would instead pass the full signal.</p>"
    }
   ]
  },
@@ -58,11 +64,11 @@ Feynman.add('3-18', 'lessons', [
     "body": "<p>How do absorption and re-emission amplitudes combine to predict polarization-dependent dipole scattering?</p>"
    },
    {
-    "body": "<p>Let the incident photon travel along <i>+z</i> with <b><i>ε</i></b><i><sub>in</sub>=x̂</i>. Observe the scattered photon in the <i>xz</i> plane along <span class=\"fl-inline\">\\hat{\\mathbf{k}}</span><i>'=(sinθ,0,cosθ)</i>. Its transverse analyzer basis is <b><i>ε</i></b><i><sub>∥</sub> =(cosθ,0,-sinθ)</i> in the scattering plane and <b><i>ε</i></b><i><sub>⊥</sub> =ŷ</i> perpendicular to it. Treat the scatterer as a <i>j=0</i> ground state excited virtually to <i>j=1</i>, then returned to <i>j=0</i>, retaining coherent intermediate magnetic components.</p><span class=\"fl-display\">A_{x\\to\\parallel}=ac\\boldsymbol\\varepsilon_\\parallel^*\\cdot \\hat{\\mathbf x}=ac\\cos \\theta ,\\quad A_{x\\to\\perp}=ac\\boldsymbol\\varepsilon_\\perp^*\\cdot \\hat{\\mathbf x}=0,\\quad I_{x\\to\\parallel}\\propto\\cos ^2\\theta</span>",
+    "body": "<p>Let the incident photon travel along <span class=\"fl-inline\">+z</span> with <span class=\"fl-inline\">\\boldsymbol\\epsilon_{\\rm in}=\\hat{\\mathbf x}</span>. In the scattering plane take <span class=\"fl-inline\">\\hat{\\mathbf k}'=(\\sin\\theta,0,\\cos\\theta)</span>. Two orthonormal analyzer vectors transverse to that direction are <span class=\"fl-inline\">\\boldsymbol\\epsilon_\\parallel=(\\cos\\theta,0,-\\sin\\theta)</span> and <span class=\"fl-inline\">\\boldsymbol\\epsilon_\\perp=\\hat{\\mathbf y}</span>.</p><p>For an isotropic dipole scatterer, a <span class=\"fl-inline\">j=0</span> ground state couples through a virtual <span class=\"fl-inline\">j=1</span> level and returns to <span class=\"fl-inline\">j=0</span>. The two polarization amplitudes share the same reduced factor <span class=\"fl-inline\">ac</span>.</p><span class=\"fl-display\">A_{x\\to\\parallel}=ac\\boldsymbol\\varepsilon_\\parallel^*\\cdot \\hat{\\mathbf x}=ac\\cos \\theta ,\\quad A_{x\\to\\perp}=ac\\boldsymbol\\varepsilon_\\perp^*\\cdot \\hat{\\mathbf x}=0,\\quad I_{x\\to\\parallel}\\propto\\cos ^2\\theta</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>In a circular basis, absorption and emission coefficients multiply and the compatible intermediate amplitudes add. Transforming to the declared transverse linear basis gives the equivalent dot-product rule <i>A ∝</i> <b><i>ε</i></b><i><sub>out</sub><sup>*</sup>·</i> <b><i>ε</i></b><i><sub>in</sub></i>. Thus the in-plane analyzer has amplitude <i>accosθ</i>, whereas the perpendicular analyzer receives two equal, opposite intermediate contributions and has zero amplitude. Squaring the surviving amplitude gives <i>cos<sup>2</sup>θ</i>. The zero is an amplitude cancellation, not a missing-energy paradox; other directions and polarizations carry the radiation.</p>",
+    "body": "<p>The incident <span class=\"fl-inline\">x</span> polarization excites an equal superposition of <span class=\"fl-inline\">\\mathbf e_\\pm=(\\hat{\\mathbf x}\\pm i\\hat{\\mathbf y})/\\sqrt2</span>. The two routes are indistinguishable in a specified output channel. Each brings an absorption coefficient <span class=\"fl-inline\">1/\\sqrt2</span> times its projection onto the outgoing analyzer.</p><span class=\"fl-display\">A_\\parallel=ac(\\cos\\theta/2+\\cos\\theta/2),</span><span class=\"fl-display\">A_\\perp=ac(i/2-i/2).</span><p>The perpendicular amplitudes cancel. The parallel ones give a rate proportional to <span class=\"fl-inline\">\\cos^2\\theta</span>. The same addition in a linear basis gives the shorter rule <span class=\"fl-inline\">A=ac\\,\\boldsymbol\\epsilon_{\\rm out}^*\\cdot\\boldsymbol\\epsilon_{\\rm in}</span>. Light can reach other directions even when the selected channel is dark.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,12 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>At <span class=\"fl-inline\">90^\\circ</span> the parallel amplitude vanishes and only the perpendicular component survives. The total is <span class=\"fl-inline\">1/2</span> in the chosen units, half of the forward intensity. The two independent incident polarizations have different radiation patterns in the selected plane.</p>"
+   },
+   {
+    "heading": "Self-check - Turning the incident polarization",
+    "kind": "check",
+    "body": "<p>At <span class=\"fl-inline\">\\theta=60^\\circ</span>, rotate the incident linear polarization from <span class=\"fl-inline\">x</span> toward <span class=\"fl-inline\">y</span> by <span class=\"fl-inline\">45^\\circ</span>. What are the parallel and perpendicular intensities in units of <span class=\"fl-inline\">|ac|^2</span>? What if the perpendicular output is blocked?</p>",
+    "answer": "<p>The incident vector is <span class=\"fl-inline\">(\\hat{\\mathbf x}+\\hat{\\mathbf y})/\\sqrt2</span>. The two analyzer projections are <span class=\"fl-inline\">\\cos60^\\circ/\\sqrt2</span> and <span class=\"fl-inline\">1/\\sqrt2</span>. Squaring gives <span class=\"fl-inline\">1/8</span> and <span class=\"fl-inline\">1/2</span>. The total is <span class=\"fl-inline\">5/8</span>. Blocking the perpendicular output leaves <span class=\"fl-inline\">1/8</span>, one-fifth of that total.</p>"
    }
   ]
  },
@@ -108,11 +120,11 @@ Feynman.add('3-18', 'lessons', [
     "body": "<p>Why does singlet positronium decay to two photons with entangled polarizations while triplet positronium requires at least three photons?</p>"
    },
    {
-    "body": "<p>Work in the positronium rest frame with photon 1 along <i>+z</i> and photon 2 along <i>-z</i>. Helicity labels are defined along their respective momenta. For laboratory linear-analyzer angles <i>α,β</i>, declare <i>|α</i>⟩<i><sub>1</sub>=(e<sup>−iα</sup>|R</i>⟩<i><sub>1</sub>+e<sup>iα</sup>|L</i>⟩<i><sub>1</sub>)/√(2)</i> and <i>|β</i>⟩<i><sub>2</sub>=(e<sup>iβ</sup>|R</i>⟩<i><sub>2</sub>+e<sup>−iβ</sup>|L</i>⟩<i><sub>2</sub>)/√(2)</i>; the opposite phases account for the counterpropagating local axes.</p><span class=\"fl-display\">|\\Psi_{2\\gamma }\\rangle =\\frac{|RR\\rangle -|LL\\rangle }{\\sqrt2},\\quad P_\\mathrm{same}(\\alpha ,\\beta )=\\sin ^2(\\alpha -\\beta ),\\quad P_\\mathrm{crossed}(\\alpha ,\\beta )=\\cos ^2(\\alpha -\\beta )</span>",
+    "body": "<p>Work in the positronium rest frame with photon 1 along <span class=\"fl-inline\">+z</span> and photon 2 along <span class=\"fl-inline\">-z</span>. Define helicity along each momentum. Laboratory linear analyzers at angles <span class=\"fl-inline\">\\alpha,\\beta</span> then have opposite phase conventions in their local circular bases.</p><span class=\"fl-display\">|\\alpha\\rangle_1=(e^{-i\\alpha}|R\\rangle_1+e^{i\\alpha}|L\\rangle_1)/\\sqrt2</span><span class=\"fl-display\">|\\beta\\rangle_2=(e^{i\\beta}|R\\rangle_2+e^{-i\\beta}|L\\rangle_2)/\\sqrt2</span><p>The spin singlet produces the following two-photon state and joint probabilities, where each total includes both output pairs of the specified type.</p><span class=\"fl-display\">|\\Psi_{2\\gamma }\\rangle =\\frac{|RR\\rangle -|LL\\rangle }{\\sqrt2},\\quad P_\\mathrm{same}(\\alpha ,\\beta )=\\sin ^2(\\alpha -\\beta ),\\quad P_\\mathrm{crossed}(\\alpha ,\\beta )=\\cos ^2(\\alpha -\\beta )</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>For total spin zero, rotational invariance and the annihilation amplitudes produce the normalized coherent difference of equal-helicity labels relative to each photon momentum. With <i>|α<sub>⊥</sub></i> ⟩<i><sub>1</sub>=(e<sup>−iα</sup>|R</i>⟩<i><sub>1</sub>-e<sup>iα</sup>|L</i>⟩<i><sub>1</sub>)/√(2)</i> and the analogous oppositely phased photon-2 state, each same-label joint outcome has probability <i>sin<sup>2</sup>(α-β)/2</i>, and each crossed-label outcome has probability <i>cos<sup>2</sup>(α-β)/2</i>. Thus equal analyzer axes give perfectly orthogonal output labels. Tracing either photon gives <i>I/2</i>, so every local analyzer transmits with probability one-half independent of the remote setting. For an initial triplet, a <i>180<sup>°</sup></i> rotation and interchange of the identical photons impose incompatible signs on a two-photon amplitude; Bose symmetry forces it to vanish. Three photons avoid that restriction.</p>",
+    "body": "<p>Equal helicities on the opposite beams give zero net axial projection. For the singlet the annihilation amplitudes select the coherent difference of <span class=\"fl-inline\">RR</span> and <span class=\"fl-inline\">LL</span>. Label the two analyzer ports <span class=\"fl-inline\">s,t=\\pm1</span>, putting a minus sign on the <span class=\"fl-inline\">L</span> term for each orthogonal port. Projecting with the two bras gives, for <span class=\"fl-inline\">\\delta=\\alpha-\\beta</span>,</p><span class=\"fl-display\">A_{st}=\\frac{e^{i\\delta}-st\\,e^{-i\\delta}}{2\\sqrt2}.</span><p>For <span class=\"fl-inline\">st=1</span> the exponentials subtract and each port pair has probability <span class=\"fl-inline\">\\sin^2\\delta/2</span>. For <span class=\"fl-inline\">st=-1</span> they add, giving <span class=\"fl-inline\">\\cos^2\\delta/2</span> each. Either port on one side alone has probability <span class=\"fl-inline\">1/2</span> after summing over its partner, in agreement with the reduced state <span class=\"fl-inline\">I/2</span>.</p><p>For a spin-one triplet, opposite local helicities would require <span class=\"fl-inline\">|M|=2</span>. Equal ones would require <span class=\"fl-inline\">M=0</span>, whose triplet amplitude changes sign under a transverse half-turn that simply exchanges the two identical photons. Bose symmetry forces that amplitude to vanish. Three photons avoid this two-body constraint.</p>",
     "heading": "Derivation"
    },
    {
@@ -146,6 +158,12 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The angular difference is zero, so the matching combinations disappear. Each crossed combination now has 1200 expected pairs. Summing either local positive result over the other station still gives 1200 detections. Only the joint distribution changes.</p>"
+   },
+   {
+    "heading": "Self-check - Losing coherence in some pairs",
+    "kind": "check",
+    "body": "<p>Suppose three-quarters of the pairs retain the singlet correlation and the rest form an equal incoherent mixture of <span class=\"fl-inline\">RR</span> and <span class=\"fl-inline\">LL</span>. What fraction gives matching labels at equal linear analyzer angles? Do the single counts change?</p>",
+    "answer": "<p>At equal angles the pure state contributes no matching pairs. Each circular product in the mixture gives two independent fair linear outcomes, so half the mixed pairs match. The overall probability is <span class=\"fl-inline\">(1/4)(1/2)=1/8</span>. Each local port still receives half the photons.</p>"
    }
   ]
  },
