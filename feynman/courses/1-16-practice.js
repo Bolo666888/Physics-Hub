@@ -226,7 +226,8 @@ Feynman.add('1-16', 'practice', {
     "<i>2m</i>",
     "<i>2γ<sub>u</sub>m</i>",
     "<i>γ<sub>u</sub>m</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
@@ -237,7 +238,8 @@ Feynman.add('1-16', 'practice', {
     "Mass becomes a tensor.",
     "The velocity dependence of <i>γ</i> affects longitudinal and transverse changes differently.",
     "Newton's third law forbids parallel vectors."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
@@ -270,7 +272,8 @@ Feynman.add('1-16', 'practice', {
     "<i>(3)/(8)mv<sup>4</sup>/c<sup>2</sup></i>",
     "<i>mv<sup>3</sup>/c</i>",
     "<i>-(1)/(8)mv<sup>4</sup>/c<sup>2</sup></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
@@ -292,7 +295,8 @@ Feynman.add('1-16', 'practice', {
     "<i>0.75c</i>",
     "<i>0.80c</i>",
     "<i>1.25c</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",
@@ -314,7 +318,8 @@ Feynman.add('1-16', 'practice', {
     "<i>E'=γ<sub>v</sub>(E+vp<sub>x</sub>)</i>",
     "<i>E'=γ<sub>v</sub>(E-vp<sub>x</sub>)</i>",
     "<i>E'=E/γ<sub>v</sub></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-29",
@@ -325,7 +330,8 @@ Feynman.add('1-16', 'practice', {
     "<i>V=P<sub>x</sub>/E</i>",
     "<i>V=c<sup>2</sup>P<sub>x</sub>/E</i>",
     "<i>V=E/(cP<sub>x</sub>)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
@@ -358,7 +364,8 @@ Feynman.add('1-16', 'practice', {
     "<i>s=(E<sub>b</sub>+mc<sup>2</sup>)<sup>2</sup>/c<sup>4</sup></i>",
     "<i>s=2mE<sub>b</sub>/c<sup>2</sup></i> with no rest-mass terms",
     "<i>s=2m<sup>2</sup>+2mE<sub>b</sub>/c<sup>2</sup></i>, where <i>s</i> has units of mass squared"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
@@ -369,7 +376,8 @@ Feynman.add('1-16', 'practice', {
     "<i>135 MeV</i>",
     "<i>73 MeV</i>",
     "<i>1.22 GeV</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
@@ -457,7 +465,8 @@ Feynman.add('1-16', 'practice', {
     "<i>M<sup>2</sup>c<sup>4</sup>=2E<sub>1</sub>E<sub>2</sub>(1-cosθ)</i>",
     "<i>M<sup>2</sup>c<sup>4</sup>=(E<sub>1</sub>+E<sub>2</sub>)<sup>2</sup></i> for every angle",
     "<i>M=0</i> because each photon is massless"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",

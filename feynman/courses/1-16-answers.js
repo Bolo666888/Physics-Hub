@@ -192,7 +192,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 8,
-  "why": "<p>In the center-of-momentum frame, total momentum is zero and total energy is <i>2γ<sub>u</sub>mc<sup>2</sup></i>, so <i>M=E<sub>tot</sub>/c<sup>2</sup>=2γ<sub>u</sub>m</i>.</p><p><b>Diagnostic note.</b> System invariant mass includes all energy measured in the system's center-of-momentum frame, not merely the sum of constituent masses.</p>",
+  "why": "<p>In the initial center-of-momentum frame the particles have cancelling momenta. With no escaping energy, the composite rests in this frame and retains both particles' total energy.</p><span class=\"fl-display\">Mc^2=2\\gamma_u mc^2</span><span class=\"fl-display\">M=2\\gamma_u m.</span><p>The difference from <span class=\"fl-inline\">2m</span> is the incident kinetic energy divided by <span class=\"fl-inline\">c^2</span>, now stored internally.</p>",
   "other": {
    "A": "<p>Internal motion raises rather than lowers the closed system's invariant mass.</p>",
    "B": "<p><i>2m</i> omits the initial kinetic energy retained as internal energy.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Differentiating <i>γ m</i><b><i>v</i></b> gives <i>F<sub>∥</sub>=γ<sup>3</sup>ma<sub>∥</sub></i> and <i>F<sub>⊥</sub>=γ ma<sub>⊥</sub></i>, so direction changes need not track acceleration as in Newtonian mechanics.</p><p><b>Diagnostic note.</b> The safest relativistic statement is <b><i>F</i></b><i>=d</i><b><i>p</i></b><i>/dt</i>; avoid assuming the Newtonian shortcut <b><i>F</i></b><i>=m</i><b><i>a</i></b>.</p>",
+  "why": "<p>Differentiating <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v</span> adds a term parallel to <span class=\"fl-inline\">\\mathbf v</span> whenever the speed changes. Resolving the acceleration into components along and across the velocity gives</p><span class=\"fl-display\">F_\\parallel=\\gamma^3ma_\\parallel</span><span class=\"fl-display\">F_\\perp=\\gamma ma_\\perp.</span><p>For a mixture of the two components the unequal factors change the direction of the resultant.</p>",
   "other": {
    "A": "<p>Momentum is a vector and retains a definite direction.</p>",
    "B": "<p>Invariant mass remains a scalar; no mass tensor is required.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-24": {
   "answer": "B",
   "page": 9,
-  "why": "<p><i>γ=1+(1)/(2)β<sup>2</sup>+(3)/(8)β<sup>4</sup>+·s</i>, so <i>K=(1)/(2)mv<sup>2</sup>+(3)/(8)mv<sup>4</sup>/c<sup>2</sup>+·s</i>.</p><p><b>Diagnostic note.</b> Symmetry under <b><i>v</i></b><i>→-</i><b><i>v</i></b> requires energy to contain even powers of speed.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">\\beta=v/c</span> in <span class=\"fl-inline\">K=(\\gamma-1)mc^2</span>. Expanding the inverse square root through fourth order gives</p><span class=\"fl-display\">\\gamma=1+\\tfrac12\\beta^2+\\tfrac38\\beta^4+\\cdots</span><span class=\"fl-display\">K=\\tfrac12 mv^2+\\tfrac38\\frac{mv^4}{c^2}+\\cdots.</span><p>The correction is positive and its ratio to the leading term is <span class=\"fl-inline\">3\\beta^2/4</span>.</p>",
   "other": {
    "A": "<p>The coefficient is not <i>1/2</i>; it comes from the second nonconstant term in the binomial expansion.</p>",
    "C": "<p>This odd power would not be invariant under reversing the velocity direction.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Since <b><i>p</i></b><i>=(E/c<sup>2</sup>)</i><b><i>v</i></b>, <i>β=pc/E=4.00/5.00=0.80</i>.</p><p><b>Diagnostic note.</b> The invariant mass would be <i>mc<sup>2</sup>=√(E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>)=3.00 GeV</i>, consistent with <i>γ=E/(mc<sup>2</sup>)=5/3</i>.</p>",
+  "why": "<p>The relations <span class=\"fl-inline\">p=\\gamma mv</span> and <span class=\"fl-inline\">E=\\gamma mc^2</span> share the same factor of <span class=\"fl-inline\">\\gamma m</span>. Dividing cancels both unknowns.</p><span class=\"fl-display\">\\frac vc=\\frac{pc}{E}</span><span class=\"fl-display\">=\\frac{4.00\\,\\mathrm{GeV}}{5.00\\,\\mathrm{GeV}}=0.80.</span><p>The invariant rest energy is <span class=\"fl-inline\">3.00\\,\\mathrm{GeV}</span>, which also gives <span class=\"fl-inline\">\\gamma=5/3</span> and the same speed.</p>",
   "other": {
    "A": "<p>This is smaller than the ratio <i>pc/E</i> and may result from using <i>mc<sup>2</sup>/E</i> instead.</p>",
    "B": "<p>It resembles a difference or squared-ratio error.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-28": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Four-momentum transforms like any four-vector: <i>E'=γ<sub>v</sub>(E-vp<sub>x</sub>)</i>.</p><p><b>Diagnostic note.</b> For a photon moving along <i>+x</i>, this expression gives the longitudinal Doppler factor; for one moving along <i>-x</i>, the sign reverses.</p>",
+  "why": "<p>The time component of four-momentum is <span class=\"fl-inline\">E/c</span>. A boost from the lab into the frame moving at <span class=\"fl-inline\">+v</span> mixes it with <span class=\"fl-inline\">p_x</span>.</p><span class=\"fl-display\">\\frac{E'}c=\\gamma_v\\left(\\frac Ec-\\frac vc p_x\\right)</span><span class=\"fl-display\">E'=\\gamma_v(E-vp_x).</span><p>For a forward photon <span class=\"fl-inline\">p_x=E/c</span>, so an observer moving after it measures a lower energy.</p>",
   "other": {
    "A": "<p>It includes the relativity-of-simultaneity mixing but omits the Lorentz factor.</p>",
    "B": "<p>The plus sign belongs to the inverse transformation or an oppositely directed boost.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-29": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Setting <i>P'<sub>x</sub>=γ<sub>V</sub>(P<sub>x</sub>-VE/c<sup>2</sup>)=0</i> gives <i>V=c<sup>2</sup>P<sub>x</sub>/E</i>.</p><p><b>Diagnostic note.</b> A center-of-momentum rest frame exists for a timelike total four-momentum. A single photon has no such inertial rest frame.</p>",
+  "why": "<p>The center-of-momentum frame has zero total spatial momentum. For a system with momentum along <span class=\"fl-inline\">x</span>, set the transformed component to zero.</p><span class=\"fl-display\">P'_x=\\gamma_V(P_x-VE/c^2)=0</span><span class=\"fl-display\">V=\\frac{c^2P_x}{E}.</span><p>A timelike total four-momentum gives <span class=\"fl-inline\">|V|&lt;c</span>. A single photon would require <span class=\"fl-inline\">|V|=c</span> and thus has no inertial rest frame.</p>",
   "other": {
    "A": "<p>This is essentially the reciprocal and can exceed <i>c</i>.</p>",
    "B": "<p>It lacks the <i>c<sup>2</sup></i> needed both dimensionally and physically.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-32": {
   "answer": "D",
   "page": 11,
-  "why": "<p>With target four-momentum <i>(mc,</i><b><i>0</i></b><i>)</i>, <i>(P<sub>b</sub>+P<sub>t</sub>)<sup>2</sup>=2m<sup>2</sup>+2mE<sub>b</sub>/c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> If one defines <i>s</i> in energy-squared units instead, multiply the displayed mass-squared formula by <i>c<sup>4</sup></i>. State the convention explicitly.</p>",
+  "why": "<p>The stationary target adds rest energy <span class=\"fl-inline\">mc^2</span> and no spatial momentum. Use mass-squared units for <span class=\"fl-inline\">s</span> and expand the total four-momentum norm.</p><span class=\"fl-display\">sc^4=(E_b+mc^2)^2-p_b^2c^2.</span><p>Since <span class=\"fl-inline\">E_b^2-p_b^2c^2=m^2c^4</span>, the beam and target each contribute one rest-mass term.</p><span class=\"fl-display\">s=2m^2+\\frac{2mE_b}{c^2}.</span>",
   "other": {
    "A": "<p>It ignores the target four-momentum and is not the squared total invariant mass.</p>",
    "B": "<p>Squaring total laboratory energy omits subtraction of the beam momentum.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Threshold satisfies <i>2m<sub>p</sub><sup>2</sup>+2m<sub>p</sub>E<sub>b</sub>/c<sup>2</sup>=(2m<sub>p</sub>+m<sub>π</sub>)<sup>2</sup></i>, giving <i>K<sub>b</sub>=2m<sub>π</sub> c<sup>2</sup>+m<sub>π</sub><sup>2</sup>c<sup>2</sup>/(2m<sub>p</sub>)≈280 MeV</i>.</p><p><b>Diagnostic note.</b> At threshold all final products are mutually at rest in their center-of-momentum frame, but that frame moves in the laboratory.</p>",
+  "why": "<p>In the center-of-momentum frame, the threshold products have no relative motion. Write <span class=\"fl-inline\">P=m_pc^2</span>, <span class=\"fl-inline\">Q=m_{\\pi^0}c^2</span> and <span class=\"fl-inline\">E_b=P+K_b</span>. The squared invariant energy satisfies</p><span class=\"fl-display\">2P^2+2PE_b=(2P+Q)^2</span><span class=\"fl-display\">K_b=2Q+\\frac{Q^2}{2P}.</span><p>With <span class=\"fl-inline\">P=938.3\\,\\mathrm{MeV}</span> and <span class=\"fl-inline\">Q=135.0\\,\\mathrm{MeV}</span> this gives <span class=\"fl-inline\">279.7\\,\\mathrm{MeV}</span>. The outgoing particles also carry the initial lab momentum, so the pion's rest energy alone is insufficient.</p>",
   "other": {
    "B": "<p>The pion rest energy alone ignores the momentum that final products must collectively carry.</p>",
    "C": "<p>This underestimates even one pion rest energy.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 13,
-  "why": "<p><i>M<sup>2</sup>c<sup>4</sup>=(p<sub>1</sub>+p<sub>2</sub>)<sup>2</sup>c<sup>2</sup>=2E<sub>1</sub>E<sub>2</sub>(1-cosθ)</i>.</p><p><b>Diagnostic note.</b> Parallel photons have zero system mass; head-on photons maximize invariant mass for fixed energies.</p>",
+  "why": "<p>Add the photon energies and momentum vectors. With <span class=\"fl-inline\">p_i c=E_i</span>, the cross term in the squared momentum contains the angle between the rays.</p><span class=\"fl-display\">c^2|\\mathbf p_1+\\mathbf p_2|^2</span><span class=\"fl-display\">=E_1^2+E_2^2+2E_1E_2\\cos\\theta.</span><p>Subtract this from <span class=\"fl-inline\">(E_1+E_2)^2</span> to obtain</p><span class=\"fl-display\">M^2c^4=2E_1E_2(1-\\cos\\theta).</span><p>Parallel rays give zero invariant mass. At fixed energies the head-on geometry gives the largest mass.</p>",
   "other": {
    "A": "<p>It misses the factor of two from expanding the squared sum of two null four-momenta.</p>",
    "C": "<p>This holds only for equal and opposite photon momenta, and even then requires the energy relation.</p>",
