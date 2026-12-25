@@ -2,7 +2,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 5,
-  "why": "<p>It relates stated feed current to real power carried away in electromagnetic fields: <i>P<sub>rad</sub>=I<sub>rms</sub><sup>2</sup>R<sub>rad</sub></i>.</p>",
+  "why": "<p>Surround the antenna with a large sphere. The average outward energy flux integrated over that sphere is the radiated power. A resistor drawing the same power at the stated feed current would have value</p><span class=\"fl-display\">R_{\\rm rad}=\\frac{P_{\\rm rad}}{I_{\\rm rms}^2}.</span><p>Feed heating is accounted for separately. Even a perfectly conducting antenna can carry power out to the sphere.</p>",
   "other": {
    "A": "<p>Metal heating is represented by ohmic loss resistance. Radiation resistance remains possible even when conductor heating is negligible.</p>",
    "B": "<p>Reactive energy is stored and returned during a cycle, producing reactance rather than a net real-power resistance.</p>",
@@ -12,7 +12,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Peak <i>2.00 A</i> means <i>I<sub>rms</sub>=2/√(2)</i>. Thus <i>P=(2.00<sup>2</sup>/2)(50.0)=100 W</i>.</p>",
+  "why": "<p>The feed current is sinusoidal, so the mean of its square is half the square of the peak. Using the resistance referred to this feed point gives</p><span class=\"fl-display\">P_{\\rm rad}=\\frac{I_0^2}{2}R_{\\rm rad}</span><span class=\"fl-display\">=\\frac{(2.00\\,\\mathrm A)^2}{2}(50.0\\,\\Omega)</span><span class=\"fl-display\">=100\\,\\mathrm W.</span>",
   "other": {
    "B": "<p>This inserts peak current into an rms power formula and therefore doubles the correct average power.</p>",
    "C": "<p>Fifty watts would require rms current <i>1.00 A</i>, whereas the stated peak corresponds to <i>1.414 A</i> rms.</p>",
@@ -22,7 +22,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-03": {
   "answer": "D",
   "page": 5,
-  "why": "<p><i>η=30/(30+10)=0.75</i>. Three quarters of accepted real power is represented by radiation resistance.</p>",
+  "why": "<p>Both resistances carry the same rms current. Divide the radiated power by the total real power accepted at the feed and cancel that common current squared.</p><span class=\"fl-display\">\\eta=\\frac{R_{\\rm rad}}{R_{\\rm rad}+R_{\\rm loss}}</span><span class=\"fl-display\">=\\frac{30}{30+10}=0.75.</span><p>Of every four joules accepted, three go into radiation and one is dissipated.</p>",
   "other": {
    "A": "<p>Twenty-five percent is the loss fraction <i>10/(30+10)</i>, not the fraction delivered to radiation.</p>",
    "B": "<p>One third is <i>R<sub>loss</sub>/R<sub>rad</sub></i>, which is not the efficiency definition in this series model.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-04": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Ideal inductive or capacitive reactance alternately stores and returns energy, yielding zero average power over a complete sinusoidal cycle.</p>",
+  "why": "<p>The voltage across a pure reactance leads or lags the current by a quarter cycle. With rms values the mean power is <span class=\"fl-inline\">VI\\cos\\phi</span>, and <span class=\"fl-inline\">\\cos(\\pm\\pi/2)=0</span>. Energy stored in the field during one part of the cycle is returned later.</p>",
   "other": {
    "A": "<p>Radiation resistance consumes average feed power by transferring it into outward fields, so it is not purely energy-storing.</p>",
    "C": "<p>Ohmic resistance transfers electrical energy into heat and therefore has positive average dissipation.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 6,
-  "why": "<p>A vacuum plane wave has <i>mean(S)=cε<sub>0</sub>E<sub>rms</sub><sup>2</sup>=E<sub>rms</sub><sup>2</sup>/Z<sub>0</sub></i>.</p>",
+  "why": "<p>In a vacuum plane wave <span class=\"fl-inline\">B=E/c</span> and the two fields reach their maxima together. Use <span class=\"fl-inline\">\\mu_0\\epsilon_0 c^2=1</span> in the Poynting flux.</p><span class=\"fl-display\">\\langle S\\rangle=\\frac{\\langle E^2\\rangle}{\\mu_0 c}</span><span class=\"fl-display\">=\\epsilon_0 c E_{\\rm rms}^2=\\frac{E_{\\rm rms}^2}{Z_0}.</span><p>The rms field already includes the cycle average.</p>",
   "other": {
    "B": "<p>Dividing by <i>c</i> produces the wrong dimensions and scale for power per area.</p>",
    "C": "<p>Irradiance is quadratic rather than linear in field. The extra coefficient does not repair that error.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-06": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Circumference <i>2π rsinθ</i> times polar width <i>r dθ</i> gives <i>2π r<sup>2</sup>sinθ dθ</i>.</p>",
+  "why": "<p>The circle at polar angle <span class=\"fl-inline\">\\theta</span> has radius <span class=\"fl-inline\">r\\sin\\theta</span>. Multiply its circumference by the meridional arc length <span class=\"fl-inline\">r\\,d\\theta</span> across the band.</p><span class=\"fl-display\">dA=2\\pi r^2\\sin\\theta\\,d\\theta.</span><p>Integrating from pole to pole recovers <span class=\"fl-inline\">4\\pi r^2</span>.</p>",
   "other": {
    "A": "<p>This expression has only one power of radius and omits the band's width <i>r dθ</i>.</p>",
    "B": "<p><i>4π r<sup>2</sup></i> is the whole sphere area; multiplying by <i>dθ</i> does not create equal-area polar bands.</p>",
@@ -62,7 +62,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-07": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Flux contributes <i>sin<sup>2</sup>θ</i>, while spherical area contributes <i>sinθ</i>, producing <i>sin<sup>3</sup>θ</i>.</p>",
+  "why": "<p>The dipole pattern weights each unit area by <span class=\"fl-inline\">\\sin^2\\theta</span>. The band at that angle supplies one more factor of <span class=\"fl-inline\">\\sin\\theta</span> through its circumference. The resulting polar integral is</p><span class=\"fl-display\">\\int_0^\\pi\\sin^3\\theta\\,d\\theta</span><span class=\"fl-display\">=\\int_{-1}^{1}(1-u^2)\\,du=\\frac43,</span><p>where <span class=\"fl-inline\">u=\\cos\\theta</span>. The azimuthal integral supplies a separate factor of <span class=\"fl-inline\">2\\pi</span>.</p>",
   "other": {
    "A": "<p>This includes only the spherical area factor and omits the radiation pattern's <i>sin<sup>2</sup>θ</i>.</p>",
    "C": "<p>Dipole radiation is maximal rather than minimal at <i>θ=90°</i>, so <i>cos<sup>2</sup>θ</i> has the wrong pattern.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Harmonic average power is proportional to <i>ω<sup>4</sup>x<sub>0</sub><sup>2</sup></i>; doubling frequency gives <i>2<sup>4</sup>=16</i>.</p>",
+  "why": "<p>For <span class=\"fl-inline\">x=x_0\\cos\\omega t</span> the acceleration is <span class=\"fl-inline\">-\\omega^2 x</span>. The Larmor power is proportional to its square, so</p><span class=\"fl-display\">\\langle P\\rangle\\propto\\frac{\\omega^4 x_0^2}{2}.</span><p>Doubling frequency at fixed displacement multiplies the acceleration amplitude by four and the mean radiated power by sixteen.</p>",
   "other": {
    "A": "<p>Four is the field-amplitude factor because acceleration amplitude scales as <i>ω<sup>2</sup></i>, not the power factor.</p>",
    "C": "<p>This assumes linear frequency dependence and ignores both differentiation and field squaring.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The historical shorthand is <i>e<sub>hist</sub><sup>2</sup>=q<sub>e</sub><sup>2</sup>/(4πε<sub>0</sub>)</i>; it must not be confused with coulomb charge squared alone.</p>",
+  "why": "<p>Compare the Coulomb energy of two like charges a distance <span class=\"fl-inline\">r</span> apart in the two notations.</p><span class=\"fl-display\">\\frac{e_{\\rm hist}^2}{r}=\\frac{q_e^2}{4\\pi\\epsilon_0 r}.</span><p>Thus <span class=\"fl-inline\">e_{\\rm hist}^2</span> contains the electrostatic constant. Its SI dimensions are energy times length, which also makes the combination <span class=\"fl-inline\">e_{\\rm hist}^2/(m_ec^2)</span> a length.</p>",
   "other": {
    "A": "<p>Multiplication by <i>ε<sub>0</sub></i> has the wrong historical conversion and dimensions.</p>",
    "B": "<p>The abbreviation contains charge squared, not charge, and therefore cannot be this expression.</p>",

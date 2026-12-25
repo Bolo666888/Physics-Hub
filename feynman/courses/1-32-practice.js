@@ -9,18 +9,20 @@ Feynman.add('1-32', 'practice', {
     "Reactive energy stored near its feed",
     "A literal resistor placed at its tip",
     "Real feed power carried away by electromagnetic radiation"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>An antenna has <i>R<sub>rad</sub>=50.0 Ω</i> and peak feed current <i>I<sub>0</sub>=2.00 A</i>. Its average radiated power is</p>",
+   "prompt": "<p>An antenna has radiation resistance <span class=\"fl-inline\">R_{\\rm rad}=50.0\\,\\Omega</span> and a sinusoidal feed current of peak value <span class=\"fl-inline\">I_0=2.00\\,\\mathrm A</span>. Its average radiated power is</p>",
    "choices": [
     "<i>100 W</i>.",
     "<i>200 W</i>.",
     "<i>50.0 W</i>.",
     "<i>25.0 W</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-32', 'practice', {
     "<i>33%</i>.",
     "<i>67%</i>.",
     "<i>75%</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('1-32', 'practice', {
     "Reactance",
     "Ohmic resistance",
     "Dielectric loss resistance"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>For a vacuum sinusoid with rms electric field <i>E<sub>rms</sub></i>, average irradiance is</p>",
+   "prompt": "<p>For a sinusoidal plane wave in vacuum with rms electric field <span class=\"fl-inline\">E_{\\rm rms}</span>, average irradiance is</p>",
    "choices": [
     "<i>cε<sub>0</sub>E<sub>rms</sub><sup>2</sup></i>.",
     "<i>ε<sub>0</sub>E<sub>rms</sub>/c</i>.",
     "<i>2cε<sub>0</sub>E<sub>rms</sub></i>.",
     "<i>E<sub>rms</sub><sup>2</sup>c/ε<sub>0</sub></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-32', 'practice', {
     "<i>4π r<sup>2</sup> dθ</i>",
     "<i>2π r<sup>2</sup>sinθ dθ</i>",
     "<i>r<sup>2</sup>cosθ dθ</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('1-32', 'practice', {
     "<i>sin<sup>3</sup>θ</i>",
     "<i>cos<sup>2</sup>θ</i>",
     "<i>sin<sup>4</sup>θ</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -97,7 +104,8 @@ Feynman.add('1-32', 'practice', {
     "<i>16</i>.",
     "<i>2</i>.",
     "<i>8</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +116,8 @@ Feynman.add('1-32', 'practice', {
     "<i>q<sub>e</sub>/(4πε<sub>0</sub>)</i>.",
     "<i>4πε<sub>0</sub>q<sub>e</sub><sup>2</sup></i>.",
     "<i>q<sub>e</sub><sup>2</sup>/(4πε<sub>0</sub>)</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
