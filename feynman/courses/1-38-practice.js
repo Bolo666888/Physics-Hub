@@ -405,7 +405,8 @@ Feynman.add('1-38', 'practice', {
     "It is meaningless solely because no meter reads it directly.",
     "It is a visible material fluid.",
     "It may be changed arbitrarily without affecting predictions."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-35",
@@ -416,7 +417,8 @@ Feynman.add('1-38', 'practice', {
     "Repeated identical preparations yield testable outcome frequencies.",
     "Every outcome is caused by human attention.",
     "Conservation laws are abandoned."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
@@ -427,18 +429,20 @@ Feynman.add('1-38', 'practice', {
     "Calculating a slit diffraction distribution.",
     "Testing line frequencies over many atoms.",
     "Estimating when a classical trajectory is adequate."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>A classical trajectory usually becomes an excellent approximation when</p>",
+   "prompt": "<p>For a localized packet in a smoothly varying force field, when is a classical trajectory usually a good approximation over the observation time?</p>",
    "choices": [
     "The object has exactly zero uncertainty by law.",
-    "Relevant actions are large compared with ℏ and coherence is unobservably fine.",
+    "The packet remains narrow on the relevant scales, actions are large compared with <span class=\"fl-inline\">\\hbar</span>, and interference is negligible in the measurement.",
     "Planck's constant changes with mass.",
     "Probability amplitudes stop evolving."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-38",
@@ -449,7 +453,8 @@ Feynman.add('1-38', 'practice', {
     "Position and momentum simultaneously with zero spread",
     "Every noncommuting observable",
     "A hidden classical orbit phase required by the theory"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
@@ -460,7 +465,8 @@ Feynman.add('1-38', 'practice', {
     "Unit momentum at every point.",
     "Zero phase everywhere.",
     "One joule of total energy."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-40",
@@ -471,18 +477,20 @@ Feynman.add('1-38', 'practice', {
     "The particle charge.",
     "No position probabilities or other isolated-state observables.",
     "The normalization from one to zero."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>Which quantity is directly responsible for interference between alternatives?</p>",
+   "prompt": "<p>For two coherent nonzero amplitudes of fixed magnitude leading to the same final state, what controls the sign of their interference term?</p>",
    "choices": [
     "Their identical classical labels alone.",
     "The observer's preferred coordinate units.",
     "Their relative complex phase.",
     "A probability that is added after squaring."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-42",
@@ -493,7 +501,8 @@ Feynman.add('1-38', 'practice', {
     "Each electron is a classical wave of charge spread permanently over the screen.",
     "Interference requires electrons to arrive in pairs.",
     "The pattern contradicts probability theory."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-43",

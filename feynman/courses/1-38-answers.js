@@ -332,47 +332,92 @@ Feynman.add('1-38', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Indirectly inferred theoretical constructs are standard when they support coherent quantitative predictions. The decisive diagnostic is this: observability of consequences matters more than direct meter labels.</p>"
+  "why": "<p>A theory can specify an intermediate quantity through observable consequences. For instance, evolve a proposed wave function through a pair of slits and calculate the probability in each detector bin. Repeated measurements can test the predicted positions and contrasts of the fringes.</p>",
+  "other": {
+   "B": "<p>A quantity can be inferred from many measurements or tested through its consequences without a single direct reading.</p>",
+   "C": "<p>A wave function can be complex and supplies amplitudes for outcomes. A visible fluid would imply additional material properties.</p>",
+   "D": "<p>Changing relative phases can move an interference maximum to a minimum.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Quantum mechanics predicts probability distributions and correlations even when one outcome is not certain. The decisive diagnostic is this: statistical prediction is not absence of prediction.</p>"
+  "why": "<p>If a preparation predicts probability <span class=\"fl-inline\">p</span> for a specified outcome, then <span class=\"fl-inline\">N</span> independent trials give an expected count <span class=\"fl-inline\">Np</span>. The standard deviation is</p><span class=\"fl-display\">\\sigma_N=\\sqrt{Np(1-p)}.</span><p>For <span class=\"fl-inline\">p=0.25</span> and <span class=\"fl-inline\">N=400</span>, one expects <span class=\"fl-inline\">100</span> counts with a spread of about <span class=\"fl-inline\">8.7</span>. These numbers can be checked experimentally.</p>",
+  "other": {
+   "A": "<p>Both the mean count and the fluctuations are quantitative predictions.</p>",
+   "C": "<p>A counter can store the outcomes without a person present.</p>",
+   "D": "<p>Conservation laws restrict which final states are possible, even when several allowed outcomes have nonzero probability.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Concepts should remain tied to defined physical preparations, observables, and scales. The decisive diagnostic is this: avoid exporting technical principles as free metaphors.</p>"
+  "why": "<p>In <span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar/2</span> the two widths refer to measured distributions for a specified state. Ordinary indecision supplies neither a pair of such observables nor a prediction for their statistics.</p>",
+  "other": {
+   "B": "<p>The slit width and far-field distribution provide concrete preparation and measurement scales.</p>",
+   "C": "<p>A spectrum gives measurable frequencies and widths against which a model can be tested.</p>",
+   "D": "<p>Comparing packet spreads with relevant distances and momenta is a physical way to assess trajectory accuracy.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 24,
-  "why": "<p>Coarse resolution and decoherence suppress accessible interference while narrow packets can follow classical equations approximately. The decisive diagnostic is this: the classical limit is approximate and scale dependent.</p><p>This identifies a uniquely best response under the assumptions in the stem and also supplies a reusable check for related calculations.</p>"
+  "why": "<p>A narrow packet in a slowly varying force field can follow the classical trajectory over the observation time. Large action compared with <span class=\"fl-inline\">\\hbar</span> can put interference features below the detector’s resolution. Environmental records can also suppress interference between separated paths.</p>",
+  "other": {
+   "A": "<p>A small relative spread can be experimentally negligible while still satisfying the quantum bound.</p>",
+   "C": "<p>Mass changes the wavelength at a given speed. Planck’s constant stays the same.</p>",
+   "D": "<p>The amplitudes continue to evolve even when the recorded trajectory is well approximated by classical mechanics.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 25,
-  "why": "<p>An eigenstate is defined by a definite energy eigenvalue, although other observables may remain distributed. The decisive diagnostic is this: uncertainty is pair-specific, not universal vagueness.</p>"
+  "why": "<p>An energy eigenstate satisfies <span class=\"fl-inline\">H\\psi=E\\psi</span>. Acting twice gives <span class=\"fl-inline\">H^2\\psi=E^2\\psi</span>, so the energy variance vanishes.</p><span class=\"fl-display\">(\\Delta H)^2=\\langle H^2\\rangle-\\langle H\\rangle^2=0.</span><p>The same state can still have a nonzero position spread.</p>",
+  "other": {
+   "B": "<p>A finite position width and momentum width must have product at least <span class=\"fl-inline\">\\hbar/2</span>.</p>",
+   "C": "<p>The eigenvalue equation for <span class=\"fl-inline\">H</span> alone gives no common eigenstate for all other observables.</p>",
+   "D": "<p>A stationary state can be specified without any orbital phase along a classical path.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Integrating <i>|ψ|<sup>2</sup></i> over all positions must give one for a normalized state. The decisive diagnostic is this: keep probability normalization separate from energy normalization.</p>"
+  "why": "<p>Probabilities of mutually exclusive detector regions add. Covering the entire allowed domain with those regions and shrinking the bin size gives</p><span class=\"fl-display\">\\int |\\psi(\\mathbf r,t)|^2\\,d^3r=1.</span><p>The integrand is a density, so the factor of volume is essential.</p>",
+  "other": {
+   "B": "<p>The integrated probability is dimensionless. A momentum value also requires a physical unit.</p>",
+   "C": "<p>Distinct phase profiles can have identical density and normalization.</p>",
+   "D": "<p>States of different energies can all be normalized to the same total probability.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 26,
-  "why": "<p>A common unit-magnitude factor cancels from all squared magnitudes and relative phase comparisons. The decisive diagnostic is this: relative phase matters; global phase does not.</p>"
+  "why": "<p>A global phase multiplies every outcome amplitude by the same unit complex number. In any measurement basis,</p><span class=\"fl-display\">|e^{i\\phi}a_j|^2=e^{-i\\phi}e^{i\\phi}|a_j|^2=|a_j|^2.</span><p>All relative phases between alternatives are preserved, so interference patterns are also unchanged.</p>",
+  "other": {
+   "A": "<p>The complex exponential has magnitude one for any real phase angle.</p>",
+   "B": "<p>Multiplication by a common phase cannot alter the charge associated with a state.</p>",
+   "D": "<p>Integrating the unchanged probability density still gives one.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Cross terms depend on phase when amplitudes are summed. The decisive diagnostic is this: interference resides in amplitude addition.</p>"
+  "why": "<p>For coherent alternatives write <span class=\"fl-inline\">a_j=A_j e^{i\\phi_j}</span>. Expanding the absolute square gives</p><span class=\"fl-display\">|a_1+a_2|^2=A_1^2+A_2^2</span><span class=\"fl-display\">\\qquad{}+2A_1A_2\\cos(\\phi_1-\\phi_2).</span><p>The relative phase controls whether the extra term raises or lowers the probability at this detector.</p>",
+  "other": {
+   "A": "<p>Matching the final state permits interference. It does not determine which phase is accumulated on either path.</p>",
+   "B": "<p>A consistent change of units leaves the phase difference in radians unchanged.</p>",
+   "D": "<p>Separate probabilities contain no phase information and cannot reproduce the cross term.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Single outcomes are localized, but their distribution follows coherent amplitudes. The decisive diagnostic is this: do not force one classical picture onto both propagation and detection.</p>"
+  "why": "<p>Each electron gives a single localized record. Repeating the preparation samples the density <span class=\"fl-inline\">|\\psi_1+\\psi_2|^2</span>, so a histogram of many records can resolve fringes even when only one electron is in flight at a time.</p>",
+  "other": {
+   "B": "<p>A permanently distributed charge would fail to account for the localized deposition of a whole electron charge in each ideal event.</p>",
+   "C": "<p>In the dilute limit the alternatives for one electron interfere even when successive electrons are well separated in time.</p>",
+   "D": "<p>A probability distribution may have peaks and zeros. They are predicted by the phase-dependent amplitude sum.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "B",
