@@ -53,7 +53,7 @@ Feynman.add('1-48', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A detector records <i>I<sub>max</sub>=25</i> arbitrary units and <i>I<sub>min</sub>=1</i> unit. Find the positive amplitude ratio <i>A<sub>1</sub>/A<sub>2</sub></i>, taking <i>A<sub>1</sub>≥ A<sub>2</sub></i>.</p><p><b>Solution.</b> Square roots give <i>A<sub>1</sub>+A<sub>2</sub>=5/√(C)</i> and <i>A<sub>1</sub>-A<sub>2</sub>=1/√(C)</i>. Adding and subtracting yields <i>A<sub>1</sub>=3/√(C)</i> and <i>A<sub>2</sub>=2/√(C)</i>. Therefore</p><span class=\"fl-display\">\\frac{A_1}{A_2}=\\frac32</span><p><b>Check.</b> The resulting extreme amplitudes are <i>5</i> and <i>1</i>, which square to the observed intensities.</p>",
+    "body": "<p><b>Problem.</b> A detector records <span class=\"fl-inline\">I_{\\max}=25</span> and <span class=\"fl-inline\">I_{\\min}=1</span> in the same arbitrary units. For coherent inputs, find the positive amplitude ratio <span class=\"fl-inline\">A_1/A_2</span>, taking <span class=\"fl-inline\">A_1\\ge A_2</span>.</p><p><b>Solution.</b> Let <span class=\"fl-inline\">C</span> be the detector calibration, so the output is <span class=\"fl-inline\">C</span> times the squared resultant amplitude. Square roots at alignment and opposition give</p><span class=\"fl-display\">\\sqrt C(A_1+A_2)=5,\\qquad \\sqrt C(A_1-A_2)=1.</span><p>Adding and subtracting yields <span class=\"fl-inline\">\\sqrt C A_1=3</span> and <span class=\"fl-inline\">\\sqrt C A_2=2</span>. The unknown calibration cancels,</p><span class=\"fl-display\">\\frac{A_1}{A_2}=\\frac32</span><p><b>Check.</b> Squaring the scaled sums <span class=\"fl-inline\">(3\\pm2)</span> recovers <span class=\"fl-inline\">25</span> and <span class=\"fl-inline\">1</span>. Dividing the readings directly gives a contrast ratio, not the ratio of source amplitudes.</p>",
     "heading": "Worked Example 4 - Recovering an amplitude ratio",
     "kind": "example"
    },
@@ -88,6 +88,12 @@ Feynman.add('1-48', 'lessons', [
     "heading": "Concept Check 3",
     "kind": "check",
     "answer": "<p><b>Resolution.</b> No. The sources must maintain coherence long enough, overlap spatially and in polarization, and be detected with adequate bandwidth. The frequency difference predicts a beat only when a stable cross term survives the measurement.</p>"
+   },
+   {
+    "heading": "Self-check · What can an intensity meter infer?",
+    "kind": "check",
+    "body": "<p>The peak and trough now read <span class=\"fl-inline\">36</span> and <span class=\"fl-inline\">4</span>. What amplitude ratio follows if the fields are fully coherent and the detector resolves the beat? Could equal-amplitude inputs produce those same readings if the phase fluctuates during measurement?</p>",
+    "answer": "<p>Taking square roots gives scaled sums of <span class=\"fl-inline\">6</span> and <span class=\"fl-inline\">2</span>, so the larger and smaller scaled amplitudes are <span class=\"fl-inline\">4</span> and <span class=\"fl-inline\">2</span>. Their ratio is <span class=\"fl-inline\">2</span>. The visibility is</p><span class=\"fl-display\">V=\\frac{36-4}{36+4}=0.80.</span><p>For equal inputs with mean individual readings of <span class=\"fl-inline\">10</span>, full coherence would give <span class=\"fl-inline\">20+20\\cos\\phi</span>. Reducing the interference term by a factor <span class=\"fl-inline\">0.80</span> gives <span class=\"fl-inline\">20+16\\cos\\phi</span>, exactly the same two extrema. With unknown phase stability the readings alone cannot determine the amplitude ratio.</p>"
    }
   ]
  },
@@ -102,7 +108,7 @@ Feynman.add('1-48', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A <i>900 kHz</i> carrier is sinusoidally modulated at <i>5.0 kHz</i> with <i>m=0.60</i>. Find the spectral frequencies and each sideband's power relative to carrier power.</p><p><b>Solution.</b> The components are at <i>900 kHz</i>, <i>905 kHz</i>, and <i>895 kHz</i>. Each sideband amplitude is <i>0.30A<sub>c</sub></i>, so each power ratio is</p><span class=\"fl-display\">\\frac{P_{SB}}{P_c}=(0.30)^2=0.090</span><p>The two sidebands together contain <i>18.0%</i> of the carrier power.</p><p><b>Check.</b> Sidebands are symmetric about the carrier, and their offsets equal the message frequency.</p>",
+    "body": "<p><b>Problem.</b> A <span class=\"fl-inline\">900\\,\\mathrm{kHz}</span> carrier is sinusoidally modulated at <span class=\"fl-inline\">5.0\\,\\mathrm{kHz}</span> with <span class=\"fl-inline\">m=0.60</span>. Find the spectral frequencies and each sideband's power relative to the carrier power.</p><p><b>Solution.</b> Multiplying the carrier by the message cosine adds two components at <span class=\"fl-inline\">f_c\\pm f_m</span>. The original line at <span class=\"fl-inline\">900\\,\\mathrm{kHz}</span> remains, with neighbors at <span class=\"fl-inline\">895</span> and <span class=\"fl-inline\">905</span> kilohertz. The cosine product splits the varying amplitude equally, giving <span class=\"fl-inline\">mA_c/2=0.30A_c</span> per sideband.</p><p>At fixed resistance, power is proportional to the square of the voltage amplitude. For either sideband,</p><span class=\"fl-display\">\\frac{P_{SB}}{P_c}=(0.30)^2=0.090</span><p>The pair therefore carries <span class=\"fl-inline\">18.0\\%</span> of the <b>carrier</b> power. As a fraction of the <b>total</b> transmitted power it carries <span class=\"fl-inline\">0.18/1.18\\simeq15.3\\%</span>.</p><p><b>Check.</b> Setting <span class=\"fl-inline\">m</span> to zero removes both sidebands and leaves the carrier unchanged.</p>",
     "heading": "Worked Example 7 - Sideband locations and power ratios",
     "kind": "example"
    },
@@ -126,6 +132,12 @@ Feynman.add('1-48', 'lessons', [
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p><b>Resolution.</b> No. The oscillator stabilizes the carrier, but modulation produces sidebands at offsets determined by speech frequencies. The transmitted signal necessarily occupies a band if it carries changing information.</p>"
+   },
+   {
+    "heading": "Self-check · Recovering a suppressed carrier signal",
+    "kind": "check",
+    "body": "<p>Suppose the transmitter sends only <span class=\"fl-inline\">s(t)=M(t)\\cos(\\omega_ct)</span>, where <span class=\"fl-inline\">M</span> has frequencies far below the carrier. A receiver multiplies by <span class=\"fl-inline\">2\\cos(\\omega_ct+\\phi)</span> and filters out the high frequencies. What appears for <span class=\"fl-inline\">\\phi=0</span>, <span class=\"fl-inline\">\\pi/3</span> and <span class=\"fl-inline\">\\pi/2</span>?</p>",
+    "answer": "<p>Expand the product of cosines to obtain</p><span class=\"fl-display\">M(t)[\\cos\\phi+\\cos(2\\omega_ct+\\phi)].</span><p>The filter removes the second term. The output <span class=\"fl-inline\">M(t)\\cos\\phi</span> is the original message, half the message or zero, respectively. A receiver can lose the signal even with the correct frequency if its reference is a quarter cycle out of phase.</p>"
    }
   ]
  },
@@ -323,7 +335,7 @@ Feynman.add('1-48', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> An AM transmitter has <i>P<sub>c</sub>=10.0 kW</i> and modulation index <i>m=0.80</i> for a single tone. Find each sideband power and total average power.</p><p><b>Solution.</b> Each sideband has</p><span class=\"fl-display\">P_{\\mathrm{SB}}=\\frac{0.80^2}4(10.0\\ \\mathrm{kW})=1.60\\ \\mathrm{kW}</span><p>The total is</p><span class=\"fl-display\">P_{\\mathrm{total}}=10.0\\ \\mathrm{kW}+2(1.60\\ \\mathrm{kW})=13.2\\ \\mathrm{kW}</span><p><b>Check.</b> The alternative expression <i>10.0[1+0.80<sup>2</sup>/2] kW</i> gives the same result.</p>",
+    "body": "<p><b>Problem.</b> An AM transmitter has <i>P<sub>c</sub>=10.0 kW</i> and modulation index <i>m=0.80</i> for a single tone. Find each sideband power and total average power.</p><p><b>Solution.</b> The message cosine produces upper and lower sideband amplitudes <span class=\"fl-inline\">mA_c/2</span>. For the same load, divide the squared amplitude of either line by <span class=\"fl-inline\">A_c^2</span> to get the fraction <span class=\"fl-inline\">m^2/4</span> of carrier power. Thus each line carries</p><span class=\"fl-display\">P_{\\mathrm{SB}}=\\frac{0.80^2}4(10.0\\ \\mathrm{kW})=1.60\\ \\mathrm{kW}</span><p>The two frequencies are distinct, so their cross terms disappear in the long-time average. Add both contributions to the carrier,</p><span class=\"fl-display\">P_{\\mathrm{total}}=10.0\\ \\mathrm{kW}+2(1.60\\ \\mathrm{kW})=13.2\\ \\mathrm{kW}</span><p><b>Check.</b> Using the complete waveform gives <span class=\"fl-inline\">P_c\\langle(1+m\\cos\\omega_mt)^2\\rangle=P_c(1+m^2/2)</span>. With <span class=\"fl-inline\">m=0.80</span> this is again <span class=\"fl-inline\">13.2\\,\\mathrm{kW}</span>.</p>",
     "heading": "Worked Example 14 - Transmitter power",
     "kind": "example"
    },
