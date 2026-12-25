@@ -709,7 +709,8 @@ Feynman.add('2-02', 'practice', {
    "id": "FRQ-16",
    "page": 21,
    "title": "Curl-curl decomposition",
-   "prompt": "<p>A smooth vector field satisfies ∇ <i>·</i> <b><i>A</i></b> <i>=0</i> and ∇ <i><sup>2</sup></i> <b><i>A</i></b> <i>=-k<sup>2</sup></i> <b><i>A</i></b>.</p><p><b>(a) (3 points)</b> State the curl-curl identity.</p><p><b>(b) (3 points)</b> Simplify it for the given field.</p><p><b>(c) (3 points)</b> Interpret the result as an eigenvalue relation.</p><p><b>(d) (3 points)</b> State the result when (k=0).</p>"
+   "prompt": "<p>A smooth vector field satisfies <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span> and <span class=\"fl-inline\">\\nabla^2\\mathbf A=-k^2\\mathbf A</span>, with constant <span class=\"fl-inline\">k</span>.</p><p><b>(a) (3 points)</b> State the double-curl identity.</p><p><b>(b) (3 points)</b> Simplify it for this field.</p><p><b>(c) (3 points)</b> Interpret the result as an eigenvalue relation.</p><p><b>(d) (3 points)</b> What follows when <span class=\"fl-inline\">k=0</span>?</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
@@ -722,19 +723,22 @@ Feynman.add('2-02', 'practice', {
    "id": "FRQ-18",
    "page": 21,
    "title": "Singular inverse-square field",
-   "prompt": "<p>For (r&gt;0), <b><i>A</i></b> <i>=Cr̂/r<sup>2</sup></i>.</p><p><b>(a) (3 points)</b> Compute spherical divergence for (r&gt;0).</p><p><b>(b) (3 points)</b> Compute flux through a sphere centered at the origin.</p><p><b>(c) (3 points)</b> Reconcile the two results.</p><p><b>(d) (3 points)</b> Find flux through a small sphere not enclosing the origin in a smooth region.</p>"
+   "prompt": "<p>For <span class=\"fl-inline\">r&gt;0</span> let <span class=\"fl-inline\">\\mathbf A=C\\hat{\\mathbf r}/r^2</span>, with nonzero constant <span class=\"fl-inline\">C</span>.</p><p><b>(a) (3 points)</b> Find the spherical divergence for <span class=\"fl-inline\">r&gt;0</span>.</p><p><b>(b) (3 points)</b> Compute the outward flux through a sphere centered at the origin.</p><p><b>(c) (3 points)</b> Reconcile the two results.</p><p><b>(d) (3 points)</b> Find the net flux through a small sphere whose entire enclosed ball avoids the origin.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-19",
    "page": 21,
    "title": "Dimensional operator audit",
-   "prompt": "<p>Temperature <i>T</i> is in kelvins, heat-flow density <b><i>h</i></b> in <i>W m<sup>−2</sup></i>, conductivity <i>κ</i> in <i>W m<sup>−1</sup>K<sup>−1</sup></i>, and diffusivity <i>D</i> in <i>m<sup>2</sup> s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Find units of ∇ <i>T</i>.</p><p><b>(b) (3 points)</b> Verify Fourier's law dimensionally.</p><p><b>(c) (3 points)</b> Find units of ∇ <i>·</i> <b><i>h</i></b>.</p><p><b>(d) (3 points)</b> Verify the diffusion equation dimensionally.</p>"
+   "prompt": "<p>Use SI units with <span class=\"fl-inline\">T</span> in <span class=\"fl-inline\">\\mathrm K</span>, heat-flux density <span class=\"fl-inline\">\\mathbf h</span> in <span class=\"fl-inline\">\\mathrm{W/m^2}</span>, conductivity <span class=\"fl-inline\">\\kappa</span> in <span class=\"fl-inline\">\\mathrm{W/(m\\,K)}</span> and diffusivity <span class=\"fl-inline\">D</span> in <span class=\"fl-inline\">\\mathrm{m^2/s}</span>.</p><p><b>(a) (3 points)</b> Find the units of <span class=\"fl-inline\">\\nabla T</span>.</p><p><b>(b) (3 points)</b> Check Fourier’s law dimensionally.</p><p><b>(c) (3 points)</b> Find the units of <span class=\"fl-inline\">\\nabla\\cdot\\mathbf h</span>.</p><p><b>(d) (3 points)</b> Check the diffusion equation dimensionally.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 22,
    "title": "Complete field-analysis workflow",
-   "prompt": "<p>A numerical model predicts a stationary heat-flow field with a sharp interior temperature maximum, no internal sources, insulated outer boundary, and constant positive conductivity.</p><p><b>(a) (3 points)</b> Write the governing steady equations.</p><p><b>(b) (3 points)</b> Assess whether an isolated strict interior maximum is plausible.</p><p><b>(c) (3 points)</b> Use the insulated boundary to discuss total heat flux.</p><p><b>(d) (3 points)</b> List two diagnostic checks for the numerical model.</p>"
+   "prompt": "<p>A numerical model predicts a stationary heat-flow field with a sharp interior temperature maximum, no internal sources, insulated outer boundary, and constant positive conductivity.</p><p><b>(a) (3 points)</b> Write the governing steady equations.</p><p><b>(b) (3 points)</b> Assess whether an isolated strict interior maximum is plausible.</p><p><b>(c) (3 points)</b> Use the insulated boundary to discuss total heat flux.</p><p><b>(d) (3 points)</b> List two diagnostic checks for the numerical model.</p>",
+   "section": "6"
   }
  ]
 });
