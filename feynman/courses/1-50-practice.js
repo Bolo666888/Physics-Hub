@@ -716,25 +716,29 @@ Feynman.add('1-50', 'practice', {
    "id": "FRQ-17",
    "page": 17,
    "title": "Square-wave energy",
-   "prompt": "<p>Use the unit odd square wave with <i>b<sub>n</sub>=4/(nπ)</i> for positive odd <i>n</i> and zero otherwise.</p><p><b>(a) (3 points)</b> Find its direct mean square and RMS.</p><p><b>(b) (3 points)</b> Use Parseval to derive an odd reciprocal-square identity.</p><p><b>(c) (3 points)</b> Find the fraction of energy in the fundamental and in the first three nonzero harmonics.</p><p><b>(d) (3 points)</b> Explain why good energy capture does not eliminate visible edge error.</p>"
+   "prompt": "<p>A unit odd square wave has levels <span class=\"fl-inline\">\\pm1</span> and sine coefficients <span class=\"fl-inline\">b_n=4/(n\\pi)</span> for positive odd <span class=\"fl-inline\">n</span>. All other coefficients vanish.</p><p><b>(a) (3 points)</b> Find its direct mean square and RMS.</p><p><b>(b) (3 points)</b> Use Parseval to derive an odd reciprocal-square identity.</p><p><b>(c) (3 points)</b> Find the fraction of energy in the fundamental and in the first three nonzero harmonics.</p><p><b>(d) (3 points)</b> Explain why good energy capture does not eliminate visible edge error.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "RMS power and phases",
-   "prompt": "<p>A voltage across an <i>8.0 Ω</i> resistor is <i>v(t)=12+10cosω<sub>0</sub>t+4cos(3ω<sub>0</sub>t+δ)</i> volts.</p><p><b>(a) (3 points)</b> Find <i>mean(v<sup>2</sup>)</i> for any <i>δ</i>.</p><p><b>(b) (3 points)</b> Find RMS voltage and average power.</p><p><b>(c) (3 points)</b> Find the separate DC, fundamental, and third-harmonic power contributions.</p><p><b>(d) (3 points)</b> Explain which electrical quantities can still depend on <i>δ</i>.</p>"
+   "prompt": "<p>The voltage across an <span class=\"fl-inline\">8.0\\,\\Omega</span> resistor is <span class=\"fl-inline\">v(t)=12+10\\cos(\\omega_0t)+4\\cos(3\\omega_0t+\\delta)</span> in volts.</p><p><b>(a) (3 points)</b> Find <i>mean(v<sup>2</sup>)</i> for any <i>δ</i>.</p><p><b>(b) (3 points)</b> Find RMS voltage and average power.</p><p><b>(c) (3 points)</b> Find the separate DC, fundamental, and third-harmonic power contributions.</p><p><b>(d) (3 points)</b> Explain which electrical quantities can still depend on <i>δ</i>.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Nonlinear harmonic generation",
-   "prompt": "<p>A weak memoryless device follows <i>y=α x+β x<sup>2</sup>+γ x<sup>3</sup></i>. First let <i>x=Acosω t</i>.</p><p><b>(a) (3 points)</b> Expand the output into DC, fundamental, second-, and third-harmonic contributions, and name the DC-producing process.</p><p><b>(b) (3 points)</b> State how each generated component scales with <i>A</i>.</p><p><b>(c) (3 points)</b> For two tones <i>ω<sub>c</sub>,ω<sub>m</sub></i>, identify the quadratic cross frequencies and explain their equivalent amplitude-modulation interpretation.</p><p><b>(d) (3 points)</b> Give one nonlinear consequence or application in each setting: hearing/audio equipment, AM radio transmission and reception, and optics.</p>"
+   "prompt": "<p>A weak memoryless nonlinearity obeys <span class=\"fl-inline\">y=\\alpha x+\\beta x^2+\\gamma x^3</span>. First set <span class=\"fl-inline\">x=A\\cos(\\omega t)</span>.</p><p><b>(a) (3 points)</b> Expand the output into DC, fundamental, second-, and third-harmonic contributions, and name the DC-producing process.</p><p><b>(b) (3 points)</b> State how each generated component scales with <i>A</i>.</p><p><b>(c) (3 points)</b> For two tones <i>ω<sub>c</sub>,ω<sub>m</sub></i>, identify the quadratic cross frequencies and explain their equivalent amplitude-modulation interpretation.</p><p><b>(d) (3 points)</b> Give one nonlinear consequence or application in each setting: hearing/audio equipment, AM radio transmission and reception, and optics.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Integrated Fourier investigation",
-   "prompt": "<p>A periodic laboratory signal has period <i>2.00 ms</i>, mean <i>1.0 V</i>, and measured real coefficients <i>a<sub>1</sub>=3.0 V</i>, <i>b<sub>1</sub>=4.0 V</i>, <i>a<sub>2</sub>=-2.0 V</i>, and <i>b<sub>2</sub>=0</i>. Other spectral content may be unresolved. Direct measurement gives <i>v<sub>rms</sub>=4.00 V</i>.</p><p><b>(a) (3 points)</b> Find the fundamental, harmonic frequencies, amplitudes, and phases.</p><p><b>(b) (3 points)</b> Use measured coefficients to calculate captured mean square and compare with the direct value.</p><p><b>(c) (3 points)</b> Infer unresolved mean square and give possible physical or measurement sources.</p><p><b>(d) (3 points)</b> Lay out a complete audit and reconstruction plan.</p>"
+   "prompt": "<p>A laboratory voltage has period <span class=\"fl-inline\">2.00\\,\\mathrm{ms}</span>, mean <span class=\"fl-inline\">1.0\\,\\mathrm V</span> and measured real coefficients <span class=\"fl-inline\">(a_1,b_1)=(3.0,4.0)\\,\\mathrm V</span> and <span class=\"fl-inline\">(a_2,b_2)=(-2.0,0)\\,\\mathrm V</span>. Other spectral content may be unresolved. Direct measurement gives <span class=\"fl-inline\">V_{\\rm rms}=4.00\\,\\mathrm V</span> including the mean.</p><p><b>(a) (3 points)</b> Find the fundamental, harmonic frequencies, amplitudes, and phases.</p><p><b>(b) (3 points)</b> Use measured coefficients to calculate captured mean square and compare with the direct value.</p><p><b>(c) (3 points)</b> Infer unresolved mean square and give possible physical or measurement sources.</p><p><b>(d) (3 points)</b> Lay out a complete audit and reconstruction plan.</p>",
+   "section": "5"
   }
  ]
 });
