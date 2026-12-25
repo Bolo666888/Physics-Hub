@@ -102,52 +102,52 @@ Feynman.add('2-06', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The separated opposite-charge finite difference becomes a negative directional observation derivative.</p>"
+  "why": "<p>Put <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">\\mathbf d/2</span> and <span class=\"fl-inline\">-q</span> at <span class=\"fl-inline\">-\\mathbf d/2</span>. Their potential is the difference of two shifted functions multiplied by <span class=\"fl-inline\">q</span>. To first order in <span class=\"fl-inline\">\\mathbf d</span>, the shifts contribute with the same sign.</p><span class=\"fl-display\">\\phi\\simeq-q\\,\\mathbf d\\cdot\\nabla G=-\\mathbf p\\cdot\\nabla G.</span><p>Here <span class=\"fl-inline\">\\nabla</span> differentiates with respect to the observation position. A source-coordinate derivative has the opposite sign.</p>"
  },
  "MCQ-22": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The stated claim substitutes '<b><i>p</i></b> <i>×</i> ∇ <i>G</i>' for the valid conclusion '<i>-</i> <b><i>p</i></b> <i>·</i> ∇ <i>G</i>.' the separated opposite-charge finite difference becomes a negative directional observation derivative.</p>"
+  "why": "<p>Since <span class=\"fl-inline\">\\nabla(1/r)=-\\mathbf r/r^3</span>, taking <span class=\"fl-inline\">-p\\partial_z(k/r)</span> gives <span class=\"fl-inline\">kpz/r^3</span>. This is a scalar and is positive on the positive axis. A cross product would yield a vector and vanish on that axis.</p>"
  },
  "MCQ-23": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The slowest-decaying nonzero moment dominates and nonzero charge supplies the inverse-first-power term.</p>"
+  "why": "<p>Far outside a localized distribution each source contributes <span class=\"fl-inline\">kq_i/r</span> at leading order because all distances are approximately <span class=\"fl-inline\">r</span>. The coefficient of <span class=\"fl-inline\">1/r</span> is therefore <span class=\"fl-inline\">k\\sum_iq_i=kQ</span>. A dipole correction falls as <span class=\"fl-inline\">1/r^2</span>, so even a small nonzero total charge dominates sufficiently far away.</p>"
  },
  "MCQ-24": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The stated claim substitutes 'The dipole term regardless of <i>Q</i>.' for the valid conclusion 'The monopole term proportional to <i>Q/r</i>..' the slowest-decaying nonzero moment dominates and nonzero charge supplies the inverse-first-power term.</p>"
+  "why": "<p>With <span class=\"fl-inline\">Q\\ne0</span> the potential begins with <span class=\"fl-inline\">kQ/r</span> and the dipole term adds <span class=\"fl-inline\">k(\\mathbf p\\cdot\\hat{\\mathbf r})/r^2</span>. Multiplying by <span class=\"fl-inline\">r</span> leaves a constant plus a correction that falls to zero. The chosen reference at infinity removes an arbitrary constant potential.</p>"
  },
  "MCQ-25": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The change is proportional to total charge, which is zero for a neutral distribution.</p>"
+  "why": "<p>Moving the origin by <span class=\"fl-inline\">\\mathbf a</span> changes each position to <span class=\"fl-inline\">\\mathbf r_i-\\mathbf a</span>. The total dipole moment becomes</p><span class=\"fl-display\">\\mathbf p'=\\sum_iq_i(\\mathbf r_i-\\mathbf a)=\\mathbf p-Q\\mathbf a.</span><p>For a neutral distribution <span class=\"fl-inline\">Q=0</span>, so all translations give the same moment even when it is nonzero.</p>"
  },
  "MCQ-26": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The stated claim substitutes 'It adds the shift vector even when <i>Q=0</i>.' for the valid conclusion 'It leaves the dipole moment unchanged..' the change is proportional to total charge, which is zero for a neutral distribution.</p>"
+  "why": "<p>Assign the coordinates relative to the new origin before summing. The new positions are <span class=\"fl-inline\">-3a</span> and <span class=\"fl-inline\">-a</span>. Thus <span class=\"fl-inline\">p'_x=(-q)(-3a)+q(-a)=2qa</span>. The original moment was also <span class=\"fl-inline\">2qa</span>. The origin shift multiplies the total charge, which is zero here.</p>"
  },
  "MCQ-27": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The normal exterior field is the negative normal potential derivative and equals <i>σ/ε<sub>0</sub></i>.</p>"
+  "why": "<p>Just outside the metal the normal field is <span class=\"fl-inline\">E_n=-\\partial\\phi/\\partial n</span>. The interior field is zero and the normal jump is <span class=\"fl-inline\">\\sigma/\\epsilon_0</span>. Equating the two expressions gives the signed density. An absolute potential value alone carries no information about the local slope.</p>"
  },
  "MCQ-28": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The stated claim substitutes '<i>σ=ε<sub>0</sub>φ</i>' for the valid conclusion '<i>σ=-ε<sub>0</sub> ∂φ/∂ n</i>.' the normal exterior field is the negative normal potential derivative and equals <i>σ/ε<sub>0</sub></i>.</p>"
+  "why": "<p>The potential falls by <span class=\"fl-inline\">4.0\\,\\mathrm V</span> over <span class=\"fl-inline\">0.0020\\,\\mathrm m</span> in the outward direction. Thus the normal derivative is <span class=\"fl-inline\">-2.0\\times10^3\\,\\mathrm{V/m}</span>. The outward field is positive, so the charge density is also positive.</p><span class=\"fl-display\">\\sigma=\\epsilon_0 E_n\\simeq1.77\\times10^{-8}\\,\\mathrm{C/m^2}.</span>"
  },
  "MCQ-29": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Uniqueness validates the image potential only in the region that excludes the fictitious singularity.</p>"
+  "why": "<p>The candidate potential has the actual charge singularities in the physical domain and the required conductor potential on the entire boundary. With the far condition also satisfied, uniqueness gives the physical solution there. The fictitious singularity must lie outside the solution region.</p>"
  },
  "MCQ-30": {
   "answer": "C",
   "page": 20,
-  "why": "<p>The stated claim substitutes 'It is a hidden particle inside the metal.' for the valid conclusion 'It is a fictitious source outside the physical region representing a boundary-induced field..' uniqueness validates the image potential only in the region that excludes the fictitious singularity.</p>"
+  "why": "<p>The image reproduces the field in the exterior domain. Inside the conducting material the true electrostatic field vanishes. Continuing the two-charge solution through the boundary gives an artificial singularity in that excluded region, so the image cannot be interpreted as a hidden particle.</p>"
  },
  "MCQ-31": {
   "answer": "D",

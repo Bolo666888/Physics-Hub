@@ -243,24 +243,26 @@ Feynman.add('2-06', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Which operation produces a point-dipole potential from the monopole Green function <i>G</i>?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">G(\\mathbf r)=1/(4\\pi\\epsilon_0r)</span>. Which operation with the observation-coordinate gradient gives the potential of an ideal point dipole <span class=\"fl-inline\">\\mathbf p</span> at the origin?</p>",
    "choices": [
-    "<b><i>p</i></b> <i>×</i> ∇ <i>G</i>",
-    "<i>G/|</i> <b><i>p</i></b> <i>|</i>",
-    "<i>-</i> <b><i>p</i></b> <i>·</i> ∇ <i>G</i>",
-    "∇ <i>·</i> <b><i>p</i></b> for constant <b><i>p</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf p\\times\\nabla G</span>",
+    "<span class=\"fl-inline\">G/|\\mathbf p|</span>",
+    "<span class=\"fl-inline\">-\\mathbf p\\cdot\\nabla G</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf p</span> for constant <span class=\"fl-inline\">\\mathbf p</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>A student analyzing gradient dipole claims: '<b><i>p</i></b> <i>×</i> ∇ <i>G</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A point dipole at the origin has moment <span class=\"fl-inline\">p\\hat{\\mathbf z}</span>. Which potential follows by differentiating <span class=\"fl-inline\">k/r</span> with respect to observation coordinates?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because the separated opposite-charge finite difference becomes a negative directional observation derivative",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">-kpz/r^3</span>",
+    "<span class=\"fl-inline\">kpz/r^3</span>",
+    "<span class=\"fl-inline\">kp/r^3</span>",
+    "<span class=\"fl-inline\">kpz/r^2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
@@ -271,18 +273,20 @@ Feynman.add('2-06', 'practice', {
     "The monopole term proportional to <i>Q/r</i>.",
     "The quadrupole term always.",
     "No far field can exist."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>A student analyzing multipole dominance claims: 'The dipole term regardless of <i>Q</i>.' Which assessment is most precise?</p>",
+   "prompt": "<p>A localized distribution has nonzero charge <span class=\"fl-inline\">Q</span> and moment <span class=\"fl-inline\">\\mathbf p</span>. Taking <span class=\"fl-inline\">\\phi(\\infty)=0</span>, what is the limit of <span class=\"fl-inline\">r\\phi</span> along a fixed ray as <span class=\"fl-inline\">r\\to\\infty</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because the slowest-decaying nonzero moment dominates and nonzero charge supplies the inverse-first-power term",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">k\\mathbf p\\cdot\\hat{\\mathbf r}</span>",
+    "<span class=\"fl-inline\">kQ</span>",
+    "It depends on the choice of origin."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
@@ -293,40 +297,44 @@ Feynman.add('2-06', 'practice', {
     "It makes every dipole moment zero.",
     "It leaves the dipole moment unchanged.",
     "It reverses the dipole."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A student analyzing neutral origin shift claims: 'It adds the shift vector even when <i>Q=0</i>.' Which assessment is most precise?</p>",
+   "prompt": "<p>On the <span class=\"fl-inline\">x</span> axis, charges <span class=\"fl-inline\">-q</span> and <span class=\"fl-inline\">+q</span> are at <span class=\"fl-inline\">-a</span> and <span class=\"fl-inline\">+a</span>. If the origin moves to the old position <span class=\"fl-inline\">x=2a</span> with axes unchanged, what is <span class=\"fl-inline\">p'_x</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because the change is proportional to total charge, which is zero for a neutral distribution"
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-2qa</span>",
+    "<span class=\"fl-inline\">4qa</span>",
+    "<span class=\"fl-inline\">2qa</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>How is conductor surface charge density recovered from exterior potential?</p>",
+   "prompt": "<p>At a smooth static conductor surface in vacuum, which formula uses the exterior potential to give the local surface charge density? The normal points from the conductor into vacuum.</p>",
    "choices": [
-    "<i>σ=ε<sub>0</sub>φ</i>",
-    "<i>σ=-</i> ∇ <i><sup>2</sup>φ</i> on every boundary",
+    "<span class=\"fl-inline\">\\sigma=\\epsilon_0\\phi</span>",
+    "<span class=\"fl-inline\">\\sigma=-\\nabla^2\\phi</span> on every boundary",
     "It must be uniform.",
-    "<i>σ=-ε<sub>0</sub> ∂φ/∂ n</i>"
-   ]
+    "<span class=\"fl-inline\">\\sigma=-\\epsilon_0\\,\\partial\\phi/\\partial n</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>A student analyzing surface density from potential claims: '<i>σ=ε<sub>0</sub>φ</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>Immediately outside a smooth metal surface the potential falls nearly linearly by <span class=\"fl-inline\">4.0\\,\\mathrm V</span> over <span class=\"fl-inline\">2.0\\,\\mathrm{mm}</span> along the outward normal. Use <span class=\"fl-inline\">\\epsilon_0=8.85\\times10^{-12}\\,\\mathrm{F/m}</span>. Estimate <span class=\"fl-inline\">\\sigma</span>.</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because the normal exterior field is the negative normal potential derivative and equals <i>σ/ε<sub>0</sub></i>"
-   ]
+    "<span class=\"fl-inline\">-1.77\\times10^{-8}\\,\\mathrm{C/m^2}</span>",
+    "<span class=\"fl-inline\">-1.77\\times10^{-11}\\,\\mathrm{C/m^2}</span>",
+    "<span class=\"fl-inline\">1.77\\times10^{-11}\\,\\mathrm{C/m^2}</span>",
+    "<span class=\"fl-inline\">1.77\\times10^{-8}\\,\\mathrm{C/m^2}</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-29",
@@ -337,18 +345,20 @@ Feynman.add('2-06', 'practice', {
     "It is a hidden particle inside the metal.",
     "It is a real charge placed on the conductor surface.",
     "It replaces the need for boundary conditions."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>A student analyzing image meaning claims: 'It is a hidden particle inside the metal.' Which assessment is most precise?</p>",
+   "prompt": "<p>A point charge above a grounded conductor is represented using an image behind the surface. Which use of the resulting two-charge potential is physically justified?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because uniqueness validates the image potential only in the region that excludes the fictitious singularity",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "Predict the force on a real particle located at the image point inside the metal.",
+    "Compute a nonzero field throughout the grounded metal.",
+    "Calculate the field of the real source and induced charge in the exterior solution region.",
+    "Count the image as an additional external source in the physical apparatus."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-31",
