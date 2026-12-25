@@ -402,7 +402,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-41": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Aligned scattering fields give amplitude <i>N</i> times one field and intensity <i>N<sup>2</sup></i> times one-source intensity in that direction.</p>",
+  "why": "<p>If a single scatterer supplies field <span class=\"fl-inline\">E_1</span>, then <span class=\"fl-inline\">N</span> equally driven scatterers in phase supply <span class=\"fl-inline\">NE_1</span> in that direction. Squaring gives <span class=\"fl-inline\">N^2 I_1</span>. For two particles this quadruples the signal, provided the particles do not appreciably modify one another’s response.</p>",
   "other": {
    "A": "<p>Linear <i>N</i> is the random-phase intensity sum.</p>",
    "B": "<p><i>√(N)</i> is a typical random field-amplitude scale.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-42": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Once particle dimensions approach wavelength, incident and scattered phases differ across it, and internal boundary-value physics invalidates point-cluster addition.</p>",
+  "why": "<p>Points separated by <span class=\"fl-inline\">\\mathbf d</span> acquire a relative phase <span class=\"fl-inline\">(\\mathbf k_i-\\mathbf k_s)\\cdot\\mathbf d</span>. A larger droplet can span enough phase for cancellation at some angles. The field driving each dipole also depends on the other dipoles and the surface of the droplet. The common amplitude and phase assumptions can both fail.</p>",
   "other": {
    "B": "<p>Light speed remains finite and nonzero; the approximation fails through phase structure.</p>",
    "C": "<p>Particle growth does not remove elementary charge.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Cloud droplets have finite size and often multiple-scatter many visible wavelengths, producing broad white or gray radiance rather than pure Rayleigh blue.</p>",
+  "why": "<p>For a droplet of radius <span class=\"fl-inline\">a=5\\,\\mu\\mathrm m</span> illuminated at <span class=\"fl-inline\">\\lambda=0.5\\,\\mu\\mathrm m</span>, the size parameter <span class=\"fl-inline\">2\\pi a/\\lambda</span> is about <span class=\"fl-inline\">63</span>. This is far outside the small-particle limit. Many visible wavelengths scatter efficiently, and repeated scattering can make the illuminated top appear white while less light reaches the underside.</p>",
   "other": {
    "A": "<p>Water molecules contain electrons and interact strongly with electromagnetic fields.</p>",
    "C": "<p>Clouds scatter visible sunlight; their thermal infrared emission is a different phenomenon.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-44": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The component oscillating along the line of sight cannot radiate toward that observer, leaving a strongly linearly polarized scattered field.</p>",
+  "why": "<p>Take the incident beam along <span class=\"fl-inline\">z</span> and look along <span class=\"fl-inline\">x</span>. The incident field drives both <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> dipoles. A dipole radiates zero power along its own axis, so only the <span class=\"fl-inline\">y</span> dipole contributes to that observer. The ideal signal is linearly polarized perpendicular to the scattering plane.</p>",
   "other": {
    "A": "<p>The viewing geometry suppresses one driven dipole component and therefore selects a polarization.</p>",
    "B": "<p>Ideal dipole scattering of unpolarized light at <i>90°</i> produces linear, not necessarily circular, polarization.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Projected field amplitude is <i>Ecosβ</i>; intensity squares the projection, giving Malus's <i>cos<sup>2</sup>β</i> law.</p>",
+  "why": "<p>The analyzer projects the field onto its axis, giving <span class=\"fl-inline\">E_{\\rm out}=E_{\\rm in}\\cos\\beta</span>. Squaring the amplitude gives</p><span class=\"fl-display\">I=I_{\\max}\\cos^2\\beta.</span><p>At <span class=\"fl-inline\">45^\\circ</span> half the incident intensity passes, and at <span class=\"fl-inline\">90^\\circ</span> the transmitted intensity vanishes.</p>",
   "other": {
    "B": "<p>A single cosine applies to field amplitude, not transmitted intensity.</p>",
    "C": "<p>This product does not yield the correct maximum at aligned axes.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 15,
-  "why": "<p><i>n</i> has inverse-volume units, <i>σ</i> has area, and <i>L</i> has length, so <i>nσ L</i> is dimensionless.</p>",
+  "why": "<p>In a thin slice <span class=\"fl-inline\">dz</span> the fraction removed from a direct beam by scattering is <span class=\"fl-inline\">n\\sigma\\,dz</span>. Summing optical depth through a uniform sample gives</p><span class=\"fl-display\">\\tau_{\\rm sc}=\\int_0^L n\\sigma\\,dz=n\\sigma L.</span><p>The units cancel as <span class=\"fl-inline\">\\mathrm{m^{-3}\\,m^2\\,m}=1</span>. For scattering alone, the unscattered fraction is <span class=\"fl-inline\">e^{-\\tau_{\\rm sc}}</span>.</p>",
   "other": {
    "A": "<p>This reverses the product and has incorrect dimensions.</p>",
    "B": "<p>Dividing density by area and length does not produce a dimensionless optical depth.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Of the <i>25%</i> missing from the direct beam, <i>20%</i> is measured as scattered, leaving <i>5%</i> for absorption and unmeasured channels before corrections.</p>",
+  "why": "<p>Start with <span class=\"fl-inline\">100\\,\\mathrm W</span>. The surviving direct beam accounts for <span class=\"fl-inline\">75\\,\\mathrm W</span> and the detected scattered light for another <span class=\"fl-inline\">20\\,\\mathrm W</span>. The remaining <span class=\"fl-inline\">5\\,\\mathrm W</span> is an upper bound on absorption if collection losses or reflection can also contribute.</p>",
   "other": {
    "B": "<p>This labels known scattered energy as absorbed and violates the measurement.</p>",
    "C": "<p>The integrating detector directly reports a nonzero scattered fraction.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-48": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The size parameter <i>x=2π a/λ</i> compares particle circumference scale with wavelength and is dimensionless.</p>",
+  "why": "<p>For light with wavelength <span class=\"fl-inline\">\\lambda</span> in the surrounding medium, the phase changes by <span class=\"fl-inline\">k=2\\pi/\\lambda</span> radians per unit length. Across a radius <span class=\"fl-inline\">a</span> the phase scale is <span class=\"fl-inline\">x=ka</span>. The Rayleigh size criterion is <span class=\"fl-inline\">x\\ll1</span>, with internal phase variation also small.</p>",
   "other": {
    "A": "<p>A product of two lengths is dimensional and does not compare them.</p>",
    "B": "<p>Radius divided by speed has units of time.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 16,
-  "why": "<p>A free electron yields the frequency-independent Thomson regime, while a bound oscillator far below resonance yields Rayleigh's <i>ω<sup>4</sup></i> law.</p>",
+  "why": "<p>For a free charge, the field directly sets the acceleration <span class=\"fl-inline\">a=q_e E/m</span>, giving a constant Thomson cross section at low energy. A bound charge far below resonance has nearly fixed displacement per unit field. Its acceleration then supplies a factor <span class=\"fl-inline\">\\omega^2</span> and its Rayleigh cross section a factor <span class=\"fl-inline\">\\omega^4</span>.</p>",
   "other": {
    "B": "<p>This reverses the two physical limits.</p>",
    "C": "<p>Large-droplet scattering is a finite-size boundary problem, and vacuum itself is not a Rayleigh particle.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-50": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Total scattering from independent dilute particles is proportional to their number, so particle count or density times illuminated volume is required.</p>",
+  "why": "<p>For a dilute sample illuminated uniformly, each independent particle scatters <span class=\"fl-inline\">I_{\\rm inc}\\sigma</span>. Sum over the illuminated particles and solve for the area per particle.</p><span class=\"fl-display\">\\sigma=\\frac{P_{\\rm sc}}{N I_{\\rm inc}},\\qquad N=nV.</span><p>Without <span class=\"fl-inline\">N</span>, the measurement gives only the combined effective area of the sample.</p>",
   "other": {
    "A": "<p>A subjective color label cannot convert a sample's total cross section into a per-particle value.</p>",
    "C": "<p>Antenna feed current is unrelated to an optical sample's particle number.</p>",

@@ -488,7 +488,8 @@ Feynman.add('1-32', 'practice', {
     "<i>√(N)</i>.",
     "<i>N<sup>2</sup></i>.",
     "<i>1/N</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -499,7 +500,8 @@ Feynman.add('1-32', 'practice', {
     "The speed of light becomes zero.",
     "The electron charge disappears.",
     "All scattering becomes absorption."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
@@ -510,7 +512,8 @@ Feynman.add('1-32', 'practice', {
     "Droplets are often wavelength-sized or larger and multiple scattering spans visible wavelengths.",
     "Clouds emit only infrared radiation.",
     "Every droplet is much smaller than a molecule."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
@@ -521,7 +524,8 @@ Feynman.add('1-32', 'practice', {
     "circularly polarized only.",
     "absent.",
     "strongly linearly polarized."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
@@ -532,7 +536,8 @@ Feynman.add('1-32', 'practice', {
     "<i>I=I<sub>max</sub>cosβ</i>.",
     "<i>I=I<sub>max</sub>sinβcosβ</i>.",
     "<i>I=I<sub>max</sub>β<sup>2</sup></i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
@@ -543,18 +548,20 @@ Feynman.add('1-32', 'practice', {
     "<i>n/(σ L)</i>.",
     "<i>nσ L</i>.",
     "<i>n+σ+L</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 16,
-   "prompt": "<p>A direct beam loses <i>25%</i> of its power, while an integrating detector finds <i>20%</i> was scattered. What conclusion is best?</p>",
+   "prompt": "<p>The direct beam loses <span class=\"fl-inline\">25\\%</span> of the incident power. An integrating detector collects scattered light equal to <span class=\"fl-inline\">20\\%</span> of the incident power. What conclusion is best?</p>",
    "choices": [
     "At most about <i>5%</i> remains for absorption and other unmeasured losses, before uncertainty corrections.",
     "All <i>25%</i> was absorbed.",
     "Scattering must be zero.",
     "Energy conservation is violated."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
@@ -565,7 +572,8 @@ Feynman.add('1-32', 'practice', {
     "<i>a/c</i>",
     "<i>2π a/λ</i>",
     "<i>λ/(ac)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
@@ -576,7 +584,8 @@ Feynman.add('1-32', 'practice', {
     "Free electron: Rayleigh only; bound electron: Thomson only",
     "Large droplet: Thomson; vacuum: Rayleigh",
     "Resonant atom: frequency-independent Thomson at all energies"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
@@ -587,7 +596,8 @@ Feynman.add('1-32', 'practice', {
     "The number of contributing particles or their number density and illuminated volume",
     "The antenna feed current",
     "The classical electron radius alone"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",
