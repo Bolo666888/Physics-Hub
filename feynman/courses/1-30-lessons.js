@@ -263,7 +263,7 @@ Feynman.add('1-30', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Evaluate <i>J_ε=∫<sub>z</sub><sup>∞</sup> e<sup>−(ε+ik)r</sup> dr</i> for <i>ε&gt;0</i>, then take <i>ε→0<sup>+</sup></i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">J_\\varepsilon=\\left[-\\frac{e^{-(\\varepsilon+ik)r}}{\\varepsilon+ik}\\right]_z^\\infty=\\frac{e^{-(\\varepsilon+ik)z}}{\\varepsilon+ik}</span><p>Therefore</p><span class=\"fl-display\">\\lim_{\\varepsilon\\to0^+}J_\\varepsilon=\\frac{e^{-ikz}}{ik}</span><p>With <i>k=ω/c</i>, this is <i>ce<sup>−iω z/c</sup>/(iω)</i>.</p><p><b>Interpretation.</b> The taper selects the physically outgoing, finite contribution.</p><p><b>Reasonableness check.</b> The result has units of length, matching the integration variable.</p>",
+    "body": "<p><b>Problem.</b> Evaluate <span class=\"fl-inline\">J_\\epsilon=\\int_z^\\infty e^{-(\\epsilon+ik)r}\\,dr</span> for <i>ε&gt;0</i>, then take <i>ε→0<sup>+</sup></i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">J_\\varepsilon=\\left[-\\frac{e^{-(\\varepsilon+ik)r}}{\\varepsilon+ik}\\right]_z^\\infty=\\frac{e^{-(\\varepsilon+ik)z}}{\\varepsilon+ik}</span><p>Therefore</p><span class=\"fl-display\">\\lim_{\\varepsilon\\to0^+}J_\\varepsilon=\\frac{e^{-ikz}}{ik}</span><p>With <i>k=ω/c</i>, this is <i>ce<sup>−iω z/c</sup>/(iω)</i>.</p><p><b>Interpretation.</b> The taper selects the physically outgoing, finite contribution.</p><p><b>Reasonableness check.</b> The result has units of length, matching the integration variable.</p>",
     "heading": "Worked Example 19 - Regularizing the radial integral",
     "kind": "example"
    },
