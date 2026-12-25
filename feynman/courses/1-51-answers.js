@@ -362,7 +362,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-37": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Linear deep-water theory gives nearly circular surface orbits with amplitude decaying roughly as <i>e<sup>kz</sup></i>.</p><p>Finite amplitude adds a small Stokes drift, so the circles are an excellent first approximation rather than an exact universal statement.</p>",
+  "why": "<p>Set <span class=\"fl-inline\">z=0</span> at the undisturbed surface, positive upward. To first order a parcel at mean height <span class=\"fl-inline\">z</span> has displacement components proportional to <span class=\"fl-inline\">\\cos\\theta</span> and <span class=\"fl-inline\">\\sin\\theta</span>, both with magnitude scale <span class=\"fl-inline\">ae^{kz}</span>. Squaring and adding gives a circle of radius <span class=\"fl-inline\">ae^{kz}</span>. At depth <span class=\"fl-inline\">1/k</span> the radius falls to <span class=\"fl-inline\">a/e</span>. Small forward drift can appear at higher order.</p>",
   "other": {
    "A": "<p>The crest pattern advances, but one parcel mostly oscillates around a local position.</p>",
    "B": "<p>Incompressibility requires horizontal flow as the surface rises and falls.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 11,
-  "why": "<p><i>ω<sup>2</sup>=gktanh(kh)</i> joins deep and shallow gravity-wave regimes.</p><p>For <i>kh&gt;&gt;1</i>, the hyperbolic tangent tends to one; for <i>kh&lt;&lt;1</i>, it tends to <i>kh</i>.</p>",
+  "why": "<p>For a linear wave over a horizontal bottom the vertical dependence of the velocity potential is proportional to <span class=\"fl-inline\">\\cosh[k(z+h)]</span>, giving zero normal velocity at <span class=\"fl-inline\">z=-h</span>. The ratio of its vertical derivative to its value at the surface is <span class=\"fl-inline\">k\\tanh(kh)</span>. The free-surface conditions then give</p><span class=\"fl-display\">\\omega^2=gk\\tanh(kh).</span><p>This recovers <span class=\"fl-inline\">gk</span> for deep water and <span class=\"fl-inline\">ghk^2</span> for shallow water.</p>",
   "other": {
    "A": "<p>It lacks a square and is dimensionally inconsistent because <i>gk</i> has units of inverse seconds squared.</p>",
    "B": "<p><i>gh/k</i> has the wrong dimensions and wrong depth dependence.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 12,
-  "why": "<p><i>kh=(2π/λ)h=2π(40/80)=π</i>.</p><p>Because <i>tanhπ</i> is close to one, the deep-water approximation is already quite accurate here.</p>",
+  "why": "<p>The wave number is <span class=\"fl-inline\">k=2\\pi/\\lambda</span>, so</p><span class=\"fl-display\">kh=2\\pi\\frac{40.0\\,\\mathrm{m}}{80.0\\,\\mathrm{m}}=\\pi.</span><p>Depth and wavelength must be in the same units. Here <span class=\"fl-inline\">\\tanh\\pi\\simeq0.9963</span>, so the finite-depth phase speed is only about <span class=\"fl-inline\">0.19\\%</span> below the deep-water value.</p>",
   "other": {
    "B": "<p>This is only the depth-to-wavelength ratio <i>h/λ</i>, before multiplying by <i>2π</i>.</p>",
    "C": "<p>It would correspond to depth equal to one full wavelength.</p>",
@@ -392,9 +392,9 @@ Feynman.add('1-51', 'answers', {
  "MCQ-40": {
   "answer": "B",
   "page": 12,
-  "why": "<p><i>v<sub>p</sub>=√(gλ/(2π))=√(9.81(40)/(2π))=7.90 m/s</i>.</p><p>A dimensional check and the square root both matter. The corresponding group speed is about <i>3.95 m/s</i>.</p>",
+  "why": "<p>For deep water <span class=\"fl-inline\">\\omega^2=gk</span>. Divide by <span class=\"fl-inline\">k^2</span> and use <span class=\"fl-inline\">k=2\\pi/\\lambda</span> to find</p><span class=\"fl-display\">v_p^2=\\frac{g\\lambda}{2\\pi}\\simeq62.45\\,\\mathrm{m^2/s^2}.</span><p>Taking the square root gives <span class=\"fl-inline\">v_p\\simeq7.90\\,\\mathrm{m/s}</span>. A narrow packet at this wavelength travels at half that speed, about <span class=\"fl-inline\">3.95\\,\\mathrm{m/s}</span>.</p>",
   "other": {
-   "A": "<p>It results from dividing by <i>2π</i> after rather than before the square root.</p>",
+   "A": "<p>A crest speed of <span class=\"fl-inline\">2.50\\,\\mathrm{m/s}</span> would imply <span class=\"fl-inline\">\\lambda=2\\pi v_p^2/g\\simeq4.00\\,\\mathrm m</span>, one tenth the given wavelength.</p>",
    "C": "<p>It is close to <i>√(gλ)</i>, missing the factor <i>2π</i>.</p>",
    "D": "<p>It is the value inside the square root, with speed-squared dimensions.</p>"
   }
@@ -402,7 +402,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 12,
-  "why": "<p>With <i>ω=√(gk)</i>, differentiation gives <i>v<sub>g</sub>=dω/dk=½√(g/k)=v<sub>p</sub>/2</i>.</p><p>The envelope and energy travel more slowly than individual phase crests.</p>",
+  "why": "<p>Crest speed is the ratio <span class=\"fl-inline\">\\omega/k</span>, while a narrow packet travels at the slope of the dispersion curve. For <span class=\"fl-inline\">\\omega=\\sqrt{gk}</span>,</p><span class=\"fl-display\">v_g=\\frac{d\\omega}{dk}=\\frac12\\sqrt{\\frac{g}{k}}=\\frac{v_p}{2}.</span><p>The envelope and its energy move more slowly than the crests.</p>",
   "other": {
    "B": "<p>Equality occurs in a nondispersive linear <i>ω(k)</i>, not deep-water gravity waves.</p>",
    "C": "<p>It reverses the factor and the observed crest-through-packet motion.</p>",
@@ -412,17 +412,17 @@ Feynman.add('1-51', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 12,
-  "why": "<p><i>v<sub>g</sub>=v<sub>p</sub>/2=5.00 m/s</i>, so <i>t=5000/5.00=1000 s</i>.</p><p>The question asks when the packet arrives. Tracking a single crest would answer a different kinematic question.</p>",
+  "why": "<p>Use the envelope speed <span class=\"fl-inline\">v_g=v_p/2=5.00\\,\\mathrm{m/s}</span>. First convert <span class=\"fl-inline\">5.00\\,\\mathrm{km}</span> to <span class=\"fl-inline\">5000\\,\\mathrm m</span>. The travel time is</p><span class=\"fl-display\">t=\\frac{5000\\,\\mathrm m}{5.00\\,\\mathrm{m/s}}=1000\\,\\mathrm s.</span><p>A phase front would traverse the same distance in <span class=\"fl-inline\">500\\,\\mathrm s</span> in an extended wave train.</p>",
   "other": {
    "A": "<p>It uses twice the phase speed.</p>",
    "B": "<p>It uses <i>v<sub>p</sub>=10.0 m/s</i> instead of the envelope speed.</p>",
-   "C": "<p>It uses neither relevant speed consistently.</p>"
+   "C": "<p>A travel time of <span class=\"fl-inline\">750\\,\\mathrm s</span> would require a group speed of <span class=\"fl-inline\">6.67\\,\\mathrm{m/s}</span>, two thirds of the stated phase speed.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Nearby frequency components interfere to form an envelope, while the faster phase pattern advances through it.</p><p>Following the envelope reveals continuous energy transport even as recognizable crests grow and fade.</p>",
+  "why": "<p>The overlap of neighboring frequencies gives a slow envelope traveling at <span class=\"fl-inline\">v_g</span>. Relative to it, a crest advances at <span class=\"fl-inline\">v_p-v_g=v_p/2</span> for a narrow deep-water gravity-wave packet. As the crest crosses the packet its amplitude grows and then falls because the components move into and out of phase.</p>",
   "other": {
    "A": "<p>Mass and energy remain conserved; no water is created or destroyed.</p>",
    "C": "<p>For deep gravity waves <i>v<sub>g</sub>=v<sub>p</sub>/2</i>, not zero.</p>",

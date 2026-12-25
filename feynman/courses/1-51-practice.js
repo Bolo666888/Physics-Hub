@@ -441,18 +441,20 @@ Feynman.add('1-51', 'practice', {
     "only vertically",
     "in a straight line opposite propagation",
     "on a circle, with orbital size decreasing at depth"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
    "prompt": "<p>For finite-depth gravity waves without surface tension, the dispersion relation is</p>",
    "choices": [
-    "<i>ω=gk</i>",
-    "<i>ω<sup>2</sup>=gh/k</i>",
-    "<i>ω<sup>2</sup>=gktanh(kh)</i>",
-    "<i>ω<sup>2</sup>=g/k</i>"
-   ]
+    "<span class=\"fl-inline\">\\omega=gk</span>",
+    "<span class=\"fl-inline\">\\omega^2=gh/k</span>",
+    "<span class=\"fl-inline\">\\omega^2=gk\\tanh(kh)</span>",
+    "<span class=\"fl-inline\">\\omega^2=g/k</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
@@ -463,7 +465,8 @@ Feynman.add('1-51', 'practice', {
     "<i>0.500</i>",
     "<i>2π</i>",
     "<i>40.0</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
@@ -474,7 +477,8 @@ Feynman.add('1-51', 'practice', {
     "<i>7.90 m/s</i>",
     "<i>19.8 m/s</i>",
     "<i>62.5 m/s</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
@@ -485,7 +489,8 @@ Feynman.add('1-51', 'practice', {
     "equal to the phase velocity",
     "twice the phase velocity",
     "independent of wavelength while phase velocity varies"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
@@ -496,7 +501,8 @@ Feynman.add('1-51', 'practice', {
     "<i>500 s</i>",
     "<i>750 s</i>",
     "<i>1000 s</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
@@ -507,7 +513,8 @@ Feynman.add('1-51', 'practice', {
     "Interference lets phase crests move through a slower envelope.",
     "The group velocity is zero.",
     "Every crest is permanently attached to one water parcel."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
