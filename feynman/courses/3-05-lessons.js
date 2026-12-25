@@ -501,22 +501,22 @@ Feynman.add('3-05', 'lessons', [
   "page": 18,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> A pure spin-one beam enters an analyzer along <i>z</i>. What projection values and spatial channels occur?</p><p><b>Plan.</b> Use eigenvalues of <i>S<sub>z</sub></i>.</p><p><b>Calculation.</b> The projections are <i>+</i>ℏ<i>,0,-</i>ℏ, producing three resolved channels in an ideal field gradient.</p><p><b>Interpretation.</b> The central channel is a real quantum outcome rather than no interaction.</p><p><b>Check.</b> Probabilities across the channels sum to one.</p><p><b>Next step.</b> A spin-one-half beam would give two channels.</p>",
+    "body": "<p><b>Problem.</b> A pure spin-one beam enters an ideal Stern–Gerlach analyzer along <span class=\"fl-inline\">z</span>. What projection values and spatial channels are possible?</p><p><b>Solution.</b> Expand the spin state as <span class=\"fl-inline\">c_+|{+}z\\rangle+c_0|0z\\rangle+c_-|{-}z\\rangle</span>. The analyzer separates the eigenvalues of <span class=\"fl-inline\">S_z</span>.</p><span class=\"fl-display\">S_z|mz\\rangle=m\\hbar|mz\\rangle,\\qquad m=+1,0,-1.</span><p>The three possible channels carry fractions <span class=\"fl-inline\">|c_+|^2,|c_0|^2,|c_-|^2</span>. The central beam represents a measured zero projection. A channel with zero coefficient is empty.</p><p><b>Check.</b> Normalization makes the fractions sum to one. The same count <span class=\"fl-inline\">2s+1</span> gives two possible beams for spin one-half.</p>",
     "heading": "Worked Example 1 - Three Stern-Gerlach channels",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Atoms selected in <i>|0<sub>z</sub></i>⟩ immediately enter another ideal <i>z</i> analyzer.</p><p><b>Plan.</b> Project an eigenstate onto the same basis.</p><p><b>Calculation.</b> The <i>0<sub>z</sub></i> output occurs with probability one, and outer outputs have probability zero.</p><p><b>Interpretation.</b> An ideal filter both measured and prepared the transmitted state.</p><p><b>Check.</b> Normalization is immediate.</p><p><b>Next step.</b> Field noise or nonadiabatic propagation can reduce repeatability.</p>",
+    "body": "<p><b>Problem.</b> Atoms selected in <span class=\"fl-inline\">|0z\\rangle</span> immediately enter another ideal <span class=\"fl-inline\">z</span> analyzer. What fractions reach the three outputs?</p><p><b>Solution.</b> The first filter prepares a normalized eigenstate. Orthogonality of the second analyzer’s basis gives</p><span class=\"fl-display\">P(mz\\mid0z)=|\\langle mz|0z\\rangle|^2=\\delta_{m0}.</span><p>In the order <span class=\"fl-inline\">+,0,-</span> the fractions are <span class=\"fl-inline\">(0,1,0)</span>. These are fractions of the selected beam.</p><p><b>Check.</b> If only 30% of the original atoms passed the first filter, 30% of the original beam reaches the second central port. A rotation or stray field between devices could change that result.</p>",
     "heading": "Worked Example 2 - Repeat a selected filter",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Prepare <i>|+<sub>z</sub></i>⟩ and analyze along <i>x</i>.</p><p><b>Plan.</b> Set <i>θ=π/2</i> in spin-one rotation probabilities.</p><p><b>Calculation.</b> The probabilities for <i>+<sub>x</sub>,0<sub>x</sub>,-<sub>x</sub></i> are <i>1/4,1/2,1/4</i>.</p><p><b>Interpretation.</b> A sharp <i>z</i> projection is not sharp along <i>x</i>.</p><p><b>Check.</b> The probabilities sum to one and outer channels are symmetric.</p><p><b>Next step.</b> A mixed input can produce the same one-basis probabilities but differ under further tests.</p>",
+    "body": "<p><b>Problem.</b> Prepare <span class=\"fl-inline\">|{+}z\\rangle</span> and analyze along <span class=\"fl-inline\">x</span>. What are the three probabilities?</p><p><b>Solution.</b> For an axis at angle <span class=\"fl-inline\">\\theta</span> the first column of the chapter’s spin-one basis transformation gives amplitudes</p><span class=\"fl-display\">\\left(\\frac{1+\\cos\\theta}{2},-\\frac{\\sin\\theta}{\\sqrt2},\\frac{1-\\cos\\theta}{2}\\right).</span><p>At <span class=\"fl-inline\">\\theta=\\pi/2</span> these are <span class=\"fl-inline\">(1/2,-1/\\sqrt2,1/2)</span>. Squaring gives <span class=\"fl-inline\">(1/4,1/2,1/4)</span>, symmetric in the outer channels and summing to one.</p><p><b>Extension.</b> An incoherent mixture of the three <span class=\"fl-inline\">x</span> states in these proportions passes the same <span class=\"fl-inline\">x</span> test. Its <span class=\"fl-inline\">+z</span> probability is <span class=\"fl-inline\">(1/4)^2+(1/2)^2+(1/4)^2=3/8</span>, whereas the original preparation gives one.</p>",
     "heading": "Worked Example 3 - Rotate a plus state by ninety degrees",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Prepare <i>|+<sub>z</sub></i>⟩ and analyze along axis <i>-z</i>.</p><p><b>Plan.</b> Use <i>θ=π</i>.</p><p><b>Calculation.</b> Relative to the reversed axis, the result labelled <i>-<sub>-z</sub></i> is certain because the physical projection vector is unchanged while the axis label reverses.</p><p><b>Interpretation.</b> Outcome labels depend on analyzer orientation.</p><p><b>Check.</b> The formulas give outer-channel exchange and zero central probability.</p><p><b>Next step.</b> Separately reversing field gradient only swaps spatial deflection positions.</p>",
+    "body": "<p><b>Problem.</b> Prepare <span class=\"fl-inline\">|{+}z\\rangle</span> and analyze along <span class=\"fl-inline\">\\mathbf n=-\\hat{\\mathbf z}</span>. Which projection label is certain?</p><p><b>Solution.</b> Reversing the axis changes the projection operator to <span class=\"fl-inline\">S_{\\mathbf n}=-S_z</span>. Hence</p><span class=\"fl-display\">S_{\\mathbf n}|{+}z\\rangle=-\\hbar|{+}z\\rangle.</span><p>The label is <span class=\"fl-inline\">m_{\\mathbf n}=-1</span>. Equivalently, the spin-one column at <span class=\"fl-inline\">\\theta=\\pi</span> gives probabilities <span class=\"fl-inline\">(0,0,1)</span> in descending order of <span class=\"fl-inline\">m_{\\mathbf n}</span>.</p><p><b>Check.</b> Reversing only the field gradient while keeping the quantization axis fixed reverses the spatial deflections. The projection eigenvalue referred to that fixed axis is unchanged.</p>",
     "heading": "Worked Example 4 - Reverse analyzer axis",
     "kind": "example"
    },
@@ -589,13 +589,13 @@ Feynman.add('3-05', 'lessons', [
     "body": "<p><b>Question.</b> How many ideal outputs does a spin-one Stern-Gerlach analyzer have?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Three, corresponding to projection quantum numbers <i>+1,0,-1</i>.</p>"
+    "answer": "<p><b>Answer.</b> Three channels are available because <span class=\"fl-inline\">m</span> takes the three values <span class=\"fl-inline\">+1,0,-1</span>. A particular input may leave some channels empty. Visibility of all three spots depends on preparation and spatial resolution.</p>"
    },
    {
     "body": "<p><b>Question.</b> What does selecting one channel do?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It prepares the corresponding analyzer eigenstate for downstream experiments.</p>"
+    "answer": "<p><b>Answer.</b> It prepares the corresponding normalized analyzer eigenstate among the transmitted atoms. The fraction transmitted is the incoming squared projection on that channel. A downstream probability conditioned on transmission uses only those survivors.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can an intermediate analyzer alter a later result?</p>",
