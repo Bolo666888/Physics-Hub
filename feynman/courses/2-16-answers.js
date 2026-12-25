@@ -172,81 +172,81 @@ Feynman.add('2-16', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Faraday emf requires a time derivative of linkage.</p>",
+  "why": "<p>A stationary secondary winding senses the rate of change of linked magnetic flux. For constant mutual inductance,</p><span class=\"fl-display\">\\mathcal E_2=-M\\frac{dI_1}{dt}.</span><p>A switch-on transient can give a pulse. Once the primary current settles to a constant value, the linked flux is steady and the induced emf vanishes.</p>",
   "other": {
-   "A": "<p>Geometry remains unchanged. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>It governs polarity, not a blanket prohibition. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Copper carries dc readily. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Geometry remains unchanged.</p>",
+   "B": "<p>It governs polarity, not a blanket prohibition.</p>",
+   "D": "<p>Copper carries dc readily.</p>"
   }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The induced voltage is proportional to the current derivative, not the current itself.</p>",
+  "why": "<p>For a fixed linear self-inductance, the induced emf in the positive current direction is <span class=\"fl-inline\">\\mathcal E_L=-L\\,dI/dt</span>. A rising positive current gives a negative emf. When that current falls the emf is positive and tends to sustain it.</p>",
   "other": {
-   "A": "<p>Inductance and resistance are distinct circuit properties. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>A steady linked flux creates no self-induced emf. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>An ideal inductor has zero voltage for constant current. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Inductance and resistance are distinct circuit properties.</p>",
+   "C": "<p>A steady linked flux creates no self-induced emf.</p>",
+   "D": "<p>An ideal inductor has zero voltage for constant current.</p>"
   }
  },
  "MCQ-20": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Terminal voltage needed to raise current is inductance times its rate of change; induced emf around the source convention has opposite sign.</p>",
+  "why": "<p>Under the passive sign convention current enters the terminal marked positive. The terminal drop balances the internally induced emf. For constant <span class=\"fl-inline\">L</span> the linkage is <span class=\"fl-inline\">\\lambda=LI</span>, so</p><span class=\"fl-display\">v_L=\\frac{d\\lambda}{dt}=L\\frac{dI}{dt}.</span><p>The loop emf opposing the change has the opposite sign.</p>",
   "other": {
-   "A": "<p>The dimensions are not volts. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>This is flux linkage, not voltage. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>No derivative means it cannot encode opposition to change. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>The dimensions are not volts.</p>",
+   "B": "<p>This is flux linkage, not voltage.</p>",
+   "C": "<p>No derivative means it cannot encode opposition to change.</p>"
   }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 13,
-  "why": "<p>This combination has time units and governs exponential current response.</p>",
+  "why": "<p>After subtracting the final steady current from the circuit equation, the remaining deviation <span class=\"fl-inline\">i</span> satisfies <span class=\"fl-inline\">L\\,di/dt+Ri=0</span>. Separate variables and integrate.</p><span class=\"fl-display\">i(t)=i(0)e^{-Rt/L}=i(0)e^{-t/\\tau}.</span><p>Matching exponents gives <span class=\"fl-inline\">\\tau=L/R</span>. Increasing inductance slows the transient at fixed resistance.</p>",
   "other": {
-   "A": "<p>The product does not generally have time units. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>This has inverse-time units. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>This has neither the correct scale nor units. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>The product does not generally have time units.</p>",
+   "B": "<p>This has inverse-time units.</p>",
+   "D": "<p>This has neither the correct scale nor units.</p>"
   }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The exponential rise leaves an unreached fraction <i>e<sup>−1</sup></i>.</p>",
+  "why": "<p>For a constant voltage applied at <span class=\"fl-inline\">t=0</span> to a series <span class=\"fl-inline\">RL</span> circuit with zero initial current,</p><span class=\"fl-display\">I(t)=\\frac VR(1-e^{-t/\\tau}).</span><p>Set <span class=\"fl-inline\">t=\\tau</span> and divide by <span class=\"fl-inline\">I_\\infty=V/R</span>. The reached fraction is <span class=\"fl-inline\">1-e^{-1}\\simeq0.632</span> and <span class=\"fl-inline\">e^{-1}\\simeq0.368</span> remains.</p>",
   "other": {
-   "B": "<p>That is the fraction retained in a decay, not reached in a rise. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>The asymptotic final value is not reached in finite time. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>One time constant gives about <i>0.632</i>, not one half. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>That is the fraction retained in a decay, not reached in a rise.</p>",
+   "C": "<p>The asymptotic final value is not reached in finite time.</p>",
+   "D": "<p>One time constant gives about <i>0.632</i>, not one half.</p>"
   }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Integrating power <i>LI dI/dt</i> over the current buildup gives this positive energy.</p>",
+  "why": "<p>In a lossless linear inductor the input power is <span class=\"fl-inline\">v_L i=Li\\,di/dt</span>. Accumulate this work as the current rises from zero.</p><span class=\"fl-display\">U=\\int_0^I Li\\,di=\\frac12 LI^2.</span><p>The stored energy is unchanged when the sign of the final current reverses.</p>",
   "other": {
-   "A": "<p>That is resistive power, not stored energy. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>The current dependence and dimensions are wrong. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>This has flux-linkage rather than energy units. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>That is resistive power, not stored energy.</p>",
+   "C": "<p>The current dependence and dimensions are wrong.</p>",
+   "D": "<p>This has flux-linkage rather than energy units.</p>"
   }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Air can ionize when no intended discharge path is available.</p>",
+  "why": "<p>A current <span class=\"fl-inline\">I_0</span> in the winding stores energy <span class=\"fl-inline\">LI_0^2/2</span>. Forcing that current toward zero over a very short interval <span class=\"fl-inline\">\\Delta t</span> requires a voltage of order <span class=\"fl-inline\">LI_0/\\Delta t</span>. The voltage across the opening gap can become large enough to ionize the gas, allowing current to continue through an arc.</p>",
   "other": {
-   "B": "<p>Circuit voltage can greatly exceed the battery during switching. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Stored field energy must be transferred. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Resistance opposes current and cannot generate infinite current. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>Circuit voltage can greatly exceed the battery during switching.</p>",
+   "C": "<p>Stored field energy must be transferred.</p>",
+   "D": "<p>Resistance opposes current and cannot generate infinite current.</p>"
   }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>It limits voltage and dissipates or recovers stored magnetic energy.</p>",
+  "why": "<p>Immediately after opening the supply path the coil current is still close to its initial value. A flyback path lets that current circulate while the energy <span class=\"fl-inline\">LI^2/2</span> is dissipated or recovered. A lower clamping voltage generally implies a slower current decay since <span class=\"fl-inline\">|dI/dt|=|v_L|/L</span>.</p>",
   "other": {
-   "A": "<p>Protection is intended to suppress destructive voltage. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>A controlled path permits gradual decay. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>The component does not change the coil's inductance sign. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Protection is intended to suppress destructive voltage.</p>",
+   "B": "<p>A controlled path permits gradual decay.</p>",
+   "C": "<p>The component does not change the coil's inductance sign.</p>"
   }
  },
  "MCQ-26": {

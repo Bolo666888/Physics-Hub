@@ -207,68 +207,74 @@ Feynman.add('2-16', 'practice', {
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>Why does a transformer not provide steady secondary voltage from steady dc after switch-on?</p>",
+   "prompt": "<p>A stationary transformer has a constant primary current after the switch-on transient. Why is there no continuing induced secondary voltage in that steady state?</p>",
    "choices": [
     "The turns ratio becomes zero.",
     "Lenz's rule forbids all secondary voltage.",
     "The core flux stops changing once current is steady.",
     "Copper cannot carry dc."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>What does self-inductance oppose?</p>",
+   "prompt": "<p>In a circuit with constant self-inductance, what does the self-induced emf oppose?</p>",
    "choices": [
     "Resistance only.",
     "Change in current.",
     "Magnetic flux regardless of time.",
     "Every steady current."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Which ideal inductor voltage relation is correct under passive sign convention?</p>",
+   "prompt": "<p>Which terminal voltage relation holds for an ideal inductor with constant <span class=\"fl-inline\">L</span> under the passive sign convention?</p>",
    "choices": [
-    "<i>v<sub>L</sub>=I/L</i>",
-    "<i>v<sub>L</sub>=LI</i>",
-    "<i>v<sub>L</sub>=L/I</i>",
-    "<i>v<sub>L</sub>=L dI/dt</i>"
-   ]
+    "<span class=\"fl-inline\">v_L=I/L</span>",
+    "<span class=\"fl-inline\">v_L=LI</span>",
+    "<span class=\"fl-inline\">v_L=L/I</span>",
+    "<span class=\"fl-inline\">v_L=L\\,dI/dt</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
    "page": 10,
    "prompt": "<p>What is the series RL time constant?</p>",
    "choices": [
-    "<i>LR</i>",
-    "<i>R/L</i>",
-    "<i>L/R</i>",
-    "<i>1/(LR)</i>"
-   ]
+    "<span class=\"fl-inline\">LR</span>",
+    "<span class=\"fl-inline\">R/L</span>",
+    "<span class=\"fl-inline\">L/R</span>",
+    "<span class=\"fl-inline\">1/(LR)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-22",
    "page": 10,
    "prompt": "<p>After one time constant, an RL current rising from zero reaches what fraction of its final value?</p>",
    "choices": [
-    "<i>1-e<sup>−1</sup></i>",
-    "<i>e<sup>−1</sup></i>",
-    "<i>1</i>",
-    "<i>1/2</i> exactly"
-   ]
+    "<span class=\"fl-inline\">1-e^{-1}</span>",
+    "<span class=\"fl-inline\">e^{-1}</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">1/2</span> exactly"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-23",
    "page": 10,
    "prompt": "<p>What energy is stored in a linear inductor carrying current <i>I</i>?</p>",
    "choices": [
-    "<i>RI<sup>2</sup></i>",
-    "<i>½LI<sup>2</sup></i>",
-    "<i>L/I<sup>2</sup></i>",
-    "<i>LI</i>"
-   ]
+    "<span class=\"fl-inline\">RI^2</span>",
+    "<span class=\"fl-inline\">\\tfrac12 LI^2</span>",
+    "<span class=\"fl-inline\">L/I^2</span>",
+    "<span class=\"fl-inline\">LI</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-24",
@@ -279,7 +285,8 @@ Feynman.add('2-16', 'practice', {
     "The battery voltage necessarily becomes zero everywhere.",
     "The magnetic field requires no energy path.",
     "Resistance instantly creates infinite current."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-25",
@@ -290,7 +297,8 @@ Feynman.add('2-16', 'practice', {
     "To force current to vanish instantaneously.",
     "To make inductance negative.",
     "To give inductive current a controlled route after switching."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-26",
