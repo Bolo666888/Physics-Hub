@@ -709,13 +709,15 @@ Feynman.add('2-17', 'practice', {
    "id": "FRQ-16",
    "page": 20,
    "title": "Coupled-coil pulse and dot convention",
-   "prompt": "<p><b>(a) (3 points)</b> For two fixed linear coils, write the two flux-linkage equations using <i>L<sub>1</sub>,L<sub>2</sub>,M</i>.</p><p><b>(b) (3 points)</b> Differentiate them to obtain both induced emfs and explain the role of the orientation or dot convention.</p><p><b>(c) (3 points)</b> If <i>I<sub>1</sub></i> rises linearly at rate <i>α</i> while <i>I<sub>2</sub>=0</i>, find both ideal induced emfs.</p><p><b>(d) (3 points)</b> When coil 2 is connected to a resistance, explain qualitatively how its current reacts back on coil 1 and identify the energy source and destination.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> For two fixed linear coils, write the two flux-linkage equations using <i>L<sub>1</sub>,L<sub>2</sub>,M</i>.</p><p><b>(b) (3 points)</b> Differentiate them to obtain both induced emfs and explain the role of the orientation or dot convention.</p><p><b>(c) (3 points)</b> If <i>I<sub>1</sub></i> rises linearly at rate <i>α</i> while <i>I<sub>2</sub>=0</i>, find both ideal induced emfs.</p><p><b>(d) (3 points)</b> When coil 2 is connected to a resistance, explain qualitatively how its current reacts back on coil 1 and identify the energy source and destination.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 20,
    "title": "Mechanical analogy for an inductive circuit",
-   "prompt": "<p><b>(a) (3 points)</b> Map ideal-inductor variables to a mass driven by force and justify the mapping from their equations.</p><p><b>(b) (3 points)</b> Add electrical resistance and mechanical viscous drag, then compare the time constants of their driven responses.</p><p><b>(c) (3 points)</b> Compare magnetic energy with kinetic energy and identify the generalized momentum-like electrical quantity.</p><p><b>(d) (3 points)</b> State two limits of the analogy and explain why <i>LI</i> is not literal mechanical momentum.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Map ideal-inductor variables to a mass driven by force and justify the mapping from their equations.</p><p><b>(b) (3 points)</b> Add electrical resistance and mechanical viscous drag, then compare the time constants of their driven responses.</p><p><b>(c) (3 points)</b> Compare magnetic energy with kinetic energy and identify the generalized momentum-like electrical quantity.</p><p><b>(d) (3 points)</b> State two limits of the analogy and explain why <i>LI</i> is not literal mechanical momentum.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
