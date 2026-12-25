@@ -82,42 +82,82 @@ Feynman.add('2-03', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Fix one unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span>. The signed contribution from a small patch is <span class=\"fl-inline\">\\mathbf A\\cdot\\hat{\\mathbf n}\\,dS</span>. Choosing <span class=\"fl-inline\">-\\hat{\\mathbf n}</span> negates every contribution. Reversing this convention changes neither the field nor the magnitude of the resulting flux.</p>"
+  "why": "<p>Fix one unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span>. The signed contribution from a small patch is <span class=\"fl-inline\">\\mathbf A\\cdot\\hat{\\mathbf n}\\,dS</span>. Choosing <span class=\"fl-inline\">-\\hat{\\mathbf n}</span> negates every contribution. Reversing this convention changes neither the field nor the magnitude of the resulting flux.</p>",
+  "other": {
+   "B": "<p>The area stays fixed but every normal projection changes sign. Only an original flux of zero would keep the same value.</p>",
+   "C": "<p>Absolute flux discards the distinction between crossing the disk along the chosen normal and crossing against it.</p>",
+   "D": "<p>A uniform field perpendicular to the open disk gives a nonzero flux of magnitude <span class=\"fl-inline\">FS</span> for disk area <span class=\"fl-inline\">S</span>.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The tangent vectors span a small parallelogram. Its oriented area vector is</p><span class=\"fl-display\">d\\mathbf a=(\\partial_u\\mathbf r\\times\\partial_v\\mathbf r)\\,du\\,dv.</span><p>The cross product supplies both the local normal and the area scale. Swapping the two vectors reverses the orientation. An open patch needs a stated choice of side before its flux has a definite sign.</p>"
+  "why": "<p>The tangent vectors span a small parallelogram. Its oriented area vector is</p><span class=\"fl-display\">d\\mathbf a=(\\partial_u\\mathbf r\\times\\partial_v\\mathbf r)\\,du\\,dv.</span><p>The cross product supplies both the local normal and the area scale. Swapping the two vectors reverses the orientation. An open patch needs a stated choice of side before its flux has a definite sign.</p>",
+  "other": {
+   "B": "<p>The magnitude gives the scalar area factor and contains no indication of which side is positive.</p>",
+   "C": "<p>The sum of the two tangent vectors is tangent to the patch. The area vector must be normal to both.</p>",
+   "D": "<p>The position vector can point in an arbitrary direction relative to a patch. Moving the coordinate origin would even change this proposed area.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 10,
-  "why": "<p>A unit change in <span class=\"fl-inline\">u</span> moves three units along <span class=\"fl-inline\">x</span>, while a unit change in <span class=\"fl-inline\">v</span> moves four along <span class=\"fl-inline\">y</span>. The two displacements are perpendicular. Their cross product points up and has magnitude <span class=\"fl-inline\">3\\times4=12</span>. A unit normal alone would lose the area factor.</p><span class=\"fl-display\">(3,0,0)\\times(0,4,0)=(0,0,12).</span>"
+  "why": "<p>A unit change in <span class=\"fl-inline\">u</span> moves three units along <span class=\"fl-inline\">x</span>, while a unit change in <span class=\"fl-inline\">v</span> moves four along <span class=\"fl-inline\">y</span>. The two displacements are perpendicular. Their cross product points up and has magnitude <span class=\"fl-inline\">3\\times4=12</span>. A unit normal alone would lose the area factor.</p><span class=\"fl-display\">(3,0,0)\\times(0,4,0)=(0,0,12).</span>",
+  "other": {
+   "A": "<p>The unit normal has the correct direction but omits the stretching by factors of three and four.</p>",
+   "B": "<p>This is the cross product in the order <span class=\"fl-inline\">(v,u)</span>. Using <span class=\"fl-inline\">(u,v)</span> points along <span class=\"fl-inline\">+z</span>.</p>",
+   "D": "<p>This is the sum of the two tangent vectors, which lies in the surface and cannot give the required normal.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The dot product measures the cosine of the angle times the lengths. It would give zero area for a rectangle. The cross product uses the sine and encodes orientation. Interchanging the tangent vectors multiplies that product by <span class=\"fl-inline\">-1</span> without altering its magnitude.</p>"
+  "why": "<p>The dot product measures the cosine of the angle times the lengths. It would give zero area for a rectangle. The cross product uses the sine and encodes orientation. Interchanging the tangent vectors multiplies that product by <span class=\"fl-inline\">-1</span> without altering its magnitude.</p>",
+  "other": {
+   "A": "<p>The area vector comes from a cross product. Interchanging its factors reverses its sign, even though a dot product would stay fixed.</p>",
+   "C": "<p>Interchanging factors preserves the parallelogram area <span class=\"fl-inline\">|\\mathbf r_u|\\,|\\mathbf r_v|\\sin\\theta</span>. Neither tangent length is inverted.</p>",
+   "D": "<p>Both orders give vectors perpendicular to the same tangent plane. The orientation changes between its two normals.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Resolve the field into components perpendicular and parallel to the plane. Only <span class=\"fl-inline\">F\\cos\\theta</span> crosses it, giving <span class=\"fl-inline\">\\Phi=FS\\cos\\theta</span> for the entire patch. At <span class=\"fl-inline\">90^\\circ</span> the field lies in the plane and the flux vanishes. Beyond <span class=\"fl-inline\">90^\\circ</span> it crosses against the normal.</p>"
+  "why": "<p>Resolve the field into components perpendicular and parallel to the plane. Only <span class=\"fl-inline\">F\\cos\\theta</span> crosses it, giving <span class=\"fl-inline\">\\Phi=FS\\cos\\theta</span> for the entire patch. At <span class=\"fl-inline\">90^\\circ</span> the field lies in the plane and the flux vanishes. Beyond <span class=\"fl-inline\">90^\\circ</span> it crosses against the normal.</p>",
+  "other": {
+   "B": "<p>Since the angle is measured from the normal, this sine picks out the magnitude of the field lying in the surface.</p>",
+   "C": "<p>This turns inward crossings into positive contributions and cannot give a signed flux for obtuse angles.</p>",
+   "D": "<p>Full field times area applies when the field is parallel to the positive normal. A tangent field gives zero instead.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Use <span class=\"fl-inline\">\\mathbf r=(x,y,f(x,y))</span>. The upward vector area is <span class=\"fl-inline\">(-f_x,-f_y,1)\\,dx\\,dy</span>. Its vertical component is exactly the projected area, so</p><span class=\"fl-display\">(0,0,F)\\cdot d\\mathbf a=F\\,dx\\,dy.</span><p>The increase in actual area on a steeper patch compensates for the smaller normal component of the field.</p>"
+  "why": "<p>Use <span class=\"fl-inline\">\\mathbf r=(x,y,f(x,y))</span>. The upward vector area is <span class=\"fl-inline\">(-f_x,-f_y,1)\\,dx\\,dy</span>. Its vertical component is exactly the projected area, so</p><span class=\"fl-display\">(0,0,F)\\cdot d\\mathbf a=F\\,dx\\,dy.</span><p>The increase in actual area on a steeper patch compensates for the smaller normal component of the field.</p>",
+  "other": {
+   "A": "<p>The area <span class=\"fl-inline\">dS</span> is measured along the tilted surface. Its normal projection factor is needed unless the patch is horizontal.</p>",
+   "C": "<p>For a horizontal graph both derivatives vanish. This expression would give zero just where the field is normal to the surface.</p>",
+   "D": "<p>The negative sign would describe the downward orientation. The upward vector area has positive <span class=\"fl-inline\">z</span> component.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 13,
-  "why": "<p>A normal points out of the box at every face. On the right face the contribution is <span class=\"fl-inline\">F_x\\,\\Delta y\\,\\Delta z</span>, while the left face contributes its negative. The other two pairs cancel in the same way. A constant field can carry flux through individual faces with zero net outflow.</p>"
+  "why": "<p>A normal points out of the box at every face. On the right face the contribution is <span class=\"fl-inline\">F_x\\,\\Delta y\\,\\Delta z</span>, while the left face contributes its negative. The other two pairs cancel in the same way. A constant field can carry flux through individual faces with zero net outflow.</p>",
+  "other": {
+   "A": "<p>A vector pointing out of one face of a box points into its opposite face. A single fixed vector cannot orient every face outward.</p>",
+   "B": "<p>Taking absolute values makes inward flux positive and counts through-flow twice.</p>",
+   "C": "<p>Ignoring the entry faces turns total through-flow into an apparent source. The problem asks for the net outward flux.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Start just inside the material and step out of it. At the outer surface this step increases <span class=\"fl-inline\">r</span>. At the inner surface it steps into the empty cavity and decreases <span class=\"fl-inline\">r</span>. For a radial field the signed flux from the material is therefore</p><span class=\"fl-display\">4\\pi b^2 F_r(b)-4\\pi a^2 F_r(a).</span>"
+  "why": "<p>Start just inside the material and step out of it. At the outer surface this step increases <span class=\"fl-inline\">r</span>. At the inner surface it steps into the empty cavity and decreases <span class=\"fl-inline\">r</span>. For a radial field the signed flux from the material is therefore</p><span class=\"fl-display\">4\\pi b^2 F_r(b)-4\\pi a^2 F_r(a).</span>",
+  "other": {
+   "A": "<p>At the inner face increasing <span class=\"fl-inline\">r</span> takes you from the cavity into the material. Outward from the material points the other way there.</p>",
+   "B": "<p>Both of these normals point into the shell. They would reverse the sign of its entire boundary flux.</p>",
+   "D": "<p>The inner normal is correct, but leaving the outer surface of the material requires increasing <span class=\"fl-inline\">r</span>.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "B",
