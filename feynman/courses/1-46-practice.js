@@ -646,25 +646,29 @@ Feynman.add('1-46', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Microscopic time reversal",
-   "prompt": "<p><b>(a) (3 points)</b> State the assumptions under which <b><i>x</i></b> <i>(-t)</i> is a solution when <b><i>x</i></b> <i>(t)</i> is.</p><p><b>(b) (3 points)</b> Show how velocity and acceleration transform.</p><p><b>(c) (3 points)</b> Apply the transformation to an elastic two-body collision.</p><p><b>(d) (3 points)</b> Name two qualifications to the claim that a complex system explores all configurations.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> State assumptions under which <span class=\"fl-inline\">\\mathbf x(-t)</span> is a solution whenever <span class=\"fl-inline\">\\mathbf x(t)</span> is.</p><p><b>(b) (3 points)</b> Show how velocity and acceleration transform.</p><p><b>(c) (3 points)</b> Apply the transformation to an elastic two-body collision.</p><p><b>(d) (3 points)</b> Name two restrictions on the claim that a complex system explores all configurations.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Mechanical Maxwell demon",
-   "prompt": "<p><b>(a) (3 points)</b> Describe the molecule-sorting goal of Maxwell's demon.</p><p><b>(b) (3 points)</b> Explain why a spring trapdoor behaves like the ratchet pawl.</p><p><b>(c) (3 points)</b> Include the finite controller in a complete thermodynamic boundary.</p><p><b>(d) (3 points)</b> State the modern information-thermodynamic refinement.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Describe the molecule-sorting goal of Maxwell's demon.</p><p><b>(b) (3 points)</b> Explain why a spring trapdoor behaves like the ratchet pawl.</p><p><b>(c) (3 points)</b> Include the finite controller in a complete thermodynamic boundary.</p><p><b>(d) (3 points)</b> State the modern information-thermodynamic refinement.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Landauer calculation",
-   "prompt": "<p><b>(a) (3 points)</b> Calculate <i>kTln2</i> at <i>T=300 K</i>.</p><p><b>(b) (3 points)</b> Find the ideal heat for erasing one trillion maximally unknown bits.</p><p><b>(c) (3 points)</b> Explain why a known bit can have a lower reset cost.</p><p><b>(d) (3 points)</b> Explain why storing data forever without reset is not a cyclic engine.</p>"
+   "prompt": "<p>An ideal symmetric memory at <span class=\"fl-inline\">300\\,\\mathrm K</span> is reset to a standard state without correlated side information.</p><p><b>(a) (3 points)</b> Calculate <span class=\"fl-inline\">k_BT\\ln2</span> for one unbiased bit.</p><p><b>(b) (3 points)</b> Find the ideal heat for resetting <span class=\"fl-inline\">10^{12}</span> independent unbiased bits.</p><p><b>(c) (3 points)</b> Explain why a known bit can have a smaller reset cost.</p><p><b>(d) (3 points)</b> Explain why storing records indefinitely without reset does not give a cyclic engine.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Isothermal expansion entropy",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <i>Δ S=Nkln(V<sub>2</sub>/V<sub>1</sub>)</i> for a reversible ideal-gas path.</p><p><b>(b) (3 points)</b> Calculate the change for <i>2.00 mol</i> expanding from <i>5.00 L</i> to <i>15.0 L</i>.</p><p><b>(c) (3 points)</b> State the change for an insulated free expansion between the same endpoints.</p><p><b>(d) (3 points)</b> Explain why <i>Q=0</i> on the actual free expansion does not make entropy change zero.</p>"
+   "prompt": "<p>An ideal gas changes between states at the same temperature, expanding from <span class=\"fl-inline\">V_1</span> to <span class=\"fl-inline\">V_2</span>.</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">\\Delta S=Nk_B\\ln(V_2/V_1)</span> using a reversible isotherm.</p><p><b>(b) (3 points)</b> Evaluate the change for <span class=\"fl-inline\">2.00\\,\\mathrm{mol}</span> expanding from <span class=\"fl-inline\">5.00</span> to <span class=\"fl-inline\">15.0\\,\\mathrm L</span>.</p><p><b>(c) (3 points)</b> Find the entropy change for insulated free expansion between the same endpoints.</p><p><b>(d) (3 points)</b> Explain why zero actual heat in that process does not imply zero entropy change.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
