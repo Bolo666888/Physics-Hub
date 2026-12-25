@@ -653,7 +653,7 @@ Feynman.add('1-09', 'practice', {
    "id": "FRQ-08",
    "page": 16,
    "title": "Forward-Euler oscillator",
-   "prompt": "<p>Apply forward Euler to <i>x''=-x</i> with <i>x<sub>0</sub>=1.000</i>, <i>v<sub>0</sub>=0</i>, and <i>Δ t=0.200</i>.</p><p><b>(a)</b> [3 points] Compute <i>(x<sub>1</sub>,v<sub>1</sub>)</i> and <i>(x<sub>2</sub>,v<sub>2</sub>)</i>, showing the acceleration used at each step.</p><p><b>(b)</b> [3 points] Compare <i>x<sub>2</sub></i> and <i>v<sub>2</sub></i> with the exact values at <i>t=0.400</i>. Give signed errors.</p><p><b>(c)</b> [3 points] Calculate <i>E<sub>n</sub>=(1)/(2)(x<sub>n</sub><sup>2</sup>+v<sub>n</sub><sup>2</sup>)</i> for <i>n=0,1,2</i> and describe the trend.</p><p><b>(d)</b> [3 points] Explain the expected global error scaling and propose a numerical test that would distinguish discretization drift from a physical energy source.</p>",
+   "prompt": "<p>Apply forward Euler to <i>x''=-x</i> with <i>x<sub>0</sub>=1.000</i>, <i>v<sub>0</sub>=0</i>, and <i>Δ t=0.200</i>.</p><p><b>(a)</b> [3 points] Compute <i>(x<sub>1</sub>,v<sub>1</sub>)</i> and <i>(x<sub>2</sub>,v<sub>2</sub>)</i>, showing the acceleration used at each step.</p><p><b>(b)</b> [3 points] Compare <i>x<sub>2</sub></i> and <i>v<sub>2</sub></i> with the exact values at <i>t=0.400</i>. Give signed errors.</p><p><b>(c)</b> [3 points] Calculate <span class=\"fl-inline\">E_n=\\tfrac12(x_n^2+v_n^2)</span> for <i>n=0,1,2</i> and describe the trend.</p><p><b>(d)</b> [3 points] Explain the expected global error scaling and propose a numerical test that would distinguish discretization drift from a physical energy source.</p>",
    "section": "6"
   },
   {

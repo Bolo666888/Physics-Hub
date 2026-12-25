@@ -414,7 +414,7 @@ Feynman.add('1-08', 'practice', {
    "prompt": "<p>Which position formula applies for constant one-dimensional acceleration <i>a</i> with initial conditions <i>x<sub>0</sub></i> and <i>v<sub>0</sub></i> at <i>t=0</i>?</p>",
    "choices": [
     "<span class=\"fl-inline\">x=x_0+\\tfrac12 v_0t^2+at</span>",
-    "<i>x=x<sub>0</sub>+v<sub>0</sub>t+(1)/(2)at<sup>2</sup></i>",
+    "<span class=\"fl-inline\">x=x_0+v_0t+\\tfrac12at^2</span>",
     "<i>x=v<sub>0</sub>+at</i>",
     "<i>x=x<sub>0</sub>+at<sup>2</sup></i>"
    ],
@@ -426,7 +426,7 @@ Feynman.add('1-08', 'practice', {
    "prompt": "<p>Which constant-acceleration relation eliminates time?</p>",
    "choices": [
     "<i>a=(x-x<sub>0</sub>)/t</i>",
-    "<i>x=x<sub>0</sub>+v<sub>0</sub>t+(1)/(2)at<sup>2</sup></i>",
+    "<span class=\"fl-inline\">x=x_0+v_0t+\\tfrac12at^2</span>",
     "<i>v=v<sub>0</sub>+at</i>",
     "<i>v<sup>2</sup>=v<sub>0</sub><sup>2</sup>+2a(x-x<sub>0</sub>)</i>"
    ],
@@ -495,7 +495,7 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>For a horizontal launch with <i>x=ut</i> and <i>y=-(1)/(2)gt<sup>2</sup></i>, what is the path equation after eliminating <i>t</i>?</p>",
+   "prompt": "<p>For a horizontal launch with <i>x=ut</i> and <span class=\"fl-inline\">y=-\\tfrac12gt^2</span>, what is the path equation after eliminating <i>t</i>?</p>",
    "choices": [
     "<i>y=-gx<sup>2</sup>/(2u)</i>",
     "<i>y=-(g/2u)x</i>",
