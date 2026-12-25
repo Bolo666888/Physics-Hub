@@ -105,29 +105,32 @@ Feynman.add('2-25', 'practice', {
     "Only momentum magnitude conservation.",
     "Energy conservation and all three momentum-component conservation laws.",
     "Conservation of coordinate time."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>With signature <i>+---</i>, what is <i>A· B</i>?</p>",
+   "prompt": "<p>With signature <span class=\"fl-inline\">(+,-,-,-)</span> and four-vectors <span class=\"fl-inline\">A^\\mu=(A^0,\\mathbf A)</span> and <span class=\"fl-inline\">B^\\mu=(B^0,\\mathbf B)</span>, what is <span class=\"fl-inline\">A\\cdot B</span>?</p>",
    "choices": [
-    "<b><i>A</i></b> <i>×</i> <b><i>B</i></b>",
-    "<i>A<sup>0</sup>B<sup>0</sup>+</i> <b><i>A</i></b> <i>·</i> <b><i>B</i></b>",
-    "<i>A<sup>0</sup>+B<sup>0</sup>-</i> <b><i>A</i></b> <i>-</i> <b><i>B</i></b>",
-    "<i>A<sup>0</sup>B<sup>0</sup>-</i> <b><i>A</i></b> <i>·</i> <b><i>B</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf A\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">A^0B^0+\\mathbf A\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">A^0+B^0-\\mathbf A-\\mathbf B</span>",
+    "<span class=\"fl-inline\">A^0B^0-\\mathbf A\\cdot\\mathbf B</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>Which interval is lightlike?</p>",
+   "prompt": "<p>Which condition makes the separation of two distinct events lightlike?</p>",
    "choices": [
-    "<i>c<sup>2</sup>Δ t<sup>2</sup>&lt;|Δ</i> <b><i>x</i></b> <i>|<sup>2</sup></i>",
-    "<i>c<sup>2</sup>Δ t<sup>2</sup>&gt;|Δ</i> <b><i>x</i></b> <i>|<sup>2</sup></i>",
-    "<i>Δ t=0</i> for every separation.",
-    "<i>c<sup>2</sup>Δ t<sup>2</sup>=|Δ</i> <b><i>x</i></b> <i>|<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">c^2\\Delta t^2&lt;|\\Delta\\mathbf x|^2</span>",
+    "<span class=\"fl-inline\">c^2\\Delta t^2&gt;|\\Delta\\mathbf x|^2</span>",
+    "<span class=\"fl-inline\">\\Delta t=0</span> for every spatial separation.",
+    "<span class=\"fl-inline\">c^2\\Delta t^2=|\\Delta\\mathbf x|^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -138,18 +141,20 @@ Feynman.add('2-25', 'practice', {
     "Only if the events are lightlike.",
     "Yes, whenever the events are simultaneous.",
     "No, because the interval's sign is invariant."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>At a reaction threshold, what is special in the center-of-momentum frame?</p>",
+   "prompt": "<p>At the production threshold for a set of massive particles, what is special in the center-of-momentum frame?</p>",
    "choices": [
     "Initial momentum is not conserved.",
     "Every final particle is at rest in the laboratory.",
     "Final products have no relative kinetic energy.",
     "All rest masses vanish."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -160,18 +165,20 @@ Feynman.add('2-25', 'practice', {
     "Momentum cannot be added.",
     "The system has no center-of-momentum frame.",
     "Rest mass is never invariant."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>What beam kinetic energy threshold does the proton-antiproton example give?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">p+p\\to p+p+p+\\bar p</span> with one target proton initially at rest, what is the threshold kinetic energy of the incoming proton?</p>",
    "choices": [
-    "<i>6m<sub>p</sub>c<sup>2</sup></i>",
-    "<i>7m<sub>p</sub>c<sup>2</sup></i>",
-    "<i>2m<sub>p</sub>c<sup>2</sup></i>",
-    "<i>4m<sub>p</sub>c<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">6m_pc^2</span>",
+    "<span class=\"fl-inline\">7m_pc^2</span>",
+    "<span class=\"fl-inline\">2m_pc^2</span>",
+    "<span class=\"fl-inline\">4m_pc^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -182,7 +189,8 @@ Feynman.add('2-25', 'practice', {
     "Expand every contraction into components and change all signs consistently.",
     "Keep the mass-shell sign but change only the interval sign.",
     "Use Euclidean dot products for derivatives only."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",

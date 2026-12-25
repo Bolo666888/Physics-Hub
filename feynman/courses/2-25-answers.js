@@ -82,81 +82,81 @@ Feynman.add('2-25', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 9,
-  "why": "<p>A four-vector equality contains four coupled component equations. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Write the incoming and outgoing totals as four-vectors. Equality of the time components conserves total energy, and equality of the spatial entries conserves momentum separately along <span class=\"fl-inline\">x</span>, <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span>.</p><span class=\"fl-display\">\\sum_{\\rm in}P^\\mu=\\sum_{\\rm out}P^\\mu</span><p>In a collision, kinetic energy can become internal energy while all four equations still hold.</p>",
   "other": {
-   "A": "<p>Rest and interaction energy may matter. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>All vector components and energy are included. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Time is a coordinate, not a conserved collision quantity. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Rest and interaction energy may matter.</p>",
+   "B": "<p>All vector components and energy are included.</p>",
+   "D": "<p>Time is a coordinate, not a conserved collision quantity.</p>"
   }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The metric gives one time plus sign and three spatial minus signs. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Lowering the index on <span class=\"fl-inline\">B</span> with the specified metric changes the signs of the three spatial entries. Contracting with <span class=\"fl-inline\">A^\\mu</span> therefore gives</p><span class=\"fl-display\">A^\\mu B_\\mu=A^0B^0-\\mathbf A\\cdot\\mathbf B .</span><p>The spatial dot product on the right is the ordinary three-dimensional one.</p>",
   "other": {
-   "A": "<p>That is a three-vector cross product. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>That is a Euclidean four-product, not the declared Minkowski product. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Subtraction of vectors is not a scalar contraction. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>That is a three-vector cross product.</p>",
+   "B": "<p>That is a Euclidean four-product, not the declared Minkowski product.</p>",
+   "C": "<p>Subtraction of vectors is not a scalar contraction.</p>"
   }
  },
  "MCQ-11": {
   "answer": "D",
   "page": 10,
-  "why": "<p>A null interval is the path of a vacuum light signal. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>A vacuum light signal travels distance <span class=\"fl-inline\">c|\\Delta t|</span> between the events. Squaring this relation makes the time and spatial contributions equal, so the interval vanishes.</p><span class=\"fl-display\">c^2\\Delta t^2-|\\Delta\\mathbf x|^2=0</span>",
   "other": {
-   "A": "<p>That interval is spacelike. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>That interval is timelike. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>A nonzero spatial simultaneous separation is spacelike. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>That interval is spacelike.</p>",
+   "B": "<p>That interval is timelike.</p>",
+   "C": "<p>A nonzero spatial simultaneous separation is spacelike.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Boosts preserve the Minkowski quadratic form. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>In a frame where these events are simultaneous, their interval is <span class=\"fl-inline\">-|\\Delta\\mathbf x|^2&lt;0</span> in the time-positive convention. A boost can reverse their temporal order while preserving this negative value.</p>",
   "other": {
-   "A": "<p>No physical boost changes the invariant sign. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>A lightlike interval remains lightlike. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Simultaneity is frame dependent but interval class is not. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>No physical boost changes the invariant sign.</p>",
+   "B": "<p>A lightlike interval remains lightlike.</p>",
+   "C": "<p>Simultaneity is frame dependent but interval class is not.</p>"
   }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Any relative motion would require additional invariant energy. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>In the center-of-momentum frame the total momentum vanishes. For massive products each energy <span class=\"fl-inline\">\\sqrt{m_i^2c^4+p_i^2c^2}</span> is smallest at zero momentum. All these minima can occur together at threshold, leaving no relative kinetic energy.</p>",
   "other": {
-   "A": "<p>Four-momentum remains conserved. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>The center of momentum generally moves in the lab. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Production thresholds depend on rest masses. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Four-momentum remains conserved.</p>",
+   "B": "<p>The center of momentum generally moves in the lab.</p>",
+   "D": "<p>Production thresholds depend on rest masses.</p>"
   }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The square of total four-momentum captures the complete internal energy. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>For a system with a rest frame, sum the energies there. The result <span class=\"fl-inline\">Mc^2</span> includes internal motion and interaction energy. Binding can reduce the mass below the free-particle sum, while relative motion can raise it.</p>",
   "other": {
-   "B": "<p>Four-momenta add componentwise. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>A timelike isolated system does have one. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Each particle rest mass is invariant. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>Four-momenta add componentwise.</p>",
+   "C": "<p>A timelike isolated system does have one.</p>",
+   "D": "<p>Each particle rest mass is invariant.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The total beam energy is <i>7m<sub>p</sub>c<sup>2</sup></i>, so subtract one incident rest energy. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>In the lab a stationary target contributes one rest energy and no momentum. The four final particles have minimum combined rest energy <span class=\"fl-inline\">4m_pc^2</span> in their center-of-momentum frame. Equating invariant squares gives</p><span class=\"fl-display\">2m_p^2c^4+2m_pc^2E_{\\rm beam}=16m_p^2c^4.</span><p>Thus <span class=\"fl-inline\">E_{\\rm beam}=7m_pc^2</span>. Removing the incident proton's rest energy leaves <span class=\"fl-inline\">6m_pc^2</span> of kinetic energy.</p>",
   "other": {
-   "B": "<p>That is the total beam energy, not its kinetic part. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>That ignores momentum conservation in a fixed-target experiment. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>That confuses final rest energy with beam kinetic energy. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>That is the total beam energy, not its kinetic part.</p>",
+   "C": "<p>That ignores momentum conservation in a fixed-target experiment.</p>",
+   "D": "<p>That confuses final rest energy with beam kinetic energy.</p>"
   }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 12,
-  "why": "<p>A symbol such as <i>A<sup>2</sup></i> is ambiguous without the declared metric. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Expand one contraction in each convention. For example <span class=\"fl-inline\">P^\\mu P_\\mu</span> becomes <span class=\"fl-inline\">m^2c^2</span> with time positive and <span class=\"fl-inline\">-m^2c^2</span> with time negative. Expanding both gives the same measured relation <span class=\"fl-inline\">E^2=p^2c^2+m^2c^4</span>.</p>",
   "other": {
-   "A": "<p>Intermediate invariant signs carry physical classification. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Partial convention changes create contradictions. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Derivative contractions use the same metric structure. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Intermediate invariant signs carry physical classification.</p>",
+   "C": "<p>Partial convention changes create contradictions.</p>",
+   "D": "<p>Derivative contractions use the same metric structure.</p>"
   }
  },
  "MCQ-17": {
