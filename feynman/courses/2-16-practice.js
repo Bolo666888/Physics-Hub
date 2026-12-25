@@ -650,7 +650,7 @@ Feynman.add('2-16', 'practice', {
    "id": "FRQ-17",
    "page": 19,
    "title": "Hydroelectric energy chain",
-   "prompt": "<p><b>(a) (3 points)</b> Derive ideal water power <i>ρ gQH</i>.</p><p><b>(b) (3 points)</b> Apply turbine, generator, and transformer efficiencies to obtain grid-side power.</p><p><b>(c) (3 points)</b> For <i>ρ=1000 kg m<sup>−3</sup></i>, <i>Q=80 m<sup>3</sup> s<sup>−1</sup></i>, <i>H=120 m</i>, and efficiencies <i>0.92,0.97,0.99</i>, calculate output.</p><p><b>(d) (3 points)</b> Map four engineering losses or constraints across the chain.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive ideal water power <i>ρ gQH</i>.</p><p><b>(b) (3 points)</b> Apply turbine, generator, and transformer efficiencies to obtain grid-side power.</p><p><b>(c) (3 points)</b> For <i>ρ=1000 kg m<sup>−3</sup></i>, <i>Q=80 m<sup>3</sup> s<sup>−1</sup></i>, <i>H=120 m</i>, and efficiencies <i>0.92,0.97,0.99</i>, calculate output using <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span>.</p><p><b>(d) (3 points)</b> Map four engineering losses or constraints across the chain.</p>"
   },
   {
    "id": "FRQ-18",

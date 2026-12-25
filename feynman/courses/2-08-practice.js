@@ -646,7 +646,7 @@ Feynman.add('2-08', 'practice', {
    "id": "FRQ-07",
    "page": 18,
    "title": "Surface pressure",
-   "prompt": "<p><b>(a) (3 points)</b> Derive pressure using average field on a surface layer.</p><p><b>(b) (3 points)</b> Recover it from field-energy density.</p><p><b>(c) (3 points)</b> Compute a numerical pressure.</p><p><b>(d) (3 points)</b> State when the result needs modification.</p>",
+   "prompt": "<p>Consider the surface of a conductor in electrostatic equilibrium with vacuum outside.</p><p><b>(a) (3 points)</b> Derive pressure using average field on a surface layer.</p><p><b>(b) (3 points)</b> Recover it from field-energy density.</p><p><b>(c) (3 points)</b> Compute the pressure for an exterior field of <span class=\"fl-inline\">10^5\\,\\mathrm{V/m}</span> using <span class=\"fl-inline\">\\epsilon_0=8.85\\times10^{-12}\\,\\mathrm{F/m}</span>.</p><p><b>(d) (3 points)</b> State when the result needs modification.</p>",
    "section": "2"
   },
   {

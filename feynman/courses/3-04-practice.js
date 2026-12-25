@@ -638,7 +638,7 @@ Feynman.add('3-04', 'practice', {
    "id": "FRQ-15",
    "page": 18,
    "title": "Quantized circulation",
-   "prompt": "<p>A helium-4 superfluid order parameter is <i>Ψ=|Ψ|e<sup>iφ</sup></i>, with velocity <b><i>v</i></b> <i>=(</i>ℏ<i>/m)</i> ∇ <i>φ</i>. A loop encloses one vortex.</p><p><b>(a) (3 points)</b> Use single-valuedness to derive the allowed phase change around the loop.</p><p><b>(b) (3 points)</b> Derive the circulation quantum and evaluate the speed at radius <i>r</i> for winding number one.</p><p><b>(c) (3 points)</b> For <i>r=1.0 mm</i>, use the helium-4 atomic mass <i>m<sub>4</sub>=6.6465×10<sup>−27</sup> kg</i> to evaluate <i>h/(2π m<sub>4</sub>r)</i>, and state how the speed scales with radius.</p><p><b>(d) (3 points)</b> Explain how vortex nucleation supplies a dissipation channel above a critical flow condition.</p>"
+   "prompt": "<p>A helium-4 superfluid order parameter is <i>Ψ=|Ψ|e<sup>iφ</sup></i>, with velocity <b><i>v</i></b> <i>=(</i>ℏ<i>/m)</i> ∇ <i>φ</i>. A loop encloses one vortex.</p><p><b>(a) (3 points)</b> Use single-valuedness to derive the allowed phase change around the loop.</p><p><b>(b) (3 points)</b> Derive the circulation quantum and evaluate the speed at radius <i>r</i> for winding number one.</p><p><b>(c) (3 points)</b> For <i>r=1.0 mm</i>, use the helium-4 atomic mass <i>m<sub>4</sub>=6.6465×10<sup>−27</sup> kg</i> and <span class=\"fl-inline\">h=6.62607015\\times10^{-34}\\,\\mathrm{J\\,s}</span> to evaluate <i>h/(2π m<sub>4</sub>r)</i>, and state how the speed scales with radius.</p><p><b>(d) (3 points)</b> Explain how vortex nucleation supplies a dissipation channel above a critical flow condition.</p>"
   },
   {
    "id": "FRQ-16",
