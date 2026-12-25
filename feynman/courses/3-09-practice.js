@@ -639,25 +639,29 @@ Feynman.add('3-09', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Resonant Rabi flopping",
-   "prompt": "<p>A molecule starts in <i>|II</i>⟩ and sees a spatially uniform resonant field for time <i>t</i>.</p><p><b>(a) (3 points)</b> Write the rotating-frame Hamiltonian and initial component column.</p><p><b>(b) (3 points)</b> Exponentiate it to obtain both amplitudes.</p><p><b>(c) (3 points)</b> Calculate and check both populations.</p><p><b>(d) (3 points)</b> Double the field amplitude while demanding the same final state.</p>"
+   "prompt": "<p>A molecule starts in <i>|II</i>⟩ and sees a spatially uniform resonant field for time <i>t</i>.</p><p><b>(a) (3 points)</b> Write the rotating-frame Hamiltonian and initial component column.</p><p><b>(b) (3 points)</b> Exponentiate it to obtain both amplitudes.</p><p><b>(c) (3 points)</b> Calculate and check both populations.</p><p><b>(d) (3 points)</b> Double the field amplitude while demanding the same final state.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Pi and half-pi pulses",
-   "prompt": "<p>A coherent controller can choose the resonant pulse area.</p><p><b>(a) (3 points)</b> State the pulse areas for complete transfer and equal superposition.</p><p><b>(b) (3 points)</b> Find their durations under the chapter's field convention.</p><p><b>(c) (3 points)</b> Explain why an equal population state is not automatically a mixture.</p><p><b>(d) (3 points)</b> Apply a second phase-controlled half-pi pulse and predict phase sensitivity.</p>"
+   "prompt": "<p>A coherent controller can choose the resonant pulse area.</p><p><b>(a) (3 points)</b> State the pulse areas for complete transfer and equal superposition.</p><p><b>(b) (3 points)</b> Find their durations under the chapter's field convention.</p><p><b>(c) (3 points)</b> Explain why an equal population state is not automatically a mixture.</p><p><b>(d) (3 points)</b> Apply a second phase-controlled half-pi pulse and predict phase sensitivity.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Detuned constant pulse",
-   "prompt": "<p>A selected molecule is driven with constant <i>Ω</i> and nonzero <i>Δ</i> for duration <i>T</i>.</p><p><b>(a) (3 points)</b> Write the effective rotating-frame Hamiltonian and geometric axis.</p><p><b>(b) (3 points)</b> Derive the generalized Rabi frequency and transition probability.</p><p><b>(c) (3 points)</b> Find the maximum reachable transition probability.</p><p><b>(d) (3 points)</b> Take resonance and far-detuned limits.</p>"
+   "prompt": "<p>A selected molecule is driven with constant <i>Ω</i> and nonzero <i>Δ</i> for duration <i>T</i>.</p><p><b>(a) (3 points)</b> Write the effective rotating-frame Hamiltonian and geometric axis.</p><p><b>(b) (3 points)</b> Derive the generalized Rabi frequency and transition probability.</p><p><b>(c) (3 points)</b> Find the maximum reachable transition probability.</p><p><b>(d) (3 points)</b> Take resonance and far-detuned limits.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Weak-pulse sinc line",
-   "prompt": "<p>A weak rectangular microwave pulse interacts for a known transit time <i>T</i>.</p><p><b>(a) (3 points)</b> State the perturbative condition and detuning variable.</p><p><b>(b) (3 points)</b> Derive the time-integral amplitude and its absolute square.</p><p><b>(c) (3 points)</b> Locate the first zeros and infer the width scaling.</p><p><b>(d) (3 points)</b> Replace the rectangular envelope with a Gaussian and predict the spectrum.</p>"
+   "prompt": "<p>A weak rectangular microwave pulse interacts for a known transit time <i>T</i>.</p><p><b>(a) (3 points)</b> State the perturbative condition and detuning variable.</p><p><b>(b) (3 points)</b> Derive the time-integral amplitude and its absolute square.</p><p><b>(c) (3 points)</b> Locate the first zeros and infer the width scaling.</p><p><b>(d) (3 points)</b> Replace the rectangular envelope with a Gaussian and predict the spectrum.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
