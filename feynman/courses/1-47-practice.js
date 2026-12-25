@@ -345,7 +345,8 @@ Feynman.add('1-47', 'practice', {
     "Viscosity alone",
     "Restoring stiffness relative to mass density",
     "The observer's speed alone"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
@@ -356,51 +357,56 @@ Feynman.add('1-47', 'practice', {
     "Pressure changes are infinitely slow",
     "Heat capacity is zero",
     "Compression and rarefaction occur too rapidly for enough heat to flow between neighboring regions"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>For an ideal gas undergoing small adiabatic changes, <i>dP/dρ</i> equals</p>",
+   "prompt": "<p>What is <span class=\"fl-inline\">dP/d\\rho</span> for a small reversible adiabatic change of an ideal gas with heat-capacity ratio <span class=\"fl-inline\">\\gamma</span>?</p>",
    "choices": [
-    "<i>γ P/ρ</i>",
-    "<i>P/(γρ)</i>",
-    "<i>γρ/P</i>",
-    "<i>Pρ</i>"
-   ]
+    "<span class=\"fl-inline\">\\gamma P/\\rho</span>",
+    "<span class=\"fl-inline\">P/(\\gamma\\rho)</span>",
+    "<span class=\"fl-inline\">\\gamma\\rho/P</span>",
+    "<span class=\"fl-inline\">P\\rho</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>The ideal-gas sound speed can be written</p>",
+   "prompt": "<p>For an ideal gas with molar mass <span class=\"fl-inline\">\\mu</span> and heat-capacity ratio <span class=\"fl-inline\">\\gamma</span>, which expression gives the adiabatic sound speed?</p>",
    "choices": [
-    "<i>γ RT/μ</i>",
-    "<i>√(γ RT/μ)</i>",
-    "<i>√(μ/(γ RT))</i>",
-    "<i>RT/(γμ)</i>"
-   ]
+    "<span class=\"fl-inline\">\\gamma RT/\\mu</span>",
+    "<span class=\"fl-inline\">\\sqrt{\\gamma RT/\\mu}</span>",
+    "<span class=\"fl-inline\">\\sqrt{\\mu/(\\gamma RT)}</span>",
+    "<span class=\"fl-inline\">RT/(\\gamma\\mu)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>At fixed composition, ideal-gas sound speed scales with absolute temperature as</p>",
+   "prompt": "<p>At fixed composition and constant heat-capacity ratio, how does ideal-gas sound speed scale with absolute temperature <span class=\"fl-inline\">T</span>?</p>",
    "choices": [
-    "<i>T</i>",
-    "<i>1/T</i>",
-    "<i>√(T)</i>",
-    "<i>T<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">T</span>",
+    "<span class=\"fl-inline\">1/T</span>",
+    "<span class=\"fl-inline\">\\sqrt T</span>",
+    "<span class=\"fl-inline\">T^2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>Sound speed is <i>343 m s<sup>−1</sup></i> at <i>293 K</i>. At <i>330 K</i>, with unchanged composition, it is closest to</p>",
+   "prompt": "<p>Sound travels at <span class=\"fl-inline\">343\\,\\mathrm{m/s}</span> at <span class=\"fl-inline\">293\\,\\mathrm K</span>. At <span class=\"fl-inline\">330\\,\\mathrm K</span>, with the same gas composition and heat-capacity ratio, which speed is closest?</p>",
    "choices": [
     "<i>386 m s<sup>−1</sup></i>",
     "<i>364 m s<sup>−1</sup></i>",
     "<i>305 m s<sup>−1</sup></i>",
     "<i>343 m s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -411,7 +417,8 @@ Feynman.add('1-47', 'practice', {
     "Helium is always at higher pressure",
     "Helium has no molecular motion",
     "Air is a vacuum"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -422,29 +429,32 @@ Feynman.add('1-47', 'practice', {
     "halve",
     "grow without bound",
     "approximately unchanged"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>For a monatomic ideal gas, <i>c<sub>s</sub>/v<sub>rms</sub></i> equals</p>",
+   "prompt": "<p>For a monatomic ideal gas with heat-capacity ratio <span class=\"fl-inline\">\\gamma</span>, which expression equals <span class=\"fl-inline\">c_s/v_{\\rm rms}</span>?</p>",
    "choices": [
-    "<i>√(3/γ)</i>",
-    "<i>γ/3</i>",
-    "<i>√(γ/3)</i>",
-    "<i>3γ</i>"
-   ]
+    "<span class=\"fl-inline\">\\sqrt{3/\\gamma}</span>",
+    "<span class=\"fl-inline\">\\gamma/3</span>",
+    "<span class=\"fl-inline\">\\sqrt{\\gamma/3}</span>",
+    "<span class=\"fl-inline\">3\\gamma</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A liquid has adiabatic bulk modulus <i>B<sub>S</sub>=2.2×10<sup>9</sup> Pa</i> and density <i>1000 kg m<sup>−3</sup></i>. Its sound speed is closest to</p>",
+   "prompt": "<p>A liquid has adiabatic bulk modulus <span class=\"fl-inline\">B_S=2.2\\times10^9\\,\\mathrm{Pa}</span> and density <span class=\"fl-inline\">1000\\,\\mathrm{kg/m^3}</span>. What is its approximate sound speed?</p>",
    "choices": [
     "<i>1.48×10<sup>3</sup> m s<sup>−1</sup></i>",
     "<i>2.2×10<sup>6</sup> m s<sup>−1</sup></i>",
     "<i>47 m s<sup>−1</sup></i>",
     "<i>2.2×10<sup>12</sup> m s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",

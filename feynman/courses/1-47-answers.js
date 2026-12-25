@@ -282,7 +282,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-29": {
   "answer": "C",
   "page": 11,
-  "why": "<p>A larger bulk modulus raises speed while larger inertia lowers it.</p><p><b>Diagnostic reasoning and transfer.</b> Across gases, liquids, and solids, identify the appropriate elastic modulus and divide it by density before taking a square root. Pressure, particle velocity, density, and strain are linked derivatives of one traveling displacement field. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>A small compression produces a restoring pressure set by the adiabatic bulk modulus <span class=\"fl-inline\">B_S</span>. The equilibrium mass density <span class=\"fl-inline\">\\rho_0</span> sets the inertia. Combining them gives</p><span class=\"fl-display\">c_s^2=\\left(\\frac{\\partial P}{\\partial\\rho}\\right)_S=\\frac{B_S}{\\rho_0}.</span><p>Increasing stiffness at fixed density raises the speed. Increasing density at fixed stiffness lowers it.</p>",
   "other": {
    "A": "<p>Optical appearance is irrelevant to this mechanical derivative.</p>",
    "B": "<p>Viscosity primarily controls attenuation in the leading model, not the lossless speed by itself.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Limited heat transfer within a cycle makes entropy of a parcel approximately constant.</p><p><b>Diagnostic reasoning and transfer.</b> Choose the derivative <i>(∂ P/∂ρ)<sub>S</sub></i> by comparing the acoustic period with thermal-relaxation times. Pressure, particle velocity, density, and strain are linked derivatives of one traveling displacement field. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>In ordinary bulk gas acoustics, little heat diffuses from compression peaks to rarefactions within a period. A material parcel can change temperature as it is compressed even though it exchanges little heat. With weak dissipation, its compression is approximately isentropic. Conducting walls can change this balance in a narrow tube.</p>",
   "other": {
    "A": "<p>Gas temperature fluctuates during acoustic compression.</p>",
    "B": "<p>An infinitely slow process would favor thermal equilibration.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Differentiating <i>Pρ<sup>−γ</sup>=constant</i> gives <i>dP/dρ=γ P/ρ</i>.</p><p><b>Diagnostic reasoning and transfer.</b> Differentiate the process relation logarithmically and evaluate the derivative at equilibrium. Thermodynamic process choice determines the pressure-density derivative and therefore the numerical sound speed. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>For a small reversible adiabatic change in an ideal gas with constant heat capacities, <span class=\"fl-inline\">P\\rho^{-\\gamma}</span> stays fixed. Its logarithmic differential gives</p><span class=\"fl-display\">\\frac{dP}{P}=\\gamma\\frac{d\\rho}{\\rho}.</span><p>Thus the local restoring derivative is <span class=\"fl-inline\">dP/d\\rho=\\gamma P/\\rho</span>. It exceeds the isothermal derivative <span class=\"fl-inline\">P/\\rho</span> because compression also heats the gas.</p>",
   "other": {
    "B": "<p>This places <i>γ</i> in the wrong location and would predict a slower adiabatic than isothermal response.</p>",
    "C": "<p>This is the reciprocal up to factors and has wrong units.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-32": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Using <i>P/ρ=RT/μ</i> in the adiabatic result gives this speed.</p><p><b>Diagnostic reasoning and transfer.</b> Use absolute temperature and molar mass in kilograms per mole; unit conversion errors can dominate the result. Thermodynamic process choice determines the pressure-density derivative and therefore the numerical sound speed. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>The ideal gas law gives <span class=\"fl-inline\">P/\\rho=RT/\\mu</span> for molar mass <span class=\"fl-inline\">\\mu</span>. Substitute into the adiabatic derivative and take the positive square root,</p><span class=\"fl-display\">c_s^2=\\frac{\\gamma RT}{\\mu},\\qquad c_s=\\sqrt{\\frac{\\gamma RT}{\\mu}}.</span><p>Use kilograms per mole when <span class=\"fl-inline\">R</span> is in joules per mole per kelvin.</p>",
   "other": {
    "A": "<p>This is speed squared, so the square root is missing.</p>",
    "C": "<p>This reciprocal has units of inverse speed.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The square root follows directly from <i>c<sub>s</sub>=√(γ RT/μ)</i>.</p><p><b>Diagnostic reasoning and transfer.</b> For temperature comparisons, take the square root of the absolute-temperature ratio, never a Celsius ratio. Thermodynamic process choice determines the pressure-density derivative and therefore the numerical sound speed. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Squared sound speed is <span class=\"fl-inline\">\\gamma RT/\\mu</span>. When composition and <span class=\"fl-inline\">\\gamma</span> remain fixed, <span class=\"fl-inline\">c_s^2</span> is proportional to the absolute temperature. Taking the square root gives <span class=\"fl-inline\">c_s\\propto\\sqrt T</span>. Raising <span class=\"fl-inline\">T</span> by a factor of four doubles the speed.</p>",
   "other": {
    "A": "<p>This would make speed grow too rapidly.</p>",
    "B": "<p>Speed increases rather than decreases when the gas is heated.</p>",
@@ -332,17 +332,17 @@ Feynman.add('1-47', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 13,
-  "why": "<p><i>343√(330/293)=364 m s<sup>−1</sup></i>.</p><p><b>Diagnostic reasoning and transfer.</b> A proportionality comparison often avoids inserting the gas constant and molar mass again. Thermodynamic process choice determines the pressure-density derivative and therefore the numerical sound speed. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Form the speed ratio so the gas constant, molar mass and heat-capacity ratio cancel. For the warmer gas,</p><span class=\"fl-display\">c_2=c_1\\sqrt{\\frac{T_2}{T_1}}</span><span class=\"fl-display\">=343\\sqrt{\\frac{330}{293}}\\,\\mathrm{m/s}\\simeq364\\,\\mathrm{m/s}.</span><p>A temperature increase of about <span class=\"fl-inline\">13\\%</span> gives a speed increase of about <span class=\"fl-inline\">6\\%</span>.</p>",
   "other": {
    "A": "<p>This uses a linear temperature ratio.</p>",
-   "C": "<p>This uses the reciprocal ratio.</p>",
+   "C": "<p>Multiplying by <span class=\"fl-inline\">293/330</span> both reverses the trend and skips the square root.</p>",
    "D": "<p>The speed changes because absolute temperature changes.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The ratio <i>γ/μ</i> is much larger for helium, increasing <i>√(γ RT/μ)</i>.</p><p><b>Diagnostic reasoning and transfer.</b> Compare gases through both <i>γ</i> and molar mass; density alone can be misleading if state variables are not held fixed. Thermodynamic process choice determines the pressure-density derivative and therefore the numerical sound speed. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>At equal temperature the speed ratio depends on the ratio of <span class=\"fl-inline\">\\gamma/\\mu</span> for the two gases. Using molar masses in the same units,</p><span class=\"fl-display\">\\frac{c_{\\rm He}}{c_{\\rm air}}\\simeq\\sqrt{\\frac{(5/3)/4.00}{1.40/28.97}}</span><span class=\"fl-display\">\\simeq2.94.</span><p>Helium's much smaller molar mass is the dominant contribution. Its larger heat-capacity ratio also raises the speed.</p>",
   "other": {
    "B": "<p>Ideal-gas sound speed at fixed temperature is independent of pressure when composition is fixed.</p>",
    "C": "<p>Helium atoms possess thermal motion.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Because <i>P/ρ=RT/μ</i>, the pressure dependence cancels.</p><p><b>Diagnostic reasoning and transfer.</b> Always declare which thermodynamic variables are fixed before predicting a speed trend. Stiffness-to-density scaling unifies gases, liquids, and longitudinal solid waves. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>For fixed composition and temperature, increasing equilibrium pressure by a given factor increases equilibrium density by that factor. Since <span class=\"fl-inline\">c_s^2=\\gamma P/\\rho</span>, the two changes cancel in the ideal-gas limit. The small disturbance itself still compresses each parcel approximately adiabatically.</p>",
   "other": {
    "A": "<p>Both pressure and density change, so their ratio does not double.</p>",
    "B": "<p>The ratio does not halve either.</p>",
@@ -362,17 +362,17 @@ Feynman.add('1-47', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Using <i>c<sub>s</sub><sup>2</sup>=γ kT/m</i> and <i>v<sub>rms</sub><sup>2</sup>=3kT/m</i> gives <i>√(γ/3)</i>.</p><p><b>Diagnostic reasoning and transfer.</b> Sound is a collective propagation speed comparable with, but not identical to, a molecular thermal-speed statistic. Stiffness-to-density scaling unifies gases, liquids, and longitudinal solid waves. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Compare the collective speed with the rms speed of individual particles. With <span class=\"fl-inline\">m</span> the molecular mass,</p><span class=\"fl-display\">c_s^2=\\frac{\\gamma k_BT}{m},\\qquad v_{\\rm rms}^2=\\frac{3k_BT}{m}.</span><p>Division and a square root give <span class=\"fl-inline\">c_s/v_{\\rm rms}=\\sqrt{\\gamma/3}</span>. For a monatomic gas <span class=\"fl-inline\">\\gamma=5/3</span> and the ratio is <span class=\"fl-inline\">\\sqrt5/3\\simeq0.745</span>.</p>",
   "other": {
    "A": "<p>This is the reciprocal ratio.</p>",
    "B": "<p>A square root is required because both characteristic speeds arise from square roots.</p>",
-   "D": "<p>This is far too large and dimensionally unjustified.</p>"
+   "D": "<p>This expression is dimensionless but gives five for a monatomic gas. Comparing the two squared speeds instead gives a ratio below one.</p>"
   }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 14,
-  "why": "<p><i>√(2.2×10<sup>9</sup>/1000)=1.48×10<sup>3</sup> m s<sup>−1</sup></i>.</p><p><b>Diagnostic reasoning and transfer.</b> For fluids and longitudinal solid waves, speed is the square root of an appropriate stiffness-to-density ratio. Stiffness-to-density scaling unifies gases, liquids, and longitudinal solid waves. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Divide the adiabatic bulk modulus by the mass density to find the squared speed, then take the square root,</p><span class=\"fl-display\">\\frac{B_S}{\\rho}=2.2\\times10^6\\,\\mathrm{m^2/s^2},</span><span class=\"fl-display\">c_s=\\sqrt{\\frac{B_S}{\\rho}}\\simeq1.48\\times10^3\\,\\mathrm{m/s}.</span><p>The large stiffness more than compensates for the liquid's greater density compared with air.</p>",
   "other": {
    "B": "<p>This fails to take the square root.</p>",
    "C": "<p>This uses an incorrect exponent after division.</p>",
