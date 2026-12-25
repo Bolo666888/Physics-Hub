@@ -32,7 +32,12 @@ Feynman.add('2-34', 'answers', {
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The magnitude of an electron's orbital moment per unit angular momentum is <span class=\"fl-inline\">e/(2m_e)</span>. Multiplying by the angular momentum unit <span class=\"fl-inline\">\\hbar</span> defines <span class=\"fl-inline\">\\mu_B=e\\hbar/(2m_e)</span>. A magnetic moment can be measured in <span class=\"fl-inline\">\\mathrm{J/T}</span> because its product with field is energy.</p>"
+  "why": "<p>The magnitude of an electron's orbital moment per unit angular momentum is <span class=\"fl-inline\">e/(2m_e)</span>. Multiplying by the angular momentum unit <span class=\"fl-inline\">\\hbar</span> defines <span class=\"fl-inline\">\\mu_B=e\\hbar/(2m_e)</span>. A magnetic moment can be measured in <span class=\"fl-inline\">\\mathrm{J/T}</span> because its product with field is energy.</p>",
+  "other": {
+   "A": "<p>This has the reciprocal units <span class=\"fl-inline\">\\mathrm{T/J}</span>. A magnetic moment multiplied by a field must give an energy.</p>",
+   "C": "<p>Multiplication by mass reverses the mass dependence of the orbital moment per unit angular momentum and omits the factor <span class=\"fl-inline\">1/2</span>.</p>",
+   "D": "<p>This is a field-dependent angular frequency. The Bohr magneton is a unit of magnetic moment independent of the applied field.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
@@ -42,7 +47,12 @@ Feynman.add('2-34', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Angular momentum changes at the rate of the applied torque. A magnetic dipole has potential <span class=\"fl-inline\">-\\boldsymbol\\mu\\cdot\\mathbf B</span> and torque <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf B</span>. Thus <span class=\"fl-inline\">\\dot{\\mathbf J}=\\boldsymbol\\mu\\times\\mathbf B</span>, a vector equation with units of torque on both sides.</p>"
+  "why": "<p>Angular momentum changes at the rate of the applied torque. A magnetic dipole has potential <span class=\"fl-inline\">-\\boldsymbol\\mu\\cdot\\mathbf B</span> and torque <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf B</span>. Thus <span class=\"fl-inline\">\\dot{\\mathbf J}=\\boldsymbol\\mu\\times\\mathbf B</span>, a vector equation with units of torque on both sides.</p>",
+  "other": {
+   "A": "<p>The dot product gives a scalar, the negative of the interaction energy. Torque needs a direction.</p>",
+   "B": "<p>A rate along <span class=\"fl-inline\">\\mathbf J</span> would change its length. The cross product with a moment parallel or antiparallel to <span class=\"fl-inline\">\\mathbf J</span> preserves that length.</p>",
+   "D": "<p>A moment transverse to the field experiences the largest torque, with magnitude <span class=\"fl-inline\">|\\boldsymbol\\mu||\\mathbf B|</span>.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "A",

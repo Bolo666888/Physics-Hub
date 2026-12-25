@@ -65,10 +65,10 @@ Feynman.add('2-34', 'practice', {
    "page": 5,
    "prompt": "<p>Which expression defines the Bohr magneton?</p>",
    "choices": [
-    "<i>μ<sub>B</sub>=(2m<sub>e</sub>)/(e</i>ℏ<i>)</i>.",
-    "<i>μ<sub>B</sub>=(e</i>ℏ<i>)/(2m<sub>e</sub>)</i>.",
-    "<i>μ<sub>B</sub>=e</i>ℏ <i>m<sub>e</sub></i>.",
-    "<i>μ<sub>B</sub>=(eB)/(2m<sub>e</sub>)</i>."
+    "<span class=\"fl-inline\">\\mu_B=\\frac{2m_e}{e\\hbar}</span>.",
+    "<span class=\"fl-inline\">\\mu_B=\\frac{e\\hbar}{2m_e}</span>.",
+    "<span class=\"fl-inline\">\\mu_B=e\\hbar m_e</span>.",
+    "<span class=\"fl-inline\">\\mu_B=\\frac{eB}{2m_e}</span>."
    ],
    "section": "2"
   },
@@ -89,10 +89,10 @@ Feynman.add('2-34', 'practice', {
    "page": 5,
    "prompt": "<p>Which equation governs an ideal magnetic moment rigidly proportional to angular momentum in a uniform field?</p>",
    "choices": [
-    "<i>(d</i> <b><i>J</i></b> <i>)/(dt)=</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>.",
-    "<i>(d</i> <b><i>J</i></b> <i>)/(dt)=</i> <b><i>J</i></b> <i>B<sup>2</sup></i>.",
-    "<i>(d</i> <b><i>J</i></b> <i>)/(dt)=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>.",
-    "<i>(d</i> <b><i>J</i></b> <i>)/(dt)=0</i> for every orientation."
+    "<span class=\"fl-inline\">\\frac{d\\mathbf J}{dt}=\\boldsymbol\\mu\\cdot\\mathbf B</span>.",
+    "<span class=\"fl-inline\">\\frac{d\\mathbf J}{dt}=\\mathbf J B^2</span>.",
+    "<span class=\"fl-inline\">\\frac{d\\mathbf J}{dt}=\\boldsymbol\\mu\\times\\mathbf B</span>.",
+    "<span class=\"fl-inline\">\\frac{d\\mathbf J}{dt}=0</span> for every orientation."
    ],
    "section": "3"
   },
