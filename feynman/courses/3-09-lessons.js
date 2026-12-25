@@ -35,6 +35,17 @@ Feynman.add('3-09', 'lessons', [
    {
     "body": "<p>The inversion doublet provides a clean microwave transition, state-dependent Stark forces, coherent population transfer, and the active medium of the ammonia maser.</p><p><b>Transfer task.</b> Starting from The states of an ammonia molecule, change one apparatus setting or one model parameter in this application: The inversion doublet provides a clean microwave transition, state-dependent Stark forces, coherent population transfer, and the active medium of the ammonia maser. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-05-23.webp\" alt=\"Ammonia Inversion States · H · H · H · N · N above · H · H · H N · N below · the nitrogen tunnels between two classically equivalent pyramid configurations\"></button><figcaption>Localized dipole configurations combine into upper antisymmetric and lower symmetric inversion states.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In the field-free inversion model the lower state <span class=\"fl-inline\">|II\\rangle=(|1\\rangle+|2\\rangle)/\\sqrt2</span> has equal probabilities for the two orientations. An ensemble chosen half in <span class=\"fl-inline\">|1\\rangle</span> and half in <span class=\"fl-inline\">|2\\rangle</span> has the same orientation counts. How would their measured energies differ?</p><p>Project each preparation on <span class=\"fl-inline\">|I\\rangle</span> and <span class=\"fl-inline\">|II\\rangle</span>. The coherent symmetric state has no overlap with the antisymmetric state, so every energy measurement returns <span class=\"fl-inline\">E_0-A</span>. For each localized preparation both parity overlaps have magnitude <span class=\"fl-inline\">1/\\sqrt2</span>.</p><span class=\"fl-display\">\\langle E\\rangle_{\\rm mix}=\\tfrac12(E_0+A)+\\tfrac12(E_0-A)=E_0.</span><p>The mixture has equal populations in the two energy levels. An orientation detector cannot see the coherence that makes the symmetric preparation stationary at the lower energy, while an energy measurement reveals its effect.</p>",
+    "heading": "Worked example - Telling a parity eigenstate from a random orientation",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What is the energy standard deviation in the mixed ensemble? Compare it with the spread for a beam prepared entirely in the upper parity state.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The mixture has energies <span class=\"fl-inline\">A</span> above and below its mean, so the variance is <span class=\"fl-inline\">A^2</span> and the standard deviation is <span class=\"fl-inline\">A</span> for <span class=\"fl-inline\">A&gt;0</span>. The upper eigenstate gives the same energy <span class=\"fl-inline\">E_0+A</span> on every ideal measurement, hence zero spread.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-09', 'lessons', [
    {
     "body": "<p>Static Stark shifts enable molecular beam focusing, state selection before a maser cavity, electric trapping, and precision measurement of dipole properties.</p><p><b>Transfer task.</b> Starting from The molecule in a static electric field, change one apparatus setting or one model parameter in this application: Static Stark shifts enable molecular beam focusing, state selection before a maser cavity, electric trapping, and precision measurement of dipole properties. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-07-22.webp\" alt=\"Static Field Levels · low · high · field off · low · high · field on · a static electric field biases configurations and changes the energy splitting\"></button><figcaption>A static electric bias produces an avoided-crossing spectrum and state-dependent gradient forces.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>For a fixed orientation of the molecular axis, the two localized energies shift by <span class=\"fl-inline\">\\pm\\mu\\mathcal E</span> and their coupling is <span class=\"fl-inline\">-A</span>. The zero-field energy gap is <span class=\"fl-inline\">2A</span>. At a certain electric field the observed gap is 1.25 times as large. Find the ratio <span class=\"fl-inline\">\\mu|\\mathcal E|/A</span>, taking <span class=\"fl-inline\">\\mu&gt;0</span>.</p><p>The mean energy stays at <span class=\"fl-inline\">E_0</span>. The half-gap is the quadrature sum of the coupling and the shift of a localized state.</p><span class=\"fl-display\">\\frac{\\Delta E}{2A}=\\sqrt{1+(\\mu\\mathcal E/A)^2}=1.25.</span><p>Squaring gives <span class=\"fl-inline\">(\\mu\\mathcal E/A)^2=0.5625</span>, so <span class=\"fl-inline\">\\mu|\\mathcal E|=0.75A</span>. A known field and measured zero-field splitting therefore give the coupling scale <span class=\"fl-inline\">\\mu</span> without measuring the instantaneous orientation.</p>",
+    "heading": "Worked example - Inferring a permanent dipole scale from an avoided crossing",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At that field, what fraction of <span class=\"fl-inline\">\\mu</span> is the magnitude of the effective dipole of the lower state? Use the energy slope.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Differentiate <span class=\"fl-inline\">E_-=E_0-\\sqrt{A^2+\\mu^2\\mathcal E^2}</span> and take the magnitude of <span class=\"fl-inline\">-\\partial E_-/\\partial\\mathcal E</span>. Dividing by <span class=\"fl-inline\">\\mu</span> gives <span class=\"fl-inline\">0.75/1.25=0.60</span>. Mixing still reduces the response relative to a fully oriented molecule.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-09', 'lessons', [
    {
     "body": "<p>Time-dependent coupling explains microwave spectroscopy, coherent pulses, molecular clocks, qubit control, and stimulated transitions in a maser cavity.</p><p><b>Transfer task.</b> Starting from Transitions in a time-dependent field, change one apparatus setting or one model parameter in this application: Time-dependent coupling explains microwave spectroscopy, coherent pulses, molecular clocks, qubit control, and stimulated transitions in a maser cavity. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-09-16.webp\" alt=\"Driven Two State · ground · excited oscillating electric field · the drive supplies a time-dependent off-diagonal coupling between two states\"></button><figcaption>An oscillatory dipole coupling contains slow resonant and fast counter-rotating phase terms.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two identical short resonant pulses each contribute a small transition amplitude <span class=\"fl-inline\">a</span> from the lower parity state to the upper one. The microwave phase of the second pulse is changed by <span class=\"fl-inline\">\\phi</span> relative to the first in the rotating frame. Find the total excitation probability to leading order.</p><p>In the weak-drive approximation the lower state is barely depleted. The two excitation histories finish in the same upper state, so add their amplitudes including the controlled relative phase.</p><span class=\"fl-display\">P\\simeq|a+ae^{i\\phi}|^2=4|a|^2\\cos^2(\\phi/2).</span><p>If one pulse gives probability 0.010, two in phase give about 0.040. A phase reversal gives zero at this order. There is no record of which pulse supplied the energy in this ideal coherent experiment.</p>",
+    "heading": "Worked example - Why two weak microwave pulses can cancel",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the relative phase is uniformly random between runs, what mean excitation probability remains? Why can the result resemble incoherent addition?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The average of <span class=\"fl-inline\">\\cos\\phi</span> over a full turn vanishes. Averaging <span class=\"fl-inline\">2|a|^2(1+\\cos\\phi)</span> gives <span class=\"fl-inline\">2|a|^2=0.020</span>. Each individual run can still have a definite phase. Pooling runs removes the cross term.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-09', 'lessons', [
    {
     "body": "<p>Rabi flopping, <i>π</i> pulses, Ramsey sequences, inversion control, and coherent microwave amplification all follow from resonant two-state dynamics.</p><p><b>Transfer task.</b> Starting from Transitions at resonance, change one apparatus setting or one model parameter in this application: Rabi flopping, <i>π</i> pulses, Ramsey sequences, inversion control, and coherent microwave amplification all follow from resonant two-state dynamics. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-11-18.webp\" alt=\"Resonance Rabi · time · population · upper · lower · at resonance, probability oscillates coherently between the two states\"></button><figcaption>On resonance, pulse area drives complete and partial coherent population rotations.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A beam of molecules with speed 600 m/s crosses a uniform resonant microwave region. In this lesson's convention <span class=\"fl-inline\">\\Omega=2\\mu\\mathcal E_d/\\hbar</span> and <span class=\"fl-inline\">\\Omega/(2\\pi)=5.0</span> kHz. How long should the region be to transfer a molecule from the lower state to an equal-population superposition for the first time?</p><p>The transition probability is <span class=\"fl-inline\">\\sin^2(\\Omega t/2)</span>. The first value of one half requires <span class=\"fl-inline\">\\Omega t/2=\\pi/4</span>, giving</p><span class=\"fl-display\">t=\\frac{\\pi}{2\\Omega}=\\frac{1}{4(5000)}\\,\\mathrm s=50\\,\\mu\\mathrm s.</span><p>The required length is <span class=\"fl-inline\">vt=0.030</span> m. A region twice as long would give complete transfer at the selected velocity. The coherent equal populations after a quarter cycle have a definite relative phase set by the drive.</p>",
+    "heading": "Worked example - Choosing the length of a resonant cavity",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What transfer probability does the same 3.0 cm region give for molecules moving at 300 m/s? How should the field amplitude change to recover the original result?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The transit time doubles, so the pulse area <span class=\"fl-inline\">\\Omega t</span> becomes <span class=\"fl-inline\">\\pi</span> and the transition probability reaches one. Halving the microwave amplitude halves <span class=\"fl-inline\">\\Omega</span> and restores the original pulse area and probability.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-09', 'lessons', [
    {
     "body": "<p>Detuned Rabi response supports spectral resolution, selective control, velocity measurement, line-shape analysis, and optimization of maser cavity length.</p><p><b>Transfer task.</b> Starting from Transitions off resonance, change one apparatus setting or one model parameter in this application: Detuned Rabi response supports spectral resolution, selective control, velocity measurement, line-shape analysis, and optimization of maser cavity length. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-13-17.webp\" alt=\"Off Resonance · time · excited population · resonant · detuned · detuning speeds the effective rotation while reducing maximum transfer\"></button><figcaption>Detuning tilts the effective rotation axis and finite duration produces a narrow response.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A rectangular pulse has duration <span class=\"fl-inline\">T=\\pi/\\Omega</span>, chosen to invert a resonant molecule. At what smallest positive detuning <span class=\"fl-inline\">\\Delta</span> does that same pulse give zero excitation after the interaction, assuming constant drive and the rotating-wave approximation?</p><p>Off resonance the oscillation angular frequency grows to <span class=\"fl-inline\">\\sqrt{\\Omega^2+\\Delta^2}</span> and the maximum transfer decreases. The first zero beyond the resonant setting occurs when the sine argument reaches <span class=\"fl-inline\">\\pi</span>.</p><span class=\"fl-display\">\\frac{\\pi}{2\\Omega}\\sqrt{\\Omega^2+\\Delta^2}=\\pi.</span><p>The effective frequency must be <span class=\"fl-inline\">2\\Omega</span>, so <span class=\"fl-inline\">\\Delta=\\sqrt3\\,\\Omega</span>. The molecule can have a nonzero excited-state population during the pulse even though the final population is zero.</p>",
+    "heading": "Worked example - A detuned pulse that returns every molecule",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Stop this detuned pulse halfway through. What fraction is then excited? What would the halfway fraction be on resonance?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>At the selected detuning the halfway sine argument is <span class=\"fl-inline\">\\pi/2</span> and the prefactor is <span class=\"fl-inline\">\\Omega^2/(4\\Omega^2)=1/4</span>. The detuned molecule reaches 25 percent excitation. At resonance the argument is <span class=\"fl-inline\">\\pi/4</span> and the prefactor is one, giving 50 percent.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-09', 'lessons', [
    {
     "body": "<p>The reasoning connects the ammonia maser to lasers, absorption spectroscopy, Einstein coefficients, cavity quantum electrodynamics, and frequency standards.</p><p><b>Transfer task.</b> Starting from The absorption of light, change one apparatus setting or one model parameter in this application: The reasoning connects the ammonia maser to lasers, absorption spectroscopy, Einstein coefficients, cavity quantum electrodynamics, and frequency standards. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-15-22.webp\" alt=\"Absorption Lineshape · drive frequency · absorption · a finite interaction time and decoherence give the resonance a measurable width\"></button><figcaption>A finite-time line kernel samples spectral intensity and connects absorption to maser gain.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two weak noise sources deliver the same integrated intensity to an ammonia sample. Each has a nearly flat spectrum centered on the inversion line. Their bandwidths are 2 MHz and 10 MHz, both much wider than the molecular response. Which gives the larger absorption rate if the level populations are held fixed?</p><p>Only frequencies within the response contribute appreciably. Approximate the local spectral density by total intensity divided by bandwidth, using the same frequency units for both sources. The common molecular response integral cancels in the ratio.</p><span class=\"fl-display\">\\frac{R_{2}}{R_{10}}\\simeq\\frac{\\mathcal I/(2\\,\\mathrm{MHz})}{\\mathcal I/(10\\,\\mathrm{MHz})}=5.</span><p>For a population concentrated in the lower state, the narrower source drives about five times as much absorption. This comparison assumes unsaturated transitions and exposure long enough for a rate description.</p>",
+    "heading": "Worked example - Spreading the same microwave power over more frequencies",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Keep the two spectra unchanged but make the upper and lower populations equal for a nondegenerate doublet. What happens to net stimulated absorption and to individual transitions?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The upward and downward stimulated rates balance, so their net energy transfer vanishes for either source. Molecules still make transitions in both directions. Spontaneous emission is an additional downward process and can change the populations unless an external preparation maintains them.</p>"
    }
   ]
  },
