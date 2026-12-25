@@ -639,31 +639,36 @@ Feynman.add('2-01', 'practice', {
    "id": "FRQ-06",
    "page": 19,
    "title": "Gauss law and a point charge",
-   "prompt": "<p>A point charge <i>+Q</i> sits at the center of a spherical Gaussian surface of radius <i>r</i>. A second charge <i>-Q/2</i> lies outside the sphere.</p><p><b>(a) (3 points)</b> Write the total closed electric flux.</p><p><b>(b) (3 points)</b> Explain whether the external charge changes the field on the sphere.</p><p><b>(c) (3 points)</b> Under what condition may one set the flux equal to <i>E4π r<sup>2</sup></i>?</p><p><b>(d) (3 points)</b> Predict the flux if the sphere expands until it encloses both charges.</p>"
+   "prompt": "<p>A point charge <i>+Q</i> sits at the center of a spherical Gaussian surface of radius <i>r</i>. A second charge <i>-Q/2</i> lies outside the sphere.</p><p><b>(a) (3 points)</b> Write the total closed electric flux.</p><p><b>(b) (3 points)</b> Explain whether the external charge changes the field on the sphere.</p><p><b>(c) (3 points)</b> Under what condition may one set the flux equal to <i>E4π r<sup>2</sup></i>?</p><p><b>(d) (3 points)</b> Predict the flux if the sphere expands until it encloses both charges.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-07",
    "page": 19,
    "title": "Circulation of a swirling field",
-   "prompt": "<p>In the plane, <b><i>A</i></b> <i>=(-α y)</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+(α x)</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>. Consider a counterclockwise circle of radius <i>R</i> centered at the origin.</p><p><b>(a) (3 points)</b> Show that <b><i>A</i></b> is tangent to the circle and find its magnitude there.</p><p><b>(b) (3 points)</b> Evaluate the counterclockwise circulation.</p><p><b>(c) (3 points)</b> State the value for clockwise traversal.</p><p><b>(d) (3 points)</b> Compare with the circulation of a constant field <i>A<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> around the same circle.</p>"
+   "prompt": "<p>In the plane, <b><i>A</i></b> <i>=(-α y)</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+(α x)</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>. Consider a counterclockwise circle of radius <i>R</i> centered at the origin.</p><p><b>(a) (3 points)</b> Show that <b><i>A</i></b> is tangent to the circle and find its magnitude there.</p><p><b>(b) (3 points)</b> Evaluate the counterclockwise circulation.</p><p><b>(c) (3 points)</b> State the value for clockwise traversal.</p><p><b>(d) (3 points)</b> Compare with the circulation of a constant field <i>A<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> around the same circle.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 19,
    "title": "Induction in a circular loop",
-   "prompt": "<p>A <i>50</i>-turn coil of radius <i>0.040 m</i> has its normal parallel to a uniform field <i>B(t)=0.30t<sup>2</sup> T</i>, with <i>t</i> in seconds.</p><p><b>(a) (3 points)</b> Find the magnetic flux through one turn.</p><p><b>(b) (3 points)</b> Find the emf magnitude as a function of time.</p><p><b>(c) (3 points)</b> Determine the emf magnitude at <i>t=2.0 s</i>.</p><p><b>(d) (3 points)</b> Explain the sign if positive loop orientation corresponds to the field direction.</p>"
+   "prompt": "<p>A <i>50</i>-turn coil of radius <i>0.040 m</i> has its normal parallel to a uniform field <i>B(t)=0.30t<sup>2</sup> T</i>, with <i>t</i> in seconds.</p><p><b>(a) (3 points)</b> Find the magnetic flux through one turn.</p><p><b>(b) (3 points)</b> Find the emf magnitude as a function of time.</p><p><b>(c) (3 points)</b> Determine the emf magnitude at <i>t=2.0 s</i>.</p><p><b>(d) (3 points)</b> Explain the sign if positive loop orientation corresponds to the field direction.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 19,
    "title": "Moving loop and flux",
-   "prompt": "<p>A conducting bar of length <i>L</i> slides right at speed <i>v</i> on rails in a uniform magnetic field into the page, completing a rectangular circuit of resistance <i>R</i>.</p><p><b>(a) (3 points)</b> Find the rate of change of enclosed area and magnetic flux magnitude.</p><p><b>(b) (3 points)</b> Find the induced emf and current magnitude.</p><p><b>(c) (3 points)</b> Determine the magnetic force magnitude opposing the motion.</p><p><b>(d) (3 points)</b> Show that required mechanical power equals electrical heating power.</p>"
+   "prompt": "<p>A conducting bar of length <i>L</i> slides right at speed <i>v</i> on rails in a uniform magnetic field into the page, completing a rectangular circuit of resistance <i>R</i>.</p><p><b>(a) (3 points)</b> Find the rate of change of enclosed area and magnetic flux magnitude.</p><p><b>(b) (3 points)</b> Find the induced emf and current magnitude.</p><p><b>(c) (3 points)</b> Determine the magnetic force magnitude opposing the motion.</p><p><b>(d) (3 points)</b> Show that required mechanical power equals electrical heating power.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 20,
    "title": "Magnetic flux through a closed surface",
-   "prompt": "<p>A cube is placed in a nonuniform magnetic field. Measurements report outward magnetic fluxes through five faces as <i>2,-1,4,-3,1 mWb</i>.</p><p><b>(a) (3 points)</b> Find the required flux through the sixth face.</p><p><b>(b) (3 points)</b> Explain why the result does not require a uniform field.</p><p><b>(c) (3 points)</b> State what a positive sixth-face value would mean geometrically.</p><p><b>(d) (3 points)</b> Compare with the electric case if the same five electric fluxes were measured and charge lay inside.</p>"
+   "prompt": "<p>A cube is placed in a nonuniform magnetic field. Measurements report outward magnetic fluxes through five faces as <i>2,-1,4,-3,1 mWb</i>.</p><p><b>(a) (3 points)</b> Find the required flux through the sixth face.</p><p><b>(b) (3 points)</b> Explain why the result does not require a uniform field.</p><p><b>(c) (3 points)</b> State what a positive sixth-face value would mean geometrically.</p><p><b>(d) (3 points)</b> Compare with the electric case if the same five electric fluxes were measured and charge lay inside.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
