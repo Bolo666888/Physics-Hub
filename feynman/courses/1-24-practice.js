@@ -664,7 +664,7 @@ Feynman.add('1-24', 'practice', {
    "id": "FRQ-19",
    "page": 20,
    "title": "Fit a measured ringdown",
-   "prompt": "<p>Positive deviations from final capacitor voltage are <i>3.20</i>, <i>2.40</i>, <i>1.80</i>, and <i>1.35 V</i>, spaced by <i>0.500 ms</i>.</p><p><b>(a) (3 points)</b> Test whether peak ratios support one exponential and find <i>α</i>.</p><p><b>(b) (3 points)</b> Determine <i>ω<sub>d</sub></i>, <i>ω<sub>0</sub></i>, and <i>Q</i>.</p><p><b>(c) (3 points)</b> For <i>L=8.00 mH</i>, infer total <i>R</i> and <i>C</i>.</p><p><b>(d) (3 points)</b> Give a residual-based check and two uncertainty sources.</p>"
+   "prompt": "<p>In a series RLC ringdown, four consecutive positive peaks above the final capacitor voltage are <span class=\"fl-inline\">3.20</span>, <span class=\"fl-inline\">2.40</span>, <span class=\"fl-inline\">1.80</span> and <span class=\"fl-inline\">1.35\\ \\mathrm V</span>, spaced by <span class=\"fl-inline\">0.500\\ \\mathrm{ms}</span>.</p><p><b>(a) (3 points)</b> Test whether peak ratios support one exponential and find <i>α</i>.</p><p><b>(b) (3 points)</b> Determine <i>ω<sub>d</sub></i>, <i>ω<sub>0</sub></i>, and <i>Q</i>.</p><p><b>(c) (3 points)</b> For <i>L=8.00 mH</i>, infer total <i>R</i> and <i>C</i>.</p><p><b>(d) (3 points)</b> Give a residual-based check and two uncertainty sources.</p>"
   },
   {
    "id": "FRQ-20",
