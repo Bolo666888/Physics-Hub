@@ -9,7 +9,8 @@ Feynman.add('1-39', 'practice', {
     "A macroscopic sample contains too many molecules for individual trajectories to be useful, while averages are stable and measurable.",
     "Every molecule always has the average speed.",
     "Pressure is independent of collisions."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,18 +21,20 @@ Feynman.add('1-39', 'practice', {
     "Normal momentum delivered per unit time per unit area.",
     "The number of molecules only.",
     "Tangential velocity divided by mass."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-03",
    "page": 6,
    "prompt": "<p>An elastic collision with a fixed wall reverses molecular normal momentum from <i>mv<sub>x</sub></i> to <i>-mv<sub>x</sub></i>. The wall receives impulse</p>",
    "choices": [
-    "Zero",
-    "<i>mv<sub>x</sub>/2</i>",
-    "<i>mv<sub>x</sub><sup>2</sup></i>",
-    "<i>2mv<sub>x</sub></i>"
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">mv_x/2</span>",
+    "<span class=\"fl-inline\">mv_x^2</span>",
+    "<span class=\"fl-inline\">2mv_x</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
@@ -42,51 +45,56 @@ Feynman.add('1-39', 'practice', {
     "Pressure is defined as velocity.",
     "Only stationary molecules collide.",
     "Faster molecules sweep a thicker source slab toward the wall per unit time."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 6,
-   "prompt": "<p>For an isotropic gas, <i>mean(v<sub>x</sub><sup>2</sup>)</i> equals</p>",
+   "prompt": "<p>In an isotropic three-dimensional gas, what is <span class=\"fl-inline\">\\langle v_x^2\\rangle</span>?</p>",
    "choices": [
-    "<i>mean(v<sup>2</sup>)</i>",
+    "<span class=\"fl-inline\">\\langle v^2\\rangle</span>",
     "Zero",
-    "<i>3mean(v<sup>2</sup>)</i>",
-    "<i>mean(v<sup>2</sup>)/3</i>"
-   ]
+    "<span class=\"fl-inline\">3\\langle v^2\\rangle</span>",
+    "<span class=\"fl-inline\">\\langle v^2\\rangle/3</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 6,
-   "prompt": "<p>The kinetic-theory pressure formula for nonrelativistic particles is</p>",
+   "prompt": "<p>A dilute nonrelativistic gas with molecular mass <span class=\"fl-inline\">m</span> and number density <span class=\"fl-inline\">n</span> is in equilibrium at a fixed wall normal to <span class=\"fl-inline\">x</span>. What is its pressure?</p>",
    "choices": [
-    "<i>P=nmmean(v<sub>x</sub>)</i>",
-    "<i>P=nmean(v<sup>2</sup>)/m</i>",
-    "<i>P=nmmean(v<sub>x</sub><sup>2</sup>)</i>",
-    "<i>P=m/(nV)</i>"
-   ]
+    "<span class=\"fl-inline\">P=nm\\langle v_x\\rangle</span>",
+    "<span class=\"fl-inline\">P=n\\langle v^2\\rangle/m</span>",
+    "<span class=\"fl-inline\">P=nm\\langle v_x^2\\rangle</span>",
+    "<span class=\"fl-inline\">P=m/(nV)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 7,
    "prompt": "<p>For a monatomic ideal gas, the relation between pressure-volume product and internal energy is</p>",
    "choices": [
-    "<i>PV=3U/2</i>",
-    "<i>PV=2U/3</i>",
-    "<i>PV=U</i>",
-    "<i>PV=0</i>"
-   ]
+    "<span class=\"fl-inline\">PV=3U/2</span>",
+    "<span class=\"fl-inline\">PV=2U/3</span>",
+    "<span class=\"fl-inline\">PV=U</span>",
+    "<span class=\"fl-inline\">PV=0</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>During compression, <i>dV&lt;0</i>. Work done on the gas is</p>",
+   "prompt": "<p>During a quasistatic compression at positive pressure <span class=\"fl-inline\">P</span>, the volume change is <span class=\"fl-inline\">dV&lt;0</span>. What is the work done on the gas?</p>",
    "choices": [
-    "<i>P dV&lt;0</i> and defined as positive work on the gas",
+    "<span class=\"fl-inline\">P\\,dV&lt;0</span>",
     "Always zero",
-    "<i>-P dV&gt;0</i>",
+    "<span class=\"fl-inline\">-P\\,dV&gt;0</span>",
     "Independent of pressure"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -97,18 +105,20 @@ Feynman.add('1-39', 'practice', {
     "Zero work.",
     "No heat transfer through the boundary.",
     "Constant pressure in every case."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 7,
    "prompt": "<p>For a monatomic ideal gas, the adiabatic exponent is</p>",
    "choices": [
-    "<i>5/3</i>",
-    "<i>4/3</i>",
-    "<i>1</i>",
-    "<i>3/5</i>"
-   ]
+    "<span class=\"fl-inline\">5/3</span>",
+    "<span class=\"fl-inline\">4/3</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">3/5</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",

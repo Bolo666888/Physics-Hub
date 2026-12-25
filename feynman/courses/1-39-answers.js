@@ -2,52 +2,102 @@ Feynman.add('1-39', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Probability compresses immense microscopic detail into robust bulk predictions. The decisive check is: an average describes an ensemble, not each member.</p>"
+  "why": "<p>A pressure gauge combines impulses from many molecular hits. If comparable hits fluctuate independently, the rms fluctuation of their sum grows as <span class=\"fl-inline\">\\sqrt N</span> while the average grows as <span class=\"fl-inline\">N</span>. The relative noise then falls as <span class=\"fl-inline\">1/\\sqrt N</span>, making bulk measurements reproducible.</p>",
+  "other": {
+   "A": "<p>Newton’s laws allow molecular motion. The number of moving particles makes a complete trajectory list impractical.</p>",
+   "C": "<p>Individual molecules occupy a broad distribution of speeds even at equilibrium.</p>",
+   "D": "<p>Impacts supply the momentum flux that a wall registers as pressure.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Force is momentum-transfer rate and pressure is force per area. The decisive check is: start from impulse before invoking gas laws.</p>"
+  "why": "<p>During time <span class=\"fl-inline\">\\Delta t</span>, sum the normal impulses <span class=\"fl-inline\">J_x</span> delivered to a wall patch of area <span class=\"fl-inline\">A</span>. Dividing by time gives the average normal force, and dividing by area gives</p><span class=\"fl-display\">P=\\frac{\\sum J_x}{A\\Delta t}.</span>",
+  "other": {
+   "A": "<p>Energy density and pressure share units. The factor relating them depends on directions and on the relation between particle speed and momentum.</p>",
+   "C": "<p>The same number of molecules can exert more pressure if their normal speeds increase.</p>",
+   "D": "<p>Tangential momentum transfer is associated with shear. Velocity divided by mass also has the wrong units for pressure.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The molecule changes by <i>-2mv<sub>x</sub></i>, so the wall receives the opposite impulse. The decisive check is: distinguish momentum from kinetic energy.</p>"
+  "why": "<p>Choose <span class=\"fl-inline\">+x</span> toward the wall. The molecular impulse is final momentum minus initial momentum, <span class=\"fl-inline\">-mv_x-mv_x=-2mv_x</span>. The wall receives the opposite impulse.</p><span class=\"fl-display\">J_{\\rm wall}=2mv_x.</span>",
+  "other": {
+   "A": "<p>The molecule keeps its kinetic energy but reverses its normal momentum.</p>",
+   "B": "<p>The momentum change includes both stopping and reversing the normal motion.</p>",
+   "C": "<p>The expression <span class=\"fl-inline\">mv_x^2</span> has units of energy. An impulse has units of momentum.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 5,
-  "why": "<p>In time <i>dt</i>, candidates occupy a slab of thickness <i>v<sub>x</sub>dt</i>. The decisive check is: collision frequency and impulse both depend on normal motion.</p>"
+  "why": "<p>In a short interval <span class=\"fl-inline\">dt</span>, molecules with <span class=\"fl-inline\">v_x&gt;0</span> reach a patch of area <span class=\"fl-inline\">A</span> from a layer of thickness <span class=\"fl-inline\">v_xdt</span>. Its volume <span class=\"fl-inline\">Av_xdt</span> sets the number of hits. Each elastic impact contributes another factor of <span class=\"fl-inline\">v_x</span> through its impulse.</p>",
+  "other": {
+   "A": "<p>The molecular mass is fixed in the nonrelativistic gas model. Speed changes the available arrival volume.</p>",
+   "B": "<p>Pressure measures momentum flux. The rate factor follows from distance traveled in a given time.</p>",
+   "C": "<p>A stationary molecule cannot cover the distance to the wall without first acquiring velocity.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The three Cartesian mean squares are equal and sum to the total mean square. The decisive check is: isotropy concerns squared components, not zero mean speed.</p>"
+  "why": "<p>All axes are equivalent in an isotropic gas. Square the speed and average the three component contributions.</p><span class=\"fl-display\">\\langle v^2\\rangle=\\langle v_x^2+v_y^2+v_z^2\\rangle</span><span class=\"fl-display\">=3\\langle v_x^2\\rangle.</span><p>Each component therefore supplies one third of the mean square speed.</p>",
+  "other": {
+   "A": "<p>This assigns the whole mean square to one axis and leaves nothing for the other two.</p>",
+   "B": "<p>The signed component can average to zero. Both signs contribute positively to its square.</p>",
+   "C": "<p>Three multiplies the one-axis mean square to obtain the total. Here we need the reverse operation.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Momentum transfer and collision rate together produce a squared normal speed. The decisive check is: mean normal velocity vanishes but pressure does not.</p>"
+  "why": "<p>Take number density <span class=\"fl-inline\">n</span> and a velocity distribution symmetric in <span class=\"fl-inline\">v_x</span>. Wallward particles hit at a rate proportional to <span class=\"fl-inline\">v_x</span> and deliver <span class=\"fl-inline\">2mv_x</span> each. Only half of the even second moment belongs to these incoming particles, cancelling the factor two.</p><span class=\"fl-display\">P=nm\\langle v_x^2\\rangle.</span>",
+  "other": {
+   "A": "<p>The signed velocity averages to zero for the equilibrium gas. Momentum delivery to the wall remains positive.</p>",
+   "B": "<p>At a given speed each impulse grows with molecular mass. The total mean square speed also requires an angular factor.</p>",
+   "D": "<p>The expression has units of mass and contains no measure of molecular motion.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 6,
-  "why": "<p>All internal energy is translational, and <i>P=2nmean(K)/3</i>. The decisive check is: track whether the factor multiplies pressure or energy.</p>"
+  "why": "<p>A monatomic ideal gas has translational internal energy <span class=\"fl-inline\">U=Nm\\langle v^2\\rangle/2</span>. The wall pressure uses one component, so isotropy gives</p><span class=\"fl-display\">PV=\\frac{Nm}{3}\\langle v^2\\rangle=\\frac23 U.</span>",
+  "other": {
+   "A": "<p>The factor <span class=\"fl-inline\">3/2</span> converts <span class=\"fl-inline\">PV</span> into <span class=\"fl-inline\">U</span>. Solving the other way requires its reciprocal.</p>",
+   "C": "<p>Equality would miss the distinct factors of one third in pressure and one half in kinetic energy.</p>",
+   "D": "<p>Even a gas with no bulk motion transfers momentum at the walls.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The external agent transfers positive energy into the gas during compression. The decisive check is: declare the work sign convention.</p>"
+  "why": "<p>Move a piston of area <span class=\"fl-inline\">A</span> inward by <span class=\"fl-inline\">dx&gt;0</span>. The volume change is <span class=\"fl-inline\">dV=-A\\,dx</span>. At pressure <span class=\"fl-inline\">P</span> the work supplied is</p><span class=\"fl-display\">\\delta W_{\\rm on}=PA\\,dx=-P\\,dV&gt;0.</span>",
+  "other": {
+   "A": "<p>This is the work done by the gas on its surroundings. The question asks for the opposite transfer.</p>",
+   "B": "<p>A finite piston displacement against positive pressure requires work even if heat cannot enter.</p>",
+   "D": "<p>The force needed to balance the gas is pressure times area, so the pressure sets the work per volume change.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Adiabatic means <i>Q=0</i>; work may change internal energy and temperature. The decisive check is: do not equate adiabatic with isothermal.</p>"
+  "why": "<p>An adiabatic boundary transmits no heat. For a quasistatic process with only pressure–volume work, the first law becomes <span class=\"fl-inline\">dU=-P\\,dV</span>. Compression therefore increases the energy of the gas, even in a reversible adiabatic process.</p>",
+  "other": {
+   "A": "<p>A monatomic ideal gas heats up under reversible adiabatic compression.</p>",
+   "B": "<p>Moving the insulated piston still permits mechanical energy transfer.</p>",
+   "D": "<p>A reversible adiabatic expansion of an ideal gas generally reduces pressure.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 8,
-  "why": "<p>With <i>PV=(γ-1)U</i> and <i>PV=2U/3</i>, <i>γ=5/3</i>. The decisive check is: connect the exponent to energy storage.</p>"
+  "why": "<p>For a monatomic ideal gas <span class=\"fl-inline\">U=3Nk_BT/2</span> and <span class=\"fl-inline\">PV=Nk_BT</span>. With fixed particle number, <span class=\"fl-inline\">C_V=3Nk_B/2</span> and <span class=\"fl-inline\">C_P=C_V+Nk_B</span>, so</p><span class=\"fl-display\">\\gamma=\\frac{C_P}{C_V}=\\frac{5/2}{3/2}=\\frac53.</span><p>Equivalently, <span class=\"fl-inline\">PV=(\\gamma-1)U</span> gives the same ratio.</p>",
+  "other": {
+   "B": "<p>The value <span class=\"fl-inline\">4/3</span> follows for isotropic radiation with <span class=\"fl-inline\">PV=U/3</span>.</p>",
+   "C": "<p>A constant-temperature ideal gas follows <span class=\"fl-inline\">PV=\\text{constant}</span>. Its heat capacity ratio still exceeds one.</p>",
+   "D": "<p>This is <span class=\"fl-inline\">C_V/C_P</span>, the reciprocal of the adiabatic exponent.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",
