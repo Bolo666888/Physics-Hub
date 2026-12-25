@@ -102,42 +102,82 @@ Feynman.add('1-38', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The path geometry uses the glancing angle to the reflecting plane; some instruments report the scattering angle <i>2θ</i>. The decisive diagnostic is this: state the diffraction angle convention.</p>"
+  "why": "<p>For two rays reflected by adjacent planes, each extra path segment is the projection of the spacing <span class=\"fl-inline\">d</span> along the ray. Measuring <span class=\"fl-inline\">\\theta</span> up from the plane gives <span class=\"fl-inline\">d\\sin\\theta</span> on each leg and</p><span class=\"fl-display\">2d\\sin\\theta=n\\lambda.</span><p>The angle between incident and diffracted propagation directions is <span class=\"fl-inline\">2\\theta</span>.</p>",
+  "other": {
+   "A": "<p>An angle <span class=\"fl-inline\">\\alpha</span> measured from the normal would give <span class=\"fl-inline\">2d\\cos\\alpha</span> for the path difference.</p>",
+   "C": "<p>The angle between beams is twice the glancing angle in this geometry.</p>",
+   "D": "<p>Tilting the apparatus changes its relation to the vertical while leaving the ray-to-plane angle fixed if beam and crystal rotate together.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 9,
-  "why": "<p>No real angle has sine greater than one. The decisive diagnostic is this: test geometric feasibility before inverse trigonometry.</p>"
+  "why": "<p>Before using the inverse sine, check whether the path difference can reach the desired number of wavelengths. Its maximum is <span class=\"fl-inline\">2d</span>, so <span class=\"fl-inline\">n\\lambda&gt;2d</span> excludes that order for the given spacing at every angle.</p>",
+  "other": {
+   "A": "<p>A glancing angle of <span class=\"fl-inline\">90^\\circ</span> gives a ratio exactly equal to one.</p>",
+   "B": "<p>Both the wavelength and the spacing are positive. The inequality limits the order.</p>",
+   "D": "<p>Tilting a fixed crystal changes the path projection, without changing its lattice spacing.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Translational periodicity selects allowed reciprocal-lattice conditions. The decisive diagnostic is this: separate lattice geometry from unit-cell structure factors.</p>"
+  "why": "<p>Translating from one cell to the next by <span class=\"fl-inline\">\\mathbf R</span> changes the scattering phase by <span class=\"fl-inline\">\\mathbf q\\cdot\\mathbf R</span>, with <span class=\"fl-inline\">\\mathbf q</span> the change in wave vector. Constructive addition across cells requires</p><span class=\"fl-display\">\\mathbf q\\cdot\\mathbf R=2\\pi m</span><p>for each lattice translation, with <span class=\"fl-inline\">m</span> an integer. This selects the possible spot positions. The contents of each cell can suppress some of them.</p>",
+  "other": {
+   "A": "<p>Detector brightness controls how faint a spot can be seen. It cannot impose a periodic set of phase conditions.</p>",
+   "B": "<p>More unit cells can sharpen peaks. Samples of equal mass can still have different spacings and diffraction patterns.</p>",
+   "C": "<p>Neutral particles can also show the diffraction pattern of a periodic lattice.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The unit-cell structure factor can reinforce or cancel scattering at an allowed lattice vector. The decisive diagnostic is this: intensity contains basis information.</p>"
+  "why": "<p>At an allowed scattering vector <span class=\"fl-inline\">\\mathbf q</span> the cells add in phase. The amplitudes from different sites <span class=\"fl-inline\">\\mathbf r_j</span> within one cell must still be combined.</p><span class=\"fl-display\">F(\\mathbf q)=\\sum_j f_j e^{i\\mathbf q\\cdot\\mathbf r_j}.</span><p>In the single-scattering approximation the intensity after geometric corrections is proportional to <span class=\"fl-inline\">|F|^2</span>. Both site positions and scattering strengths matter.</p>",
+  "other": {
+   "A": "<p>An order label alone gives no atom positions or scattering strengths for the sum.</p>",
+   "C": "<p>Wavelength sets part of the geometry. Changing the arrangement within a cell can change the intensity at the same wavelength.</p>",
+   "D": "<p>Visible color depends on optical response and does not specify the phases of the diffracted waves.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Systematic absences arise from destructive interference among basis atoms. The decisive diagnostic is this: absence may encode structure rather than instrument failure.</p>"
+  "why": "<p>Suppose two sites contribute equal amplitudes with relative phase <span class=\"fl-inline\">\\pi</span>. Even at a Bragg angle the unit-cell sum is</p><span class=\"fl-display\">F=f+fe^{i\\pi}=0.</span><p>Repeating the cell reinforces that zero. A missing reflection can therefore give information about the positions of the scatterers.</p>",
+  "other": {
+   "A": "<p>Complex amplitudes with opposite phase cancel exactly when they have equal magnitudes.</p>",
+   "B": "<p>Both electrons and neutrons can satisfy the Bragg condition at appropriate wavelengths.</p>",
+   "C": "<p>Finite scattering strengths are sufficient for cancellation. No singular density is required.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 12,
-  "why": "<p>X rays, electrons, and neutrons all display diffraction when coherent wavelengths match lattice scales. The decisive diagnostic is this: matter-wave diffraction does not require electric charge.</p>"
+  "why": "<p>A neutron of momentum <span class=\"fl-inline\">p</span> has wavelength <span class=\"fl-inline\">h/p</span> and can scatter elastically from nuclei. A beam with sufficient coherence and <span class=\"fl-inline\">\\lambda</span> comparable to the plane spacing can produce sharp angular maxima satisfying Bragg’s law, just as suitable electron or x-ray beams can.</p>",
+  "other": {
+   "A": "<p>Visible wavelengths are ordinarily much larger than atomic spacings. Waves at other wavelengths also diffract.</p>",
+   "C": "<p>Neutrons have no net charge, yet interactions with nuclei supply scattering amplitudes.</p>",
+   "D": "<p>A model with only independent classical trajectories lacks the relative phases needed for this interference pattern.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "D",
   "page": 12,
-  "why": "<p>For <i>λ&gt;2d</i>, even first order would require sine greater than one. The decisive diagnostic is this: use the maximum possible path difference.</p>"
+  "why": "<p>The largest path difference between neighboring planes is <span class=\"fl-inline\">2d</span>. If <span class=\"fl-inline\">\\lambda&gt;2d</span>, that is less than one wavelength. All nonzero orders are excluded even though a transmitted forward beam may remain.</p>",
+  "other": {
+   "A": "<p>For photons, momentum <span class=\"fl-inline\">h/\\lambda</span> decreases as wavelength grows.</p>",
+   "B": "<p>The same lattice is present when the illumination wavelength changes.</p>",
+   "C": "<p>The geometric restriction holds even in the absence of absorption.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The lattice specifies repetition; the basis or unit-cell content specifies what repeats. The decisive diagnostic is this: do not conflate lattice and basis.</p>"
+  "why": "<p>In a simple cubic crystal a cube of side <span class=\"fl-inline\">a</span> can serve as a unit cell. Translating it by multiples of <span class=\"fl-inline\">a</span> along the three axes fills space. The lattice describes translations, the unit cell specifies a repeating region and the basis describes the atomic motif attached to a lattice point.</p>",
+  "other": {
+   "B": "<p>Arbitrary distant planes need not bound a region that tiles space by translations.</p>",
+   "C": "<p>A specimen typically contains many unit cells and can change shape without changing the cell.</p>",
+   "D": "<p>A unit cell accounts for the atoms in its region, with boundary sites shared between neighboring cells.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "C",

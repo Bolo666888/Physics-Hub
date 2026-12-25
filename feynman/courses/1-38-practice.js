@@ -129,29 +129,32 @@ Feynman.add('1-38', 'practice', {
     "The crystal plane.",
     "The outgoing ray only, without halving.",
     "The laboratory vertical in every setup."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>If <i>nλ/(2d)&gt;1</i>, what follows?</p>",
+   "prompt": "<p>For a family of crystal planes of spacing <span class=\"fl-inline\">d</span> and a positive order <span class=\"fl-inline\">n</span>, what follows if <span class=\"fl-inline\">n\\lambda/(2d)&gt;1</span>?</p>",
    "choices": [
     "The order appears at <i>90<sup>°</sup></i> exactly.",
     "The wavelength becomes negative.",
     "That Bragg order is impossible for every orientation.",
     "The lattice spacing doubles automatically."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>What primarily determines the positions and symmetry of crystal diffraction spots?</p>",
+   "prompt": "<p>At fixed beam wavelength and crystal orientation, what primarily determines the positions and symmetry of the lattice of <b>possible</b> diffraction spots?</p>",
    "choices": [
     "Only detector brightness.",
     "Only the total sample mass.",
     "The sign of the particle charge.",
     "The repeating lattice geometry."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -162,7 +165,8 @@ Feynman.add('1-38', 'practice', {
     "The amplitudes and phases scattered by atoms within the unit cell.",
     "Only the vacuum wavelength, with no structural dependence.",
     "The macroscopic color of the crystal."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
@@ -173,7 +177,8 @@ Feynman.add('1-38', 'practice', {
     "Bragg scattering never occurs for matter waves.",
     "The crystal has infinite density.",
     "Unit-cell scattering amplitudes cancel."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
@@ -184,7 +189,8 @@ Feynman.add('1-38', 'practice', {
     "A coherent neutron beam with comparable de Broglie wavelength.",
     "Only electrically charged particles.",
     "A classical point object with no wave amplitude under any circumstances."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -195,18 +201,20 @@ Feynman.add('1-38', 'practice', {
     "The crystal planes cease to exist.",
     "All long waves are absorbed at the first atom.",
     "No nonzero order satisfies <i>2dsinθ=nλ</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 9,
    "prompt": "<p>A crystal's unit cell is best described as</p>",
    "choices": [
-    "The repeating motif associated with each lattice point.",
+    "A region whose translations tile space and reproduce the crystal with its contents.",
     "Any arbitrarily chosen group of distant planes.",
     "The full macroscopic specimen only.",
     "A region that contains no atoms by definition."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
