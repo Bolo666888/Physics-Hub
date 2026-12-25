@@ -219,79 +219,86 @@ Feynman.add('2-40', 'practice', {
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>Why can potential-flow solutions be superposed?</p>",
+   "prompt": "<p>Why can incompressible potential-flow velocity fields be superposed in a common region with suitably combined boundary data?</p>",
    "choices": [
     "The full Euler equation is always linear.",
     "The zero-divergence and zero-curl equations are linear.",
     "Pressure never changes.",
     "Vorticity must be infinite."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>What is the ideal drag on a symmetric body in steady potential flow?</p>",
+   "prompt": "<p>A fore–aft symmetric body is aligned with uniform flow in an unbounded fluid. What drag does steady, incompressible, noncirculating potential flow predict?</p>",
    "choices": [
-    "Always infinite.",
+    "A drag proportional to the front stagnation pressure times the frontal area alone.",
     "Zero, the d'Alembert paradox.",
-    "Equal to lift.",
-    "Set only by viscosity in the ideal equations."
-   ]
+    "A positive drag from pressure on the upstream face with no balancing downstream pressure.",
+    "A viscous drag set by the no-slip condition in the ideal model."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What does Kelvin's theorem conserve?</p>",
+   "prompt": "<p>For smooth inviscid barotropic flow under conservative body forces, which integral is conserved by Kelvin's theorem?</p>",
    "choices": [
     "Circulation around a material loop under inviscid barotropic conservative conditions.",
     "Circulation around every fixed loop under all conditions.",
     "Pressure at every point.",
     "The length of each vortex line."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Why do vortex lines not end inside a smooth fluid?</p>",
+   "prompt": "<p>What identity prevents a finite, nonzero flux of vorticity from simply terminating inside a smooth fluid?</p>",
    "choices": [
-    "∇ <i>×</i> <b><i>ω</i></b> <i>=0</i> always.",
+    "<span class=\"fl-inline\">\\nabla\\times\\boldsymbol\\omega=0</span> in all fluid flows.",
     "Pressure is constant.",
     "Density is negative.",
-    "∇ <i>·</i> <b><i>ω</i></b> <i>=0</i>."
-   ]
+    "<span class=\"fl-inline\">\\nabla\\cdot\\boldsymbol\\omega=0</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>What is vorticity evolution for incompressible ideal flow?</p>",
+   "prompt": "<p>How does vorticity evolve in smooth, inviscid, incompressible flow of uniform density under conservative body forces?</p>",
    "choices": [
-    "<i>D</i> <b><i>ω</i></b> <i>/Dt=-</i> ∇ <i>p</i>.",
-    "Vorticity is always zero.",
-    "<i>D</i> <b><i>ω</i></b> <i>/Dt=ρ</i> <b><i>v</i></b>.",
-    "<i>D</i> <b><i>ω</i></b> <i>/Dt=(</i> <b><i>ω</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b>."
-   ]
+    "<span class=\"fl-inline\">D\\boldsymbol\\omega/Dt=0</span> for every three-dimensional flow.",
+    "<span class=\"fl-inline\">D\\boldsymbol\\omega/Dt=(\\mathbf v\\cdot\\nabla)\\boldsymbol\\omega</span>.",
+    "<span class=\"fl-inline\">D\\boldsymbol\\omega/Dt=\\nabla p/\\rho</span>.",
+    "<span class=\"fl-inline\">D\\boldsymbol\\omega/Dt=(\\boldsymbol\\omega\\cdot\\nabla)\\mathbf v</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Why is vortex stretching absent in strictly two-dimensional incompressible flow?</p>",
+   "prompt": "<p>Why is the vortex stretching term zero in strictly planar incompressible motion independent of the coordinate normal to the plane?</p>",
    "choices": [
-    "The out-of-plane vorticity has no variation or velocity along its own direction.",
+    "The vorticity is normal to the plane and the velocity field is independent of that normal coordinate.",
     "Two-dimensional flow has no vorticity.",
     "Density vanishes.",
     "Circulation is undefined."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>Which effect can create vorticity outside dry-water assumptions?</p>",
+   "prompt": "<p>Which mechanisms can supply vorticity when the assumptions of inviscid barotropic flow with conservative forcing are relaxed?</p>",
    "choices": [
     "A conservative potential gradient alone in constant-density flow.",
     "Uniform translation.",
     "Viscous no-slip boundary layers or misaligned pressure and density gradients.",
     "A constant Bernoulli value."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
@@ -512,79 +519,86 @@ Feynman.add('2-40', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Can arbitrary rotational Euler flows be superposed?</p>",
+   "prompt": "<p>Can one generally add two rotational solutions of Euler's equation and obtain another solution by adding their pressures?</p>",
    "choices": [
-    "No; the nonlinear convective term generally prevents it.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No. Convective acceleration creates cross terms between the fields.",
+    "Yes. All inviscid equations are linear in velocity and pressure.",
+    "Yes, if both component flows have the same constant density.",
+    "Yes, because all curls and divergences add linearly."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>Why do real bodies have drag?</p>",
+   "prompt": "<p>Why can the same body show substantial drag in a real steady flow?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "The real fluid cannot conserve momentum.",
+    "An equal pressure everywhere on the closed surface produces a net drag.",
+    "The inviscid description omits the entire pressure force at the front of the body.",
     "Viscosity, boundary layers, separation, wakes, and pressure loss."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Add viscosity at a wall. Must the theorem still hold?</p>",
+   "prompt": "<p>A real viscous fluid flows past a stationary no-slip wall. Does Kelvin's ideal circulation theorem guarantee that every material loop keeps its initial circulation?</p>",
    "choices": [
-    "No; vorticity and circulation can be generated or diffused.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No. Viscosity allows generation and diffusion of vorticity.",
+    "Yes. The theorem holds for every fluid as long as its density is constant.",
+    "Yes. A stationary wall exerts no tangential force.",
+    "No. The circulation of every material loop must instantly reduce to zero."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Where may a vortex line go?</p>",
+   "prompt": "<p>Which behavior is consistent with a smooth vortex tube carrying nonzero vorticity flux in a fluid region?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "It closes, reaches a boundary, or extends out of the region.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It must end with nonzero net flux at a point inside the fluid.",
+    "It loses all its flux whenever it bends.",
+    "The tube may close on itself or extend out of the region.",
+    "Its flux must double each time it crosses a plane."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What physical effect does the right side represent?</p>",
+   "prompt": "<p>In the ideal incompressible vorticity equation, what does <span class=\"fl-inline\">(\\boldsymbol\\omega\\cdot\\nabla)\\mathbf v</span> describe?</p>",
    "choices": [
     "Vortex stretching and tilting.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Advection past a fixed point at unchanged material vorticity.",
+    "Viscous diffusion of angular momentum.",
+    "Creation of vorticity by a conservative body force alone."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Can two-dimensional vorticity still be advected?</p>",
+   "prompt": "<p>In strictly two-dimensional inviscid flow of uniform density under conservative forces, can a nonuniform vorticity pattern be transported?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "Yes."
-   ]
+    "No. Zero stretching requires zero vorticity.",
+    "No. The field must be independent of time at every fixed point.",
+    "Yes, but only when viscosity changes its value on each particle.",
+    "Yes. Vorticity is carried with the fluid."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>Why are everyday vortices compatible with Kelvin's theorem?</p>",
+   "prompt": "<p>Why is the appearance of a wake vortex when a real object starts moving through water compatible with Kelvin's theorem?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "Real starting and boundary processes violate the theorem's ideal assumptions.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A vortex carries no circulation around any loop.",
+    "Real viscous boundary processes can violate the ideal assumptions during startup.",
+    "Kelvin's theorem applies only to fluids at rest.",
+    "Any closed curve drawn in space always follows the same fluid particles."
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",

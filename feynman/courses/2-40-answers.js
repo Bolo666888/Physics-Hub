@@ -92,37 +92,37 @@ Feynman.add('2-40', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Within the irrotational incompressible subproblem, sums remain solutions.</p>"
+  "why": "<p>If each velocity is divergence-free and curl-free then a linear combination is as well. Equivalently the velocity potential obeys Laplace's equation. Boundary data must be combined consistently, and pressure must be recomputed from the final velocity.</p>"
  },
  "MCQ-20": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Fore-aft pressure symmetry cancels net drag in ideal potential flow.</p>"
+  "why": "<p>In symmetric, noncirculating potential flow the speed and hence pressure match at corresponding front and rear positions. Streamwise pressure forces cancel in pairs and there is no viscous shear. The resulting zero drag is d'Alembert's paradox.</p>"
  },
  "MCQ-21": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The loop moves with the same particles and gradient forces integrate to zero.</p>"
+  "why": "<p>Follow a closed loop made of the same particles. The time rate of change of circulation is the closed integral of the material acceleration. For a barotropic fluid, the pressure force per mass is a gradient, as is the conservative body force. Their closed integrals vanish.</p>"
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Vorticity is a curl and divergence of a curl vanishes.</p>"
+  "why": "<p>Divergence of a smooth curl is identically zero. A closed surface therefore has zero net vorticity flux. If the sides of a tube follow vortex lines, no flux crosses them, so the incoming and outgoing sections must carry equal flux.</p>"
  },
  "MCQ-23": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Vorticity is advected and stretched by velocity gradients.</p>"
+  "why": "<p>Curl removes the pressure gradient divided by a constant density and the conservative body force. Expanding <span class=\"fl-inline\">\\nabla\\times(\\mathbf v\\times\\boldsymbol\\omega)</span> and using zero divergence of both fields leaves advection on the left and a velocity gradient along vorticity on the right.</p>"
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The stretching term <i>(</i> <b><i>ω</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b> vanishes.</p>"
+  "why": "<p>In a two-dimensional flow <span class=\"fl-inline\">\\mathbf v=(u,v,0)</span> independent of <span class=\"fl-inline\">z</span>, vorticity can have only a <span class=\"fl-inline\">z</span> component. Thus <span class=\"fl-inline\">(\\boldsymbol\\omega\\cdot\\nabla)\\mathbf v=\\omega_z\\partial_z\\mathbf v=0</span>. There is no velocity difference along a vortex segment normal to the plane.</p>"
  },
  "MCQ-25": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Viscosity and baroclinicity supply terms absent from ideal Kelvin conditions.</p>"
+  "why": "<p>A no-slip wall supports large velocity gradients that diffuse through a viscous fluid. Separately, nonparallel density and pressure gradients give a nonzero curl of the pressure force per mass. Either mechanism can contribute vorticity even from an initially irrotational bulk.</p>"
  },
  "MCQ-26": {
   "answer": "B",
@@ -217,37 +217,37 @@ Feynman.add('2-40', 'answers', {
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Within the irrotational incompressible subproblem, sums remain solutions. In the changed situation, No; the nonlinear convective term generally prevents it.</p>"
+  "why": "<p>Expanding the convective acceleration for <span class=\"fl-inline\">\\mathbf v_1+\\mathbf v_2</span> gives two extra terms such as <span class=\"fl-inline\">(\\mathbf v_1\\cdot\\nabla)\\mathbf v_2</span>. The original equations impose no general cancellation of those terms. The sum of the two pressures supplies no new force to balance them.</p>"
  },
  "MCQ-45": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Fore-aft pressure symmetry cancels net drag in ideal potential flow. In the changed situation, Viscosity, boundary layers, separation, wakes, and pressure loss.</p>"
+  "why": "<p>Even small viscosity matters near a solid surface. There can be a direct shear force, and the boundary layer can separate. A wake with incomplete pressure recovery then produces additional pressure drag. A lossless symmetric velocity field misses these effects.</p>"
  },
  "MCQ-46": {
   "answer": "A",
   "page": 27,
-  "why": "<p>The loop moves with the same particles and gradient forces integrate to zero. In the changed situation, No; vorticity and circulation can be generated or diffused.</p>"
+  "why": "<p>Viscous force per mass need not be a potential gradient. Shear near a boundary can generate vorticity and diffuse it into the bulk. Circulation may change, even though some special loops still have a constant value.</p>"
  },
  "MCQ-47": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Vorticity is a curl and divergence of a curl vanishes. In the changed situation, It closes, reaches a boundary, or extends out of the region.</p>"
+  "why": "<p>A tube can turn back on itself or pass through the boundary of the region, including toward infinity in an unbounded flow. The key restriction concerns the flux. A single integral curve can approach a zero of the field without making a source or sink.</p>"
  },
  "MCQ-48": {
   "answer": "A",
   "page": 28,
-  "why": "<p>Vorticity is advected and stretched by velocity gradients. In the changed situation, Vortex stretching and tilting.</p>"
+  "why": "<p>Compare velocities at the ends of a short segment aligned with vorticity. Their difference can pull the ends apart or turn the segment. The parallel component changes vorticity magnitude and the perpendicular component changes its direction.</p>"
  },
  "MCQ-49": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The stretching term <i>(</i> <b><i>ω</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b> vanishes. In the changed situation, Yes.</p>"
+  "why": "<p>With stretching absent, the material equation is <span class=\"fl-inline\">D\\omega_z/Dt=0</span>. A moving parcel carries its original vorticity. At a fixed station the measured value can vary as parcels with different vorticities pass.</p>"
  },
  "MCQ-50": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Viscosity and baroclinicity supply terms absent from ideal Kelvin conditions. In the changed situation, Real starting and boundary processes violate the theorem's ideal assumptions.</p>"
+  "why": "<p>The theorem concerns the circulation of a material loop subject to particular force laws. Startup near a solid surface develops a viscous layer whose vorticity can be shed into the wake. Also, observing a fixed loop is different from following the same particles.</p>"
  },
  "FRQ-01": {
   "page": 30,
