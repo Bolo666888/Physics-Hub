@@ -646,19 +646,22 @@ Feynman.add('2-20', 'practice', {
    "id": "FRQ-07",
    "page": 17,
    "title": "Standing-wave fields and energy",
-   "prompt": "<p><b>(a) (3 points)</b> Superpose two equal <i>y</i>-polarized waves traveling in opposite <i>x</i> directions and derive the total electric field.</p><p><b>(b) (3 points)</b> Derive the total magnetic field with correct direction signs.</p><p><b>(c) (3 points)</b> Locate electric and magnetic nodes and describe their spatial offset.</p><p><b>(d) (3 points)</b> Discuss instantaneous and time-averaged energy flux without claiming the fields are absent.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Superpose two equal <i>y</i>-polarized waves traveling in opposite <i>x</i> directions and derive the total electric field.</p><p><b>(b) (3 points)</b> Derive the total magnetic field with correct direction signs.</p><p><b>(c) (3 points)</b> Locate electric and magnetic nodes and describe their spatial offset.</p><p><b>(d) (3 points)</b> Discuss instantaneous and time-averaged energy flux without claiming the fields are absent.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-08",
    "page": 18,
    "title": "Validating an arbitrary-direction mode",
-   "prompt": "<p><b>(a) (3 points)</b> For <b><i>E</i></b> <i>=Re[</i> <b><i>E</i></b><i><sub>0</sub></i><span class=\"fl-inline\">e^{i(\\mathbf{k}\\cdot\\mathbf{r}-\\omega t)}</span><i>]</i>, translate the divergence and curl equations into algebraic mode constraints.</p><p><b>(b) (3 points)</b> Let <b><i>k</i></b> <i>=k(</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i>)/√(2)</i> and <b><i>E</i></b><i><sub>0</sub>=E<sub>0</sub>(</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>-</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i>)/√(2)</i>. Check transversality.</p><p><b>(c) (3 points)</b> Find the magnetic amplitude and Poynting direction.</p><p><b>(d) (3 points)</b> Explain how to construct the second independent polarization for the same wave vector.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> For <b><i>E</i></b> <i>=Re[</i> <b><i>E</i></b><i><sub>0</sub></i><span class=\"fl-inline\">e^{i(\\mathbf{k}\\cdot\\mathbf{r}-\\omega t)}</span><i>]</i>, translate the divergence and curl equations into algebraic mode constraints.</p><p><b>(b) (3 points)</b> Let <b><i>k</i></b> <i>=k(</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i>)/√(2)</i> and <b><i>E</i></b><i><sub>0</sub>=E<sub>0</sub>(</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>-</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i>)/√(2)</i>. Check transversality.</p><p><b>(c) (3 points)</b> Find the magnetic amplitude and Poynting direction.</p><p><b>(d) (3 points)</b> Explain how to construct the second independent polarization for the same wave vector.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Fourier packet and interference",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why a localized three-dimensional pulse requires a distribution of wave vectors and frequencies.</p><p><b>(b) (3 points)</b> State the transversality condition imposed on each spectral amplitude.</p><p><b>(c) (3 points)</b> For two close collinear modes, derive the carrier-envelope product form using a trigonometric identity.</p><p><b>(d) (3 points)</b> Explain when detector averaging removes the interference term and when it does not.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why a localized three-dimensional pulse requires a distribution of wave vectors and frequencies.</p><p><b>(b) (3 points)</b> State the transversality condition imposed on each spectral amplitude.</p><p><b>(c) (3 points)</b> For two close collinear modes, derive the carrier-envelope product form using a trigonometric identity.</p><p><b>(d) (3 points)</b> Explain when detector averaging removes the interference term and when it does not.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-10",
