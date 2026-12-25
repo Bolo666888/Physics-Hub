@@ -709,31 +709,36 @@ Feynman.add('1-39', 'practice', {
    "id": "FRQ-16",
    "page": 19,
    "title": "Unit and symbol audit",
-   "prompt": "<p>A solution uses <i>N</i> sometimes for molecules and sometimes for moles in the same ideal-gas calculation.</p><p><b>(a) (3 points)</b> Write unambiguous molecular and molar equations.</p><p><b>(b) (3 points)</b> Show their equivalence.</p><p><b>(c) (3 points)</b> Use dimensions to detect the mix-up.</p><p><b>(d) (3 points)</b> Recommend a notation policy for a laboratory report.</p>"
+   "prompt": "<p>A solution uses <i>N</i> sometimes for molecules and sometimes for moles in the same ideal-gas calculation.</p><p><b>(a) (3 points)</b> Write unambiguous molecular and molar equations.</p><p><b>(b) (3 points)</b> Show their equivalence.</p><p><b>(c) (3 points)</b> Use dimensions to detect the mix-up.</p><p><b>(d) (3 points)</b> Recommend a notation policy for a laboratory report.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 19,
    "title": "Model boundary",
-   "prompt": "<p>A dense gas near condensation shows <i>PV/(NkT)=0.75</i>.</p><p><b>(a) (3 points)</b> Interpret the dimensionless ratio relative to ideal behavior.</p><p><b>(b) (3 points)</b> Give one attractive-interaction explanation.</p><p><b>(c) (3 points)</b> Give one excluded-volume effect that can push in the opposite direction.</p><p><b>(d) (3 points)</b> Propose measurements that separate the two effects.</p>"
+   "prompt": "<p>A dense gas near condensation shows <span class=\"fl-inline\">PV/(NkT)=0.75</span>.</p><p><b>(a) (3 points)</b> Interpret the dimensionless ratio relative to ideal behavior.</p><p><b>(b) (3 points)</b> Give one attractive-interaction explanation.</p><p><b>(c) (3 points)</b> Give one excluded-volume effect that can push in the opposite direction.</p><p><b>(d) (3 points)</b> Propose measurements that separate the two effects.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 19,
    "title": "Molecular internal motion",
-   "prompt": "<p>A diatomic gas and monatomic gas have equal <i>N,V,T</i>, but the diatomic gas has active rotations.</p><p><b>(a) (3 points)</b> Compare pressures.</p><p><b>(b) (3 points)</b> Compare translational center-of-mass energies.</p><p><b>(c) (3 points)</b> Compare total internal energies qualitatively.</p><p><b>(d) (3 points)</b> Explain what calorimetry would reveal that a pressure measurement alone does not.</p>"
+   "prompt": "<p>A diatomic gas and monatomic gas have equal <i>N,V,T</i>, but the diatomic gas has active rotations.</p><p><b>(a) (3 points)</b> Compare pressures.</p><p><b>(b) (3 points)</b> Compare translational center-of-mass energies.</p><p><b>(c) (3 points)</b> Compare total internal energies qualitatively.</p><p><b>(d) (3 points)</b> Explain what calorimetry would reveal that a pressure measurement alone does not.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Radiation geometry",
-   "prompt": "<p>Radiation energy density <i>u</i> is distributed either isotropically in a cavity or entirely in one normal beam.</p><p><b>(a) (3 points)</b> Find cavity pressure.</p><p><b>(b) (3 points)</b> Relate beam intensity to energy density and find absorbed pressure.</p><p><b>(c) (3 points)</b> Find reflected-beam pressure.</p><p><b>(d) (3 points)</b> Explain why energy density alone is insufficient without angular and boundary information.</p>"
+   "prompt": "<p>Radiation energy density <i>u</i> is distributed either isotropically in a cavity or entirely in one normal beam.</p><p><b>(a) (3 points)</b> Find cavity pressure.</p><p><b>(b) (3 points)</b> Relate beam intensity to energy density and find absorbed pressure.</p><p><b>(c) (3 points)</b> Find reflected-beam pressure.</p><p><b>(d) (3 points)</b> Explain why energy density alone is insufficient without angular and boundary information.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Synthesis derivation",
-   "prompt": "<p>Starting only from momentum transfer, isotropy, and thermal energy per component, reconstruct the ideal-gas law.</p><p><b>(a) (3 points)</b> Write pressure in terms of <i>mean(v<sub>x</sub><sup>2</sup>)</i>.</p><p><b>(b) (3 points)</b> Insert equipartition for that component.</p><p><b>(c) (3 points)</b> Convert number density to <i>N/V</i>.</p><p><b>(d) (3 points)</b> Audit the result with dimensions and two limiting cases.</p>"
+   "prompt": "<p>Starting only from momentum transfer, isotropy, and thermal energy per component, reconstruct the ideal-gas law.</p><p><b>(a) (3 points)</b> Write pressure in terms of <i>mean(v<sub>x</sub><sup>2</sup>)</i>.</p><p><b>(b) (3 points)</b> Insert equipartition for that component.</p><p><b>(c) (3 points)</b> Convert number density to <i>N/V</i>.</p><p><b>(d) (3 points)</b> Audit the result with dimensions and two limiting cases.</p>",
+   "section": "5"
   }
  ],
  "reference": "<p>Use absolute temperature in kelvin and consistent energy units. Choose the version of <span class=\"fl-inline\">k_B</span> that matches the energy unit in the question.</p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">k_B\\simeq8.61733\\times10^{-5}\\,\\mathrm{eV/K}</span></p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p><p><span class=\"fl-inline\">h\\simeq4.136\\times10^{-15}\\,\\mathrm{eV\\,s}</span></p>"
