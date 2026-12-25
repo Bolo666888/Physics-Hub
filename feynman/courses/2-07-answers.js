@@ -82,81 +82,81 @@ Feynman.add('2-07', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The opposite curvatures required by Laplace's equation create a saddle rather than a stable two-dimensional minimum.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\phi=K(x^2-y^2)</span>, the forces are <span class=\"fl-inline\">F_x=-2qKx</span> and <span class=\"fl-inline\">F_y=2qKy</span>. If <span class=\"fl-inline\">qK&gt;0</span> the first force restores the particle toward the axis while the second pushes it away. Changing the charge sign exchanges the two roles.</p>",
   "other": {
-   "A": "<p>A charge-free static potential cannot have a local minimum that traps a positive charge in every direction. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>A quadratic potential produces a field linear in position, not constant. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Harmonic means zero Laplacian, not zero gradient. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Simultaneous focusing would require curvatures of the same restoring sign. For a two-dimensional harmonic potential the two curvatures sum to zero.</p>",
+   "C": "<p>A quadratic potential produces a field linear in position, not constant.</p>",
+   "D": "<p>Harmonic means zero Laplacian, not zero gradient.</p>"
   }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Differentiating <i>r<sup>1/2</sup></i> reduces the radial power by one.</p>",
+  "why": "<p>On a chosen branch set <span class=\"fl-inline\">F(\\zeta)=C\\zeta^{1/2}</span>. The magnitude of the gradient of its real part equals the derivative magnitude.</p><span class=\"fl-display\">|F'(\\zeta)|=\\frac{|C|}{2|\\zeta|^{1/2}}=\\frac{|C|}{2\\sqrt r}</span><p>Thus shrinking the distance by a factor of four doubles the ideal field. A rounded edge limits the singular approximation.</p>",
   "other": {
-   "B": "<p>This is the potential scaling, not its spatial derivative. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>A linear field would come from a quadratic rather than square-root potential. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>A constant field corresponds locally to a linear potential, not a fractional power. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>This is the potential scaling, not its spatial derivative.</p>",
+   "C": "<p>A linear field would come from a quadratic rather than square-root potential.</p>",
+   "D": "<p>A constant field corresponds locally to a linear potential, not a fractional power.</p>"
   }
  },
  "MCQ-11": {
   "answer": "D",
   "page": 9,
-  "why": "<p>A single complex coordinate packages two spatial coordinates; general three-dimensional boundaries do not share this structure.</p>",
+  "why": "<p>A single complex coordinate <span class=\"fl-inline\">\\zeta=x+iy</span> links two spatial derivatives through the Cauchy–Riemann equations. It can describe a field independent of the third coordinate, such as the cross section of a long uniform structure. Arbitrary three-dimensional variation requires additional information.</p>",
   "other": {
-   "A": "<p>Their purpose is to construct nontrivial harmonic fields. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>Analytic harmonic solutions can be superposed because Laplace's equation is linear. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Level curves and conformal maps can represent many useful two-dimensional conductor shapes. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Their purpose is to construct nontrivial harmonic fields.</p>",
+   "B": "<p>Analytic harmonic solutions can be superposed because Laplace's equation is linear.</p>",
+   "C": "<p>Level curves and conformal maps can represent many useful two-dimensional conductor shapes.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Density change is proportional to <i>-∂ s/∂ x</i>, which vanishes for rigid translation.</p>",
+  "why": "<p>Take a slice with endpoints <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">x+dx</span>. A constant displacement shifts both ends by the same amount and leaves the slice length unchanged. The first-order number density change is therefore</p><span class=\"fl-display\">\\delta n=-n_0\\partial_x s=0.</span><p>A finite sample can still develop surface charge at its ends.</p>",
   "other": {
-   "A": "<p>Nothing in a constant small displacement removes the electrons. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>That would violate translational symmetry and particle conservation. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>A uniform shift does not compress a material slice. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Nothing in a constant small displacement removes the electrons.</p>",
+   "C": "<p>That would violate translational symmetry and particle conservation.</p>",
+   "D": "<p>A uniform shift does not compress a material slice.</p>"
   }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 11,
-  "why": "<p>A positive gradient stretches a material interval, spreading its fixed electron count over more space.</p>",
+  "why": "<p>A material interval <span class=\"fl-inline\">dx</span> stretches to <span class=\"fl-inline\">(1+\\partial_x s)dx</span>. Conservation of the electron count gives <span class=\"fl-inline\">n(1+\\partial_x s)=n_0</span>. If the derivative is small and positive, the longer interval contains fewer electrons per unit length.</p>",
   "other": {
-   "A": "<p>That corresponds to compression, or a negative displacement gradient. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>The linear perturbation is small and cannot make a physical number density negative within its validity range. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Only a uniform displacement leaves density unchanged. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>That corresponds to compression, or a negative displacement gradient.</p>",
+   "B": "<p>The linear perturbation is small and cannot make a physical number density negative within its validity range.</p>",
+   "C": "<p>An interval keeps its original density only where the local stretch is one. A positive displacement gradient changes that stretch.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Gauss's law and Newton's law yield a restoring coefficient <i>n<sub>0</sub>e<sup>2</sup>/(ε<sub>0</sub>m<sub>e</sub>)</i>.</p>",
+  "why": "<p>With fixed ions and electron charge <span class=\"fl-inline\">-e</span>, a small longitudinal displacement relative to the ions gives a restoring field <span class=\"fl-inline\">E=n_0es/\\epsilon_0</span> for a mode with no imposed uniform field. Newton's law then gives</p><span class=\"fl-display\">m_e\\ddot s=-\\frac{n_0e^2}{\\epsilon_0}s .</span><p>Compare with <span class=\"fl-inline\">\\ddot s+\\omega_p^2s=0</span> and take the positive square root.</p>",
   "other": {
-   "A": "<p>This is proportional to a time rather than an inverse time. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>It omits carrier inertia and has inconsistent charge dependence. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>The missing square root gives the wrong dimensions. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>This is proportional to a time rather than an inverse time.</p>",
+   "B": "<p>It omits carrier inertia and has inconsistent charge dependence.</p>",
+   "C": "<p>The field is proportional to <span class=\"fl-inline\">e</span> and the force supplies a second factor of <span class=\"fl-inline\">e</span>. The resulting coefficient is <span class=\"fl-inline\">\\omega_p^2</span>, so the frequency also needs a square root.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The frequency scales with the square root of density, so <i>√(16)=4</i>.</p>",
+  "why": "<p>The restoring force per unit displacement is proportional to the equilibrium electron density. It sets the squared frequency. Taking a ratio cancels the electron mass and charge.</p><span class=\"fl-display\">\\frac{\\omega'_p}{\\omega_p}=\\sqrt{\\frac{16n_0}{n_0}}=4</span><p>The oscillation period consequently falls to one quarter of its former value.</p>",
   "other": {
-   "B": "<p>That reverses the density dependence. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>Density sets the restoring field and therefore changes the natural rate. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>This treats frequency as linear in density rather than its square root. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>That reverses the density dependence.</p>",
+   "C": "<p>Density sets the restoring field and therefore changes the natural rate.</p>",
+   "D": "<p>This treats frequency as linear in density rather than its square root.</p>"
   }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The reciprocal interval stretch is expanded only to first order in the displacement gradient.</p>",
+  "why": "<p>Number conservation gives the exact local ratio <span class=\"fl-inline\">n/n_0=1/(1+\\partial_x s)</span> for a one-dimensional deformation labeled by the initial position. Expanding <span class=\"fl-inline\">1/(1+a)=1-a+O(a^2)</span> requires small strain. A translation can have a large displacement and zero strain.</p>",
   "other": {
-   "B": "<p>With no electrons there is no electron plasma to model. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>A unit strain is not small and invalidates the linear expansion. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>That would remove the disturbance instead of approximating a small one. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>With no electrons there is no electron plasma to model.</p>",
+   "C": "<p>A unit strain is not small and invalidates the linear expansion.</p>",
+   "D": "<p>That would remove the disturbance instead of approximating a small one.</p>"
   }
  },
  "MCQ-17": {

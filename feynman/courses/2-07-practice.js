@@ -99,24 +99,26 @@ Feynman.add('2-07', 'practice', {
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>A static quadrupole potential in a charge-free plane can provide which local behavior for a fixed charge sign?</p>",
+   "prompt": "<p>Near the center of a static two-dimensional quadrupole in charge-free space, how does the force act on a particle of fixed nonzero charge?</p>",
    "choices": [
     "Stable focusing along both transverse axes.",
     "Focusing along one transverse axis and defocusing along the other.",
     "A spatially uniform force only.",
     "No force anywhere because the potential is harmonic."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>For a local complex potential proportional to <i>ζ<sup>1/2</sup></i>, how does ideal field magnitude scale with radius?</p>",
+   "prompt": "<p>Near an ideal edge described locally by a complex potential proportional to <span class=\"fl-inline\">\\zeta^{1/2}</span>, how does the field magnitude scale with <span class=\"fl-inline\">r=|\\zeta|</span>?</p>",
    "choices": [
-    "<i>r<sup>−1/2</sup></i>",
-    "<i>r<sup>1/2</sup></i>",
-    "<i>r</i>",
+    "<span class=\"fl-inline\">r^{-1/2}</span>",
+    "<span class=\"fl-inline\">r^{1/2}</span>",
+    "<span class=\"fl-inline\">r</span>",
     "It is independent of radius."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -127,62 +129,68 @@ Feynman.add('2-07', 'practice', {
     "They violate superposition.",
     "They cannot represent any conductor boundary.",
     "They directly exploit analyticity only for effectively two-dimensional problems."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>A one-dimensional electron displacement <i>s(x)</i> is constant. What bulk density change occurs to first order?</p>",
+   "prompt": "<p>In a uniform electron population a one-dimensional displacement <span class=\"fl-inline\">s(x)</span> is constant. What first-order change occurs in the bulk number density?</p>",
    "choices": [
     "The density becomes zero.",
     "No bulk density change.",
     "The density change is proportional to <i>s</i> itself.",
     "The electron density doubles."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>If <i>∂ s/∂ x&gt;0</i>, what happens to the electron number density in the linear model?</p>",
+   "prompt": "<p>For a small positive displacement gradient <span class=\"fl-inline\">\\partial_x s&gt;0</span> in an initially uniform plasma, what happens to the electron number density?</p>",
    "choices": [
-    "It increases above <i>n<sub>0</sub></i>.",
+    "It increases above <span class=\"fl-inline\">n_0</span>.",
     "It becomes negative.",
-    "It remains exactly <i>n<sub>0</sub></i> for every gradient.",
-    "It decreases below <i>n<sub>0</sub></i>."
-   ]
+    "It remains exactly <span class=\"fl-inline\">n_0</span> for every gradient.",
+    "It decreases below <span class=\"fl-inline\">n_0</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>Which expression is the ideal electron plasma angular frequency?</p>",
+   "prompt": "<p>For cold electrons of equilibrium density <span class=\"fl-inline\">n_0</span> moving against a fixed positive background, which expression gives the ideal electron plasma angular frequency in SI?</p>",
    "choices": [
-    "<i>ω<sub>p</sub>=√(ε<sub>0</sub>m<sub>e</sub>/(n<sub>0</sub>e<sup>2</sup>))</i>",
-    "<i>ω<sub>p</sub>=√(n<sub>0</sub>e/(ε<sub>0</sub>))</i>",
-    "<i>ω<sub>p</sub>=n<sub>0</sub>e/(ε<sub>0</sub>m<sub>e</sub>)</i>",
-    "<i>ω<sub>p</sub>=√(n<sub>0</sub>e<sup>2</sup>/(ε<sub>0</sub>m<sub>e</sub>))</i>"
-   ]
+    "<span class=\"fl-inline\">\\omega_p=\\sqrt{\\epsilon_0m_e/(n_0e^2)}</span>",
+    "<span class=\"fl-inline\">\\omega_p=\\sqrt{n_0e/\\epsilon_0}</span>",
+    "<span class=\"fl-inline\">\\omega_p=n_0e/(\\epsilon_0m_e)</span>",
+    "<span class=\"fl-inline\">\\omega_p=\\sqrt{n_0e^2/(\\epsilon_0m_e)}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>Electron density is multiplied by <i>16</i> while other parameters remain fixed. How does <i>ω<sub>p</sub></i> change?</p>",
+   "prompt": "<p>The electron density increases by a factor of 16 with other plasma parameters fixed. How does <span class=\"fl-inline\">\\omega_p</span> change?</p>",
    "choices": [
     "It becomes four times as large.",
     "It becomes one-fourth as large.",
     "It does not change.",
     "It becomes sixteen times as large."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>Which approximation is essential in deriving <i>n≈ n<sub>0</sub>(1-∂ s/∂ x)</i>?</p>",
+   "prompt": "<p>Which approximation justifies <span class=\"fl-inline\">n\\simeq n_0(1-\\partial_x s)</span> for an initially uniform electron population?</p>",
    "choices": [
-    "<i>|∂ s/∂ x|&lt;&lt;1</i>",
-    "<i>n<sub>0</sub>=0</i>",
-    "<i>∂ s/∂ x=1</i> exactly",
-    "<i>s=0</i> everywhere"
-   ]
+    "<span class=\"fl-inline\">|\\partial_x s|\\ll1</span>",
+    "<span class=\"fl-inline\">n_0=0</span>",
+    "<span class=\"fl-inline\">\\partial_x s=1</span> exactly",
+    "<span class=\"fl-inline\">s=0</span> everywhere"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
