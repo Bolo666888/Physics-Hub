@@ -171,24 +171,26 @@ Feynman.add('2-11', 'practice', {
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>What is the potential energy of a permanent dipole in a uniform field?</p>",
+   "prompt": "<p>Taking zero energy for a perpendicular orientation, what is the potential energy of a permanent dipole in a uniform field?</p>",
    "choices": [
-    "<i>U=+</i> <b><i>p</i></b><i><sub>0</sub>·</i> <b><i>E</i></b>",
-    "<i>U=-</i> <b><i>p</i></b><i><sub>0</sub>·</i> <b><i>E</i></b>",
-    "<i>U=-p<sub>0</sub>Esinθ</i>",
-    "<i>U=p<sub>0</sub>/E</i>"
-   ]
+    "<span class=\"fl-inline\">U=+\\mathbf p_0\\cdot\\mathbf E</span>",
+    "<span class=\"fl-inline\">U=-\\mathbf p_0\\cdot\\mathbf E</span>",
+    "<span class=\"fl-inline\">U=-p_0E\\sin\\theta</span>",
+    "<span class=\"fl-inline\">U=p_0/E</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 9,
    "prompt": "<p>Which dimensionless parameter controls classical orientation of independent permanent dipoles?</p>",
    "choices": [
-    "<i>p<sub>0</sub>E k<sub>B</sub>T</i>",
-    "<i>NE/p<sub>0</sub></i>",
-    "<i>p<sub>0</sub>k<sub>B</sub>T/E</i>",
-    "<i>p<sub>0</sub>E/(k<sub>B</sub>T)</i>"
-   ]
+    "<span class=\"fl-inline\">p_0E\\,k_BT</span>",
+    "<span class=\"fl-inline\">NE/p_0</span>",
+    "<span class=\"fl-inline\">p_0k_BT/E</span>",
+    "<span class=\"fl-inline\">p_0E/(k_BT)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -199,7 +201,8 @@ Feynman.add('2-11', 'practice', {
     "The local electric field is always one third of the applied field.",
     "It comes from averaging the squared field-direction cosine over all three-dimensional orientations.",
     "One third of the molecules are permanently aligned."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -210,7 +213,8 @@ Feynman.add('2-11', 'practice', {
     "It becomes one quarter as large.",
     "It remains unchanged.",
     "It becomes four times as large."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -221,18 +225,20 @@ Feynman.add('2-11', 'practice', {
     "It is independent of temperature.",
     "It scales as <i>1/T</i>.",
     "It scales as <i>T<sup>2</sup></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>What is the maximum possible orientation polarization of <i>N</i> identical moments of magnitude <i>p<sub>0</sub></i>?</p>",
+   "prompt": "<p>A sample contains <span class=\"fl-inline\">N</span> permanent dipoles per unit volume, each of magnitude <span class=\"fl-inline\">p_0</span>. What is its maximum possible orientation polarization?</p>",
    "choices": [
-    "<i>p<sub>0</sub>/N</i>",
-    "<i>Np<sub>0</sub><sup>2</sup></i>",
+    "<span class=\"fl-inline\">p_0/N</span>",
+    "<span class=\"fl-inline\">Np_0^2</span>",
     "It is unbounded as field increases.",
-    "<i>Np<sub>0</sub></i>"
-   ]
+    "<span class=\"fl-inline\">Np_0</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -243,7 +249,8 @@ Feynman.add('2-11', 'practice', {
     "Molecular rotation cannot follow a field that reverses faster than its relaxation time.",
     "Boltzmann's constant becomes frequency-dependent.",
     "Permanent dipoles disappear chemically at high frequency."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -254,7 +261,8 @@ Feynman.add('2-11', 'practice', {
     "Doubling <i>p<sub>0</sub></i>, which increases the response by a factor of four.",
     "Halving number density, which doubles the response.",
     "Doubling temperature, which doubles the response."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",

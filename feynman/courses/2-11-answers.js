@@ -142,7 +142,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The aligned configuration has the lowest energy, which fixes the negative sign.</p>",
+  "why": "<p>For an angle <span class=\"fl-inline\">\\theta</span> measured from the field, the torque toward alignment is <span class=\"fl-inline\">\\tau_\\theta=-p_0E\\sin\\theta</span>. Using <span class=\"fl-inline\">\\tau_\\theta=-dU/d\\theta</span> and setting <span class=\"fl-inline\">U(\\pi/2)=0</span> gives</p><span class=\"fl-display\">U=-p_0E\\cos\\theta=-\\mathbf p_0\\cdot\\mathbf E.</span><p>The minimum occurs when the dipole points along the field.</p>",
   "other": {
    "A": "<p>This would make antiparallel alignment the minimum.</p>",
    "C": "<p>The energy involves the cosine; the sine enters torque magnitude.</p>",
@@ -152,7 +152,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 13,
-  "why": "<p>It compares aligning energy with thermal energy.</p>",
+  "why": "<p>Substitute <span class=\"fl-inline\">U=-p_0E\\cos\\theta</span> into the Boltzmann factor. The coefficient of <span class=\"fl-inline\">\\cos\\theta</span> in the exponent compares the alignment energy with the thermal energy.</p><span class=\"fl-display\">e^{-U/(k_BT)}=e^{x\\cos\\theta},\\qquad x=\\frac{p_0E}{k_BT}.</span><p>For <span class=\"fl-inline\">x\\ll1</span> the distribution is nearly isotropic.</p>",
   "other": {
    "A": "<p>A product of energies is not dimensionless.</p>",
    "B": "<p>Number density is not part of the single-dipole orientation parameter.</p>",
@@ -162,7 +162,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The isotropic angular average of <i>cos<sup>2</sup>θ</i> is one third.</p>",
+  "why": "<p>With <span class=\"fl-inline\">u=\\cos\\theta</span>, isotropic directions distribute <span class=\"fl-inline\">u</span> uniformly between <span class=\"fl-inline\">-1</span> and <span class=\"fl-inline\">1</span>. The first-order weight is <span class=\"fl-inline\">1+xu</span> for <span class=\"fl-inline\">x=p_0E/(k_BT)</span>. Averaging the projection multiplies this by another <span class=\"fl-inline\">u</span>.</p><span class=\"fl-display\">\\langle u\\rangle\\simeq\\frac12\\int_{-1}^{1}(u+xu^2)\\,du=\\frac{x}{3}.</span><p>The odd term cancels, leaving the mean squared projection.</p>",
   "other": {
    "A": "<p>The factor is geometrical and independent of molecular charge count.</p>",
    "B": "<p>That confuses orientation averaging with a cavity-field factor.</p>",
@@ -172,7 +172,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The Curie orientation contribution scales as <i>1/T</i> when number density is fixed.</p>",
+  "why": "<p>For freely rotating independent dipoles in weak fields, <span class=\"fl-inline\">\\chi_{\\rm or}=Np_0^2/(3\\epsilon_0 k_BT)</span>. With the number density and permanent moment unchanged, the ratio is</p><span class=\"fl-display\">\\frac{\\chi_{\\rm or}(4T)}{\\chi_{\\rm or}(T)}=\\frac{T}{4T}=\\frac14.</span><p>Thermal agitation makes alignment less effective.</p>",
   "other": {
    "A": "<p>Only one explicit temperature factor occurs at fixed density.</p>",
    "C": "<p>That would omit thermal competition with alignment.</p>",
@@ -182,7 +182,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 14,
-  "why": "<p>One factor comes from thermal orientation and a second because number density scales as <i>1/T</i> at fixed pressure.</p>",
+  "why": "<p>Write the gas pressure as <span class=\"fl-inline\">p_{\\rm gas}</span>. The ideal-gas equation gives <span class=\"fl-inline\">N=p_{\\rm gas}/(k_BT)</span>. Substituting into the fixed-density expression gives</p><span class=\"fl-display\">\\chi_{\\rm or}=\\frac{p_{\\rm gas}p_0^2}{3\\epsilon_0(k_BT)^2}.</span><p>At constant pressure a hotter gas has fewer dipoles per unit volume and a weaker bias per dipole.</p>",
   "other": {
    "B": "<p>That ignores both thermal bias and density change.</p>",
    "C": "<p>That is the fixed-density result.</p>",
@@ -192,7 +192,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-20": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Perfect alignment cannot contribute more than the sum of all moment magnitudes per volume.</p>",
+  "why": "<p>Each dipole contributes at most <span class=\"fl-inline\">p_0</span> along any chosen direction. For number density <span class=\"fl-inline\">N</span>, the largest vector sum per volume is reached when every dipole points the same way.</p><span class=\"fl-display\">|\\mathbf P_{\\rm or}|\\le Np_0.</span><p>The weak-field linear law must break down as the polarization approaches this bound.</p>",
   "other": {
    "A": "<p>Increasing the number of dipoles should not reduce the saturation polarization.</p>",
    "B": "<p>That has the wrong dimensions for polarization.</p>",
@@ -202,7 +202,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Whole-molecule inertia and collisions set a finite orientational response time.</p>",
+  "why": "<p>Reorientation takes a finite time <span class=\"fl-inline\">\\tau</span>. In a single-relaxation-time model the response amplitude relative to the static value is <span class=\"fl-inline\">1/\\sqrt{1+\\omega^2\\tau^2}</span>. For <span class=\"fl-inline\">\\omega\\tau\\gg1</span> the field reverses before the distribution can approach its new equilibrium.</p>",
   "other": {
    "A": "<p>An oscillating field has a well-defined instantaneous direction.</p>",
    "C": "<p>The constant does not change with drive frequency.</p>",
@@ -212,7 +212,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-22": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The weak-field expression contains <i>p<sub>0</sub><sup>2</sup></i>.</p>",
+  "why": "<p>A larger moment strengthens the thermal bias toward alignment and increases the dipole contributed by each aligned molecule. Together these give two factors of <span class=\"fl-inline\">p_0</span>.</p><span class=\"fl-display\">P_{\\rm or}\\simeq Np_0\\frac{p_0E}{3k_BT}.</span><p>Doubling the moment therefore quadruples the polarization, provided the new value still satisfies <span class=\"fl-inline\">2p_0E\\ll k_BT</span>.</p>",
   "other": {
    "A": "<p>The equilibrium polarization vanishes with weak applied field in a nonordered gas.</p>",
    "C": "<p>The response is proportional to number density.</p>",
