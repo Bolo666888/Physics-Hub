@@ -124,7 +124,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A sample has <i>12.5%</i> of its initial parent isotope remaining. Because</p><span class=\"fl-display\">0.125=\\frac18=\\left(\\frac12\\right)^3</span><p>three half-lives have elapsed. If <i>T<sub>1/2</sub>=1.20×10<sup>6</sup> yr</i>, then</p><span class=\"fl-display\">t=3T_{1/2}=3.60\\times10^6\\,\\mathrm{yr}</span>",
+    "body": "<p><b>Problem.</b> A closed sample retains <span class=\"fl-inline\">12.5\\%</span> of its initial parent isotope. Its half-life is <span class=\"fl-inline\">1.20\\times10^6\\,\\mathrm{yr}</span>. Find its age.</p><p><b>Solution.</b> Each half-life halves the remaining parent population. Convert the percentage to a fraction before counting halvings.</p><span class=\"fl-display\">0.125=\\frac18=\\left(\\frac12\\right)^3</span><p>The exponent tells us that three half-lives have elapsed. Multiply that count by the duration of one half-life.</p><span class=\"fl-display\">t=3T_{1/2}=3.60\\times10^6\\,\\mathrm{yr}</span><p>For a fraction <span class=\"fl-inline\">f</span> that is harder to recognize, solve <span class=\"fl-inline\">f=2^{-t/T_{1/2}}</span> by taking logarithms. The result <span class=\"fl-inline\">t=T_{1/2}\\ln(1/f)/\\ln 2</span> gives the same positive age here.</p>",
     "heading": "Worked example 6: age from a remaining fraction",
     "kind": "example"
    },
@@ -163,6 +163,12 @@ Feynman.add('1-05', 'lessons', [
     "heading": "Concept check 4",
     "kind": "check",
     "answer": "<p><b>Answer:</b> The sample dated with the longer-lived isotope. The same number of half-lives represents ten times as much elapsed time.</p><p><b>Misconception - a radiometric age is obtained from the half-life alone.</b> One also needs measured isotope ratios, an initial-condition model or isotope-system method, evidence about system closure, and uncertainty analysis.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "What if some parent atoms escaped?",
+    "body": "<p>A sample lost some undecayed parent atoms after it formed. If its original parent count is known, how does using the remaining fraction alone affect the estimated age?</p>",
+    "answer": "<p>The inferred age is too large. The calculation attributes every missing parent atom to decay. For example, if half the parents still present escaped in one event, the measured fraction would be reduced by an extra factor of two and the inferred age would increase by one half-life.</p>"
    }
   ]
  },
@@ -282,7 +288,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For <i>λ=550 nm</i> and <i>NA=1.40</i>,</p><span class=\"fl-display\">\\delta x\\approx\\frac{0.61(550\\,\\mathrm{nm})}{1.40}\\approx240\\,\\mathrm{nm}</span><p>Two features separated by <i>50 nm</i> would not be conventionally resolved by this setup, even if the specimen as a whole is detectable.</p>",
+    "body": "<p><b>Problem.</b> A microscope uses <span class=\"fl-inline\">550\\,\\mathrm{nm}</span> light and an objective with numerical aperture <span class=\"fl-inline\">1.40</span>. Can it resolve two point sources <span class=\"fl-inline\">50\\,\\mathrm{nm}</span> apart by the usual Rayleigh criterion?</p><p><b>Solution.</b> A circular aperture spreads light from a point into a diffraction pattern. The conventional resolution estimate uses the separation for which the central maximum of one pattern lies at the first minimum of the other. Insert the wavelength and numerical aperture into <span class=\"fl-inline\">0.61\\lambda/\\mathrm{NA}</span>.</p><span class=\"fl-display\">\\delta x\\approx\\frac{0.61(550\\,\\mathrm{nm})}{1.40}\\approx240\\,\\mathrm{nm}</span><p>The desired separation is about one fifth of this value. The pair can give a detectable light signal while the two points remain unresolved. Increasing magnification alone enlarges the same overlapping patterns.</p>",
     "heading": "Worked example 15: compare diffraction scales",
     "kind": "example"
    },
@@ -292,7 +298,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>An X-ray wavelength <i>λ=0.154 nm</i> produces a first-order peak at <i>θ=22.0°</i>. With <i>n=1</i>,</p><span class=\"fl-display\">d=\\frac\\lambda{2\\sin\\theta}=\\frac{0.154\\,\\mathrm{nm}}{2\\sin22.0^\\circ}\\approx0.206\\,\\mathrm{nm}</span><p>The result is a plane spacing inferred from interference, not a ruler laid between atoms.</p>",
+    "body": "<p><b>Problem.</b> X rays of wavelength <span class=\"fl-inline\">0.154\\,\\mathrm{nm}</span> give a first-order peak at a glancing angle of <span class=\"fl-inline\">22.0^\\circ</span> to the crystal planes. Find the spacing of those planes.</p><p><b>Solution.</b> The wave scattered from the next plane travels an extra <span class=\"fl-inline\">d\\sin\\theta</span> on the way in and again on the way out. Constructive interference requires <span class=\"fl-inline\">2d\\sin\\theta=n\\lambda</span>. Use <span class=\"fl-inline\">n=1</span> for this peak.</p><span class=\"fl-display\">d=\\frac\\lambda{2\\sin\\theta}=\\frac{0.154\\,\\mathrm{nm}}{2\\sin22.0^\\circ}\\approx0.206\\,\\mathrm{nm}</span><p>Since <span class=\"fl-inline\">2\\sin22^\\circ&lt;1</span>, the spacing should exceed one wavelength. If an instrument reports the angle between incident and scattered beams, halve that reading to obtain the Bragg angle used here.</p>",
     "heading": "Worked example 16: lattice spacing from a diffraction peak",
     "kind": "example"
    },
@@ -302,7 +308,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A simple target model has <i>A=1.00×10<sup>−4</sup> m<sup>2</sup></i> and <i>N=2.00×10<sup>23</sup></i> effective nuclei in the beam's projected area. Of <i>n<sub>1</sub>=1.00×10<sup>6</sup></i> incident particles, <i>n<sub>2</sub>=9.80×10<sup>5</sup></i> are transmitted. The lost fraction is</p><span class=\"fl-display\">f=\\frac{n_1-n_2}{n_1}=0.0200</span><p>Then</p><span class=\"fl-display\">\\sigma=\\frac{1.00\\times10^{-4}}{2.00\\times10^{23}}(0.0200)=1.00\\times10^{-29}\\ \\mathrm m^2</span><p>The equivalent radius is</p><span class=\"fl-display\">r=\\sqrt{\\frac{1.00\\times10^{-29}}{\\pi}}\\approx1.78\\times10^{-15}\\ \\mathrm m=1.78\\ \\mathrm{fm}</span>",
+    "body": "<p><b>Problem.</b> A thin target of projected area <span class=\"fl-inline\">A=1.00\\times10^{-4}\\,\\mathrm{m^2}</span> contains <span class=\"fl-inline\">N=2.00\\times10^{23}</span> effective nuclei in the beam. Of <span class=\"fl-inline\">n_1=1.00\\times10^6</span> incident particles, <span class=\"fl-inline\">n_2=9.80\\times10^5</span> pass through. Estimate an equivalent nuclear radius.</p><p><b>Solution.</b> Count the missing particles and divide by the incident count.</p><span class=\"fl-display\">f=\\frac{n_1-n_2}{n_1}=0.0200</span><p>For uniform illumination and small loss, the effective areas overlap very little. The fractional coverage is approximately <span class=\"fl-inline\">N\\sigma/A</span>. Solve for the cross section of one nucleus, <span class=\"fl-inline\">\\sigma\\simeq fA/N</span>.</p><span class=\"fl-display\">\\sigma=\\frac{1.00\\times10^{-4}}{2.00\\times10^{23}}(0.0200)=1.00\\times10^{-29}\\ \\mathrm m^2</span><p>Define the equivalent radius by setting a disk’s area <span class=\"fl-inline\">\\pi r^2</span> equal to this cross section.</p><span class=\"fl-display\">r=\\sqrt{\\frac{1.00\\times10^{-29}}{\\pi}}\\approx1.78\\times10^{-15}\\ \\mathrm m=1.78\\ \\mathrm{fm}</span><p>The inferred size describes the interaction measured here. If losses were large, overlapping effective areas and multiple interactions would make the simple coverage estimate unreliable.</p>",
     "heading": "Worked example 17: infer a nuclear radius from beam loss",
     "kind": "example"
    },
