@@ -702,19 +702,22 @@ Feynman.add('2-16', 'practice', {
    "id": "FRQ-15",
    "page": 19,
    "title": "Shaded-pole induction motor",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why a symmetric single-phase alternating field has no preferred starting direction.</p><p><b>(b) (3 points)</b> Describe how a conducting shading loop delays flux in part of a pole.</p><p><b>(c) (3 points)</b> Connect the spatial phase delay to rotor torque direction.</p><p><b>(d) (3 points)</b> Evaluate the efficiency and application tradeoff.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why a symmetric single-phase alternating field has no preferred starting direction.</p><p><b>(b) (3 points)</b> Describe how a conducting shading loop delays flux in part of a pole.</p><p><b>(c) (3 points)</b> Connect the spatial phase delay to rotor torque direction.</p><p><b>(d) (3 points)</b> Evaluate the efficiency and application tradeoff.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Transmission-voltage design",
-   "prompt": "<p><b>(a) (3 points)</b> A line of total resistance <i>R</i> transmits real power <i>P</i> at voltage <i>V</i>. Derive the resistive loss.</p><p><b>(b) (3 points)</b> Find how loss changes when voltage is increased by factor <i>k</i> at fixed power and resistance.</p><p><b>(c) (3 points)</b> Numerically compare loss for <i>P=10 MW</i>, <i>R=2.0 Ω</i>, and voltages <i>20 kV</i> and <i>200 kV</i>.</p><p><b>(d) (3 points)</b> State four constraints that prevent voltage from being increased without limit.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A single-phase line of total round-trip resistance <span class=\"fl-inline\">R</span> delivers real power <span class=\"fl-inline\">P</span> to a unity-power-factor load at rms voltage <span class=\"fl-inline\">V</span>. Derive the resistive loss.</p><p><b>(b) (3 points)</b> Find how loss changes when voltage is increased by factor <i>k</i> at fixed power and resistance.</p><p><b>(c) (3 points)</b> Numerically compare loss for <i>P=10 MW</i>, <i>R=2.0 Ω</i>, and voltages <i>20 kV</i> and <i>200 kV</i>.</p><p><b>(d) (3 points)</b> State four constraints that prevent voltage from being increased without limit.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
    "page": 19,
    "title": "Hydroelectric energy chain",
-   "prompt": "<p><b>(a) (3 points)</b> Derive ideal water power <i>ρ gQH</i>.</p><p><b>(b) (3 points)</b> Apply turbine, generator, and transformer efficiencies to obtain grid-side power.</p><p><b>(c) (3 points)</b> For <i>ρ=1000 kg m<sup>−3</sup></i>, <i>Q=80 m<sup>3</sup> s<sup>−1</sup></i>, <i>H=120 m</i>, and efficiencies <i>0.92,0.97,0.99</i>, calculate output using <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span>.</p><p><b>(d) (3 points)</b> Map four engineering losses or constraints across the chain.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive ideal water power <i>ρ gQH</i>.</p><p><b>(b) (3 points)</b> Apply turbine, generator, and transformer efficiencies to obtain grid-side power.</p><p><b>(c) (3 points)</b> For <i>ρ=1000 kg m<sup>−3</sup></i>, <i>Q=80 m<sup>3</sup> s<sup>−1</sup></i>, <i>H=120 m</i>, and efficiencies <i>0.92,0.97,0.99</i>, calculate output using <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span>.</p><p><b>(d) (3 points)</b> Map four engineering losses or constraints across the chain.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-18",
