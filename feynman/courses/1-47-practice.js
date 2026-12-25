@@ -604,25 +604,29 @@ Feynman.add('1-47', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Traveling pulse and local motion",
-   "prompt": "<p><b>(a) (3 points)</b> A displacement pulse is <i>χ(x,t)=2.0 mmexp[-(x-(6.0 m s<sup>−1</sup>)t)<sup>2</sup>/(0.40 m)<sup>2</sup>]</i>. State its direction and speed.</p><p><b>(b) (3 points)</b> Locate the center at <i>t=0.75 s</i> and find its displacement there.</p><p><b>(c) (3 points)</b> Explain how a marked material particle behaves as the pulse passes.</p><p><b>(d) (3 points)</b> State two assumptions needed for the pulse to keep this shape in a material medium.</p>"
+   "prompt": "<p>A traveling displacement pulse is <span class=\"fl-inline\">\\chi(x,t)=A\\exp[-(x-vt)^2/a^2]</span>, with <span class=\"fl-inline\">A=2.0\\,\\mathrm{mm}</span>, <span class=\"fl-inline\">v=6.0\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">a=0.40\\,\\mathrm m</span>.</p><p><b>(a) (3 points)</b> State its direction and speed.</p><p><b>(b) (3 points)</b> Locate the center at <span class=\"fl-inline\">t=0.75\\,\\mathrm s</span> and find the displacement there.</p><p><b>(c) (3 points)</b> Explain how a marked particle behaves as the pulse passes.</p><p><b>(d) (3 points)</b> State two assumptions needed for the pulse to keep this shape in a material medium.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Beats and envelope interpretation",
-   "prompt": "<p><b>(a) (3 points)</b> Use a trigonometric identity to rewrite <i>Acos[2π(440 Hz)t]+Acos[2π(446 Hz)t]</i>.</p><p><b>(b) (3 points)</b> Identify the carrier frequency and audible beat frequency.</p><p><b>(c) (3 points)</b> Find the time between successive loudness maxima. Taking <i>t=0</i> as a maximum, how many subsequent maxima occur in <i>0&lt;t≤5.00 s</i>?</p><p><b>(d) (3 points)</b> Explain why the signed amplitude envelope and the loudness recurrence can appear to differ by a factor of two.</p>"
+   "prompt": "<p>A listener receives equal-amplitude tones <span class=\"fl-inline\">A\\cos(2\\pi f_1t)+A\\cos(2\\pi f_2t)</span> with <span class=\"fl-inline\">f_1=440\\,\\mathrm{Hz}</span> and <span class=\"fl-inline\">f_2=446\\,\\mathrm{Hz}</span>.</p><p><b>(a) (3 points)</b> Rewrite the sum as a product.</p><p><b>(b) (3 points)</b> Identify the carrier frequency and audible beat frequency.</p><p><b>(c) (3 points)</b> Find the interval between loudness maxima and their count in <span class=\"fl-inline\">0&lt;t\\le5.00\\,\\mathrm s</span>, given a maximum at zero.</p><p><b>(d) (3 points)</b> Explain the factor of two between the signed envelope frequency and the loudness recurrence.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Continuum and plane-wave audit",
-   "prompt": "<p><b>(a) (3 points)</b> For air with <i>ℓ<sub>mfp</sub>=70 nm</i>, find the wavelength of a <i>20.0 kHz</i> sound at <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>.</p><p><b>(b) (3 points)</b> Compute <i>λ/ℓ<sub>mfp</sub></i> and propose a valid continuum cell size <i>Δ x</i>.</p><p><b>(c) (3 points)</b> Explain what physical breakdown occurs as the wavelength approaches mean free path.</p><p><b>(d) (3 points)</b> Give two geometric circumstances in which the one-dimensional plane-wave approximation could fail even though the continuum approximation remains excellent.</p>"
+   "prompt": "<p>Air has molecular mean free path <span class=\"fl-inline\">\\ell=70\\,\\mathrm{nm}</span> and <span class=\"fl-inline\">c_s=340\\,\\mathrm{m/s}</span>.</p><p><b>(a) (3 points)</b> Find the wavelength at <span class=\"fl-inline\">20.0\\,\\mathrm{kHz}</span>.</p><p><b>(b) (3 points)</b> Compute <span class=\"fl-inline\">\\lambda/\\ell</span> and propose a valid cell size <span class=\"fl-inline\">\\Delta x</span> for continuum averaging.</p><p><b>(c) (3 points)</b> Explain the breakdown as <span class=\"fl-inline\">\\lambda</span> approaches <span class=\"fl-inline\">\\ell</span>.</p><p><b>(d) (3 points)</b> Give two geometric situations in which the plane-wave approximation fails while the continuum approximation still holds.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Decibels, particle velocity, and intensity",
-   "prompt": "<p><b>(a) (3 points)</b> A plane sound wave in air has <i>P<sub>rms</sub>=0.0632 Pa</i>. Find its level relative to <i>P<sub>ref</sub>=2.00×10<sup>−5</sup> Pa</i>.</p><p><b>(b) (3 points)</b> With <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i> and <i>c<sub>s</sub>=343 m s<sup>−1</sup></i>, find root-mean-square particle velocity.</p><p><b>(c) (3 points)</b> Find average intensity and verify it by two equivalent expressions.</p><p><b>(d) (3 points)</b> If pressure amplitude doubles, state the new level and intensity.</p>"
+   "prompt": "<p>A single progressive plane wave in air has <span class=\"fl-inline\">P_{\\rm rms}=0.0632\\,\\mathrm{Pa}</span>, <span class=\"fl-inline\">\\rho_0=1.20\\,\\mathrm{kg/m^3}</span> and <span class=\"fl-inline\">c_s=343\\,\\mathrm{m/s}</span>.</p><p><b>(a) (3 points)</b> Find its pressure level relative to <span class=\"fl-inline\">2.00\\times10^{-5}\\,\\mathrm{Pa}</span>.</p><p><b>(b) (3 points)</b> Calculate the rms particle velocity.</p><p><b>(c) (3 points)</b> Verify the mean intensity with two equivalent expressions.</p><p><b>(d) (3 points)</b> Find the level and intensity if the pressure amplitude doubles.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",
