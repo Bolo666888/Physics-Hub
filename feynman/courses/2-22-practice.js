@@ -604,37 +604,43 @@ Feynman.add('2-22', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Series RC phasor",
-   "prompt": "<p>A resistor and capacitor in series are driven at angular frequency one over their product scale.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>A resistor <span class=\"fl-inline\">R</span> and capacitor <span class=\"fl-inline\">C</span> in series are driven at <span class=\"fl-inline\">\\omega=1/(RC)</span>.</p><p><b>(a) (3 points)</b> Specify the current direction and phasor convention.</p><p><b>(b) (3 points)</b> Derive the series impedance from the component laws.</p><p><b>(c) (3 points)</b> Find its magnitude and the current phase relative to the source.</p><p><b>(d) (3 points)</b> Double the frequency at fixed voltage. How does the phase change?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Series RLC resonance",
-   "prompt": "<p>A series resistor, inductor, and capacitor are driven through a frequency sweep.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>An ideal voltage source drives a series circuit containing <span class=\"fl-inline\">R&gt;0</span>, <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">C</span>. Its amplitude stays fixed through a frequency sweep.</p><p><b>(a) (3 points)</b> Choose a phasor convention and identify the measured response.</p><p><b>(b) (3 points)</b> Derive the impedance and the condition for a current maximum.</p><p><b>(c) (3 points)</b> Find the peak frequency and rms current.</p><p><b>(d) (3 points)</b> Increase <span class=\"fl-inline\">R</span> and predict what happens to peak height, width and frequency.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Parallel branch current",
-   "prompt": "<p>A resistor and capacitor are connected in parallel to a known rms voltage.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>A resistor and a capacitor are connected in parallel to a sinusoidal source of known rms voltage <span class=\"fl-inline\">V</span>.</p><p><b>(a) (3 points)</b> Define the branch current directions and voltage reference.</p><p><b>(b) (3 points)</b> Derive total admittance and source current.</p><p><b>(c) (3 points)</b> Find the magnitude and phase of the current.</p><p><b>(d) (3 points)</b> Increase frequency at fixed voltage and give a limiting check.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Loaded generator",
-   "prompt": "<p>A source with real internal resistance drives a real load.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>A generator of open-circuit rms voltage <span class=\"fl-inline\">V_s</span> and internal resistance <span class=\"fl-inline\">R_s&gt;0</span> drives a load <span class=\"fl-inline\">R_L&gt;0</span>.</p><p><b>(a) (3 points)</b> Draw or describe the equivalent series circuit and define current direction.</p><p><b>(b) (3 points)</b> Find the load voltage and current.</p><p><b>(c) (3 points)</b> Calculate the fraction of open-circuit voltage delivered for <span class=\"fl-inline\">R_L=R_s</span>.</p><p><b>(d) (3 points)</b> Increase the load resistance far above <span class=\"fl-inline\">R_s</span>. Explain the different trends of terminal voltage and load power.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Conjugate matching",
-   "prompt": "<p>A source has internal impedance with positive resistance and inductive reactance.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>A source has fixed rms voltage <span class=\"fl-inline\">V_s</span> and internal impedance <span class=\"fl-inline\">Z_s=R_s+iX_s</span> with <span class=\"fl-inline\">R_s,X_s&gt;0</span>. Both components of the load <span class=\"fl-inline\">Z_L=R_L+iX_L</span> are adjustable.</p><p><b>(a) (3 points)</b> Write the average load power.</p><p><b>(b) (3 points)</b> Optimize over load reactance and then resistance.</p><p><b>(c) (3 points)</b> Identify the matching impedance and maximum power.</p><p><b>(d) (3 points)</b> Compare maximum power with the goal of high efficiency.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Two-load source measurement",
-   "prompt": "<p>Terminal voltages are known for two loads connected to the same unknown source.</p><p><b>(a) (3 points)</b> Define the circuit, phasor convention, reference directions, and idealizations needed for the analysis.</p><p><b>(b) (3 points)</b> Derive the governing complex-amplitude or energy relation from element laws and Kirchhoff's rules.</p><p><b>(c) (3 points)</b> Apply the relation to the stated circuit, and interpret magnitude, phase, power, or frequency behavior.</p><p><b>(d) (3 points)</b> Analyze the proposed change, identify what remains valid, and give an independent check or measurement.</p>"
+   "prompt": "<p>At one frequency the same unknown linear source supplies two different known loads <span class=\"fl-inline\">Z_1</span> and <span class=\"fl-inline\">Z_2</span> in turn. The measured terminal voltage phasors are <span class=\"fl-inline\">V_1</span> and <span class=\"fl-inline\">V_2</span> with a common phase reference.</p><p><b>(a) (3 points)</b> State the Thévenin model and determine the two load currents.</p><p><b>(b) (3 points)</b> Solve explicitly for the internal impedance and open-circuit voltage.</p><p><b>(c) (3 points)</b> Predict the voltage across a third load and describe a check.</p><p><b>(d) (3 points)</b> Explain the effect of nearly identical currents and of repeating the measurements at a new frequency.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-07",
