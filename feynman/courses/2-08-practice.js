@@ -674,61 +674,71 @@ Feynman.add('2-08', 'practice', {
    "id": "FRQ-11",
    "page": 18,
    "title": "Finite nuclear counting",
-   "prompt": "<p><b>(a) (3 points)</b> Derive why <i>Z<sup>2</sup></i> becomes <i>Z(Z-1)</i>.</p><p><b>(b) (3 points)</b> Evaluate the correction ratio for a stated <i>Z</i>.</p><p><b>(c) (3 points)</b> Combine with <i>R=r<sub>0</sub>A<sup>1/3</sup></i>.</p><p><b>(d) (3 points)</b> Predict qualitative growth across nuclei.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive why <i>Z<sup>2</sup></i> becomes <i>Z(Z-1)</i>.</p><p><b>(b) (3 points)</b> Evaluate the correction ratio for a stated <i>Z</i>.</p><p><b>(c) (3 points)</b> Combine with <i>R=r<sub>0</sub>A<sup>1/3</sup></i>.</p><p><b>(d) (3 points)</b> Predict qualitative growth across nuclei.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 19,
    "title": "Field-energy derivation",
-   "prompt": "<p><b>(a) (3 points)</b> Insert Poisson's equation into charge energy.</p><p><b>(b) (3 points)</b> Apply the vector identity and Gauss theorem.</p><p><b>(c) (3 points)</b> State the boundary falloff that removes the surface term.</p><p><b>(d) (3 points)</b> Reach field-energy density.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Insert Poisson's equation into charge energy.</p><p><b>(b) (3 points)</b> Apply the vector identity and Gauss theorem.</p><p><b>(c) (3 points)</b> State the boundary falloff that removes the surface term.</p><p><b>(d) (3 points)</b> Reach field-energy density.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 19,
    "title": "Capacitor field cross-check",
-   "prompt": "<p><b>(a) (3 points)</b> Write field and active volume between plates.</p><p><b>(b) (3 points)</b> Integrate field density.</p><p><b>(c) (3 points)</b> Show agreement with capacitance energy.</p><p><b>(d) (3 points)</b> Discuss fringe energy.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write field and active volume between plates.</p><p><b>(b) (3 points)</b> Integrate field density.</p><p><b>(c) (3 points)</b> Show agreement with capacitance energy.</p><p><b>(d) (3 points)</b> Discuss fringe energy.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Surface-term audit",
-   "prompt": "<p><b>(a) (3 points)</b> Write the finite-volume energy identity including its boundary term.</p><p><b>(b) (3 points)</b> Explain its sign and orientation dependence.</p><p><b>(c) (3 points)</b> Give a case where it cannot be dropped.</p><p><b>(d) (3 points)</b> Propose a numerical check.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write the finite-volume energy identity including its boundary term.</p><p><b>(b) (3 points)</b> Explain its sign and orientation dependence.</p><p><b>(c) (3 points)</b> Give a case where it cannot be dropped.</p><p><b>(d) (3 points)</b> Propose a numerical check.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Local energy",
-   "prompt": "<p><b>(a) (3 points)</b> Distinguish global and local conservation.</p><p><b>(b) (3 points)</b> Explain why field location is useful.</p><p><b>(c) (3 points)</b> Connect energy density to gravitational sourcing conceptually.</p><p><b>(d) (3 points)</b> State what electrostatics cannot supply.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Distinguish global and local conservation.</p><p><b>(b) (3 points)</b> Explain why field location is useful.</p><p><b>(c) (3 points)</b> Connect energy density to gravitational sourcing conceptually.</p><p><b>(d) (3 points)</b> State what electrostatics cannot supply.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Point self-energy",
-   "prompt": "<p><b>(a) (3 points)</b> Insert the Coulomb field into energy density.</p><p><b>(b) (3 points)</b> Integrate spherical shells with cutoff.</p><p><b>(c) (3 points)</b> Identify which limit diverges.</p><p><b>(d) (3 points)</b> Compare with a finite shell.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Insert the Coulomb field into energy density.</p><p><b>(b) (3 points)</b> Integrate spherical shells with cutoff.</p><p><b>(c) (3 points)</b> Identify which limit diverges.</p><p><b>(d) (3 points)</b> Compare with a finite shell.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 20,
    "title": "Regularized distributions",
-   "prompt": "<p><b>(a) (3 points)</b> Compare shell and uniform-sphere coefficients.</p><p><b>(b) (3 points)</b> Explain profile dependence.</p><p><b>(c) (3 points)</b> Analyze the zero-radius limit.</p><p><b>(d) (3 points)</b> Discuss what regularization establishes.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Compare shell and uniform-sphere coefficients.</p><p><b>(b) (3 points)</b> Explain profile dependence.</p><p><b>(c) (3 points)</b> Analyze the zero-radius limit.</p><p><b>(d) (3 points)</b> Discuss what regularization establishes.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "Energy-method experiment",
-   "prompt": "<p><b>(a) (3 points)</b> Design a variable-capacitance force experiment.</p><p><b>(b) (3 points)</b> Specify fixed-charge and fixed-voltage runs.</p><p><b>(c) (3 points)</b> Measure the source ledger.</p><p><b>(d) (3 points)</b> List uncertainty controls.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Design a variable-capacitance force experiment.</p><p><b>(b) (3 points)</b> Specify fixed-charge and fixed-voltage runs.</p><p><b>(c) (3 points)</b> Measure the source ledger.</p><p><b>(d) (3 points)</b> List uncertainty controls.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Lattice-to-nucleus comparison",
-   "prompt": "<p><b>(a) (3 points)</b> Identify the shared Coulomb scale.</p><p><b>(b) (3 points)</b> Explain why signs and corrections differ.</p><p><b>(c) (3 points)</b> Compare useful experimental inputs.</p><p><b>(d) (3 points)</b> State a model-selection lesson.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Identify the shared Coulomb scale.</p><p><b>(b) (3 points)</b> Explain why signs and corrections differ.</p><p><b>(c) (3 points)</b> Compare useful experimental inputs.</p><p><b>(d) (3 points)</b> State a model-selection lesson.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Capstone energy audit",
-   "prompt": "<p><b>(a) (3 points)</b> Choose the most efficient energy representation for four scenarios.</p><p><b>(b) (3 points)</b> Explain one factor-of-two trap.</p><p><b>(c) (3 points)</b> Explain one omitted-reservoir trap.</p><p><b>(d) (3 points)</b> Explain one divergence trap.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Choose the most efficient energy representation for four scenarios.</p><p><b>(b) (3 points)</b> Explain one factor-of-two trap.</p><p><b>(c) (3 points)</b> Explain one omitted-reservoir trap.</p><p><b>(d) (3 points)</b> Explain one divergence trap.</p>",
+   "section": "5"
   }
  ]
 });
