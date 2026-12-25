@@ -688,7 +688,8 @@ Feynman.add('3-20', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Angular-momentum commutation algebra",
-   "prompt": "<p>Use <b><i>L</i></b> <i>=</i> <b><i>r</i></b> <i>×</i> <b><i>p</i></b> and the canonical commutators to analyze compatible angular observables.</p><p><b>(a) (3 points)</b> Derive one cyclic relation, <i>[L<sub>x</sub>,L<sub>y</sub>]=i</i>ℏ <i>L<sub>z</sub></i>.</p><p><b>(b) (3 points)</b> Show or explain why <i>L<sup>2</sup></i> commutes with <i>L<sub>z</sub></i>.</p><p><b>(c) (3 points)</b> State the simultaneous eigenvalues of <i>L<sup>2</sup></i> and <i>L<sub>z</sub></i> and their allowed labels.</p><p><b>(d) (3 points)</b> Explain why sharp <i>L<sup>2</sup>,L<sub>z</sub></i> does not define a classical vector pointing at a fixed polar angle.</p>"
+   "prompt": "<p>Use <b><i>L</i></b> <i>=</i> <b><i>r</i></b> <i>×</i> <b><i>p</i></b> and the canonical commutators to analyze compatible angular observables.</p><p><b>(a) (3 points)</b> Derive one cyclic relation, <i>[L<sub>x</sub>,L<sub>y</sub>]=i</i>ℏ <i>L<sub>z</sub></i>.</p><p><b>(b) (3 points)</b> Show or explain why <i>L<sup>2</sup></i> commutes with <i>L<sub>z</sub></i>.</p><p><b>(c) (3 points)</b> State the simultaneous eigenvalues of <i>L<sup>2</sup></i> and <i>L<sub>z</sub></i> and their allowed labels.</p><p><b>(d) (3 points)</b> Explain why sharp <i>L<sup>2</sup>,L<sub>z</sub></i> does not define a classical vector pointing at a fixed polar angle.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
@@ -708,13 +709,15 @@ Feynman.add('3-20', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Nonlinear force and moment hierarchy",
-   "prompt": "<p>A particle evolves in <i>V(x)=λ x<sup>4</sup></i>, and its initial wavepacket has mean <i>x̄</i> and finite width.</p><p><b>(a) (3 points)</b> Write the Ehrenfest force equation and identify the moment it requires.</p><p><b>(b) (3 points)</b> Expand ⟨ <i>x<sup>3</sup></i>⟩ about the mean using <i>x=x̄+δ x</i>.</p><p><b>(c) (3 points)</b> Determine when the classical-looking approximation ⟨ <i>x<sup>3</sup></i>⟩<i>≈x̄<sup>3</sup></i> is reasonable.</p><p><b>(d) (3 points)</b> Compare the situation with a harmonic potential and state one experimental signature of quantum spreading.</p>"
+   "prompt": "<p>A particle evolves in <span class=\"fl-inline\">V(x)=\\lambda x^4</span> with <span class=\"fl-inline\">\\lambda&gt;0</span>. Its state has mean <span class=\"fl-inline\">\\bar x</span> and finite moments through fourth order.</p><p><b>(a) (3 points)</b> Obtain the mean force equation and identify the required moment.</p><p><b>(b) (3 points)</b> Use <span class=\"fl-inline\">x=\\bar x+\\delta x</span> to expand <span class=\"fl-inline\">\\langle x^3\\rangle</span>.</p><p><b>(c) (3 points)</b> When can the cube of the mean replace this third moment? Include the case <span class=\"fl-inline\">\\bar x=0</span>.</p><p><b>(d) (3 points)</b> Compare with a harmonic potential and explain how to observe spreading separately from centroid motion.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Conservation from symmetry",
-   "prompt": "<p>A three-dimensional Hamiltonian is <i>H=p<sup>2</sup>/(2m)+V(r)</i>, with no explicit time dependence.</p><p><b>(a) (3 points)</b> Use translation and rotation ideas to predict which momenta or angular momenta may be conserved.</p><p><b>(b) (3 points)</b> Show why a central potential commutes with total orbital angular momentum.</p><p><b>(c) (3 points)</b> Explain why individual Cartesian momentum is generally not conserved in the central potential.</p><p><b>(d) (3 points)</b> Change to a constant potential and state the enlarged set of conserved generators.</p>"
+   "prompt": "<p>A three-dimensional Hamiltonian is <i>H=p<sup>2</sup>/(2m)+V(r)</i>, with no explicit time dependence.</p><p><b>(a) (3 points)</b> Use translation and rotation ideas to predict which momenta or angular momenta may be conserved.</p><p><b>(b) (3 points)</b> Show why a central potential commutes with total orbital angular momentum.</p><p><b>(c) (3 points)</b> Explain why individual Cartesian momentum is generally not conserved in the central potential.</p><p><b>(d) (3 points)</b> Change to a constant potential and state the enlarged set of conserved generators.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
