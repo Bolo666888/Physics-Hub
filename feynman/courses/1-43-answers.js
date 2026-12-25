@@ -195,59 +195,109 @@ Feynman.add('1-43', 'answers', {
   "why": "<p>Define the momentum relaxation time <span class=\"fl-inline\">\\tau_p</span> by a drag coefficient <span class=\"fl-inline\">m/\\tau_p</span>. At terminal drift <span class=\"fl-inline\">F=(m/\\tau_p)v_d</span>, so the response per applied force is</p><span class=\"fl-display\">\\mu=\\frac{v_d}{F}=\\frac{\\tau_p}{m}.</span>",
   "other": {
    "A": "<p>Force per drift velocity measures drag, the reciprocal of mobility.</p>",
-   "B": "<p>Mass per relaxation time is the linear friction coefficient with units of kilograms per second.</p>",
-   "D": "<p>Since <span class=\"fl-inline\">qE</span> is the force, this is also the drag coefficient. The signed field mobility would instead be <span class=\"fl-inline\">v_d/E</span>.</p>"
+   "B": "<p>The momentum relaxation time already measures the decay of the drift. A second factor of one half would incorrectly shorten the response time.</p>",
+   "D": "<p>Multiplying the force mobility by <span class=\"fl-inline\">|q|</span> gives drift speed per unit electric field. The question asks for response per unit force.</p>"
   }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Transport responds to how long directed momentum persists, not merely how often any collision occurs.</p>"
+  "why": "<p>A heavy tracer can lose only a small fraction of its directed momentum at each impact. If each collision removes one percent of that momentum on average, about a hundred impacts are needed to reduce the mean to <span class=\"fl-inline\">1/e</span> of its initial value. The relevant time is the momentum relaxation time <span class=\"fl-inline\">\\tau_p</span>.</p>",
+  "other": {
+   "A": "<p>The first impact only partly decorrelates the velocity, so the drift persists through later impacts.</p>",
+   "C": "<p>A large mass can lengthen momentum memory because a single impulse changes its velocity only slightly.</p>",
+   "D": "<p>The response is set by interactions between the tracer and the surrounding medium once steady conditions hold.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Opposing thermal directions nearly cancel in the mean, leaving a small force-induced component.</p>"
+  "why": "<p>In a weak field the velocity distribution is shifted slightly along the force. If <span class=\"fl-inline\">v_x=u_x+v_d</span> with <span class=\"fl-inline\">\\langle u_x\\rangle=0</span>, then</p><span class=\"fl-display\">\\langle v_x\\rangle=v_d,\\qquad\\langle v_x^2\\rangle=\\langle u_x^2\\rangle+v_d^2.</span><p>A large thermal spread can coexist with a small signed drift.</p>",
+  "other": {
+   "A": "<p>Ions in a warm gas have nonzero velocity fluctuations in all directions.</p>",
+   "B": "<p>A steady force balances mean drag in the steady state. It does not cancel each independent molecular impulse.</p>",
+   "C": "<p>Thermal speed measures a typical fluctuation. Drift measures the directed mean after opposing velocities cancel.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The scalar linear relation <i>v<sub>d</sub>=μ F</i> is odd in force when mobility is unchanged.</p>"
+  "why": "<p>Hold the background state and scalar mobility fixed. Linear response gives <span class=\"fl-inline\">v_d(F)=\\mu F</span>, hence</p><span class=\"fl-display\">v_d(-F)=-v_d(F).</span><p>After the transient the mean velocity has the opposite sign and the same magnitude.</p>",
+  "other": {
+   "B": "<p>A squared force could describe a heating rate. The signed drift is first order in the force.</p>",
+   "C": "<p>The drift may pass through zero during reversal, but the new nonzero force produces a new steady drift.</p>",
+   "D": "<p>Momentum relaxation removes the old bias over a finite time.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Field heating and energy-dependent scattering can make relaxation time and hence drift response nonlinear.</p>"
+  "why": "<p>At weak drive the background fixes the relaxation time. A strong drive can heat carriers and change their collision energies and scattering probabilities. The drift can then take the form</p><span class=\"fl-display\">v_d(F)=\\frac{\\tau_p(F)}m F.</span><p>The coefficient multiplying the force need no longer be constant.</p>",
+  "other": {
+   "A": "<p>The same particle mass can have different relaxation times at different energies.</p>",
+   "B": "<p>A nonconstant response can arise at fixed charge because the carrier distribution changes.</p>",
+   "D": "<p>Energy-dependent collisions are precisely what a constant drag coefficient cannot represent over a broad range.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Electric force is <i>qE</i>, so speed per field equals charge magnitude times speed per force.</p>"
+  "why": "<p>Force mobility relates signed drift to force, <span class=\"fl-inline\">v_d=\\mu F</span>. Insert <span class=\"fl-inline\">F=qE</span> and divide magnitudes to get</p><span class=\"fl-display\">\\mu_E=\\frac{|v_d|}{|E|}=|q|\\mu.</span><p>For a negative carrier, the signed velocity still points opposite the electric field.</p>",
+  "other": {
+   "A": "<p>A force has units of newtons and an electric field has units of newtons per coulomb. Their response coefficients differ in units.</p>",
+   "B": "<p>A larger charge magnitude produces a larger force at fixed field, so the response per field increases with charge magnitude.</p>",
+   "C": "<p>A second charge factor appears only when converting the particle flux to an electrical current.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The model coarse-grains complex impacts into a decay of directional memory and a continuing thermal distribution.</p>"
+  "why": "<p>In the simple relaxation equation the effects of collisions on the directed velocity are represented by</p><span class=\"fl-display\">\\frac{dv_d}{dt}=\\frac Fm-\\frac{v_d}{\\tau_p}.</span><p>After removing the drive, <span class=\"fl-inline\">v_d</span> decays exponentially. A thermal distribution with nonzero variance remains.</p>",
+  "other": {
+   "A": "<p>Collisions provide the mechanism for a finite momentum relaxation time.</p>",
+   "B": "<p>With no external drive an isotropic thermal bath gives a vanishing mean drift.</p>",
+   "D": "<p>Erasing a directional bias still leaves random velocities. Removing those too would violate thermal equilibrium.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Current density is <i>nqv<sub>d</sub></i> and drift is <i>μ qE</i>, producing the squared charge.</p>"
+  "why": "<p>Multiply the number flux <span class=\"fl-inline\">nv_d</span> by the signed charge <span class=\"fl-inline\">q</span>. The field supplies another factor of <span class=\"fl-inline\">q</span> in the force,</p><span class=\"fl-display\">j=nq(\\mu qE)=nq^2\\mu E.</span><p>The coefficient of <span class=\"fl-inline\">E</span> is the conductivity.</p>",
+  "other": {
+   "B": "<p>Independent carriers contribute in parallel, so more carriers increase the conductivity.</p>",
+   "C": "<p>The charge enters through both the force and the transported charge per particle. A field mobility convention would absorb one factor.</p>",
+   "D": "<p>Larger mobility increases drift at the same field and hence increases current density.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The product <i>qv<sub>d</sub></i> contains two sign reversals because force is <i>qE</i>.</p>"
+  "why": "<p>For a negative ion, <span class=\"fl-inline\">v_d=\\mu qE</span> points against the field. Its contribution to conventional current is</p><span class=\"fl-display\">j=nqv_d=n\\mu q^2 E.</span><p>Both the velocity and the charge reverse sign compared with a positive carrier of the same mobility and charge magnitude.</p>",
+  "other": {
+   "B": "<p>The field changes motion while the negative ion retains its charge.</p>",
+   "C": "<p>Negative ions do move. Their particle flux points opposite the conventional current.</p>",
+   "D": "<p>Every mobile species contributes to conductivity. The signed product of velocity and charge already supplies the proper direction.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Potential difference is field times distance for a uniform field, so field is voltage divided by separation.</p>"
+  "why": "<p>Across a uniform gap, the potential difference in magnitude is the field magnitude integrated over the distance between the plates,</p><span class=\"fl-display\">|V|=\\int_0^b |E|\\,dx=|E|b.</span><p>Divide by the spacing to obtain volts per meter.</p>",
+  "other": {
+   "A": "<p>Inverse-square variation describes an isolated point source in space. Here the uniform field acts through one gap distance.</p>",
+   "B": "<p>At fixed voltage a wider gap spreads the same potential change over more distance, reducing the field.</p>",
+   "C": "<p>The reciprocal has units of meters per volt and decreases with increasing voltage.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Multiply conductivity by area over length and voltage; conductance scales with area and inversely with separation.</p>"
+  "why": "<p>The uniform field is <span class=\"fl-inline\">V/b</span>, and the one-species conductivity for mobility per force is <span class=\"fl-inline\">nq^2\\mu</span>. Multiply the current density by plate area to get</p><span class=\"fl-display\">I=jA=nq^2\\mu\\frac Ab V.</span><p>At fixed applied voltage, doubling the area doubles the current.</p>",
+  "other": {
+   "B": "<p>Increasing the separation reduces the field. Increasing the plate area adds carriers to each crossing interval.</p>",
+   "C": "<p>With mobility per force, both the drift response and the charge flux supply a factor of <span class=\"fl-inline\">q</span>.</p>",
+   "D": "<p>Charge times voltage is an energy per carrier. A current measures charge transferred per time.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",

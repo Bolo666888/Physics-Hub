@@ -234,22 +234,23 @@ Feynman.add('1-43', 'practice', {
    "prompt": "<p>With momentum relaxation time <span class=\"fl-inline\">\\tau_p</span>, what is the mechanical mobility <span class=\"fl-inline\">\\mu</span> per unit force?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\mu=F/v_d</span>",
-    "<span class=\"fl-inline\">\\mu=m/\\tau_p</span>",
+    "<span class=\"fl-inline\">\\mu=\\tau_p/(2m)</span>",
     "<span class=\"fl-inline\">\\mu=v_d/F=\\tau_p/m</span>",
-    "<span class=\"fl-inline\">\\mu=qE/v_d</span>"
+    "<span class=\"fl-inline\">\\mu=|q|\\tau_p/m</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>For a heavy tracer retaining momentum through many collisions, the <i>τ</i> used in drift should be</p>",
+   "prompt": "<p>A heavy tracer retains most of its directed momentum after each collision with the surrounding gas. Which time belongs in the linear drift equation?</p>",
    "choices": [
-    "the time to the very first molecular contact only.",
+    "The mean time to the first molecular contact.",
     "the longer momentum-relaxation time.",
-    "zero because the particle is heavy.",
-    "the container age."
-   ]
+    "Zero because the particle is heavy.",
+    "The time since the container was filled."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -260,40 +261,44 @@ Feynman.add('1-43', 'practice', {
     "the force cancels every collision exactly.",
     "drift and thermal speed are identical by definition.",
     "it is a small imbalance superposed on large random velocities."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>If force reverses in the linear regime, drift velocity</p>",
+   "prompt": "<p>A weak applied force is reversed without changing its magnitude or the temperature. In the linear regime the new steady drift velocity</p>",
    "choices": [
     "reverses with the same magnitude.",
-    "squares and doubles.",
-    "becomes unrelated to force.",
-    "keeps its direction forever."
-   ]
+    "Keeps its sign because it is proportional to <span class=\"fl-inline\">F^2</span>.",
+    "Always drops to zero.",
+    "Keeps its original direction indefinitely."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 8,
    "prompt": "<p>At sufficiently strong force, mobility may cease to be constant because</p>",
    "choices": [
-    "mass loses all dimensions.",
-    "electric charge must vanish.",
+    "The carrier mass must become zero.",
+    "The elementary charge changes with applied voltage.",
     "the carrier distribution and collision rate can change.",
-    "linear response becomes more exact at every field."
-   ]
+    "A constant drag law becomes exact for every carrier energy."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>Conventional electric mobility <i>μ<sub>E</sub>=v<sub>d</sub>/E</i> is related in magnitude to force mobility by</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">\\mu</span> is mechanical mobility per force and <span class=\"fl-inline\">\\mu_E</span> is the positive drift speed per field magnitude, how are they related for charge <span class=\"fl-inline\">q</span>?</p>",
    "choices": [
-    "<i>μ<sub>E</sub>=μ</i> regardless of units.",
-    "<i>μ<sub>E</sub>=μ/|q|</i>.",
-    "<i>μ<sub>E</sub>=q<sup>2</sup>μ</i>.",
-    "<i>μ<sub>E</sub>=|q|μ</i>."
-   ]
+    "<span class=\"fl-inline\">\\mu_E=\\mu</span>",
+    "<span class=\"fl-inline\">\\mu_E=\\mu/|q|</span>",
+    "<span class=\"fl-inline\">\\mu_E=q^2\\mu</span>",
+    "<span class=\"fl-inline\">\\mu_E=|q|\\mu</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -304,18 +309,20 @@ Feynman.add('1-43', 'practice', {
     "produce a common directed speed without force.",
     "randomize directed momentum on an effective time scale while preserving an equilibrium thermal background.",
     "remove all random motion permanently."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>For one ionic species with force mobility <i>μ</i>, conductivity is</p>",
+   "prompt": "<p>A dilute carrier species has number density <span class=\"fl-inline\">n</span>, charge <span class=\"fl-inline\">q</span> and force mobility <span class=\"fl-inline\">\\mu</span>. What is its conductivity?</p>",
    "choices": [
-    "<i>σ=nq<sup>2</sup>μ</i>.",
-    "<i>σ=μ/(nq<sup>2</sup>)</i>.",
-    "<i>σ=nqμ</i> under the same mobility definition.",
-    "<i>σ=nq<sup>2</sup>/μ</i>."
-   ]
+    "<span class=\"fl-inline\">\\sigma=nq^2\\mu</span>",
+    "<span class=\"fl-inline\">\\sigma=\\mu/(nq^2)</span>",
+    "<span class=\"fl-inline\">\\sigma=nq\\mu</span>",
+    "<span class=\"fl-inline\">\\sigma=nq^2/\\mu</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -326,29 +333,32 @@ Feynman.add('1-43', 'practice', {
     "Their charges become positive in a field.",
     "They do not move.",
     "Conductivity is defined to ignore all negative carriers."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>For plate spacing <i>b</i> and voltage <i>V</i>, the uniform field magnitude is</p>",
+   "prompt": "<p>For parallel plates with positive voltage difference magnitude <span class=\"fl-inline\">V</span> and spacing <span class=\"fl-inline\">b</span>, neglect fringing. What is the uniform field magnitude?</p>",
    "choices": [
-    "<i>V/b<sup>2</sup></i>.",
-    "<i>Vb</i>.",
-    "<i>b/V</i>.",
-    "<i>V/b</i>."
-   ]
+    "<span class=\"fl-inline\">V/b^2</span>",
+    "<span class=\"fl-inline\">Vb</span>",
+    "<span class=\"fl-inline\">b/V</span>",
+    "<span class=\"fl-inline\">V/b</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>The current in the chapter's one-species plate model is</p>",
+   "prompt": "<p>Parallel plates of area <span class=\"fl-inline\">A</span> and separation <span class=\"fl-inline\">b</span> hold a dilute conducting gas. For voltage <span class=\"fl-inline\">V</span>, number density <span class=\"fl-inline\">n</span>, charge <span class=\"fl-inline\">q</span> and mobility <span class=\"fl-inline\">\\mu</span> per unit force, what current does this species carry?</p>",
    "choices": [
-    "<i>I=nq<sup>2</sup>μ(A/b)V</i>.",
-    "<i>I=nb/(q<sup>2</sup>μ A V)</i>.",
-    "<i>I=nqμ(b/A)V</i>.",
-    "<i>I=qV</i> independent of carriers and geometry."
-   ]
+    "<span class=\"fl-inline\">I=nq^2\\mu(A/b)V</span>",
+    "<span class=\"fl-inline\">I=nq^2\\mu(b/A)V</span>",
+    "<span class=\"fl-inline\">I=nq\\mu(A/b)V</span>",
+    "<span class=\"fl-inline\">I=qV</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
