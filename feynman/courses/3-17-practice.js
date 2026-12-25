@@ -716,25 +716,29 @@ Feynman.add('3-17', 'practice', {
    "id": "FRQ-17",
    "page": 17,
    "title": "Incomplete Lambda polarization",
-   "prompt": "<p>The initial ensemble has polarization magnitude <i>P<sub>Λ</sub>&lt;1</i>.</p><p><b>(a) (3 points)</b> Describe the mixed preparation.</p><p><b>(b) (3 points)</b> Modify the angular rate.</p><p><b>(c) (3 points)</b> Separate dilution from dynamics.</p><p><b>(d) (3 points)</b> Design a calibration.</p>"
+   "prompt": "<p>The initial ensemble has polarization magnitude <i>P<sub>Λ</sub>&lt;1</i>.</p><p><b>(a) (3 points)</b> Describe the mixed preparation.</p><p><b>(b) (3 points)</b> Modify the angular rate.</p><p><b>(c) (3 points)</b> Separate dilution from dynamics.</p><p><b>(d) (3 points)</b> Design a calibration.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Rotation-table audit",
-   "prompt": "<p>A calculation combines spin-half, spin-one, and photon tables.</p><p><b>(a) (3 points)</b> List conventions that must match.</p><p><b>(b) (3 points)</b> Give identity checks.</p><p><b>(c) (3 points)</b> Give composition checks.</p><p><b>(d) (3 points)</b> Explain which signs are unobservable alone.</p>"
+   "prompt": "<p>A calculation combines spin-half, spin-one, and photon tables.</p><p><b>(a) (3 points)</b> List conventions that must match.</p><p><b>(b) (3 points)</b> Give identity checks.</p><p><b>(c) (3 points)</b> Give composition checks.</p><p><b>(d) (3 points)</b> Explain which signs are unobservable alone.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Broken rotational symmetry",
-   "prompt": "<p>A weak fixed field picks a <i>z</i> direction in an otherwise rotationally invariant system.</p><p><b>(a) (3 points)</b> Identify the remaining symmetry.</p><p><b>(b) (3 points)</b> Predict conserved components.</p><p><b>(c) (3 points)</b> Describe multiplet splitting.</p><p><b>(d) (3 points)</b> Restore total conservation conceptually.</p>"
+   "prompt": "<p>A weak fixed field picks a <i>z</i> direction in an otherwise rotationally invariant system.</p><p><b>(a) (3 points)</b> Identify the remaining symmetry.</p><p><b>(b) (3 points)</b> Predict conserved components.</p><p><b>(c) (3 points)</b> Describe multiplet splitting.</p><p><b>(d) (3 points)</b> Restore total conservation conceptually.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Symmetry-based experiment",
-   "prompt": "<p>A new interaction may violate a proposed discrete symmetry.</p><p><b>(a) (3 points)</b> Define a symmetry-odd correlation.</p><p><b>(b) (3 points)</b> Construct a null observable.</p><p><b>(c) (3 points)</b> List reversal controls.</p><p><b>(d) (3 points)</b> State what a nonzero result establishes.</p>"
+   "prompt": "<p>A new interaction may violate a proposed discrete symmetry.</p><p><b>(a) (3 points)</b> Define a symmetry-odd correlation.</p><p><b>(b) (3 points)</b> Construct a null observable.</p><p><b>(c) (3 points)</b> List reversal controls.</p><p><b>(d) (3 points)</b> State what a nonzero result establishes.</p>",
+   "section": "2"
   }
  ]
 });
