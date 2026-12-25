@@ -695,7 +695,7 @@ Feynman.add('2-18', 'practice', {
    "id": "FRQ-14",
    "page": 19,
    "title": "Fields from scalar and vector potentials",
-   "prompt": "<p><b>Context.</b> Assume a simply connected region with ∇ <i>·</i> <b><i>B</i></b> <i>=0</i> and Faraday's law.</p><p><b>(a) (3 points)</b> Introduce vector potential and show magnetic Gauss law is satisfied.</p><p><b>(b) (3 points)</b> Use Faraday's law to derive the general electric-potential formula.</p><p><b>(c) (3 points)</b> Show the static limit and explain what induction term would be lost by using it dynamically.</p><p><b>(d) (3 points)</b> Count potential functions and explain why the count does not equal independent physical degrees of freedom.</p>",
+   "prompt": "<p><b>Context.</b> Work locally in a ball inside a simply connected region with ∇ <i>·</i> <b><i>B</i></b> <i>=0</i> and Faraday's law.</p><p><b>(a) (3 points)</b> Introduce vector potential and show magnetic Gauss law is satisfied.</p><p><b>(b) (3 points)</b> Use Faraday's law to derive the general electric-potential formula.</p><p><b>(c) (3 points)</b> Show the static limit and explain what induction term would be lost by using it dynamically.</p><p><b>(d) (3 points)</b> Count potential functions and explain why the count does not equal independent physical degrees of freedom.</p>",
    "section": "6"
   },
   {
