@@ -604,61 +604,71 @@ Feynman.add('2-14', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Vector potential and gauge freedom",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why zero magnetic divergence suggests <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>.</p><p><b>(b) (3 points)</b> Prove that <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>ψ</i> produces the same magnetic field.</p><p><b>(c) (3 points)</b> Distinguish a gauge condition from a physical law.</p><p><b>(d) (3 points)</b> Name boundary information still needed to select a useful representative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why zero magnetic divergence suggests <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>.</p><p><b>(b) (3 points)</b> Prove that <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>ψ</i> produces the same magnetic field.</p><p><b>(c) (3 points)</b> Distinguish a gauge condition from a physical law.</p><p><b>(d) (3 points)</b> Name boundary information still needed to select a useful representative.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 17,
    "title": "Uniform field in multiple gauges",
-   "prompt": "<p><b>(a) (3 points)</b> For <b><i>B</i></b> <i>=B<sub>0</sub></i> <b><i>z</i></b> <i>̂</i>, verify <b><i>A</i></b><i><sub>1</sub>=xB<sub>0</sub></i> <b><i>y</i></b> <i>̂</i>.</p><p><b>(b) (3 points)</b> Verify <b><i>A</i></b><i><sub>2</sub>=-yB<sub>0</sub></i> <b><i>x</i></b> <i>̂</i> and find <b><i>A</i></b><i><sub>1</sub>-</i> <b><i>A</i></b><i><sub>2</sub></i>.</p><p><b>(c) (3 points)</b> Construct the symmetric gauge and calculate its magnitude at cylindrical radius <i>r</i>.</p><p><b>(d) (3 points)</b> Explain why the three vector patterns do not describe three different magnetic fields.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> For <span class=\"fl-inline\">\\mathbf B=B_0\\hat{\\mathbf z}</span>, verify <span class=\"fl-inline\">\\mathbf A_1=xB_0\\hat{\\mathbf y}</span>.</p><p><b>(b) (3 points)</b> Verify <span class=\"fl-inline\">\\mathbf A_2=-yB_0\\hat{\\mathbf x}</span> and find <span class=\"fl-inline\">\\mathbf A_1-\\mathbf A_2</span>.</p><p><b>(c) (3 points)</b> Construct the symmetric gauge and calculate its magnitude at cylindrical radius <span class=\"fl-inline\">r</span>.</p><p><b>(d) (3 points)</b> Explain why the three vector patterns do not describe three different magnetic fields.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "Flux and circulation",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the relation between vector-potential circulation and magnetic flux.</p><p><b>(b) (3 points)</b> Apply it to a circular loop of radius <i>r</i> in uniform axial <i>B</i>.</p><p><b>(c) (3 points)</b> Show why a smooth single-valued gauge transformation leaves the closed-loop result unchanged.</p><p><b>(d) (3 points)</b> Contrast this law with magnetostatic Ampere's law.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive the relation between vector-potential circulation and magnetic flux.</p><p><b>(b) (3 points)</b> Apply it to a circular loop of radius <i>r</i> in uniform axial <i>B</i>.</p><p><b>(c) (3 points)</b> Show why a smooth single-valued gauge transformation leaves the closed-loop result unchanged.</p><p><b>(d) (3 points)</b> Contrast this law with magnetostatic Ampere's law.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Poisson equation for vector potential",
-   "prompt": "<p><b>(a) (3 points)</b> Insert the vector-potential definition into the magnetostatic curl equation.</p><p><b>(b) (3 points)</b> Apply the double-curl identity without yet fixing a gauge.</p><p><b>(c) (3 points)</b> Impose the divergence-free gauge and obtain the vector Poisson equation.</p><p><b>(d) (3 points)</b> Explain the componentwise electrostatic analogy and its limitation.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Insert the vector-potential definition into the magnetostatic curl equation.</p><p><b>(b) (3 points)</b> Apply the double-curl identity without yet fixing a gauge.</p><p><b>(c) (3 points)</b> Impose the divergence-free gauge and obtain the vector Poisson equation.</p><p><b>(d) (3 points)</b> Explain the componentwise electrostatic analogy and its limitation.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Known-current source integral",
-   "prompt": "<p><b>(a) (3 points)</b> Write the Green-function solution for vector potential of a localized volume current.</p><p><b>(b) (3 points)</b> Explain which coordinates the source and observation symbols denote.</p><p><b>(c) (3 points)</b> Check dimensions and linear scaling with current.</p><p><b>(d) (3 points)</b> Outline why steady-current continuity supports the zero-divergence gauge.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write the Green-function solution for vector potential of a localized volume current.</p><p><b>(b) (3 points)</b> Explain which coordinates the source and observation symbols denote.</p><p><b>(c) (3 points)</b> Check dimensions and linear scaling with current.</p><p><b>(d) (3 points)</b> Outline why steady-current continuity supports the zero-divergence gauge.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Cartesian component analogy",
-   "prompt": "<p><b>(a) (3 points)</b> A current distribution has only <i>j<sub>z</sub></i>. Which vector-potential components are required in the standard gauge?</p><p><b>(b) (3 points)</b> Map the remaining equation to a fictitious electrostatic source.</p><p><b>(c) (3 points)</b> Explain why a radial-current analogy is more delicate.</p><p><b>(d) (3 points)</b> Propose two checks after obtaining the potential.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A current distribution has only <i>j<sub>z</sub></i>. Which vector-potential components are required in the standard gauge?</p><p><b>(b) (3 points)</b> Map the remaining equation to a fictitious electrostatic source.</p><p><b>(c) (3 points)</b> Explain why a radial-current analogy is more delicate.</p><p><b>(d) (3 points)</b> Propose two checks after obtaining the potential.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 18,
    "title": "Straight wire by vector potential",
-   "prompt": "<p><b>(a) (3 points)</b> A radius-<i>a</i> wire carries uniform current <i>I</i> along <i>z</i>. Find <i>j<sub>z</sub></i>.</p><p><b>(b) (3 points)</b> Write the exterior logarithmic <i>A<sub>z</sub></i>, including a reference scale.</p><p><b>(c) (3 points)</b> Curl the result to obtain magnetic field magnitude and direction.</p><p><b>(d) (3 points)</b> Explain the reference-radius and near-axis limitations.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A radius-<i>a</i> wire carries uniform current <i>I</i> along <i>z</i>. Find <i>j<sub>z</sub></i>.</p><p><b>(b) (3 points)</b> Write the exterior logarithmic <i>A<sub>z</sub></i>, including a reference scale.</p><p><b>(c) (3 points)</b> Curl the result to obtain magnetic field magnitude and direction.</p><p><b>(d) (3 points)</b> Explain the reference-radius and near-axis limitations.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 18,
    "title": "Inside and outside an ideal solenoid",
-   "prompt": "<p><b>(a) (3 points)</b> Represent a long solenoid of radius <i>a</i> by a surface current.</p><p><b>(b) (3 points)</b> Use flux-circulation to find <i>A<sub>φ</sub>(r)</i> for <i>r&lt;a</i>.</p><p><b>(c) (3 points)</b> Find <i>A<sub>φ</sub>(r)</i> for <i>r&gt;a</i> and check boundary continuity.</p><p><b>(d) (3 points)</b> Explain how exterior <i>A</i> can coexist with zero exterior <i>B</i>.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Represent a long solenoid of radius <i>a</i> by a surface current.</p><p><b>(b) (3 points)</b> Use flux-circulation to find <i>A<sub>φ</sub>(r)</i> for <i>r&lt;a</i>.</p><p><b>(c) (3 points)</b> Find <i>A<sub>φ</sub>(r)</i> for <i>r&gt;a</i> and check boundary continuity.</p><p><b>(d) (3 points)</b> Explain how exterior <i>A</i> can coexist with zero exterior <i>B</i>.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Solenoid topology and gauge",
-   "prompt": "<p><b>(a) (3 points)</b> Calculate the exterior loop integral of <b><i>A</i></b> around the solenoid.</p><p><b>(b) (3 points)</b> Explain why it is independent of the loop radius.</p><p><b>(c) (3 points)</b> Can a smooth single-valued gauge set <b><i>A</i></b> <i>=0</i> on every exterior point? Justify.</p><p><b>(d) (3 points)</b> State what changes for a finite solenoid.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Calculate the exterior loop integral of <b><i>A</i></b> around the solenoid.</p><p><b>(b) (3 points)</b> Explain why it is independent of the loop radius.</p><p><b>(c) (3 points)</b> Can a smooth single-valued gauge set <b><i>A</i></b> <i>=0</i> on every exterior point? Justify.</p><p><b>(d) (3 points)</b> State what changes for a finite solenoid.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Rotating charged cylinder",
-   "prompt": "<p><b>(a) (3 points)</b> A shell of radius <i>a</i>, surface charge density <i>σ</i>, and angular speed <i>ω</i> rotates. Find its surface current and ideal interior field.</p><p><b>(b) (3 points)</b> Find the magnetic-force direction on positive charge in a radial co-rotating wire.</p><p><b>(c) (3 points)</b> Explain the equilibrium charge separation in that wire.</p><p><b>(d) (3 points)</b> Explain why transforming to the rotating frame does not create a relativity paradox.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A shell of radius <i>a</i>, surface charge density <i>σ</i>, and angular speed <i>ω</i> rotates. Find its surface current and ideal interior field.</p><p><b>(b) (3 points)</b> Find the magnetic-force direction on positive charge in a radial co-rotating wire.</p><p><b>(c) (3 points)</b> Explain the equilibrium charge separation in that wire.</p><p><b>(d) (3 points)</b> Explain why transforming to the rotating frame does not create a relativity paradox.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
