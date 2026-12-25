@@ -322,52 +322,102 @@ Feynman.add('2-01', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 26,
-  "why": "<p>At fixed radius the field of an isolated point charge is radial and equal in magnitude everywhere on a sphere. Pulling that magnitude outside the flux integral gives</p><span class=\"fl-display\">4\\pi r^2 E=\\frac{|q|}{\\epsilon_0}.</span><p>The area grows by four when <span class=\"fl-inline\">r</span> doubles, so <span class=\"fl-inline\">E</span> falls by four.</p>"
+  "why": "<p>At fixed radius the field of an isolated point charge is radial and equal in magnitude everywhere on a sphere. Pulling that magnitude outside the flux integral gives</p><span class=\"fl-display\">4\\pi r^2 E=\\frac{|q|}{\\epsilon_0}.</span><p>The area grows by four when <span class=\"fl-inline\">r</span> doubles, so <span class=\"fl-inline\">E</span> falls by four.</p>",
+  "other": {
+   "B": "<p>An inverse-radius field would make <span class=\"fl-inline\">4\\pi r^2 E</span> grow in proportion to <span class=\"fl-inline\">r</span>.</p>",
+   "C": "<p>A field growing linearly with radius would give flux proportional to <span class=\"fl-inline\">r^3</span>, characteristic of a uniform volume density inside a charged sphere.</p>",
+   "D": "<p>With this dependence doubling the radius multiplies both field and area by four, increasing flux sixteenfold.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The same enclosed charge fixes the integral of the outward field. Tripling the radius increases the area by <span class=\"fl-inline\">3^2=9</span>. For this centered source the field is uniform in magnitude on each sphere, so dividing the flux by the larger area gives <span class=\"fl-inline\">E/9</span>.</p>"
+  "why": "<p>The same enclosed charge fixes the integral of the outward field. Tripling the radius increases the area by <span class=\"fl-inline\">3^2=9</span>. For this centered source the field is uniform in magnitude on each sphere, so dividing the flux by the larger area gives <span class=\"fl-inline\">E/9</span>.</p>",
+  "other": {
+   "B": "<p>A factor of three accounts for only one power of distance. The sphere's area grows as radius squared.</p>",
+   "C": "<p>Keeping the same field over nine times the area would require nine times the enclosed charge.</p>",
+   "D": "<p>A field three times larger over a sphere nine times larger in area would give 27 times the original flux.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Each mobile charge feels <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>. Summing its contribution over the charges in a straight segment gives <span class=\"fl-inline\">\\mathbf F=I\\mathbf L\\times\\mathbf B</span>, with <span class=\"fl-inline\">\\mathbf L</span> along conventional current. The force passes to the lattice. Its magnitude vanishes for a parallel field.</p>"
+  "why": "<p>Each mobile charge feels <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>. Summing its contribution over the charges in a straight segment gives <span class=\"fl-inline\">\\mathbf F=I\\mathbf L\\times\\mathbf B</span>, with <span class=\"fl-inline\">\\mathbf L</span> along conventional current. The force passes to the lattice. Its magnitude vanishes for a parallel field.</p>",
+  "other": {
+   "A": "<p>The parallel part of the field produces no magnetic force. The force is also perpendicular to the current.</p>",
+   "B": "<p>The sine gives the correct magnitude, but a cross product with <span class=\"fl-inline\">\\mathbf B</span> has no component along <span class=\"fl-inline\">\\mathbf B</span>.</p>",
+   "C": "<p>The direction is correct. A cosine would predict nearly maximum force for a wire nearly parallel to the field, where the force tends to zero.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The force on each segment is perpendicular to its current and to the applied field. Reversing the current reverses the force. The forces on the two sides add to zero, while the separation of their lines of action lets their torques add.</p>"
+  "why": "<p>The force on each segment is perpendicular to its current and to the applied field. Reversing the current reverses the force. The forces on the two sides add to zero, while the separation of their lines of action lets their torques add.</p>",
+  "other": {
+   "A": "<p>Magnetic forces act across the wires. A force along a segment would have a component along the carrier drift.</p>",
+   "B": "<p>Reversing the direction of an equal segment current reverses its cross product with the uniform field. The two forces cancel in translation.</p>",
+   "C": "<p>The two lines of action are distinct, so the torques of these equal and opposite forces add to a couple of magnitude <span class=\"fl-inline\">Fd</span>, with <span class=\"fl-inline\">d</span> the perpendicular separation.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Viewed end-on, take both currents out of the page. The left wire's field points up at the right wire. There <span class=\"fl-inline\">\\hat{\\mathbf z}\\times\\hat{\\mathbf y}=-\\hat{\\mathbf x}</span>, so the right wire is pulled left. Exchanging the wires gives the opposite force.</p>"
+  "why": "<p>Viewed end-on, take both currents out of the page. The left wire's field points up at the right wire. There <span class=\"fl-inline\">\\hat{\\mathbf z}\\times\\hat{\\mathbf y}=-\\hat{\\mathbf x}</span>, so the right wire is pulled left. Exchanging the wires gives the opposite force.</p>",
+  "other": {
+   "A": "<p>Repulsion occurs for opposite current directions. Here the field of each wire gives an inward force on the other.</p>",
+   "B": "<p>The wire force <span class=\"fl-inline\">I\\mathbf L\\times\\mathbf B</span> has no component along <span class=\"fl-inline\">\\mathbf L</span>.</p>",
+   "C": "<p>The cross product uses the current and the magnetic field produced by the other wire. That field circles the other wire and is transverse to the current.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The magnetic field of either wire is perpendicular to the other wire's current. The force per unit length has magnitude</p><span class=\"fl-display\">\\frac{F}{L}=\\frac{\\mu_0|I_1 I_2|}{2\\pi d}.</span><p>Reversing one current reverses the force on both wires at unchanged magnitudes. The electrostatic rule for two charges does not determine this sign.</p>"
+  "why": "<p>The magnetic field of either wire is perpendicular to the other wire's current. The force per unit length has magnitude</p><span class=\"fl-display\">\\frac{F}{L}=\\frac{\\mu_0|I_1 I_2|}{2\\pi d}.</span><p>Reversing one current reverses the force on both wires at unchanged magnitudes. The electrostatic rule for two charges does not determine this sign.</p>",
+  "other": {
+   "A": "<p>This would be the change if the two currents initially ran in opposite directions.</p>",
+   "C": "<p>Keeping the current magnitudes fixed keeps the force magnitude fixed. Reversing just one current reverses the sign of the force on each wire.</p>",
+   "D": "<p>Each wire still carries current in the transverse field of the other. Neither factor in the force magnitude has gone to zero.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 30,
-  "why": "<p>To charge a capacitor we supply work against the growing voltage. For plates of area <span class=\"fl-inline\">A</span> and separation <span class=\"fl-inline\">d</span>, substitute <span class=\"fl-inline\">C=\\epsilon_0 A/d</span> and <span class=\"fl-inline\">V=Ed</span> into <span class=\"fl-inline\">U=CV^2/2</span>. Dividing by the gap volume <span class=\"fl-inline\">Ad</span> gives the energy per unit volume.</p>"
+  "why": "<p>To charge a capacitor we supply work against the growing voltage. For plates of area <span class=\"fl-inline\">A</span> and separation <span class=\"fl-inline\">d</span>, substitute <span class=\"fl-inline\">C=\\epsilon_0 A/d</span> and <span class=\"fl-inline\">V=Ed</span> into <span class=\"fl-inline\">U=CV^2/2</span>. Dividing by the gap volume <span class=\"fl-inline\">Ad</span> gives the energy per unit volume.</p>",
+  "other": {
+   "B": "<p>The gap can have zero volume charge and still contain a nonzero field created by charges on its boundaries.</p>",
+   "C": "<p>The field rises from zero during charging. Using the final voltage for all the charge would double the correct energy.</p>",
+   "D": "<p>This gives four times the energy obtained by dividing <span class=\"fl-inline\">CV^2/2</span> by the volume of the gap.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 30,
-  "why": "<p>As current rises the source does work against the induced emf. Integrating <span class=\"fl-inline\">P=LI\\,dI/dt</span> from zero current gives <span class=\"fl-inline\">U=LI^2/2</span>. The magnetic energy density in vacuum is <span class=\"fl-inline\">B^2/(2\\mu_0)</span>. A collapsing field can return that energy to the circuit.</p>"
+  "why": "<p>As current rises the source does work against the induced emf. Integrating <span class=\"fl-inline\">P=LI\\,dI/dt</span> from zero current gives <span class=\"fl-inline\">U=LI^2/2</span>. The magnetic energy density in vacuum is <span class=\"fl-inline\">B^2/(2\\mu_0)</span>. A collapsing field can return that energy to the circuit.</p>",
+  "other": {
+   "A": "<p>In an ideal inductor with steady current, <span class=\"fl-inline\">L\\,dI/dt=0</span>, so the sustaining voltage and power are zero.</p>",
+   "B": "<p>Current reversal reverses the magnetic field, but <span class=\"fl-inline\">I^2</span> is unchanged and the stored energy remains nonnegative.</p>",
+   "D": "<p>Doubling <span class=\"fl-inline\">I</span> multiplies the field energy by four since <span class=\"fl-inline\">L</span> is constant.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 31,
-  "why": "<p>A change in the field must travel from source to receiver. The vacuum field equations give a wave speed <span class=\"fl-inline\">c=1/\\sqrt{\\mu_0\\epsilon_0}</span>. Dividing the distance by that speed gives the earliest possible arrival. A slower response in the detector would lengthen the measured delay.</p>"
+  "why": "<p>A change in the field must travel from source to receiver. The vacuum field equations give a wave speed <span class=\"fl-inline\">c=1/\\sqrt{\\mu_0\\epsilon_0}</span>. Dividing the distance by that speed gives the earliest possible arrival. A slower response in the detector would lengthen the measured delay.</p>",
+  "other": {
+   "B": "<p>Instantaneous updating would allow information to cross the finite gap in zero time.</p>",
+   "C": "<p>The receiver only needs the outward leg. A reflected signal returning to the source would require the round trip.</p>",
+   "D": "<p>A moving source can send signals continuously. The first change can reach the receiver before the source stops.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 32,
-  "why": "<p>A nearby field begins to change before a distant field can respond. Over <span class=\"fl-inline\">3.0\\times10^5\\,\\mathrm m</span> the transit time in vacuum is</p><span class=\"fl-display\">\\Delta t=\\frac{3.0\\times10^5\\,\\mathrm m}{3.0\\times10^8\\,\\mathrm{m/s}}=10^{-3}\\,\\mathrm s.</span><p>The detector may already see the old field. It cannot yet see the change.</p>"
+  "why": "<p>A nearby field begins to change before a distant field can respond. Over <span class=\"fl-inline\">3.0\\times10^5\\,\\mathrm m</span> the transit time in vacuum is</p><span class=\"fl-display\">\\Delta t=\\frac{3.0\\times10^5\\,\\mathrm m}{3.0\\times10^8\\,\\mathrm{m/s}}=10^{-3}\\,\\mathrm s.</span><p>The detector may already see the old field. It cannot yet see the change.</p>",
+  "other": {
+   "B": "<p>Light travels about <span class=\"fl-inline\">300\\,\\mathrm m</span> in a microsecond. The specified separation is a thousand times larger.</p>",
+   "C": "<p>In one second light travels about <span class=\"fl-inline\">300{,}000\\,\\mathrm{km}</span>, a thousand times the stated path.</p>",
+   "D": "<p>The new field disturbance must cover <span class=\"fl-inline\">300\\,\\mathrm{km}</span> at finite speed even if the initial change is abrupt.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "D",

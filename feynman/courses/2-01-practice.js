@@ -423,7 +423,7 @@ Feynman.add('2-01', 'practice', {
   {
    "id": "MCQ-36",
    "page": 14,
-   "prompt": "<p>Two opposite sides of a motor coil carry opposite currents in a uniform magnetic field. Their magnetic forces act along separate parallel lines. A student draws both forces along the wire. What should the corrected diagram show?</p>",
+   "prompt": "<p>Two opposite sides of a rectangular motor coil carry equal currents in opposite directions in a uniform magnetic field. Their nonzero magnetic forces act along distinct parallel lines. A student draws both forces along the wires. What should the corrected diagram show?</p>",
    "choices": [
     "Equal forces along the currents and zero torque.",
     "Forces in the same direction and a net translation.",
@@ -447,7 +447,7 @@ Feynman.add('2-01', 'practice', {
   {
    "id": "MCQ-38",
    "page": 14,
-   "prompt": "<p>A student likens parallel currents to like charges. If one of two parallel currents is reversed with all magnitudes and the separation held fixed, how does the magnetic interaction change?</p>",
+   "prompt": "<p>Two long parallel wires carry currents in the same direction. Reverse one current while keeping both magnitudes and the wire separation fixed. How does their magnetic interaction change?</p>",
    "choices": [
     "Repulsion becomes attraction.",
     "Attraction becomes repulsion.",
@@ -495,7 +495,7 @@ Feynman.add('2-01', 'practice', {
   {
    "id": "MCQ-42",
    "page": 15,
-   "prompt": "<p>A student expects an electromagnetic pulse to update the field everywhere at once. A source moves suddenly <span class=\"fl-inline\">300\\,\\mathrm{km}</span> away in vacuum. What is the earliest delay before the change arrives?</p>",
+   "prompt": "<p>A receiver is <span class=\"fl-inline\">300\\,\\mathrm{km}</span> from a source when the source begins to move. Both were initially at rest in the same inertial frame. What is the earliest delay before a signal of the motion reaches the receiver through vacuum?</p>",
    "choices": [
     "<span class=\"fl-inline\">1.0\\,\\mathrm{ms}</span>",
     "<span class=\"fl-inline\">1.0\\,\\mathrm{\\mu s}</span>",
