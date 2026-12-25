@@ -305,11 +305,12 @@ Feynman.add('2-25', 'practice', {
    "page": 11,
    "prompt": "<p>Which field definitions follow from the potentials?</p>",
    "choices": [
-    "<b><i>E</i></b> <i>=-∂<sub>t</sub>φ</i> and <b><i>B</i></b> <i>=∂<sub>t</sub></i> <b><i>A</i></b>",
-    "<b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂<sub>t</sub></i> <b><i>A</i></b> and <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>",
-    "<b><i>E</i></b> <i>=</i> <b><i>A</i></b> and <b><i>B</i></b> <i>=φ</i>",
-    "<b><i>E</i></b> <i>=</i> ∇ <i>φ</i> and <b><i>B</i></b> <i>=</i> ∇ <i>·</i> <b><i>A</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf E=-\\partial_t\\phi</span>, <span class=\"fl-inline\">\\mathbf B=\\partial_t\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span>, <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf E=\\mathbf A</span>, <span class=\"fl-inline\">\\mathbf B=\\phi</span>",
+    "<span class=\"fl-inline\">\\mathbf E=\\nabla\\phi</span>, <span class=\"fl-inline\">\\mathbf B=\\nabla\\cdot\\mathbf A</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -318,20 +319,22 @@ Feynman.add('2-25', 'practice', {
    "choices": [
     "It always sets every potential component to zero.",
     "It changes measured charge.",
-    "The potentials but not the electric and magnetic fields.",
+    "It can change both potentials while leaving the electric and magnetic fields unchanged.",
     "It changes the Lorentz interval."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 11,
    "prompt": "<p>What is the Lorenz condition in SI?</p>",
    "choices": [
-    "<i>∂<sub>t</sub>φ-c<sup>2</sup></i> ∇ <i>·</i> <b><i>A</i></b> <i>=0</i>",
-    "<i>c<sup>−2</sup>∂<sub>t</sub>φ+</i> ∇ <i>·</i> <b><i>A</i></b> <i>=0</i>",
-    "<i>ρ+</i> ∇ <i>·</i> <b><i>J</i></b> <i>=0</i>",
-    "∇ <i>×</i> <b><i>A</i></b> <i>=0</i>"
-   ]
+    "<span class=\"fl-inline\">\\partial_t\\phi-c^2\\nabla\\cdot\\mathbf A=0</span>",
+    "<span class=\"fl-inline\">c^{-2}\\partial_t\\phi+\\nabla\\cdot\\mathbf A=0</span>",
+    "<span class=\"fl-inline\">\\rho+\\nabla\\cdot\\mathbf J=0</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf A=\\mathbf0</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -342,62 +345,68 @@ Feynman.add('2-25', 'practice', {
     "It makes potentials directly measurable.",
     "It permits nonconserved sources.",
     "It is Lorentz invariant and decouples the potential wave equations."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>With <i>D=c<sup>−2</sup>∂<sub>t</sub><sup>2</sup>-</i> ∇ <i><sup>2</sup></i>, what is the Lorenz-gauge potential equation?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">\\mathcal D=c^{-2}\\partial_t^2-\\nabla^2</span>, what is the Lorenz-gauge potential equation in SI?</p>",
    "choices": [
-    "<i>A<sup>μ</sup>=μ<sub>0</sub>D J<sup>μ</sup></i>",
-    "<i>D A<sup>μ</sup>=0</i> even inside sources",
-    "∇ <i>· A<sup>μ</sup>=ρ</i>",
-    "<i>D A<sup>μ</sup>=μ<sub>0</sub>J<sup>μ</sup></i>"
-   ]
+    "<span class=\"fl-inline\">A^\\mu=\\mu_0\\mathcal D J^\\mu</span>",
+    "<span class=\"fl-inline\">\\mathcal D A^\\mu=0</span> everywhere, including inside sources",
+    "<span class=\"fl-inline\">\\nabla\\cdot A^\\mu=\\rho</span>",
+    "<span class=\"fl-inline\">\\mathcal D A^\\mu=\\mu_0J^\\mu</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
    "page": 12,
    "prompt": "<p>What compatibility condition follows by taking the divergence of the potential equation in Lorenz gauge?</p>",
    "choices": [
-    "<i>∂<sub>μ</sub> J<sup>μ</sup>=0</i>",
-    "<i>D=0</i> as an operator",
-    "<i>J<sup>μ</sup>=0</i> component by component",
-    "<i>φ=0</i> in every frame"
-   ]
+    "<span class=\"fl-inline\">\\partial_\\mu J^\\mu=0</span>",
+    "<span class=\"fl-inline\">\\mathcal D=0</span> as an operator",
+    "<span class=\"fl-inline\">J^\\mu=0</span> component by component",
+    "<span class=\"fl-inline\">\\phi=0</span> in every frame"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>What condition must residual gauge function <i>χ</i> satisfy in Lorenz gauge?</p>",
+   "prompt": "<p>What condition must a residual gauge function <span class=\"fl-inline\">\\chi</span> satisfy to preserve Lorenz gauge?</p>",
    "choices": [
-    "∇ <i>χ=</i> <b><i>E</i></b>",
-    "<i>χ=0</i> only",
-    "<i>Dχ=0</i>",
-    "<i>∂<sub>t</sub>χ=ρ</i>"
-   ]
+    "<span class=\"fl-inline\">\\nabla\\chi=\\mathbf E</span>",
+    "Only <span class=\"fl-inline\">\\chi=0</span> is allowed.",
+    "<span class=\"fl-inline\">\\mathcal D\\chi=0</span>",
+    "<span class=\"fl-inline\">\\partial_t\\chi=\\rho</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 12,
    "prompt": "<p>Does the sourced wave equation alone select retarded potentials?</p>",
    "choices": [
-    "Yes, because <i>D</i> contains time derivatives.",
+    "Yes, because <span class=\"fl-inline\">\\mathcal D</span> contains time derivatives.",
     "Yes, because charge is positive.",
-    "No; causal initial and radiation boundary conditions do.",
+    "No. Initial data and radiation boundary conditions select it.",
     "No, because Maxwell theory has no causal solutions."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 12,
-   "prompt": "<p>In the rest frame of a point charge, what is its vector potential?</p>",
+   "prompt": "<p>A charge is stationary in <span class=\"fl-inline\">S'</span> and moves at nonzero velocity <span class=\"fl-inline\">\\mathbf v</span> in the lab. What is its rest-frame vector potential in the usual static Coulomb solution away from the charge?</p>",
    "choices": [
     "It is infinite everywhere.",
-    "<b><i>A</i></b> <i>'=</i> <b><i>0</i></b>",
-    "<b><i>A</i></b> <i>'=</i> ∇ <i>φ'</i>",
-    "<b><i>A</i></b> <i>'=</i> <b><i>v</i></b> <i>φ'/c<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf A'=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\mathbf A'=\\nabla'\\phi'</span>",
+    "<span class=\"fl-inline\">\\mathbf A'=\\mathbf v\\phi'/c^2</span> using the lab velocity."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",

@@ -252,91 +252,91 @@ Feynman.add('2-25', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 17,
-  "why": "<p>They reproduce the physical fields and automatically satisfy two homogeneous Maxwell laws. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Defining the magnetic field as a curl makes its divergence vanish. For the electric field the scalar gradient has zero curl, while the vector-potential derivative supplies Faraday's law.</p><span class=\"fl-display\">\\nabla\\times\\mathbf E=-\\partial_t(\\nabla\\times\\mathbf A)=-\\partial_t\\mathbf B</span>",
   "other": {
-   "A": "<p>The vector structure is incorrect. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Fields and potentials have different dimensions and transformation roles. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The electric signs and magnetic operation are wrong. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>The time derivative of a scalar is a scalar, so it cannot supply the three components of the electric field.</p>",
+   "C": "<p>Fields and potentials have different dimensions and transformation roles.</p>",
+   "D": "<p>Divergence of a vector gives a scalar. The magnetic field requires a curl, and the electric field also needs the vector-potential derivative.</p>"
   }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Added derivative terms cancel in the reconstructed fields. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>For a smooth function <span class=\"fl-inline\">\\chi</span>, add <span class=\"fl-inline\">\\nabla\\chi</span> to <span class=\"fl-inline\">\\mathbf A</span> and subtract <span class=\"fl-inline\">\\partial_t\\chi</span> from <span class=\"fl-inline\">\\phi</span>. The curl of the added gradient vanishes, and the two electric contributions cancel because spatial and time derivatives commute.</p>",
   "other": {
-   "A": "<p>Nonzero fields cannot generally be represented by zero potentials. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Charge is not a gauge artifact. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Spacetime geometry is unaffected. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Nonzero fields cannot generally be represented by zero potentials.</p>",
+   "B": "<p>Charge is not a gauge artifact.</p>",
+   "D": "<p>Spacetime geometry is unaffected.</p>"
   }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 18,
-  "why": "<p>It is <i>∂<sub>μ</sub> A<sup>μ</sup>=0</i> with the stated convention. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Contract <span class=\"fl-inline\">\\partial_\\mu=(c^{-1}\\partial_t,\\nabla)</span> with <span class=\"fl-inline\">A^\\mu=(\\phi/c,\\mathbf A)</span>. One inverse power of <span class=\"fl-inline\">c</span> comes from each temporal component. Setting the contraction to zero gives</p><span class=\"fl-display\">\\frac{1}{c^2}\\partial_t\\phi+\\nabla\\cdot\\mathbf A=0.</span>",
   "other": {
-   "A": "<p>The factors and sign are inconsistent. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>That is neither gauge nor dimensionally consistent continuity. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>That would force magnetic field to vanish. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Multiplying the Lorenz condition by <span class=\"fl-inline\">c^2</span> gives a plus sign between these terms. The minus sign would produce the wrong mixed derivative in the scalar wave equation.</p>",
+   "C": "<p>The gauge condition acts on potentials. Even as a source equation, this expression needs a time derivative on <span class=\"fl-inline\">\\rho</span> to match units.</p>",
+   "D": "<p>That would force magnetic field to vanish.</p>"
   }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 19,
-  "why": "<p>The gauge choice respects the spacetime symmetry. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>The condition <span class=\"fl-inline\">\\partial_\\mu A^\\mu=0</span> sets a Lorentz scalar to zero. It removes the coupling through the four-divergence, leaving each potential component to obey its own wave equation with the corresponding current component as source.</p>",
   "other": {
-   "A": "<p>Residual gauge and physical homogeneous fields remain. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Gauge-dependent potentials remain representation-dependent. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Source continuity is still required. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Residual gauge and physical homogeneous fields remain.</p>",
+   "B": "<p>Gauge-dependent potentials remain representation-dependent.</p>",
+   "C": "<p>Source continuity is still required.</p>"
   }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 19,
-  "why": "<p>This sign matches the declared operator and SI four-vectors. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Check the time component. Substituting <span class=\"fl-inline\">A^0=\\phi/c</span> and <span class=\"fl-inline\">J^0=c\\rho</span> gives <span class=\"fl-inline\">\\mathcal D\\phi=\\rho/\\epsilon_0</span>. For static charge this reduces to Poisson's equation with the required negative Laplacian.</p>",
   "other": {
-   "A": "<p>The operator is applied to the wrong quantity. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>The current supplies the source term. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>This mixes three- and four-dimensional operations. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>The operator is applied to the wrong quantity.</p>",
+   "B": "<p>The current supplies the source term.</p>",
+   "C": "<p>This mixes three- and four-dimensional operations.</p>"
   }
  },
  "MCQ-31": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The left side vanishes because the gauge divergence is zero. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Apply <span class=\"fl-inline\">\\partial_\\mu</span> to <span class=\"fl-inline\">\\mathcal D A^\\mu=\\mu_0J^\\mu</span>. For smooth potentials the derivatives commute, and the Lorenz condition makes the result zero.</p><span class=\"fl-display\">\\mu_0\\partial_\\mu J^\\mu=\\mathcal D(\\partial_\\mu A^\\mu)=0</span><p>The physical requirement is local conservation of charge.</p>",
   "other": {
-   "B": "<p>The operator does not vanish identically. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Only the four-divergence must vanish. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Gauge compatibility does not remove scalar potential. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>The operator does not vanish identically.</p>",
+   "C": "<p>Only the four-divergence must vanish.</p>",
+   "D": "<p>Gauge compatibility does not remove scalar potential.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Then <i>∂<sub>μ</sub>(A<sup>μ</sup>+∂<sup>μ</sup>χ)</i> remains zero. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>In the convention <span class=\"fl-inline\">A'^\\mu=A^\\mu-\\partial^\\mu\\chi</span>, the change of the Lorenz condition is the negative wave operator on <span class=\"fl-inline\">\\chi</span>.</p><span class=\"fl-display\">\\partial_\\mu A'^\\mu=\\partial_\\mu A^\\mu-\\mathcal D\\chi</span><p>For both divergences to vanish, <span class=\"fl-inline\">\\chi</span> must obey the homogeneous wave equation with any required boundary constraints.</p>",
   "other": {
-   "A": "<p>That does not express residual gauge freedom. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Nontrivial homogeneous gauge functions exist. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The gauge function is not set by charge density this way. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>That does not express residual gauge freedom.</p>",
+   "B": "<p>Nontrivial homogeneous gauge functions exist.</p>",
+   "D": "<p>The gauge function is not set by charge density this way.</p>"
   }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Advanced and homogeneous additions also satisfy the local equation. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>The retarded and advanced Green functions solve the same local wave equation. Their difference solves the homogeneous equation. For an isolated emitter, causal preparation and the absence of incoming radiation select the retarded response.</p>",
   "other": {
-   "A": "<p>Time-symmetric differential equations do not select an arrow by themselves. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Source sign does not choose retarded behavior. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Retarded solutions are causal when selected by physical conditions. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Time-symmetric differential equations do not select an arrow by themselves.</p>",
+   "B": "<p>Source sign does not choose retarded behavior.</p>",
+   "D": "<p>Retarded solutions are causal when selected by physical conditions.</p>"
   }
  },
  "MCQ-34": {
   "answer": "B",
   "page": 21,
-  "why": "<p>A static point charge has only the Coulomb scalar potential in the chosen gauge. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>In the rest frame there is no source current. With no free radiation, the standard static Coulomb solution is <span class=\"fl-inline\">\\phi'=q/(4\\pi\\epsilon_0r')</span> and <span class=\"fl-inline\">\\mathbf A'=\\mathbf0</span>. A boost to the lab mixes part of the time component into the spatial components.</p>",
   "other": {
-   "A": "<p>Only the ideal point source is singular at its location. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>That has incorrect dimensions and is not the static vector potential. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The charge velocity is zero in its rest frame. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>The Coulomb scalar potential diverges at the location of an ideal point source. Away from the source the zero vector potential is regular.</p>",
+   "C": "<p>That has incorrect dimensions and is not the static vector potential.</p>",
+   "D": "<p>This imports a nonzero lab velocity into the charge frame. The moving-source relation uses the velocity and potentials measured in the same frame.</p>"
   }
  },
  "MCQ-35": {
