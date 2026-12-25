@@ -31,7 +31,8 @@ Feynman.add('2-21', 'practice', {
     "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
     "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior.",
     "The complete field has a retarded Coulomb contribution, a first-derivative correction, and a second-derivative contribution; the first two have overall inverse-square behavior, whereas the acceleration radiation has inverse-distance behavior."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +43,8 @@ Feynman.add('2-21', 'practice', {
     "Accept the expression as soon as it contains the expected symbols.",
     "Ignore the restriction that the separation into zones is asymptotic; coefficients, wavelength, source size, and angle determine where one term actually dominates.",
     "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -560,7 +562,8 @@ Feynman.add('2-21', 'practice', {
    "id": "FRQ-02",
    "page": 19,
    "title": "Integrated analysis: Three contributions and two radial scalings in a moving-charge field",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical mechanism of three contributions and two radial scalings in a moving-charge field and state the assumptions that make the model possible.</p><p><b>(b) (3 points)</b> Starting from the controlling relation, derive or interpret the dependence of the principal observable. Define every symbol and state units or dimensions.</p><p><b>(c) (3 points)</b> Apply a limiting, sign, phase, dimensional, or conservation check. Explain how the common misconception would fail that check.</p><p><b>(d) (3 points)</b> Use the result in an application or propose a measurement that distinguishes the model from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical mechanism of three contributions and two radial scalings in a moving-charge field and state the assumptions that make the model possible.</p><p><b>(b) (3 points)</b> Starting from the controlling relation, derive or interpret the dependence of the principal observable. Define every symbol and state units or dimensions.</p><p><b>(c) (3 points)</b> Apply a limiting, sign, phase, dimensional, or conservation check. Explain how the common misconception would fail that check.</p><p><b>(d) (3 points)</b> Use the result in an application or propose a measurement that distinguishes the model from a plausible alternative.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
