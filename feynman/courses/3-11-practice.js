@@ -716,19 +716,22 @@ Feynman.add('3-11', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "A solvable three-state chain",
-   "prompt": "<p>In the ordered basis <i>|1</i>⟩<i>,|2</i>⟩<i>,|3</i>⟩, let <i>H=</i>ℏ<i>Ω((0,1,0),(1,0,1),(0,1,0))</i> with <i>Ω&gt;0</i>. At t=0 the system is localized in <i>|1</i>⟩.</p><p><b>(a) (3 points)</b> Find all three energies and normalized eigenvectors.</p><p><b>(b) (3 points)</b> Expand <i>|1</i>⟩ in that eigenbasis and evolve it.</p><p><b>(c) (3 points)</b> Derive the exact transition probability <i>P<sub>3</sub>(t)</i> and find the first time of complete transfer.</p><p><b>(d) (3 points)</b> Identify the dark eigenstate and predict evolution if that state is prepared initially.</p>"
+   "prompt": "<p>In the ordered basis <span class=\"fl-inline\">|1\\rangle,|2\\rangle,|3\\rangle</span> take <span class=\"fl-inline\">H=\\hbar\\Omega\\begin{pmatrix}0&amp;1&amp;0\\\\1&amp;0&amp;1\\\\0&amp;1&amp;0\\end{pmatrix}</span> with <span class=\"fl-inline\">\\Omega&gt;0</span>. At <span class=\"fl-inline\">t=0</span> the system is localized in <span class=\"fl-inline\">|1\\rangle</span>.</p><p><b>(a) (3 points)</b> Find all three energies and normalized eigenvectors.</p><p><b>(b) (3 points)</b> Expand <span class=\"fl-inline\">|1\\rangle</span> in that eigenbasis and evolve it.</p><p><b>(c) (3 points)</b> Derive <span class=\"fl-inline\">P_3(t)</span> and find the first complete transfer time.</p><p><b>(d) (3 points)</b> Identify the dark eigenstate and predict evolution if it is prepared initially.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Hermitian spectral theorem",
-   "prompt": "<p>Let H be a finite-dimensional Hermitian Hamiltonian. Suppose <i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩ and <i>H|m</i>⟩<i>=E<sub>m</sub>|m</i>⟩, with both kets normalized but with no assumption that their components are real.</p><p><b>(a) (3 points)</b> Take the adjoint of the nth eigenvalue equation carefully.</p><p><b>(b) (3 points)</b> Prove that <i>E<sub>n</sub></i> is real.</p><p><b>(c) (3 points)</b> Prove that eigenstates with <i>E<sub>m</sub>≠ E<sub>n</sub></i> are orthogonal.</p><p><b>(d) (3 points)</b> State precisely why the argument does not force two same-energy eigenvectors to be orthogonal and how an orthonormal basis is nevertheless obtained.</p>"
+   "prompt": "<p>Let H be a finite-dimensional Hermitian Hamiltonian. Suppose <i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩ and <i>H|m</i>⟩<i>=E<sub>m</sub>|m</i>⟩, with both kets normalized but with no assumption that their components are real.</p><p><b>(a) (3 points)</b> Take the adjoint of the nth eigenvalue equation carefully.</p><p><b>(b) (3 points)</b> Prove that <i>E<sub>n</sub></i> is real.</p><p><b>(c) (3 points)</b> Prove that eigenstates with <i>E<sub>m</sub>≠ E<sub>n</sub></i> are orthogonal.</p><p><b>(d) (3 points)</b> State precisely why the argument does not force two same-energy eigenvectors to be orthogonal and how an orthonormal basis is nevertheless obtained.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Concrete degenerate subspace",
-   "prompt": "<p>Let <i>H=((E,0,0),(0,E,0),(0,0,F))</i> with real <i>E≠ F</i>. A numerical routine returns normalized E-eigenvectors <i>|u</i>⟩<i>=(1,0,0)<sup>T</sup></i> and <i>|v</i>⟩<i>=(1,1,0)<sup>T</sup>/√(2)</i>. Also define <i>Q=((1,0,0),(0,-1,0),(0,0,0))</i>.</p><p><b>(a) (3 points)</b> Verify that u and v are E-eigenvectors and calculate their overlap.</p><p><b>(b) (3 points)</b> Apply Gram-Schmidt to obtain an orthonormal E-eigenbasis.</p><p><b>(c) (3 points)</b> Construct the projector onto the E eigenspace and verify its action on an arbitrary vector.</p><p><b>(d) (3 points)</b> Show that Q commutes with H and explain how Q selects a preferred basis within the degenerate space.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">H=\\operatorname{diag}(E,E,F)</span> with real <span class=\"fl-inline\">E\\ne F</span>. A numerical routine returns normalized <span class=\"fl-inline\">E</span> eigenvectors <span class=\"fl-inline\">u=(1,0,0)^T</span> and <span class=\"fl-inline\">v=(1,1,0)^T/\\sqrt2</span>. Define <span class=\"fl-inline\">Q=\\operatorname{diag}(1,-1,0)</span>.</p><p><b>(a) (3 points)</b> Verify that <span class=\"fl-inline\">u</span> and <span class=\"fl-inline\">v</span> are <span class=\"fl-inline\">E</span> eigenvectors and calculate their overlap.</p><p><b>(b) (3 points)</b> Apply Gram-Schmidt to obtain an orthonormal <span class=\"fl-inline\">E</span> eigenbasis.</p><p><b>(c) (3 points)</b> Construct the projector onto this eigenspace and verify its action on an arbitrary vector.</p><p><b>(d) (3 points)</b> Show that <span class=\"fl-inline\">Q</span> commutes with <span class=\"fl-inline\">H</span> and explain how it selects a preferred basis in the degenerate space.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
