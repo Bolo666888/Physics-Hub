@@ -52,47 +52,47 @@ Feynman.add('2-41', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Scaling Navier-Stokes gives <i>ρ VL/η</i>.</p>"
+  "why": "<p>Scale a typical advective acceleration by <span class=\"fl-inline\">V^2/L</span>. The inertial force density has order <span class=\"fl-inline\">\\rho V^2/L</span> while the viscous term has order <span class=\"fl-inline\">\\eta V/L^2</span>. Dividing the first scale by the second yields <span class=\"fl-inline\">\\mathrm{Re}=\\rho VL/\\eta</span>.</p>"
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Both speed and length strengthen inertia relative to viscosity.</p>"
+  "why": "<p>The Reynolds number is proportional to <span class=\"fl-inline\">\\rho</span>, <span class=\"fl-inline\">V</span> and <span class=\"fl-inline\">L</span> and inversely proportional to <span class=\"fl-inline\">\\eta</span>. For the same fluid at fixed conditions, either a greater characteristic speed or a larger body raises this ratio of inertial to viscous scales.</p>"
  },
  "MCQ-13": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Nondimensional Navier-Stokes then has the same coefficient.</p>"
+  "why": "<p>Use <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">V</span> to scale distance and velocity and <span class=\"fl-inline\">\\rho V^2</span> to scale pressure differences. In the absence of additional force scales, viscosity enters through <span class=\"fl-inline\">1/\\mathrm{Re}</span>. Matching the equations and data supports dynamic similarity. Forces in physical units still depend on density, speed and size.</p>"
  },
  "MCQ-14": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Viscous diffusion dominates the scaled momentum equation.</p>"
+  "why": "<p>For steady flow, scaling the momentum equation by <span class=\"fl-inline\">\\eta V/L^2</span> leaves the advective term multiplied by <span class=\"fl-inline\">\\mathrm{Re}</span>. When this is small the leading balance is between pressure, viscous forces and any body forces. Rapidly oscillating flow needs a separate check of local inertia.</p>"
  },
  "MCQ-15": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Creeping-flow solution yields a linear viscous drag.</p>"
+  "why": "<p>In creeping flow the stress scale is <span class=\"fl-inline\">\\eta V/a</span>. Multiplying by an area of order <span class=\"fl-inline\">a^2</span> gives the scale <span class=\"fl-inline\">\\eta a V</span>. The no-slip sphere solution fixes the factor <span class=\"fl-inline\">6\\pi</span>. The force points opposite to the relative motion.</p>"
  },
  "MCQ-16": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Dynamic pressure times projected area supplies the force scale.</p>"
+  "why": "<p>The reference force is dynamic pressure <span class=\"fl-inline\">\\rho V^2/2</span> times the projected frontal area. A cylinder broadside to the flow projects a rectangle of width <span class=\"fl-inline\">D</span> and span <span class=\"fl-inline\">\\ell</span>. Dividing the measured drag by that force gives a dimensionless coefficient.</p>"
  },
  "MCQ-17": {
   "answer": "C",
   "page": 10,
-  "why": "<p>No-slip connects zero wall speed to moving outer fluid.</p>"
+  "why": "<p>No slip fixes the surface velocity to that of the cylinder. Away from the surface the outer fluid moves. A large derivative of tangential speed in the normal direction contributes to the curl, giving intense vorticity in the near-wall layer.</p>"
  },
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>A wake instability breaks steady symmetry into periodic shedding.</p>"
+  "why": "<p>Shear layers from opposite sides of a bluff body can roll up and detach alternately. The vortices have opposite senses of rotation, forming two staggered rows carried downstream. This recurring arrangement is a Kármán street.</p>"
  },
  "MCQ-19": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Enhanced mixing brings momentum toward the wall against an adverse gradient.</p>"
+  "why": "<p>Turbulent mixing can carry momentum from the faster outer stream toward the wall. The near-wall flow can then withstand an adverse pressure gradient longer before separating. A narrower wake improves rear pressure recovery, sometimes more than compensating for higher skin friction.</p>"
  },
  "MCQ-20": {
   "answer": "C",
@@ -177,47 +177,47 @@ Feynman.add('2-41', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 21,
-  "why": "<p>Scaling Navier-Stokes gives <i>ρ VL/η</i>. In the changed situation, <i>Re=VL/ν</i>.</p>"
+  "why": "<p>Start with <span class=\"fl-inline\">\\mathrm{Re}=\\rho VL/\\eta</span>. Substitute <span class=\"fl-inline\">\\eta=\\rho\\nu</span> and cancel density. The product of speed and length has the same units as kinematic viscosity, so their ratio is dimensionless.</p>"
  },
  "MCQ-37": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Both speed and length strengthen inertia relative to viscosity. In the changed situation, It halves.</p>"
+  "why": "<p>Dividing <span class=\"fl-inline\">\\rho VL</span> by <span class=\"fl-inline\">2\\eta</span> instead of <span class=\"fl-inline\">\\eta</span> cuts the Reynolds number in half. The viscous term becomes relatively more important at the specified scale.</p>"
  },
  "MCQ-38": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Nondimensional Navier-Stokes then has the same coefficient. In the changed situation, Mach number.</p>"
+  "why": "<p>The Mach number is <span class=\"fl-inline\">M=V/c</span>. A pressure change of order <span class=\"fl-inline\">\\rho V^2</span> can produce a fractional density change of order <span class=\"fl-inline\">V^2/c^2</span>. Equal Reynolds numbers alone leave this compressibility effect unconstrained.</p>"
  },
  "MCQ-39": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Viscous diffusion dominates the scaled momentum equation. In the changed situation, Linearly.</p>"
+  "why": "<p>The creeping-flow equations and their no-slip velocity data scale linearly with the imposed speed. Doubling the speed doubles velocity gradients, pressure differences and hence the drag. This holds while the flow remains in the same regime.</p>"
  },
  "MCQ-40": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Creeping-flow solution yields a linear viscous drag. In the changed situation, It doubles.</p>"
+  "why": "<p>The force magnitude <span class=\"fl-inline\">6\\pi\\eta aV</span> is proportional to dynamic viscosity. With the same radius and speed, the ratio of the two drags is the viscosity ratio, or two.</p>"
  },
  "MCQ-41": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Dynamic pressure times projected area supplies the force scale. In the changed situation, Yes, strongly across wake regimes.</p>"
+  "why": "<p>Nondimensionalizing the force removes its reference units. It does not eliminate the dependence of separation, wall shear and the wake on the ratio of inertia to viscosity. For example, separation can shift abruptly as a boundary layer changes state.</p>"
  },
  "MCQ-42": {
   "answer": "A",
   "page": 25,
-  "why": "<p>No-slip connects zero wall speed to moving outer fluid. In the changed situation, It diffuses and is convected into boundary layers and the wake.</p>"
+  "why": "<p>Viscosity diffuses momentum away from the surface. Advection also transports vorticity along the cylinder, and separated layers can carry it into the wake. The two sides of the body typically supply opposite signs.</p>"
  },
  "MCQ-43": {
   "answer": "C",
   "page": 25,
-  "why": "<p>A wake instability breaks steady symmetry into periodic shedding. In the changed situation, Periodic lift and drag fluctuations.</p>"
+  "why": "<p>Each side takes a turn at low pressure, producing an alternating transverse force. Drag can also fluctuate. In idealized symmetric shedding the lift changes sign every half cycle while drag repeats, giving a prominent drag frequency twice the lift frequency.</p>"
  },
  "MCQ-44": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Enhanced mixing brings momentum toward the wall against an adverse gradient. In the changed situation, The drag crisis.</p>"
+  "why": "<p>Transition before separation can shift the separation point downstream. The rapid change in pressure drag over a narrow range of Reynolds numbers is called the drag crisis. Its location depends on surface roughness and incoming disturbances.</p>"
  },
  "MCQ-45": {
   "answer": "B",

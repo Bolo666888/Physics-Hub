@@ -129,7 +129,8 @@ Feynman.add('2-41', 'practice', {
     "Gravity with surface tension only.",
     "Mass with volume.",
     "Inertial effects with viscous effects."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
@@ -140,62 +141,68 @@ Feynman.add('2-41', 'practice', {
     "Decrease density only.",
     "Increase characteristic speed or length at fixed fluid properties.",
     "Set speed to zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What does equal Reynolds number guarantee for similar incompressible Newtonian geometries?</p>",
+   "prompt": "<p>For geometrically similar, single-phase incompressible Newtonian flows with matched scaled initial and boundary conditions and no other relevant force ratios, what does matching the Reynolds number give?</p>",
    "choices": [
-    "Matching dimensionless equations and corresponding flow patterns, if boundary data also match.",
+    "Matching dimensionless equations and data under the same scaling, with corresponding solutions when the regime is the same.",
     "Equal dimensional forces automatically.",
     "Similarity even at different Mach numbers near sound speed.",
     "Identical turbulence for every disturbance."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>At very low Reynolds number, which terms are usually negligible?</p>",
+   "prompt": "<p>For steady creeping flow at very low Reynolds number, which terms in the momentum equation can usually be neglected to leading order?</p>",
    "choices": [
     "Inertial terms.",
     "Viscous terms.",
     "Boundary conditions.",
     "Pressure and force balance."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>What is Stokes drag on a sphere of radius <i>a</i>?</p>",
+   "prompt": "<p>What is the Stokes drag magnitude on a no-slip sphere of radius <span class=\"fl-inline\">a</span> moving steadily at speed <span class=\"fl-inline\">V</span> through an unbounded Newtonian fluid at very low Reynolds number?</p>",
    "choices": [
-    "<i>ρ V<sup>2</sup>a<sup>2</sup>/2</i> for all low Reynolds numbers.",
-    "<i>η V/a<sup>2</sup></i>.",
-    "<i>6πη aV</i>.",
+    "<span class=\"fl-inline\">\\rho V^2a^2/2</span>.",
+    "<span class=\"fl-inline\">\\eta V/a^2</span>.",
+    "<span class=\"fl-inline\">6\\pi\\eta aV</span>.",
     "Zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>How is cylinder drag coefficient defined?</p>",
+   "prompt": "<p>For a cylinder of diameter <span class=\"fl-inline\">D</span> and span <span class=\"fl-inline\">\\ell</span> perpendicular to a uniform stream of speed <span class=\"fl-inline\">V</span>, how is the drag coefficient defined using projected frontal area?</p>",
    "choices": [
-    "<i>C<sub>D</sub>=F<sub>D</sub>ρ V</i>.",
-    "<i>C<sub>D</sub>=F<sub>D</sub>/(ρ V<sup>2</sup>Dl/2)</i>.",
-    "<i>C<sub>D</sub>=F<sub>D</sub>/D</i> with units.",
-    "<i>C<sub>D</sub>=η/F<sub>D</sub></i>."
-   ]
+    "<span class=\"fl-inline\">C_D=F_D/(\\rho V^2D\\ell)</span>.",
+    "<span class=\"fl-inline\">C_D=F_D/(\\rho V^2D\\ell/2)</span>.",
+    "<span class=\"fl-inline\">C_D=F_D/(\\rho V^2\\pi D\\ell/2)</span>.",
+    "<span class=\"fl-inline\">C_D=F_D/(\\rho V^2\\pi D^2/8)</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>What causes vorticity in real flow past a no-slip cylinder?</p>",
+   "prompt": "<p>What generates the strong near-wall vorticity when a viscous fluid starts to flow past a stationary no-slip cylinder?</p>",
    "choices": [
     "A curl-free pressure gradient alone.",
     "Uniform far-field translation.",
     "Large velocity gradients generated at the wall.",
     "Zero viscosity at all points."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
@@ -206,7 +213,8 @@ Feynman.add('2-41', 'practice', {
     "A uniform potential with no wake.",
     "A pressure unit.",
     "Alternating vortices shed behind a bluff body."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
@@ -217,7 +225,8 @@ Feynman.add('2-41', 'practice', {
     "Density becomes zero.",
     "Pressure drag is impossible.",
     "It can delay separation and narrow the low-pressure wake."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
@@ -408,101 +417,110 @@ Feynman.add('2-41', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>Write it using kinematic viscosity.</p>",
+   "prompt": "<p>Express the Reynolds number using characteristic speed <span class=\"fl-inline\">V</span>, length <span class=\"fl-inline\">L</span> and kinematic viscosity <span class=\"fl-inline\">\\nu</span>.</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "<i>Re=VL/ν</i>."
-   ]
+    "<span class=\"fl-inline\">\\mathrm{Re}=\\nu/(VL)</span>.",
+    "<span class=\"fl-inline\">\\mathrm{Re}=V\\nu/L</span>.",
+    "<span class=\"fl-inline\">\\mathrm{Re}=L\\nu/V</span>.",
+    "<span class=\"fl-inline\">\\mathrm{Re}=VL/\\nu</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Viscosity doubles at fixed <i>V,L,ρ</i>. What happens to Reynolds number?</p>",
+   "prompt": "<p>The dynamic viscosity doubles while density, characteristic speed and length remain fixed. What happens to the Reynolds number?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It doubles.",
+    "It increases by a factor of four.",
     "It halves.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It stays the same since the speed is fixed."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>Compressibility matters. What additional ratio is important?</p>",
+   "prompt": "<p>When compressibility is important in a model test, which additional ratio compares flow speed to the speed of sound?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The Froude number.",
     "Mach number.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The Weber number.",
+    "The ratio of dynamic viscosity to density."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>How does Stokes sphere drag scale with speed?</p>",
+   "prompt": "<p>For a sphere moving slowly through an unbounded Newtonian fluid, how does the magnitude of Stokes drag scale with speed?</p>",
    "choices": [
     "Linearly.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Quadratically.",
+    "Inversely.",
+    "It is independent of speed."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>Viscosity doubles at fixed <i>a,V</i>. What happens to drag?</p>",
+   "prompt": "<p>A sphere is towed at the same very low speed through two Newtonian fluids. The second has twice the dynamic viscosity. Both flows satisfy Stokes' law. What happens to the drag?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It halves.",
     "It doubles.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It quadruples.",
+    "It stays fixed because the speed is unchanged."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Can <i>C<sub>D</sub></i> vary with Reynolds number?</p>",
+   "prompt": "<p>At fixed geometry and surface condition, can the drag coefficient of a circular cylinder vary with the Reynolds number?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "No. Every dimensionless quantity is a universal constant.",
+    "No. The projected area alone fixes the coefficient.",
     "Yes, strongly across wake regimes.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only if the solid cylinder changes shape."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Where does this vorticity go?</p>",
+   "prompt": "<p>What can happen to vorticity generated at a cylinder wall in a real flow with a separated wake?</p>",
    "choices": [
     "It diffuses and is convected into boundary layers and the wake.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It must stay at the wall since the wall is stationary.",
+    "It can move only by sound propagation.",
+    "It disappears identically when a streamline leaves the surface region."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What kind of force can shedding create?</p>",
+   "prompt": "<p>Which time-dependent forces can accompany alternating vortex shedding behind a symmetric cylinder?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Constant lift and zero drag at all times.",
+    "A hydrostatic force independent of wake motion.",
     "Periodic lift and drag fluctuations.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only a steady torque with zero streamwise and transverse forces."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What event is associated with the sharp reduction?</p>",
+   "prompt": "<p>What is the sharp drop in the drag coefficient of a smooth cylinder as its boundary layer changes state near separation commonly called?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "The onset of creeping flow.",
+    "Hydrostatic equilibrium.",
+    "The disappearance of the no-slip condition.",
     "The drag crisis."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
