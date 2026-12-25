@@ -199,12 +199,12 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Write the three-nonzero-term approximation.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_3(t)=\\frac4\\pi\\Big[\\sin \\omega_0  t+\\frac13\\sin 3\\omega_0  t+\\frac15\\sin 5\\omega_0  t\\Big]</span><p>It contains harmonics <i>1,3,5</i> only. More terms sharpen transitions but add ringing near jumps.</p>",
+    "body": "<p><b>Problem.</b> Write the first three nonzero Fourier terms for the odd square wave that is <span class=\"fl-inline\">+1</span> on <span class=\"fl-inline\">0&lt;t&lt;T/2</span> and <span class=\"fl-inline\">-1</span> on <span class=\"fl-inline\">-T/2&lt;t&lt;0</span>.</p><p><b>Solution.</b> Odd symmetry removes the constant and all cosines. The sine coefficient comes from twice the positive half of the integral because the product is even.</p><span class=\"fl-display\">b_n=\\frac4T\\int_0^{T/2}\\sin(n\\omega_0 t)\\,dt=\\frac{2[1-(-1)^n]}{n\\pi}.</span><p>Even indices vanish. For odd <span class=\"fl-inline\">n</span> the numerator is four. Retain <span class=\"fl-inline\">n=1,3,5</span>.</p><span class=\"fl-display\">f_3(t)=\\frac4\\pi\\Big[\\sin \\omega_0  t+\\frac13\\sin 3\\omega_0  t+\\frac15\\sin 5\\omega_0  t\\Big]</span><p>The subscript here counts retained terms. The highest included harmonic is the fifth. More terms narrow the transition region, although an overshoot remains near each jump.</p>",
     "heading": "Worked Example 14 - First three square-wave harmonics",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> The square wave jumps from <i>-1</i> to <i>+1</i> at <i>t=0</i>. What value does its Fourier series take there?</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{-1+1}2=0</span><p>Indeed every sine term vanishes at <i>t=0</i>.</p>",
+    "body": "<p><b>Problem.</b> The square wave jumps from <i>-1</i> to <i>+1</i> at <i>t=0</i>. What value does its Fourier series take there?</p><p><b>Solution.</b> At a jump of a piecewise smooth periodic function the Fourier series approaches the mean of the two one-sided limits. Use the value just before the jump and the value just after it.</p><span class=\"fl-display\">\\frac{-1+1}2=0</span><p>There is also a direct check. At <span class=\"fl-inline\">t=0</span> every sine in this particular series vanishes, so even a finite partial sum gives zero there.</p>",
     "heading": "Worked Example 15 - Midpoint at a jump",
     "kind": "example"
    },
@@ -227,7 +227,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> For <i>f=2+3cosω<sub>0</sub>t+4sin2ω<sub>0</sub>t</i>, find <i>mean(f<sup>2</sup>)</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\langle f^2\\rangle=2^2+\\frac12(3^2+4^2)=4+\\frac{25}2=16.5</span><p>Direct expansion would contain cross terms, but every cross term averages to zero over one period.</p>",
+    "body": "<p><b>Problem.</b> Find the mean square of <span class=\"fl-inline\">f(t)=2+3\\cos(\\omega_0t)+4\\sin(2\\omega_0t)</span> over a whole period.</p><p><b>Solution.</b> Expand the square. The two oscillating terms have zero mean and are mutually orthogonal, so each cross term averages to zero. The constant contributes its full square. Each squared sinusoid contributes half its squared amplitude.</p><span class=\"fl-display\">\\langle f^2\\rangle=2^2+\\frac12(3^2+4^2)=4+\\frac{25}2=16.5</span><p>The square of the mean alone would be four. The extra <span class=\"fl-inline\">12.5</span> measures the mean square of the fluctuations around that mean.</p>",
     "heading": "Worked Example 16 - Mean square from coefficients",
     "kind": "example"
    },
@@ -237,7 +237,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A zero-mean voltage is <i>v=10cosω<sub>0</sub>t+6sin3ω<sub>0</sub>t</i>. Find RMS voltage.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\langle v^2\\rangle=\\frac12(10^2+6^2)=68\\ \\mathrm V^2</span><span class=\"fl-display\">v_{\\mathrm{rms}}=\\sqrt{68}\\ \\mathrm V=8.246\\ \\mathrm V</span>",
+    "body": "<p><b>Problem.</b> A voltage in volts is <span class=\"fl-inline\">v(t)=10\\cos(\\omega_0t)+6\\sin(3\\omega_0t)</span>. Find the rms voltage.</p><p><b>Solution.</b> The harmonics have different frequencies, so their product averages to zero over the common period. The given coefficients are peak amplitudes. Each harmonic contributes half its peak squared to the mean square.</p><span class=\"fl-display\">\\langle v^2\\rangle=\\frac12(10^2+6^2)=68\\ \\mathrm V^2</span><p>The units are still volts squared. Take the positive square root to get the rms voltage.</p><span class=\"fl-display\">v_{\\mathrm{rms}}=\\sqrt{68}\\ \\mathrm V=8.246\\ \\mathrm V</span><p>This exceeds the fundamental’s rms voltage <span class=\"fl-inline\">10/\\sqrt2</span> because the third harmonic adds positive mean square. Adding the two rms voltages directly would include a spurious cross term.</p>",
     "heading": "Worked Example 17 - RMS value",
     "kind": "example"
    },
@@ -253,7 +253,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> What fraction of unit square-wave mean square lies in the fundamental?</p><p><b>Solution.</b> The fundamental contribution is</p><span class=\"fl-display\">\\frac12\\left(\\frac4\\pi\\right)^2=\\frac8{\\pi^2}=0.8106</span><p>Thus about <i>81.1%</i> of the mean square is in the fundamental, despite the sharp waveform requiring infinitely many odd harmonics.</p>",
+    "body": "<p><b>Problem.</b> What fraction of unit square-wave mean square lies in the fundamental?</p><p><b>Solution.</b> The unit square wave spends the whole period at magnitude one apart from the jumps, so its mean square is one. Its fundamental has peak amplitude <span class=\"fl-inline\">4/\\pi</span>. The mean of a squared sine is one half, giving the following fraction of total mean square.</p><span class=\"fl-display\">\\frac12\\left(\\frac4\\pi\\right)^2=\\frac8{\\pi^2}=0.8106</span><p>The fundamental accounts for about <span class=\"fl-inline\">81.1\\%</span>. The remaining harmonics carry less mean square but play a large role in shaping the steep transitions.</p>",
     "heading": "Worked Example 18 - Energy in the fundamental",
     "kind": "example"
    },
@@ -275,7 +275,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Let <i>y=x+α x<sup>2</sup></i> with <i>x=Acosω t</i>. Identify every output frequency and its amplitude scaling.</p><p><b>Solution.</b></p><span class=\"fl-display\">y=A\\cos \\omega  t+\\frac{\\alpha  A^2}2+\\frac{\\alpha  A^2}2\\cos 2\\omega  t</span><p>There are components at zero, <i>ω</i>, and <i>2ω</i>. The linear fundamental scales as <i>A</i>; the rectified DC term and second harmonic scale as <i>A<sup>2</sup></i>. Second-order effects therefore become relatively more important as input level rises.</p>",
+    "body": "<p><b>Problem.</b> Let <span class=\"fl-inline\">y=x+\\alpha x^2</span> with <span class=\"fl-inline\">x=A\\cos(\\omega t)</span>. Identify the output frequencies and how their amplitudes scale with <span class=\"fl-inline\">A</span>.</p><p><b>Solution.</b> Substitution gives a linear cosine and a term <span class=\"fl-inline\">\\alpha A^2\\cos^2(\\omega t)</span>. The identity <span class=\"fl-inline\">\\cos^2 u=(1+\\cos 2u)/2</span> separates this second term into a constant and an oscillation.</p><span class=\"fl-display\">y=A\\cos \\omega  t+\\frac{\\alpha  A^2}2+\\frac{\\alpha  A^2}2\\cos 2\\omega  t</span><p>The fundamental at <span class=\"fl-inline\">\\omega</span> scales as <span class=\"fl-inline\">A</span>. The constant offset and the coefficient at <span class=\"fl-inline\">2\\omega</span> both equal <span class=\"fl-inline\">\\alpha A^2/2</span>. Doubling the input therefore doubles the fundamental but quadruples each quadratic contribution.</p>",
     "heading": "Worked Example 19 - Quadratic nonlinearity",
     "kind": "example"
    },
