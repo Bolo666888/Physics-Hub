@@ -306,22 +306,22 @@ Feynman.add('2-37', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Material A has a loop ten times wider in <i>H</i> than material B with similar remanence. Which is better for a permanent magnet?</p><p><b>Plan.</b> Relate loop width to resistance against reversal.</p><p><b>Solution.</b> Material A generally resists demagnetizing fields more strongly and is the better hard-magnet candidate, subject to its full second-quadrant curve and energy product.</p><p><b>Interpretation.</b> Remanence alone is insufficient.</p><p><b>Verification.</b> A transformer would usually prefer the narrower loop.</p><p><b>Extension.</b> Geometry shifts the operating point through the demagnetizing field.</p>",
+    "body": "<p><b>Problem.</b> Two materials have similar remanence, but material A has a hysteresis loop ten times wider in <span class=\"fl-inline\">H</span> than B. Which is the stronger permanent-magnet candidate?</p><p><b>Solution.</b> Compare horizontal widths at <span class=\"fl-inline\">B=0</span> for centered loops measured under the same conditions. The width is <span class=\"fl-inline\">2H_c</span>, so</p><span class=\"fl-display\">\\frac{H_{c,A}}{H_{c,B}}=\\frac{2H_{c,A}}{2H_{c,B}}=10.</span><p>A resists a larger reverse field before its flux density goes through zero. Its full second-quadrant curve, including the usable energy product <span class=\"fl-inline\">|BH|</span>, determines performance at a particular working point.</p><p><b>Check.</b> Shape changes the internal demagnetizing field and hence the operating point. A transformer core usually benefits from an easily reversible, low-area loop such as B’s if the loops have otherwise similar shapes.</p>",
     "heading": "Worked Example 9 - Coercivity comparison",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Sublattice moments are <i>M<sub>A</sub>=5.0×10<sup>5</sup> A/m</i> and <i>M<sub>B</sub>=3.2×10<sup>5</sup> A/m</i> antiparallel. Find net <i>M</i>.</p><p><b>Plan.</b> Add the signed sublattice vectors.</p><p><b>Solution.</b> The net magnitude is <i>1.8×10<sup>5</sup> A/m</i>, directed with sublattice A.</p><p><b>Interpretation.</b> Antiparallel order need not cancel.</p><p><b>Verification.</b> Equal magnitudes would give ideal antiferromagnetic cancellation.</p><p><b>Extension.</b> Different temperature dependences can produce a compensation point.</p>",
+    "body": "<p><b>Problem.</b> Two antiparallel sublattices have magnetization magnitudes <span class=\"fl-inline\">5.0\\times10^5</span> and <span class=\"fl-inline\">3.2\\times10^5\\,\\mathrm{A/m}</span>. Determine the net magnetization and the condition for compensation.</p><p><b>Solution.</b> Choose positive direction along A. The B contribution then enters with a minus sign.</p><span class=\"fl-display\">M_{\\rm net}=M_A-M_B=(5.0-3.2)\\times10^5\\,\\mathrm{A/m}=1.8\\times10^5\\,\\mathrm{A/m}.</span><p>The resultant points along A. Equal magnitudes would cancel even if both sublattices remained strongly ordered.</p><p><b>Extension.</b> If the magnitudes vary differently with temperature, a crossing <span class=\"fl-inline\">M_A(T_*)=M_B(T_*)\\ne0</span> gives a compensation point. The net direction reverses if B becomes the larger contribution.</p>",
     "heading": "Worked Example 10 - Two-sublattice ferrimagnet",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Successive magnetic layers rotate by <i>30<sup>°</sup></i>. How many layers complete one turn?</p><p><b>Plan.</b> Divide 360 degrees by the turn angle.</p><p><b>Solution.</b> Twelve layer spacings complete the magnetic period.</p><p><b>Interpretation.</b> Magnetic periodicity can exceed the chemical lattice period.</p><p><b>Verification.</b> A zero turn angle would have infinite pitch and ferromagnetic alignment.</p><p><b>Extension.</b> A field can add a uniform component and make the structure conical.</p>",
+    "body": "<p><b>Problem.</b> Successive magnetic layers a distance <span class=\"fl-inline\">a</span> apart turn by <span class=\"fl-inline\">30^\\circ</span>. Find the pitch and the wave number of the helix.</p><p><b>Solution.</b> The angle advance per layer is <span class=\"fl-inline\">qa=\\pi/6</span>. A full turn needs <span class=\"fl-inline\">2\\pi</span>.</p><span class=\"fl-display\">q=\\frac{\\pi}{6a},\\qquad \\Lambda=\\frac{2\\pi}{q}=12a.</span><p>The orientation at layer zero returns at layer twelve. The period spans twelve spacings and can exceed the chemical repeat.</p><p><b>Extension.</b> As the angle tends to zero the pitch diverges, leaving aligned layers. Adding a uniform axial component to the rotating transverse one puts the moment tips on a cone while retaining the same pitch if <span class=\"fl-inline\">q</span> stays fixed.</p>",
     "heading": "Worked Example 11 - Helical turn angle",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An alternating spin order doubles the real-space magnetic period. What happens to reciprocal-space magnetic peaks?</p><p><b>Plan.</b> Use reciprocal period and interference.</p><p><b>Solution.</b> Magnetic scattering gains peaks at wave vectors corresponding to the doubled period, including positions absent from the chemical structure alone.</p><p><b>Interpretation.</b> Neutrons reveal order even when net moment is zero.</p><p><b>Verification.</b> Above the ordering temperature long-range magnetic peaks disappear or broaden.</p><p><b>Extension.</b> Polarized neutrons separate nuclear and magnetic contributions.</p>",
+    "body": "<p><b>Problem.</b> Equivalent sites a distance <span class=\"fl-inline\">a</span> apart have alternating moments. Where can magnetic diffraction peaks occur when the magnetic period is twice the chemical period?</p><p><b>Solution.</b> For an even number of sites, compare the magnetic amplitudes of successive layers. The sign alternation gives the ratio <span class=\"fl-inline\">-e^{iqa}</span>. Constructive interference requires this ratio to equal one.</p><span class=\"fl-display\">qa=(2m+1)\\pi,\\qquad q=\\left(m+\\frac12\\right)\\frac{2\\pi}{a}.</span><p>These half-order positions lie between chemical reciprocal-lattice points. At <span class=\"fl-inline\">q=0</span> the moments cancel. At <span class=\"fl-inline\">q=\\pi/a</span> the extra phase makes them add, provided their component perpendicular to the scattering vector is nonzero.</p><p><b>Check.</b> Losing long-range order removes the sharp magnetic peaks, though diffuse scattering can remain. Polarization analysis can help distinguish magnetic and nuclear scattering.</p>",
     "heading": "Worked Example 12 - Neutron magnetic peak",
     "kind": "example"
    },
@@ -359,19 +359,19 @@ Feynman.add('2-37', 'lessons', [
     "body": "<p><b>Question.</b> Why does annealing often improve a soft magnet?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It reduces dislocations and residual stress that pin domain walls, restoring high mobility and permeability.</p>"
+    "answer": "<p><b>Answer.</b> A suitable anneal can reduce dislocation density and residual stresses that pin domain walls. With fewer barriers, walls move under smaller applied fields, raising low-field permeability and reducing coercivity.</p>"
    },
    {
     "body": "<p><b>Question.</b> How does ferrimagnetism differ from antiferromagnetism?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Both have antiparallel sublattices, but ferrimagnetic sublattice moments do not cancel.</p>"
+    "answer": "<p><b>Answer.</b> Both can have antiparallel sublattices. Equivalent opposing moments cancel in a simple antiferromagnet. A ferrimagnet has inequivalent opposing sublattices whose moments generally leave a net magnetization, except at possible compensation points.</p>"
    },
    {
     "body": "<p><b>Question.</b> What historical correction matters for yttrium iron garnet?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The yttrium ions are essentially nonmagnetic. The iron moments occupy two antiparallel sublattices with three tetrahedral sites for every two octahedral sites. Subtracting their contributions explains the net moment and identifies yttrium iron garnet as a ferrimagnet.</p>"
+    "answer": "<p><b>Answer.</b> Yttrium ions in yttrium iron garnet are essentially nonmagnetic. The iron moments on three tetrahedral sites oppose those on two octahedral sites per formula unit. In the ideal equal-moment model this leaves <span class=\"fl-inline\">(3-2)5\\mu_B=5\\mu_B</span> per formula unit, explaining the ferrimagnetic moment.</p>"
    }
   ]
  },
