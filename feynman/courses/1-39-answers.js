@@ -252,47 +252,92 @@ Feynman.add('1-39', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Molecule count multiplies Boltzmann's constant. The decisive check is: match counting units with the correct constant.</p>"
+  "why": "<p>Combine the kinetic pressure <span class=\"fl-inline\">P=Nm\\langle v^2\\rangle/(3V)</span> with the equilibrium result <span class=\"fl-inline\">m\\langle v^2\\rangle=3k_BT</span>. The mass and numerical factors cancel, giving</p><span class=\"fl-display\">PV=Nk_BT.</span><p>Each of the <span class=\"fl-inline\">N</span> molecules contributes <span class=\"fl-inline\">k_BT</span> to the product.</p>",
+  "other": {
+   "A": "<p><span class=\"fl-inline\">R</span> gives the contribution per mole per kelvin. Here the number counts individual molecules.</p>",
+   "B": "<p>This would increase pressure when the same gas expands isothermally.</p>",
+   "C": "<p>Dividing by temperature gives the wrong units and leaves out the amount of gas.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Amount in moles multiplies the molar gas constant <i>R=N<sub>A</sub>k</i>. The decisive check is: do not mix molar and molecular forms.</p>"
+  "why": "<p>A sample of <span class=\"fl-inline\">n_{\\rm mol}</span> moles contains <span class=\"fl-inline\">N=n_{\\rm mol}N_A</span> molecules. Insert that count into the molecular gas law and collect the constants.</p><span class=\"fl-display\">PV=n_{\\rm mol}N_A k_BT=n_{\\rm mol}RT.</span>",
+  "other": {
+   "A": "<p>The factor converting moles to a number of molecules is missing.</p>",
+   "B": "<p>The right side has no sample amount and cannot double when twice as much gas is added at fixed temperature.</p>",
+   "C": "<p>At fixed temperature, <span class=\"fl-inline\">PV</span> grows in proportion to the amount of gas.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Solving <i>PV=NkT</i> fixes <i>N</i> independently of chemical identity. The decisive check is: Avogadro's result is about count, not mass or speed.</p>"
+  "why": "<p>Solve the molecular ideal-gas law for <span class=\"fl-inline\">N</span>.</p><span class=\"fl-display\">N=\\frac{PV}{k_BT}.</span><p>The stated measurements fix every quantity on the right. Molecular mass drops out because the mean square speed at a common temperature compensates for the mass.</p>",
+  "other": {
+   "B": "<p>A sample of helium can have the same count as a sample of nitrogen despite the different masses per particle.</p>",
+   "C": "<p>Rms speed varies as <span class=\"fl-inline\">1/\\sqrt m</span> at fixed temperature.</p>",
+   "D": "<p>Monatomic and diatomic gases can obey the same pressure law while storing different internal energies.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 19,
-  "why": "<p>One mole contains <i>N<sub>A</sub></i> molecules, so one mole's worth of molecular energy scale is <i>N<sub>A</sub>kT</i>. The decisive check is: use dimensions to distinguish molar and particle constants.</p>"
+  "why": "<p>One mole of ideal gas contributes <span class=\"fl-inline\">RT</span> to <span class=\"fl-inline\">PV</span> when <span class=\"fl-inline\">R</span> is expressed per mole and the amount is one mole. Counting the same particles separately gives the relation</p><span class=\"fl-display\">R=N_A k_B.</span><p>Multiplying <span class=\"fl-inline\">\\mathrm{mol^{-1}}</span> by <span class=\"fl-inline\">\\mathrm{J/K}</span> supplies the required units <span class=\"fl-inline\">\\mathrm{J/(mol\\,K)}</span>.</p>",
+  "other": {
+   "A": "<p>Converting a per-particle contribution to a per-mole contribution requires summing over the particles.</p>",
+   "B": "<p>Dividing by <span class=\"fl-inline\">k_B</span> puts energy in the denominator and cannot give a molar gas constant.</p>",
+   "D": "<p><span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">k_B</span> have different magnitudes and different units in SI.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The mole is an amount-of-substance counting unit. The decisive check is: do not define amount by a condition-dependent gas volume.</p>"
+  "why": "<p>Specify the entity first, for example an atom or a molecule. The number in a sample is <span class=\"fl-inline\">N=n_{\\rm mol} N_A</span>. A mole of oxygen molecules contains about <span class=\"fl-inline\">6.02\\times10^{23}</span> molecules and twice as many oxygen atoms.</p>",
+  "other": {
+   "B": "<p>Different substances have different masses per mole.</p>",
+   "C": "<p>Even an ideal gas has molar volume <span class=\"fl-inline\">RT/P</span>, which varies with temperature and pressure.</p>",
+   "D": "<p>A molecule is a single entity. A mole counts a very large collection of such entities.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The ideal-gas law gives <i>P ∝ 1/V</i> under isothermal conditions. The decisive check is: hold the stated variables fixed.</p>"
+  "why": "<p>Because <span class=\"fl-inline\">Nk_BT</span> stays fixed, both states have the same pressure–volume product. If <span class=\"fl-inline\">V_2=2V_1</span> then</p><span class=\"fl-display\">\\frac{P_2}{P_1}=\\frac{V_1}{V_2}=\\frac12.</span><p>Each unit of volume contains half as many molecules with the same thermal speed distribution.</p>",
+  "other": {
+   "A": "<p>The number density falls during this expansion, so pressure falls as well.</p>",
+   "C": "<p>This would require a large increase in temperature or molecule number.</p>",
+   "D": "<p>Unchanged pressure at doubled volume would require <span class=\"fl-inline\">NT</span> to double.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The number-density form is <i>P=nkT</i>. The decisive check is: temperature proportionality uses kelvin.</p>"
+  "why": "<p>With number density <span class=\"fl-inline\">n=N/V</span>, the pressure is <span class=\"fl-inline\">P=nk_BT</span>. Hold <span class=\"fl-inline\">n</span> fixed and form the ratio <span class=\"fl-inline\">P_2/P_1=T_2/T_1=2</span>. The temperature ratio must use an absolute scale.</p>",
+  "other": {
+   "A": "<p>Inverse temperature dependence occurs for number density at fixed pressure, a different constraint.</p>",
+   "B": "<p>The mean square speed is proportional to temperature, so doubling temperature doubles the contribution from that second moment.</p>",
+   "D": "<p>A fixed density supplies the same number of molecules per volume, but hotter molecules transfer momentum more rapidly.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 21,
-  "why": "<p>From <i>v<sub>rms</sub>=√(3kT/m)</i>, the dependence is square-root. The decisive check is: energy scales as speed squared.</p>"
+  "why": "<p>From <span class=\"fl-inline\">m\\langle v^2\\rangle=3k_BT</span>, take the square root after averaging.</p><span class=\"fl-display\">v_{\\rm rms}=\\sqrt{3k_BT/m}.</span><p>For fixed mass, increasing the absolute temperature from <span class=\"fl-inline\">100\\,\\mathrm K</span> to <span class=\"fl-inline\">400\\,\\mathrm K</span> doubles the rms speed.</p>",
+  "other": {
+   "A": "<p>The mean <b>square</b> speed grows linearly with temperature.</p>",
+   "C": "<p>If speed scaled as <span class=\"fl-inline\">T^2</span>, the mean kinetic energy would grow as <span class=\"fl-inline\">T^4</span>.</p>",
+   "D": "<p>Inverse scaling would predict slower molecules at higher temperature.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Speed varies as inverse square root of mass. The decisive check is: apply the square root to mass ratios.</p>"
+  "why": "<p>Equating the mean translational energies gives <span class=\"fl-inline\">m v_1^2=4m v_2^2</span> for the two rms speeds. The second speed therefore obeys <span class=\"fl-inline\">v_2/v_1=1/\\sqrt4=1/2</span>. Its rms momentum is twice the original.</p>",
+  "other": {
+   "A": "<p>A greater mass at fixed energy requires a lower speed.</p>",
+   "B": "<p>This ratio would preserve momentum magnitude. The condition here fixes mean translational energy.</p>",
+   "C": "<p>Unchanged rms speed would quadruple the mean kinetic energy.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",

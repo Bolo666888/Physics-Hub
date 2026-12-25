@@ -303,24 +303,26 @@ Feynman.add('1-39', 'practice', {
   {
    "id": "MCQ-26",
    "page": 10,
-   "prompt": "<p>The microscopic ideal-gas law is</p>",
+   "prompt": "<p>Which ideal-gas relation uses the number of molecules <span class=\"fl-inline\">N</span> and the absolute temperature <span class=\"fl-inline\">T</span>?</p>",
    "choices": [
-    "<i>PV=NRT</i> when <i>N</i> is molecule count",
-    "<i>P=NV/T</i>",
-    "<i>PV=k/T</i>",
-    "<i>PV=NkT</i>"
-   ]
+    "<span class=\"fl-inline\">PV=NRT</span>",
+    "<span class=\"fl-inline\">P=NV/T</span>",
+    "<span class=\"fl-inline\">PV=k_B/T</span>",
+    "<span class=\"fl-inline\">PV=Nk_BT</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",
    "page": 11,
    "prompt": "<p>The molar ideal-gas law is</p>",
    "choices": [
-    "<i>PV=n<sub>mol</sub>kT</i>",
-    "<i>PV=N<sub>A</sub> T/R</i>",
-    "<i>PV=RT/n<sub>mol</sub></i>",
-    "<i>PV=n<sub>mol</sub>RT</i>"
-   ]
+    "<span class=\"fl-inline\">PV=n_{\\rm mol} k_BT</span>",
+    "<span class=\"fl-inline\">PV=N_A T/R</span>",
+    "<span class=\"fl-inline\">PV=RT/n_{\\rm mol}</span>",
+    "<span class=\"fl-inline\">PV=n_{\\rm mol}RT</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-28",
@@ -331,29 +333,32 @@ Feynman.add('1-39', 'practice', {
     "Equal molecular masses.",
     "Equal root-mean-square speeds.",
     "Equal internal structures."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-29",
    "page": 11,
-   "prompt": "<p>The relation between <i>R</i> and <i>k</i> is</p>",
+   "prompt": "<p>How are the molar gas constant <span class=\"fl-inline\">R</span> and Boltzmann constant <span class=\"fl-inline\">k_B</span> related?</p>",
    "choices": [
-    "<i>R=k/N<sub>A</sub></i>",
-    "<i>R=N<sub>A</sub>/k</i>",
-    "<i>R=N<sub>A</sub>k</i>",
-    "<i>R=k</i> exactly in SI"
-   ]
+    "<span class=\"fl-inline\">R=k_B/N_A</span>",
+    "<span class=\"fl-inline\">R=N_A/k_B</span>",
+    "<span class=\"fl-inline\">R=N_Ak_B</span>",
+    "<span class=\"fl-inline\">R=k_B</span> in SI units"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
    "page": 11,
    "prompt": "<p>A mole is</p>",
    "choices": [
-    "A specified number of entities, exactly <i>N<sub>A</sub></i>.",
+    "The amount containing <span class=\"fl-inline\">N_A(1\\,\\mathrm{mol})</span> specified entities.",
     "A unit of molecular mass only.",
     "A fixed gas volume at every temperature and pressure.",
     "The same as one molecule."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
@@ -364,29 +369,32 @@ Feynman.add('1-39', 'practice', {
     "One half.",
     "Four times",
     "Unchanged"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>At fixed density, doubling absolute temperature changes ideal-gas pressure to</p>",
+   "prompt": "<p>At fixed number density, doubling the absolute temperature of an ideal gas changes the pressure to</p>",
    "choices": [
     "One half",
     "Four times",
     "Twice as large.",
     "Unchanged"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
    "page": 12,
    "prompt": "<p>The RMS molecular speed scales with temperature as</p>",
    "choices": [
-    "<i>T</i>",
-    "<i>√(T)</i>",
-    "<i>T<sup>2</sup></i>",
-    "<i>1/T</i>"
-   ]
+    "<span class=\"fl-inline\">T</span>",
+    "<span class=\"fl-inline\">\\sqrt T</span>",
+    "<span class=\"fl-inline\">T^2</span>",
+    "<span class=\"fl-inline\">1/T</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
@@ -397,7 +405,8 @@ Feynman.add('1-39', 'practice', {
     "One quarter as large.",
     "Unchanged.",
     "One half as large."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
