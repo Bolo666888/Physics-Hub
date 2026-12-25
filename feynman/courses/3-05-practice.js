@@ -269,10 +269,10 @@ Feynman.add('3-05', 'practice', {
    "page": 8,
    "prompt": "<p>An unpolarized spin-one beam is the equal incoherent mixture of <span class=\"fl-inline\">+S,0S,-S</span>. For one incident atom, what is the joint probability of transmission by an apparatus with amplitude map <span class=\"fl-inline\">A</span> and success at test <span class=\"fl-inline\">\\chi</span>?</p>",
    "choices": [
-    "<i>|(1)/(√(3))Σ<sub>i</sub></i>⟨<i>χ|A|iS</i>⟩<i>|<sup>2</sup></i>, a coherent sum.",
-    "<i>(1)/(3)Σ<sub>i=+,0,-</sub>|</i>⟨<i>χ|A|iS</i>⟩<i>|<sup>2</sup></i>.",
-    "<i>(1)/(3)|Σ<sub>i</sub></i>⟨<i>χ|A|iS</i>⟩<i>|</i>, without squaring.",
-    "<i>Σ<sub>i</sub>|</i>⟨<i>χ|A|iS</i>⟩<i>|<sup>2</sup></i>, omitting the classical weights."
+    "<span class=\"fl-inline\">\\left|\\tfrac1{\\sqrt3}\\sum_i\\langle\\chi|A|iS\\rangle\\right|^2</span>, a coherent sum.",
+    "<span class=\"fl-inline\">\\tfrac13\\sum_{i=+,0,-}|\\langle\\chi|A|iS\\rangle|^2</span>.",
+    "<span class=\"fl-inline\">\\tfrac13\\left|\\sum_i\\langle\\chi|A|iS\\rangle\\right|</span>, without squaring.",
+    "<span class=\"fl-inline\">\\sum_i|\\langle\\chi|A|iS\\rangle|^2</span>, omitting the classical weights."
    ],
    "section": "8"
   },
