@@ -149,66 +149,72 @@ Feynman.add('3-03', 'practice', {
    "page": 8,
    "prompt": "<p>A crystal produces one-particle counts at sharp reciprocal-lattice directions even though no atom is tagged. Which amplitude account explains the peaks?</p>",
    "choices": [
-    "Add the intensities from all atoms independently; reciprocal peaks then appear without any intersite phase relation, for this experiment's declared coherent alternatives.",
-    "Write <i>A(</i> <b><i>q</i></b> <i>)=L(</i> <b><i>q</i></b> <i>)F(</i> <b><i>q</i></b> <i>)</i>; the lattice factor aligns at reciprocal vectors while the basis factor sets peak strength.",
-    "Each sharp count identifies one atom, and repeating that tagged route constructs the Bragg distribution, within the approximation named in the question.",
-    "Peak directions are fixed only by absorption strength and remain unchanged when wavelength or lattice spacing changes, for the complete recorded event in this run."
-   ]
+    "One tagged atom directs every particle into a fixed detector pixel.",
+    "Amplitudes from repeated cells align at reciprocal vectors, with strength set by the unit-cell amplitude.",
+    "Only the intensities of independent cells are added.",
+    "Every scattering angle has the same relative phase between cells."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>Which factorization separates the sum over lattice translations from the basis structure factor inside one unit cell?</p>",
+   "prompt": "<p>Define <span class=\"fl-inline\">L=\\sum_n e^{-i\\mathbf q\\cdot\\mathbf R_n}</span> for the translations and <span class=\"fl-inline\">F=\\sum_s f_s e^{-i\\mathbf q\\cdot\\mathbf r_s}</span> for identical unit cells. What is the total single-scattering amplitude?</p>",
    "choices": [
-    "For Scattering from a crystal, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition, within the approximation named in the question.",
-    "Treat every relative phase in Scattering from a crystal as one unobservable global phase and delete all cross terms from the prediction, for the complete recorded event in this run.",
-    "<i>A(</i> <b><i>q</i></b> <i>)=Σ<sub>n,s</sub>f<sub>s</sub>(</i> <b><i>q</i></b> <i>)</i><span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot(\\mathbf{R}_n +\\mathbf{r}_s)}</span><i>=L(</i> <b><i>q</i></b> <i>)F(</i> <b><i>q</i></b> <i>), I(</i> <b><i>q</i></b> <i>) ∝ |A(</i> <b><i>q</i></b> <i>)|<sup>2</sup></i>",
-    "Replace the prepared Scattering from a crystal state by simultaneous sharp classical values for every quantity, regardless of the apparatus, under the stated preparation and detector settings."
-   ]
+    "<span class=\"fl-inline\">L+F</span>",
+    "<span class=\"fl-inline\">|L|^2|F|^2</span>",
+    "<span class=\"fl-inline\">LF</span>",
+    "<span class=\"fl-inline\">LF^*</span> for every basis"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 8,
-   "prompt": "<p>A one-dimensional chain has <i>N</i> equally spaced scatterers. Which finite geometric-sum argument predicts peak height and width?</p>",
+   "prompt": "<p>A chain contains <span class=\"fl-inline\">N&gt;1</span> equal coherent scatterers of spacing <span class=\"fl-inline\">a</span>. In units of one scatterer’s intensity, what are the peak height and the distance in wave number from its center to its first zero?</p>",
    "choices": [
-    "<i>L<sub>N</sub>=e<sup>−i(N-1)qa/2</sup>sin(Nqa/2)/sin(qa/2)</i>; peaks have amplitude <i>N</i>, intensity <i>N<sup>2</sup></i>, and first-zero width <i>2π/(Na)</i>.",
-    "Add site intensities to get peak intensity proportional to N and a width independent of the number of scatterers, for the complete recorded event in this run.",
-    "At <i>qa=2π m</i>, the sine ratio is <i>0/0</i>, so every reciprocal-lattice peak is absent, under the stated preparation and detector settings.",
-    "The peak width grows as <i>2π N/a</i>, because more coherent sites broaden the allowed momentum transfer, for this experiment's declared coherent alternatives."
-   ]
+    "<span class=\"fl-inline\">N^2,\\ 2\\pi/(Na)</span>",
+    "<span class=\"fl-inline\">N,\\ 2\\pi/(Na)</span>",
+    "<span class=\"fl-inline\">N^2,\\ 4\\pi/(Na)</span>",
+    "<span class=\"fl-inline\">N^2,\\ 2\\pi/a</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 9,
    "prompt": "<p>At a reciprocal vector, a two-atom basis has equal amplitudes with opposite phase. Which check explains a systematic absence?</p>",
    "choices": [
-    "The peak is absent because the Bravais lattice has no reciprocal vector there, even though the stem states that the vector is lattice allowed.",
-    "The two opposite-phase amplitudes contribute equal positive intensities, so the peak is twice the one-atom intensity, for this experiment's declared coherent alternatives.",
-    "The two basis contributions cancel in <i>F(</i> <b><i>G</i></b> <i>)=f+fe<sup>iπ</sup>=0</i>, so the lattice permits the reciprocal order but its structure factor extinguishes the peak.",
-    "The absence proves that both basis atoms are physically missing from every illuminated unit cell, within the approximation named in the question."
-   ]
+    "Equal sites always give twice the single-site amplitude.",
+    "The reciprocal vector must disappear from the lattice itself.",
+    "The unit-cell structure factor vanishes while the lattice sum is allowed.",
+    "An additional identical cell restores the missing peak."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Thermal displacements and spin-flip records make site alternatives partly or fully distinguishable. Which terms in the coherent lattice model require modification?</p>",
+   "prompt": "<p>A crystal has thermally displaced nuclei and scattering can leave a spin record at one site. How should the ideal coherent lattice sum be extended?</p>",
    "choices": [
-    "Treat the Scattering from a crystal formula as exact for every energy, coupling, environment, and detector even beyond this boundary: Multiple scattering, absorption, inelastic phonons, thermal motion, disorder, finite.",
-    "Multiple scattering, absorption, inelastic phonons, thermal motion, disorder, finite coherence, and spin-dependent scattering can invalidate the simple factorization or alter intensities, under the stated preparation and detector settings.",
-    "Attribute any failure of the Scattering from a crystal approximation to consciousness instead of modelling the omitted physical coupling, within the approximation named in the question.",
-    "Ignore normalization and detector response once a quantum-looking symbol appears in the Scattering from a crystal calculation, for the complete recorded event in this run."
-   ]
+    "Leave all phases unchanged and multiply by the temperature.",
+    "Include the displacement phases and weight interference terms by final-state overlaps.",
+    "Delete every single-site intensity whenever a spin flips.",
+    "Add a common phase to every site to represent all thermal and spin effects."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 9,
    "prompt": "<p>A neutron flips one particular nucleus, leaving orthogonal final crystal states for different sites. Why does the spin-flip background add differently from the no-flip Bragg amplitude?</p>",
    "choices": [
-    "Spin-flip events leave orthogonal site records, so their background is <i>Σ<sub>n</sub>|A<sub>n</sub>|<sup>2</sup></i>; no-flip events share one final crystal state and give the coherent Bragg term <i>|Σ<sub>n</sub>A<sub>n</sub>|<sup>2</sup></i>.",
-    "Both cases use the coherent absolute square because all nuclei have the same mass and occupy one crystal, within the approximation named in the question.",
-    "Both cases use a probability sum because a neutron must have scattered from one definite site in every trial, for the complete recorded event in this run.",
-    "Spin flip doubles every pairwise lattice cross term, so the diffuse background retains the same narrow Bragg peaks at greater intensity, under the stated preparation and detector settings."
-   ]
+    "Add the spin-flip probabilities, while a common no-flip final state allows a coherent sum of amplitudes.",
+    "Square the sum of site amplitudes in both channels because the neutron is identical.",
+    "Ignore spin flips because the detector records only the neutron.",
+    "Multiply all the spin-flip amplitudes to obtain the background."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",

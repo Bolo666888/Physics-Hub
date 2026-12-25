@@ -122,32 +122,62 @@ Feynman.add('3-03', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Coherent translation phases create sharp reciprocal-lattice selection, and the unit-cell sum can reinforce or extinguish an allowed peak. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>At a reciprocal vector <span class=\"fl-inline\">\\mathbf G</span>, every lattice translation satisfies <span class=\"fl-inline\">\\mathbf G\\cdot\\mathbf R_n=2\\pi m_n</span> with integer <span class=\"fl-inline\">m_n</span>. Thus all <span class=\"fl-inline\">N</span> unit cells contribute in phase. A single cell contributes <span class=\"fl-inline\">F(\\mathbf G)</span>, giving <span class=\"fl-inline\">\\mathcal A(\\mathbf G)=NF(\\mathbf G)</span>. The peak is enhanced unless the internal structure factor vanishes.</p>",
+  "other": {
+   "A": "<p>The experiment supplies no site record. The directions reflect the periodicity of many cells.</p>",
+   "C": "<p>Adding intensities alone eliminates the dependence on the relative phases of distinct cells.</p>",
+   "D": "<p>Phase increments depend on momentum transfer and align only at selected directions in the ideal periodic model.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Factor the sum into a lattice factor <i>L=Σ<sub>n</sub></i><span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot\\mathbf{R}_n}</span> and a basis structure factor <i>F=Σ<sub>s</sub>f<sub>s</sub></i><span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot\\mathbf{r}_s}</span>. Translational periodicity makes the lattice phasors align when <b><i>q</i></b> <i>=</i> <b><i>G</i></b>, a reciprocal-lattice vector. At those transfers, the amplitude grows roughly with the number of coherent cells and the local peak intensity roughly with its square. The basis factor can reinforce or cancel a permitted lattice peak. Finite size replaces ideal delta peaks by narrow functions whose widths scale inversely with crystal dimensions. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>A scatterer at <span class=\"fl-inline\">\\mathbf R_n+\\mathbf r_s</span> contributes <span class=\"fl-inline\">f_s e^{-i\\mathbf q\\cdot\\mathbf R_n}e^{-i\\mathbf q\\cdot\\mathbf r_s}</span>. For identical repeated cells the two sums separate.</p><span class=\"fl-display\">\\mathcal A=\\left(\\sum_n e^{-i\\mathbf q\\cdot\\mathbf R_n}\\right)\\left(\\sum_s f_s e^{-i\\mathbf q\\cdot\\mathbf r_s}\\right).</span><p>The first factor is the lattice sum <span class=\"fl-inline\">L</span> and the second is the basis factor <span class=\"fl-inline\">F</span>. The intensity is proportional to <span class=\"fl-inline\">|L|^2|F|^2</span>.</p>",
+  "other": {
+   "A": "<p>Each cell contains all basis sites. Adding the factors separately would miss the combinations of site and cell.</p>",
+   "B": "<p>This is proportional to the intensity. The requested complex amplitude still carries phase.</p>",
+   "D": "<p>Conjugating the basis reverses its phases and generally changes the complex scattering amplitude.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The finite geometric sum has a removable reciprocal-point limit and numerator zeros whose spacing is inversely proportional to the coherent chain length. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>Summing the terms <span class=\"fl-inline\">e^{-inqa}</span> for <span class=\"fl-inline\">n=0,\\ldots,N-1</span> gives</p><span class=\"fl-display\">L_N=e^{-i(N-1)qa/2}\\frac{\\sin(Nqa/2)}{\\sin(qa/2)}.</span><p>At a reciprocal peak the original sum has magnitude <span class=\"fl-inline\">N</span>. The intensity factor is <span class=\"fl-inline\">N^2</span>. The nearest numerator zero lies <span class=\"fl-inline\">2\\pi/(Na)</span> from the peak on either side, so the full zero-to-zero width is <span class=\"fl-inline\">4\\pi/(Na)</span>.</p>",
+  "other": {
+   "B": "<p><span class=\"fl-inline\">N</span> is the peak amplitude factor. Intensity is its squared magnitude.</p>",
+   "C": "<p>This is the separation of the zeros on opposite sides, twice the requested distance.</p>",
+   "D": "<p>This is the distance between adjacent lattice peaks, independent of chain length.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 14,
-  "why": "<p>A systematic absence can result from destructive interference inside the unit cell, not from a missing reciprocal-lattice point. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>At the stated reciprocal vector the lattice sum is large, but the two sites in each unit cell contribute <span class=\"fl-inline\">F=f+fe^{i\\pi}=0</span>. Hence <span class=\"fl-inline\">LF=0</span> for any number of repeated cells. This is a basis extinction even though the lattice phase condition is satisfied.</p>",
+  "other": {
+   "A": "<p>Doubling would require equal phases as well as equal magnitudes.</p>",
+   "B": "<p>The set of reciprocal vectors is fixed by translations. A zero of the basis factor leaves that set intact.</p>",
+   "D": "<p>Each new cell contributes the same internal cancellation.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The model was derived under stated assumptions and stops at this boundary: Multiple scattering, absorption, inelastic phonons, thermal motion, disorder, finite coherence, and spin-dependent scattering can invalidate the simple factorization or alter intensities. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>A displacement <span class=\"fl-inline\">\\mathbf u_n</span> adds a phase <span class=\"fl-inline\">e^{-i\\mathbf q\\cdot\\mathbf u_n}</span> to a site contribution. If different scattering sites also leave crystal states <span class=\"fl-inline\">|D_n\\rangle</span>, the intensity for fixed displacements becomes</p><span class=\"fl-display\">I\\propto\\sum_{m,n} A_m^* A_n\\langle D_m|D_n\\rangle.</span><p>Average over the displacement distribution as appropriate. Thermal phase variation and an orthogonal spin record can each suppress a cross term by different mechanisms.</p>",
+  "other": {
+   "A": "<p>Thermal displacements change relative phases and need not scale every intensity identically.</p>",
+   "C": "<p>A normalized record has unit self-overlap. Its individual scattering probability remains in the diagonal sum.</p>",
+   "D": "<p>A common phase cancels from every intensity and cannot represent loss of coherence.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The addition rule follows from distinguishability of the complete neutron-plus-crystal outcomes, not from whether an experimenter reads the nucleus label. In this item, that rule applies to Scattering from a crystal because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A one-site crystal has no sharp lattice selection. Increasing coherent cell count sharpens peaks. Translating the entire crystal multiplies amplitude by one phase and changes no intensity. At <b><i>q</i></b> <i>=0</i>, identical positive scattering strengths add constructively. Momentum and energy conservation must hold for elastic scattering.</p>"
+  "why": "<p>The final state is <span class=\"fl-inline\">\\sum_n A_n|D_n\\rangle</span>, where <span class=\"fl-inline\">|D_n\\rangle</span> labels the nucleus that flipped. Orthogonality removes terms with <span class=\"fl-inline\">m\\ne n</span> in the squared norm. For equal in-phase amplitudes <span class=\"fl-inline\">A</span>, the marked intensity is <span class=\"fl-inline\">N|A|^2</span> and the unmarked one is <span class=\"fl-inline\">N^2|A|^2</span>.</p>",
+  "other": {
+   "B": "<p>Identical neutron outcomes do not erase orthogonal final states of the crystal.</p>",
+   "C": "<p>Unobserved crystal states must be included when summing possible final outcomes.</p>",
+   "D": "<p>The neutron flips one site in this example. The different possible sites are alternative outcomes.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "C",
