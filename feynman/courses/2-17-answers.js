@@ -162,91 +162,91 @@ Feynman.add('2-17', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Magnetic force supplies transverse rate of momentum change. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>The momentum direction turns at rate <span class=\"fl-inline\">v/r</span>. Its transverse rate of change is therefore <span class=\"fl-inline\">pv/r</span>, even when the momentum magnitude is relativistic. Equating it to the magnetic bending force gives</p><span class=\"fl-display\">\\frac{pv}{r}=|q|vB_{\\rm orbit},\\qquad p=|q|rB_{\\rm orbit}.</span><p>Here <span class=\"fl-inline\">p=\\gamma mv</span> and <span class=\"fl-inline\">B_{\\rm orbit}</span> is the local field magnitude.</p>",
   "other": {
-   "A": "<p>Relativistic momentum is permitted and preferred at high energy. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>An extra radius gives wrong dimensions. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Radius scaling is inverted. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Relativistic momentum is permitted and preferred at high energy.</p>",
+   "B": "<p>An extra radius gives wrong dimensions.</p>",
+   "C": "<p>Radius scaling is inverted.</p>"
   }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 14,
-  "why": "<p>This makes acceleration and bending grow in the ratio needed for fixed radius. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>In a fixed-radius betatron with negligible losses, the increasing momentum magnitude must satisfy both the bending and accelerating conditions. For an increasing field in the accelerating orientation,</p><span class=\"fl-display\">|q|r\\,\\Delta B_{\\rm orbit}=\\frac{|q|r}{2}\\Delta B_{\\rm av}.</span><p>Canceling the common factors gives <span class=\"fl-inline\">\\Delta B_{\\rm av}=2\\Delta B_{\\rm orbit}</span>. The condition concerns changes, allowing an initial offset.</p>",
   "other": {
-   "A": "<p>The stated relationship is reversed. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>A shaped radial profile is required. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Then there is neither acceleration nor bending. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>The accelerating field depends on half the rate of change of the enclosed average. That average must change twice as fast as the orbit field.</p>",
+   "B": "<p>A shaped radial profile is required.</p>",
+   "C": "<p>Zero fields cannot bend and accelerate a moving charge on the prescribed orbit.</p>"
   }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Energy loss can compete with induced-field energy gain. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Even at constant speed the electron changes direction, so it accelerates and radiates. At fixed bending radius the radiated power rises rapidly with energy. When radiation losses per turn approach the electrical work supplied per turn, the net energy gain approaches zero.</p>",
   "other": {
-   "A": "<p>Their charge remains. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>The law remains; radiation adds another energy channel. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Magnetic force remains perpendicular to velocity. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Their charge remains.</p>",
+   "C": "<p>The law remains; radiation adds another energy channel.</p>",
+   "D": "<p>Magnetic force remains perpendicular to velocity.</p>"
   }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Crossed static electric and magnetic fields can store angular momentum before matter moves. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Initially stationary matter can coexist with nonzero electromagnetic momentum density <span class=\"fl-inline\">\\mathbf g=\\epsilon_0\\mathbf E\\times\\mathbf B</span>. In the charged-disk geometry this density can circulate around the axis. Its moment gives</p><span class=\"fl-display\">\\mathbf L_{\\rm field}=\\int\\mathbf r\\times\\mathbf g\\,dV.</span><p>Ignoring that initial contribution leaves the subsequent mechanical rotation unexplained.</p>",
   "other": {
-   "B": "<p>Charge is already included. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Mass affects final speed but not the missing inventory. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>No such object is needed. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Charge is already included.</p>",
+   "C": "<p>Mass affects final speed but not the missing inventory.</p>",
+   "D": "<p>No such object is needed.</p>"
   }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Its moment about an origin contributes field angular momentum. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>In vacuum the field momentum per volume is the Poynting vector divided by <span class=\"fl-inline\">c^2</span>. Using <span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span> and <span class=\"fl-inline\">\\mu_0\\epsilon_0 c^2=1</span> gives</p><span class=\"fl-display\">\\mathbf g=\\frac{\\mathbf S}{c^2}=\\epsilon_0\\mathbf E\\times\\mathbf B.</span><p>The vector points in the direction of energy flow.</p>",
   "other": {
-   "A": "<p>The dot product is scalar and not momentum density. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>This vanishes without monopoles and is not momentum. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>The fields have different units and cannot simply be added. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>The dot product is scalar and not momentum density.</p>",
+   "C": "<p>This vanishes without monopoles and is not momentum.</p>",
+   "D": "<p>The fields have different units and cannot simply be added.</p>"
   }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Initial total angular momentum was not zero even if mechanical parts rested. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>A falling flux drives a tangential electric field. For charge <span class=\"fl-inline\">Q</span> carried around a circle of radius <span class=\"fl-inline\">R</span> linking the flux, the torque is</p><span class=\"fl-display\">\\tau_z=QR E_\\varphi=-\\frac{Q}{2\\pi}\\frac{d\\Phi_B}{dt}.</span><p>The mechanical angular momentum gained by matter is balanced by changes in field angular momentum and any transfer to sources or supports.</p>",
   "other": {
-   "A": "<p>Resistance dissipates energy but does not create total angular momentum. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>There is no exception. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>It is tangential and does torque the charges. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Resistance dissipates energy but does not create total angular momentum.</p>",
+   "B": "<p>There is no exception.</p>",
+   "C": "<p>The induced field is tangent to the charge orbit, so each tangential electric force has a lever arm about the rotation axis.</p>"
   }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The quasistatic local transfer can share conservation with outgoing fields. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>If the decay time approaches the time for light to traverse the apparatus, the field cannot adjust everywhere instantaneously. For a volume with no external torque the accounting becomes</p><span class=\"fl-display\">\\Delta\\mathbf L_{\\rm matter}+\\Delta\\mathbf L_{\\rm field}+\\mathbf L_{\\rm out}=0.</span><p>Outgoing radiation can carry part of the original angular momentum across the boundary.</p>",
   "other": {
-   "A": "<p>Faster flux change generally increases its magnitude. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Conservation still includes radiation. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Initial static fields are unchanged by later decay rate. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Faster flux change generally increases its magnitude.</p>",
+   "B": "<p>Conservation still includes radiation.</p>",
+   "D": "<p>Initial static fields are unchanged by later decay rate.</p>"
   }
  },
  "MCQ-24": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Emf is the negative time derivative of flux. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>In uniform rotation with sinusoidal linkage <span class=\"fl-inline\">\\lambda=\\lambda_0\\cos\\omega t</span>, the induced emf is <span class=\"fl-inline\">\\mathcal E=\\omega\\lambda_0\\sin\\omega t</span>. Flux crosses zero where the magnitude of its slope is largest, so those are the instants of peak emf.</p>",
   "other": {
-   "A": "<p>Its derivative is zero there. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Open circuit can have nonzero emf. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Stopping removes flux change. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Its derivative is zero there.</p>",
+   "B": "<p>Open circuit can have nonzero emf.</p>",
+   "C": "<p>Stopping removes flux change.</p>"
   }
  },
  "MCQ-25": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Differentiation of <i>NBScosω t</i> gives this amplitude. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Use the projected area of one turn, <span class=\"fl-inline\">S\\cos\\omega t</span>, for a coil starting with its normal along the field. With <span class=\"fl-inline\">N</span> linked turns,</p><span class=\"fl-display\">\\mathcal E=-\\frac d{dt}(NBS\\cos\\omega t)</span><span class=\"fl-display\">=NBS\\omega\\sin\\omega t.</span><p>The peak magnitude is <span class=\"fl-inline\">NBS\\omega</span> and does not depend on a load current.</p>",
   "other": {
-   "A": "<p>That is a torque-related factor containing current, not open-circuit emf. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Faster rotation increases emf. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Area scaling and units are wrong. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>That is a torque-related factor containing current, not open-circuit emf.</p>",
+   "B": "<p>Faster rotation increases emf.</p>",
+   "D": "<p>Area scaling and units are wrong.</p>"
   }
  },
  "MCQ-26": {

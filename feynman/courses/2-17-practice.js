@@ -195,13 +195,14 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>What local relation holds for a relativistic charged particle in a circular orbit perpendicular to <i>B</i>?</p>",
+   "prompt": "<p>What relation holds for the kinetic momentum magnitude <span class=\"fl-inline\">p</span> of a relativistic particle on a circular orbit of radius <span class=\"fl-inline\">r</span> bent by a perpendicular magnetic field of magnitude <span class=\"fl-inline\">B_{\\rm orbit}</span>?</p>",
    "choices": [
-    "<i>p=mv</i> must always be used nonrelativistically.",
-    "<i>p=qBr<sup>2</sup></i>",
-    "<i>p=|q|B<sub>orbit</sub>/r</i>",
-    "<i>p=|q|rB<sub>orbit</sub></i>"
-   ]
+    "<span class=\"fl-inline\">p=mv</span> at all speeds",
+    "<span class=\"fl-inline\">p=qB_{\\rm orbit}r^2</span>",
+    "<span class=\"fl-inline\">p=|q|B_{\\rm orbit}/r</span>",
+    "<span class=\"fl-inline\">p=|q|rB_{\\rm orbit}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -212,7 +213,8 @@ Feynman.add('2-17', 'practice', {
     "Average and orbit fields are always identical.",
     "Both fields must be zero.",
     "Average enclosed field change is twice the orbit-field change."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -223,7 +225,8 @@ Feynman.add('2-17', 'practice', {
     "Accelerated transverse motion radiates increasing power.",
     "Faraday's law changes sign at high energy.",
     "Magnetic field begins doing longitudinal work."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -234,18 +237,20 @@ Feynman.add('2-17', 'practice', {
     "Electric charge conservation.",
     "The definition of mass.",
     "A second time coordinate."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
    "page": 10,
    "prompt": "<p>What is electromagnetic momentum density in vacuum?</p>",
    "choices": [
-    "<i>ε<sub>0</sub></i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>",
-    "<i>ε<sub>0</sub></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
-    "∇ <i>·</i> <b><i>B</i></b>",
-    "<b><i>E</i></b> <i>+</i> <b><i>B</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\epsilon_0\\mathbf E\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\epsilon_0\\mathbf E\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf E+\\mathbf B</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
@@ -256,7 +261,8 @@ Feynman.add('2-17', 'practice', {
     "Angular momentum conservation has an exception for magnets.",
     "The induced electric field has no torque.",
     "Field angular momentum decreases and transfers to matter and sources."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
@@ -267,29 +273,32 @@ Feynman.add('2-17', 'practice', {
     "Conservation stops applying.",
     "Radiation and exported angular momentum may become more important.",
     "The initial field angular momentum never existed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 10,
-   "prompt": "<p>For a rotating-coil generator, when is emf magnitude maximum?</p>",
+   "prompt": "<p>For an ideal rotating coil with sinusoidal flux linkage, when does the induced emf reach its largest magnitude?</p>",
    "choices": [
     "When flux is at a maximum.",
     "Whenever current is zero, regardless of angle.",
     "Only when the coil stops.",
     "When magnetic flux crosses zero most rapidly."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>What is the peak emf of an <i>N</i>-turn coil of area <i>S</i> rotating at <i>ω</i> in <i>B</i>?</p>",
+   "prompt": "<p>An <span class=\"fl-inline\">N</span>-turn coil of area <span class=\"fl-inline\">S</span> rotates at angular speed <span class=\"fl-inline\">\\omega</span> about an in-plane axis perpendicular to a uniform field of magnitude <span class=\"fl-inline\">B</span>. What is its peak emf?</p>",
    "choices": [
-    "<i>NISB</i>",
-    "<i>NBS/ω</i>",
-    "<i>NBSω</i>",
-    "<i>NBω/S</i>"
-   ]
+    "<span class=\"fl-inline\">NISB</span>",
+    "<span class=\"fl-inline\">NBS/\\omega</span>",
+    "<span class=\"fl-inline\">NBS\\omega</span>",
+    "<span class=\"fl-inline\">NB\\omega/S</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
