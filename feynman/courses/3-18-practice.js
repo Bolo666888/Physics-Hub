@@ -688,25 +688,29 @@ Feynman.add('3-18', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Two-spin-half coupling",
-   "prompt": "<p>Two spin-one-half subsystems are coupled.</p><p><b>(a) (3 points)</b> Construct triplet states.</p><p><b>(b) (3 points)</b> Construct the singlet.</p><p><b>(c) (3 points)</b> Verify orthogonality.</p><p><b>(d) (3 points)</b> Impose identical-fermion exchange.</p>"
+   "prompt": "<p>Two spin-one-half subsystems are coupled.</p><p><b>(a) (3 points)</b> Construct triplet states.</p><p><b>(b) (3 points)</b> Construct the singlet.</p><p><b>(c) (3 points)</b> Verify orthogonality.</p><p><b>(d) (3 points)</b> Impose identical-fermion exchange.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "One plus one-half coupling",
-   "prompt": "<p>A spin-one system couples to spin one-half.</p><p><b>(a) (3 points)</b> List allowed totals.</p><p><b>(b) (3 points)</b> Generate the stretched multiplet.</p><p><b>(c) (3 points)</b> Find the orthogonal <i>M=1/2</i> sector qualitatively.</p><p><b>(d) (3 points)</b> Check dimensions.</p>"
+   "prompt": "<p>A spin-one system couples to spin one-half.</p><p><b>(a) (3 points)</b> List allowed totals.</p><p><b>(b) (3 points)</b> Generate the stretched multiplet.</p><p><b>(c) (3 points)</b> Find the orthogonal <i>M=1/2</i> sector qualitatively.</p><p><b>(d) (3 points)</b> Check dimensions.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Clebsch-Gordan convention",
-   "prompt": "<p>Two references give opposite signs for one coupled state.</p><p><b>(a) (3 points)</b> Identify conventional freedom.</p><p><b>(b) (3 points)</b> State invariant quantities.</p><p><b>(c) (3 points)</b> Check ladder consistency.</p><p><b>(d) (3 points)</b> Describe when a sign becomes measurable.</p>"
+   "prompt": "<p>Two references give opposite signs for one coupled state.</p><p><b>(a) (3 points)</b> Identify conventional freedom.</p><p><b>(b) (3 points)</b> State invariant quantities.</p><p><b>(c) (3 points)</b> Check ladder consistency.</p><p><b>(d) (3 points)</b> Describe when a sign becomes measurable.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Symmetric-spinor state",
-   "prompt": "<p>Construct <i>|j=2,m=0</i>⟩ from abstract spin halves.</p><p><b>(a) (3 points)</b> Find <i>r,s</i>.</p><p><b>(b) (3 points)</b> Count placements.</p><p><b>(c) (3 points)</b> Normalize the symmetric sum.</p><p><b>(d) (3 points)</b> Clarify physical meaning.</p>"
+   "prompt": "<p>Construct <i>|j=2,m=0</i>⟩ from abstract spin halves.</p><p><b>(a) (3 points)</b> Find <i>r,s</i>.</p><p><b>(b) (3 points)</b> Count placements.</p><p><b>(c) (3 points)</b> Normalize the symmetric sum.</p><p><b>(d) (3 points)</b> Clarify physical meaning.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
