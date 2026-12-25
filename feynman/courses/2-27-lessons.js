@@ -26,16 +26,16 @@ Feynman.add('2-27', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Can a globally constant total violate local conservation?</p>",
+    "body": "<p><b>Question.</b> Can the total amount of a conserved quantity stay constant while a proposed model violates local conservation?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Equal distant loss and gain with no intervening flux preserves the total but violates the continuity equation.</p>"
+    "answer": "<p><b>Answer.</b> Yes. Imagine charge disappearing from one closed box and reappearing in a distant box at the same rate with no current through either surface. The combined charge is unchanged. For the first box alone the continuity equation requires</p><span class=\"fl-display\">\\frac{dQ_1}{dt}=-\\oint_{\\partial V_1}\\mathbf J\\cdot d\\mathbf a=0.</span><p>The proposed loss violates this equation. Checking the balance in each small region imposes a stronger test than adding up both boxes.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why does a positive outward flux lower the enclosed amount?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The outward normal makes <b><i>J</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>&gt;0</i>; the balance has a minus sign because the region loses what crosses outward.</p>"
+    "answer": "<p><b>Answer.</b> The surface normal points outward, so a positive <span class=\"fl-inline\">\\mathbf J\\cdot\\hat{\\mathbf n}</span> counts flow leaving the volume. For example, if <span class=\"fl-inline\">5\\,\\mathrm C</span> leave and <span class=\"fl-inline\">2\\,\\mathrm C</span> enter during one second, the net outward flux averages <span class=\"fl-inline\">3\\,\\mathrm A</span>. The charge inside changes by <span class=\"fl-inline\">-3\\,\\mathrm C</span>. The minus sign converts net outflow into accumulation.</p>"
    }
   ]
  },
@@ -66,16 +66,16 @@ Feynman.add('2-27', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> What sign has <b><i>J</i></b> <i>·</i> <b><i>E</i></b> in an ordinary resistor?</p>",
+    "body": "<p><b>Question.</b> What sign does <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span> have in an ordinary Ohmic resistor carrying current?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It is positive, meaning the field loses energy while matter gains heat.</p>"
+    "answer": "<p><b>Answer.</b> With positive scalar conductivity <span class=\"fl-inline\">\\sigma</span>, the current density is <span class=\"fl-inline\">\\mathbf J=\\sigma\\mathbf E</span>, so</p><span class=\"fl-display\">\\mathbf J\\cdot\\mathbf E=\\sigma|\\mathbf E|^2&gt;0.</span><p>This is power delivered to matter per unit volume. In the electromagnetic energy balance the corresponding term has a minus sign because field energy is transferred to the resistor as heat.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why does magnetic force not appear in material power density?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Its cross-product force is perpendicular to particle velocity, so its dot product with velocity vanishes.</p>"
+    "answer": "<p><b>Answer.</b> For a carrier of charge <span class=\"fl-inline\">q</span>, the instantaneous magnetic power is</p><span class=\"fl-display\">P_B=q\\mathbf v\\cdot(\\mathbf v\\times\\mathbf B)=0.</span><p>The magnetic force can bend the trajectory, but its component along the velocity is zero. Summing the electric powers <span class=\"fl-inline\">q\\mathbf v\\cdot\\mathbf E</span> over the carriers per unit volume gives the remaining term <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span>.</p>"
    }
   ]
  },
@@ -106,16 +106,16 @@ Feynman.add('2-27', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> If <b><i>E</i></b> and <b><i>B</i></b> are parallel, what is <b><i>S</i></b>?</p>",
+    "body": "<p><b>Question.</b> If <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> are parallel in vacuum, what is <span class=\"fl-inline\">\\mathbf S</span>? Can the fields still store energy?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It is zero because the cross product vanishes, even though the local field energy density can be nonzero.</p>"
+    "answer": "<p><b>Answer.</b> Parallel vectors have zero cross product, so <span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0=\\mathbf 0</span>. The energy density instead uses squared magnitudes.</p><span class=\"fl-display\">u=\\frac{\\epsilon_0 E^2}{2}+\\frac{B^2}{2\\mu_0}.</span><p>It is positive whenever either field is nonzero. Stored energy and energy flowing across a surface are separate quantities.</p>"
    },
    {
     "body": "<p><b>Question.</b> Which Maxwell equations supply the two energy-density time derivatives?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Ampere-Maxwell supplies the electric term and Faraday's law converts the remaining curl term into the magnetic derivative.</p>"
+    "answer": "<p><b>Answer.</b> Dot the Ampère–Maxwell law with <span class=\"fl-inline\">\\mathbf E/\\mu_0</span>. The displacement-current term contains the electric contribution</p><span class=\"fl-display\">\\epsilon_0\\mathbf E\\cdot\\partial_t\\mathbf E=\\partial_t(\\epsilon_0 E^2/2).</span><p>The divergence identity for <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> also introduces <span class=\"fl-inline\">\\mathbf B\\cdot(\\nabla\\times\\mathbf E)</span>. Use Faraday's law to replace the curl by <span class=\"fl-inline\">-\\partial_t\\mathbf B</span>. After collecting terms, the magnetic contribution to the energy derivative is <span class=\"fl-inline\">\\partial_t(B^2/(2\\mu_0))</span>. The factors of one half follow from differentiating a square.</p>"
    }
   ]
  },
