@@ -162,91 +162,91 @@ Feynman.add('2-25', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Raising a spatial index introduces minus signs. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Begin with the coordinate derivative <span class=\"fl-inline\">\\partial_\\mu=(c^{-1}\\partial_t,\\nabla)</span>. Raising the index with <span class=\"fl-inline\">\\eta^{\\mu\\nu}</span> preserves the time entry and multiplies each of the three spatial entries by <span class=\"fl-inline\">-1</span>.</p>",
   "other": {
-   "A": "<p>The time derivative is essential. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>That is the lower-index form in this convention. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The units and component placement are wrong. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>The time derivative is essential.</p>",
+   "C": "<p>That is the lower-index form in this convention.</p>",
+   "D": "<p>The units and component placement are wrong.</p>"
   }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Expansion gives <i>∂<sub>t</sub>ρ+</i> ∇ <i>·</i> <b><i>J</i></b> <i>=0</i>. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Expanding the contraction gives the differential continuity equation. A region with positive net outward current loses charge at the corresponding rate.</p><span class=\"fl-display\">\\partial_\\mu J^\\mu=\\partial_t\\rho+\\nabla\\cdot\\mathbf J=0</span>",
   "other": {
-   "A": "<p>That condition applies to four-potential. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Continuity contains first derivatives of the source. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>A conserved current may have nonzero density. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>That condition applies to four-potential.</p>",
+   "B": "<p>Continuity contains first derivatives of the source.</p>",
+   "D": "<p>A conserved current may have nonzero density.</p>"
   }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The factor <i>1/c</i> in the derivative cancels the <i>c</i> in <i>J<sup>0</sup></i>. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>The time coordinate is <span class=\"fl-inline\">ct</span>. Differentiating the time component of the current therefore divides the time derivative by <span class=\"fl-inline\">c</span>, canceling the factor carried by the density.</p><span class=\"fl-display\">\\partial_0J^0=\\frac1c\\partial_t(c\\rho)=\\partial_t\\rho</span>",
   "other": {
-   "A": "<p>Two unnecessary factors of <i>c</i> were introduced. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>A derivative is missing. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>That is a spatial gradient, not the time contraction. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Two unnecessary factors of <i>c</i> were introduced.</p>",
+   "B": "<p>A derivative is missing.</p>",
+   "C": "<p>That is a spatial gradient, not the time contraction.</p>"
   }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 14,
-  "why": "<p>It is the Lorentz contraction of two derivatives for <i>+---</i>. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Contract the lower-index gradient with its raised version. Both time derivatives bring a factor <span class=\"fl-inline\">1/c</span> and the spatial derivatives give the negative Laplacian.</p><span class=\"fl-display\">\\mathcal D=\\partial_\\mu\\partial^\\mu=\\frac1{c^2}\\partial_t^2-\\nabla^2</span>",
   "other": {
-   "A": "<p>The curl of a gradient vanishes and is not the wave operator. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>The operator must be second order. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The spatial sign is Euclidean. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>The curl of a gradient vanishes and is not the wave operator.</p>",
+   "C": "<p>The operator must be second order.</p>",
+   "D": "<p>The spatial sign is Euclidean.</p>"
   }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Both conventions are valid when source signs and contractions remain consistent. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>An overall sign change multiplies the entire wave equation by <span class=\"fl-inline\">-1</span>. If <span class=\"fl-inline\">\\mathcal D\\phi=\\rho/\\epsilon_0</span> and <span class=\"fl-inline\">\\mathcal D'=-\\mathcal D</span>, the same physical potential obeys <span class=\"fl-inline\">\\mathcal D'\\phi=-\\rho/\\epsilon_0</span>. The source sign must change with the operator.</p>",
   "other": {
-   "A": "<p>The spatial Laplacian is rotationally invariant. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Units do not determine the overall signature. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>A global convention change does not alter predictions. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>The spatial Laplacian is rotationally invariant.</p>",
+   "B": "<p>Units do not determine the overall signature.</p>",
+   "D": "<p>A global convention change does not alter predictions.</p>"
   }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Each derivative contributes its phase factor and the declared signs. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Each time derivative contributes <span class=\"fl-inline\">-i\\omega</span> and each spatial derivative contributes <span class=\"fl-inline\">ik_j</span>. The Laplacian therefore gives <span class=\"fl-inline\">-k^2</span> times the wave. Subtracting that Laplacian gives</p><span class=\"fl-display\">\\mathcal D\\psi=(k^2-\\omega^2/c^2)\\psi .</span><p>This vanishes when <span class=\"fl-inline\">\\omega^2=c^2k^2</span>.</p>",
   "other": {
-   "B": "<p>It vanishes only on the vacuum dispersion relation. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>The spatial sign is wrong for this <i>D</i>. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The operator is second order. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>It vanishes only on the vacuum dispersion relation.</p>",
+   "C": "<p>The spatial sign is wrong for this <i>D</i>.</p>",
+   "D": "<p>The operator is second order.</p>"
   }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Covariant differential equations still admit many solutions. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Adding a free wave to a particular solution preserves the same linear sourced wave equation. Initial data and the incoming radiation condition determine which of these fields describes the experiment.</p>",
   "other": {
-   "A": "<p>The contraction makes that clear. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Units can be restored independently. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Transformation structure is precisely what the notation organizes. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>The contraction already identifies a scalar. Its value vanishes for the given conserved source.</p>",
+   "B": "<p>In SI, <span class=\"fl-inline\">c</span> has units of meters per second. Specifying those units cannot distinguish free radiation from the field due to the source.</p>",
+   "D": "<p>The transformation law relates descriptions of a chosen field in different frames. It leaves the initial wave content unspecified.</p>"
   }
  },
  "MCQ-24": {
   "answer": "D",
   "page": 16,
-  "why": "<p>All four components then have current-density-compatible units. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Multiplying <span class=\"fl-inline\">\\rho</span> in coulombs per cubic meter by <span class=\"fl-inline\">c</span> gives amperes per square meter, just like <span class=\"fl-inline\">\\mathbf J</span>. This choice also turns the four-divergence into the familiar charge balance.</p>",
   "other": {
-   "A": "<p>The components have different SI units. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>This has the wrong physical content and dimensions. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Moving or static charge density can be nonzero. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>The components have different SI units.</p>",
+   "B": "<p>This has the wrong physical content and dimensions.</p>",
+   "C": "<p>Moving or static charge density can be nonzero.</p>"
   }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The factor <i>1/c</i> aligns the SI units. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>The two terms in <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span> have equal units. Thus <span class=\"fl-inline\">\\mathbf A</span> has units of volt-seconds per meter, which are also the units of <span class=\"fl-inline\">\\phi/c</span>.</p>",
   "other": {
-   "B": "<p>The scaling is inverted. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>The components then have different units. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Electric field is not the spatial potential component. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>The scaling is inverted.</p>",
+   "C": "<p>The components then have different units.</p>",
+   "D": "<p>Electric field is not the spatial potential component.</p>"
   }
  },
  "MCQ-26": {

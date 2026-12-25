@@ -195,46 +195,50 @@ Feynman.add('2-25', 'practice', {
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which raised four-gradient matches signature <i>+---</i>?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">x^0=ct</span> and metric signature <span class=\"fl-inline\">(+,-,-,-)</span>, which expression gives the raised four-gradient?</p>",
    "choices": [
-    "<i>∂<sup>μ</sup>=(0,-</i> ∇ <i>)</i>",
-    "<i>∂<sup>μ</sup>=(c<sup>−1</sup>∂<sub>t</sub>,-</i> ∇ <i>)</i>",
-    "<i>∂<sup>μ</sup>=(c<sup>−1</sup>∂<sub>t</sub>,</i> ∇ <i>)</i>",
-    "<i>∂<sup>μ</sup>=(∂<sub>t</sub>,</i> ∇ <i>/c)</i>"
-   ]
+    "<span class=\"fl-inline\">\\partial^\\mu=(0,-\\nabla)</span>",
+    "<span class=\"fl-inline\">\\partial^\\mu=(c^{-1}\\partial_t,-\\nabla)</span>",
+    "<span class=\"fl-inline\">\\partial^\\mu=(c^{-1}\\partial_t,\\nabla)</span>",
+    "<span class=\"fl-inline\">\\partial^\\mu=(\\partial_t,\\nabla/c)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>What does <i>∂<sub>μ</sub> J<sup>μ</sup>=0</i> express?</p>",
+   "prompt": "<p>What physical law does <span class=\"fl-inline\">\\partial_\\mu J^\\mu=0</span> express for the four-current?</p>",
    "choices": [
     "The Lorenz gauge condition.",
     "The vacuum wave equation.",
     "Local charge conservation.",
     "Zero charge density in every frame."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>For <i>J<sup>μ</sup>=(cρ,</i> <b><i>J</i></b> <i>)</i>, what is the time term in <i>∂<sub>μ</sub> J<sup>μ</sup></i>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">J^\\mu=(c\\rho,\\mathbf J)</span> and <span class=\"fl-inline\">x^0=ct</span>, what is the time term in <span class=\"fl-inline\">\\partial_\\mu J^\\mu</span>?</p>",
    "choices": [
-    "<i>c<sup>2</sup>∂ρ/∂ t</i>",
-    "<i>ρ/c</i>",
-    "∇ <i>ρ</i>",
-    "<i>∂ρ/∂ t</i>"
-   ]
+    "<span class=\"fl-inline\">c^2\\partial_t\\rho</span>",
+    "<span class=\"fl-inline\">\\rho/c</span>",
+    "<span class=\"fl-inline\">\\nabla\\rho</span>",
+    "<span class=\"fl-inline\">\\partial_t\\rho</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>What is the d'Alembertian in the convention used here?</p>",
+   "prompt": "<p>For signature <span class=\"fl-inline\">(+,-,-,-)</span>, which operator is the d'Alembertian <span class=\"fl-inline\">\\mathcal D=\\partial_\\mu\\partial^\\mu</span>?</p>",
    "choices": [
-    "<i>D=</i> ∇ <i>×</i> ∇",
-    "<i>D=c<sup>−2</sup>∂<sub>t</sub><sup>2</sup>-</i> ∇ <i><sup>2</sup></i>",
-    "<i>D=c<sup>−1</sup>∂<sub>t</sub>-</i> ∇",
-    "<i>D=c<sup>−2</sup>∂<sub>t</sub><sup>2</sup>+</i> ∇ <i><sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\mathcal D=\\nabla\\times\\nabla</span>",
+    "<span class=\"fl-inline\">\\mathcal D=c^{-2}\\partial_t^2-\\nabla^2</span>",
+    "<span class=\"fl-inline\">\\mathcal D=c^{-1}\\partial_t-\\nabla</span>",
+    "<span class=\"fl-inline\">\\mathcal D=c^{-2}\\partial_t^2+\\nabla^2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -245,51 +249,56 @@ Feynman.add('2-25', 'practice', {
     "Time has different units in the books.",
     "They define the operator or metric with opposite overall sign.",
     "One book must violate relativity."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>What is <i>D </i><span class=\"fl-inline\">e^{i(\\mathbf{k}\\cdot\\mathbf{x}-\\omega t)}</span>?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">\\psi=e^{i(\\mathbf k\\cdot\\mathbf x-\\omega t)}</span> and <span class=\"fl-inline\">k=|\\mathbf k|</span>. What is <span class=\"fl-inline\">\\mathcal D\\psi</span> for <span class=\"fl-inline\">\\mathcal D=c^{-2}\\partial_t^2-\\nabla^2</span>?</p>",
    "choices": [
-    "<i>(-ω<sup>2</sup>/c<sup>2</sup>+k<sup>2</sup>)</i><span class=\"fl-inline\">e^{i(\\mathbf{k}\\cdot\\mathbf{x}-\\omega t)}</span>",
+    "<span class=\"fl-inline\">(k^2-\\omega^2/c^2)\\psi</span>",
     "Zero for every frequency and wave number.",
-    "<i>(-ω<sup>2</sup>/c<sup>2</sup>-k<sup>2</sup>)e<sup>i(...)</sup></i>",
-    "<i>(ω/c+k)e<sup>i(...)</sup></i>"
-   ]
+    "<span class=\"fl-inline\">(-\\omega^2/c^2-k^2)\\psi</span>",
+    "<span class=\"fl-inline\">(\\omega/c+k)\\psi</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>What does four-dimensional notation not determine by itself?</p>",
+   "prompt": "<p>The covariant equation <span class=\"fl-inline\">\\mathcal D A^\\mu=\\mu_0J^\\mu</span> is given with SI conventions and a conserved source. Which further input is needed to select the physical solution?</p>",
    "choices": [
-    "Whether continuity is scalar.",
-    "The dimensions of <i>c</i>.",
+    "Whether <span class=\"fl-inline\">\\partial_\\mu J^\\mu</span> is a scalar.",
+    "The SI dimensions of <span class=\"fl-inline\">c</span>.",
     "Initial and boundary conditions selecting a physical solution.",
-    "How quantities transform."
-   ]
+    "The Lorentz transformation law for four-vectors."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
    "page": 10,
-   "prompt": "<p>Which is the SI-compatible four-current used here?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">x^0=ct</span>, which four-current gives the general SI continuity equation when contracted with <span class=\"fl-inline\">\\partial_\\mu</span>?</p>",
    "choices": [
-    "<i>J<sup>μ</sup>=(ρ,</i> <b><i>J</i></b> <i>)</i>",
-    "<i>J<sup>μ</sup>=(c,ρ</i> <b><i>J</i></b> <i>)</i>",
-    "<i>J<sup>μ</sup>=(0,</i> <b><i>J</i></b> <i>)</i> always",
-    "<i>J<sup>μ</sup>=(cρ,</i> <b><i>J</i></b> <i>)</i>"
-   ]
+    "<span class=\"fl-inline\">J^\\mu=(\\rho,\\mathbf J)</span>",
+    "<span class=\"fl-inline\">J^\\mu=(c,\\rho\\mathbf J)</span>",
+    "<span class=\"fl-inline\">J^\\mu=(0,\\mathbf J)</span> for every source",
+    "<span class=\"fl-inline\">J^\\mu=(c\\rho,\\mathbf J)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>Which is the four-potential convention used here?</p>",
+   "prompt": "<p>In SI with <span class=\"fl-inline\">x^0=ct</span>, which four-potential uses the scalar potential <span class=\"fl-inline\">\\phi</span> and vector potential <span class=\"fl-inline\">\\mathbf A</span> with common component units?</p>",
    "choices": [
-    "<i>A<sup>μ</sup>=(φ/c,</i> <b><i>A</i></b> <i>)</i>",
-    "<i>A<sup>μ</sup>=(cφ,</i> <b><i>A</i></b> <i>/c)</i>",
-    "<i>A<sup>μ</sup>=(φ,</i> <b><i>A</i></b> <i>)</i> in SI without qualification",
-    "<i>A<sup>μ</sup>=(φ,</i> <b><i>E</i></b> <i>)</i>"
-   ]
+    "<span class=\"fl-inline\">A^\\mu=(\\phi/c,\\mathbf A)</span>",
+    "<span class=\"fl-inline\">A^\\mu=(c\\phi,\\mathbf A/c)</span>",
+    "<span class=\"fl-inline\">A^\\mu=(\\phi,\\mathbf A)</span>",
+    "<span class=\"fl-inline\">A^\\mu=(\\phi,\\mathbf E)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
