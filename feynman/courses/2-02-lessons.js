@@ -201,33 +201,33 @@ Feynman.add('2-02', 'lessons', [
   "page": 13,
   "groups": [
    {
-    "body": "<p>Two first derivatives of a vector field have especially direct meanings. Divergence is scalar and measures signed net outflow from a vanishingly small box per volume. Curl is axial vector and measures signed circulation per area in the plane normal to its direction. A source-like field can have positive divergence, a sink negative divergence, and an incompressible flow zero divergence. Rigid rotation has nonzero curl even though material does not flow outward.</p><p>The central claim is <b>dotting nabla with a vector gives local source strength, while crossing nabla with a vector gives</b> <b>local circulation density</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is ∇ <i>·</i> <b><i>A</i></b> <i>=∂<sub>x</sub>A<sub>x</sub>+∂<sub>y</sub>A<sub>y</sub>+∂<sub>z</sub>A<sub>z</sub>,</i> ∇ <i>×</i> <b><i>A</i></b> <i>=(∂<sub>y</sub>A<sub>z</sub>-∂<sub>z</sub>A<sub>y</sub>)</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+(∂<sub>z</sub>A<sub>x</sub>-∂<sub>x</sub>A<sub>z</sub>)</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i>+(∂<sub>x</sub>A<sub>y</sub>-∂<sub>y</sub>A<sub>x</sub>)</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span><i>.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Release a tiny marked blob in a flowing liquid. Does its volume grow? Does it spin? Even if the two motions occur together, they can be measured independently. The <b>divergence</b> of the velocity field gives the fractional volume growth rate. Half its <b>curl</b> gives the local angular velocity of the rigid rotation part of the motion.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "What the dot and cross operations measure",
     "kind": "part",
-    "body": ""
+    "body": "<p>For a general smooth vector field <span class=\"fl-inline\">\\mathbf A</span>, the dot operation <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A</span> yields one scalar. The cross operation <span class=\"fl-inline\">\\nabla\\times\\mathbf A</span> yields an axial vector. Both have units of field divided by distance. They sample different entries in the array of component derivatives.</p>"
    },
    {
-    "body": "<p>The sum of like-coordinate component derivatives compares what leaves opposite faces of a tiny box. Positive ∇ <i>·</i> <b><i>A</i></b> means more field flux leaves than enters locally.</p>",
-    "heading": "Divergence"
+    "body": "<p>Through faces perpendicular to <span class=\"fl-inline\">x</span>, the leading difference in outward and inward flux is the change in <span class=\"fl-inline\">A_x</span> across the box multiplied by the face area. Divide by volume and shrink the box. The result is <span class=\"fl-inline\">\\partial_x A_x</span>. The other two face pairs give</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf A=\\partial_x A_x+\\partial_y A_y+\\partial_z A_z.</span><p>A positive result means net local outflow and a negative one means net inflow. In an incompressible flow the volume of each moving fluid element is constant, so the velocity divergence vanishes.</p>",
+    "heading": "Divergence from a small box"
    },
    {
-    "body": "<p>The curl component along a normal equals limiting circulation per area with right-hand orientation. Cross derivatives compare tangential field values on opposite sides of a small loop.</p>",
-    "heading": "Curl"
+    "body": "<p>Walk around a small rectangle in the <span class=\"fl-inline\">xy</span> plane counterclockwise as viewed from <span class=\"fl-inline\">+z</span>. The right and left edges sample the change of <span class=\"fl-inline\">A_y</span> with <span class=\"fl-inline\">x</span>. The bottom and top edges sample the opposite of the change of <span class=\"fl-inline\">A_x</span> with <span class=\"fl-inline\">y</span>. Dividing the circulation by area and taking the small-loop limit gives the <span class=\"fl-inline\">z</span> component of curl. Arrange the other two planes in cyclic order.</p><span class=\"fl-display\">\\begin{aligned}(\\nabla\\times\\mathbf A)_x&amp;=\\partial_y A_z-\\partial_z A_y,\\\\(\\nabla\\times\\mathbf A)_y&amp;=\\partial_z A_x-\\partial_x A_z,\\\\(\\nabla\\times\\mathbf A)_z&amp;=\\partial_x A_y-\\partial_y A_x.\\end{aligned}</span><p>The right-hand convention relates the direction around each loop to its positive normal. For fluid velocity, a small freely rotating paddle wheel probes the rotational part of this local motion.</p>",
+    "heading": "Curl from a small loop"
    },
    {
-    "body": "<p>Write all vector components as functions. For divergence, differentiate each component with respect to its matching coordinate and add. For curl, expand the determinant carefully and check cyclic signs. Interpret at the requested point: source or sink for divergence; axis and sense for curl. Verify output type-divergence scalar, curl vector-and units of field per length.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Begin with the requested output. Net outflow calls for derivatives of each component along its own axis. Rotation about <span class=\"fl-inline\">z</span> calls for the two cross derivatives in the <span class=\"fl-inline\">xy</span> plane. Include the minus sign, then repeat in cyclic order. For a spatially uniform field every derivative gives zero, even if the field itself is large.</p>",
+    "heading": "A component check",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> For <b><i>A</i></b> <i>=2x</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>-y</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i>+4z</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>, find divergence and curl.</p><p><b>Plan.</b> Differentiate matching components for divergence and cross components for curl.</p><p><b>Solution.</b> ∇ <i>·</i> <b><i>A</i></b> <i>=2-1+4=5</i>. All cross derivatives vanish, so ∇ <i>×</i> <b><i>A</i></b> <i>=</i> <b><i>0</i></b>.</p><p><b>Interpretation.</b> The field has uniform source strength but no local circulation density.</p><p><b>Check.</b> Both results are position independent because the field is linear with diagonal component dependence.</p>",
+    "body": "<p><b>Problem.</b> Find the divergence and curl of the linear field <span class=\"fl-inline\">\\mathbf A=(2x,-y,4z)</span>.</p><p><b>Solution.</b> Differentiate each component along its own axis to obtain the signed flux imbalance. The <span class=\"fl-inline\">y</span> direction contributes a contraction and the other two directions contribute expansion.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf A=2-1+4=5.</span><p>For the curl, every derivative is taken along a different axis from its component. Here those derivatives are all zero, so <span class=\"fl-inline\">\\nabla\\times\\mathbf A=\\mathbf0</span>. The field has uniform net source strength with no local circulation density.</p>",
     "heading": "Worked Example 9 - Source-like linear field",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For <b><i>v</i></b> <i>=</i> <b><i>Ω</i></b> <i>×</i> <b><i>r</i></b> with <b><i>Ω</i></b> <i>=Ω</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>, compute divergence and curl.</p><p><b>Plan.</b> Write <b><i>v</i></b> <i>=-Ω y</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+Ω x</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>.</p><p><b>Solution.</b> The divergence is zero. The curl is <i>2Ω</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>.</p><p><b>Interpretation.</b> Rigid rotation has no local expansion, yet a paddle wheel rotates with angular velocity <i>Ω</i>; curl is twice that angular velocity.</p><p><b>Check.</b> The result vanishes when <i>Ω=0</i> and has inverse-time units.</p>",
+    "body": "<p><b>Problem.</b> Let <span class=\"fl-inline\">\\mathbf v=\\boldsymbol\\Omega\\times\\mathbf r</span> with constant <span class=\"fl-inline\">\\boldsymbol\\Omega=\\Omega\\hat{\\mathbf z}</span>. Find the divergence and curl of this rigid rotation.</p><p><b>Solution.</b> Expand the cross product to obtain <span class=\"fl-inline\">\\mathbf v=(-\\Omega y,\\Omega x,0)</span>. Neither horizontal component varies along its own axis, so <span class=\"fl-inline\">\\nabla\\cdot\\mathbf v=0</span>. The two cross derivatives add in the curl.</p><span class=\"fl-display\">(\\nabla\\times\\mathbf v)_z=\\Omega-(-\\Omega)=2\\Omega.</span><p>The other components vanish. A small paddle wheel rotates with angular velocity <span class=\"fl-inline\">\\Omega\\hat{\\mathbf z}</span>, half the curl. A circle of radius <span class=\"fl-inline\">r</span> gives the same check. Its circulation is <span class=\"fl-inline\">2\\pi r(\\Omega r)</span>, and dividing by <span class=\"fl-inline\">\\pi r^2</span> gives <span class=\"fl-inline\">2\\Omega</span> with units of inverse time.</p>",
     "heading": "Worked Example 10 - Rigid rotation",
     "kind": "example"
    },
@@ -238,8 +238,8 @@ Feynman.add('2-02', 'lessons', [
     "answer": "<p><b>Answer.</b> Yes. Rigid rotation is the standard example: no net flow leaves a tiny volume, but there is definite local circulation.</p>"
    },
    {
-    "body": "<p>Divergence is not the derivative of vector magnitude, and curl is not merely whether drawn lines look curved. Both depend on specific component derivatives. A radial inverse-square field has straight field lines yet can have nontrivial divergence at its singular source.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-02T-15-13.webp\" alt=\"Divergence Source Sink · + · direction is tangent; density represents magnitude\"></button><figcaption>Tiny boxes distinguish positive divergence, negative divergence, and balanced through-flow.</figcaption></figure>",
-    "heading": "Misconception clinic",
+    "body": "<p>A circular flow with speed proportional to <span class=\"fl-inline\">1/r</span> has zero local curl away from its central axis, even though its streamlines are circles. A rigid rotation has circular streamlines too, but its speed grows with <span class=\"fl-inline\">r</span> and its curl is nonzero. The velocity differences across a small patch decide whether it spins. Similarly, a radial inverse-square field has zero divergence away from its singular source despite changing magnitude with radius.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-02T-15-13.webp\" alt=\"Divergence Source Sink · + · direction is tangent; density represents magnitude\"></button><figcaption>Tiny boxes distinguish positive divergence, negative divergence, and balanced through-flow.</figcaption></figure>",
+    "heading": "Curved streamlines can have zero curl",
     "kind": "alert"
    }
   ]
@@ -250,33 +250,33 @@ Feynman.add('2-02', 'lessons', [
   "page": 15,
   "groups": [
    {
-    "body": "<p>Heat conduction links a scalar field to a vector flux: thermal energy flows down temperature, so <b><i>h</i></b> <i>=-κ</i> ∇ <i>T</i> for an isotropic homogeneous material. Conservation then links divergence of that flux to the local rate of stored thermal energy. With volumetric heat capacity (<i>c<sub>V</sub></i>), the result is the diffusion equation. Curvature, not temperature alone, controls local time change: a hot point can initially stay unchanged if its nearby profile is exactly linear.</p><p>The central claim is <b>Fourier's downhill heat flow combined with local energy conservation yields the diffusion</b> <b>equation</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <b><i>h</i></b> <i>=-κ</i> ∇ <i>T, ∂ T/∂ t=D</i> ∇ <i><sup>2</sup>T, D=κ/c<sub>V</sub>.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>A rod can carry a steady heat current for hours while a thermometer halfway along it never changes. The thermometer responds to the difference between energy arriving and energy leaving. One spatial derivative gives the heat flux, and a second determines how the flux changes across a small region.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "How a temperature difference drives heat",
     "kind": "part",
-    "body": ""
+    "body": "<p>In an isotropic conductor with positive conductivity <span class=\"fl-inline\">\\kappa</span>, Fourier’s law is</p><span class=\"fl-display\">\\mathbf h=-\\kappa\\nabla T.</span><p>The gradient points toward warmer material. The minus sign makes heat flow toward cooler material. The conductivity converts a temperature slope in kelvins per metre to a flux in watts per square metre. This is an experimentally determined material law.</p>"
    },
    {
-    "body": "<p>Positive conductivity <i>κ</i> makes heat flow opposite the temperature gradient. This is a material relation, not a geometric identity.</p>",
-    "heading": "Constitutive law and minus sign"
+    "body": "<p>Let <span class=\"fl-inline\">c_V</span> be the heat capacity per unit volume. In a region with no heat sources, a net outward heat flux lowers stored energy. The local balance is</p><span class=\"fl-display\">c_V\\partial_tT=-\\nabla\\cdot\\mathbf h=\\nabla\\cdot(\\kappa\\nabla T).</span><p>For constant conductivity divide by <span class=\"fl-inline\">c_V</span> and use <span class=\"fl-inline\">\\nabla\\cdot\\nabla T=\\nabla^2T</span>. The result is the heat equation.</p><span class=\"fl-display\">\\partial_tT=D\\nabla^2T,\\qquad D=\\frac{\\kappa}{c_V}.</span><p>The diffusivity <span class=\"fl-inline\">D</span> has units of area per time. If conductivity varies, the divergence must act on that variation as well.</p>",
+    "heading": "How a flux difference changes temperature"
    },
    {
-    "body": "<p>Energy balance gives <i>c<sub>V</sub>∂<sub>t</sub>T=-</i> ∇ <i>·</i> <b><i>h</i></b>. Substituting Fourier's law gives <i>∂<sub>t</sub>T=D</i> ∇ <i><sup>2</sup>T</i>. A local maximum has negative Laplacian and cools.</p>",
-    "heading": "Conservation and curvature"
+    "body": "<p>In one dimension a straight temperature profile has constant slope and zero second derivative. Heat passes through with no local storage. At a rounded maximum the slope vanishes at the center, yet heat leaves on both sides and the peak cools. At a rounded minimum the opposite happens. A perfectly flat maximum can have zero second derivative at the peak, so its instantaneous cooling rate there can be zero.</p>",
+    "heading": "Curvature and temperature change"
    },
    {
-    "body": "<p>State the control volume and outward normal. Write storage rate equals minus outward heat flux plus any source. Insert the constitutive relation only after the conservation sign is secure. For constant material properties, simplify to <i>D</i> ∇ <i><sup>2</sup>T</i>. Test a local maximum, a local minimum, and a linear profile to verify the sign.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Differentiate in time once and in space twice. Check that the two sides agree for all points and times, including locations where the slope vanishes. Then apply the boundaries and the initial condition. In an insulated region without sources the total thermal energy must stay fixed even when the profile changes shape.</p>",
+    "heading": "Testing a proposed temperature history",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> In one dimension <i>T(x,0)=T<sub>0</sub>-Ax<sup>2</sup></i> near <i>x=0</i>, with <i>A&gt;0</i>. Find the initial rate at the origin.</p><p><b>Plan.</b> Use <i>∂<sub>t</sub>T=D∂<sub>x</sub><sup>2</sup>T</i>.</p><p><b>Solution.</b> The second derivative is <i>-2A</i>, so <i>∂<sub>t</sub>T(0,0)=-2DA</i>.</p><p><b>Interpretation.</b> The local maximum cools because more heat leaves than enters.</p><p><b>Check.</b> The sign reverses for a local minimum (<i>T<sub>0</sub></i>+<i>Ax<sup>2</sup></i>).</p>",
+    "body": "<p><b>Problem.</b> In one dimension a rod initially has <span class=\"fl-inline\">T(x,0)=T_0-Ax^2</span> near <span class=\"fl-inline\">x=0</span>, with <span class=\"fl-inline\">A&gt;0</span>. Find the initial rate of change at the center for diffusivity <span class=\"fl-inline\">D</span> and no sources.</p><p><b>Solution.</b> The initial slope is <span class=\"fl-inline\">-2Ax</span>. It vanishes at the center, so the flux at the very top of the peak is zero. To find the temperature change we need the second derivative, which is <span class=\"fl-inline\">-2A</span>.</p><span class=\"fl-display\">\\partial_t T(0,0)=D\\,\\partial_x^2T(0,0)=-2DA.</span><p>The peak cools because heat flows outward on either side. Replacing the minus sign by a plus gives an initial minimum with warming rate <span class=\"fl-inline\">+2DA</span>. A flat peak <span class=\"fl-inline\">T_0-Ax^4</span> instead has zero instantaneous rate at its center.</p>",
     "heading": "Worked Example 11 - Cooling at a local maximum",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Let <i>T(x,t)=T<sub>b</sub>+A(t)cos(kx)</i>. Find the amplitude equation and solution.</p><p><b>Plan.</b> Insert the separated form into the one-dimensional heat equation.</p><p><b>Solution.</b> Because <i>∂<sub>x</sub><sup>2</sup>T=-k<sup>2</sup>Acos(kx)</i>, matching coefficients gives <i>dA/dt=-Dk<sup>2</sup>A</i>, so <i>A=A<sub>0</sub></i><span class=\"fl-inline\">e^{-Dk^2t}</span>.</p><p><b>Interpretation.</b> Short wavelengths with large (k) decay fastest, explaining smoothing.</p><p><b>Check.</b> The decay time (1/(<i>Dk<sup>2</sup></i>)) has time units and is positive.</p>",
+    "body": "<p><b>Problem.</b> Let <span class=\"fl-inline\">T(x,t)=T_b+A(t)\\cos(kx)</span> in a rod of constant diffusivity <span class=\"fl-inline\">D</span>. Find the evolution of the amplitude under source-free diffusion.</p><p><b>Solution.</b> The time derivative is <span class=\"fl-inline\">A'(t)\\cos(kx)</span>. Differentiating twice with respect to position multiplies the cosine term by <span class=\"fl-inline\">-k^2</span> and removes the constant background. Match the coefficients of the same spatial pattern in the heat equation.</p><span class=\"fl-display\">\\frac{dA}{dt}=-Dk^2 A,\\qquad A(t)=A_0e^{-Dk^2t}.</span><p>The decay time is <span class=\"fl-inline\">1/(Dk^2)</span> for nonzero <span class=\"fl-inline\">k</span>. Halving the wavelength doubles <span class=\"fl-inline\">k</span> and cuts the decay time to a quarter. This is why fine temperature variations disappear first. A spatially constant offset has <span class=\"fl-inline\">k=0</span> and remains unchanged.</p>",
     "heading": "Worked Example 12 - Sinusoidal smoothing",
     "kind": "example"
    },
