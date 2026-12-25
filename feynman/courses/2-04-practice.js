@@ -369,106 +369,116 @@ Feynman.add('2-04', 'practice', {
     "Net charge enclosed by that surface.",
     "Only positive enclosed charge.",
     "Charge multiplied by the surface area."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>A student analyzing gauss integral law claims: 'All charge anywhere in the universe.' Which assessment is most precise?</p>",
+   "prompt": "<p>A closed surface encloses <span class=\"fl-inline\">+3q</span> and <span class=\"fl-inline\">-5q</span>. A third charge <span class=\"fl-inline\">+4q</span> is outside, with <span class=\"fl-inline\">q&gt;0</span>. What is the total outward electric flux in vacuum?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because the divergence theorem links the boundary flux to the volume source inside and preserves algebraic sign",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">2q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">8q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">-2q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">3q/\\epsilon_0</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What is the local source equation for electrostatic divergence?</p>",
+   "prompt": "<p>Which equation relates the divergence of the electric field to the local charge density in vacuum?</p>",
    "choices": [
-    "∇ <i>·</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>",
-    "∇ <i>×</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>",
-    "∇ <i>·</i> <b><i>E</i></b> <i>=0</i> even in charge",
-    "∇ <i>φ=ρ/ε<sub>0</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\rho/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span> even in a region of nonzero charge density",
+    "<span class=\"fl-inline\">\\nabla\\phi=\\rho/\\epsilon_0</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A student analyzing gauss differential law claims: ' ∇ <i>×</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>In a region with static field <span class=\"fl-inline\">\\mathbf E=a(x\\hat{\\mathbf x}+y\\hat{\\mathbf y}+z\\hat{\\mathbf z})</span>, where <span class=\"fl-inline\">a&gt;0</span>, what charge density is present?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because divergence measures local outward flux density and equals volume charge density divided by permittivity"
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">a\\epsilon_0</span>",
+    "<span class=\"fl-inline\">-3a\\epsilon_0</span>",
+    "<span class=\"fl-inline\">3a\\epsilon_0</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>When does Gauss' law most directly determine <i>E</i> algebraically?</p>",
+   "prompt": "<p>When does Gauss's law most directly determine the magnitude of the electric field algebraically?</p>",
    "choices": [
     "Whenever any closed surface can be drawn.",
     "When source symmetry fixes field direction and constancy on surface pieces.",
     "Only when no charge is enclosed.",
     "Only for conducting sources."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>A student analyzing use of symmetry claims: 'Whenever any closed surface can be drawn.' Which assessment is most precise?</p>",
+   "prompt": "<p>An isolated point charge <span class=\"fl-inline\">q&gt;0</span> is displaced from the center of a spherical Gaussian surface of radius <span class=\"fl-inline\">R</span> but stays inside. Which statement survives?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because the law is universal but extracting field magnitude requires symmetry control of the surface integral"
-   ]
+    "The field is everywhere normal to the sphere.",
+    "The field magnitude is <span class=\"fl-inline\">q/(4\\pi\\epsilon_0R^2)</span> everywhere on it.",
+    "The net flux decreases as the charge moves outward.",
+    "The net flux is fixed but the normal field varies across the sphere."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Away from a point charge, what is the divergence of its <i>1/r<sup>2</sup></i> field?</p>",
+   "prompt": "<p>Away from a point charge, what is the divergence of its radial inverse-square field in vacuum?</p>",
    "choices": [
-    "<i>q/ε<sub>0</sub></i> at every point",
+    "<span class=\"fl-inline\">q/\\epsilon_0</span> at every point",
     "Infinite throughout space.",
-    "Zero; the source is represented by a singular contribution at the charge.",
+    "Zero everywhere away from the singular source",
     "Equal to the field magnitude."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A student analyzing point-source divergence claims: '<i>q/ε<sub>0</sub></i> at every point' Which assessment is most precise?</p>",
+   "prompt": "<p>A single nonzero point charge <span class=\"fl-inline\">q</span> is at the origin. Two balls of the same small radius are used. The first excludes the charge and the second is centered on it. Which pair gives their outward fluxes?</p>",
    "choices": [
-    "The claim fails because any small volume excluding the charge encloses no source even though the field is nonzero",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">0,\\ q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">q/\\epsilon_0,\\ q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">0,\\ 0</span>",
+    "<span class=\"fl-inline\">q/\\epsilon_0,\\ 0</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>How does <i>E(r)</i> vary inside a uniformly charged solid sphere?</p>",
+   "prompt": "<p>How does the field magnitude vary inside a solid sphere with uniform nonzero volume charge density?</p>",
    "choices": [
-    "It varies as <i>1/r<sup>2</sup></i> down to the center.",
+    "It varies as <span class=\"fl-inline\">1/r^2</span> down to the center.",
     "It is constant throughout the interior.",
     "It is zero throughout because outer shells cancel.",
     "It grows linearly from zero at the center."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>A student analyzing uniform sphere interior claims: 'It varies as <i>1/r<sup>2</sup></i> down to the center.' Which assessment is most precise?</p>",
+   "prompt": "<p>A uniformly charged solid sphere has radius <span class=\"fl-inline\">R</span> and field magnitude <span class=\"fl-inline\">E_s</span> at its surface. What field magnitude occurs at <span class=\"fl-inline\">r=R/2</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because enclosed charge grows as <i>r<sup>3</sup></i> while Gaussian area grows as <i>r<sup>2</sup></i>",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">4E_s</span>",
+    "<span class=\"fl-inline\">E_s/2</span>",
+    "<span class=\"fl-inline\">E_s/8</span>",
+    "<span class=\"fl-inline\">E_s/4</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-41",

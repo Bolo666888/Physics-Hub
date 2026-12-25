@@ -152,52 +152,52 @@ Feynman.add('2-04', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The divergence theorem links the boundary flux to the volume source inside and preserves algebraic sign.</p>"
+  "why": "<p>Integrating <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0</span> over the enclosed volume converts the divergence into outward flux. Integrating <span class=\"fl-inline\">\\rho</span> over that same volume counts all enclosed charges with their signs. Exterior charges can affect the local field but contribute no net flux.</p>"
  },
  "MCQ-32": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The stated claim substitutes 'All charge anywhere in the universe.' for the valid conclusion 'Net charge enclosed by that surface..' the divergence theorem links the boundary flux to the volume source inside and preserves algebraic sign.</p>"
+  "why": "<p>Add only the signed enclosed charges. The two internal charges sum to <span class=\"fl-inline\">-2q</span>, while the external charge gives zero net flux. The negative total means more field enters the surface than leaves it.</p>"
  },
  "MCQ-33": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Divergence measures local outward flux density and equals volume charge density divided by permittivity.</p>"
+  "why": "<p>For a shrinking volume around a regular point, divide the net outward flux by the volume. Its limit is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E</span>. The enclosed charge divided by the volume tends to <span class=\"fl-inline\">\\rho</span>, giving the local form of Gauss's law. Both sides are scalars.</p>"
  },
  "MCQ-34": {
   "answer": "D",
   "page": 22,
-  "why": "<p>The stated claim substitutes ' ∇ <i>×</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>' for the valid conclusion ' ∇ <i>·</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>.' divergence measures local outward flux density and equals volume charge density divided by permittivity.</p>"
+  "why": "<p>Each diagonal derivative contributes <span class=\"fl-inline\">a</span> and all mixed derivatives vanish. Thus <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=3a</span> and <span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf0</span>. Use <span class=\"fl-inline\">\\rho=\\epsilon_0\\nabla\\cdot\\mathbf E</span>. A curl-free field can have nonzero charge density.</p>"
  },
  "MCQ-35": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The law is universal but extracting field magnitude requires symmetry control of the surface integral.</p>"
+  "why": "<p>The flux integral fixes one number for a whole surface. To extract a local field magnitude, choose a surface on which symmetry makes the normal component either zero or a known multiple of one constant magnitude. A concentric sphere around a point charge works. An arbitrary closed surface usually leaves the integrand unknown.</p>"
  },
  "MCQ-36": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The stated claim substitutes 'Whenever any closed surface can be drawn.' for the valid conclusion 'When source symmetry fixes field direction and constancy on surface pieces..' the law is universal but extracting field magnitude requires symmetry control of the surface integral.</p>"
+  "why": "<p>The sphere encloses <span class=\"fl-inline\">q</span>, so its flux remains <span class=\"fl-inline\">q/\\epsilon_0</span>. Displacing the charge changes the distance and the angle to the normal from patch to patch. Dividing the flux by the area gives the mean normal field, which need not equal any specified local value.</p>"
  },
  "MCQ-37": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Any small volume excluding the charge encloses no source even though the field is nonzero.</p>"
+  "why": "<p>For <span class=\"fl-inline\">r&gt;0</span>, spherical symmetry gives a simple derivative.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf E=\\frac{1}{r^2}\\frac{d}{dr}(r^2E_r).</span><p>The quantity <span class=\"fl-inline\">r^2E_r</span> is constant for the inverse-square field, so the derivative is zero. This calculation excludes the origin, where a point charge is a singular source.</p>"
  },
  "MCQ-38": {
   "answer": "A",
   "page": 25,
-  "why": "<p>The stated claim substitutes '<i>q/ε<sub>0</sub></i> at every point' for the valid conclusion 'Zero; the source is represented by a singular contribution at the charge..' any small volume excluding the charge encloses no source even though the field is nonzero.</p>"
+  "why": "<p>A tiny ball away from the charge has zero net flux. A ball centered on it has outward flux <span class=\"fl-inline\">q/\\epsilon_0</span> for every positive radius because the growing field on a smaller sphere exactly compensates for its shrinking area. This is how a singular source can coexist with zero ordinary divergence elsewhere.</p>"
  },
  "MCQ-39": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Enclosed charge grows as <i>r<sup>3</sup></i> while Gaussian area grows as <i>r<sup>2</sup></i>.</p>"
+  "why": "<p>A concentric Gaussian surface of radius <span class=\"fl-inline\">r&lt;R</span> encloses charge <span class=\"fl-inline\">\\rho\\,4\\pi r^3/3</span>. Divide the enclosed charge by <span class=\"fl-inline\">\\epsilon_0</span> and by the area <span class=\"fl-inline\">4\\pi r^2</span> to find the signed radial field.</p><span class=\"fl-display\">E_r=\\frac{\\rho r}{3\\epsilon_0}.</span><p>The field goes smoothly to zero at the center. Replacing the enclosed charge by the total sphere charge would incorrectly continue the exterior law into the interior.</p>"
  },
  "MCQ-40": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The stated claim substitutes 'It varies as <i>1/r<sup>2</sup></i> down to the center.' for the valid conclusion 'It grows linearly from zero at the center..' enclosed charge grows as <i>r<sup>3</sup></i> while Gaussian area grows as <i>r<sup>2</sup></i>.</p>"
+  "why": "<p>At half the radius the enclosed volume contains one eighth of the total charge. The Gaussian surface has one quarter of the outer area. Their ratio gives <span class=\"fl-inline\">(1/8)/(1/4)=1/2</span>. The exterior inverse-square rule would give four only if all the charge remained enclosed.</p>"
  },
  "MCQ-41": {
   "answer": "C",
