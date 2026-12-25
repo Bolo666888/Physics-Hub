@@ -3,68 +3,74 @@ Feynman.add('2-03', 'practice', {
   {
    "id": "MCQ-01",
    "page": 5,
-   "prompt": "<p>Which statement most accurately applies <b>path parameterization</b> to a curved route <b><i>r</i></b> <i>(u)</i>?</p>",
+   "prompt": "<p>How do you compute the work of a position-dependent force <span class=\"fl-inline\">\\mathbf A</span> along a curved path <span class=\"fl-inline\">\\mathbf r(u)</span>?</p>",
    "choices": [
-    "A vector line integral uses <i>d</i> <b><i>r</i></b> <i>=</i> <b><i>r</i></b> <i>'(u)du</i> and is invariant under orientation-preserving reparameterization.",
-    "Integrate field magnitude without the tangent.",
-    "Any change of parameter reverses the integral.",
-    "The parameter must equal arc length."
-   ]
+    "Integrate <span class=\"fl-inline\">\\mathbf A\\cdot\\mathbf r'(u)</span> with respect to <span class=\"fl-inline\">u</span>.",
+    "Integrate <span class=\"fl-inline\">|\\mathbf A|</span> with respect to arc length.",
+    "Integrate <span class=\"fl-inline\">\\mathbf A\\cdot\\mathbf r(u)</span> with respect to <span class=\"fl-inline\">u</span>.",
+    "Integrate the tangential force with respect to any parameter, omitting the speed factor."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 5,
-   "prompt": "<p>A student analyzes the same curve traversed at a different speed and proposes: \"Integrate field magnitude without the tangent.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student integrates the force magnitude along a curve to find work. The same position-dependent force acts on a second trip along the same route in the same direction at twice the speed. Which correction applies?</p>",
    "choices": [
-    "Accept the proposal because Any change of parameter reverses the integral.",
-    "Replace it with The parameter must equal arc length.",
-    "No conclusion is possible even after using <i>∫<sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>=∫</i> <b><i>A</i></b> <i>(</i> <b><i>r</i></b> <i>(u))·</i> <b><i>r</i></b> <i>'(u)du.</i>",
-    "Use A vector line integral uses <i>d</i> <b><i>r</i></b> <i>=</i> <b><i>r</i></b> <i>'(u)du</i> and is invariant under orientation-preserving reparameterization. Therefore, Changing parameter speed changes tangent and interval compensatingly; reversing orientation reverses sign."
-   ]
+    "Keep the magnitude integral and double the work.",
+    "Integrate the tangential force over time and halve the work.",
+    "Use the normal component of force and keep the work unchanged.",
+    "Integrate the tangential force over distance and keep the work unchanged."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 5,
-   "prompt": "<p>Which statement most accurately applies <b>gradient theorem</b> to a gradient field integrated between two points?</p>",
+   "prompt": "<p>A smooth, single-valued scalar <span class=\"fl-inline\">\\psi</span> is defined on a region containing two paths from <span class=\"fl-inline\">P</span> to <span class=\"fl-inline\">Q</span>. What is the line integral of <span class=\"fl-inline\">\\nabla\\psi</span> along either path?</p>",
    "choices": [
-    "Every vector field integral depends only on endpoints.",
-    "The result is the sum <i>ψ<sub>2</sub>+ψ<sub>1</sub></i>.",
-    "A smooth gradient's line integral equals the scalar endpoint difference and is path independent.",
-    "Reversing the path leaves the value unchanged."
-   ]
+    "<span class=\"fl-inline\">\\psi(P)-\\psi(Q)</span>",
+    "<span class=\"fl-inline\">\\psi(P)+\\psi(Q)</span>",
+    "<span class=\"fl-inline\">\\psi(Q)-\\psi(P)</span>",
+    "The path length times the mean magnitude of the gradient."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 5,
-   "prompt": "<p>A student analyzes two different paths across a potential landscape and proposes: \"Every vector field integral depends only on endpoints.\" Which response gives the best correction?</p>",
+   "prompt": "<p>Two routes across a potential landscape give the same integral of its gradient. A student says every vector field must have this property. What justifies the agreement here?</p>",
    "choices": [
-    "Accept the proposal because The result is the sum <i>ψ<sub>2</sub>+ψ<sub>1</sub></i>.",
-    "Use A smooth gradient's line integral equals the scalar endpoint difference and is path independent. Therefore, Infinitesimal changes telescope, so intermediate geometry cancels from the total.",
-    "Replace it with Reversing the path leaves the value unchanged.",
-    "No conclusion is possible even after using <i>∫<sub>1</sub><sup>2</sup></i> ∇ <i>ψ· d</i> <b><i>r</i></b> <i>=ψ<sub>2</sub>-ψ<sub>1</sub>.</i>"
-   ]
+    "Both routes can be parameterized by arc length.",
+    "Both integrate the gradient of a single-valued scalar.",
+    "The field is continuous on both routes.",
+    "The two routes have the same endpoint displacement, which suffices for any field."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 6,
-   "prompt": "<p>Which statement most accurately applies <b>closed gradient integral</b> to a conservative force around a loop?</p>",
+   "prompt": "<p>Why does a conservative force do zero net work around a closed path?</p>",
    "choices": [
-    "Zero integral proves the field vanishes on the loop.",
-    "The closed integral of a well-defined gradient is zero because start and end scalar values coincide.",
-    "A closed path has nonzero endpoint separation.",
-    "Only circular loops have zero gradient integral."
-   ]
+    "The force vanishes at every point on the path.",
+    "The potential energy returns to its initial value.",
+    "The force is perpendicular to every displacement.",
+    "The second half of the path must retrace the first."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 6,
-   "prompt": "<p>A student analyzes a loop shrunk within a smooth potential domain and proposes: \"Zero integral proves the field vanishes on the loop.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student shrinks loops about a point in a smooth potential field. Every closed integral of the gradient is zero. What follows about the gradient at the point?</p>",
    "choices": [
-    "Accept the proposal because A closed path has nonzero endpoint separation.",
-    "Replace it with Only circular loops have zero gradient integral.",
-    "Use The closed integral of a well-defined gradient is zero because start and end scalar values coincide. Therefore, Zero closed work follows from potential existence, not from zero local force.",
-    "No conclusion is possible even after using <i>∮ <sub>C</sub></i> ∇ <i>ψ· d</i> <b><i>r</i></b> <i>=0.</i>"
-   ]
+    "It must vanish because each loop has zero integral.",
+    "Its magnitude tends to zero with the perimeter.",
+    "It can be nonzero even if every loop integral vanishes.",
+    "It must be tangent to each of the shrinking loops."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -93,24 +99,26 @@ Feynman.add('2-03', 'practice', {
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>Which statement most accurately applies <b>surface orientation</b> to an open disk with two possible normals?</p>",
+   "prompt": "<p>An open disk in a fixed field has signed flux <span class=\"fl-inline\">\\Phi</span> for one normal. What flux is reported using the opposite normal?</p>",
    "choices": [
-    "Flux sign depends on the chosen vector-area orientation, while physical crossing magnitude does not.",
-    "Open-surface flux has no sign convention.",
-    "Reversing normal changes the vector field.",
-    "Flux uses tangent rather than normal projection."
-   ]
+    "<span class=\"fl-inline\">-\\Phi</span>",
+    "<span class=\"fl-inline\">\\Phi</span>",
+    "<span class=\"fl-inline\">|\\Phi|</span> for either choice",
+    "Zero because the surface is open."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 7,
-   "prompt": "<p>A student analyzes a parameterized curved patch and proposes: \"Open-surface flux has no sign convention.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student claims an open curved patch has no flux sign convention. Given a regular parameterization <span class=\"fl-inline\">\\mathbf r(u,v)</span>, how can you choose its oriented area element?</p>",
    "choices": [
-    "Use Flux sign depends on the chosen vector-area orientation, while physical crossing magnitude does not. Therefore, Reversing <i>n̂</i> reverses every signed contribution.",
-    "Accept the proposal because Reversing normal changes the vector field.",
-    "Replace it with Flux uses tangent rather than normal projection.",
-    "No conclusion is possible even after using <i>d</i> <b><i>a</i></b> <i>=n̂ da.</i>"
-   ]
+    "Use <span class=\"fl-inline\">(\\partial_u\\mathbf r\\times\\partial_v\\mathbf r)\\,du\\,dv</span> in a specified order.",
+    "Use <span class=\"fl-inline\">|\\partial_u\\mathbf r\\times\\partial_v\\mathbf r|\\,du\\,dv</span> alone.",
+    "Use <span class=\"fl-inline\">(\\partial_u\\mathbf r+\\partial_v\\mathbf r)\\,du\\,dv</span>.",
+    "Use the position vector <span class=\"fl-inline\">\\mathbf r\\,du\\,dv</span> for every patch."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",

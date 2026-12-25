@@ -2,32 +2,32 @@ Feynman.add('2-03', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Changing parameter speed changes tangent and interval compensatingly; reversing orientation reverses sign.</p>"
+  "why": "<p>Break the curve into short directed displacements. Each displacement is approximately <span class=\"fl-inline\">\\mathbf r'(u)\\,\\Delta u</span>, so the limiting sum is</p><span class=\"fl-display\">\\int_C\\mathbf A\\cdot d\\mathbf r=\\int_a^b\\mathbf A(\\mathbf r(u))\\cdot\\mathbf r'(u)\\,du.</span><p>A faster parameterization gives a proportionally larger derivative over a smaller parameter interval. The directed displacement, and hence the work, stays the same.</p>"
  },
  "MCQ-02": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The proposal is repaired by starting from <i>∫<sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>=∫</i> <b><i>A</i></b> <i>(</i> <b><i>r</i></b> <i>(u))·</i> <b><i>r</i></b> <i>'(u)du.</i> Changing parameter speed changes tangent and interval compensatingly; reversing orientation reverses sign.</p>"
+  "why": "<p>Integrating magnitude would assign positive work even to a force perpendicular to every displacement. Instead take the projection along the tangent. Traversing the same curve twice as fast doubles the instantaneous power <span class=\"fl-inline\">\\mathbf A\\cdot\\mathbf v</span> at corresponding points but halves the time spent on each segment. Their product is unchanged.</p>"
  },
  "MCQ-03": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Infinitesimal changes telescope, so intermediate geometry cancels from the total.</p>"
+  "why": "<p>Along any allowed route the chain rule gives <span class=\"fl-inline\">d\\psi=\\nabla\\psi\\cdot d\\mathbf r</span>. Summing the increments cancels each intermediate value with the next segment’s starting value.</p><span class=\"fl-display\">\\int_P^Q\\nabla\\psi\\cdot d\\mathbf r=\\psi(Q)-\\psi(P).</span><p>Reversing the route swaps the endpoints and changes the sign.</p>"
  },
  "MCQ-04": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The proposal is repaired by starting from <i>∫<sub>1</sub><sup>2</sup></i> ∇ <i>ψ· d</i> <b><i>r</i></b> <i>=ψ<sub>2</sub>-ψ<sub>1</sub>.</i> Infinitesimal changes telescope, so intermediate geometry cancels from the total.</p>"
+  "why": "<p>For a gradient field the integral along each path is the same endpoint difference. In a general field, following one route out and the other back can give nonzero circulation. For example, <span class=\"fl-inline\">\\mathbf A=(-y,x,0)</span> is tangent to a circle about the origin in the <span class=\"fl-inline\">xy</span> plane and does positive work all the way around it counterclockwise.</p>"
  },
  "MCQ-05": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Zero closed work follows from potential existence, not from zero local force.</p>"
+  "why": "<p>Write the conservative force as <span class=\"fl-inline\">\\mathbf F=-\\nabla U</span>. The work on a trip from <span class=\"fl-inline\">P</span> to <span class=\"fl-inline\">Q</span> is <span class=\"fl-inline\">U(P)-U(Q)</span>. For a loop, <span class=\"fl-inline\">Q=P</span> and the work is zero. Some segments may still contribute positive work and others negative work.</p>"
  },
  "MCQ-06": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The proposal is repaired by starting from <i>∮ <sub>C</sub></i> ∇ <i>ψ· d</i> <b><i>r</i></b> <i>=0.</i> Zero closed work follows from potential existence, not from zero local force.</p>"
+  "why": "<p>Consider <span class=\"fl-inline\">\\psi=x</span>. Its gradient is the same nonzero unit vector everywhere. Around any closed loop, no matter how small, every positive change in <span class=\"fl-inline\">x</span> is balanced by a negative change. Thus <span class=\"fl-inline\">\\oint dx=0</span> even as the local gradient remains fixed.</p>"
  },
  "MCQ-07": {
   "answer": "A",
@@ -52,12 +52,12 @@ Feynman.add('2-03', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Reversing <i>n̂</i> reverses every signed contribution.</p>"
+  "why": "<p>Fix one unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span>. The signed contribution from a small patch is <span class=\"fl-inline\">\\mathbf A\\cdot\\hat{\\mathbf n}\\,dS</span>. Choosing <span class=\"fl-inline\">-\\hat{\\mathbf n}</span> negates every contribution. Reversing this convention changes neither the field nor the magnitude of the resulting flux.</p>"
  },
  "MCQ-10": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The proposal is repaired by starting from <i>d</i> <b><i>a</i></b> <i>=n̂ da.</i> Reversing <i>n̂</i> reverses every signed contribution.</p>"
+  "why": "<p>The tangent vectors span a small parallelogram. Its oriented area vector is</p><span class=\"fl-display\">d\\mathbf a=(\\partial_u\\mathbf r\\times\\partial_v\\mathbf r)\\,du\\,dv.</span><p>The cross product supplies both the local normal and the area scale. Swapping the two vectors reverses the orientation. An open patch needs a stated choice of side before its flux has a definite sign.</p>"
  },
  "MCQ-11": {
   "answer": "C",
