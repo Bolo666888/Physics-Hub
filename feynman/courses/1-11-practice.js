@@ -289,7 +289,7 @@ Feynman.add('1-11', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>What is the magnitude of <b><i>A</i></b><i>=2</i><b><i>i</i></b><i>̂-3</i><b><i>j</i></b><i>̂+6</i><b><i>k</i></b><i>̂</i>?</p>",
+   "prompt": "<p>What is the magnitude of <b><i>A</i></b><i>=2</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>-3</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span><i>+6</i><span class=\"fl-inline\">\\hat{\\mathbf{k}}</span>?</p>",
    "choices": [
     "<i>11</i>",
     "<i>√(13)</i>",
@@ -608,7 +608,7 @@ Feynman.add('1-11', 'practice', {
    "id": "FRQ-10",
    "page": 17,
    "title": "Components, magnitude, and a new basis",
-   "prompt": "<p>Let</p><span class=\"fl-display\">\\mathbf A=3\\hat{\\mathbf i}-4\\hat{\\mathbf j}+12\\hat{\\mathbf k}</span><p><b>(a)</b> Find <i>|</i><b><i>A</i></b><i>|</i> and the unit vector <b><i>A</i></b><i>̂</i>. <b>(3 points)</b></p><p><b>(b)</b> Verify explicitly that <b><i>A</i></b><i>̂·</i><b><i>A</i></b><i>̂=1</i>. <b>(3 points)</b></p><p><b>(c)</b> Rotate only the <i>xy</i>-axes counterclockwise by <i>90°</i>, find <i>A<sub>x'</sub>,A<sub>y'</sub>,A<sub>z'</sub></i>, and recheck magnitude. <b>(3 points)</b></p><p><b>(d)</b> Explain how the same vector can have different components and basis vectors while remaining one geometric object. <b>(3 points)</b></p>"
+   "prompt": "<p>Let</p><span class=\"fl-display\">\\mathbf A=3\\hat{\\mathbf i}-4\\hat{\\mathbf j}+12\\hat{\\mathbf k}</span><p><b>(a)</b> Find <i>|</i><b><i>A</i></b><i>|</i> and the unit vector <span class=\"fl-inline\">\\hat{\\mathbf{A}}</span>. <b>(3 points)</b></p><p><b>(b)</b> Verify explicitly that <span class=\"fl-inline\">\\hat{\\mathbf{A}}</span><i>·</i><span class=\"fl-inline\">\\hat{\\mathbf{A}}</span><i>=1</i>. <b>(3 points)</b></p><p><b>(c)</b> Rotate only the <i>xy</i>-axes counterclockwise by <i>90°</i>, find <i>A<sub>x'</sub>,A<sub>y'</sub>,A<sub>z'</sub></i>, and recheck magnitude. <b>(3 points)</b></p><p><b>(d)</b> Explain how the same vector can have different components and basis vectors while remaining one geometric object. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-11",

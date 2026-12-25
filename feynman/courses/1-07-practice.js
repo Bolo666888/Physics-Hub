@@ -560,7 +560,7 @@ Feynman.add('1-07', 'practice', {
    "id": "FRQ-02",
    "page": 15,
    "title": "Area law and angular momentum",
-   "prompt": "<p>A mass <i>m</i> moves under a force <b><i>F</i></b><i>=f(r)</i><b><i>r</i></b><i>̂</i> directed toward or away from a fixed center.</p><p><b>(a) [3 points]</b> Show that the torque about the center is zero and state the consequence for angular momentum.</p><p><b>(b) [3 points]</b> Derive <i>dA/dt=L/(2m)</i> from the area swept in a short time <i>dt</i>.</p><p><b>(c) [3 points]</b> At two apsides, <i>r<sub>1</sub>=3.0×10<sup>10</sup> m</i> and <i>r<sub>2</sub>=9.0×10<sup>10</sup> m</i>. If the speed at <i>r<sub>2</sub></i> is <i>12 km s<sup>−1</sup></i>, find the speed at <i>r<sub>1</sub></i>.</p><p><b>(d) [3 points]</b> A student says, \"The area law proves the force is inverse-square and the orbit is elliptical.\" Evaluate both claims.</p>"
+   "prompt": "<p>A mass <i>m</i> moves under a force <b><i>F</i></b><i>=f(r)</i><span class=\"fl-inline\">\\hat{\\mathbf{r}}</span> directed toward or away from a fixed center.</p><p><b>(a) [3 points]</b> Show that the torque about the center is zero and state the consequence for angular momentum.</p><p><b>(b) [3 points]</b> Derive <i>dA/dt=L/(2m)</i> from the area swept in a short time <i>dt</i>.</p><p><b>(c) [3 points]</b> At two apsides, <i>r<sub>1</sub>=3.0×10<sup>10</sup> m</i> and <i>r<sub>2</sub>=9.0×10<sup>10</sup> m</i>. If the speed at <i>r<sub>2</sub></i> is <i>12 km s<sup>−1</sup></i>, find the speed at <i>r<sub>1</sub></i>.</p><p><b>(d) [3 points]</b> A student says, \"The area law proves the force is inverse-square and the orbit is elliptical.\" Evaluate both claims.</p>"
   },
   {
    "id": "FRQ-03",

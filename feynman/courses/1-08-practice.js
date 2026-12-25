@@ -399,12 +399,12 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>If <b><i>r</i></b><i>(t)=x(t)</i><b><i>i</i></b><i>̂+y(t)</i><b><i>j</i></b><i>̂</i>, what is <b><i>v</i></b><i>(t)</i>?</p>",
+   "prompt": "<p>If <b><i>r</i></b><i>(t)=x(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+y(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span>, what is <b><i>v</i></b><i>(t)</i>?</p>",
    "choices": [
-    "<i>ẋ(t)</i><b><i>i</i></b><i>̂+ẏ(t)</i><b><i>j</i></b>",
+    "<i>ẋ(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+ẏ(t)</i><b><i>j</i></b>",
     "<i>√(x<sup>2</sup>+y<sup>2</sup>)</i>",
-    "<i>x(t)</i><b><i>i</i></b><i>̂+y(t)</i><b><i>j</i></b>",
-    "<i>ẍ(t)</i><b><i>i</i></b><i>̂+ÿ(t)</i><b><i>j</i></b>"
+    "<i>x(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+y(t)</i><b><i>j</i></b>",
+    "<i>ẍ(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+ÿ(t)</i><b><i>j</i></b>"
    ]
   },
   {
