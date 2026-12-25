@@ -275,17 +275,17 @@ Feynman.add('2-40', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A broad tank has a small opening a vertical distance <i>h</i> below its free surface.</p><p><b>Plan.</b> Apply Bernoulli along a streamline and use equal atmospheric pressures.</p><p><b>Solution.</b> Neglecting free-surface speed and losses gives <i>v<sub>out</sub>=√(2gh)</i>.</p><p><b>Interpretation.</b> Potential energy per mass becomes jet kinetic energy.</p><p><b>Verification.</b> The result matches free-fall speed over height <i>h</i>.</p><p><b>Extension.</b> Explain why actual discharge also needs a contraction and loss coefficient.</p>",
+    "body": "<p><b>Problem.</b> A small hole in a broad open tank is a height <span class=\"fl-inline\">h</span> below the free surface. Estimate the outgoing jet speed and the volume rate.</p><p><b>Solution.</b> Apply Bernoulli along a streamline from the surface to the jet. The pressures are both atmospheric, and the surface speed is negligible because the tank is broad.</p><span class=\"fl-display\">gh=\\frac{v_{\\rm out}^2}{2},\\qquad v_{\\rm out}=\\sqrt{2gh}.</span><p>The speed matches that of a freely falling particle after descending through <span class=\"fl-inline\">h</span>.</p><p><b>Extension.</b> For opening area <span class=\"fl-inline\">A</span> the ideal estimate is <span class=\"fl-inline\">A\\sqrt{2gh}</span>. A real jet can contract after leaving the opening and lose mechanical energy. A measured discharge coefficient includes both effects in <span class=\"fl-inline\">Q=C_dA\\sqrt{2gh}</span>.</p>",
     "heading": "Worked Example 5 - Tank efflux",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A horizontal inviscid pipe changes from speed <i>v<sub>1</sub></i> to <i>v<sub>2</sub></i>.</p><p><b>Plan.</b> Apply same-streamline Bernoulli at equal height.</p><p><b>Solution.</b> <i>p<sub>1</sub>-p<sub>2</sub>=ρ(v<sub>2</sub><sup>2</sup>-v<sub>1</sub><sup>2</sup>)/2</i>.</p><p><b>Interpretation.</b> The pressure gradient supplies convective acceleration.</p><p><b>Verification.</b> If <i>v<sub>2</sub>&gt;v<sub>1</sub></i>, then <i>p<sub>2</sub>&lt;p<sub>1</sub></i>.</p><p><b>Extension.</b> Add a measured head-loss term for a real pipe.</p>",
+    "body": "<p><b>Problem.</b> A steady incompressible flow changes speed from <span class=\"fl-inline\">v_1</span> to <span class=\"fl-inline\">v_2</span> in a horizontal pipe. Find the pressure difference along a streamline.</p><p><b>Solution.</b> For inviscid flow the gravitational terms cancel at equal heights. Rearranging <span class=\"fl-inline\">p_1/\\rho+v_1^2/2=p_2/\\rho+v_2^2/2</span> gives</p><span class=\"fl-display\">p_1-p_2=\\tfrac12\\rho(v_2^2-v_1^2).</span><p>An increase of speed requires a pressure drop under these assumptions.</p><p><b>Extension.</b> If the mechanical energy lost per mass is <span class=\"fl-inline\">gh_L</span> between the two sections, add <span class=\"fl-inline\">\\rho gh_L</span> to the right side. Even equal speeds then require a pressure drop when <span class=\"fl-inline\">h_L&gt;0</span> and no pump supplies work.</p>",
     "heading": "Worked Example 6 - Venturi pressure drop",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A probe brings a streamline to rest at a stagnation point. Relate static and stagnation pressure.</p><p><b>Plan.</b> Use Bernoulli between the undisturbed point and stagnation point.</p><p><b>Solution.</b> <i>p<sub>0</sub>-p=ρ v<sup>2</sup>/2</i>, so <i>v=√(2(p<sub>0</sub>-p)/ρ)</i>.</p><p><b>Interpretation.</b> Stagnation pressure converts kinetic head into pressure head.</p><p><b>Verification.</b> At zero flow the two pressures agree.</p><p><b>Extension.</b> State why compressibility matters at high Mach number.</p>",
+    "body": "<p><b>Problem.</b> A probe brings a streamline to rest. How do its stagnation and static pressure readings determine the incident speed?</p><p><b>Solution.</b> Compare the undisturbed streamline at speed <span class=\"fl-inline\">v</span> with the stagnation point at the same elevation. For steady inviscid incompressible flow,</p><span class=\"fl-display\">\\frac p\\rho+\\frac{v^2}{2}=\\frac{p_0}{\\rho},\\qquad v=\\sqrt{\\frac{2(p_0-p)}{\\rho}}.</span><p><b>Check.</b> Zero speed gives equal pressures. In a compressible gas at high Mach number the density changes during deceleration. Then one must account for <span class=\"fl-inline\">\\int_p^{p_0}dp/\\rho</span> along a reversible path and for any additional losses if shocks occur.</p>",
     "heading": "Worked Example 7 - Pitot measurement",
     "kind": "example"
    },
@@ -315,7 +315,7 @@ Feynman.add('2-40', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Two points lie on different streamlines of a steady rotational inviscid flow.</p><p><b>Plan.</b> Identify whether one Bernoulli constant is justified.</p><p><b>Solution.</b> Bernoulli is constant along each streamline, but the constants may differ. A single cross-stream comparison requires irrotationality or additional information.</p><p><b>Interpretation.</b> The equation's scope is part of its content.</p><p><b>Verification.</b> Compute vorticity or trace streamline connectivity before comparing.</p><p><b>Extension.</b> Add a pump and write the required energy correction.</p>",
+    "body": "<p><b>Problem.</b> Two points lie on different streamlines of a steady rotational inviscid flow. Can their pressures be compared using one Bernoulli constant?</p><p><b>Solution.</b> For constant density and conservative body force, each streamline keeps <span class=\"fl-inline\">B=p/\\rho+v^2/2+\\phi</span> fixed. Across streamlines the steady Euler equation gives <span class=\"fl-inline\">\\nabla B=\\mathbf v\\times\\boldsymbol\\omega</span>. That need not vanish.</p><p><b>Counterexample.</b> In rigid rotation at fixed height, <span class=\"fl-inline\">v=\\Omega r</span> and <span class=\"fl-inline\">dp/dr=\\rho\\Omega^2r</span>. Thus <span class=\"fl-inline\">B(r)-B(0)=\\Omega^2r^2</span>. The circular streamlines have different constants.</p><p><b>Extension.</b> Between two stations on the same flow path with a pump adding head <span class=\"fl-inline\">h_p</span> and losses <span class=\"fl-inline\">h_L</span>, the balance becomes <span class=\"fl-inline\">B_2=B_1+g(h_p-h_L)</span>. Those terms require information about that path.</p>",
     "heading": "Worked Example 13 - Bernoulli applicability audit",
     "kind": "example"
    },
@@ -335,7 +335,7 @@ Feynman.add('2-40', 'lessons', [
     "body": "<p><b>Question.</b> When does one Bernoulli constant apply throughout a region?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> For steady irrotational flow with the stated inviscid, density, and conservative-force assumptions.</p>"
+    "answer": "<p><b>Answer.</b> Steady inviscid flow of constant density under conservative forces has <span class=\"fl-inline\">\\nabla B=\\mathbf v\\times\\boldsymbol\\omega</span>. Irrotationality makes this zero throughout a connected region, so one value applies across streamlines. More generally the same conclusion holds wherever the cross product vanishes throughout the region.</p>"
    },
    {
     "body": "<p><b>Question.</b> How can zero curl coexist with nonzero circulation?</p>",
