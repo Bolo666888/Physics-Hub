@@ -10,7 +10,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A harmonic potential is constrained by its neighborhood and cannot possess a strict interior maximum or minimum. Charges and boundaries create the electrostatic structure; the source-free solution smoothly communicates their influence through the region.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-09-14.webp\" alt=\"Laplace Poisson Boundary + + + - - - · - + · - + · - + · boundary conditions determine field and stored energy\"></button><figcaption>Poisson's equation combines sources with boundary data; Laplace's equation controls the source-free region.</figcaption></figure>",
+    "body": "<p>A harmonic potential is constrained by its neighborhood and cannot possess a strict interior maximum or minimum. Charges and boundaries create the electrostatic structure; the source-free solution smoothly communicates their influence through the region.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"413\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii06-boundary.svg\" alt=\"Both one-dimensional potentials have the same endpoint values. Without volume charge the graph is a straight line. Positive uniform volume charge gives a concave-down parabola.\"></button><figcaption>The boundary values are fixed in both one-dimensional problems. A uniform positive volume charge bends the potential downward, while the source-free profile is linear.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -53,7 +53,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Dipole potential falls as <i>1/r<sup>2</sup></i> and its field as <i>1/r<sup>3</sup></i>, faster than a net-charge field. On the axis the field is <i>2p/(4πε<sub>0</sub>r<sup>3</sup>)</i> with <b><i>p</i></b>; on the equatorial plane it is <i>p/(4πε<sub>0</sub>r<sup>3</sup>)</i> opposite <b><i>p</i></b>.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-12-12.webp\" alt=\"Electric Dipole Geometry · + - · direction is tangent; density represents magnitude\"></button><figcaption>Dipole moment points from negative to positive and produces distinct axial and equatorial fields.</figcaption></figure>",
+    "body": "<p>Dipole potential falls as <i>1/r<sup>2</sup></i> and its field as <i>1/r<sup>3</sup></i>, faster than a net-charge field. On the axis the field is <i>2p/(4πε<sub>0</sub>r<sup>3</sup>)</i> with <b><i>p</i></b>; on the equatorial plane it is <i>p/(4πε<sub>0</sub>r<sup>3</sup>)</i> opposite <b><i>p</i></b>.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"438\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii06-dipole.svg\" alt=\"The dipole moment points from negative to positive along the upward axis. The far field at the top is upward and twice the magnitude of the downward field at the equator.\"></button><figcaption>At the same large distance from a point dipole, the axial field is twice as strong as the equatorial field and points in the opposite direction.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -182,7 +182,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>At large distance the observer loses detailed source information. Net charge dominates when nonzero; otherwise a nonzero dipole dominates. If symmetry cancels both, a quadrupole or higher moment becomes the leading signature.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-17-10.webp\" alt=\"Multipole Far Field · + · direction is tangent; density represents magnitude\"></button><figcaption>Monopole, dipole, and higher moments retain progressively finer source information and decay faster.</figcaption></figure>",
+    "body": "<p>At large distance the observer loses detailed source information. Net charge dominates when nonzero; otherwise a nonzero dipole dominates. If symmetry cancels both, a quadrupole or higher moment becomes the leading signature.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"431\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii06-multipoles.svg\" alt=\"At twice the original radius and a fixed direction the separate monopole, dipole and quadrupole potential terms have fallen to one half, one quarter and one eighth of their starting magnitudes.\"></button><figcaption>Hold the observation direction fixed and double the distance. The colored portions show how much of each nonzero potential term remains.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },

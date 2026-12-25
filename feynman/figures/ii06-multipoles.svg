@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="431" viewBox="0 0 760 431" role="img" aria-labelledby="title description">
+<title id="title">Distance dependence of potential contributions</title>
+<desc id="description">At twice the original radius and a fixed direction the separate monopole, dipole and quadrupole potential terms have fallen to one half, one quarter and one eighth of their starting magnitudes.</desc>
+<rect x="1" y="1" width="758" height="429" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="47" fill="#eff5ff" font-size="28" font-weight="630">Far-field potential at twice the distance</text>
+<text x="35" y="131" fill="#eff5ff" font-size="25" font-weight="500" text-anchor="start">Monopole</text>
+<rect x="226" y="104" width="418" height="36" rx="7" fill="#202f43" stroke="#34455b" stroke-width="2"/>
+<rect x="226" y="104" width="209" height="36" rx="7" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="0"/>
+<text x="696" y="132" fill="#6ee3d2" font-size="27" font-weight="620">1/2</text>
+<text x="35" y="225" fill="#eff5ff" font-size="25" font-weight="500" text-anchor="start">Dipole</text>
+<rect x="226" y="198" width="418" height="36" rx="7" fill="#202f43" stroke="#34455b" stroke-width="2"/>
+<rect x="226" y="198" width="104.5" height="36" rx="7" fill="#ffb66c" stroke="#ffb66c" stroke-width="0"/>
+<text x="696" y="226" fill="#ffb66c" font-size="27" font-weight="620">1/4</text>
+<text x="35" y="319" fill="#eff5ff" font-size="25" font-weight="500" text-anchor="start">Quadrupole</text>
+<rect x="226" y="292" width="418" height="36" rx="7" fill="#202f43" stroke="#34455b" stroke-width="2"/>
+<rect x="226" y="292" width="52.25" height="36" rx="7" fill="#8cc6ff" stroke="#8cc6ff" stroke-width="0"/>
+<text x="696" y="320" fill="#8cc6ff" font-size="27" font-weight="620">1/8</text>
+<text x="386" y="393" fill="#aebed4" font-size="24" font-weight="500">Full bar = potential magnitude at r</text>
+</g>
+</svg>
