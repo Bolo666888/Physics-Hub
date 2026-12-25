@@ -311,7 +311,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For a positive real charge, negative induced charge is densest directly below it and spreads laterally. A grounded reservoir can supply the net induced charge. The image force on the real particle is exact despite the image being fictional.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-22-16.webp\" alt=\"Image Charge Plane · Image · input · Charge · relation · Plane · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>An opposite mirror charge enforces zero potential on a grounded plane and reproduces induced force.</figcaption></figure>",
+    "body": "<p>For a positive real charge, negative induced charge is densest directly below it and spreads laterally. A grounded reservoir can supply the net induced charge. The image force on the real particle is exact despite the image being fictional.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"454\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii06-plane.svg\" alt=\"A point charge q at height a above a grounded plane has a mathematical image of charge minus q a distance a below. The two potentials cancel at every point of the plane.\"></button><figcaption>The mirror charge is a calculation device. At every point P on the grounded plane, the two equal-distance contributions cancel.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -354,7 +354,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Grounding fixes the potential and permits net induced charge. An isolated neutral sphere instead constrains net charge to zero; an additional central image cancels the inversion image's total charge while shifting the sphere to another constant potential.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-27-12.webp\" alt=\"Image Charge Sphere · + · direction is tangent; density represents magnitude\"></button><figcaption>A grounded sphere is represented by an interior inversion image with linked magnitude and position.</figcaption></figure>",
+    "body": "<p>Grounding fixes the potential and permits net induced charge. An isolated neutral sphere instead constrains net charge to zero; an additional central image cancels the inversion image's total charge while shifting the sphere to another constant potential.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"481\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii06-image.svg\" alt=\"The external charge q is at a distance two radii from the center O. Its image minus q over two lies halfway between the center and the surface, on the same radial line.\"></button><figcaption>With the external charge two radii from the center, the mathematical image has half its magnitude, opposite sign and half a radius of displacement from O.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -397,7 +397,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Capacitance is a geometry-and-medium proportionality, not an amount of charge. Increasing area raises capacitance, while increasing separation lowers it. The response to motion differs according to whether charge or voltage is controlled.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-06T-30-11.webp\" alt=\"Parallel Plate Capacitor + + + - - - · boundary conditions determine field and stored energy\"></button><figcaption>Charge, nearly uniform field, voltage, capacitance, and energy form one consistent plate model.</figcaption></figure>",
+    "body": "<p>Capacitance is a geometry-and-medium proportionality, not an amount of charge. Increasing area raises capacitance, while increasing separation lowers it. The response to motion differs according to whether charge or voltage is controlled.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"454\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii06-plates.svg\" alt=\"Two oppositely charged plate pairs are held at the same voltage. Doubling the separation halves the surface charge density and field strength. The number of field lines per width indicates relative field strength.\"></button><figcaption>The source holds the voltage fixed as the gap doubles. The line density indicates field strength. The charge on each plate and the field magnitude both halve.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },

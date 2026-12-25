@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="454" viewBox="0 0 760 454" role="img" aria-labelledby="title description">
+<title id="title">Increasing the gap at constant voltage</title>
+<desc id="description">Two oppositely charged plate pairs are held at the same voltage. Doubling the separation halves the surface charge density and field strength. The number of field lines per width indicates relative field strength.</desc>
+<rect x="1" y="1" width="758" height="452" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="46" fill="#eff5ff" font-size="29" font-weight="630">Same imposed voltage</text>
+<path d="M380 76L380 367" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M65 165L313 165" fill="none" stroke="#ffb66c" stroke-width="4"/>
+<path d="M65 275L313 275" fill="none" stroke="#8cc6ff" stroke-width="4"/>
+<text x="84" y="153" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="84" y="305" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M84 178L84 254.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M84 262L76.8 246.76L84 250.72L91.2 246.76Z" fill="#6ee3d2"/>
+<text x="114" y="153" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="114" y="305" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M114 178L114 254.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M114 262L106.8 246.76L114 250.72L121.2 246.76Z" fill="#6ee3d2"/>
+<text x="144" y="153" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="144" y="305" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M144 178L144 254.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M144 262L136.8 246.76L144 250.72L151.2 246.76Z" fill="#6ee3d2"/>
+<text x="174" y="153" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="174" y="305" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M174 178L174 254.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M174 262L166.8 246.76L174 250.72L181.2 246.76Z" fill="#6ee3d2"/>
+<text x="204" y="153" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="204" y="305" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M204 178L204 254.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M204 262L196.8 246.76L204 250.72L211.2 246.76Z" fill="#6ee3d2"/>
+<text x="234" y="153" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="234" y="305" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M234 178L234 254.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M234 262L226.8 246.76L234 250.72L241.2 246.76Z" fill="#6ee3d2"/>
+<text x="264" y="153" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="264" y="305" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M264 178L264 254.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M264 262L256.8 246.76L264 250.72L271.2 246.76Z" fill="#6ee3d2"/>
+<text x="294" y="153" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="294" y="305" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M294 178L294 254.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M294 262L286.8 246.76L294 250.72L301.2 246.76Z" fill="#6ee3d2"/>
+<text x="189" y="411" fill="#eff5ff" font-size="25" font-weight="600">d   ·   Full field</text>
+<path d="M445 110L693 110" fill="none" stroke="#ffb66c" stroke-width="4"/>
+<path d="M445 330L693 330" fill="none" stroke="#8cc6ff" stroke-width="4"/>
+<text x="479" y="98" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="479" y="360" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M479 123L479 309.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M479 317L471.8 301.76L479 305.72L486.2 301.76Z" fill="#6ee3d2"/>
+<text x="539" y="98" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="539" y="360" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M539 123L539 309.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M539 317L531.8 301.76L539 305.72L546.2 301.76Z" fill="#6ee3d2"/>
+<text x="599" y="98" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="599" y="360" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M599 123L599 309.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M599 317L591.8 301.76L599 305.72L606.2 301.76Z" fill="#6ee3d2"/>
+<text x="659" y="98" fill="#ffb66c" font-size="25" font-weight="500">+</text>
+<text x="659" y="360" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M659 123L659 309.44" fill="none" stroke="#6ee3d2" stroke-width="3.3"/>
+<path d="M659 317L651.8 301.76L659 305.72L666.2 301.76Z" fill="#6ee3d2"/>
+<text x="569" y="411" fill="#eff5ff" font-size="25" font-weight="600">2d   ·   Half the field</text>
+</g>
+</svg>

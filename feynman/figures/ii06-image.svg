@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="481" viewBox="0 0 760 481" role="img" aria-labelledby="title description">
+<title id="title">Inversion in a grounded sphere</title>
+<desc id="description">The external charge q is at a distance two radii from the center O. Its image minus q over two lies halfway between the center and the surface, on the same radial line.</desc>
+<rect x="1" y="1" width="758" height="479" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="47" fill="#eff5ff" font-size="28" font-weight="630">Grounded sphere</text>
+<circle cx="247" cy="246" r="148" fill="#202f43" stroke="#8cc6ff" stroke-width="3"/>
+<path d="M49 246L696 246" fill="none" stroke="#34455b" stroke-width="2.5"/>
+<circle cx="247" cy="246" r="5" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<text x="223" y="281" fill="#aebed4" font-size="24" font-weight="500">O</text>
+<circle cx="321" cy="246" r="16" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="321" y="255" fill="#6ee3d2" font-size="27" font-weight="500">−</text>
+<circle cx="543" cy="246" r="22" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="543" y="256" fill="#101925" font-size="29" font-weight="600">+</text>
+<path d="M247 246L247 98" fill="none" stroke="#aebed4" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="219" y="156" fill="#aebed4" font-size="26" font-weight="500">R</text>
+<path d="M247 246L247 309" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M321 263L321 309" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M247 303L321 303" fill="none" stroke="#aebed4" stroke-width="2"/>
+<text x="284" y="337" fill="#aebed4" font-size="25" font-weight="500">b</text>
+<path d="M247 410v18m0-9h296m0-9v18" fill="none" stroke="#aebed4" stroke-width="2.3"/>
+<text x="398" y="451" fill="#aebed4" font-size="26" font-weight="500">a</text>
+<path d="M543 269L543 400" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="323" y="206" fill="#6ee3d2" font-size="26" font-weight="500">q′</text>
+<text x="546" y="201" fill="#ffb66c" font-size="26" font-weight="500">q</text>
+<text x="549" y="118" fill="#aebed4" font-size="25" font-weight="500">a = 2R</text>
+<text x="659" y="286" fill="#6ee3d2" font-size="24" font-weight="500">q′ = −q/2</text>
+<text x="655" y="330" fill="#aebed4" font-size="24" font-weight="500">b = R/2</text>
+</g>
+</svg>
