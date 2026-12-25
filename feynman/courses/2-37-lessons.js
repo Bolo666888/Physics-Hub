@@ -216,7 +216,7 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Derivation"
    },
    {
-    "body": "<p>Zero net moment does not mean no magnetic order. Antiferromagnetic order can have a sharp transition, spin waves, anisotropy, and characteristic scattering. Ferrites combine net magnetization with high electrical resistivity, reducing eddy-current loss. Modern correction: in yttrium iron garnet, yttrium ions are essentially nonmagnetic; the net moment comes from unequal antiparallel iron sublattices, so older qualitative spin-orbit language should not be read literally.</p>",
+    "body": "<p>A magnetometer adds all the moments in its sample. Magnetic diffraction can distinguish the directions and positions of the ordered moments, so a crystal can show clear magnetic order even with zero net moment. Antiferromagnets can have sharp transitions, spin waves and anisotropy. Many ferrites combine a net moment with high electrical resistivity, which helps suppress induced circulating currents.</p><p><b>A correction to the historical garnet example.</b> In yttrium iron garnet, <span class=\"fl-inline\">\\mathrm{Y_3Fe_5O_{12}}</span>, the <span class=\"fl-inline\">\\mathrm{Y^{3+}}</span> ions are essentially nonmagnetic. The ordered moments are carried mainly by <span class=\"fl-inline\">\\mathrm{Fe^{3+}}</span> ions on two types of sites. Moments on tetrahedral sites point opposite to those on octahedral sites. The unequal numbers of these sites leave a net moment. The lecture's attribution of a large orbital moment to yttrium does not account for this observation.</p><p>For measurements of site occupation and magnetic response, see <a href=\"https://doi.org/10.1103/PhysRevMaterials.5.094403\" target=\"_blank\" rel=\"noopener noreferrer\">Physical Review Materials 5, 094403 (2021)</a>.</p>",
     "heading": "Physical interpretation"
    },
    {
@@ -228,13 +228,24 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "body": "<p>Ferrimagnetism is not weak ferromagnetism and antiferromagnetism is not ordinary paramagnetism. Both involve long-range order; the distinction is whether antiparallel sublattices cancel.</p>",
+    "body": "<p>A small measured moment alone cannot classify a material. In a compensated ferrimagnet the two inequivalent sublattices can happen to cancel at one temperature even though they stay ordered. In a collinear antiferromagnet symmetry can force equal and opposite moments over a whole temperature range. A paramagnet lacks that static long-range order.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
     "body": "<p>Ferrites and garnets serve microwave devices and transformer cores, antiferromagnets support spintronic functions, and spiral magnets illuminate frustration, multiferroicity, and emergent magnetic textures.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-37T-13-20.webp\" alt=\"Exotic Magnetic Order · exchange favors local order while domains and walls control macroscopic response\"></button><figcaption>Antiferromagnetic, ferrimagnetic, helical, and conical orders differ through sublattice cancellation and turn angle.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "heading": "Worked example - Counting moments in an iron garnet",
+    "kind": "example",
+    "body": "<p>In an ideal low-temperature model of yttrium iron garnet, each formula unit contains three tetrahedral and two octahedral iron ions. Give each iron ion a saturated spin moment of <span class=\"fl-inline\">5\\mu_B</span>, with the two sets antiparallel. Choose the tetrahedral direction as positive. What moment survives per formula unit?</p><p>Keep signs when summing the two groups. The three tetrahedral sites contribute <span class=\"fl-inline\">+15\\mu_B</span> and the two octahedral sites contribute <span class=\"fl-inline\">-10\\mu_B</span>.</p><span class=\"fl-display\">\\mu_{\\rm net}=(3-2)\\,5\\mu_B=5\\mu_B</span><p>The result is one fifth of the sum of the five moment magnitudes. A net moment does not require parallel alignment of every ion. Thermal fluctuations, site disorder and changes in the local moment can modify the measured value.</p>"
+   },
+   {
+    "heading": "Self-check",
+    "kind": "check",
+    "body": "<p>In the same counting model, consider ten formula units. Replace one octahedral iron ion by a nonmagnetic ion, keeping the other moments fixed. Would the total moment rise or fall? What changes if the replacement is on a tetrahedral site instead?</p>",
+    "answer": "<p>The initial net moment is <span class=\"fl-inline\">50\\mu_B</span>. Removing one negative contribution increases the net to <span class=\"fl-inline\">55\\mu_B</span>. Removing one positive contribution instead lowers it to <span class=\"fl-inline\">45\\mu_B</span>. Both replacements reduce the number of magnetic ions, yet their effects on the net moment have opposite signs. This test assumes the remaining moments retain their alignment.</p>"
    },
    {
     "body": "<p>Two antiparallel sublattices contribute 500 and 450 kA/m along opposite directions at 100 K. Over the next 100 K the first magnitude falls by 2.0 kA/m per kelvin and the second by 1.0 kA/m per kelvin. Locate the compensation temperature, taking the first sublattice as positive.</p><p>Write <span class=\"fl-inline\">t</span> for the number of kelvins above 100 K. Subtract the two positive magnitudes to get the signed total in kA/m.</p><span class=\"fl-display\">M_{\\rm net}=(500-2t)-(450-t)=50-t.</span><p>At <span class=\"fl-inline\">t=50</span> the two contributions are each 400 kA/m, so the net moment vanishes at 150 K. At 180 K it is <span class=\"fl-inline\">-30</span> kA/m. Magnetic order persists throughout this example, including the point where a bulk measurement reads zero.</p>",
@@ -360,7 +371,7 @@ Feynman.add('2-37', 'lessons', [
     "body": "<p><b>Question.</b> What historical correction matters for yttrium iron garnet?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yttrium is essentially nonmagnetic; the net moment comes from unequal antiparallel iron sublattices.</p>"
+    "answer": "<p><b>Answer.</b> The yttrium ions are essentially nonmagnetic. The iron moments occupy two antiparallel sublattices with three tetrahedral sites for every two octahedral sites. Subtracting their contributions explains the net moment and identifies yttrium iron garnet as a ferrimagnet.</p>"
    }
   ]
  },
