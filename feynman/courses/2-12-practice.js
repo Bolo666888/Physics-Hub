@@ -543,13 +543,14 @@ Feynman.add('2-12', 'practice', {
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>If <i>C<sub>1</sub>=1</i> and permitted relative ripple is <i>δ</i>, which spacing bound follows from the first-harmonic estimate?</p>",
+   "prompt": "<p>If the leading relative ripple is <span class=\"fl-inline\">C_1e^{-2\\pi z/b}</span> at height <span class=\"fl-inline\">z&gt;0</span>, what bound on lamp spacing <span class=\"fl-inline\">b</span> follows from <span class=\"fl-inline\">C_1=1</span> and a permitted ripple <span class=\"fl-inline\">0&lt;\\delta&lt;1</span>?</p>",
    "choices": [
-    "<i>b=zδ</i>",
-    "<i>b≥2π zln(1/δ)</i>",
-    "<i>b≤2π z/ln(1/δ)</i>",
-    "<i>b=2πδ/z</i>"
-   ]
+    "<span class=\"fl-inline\">b=z\\delta</span>",
+    "<span class=\"fl-inline\">b\\ge2\\pi z\\ln(1/\\delta)</span>",
+    "<span class=\"fl-inline\">b\\le2\\pi z/\\ln(1/\\delta)</span>",
+    "<span class=\"fl-inline\">b=2\\pi\\delta/z</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
@@ -560,7 +561,8 @@ Feynman.add('2-12', 'practice', {
     "The inverse-square law reverses sign.",
     "Higher harmonics have not yet decayed enough to neglect.",
     "The average mode becomes infinite."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
@@ -571,7 +573,8 @@ Feynman.add('2-12', 'practice', {
     "Common space, conservation, smooth fields, and linear approximations often produce the same simple operators.",
     "Every physical law is exactly Laplace's equation.",
     "Units and boundary conditions can be ignored."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
@@ -582,7 +585,8 @@ Feynman.add('2-12', 'practice', {
     "Substitution, boundary verification, dimensions, conservation, and limiting cases together.",
     "One numerical value without units.",
     "Agreement of variable names."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",
@@ -593,7 +597,8 @@ Feynman.add('2-12', 'practice', {
     "The microscopic collision mechanism.",
     "The absolute energy in joules.",
     "A dimensionless shape or ratio fixed by geometry."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "FRQ-01",

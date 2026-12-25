@@ -452,51 +452,51 @@ Feynman.add('2-12', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Solving <i>e<sup>−2π z/b</sup>≤δ</i> gives the stated maximum spacing. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>For <span class=\"fl-inline\">0&lt;\\delta&lt;1</span> and unit first-harmonic coefficient, take logarithms of the ripple inequality.</p><span class=\"fl-display\">e^{-2\\pi z/b}\\le\\delta</span><span class=\"fl-display\">\\Longrightarrow\\quad 2\\pi z/b\\ge\\ln(1/\\delta).</span><p>Since the logarithm is positive, <span class=\"fl-inline\">b\\le2\\pi z/\\ln(1/\\delta)</span>. Closer spacing suppresses the variation.</p>",
   "other": {
-   "A": "<p>The dependence on tolerance is logarithmic, not linear. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>The inequality direction and algebra are wrong; wider spacing increases ripple. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>This has inverse-length units and cannot be a spacing. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>A much smaller spacing may also work. This equality does not give the limiting spacing obtained from the exponential dependence.</p>",
+   "B": "<p>The inequality direction and algebra are wrong; wider spacing increases ripple.</p>",
+   "D": "<p>This has inverse-length units and cannot be a spacing.</p>"
   }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 27,
-  "why": "<p>At small <i>z/b</i>, several spatial frequencies contribute appreciably to ripple. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>For comparable source coefficients, the second harmonic relative to the first contains an extra factor <span class=\"fl-inline\">e^{-2\\pi z/b}</span>. At <span class=\"fl-inline\">z=b</span> this is only about <span class=\"fl-inline\">0.0019</span>. At <span class=\"fl-inline\">z=0.05b</span> it is about <span class=\"fl-inline\">0.73</span>, so several harmonics may be needed close to the lamps.</p>",
   "other": {
-   "A": "<p>Periodic harmonic solutions are precisely the basis of the estimate. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>Radiant contributions do not reverse sign. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>The spatial average stays finite. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Periodic harmonic solutions are precisely the basis of the estimate.</p>",
+   "B": "<p>Radiant contributions do not reverse sign.</p>",
+   "D": "<p>The spatial average stays finite.</p>"
   }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 27,
-  "why": "<p>This explains recurring mathematics without asserting that physical variables or microscopic mechanisms are identical. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Local conservation <span class=\"fl-inline\">\\nabla\\cdot\\mathbf F=s</span> combined with a linear gradient response <span class=\"fl-inline\">\\mathbf F=-c\\nabla u</span> gives</p><span class=\"fl-display\">\\nabla\\cdot(c\\nabla u)=-s.</span><p>Heat and particle transport can share this structure while having different carriers, units and microscopic explanations. The boundary conditions decide which solutions can be transferred.</p>",
   "other": {
-   "A": "<p>A field variable is not a material substance. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Dynamics, nonlinearity, microscopic behavior, and many other operators exist. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>They are essential to a valid translation. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>A field variable is not a material substance.</p>",
+   "C": "<p>Dynamics, nonlinearity, microscopic behavior, and many other operators exist.</p>",
+   "D": "<p>They are essential to a valid translation.</p>"
   }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Independent local and global checks test both mathematics and its physical translation. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>A cylindrical temperature proportional to <span class=\"fl-inline\">\\ln(r/a)</span> solves the source-free equation away from the axis for any multiplier. Only the boundary temperatures or the integrated power fix its coefficient. Checking the units, flux and limiting behavior can then expose a sign or normalization error.</p>",
   "other": {
-   "A": "<p>Visual familiarity cannot detect a wrong sign, coefficient, or boundary. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>A lone number cannot establish dimensional or boundary consistency. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Symbol names carry no physical guarantee. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Visual familiarity cannot detect a wrong sign, coefficient, or boundary.</p>",
+   "C": "<p>A lone number cannot establish dimensional or boundary consistency.</p>",
+   "D": "<p>Symbol names carry no physical guarantee.</p>"
   }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Subject-specific scales and units cancel, leaving the shared boundary-value structure. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>For concentric circles with fixed values <span class=\"fl-inline\">u(a)</span> and <span class=\"fl-inline\">u(b)</span>, define the normalized height, temperature or potential as</p><span class=\"fl-display\">\\frac{u(r)-u(a)}{u(b)-u(a)}=\\frac{\\ln(r/a)}{\\ln(b/a)}.</span><p>With uniform coefficients, no sources and unequal boundary values, all three fields have the same fraction at the same radius. For instance <span class=\"fl-inline\">r=\\sqrt{ab}</span> gives one half.</p>",
   "other": {
-   "A": "<p>Conductivity, permittivity, tension, and diffusion coefficient have different meanings and units. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>Microscopic physics is specifically what the analog need not share. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Energy functionals differ between physical systems. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Conductivity, permittivity, tension, and diffusion coefficient have different meanings and units.</p>",
+   "B": "<p>Microscopic physics is specifically what the analog need not share.</p>",
+   "C": "<p>Energy functionals differ between physical systems.</p>"
   }
  },
  "FRQ-01": {
