@@ -75,7 +75,8 @@ Feynman.add('1-36', 'practice', {
     "<i>-0.3</i>",
     "<i>0.28</i>",
     "<i>0.3</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -218,7 +219,8 @@ Feynman.add('1-36', 'practice', {
     "<i>0.020 D</i>.",
     "<i>20 D</i>.",
     "<i>500 D</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
@@ -262,7 +264,8 @@ Feynman.add('1-36', 'practice', {
     "<i>4.0×10<sup>−10</sup> J</i>.",
     "<i>1.0×10<sup>−27</sup> J</i>.",
     "<i>500 J</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -471,7 +474,8 @@ Feynman.add('1-36', 'practice', {
     "<i>15 s<sup>−1</sup></i>",
     "<i>50 s<sup>−1</sup></i>",
     "<i>300 s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
@@ -493,18 +497,20 @@ Feynman.add('1-36', 'practice', {
     "It paints a physical black line on the object.",
     "It removes all direct excitation.",
     "It makes every uniform area maximally active."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>For <i>y<sub>i</sub>=e<sub>i</sub>-Σ<sub>j</sub>w<sub>ij</sub>e<sub>j</sub></i>, if <i>e<sub>i</sub>=10</i> and two neighbors each have <i>e=8</i> with <i>w=0.25</i>, then <i>y<sub>i</sub></i> is</p>",
+   "prompt": "<p>In the model <span class=\"fl-inline\">y_i=e_i-\\sum_j w_{ij}e_j</span>, let <span class=\"fl-inline\">e_i=10</span>. There are two neighbors, each with excitation <span class=\"fl-inline\">8</span> and inhibitory weight <span class=\"fl-inline\">0.25</span>. What is <span class=\"fl-inline\">y_i</span>?</p>",
    "choices": [
     "<i>14</i>",
     "<i>8</i>",
     "<i>6</i>",
     "<i>2</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",

@@ -62,7 +62,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Direct subtraction gives</p><span class=\"fl-display\">L-M=0.7-0.4=0.3.</span><p>It uses the signed opponent difference.</p>",
+  "why": "<p>The model assigns opposite signs to the two inputs. Subtract the middle-wave signal from the long-wave signal in that order.</p><span class=\"fl-display\">L-M=0.7-0.4=0.3.</span><p>Changing both inputs by the same amount leaves this difference unchanged, even though their sum changes.</p>",
   "other": {
    "A": "<p><i>1.1</i> is the sum <i>L+M</i>.</p>",
    "B": "<p>The sign is reversed relative to the defined expression.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-20": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Optical power in diopters is inverse focal length in meters:</p><span class=\"fl-display\">P=1/0.020=50\\,\\mathrm m^{-1}=50\\,\\mathrm D.</span><p>It performs the reciprocal with proper units.</p>",
+  "why": "<p>In the thin-lens model a shorter positive focal length means stronger convergence. Take the reciprocal of the focal length in meters to obtain the power in diopters.</p><span class=\"fl-display\">P=1/0.020=50\\,\\mathrm m^{-1}=50\\,\\mathrm D.</span><p>As a check, a lens of twice that focal length would have half this power.</p>",
   "other": {
    "B": "<p>It repeats focal length rather than optical power.</p>",
    "C": "<p>It is not the reciprocal of <i>0.020</i>.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Using <i>E=hc/λ</i>,</p><span class=\"fl-display\">E\\approx\\frac{(6.626\\times10^{-34})(3.00\\times10^8)}{5.00\\times10^{-7}}=3.98\\times10^{-19}\\,\\mathrm{J}.</span><p>It matches the visible-photon electron-volt scale.</p>",
+  "why": "<p>First convert <span class=\"fl-inline\">500\\,\\mathrm{nm}</span> to <span class=\"fl-inline\">5.00\\times10^{-7}\\,\\mathrm m</span>. Light at this vacuum wavelength has frequency <span class=\"fl-inline\">c/\\lambda=6.00\\times10^{14}\\,\\mathrm{Hz}</span>. Multiply by <span class=\"fl-inline\">h</span> to get the energy per photon.</p><span class=\"fl-display\">E\\approx\\frac{(6.626\\times10^{-34})(3.00\\times10^8)}{5.00\\times10^{-7}}=3.98\\times10^{-19}\\,\\mathrm{J}.</span><p>Dividing by <span class=\"fl-inline\">1.602\\times10^{-19}\\,\\mathrm{J/eV}</span> gives about <span class=\"fl-inline\">2.48\\,\\mathrm{eV}</span>.</p>",
   "other": {
    "B": "<p>It is about nine orders of magnitude too large.</p>",
    "C": "<p>It is far too small for visible light.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Average firing rate is count divided by duration:</p><span class=\"fl-display\">r=15/0.30=50\\,\\mathrm{s^{-1}}.</span><p>It uses the correct definition and unit.</p>",
+  "why": "<p>The interval contains fifteen spikes in less than a second. Divide the total count by the duration in seconds to express the rate per second.</p><span class=\"fl-display\">r=15/0.30=50\\,\\mathrm{s^{-1}}.</span><p>This is a mean rate. The count alone cannot tell whether the spikes were evenly spaced or concentrated in a burst.</p>",
   "other": {
    "A": "<p>It multiplies instead of dividing.</p>",
    "B": "<p>It ignores the subsecond interval.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 17,
-  "why": "<p>It gives the neighborhood imbalance that creates edge emphasis.</p>",
+  "why": "<p>Compare two units with excitation <span class=\"fl-inline\">10</span> and an inhibitory weight of <span class=\"fl-inline\">1/4</span> for each neighbor. With two equally bright neighbors the output is <span class=\"fl-inline\">10-(10+10)/4=5</span>. If one neighbor is dark, the output rises to <span class=\"fl-inline\">10-(10+0)/4=7.5</span>. Identical local illumination produces a larger response on the bright side of the boundary.</p>",
   "other": {
    "B": "<p>The circuit changes signals; it does not draw on objects.</p>",
    "C": "<p>Direct excitation remains present.</p>",
@@ -452,11 +452,11 @@ Feynman.add('1-36', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The two inhibitory contributions total <i>2(0.25)(8)=4</i>, so</p><span class=\"fl-display\">y_i=10-4=6.</span><p>It applies both weights to both neighbors.</p>",
+  "why": "<p>Each neighbor contributes <span class=\"fl-inline\">0.25(8)=2</span> units of inhibition. Subtract both weighted contributions from the direct input.</p><span class=\"fl-display\">y_i=10-4=6.</span><p>The result is below the excitation by exactly four units.</p>",
   "other": {
-   "A": "<p>It adds inhibition rather than subtracting it.</p>",
-   "B": "<p>It subtracts only half the total inhibition.</p>",
-   "D": "<p>It subtracts the neighbor excitations without the stated weights.</p>"
+   "A": "<p>Adding both neighbor terms gives <span class=\"fl-inline\">10+2+2=14</span>. The negative sign in the model makes them inhibitory.</p>",
+   "B": "<p>The value <span class=\"fl-inline\">10-2=8</span> includes the effect of only one neighbor. The second subtracts another two units.</p>",
+   "D": "<p>Subtracting a single unweighted neighbor gives <span class=\"fl-inline\">10-8=2</span>. The model subtracts a quarter of each of the two excitations.</p>"
   }
  },
  "MCQ-47": {
