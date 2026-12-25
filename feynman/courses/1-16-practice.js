@@ -31,7 +31,8 @@ Feynman.add('1-16', 'practice', {
     "<i>12.0 yr</i>",
     "<i>16.0 yr</i>",
     "<i>20.0 yr</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
@@ -47,13 +48,14 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>For the <i>8.00 ly</i>, <i>0.80c</i> twin trip, what is the jump in the Earth time assigned as simultaneous when the traveler switches from the outbound to inbound comoving frame?</p>",
+   "prompt": "<p>A traveler heads from Earth to a star <span class=\"fl-inline\">8.00\\,\\mathrm{ly}</span> away in Earth's frame at <span class=\"fl-inline\">0.80c</span>, then immediately returns at the same speed. At the turn, how much does the Earth time assigned as simultaneous advance when switching comoving frames?</p>",
    "choices": [
     "<i>12.8 yr</i>",
     "<i>6.40 yr</i>",
     "<i>3.60 yr</i>",
     "<i>16.4 yr</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +66,8 @@ Feynman.add('1-16', 'practice', {
     "<i>3/5</i>",
     "<i>5/3</i>",
     "<i>3</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +78,8 @@ Feynman.add('1-16', 'practice', {
     "<i>7.80 h</i>",
     "<i>5.00 h</i>",
     "<i>6.40 h</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -97,7 +101,8 @@ Feynman.add('1-16', 'practice', {
     "<i>0.385c</i>",
     "<i>0.50c</i>",
     "<i>0.946c</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -130,7 +135,8 @@ Feynman.add('1-16', 'practice', {
     "<i>u<sub>x</sub>=0.80c, u<sub>y</sub>=0.60c</i>",
     "<i>u<sub>x</sub>=0.48c, u<sub>y</sub>=0.36c</i>",
     "<i>u<sub>x</sub>=0.80c, u<sub>y</sub>=0.36c</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -141,7 +147,8 @@ Feynman.add('1-16', 'practice', {
     "<i>u'<sub>x</sub>=-v, u'<sub>y</sub>=c/γ<sub>v</sub></i>, with total speed <i>c</i>",
     "<i>u'<sub>x</sub>=v, u'<sub>y</sub>=c</i>, with total speed greater than <i>c</i>",
     "<i>u'<sub>x</sub>=-v/γ<sub>v</sub>, u'<sub>y</sub>=c</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -163,7 +170,8 @@ Feynman.add('1-16', 'practice', {
     "<i>w</i> can exceed <i>c</i> although coordinate speed <i>u</i> cannot.",
     "<i>w</i> is the speed measured by any inertial observer.",
     "<i>w=c/γ</i> for every massive particle."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",

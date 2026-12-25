@@ -22,7 +22,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Earth measures <i>10.0</i> years per leg. With <i>γ=1.667</i>, the traveler accumulates <i>10.0/1.667=6.00</i> years per leg, hence <i>12.0</i> years.</p><p><b>Diagnostic note.</b> Proper time is computed along a worldline. Add the two segment values only after identifying their common endpoint events.</p>",
+  "why": "<p>In Earth's frame the outbound and return legs each take <span class=\"fl-inline\">8.00/0.80=10.0</span> years. The traveler accumulates less time by the factor <span class=\"fl-inline\">\\sqrt{1-0.80^2}=0.60</span> on each leg.</p><span class=\"fl-display\">\\Delta\\tau=2(10.0\\,\\mathrm{yr})(0.60)</span><span class=\"fl-display\">=12.0\\,\\mathrm{yr}.</span><p>The idealized turn contributes no additional duration.</p>",
   "other": {
    "A": "<p>Six years is the traveler's proper time for only one <i>8.00 ly</i> leg.</p>",
    "C": "<p>Sixteen years resembles using contracted distance but forgetting the traveler's coordinate speed or both legs.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The simultaneity change is <i>Δ t<sub>jump</sub>=2vL/c<sup>2</sup>=2(0.80)(8.00) yr=12.8 yr</i>.</p><p><b>Diagnostic note.</b> Distant simultaneity changes when the traveler changes comoving frames; no Earth clock physically jumps.</p>",
+  "why": "<p>In Earth coordinates the turnaround event occurs at <span class=\"fl-inline\">t_T=10.0\\,\\mathrm{yr}</span> and <span class=\"fl-inline\">x=L</span>. Imposing simultaneity with that event gives an Earth clock reading of <span class=\"fl-inline\">t_T-vL/c^2</span> on the outward leg and <span class=\"fl-inline\">t_T+vL/c^2</span> on the return leg.</p><span class=\"fl-display\">t_{\\rm out}=3.60\\,\\mathrm{yr}</span><span class=\"fl-display\">t_{\\rm in}=16.4\\,\\mathrm{yr}</span><span class=\"fl-display\">t_{\\rm in}-t_{\\rm out}=12.8\\,\\mathrm{yr}.</span><p>The traveler changes which distant event is assigned the same time. The Earth clock itself runs continuously.</p>",
   "other": {
    "B": "<p>This is half the jump and omits the change from <i>+v</i> to <i>-v</i>.</p>",
    "C": "<p><i>3.60</i> years is the Earth time assigned by the outbound frame at turnaround, not the jump.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p>For recession, <i>k<sub>-</sub>=√((1-β)/(1+β))=√(0.2/1.8)=1/3</i>.</p><p><b>Diagnostic note.</b> Relativistic Doppler shift combines time dilation with changing source-receiver separation. It is an observed pulse-rate relation, not merely a distant clock comparison.</p>",
+  "why": "<p>During recession, successive light pulses have farther to travel. The longitudinal frequency factor for the received pulses includes this increasing travel time and the moving clock rate.</p><span class=\"fl-display\">\\frac{f_{\\rm rec}}{f_{\\rm emit}}=\\sqrt{\\frac{1-\\beta}{1+\\beta}}</span><span class=\"fl-display\">=\\sqrt{\\frac{0.20}{1.80}}=\\frac13.</span><p>Approach at the same speed would give the reciprocal factor.</p>",
   "other": {
    "B": "<p><i>3/5=1/γ</i> at this speed, a time-dilation factor without the propagation contribution.</p>",
    "C": "<p><i>5/3=γ</i>, not the received frequency ratio.</p>",
@@ -62,7 +62,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The segments contribute <i>5.00√(1-0.60<sup>2</sup>)=4.00</i> hours and <i>4.00√(1-0.80<sup>2</sup>)=2.40</i> hours, totaling <i>6.40</i> hours.</p><p><b>Diagnostic note.</b> The proper-time integrand is nonlinear in speed. An ordinary average speed generally cannot replace a piecewise calculation.</p>",
+  "why": "<p>Multiply each lab duration by its own inverse Lorentz factor. In hours the two contributions are</p><span class=\"fl-display\">\\Delta\\tau_1=5.00\\sqrt{1-0.60^2}=4.00</span><span class=\"fl-display\">\\Delta\\tau_2=4.00\\sqrt{1-0.80^2}=2.40.</span><p>The total is <span class=\"fl-inline\">6.40\\,\\mathrm h</span>. Averaging the speeds first would change the result because the clock-rate factor depends nonlinearly on speed.</p>",
   "other": {
    "A": "<p>Nine hours is laboratory coordinate time and ignores time dilation.</p>",
    "B": "<p>This value applies a single inappropriate averaged factor rather than integrating segment by segment.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 5,
-  "why": "<p><i>u'<sub>x</sub>=(0.80-0.60)c/(1-0.80×0.60)=0.20c/0.52=0.385c</i>.</p><p><b>Diagnostic note.</b> The denominator prevents ordinary speed addition from exceeding <i>c</i> and becomes nearly one in the low-speed limit.</p>",
+  "why": "<p>The moving frame travels in the same direction as the particle. Use the forward velocity transformation with the relative speed subtracted in the numerator.</p><span class=\"fl-display\">\\frac{u'_x}c=\\frac{0.80-0.60}{1-(0.80)(0.60)}</span><span class=\"fl-display\">=\\frac{0.20}{0.52}\\simeq0.385.</span><p>The positive sign agrees with the particle overtaking the moving frame.</p>",
   "other": {
    "A": "<p><i>0.20c</i> is the Galilean subtraction <i>u-v</i>.</p>",
    "C": "<p>This results from an incorrect denominator or rounding before division.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The inverse formulas give <i>u<sub>x</sub>=0.80c</i> and <i>u<sub>y</sub>=0.60c/γ<sub>0.8</sub>=0.36c</i>; the total is <i>0.877c&lt;c</i>.</p><p><b>Diagnostic note.</b> A transverse launch is not combined by a Euclidean component addition with unchanged <i>u'<sub>y</sub></i>.</p>",
+  "why": "<p>Since <span class=\"fl-inline\">u'_x=0</span>, the horizontal velocity in Earth's frame equals the spacecraft speed. The vertical distance is unchanged, but in the lab the elapsed time is longer by <span class=\"fl-inline\">\\gamma=5/3</span>.</p><span class=\"fl-display\">u_x=0.80c,\\qquad u_y=\\frac{0.60c}{5/3}=0.36c.</span><p>Combining these Earth-frame components gives a speed of about <span class=\"fl-inline\">0.877c</span>.</p>",
   "other": {
    "A": "<p>It ignores the spacecraft's longitudinal motion.</p>",
    "B": "<p>Components <i>0.80c</i> and <i>0.60c</i> would give total speed <i>c</i>, although the launched probe is massive.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The formulas give <i>u'<sub>x</sub>=-v</i>, <i>u'<sub>y</sub>=c/γ<sub>v</sub></i>, and <i>√(v<sup>2</sup>+c<sup>2</sup>/γ<sub>v</sub><sup>2</sup>)=c</i>.</p><p><b>Diagnostic note.</b> Direction is frame-dependent while the vacuum speed magnitude remains <i>c</i>; this is relativistic aberration.</p>",
+  "why": "<p>A transverse light ray has <span class=\"fl-inline\">u_x=0</span>. The boost therefore gives <span class=\"fl-inline\">u'_x=-v</span> and <span class=\"fl-inline\">u'_y=c/\\gamma_v</span>. Check the speed by squaring and adding the transformed components.</p><span class=\"fl-display\">|\\mathbf u'|^2=v^2+\\frac{c^2}{\\gamma_v^2}</span><span class=\"fl-display\">=v^2+c^2(1-v^2/c^2)=c^2.</span><p>The direction changes through aberration while the speed remains <span class=\"fl-inline\">c</span>.</p>",
   "other": {
    "A": "<p>A transverse ray in one frame is aberrated in another.</p>",
    "C": "<p>It both uses the wrong longitudinal sign and predicts a superluminal total.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 7,
-  "why": "<p>As <i>u</i> approaches <i>c</i>, <i>γ</i> grows without bound, so proper velocity may exceed <i>c</i> without carrying signals faster than light.</p><p><b>Diagnostic note.</b> Always ask which time parameter appears in a rate. A value greater than <i>c</i> is not automatically a forbidden coordinate speed.</p>",
+  "why": "<p>Proper velocity measures coordinate distance per unit traveler time, <span class=\"fl-inline\">w=dx/d\\tau</span> in one dimension. At coordinate speed <span class=\"fl-inline\">u=0.80c</span> the traveler accumulates <span class=\"fl-inline\">0.60</span> seconds per lab second.</p><span class=\"fl-display\">w=\\frac{0.80c}{0.60}=\\frac43c.</span><p>Using lab time for the same displacement gives the subluminal coordinate speed. No signal outruns a light pulse.</p>",
   "other": {
    "A": "<p>The bound applies to coordinate velocity <i>u=dx/dt</i>, not to <i>w=dx/dτ</i>.</p>",
    "C": "<p>Different inertial observers assign different coordinate and proper velocities.</p>",
