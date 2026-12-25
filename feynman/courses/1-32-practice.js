@@ -242,13 +242,14 @@ Feynman.add('1-32', 'practice', {
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Which term makes coherent two-source intensity differ from <i>I<sub>1</sub>+I<sub>2</sub></i>?</p>",
+   "prompt": "<p>Two coherent waves have the same polarization and amplitudes <span class=\"fl-inline\">A_j=\\sqrt{I_j}</span>. Which term makes their intensity differ from <span class=\"fl-inline\">I_1+I_2</span>?</p>",
    "choices": [
-    "<i>A<sub>1</sub>-A<sub>2</sub></i>",
-    "<i>A<sub>1</sub><sup>2</sup>-A<sub>2</sub> <sup>2</sup></i>",
-    "<i>2A<sub>1</sub>A<sub>2</sub>cos(φ<sub>1</sub>-φ<sub>2</sub>)</i>",
-    "<i>A<sub>1</sub>A<sub>2</sub>/2</i>"
-   ]
+    "<span class=\"fl-inline\">A_1-A_2</span>",
+    "<span class=\"fl-inline\">A_1^2-A_2^2</span>",
+    "<span class=\"fl-inline\">2A_1A_2\\cos(\\phi_1-\\phi_2)</span>",
+    "<span class=\"fl-inline\">A_1A_2/2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
@@ -259,7 +260,8 @@ Feynman.add('1-32', 'practice', {
     "becomes negative one.",
     "doubles.",
     "approaches zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
@@ -270,7 +272,8 @@ Feynman.add('1-32', 'practice', {
     "It averages regions with positive and negative cross terms.",
     "It stops each source from radiating.",
     "It necessarily makes polarizations orthogonal."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
@@ -281,7 +284,8 @@ Feynman.add('1-32', 'practice', {
     "<i>500 s</i>.",
     "<i>5.00 ms</i>.",
     "<i>2.00 ms</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
@@ -292,7 +296,8 @@ Feynman.add('1-32', 'practice', {
     "Four times one-source intensity",
     "Approximately the sum of their separate intensities",
     "A negative intensity"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -303,7 +308,8 @@ Feynman.add('1-32', 'practice', {
     "<i>√(N)</i>.",
     "<i>N</i>.",
     "<i>1/N</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -314,7 +320,8 @@ Feynman.add('1-32', 'practice', {
     "<i>N</i>.",
     "<i>√(N)</i>.",
     "<i>N/2</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -325,7 +332,8 @@ Feynman.add('1-32', 'practice', {
     "<i>√(N) A</i>.",
     "<i>A/N</i>.",
     "zero in every realization."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -336,7 +344,8 @@ Feynman.add('1-32', 'practice', {
     "<i>L<sub>c</sub>~ cτ<sub>c</sub></i>.",
     "<i>L<sub>c</sub>=c/τ<sub>c</sub><sup>2</sup></i>.",
     "<i>L<sub>c</sub>=√(cτ<sub>c</sub>)</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -347,7 +356,8 @@ Feynman.add('1-32', 'practice', {
     "They always have different polarizations.",
     "Their mutual cross terms average away for the specified measurement.",
     "Each source has zero phase at all times."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",

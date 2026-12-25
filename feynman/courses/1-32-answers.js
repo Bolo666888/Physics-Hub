@@ -202,7 +202,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The pair of cross products combine into <i>2A<sub>1</sub>A<sub>2</sub>cos(φ<sub>1</sub>-φ<sub>2</sub>)</i>, which may enhance or reduce intensity.</p>",
+  "why": "<p>For parallel polarizations write the two field phasors as <span class=\"fl-inline\">z_j=A_j e^{i\\phi_j}</span> in units where <span class=\"fl-inline\">I_j=A_j^2</span>. Expanding <span class=\"fl-inline\">|z_1+z_2|^2</span> leaves the two single-source terms and</p><span class=\"fl-display\">2\\operatorname{Re}(z_1z_2^*)=2A_1A_2\\cos(\\phi_1-\\phi_2).</span><p>Shifting one phase by <span class=\"fl-inline\">\\pi</span> reverses the sign of this extra term.</p>",
   "other": {
    "A": "<p>A linear amplitude difference describes only one opposite-phase special case, not the general intensity correction.</p>",
    "B": "<p>Difference of self terms is not the interference term produced by squaring a phasor sum.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Positive and negative cosine values balance over a full uniformly sampled phase cycle.</p>",
+  "why": "<p>For each sampled relative phase <span class=\"fl-inline\">\\delta</span>, the equally likely phase <span class=\"fl-inline\">\\delta+\\pi</span> contributes the opposite cosine. With fixed amplitudes the mean cross term therefore contains the factor</p><span class=\"fl-display\">\\frac1{2\\pi}\\int_0^{2\\pi}\\cos\\delta\\,d\\delta=0.</span><p>The separate intensities survive this average.</p>",
   "other": {
    "A": "<p>A mean cosine of one requires stable zero phase, not uniform sampling.</p>",
    "B": "<p>Negative one requires stable opposition rather than all phases.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Integrating over many fringe phases combines regions with opposite cross-term signs, reducing or eliminating observed modulation.</p>",
+  "why": "<p>Suppose the local cross term varies as <span class=\"fl-inline\">\\cos(2\\pi x/p)</span> across the detector, with fringe spacing <span class=\"fl-inline\">p</span>. Each bright half-period contributes as much excess signal as the next dark half-period removes. Uniform collection across a whole number of periods cancels the modulation exactly.</p>",
   "other": {
    "A": "<p>Detector aperture does not alter the vacuum wavelength of the arriving field.</p>",
    "C": "<p>Sources continue radiating; only the detector's spatial resolution changes.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 10,
-  "why": "<p><i>T<sub>b</sub>=1/Δν=1/500=0.00200 s=2.00 ms</i>.</p>",
+  "why": "<p>The relative phase advances at <span class=\"fl-inline\">2\\pi|\\nu_1-\\nu_2|</span> radians per second. Two successive intensity maxima require one full turn, so</p><span class=\"fl-display\">T_b=\\frac{2\\pi}{2\\pi(500\\,\\mathrm{Hz})}</span><span class=\"fl-display\">=0.00200\\,\\mathrm s=2.00\\,\\mathrm{ms}.</span>",
   "other": {
    "A": "<p>Half a second corresponds to a <i>2 Hz</i> difference.</p>",
    "B": "<p>Five hundred seconds is the reciprocal relation reversed by many orders of magnitude.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 10,
-  "why": "<p>A slow average removes the oscillating beat cross term, leaving <i>I<sub>1</sub>+I<sub>2</sub></i>, or twice one-source intensity for equal sources.</p>",
+  "why": "<p>For equal intensities <span class=\"fl-inline\">I_0</span> and parallel polarizations the beat signal is <span class=\"fl-inline\">2I_0[1+\\cos(2\\pi\\Delta\\nu\\,t+\\phi)]</span>. A long average removes the oscillating term and leaves <span class=\"fl-inline\">2I_0</span>. In particular, the maxima at <span class=\"fl-inline\">4I_0</span> are balanced by minima at zero.</p>",
   "other": {
    "A": "<p>The self-intensity terms remain positive even when the cross term averages away.</p>",
    "B": "<p>Four times one-source intensity requires stable in-phase fields, not averaging over many relative phases.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Random pairwise cross terms average to zero, leaving <i>N</i> equal self-intensity contributions.</p>",
+  "why": "<p>Expand the squared magnitude of the sum of <span class=\"fl-inline\">N</span> phasors. Each of the <span class=\"fl-inline\">N</span> diagonal terms contributes <span class=\"fl-inline\">A^2</span>. For <span class=\"fl-inline\">j\\ne k</span>, independent uniform phases give <span class=\"fl-inline\">\\langle e^{i(\\phi_j-\\phi_k)}\\rangle=0</span>, so only <span class=\"fl-inline\">NA^2</span> remains in the ensemble mean.</p>",
   "other": {
    "A": "<p><i>N<sup>2</sup></i> is the aligned coherent directional scaling, not the random-phase ensemble average.</p>",
    "B": "<p><i>√(N)</i> characterizes typical random resultant amplitude, not intensity.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Aligned fields make amplitude <i>NA</i>; squaring it gives directional intensity <i>N<sup>2</sup>A<sup>2</sup></i>.</p>",
+  "why": "<p>In the specified direction each phasor points the same way and has the same polarization. Add amplitudes first, then square.</p><span class=\"fl-display\">I_N/I_1=|NA|^2/|A|^2=N^2.</span><p>This is a directional enhancement. The intensity pattern can be very different at other angles where the phases fail to align.</p>",
   "other": {
    "B": "<p>Linear <i>N</i> scaling applies when pairwise cross terms average away.</p>",
    "C": "<p><i>√(N)</i> is a random-walk amplitude scale, not coherent intensity.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A two-dimensional random phasor walk has mean squared magnitude <i>NA<sup>2</sup></i>, giving typical magnitude of order <i>√(N) A</i>.</p>",
+  "why": "<p>A random phasor sum <span class=\"fl-inline\">Z</span> can point in any direction, giving <span class=\"fl-inline\">\\langle Z\\rangle=0</span>. Its squared length retains the <span class=\"fl-inline\">N</span> self-terms even when the cross terms cancel. Taking the square root gives the rms field scale</p><span class=\"fl-display\">\\sqrt{\\langle|Z|^2\\rangle}=\\sqrt{N}\\,A.</span>",
   "other": {
    "A": "<p><i>NA</i> requires all phases aligned, not random.</p>",
    "C": "<p>The result does not shrink inversely with source number.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-29": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A field remains correlated over the distance it propagates during the coherence time, giving the scale <i>cτ<sub>c</sub></i>.</p>",
+  "why": "<p>Two copies of a vacuum signal separated by a path difference <span class=\"fl-inline\">\\Delta L</span> reach a detector with delay <span class=\"fl-inline\">\\Delta L/c</span>. Setting that delay equal to <span class=\"fl-inline\">\\tau_c</span> gives <span class=\"fl-inline\">L_c\\sim c\\tau_c</span>. A coherence time of <span class=\"fl-inline\">1\\,\\mathrm{ns}</span> corresponds to about <span class=\"fl-inline\">0.30\\,\\mathrm m</span>.</p>",
   "other": {
    "A": "<p>Dividing time by speed has units incompatible with length.</p>",
    "C": "<p>This expression has incorrect dimensions.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-30": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Independence here means mutual correlations do not survive the specified detector averaging, so cross terms contribute negligibly.</p>",
+  "why": "<p>A detector combines the fields before time or ensemble averaging. In the same polarization its interference contribution is <span class=\"fl-inline\">2\\operatorname{Re}\\langle E_1 E_2^*\\rangle</span>. For independent radiators with uncorrelated uniform phases this term vanishes. Averaging just a few samples can leave a fluctuating residual.</p>",
   "other": {
    "A": "<p>Maxwell's linear equations still require fields from all sources to superpose.</p>",
    "B": "<p>Sources can share polarization and still be independent in temporal phase.</p>",
