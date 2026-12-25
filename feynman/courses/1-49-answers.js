@@ -102,17 +102,17 @@ Feynman.add('1-49', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The sine spatial factor must vanish at both ends, so its endpoint phase is an integer multiple of <i>π</i>.</p>",
+  "why": "<p>Fixing the left endpoint removes the cosine term from <span class=\"fl-inline\">X(x)=A\\sin(kx)+B\\cos(kx)</span>. At the right end a nonzero amplitude requires</p><span class=\"fl-display\">\\sin(kL)=0,\\qquad k_nL=n\\pi</span><p>with <span class=\"fl-inline\">n=1,2,\\ldots</span>. The choice <span class=\"fl-inline\">n=0</span> would make the spatial sine vanish everywhere.</p>",
   "other": {
    "A": "<p>This would omit valid odd half-wave counts.</p>",
    "B": "<p>That spectrum fits one fixed and one free boundary.</p>",
-   "D": "<p>This is dimensionally and trigonometrically unsupported.</p>"
+   "D": "<p>Both sides are dimensionless, but <span class=\"fl-inline\">\\sin(1/n)</span> is nonzero for every positive integer <span class=\"fl-inline\">n</span>. The right endpoint would move.</p>"
   }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Mode <i>n</i> fits <i>n</i> half-wavelengths into the length.</p>",
+  "why": "<p>Mode <span class=\"fl-inline\">n</span> has <span class=\"fl-inline\">n</span> intervals between consecutive nodes. Each interval spans half a wavelength, so</p><span class=\"fl-display\">L=n\\frac{\\lambda_n}{2},\\qquad\\lambda_n=\\frac{2L}{n}.</span><p>The fundamental therefore has wavelength <span class=\"fl-inline\">2L</span> and the second harmonic has wavelength <span class=\"fl-inline\">L</span>.</p>",
   "other": {
    "B": "<p>This misses the half-wavelength geometry.</p>",
    "C": "<p>That grows with mode number instead of shrinking.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-13": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Combining <i>k<sub>n</sub>=nπ/L</i> with <i>ω=ck</i> gives the harmonic ladder.</p>",
+  "why": "<p>The two fixed endpoints give <span class=\"fl-inline\">k_n=n\\pi/L</span>. In a nondispersive string <span class=\"fl-inline\">\\omega_n=ck_n</span>. Converting from radians to cycles per second,</p><span class=\"fl-display\">f_n=\\frac{\\omega_n}{2\\pi}=\\frac{nc}{2L}.</span><p>Every increment of one in <span class=\"fl-inline\">n</span> adds the fundamental frequency <span class=\"fl-inline\">c/(2L)</span>.</p>",
   "other": {
    "A": "<p>This makes higher modes lower in frequency.</p>",
    "B": "<p>This has time rather than frequency units.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-14": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Mode <i>n</i> has nodes at both ends plus <i>n-1</i> interior nodes.</p>",
+  "why": "<p>Set the fourth mode shape <span class=\"fl-inline\">\\sin(4\\pi x/L)</span> equal to zero. Its nodes are</p><span class=\"fl-display\">x=0,\\quad L/4,\\quad L/2,\\quad 3L/4,\\quad L.</span><p>Discard the two supports to count three interior nodes. In general an <span class=\"fl-inline\">n</span>th mode has <span class=\"fl-inline\">n-1</span> interior nodes.</p>",
   "other": {
    "A": "<p>This confuses loop count with interior-node count.</p>",
    "B": "<p>This counts all nodes including both endpoints.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Each half-wavelength between consecutive nodes forms one loop.</p>",
+  "why": "<p>The fourth mode fits four half-wavelengths into <span class=\"fl-inline\">L</span>. Its five nodes cut the string into four intervals, each with one antinode. Those four intervals are the four loops.</p>",
   "other": {
    "A": "<p>This is the interior-node count.</p>",
    "C": "<p>This is total node count, not loop count.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-16": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Wave speed and frequency scale as <i>√(T)</i>.</p>",
+  "why": "<p>The length and endpoint conditions fix each allowed wavelength. Tension changes the wave speed <span class=\"fl-inline\">c=\\sqrt{T/\\mu}</span>, so the same frequency ratio applies to every mode,</p><span class=\"fl-display\">\\frac{f'_n}{f_n}=\\frac{c'}{c}=\\sqrt{\\frac{4T}{T}}=2.</span><p>The natural frequencies all double.</p>",
   "other": {
    "B": "<p>This treats frequency as directly proportional to tension.</p>",
    "C": "<p>Increased restoring force raises, not lowers, frequency.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The fundamental is <i>c/(2L)</i>, inversely proportional to length.</p>",
+  "why": "<p>The lowest fixed-end mode fits half a wavelength into the string. Doubling the length therefore doubles its wavelength. At unchanged wave speed,</p><span class=\"fl-display\">f'_1=\\frac{c}{2(2L)}=\\frac{f_1}{2}.</span><p>The period becomes twice as long because a round trip covers twice the distance.</p>",
   "other": {
    "A": "<p>This reverses the length dependence.</p>",
    "C": "<p>No squared length appears.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Each sine mode satisfies the equation and boundaries, and linear sums remain solutions.</p>",
+  "why": "<p>For example, the initial shape <span class=\"fl-inline\">F(x)=\\sin(\\pi x/L)+0.2\\sin(3\\pi x/L)</span> satisfies both fixed-end conditions. Released from rest, each term acquires its own cosine time factor. Linearity makes their sum a solution, even though the shape is not a single sine and can change with time.</p>",
   "other": {
    "A": "<p>A suitable modal sum still vanishes at both ends.</p>",
    "B": "<p>It generally excites many natural frequencies.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-19": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The initial shape is exactly one spatial eigenfunction and zero velocity selects a cosine time factor.</p>",
+  "why": "<p>Compare <span class=\"fl-inline\">\\sin(2\\pi x/L)</span> with the allowed shapes <span class=\"fl-inline\">\\sin(n\\pi x/L)</span>. The index is exactly two. For speed <span class=\"fl-inline\">c</span>, the solution with zero initial velocity is</p><span class=\"fl-display\">y=A\\sin(2\\pi x/L)\\cos(2\\pi ct/L).</span><p>It has one interior node at <span class=\"fl-inline\">L/2</span> and no projection onto the other fixed-string modes.</p>",
   "other": {
    "A": "<p>One sine function is already a single basis element.</p>",
    "B": "<p>The spatial phase completes two half-waves, not one.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-20": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The sine spatial factor changes sign across each node.</p>",
+  "why": "<p>Two corresponding points in adjacent loops differ in position by <span class=\"fl-inline\">\\lambda/2</span>. The spatial factor changes sign because</p><span class=\"fl-display\">\\sin(kx+\\pi)=-\\sin(kx).</span><p>The time factor is common to the entire mode, so one loop moves up while its neighbor moves down. Their phase difference is <span class=\"fl-inline\">\\pi</span>.</p>",
   "other": {
    "B": "<p>Every point in one mode shares the same frequency.</p>",
    "C": "<p>The sign reverses across a node.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Allowed <i>k<sub>n</sub></i> are evenly spaced and a linear dispersion preserves that spacing in frequency.</p>",
+  "why": "<p>Fixed ends on a uniform string select evenly spaced wave numbers, <span class=\"fl-inline\">\\Delta k=\\pi/L</span>. Linear dispersion converts that spacing into</p><span class=\"fl-display\">\\Delta\\omega=c\\Delta k=\\frac{\\pi c}{L}.</span><p>Every frequency interval is the same. If bending stiffness changes the dispersion law, equal steps in <span class=\"fl-inline\">k</span> can correspond to unequal frequency intervals.</p>",
   "other": {
    "B": "<p>Two-dimensional spectra are generally nonharmonic.</p>",
    "C": "<p>Stiffness introduces dispersion and shifts high modes.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Multiplication by one mode and integration removes all distinct-mode cross terms.</p>",
+  "why": "<p>Write the initial displacement as a sum of fixed-string sines. Multiply by <span class=\"fl-inline\">\\sin(m\\pi x/L)</span> and integrate over the length. The cross terms vanish and the matching sine contributes its squared norm <span class=\"fl-inline\">L/2</span>. Thus</p><span class=\"fl-display\">a_m=\\frac2L\\int_0^L y(x,0)\\sin\\!\\left(\\frac{m\\pi x}{L}\\right)dx.</span><p>Repeating the projection on the initial velocity supplies the other initial data for each mode.</p>",
   "other": {
    "A": "<p>Frequencies do not directly give spatial coefficients.</p>",
    "B": "<p>All modes vanish at the endpoints, so those values cannot distinguish them.</p>",

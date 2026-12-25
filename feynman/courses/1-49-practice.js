@@ -123,35 +123,38 @@ Feynman.add('1-49', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>For a string fixed at <i>x=0</i> and <i>x=L</i>, allowed wave numbers satisfy</p>",
+   "prompt": "<p>A uniform ideal string is fixed at <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">x=L</span>. Which rule gives all positive allowed wave numbers for <span class=\"fl-inline\">n=1,2,\\ldots</span>?</p>",
    "choices": [
-    "<i>k<sub>n</sub>L=2nπ</i> only",
-    "<i>k<sub>n</sub>L=(n+1/2)π</i>",
-    "<i>k<sub>n</sub>L=nπ</i>",
-    "<i>k<sub>n</sub>L=1/n</i>"
-   ]
+    "<span class=\"fl-inline\">k_nL=2n\\pi</span> only",
+    "<span class=\"fl-inline\">k_nL=(n+1/2)\\pi</span>",
+    "<span class=\"fl-inline\">k_nL=n\\pi</span>",
+    "<span class=\"fl-inline\">k_nL=1/n</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 6,
    "prompt": "<p>The wavelengths of fixed-string modes are</p>",
    "choices": [
-    "<i>λ<sub>n</sub>=2L/n</i>",
-    "<i>λ<sub>n</sub>=L/n</i>",
-    "<i>λ<sub>n</sub>=2nL</i>",
-    "<i>λ<sub>n</sub>=n/(2L)</i>"
-   ]
+    "<span class=\"fl-inline\">\\lambda_n=2L/n</span>",
+    "<span class=\"fl-inline\">\\lambda_n=L/n</span>",
+    "<span class=\"fl-inline\">\\lambda_n=2nL</span>",
+    "<span class=\"fl-inline\">\\lambda_n=n/(2L)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>A uniform fixed string has natural frequencies</p>",
+   "prompt": "<p>A uniform ideal string of length <span class=\"fl-inline\">L</span> and wave speed <span class=\"fl-inline\">c</span> is fixed at both ends. What are its natural frequencies for <span class=\"fl-inline\">n=1,2,\\ldots</span>?</p>",
    "choices": [
-    "<i>f<sub>n</sub>=c/(2nL)</i>",
-    "<i>f<sub>n</sub>=2nL/c</i>",
-    "<i>f<sub>n</sub>=nc/(2L)</i>",
-    "<i>f<sub>n</sub>=n<sup>2</sup>c/L</i>"
-   ]
+    "<span class=\"fl-inline\">f_n=c/(2nL)</span>",
+    "<span class=\"fl-inline\">f_n=2nL/c</span>",
+    "<span class=\"fl-inline\">f_n=nc/(2L)</span>",
+    "<span class=\"fl-inline\">f_n=n^2c/L</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -162,18 +165,20 @@ Feynman.add('1-49', 'practice', {
     "5",
     "2",
     "3"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>The same <i>n=4</i> mode contains how many loops?</p>",
+   "prompt": "<p>For the <span class=\"fl-inline\">n=4</span> transverse mode of an ideal string fixed at both ends, how many loops are there between consecutive nodes across the entire string?</p>",
    "choices": [
     "3",
     "4",
     "5",
     "8"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -184,40 +189,44 @@ Feynman.add('1-49', 'practice', {
     "quadruples",
     "halves",
     "stays fixed"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>Doubling the string length with wave speed fixed makes the fundamental frequency</p>",
+   "prompt": "<p>An ideal string has two fixed ends. Doubling its length while keeping the wave speed fixed makes the fundamental frequency</p>",
    "choices": [
     "twice as large",
     "half as large",
     "four times as large",
     "unchanged"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>A nonsinusoidal initial string shape can solve the linear wave equation because it</p>",
+   "prompt": "<p>A smooth nonsinusoidal initial displacement that vanishes at both fixed ends can evolve according to the linear string equation because it</p>",
    "choices": [
     "forces the boundary to move",
     "has no natural frequencies",
     "is a superposition of allowed modes",
     "violates superposition"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 8,
-   "prompt": "<p>If <i>y(x,0)=Asin(2π x/L)</i> and initial velocity is zero, the ideal motion excites</p>",
+   "prompt": "<p>An ideal string fixed at <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">L</span> is released from rest with <span class=\"fl-inline\">y(x,0)=A\\sin(2\\pi x/L)</span> and <span class=\"fl-inline\">A\\ne0</span>. Which modes are excited?</p>",
    "choices": [
     "all even modes equally",
     "only mode <i>n=1</i>",
     "no mode",
     "only mode <i>n=2</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
@@ -228,18 +237,20 @@ Feynman.add('1-49', 'practice', {
     "at different frequencies",
     "with identical signed displacement",
     "only once and then stop"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
    "page": 8,
    "prompt": "<p>The exact harmonic spacing of a string relies most directly on</p>",
    "choices": [
-    "linear dispersion <i>ω=ck</i> and uniform boundaries",
+    "equally spaced fixed-end wave numbers and <span class=\"fl-inline\">\\omega=ck</span>",
     "two-dimensional confinement",
     "strong bending stiffness",
     "large-amplitude nonlinear motion"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-22",
@@ -250,7 +261,8 @@ Feynman.add('1-49', 'practice', {
     "endpoint values alone",
     "random sampling without a basis",
     "orthogonality of the sine mode shapes"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-23",
