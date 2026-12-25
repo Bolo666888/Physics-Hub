@@ -632,25 +632,29 @@ Feynman.add('3-10', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Historical exchange-model audit",
-   "prompt": "<p>A student says a proton and neutron bind because a classical pion shuttles between them along a definite route.</p><p><b>(a) (3 points)</b> Identify the conceptual category error.</p><p><b>(b) (3 points)</b> Replace it with an amplitude-level exchange statement.</p><p><b>(c) (3 points)</b> Explain what the Yukawa tail successfully predicts.</p><p><b>(d) (3 points)</b> Describe where the account fails.</p>"
+   "prompt": "<p>A student says a proton and neutron bind because a classical pion shuttles between them along a definite route.</p><p><b>(a) (3 points)</b> Identify the conceptual category error.</p><p><b>(b) (3 points)</b> Replace it with an amplitude-level exchange statement.</p><p><b>(c) (3 points)</b> Explain what the Yukawa tail successfully predicts.</p><p><b>(d) (3 points)</b> Describe where the account fails.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Hydrogen spin-space symmetry",
-   "prompt": "<p>Two electrons occupy a two-center ground-configuration model for <i>H<sub>2</sub></i>, whose measured ground-state equilibrium separation is about <i>0.74</i> Å.</p><p><b>(a) (3 points)</b> Write the two electron-assignment amplitudes.</p><p><b>(b) (3 points)</b> Construct symmetric and antisymmetric spatial combinations.</p><p><b>(c) (3 points)</b> Pair each with allowed spin symmetry.</p><p><b>(d) (3 points)</b> Explain why opposite spins permit the bonding sector while parallel spins forbid double occupancy of that same symmetric bonding state.</p>"
+   "prompt": "<p>Two electrons occupy a two-center ground-configuration model for <i>H<sub>2</sub></i>, whose measured ground-state equilibrium separation is about <i>0.74</i> Å.</p><p><b>(a) (3 points)</b> Write the two electron-assignment amplitudes.</p><p><b>(b) (3 points)</b> Construct symmetric and antisymmetric spatial combinations.</p><p><b>(c) (3 points)</b> Pair each with allowed spin symmetry.</p><p><b>(d) (3 points)</b> Explain why opposite spins permit the bonding sector while parallel spins forbid double occupancy of that same symmetric bonding state.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Pauli-principle correction",
-   "prompt": "<p>A report claims two electrons can never share the same spatial orbital.</p><p><b>(a) (3 points)</b> State the correct total-state antisymmetry rule.</p><p><b>(b) (3 points)</b> Construct the allowed same-orbital spin state.</p><p><b>(c) (3 points)</b> Show its exchange sign.</p><p><b>(d) (3 points)</b> Apply the result to one chemical example.</p>"
+   "prompt": "<p>A report claims two electrons can never share the same spatial orbital.</p><p><b>(a) (3 points)</b> State the correct total-state antisymmetry rule.</p><p><b>(b) (3 points)</b> Construct the allowed same-orbital spin state.</p><p><b>(c) (3 points)</b> Show its exchange sign.</p><p><b>(d) (3 points)</b> Apply the result to one chemical example.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Exchange is not a classical force",
-   "prompt": "<p>Singlet and triplet hydrogen energy curves differ even without an explicit spin term.</p><p><b>(a) (3 points)</b> Identify the indistinguishable alternatives.</p><p><b>(b) (3 points)</b> Show how their plus or minus interference changes spatial density.</p><p><b>(c) (3 points)</b> Connect spatial symmetry to Hamiltonian expectation values.</p><p><b>(d) (3 points)</b> Increase separation and predict the splitting.</p>"
+   "prompt": "<p>Singlet and triplet hydrogen energy curves differ even without an explicit spin term.</p><p><b>(a) (3 points)</b> Identify the indistinguishable alternatives.</p><p><b>(b) (3 points)</b> Show how their plus or minus interference changes spatial density.</p><p><b>(c) (3 points)</b> Connect spatial symmetry to Hamiltonian expectation values.</p><p><b>(d) (3 points)</b> Increase separation and predict the splitting.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
