@@ -172,7 +172,7 @@ Feynman.add('1-20', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 7,
-  "why": "<p>A perpendicular derivative moves the vector tip sideways while preserving magnitude instantaneously.</p><p><b>Reasoning checkpoint:</b> Distinguish vector change from magnitude change.</p>",
+  "why": "<p>For nonzero angular momentum, differentiate the squared length using the torque law about a fixed inertial origin.</p><span class=\"fl-display\">\\frac{d}{dt}|\\mathbf L|^2=2\\mathbf L\\cdot\\boldsymbol\\tau.</span><p>A perpendicular torque makes this derivative zero. The tip of <span class=\"fl-inline\">\\mathbf L</span> still moves sideways at a rate set by the nonzero torque.</p>",
   "other": {
    "A": "<p>Direction change is a real effect.</p>",
    "B": "<p>Torque does not change mass.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-20', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Time integration gives angular impulse; angle integration gives work.</p><p><b>Reasoning checkpoint:</b> Let units identify the ledger before integrating.</p>",
+  "why": "<p>Integrating <span class=\"fl-inline\">d\\mathbf L/dt=\\boldsymbol\\tau</span> over time yields angular impulse, a vector. For rotation about a fixed point, power is <span class=\"fl-inline\">\\boldsymbol\\tau\\cdot\\boldsymbol\\omega</span>. With <span class=\"fl-inline\">d\\boldsymbol\\theta=\\boldsymbol\\omega\\,dt</span> along the path, the two integrals are</p><span class=\"fl-display\">\\Delta\\mathbf L=\\int\\boldsymbol\\tau\\,dt,</span><span class=\"fl-display\">W=\\int\\boldsymbol\\tau\\cdot d\\boldsymbol\\theta.</span><p>The second expression is a scalar measured in joules. It can vanish even while the first integral is nonzero.</p>",
   "other": {
    "B": "<p>Angular impulse has angular-momentum dimensions, not energy.</p>",
    "C": "<p>Work has energy dimensions.</p>",
@@ -242,9 +242,9 @@ Feynman.add('1-20', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 9,
-  "why": "<p>A vector rotating with precession rate satisfies <i>d</i><b><i>L</i></b><i>/dt=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>.</p><p><b>Reasoning checkpoint:</b> Cross-product order fixes precession direction.</p>",
+  "why": "<p>During a short interval <span class=\"fl-inline\">\\Delta t</span>, precession turns the angular momentum by the infinitesimal rotation <span class=\"fl-inline\">\\boldsymbol\\Omega\\Delta t</span>. Divide the resulting vector change by the interval to find</p><span class=\"fl-display\">\\boldsymbol\\tau=\\frac{d\\mathbf L}{dt}=\\boldsymbol\\Omega\\times\\mathbf L.</span><p>For example, precession about <span class=\"fl-inline\">+z</span> carries <span class=\"fl-inline\">\\mathbf L</span> along <span class=\"fl-inline\">+x</span> toward <span class=\"fl-inline\">+y</span>, which sets the cross-product order.</p>",
   "other": {
-   "A": "<p>This is dimensionally wrong.</p>",
+   "A": "<p>The units of torque are angular momentum divided by time. Dividing by a frequency instead multiplies the units of angular momentum by time.</p>",
    "B": "<p>Reversed order gives the negative torque.</p>",
    "C": "<p>Vector addition is not the derivative relation.</p>"
   }
@@ -312,7 +312,7 @@ Feynman.add('1-20', 'answers', {
  "MCQ-32": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Horizontal pivot components can curve center-of-mass motion.</p><p><b>Reasoning checkpoint:</b> Eliminating a force from one torque equation does not remove it from translation.</p>",
+  "why": "<p>The pivot force acts at the point used to compute torque, so its lever arm there is zero. The center of mass still travels around a circle of radius <span class=\"fl-inline\">\\rho</span>. Its inward acceleration requires a horizontal force</p><span class=\"fl-display\">F_{\\rm horiz}=M\\Omega^2\\rho.</span><p>Gravity is vertical, so the pivot provides that horizontal component as well as supporting the weight.</p>",
   "other": {
    "A": "<p>The center traces a circle and needs horizontal acceleration.</p>",
    "B": "<p>A pivot supplies support and centripetal force.</p>",
@@ -322,9 +322,9 @@ Feynman.add('1-20', 'answers', {
  "MCQ-33": {
   "answer": "B",
   "page": 10,
-  "why": "<p>It can redirect <b><i>L</i></b> while transferring no instantaneous energy.</p><p><b>Reasoning checkpoint:</b> Check derivative direction and power separately.</p>",
+  "why": "<p>A torque perpendicular to <span class=\"fl-inline\">\\mathbf L</span> redirects it. Energy transfer instead depends on the projection along <span class=\"fl-inline\">\\boldsymbol\\omega</span>.</p><span class=\"fl-display\">\\dot K=\\boldsymbol\\tau\\cdot\\boldsymbol\\omega.</span><p>For a rotor about a fixed point with <span class=\"fl-inline\">\\mathbf L\\parallel\\boldsymbol\\omega</span>, a transverse torque has zero instantaneous power. For an asymmetric rotor the two vectors can differ in direction, so perpendicularity to <span class=\"fl-inline\">\\mathbf L</span> alone does not guarantee zero power.</p>",
   "other": {
-   "A": "<p>Perpendicular torque has zero dot-product power with a parallel spin direction.</p>",
+   "A": "<p>In principal-axis spin, angular velocity is along the angular momentum, so this torque supplies zero instantaneous power.</p>",
    "C": "<p>Direction change is dynamical change.</p>",
    "D": "<p>Perpendicular vectors are not parallel.</p>"
   }
@@ -392,7 +392,7 @@ Feynman.add('1-20', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 12,
-  "why": "<p>One principal component is scaled without changing its direction.</p><p><b>Reasoning checkpoint:</b> Parallelism is an eigenvector condition.</p>",
+  "why": "<p>For a nonzero spin about a principal axis of positive moment <span class=\"fl-inline\">I_j</span>, the inertia tensor simply multiplies that direction by its eigenvalue.</p><span class=\"fl-display\">\\mathbf L=\\mathsf I\\boldsymbol\\omega=I_j\\boldsymbol\\omega.</span><p>Combining components with unequal principal moments generally changes the direction. In a degenerate eigenspace every direction in the subspace is itself principal.</p>",
   "other": {
    "A": "<p>Mixed-axis motion in an asymmetric body generally misaligns the vectors.</p>",
    "B": "<p>Nonzero energy alone says nothing about direction.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-20', 'answers', {
  "MCQ-48": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Ordered finite rotations differ, while products of infinitesimal angles are negligible to first order.</p><p><b>Reasoning checkpoint:</b> Angular velocity is a vector even though finite orientation is not globally additive.</p>",
+  "why": "<p>Apply two positive quarter turns about fixed axes to a vector initially along <span class=\"fl-inline\">+z</span>. Turning about <span class=\"fl-inline\">x</span> first takes it to <span class=\"fl-inline\">-y</span>, where a turn about <span class=\"fl-inline\">y</span> leaves it. Turning about <span class=\"fl-inline\">y</span> first gives <span class=\"fl-inline\">+x</span>, which the <span class=\"fl-inline\">x</span> turn leaves unchanged. The final directions differ. For infinitesimal turns the first order-sensitive term is proportional to the product of the two small angles, so it drops out at first order.</p>",
   "other": {
    "B": "<p>A book-rotation counterexample disproves commutation.</p>",
    "C": "<p>Rotation generators are axial, not ordinary polar displacement vectors.</p>",

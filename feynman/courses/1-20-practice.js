@@ -196,7 +196,8 @@ Feynman.add('1-20', 'practice', {
     "change only mass.",
     "change angular-momentum direction without instantaneously changing its magnitude.",
     "force angular momentum to zero."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -225,11 +226,12 @@ Feynman.add('1-20', 'practice', {
    "page": 9,
    "prompt": "<p>Which pair distinguishes the two rotational integrals?</p>",
    "choices": [
-    "<i>∫</i><b><i>τ</i></b> <i>dt</i> changes <b><i>L</i></b>; <i>∫</i><b><i>τ</i></b><i>· d</i><b><i>θ</i></b> is work.",
+    "<span class=\"fl-inline\">\\int\\boldsymbol\\tau\\,dt</span> changes <span class=\"fl-inline\">\\mathbf L</span> and <span class=\"fl-inline\">\\int\\boldsymbol\\tau\\cdot d\\boldsymbol\\theta</span> gives rotational work.",
     "Both always equal energy.",
     "Both always equal angular momentum.",
     "Time and angle can be interchanged dimensionlessly."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-22",
@@ -269,11 +271,12 @@ Feynman.add('1-20', 'practice', {
    "page": 10,
    "prompt": "<p>For steady precession of constant-magnitude <b><i>L</i></b>,</p>",
    "choices": [
-    "<b><i>τ</i></b><i>=</i><b><i>L</i></b><i>/Ω</i>.",
-    "<b><i>τ</i></b><i>=</i><b><i>L</i></b><i>×</i><b><i>Ω</i></b>.",
-    "<b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>+</i><b><i>L</i></b>.",
-    "<b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>."
-   ]
+    "<span class=\"fl-inline\">\\tau=L/\\Omega</span>.",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\mathbf L\\times\\boldsymbol\\Omega</span>.",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\Omega+\\mathbf L</span>.",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\Omega\\times\\mathbf L</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -350,18 +353,20 @@ Feynman.add('1-20', 'practice', {
     "is always zero.",
     "produces the gravitational torque about itself.",
     "can include horizontal components that accelerate the center of mass."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 11,
-   "prompt": "<p>Which statement about ideal perpendicular torque is correct?</p>",
+   "prompt": "<p>A rigid rotor about a fixed point experiences a nonzero torque perpendicular to its nonzero angular momentum. Which statement is correct?</p>",
    "choices": [
     "It must increase spin energy.",
     "It can have zero power while redirecting angular momentum.",
     "It cannot change motion.",
     "It makes <b><i>L</i></b><i>∥</i><b><i>τ</i></b>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -438,7 +443,8 @@ Feynman.add('1-20', 'practice', {
     "Whenever energy is nonzero",
     "Whenever torque is nonzero",
     "For rotation exactly about one principal axis"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
@@ -526,7 +532,8 @@ Feynman.add('1-20', 'practice', {
     "commute in every order.",
     "are ordinary polar vectors.",
     "can be integrated as three independent scalar angles without convention."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-49",
