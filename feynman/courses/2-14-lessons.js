@@ -12,7 +12,7 @@ Feynman.add('2-14', 'lessons', [
     "heading": "Why magnetism needs a vector potential"
    },
    {
-    "body": "<p><b>Problem.</b> Verify that <b><i>A</i></b><i><sub>1</sub>=xB<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span> and <b><i>A</i></b><i><sub>2</sub>=-yB<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> produce <b><i>B</i></b> <i>=B<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>.</p><p><b>Solution.</b> For <b><i>A</i></b><i><sub>1</sub></i>, <i>B<sub>z</sub>=∂ A<sub>y</sub>/∂ x=B<sub>0</sub></i>. For <b><i>A</i></b><i><sub>2</sub></i>, <i>B<sub>z</sub>=-∂ A<sub>x</sub>/∂ y=B<sub>0</sub></i>. Their difference is a gradient and their curls agree.</p><p><b>Interpretation and check.</b> Different component patterns can represent identical magnetism.</p>",
+    "body": "<p><b>Problem.</b> Verify that <span class=\"fl-inline\">\\mathbf A_1=xB_0\\hat{\\mathbf y}</span> and <span class=\"fl-inline\">\\mathbf A_2=-yB_0\\hat{\\mathbf x}</span> both produce the uniform field <span class=\"fl-inline\">B_0\\hat{\\mathbf z}</span>. Find a gauge function relating them.</p><p><b>Solution.</b> Both potentials are independent of <span class=\"fl-inline\">z</span> and have no <span class=\"fl-inline\">z</span> component. Only the <span class=\"fl-inline\">z</span> component of the curl can survive. Evaluate <span class=\"fl-inline\">\\partial_x A_y-\\partial_y A_x</span> in turn.</p><span class=\"fl-display\">B_{1z}=B_0-0,\\qquad B_{2z}=0-(-B_0).</span><p>To go from the first potential to the second, the required change has components <span class=\"fl-inline\">(-B_0y,-B_0x,0)</span>. Integrating the first component with respect to <span class=\"fl-inline\">x</span> suggests <span class=\"fl-inline\">\\chi=-B_0xy</span>. Its <span class=\"fl-inline\">y</span> derivative gives the other component, confirming <span class=\"fl-inline\">\\mathbf A_2=\\mathbf A_1+\\nabla\\chi</span>.</p>",
     "heading": "Worked Example 1 - Two gauges for one uniform field",
     "kind": "example"
    },
@@ -21,7 +21,7 @@ Feynman.add('2-14', 'lessons', [
     "heading": "Gauge freedom"
    },
    {
-    "body": "<p><b>Problem.</b> A circular path of radius <i>0.20 m</i> lies perpendicular to uniform <i>0.50 T</i>. Find <i>∮</i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b>.</p><p><b>Solution.</b> The circulation equals flux: <i>Φ<sub>B</sub>=Bπ r<sup>2</sup>=(0.50)π(0.20)<sup>2</sup>=6.28×10<sup>−2</sup> Wb</i>.</p><p><b>Interpretation and check.</b> The result is gauge invariant for a smooth single-valued transformation.</p>",
+    "body": "<p><b>Problem.</b> A circle of radius <span class=\"fl-inline\">0.20\\,\\mathrm m</span> has its positive normal along a uniform <span class=\"fl-inline\">0.50\\,\\mathrm T</span> field. Find <span class=\"fl-inline\">\\oint\\mathbf A\\cdot d\\boldsymbol\\ell</span>.</p><p><b>Solution.</b> Use the flat disk bounded by the circle. Stokes’ theorem replaces the circulation by the surface integral of <span class=\"fl-inline\">\\nabla\\times\\mathbf A</span>, which is the magnetic field. The normal component is constant on the disk.</p><span class=\"fl-display\">\\oint\\mathbf A\\cdot d\\boldsymbol\\ell=B\\pi r^2=6.28\\times10^{-2}\\,\\mathrm{Wb}.</span><p>Reversing the traversal reverses the sign. Adding a smooth, single-valued gauge gradient contributes the difference of its scalar function at the two endpoints, zero for this closed path.</p>",
     "heading": "Worked Example 2 - Flux from vector-potential circulation",
     "kind": "example"
    },
@@ -62,7 +62,7 @@ Feynman.add('2-14', 'lessons', [
     "heading": "Source integral for known volume currents"
    },
    {
-    "body": "<p><b>Problem.</b> Show that <i>(μ<sub>0</sub>/4π)∫</i> <b><i>j</i></b> <i>dV/R</i> has vector-potential units.</p><p><b>Solution.</b> <i>μ<sub>0</sub></i> has units <i>T m A<sup>−1</sup></i>, while <i>j dV/R</i> has amperes, so the product is <i>T m</i>.</p><p><b>Interpretation and check.</b> Curl contributes an inverse length and returns tesla.</p>",
+    "body": "<p><b>Problem.</b> Check the dimensions of the steady-current potential <span class=\"fl-inline\">(\\mu_0/4\\pi)\\int\\mathbf j\\,dV/R</span>. How does its curl recover field units?</p><p><b>Solution.</b> Current density measures amperes per square metre. A volume factor contributes three powers of length and the inverse distance removes one, giving</p><span class=\"fl-display\">[\\mathbf j\\,dV/R]=(\\mathrm{A/m^2})\\,\\mathrm{m^3}/\\mathrm m=\\mathrm A.</span><p>The constant <span class=\"fl-inline\">\\mu_0</span> has units <span class=\"fl-inline\">\\mathrm{T\\,m/A}</span>, so the vector potential has units <span class=\"fl-inline\">\\mathrm{T\\,m}</span>. Taking its curl divides by a length to recover tesla. Integrating along a path instead gives <span class=\"fl-inline\">\\mathrm{T\\,m^2}</span>, a weber of magnetic flux.</p>",
     "heading": "Worked Example 3 - Dimensional check on the source integral",
     "kind": "example"
    },
@@ -99,7 +99,7 @@ Feynman.add('2-14', 'lessons', [
     "heading": "Logarithmic vector potential outside a wire"
    },
    {
-    "body": "<p><b>Problem.</b> For a long wire, find <i>A<sub>z</sub>(r<sub>2</sub>)-A<sub>z</sub>(r<sub>1</sub>)</i>.</p><p><b>Solution.</b> Using the logarithmic form gives <i>-(μ<sub>0</sub>I/2π)ln(r<sub>2</sub>/r<sub>1</sub>)</i>; the arbitrary reference radius cancels.</p><p><b>Interpretation and check.</b> Potential differences and curls remain finite even when the infinite-wire absolute reference is unsuitable.</p>",
+    "body": "<p><b>Problem.</b> A long straight wire carries current <span class=\"fl-inline\">I</span> along <span class=\"fl-inline\">+z</span>. In a translationally symmetric gauge find <span class=\"fl-inline\">A_z(r_2)-A_z(r_1)</span> at two exterior radii.</p><p><b>Solution.</b> For an axial potential the field satisfies <span class=\"fl-inline\">B_\\phi=-dA_z/dr</span>. Insert the wire field and integrate radially between the two points.</p><span class=\"fl-display\">A_z(r_2)-A_z(r_1)=-\\frac{\\mu_0 I}{2\\pi}\\int_{r_1}^{r_2}\\frac{dr}{r}.</span><p>The result is <span class=\"fl-inline\">-(\\mu_0 I/2\\pi)\\ln(r_2/r_1)</span>. The logarithm has a dimensionless argument and the arbitrary reference radius has canceled. Sending the reference all the way to infinity would give a divergent logarithm for an infinite wire. Two finite radii avoid that problem.</p>",
     "heading": "Worked Example 4 - Straight-wire vector potential difference",
     "kind": "example"
    },
@@ -108,7 +108,7 @@ Feynman.add('2-14', 'lessons', [
     "heading": "Recovering the circular field from the curl"
    },
    {
-    "body": "<p><b>Problem.</b> Differentiate <i>A<sub>z</sub>=-(μ<sub>0</sub>I/2π)ln r</i> to find the exterior field magnitude.</p><p><b>Solution.</b> The cylindrical curl gives <i>B<sub>φ</sub>=-dA<sub>z</sub>/dr=μ<sub>0</sub>I/(2π r)</i>.</p><p><b>Interpretation and check.</b> The sign matches circulation around conventional current.</p>",
+    "body": "<p><b>Problem.</b> Differentiate <span class=\"fl-inline\">A_z=-(\\mu_0 I/2\\pi)\\ln(r/r_0)</span> to recover the field outside a long wire. The reference radius <span class=\"fl-inline\">r_0</span> is fixed.</p><p><b>Solution.</b> Increasing <span class=\"fl-inline\">r</span> reduces <span class=\"fl-inline\">A_z</span> for positive current, so the radial derivative is negative. The cylindrical curl contributes a second minus sign.</p><span class=\"fl-display\">B_\\phi=-\\frac{dA_z}{dr}=\\frac{\\mu_0 I}{2\\pi r}.</span><p>The reference radius drops out. For current along <span class=\"fl-inline\">+z</span> the field circles counterclockwise when viewed from <span class=\"fl-inline\">+z</span>. Integrating it around a circle gives <span class=\"fl-inline\">2\\pi rB_\\phi=\\mu_0 I</span>, consistent with Ampère’s law.</p>",
     "heading": "Worked Example 5 - Recover wire field",
     "kind": "example"
    },
