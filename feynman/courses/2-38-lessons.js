@@ -255,22 +255,22 @@ Feynman.add('2-38', 'lessons', [
   "page": 13,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> A <i>12 kN</i> tensile force acts on <i>60 mm<sup>2</sup></i>; <i>Y=200 GPa</i>. Find stress and strain.</p><p><b>Plan.</b> Divide force by area, then stress by modulus.</p><p><b>Solution.</b> <i>σ=200 MPa</i> and <i>ε=1.0×10<sup>−3</sup></i>.</p><p><b>Interpretation.</b> The strain is one part in one thousand.</p><p><b>Verification.</b> Pascals divided by pascals is dimensionless.</p><p><b>Extension.</b> A two-meter bar extends two millimeters.</p>",
+    "body": "<p><b>Problem.</b> A <span class=\"fl-inline\">12\\,\\mathrm{kN}</span> tensile force acts uniformly over <span class=\"fl-inline\">60\\,\\mathrm{mm^2}</span> in a bar with <span class=\"fl-inline\">Y=200\\,\\mathrm{GPa}</span>. Find the stress, elastic strain and extension of a two-meter length.</p><p><b>Solution.</b> Each square millimeter is <span class=\"fl-inline\">10^{-6}\\,\\mathrm{m^2}</span>. Under uniaxial loading within the linear regime,</p><span class=\"fl-display\">\\sigma=\\frac{12000}{60\\times10^{-6}}\\,\\mathrm{Pa}=200\\,\\mathrm{MPa},\\qquad \\varepsilon=\\frac{\\sigma}{Y}=\\frac{200}{200000}=0.001.</span><p><b>Check.</b> Stress and modulus have the same units, so strain is dimensionless. A strain of one part per thousand gives <span class=\"fl-inline\">\\Delta L=\\varepsilon L=0.002\\,\\mathrm m=2\\,\\mathrm{mm}</span>.</p>",
     "heading": "Worked Example 1 - Bar stress and strain",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A bar has <i>Y=70 GPa</i>, <i>A=100 mm<sup>2</sup></i>, and <i>L=0.50 m</i>. Find axial <i>k</i>.</p><p><b>Plan.</b> Use <i>k=YA/L</i>.</p><p><b>Solution.</b> <i>k=1.4×10<sup>7</sup> N/m</i>.</p><p><b>Interpretation.</b> Geometry converts material modulus to device stiffness.</p><p><b>Verification.</b> Doubling length halves the result.</p><p><b>Extension.</b> Two identical bars in parallel double stiffness.</p>",
+    "body": "<p><b>Problem.</b> A bar has <span class=\"fl-inline\">Y=70\\,\\mathrm{GPa}</span>, <span class=\"fl-inline\">A=100\\,\\mathrm{mm^2}</span> and <span class=\"fl-inline\">L=0.50\\,\\mathrm m</span>. Find its axial spring constant.</p><p><b>Solution.</b> Substitute stress <span class=\"fl-inline\">F/A</span> and strain <span class=\"fl-inline\">\\Delta L/L</span> into Hooke’s law. Rearranging gives <span class=\"fl-inline\">F=(YA/L)\\Delta L</span>.</p><span class=\"fl-display\">k=\\frac{YA}{L}=\\frac{(70\\times10^9)(10^{-4})}{0.50}\\,\\mathrm{N/m}=1.4\\times10^7\\,\\mathrm{N/m}.</span><p><b>Check.</b> Doubling the length halves <span class=\"fl-inline\">k</span>. Two identical bars in parallel extend by the same amount and share the load, so their combined stiffness is <span class=\"fl-inline\">2.8\\times10^7\\,\\mathrm{N/m}</span>.</p>",
     "heading": "Worked Example 2 - Specimen spring constant",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A bar has axial strain <i>0.0020</i> and <i>ν=0.30</i>. Find transverse strain.</p><p><b>Plan.</b> Apply the signed Poisson relation.</p><p><b>Solution.</b> <i>ε<sub>⊥</sub> =-νε=-6.0×10<sup>−4</sup></i>.</p><p><b>Interpretation.</b> Positive Poisson ratio gives lateral contraction in tension.</p><p><b>Verification.</b> Strain is dimensionless.</p><p><b>Extension.</b> An auxetic material with negative <i>ν</i> would expand laterally.</p>",
+    "body": "<p><b>Problem.</b> A freely contracting bar has axial strain <span class=\"fl-inline\">0.0020</span> and Poisson ratio <span class=\"fl-inline\">\\nu=0.30</span>. Find the transverse strain.</p><p><b>Solution.</b> The definition under uniaxial stress is <span class=\"fl-inline\">\\nu=-\\varepsilon_\\perp/\\varepsilon_\\parallel</span>. Hence</p><span class=\"fl-display\">\\varepsilon_\\perp=-0.30(0.0020)=-6.0\\times10^{-4}.</span><p>The negative sign means that a width of <span class=\"fl-inline\">10\\,\\mathrm{mm}</span> decreases by <span class=\"fl-inline\">0.006\\,\\mathrm{mm}</span>.</p><p><b>Check.</b> An auxetic sample with <span class=\"fl-inline\">\\nu=-0.30</span> at the same axial strain would increase its width by the same amount.</p>",
     "heading": "Worked Example 3 - Poisson contraction",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For <i>Y=210 GPa</i> and <i>ν=0.30</i>, find <i>K</i> and <i>G</i>.</p><p><b>Plan.</b> Use isotropic modulus conversions.</p><p><b>Solution.</b> <i>K=175 GPa</i> and <i>G≈80.8 GPa</i>.</p><p><b>Interpretation.</b> Volume change is stiffer than shear for this material.</p><p><b>Verification.</b> Both values are positive and have pressure units.</p><p><b>Extension.</b> As <i>ν→1/2</i>, <i>K</i> diverges while <i>G</i> stays finite.</p>",
+    "body": "<p><b>Problem.</b> For an isotropic linear solid with <span class=\"fl-inline\">Y=210\\,\\mathrm{GPa}</span> and <span class=\"fl-inline\">\\nu=0.30</span>, find the bulk and shear moduli.</p><p><b>Solution.</b> Convert the uniaxial constants to the responses to volume change and shear.</p><span class=\"fl-display\">K=\\frac{Y}{3(1-2\\nu)}=\\frac{210}{1.2}\\,\\mathrm{GPa}=175\\,\\mathrm{GPa}.</span><span class=\"fl-display\">G=\\frac{Y}{2(1+\\nu)}=\\frac{210}{2.6}\\,\\mathrm{GPa}\\simeq80.8\\,\\mathrm{GPa}.</span><p><b>Check.</b> Both are positive pressures. Holding <span class=\"fl-inline\">Y</span> fixed as <span class=\"fl-inline\">\\nu\\to1/2</span> from below sends <span class=\"fl-inline\">K</span> to infinity while <span class=\"fl-inline\">G\\to Y/3=70\\,\\mathrm{GPa}</span>. Shear can remain finite in the incompressible limit.</p>",
     "heading": "Worked Example 4 - Bulk and shear moduli",
     "kind": "example"
    },
@@ -328,19 +328,19 @@ Feynman.add('2-38', 'lessons', [
     "body": "<p><b>Question.</b> How can two bars of the same material have different stiffness?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Young's modulus is the same, but specimen stiffness <i>YA/L</i> depends on cross section and length.</p>"
+    "answer": "<p><b>Answer.</b> The material fixes <span class=\"fl-inline\">Y</span> in the linear regime. The force for a given extension also depends on geometry through <span class=\"fl-inline\">k=YA/L</span>. Doubling the area doubles <span class=\"fl-inline\">k</span>, while doubling the length halves it.</p>"
    },
    {
     "body": "<p><b>Question.</b> Does a rigid-body rotation create infinitesimal elastic strain?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The symmetric displacement gradient removes pure rotation.</p>"
+    "answer": "<p><b>Answer.</b> No. For a small rotation <span class=\"fl-inline\">\\theta</span> about <span class=\"fl-inline\">z</span>, <span class=\"fl-inline\">u_x=-\\theta y</span> and <span class=\"fl-inline\">u_y=\\theta x</span>. The two shear derivatives cancel in <span class=\"fl-inline\">\\varepsilon_{xy}=(\\partial_y u_x+\\partial_x u_y)/2</span>, and the diagonal derivatives vanish.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why does nearly incompressible rubber still deform easily?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Its bulk modulus is large, but its shear modulus can be much smaller, so shape change is easy while volume change is hard.</p>"
+    "answer": "<p><b>Answer.</b> A large bulk modulus suppresses volume change. A much smaller shear modulus still permits an easy shape change. A stretched strip can become longer and thinner with almost the same volume.</p>"
    },
    {
     "body": "<p><b>Question.</b> Where is torsional shear largest in a solid circular shaft?</p>",
