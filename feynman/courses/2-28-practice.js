@@ -604,37 +604,43 @@ Feynman.add('2-28', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Shell self-energy integral",
-   "prompt": "<p>A thin shell of radius <i>a</i> carries charge <i>q</i>.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A thin spherical shell of radius <span class=\"fl-inline\">a</span> carries a uniformly distributed charge <span class=\"fl-inline\">q</span> in vacuum.</p><p><b>(a) (3 points)</b> Determine the field inside and outside.</p><p><b>(b) (3 points)</b> Integrate the field energy and identify both integration limits.</p><p><b>(c) (3 points)</b> Locate the divergence in the point limit.</p><p><b>(d) (3 points)</b> Double the radius at fixed charge and check the scaling by an independent assembly argument.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Energy localization near the cutoff",
-   "prompt": "<p>Compare energy in <i>a&lt;r&lt;2a</i> with the full exterior energy.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A uniformly charged conducting sphere of radius <span class=\"fl-inline\">a</span> is at rest in vacuum.</p><p><b>(a) (3 points)</b> Write the energy in a thin spherical layer outside the conductor.</p><p><b>(b) (3 points)</b> Derive the energy between radii <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">b&gt;a</span>.</p><p><b>(c) (3 points)</b> Compare the energy in <span class=\"fl-inline\">a&lt;r&lt;2a</span> with the entire exterior energy.</p><p><b>(d) (3 points)</b> Generalize to <span class=\"fl-inline\">b=na</span> and find the radius enclosing <span class=\"fl-inline\">90\\%</span> of the field energy.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Momentum-density integration",
-   "prompt": "<p>A spherical charge distribution moves slowly with velocity <b><i>v</i></b>.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A spherically symmetric charge distribution translates slowly with velocity <span class=\"fl-inline\">\\mathbf v</span>.</p><p><b>(a) (3 points)</b> Give the leading magnetic field and electromagnetic momentum density.</p><p><b>(b) (3 points)</b> Resolve the component along the motion and perform the angular average.</p><p><b>(c) (3 points)</b> Express total field momentum in terms of electrostatic energy <span class=\"fl-inline\">U_{\\rm em}</span>.</p><p><b>(d) (3 points)</b> Compare reversal of the charge with reversal of the velocity.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Electromagnetic inertia",
-   "prompt": "<p>An experiment measures the low-speed momentum of a supported charged shell.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A supported spherical shell moves at a small speed <span class=\"fl-inline\">v</span>. A calculation gives field momentum <span class=\"fl-inline\">P_{\\rm em}=4U_{\\rm em}v/(3c^2)</span>.</p><p><b>(a) (3 points)</b> State what an impulse experiment on the whole shell measures.</p><p><b>(b) (3 points)</b> Extract the electromagnetic coefficient of inertia.</p><p><b>(c) (3 points)</b> Compare with the value one would infer from rest energy alone.</p><p><b>(d) (3 points)</b> Specify what a relativistic consistency check must include.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Classical electron scale",
-   "prompt": "<p>Construct a length by equating a Coulomb energy scale to electron rest energy.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>Define a classical length <span class=\"fl-inline\">r_e</span> by setting the Coulomb energy scale equal to the electron rest energy. Use <span class=\"fl-inline\">e^2/(4\\pi\\epsilon_0)=1.440\\,\\mathrm{MeV\\,fm}</span>, <span class=\"fl-inline\">m_ec^2=0.511\\,\\mathrm{MeV}</span> and <span class=\"fl-inline\">\\hbar c=197.3\\,\\mathrm{MeV\\,fm}</span>.</p><p><b>(a) (3 points)</b> Specify the definition and its assumptions.</p><p><b>(b) (3 points)</b> Solve for the length and check units.</p><p><b>(c) (3 points)</b> Evaluate the length and explain whether this determines a physical boundary.</p><p><b>(d) (3 points)</b> Compare it with the reduced Compton wavelength.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Poincare stress accounting",
-   "prompt": "<p>A classical charged sphere is held static despite mutual repulsion.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A classical charged sphere is kept static by an internal supporting material.</p><p><b>(a) (3 points)</b> Identify the outward traction and the required support.</p><p><b>(b) (3 points)</b> Write the energy–momentum balance for the combined system.</p><p><b>(c) (3 points)</b> Explain why the support matters even in uniform motion.</p><p><b>(d) (3 points)</b> Remove the support and describe what remains conserved.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
