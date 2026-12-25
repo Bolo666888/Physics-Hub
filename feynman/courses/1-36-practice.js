@@ -342,40 +342,44 @@ Feynman.add('1-36', 'practice', {
     "<i>λ r</i>.",
     "<i>δλ</i>.",
     "<i>δ/r</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>In the same model, diffraction blur scales as</p>",
+   "prompt": "<p>In a compound eye of radius <span class=\"fl-inline\">r</span>, each facet has diameter <span class=\"fl-inline\">\\delta</span>. For light of wavelength <span class=\"fl-inline\">\\lambda</span>, how does the angular blur due to diffraction at one facet scale?</p>",
    "choices": [
     "<i>λ/δ</i>.",
     "<i>δ/λ</i>.",
     "<i>r/λ</i>.",
     "<i>δ r</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Minimizing <i>δ/r+λ/δ</i> gives</p>",
+   "prompt": "<p>In a compound-eye model, the angular blur is <span class=\"fl-inline\">\\delta/r+\\lambda/\\delta</span>. At fixed eye radius <span class=\"fl-inline\">r</span> and wavelength <span class=\"fl-inline\">\\lambda</span>, which positive facet diameter minimizes it?</p>",
    "choices": [
     "<i>δ=λ r</i>.",
     "<i>δ=r/λ</i>.",
     "<i>δ=√(λ r)</i>.",
     "<i>δ=λ/r</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 10,
    "prompt": "<p>For <i>r=4.0 mm</i> and <i>λ=400 nm</i>, <i>√(λ r)</i> is</p>",
    "choices": [
-    "<i>4.0 nm</i>.",
-    "<i>4.0 μ m</i>.",
-    "<i>400 μ m</i>.",
-    "<i>40 μ m</i>."
-   ]
+    "<span class=\"fl-inline\">4.0\\,\\mathrm{nm}</span>",
+    "<span class=\"fl-inline\">4.0\\,\\mu\\mathrm m</span>",
+    "<span class=\"fl-inline\">400\\,\\mu\\mathrm m</span>",
+    "<span class=\"fl-inline\">40\\,\\mu\\mathrm m</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
@@ -386,7 +390,8 @@ Feynman.add('1-36', 'practice', {
     "a factor of three.",
     "a factor of one ninth.",
     "no factor at all."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",

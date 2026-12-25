@@ -302,7 +302,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Facet axes separated by size <i>δ</i> over eye radius <i>r</i> subtend an angle of order <i>δ/r</i>. Smaller facets sample directions more finely geometrically.</p><p>It is dimensionless and follows arc-length geometry.</p>",
+  "why": "<p>In a closely packed array of facets the distance between neighboring centers is about one diameter <span class=\"fl-inline\">\\delta</span>. On a sphere of radius <span class=\"fl-inline\">r</span> that arc subtends the angle</p><span class=\"fl-display\">\\Delta\\theta_{\\rm sample}\\simeq\\frac{\\delta}{r}.</span><p>Smaller facets improve the sampling interval, even while they worsen diffraction.</p>",
   "other": {
    "A": "<p>It is the reciprocal and grows for smaller facets.</p>",
    "B": "<p>The product has dimensions of area.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Aperture diffraction broadens as wavelength increases and as diameter decreases, producing the scale <i>λ/δ</i> up to an order-one constant.</p><p>It has the correct dimensionless ratio and limiting behavior.</p>",
+  "why": "<p>Across an aperture of diameter <span class=\"fl-inline\">\\delta</span>, a ray at small angle <span class=\"fl-inline\">\\theta</span> produces a path difference of order <span class=\"fl-inline\">\\delta\\theta</span>. A path difference comparable to a wavelength leads to cancellation, giving a diffraction angle of order <span class=\"fl-inline\">\\lambda/\\delta</span>. A smaller facet therefore spreads the response over a wider angle.</p>",
   "other": {
    "B": "<p>It predicts better resolution for shorter apertures in the wrong way.</p>",
    "C": "<p>Eye radius is not the single-facet diffraction diameter.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Differentiate and set to zero:</p><span class=\"fl-display\">\\frac1r-\\frac{\\lambda }{\\delta^2}=0\\;\\Rightarrow\\;\\delta^2=\\lambda  r.</span><p>The positive square root supplies the optimum length.</p>",
+  "why": "<p>Hold <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">\\lambda</span> fixed and differentiate the total angular blur with respect to the facet diameter <span class=\"fl-inline\">\\delta</span>. The two contributions vary in opposite directions.</p><span class=\"fl-display\">\\frac1r-\\frac{\\lambda }{\\delta^2}=0\\;\\Rightarrow\\;\\delta^2=\\lambda  r.</span><p>The positive root <span class=\"fl-inline\">\\delta=\\sqrt{\\lambda r}</span> gives a minimum since the second derivative is <span class=\"fl-inline\">2\\lambda/\\delta^3&gt;0</span>. At that diameter the two blur terms are equal.</p>",
   "other": {
    "A": "<p>It has dimensions of length squared.</p>",
    "B": "<p>It is dimensionless, not a diameter.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Convert units and calculate:</p><span class=\"fl-display\">\\sqrt{(4.0\\times10^{-7})(4.0\\times10^{-3})}=\\sqrt{1.6\\times10^{-9}}=4.0\\times10^{-5}\\,\\mathrm{m}=40\\,\\mu\\mathrm m.</span><p>Units and square root are both consistent.</p>",
+  "why": "<p>The geometric mean requires a common length unit. Converting millimeters and nanometers to meters before multiplying gives</p><span class=\"fl-display\">\\sqrt{(4.0\\times10^{-7})(4.0\\times10^{-3})}=\\sqrt{1.6\\times10^{-9}}=4.0\\times10^{-5}\\,\\mathrm{m}=40\\,\\mu\\mathrm m.</span><p>Check the two terms at that diameter. Both <span class=\"fl-inline\">40\\,\\mu\\mathrm m/(4.0\\,\\mathrm{mm})</span> and <span class=\"fl-inline\">400\\,\\mathrm{nm}/(40\\,\\mu\\mathrm m)</span> equal <span class=\"fl-inline\">0.010</span>, as expected at the optimum.</p>",
   "other": {
    "A": "<p>It loses four orders of magnitude.</p>",
    "B": "<p>It is smaller by a factor of ten.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Since <i>δ<sub>opt</sub></i> is proportional to <i>√(r)</i>, multiplying radius by nine multiplies optimum diameter by three.</p><p><i>√(9)=3</i>.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">\\delta_{\\rm opt}=\\sqrt{\\lambda r}</span> for both eyes. At fixed wavelength the ratio is</p><span class=\"fl-display\">\\frac{\\delta_{\\rm opt}(9r)}{\\delta_{\\rm opt}(r)}=\\sqrt9=3.</span><p>Although the optimal diameter triples, the ratio of diameter to radius falls by a factor of three. The minimum angular blur also falls by that factor.</p>",
   "other": {
    "A": "<p>It treats the square-root dependence as linear.</p>",
    "C": "<p>The optimum grows rather than shrinks with radius.</p>",
