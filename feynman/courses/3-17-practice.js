@@ -604,25 +604,29 @@ Feynman.add('3-17', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Commutation and conserved sectors",
-   "prompt": "<p>A state is prepared in one eigenvalue sector of a unitary symmetry <i>Q</i>.</p><p><b>(a) (3 points)</b> State the symmetry criterion.</p><p><b>(b) (3 points)</b> Prove the sector is preserved.</p><p><b>(c) (3 points)</b> Discuss degeneracy within the sector.</p><p><b>(d) (3 points)</b> Add a weak breaking perturbation and predict a transition.</p>"
+   "prompt": "<p>A state is prepared in one eigenvalue sector of a unitary symmetry <i>Q</i>.</p><p><b>(a) (3 points)</b> State the symmetry criterion.</p><p><b>(b) (3 points)</b> Prove the sector is preserved.</p><p><b>(c) (3 points)</b> Discuss degeneracy within the sector.</p><p><b>(d) (3 points)</b> Add a weak breaking perturbation and predict a transition.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Symmetric law, asymmetric state",
-   "prompt": "<p>A rotationally invariant Hamiltonian evolves a localized directional packet.</p><p><b>(a) (3 points)</b> Explain why the state need not be invariant.</p><p><b>(b) (3 points)</b> Relate rotated preparations.</p><p><b>(c) (3 points)</b> Identify conserved information.</p><p><b>(d) (3 points)</b> Describe an ensemble test.</p>"
+   "prompt": "<p>A rotationally invariant Hamiltonian evolves a localized directional packet.</p><p><b>(a) (3 points)</b> Explain why the state need not be invariant.</p><p><b>(b) (3 points)</b> Relate rotated preparations.</p><p><b>(c) (3 points)</b> Identify conserved information.</p><p><b>(d) (3 points)</b> Describe an ensemble test.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Parity and nondegeneracy",
-   "prompt": "<p>A one-dimensional even potential has a nondegenerate bound energy.</p><p><b>(a) (3 points)</b> Define the parity operation.</p><p><b>(b) (3 points)</b> Prove definite parity.</p><p><b>(c) (3 points)</b> Classify an example with one node.</p><p><b>(d) (3 points)</b> Explain the degeneracy caveat.</p>"
+   "prompt": "<p>A one-dimensional even potential has a nondegenerate bound energy.</p><p><b>(a) (3 points)</b> Define the parity operation.</p><p><b>(b) (3 points)</b> Prove definite parity.</p><p><b>(c) (3 points)</b> Classify an example with one node.</p><p><b>(d) (3 points)</b> Explain the degeneracy caveat.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Polar and axial vectors",
-   "prompt": "<p>A parity transformation acts on <b><i>r</i></b> <i>,</i> <b><i>p</i></b> <i>,</i> <b><i>L</i></b>, and spin.</p><p><b>(a) (3 points)</b> Classify the four quantities.</p><p><b>(b) (3 points)</b> Derive the result for orbital angular momentum.</p><p><b>(c) (3 points)</b> Classify <b><i>S</i></b> <i>·</i> <b><i>p</i></b>.</p><p><b>(d) (3 points)</b> Connect the result to a decay asymmetry.</p>"
+   "prompt": "<p>A parity transformation acts on <b><i>r</i></b> <i>,</i> <b><i>p</i></b> <i>,</i> <b><i>L</i></b>, and spin.</p><p><b>(a) (3 points)</b> Classify the four quantities.</p><p><b>(b) (3 points)</b> Derive the result for orbital angular momentum.</p><p><b>(c) (3 points)</b> Classify <b><i>S</i></b> <i>·</i> <b><i>p</i></b>.</p><p><b>(d) (3 points)</b> Connect the result to a decay asymmetry.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
