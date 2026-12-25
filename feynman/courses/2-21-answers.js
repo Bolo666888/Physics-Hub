@@ -62,61 +62,61 @@ Feynman.add('2-21', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Maxwell equations can be reorganized into wave equations for potentials. A causal Green-function solution maps charge and current history into those potentials. The fields then follow through gradient, time derivative, and curl operations, closing the logical chain from sources to radiation. Light is not added to electromagnetism as a separate postulate; it is a propagating solution selected by sources and causal boundary conditions. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E=-\\nabla \\phi -\\frac{\\partial \\mathbf A}{\\partial t},\\quad\\mathbf B=\\nabla \\times\\mathbf A</span><p>Verify that the potential definitions make magnetic divergence vanish identically and Faraday's law hold identically.</p>",
+  "why": "<p>Maxwell’s equations with specified sources, compatible boundary data and no incoming radiation admit a retarded-potential construction. In the Lorenz gauge the potentials obey sourced wave equations. Recover the observable fields from</p><span class=\"fl-display\">\\mathbf E=-\\nabla \\phi -\\frac{\\partial \\mathbf A}{\\partial t},\\quad\\mathbf B=\\nabla \\times\\mathbf A</span><p>A gauge change <span class=\"fl-inline\">\\mathbf A\\to\\mathbf A+\\nabla\\chi</span>, <span class=\"fl-inline\">\\phi\\to\\phi-\\partial_t\\chi</span> cancels from both definitions, so gauge freedom leaves the predicted fields unchanged.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "C": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>The term <span class=\"fl-inline\">-\\partial_t\\mathbf A</span> can supply the transverse radiation field. Omitting it loses part of the electric field.</p>",
+   "B": "<p>The Lorenz-gauge vector source is the current density. In the retarded construction both sources are evaluated at emission times.</p>",
+   "C": "<p>The gauge is a representation choice. A field measurement cannot select a unique <span class=\"fl-inline\">\\mathbf A</span> among gauge-equivalent potentials.</p>"
   }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Light is not added to electromagnetism as a separate postulate; it is a propagating solution selected by sources and causal boundary conditions. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E=-\\nabla \\phi -\\frac{\\partial \\mathbf A}{\\partial t},\\quad\\mathbf B=\\nabla \\times\\mathbf A</span><p>Retarded potentials solve Maxwell's sourced wave equations, and differentiating those potentials yields the moving-charge fields used to describe light.</p>",
+  "why": "<p>Use the definitions of the fields for smooth potentials.</p><span class=\"fl-display\">\\mathbf E=-\\nabla \\phi -\\frac{\\partial \\mathbf A}{\\partial t},\\quad\\mathbf B=\\nabla \\times\\mathbf A</span><p>The divergence of a curl vanishes, so <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>. Taking the electric curl annihilates the gradient and gives <span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t(\\nabla\\times\\mathbf A)=-\\partial_t\\mathbf B</span>. The two equations containing charge and current still restrict the potentials.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>Both require equations relating potentials to sources. Arbitrary smooth potentials need not describe a prescribed charge or current.</p>",
+   "B": "<p>The curl identity proves Faraday’s law, but the divergence of a gradient generally leaves a nonzero Laplacian in electric Gauss law.</p>",
+   "D": "<p>The magnetic divergence is automatic. The magnetic curl involves second derivatives that must satisfy the sourced field equation.</p>"
   }
  },
  "MCQ-09": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Substituting the potential definitions into Maxwell equations leaves coupled derivative terms. Choosing the Lorenz gauge cancels the mixed terms, so the scalar potential is driven by rho over epsilon naught and each vector-potential component is driven by the matching component of J over epsilon naught c squared, equivalently mu naught J. Gauge choice is a computational organization that preserves the physical fields while exposing causal propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\begin{aligned}\\nabla^2\\phi-c^{-2}\\partial_t^2\\phi&amp;=-\\rho/\\epsilon_0,\\\\\\nabla^2\\mathbf A-c^{-2}\\partial_t^2\\mathbf A&amp;=-\\mu_0\\mathbf J,\\\\\\nabla\\cdot\\mathbf A&amp;=-c^{-2}\\partial_t\\phi.\\end{aligned}</span><p>Combine the Lorenz condition with charge continuity and verify that the retarded scalar and vector sources are mutually consistent.</p>",
+  "why": "<p>In Gauss’s law, <span class=\"fl-inline\">-\\nabla\\cdot\\mathbf E=\\nabla^2\\phi+\\partial_t\\nabla\\cdot\\mathbf A</span>. Choose the divergence of <span class=\"fl-inline\">\\mathbf A</span> to make the second term <span class=\"fl-inline\">-c^{-2}\\partial_t^2\\phi</span>. The same choice cancels the mixed gradient in Ampère’s law.</p><span class=\"fl-display\">\\begin{aligned}\\nabla^2\\phi-c^{-2}\\partial_t^2\\phi&amp;=-\\rho/\\epsilon_0,\\\\\\nabla^2\\mathbf A-c^{-2}\\partial_t^2\\mathbf A&amp;=-\\mu_0\\mathbf J,\\\\\\nabla\\cdot\\mathbf A&amp;=-c^{-2}\\partial_t\\phi.\\end{aligned}</span><p>The scalar source is charge density, and the vector source is current density. The gauge choice adds no measured field.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>The Coulomb gauge gives a scalar Poisson equation. Its vector equation generally retains a term involving the scalar potential.</p>",
+   "B": "<p>The positive sign reinforces the mixed term. Cancellation requires opposite signs in the Lorenz combination.</p>",
+   "D": "<p>In SI units <span class=\"fl-inline\">\\mathbf A</span> has dimensions of <span class=\"fl-inline\">\\phi</span> divided by speed. Its divergence matches <span class=\"fl-inline\">c^{-2}\\partial_t\\phi</span>.</p>"
   }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Gauge choice is a computational organization that preserves the physical fields while exposing causal propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\begin{aligned}\\nabla^2\\phi-c^{-2}\\partial_t^2\\phi&amp;=-\\rho/\\epsilon_0,\\\\\\nabla^2\\mathbf A-c^{-2}\\partial_t^2\\mathbf A&amp;=-\\mu_0\\mathbf J,\\\\\\nabla\\cdot\\mathbf A&amp;=-c^{-2}\\partial_t\\phi.\\end{aligned}</span><p>The Lorenz condition links the divergence of vector potential to the time derivative of scalar potential and yields separate sourced wave equations.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">L=\\nabla^2-c^{-2}\\partial_t^2</span>. Apply a divergence to the vector equation and <span class=\"fl-inline\">c^{-2}\\partial_t</span> to the scalar equation, then add.</p><span class=\"fl-display\">\\begin{aligned}\\nabla^2\\phi-c^{-2}\\partial_t^2\\phi&amp;=-\\rho/\\epsilon_0,\\\\\\nabla^2\\mathbf A-c^{-2}\\partial_t^2\\mathbf A&amp;=-\\mu_0\\mathbf J,\\\\\\nabla\\cdot\\mathbf A&amp;=-c^{-2}\\partial_t\\phi.\\end{aligned}</span><p>Since <span class=\"fl-inline\">1/(\\epsilon_0c^2)=\\mu_0</span> the result is</p><span class=\"fl-display\">L(\\nabla\\cdot\\mathbf A+c^{-2}\\partial_t\\phi)=-\\mu_0(\\nabla\\cdot\\mathbf J+\\partial_t\\rho).</span><p>The left side vanishes in the Lorenz gauge, so the source must conserve charge locally.</p>",
   "other": {
-   "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "B": "<p>Net outward current lowers the enclosed charge. The two derivatives must have opposite values.</p>",
+   "C": "<p>Nonzero divergence is allowed when the local charge density changes. Only a steady density requires zero current divergence.</p>",
+   "D": "<p>The divergence enters charge conservation. Circulating currents with curl are compatible with both wave equations.</p>"
   }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The symbol psi may stand for scalar potential or one Cartesian component of vector potential, while s stands for its corresponding source. Linearity permits point responses to be added and separates mathematical propagation from the later physical interpretation. One Green function solves many electromagnetic source problems because the propagation operator is the same. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\nabla ^2\\psi -\\frac1{c^2}\\frac{\\partial ^2\\psi }{\\partial t^2}=-s</span><p>Substitute the units appropriate to scalar and vector potentials and confirm that the source term matches the wave operator.</p>",
+  "why": "<p>Linearity allows the fields from separate source elements to add. The differential operator alone does not specify whether a disturbance travels outward from a source or comes inward from the boundary.</p><span class=\"fl-display\">\\nabla ^2\\psi -\\frac1{c^2}\\frac{\\partial ^2\\psi }{\\partial t^2}=-s</span><p>If <span class=\"fl-inline\">L\\psi=-s</span> and <span class=\"fl-inline\">Lh=0</span>, then <span class=\"fl-inline\">L(\\psi+h)=-s</span>. Retarded data with no independent incoming or initial wave select the delayed superposition.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>A homogeneous solution can be added without changing the source. Initial and boundary conditions restrict this freedom.</p>",
+   "B": "<p>It is the fields that obey the linear equation. Squaring before addition loses phase-dependent cross terms.</p>",
+   "D": "<p>Time reversal interchanges outgoing and incoming behavior. Retarded and advanced solutions generally have different source histories.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 14,
-  "why": "<p>One Green function solves many electromagnetic source problems because the propagation operator is the same. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\nabla ^2\\psi -\\frac1{c^2}\\frac{\\partial ^2\\psi }{\\partial t^2}=-s</span><p>Each component reduces to a linear wave equation whose solution is a superposition of delayed point-source responses.</p>",
+  "why": "<p>A spatial derivative contributes inverse length. A time derivative multiplied by <span class=\"fl-inline\">1/c</span> has the same units. Hence the two terms in the wave operator have units <span class=\"fl-inline\">[\\psi]/{\\rm m}^2</span>.</p><span class=\"fl-display\">\\nabla ^2\\psi -\\frac1{c^2}\\frac{\\partial ^2\\psi }{\\partial t^2}=-s</span><p>For <span class=\"fl-inline\">\\psi=\\phi</span> this is volts per square meter, matching <span class=\"fl-inline\">\\rho/\\epsilon_0</span>. For a component of <span class=\"fl-inline\">\\mathbf A</span> it is tesla per meter, matching a component of <span class=\"fl-inline\">\\mu_0\\mathbf J</span>.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "C": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>These are first spatial derivatives of the potentials. Each term in <span class=\"fl-inline\">L</span> includes two derivatives.</p>",
+   "B": "<p>These units come from two time derivatives alone. The coefficient <span class=\"fl-inline\">c^{-2}</span> converts the time factors to inverse length squared.</p>",
+   "C": "<p>A volume density has three inverse powers of length, but the constants <span class=\"fl-inline\">\\epsilon_0</span> and <span class=\"fl-inline\">\\mu_0</span> carry units too. The differential operator fixes the result.</p>"
   }
  },
  "MCQ-13": {

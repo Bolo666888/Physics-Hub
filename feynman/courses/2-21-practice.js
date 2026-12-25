@@ -75,68 +75,74 @@ Feynman.add('2-21', 'practice', {
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>Which statement best captures maxwell equations as the foundation of light?</p>",
+   "prompt": "<p>A localized charge distribution moves in vacuum with no incoming radiation. How can Maxwell’s equations give the electromagnetic wave at a distant detector?</p>",
    "choices": [
-    "Because potentials are not unique, their retarded solutions cannot make unique physical predictions.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior.",
-    "Retarded potentials solve Maxwell's sourced wave equations, and differentiating those potentials yields the moving-charge fields used to describe light."
-   ]
+    "Calculate a delayed scalar potential and use only its spatial gradient",
+    "Use the instantaneous charge density in both potential integrals",
+    "Choose a gauge by measuring the absolute vector potential at the detector",
+    "Solve the sourced wave equations in the Lorenz gauge with retarded data and differentiate both potentials"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about maxwell equations as the foundation of light?</p>",
+   "prompt": "<p>Before solving for the sources, which pair of Maxwell equations follows identically from the electric and magnetic potential definitions?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that potentials are gauge dependent, while the reconstructed electric and magnetic fields and measurable forces are gauge invariant.",
-    "Verify that the potential definitions make magnetic divergence vanish identically and Faraday's law hold identically.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "Electric Gauss law and Ampère–Maxwell law",
+    "Electric Gauss law and Faraday’s law",
+    "Magnetic Gauss law and Faraday’s law",
+    "Magnetic Gauss law and Ampère–Maxwell law"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 8,
-   "prompt": "<p>Which statement best captures potentials and the lorenz condition?</p>",
+   "prompt": "<p>Which condition decouples the scalar and vector potential wave equations in SI units and leaves the measurable fields gauge invariant?</p>",
    "choices": [
-    "The Lorenz condition is a new measurable constraint that changes the electric and magnetic fields.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The Lorenz condition links the divergence of vector potential to the time derivative of scalar potential and yields separate sourced wave equations.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span> for every time-dependent source",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=+c^{-2}\\partial_t\\phi</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=-c^{-2}\\partial_t\\phi</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=-c^{-1}\\partial_t\\phi</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about potentials and the lorenz condition?</p>",
+   "prompt": "<p>Which source relation is necessary for the two Lorenz-gauge potential equations to be consistent with their gauge condition?</p>",
    "choices": [
-    "Combine the Lorenz condition with charge continuity and verify that the retarded scalar and vector sources are mutually consistent.",
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that the condition is not an additional empirical law and does not eliminate residual gauge freedom compatible with the wave equation.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">\\partial_t\\rho+\\nabla\\cdot\\mathbf J=0</span>",
+    "<span class=\"fl-inline\">\\partial_t\\rho-\\nabla\\cdot\\mathbf J=0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf J=0</span> even during local charge buildup",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf J=0</span> for all sources"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>Which statement best captures the generic sourced wave equation?</p>",
+   "prompt": "<p>For a localized source <span class=\"fl-inline\">s</span>, what selects a solution built from the delayed contributions of all source elements?</p>",
    "choices": [
-    "The differential equation alone forces the retarded solution and forbids every homogeneous addition.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "Each component reduces to a linear wave equation whose solution is a superposition of delayed point-source responses.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "A nonzero source term alone rules out any homogeneous contribution",
+    "Linearity requires adding the source intensities at the detector",
+    "The linear equation allows superposition and retarded data select the outgoing response",
+    "Time reversal of the source leaves every delayed response unchanged"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about the generic sourced wave equation?</p>",
+   "prompt": "<p>Write the sourced wave equation as <span class=\"fl-inline\">L\\psi=-s</span>, with <span class=\"fl-inline\">L=\\nabla^2-c^{-2}\\partial_t^2</span>. What units must <span class=\"fl-inline\">s</span> have for <span class=\"fl-inline\">\\psi=\\phi</span> and for <span class=\"fl-inline\">\\psi=A_x</span>, respectively, in SI?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that boundary and initial conditions select retarded, advanced, standing, or reflected additions to a particular source solution.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions.",
-    "Substitute the units appropriate to scalar and vector potentials and confirm that the source term matches the wave operator."
-   ]
+    "<span class=\"fl-inline\">\\mathrm{V/m}</span> and <span class=\"fl-inline\">\\mathrm{T}</span>",
+    "<span class=\"fl-inline\">\\mathrm{V/s^2}</span> and <span class=\"fl-inline\">\\mathrm{T\\,m/s^2}</span>",
+    "<span class=\"fl-inline\">\\mathrm{V/m^3}</span> and <span class=\"fl-inline\">\\mathrm{T/m^2}</span>",
+    "<span class=\"fl-inline\">\\mathrm{V/m^2}</span> and <span class=\"fl-inline\">\\mathrm{T/m}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
