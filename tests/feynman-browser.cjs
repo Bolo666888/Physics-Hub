@@ -74,6 +74,19 @@ async function testPractice(browser, width) {
   await check.locator('.fl-toggle').click();
   assert.equal(await check.locator('.fl-panel').innerHTML(), '');
   assert.equal(requests.length, 2);
+  for (const [number, section] of [['29', '1'], ['44', '4']]) {
+    await open('2/38/practice/MCQ-' + number);
+    await hidden();
+    assert.equal(await page.locator('.fl-related').count(), 0);
+    await toggle.click();
+    const review = panel.locator('.fl-related a');
+    assert.equal(await review.getAttribute('href'), '#feynman/2/38/lesson/' + section);
+    await review.click();
+    await page.locator('.fl-mark').waitFor();
+    await page.locator('.fl-tabs a').nth(1).click();
+    await hidden();
+    assert.match(await page.locator('#fl-question-id').innerText(), new RegExp('MCQ-' + number));
+  }
   assert.deepEqual(errors, []);
   await page.close();
   console.log(width, 'px practice, answer disclosure, retry, drafts and self-checks passed.');

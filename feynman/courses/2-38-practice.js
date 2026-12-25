@@ -9,7 +9,8 @@ Feynman.add('2-38', 'practice', {
     "<i>σ=Δ L/L</i>.",
     "<i>σ=F/A</i>.",
     "<i>σ=YA</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('2-38', 'practice', {
     "<i>ε=YF</i>.",
     "<i>ε=Δ L/L</i>.",
     "<i>ε=A/L</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-38', 'practice', {
     "Newtons.",
     "Meters.",
     "A dimensionless ratio."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('2-38', 'practice', {
     "<i>k=YAL</i>.",
     "<i>k=Y/A L</i>.",
     "<i>k=YA/L</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('2-38', 'practice', {
     "No axial strain.",
     "Transverse contraction.",
     "Hydrostatic compression only."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-38', 'practice', {
     "<i>K&gt;0</i> and <i>G&gt;0</i>.",
     "<i>Y=0</i>.",
     "Every modulus infinite."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-38', 'practice', {
     "<i>K=Y(1-2ν)</i>.",
     "<i>K=Y/[2(1+ν)]</i>.",
     "<i>K=ρ/Y</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-38', 'practice', {
     "<i>G=2Y(1+ν)</i>.",
     "<i>G=Y/[2(1+ν)]</i>.",
     "<i>G=Yρ</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -97,29 +105,32 @@ Feynman.add('2-38', 'practice', {
     "Tension on one face only.",
     "Rigid translation.",
     "Equal compressive normal stresses on all directions."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>Preventing lateral strain during axial compression makes the apparent axial modulus</p>",
+   "prompt": "<p>For an ordinary isotropic solid with positive Poisson ratio, preventing lateral strain during axial compression makes the apparent axial modulus</p>",
    "choices": [
     "Zero.",
     "Always equal to shear modulus.",
     "Negative.",
     "Larger than Young's modulus."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>For a circular shaft, torsional rigidity is</p>",
+   "prompt": "<p>For a uniform circular shaft of length <span class=\"fl-inline\">L</span>, the torsional stiffness (torque per unit end-to-end twist angle) is</p>",
    "choices": [
     "<i>YI L</i>.",
     "<i>GJ<sub>p</sub>/L</i>.",
     "<i>G L/J<sub>p</sub></i>.",
     "<i>ρ J<sub>p</sub></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
@@ -130,7 +141,8 @@ Feynman.add('2-38', 'practice', {
     "<i>J<sub>p</sub>=π a<sup>4</sup>/4</i>.",
     "<i>J<sub>p</sub>=π a<sup>4</sup>/2</i>.",
     "<i>J<sub>p</sub>=2π a</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -141,7 +153,8 @@ Feynman.add('2-38', 'practice', {
     "As inverse radius.",
     "Only along the axis.",
     "Linearly with radius."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -152,7 +165,8 @@ Feynman.add('2-38', 'practice', {
     "<i>c<sub>s</sub>=√(G/ρ)</i>.",
     "<i>c<sub>s</sub>=√(ρ/G)</i>.",
     "<i>c<sub>s</sub>=Yρ</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
@@ -163,7 +177,8 @@ Feynman.add('2-38', 'practice', {
     "Both speeds are always zero.",
     "Diameter alone fixes both speeds.",
     "Longitudinal waves usually outrun shear waves."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
@@ -174,7 +189,8 @@ Feynman.add('2-38', 'practice', {
     "<i>Y/I</i>.",
     "<i>GI/L</i>.",
     "<i>ρ A</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
@@ -185,7 +201,8 @@ Feynman.add('2-38', 'practice', {
     "<i>I=∫ y dA</i>.",
     "<i>I=∫ dA/y<sup>2</sup></i>.",
     "<i>I=MA</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
@@ -196,7 +213,8 @@ Feynman.add('2-38', 'practice', {
     "Maximum compression.",
     "Infinite.",
     "Zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
@@ -207,7 +225,8 @@ Feynman.add('2-38', 'practice', {
     "<i>PL<sup>3</sup>/(3YI)</i>.",
     "<i>PYI/L<sup>3</sup></i>.",
     "<i>P<sup>2</sup>L/Y</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
@@ -218,7 +237,8 @@ Feynman.add('2-38', 'practice', {
     "Material has yielded.",
     "Rotary inertia dominates statics.",
     "Plane sections remain plane and transverse shear deformation is negligible."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
@@ -229,7 +249,8 @@ Feynman.add('2-38', 'practice', {
     "<i>P<sub>cr</sub>=YI/L</i>.",
     "<i>P<sub>cr</sub>=π YL<sup>2</sup>/I</i>.",
     "<i>P<sub>cr</sub>=YA</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
@@ -240,7 +261,8 @@ Feynman.add('2-38', 'practice', {
     "<i>K<sub>e</sub>=1/2</i>.",
     "<i>K<sub>e</sub>=0</i>.",
     "<i>K<sub>e</sub>=2</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
@@ -251,7 +273,8 @@ Feynman.add('2-38', 'practice', {
     "<i>K<sub>e</sub>=2</i>.",
     "<i>K<sub>e</sub>=1</i>.",
     "<i>K<sub>e</sub>=4</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
@@ -262,7 +285,8 @@ Feynman.add('2-38', 'practice', {
     "The polar moment regardless of axis.",
     "Mass only.",
     "The smaller bending second moment."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
@@ -273,84 +297,92 @@ Feynman.add('2-38', 'practice', {
     "Stress and strain cease to have units.",
     "All supports are perfectly pinned.",
     "Gravity eliminates moments."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>If area doubles at fixed force, what happens?</p>",
+   "prompt": "<p>A uniform bar carries a fixed tensile force. What happens to its axial stress if the cross-sectional area doubles?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "Stress is halved.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>If extension and original length both double, what happens?</p>",
+   "prompt": "<p>If the extension and original length of a uniform bar both double, what happens to the axial strain?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The strain doubles because the extension doubles.",
     "Strain is unchanged.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What has the same units as <i>Y</i>?</p>",
+   "prompt": "<p>Which mechanical quantity has the same units as Young's modulus <span class=\"fl-inline\">Y</span>?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "Stress.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What does doubling length do?</p>",
+   "prompt": "<p>A uniform bar is stretched along its axis. What does doubling its length do to the spring constant if the material and cross section stay fixed?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all.",
     "It halves the spring constant."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>What does a negative Poisson ratio imply?</p>",
+   "prompt": "<p>What does a negative Poisson ratio imply for an unconstrained bar under axial tension?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "Transverse expansion under axial tension.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>What bound follows for Poisson ratio?</p>",
+   "prompt": "<p>What bound on Poisson's ratio follows from positive finite bulk and shear moduli in a stable isotropic solid?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "<i>-1&lt;ν&lt;1/2</i>.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>What happens as <i>ν→1/2</i>?</p>",
+   "prompt": "<p>At fixed positive Young's modulus, what happens to the bulk modulus as <span class=\"fl-inline\">\\nu</span> approaches <span class=\"fl-inline\">1/2</span> from below?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "Bulk modulus becomes very large.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
@@ -361,194 +393,212 @@ Feynman.add('2-38', 'practice', {
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "It decreases <i>G</i>.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>What modulus controls volume change?</p>",
+   "prompt": "<p>In a homogeneous isotropic solid under hydrostatic pressure, which modulus controls the fractional volume change?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all.",
     "Bulk modulus."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>What wave uses this constrained modulus in a bulk solid?</p>",
+   "prompt": "<p>Which wave in a bulk isotropic solid uses the axial modulus measured when lateral strain is prevented?</p>",
    "choices": [
     "The longitudinal compression wave.",
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>What does doubling <i>G</i> do to twist under fixed torque?</p>",
+   "prompt": "<p>Under a fixed torque, what does doubling the shear modulus <span class=\"fl-inline\">G</span> do to the twist of the same circular shaft?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "It halves the twist.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What happens when radius doubles?</p>",
+   "prompt": "<p>What happens to the polar second moment of a solid circular section when its radius doubles?</p>",
    "choices": [
     "The polar moment increases by sixteen.",
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>Where is maximum stress?</p>",
+   "prompt": "<p>Where is the maximum torsional shear stress in a uniform solid circular shaft?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "At the outer surface.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What does quadrupling density do at fixed <i>G</i>?</p>",
+   "prompt": "<p>What does quadrupling the density do to the shear-wave speed at fixed shear modulus <span class=\"fl-inline\">G</span>?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "It halves wave speed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>What seismic arrivals are typically first?</p>",
+   "prompt": "<p>Which seismic body waves typically arrive first at a station when both paths are through the same solid?</p>",
    "choices": [
     "Compressional P waves.",
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>How can geometry raise rigidity without more material?</p>",
+   "prompt": "<p>How can the cross-sectional geometry of a beam raise bending rigidity without adding material?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all.",
     "Move area farther from the neutral axis."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What are its units?</p>",
+   "prompt": "<p>What are the units of a beam cross section's second moment of area about its neutral axis?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "Length to the fourth power.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Where are magnitudes largest?</p>",
+   "prompt": "<p>Where are the magnitudes of axial stress greatest in a homogeneous beam under pure bending?</p>",
    "choices": [
     "At the farthest fibers.",
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What does doubling length do?</p>",
+   "prompt": "<p>A cantilever supports the same point load at its free end. What does doubling the length do to the tip deflection if material and cross section stay fixed?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "It increases deflection by eight.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What theory better handles deep beams?</p>",
+   "prompt": "<p>Which beam theory better describes a short, deep beam when transverse shear contributes appreciably to deflection?</p>",
    "choices": [
     "Timoshenko beam theory.",
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>What happens when length doubles?</p>",
+   "prompt": "<p>What happens to the Euler critical load of a pinned column when its length doubles at fixed material and section?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "Critical load becomes one quarter.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>How does its load compare with pinned-pinned?</p>",
+   "prompt": "<p>How does the Euler buckling load of a fixed-free column compare with that of a pinned-pinned column of the same length, material and section?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "It is one quarter for the same actual length and section.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>How does its load compare with pinned-pinned?</p>",
+   "prompt": "<p>How does the critical load of an ideal fixed-fixed column compare with that of an otherwise identical pinned-pinned column?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "It is four times as large.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What can bracing do?</p>",
+   "prompt": "<p>What can a lateral brace do to the Euler buckling load in the direction that it restrains?</p>",
    "choices": [
     "The altered condition has no consequence in the stated model.",
     "Reduce effective length and raise critical load.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>What other failure can dominate short columns?</p>",
+   "prompt": "<p>What other failure mechanism can dominate when a column is short and stocky?</p>",
    "choices": [
     "Material yielding or crushing.",
     "The altered condition has no consequence in the stated model.",
     "The governing trend reverses even though no directed quantity or sign was reversed.",
     "The chapter's governing relation cannot address this case at all."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",

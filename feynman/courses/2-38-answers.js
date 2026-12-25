@@ -2,252 +2,252 @@ Feynman.add('2-38', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Stress is force per loaded area.</p>"
+  "why": "<p>A cut perpendicular to the bar carries the axial force <span class=\"fl-inline\">F</span>. In uniform loading each unit of area carries an equal share, so the normal stress is <span class=\"fl-inline\">\\sigma=F/A</span> in newtons per square meter. Tension is positive here.</p>"
  },
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Strain is relative extension.</p>"
+  "why": "<p>To compare deformation in bars of different lengths, divide the extension by the original gauge length. The ratio <span class=\"fl-inline\">\\varepsilon=\\Delta L/L</span> is dimensionless. A 1 mm extension in a 1 m length gives strain 0.001.</p>"
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>It relates stress to strain.</p>"
+  "why": "<p>In uniaxial linear elasticity <span class=\"fl-inline\">Y=\\sigma/\\varepsilon</span>. Strain is a ratio of lengths with no units, so dividing by it leaves the unit of stress, <span class=\"fl-inline\">\\mathrm{N/m^2}</span> or pascals.</p>"
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Combining stress-strain definitions yields force per extension.</p>"
+  "why": "<p>Substitute the uniform stress and strain in Hooke's law, <span class=\"fl-inline\">F/A=Y\\Delta L/L</span>. Solving for the force per extension gives <span class=\"fl-inline\">k=F/\\Delta L=YA/L</span>. A wider bar has more material carrying the load in parallel.</p>"
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The transverse strain is <i>-νε</i>.</p>"
+  "why": "<p>Poisson's ratio is <span class=\"fl-inline\">\\nu=-\\varepsilon_\\perp/\\varepsilon_\\parallel</span>. Tension gives positive axial strain, so a positive <span class=\"fl-inline\">\\nu</span> requires negative transverse strain. Both free lateral dimensions become smaller.</p>"
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Volume and shear distortions must cost energy.</p>"
+  "why": "<p>A small volume change at fixed shape stores energy density <span class=\"fl-inline\">\\tfrac12K(\\Delta V/V)^2</span>. A simple shear stores <span class=\"fl-inline\">\\tfrac12G\\gamma^2</span>. Either deformation can occur independently, so stability requires positive stiffness in both, <span class=\"fl-inline\">K&gt;0</span> and <span class=\"fl-inline\">G&gt;0</span>.</p>"
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Superposed hydrostatic strains give the relation.</p>"
+  "why": "<p>Under pressure <span class=\"fl-inline\">p</span>, each normal stress is <span class=\"fl-inline\">-p</span>. Adding the direct strain and two Poisson contributions gives <span class=\"fl-inline\">-(1-2\\nu)p/Y</span> along each axis. The fractional volume change is three times that, so <span class=\"fl-inline\">K=-p/(\\Delta V/V)=Y/[3(1-2\\nu)]</span>.</p>"
  },
  "MCQ-08": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Rotated tension-compression superposition gives this isotropic relation.</p>"
+  "why": "<p>A pure shear stress <span class=\"fl-inline\">\\tau</span> becomes principal stresses <span class=\"fl-inline\">+\\tau</span> and <span class=\"fl-inline\">-\\tau</span> on axes turned through <span class=\"fl-inline\">45^\\circ</span>. Each principal strain has magnitude <span class=\"fl-inline\">(1+\\nu)\\tau/Y</span>. Their difference gives engineering shear strain <span class=\"fl-inline\">\\gamma=2(1+\\nu)\\tau/Y</span>. Therefore <span class=\"fl-inline\">G=\\tau/\\gamma=Y/[2(1+\\nu)]</span>.</p>"
  },
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Pressure acts normal to every face.</p>"
+  "why": "<p>Hydrostatic pressure pushes inward perpendicular to every plane. Its stress tensor is <span class=\"fl-inline\">-pI</span>, unchanged by rotating the axes. No tangential traction or preferred direction arises.</p>"
  },
  "MCQ-10": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Constraint requires transverse stresses and raises resistance.</p>"
+  "why": "<p>Free sides would expand during axial compression. Holding the width fixed requires inward lateral stresses. Their Poisson response opposes axial shortening, so the same axial stress produces less shortening. The constrained modulus <span class=\"fl-inline\">K+4G/3</span> exceeds <span class=\"fl-inline\">Y</span> for nonzero Poisson ratio in a stable isotropic solid.</p>"
  },
  "MCQ-11": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Torque is rigidity times twist angle.</p>"
+  "why": "<p>A twist angle <span class=\"fl-inline\">\\phi</span> over length <span class=\"fl-inline\">L</span> produces shear strain <span class=\"fl-inline\">r\\phi/L</span>. Multiply the corresponding stress by radius and integrate over the cross section. This gives <span class=\"fl-inline\">T=GJ_p\\phi/L</span>, so the torque per unit angle is <span class=\"fl-inline\">GJ_p/L</span>. The product <span class=\"fl-inline\">GJ_p</span> is the torsional rigidity per unit twist gradient.</p>"
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Integrating squared radius over area gives the polar moment.</p>"
+  "why": "<p>A ring of radius <span class=\"fl-inline\">r</span> and thickness <span class=\"fl-inline\">dr</span> has area <span class=\"fl-inline\">2\\pi r\\,dr</span>. Weight each ring by <span class=\"fl-inline\">r^2</span> and integrate from zero to <span class=\"fl-inline\">a</span>. This gives <span class=\"fl-inline\">J_p=2\\pi a^4/4=\\pi a^4/2</span>, twice the bending moment of area about either diameter.</p>"
  },
  "MCQ-13": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Strain is <i>rφ/L</i>. It preserves the declared system, sign convention, dimensions, and domain of validity.</p>"
+  "why": "<p>At radius <span class=\"fl-inline\">r</span>, rotating the end through <span class=\"fl-inline\">\\phi</span> moves a material point through the arc <span class=\"fl-inline\">r\\phi</span>. Divide by length for the shear strain, then multiply by <span class=\"fl-inline\">G</span>. Thus <span class=\"fl-inline\">\\tau=Gr\\phi/L</span> increases linearly from zero at the center of a solid shaft.</p>"
  },
  "MCQ-14": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Wave stiffness-to-inertia ratio enters under a square root.</p>"
+  "why": "<p>For transverse displacement <span class=\"fl-inline\">u(x,t)</span> the shear stress is <span class=\"fl-inline\">G\\partial_x u</span>. Its gradient supplies force per volume, giving <span class=\"fl-inline\">\\rho\\,\\partial_t^2u=G\\partial_x^2u</span>. Comparing with the wave equation yields <span class=\"fl-inline\">c_s=\\sqrt{G/\\rho}</span>.</p>"
  },
  "MCQ-15": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The longitudinal constrained modulus exceeds <i>G</i>.</p>"
+  "why": "<p>The shear-wave speed squared is <span class=\"fl-inline\">G/\\rho</span>. A bulk longitudinal plane wave also compresses the medium, giving <span class=\"fl-inline\">(K+4G/3)/\\rho</span>. Their difference is <span class=\"fl-inline\">(K+G/3)/\\rho&gt;0</span> for positive elastic moduli.</p>"
  },
  "MCQ-16": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Material modulus and area second moment multiply.</p>"
+  "why": "<p>Under small pure bending the axial stress grows as <span class=\"fl-inline\">Y\\kappa y</span> in magnitude. Multiplying by moment arm <span class=\"fl-inline\">y</span> and integrating gives <span class=\"fl-inline\">M_b=Y\\kappa\\int y^2dA</span>. The ratio of moment to curvature is therefore <span class=\"fl-inline\">YI</span>.</p>"
  },
  "MCQ-17": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Distance squared weights area relative to the neutral axis.</p>"
+  "why": "<p>Each fiber has a strain proportional to its distance <span class=\"fl-inline\">y</span> from the neutral axis. Its force contributes a moment with another factor of <span class=\"fl-inline\">y</span>. The two factors produce <span class=\"fl-inline\">I=\\int y^2\\,dA</span>, so contributions on opposite sides add.</p>"
  },
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Axial strain is proportional to distance from the neutral axis.</p>"
+  "why": "<p>A fiber on the neutral axis has its original length even when fibers on opposite sides shorten and lengthen. Its strain is zero, so Hooke's law gives zero axial bending stress there in pure bending.</p>"
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Integrating moment-curvature with clamped boundary conditions gives the cubic length dependence.</p>"
+  "why": "<p>With <span class=\"fl-inline\">x</span> measured from the clamp and deflection positive toward the load, <span class=\"fl-inline\">YI w''=P(L-x)</span>. Integrate twice with <span class=\"fl-inline\">w(0)=w'(0)=0</span>. This gives <span class=\"fl-inline\">YI w=P(Lx^2/2-x^3/6)</span>. Evaluating at <span class=\"fl-inline\">x=L</span> gives <span class=\"fl-inline\">PL^3/(3YI)</span>.</p>"
  },
  "MCQ-20": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The slender small-deflection approximation produces moment-curvature theory.</p>"
+  "why": "<p>A slender beam mainly deforms by bending. In Euler–Bernoulli theory each cross section stays plane and perpendicular to the deflected centerline. There is no independent shear angle, so axial strain varies linearly through the thickness.</p>"
  },
  "MCQ-21": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The lowest sinusoidal eigenmode sets the load.</p>"
+  "why": "<p>A pinned column can deflect as <span class=\"fl-inline\">w=C\\sin(\\pi x/L)</span> with zero deflection and end moment at both pins. Substituting <span class=\"fl-inline\">w''=-(\\pi/L)^2w</span> into <span class=\"fl-inline\">YIw''+Pw=0</span> gives <span class=\"fl-inline\">P_{\\rm cr}=\\pi^2YI/L^2</span>. Additional half-waves require higher loads.</p>"
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>A fixed-free column buckles like a pinned column of twice the length.</p>"
+  "why": "<p>In the first fixed-free buckling mode the distance from the rotation restraint to the free end corresponds to half the equivalent pinned span. The effective length is <span class=\"fl-inline\">2L</span>, so the factor <span class=\"fl-inline\">K_e</span> in the Euler formula is 2.</p>"
  },
  "MCQ-23": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Rotational restraint shortens the effective buckling length.</p>"
+  "why": "<p>For the first mode of an ideal fixed-fixed column the two internal inflection points lie a quarter of the length from either end. They are separated by <span class=\"fl-inline\">L/2</span>, giving that effective pinned span and <span class=\"fl-inline\">K_e=1/2</span>.</p>"
  },
  "MCQ-24": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The column buckles about its weakest flexural axis.</p>"
+  "why": "<p>Compare the potential buckling modes about the two principal axes. For the same material and end conditions, <span class=\"fl-inline\">P_{\\rm cr}</span> is proportional to the bending second moment <span class=\"fl-inline\">I</span>. The mode with smaller <span class=\"fl-inline\">I</span> becomes unstable first.</p>"
  },
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The perfect straight state is an ideal symmetry.</p>"
+  "why": "<p>Real loads can be slightly eccentric, and a real column may already be crooked. An offset <span class=\"fl-inline\">e</span> gives a bending moment <span class=\"fl-inline\">Pe</span> even before the ideal critical load. Deflection then increases the moment arm, amplifying the initial bend.</p>"
  },
  "MCQ-26": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Stress is force per loaded area. In the changed situation, Stress is halved.</p>"
+  "why": "<p>The same force is distributed over twice the area. Substitution gives <span class=\"fl-inline\">\\sigma'=F/(2A)=\\sigma/2</span>. This comparison holds away from the grips, where the stress is approximately uniform.</p>"
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Strain is relative extension. In the changed situation, Strain is unchanged.</p>"
+  "why": "<p>The new ratio is <span class=\"fl-inline\">2\\Delta L/(2L)=\\Delta L/L</span>, so the strain is unchanged. The absolute extension doubles, and that is exactly what the same strain produces over twice the distance.</p>"
  },
  "MCQ-28": {
   "answer": "B",
   "page": 16,
-  "why": "<p>It relates stress to strain. In the changed situation, Stress.</p>"
+  "why": "<p>The relation <span class=\"fl-inline\">\\sigma=Y\\varepsilon</span> converts a dimensionless strain to a stress. For example, <span class=\"fl-inline\">Y=200</span> GPa and <span class=\"fl-inline\">\\varepsilon=10^{-3}</span> give <span class=\"fl-inline\">\\sigma=200</span> MPa. A force alone still needs to be divided by area.</p>"
  },
  "MCQ-29": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Combining stress-strain definitions yields force per extension. In the changed situation, It halves the spring constant.</p>"
+  "why": "<p>The two equal halves behave like springs in series. Each carries the same force and contributes the original extension. Doubling the extension per unit force halves the stiffness, as <span class=\"fl-inline\">k'=YA/(2L)=k/2</span> predicts.</p>"
  },
  "MCQ-30": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The transverse strain is <i>-νε</i>. In the changed situation, Transverse expansion under axial tension.</p>"
+  "why": "<p>With <span class=\"fl-inline\">\\varepsilon_\\parallel&gt;0</span> and <span class=\"fl-inline\">\\nu&lt;0</span>, the product <span class=\"fl-inline\">-\\nu\\varepsilon_\\parallel</span> is positive. The cross section expands while the length grows. This behavior is possible in materials with a structure that opens out under tension.</p>"
  },
  "MCQ-31": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Volume and shear distortions must cost energy. In the changed situation, <i>-1&lt;ν&lt;1/2</i>.</p>"
+  "why": "<p>For positive <span class=\"fl-inline\">Y</span>, the denominators of <span class=\"fl-inline\">G=Y/[2(1+\\nu)]</span> and <span class=\"fl-inline\">K=Y/[3(1-2\\nu)]</span> must both be positive. The first requires <span class=\"fl-inline\">\\nu&gt;-1</span> and the second <span class=\"fl-inline\">\\nu&lt;1/2</span>. Together they give <span class=\"fl-inline\">-1&lt;\\nu&lt;1/2</span>.</p>"
  },
  "MCQ-32": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Superposed hydrostatic strains give the relation. In the changed situation, Bulk modulus becomes very large.</p>"
+  "why": "<p>The denominator <span class=\"fl-inline\">3(1-2\\nu)</span> tends to zero from the positive side, so <span class=\"fl-inline\">K</span> becomes very large. A finite hydrostatic pressure then produces very little volume change. Shear deformation can still occur.</p>"
  },
  "MCQ-33": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Rotated tension-compression superposition gives this isotropic relation. In the changed situation, It decreases <i>G</i>.</p>"
+  "why": "<p>At fixed <span class=\"fl-inline\">Y</span>, increasing <span class=\"fl-inline\">\\nu</span> increases the denominator in <span class=\"fl-inline\">G=Y/[2(1+\\nu)]</span>. The same shear stress now produces a larger angular distortion, so the shear modulus is smaller.</p>"
  },
  "MCQ-34": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Pressure acts normal to every face. In the changed situation, Bulk modulus.</p>"
+  "why": "<p>By definition <span class=\"fl-inline\">K=-p/(\\Delta V/V)</span> for a small uniform pressure increase from zero. The minus sign makes <span class=\"fl-inline\">K</span> positive because positive pressure reduces volume. Shear modulus governs a change of shape at fixed volume.</p>"
  },
  "MCQ-35": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Constraint requires transverse stresses and raises resistance. In the changed situation, The longitudinal compression wave.</p>"
+  "why": "<p>A longitudinal plane wave changes the separation of planes normal to its travel direction while leaving the in-plane distances unchanged. Its speed is <span class=\"fl-inline\">\\sqrt{(K+4G/3)/\\rho}</span>. A thin rod with free lateral surfaces can instead contract or expand sideways.</p>"
  },
  "MCQ-36": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Torque is rigidity times twist angle. In the changed situation, It halves the twist.</p>"
+  "why": "<p>Rearranging the torque relation gives <span class=\"fl-inline\">\\phi=TL/(GJ_p)</span>. Twice the shear modulus means half the strain at a given shear stress, so the twist angle halves.</p>"
  },
  "MCQ-37": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Integrating squared radius over area gives the polar moment. In the changed situation, The polar moment increases by sixteen.</p>"
+  "why": "<p>Its area grows by four and the squared lever arm of each corresponding area element also grows by four. The product gives a factor of sixteen, in agreement with <span class=\"fl-inline\">J_p(2a)/J_p(a)=2^4</span>.</p>"
  },
  "MCQ-38": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Strain is <i>rφ/L</i>. In the changed situation, At the outer surface.</p>"
+  "why": "<p>For a given applied torque <span class=\"fl-inline\">T</span>, <span class=\"fl-inline\">\\tau=Tr/J_p</span>. The denominator is fixed by the whole section and the lever arm is greatest at the outer surface, so that is where <span class=\"fl-inline\">|\\tau|</span> is largest.</p>"
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Wave stiffness-to-inertia ratio enters under a square root. In the changed situation, It halves wave speed.</p>"
+  "why": "<p>More mass must accelerate for the same shear restoring force. Since speed varies as <span class=\"fl-inline\">\\rho^{-1/2}</span>, increasing the density to <span class=\"fl-inline\">4\\rho</span> multiplies the speed by <span class=\"fl-inline\">1/\\sqrt4=1/2</span>.</p>"
  },
  "MCQ-40": {
   "answer": "A",
   "page": 23,
-  "why": "<p>The longitudinal constrained modulus exceeds <i>G</i>. In the changed situation, Compressional P waves.</p>"
+  "why": "<p>Compressional P waves use the larger longitudinal modulus. With a comparable propagation distance, their higher speed gives the shorter travel time. S waves involve transverse shear and arrive later.</p>"
  },
  "MCQ-41": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Material modulus and area second moment multiply. In the changed situation, Move area farther from the neutral axis.</p>"
+  "why": "<p>For fixed <span class=\"fl-inline\">Y</span> and total area, increase <span class=\"fl-inline\">I=\\int y^2dA</span> by placing more area far from the neutral axis. Doubling the distance of one area element quadruples its contribution. This is the role of an I-beam's flanges.</p>"
  },
  "MCQ-42": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Distance squared weights area relative to the neutral axis. In the changed situation, Length to the fourth power.</p>"
+  "why": "<p>In <span class=\"fl-inline\">I=\\int y^2\\,dA</span>, the squared distance and area element each have dimensions of length squared. The result has dimensions of length to the fourth power, such as <span class=\"fl-inline\">\\mathrm{m^4}</span>. A mass moment of inertia has different units.</p>"
  },
  "MCQ-43": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Axial strain is proportional to distance from the neutral axis. In the changed situation, At the farthest fibers.</p>"
+  "why": "<p>For a given moment the magnitude is <span class=\"fl-inline\">|M_b y|/I</span>. The farthest fibers have the largest <span class=\"fl-inline\">|y|</span>, hence the greatest stress magnitude. The two sides differ in sign because one is stretched and the other compressed.</p>"
  },
  "MCQ-44": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Integrating moment-curvature with clamped boundary conditions gives the cubic length dependence. In the changed situation, It increases deflection by eight.</p>"
+  "why": "<p>The bending moment grows with the lever arm, and integrating curvature twice adds two further powers of length. Thus <span class=\"fl-inline\">w_{\\rm tip}\\propto L^3</span>. Doubling <span class=\"fl-inline\">L</span> multiplies the small deflection by <span class=\"fl-inline\">2^3=8</span>.</p>"
  },
  "MCQ-45": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The slender small-deflection approximation produces moment-curvature theory. In the changed situation, Timoshenko beam theory.</p>"
+  "why": "<p>Timoshenko theory lets the section rotate independently of the centerline slope. Their difference represents shear strain. This supplies the additional compliance omitted in the slender Euler–Bernoulli approximation.</p>"
  },
  "MCQ-46": {
   "answer": "B",
   "page": 27,
-  "why": "<p>The lowest sinusoidal eigenmode sets the load. In the changed situation, Critical load becomes one quarter.</p>"
+  "why": "<p>The squared length appears in the denominator. With the same supports, <span class=\"fl-inline\">P'_{\\rm cr}/P_{\\rm cr}=L^2/(2L)^2=1/4</span>. A long column can therefore buckle at a much lower stress than a short one.</p>"
  },
  "MCQ-47": {
   "answer": "B",
   "page": 27,
-  "why": "<p>A fixed-free column buckles like a pinned column of twice the length. In the changed situation, It is one quarter for the same actual length and section.</p>"
+  "why": "<p>Replace <span class=\"fl-inline\">L</span> by <span class=\"fl-inline\">2L</span> in the pinned formula. The critical load is <span class=\"fl-inline\">\\pi^2YI/(2L)^2</span>, one quarter of the pinned value. The unsupported end can move laterally and rotate, reducing stability.</p>"
  },
  "MCQ-48": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Rotational restraint shortens the effective buckling length. In the changed situation, It is four times as large.</p>"
+  "why": "<p>Rotation is restrained at both ends. The effective span is halved, so the critical load is multiplied by <span class=\"fl-inline\">(L/(L/2))^2=4</span>. Partial restraint would give a smaller increase.</p>"
  },
  "MCQ-49": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The column buckles about its weakest flexural axis. In the changed situation, Reduce effective length and raise critical load.</p>"
+  "why": "<p>A brace can force a node in a would-be long buckling mode. With an ideal midpoint brace in a pinned column, the effective length in that direction halves and the load for that mode quadruples. Check the unbraced direction separately.</p>"
  },
  "MCQ-50": {
   "answer": "A",
   "page": 29,
-  "why": "<p>The perfect straight state is an ideal symmetry. In the changed situation, Material yielding or crushing.</p>"
+  "why": "<p>Reducing <span class=\"fl-inline\">L</span> raises the Euler prediction as <span class=\"fl-inline\">1/L^2</span>. For a short column the stress <span class=\"fl-inline\">P/A</span> can reach the material's yield or crushing strength before elastic buckling occurs. The elastic stability formula then ceases to set the first limit.</p>"
  },
  "FRQ-01": {
   "page": 30,

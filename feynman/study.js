@@ -483,7 +483,7 @@ const Feynman = (() => {
           <span>${position}</span>
           ${next ? `<a href="${questionURL(c, next.id)}">Next ${icon('arrow')}</a>` : `<a href="${c.url}">Lessons ${icon('arrow')}</a>`}
         </div>
-        <div class="fl-source">${related}<span>Workbook · p. ${q.page}</span></div>
+        <div class="fl-source"><span>Workbook · p. ${q.page}</span></div>
       </article>`;
     const pane = stage.querySelector('.fl-question');
     const clear = pane.querySelector('.fl-clear');
@@ -520,6 +520,7 @@ const Feynman = (() => {
             ${others.map(([key, body]) => `<div class="fl-reason"><span class="fl-letter">${key}</span><div>${body}</div></div>`).join('')}
           </details>` : ''}
           ${solution.review ? `<details class="fl-more"><summary>Scoring and common mistakes ${icon('chevron')}</summary>${solution.review}</details>` : ''}
+          ${related ? '<div class="fl-related">' + related + '</div>' : ''}
         </div>`;
       toggle.onexpand = () => {
         answerSet.add(q.id);
