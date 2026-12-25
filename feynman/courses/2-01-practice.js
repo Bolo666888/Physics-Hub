@@ -243,112 +243,122 @@ Feynman.add('2-01', 'practice', {
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Which statement most accurately applies <b>magnetic closed flux</b> to a closed surface surrounding one end of a bar magnet?</p>",
+   "prompt": "<p>A closed surface encloses only the north end of a bar magnet. What is the net magnetic flux through it?</p>",
    "choices": [
-    "A north pole alone contributes positive net closed flux.",
-    "Zero net magnetic flux means <b><i>B</i></b> <i>=0</i> everywhere.",
-    "The net magnetic flux through any closed surface is zero because magnetic field lines do not begin or end as isolated monopole sources in classical electromagnetism.",
-    "Magnetic flux is defined with a tangential component."
-   ]
+    "Positive, proportional to the field at the pole.",
+    "Negative, because the rest of the magnet is outside.",
+    "Zero, including the part that cuts through the bar.",
+    "Positive only if the surface hugs the end closely."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>A student analyzes a closed surface cut by a magnetic field loop and proposes: \"A north pole alone contributes positive net closed flux.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A closed magnetic field line passes through a surface enclosing one end of a magnet. A student counts only its outward crossing. What is missing from this argument?</p>",
    "choices": [
-    "Accept the proposal because Zero net magnetic flux means <b><i>B</i></b> <i>=0</i> everywhere.",
-    "Use The net magnetic flux through any closed surface is zero because magnetic field lines do not begin or end as isolated monopole sources in classical electromagnetism. Therefore, Flux leaving one part of the surface is balanced by flux entering elsewhere, even when the local field is strong.",
-    "Replace it with Magnetic flux is defined with a tangential component.",
-    "No conclusion is possible even after using <i>∮ <sub>S</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>a</i></b> <i>=0</i>."
-   ]
+    "The line contributes twice its outward flux.",
+    "The line also crosses inward through the closed surface.",
+    "Only crossings outside the magnetic material should count.",
+    "Flux must be summed using unsigned field strengths."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>Which statement most accurately applies <b>circulation</b> to a vector field sampled around a counterclockwise loop?</p>",
+   "prompt": "<p>You sample a vector field along a counterclockwise loop. Which sum approximates the circulation as the spacing of samples decreases?</p>",
    "choices": [
-    "Circulation is the normal flow through the loop's interior.",
-    "Circulation sums the tangent component along an oriented path and reverses sign when path orientation reverses.",
-    "Reversing a path leaves circulation unchanged.",
-    "Only material velocity fields possess circulation."
-   ]
+    "The outward component times each boundary length.",
+    "The signed tangent component times each step length.",
+    "The field magnitude times each step length.",
+    "The normal component times each interior area."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>A student analyzes the same loop traversed clockwise and proposes: \"Circulation is the normal flow through the loop's interior.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student calls circulation the flow through a loop's interior. If the counterclockwise circulation is <span class=\"fl-inline\">+6</span> in some units, what is the clockwise circulation of the same field?</p>",
    "choices": [
-    "Use Circulation sums the tangent component along an oriented path and reverses sign when path orientation reverses. Therefore, Perpendicular components vanish in the dot product; orientation is part of the quantity.",
-    "Accept the proposal because Reversing a path leaves circulation unchanged.",
-    "Replace it with Only material velocity fields possess circulation.",
-    "No conclusion is possible even after using <i>Γ=∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b>."
-   ]
+    "<span class=\"fl-inline\">-6</span>, from reversing the path tangent.",
+    "<span class=\"fl-inline\">+6</span>, from keeping the same enclosed area.",
+    "Zero, because the loop closes on itself.",
+    "Undetermined without the interior field."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>Which statement most accurately applies <b>Faraday induction</b> to a conducting loop around changing magnetic flux?</p>",
+   "prompt": "<p>A stationary conducting loop encloses a changing magnetic flux. What determines the signed electric circulation around it?</p>",
    "choices": [
-    "The induced emf equals the magnetic flux itself.",
-    "Only a magnetic field outside the loop contributes.",
-    "Electric circulation equals the negative time rate of magnetic flux through a consistently oriented spanning surface.",
-    "The minus sign means the induced field has negative magnitude."
-   ]
+    "The flux divided by the loop area.",
+    "The negative of the instantaneous flux.",
+    "The negative time derivative of the flux.",
+    "The time integral of the magnetic flux."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>A student analyzes a stationary loop in a constant nonzero magnetic field and proposes: \"The induced emf equals the magnetic flux itself.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student equates emf with magnetic flux. A stationary rigid loop holds a constant flux of <span class=\"fl-inline\">0.20\\,\\mathrm{Wb}</span> for <span class=\"fl-inline\">2.0\\,\\mathrm s</span>. What is the induced emf during that interval?</p>",
    "choices": [
-    "Accept the proposal because Only a magnetic field outside the loop contributes.",
-    "Replace it with The minus sign means the induced field has negative magnitude.",
-    "No conclusion is possible even after using <i>∮ <sub>C</sub></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=-dΦ<sub>B</sub>/dt</i>.",
-    "Use Electric circulation equals the negative time rate of magnetic flux through a consistently oriented spanning surface. Therefore, Induction depends on flux change, so a constant magnetic field and fixed loop produce no transformer emf."
-   ]
+    "<span class=\"fl-inline\">0.10\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">0.20\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">0.40\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">0\\,\\mathrm V</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>Which statement most accurately applies <b>Lenz sign</b> to a loop facing an increasing outward magnetic flux?</p>",
+   "prompt": "<p>A passive resistive ring lies in the page. The external flux directed toward you is increasing. Which current and induced field at the center follow?</p>",
    "choices": [
-    "The induced current always opposes the original magnetic field, even when it is decreasing.",
-    "Lenz's law violates energy conservation by creating current from nothing.",
-    "The induced circulation has the sign that opposes the flux change when the loop's own current response is included.",
-    "The induced direction is independent of loop orientation."
-   ]
+    "Counterclockwise current, field toward you.",
+    "Clockwise current, field toward you.",
+    "Clockwise current, field away from you.",
+    "Counterclockwise current, field away from you."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 12,
-   "prompt": "<p>A student analyzes a loop facing a decreasing outward flux and proposes: \"The induced current always opposes the original magnetic field, even when it is decreasing.\" Which response gives the best correction?</p>",
+   "prompt": "<p>An outward field points toward you through a resistive ring and grows weaker. A student expects the induced field always to oppose the external field. Which response follows from Lenz's law?</p>",
    "choices": [
-    "Accept the proposal because Lenz's law violates energy conservation by creating current from nothing.",
-    "Use The induced circulation has the sign that opposes the flux change when the loop's own current response is included. Therefore, For increasing outward flux, the induced current produces an inward field; reversing the change reverses the response.",
-    "Replace it with The induced direction is independent of loop orientation.",
-    "No conclusion is possible even after using <i>E=-dΦ<sub>B</sub>/dt</i>."
-   ]
+    "A clockwise current speeds the decrease.",
+    "A counterclockwise current opposes the decrease.",
+    "The current stays zero until the external field reverses.",
+    "The current direction depends only on the field direction."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>Which statement most accurately applies <b>Ampere circulation</b> to a steady current in a long straight wire?</p>",
+   "prompt": "<p>A long straight wire carries steady current <span class=\"fl-inline\">I</span> in vacuum. Which quantity is the same for every concentric circle in a plane perpendicular to the wire, outside it?</p>",
    "choices": [
-    "Magnetic field around a straight wire falls as (1/<i>r<sup>2</sup></i>).",
-    "The circulation grows with loop radius for fixed enclosed current.",
-    "Current outside the loop always enters <i>I<sub>in</sub></i>.",
-    "For steady current, magnetic circulation around any enclosing loop equals <i>μ<sub>0</sub> I<sub>in</sub></i>, although local (B) depends on geometry."
-   ]
+    "The local field magnitude <span class=\"fl-inline\">B</span>.",
+    "The ratio <span class=\"fl-inline\">B/r</span>.",
+    "The product <span class=\"fl-inline\">B r^2</span>.",
+    "The magnetic circulation <span class=\"fl-inline\">2\\pi r B</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>A student analyzes two loops of different radius encircling the same current and proposes: \"Magnetic field around a straight wire falls as (1/<i>r<sup>2</sup></i>).\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student predicts an inverse-square field around a long wire. Two concentric circles of radii <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">2r</span> enclose the same steady current. What is <span class=\"fl-inline\">B(2r)/B(r)</span>?</p>",
    "choices": [
-    "Use For steady current, magnetic circulation around any enclosing loop equals <i>μ<sub>0</sub> I<sub>in</sub></i>, although local (B) depends on geometry. Therefore, For circular symmetry, larger circumference means smaller tangential field, giving <i>B ∝ 1/r</i>.",
-    "Accept the proposal because The circulation grows with loop radius for fixed enclosed current.",
-    "Replace it with Current outside the loop always enters <i>I<sub>in</sub></i>.",
-    "No conclusion is possible even after using <i>∮ <sub>C</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I<sub>in</sub></i>."
-   ]
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">1/4</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",

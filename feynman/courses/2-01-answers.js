@@ -102,52 +102,52 @@ Feynman.add('2-01', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Flux leaving one part of the surface is balanced by flux entering elsewhere, even when the local field is strong.</p>"
+  "why": "<p>Part of this surface must cut the body of the magnet. Lines that emerge near the north end also cross back into the enclosed region inside the bar. With outward normals the two contributions have opposite signs.</p><span class=\"fl-display\">\\oint_S\\mathbf B\\cdot d\\mathbf A=0</span>"
  },
  "MCQ-22": {
   "answer": "B",
   "page": 18,
-  "why": "<p>The proposal is repaired by starting from <i>∮ <sub>S</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>a</i></b> <i>=0</i>. Flux leaving one part of the surface is balanced by flux entering elsewhere, even when the local field is strong.</p>"
+  "why": "<p>A tube of magnetic field that leaves the enclosed region must enter it too. The two cuts can have different areas and field strengths. It is the integrated normal component that balances. A bar magnet's north end is part of a dipole.</p>"
  },
  "MCQ-23": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Perpendicular components vanish in the dot product; orientation is part of the quantity.</p>"
+  "why": "<p>The line element <span class=\"fl-inline\">d\\boldsymbol\\ell</span> points in the direction of travel. At each step, the dot product selects the tangent component with a sign. A field perpendicular to the path contributes zero even if it is strong.</p><span class=\"fl-display\">\\mathcal C=\\oint_C\\mathbf F\\cdot d\\boldsymbol\\ell</span>"
  },
  "MCQ-24": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The proposal is repaired by starting from <i>Γ=∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b>. Perpendicular components vanish in the dot product; orientation is part of the quantity.</p>"
+  "why": "<p>Reversing travel leaves the field at every point unchanged but reverses <span class=\"fl-inline\">d\\boldsymbol\\ell</span> in each dot product. A flux integral would instead need an area element and a choice of surface normal.</p>"
  },
  "MCQ-25": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Induction depends on flux change, so a constant magnetic field and fixed loop produce no transformer emf.</p>"
+  "why": "<p>Choose the surface normal by curling the fingers of your right hand along the loop. With that convention the emf is</p><span class=\"fl-display\">\\oint_C\\mathbf E\\cdot d\\boldsymbol\\ell=-\\frac{d\\Phi_B}{dt}.</span><p>A nonzero answer means electric forces can do net work on a charge carried around this stationary loop.</p>"
  },
  "MCQ-26": {
   "answer": "D",
   "page": 21,
-  "why": "<p>The proposal is repaired by starting from <i>∮ <sub>C</sub></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=-dΦ<sub>B</sub>/dt</i>. Induction depends on flux change, so a constant magnetic field and fixed loop produce no transformer emf.</p>"
+  "why": "<p>For a uniform field the linked flux is <span class=\"fl-inline\">\\Phi_B=BA\\cos\\theta</span>. The field, area and angle are all constant here. Its derivative vanishes even if the flux is large. The units also distinguish the two quantities since one weber per second is a volt.</p>"
  },
  "MCQ-27": {
   "answer": "C",
   "page": 21,
-  "why": "<p>For increasing outward flux, the induced current produces an inward field; reversing the change reverses the response.</p>"
+  "why": "<p>Take outward, toward you, as positive. The corresponding positive traversal is counterclockwise. Since <span class=\"fl-inline\">d\\Phi_B/dt&gt;0</span>, Faraday's law gives negative emf. The resulting clockwise current creates a field into the page, opposing the increase.</p>"
  },
  "MCQ-28": {
   "answer": "B",
   "page": 22,
-  "why": "<p>The proposal is repaired by starting from <i>E=-dΦ<sub>B</sub>/dt</i>. For increasing outward flux, the induced current produces an inward field; reversing the change reverses the response.</p>"
+  "why": "<p>The outward flux is positive but falling, so <span class=\"fl-inline\">-d\\Phi_B/dt</span> is positive. A counterclockwise current reinforces the outward field and slows the loss of flux. Lenz's law concerns the change in the flux.</p>"
  },
  "MCQ-29": {
   "answer": "D",
   "page": 23,
-  "why": "<p>For circular symmetry, larger circumference means smaller tangential field, giving <i>B ∝ 1/r</i>.</p>"
+  "why": "<p>Ampère's law fixes the circulation at <span class=\"fl-inline\">\\mu_0 I</span> for an oriented loop linking the steady current once. A circle centered on a long straight wire has a constant tangential field by symmetry, so</p><span class=\"fl-display\">B(2\\pi r)=\\mu_0 I.</span>"
  },
  "MCQ-30": {
   "answer": "A",
   "page": 23,
-  "why": "<p>The proposal is repaired by starting from <i>∮ <sub>C</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I<sub>in</sub></i>. For circular symmetry, larger circumference means smaller tangential field, giving <i>B ∝ 1/r</i>.</p>"
+  "why": "<p>The enclosed current fixes the same circulation for both paths. Doubling the radius doubles the length over which the field contributes. The tangential field must therefore halve. In this geometry the field spreads around a circumference.</p>"
  },
  "MCQ-31": {
   "answer": "B",
