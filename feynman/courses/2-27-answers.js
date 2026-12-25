@@ -342,7 +342,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Poynting flux equals energy density transported at speed <i>c</i>.</p><p><b>Reasoning path.</b> Use <i>B=E/c</i>. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Average over a sinusoidal cycle. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Since <span class=\"fl-inline\">B=E/c</span> in a traveling plane wave, <span class=\"fl-inline\">S=EB/\\mu_0=\\epsilon_0 c E^2</span> while <span class=\"fl-inline\">u=\\epsilon_0 E^2</span>. This gives <span class=\"fl-inline\">S=cu</span> at each instant, including field zeros. For a sinusoid with peak field <span class=\"fl-inline\">E_0</span>, averaging gives</p><span class=\"fl-display\">\\langle S\\rangle=c\\langle u\\rangle=\\tfrac12\\epsilon_0 c E_0^2.</span>",
   "other": {
    "B": "<p>The units are wrong.</p>",
    "C": "<p>Perpendicular nonzero fields have nonzero cross product.</p>",
@@ -352,7 +352,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The average of <i>cos<sup>2</sup></i> is one-half.</p><p><b>Reasoning path.</b> Distinguish peak and rms amplitudes. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Rewrite using <i>E<sub>rms</sub></i>. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Insert <span class=\"fl-inline\">E=E_0\\cos(\\omega t)</span> at a fixed point into <span class=\"fl-inline\">S=\\epsilon_0 cE^2</span>. The cycle average of <span class=\"fl-inline\">\\cos^2</span> is <span class=\"fl-inline\">1/2</span>. Equivalently <span class=\"fl-inline\">E_{\\rm rms}=E_0/\\sqrt2</span>, giving</p><span class=\"fl-display\">\\langle S\\rangle=\\frac{\\epsilon_0 cE_0^2}{2}=\\epsilon_0 cE_{\\rm rms}^2 .</span>",
   "other": {
    "A": "<p>This is the peak instantaneous value.</p>",
    "B": "<p>This has incorrect wave-flux units without a speed relation.</p>",
@@ -362,17 +362,17 @@ Feynman.add('2-27', 'answers', {
  "MCQ-37": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Axial electric and azimuthal magnetic fields give inward Poynting vector.</p><p><b>Reasoning path.</b> Compute <b><i>E</i></b> <i>×</i> <b><i>B</i></b> direction. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Integrate around the rim. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Take the increasing electric field along <span class=\"fl-inline\">+z</span> and the magnetic field around it along <span class=\"fl-inline\">+\\hat{\\boldsymbol\\phi}</span>. Their cross product points radially inward. For radius <span class=\"fl-inline\">a</span> and gap height <span class=\"fl-inline\">h</span>, the inward power through the side is</p><span class=\"fl-display\">2\\pi ah|S_r|=\\epsilon_0\\pi a^2 h E\\dot E .</span><p>This equals the growth rate of electric energy in the ideal gap.</p>",
   "other": {
    "A": "<p>The idealized cross product is parallel to the plates.</p>",
-   "C": "<p>No acausal source is needed.</p>",
+   "C": "<p>The Poynting vector is perpendicular to the azimuthal magnetic field. A flow tangent to the rim would also transport no energy across it.</p>",
    "D": "<p>Local conservation requires inflow.</p>"
   }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Ampere-Maxwell law for displacement current gives the result.</p><p><b>Reasoning path.</b> Use a circular loop and displacement current. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Insert it into Poynting flux. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>A circular path of radius <span class=\"fl-inline\">a</span> encloses changing electric flux <span class=\"fl-inline\">\\pi a^2 E</span>. The displacement term gives</p><span class=\"fl-display\">2\\pi aB_\\phi=\\mu_0\\epsilon_0\\pi a^2\\dot E .</span><p>Divide by the circumference and use <span class=\"fl-inline\">\\mu_0\\epsilon_0=c^{-2}</span>. For positive axial field increasing in time, the radial energy flux is <span class=\"fl-inline\">S_r=-EB_\\phi/\\mu_0=-\\epsilon_0 aE\\dot E/2</span>.</p>",
   "other": {
    "A": "<p>The factors are inverted.</p>",
    "B": "<p>That is a plane-wave relation.</p>",
@@ -382,7 +382,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-39": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Longitudinal electric and azimuthal magnetic fields cross radially into the resistor.</p><p><b>Reasoning path.</b> Use field directions and heating sign. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Integrate to recover Joule power. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>For wire radius <span class=\"fl-inline\">a</span>, length <span class=\"fl-inline\">L</span>, drop <span class=\"fl-inline\">V</span> and steady current <span class=\"fl-inline\">I</span> along the axis, the relevant fields are <span class=\"fl-inline\">E_z=V/L</span> and <span class=\"fl-inline\">B_\\phi=\\mu_0I/(2\\pi a)</span>. Their cross product gives</p><span class=\"fl-display\">S_r=-\\frac{VI}{2\\pi aL}.</span><p>Multiplying by the side area yields outward power <span class=\"fl-inline\">-VI</span>, exactly the negative of the heating rate.</p>",
   "other": {
    "A": "<p>A cross product is perpendicular to both fields.</p>",
    "C": "<p>That would export energy while the wire heats.</p>",
@@ -392,9 +392,9 @@ Feynman.add('2-27', 'answers', {
  "MCQ-40": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Radial electric and azimuthal magnetic fields cross longitudinally.</p><p><b>Reasoning path.</b> Apply the cylindrical right-hand rule. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Show the total equals <i>VI</i>. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>The radial electric field crossed with the azimuthal magnetic field points along the cable. For radii <span class=\"fl-inline\">a&lt;b</span>, voltage <span class=\"fl-inline\">V</span> and current <span class=\"fl-inline\">I</span>, the flux density varies as <span class=\"fl-inline\">1/r^2</span>. Sum the annular contributions.</p><span class=\"fl-display\">P=\\int_a^b\\frac{VI}{2\\pi r^2\\ln(b/a)}\\,2\\pi r\\,dr=VI</span>",
   "other": {
-   "A": "<p>Much of the field flux is outside the metal.</p>",
+   "A": "<p>Inside a perfect conductor the electric field vanishes, so the field energy flux there is zero. Both fields overlap in the gap.</p>",
    "C": "<p>The cross product is axial.</p>",
    "D": "<p>Steady energy transport can have nonzero flux.</p>"
   }
@@ -402,17 +402,17 @@ Feynman.add('2-27', 'answers', {
  "MCQ-41": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Time independence requires zero accumulation, not zero flux.</p><p><b>Reasoning path.</b> Distinguish vector value from divergence. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Sketch a charge-magnet example. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Put a stationary charge in the central region of a long steady solenoid. Its radial electric component crosses the axial magnetic field to give an azimuthal Poynting vector. A complete loop can carry a steady circulating flux with zero divergence and no local energy buildup.</p>",
   "other": {
    "A": "<p>Closed circulation need not create energy.</p>",
-   "B": "<p>Near static systems can also have crossed fields.</p>",
-   "D": "<p>Poynting vector contains fields, not their time derivatives.</p>"
+   "B": "<p>The cross product of two static nonparallel fields can be nonzero without a propagating wave.</p>",
+   "D": "<p>Time derivatives of the fields vanish. Their spatial derivatives and their cross product need not vanish.</p>"
   }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 21,
-  "why": "<p>A single patch can show inflow while another shows compensating outflow.</p><p><b>Reasoning path.</b> Close the surface. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Analyze circulating flow. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Cut a sector from a region of steady circulating energy flow. Energy crosses one radial cut inward and the other outward at the same rate. Counting only one cut predicts a spurious change of stored energy. Adding every face gives zero net transport through the closed surface.</p>",
   "other": {
    "B": "<p>It applies to closed boundaries.</p>",
    "C": "<p>Flux direction is separate.</p>",

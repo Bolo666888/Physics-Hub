@@ -411,79 +411,86 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>For a vacuum plane wave, which relation holds instantaneously?</p>",
+   "prompt": "<p>For a single traveling plane wave in vacuum, which relation between <span class=\"fl-inline\">S=|\\mathbf S|</span> and <span class=\"fl-inline\">u</span> holds at every phase?</p>",
    "choices": [
-    "<i>S=cu</i>",
-    "<i>S=c<sup>2</sup>u</i>",
-    "<i>S=0</i>",
-    "<i>S=u/c</i>"
-   ]
+    "<span class=\"fl-inline\">S=cu</span>",
+    "<span class=\"fl-inline\">S=c^2u</span>",
+    "<span class=\"fl-inline\">S=0</span>",
+    "<span class=\"fl-inline\">S=u/c</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>What is the average intensity for peak amplitude <i>E<sub>0</sub></i>?</p>",
+   "prompt": "<p>A sinusoidal plane wave in vacuum has peak electric amplitude <span class=\"fl-inline\">E_0</span>. What is its average intensity?</p>",
    "choices": [
-    "<i>ε<sub>0</sub>cE<sub>0</sub><sup>2</sup></i>",
-    "<i>E<sub>0</sub><sup>2</sup>/(2μ<sub>0</sub>)</i>",
-    "<i>mean(S)=ε<sub>0</sub>cE<sub>0</sub><sup>2</sup>/2</i>",
-    "<i>ε<sub>0</sub>E<sub>0</sub>/(2c)</i>"
-   ]
+    "<span class=\"fl-inline\">\\epsilon_0 c E_0^2</span>",
+    "<span class=\"fl-inline\">E_0^2/(2\\mu_0)</span>",
+    "<span class=\"fl-inline\">\\epsilon_0 c E_0^2/2</span>",
+    "<span class=\"fl-inline\">\\epsilon_0 E_0/(2c)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>Where does energy enter the gap of an idealized charging capacitor?</p>",
+   "prompt": "<p>In a slowly charging circular parallel-plate capacitor with negligible fringing, how does electromagnetic energy enter the gap?</p>",
    "choices": [
     "Only axially through the metal plates.",
     "Radially through the cylindrical side between the plates.",
-    "It enters from future times.",
+    "Azimuthally around the rim, parallel to the magnetic field.",
     "It appears uniformly with no flux."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p>What magnetic field exists at the rim <i>r=a</i> of the quasistatic capacitor?</p>",
+   "prompt": "<p>A circular vacuum capacitor charges slowly with uniform gap field <span class=\"fl-inline\">E(t)</span> along <span class=\"fl-inline\">+z</span> and <span class=\"fl-inline\">\\dot E&gt;0</span>. Neglect fringing. What is the azimuthal magnetic field at its rim <span class=\"fl-inline\">r=a</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">B=2c^2/(a\\dot E)</span>",
-    "<i>B=E/c</i>",
-    "<i>B=0</i> during charging",
-    "<span class=\"fl-inline\">B=a\\dot E/(2c^2)</span>"
-   ]
+    "<span class=\"fl-inline\">B_\\phi=2c^2/(a\\dot E)</span>",
+    "<span class=\"fl-inline\">B_\\phi=E/c</span>",
+    "<span class=\"fl-inline\">B_\\phi=0</span> during charging",
+    "<span class=\"fl-inline\">B_\\phi=a\\dot E/(2c^2)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 13,
-   "prompt": "<p>Around a resistive wire, which way does Poynting vector point?</p>",
+   "prompt": "<p>In a uniform segment of a resistive wire carrying steady current and dissipating heat, where does the normal component of the Poynting vector point at the cylindrical side?</p>",
    "choices": [
     "Along the magnetic field.",
-    "Generally inward through the wire surface.",
+    "Inward through the wire surface.",
     "Always outward from the wire.",
     "It vanishes because current is steady."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>Where does Poynting vector point in an ideal coaxial cable carrying power?</p>",
+   "prompt": "<p>In an ideal coaxial cable with perfectly conducting walls delivering steady power, where and in which direction does electromagnetic energy flow?</p>",
    "choices": [
     "Inside the metal only.",
     "Along the cable in the dielectric between conductors.",
     "Radially into the empty dielectric only.",
     "It is zero for steady current."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>Can static crossed electric and magnetic fields have nonzero <b><i>S</i></b>?</p>",
+   "prompt": "<p>Can static crossed fields sustain nonzero <span class=\"fl-inline\">\\mathbf S</span> in a source-free region with no changing energy density?</p>",
    "choices": [
     "Only if energy is created.",
     "Only in a plane wave.",
     "Yes, with divergence-free circulation.",
     "No, because every static derivative vanishes."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -494,7 +501,8 @@ Feynman.add('2-27', 'practice', {
     "Gauss's theorem applies to open surfaces only.",
     "Energy density determines flux without boundaries.",
     "Only one face has a normal."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-43",
