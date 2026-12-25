@@ -212,7 +212,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Hot-side exchanges can be canceled, leaving excess work drawn from a single cold reservoir.</p><p>This impossible combined external record proves that no engine can exceed reversible performance.</p>",
+  "why": "<p>Scale both cycles to exchange the same magnitude <span class=\"fl-inline\">Q_H</span> with the hot reservoir and reverse the reversible machine. The hot exchanges cancel. The hypothetical engine produces <span class=\"fl-inline\">W'</span> and its partner consumes <span class=\"fl-inline\">W_{\\rm rev}</span>, leaving</p><span class=\"fl-display\">W'-W_{\\rm rev}=Q_{C,\\rm rev}-Q_C'&gt;0.</span><p>The net work would come entirely from the cold reservoir in a cycle, which Kelvin–Planck forbids.</p>",
   "other": {
    "A": "<p>Reservoir size is irrelevant to the logical contradiction.</p>",
    "B": "<p>The construction targets the second law, not momentum conservation.</p>",
@@ -222,17 +222,17 @@ Feynman.add('1-44', 'answers', {
  "MCQ-23": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Reversibility requires equal entropy transfer magnitudes, <i>Q<sub>H</sub>/T<sub>H</sub>=Q<sub>C</sub>/T<sub>C</sub></i>.</p><p>This relation is the bridge from reversible engines to absolute temperature and entropy.</p>",
+  "why": "<p>A two-reservoir engine returns to its initial entropy each cycle. For a reversible engine the reservoirs together also have zero entropy change. With <span class=\"fl-inline\">Q_H,Q_C</span> positive magnitudes,</p><span class=\"fl-display\">-\\frac{Q_H}{T_H}+\\frac{Q_C}{T_C}=0.</span><p>The hot reservoir loses exactly the entropy the cold one gains.</p>",
   "other": {
    "A": "<p>A product equality has the wrong dependence and units.</p>",
    "B": "<p>Heat differences are energies while temperature differences are kelvin; they cannot be equated directly.</p>",
-   "C": "<p>Multiplying would predict larger rejected heat at lower temperature in the wrong way.</p>"
+   "C": "<p>This would require <span class=\"fl-inline\">Q_C/Q_H=T_H/T_C&gt;1</span>, so the engine would reject more heat than it takes in.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 8,
-  "why": "<p><i>η<sub>C</sub>=1-400/800=0.500</i>.</p><p>The temperature difference alone is insufficient; divide by the hot absolute temperature.</p>",
+  "why": "<p>The reversible engine rejects the fraction <span class=\"fl-inline\">Q_C/Q_H=T_C/T_H</span> of its input. The remainder becomes work, so</p><span class=\"fl-display\">\\eta_C=1-\\frac{400}{800}=0.500.</span><p>The temperature difference alone would have units of kelvin. Dividing it by the hot temperature gives the dimensionless efficiency.</p>",
   "other": {
    "A": "<p>It would imply a rejected-heat fraction of <i>75%</i>, but reversibility requires <i>Q<sub>C</sub>/Q<sub>H</sub>=T<sub>C</sub>/T<sub>H</sub>=0.50</i>.</p>",
    "C": "<p>Unit efficiency would require a zero-kelvin sink.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-25": {
   "answer": "B",
   "page": 8,
-  "why": "<p><i>Q<sub>C</sub>=Q<sub>H</sub>T<sub>C</sub>/T<sub>H</sub>=1200(300/600)=600 J</i>.</p><p>The corresponding work is <i>600 J</i>, and both <i>Q/T</i> ratios equal <i>2.00 J K<sup>−1</sup></i>.</p>",
+  "why": "<p>The loss of hot-reservoir entropy is <span class=\"fl-inline\">1200/600=2.00\\,\\mathrm{J/K}</span>. Reversible operation gives the cold reservoir that same entropy, so</p><span class=\"fl-display\">Q_C=Q_H\\frac{T_C}{T_H}=1200\\,\\mathrm J\\frac{300}{600}</span><span class=\"fl-display\">=600\\,\\mathrm J.</span><p>Subtracting the rejected heat from the input leaves <span class=\"fl-inline\">600\\,\\mathrm J</span> of work.</p>",
   "other": {
    "A": "<p>It would correspond to <i>Q<sub>C</sub>/Q<sub>H</sub>=0.25</i>, inconsistent with <i>T<sub>C</sub>/T<sub>H</sub>=0.50</i>.</p>",
    "C": "<p>It implies only <i>25%</i> work and does not match the reversible heat ratio.</p>",
@@ -262,20 +262,20 @@ Feynman.add('1-44', 'answers', {
  "MCQ-27": {
   "answer": "D",
   "page": 9,
-  "why": "<p>From <i>Q<sub>H</sub>/Q<sub>C</sub>=T<sub>H</sub>/T<sub>C</sub></i> and <i>W=Q<sub>H</sub>-Q<sub>C</sub></i>, <i>COP<sub>R</sub>=T<sub>C</sub>/(T<sub>H</sub>-T<sub>C</sub>)</i>.</p><p>The coefficient grows when the temperature lift shrinks, because moving heat across a smaller difference requires less ideal work.</p>",
+  "why": "<p>The work supplied is <span class=\"fl-inline\">W=Q_H-Q_C</span>. Divide both terms by <span class=\"fl-inline\">Q_C</span> and use the reversible ratio <span class=\"fl-inline\">Q_H/Q_C=T_H/T_C</span> to obtain</p><span class=\"fl-display\">\\mathrm{COP}_R=\\frac{Q_C}{Q_H-Q_C}</span><span class=\"fl-display\">=\\frac{1}{T_H/T_C-1}=\\frac{T_C}{T_H-T_C}.</span><p>Reducing the temperature lift at fixed <span class=\"fl-inline\">T_C</span> decreases the ideal work needed to move a given amount of heat.</p>",
   "other": {
    "A": "<p>It is the reciprocal of the reversible refrigerator expression.</p>",
-   "B": "<p>It omits the work-producing temperature difference.</p>",
+   "B": "<p>This is the reversible ratio <span class=\"fl-inline\">Q_H/Q_C</span>. For refrigeration compare the cold-side heat with the work required.</p>",
    "C": "<p>That is Carnot heat-engine efficiency.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 9,
-  "why": "<p><i>COP<sub>R</sub>=270/(300-270)=9.00</i>.</p><p>The paired values differ by exactly one, providing an independent check.</p>",
+  "why": "<p>Use the cold temperature in the numerator and the temperature lift in the denominator,</p><span class=\"fl-display\">\\mathrm{COP}_R=\\frac{270}{300-270}=9.00.</span><p>Every joule of work moves nine joules from the cold reservoir. The ten joules delivered to the hot reservoir give the heat-pump coefficient.</p>",
   "other": {
-   "A": "<p>It is approximately the temperature lift divided by the cold temperature, the reciprocal trend.</p>",
-   "B": "<p>It does not use the <i>30 K</i> lift correctly.</p>",
+   "A": "<p>The ratio <span class=\"fl-inline\">30/300=0.100</span> gives the reversible engine efficiency between these temperatures. The reciprocal of the cooling coefficient is <span class=\"fl-inline\">30/270</span>.</p>",
+   "B": "<p>The ratio <span class=\"fl-inline\">300/270=1.11</span> compares the two reservoir temperatures directly and omits the lift of <span class=\"fl-inline\">30\\,\\mathrm K</span>.</p>",
    "D": "<p><i>10.0=300/30</i> is the reversible heat-pump COP, not refrigerator COP.</p>"
   }
  },

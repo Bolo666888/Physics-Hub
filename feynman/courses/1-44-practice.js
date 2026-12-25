@@ -249,7 +249,8 @@ Feynman.add('1-44', 'practice', {
     "the same size",
     "the same power",
     "the same efficiency"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -260,18 +261,20 @@ Feynman.add('1-44', 'practice', {
     "a violation of momentum conservation",
     "a process with zero work",
     "net work extracted from a single reservoir with no other change"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>For a reversible engine,</p>",
+   "prompt": "<p>A reversible cyclic engine takes heat <span class=\"fl-inline\">Q_H</span> from a hot reservoir at <span class=\"fl-inline\">T_H</span> and rejects <span class=\"fl-inline\">Q_C</span> to a cold reservoir at <span class=\"fl-inline\">T_C</span>. With positive heat magnitudes, which relation holds?</p>",
    "choices": [
-    "<i>Q<sub>H</sub>Q<sub>C</sub>=T<sub>H</sub>T<sub>C</sub></i>",
-    "<i>Q<sub>H</sub>-Q<sub>C</sub>=T<sub>H</sub>-T<sub>C</sub></i>",
-    "<i>Q<sub>H</sub>T<sub>H</sub>=Q<sub>C</sub>T<sub>C</sub></i>",
-    "<i>Q<sub>H</sub>/T<sub>H</sub>=Q<sub>C</sub>/T<sub>C</sub></i>"
-   ]
+    "<span class=\"fl-inline\">Q_HQ_C=T_HT_C</span>",
+    "<span class=\"fl-inline\">Q_H-Q_C=T_H-T_C</span>",
+    "<span class=\"fl-inline\">Q_HT_H=Q_CT_C</span>",
+    "<span class=\"fl-inline\">Q_H/T_H=Q_C/T_C</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
@@ -282,7 +285,8 @@ Feynman.add('1-44', 'practice', {
     "<i>50%</i>",
     "<i>100%</i>",
     "<i>200%</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
@@ -293,7 +297,8 @@ Feynman.add('1-44', 'practice', {
     "<i>600 J</i>",
     "<i>900 J</i>",
     "<i>1200 J</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -304,18 +309,20 @@ Feynman.add('1-44', 'practice', {
     "Thermodynamic efficiency depends on absolute temperature ratios.",
     "Kelvin makes every answer smaller.",
     "Pressure is defined only in kelvin."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>For a reversible refrigerator between <i>T<sub>C</sub></i> and <i>T<sub>H</sub></i>,</p>",
+   "prompt": "<p>Which cooling coefficient applies to a reversible refrigerator operating between <span class=\"fl-inline\">0&lt;T_C&lt;T_H</span>?</p>",
    "choices": [
-    "<i>COP<sub>R</sub>=(T<sub>H</sub>-T<sub>C</sub>)/T<sub>C</sub></i>",
-    "<i>COP<sub>R</sub>=T<sub>H</sub>/T<sub>C</sub></i>",
-    "<i>COP<sub>R</sub>=1-T<sub>C</sub>/T<sub>H</sub></i>",
-    "<i>COP<sub>R</sub>=T<sub>C</sub>/(T<sub>H</sub>-T<sub>C</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">\\mathrm{COP}_R=(T_H-T_C)/T_C</span>",
+    "<span class=\"fl-inline\">\\mathrm{COP}_R=T_H/T_C</span>",
+    "<span class=\"fl-inline\">\\mathrm{COP}_R=1-T_C/T_H</span>",
+    "<span class=\"fl-inline\">\\mathrm{COP}_R=T_C/(T_H-T_C)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -326,7 +333,8 @@ Feynman.add('1-44', 'practice', {
     "<i>1.11</i>",
     "<i>9.00</i>",
     "<i>10.0</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -337,7 +345,8 @@ Feynman.add('1-44', 'practice', {
     "prove every material has the same heat capacity",
     "replace the first law with the ideal-gas law",
     "use Celsius ratios in efficiency calculations"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
