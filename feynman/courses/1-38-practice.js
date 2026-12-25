@@ -667,19 +667,22 @@ Feynman.add('1-38', 'practice', {
    "id": "FRQ-10",
    "page": 18,
    "title": "Three-level spectrum",
-   "prompt": "<p>An atom has <i>E<sub>0</sub>=-10.0 eV</i>, <i>E<sub>1</sub>=-6.0 eV</i>, and <i>E<sub>2</sub>=-2.0 eV</i>.</p><p><b>(a) (3 points)</b> List the three downward photon energies.</p><p><b>(b) (3 points)</b> Find their wavelengths using <i>hc=1240 eV nm</i>.</p><p><b>(c) (3 points)</b> Verify a Ritz combination relation.</p><p><b>(d) (3 points)</b> Explain why energy arithmetic does not determine line intensities, and note how the two equal <i>4.0 eV</i> gaps affect the observed spectrum.</p>"
+   "prompt": "<p>An atom has <i>E<sub>0</sub>=-10.0 eV</i>, <i>E<sub>1</sub>=-6.0 eV</i>, and <i>E<sub>2</sub>=-2.0 eV</i>.</p><p><b>(a) (3 points)</b> List the three downward photon energies.</p><p><b>(b) (3 points)</b> Find their wavelengths using <i>hc=1240 eV nm</i>.</p><p><b>(c) (3 points)</b> Verify a Ritz combination relation.</p><p><b>(d) (3 points)</b> Explain why energy arithmetic does not determine line intensities, and note how the two equal <i>4.0 eV</i> gaps affect the observed spectrum.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Ionization and absorption",
-   "prompt": "<p>Ground-state hydrogen is illuminated by photons of energy <i>12.0 eV</i>, one photon at a time.</p><p><b>(a) (3 points)</b> Can one photon ionize the atom? Explain.</p><p><b>(b) (3 points)</b> What minimum extra energy would be required?</p><p><b>(c) (3 points)</b> If a <i>15.0 eV</i> photon ionizes it, estimate electron kinetic energy ignoring recoil.</p><p><b>(d) (3 points)</b> Discuss why a real absorption probability is not determined by energy conservation alone.</p>"
+   "prompt": "<p>Ground-state hydrogen is illuminated by photons of energy <i>12.0 eV</i>, one photon at a time.</p><p><b>(a) (3 points)</b> Can one photon ionize the atom? Explain.</p><p><b>(b) (3 points)</b> What minimum extra energy would be required?</p><p><b>(c) (3 points)</b> If a <i>15.0 eV</i> photon ionizes it, estimate electron kinetic energy ignoring recoil.</p><p><b>(d) (3 points)</b> Discuss why a real absorption probability is not determined by energy conservation alone.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 18,
    "title": "Lifetime and linewidth",
-   "prompt": "<p>An excited state has mean lifetime <i>10 ns</i>.</p><p><b>(a) (3 points)</b> Estimate its angular-frequency width as <i>1/τ</i>.</p><p><b>(b) (3 points)</b> Estimate energy width ℏ<i>/τ</i> in joules and electron-volts.</p><p><b>(c) (3 points)</b> Predict the effect of halving lifetime.</p><p><b>(d) (3 points)</b> Distinguish natural broadening from instrumental broadening.</p>"
+   "prompt": "<p>An excited state has mean lifetime <i>10 ns</i>.</p><p><b>(a) (3 points)</b> Estimate its angular-frequency width as <i>1/τ</i>.</p><p><b>(b) (3 points)</b> Estimate the energy width <span class=\"fl-inline\">\\hbar/\\tau</span> in joules and electron-volts.</p><p><b>(c) (3 points)</b> Predict the effect of halving lifetime.</p><p><b>(d) (3 points)</b> Distinguish natural broadening from instrumental broadening.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
