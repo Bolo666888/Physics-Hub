@@ -9,7 +9,8 @@ Feynman.add('1-26', 'practice', {
     "Visible light and radio waves are fundamentally different types of field.",
     "The regions form one continuous spectrum, and their named boundaries are conventional.",
     "A wave changes category whenever its intensity changes."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-26', 'practice', {
     "wavelength is much smaller than relevant apertures, obstacles, and curvature scales.",
     "every aperture is narrower than one wavelength.",
     "the radiation has a visible color."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-26', 'practice', {
     "Wavelength",
     "Momentum magnitude in every convention",
     "Frequency"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -54,7 +57,8 @@ Feynman.add('1-26', 'practice', {
     "Each beam temporarily stops while the other passes.",
     "Light has no energy or momentum.",
     "One beam becomes ultraviolet at the crossing."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -65,7 +69,8 @@ Feynman.add('1-26', 'practice', {
     "<i>65°</i>",
     "<i>90°</i>",
     "<i>115°</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -76,7 +81,8 @@ Feynman.add('1-26', 'practice', {
     "<i>θ<sub>i</sub>+θ<sub>r</sub>=90°</i>",
     "<i>θ<sub>i</sub>=θ<sub>r</sub></i>, with both measured from the normal",
     "<i>sinθ<sub>i</sub>=1/sinθ<sub>r</sub></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -87,7 +93,8 @@ Feynman.add('1-26', 'practice', {
     "bends away from the normal because it speeds up.",
     "bends toward the normal because its phase speed decreases.",
     "reverses direction at every angle."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -98,7 +105,8 @@ Feynman.add('1-26', 'practice', {
     "<i>n<sub>1</sub>/n<sub>2</sub>=θ<sub>1</sub>/θ<sub>2</sub></i> for all angles",
     "<i>n<sub>1</sub>sinθ<sub>2</sub>=n<sub>2</sub>sinθ<sub>1</sub></i>",
     "<i>n<sub>1</sub>sinθ<sub>1</sub>=n<sub>2</sub>sinθ<sub>2</sub></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -121,7 +129,8 @@ Feynman.add('1-26', 'practice', {
     "<i>3.00×10<sup>8</sup> m s<sup>−1</sup></i>",
     "<i>4.80×10<sup>8</sup> m s<sup>−1</sup></i>",
     "<i>5.33×10<sup>−9</sup> m s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -132,7 +141,8 @@ Feynman.add('1-26', 'practice', {
     "Frequency and wavelength both double.",
     "The ray must undergo total internal reflection.",
     "Direction is unchanged, but phase speed and wavelength decrease."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -155,7 +165,8 @@ Feynman.add('1-26', 'practice', {
     "<i>L=∫ ds/n<sup>2</sup></i>.",
     "<i>L=c∫ n dt</i>.",
     "<i>L=∫ f ds</i> for every medium."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
@@ -166,7 +177,8 @@ Feynman.add('1-26', 'practice', {
     "<i>3.50 m</i>",
     "<i>3.00 m</i>",
     "<i>4.50 m</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
@@ -177,7 +189,8 @@ Feynman.add('1-26', 'practice', {
     "the distance from any mirror point to the destination equals that to its image.",
     "the incident angle becomes zero.",
     "the image is a physical emitter behind the mirror."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -188,7 +201,8 @@ Feynman.add('1-26', 'practice', {
     "The mirror removes all phase information.",
     "Reflected rays diverge, but their backward extensions intersect behind the mirror.",
     "Actual rays converge behind the mirror and then return."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -199,7 +213,8 @@ Feynman.add('1-26', 'practice', {
     "<i>v<sub>1</sub>sinθ<sub>1</sub>=v<sub>2</sub>sinθ<sub>2</sub></i>.",
     "<i>θ<sub>1</sub>/v<sub>1</sub>=θ<sub>2</sub>/v<sub>2</sub></i> exactly.",
     "<i>v<sub>1</sub>cosθ<sub>1</sub>=v<sub>2</sub>cosθ<sub>2</sub></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -210,7 +225,8 @@ Feynman.add('1-26', 'practice', {
     "Distance cannot be measured in optics.",
     "Light always takes the longest route.",
     "Refraction changes photon frequency at every boundary."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -221,7 +237,8 @@ Feynman.add('1-26', 'practice', {
     "is the unique global minimum among all curves, including ones that ignore required boundaries.",
     "has no first-order travel-time change under small allowed path variations.",
     "always corresponds to a local maximum time."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
@@ -232,7 +249,8 @@ Feynman.add('1-26', 'practice', {
     "doubles.",
     "becomes negative.",
     "quadruples."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
@@ -243,7 +261,8 @@ Feynman.add('1-26', 'practice', {
     "A reciprocal isotropic medium",
     "A path traversed in air in the opposite direction",
     "A time-varying or magneto-optic nonreciprocal system"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
@@ -254,7 +273,8 @@ Feynman.add('1-26', 'practice', {
     "parallel to the incident ray but laterally displaced.",
     "returned along the incident path.",
     "unchanged in both position and travel time."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
@@ -277,7 +297,8 @@ Feynman.add('1-26', 'practice', {
     "independently of the index profile.",
     "only if its frequency changes.",
     "toward the region of larger index."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -288,7 +309,8 @@ Feynman.add('1-26', 'practice', {
     "Earth's rotation changes the speed of light by a large factor.",
     "Reflection from the ocean is required.",
     "Atmospheric index gradients curve sunlight, and the eye extrapolates the arriving ray backward."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -299,7 +321,8 @@ Feynman.add('1-26', 'practice', {
     "liquid water evaporating too fast to reach.",
     "specular reflection from dry asphalt alone.",
     "x-rays converted into visible light."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -310,7 +333,8 @@ Feynman.add('1-26', 'practice', {
     "<i>n(y)/sinθ(y)=1</i>.",
     "<i>n(y)sinθ(y)=constant</i>, with angle from the layer normal.",
     "<i>n(y)θ(y)<sup>2</sup>=constant</i> at all angles."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -321,7 +345,8 @@ Feynman.add('1-26', 'practice', {
     "every ray to have a different frequency.",
     "the central ray to have zero path length.",
     "relevant rays to arrive with matched optical path or phase."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -332,7 +357,8 @@ Feynman.add('1-26', 'practice', {
     "Every point is equally distant from the center.",
     "The product of focal distances is zero.",
     "Its curvature is constant everywhere."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -343,7 +369,8 @@ Feynman.add('1-26', 'practice', {
     "the locus of points equidistant from a focus and a directrix.",
     "a circle viewed obliquely.",
     "the unique curve with no normal vectors."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -354,7 +381,8 @@ Feynman.add('1-26', 'practice', {
     "<i>2.027</i>",
     "<i>1.140</i>",
     "<i>0.877</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
@@ -365,7 +393,8 @@ Feynman.add('1-26', 'practice', {
     "All media should have identical light speed.",
     "Speed cannot be tested independently of refraction.",
     "Light should move more slowly in water than in air by the index ratio."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
@@ -376,7 +405,8 @@ Feynman.add('1-26', 'practice', {
     "<i>6.0 mm</i>",
     "<i>3.0 mm</i>",
     "<i>1.5 mm</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
@@ -387,7 +417,8 @@ Feynman.add('1-26', 'practice', {
     "The outgoing intensity spreads into a broad pattern with fringes.",
     "Every photon is reflected.",
     "The slit produces a perfectly sharp geometrical image."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -398,7 +429,8 @@ Feynman.add('1-26', 'practice', {
     "leaves the pattern unchanged.",
     "eliminates phase differences.",
     "increases the angular spread."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
@@ -421,7 +453,8 @@ Feynman.add('1-26', 'practice', {
     "It raises every path's probability equally.",
     "It can remove contributions that previously canceled at that location.",
     "It forces the light frequency to match the slit width."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
@@ -432,7 +465,8 @@ Feynman.add('1-26', 'practice', {
     "<i>Δφ=cΔ t</i>.",
     "<i>Δφ=ω/Δ t</i>.",
     "<i>Δφ=ωΔ t</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-40",
@@ -443,7 +477,8 @@ Feynman.add('1-26', 'practice', {
     "has twice either magnitude.",
     "is rotated by <i>π/4</i> with unchanged magnitude.",
     "becomes a classical probability of two."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-41",
@@ -454,7 +489,8 @@ Feynman.add('1-26', 'practice', {
     "They all have exactly zero length.",
     "Only the stationary path carries energy.",
     "Their photon frequencies are different enough to average."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
@@ -465,7 +501,8 @@ Feynman.add('1-26', 'practice', {
     "Their path lengths are necessarily infinite.",
     "Their rapidly changing phases produce vector cancellation.",
     "A detector deletes them before they reach the apparatus."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
@@ -488,7 +525,8 @@ Feynman.add('1-26', 'practice', {
     "Individual events are discrete, while many events build the probability distribution set by amplitudes.",
     "Interference requires many photons to collide simultaneously.",
     "A low-flux experiment cannot show interference."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
@@ -499,7 +537,8 @@ Feynman.add('1-26', 'practice', {
     "Phase and group velocities must always be identical.",
     "Phase index governs monochromatic phase, while pulse timing may involve group velocity.",
     "Fermat's scalar optical path becomes more exact as absorption grows without limit."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
@@ -510,7 +549,8 @@ Feynman.add('1-26', 'practice', {
     "Snell's law has never been experimentally useful.",
     "light acquires an imaginary frequency in vacuum.",
     "geometrical length loses its units."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
@@ -521,7 +561,8 @@ Feynman.add('1-26', 'practice', {
     "tangent to every wavefront.",
     "unrelated to phase propagation.",
     "parallel to the interface normal only."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
@@ -532,7 +573,8 @@ Feynman.add('1-26', 'practice', {
     "It is a complete calculation rule with identical weights for every curve.",
     "It is an intuition for summing quantum amplitudes, not a literal movie of a deciding particle.",
     "It means path phase is irrelevant."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
@@ -555,127 +597,148 @@ Feynman.add('1-26', 'practice', {
     "Quantum amplitudes, eye-emission theory, color names, flat-Earth geometry",
     "Diffraction, denial of waves, global shortest distance, empirical ray laws",
     "Spectrum labels, heat transfer, Newtonian gravity, chemical bonding"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",
    "page": 15,
    "title": "Spectrum and model selection",
-   "prompt": "<p>A laboratory studies radiation of vacuum wavelength <i>3.0 cm</i> and visible light of vacuum wavelength <i>600 nm</i>. Both encounter a <i>6.0 cm</i> opening.</p><p><b>(a)</b> <b>[3 points]</b> Explain why the two forms of radiation belong to one electromagnetic spectrum even though they receive different names.</p><p><b>(b)</b> <b>[3 points]</b> Calculate <i>λ/a</i> for each and predict which beam shows the more obvious diffraction.</p><p><b>(c)</b> <b>[3 points]</b> Contrast geometrical optics, classical wave optics, and a photon description for this experiment.</p><p><b>(d)</b> <b>[3 points]</b> Identify two measurements that could reveal failure of a ray-only model and explain what each would show.</p>"
+   "prompt": "<p>A laboratory studies radiation of vacuum wavelength <i>3.0 cm</i> and visible light of vacuum wavelength <i>600 nm</i>. Both encounter a <i>6.0 cm</i> opening.</p><p><b>(a)</b> <b>[3 points]</b> Explain why the two forms of radiation belong to one electromagnetic spectrum even though they receive different names.</p><p><b>(b)</b> <b>[3 points]</b> Calculate <i>λ/a</i> for each and predict which beam shows the more obvious diffraction.</p><p><b>(c)</b> <b>[3 points]</b> Contrast geometrical optics, classical wave optics, and a photon description for this experiment.</p><p><b>(d)</b> <b>[3 points]</b> Identify two measurements that could reveal failure of a ray-only model and explain what each would show.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 15,
    "title": "Frequency, speed, and wavelength",
-   "prompt": "<p>A monochromatic beam has vacuum wavelength <i>480 nm</i> and enters a transparent material with phase index <i>n=1.60</i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate the source frequency.</p><p><b>(b)</b> <b>[3 points]</b> Calculate phase speed and wavelength inside the material.</p><p><b>(c)</b> <b>[3 points]</b> Explain why frequency, rather than wavelength, is continuous at a stationary interface.</p><p><b>(d)</b> <b>[3 points]</b> State one modern limitation of treating <i>n=1.60</i> as a universal material constant and propose a measurement to expose that limitation.</p>"
+   "prompt": "<p>A monochromatic beam has vacuum wavelength <i>480 nm</i> and enters a transparent material with phase index <i>n=1.60</i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate the source frequency.</p><p><b>(b)</b> <b>[3 points]</b> Calculate phase speed and wavelength inside the material.</p><p><b>(c)</b> <b>[3 points]</b> Explain why frequency, rather than wavelength, is continuous at a stationary interface.</p><p><b>(d)</b> <b>[3 points]</b> State one modern limitation of treating <i>n=1.60</i> as a universal material constant and propose a measurement to expose that limitation.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Reflection and a virtual image",
-   "prompt": "<p>A source is at <i>(-2.0,3.0) m</i> above a horizontal mirror <i>y=0</i>. A detector is at <i>(6.0,1.0) m</i>.</p><p><b>(a)</b> <b>[3 points]</b> Use an image construction to find the reflection point on the mirror.</p><p><b>(b)</b> <b>[3 points]</b> Verify quantitatively that the incidence and reflection angles are equal.</p><p><b>(c)</b> <b>[3 points]</b> Explain why a plane-mirror image is virtual and locate the source's image.</p><p><b>(d)</b> <b>[3 points]</b> Describe an experimental uncertainty that would shift the measured contact point and how to reduce it.</p>"
+   "prompt": "<p>A source is at <i>(-2.0,3.0) m</i> above a horizontal mirror <i>y=0</i>. A detector is at <i>(6.0,1.0) m</i>.</p><p><b>(a)</b> <b>[3 points]</b> Use an image construction to find the reflection point on the mirror.</p><p><b>(b)</b> <b>[3 points]</b> Verify quantitatively that the incidence and reflection angles are equal.</p><p><b>(c)</b> <b>[3 points]</b> Explain why a plane-mirror image is virtual and locate the source's image.</p><p><b>(d)</b> <b>[3 points]</b> Describe an experimental uncertainty that would shift the measured contact point and how to reduce it.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "From angle data to Snell's law",
-   "prompt": "<p>Students measure air-to-acrylic angle pairs: <i>(20.0°,13.0°)</i>, <i>(40.0°,25.0°)</i>, <i>(60.0°,35.0°)</i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate <i>sinθ<sub>i</sub>/sinθ<sub>r</sub></i> for each pair and estimate the acrylic index.</p><p><b>(b)</b> <b>[3 points]</b> Explain why a graph of <i>sinθ<sub>i</sub></i> versus <i>sinθ<sub>r</sub></i> is preferable to a graph of raw angle against raw angle.</p><p><b>(c)</b> <b>[3 points]</b> Design a procedure using a semicircular block that minimizes refraction at the entry surface.</p><p><b>(d)</b> <b>[3 points]</b> Identify one random and one systematic uncertainty, and describe their expected effects on the fitted index.</p>"
+   "prompt": "<p>Students measure air-to-acrylic angle pairs: <i>(20.0°,13.0°)</i>, <i>(40.0°,25.0°)</i>, <i>(60.0°,35.0°)</i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate <i>sinθ<sub>i</sub>/sinθ<sub>r</sub></i> for each pair and estimate the acrylic index.</p><p><b>(b)</b> <b>[3 points]</b> Explain why a graph of <i>sinθ<sub>i</sub></i> versus <i>sinθ<sub>r</sub></i> is preferable to a graph of raw angle against raw angle.</p><p><b>(c)</b> <b>[3 points]</b> Design a procedure using a semicircular block that minimizes refraction at the entry surface.</p><p><b>(d)</b> <b>[3 points]</b> Identify one random and one systematic uncertainty, and describe their expected effects on the fitted index.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 16,
    "title": "Refraction and total internal reflection",
-   "prompt": "<p>A ray travels inside glass of index <i>1.52</i> toward an air boundary.</p><p><b>(a)</b> <b>[3 points]</b> Find the critical angle.</p><p><b>(b)</b> <b>[3 points]</b> For incidence <i>35.0°</i>, find the refracted angle in air.</p><p><b>(c)</b> <b>[3 points]</b> For incidence <i>50.0°</i>, state the geometrical-optics outcome and justify it numerically.</p><p><b>(d)</b> <b>[3 points]</b> Explain the wave-optics qualification to the phrase \"no transmitted light\" during total internal reflection.</p>"
+   "prompt": "<p>A ray travels inside glass of index <i>1.52</i> toward an air boundary.</p><p><b>(a)</b> <b>[3 points]</b> Find the critical angle.</p><p><b>(b)</b> <b>[3 points]</b> For incidence <i>35.0°</i>, find the refracted angle in air.</p><p><b>(c)</b> <b>[3 points]</b> For incidence <i>50.0°</i>, state the geometrical-optics outcome and justify it numerically.</p><p><b>(d)</b> <b>[3 points]</b> Explain the wave-optics qualification to the phrase \"no transmitted light\" during total internal reflection.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 16,
    "title": "Fermat's principle for reflection",
-   "prompt": "<p>Points <i>A=(0,a)</i> and <i>B=(D,b)</i> lie above a horizontal mirror. A reflected route touches the mirror at <i>X=(x,0)</i>.</p><p><b>(a)</b> <b>[3 points]</b> Write total path length <i>L(x)</i>.</p><p><b>(b)</b> <b>[3 points]</b> Differentiate and impose stationarity.</p><p><b>(c)</b> <b>[3 points]</b> Interpret the two terms geometrically to derive the law of reflection.</p><p><b>(d)</b> <b>[3 points]</b> Explain why comparing this constrained route with the direct path <i>AB</i> is not a valid objection to Fermat's principle.</p>"
+   "prompt": "<p>Points <i>A=(0,a)</i> and <i>B=(D,b)</i> lie above a horizontal mirror. A reflected route touches the mirror at <i>X=(x,0)</i>.</p><p><b>(a)</b> <b>[3 points]</b> Write total path length <i>L(x)</i>.</p><p><b>(b)</b> <b>[3 points]</b> Differentiate and impose stationarity.</p><p><b>(c)</b> <b>[3 points]</b> Interpret the two terms geometrically to derive the law of reflection.</p><p><b>(d)</b> <b>[3 points]</b> Explain why comparing this constrained route with the direct path <i>AB</i> is not a valid objection to Fermat's principle.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "Fermat's principle for refraction",
-   "prompt": "<p>A source <i>(0,a)</i> in medium 1 and detector <i>(D,-b)</i> in medium 2 are separated by a flat interface <i>y=0</i>. Their phase speeds are <i>v<sub>1</sub></i> and <i>v<sub>2</sub></i>.</p><p><b>(a)</b> <b>[3 points]</b> Write travel time <i>t(x)</i> for crossing point <i>(x,0)</i>.</p><p><b>(b)</b> <b>[3 points]</b> Differentiate and show that stationarity gives <i>sinθ<sub>1</sub>/v<sub>1</sub>=sinθ<sub>2</sub>/v<sub>2</sub></i>.</p><p><b>(c)</b> <b>[3 points]</b> Convert the result to Snell's law.</p><p><b>(d)</b> <b>[3 points]</b> If <i>v<sub>1</sub>&gt;v<sub>2</sub></i>, explain which segment uses a greater share of the horizontal distance and why.</p>"
+   "prompt": "<p>A source <i>(0,a)</i> in medium 1 and detector <i>(D,-b)</i> in medium 2 are separated by a flat interface <i>y=0</i>. Their phase speeds are <i>v<sub>1</sub></i> and <i>v<sub>2</sub></i>.</p><p><b>(a)</b> <b>[3 points]</b> Write travel time <i>t(x)</i> for crossing point <i>(x,0)</i>.</p><p><b>(b)</b> <b>[3 points]</b> Differentiate and show that stationarity gives <i>sinθ<sub>1</sub>/v<sub>1</sub>=sinθ<sub>2</sub>/v<sub>2</sub></i>.</p><p><b>(c)</b> <b>[3 points]</b> Convert the result to Snell's law.</p><p><b>(d)</b> <b>[3 points]</b> If <i>v<sub>1</sub>&gt;v<sub>2</sub></i>, explain which segment uses a greater share of the horizontal distance and why.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Reading a travel-time landscape",
-   "prompt": "<p>A physical ray is observed at <span class=\"fl-inline\">q=2.00\\ \\mathrm{mm}</span>. Vary one allowed path coordinate <span class=\"fl-inline\">q</span> with fixed endpoints. The travel time for this family of trial paths is</p><span class=\"fl-display\">\\begin{aligned}x&amp;=q-2.00\\,\\mathrm{mm},\\\\t(q)&amp;=12.000\\,\\mathrm{ns}\\\\&amp;\\quad-(0.040\\,\\mathrm{ns\\,mm^{-2}})x^2\\\\&amp;\\quad+(0.002\\,\\mathrm{ns\\,mm^{-4}})x^4\\end{aligned}</span><p><b>(a)</b> <b>[3 points]</b> Show that <i>q=2.00 mm</i> is stationary and classify it locally.</p><p><b>(b)</b> <b>[3 points]</b> Calculate the time change for <i>q=2.50 mm</i>.</p><p><b>(c)</b> <b>[3 points]</b> Explain why this example disproves the claim that a physical ray must always be a local minimum.</p><p><b>(d)</b> <b>[3 points]</b> Sketch or describe a two-variable travel-time surface with a saddle and state the stationary condition.</p>"
+   "prompt": "<p>A physical ray is observed at <span class=\"fl-inline\">q=2.00\\ \\mathrm{mm}</span>. Vary one allowed path coordinate <span class=\"fl-inline\">q</span> with fixed endpoints. The travel time for this family of trial paths is</p><span class=\"fl-display\">\\begin{aligned}x&amp;=q-2.00\\,\\mathrm{mm},\\\\t(q)&amp;=12.000\\,\\mathrm{ns}\\\\&amp;\\quad-(0.040\\,\\mathrm{ns\\,mm^{-2}})x^2\\\\&amp;\\quad+(0.002\\,\\mathrm{ns\\,mm^{-4}})x^4\\end{aligned}</span><p><b>(a)</b> <b>[3 points]</b> Show that <i>q=2.00 mm</i> is stationary and classify it locally.</p><p><b>(b)</b> <b>[3 points]</b> Calculate the time change for <i>q=2.50 mm</i>.</p><p><b>(c)</b> <b>[3 points]</b> Explain why this example disproves the claim that a physical ray must always be a local minimum.</p><p><b>(d)</b> <b>[3 points]</b> Sketch or describe a two-variable travel-time surface with a saddle and state the stationary condition.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-09",
    "page": 17,
    "title": "Plane-parallel plate",
-   "prompt": "<p>A ray in air crosses a <i>12.0 mm</i> glass plate of index <i>1.50</i> at incidence <i>50.0°</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the internal angle.</p><p><b>(b)</b> <b>[3 points]</b> Calculate the lateral displacement <i>s=dsin(i-r)/cos r</i>.</p><p><b>(c)</b> <b>[3 points]</b> Prove that the emerging ray is parallel to the incident ray.</p><p><b>(d)</b> <b>[3 points]</b> Compare the plate's travel time with air over the same normal thickness and explain why this comparison is not the full oblique-ray delay.</p>"
+   "prompt": "<p>A ray in air crosses a <i>12.0 mm</i> glass plate of index <i>1.50</i> at incidence <i>50.0°</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the internal angle.</p><p><b>(b)</b> <b>[3 points]</b> Calculate the lateral displacement <i>s=dsin(i-r)/cos r</i>.</p><p><b>(c)</b> <b>[3 points]</b> Prove that the emerging ray is parallel to the incident ray.</p><p><b>(d)</b> <b>[3 points]</b> Compare the plate's travel time with air over the same normal thickness and explain why this comparison is not the full oblique-ray delay.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 17,
    "title": "Reciprocity and its limits",
-   "prompt": "<p>An emitter at <i>A</i> sends a ray through two ordinary glass elements to a detector at <i>B</i>.</p><p><b>(a)</b> <b>[3 points]</b> Use stationary optical path to justify reversal from <i>B</i> to <i>A</i>.</p><p><b>(b)</b> <b>[3 points]</b> Explain how reversibility applies to a source at a parabolic mirror focus.</p><p><b>(c)</b> <b>[3 points]</b> Name two physical situations in which naive path reversal may fail.</p><p><b>(d)</b> <b>[3 points]</b> Design a reciprocal-path test and state a quantitative comparison that would support reciprocity.</p>"
+   "prompt": "<p>An emitter at <i>A</i> sends a ray through two ordinary glass elements to a detector at <i>B</i>.</p><p><b>(a)</b> <b>[3 points]</b> Use stationary optical path to justify reversal from <i>B</i> to <i>A</i>.</p><p><b>(b)</b> <b>[3 points]</b> Explain how reversibility applies to a source at a parabolic mirror focus.</p><p><b>(c)</b> <b>[3 points]</b> Name two physical situations in which naive path reversal may fail.</p><p><b>(d)</b> <b>[3 points]</b> Design a reciprocal-path test and state a quantitative comparison that would support reciprocity.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Atmospheric refraction at sunset",
-   "prompt": "<p>Near the horizon, atmospheric index generally increases toward the ground.</p><p><b>(a)</b> <b>[3 points]</b> Approximate the atmosphere by horizontal layers and explain the direction of ray curvature.</p><p><b>(b)</b> <b>[3 points]</b> Explain why the apparent Sun is above its geometric position.</p><p><b>(c)</b> <b>[3 points]</b> The approximate lift is <i>0.50°</i>. Convert this to radians and estimate the vertical displacement of the apparent line of sight at a distance of <i>100 km</i> using a small-angle model.</p><p><b>(d)</b> <b>[3 points]</b> Give two reasons the <i>0.50°</i> value is not universal.</p>"
+   "prompt": "<p>Near the horizon, atmospheric index generally increases toward the ground.</p><p><b>(a)</b> <b>[3 points]</b> Approximate the atmosphere by horizontal layers and explain the direction of ray curvature.</p><p><b>(b)</b> <b>[3 points]</b> Explain why the apparent Sun is above its geometric position.</p><p><b>(c)</b> <b>[3 points]</b> The approximate lift is <i>0.50°</i>. Convert this to radians and estimate the vertical displacement of the apparent line of sight at a distance of <i>100 km</i> using a small-angle model.</p><p><b>(d)</b> <b>[3 points]</b> Give two reasons the <i>0.50°</i> value is not universal.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Inferior mirage",
-   "prompt": "<p>Air just above a sun-heated road has lower refractive index than cooler air above it.</p><p><b>(a)</b> <b>[3 points]</b> Explain, using many thin layers, how downward skylight can turn upward toward a driver.</p><p><b>(b)</b> <b>[3 points]</b> For one layer transition from <i>n<sub>1</sub>=1.00030</i> to <i>n<sub>2</sub>=1.00020</i> at <i>85.0°</i>, determine whether a propagating refracted ray exists.</p><p><b>(c)</b> <b>[3 points]</b> Explain why the driver interprets the ray as a water-like image on the road.</p><p><b>(d)</b> <b>[3 points]</b> Propose a safe tabletop graded-index demonstration and identify one variable to measure.</p>"
+   "prompt": "<p>Air just above a sun-heated road has lower refractive index than cooler air above it.</p><p><b>(a)</b> <b>[3 points]</b> Explain, using many thin layers, how downward skylight can turn upward toward a driver.</p><p><b>(b)</b> <b>[3 points]</b> For one layer transition from <i>n<sub>1</sub>=1.00030</i> to <i>n<sub>2</sub>=1.00020</i> at <i>85.0°</i>, determine whether a propagating refracted ray exists.</p><p><b>(c)</b> <b>[3 points]</b> Explain why the driver interprets the ray as a water-like image on the road.</p><p><b>(d)</b> <b>[3 points]</b> Propose a safe tabletop graded-index demonstration and identify one variable to measure.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Equal optical path and a lens",
-   "prompt": "<p>A marginal route from object to image is <i>1.50 mm</i> longer geometrically than the axial route. Glass of index <i>1.60</i> can replace air along part of the axial route.</p><p><b>(a)</b> <b>[3 points]</b> Find the glass thickness required to add <i>1.50 mm</i> of optical path.</p><p><b>(b)</b> <b>[3 points]</b> Explain why matching path lengths supports focusing.</p><p><b>(c)</b> <b>[3 points]</b> State why equal optical path modulo <i>λ<sub>0</sub></i>, rather than exactly equal numerical length, can still give constructive monochromatic interference.</p><p><b>(d)</b> <b>[3 points]</b> Identify two reasons a real simple lens does not perfectly focus every ray and color.</p>"
+   "prompt": "<p>A marginal route from object to image is <i>1.50 mm</i> longer geometrically than the axial route. Glass of index <i>1.60</i> can replace air along part of the axial route.</p><p><b>(a)</b> <b>[3 points]</b> Find the glass thickness required to add <i>1.50 mm</i> of optical path.</p><p><b>(b)</b> <b>[3 points]</b> Explain why matching path lengths supports focusing.</p><p><b>(c)</b> <b>[3 points]</b> State why equal optical path modulo <i>λ<sub>0</sub></i>, rather than exactly equal numerical length, can still give constructive monochromatic interference.</p><p><b>(d)</b> <b>[3 points]</b> Identify two reasons a real simple lens does not perfectly focus every ray and color.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 18,
    "title": "Ellipse and parabola",
-   "prompt": "<p>An ellipse has semi-major axis <i>a=1.20 m</i>. A separate paraboloidal reflector receives an on-axis plane wave.</p><p><b>(a)</b> <b>[3 points]</b> Find the focus-to-focus reflected path length for the ellipse and its light-travel time in air.</p><p><b>(b)</b> <b>[3 points]</b> Explain how the constant-sum property yields focusing.</p><p><b>(c)</b> <b>[3 points]</b> Use the focus-directrix property to explain why a paraboloid focuses a plane wave.</p><p><b>(d)</b> <b>[3 points]</b> Use reciprocity to state what happens when a source is placed at the parabolic focus, and identify one real limitation.</p>"
+   "prompt": "<p>An ellipse has semi-major axis <i>a=1.20 m</i>. A separate paraboloidal reflector receives an on-axis plane wave.</p><p><b>(a)</b> <b>[3 points]</b> Find the focus-to-focus reflected path length for the ellipse and its light-travel time in air.</p><p><b>(b)</b> <b>[3 points]</b> Explain how the constant-sum property yields focusing.</p><p><b>(c)</b> <b>[3 points]</b> Use the focus-directrix property to explain why a paraboloid focuses a plane wave.</p><p><b>(d)</b> <b>[3 points]</b> Use reciprocity to state what happens when a source is placed at the parabolic focus, and identify one real limitation.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Relative indices and independent prediction",
-   "prompt": "<p>Measured indices relative to air are <i>n<sub>A</sub>=1.333</i>, <i>n<sub>B</sub>=1.500</i>, and <i>n<sub>C</sub>=1.620</i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate <i>n<sub>A→ C</sub></i> and <i>n<sub>B→ C</sub></i>.</p><p><b>(b)</b> <b>[3 points]</b> Verify the composition relation <i>n<sub>A→ C</sub>=n<sub>A→ B</sub>n<sub>B→ C</sub></i>.</p><p><b>(c)</b> <b>[3 points]</b> Calculate phase speeds in materials <i>A</i> and <i>C</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why a speed measurement is a stronger independent test of Fermat's account than another angle measurement alone.</p>"
+   "prompt": "<p>Measured indices relative to air are <i>n<sub>A</sub>=1.333</i>, <i>n<sub>B</sub>=1.500</i>, and <i>n<sub>C</sub>=1.620</i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate <i>n<sub>A→ C</sub></i> and <i>n<sub>B→ C</sub></i>.</p><p><b>(b)</b> <b>[3 points]</b> Verify the composition relation <i>n<sub>A→ C</sub>=n<sub>A→ B</sub>n<sub>B→ C</sub></i>.</p><p><b>(c)</b> <b>[3 points]</b> Calculate phase speeds in materials <i>A</i> and <i>C</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why a speed measurement is a stronger independent test of Fermat's account than another angle measurement alone.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Aperture and diffraction",
-   "prompt": "<p>Monochromatic <i>650 nm</i> light illuminates a slit of width <i>20.0 μ m</i>, with a screen <i>2.00 m</i> away.</p><p><b>(a)</b> <b>[3 points]</b> Find the first-minimum angle.</p><p><b>(b)</b> <b>[3 points]</b> Estimate the central-maximum width on the screen.</p><p><b>(c)</b> <b>[3 points]</b> Predict the new width if the slit is halved and explain the result physically.</p><p><b>(d)</b> <b>[3 points]</b> Design a graph-based test of <i>w≈2Lλ/a</i>, including axes and expected slope.</p>"
+   "prompt": "<p>Monochromatic <i>650 nm</i> light illuminates a slit of width <i>20.0 μ m</i>, with a screen <i>2.00 m</i> away.</p><p><b>(a)</b> <b>[3 points]</b> Find the first-minimum angle.</p><p><b>(b)</b> <b>[3 points]</b> Estimate the central-maximum width on the screen.</p><p><b>(c)</b> <b>[3 points]</b> Predict the new width if the slit is halved and explain the result physically.</p><p><b>(d)</b> <b>[3 points]</b> Design a graph-based test of <i>w≈2Lλ/a</i>, including axes and expected slope.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Stationary phase",
-   "prompt": "<p>Near a stationary route, optical path is <i>L(x)=L<sub>0</sub>+x<sup>2</sup>/(2R)</i>, where <i>R=1.50 m</i> and <i>λ<sub>0</sub>=600 nm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Show that <i>x=0</i> is stationary.</p><p><b>(b)</b> <b>[3 points]</b> Find <i>|x|</i> where phase differs from the central path by <i>π</i>.</p><p><b>(c)</b> <b>[3 points]</b> Explain vector cancellation far from the stationary region.</p><p><b>(d)</b> <b>[3 points]</b> Predict how the coherent transverse scale changes if wavelength is divided by four.</p>"
+   "prompt": "<p>Near a stationary route, optical path is <i>L(x)=L<sub>0</sub>+x<sup>2</sup>/(2R)</i>, where <i>R=1.50 m</i> and <i>λ<sub>0</sub>=600 nm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Show that <i>x=0</i> is stationary.</p><p><b>(b)</b> <b>[3 points]</b> Find <i>|x|</i> where phase differs from the central path by <i>π</i>.</p><p><b>(c)</b> <b>[3 points]</b> Explain vector cancellation far from the stationary region.</p><p><b>(d)</b> <b>[3 points]</b> Predict how the coherent transverse scale changes if wavelength is divided by four.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Adding quantum amplitudes",
-   "prompt": "<p>Two indistinguishable routes contribute <i>A<sub>1</sub>=1/2</i> and <i>A<sub>2</sub>=e<sup>iφ</sup>/2</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>P=½(1+cosφ)</i>.</p><p><b>(b)</b> <b>[3 points]</b> Evaluate <i>P</i> for <i>φ=0</i>, <i>π/2</i>, and <i>π</i>.</p><p><b>(c)</b> <b>[3 points]</b> Compare this with incorrectly adding the separate probabilities.</p><p><b>(d)</b> <b>[3 points]</b> Explain how discrete clicks can build a wave-like pattern and why \"the photon chooses the quickest path\" is not literal.</p>"
+   "prompt": "<p>Two indistinguishable routes contribute <i>A<sub>1</sub>=1/2</i> and <i>A<sub>2</sub>=e<sup>iφ</sup>/2</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>P=½(1+cosφ)</i>.</p><p><b>(b)</b> <b>[3 points]</b> Evaluate <i>P</i> for <i>φ=0</i>, <i>π/2</i>, and <i>π</i>.</p><p><b>(c)</b> <b>[3 points]</b> Compare this with incorrectly adding the separate probabilities.</p><p><b>(d)</b> <b>[3 points]</b> Explain how discrete clicks can build a wave-like pattern and why \"the photon chooses the quickest path\" is not literal.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 19,
    "title": "Limits of the elementary principle",
-   "prompt": "<p>An ultrashort pulse crosses a material whose index varies strongly with frequency and has a nonzero absorption coefficient.</p><p><b>(a)</b> <b>[3 points]</b> Distinguish phase velocity from group velocity.</p><p><b>(b)</b> <b>[3 points]</b> Explain why <i>t=∫ n ds/c</i> with one real constant <i>n</i> is incomplete here.</p><p><b>(c)</b> <b>[3 points]</b> Explain what a complex index adds to the description.</p><p><b>(d)</b> <b>[3 points]</b> Give a careful statement of where elementary Fermat optics remains reliable.</p>"
+   "prompt": "<p>An ultrashort pulse crosses a material whose index varies strongly with frequency and has a nonzero absorption coefficient.</p><p><b>(a)</b> <b>[3 points]</b> Distinguish phase velocity from group velocity.</p><p><b>(b)</b> <b>[3 points]</b> Explain why <i>t=∫ n ds/c</i> with one real constant <i>n</i> is incomplete here.</p><p><b>(c)</b> <b>[3 points]</b> Explain what a complex index adds to the description.</p><p><b>(d)</b> <b>[3 points]</b> Give a careful statement of where elementary Fermat optics remains reliable.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Capstone optical audit",
-   "prompt": "<p>A team claims that a laser ray through a water tank violates Snell's law and Fermat's principle because its measured crossing point differs from prediction by <i>4.0 mm</i>.</p><p><b>(a)</b> <b>[3 points]</b> List the measurements needed to predict the crossing point from a stationary-time model.</p><p><b>(b)</b> <b>[3 points]</b> Give a numerical-analysis procedure for finding the stationary point and verifying it is stationary.</p><p><b>(c)</b> <b>[3 points]</b> Identify four plausible model or measurement causes of the <i>4.0 mm</i> residual.</p><p><b>(d)</b> <b>[3 points]</b> State a defensible decision rule for whether the result challenges the model, and name the next model refinement if a vertical index gradient is detected.</p>"
+   "prompt": "<p>A team claims that a laser ray through a water tank violates Snell's law and Fermat's principle because its measured crossing point differs from prediction by <i>4.0 mm</i>.</p><p><b>(a)</b> <b>[3 points]</b> List the measurements needed to predict the crossing point from a stationary-time model.</p><p><b>(b)</b> <b>[3 points]</b> Give a numerical-analysis procedure for finding the stationary point and verifying it is stationary.</p><p><b>(c)</b> <b>[3 points]</b> Identify four plausible model or measurement causes of the <i>4.0 mm</i> residual.</p><p><b>(d)</b> <b>[3 points]</b> State a defensible decision rule for whether the result challenges the model, and name the next model refinement if a vertical index gradient is detected.</p>",
+   "section": "6"
   }
  ],
  "reference": "<p>Measure angles from the normal. Unless stated otherwise, the media are stationary, transparent and isotropic.</p><p><span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">n_{\\rm air}=1.00</span>.</p>"
