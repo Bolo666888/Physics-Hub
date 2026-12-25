@@ -709,31 +709,36 @@ Feynman.add('2-37', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Antiferromagnetic order",
-   "prompt": "<p>A crystal has two equal opposite sublattices below an ordering temperature.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>In a collinear antiferromagnet the contributions of two sublattices to magnetization per specimen volume are <span class=\"fl-inline\">\\mathbf M_A=M_0\\hat{\\mathbf x}</span> and <span class=\"fl-inline\">\\mathbf M_B=-M_0\\hat{\\mathbf x}</span> below the ordering temperature.</p><p><b>(a) (3 points)</b> Define net and staggered magnetizations using the sum and half-difference.</p><p><b>(b) (3 points)</b> Evaluate both quantities.</p><p><b>(c) (3 points)</b> How can experiment distinguish this ordered state from a disordered zero-field paramagnet?</p><p><b>(d) (3 points)</b> Suppose a transverse field tilts both sublattices by a small angle <span class=\"fl-inline\">\\theta</span> toward <span class=\"fl-inline\">+z</span>. Calculate the induced moment per volume.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Ferrimagnetic sublattices",
-   "prompt": "<p>Two antiparallel sublattices have unequal magnitudes and different temperature dependences.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>Two antiparallel sublattices contribute magnitudes <span class=\"fl-inline\">M_A=420-0.80t</span> and <span class=\"fl-inline\">M_B=360-0.30t</span> in <span class=\"fl-inline\">\\mathrm{kA/m}</span>, where <span class=\"fl-inline\">t</span> is the number of kelvins above <span class=\"fl-inline\">100\\,\\mathrm K</span>. Use the fits only for <span class=\"fl-inline\">0\\le t\\le150</span>.</p><p><b>(a) (3 points)</b> Define the signed net moment per volume taking A as positive.</p><p><b>(b) (3 points)</b> Find the compensation temperature and check both magnitudes there.</p><p><b>(c) (3 points)</b> Evaluate the net magnetization at <span class=\"fl-inline\">250\\,\\mathrm K</span> and interpret its sign.</p><p><b>(d) (3 points)</b> How might a substitution that removes magnetic ions from B alter the compensation?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Ferrite high-frequency use",
-   "prompt": "<p>Compare a conducting iron core with a resistive ferrite at radio frequency.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A conducting iron core and a resistive ferrite are compared at the same frequency and flux-density amplitude.</p><p><b>(a) (3 points)</b> Explain the origin of eddy-current loss and derive its scale for a thin isolated sheet of thickness <span class=\"fl-inline\">d</span> with resistivity <span class=\"fl-inline\">\\rho</span>.</p><p><b>(b) (3 points)</b> At fixed geometry and flux swing, estimate the loss change if <span class=\"fl-inline\">\\rho</span> is multiplied by 100 in that model.</p><p><b>(c) (3 points)</b> Which other quantities matter in choosing a radiofrequency core?</p><p><b>(d) (3 points)</b> Explain why the ranking can change at lower frequency.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "YIG historical correction",
-   "prompt": "<p>An older qualitative account attributes YIG's net moment to a large yttrium orbital moment.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>An older interpretation attributes the net moment of yttrium iron garnet, <span class=\"fl-inline\">\\mathrm{Y_3Fe_5O_{12}}</span>, to a large yttrium orbital contribution.</p><p><b>(a) (3 points)</b> Identify the ions and sites carrying the primary ordered moments in the modern picture.</p><p><b>(b) (3 points)</b> Calculate the ideal low-temperature moment per formula unit if each magnetic ion contributes <span class=\"fl-inline\">5\\mu_B</span>.</p><p><b>(c) (3 points)</b> Explain why this mechanism gives ferrimagnetism and how it revises the older assignment.</p><p><b>(d) (3 points)</b> Propose a site-sensitive test and predict the effect of removing a minority-sublattice moment with all other moments fixed.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Helical exchange competition",
-   "prompt": "<p>Consistent with <i>H=-Σ J<sub>ij</sub></i> <b><i>S</i></b><i><sub>i</sub>·</i> <b><i>S</i></b><i><sub>j</sub></i>, a layer model has <i>E(q)=-J<sub>1</sub>cos(qa)-J<sub>2</sub>cos(2qa)</i>.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>In a chain of equally spaced magnetic layers the constant-turn energy is <span class=\"fl-inline\">E(q)=-J_1\\cos(qa)-J_2\\cos(2qa)</span> with <span class=\"fl-inline\">a&gt;0</span>.</p><p><b>(a) (3 points)</b> Differentiate with respect to <span class=\"fl-inline\">q</span> and identify the collinear candidates.</p><p><b>(b) (3 points)</b> Find the intermediate turn angle and derive conditions making it a true minimum.</p><p><b>(c) (3 points)</b> For <span class=\"fl-inline\">J_1&gt;0</span> and <span class=\"fl-inline\">J_2=-J_1/2</span>, calculate the turn and the helical pitch.</p><p><b>(d) (3 points)</b> What would an applied field along the helix axis add in a conical state?</p>",
+   "section": "5"
   }
  ]
 });
