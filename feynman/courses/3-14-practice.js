@@ -660,25 +660,29 @@ Feynman.add('3-14', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Junction formation",
-   "prompt": "<p>Uniform p-type and n-type pieces are brought into intimate contact at equilibrium.</p><p><b>(a) (3 points)</b> Immediately after joining p-type and n-type pieces, identify which majority carriers diffuse in each direction and which fixed ions they uncover.</p><p><b>(b) (3 points)</b> Use the uncovered charge signs to determine the built-in electric-field direction and explain how drift grows to cancel diffusion.</p><p><b>(c) (3 points)</b> State the equilibrium electrochemical-potential and net-current conditions without setting the separate microscopic currents to zero.</p><p><b>(d) (3 points)</b> Illuminate the junction and predict carrier separation under short-circuit and open-circuit conditions.</p>"
+   "prompt": "<p>Uniform p-type and n-type pieces are brought into intimate contact at equilibrium.</p><p><b>(a) (3 points)</b> Immediately after joining p-type and n-type pieces, identify which majority carriers diffuse in each direction and which fixed ions they uncover.</p><p><b>(b) (3 points)</b> Use the uncovered charge signs to determine the built-in electric-field direction and explain how drift grows to cancel diffusion.</p><p><b>(c) (3 points)</b> State the equilibrium electrochemical-potential and net-current conditions without setting the separate microscopic currents to zero.</p><p><b>(d) (3 points)</b> Illuminate the junction and predict carrier separation under short-circuit and open-circuit conditions.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Built-in potential",
-   "prompt": "<p>An abrupt nondegenerate junction has fully ionized dopings <i>N<sub>A</sub></i> and <i>N<sub>D</sub></i>.</p><p><b>(a) (3 points)</b> For an abrupt, fully ionized, nondegenerate junction, identify the bulk carrier-density ratios that determine the equilibrium barrier.</p><p><b>(b) (3 points)</b> Derive <i>V<sub>bi</sub>=(kT/e)ln(N<sub>A</sub>N<sub>D</sub>/n<sub>i</sub><sup>2</sup>)</i> and explain why its logarithm is dimensionless.</p><p><b>(c) (3 points)</b> Check how the built-in potential changes with either doping and with intrinsic density, and compare its scale with the gap voltage.</p><p><b>(d) (3 points)</b> Explain why a voltmeter across realistic equilibrium contacts does not simply deliver the built-in potential as a usable battery voltage.</p>"
+   "prompt": "<p>An abrupt nondegenerate junction has fully ionized dopings <i>N<sub>A</sub></i> and <i>N<sub>D</sub></i>.</p><p><b>(a) (3 points)</b> For an abrupt, fully ionized, nondegenerate junction, identify the bulk carrier-density ratios that determine the equilibrium barrier.</p><p><b>(b) (3 points)</b> Derive <i>V<sub>bi</sub>=(kT/e)ln(N<sub>A</sub>N<sub>D</sub>/n<sub>i</sub><sup>2</sup>)</i> and explain why its logarithm is dimensionless.</p><p><b>(c) (3 points)</b> Check how the built-in potential changes with either doping and with intrinsic density, and compare its scale with the gap voltage.</p><p><b>(d) (3 points)</b> Explain why a voltmeter across realistic equilibrium contacts does not simply deliver the built-in potential as a usable battery voltage.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Depletion charge and width",
-   "prompt": "<p>An abrupt junction has total depletion width W and uniform ionized dopants.</p><p><b>(a) (3 points)</b> For depletion widths <i>x<sub>p</sub></i> and <i>x<sub>n</sub></i>, integrate the uniform ionized charge on each side and derive <i>N<sub>A</sub>x<sub>p</sub>=N<sub>D</sub>x<sub>n</sub></i>.</p><p><b>(b) (3 points)</b> Given total width W, solve explicitly for <i>x<sub>p</sub></i> and <i>x<sub>n</sub></i>.</p><p><b>(c) (3 points)</b> Check the equal-doping limit and prove that the more lightly doped side receives more depletion width.</p><p><b>(d) (3 points)</b> Apply additional reverse bias and predict the direction of change of total width and depletion capacitance.</p>"
+   "prompt": "<p>An abrupt junction has total depletion width W and uniform ionized dopants.</p><p><b>(a) (3 points)</b> For depletion widths <i>x<sub>p</sub></i> and <i>x<sub>n</sub></i>, integrate the uniform ionized charge on each side and derive <i>N<sub>A</sub>x<sub>p</sub>=N<sub>D</sub>x<sub>n</sub></i>.</p><p><b>(b) (3 points)</b> Given total width W, solve explicitly for <i>x<sub>p</sub></i> and <i>x<sub>n</sub></i>.</p><p><b>(c) (3 points)</b> Check the equal-doping limit and prove that the more lightly doped side receives more depletion width.</p><p><b>(d) (3 points)</b> Apply additional reverse bias and predict the direction of change of total width and depletion capacitance.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Depletion-field profile",
-   "prompt": "<p>Use the abrupt depletion approximation with no mobile carriers inside each depleted slab.</p><p><b>(a) (3 points)</b> Write Poisson's equation separately in the p-side and n-side slabs under the abrupt depletion approximation.</p><p><b>(b) (3 points)</b> Integrate to obtain the piecewise-linear electric field with zero field at the outer depletion edges.</p><p><b>(c) (3 points)</b> Integrate the field to obtain the potential drop and verify charge, field, and voltage consistency.</p><p><b>(d) (3 points)</b> Replace the abrupt profile by a graded dopant density and predict how the field shape changes.</p>"
+   "prompt": "<p>Use the abrupt depletion approximation with no mobile carriers inside each depleted slab.</p><p><b>(a) (3 points)</b> Write Poisson's equation separately in the p-side and n-side slabs under the abrupt depletion approximation.</p><p><b>(b) (3 points)</b> Integrate to obtain the piecewise-linear electric field with zero field at the outer depletion edges.</p><p><b>(c) (3 points)</b> Integrate the field to obtain the potential drop and verify charge, field, and voltage consistency.</p><p><b>(d) (3 points)</b> Replace the abrupt profile by a graded dopant density and predict how the field shape changes.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
