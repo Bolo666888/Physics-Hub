@@ -674,61 +674,71 @@ Feynman.add('2-13', 'practice', {
    "id": "FRQ-11",
    "page": 18,
    "title": "Long-solenoid field",
-   "prompt": "<p><b>(a) (3 points)</b> State the idealizations used for a long tightly wound solenoid.</p><p><b>(b) (3 points)</b> Choose an Amperian loop and derive the interior field.</p><p><b>(c) (3 points)</b> Explain the exterior return field using zero magnetic divergence.</p><p><b>(d) (3 points)</b> Predict how the result changes if total turns is fixed while length doubles.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> State the idealizations used for a long tightly wound solenoid.</p><p><b>(b) (3 points)</b> Choose an Amperian loop and derive the interior field.</p><p><b>(c) (3 points)</b> Explain the exterior return field using zero magnetic divergence.</p><p><b>(d) (3 points)</b> Predict how the result changes if total turns is fixed while length doubles.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 19,
    "title": "Permanent magnets as organized moments",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why microscopic magnetic moments can be treated as current-like sources.</p><p><b>(b) (3 points)</b> Describe cancellation in ordinary unmagnetized matter and reinforcement in a ferromagnet.</p><p><b>(c) (3 points)</b> Relate a uniformly magnetized bar to an effective surface current and a solenoid.</p><p><b>(d) (3 points)</b> Explain why electron spin must not be interpreted as literal classical rotation.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why microscopic magnetic moments can be treated as current-like sources.</p><p><b>(b) (3 points)</b> Describe cancellation in ordinary unmagnetized matter and reinforcement in a ferromagnet.</p><p><b>(c) (3 points)</b> Relate a uniformly magnetized bar to an effective surface current and a solenoid.</p><p><b>(d) (3 points)</b> Explain why electron spin must not be interpreted as literal classical rotation.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 19,
    "title": "Two-frame current-wire argument",
-   "prompt": "<p><b>(a) (3 points)</b> Describe the wire and moving test charge in the wire rest frame.</p><p><b>(b) (3 points)</b> Describe why the particle rest frame requires an electric field.</p><p><b>(c) (3 points)</b> Use transformed carrier densities to obtain the sign of the wire's net charge in that special frame.</p><p><b>(d) (3 points)</b> State the lesson about electric and magnetic classifications.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Describe the wire and moving test charge in the wire rest frame.</p><p><b>(b) (3 points)</b> Describe why the particle rest frame requires an electric field.</p><p><b>(c) (3 points)</b> Use transformed carrier densities to obtain the sign of the wire's net charge in that special frame.</p><p><b>(d) (3 points)</b> State the lesson about electric and magnetic classifications.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Charge invariance and experimental logic",
-   "prompt": "<p><b>(a) (3 points)</b> Distinguish invariant particle charge from frame-dependent charge density.</p><p><b>(b) (3 points)</b> Derive the density transformation for a population observed moving at speed <i>v</i>.</p><p><b>(c) (3 points)</b> Explain qualitatively why speed-dependent electron charge would make heating matter electrically dramatic.</p><p><b>(d) (3 points)</b> Discuss why two populations in a wire must be transformed separately.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Distinguish invariant particle charge from frame-dependent charge density.</p><p><b>(b) (3 points)</b> Derive the density transformation for a population observed moving at speed <i>v</i>.</p><p><b>(c) (3 points)</b> Explain qualitatively why speed-dependent electron charge would make heating matter electrically dramatic.</p><p><b>(d) (3 points)</b> Discuss why two populations in a wire must be transformed separately.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Force-time consistency across frames",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why transverse three-force can have different magnitude in two frames.</p><p><b>(b) (3 points)</b> Relate corresponding coordinate-time intervals in the special wire example.</p><p><b>(c) (3 points)</b> Show that the transverse momentum increments agree for corresponding events.</p><p><b>(d) (3 points)</b> State one error that results from mixing quantities from different frames.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why transverse three-force can have different magnitude in two frames.</p><p><b>(b) (3 points)</b> Relate corresponding coordinate-time intervals in the special wire example.</p><p><b>(c) (3 points)</b> Show that the transverse momentum increments agree for corresponding events.</p><p><b>(d) (3 points)</b> State one error that results from mixing quantities from different frames.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Four-current transformation",
-   "prompt": "<p><b>(a) (3 points)</b> Motivate why <i>cρ</i> and <b><i>j</i></b> form a four-vector.</p><p><b>(b) (3 points)</b> Write their transformation for a boost of speed <i>u</i> in the positive <i>x</i>-direction.</p><p><b>(c) (3 points)</b> Check the formula by boosting a single population into its rest frame.</p><p><b>(d) (3 points)</b> Use the formula to show that a neutral longitudinal current acquires charge density.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Motivate why <i>cρ</i> and <b><i>j</i></b> form a four-vector.</p><p><b>(b) (3 points)</b> Write their transformation for a boost of speed <i>u</i> in the positive <i>x</i>-direction.</p><p><b>(c) (3 points)</b> Check the formula by boosting a single population into its rest frame.</p><p><b>(d) (3 points)</b> Use the formula to show that a neutral longitudinal current acquires charge density.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
    "page": 20,
    "title": "Field lines and frames",
-   "prompt": "<p><b>(a) (3 points)</b> Define what a field-line drawing represents at one time in one frame.</p><p><b>(b) (3 points)</b> Use the moving-wire example to show why field lines are not material threads.</p><p><b>(c) (3 points)</b> Explain the phrase 'a field pattern travels' using a string-wave analogy.</p><p><b>(d) (3 points)</b> Give two rules for using field-line visualizations responsibly.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define what a field-line drawing represents at one time in one frame.</p><p><b>(b) (3 points)</b> Use the moving-wire example to show why field lines are not material threads.</p><p><b>(c) (3 points)</b> Explain the phrase 'a field pattern travels' using a string-wave analogy.</p><p><b>(d) (3 points)</b> Give two rules for using field-line visualizations responsibly.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "Superposition design problem",
-   "prompt": "<p><b>(a) (3 points)</b> Prove magnetic superposition from the differential equations.</p><p><b>(b) (3 points)</b> Analyze the magnetic field at the midpoint between equal parallel currents in the same direction.</p><p><b>(c) (3 points)</b> Explain why zero midpoint field does not imply zero force between the wires.</p><p><b>(d) (3 points)</b> State a circumstance in matter where naive source-to-field proportionality can become nonlinear.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Prove magnetic superposition from the differential equations.</p><p><b>(b) (3 points)</b> Analyze the magnetic field at the midpoint between equal parallel currents in the same direction.</p><p><b>(c) (3 points)</b> Explain why zero midpoint field does not imply zero force between the wires.</p><p><b>(d) (3 points)</b> State a circumstance in matter where naive source-to-field proportionality can become nonlinear.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Axial vectors and handedness",
-   "prompt": "<p><b>(a) (3 points)</b> Distinguish polar and axial vectors under a spatial reflection.</p><p><b>(b) (3 points)</b> Explain why magnetic field is axial using its source relation.</p><p><b>(c) (3 points)</b> Repeat the two-wire logic after switching every handed convention and show the observation is unchanged.</p><p><b>(d) (3 points)</b> Separate electromagnetic reflection symmetry from a claim about all laws of nature.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Distinguish polar and axial vectors under a spatial reflection.</p><p><b>(b) (3 points)</b> Explain why magnetic field is axial using its source relation.</p><p><b>(c) (3 points)</b> Repeat the two-wire logic after switching every handed convention and show the observation is unchanged.</p><p><b>(d) (3 points)</b> Separate electromagnetic reflection symmetry from a claim about all laws of nature.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Capstone magnetostatic audit",
-   "prompt": "<p><b>(a) (3 points)</b> Choose the correct tool for a moving point charge in a known field, a steady junction, a long wire, and a boosted current distribution.</p><p><b>(b) (3 points)</b> Explain one cross-product sign trap and one surface-orientation trap.</p><p><b>(c) (3 points)</b> Explain one symmetry trap and one magnetostatic-domain trap.</p><p><b>(d) (3 points)</b> Build a verification checklist that could be applied to any Chapter 13 problem.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Choose the correct tool for a moving point charge in a known field, a steady junction, a long wire, and a boosted current distribution.</p><p><b>(b) (3 points)</b> Explain one cross-product sign trap and one surface-orientation trap.</p><p><b>(c) (3 points)</b> Explain one symmetry trap and one magnetostatic-domain trap.</p><p><b>(d) (3 points)</b> Build a verification checklist that could be applied to any Chapter 13 problem.</p>",
+   "section": "8"
   }
  ]
 });
