@@ -521,77 +521,84 @@ Feynman.add('3-01', 'practice', {
    "page": 17,
    "prompt": "<p>Only the abstract sum-and-product rules are supplied for a new atom. Which additional information is required before a numerical transition probability can be calculated?</p>",
    "choices": [
-    "No additional information is needed because the Born rule fixes every atomic probability numerically.",
-    "Specify the state space, Hamiltonian or transition amplitudes, boundary conditions, and measurement coupling.",
-    "Only a classical orbit is required; the Hamiltonian and measurement basis are irrelevant.",
-    "Choose equal amplitudes for all outcomes whenever the dynamics is not supplied."
-   ]
+    "Only the number of intermediate routes.",
+    "The preparation, relevant state space, dynamics and measurement, or equivalent transition data.",
+    "The fact that the total probability is one.",
+    "A common phase convention without any dynamical input."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 17,
-   "prompt": "<p>Only one intermediate route remains, and then two equal routes are given opposite phases. Which pair of limiting checks should the general rule pass?</p>",
+   "prompt": "<p>For one selected output, first allow only a chain of amplitude <span class=\"fl-inline\">a</span>. Then add an indistinguishable chain of amplitude <span class=\"fl-inline\">-a</span> without changing the first. Which pair of probabilities follows?</p>",
    "choices": [
-    "One route has zero probability because interference requires at least two paths, for this experiment's declared coherent alternatives.",
-    "Opposite-phase route probabilities add to twice the one-route value because probabilities are always formed first.",
-    "One route gives the absolute square of its chain amplitude; two equal opposite-phase routes cancel before squaring.",
-    "The two routes cancel only if a detector records which intermediate was used."
-   ]
+    "<span class=\"fl-inline\">|a|^2</span> then <span class=\"fl-inline\">2|a|^2</span>",
+    "<span class=\"fl-inline\">|a|^2</span> then <span class=\"fl-inline\">4|a|^2</span>",
+    "<span class=\"fl-inline\">|a|^2</span> then <span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">a</span> then <span class=\"fl-inline\">-a</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
    "page": 17,
    "prompt": "<p>A quantum circuit contains two coherent branches followed by a common readout. Which use of the chapter's composition rules is legitimate?</p>",
    "choices": [
-    "Convert each gate output to a probability after every stage even though no intermediate measurement occurs, within the approximation named in the question.",
-    "Multiply amplitudes through gates along each branch, add the unrecorded branch amplitudes at the common readout, and square the final output amplitude.",
-    "Add gate matrices in temporal order instead of multiplying them, for the complete recorded event in this run.",
-    "Assign one permanent classical branch label to each system and omit the recombination cross term, under the stated preparation and detector settings."
-   ]
+    "Square the amplitudes after each gate and discard the phases.",
+    "Multiply gate amplitudes along each branch, sum for one readout, then take the absolute square.",
+    "Add consecutive gate amplitudes and multiply across alternative branches.",
+    "Sum amplitudes across distinct recorded output labels before squaring."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
    "page": 17,
-   "prompt": "<p>A proposed uncertainty statement uses angular position on a circle rather than canonical Cartesian position. Which limitation warns against copying <i>Δ xΔ p≥</i>ℏ<i>/2</i> without redefining the variables?</p>",
+   "prompt": "<p>Why does the Cartesian bound <span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar/2</span> need care before being applied to an angle and its angular momentum on a ring?</p>",
    "choices": [
-    "Replace <i>x</i> by an angle directly and keep the same bound because every coordinate has an unbounded canonical spectrum.",
-    "The displayed bound is for canonical Cartesian observables and standard deviations; angular variables require carefully defined alternative uncertainty relations.",
-    "Set angular uncertainty to zero at <i>2π</i> because zero and <i>2π</i> name the same direction.",
-    "Abandon all uncertainty statements for rotation because periodic variables have no probability distributions, for this experiment's declared coherent alternatives."
-   ]
+    "Angular momentum never has a sharp value.",
+    "A periodic coordinate needs appropriately defined observables, domains and spread measures.",
+    "Angular momentum has no units of action.",
+    "Every angle is a single-valued Cartesian coordinate with no boundary issue."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 18,
-   "prompt": "<p>A Gaussian packet is claimed to attain equality. Which dimensional and limiting checks support or refute that claim?</p>",
+   "prompt": "<p>Which check supports the claim that a Gaussian packet attains the standard position–momentum uncertainty bound?</p>",
    "choices": [
-    "Any Gaussian-shaped position density attains equality even with an arbitrary quadratic phase chirp, under the stated preparation and detector settings.",
-    "Equality requires both spreads to vanish because the lower bound is reached only by exact eigenstates, for this experiment's declared coherent alternatives.",
-    "The product has energy units, so comparing it with ℏ is dimensionally invalid, within the approximation named in the question.",
-    "The product has action units, equality is possible for an unchirped Gaussian minimum-uncertainty state, and narrowing one width broadens the other."
-   ]
+    "Its two widths are both zero.",
+    "The product has units of energy.",
+    "Every packet with a Gaussian position density has the same minimum product regardless of phase.",
+    "For an unchirped Gaussian the widths <span class=\"fl-inline\">s</span> and <span class=\"fl-inline\">\\hbar/(2s)</span> have a fixed product with units of action."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
    "page": 18,
    "prompt": "<p>An estimate of atomic size balances localization kinetic energy with Coulomb attraction. Which transfer of the uncertainty argument is valid?</p>",
    "choices": [
-    "Uncertainty supplies a new outward Coulomb-like force proportional to <i>1/a</i>, for this experiment's declared coherent alternatives.",
-    "A smaller atomic radius lowers both momentum spread and kinetic energy, within the approximation named in the question.",
-    "The uncertainty relation fixes the exact hydrogen wavefunction and all spectral levels by itself, for the complete recorded event in this run.",
-    "Localization to radius <i>a</i> implies momentum scale ℏ<i>/a</i> and kinetic cost proportional to <i>1/a<sup>2</sup></i>, which can balance the Coulomb <i>1/a</i> attraction."
-   ]
+    "Both kinetic and attractive energies grow in magnitude as <span class=\"fl-inline\">1/a</span>, fixing no scale.",
+    "Tighter localization reduces momentum and kinetic energy.",
+    "Coulomb attraction dominates the kinetic cost at arbitrarily small <span class=\"fl-inline\">a</span>.",
+    "A kinetic cost scaling as <span class=\"fl-inline\">1/a^2</span> competes with attraction scaling as <span class=\"fl-inline\">-1/a</span>."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 18,
-   "prompt": "<p>The source rate falls by a factor of one hundred while coherence is maintained. What happens to the normalized pattern?</p>",
+   "prompt": "<p>An independent electron source is dimmed by a factor of 100 without loss of coherence. A bin used to average <span class=\"fl-inline\">10\\,000</span> counts per exposure with negligible background. What restores the original fractional counting precision?</p>",
    "choices": [
-    "The fringe spacing becomes one hundred times smaller because the source emits one hundred times fewer electrons, within the approximation named in the question.",
-    "It keeps the same ideal fringe locations and visibility but takes about one hundred times longer to accumulate the same number of counts.",
-    "The interference visibility becomes zero because the electrons now traverse the apparatus one at a time, for the complete recorded event in this run.",
-    "The same number of counts is accumulated in the same time, but each screen-bin probability is divided by one hundred."
-   ]
+    "Increase the exposure by 10 because the noise scales as a square root.",
+    "Increase the exposure by 100 to collect the original expected count.",
+    "Keep the exposure fixed because the normalized pattern is unchanged.",
+    "Halve the exposure to reduce the absolute counting noise."
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",

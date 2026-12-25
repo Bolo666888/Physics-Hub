@@ -432,37 +432,72 @@ Feynman.add('3-01', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 36,
-  "why": "<p>Composition rules tell how supplied amplitudes combine; they do not calculate the amplitudes from an unspecified atom. In this item, that rule applies to First principles of quantum mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A single available alternative reduces to its absolute-square probability. Two identical phases reinforce, opposite phases cancel, and orthogonal records remove the cross term. Rephasing every amplitude by the same angle changes no probability. For exhaustive outcomes, unitary evolution preserves total probability.</p>"
+  "why": "<p>The combination rules tell us how to use amplitudes, but they do not supply their values. For a prepared state <span class=\"fl-inline\">|i\\rangle</span>, evolution <span class=\"fl-inline\">U</span> and a projective detector outcome <span class=\"fl-inline\">|f\\rangle</span>, the prediction is</p><span class=\"fl-display\">P(f|i)=|\\langle f|U|i\\rangle|^2.</span><p>A model must specify the states, the dynamics for the duration of the experiment and what the detector measures, or supply equivalent calibrated transition amplitudes.</p>",
+  "other": {
+   "A": "<p>Two routes can produce enhancement or cancellation depending on their phases and magnitudes.</p>",
+   "C": "<p>Normalization constrains the sum of probabilities, leaving the distribution among channels undetermined.</p>",
+   "D": "<p>A global phase convention cancels from probabilities and cannot determine a matrix element.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 36,
-  "why": "<p>These limits test both the product rule within a route and the coherent sum across routes. In this item, that rule applies to First principles of quantum mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A single available alternative reduces to its absolute-square probability. Two identical phases reinforce, opposite phases cancel, and orthogonal records remove the cross term. Rephasing every amplitude by the same angle changes no probability. For exhaustive outcomes, unitary evolution preserves total probability.</p>"
+  "why": "<p>For one chain with amplitude <span class=\"fl-inline\">a</span>, the event probability is <span class=\"fl-inline\">|a|^2</span>. Add a second coherent chain of the same magnitude and a relative phase of <span class=\"fl-inline\">\\pi</span>. The result changes to</p><span class=\"fl-display\">|a+ae^{i\\pi}|^2=|a-a|^2=0.</span><p>This cancellation concerns one output. The total probability over a complete set of outputs remains one.</p>",
+  "other": {
+   "A": "<p>This would be the sum for distinguishable alternatives.</p>",
+   "B": "<p>A factor of four comes from equal amplitudes in phase, whereas these are opposite.</p>",
+   "D": "<p>The quantities <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">-a</span> can be complex and are the supplied amplitudes.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 37,
-  "why": "<p>A coherent circuit is a concrete multistage application of the sum-and-product rules. In this item, that rule applies to First principles of quantum mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A single available alternative reduces to its absolute-square probability. Two identical phases reinforce, opposite phases cancel, and orthogonal records remove the cross term. Rephasing every amplitude by the same angle changes no probability. For exhaustive outcomes, unitary evolution preserves total probability.</p>"
+  "why": "<p>For two Hadamard gates and input <span class=\"fl-inline\">|0\\rangle</span>, the paths back to <span class=\"fl-inline\">|0\\rangle</span> each contribute <span class=\"fl-inline\">1/2</span>. Those ending at <span class=\"fl-inline\">|1\\rangle</span> contribute <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">-1/2</span>. Thus <span class=\"fl-inline\">P(0)=|1/2+1/2|^2=1</span> and <span class=\"fl-inline\">P(1)=0</span>. The relative signs matter until readout.</p>",
+  "other": {
+   "A": "<p>That intermediate step would model an extra measurement or loss of coherence.</p>",
+   "C": "<p>A chain requires each successive transition and therefore contributes a product. Alternatives to the same outcome supply the sum.</p>",
+   "D": "<p>Mutually exclusive readout labels correspond to different final events. Calculate their probabilities separately.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 38,
-  "why": "<p>Periodic coordinates and finite-dimensional observables do not automatically satisfy the same domain assumptions as <i>x,p<sub>x</sub></i>. In this item, that rule applies to The uncertainty principle because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The product has units of action. A Gaussian minimum-uncertainty packet can attain equality. Narrowing a slit broadens the far-field momentum distribution. The inequality constrains spreads, not mean values; both means can be precisely known for a prepared wave packet.</p>"
+  "why": "<p>A particle in an angular momentum eigenstate on a ring can have definite <span class=\"fl-inline\">L_z</span> and a uniform angular density. On any chosen interval of length <span class=\"fl-inline\">2\\pi</span> the angle has finite spread, yet <span class=\"fl-inline\">\\Delta L_z=0</span>. The periodic boundary and the cut in the angle coordinate matter when defining a commutator and its domain.</p>",
+  "other": {
+   "A": "<p>An angular momentum eigenstate has zero spread in angular momentum.</p>",
+   "C": "<p>Angular momentum has the same units as action. Dimensional compatibility alone cannot establish an uncertainty inequality.</p>",
+   "D": "<p>Angles differing by <span class=\"fl-inline\">2\\pi</span> label the same position. An interval representation introduces a cut that affects ordinary position statistics.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 39,
-  "why": "<p>Dimensional consistency and a known saturating state support the claim only when the Gaussian phase conditions are also met. In this item, that rule applies to The uncertainty principle because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The product has units of action. A Gaussian minimum-uncertainty packet can attain equality. Narrowing a slit broadens the far-field momentum distribution. The inequality constrains spreads, not mean values; both means can be precisely known for a prepared wave packet.</p>"
+  "why": "<p>For an unchirped Gaussian <span class=\"fl-inline\">\\psi(x)\\propto e^{-x^2/(4s^2)}</span>, the density has standard deviation <span class=\"fl-inline\">s</span>. Fourier transformation gives a momentum standard deviation <span class=\"fl-inline\">\\hbar/(2s)</span>.</p><span class=\"fl-display\">\\Delta x\\,\\Delta p_x=s\\,\\frac{\\hbar}{2s}=\\frac{\\hbar}{2}.</span><p>The product has units of action. Halving <span class=\"fl-inline\">s</span> doubles the momentum width. A quadratic phase can broaden momentum without changing the position density.</p>",
+  "other": {
+   "A": "<p>Vanishing position and momentum spreads together would violate the bound.</p>",
+   "B": "<p>Momentum times length has units of energy times time.</p>",
+   "C": "<p>A spatially varying phase can change momentum statistics while preserving the position density.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 39,
-  "why": "<p>This scaling transfer explains an atomic stability scale without treating uncertainty as a literal force. In this item, that rule applies to The uncertainty principle because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The product has units of action. A Gaussian minimum-uncertainty packet can attain equality. Narrowing a slit broadens the far-field momentum distribution. The inequality constrains spreads, not mean values; both means can be precisely known for a prepared wave packet.</p>"
+  "why": "<p>For an electron localized on a scale <span class=\"fl-inline\">a</span>, estimate <span class=\"fl-inline\">p\\sim\\hbar/a</span>. Write <span class=\"fl-inline\">C=e^2/(4\\pi\\epsilon_0)</span>. The competing energies give</p><span class=\"fl-display\">E(a)\\sim\\frac{\\hbar^2}{2ma^2}-\\frac{C}{a}.</span><p>Differentiation gives a minimum near <span class=\"fl-inline\">a=\\hbar^2/(mC)</span>. The positive kinetic term dominates as <span class=\"fl-inline\">a\\to0</span>. The estimate fixes a scale and does not determine the full quantum state.</p>",
+  "other": {
+   "A": "<p>The momentum scale varies as <span class=\"fl-inline\">1/a</span>, and kinetic energy depends on its square.</p>",
+   "B": "<p>Tighter position localization requires a broader momentum distribution.</p>",
+   "C": "<p>The positive <span class=\"fl-inline\">1/a^2</span> term grows faster than <span class=\"fl-inline\">1/a</span> at short distances.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 40,
-  "why": "<p>The per-electron amplitude law is unchanged; only the event rate changes. In this item, that rule applies to The uncertainty principle because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The product has units of action. A Gaussian minimum-uncertainty packet can attain equality. Narrowing a slit broadens the far-field momentum distribution. The inequality constrains spreads, not mean values; both means can be precisely known for a prepared wave packet.</p>"
+  "why": "<p>For fixed efficiency and geometry the expected count in a given bin is proportional to rate times exposure. A 100-fold rate reduction takes <span class=\"fl-inline\">10\\,000</span> expected counts down to <span class=\"fl-inline\">100</span> in the same time. With Poisson fluctuations the fractional uncertainty is <span class=\"fl-inline\">1/\\sqrt N</span>, so it rises from <span class=\"fl-inline\">1\\%</span> to <span class=\"fl-inline\">10\\%</span>. The normalized pattern remains unchanged on average.</p>",
+  "other": {
+   "A": "<p>Ten times longer gives only <span class=\"fl-inline\">1000</span> expected counts and about <span class=\"fl-inline\">3.2\\%</span> fractional uncertainty.</p>",
+   "C": "<p>The unchanged ideal distribution does not keep the statistical uncertainty fixed when fewer events are recorded.</p>",
+   "D": "<p>A shorter exposure lowers the absolute noise but increases its size relative to the recorded count.</p>"
+  }
  },
  "FRQ-01": {
   "page": 41,
