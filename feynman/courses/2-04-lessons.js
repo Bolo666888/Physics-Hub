@@ -53,7 +53,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>The inverse-square decrease is geometrically matched to the increasing area of spheres. Superposition means each source contribution is evaluated as if the others did not alter Coulomb's rule; interactions change forces on charges, not the algebraic rule for adding their fields.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-04T-05-11.webp\" alt=\"Electrostatic Superposition · + - · direction is tangent; density represents magnitude\"></button><figcaption>Vector contributions from two charges add component by component at an observation point.</figcaption></figure>",
+    "body": "<p>The inverse-square decrease is geometrically matched to the increasing area of spheres. Superposition means each source contribution is evaluated as if the others did not alter Coulomb's rule; interactions change forces on charges, not the algebraic rule for adding their fields.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"398\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii04-superposition.svg\" alt=\"The point P is equally far from positive charges at minus a and plus a. Their field arrows at P have opposite horizontal components and equal upward components. The sum is vertical.\"></button><figcaption>At P the horizontal contributions cancel by symmetry. Both vertical contributions point up, so they add.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -139,7 +139,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A contour map contains both magnitude and direction information. Closely spaced equipotentials signal a large gradient. The field is perpendicular to a smooth equipotential because a tangential step produces no first-order potential change.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-04T-08-12.webp\" alt=\"Potential Gradient · steepest increase · position\"></button><figcaption>Equipotential spacing and the negative gradient determine field magnitude and direction.</figcaption></figure>",
+    "body": "<p>A contour map contains both magnitude and direction information. Closely spaced equipotentials signal a large gradient. The field is perpendicular to a smooth equipotential because a tangential step produces no first-order potential change.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"420\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii04-saddle.svg\" alt=\"For a positive multiple of x squared minus y squared, the diagonals have zero potential. The field points toward the origin on the x axis and away on the y axis.\"></button><figcaption>For a positive coefficient the field arrows point toward lower potential. The two diagonals are at zero potential, and the field vanishes where they cross.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -182,7 +182,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Flux counts normal field crossing, not field magnitude on the surface and not a literal flow of substance. A tangential field contributes zero locally; inward crossing is negative relative to an outward normal.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-04T-11-12.webp\" alt=\"Electric Flux Surface · closed surface + · outward normal fixes the sign of flux\"></button><figcaption>An oriented open surface weights the field by its normal component.</figcaption></figure>",
+    "body": "<p>Flux counts normal field crossing, not field magnitude on the surface and not a literal flow of substance. A tangential field contributes zero locally; inward crossing is negative relative to an outward normal.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"480\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii04-box.svg\" alt=\"Three upward field arrows pass unaltered through a cube. The lower face has negative outward flux, the upper face has equal positive flux and all four side faces have zero flux.\"></button><figcaption>The outward normal points down on the lower face and up on the upper one. This reverses the sign of their fluxes despite an unchanged field.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },

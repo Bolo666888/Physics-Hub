@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" role="img" aria-labelledby="title description">
+<title id="title">Cancellation of flux through a cube</title>
+<desc id="description">Three upward field arrows pass unaltered through a cube. The lower face has negative outward flux, the upper face has equal positive flux and all four side faces have zero flux.</desc>
+<rect x="1" y="1" width="758" height="478" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="50" fill="#eff5ff" font-size="28" font-weight="600">Uniform field through a box</text>
+<rect x="203" y="153" width="244" height="190" rx="1" fill="#202f43" stroke="#34455b" stroke-width="3"/>
+<path d="M203 153L292 96H536L447 153Z" fill="#234944" stroke="#34455b" stroke-width="3"/>
+<path d="M447 153L536 96V286L447 343Z" fill="#182738" stroke="#34455b" stroke-width="3"/>
+<path d="M203 343L292 286" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M292 286L536 286" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M292 96L292 286" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M274 391L274 86.08" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M274 76L283.6 96.32L274 91.04L264.4 96.32Z" fill="#6ee3d2"/>
+<path d="M360 391L360 86.08" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M360 76L369.6 96.32L360 91.04L350.4 96.32Z" fill="#6ee3d2"/>
+<path d="M446 391L446 86.08" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<path d="M446 76L455.6 96.32L446 91.04L436.4 96.32Z" fill="#6ee3d2"/>
+<text x="597" y="104" fill="#6ee3d2" font-size="28" font-weight="600" text-anchor="start">Out</text>
+<text x="597" y="142" fill="#6ee3d2" font-size="27" font-weight="500" text-anchor="start">+E₀a²</text>
+<text x="597" y="314" fill="#ffb66c" font-size="28" font-weight="600" text-anchor="start">In</text>
+<text x="597" y="352" fill="#ffb66c" font-size="27" font-weight="500" text-anchor="start">−E₀a²</text>
+<text x="101" y="195" fill="#aebed4" font-size="26" font-weight="500">Sides</text>
+<text x="101" y="239" fill="#aebed4" font-size="26" font-weight="500">Zero</text>
+<path d="M146 230L202 230" fill="none" stroke="#aebed4" stroke-width="2"/>
+<text x="380" y="443" fill="#eff5ff" font-size="27" font-weight="600">Net flux = 0</text>
+</g>
+</svg>

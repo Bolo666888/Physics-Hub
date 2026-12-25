@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="398" viewBox="0 0 760 398" role="img" aria-labelledby="title description">
+<title id="title">Electric field above two like charges</title>
+<desc id="description">The point P is equally far from positive charges at minus a and plus a. Their field arrows at P have opposite horizontal components and equal upward components. The sum is vertical.</desc>
+<rect x="1" y="1" width="758" height="396" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="191" y="46" fill="#eff5ff" font-size="26" font-weight="600">Equal positive charges</text>
+<text x="574" y="46" fill="#eff5ff" font-size="26" font-weight="600">Vector sum at P</text>
+<path d="M387 27L387 373" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M15 295L361.7 295" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M368 295L355.3 301L358.6 295L355.3 289Z" fill="#aebed4"/>
+<path d="M190 334L190 88.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M190 82L196 94.7L190 91.4L184 94.7Z" fill="#aebed4"/>
+<text x="364" y="326" fill="#aebed4" font-size="26" font-weight="500">x</text>
+<text x="218" y="96" fill="#aebed4" font-size="26" font-weight="500">y</text>
+<path d="M54 295L190 153" fill="none" stroke="#aebed4" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M326 295L190 153" fill="none" stroke="#aebed4" stroke-width="2" stroke-dasharray="7 8"/>
+<circle cx="190" cy="153" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<text x="217" y="145" fill="#eff5ff" font-size="23" font-weight="500">P</text>
+<circle cx="54" cy="295" r="20" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="54" y="304" fill="#101925" font-size="28" font-weight="700">+</text>
+<text x="54" y="356" fill="#eff5ff" font-size="25" font-weight="500">−a</text>
+<circle cx="326" cy="295" r="20" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="326" y="304" fill="#101925" font-size="28" font-weight="700">+</text>
+<text x="326" y="356" fill="#eff5ff" font-size="25" font-weight="500">+a</text>
+<path d="M473 192L575 85" fill="none" stroke="#34455b" stroke-width="2.5" stroke-dasharray="7 8"/>
+<path d="M677 192L575 85" fill="none" stroke="#34455b" stroke-width="2.5" stroke-dasharray="7 8"/>
+<path d="M575 299L480.39 199.75" fill="none" stroke="#8cc6ff" stroke-width="4.8"/>
+<path d="M473 192L495.28 200.59L484.03 203.57L480.51 214.67Z" fill="#8cc6ff"/>
+<path d="M575 299L669.61 199.75" fill="none" stroke="#8cc6ff" stroke-width="4.8"/>
+<path d="M677 192L669.49 214.67L665.97 203.57L654.72 200.59Z" fill="#8cc6ff"/>
+<path d="M575 299L575 95.71" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M575 85L585.2 106.59L575 100.98L564.8 106.59Z" fill="#ffb66c"/>
+<circle cx="575" cy="299" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<text x="574" y="337" fill="#eff5ff" font-size="24" font-weight="500">P</text>
+<text x="445" y="188" fill="#8cc6ff" font-size="27" font-weight="500">E₂</text>
+<text x="704" y="188" fill="#8cc6ff" font-size="27" font-weight="500">E₁</text>
+<text x="610" y="111" fill="#ffb66c" font-size="27" font-weight="500">E</text>
+</g>
+</svg>
