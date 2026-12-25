@@ -604,61 +604,71 @@ Feynman.add('1-51', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Supersonic wavefront construction",
-   "prompt": "<p>An aircraft moves horizontally at <i>600 m/s</i> through still air in which the small-signal sound speed is <i>330 m/s</i>.</p><p><b>(a) (3 points)</b> Draw or describe the successive-wavelet construction and identify the cone as an envelope.</p><p><b>(b) (3 points)</b> Calculate the Mach number and cone half-angle.</p><p><b>(c) (3 points)</b> At an instant when the aircraft is <i>4.00 km</i> horizontally beyond an observer, use the ideal straight cone to estimate its altitude if the cone is just reaching the observer.</p><p><b>(d) (3 points)</b> State three assumptions and predict what happens to the angle if source speed increases while atmospheric sound speed is unchanged.</p>"
+   "prompt": "<p>An aircraft moves horizontally at <i>600 m/s</i> through still air in which the small-signal sound speed is <i>330 m/s</i>.</p><p><b>(a) (3 points)</b> Draw or describe the successive-wavelet construction and identify the cone as an envelope.</p><p><b>(b) (3 points)</b> Calculate the Mach number and cone half-angle.</p><p><b>(c) (3 points)</b> At an instant when the aircraft is <i>4.00 km</i> horizontally beyond an observer, use the ideal straight cone to estimate its altitude if the cone is just reaching the observer.</p><p><b>(d) (3 points)</b> State three assumptions and predict what happens to the angle if source speed increases while atmospheric sound speed is unchanged.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Cherenkov threshold and angle",
-   "prompt": "<p>A transparent detector has refractive index <i>n=1.60</i> over the wavelength band of interest. A charged particle crosses it at <i>0.850c</i>.</p><p><b>(a) (3 points)</b> Determine whether Cherenkov radiation occurs and calculate the threshold speed.</p><p><b>(b) (3 points)</b> Calculate the ideal radiation angle from <i>cosθ<sub>C</sub>=1/(β n)</i>.</p><p><b>(c) (3 points)</b> Explain precisely why this process is compatible with special relativity.</p><p><b>(d) (3 points)</b> If index decreases with increasing wavelength, predict qualitatively how angle and threshold vary across the band, and identify one detector use.</p>"
+   "prompt": "<p>A transparent detector has refractive index <i>n=1.60</i> over the wavelength band of interest. A charged particle crosses it at <i>0.850c</i>.</p><p><b>(a) (3 points)</b> Determine whether Cherenkov radiation occurs and calculate the threshold speed.</p><p><b>(b) (3 points)</b> Calculate the ideal radiation angle from <i>cosθ<sub>C</sub>=1/(β n)</i>.</p><p><b>(c) (3 points)</b> Explain precisely why this process is compatible with special relativity.</p><p><b>(d) (3 points)</b> If index decreases with increasing wavelength, predict qualitatively how angle and threshold vary across the band, and identify one detector use.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Nonlinear steepening",
-   "prompt": "<p>Two regions of the same ideal gas are at <i>T<sub>1</sub>=300 K</i> and <i>T<sub>2</sub>=432 K</i>. The small-signal sound speed in Region 1 is <i>340 m/s</i>.</p><p><b>(a) (3 points)</b> Calculate the small-signal speed in Region 2, assuming constant <i>γ</i>.</p><p><b>(b) (3 points)</b> Use the result to explain how a finite compression develops a steep front.</p><p><b>(c) (3 points)</b> Explain why the front cannot become an infinitely thin mathematical discontinuity in a real gas.</p><p><b>(d) (3 points)</b> Distinguish total-energy conservation, entropy change, and the word \"adiabatic\" across a physical shock.</p>"
+   "prompt": "<p>Two regions of the same ideal gas are at <i>T<sub>1</sub>=300 K</i> and <i>T<sub>2</sub>=432 K</i>. The small-signal sound speed in Region 1 is <i>340 m/s</i>.</p><p><b>(a) (3 points)</b> Calculate the small-signal speed in Region 2, assuming constant <i>γ</i>.</p><p><b>(b) (3 points)</b> Use the result to explain how a finite compression develops a steep front.</p><p><b>(c) (3 points)</b> Explain why the front cannot become an infinitely thin mathematical discontinuity in a real gas.</p><p><b>(d) (3 points)</b> Distinguish total-energy conservation, entropy change, and the word \"adiabatic\" across a physical shock.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Hydraulic-bore derivation",
-   "prompt": "<p>In a rectangular channel of unit width, water ahead of a bore is at rest with depth <i>h<sub>1</sub></i>. Behind the bore it has depth <i>h<sub>2</sub>&gt;h<sub>1</sub></i> and laboratory speed <i>v</i>. The front travels at <i>u</i>.</p><p><b>(a) (3 points)</b> Derive the mass-conservation relation <i>vh<sub>2</sub>=u(h<sub>2</sub>-h<sub>1</sub>)</i>.</p><p><b>(b) (3 points)</b> Integrate hydrostatic pressure to find the net horizontal force between faces of depths <i>h<sub>2</sub></i> and <i>h<sub>1</sub></i>.</p><p><b>(c) (3 points)</b> Combine momentum and mass conservation to obtain <i>u<sup>2</sup>=gh<sub>2</sub>(h<sub>1</sub>+h<sub>2</sub>)/(2h<sub>1</sub>)</i>.</p><p><b>(d) (3 points)</b> Take the limit <i>h<sub>2</sub>→ h<sub>1</sub>=h</i>, interpret it, and check units.</p>"
+   "prompt": "<p>In a rectangular channel of unit width, water ahead of a bore is at rest with depth <i>h<sub>1</sub></i>. Behind the bore it has depth <i>h<sub>2</sub>&gt;h<sub>1</sub></i> and laboratory speed <i>v</i>. The front travels at <i>u</i>.</p><p><b>(a) (3 points)</b> Derive the mass-conservation relation <i>vh<sub>2</sub>=u(h<sub>2</sub>-h<sub>1</sub>)</i>.</p><p><b>(b) (3 points)</b> Integrate hydrostatic pressure to find the net horizontal force between faces of depths <i>h<sub>2</sub></i> and <i>h<sub>1</sub></i>.</p><p><b>(c) (3 points)</b> Combine momentum and mass conservation to obtain <i>u<sup>2</sup>=gh<sub>2</sub>(h<sub>1</sub>+h<sub>2</sub>)/(2h<sub>1</sub>)</i>.</p><p><b>(d) (3 points)</b> Take the limit <i>h<sub>2</sub>→ h<sub>1</sub>=h</i>, interpret it, and check units.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "A measured bore",
-   "prompt": "<p>A bore advances into water of depth <i>h<sub>1</sub>=0.800 m</i>, leaving depth <i>h<sub>2</sub>=1.20 m</i>. Use <i>g=9.81 m/s<sup>2</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the front speed <i>u</i>.</p><p><b>(b) (3 points)</b> Calculate the laboratory material speed <i>v</i> behind the front.</p><p><b>(c) (3 points)</b> Compare <i>u</i> with <i>√(gh<sub>1</sub>)</i> and explain the difference.</p><p><b>(d) (3 points)</b> Explain where bulk mechanical energy goes in a breaking bore and why an abrupt downward jump is not the time reverse of this process.</p>"
+   "prompt": "<p>A bore advances into water of depth <i>h<sub>1</sub>=0.800 m</i>, leaving depth <i>h<sub>2</sub>=1.20 m</i>. Use <i>g=9.81 m/s<sup>2</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the front speed <i>u</i>.</p><p><b>(b) (3 points)</b> Calculate the laboratory material speed <i>v</i> behind the front.</p><p><b>(c) (3 points)</b> Compare <i>u</i> with <i>√(gh<sub>1</sub>)</i> and explain the difference.</p><p><b>(d) (3 points)</b> Explain where bulk mechanical energy goes in a breaking bore and why an abrupt downward jump is not the time reverse of this process.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Gas-shock control-volume audit",
-   "prompt": "<p>In the frame of a steady planar shock, upstream gas with density <i>ρ<sub>1</sub></i>, pressure <i>p<sub>1</sub></i>, specific enthalpy <i>H<sub>1</sub></i>, and speed <i>w<sub>1</sub></i> becomes downstream gas labeled by subscript 2.</p><p><b>(a) (3 points)</b> State the mass-flux relation.</p><p><b>(b) (3 points)</b> State the momentum-flux relation and interpret its pressure and advective terms.</p><p><b>(c) (3 points)</b> State the total-energy relation <i>H+w<sup>2</sup>/2=constant</i> and explain why internal energy cannot be omitted.</p><p><b>(d) (3 points)</b> Give the entropy admissibility condition for a compressive shock and describe the causal relation between the front and small signals ahead and behind.</p>"
+   "prompt": "<p>In the frame of a steady planar shock, upstream gas with density <i>ρ<sub>1</sub></i>, pressure <i>p<sub>1</sub></i>, specific enthalpy <i>H<sub>1</sub></i>, and speed <i>w<sub>1</sub></i> becomes downstream gas labeled by subscript 2.</p><p><b>(a) (3 points)</b> State the mass-flux relation.</p><p><b>(b) (3 points)</b> State the momentum-flux relation and interpret its pressure and advective terms.</p><p><b>(c) (3 points)</b> State the total-energy relation <i>H+w<sup>2</sup>/2=constant</i> and explain why internal energy cannot be omitted.</p><p><b>(d) (3 points)</b> Give the entropy admissibility condition for a compressive shock and describe the causal relation between the front and small signals ahead and behind.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "P and S waves in an elastic solid",
-   "prompt": "<p>An isotropic solid has <i>K=75.0 GPa</i>, <i>G=30.0 GPa</i>, and density <i>2500 kg/m<sup>3</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>v<sub>P</sub></i>.</p><p><b>(b) (3 points)</b> Calculate <i>v<sub>S</sub></i> and their speed ratio.</p><p><b>(c) (3 points)</b> Describe displacement and polarization for each family.</p><p><b>(d) (3 points)</b> Predict the two speeds if the material melts without a large density change, so its static shear modulus becomes zero while its bulk modulus remains finite.</p>"
+   "prompt": "<p>An isotropic solid has <i>K=75.0 GPa</i>, <i>G=30.0 GPa</i>, and density <i>2500 kg/m<sup>3</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>v<sub>P</sub></i>.</p><p><b>(b) (3 points)</b> Calculate <i>v<sub>S</sub></i> and their speed ratio.</p><p><b>(c) (3 points)</b> Describe displacement and polarization for each family.</p><p><b>(d) (3 points)</b> Predict the two speeds if the material melts without a large density change, so its static shear modulus becomes zero while its bulk modulus remains finite.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Monatomic lattice dispersion",
-   "prompt": "<p>A one-dimensional chain contains identical masses <i>m</i>, spacing <i>a</i>, and nearest-neighbor springs of stiffness <i>κ</i>.</p><p><b>(a) (3 points)</b> Write the equation of motion for displacement <i>u<sub>n</sub></i>.</p><p><b>(b) (3 points)</b> Substitute <i>u<sub>n</sub>=Ae<sup>i(nka-ω t)</sup></i> and derive <i>ω<sup>2</sup>=(4κ/m)sin<sup>2</sup>(ka/2)</i>.</p><p><b>(c) (3 points)</b> Obtain the long-wavelength phase speed and explain the continuum limit.</p><p><b>(d) (3 points)</b> Identify the zone-edge pattern, maximum frequency, and group velocity there.</p>"
+   "prompt": "<p>A one-dimensional chain contains identical masses <i>m</i>, spacing <i>a</i>, and nearest-neighbor springs of stiffness <i>κ</i>.</p><p><b>(a) (3 points)</b> Write the equation of motion for displacement <i>u<sub>n</sub></i>.</p><p><b>(b) (3 points)</b> Substitute <i>u<sub>n</sub>=Ae<sup>i(nka-ω t)</sup></i> and derive <i>ω<sup>2</sup>=(4κ/m)sin<sup>2</sup>(ka/2)</i>.</p><p><b>(c) (3 points)</b> Obtain the long-wavelength phase speed and explain the continuum limit.</p><p><b>(d) (3 points)</b> Identify the zone-edge pattern, maximum frequency, and group velocity there.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Lattice packet calculation",
-   "prompt": "<p>For a monatomic chain, <i>a=3.00×10<sup>−10</sup> m</i>, <i>κ=20.0 N/m</i>, and <i>m=5.00×10<sup>−26</sup> kg</i>. Consider <i>ka=π/3</i>.</p><p><b>(a) (3 points)</b> Calculate <i>ω</i>.</p><p><b>(b) (3 points)</b> Calculate phase velocity <i>v<sub>p</sub>=ω/k</i>.</p><p><b>(c) (3 points)</b> Calculate group velocity <i>v<sub>g</sub>=a√(κ/m)cos(ka/2)</i>.</p><p><b>(d) (3 points)</b> Compare <i>v<sub>p</sub></i>, <i>v<sub>g</sub></i>, and the long-wave speed, and explain physically why they differ.</p>"
+   "prompt": "<p>For a monatomic chain, <i>a=3.00×10<sup>−10</sup> m</i>, <i>κ=20.0 N/m</i>, and <i>m=5.00×10<sup>−26</sup> kg</i>. Consider <i>ka=π/3</i>.</p><p><b>(a) (3 points)</b> Calculate <i>ω</i>.</p><p><b>(b) (3 points)</b> Calculate phase velocity <i>v<sub>p</sub>=ω/k</i>.</p><p><b>(c) (3 points)</b> Calculate group velocity <i>v<sub>g</sub>=a√(κ/m)cos(ka/2)</i>.</p><p><b>(d) (3 points)</b> Compare <i>v<sub>p</sub></i>, <i>v<sub>g</sub></i>, and the long-wave speed, and explain physically why they differ.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Earthquake distance and uncertainty",
-   "prompt": "<p>A station records a P arrival at <i>102 s</i> and an S arrival at <i>182 s</i> after the origin time. Use representative constant speeds <i>v<sub>P</sub>=8.00 km/s</i> and <i>v<sub>S</sub>=4.50 km/s</i>.</p><p><b>(a) (3 points)</b> Estimate path length from the P-S delay.</p><p><b>(b) (3 points)</b> Separately calculate path lengths inferred from the stated origin time and each arrival.</p><p><b>(c) (3 points)</b> Explain why the three estimates need not agree exactly in a real Earth.</p><p><b>(d) (3 points)</b> Describe how several stations and a depth-dependent velocity model improve earthquake location.</p>"
+   "prompt": "<p>A station records a P arrival at <i>102 s</i> and an S arrival at <i>182 s</i> after the origin time. Use representative constant speeds <i>v<sub>P</sub>=8.00 km/s</i> and <i>v<sub>S</sub>=4.50 km/s</i>.</p><p><b>(a) (3 points)</b> Estimate path length from the P-S delay.</p><p><b>(b) (3 points)</b> Separately calculate path lengths inferred from the stated origin time and each arrival.</p><p><b>(c) (3 points)</b> Explain why the three estimates need not agree exactly in a real Earth.</p><p><b>(d) (3 points)</b> Describe how several stations and a depth-dependent velocity model improve earthquake location.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
@@ -671,7 +681,8 @@ Feynman.add('1-51', 'practice', {
    "id": "FRQ-12",
    "page": 17,
    "title": "Normal modes and spectral resolution",
-   "prompt": "<p>A giant earthquake excites two Earth modes with periods <i>54.7 min</i> and <i>53.1 min</i>.</p><p><b>(a) (3 points)</b> Convert both periods to millihertz and find their separation.</p><p><b>(b) (3 points)</b> Estimate the minimum observation duration <i>1/Δ f</i> associated with resolving that separation.</p><p><b>(c) (3 points)</b> Explain how multiplying a time trace by trial sine and cosine functions reveals its frequency content.</p><p><b>(d) (3 points)</b> Give two physical mechanisms that can split an otherwise degenerate normal mode and one factor that broadens a spectral peak.</p>"
+   "prompt": "<p>A giant earthquake excites two Earth modes with periods <i>54.7 min</i> and <i>53.1 min</i>.</p><p><b>(a) (3 points)</b> Convert both periods to millihertz and find their separation.</p><p><b>(b) (3 points)</b> Estimate the minimum observation duration <i>1/Δ f</i> associated with resolving that separation.</p><p><b>(c) (3 points)</b> Explain how multiplying a time trace by trial sine and cosine functions reveals its frequency content.</p><p><b>(d) (3 points)</b> Give two physical mechanisms that can split an otherwise degenerate normal mode and one factor that broadens a spectral peak.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-13",
@@ -684,25 +695,29 @@ Feynman.add('1-51', 'practice', {
    "id": "FRQ-14",
    "page": 17,
    "title": "Deep-water dispersion derivation",
-   "prompt": "<p>For deep-water gravity waves, start with <i>ω<sup>2</sup>=gk</i>.</p><p><b>(a) (3 points)</b> Derive <i>v<sub>p</sub>=√(g/k)=√(gλ/(2π))</i>.</p><p><b>(b) (3 points)</b> Derive <i>v<sub>g</sub>=v<sub>p</sub>/2</i>.</p><p><b>(c) (3 points)</b> Calculate <i>v<sub>p</sub></i>, <i>v<sub>g</sub></i>, and period for <i>λ=64.0 m</i>.</p><p><b>(d) (3 points)</b> Explain what an observer sees when following one crest through a finite packet.</p>"
+   "prompt": "<p>For deep-water gravity waves, start with <i>ω<sup>2</sup>=gk</i>.</p><p><b>(a) (3 points)</b> Derive <i>v<sub>p</sub>=√(g/k)=√(gλ/(2π))</i>.</p><p><b>(b) (3 points)</b> Derive <i>v<sub>g</sub>=v<sub>p</sub>/2</i>.</p><p><b>(c) (3 points)</b> Calculate <i>v<sub>p</sub></i>, <i>v<sub>g</sub></i>, and period for <i>λ=64.0 m</i>.</p><p><b>(d) (3 points)</b> Explain what an observer sees when following one crest through a finite packet.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Dispersive swell arrivals",
-   "prompt": "<p>Deep-water components of wavelengths <i>144 m</i> and <i>36.0 m</i> are generated <i>18.0 km</i> from a buoy.</p><p><b>(a) (3 points)</b> Calculate both phase velocities.</p><p><b>(b) (3 points)</b> Calculate both group velocities.</p><p><b>(c) (3 points)</b> Calculate the two group travel times and their arrival-time difference.</p><p><b>(d) (3 points)</b> Predict the sequence of observed periods and explain why phase speed should not be used for packet arrival.</p>"
+   "prompt": "<p>Deep-water components of wavelengths <i>144 m</i> and <i>36.0 m</i> are generated <i>18.0 km</i> from a buoy.</p><p><b>(a) (3 points)</b> Calculate both phase velocities.</p><p><b>(b) (3 points)</b> Calculate both group velocities.</p><p><b>(c) (3 points)</b> Calculate the two group travel times and their arrival-time difference.</p><p><b>(d) (3 points)</b> Predict the sequence of observed periods and explain why phase speed should not be used for packet arrival.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Finite depth and regime choice",
-   "prompt": "<p>A gravity wave has <i>λ=120 m</i> in water of depth <i>h=6.00 m</i>.</p><p><b>(a) (3 points)</b> Calculate <i>kh</i> and assess whether the shallow approximation is reasonable.</p><p><b>(b) (3 points)</b> Use <i>ω<sup>2</sup>=gktanh(kh)</i> to calculate phase speed.</p><p><b>(c) (3 points)</b> Compare with <i>√(gh)</i> and the deep-water phase speed.</p><p><b>(d) (3 points)</b> State how the answer changes qualitatively if depth decreases while wavelength stays fixed, and identify the required boundary condition at the bottom.</p>"
+   "prompt": "<p>A gravity wave has <i>λ=120 m</i> in water of depth <i>h=6.00 m</i>.</p><p><b>(a) (3 points)</b> Calculate <i>kh</i> and assess whether the shallow approximation is reasonable.</p><p><b>(b) (3 points)</b> Use <i>ω<sup>2</sup>=gktanh(kh)</i> to calculate phase speed.</p><p><b>(c) (3 points)</b> Compare with <i>√(gh)</i> and the deep-water phase speed.</p><p><b>(d) (3 points)</b> State how the answer changes qualitatively if depth decreases while wavelength stays fixed, and identify the required boundary condition at the bottom.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Gravity-capillary crossover",
-   "prompt": "<p>For deep-water surface waves including surface tension, <i>ω<sup>2</sup>=gk+(σ/ρ)k<sup>3</sup></i>. Use water values <i>σ=0.0720 N/m</i> and <i>ρ=1000 kg/m<sup>3</sup></i>.</p><p><b>(a) (3 points)</b> Set the gravity and capillary terms equal and solve for crossover wave number <i>k<sub>c</sub></i>.</p><p><b>(b) (3 points)</b> Calculate the corresponding wavelength.</p><p><b>(c) (3 points)</b> Determine which restoring effect dominates at wavelengths ten times larger and ten times smaller.</p><p><b>(d) (3 points)</b> Explain why density cancels from pure gravity-wave speed but appears in the capillary term.</p>"
+   "prompt": "<p>For deep-water surface waves including surface tension, <i>ω<sup>2</sup>=gk+(σ/ρ)k<sup>3</sup></i>. Use water values <i>σ=0.0720 N/m</i> and <i>ρ=1000 kg/m<sup>3</sup></i>.</p><p><b>(a) (3 points)</b> Set the gravity and capillary terms equal and solve for crossover wave number <i>k<sub>c</sub></i>.</p><p><b>(b) (3 points)</b> Calculate the corresponding wavelength.</p><p><b>(c) (3 points)</b> Determine which restoring effect dominates at wavelengths ten times larger and ten times smaller.</p><p><b>(d) (3 points)</b> Explain why density cancels from pure gravity-wave speed but appears in the capillary term.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-18",
