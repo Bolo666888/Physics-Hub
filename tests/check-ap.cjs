@@ -155,6 +155,7 @@ for(const c of courses) {
       const frq='frw'.includes(id[0])||vm.runInContext('AP_BANK_FRQ.has('+JSON.stringify(id)+')',scope);
       assert.equal(frq,!q.key,id);
       assert.equal(frq,!q.options,id);
+      assert(q.key.length <= 2,id+' unsupported selection count');
       assert([...q.key].every(letter=>'ABCDE'.slice(0,q.options).includes(letter)),id);
       assert.equal(q.key,[...new Set(q.key)].sort().join(''),id+' key order');
       totals[frq?'frq':'mcq']++;
@@ -205,6 +206,20 @@ for(const [id,q] of records) {
 }
 assert.equal(copies,666);
 assert.equal(Object.keys(repeats).length,508);
+// A mark follows the problem across lesson filters, duplicate worksheets
+// and review units. Every shared mark must refer to the same task and key.
+const progressId = id => {
+  const original = records.get(id).ref || id;
+  return repeats[original] || original;
+};
+for (const [id,q] of records) {
+  const canonical = progressId(id);
+  if (q.ref) assert.equal(canonical,progressId(q.ref),id+' separate review progress');
+  if (repeats[id]) assert.equal(canonical,progressId(repeats[id]),id+' separate repeat progress');
+  if (canonical === id) continue;
+  assert.deepEqual(q.reading,records.get(canonical).reading,id+' shared mark for different tasks');
+  assert.equal(q.key,records.get(canonical).key,id+' shared mark for different keys');
+}
 for(const [id,first] of Object.entries(repeats)) {
   assert(!repeats[first] && first!==id,id+' invalid repeat');
   assert.equal(locations.get(id),locations.get(first),id+' repeat in another unit');

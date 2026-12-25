@@ -12,6 +12,127 @@ const executablePath=process.env.CHROME_PATH || (existsSync(mac) ? mac : undefin
 const quick = process.argv.includes('--quick');
 const night = process.argv.includes('--night');
 
+async function checkPracticeProgress(page,visit) {
+  const jump = async path => {
+    await visit('ap-physics/'+path);
+    await page.waitForSelector('.problem .reveal');
+  };
+  const answer = letter => page.locator('.answers input[value="'+letter+'"]');
+  const check = page.locator('.check-answer');
+  const current = page.locator('.numbers a[aria-current]');
+  const count = () => page.textContent('.progress-count');
+  const mark = () => current.getAttribute('data-mark');
+  const closed = async () => {
+    assert(await page.locator('#explanation').isHidden());
+    assert.equal(await page.locator('#explanation > *').count(),0);
+  };
+  const grade = async correct => {
+    assert(await check.isEnabled());
+    await check.press('Enter');
+    const feedback = page.locator('.check-result');
+    assert.match(await feedback.textContent(),correct ? /^Correct/ : /^Incorrect/);
+    // Both day and night palettes give the selected letter, check button and
+    // live message the same green or red, with a symbol as a second cue.
+    const colors=await page.evaluate(()=>[
+      getComputedStyle(document.querySelector('.check-result')).color,
+      getComputedStyle(document.querySelector('.check-answer')).backgroundColor,
+      getComputedStyle(document.querySelector('.answers input:checked + .letter')).backgroundColor
+    ]);
+    assert.equal(new Set(colors).size,1);
+    const [r,g,b]=colors[0].match(/\d+/g).map(Number);
+    assert(correct ? g>r && g>b : r>g && r>b);
+    assert(await feedback.locator('svg').isVisible());
+    await closed();
+  };
+
+  await page.setViewportSize({width:1280,height:900});
+  const target='physics-2/14/practice/b14.1-4?category=14.1&unique=1';
+  await jump(target);
+  assert.equal(await count(),'0 of 22 complete');
+  assert.equal(await current.textContent(),'2');
+  assert(await check.isDisabled());
+  await answer('D').click();
+  assert.equal(await mark(),'');
+  await page.click('.reveal');
+  assert.equal(await mark(),'');
+  await answer('A').click();
+  await grade(false);
+  assert.equal(await mark(),'retry');
+  assert.match(await current.getAttribute('aria-label'),/Try again/);
+  assert.equal(await count(),'0 of 22 complete');
+  await page.reload();
+  await page.waitForSelector('.answers');
+  assert.equal(await mark(),'retry');
+  assert.equal(await page.locator('.answers :checked').count(),0);
+  await answer('D').click();
+  await grade(true);
+  assert.equal(await mark(),'complete');
+  assert.match(await current.getAttribute('aria-label'),/Complete/);
+  assert.equal(await count(),'1 of 22 complete');
+  await page.click('.view-mode button:last-child');
+  await grade(true);
+  await page.click('.view-mode button:first-child');
+  assert.equal(await count(),'1 of 22 complete');
+  await page.click('.grid-controls button:last-child');
+  assert.equal(await page.locator('.numbers a').count(),2);
+  await answer('B').click();
+  assert.equal(await page.textContent('.check-result'),'');
+  await grade(false);
+  assert.equal(await page.locator('.numbers a').first().textContent(),'21');
+  await page.click('.grid-controls button:first-child');
+  assert.equal(await mark(),'complete');
+  await page.reload();
+  await page.waitForSelector('.answers');
+  assert.equal(await count(),'1 of 22 complete');
+  assert.equal(await mark(),'complete');
+  assert(await check.isDisabled());
+  await closed();
+  await page.uncheck('#filters [name=unique]');
+  // Sets 14.1, 14.2 and 14.3 each include this exact question from 13.3.
+  assert.equal(await count(),'3 of 44 complete');
+  await page.check('#filters [name=unique]');
+  assert.equal(await count(),'1 of 22 complete');
+  await jump('physics-2/13/practice/b13.3-4');
+  assert.equal(await mark(),'complete');
+
+  await page.setViewportSize({width:320,height:720});
+  await jump('physics-1/1/practice/b1-106');
+  await answer('D').click();
+  assert(await check.isDisabled());
+  await answer('A').click();
+  await grade(false);
+  await answer('A').click();
+  assert.equal(await page.textContent('.check-result'),'');
+  assert(await check.isDisabled());
+  await answer('B').click();
+  await grade(true);
+  assert.equal(await mark(),'complete');
+  assert.match(await page.textContent('.compact-progress'),/^1\//);
+  await page.click('.practice-menu summary');
+  assert(await current.locator('svg').isVisible());
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await jump('physics-1/1/practice/b1-53');
+  assert.equal(await check.count(),0);
+  assert.equal(await page.locator('.self-grade').count(),0);
+  await page.click('.reveal');
+  assert.equal(await mark(),'');
+  const self = page.locator('.self-grade [data-mark=complete]');
+  await page.click('.self-grade [data-mark=retry]');
+  assert.equal(await mark(),'retry');
+  await self.click();
+  assert.equal(await mark(),'complete');
+  await page.click('.reveal');
+  await page.reload();
+  await page.waitForSelector('.reveal');
+  await closed();
+  assert.equal(await mark(),'complete');
+  await page.click('.reveal');
+  assert.equal(await self.getAttribute('aria-pressed'),'true');
+  await self.click();
+  assert.equal(await mark(),'');
+  console.log('Practice grading, retries, filtered progress, shared questions and self-assessment passed');
+}
+
 (async function verify() {
   const browser=await chromium.launch({executablePath,headless:true});
   // The site should start light even on a device that prefers a dark theme.
@@ -303,6 +424,7 @@ const night = process.argv.includes('--night');
     await page.click('.reveal');
     assert.equal(await page.locator('.work-diagram,#reader .slope-triangle').count(),0);
     console.log('Navigation, solution visibility, search, filters, zoom and saved items passed');
+    await checkPracticeProgress(page,visit);
     const stats={lessons:0,questions:0,guides:0,figures:0,linked:0,crops:0,workedDiagrams:0};
     for (const width of quick ? [375] : [320,390,768,920,1366]) {
       await page.setViewportSize({width,height:845});
@@ -444,6 +566,26 @@ const night = process.argv.includes('--night');
           }
           for(const line of p.querySelectorAll('.reading-line'))expect(line.scrollWidth<=line.clientWidth+2,'text overflow');
           expect(answer.hidden && !answer.childNodes.length && !p.querySelector('img[src$="-a.webp"]'),'early answer');
+          const check=p.querySelector('.check-answer');
+          const tile=document.querySelector('.numbers a[aria-current]');
+          const feedback=p.querySelector('.check-result');
+          expect(Boolean(check)===Boolean(q.key),'check control for question format');
+          if (q.key) {
+            const solved=tile.dataset.mark==='complete';
+            const wrong=[...p.querySelectorAll('.answers input')].find(input=>!q.key.includes(input.value));
+            expect(check.disabled && !feedback.textContent,'premature grading');
+            wrong.click();
+            if (q.key.length===2) {
+              expect(check.disabled,'incomplete pair can be checked');
+              p.querySelector('input[value="'+q.key[0]+'"]').click();
+            }
+            check.click();
+            expect(feedback.textContent.startsWith('Incorrect'),'wrong choice accepted');
+            expect(tile.dataset.mark===(solved?'complete':'retry'),'incorrect question mark');
+            expect(answer.hidden && !answer.childNodes.length,'incorrect choice revealed solution');
+            expect(document.documentElement.scrollWidth<=innerWidth+1,'retry message overflow');
+            if (q.key.length===2) for(const input of p.querySelectorAll('.answers input:checked'))input.click();
+          }
           for (const key of q.key) p.querySelector('input[value="'+key+'"]').click();
           if(q.key.length===2) {
             const off=p.querySelector('input:not(:checked)');
@@ -457,6 +599,12 @@ const night = process.argv.includes('--night');
           const [reading,original]=p.querySelectorAll('.view-mode button');
           original.click();
           expect(pic.getClientRects().length && !p.querySelector('.question-text').offsetHeight && selected()===q.key,'sheet view');
+          if (q.key) {
+            expect(!check.disabled && !feedback.textContent,'stale result on changed selection');
+            check.click();
+            expect(feedback.textContent==='Correct' && tile.dataset.mark==='complete','correct choice rejected');
+            expect(tile.getAttribute('aria-label').includes('Complete'),'inaccessible completion mark');
+          }
           expect(document.documentElement.scrollWidth<=innerWidth+1,'sheet overflow');
           reading.click();
           expect(!pic.getClientRects().length && selected()===q.key,'lost selection');
@@ -464,6 +612,12 @@ const night = process.argv.includes('--night');
           reveal.click();
           expect(!answer.hidden && answer.childElementCount>=2 && reveal.getAttribute('aria-expanded')==='true','reveal');
           if(q.key)expect(answer.querySelector('h3').textContent.includes(q.key.split('').join(' and ')),'answer key');
+          else {
+            answer.querySelector('.self-grade [data-mark=retry]').click();
+            expect(tile.dataset.mark==='retry','self-assessment retry');
+            answer.querySelector('.self-grade [data-mark=complete]').click();
+            expect(tile.dataset.mark==='complete','self-assessment complete');
+          }
           if(q.solution)expect(answer.querySelector('.reasoning').innerText.length>30,'short answer');
           for(const diagram of answer.querySelectorAll('.work-diagram svg')) {
             expect(diagram.getAttribute('aria-label')?.length>5,'solution diagram description');

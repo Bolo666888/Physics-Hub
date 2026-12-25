@@ -79,6 +79,43 @@ const APStudy = (() => {
     });
   }
 
+  // One entry per distinct problem lets different tabs save independently.
+  // Keep only the result. Returning to a problem never gives away an answer.
+  const progressPrefix = 'physics-hub:practice:';
+  const progress = new Map();
+  let temporaryProgress = false;
+
+  function progressOf(id) {
+    if (!progress.has(id)) {
+      let value;
+      try { value = localStorage.getItem(progressPrefix + id); }
+      catch { temporaryProgress = true; }
+      progress.set(id, value === 'complete' || value === 'retry' ? value : '');
+    }
+    return progress.get(id);
+  }
+
+  function updateMarks() {
+    root().querySelector('.number-grid')?.dispatchEvent(new Event('progresschange'));
+  }
+
+  function saveProgress(id, state) {
+    if (state === progressOf(id)) return;
+    progress.set(id, state);
+    try {
+      if (state) localStorage.setItem(progressPrefix + id, state);
+      else localStorage.removeItem(progressPrefix + id);
+    } catch { temporaryProgress = true; }
+    updateMarks();
+  }
+
+  window.addEventListener('storage', event => {
+    if (event.key === null) progress.clear();
+    else if (event.key.startsWith(progressPrefix)) progress.delete(event.key.slice(progressPrefix.length));
+    else return;
+    updateMarks();
+  });
+
   function fillBookmarks(scope) {
     for (const slot of scope.querySelectorAll('.save-slot')) {
       const item = items.get(slot.dataset.for);
@@ -462,7 +499,8 @@ const APStudy = (() => {
       </fieldset>` : '';
     panel.innerHTML = `
       <div class="question-head">
-        <h2>${esc(q.label)}</h2>${saveSlot(itemKey(url))}
+        <div class="question-title"><h2>${esc(q.label)}</h2><span class="question-mark"></span></div>
+        ${saveSlot(itemKey(url))}
       </div>
       ${review ? `<p class="review-note">This question also appears in Unit ${parseInt(related.number,10)}. Its number here follows the original Unit ${u.number} file.</p>` : ''}
       ${related ? `<a href="${related.url}" class="related-lesson">Review ${related.number} · ${esc(related.title)}</a>` : ''}
@@ -473,8 +511,15 @@ const APStudy = (() => {
       ${repair(q.id)}
       ${view ? `<div class="question-text">${readingPart(view, 0)}</div>` : ''}
       ${practiceSheet(u, q.id, record.prompt)}
-      <div class="attempt">${select}
-        <button type="button" class="action reveal" aria-expanded="false" aria-controls="explanation">Show explanation ${icon('chevron')}</button>
+      <div class="attempt">
+        ${select}
+        <div class="answer-actions">
+          ${select ? `<button type="button" class="action check-answer" disabled>Check answer</button>
+            <span class="check-result" role="status" aria-atomic="true"></span>` : ''}
+          <button type="button" class="action reveal" aria-expanded="false" aria-controls="explanation">Show explanation ${icon('chevron')}</button>
+        </div>
+        ${select ? '' : '<p class="self-grade-hint">Compare your work with the solution, then mark your progress below it.</p>'}
+        <p class="progress-note" hidden>Progress is only available until you reload this tab.</p>
       </div>
       <div id="explanation" hidden></div>
       ${connections.length ? `<div class="more-lessons">Also covered in ${connections.map(l =>
@@ -497,8 +542,22 @@ const APStudy = (() => {
     fillBookmarks(panel);
     const reveal = panel.querySelector('.reveal');
     const explanation = panel.querySelector('#explanation');
+    const attempt = panel.querySelector('.attempt');
+    const check = panel.querySelector('.check-answer');
+    const feedback = panel.querySelector('.check-result');
     const inputs = [...panel.querySelectorAll('.answers input')];
     const chosen = () => inputs.filter(input => input.checked).map(input => input.value).join('');
+    if (check) check.onclick = () => {
+      const guess = chosen();
+      if (guess.length !== record.key.length) return;
+      const correct = guess === record.key;
+      attempt.dataset.result = correct ? 'correct' : 'incorrect';
+      feedback.innerHTML = correct ? icon('check') + 'Correct' : icon('cross') + 'Incorrect. Try again.';
+      // A later practice attempt can be wrong without losing a previous success.
+      if (correct || progressOf(q.progressId) !== 'complete') {
+        saveProgress(q.progressId, correct ? 'complete' : 'retry');
+      }
+    };
     function toggle(open) {
       reveal.setAttribute('aria-expanded', String(open));
       reveal.innerHTML = (open ? 'Hide' : 'Show') + ' explanation ' + icon('chevron');
@@ -520,7 +579,21 @@ const APStudy = (() => {
         <h3>${heading}</h3>
         ${record.solution ? `<div class="reasoning">${record.solution.split(' | ').map((step, index) =>
           '<p>' + prose(step) + '</p>' + APSolutionFigures.render(record.ref || q.id, index)).join('')}</div>` : ''}
-        ${guide}`;
+        ${guide}
+        ${record.key ? '' : `<fieldset class="self-grade">
+          <legend>How did your work compare with the solution?</legend>
+          <button type="button" data-mark="complete">${icon('check')} Mark complete</button>
+          <button type="button" data-mark="retry">${icon('cross')} Needs more work</button>
+        </fieldset>`}`;
+      if (!record.key) {
+        for (const button of explanation.querySelectorAll('.self-grade button')) {
+          button.onclick = () => {
+            const mark = button.dataset.mark;
+            saveProgress(q.progressId, progressOf(q.progressId) === mark ? '' : mark);
+          };
+        }
+        updateMarks();
+      }
       for (const drawing of explanation.querySelectorAll('.work-diagram')) {
         const canvas = drawing.querySelector('svg');
         const button = document.createElement('button');
@@ -538,9 +611,11 @@ const APStudy = (() => {
     }
     for (const input of inputs) input.onchange = () => {
       if (!explanation.hidden) toggle(false);
+      delete attempt.dataset.result;
+      feedback.replaceChildren();
+      check.disabled = chosen().length !== record.key.length;
       if (multiple) {
-        const full = chosen().length === 2;
-        for (const field of inputs) field.disabled = full && !field.checked;
+        for (const field of inputs) field.disabled = !check.disabled && !field.checked;
       }
     };
     reveal.onclick = () => toggle(explanation.hidden);
@@ -597,7 +672,7 @@ const APStudy = (() => {
     root().innerHTML = `${unitHeader(c, u, true)}
       <div class="ap-layout practice">
         <details class="practice-menu" ${wide.matches ? 'open' : ''}>
-          <summary>Find a question ${icon('chevron')}</summary>
+          <summary>Find a question <span class="compact-progress"></span>${icon('chevron')}</summary>
           <form id="filters">
             ${markup('source', 'Source', [...list.map(q => q.source), ...sets])}
             ${markup('kind', 'Format', ['MCQ','FRQ'])}
@@ -617,22 +692,62 @@ const APStudy = (() => {
     const grid = $('.number-grid');
     const status = form.querySelector('[role=status]');
     const pageSize = 20;
+    let matches = [];
+    let current;
     let suffix = '';
     const href = id => base + id + esc(suffix);
-    function paintGrid(matches, i, start) {
+
+    // Update the visible tiles in place so grading never moves the grid to
+    // another page, resets a filter or takes focus away from the student's work.
+    function paintProgress() {
+      const compact = menu.querySelector('.compact-progress');
+      compact.textContent = '';
+      if (!matches.length) return;
+      const completed = matches.filter(q => progressOf(q.progressId) === 'complete').length;
+      const label = completed + ' of ' + matches.length + ' complete';
+      if (completed) compact.textContent = completed + '/' + matches.length + ' complete';
+      grid.querySelector('.progress-count').textContent = label;
+      grid.querySelector('progress').value = completed;
+      const names = {complete: 'Complete', retry: 'Try again'};
+      const marks = {complete: icon('check'), retry: icon('cross')};
+      for (const link of grid.querySelectorAll('.numbers a')) {
+        const n = Number(link.dataset.number);
+        const q = matches[n - 1];
+        const mark = progressOf(q.progressId);
+        if (link.dataset.mark === mark) continue;
+        link.dataset.mark = mark;
+        link.title = q.label + (mark ? ' · ' + names[mark] : '');
+        link.setAttribute('aria-label', n + ' · ' + link.title);
+        link.innerHTML = n + (marks[mark] || '');
+      }
+      const mark = progressOf(current.progressId);
+      const badge = panel.querySelector('.question-mark');
+      badge.dataset.mark = mark;
+      badge.innerHTML = mark ? marks[mark] + names[mark] : '';
+      for (const button of panel.querySelectorAll('.self-grade button')) {
+        button.setAttribute('aria-pressed', String(button.dataset.mark === mark));
+      }
+      panel.querySelector('.progress-note').hidden = !(mark && temporaryProgress);
+    }
+    grid.addEventListener('progresschange', paintProgress);
+    function paintGrid(start) {
       const end = Math.min(matches.length, start + pageSize);
       grid.innerHTML = matches.length ? `
+        <div class="grid-progress">
+          <span class="progress-count"></span>
+          <progress value="0" max="${matches.length}" aria-label="Completed questions"></progress>
+        </div>
         <div class="grid-controls">
           <button type="button" ${start ? '' : 'disabled'} aria-label="Previous question group">${icon('arrow')}</button>
           <span>${start + 1}–${end} of ${matches.length}</span>
           <button type="button" ${end === matches.length ? 'disabled' : ''} aria-label="Next question group">${icon('arrow')}</button>
         </div>
         <div class="numbers">${matches.slice(start,end).map((q,j) => `
-          <a href="${href(q.id)}" ${i === start+j ? 'aria-current="page"' : ''} title="${esc(q.label)}"
-            aria-label="${start+j+1} · ${esc(q.label)}">${start+j+1}</a>`).join('')}</div>` : '';
+          <a href="${href(q.id)}" data-number="${start+j+1}" ${q === current ? 'aria-current="page"' : ''}></a>`).join('')}</div>` : '';
+      paintProgress();
       grid.querySelectorAll('button').forEach((btn,n) => {
         btn.onclick = () => {
-          paintGrid(matches, i, start + (n ? pageSize : -pageSize));
+          paintGrid(start + (n ? pageSize : -pageSize));
           grid.querySelector('a')?.focus({preventScroll: true});
         };
       });
@@ -648,27 +763,32 @@ const APStudy = (() => {
         if (category === 'review') return u.reviews.has(q.id);
         return !category || q.topics.includes(category);
       }
-      let matches = list.filter(q => (!source || q.source === source || q.set === source) && (!kind || q.kind === kind) &&
+      matches = list.filter(q => (!source || q.source === source || q.set === source) && (!kind || q.kind === kind) &&
         (!part || q.part === part) && matchesTopic(q) && terms.every(term =>
           /^#?\d+$/.test(term) ? q.n === term.replace('#','') : bank[q.id].terms.includes(term)));
       if (unique) matches = skipRepeats(matches, category);
       const i = Math.max(0, matches.findIndex(q => q.id === id));
+      current = matches[i];
       status.textContent = matches.length + (matches.length === 1 ? ' question' : ' questions');
-      paintGrid(matches, i, Math.floor(i/pageSize)*pageSize);
       panel.closest('#ap-study').querySelector('.study-tabs a').href =
         u.lessons.find(l => l.number === category)?.url || u.url;
       if (matches.length) {
-        const current = matches[i];
         showQuestion(panel, u, current, bank[current.id], i, matches, href, category);
       } else {
         tabTitle('No matching questions', c.short + ' Unit ' + u.number);
         panel.innerHTML = '<p>No questions match these filters. Try another word or clear the filters.</p>';
       }
+      paintGrid(Math.floor(i/pageSize)*pageSize);
       if (!id) rememberFilters(form, base + (matches[i]?.id || '') + suffix);
     }
     form.onsubmit = e => { e.preventDefault(); if (!wide.matches) menu.open = false; };
     loadUnit(u.number).then(bank => {
       if (!form.isConnected) return;
+      // Share credit for identical prompts across worksheets and review units.
+      for (const q of list) {
+        const original = bank[q.id].ref || q.id;
+        q.progressId = AP_REPEATS[original] || original;
+      }
       refresh(bank, wanted);
       form.oninput = () => refresh(bank);
       form.onreset = () => {

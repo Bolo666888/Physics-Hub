@@ -17,7 +17,10 @@ Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a 
 - In Physics 1 and 2, **Practice** at the top of a unit opens the whole collection. The numbered practice link inside a lesson selects questions on that topic. **Review** takes you back to the relevant lesson.
 - Under **Find a question**, filter by source, format, topic or words. MCQ means multiple choice and FRQ means free response. Search for `#11` to find question 11 in the selected sources. The navigation grid counts positions in your filtered results. The heading preserves the source number.
 - **Reading view** fits the question and choices to your screen. **Original sheet** shows the printed problem with any answer highlighting removed. You can enlarge figures in either view.
-- Selecting an answer keeps the solution hidden. Click **Show explanation** when you are ready. You can also reveal a solution without selecting an option. Changing the answer or moving to another question hides the solution. If a separate worked guide was supplied, it is inside the explanation.
+- For multiple choice, select an answer and click **Check answer**. If the question asks for two choices, select both. A green check marks a correct answer as complete. A red × means you can change your answer and try again. A later mistake leaves an earlier completion intact.
+- **Show explanation** opens the solution separately. You can reveal it without selecting an option. Changing the answer or moving to another question hides the solution. If a separate worked guide was supplied, it is inside the explanation.
+- For free response, compare your work with the solution. At the bottom, choose **Mark complete** or **Needs more work**. Select the same button again to clear that mark.
+- The grid shows your progress across all pages of the filtered results. Repeated copies of the same question share a mark. **Clear filters** keeps your progress. This browser saves marks locally when storage is available. Each question opens with the choices blank.
 - Use the bookmark icon to save a course, unit, lesson or individual question in your browser. A question bookmark reopens with its solution hidden.
 
 ## What the counts include
@@ -57,4 +60,4 @@ node tests/browser-ap.cjs
 node tests/browser-ap.cjs --night
 ```
 
-The full check exercises all lessons, every imported question at phone and desktop widths, diagram enlargement, choices, explanations and original guides. It also checks for off-site requests. Set `PHYSICS_URL` to the full local address of `index.html` to test a static server.
+The full check exercises all lessons and every imported question at phone and desktop widths. It tests incorrect and correct attempts, two-choice questions, free-response marks, persistence, filters, diagram enlargement, explanations and original guides. It also checks for off-site requests. Set `PHYSICS_URL` to the full local address of `index.html` to test a static server.
