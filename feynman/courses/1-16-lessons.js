@@ -374,7 +374,7 @@ Feynman.add('1-16', 'lessons', [
     "answer": "<p>Yes. They obtain different component values, but transforming all initial and final four-momenta preserves equality.</p>"
    },
    {
-    "body": "<p>Suppose a parent of invariant mass <i>M</i> decays at rest into daughters of masses <i>m<sub>1</sub></i> and <i>m<sub>2</sub></i>. Momentum conservation requires equal and opposite daughter momenta of magnitude <i>p^*</i>. Energy conservation gives</p><span class=\"fl-display\">Mc^2=\\sqrt{(p^*)^2c^2+m_1^2c^4}+\\sqrt{(p^*)^2c^2+m_2^2c^4}</span><p>Solving yields</p><span class=\"fl-display\">p^*c=\\frac{c^2}{2M}\\sqrt{M^2-(m_1+m_2)^2}\\,\\allowbreak\\sqrt{M^2-(m_1-m_2)^2}</span><p>For two massless daughters, <i>p^*c=Mc<sup>2</sup>/2</i>, so each carries half the parent rest energy. For unequal masses, daughter momenta remain equal in magnitude but energies differ.</p>",
+    "body": "<p>Suppose a parent of invariant mass <i>M</i> decays at rest into daughters of masses <i>m<sub>1</sub></i> and <i>m<sub>2</sub></i>. Momentum conservation requires equal and opposite daughter momenta of magnitude <span class=\"fl-inline\">p^*</span>. Energy conservation gives</p><span class=\"fl-display\">Mc^2=\\sqrt{(p^*)^2c^2+m_1^2c^4}+\\sqrt{(p^*)^2c^2+m_2^2c^4}</span><p>Solving yields</p><span class=\"fl-display\">p^*c=\\frac{c^2}{2M}\\sqrt{M^2-(m_1+m_2)^2}\\,\\allowbreak\\sqrt{M^2-(m_1-m_2)^2}</span><p>For two massless daughters, <span class=\"fl-inline\">p^*c=Mc^2/2</span>, so each carries half the parent rest energy. For unequal masses, daughter momenta remain equal in magnitude but energies differ.</p>",
     "heading": "Two-body decay kinematics"
    },
    {

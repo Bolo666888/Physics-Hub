@@ -632,7 +632,7 @@ Feynman.add('1-22', 'practice', {
    "id": "FRQ-14",
    "page": 19,
    "title": "Geometry of a complex number",
-   "prompt": "<p>For <i>z=-3+3√(3) i</i>:</p><p><b>(a) (3 points)</b> Find modulus and a principal argument.</p><p><b>(b) (3 points)</b> Write rectangular, trigonometric polar, and exponential forms.</p><p><b>(c) (3 points)</b> Find <i>z<sup>4</sup></i>.</p><p><b>(d) (3 points)</b> Explain how conjugation acts geometrically and calculate <i>zz^*</i>.</p>"
+   "prompt": "<p>For <i>z=-3+3√(3) i</i>:</p><p><b>(a) (3 points)</b> Find modulus and a principal argument.</p><p><b>(b) (3 points)</b> Write rectangular, trigonometric polar, and exponential forms.</p><p><b>(c) (3 points)</b> Find <i>z<sup>4</sup></i>.</p><p><b>(d) (3 points)</b> Explain how conjugation acts geometrically and calculate <span class=\"fl-inline\">zz^*</span>.</p>"
   },
   {
    "id": "FRQ-15",
