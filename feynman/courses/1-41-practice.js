@@ -129,29 +129,32 @@ Feynman.add('1-41', 'practice', {
     "Radiation has no energy but provides a clock.",
     "A mirror destroys every emitted wave.",
     "Only neutral matter can reach thermal equilibrium."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>For a weakly damped oscillator with angular frequency <i>ω<sub>0</sub></i> and quality factor <i>Q</i>, the energy damping rate is</p>",
+   "prompt": "<p>For a weakly damped oscillator with angular frequency <span class=\"fl-inline\">\\omega_0</span> and quality factor <span class=\"fl-inline\">Q</span>, what is the energy damping rate <span class=\"fl-inline\">\\gamma</span>?</p>",
    "choices": [
-    "<i>γ=Q/ω<sub>0</sub></i>.",
-    "<i>γ=ω<sub>0</sub>Q</i>.",
-    "<i>γ=ω<sub>0</sub>/Q</i>.",
-    "<i>γ=1/(ω<sub>0</sub>Q)</i>."
-   ]
+    "<span class=\"fl-inline\">\\gamma=Q/\\omega_0</span>",
+    "<span class=\"fl-inline\">\\gamma=\\omega_0 Q</span>",
+    "<span class=\"fl-inline\">\\gamma=\\omega_0/Q</span>",
+    "<span class=\"fl-inline\">\\gamma=1/(\\omega_0 Q)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>If oscillator energy is <i>W</i> and its energy decays at rate <i>γ</i>, the emitted power magnitude is</p>",
+   "prompt": "<p>An oscillator with angular frequency <span class=\"fl-inline\">\\omega_0</span> and energy <span class=\"fl-inline\">W</span> loses energy only by radiation, with fractional energy decay rate <span class=\"fl-inline\">\\gamma</span>. What is its emitted power?</p>",
    "choices": [
-    "<i>γ W</i>.",
-    "<i>W/γ</i>.",
-    "<i>γ/W</i>.",
-    "<i>ω<sub>0</sub>W/γ</i>."
-   ]
+    "<span class=\"fl-inline\">\\gamma W</span>",
+    "<span class=\"fl-inline\">W/\\gamma</span>",
+    "<span class=\"fl-inline\">\\gamma/W</span>",
+    "<span class=\"fl-inline\">\\omega_0 W/\\gamma</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -162,18 +165,20 @@ Feynman.add('1-41', 'practice', {
     "The damping rate is larger than the resonance frequency.",
     "The scattering cross section vanishes at resonance.",
     "The resonance is much narrower than the frequency scale over which the spectrum changes."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>For a resonance centered at <i>ω<sub>0</sub></i>, the integral of <i>1/[(ω-ω<sub>0</sub>)<sup>2</sup>+(γ/2)<sup>2</sup>]</i> over the full line is</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\gamma&gt;0</span>, what is the full-line integral over <span class=\"fl-inline\">\\omega</span> of the resonance <span class=\"fl-inline\">1/[(\\omega-\\omega_0)^2+(\\gamma/2)^2]</span>?</p>",
    "choices": [
-    "<i>πγ/2</i>.",
-    "<i>1/(2πγ)</i>.",
-    "<i>2π/γ</i>.",
-    "<i>2γ/π</i>."
-   ]
+    "<span class=\"fl-inline\">\\pi\\gamma/2</span>",
+    "<span class=\"fl-inline\">1/(2\\pi\\gamma)</span>",
+    "<span class=\"fl-inline\">2\\pi/\\gamma</span>",
+    "<span class=\"fl-inline\">2\\gamma/\\pi</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -184,18 +189,20 @@ Feynman.add('1-41', 'practice', {
     "the resonance is centered far above zero compared with its linewidth.",
     "the linewidth is infinite.",
     "negative physical frequencies carry all the energy."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>In the chapter's angular-frequency convention, the Rayleigh-Jeans spectrum varies with frequency as</p>",
+   "prompt": "<p>In the lecture’s angular-frequency intensity convention, how does the Rayleigh–Jeans spectrum depend on frequency and temperature?</p>",
    "choices": [
-    "<i>ω<sup>2</sup>kT</i> times a constant involving <i>c<sup>−2</sup></i>.",
-    "<span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span> only.",
-    "<i>ω<sup>−2</sup>kT</i>.",
-    "<i>ω<sup>3</sup></i> with no temperature dependence."
-   ]
+    "As <span class=\"fl-inline\">\\omega^2 kT</span> times a constant involving <span class=\"fl-inline\">c^{-2}</span>.",
+    "As <span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span> alone.",
+    "As <span class=\"fl-inline\">\\omega^{-2}kT</span>.",
+    "As <span class=\"fl-inline\">\\omega^3</span> with no temperature dependence."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -206,7 +213,8 @@ Feynman.add('1-41', 'practice', {
     "a cavity can contain only one mode.",
     "every oscillator has zero energy at nonzero temperature.",
     "the total classical cavity energy diverges when all frequencies are included."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -217,7 +225,8 @@ Feynman.add('1-41', 'practice', {
     "They affect coupling in both directions, while equilibrium radiation depends only on temperature and mode structure.",
     "Charge and mass are dimensionless.",
     "The oscillator never exchanges energy with radiation."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
@@ -226,9 +235,10 @@ Feynman.add('1-41', 'practice', {
    "choices": [
     "A decreasing number of modes and zero energy per mode.",
     "A finite number of modes and quantized occupation.",
-    "An increasing number of modes and energy <i>kT</i> assigned to every mode.",
+    "An increasing mode density and energy <span class=\"fl-inline\">kT</span> assigned to every mode.",
     "One mechanical oscillator and no electromagnetic field."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",

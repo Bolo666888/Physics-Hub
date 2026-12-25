@@ -102,52 +102,102 @@ Feynman.add('1-41', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 9,
-  "why": "<p>A charged oscillator radiates and also absorbs or scatters cavity radiation. Equilibrium requires balancing both directions of exchange.</p>"
+  "why": "<p>An accelerating charge emits field energy, and an incident wave can do work on that charge. A closed cavity retains both contributions. In equilibrium the mean power absorbed from the field balances the mean radiated power.</p>",
+  "other": {
+   "B": "<p>Electromagnetic waves store energy in the electric and magnetic fields and can transfer it to charged matter.</p>",
+   "C": "<p>An ideal reflecting wall redirects radiation into the cavity. A real absorbing wall can also emit.</p>",
+   "D": "<p>Charged matter can equilibrate with radiation through the same coupling that allows it to emit.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Quality factor is inversely related to fractional loss per radian. The ratio of angular frequency to dimensionless quality factor has units of inverse time.</p>"
+  "why": "<p>For weak damping <span class=\"fl-inline\">Q</span> is the stored energy divided by the loss per radian. With a positive power loss <span class=\"fl-inline\">P_{\\rm loss}=\\gamma W</span>,</p><span class=\"fl-display\">Q=\\frac{\\omega_0 W}{P_{\\rm loss}}=\\frac{\\omega_0}{\\gamma}.</span><p>A higher quality factor therefore means a longer energy lifetime at fixed frequency.</p>",
+  "other": {
+   "A": "<p>This is the energy decay time, which is the reciprocal of the rate.</p>",
+   "B": "<p>Multiplying by <span class=\"fl-inline\">Q</span> predicts faster decay as the fractional loss shrinks.</p>",
+   "D": "<p>This quantity has units of time and would also decrease with <span class=\"fl-inline\">Q</span>.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 10,
-  "why": "<p>A rate in inverse seconds multiplied by energy gives energy per second. The sign of the oscillator's energy change is negative, while emitted power is positive.</p>"
+  "why": "<p>With radiative loss alone the energy falls as <span class=\"fl-inline\">W(t)=W_0e^{-\\gamma t}</span>. Its rate of change is negative. The outward power is its positive loss rate,</p><span class=\"fl-display\">P_{\\rm emit}=-\\frac{dW}{dt}=\\gamma W.</span>",
+  "other": {
+   "B": "<p>Dividing by a rate gives energy times time, instead of energy per second.</p>",
+   "C": "<p>This would decrease as the stored energy increases. The fractional loss rate multiplies the energy available.</p>",
+   "D": "<p>The ratio <span class=\"fl-inline\">\\omega_0/\\gamma</span> is dimensionless, so this expression still has units of energy.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 10,
-  "why": "<p>A high-Q Lorentzian samples only a small interval around its center. Smooth factors can be evaluated locally over that interval.</p>"
+  "why": "<p>A narrow scattering resonance strongly weights the interval near <span class=\"fl-inline\">\\omega_0</span>. For a smooth spectrum <span class=\"fl-inline\">I</span> and a localized response <span class=\"fl-inline\">\\sigma</span>, the approximation is</p><span class=\"fl-display\">\\int I(\\omega)\\sigma(\\omega)\\,d\\omega</span><span class=\"fl-display\">\\simeq I(\\omega_0)\\int \\sigma(\\omega)\\,d\\omega.</span><p>Check that <span class=\"fl-inline\">I</span> varies little across the linewidth and that the distant tails contribute negligibly.</p>",
+  "other": {
+   "A": "<p>Only the frequencies carrying appreciable weight in the integral need to see nearly the same intensity.</p>",
+   "B": "<p>Strong damping spreads the response across a broad band where the intensity may vary greatly.</p>",
+   "C": "<p>The scattering cross section peaks near resonance, which is why the local spectrum matters.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The standard integral is pi divided by the positive half-width. With half-width gamma over two, the area is two pi over gamma.</p>"
+  "why": "<p>Shift the variable to <span class=\"fl-inline\">x=\\omega-\\omega_0</span> and write <span class=\"fl-inline\">a=\\gamma/2&gt;0</span>. Use the antiderivative <span class=\"fl-inline\">\\arctan(x/a)/a</span>. The angle changes by <span class=\"fl-inline\">\\pi</span> across the full line, giving</p><span class=\"fl-display\">\\int_{-\\infty}^\\infty\\frac{dx}{x^2+a^2}=\\frac{\\pi}{a}=\\frac{2\\pi}{\\gamma}.</span>",
+  "other": {
+   "A": "<p>The height falls as <span class=\"fl-inline\">\\gamma^{-2}</span> and the width grows as <span class=\"fl-inline\">\\gamma</span>. Their product decreases as <span class=\"fl-inline\">1/\\gamma</span>.</p>",
+   "B": "<p>The endpoint angles differ by <span class=\"fl-inline\">\\pi</span> and the reciprocal half-width is <span class=\"fl-inline\">2/\\gamma</span>. Both numerical factors multiply.</p>",
+   "D": "<p>Integrating an inverse squared frequency over frequency must leave inverse frequency.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The mathematical extension adds only a negligible tail when the positive resonance is narrow and far from the boundary.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">a</span> be the Lorentzian half-width. The fraction of its full-line area below zero is</p><span class=\"fl-display\">\\frac12-\\frac1\\pi\\arctan\\frac{\\omega_0}{a}.</span><p>For <span class=\"fl-inline\">\\omega_0\\gg a</span> this is about <span class=\"fl-inline\">a/(\\pi\\omega_0)</span>, so the added tail is small.</p>",
+  "other": {
+   "A": "<p>A peak centered on zero puts exactly half the Lorentzian area below zero.</p>",
+   "C": "<p>A broad line extends over the boundary and makes the omitted area substantial.</p>",
+   "D": "<p>This is a mathematical approximation to a positive-frequency integral. It introduces no extra source of radiation.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Classical electromagnetic mode density grows as angular frequency squared, and equipartition supplies energy proportional to temperature per mode.</p>"
+  "why": "<p>The number of electromagnetic modes per unit angular frequency grows as <span class=\"fl-inline\">\\omega^2</span>. Assigning mean energy <span class=\"fl-inline\">kT</span> to each gives the lecture’s intensity convention</p><span class=\"fl-display\">I_{\\rm RJ}(\\omega)=\\frac{\\omega^2 kT}{\\pi^2 c^2}.</span><p>Doubling <span class=\"fl-inline\">\\omega</span> multiplies this classical spectral density by four at fixed temperature.</p>",
+  "other": {
+   "B": "<p>An exponential occupation penalty appears in the high-frequency quantum limit. The classical mode energy is independent of frequency.</p>",
+   "C": "<p>This reverses the growth of the count of states in a spherical shell of wave vectors.</p>",
+   "D": "<p>A thermal spectrum must change with temperature. The classical result is proportional to <span class=\"fl-inline\">T</span>.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Integrating a spectrum that rises as frequency squared to arbitrarily high frequency gives an unbounded result.</p>"
+  "why": "<p>Integrate the classical intensity up to an angular-frequency cutoff <span class=\"fl-inline\">\\Omega</span>,</p><span class=\"fl-display\">\\int_0^\\Omega I_{\\rm RJ}(\\omega)\\,d\\omega=\\frac{kT\\Omega^3}{3\\pi^2c^2}.</span><p>At any fixed positive temperature there is no finite limit as the cutoff is removed.</p>",
+  "other": {
+   "A": "<p>At nonzero low frequencies the classical law gives positive radiation and approximates the thermal quantum result.</p>",
+   "B": "<p>A finite cavity has discrete resonances but supports ever shorter wavelengths and infinitely many modes.</p>",
+   "C": "<p>Classical equipartition assigns a positive mean energy <span class=\"fl-inline\">kT</span> to each field mode.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Universality of equilibrium requires different thermometers or oscillators at the same temperature to infer the same radiation field.</p>"
+  "why": "<p>The oscillator’s charge and mass help determine the radiative damping rate <span class=\"fl-inline\">\\gamma</span>. They also set the strength and width of its scattering response. The same coupling factor appears in the integrated absorption and emission rates and cancels when these powers balance. Different weak probes at the same resonance must agree.</p>",
+  "other": {
+   "A": "<p>Probes with different masses and charges can be tuned to the same frequency by adjusting their restoring forces.</p>",
+   "C": "<p>Charge and mass have physical dimensions. Their cancellation follows from the two power expressions.</p>",
+   "D": "<p>Without energy exchange the test oscillator could neither sample the field nor equilibrate with it.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Mode density alone is not a catastrophe if occupation falls fast enough. Classical equipartition prevents that fall.</p>"
+  "why": "<p>In an interval <span class=\"fl-inline\">d\\omega</span> the equilibrium energy is the mode count times the mean energy per mode. Classically that product grows as <span class=\"fl-inline\">\\omega^2 kT\\,d\\omega</span>. The growing mode density becomes a problem because the assigned energy never falls.</p>",
+  "other": {
+   "A": "<p>Zero energy per mode gives zero total energy at every finite cutoff.</p>",
+   "B": "<p>A finite number of oscillators with finite thermal energies has a finite sum.</p>",
+   "D": "<p>One classical oscillator has finite mean energy <span class=\"fl-inline\">kT</span>. The ultraviolet divergence involves summing over the field spectrum.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "A",
