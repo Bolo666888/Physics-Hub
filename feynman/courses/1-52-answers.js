@@ -2,7 +2,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>A symmetry relates transformed states and transformed predictions consistently; it need not leave every coordinate or particular state numerically unchanged.</p><p><b>Reasoning path:</b> Begin with an operation <i>G</i>, not an impression of visual balance. Apply the prediction rule before and after <i>G</i>. If those routes agree for every allowed state in the stated domain, the law is symmetric even when one chosen state is not.</p><p><b>Transfer check:</b> Write the covariance test <i>P(GS)=GP(S)</i>, where <i>P</i> is the prediction rule.</p>",
+  "why": "<p>Choose a transformation <span class=\"fl-inline\">G</span> and a prediction rule <span class=\"fl-inline\">P</span> on allowed preparations <span class=\"fl-inline\">S</span>. For a spatial rotation the covariance test reads</p><span class=\"fl-display\">P(GS)=G\\,P(S).</span><p>On the left, rotate the whole experiment and then predict. On the right, rotate the prediction of the original experiment. A projectile can land at a different point in the rotated setup and still pass the test if that point is the rotated landing point. Check all allowed preparations in the stated domain.</p>",
   "other": {
    "B": "<p>Individual states may be asymmetric even when the law is symmetric.</p>",
    "C": "<p>Components generally transform; invariant relations are the relevant content.</p>",
@@ -12,17 +12,17 @@ Feynman.add('1-52', 'answers', {
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>The active picture moves the state or apparatus, whereas a passive rotation relabels one unchanged physical arrangement with new coordinate axes.</p><p><b>Reasoning path:</b> The algebra may look identical in active and passive descriptions, which is why the physical question matters. An active map produces a new arrangement relative to fixed axes; a passive map produces new components for the same arrangement.</p><p><b>Transfer check:</b> Ask whether the apparatus moved relative to the grid or the grid was merely redrawn.</p>",
+  "why": "<p>Start with an arrow along <span class=\"fl-inline\">+x</span>. An active counterclockwise quarter turn sends its components from <span class=\"fl-inline\">(1,0)</span> to <span class=\"fl-inline\">(0,1)</span> on the fixed grid. A passive counterclockwise quarter turn of the grid leaves the arrow in place and gives components <span class=\"fl-inline\">(0,-1)</span> in the new axes. In general the component map for this change of axes is the inverse rotation.</p>",
   "other": {
    "A": "<p>That describes the passive interpretation.</p>",
-   "B": "<p>Scalars are invariant under proper rotation even though the state is actively rotated.</p>",
+   "B": "<p>Even when the arrow moves on the grid, its length is the same. A change of every scalar reading is unnecessary.</p>",
    "D": "<p>The distinction is used throughout classical and quantum physics.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Translation changes position but not velocity or acceleration, so the equation <span class=\"fl-inline\">m\\ddot{\\mathbf r}=\\mathbf0</span> retains its form.</p><p><b>Reasoning path:</b> Spatial homogeneity says that an absolute origin cannot appear in the free-particle law. The translated path has different positions but identical first and second derivatives, so solution status, rather than pointwise equality, is the invariant.</p><p><b>Transfer check:</b> Differentiate <b><i>r</i></b> <i>+</i> <b><i>a</i></b> twice and verify that no additional acceleration appears.</p>",
+  "why": "<p>Differentiate the translated path. A constant vector disappears on the first derivative and introduces no acceleration,</p><span class=\"fl-display\">\\dot{\\mathbf r}'=\\dot{\\mathbf r},\\qquad \\ddot{\\mathbf r}'=\\ddot{\\mathbf r}.</span><p>Thus <span class=\"fl-inline\">m\\ddot{\\mathbf r}'=\\mathbf0</span> whenever the original path is free. Spatial homogeneity lets the starting position change without changing the law.</p>",
   "other": {
    "A": "<p>Mass is unchanged and need not vanish.</p>",
    "B": "<p>The positions differ by <b><i>a</i></b>; it is the allowed-solution set that is invariant.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Time homogeneity concerns the rule applied to equivalent preparations, not equality between a system now and its later evolved state.</p><p><b>Reasoning path:</b> Shift the preparation time of the entire experiment while preserving its age and environment. The survival curve as a function of elapsed time is reproduced. Comparing different ages instead tests evolution, not homogeneity of time.</p><p><b>Transfer check:</b> Compare two identically prepared samples begun on different dates, not one sample at two ages.</p>",
+  "why": "<p>For a constant decay rate <span class=\"fl-inline\">\\lambda</span>, a sample prepared at <span class=\"fl-inline\">t_0</span> has expected population</p><span class=\"fl-display\">N(t_0+\\tau)=N_0e^{-\\lambda\\tau}.</span><p>Prepare an identical sample on a different date and compare the populations after the same elapsed time <span class=\"fl-inline\">\\tau</span>. The distributions agree. Following one sample to greater age changes <span class=\"fl-inline\">\\tau</span> and reduces its expected population under the same law.</p>",
   "other": {
    "A": "<p>The decay probability depends on elapsed time even though the law has no preferred calendar date.</p>",
    "C": "<p>That would confuse invariance of the law with stationarity of one observable.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>All vectors of equal magnitude are connected by proper rotations, so a scalar interaction may be any function of the magnitude but not of an unreferenced direction.</p><p><b>Reasoning path:</b> A proper rotation can carry any vector of fixed length into any other direction. Therefore an isolated scalar potential cannot distinguish the coordinate components of <b><i>r</i></b>; only rotation-invariant combinations such as <i>|</i> <b><i>r</i></b> <i>|</i> may remain.</p><p><b>Transfer check:</b> Replace <b><i>r</i></b> by <i>R</i> <b><i>r</i></b> and use <i>| R</i> <b><i>r</i></b> <i>|=|</i> <b><i>r</i></b> <i>|</i>.</p>",
+  "why": "<p>A rotation <span class=\"fl-inline\">R</span> obeys <span class=\"fl-inline\">R^{\\mathsf T}R=I</span>, so</p><span class=\"fl-display\">|R\\mathbf r|^2=\\mathbf r^{\\mathsf T}R^{\\mathsf T}R\\mathbf r=|\\mathbf r|^2.</span><p>Every direction at a fixed radius can be reached by a rotation. With no further direction present, a scalar potential invariant under all rotations must be constant on each sphere. It may vary with radius.</p>",
   "other": {
    "A": "<p>Selecting <i>x</i> introduces a preferred direction unless another physical vector is present.</p>",
    "C": "<p>A proper rotation can change that component while preserving the separation magnitude.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-06": {
   "answer": "C",
   "page": 4,
-  "why": "<p>A uniform inertial change must be applied to the complete experimental situation; the physical laws then retain the same Lorentz-covariant form.</p><p><b>Reasoning path:</b> Feynman's qualification about moving all relevant surroundings is essential. Relative motion inside the apparatus can create Doppler shifts or changed collisions, while common constant velocity merely changes inertial frame and preserves Lorentz-covariant laws.</p><p><b>Transfer check:</b> Ask whether any component has acquired motion relative to the others; if not, compare the laws in the two inertial frames.</p>",
+  "why": "<p>Compare two identical closed laboratories in uniform relative motion using their own comoving instruments. Include sources, detectors and any relevant surroundings in each preparation. Their internal relative velocities and experimental conditions match. Lorentz covariance then gives the same internal predictions. Moving only a detector would instead create a new relative velocity, measurable through a Doppler shift.</p>",
   "other": {
    "A": "<p>That changes the relative motion inside the experiment rather than transforming the complete setup.</p>",
    "B": "<p>Rotation is accelerated motion and produces detectable centrifugal and Coriolis effects.</p>",
@@ -62,7 +62,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-07": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Identical particles share the same intrinsic properties. Their quantum state may acquire the symmetry behavior required for bosons or fermions, but an arbitrary name tag is not observable.</p><p><b>Reasoning path:</b> Do not confuse exchange invariance of observable physics with pointwise invariance of a wave function. Bosonic and fermionic exchange rules differ, yet neither allows an experiment to reveal which arbitrary label was permanently attached to an identical quantum.</p><p><b>Transfer check:</b> Swap only arbitrary particle labels and check whether any measurable probability changes.</p>",
+  "why": "<p>Exchanging the labels on a two-particle state in three dimensions gives <span class=\"fl-inline\">\\psi(2,1)=+\\psi(1,2)</span> for bosons and <span class=\"fl-inline\">\\psi(2,1)=-\\psi(1,2)</span> for fermions, with spin included in each label. Either sign gives</p><span class=\"fl-display\">|\\psi(2,1)|^2=|\\psi(1,2)|^2.</span><p>Relabeling alone cannot distinguish the particles. The sign still matters when exchange alternatives interfere.</p>",
   "other": {
    "B": "<p>Identical intrinsic properties do not require identical positions or trajectories.</p>",
    "C": "<p>Identical particles can interact strongly; identity constrains labeling and quantum states, not interaction strength.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-08": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Approximate symmetry organizes dominant behavior while controlled corrections measure weaker interactions or parameter differences.</p><p><b>Reasoning path:</b> An approximate symmetry is useful precisely because it separates scales. Solve the symmetric dominant problem first, then treat the smaller term as a controlled correction. Measured departures can reveal the strength and transformation character of that correction.</p><p><b>Transfer check:</b> Look for a decomposition <i>H=H<sub>0</sub>+ε H<sub>1</sub></i> with small <i>ε</i>.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">H=H_0+\\epsilon H_1</span> and suppose <span class=\"fl-inline\">G</span> leaves <span class=\"fl-inline\">H_0</span> invariant. Then</p><span class=\"fl-display\">GHG^{-1}-H=\\epsilon(GH_1G^{-1}-H_1).</span><p>The right side measures the breaking. Setting <span class=\"fl-inline\">\\epsilon=0</span> restores the symmetry. For small corrections on the energy scale of interest, levels that coincide in the symmetric model can form a closely spaced group.</p>",
   "other": {
    "A": "<p>Approximate symmetries are empirical and their deviations can be measured.</p>",
    "B": "<p>The classification concerns the law or model terms, not aesthetic appearance.</p>",

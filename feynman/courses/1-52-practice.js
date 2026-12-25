@@ -9,7 +9,8 @@ Feynman.add('1-52', 'practice', {
     "Every visible object looks identical before and after the operation",
     "No measured component may change under the operation",
     "The operation must be a rotation"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,18 +21,20 @@ Feynman.add('1-52', 'practice', {
     "must change all scalar observables",
     "changes the represented physical system relative to a fixed coordinate grid",
     "is possible only in quantum mechanics"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>For a free particle, <b><i>r</i></b> <i>'(t)=</i> <b><i>r</i></b> <i>(t)+</i> <b><i>a</i></b> with constant <b><i>a</i></b> is also a solution because</p>",
+   "prompt": "<p>A free particle follows <span class=\"fl-inline\">\\mathbf r(t)</span>. Why is <span class=\"fl-inline\">\\mathbf r'(t)=\\mathbf r(t)+\\mathbf a</span> also a free trajectory for any constant vector <span class=\"fl-inline\">\\mathbf a</span>?</p>",
    "choices": [
     "the particle's mass becomes zero",
     "all translated positions are numerically equal",
     "the displacement supplies a constant force",
     "the second derivative of the constant displacement is zero"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('1-52', 'practice', {
     "The state evolved; the same prepared state would obey the same decay law at either date",
     "Time translation requires the number of nuclei to remain constant",
     "The law changes exactly as the sample changes"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>A potential <i>V(</i> <b><i>r</i></b> <i>)</i> for a spinless isolated pair is rotationally invariant if it depends on</p>",
+   "prompt": "<p>For an isolated spinless pair, let <span class=\"fl-inline\">\\mathbf r</span> be the separation vector. Which dependence makes a nonconstant scalar potential <span class=\"fl-inline\">V(\\mathbf r)</span> invariant under every spatial rotation?</p>",
    "choices": [
     "the <i>x</i>-component alone",
-    "the separation magnitude <i>|</i> <b><i>r</i></b> <i>|</i> only",
+    "the separation magnitude <span class=\"fl-inline\">|\\mathbf r|</span> only",
     "the sign of the <i>z</i>-component",
     "the coordinate labels used by one observer"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-52', 'practice', {
     "Spin the apparatus at constant angular velocity",
     "Move the entire apparatus and all relevant surroundings together at constant velocity, then compare internal outcomes",
     "Accelerate the apparatus while demanding that no inertial effects appear"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('1-52', 'practice', {
     "The particles must occupy the same point at all times",
     "All interactions between the particles vanish",
     "The two particles are literally one object counted twice"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('1-52', 'practice', {
     "It means the state is visually almost symmetric",
     "It has no predictive value",
     "It becomes exact when specified small symmetry-breaking terms are neglected"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
