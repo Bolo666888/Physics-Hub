@@ -72,7 +72,7 @@ Feynman.add('1-35', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 7,
-  "why": "<p>For equal radiometric powers, responses scale with the stated weights. Therefore</p><span data-pending=\"1-35A-07-26\"></span><p>The ratio directly compares the two spectral weights.</p>",
+  "why": "<p>For equal radiometric powers, responses scale with the stated weights. Therefore</p><span class=\"fl-display\">\\frac{R_{510}}{R_{650}}=\\frac{0.80}{0.002}=400.</span><p>The ratio directly compares the two spectral weights.</p>",
   "other": {
    "A": "<p>It is the inverse scale with an additional factor error.</p>",
    "B": "<p>It would follow from dividing by <i>0.02</i>, not <i>0.002</i>.</p>",

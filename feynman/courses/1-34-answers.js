@@ -12,7 +12,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-02": {
   "answer": "B",
   "page": 6,
-  "why": "<p>In the far-zone construction,</p><span data-pending=\"1-34A-06-21\"></span><p>The derivatives are with respect to detector time, so line-of-sight motion matters by changing the mapping between source time and observation time.</p><p>The second detector-time derivative is the central quantity in the chapter's geometric field formula.</p>",
+  "why": "<p>In the far-zone construction,</p><span class=\"fl-display\">E_{x,y}\\propto\\frac{d^2(x',y')}{dt^2}.</span><p>The derivatives are with respect to detector time, so line-of-sight motion matters by changing the mapping between source time and observation time.</p><p>The second detector-time derivative is the central quantity in the chapter's geometric field formula.</p>",
   "other": {
    "A": "<p>Static transverse displacement alone does not constitute radiation; curvature or apparent acceleration is required.</p>",
    "C": "<p>Longitudinal speed affects retardation but is not by itself the transverse field component.</p>",
@@ -22,7 +22,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-03": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Ignoring clock effects, direct approach changes the path between successive emissions:</p><span data-pending=\"1-34A-06-22\"></span><p>Later signals travel a shorter distance.</p><p>Approach at <i>0.70c</i> leaves only <i>30%</i> of the original arrival interval.</p>",
+  "why": "<p>Ignoring clock effects, direct approach changes the path between successive emissions:</p><span class=\"fl-display\">\\Delta t_{\\mathrm{arrival}}=\\Delta\\tau(1-\\beta )=0.30\\Delta\\tau.</span><p>Later signals travel a shorter distance.</p><p>Approach at <i>0.70c</i> leaves only <i>30%</i> of the original arrival interval.</p>",
   "other": {
    "A": "<p><i>1+β</i> describes the path expansion for direct recession under this simple geometry.</p>",
    "C": "<p>The factor is not the speed fraction itself but one minus that fraction.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-05": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Radiation from an ultrarelativistic accelerated charge is concentrated around its velocity direction on an angular scale</p><span data-pending=\"1-34A-07-19\"></span><p>This is a scale, not a hard boundary.</p><p>Higher Lorentz factor produces a narrower forward cone.</p>",
+  "why": "<p>Radiation from an ultrarelativistic accelerated charge is concentrated around its velocity direction on an angular scale</p><span class=\"fl-display\">\\theta _{\\mathrm{beam}}\\sim\\frac1{\\gamma}.</span><p>This is a scale, not a hard boundary.</p><p>Higher Lorentz factor produces a narrower forward cone.</p>",
   "other": {
    "A": "<p>It would make the beam wider than a full circle as energy increases.</p>",
    "B": "<p>Squaring <i>γ</i> worsens the same unphysical trend.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-06": {
   "answer": "C",
   "page": 7,
-  "why": "<span data-pending=\"1-34A-07-20\"></span><p>It follows directly from the definition and retains three significant figures.</p>",
+  "why": "<span class=\"fl-display\">\\gamma =\\frac1{\\sqrt{1-\\beta ^2}}=\\frac1{\\sqrt{1-0.800^2}}=\\frac1{0.600}=1.67.</span><p>It follows directly from the definition and retains three significant figures.</p>",
   "other": {
    "A": "<p><i>1.25</i> is <i>1/β</i>, not the Lorentz factor.</p>",
    "B": "<p><i>1.33</i> would correspond to a different speed near <i>0.66c</i>.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Magnetic force is <i>q</i><b><i>v</i></b><i>×</i><b><i>B</i></b>, perpendicular to <b><i>v</i></b>. Its instantaneous power is</p><span data-pending=\"1-34A-08-20\"></span><p>It bends momentum without changing kinetic energy.</p><p>Perpendicular force performs no mechanical work.</p>",
+  "why": "<p>Magnetic force is <i>q</i><b><i>v</i></b><i>×</i><b><i>B</i></b>, perpendicular to <b><i>v</i></b>. Its instantaneous power is</p><span class=\"fl-display\">\\mathbf F\\cdot \\mathbf v=0.</span><p>It bends momentum without changing kinetic energy.</p><p>Perpendicular force performs no mechanical work.</p>",
   "other": {
    "A": "<p>Field transformation is unnecessary, and a magnetic field need not vanish in the particle rest frame.</p>",
    "B": "<p>A circling particle has nonzero momentum whose direction continuously changes.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-15": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Energy conservation bounds any one emitted photon by the available electron kinetic energy, with recoil and other processes slightly modifying the ideal endpoint:</p><span data-pending=\"1-34A-10-24\"></span><p>It states the endpoint approximation and appropriately avoids claiming every photon reaches it.</p>",
+  "why": "<p>Energy conservation bounds any one emitted photon by the available electron kinetic energy, with recoil and other processes slightly modifying the ideal endpoint:</p><span class=\"fl-display\">E_{\\gamma,\\max}\\lesssim K.</span><p>It states the endpoint approximation and appropriately avoids claiming every photon reaches it.</p>",
   "other": {
    "A": "<p>Rest energy is not the universal available kinetic-energy endpoint.</p>",
    "B": "<p>The continuum contains many fractions of <i>K</i>; one half is not mandatory.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Multiply arrival compression by the time-dilated source frequency:</p><span data-pending=\"1-34A-11-21\"></span><p>It is the complete longitudinal direct-approach factor.</p>",
+  "why": "<p>Multiply arrival compression by the time-dilated source frequency:</p><span class=\"fl-display\">D=\\frac{\\sqrt{1-\\beta ^2}}{1-\\beta }=\\sqrt{\\frac{1+\\beta }{1-\\beta }}.</span><p>It is the complete longitudinal direct-approach factor.</p>",
   "other": {
    "A": "<p>It omits time dilation and overestimates the high-speed blueshift.</p>",
    "B": "<p>It includes only the slower moving clock and omits arrival compression.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 11,
-  "why": "<p>For recession,</p><span data-pending=\"1-34A-11-22\"></span><p>Frequency is halved for direct recession at <i>0.600c</i>.</p>",
+  "why": "<p>For recession,</p><span class=\"fl-display\">D=\\sqrt{\\frac{1-\\beta }{1+\\beta }}=\\sqrt{\\frac{0.400}{1.600}}=\\sqrt{0.250}=0.500.</span><p>Frequency is halved for direct recession at <i>0.600c</i>.</p>",
   "other": {
    "B": "<p><i>0.625</i> equals <i>1/(1+β)</i> and omits time dilation.</p>",
    "C": "<p><i>1.600</i> is a classical path denominator's inverse relation and has the wrong redshift direction.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Expanding the direct-approach factor at small <i>β</i>,</p><span data-pending=\"1-34A-12-20\"></span><p>Approach raises frequency.</p><p>It is the classical first-order limit of the relativistic expression.</p>",
+  "why": "<p>Expanding the direct-approach factor at small <i>β</i>,</p><span class=\"fl-display\">\\sqrt{\\frac{1+\\beta }{1-\\beta }}=1+\\beta +O(\\beta ^2).</span><p>Approach raises frequency.</p><p>It is the classical first-order limit of the relativistic expression.</p>",
   "other": {
    "B": "<p>It describes a first-order recession redshift.</p>",
    "C": "<p>It lacks the leading linear term observed at low velocity.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The declared boost gives</p><span data-pending=\"1-34A-12-21\"></span><p>For vacuum light <i>k<sub>x</sub>=(ω/c)cosθ</i>, hence</p><span data-pending=\"1-34A-12-22\"></span><p>It follows from phase invariance under the explicitly stated <i>S'</i> convention.</p>",
+  "why": "<p>The declared boost gives</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x).</span><p>For vacuum light <i>k<sub>x</sub>=(ω/c)cosθ</i>, hence</p><span class=\"fl-display\">\\omega '=\\gamma \\omega (1-\\beta \\cos \\theta ).</span><p>It follows from phase invariance under the explicitly stated <i>S'</i> convention.</p>",
   "other": {
    "A": "<p>It omits the Lorentz factor and uses the opposite directional sign.</p>",
    "B": "<p>Pure time dilation alone ignores spatial phase crossed by the moving observer.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-22": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Frequency and longitudinal wave number mix under the Lorentz boost:</p><span data-pending=\"1-34A-13-21\"></span><p>The <i>c<sup>2</sup></i> makes both terms have inverse-length units.</p><p>It is the longitudinal component of the wave four-vector transformation.</p>",
+  "why": "<p>Frequency and longitudinal wave number mix under the Lorentz boost:</p><span class=\"fl-display\">k'_x=\\gamma \\left(k_x-\\frac{v\\omega }{c^2}\\right).</span><p>The <i>c<sup>2</sup></i> makes both terms have inverse-length units.</p><p>It is the longitudinal component of the wave four-vector transformation.</p>",
   "other": {
    "A": "<p>Simple division by <i>γ</i> omits the relativity-of-simultaneity mixing with frequency.</p>",
    "C": "<p>The term <i>vω</i> lacks <i>c<sup>2</sup></i>, has wrong units, and the sign contradicts the declared boost.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 13,
-  "why": "<p>At the same spacetime event, all inertial observers must assign the same phase:</p><span data-pending=\"1-34A-13-22\"></span><p>Frequency and components of <b><i>k</i></b> change together so this scalar remains unchanged.</p><p>Phase is the Lorentz scalar that organizes the transformation.</p>",
+  "why": "<p>At the same spacetime event, all inertial observers must assign the same phase:</p><span class=\"fl-display\">\\Phi=\\omega  t-\\mathbf k\\cdot \\mathbf r.</span><p>Frequency and components of <b><i>k</i></b> change together so this scalar remains unchanged.</p><p>Phase is the Lorentz scalar that organizes the transformation.</p>",
   "other": {
    "A": "<p>Frequency Doppler shifts between frames.</p>",
    "B": "<p>Wavelength changes with transformed wave number.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The components must share units. Since <b><i>k</i></b> has inverse-length units, the temporal component is <i>ω/c</i>:</p><span data-pending=\"1-34A-13-23\"></span><p>It is the standard wave four-vector in modern units.</p>",
+  "why": "<p>The components must share units. Since <b><i>k</i></b> has inverse-length units, the temporal component is <i>ω/c</i>:</p><span class=\"fl-display\">K^\\mu=(\\omega /c,\\mathbf k).</span><p>It is the standard wave four-vector in modern units.</p>",
   "other": {
    "B": "<p><i>c/ω</i> has length units and cannot join <b><i>k</i></b>.</p>",
    "C": "<p>Its components have incompatible units and incorrect transformation structure.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The <i>x</i>-component is <i>k<sub>x</sub>=kcosα</i>. A <i>2π</i> phase change along <i>x</i> requires</p><span data-pending=\"1-34A-14-24\"></span><p>It is the coordinate-axis phase spacing.</p>",
+  "why": "<p>The <i>x</i>-component is <i>k<sub>x</sub>=kcosα</i>. A <i>2π</i> phase change along <i>x</i> requires</p><span class=\"fl-display\">\\lambda _x=\\frac{2\\pi }{|k_x|}=\\frac{\\lambda }{|\\cos \\alpha |}.</span><p>It is the coordinate-axis phase spacing.</p>",
   "other": {
    "A": "<p>It shortens the projected distance, while obliquity makes phase vary more slowly along <i>x</i>.</p>",
    "C": "<p>Sine applies to a perpendicular component under a different angle definition.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-28": {
   "answer": "A",
   "page": 15,
-  "why": "<p>For small transverse speed, aberration is <i>α~eq v/c=10<sup>−4</sup> rad</i>. Converting,</p><span data-pending=\"1-34A-15-22\"></span><p>It is the observed annual aberration scale.</p>",
+  "why": "<p>For small transverse speed, aberration is <i>α~eq v/c=10<sup>−4</sup> rad</i>. Converting,</p><span class=\"fl-display\">\\alpha \\simeq(10^{-4})(206265)=20.6\\,\\mathrm{arcsec}.</span><p>It is the observed annual aberration scale.</p>",
   "other": {
    "B": "<p>It is smaller by a factor one thousand due to a conversion error.</p>",
    "C": "<p>It is larger by a factor one hundred and corresponds to about <i>0.01 rad</i>.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Absorbing energy <i>U</i> transfers light momentum <i>U/c</i>. Per unit time and area, this gives</p><span data-pending=\"1-34A-15-23\"></span><p>It is the normal-incidence pressure for complete absorption.</p>",
+  "why": "<p>Absorbing energy <i>U</i> transfers light momentum <i>U/c</i>. Per unit time and area, this gives</p><span class=\"fl-display\">p_{\\mathrm{rad}}=\\frac Ic.</span><p>It is the normal-incidence pressure for complete absorption.</p>",
   "other": {
    "A": "<p><i>2I/c</i> applies to ideal normal reflection, which reverses momentum.</p>",
    "B": "<p>Multiplying by <i>c</i> gives energy flux times speed, with wrong pressure units.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 16,
-  "why": "<p>An incident photon has normal momentum <i>+E/c</i>; after perfect reflection it has <i>-E/c</i>. Its change is <i>-2E/c</i>, so the mirror receives <i>+2E/c</i>. Therefore</p><span data-pending=\"1-34A-16-18\"></span><p>Momentum reversal doubles the absorbing-surface pressure.</p>",
+  "why": "<p>An incident photon has normal momentum <i>+E/c</i>; after perfect reflection it has <i>-E/c</i>. Its change is <i>-2E/c</i>, so the mirror receives <i>+2E/c</i>. Therefore</p><span class=\"fl-display\">p_{\\mathrm{rad}}=\\frac{2I}c.</span><p>Momentum reversal doubles the absorbing-surface pressure.</p>",
   "other": {
    "B": "<p><i>I/c</i> accounts only for bringing forward momentum to zero, not reversing it.</p>",
    "C": "<p>It has the wrong units and misses the inverse-<i>c</i> momentum relation.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Photon momentum satisfies</p><span data-pending=\"1-34A-16-20\"></span><p>It has momentum units and decreases with increasing wavelength.</p>",
+  "why": "<p>Photon momentum satisfies</p><span class=\"fl-display\">p=\\hbar k=\\hbar\\frac{2\\pi }{\\lambda }=\\frac h{\\lambda }.</span><p>It has momentum units and decreases with increasing wavelength.</p>",
   "other": {
    "B": "<p>Multiplication by wavelength gives incorrect units and trend.</p>",
    "C": "<p><i>hc/λ</i> is photon energy, not momentum.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Using <i>E[eV]~eq1240/λ[nm]</i>,</p><span data-pending=\"1-34A-17-22\"></span><p>It is the expected visible-photon energy.</p>",
+  "why": "<p>Using <i>E[eV]~eq1240/λ[nm]</i>,</p><span class=\"fl-display\">E=\\frac{1240}{500}=2.48\\,\\mathrm{eV}.</span><p>It is the expected visible-photon energy.</p>",
   "other": {
    "A": "<p>It is smaller by a factor ten, corresponding to a wavelength near <i>5000 nm</i>.</p>",
    "C": "<p>It is larger by a factor ten and belongs in the extreme ultraviolet.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Initial total momentum is zero. After emission,</p><span data-pending=\"1-34A-17-23\"></span><p>so the atom recoils opposite the photon with equal momentum magnitude, neglecting the small correction to emitted energy caused by recoil.</p><p>It enforces vector momentum conservation.</p>",
+  "why": "<p>Initial total momentum is zero. After emission,</p><span class=\"fl-display\">\\mathbf p_{\\mathrm{atom}}+\\mathbf p_{\\gamma}=0,</span><p>so the atom recoils opposite the photon with equal momentum magnitude, neglecting the small correction to emitted energy caused by recoil.</p><p>It enforces vector momentum conservation.</p>",
   "other": {
    "A": "<p>Same-direction momenta cannot sum to the initial zero, and no factor two is required.</p>",
    "C": "<p>No transverse momentum is present in the ideal one-dimensional emission.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Quantum relations are <i>E=ℏ ω</i> and <b><i>p</i></b><i>=ℏ</i> <b><i>k</i></b>. Combining temporal and spatial components gives</p><span data-pending=\"1-34A-18-22\"></span><p>The same scalar constant maps the entire wave four-vector to energy-momentum.</p>",
+  "why": "<p>Quantum relations are <i>E=ℏ ω</i> and <b><i>p</i></b><i>=ℏ</i> <b><i>k</i></b>. Combining temporal and spatial components gives</p><span class=\"fl-display\">P^\\mu=\\hbar K^\\mu.</span><p>The same scalar constant maps the entire wave four-vector to energy-momentum.</p>",
   "other": {
    "A": "<p>Dividing by <i>ℏ</i> reverses the quantum relation and gives wrong units.</p>",
    "C": "<p>A factor <i>c<sup>2</sup></i> has neither the correct dimensions nor quantum meaning.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Use the accelerator relation</p><span data-pending=\"1-34A-18-23\"></span><p>Thus <i>p=(0.2998)(2.00)(5.00)=3.00 GeV/c</i>.</p><p>It follows from <i>p=|q|BR</i> with unit conversion.</p>",
+  "why": "<p>Use the accelerator relation</p><span class=\"fl-display\">p[\\mathrm{GeV}/c]\\simeq0.2998\\,|q/e|B[\\mathrm T]R[\\mathrm m].</span><p>Thus <i>p=(0.2998)(2.00)(5.00)=3.00 GeV/c</i>.</p><p>It follows from <i>p=|q|BR</i> with unit conversion.</p>",
   "other": {
    "A": "<p>It effectively uses <i>BR=1</i> instead of <i>10 T m</i>.</p>",
    "B": "<p>It omits either the factor two in field or one factor in the product.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Electron rest energy is <i>0.511 MeV</i>. Therefore</p><span data-pending=\"1-34A-19-19\"></span><p>Total energy is one thousand rest energies.</p>",
+  "why": "<p>Electron rest energy is <i>0.511 MeV</i>. Therefore</p><span class=\"fl-display\">\\gamma =\\frac E{mc^2}=\\frac{511\\,\\mathrm{MeV}}{0.511\\,\\mathrm{MeV}}=1000.</span><p>Total energy is one thousand rest energies.</p>",
   "other": {
    "B": "<p>It divides by <i>1 MeV</i>, not by the electron rest energy.</p>",
    "C": "<p><i>γ=1</i> describes an electron at rest, not a <i>511 MeV</i> electron.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The characteristic beam angle is</p><span data-pending=\"1-34A-19-20\"></span><p>It is the inverse-<i>γ</i> scale.</p>",
+  "why": "<p>The characteristic beam angle is</p><span class=\"fl-display\">\\theta \\sim\\frac1{\\gamma}=\\frac1{1000}=1.0\\times10^{-3}\\,\\mathrm{rad}.</span><p>It is the inverse-<i>γ</i> scale.</p>",
   "other": {
    "A": "<p>A one-radian pattern is not relativistically narrow.</p>",
    "B": "<p>It corresponds to <i>γ~10</i>, far below the stated value.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 19,
-  "why": "<p>At fixed radius,</p><span data-pending=\"1-34A-19-21\"></span><p>Doubling <i>γ</i> multiplies the characteristic frequency by <i>2<sup>3</sup>=8</i>.</p><p>It applies the cubic dependence exactly.</p>",
+  "why": "<p>At fixed radius,</p><span class=\"fl-display\">\\omega _c\\propto\\gamma ^3.</span><p>Doubling <i>γ</i> multiplies the characteristic frequency by <i>2<sup>3</sup>=8</i>.</p><p>It applies the cubic dependence exactly.</p>",
   "other": {
    "A": "<p>A factor two would correspond to linear, not cubic, scaling.</p>",
    "B": "<p>A factor four would be quadratic scaling.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-42": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Path compression alone gives</p><span data-pending=\"1-34A-20-20\"></span><p>Later events start one quarter of the original arrival interval behind.</p>",
+  "why": "<p>Path compression alone gives</p><span class=\"fl-display\">\\Delta t=(1-\\beta )\\Delta\\tau=(1-0.750)(4.00\\,\\mathrm{ns})=1.00\\,\\mathrm{ns}.</span><p>Later events start one quarter of the original arrival interval behind.</p>",
   "other": {
    "B": "<p>It uses <i>βΔτ</i>, the path reduction, rather than the remaining interval.</p>",
    "C": "<p>It would be a modest recession-like increase, not approach compression.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 20,
-  "why": "<span data-pending=\"1-34A-20-21\"></span><p>It combines arrival compression and time dilation.</p>",
+  "why": "<span class=\"fl-display\">D=\\sqrt{\\frac{1+0.800}{1-0.800}}=\\sqrt{\\frac{1.800}{0.200}}=\\sqrt9=3.00.</span><p>It combines arrival compression and time dilation.</p>",
   "other": {
    "A": "<p><i>1.67</i> is the Lorentz factor, not the full Doppler factor.</p>",
    "B": "<p>It is a plausible but incorrect partial factor.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 20,
-  "why": "<p>At <i>0.600c</i>, the recession frequency factor is <i>0.500</i>. Since wavelength is inversely proportional to frequency in vacuum,</p><span data-pending=\"1-34A-20-22\"></span><p>Recession doubles wavelength for this speed.</p>",
+  "why": "<p>At <i>0.600c</i>, the recession frequency factor is <i>0.500</i>. Since wavelength is inversely proportional to frequency in vacuum,</p><span class=\"fl-display\">\\lambda _{\\mathrm{obs}}=\\frac{600\\,\\mathrm{nm}}{0.500}=1200\\,\\mathrm{nm}.</span><p>Recession doubles wavelength for this speed.</p>",
   "other": {
    "A": "<p><i>300 nm</i> is the direct-approach wavelength.</p>",
    "C": "<p>It corresponds to a smaller redshift and omits part of the relativistic factor.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 21,
-  "why": "<p>The light and observer move in the same <i>+x</i> direction, so the observer chases crests. The transformation gives</p><span data-pending=\"1-34A-21-22\"></span><p>Both observers still measure light speed <i>c</i>.</p><p>Chasing produces the longitudinal recession redshift.</p>",
+  "why": "<p>The light and observer move in the same <i>+x</i> direction, so the observer chases crests. The transformation gives</p><span class=\"fl-display\">\\omega '=\\gamma \\omega (1-\\beta )&lt;\\omega .</span><p>Both observers still measure light speed <i>c</i>.</p><p>Chasing produces the longitudinal recession redshift.</p>",
   "other": {
    "A": "<p>Meeting wavefronts would require opposite propagation and observer directions.</p>",
    "C": "<p>Relative motion changes measured frequency even though it does not change measured <i>c</i>.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-46": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Divide the transformed longitudinal wave-vector component by the transformed magnitude:</p><span data-pending=\"1-34A-21-23\"></span><p>It is the aberration formula for the declared boost convention.</p>",
+  "why": "<p>Divide the transformed longitudinal wave-vector component by the transformed magnitude:</p><span class=\"fl-display\">\\cos \\theta '=\\frac{k'_x}{k'}=\\frac{\\cos \\theta -\\beta }{1-\\beta \\cos \\theta }.</span><p>It is the aberration formula for the declared boost convention.</p>",
   "other": {
    "A": "<p>It omits the denominator needed by the simultaneous frequency transformation.</p>",
    "C": "<p>Its numerator and denominator do not arise from a consistent Lorentz transformation.</p>",
@@ -501,27 +501,27 @@ Feynman.add('1-34', 'answers', {
  },
  "FRQ-01": {
   "page": 24,
-  "why": "<p><b>(a)</b> Choose the line-of-sight coordinate so approach has <i>z(τ)=-vτ</i>. Removing constant <i>R<sub>0</sub>/c</i>,</p><span data-pending=\"1-34A-24-15\"></span><p>Thus <i>dt=(1-β)dτ=0.400dτ</i>.</p><p><b>(b)</b> Since <i>x'(t)=x(τ)</i> and <i>τ=t/(1-β)</i>,</p><span data-pending=\"1-34A-24-16\"></span><p><b>(c)</b> The apparent angular frequency from changing path alone is</p><span data-pending=\"1-34A-24-17\"></span><p>Detector-time derivatives are correspondingly amplified.</p><p><b>(d)</b> If <i>Ω</i> is a proper atomic frequency, the moving atom's laboratory oscillator runs slower by <i>1/γ</i>. At <i>β=0.60</i>, <i>1/γ=0.80</i>, so the full factor is <i>(0.80)(2.50)=2.00</i>, not <i>2.50</i>. The geometrical map has not included clock time dilation.</p>",
+  "why": "<p><b>(a)</b> Choose the line-of-sight coordinate so approach has <i>z(τ)=-vτ</i>. Removing constant <i>R<sub>0</sub>/c</i>,</p><span class=\"fl-display\">t=\\tau+\\frac{z(\\tau)}c=\\tau(1-\\beta ).</span><p>Thus <i>dt=(1-β)dτ=0.400dτ</i>.</p><p><b>(b)</b> Since <i>x'(t)=x(τ)</i> and <i>τ=t/(1-β)</i>,</p><span class=\"fl-display\">x'(t)=a\\cos \\left(\\frac{\\Omega t}{1-\\beta }\\right)=a\\cos (2.50\\Omega t).</span><p><b>(c)</b> The apparent angular frequency from changing path alone is</p><span class=\"fl-display\">\\Omega_{\\mathrm{app}}=\\frac{\\Omega}{1-\\beta }=2.50\\Omega.</span><p>Detector-time derivatives are correspondingly amplified.</p><p><b>(d)</b> If <i>Ω</i> is a proper atomic frequency, the moving atom's laboratory oscillator runs slower by <i>1/γ</i>. At <i>β=0.60</i>, <i>1/γ=0.80</i>, so the full factor is <i>(0.80)(2.50)=2.00</i>, not <i>2.50</i>. The geometrical map has not included clock time dilation.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for the signed retarded relation, one for differentiation, one for the <i>0.400</i> factor.</li><li><b>(b), 3 points:</b> one for <i>x'=x(τ)</i>, one for inversion, one for the final cosine.</li><li><b>(c), 3 points:</b> one for reading angular frequency, one for factor <i>2.50</i>, one for a derivative interpretation.</li><li><b>(d), 3 points:</b> one for identifying time dilation, one for <i>1/γ=0.80</i>, one for full factor <i>2.00</i>.</li></ul><p><b>Acceptable alternatives:</b> Reversing the <i>z</i> axis is acceptable if the velocity sign changes and approach still yields <i>1-β</i>.</p><p><b>Common errors:</b> Treating the apparent curve as a physical superluminal path; applying <i>γ</i> rather than <i>1/γ</i> to the moving source clock; retaining the constant range delay in interval comparisons.</p>"
  },
  "FRQ-02": {
   "page": 25,
-  "why": "<p><b>(a)</b> Drop the constant range delay and form <i>ct=cτ+z(τ)</i>. Plot the true transverse coordinates <i>x(τ),y(τ)</i> against this translated line-of-sight coordinate. The resulting curve gives apparent transverse position versus detector time. Its detector-time curvature controls the far radiation.</p><p><b>(b)</b> For <i>γ&gt;&gt;1</i>,</p><span data-pending=\"1-34A-25-17\"></span><p>The beaming scale is</p><span data-pending=\"1-34A-25-18\"></span><p><b>(c)</b> Strong radiation reaches a fixed observer only while the velocity sweeps within roughly <i>1/γ</i> of the line of sight. During that arc, later emissions originate closer to the observer and arrival times compress. The apparent curve has a sharp rounded cusp, so its second derivative produces a brief large field pulse once per orbit.</p><p><b>(d)</b> The curve is a reparameterized graph, not a material worldline, and its sharp point does not imply charge speed above <i>c</i>. It also describes a far-zone classical field and omits quantum recoil, near fields, and radiation reaction.</p>",
+  "why": "<p><b>(a)</b> Drop the constant range delay and form <i>ct=cτ+z(τ)</i>. Plot the true transverse coordinates <i>x(τ),y(τ)</i> against this translated line-of-sight coordinate. The resulting curve gives apparent transverse position versus detector time. Its detector-time curvature controls the far radiation.</p><p><b>(b)</b> For <i>γ&gt;&gt;1</i>,</p><span class=\"fl-display\">1-\\beta \\simeq\\frac1{2\\gamma ^2}=\\frac1{2(200)^2}=1.25\\times10^{-5}.</span><p>The beaming scale is</p><span class=\"fl-display\">\\theta \\sim\\frac1{\\gamma}=5.00\\times10^{-3}\\,\\mathrm{rad}=0.286^\\circ.</span><p><b>(c)</b> Strong radiation reaches a fixed observer only while the velocity sweeps within roughly <i>1/γ</i> of the line of sight. During that arc, later emissions originate closer to the observer and arrival times compress. The apparent curve has a sharp rounded cusp, so its second derivative produces a brief large field pulse once per orbit.</p><p><b>(d)</b> The curve is a reparameterized graph, not a material worldline, and its sharp point does not imply charge speed above <i>c</i>. It also describes a far-zone classical field and omits quantum recoil, near fields, and radiation reaction.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for adding <i>cτ</i>, one for transverse mapping, one for curvature-field meaning.</li><li><b>(b), 3 points:</b> one for the approximation, one for <i>1-β</i>, one for angle in both units.</li><li><b>(c), 3 points:</b> one for cone sweep, one for arrival compression, one for pulse/second derivative.</li><li><b>(d), 3 points:</b> one each for two limitations and one for explaining their consequence.</li></ul><p><b>Acceptable alternatives:</b> Exact <i>β=√(1-1/γ<sup>2</sup>)</i> may replace the approximation and agrees to the shown precision.</p><p><b>Common errors:</b> Using <i>1/γ<sup>3</sup></i> for cone angle; calling the cusp an infinite physical acceleration; forgetting the observer sees one pulse each time the beam sweeps past.</p>"
  },
  "FRQ-03": {
   "page": 26,
-  "why": "<p><b>(a)</b> The magnetic force turns momentum:</p><span data-pending=\"1-34A-26-11\"></span><p>Circular geometry gives <i>v=R dθ/dt</i>. Canceling the turning rate yields</p><span class=\"fl-display\">p=|q|BR</span><p><b>(b)</b> The convenient conversion is</p><span data-pending=\"1-34A-26-13\"></span><p>Thus</p><span data-pending=\"1-34A-26-14\"></span><p><b>(c)</b> For an electron,</p><span data-pending=\"1-34A-26-15\"></span><span data-pending=\"1-34A-26-16\"></span><p><b>(d)</b> Since <i>q</i><b><i>v</i></b><i>×</i><b><i>B</i></b> is perpendicular to <b><i>v</i></b>, magnetic power <b><i>F</i></b><i>·</i><b><i>v</i></b> is zero. The charge nevertheless accelerates directionally and radiates. Accelerator electric fields must replace that lost energy.</p>",
+  "why": "<p><b>(a)</b> The magnetic force turns momentum:</p><span class=\"fl-display\">p\\frac{d\\theta }{dt}=|q|vB.</span><p>Circular geometry gives <i>v=R dθ/dt</i>. Canceling the turning rate yields</p><span class=\"fl-display\">p=|q|BR</span><p><b>(b)</b> The convenient conversion is</p><span class=\"fl-display\">p[\\mathrm{GeV}/c]=0.2998B[\\mathrm T]R[\\mathrm m].</span><p>Thus</p><span class=\"fl-display\">pc=(0.2998)(1.50)(2.00)=0.899\\,\\mathrm{GeV}.</span><p><b>(c)</b> For an electron,</p><span class=\"fl-display\">E=\\sqrt{p^2c^2+m^2c^4}=\\sqrt{0.899^2+0.000511^2}\\,\\mathrm{GeV}\\simeq0.899\\,\\mathrm{GeV}.</span><span class=\"fl-display\">\\gamma =\\frac E{mc^2}=\\frac{899\\,\\mathrm{MeV}}{0.511\\,\\mathrm{MeV}}=1.76\\times10^3.</span><p><b>(d)</b> Since <i>q</i><b><i>v</i></b><i>×</i><b><i>B</i></b> is perpendicular to <b><i>v</i></b>, magnetic power <b><i>F</i></b><i>·</i><b><i>v</i></b> is zero. The charge nevertheless accelerates directionally and radiates. Accelerator electric fields must replace that lost energy.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for momentum turning, one for circular geometry, one for <i>p=|q|BR</i>.</li><li><b>(b), 3 points:</b> one for conversion, one for substitution, one for <i>0.899 GeV</i>.</li><li><b>(c), 3 points:</b> one for energy relation, one for total energy, one for <i>γ</i>.</li><li><b>(d), 3 points:</b> one for perpendicular force, one for zero magnetic work, one for electric replenishment.</li></ul><p><b>Acceptable alternatives:</b> A complete SI momentum calculation earns full credit.</p><p><b>Common errors:</b> Inserting an extra <i>v</i> in <i>p=|q|BR</i>; using <i>0.511 GeV</i> as electron rest energy; saying no radiation occurs because magnetic work is zero.</p>"
  },
  "FRQ-04": {
   "page": 27,
-  "why": "<p><b>(a)</b> With <i>γ=1.76×10<sup>3</sup></i>,</p><span data-pending=\"1-34A-27-18\"></span><p><b>(b)</b></p><span data-pending=\"1-34A-27-19\"></span><p><b>(c)</b> Using <i>ℏ =6.582×10<sup>−16</sup> eV s</i>,</p><span data-pending=\"1-34A-27-20\"></span><p>This is about <i>0.81 keV</i>.</p><p><b>(d)</b> One short pulse is broadband; a periodic pulse train supplies many harmonics separated by the orbit frequency. <i>ω<sub>c</sub></i> characterizes the high-frequency distribution created by pulse width and beaming. It is neither a delta-function line nor the much lower repetition frequency.</p>",
+  "why": "<p><b>(a)</b> With <i>γ=1.76×10<sup>3</sup></i>,</p><span class=\"fl-display\">\\theta _{\\mathrm{beam}}\\sim\\frac1{\\gamma}=5.68\\times10^{-4}\\,\\mathrm{rad}=0.0325^\\circ.</span><p><b>(b)</b></p><span class=\"fl-display\">\\omega _c=\\frac32\\frac{c\\gamma ^3}R\\simeq\\frac32\\frac{(2.998\\times10^8)(1.76\\times10^3)^3}{2.00}=1.23\\times10^{18}\\,\\mathrm{rad/s}.</span><p><b>(c)</b> Using <i>ℏ =6.582×10<sup>−16</sup> eV s</i>,</p><span class=\"fl-display\">E_c=\\hbar\\omega _c=(6.582\\times10^{-16})(1.23\\times10^{18})\\simeq8.1\\times10^2\\,\\mathrm{eV}.</span><p>This is about <i>0.81 keV</i>.</p><p><b>(d)</b> One short pulse is broadband; a periodic pulse train supplies many harmonics separated by the orbit frequency. <i>ω<sub>c</sub></i> characterizes the high-frequency distribution created by pulse width and beaming. It is neither a delta-function line nor the much lower repetition frequency.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for inverse-<i>γ</i>, one for radians, one for degrees.</li><li><b>(b), 3 points:</b> one for formula, one for cubing <i>γ</i>, one for numerical <i>ω<sub>c</sub></i>.</li><li><b>(c), 3 points:</b> one for <i>E=ℏ ω</i>, one for substitution, one for <i>0.81 keV</i>.</li><li><b>(d), 3 points:</b> one for narrow-pulse bandwidth, one for harmonics, one for characteristic-not-line distinction.</li></ul><p><b>Acceptable alternatives:</b> Values within a few percent from rounded <i>γ</i> earn full credit.</p><p><b>Common errors:</b> Using <i>γ</i> instead of <i>γ<sup>3</sup></i>; converting angular frequency with <i>h</i> rather than <i>ℏ</i>; identifying <i>ω<sub>c</sub></i> as the orbit angular frequency.</p>"
  },
  "FRQ-05": {
   "page": 28,
-  "why": "<p><b>(a)</b> Repetition at period <i>T</i> produces discrete harmonic spacing</p><span data-pending=\"1-34A-28-17\"></span><p><b>(b)</b> A pulse of width <i>δ t</i> needs Fourier content through a scale</p><span data-pending=\"1-34A-28-18\"></span><p>or angular scale <i>1/δ t</i> up to convention-dependent numerical factors. Since <i>δ t&lt;&lt; T</i>, many harmonics contribute.</p><p><b>(c)</b> A perfect sinusoid contains one frequency. A smooth nearly sinusoidal orbit has a fundamental and relatively weak low harmonics. A narrow pulse train has substantial high harmonics under an envelope set by pulse shape; sharper edges make the high-frequency tail stronger.</p><p><b>(d)</b> A short pulse drives every grating element. At an off-axis point, secondary pulses from successive elements arrive with systematic delays. Their superposition builds quasi-sinusoidal trains for particular frequency-angle combinations. Equivalently, each Fourier component satisfies the grating equation and exits at its own angle.</p>",
+  "why": "<p><b>(a)</b> Repetition at period <i>T</i> produces discrete harmonic spacing</p><span class=\"fl-display\">\\Delta f=\\frac1T,\\quad \\Delta\\omega =\\frac{2\\pi }T.</span><p><b>(b)</b> A pulse of width <i>δ t</i> needs Fourier content through a scale</p><span class=\"fl-display\">f_{\\mathrm{extent}}\\sim\\frac1{\\delta t}</span><p>or angular scale <i>1/δ t</i> up to convention-dependent numerical factors. Since <i>δ t&lt;&lt; T</i>, many harmonics contribute.</p><p><b>(c)</b> A perfect sinusoid contains one frequency. A smooth nearly sinusoidal orbit has a fundamental and relatively weak low harmonics. A narrow pulse train has substantial high harmonics under an envelope set by pulse shape; sharper edges make the high-frequency tail stronger.</p><p><b>(d)</b> A short pulse drives every grating element. At an off-axis point, secondary pulses from successive elements arrive with systematic delays. Their superposition builds quasi-sinusoidal trains for particular frequency-angle combinations. Equivalently, each Fourier component satisfies the grating equation and exits at its own angle.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for repetition concept, one for <i>Δ f</i>, one for angular-frequency form.</li><li><b>(b), 3 points:</b> one for inverse width, one for <i>δ t&lt;&lt; T</i>, one for many-harmonic conclusion.</li><li><b>(c), 3 points:</b> one for sinusoid, one for pulse harmonics, one for envelope/shape.</li><li><b>(d), 3 points:</b> one for delayed secondary pulses, one for coherent addition, one for angular spectral separation.</li></ul><p><b>Acceptable alternatives:</b> A Fourier-transform sketch is acceptable and may show discrete lines beneath a broad envelope.</p><p><b>Common errors:</b> Claiming repetition frequency is the maximum frequency; treating a single pulse as monochromatic; adding grating intensities before accounting for phase.</p>"
  },
  "FRQ-06": {
@@ -531,57 +531,57 @@ Feynman.add('1-34', 'answers', {
  },
  "FRQ-07": {
   "page": 29,
-  "why": "<p><b>(a)</b> The nuclear Coulomb field changes the electron velocity, usually bending and sometimes slowing it. Accelerated charge radiates. For <i>γ&gt;&gt;1</i>, aberration and arrival compression concentrate much of the laboratory radiation within about <i>1/γ</i> of the electron's instantaneous direction.</p><p><b>(b)</b> The endpoint energy is <i>10.0 MeV=1.00×10<sup>7</sup> eV</i>:</p><span data-pending=\"1-34A-29-18\"></span><p><b>(c)</b> Bremsstrahlung is a continuum. Encounters occur with different impact parameters and transfer different energy fractions; electrons can undergo multiple deflections and emit more than one photon. Nuclear recoil and screening also alter the endpoint neighborhood. The maximum is not the typical outcome.</p><p><b>(d)</b> Real targets include multiple scattering, ionization loss, heat deposition, finite target thickness, quantum screening, photon self-absorption, secondary showers, and nuclear recoil. Safety requires shielding, interlocks, dose monitoring, cooling, and controlled beam stops. Any three substantive items earn credit.</p>",
+  "why": "<p><b>(a)</b> The nuclear Coulomb field changes the electron velocity, usually bending and sometimes slowing it. Accelerated charge radiates. For <i>γ&gt;&gt;1</i>, aberration and arrival compression concentrate much of the laboratory radiation within about <i>1/γ</i> of the electron's instantaneous direction.</p><p><b>(b)</b> The endpoint energy is <i>10.0 MeV=1.00×10<sup>7</sup> eV</i>:</p><span class=\"fl-display\">\\lambda _{\\min}=\\frac{hc}{E_{\\max}}=\\frac{1.23984\\times10^{-6}\\,\\mathrm{eV\\,m}}{1.00\\times10^7\\,\\mathrm{eV}}=1.24\\times10^{-13}\\,\\mathrm{m}.</span><p><b>(c)</b> Bremsstrahlung is a continuum. Encounters occur with different impact parameters and transfer different energy fractions; electrons can undergo multiple deflections and emit more than one photon. Nuclear recoil and screening also alter the endpoint neighborhood. The maximum is not the typical outcome.</p><p><b>(d)</b> Real targets include multiple scattering, ionization loss, heat deposition, finite target thickness, quantum screening, photon self-absorption, secondary showers, and nuclear recoil. Safety requires shielding, interlocks, dose monitoring, cooling, and controlled beam stops. Any three substantive items earn credit.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for Coulomb acceleration, one for radiation, one for forward relativistic beaming.</li><li><b>(b), 3 points:</b> one for endpoint relation, one for energy units, one for <i>1.24×10<sup>−13</sup> m</i>.</li><li><b>(c), 3 points:</b> one for continuum, one for varying encounter energy, one for multiple/recoil qualification.</li><li><b>(d), 3 points:</b> one for each of three real effects or safety requirements.</li></ul><p><b>Acceptable alternatives:</b> Calling the radiation hard x rays or gamma rays is acceptable if no artificial boundary is asserted.</p><p><b>Common errors:</b> Using total electron energy when the prompt specifies kinetic energy; assuming every photon has endpoint energy; forgetting target heating and penetrating-radiation hazards.</p>"
  },
  "FRQ-08": {
   "page": 30,
-  "why": "<p><b>(a)</b> During laboratory emission interval <i>Δ t<sub>s</sub></i>, an approaching source advances <i>vΔ t<sub>s</sub></i>. The next crest travels less by this distance, so</p><span data-pending=\"1-34A-30-17\"></span><p>The path-compression frequency factor is <i>1/(1-β)</i>.</p><p><b>(b)</b> If <i>f<sub>0</sub></i> is proper frequency, the moving source's laboratory rate is <i>f<sub>s</sub>=f<sub>0</sub>/γ=f<sub>0</sub>√(1-β<sup>2</sup>)</i>. Therefore</p><span data-pending=\"1-34A-30-18\"></span><p><b>(c)</b> At <i>β=0.80</i>,</p><span data-pending=\"1-34A-30-19\"></span><p>Frequency triples and vacuum wavelength becomes <i>λ<sub>obs</sub>/λ<sub>0</sub>=1/D=1/3</i>.</p><p><b>(d)</b> Expanding gives <i>D=1+β+O(β<sup>2</sup>)</i>, the classical first-order approach shift. Source and observer descriptions agree because frequency and wave number transform as a four-vector and each observer measures proper time; vacuum has no preferred frame.</p>",
+  "why": "<p><b>(a)</b> During laboratory emission interval <i>Δ t<sub>s</sub></i>, an approaching source advances <i>vΔ t<sub>s</sub></i>. The next crest travels less by this distance, so</p><span class=\"fl-display\">\\Delta t_{\\mathrm{arr}}=\\Delta t_s-\\frac{v\\Delta t_s}c=(1-\\beta )\\Delta t_s.</span><p>The path-compression frequency factor is <i>1/(1-β)</i>.</p><p><b>(b)</b> If <i>f<sub>0</sub></i> is proper frequency, the moving source's laboratory rate is <i>f<sub>s</sub>=f<sub>0</sub>/γ=f<sub>0</sub>√(1-β<sup>2</sup>)</i>. Therefore</p><span class=\"fl-display\">\\frac{f_{\\mathrm{obs}}}{f_0}=\\frac{\\sqrt{1-\\beta ^2}}{1-\\beta }=\\sqrt{\\frac{1+\\beta }{1-\\beta }}.</span><p><b>(c)</b> At <i>β=0.80</i>,</p><span class=\"fl-display\">D=\\sqrt{\\frac{1.80}{0.20}}=3.00.</span><p>Frequency triples and vacuum wavelength becomes <i>λ<sub>obs</sub>/λ<sub>0</sub>=1/D=1/3</i>.</p><p><b>(d)</b> Expanding gives <i>D=1+β+O(β<sup>2</sup>)</i>, the classical first-order approach shift. Source and observer descriptions agree because frequency and wave number transform as a four-vector and each observer measures proper time; vacuum has no preferred frame.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for path reduction, one for arrival interval, one for compression factor.</li><li><b>(b), 3 points:</b> one for time-dilated source rate, one for multiplication, one for simplified factor.</li><li><b>(c), 3 points:</b> one for <i>D=3</i>, one for triple frequency, one for one-third wavelength.</li><li><b>(d), 3 points:</b> one for expansion, one for first-order interpretation, one for reciprocity.</li></ul><p><b>Acceptable alternatives:</b> A pulse-arrival or wave-four-vector derivation is acceptable if both relativistic factors appear.</p><p><b>Common errors:</b> Stopping at <i>1/(1-β)=5</i>; multiplying proper frequency by <i>γ</i>; tripling wavelength along with frequency.</p>"
  },
  "FRQ-09": {
   "page": 31,
-  "why": "<p><b>(a)</b> Invariance of <i>ω t-k<sub>x</sub>x</i> under <i>x'=γ(x-vt)</i> and <i>t'=γ(t-vx/c<sup>2</sup>)</i> yields</p><span data-pending=\"1-34A-31-13\"></span><p>For light, <i>k<sub>x</sub>=(ω/c)cosθ</i>, so</p><span data-pending=\"1-34A-31-14\"></span><p><b>(b)</b> Here <i>cos60°=0.500</i> and</p><span data-pending=\"1-34A-31-15\"></span><p>Thus</p><span data-pending=\"1-34A-31-16\"></span><p><b>(c)</b> The wave has a positive <i>x</i> component and <i>S'</i> also moves <i>+x</i>, so the observer partly chases the wavefronts. The frequency is lower, consistent with the factor below one.</p><p><b>(d)</b> In vacuum <i>λ=2π c/ω</i>, hence</p><span data-pending=\"1-34A-31-17\"></span><p>The transformed wavelength is about <i>14.6%</i> longer.</p>",
+  "why": "<p><b>(a)</b> Invariance of <i>ω t-k<sub>x</sub>x</i> under <i>x'=γ(x-vt)</i> and <i>t'=γ(t-vx/c<sup>2</sup>)</i> yields</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x).</span><p>For light, <i>k<sub>x</sub>=(ω/c)cosθ</i>, so</p><span class=\"fl-display\">\\omega '=\\gamma \\omega (1-\\beta \\cos \\theta ).</span><p><b>(b)</b> Here <i>cos60°=0.500</i> and</p><span class=\"fl-display\">\\gamma =\\frac1{\\sqrt{1-0.400^2}}=1.091.</span><p>Thus</p><span class=\"fl-display\">\\frac{\\omega '}{\\omega }=(1.091)[1-(0.400)(0.500)]=(1.091)(0.800)=0.873.</span><p><b>(c)</b> The wave has a positive <i>x</i> component and <i>S'</i> also moves <i>+x</i>, so the observer partly chases the wavefronts. The frequency is lower, consistent with the factor below one.</p><p><b>(d)</b> In vacuum <i>λ=2π c/ω</i>, hence</p><span class=\"fl-display\">\\frac{\\lambda '}{\\lambda }=\\frac{\\omega }{\\omega '}=\\frac1{0.873}=1.15.</span><p>The transformed wavelength is about <i>14.6%</i> longer.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for invariant phase, one for frequency transformation, one for angular substitution.</li><li><b>(b), 3 points:</b> one for <i>γ</i>, one for directional factor, one for <i>0.873</i>.</li><li><b>(c), 3 points:</b> one for ray/boost comparison, one for chasing, one for redshift interpretation.</li><li><b>(d), 3 points:</b> one for inverse relation, one for ratio, one for <i>1.15λ</i>.</li></ul><p><b>Acceptable alternatives:</b> A direct four-vector transformation earns full credit.</p><p><b>Common errors:</b> Using a plus sign without redefining boost; treating <i>60°</i> as the direction to the source instead of propagation; making wavelength shrink with a redshift.</p>"
  },
  "FRQ-10": {
   "page": 32,
-  "why": "<p><b>(a)</b> The same wave phase at the same event must be described identically:</p><span data-pending=\"1-34A-32-16\"></span><p>Since <i>X<sup>μ</sup></i> is a four-vector and the scalar is invariant for arbitrary events, its coefficient <i>K<sup>μ</sup>=(ω/c,</i><b><i>k</i></b><i>)</i> transforms covariantly as a four-vector.</p><p><b>(b)</b> For the declared boost,</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x)</span><span class=\"fl-display\">k'_x=\\gamma \\left(k_x-\\frac{v\\omega }{c^2}\\right),\\quad  k'_y=k_y,\\quad  k'_z=k_z</span><p><b>(c)</b> Initially,</p><span data-pending=\"1-34A-32-19\"></span><p>because <i>k=ω/c</i>. Lorentz transformations preserve four-vector norms, so <i>K'<sup>2</sup>=K<sup>2</sup>=0</i>, and therefore <i>k'=ω'/c</i>.</p><p><b>(d)</b> Shifting <i>ω</i> while freezing <b><i>k</i></b> generally changes phase inconsistently and destroys the null relation. It would give <i>ω'/k'≠ c</i>, falsely making vacuum light speed frame dependent.</p>",
+  "why": "<p><b>(a)</b> The same wave phase at the same event must be described identically:</p><span class=\"fl-display\">\\Phi=\\omega  t-\\mathbf k\\cdot \\mathbf r=K_\\mu X^\\mu.</span><p>Since <i>X<sup>μ</sup></i> is a four-vector and the scalar is invariant for arbitrary events, its coefficient <i>K<sup>μ</sup>=(ω/c,</i><b><i>k</i></b><i>)</i> transforms covariantly as a four-vector.</p><p><b>(b)</b> For the declared boost,</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x)</span><span class=\"fl-display\">k'_x=\\gamma \\left(k_x-\\frac{v\\omega }{c^2}\\right),\\quad  k'_y=k_y,\\quad  k'_z=k_z</span><p><b>(c)</b> Initially,</p><span class=\"fl-display\">K^2=(\\omega /c)^2-k_x^2-k_y^2-k_z^2=0</span><p>because <i>k=ω/c</i>. Lorentz transformations preserve four-vector norms, so <i>K'<sup>2</sup>=K<sup>2</sup>=0</i>, and therefore <i>k'=ω'/c</i>.</p><p><b>(d)</b> Shifting <i>ω</i> while freezing <b><i>k</i></b> generally changes phase inconsistently and destroys the null relation. It would give <i>ω'/k'≠ c</i>, falsely making vacuum light speed frame dependent.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for phase scalar, one for <i>K<sub>μ</sub> X<sup>μ</sup></i>, one for the four-vector conclusion.</li><li><b>(b), 3 points:</b> one for frequency, one for longitudinal component, one for transverse components.</li><li><b>(c), 3 points:</b> one for initial null relation, one for invariant norm, one for transformed light-speed consequence.</li><li><b>(d), 3 points:</b> one for phase failure, one for null failure, one for false speed consequence.</li></ul><p><b>Acceptable alternatives:</b> The opposite metric signature is acceptable if the zero norm and all signs are internally consistent.</p><p><b>Common errors:</b> Writing <i>(ω,</i><b><i>k</i></b><i>)</i> as equal-unit SI components; transforming only <i>k<sub>x</sub></i> without frequency; claiming a null four-vector is the zero vector.</p>"
  },
  "FRQ-11": {
   "page": 33,
-  "why": "<p><b>(a)</b> Initially <i>k<sub>x</sub>=0</i>, <i>k<sub>y</sub>=ω/c</i>, and <i>γ=1.25</i>. Therefore</p><span data-pending=\"1-34A-33-15\"></span><span data-pending=\"1-34A-33-16\"></span><p>The magnitude is <i>k'=1.25ω/c</i>.</p><p><b>(b)</b></p><span data-pending=\"1-34A-33-17\"></span><p>Thus <i>θ'=126.9°</i> measured counterclockwise from <i>+x</i>.</p><p><b>(c)</b> The ray has tilted <i>36.9°</i> from the original transverse <i>+y</i> direction toward <i>-x</i>. If that tilt is <i>α</i>,</p><span data-pending=\"1-34A-33-18\"></span><p>and <i>tanα=γβ=0.750</i>.</p><p><b>(d)</b> Classical subtraction suggests a tilted tube and gives <i>α~eq v/c</i> at low speed. Exact relativity must preserve light speed and account for length contraction and simultaneity, yielding the Lorentz angle formulas rather than ordinary Euclidean velocity addition.</p>",
+  "why": "<p><b>(a)</b> Initially <i>k<sub>x</sub>=0</i>, <i>k<sub>y</sub>=ω/c</i>, and <i>γ=1.25</i>. Therefore</p><span class=\"fl-display\">\\omega '=\\gamma \\omega =1.25\\omega ,</span><span class=\"fl-display\">k'_x=-\\gamma \\frac{v\\omega }{c^2}=-0.750\\frac{\\omega }c,\\quad  k'_y=\\frac{\\omega }c.</span><p>The magnitude is <i>k'=1.25ω/c</i>.</p><p><b>(b)</b></p><span class=\"fl-display\">\\cos \\theta '=\\frac{k'_x}{k'}=-0.600,\\quad \\sin \\theta '=\\frac{k'_y}{k'}=0.800.</span><p>Thus <i>θ'=126.9°</i> measured counterclockwise from <i>+x</i>.</p><p><b>(c)</b> The ray has tilted <i>36.9°</i> from the original transverse <i>+y</i> direction toward <i>-x</i>. If that tilt is <i>α</i>,</p><span class=\"fl-display\">\\sin \\alpha =\\sin 36.9^\\circ=0.600=\\beta ,</span><p>and <i>tanα=γβ=0.750</i>.</p><p><b>(d)</b> Classical subtraction suggests a tilted tube and gives <i>α~eq v/c</i> at low speed. Exact relativity must preserve light speed and account for length contraction and simultaneity, yielding the Lorentz angle formulas rather than ordinary Euclidean velocity addition.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for transformed frequency, one for <i>k<sub>x</sub>'</i>, one for <i>k<sub>y</sub>'</i> and magnitude.</li><li><b>(b), 3 points:</b> one for component ratios, one for sine/cosine, one for <i>126.9°</i>.</li><li><b>(c), 3 points:</b> one for tilt, one for sine test, one for tangent or geometry check.</li><li><b>(d), 3 points:</b> one for low-speed intuition, one for missing relativistic effects, one for invariant-<i>c</i> conclusion.</li></ul><p><b>Acceptable alternatives:</b> Describing the apparent incoming direction rather than propagation direction is acceptable if it is explicitly reversed by <i>180°</i>.</p><p><b>Common errors:</b> Reporting <i>53.1°</i> without stating the opposite direction; leaving <i>ω</i> unchanged; using <i>tanα=β</i> as exact.</p>"
  },
  "FRQ-12": {
   "page": 34,
-  "why": "<p><b>(a)</b></p><span data-pending=\"1-34A-34-19\"></span><p>For small speed <i>α~eqβ=9.94×10<sup>−5</sup> rad</i>. Multiplying by <i>206265 arcsec/rad</i>,</p><span data-pending=\"1-34A-34-20\"></span><p><b>(b)</b> Six months later the relevant orbital velocity reverses. For a favorable transverse geometry, the displacement from the mean changes from <i>+20.5</i> to <i>-20.5</i> arcseconds, an extreme-to-extreme change of about <i>41.0</i> arcseconds.</p><p><b>(c)</b> Aberration follows Earth's velocity and has a leading amplitude independent of stellar distance. Parallax follows Earth's position and decreases inversely with distance. Proper motion is an approximately secular drift caused by actual relative motion of the star, not an annual velocity or baseline ellipse.</p><p><b>(d)</b> Observe many times across a full year, use quasars or distant reference sources, calibrate optical distortion and atmospheric refraction, and fit simultaneous aberration, parallax, and proper-motion terms. Time standards, ephemeris velocity, detector stability, chromatic effects, and reference-frame drift are key uncertainties.</p>",
+  "why": "<p><b>(a)</b></p><span class=\"fl-display\">\\beta =\\frac{29.8\\times10^3}{2.998\\times10^8}=9.94\\times10^{-5}.</span><p>For small speed <i>α~eqβ=9.94×10<sup>−5</sup> rad</i>. Multiplying by <i>206265 arcsec/rad</i>,</p><span class=\"fl-display\">\\alpha =20.5\\,\\mathrm{arcsec}.</span><p><b>(b)</b> Six months later the relevant orbital velocity reverses. For a favorable transverse geometry, the displacement from the mean changes from <i>+20.5</i> to <i>-20.5</i> arcseconds, an extreme-to-extreme change of about <i>41.0</i> arcseconds.</p><p><b>(c)</b> Aberration follows Earth's velocity and has a leading amplitude independent of stellar distance. Parallax follows Earth's position and decreases inversely with distance. Proper motion is an approximately secular drift caused by actual relative motion of the star, not an annual velocity or baseline ellipse.</p><p><b>(d)</b> Observe many times across a full year, use quasars or distant reference sources, calibrate optical distortion and atmospheric refraction, and fit simultaneous aberration, parallax, and proper-motion terms. Time standards, ephemeris velocity, detector stability, chromatic effects, and reference-frame drift are key uncertainties.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for <i>β</i>, one for radians, one for <i>20.5</i> arcseconds.</li><li><b>(b), 3 points:</b> one for velocity reversal, one for signed extrema, one for <i>41.0</i>-arcsecond range.</li><li><b>(c), 3 points:</b> one each for correct aberration, parallax, and proper-motion distinctions.</li><li><b>(d), 3 points:</b> one for annual sampling, one for reference/calibration controls, one for uncertainty modeling.</li></ul><p><b>Acceptable alternatives:</b> A vector ellipse description earns full credit; not every star reaches the maximum component.</p><p><b>Common errors:</b> Calling <i>20.5</i> arcseconds a parallax distance measure; adding rather than reversing velocities; ignoring the propagation-versus-source direction convention.</p>"
  },
  "FRQ-13": {
   "page": 35,
-  "why": "<p><b>(a)</b> The electric field drives transverse velocity <i>u</i>. With <i>B=E/c</i>, the forward magnetic force averages to</p><span data-pending=\"1-34A-35-13\"></span><p>The bracket is absorbed power, so <i>F=P<sub>abs</sub>/c</i>.</p><p><b>(b)</b> Area is <i>1.00×10<sup>−4</sup> m<sup>2</sup></i>:</p><span data-pending=\"1-34A-35-14\"></span><p>For absorption,</p><span data-pending=\"1-34A-35-15\"></span><p><b>(c)</b></p><span data-pending=\"1-34A-35-16\"></span><p><b>(d)</b> At normal incidence with unchanged forward transmitted energy and <i>A+R+T=1</i>,</p><span data-pending=\"1-34A-35-17\"></span><p>Absorption removes one unit of forward momentum, reflection reverses and transfers two, and forward transmission transfers none.</p>",
+  "why": "<p><b>(a)</b> The electric field drives transverse velocity <i>u</i>. With <i>B=E/c</i>, the forward magnetic force averages to</p><span class=\"fl-display\">\\langle F_z\\rangle=\\frac1c\\langle qEu\\rangle.</span><p>The bracket is absorbed power, so <i>F=P<sub>abs</sub>/c</i>.</p><p><b>(b)</b> Area is <i>1.00×10<sup>−4</sup> m<sup>2</sup></i>:</p><span class=\"fl-display\">I=\\frac{5.00\\,\\mathrm{W}}{1.00\\times10^{-4}\\,\\mathrm{m^2}}=5.00\\times10^4\\,\\mathrm{W/m^2}.</span><p>For absorption,</p><span class=\"fl-display\">F_{\\mathrm{abs}}=\\frac Pc=\\frac{5.00}{2.998\\times10^8}=1.67\\times10^{-8}\\,\\mathrm{N}.</span><p><b>(c)</b></p><span class=\"fl-display\">F_{\\mathrm{mirror}}=\\frac{2P}c=3.34\\times10^{-8}\\,\\mathrm{N}.</span><p><b>(d)</b> At normal incidence with unchanged forward transmitted energy and <i>A+R+T=1</i>,</p><span class=\"fl-display\">\\frac F{A_{\\mathrm{target}}}=\\frac Ic(A+2R).</span><p>Absorption removes one unit of forward momentum, reflection reverses and transfers two, and forward transmission transfers none.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for magnetic force, one for <i>B=E/c</i>, one for power-over-<i>c</i>.</li><li><b>(b), 3 points:</b> one for area/intensity, one for force formula, one for <i>1.67×10<sup>−8</sup> N</i>.</li><li><b>(c), 3 points:</b> one for doubled momentum, one for setup, one for numerical force.</li><li><b>(d), 3 points:</b> one for channel balance, one for <i>A+2R</i>, one for assumptions.</li></ul><p><b>Acceptable alternatives:</b> Direct photon momentum counting is acceptable if connected to the classical result.</p><p><b>Common errors:</b> Confusing target area <i>A<sub>target</sub></i> with absorptance <i>A</i>; using <i>Ic</i>; assigning transmitted forward power a momentum transfer.</p>"
  },
  "FRQ-14": {
   "page": 36,
-  "why": "<p><b>(a)</b></p><span data-pending=\"1-34A-36-11\"></span><span data-pending=\"1-34A-36-12\"></span><p><b>(b)</b></p><span data-pending=\"1-34A-36-13\"></span><p><b>(c)</b></p><span data-pending=\"1-34A-36-14\"></span><p>Independently,</p><span data-pending=\"1-34A-36-15\"></span><p><b>(d)</b> Photon four-momentum satisfies</p><span data-pending=\"1-34A-37-13\"></span><p>because <i>E=pc</i>. Zero invariant mass does not mean zero energy or momentum; it means there is no photon rest frame and its four-momentum is lightlike.</p>",
+  "why": "<p><b>(a)</b></p><span class=\"fl-display\">f=\\frac c{\\lambda }=\\frac{2.998\\times10^8}{400\\times10^{-9}}=7.50\\times10^{14}\\,\\mathrm{Hz},</span><span class=\"fl-display\">\\omega =2\\pi  f=4.71\\times10^{15}\\,\\mathrm{rad/s}.</span><p><b>(b)</b></p><span class=\"fl-display\">E=hf=(6.626\\times10^{-34})(7.50\\times10^{14})=4.97\\times10^{-19}\\,\\mathrm{J}=3.10\\,\\mathrm{eV}.</span><p><b>(c)</b></p><span class=\"fl-display\">p=\\frac Ec=1.66\\times10^{-27}\\,\\mathrm{kg\\,m/s}.</span><p>Independently,</p><span class=\"fl-display\">p=\\frac h{\\lambda }=\\frac{6.626\\times10^{-34}}{400\\times10^{-9}}=1.66\\times10^{-27}\\,\\mathrm{kg\\,m/s}.</span><p><b>(d)</b> Photon four-momentum satisfies</p><span class=\"fl-display\">\\frac{E^2}{c^2}-p^2=0</span><p>because <i>E=pc</i>. Zero invariant mass does not mean zero energy or momentum; it means there is no photon rest frame and its four-momentum is lightlike.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for frequency, one for angular conversion, one for both units.</li><li><b>(b), 3 points:</b> one for formula, one for joules, one for electron-volts.</li><li><b>(c), 3 points:</b> one for each independent route and one for agreement.</li><li><b>(d), 3 points:</b> one for invariant, one for zero result, one for correct massless interpretation.</li></ul><p><b>Acceptable alternatives:</b> Using <i>ℏ ω</i> and <i>ℏ k</i> is fully equivalent.</p><p><b>Common errors:</b> Omitting <i>2π</i> between <i>f</i> and <i>ω</i>; using <i>hc/λ</i> as momentum; interpreting zero invariant as a zero four-vector.</p>"
  },
  "FRQ-15": {
   "page": 37,
-  "why": "<p><b>(a)</b> Photon energy is</p><span data-pending=\"1-34A-37-14\"></span><span data-pending=\"1-34A-37-15\"></span><p>The atom recoils oppositely with equal momentum, so</p><span data-pending=\"1-34A-37-16\"></span><p><b>(b)</b></p><span data-pending=\"1-34A-38-15\"></span><p><b>(c)</b> The ratio is <i>K<sub>recoil</sub>/E_γ=8.9×10<sup>−11</sup></i>. Neglecting recoil in a three-electron-volt line is excellent at ordinary precision, though ultra-high-resolution spectroscopy can care about tiny recoil shifts.</p><p><b>(d)</b> Individual emissions still conserve vector momentum event by event. For an isotropic ensemble, recoil directions average to zero net momentum, but the ensemble gains positive recoil kinetic energy and exhibits momentum spread.</p>",
+  "why": "<p><b>(a)</b> Photon energy is</p><span class=\"fl-display\">E_\\gamma=(3.00)(1.602\\times10^{-19})=4.81\\times10^{-19}\\,\\mathrm{J}.</span><span class=\"fl-display\">p_\\gamma=\\frac{E_\\gamma}c=1.60\\times10^{-27}\\,\\mathrm{kg\\,m/s}.</span><p>The atom recoils oppositely with equal momentum, so</p><span class=\"fl-display\">v_{\\mathrm{atom}}\\simeq\\frac{p_\\gamma}{M}=\\frac{1.603\\times10^{-27}}{3.00\\times10^{-26}}\\approx5.34\\times10^{-2}\\,\\mathrm{m/s}.</span><p><b>(b)</b></p><span class=\"fl-display\">K_{\\mathrm{recoil}}=\\frac{p_\\gamma^2}{2M}=\\frac{(1.603\\times10^{-27})^2}{2(3.00\\times10^{-26})}\\approx4.28\\times10^{-29}\\,\\mathrm J=2.67\\times10^{-10}\\,\\mathrm{eV}.</span><p><b>(c)</b> The ratio is <i>K<sub>recoil</sub>/E_γ=8.9×10<sup>−11</sup></i>. Neglecting recoil in a three-electron-volt line is excellent at ordinary precision, though ultra-high-resolution spectroscopy can care about tiny recoil shifts.</p><p><b>(d)</b> Individual emissions still conserve vector momentum event by event. For an isotropic ensemble, recoil directions average to zero net momentum, but the ensemble gains positive recoil kinetic energy and exhibits momentum spread.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for photon momentum, one for opposite atom momentum, one for recoil speed.</li><li><b>(b), 3 points:</b> one for kinetic formula, one for joules, one for electron-volts.</li><li><b>(c), 3 points:</b> one for ratio, one for smallness conclusion, one for precision qualification.</li><li><b>(d), 3 points:</b> one for eventwise conservation, one for zero vector mean, one for nonzero energy/spread.</li></ul><p><b>Acceptable alternatives:</b> A relativistic atom-energy calculation is acceptable and reduces to the shown nonrelativistic recoil.</p><p><b>Common errors:</b> Equating atom speed to <i>c</i>; canceling random momentum before individual conservation; claiming zero average momentum implies zero recoil energy.</p>"
  },
  "FRQ-16": {
   "page": 38,
-  "why": "<p><b>(a)</b> At <i>β=0.600</i>,</p><span data-pending=\"1-34A-38-16\"></span><p>Thus</p><span data-pending=\"1-34A-38-17\"></span><p>Frequency also doubles.</p><p><b>(b)</b></p><span data-pending=\"1-34A-38-18\"></span><p><b>(c)</b> The photon four-momentum is <i>P<sup>μ</sup>=ℏ K<sup>μ</sup></i>. A longitudinal boost multiplies forward light frequency and wave number by the same Doppler factor. Multiplying by the invariant scalar <i>ℏ</i> makes energy and momentum acquire that identical factor, preserving <i>E=pc</i>.</p><p><b>(d)</b> Recession factor is <i>D<sub>rec</sub>=0.500=1/D<sub>app</sub></i>. Energy becomes <i>1.25 eV</i> and momentum <i>6.68×10<sup>−28</sup> kg m s<sup>−1</sup></i>. Applying approach after recession multiplies factors to one.</p>",
+  "why": "<p><b>(a)</b> At <i>β=0.600</i>,</p><span class=\"fl-display\">D_{\\mathrm{app}}=\\sqrt{\\frac{1.600}{0.400}}=2.000.</span><p>Thus</p><span class=\"fl-display\">E_{\\mathrm{obs}}=DE_0=(2.000)(2.50\\,\\mathrm{eV})=5.00\\,\\mathrm{eV}.</span><p>Frequency also doubles.</p><p><b>(b)</b></p><span class=\"fl-display\">p_{\\mathrm{obs}}=\\frac{E_{\\mathrm{obs}}}c=\\frac{(5.00)(1.602\\times10^{-19}\\,\\mathrm{J})}{2.998\\times10^8\\,\\mathrm{m/s}}=2.67\\times10^{-27}\\,\\mathrm{kg\\,m/s}.</span><p><b>(c)</b> The photon four-momentum is <i>P<sup>μ</sup>=ℏ K<sup>μ</sup></i>. A longitudinal boost multiplies forward light frequency and wave number by the same Doppler factor. Multiplying by the invariant scalar <i>ℏ</i> makes energy and momentum acquire that identical factor, preserving <i>E=pc</i>.</p><p><b>(d)</b> Recession factor is <i>D<sub>rec</sub>=0.500=1/D<sub>app</sub></i>. Energy becomes <i>1.25 eV</i> and momentum <i>6.68×10<sup>−28</sup> kg m s<sup>−1</sup></i>. Applying approach after recession multiplies factors to one.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for factor, one for energy, one for frequency statement.</li><li><b>(b), 3 points:</b> one for <i>E/c</i>, one for conversion, one for numerical momentum.</li><li><b>(c), 3 points:</b> one for four-vector relation, one for shared transform, one for preserving <i>E=pc</i>.</li><li><b>(d), 3 points:</b> one for reciprocal factor, one for energy/momentum, one for reciprocity check.</li></ul><p><b>Acceptable alternatives:</b> Calculating with <i>p=h/λ</i> is acceptable if the Doppler-shifted wavelength is used.</p><p><b>Common errors:</b> Doubling energy but not momentum; using <i>2.50/0.60</i>; assigning the same factor to approach and recession rather than reciprocals.</p>"
  },
  "FRQ-17": {
   "page": 39,
-  "why": "<p><b>(a)</b> Measure electron total energy or magnetic rigidity, angular intensity profiles, polarization, and photon spectrum. Hold orbit radius, charge, detector distance, and geometry fixed. Adjust <i>B</i> as needed so particles of different momentum follow the same <i>R</i>. Record beam current separately because it changes intensity but not single-particle spectral scale.</p><p><b>(b)</b> Predictions are</p><span data-pending=\"1-34A-39-20\"></span><p>at fixed <i>R</i>. Polarization geometry should remain tied to the orbit plane.</p><p><b>(c)</b> Plot <i>logθ</i> versus <i>logγ</i>; expected slope is <i>-1</i>. Plot <i>logω<sub>c</sub></i> versus <i>logγ</i>; expected slope is <i>+3</i>. A compensated plot <i>θγ</i> or <i>ω<sub>c</sub>/γ<sup>3</sup></i> should be approximately constant.</p><p><b>(d)</b> Uncertainties include energy spread, orbit-radius drift, detector angular resolution, spectral response calibration, finite aperture, background radiation, beam-current fluctuations, and radiation-reaction energy loss. Use independent rigidity calibration, position monitors, narrow collimation, calibrated spectral standards, current normalization, background subtraction, and repeated energy scans.</p>",
+  "why": "<p><b>(a)</b> Measure electron total energy or magnetic rigidity, angular intensity profiles, polarization, and photon spectrum. Hold orbit radius, charge, detector distance, and geometry fixed. Adjust <i>B</i> as needed so particles of different momentum follow the same <i>R</i>. Record beam current separately because it changes intensity but not single-particle spectral scale.</p><p><b>(b)</b> Predictions are</p><span class=\"fl-display\">\\theta _{\\mathrm{beam}}\\propto\\gamma ^{-1},\\quad \\omega _c\\propto\\gamma ^3</span><p>at fixed <i>R</i>. Polarization geometry should remain tied to the orbit plane.</p><p><b>(c)</b> Plot <i>logθ</i> versus <i>logγ</i>; expected slope is <i>-1</i>. Plot <i>logω<sub>c</sub></i> versus <i>logγ</i>; expected slope is <i>+3</i>. A compensated plot <i>θγ</i> or <i>ω<sub>c</sub>/γ<sup>3</sup></i> should be approximately constant.</p><p><b>(d)</b> Uncertainties include energy spread, orbit-radius drift, detector angular resolution, spectral response calibration, finite aperture, background radiation, beam-current fluctuations, and radiation-reaction energy loss. Use independent rigidity calibration, position monitors, narrow collimation, calibrated spectral standards, current normalization, background subtraction, and repeated energy scans.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for particle-energy control, one for angular/spectral observables, one for fixed radius and normalization.</li><li><b>(b), 3 points:</b> one for each scaling and one for stated conditions.</li><li><b>(c), 3 points:</b> one for each log plot and one for expected slopes/compensation.</li><li><b>(d), 3 points:</b> one for four or more uncertainties, one for matching mitigations, one for recognizing coupled systematics.</li></ul><p><b>Acceptable alternatives:</b> Varying radius is acceptable if the analysis fits <i>ω<sub>c</sub> ∝ γ<sup>3</sup>/R</i> rather than pretending <i>R</i> is fixed.</p><p><b>Common errors:</b> Holding <i>B</i> and <i>R</i> fixed while claiming momentum varies freely; fitting intensity as the critical frequency; ignoring detector bandwidth.</p>"
  },
  "FRQ-18": {
@@ -591,12 +591,12 @@ Feynman.add('1-34', 'answers', {
  },
  "FRQ-19": {
   "page": 40,
-  "why": "<p><b>(a)</b> <i>1/(1-β)</i> includes only arrival compression. For a proper source frequency, include time dilation:</p><span data-pending=\"1-34A-41-13\"></span><p>Check <i>D→1+β</i> for small approach speed and source-observer reciprocity.</p><p><b>(b)</b> A mirror reverses normal momentum, so</p><span data-pending=\"1-34A-41-14\"></span><p>not <i>I/c</i>. Check that absorption delivers <i>E/c</i>, reflection delivers <i>2E/c</i>, and unchanged transmission delivers zero net momentum.</p><p><b>(c)</b> SI components need common units:</p><span data-pending=\"1-34A-41-15\"></span><p>Both entries then have inverse-length units. Check the vacuum null invariant <i>(ω/c)<sup>2</sup>-k<sup>2</sup>=0</i>.</p><p><b>(d)</b> The Doppler low-speed and inverse-boost tests expose the missing clock factor. The mirror momentum-change test exposes the missing factor two. Dimensional analysis and the lightlike invariant expose the missing <i>1/c</i> in the temporal wave component.</p>",
+  "why": "<p><b>(a)</b> <i>1/(1-β)</i> includes only arrival compression. For a proper source frequency, include time dilation:</p><span class=\"fl-display\">D=\\frac{\\sqrt{1-\\beta ^2}}{1-\\beta }=\\sqrt{\\frac{1+\\beta }{1-\\beta }}.</span><p>Check <i>D→1+β</i> for small approach speed and source-observer reciprocity.</p><p><b>(b)</b> A mirror reverses normal momentum, so</p><span class=\"fl-display\">p_{\\mathrm{mirror}}=\\frac{2I}c,</span><p>not <i>I/c</i>. Check that absorption delivers <i>E/c</i>, reflection delivers <i>2E/c</i>, and unchanged transmission delivers zero net momentum.</p><p><b>(c)</b> SI components need common units:</p><span class=\"fl-display\">K^\\mu=(\\omega /c,\\mathbf k).</span><p>Both entries then have inverse-length units. Check the vacuum null invariant <i>(ω/c)<sup>2</sup>-k<sup>2</sup>=0</i>.</p><p><b>(d)</b> The Doppler low-speed and inverse-boost tests expose the missing clock factor. The mirror momentum-change test exposes the missing factor two. Dimensional analysis and the lightlike invariant expose the missing <i>1/c</i> in the temporal wave component.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for diagnosis, one for repaired formula, one for a valid check.</li><li><b>(b), 3 points:</b> one for reversal diagnosis, one for <i>2I/c</i>, one for momentum-flux check.</li><li><b>(c), 3 points:</b> one for unit diagnosis, one for repaired vector, one for null check.</li><li><b>(d), 3 points:</b> one for each of three explicit check families.</li></ul><p><b>Acceptable alternatives:</b> The opposite metric signature is fine; dimensional equality and zero null norm must remain.</p><p><b>Common errors:</b> Repairing a sign without stating direction; saying ideal reflection transfers no momentum because it absorbs no energy; calling <i>K<sup>2</sup>=0</i> proof that <i>K<sup>μ</sup>=0</i>.</p>"
  },
  "FRQ-20": {
   "page": 42,
-  "why": "<p><b>(a)</b> Magnetic bending creates periodic curved motion, narrow <i>1/γ</i> beams, polarization tied to orbit geometry, and a broad synchrotron spectrum with <i>ω<sub>c</sub> ∝ γ<sup>3</sup>/R</i>. The thin target creates discrete Coulomb deflections and a bremsstrahlung continuum forward-beamed near the incident electron direction, with photon energies bounded by available electron kinetic energy.</p><p><b>(b)</b> A moving detector transforms the wave four-vector:</p><span data-pending=\"1-34A-42-14\"></span><p>Frequency shift and aberrated angle follow together; transverse components remain unchanged for an <i>x</i> boost.</p><p><b>(c)</b> Absorbed photon power <i>P<sub>abs</sub></i> delivers force <i>P<sub>abs</sub>/c</i>. Reflected normal power delivers twice that momentum per energy. For partial channels, sum incoming minus outgoing vector momentum flux; do not infer force from detected energy alone without direction and efficiency.</p><p><b>(d)</b> Verify particle and photon energy-momentum balance, including source or target recoil. Preserve invariant phase and <i>K<sup>2</sup>=0</i> across frame changes. Check common units in four-vectors, <i>p=|q|BR</i>, and pressure. State classical far-field, thin-target, ultrarelativistic, detector-bandwidth, quantum endpoint, and shielding limitations.</p>",
+  "why": "<p><b>(a)</b> Magnetic bending creates periodic curved motion, narrow <i>1/γ</i> beams, polarization tied to orbit geometry, and a broad synchrotron spectrum with <i>ω<sub>c</sub> ∝ γ<sup>3</sup>/R</i>. The thin target creates discrete Coulomb deflections and a bremsstrahlung continuum forward-beamed near the incident electron direction, with photon energies bounded by available electron kinetic energy.</p><p><b>(b)</b> A moving detector transforms the wave four-vector:</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x),\\quad  k'_x=\\gamma \\left(k_x-\\frac{v\\omega }{c^2}\\right).</span><p>Frequency shift and aberrated angle follow together; transverse components remain unchanged for an <i>x</i> boost.</p><p><b>(c)</b> Absorbed photon power <i>P<sub>abs</sub></i> delivers force <i>P<sub>abs</sub>/c</i>. Reflected normal power delivers twice that momentum per energy. For partial channels, sum incoming minus outgoing vector momentum flux; do not infer force from detected energy alone without direction and efficiency.</p><p><b>(d)</b> Verify particle and photon energy-momentum balance, including source or target recoil. Preserve invariant phase and <i>K<sup>2</sup>=0</i> across frame changes. Check common units in four-vectors, <i>p=|q|BR</i>, and pressure. State classical far-field, thin-target, ultrarelativistic, detector-bandwidth, quantum endpoint, and shielding limitations.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for synchrotron origin/signatures, one for bremsstrahlung origin/signatures, one for contrast.</li><li><b>(b), 3 points:</b> one for frequency transform, one for wave-vector/angle transform, one for simultaneous interpretation.</li><li><b>(c), 3 points:</b> one for absorption, one for reflection/partial channels, one for vector flux requirement.</li><li><b>(d), 3 points:</b> one for conservation, one for invariant/units checks, one for at least three model limitations.</li></ul><p><b>Acceptable alternatives:</b> A covariant energy-momentum tensor treatment is acceptable if translated into the requested observable predictions.</p><p><b>Common errors:</b> Treating spectra as single lines; transforming detector frequency without angle; using radiation energy flux without outgoing momentum; ignoring target heating and quantum transport.</p>"
  }
 });
