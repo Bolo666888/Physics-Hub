@@ -162,10 +162,10 @@ Feynman.add('1-16', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Since <i>γ≈1+(1)/(2)u<sup>2</sup>/c<sup>2</sup></i>, the leading momentum is <i>m</i><b><i>u</i></b>.</p><p><b>Diagnostic note.</b> Dimensional analysis rejects two distractors immediately. A relativistic expression should approach established Newtonian mechanics where <i>u/c</i> is small.</p>",
+  "why": "<p>Since <span class=\"fl-inline\">\\gamma\\simeq1+\\tfrac12u^2/c^2</span>, the leading momentum is <i>m</i><b><i>u</i></b>.</p><p><b>Diagnostic note.</b> Dimensional analysis rejects two distractors immediately. A relativistic expression should approach established Newtonian mechanics where <i>u/c</i> is small.</p>",
   "other": {
    "B": "<p><i>mc<sup>2</sup></i> is an energy, not momentum.</p>",
-   "C": "<p><i>(1)/(2)mu<sup>2</sup></i> is Newtonian kinetic energy.</p>",
+   "C": "<p><span class=\"fl-inline\">\\tfrac12mu^2</span> is Newtonian kinetic energy.</p>",
    "D": "<p>This uses <i>γ<sup>2</sup></i> rather than <i>γ</i> and is not the low-speed limit.</p>"
   }
  },
@@ -222,7 +222,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-23": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Kinetic energy is total energy minus rest energy: <i>K=γ mc<sup>2</sup>-mc<sup>2</sup>=(γ-1)mc<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> At low speed, expanding <i>γ</i> makes <i>K</i> approach <i>(1)/(2)mv<sup>2</sup></i>, providing a decisive reasonableness check.</p>",
+  "why": "<p>Kinetic energy is total energy minus rest energy: <i>K=γ mc<sup>2</sup>-mc<sup>2</sup>=(γ-1)mc<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> At low speed, expanding <i>γ</i> makes <i>K</i> approach <span class=\"fl-inline\">\\tfrac12mv^2</span>, providing a decisive reasonableness check.</p>",
   "other": {
    "B": "<p>This is total energy and remains <i>mc<sup>2</sup></i> even at rest.</p>",
    "C": "<p><i>pc</i> equals energy only for a massless particle.</p>",

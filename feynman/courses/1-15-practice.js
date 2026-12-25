@@ -320,7 +320,7 @@ Feynman.add('1-15', 'practice', {
     "<i>E=γ mc<sup>2</sup></i>",
     "<i>E=(γ-1)mc<sup>2</sup></i>",
     "<i>E=pc</i> for a massive particle at rest",
-    "<i>E=(1)/(2)mv<sup>2</sup></i> at all speeds"
+    "<span class=\"fl-inline\">E=\\tfrac12mv^2</span> at all speeds"
    ],
    "section": "8"
   },

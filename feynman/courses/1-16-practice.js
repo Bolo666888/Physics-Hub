@@ -199,7 +199,7 @@ Feynman.add('1-16', 'practice', {
    "choices": [
     "<b><i>p</i></b><i>≈ m</i><b><i>u</i></b>",
     "<b><i>p</i></b><i>≈ mc<sup>2</sup></i>",
-    "<b><i>p</i></b><i>≈ (1)/(2)m u<sup>2</sup></i>",
+    "<span class=\"fl-inline\">\\mathbf p\\simeq\\tfrac12mu^2</span>",
     "<b><i>p</i></b><i>≈ m</i><b><i>u</i></b><i>/(1-u<sup>2</sup>/c<sup>2</sup>)</i>"
    ],
    "section": "4"
@@ -257,7 +257,7 @@ Feynman.add('1-16', 'practice', {
    "page": 8,
    "prompt": "<p>Starting with <i>dE=</i><b><i>v</i></b><i>· d</i><b><i>p</i></b> and <b><i>p</i></b><i>=γ m</i><b><i>v</i></b>, what total energy results when <i>E(0)=mc<sup>2</sup></i>?</p>",
    "choices": [
-    "<i>E=(1)/(2)mv<sup>2</sup></i>",
+    "<span class=\"fl-inline\">E=\\tfrac12mv^2</span>",
     "<i>E=γ mc<sup>2</sup></i>",
     "<i>E=γ mv<sup>2</sup></i>",
     "<i>E=pc</i> for every massive particle"
@@ -279,12 +279,12 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>What is the first correction beyond <i>(1)/(2)mv<sup>2</sup></i> in the low-speed expansion of kinetic energy?</p>",
+   "prompt": "<p>What is the first correction beyond <span class=\"fl-inline\">\\tfrac12mv^2</span> in the low-speed expansion of kinetic energy?</p>",
    "choices": [
-    "<i>(1)/(2)mv<sup>4</sup>/c<sup>2</sup></i>",
-    "<i>(3)/(8)mv<sup>4</sup>/c<sup>2</sup></i>",
+    "<span class=\"fl-inline\">\\tfrac12mv^4/c^2</span>",
+    "<span class=\"fl-inline\">\\tfrac38mv^4/c^2</span>",
     "<i>mv<sup>3</sup>/c</i>",
-    "<i>-(1)/(8)mv<sup>4</sup>/c<sup>2</sup></i>"
+    "<span class=\"fl-inline\">-\\tfrac18mv^4/c^2</span>"
    ],
    "section": "5"
   },

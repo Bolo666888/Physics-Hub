@@ -55,7 +55,7 @@ Feynman.add('1-14', 'answers', {
   "why": "<p>From work-energy,</p><span class=\"fl-display\">36.0\\,\\mathrm{J}=\\Delta K=\\frac12 (2.00\\,\\mathrm{kg})v_f^2</span><p>so <i>v<sub>f</sub><sup>2</sup>=36.0 m<sup>2</sup> s<sup>−2</sup></i> and <i>v<sub>f</sub>=6.00 m s<sup>−1</sup></i>. The positive work produces a physically sensible speed increase from rest.</p>",
   "other": {
    "B": "<p><i>3.00 m s<sup>−1</sup></i> follows from dividing <i>36</i> by <i>2m</i> without taking the correct kinetic-energy relationship.</p>",
-   "C": "<p><i>4.24 m s<sup>−1</sup></i> would result from treating <i>36=(1)/(2)(4)v<sup>2</sup></i>, effectively doubling the stated mass.</p>",
+   "C": "<p><i>4.24 m s<sup>−1</sup></i> would result from treating <span class=\"fl-inline\">36=\\tfrac12(4)v^2</span>, effectively doubling the stated mass.</p>",
    "D": "<p><i>18.0 m s<sup>−1</sup></i> is <i>W/m</i>, which has units of speed squared, not speed.</p>"
   }
  },
@@ -145,7 +145,7 @@ Feynman.add('1-14', 'answers', {
   "why": "<p>A force perpendicular to velocity can rotate the momentum vector while doing zero work. Uniform circular motion is the standard illustration.</p>",
   "other": {
    "A": "<p>Perpendicularity at every instant makes this force's power <b><i>F</i></b><i>·</i><b><i>v</i></b> zero throughout. It therefore contributes no kinetic-energy change; if it is the only force doing work, <i>K</i> remains constant.</p>",
-   "B": "<p>For fixed mass, <i>K=(1)/(2)mv<sup>2</sup></i>. Since this force has zero instantaneous power throughout, it can redirect velocity but cannot change the numerical value of <i>v<sup>2</sup></i>.</p>",
+   "B": "<p>For fixed mass, <span class=\"fl-inline\">K=\\tfrac12mv^2</span>. Since this force has zero instantaneous power throughout, it can redirect velocity but cannot change the numerical value of <i>v<sup>2</sup></i>.</p>",
    "C": "<p>A physical force does not alter the theorem. The theorem continues to relate total work to kinetic-energy change.</p>"
   }
  },
@@ -164,7 +164,7 @@ Feynman.add('1-14', 'answers', {
   "page": 8,
   "why": "<p>Kinetic friction lies opposite the tangential sliding direction, so <b><i>f</i></b><i><sub>k</sub>· d</i><b><i>r</i></b><i>&lt;0</i>. Its accumulated work usually depends on path length, unlike the ideal normal force's zero work.</p>",
   "other": {
-   "A": "<p>Kinetic energy remains well-defined as <i>(1)/(2)mv<sup>2</sup></i>. Friction changes it through work; it does not invalidate the quantity.</p>",
+   "A": "<p>Kinetic energy remains well-defined as <span class=\"fl-inline\">\\tfrac12mv^2</span>. Friction changes it through work; it does not invalidate the quantity.</p>",
    "B": "<p>Gravity remains conservative whether the track is smooth or rough.</p>",
    "D": "<p>On a curved or inclined track, normal force generally differs from weight and can vary with speed.</p>"
   }
@@ -485,7 +485,7 @@ Feynman.add('1-14', 'answers', {
   "why": "<p>A cross product <b><i>v</i></b><i>×</i><b><i>B</i></b> is perpendicular to <b><i>v</i></b>. Hence</p><span class=\"fl-display\">P_B=(q\\mathbf v\\times \\mathbf B)\\cdot \\mathbf v=0</span><p>The force can bend the trajectory while keeping speed and kinetic energy constant.</p>",
   "other": {
    "B": "<p>Magnetic field is a vector. In general electromagnetic descriptions it is associated with a vector potential, but that is not the zero-work reason.</p>",
-   "C": "<p>A charged particle has ordinary kinetic energy <i>(1)/(2)mv<sup>2</sup></i>; magnetic deflection leaves it unchanged.</p>",
+   "C": "<p>A charged particle has ordinary kinetic energy <span class=\"fl-inline\">\\tfrac12mv^2</span>; magnetic deflection leaves it unchanged.</p>",
    "D": "<p>Magnetic force is nonzero whenever <i>q</i>, the perpendicular velocity component, and <i>B</i> are nonzero.</p>"
   }
  },

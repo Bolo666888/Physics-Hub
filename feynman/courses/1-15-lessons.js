@@ -235,7 +235,7 @@ Feynman.add('1-15', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>An electron accelerated from rest through <i>1.00 MV</i> gains <i>K=1.00 MeV</i>. Its rest energy is <i>m<sub>e</sub>c<sup>2</sup>=0.511 MeV</i>, so</p><span class=\"fl-display\">\\gamma=1+\\frac K{m_ec^2}=1+\\frac{1.00}{0.511}\\approx2.957</span><p>Then</p><span class=\"fl-display\">\\beta=\\sqrt{1-\\frac1{\\gamma^2}}\\approx0.941</span><p>Thus <i>v≈0.941c</i>, not the superluminal value a naive classical equation <i>K=(1)/(2)mv<sup>2</sup></i> would produce.</p><p><b>Reasonableness check.</b> A kinetic energy comparable to or larger than rest energy is relativistic, so the result should be a substantial fraction of <i>c</i>, but still below <i>c</i>.</p>",
+    "body": "<p>An electron accelerated from rest through <i>1.00 MV</i> gains <i>K=1.00 MeV</i>. Its rest energy is <i>m<sub>e</sub>c<sup>2</sup>=0.511 MeV</i>, so</p><span class=\"fl-display\">\\gamma=1+\\frac K{m_ec^2}=1+\\frac{1.00}{0.511}\\approx2.957</span><p>Then</p><span class=\"fl-display\">\\beta=\\sqrt{1-\\frac1{\\gamma^2}}\\approx0.941</span><p>Thus <i>v≈0.941c</i>, not the superluminal value a naive classical equation <span class=\"fl-inline\">K=\\tfrac12mv^2</span> would produce.</p><p><b>Reasonableness check.</b> A kinetic energy comparable to or larger than rest energy is relativistic, so the result should be a substantial fraction of <i>c</i>, but still below <i>c</i>.</p>",
     "heading": "Worked Example 12 - Electron accelerated through a potential",
     "kind": "example"
    },
