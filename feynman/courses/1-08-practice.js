@@ -130,7 +130,8 @@ Feynman.add('1-08', 'practice', {
     "<i>144.0 ft s<sup>−1</sup></i>",
     "<i>176.0 ft s<sup>−1</sup></i>",
     "<i>160.0 ft s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -350,7 +351,8 @@ Feynman.add('1-08', 'practice', {
     "<i>a<sub>x</sub>=x/t<sup>2</sup></i>",
     "<i>a<sub>x</sub>=dx/dt</i>",
     "<i>a<sub>x</sub>=∫ v<sub>x</sub> dt</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
@@ -438,7 +440,8 @@ Feynman.add('1-08', 'practice', {
     "<i>dv/dt=|</i><b><i>a</i></b><i>|</i> in every motion",
     "<i>dv/dt=v<sup>2</sup>/R</i> in every motion",
     "<i>dv/dt=</i><b><i>v</i></b><i>×</i><b><i>a</i></b>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
@@ -526,7 +529,8 @@ Feynman.add('1-08', 'practice', {
     "Distance traveled",
     "Displacement",
     "Change in velocity"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
@@ -537,7 +541,8 @@ Feynman.add('1-08', 'practice', {
     "Acceleration cannot be integrated.",
     "Two integrations introduce constants fixed by initial velocity and position.",
     "Acceleration has no direction."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
@@ -548,7 +553,8 @@ Feynman.add('1-08', 'practice', {
     "Differentiation gives only averages, while integration gives only instantaneous values.",
     "Position, velocity, and acceleration are interchangeable names for the same graph.",
     "Multi-dimensional motion cannot be analyzed with one-dimensional calculus."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",

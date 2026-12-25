@@ -112,7 +112,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-12": {
   "answer": "A",
   "page": 6,
-  "why": "<span class=\"fl-display\">\\frac{16(5.1)^2-16(5.0)^2}{0.10}=\\frac{416.16-400}{0.10}=161.6\\,\\mathrm{ft/s}</span><p>The forward estimate is slightly high because velocity is increasing.</p>",
+  "why": "<p>A forward difference uses the positions at <span class=\"fl-inline\">5.0</span> and <span class=\"fl-inline\">5.1</span> seconds. Divide the change in position by the elapsed <span class=\"fl-inline\">0.10\\,\\mathrm s</span>.</p><span class=\"fl-display\">\\frac{16(5.1)^2-16(5.0)^2}{0.10}=\\frac{416.16-400}{0.10}=161.6\\,\\mathrm{ft/s}</span><p>The instantaneous value is <span class=\"fl-inline\">32(5)=160\\,\\mathrm{ft/s}</span>. The estimate is slightly higher because velocity increases over the sampling interval.</p>",
   "other": {
    "B": "<p><i>144.0 ft s<sup>−1</sup></i> is the average over <i>4</i> to <i>5 s</i>, not the requested forward interval.</p>",
    "C": "<p><i>176.0</i> results from an incorrect expansion or interval.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Acceleration is the time derivative of velocity and therefore the second derivative of position: <i>a<sub>x</sub>=dv<sub>x</sub>/dt=d<sup>2</sup>x/dt<sup>2</sup></i>.</p>",
+  "why": "<p>Velocity measures how position changes with time. Taking one more derivative measures how that signed velocity changes.</p><span class=\"fl-display\">a_x=\\frac{dv_x}{dt}=\\frac{d^2x}{dt^2}.</span><p>For <span class=\"fl-inline\">x=ut</span> with constant <span class=\"fl-inline\">u</span>, the acceleration is zero even though <span class=\"fl-inline\">x/t^2</span> can be nonzero.</p>",
   "other": {
    "B": "<p><i>x/t<sup>2</sup></i> equals acceleration only in special origin and initial-condition cases, and may miss factors such as <i>2</i>. It is not the definition.</p>",
    "C": "<p><i>dx/dt</i> is velocity.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Differentiating <i>v=√(</i><b><i>v</i></b><i>·</i><b><i>v</i></b><i>)</i> yields</p><span class=\"fl-display\">\\frac{dv}{dt}=\\frac{\\mathbf v\\cdot\\mathbf a}v</span><p>The dot product selects tangential acceleration.</p>",
+  "why": "<p>Start with <span class=\"fl-inline\">v^2=\\mathbf v\\cdot\\mathbf v</span>. The product rule gives <span class=\"fl-inline\">2v\\,dv/dt=2\\mathbf v\\cdot\\mathbf a</span>. Since the speed is positive, divide both sides by <span class=\"fl-inline\">2v</span>.</p><span class=\"fl-display\">\\frac{dv}{dt}=\\frac{\\mathbf v\\cdot\\mathbf a}v</span><p>The dot product selects the tangential component of acceleration. Purely perpendicular acceleration changes direction while the speed stays constant.</p>",
   "other": {
    "B": "<p>Only the acceleration component parallel to velocity changes speed; perpendicular acceleration can turn the velocity with no speed change.</p>",
    "C": "<p><i>v<sup>2</sup>/R</i> is normal acceleration for curved motion, not the general rate of change of speed.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-48": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Since <i>a=dv/dt</i>,</p><span class=\"fl-display\">v(t_1)-v(t_0)=\\int_{t_0}^{t_1}a(t)\\,dt</span><p>Negative area reduces the signed velocity.</p>",
+  "why": "<p>Over a small time interval the velocity changes by approximately <span class=\"fl-inline\">a(t)\\,\\Delta t</span>. Summing these signed contributions and taking the limit gives</p><span class=\"fl-display\">v(t_1)-v(t_0)=\\int_{t_0}^{t_1}a(t)\\,dt</span><p>Negative area reduces the signed velocity. Equal positive and negative areas restore the initial velocity even if the position has changed.</p>",
   "other": {
    "A": "<p>Final position requires an initial position and integration of velocity; acceleration generally must be integrated twice with two initial conditions.</p>",
    "B": "<p>Distance requires integrating speed, not acceleration.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-49": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Integrating acceleration once yields velocity plus a constant fixed by <i>v<sub>0</sub></i>. Integrating again yields position plus another constant fixed by <i>x<sub>0</sub></i>. Without both, infinitely many trajectories share the same acceleration.</p>",
+  "why": "<p>Two position functions that differ by <span class=\"fl-inline\">A+Bt</span> have exactly the same acceleration because both extra terms vanish on taking the second derivative.</p><span class=\"fl-display\">x_2(t)=x_1(t)+A+Bt</span><span class=\"fl-display\">v_2(t)=v_1(t)+B.</span><p>At <span class=\"fl-inline\">t=0</span>, the starting position fixes the offset <span class=\"fl-inline\">A</span> and the starting velocity fixes <span class=\"fl-inline\">B</span>. Both are needed to choose one trajectory.</p>",
   "other": {
    "A": "<p>Their graphs are linked by second derivative, not identical shape in general.</p>",
    "B": "<p>Acceleration can be integrated analytically or numerically.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-50": {
   "answer": "A",
   "page": 16,
-  "why": "<p>This accurately summarizes the structure: derivatives map position to velocity to acceleration; integrals reverse the chain with initial conditions; vector components extend the definitions to motion in planes and space.</p>",
+  "why": "<p>For each coordinate the local slope gives velocity, and the slope of velocity gives acceleration. The reverse calculation adds up changes and fixes the starting values.</p><span class=\"fl-display\">v_x(t)=v_x(0)+\\int_0^t a_x(u)\\,du</span><span class=\"fl-display\">x(t)=x(0)+\\int_0^t v_x(u)\\,du.</span><p>Repeat for the other coordinates using the same time to recover the trajectory.</p>",
   "other": {
    "B": "<p>The statement reverses local and accumulated roles: derivatives give instantaneous rates, while integrals accumulate across intervals.</p>",
    "C": "<p>The quantities occupy different derivative levels and their graphs have different units and meanings.</p>",
