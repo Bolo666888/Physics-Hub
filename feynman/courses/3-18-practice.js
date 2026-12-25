@@ -126,8 +126,8 @@ Feynman.add('3-18', 'practice', {
    "page": 6,
    "prompt": "<p>Which special Wigner coefficient equals a Legendre polynomial?</p>",
    "choices": [
-    "<i>d<sup>j</sup><sub>00</sub>(θ)=P<sub>j</sub>(cosθ)</i>.",
-    "<i>d<sup>j</sup><sub>jj</sub>=P<sub>0</sub></i> for every <i>j</i>.",
+    "<span class=\"fl-inline\">d^{j}_{00}</span><i>(θ)=P<sub>j</sub>(cosθ)</i>.",
+    "<span class=\"fl-inline\">d^{j}_{jj}</span><i>=P<sub>0</sub></i> for every <i>j</i>.",
     "Every coefficient equals the same polynomial.",
     "Only half-integer <i>m=0</i> coefficients."
    ]
@@ -150,7 +150,7 @@ Feynman.add('3-18', 'practice', {
    "choices": [
     "<i>[P<sub>j</sub>(cosθ)]<sup>2</sup></i>, which treats the photon as helicity zero.",
     "<i>P<sub>j</sub>(cosθ)</i> without squaring.",
-    "<i>|d<sup>j</sup><sub>1,0</sub>|<sup>2</sup>+|d<sup>j</sup> <sub>-1,0</sub>|<sup>2</sup>=(2(1-x<sup>2</sup>))/(j(j+1))[P'<sub>j</sub>(x)]<sup>2</sup></i>, with <i>x=cosθ</i>, up to scale.",
+    "<i>|</i><span class=\"fl-inline\">d^{j}_{1,0}</span><i>|<sup>2</sup>+|d<sup>j</sup> <sub>-1,0</sub>|<sup>2</sup>=(2(1-x<sup>2</sup>))/(j(j+1))[P'<sub>j</sub>(x)]<sup>2</sup></i>, with <i>x=cosθ</i>, up to scale.",
     "A constant for every nonzero <i>j</i>."
    ]
   },
@@ -602,7 +602,7 @@ Feynman.add('3-18', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Wigner formula audit",
-   "prompt": "<p>A general <i>d<sup>j</sup><sub>m'm</sub>(θ)</i> coefficient is to be evaluated in the chapter's declared spinor convention.</p><p><b>(a) (3 points)</b> State every factorial argument and the allowed <i>t</i> range.</p><p><b>(b) (3 points)</b> Identify the sign and both half-angle exponents.</p><p><b>(c) (3 points)</b> Give identity and normalization checks.</p><p><b>(d) (3 points)</b> Reduce the zero-to-zero case.</p>"
+   "prompt": "<p>A general <span class=\"fl-inline\">d^{j}_{m'm}</span><i>(θ)</i> coefficient is to be evaluated in the chapter's declared spinor convention.</p><p><b>(a) (3 points)</b> State every factorial argument and the allowed <i>t</i> range.</p><p><b>(b) (3 points)</b> Identify the sign and both half-angle exponents.</p><p><b>(c) (3 points)</b> Give identity and normalization checks.</p><p><b>(d) (3 points)</b> Reduce the zero-to-zero case.</p>"
   },
   {
    "id": "FRQ-10",

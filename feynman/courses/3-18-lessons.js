@@ -158,11 +158,11 @@ Feynman.add('3-18', 'lessons', [
     "body": "<p>How can a finite rotation amplitude be computed for arbitrary <i>j,m,m'</i>?</p>"
    },
    {
-    "body": "<p>Represent rotations by Wigner small-<i>d</i> coefficients in the convention <i>d<sup>j</sup><sub>m'm</sub>(θ)=</i>⟨ <i>j,m'|R<sub>y</sub>(θ)|j,m</i>⟩, with <i>R<sub>y</sub>|+</i>⟩<i>=c|+</i>⟩<i>-s|-</i>⟩, <i>R<sub>y</sub>|-</i>⟩<i>=s|+</i>⟩<i>+c|-</i>⟩, <i>c=cos(θ/2)</i>, and <i>s=sin(θ/2)</i>. The allowed total <i>j</i> stays fixed while the magnetic label mixes.</p><span class=\"fl-display\">d^j_{m',m}(\\theta)=N_m N_{m'}\\sum_t\\frac{(-1)^t c^{2j+m-m'-2t}s^{m'-m+2t}}{D_t},</span><span class=\"fl-display\">N_q=\\sqrt{(j+q)!(j-q)!},\\quad D_t=(j+m-t)!\\,t!\\allowbreak\\,(m'-m+t)!\\,(j-m'-t)!</span>",
+    "body": "<p>Represent rotations by Wigner small-<i>d</i> coefficients in the convention <span class=\"fl-inline\">d^{j}_{m'm}</span><i>(θ)=</i>⟨ <i>j,m'|R<sub>y</sub>(θ)|j,m</i>⟩, with <i>R<sub>y</sub>|+</i>⟩<i>=c|+</i>⟩<i>-s|-</i>⟩, <i>R<sub>y</sub>|-</i>⟩<i>=s|+</i>⟩<i>+c|-</i>⟩, <i>c=cos(θ/2)</i>, and <i>s=sin(θ/2)</i>. The allowed total <i>j</i> stays fixed while the magnetic label mixes.</p><span class=\"fl-display\">d^j_{m',m}(\\theta)=N_m N_{m'}\\sum_t\\frac{(-1)^t c^{2j+m-m'-2t}s^{m'-m+2t}}{D_t},</span><span class=\"fl-display\">N_q=\\sqrt{(j+q)!(j-q)!},\\quad D_t=(j+m-t)!\\,t!\\allowbreak\\,(m'-m+t)!\\,(j-m'-t)!</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>The sum runs over integers <i>max(0,m-m')≤ t≤min(j+m,j-m')</i>, exactly the values for which all four denominator factorial arguments are nonnegative. The displayed sign <i>(-1)<sup>t</sup></i> follows from the declared spinor convention; changing basis phases can move signs but cannot change probabilities. Substituting <i>j=1/2,m=1/2,m'=-1/2</i> gives <i>-s</i>, which audits the sign against the defining spinor rotation. For integer <i>j</i> and <i>m=m'=0</i>, the sum reduces to <i>d<sup>j</sup><sub>00</sub>(θ)=P<sub>j</sub>(cosθ)</i>. A <i>z</i> rotation remains diagonal: <i>R<sub>z</sub>(φ)|j,m</i>⟩<i>=e<sup>imφ</sup>|j,m</i>⟩.</p>",
+    "body": "<p>The sum runs over integers <i>max(0,m-m')≤ t≤min(j+m,j-m')</i>, exactly the values for which all four denominator factorial arguments are nonnegative. The displayed sign <i>(-1)<sup>t</sup></i> follows from the declared spinor convention; changing basis phases can move signs but cannot change probabilities. Substituting <i>j=1/2,m=1/2,m'=-1/2</i> gives <i>-s</i>, which audits the sign against the defining spinor rotation. For integer <i>j</i> and <i>m=m'=0</i>, the sum reduces to <span class=\"fl-inline\">d^{j}_{00}</span><i>(θ)=P<sub>j</sub>(cosθ)</i>. A <i>z</i> rotation remains diagonal: <i>R<sub>z</sub>(φ)|j,m</i>⟩<i>=e<sup>imφ</sup>|j,m</i>⟩.</p>",
     "heading": "Derivation"
    },
    {
@@ -208,11 +208,11 @@ Feynman.add('3-18', 'lessons', [
     "body": "<p>How can a gamma-ray angular distribution reveal an aligned nucleus's spin?</p>"
    },
    {
-    "body": "<p>Prepare an excited nucleus with integer <i>j≥1</i> in <i>m=0</i> relative to an alignment axis and observe a pure order-<i>j</i> gamma transition to a <i>j<sub>f</sub>=0</i> daughter. A real photon has only helicities <i>λ=+1,-1</i>, so the directional amplitudes are proportional to <i>d<sup>j</sup><sub>λ,0</sub>(θ)</i>; there is no longitudinal <i>λ=0</i> photon channel.</p><span class=\"fl-display\">I_\\gamma (\\theta )\\propto|d^j_{1,0}(\\theta )|^2+|d^j_{-1,0}(\\theta )|^2=\\frac{2(1-x^2)}{j(j+1)}[P'_j(x)]^2,\\quad x=\\cos \\theta</span>",
+    "body": "<p>Prepare an excited nucleus with integer <i>j≥1</i> in <i>m=0</i> relative to an alignment axis and observe a pure order-<i>j</i> gamma transition to a <i>j<sub>f</sub>=0</i> daughter. A real photon has only helicities <i>λ=+1,-1</i>, so the directional amplitudes are proportional to <span class=\"fl-inline\">d^{j}_{\\lambda,0}</span><i>(θ)</i>; there is no longitudinal <i>λ=0</i> photon channel.</p><span class=\"fl-display\">I_\\gamma (\\theta )\\propto|d^j_{1,0}(\\theta )|^2+|d^j_{-1,0}(\\theta )|^2=\\frac{2(1-x^2)}{j(j+1)}[P'_j(x)]^2,\\quad x=\\cos \\theta</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Rotate the initial <i>|j,0</i>⟩ state into the photon-axis basis and retain only the two transverse helicities. The associated-Legendre identity gives <i>|d<sup>j</sup><sub>±1,0</sub>|<sup>2</sup>=(1-x<sup>2</sup>)[P'<sub>j</sub>(x)]<sup>2</sup>/[j(j+1)]</i>; summing the two orthogonal helicity records produces the displayed rate. For <i>j=1</i>, it is proportional to <i>sin<sup>2</sup>θ</i>. For <i>j=2</i>, since <i>P'<sub>2</sub>(x)=3x</i>, it is proportional to <i>sin<sup>2</sup>θcos<sup>2</sup>θ</i>. Zeros and lobes therefore supply spin-sensitive signatures, but they are not the zeros and lobes of <i>[P<sub>j</sub>]<sup>2</sup></i>.</p>",
+    "body": "<p>Rotate the initial <i>|j,0</i>⟩ state into the photon-axis basis and retain only the two transverse helicities. The associated-Legendre identity gives <i>|</i><span class=\"fl-inline\">d^{j}_{\\pm1,0}</span><i>|<sup>2</sup>=(1-x<sup>2</sup>)[P'<sub>j</sub>(x)]<sup>2</sup>/[j(j+1)]</i>; summing the two orthogonal helicity records produces the displayed rate. For <i>j=1</i>, it is proportional to <i>sin<sup>2</sup>θ</i>. For <i>j=2</i>, since <i>P'<sub>2</sub>(x)=3x</i>, it is proportional to <i>sin<sup>2</sup>θcos<sup>2</sup>θ</i>. Zeros and lobes therefore supply spin-sensitive signatures, but they are not the zeros and lobes of <i>[P<sub>j</sub>]<sup>2</sup></i>.</p>",
     "heading": "Derivation"
    },
    {
@@ -228,12 +228,12 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "body": "<p>The zero-to-zero coefficient <i>d<sup>j</sup><sub>00</sub>=P<sub>j</sub></i> would describe a scalar <i>m'=0</i> channel; substituting it for a gamma ray invents a forbidden longitudinal photon polarization.</p>",
+    "body": "<p>The zero-to-zero coefficient <span class=\"fl-inline\">d^{j}_{00}</span><i>=P<sub>j</sub></i> would describe a scalar <i>m'=0</i> channel; substituting it for a gamma ray invents a forbidden longitudinal photon polarization.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p>Fit corrected angular counts to helicity-summed <i>|d<sup>j</sup><sub>1,0</sub>|<sup>2</sup>+|d<sup>j</sup><sub>-1,0</sub>|<sup>2</sup></i> forms, then test robustness to alignment and multipole mixing.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-10-20.webp\" alt=\"Nuclear Spin Legendre · cos angle · count rate · spin 1 spin 2 · squared Legendre patterns distinguish candidate nuclear spins from angular counts\"></button><figcaption>Helicity-summed gamma angular patterns, with transverse-photon nodes for several candidate nuclear spins.</figcaption></figure>",
+    "body": "<p>Fit corrected angular counts to helicity-summed <i>|</i><span class=\"fl-inline\">d^{j}_{1,0}</span><i>|<sup>2</sup>+|</i><span class=\"fl-inline\">d^{j}_{-1,0}</span><i>|<sup>2</sup></i> forms, then test robustness to alignment and multipole mixing.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-10-20.webp\" alt=\"Nuclear Spin Legendre · cos angle · count rate · spin 1 spin 2 · squared Legendre patterns distinguish candidate nuclear spins from angular counts\"></button><figcaption>Helicity-summed gamma angular patterns, with transverse-photon nodes for several candidate nuclear spins.</figcaption></figure>",
     "heading": "Applications"
    },
    {
@@ -312,7 +312,7 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>There are <i>N<sub>r,s</sub>=(2j)!/(r!s!)</i> distinct placements. Rotate each plus spinor as <i>c|+</i>⟩<i>-s<sub>θ</sub>|-</i>⟩ and each minus spinor as <i>s<sub>θ</sub>|+</i>⟩<i>+c|-</i>⟩, where <i>c=cos(θ/2)</i> and <i>s<sub>θ</sub>=sin(θ/2)</i> with convention signs. Expand the product, collect terms with <i>r'=j+m'</i> plus factors, count which original plus and minus factors flipped, and divide by the initial and final symmetric-state normalizations. The allowed flip count produces exactly the finite factorial sum and half-angle powers of <i>d<sup>j</sup><sub>m'm</sub></i>.</p>",
+    "body": "<p>There are <i>N<sub>r,s</sub>=(2j)!/(r!s!)</i> distinct placements. Rotate each plus spinor as <i>c|+</i>⟩<i>-s<sub>θ</sub>|-</i>⟩ and each minus spinor as <i>s<sub>θ</sub>|+</i>⟩<i>+c|-</i>⟩, where <i>c=cos(θ/2)</i> and <i>s<sub>θ</sub>=sin(θ/2)</i> with convention signs. Expand the product, collect terms with <i>r'=j+m'</i> plus factors, count which original plus and minus factors flipped, and divide by the initial and final symmetric-state normalizations. The allowed flip count produces exactly the finite factorial sum and half-angle powers of <span class=\"fl-inline\">d^{j}_{m'm}</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -482,7 +482,7 @@ Feynman.add('3-18', 'lessons', [
     "body": "<p><b>Question.</b> Why is the gamma pattern not <i>[P<sub>j</sub>]<sup>2</sup></i>?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> A real photon has helicity <i>±1</i>, so one sums <i>|d<sup>j</sup><sub>1,0</sub>|<sup>2</sup>+|d<sup>j</sup><sub>-1,0</sub>|<sup>2</sup></i>; <i>d<sup>j</sup><sub>00</sub>=P<sub>j</sub></i> is a nonexistent longitudinal channel here.</p>"
+    "answer": "<p><b>Answer.</b> A real photon has helicity <i>±1</i>, so one sums <i>|</i><span class=\"fl-inline\">d^{j}_{1,0}</span><i>|<sup>2</sup>+|</i><span class=\"fl-inline\">d^{j}_{-1,0}</span><i>|<sup>2</sup></i>; <span class=\"fl-inline\">d^{j}_{00}</span><i>=P<sub>j</sub></i> is a nonexistent longitudinal channel here.</p>"
    },
    {
     "body": "<p><b>Question.</b> What adds directly when angular momenta are composed?</p>",
@@ -510,12 +510,12 @@ Feynman.add('3-18', 'lessons', [
   "page": 25,
   "groups": [
    {
-    "body": "<p>Do not add probabilities before combining coherent intermediate scattering routes, and do not add amplitudes across orthogonal detected photon polarizations. The positronium state is not a hidden classical choice between <i>RR</i> and <i>LL</i>; its relative phase controls linear correlations. Helicity is defined relative to each photon's own momentum. A rotation coefficient is an amplitude, but a real gamma ray requires the transverse <i>m'=±1</i> coefficients rather than <i>d<sup>j</sup><sub>00</sub></i>. Angular-momentum projections add directly, but magnitudes follow the triangle range and Clebsch-Gordan coefficients must be normalized. The symmetric spinor construction does not prove compositeness. Finally, one directional photon state has no definite parity; the inverted direction-helicity partner is part of the complete parity eigenstate.</p>",
+    "body": "<p>Do not add probabilities before combining coherent intermediate scattering routes, and do not add amplitudes across orthogonal detected photon polarizations. The positronium state is not a hidden classical choice between <i>RR</i> and <i>LL</i>; its relative phase controls linear correlations. Helicity is defined relative to each photon's own momentum. A rotation coefficient is an amplitude, but a real gamma ray requires the transverse <i>m'=±1</i> coefficients rather than <span class=\"fl-inline\">d^{j}_{00}</span>. Angular-momentum projections add directly, but magnitudes follow the triangle range and Clebsch-Gordan coefficients must be normalized. The symmetric spinor construction does not prove compositeness. Finally, one directional photon state has no definite parity; the inverted direction-helicity partner is part of the complete parity eigenstate.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p>Electric-dipole emission from <i>j=1,m=1</i> to <i>j=0</i> has helicity amplitudes proportional to <i>(1±cosθ)/2</i> and unobserved-polarization intensity <i>1+cos<sup>2</sup>θ</i>. Combining absorption and emission gives the polarization-dependent <i>cos<sup>2</sup>θ</i> light-scattering law. Singlet positronium decays into the entangled state <i>(|RR</i>⟩<i>-|LL</i>⟩<i>)/√(2)</i>; exchange and rotation forbid a triplet two-photon final state. Arbitrary-spin rotations use Wigner coefficients, with <i>d<sup>j</sup><sub>00</sub>=P<sub>j</sub>(cosθ)</i>. For an aligned <i>m=0</i> nucleus emitting a real gamma ray to spin zero, summing helicities gives <i>I<sub>γ</sub> ∝ 2(1-x<sup>2</sup>)[P'<sub>j</sub>(x)]<sup>2</sup>/[j(j+1)]</i>, not <i>[P<sub>j</sub>(x)]<sup>2</sup></i>. Coupling <i>j<sub>a</sub>,j<sub>b</sub></i> produces every <i>J</i> from the sum down to the absolute difference and normalized Clebsch-Gordan amplitudes. Symmetric spinors derive the general rotation formula, while complete counterpropagating photon combinations restore definite parity for electromagnetic selection rules.</p>",
+    "body": "<p>Electric-dipole emission from <i>j=1,m=1</i> to <i>j=0</i> has helicity amplitudes proportional to <i>(1±cosθ)/2</i> and unobserved-polarization intensity <i>1+cos<sup>2</sup>θ</i>. Combining absorption and emission gives the polarization-dependent <i>cos<sup>2</sup>θ</i> light-scattering law. Singlet positronium decays into the entangled state <i>(|RR</i>⟩<i>-|LL</i>⟩<i>)/√(2)</i>; exchange and rotation forbid a triplet two-photon final state. Arbitrary-spin rotations use Wigner coefficients, with <span class=\"fl-inline\">d^{j}_{00}</span><i>=P<sub>j</sub>(cosθ)</i>. For an aligned <i>m=0</i> nucleus emitting a real gamma ray to spin zero, summing helicities gives <i>I<sub>γ</sub> ∝ 2(1-x<sup>2</sup>)[P'<sub>j</sub>(x)]<sup>2</sup>/[j(j+1)]</i>, not <i>[P<sub>j</sub>(x)]<sup>2</sup></i>. Coupling <i>j<sub>a</sub>,j<sub>b</sub></i> produces every <i>J</i> from the sum down to the absolute difference and normalized Clebsch-Gordan amplitudes. Symmetric spinors derive the general rotation formula, while complete counterpropagating photon combinations restore definite parity for electromagnetic selection rules.</p>",
     "heading": "Chapter summary",
     "major": true
    },

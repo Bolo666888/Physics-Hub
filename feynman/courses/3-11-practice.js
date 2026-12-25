@@ -223,7 +223,7 @@ Feynman.add('3-11', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What is <i>P<sub>K̄</sub><sub>0</sub>(0)</i> for an initially pure <i>K<sup>0</sup></i>?</p>",
+   "prompt": "<p>What is <span class=\"fl-inline\">P_{\\bar K^0}</span><i>(0)</i> for an initially pure <i>K<sup>0</sup></i>?</p>",
    "choices": [
     "<i>0</i>",
     "<i>1</i>",
