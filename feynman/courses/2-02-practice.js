@@ -483,112 +483,122 @@ Feynman.add('2-02', 'practice', {
   {
    "id": "MCQ-41",
    "page": 15,
-   "prompt": "<p>Which statement most accurately applies <b>curl-curl identity</b> to a vector wave-equation derivation?</p>",
+   "prompt": "<p>A wave-equation derivation needs <span class=\"fl-inline\">\\nabla\\times(\\nabla\\times\\mathbf A)</span> for a smooth vector field. Which expression equals it?</p>",
    "choices": [
-    "Curl of curl always vanishes.",
-    "The Laplacian term has a positive sign in this convention.",
-    "Gradient of divergence is a scalar.",
-    "Curl of curl can be reorganized into gradient of divergence minus vector Laplacian."
-   ]
+    "<span class=\"fl-inline\">\\nabla^2\\mathbf A-\\nabla(\\nabla\\cdot\\mathbf A)</span>",
+    "<span class=\"fl-inline\">\\nabla(\\nabla\\cdot\\mathbf A)+\\nabla^2\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\nabla(\\nabla\\cdot\\mathbf A)</span>",
+    "<span class=\"fl-inline\">\\nabla(\\nabla\\cdot\\mathbf A)-\\nabla^2\\mathbf A</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-42",
    "page": 15,
-   "prompt": "<p>A student analyzes a divergence-free vector field and proposes: \"Curl of curl always vanishes.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student expects every divergence-free field to have vanishing curl of curl. For <span class=\"fl-inline\">\\mathbf A=(0,x^2,0)</span>, what is <span class=\"fl-inline\">\\nabla\\times(\\nabla\\times\\mathbf A)</span>?</p>",
    "choices": [
-    "Use Curl of curl can be reorganized into gradient of divergence minus vector Laplacian. Therefore, For divergence-free fields the expression reduces to <i>-</i> ∇ <i><sup>2</sup></i> <b><i>A</i></b>.",
-    "Accept the proposal because The Laplacian term has a positive sign in this convention.",
-    "Replace it with Gradient of divergence is a scalar.",
-    "No conclusion is possible even after using ∇ <i>×(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)=</i> ∇ <i>(</i> ∇ <i>·</i> <b><i>A</i></b> <i>)-</i> ∇ <i><sup>2</sup></i> <b><i>A</i></b> <i>.</i>"
-   ]
+    "<span class=\"fl-inline\">(0,-2,0)</span>",
+    "<span class=\"fl-inline\">(0,0,0)</span>",
+    "<span class=\"fl-inline\">(0,2,0)</span>",
+    "<span class=\"fl-inline\">(0,0,2x)</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-43",
    "page": 15,
-   "prompt": "<p>Which statement most accurately applies <b>product rule for divergence</b> to density-weighted flow <i>ρ</i> <b><i>v</i></b>?</p>",
+   "prompt": "<p>A density field <span class=\"fl-inline\">\\rho=\\rho_0+ax</span> is transported at uniform velocity <span class=\"fl-inline\">u\\hat{\\mathbf x}</span>. What is the local divergence of the mass flux <span class=\"fl-inline\">\\rho\\mathbf v</span>?</p>",
    "choices": [
-    "Only <i>f</i> is differentiated.",
-    "Both scalar variation and vector spreading contribute to the divergence of a product.",
-    "The correct operation is ∇ <i>f×</i> <b><i>A</i></b>.",
-    "The rule is valid only when (f) is constant."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">ua</span>",
+    "<span class=\"fl-inline\">u\\rho_0</span>",
+    "<span class=\"fl-inline\">u(\\rho_0+ax)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>A student analyzes a spatially varying conductivity times gradient and proposes: \"Only <i>f</i> is differentiated.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student differentiates only the conductivity in <span class=\"fl-inline\">\\partial_x(k\\,\\partial_xT)</span>. In scaled coordinates <span class=\"fl-inline\">k=1+x</span> and <span class=\"fl-inline\">T=x^2</span>. What is the full derivative?</p>",
    "choices": [
-    "Use Both scalar variation and vector spreading contribute to the divergence of a product. Therefore, Dropping either term changes conservation whenever (f) varies.",
-    "Accept the proposal because The correct operation is ∇ <i>f×</i> <b><i>A</i></b>.",
-    "Replace it with The rule is valid only when (f) is constant.",
-    "No conclusion is possible even after using ∇ <i>·(f</i> <b><i>A</i></b> <i>)=</i> ∇ <i>f·</i> <b><i>A</i></b> <i>+f</i> ∇ <i>·</i> <b><i>A</i></b> <i>.</i>"
-   ]
+    "<span class=\"fl-inline\">2+4x</span>",
+    "<span class=\"fl-inline\">2x</span>",
+    "<span class=\"fl-inline\">2+2x</span>",
+    "<span class=\"fl-inline\">2x+2x^2</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 16,
-   "prompt": "<p>Which statement most accurately applies <b>coordinate rotation</b> to gradient components reported in two rotated frames?</p>",
+   "prompt": "<p>Two observers use rotated orthonormal axes at the same point in a temperature field. Which comparison of their gradients is correct?</p>",
    "choices": [
-    "Every component remains numerically identical under rotation.",
-    "The geometric gradient is invariant while its components transform by projection onto the new basis.",
-    "A scalar field becomes a vector field in rotated axes.",
-    "Partial derivatives cannot form a vector because they depend on axes."
-   ]
+    "All three reported components must agree.",
+    "Components may differ but slopes along a fixed physical line agree.",
+    "The gradient magnitude changes whenever a component changes.",
+    "The direction of steepest increase rotates with the chosen axes."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-46",
    "page": 16,
-   "prompt": "<p>A student analyzes a scalar derivative along a new axis and proposes: \"Every component remains numerically identical under rotation.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student expects a gradient's first component to remain unchanged when the axes turn. If <span class=\"fl-inline\">\\nabla T=(3,4)</span>, what is its component along <span class=\"fl-inline\">\\hat{\\mathbf x}'=(1,1)/\\sqrt2</span>?</p>",
    "choices": [
-    "Use The geometric gradient is invariant while its components transform by projection onto the new basis. Therefore, Observers agree on directional changes when vectors and axes are transformed consistently.",
-    "Accept the proposal because A scalar field becomes a vector field in rotated axes.",
-    "Replace it with Partial derivatives cannot form a vector because they depend on axes.",
-    "No conclusion is possible even after using <i>∂ T/∂ x'=</i> ∇ <i>T·</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>'.</i>"
-   ]
+    "<span class=\"fl-inline\">7/\\sqrt2</span>",
+    "<span class=\"fl-inline\">3</span>",
+    "<span class=\"fl-inline\">7</span>",
+    "<span class=\"fl-inline\">1/\\sqrt2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-47",
    "page": 16,
-   "prompt": "<p>Which statement most accurately applies <b>curvilinear warning</b> to a radial field written in spherical components?</p>",
+   "prompt": "<p>For a spherical radial field <span class=\"fl-inline\">\\mathbf A=A_r(r)\\hat{\\mathbf r}</span> at <span class=\"fl-inline\">r&gt;0</span>, which expression accounts for the changing area of spheres in the divergence?</p>",
    "choices": [
-    "Use <i>∂<sub>r</sub>A<sub>r</sub></i> alone for spherical divergence.",
-    "Basis vectors are constant in spherical coordinates.",
-    "The Cartesian-looking component formulas need scale-factor and basis-variation corrections in curvilinear coordinates.",
-    "Coordinate corrections change physical predictions between observers."
-   ]
+    "<span class=\"fl-inline\">\\dfrac{dA_r}{dr}</span>",
+    "<span class=\"fl-inline\">\\dfrac{1}{r}\\dfrac{d(r A_r)}{dr}</span>",
+    "<span class=\"fl-inline\">\\dfrac{1}{r^2}\\dfrac{d(r^2 A_r)}{dr}</span>",
+    "<span class=\"fl-inline\">r^2\\dfrac{d(A_r/r^2)}{dr}</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 16,
-   "prompt": "<p>A student analyzes a velocity field in cylindrical coordinates and proposes: \"Use <i>∂<sub>r</sub>A<sub>r</sub></i> alone for spherical divergence.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student uses only the radial derivative of a constant outward speed <span class=\"fl-inline\">u</span>. Away from the axis or center, what are the divergences for cylindrical and spherical radial flow, respectively?</p>",
    "choices": [
-    "Use The Cartesian-looking component formulas need scale-factor and basis-variation corrections in curvilinear coordinates. Therefore, Transforming the full field to Cartesian or using the correct coordinate operator gives the same geometry.",
-    "Accept the proposal because Basis vectors are constant in spherical coordinates.",
-    "Replace it with Coordinate corrections change physical predictions between observers.",
-    "No conclusion is possible even after using ∇ <i>·(A<sub>r</sub>r̂)=r<sup>−2</sup>∂<sub>r</sub>(r<sup>2</sup>A<sub>r</sub>).</i>"
-   ]
+    "<span class=\"fl-inline\">u/r</span> and <span class=\"fl-inline\">2u/r</span>",
+    "<span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">2u/r</span> and <span class=\"fl-inline\">u/r</span>",
+    "<span class=\"fl-inline\">u/r</span> and <span class=\"fl-inline\">u/r</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
    "page": 17,
-   "prompt": "<p>Which statement most accurately applies <b>singularity and domain</b> to the radial field <i>r̂/r<sup>2</sup></i>?</p>",
+   "prompt": "<p>A radial field <span class=\"fl-inline\">\\mathbf A=\\hat{\\mathbf r}/r^2</span> is defined away from the origin. What is its net outward flux through a centered sphere of radius <span class=\"fl-inline\">R&gt;0</span>?</p>",
    "choices": [
-    "Zero divergence away from the origin proves zero flux through every sphere.",
-    "A pointwise derivative result away from a singularity cannot decide an integral enclosing the excluded source or hole.",
-    "The field is smooth at (r=0).",
-    "Integral and differential statements contradict each other."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">4\\pi</span>",
+    "<span class=\"fl-inline\">4\\pi/R^2</span>",
+    "<span class=\"fl-inline\">4\\pi R^2</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 17,
-   "prompt": "<p>A student analyzes a vortex field around an excluded axis and proposes: \"Zero divergence away from the origin proves zero flux through every sphere.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student studying vortices and singular radial fields claims that zero divergence away from an excluded source proves zero flux through every sphere. Which check is essential?</p>",
    "choices": [
-    "Use A pointwise derivative result away from a singularity cannot decide an integral enclosing the excluded source or hole. Therefore, The origin lies outside the domain of the ordinary derivative calculation and carries concentrated source information.",
-    "Accept the proposal because The field is smooth at (r=0).",
-    "Replace it with Integral and differential statements contradict each other.",
-    "No conclusion is possible even after using ∇ <i>·(r̂/r<sup>2</sup>)=0 for r&gt;0, ∮ r̂/r<sup>2</sup>· d</i> <b><i>a</i></b> <i>=4π.</i>"
-   ]
+    "Verify that the field is regular throughout the enclosed volume.",
+    "Verify only that the field is finite on the outer sphere.",
+    "Require the sphere to be centered on the source.",
+    "Replace outward flux by circulation around the equator."
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",

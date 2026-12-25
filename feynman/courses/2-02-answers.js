@@ -202,52 +202,52 @@ Feynman.add('2-02', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 30,
-  "why": "<p>For divergence-free fields the expression reduces to <i>-</i> ∇ <i><sup>2</sup></i> <b><i>A</i></b>.</p>"
+  "why": "<p>Expand just the <span class=\"fl-inline\">x</span> component. It contains <span class=\"fl-inline\">\\partial_x\\partial_y A_y+\\partial_x\\partial_z A_z</span> and the negative <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> curvatures of <span class=\"fl-inline\">A_x</span>. Add and subtract <span class=\"fl-inline\">\\partial_x^2 A_x</span> to form <span class=\"fl-inline\">\\partial_x(\\nabla\\cdot\\mathbf A)-\\nabla^2 A_x</span>. Cycling the coordinates gives the vector identity.</p>"
  },
  "MCQ-42": {
   "answer": "A",
   "page": 30,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>×(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)=</i> ∇ <i>(</i> ∇ <i>·</i> <b><i>A</i></b> <i>)-</i> ∇ <i><sup>2</sup></i> <b><i>A</i></b> <i>.</i> For divergence-free fields the expression reduces to <i>-</i> ∇ <i><sup>2</sup></i></p><p><b><i>A</i></b>. That chain distinguishes a definition from a convenient picture and preserves the relevant sign, orientation, or units. Its wording is also consistent with the chapter's operational meaning of curl-curl identity and with the dimensions or geometry encoded by ∇ <i>×(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)=</i> ∇ <i>(</i> ∇ <i>·</i> <b><i>A</i></b> <i>)-</i> ∇ <i><sup>2</sup></i> <b><i>A</i></b> <i>.</i></p>"
+  "why": "<p>When <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span> the curl of the curl is <span class=\"fl-inline\">-\\nabla^2\\mathbf A</span>. This field varies only along <span class=\"fl-inline\">x</span>, and <span class=\"fl-inline\">\\partial_x^2(x^2)=2</span>. Thus the result is a nonzero vector pointing along negative <span class=\"fl-inline\">y</span>.</p>"
  },
  "MCQ-43": {
   "answer": "B",
   "page": 31,
-  "why": "<p>Dropping either term changes conservation whenever (f) varies.</p>"
+  "why": "<p>Expand the divergence using the product rule. The velocity is constant, so the spreading term <span class=\"fl-inline\">\\rho\\nabla\\cdot\\mathbf v</span> is zero. The transport term <span class=\"fl-inline\">\\mathbf v\\cdot\\nabla\\rho</span> is <span class=\"fl-inline\">u a</span>. Equal volumes pass the two faces but can carry different masses.</p>"
  },
  "MCQ-44": {
   "answer": "A",
   "page": 31,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>·(f</i> <b><i>A</i></b> <i>)=</i> ∇ <i>f·</i> <b><i>A</i></b> <i>+f</i> ∇ <i>·</i> <b><i>A</i></b> <i>.</i> Dropping either term changes conservation whenever (f) varies.</p><p>Its wording is also consistent with the chapter's operational meaning of product rule for divergence and with the dimensions or geometry encoded by ∇ <i>·(f</i> <b><i>A</i></b> <i>)=</i> ∇ <i>f·</i> <b><i>A</i></b> <i>+f</i> ∇ <i>·</i> <b><i>A</i></b> <i>.</i></p>"
+  "why": "<p>The derivative acts on both factors in <span class=\"fl-inline\">k\\,dT/dx</span>. Here <span class=\"fl-inline\">k'=1</span>, <span class=\"fl-inline\">T'=2x</span> and <span class=\"fl-inline\">T''=2</span>. Therefore</p><span class=\"fl-display\">(kT')'=k'T'+kT''=2x+2(1+x).</span><p>Differentiating only the conductivity would leave out the curvature term.</p>"
  },
  "MCQ-45": {
   "answer": "B",
   "page": 32,
-  "why": "<p>Observers agree on directional changes when vectors and axes are transformed consistently.</p>"
+  "why": "<p>Components are projections on basis vectors. Rotating the basis changes those projections but preserves the vector length. If both the gradient and the chosen direction are expressed in the new basis, their dot product and the measured directional slope stay fixed.</p>"
  },
  "MCQ-46": {
   "answer": "A",
   "page": 33,
-  "why": "<p>The proposal is repaired by starting from <i>∂ T/∂ x'=</i> ∇ <i>T·</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>'.</i> Observers agree on directional changes when vectors and axes are transformed consistently.</p>"
+  "why": "<p>The new component is a directional derivative, so project <span class=\"fl-inline\">(3,4)</span> onto <span class=\"fl-inline\">(1,1)/\\sqrt2</span>. The projection is <span class=\"fl-inline\">(3+4)/\\sqrt2</span>. The gradient magnitude remains <span class=\"fl-inline\">5</span> and is slightly greater than this projection, as it must be.</p>"
  },
  "MCQ-47": {
   "answer": "C",
   "page": 33,
-  "why": "<p>Transforming the full field to Cartesian or using the correct coordinate operator gives the same geometry.</p>"
+  "why": "<p>The outward flux across a sphere is <span class=\"fl-inline\">4\\pi r^2 A_r</span>. Subtract the flux on the inner sphere of a thin shell and divide by its volume <span class=\"fl-inline\">4\\pi r^2\\,dr</span>. The area variation remains inside the derivative.</p>"
  },
  "MCQ-48": {
   "answer": "A",
   "page": 34,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>·(A<sub>r</sub>r̂)=r<sup>−2</sup>∂<sub>r</sub>(r<sup>2</sup>A<sub>r</sub>).</i> Transforming the full field to Cartesian or using the correct coordinate operator gives the same geometry.</p>"
+  "why": "<p>For constant radial component <span class=\"fl-inline\">u</span> the flux through the curved side of a cylinder grows as <span class=\"fl-inline\">2\\pi r L u</span>, and through a sphere as <span class=\"fl-inline\">4\\pi r^2u</span>. Differentiating and dividing by the corresponding area gives <span class=\"fl-inline\">u/r</span> and <span class=\"fl-inline\">2u/r</span>. The radial unit vectors vary from point to point.</p>"
  },
  "MCQ-49": {
   "answer": "B",
   "page": 35,
-  "why": "<p>The origin lies outside the domain of the ordinary derivative calculation and carries concentrated source information.</p>"
+  "why": "<p>For <span class=\"fl-inline\">r&gt;0</span>, <span class=\"fl-inline\">r^2 A_r=1</span>, so the ordinary divergence is zero. But on a centered sphere the normal component <span class=\"fl-inline\">1/r^2</span> multiplies area <span class=\"fl-inline\">4\\pi r^2</span>, giving <span class=\"fl-inline\">4\\pi</span>. The origin is excluded from the derivative calculation. A spherical shell with no origin has canceling inner and outer fluxes.</p>"
  },
  "MCQ-50": {
   "answer": "A",
   "page": 35,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>·(r̂/r<sup>2</sup>)=0 for r&gt;0, ∮ r̂/r<sup>2</sup>· d</i> <b><i>a</i></b> <i>=4π.</i> The origin lies outside the domain of the ordinary derivative calculation and carries concentrated source information.</p>"
+  "why": "<p>The divergence theorem requires regularity throughout the enclosed region in its usual form. A singular point can contribute flux and a line defect can affect circulation. Excise the defect and include the new inner boundary when applying an integral theorem.</p>"
  },
  "FRQ-01": {
   "page": 36,
