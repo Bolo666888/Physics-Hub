@@ -172,32 +172,32 @@ Feynman.add('2-03', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Right-hand-compatible orientation and smoothness across the surface are mandatory.</p>"
+  "why": "<p>Orient the surface and follow its boundary by the right-hand rule. Stokes’ theorem sums local rotations over that surface, leaving only the line integral on its rim.</p><span class=\"fl-display\">\\oint_{\\partial S}\\mathbf A\\cdot d\\boldsymbol\\ell=\\int_S(\\nabla\\times\\mathbf A)\\cdot d\\mathbf a.</span><p>A different spanning surface gives the same result if it is also in the smooth domain and induces the same direction around the rim.</p>"
  },
  "MCQ-32": {
   "answer": "B",
   "page": 24,
-  "why": "<p>The proposal is repaired by starting from <i>∮ <sub>∂ S</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub></i> ∇ <i>×</i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>.</i> Right-hand-compatible orientation and smoothness across the surface are mandatory.</p>"
+  "why": "<p>The divergence theorem connects a volume to its closed surface. An open surface has a boundary curve instead. Stokes’ theorem connects curl flux on the surface to circulation around that curve. Here the result is <span class=\"fl-inline\">2\\times3=6\\,\\mathrm{m^2/s}</span>, positive for the specified traversal.</p>"
  },
  "MCQ-33": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Cross derivatives appear because a tangent component changes in the perpendicular direction.</p>"
+  "why": "<p>Walk counterclockwise from above. The right and left edges together give approximately <span class=\"fl-inline\">(\\partial_x A_y)h^2</span>. The lower and upper edges contribute <span class=\"fl-inline\">-(\\partial_y A_x)h^2</span> because the upper edge runs toward decreasing <span class=\"fl-inline\">x</span>. Dividing by the square’s area and shrinking it gives</p><span class=\"fl-display\">(\\nabla\\times\\mathbf A)_z=\\partial_x A_y-\\partial_y A_x.</span>"
  },
  "MCQ-34": {
   "answer": "D",
   "page": 25,
-  "why": "<p>The proposal is repaired by starting from <i>∮ <sub>∂Δ S</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>≈(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)·n̂ Δ a.</i> Cross derivatives appear because a tangent component changes in the perpendicular direction.</p>"
+  "why": "<p>Neighboring patches traverse their common edge in opposite directions. When all the little circulations are added, only the original boundary remains. Each small contribution is the normal curl component times patch area to leading order. Dividing by a volume would also give the wrong dimensions.</p>"
  },
  "MCQ-35": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Reversing both normal and traversal preserves the theorem while reversing both sides.</p>"
+  "why": "<p>Point the right thumb along the upward normal. The fingers curl counterclockwise as viewed from above. At the point on the positive <span class=\"fl-inline\">x</span> axis they point along <span class=\"fl-inline\">+y</span>, a useful way to check the orientation without relying on a sketch.</p>"
  },
  "MCQ-36": {
   "answer": "C",
   "page": 27,
-  "why": "<p>The proposal is repaired by starting from <i>n̂→∂ S orientation.</i> Reversing both normal and traversal preserves the theorem while reversing both sides.</p>"
+  "why": "<p>Reversing the normal reverses the sign of the curl flux. To keep Stokes’ theorem consistent, the boundary traversal must reverse too. With the thumb pointing down, the fingers appear clockwise to an observer above the disk. A viewer below sees the opposite sense.</p>"
  },
  "MCQ-37": {
   "answer": "C",
@@ -222,12 +222,12 @@ Feynman.add('2-03', 'answers', {
  "MCQ-39": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Stokes converts local zero curl to finite loop independence when a spanning surface lies in the domain.</p>"
+  "why": "<p>A closed curve can be contracted within this region. Zero curl then gives zero circulation around every such loop. The integral from a fixed reference point to <span class=\"fl-inline\">P</span> has the same value on all allowed paths, so it defines a single-valued <span class=\"fl-inline\">\\psi(P)</span> with <span class=\"fl-inline\">\\mathbf A=\\nabla\\psi</span>. The reference value fixes the additive constant.</p>"
  },
  "MCQ-40": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>×</i> <b><i>A</i></b> <i>=0 ⇒</i> <b><i>A</i></b> <i>=</i> ∇ <i>ψ.</i> Stokes converts local zero curl to finite loop independence when a spanning surface lies in the domain.</p>"
+  "why": "<p>Take the nonzero uniform field <span class=\"fl-inline\">\\mathbf A=\\hat{\\mathbf x}</span>. This is <span class=\"fl-inline\">\\nabla x</span>, so its line integral is <span class=\"fl-inline\">x_{\\rm end}-x_{\\rm start}</span>. That difference vanishes on every loop even though the field never vanishes. For a general curl-free field, contractible loops in the smooth region likewise have zero circulation.</p>"
  },
  "MCQ-41": {
   "answer": "A",

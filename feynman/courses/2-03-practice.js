@@ -363,68 +363,74 @@ Feynman.add('2-03', 'practice', {
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>Which statement most accurately applies <b>Stokes theorem</b> to known curl over a spanning surface?</p>",
+   "prompt": "<p>The curl of a smooth vector field <span class=\"fl-inline\">\\mathbf A</span> is known on an oriented surface <span class=\"fl-inline\">S</span>. Which integral gives its circulation along the positively oriented boundary?</p>",
    "choices": [
-    "Stokes relates closed flux to volume divergence.",
-    "Boundary and normal orientations are independent.",
-    "The theorem determines pointwise <b><i>A</i></b> from one circulation.",
-    "Boundary circulation equals oriented curl flux through any admissible spanning surface."
-   ]
+    "The flux of <span class=\"fl-inline\">\\mathbf A</span> through <span class=\"fl-inline\">S</span>.",
+    "The integral of <span class=\"fl-inline\">|\\nabla\\times\\mathbf A|</span> over <span class=\"fl-inline\">S</span>.",
+    "The integral of <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A</span> over <span class=\"fl-inline\">S</span>.",
+    "The signed flux of <span class=\"fl-inline\">\\nabla\\times\\mathbf A</span> through <span class=\"fl-inline\">S</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>A student analyzes circulation around that surface's edge and proposes: \"Stokes relates closed flux to volume divergence.\" Which response gives the best correction?</p>",
+   "prompt": "<p>The upward component of a velocity field’s curl is <span class=\"fl-inline\">2\\,\\mathrm{s^{-1}}</span> everywhere on a flat horizontal patch of area <span class=\"fl-inline\">3\\,\\mathrm{m^2}</span>. A student tries to use the divergence theorem. What is the circulation around the edge, counterclockwise from above?</p>",
    "choices": [
-    "Accept the proposal because Boundary and normal orientations are independent.",
-    "Use Boundary circulation equals oriented curl flux through any admissible spanning surface. Therefore, Right-hand-compatible orientation and smoothness across the surface are mandatory.",
-    "Replace it with The theorem determines pointwise <b><i>A</i></b> from one circulation.",
-    "No conclusion is possible even after using <i>∮ <sub>∂ S</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub></i> ∇ <i>×</i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>.</i>"
-   ]
+    "<span class=\"fl-inline\">0\\,\\mathrm{m^2/s}</span>",
+    "<span class=\"fl-inline\">6\\,\\mathrm{m^2/s}</span>",
+    "<span class=\"fl-inline\">-6\\,\\mathrm{m^2/s}</span>",
+    "It requires the volume integral of the divergence."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-33",
    "page": 13,
-   "prompt": "<p>Which statement most accurately applies <b>tiny-loop curl</b> to opposite edges of a small square?</p>",
+   "prompt": "<p>A small square of side <span class=\"fl-inline\">h</span> lies in the <span class=\"fl-inline\">xy</span> plane. For a smooth field, which expression gives its leading counterclockwise circulation viewed from <span class=\"fl-inline\">+z</span>?</p>",
    "choices": [
-    "Tangential differences around a shrinking loop give curl's normal component times area.",
-    "Curl is circulation divided by volume.",
-    "Same-edge contributions from adjacent patches reinforce.",
-    "Only square loops can define curl."
-   ]
+    "<span class=\"fl-inline\">(\\partial_x A_y-\\partial_y A_x)h^2</span>",
+    "<span class=\"fl-inline\">(\\partial_y A_x-\\partial_x A_y)h^2</span>",
+    "<span class=\"fl-inline\">(\\partial_x A_x+\\partial_y A_y)h^2</span>",
+    "<span class=\"fl-inline\">(\\partial_x A_y-\\partial_y A_x)h</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>A student analyzes a finite surface tiled with patches and proposes: \"Curl is circulation divided by volume.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A surface is tiled with consistently oriented patches. Which quantity, summed in the limit of small patches, gives circulation along the outer rim?</p>",
    "choices": [
-    "Accept the proposal because Same-edge contributions from adjacent patches reinforce.",
-    "Replace it with Only square loops can define curl.",
-    "No conclusion is possible even after using <i>∮ <sub>∂Δ S</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>≈(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)·n̂ Δ a.</i>",
-    "Use Tangential differences around a shrinking loop give curl's normal component times area. Therefore, Cross derivatives appear because a tangent component changes in the perpendicular direction."
-   ]
+    "Divergence times patch area.",
+    "Curl magnitude times patch perimeter.",
+    "Normal curl component times enclosed volume.",
+    "Normal curl component times patch area."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>Which statement most accurately applies <b>Stokes orientation</b> to an upward-oriented surface?</p>",
+   "prompt": "<p>A disk in the <span class=\"fl-inline\">xy</span> plane has normal <span class=\"fl-inline\">+\\hat{\\mathbf z}</span>. At the point <span class=\"fl-inline\">(R,0,0)</span> on its circular rim, which direction is the positive tangent in Stokes’ theorem?</p>",
    "choices": [
-    "The right-hand rule makes positive boundary traversal counterclockwise when the normal points toward the viewer.",
-    "Clockwise is always positive.",
-    "Changing orientation changes physical curl.",
-    "Normals are unnecessary for Stokes's theorem."
-   ]
+    "<span class=\"fl-inline\">+\\hat{\\mathbf y}</span>",
+    "<span class=\"fl-inline\">-\\hat{\\mathbf y}</span>",
+    "<span class=\"fl-inline\">+\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">-\\hat{\\mathbf x}</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>A student analyzes viewing its boundary from above and proposes: \"Clockwise is always positive.\" Which response gives the best correction?</p>",
+   "prompt": "<p>From above a horizontal disk, a student says clockwise is always positive. When is clockwise the positive boundary direction in that view?</p>",
    "choices": [
-    "Accept the proposal because Changing orientation changes physical curl.",
-    "Replace it with Normals are unnecessary for Stokes's theorem.",
-    "Use The right-hand rule makes positive boundary traversal counterclockwise when the normal points toward the viewer. Therefore, Reversing both normal and traversal preserves the theorem while reversing both sides.",
-    "No conclusion is possible even after using <i>n̂→∂ S orientation.</i>"
-   ]
+    "Only when the disk normal points upward.",
+    "Whenever the curl has a positive vertical component.",
+    "Only when the disk normal points downward.",
+    "For either normal if the rim is circular."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-37",
@@ -453,24 +459,26 @@ Feynman.add('2-03', 'practice', {
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>Which statement most accurately applies <b>curl-free field</b> to a smooth field on a simply connected region?</p>",
+   "prompt": "<p>A smooth field <span class=\"fl-inline\">\\mathbf A</span> has zero curl throughout a simply connected region. Which conclusion must hold?</p>",
    "choices": [
-    "Curl-free means field-free.",
-    "Every curl-free field has nonzero divergence.",
-    "Zero curl implies zero loop circulation and a scalar potential locally, with simple connectivity supporting a global potential.",
-    "Domain holes can be ignored for global potential existence."
-   ]
+    "The field vanishes throughout the region.",
+    "Its divergence vanishes throughout the region.",
+    "It has a single-valued scalar potential throughout the region.",
+    "Its flux vanishes through every open surface."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>A student analyzes work around arbitrary contractible loops and proposes: \"Curl-free means field-free.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student equates a curl-free field with an absent field. Which observation is compatible with zero curl in a smooth region?</p>",
    "choices": [
-    "Accept the proposal because Every curl-free field has nonzero divergence.",
-    "Use Zero curl implies zero loop circulation and a scalar potential locally, with simple connectivity supporting a global potential. Therefore, Stokes converts local zero curl to finite loop independence when a spanning surface lies in the domain.",
-    "Replace it with Domain holes can be ignored for global potential existence.",
-    "No conclusion is possible even after using ∇ <i>×</i> <b><i>A</i></b> <i>=0 ⇒</i> <b><i>A</i></b> <i>=</i> ∇ <i>ψ.</i>"
-   ]
+    "Positive circulation around every small circle.",
+    "A nonzero uniform field with zero work around each contractible loop.",
+    "Nonzero work on a path immediately followed by its exact reverse, for the same fixed field.",
+    "A nonzero normal curl component on a small disk."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-41",
