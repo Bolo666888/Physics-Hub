@@ -603,26 +603,30 @@ Feynman.add('1-42', 'practice', {
   {
    "id": "FRQ-01",
    "page": 14,
-   "title": "- Equilibrium vapor density",
-   "prompt": "<p>A liquid has molecular volume <i>V<sub>a</sub>=3.00×10<sup>−29</sup> m<sup>3</sup></i> and effective escape energy <i>W=0.45 eV</i> at <i>T=420 K</i>.</p><p><b>(a) (3 points)</b> Derive the simplified vapor-density expression.</p><p><b>(b) (3 points)</b> Calculate the vapor number density.</p><p><b>(c) (3 points)</b> Estimate the ideal-gas vapor pressure.</p><p><b>(d) (3 points)</b> State three reasons the result is only approximate.</p>"
+   "title": "Equilibrium vapor density",
+   "prompt": "<p>A liquid has molecular volume <span class=\"fl-inline\">V_a=3.00\\times10^{-29}\\,\\mathrm{m^3}</span> and effective escape energy <span class=\"fl-inline\">W=0.45\\,\\mathrm{eV}</span> at <span class=\"fl-inline\">T=420\\,\\mathrm K</span>.</p><p><b>(a) (3 points)</b> Derive the simplified vapor-density expression.</p><p><b>(b) (3 points)</b> Calculate the vapor number density.</p><p><b>(c) (3 points)</b> Estimate the ideal-gas vapor pressure.</p><p><b>(d) (3 points)</b> State three reasons the result is only approximate.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
-   "title": "- Dynamic flux balance",
-   "prompt": "<p>A closed vessel contains a liquid and its equilibrium vapor. Let incident molecular flux be <i>nv</i> in the chapter's order-of-magnitude convention and reflection probability be <i>R</i>.</p><p><b>(a) (3 points)</b> Write the captured condensation flux.</p><p><b>(b) (3 points)</b> Use detailed balance to infer the gross evaporation flux.</p><p><b>(c) (3 points)</b> Describe what changes when an ideal pump removes vapor.</p><p><b>(d) (3 points)</b> Explain why zero net mass change does not imply zero latent-energy exchange events.</p>"
+   "title": "Dynamic flux balance",
+   "prompt": "<p>A closed vessel contains a liquid and its equilibrium vapor. Let the incident molecular flux be <span class=\"fl-inline\">nv</span> in the chapter’s order-of-magnitude convention and the reflection probability be <span class=\"fl-inline\">R</span>.</p><p><b>(a) (3 points)</b> Write the captured condensation flux.</p><p><b>(b) (3 points)</b> Use detailed balance to infer the gross evaporation flux.</p><p><b>(c) (3 points)</b> Describe what changes when an ideal pump removes vapor.</p><p><b>(d) (3 points)</b> Explain why zero net mass change does not imply zero latent-energy exchange events.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
-   "title": "- Temperature dependence of vapor pressure",
-   "prompt": "<p>For a fixed effective barrier <i>W=0.60 eV</i>, compare equilibrium vapor densities at <i>T<sub>1</sub>=450 K</i> and <i>T<sub>2</sub>=500 K</i>, assuming the same prefactor.</p><p><b>(a) (3 points)</b> Derive the density ratio.</p><p><b>(b) (3 points)</b> Calculate the ratio.</p><p><b>(c) (3 points)</b> Find the slope of <i>ln n</i> versus <i>1/T</i>.</p><p><b>(d) (3 points)</b> Explain what systematic curvature in such a plot would mean.</p>"
+   "title": "Temperature dependence of vapor pressure",
+   "prompt": "<p>For a fixed effective barrier <span class=\"fl-inline\">W=0.60\\,\\mathrm{eV}</span>, compare equilibrium vapor densities at <span class=\"fl-inline\">T_1=450\\,\\mathrm K</span> and <span class=\"fl-inline\">T_2=500\\,\\mathrm K</span>, assuming the same prefactor.</p><p><b>(a) (3 points)</b> Derive the density ratio.</p><p><b>(b) (3 points)</b> Calculate the ratio.</p><p><b>(c) (3 points)</b> Find the slope of <i>ln n</i> versus <i>1/T</i>.</p><p><b>(d) (3 points)</b> Explain what systematic curvature in such a plot would mean.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
-   "title": "- Evaporation experiment design",
-   "prompt": "<p>A student wants to measure the surface-limited evaporation rate of a volatile liquid into vacuum.</p><p><b>(a) (3 points)</b> Identify the quantity that must be kept fixed to use an equilibrium-density calibration.</p><p><b>(b) (3 points)</b> Explain how gas-phase transport could imitate a low surface rate.</p><p><b>(c) (3 points)</b> Propose a method to estimate the sticking coefficient.</p><p><b>(d) (3 points)</b> List four controls needed for a credible barrier estimate.</p>"
+   "title": "Evaporation experiment design",
+   "prompt": "<p>A student wants to measure the surface-limited evaporation rate of a volatile liquid into vacuum.</p><p><b>(a) (3 points)</b> Identify the quantity that must be kept fixed to use an equilibrium-density calibration.</p><p><b>(b) (3 points)</b> Explain how gas-phase transport could imitate a low surface rate.</p><p><b>(c) (3 points)</b> Propose a method to estimate the sticking coefficient.</p><p><b>(d) (3 points)</b> List four controls needed for a credible barrier estimate.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
