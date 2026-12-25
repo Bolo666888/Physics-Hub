@@ -166,34 +166,40 @@ Feynman.add('1-38', 'lessons', [
     "body": ""
    },
    {
-    "body": "<p><b>Repair.</b> The amplitude is complex; its absolute square after coherent addition produces probability. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 1: The amplitude is a directly measured probability.",
-    "kind": "alert"
+    "body": "<p>A path to a particular outcome has amplitude <span class=\"fl-inline\">0.3+0.4i</span>. A student reports this complex number as the probability. What fraction of trials should give that outcome if this is the only path?</p>",
+    "heading": "What a detector measures",
+    "kind": "check",
+    "answer": "<p>Square the magnitude to get a real, nonnegative probability.</p><span class=\"fl-display\">|0.3+0.4i|^2=0.3^2+0.4^2=0.25.</span><p>About one trial in four should produce the outcome. If another coherent path leads to the same outcome, add its amplitude before squaring.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Localization requires wave-number bandwidth, and the rigorous spreads obey the uncertainty bound. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 2: A sharply localized particle can also have one exact momentum.",
-    "kind": "alert"
+    "body": "<p>A student proposes building a localized pulse using just one exact value of momentum along <span class=\"fl-inline\">x</span>. What spatial probability density would that momentum give for a free particle?</p>",
+    "heading": "One exact momentum",
+    "kind": "check",
+    "answer": "<p>A single momentum <span class=\"fl-inline\">p_x=\\hbar k</span> gives a plane wave proportional to <span class=\"fl-inline\">e^{ikx}</span> at a fixed time. The magnitude is the same everywhere. An ideal plane wave on the whole line cannot be normalized as a localized pulse. Localization requires a spread of wave numbers, consistent with <span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar/2</span>.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Apparatus coupling matters, but an isolated prepared state itself can have unavoidable statistical spread. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 3: Uncertainty is entirely detector damage.",
-    "kind": "alert"
+    "body": "<p>One laboratory measures only positions of identically prepared particles. A second laboratory measures only momenta of fresh particles in the same state. Does avoiding successive measurements remove the uncertainty bound?</p>",
+    "heading": "Separating preparation from disturbance",
+    "kind": "check",
+    "answer": "<p>No. Each laboratory samples a distribution belonging to the prepared state. Their standard deviations still satisfy the bound even though no momentum reading follows a position measurement on the same particle. Detector disturbance and resolution can add experimental complications, but the bound already applies to the state.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> At fixed wavelength, narrower spatial confinement produces a wider angular pattern. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 4: A wider slit produces more diffraction.",
-    "kind": "alert"
+    "body": "<p>A slit admits more electrons after its width doubles. At fixed wavelength, what happens to the width of the central diffraction peak on a distant screen?</p>",
+    "heading": "The width of a diffraction pattern",
+    "kind": "check",
+    "answer": "<p>For uniform illumination, each first minimum satisfies <span class=\"fl-inline\">B\\sin\\theta=\\lambda</span>. At small angles and screen distance <span class=\"fl-inline\">L</span>, the full width is about <span class=\"fl-inline\">2L\\lambda/B</span>. Doubling <span class=\"fl-inline\">B</span> halves the width. The number of transmitted electrons and the angular spread describe different features of the pattern.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> The common formula uses the glancing angle to the planes; many instruments report twice that angle. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 5: Bragg's angle is always the full angle between rays.",
-    "kind": "alert"
+    "body": "<p>A detector reports that a beam was deflected through <span class=\"fl-inline\">60^\\circ</span> by reflection from crystal planes. Which angle belongs in <span class=\"fl-inline\">2d\\sin\\theta=n\\lambda</span>?</p>",
+    "heading": "Reading a diffraction instrument",
+    "kind": "check",
+    "answer": "<p>Use <span class=\"fl-inline\">30^\\circ</span>. The incoming and outgoing rays make equal glancing angles with the planes, and the deflection is <span class=\"fl-inline\">2\\theta</span>. Here the path difference is <span class=\"fl-inline\">2d\\sin30^\\circ=d</span>. Inserting the detector reading directly would give <span class=\"fl-inline\">\\sqrt3\\,d</span>.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Unit-cell amplitudes can cancel and make systematic absences. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 6: Every geometric Bragg order must be bright.",
-    "kind": "alert"
+    "body": "<p>The Bragg condition holds, but the two identical scatterers in each unit cell contribute amplitudes <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">ae^{i\\pi}</span> in the selected direction. What intensity should be expected in the ideal model?</p>",
+    "heading": "A missing reflection",
+    "kind": "check",
+    "answer": "<p>The cell amplitude is <span class=\"fl-inline\">a(1+e^{i\\pi})=0</span>. Repeating that cell adds many copies of zero. The Bragg condition aligns the phases of contributions from successive cells, while interference within a cell can still eliminate the reflection.</p>"
    },
    {
     "body": "<p><b>Repair.</b> Neutral neutrons also have de Broglie wavelength and scatter coherently from crystals. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
