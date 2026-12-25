@@ -744,7 +744,8 @@ Feynman.add('1-49', 'practice', {
    "id": "Extension",
    "page": 19,
    "title": "Integrated claim audit",
-   "prompt": "<p>A report claims: fixed-end reflections do not invert; every confined spectrum is harmonic; coupling raises both identical-pendulum frequencies; and a linear system must move at one frequency.</p><p><b>Prompt A.</b> Repair the reflection claim.</p><p><b>Prompt B.</b> Repair the spectrum claim with string and membrane examples.</p><p><b>Prompt C.</b> Repair the coupling claim using both modes.</p><p><b>Prompt D.</b> Repair the linearity claim and state the chapter's general principle.</p>"
+   "prompt": "<p>A report claims that reflection at a fixed end preserves displacement sign, every confined spectrum is harmonic, a coupling spring raises both frequencies of identical pendulums and a linear system must move at a single frequency.</p><p><b>Prompt A.</b> Repair the reflection claim.</p><p><b>Prompt B.</b> Repair the spectrum claim with string and membrane examples.</p><p><b>Prompt C.</b> Repair the coupling claim using both modes.</p><p><b>Prompt D.</b> Repair the linearity claim and state the chapter's general principle.</p>",
+   "section": "5"
   }
  ]
 });
