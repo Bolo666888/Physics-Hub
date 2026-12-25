@@ -99,35 +99,38 @@ Feynman.add('2-16', 'practice', {
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>What does Lenz's rule actually say?</p>",
+   "prompt": "<p>In a passive resistive loop, which statement describes Lenz's rule for the response to a changing applied flux?</p>",
    "choices": [
     "The induced current always follows the source current.",
     "The induced response opposes the change in linked flux.",
     "The induced field always opposes the original field.",
     "The induced emf has no direction."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 8,
    "prompt": "<p>Can a stationary loop have nonzero induced emf?</p>",
    "choices": [
-    "Yes, if the magnetic field through it changes.",
+    "Yes, if the net magnetic flux through it changes.",
     "Only if the loop has net charge.",
     "No, motion is always required.",
     "Only if magnetic flux is constant."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>A coil rotates uniformly in a steady uniform field. Its ideal emf waveform is usually what?</p>",
+   "prompt": "<p>An <span class=\"fl-inline\">N</span>-turn coil rotates at constant speed about a diameter perpendicular to a steady uniform magnetic field. What is the ideal waveform of the emf at the coil ends?</p>",
    "choices": [
     "A nonzero constant.",
     "Always zero.",
     "Sinusoidal.",
     "A linearly growing voltage forever."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-12",
@@ -138,7 +141,8 @@ Feynman.add('2-16', 'practice', {
     "Reverse connections every half-turn.",
     "Increase magnetic field without current.",
     "Stop the rotor at flux maximum."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-13",
@@ -149,51 +153,56 @@ Feynman.add('2-16', 'practice', {
     "Magnetic flux disappears in generator mode.",
     "Its losses become negative when reversed.",
     "A generator needs no reaction torque."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>What is mutual inductance <i>M</i> in a linear fixed geometry?</p>",
+   "prompt": "<p>In fixed linear geometry, what does the mutual inductance <span class=\"fl-inline\">M</span> measure for flux in winding 2 due to winding 1?</p>",
    "choices": [
     "Energy lost per cycle only.",
     "Secondary current at steady dc regardless of load.",
     "Primary resistance divided by turns.",
     "Secondary flux linkage per primary current."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>Which relation gives secondary emf from a changing primary current?</p>",
+   "prompt": "<p>With constant signed mutual inductance <span class=\"fl-inline\">M</span>, what secondary emf is induced by a changing primary current <span class=\"fl-inline\">I_1</span>?</p>",
    "choices": [
-    "<i>E<sub>2</sub>=MI<sub>1</sub></i>",
-    "<i>E<sub>2</sub>=-M/I<sub>1</sub></i>",
-    "<i>E<sub>2</sub>=R<sub>1</sub>I<sub>1</sub></i>",
-    "<i>E<sub>2</sub>=-M dI<sub>1</sub>/dt</i>"
-   ]
+    "<span class=\"fl-inline\">\\mathcal E_2=MI_1</span>",
+    "<span class=\"fl-inline\">\\mathcal E_2=-M/I_1</span>",
+    "<span class=\"fl-inline\">\\mathcal E_2=R_1I_1</span>",
+    "<span class=\"fl-inline\">\\mathcal E_2=-M\\,dI_1/dt</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>For an ideal transformer, voltage ratio equals what?</p>",
+   "prompt": "<p>For an ideal transformer, what is the ratio of secondary to primary rms voltage, <span class=\"fl-inline\">V_2/V_1</span>?</p>",
    "choices": [
     "The resistance ratio only.",
     "The inverse turns ratio in every convention.",
     "The secondary-to-primary turns ratio.",
     "The square of the turns ratio."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>For an ideal transformer that steps voltage up by ten, what happens to load-related current?</p>",
+   "prompt": "<p>An ideal loaded transformer has a secondary rms voltage ten times the primary voltage. How does the secondary current magnitude compare with the load-related primary current?</p>",
    "choices": [
     "It becomes exactly zero.",
     "It steps down by ten.",
     "It steps up by ten.",
     "It remains unchanged."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",

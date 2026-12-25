@@ -82,91 +82,91 @@ Feynman.add('2-16', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>It can reinforce an existing field direction when that field is decreasing.</p>",
+  "why": "<p>Choose positive flux out of the page. If this flux increases, the induced current in a simple resistive loop creates a field into the page. If the same positive flux decreases, the current reverses and its field points out of the page. The opposed quantity is the change of flux.</p>",
   "other": {
-   "A": "<p>Direction depends on whether source flux rises or falls and on winding orientation. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>This fails when original flux is decreasing. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Orientation and the minus sign determine polarity. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Direction depends on whether source flux rises or falls and on winding orientation.</p>",
+   "C": "<p>This fails when original flux is decreasing.</p>",
+   "D": "<p>Orientation and the minus sign determine polarity.</p>"
   }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 8,
-  "why": "<p>A changing field produces circulating electric field even without conductor motion.</p>",
+  "why": "<p>For a fixed loop the motional contribution vanishes, leaving a circulating electric field when the linked flux changes.</p><span class=\"fl-display\">\\oint_C\\mathbf E\\cdot d\\boldsymbol\\ell=-\\frac{d}{dt}\\int_S\\mathbf B\\cdot d\\mathbf a.</span><p>A uniform normal field <span class=\"fl-inline\">B(t)</span> through a fixed area <span class=\"fl-inline\">A</span> gives <span class=\"fl-inline\">\\mathcal E=-A\\,dB/dt</span>. A transformer secondary works on this principle.</p>",
   "other": {
-   "B": "<p>Net charge is irrelevant to Faraday induction. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Transformer induction is a stationary-loop counterexample. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Constant flux gives zero ideal flux-rule emf. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>Net charge is irrelevant to Faraday induction.</p>",
+   "C": "<p>Transformer induction is a stationary-loop counterexample.</p>",
+   "D": "<p>Constant flux gives zero ideal flux-rule emf.</p>"
   }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Flux varies as cosine of the rotation angle and its derivative is sinusoidal.</p>",
+  "why": "<p>With <span class=\"fl-inline\">\\theta=\\omega t</span> measured from maximum positive flux, the flux linkage is <span class=\"fl-inline\">\\lambda=NAB\\cos(\\omega t)</span>. Differentiating gives</p><span class=\"fl-display\">\\mathcal E=-\\frac{d\\lambda}{dt}=NAB\\omega\\sin(\\omega t).</span><p>The maximum emf occurs as the flux passes through zero. At a flux extremum the emf vanishes.</p>",
   "other": {
-   "A": "<p>Uniform rotation changes orientation periodically. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>Flux changes except at isolated instants. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Periodic geometry produces a periodic emf. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Uniform rotation changes orientation periodically.</p>",
+   "B": "<p>Flux changes except at isolated instants.</p>",
+   "D": "<p>Periodic geometry produces a periodic emf.</p>"
   }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 9,
-  "why": "<p>They prevent wire twisting while leaving the coil's sinusoidal terminal reversal intact.</p>",
+  "why": "<p>Each end of the rotating winding stays connected to its own continuous ring. Stationary brushes collect the voltage without winding up the leads. When the coil emf reverses after half a turn, the voltage at the same two brushes reverses too.</p>",
   "other": {
-   "B": "<p>That is the function of a split-ring commutator. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>They do not create field amplification. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Rings are contacts, not a braking mechanism. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>That is the function of a split-ring commutator.</p>",
+   "C": "<p>They do not create field amplification.</p>",
+   "D": "<p>Rings are contacts, not a braking mechanism.</p>"
   }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The electromagnetic coupling is reciprocal and energy direction depends on which port is driven.</p>",
+  "why": "<p>In an ideal permanent-magnet machine with fixed magnetic coupling, the magnitudes obey <span class=\"fl-inline\">\\tau=kI</span> and <span class=\"fl-inline\">\\mathcal E=k\\omega</span> in consistent SI units. Thus <span class=\"fl-inline\">\\tau\\omega=\\mathcal E I</span>. Feeding current to the winding produces torque, while mechanical driving can deliver power to a load against a reaction torque.</p>",
   "other": {
-   "B": "<p>Changing flux is essential to generator mode. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Losses remain positive in both directions. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Loaded generation produces torque opposing the prime mover. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>Changing flux is essential to generator mode.</p>",
+   "C": "<p>Losses remain positive in both directions.</p>",
+   "D": "<p>Loaded generation produces torque opposing the prime mover.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 10,
-  "why": "<p>It relates <i>λ<sub>2</sub>=MI<sub>1</sub></i> and therefore secondary emf to primary current change.</p>",
+  "why": "<p>With no current in winding 2, the primary alone produces its linked flux. In a linear fixed geometry,</p><span class=\"fl-display\">\\lambda_{2\\leftarrow1}=MI_1,\\qquad M=\\lambda_{2\\leftarrow1}/I_1.</span><p>Flux linkage counts all linked turns. The sign of <span class=\"fl-inline\">M</span> depends on the chosen winding orientations, and its unit is the henry.</p>",
   "other": {
-   "A": "<p>Mutual inductance can exist in an ideal lossless system. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>A steady primary current gives no continuing induced emf. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Resistance is not magnetic coupling. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Mutual inductance can exist in an ideal lossless system.</p>",
+   "B": "<p>A steady primary current gives no continuing induced emf.</p>",
+   "C": "<p>Resistance is not magnetic coupling.</p>"
   }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Faraday's law applied to linked flux produces this mutual-induction formula.</p>",
+  "why": "<p>The primary contribution to secondary flux linkage is <span class=\"fl-inline\">MI_1</span>. Using Faraday's law and holding the mutual inductance fixed gives</p><span class=\"fl-display\">\\mathcal E_2=-\\frac{d(MI_1)}{dt}=-M\\frac{dI_1}{dt}.</span><p>A constant primary current gives no continuing induced emf in this fixed geometry.</p>",
   "other": {
-   "A": "<p>This has flux-linkage rather than voltage units. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>No time derivative means no induction mechanism. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>That is a primary resistive voltage drop, not secondary emf. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>This has flux-linkage rather than voltage units.</p>",
+   "B": "<p>No time derivative means no induction mechanism.</p>",
+   "C": "<p>That is a primary resistive voltage drop, not secondary emf.</p>"
   }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Common changing flux gives the same emf per turn.</p>",
+  "why": "<p>Each turn links the same changing core flux <span class=\"fl-inline\">\\Phi</span>. For ideal windings the emf magnitude is <span class=\"fl-inline\">N|d\\Phi/dt|</span>, giving the nonzero rms voltage ratio</p><span class=\"fl-display\">\\frac{V_2}{V_1}=\\frac{N_2}{N_1}.</span><p>More turns give a larger voltage. The terminal polarity depends on the winding orientation.</p>",
   "other": {
-   "A": "<p>Ideal voltage transformation does not require winding-resistance ratio. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>Voltage rises on the winding with more turns. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>That is not Faraday voltage scaling. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Ideal voltage transformation does not require winding-resistance ratio.</p>",
+   "B": "<p>Voltage rises on the winding with more turns.</p>",
+   "D": "<p>The squared turns ratio applies when reflecting an impedance. The induced voltage itself counts turns once.</p>"
   }
  },
  "MCQ-17": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Ideal input and output powers match, so current ratio is inverse voltage ratio.</p>",
+  "why": "<p>For an ideal transformer the rms voltage and load-current magnitudes obey <span class=\"fl-inline\">V_1I_1=V_2I_2</span>. With <span class=\"fl-inline\">V_2=10V_1</span>,</p><span class=\"fl-display\">\\frac{I_2}{I_1}=\\frac{V_1}{V_2}=\\frac1{10}.</span><p>A higher voltage is accompanied by proportionally lower current at the secondary.</p>",
   "other": {
-   "A": "<p>A loaded ideal secondary carries finite current. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>That would imply one hundredfold power gain. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Then output power would rise tenfold without an energy source. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>A loaded ideal secondary carries finite current.</p>",
+   "C": "<p>That would imply one hundredfold power gain.</p>",
+   "D": "<p>Then output power would rise tenfold without an energy source.</p>"
   }
  },
  "MCQ-18": {
