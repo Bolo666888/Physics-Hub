@@ -262,7 +262,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Statistical averaging gives <i>mean(cos<sup>2</sup>θ)=1/2</i>, and the transmitted component is aligned with the pass axis.</p><p><b>Diagnostic note.</b> The output of the first polarizer becomes the definite input state for any later analyzer.</p>",
+  "why": "<p>Resolve each incident linear polarization into its component along the transmission axis. A polarization at angle <span class=\"fl-inline\">\\theta</span> contributes a fraction <span class=\"fl-inline\">\\cos^2\\theta</span> of its intensity. Unpolarized light has no preferred transverse axis, so the two orthogonal projections contribute equally,</p><span class=\"fl-display\">\\langle\\cos^2\\theta\\rangle=\\langle\\sin^2\\theta\\rangle=\\tfrac12.</span><p>The output intensity is <span class=\"fl-inline\">I_0/2</span> and the transmitted light is linearly polarized along the pass axis. This fixed direction sets the input polarization for a second analyzer.</p>",
   "other": {
    "B": "<p>The sheet removes the orthogonal statistical component and therefore changes both intensity and polarization.</p>",
    "C": "<p>Intensities from an unpolarized ensemble do not cancel as signed amplitudes in this measurement.</p>",

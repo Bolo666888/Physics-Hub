@@ -212,7 +212,7 @@ Feynman.add('1-31', 'answers', {
  "MCQ-22": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The instantaneous vacuum plane-wave flux is proportional to <i>E<sup>2</sup></i>. For <i>E=E<sub>0</sub>cosω t</i>, <i>mean(cos<sup>2</sup>ω t)=1/2</i>, so</p><span class=\"fl-display\">\\langle S\\rangle=\\epsilon_0 c\\langle E^2\\rangle=\\frac12 \\epsilon_0 c E_0^2.</span><p>It uses a peak amplitude and includes the time-average factor one half.</p>",
+  "why": "<p>The instantaneous vacuum plane-wave flux is <span class=\"fl-inline\">\\epsilon_0 c E^2</span>. Use <span class=\"fl-inline\">E=E_0\\cos\\omega t</span> and average the square. The mean of the cosine is zero but <span class=\"fl-inline\">\\langle\\cos^2\\omega t\\rangle=1/2</span>, giving</p><span class=\"fl-display\">\\langle S\\rangle=\\epsilon_0 c\\langle E^2\\rangle=\\frac12 \\epsilon_0 c E_0^2.</span><p>The factor <span class=\"fl-inline\">1/2</span> converts the squared peak field into the mean square field. For a stated rms field it is already included.</p>",
   "other": {
    "B": "<p>This would be valid if <i>E<sub>0</sub></i> were an rms rather than peak field.</p>",
    "C": "<p>It inverts <i>ε<sub>0</sub>c</i>, giving the wrong electromagnetic impedance dependence and dimensions.</p>",

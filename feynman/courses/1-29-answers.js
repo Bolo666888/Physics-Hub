@@ -52,7 +52,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 6,
-  "why": "<p>For a sinusoidal plane wave, the average of <i>cos<sup>2</sup></i> is <i>1/2</i>, giving <i>mean(S)=½cε<sub>0</sub>E<sub>0</sub><sup>2</sup></i> when <i>E<sub>0</sub></i> is the peak field.</p>",
+  "why": "<p>At a fixed point in a vacuum plane wave, <span class=\"fl-inline\">S(t)=c\\epsilon_0E_0^2\\cos^2(\\omega t+\\delta)</span>. The identity <span class=\"fl-inline\">\\cos^2\\alpha=(1+\\cos2\\alpha)/2</span> splits this into a constant term and a component oscillating at twice the frequency. A cycle average removes the latter,</p><span class=\"fl-display\">\\langle S\\rangle=\\tfrac12 c\\epsilon_0 E_0^2.</span><p>The numerical factor is appropriate because <span class=\"fl-inline\">E_0</span> is a peak field.</p>",
   "other": {
    "B": "<p>Energy flux is quadratic, not linear, in field amplitude. This expression also fails dimensional analysis for a Poynting flux.</p>",
    "C": "<p>The coefficient should be one half, not two. This option is four times too large because it mishandles cycle averaging.</p>",

@@ -122,7 +122,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 5,
-  "why": "<p><i>mean(cos<sup>2</sup>)=1/2</i>, giving <i>mean(S)=ε<sub>0</sub>cE<sub>0</sub><sup>2</sup>/2</i>.</p><p>Using rms field instead gives <i>mean(S)=ε<sub>0</sub>cE<sub>rms</sub><sup>2</sup></i> without the half.</p>",
+  "why": "<p>In a plane wave in vacuum <span class=\"fl-inline\">B=E/c</span>. The Poynting flux along propagation is <span class=\"fl-inline\">EB/\\mu_0=\\epsilon_0 c E^2</span>. For <span class=\"fl-inline\">E=E_0\\cos\\omega t</span> a cycle average gives</p><span class=\"fl-display\">\\langle S\\rangle=\\epsilon_0cE_0^2\\langle\\cos^2\\omega t\\rangle</span><span class=\"fl-display\">=\\tfrac12\\epsilon_0cE_0^2.</span><p>If the field is quoted as <span class=\"fl-inline\">E_{\\rm rms}=E_0/\\sqrt2</span>, the same answer reads <span class=\"fl-inline\">\\epsilon_0cE_{\\rm rms}^2</span>.</p>",
   "other": {
    "A": "<p>Intensity is quadratic, not linear, in field.</p>",
    "B": "<p>It is the peak instantaneous flux scale and lacks the sinusoidal average factor.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 10,
-  "why": "<p><i>mean(cosδ)→0</i>, removing the average cross-term.</p><p>Instantaneous fields still superpose; only the detector's time-averaged interference term vanishes.</p>",
+  "why": "<p>For two components with a common polarization, the cross term is proportional to <span class=\"fl-inline\">\\cos\\delta</span>. If the relative phase samples the circle uniformly during an exposure, the averaged factor is</p><span class=\"fl-display\">\\langle\\cos\\delta\\rangle=\\frac1{2\\pi}\\int_0^{2\\pi}\\cos\\delta\\,d\\delta=0.</span><p>The fields still add at each instant. Many independent phase samples make the measured intensity approach the sum of the separate intensities.</p>",
   "other": {
    "A": "<p>Maximum interference requires stable zero phase.</p>",
    "B": "<p>No fixed negative value survives uniform phase averaging.</p>",
