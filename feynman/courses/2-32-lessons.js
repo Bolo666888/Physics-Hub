@@ -375,22 +375,22 @@ Feynman.add('2-32', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find both e-folding lengths for extinction coefficient <i>κ</i>.</p><p><b>Plan.</b> Use the spatial phasor and then square amplitude.</p><p><b>Solution.</b> <i>L<sub>E</sub>=c/(κω)</i> and <i>L<sub>I</sub>=c/(2κω)</i>.</p><p><b>Interpretation.</b> Power attenuation has twice the exponent.</p><p><b>Verification.</b> Both diverge for <i>κ=0</i>.</p><p><b>Extension.</b> Write <i>β</i> using free-space wavelength.</p>",
+    "body": "<p><b>Problem.</b> For extinction coefficient <span class=\"fl-inline\">\\kappa&gt;0</span>, find the distances over which the electric amplitude and intensity fall by <span class=\"fl-inline\">1/e</span>.</p><p><b>Solution.</b> Substitute <span class=\"fl-inline\">\\widetilde n=n+i\\kappa</span> into the spatial phasor <span class=\"fl-inline\">e^{i\\widetilde n\\omega z/c}</span>. Its magnitude is <span class=\"fl-inline\">e^{-\\kappa\\omega z/c}</span>. Squaring the magnitude doubles the exponent.</p><span class=\"fl-display\">L_E=\\frac{c}{\\kappa\\omega},\\qquad L_I=\\frac{c}{2\\kappa\\omega}=\\frac{L_E}{2}.</span><p><b>Check.</b> With vacuum wavelength <span class=\"fl-inline\">\\lambda_0=2\\pi c/\\omega</span>, the intensity coefficient is <span class=\"fl-inline\">\\beta=1/L_I=4\\pi\\kappa/\\lambda_0</span>. Both lengths diverge as <span class=\"fl-inline\">\\kappa\\to0^+</span>.</p>",
     "heading": "Worked Example 5 - Amplitude and intensity lengths",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Square <i>ñ=n+iκ</i>.</p><p><b>Plan.</b> Use ordinary complex algebra.</p><p><b>Solution.</b> <i>ε'<sub>r</sub>=n<sup>2</sup>-κ<sup>2</sup></i> and <i>ε''<sub>r</sub>=2nκ</i>.</p><p><b>Interpretation.</b> Phase and loss together determine permittivity.</p><p><b>Verification.</b> For zero extinction, <i>ε<sub>r</sub>=n<sup>2</sup></i>.</p><p><b>Extension.</b> Explain how passivity chooses the inverse square-root branch.</p>",
+    "body": "<p><b>Problem.</b> Express the complex relative permittivity in terms of <span class=\"fl-inline\">n</span> and <span class=\"fl-inline\">\\kappa</span> for a nonmagnetic medium. How do we recover the index in a passive absorbing medium?</p><p><b>Solution.</b> Square the complex index and separate real and imaginary parts.</p><span class=\"fl-display\">\\epsilon_r=(n+i\\kappa)^2=n^2-\\kappa^2+2in\\kappa.</span><p>Since <span class=\"fl-inline\">|\\epsilon_r|=n^2+\\kappa^2</span>, taking the sum and difference with <span class=\"fl-inline\">\\epsilon_r'</span> gives</p><span class=\"fl-display\">n=\\sqrt{\\frac{|\\epsilon_r|+\\epsilon_r'}{2}},\\qquad \\kappa=\\sqrt{\\frac{|\\epsilon_r|-\\epsilon_r'}{2}}.</span><p>For positive loss with <span class=\"fl-inline\">e^{-i\\omega t}</span>, <span class=\"fl-inline\">\\epsilon_r''=2n\\kappa&gt;0</span>. A wave decaying into <span class=\"fl-inline\">+z</span> has <span class=\"fl-inline\">\\kappa&gt;0</span>, selecting the positive <span class=\"fl-inline\">n</span> here.</p><p><b>Check.</b> Setting <span class=\"fl-inline\">\\kappa=0</span> recovers real <span class=\"fl-inline\">\\epsilon_r=n^2</span>.</p>",
     "heading": "Worked Example 6 - Permittivity from optical constants",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Components have <i>N<sub>1</sub>,α<sub>1</sub></i> and <i>N<sub>2</sub>,α<sub>2</sub></i>.</p><p><b>Plan.</b> Add polarizability densities before converting to index.</p><p><b>Solution.</b> <i>(ñ<sup>2</sup>-1)/(ñ<sup>2</sup>+2)=(N<sub>1</sub>α<sub>1</sub>+N<sub>2</sub>α<sub>2</sub>)/3</i>.</p><p><b>Interpretation.</b> Microscopic response, not index, is additive.</p><p><b>Verification.</b> Each pure limit is recovered.</p><p><b>Extension.</b> Describe how chemical association changes inferred polarizability.</p>",
+    "body": "<p><b>Problem.</b> Combine two molecular species of number densities <span class=\"fl-inline\">N_1,N_2</span> and polarizabilities <span class=\"fl-inline\">\\alpha_1,\\alpha_2</span> in the same Lorentz cavity model. Which quantity adds?</p><p><b>Solution.</b> Both species see the same local field, so <span class=\"fl-inline\">P=\\epsilon_0(N_1\\alpha_1+N_2\\alpha_2)E_{\\rm loc}</span>. Eliminate <span class=\"fl-inline\">E_{\\rm loc}</span> and put <span class=\"fl-inline\">S=N_1\\alpha_1+N_2\\alpha_2</span>.</p><span class=\"fl-display\">\\frac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\frac S3,\\qquad \\widetilde n^2=\\frac{3+2S}{3-S}.</span><p>Setting either density to zero gives the pure-component result. The nonlinear conversion from <span class=\"fl-inline\">S</span> to index explains why ordinary index averaging can fail.</p><p><b>Extension.</b> Forming <span class=\"fl-inline\">N_d</span> pairs per unit volume from one molecule of each species changes <span class=\"fl-inline\">S</span> by <span class=\"fl-inline\">N_d(\\alpha_d-\\alpha_1-\\alpha_2)</span>. A measured departure from additivity can therefore signal a changed molecular response.</p>",
     "heading": "Worked Example 7 - Two-component mixture",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find conductivity from density <i>N</i> and collision time <i>τ</i>.</p><p><b>Plan.</b> Use steady drift in a relaxation-time model.</p><p><b>Solution.</b> <i>σ<sub>0</sub>=Ne<sup>2</sup>τ/m</i>.</p><p><b>Interpretation.</b> Longer free-flight time gives more current.</p><p><b>Verification.</b> The result is positive for either carrier sign.</p><p><b>Extension.</b> Double the collision rate and predict conductivity.</p>",
+    "body": "<p><b>Problem.</b> Find the dc conductivity from carrier density <span class=\"fl-inline\">N</span>, mass <span class=\"fl-inline\">m</span>, charge <span class=\"fl-inline\">q</span> and mean relaxation time <span class=\"fl-inline\">\\tau</span>. What happens when the collision rate doubles?</p><p><b>Solution.</b> In steady drift the electric force balances the momentum loss rate <span class=\"fl-inline\">m\\mathbf v_d/\\tau</span>. Thus</p><span class=\"fl-display\">\\mathbf J=Nq\\mathbf v_d=\\frac{Nq^2\\tau}{m}\\mathbf E,\\qquad \\sigma_0=\\frac{Nq^2\\tau}{m}.</span><p>For electrons <span class=\"fl-inline\">q=-e</span>, so the drift opposes <span class=\"fl-inline\">\\mathbf E</span> while the conventional current follows it.</p><p><b>Check.</b> Doubling <span class=\"fl-inline\">1/\\tau</span> halves <span class=\"fl-inline\">\\tau</span> and <span class=\"fl-inline\">\\sigma_0</span> at fixed density and mass. The resistivity doubles.</p>",
     "heading": "Worked Example 8 - Drude dc conductivity",
     "kind": "example"
    },
@@ -436,13 +436,13 @@ Feynman.add('2-32', 'lessons', [
     "body": "<p><b>Question.</b> Does complex index imply a complex measured field?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Physical fields are real; phasors encode amplitude, phase, and attenuation.</p>"
+    "answer": "<p><b>Answer.</b> No. Taking the real part gives a damped sinusoid, for example <span class=\"fl-inline\">E_0e^{-\\kappa\\omega z/c}\\cos(n\\omega z/c-\\omega t)</span> for real <span class=\"fl-inline\">E_0</span>. The complex index encodes attenuation and phase in one expression.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Why not average component indexes in a mixture?</p>",
+    "body": "<p><b>Question.</b> Why can averaging the refractive indices of two components give a wrong mixture index?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Polarizability density adds, while index is a nonlinear function of that sum.</p>"
+    "answer": "<p><b>Answer.</b> In the common local-field model the terms <span class=\"fl-inline\">N_j\\alpha_j</span> add. The ratio <span class=\"fl-inline\">(\\widetilde n^2-1)/(\\widetilde n^2+2)</span> is linear in that sum. Solving for <span class=\"fl-inline\">\\widetilde n</span> involves a ratio and a square root, so averaging indexes generally changes the result.</p>"
    },
    {
     "body": "<p><b>Question.</b> What distinguishes skin effect from the plasma limit?</p>",
