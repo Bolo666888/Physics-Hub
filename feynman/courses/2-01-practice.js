@@ -674,31 +674,36 @@ Feynman.add('2-01', 'practice', {
    "id": "FRQ-11",
    "page": 20,
    "title": "Straight-wire magnetic field",
-   "prompt": "<p>A long straight wire carries steady current <i>I</i>. Assume cylindrical symmetry and choose a circular loop of radius <i>r</i>.</p><p><b>(a) (3 points)</b> Explain why the magnetic field is tangent and constant in magnitude on the loop.</p><p><b>(b) (3 points)</b> Derive <i>B(r)</i>.</p><p><b>(c) (3 points)</b> Find the ratio <i>B(2r)/B(r)</i>.</p><p><b>(d) (3 points)</b> State why Ampere's law alone would not permit factoring <i>B</i> out on an arbitrary off-center loop.</p>"
+   "prompt": "<p>A long straight wire carries steady current <i>I</i>. Assume cylindrical symmetry and choose a circular loop of radius <i>r</i>.</p><p><b>(a) (3 points)</b> Explain why the magnetic field is tangent and constant in magnitude on the loop.</p><p><b>(b) (3 points)</b> Derive <i>B(r)</i>.</p><p><b>(c) (3 points)</b> Find the ratio <i>B(2r)/B(r)</i>.</p><p><b>(d) (3 points)</b> State why Ampere's law alone would not permit factoring <i>B</i> out on an arbitrary off-center loop.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 20,
    "title": "Charging-capacitor consistency",
-   "prompt": "<p>A capacitor is charged by a wire current <i>I(t)</i>. A circular path surrounds the wire. One spanning surface cuts the wire; another bulges between the capacitor plates and cuts no conductor.</p><p><b>(a) (3 points)</b> State the source term for the surface cutting the wire.</p><p><b>(b) (3 points)</b> State the source term for the surface between the plates.</p><p><b>(c) (3 points)</b> Use charge conservation to relate <i>dΦ<sub>E</sub>/dt</i> to <i>I</i> for an ideal parallel-plate capacitor.</p><p><b>(d) (3 points)</b> Explain what inconsistency would arise without the changing-electric-flux term.</p>"
+   "prompt": "<p>A capacitor is charged by a wire current <i>I(t)</i>. A circular path surrounds the wire. One spanning surface cuts the wire; another bulges between the capacitor plates and cuts no conductor.</p><p><b>(a) (3 points)</b> State the source term for the surface cutting the wire.</p><p><b>(b) (3 points)</b> State the source term for the surface between the plates.</p><p><b>(c) (3 points)</b> Use charge conservation to relate <i>dΦ<sub>E</sub>/dt</i> to <i>I</i> for an ideal parallel-plate capacitor.</p><p><b>(d) (3 points)</b> Explain what inconsistency would arise without the changing-electric-flux term.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 20,
    "title": "Force between parallel currents",
-   "prompt": "<p>Two long wires are <i>0.050 m</i> apart and carry <i>4.0 A</i> and <i>6.0 A</i> in the same direction. Use <i>μ<sub>0</sub>=4π×10<sup>−7</sup> N A<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Find the magnetic field of the first wire at the second.</p><p><b>(b) (3 points)</b> Find force per unit length on the second wire.</p><p><b>(c) (3 points)</b> Determine attraction or repulsion with a right-hand-rule explanation.</p><p><b>(d) (3 points)</b> Predict the change if the second current reverses and doubles.</p>"
+   "prompt": "<p>Two long wires are <i>0.050 m</i> apart and carry <i>4.0 A</i> and <i>6.0 A</i> in the same direction. Use <i>μ<sub>0</sub>=4π×10<sup>−7</sup> N A<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Find the magnetic field of the first wire at the second.</p><p><b>(b) (3 points)</b> Find force per unit length on the second wire.</p><p><b>(c) (3 points)</b> Determine attraction or repulsion with a right-hand-rule explanation.</p><p><b>(d) (3 points)</b> Predict the change if the second current reverses and doubles.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 21,
    "title": "Field energy in a capacitor",
-   "prompt": "<p>An approximately uniform field <i>E</i> occupies the volume <i>Ad</i> between large parallel plates; fringing is neglected.</p><p><b>(a) (3 points)</b> Write the electric energy density and total stored energy.</p><p><b>(b) (3 points)</b> Use <i>E=V/d</i> to express energy in terms of <i>V,A,d</i>.</p><p><b>(c) (3 points)</b> Identify the parallel-plate capacitance and recover <i>U=CV<sup>2</sup>/2</i>.</p><p><b>(d) (3 points)</b> Predict how energy changes if voltage doubles while geometry stays fixed.</p>"
+   "prompt": "<p>An approximately uniform field <i>E</i> occupies the volume <i>Ad</i> between large parallel plates; fringing is neglected.</p><p><b>(a) (3 points)</b> Write the electric energy density and total stored energy.</p><p><b>(b) (3 points)</b> Use <i>E=V/d</i> to express energy in terms of <i>V,A,d</i>.</p><p><b>(c) (3 points)</b> Identify the parallel-plate capacitance and recover <i>U=CV<sup>2</sup>/2</i>.</p><p><b>(d) (3 points)</b> Predict how energy changes if voltage doubles while geometry stays fixed.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 21,
    "title": "Propagation and causality",
-   "prompt": "<p>A spacecraft is <i>1.5×10<sup>11</sup> m</i> from Earth when its transmitter changes state. Take <i>c=3.0×10<sup>8</sup> m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Find the earliest Earth detection time after the change.</p><p><b>(b) (3 points)</b> Explain what occupies the intervening region during propagation.</p><p><b>(c) (3 points)</b> State why a direct instantaneous-force account is incomplete.</p><p><b>(d) (3 points)</b> Predict the delay if distance increases by 20 percent.</p>"
+   "prompt": "<p>A spacecraft is <i>1.5×10<sup>11</sup> m</i> from Earth when its transmitter changes state. Take <i>c=3.0×10<sup>8</sup> m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Find the earliest Earth detection time after the change.</p><p><b>(b) (3 points)</b> Explain what occupies the intervening region during propagation.</p><p><b>(c) (3 points)</b> State why a direct instantaneous-force account is incomplete.</p><p><b>(d) (3 points)</b> Predict the delay if distance increases by 20 percent.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
