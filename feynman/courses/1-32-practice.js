@@ -128,18 +128,20 @@ Feynman.add('1-32', 'practice', {
     "<i>Q=ω P<sub>loss</sub>/W</i>",
     "<i>Q=W/(ω P<sub>loss</sub>)</i>",
     "<i>Q=ω W/P<sub>loss</sub></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>If <i>Q</i> is constant, oscillator energy follows</p>",
+   "prompt": "<p>A freely decaying oscillator has constant angular frequency <span class=\"fl-inline\">\\omega</span> and constant quality factor <span class=\"fl-inline\">Q</span>. Its cycle-averaged energy follows</p>",
    "choices": [
     "<i>W=W<sub>0</sub>e<sup>−ω t/Q</sup></i>.",
     "<i>W=W<sub>0</sub>e<sup>−Qt/ω</sup></i>.",
     "<i>W=W<sub>0</sub>(1-ω t/Q)</i> for all time.",
     "<i>W=W<sub>0</sub>e<sup>−2ω Qt</sup></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -150,7 +152,8 @@ Feynman.add('1-32', 'practice', {
     "<i>τ<sub>W</sub></i>.",
     "<i>√(2)τ<sub>W</sub></i>.",
     "<i>2τ<sub>W</sub></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -161,7 +164,8 @@ Feynman.add('1-32', 'practice', {
     "<i>Q<sub>total</sub>=Q<sub>1</sub>+Q<sub>2</sub></i>",
     "<i>Q<sub>total</sub>=Q<sub>1</sub>Q<sub>2</sub></i>",
     "<i>Q<sub>total</sub>=(Q<sub>1</sub>+Q<sub>2</sub>)/2</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
@@ -172,7 +176,8 @@ Feynman.add('1-32', 'practice', {
     "The exact radius of a rigid electron sphere",
     "The Bohr radius of hydrogen",
     "The electron's Compton wavelength"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
@@ -183,7 +188,8 @@ Feynman.add('1-32', 'practice', {
     "leaves <i>Q</i> unchanged.",
     "doubles <i>Q</i>.",
     "quadruples <i>Q</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -194,7 +200,8 @@ Feynman.add('1-32', 'practice', {
     "<i>Q/(2π)</i>",
     "<i>Q</i>",
     "<i>1/Q</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -205,7 +212,8 @@ Feynman.add('1-32', 'practice', {
     "<i>Q/ν</i>.",
     "<i>ν/Q</i>.",
     "<i>1/(Qν)</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -216,7 +224,8 @@ Feynman.add('1-32', 'practice', {
     "Removing every collision",
     "Doppler motion and collisions",
     "Increasing <i>Q</i> without limit"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -227,7 +236,8 @@ Feynman.add('1-32', 'practice', {
     "unchanged in width.",
     "narrower and shorter lived.",
     "broader and shorter lived."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",

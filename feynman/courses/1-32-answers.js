@@ -102,7 +102,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 7,
-  "why": "<p><i>Q=ω W/P<sub>loss</sub></i> compares stored energy with energy lost per radian.</p>",
+  "why": "<p>One radian of oscillation takes <span class=\"fl-inline\">1/\\omega</span> seconds. In that time the mean loss is <span class=\"fl-inline\">P_{\\rm loss}/\\omega</span> in energy units. Comparing the stored energy with this loss gives the dimensionless ratio</p><span class=\"fl-display\">Q=\\frac{W}{P_{\\rm loss}/\\omega}.</span><p>At fixed frequency and energy a smaller loss therefore means a larger <span class=\"fl-inline\">Q</span>.</p>",
   "other": {
    "A": "<p>This is <i>1/Q</i>, the fractional energy loss per radian, rather than <i>Q</i>.</p>",
    "B": "<p>The expression has incorrect dimensions and would make larger loss increase quality factor.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-12": {
   "answer": "A",
   "page": 7,
-  "why": "<p>From <i>dW/dt=-(ω/Q)W</i>, separation and integration give <i>W<sub>0</sub>e<sup>−ω t/Q</sup></i>.</p>",
+  "why": "<p>For a freely decaying mode the power lost is <span class=\"fl-inline\">-dW/dt</span>. Use <span class=\"fl-inline\">P_{\\rm loss}=\\omega W/Q</span> and integrate the fractional rate from the initial energy <span class=\"fl-inline\">W_0</span>.</p><span class=\"fl-display\">\\int_{W_0}^{W(t)}\\frac{dW'}{W'}=-\\frac{\\omega t}{Q},</span><span class=\"fl-display\">W(t)=W_0e^{-\\omega t/Q}.</span><p>The energy remains positive and falls by the same fraction in each period.</p>",
   "other": {
    "B": "<p><i>Qt/ω</i> does not form the correct dimensionless exponent and predicts faster loss for larger <i>Q</i>.</p>",
    "C": "<p>A linear approximation is valid only for very short time and eventually predicts negative energy.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 7,
-  "why": "<p>If <i>W ∝ </i><span class=\"fl-inline\">e^{-t/\\tau_W}</span>, then amplitude is proportional to <span class=\"fl-inline\">e^{-t/(2\\tau_W)}</span>, so its <i>1/e</i> time is <i>2τ<sub>W</sub></i>.</p>",
+  "why": "<p>For a harmonic mode the energy at a turning point is <span class=\"fl-inline\">kA^2/2</span>. Take the square root of the energy ratio to find the amplitude envelope.</p><span class=\"fl-display\">\\frac{A(t)}{A_0}=\\sqrt{\\frac{W(t)}{W_0}}=e^{-t/(2\\tau_W)}.</span><p>The amplitude falls to <span class=\"fl-inline\">1/e</span> when the energy has fallen to <span class=\"fl-inline\">1/e^2</span>, at <span class=\"fl-inline\">t=2\\tau_W</span>.</p>",
   "other": {
    "A": "<p>This would make amplitude decay four times faster in exponent than energy, contrary to <i>W ∝ A<sup>2</sup></i>.</p>",
    "B": "<p>Equal time constants would imply energy and amplitude share the same exponential, which violates their square relationship.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-14": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Loss powers add for common stored energy, so fractional loss rates and therefore inverse quality factors add.</p>",
+  "why": "<p>Each loss channel drains the same stored energy <span class=\"fl-inline\">W</span>, so <span class=\"fl-inline\">P_j=\\omega W/Q_j</span>. Divide the combined power by <span class=\"fl-inline\">\\omega W</span>.</p><span class=\"fl-display\">\\frac1{Q_{\\rm total}}=\\frac{P_1+P_2}{\\omega W}</span><span class=\"fl-display\">=\\frac1{Q_1}+\\frac1{Q_2}.</span><p>For two equal channels the energy disappears twice as fast and the combined quality factor is halved.</p>",
   "other": {
    "B": "<p>Adding <i>Q</i> values would make another loss mechanism increase lifetime, the opposite physical effect.</p>",
    "C": "<p>A product is dimensionless but has no basis in the sum of decay rates.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-15": {
   "answer": "A",
   "page": 8,
-  "why": "<p><i>r<sub>e</sub>=q<sub>e</sub><sup>2</sup>/(4πε<sub>0</sub>m<sub>e</sub>c<sup>2</sup>)</i> is a useful classical scale. It is not evidence for a rigid electron boundary.</p>",
+  "why": "<p>Ask what separation gives two elementary charges a Coulomb energy equal in magnitude to the electron rest energy. Solving <span class=\"fl-inline\">q_e^2/(4\\pi\\epsilon_0 r_e)=m_e c^2</span> gives</p><span class=\"fl-display\">r_e=\\frac{q_e^2}{4\\pi\\epsilon_0 m_e c^2}\\simeq2.82\\,\\mathrm{fm}.</span><p>This construction uses a comparison of energies. It makes no measurement of an electron surface.</p>",
   "other": {
    "B": "<p>Classical extended-electron models motivated the name, but modern electron physics does not identify a hard sphere of that radius.</p>",
    "C": "<p>The Bohr radius involves <i>ℏ</i> and is about <i>5.29×10<sup>−11</sup> m</i>, much larger.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-16": {
   "answer": "C",
   "page": 8,
-  "why": "<p>With <i>r<sub>e</sub></i> fixed, <i>Q ∝ λ</i>, so doubling wavelength doubles <i>Q</i>.</p>",
+  "why": "<p>In <span class=\"fl-inline\">Q=3\\lambda/(4\\pi r_e)</span> the electron length scale is fixed. Forming the ratio cancels it, giving <span class=\"fl-inline\">Q(2\\lambda)/Q(\\lambda)=2</span>. Since the angular frequency also halves, the energy lifetime <span class=\"fl-inline\">Q/\\omega</span> grows by a factor of four.</p>",
   "other": {
    "A": "<p>This reverses the direct proportionality between <i>Q</i> and wavelength in the stated radiation-limited model.</p>",
    "B": "<p>Wavelength appears linearly in the numerator, so it cannot leave <i>Q</i> unchanged.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Energy lifetime is <i>Q/ω</i>; multiplying by frequency <i>ω/(2π)</i> gives <i>Q/(2π)</i> cycles.</p>",
+  "why": "<p>The exponential energy law reaches <span class=\"fl-inline\">W_0/e</span> when <span class=\"fl-inline\">\\omega t/Q=1</span>. Divide that time by a full period, taking care to convert radians to cycles.</p><span class=\"fl-display\">N=\\frac{Q/\\omega}{2\\pi/\\omega}=\\frac{Q}{2\\pi}.</span><p>For example, <span class=\"fl-inline\">Q=100</span> corresponds to nearly sixteen cycles of energy decay by a factor of <span class=\"fl-inline\">e</span>.</p>",
   "other": {
    "A": "<p>This multiplies rather than divides by the radians per cycle and overcounts cycles by <i>4π<sup>2</sup></i>.</p>",
    "C": "<p><i>Q</i> measures radians of evolution to the energy decay scale, not cycles directly.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Fractional linewidth is approximately <i>1/Q</i>, so <i>Δν≈ν/Q</i> for weak damping.</p>",
+  "why": "<p>For a weakly damped isolated resonance the full width at half maximum in power is <span class=\"fl-inline\">\\Delta\\omega\\simeq\\omega/Q</span>. Divide both frequencies by <span class=\"fl-inline\">2\\pi</span> to convert to hertz.</p><span class=\"fl-display\">\\Delta\\nu=\\frac{\\Delta\\omega}{2\\pi}\\simeq\\frac{\\nu}{Q}.</span><p>A line centered at <span class=\"fl-inline\">100\\,\\mathrm{MHz}</span> with <span class=\"fl-inline\">Q=1000</span> would have a width near <span class=\"fl-inline\">100\\,\\mathrm{kHz}</span>.</p>",
   "other": {
    "A": "<p>Multiplying by <i>Q</i> makes a higher-quality resonance broader, contrary to its longer coherence.</p>",
    "B": "<p><i>Q/ν</i> has units of time, not frequency.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-19": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Thermal velocities Doppler-shift emitters, and collisions interrupt phase and perturb levels; both can broaden beyond the natural line.</p>",
+  "why": "<p>Emitters with different velocities along the line of sight contribute Doppler shifts of order <span class=\"fl-inline\">\\nu v_\\parallel/c</span>. Collisions can also interrupt the phase of an emitting dipole, shortening the coherent train. Either effect produces a spread of observed frequencies even when the radiative lifetime is fixed.</p>",
   "other": {
    "A": "<p>Vacuum propagation alone does not supply the velocity distribution or collision rate that broadens a gas ensemble.</p>",
    "B": "<p>Removing collisions reduces one broadening channel rather than creating an extra one.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-32', 'answers', {
  "MCQ-20": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Larger damping increases energy-loss rate, shortens coherence or lifetime, and broadens the resonance.</p>",
+  "why": "<p>In the weakly damped regime define the energy decay rate <span class=\"fl-inline\">\\Gamma=\\omega_0/Q</span>. The energy lifetime is <span class=\"fl-inline\">1/\\Gamma</span> and the angular frequency width is about <span class=\"fl-inline\">\\Gamma</span>. Doubling the damping therefore halves the lifetime and doubles the width for an isolated line.</p>",
   "other": {
    "A": "<p>Narrow and long-lived behavior corresponds to weaker, not stronger, damping.</p>",
    "B": "<p>Damping is a principal parameter controlling resonance width.</p>",
