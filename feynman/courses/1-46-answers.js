@@ -102,7 +102,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The pawl's stored barrier energy is dissipated on the cold side, and the ledger closes.</p><p><b>Diagnostic reasoning.</b> Check each event with <i>Q<sub>1</sub>=W+Q<sub>2</sub></i>. For reversible operation, set opposing rates equal and verify both the Carnot heat ratio and zero power at stall. Move infinitesimally across stall and verify that the predicted direction changes continuously while entropy production changes sign with the chosen event. At the reversible point, require equal nonzero currents, zero entropy production, and zero mechanical power simultaneously.</p>",
+  "why": "<p>After a completed forward step the pawl has settled and its stored spring energy has returned to the initial value. The heat left after delivering load work is</p><span class=\"fl-display\">Q_2=Q_1-W=(\\varepsilon+L\\theta)-L\\theta</span><span class=\"fl-display\">=\\varepsilon.</span><p>This energy reaches the cold side through damping of the pawl.</p>",
   "other": {
    "A": "<p>Energy would not close if both heat rejection and stored changes vanished over a step.</p>",
    "B": "<p>This confuses useful work with pawl damping heat.</p>",
@@ -112,27 +112,27 @@ Feynman.add('1-46', 'answers', {
  "MCQ-12": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Attempt frequency times the Boltzmann factor has rate units and the correct hot-side barrier.</p><p><b>Diagnostic reasoning.</b> A rate must have inverse-time units and decrease when its barrier increases. For reversible operation, set opposing rates equal and verify both the Carnot heat ratio and zero power at stall. Move infinitesimally across stall and verify that the predicted direction changes continuously while entropy production changes sign with the chosen event. At the reversible point, require equal nonzero currents, zero entropy production, and zero mechanical power simultaneously.</p>",
+  "why": "<p>The vane bath supplies the pawl energy and the work against the load. Its temperature <span class=\"fl-inline\">T_1</span> sets the Boltzmann factor. Multiply by the attempt frequency to obtain</p><span class=\"fl-display\">r_+=\\frac1\\tau\\exp\\left(-\\frac{\\varepsilon+L\\theta}{k_BT_1}\\right).</span><p>The exponent is dimensionless and the prefactor is an inverse time. Increasing the load lowers the rate.</p>",
   "other": {
    "A": "<p>The prefactor has time rather than inverse-time units and the exponent sign is wrong.</p>",
-   "B": "<p>This is proportional to the reverse pawl-lifting rate.</p>",
+   "B": "<p>The pawl temperature belongs to the reverse activation factor. A dimensionless factor by itself also lacks a rate prefactor.</p>",
    "D": "<p>Energy divided by time is power, not event rate.</p>"
   }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Equal opposing rates give zero net current and allow infinitesimal reversal.</p><p><b>Diagnostic reasoning.</b> Reversibility means balanced nonzero traffic, not a frozen machine. For reversible operation, set opposing rates equal and verify both the Carnot heat ratio and zero power at stall. Move infinitesimally across stall and verify that the predicted direction changes continuously while entropy production changes sign with the chosen event. At the reversible point, require equal nonzero currents, zero entropy production, and zero mechanical power simultaneously.</p>",
+  "why": "<p>The signed step current is <span class=\"fl-inline\">r_+-r_-</span>. At the stall torque it crosses zero, so the two positive rates are equal. A small increase in the resisting load reduces the forward rate and reverses the current. A small decrease restores forward operation.</p>",
   "other": {
    "A": "<p>Thermal transitions continue at stall.</p>",
    "C": "<p>Two reservoirs remain part of the reversible engine.</p>",
-   "D": "<p>The limiting efficiency is Carnot even though power is zero.</p>"
+   "D": "<p>Exactly at stall the net work and net input heat both vanish, giving an undefined ratio. Approaching stall from forward operation gives the Carnot efficiency.</p>"
   }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The equality of exponents gives <i>(ε+Lθ)/T<sub>1</sub>=ε/T<sub>2</sub></i>, which is this ratio.</p><p><b>Diagnostic reasoning.</b> Map the forward event heats directly to the two sides of the equal-exponent equation. For reversible operation, set opposing rates equal and verify both the Carnot heat ratio and zero power at stall. Move infinitesimally across stall and verify that the predicted direction changes continuously while entropy production changes sign with the chosen event. At the reversible point, require equal nonzero currents, zero entropy production, and zero mechanical power simultaneously.</p>",
+  "why": "<p>With equal attempt rates the activated rates balance when the two barrier exponents agree,</p><span class=\"fl-display\">\\frac{\\varepsilon+L\\theta}{T_1}=\\frac{\\varepsilon}{T_2}.</span><p>Identify the numerator on the left as <span class=\"fl-inline\">Q_1</span> and that on the right as <span class=\"fl-inline\">Q_2</span>. Thus <span class=\"fl-inline\">Q_2/Q_1=T_2/T_1</span>. These are heat magnitudes per forward event, so the ratio is defined even at zero net current.</p>",
   "other": {
    "B": "<p>This inverse would exceed one for a heat engine with <i>T<sub>1</sub>&gt;T<sub>2</sub></i>.</p>",
    "C": "<p>Equality holds only when the reservoir temperatures are equal.</p>",
@@ -142,17 +142,17 @@ Feynman.add('1-46', 'answers', {
  "MCQ-15": {
   "answer": "C",
   "page": 7,
-  "why": "<p><i>1-300/450=1/3</i>.</p><p><b>Diagnostic reasoning.</b> Carnot ratios require absolute temperatures and produce a dimensionless result between zero and one. For reversible operation, set opposing rates equal and verify both the Carnot heat ratio and zero power at stall. Move infinitesimally across stall and verify that the predicted direction changes continuously while entropy production changes sign with the chosen event. At the reversible point, require equal nonzero currents, zero entropy production, and zero mechanical power simultaneously.</p>",
+  "why": "<p>Approach stall from positive work output with no extra heat leak. The fraction rejected tends to <span class=\"fl-inline\">T_2/T_1=300/450=2/3</span>. The rest is delivered as work,</p><span class=\"fl-display\">\\eta_{\\rm rev}=1-\\frac{300}{450}=\\frac13\\simeq0.333.</span><p>The mean output power tends to zero in this limit.</p>",
   "other": {
    "A": "<p>This is the cold-to-hot temperature ratio rather than one minus it.</p>",
-   "B": "<p>This would correspond to a different cold temperature.</p>",
-   "D": "<p>This subtracts temperatures without dividing by the hot temperature.</p>"
+   "B": "<p>Dividing the temperature difference by <span class=\"fl-inline\">300\\,\\mathrm K</span> gives <span class=\"fl-inline\">0.500</span>. Efficiency uses the hot reservoir temperature in the denominator.</p>",
+   "D": "<p>An efficiency of <span class=\"fl-inline\">0.150</span> would require a cold temperature of <span class=\"fl-inline\">382.5\\,\\mathrm K</span> for this hot temperature in the reversible limit.</p>"
   }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 7,
-  "why": "<p><i>W=ε(T<sub>1</sub>/T<sub>2</sub>-1)=9.0×10<sup>−21</sup>(0.25)=2.25×10<sup>−21</sup> J</i>.</p><p><b>Diagnostic reasoning.</b> Close the event ledger by checking that hot heat equals barrier heat plus work. For mechanical reversibility, reverse every momentum and respect conservation-law restrictions on accessible phase space. Ask which exact correlations would have to be prepared to make the visible trajectory run backward. Time reversal is a statement about the complete microstate, including velocities and correlations that coarse observation omits.</p>",
+  "why": "<p>At ideal stall the forward event has heat ratio <span class=\"fl-inline\">\\varepsilon/(\\varepsilon+W)=T_2/T_1</span>. Solving for the load work gives</p><span class=\"fl-display\">W=\\varepsilon\\left(\\frac{T_1}{T_2}-1\\right)</span><span class=\"fl-display\">=(9.0\\times10^{-21}\\,\\mathrm J)(0.25)</span><span class=\"fl-display\">=2.25\\times10^{-21}\\,\\mathrm J.</span><p>The same amount is returned on a reverse step. Equal rates make the mean power vanish.</p>",
   "other": {
    "A": "<p>This equals the barrier, not the work obtained from the temperature difference.</p>",
    "B": "<p>This is the barrier times the cold-to-hot ratio.</p>",

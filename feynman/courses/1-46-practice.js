@@ -123,68 +123,74 @@ Feynman.add('1-46', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>A forward step takes <i>ε+Lθ</i> from the hot side and does work <i>Lθ</i>. Heat delivered to the cold side is</p>",
+   "prompt": "<p>A forward step takes <span class=\"fl-inline\">\\varepsilon+L\\theta</span> from the hot side and delivers work <span class=\"fl-inline\">L\\theta</span>. With no other losses, how much heat reaches the cold side?</p>",
    "choices": [
     "zero",
-    "<i>Lθ</i>",
-    "<i>2ε+Lθ</i>",
-    "<i>ε</i>"
-   ]
+    "<span class=\"fl-inline\">L\\theta</span>",
+    "<span class=\"fl-inline\">2\\varepsilon+L\\theta</span>",
+    "<span class=\"fl-inline\">\\varepsilon</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Which expression is the modeled forward rate?</p>",
+   "prompt": "<p>In the ideal activated model, the mean interval between attempts is <span class=\"fl-inline\">\\tau</span>, the vane bath is at <span class=\"fl-inline\">T_1</span> and the pawl bath at <span class=\"fl-inline\">T_2</span>. The barrier is <span class=\"fl-inline\">\\varepsilon</span> and the load work per forward step is <span class=\"fl-inline\">L\\theta</span>. Which is the forward rate?</p>",
    "choices": [
-    "<i>τ </i><span class=\"fl-inline\">e^{+(\\epsilon+L\\theta)/(kT_1)}</span>",
-    "<span class=\"fl-inline\">e^{-\\epsilon/(kT_2)}</span>",
-    "<i>τ<sup>−1</sup></i><span class=\"fl-inline\">e^{-(\\epsilon+L\\theta)/(kT_1)}</span>",
-    "<i>Lθ/τ</i>"
-   ]
+    "<span class=\"fl-inline\">\\tau e^{+(\\varepsilon+L\\theta)/(k_BT_1)}</span>",
+    "<span class=\"fl-inline\">e^{-\\varepsilon/(k_BT_2)}</span>",
+    "<span class=\"fl-inline\">\\tau^{-1}e^{-(\\varepsilon+L\\theta)/(k_BT_1)}</span>",
+    "<span class=\"fl-inline\">L\\theta/\\tau</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>At reversible stall, which condition holds?</p>",
+   "prompt": "<p>In the ideal ratchet with no heat leaks, what condition holds at reversible stall?</p>",
    "choices": [
     "Both event rates are zero",
     "Forward and backward rates are equal",
     "The hot bath is absent",
     "Efficiency is zero by definition"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Equal activated rates imply which reversible heat ratio?</p>",
+   "prompt": "<p>At ideal stall, forward and reverse rates have the same prefactor and are equal. A forward event takes <span class=\"fl-inline\">Q_1=\\varepsilon+L\\theta</span> from the vane bath and deposits <span class=\"fl-inline\">Q_2=\\varepsilon</span> in the pawl bath. What heat ratio follows?</p>",
    "choices": [
-    "<i>Q<sub>2</sub>/Q<sub>1</sub>=T<sub>2</sub>/T<sub>1</sub></i>",
-    "<i>Q<sub>2</sub>/Q<sub>1</sub>=T<sub>1</sub>/T<sub>2</sub></i>",
-    "<i>Q<sub>2</sub>/Q<sub>1</sub>=1</i> always",
-    "<i>Q<sub>2</sub>/Q<sub>1</sub>=Lθ/ε</i>"
-   ]
+    "<span class=\"fl-inline\">Q_2/Q_1=T_2/T_1</span>",
+    "<span class=\"fl-inline\">Q_2/Q_1=T_1/T_2</span>",
+    "<span class=\"fl-inline\">Q_2/Q_1=1</span> always",
+    "<span class=\"fl-inline\">Q_2/Q_1=L\\theta/\\varepsilon</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>A reversible ratchet works between <i>450 K</i> and <i>300 K</i>. Its efficiency is</p>",
+   "prompt": "<p>What limiting efficiency does a tightly coupled ideal ratchet approach between <span class=\"fl-inline\">450\\,\\mathrm K</span> and <span class=\"fl-inline\">300\\,\\mathrm K</span> as it approaches stall from forward operation?</p>",
    "choices": [
     "0.667",
     "0.500",
     "0.333",
     "0.150"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>Let <i>T<sub>1</sub>=400 K</i>, <i>T<sub>2</sub>=320 K</i>, and <i>ε=9.0×10<sup>−21</sup> J</i>. Reversible work per step is</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">T_1=400\\,\\mathrm K</span>, <span class=\"fl-inline\">T_2=320\\,\\mathrm K</span> and <span class=\"fl-inline\">\\varepsilon=9.0\\times10^{-21}\\,\\mathrm J</span>. At ideal reversible stall, what work is delivered by one forward event?</p>",
    "choices": [
     "<i>9.0×10<sup>−21</sup> J</i>",
     "<i>7.2×10<sup>−21</sup> J</i>",
     "<i>1.8×10<sup>−21</sup> J</i>",
     "<i>2.25×10<sup>−21</sup> J</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
