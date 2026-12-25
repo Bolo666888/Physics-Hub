@@ -723,19 +723,22 @@ Feynman.add('2-20', 'practice', {
    "id": "FRQ-18",
    "page": 20,
    "title": "The source hidden at the spherical origin",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why <i>f(t-r/c)/r</i> is singular at <i>r=0</i>.</p><p><b>(b) (3 points)</b> Compare the issue with the electrostatic potential <i>1/r</i>.</p><p><b>(c) (3 points)</b> Use energy flux to argue that a source or inner boundary must be present.</p><p><b>(d) (3 points)</b> Replace the point idealization by a finite source and describe which far-zone result survives.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why <i>f(t-r/c)/r</i> is singular at <i>r=0</i>.</p><p><b>(b) (3 points)</b> Compare the issue with the electrostatic potential <i>1/r</i>.</p><p><b>(c) (3 points)</b> Use energy flux to argue that a source or inner boundary must be present.</p><p><b>(d) (3 points)</b> Replace the point idealization by a finite source and describe which far-zone result survives.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Near field and far radiation",
-   "prompt": "<p><b>(a) (3 points)</b> List four diagnostics distinguishing far-zone radiation from reactive near fields.</p><p><b>(b) (3 points)</b> A source field contains terms proportional to <i>1/r<sup>3</sup></i>, <i>1/r<sup>2</sup></i>, and <i>1/r</i>. Which dominates far away and why?</p><p><b>(c) (3 points)</b> Explain the local plane-wave approximation to a spherical far field.</p><p><b>(d) (3 points)</b> Design a multi-radius measurement that estimates the start of the far zone.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> List four diagnostics distinguishing far-zone radiation from reactive near fields.</p><p><b>(b) (3 points)</b> A source field contains terms proportional to <i>1/r<sup>3</sup></i>, <i>1/r<sup>2</sup></i>, and <i>1/r</i>. Which dominates far away and why?</p><p><b>(c) (3 points)</b> Explain the local plane-wave approximation to a spherical far field.</p><p><b>(d) (3 points)</b> Design a multi-radius measurement that estimates the start of the far zone.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Complete audit of a remote radiator",
-   "prompt": "<p><b>(a) (3 points)</b> A localized transmitter emits a finite polarized pulse. Specify the source, field, and detector variables needed for a model.</p><p><b>(b) (3 points)</b> Construct the plane-wave or Fourier description appropriate near the detector.</p><p><b>(c) (3 points)</b> Construct the spherical spreading and energy audit from source to detector.</p><p><b>(d) (3 points)</b> Propose at least five measurements that can falsify or refine the model.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A localized transmitter emits a finite polarized pulse. Specify the source, field, and detector variables needed for a model.</p><p><b>(b) (3 points)</b> Construct the plane-wave or Fourier description appropriate near the detector.</p><p><b>(c) (3 points)</b> Construct the spherical spreading and energy audit from source to detector.</p><p><b>(d) (3 points)</b> Propose at least five measurements that can falsify or refine the model.</p>",
+   "section": "4"
   }
  ]
 });
