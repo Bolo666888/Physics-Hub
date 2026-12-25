@@ -14,12 +14,12 @@ Feynman.add('3-03', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Which expression for <i>A(farrow i)</i> multiplies successive transitions and sums over the unobserved intermediate label?</p>",
+   "prompt": "<p>Which expression for <span class=\"fl-inline\">A(f\\leftarrow i)</span> multiplies successive transitions and sums over the unobserved intermediate label?</p>",
    "choices": [
     "For The laws for combining amplitudes, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition, within the approximation named in the question.",
     "Treat every relative phase in The laws for combining amplitudes as one unobservable global phase and delete all cross terms from the prediction, for the complete recorded event in this run.",
     "Replace the prepared The laws for combining amplitudes state by simultaneous sharp classical values for every quantity, regardless of the apparatus, under the stated preparation and detector settings.",
-    "<i>A(farrow i)=Σ<sub>j</sub>A(farrow j)A(jarrow i), P(f|i)=|A(farrow i)|<sup>2</sup></i>"
+    "<span class=\"fl-inline\">A(f\\leftarrow i)=\\sum_j A(f\\leftarrow j)A(j\\leftarrow i)</span>, <span class=\"fl-inline\">P(f\\mid i)=|A(f\\leftarrow i)|^2</span>"
    ]
   },
   {

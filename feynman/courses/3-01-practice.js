@@ -214,7 +214,7 @@ Feynman.add('3-01', 'practice', {
    "page": 10,
    "prompt": "<p>A process goes from <i>i</i> through unobserved alternatives <i>j</i> to <i>f</i>. Which relation implements multiplication along a chain and addition across chains?</p>",
    "choices": [
-    "<i>P(f)=|A<sub>f</sub>|<sup>2</sup>, A<sub>f</sub>=Σ<sub>j</sub>A(farrow j)A(jarrow i)</i>",
+    "<span class=\"fl-inline\">P(f)=|A_f|^2</span>, <span class=\"fl-inline\">A_f=\\sum_j A(f\\leftarrow j)A(j\\leftarrow i)</span>",
     "For First principles of quantum mechanics, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
     "Treat every relative phase in First principles of quantum mechanics as one unobservable global phase and delete all cross terms from the prediction.",
     "Replace the prepared First principles of quantum mechanics state by simultaneous sharp classical values for every quantity, regardless of the apparatus."
