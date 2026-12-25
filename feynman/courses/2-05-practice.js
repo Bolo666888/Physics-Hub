@@ -483,24 +483,26 @@ Feynman.add('2-05', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>What is the outward electrostatic pressure on a conductor surface in vacuum?</p>",
+   "prompt": "<p>At a smooth conducting surface in electrostatic equilibrium in vacuum, what is the outward electrostatic pressure for surface charge density <span class=\"fl-inline\">\\sigma</span>?</p>",
    "choices": [
-    "<i>p=σ<sup>2</sup>/ε<sub>0</sub></i>",
-    "<i>p=σ<sup>2</sup>/(2ε<sub>0</sub>)</i>",
-    "<i>p=σ/(2ε<sub>0</sub>)</i>",
-    "<i>p=ε<sub>0</sub>/σ<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">p=\\sigma^2/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">p=\\sigma^2/(2\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">p=\\sigma/(2\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">p=\\epsilon_0/\\sigma^2</span>"
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A student analyzing electrostatic pressure claims: '<i>p=σ<sup>2</sup>/ε<sub>0</sub></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A conducting patch has density <span class=\"fl-inline\">\\sigma</span> with <span class=\"fl-inline\">\\sigma^2/\\epsilon_0=4.0\\,\\mathrm{Pa}</span>. Its density doubles. What is its new outward pressure?</p>",
    "choices": [
-    "The claim fails because the force-producing field excludes the patch's self-field and equals half the total exterior jump",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">8.0\\,\\mathrm{Pa}</span>",
+    "<span class=\"fl-inline\">16\\,\\mathrm{Pa}</span>",
+    "<span class=\"fl-inline\">4.0\\,\\mathrm{Pa}</span>",
+    "<span class=\"fl-inline\">2.0\\,\\mathrm{Pa}</span>"
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-43",
@@ -511,18 +513,20 @@ Feynman.add('2-05', 'practice', {
     "The conductor interior field grows with curvature.",
     "Charge loses conservation at sharp points.",
     "Potential becomes discontinuous across the metal."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>A student analyzing sharp conductors claims: 'The conductor interior field grows with curvature.' Which assessment is most precise?</p>",
+   "prompt": "<p>Two conducting spheres of radii <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">3R</span> are far apart and joined by a thin wire at a common nonzero potential. Neglect mutual distortion and the wire's field. Which prediction follows?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because surface charge redistributes to maintain one potential, and tighter curvature generally demands a steeper outside potential change",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "The field in the smaller sphere's metal is three times as large.",
+    "The two exterior surface fields are equal.",
+    "The exterior field at the smaller sphere is three times as large.",
+    "The exterior field at the larger sphere is three times as large."
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-45",
@@ -533,62 +537,68 @@ Feynman.add('2-05', 'practice', {
     "Zero, by the equipotential boundary and uniqueness.",
     "An inverse-square field from the nearest surface charge.",
     "An arbitrary divergence-free field."
-   ]
+   ],
+   "section": "10"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>A student analyzing empty cavity claims: 'A uniform copy of any external field.' Which assessment is most precise?</p>",
+   "prompt": "<p>A closed empty cavity lies inside a conductor held at <span class=\"fl-inline\">+12\\,\\mathrm V</span> relative to a reference. Nearby external electrodes produce a static field outside. What can an ideal probe at the cavity center measure?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because constant potential solves Laplace's equation on the cavity and uniqueness excludes another solution",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "Zero potential and the applied field",
+    "A potential depending on cavity shape and a uniform nonzero field",
+    "<span class=\"fl-inline\">+12\\,\\mathrm V</span> and zero electric field",
+    "Zero potential and zero electric field"
+   ],
+   "section": "10"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>A charge <i>q</i> is placed in a cavity. What is the net induced charge on the inner surface?</p>",
+   "prompt": "<p>A charge <span class=\"fl-inline\">q</span> sits inside a closed cavity without touching its wall. The surrounding conductor is in electrostatic equilibrium. What net charge is induced on the inner surface?</p>",
    "choices": [
-    "<i>+q</i>",
-    "<i>-q</i>",
+    "<span class=\"fl-inline\">+q</span>",
+    "<span class=\"fl-inline\">-q</span>",
     "Zero for every conductor.",
-    "<i>-q/2</i>"
-   ]
+    "<span class=\"fl-inline\">-q/2</span>"
+   ],
+   "section": "10"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A student analyzing charged cavity claims: '<i>+q</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">+3.0\\,\\mathrm{nC}</span> charge is held off center in a spherical cavity of a conductor. Which description of the induced inner charge is correct?</p>",
    "choices": [
-    "The claim fails because a Gaussian surface in field-free metal must enclose zero total charge",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">-3.0\\,\\mathrm{nC}</span> with nonuniform density",
+    "<span class=\"fl-inline\">+3.0\\,\\mathrm{nC}</span> with nonuniform density",
+    "<span class=\"fl-inline\">-3.0\\,\\mathrm{nC}</span> with uniform density",
+    "Zero net charge with uniform density"
+   ],
+   "section": "10"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>If the conductor containing charge <i>q</i> in its cavity remains neutral, what net charge appears on the outside?</p>",
+   "prompt": "<p>If a charge <span class=\"fl-inline\">q</span> is put inside the only cavity of an isolated neutral conductor without touching it, what net charge appears on the outside?</p>",
    "choices": [
-    "<i>-q</i>",
+    "<span class=\"fl-inline\">-q</span>",
     "Zero.",
-    "<i>+q</i>",
-    "<i>+2q</i>"
-   ]
+    "<span class=\"fl-inline\">+q</span>",
+    "<span class=\"fl-inline\">+2q</span>"
+   ],
+   "section": "10"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>A student analyzing neutral conductor cavity claims: '<i>-q</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>An isolated conductor carries net charge <span class=\"fl-inline\">Q</span> before a separate charge <span class=\"fl-inline\">q</span> is suspended in its only cavity. No charge is transferred to the metal. What is the net charge on the outer surface?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because the inner surface carries <i>-q</i>, so neutrality requires compensating <i>+q</i> on the outer surface"
-   ]
+    "<span class=\"fl-inline\">-q</span>",
+    "<span class=\"fl-inline\">Q-q</span>",
+    "<span class=\"fl-inline\">Q</span>",
+    "<span class=\"fl-inline\">Q+q</span>"
+   ],
+   "section": "10"
   },
   {
    "id": "FRQ-01",

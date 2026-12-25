@@ -202,52 +202,52 @@ Feynman.add('2-05', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The force-producing field excludes the patch's self-field and equals half the total exterior jump.</p>"
+  "why": "<p>The field acting on a small surface patch excludes the field it creates itself. In the smooth-surface limit, average the limiting fields just outside and inside to remove the patch's opposing self-fields.</p><span class=\"fl-display\">E_{\\rm other}=\\frac12\\left(\\frac{\\sigma}{\\epsilon_0}+0\\right).</span><p>The outward force per area is <span class=\"fl-inline\">\\sigma E_{\\rm other}=\\sigma^2/(2\\epsilon_0)</span>. Reversing the sign of the surface charge leaves the pressure outward.</p>"
  },
  "MCQ-42": {
   "answer": "A",
   "page": 27,
-  "why": "<p>The stated claim substitutes '<i>p=σ<sup>2</sup>/ε<sub>0</sub></i>' for the valid conclusion '<i>p=σ<sup>2</sup>/(2ε<sub>0</sub>)</i>.' the force-producing field excludes the patch's self-field and equals half the total exterior jump.</p>"
+  "why": "<p>Use <span class=\"fl-inline\">p=\\sigma^2/(2\\epsilon_0)</span>. Doubling <span class=\"fl-inline\">\\sigma</span> multiplies the pressure by four, giving <span class=\"fl-inline\">8.0\\,\\mathrm{Pa}</span>. The factor of one half accounts for removing the field of the surface patch from its own force. Multiplying the new surface charge by the entire exterior field would double the correct result.</p>"
  },
  "MCQ-43": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Surface charge redistributes to maintain one potential, and tighter curvature generally demands a steeper outside potential change.</p>"
+  "why": "<p>A conducting surface is equipotential. A small spacing to the next equipotential means a large normal potential gradient. Charge redistribution often makes these contours crowd near an exposed point. The local geometry and the rest of the boundary together determine the enhancement.</p>"
  },
  "MCQ-44": {
   "answer": "C",
   "page": 28,
-  "why": "<p>The stated claim substitutes 'The conductor interior field grows with curvature.' for the valid conclusion 'Equipotential geometry requires concentrated surface charge and a large normal gradient..' surface charge redistributes to maintain one potential, and tighter curvature generally demands a steeper outside potential change.</p>"
+  "why": "<p>For two well-separated spheres joined by a thin wire, approximate each surface potential by <span class=\"fl-inline\">V=kQ/R</span>. Equal potentials require charge proportional to radius. The surface field is then <span class=\"fl-inline\">E=kQ/R^2=V/R</span>. The smaller sphere has the larger field outside while both interiors remain field-free.</p>"
  },
  "MCQ-45": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Constant potential solves Laplace's equation on the cavity and uniqueness excludes another solution.</p>"
+  "why": "<p>The empty cavity has no volume charge, so <span class=\"fl-inline\">\\nabla^2\\phi=0</span>. Its whole wall lies on one connected equipotential conductor. A constant potential equal to that wall value solves the problem. By uniqueness it is the only solution, giving zero field throughout the cavity.</p>"
  },
  "MCQ-46": {
   "answer": "C",
   "page": 29,
-  "why": "<p>The stated claim substitutes 'A uniform copy of any external field.' for the valid conclusion 'Zero, by the equipotential boundary and uniqueness..' constant potential solves Laplace's equation on the cavity and uniqueness excludes another solution.</p>"
+  "why": "<p>The cavity wall is at the conductor's common potential. With no interior source the potential is constant throughout the cavity, so the field is zero. Outside electrodes may change the conductor's potential relative to a remote reference without creating a potential difference between two interior points.</p>"
  },
  "MCQ-47": {
   "answer": "B",
   "page": 30,
-  "why": "<p>A Gaussian surface in field-free metal must enclose zero total charge.</p>"
+  "why": "<p>Surround the cavity by a closed Gaussian surface lying wholly in the conducting material. The field there is zero. The enclosed charge therefore obeys <span class=\"fl-inline\">q+Q_{\\rm inner}=0</span>. This fixes the total induced charge regardless of whether the source sits at the cavity center.</p>"
  },
  "MCQ-48": {
   "answer": "A",
   "page": 30,
-  "why": "<p>The stated claim substitutes '<i>+q</i>' for the valid conclusion '<i>-q</i>.' a Gaussian surface in field-free metal must enclose zero total charge.</p>"
+  "why": "<p>A Gaussian surface in the metal must enclose zero net charge. The source contributes <span class=\"fl-inline\">+3.0\\,\\mathrm{nC}</span>, so the inner wall carries <span class=\"fl-inline\">-3.0\\,\\mathrm{nC}</span>. An off-center source breaks spherical symmetry. The local density can vary sharply even though its integral is fixed.</p>"
  },
  "MCQ-49": {
   "answer": "C",
   "page": 31,
-  "why": "<p>The inner surface carries <i>-q</i>, so neutrality requires compensating <i>+q</i> on the outer surface.</p>"
+  "why": "<p>Keep the charge in the cavity separate from the charge belonging to the metal. The inner surface carries <span class=\"fl-inline\">-q</span>. For neutral isolated metal, <span class=\"fl-inline\">Q_{\\rm inner}+Q_{\\rm outer}=0</span>, so the outside has <span class=\"fl-inline\">+q</span>. A Gaussian surface outside the whole system then encloses net charge <span class=\"fl-inline\">q</span>.</p>"
  },
  "MCQ-50": {
   "answer": "D",
   "page": 32,
-  "why": "<p>The stated claim substitutes '<i>-q</i>' for the valid conclusion '<i>+q</i>.' the inner surface carries <i>-q</i>, so neutrality requires compensating <i>+q</i> on the outer surface.</p>"
+  "why": "<p>The inner wall carries <span class=\"fl-inline\">-q</span> to cancel the enclosed source in a Gaussian surface inside the metal. The isolated conductor retains its own net charge <span class=\"fl-inline\">Q</span>. Thus</p><span class=\"fl-display\">Q_{\\rm outer}=Q-Q_{\\rm inner}=Q+q.</span><p>For <span class=\"fl-inline\">Q=0</span> this reduces to <span class=\"fl-inline\">+q</span>. If the conductor were grounded, charge could be exchanged with the reservoir and the fixed-<span class=\"fl-inline\">Q</span> step would need revision.</p>"
  },
  "FRQ-01": {
   "page": 32,
