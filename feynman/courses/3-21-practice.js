@@ -695,25 +695,29 @@ Feynman.add('3-21', 'practice', {
    "id": "FRQ-14",
    "page": 17,
    "title": "Fluxoid in a thin ring",
-   "prompt": "<p>A superconducting ring is thin enough that current cannot be neglected along the contour.</p><p><b>(a) (3 points)</b> Derive the quantized fluxoid relation rather than bare-flux quantization.</p><p><b>(b) (3 points)</b> Explain how finite penetration and kinetic inductance enter qualitatively.</p><p><b>(c) (3 points)</b> Describe the energy branches as external flux is varied.</p><p><b>(d) (3 points)</b> Identify the physical process that switches between neighboring branches.</p>"
+   "prompt": "<p>A superconducting ring is thin enough that current cannot be neglected along the contour.</p><p><b>(a) (3 points)</b> Derive the quantized fluxoid relation rather than bare-flux quantization.</p><p><b>(b) (3 points)</b> Explain how finite penetration and kinetic inductance enter qualitatively.</p><p><b>(c) (3 points)</b> Describe the energy branches as external flux is varied.</p><p><b>(d) (3 points)</b> Identify the physical process that switches between neighboring branches.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Amplitude-phase hydrodynamics",
-   "prompt": "<p>A charged coherent field obeys the minimally coupled Schrödinger equation and is written <i>ψ=√(ρ) e<sup>iθ</sup></i>.</p><p><b>(a) (3 points)</b> Separate the imaginary part and identify the conserved density flow.</p><p><b>(b) (3 points)</b> Write the real phase equation including kinetic, electromagnetic, and quantum-pressure terms.</p><p><b>(c) (3 points)</b> Take a gradient to obtain the gauge-invariant Euler-like force equation.</p><p><b>(d) (3 points)</b> Interpret the convective derivative without assigning trajectories to named pairs.</p>"
+   "prompt": "<p>A charged coherent field obeys the minimally coupled Schrödinger equation and is written <i>ψ=√(ρ) e<sup>iθ</sup></i>.</p><p><b>(a) (3 points)</b> Separate the imaginary part and identify the conserved density flow.</p><p><b>(b) (3 points)</b> Write the real phase equation including kinetic, electromagnetic, and quantum-pressure terms.</p><p><b>(c) (3 points)</b> Take a gradient to obtain the gauge-invariant Euler-like force equation.</p><p><b>(d) (3 points)</b> Interpret the convective derivative without assigning trajectories to named pairs.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Quantum pressure and density scale",
-   "prompt": "<p>A one-dimensional coherent density changes appreciably over a characteristic length L near a boundary.</p><p><b>(a) (3 points)</b> Estimate the size of the quantum-pressure energy Q.</p><p><b>(b) (3 points)</b> Compare its force scale with a smooth external force and identify a long-wavelength criterion for neglect.</p><p><b>(c) (3 points)</b> Explain why Q vanishes in uniform bulk but matters near nodes or interfaces.</p><p><b>(d) (3 points)</b> State one limitation of the single-component nondissipative hydrodynamic equation.</p>"
+   "prompt": "<p>A one-dimensional coherent density changes appreciably over a characteristic length L near a boundary.</p><p><b>(a) (3 points)</b> Estimate the size of the quantum-pressure energy Q.</p><p><b>(b) (3 points)</b> Compare its force scale with a smooth external force and identify a long-wavelength criterion for neglect.</p><p><b>(c) (3 points)</b> Explain why Q vanishes in uniform bulk but matters near nodes or interfaces.</p><p><b>(d) (3 points)</b> State one limitation of the single-component nondissipative hydrodynamic equation.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Two-mode Josephson coupling",
-   "prompt": "<p>Two bulk superconductors have amplitudes <i>Ψ<sub>1</sub>=√(ρ<sub>1</sub>)</i><span class=\"fl-inline\">e^{i\\theta_1}</span> and <i>Ψ<sub>2</sub>=√(ρ<sub>2</sub>)</i><span class=\"fl-inline\">e^{i\\theta_2}</span>, weakly coupled across a barrier.</p><p><b>(a) (3 points)</b> Explain why the physical phase difference must be gauge completed across the link.</p><p><b>(b) (3 points)</b> Use weak coherent coupling to motivate a sine current-phase relation.</p><p><b>(c) (3 points)</b> State the maximum zero-voltage current and its dependence on phase.</p><p><b>(d) (3 points)</b> Describe what increasing barrier thickness generally does to the coupling and critical current.</p>"
+   "prompt": "<p>Two bulk superconductors have amplitudes <i>Ψ<sub>1</sub>=√(ρ<sub>1</sub>)</i><span class=\"fl-inline\">e^{i\\theta_1}</span> and <i>Ψ<sub>2</sub>=√(ρ<sub>2</sub>)</i><span class=\"fl-inline\">e^{i\\theta_2}</span>, weakly coupled across a barrier.</p><p><b>(a) (3 points)</b> Explain why the physical phase difference must be gauge completed across the link.</p><p><b>(b) (3 points)</b> Use weak coherent coupling to motivate a sine current-phase relation.</p><p><b>(c) (3 points)</b> State the maximum zero-voltage current and its dependence on phase.</p><p><b>(d) (3 points)</b> Describe what increasing barrier thickness generally does to the coupling and critical current.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-18",
