@@ -302,101 +302,101 @@ Feynman.add('3-20', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The spectrum supplies the possible outcomes; the midpoint is an ensemble mean unless it independently belongs to the spectrum with nonzero weight. Deeper check: Describe a repeated-measurement histogram whose average approaches the expectation.</p>",
+  "why": "<p>The energy projector for either occupied level has probability one-half. Over many identically prepared copies the histogram has two peaks with approximately equal counts, so its average tends to</p><span class=\"fl-display\">\\langle H\\rangle=(E_1+E_2)/2.</span><p>For distinct levels this mean lies between the two recorded values. The variance is <span class=\"fl-inline\">(E_2-E_1)^2/4</span>.</p>",
   "other": {
-   "B": "<p>Expectation is not generally a single-shot result.</p>",
-   "C": "<p>A discrete two-component preparation does not create a continuous uniform spectrum.</p>",
-   "D": "<p>Measured energy is real and does not combine eigenvalues into a complex number.</p>"
+   "B": "<p>The midpoint is an ensemble statistic. There is no weight there in the given preparation.</p>",
+   "C": "<p>The preparation has support on two discrete outcomes. A continuous interval would require a different spectral distribution.</p>",
+   "D": "<p>An ideal measurement of a Hermitian Hamiltonian returns a real eigenvalue. It does not package two energies into an amplitude.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Both numerator and denominator acquire <i>|7i|<sup>2</sup>=49</i>, which cancels exactly. Deeper check: Explain why the same invariance makes normalization convenient but not logically mandatory in variational work.</p>",
+  "why": "<p>The bra gains the conjugate factor <span class=\"fl-inline\">-7i</span> while the ket gains <span class=\"fl-inline\">7i</span>. Both quadratic forms are multiplied by <span class=\"fl-inline\">49</span>.</p><span class=\"fl-display\">R[7i\\chi]=\\frac{49\\langle\\chi|H|\\chi\\rangle}{49\\langle\\chi|\\chi\\rangle}=R[\\chi].</span><p>One can therefore optimize the shape of a nonzero trial function without first fixing its normalization, provided the denominator is retained.</p>",
   "other": {
-   "A": "<p>A global factor cancels rather than surviving linearly.</p>",
-   "B": "<p>Equal multiplication of numerator and denominator leaves their ratio fixed.</p>",
-   "D": "<p>Global phase cannot reverse the outcome statistics of a Hermitian observable.</p>"
+   "A": "<p>The ket factor is accompanied by its complex conjugate from the bra.</p>",
+   "B": "<p>The numerator alone grows by this amount. The denominator grows by exactly the same amount.</p>",
+   "D": "<p>The product <span class=\"fl-inline\">(-7i)(7i)</span> is positive. A global phase cannot reverse an energy.</p>"
   }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Any coherent superposition within a degenerate eigenspace is still an eigenstate of H with the shared eigenvalue. Deeper check: Construct two different normalized states with identical sharp energy in a degenerate subspace.</p>",
+  "why": "<p>Write the variance as <span class=\"fl-inline\">\\sum_n p_n(E_n-\\bar E)^2</span>. All terms are nonnegative, so zero variance forces every component of positive weight to have <span class=\"fl-inline\">E_n=\\bar E</span>.</p><p>For orthonormal <span class=\"fl-inline\">|u\\rangle</span> and <span class=\"fl-inline\">|v\\rangle</span> with energy <span class=\"fl-inline\">E</span>, both <span class=\"fl-inline\">|u\\rangle</span> and <span class=\"fl-inline\">(|u\\rangle+i|v\\rangle)/\\sqrt2</span> are normalized, distinct, sharp-energy states. Each evolves with the same phase <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>.</p>",
   "other": {
-   "A": "<p>Degeneracy permits many distinct eigenvectors and their superpositions.</p>",
-   "C": "<p>Sharp energy may be nonzero and still acquires a global time phase.</p>",
-   "D": "<p>Other noncommuting observables can remain uncertain.</p>"
+   "A": "<p>A degenerate eigenspace contains many possible normalized rays. Energy does not select a preferred basis within it.</p>",
+   "C": "<p>Vanishing spread places no restriction on the value of the mean energy or its time phase.</p>",
+   "D": "<p>Another observable can distinguish components within the energy eigenspace and have a nonzero spread.</p>"
   }
  },
  "MCQ-34": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Cross terms in ⟨ <i>A</i>⟩ contain the relative phase only when ⟨ <i>E<sub>1</sub>|A|E<sub>2</sub></i>⟩<i>≠0</i>. Deeper check: Derive the phase oscillation frequency from the two energies.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">A_{12}=\\langle E_1|A|E_2\\rangle</span>. The two cross terms for a Hermitian observable combine into</p><span class=\"fl-display\">2\\,\\mathrm{Re}\\!\\left[C_1^*C_2 A_{12}e^{-i(E_2-E_1)t/\\hbar}\\right].</span><p>If both amplitudes are coherent and <span class=\"fl-inline\">A_{12}\\ne0</span>, the expectation oscillates at angular frequency <span class=\"fl-inline\">|E_2-E_1|/\\hbar</span>. For example, a projector onto the normalized sum of the two kets has <span class=\"fl-inline\">A_{12}=1/2</span>.</p>",
   "other": {
-   "A": "<p>An energy measurement is diagonal in its eigenbasis and discards the relative phase.</p>",
-   "C": "<p>Unitary evolution preserves norm exactly.</p>",
-   "D": "<p>The identity has no off-diagonal physical sensitivity and yields one for every normalized state.</p>"
+   "A": "<p>Energy is diagonal in this basis. Each energy probability involves the modulus of just one coefficient.</p>",
+   "C": "<p>The orthogonal energy kets make the norm a sum of two time-independent populations.</p>",
+   "D": "<p>An identity multiple has zero off-diagonal overlap between orthogonal energy eigenstates.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Setting <i>V=0</i> leaves the kinetic operator <i>p<sup>2</sup>/(2m)=-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>/(2m)</i>. Deeper check: Apply the operator to a plane wave and recover <i>E=p<sup>2</sup>/(2m)</i>.</p>",
+  "why": "<p>With the free-particle energy zero chosen at rest, the Hamiltonian is <span class=\"fl-inline\">\\mathbf p^2/(2m)</span>. Apply it to a plane wave to check the sign.</p><span class=\"fl-display\">-\\frac{\\hbar^2}{2m}\\nabla^2 e^{i\\mathbf k\\cdot\\mathbf r}</span><span class=\"fl-display\">=\\frac{\\hbar^2 k^2}{2m}e^{i\\mathbf k\\cdot\\mathbf r}.</span><p>The eigenvalue is <span class=\"fl-inline\">p^2/(2m)</span> and is independent of the direction of propagation.</p>",
   "other": {
-   "B": "<p>Dividing momentum by mass gives velocity, not the Hamiltonian.</p>",
-   "C": "<p>The proposed coefficient lacks the units needed to convert inverse length squared into energy.</p>",
-   "D": "<p>Free motion can carry nonzero kinetic energy despite zero potential.</p>"
+   "B": "<p>This is a vector velocity operator. Energy is a scalar and depends quadratically on the momentum.</p>",
+   "C": "<p>This coefficient gives the wrong units and a negative eigenvalue on a nonconstant plane wave.</p>",
+   "D": "<p>Setting the potential to zero leaves the kinetic energy of moving states intact.</p>"
   }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The formal differential expression is symmetric only on a domain whose endpoint behavior cancels the surface term. Deeper check: Compare periodic and vanishing endpoint conditions for a finite interval.</p>",
+  "why": "<p>To move derivatives between two test functions one must integrate by parts. On <span class=\"fl-inline\">[0,L]</span> the momentum boundary term is proportional to <span class=\"fl-inline\">[\\phi^*\\psi]_0^L</span>. For the second derivative it is proportional to</p><span class=\"fl-display\">[\\phi^*\\psi'-(\\phi')^*\\psi]_0^L.</span><p>Both vanish for periodic functions with matching derivatives where required. Zero endpoint values also make both forms vanish, although that restriction alone makes momentum symmetric without making it self-adjoint on the interval.</p>",
   "other": {
-   "B": "<p>Boundary choices do not alter universal constants.</p>",
-   "C": "<p>Periodic or vanishing boundaries allow complex wavefunctions.</p>",
-   "D": "<p>Derivative operators are precisely the ones that generate boundary terms.</p>"
+   "B": "<p>Boundary conditions restrict the domain and spectrum, while <span class=\"fl-inline\">\\hbar</span> stays fixed.</p>",
+   "C": "<p>A complex plane wave can satisfy periodic boundary conditions and carry nonzero momentum.</p>",
+   "D": "<p>Endpoint terms arise precisely because the operators differentiate. A real multiplicative potential needs no integration by parts.</p>"
   }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Both lie above or at the true ground energy; the lower upper bound constrains it more tightly. Deeper check: Explain why adding more variational parameters cannot raise the optimized minimum if the old family remains included.</p>",
+  "why": "<p>Each variational result bounds the ground energy from above. On a number line the constraints combine to give</p><span class=\"fl-display\">E_0\\le -5.1\\,\\mathrm{eV}&lt;-4.8\\,\\mathrm{eV}.</span><p>The tighter bound lowers the ceiling by <span class=\"fl-inline\">0.3\\,\\mathrm{eV}</span>. A nested enlargement of a trial family cannot raise the true optimized minimum, since every old trial state is still an option.</p>",
   "other": {
-   "A": "<p>For negative energies, more negative means numerically lower and therefore the tighter upper bound.</p>",
-   "B": "<p>Enlarging a trial family can lower its minimum, so the bounds need not match.</p>",
-   "C": "<p>Global phase has no bearing on an energy quotient.</p>"
+   "A": "<p>A numerically higher upper bound permits more possible ground energies and gives less information.</p>",
+   "B": "<p>The two numbers exclude different intervals of possible energies. The variational principle does not force different trial families to tie.</p>",
+   "C": "<p>A global phase cancels in the energy quotient, so its value has no bearing on the comparison.</p>"
   }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Each derivative contributes one inverse width, so the squared-gradient expectation scales as <i>1/a<sup>2</sup></i>. Deeper check: Use the scaling to explain why attraction and kinetic energy can select a finite atomic size.</p>",
+  "why": "<p>A uniform dilation by two reduces each spatial derivative by a factor of two after the normalization and volume factors cancel. Squaring the gradient gives <span class=\"fl-inline\">T(2a)=T(a)/4</span>.</p><p>For a Coulomb trial family the energy has the form</p><span class=\"fl-display\">E(a)=A/a^2-B/a,\\quad A,B&gt;0.</span><p>The minimum at <span class=\"fl-inline\">a=2A/B</span> shows how two different width dependences can select a finite atomic size.</p>",
   "other": {
-   "A": "<p>Spatial extent and gradient energy vary inversely rather than proportionally.</p>",
-   "B": "<p>Normalization removes overall amplitude but not spatial-scale dependence.</p>",
-   "C": "<p>Dilation does not reverse the positive kinetic quadratic form.</p>"
+   "A": "<p>The increased volume is compensated by the normalization factor. The rescaled gradient is smaller.</p>",
+   "B": "<p>Normalization cancels the volume scale but leaves the inverse lengths from derivatives.</p>",
+   "C": "<p>Kinetic energy is proportional to an integral of squared gradient magnitudes. A dilation preserves its nonnegative sign.</p>"
   }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The delta function enforces equality of input and output coordinates, and multiplication supplies the eigenvalue x. Deeper check: Insert the kernel into a double integral and show it reproduces <i>xψ(x)</i>.</p>",
+  "why": "<p>Using <span class=\"fl-inline\">\\hat x|x'\\rangle=x'|x'\\rangle</span> gives <span class=\"fl-inline\">x'\\delta(x-x')=x\\delta(x-x')</span> as distributions. For any test bra and ket,</p><span class=\"fl-display\">\\iint\\phi^*(x)x\\delta(x-x')\\psi(x')\\,dx'\\,dx</span><span class=\"fl-display\">=\\int\\phi^*(x)x\\psi(x)\\,dx.</span><p>The inner integral gives precisely the coordinate function <span class=\"fl-inline\">x\\psi(x)</span>.</p>",
   "other": {
-   "A": "<p>A delta derivative appears in a momentum kernel with convention-dependent placement, not in x multiplication.</p>",
-   "C": "<p>Reflection is a parity operation, not the position operator.</p>",
-   "D": "<p>A constant kernel integrates all input positions and does not multiply locally by x.</p>"
+   "A": "<p>Differentiating the delta kernel generates the momentum operator acting on a test function.</p>",
+   "C": "<p>The support is <span class=\"fl-inline\">x'=-x</span>, giving <span class=\"fl-inline\">\\psi(-x)</span> and hence reflection.</p>",
+   "D": "<p>A constant kernel integrates the input over all coordinates and cannot multiply its local value by <span class=\"fl-inline\">x</span>.</p>"
   }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 15,
-  "why": "<p>A mean constrains only the first moment; certainty at zero additionally requires zero variance and an idealized position eigenstate. Deeper check: Construct a two-peaked distribution with zero mean and large variance.</p>",
+  "why": "<p>Consider an equal mixture of two narrow position distributions centered at <span class=\"fl-inline\">-10</span> and <span class=\"fl-inline\">+10</span> in the same length units, each of variance one. Their signed means cancel, while the second moment is <span class=\"fl-inline\">10^2+1=101</span>.</p><p>Certainty at zero would require vanishing spread. A perfect point eigenket is an idealization in continuous space.</p>",
   "other": {
-   "A": "<p>Expectation zero is not the equation <i>x̂|ψ</i>⟩<i>=0</i>.</p>",
-   "B": "<p>Symmetric packets commonly have positive variance.</p>",
-   "C": "<p>Cancellation of signed coordinates uses outcomes on both sides, not exclusively negative values.</p>"
+   "A": "<p>Many different distributions have the same first moment. It does not identify an eigenstate.</p>",
+   "B": "<p>The formula for the variance also requires <span class=\"fl-inline\">\\langle x^2\\rangle</span>, which remains unspecified.</p>",
+   "C": "<p>Strictly negative outcomes with finite mean cannot give a zero mean. Opposite signs can balance.</p>"
   }
  },
  "MCQ-41": {

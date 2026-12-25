@@ -363,24 +363,26 @@ Feynman.add('3-20', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>A state has equal probabilities at energies <i>E<sub>1</sub></i> and <i>E<sub>2</sub></i>. What results can one ideal energy measurement return?</p>",
+   "prompt": "<p>A normalized state has weight <span class=\"fl-inline\">1/2</span> at each of two distinct energies <span class=\"fl-inline\">E_1</span> and <span class=\"fl-inline\">E_2</span>. Which results can an ideal energy measurement return?</p>",
    "choices": [
-    "Only <i>E<sub>1</sub></i> or <i>E<sub>2</sub></i>.",
-    "Only <i>(E<sub>1</sub>+E<sub>2</sub>)/2</i>, because the expectation is the energy of each ensemble member.",
-    "Every real value between the two eigenvalues with a uniform distribution.",
-    "The complex amplitude <i>E<sub>1</sub>+iE<sub>2</sub></i>, because phase and energy are measured together."
-   ]
+    "Only <span class=\"fl-inline\">E_1</span> or <span class=\"fl-inline\">E_2</span>.",
+    "Only <span class=\"fl-inline\">(E_1+E_2)/2</span>.",
+    "Every value between the two with equal probability density.",
+    "The complex number <span class=\"fl-inline\">E_1+iE_2</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
    "prompt": "<p>If an unnormalized trial wavefunction is multiplied by <i>7i</i>, what happens to its Rayleigh quotient?</p>",
    "choices": [
-    "It is multiplied by <i>7i</i>, because expectation values preserve every global amplitude factor.",
-    "It is multiplied by 49, because both numerator and denominator increase by the same factor.",
+    "It is multiplied by <span class=\"fl-inline\">7i</span>.",
+    "It is multiplied by <span class=\"fl-inline\">49</span>.",
     "It remains unchanged.",
-    "It changes sign, because a purely imaginary global phase reverses Hermitian eigenvalues."
-   ]
+    "It changes sign."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -391,7 +393,8 @@ Feynman.add('3-20', 'practice', {
     "Every occupied component has the same energy eigenvalue.",
     "The state must have zero energy and therefore no time-dependent phase.",
     "All observables must have zero variance because energy is sharp."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
@@ -402,18 +405,20 @@ Feynman.add('3-20', 'practice', {
     "An observable with a nonzero off-diagonal matrix element between them.",
     "The state norm alone, because normalization oscillates at the Bohr frequency.",
     "Any operator proportional to the identity, whose expectation distinguishes all coherent phases."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-35",
    "page": 11,
    "prompt": "<p>For a free particle, which coordinate operator is the Hamiltonian?</p>",
    "choices": [
-    "<i>-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>/(2m)</i>.",
-    "<i>-i</i>ℏ ∇ <i>/m</i>, which is velocity rather than kinetic energy.",
-    "<i>m</i> ∇ <i><sup>2</sup>/2</i>, with no Planck constant and incorrect physical dimensions.",
-    "The zero operator, because a free particle has no potential energy."
-   ]
+    "<span class=\"fl-inline\">-\\hbar^2\\nabla^2/(2m)</span>.",
+    "<span class=\"fl-inline\">-i\\hbar\\nabla/m</span>.",
+    "<span class=\"fl-inline\">m\\nabla^2/2</span>.",
+    "The zero operator."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
@@ -424,18 +429,20 @@ Feynman.add('3-20', 'practice', {
     "They decide the numerical value of Planck's constant within the integration region.",
     "They force every acceptable wavefunction to be real and remove all momentum phases.",
     "They are needed only for potential energy, since derivatives have no endpoint contributions."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 11,
    "prompt": "<p>Two trial families give minima <i>-4.8 eV</i> and <i>-5.1 eV</i> for the same ground-state Hamiltonian. Which is the better upper bound?</p>",
    "choices": [
-    "<i>-4.8 eV</i>, because a larger numerical energy is always closer to a lower bound.",
-    "Both are identical bounds because variational energies cannot depend on trial-family flexibility.",
-    "Neither can be compared without measuring the exact wavefunction's global phase.",
-    "<i>-5.1 eV</i>."
-   ]
+    "<span class=\"fl-inline\">-4.8\\,\\mathrm{eV}</span>.",
+    "Both give identical upper bounds.",
+    "The comparison requires the exact ground-state phase.",
+    "<span class=\"fl-inline\">-5.1\\,\\mathrm{eV}</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
@@ -446,29 +453,32 @@ Feynman.add('3-20', 'practice', {
     "It is unchanged because normalization cancels every dependence on width.",
     "It changes sign because derivatives reverse under spatial dilation.",
     "It falls by a factor of four."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 11,
    "prompt": "<p>What is the continuous-basis kernel ⟨ <i>x|x̂|x'</i>⟩?</p>",
    "choices": [
-    "<i>-i</i>ℏ<i>δ'(x-x')</i>, which is the position kernel rather than a momentum-related derivative.",
-    "<i>xδ(x-x')</i>.",
-    "<i>δ(x+x')</i>, which reflects the state across the origin before measuring position.",
-    "A constant <i>1</i>, which assigns every pair of positions equal transition amplitude."
-   ]
+    "<span class=\"fl-inline\">-i\\hbar\\delta'(x-x')</span>.",
+    "<span class=\"fl-inline\">x\\delta(x-x')</span>.",
+    "<span class=\"fl-inline\">\\delta(x+x')</span>.",
+    "<span class=\"fl-inline\">1</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
    "prompt": "<p>Does ⟨ <i>x</i>⟩<i>=0</i> imply a position measurement certainly returns zero?</p>",
    "choices": [
-    "Yes; every zero expectation is an eigenvalue equation with eigenstate <i>|x=0</i>⟩.",
-    "Yes; variance must vanish whenever the first moment vanishes.",
-    "No; position outcomes must instead all be negative so their mean cancels probability.",
-    "No; a broad symmetric distribution can have zero mean."
-   ]
+    "Yes, a zero expectation establishes a position eigenket.",
+    "Yes, the first moment fixes the variance.",
+    "No, all outcomes must then be negative.",
+    "No, a broad symmetric distribution can have zero mean."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
