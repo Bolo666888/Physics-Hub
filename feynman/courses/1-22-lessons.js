@@ -69,6 +69,10 @@ Feynman.add('1-22', 'lessons', [
     "answer": "<p><b>Answer.</b> Squaring maps <i>x</i> and <i>-x</i> to the same result. An inverse cannot know which preimage was intended unless the original domain is restricted or both roots are treated as a multivalued solution set.</p>"
    },
    {
+    "body": "<p>A sensor reports <span class=\"fl-inline\">y=ax+b</span> for a displacement <span class=\"fl-inline\">x</span>. A calibration with the sensor at rest tells you <span class=\"fl-inline\">b</span>. Subtract that offset first, then divide by the sensitivity <span class=\"fl-inline\">a</span>.</p><span class=\"fl-display\">x=\\frac{y-b}{a},\\qquad \\Delta x=\\frac{\\Delta y}{a}.</span><p>The second relation follows by subtracting the estimates for two readings. If <span class=\"fl-inline\">a=0</span>, every displacement produces the same output and inversion is impossible. If <span class=\"fl-inline\">a</span> is small but nonzero, the inverse exists, yet a tiny reading error produces a large displacement error. This is why an experiment needs a well-chosen response range even when the algebra has a unique answer.</p>",
+    "heading": "Inverting a measurement"
+   },
+   {
     "body": "<p>An <i>n</i>th root reverses an <i>n</i>th power on a suitable domain. A logarithm reverses an exponential:</p><span class=\"fl-display\">b^{\\log_b x}=x,\\quad x&gt;0,\\quad b&gt;0,\\quad b\\ne1</span><p>The laws</p><span class=\"fl-display\">\\log_b(xy)=\\log_b x+\\log_b y</span><p>and</p><span class=\"fl-display\">\\log_b(x^r)=r\\log_b x</span><p>translate multiplication and powers into addition and scalar multiplication. Historically, this translation made long numerical calculations much easier. Structurally, it is an isomorphism between positive multiplication and real addition.</p>",
     "heading": "Roots and logarithms"
    }
@@ -178,6 +182,10 @@ Feynman.add('1-22', 'lessons', [
    {
     "body": "<p>In the complex plane, <i>z=a+bi</i> is represented by point <i>(a,b)</i>. Its modulus is</p><span class=\"fl-display\">|z|=\\sqrt{a^2+b^2}</span><p>and an argument <i>θ</i> satisfies</p><span class=\"fl-display\">a=|z|\\cos\\theta,\\quad b=|z|\\sin\\theta</span><p>Thus</p><span class=\"fl-display\">z=r(\\cos\\theta+i\\sin\\theta)</span><p>Arguments differing by <i>2π n</i> represent the same nonzero number. Multiplication multiplies moduli and adds arguments. Division divides moduli and subtracts arguments.</p>",
     "heading": "Geometry and polar form"
+   },
+   {
+    "body": "<p>First multiply <span class=\"fl-inline\">a+ib</span> by <span class=\"fl-inline\">i</span>. The result <span class=\"fl-inline\">-b+ia</span> moves the point <span class=\"fl-inline\">(a,b)</span> through a counterclockwise quarter turn. A general unit complex number <span class=\"fl-inline\">u=\\cos\\theta+i\\sin\\theta</span> has a similar interpretation. Collect real and imaginary parts of <span class=\"fl-inline\">u(a+ib)</span>.</p><span class=\"fl-display\">a'=a\\cos\\theta-b\\sin\\theta,</span><span class=\"fl-display\">b'=a\\sin\\theta+b\\cos\\theta.</span><p>These are the coordinates of a rotation. Squaring and adding cancels the two cross terms and returns <span class=\"fl-inline\">a^2+b^2</span>, so a unit factor preserves length. A factor <span class=\"fl-inline\">ru</span> also stretches the length by <span class=\"fl-inline\">r</span>. Applying two such operations in succession explains the polar multiplication rule and why repeated multiplication represents a steadily advancing phase.</p>",
+    "heading": "Why multiplication adds angles"
    },
    {
     "body": "<p>Take <i>z<sub>1</sub>=2(cos30°+isin30°)</i> and <i>z<sub>2</sub>=3(cos80°+isin80°)</i>. Their product has modulus <i>6</i> and argument <i>110°</i>:</p><span class=\"fl-display\">z_1z_2=6(\\cos110^\\circ+i\\sin110^\\circ)</span><p><b>Check.</b> The product modulus equals <i>|z<sub>1</sub>||z<sub>2</sub>|</i>, a property also verified from conjugates.</p>",

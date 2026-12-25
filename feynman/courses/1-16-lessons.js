@@ -13,6 +13,10 @@ Feynman.add('1-16', 'lessons', [
     "heading": "Observation is not raw appearance"
    },
    {
+    "body": "<p>A detector at the origin receives two flashes together. The sources are stationary in the lab, one <span class=\"fl-inline\">300\\,\\mathrm m</span> away and the other <span class=\"fl-inline\">900\\,\\mathrm m</span> away. Which emission was earlier in the lab?</p><p>For a signal received at time <span class=\"fl-inline\">t_r</span> from a known distance <span class=\"fl-inline\">d</span>, assign the emission time <span class=\"fl-inline\">t_e=t_r-d/c</span>. Light from the distant source took about <span class=\"fl-inline\">3\\,\\mu\\mathrm s</span> to arrive, compared with <span class=\"fl-inline\">1\\,\\mu\\mathrm s</span> for the nearby one. The far flash therefore left <span class=\"fl-inline\">2\\,\\mu\\mathrm s</span> earlier. This correction already matters within one frame. Only after assigning both event coordinates can we ask what time separation a moving frame assigns.</p>",
+    "heading": "From arrival times to event times"
+   },
+   {
     "body": "<p>A particle of invariant mass <i>m</i> is at rest in <i>S</i>. Then</p><span class=\"fl-display\">E=mc^2,\\quad \\mathbf p=\\mathbf 0</span><p>Frame <i>S'</i> moves at <i>0.80c</i>, so it sees the particle moving at <i>-0.80c</i> with <i>γ=1.667</i>:</p><span class=\"fl-display\">E'\\approx1.667\\,mc^2,\\quad p'_x\\approx-1.333\\,mc</span><p>Although energy and momentum differ, both frames calculate</p><span class=\"fl-display\">E^2-p^2c^2=m^2c^4</span><p>The invariant mass is objective; its frame components are not individually invariant.</p>",
     "heading": "Worked Example 1 - Different energy, same invariant mass",
     "kind": "example"
@@ -76,6 +80,10 @@ Feynman.add('1-16', 'lessons', [
    {
     "body": "<p>If <i>u<sub>x</sub>=c</i>, then</p><span class=\"fl-display\">u'_x=\\frac{c-v}{1-v/c}=c</span><p>If <i>|u<sub>x</sub>|&lt;c</i> and <i>|v|&lt;c</i>, the result remains below <i>c</i>. Rapidity makes this transparent because collinear rapidities add while <i>tanhφ</i> always lies between <i>-1</i> and <i>1</i>.</p>",
     "heading": "Invariant speed and subluminal closure"
+   },
+   {
+    "body": "<p>Measure both speeds in units of <span class=\"fl-inline\">c</span>. Put <span class=\"fl-inline\">a=u_x/c</span> and <span class=\"fl-inline\">b=v/c</span>. How far is the transformed speed from the limiting value? Square the transformation and form the difference from one.</p><span class=\"fl-display\">1-\\left(\\frac{u'_x}{c}\\right)^2=\\frac{(1-ab)^2-(a-b)^2}{(1-ab)^2}.</span><p>Expanding cancels the two terms linear in <span class=\"fl-inline\">ab</span>. What remains factors neatly.</p><span class=\"fl-display\">1-\\left(\\frac{u'_x}{c}\\right)^2=\\frac{(1-a^2)(1-b^2)}{(1-ab)^2}.</span><p>For two subluminal speeds the right side is positive, even when the velocities point in opposite directions. For a light ray along either direction of the axis, <span class=\"fl-inline\">a^2=1</span> makes it zero in every inertial frame.</p>",
+    "heading": "Checking the speed limit directly"
    },
    {
     "body": "<p>A spacecraft moves at <i>0.80c</i> relative to Earth and launches a probe forward at <i>0.70c</i> relative to the spacecraft. Earth measures</p><span class=\"fl-display\">u=\\frac{0.80c+0.70c}{1+(0.80)(0.70)}=\\frac{1.50}{1.56}c\\approx0.9615c</span><p>The Galilean value <i>1.50c</i> is impossible. The relativistic result is faster than either input but below <i>c</i>.</p>",

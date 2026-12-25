@@ -35,6 +35,10 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Events and standard configuration"
    },
    {
+    "body": "<p>The moving origin follows <span class=\"fl-inline\">x=vt</span>. Linearity therefore gives <span class=\"fl-inline\">x'=A(x-vt)</span> with a constant <span class=\"fl-inline\">A</span> to determine. Write the most general linear time reading as <span class=\"fl-inline\">t'=Bt+Cx</span>. Send a flash right and another left from the common origin. Each has speed <span class=\"fl-inline\">c</span> in either frame. Inserting <span class=\"fl-inline\">x=ct</span> into <span class=\"fl-inline\">x'=ct'</span> and <span class=\"fl-inline\">x=-ct</span> into <span class=\"fl-inline\">x'=-ct'</span> gives</p><span class=\"fl-display\">A(1-v/c)=B+Cc,</span><span class=\"fl-display\">A(1+v/c)=B-Cc.</span><p>Add the equations to find <span class=\"fl-inline\">B=A</span>, then subtract to find <span class=\"fl-inline\">C=-Av/c^2</span>. All that remains is the scale. Reversing the direction of the boost leaves the scale unchanged by spatial symmetry. Transform back with <span class=\"fl-inline\">x=A(x'+vt')</span>.</p><span class=\"fl-display\">x=A^2(1-v^2/c^2)x.</span><p>This must return every position. The positive root, continuous with <span class=\"fl-inline\">A=1</span> at rest, is <span class=\"fl-inline\">\\gamma</span>. The light signals fixed how space and time mix, and the round trip between frames fixed the scale.</p>",
+    "heading": "Finding the scale factor with two flashes"
+   },
+   {
     "body": "<p>For coordinate differences between two events,</p><span class=\"fl-display\">\\Delta x'=\\gamma(\\Delta x-v\\Delta t)</span><span class=\"fl-display\">\\Delta t'=\\gamma\\left(\\Delta t-\\frac{v\\Delta x}{c^2}\\right)</span><p>Direct substitution shows</p><span class=\"fl-display\">c^2(\\Delta t')^2-(\\Delta x')^2=c^2\\Delta t^2-\\Delta x^2</span><p>for one spatial dimension. Including all three spatial directions gives</p><span class=\"fl-display\">\\Delta s^2=c^2\\Delta t^2-\\Delta x^2-\\Delta y^2-\\Delta z^2</span><p>This interval replaces separate Euclidean invariance of distance and time. Lorentz transformations preserve <i>Δ s<sup>2</sup></i>.</p>",
     "heading": "Invariance of the spacetime interval"
    },
@@ -64,6 +68,10 @@ Feynman.add('1-15', 'lessons', [
    {
     "body": "<p>Nineteenth-century physicists often pictured light as a wave in a mechanical luminiferous ether. If Earth moved through that medium, light travel time along an interferometer arm parallel to the supposed ether wind would differ from travel time along a perpendicular arm.</p><p>For arm length <i>L</i>, a simple pre-relativistic calculation gives the parallel round-trip time</p><span class=\"fl-display\">t_\\parallel=\\frac L{c-v}+\\frac L{c+v}=\\frac{2Lc}{c^2-v^2}</span><p>while the transverse path, using a diagonal light route in the presumed ether frame, gives</p><span class=\"fl-display\">t_\\perp=\\frac{2L}{\\sqrt{c^2-v^2}}</span><p>For <i>β&lt;&lt;1</i>, the difference is approximately</p><span class=\"fl-display\">\\Delta t\\approx\\frac{Lv^2}{c^3}</span><p>Rotating the apparatus should interchange the arms and shift the interference fringes. Michelson and Morley did not observe the expected ether-wind shift.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-15T-09-15.webp\" alt=\"source · arm 1 · arm 2 · Rotation produced no ether-wind fringe shift\"></button><figcaption>A two-arm interferometer rotates while predicted ether-wind travel-time differences fail to appear.</figcaption></figure>",
     "heading": "The ether-wind expectation"
+   },
+   {
+    "body": "<p>Let <span class=\"fl-inline\">t_0=2L/c</span> and <span class=\"fl-inline\">\\beta=v/c</span>. Divide both classical round-trip times by <span class=\"fl-inline\">t_0</span>. The parallel arm contributes <span class=\"fl-inline\">(1-\\beta^2)^{-1}</span> and the transverse arm contributes <span class=\"fl-inline\">(1-\\beta^2)^{-1/2}</span>. To first order in the small quantity <span class=\"fl-inline\">\\beta^2</span>, the factors become <span class=\"fl-inline\">1+\\beta^2</span> and <span class=\"fl-inline\">1+\\beta^2/2</span>.</p><span class=\"fl-display\">t_\\parallel-t_\\perp\\simeq t_0\\frac{\\beta^2}{2}=\\frac{Lv^2}{c^3}.</span><p>A fixed error in arm length could imitate a constant offset. Turning the apparatus a quarter turn exchanges the two predicted times, so their difference changes sign. The change in the measured difference should therefore be twice the expression above. Multiplication by <span class=\"fl-inline\">c/\\lambda</span> converts that change in time to a fringe count.</p>",
+    "heading": "Why turn the instrument?"
    },
    {
     "body": "<p>The experiment strongly undermined the simple stationary-ether model and helped motivate Lorentz-invariant physics. It did not, by itself and without theoretical context, derive every equation of special relativity. Lorentz and FitzGerald proposed length contraction as an ether-compatible explanation; Einstein reorganized the subject around inertial-frame equivalence and invariant light speed.</p><p>Modern resonator and clock experiments test Lorentz symmetry far beyond the original sensitivity. The historical lesson is not that one apparatus single-handedly \"proved Einstein,\" but that precise null results constrain the structure of viable theories.</p>",
@@ -123,6 +131,10 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Proper length and simultaneous endpoints"
    },
    {
+    "body": "<p>Let the rod be at rest in <span class=\"fl-inline\">S'</span>. In the lab <span class=\"fl-inline\">S</span>, set off synchronized flashes at the two ends at the same lab time. Name the rear flash event 1 and the front flash event 2. Then <span class=\"fl-inline\">\\Delta t=0</span> and <span class=\"fl-inline\">\\Delta x=L</span>. The spatial transformation gives</p><span class=\"fl-display\">\\Delta x'=\\gamma(L-v\\cdot0)=\\gamma L.</span><p>The endpoints have fixed primed coordinates, so their spatial separation is <span class=\"fl-inline\">L_0</span> even though the flashes occur at different primed times. This gives <span class=\"fl-inline\">L=L_0/\\gamma</span>. There is a useful sign check for a rod moving to the right.</p><span class=\"fl-display\">\\Delta t'=-\\gamma vL/c^2&lt;0.</span><p>Passengers assign the earlier time to the front flash. Requiring equal times in both frames would discard precisely the term that makes their measurements consistent.</p>",
+    "heading": "Which two events give the length?"
+   },
+   {
     "body": "<p>A spacecraft has proper length <i>L<sub>0</sub>=120 m</i>. It passes Earth at <i>0.80c</i>, so <i>γ=1.667</i>. Earth measures</p><span class=\"fl-display\">L\\approx\\frac{120}{1.667}\\approx72.0\\ \\mathrm m</span><p>Passengers measure <i>120 m</i>, because the spacecraft is at rest for them. Neither observer sees material atoms compressed in the spacecraft rest frame.</p><p>If Earth times how long the whole spacecraft takes to pass one marker, the interval from nose arrival to tail arrival is</p><span class=\"fl-display\">\\Delta t=\\frac Lv=\\frac{72.0}{0.80c}\\approx3.00\\times10^{-7}\\ \\mathrm s</span><p><b>Reasonableness check.</b> A moving length must be smaller than the proper length, and the result approaches <i>L<sub>0</sub></i> as <i>v→0</i>.</p>",
     "heading": "Worked Example 7 - A moving spacecraft",
     "kind": "example"
@@ -180,6 +192,10 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Coordinates as one geometric object"
    },
    {
+    "body": "<p>For events along a material clock’s path, choose a frame in which the clock is instantaneously at rest. Two neighboring ticks have zero spatial separation to first order there. The interval between them is <span class=\"fl-inline\">c^2d\\tau^2</span>. An observer who sees the clock move at speed <span class=\"fl-inline\">v</span> measures that same interval as</p><span class=\"fl-display\">c^2d\\tau^2=c^2dt^2-v^2dt^2.</span><p>Consequently <span class=\"fl-inline\">dt/d\\tau=\\gamma</span>. This explains why dividing a displacement four-vector by proper time works. Everyone divides by the same reading on the traveling clock. Dividing by a particular observer’s coordinate time would introduce an extra factor when changing frames.</p>",
+    "heading": "A norm you can measure with one clock"
+   },
+   {
     "body": "<p>For a massive particle, divide displacement by proper time:</p><span class=\"fl-display\">U^\\mu=\\frac{dx^\\mu}{d\\tau}=\\gamma(c,\\mathbf v)</span><p>Its invariant norm is</p><span class=\"fl-display\">U^\\mu U_\\mu=c^2</span><p>Multiplying by invariant mass gives four-momentum:</p><span class=\"fl-display\">p^\\mu=mU^\\mu=\\left(\\frac Ec,\\mathbf p\\right)=(\\gamma mc,\\gamma m\\mathbf v)</span><p>Its norm is</p><span class=\"fl-display\">p^\\mu p_\\mu=\\frac{E^2}{c^2}-p^2=m^2c^2</span><p>Equivalently,</p><span class=\"fl-display\">E^2=p^2c^2+m^2c^4</span><p>Four-vectors make conservation laws frame-consistent. If total four-momentum is conserved in one inertial frame, Lorentz transformation guarantees conservation in every inertial frame.</p>",
     "heading": "Four-velocity and four-momentum"
    },
@@ -208,6 +224,10 @@ Feynman.add('1-15', 'lessons', [
    {
     "body": "<p>The power delivered is</p><span class=\"fl-display\">\\frac{dE}{dt}=\\mathbf F\\cdot \\mathbf v</span><p>Integration gives</p><span class=\"fl-display\">E=\\gamma mc^2,\\quad K=E-mc^2=(\\gamma-1)mc^2</span><p>For <i>v&lt;&lt; c</i>,</p><span class=\"fl-display\">K\\approx\\frac12mv^2+\\frac38m\\frac{v^4}{c^2}+\\cdots</span><p>Energy grows without bound as <i>v→ c</i>. A finite force can keep increasing momentum and energy, but it cannot accelerate a massive particle through <i>c</i>.</p>",
     "heading": "Work and energy"
+   },
+   {
+    "body": "<p>Consider a straight push parallel to the velocity. During a small displacement <span class=\"fl-inline\">dx=v\\,dt</span>, work adds kinetic energy <span class=\"fl-inline\">dK=F\\,dx=v\\,dp</span>. In differentiating <span class=\"fl-inline\">p=m\\gamma v</span>, the factor <span class=\"fl-inline\">\\gamma</span> varies too.</p><span class=\"fl-display\">\\frac{d\\gamma}{dv}=\\frac{\\gamma^3 v}{c^2},\\qquad \\frac{dp}{dv}=m\\gamma^3.</span><p>Substituting into the work increment gives</p><span class=\"fl-display\">dK=m\\gamma^3 v\\,dv=mc^2\\,d\\gamma.</span><p>The lower limit for a particle initially at rest is <span class=\"fl-inline\">\\gamma=1</span>. Integrating gives <span class=\"fl-inline\">K=mc^2(\\gamma-1)</span>. Expanding <span class=\"fl-inline\">\\gamma</span> at small speed recovers <span class=\"fl-inline\">mv^2/2</span>. The work calculation determines an energy difference. The four-momentum identifies the additional rest term <span class=\"fl-inline\">mc^2</span> in the total energy.</p>",
+    "heading": "Integrating the work without guessing the energy"
    },
    {
     "body": "<p>A particle of invariant mass <i>m</i> moves at <i>0.80c</i>, so <i>γ=1.667</i>.</p><span class=\"fl-display\">p=\\gamma mv=\\frac53m(0.80c)\\approx1.333\\,mc</span><span class=\"fl-display\">E=\\gamma mc^2\\approx1.667\\,mc^2</span><span class=\"fl-display\">K=(\\gamma-1)mc^2\\approx0.667\\,mc^2</span><p>Check the invariant:</p><span class=\"fl-display\">\\frac{E^2}{c^2}-p^2\\approx(1.667^2-1.333^2)m^2c^2\\approx1.00\\,m^2c^2</span><p>Rounding explains the last-digit deviation.</p>",
@@ -254,6 +274,12 @@ Feynman.add('1-15', 'lessons', [
     "body": "<p>Suppose a nucleus has mass <i>0.200 u</i> less than the sum of its separated nucleons. Using <i>1 u c<sup>2</sup>=931.5 MeV</i>,</p><span class=\"fl-display\">B=(0.200)(931.5)=186.3\\ \\mathrm{MeV}</span><p>The bound nucleus is lighter because energy was released during formation. To separate it completely, at least <i>186.3 MeV</i> must be supplied, apart from recoil details.</p><p><b>Reasonableness check.</b> A positive binding energy corresponds to a negative change in system mass relative to separated constituents.</p><p><b>Misconception - Mass alone and energy alone are separately conserved in every reaction.</b> The conserved relativistic quantity is total four-momentum. Invariant mass of a composite system can change when internal energy or radiation changes, while total energy and momentum remain conserved.</p>",
     "heading": "Worked Example 15 - Binding energy from a mass deficit",
     "kind": "example"
+   },
+   {
+    "body": "<p>Two identical photons, each of energy <span class=\"fl-inline\">E</span>, travel in opposite directions. What is the invariant mass of the pair? What changes if they travel side by side in the same direction?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Add momenta as vectors before taking their magnitude. In both arrangements the total energy is <span class=\"fl-inline\">2E</span>. The system mass obeys</p><span class=\"fl-display\">M^2c^4=(2E)^2-c^2|\\mathbf p_1+\\mathbf p_2|^2.</span><p>Opposite momenta cancel, so the pair has a rest frame and <span class=\"fl-inline\">M=2E/c^2</span>. Parallel momenta add to magnitude <span class=\"fl-inline\">2E/c</span>, so the second term cancels the first and <span class=\"fl-inline\">M=0</span>. The individual photons have zero invariant mass in both cases.</p>"
    }
   ]
  },
