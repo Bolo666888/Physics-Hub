@@ -19,7 +19,7 @@ Feynman.add('1-43', 'lessons', [
     "heading": "Does a long flight make a collision overdue?"
    },
    {
-    "body": "<p>If <i>τ=2.0 ns</i>, the probability of no collision for <i>5.0 ns</i> is</p><span class=\"fl-display\">P=e^{-5/2}=0.0821</span><p>The probability of at least one collision is <i>1-P=0.9179</i>. The conditional probability of surviving an additional <i>1.0 ns</i>, given survival to <i>5.0 ns</i>, is still <i>e<sup>−1/2</sup>=0.6065</i>.</p>",
+    "body": "<p><b>Problem.</b> A molecule experiences a constant collision hazard with <span class=\"fl-inline\">\\tau=2.0\\,\\mathrm{ns}</span>. Find its chance of avoiding collisions for <span class=\"fl-inline\">5.0\\,\\mathrm{ns}</span>, and its chance of surviving one more nanosecond if it has lasted that long.</p><p><b>Solution.</b> Five nanoseconds span <span class=\"fl-inline\">5/2</span> mean collision times. In the exponential survival law both times must use the same units.</p><span class=\"fl-display\">P=e^{-5/2}=0.0821</span><p>The complementary probability of at least one collision is <span class=\"fl-inline\">1-P=0.9179</span>. To count those still on their original flight at six nanoseconds among the five-nanosecond survivors, take a ratio,</p><span class=\"fl-display\">\\frac{S(6\\,\\mathrm{ns})}{S(5\\,\\mathrm{ns})}=\\frac{e^{-3}}{e^{-5/2}}</span><span class=\"fl-display\">=e^{-1/2}\\simeq0.6065.</span><p>The second answer is larger because the first five nanoseconds are already accounted for by the condition.</p>",
     "heading": "Worked Example 1 -- Collision survival",
     "kind": "example"
    },
@@ -27,7 +27,7 @@ Feynman.add('1-43', 'lessons', [
     "body": "<p>Why can fewer than half of the molecules survive one mean waiting time?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> The distribution is skewed. Many short flights and a smaller number of very long flights produce a mean greater than the median.</p>"
+    "answer": "<p>The median is <span class=\"fl-inline\">\\tau\\ln 2&lt;\\tau</span>. A minority of long flights pulls the mean upward. Quantitatively <span class=\"fl-inline\">S(\\tau)=e^{-1}\\simeq0.368</span>, so about <span class=\"fl-inline\">63.2\\%</span> have already collided before the mean waiting time.</p>"
    }
   ]
  },
@@ -74,17 +74,17 @@ Feynman.add('1-43', 'lessons', [
   "page": 9,
   "groups": [
    {
-    "body": "<p>Suppose special molecules experience a constant force <i>F</i> not shared by the background. Between collisions each acquires acceleration <i>a=F/m</i>. Thermal velocities remain large and random, but the force adds a small average component in its direction. The resulting drift is a bias superposed on random motion, not the total molecular speed.</p><p>Under the simplified assumption that each collision completely erases the force-induced velocity, the average time since the last collision at an arbitrary observation instant is <i>τ</i>. Therefore</p><span class=\"fl-display\">v_d=\\frac{F\\tau }m</span><p>Define mobility per force by</p><span class=\"fl-display\">v_d=\\mu  F,\\quad \\mu =\\frac{\\tau }m</span><p>This chapter's <i>μ</i> has units of speed per force. In electrical engineering, mobility often means speed per electric field, <i>μ<sub>E</sub>=v<sub>d</sub>/E=qμ</i> for a carrier of signed charge <i>q</i>. Declaring the convention prevents a missing or extra charge.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-43T-09-15.webp\" alt=\"Random thermal motion can contain a small directed drift · small average drift\"></button><figcaption>Random post-collision velocities average away while force-induced increments create a small steady drift.</figcaption></figure>",
+    "body": "<p>A tracer experiences a constant force <span class=\"fl-inline\">F</span> along one axis while the background remains at rest on average. Between collisions it gains velocity at rate <span class=\"fl-inline\">a=F/m</span>. The thermal velocity can be much larger than the bias produced by the force.</p><p>Suppose collisions occur at a constant hazard <span class=\"fl-inline\">1/\\tau</span> and each erases the directed component on average. At a random instant in steady state, the mean time since the last impact is then <span class=\"fl-inline\">\\tau</span>. Multiplying by the acceleration gives the drift component</p><span class=\"fl-display\">v_d=\\frac{F\\tau }m</span><p>The mobility per unit force is the proportionality factor in</p><span class=\"fl-display\">v_d=\\mu  F,\\quad \\mu =\\frac{\\tau }m</span><p>When the force is electric, <span class=\"fl-inline\">F=qE</span>. The signed velocity response per field is <span class=\"fl-inline\">v_d/E=q\\mu</span>. Tables often quote its positive magnitude <span class=\"fl-inline\">|q|\\mu</span>. Specifying which convention is used determines where the charge enters the current formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-43T-09-15.webp\" alt=\"Random thermal motion can contain a small directed drift · small average drift\"></button><figcaption>Random post-collision velocities average away while force-induced increments create a small steady drift.</figcaption></figure>",
     "heading": "Random motion plus a small bias",
     "major": true
    },
    {
-    "body": "<p>A plausible but wrong argument says a molecule starts each flight with zero drift increment, ends after time <i>τ</i> with <i>Fτ/m</i>, and therefore has half that average. The error replaces random flight durations by one fixed duration. Long flights are sampled disproportionately when observing at a random time and contribute disproportionately to drift.</p><p>For exponential free-flight times, the age since the last collision has mean <i>τ</i>, not <i>τ/2</i>. Directly averaging the instantaneous force-induced speed <i>a×age</i> gives <i>aτ</i>. This is a lesson about averages: the average over completed intervals and the average seen at a random observation time need not be related by a naive midpoint.</p>",
+    "body": "<p>If every flight lasted exactly <span class=\"fl-inline\">\\tau</span>, the drift increment would run linearly from zero to <span class=\"fl-inline\">F\\tau/m</span>, averaging half the endpoint value. To see how random flight durations change the answer, follow the elapsed age <span class=\"fl-inline\">A</span> on a clock over many complete flights.</p><p>Each flight of duration <span class=\"fl-inline\">T_i</span> begins at age zero. The area under its age ramp is <span class=\"fl-inline\">T_i^2/2</span>. Divide the sum of the areas by the total time,</p><span class=\"fl-display\">\\overline A=\\frac{\\sum_i T_i^2}{2\\sum_i T_i}</span><span class=\"fl-display\">\\longrightarrow \\frac{\\langle T^2\\rangle}{2\\langle T\\rangle}.</span><p>Long flights occupy more of the observation time. For exponential durations, <span class=\"fl-inline\">\\langle T\\rangle=\\tau</span> and <span class=\"fl-inline\">\\langle T^2\\rangle=2\\tau^2</span>. Hence <span class=\"fl-inline\">\\overline A\\to\\tau</span> and the mean velocity increment is <span class=\"fl-inline\">F\\tau/m</span>. The factor of two depends on the distribution of flight durations.</p>",
     "heading": "The tempting factor one half",
     "major": true
    },
    {
-    "body": "<p>An ion of mass <i>5.0×10<sup>−26</sup> kg</i> experiences force <i>2.0×10<sup>−20</sup> N</i> with momentum-randomization time <i>1.0×10<sup>−10</sup> s</i>. Then</p><span class=\"fl-display\">v_d=\\frac{F\\tau }m=4.0\\times10^{-5}\\ \\mathrm{m\\,s^{-1}}</span><p>This drift is tiny relative to a thermal speed of hundreds of metres per second, yet a large ensemble produces a measurable current.</p>",
+    "body": "<p><b>Problem.</b> An ion of mass <span class=\"fl-inline\">5.0\\times10^{-26}\\,\\mathrm{kg}</span> experiences force <span class=\"fl-inline\">2.0\\times10^{-20}\\,\\mathrm N</span>. Its directed momentum is randomized on a time scale of <span class=\"fl-inline\">1.0\\times10^{-10}\\,\\mathrm s</span>. Estimate the steady drift.</p><p><b>Solution.</b> The force produces acceleration <span class=\"fl-inline\">F/m=4.0\\times10^5\\,\\mathrm{m/s^2}</span>. Multiply by the time over which directed momentum persists.</p><span class=\"fl-display\">v_d=\\frac{F\\tau }m=4.0\\times10^{-5}\\ \\mathrm{m\\,s^{-1}}</span><p>A thermal speed of <span class=\"fl-inline\">400\\,\\mathrm{m/s}</span> is ten million times this drift. The random part averages to zero in the gas frame, so the small directed part can still produce a measurable current in a large ensemble.</p>",
     "heading": "Worked Example 3 -- Drift speed",
     "kind": "example"
    },
@@ -98,6 +98,12 @@ Feynman.add('1-43', 'lessons', [
     "heading": "Concept Check 3",
     "kind": "check",
     "answer": "<p>No. Drift is a velocity average, so speed magnitudes matter as well as the number moving each way. For example, two molecules moving at <span class=\"fl-inline\">-1\\,\\mathrm{m/s}</span> and one moving at <span class=\"fl-inline\">+3\\,\\mathrm{m/s}</span> have mean velocity <span class=\"fl-inline\">+1/3\\,\\mathrm{m/s}</span>. In a thermal gas even a small imbalance between opposing motions can give a measurable drift.</p>"
+   },
+   {
+    "heading": "Self-check · Same mean, different spread",
+    "kind": "check",
+    "body": "<p>The mean flight time is <span class=\"fl-inline\">\\tau</span> and the standard deviation is <span class=\"fl-inline\">\\tau/2</span>. Impacts fully reset the directed velocity. How large is the steady drift relative to that for exponentially distributed flights of the same mean?</p>",
+    "answer": "<p>Use <span class=\"fl-inline\">\\langle T^2\\rangle=\\tau^2+(\\tau/2)^2=5\\tau^2/4</span>. Dividing by <span class=\"fl-inline\">2\\langle T\\rangle</span> gives mean age <span class=\"fl-inline\">5\\tau/8</span>. Hence the drift is <span class=\"fl-inline\">5/8</span> of the exponential-flight value, between the fixed-duration and exponential results.</p>"
    }
   ]
  },
