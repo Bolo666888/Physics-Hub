@@ -459,17 +459,17 @@ Feynman.add('3-21', 'lessons', [
   "page": 15,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> Apply a gauge change <i>ψ'=</i><span class=\"fl-inline\">e^{iq\\chi/\\hbar}</span><i>ψ</i>, <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i>.</p><p><b>Representation.</b> Act with the transformed covariant momentum and use the product rule.</p><p><b>Solution.</b> <i>(-i</i>ℏ ∇ <i>-q</i> <b><i>A</i></b> <i>')ψ'=</i><span class=\"fl-inline\">e^{iq\\chi/\\hbar}</span><i>(-i</i>ℏ ∇ <i>-q</i> <b><i>A</i></b> <i>)ψ</i>; the added gradient terms cancel.</p><p><b>Physical interpretation.</b> Mechanical predictions transform by one harmless phase.</p><p><b>Verification.</b> Taking the norm removes that phase.</p><p><b>Extension.</b> Include the scalar-potential time transformation.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Taking the norm removes that phase. For the extension-Include the scalar-potential time transformation.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "body": "<p><b>Problem.</b> Apply the gauge transformation <span class=\"fl-inline\">\\psi'=e^{iq\\chi/\\hbar}\\psi</span> and <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\chi</span> to the mechanical momentum. What change in scalar potential is required if <span class=\"fl-inline\">\\chi</span> also depends on time?</p><p><b>Solution.</b> Set <span class=\"fl-inline\">g=e^{iq\\chi/\\hbar}</span>. Differentiation of the new factor gives</p><span class=\"fl-display\">-i\\hbar\\nabla(g\\psi)</span><span class=\"fl-display\">=g[-i\\hbar\\nabla\\psi+q(\\nabla\\chi)\\psi].</span><p>Subtract <span class=\"fl-inline\">q\\mathbf A'g\\psi</span>. Its added gradient cancels the new derivative term, leaving</p><span class=\"fl-display\">(-i\\hbar\\nabla-q\\mathbf A')\\psi'</span><span class=\"fl-display\">=g(-i\\hbar\\nabla-q\\mathbf A)\\psi.</span><p>The same identity applied twice handles the kinetic term. The phase has unit magnitude, so the density and mechanical momentum expectation are unchanged.</p><p><b>Time check.</b> On the left of the Schrödinger equation, <span class=\"fl-inline\">i\\hbar\\partial_t(g\\psi)</span> contributes the additional term <span class=\"fl-inline\">-q(\\partial_t\\chi)g\\psi</span>. The scalar potential must therefore transform as <span class=\"fl-inline\">\\varphi'=\\varphi-\\partial_t\\chi</span>. This also keeps <span class=\"fl-inline\">-\\nabla\\varphi-\\partial_t\\mathbf A</span> unchanged.</p>",
     "heading": "Worked Example 1 - Gauge-covariant momentum check",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Insert <i>ψ=√(ρ) e<sup>iθ</sup></i> into the magnetic probability current.</p><p><b>Representation.</b> Differentiate both amplitude and phase and subtract conjugates.</p><p><b>Solution.</b> Amplitude-gradient terms cancel, leaving <b><i>j</i></b> <i>=ρ(</i>ℏ ∇ <i>θ-q</i> <b><i>A</i></b> <i>)/m=ρ</i> <b><i>v</i></b>.</p><p><b>Physical interpretation.</b> Only the gauge-invariant phase gradient transports probability.</p><p><b>Verification.</b> The expression is unchanged under a gauge transformation.</p><p><b>Extension.</b> Find the charge current.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The expression is unchanged under a gauge transformation. For the extension-Find the charge current.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "body": "<p><b>Problem.</b> Insert <span class=\"fl-inline\">\\psi=\\sqrt\\rho\\,e^{i\\theta}</span> into the magnetic probability current. Identify the velocity and convert to charge current.</p><p><b>Solution.</b> In a region with <span class=\"fl-inline\">\\rho&gt;0</span>, the product rule gives</p><span class=\"fl-display\">\\psi^*\\nabla\\psi=\\tfrac12\\nabla\\rho+i\\rho\\nabla\\theta.</span><p>The density derivative is real. Taking the imaginary part and including the vector-potential term yields</p><span class=\"fl-display\">\\mathbf j=\\frac{\\hbar}{m}\\operatorname{Im}(\\psi^*\\nabla\\psi)-\\frac q m\\rho\\mathbf A</span><span class=\"fl-display\">=\\frac{\\rho}{m}(\\hbar\\nabla\\theta-q\\mathbf A).</span><p>Thus <span class=\"fl-inline\">\\mathbf j=\\rho\\mathbf v</span> and the charge current density is <span class=\"fl-inline\">\\mathbf J=q\\mathbf j</span> for particles of charge <span class=\"fl-inline\">q</span>. For a condensate use pair number density and pair charge.</p><p><b>Gauge check.</b> Under <span class=\"fl-inline\">\\theta\\mapsto\\theta+q\\chi/\\hbar</span> the phase term gains <span class=\"fl-inline\">q\\nabla\\chi</span>. The simultaneous change in <span class=\"fl-inline\">\\mathbf A</span> removes that contribution, keeping the local velocity fixed.</p>",
     "heading": "Worked Example 2 - Current from amplitude and phase",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A changes rapidly while the wavefunction is initially continuous. Compare momenta.</p><p><b>Representation.</b> Hold the phase gradient fixed at the instant and use <i>m</i> <b><i>v</i></b> <i>=</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b>.</p><p><b>Solution.</b> Canonical momentum initially stays fixed, but mechanical momentum changes by <i>-qΔ</i> <b><i>A</i></b>.</p><p><b>Physical interpretation.</b> Canonical and mechanical momentum answer different operational questions.</p><p><b>Verification.</b> The zero-charge limit removes the response.</p><p><b>Extension.</b> Relate the impulse to an electric field.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The zero-charge limit removes the response. For the extension-Relate the impulse to an electric field.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "body": "<p><b>Problem.</b> A spatially uniform vector potential changes by <span class=\"fl-inline\">\\Delta\\mathbf A</span> during a short interval. Take a spatially uniform scalar potential and neglect other interactions. Compare canonical and mechanical momenta. Is this equivalent to a pure gauge change?</p><p><b>Solution.</b> The Hamiltonian depends on momentum and time but has no spatial variation, so it commutes with the canonical momentum. Each plane-wave component keeps its canonical momentum <span class=\"fl-inline\">\\hbar\\mathbf k</span>. Mechanical momentum is <span class=\"fl-inline\">\\boldsymbol\\pi=\\mathbf p_{\\rm can}-q\\mathbf A</span>, giving</p><span class=\"fl-display\">\\Delta\\boldsymbol\\pi=-q\\Delta\\mathbf A.</span><p>For this physical pulse the electric field is <span class=\"fl-inline\">-\\partial_t\\mathbf A</span>. Its impulse reproduces the change directly.</p><span class=\"fl-display\">q\\int\\mathbf E\\,dt=-q\\Delta\\mathbf A.</span><p><b>Check.</b> A neutral particle receives no such impulse. In a pure gauge change the scalar potential and wave-function phase also transform, leaving both the electric field and mechanical momentum invariant. Continuity of the wave function alone would not justify fixing the canonical momentum for a spatially varying pulse.</p>",
     "heading": "Worked Example 3 - Sudden vector-potential change",
     "kind": "example"
    },
@@ -509,22 +509,22 @@ Feynman.add('3-21', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> What is gauge invariant?</p>",
+    "body": "<p><b>Question.</b> Which quantities are unchanged by a consistent electromagnetic gauge transformation?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Fields, closed-loop phase, density, and mechanical momentum are invariant when potentials and wavefunction phase transform together.</p>"
+    "answer": "<p><b>Answer.</b> The electric and magnetic fields, density, current and mechanical momentum expectation are unchanged. The integral of a single-valued gauge gradient around a closed loop vanishes. Individual phase values and canonical momentum components can depend on the chosen gauge.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Why does current contain A?</p>",
+    "body": "<p><b>Question.</b> Why does the magnetic probability current contain a vector-potential term?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The vector-potential term cancels the gauge change of the ordinary phase-gradient current.</p>"
+    "answer": "<p><b>Answer.</b> The phase gradient alone changes by <span class=\"fl-inline\">(q/\\hbar)\\nabla\\chi</span> under a gauge transformation. Subtracting <span class=\"fl-inline\">q\\mathbf A</span> from <span class=\"fl-inline\">\\hbar\\nabla\\theta</span> cancels that change. The resulting current describes transport independent of the gauge used to calculate it.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Canonical or mechanical?</p>",
+    "body": "<p><b>Question.</b> Which momentum sets the velocity of a charged particle in a vector potential?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Canonical momentum generates translations; mechanical momentum equals mass times velocity and enters kinetic energy.</p>"
+    "answer": "<p><b>Answer.</b> In the nonrelativistic Hamiltonian the mechanical momentum <span class=\"fl-inline\">\\mathbf p_{\\rm can}-q\\mathbf A</span> equals <span class=\"fl-inline\">m\\mathbf v</span> and sets the kinetic energy. Canonical momentum generates ordinary coordinate translations. The two expressions coincide when <span class=\"fl-inline\">\\mathbf A=0</span> in the chosen gauge.</p>"
    },
    {
     "body": "<p><b>Question.</b> What does the macroscopic wavefunction mean?</p>",
