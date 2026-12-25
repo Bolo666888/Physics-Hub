@@ -35,6 +35,17 @@ Feynman.add('2-24', 'lessons', [
    {
     "body": "<p>Coaxial cables, paired conductors, printed traces, and pulses all require line reasoning when delay matters. Matching, termination, time-domain reflectometry, and impedance transforms follow from decomposing the solution into forward and backward waves.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-24T-05-14.webp\" alt=\"Transmission Line · distributed voltage and current propagate together\"></button><figcaption>Distributed inductance and capacitance turn local voltage-current laws into traveling waves.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A short voltage pulse is launched down a lossless <span class=\"fl-inline\">50\\,\\Omega</span> cable at <span class=\"fl-inline\">2.0\\times10^8\\,\\mathrm{m/s}</span>. The first distinct echo at the source arrives 120 ns later, with the same sign and one third the incident voltage. Estimate the location and resistance of the termination.</p><p>The echo traveled to the termination and back. Half the measured time gives the one-way distance.</p><span class=\"fl-display\">\\ell=\\frac{v\\Delta t}{2}=12\\,\\mathrm m.</span><p>For a purely resistive load, the voltage reflection coefficient is <span class=\"fl-inline\">\\Gamma=(R_L-Z_0)/(R_L+Z_0)</span>. Rearrange before substituting the amplitude ratio.</p><span class=\"fl-display\">R_L=Z_0\\frac{1+\\Gamma}{1-\\Gamma}=50\\,\\Omega\\frac{4/3}{2/3}=100\\,\\Omega.</span><p>A load above the line impedance reflects a positive voltage. The result assumes the recorded echo has been separated from any further reflections at the source.</p>",
+    "heading": "Worked example - Locating a mismatch from a returning pulse",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The same cable now returns an inverted echo with one third the incident amplitude after the same delay. What has changed?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The distance is unchanged. Now <span class=\"fl-inline\">\\Gamma=-1/3</span>, giving <span class=\"fl-inline\">R_L=50(2/3)/(4/3)=25\\,\\Omega</span>. The two loads reflect the same fraction of incident power, <span class=\"fl-inline\">|\\Gamma|^2=1/9</span>. The sign of the voltage reflection distinguishes them.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-24', 'lessons', [
    {
     "body": "<p>Rectangular guides carry microwave power with low dielectric loss, feed antennas and accelerators, and form filters through controlled discontinuities. Selecting a cross-section begins with the desired dominant-mode cutoff and a safe distance from the next-mode cutoff.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-24T-07-13.webp\" alt=\"Rectangular Waveguide · wall boundary conditions quantize transverse structure\"></button><figcaption>The dominant rectangular-guide field satisfies conducting walls while phase advances axially.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In a rectangular guide of width <span class=\"fl-inline\">a</span>, the dominant mode has <span class=\"fl-inline\">E_y=E_m\\sin(\\pi x/a)</span> at a chosen phase. A short electric probe can be placed either at the center or one sixth of the width from the side wall. How do its readings compare?</p><p>At <span class=\"fl-inline\">x=a/2</span> the sine equals one. At <span class=\"fl-inline\">x=a/6</span> it equals one half. For an identical weakly coupled probe parallel to <span class=\"fl-inline\">y</span>, induced voltage is proportional to the local electric field.</p><span class=\"fl-display\">\\frac{V(a/6)}{V(a/2)}=\\frac12,\\qquad \\frac{P(a/6)}{P(a/2)}=\\frac14.</span><p>The power ratio assumes the same matched readout. At the side walls this tangential field vanishes, as required for a perfect conductor. The spatial profile explains why the position of a probe is as important as its calibration.</p>",
+    "heading": "Worked example - Choosing where to place an electric probe",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If you turn the centered probe through a right angle to align it with <span class=\"fl-inline\">x</span>, what should an ideal short electric probe read? Does that establish that the guide carries no power?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Its voltage is proportional to the component of <span class=\"fl-inline\">\\mathbf E</span> along the probe. For a pure <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> field in this orientation that component is zero. A strong <span class=\"fl-inline\">y</span> field and a propagating wave can still be present. Rotate the probe back or sample the corresponding magnetic field to test that possibility.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-24', 'lessons', [
    {
     "body": "<p>Waveguide size acts as a high-pass selector. Below-cutoff sections form attenuators and reactive irises; mode-selective apertures and filters exploit the different decay constants. Design must compare operating frequency with the cutoffs of all modes, not only TE10.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-24T-09-12.webp\" alt=\"Cutoff Dispersion · cutoff below cutoff the axial propagation constant is imaginary\"></button><figcaption>Axial propagation constant becomes real only above the mode-specific cutoff.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A mode driven at <span class=\"fl-inline\">6.0\\,\\mathrm{GHz}</span> has amplitude falling by a factor of <span class=\"fl-inline\">e</span> in 10 mm along a uniform empty guide. Suppose it is below cutoff and wall losses are negligible. What cutoff does the observation imply?</p><p>Write the decaying axial factor as <span class=\"fl-inline\">e^{-\\alpha z}</span>. The measured decay length gives <span class=\"fl-inline\">\\alpha=100\\,\\mathrm{m^{-1}}</span>. Below cutoff <span class=\"fl-inline\">\\beta^2=-\\alpha^2</span>, so the dispersion relation becomes</p><span class=\"fl-display\">k_c^2=\\left(\\frac{2\\pi f}{c}\\right)^2+\\alpha^2.</span><p>At 6.0 GHz the free-space wave number is about <span class=\"fl-inline\">126\\,\\mathrm{m^{-1}}</span>. The inferred transverse wave number is about <span class=\"fl-inline\">161\\,\\mathrm{m^{-1}}</span>, giving <span class=\"fl-inline\">f_c=ck_c/(2\\pi)\\simeq7.7\\,\\mathrm{GHz}</span>. The result puts the drive below cutoff as assumed.</p>",
+    "heading": "Worked example - Inferring cutoff from an evanescent tail",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A square-law detector samples the same field at points 20 mm apart. What ratio of local readings is expected? Does the reading directly measure forward transmitted power?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Over 20 mm the field amplitude falls by <span class=\"fl-inline\">e^{-2}</span>. A square-law reading falls by <span class=\"fl-inline\">e^{-4}\\simeq0.0183</span>. A single decaying evanescent mode in an ideal semi-infinite guide has zero time-averaged axial power flow. Detecting local field strength is therefore different from measuring through power.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-24', 'lessons', [
    {
     "body": "<p>Group delay matters for pulse timing, radar, accelerators, and dispersive microwave networks. Phase velocity matters for phase matching, especially when synchronizing a field pattern to charged particles. Structures can be periodically loaded to change phase velocity while controlling group velocity and power flow.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-24T-11-14.webp\" alt=\"Phase Group Velocity · phase · group · phase can exceed c while signal and energy remain subluminal\"></button><figcaption>Phase and group velocities separate near cutoff yet obey their ideal product relation.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A 3.0 m vacuum guide has a mode with cutoff at 6.0 GHz. Compare the arrival times of narrow packets centered at 7.5 and 10.0 GHz in that mode. Assume their bandwidths are small enough to neglect distortion.</p><p>Differentiate the dispersion relation at fixed transverse wave number. Express the group speed in terms of quantities measured in hertz.</p><span class=\"fl-display\">v_g=\\frac{c^2\\beta}{\\omega}=c\\sqrt{1-(f_c/f)^2}.</span><p>The lower-frequency packet moves at <span class=\"fl-inline\">0.60c</span>, taking 16.7 ns. The higher-frequency one moves at <span class=\"fl-inline\">0.80c</span>, taking 12.5 ns. Launched together, their centers emerge about 4.2 ns apart. The frequency dependence of this delay also explains why a broad packet can spread.</p>",
+    "heading": "Worked example - Timing two narrow pulses through the same guide",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Which packet has the higher axial phase velocity, and would following a crest predict the arrival order correctly?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Since <span class=\"fl-inline\">v_pv_g=c^2</span>, the lower-frequency packet has the larger phase velocity, about <span class=\"fl-inline\">1.67c</span> versus <span class=\"fl-inline\">1.25c</span>. Following a crest would reverse the predicted order. The envelope forms through interference over a range of frequencies and moves with <span class=\"fl-inline\">d\\omega/d\\beta</span> in this narrow-band limit.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-24', 'lessons', [
    {
     "body": "<p>Slotted-line measurements, vector network analyzers, directional couplers, bead-pull mapping, and field probes determine guide wavelength, reflection, impedance, and mode content. Calibration defines the measurement reference plane so a connector or adapter is not mistaken for the device under test.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-24T-13-14.webp\" alt=\"Standing Wave Probe · slots, probes, bends, and terminations reveal the guided field\"></button><figcaption>A movable probe samples maxima and minima from forward-reflected interference.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Take a load at <span class=\"fl-inline\">z=0</span> and use the convention <span class=\"fl-inline\">E(z)=A(e^{-i\\beta z}+\\Gamma e^{i\\beta z})</span> in the guide at <span class=\"fl-inline\">z&lt;0</span>. The guided wavelength is 8 cm. A minimum lies 1 cm before the load. Find the phase of <span class=\"fl-inline\">\\Gamma</span>.</p><p>Factor out the incident wave. The relative phase of the reflected term is <span class=\"fl-inline\">\\arg\\Gamma+2\\beta z</span>. A minimum requires this to be <span class=\"fl-inline\">\\pi</span> modulo <span class=\"fl-inline\">2\\pi</span>. At <span class=\"fl-inline\">z=-1\\,\\mathrm{cm}</span>,</p><span class=\"fl-display\">2\\beta z=2\\frac{2\\pi}{8\\,\\mathrm{cm}}(-1\\,\\mathrm{cm})=-\\frac{\\pi}{2}.</span><p>Thus <span class=\"fl-inline\">\\arg\\Gamma=3\\pi/2</span>, or <span class=\"fl-inline\">-90^\\circ</span>. The position fixes the phase. Measuring the depths of maxima and minima separately fixes the magnitude.</p>",
+    "heading": "Worked example - Getting the reflection phase from a moving probe",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the measured maximum and minimum field amplitudes are in a ratio of 3 to 1, what fraction of the incident power is reflected?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Write the extrema as <span class=\"fl-inline\">|A|(1+|\\Gamma|)</span> and <span class=\"fl-inline\">|A|(1-|\\Gamma|)</span>. Their ratio is 3, so <span class=\"fl-inline\">|\\Gamma|=(3-1)/(3+1)=1/2</span>. The reflected power fraction is <span class=\"fl-inline\">|\\Gamma|^2=1/4</span>. Both waves are in the same mode, so their common power normalization cancels.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-24', 'lessons', [
    {
     "body": "<p>Waveguide components implement filters, power dividers, couplers, polarizers, transitions, phase shifters, and terminations. Design combines mode charts, equivalent circuits, full-wave simulation, and calibrated scattering measurements.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A bend receives 10 W in one mode. A directional coupler measures 0.40 W reflected. At the output, mode-selective measurements find 8.8 W in the intended mode and 0.50 W in another propagating mode. How much power is unaccounted for?</p><p>Use a surface enclosing the bend and average over many cycles in steady state. Reflected power leaves through the input, and both forward modes leave through the output.</p><span class=\"fl-display\">P_{\\rm missing}=(10-0.40-8.8-0.50)\\,\\mathrm W=0.30\\,\\mathrm W.</span><p>The desired transmission is 88 percent. Only 3 percent is left for dissipation, radiation leakage or measurement error if all propagating channels have been counted. Measuring only the intended output would lump several different effects together.</p>",
+    "heading": "Worked example - Finding where the missing power went",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose a redesigned bend eliminates reflection and unwanted mode conversion while dissipating the same 0.30 W. What useful power reaches the output, and why can fields near the bend still look complicated?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Power balance leaves <span class=\"fl-inline\">10.0-0.30=9.70\\,\\mathrm W</span> in the intended mode. Local evanescent fields can still be required to satisfy the wall conditions. Their amplitudes fall away from the transition, so complicated fields close to the bend can coexist with a clean outgoing mode far away.</p>"
    }
   ]
  },
@@ -269,6 +335,17 @@ Feynman.add('2-24', 'lessons', [
    {
     "body": "<p>Mode control determines power capacity, polarization purity, accelerator field symmetry, and measurement accuracy. Launchers and tapers are placed and oriented to maximize overlap with a desired mode and minimize overlap with competitors.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-24T-16-14.webp\" alt=\"Waveguide Modes · wall boundary conditions quantize transverse structure\"></button><figcaption>TE and TM patterns have distinct transverse indices, cutoffs, and probe overlaps.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An empty rectangular guide has width 30 mm and height 12 mm. Would 11 GHz give operation with only the lowest mode allowed to propagate?</p><p>The lowest cutoff is <span class=\"fl-inline\">c/(2a)=5.0\\,\\mathrm{GHz}</span> for <span class=\"fl-inline\">\\mathrm{TE}_{10}</span>. Compare the next variation across the broad dimension with the first across the narrow dimension.</p><span class=\"fl-display\">f_{20}=\\frac ca=10.0\\,\\mathrm{GHz},\\qquad f_{01}=\\frac c{2b}=12.5\\,\\mathrm{GHz}.</span><p>A mode varying along both dimensions has cutoff at least <span class=\"fl-inline\">\\sqrt{f_{10}^2+f_{01}^2}</span>, still higher. At 11 GHz the <span class=\"fl-inline\">\\mathrm{TE}_{20}</span> mode can carry power along with <span class=\"fl-inline\">\\mathrm{TE}_{10}</span>. A symmetric launcher might excite one preferentially, but the guide permits both.</p>",
+    "heading": "Worked example - Checking the next mode before choosing a frequency",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Make the guide height 18 mm while keeping the width fixed. What is the new upper edge of the single-mode interval?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The <span class=\"fl-inline\">20</span> cutoff stays at 10 GHz. The <span class=\"fl-inline\">01</span> cutoff drops to <span class=\"fl-inline\">c/(2b)=8.33\\,\\mathrm{GHz}</span>. It is now the first competing mode, so only the interval from 5.0 to 8.33 GHz is single-mode, excluding the cutoffs themselves.</p>"
    }
   ]
  },
@@ -308,6 +385,17 @@ Feynman.add('2-24', 'lessons', [
    {
     "body": "<p>The oblique-wave view helps choose dimensions, explain guide wavelength, estimate group delay, and understand why periodic loading can slow phase fronts for particle acceleration. It also makes the analogy between waveguide cutoff and a fixed transverse momentum transparent.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A plane-wave component in a vacuum guide travels at <span class=\"fl-inline\">60^\\circ</span> to the axis, reflecting between walls separated by <span class=\"fl-inline\">a=30\\,\\mathrm{mm}</span>. How far does it advance along the guide between wall encounters?</p><p>The transverse projection of the path length <span class=\"fl-inline\">s</span> equals <span class=\"fl-inline\">a</span>. Its axial projection is <span class=\"fl-inline\">s\\cos\\theta</span>.</p><span class=\"fl-display\">s=\\frac a{\\sin60^\\circ}=34.6\\,\\mathrm{mm},\\qquad \\Delta z=\\frac a{\\tan60^\\circ}=17.3\\,\\mathrm{mm}.</span><p>The travel time is <span class=\"fl-inline\">s/c</span>, about 115 ps. Dividing the axial advance by that time gives <span class=\"fl-inline\">c\\cos60^\\circ=0.50c</span>. The reflected waves combine into a transverse standing pattern, while the energy advances with this reduced axial speed.</p>",
+    "heading": "Worked example - Counting wall crossings on a zigzag path",
+    "kind": "example"
+   },
+   {
+    "body": "<p>As the frequency of this mode approaches cutoff from above, what happens to the ray angle, axial advance and time between wall encounters?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The transverse wave number is fixed. Since <span class=\"fl-inline\">\\sin\\theta=k_c/k</span>, the angle tends to <span class=\"fl-inline\">90^\\circ</span>. The axial advance <span class=\"fl-inline\">a/\\tan\\theta</span> tends to zero, while the path length approaches <span class=\"fl-inline\">a</span> and the time approaches <span class=\"fl-inline\">a/c</span>. The field can still oscillate across the guide even as the net axial group velocity vanishes.</p>"
    }
   ]
  },
