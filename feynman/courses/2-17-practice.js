@@ -723,19 +723,22 @@ Feynman.add('2-17', 'practice', {
    "id": "FRQ-18",
    "page": 20,
    "title": "Coupled magnetic energy and the passivity bound",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the fixed-geometry energy of two linear coupled coils by building currents from zero along a convenient path.</p><p><b>(b) (3 points)</b> Show that a negative mutual term can be consistent with positive total energy.</p><p><b>(c) (3 points)</b> Derive <i>M<sup>2</sup>≤ L<sub>1</sub>L<sub>2</sub></i> by requiring nonnegative energy for every current pair.</p><p><b>(d) (3 points)</b> Interpret the coupling coefficient <i>k=M/√(L<sub>1</sub>L<sub>2</sub>)</i> and diagnose proposed values <i>L<sub>1</sub>=4 H</i>, <i>L<sub>2</sub>=9 H</i>, <i>M=7 H</i>.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive the fixed-geometry energy of two linear coupled coils by building currents from zero along a convenient path.</p><p><b>(b) (3 points)</b> Show that a negative mutual term can be consistent with positive total energy.</p><p><b>(c) (3 points)</b> Derive <i>M<sup>2</sup>≤ L<sub>1</sub>L<sub>2</sub></i> by requiring nonnegative energy for every current pair.</p><p><b>(d) (3 points)</b> Interpret the coupling coefficient <i>k=M/√(L<sub>1</sub>L<sub>2</sub>)</i> and diagnose proposed values <i>L<sub>1</sub>=4 H</i>, <i>L<sub>2</sub>=9 H</i>, <i>M=7 H</i>.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-19",
    "page": 21,
    "title": "Force between coupled coils and co-energy",
-   "prompt": "<p><b>(a) (3 points)</b> Two coils have mutual inductance <i>M(x)</i> depending on separation coordinate <i>x</i>. State the magnetic energy and identify the current-dependent position term.</p><p><b>(b) (3 points)</b> With ideal sources holding <i>I<sub>1</sub>,I<sub>2</sub></i> fixed, derive the force using magnetic co-energy.</p><p><b>(c) (3 points)</b> Explain why naively differentiating field energy at fixed current can produce a sign or factor error if source work is ignored.</p><p><b>(d) (3 points)</b> For positive currents and <i>dM/dx&lt;0</i> as separation increases, determine force direction and describe an experiment that verifies the prediction.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Two linear reciprocal coils have mutual inductance <i>M(x)</i> depending on separation coordinate <i>x</i>. State the magnetic energy and identify the current-dependent position term.</p><p><b>(b) (3 points)</b> With ideal sources holding <i>I<sub>1</sub>,I<sub>2</sub></i> fixed, derive the force using magnetic co-energy.</p><p><b>(c) (3 points)</b> Explain why naively differentiating field energy at fixed current can produce a sign or factor error if source work is ignored.</p><p><b>(d) (3 points)</b> For position-independent self-inductances, positive currents and <i>dM/dx&lt;0</i> as separation increases, determine force direction and describe an experiment that verifies the prediction.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-20",
    "page": 21,
    "title": "Synthesis: audit an unfamiliar induction machine",
-   "prompt": "<p><b>(a) (3 points)</b> A rotating conductor, a changing electromagnet, sliding contacts, and two coupled windings appear in one device. List the boundaries, variables, and local laws you would establish before calculating.</p><p><b>(b) (3 points)</b> Explain how you would decide whether a flux derivative is valid for each candidate circuit.</p><p><b>(c) (3 points)</b> Construct an energy, momentum, and angular-momentum audit that includes sources and fields.</p><p><b>(d) (3 points)</b> Propose a staged experimental validation plan with at least four measurements and diagnostic limiting cases.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A rotating conductor, a changing electromagnet, sliding contacts, and two coupled windings appear in one device. List the boundaries, variables, and local laws you would establish before calculating.</p><p><b>(b) (3 points)</b> Explain how you would decide whether a flux derivative is valid for each candidate circuit.</p><p><b>(c) (3 points)</b> Construct an energy, momentum, and angular-momentum audit that includes sources and fields.</p><p><b>(d) (3 points)</b> Propose a staged experimental validation plan with at least four measurements and diagnostic limiting cases.</p>",
+   "section": "2"
   }
  ]
 });
