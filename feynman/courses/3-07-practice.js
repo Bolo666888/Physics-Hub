@@ -653,25 +653,29 @@ Feynman.add('3-07', 'practice', {
    "id": "FRQ-08",
    "page": 15,
    "title": "Constant potential",
-   "prompt": "<p>A universal constant potential <i>V<sub>0</sub></i> is switched on for duration <i>T</i> in a closed one-particle system.</p><p><b>(a) (3 points)</b> Identify <i>V<sub>0</sub>I</i>, its commutation property, and its zero gradient.</p><p><b>(b) (3 points)</b> Factor the exact evolution during duration <i>T</i>.</p><p><b>(c) (3 points)</b> Show explicitly why force, population, and closed relative phases are unchanged.</p><p><b>(d) (3 points)</b> Apply the potential to one arm only and derive the fringe phase <i>V<sub>0</sub>T/</i>ℏ.</p>"
+   "prompt": "<p>A universal constant potential <i>V<sub>0</sub></i> is switched on for duration <i>T</i> in a closed one-particle system.</p><p><b>(a) (3 points)</b> Identify <i>V<sub>0</sub>I</i>, its commutation property, and its zero gradient.</p><p><b>(b) (3 points)</b> Factor the exact evolution during duration <i>T</i>.</p><p><b>(c) (3 points)</b> Show explicitly why force, population, and closed relative phases are unchanged.</p><p><b>(d) (3 points)</b> Apply the potential to one arm only and derive the fringe phase <i>V<sub>0</sub>T/</i>ℏ.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Static step and energy conservation",
-   "prompt": "<p>A wave of energy <i>E</i> meets a one-dimensional step from <i>V<sub>1</sub></i> to <i>V<sub>2</sub></i>, first with <i>E&gt;V<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write incident, reflected, and transmitted stationary waves with one shared temporal frequency.</p><p><b>(b) (3 points)</b> Use boundary continuity and total-energy conservation to relate their wave numbers.</p><p><b>(c) (3 points)</b> Solve the above-step reflection and transmission flux coefficients for equal masses.</p><p><b>(d) (3 points)</b> Move the step in time and explain how the external source invalidates one-frequency conservation.</p>"
+   "prompt": "<p>A wave of energy <i>E</i> meets a one-dimensional step from <i>V<sub>1</sub></i> to <i>V<sub>2</sub></i>, first with <i>E&gt;V<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write incident, reflected, and transmitted stationary waves with one shared temporal frequency.</p><p><b>(b) (3 points)</b> Use boundary continuity and total-energy conservation to relate their wave numbers.</p><p><b>(c) (3 points)</b> Solve the above-step reflection and transmission flux coefficients for equal masses.</p><p><b>(d) (3 points)</b> Move the step in time and explain how the external source invalidates one-frequency conservation.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Finite barrier tunneling",
-   "prompt": "<p>A particle of energy <i>E&lt;V<sub>0</sub></i> meets a rectangular barrier occupying <i>0&lt;x&lt;a</i>, with equal mass and zero exterior potential.</p><p><b>(a) (3 points)</b> Write the complete stationary solution in the incident, barrier, and transmitted regions.</p><p><b>(b) (3 points)</b> For barrier width <i>a</i>, write all four continuity equations for <i>ψ</i> and <i>ψ'</i> at <i>x=0</i> and <i>x=a</i>.</p><p><b>(c) (3 points)</b> State the exact transmission coefficient in terms of <i>a</i> and reduce it to the thick-barrier exponential scale.</p><p><b>(d) (3 points)</b> Take the <i>a→0</i> and <i>a→∞</i> limits, identifying which amplitudes and fluxes survive.</p>"
+   "prompt": "<p>A particle of energy <i>E&lt;V<sub>0</sub></i> meets a rectangular barrier occupying <i>0&lt;x&lt;a</i>, with equal mass and zero exterior potential.</p><p><b>(a) (3 points)</b> Write the complete stationary solution in the incident, barrier, and transmitted regions.</p><p><b>(b) (3 points)</b> For barrier width <i>a</i>, write all four continuity equations for <i>ψ</i> and <i>ψ'</i> at <i>x=0</i> and <i>x=a</i>.</p><p><b>(c) (3 points)</b> State the exact transmission coefficient in terms of <i>a</i> and reduce it to the thick-barrier exponential scale.</p><p><b>(d) (3 points)</b> Take the <i>a→0</i> and <i>a→∞</i> limits, identifying which amplitudes and fluxes survive.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Alpha-decay logic",
-   "prompt": "<p>An alpha cluster of energy <i>E</i> is trapped by an external Coulomb barrier between turning points <i>r<sub>1</sub>,r<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Define turning points, nuclear attempt frequency, and the conserved alpha energy.</p><p><b>(b) (3 points)</b> Derive the WKB action <i>G</i> through the Coulomb-forbidden interval.</p><p><b>(c) (3 points)</b> Combine <i>e<sup>−2G</sup></i> with an illustrative attempt rate to estimate a geological lifetime.</p><p><b>(d) (3 points)</b> Increase the decay energy and explain quantitatively why the lifetime changes exponentially.</p>"
+   "prompt": "<p>An alpha cluster of energy <i>E</i> is trapped by an external Coulomb barrier between turning points <i>r<sub>1</sub>,r<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Define turning points, nuclear attempt frequency, and the conserved alpha energy.</p><p><b>(b) (3 points)</b> Derive the WKB action <i>G</i> through the Coulomb-forbidden interval.</p><p><b>(c) (3 points)</b> Combine <i>e<sup>−2G</sup></i> with an illustrative attempt rate to estimate a geological lifetime.</p><p><b>(d) (3 points)</b> Increase the decay energy and explain quantitatively why the lifetime changes exponentially.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
