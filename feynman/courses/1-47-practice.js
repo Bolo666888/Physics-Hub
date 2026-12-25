@@ -123,13 +123,14 @@ Feynman.add('1-47', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>A pressure amplitude equals <i>200P<sub>ref</sub></i>. Its pressure level is closest to</p>",
+   "prompt": "<p>A sound has rms pressure <span class=\"fl-inline\">P_{\\rm rms}=200P_{\\rm ref}</span>. What is its sound pressure level?</p>",
    "choices": [
     "<i>46.0 dB</i>",
     "<i>23.0 dB</i>",
     "<i>200 dB</i>",
     "<i>4000 dB</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
@@ -140,40 +141,44 @@ Feynman.add('1-47', 'practice', {
     "The reference pressure is twenty pascals",
     "Intensity is proportional to squared pressure amplitude",
     "Sound speed equals twenty"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>The lecture's coefficient <i>κ=dP/dρ</i> has SI units</p>",
+   "prompt": "<p>In this chapter <span class=\"fl-inline\">\\kappa=dP/d\\rho</span> along the acoustic compression path. What are its SI units?</p>",
    "choices": [
-    "<i>Pa<sup>−1</sup></i>",
-    "<i>m<sup>2</sup> s<sup>−2</sup></i>",
-    "<i>kg m<sup>−3</sup></i>",
-    "<i>N m<sup>−1</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\mathrm{Pa^{-1}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{m^2\\,s^{-2}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{kg\\,m^{-3}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{N\\,m^{-1}}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>If <i>∂χ/∂ x&gt;0</i> in a small region, mass conservation predicts</p>",
+   "prompt": "<p>In a small longitudinal disturbance of a uniform fluid, what does mass conservation predict when <span class=\"fl-inline\">\\partial\\chi/\\partial x&gt;0</span>?</p>",
    "choices": [
     "positive density excess because the region is compressed",
     "no density change",
     "infinite pressure",
     "negative density excess because the material is stretched"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>The linear one-dimensional mass-conservation relation is</p>",
+   "prompt": "<p>For one-dimensional sound, let <span class=\"fl-inline\">\\chi_x</span> denote the spatial derivative of displacement and <span class=\"fl-inline\">\\rho_e</span> the density excess over <span class=\"fl-inline\">\\rho_0</span>. What is the linear mass-conservation relation?</p>",
    "choices": [
-    "<i>ρ<sub>e</sub>=ρ<sub>0</sub>χ<sub>t</sub></i>",
-    "<i>ρ<sub>e</sub>=P<sub>e</sub>/c<sub>s</sub></i>",
-    "<i>ρ<sub>e</sub>=-ρ<sub>0</sub>χ<sub>x</sub></i>",
-    "<i>ρ<sub>e</sub>=ρ<sub>0</sub>c<sub>s</sub><sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\rho_e=\\rho_0\\chi_t</span>",
+    "<span class=\"fl-inline\">\\rho_e=P_e/c_s</span>",
+    "<span class=\"fl-inline\">\\rho_e=-\\rho_0\\chi_x</span>",
+    "<span class=\"fl-inline\">\\rho_e=\\rho_0c_s^2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",

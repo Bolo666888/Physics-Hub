@@ -102,17 +102,17 @@ Feynman.add('1-47', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 6,
-  "why": "<p><i>20log<sub>10</sub>200=46.0 dB</i>.</p><p><b>Diagnostic reasoning and transfer.</b> Use 20 for pressure-amplitude ratios because intensity is proportional to pressure squared; use 10 directly for intensity ratios. Linearization preserves first-order conservation and material response but discards amplitude-dependent coupling. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Pressure level compares like measurements. For an rms pressure ratio of <span class=\"fl-inline\">200</span>, take the base-ten logarithm and multiply by <span class=\"fl-inline\">20</span>,</p><span class=\"fl-display\">L_p=20\\log_{10}(200)\\,\\mathrm{dB}</span><span class=\"fl-display\">\\simeq46.0\\,\\mathrm{dB}.</span><p>As a check, a factor of <span class=\"fl-inline\">100</span> gives <span class=\"fl-inline\">40\\,\\mathrm{dB}</span> and the additional doubling contributes about <span class=\"fl-inline\">6\\,\\mathrm{dB}</span>.</p>",
   "other": {
    "B": "<p>This incorrectly uses a factor of 10 for an amplitude ratio.</p>",
    "C": "<p>A ratio is not itself a logarithmic level.</p>",
-   "D": "<p>This squares the ratio numerically instead of taking a logarithm.</p>"
+   "D": "<p>Multiplying the ratio by 20 directly gives 4000. The formula multiplies its logarithm by 20.</p>"
   }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Applying <i>10log<sub>10</sub></i> to <i>P<sup>2</sup>/P<sub>ref</sub><sup>2</sup></i> produces <i>20log<sub>10</sub>(P/P<sub>ref</sub>)</i>.</p><p><b>Diagnostic reasoning and transfer.</b> Derive level formulas from the physical power-like quantity instead of treating decibels as a linear unit. Linearization preserves first-order conservation and material response but discards amplitude-dependent coupling. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>For progressive plane waves of the same acoustic impedance, <span class=\"fl-inline\">I=P_{\\rm rms}^2/Z</span>. Divide by the intensity corresponding to the reference pressure. If <span class=\"fl-inline\">r=P_{\\rm rms}/P_{\\rm ref}</span>, the level difference in decibels is</p><span class=\"fl-display\">10\\log_{10}(r^2)=20\\log_{10}r.</span><p>The extra factor of two comes from the square of the pressure ratio.</p>",
   "other": {
    "A": "<p>The numerical factor is not a count of dimensions.</p>",
    "B": "<p>The common air reference is <i>20 μ Pa</i>, not <i>20 Pa</i>.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Pressure divided by density reduces to <i>m<sup>2</sup> s<sup>−2</sup></i>, the units of speed squared.</p><p><b>Diagnostic reasoning and transfer.</b> Do not confuse the lecture's notation with modern compressibility; dimensional analysis immediately distinguishes them. Linearization preserves first-order conservation and material response but discards amplitude-dependent coupling. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Divide the pressure unit by the mass density unit,</p><span class=\"fl-display\">\\frac{\\mathrm{kg\\,m^{-1}s^{-2}}}{\\mathrm{kg\\,m^{-3}}}=\\mathrm{m^2\\,s^{-2}}.</span><p>For the adiabatic derivative this quantity is <span class=\"fl-inline\">c_s^2</span>. Its square root has the units of a speed. The symbol <span class=\"fl-inline\">\\kappa</span> here labels a pressure derivative, distinct from an inverse bulk modulus.</p>",
   "other": {
    "A": "<p>That resembles compressibility, the reciprocal of a modulus.</p>",
    "C": "<p>Those are density units, not a derivative ratio.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-14": {
   "answer": "D",
   "page": 7,
-  "why": "<p><i>ρ<sub>e</sub>=-ρ<sub>0</sub>χ<sub>x</sub></i>, so positive strain lowers density.</p><p><b>Diagnostic reasoning and transfer.</b> Sketch two neighboring material labels and track how their separation changes before assigning a density sign. Linearization preserves first-order conservation and material response but discards amplitude-dependent coupling. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Two adjacent labels initially separated by <span class=\"fl-inline\">dx</span> become separated by <span class=\"fl-inline\">(1+\\partial_x\\chi)\\,dx</span>. A positive gradient lengthens the interval. With the same mass and cross section the density falls, so the excess <span class=\"fl-inline\">\\rho_e=\\rho-\\rho_0</span> is negative.</p>",
   "other": {
    "A": "<p>Positive displacement gradient increases separation rather than compressing it.</p>",
    "B": "<p>A nonzero strain changes volume to first order.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-15": {
   "answer": "C",
   "page": 7,
-  "why": "<p>A positive local stretch gives a negative density excess with the correct magnitude to first order.</p><p><b>Diagnostic reasoning and transfer.</b> Mass conservation links density to spatial strain, whereas Newton's law links acceleration to a pressure gradient. Linearization preserves first-order conservation and material response but discards amplitude-dependent coupling. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>The mass of a thin slice does not change. Divide the mass balance by its original volume to obtain</p><span class=\"fl-display\">(\\rho_0+\\rho_e)(1+\\chi_x)=\\rho_0.</span><p>Cancel <span class=\"fl-inline\">\\rho_0</span> and neglect the product <span class=\"fl-inline\">\\rho_e\\chi_x</span> of two perturbations. The linear relation is <span class=\"fl-inline\">\\rho_e=-\\rho_0\\chi_x</span>.</p>",
   "other": {
    "A": "<p>A time derivative gives velocity and does not have density units after multiplying by density.</p>",
    "B": "<p>Pressure divided by speed has incorrect units.</p>",
