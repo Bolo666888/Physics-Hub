@@ -2,7 +2,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The zero-displacement boundary requires incident and reflected amplitudes to cancel at the endpoint.</p>",
+  "why": "<p>A fixed support requires <span class=\"fl-inline\">y_i(0,t)+y_r(0,t)=0</span> at every time. The returning pulse must therefore cancel the arriving displacement at the end,</p><span class=\"fl-display\">y_r(0,t)=-y_i(0,t).</span><p>A positive crest returns as a trough. The string tension and mass per length are unchanged, so the pulse keeps its speed.</p>",
   "other": {
    "A": "<p>That behavior fits an ideal free end, not a clamp.</p>",
    "C": "<p>Reflection reverses propagation but need not dissipate energy.</p>",
@@ -12,17 +12,17 @@ Feynman.add('1-49', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The two arbitrary functions represent right- and left-moving disturbances at speed <i>c</i>.</p>",
+  "why": "<p>On the full line the constant-speed wave operator factors,</p><span class=\"fl-display\">\\partial_t^2-c^2\\partial_x^2=(\\partial_t-c\\partial_x)(\\partial_t+c\\partial_x).</span><p>The characteristic coordinates are <span class=\"fl-inline\">x-ct</span> and <span class=\"fl-inline\">x+ct</span>. In these coordinates the mixed derivative of the displacement vanishes. Integrating once in each variable gives <span class=\"fl-inline\">F(x-ct)+G(x+ct)</span>, allowing independent right-going and left-going profiles.</p>",
   "other": {
    "A": "<p>One separated product is not the most general traveling solution.</p>",
-   "B": "<p>Multiplication does not generally satisfy linear superposition.</p>",
+   "B": "<p>The product generally leaves a cross term <span class=\"fl-inline\">-4c^2F'G'</span> in <span class=\"fl-inline\">y_{tt}-c^2y_{xx}</span>.</p>",
    "C": "<p>This form lacks the required traveling-wave dependence.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>A perfect clamp cannot move, so its transverse displacement vanishes at all times.</p>",
+  "why": "<p>The clamp keeps the material point at <span class=\"fl-inline\">x=0</span> at its equilibrium height at every instant. This imposes</p><span class=\"fl-display\">y(0,t)=0\\quad\\text{for all }t.</span><p>A wave can still pull on the clamp with a nonzero slope. The initial displacement away from the endpoint is free to vary subject to the boundary condition.</p>",
   "other": {
    "B": "<p>Zero slope describes an ideal free-end force condition.</p>",
    "C": "<p>This would specify one initial shape, not the boundary through time.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The fictitious extension imposes the required odd symmetry without requiring a physical string behind the wall.</p>",
+  "why": "<p>For a string on <span class=\"fl-inline\">x&gt;0</span>, let <span class=\"fl-inline\">F(x+ct)</span> approach the clamp at zero. On an extended line add a reflected image,</p><span class=\"fl-display\">y(x,t)=F(x+ct)-F(ct-x).</span><p>At <span class=\"fl-inline\">x=0</span> both arguments are <span class=\"fl-inline\">ct</span>, so the sum vanishes for any pulse shape. Only the portion on the real string is used.</p>",
   "other": {
    "A": "<p>The image is mathematical, not an added object.</p>",
    "B": "<p>The boundary construction does not alter <i>c</i>.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Changing the displacement sign is equivalent to adding half a cycle of phase.</p>",
+  "why": "<p>An incident displacement <span class=\"fl-inline\">A\\cos\\theta</span> at the support requires a reflected displacement <span class=\"fl-inline\">-A\\cos\\theta</span> there. The identity</p><span class=\"fl-display\">-\\cos\\theta=\\cos(\\theta+\\pi)</span><p>shows a phase change of <span class=\"fl-inline\">\\pi</span> modulo <span class=\"fl-inline\">2\\pi</span>. This comparison is made at the boundary to exclude propagation phase.</p>",
   "other": {
    "A": "<p>Zero phase reversal applies to ideal free-end displacement reflection.</p>",
    "B": "<p>A quarter-cycle shift would not simply invert every displacement.</p>",
@@ -52,9 +52,9 @@ Feynman.add('1-49', 'answers', {
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Counterpropagating contributions cancel there for every phase of the oscillation.</p>",
+  "why": "<p>In a standing wave <span class=\"fl-inline\">y(x,t)=X(x)\\cos(\\omega t)</span>, a node occurs at <span class=\"fl-inline\">X(x)=0</span>. Its displacement vanishes throughout the cycle. At times when the cosine is zero every point passes through equilibrium, including points that are antinodes.</p>",
   "other": {
-   "A": "<p>Energy can be stored and flow in the component waves despite zero displacement at one point.</p>",
+   "A": "<p>At a displacement node the slope can be nonzero, so the nearby string can still store elastic energy.</p>",
    "C": "<p>Nodes are fixed in space.</p>",
    "D": "<p>All non-nodal points share the mode frequency; a node is an amplitude condition.</p>"
   }
@@ -62,7 +62,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Zeros of the sine spatial factor occur one <i>π</i> change in phase apart.</p>",
+  "why": "<p>For the spatial factor <span class=\"fl-inline\">\\sin(kx)</span>, nodes satisfy <span class=\"fl-inline\">kx_n=n\\pi</span>. Subtract neighboring positions and use <span class=\"fl-inline\">k=2\\pi/\\lambda</span>,</p><span class=\"fl-display\">x_{n+1}-x_n=\\frac{\\pi}{k}=\\frac{\\lambda}{2}.</span><p>The nearest antinode lies halfway between them, a quarter wavelength from either node.</p>",
   "other": {
    "A": "<p>This skips every other node.</p>",
    "B": "<p>That is a node-to-nearest-antinode distance.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-08": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Zero slope makes the transverse tension component vanish at the unconstrained endpoint.</p>",
+  "why": "<p>For a small slope the transverse component of the tension has magnitude approximately <span class=\"fl-inline\">T|\\partial_xy|</span>. With negligible endpoint mass and no applied transverse force, this must vanish,</p><span class=\"fl-display\">\\left.\\partial_xy\\right|_{\\rm end}=0.</span><p>The displacement is free to oscillate and a reflected pulse keeps its sign.</p>",
   "other": {
    "B": "<p>That is the fixed-end displacement condition.</p>",
    "C": "<p>A free endpoint can accelerate and does not require zero temporal curvature.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Their spatial phases combine into a fixed amplitude pattern with sinusoidal time dependence.</p>",
+  "why": "<p>Take equal amplitudes with opposite directions and matching frequencies. Adding the two waves gives</p><span class=\"fl-display\">A\\cos(kx-\\omega t)+A\\cos(kx+\\omega t)</span><span class=\"fl-display\">=2A\\cos(kx)\\cos(\\omega t).</span><p>The zeros of the spatial factor remain fixed, even as both component waves travel through them.</p>",
   "other": {
    "A": "<p>A lone traveling disturbance does not make fixed nodes.</p>",
    "B": "<p>Standing-wave construction uses linear addition.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-10": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Phase inversion changes field sign, while energy density remains nonnegative.</p>",
+  "why": "<p>For a string with tension <span class=\"fl-inline\">T</span> and mass per length <span class=\"fl-inline\">\\mu</span>, the small-slope energy per length is</p><span class=\"fl-display\">\\mathcal E=\\tfrac12\\mu y_t^2+\\tfrac12T y_x^2.</span><p>Both terms are nonnegative. Reflection can reverse the energy flux and invert the displacement while preserving the energy. A fixed end has zero velocity and does no work.</p>",
   "other": {
    "A": "<p>An immovable ideal support does no work.</p>",
    "C": "<p>It is returned in the reflected wave.</p>",

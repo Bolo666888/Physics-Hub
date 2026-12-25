@@ -9,29 +9,32 @@ Feynman.add('1-49', 'practice', {
     "inverted displacement",
     "zero energy",
     "twice the incident speed"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>The general one-dimensional wave solution is</p>",
+   "prompt": "<p>For the homogeneous wave equation <span class=\"fl-inline\">y_{tt}=c^2y_{xx}</span> on an infinite line, with constant <span class=\"fl-inline\">c&gt;0</span>, which form gives the general solution?</p>",
    "choices": [
-    "<i>F(x)G(t)</i> only",
-    "<i>F(x-ct)G(x+ct)</i>",
-    "<i>F(x)+ct</i>",
-    "<i>F(x-ct)+G(x+ct)</i>"
-   ]
+    "<span class=\"fl-inline\">F(x)G(t)</span> only",
+    "<span class=\"fl-inline\">F(x-ct)G(x+ct)</span>",
+    "<span class=\"fl-inline\">F(x)+ct</span>",
+    "<span class=\"fl-inline\">F(x-ct)+G(x+ct)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>For a string clamped at <i>x=0</i>, the boundary condition is</p>",
    "choices": [
-    "<i>y(0,t)=0</i> for every <i>t</i>",
-    "<i>∂ y/∂ x=0</i> at <i>x=0</i>",
-    "<i>y(x,0)=0</i> for every <i>x</i>",
-    "<i>∂ y/∂ t=c</i>"
-   ]
+    "<span class=\"fl-inline\">y(0,t)=0</span> for every <span class=\"fl-inline\">t</span>",
+    "<span class=\"fl-inline\">\\partial_xy=0</span> at <span class=\"fl-inline\">x=0</span>",
+    "<span class=\"fl-inline\">y(x,0)=0</span> for every <span class=\"fl-inline\">x</span>",
+    "<span class=\"fl-inline\">\\partial_ty=c</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('1-49', 'practice', {
     "changes the medium wave speed",
     "constructs cancellation at the real boundary",
     "removes the incident wave before arrival"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>A fixed-end reflected sinusoid acquires a phase shift of</p>",
+   "prompt": "<p>What displacement phase shift does reflection at an ideal fixed end produce, measured at the support modulo <span class=\"fl-inline\">2\\pi</span>?</p>",
    "choices": [
     "zero",
     "<i>π/2</i>",
     "<i>π</i>",
     "<i>2π</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-49', 'practice', {
     "displacement is zero at all times",
     "a crest travels through once per period",
     "frequency becomes zero"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,18 +81,20 @@ Feynman.add('1-49', 'practice', {
     "<i>λ/4</i>",
     "<i>2λ</i>",
     "<i>λ/2</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>The ideal free-end string condition is most closely represented by</p>",
+   "prompt": "<p>For a taut string with a massless end free to move transversely without friction, which small-slope boundary condition applies?</p>",
    "choices": [
-    "<i>∂ y/∂ x=0</i>",
-    "<i>y=0</i>",
-    "<i>∂<sup>2</sup>y/∂ t<sup>2</sup>=0</i>",
-    "<i>k=0</i>"
-   ]
+    "<span class=\"fl-inline\">\\partial_xy=0</span>",
+    "<span class=\"fl-inline\">y=0</span>",
+    "<span class=\"fl-inline\">\\partial_t^2y=0</span>",
+    "<span class=\"fl-inline\">k=0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -96,8 +104,9 @@ Feynman.add('1-49', 'practice', {
     "one pulse that never reflects",
     "two arbitrary waves multiplied together",
     "waves with no phase relation and different media",
-    "equal-frequency waves traveling in opposite directions"
-   ]
+    "coherent waves of equal amplitude and frequency moving in opposite directions on the same string"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('1-49', 'practice', {
     "energy is quadratic even though displacement amplitude changes sign",
     "the incident energy vanishes",
     "negative amplitude always means zero amplitude"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
