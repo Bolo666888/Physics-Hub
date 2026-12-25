@@ -71,7 +71,7 @@ Feynman.add('1-06', 'lessons', [
     "body": "<p>A bag contains two red and eight blue balls. Does \"two colors\" imply probability <i>1/2</i> for red?</p>",
     "heading": "Concept check 1",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> No. The equally likely elementary outcomes are the ten balls under a fair blind-draw model, so <i>P(R)=2/10=1/5</i>.</p>"
+    "answer": "<p>No. Assume a blind draw gives each ball an equal chance. Label the ten balls and count the two labels that give red. Then <span class=\"fl-inline\">P(R)=2/10=1/5</span>. Picking a color by a fair coin toss first would be a different experiment and would give <span class=\"fl-inline\">1/2</span>.</p>"
    }
   ]
  },
@@ -196,7 +196,7 @@ Feynman.add('1-06', 'lessons', [
     "heading": "A second derivation exposes the role of correlations"
    },
    {
-    "body": "<p>A one-dimensional walker takes <i>10<sup>6</sup></i> independent steps of fixed length <i>s=2.0 mum</i>. Its rms displacement is</p><span class=\"fl-display\">D_{\\mathrm{rms}}=(2.0\\ \\mu\\mathrm m)\\sqrt{10^6}=2.0\\ \\mathrm{mm}</span><p>Its total traveled distance is <i>2.0 m</i>. Random reversals make net progress far smaller than path length.</p>",
+    "body": "<p><b>Problem.</b> A walker takes <span class=\"fl-inline\">10^6</span> independent steps of length <span class=\"fl-inline\">s=2.0\\,\\mu\\mathrm m</span> along one line. Left and right are equally likely. Compare the root-mean-square displacement with the distance traveled.</p><p><b>Solution.</b> Write the displacement as a sum of signed steps. Each step has zero mean and square <span class=\"fl-inline\">s^2</span>. In the mean square of the sum, the cross terms vanish because different steps are independent and have zero mean. This leaves <span class=\"fl-inline\">Ns^2</span>, so taking the square root gives</p><span class=\"fl-display\">D_{\\mathrm{rms}}=(2.0\\ \\mu\\mathrm m)\\sqrt{10^6}=2.0\\ \\mathrm{mm}</span><p>The path length counts every step positively, giving <span class=\"fl-inline\">Ns=2.0\\,\\mathrm m</span>. The rms displacement is smaller by a factor of <span class=\"fl-inline\">\\sqrt{N}=1000</span>. The mean signed displacement is zero, even though most individual walks end away from their starting point.</p>",
     "heading": "Worked example 9 - Molecular-scale wandering",
     "kind": "example"
    },
