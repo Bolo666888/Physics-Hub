@@ -191,7 +191,7 @@ Feynman.add('1-04', 'lessons', [
     "body": "<p>A bicycle's speed triples while its mass is unchanged. By what factors do momentum and kinetic energy change?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Momentum magnitude triples because <i>p=mv</i>. Kinetic energy increases by a factor of nine because <i>K=½mv<sup>2</sup></i>.</p>"
+    "answer": "<p>With fixed mass and nonrelativistic speeds, momentum is proportional to speed and kinetic energy to speed squared. Write the new quantities as ratios to cancel the mass.</p><span class=\"fl-display\">\\frac{p'}p=\\frac{3v}v=3,\\qquad\\frac{K'}K=\\frac{(3v)^2}{v^2}=9.</span><p>Equivalently, <span class=\"fl-inline\">K=p^2/(2m)</span> gives a ninefold energy change when momentum magnitude triples.</p>"
    },
    {
     "body": "<p>At the bottom of a real pendulum swing, the measured speed is lower than <i>√(2gh)</i>. Has energy conservation failed?</p>",

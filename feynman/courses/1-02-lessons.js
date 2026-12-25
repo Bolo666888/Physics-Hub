@@ -231,7 +231,7 @@ Feynman.add('1-02', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Suppose one reaction releases <i>200</i> MeV. Convert to joules:</p><span class=\"fl-display\">E=(200\\times10^6\\,\\mathrm{eV})(1.602\\times10^{-19}\\,\\mathrm{J/eV})\\approx3.20\\times10^{-11}\\,\\mathrm J</span><p>The associated mass decrease is</p><span class=\"fl-display\">\\Delta m=\\frac E{c^2}=\\frac{3.20\\times10^{-11}}{(2.998\\times10^8)^2}\\approx3.56\\times10^{-28}\\,\\mathrm{kg}</span><p>That is tiny for one nucleus. A macroscopic sample contains an enormous number of nuclei, so the total can be substantial.</p>",
+    "body": "<p><b>Problem.</b> A reaction releases <span class=\"fl-inline\">200\\,\\mathrm{MeV}</span>. How much smaller is the sum of the product rest masses than the sum of the initial rest masses, if the release comes from this mass difference?</p><p><b>Solution.</b> One megaelectron-volt is a million electron-volts. Convert the release to joules so the speed of light in meters per second gives a mass in kilograms.</p><span class=\"fl-display\">E=(200\\times10^6\\,\\mathrm{eV})(1.602\\times10^{-19}\\,\\mathrm{J/eV})\\approx3.20\\times10^{-11}\\,\\mathrm J</span><p>Define the mass decrease as the initial sum minus the final sum. The released energy is <span class=\"fl-inline\">\\Delta m\\,c^2</span>, so</p><span class=\"fl-display\">\\Delta m=\\frac E{c^2}=\\frac{3.20\\times10^{-11}}{(2.998\\times10^8)^2}\\approx3.56\\times10^{-28}\\,\\mathrm{kg}</span><p>The units agree because a joule is a kilogram times a squared speed. If the released energy remains inside a sealed container, it still contributes to the mass of the container and its contents.</p>",
     "heading": "Worked example 10: mass equivalent of a nuclear energy release",
     "kind": "example"
    },
@@ -257,7 +257,7 @@ Feynman.add('1-02', 'lessons', [
     "major": true
    },
    {
-    "body": "<span class=\"fl-display\">E_0=105.7\\,\\mathrm{MeV}=(105.7\\times10^6)(1.602\\times10^{-19})\\,\\mathrm J\\approx1.69\\times10^{-11}\\,\\mathrm J</span><p>The SI number looks tiny, but it belongs to one particle. The mass is</p><span class=\"fl-display\">m=\\frac{E_0}{c^2}\\approx1.88\\times10^{-28}\\,\\mathrm{kg}</span>",
+    "body": "<p><b>Problem.</b> A muon at rest has energy <span class=\"fl-inline\">105.7\\,\\mathrm{MeV}</span>. Convert this energy to joules and determine its mass in kilograms.</p><p><b>Solution.</b> Multiply by <span class=\"fl-inline\">10^6</span> to convert MeV to eV and by <span class=\"fl-inline\">1.602\\times10^{-19}\\,\\mathrm{J/eV}</span> to convert eV to joules.</p><span class=\"fl-display\">E_0=105.7\\,\\mathrm{MeV}=(105.7\\times10^6)(1.602\\times10^{-19})\\,\\mathrm J\\approx1.69\\times10^{-11}\\,\\mathrm J</span><p>Rest energy includes a factor of the speed of light squared. Divide by <span class=\"fl-inline\">c^2</span>, using <span class=\"fl-inline\">c=2.998\\times10^8\\,\\mathrm{m/s}</span>.</p><span class=\"fl-display\">m=\\frac{E_0}{c^2}\\approx1.88\\times10^{-28}\\,\\mathrm{kg}</span><p>Compare this with the electron rest energy of <span class=\"fl-inline\">0.511\\,\\mathrm{MeV}</span>. Because <span class=\"fl-inline\">c^2</span> cancels in the ratio, the muon mass is about <span class=\"fl-inline\">105.7/0.511\\approx207</span> electron masses.</p>",
     "heading": "Worked example 11: muon rest energy in joules",
     "kind": "example"
    },
@@ -305,7 +305,7 @@ Feynman.add('1-02', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For a width of <i>100</i> MeV and <i>ℏ =6.58 × 10<sup>−22</sup> MeV s</i>,</p><span class=\"fl-display\">\\tau\\sim\\frac{6.58\\times10^{-22}}{100}\\,\\mathrm s\\approx6.6\\times10^{-24}\\,\\mathrm s</span><p>Such a state decays far too rapidly to cross a macroscopic detector as an isolated track. Its decay products reveal it statistically.</p>",
+    "body": "<p><b>Problem.</b> A short-lived resonance has an intrinsic energy width of <span class=\"fl-inline\">100\\,\\mathrm{MeV}</span>. Estimate its mean lifetime and the distance light travels in that time.</p><p><b>Solution.</b> For an exponentially decaying state the natural full width at half maximum is <span class=\"fl-inline\">\\Gamma=\\hbar/\\tau</span>. Use <span class=\"fl-inline\">\\hbar=6.58\\times10^{-22}\\,\\mathrm{MeV\\,s}</span> so the energy units cancel.</p><span class=\"fl-display\">\\tau\\sim\\frac{6.58\\times10^{-22}}{100}\\,\\mathrm s\\approx6.6\\times10^{-24}\\,\\mathrm s</span><p>Multiplying by the speed of light gives <span class=\"fl-inline\">c\\tau\\approx2.0\\times10^{-15}\\,\\mathrm m</span>, a nuclear length scale. Experiments infer such a short lifetime from the distribution of energies of decay products. Instrument resolution can also broaden the peak, so the width used here must be intrinsic.</p>",
     "heading": "Worked example 12: lifetime from a resonance width",
     "kind": "example"
    },
@@ -333,6 +333,12 @@ Feynman.add('1-02', 'lessons', [
    {
     "body": "<p><b>Misconception: Meson means any particle whose mass lies between the electron and proton.</b> That was the historical naming intuition. Modern mesons are composite hadrons with quark-antiquark quantum numbers; the muon is a lepton despite its intermediate mass.</p><p><b>Misconception: Pions are the fundamental strong-force bosons.</b> Pion exchange is useful for the residual nuclear interaction. Gluons mediate fundamental QCD interactions between color charges.</p><p><b>Misconception: A short lifetime makes a particle unreal.</b> Unstable states have measurable masses, widths, spins, and reproducible production and decay probabilities. Stability is not the criterion for physical existence.</p><p><b>Misconception: Gravity is unimportant because it is weakest.</b> It is negligible in ordinary particle reactions but dominates much of astronomy because it is long-range, cumulative, and not screened by opposite gravitational charge.</p><p><b>Misconception: The four historical strength numbers rank every possible event.</b> They are rough comparisons for chosen scales. Couplings run with energy, and rates also depend on range, masses, available channels, and conservation laws.</p>",
     "heading": "Common misconceptions"
+   },
+   {
+    "kind": "check",
+    "heading": "Comparing resonances",
+    "body": "<p>Two peaks have intrinsic widths of <span class=\"fl-inline\">20\\,\\mathrm{MeV}</span> and <span class=\"fl-inline\">80\\,\\mathrm{MeV}</span>. Under the exponential decay model, which state lasts longer and by what factor?</p>",
+    "answer": "<p>The narrower peak corresponds to the longer lifetime. Since <span class=\"fl-inline\">\\Gamma\\tau=\\hbar</span> for both states, <span class=\"fl-inline\">\\tau_{20}/\\tau_{80}=80/20=4</span>. A width dominated by detector resolution would not support this inference.</p>"
    }
   ]
  },
