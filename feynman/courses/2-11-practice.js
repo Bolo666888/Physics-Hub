@@ -632,19 +632,22 @@ Feynman.add('2-11', 'practice', {
    "id": "FRQ-05",
    "page": 18,
    "title": "Dipole energy and torque",
-   "prompt": "<p>A permanent dipole of fixed magnitude is placed at angle <i>θ</i> to a uniform electric field.</p><p><b>(a)</b> (3 points) Derive or justify the energy <i>U(θ)</i> and choose its reference.</p><p><b>(b)</b> (3 points) Find the torque magnitude and determine stable and unstable orientations.</p><p><b>(c)</b> (3 points) Explain how this energy enters the Boltzmann distribution.</p><p><b>(d)</b> (3 points) Compare mechanical alignment with thermal disorder using a dimensionless ratio.</p>"
+   "prompt": "<p>A permanent dipole of fixed magnitude is placed at angle <i>θ</i> to a uniform electric field.</p><p><b>(a)</b> (3 points) Derive or justify the energy <i>U(θ)</i> and choose its reference.</p><p><b>(b)</b> (3 points) Find the torque magnitude and determine stable and unstable orientations.</p><p><b>(c)</b> (3 points) Explain how this energy enters the Boltzmann distribution.</p><p><b>(d)</b> (3 points) Compare mechanical alignment with thermal disorder using a dimensionless ratio.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 18,
    "title": "Weak-field orientation polarization",
-   "prompt": "<p>An ideal gas contains <i>N</i> independent permanent dipoles of magnitude <i>p<sub>0</sub></i> per unit volume.</p><p><b>(a)</b> (3 points) Write the normalized angular weighting needed to compute the field-directed average moment.</p><p><b>(b)</b> (3 points) Use a weak-field expansion to show where the factor one third arises.</p><p><b>(c)</b> (3 points) Derive <i>P<sub>or</sub></i> and the orientation susceptibility.</p><p><b>(d)</b> (3 points) Explain the physical origin of each factor <i>N</i>, <i>p<sub>0</sub><sup>2</sup></i>, and <i>1/T</i>.</p>"
+   "prompt": "<p>An ideal gas contains <i>N</i> independent permanent dipoles of magnitude <i>p<sub>0</sub></i> per unit volume.</p><p><b>(a)</b> (3 points) Write the normalized angular weighting needed to compute the field-directed average moment.</p><p><b>(b)</b> (3 points) Use a weak-field expansion to show where the factor one third arises.</p><p><b>(c)</b> (3 points) Derive <i>P<sub>or</sub></i> and the orientation susceptibility.</p><p><b>(d)</b> (3 points) Explain the physical origin of each factor <i>N</i>, <i>p<sub>0</sub><sup>2</sup></i>, and <i>1/T</i>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 18,
    "title": "Temperature protocol and permanent moment",
-   "prompt": "<p>A polar gas is studied at several temperatures to infer its permanent molecular moment from dielectric data.</p><p><b>(a)</b> (3 points) Write a model separating electronic and orientational susceptibility at fixed density.</p><p><b>(b)</b> (3 points) Explain the expected graph against <i>1/T</i> and how it yields <i>p<sub>0</sub></i>.</p><p><b>(c)</b> (3 points) Derive the different temperature law at fixed ideal-gas pressure.</p><p><b>(d)</b> (3 points) List experimental checks that protect the inference from systematic error.</p>"
+   "prompt": "<p>A polar gas is studied at several temperatures to infer its permanent molecular moment from dielectric data.</p><p><b>(a)</b> (3 points) Write a model separating electronic and orientational susceptibility at fixed density.</p><p><b>(b)</b> (3 points) Explain the expected graph against <i>1/T</i> and how it yields <i>p<sub>0</sub></i>.</p><p><b>(c)</b> (3 points) Derive the different temperature law at fixed ideal-gas pressure.</p><p><b>(d)</b> (3 points) List experimental checks that protect the inference from systematic error.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
