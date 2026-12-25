@@ -688,19 +688,22 @@ Feynman.add('3-12', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Field-dependent entanglement",
-   "prompt": "<p>A mixed eigenstate contains both antiparallel product kets.</p><p><b>(a) (3 points)</b> For <i>|ψ</i>⟩<i>=C<sub>2</sub>|+-</i>⟩<i>+C<sub>3</sub>|-+</i>⟩, trace out the proton and write the electron's reduced density matrix.</p><p><b>(b) (3 points)</b> Evaluate the reduced state for equal-magnitude coefficients and explain why this indicates maximal two-spin entanglement.</p><p><b>(c) (3 points)</b> Calculate ⟨<i>σ<sub>ez</sub></i>⟩ and relate it to the imbalance between the two component probabilities.</p><p><b>(d) (3 points)</b> As field magnitude grows, describe the entanglement trend and explain why exact disentanglement occurs only asymptotically when A remains nonzero.</p>"
+   "prompt": "<p>A mixed eigenstate contains both antiparallel product kets.</p><p><b>(a) (3 points)</b> For <i>|ψ</i>⟩<i>=C<sub>2</sub>|+-</i>⟩<i>+C<sub>3</sub>|-+</i>⟩, trace out the proton and write the electron's reduced density matrix.</p><p><b>(b) (3 points)</b> Evaluate the reduced state for equal-magnitude coefficients and explain why this indicates maximal two-spin entanglement.</p><p><b>(c) (3 points)</b> Calculate ⟨<i>σ<sub>ez</sub></i>⟩ and relate it to the imbalance between the two component probabilities.</p><p><b>(d) (3 points)</b> As field magnitude grows, describe the entanglement trend and explain why exact disentanglement occurs only asymptotically when A remains nonzero.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Adiabatic versus sudden sweep",
-   "prompt": "<p>The magnetic field is swept through the avoided-crossing region.</p><p><b>(a) (3 points)</b> Sketch the two instantaneous mixed branches and label their minimum separation and their exchanged strong-field product character.</p><p><b>(b) (3 points)</b> State a quantitative scaling condition for adiabatic following in terms of the minimum gap and the sweep rate of the diabatic separation.</p><p><b>(c) (3 points)</b> Compare the final product-state populations expected from an ideal very slow sweep and an ideal sudden sweep.</p><p><b>(d) (3 points)</b> Name at least three experimental effects omitted by the closed four-state Hamiltonian and state why an open-system treatment is then needed.</p>"
+   "prompt": "<p>Start in the upper mixed eigenstate at large negative <span class=\"fl-inline\">B</span> and sweep linearly to large positive <span class=\"fl-inline\">B</span>. Take <span class=\"fl-inline\">\\mu'&gt;0</span> and <span class=\"fl-inline\">A\\ne0</span>.</p><p><b>(a) (3 points)</b> Sketch the two instantaneous mixed branches and label their minimum separation and their exchanged strong-field product character.</p><p><b>(b) (3 points)</b> State a quantitative scaling condition for adiabatic following in terms of the minimum gap and the sweep rate of the diabatic separation.</p><p><b>(c) (3 points)</b> Compare the final product-state populations expected from an ideal very slow sweep and an ideal sudden sweep.</p><p><b>(d) (3 points)</b> Name at least three experimental effects omitted by the closed four-state Hamiltonian and state why an open-system treatment is then needed.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Hyperfine transition selection",
-   "prompt": "<p>A weak oscillating magnetic field probes the static level diagram.</p><p><b>(a) (3 points)</b> Write the spin operator through which a weak x-polarized magnetic drive couples, retaining distinct electron and proton moments.</p><p><b>(b) (3 points)</b> State the bra-operator-ket calculation that determines whether a transition is allowed and how strongly it is driven.</p><p><b>(c) (3 points)</b> Separate the resonance-frequency condition from the factors controlling observed spectral-line area.</p><p><b>(d) (3 points)</b> Replace linear polarization by one circular polarization. Identify which raising or lowering component is selected and predict how branch strengths change.</p>"
+   "prompt": "<p>A weak oscillating magnetic field probes the static level diagram.</p><p><b>(a) (3 points)</b> Write the spin operator through which a weak x-polarized magnetic drive couples, retaining distinct electron and proton moments.</p><p><b>(b) (3 points)</b> State the bra-operator-ket calculation that determines whether a transition is allowed and how strongly it is driven.</p><p><b>(c) (3 points)</b> Separate the resonance-frequency condition from the factors controlling observed spectral-line area.</p><p><b>(d) (3 points)</b> Replace linear polarization by one circular polarization. Identify which raising or lowering component is selected and predict how branch strengths change.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
