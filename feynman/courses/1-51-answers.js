@@ -12,7 +12,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p><i>θ=sin<sup>−1</sup>(1/1.25)=sin<sup>−1</sup>(0.800)=53.1<sup>°</sup></i>.</p><p>The answer is the half-angle from the flight direction. The full opening would be <i>106.2<sup>°</sup></i>, which was not requested.</p>",
+  "why": "<p>In time <span class=\"fl-inline\">t</span> a wavefront expands by <span class=\"fl-inline\">340t</span> meters while the source moves <span class=\"fl-inline\">425t</span> meters. The radius meets the tangent cone at right angles, so <span class=\"fl-inline\">\\sin\\theta=340/425=0.800</span>. Thus <span class=\"fl-inline\">\\theta=53.1^\\circ</span> from the direction of motion. The full opening is twice that angle.</p>",
   "other": {
    "A": "<p><i>21.8<sup>°</sup></i> would correspond to a much larger Mach number.</p>",
    "B": "<p>This is close to a complementary-angle error, not <i>sin<sup>−1</sup>(1/M)</i>.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 7,
-  "why": "<p><i>v=u(1-h<sub>1</sub>/h<sub>2</sub>)=5.42(1-1/2)=2.71 m/s</i>.</p><p>The material speed is smaller than the pattern speed. That separation is analogous to distinguishing parcel motion from wavefront motion.</p>",
+  "why": "<p>Mass and momentum conservation across the front give the bore speed</p><span class=\"fl-display\">u=\\sqrt{\\frac{gh_2(h_1+h_2)}{2h_1}}\\simeq5.42\\,\\mathrm{m/s}</span><p>In the moving frame, volume flow per unit width is the same on both sides, <span class=\"fl-inline\">uh_1=(u-v)h_2</span>. Thus <span class=\"fl-inline\">v=u(1-h_1/h_2)</span>, or <span class=\"fl-inline\">2.71\\,\\mathrm{m/s}</span>. The front overtakes the water it sets in motion.</p>",
   "other": {
    "A": "<p>This is the front speed, not the water speed behind it.</p>",
    "B": "<p>It introduces an extra factor of two.</p>",

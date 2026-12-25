@@ -14,13 +14,14 @@ Feynman.add('1-51', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>For the source in MCQ-01, the Mach-cone half-angle is closest to</p>",
+   "prompt": "<p>A source travels at <span class=\"fl-inline\">425\\,\\mathrm{m/s}</span> through a nondispersive medium with wave speed <span class=\"fl-inline\">340\\,\\mathrm{m/s}</span>. What is the Mach-cone half-angle?</p>",
    "choices": [
     "<i>21.8<sup>°</sup></i>",
     "<i>38.7<sup>°</sup></i>",
     "<i>51.3<sup>°</sup></i>",
     "<i>53.1<sup>°</sup></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -190,13 +191,14 @@ Feynman.add('1-51', 'practice', {
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For the bore in MCQ-17, the downstream material speed <i>v</i> is closest to</p>",
+   "prompt": "<p>A bore advances into water initially at rest at depth <span class=\"fl-inline\">h_1=1.00\\,\\mathrm m</span>. The depth behind the front is <span class=\"fl-inline\">h_2=2.00\\,\\mathrm m</span>. What is the water speed <span class=\"fl-inline\">v</span> behind the bore in the bank frame?</p>",
    "choices": [
     "<i>5.42 m/s</i>",
     "<i>1.36 m/s</i>",
     "<i>2.71 m/s</i>",
     "<i>10.8 m/s</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -267,13 +269,14 @@ Feynman.add('1-51', 'practice', {
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>For the material in MCQ-24, its S-wave speed is closest to</p>",
+   "prompt": "<p>An isotropic material has bulk modulus <span class=\"fl-inline\">K=36\\,\\mathrm{GPa}</span>, shear modulus <span class=\"fl-inline\">G=18\\,\\mathrm{GPa}</span> and density <span class=\"fl-inline\">\\rho=6000\\,\\mathrm{kg/m^3}</span>. What is its S-wave speed?</p>",
    "choices": [
     "<i>3.16 km/s</i>",
     "<i>1.73 km/s</i>",
     "<i>5.48 km/s</i>",
     "<i>0 km/s</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",

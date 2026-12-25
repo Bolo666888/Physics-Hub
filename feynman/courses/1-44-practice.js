@@ -146,13 +146,14 @@ Feynman.add('1-44', 'practice', {
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>For the refrigerator in MCQ-13, <i>COP<sub>R</sub></i> is</p>",
+   "prompt": "<p>A refrigerator removes <span class=\"fl-inline\">750\\,\\mathrm J</span> from the cold space per cycle and consumes <span class=\"fl-inline\">250\\,\\mathrm J</span> of work. What is its coefficient of performance as a refrigerator?</p>",
    "choices": [
     "<i>0.25</i>",
     "<i>3.00</i>",
     "<i>4.00</i>",
     "<i>1.33</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-15",
@@ -465,13 +466,14 @@ Feynman.add('1-44', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>The engine in MCQ-42 has efficiency</p>",
+   "prompt": "<p>Each cycle an engine absorbs <span class=\"fl-inline\">1000\\,\\mathrm J</span> from a reservoir at <span class=\"fl-inline\">500\\,\\mathrm K</span> and rejects <span class=\"fl-inline\">700\\,\\mathrm J</span> to one at <span class=\"fl-inline\">300\\,\\mathrm K</span>. What is its efficiency?</p>",
    "choices": [
     "<i>70%</i>",
     "<i>30%</i>",
     "<i>40%</i>",
     "<i>20%</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-44",
