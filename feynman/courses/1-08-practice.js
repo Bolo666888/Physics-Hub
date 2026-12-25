@@ -9,7 +9,8 @@ Feynman.add('1-08', 'practice', {
     "Whenever the car is moving in three dimensions.",
     "When its size and internal rotation are negligible for the position scale and question being studied.",
     "Only when every atom in the car has the same velocity."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-08', 'practice', {
     "Displacement <i>=+3 m</i>; distance <i>=11 m</i>",
     "Displacement <i>=+7 m</i>; distance <i>=3 m</i>",
     "Displacement <i>=+3 m</i>; distance <i>=3 m</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-08', 'practice', {
     "Acceleration was zero throughout.",
     "Instantaneous velocity was zero at every time in the interval.",
     "Net displacement over the interval is zero."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-08', 'practice', {
     "Different functions can agree at all sampled times and differ between them.",
     "A trajectory exists only when an algebraic polynomial fits the data.",
     "Every continuous trajectory has constant velocity between samples."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-08', 'practice', {
     "<i>160 ft</i>",
     "<i>100 ft</i>",
     "<i>40 ft</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-08', 'practice', {
     "Average velocity <i>=2.0 m s<sup>−1</sup></i> east; average speed <i>=4.0 m s<sup>−1</sup></i>",
     "Average velocity <i>=0</i>; average speed <i>=2.0 m s<sup>−1</sup></i>",
     "Average velocity <i>=0</i>; average speed <i>=4.0 m s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('1-08', 'practice', {
     "The tortoise's speed becomes exactly zero after finitely many stages.",
     "An infinite geometric series of shrinking stages can have a finite sum.",
     "Achilles eventually skips one of the required stages."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('1-08', 'practice', {
     "<i>88 ft s<sup>−1</sup></i>",
     "<i>72 ft s<sup>−1</sup></i>",
     "<i>100 ft s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('1-08', 'practice', {
     "A speedometer defines all motion by legal convention.",
     "Only average speed is physically meaningful.",
     "Instantaneous velocity has an operational meaning independent of one instrument's indication."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('1-08', 'practice', {
     "<i>[x(t<sub>2</sub>)+x(t<sub>1</sub>)]/(t<sub>2</sub>−t<sub>1</sub>)</i>",
     "<i>x(t)/t</i>",
     "<i>lim<sub>Δ t→0</sub>x(t+Δ t)/Δ t</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -119,7 +129,8 @@ Feynman.add('1-08', 'practice', {
     "the vertical coordinate <i>x(t<sub>0</sub>)</i>.",
     "the tangent-line slope at <i>t<sub>0</sub></i>.",
     "the curvature alone, independent of slope."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
@@ -142,7 +153,8 @@ Feynman.add('1-08', 'practice', {
     "Average velocity over the interval <i>4</i> to <i>5 s</i>",
     "Instantaneous velocity at <i>t=5 s</i>",
     "Acceleration at the midpoint"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -153,7 +165,8 @@ Feynman.add('1-08', 'practice', {
     "It eliminates the need for calibration.",
     "It changes displacement into distance traveled.",
     "It uses a longer unit of time."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -164,7 +177,8 @@ Feynman.add('1-08', 'practice', {
     "A smaller interval always creates a larger true displacement.",
     "Velocity units change when the interval is small.",
     "Position noise is divided by a smaller interval and can dominate."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -175,7 +189,8 @@ Feynman.add('1-08', 'practice', {
     "Cancellation is forbidden in all ratios containing functions.",
     "Delta denotes a vector cross product.",
     "Delta is an unknown constant with units."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -186,7 +201,8 @@ Feynman.add('1-08', 'practice', {
     "<i>3At<sup>2</sup>+B</i>",
     "<i>3At+B+C</i>",
     "<i>3At<sup>2</sup>+Bt</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
@@ -197,7 +213,8 @@ Feynman.add('1-08', 'practice', {
     "<i>1</i>",
     "<i>C/t</i>",
     "<i>0</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -208,7 +225,8 @@ Feynman.add('1-08', 'practice', {
     "<i>m<sup>3</sup> s<sup>−1</sup></i>",
     "<i>m s<sup>−3</sup></i>",
     "<i>m s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -219,7 +237,8 @@ Feynman.add('1-08', 'practice', {
     "Velocity and acceleration are both positive.",
     "Velocity is zero and acceleration is negative.",
     "Velocity is positive and acceleration is negative."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -230,7 +249,8 @@ Feynman.add('1-08', 'practice', {
     "Position is discontinuous.",
     "The derivative is undefined because left and right slopes differ.",
     "Velocity is zero because <i>x(0)=0</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -241,7 +261,8 @@ Feynman.add('1-08', 'practice', {
     "A ball at the top of an ideal vertical toss.",
     "An object permanently at rest with constant position.",
     "A car moving at constant velocity on a straight road."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
@@ -252,7 +273,8 @@ Feynman.add('1-08', 'practice', {
     "<i>(d)/(dt)(uw)=u(dw)/(dt)+w(du)/(dt)</i>",
     "<i>(d)/(dt)(uw)=u(du)/(dt)+w(dw)/(dt)</i>",
     "<i>(d)/(dt)(uw)=(u)/(w)</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
@@ -263,7 +285,8 @@ Feynman.add('1-08', 'practice', {
     "<i>X<sub>0</sub> sin(ω t)</i>",
     "<i>-ω X<sub>0</sub> sin(ω t)</i>",
     "<i>ω X<sub>0</sub> cos(ω t)</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -274,7 +297,8 @@ Feynman.add('1-08', 'practice', {
     "Displacement accumulated over the sampled interval.",
     "Instantaneous acceleration at one sample.",
     "The derivative of position at every sample exactly."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -285,7 +309,8 @@ Feynman.add('1-08', 'practice', {
     "<span class=\"fl-inline\">v_x(t_1)-v_x(t_0)</span>",
     "<span class=\"fl-inline\">\\int_{t_0}^{t_1}v_x\\,dt</span>",
     "<span class=\"fl-inline\">\\int_{t_0}^{t_1}|v_x|\\,dt</span>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -296,7 +321,8 @@ Feynman.add('1-08', 'practice', {
     "<i>+6 m</i> and <i>6 m</i>",
     "<i>+24 m</i> and <i>6 m</i>",
     "<i>+6 m</i> and <i>24 m</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -307,7 +333,8 @@ Feynman.add('1-08', 'practice', {
     "Velocity has no units unless a constant is added.",
     "Velocity determines position changes but not the chosen initial position.",
     "Definite integrals cannot be evaluated numerically."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -318,7 +345,8 @@ Feynman.add('1-08', 'practice', {
     "<i>32t<sup>2</sup> ft</i>",
     "<i>32 ft</i>",
     "<i>16t ft</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -329,7 +357,8 @@ Feynman.add('1-08', 'practice', {
     "<i>100 m</i>",
     "<i>40 m</i>",
     "<i>20 m</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -340,7 +369,8 @@ Feynman.add('1-08', 'practice', {
     "Its definite integral can still exist and be evaluated numerically.",
     "The motion has no displacement.",
     "The velocity cannot be differentiated."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -363,7 +393,8 @@ Feynman.add('1-08', 'practice', {
     "It is instantaneously at rest.",
     "It moves positive and slows.",
     "It moves negative and speeds up."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
@@ -374,7 +405,8 @@ Feynman.add('1-08', 'practice', {
     "<i>6At</i>",
     "<i>3At<sup>2</sup>+B</i>",
     "<i>6A</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -385,7 +417,8 @@ Feynman.add('1-08', 'practice', {
     "<i>x=x<sub>0</sub>+v<sub>0</sub>t+(1)/(2)at<sup>2</sup></i>",
     "<i>x=v<sub>0</sub>+at</i>",
     "<i>x=x<sub>0</sub>+at<sup>2</sup></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -396,7 +429,8 @@ Feynman.add('1-08', 'practice', {
     "<i>x=x<sub>0</sub>+v<sub>0</sub>t+(1)/(2)at<sup>2</sup></i>",
     "<i>v=v<sub>0</sub>+at</i>",
     "<i>v<sup>2</sup>=v<sub>0</sub><sup>2</sup>+2a(x-x<sub>0</sub>)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
@@ -407,7 +441,8 @@ Feynman.add('1-08', 'practice', {
     "<i>√(x<sup>2</sup>+y<sup>2</sup>)</i>",
     "<i>x(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+y(t)</i><b><i>j</i></b>",
     "<i>ẍ(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+ÿ(t)</i><b><i>j</i></b>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -418,7 +453,8 @@ Feynman.add('1-08', 'practice', {
     "<i>7.0 m s<sup>−1</sup></i>",
     "<i>3.5 m s<sup>−1</sup></i>",
     "<i>1.0 m s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
@@ -429,7 +465,8 @@ Feynman.add('1-08', 'practice', {
     "Its velocity is constant because its magnitude is constant.",
     "It has inward acceleration because the velocity direction changes.",
     "Its acceleration is zero because speed is constant."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
@@ -452,7 +489,8 @@ Feynman.add('1-08', 'practice', {
     "The dropped ball, because it has no horizontal velocity.",
     "They land together because their vertical motions are identical.",
     "The result depends on horizontal speed even in the ideal model."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -463,7 +501,8 @@ Feynman.add('1-08', 'practice', {
     "<i>y=-(g/2u)x</i>",
     "<i>y=-gx<sup>2</sup>/(2u<sup>2</sup>)</i>",
     "<i>y=-u<sup>2</sup>x/(2g)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
@@ -474,7 +513,8 @@ Feynman.add('1-08', 'practice', {
     "<i> R=(v<sub>0</sub><sup>2</sup>cos2θ)/(2g)</i>",
     "<i> R=(v<sub>0</sub>cosθ)/(g)</i>",
     "<i> R=(v<sub>0</sub><sup>2</sup>sin2θ)/(g)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
@@ -485,7 +525,8 @@ Feynman.add('1-08', 'practice', {
     "Horizontal motion occurs first, followed by vertical motion.",
     "They describe two different particles.",
     "They may use unrelated time origins without changing the trajectory."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
@@ -496,7 +537,8 @@ Feynman.add('1-08', 'practice', {
     "It approximately doubles.",
     "It halves.",
     "It becomes zero by symmetry."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-46",
@@ -507,7 +549,8 @@ Feynman.add('1-08', 'practice', {
     "<i>30 m</i>",
     "<i>0.0003 m</i>",
     "<i>3.0 m</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-47",
@@ -518,7 +561,8 @@ Feynman.add('1-08', 'practice', {
     "<i>a<sub>x</sub>'=a<sub>x</sub></i>",
     "<i>a<sub>x</sub>'=a<sub>x</sub>−U</i>",
     "<i>x'=x</i> for all times"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
@@ -560,121 +604,141 @@ Feynman.add('1-08', 'practice', {
    "id": "FRQ-01",
    "page": 15,
    "title": "A sampled journey",
-   "prompt": "<p>A vehicle's one-dimensional positions are:</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>t (s)</i></th><th><b>0</b></th><th><b>2</b></th><th><b>4</b></th><th><b>6</b></th><th><b>8</b></th></tr><tr><th><i>x (m)</i></th><td>0</td><td>6</td><td>20</td><td>22</td><td>14</td></tr></table></div><p><b>(a)</b> Calculate average velocity on each two-second interval. <b>(3 points)</b></p><p><b>(b)</b> Calculate displacement and the minimum possible distance traveled from <i>0</i> to <i>8 s</i>. <b>(3 points)</b></p><p><b>(c)</b> Describe the qualitative features of a position-time graph that connects these points, including direction changes that are guaranteed or merely possible. <b>(3 points)</b></p><p><b>(d)</b> Construct or describe two different continuous motions that fit the table but have different instantaneous velocities at <i>t=3 s</i>, and explain the sampling lesson. <b>(3 points)</b></p>"
+   "prompt": "<p>A vehicle's one-dimensional positions are:</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>t (s)</i></th><th><b>0</b></th><th><b>2</b></th><th><b>4</b></th><th><b>6</b></th><th><b>8</b></th></tr><tr><th><i>x (m)</i></th><td>0</td><td>6</td><td>20</td><td>22</td><td>14</td></tr></table></div><p><b>(a)</b> Calculate average velocity on each two-second interval. <b>(3 points)</b></p><p><b>(b)</b> Calculate displacement and the minimum possible distance traveled from <i>0</i> to <i>8 s</i>. <b>(3 points)</b></p><p><b>(c)</b> Describe the qualitative features of a position-time graph that connects these points, including direction changes that are guaranteed or merely possible. <b>(3 points)</b></p><p><b>(d)</b> Construct or describe two different continuous motions that fit the table but have different instantaneous velocities at <i>t=3 s</i>, and explain the sampling lesson. <b>(3 points)</b></p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 15,
    "title": "Velocity from the limit definition",
-   "prompt": "<p>A body has position <i>x(t)=5t<sup>2</sup>-2t+1</i> metres, with <i>t</i> in seconds.</p><p><b>(a)</b> Form <i>[x(t+Δ t)-x(t)]/Δ t</i> and simplify for nonzero <i>Δ t</i>. <b>(3 points)</b></p><p><b>(b)</b> Take the limit to derive <i>v<sub>x</sub>(t)</i>. <b>(3 points)</b></p><p><b>(c)</b> Evaluate forward-difference estimates at <i>t=3.0 s</i> using <i>Δ t=0.10 s</i> and <i>0.010 s</i>, and compare with the exact value. <b>(3</b> <b>points)</b></p><p><b>(d)</b> Explain why direct substitution <i>Δ t=0</i> in the original quotient is invalid but taking the limit is valid. <b>(3 points)</b></p>"
+   "prompt": "<p>A body has position <i>x(t)=5t<sup>2</sup>-2t+1</i> metres, with <i>t</i> in seconds.</p><p><b>(a)</b> Form <i>[x(t+Δ t)-x(t)]/Δ t</i> and simplify for nonzero <i>Δ t</i>. <b>(3 points)</b></p><p><b>(b)</b> Take the limit to derive <i>v<sub>x</sub>(t)</i>. <b>(3 points)</b></p><p><b>(c)</b> Evaluate forward-difference estimates at <i>t=3.0 s</i> using <i>Δ t=0.10 s</i> and <i>0.010 s</i>, and compare with the exact value. <b>(3</b> <b>points)</b></p><p><b>(d)</b> Explain why direct substitution <i>Δ t=0</i> in the original quotient is invalid but taking the limit is valid. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Achilles and a convergent series",
-   "prompt": "<p>Runner A moves at <i>12.0 m s<sup>−1</sup></i>. Runner T starts <i>90.0 m</i> ahead and moves at <i>3.00 m s<sup>−1</sup></i>.</p><p><b>(a)</b> Solve for the catch time and position using two linear position equations. <b>(3 points)</b></p><p><b>(b)</b> List the first four distances A runs in the stage-by-stage Zeno construction. <b>(3 points)</b></p><p><b>(c)</b> Sum the infinite geometric series and show that it agrees with part (a). <b>(3 points)</b></p><p><b>(d)</b> Explain precisely why infinitely many stages do not imply infinite catch time. <b>(3 points)</b></p>"
+   "prompt": "<p>Runner A moves at <i>12.0 m s<sup>−1</sup></i>. Runner T starts <i>90.0 m</i> ahead and moves at <i>3.00 m s<sup>−1</sup></i>.</p><p><b>(a)</b> Solve for the catch time and position using two linear position equations. <b>(3 points)</b></p><p><b>(b)</b> List the first four distances A runs in the stage-by-stage Zeno construction. <b>(3 points)</b></p><p><b>(c)</b> Sum the infinite geometric series and show that it agrees with part (a). <b>(3 points)</b></p><p><b>(d)</b> Explain precisely why infinitely many stages do not imply infinite catch time. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 16,
    "title": "Average and instantaneous motion",
-   "prompt": "<p>A particle moves according to <i>x(t)=t<sup>3</sup>-6t<sup>2</sup>+9t</i> metres on <i>0≤ t≤4 s</i>.</p><p><b>(a)</b> Calculate average velocity over the full interval. <b>(3 points)</b></p><p><b>(b)</b> Derive instantaneous velocity and identify all rest times in the interval. <b>(3 points)</b></p><p><b>(c)</b> Determine the direction of motion on each subinterval and calculate total distance traveled. <b>(3 points)</b></p><p><b>(d)</b> Explain why average speed and the magnitude of average velocity differ for this motion. <b>(3 points)</b></p>"
+   "prompt": "<p>A particle moves according to <i>x(t)=t<sup>3</sup>-6t<sup>2</sup>+9t</i> metres on <i>0≤ t≤4 s</i>.</p><p><b>(a)</b> Calculate average velocity over the full interval. <b>(3 points)</b></p><p><b>(b)</b> Derive instantaneous velocity and identify all rest times in the interval. <b>(3 points)</b></p><p><b>(c)</b> Determine the direction of motion on each subinterval and calculate total distance traveled. <b>(3 points)</b></p><p><b>(d)</b> Explain why average speed and the magnitude of average velocity differ for this motion. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 16,
    "title": "Finite differences and noise",
-   "prompt": "<p>Near <i>t=2.0 s</i>, a tracker records:</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>t (s)</i></th><th><b>1.8</b></th><th><b>1.9</b></th><th><b>2.0</b></th><th><b>2.1</b></th><th><b>2.2</b></th></tr><tr><th><i>x (m)</i></th><td>6.49</td><td>7.22</td><td>8.01</td><td>8.82</td><td>9.69</td></tr></table></div><p>Each position has independent uncertainty <i>0.02 m</i>.</p><p><b>(a)</b> Estimate <i>v(2.0 s)</i> with a central difference using <i>h=0.10 s</i>. <b>(3 points)</b></p><p><b>(b)</b> Repeat using <i>h=0.20 s</i>, and compare the estimates. <b>(3 points)</b></p><p><b>(c)</b> Calculate the position-noise uncertainty contribution <i>u<sub>v</sub>=√(2)u<sub>x</sub>/(2h)</i> for both estimates. <b>(3 points)</b></p><p><b>(d)</b> Discuss how truncation error and noise create a step-size tradeoff, and propose one defensible analysis strategy. <b>(3</b> <b>points)</b></p>"
+   "prompt": "<p>Near <i>t=2.0 s</i>, a tracker records:</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>t (s)</i></th><th><b>1.8</b></th><th><b>1.9</b></th><th><b>2.0</b></th><th><b>2.1</b></th><th><b>2.2</b></th></tr><tr><th><i>x (m)</i></th><td>6.49</td><td>7.22</td><td>8.01</td><td>8.82</td><td>9.69</td></tr></table></div><p>Each position has independent uncertainty <i>0.02 m</i>.</p><p><b>(a)</b> Estimate <i>v(2.0 s)</i> with a central difference using <i>h=0.10 s</i>. <b>(3 points)</b></p><p><b>(b)</b> Repeat using <i>h=0.20 s</i>, and compare the estimates. <b>(3 points)</b></p><p><b>(c)</b> Calculate the position-noise uncertainty contribution <i>u<sub>v</sub>=√(2)u<sub>x</sub>/(2h)</i> for both estimates. <b>(3 points)</b></p><p><b>(d)</b> Discuss how truncation error and noise create a step-size tradeoff, and propose one defensible analysis strategy. <b>(3</b> <b>points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 16,
    "title": "Polynomial motion and dimensional consistency",
-   "prompt": "<p>The position law is</p><span class=\"fl-display\">x(t)=At^3+Bt^2+Ct+D</span><p>where <i>A=0.40 m s<sup>−3</sup></i>, <i>B=-1.20 m s<sup>−2</sup></i>, <i>C=3.00 m s<sup>−1</sup></i>, and <i>D=2.00 m</i>.</p><p><b>(a)</b> Derive <i>v<sub>x</sub>(t)</i> and <i>a<sub>x</sub>(t)</i>, retaining coefficient units. <b>(3 points)</b></p><p><b>(b)</b> Evaluate <i>x</i>, <i>v<sub>x</sub></i>, and <i>a<sub>x</sub></i> at <i>t=2.00 s</i>. <b>(3 points)</b></p><p><b>(c)</b> Find every time <i>t≥0</i> at which acceleration is zero and interpret what that says about velocity. <b>(3 points)</b></p><p><b>(d)</b> Explain why changing <i>D</i> changes neither velocity nor acceleration, and why changing <i>C</i> changes velocity but not acceleration. <b>(3 points)</b></p>"
+   "prompt": "<p>The position law is</p><span class=\"fl-display\">x(t)=At^3+Bt^2+Ct+D</span><p>where <i>A=0.40 m s<sup>−3</sup></i>, <i>B=-1.20 m s<sup>−2</sup></i>, <i>C=3.00 m s<sup>−1</sup></i>, and <i>D=2.00 m</i>.</p><p><b>(a)</b> Derive <i>v<sub>x</sub>(t)</i> and <i>a<sub>x</sub>(t)</i>, retaining coefficient units. <b>(3 points)</b></p><p><b>(b)</b> Evaluate <i>x</i>, <i>v<sub>x</sub></i>, and <i>a<sub>x</sub></i> at <i>t=2.00 s</i>. <b>(3 points)</b></p><p><b>(c)</b> Find every time <i>t≥0</i> at which acceleration is zero and interpret what that says about velocity. <b>(3 points)</b></p><p><b>(d)</b> Explain why changing <i>D</i> changes neither velocity nor acceleration, and why changing <i>C</i> changes velocity but not acceleration. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 17,
    "title": "Build graphs from a position law",
-   "prompt": "<p>For <i>x(t)=4cos(π t/2)</i> metres on <i>0≤ t≤4 s</i>:</p><p><b>(a)</b> Derive <i>v<sub>x</sub>(t)</i> and <i>a<sub>x</sub>(t)</i>. <b>(3 points)</b></p><p><b>(b)</b> Make a table of <i>x</i>, <i>v<sub>x</sub></i>, and <i>a<sub>x</sub></i> at integer seconds. <b>(3 points)</b></p><p><b>(c)</b> Describe how slopes and extrema on the <i>x(t)</i> graph correspond to values on the velocity graph. <b>(3 points)</b></p><p><b>(d)</b> Determine displacement and distance traveled over the interval, explaining why they differ. <b>(3 points)</b></p>"
+   "prompt": "<p>For <i>x(t)=4cos(π t/2)</i> metres on <i>0≤ t≤4 s</i>:</p><p><b>(a)</b> Derive <i>v<sub>x</sub>(t)</i> and <i>a<sub>x</sub>(t)</i>. <b>(3 points)</b></p><p><b>(b)</b> Make a table of <i>x</i>, <i>v<sub>x</sub></i>, and <i>a<sub>x</sub></i> at integer seconds. <b>(3 points)</b></p><p><b>(c)</b> Describe how slopes and extrema on the <i>x(t)</i> graph correspond to values on the velocity graph. <b>(3 points)</b></p><p><b>(d)</b> Determine displacement and distance traveled over the interval, explaining why they differ. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 17,
    "title": "From velocity rectangles to an integral",
-   "prompt": "<p>A falling body has downward velocity <i>v(t)=32t ft s<sup>−1</sup></i> for <i>0≤ t≤4 s</i>.</p><p><b>(a)</b> Use four one-second left-end rectangles to estimate displacement. <b>(3 points)</b></p><p><b>(b)</b> Use four right-end rectangles and explain why the exact answer lies between the two sums. <b>(3 points)</b></p><p><b>(c)</b> Evaluate the exact integral and compare with the trapezoidal average of the two sums. <b>(3 points)</b></p><p><b>(d)</b> Explain the limiting process by which a Riemann sum becomes a definite integral. <b>(3 points)</b></p>"
+   "prompt": "<p>A falling body has downward velocity <i>v(t)=32t ft s<sup>−1</sup></i> for <i>0≤ t≤4 s</i>.</p><p><b>(a)</b> Use four one-second left-end rectangles to estimate displacement. <b>(3 points)</b></p><p><b>(b)</b> Use four right-end rectangles and explain why the exact answer lies between the two sums. <b>(3 points)</b></p><p><b>(c)</b> Evaluate the exact integral and compare with the trapezoidal average of the two sums. <b>(3 points)</b></p><p><b>(d)</b> Explain the limiting process by which a Riemann sum becomes a definite integral. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 17,
    "title": "Signed area and reversal",
-   "prompt": "<p>A one-dimensional velocity is</p><span class=\"fl-display\">v_x(t)=\\begin{cases}3t &amp; 0\\le t\\le 2\\\\6-4(t-2)&amp; 2&lt;t\\le5\\end{cases}</span><p>in <i>m s<sup>−1</sup></i>.</p><p><b>(a)</b> Find the time after <i>t=2 s</i> when the particle reverses direction. <b>(3 points)</b></p><p><b>(b)</b> Calculate displacement from <i>0</i> to <i>5 s</i> using signed areas or integration. <b>(3 points)</b></p><p><b>(c)</b> Calculate total distance traveled over the same interval. <b>(3 points)</b></p><p><b>(d)</b> If <i>x(0)=-4.0 m</i>, find <i>x(5)</i> and explain the role of the initial condition. <b>(3 points)</b></p>"
+   "prompt": "<p>A one-dimensional velocity is</p><span class=\"fl-display\">v_x(t)=\\begin{cases}3t &amp; 0\\le t\\le 2\\\\6-4(t-2)&amp; 2&lt;t\\le5\\end{cases}</span><p>in <i>m s<sup>−1</sup></i>.</p><p><b>(a)</b> Find the time after <i>t=2 s</i> when the particle reverses direction. <b>(3 points)</b></p><p><b>(b)</b> Calculate displacement from <i>0</i> to <i>5 s</i> using signed areas or integration. <b>(3 points)</b></p><p><b>(c)</b> Calculate total distance traveled over the same interval. <b>(3 points)</b></p><p><b>(d)</b> If <i>x(0)=-4.0 m</i>, find <i>x(5)</i> and explain the role of the initial condition. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 17,
    "title": "Numerical integration of sensor data",
-   "prompt": "<p>Measured velocities are:</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>t (s)</i></th><th><b>0</b></th><th><b>1</b></th><th><b>2</b></th><th><b>3</b></th><th><b>4</b></th><th><b>5</b></th></tr><tr><th><span class=\"fl-inline\">v_x</span> (m/s)</th><td>1.0</td><td>1.8</td><td>2.7</td><td>3.1</td><td>2.6</td><td>1.4</td></tr></table></div><p><b>(a)</b> Estimate displacement with the trapezoidal rule. <b>(3 points)</b></p><p><b>(b)</b> Estimate it with a left-end sum and compare the two. <b>(3 points)</b></p><p><b>(c)</b> If every velocity has an unrecognized bias <i>+0.05 m s<sup>−1</sup></i>, calculate the displacement bias. <b>(3 points)</b></p><p><b>(d)</b> Name two types of motion that this one-second sampling might miss, and propose one validation measurement. <b>(3</b> <b>points)</b></p>"
+   "prompt": "<p>Measured velocities are:</p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>t (s)</i></th><th><b>0</b></th><th><b>1</b></th><th><b>2</b></th><th><b>3</b></th><th><b>4</b></th><th><b>5</b></th></tr><tr><th><span class=\"fl-inline\">v_x</span> (m/s)</th><td>1.0</td><td>1.8</td><td>2.7</td><td>3.1</td><td>2.6</td><td>1.4</td></tr></table></div><p><b>(a)</b> Estimate displacement with the trapezoidal rule. <b>(3 points)</b></p><p><b>(b)</b> Estimate it with a left-end sum and compare the two. <b>(3 points)</b></p><p><b>(c)</b> If every velocity has an unrecognized bias <i>+0.05 m s<sup>−1</sup></i>, calculate the displacement bias. <b>(3 points)</b></p><p><b>(d)</b> Name two types of motion that this one-second sampling might miss, and propose one validation measurement. <b>(3</b> <b>points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Acceleration from position",
-   "prompt": "<p>A particle has <i>x(t)=2t<sup>3</sup>-9t<sup>2</sup>+12t</i> metres.</p><p><b>(a)</b> Derive velocity and acceleration. <b>(3 points)</b></p><p><b>(b)</b> Find the times when acceleration and velocity are zero. <b>(3 points)</b></p><p><b>(c)</b> At each velocity-zero time, use signs or acceleration to classify whether position has a local maximum, minimum, or neither. <b>(3 points)</b></p><p><b>(d)</b> Explain why <i>a=0</i> need not imply constant velocity over a finite interval. <b>(3 points)</b></p>"
+   "prompt": "<p>A particle has <i>x(t)=2t<sup>3</sup>-9t<sup>2</sup>+12t</i> metres.</p><p><b>(a)</b> Derive velocity and acceleration. <b>(3 points)</b></p><p><b>(b)</b> Find the times when acceleration and velocity are zero. <b>(3 points)</b></p><p><b>(c)</b> At each velocity-zero time, use signs or acceleration to classify whether position has a local maximum, minimum, or neither. <b>(3 points)</b></p><p><b>(d)</b> Explain why <i>a=0</i> need not imply constant velocity over a finite interval. <b>(3 points)</b></p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 18,
    "title": "Constant-acceleration braking",
-   "prompt": "<p>A train moves at <i>30.0 m s<sup>−1</sup></i>. After the brakes engage, acceleration is modeled as constant <i>-1.50 m s<sup>−2</sup></i>.</p><p><b>(a)</b> Find stopping time. <b>(3 points)</b></p><p><b>(b)</b> Find stopping distance using a time-dependent relation. <b>(3 points)</b></p><p><b>(c)</b> Verify the distance using <i>v<sup>2</sup>=v<sub>0</sub><sup>2</sup>+2aΔ x</i>. <b>(3 points)</b></p><p><b>(d)</b> If reaction delay is <i>0.80 s</i> at constant initial speed before braking, find total stopping distance and identify the model limitations. <b>(3 points)</b></p>"
+   "prompt": "<p>A train moves at <i>30.0 m s<sup>−1</sup></i>. After the brakes engage, acceleration is modeled as constant <i>-1.50 m s<sup>−2</sup></i>.</p><p><b>(a)</b> Find stopping time. <b>(3 points)</b></p><p><b>(b)</b> Find stopping distance using a time-dependent relation. <b>(3 points)</b></p><p><b>(c)</b> Verify the distance using <i>v<sup>2</sup>=v<sub>0</sub><sup>2</sup>+2aΔ x</i>. <b>(3 points)</b></p><p><b>(d)</b> If reaction delay is <i>0.80 s</i> at constant initial speed before braking, find total stopping distance and identify the model limitations. <b>(3 points)</b></p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 18,
    "title": "Reconstruct motion from acceleration",
-   "prompt": "<p>Acceleration is <i>a<sub>x</sub>(t)=6t-4 m s<sup>−2</sup></i>, with <i>v<sub>x</sub>(0)=5.0 m s<sup>−1</sup></i> and <i>x(0)=-2.0 m</i>.</p><p><b>(a)</b> Integrate to find <i>v<sub>x</sub>(t)</i>. <b>(3 points)</b></p><p><b>(b)</b> Integrate again to find <i>x(t)</i>. <b>(3 points)</b></p><p><b>(c)</b> Evaluate <i>x</i>, <i>v<sub>x</sub></i>, and <i>a<sub>x</sub></i> at <i>t=2.0 s</i>. <b>(3 points)</b></p><p><b>(d)</b> Describe how the answers would change if the same acceleration were paired with different initial conditions. <b>(3</b> <b>points)</b></p>"
+   "prompt": "<p>Acceleration is <i>a<sub>x</sub>(t)=6t-4 m s<sup>−2</sup></i>, with <i>v<sub>x</sub>(0)=5.0 m s<sup>−1</sup></i> and <i>x(0)=-2.0 m</i>.</p><p><b>(a)</b> Integrate to find <i>v<sub>x</sub>(t)</i>. <b>(3 points)</b></p><p><b>(b)</b> Integrate again to find <i>x(t)</i>. <b>(3 points)</b></p><p><b>(c)</b> Evaluate <i>x</i>, <i>v<sub>x</sub></i>, and <i>a<sub>x</sub></i> at <i>t=2.0 s</i>. <b>(3 points)</b></p><p><b>(d)</b> Describe how the answers would change if the same acceleration were paired with different initial conditions. <b>(3</b> <b>points)</b></p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 18,
    "title": "A vector trajectory",
-   "prompt": "<p>A particle moves according to</p><span class=\"fl-display\">\\mathbf{r}(t)=\\big[3t^2\\hat{\\mathbf i}+(8t-2t^2)\\hat{\\mathbf j}\\big]\\,\\mathrm m</span><p><b>(a)</b> Derive <b><i>v</i></b><i>(t)</i> and <b><i>a</i></b><i>(t)</i>. <b>(3 points)</b></p><p><b>(b)</b> At <i>t=1.0 s</i>, calculate position, velocity, acceleration, and speed. <b>(3 points)</b></p><p><b>(c)</b> Determine <i>d|</i><b><i>v</i></b><i>|/dt</i> at <i>t=1.0 s</i> using <i>(</i><b><i>v</i></b><i>·</i><b><i>a</i></b><i>)/|</i><b><i>v</i></b><i>|</i>. <b>(3 points)</b></p><p><b>(d)</b> Explain geometrically why speed change is not generally equal to acceleration magnitude. <b>(3 points)</b></p>"
+   "prompt": "<p>A particle moves according to</p><span class=\"fl-display\">\\mathbf{r}(t)=\\big[3t^2\\hat{\\mathbf i}+(8t-2t^2)\\hat{\\mathbf j}\\big]\\,\\mathrm m</span><p><b>(a)</b> Derive <b><i>v</i></b><i>(t)</i> and <b><i>a</i></b><i>(t)</i>. <b>(3 points)</b></p><p><b>(b)</b> At <i>t=1.0 s</i>, calculate position, velocity, acceleration, and speed. <b>(3 points)</b></p><p><b>(c)</b> Determine <i>d|</i><b><i>v</i></b><i>|/dt</i> at <i>t=1.0 s</i> using <i>(</i><b><i>v</i></b><i>·</i><b><i>a</i></b><i>)/|</i><b><i>v</i></b><i>|</i>. <b>(3 points)</b></p><p><b>(d)</b> Explain geometrically why speed change is not generally equal to acceleration magnitude. <b>(3 points)</b></p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Tangential and normal acceleration",
-   "prompt": "<p>At one instant a vehicle has speed <i>18.0 m s<sup>−1</sup></i>, increasing at <i>1.20 m s<sup>−2</sup></i>, while following a curve of radius <i>60.0 m</i>.</p><p><b>(a)</b> Find tangential acceleration. <b>(3 points)</b></p><p><b>(b)</b> Find normal acceleration. <b>(3 points)</b></p><p><b>(c)</b> Find total acceleration magnitude and its angle relative to the forward tangent. <b>(3 points)</b></p><p><b>(d)</b> Explain which component changes speed and which changes direction, including what would happen if tangential acceleration became zero. <b>(3 points)</b></p>"
+   "prompt": "<p>At one instant a vehicle has speed <i>18.0 m s<sup>−1</sup></i>, increasing at <i>1.20 m s<sup>−2</sup></i>, while following a curve of radius <i>60.0 m</i>.</p><p><b>(a)</b> Find tangential acceleration. <b>(3 points)</b></p><p><b>(b)</b> Find normal acceleration. <b>(3 points)</b></p><p><b>(c)</b> Find total acceleration magnitude and its angle relative to the forward tangent. <b>(3 points)</b></p><p><b>(d)</b> Explain which component changes speed and which changes direction, including what would happen if tangential acceleration became zero. <b>(3 points)</b></p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Uniform circular motion from components",
-   "prompt": "<p>A particle moves as</p><span class=\"fl-display\">\\mathbf{r}(t)=R\\cos(\\omega t)\\hat{\\mathbf i}+R\\sin(\\omega t)\\hat{\\mathbf j}</span><p><b>(a)</b> Derive velocity and show that speed is constant. <b>(3 points)</b></p><p><b>(b)</b> Derive acceleration and show that it points toward the origin. <b>(3 points)</b></p><p><b>(c)</b> Show that acceleration magnitude equals <i>v<sup>2</sup>/R</i>. <b>(3 points)</b></p><p><b>(d)</b> Explain why this motion refutes the claim \"constant speed means zero acceleration.\" <b>(3 points)</b></p>"
+   "prompt": "<p>A particle moves as</p><span class=\"fl-display\">\\mathbf{r}(t)=R\\cos(\\omega t)\\hat{\\mathbf i}+R\\sin(\\omega t)\\hat{\\mathbf j}</span><p><b>(a)</b> Derive velocity and show that speed is constant. <b>(3 points)</b></p><p><b>(b)</b> Derive acceleration and show that it points toward the origin. <b>(3 points)</b></p><p><b>(c)</b> Show that acceleration magnitude equals <i>v<sup>2</sup>/R</i>. <b>(3 points)</b></p><p><b>(d)</b> Explain why this motion refutes the claim \"constant speed means zero acceleration.\" <b>(3 points)</b></p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 19,
    "title": "Horizontal projectile",
-   "prompt": "<p>A ball leaves a <i>30.0 m</i> cliff horizontally at <i>15.0 m s<sup>−1</sup></i>. Ignore air drag.</p><p><b>(a)</b> Write <i>x(t)</i>, <i>y(t)</i>, <i>v<sub>x</sub>(t)</i>, and <i>v<sub>y</sub>(t)</i> using the launch point as origin and upward as positive. <b>(3 points)</b></p><p><b>(b)</b> Find fall time and horizontal range. <b>(3 points)</b></p><p><b>(c)</b> Find impact velocity components, impact speed, and direction below horizontal. <b>(3 points)</b></p><p><b>(d)</b> Eliminate time to derive the parabolic path, and name two effects that would spoil the ideal parabola. <b>(3 points)</b></p>"
+   "prompt": "<p>A ball leaves a <i>30.0 m</i> cliff horizontally at <i>15.0 m s<sup>−1</sup></i>. Ignore air drag.</p><p><b>(a)</b> Write <i>x(t)</i>, <i>y(t)</i>, <i>v<sub>x</sub>(t)</i>, and <i>v<sub>y</sub>(t)</i> using the launch point as origin and upward as positive. <b>(3 points)</b></p><p><b>(b)</b> Find fall time and horizontal range. <b>(3 points)</b></p><p><b>(c)</b> Find impact velocity components, impact speed, and direction below horizontal. <b>(3 points)</b></p><p><b>(d)</b> Eliminate time to derive the parabolic path, and name two effects that would spoil the ideal parabola. <b>(3 points)</b></p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "Angled projectile and model audit",
-   "prompt": "<p>A projectile is launched from level ground at <i>v<sub>0</sub>=24.0 m s<sup>−1</sup></i> and <i>θ=40.0°</i>, landing at the same height.</p><p><b>(a)</b> Resolve the initial velocity into components. <b>(3 points)</b></p><p><b>(b)</b> Calculate flight time and maximum height. <b>(3 points)</b></p><p><b>(c)</b> Calculate range by two consistent methods. <b>(3 points)</b></p><p><b>(d)</b> Analyze how a horizontal headwind with drag would change symmetry, range, and the component assumptions. <b>(3</b> <b>points)</b></p>"
+   "prompt": "<p>A projectile is launched from level ground at <i>v<sub>0</sub>=24.0 m s<sup>−1</sup></i> and <i>θ=40.0°</i>, landing at the same height.</p><p><b>(a)</b> Resolve the initial velocity into components. <b>(3 points)</b></p><p><b>(b)</b> Calculate flight time and maximum height. <b>(3 points)</b></p><p><b>(c)</b> Calculate range by two consistent methods. <b>(3 points)</b></p><p><b>(d)</b> Analyze how a horizontal headwind with drag would change symmetry, range, and the component assumptions. <b>(3</b> <b>points)</b></p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Design a motion experiment",
-   "prompt": "<p>You must measure the instantaneous velocity and acceleration of a cart using a phone camera and a metre scale.</p><p><b>(a)</b> Specify the tracked point, coordinate system, time origin, calibration placement, and sampling procedure. <b>(3 points)</b></p><p><b>(b)</b> Describe how to estimate velocity and acceleration without simply differentiating noisy raw points twice. <b>(3 points)</b></p><p><b>(c)</b> Identify two random and two systematic uncertainties and explain one diagnostic for each category. <b>(3 points)</b></p><p><b>(d)</b> Propose an independent cross-check and state what agreement or disagreement would mean. <b>(3 points)</b></p>"
+   "prompt": "<p>You must measure the instantaneous velocity and acceleration of a cart using a phone camera and a metre scale.</p><p><b>(a)</b> Specify the tracked point, coordinate system, time origin, calibration placement, and sampling procedure. <b>(3 points)</b></p><p><b>(b)</b> Describe how to estimate velocity and acceleration without simply differentiating noisy raw points twice. <b>(3 points)</b></p><p><b>(c)</b> Identify two random and two systematic uncertainties and explain one diagnostic for each category. <b>(3 points)</b></p><p><b>(d)</b> Propose an independent cross-check and state what agreement or disagreement would mean. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Motion synthesis",
-   "prompt": "<p>Consider the motion</p><span class=\"fl-display\">x(t)=t^3-3t^2,\\qquad y(t)=4t</span><p>in metres for <i>0≤ t≤3 s</i>.</p><p><b>(a)</b> Derive velocity, acceleration, and speed. <b>(3 points)</b></p><p><b>(b)</b> Find all times at which the <i>x</i>-component reverses direction, and explain whether the full particle is ever at rest. <b>(3</b> <b>points)</b></p><p><b>(c)</b> Calculate net displacement vector and its magnitude; write, but do not need to evaluate, the integral for total path length. <b>(3 points)</b></p><p><b>(d)</b> Transform to a classical frame moving at <i>U=2.0 m s<sup>−1</sup></i> in the positive <i>y</i>-direction and state how position, velocity, acceleration, and path description change. <b>(3 points)</b></p>"
+   "prompt": "<p>Consider the motion</p><span class=\"fl-display\">x(t)=t^3-3t^2,\\qquad y(t)=4t</span><p>in metres for <i>0≤ t≤3 s</i>.</p><p><b>(a)</b> Derive velocity, acceleration, and speed. <b>(3 points)</b></p><p><b>(b)</b> Find all times at which the <i>x</i>-component reverses direction, and explain whether the full particle is ever at rest. <b>(3</b> <b>points)</b></p><p><b>(c)</b> Calculate net displacement vector and its magnitude; write, but do not need to evaluate, the integral for total path length. <b>(3 points)</b></p><p><b>(d)</b> Transform to a classical frame moving at <i>U=2.0 m s<sup>−1</sup></i> in the positive <i>y</i>-direction and state how position, velocity, acceleration, and path description change. <b>(3 points)</b></p>",
+   "section": "5"
   }
  ],
  "frqReference": "<p>Use <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span> unless another value is given.</p>"
