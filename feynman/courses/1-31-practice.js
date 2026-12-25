@@ -179,13 +179,14 @@ Feynman.add('1-31', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>For the convention in MCQ-16, how does field amplitude vary?</p>",
+   "prompt": "<p>A wave in an absorbing medium has <span class=\"fl-inline\">E=E_0e^{i\\omega(t-nz/c)}</span>. With <span class=\"fl-inline\">n''</span> the positive magnitude of the imaginary part of <span class=\"fl-inline\">n</span>, how does the field amplitude vary with depth <span class=\"fl-inline\">z</span>?</p>",
    "choices": [
     "<i>|E|=|E<sub>0</sub>|e<sup>−ω n''z/c</sup></i>",
     "<i>|E|=|E<sub>0</sub>|e<sup>−2ω n''z/c</sup></i>",
     "<i>|E|=|E<sub>0</sub>|e<sup>+ω n''z/c</sup></i>",
     "<i>|E|=|E<sub>0</sub>|cos(ω n''z/c)</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",

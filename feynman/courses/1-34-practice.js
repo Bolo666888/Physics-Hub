@@ -432,13 +432,14 @@ Feynman.add('1-34', 'practice', {
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>For the electron in MCQ-39, the beaming angle is closest to</p>",
+   "prompt": "<p>An electron of total energy <span class=\"fl-inline\">511\\,\\mathrm{MeV}</span> moves in a circular orbit. Its rest energy is <span class=\"fl-inline\">0.511\\,\\mathrm{MeV}</span>. What is the characteristic beaming angle?</p>",
    "choices": [
     "<i>1 rad</i>",
     "<i>0.10 rad</i>",
     "<i>1.0×10<sup>−3</sup> rad</i>",
     "<i>1.0×10<sup>−6</sup> rad</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-41",
@@ -572,7 +573,8 @@ Feynman.add('1-34', 'practice', {
    "id": "FRQ-04",
    "page": 15,
    "title": "Synchrotron scales",
-   "prompt": "<p>Use the electron from FRQ-03.</p><p><b>(a) (3 points)</b> Estimate its characteristic beaming angle.</p><p><b>(b) (3 points)</b> Calculate <i>ω<sub>c</sub>=(3/2)cγ<sup>3</sup>/R</i>.</p><p><b>(c) (3 points)</b> Convert <i>ω<sub>c</sub></i> to a characteristic photon energy <i>ℏ ω<sub>c</sub></i>.</p><p><b>(d) (3 points)</b> Explain why <i>ω<sub>c</sub></i> is a broad spectral scale rather than the orbital frequency or a single line.</p>"
+   "prompt": "<p>An electron moves in a circle of radius <span class=\"fl-inline\">R=2.00\\,\\mathrm m</span> perpendicular to a uniform magnetic field <span class=\"fl-inline\">B=1.50\\,\\mathrm T</span>. Use <span class=\"fl-inline\">e=1.602\\times10^{-19}\\,\\mathrm C</span> and <span class=\"fl-inline\">m_e=9.11\\times10^{-31}\\,\\mathrm{kg}</span>.</p><p><b>(a) (3 points)</b> Estimate its characteristic beaming angle.</p><p><b>(b) (3 points)</b> Calculate <i>ω<sub>c</sub>=(3/2)cγ<sup>3</sup>/R</i>.</p><p><b>(c) (3 points)</b> Convert <i>ω<sub>c</sub></i> to a characteristic photon energy <i>ℏ ω<sub>c</sub></i>.</p><p><b>(d) (3 points)</b> Explain why <i>ω<sub>c</sub></i> is a broad spectral scale rather than the orbital frequency or a single line.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",

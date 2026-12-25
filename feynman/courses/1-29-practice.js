@@ -596,7 +596,8 @@ Feynman.add('1-29', 'practice', {
    "id": "FRQ-08",
    "page": 19,
    "title": "Phase reversal of a half-wave pair",
-   "prompt": "<p>Keep the geometry of FRQ-07 but drive the second dipole <i>180°</i> out of phase.</p><p><b>(a)</b> <b>[3 points]</b> Write the new total phase difference as a function of <i>θ</i>.</p><p><b>(b)</b> <b>[3 points]</b> Calculate normalized intensity at broadside, <i>30°</i>, and both endfire directions.</p><p><b>(c)</b> <b>[3 points]</b> Compare the new pattern with the in-phase pattern and identify which extrema exchange roles.</p><p><b>(d)</b> <b>[3 points]</b> State two real-system effects that could prevent the predicted null from reaching zero.</p>"
+   "prompt": "<p>Two identical vertical dipoles separated horizontally by <span class=\"fl-inline\">d=\\lambda/2</span> radiate with equal amplitudes. The second is driven <span class=\"fl-inline\">180^\\circ</span> out of phase. In the horizontal far field, let <span class=\"fl-inline\">I_1</span> be the intensity from one dipole and measure <span class=\"fl-inline\">\\theta</span> from broadside.</p><p><b>(a)</b> <b>[3 points]</b> Write the new total phase difference as a function of <i>θ</i>.</p><p><b>(b)</b> <b>[3 points]</b> Calculate normalized intensity at broadside, <i>30°</i>, and both endfire directions.</p><p><b>(c)</b> <b>[3 points]</b> Compare the new pattern with the in-phase pattern and identify which extrema exchange roles.</p><p><b>(d)</b> <b>[3 points]</b> State two real-system effects that could prevent the predicted null from reaching zero.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
