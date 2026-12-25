@@ -688,25 +688,29 @@ Feynman.add('2-23', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Mode orthogonality",
-   "prompt": "<p>Two nondegenerate ideal cavity modes are superposed.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>Two modes of a closed, lossless cavity have distinct frequencies. Let the material be nondispersive, with real positive <span class=\"fl-inline\">\\epsilon</span> and <span class=\"fl-inline\">\\mu</span>.</p><p><b>(a) (3 points)</b> State the electric-field eigenproblem and the wall condition.</p><p><b>(b) (3 points)</b> Derive the orthogonality relation by comparing the two mode equations.</p><p><b>(c) (3 points)</b> Explain how orthogonality simplifies the stored energy of a superposition.</p><p><b>(d) (3 points)</b> What may change if the cavity is strongly coupled to an output port?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Electric-magnetic exchange",
-   "prompt": "<p>An ideal cavity mode begins with maximum electric field and zero magnetic field.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>An isolated mode in a perfectly conducting cavity starts at maximum electric energy <span class=\"fl-inline\">U_0</span> with zero magnetic field.</p><p><b>(a) (3 points)</b> Relate the phases of the two fields.</p><p><b>(b) (3 points)</b> Write both energies as functions of time.</p><p><b>(c) (3 points)</b> Check the partition at <span class=\"fl-inline\">T/8</span>, <span class=\"fl-inline\">T/4</span> and <span class=\"fl-inline\">T/2</span>.</p><p><b>(d) (3 points)</b> Add weak wall loss and distinguish the rapid exchange from the slower change in total energy.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Quality factor from loss",
-   "prompt": "<p>A cavity stores cycle-averaged energy <i>U</i> and loses average power <i>P</i>.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A resonant cavity at <span class=\"fl-inline\">f_0=1.00\\,\\mathrm{GHz}</span> stores energy <span class=\"fl-inline\">U=2.00\\,\\mu\\mathrm J</span> and loses mean power <span class=\"fl-inline\">P=1.00\\,\\mathrm W</span>.</p><p><b>(a) (3 points)</b> State the definition of <span class=\"fl-inline\">Q</span> in terms of loss per cycle.</p><p><b>(b) (3 points)</b> Derive it in terms of <span class=\"fl-inline\">U</span> and <span class=\"fl-inline\">P</span>.</p><p><b>(c) (3 points)</b> Calculate <span class=\"fl-inline\">Q</span> and the energy lost per cycle.</p><p><b>(d) (3 points)</b> Double the wall surface resistance with the field pattern fixed and wall loss dominant. How does <span class=\"fl-inline\">Q</span> change?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Bandwidth estimate",
-   "prompt": "<p>An isolated weakly damped resonance has measured half-power width.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A single weakly damped cavity mode peaks at <span class=\"fl-inline\">2.40\\,\\mathrm{GHz}</span>. Its half-power frequencies are <span class=\"fl-inline\">2.3994</span> and <span class=\"fl-inline\">2.4006\\,\\mathrm{GHz}</span>.</p><p><b>(a) (3 points)</b> Define the width used to estimate <span class=\"fl-inline\">Q</span>.</p><p><b>(b) (3 points)</b> Derive the high-<span class=\"fl-inline\">Q</span> relation from the power response near resonance.</p><p><b>(c) (3 points)</b> Find the numerical quality factor and interpret its size.</p><p><b>(d) (3 points)</b> Convert to angular frequency and check that the estimate is unchanged.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
