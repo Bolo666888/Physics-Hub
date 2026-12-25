@@ -102,52 +102,102 @@ Feynman.add('1-42', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The work function plays the role of an escape energy, and a positive collector acts like a pump removing the emitted particles.</p>"
+  "why": "<p>An electron must gain enough energy to cross the surface work function <span class=\"fl-inline\">\\Phi</span>. The escaping population contains the thermal factor <span class=\"fl-inline\">e^{-\\Phi/(kT)}</span>, analogous to molecular escape from a liquid. A positive collector removes emitted electrons much as a pump removes vapor.</p>",
+  "other": {
+   "B": "<p>The thermionic current is carried by electrons released from the surface, even with the metal solid.</p>",
+   "C": "<p>The electrons originate in a distribution of occupied energies and can retain different kinetic energies after emission.</p>",
+   "D": "<p>The surface composition and electronic structure of the emitting metal set its work function.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The dimensionless barrier is energy divided by thermal energy, and a higher-energy escape state has a negative Boltzmann exponent.</p>"
+  "why": "<p>Both energies are in electronvolts, so their ratio is dimensionless. The escape barrier costs 15 thermal units,</p><span class=\"fl-display\">\\frac{\\Phi}{kT}=\\frac{3}{0.2}=15,</span><p>giving <span class=\"fl-inline\">e^{-15}\\simeq3.06\\times10^{-7}</span> before the prefactor.</p>",
+  "other": {
+   "A": "<p>A positive exponent would reward a higher work function and predict greater emission on cooling.</p>",
+   "B": "<p>The ratio of energies is the magnitude of the exponent. It does not multiply the base of the exponential.</p>",
+   "D": "<p>This reverses the energy ratio and gives little suppression despite a large barrier.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Quantum electron state counting refines the classical prefactor while retaining the dominant work-function exponential.</p>"
+  "why": "<p>In the clean-surface Richardson–Dushman model the saturation current density is</p><span class=\"fl-display\">J=A_{\\rm R}T^2 e^{-\\Phi/(kT)}.</span><p>The thermal supply of electronic states contributes the <span class=\"fl-inline\">T^2</span> prefactor. Dividing by it isolates the barrier dependence when <span class=\"fl-inline\">A_{\\rm R}</span> and <span class=\"fl-inline\">\\Phi</span> are stable.</p>",
+  "other": {
+   "A": "<p>Such a factor would cancel the main barrier suppression.</p>",
+   "B": "<p>This would reduce the prefactor on heating. The thermal supply increases in this model.</p>",
+   "C": "<p><span class=\"fl-inline\">A_{\\rm R}</span> is treated as constant, but the full multiplier of the exponential includes an explicit power of temperature.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The term <i>α kT</i> divided by <i>kT</i> is simply <i>α</i>, so it shifts the fitted intercept rather than the slope.</p>"
+  "why": "<p>Separate the temperature-dependent part of the exponent,</p><span class=\"fl-display\">-\\frac{W_0+\\alpha kT}{kT}=-\\frac{W_0}{kT}-\\alpha.</span><p>Thus a plot of the logarithm against <span class=\"fl-inline\">1/T</span> shifts vertically by <span class=\"fl-inline\">-\\alpha</span> while its slope stays <span class=\"fl-inline\">-W_0/k</span>.</p>",
+  "other": {
+   "A": "<p>The coefficient of <span class=\"fl-inline\">1/T</span> still comes entirely from <span class=\"fl-inline\">-W_0/(kT)</span>.</p>",
+   "B": "<p>The extra term cannot cancel a fixed nonzero barrier over a range of temperatures.</p>",
+   "C": "<p>The <span class=\"fl-inline\">T</span> multiplying <span class=\"fl-inline\">\\alpha k</span> cancels the <span class=\"fl-inline\">T</span> in the denominator.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Thermionic escape is exponentially sensitive to the surface barrier, which depends on chemical coverage and crystal face.</p>"
+  "why": "<p>At fixed temperature and prefactor a barrier change <span class=\"fl-inline\">\\delta\\Phi</span> multiplies the current by <span class=\"fl-inline\">e^{-\\delta\\Phi/(kT)}</span>. A patch with work function lower by <span class=\"fl-inline\">3kT</span> emits about 20 times the current per unit area. Surface coverage and crystal orientation can therefore matter strongly.</p>",
+  "other": {
+   "A": "<p>The electron charge stays fixed. Contamination can change the energy required to extract it.</p>",
+   "C": "<p>Adsorbed material changes the surface potential and available emission sites without changing the free electron mass.</p>",
+   "D": "<p>The exponential weights low-barrier patches heavily, so two surfaces with the same average barrier can have different currents.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The collection field can cease to be the bottleneck; the supply of electrons crossing the surface barrier then controls current.</p>"
+  "why": "<p>With collection efficiency <span class=\"fl-inline\">\\eta</span> and emission rate <span class=\"fl-inline\">\\dot N_e</span>, the current magnitude is <span class=\"fl-inline\">e\\eta\\dot N_e</span>. Once <span class=\"fl-inline\">\\eta\\simeq1</span>, a fixed temperature and unchanged surface barrier give a saturation current set by the electron supply.</p>",
+  "other": {
+   "A": "<p>Increasing arrival energy can raise delivered power without increasing the count of electrons arriving per second.</p>",
+   "B": "<p>A vacuum diode in saturation does not behave like a fixed resistor with current proportional to voltage.</p>",
+   "D": "<p>Return of every electron would mean zero collection efficiency, contradicting the stated regime.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Removing a modeled prefactor exposes a slope associated with effective work function, provided the mechanism remains stable.</p>"
+  "why": "<p>For a stable emitting area and work function, <span class=\"fl-inline\">I=A T^2e^{-\\Phi/(kT)}</span>. Let <span class=\"fl-inline\">Y=I/T^2</span> and choose a fixed reference <span class=\"fl-inline\">Y_0</span> with its units. Then</p><span class=\"fl-display\">\\ln(Y/Y_0)=\\ln(A/Y_0)-\\frac{\\Phi}{kT}.</span><p>The slope against inverse temperature is <span class=\"fl-inline\">-\\Phi/k</span>.</p>",
+  "other": {
+   "A": "<p>Multiplying by another <span class=\"fl-inline\">T^2</span> adds to the prefactor. The exponent also depends on inverse temperature.</p>",
+   "C": "<p>The untransformed current contains a power and an exponential, making its slope temperature dependent.</p>",
+   "D": "<p>Time is relevant to stability checks. An inverse-temperature axis is needed to make the barrier term linear.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 13,
-  "why": "<p>An electron cloud can reduce the collecting field and limit transport even when the surface emits more electrons.</p>"
+  "why": "<p>Electrons in transit create their own electric field. A dense negative cloud near the cathode can oppose extraction and return some electrons. The measured current can then increase with collector voltage even at fixed cathode temperature.</p>",
+  "other": {
+   "A": "<p>Under complete steady collection, the number arriving per second matches the emitted number, even if the transit time changes.</p>",
+   "B": "<p>Equal charge magnitudes enforce the usual conversion between electron count and current. Loss requires a transport mechanism.</p>",
+   "C": "<p>A unit conversion changes the reported number without changing the physical charge flow.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Nuclei are either neutral atoms or ions, and each singly ionized atom supplies one free electron, enforcing neutrality.</p>"
+  "why": "<p>Ionizing one atom removes one neutral, adds one singly charged ion and releases one electron. With total nuclei density <span class=\"fl-inline\">N</span>, conservation of nuclei and charge neutrality give</p><span class=\"fl-display\">n_a+n_i=N,\\qquad n_i-n_e=0.</span>",
+  "other": {
+   "A": "<p>Counting <span class=\"fl-inline\">N</span> neutral atoms and <span class=\"fl-inline\">N</span> ions would require twice the available nuclei.</p>",
+   "B": "<p>The product has units of density squared. Nuclei are conserved independently of any equilibrium relation.</p>",
+   "C": "<p>An ion still contains its nucleus, so the two nuclear populations add. Positive ions also require compensating electrons here.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Recombination is a two-particle encounter and ionization begins from a neutral atom, producing the product-over-neutral structure.</p>"
+  "why": "<p>In the reaction <span class=\"fl-inline\">A\\rightleftharpoons A^++e^-</span> the two product densities occur once each. The equilibrium ratio in the lecture’s simple model is</p><span class=\"fl-display\">\\frac{n_e n_i}{n_a}=\\frac1{V_a}e^{-W/(kT)}.</span><p>Both sides have units of number per volume.</p>",
+  "other": {
+   "B": "<p>This dimensionless ratio omits the product of independent electron and ion state counts.</p>",
+   "C": "<p>A total particle count cannot describe the balance between a neutral atom and its two ionization products.</p>",
+   "D": "<p>Neutral atoms belong on the reactant side, so their density divides the product. The ratio also depends strongly on temperature.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "D",

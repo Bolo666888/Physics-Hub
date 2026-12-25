@@ -126,109 +126,119 @@ Feynman.add('1-42', 'practice', {
    "prompt": "<p>Thermionic emission is analogous to evaporation because</p>",
    "choices": [
     "electrons thermally cross a binding-energy barrier from a metal into vacuum.",
-    "metal atoms turn into liquid droplets.",
-    "all electrons have identical zero energy.",
-    "the collector cools below absolute zero."
-   ]
+    "The escaping particles are liquid droplets from the cathode.",
+    "All electrons leave with an identical kinetic energy.",
+    "The collector sets the work function solely by its temperature."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>A work function of <i>3 eV</i> compared with <i>kT=0.2 eV</i> gives a leading emission factor</p>",
+   "prompt": "<p>What is the leading thermal emission factor for work function <span class=\"fl-inline\">\\Phi=3\\,\\mathrm{eV}</span> and <span class=\"fl-inline\">kT=0.2\\,\\mathrm{eV}</span>?</p>",
    "choices": [
-    "<i>e<sup>+15</sup></i>.",
-    "<i>15e</i>.",
-    "<i>e<sup>−15</sup></i>.",
-    "<i>e<sup>−0.0667</sup></i>."
-   ]
+    "<span class=\"fl-inline\">e^{15}</span>",
+    "<span class=\"fl-inline\">15e</span>",
+    "<span class=\"fl-inline\">e^{-15}</span>",
+    "<span class=\"fl-inline\">e^{-0.0667}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>In a modern clean-surface thermionic model, the common Richardson-Dushman prefactor varies approximately as</p>",
+   "prompt": "<p>How does the temperature prefactor in the ideal Richardson–Dushman thermionic emission law scale?</p>",
    "choices": [
-    "<i>e<sup>+Φ/kT</sup></i> with no barrier suppression.",
-    "<i>T<sup>−2</sup></i>.",
-    "no temperature dependence under any condition.",
-    "<i>T<sup>2</sup></i>."
-   ]
+    "<span class=\"fl-inline\">e^{+\\Phi/(kT)}</span>",
+    "<span class=\"fl-inline\">T^{-2}</span>",
+    "As a constant independent of <span class=\"fl-inline\">T</span>",
+    "<span class=\"fl-inline\">T^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>If <i>W(T)=W<sub>0</sub>+α kT</i>, then the extra term changes <i>e<sup>−W/kT</sup></i> by</p>",
+   "prompt": "<p>A barrier obeys <span class=\"fl-inline\">W(T)=W_0+\\alpha kT</span> with constant <span class=\"fl-inline\">\\alpha</span>. How does the extra term affect <span class=\"fl-inline\">e^{-W/(kT)}</span> compared with a fixed barrier <span class=\"fl-inline\">W_0</span>?</p>",
    "choices": [
-    "replacing the inverse-temperature slope by <i>+W<sub>0</sub>/k</i>.",
-    "making the exponential identically one.",
-    "a factor <i>e<sup>−α/T</sup></i>.",
-    "a constant factor <i>e<sup>−α</sup></i>."
-   ]
+    "It changes the slope against <span class=\"fl-inline\">1/T</span> to <span class=\"fl-inline\">+W_0/k</span> in the logarithmic plot.",
+    "It makes the exponential identically one.",
+    "It supplies a factor <span class=\"fl-inline\">e^{-\\alpha/T}</span>.",
+    "It supplies a constant factor <span class=\"fl-inline\">e^{-\\alpha}</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 7,
    "prompt": "<p>Why can surface contamination strongly affect thermionic measurements?</p>",
    "choices": [
-    "It changes the value of the elementary charge.",
+    "It changes the magnitude of the elementary charge.",
     "It can alter the effective work function and emission sites.",
-    "It makes kelvin and Celsius identical.",
-    "It removes the need for energy conservation."
-   ]
+    "Its only effect is to increase the mass of every emitted electron.",
+    "Equal average work functions guarantee equal currents for all surface patterns."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>Once a collector voltage is high enough to capture nearly every emitted electron, increasing it further ideally leaves the current</p>",
+   "prompt": "<p>A collector captures nearly every electron emitted by a heated cathode. If temperature is fixed and field-induced barrier changes are negligible, what mainly limits further increases in current?</p>",
    "choices": [
-    "negative and unbounded.",
-    "exactly proportional to voltage forever.",
-    "limited mainly by emission from the source.",
-    "zero because electrons return to the filament."
-   ]
+    "Unbounded acceleration of the same electrons.",
+    "A fixed Ohmic resistance of the vacuum gap.",
+    "Emission from the cathode.",
+    "Complete return of the emitted electrons to the cathode."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>An Arrhenius-style thermionic plot commonly uses a logarithm of current after</p>",
+   "prompt": "<p>Which plot isolates the work-function slope for a Richardson–Dushman saturation current with a constant prefactor coefficient? Use fixed reference units inside logarithms.</p>",
    "choices": [
-    "multiplying by the barrier exponent and plotting against <i>T<sup>2</sup></i> only.",
-    "dividing out the predicted temperature prefactor, plotted against <i>1/T</i>.",
-    "setting temperature to zero.",
-    "discarding all surface information and plotting against time."
-   ]
+    "<span class=\"fl-inline\">\\ln(IT^2)</span> against <span class=\"fl-inline\">T^2</span>",
+    "<span class=\"fl-inline\">\\ln(I/T^2)</span> against <span class=\"fl-inline\">1/T</span>",
+    "<span class=\"fl-inline\">I</span> against <span class=\"fl-inline\">T</span>",
+    "<span class=\"fl-inline\">\\ln I</span> against elapsed time"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 7,
    "prompt": "<p>Which effect can make measured thermionic current smaller than the surface emission current?</p>",
    "choices": [
-    "Boltzmann weighting inside the metal is positive.",
-    "Every electron carries two elementary charges.",
-    "The work function becomes a length.",
+    "A higher electron speed with complete collection.",
+    "The elementary charge having the same magnitude at both electrodes.",
+    "A change of instrument units from amperes to milliamperes.",
     "Space charge between emitter and collector."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>For simple single ionization of a neutral gas with no external charge, the constraints are</p>",
+   "prompt": "<p>A neutral gas undergoes only single ionization. If <span class=\"fl-inline\">N</span> counts nuclei per volume and <span class=\"fl-inline\">n_a,n_i,n_e</span> are neutral, ion and free-electron densities, which constraints apply?</p>",
    "choices": [
-    "<i>n<sub>a</sub>=n<sub>i</sub>=n<sub>e</sub>=N</i> always.",
-    "<i>n<sub>e</sub>n<sub>i</sub>=N</i> with no nuclei conservation.",
-    "<i>n<sub>a</sub>-n<sub>i</sub>=N</i> and <i>n<sub>e</sub>=0</i>.",
-    "<i>n<sub>a</sub>+n<sub>i</sub>=N</i> and <i>n<sub>e</sub>=n<sub>i</sub></i>."
-   ]
+    "<span class=\"fl-inline\">n_a=n_i=n_e=N</span>",
+    "<span class=\"fl-inline\">n_e n_i=N</span> with no nuclei constraint",
+    "<span class=\"fl-inline\">n_a-n_i=N</span> and <span class=\"fl-inline\">n_e=0</span>",
+    "<span class=\"fl-inline\">n_a+n_i=N</span> and <span class=\"fl-inline\">n_e=n_i</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>The simplified Saha relation contains which concentration combination?</p>",
+   "prompt": "<p>Which concentration combination appears on the left of the single-ionization Saha relation for neutral atoms, singly charged ions and free electrons?</p>",
    "choices": [
-    "<i>n<sub>e</sub>n<sub>i</sub>/n<sub>a</sub></i>.",
-    "<i>n<sub>a</sub>/(n<sub>e</sub>+n<sub>i</sub>)</i> with no product.",
-    "<i>n<sub>e</sub>+n<sub>i</sub>+n<sub>a</sub></i> only.",
-    "<i>n<sub>e</sub>n<sub>i</sub>n<sub>a</sub></i> fixed independent of temperature."
-   ]
+    "<span class=\"fl-inline\">n_e n_i/n_a</span>",
+    "<span class=\"fl-inline\">n_a/(n_e+n_i)</span>",
+    "<span class=\"fl-inline\">n_e+n_i+n_a</span>",
+    "<span class=\"fl-inline\">n_e n_i n_a</span> fixed independently of temperature"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
