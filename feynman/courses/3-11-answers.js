@@ -362,7 +362,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-37": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Large-number event frequencies reproduce the intensity ratio. For many equal-energy photons, expected transmitted energy is photon energy times expected transmitted count, yielding the same intensity fraction. Deeper check: Estimate binomial fluctuations.</p>",
+  "why": "<p>For <span class=\"fl-inline\">N</span> identical incident photons the mean transmitted count is <span class=\"fl-inline\">3N/4</span> and its standard deviation is <span class=\"fl-inline\">\\sqrt{3N}/4</span> for independent trials. The transmitted fraction therefore has standard deviation <span class=\"fl-inline\">\\sqrt3/(4\\sqrt N)</span>. For one million photons this is about <span class=\"fl-inline\">0.00043</span>, so the intensity ratio is very close to <span class=\"fl-inline\">3/4</span>.</p>",
   "other": {
    "A": "<p>The beam's energy fraction arises from many whole-photon outcomes, not from splitting each photon.</p>",
    "B": "<p>Malus's law retains its angle dependence in both the classical intensity and photon statistics.</p>",
@@ -372,7 +372,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-38": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Its x amplitude has magnitude one over square root of two. Projection onto x selects coefficient one over square root of two; its squared magnitude is therefore exactly one half. Deeper check: Check the y probability.</p>",
+  "why": "<p>The coefficient of <span class=\"fl-inline\">|x\\rangle</span> in <span class=\"fl-inline\">|R\\rangle=(|x\\rangle+i|y\\rangle)/\\sqrt2</span> is <span class=\"fl-inline\">1/\\sqrt2</span>. Squaring gives <span class=\"fl-inline\">P_x=1/2</span>. The other amplitude <span class=\"fl-inline\">i/\\sqrt2</span> has the same modulus, so the <span class=\"fl-inline\">y</span> outcome accounts for the remaining half.</p>",
   "other": {
    "B": "<p>Unit x probability would describe x-linear polarization, whereas right circular has equal x and y weights.</p>",
    "C": "<p>The right-circular ket has a nonzero x coefficient of magnitude one over square root of two.</p>",
@@ -382,7 +382,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 15,
-  "why": "<p>A two-dimensional polarization space needs two orthonormal states. Two normalized orthogonal states in a two-dimensional transverse space are automatically complete and reconstruct both x and y kets. Deeper check: Write the inverse basis relations.</p>",
+  "why": "<p>Adding the two normalized helicities gives <span class=\"fl-inline\">\\sqrt2|x\\rangle</span> and subtracting gives <span class=\"fl-inline\">i\\sqrt2|y\\rangle</span>. Thus each transverse linear polarization is in their span. In particular,</p><span class=\"fl-display\">|R\\rangle\\langle R|+|L\\rangle\\langle L|=I_{\\perp}.</span><p>This identity acts on the physical polarization space at fixed momentum.</p>",
   "other": {
    "A": "<p>Circular polarization is a valid single-photon basis, not merely a classical description.</p>",
    "B": "<p>Fixed-momentum photons have only two physical transverse states, so no longitudinal ket is required.</p>",
@@ -392,7 +392,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Relative, not common, phase fixes the linear axis. The opposite helicity phases change their difference by twice the frame angle, exactly encoding the rotated linear-polarization label. Deeper check: Rotate by ninety degrees.</p>",
+  "why": "<p>For <span class=\"fl-inline\">|x'\\rangle=\\cos\\theta|x\\rangle+\\sin\\theta|y\\rangle</span>, the associated circular basis kets transform as <span class=\"fl-inline\">|R'\\rangle=e^{-i\\theta}|R\\rangle</span> and <span class=\"fl-inline\">|L'\\rangle=e^{i\\theta}|L\\rangle</span>. The same physical <span class=\"fl-inline\">x</span> polarization has the inverse coordinate phases,</p><span class=\"fl-display\">|x\\rangle=\\frac{e^{i\\theta}|R'\\rangle+e^{-i\\theta}|L'\\rangle}{\\sqrt2}.</span><p>At <span class=\"fl-inline\">\\theta=\\pi/2</span> it is <span class=\"fl-inline\">-|y'\\rangle</span>. A passive relabeling leaves all predictions for a fixed physical analyzer unchanged.</p>",
   "other": {
    "A": "<p>Each helicity's phase is global alone, but their difference changes interference rather than becoming a probability.</p>",
    "B": "<p>Rotating transverse coordinates cannot create a forbidden longitudinal photon mode.</p>",
@@ -402,7 +402,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 15,
-  "why": "<p>A strangeness-changing decay is excluded from the fast strong channel. The initial kaon carries plus-one strangeness while both pions carry zero, so the final state differs by one unit. Deeper check: Audit a supplied reaction.</p>",
+  "why": "<p>For <span class=\"fl-inline\">K^0\\to\\pi^++\\pi^-</span> the electric charge balances as <span class=\"fl-inline\">0=(+1)+(-1)</span>. Strangeness changes from <span class=\"fl-inline\">+1</span> to zero. A strong or electromagnetic decay would conserve it, leaving the weak interaction as the allowed route.</p>",
   "other": {
    "B": "<p>Neutral-kaon decay to a positive and negative pion conserves total electric charge.</p>",
    "C": "<p>Pions have baryon number zero, so baryon classification does not explain the forbidden strong decay.</p>",
@@ -412,7 +412,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The lambda contributes minus one, so the kaon must contribute plus one. The lambda's minus-one strangeness requires a plus-one kaon partner to retain the initial zero total in a strong reaction. Deeper check: Track later conversion.</p>",
+  "why": "<p>The initial strangeness is zero. If the only other strange particle is <span class=\"fl-inline\">\\Lambda^0</span> with <span class=\"fl-inline\">S=-1</span>, the neutral kaon must carry <span class=\"fl-inline\">S=+1</span>. This tags <span class=\"fl-inline\">K^0</span> at production. A later flavor measurement can find <span class=\"fl-inline\">\\bar K^0</span> because weak mixing acts during transit.</p>",
   "other": {
    "A": "<p>Lambda and anti-kaon would have total strangeness minus two, not the initial value zero.</p>",
    "B": "<p>Associated strong production prepares a definite correlated flavor tag, not an incoherent neutral-kaon mixture.</p>",
@@ -422,7 +422,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Inverting the basis equations gives amplitudes one over square root of two with a definite relative phase. Inverting the two definitions yields coefficients one over square root of two with a fixed common preparation phase, so interference is retained. Deeper check: Explain why coherence matters.</p>",
+  "why": "<p>Adding the normalized definitions of <span class=\"fl-inline\">K_1</span> and <span class=\"fl-inline\">K_2</span> cancels the antiparticle terms and gives</p><span class=\"fl-display\">|K^0\\rangle=\\frac{|K_1\\rangle+|K_2\\rangle}{\\sqrt2}.</span><p>With this coherent sum the initial antiparticle probability is zero. An equal mixture would give <span class=\"fl-inline\">1/2</span> because each propagation eigenstate separately carries that flavor weight.</p>",
   "other": {
    "A": "<p>Inverting the basis relation shows K zero contains both K1 and K2 with equal amplitudes.</p>",
    "B": "<p>K zero is not the difference eigenstate alone; it needs the sum eigenstate as well.</p>",

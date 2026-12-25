@@ -435,13 +435,14 @@ Feynman.add('3-11', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>How does the same three-quarter polarizer probability appear for a bright classical beam?</p>",
+   "prompt": "<p>A monochromatic beam has single-photon transmission probability <span class=\"fl-inline\">3/4</span> through a linear polarizer. How does that probability appear in the bright-beam limit?</p>",
    "choices": [
     "Every photon splits into fractions.",
     "Classical intensity becomes independent of angle.",
     "The photon energy changes continuously.",
     "The ensemble transmitted energy approaches the same three-quarter fraction."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
@@ -452,7 +453,8 @@ Feynman.add('3-11', 'practice', {
     "<i>1</i>",
     "<i>0</i>",
     "<i>1/4</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
@@ -463,18 +465,20 @@ Feynman.add('3-11', 'practice', {
     "Only if a longitudinal state is added.",
     "Only for two photons.",
     "Yes, because they are normalized, orthogonal, and span the two transverse states."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>Under a transverse-axis rotation by <i>θ</i>, why can a coherent linear superposition of right and left helicity change its labeled axis?</p>",
+   "prompt": "<p>Why can a fixed linearly polarized state acquire a different angle label when its two circular components are expressed in transverse axes rotated by <span class=\"fl-inline\">\\theta</span>?</p>",
    "choices": [
     "Global phases become probabilities.",
     "The photon acquires a longitudinal mode.",
-    "Right and left components gain opposite phases, changing their relative phase.",
+    "Its helicity coefficients acquire opposite phases, changing the coordinate phase difference.",
     "The norm changes."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
@@ -485,18 +489,20 @@ Feynman.add('3-11', 'practice', {
     "The decay violates electric charge.",
     "Pions are baryons.",
     "The kaon has no energy."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A neutral kaon is produced with a <i>Λ<sup>0</sup></i> from an initially nonstrange strong reaction. Which state is tagged?</p>",
+   "prompt": "<p>A strong reaction from a nonstrange initial state produces a neutral kaon and a <span class=\"fl-inline\">\\Lambda^0</span> as its only strange particles. Which kaon flavor is tagged at production?</p>",
    "choices": [
     "<i>K̄<sup>0</sup></i> with <i>-1</i>",
     "An equal incoherent mixture.",
     "<i>K<sup>0</sup></i> with strangeness <i>+1</i>",
     "No neutral kaon can be produced."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
@@ -507,7 +513,8 @@ Feynman.add('3-11', 'practice', {
     "Only <i>K<sub>2</sub></i>.",
     "An equal coherent sum.",
     "An incoherent fifty-fifty mixture."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
