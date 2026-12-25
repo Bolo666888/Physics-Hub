@@ -604,31 +604,36 @@ Feynman.add('1-40', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Barometric derivation",
-   "prompt": "<p>An ideal gas of molecular mass <i>m</i> is isothermal in uniform gravity.</p><p><b>(a) (3 points)</b> Write hydrostatic balance for a thin horizontal slab.</p><p><b>(b) (3 points)</b> Use the local ideal-gas law to obtain a differential equation for density.</p><p><b>(c) (3 points)</b> Integrate and identify the scale height.</p><p><b>(d) (3 points)</b> State four limitations for a planetary atmosphere.</p>"
+   "prompt": "<p>An ideal gas of molecular mass <i>m</i> is isothermal in uniform gravity.</p><p><b>(a) (3 points)</b> Write hydrostatic balance for a thin horizontal slab.</p><p><b>(b) (3 points)</b> Use the local ideal-gas law to obtain a differential equation for density.</p><p><b>(c) (3 points)</b> Integrate and identify the scale height.</p><p><b>(d) (3 points)</b> State four limitations for a planetary atmosphere.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Planetary comparison",
-   "prompt": "<p>The same molecular species is at equal temperature on planets A and B, with <i>g<sub>B</sub>=0.40g<sub>A</sub></i>.</p><p><b>(a) (3 points)</b> Compare scale heights.</p><p><b>(b) (3 points)</b> Compare density ratios at a common physical height.</p><p><b>(c) (3 points)</b> Predict the effect of doubling temperature on planet B.</p><p><b>(d) (3 points)</b> Explain why escape cannot be decided from scale height alone.</p>"
+   "prompt": "<p>The same molecular species is at equal temperature on planets A and B, with <span class=\"fl-inline\">g_B=0.40g_A</span>.</p><p><b>(a) (3 points)</b> Compare scale heights.</p><p><b>(b) (3 points)</b> Compare density ratios at a common physical height.</p><p><b>(c) (3 points)</b> Predict the effect of doubling temperature on planet B.</p><p><b>(d) (3 points)</b> Explain why escape cannot be decided from scale height alone.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 16,
    "title": "Boltzmann normalization",
-   "prompt": "<p>A system has nondegenerate energies <i>0,ε,2ε</i>.</p><p><b>(a) (3 points)</b> Write the partition sum.</p><p><b>(b) (3 points)</b> Write all normalized probabilities.</p><p><b>(c) (3 points)</b> Find the mean energy.</p><p><b>(d) (3 points)</b> Give high- and low-temperature limits.</p>"
+   "prompt": "<p>A system has nondegenerate energies <span class=\"fl-inline\">0,\\epsilon,2\\epsilon</span> with <span class=\"fl-inline\">\\epsilon&gt;0</span>.</p><p><b>(a) (3 points)</b> Write the partition sum.</p><p><b>(b) (3 points)</b> Write all normalized probabilities.</p><p><b>(c) (3 points)</b> Find the mean energy.</p><p><b>(d) (3 points)</b> Give high- and low-temperature limits.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 16,
    "title": "Degeneracy competition",
-   "prompt": "<p>A ground level has energy zero and degeneracy two; an excited level has energy <i>0.060 eV</i> and degeneracy ten at <i>300 K</i>.</p><p><b>(a) (3 points)</b> Find the total excited-to-ground population ratio.</p><p><b>(b) (3 points)</b> Find the fraction in the excited level.</p><p><b>(c) (3 points)</b> Find the temperature at which total level populations are equal.</p><p><b>(d) (3 points)</b> Explain the roles of energy and degeneracy.</p>"
+   "prompt": "<p>A two-level system at <span class=\"fl-inline\">300\\,\\mathrm K</span> has a ground level of energy zero and degeneracy two. Its excited level has energy <span class=\"fl-inline\">0.060\\,\\mathrm{eV}</span> and degeneracy ten.</p><p><b>(a) (3 points)</b> Find the total excited-to-ground population ratio.</p><p><b>(b) (3 points)</b> Find the fraction in the excited level.</p><p><b>(c) (3 points)</b> Find the temperature at which total level populations are equal.</p><p><b>(d) (3 points)</b> Explain the roles of energy and degeneracy.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Conservative-force test",
-   "prompt": "<p>A proposed equilibrium density around a ring obeys <i>dln n/dx=F(x)/(kT)</i>, but <i>∮ Fdx=W<sub>0</sub>≠0</i>.</p><p><b>(a) (3 points)</b> Integrate the equation once around the ring.</p><p><b>(b) (3 points)</b> Explain the contradiction with single-valued density.</p><p><b>(c) (3 points)</b> State the physical implication.</p><p><b>(d) (3 points)</b> Describe one way a steady state could still exist.</p>"
+   "prompt": "<p>A proposed equilibrium density around a ring obeys <span class=\"fl-inline\">d\\ln n/dx=F(x)/(kT)</span>, but <span class=\"fl-inline\">\\oint F\\,dx=W_0\\ne0</span>.</p><p><b>(a) (3 points)</b> Integrate the equation once around the ring.</p><p><b>(b) (3 points)</b> Explain the contradiction with single-valued density.</p><p><b>(c) (3 points)</b> State the physical implication.</p><p><b>(d) (3 points)</b> Describe one way a steady state could still exist.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
