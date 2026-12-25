@@ -9,7 +9,8 @@ Feynman.add('1-30', 'practice', {
     "Interference applies only to matter waves, diffraction only to light.",
     "Diffraction adds intensities, while interference adds amplitudes.",
     "They are caused by unrelated physical interactions."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -32,7 +33,8 @@ Feynman.add('1-30', 'practice', {
     "<i>NI<sub>0</sub></i>",
     "<i>N<sup>2</sup>I<sub>0</sub></i>",
     "<i>I<sub>0</sub>/N</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -43,7 +45,8 @@ Feynman.add('1-30', 'practice', {
     "<i>φ=π/N</i>",
     "<i>φ=2π/N</i>",
     "<i>φ=2π N</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -54,7 +57,8 @@ Feynman.add('1-30', 'practice', {
     "zero",
     "<i>3A</i>",
     "<i>A√(6)</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -65,7 +69,8 @@ Feynman.add('1-30', 'practice', {
     "Intensity is not related to energy flow.",
     "Each oscillator creates <i>N</i> times its normal energy.",
     "The peak lasts for zero time."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -76,7 +81,8 @@ Feynman.add('1-30', 'practice', {
     "<i>α+λ/(2π dsinθ)</i>",
     "<i>2πα dcosθ</i>",
     "<i>α<sup>2</sup>+d<sup>2</sup>θ<sup>2</sup></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -99,7 +105,8 @@ Feynman.add('1-30', 'practice', {
     "Increasing every amplitude equally",
     "Randomly deleting the phase reference",
     "Adding intensities instead of fields"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
@@ -122,7 +129,8 @@ Feynman.add('1-30', 'practice', {
     "<i>dcosθ=mλ</i>",
     "<i>dsinθ=mλ</i>",
     "<i>d=mλsin<sup>2</sup>θ</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -133,7 +141,8 @@ Feynman.add('1-30', 'practice', {
     "<i>0.500 μ m</i>",
     "<i>5.00 μ m</i>",
     "<i>2.00 μ m</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -156,7 +165,8 @@ Feynman.add('1-30', 'practice', {
     "Blue, because all gratings reverse wavelength order",
     "Red, because its longer wavelength requires larger <i>|sinθ|</i>",
     "All colors have the same first-order angle"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -167,7 +177,8 @@ Feynman.add('1-30', 'practice', {
     "Groove shape and the element factor weight the array maxima differently.",
     "The grating equation applies only to the brightest order.",
     "Energy conservation requires exactly one nonzero order."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -178,7 +189,8 @@ Feynman.add('1-30', 'practice', {
     "reduce the number of illuminated grooves.",
     "concentrate efficiency into a selected order and wavelength region.",
     "make every order equally intense."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -189,7 +201,8 @@ Feynman.add('1-30', 'practice', {
     "<i>30.0°</i>",
     "<i>36.9°</i>",
     "<i>17.5°</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -212,7 +225,8 @@ Feynman.add('1-30', 'practice', {
     "The products <i>mλ</i> are equal.",
     "The groove spacing changes between photons.",
     "Second order is always at zero angle."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
@@ -235,7 +249,8 @@ Feynman.add('1-30', 'practice', {
     "<i>R=m/N</i>",
     "<i>R=N/m<sup>2</sup></i>",
     "<i>R=λ m/N</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -258,7 +273,8 @@ Feynman.add('1-30', 'practice', {
     "fewer coherent contributors.",
     "smaller maximum delay.",
     "a longer coherent time-delay span."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
@@ -269,7 +285,8 @@ Feynman.add('1-30', 'practice', {
     "It is a conventional just-resolved criterion whose practical meaning depends on noise and modeling.",
     "It applies only to sound.",
     "It states that peaks must have equal intensity."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -292,7 +309,8 @@ Feynman.add('1-30', 'practice', {
     "<i>0.122 rad</i>",
     "<i>1.22 rad</i>",
     "<i>8.20×10<sup>−4</sup> rad</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -303,7 +321,8 @@ Feynman.add('1-30', 'practice', {
     "It makes wavelength infinite at the focus.",
     "It equalizes optical paths between an on-axis plane wave and the focus.",
     "It creates nonreciprocal transmission."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -314,7 +333,8 @@ Feynman.add('1-30', 'practice', {
     "the normalized transmit pattern matches directional receive sensitivity.",
     "every antenna is equally sensitive in all directions.",
     "losses vanish when direction is reversed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -349,7 +369,8 @@ Feynman.add('1-30', 'practice', {
     "The source frequency changes when the observer moves.",
     "Film thickness becomes exactly zero obliquely.",
     "Reflection phase is random at every angle."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
@@ -372,7 +393,8 @@ Feynman.add('1-30', 'practice', {
     "Visible light is absorbed by every crystal.",
     "X-rays make atoms physically larger.",
     "Their wavelengths can be comparable to interatomic spacings."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
@@ -383,7 +405,8 @@ Feynman.add('1-30', 'practice', {
     "only the mean temperature.",
     "the squared magnitude of a structure-factor amplitude.",
     "a sum of atomic intensities with all phases discarded first."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -394,7 +417,8 @@ Feynman.add('1-30', 'practice', {
     "actual atoms created by removing the screen.",
     "incoherent by definition.",
     "restricted to radio wavelengths."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
@@ -405,7 +429,8 @@ Feynman.add('1-30', 'practice', {
     "<i>h/s</i>",
     "<i>h<sup>2</sup>/(2s)</i>",
     "<i>2s<sup>2</sup>/h</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-37",
@@ -416,7 +441,8 @@ Feynman.add('1-30', 'practice', {
     "a complex-plane curve of accumulated Fresnel amplitude.",
     "the physical shape of every opaque edge.",
     "a graph of wavelength versus frequency."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-38",
@@ -439,7 +465,8 @@ Feynman.add('1-30', 'practice', {
     "The edge creates energy.",
     "Light travels faster beside an obstacle.",
     "Intensity is a signed quantity."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-40",
@@ -450,7 +477,8 @@ Feynman.add('1-30', 'practice', {
     "the Fraunhofer approximation.",
     "geometric optics with no wave effects at any scale.",
     "total internal reflection."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-41",
@@ -461,7 +489,8 @@ Feynman.add('1-30', 'practice', {
     "diffraction from complementary opaque and open screens.",
     "phase and group velocity in glass.",
     "two incoherent detectors."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
@@ -520,7 +549,8 @@ Feynman.add('1-30', 'practice', {
     "Translational symmetry and coherent summation produce plane-wave behavior.",
     "Each charge violates the point-source radiation law.",
     "The field has zero energy."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
@@ -543,7 +573,8 @@ Feynman.add('1-30', 'practice', {
     "Gravitational potential",
     "Scalar temperature flux",
     "Magnetic charge density"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
@@ -554,7 +585,8 @@ Feynman.add('1-30', 'practice', {
     "Finite sheets cannot radiate.",
     "Retarded time disappears for finite objects.",
     "A finite localized source eventually has geometric spreading and an aperture pattern."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",
@@ -565,127 +597,148 @@ Feynman.add('1-30', 'practice', {
     "Square each phase, add wavelengths, then divide by intensity.",
     "Add intensities first, then invent a common phase.",
     "Ignore geometry, because only source count matters."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "FRQ-01",
    "page": 15,
    "title": "Finite phasor sum",
-   "prompt": "<p>Let <i>E=AΣ<sub>s=0</sub><sup>N-1</sup>e<sup>isφ</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Evaluate the geometric series and express it using a ratio of sines.</p><p><b>(b)</b> <b>[3 points]</b> Derive the intensity relative to one-source intensity <i>I<sub>0</sub></i>.</p><p><b>(c)</b> <b>[3 points]</b> Evaluate the <i>φ→0</i> limit and explain the <i>N<sup>2</sup></i> peak.</p><p><b>(d)</b> <b>[3 points]</b> Locate the first adjacent zeros and explain why total energy is not multiplied by <i>N<sup>2</sup></i>.</p>"
+   "prompt": "<p>Let <i>E=AΣ<sub>s=0</sub><sup>N-1</sup>e<sup>isφ</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Evaluate the geometric series and express it using a ratio of sines.</p><p><b>(b)</b> <b>[3 points]</b> Derive the intensity relative to one-source intensity <i>I<sub>0</sub></i>.</p><p><b>(c)</b> <b>[3 points]</b> Evaluate the <i>φ→0</i> limit and explain the <i>N<sup>2</sup></i> peak.</p><p><b>(d)</b> <b>[3 points]</b> Locate the first adjacent zeros and explain why total energy is not multiplied by <i>N<sup>2</sup></i>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 15,
    "title": "Eight equal oscillators",
-   "prompt": "<p>Eight equal oscillators have successive phase difference <i>φ</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find resultant amplitude and intensity at <i>φ=0</i>.</p><p><b>(b)</b> <b>[3 points]</b> Find the first positive phase at which intensity is zero.</p><p><b>(c)</b> <b>[3 points]</b> Evaluate the resultant at <i>φ=π/2</i> using a phasor polygon.</p><p><b>(d)</b> <b>[3 points]</b> Predict qualitatively how the central peak changes if the number of oscillators doubles with total single-source power held comparable.</p>"
+   "prompt": "<p>Eight equal oscillators have successive phase difference <i>φ</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find resultant amplitude and intensity at <i>φ=0</i>.</p><p><b>(b)</b> <b>[3 points]</b> Find the first positive phase at which intensity is zero.</p><p><b>(c)</b> <b>[3 points]</b> Evaluate the resultant at <i>φ=π/2</i> using a phasor polygon.</p><p><b>(d)</b> <b>[3 points]</b> Predict qualitatively how the central peak changes if the number of oscillators doubles with total single-source power held comparable.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Linear array and beam steering",
-   "prompt": "<p>A <i>16</i>-element array has spacing <i>d=0.50λ</i> and progressive drive phase <i>α=-π/2</i>.</p><p><b>(a)</b> <b>[3 points]</b> Write the phase increment toward angle <i>θ</i>.</p><p><b>(b)</b> <b>[3 points]</b> Find the principal direction nearest the normal.</p><p><b>(c)</b> <b>[3 points]</b> Estimate first-null angular offsets around that direction using the phase condition.</p><p><b>(d)</b> <b>[3 points]</b> Explain why <i>d=0.50λ</i> helps suppress unwanted grating lobes while steering.</p>"
+   "prompt": "<p>A <i>16</i>-element array has spacing <i>d=0.50λ</i> and progressive drive phase <i>α=-π/2</i>.</p><p><b>(a)</b> <b>[3 points]</b> Write the phase increment toward angle <i>θ</i>.</p><p><b>(b)</b> <b>[3 points]</b> Find the principal direction nearest the normal.</p><p><b>(c)</b> <b>[3 points]</b> Estimate first-null angular offsets around that direction using the phase condition.</p><p><b>(d)</b> <b>[3 points]</b> Explain why <i>d=0.50λ</i> helps suppress unwanted grating lobes while steering.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Uniform versus tapered array",
-   "prompt": "<p>Two arrays have the same length and element count. Array U has uniform weights; array T has weights reduced smoothly near its edges.</p><p><b>(a)</b> <b>[3 points]</b> Compare their expected main-lobe widths.</p><p><b>(b)</b> <b>[3 points]</b> Compare sidelobe levels and explain using aperture discontinuity.</p><p><b>(c)</b> <b>[3 points]</b> Explain why peak height alone does not determine total radiated power.</p><p><b>(d)</b> <b>[3 points]</b> Design a measurement of the tradeoff, naming normalized axes and controlled variables.</p>"
+   "prompt": "<p>Two arrays have the same length and element count. Array U has uniform weights; array T has weights reduced smoothly near its edges.</p><p><b>(a)</b> <b>[3 points]</b> Compare their expected main-lobe widths.</p><p><b>(b)</b> <b>[3 points]</b> Compare sidelobe levels and explain using aperture discontinuity.</p><p><b>(c)</b> <b>[3 points]</b> Explain why peak height alone does not determine total radiated power.</p><p><b>(d)</b> <b>[3 points]</b> Design a measurement of the tradeoff, naming normalized axes and controlled variables.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
    "page": 16,
    "title": "Grating orders",
-   "prompt": "<p>A normally illuminated grating has <i>800</i> lines per millimetre and receives <i>500 nm</i> light.</p><p><b>(a)</b> <b>[3 points]</b> Calculate groove spacing.</p><p><b>(b)</b> <b>[3 points]</b> Find all nonnegative propagating order numbers.</p><p><b>(c)</b> <b>[3 points]</b> Find the first- and second-order angles.</p><p><b>(d)</b> <b>[3 points]</b> Explain why their intensities need not be equal and name two controlling factors.</p>"
+   "prompt": "<p>A normally illuminated grating has <i>800</i> lines per millimetre and receives <i>500 nm</i> light.</p><p><b>(a)</b> <b>[3 points]</b> Calculate groove spacing.</p><p><b>(b)</b> <b>[3 points]</b> Find all nonnegative propagating order numbers.</p><p><b>(c)</b> <b>[3 points]</b> Find the first- and second-order angles.</p><p><b>(d)</b> <b>[3 points]</b> Explain why their intensities need not be equal and name two controlling factors.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 16,
    "title": "Oblique grating and dispersion",
-   "prompt": "<p>Use <i>d(sinθ<sub>out</sub>-sinθ<sub>in</sub>)=mλ</i>. Let <i>d=1.80 μ m</i>, <i>θ<sub>in</sub>=12.0°</i>, <i>m=1</i>, and <i>λ=550 nm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find <i>θ<sub>out</sub></i>.</p><p><b>(b)</b> <b>[3 points]</b> Derive <i>dθ<sub>out</sub>/dλ</i> at fixed incidence.</p><p><b>(c)</b> <b>[3 points]</b> Estimate angular separation for wavelengths differing by <i>1.00 nm</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why another text may show a plus sign in the grating equation without contradicting this result.</p>"
+   "prompt": "<p>Use <i>d(sinθ<sub>out</sub>-sinθ<sub>in</sub>)=mλ</i>. Let <i>d=1.80 μ m</i>, <i>θ<sub>in</sub>=12.0°</i>, <i>m=1</i>, and <i>λ=550 nm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find <i>θ<sub>out</sub></i>.</p><p><b>(b)</b> <b>[3 points]</b> Derive <i>dθ<sub>out</sub>/dλ</i> at fixed incidence.</p><p><b>(c)</b> <b>[3 points]</b> Estimate angular separation for wavelengths differing by <i>1.00 nm</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why another text may show a plus sign in the grating equation without contradicting this result.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "Blaze and order overlap",
-   "prompt": "<p>A grating spectrometer uses several orders.</p><p><b>(a)</b> <b>[3 points]</b> Distinguish array factor from element factor.</p><p><b>(b)</b> <b>[3 points]</b> Explain how a sawtooth blaze increases one order's efficiency without moving that order.</p><p><b>(c)</b> <b>[3 points]</b> Identify a wavelength in second order that overlaps <i>600 nm</i> in first order.</p><p><b>(d)</b> <b>[3 points]</b> Propose two ways to manage order overlap in an instrument.</p>"
+   "prompt": "<p>A grating spectrometer uses several orders.</p><p><b>(a)</b> <b>[3 points]</b> Distinguish array factor from element factor.</p><p><b>(b)</b> <b>[3 points]</b> Explain how a sawtooth blaze increases one order's efficiency without moving that order.</p><p><b>(c)</b> <b>[3 points]</b> Identify a wavelength in second order that overlaps <i>600 nm</i> in first order.</p><p><b>(d)</b> <b>[3 points]</b> Propose two ways to manage order overlap in an instrument.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Grating resolving power",
-   "prompt": "<p>A grating illuminates <i>12,000</i> lines in third order near <i>600.0 nm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>R=mN</i> from the one-extra-cycle Rayleigh condition.</p><p><b>(b)</b> <b>[3 points]</b> Calculate the Rayleigh <i>Δλ</i>.</p><p><b>(c)</b> <b>[3 points]</b> Decide whether lines at <i>600.000 nm</i> and <i>600.020 nm</i> meet this criterion.</p><p><b>(d)</b> <b>[3 points]</b> Name three practical effects that can worsen achieved resolution.</p>"
+   "prompt": "<p>A grating illuminates <i>12,000</i> lines in third order near <i>600.0 nm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>R=mN</i> from the one-extra-cycle Rayleigh condition.</p><p><b>(b)</b> <b>[3 points]</b> Calculate the Rayleigh <i>Δλ</i>.</p><p><b>(c)</b> <b>[3 points]</b> Decide whether lines at <i>600.000 nm</i> and <i>600.020 nm</i> meet this criterion.</p><p><b>(d)</b> <b>[3 points]</b> Name three practical effects that can worsen achieved resolution.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Delay and frequency resolution",
-   "prompt": "<p>An instrument provides a maximum coherent path difference of <i>1.20 m</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the corresponding time delay.</p><p><b>(b)</b> <b>[3 points]</b> Estimate <i>Δν~1/T</i>.</p><p><b>(c)</b> <b>[3 points]</b> At <i>λ=600 nm</i>, estimate the equivalent <i>Δλ</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why window shape and signal-to-noise qualify the equality sign.</p>"
+   "prompt": "<p>An instrument provides a maximum coherent path difference of <i>1.20 m</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the corresponding time delay.</p><p><b>(b)</b> <b>[3 points]</b> Estimate <i>Δν~1/T</i>.</p><p><b>(c)</b> <b>[3 points]</b> At <i>λ=600 nm</i>, estimate the equivalent <i>Δλ</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why window shape and signal-to-noise qualify the equality sign.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 17,
    "title": "Circular-aperture resolution",
-   "prompt": "<p>A telescope has diameter <i>D=0.250 m</i> and observes <i>500 nm</i> light.</p><p><b>(a)</b> <b>[3 points]</b> Calculate the Airy first-zero angle in radians and arcseconds.</p><p><b>(b)</b> <b>[3 points]</b> Find the projected separation corresponding to this angle at <i>100 km</i>.</p><p><b>(c)</b> <b>[3 points]</b> Explain the origin and limited scope of the factor <i>1.22</i>.</p><p><b>(d)</b> <b>[3 points]</b> Predict effects of edge taper and atmospheric turbulence.</p>"
+   "prompt": "<p>A telescope has diameter <i>D=0.250 m</i> and observes <i>500 nm</i> light.</p><p><b>(a)</b> <b>[3 points]</b> Calculate the Airy first-zero angle in radians and arcseconds.</p><p><b>(b)</b> <b>[3 points]</b> Find the projected separation corresponding to this angle at <i>100 km</i>.</p><p><b>(c)</b> <b>[3 points]</b> Explain the origin and limited scope of the factor <i>1.22</i>.</p><p><b>(d)</b> <b>[3 points]</b> Predict effects of edge taper and atmospheric turbulence.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Parabolic antenna and reciprocity",
-   "prompt": "<p>A radio dish has diameter <i>20.0 m</i> and operates at <i>λ=6.00 cm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Explain how the parabola aligns phase at the focus.</p><p><b>(b)</b> <b>[3 points]</b> Estimate the circular-aperture first-null angle.</p><p><b>(c)</b> <b>[3 points]</b> Use reciprocity to describe transmission from a feed at the focus.</p><p><b>(d)</b> <b>[3 points]</b> State two assumptions of simple reciprocity and one source of dish-pattern degradation.</p>"
+   "prompt": "<p>A radio dish has diameter <i>20.0 m</i> and operates at <i>λ=6.00 cm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Explain how the parabola aligns phase at the focus.</p><p><b>(b)</b> <b>[3 points]</b> Estimate the circular-aperture first-null angle.</p><p><b>(c)</b> <b>[3 points]</b> Use reciprocity to describe transmission from a feed at the focus.</p><p><b>(d)</b> <b>[3 points]</b> State two assumptions of simple reciprocity and one source of dish-pattern degradation.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Thin-film reflection",
-   "prompt": "<p>A film with <i>n=1.40</i> is surrounded by air and illuminated normally with <i>560 nm</i> light.</p><p><b>(a)</b> <b>[3 points]</b> Count reflection phase reversals for the two main reflected rays.</p><p><b>(b)</b> <b>[3 points]</b> Derive the constructive reflected condition.</p><p><b>(c)</b> <b>[3 points]</b> Find the two smallest nonnegative constructive thicknesses.</p><p><b>(d)</b> <b>[3 points]</b> Explain how the answer changes if the substrate index exceeds the film index.</p>"
+   "prompt": "<p>A film with <i>n=1.40</i> is surrounded by air and illuminated normally with <i>560 nm</i> light.</p><p><b>(a)</b> <b>[3 points]</b> Count reflection phase reversals for the two main reflected rays.</p><p><b>(b)</b> <b>[3 points]</b> Derive the constructive reflected condition.</p><p><b>(c)</b> <b>[3 points]</b> Find the two smallest nonnegative constructive thicknesses.</p><p><b>(d)</b> <b>[3 points]</b> Explain how the answer changes if the substrate index exceeds the film index.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Thin-film experiment",
-   "prompt": "<p>A thin wedge film has slowly increasing thickness. Illuminate it at near-normal incidence and neglect the small angle between its surfaces when evaluating the optical path at each point.</p><p><b>(a)</b> <b>[3 points]</b> Explain why reflected fringes appear across the wedge.</p><p><b>(b)</b> <b>[3 points]</b> Derive the thickness change between adjacent same-color bright fringes for one phase reversal.</p><p><b>(c)</b> <b>[3 points]</b> If <i>n=1.50</i> and <i>λ=600 nm</i>, calculate that thickness change.</p><p><b>(d)</b> <b>[3 points]</b> Design a measurement of wedge angle and identify one systematic uncertainty.</p>"
+   "prompt": "<p>A thin wedge film has slowly increasing thickness. Illuminate it at near-normal incidence and neglect the small angle between its surfaces when evaluating the optical path at each point.</p><p><b>(a)</b> <b>[3 points]</b> Explain why reflected fringes appear across the wedge.</p><p><b>(b)</b> <b>[3 points]</b> Derive the thickness change between adjacent same-color bright fringes for one phase reversal.</p><p><b>(c)</b> <b>[3 points]</b> If <i>n=1.50</i> and <i>λ=600 nm</i>, calculate that thickness change.</p><p><b>(d)</b> <b>[3 points]</b> Design a measurement of wedge angle and identify one systematic uncertainty.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Crystal diffraction",
-   "prompt": "<p>X-rays of wavelength <i>0.154 nm</i> produce a first-order peak at <i>θ=25.0°</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the plane spacing <i>d</i>.</p><p><b>(b)</b> <b>[3 points]</b> Find whether second order is allowed and its angle.</p><p><b>(c)</b> <b>[3 points]</b> Distinguish the Bragg angle <i>θ</i> from reported scattering angle <i>2θ</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why peak positions alone do not determine the atomic basis.</p>"
+   "prompt": "<p>X-rays of wavelength <i>0.154 nm</i> produce a first-order peak at <i>θ=25.0°</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the plane spacing <i>d</i>.</p><p><b>(b)</b> <b>[3 points]</b> Find whether second order is allowed and its angle.</p><p><b>(c)</b> <b>[3 points]</b> Distinguish the Bragg angle <i>θ</i> from reported scattering angle <i>2θ</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why peak positions alone do not determine the atomic basis.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Fraunhofer or Fresnel?",
-   "prompt": "<p>A slit of half-width <i>a=0.50 mm</i> is observed at <i>s=0.50 m</i> using <i>500 nm</i> light.</p><p><b>(a)</b> <b>[3 points]</b> Calculate the Fresnel number <i>N<sub>F</sub>=a<sup>2</sup>/(λ s)</i>.</p><p><b>(b)</b> <b>[3 points]</b> Decide whether quadratic phase can be ignored safely.</p><p><b>(c)</b> <b>[3 points]</b> Derive <i>√(s<sup>2</sup>+h<sup>2</sup>)≈ s+h<sup>2</sup>/(2s)</i>.</p><p><b>(d)</b> <b>[3 points]</b> State how increasing <i>s</i> by a factor of ten changes regime and fringe scale.</p>"
+   "prompt": "<p>A slit of half-width <i>a=0.50 mm</i> is observed at <i>s=0.50 m</i> using <i>500 nm</i> light.</p><p><b>(a)</b> <b>[3 points]</b> Calculate the Fresnel number <i>N<sub>F</sub>=a<sup>2</sup>/(λ s)</i>.</p><p><b>(b)</b> <b>[3 points]</b> Decide whether quadratic phase can be ignored safely.</p><p><b>(c)</b> <b>[3 points]</b> Derive <i>√(s<sup>2</sup>+h<sup>2</sup>)≈ s+h<sup>2</sup>/(2s)</i>.</p><p><b>(d)</b> <b>[3 points]</b> State how increasing <i>s</i> by a factor of ten changes regime and fringe scale.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Straight-edge diffraction",
-   "prompt": "<p>An ideal coherent plane wave meets a sharp half-plane edge.</p><p><b>(a)</b> <b>[3 points]</b> Explain what the Cornu spiral represents.</p><p><b>(b)</b> <b>[3 points]</b> Derive the one-quarter intensity exactly at the geometric edge.</p><p><b>(c)</b> <b>[3 points]</b> Explain bright-side overshoot and shadow-side decay.</p><p><b>(d)</b> <b>[3 points]</b> Name three real effects that wash out the ideal fringes.</p>"
+   "prompt": "<p>An ideal coherent plane wave meets a sharp half-plane edge.</p><p><b>(a)</b> <b>[3 points]</b> Explain what the Cornu spiral represents.</p><p><b>(b)</b> <b>[3 points]</b> Derive the one-quarter intensity exactly at the geometric edge.</p><p><b>(c)</b> <b>[3 points]</b> Explain bright-side overshoot and shadow-side decay.</p><p><b>(d)</b> <b>[3 points]</b> Name three real effects that wash out the ideal fringes.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Complementary screens and zones",
-   "prompt": "<p><b>(a)</b> <b>[3 points]</b> State scalar Babinet's principle for complementary aperture and obstacle.</p><p><b>(b)</b> <b>[3 points]</b> Explain the bright central spot behind a circular opaque disk.</p><p><b>(c)</b> <b>[3 points]</b> Define half-period Fresnel zones using path difference.</p><p><b>(d)</b> <b>[3 points]</b> Explain how a zone plate can focus without a refractive lens and name one limitation.</p>"
+   "prompt": "<p><b>(a)</b> <b>[3 points]</b> State scalar Babinet's principle for complementary aperture and obstacle.</p><p><b>(b)</b> <b>[3 points]</b> Explain the bright central spot behind a circular opaque disk.</p><p><b>(c)</b> <b>[3 points]</b> Define half-period Fresnel zones using path difference.</p><p><b>(d)</b> <b>[3 points]</b> Explain how a zone plate can focus without a refractive lens and name one limitation.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Oscillating charge sheet integral",
-   "prompt": "<p>A plane contains surface number density <i>η</i> of charges <i>q</i>, each moving as <i>x<sub>0</sub>e<sup>iω t</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Write the retarded far-axis field contribution of one charge, including its <i>1/r</i> and phase factors.</p><p><b>(b)</b> <b>[3 points]</b> Count charges in a ring and set up the full radial field integral.</p><p><b>(c)</b> <b>[3 points]</b> Use <i>r<sup>2</sup>=z<sup>2</sup>+ρ<sup>2</sup></i> to reduce it to an integral from <i>z</i> to infinity.</p><p><b>(d)</b> <b>[3 points]</b> State the final field in terms of retarded sheet velocity and interpret the absence of <i>1/z</i>.</p>"
+   "prompt": "<p>A plane contains surface number density <i>η</i> of charges <i>q</i>, each moving as <i>x<sub>0</sub>e<sup>iω t</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Write the retarded far-axis field contribution of one charge, including its <i>1/r</i> and phase factors.</p><p><b>(b)</b> <b>[3 points]</b> Count charges in a ring and set up the full radial field integral.</p><p><b>(c)</b> <b>[3 points]</b> Use <i>r<sup>2</sup>=z<sup>2</sup>+ρ<sup>2</sup></i> to reduce it to an integral from <i>z</i> to infinity.</p><p><b>(d)</b> <b>[3 points]</b> State the final field in terms of retarded sheet velocity and interpret the absence of <i>1/z</i>.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Convergence and boundary conditions",
-   "prompt": "<p><b>(a)</b> <b>[3 points]</b> Explain why <i>∫<sub>z</sub><sup>∞</sup> e<sup>−ikr</sup> dr</i> fails as an ordinary improper integral.</p><p><b>(b)</b> <b>[3 points]</b> Evaluate it with factor <i>e<sup>−ε r</sup></i> and take <i>ε→0<sup>+</sup></i>.</p><p><b>(c)</b> <b>[3 points]</b> Define surface current <i>K</i> and use plane-wave impedance plus symmetry to recover the sheet-field magnitude.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the result is causal and why it cannot be applied unchanged to a small finite sheet.</p>"
+   "prompt": "<p><b>(a)</b> <b>[3 points]</b> Explain why <i>∫<sub>z</sub><sup>∞</sup> e<sup>−ikr</sup> dr</i> fails as an ordinary improper integral.</p><p><b>(b)</b> <b>[3 points]</b> Evaluate it with factor <i>e<sup>−ε r</sup></i> and take <i>ε→0<sup>+</sup></i>.</p><p><b>(c)</b> <b>[3 points]</b> Define surface current <i>K</i> and use plane-wave impedance plus symmetry to recover the sheet-field magnitude.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the result is causal and why it cannot be applied unchanged to a small finite sheet.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Capstone diffraction audit",
-   "prompt": "<p>A laboratory's measured first-order grating peak is wider and weaker than the ideal equal-source prediction.</p><p><b>(a)</b> <b>[3 points]</b> List measurements needed to predict angle, width, and ideal resolving power.</p><p><b>(b)</b> <b>[3 points]</b> Identify four physical causes that can broaden or weaken the peak.</p><p><b>(c)</b> <b>[3 points]</b> Design a graph-based test separating an array-width effect from a groove-element efficiency effect.</p><p><b>(d)</b> <b>[3 points]</b> State a quantitative decision rule for model adequacy and the next model refinement if edge illumination is nonuniform.</p>"
+   "prompt": "<p>A laboratory's measured first-order grating peak is wider and weaker than the ideal equal-source prediction.</p><p><b>(a)</b> <b>[3 points]</b> List measurements needed to predict angle, width, and ideal resolving power.</p><p><b>(b)</b> <b>[3 points]</b> Identify four physical causes that can broaden or weaken the peak.</p><p><b>(c)</b> <b>[3 points]</b> Design a graph-based test separating an array-width effect from a groove-element efficiency effect.</p><p><b>(d)</b> <b>[3 points]</b> State a quantitative decision rule for model adequacy and the next model refinement if edge illumination is nonuniform.</p>",
+   "section": "3"
   }
  ],
  "reference": "<p>Use coherent monochromatic fields, uniform illumination and scalar diffraction unless stated otherwise. Use the angle convention of the grating in each problem.</p><p><span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">\\epsilon_0=8.854\\times10^{-12}\\,\\mathrm{F/m}</span></p>"
