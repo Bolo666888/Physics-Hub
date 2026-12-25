@@ -93,7 +93,8 @@ Feynman.add('1-32', 'practice', {
     "<i>8</i>.",
     "<i>4</i>.",
     "<i>16</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -603,121 +604,141 @@ Feynman.add('1-32', 'practice', {
    "id": "FRQ-01",
    "page": 18,
    "title": "Radiation resistance",
-   "prompt": "<p>An antenna radiates <i>45.0 W</i> with rms feed current <i>0.750 A</i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate its radiation resistance.</p><p><b>(b)</b> <b>[3 points]</b> Calculate radiated power if <i>0.750 A</i> were instead a peak current.</p><p><b>(c)</b> <b>[3 points]</b> Explain physically why a lossless conductor can still show a real input resistance.</p><p><b>(d)</b> <b>[3 points]</b> State two reasons the resistance inferred from total terminal power could exceed radiation resistance.</p>"
+   "prompt": "<p>An antenna radiates <i>45.0 W</i> with rms feed current <i>0.750 A</i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate its radiation resistance.</p><p><b>(b)</b> <b>[3 points]</b> Calculate radiated power if <i>0.750 A</i> were instead a peak current.</p><p><b>(c)</b> <b>[3 points]</b> Explain physically why a lossless conductor can still show a real input resistance.</p><p><b>(d)</b> <b>[3 points]</b> State two reasons the resistance inferred from total terminal power could exceed radiation resistance.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 18,
    "title": "Efficiency and power balance",
-   "prompt": "<p>An antenna model has <i>R<sub>rad</sub>=48.0 Ω</i>, <i>R<sub>loss</sub>=12.0 Ω</i>, and tuned reactance zero. It carries <i>1.20 A</i> rms.</p><p><b>(a)</b> <b>[3 points]</b> Find radiation efficiency.</p><p><b>(b)</b> <b>[3 points]</b> Calculate radiated, heated, and total accepted power.</p><p><b>(c)</b> <b>[3 points]</b> Explain why impedance matching and radiation efficiency are distinct.</p><p><b>(d)</b> <b>[3 points]</b> Design one far-field and one near-terminal check of the power balance.</p>"
+   "prompt": "<p>An antenna model has <i>R<sub>rad</sub>=48.0 Ω</i>, <i>R<sub>loss</sub>=12.0 Ω</i>, and tuned reactance zero. It carries <i>1.20 A</i> rms.</p><p><b>(a)</b> <b>[3 points]</b> Find radiation efficiency.</p><p><b>(b)</b> <b>[3 points]</b> Calculate radiated, heated, and total accepted power.</p><p><b>(c)</b> <b>[3 points]</b> Explain why impedance matching and radiation efficiency are distinct.</p><p><b>(d)</b> <b>[3 points]</b> Design one far-field and one near-terminal check of the power balance.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 18,
    "title": "Deriving Larmor power",
-   "prompt": "<p>The far-zone flux is <i>S=q<sup>2</sup>a<sup>2</sup>sin<sup>2</sup>θ/(16π<sup>2</sup>ε<sub>0</sub>c<sup>3</sup>r<sup>2</sup>)</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive the spherical-band area element after azimuthal integration.</p><p><b>(b)</b> <b>[3 points]</b> Set up the full angular power integral and explain the <i>sin<sup>3</sup>θ</i> factor.</p><p><b>(c)</b> <b>[3 points]</b> Evaluate the integral and obtain the SI Larmor formula.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the result is independent of observation radius and name two limitations.</p>"
+   "prompt": "<p>The far-zone flux is <i>S=q<sup>2</sup>a<sup>2</sup>sin<sup>2</sup>θ/(16π<sup>2</sup>ε<sub>0</sub>c<sup>3</sup>r<sup>2</sup>)</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive the spherical-band area element after azimuthal integration.</p><p><b>(b)</b> <b>[3 points]</b> Set up the full angular power integral and explain the <i>sin<sup>3</sup>θ</i> factor.</p><p><b>(c)</b> <b>[3 points]</b> Evaluate the integral and obtain the SI Larmor formula.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the result is independent of observation radius and name two limitations.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 18,
    "title": "Angular and numerical radiation",
-   "prompt": "<p>A nonrelativistic proton has acceleration <i>3.00×10<sup>17</sup> m s<sup>−2</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate its total instantaneous Larmor power.</p><p><b>(b)</b> <b>[3 points]</b> Find the ratio of flux at <i>90°</i> to flux at <i>30°</i>, at equal radius.</p><p><b>(c)</b> <b>[3 points]</b> Determine the fraction of total power between <i>60°</i> and <i>120°</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why associating this far-zone power with one exact source instant can require caution.</p>"
+   "prompt": "<p>A nonrelativistic proton has acceleration <i>3.00×10<sup>17</sup> m s<sup>−2</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate its total instantaneous Larmor power.</p><p><b>(b)</b> <b>[3 points]</b> Find the ratio of flux at <i>90°</i> to flux at <i>30°</i>, at equal radius.</p><p><b>(c)</b> <b>[3 points]</b> Determine the fraction of total power between <i>60°</i> and <i>120°</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why associating this far-zone power with one exact source instant can require caution.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 19,
    "title": "Harmonic charge and notation",
-   "prompt": "<p>A charge oscillates as <i>x=x<sub>0</sub>cosω t</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>mean(a<sup>2</sup>)</i> and average radiated power.</p><p><b>(b)</b> <b>[3 points]</b> If frequency triples and displacement amplitude halves, find the power ratio.</p><p><b>(c)</b> <b>[3 points]</b> Rewrite <i>P=2e<sub>hist</sub><sup>2</sup>a<sup>2</sup>/(3c<sup>3</sup>)</i> fully in SI.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the frequency scaling need not describe a fixed-input-power antenna.</p>"
+   "prompt": "<p>A charge oscillates as <i>x=x<sub>0</sub>cosω t</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>mean(a<sup>2</sup>)</i> and average radiated power.</p><p><b>(b)</b> <b>[3 points]</b> If frequency triples and displacement amplitude halves, find the power ratio.</p><p><b>(c)</b> <b>[3 points]</b> Rewrite <i>P=2e<sub>hist</sub><sup>2</sup>a<sup>2</sup>/(3c<sup>3</sup>)</i> fully in SI.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the frequency scaling need not describe a fixed-input-power antenna.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 19,
    "title": "Radiation-limited quality factor",
-   "prompt": "<p>Use <i>W=½mω<sub>0</sub><sup>2</sup>x<sub>0</sub> <sup>2</sup></i> and the harmonic Larmor power.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>1/Q=q<sup>2</sup>ω<sub>0</sub>/(6πε<sub>0</sub>mc<sup>3</sup>)</i>.</p><p><b>(b)</b> <b>[3 points]</b> Define <i>r<sub>e</sub></i> and derive <i>Q=3λ/(4π r<sub>e</sub>)</i> for an electron oscillator.</p><p><b>(c)</b> <b>[3 points]</b> Calculate <i>Q</i> at <i>λ=500 nm</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why <i>r<sub>e</sub></i> is not a measured hard electron radius.</p>"
+   "prompt": "<p>Use <i>W=½mω<sub>0</sub><sup>2</sup>x<sub>0</sub> <sup>2</sup></i> and the harmonic Larmor power.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>1/Q=q<sup>2</sup>ω<sub>0</sub>/(6πε<sub>0</sub>mc<sup>3</sup>)</i>.</p><p><b>(b)</b> <b>[3 points]</b> Define <i>r<sub>e</sub></i> and derive <i>Q=3λ/(4π r<sub>e</sub>)</i> for an electron oscillator.</p><p><b>(c)</b> <b>[3 points]</b> Calculate <i>Q</i> at <i>λ=500 nm</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why <i>r<sub>e</sub></i> is not a measured hard electron radius.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 19,
    "title": "Decay and linewidth",
-   "prompt": "<p>An oscillator has <i>ω<sub>0</sub>=2.00×10<sup>15</sup> rad s<sup>−1</sup></i> and <i>Q=4.00×10<sup>7</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the energy and amplitude <i>1/e</i> times.</p><p><b>(b)</b> <b>[3 points]</b> Find the number of cycles in one energy lifetime.</p><p><b>(c)</b> <b>[3 points]</b> Estimate angular-frequency and ordinary-frequency linewidths.</p><p><b>(d)</b> <b>[3 points]</b> State two width-convention or real-system qualifications.</p>"
+   "prompt": "<p>An oscillator has <i>ω<sub>0</sub>=2.00×10<sup>15</sup> rad s<sup>−1</sup></i> and <i>Q=4.00×10<sup>7</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the energy and amplitude <i>1/e</i> times.</p><p><b>(b)</b> <b>[3 points]</b> Find the number of cycles in one energy lifetime.</p><p><b>(c)</b> <b>[3 points]</b> Estimate angular-frequency and ordinary-frequency linewidths.</p><p><b>(d)</b> <b>[3 points]</b> State two width-convention or real-system qualifications.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 19,
    "title": "Multiple damping channels",
-   "prompt": "<p>A transition has <i>Q<sub>rad</sub>=6.0×10<sup>7</sup></i>, <i>Q<sub>col</sub>=3.0×10<sup>7</sup></i>, and <i>Q<sub>other</sub>=1.2×10<sup>8</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate total <i>Q</i>.</p><p><b>(b)</b> <b>[3 points]</b> Find what fraction of total loss power is radiative.</p><p><b>(c)</b> <b>[3 points]</b> Predict how removing collisions changes lifetime and linewidth.</p><p><b>(d)</b> <b>[3 points]</b> Distinguish homogeneous collision broadening from Doppler broadening.</p>"
+   "prompt": "<p>A transition has <i>Q<sub>rad</sub>=6.0×10<sup>7</sup></i>, <i>Q<sub>col</sub>=3.0×10<sup>7</sup></i>, and <i>Q<sub>other</sub>=1.2×10<sup>8</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate total <i>Q</i>.</p><p><b>(b)</b> <b>[3 points]</b> Find what fraction of total loss power is radiative.</p><p><b>(c)</b> <b>[3 points]</b> Predict how removing collisions changes lifetime and linewidth.</p><p><b>(d)</b> <b>[3 points]</b> Distinguish homogeneous collision broadening from Doppler broadening.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 19,
    "title": "Measuring antenna radiation",
-   "prompt": "<p>Design an experiment to infer radiation resistance independently by terminal and far-field methods.</p><p><b>(a)</b> <b>[3 points]</b> Specify terminal measurements and current conventions.</p><p><b>(b)</b> <b>[3 points]</b> Describe the angular far-field integration.</p><p><b>(c)</b> <b>[3 points]</b> Identify at least three systematics and matched controls.</p><p><b>(d)</b> <b>[3 points]</b> State a quantitative consistency test and how uncertainty should be reported.</p>"
+   "prompt": "<p>Design an experiment to infer radiation resistance independently by terminal and far-field methods.</p><p><b>(a)</b> <b>[3 points]</b> Specify terminal measurements and current conventions.</p><p><b>(b)</b> <b>[3 points]</b> Describe the angular far-field integration.</p><p><b>(c)</b> <b>[3 points]</b> Identify at least three systematics and matched controls.</p><p><b>(d)</b> <b>[3 points]</b> State a quantitative consistency test and how uncertainty should be reported.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-10",
    "page": 20,
    "title": "Two-source cross term",
-   "prompt": "<p>Two same-frequency fields have amplitudes <i>A<sub>1</sub>=4.00</i> and <i>A<sub>2</sub>=3.00</i> in common units.</p><p><b>(a)</b> <b>[3 points]</b> Derive their squared resultant as a function of relative phase.</p><p><b>(b)</b> <b>[3 points]</b> Find maximum and minimum intensity in proportional units.</p><p><b>(c)</b> <b>[3 points]</b> Find the phase values for which total intensity equals <i>A<sub>1</sub><sup>2</sup>+A<sub>2</sub><sup>2</sup></i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why a zero averaged cross term does not mean zero instantaneous field.</p>"
+   "prompt": "<p>Two same-frequency fields have amplitudes <i>A<sub>1</sub>=4.00</i> and <i>A<sub>2</sub>=3.00</i> in common units.</p><p><b>(a)</b> <b>[3 points]</b> Derive their squared resultant as a function of relative phase.</p><p><b>(b)</b> <b>[3 points]</b> Find maximum and minimum intensity in proportional units.</p><p><b>(c)</b> <b>[3 points]</b> Find the phase values for which total intensity equals <i>A<sub>1</sub><sup>2</sup>+A<sub>2</sub><sup>2</sup></i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why a zero averaged cross term does not mean zero instantaneous field.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 20,
    "title": "Spatial averaging",
-   "prompt": "<p>An ideal pattern is <i>I(x)=2I<sub>1</sub>[1+cos(2π x/p)]</i>. A detector uniformly averages width <i>L</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive the aperture-averaged modulation factor.</p><p><b>(b)</b> <b>[3 points]</b> Evaluate visibility factors for <i>L=p/2</i> and <i>L=p</i>.</p><p><b>(c)</b> <b>[3 points]</b> Explain the limiting behavior for <i>L&lt;&lt; p</i> and <i>L&gt;&gt; p</i>.</p><p><b>(d)</b> <b>[3 points]</b> Propose a measurement that distinguishes spatial incoherence from insufficient detector resolution.</p>"
+   "prompt": "<p>An ideal pattern is <i>I(x)=2I<sub>1</sub>[1+cos(2π x/p)]</i>. A detector uniformly averages width <i>L</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive the aperture-averaged modulation factor.</p><p><b>(b)</b> <b>[3 points]</b> Evaluate visibility factors for <i>L=p/2</i> and <i>L=p</i>.</p><p><b>(c)</b> <b>[3 points]</b> Explain the limiting behavior for <i>L&lt;&lt; p</i> and <i>L&gt;&gt; p</i>.</p><p><b>(d)</b> <b>[3 points]</b> Propose a measurement that distinguishes spatial incoherence from insufficient detector resolution.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 20,
    "title": "Beats and coherence",
-   "prompt": "<p>Two equal sources differ by <i>250 Hz</i>, and a detector averages uniformly for <i>T<sub>m</sub></i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the beat period.</p><p><b>(b)</b> <b>[3 points]</b> Evaluate the rectangular averaging factor for <i>T<sub>m</sub>=2.00 ms</i>.</p><p><b>(c)</b> <b>[3 points]</b> Predict the result for <i>T<sub>m</sub>=40.0 ms</i>.</p><p><b>(d)</b> <b>[3 points]</b> Relate coherence time, spectral width, and detector response without claiming one universal numerical convention.</p>"
+   "prompt": "<p>Two equal sources differ by <i>250 Hz</i>, and a detector averages uniformly for <i>T<sub>m</sub></i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the beat period.</p><p><b>(b)</b> <b>[3 points]</b> Evaluate the rectangular averaging factor for <i>T<sub>m</sub>=2.00 ms</i>.</p><p><b>(c)</b> <b>[3 points]</b> Predict the result for <i>T<sub>m</sub>=40.0 ms</i>.</p><p><b>(d)</b> <b>[3 points]</b> Relate coherence time, spectral width, and detector response without claiming one universal numerical convention.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 20,
    "title": "Many-source statistics",
-   "prompt": "<p><i>N=100</i> equal sources each have field amplitude <i>A</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find field and intensity scales for perfect phase alignment.</p><p><b>(b)</b> <b>[3 points]</b> Find ensemble-average intensity and typical amplitude scale for independent random phases.</p><p><b>(c)</b> <b>[3 points]</b> Explain why mean phasor can be zero while mean intensity is positive.</p><p><b>(d)</b> <b>[3 points]</b> State one energy or angular-pattern qualification on directional <i>N<sup>2</sup></i> scaling.</p>"
+   "prompt": "<p><i>N=100</i> equal sources each have field amplitude <i>A</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find field and intensity scales for perfect phase alignment.</p><p><b>(b)</b> <b>[3 points]</b> Find ensemble-average intensity and typical amplitude scale for independent random phases.</p><p><b>(c)</b> <b>[3 points]</b> Explain why mean phasor can be zero while mean intensity is positive.</p><p><b>(d)</b> <b>[3 points]</b> State one energy or angular-pattern qualification on directional <i>N<sup>2</sup></i> scaling.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 21,
    "title": "Driven oscillator response",
-   "prompt": "<p>A bound charge obeys <span class=\"fl-inline\">m\\ddot x+m\\gamma\\dot x+m\\omega_0^2x=qE_0\\cos\\omega t</span>.</p><p><b>(a)</b> <b>[3 points]</b> Derive the complex steady displacement amplitude.</p><p><b>(b)</b> <b>[3 points]</b> Express acceleration-amplitude magnitude.</p><p><b>(c)</b> <b>[3 points]</b> Describe phase and magnitude far below, near, and far above resonance.</p><p><b>(d)</b> <b>[3 points]</b> Explain why real atomic scattering needs more than one classical undamped oscillator.</p>"
+   "prompt": "<p>A bound charge obeys <span class=\"fl-inline\">m\\ddot x+m\\gamma\\dot x+m\\omega_0^2x=qE_0\\cos\\omega t</span>.</p><p><b>(a)</b> <b>[3 points]</b> Derive the complex steady displacement amplitude.</p><p><b>(b)</b> <b>[3 points]</b> Express acceleration-amplitude magnitude.</p><p><b>(c)</b> <b>[3 points]</b> Describe phase and magnitude far below, near, and far above resonance.</p><p><b>(d)</b> <b>[3 points]</b> Explain why real atomic scattering needs more than one classical undamped oscillator.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 21,
    "title": "Scattering cross-section limits",
-   "prompt": "<p>Use <i>σ<sub>s</sub>=(8π r<sub>e</sub><sup>2</sup>/3)ω<sup>4</sup>/[(ω<sub>0</sub><sup>2</sup>-ω<sup>2</sup>)<sup>2</sup>+γ<sup>2</sup>ω<sup>2</sup>]</i>.</p><p><b>(a)</b> <b>[3 points]</b> Verify units and explain the operational meaning of cross section.</p><p><b>(b)</b> <b>[3 points]</b> Derive the Thomson free-electron limit.</p><p><b>(c)</b> <b>[3 points]</b> Derive the Rayleigh below-resonance limit.</p><p><b>(d)</b> <b>[3 points]</b> Explain why neither simple limit is reliable at a strong resonance or high photon energy.</p>"
+   "prompt": "<p>Use <i>σ<sub>s</sub>=(8π r<sub>e</sub><sup>2</sup>/3)ω<sup>4</sup>/[(ω<sub>0</sub><sup>2</sup>-ω<sup>2</sup>)<sup>2</sup>+γ<sup>2</sup>ω<sup>2</sup>]</i>.</p><p><b>(a)</b> <b>[3 points]</b> Verify units and explain the operational meaning of cross section.</p><p><b>(b)</b> <b>[3 points]</b> Derive the Thomson free-electron limit.</p><p><b>(c)</b> <b>[3 points]</b> Derive the Rayleigh below-resonance limit.</p><p><b>(d)</b> <b>[3 points]</b> Explain why neither simple limit is reliable at a strong resonance or high photon energy.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 21,
    "title": "Rayleigh colors",
-   "prompt": "<p>Assume strict <i>λ<sup>−4</sup></i> scattering.</p><p><b>(a)</b> <b>[3 points]</b> Find the scattering ratio for <i>450 nm</i> versus <i>650 nm</i>.</p><p><b>(b)</b> <b>[3 points]</b> If optical depth is <i>0.0800</i> at <i>600 nm</i>, find it at <i>450 nm</i>.</p><p><b>(c)</b> <b>[3 points]</b> Compare direct transmissions <i>e<sup>−τ</sup></i> at those wavelengths.</p><p><b>(d)</b> <b>[3 points]</b> Explain why perceived sky color cannot be inferred from the fourth-power ratio alone.</p>"
+   "prompt": "<p>Assume strict <i>λ<sup>−4</sup></i> scattering.</p><p><b>(a)</b> <b>[3 points]</b> Find the scattering ratio for <i>450 nm</i> versus <i>650 nm</i>.</p><p><b>(b)</b> <b>[3 points]</b> If optical depth is <i>0.0800</i> at <i>600 nm</i>, find it at <i>450 nm</i>.</p><p><b>(c)</b> <b>[3 points]</b> Compare direct transmissions <i>e<sup>−τ</sup></i> at those wavelengths.</p><p><b>(d)</b> <b>[3 points]</b> Explain why perceived sky color cannot be inferred from the fourth-power ratio alone.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 21,
    "title": "Scattering, absorption, and optical depth",
-   "prompt": "<p>A dilute sample has <i>n=5.00×10<sup>21</sup> m<sup>−3</sup></i>, <i>L=0.200 m</i>, and scattering cross section <i>2.00×10<sup>−25</sup> m<sup>2</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate scattering optical depth and single-pass direct transmission.</p><p><b>(b)</b> <b>[3 points]</b> If measured direct loss is <i>0.0300%</i>, estimate the additional absorption optical depth in the weak-loss limit.</p><p><b>(c)</b> <b>[3 points]</b> Explain why direct attenuation alone cannot separate absorption and scattering.</p><p><b>(d)</b> <b>[3 points]</b> Propose an integrating measurement and one calibration correction.</p>"
+   "prompt": "<p>A dilute sample has <i>n=5.00×10<sup>21</sup> m<sup>−3</sup></i>, <i>L=0.200 m</i>, and scattering cross section <i>2.00×10<sup>−25</sup> m<sup>2</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate scattering optical depth and single-pass direct transmission.</p><p><b>(b)</b> <b>[3 points]</b> If measured direct loss is <i>0.0300%</i>, estimate the additional absorption optical depth in the weak-loss limit.</p><p><b>(c)</b> <b>[3 points]</b> Explain why direct attenuation alone cannot separate absorption and scattering.</p><p><b>(d)</b> <b>[3 points]</b> Propose an integrating measurement and one calibration correction.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 21,
    "title": "Clusters and particle size",
-   "prompt": "<p>A cluster contains <i>N=200</i> molecular scatterers.</p><p><b>(a)</b> <b>[3 points]</b> Compare ideal aligned-direction intensity with the random-phase average.</p><p><b>(b)</b> <b>[3 points]</b> Calculate size parameter for radius <i>a=40.0 nm</i> at <i>λ=500 nm</i>.</p><p><b>(c)</b> <b>[3 points]</b> Assess whether strict Rayleigh treatment is clearly justified.</p><p><b>(d)</b> <b>[3 points]</b> Explain qualitatively why clouds brighten and then lose strong blue selectivity as droplets grow.</p>"
+   "prompt": "<p>A cluster contains <i>N=200</i> molecular scatterers.</p><p><b>(a)</b> <b>[3 points]</b> Compare ideal aligned-direction intensity with the random-phase average.</p><p><b>(b)</b> <b>[3 points]</b> Calculate size parameter for radius <i>a=40.0 nm</i> at <i>λ=500 nm</i>.</p><p><b>(c)</b> <b>[3 points]</b> Assess whether strict Rayleigh treatment is clearly justified.</p><p><b>(d)</b> <b>[3 points]</b> Explain qualitatively why clouds brighten and then lose strong blue selectivity as droplets grow.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 22,
    "title": "Polarization of scattered light",
-   "prompt": "<p>Unpolarized light is singly scattered and observed near <i>90°</i>.</p><p><b>(a)</b> <b>[3 points]</b> Use the dipole radiation pattern to explain the selected polarization.</p><p><b>(b)</b> <b>[3 points]</b> Predict ideal analyzer intensity versus angle.</p><p><b>(c)</b> <b>[3 points]</b> If analyzer minimum is <i>20%</i> of maximum, calculate degree of linear polarization using <i>(I<sub>max</sub>-I<sub>min</sub>)/(I<sub>max</sub>+I<sub>min</sub>)</i>.</p><p><b>(d)</b> <b>[3 points]</b> Identify two physical causes of incomplete polarization and one test.</p>"
+   "prompt": "<p>Unpolarized light is singly scattered and observed near <i>90°</i>.</p><p><b>(a)</b> <b>[3 points]</b> Use the dipole radiation pattern to explain the selected polarization.</p><p><b>(b)</b> <b>[3 points]</b> Predict ideal analyzer intensity versus angle.</p><p><b>(c)</b> <b>[3 points]</b> If analyzer minimum is <i>20%</i> of maximum, calculate degree of linear polarization using <i>(I<sub>max</sub>-I<sub>min</sub>)/(I<sub>max</sub>+I<sub>min</sub>)</i>.</p><p><b>(d)</b> <b>[3 points]</b> Identify two physical causes of incomplete polarization and one test.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 22,
    "title": "Atmospheric synthesis",
-   "prompt": "<p>Construct a unified explanation of molecular scattering, haze, clouds, blue sky, and red sunset.</p><p><b>(a)</b> <b>[3 points]</b> Contrast Rayleigh, Thomson, and Mie regimes.</p><p><b>(b)</b> <b>[3 points]</b> Explain forward coherence versus off-axis random-phase addition in a gas.</p><p><b>(c)</b> <b>[3 points]</b> Trace energy and color for a high-Sun sideward view and a long sunset direct path.</p><p><b>(d)</b> <b>[3 points]</b> Design observations using wavelength, angle, and polarization to test the model and expose its limitations.</p>"
+   "prompt": "<p>Construct a unified explanation of molecular scattering, haze, clouds, blue sky, and red sunset.</p><p><b>(a)</b> <b>[3 points]</b> Contrast Rayleigh, Thomson, and Mie regimes.</p><p><b>(b)</b> <b>[3 points]</b> Explain forward coherence versus off-axis random-phase addition in a gas.</p><p><b>(c)</b> <b>[3 points]</b> Trace energy and color for a high-Sun sideward view and a long sunset direct path.</p><p><b>(d)</b> <b>[3 points]</b> Design observations using wavelength, angle, and polarization to test the model and expose its limitations.</p>",
+   "section": "5"
   }
  ],
  "reference": "<p>Assume sinusoidal currents and fields, nonrelativistic charges and far-zone observations unless stated otherwise.</p>"
