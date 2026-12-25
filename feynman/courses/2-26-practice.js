@@ -610,25 +610,29 @@ Feynman.add('2-26', 'practice', {
    "id": "FRQ-09",
    "page": 18,
    "title": "Pure magnetic field boost",
-   "prompt": "<p><b>(a) [3 points]</b> Specify a transverse geometry.</p><p><b>(b) [3 points]</b> Calculate transformed fields.</p><p><b>(c) [3 points]</b> Verify invariant sign.</p><p><b>(d) [3 points]</b> State the low-speed motional field.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Specify a transverse geometry.</p><p><b>(b) [3 points]</b> Calculate transformed fields.</p><p><b>(c) [3 points]</b> Verify invariant sign.</p><p><b>(d) [3 points]</b> State the low-speed motional field.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Field tensor construction",
-   "prompt": "<p><b>(a) [3 points]</b> Define <i>F<sup>μν</sup></i>.</p><p><b>(b) [3 points]</b> Prove antisymmetry and count components.</p><p><b>(c) [3 points]</b> Map electric and magnetic entries.</p><p><b>(d) [3 points]</b> State its transformation law.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Define <i>F<sup>μν</sup></i>.</p><p><b>(b) [3 points]</b> Prove antisymmetry and count components.</p><p><b>(c) [3 points]</b> Map electric and magnetic entries.</p><p><b>(d) [3 points]</b> State its transformation law.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Field invariants and pure-field frames",
-   "prompt": "<p><b>(a) [3 points]</b> Derive or state two invariants.</p><p><b>(b) [3 points]</b> Classify an electric-dominated perpendicular field.</p><p><b>(c) [3 points]</b> Classify a magnetic-dominated perpendicular field.</p><p><b>(d) [3 points]</b> Explain the nonzero-dot case.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Derive or state two invariants.</p><p><b>(b) [3 points]</b> Classify an electric-dominated perpendicular field.</p><p><b>(c) [3 points]</b> Classify a magnetic-dominated perpendicular field.</p><p><b>(d) [3 points]</b> Explain the nonzero-dot case.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
    "page": 19,
    "title": "Plane wave under a boost",
-   "prompt": "<p><b>(a) [3 points]</b> State plane-wave field geometry.</p><p><b>(b) [3 points]</b> Compute both invariants.</p><p><b>(c) [3 points]</b> Explain why no rest frame exists.</p><p><b>(d) [3 points]</b> Predict a boost along propagation.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> State plane-wave field geometry.</p><p><b>(b) [3 points]</b> Compute both invariants.</p><p><b>(c) [3 points]</b> Explain why no rest frame exists.</p><p><b>(d) [3 points]</b> Predict a boost along propagation.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-13",
