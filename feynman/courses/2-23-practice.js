@@ -604,37 +604,43 @@ Feynman.add('2-23', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "High-frequency resistor",
-   "prompt": "<p>A nominal resistor is measured from low frequency through a regime where its leads matter.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A nominal resistor <span class=\"fl-inline\">R</span> has lead inductance <span class=\"fl-inline\">L_s</span> in series and a small capacitance <span class=\"fl-inline\">C_p</span> across the assembly.</p><p><b>(a) (3 points)</b> Define the model and the measured quantities.</p><p><b>(b) (3 points)</b> Derive the terminal impedance and its low-frequency limit.</p><p><b>(c) (3 points)</b> When does the inductive contribution become comparable to <span class=\"fl-inline\">R</span> if the shunt is negligible?</p><p><b>(d) (3 points)</b> Shorten the leads and describe an experimental check.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Skin-depth scaling",
-   "prompt": "<p>A good conductor carries a sinusoidal surface current at two frequencies.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>The same thick good conductor carries surface current at angular frequencies <span class=\"fl-inline\">\\omega</span> and <span class=\"fl-inline\">4\\omega</span>. Treat <span class=\"fl-inline\">\\mu</span> and <span class=\"fl-inline\">\\sigma</span> as constant.</p><p><b>(a) (3 points)</b> Explain why the field decays with depth.</p><p><b>(b) (3 points)</b> Derive the skin depth from the field equation.</p><p><b>(c) (3 points)</b> Compare penetration and effective resistance at the two frequencies.</p><p><b>(d) (3 points)</b> Decrease conductivity at fixed frequency. Does deeper penetration imply lower loss for fixed surface current?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Inductor self-resonance",
-   "prompt": "<p>A coil has self-inductance, winding resistance, and interturn capacitance.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A coil has inductance <span class=\"fl-inline\">L</span> and winding resistance <span class=\"fl-inline\">R</span> in series. Its interturn capacitance is represented by a parallel <span class=\"fl-inline\">C_p</span>.</p><p><b>(a) (3 points)</b> Write the terminal admittance.</p><p><b>(b) (3 points)</b> Derive the nonzero frequency at which its imaginary part vanishes.</p><p><b>(c) (3 points)</b> Describe the impedance on each side for a low-loss coil.</p><p><b>(d) (3 points)</b> Explain why adding turns may reduce the useful frequency range.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Capacitor series resonance",
-   "prompt": "<p>A packaged capacitor has capacitance and effective series inductance.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A packaged capacitor has <span class=\"fl-inline\">C=100\\,\\mathrm{nF}</span>, effective series inductance <span class=\"fl-inline\">L_s=10\\,\\mathrm{nH}</span> and a small series resistance <span class=\"fl-inline\">R_s</span>.</p><p><b>(a) (3 points)</b> Set up the series impedance.</p><p><b>(b) (3 points)</b> Find the first self-resonant frequency.</p><p><b>(c) (3 points)</b> Calculate it in hertz and describe the impedance above and below it.</p><p><b>(d) (3 points)</b> Reduce the inductance to <span class=\"fl-inline\">2.5\\,\\mathrm{nH}</span> with <span class=\"fl-inline\">C</span> fixed. Predict the shift.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Fixture de-embedding",
-   "prompt": "<p>The measured impedance includes a test fixture with known open and short responses.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>An impedance fixture adds a series impedance <span class=\"fl-inline\">Z_s</span> followed by a shunt admittance <span class=\"fl-inline\">Y_p</span> across the device terminals. At each frequency its measured open and short responses are <span class=\"fl-inline\">Z_o</span> and <span class=\"fl-inline\">Z_b</span>.</p><p><b>(a) (3 points)</b> Describe the reference planes and assumptions.</p><p><b>(b) (3 points)</b> Use the two calibration responses to solve for the fixture parameters.</p><p><b>(c) (3 points)</b> Recover the device impedance <span class=\"fl-inline\">Z_D</span> from the reading <span class=\"fl-inline\">Z_m</span>.</p><p><b>(d) (3 points)</b> Change the fixture geometry and describe a check on the inferred resonance.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Plate propagation time",
-   "prompt": "<p>A wide capacitor plate has a dimension that is not negligible compared with wavelength.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A capacitor plate has length <span class=\"fl-inline\">\\ell=0.15\\,\\mathrm m</span>. A field disturbance travels across it at <span class=\"fl-inline\">v=2.0\\times10^8\\,\\mathrm{m/s}</span>. The drive frequency is <span class=\"fl-inline\">100\\,\\mathrm{MHz}</span>.</p><p><b>(a) (3 points)</b> Compare the one-way travel time with the period.</p><p><b>(b) (3 points)</b> Derive the propagation phase difference.</p><p><b>(c) (3 points)</b> Estimate the phase and assess the approximation of one plate voltage.</p><p><b>(d) (3 points)</b> Halve the frequency or the length and check the result.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
