@@ -69,24 +69,26 @@ Feynman.add('2-03', 'practice', {
   {
    "id": "MCQ-07",
    "page": 6,
-   "prompt": "<p>Which statement most accurately applies <b>path independence test</b> to a vector field proposed as a gradient?</p>",
+   "prompt": "<p>What test establishes path independence for a vector field proposed as the gradient of a single-valued potential?</p>",
    "choices": [
-    "Path independence requires all relevant closed-loop integrals to vanish; one successful loop is insufficient.",
+    "Every allowed closed loop must have zero circulation. Testing just one loop is insufficient.",
     "One zero loop proves global path independence.",
     "Path-independent integrals change under endpoint-preserving deformation.",
-    "Nonzero curl is required for every non-gradient field at every point."
-   ]
+    "A nongradient field must have nonzero curl at every point."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 6,
-   "prompt": "<p>A student analyzes work compared on two routes and proposes: \"One zero loop proves global path independence.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student gets equal work on two routes between the same endpoints and concludes that work is always path independent. What can be inferred?</p>",
    "choices": [
-    "Accept the proposal because Path-independent integrals change under endpoint-preserving deformation.",
-    "Replace it with Nonzero curl is required for every non-gradient field at every point.",
-    "Use Path independence requires all relevant closed-loop integrals to vanish; one successful loop is insufficient. Therefore, Joining one path to the reverse of the other converts route difference into closed circulation.",
-    "No conclusion is possible even after using <i>∫<sub>C</sub><sub>1</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>-∫<sub>C</sub><sub>2</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>=∮</i> <b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>.</i>"
-   ]
+    "Agreement on two routes establishes path independence for every route.",
+    "The field must have nonzero curl everywhere.",
+    "The two routes give zero circulation around their combined loop. Other loops still need to be considered.",
+    "Even a nonzero difference in work between two allowed paths could never settle the question."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -313,22 +315,24 @@ Feynman.add('2-03', 'practice', {
    "page": 12,
    "prompt": "<p>Which statement most accurately applies <b>piecewise circulation</b> to a rectangular loop in a nonuniform field?</p>",
    "choices": [
-    "Compute each side with its own parameterization and one consistent traversal; corners add no separate term.",
+    "Integrate each side with a consistent traversal. For a smooth field the corners add no separate term.",
     "Use outward normals on the four sides.",
-    "Every side must use increasing (x).",
-    "Corner angles contribute delta-function circulation for every smooth field."
-   ]
+    "Every side must use increasing <span class=\"fl-inline\">x</span>.",
+    "Corner angles add a finite extra circulation even for a smooth bounded field."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>A student analyzes a boundary split into four directed sides and proposes: \"Use outward normals on the four sides.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student plans to compute circulation around a rectangular boundary by dotting the field with the outward normal on each side. Which correction is appropriate?</p>",
    "choices": [
-    "Accept the proposal because Every side must use increasing (x).",
-    "Replace it with Corner angles contribute delta-function circulation for every smooth field.",
-    "No conclusion is possible even after using <i>∮ <sub>C</sub>=Σ<sub>j=1</sub><sup>4</sup>∫<sub>C</sub><sub>j</sub>.</i>",
-    "Use Compute each side with its own parameterization and one consistent traversal; corners add no separate term. Therefore, Endpoint continuity aligns the pieces, while tangent direction changes at corners."
-   ]
+    "Use outward normals and require increasing <span class=\"fl-inline\">x</span> on each side.",
+    "Add a fixed corner term for every turn of the path.",
+    "The four segment integrals are insufficient even after their orientations are fixed.",
+    "Use the tangent on each side, keeping the direction of traversal consistent around the whole rectangle."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
@@ -402,21 +406,23 @@ Feynman.add('2-03', 'practice', {
    "prompt": "<p>Which statement most accurately applies <b>surface independence</b> to two surfaces sharing one boundary?</p>",
    "choices": [
     "Different surface areas guarantee different curl fluxes.",
-    "Surface independence never requires smoothness.",
-    "Curl flux is the same through both surfaces if the vector field is smooth in the swept region and orientations agree.",
+    "Surface independence never requires regularity of the field.",
+    "With a smooth field and consistent orientation, the two curl fluxes equal the same boundary circulation.",
     "The vector field must vanish between the surfaces."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-38",
    "page": 14,
-   "prompt": "<p>A student analyzes a bulging membrane replacing a flat disk and proposes: \"Different surface areas guarantee different curl fluxes.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student replaces a flat disk with a bulging membrane spanning the same rim and predicts a different flux of the curl because the membrane has more area. Which conclusion is justified?</p>",
    "choices": [
-    "Accept the proposal because Surface independence never requires smoothness.",
-    "Use Curl flux is the same through both surfaces if the vector field is smooth in the swept region and orientations agree. Therefore, Both equal one boundary circulation; singularities between surfaces can invalidate the comparison.",
-    "Replace it with The vector field must vanish between the surfaces. ∇ <i>×</i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>=∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub><sub>2</sub></i> ∇ <i>×</i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>.</i>",
-    "No conclusion is possible even after using <i>∫<sub>S</sub><sub>1</sub></i>"
-   ]
+    "The larger surface necessarily has larger flux for the same field.",
+    "With a smooth field and consistent orientation, the flux is unchanged because both surfaces have the same boundary circulation.",
+    "Equal flux would require the vector field to be zero between the two surfaces.",
+    "No comparison is possible until the exact area of the membrane is known."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",

@@ -32,12 +32,22 @@ Feynman.add('2-03', 'answers', {
  "MCQ-07": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Joining one path to the reverse of the other converts route difference into closed circulation.</p><p><b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>-∫<sub>C</sub><sub>2</sub></i></p><p><b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>=∮</i> <b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>.</i></p>"
+  "why": "<p>Choose any two paths <span class=\"fl-inline\">C_1</span> and <span class=\"fl-inline\">C_2</span> from the same starting point to the same endpoint. Following <span class=\"fl-inline\">C_1</span> forward and <span class=\"fl-inline\">C_2</span> backward makes a closed path <span class=\"fl-inline\">C</span>. Reversal changes the sign of the second integral, so</p><span class=\"fl-display\">\\oint_C\\mathbf A\\cdot d\\mathbf r=\\int_{C_1}\\mathbf A\\cdot d\\mathbf r-\\int_{C_2}\\mathbf A\\cdot d\\mathbf r.</span><p>A gradient gives the same potential difference on every route. Conversely, if every such loop gives zero, all route integrals between those endpoints agree.</p>",
+  "other": {
+   "B": "<p>An out-and-back path gives zero for any field because the contributions cancel exactly.</p>",
+   "C": "<p>With endpoints fixed, deformation changes the route while leaving a potential difference unchanged.</p>",
+   "D": "<p>A field can have zero curl in part of the region, or even everywhere in a region with a hole, without being a global gradient.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The proposal is repaired by starting from <i>∫<sub>C</sub><sub>1</sub></i></p><p><b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>-∫<sub>C</sub><sub>2</sub></i></p><p><b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>=∮</i> <b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>.</i> Joining one path to the reverse of the other converts route difference into closed circulation. That chain distinguishes a definition from a convenient picture and preserves the relevant sign, orientation, or units. Its wording is also consistent with the chapter's operational meaning of path independence test and with the dimensions or geometry encoded by <i>∫<sub>C</sub><sub>1</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>-∫<sub>C</sub><sub>2</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>=∮</i> <b><i>A</i></b> <i>· d</i> <b><i>r</i></b> <i>.</i></p>"
+  "why": "<p>One closed loop tests just one pair of routes. For instance, tracing a path out and immediately back produces zero circulation for any continuous field. A single nonzero loop disproves path independence, while establishing it requires a general argument covering all allowed loops.</p>",
+  "other": {
+   "A": "<p>The chosen routes could enclose a region with zero net curl while other routes enclose a nonzero flux.</p>",
+   "B": "<p>Equal work on two paths is compatible with a gradient field whose curl is zero.</p>",
+   "D": "<p>One counterexample is enough to disprove a universal path-independence claim.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "A",
@@ -142,12 +152,22 @@ Feynman.add('2-03', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Endpoint continuity aligns the pieces, while tangent direction changes at corners.</p>"
+  "why": "<p>Divide the rectangle into four directed segments. Choose one traversal and on each side integrate the field component along that side. Each corner occupies zero length, so a bounded field gives no separate contribution there. The returning sides generally have decreasing coordinates.</p>",
+  "other": {
+   "B": "<p>The outward normal selects flux across a side. Circulation selects motion along it.</p>",
+   "C": "<p>The two vertical sides have constant <span class=\"fl-inline\">x</span>, and one horizontal side must be traversed toward decreasing <span class=\"fl-inline\">x</span>.</p>",
+   "D": "<p>A rounded corner contributes at most the maximum field magnitude times its arc length, which tends to zero.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The proposal is repaired by starting from <i>∮ <sub>C</sub>=Σ<sub>j=1</sub><sup>4</sup>∫<sub>C</sub><sub>j</sub>.</i> Endpoint continuity aligns the pieces, while tangent direction changes at corners.</p>"
+  "why": "<p>With <span class=\"fl-inline\">C_j</span> following one another around the boundary, the line integral is additive.</p><span class=\"fl-display\">\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell=\\sum_{j=1}^{4}\\int_{C_j}\\mathbf A\\cdot d\\boldsymbol\\ell.</span><p>An outward normal is used to measure flux. Circulation uses the tangent, with its sign fixed by traversal. As a check, on opposite sides of a rectangle in a constant field the contributions cancel in pairs.</p>",
+  "other": {
+   "A": "<p>This would compute a different quantity and cannot even parameterize the two vertical sides by increasing <span class=\"fl-inline\">x</span>.</p>",
+   "B": "<p>A bounded field integrated over a point contributes zero. The new tangent belongs to the next segment.</p>",
+   "C": "<p>Additivity gives exactly the full line integral when the four pieces cover the path once in order.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "D",
@@ -182,12 +202,22 @@ Feynman.add('2-03', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Both equal one boundary circulation; singularities between surfaces can invalidate the comparison.</p><p>∇ <i>×</i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>.</i></p>"
+  "why": "<p>Give the two surfaces normals that induce the same boundary direction. For a smooth field Stokes’s theorem equates the flux of its curl through either surface to the same line integral. The two areas can be different because the normal component of the curl can vary across them.</p>",
+  "other": {
+   "A": "<p>The integrand is a signed projection that need not stay constant during a deformation.</p>",
+   "B": "<p>A singularity on a proposed surface can invalidate Stokes’s theorem there.</p>",
+   "D": "<p>A smooth nonzero field with a constant curl also gives equal fluxes through surfaces with a common oriented boundary.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The proposal is repaired by starting from <i>∫<sub>S</sub><sub>1</sub></i></p><p>∇ <i>×</i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>=∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub><sub>2</sub></i></p><p>∇ <i>×</i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>.</i> Both equal one boundary circulation; singularities between surfaces can invalidate the comparison. That chain distinguishes a definition from a convenient picture and preserves the relevant sign, orientation, or units. Its wording is also consistent with the chapter's operational meaning of surface independence and with the dimensions or geometry encoded by <i>∫<sub>S</sub><sub>1</sub></i></p><p>∇ <i>×</i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>=∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub><sub>2</sub></i></p><p>∇ <i>×</i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>.</i></p>"
+  "why": "<p>Call the disk <span class=\"fl-inline\">S_1</span> and the membrane <span class=\"fl-inline\">S_2</span>. If the field is smooth on the relevant surfaces and their orientations both give the same traversal of <span class=\"fl-inline\">C</span>, then</p><span class=\"fl-display\">\\begin{aligned}\\int_{S_1}(\\nabla\\times\\mathbf A)\\cdot d\\mathbf S&amp;=\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell\\\\&amp;=\\int_{S_2}(\\nabla\\times\\mathbf A)\\cdot d\\mathbf S.\\end{aligned}</span><p>A larger membrane can have a smaller normal component. Before applying this equality, check that neither surface crosses a singularity of the field.</p>",
+  "other": {
+   "A": "<p>A larger area does not by itself give a larger integral of a signed normal component.</p>",
+   "C": "<p>Stokes’s theorem requires appropriate smoothness on the surfaces. It permits nonzero fields and nonzero curl.</p>",
+   "D": "<p>The common boundary integral determines both fluxes without measuring the new area.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
