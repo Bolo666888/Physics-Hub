@@ -646,37 +646,43 @@ Feynman.add('2-23', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Parallel-plate cavity scale",
-   "prompt": "<p>Two conducting plates with side length comparable to half wavelength support a standing pattern.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>Two parallel plates extend a distance <span class=\"fl-inline\">a</span> along <span class=\"fl-inline\">x</span>. Conducting end walls connect them at <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">x=a</span>. Consider a pattern with electric field across the gap and negligible variation in the other directions.</p><p><b>(a) (3 points)</b> Identify which walls impose electric nodes.</p><p><b>(b) (3 points)</b> Find the lowest standing-wave frequency for wave speed <span class=\"fl-inline\">v</span>.</p><p><b>(c) (3 points)</b> Explain how this pattern differs from a lumped capacitor.</p><p><b>(d) (3 points)</b> Fill the gap uniformly with a nonmagnetic dielectric of relative permittivity four. What changes?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "One-dimensional cavity",
-   "prompt": "<p>A field stands between two perfect conducting planes separated by distance <i>d</i>.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A normally incident wave reflects between two perfectly conducting planes separated by distance <span class=\"fl-inline\">d</span> in vacuum.</p><p><b>(a) (3 points)</b> Superpose opposite traveling waves so the tangential electric field vanishes at the first plane.</p><p><b>(b) (3 points)</b> Apply the condition at the other plane.</p><p><b>(c) (3 points)</b> Determine the allowed angular frequencies and describe the lowest mode.</p><p><b>(d) (3 points)</b> Double <span class=\"fl-inline\">d</span> and compare the same mode index.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Rectangular frequency",
-   "prompt": "<p>A rectangular cavity has dimensions <i>a,b,d</i> and a specified valid mode triple.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A rectangular vacuum cavity has sides <span class=\"fl-inline\">a,b,d</span> and an allowed index triple <span class=\"fl-inline\">(m,n,p)</span>.</p><p><b>(a) (3 points)</b> State the wave-number components selected by the walls.</p><p><b>(b) (3 points)</b> Derive the frequency formula and distinguish hertz from angular frequency.</p><p><b>(c) (3 points)</b> Evaluate the <span class=\"fl-inline\">(1,1,0)</span> mode with electric field along <span class=\"fl-inline\">z</span> for <span class=\"fl-inline\">a=0.30\\,\\mathrm m</span> and <span class=\"fl-inline\">b=0.40\\,\\mathrm m</span>. Use <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span>.</p><p><b>(d) (3 points)</b> Triple every dimension and explain the resulting scaling.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Boundary-condition rejection",
-   "prompt": "<p>A proposed mode has nonzero tangential electric field on a perfect conducting wall.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A candidate field near a perfect conductor at <span class=\"fl-inline\">x=0</span> is <span class=\"fl-inline\">E_y=E_0\\cos(kx)\\cos(\\omega t)</span> in vacuum with <span class=\"fl-inline\">\\omega=ck</span>.</p><p><b>(a) (3 points)</b> State the electric boundary condition.</p><p><b>(b) (3 points)</b> Evaluate the relevant field at the wall.</p><p><b>(c) (3 points)</b> Decide whether the interior wave equation suffices and propose a correction at that wall.</p><p><b>(d) (3 points)</b> Explain whether a normal electric field is also forbidden.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Divergence audit",
-   "prompt": "<p>A guessed vector field satisfies a scalar Helmholtz equation but has nonzero divergence in the empty cavity.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>In a rectangular vacuum cavity let <span class=\"fl-inline\">k_x,k_y,k_z</span> be positive integer multiples of <span class=\"fl-inline\">\\pi</span> divided by their respective side lengths. Try <span class=\"fl-inline\">E_x=A\\cos(k_xx)\\sin(k_yy)\\sin(k_zz)</span> with <span class=\"fl-inline\">E_y=E_z=0</span>.</p><p><b>(a) (3 points)</b> Check the wall and scalar wave conditions.</p><p><b>(b) (3 points)</b> Compute the divergence.</p><p><b>(c) (3 points)</b> Explain whether this field is a valid source-free mode.</p><p><b>(d) (3 points)</b> Try a companion component <span class=\"fl-inline\">E_y=B\\sin(k_xx)\\cos(k_yy)\\sin(k_zz)</span> and find the required <span class=\"fl-inline\">B</span>.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Mode degeneracy",
-   "prompt": "<p>A cubic cavity has two index permutations with the same squared index sum.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>In a perfectly conducting cube of side <span class=\"fl-inline\">a</span>, compare electric fields along <span class=\"fl-inline\">z</span> with indices <span class=\"fl-inline\">(2,1,0)</span> and <span class=\"fl-inline\">(1,2,0)</span>.</p><p><b>(a) (3 points)</b> Describe each spatial pattern.</p><p><b>(b) (3 points)</b> Show that the frequencies agree.</p><p><b>(c) (3 points)</b> Explain how a spatial measurement can distinguish them.</p><p><b>(d) (3 points)</b> Increase the <span class=\"fl-inline\">x</span> dimension only and predict which frequency falls farther.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
