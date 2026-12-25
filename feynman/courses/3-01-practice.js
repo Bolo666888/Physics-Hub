@@ -219,68 +219,74 @@ Feynman.add('3-01', 'practice', {
   {
    "id": "MCQ-19",
    "page": 10,
-   "prompt": "<p>Two unobserved intermediate routes end in one detector click, while a modified apparatus records the route. Which rule changes between the two arrangements?</p>",
+   "prompt": "<p>Two coherent routes lead to the same detector click. A modified apparatus stores orthogonal records of the two routes. How should the unsorted click probabilities be calculated?</p>",
    "choices": [
-    "The First principles of quantum mechanics detector uncovers one pre-existing classical route, so changing the measurement leaves that route and every count unchanged, for the complete recorded event in this run.",
-    "All alternatives in First principles of quantum mechanics are exclusive ordinary events, so their probabilities must be added before any relative phase is retained, under the stated preparation and detector settings.",
-    "Without a route record, add chain amplitudes before squaring; with orthogonal route records, add the resulting route probabilities.",
-    "Add route amplitudes in both arrangements, because ignoring the apparatus display makes a stored route record physically irrelevant."
-   ]
+    "Add the separate probabilities in both arrangements.",
+    "Add the amplitudes and square in both arrangements without including the record.",
+    "Add amplitudes before squaring for the unmarked routes and add probabilities for orthogonal records.",
+    "Multiply the route probabilities when the records are orthogonal."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>A process goes from <i>i</i> through unobserved alternatives <i>j</i> to <i>f</i>. Which relation implements multiplication along a chain and addition across chains?</p>",
+   "prompt": "<p>A process goes from <span class=\"fl-inline\">i</span> through unrecorded alternatives <span class=\"fl-inline\">j</span> to <span class=\"fl-inline\">f</span>. Write <span class=\"fl-inline\">u_j=A(j\\leftarrow i)</span> and <span class=\"fl-inline\">v_j=A(f\\leftarrow j)</span>. Which expression gives the probability for <span class=\"fl-inline\">f</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">P(f)=|A_f|^2</span>, <span class=\"fl-inline\">A_f=\\sum_j A(f\\leftarrow j)A(j\\leftarrow i)</span>",
-    "For First principles of quantum mechanics, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
-    "Treat every relative phase in First principles of quantum mechanics as one unobservable global phase and delete all cross terms from the prediction.",
-    "Replace the prepared First principles of quantum mechanics state by simultaneous sharp classical values for every quantity, regardless of the apparatus."
-   ]
+    "<span class=\"fl-inline\">\\left|\\sum_j v_j u_j\\right|^2</span>",
+    "<span class=\"fl-inline\">\\sum_j|v_j u_j|^2</span>",
+    "<span class=\"fl-inline\">\\left|\\sum_j(v_j+u_j)\\right|^2</span>",
+    "<span class=\"fl-inline\">\\left|\\sum_jv_j\\right|^2\\left|\\sum_j u_j\\right|^2</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Several unrecorded intermediate states connect one preparation to one final event. In what order must the transition amplitudes be combined?</p>",
+   "prompt": "<p>The two unrecorded chains to a selected detector have successive amplitudes <span class=\"fl-inline\">(1/\\sqrt2,1/\\sqrt2)</span> and <span class=\"fl-inline\">(1/\\sqrt2,i/\\sqrt2)</span>. Which procedure gives the detector probability?</p>",
    "choices": [
-    "Decompose a process at an intermediate stage into a complete set of alternatives <i>j</i>, under the stated preparation and detector settings.",
-    "In First principles of quantum mechanics, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Delete the complex conjugate in the First principles of quantum mechanics absolute square so that no two phase signs can cancel.",
-    "Infer the unmeasured First principles of quantum mechanics result from the outcome a different, incompatible apparatus would have recorded."
-   ]
+    "Multiply along each chain, add the products, then take the squared magnitude to obtain <span class=\"fl-inline\">1/2</span>.",
+    "Add the magnitudes of the products and square to obtain <span class=\"fl-inline\">1</span>.",
+    "Multiply all four amplitudes and take the squared magnitude to obtain <span class=\"fl-inline\">1/16</span>.",
+    "Take the ordinary square of the total amplitude to obtain <span class=\"fl-inline\">i/2</span>."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-22",
    "page": 11,
    "prompt": "<p>A slit is narrowed while the incident mean momentum stays fixed. The far-field angular distribution broadens. Which interpretation connects these observations?</p>",
    "choices": [
-    "The The uncertainty principle detector uncovers one pre-existing classical route, so changing the measurement leaves that route and every count unchanged, within the approximation named in the question.",
-    "All alternatives in The uncertainty principle are exclusive ordinary events, so their probabilities must be added before any relative phase is retained, for the complete recorded event in this run.",
-    "Narrower position preparation requires a broader transverse wave-number spectrum, so the far-field momentum and angular distributions broaden.",
-    "Narrowing the position aperture also narrows the transverse-momentum distribution because it supplies more precise values of both quantities."
-   ]
+    "The slit increases the mean forward momentum until every direction is equally likely.",
+    "Narrower position and narrower transverse momentum distributions are both required.",
+    "Tighter transverse localization broadens the range of transverse wave numbers.",
+    "The momentum distribution can broaden only if a second detector measures position."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-23",
    "page": 11,
-   "prompt": "<p>For a normalized state with canonical observables <i>x</i> and <i>p<sub>x</sub></i>, which relation places the exact standard-deviation lower bound?</p>",
+   "prompt": "<p>For a normalized state with finite standard deviations of canonical position <span class=\"fl-inline\">x</span> and momentum <span class=\"fl-inline\">p_x</span>, which is the sharp universal lower bound?</p>",
    "choices": [
-    "<i>Δ x Δ p<sub>x</sub>≥ h/2</i>, because the Planck constant rather than the reduced Planck constant enters the canonical commutator.",
-    "⟨ <i>x</i>⟩⟨ <i>p<sub>x</sub></i>⟩<i>≥</i>ℏ<i>/2</i>, because uncertainty constrains the product of the two mean values.",
-    "<i>Δ x Δ p<sub>x</sub>≥(</i>ℏ<i>)/(2), [x,p<sub>x</sub>]=i</i>ℏ<i>, p<sub>x</sub>=</i>ℏ <i>k<sub>x</sub></i>",
-    "Replace the prepared The uncertainty principle state by simultaneous sharp classical values for every quantity, regardless of the apparatus."
-   ]
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge h</span>",
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar</span>",
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar/2</span>",
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge0</span> with no stronger bound"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-24",
    "page": 11,
    "prompt": "<p>Why must a packet localized to a short interval contain a broad range of wave numbers even before any second measurement is attempted?</p>",
    "choices": [
-    "Fourier localization requires a range of spatial frequencies: a single wave number extends indefinitely, whereas combining many wave numbers can form a narrow packet.",
-    "In The uncertainty principle, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable, under the stated preparation and detector settings.",
-    "Delete the complex conjugate in the The uncertainty principle absolute square so that no two phase signs can cancel, for this experiment's declared coherent alternatives.",
-    "Infer the unmeasured The uncertainty principle result from the outcome a different, incompatible apparatus would have recorded, within the approximation named in the question."
-   ]
+    "Many spatial frequencies are needed to form a narrow envelope.",
+    "One plane wave can be localized by changing its common phase.",
+    "A later momentum measurement sends a disturbance back to the aperture.",
+    "Increasing the mean wave number always narrows the position density."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-25",

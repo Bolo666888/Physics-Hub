@@ -182,32 +182,62 @@ Feynman.add('3-01', 'answers', {
  "MCQ-19": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The record changes the complete final alternatives from indistinguishable to distinguishable, which removes their cross term. In this item, that rule applies to First principles of quantum mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A single available alternative reduces to its absolute-square probability. Two identical phases reinforce, opposite phases cancel, and orthogonal records remove the cross term. Rephasing every amplitude by the same angle changes no probability. For exhaustive outcomes, unitary evolution preserves total probability.</p>"
+  "why": "<p>With coherent routes and no record, the probability is <span class=\"fl-inline\">|a+b|^2</span>. Orthogonal records remove the cross term from the unsorted result, leaving <span class=\"fl-inline\">|a|^2+|b|^2</span>. For route amplitudes <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">-1/2</span>, these predictions are zero and <span class=\"fl-inline\">1/2</span>, respectively.</p>",
+  "other": {
+   "A": "<p>With no distinguishing record the interference term survives and can cancel the separate contributions.</p>",
+   "B": "<p>The two final states include the apparatus records. Orthogonal states cannot be treated as the same final state.</p>",
+   "D": "<p>Multiplication would describe a joint requirement. The recorded routes are alternatives.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Decompose a process at an intermediate stage into a complete set of alternatives <i>j</i>. The amplitude for a particular chain is the product of amplitudes for its successive stages. If no measurement distinguishes the intermediate alternatives, add the chain amplitudes and then square. If a record identifies <i>j</i>, the final event is actually one of several distinct joint events and their probabilities add. These rules reproduce interference, normalization under unitary evolution, and the dependence of a probability question on the entire experimental arrangement. In this item, that rule applies to First principles of quantum mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A single available alternative reduces to its absolute-square probability. Two identical phases reinforce, opposite phases cancel, and orthogonal records remove the cross term. Rephasing every amplitude by the same angle changes no probability. For exhaustive outcomes, unitary evolution preserves total probability.</p>"
+  "why": "<p>Insert a complete intermediate basis. Following one chain from <span class=\"fl-inline\">i</span> to <span class=\"fl-inline\">j</span> and then <span class=\"fl-inline\">j</span> to <span class=\"fl-inline\">f</span> multiplies the two transition amplitudes. Sum these products for the same final event.</p><span class=\"fl-display\">A_f=\\sum_j A(f\\leftarrow j)A(j\\leftarrow i),\\qquad P(f)=|A_f|^2.</span><p>Squaring the whole sum retains interference between different chains.</p>",
+  "other": {
+   "B": "<p>This would be appropriate for distinguishable intermediate records. It omits interference between unrecorded alternatives.</p>",
+   "C": "<p>The two factors are successive transitions along each route. Both must occur for that chain to contribute.</p>",
+   "D": "<p>Separate sums would connect the first stage ending at one state to a second stage beginning at another.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Decompose a process at an intermediate stage into a complete set of alternatives <i>j</i>. The amplitude for a particular chain is the product of amplitudes for its successive stages. If no measurement distinguishes the intermediate alternatives, add the chain amplitudes and then square. If a record identifies <i>j</i>, the final event is actually one of several distinct joint events and their probabilities add. These rules reproduce interference, normalization under unitary evolution, and the dependence of a probability question on the entire experimental arrangement. In this item, that rule applies to First principles of quantum mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>A single available alternative reduces to its absolute-square probability. Two identical phases reinforce, opposite phases cancel, and orthogonal records remove the cross term. Rephasing every amplitude by the same angle changes no probability. For exhaustive outcomes, unitary evolution preserves total probability.</p>"
+  "why": "<p>Pair the amplitudes with matching intermediate labels first. In this example the two chain contributions are <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">i/2</span>, so the total is <span class=\"fl-inline\">(1+i)/2</span>. Multiplying by the conjugate gives</p><span class=\"fl-display\">P=\\frac{(1+i)(1-i)}4=\\frac12.</span><p>The quarter-cycle phase difference makes the cross term zero in this particular case.</p>",
+  "other": {
+   "B": "<p>Adding magnitudes assumes aligned contributions. These two differ in phase by <span class=\"fl-inline\">\\pi/2</span>.</p>",
+   "C": "<p>The experiment does not require transit through both complete chains in succession.</p>",
+   "D": "<p>The ordinary square of a complex number need not be real. A probability requires the absolute square.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 20,
-  "why": "<p>The Fourier-conjugate preparation widths change inversely while the incident mean momentum may remain fixed. In this item, that rule applies to The uncertainty principle because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The product has units of action. A Gaussian minimum-uncertainty packet can attain equality. Narrowing a slit broadens the far-field momentum distribution. The inequality constrains spreads, not mean values; both means can be precisely known for a prepared wave packet.</p>"
+  "why": "<p>For a uniformly illuminated slit of width <span class=\"fl-inline\">a</span>, the first diffraction minimum satisfies <span class=\"fl-inline\">a\\sin\\theta=\\lambda</span>. At fixed incident momentum, <span class=\"fl-inline\">\\lambda=h/p</span> stays fixed. Halving <span class=\"fl-inline\">a</span> doubles <span class=\"fl-inline\">\\sin\\theta</span> for that minimum while it exists. The narrower aperture prepares a broader range of transverse momenta.</p>",
+  "other": {
+   "A": "<p>A changed mean forward momentum is unnecessary. Diffraction follows from the transverse aperture at fixed wavelength.</p>",
+   "B": "<p>Compressing the transverse wave profile broadens its Fourier spectrum.</p>",
+   "D": "<p>The aperture already changes the prepared state. No later position measurement is required to form the diffraction pattern.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Fourier localization requires a range of spatial frequencies: a single wave number extends indefinitely, whereas combining many wave numbers can form a narrow packet. The mathematical inequality follows from the Cauchy-Schwarz inequality applied to the centered state vectors <i>(x-</i>⟨ <i>x</i>⟩<i>)|ψ</i>⟩ and <i>(p<sub>x</sub>-</i>⟨ <i>p<sub>x</sub></i>⟩<i>)|ψ</i>⟩, together with their commutator. In the slit picture, localization to <i>a</i> produces angular diffraction of order <i>λ/a</i>; multiplying <i>Δ x~ a</i> by transverse momentum spread <i>Δ p<sub>x</sub>~ pλ/a</i> gives a scale of order <i>h</i>. Numerical factors depend on the definitions and aperture shape, while the standard-deviation bound is exact. In this item, that rule applies to The uncertainty principle because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The product has units of action. A Gaussian minimum-uncertainty packet can attain equality. Narrowing a slit broadens the far-field momentum distribution. The inequality constrains spreads, not mean values; both means can be precisely known for a prepared wave packet.</p>"
+  "why": "<p>The standard-deviation bound is <span class=\"fl-inline\">\\Delta A\\,\\Delta B\\ge|\\langle[A,B]\\rangle|/2</span>. Insert <span class=\"fl-inline\">[x,p_x]=i\\hbar</span> to get</p><span class=\"fl-display\">\\Delta x\\,\\Delta p_x\\ge\\frac{\\hbar}{2}.</span><p>A minimum-uncertainty Gaussian can attain equality. The bound concerns the spreads of outcomes over repeated preparations.</p>",
+  "other": {
+   "A": "<p>The commutator contains <span class=\"fl-inline\">\\hbar=h/(2\\pi)</span> and the uncertainty inequality introduces a further factor of one half.</p>",
+   "B": "<p>A minimum-uncertainty Gaussian has half this product. This proposed bound is too strong.</p>",
+   "D": "<p>Positivity alone misses the nonzero bound imposed by the canonical commutator.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Fourier localization requires a range of spatial frequencies: a single wave number extends indefinitely, whereas combining many wave numbers can form a narrow packet. The mathematical inequality follows from the Cauchy-Schwarz inequality applied to the centered state vectors <i>(x-</i>⟨ <i>x</i>⟩<i>)|ψ</i>⟩ and <i>(p<sub>x</sub>-</i>⟨ <i>p<sub>x</sub></i>⟩<i>)|ψ</i>⟩, together with their commutator. In the slit picture, localization to <i>a</i> produces angular diffraction of order <i>λ/a</i>; multiplying <i>Δ x~ a</i> by transverse momentum spread <i>Δ p<sub>x</sub>~ pλ/a</i> gives a scale of order <i>h</i>. Numerical factors depend on the definitions and aperture shape, while the standard-deviation bound is exact. In this item, that rule applies to The uncertainty principle because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>The product has units of action. A Gaussian minimum-uncertainty packet can attain equality. Narrowing a slit broadens the far-field momentum distribution. The inequality constrains spreads, not mean values; both means can be precisely known for a prepared wave packet.</p>"
+  "why": "<p>A single wave number has constant magnitude throughout space. Confinement requires many components to cancel outside a short region. For a normalized compression <span class=\"fl-inline\">\\psi_s(x)=\\sqrt{s}\\,\\psi(sx)</span> with <span class=\"fl-inline\">s&gt;1</span>, the Fourier transform becomes</p><span class=\"fl-display\">\\widetilde\\psi_s(k)=s^{-1/2}\\widetilde\\psi(k/s).</span><p>The spatial width shrinks by <span class=\"fl-inline\">s</span> and the wave-number width grows by <span class=\"fl-inline\">s</span>. This is a property of the prepared state.</p>",
+  "other": {
+   "B": "<p>A common phase leaves the magnitude of a plane wave constant everywhere.</p>",
+   "C": "<p>The Fourier relation uses only the initial state and predicts its momentum statistics before any later measurement.</p>",
+   "D": "<p>Multiplying by <span class=\"fl-inline\">e^{ik_0x}</span> moves the mean wave number without changing the spatial probability density.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
