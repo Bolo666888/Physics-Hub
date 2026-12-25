@@ -2,62 +2,62 @@ Feynman.add('2-35', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The outcomes run from minus two to plus two in unit steps, giving <i>2j+1=5</i>.</p>"
+  "why": "<p>For a fixed <span class=\"fl-inline\">j</span>, projections run from <span class=\"fl-inline\">-j</span> to <span class=\"fl-inline\">+j</span> in unit steps. At <span class=\"fl-inline\">j=2</span> the five labels are <span class=\"fl-inline\">-2,-1,0,1,2</span>. Multiply each by <span class=\"fl-inline\">\\hbar</span> for the corresponding measured angular momentum.</p>"
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>A moment aligned with the field has lower energy under the declared sign convention.</p>"
+  "why": "<p>The interaction energy of a permanent magnetic dipole is <span class=\"fl-inline\">U=-\\boldsymbol\\mu\\cdot\\mathbf B</span>. With the field along the chosen <span class=\"fl-inline\">z</span> axis the dot product selects only <span class=\"fl-inline\">\\mu_z</span>. For positive <span class=\"fl-inline\">B</span> a larger positive projection means lower energy.</p>"
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The signed relation contains the particle charge.</p>"
+  "why": "<p>The electron convention gives <span class=\"fl-inline\">\\boldsymbol\\mu_s=-g_s\\mu_B\\mathbf S/\\hbar</span> with <span class=\"fl-inline\">g_s&gt;0</span>. The minus sign traces the negative electron charge. A positive spin projection then corresponds to a negative contribution to the magnetic moment.</p>"
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Force is the spatial derivative of magnetic energy.</p>"
+  "why": "<p>For a beam following a definite moment projection, the potential is <span class=\"fl-inline\">U(z)\\simeq-\\mu_z B_z(z)</span>. Taking its negative derivative gives <span class=\"fl-inline\">F_z=\\mu_z\\partial_z B_z</span>. A uniform field can split energy levels but cannot translate the beam by this mechanism.</p>"
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Internal currents can give a magnetic moment even when total charge is zero.</p>"
+  "why": "<p>The net electric charge of a neutral atom vanishes, so the large ordinary center-of-mass force <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> is suppressed. The atom can still have a magnetic moment from internal electronic or nuclear motion and respond to a field gradient.</p>"
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>There are two possible projections along the analyzer axis.</p>"
+  "why": "<p>For <span class=\"fl-inline\">j=1/2</span>, the two projections <span class=\"fl-inline\">m=\\pm1/2</span> give opposite magnetic forces when <span class=\"fl-inline\">\\mu_z</span> is proportional to <span class=\"fl-inline\">m</span>. An ideal analyzer separates these two possible paths. The input preparation determines their intensities.</p>"
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The first magnet is a spatial state selector.</p>"
+  "why": "<p>The first gradient magnet gives different transverse impulses to different magnetic projections. Slits and a second analyzing region can then convert a change of internal state in the radiofrequency region into a change in detected beam intensity.</p>"
  },
  "MCQ-08": {
   "answer": "D",
   "page": 6,
-  "why": "<p>A quantum of angular frequency <i>ω</i> carries energy ℏ<i>ω</i>.</p>"
+  "why": "<p>A sinusoidal drive can accumulate transition amplitude when its phase tracks the relative phase of the two states. The latter advances at <span class=\"fl-inline\">\\Delta E/\\hbar</span>. Thus <span class=\"fl-inline\">\\hbar\\omega=\\Delta E</span>, or equivalently <span class=\"fl-inline\">hf=\\Delta E</span> for ordinary frequency.</p>"
  },
  "MCQ-09": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Phase matching prevents the torque from averaging away.</p>"
+  "why": "<p>A transverse oscillation can be decomposed into two counter-rotating fields. Near resonance the co-rotating part varies slowly in the frame following the spin, allowing successive torques or transition amplitudes to build coherently. The counter-rotating contribution largely averages out for a weak drive.</p>"
  },
  "MCQ-10": {
   "answer": "D",
   "page": 7,
-  "why": "<p>A transverse magnetic interaction supplies one unit of angular-momentum projection.</p>"
+  "why": "<p>A linear transverse magnetic drive couples through <span class=\"fl-inline\">J_x</span> or <span class=\"fl-inline\">J_y</span>. Each is a combination of <span class=\"fl-inline\">J_+</span> and <span class=\"fl-inline\">J_-</span>. These operators change <span class=\"fl-inline\">m</span> by one, giving <span class=\"fl-inline\">\\Delta m=\\pm1</span> for a single magnetic-dipole transition within the multiplet.</p>"
  },
  "MCQ-11": {
   "answer": "A",
   "page": 8,
-  "why": "<p>It is the vector density of microscopic moments.</p>"
+  "why": "<p>A sample containing moments <span class=\"fl-inline\">\\boldsymbol\\mu_a</span> in volume <span class=\"fl-inline\">V</span> has <span class=\"fl-inline\">\\mathbf M=\\sum_a\\boldsymbol\\mu_a/V</span>. Since a moment has units <span class=\"fl-inline\">\\mathrm{A\\,m^2}</span>, magnetization has units <span class=\"fl-inline\">\\mathrm{A/m}</span>. Opposite projections can cancel in the vector sum.</p>"
  },
  "MCQ-12": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The normalized two-state Boltzmann difference is a hyperbolic tangent.</p>"
+  "why": "<p>Let the two moment projections be <span class=\"fl-inline\">+\\mu</span> and <span class=\"fl-inline\">-\\mu</span> with energies <span class=\"fl-inline\">-\\mu B</span> and <span class=\"fl-inline\">+\\mu B</span>. For <span class=\"fl-inline\">x=\\mu B/(k_BT)</span> the weights are <span class=\"fl-inline\">e^x</span> and <span class=\"fl-inline\">e^{-x}</span>. Their normalized difference gives</p><span class=\"fl-display\">\\frac M{N\\mu}=\\frac{e^x-e^{-x}}{e^x+e^{-x}}=\\tanh x .</span>"
  },
  "MCQ-13": {
   "answer": "D",
@@ -127,62 +127,62 @@ Feynman.add('2-35', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The outcomes run from minus two to plus two in unit steps, giving <i>2j+1=5</i>. In the changed situation, Six projections exist.</p>"
+  "why": "<p>The range <span class=\"fl-inline\">-5/2</span> to <span class=\"fl-inline\">+5/2</span> contains five unit intervals. Including the starting value gives six labels, namely <span class=\"fl-inline\">\\pm1/2,\\pm3/2,\\pm5/2</span>. There is no zero projection for this half-integer case.</p>"
  },
  "MCQ-27": {
   "answer": "C",
   "page": 16,
-  "why": "<p>A moment aligned with the field has lower energy under the declared sign convention. In the changed situation, The ordering of signed moment projections reverses.</p>"
+  "why": "<p>The shifts are <span class=\"fl-inline\">-\\mu_z B</span>. At fixed labels every shift changes sign when <span class=\"fl-inline\">B</span> changes sign. The lowest becomes the highest and vice versa. Spacing magnitudes remain fixed for an unchanged field magnitude.</p>"
  },
  "MCQ-28": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The signed relation contains the particle charge. In the changed situation, Its magnetic moment is parallel to its angular momentum.</p>"
+  "why": "<p>All factors multiplying <span class=\"fl-inline\">\\mathbf J</span> are positive, so <span class=\"fl-inline\">\\boldsymbol\\mu</span> has the same direction. Reversing the charge while keeping the same positive dimensionless coupling would reverse this relation.</p>"
  },
  "MCQ-29": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Force is the spatial derivative of magnetic energy. In the changed situation, The deflection associated with each fixed <i>μ<sub>z</sub></i> changes sign.</p>"
+  "why": "<p>In <span class=\"fl-inline\">F_z=\\mu_z\\partial_zB_z</span>, changing only the gradient changes the sign of the force. For the same beam speed and flight path the deflections mirror across the undeflected position. A zero projection would remain undeflected.</p>"
  },
  "MCQ-30": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Internal currents can give a magnetic moment even when total charge is zero. In the changed situation, One must separate ordinary charge-dependent Lorentz deflection from the moment-gradient force.</p>"
+  "why": "<p>Ions have a net charge and can curve in a spatially uniform magnetic field. This beam bending scales with charge, velocity and field. A measurement would need to distinguish that contribution from the much smaller force set by the magnetic moment and gradient.</p>"
  },
  "MCQ-31": {
   "answer": "C",
   "page": 19,
-  "why": "<p>There are two possible projections along the analyzer axis. In the changed situation, Three components are expected.</p>"
+  "why": "<p>The allowed labels <span class=\"fl-inline\">m=-1,0,1</span> give three different forces proportional to the projection. The zero state follows the undeflected center trajectory, with two displaced components on either side.</p>"
  },
  "MCQ-32": {
   "answer": "D",
   "page": 19,
-  "why": "<p>The first magnet is a spatial state selector. In the changed situation, State-dependent spatial selection is lost.</p>"
+  "why": "<p>With <span class=\"fl-inline\">\\partial_z B_z=0</span> there is no state-dependent transverse kick <span class=\"fl-inline\">\\mu_z\\partial_z B_z</span>. Distinct states can still have different energies in a uniform field, but the first magnet no longer separates their trajectories for selection.</p>"
  },
  "MCQ-33": {
   "answer": "B",
   "page": 20,
-  "why": "<p>A quantum of angular frequency <i>ω</i> carries energy ℏ<i>ω</i>. In the changed situation, The resonance frequency doubles.</p>"
+  "why": "<p>The gap between adjacent projection states is proportional to <span class=\"fl-inline\">|B|</span>. Dividing the gap by <span class=\"fl-inline\">\\hbar</span> gives the resonant angular frequency. Doubling the bias field therefore doubles both angular and ordinary resonance frequencies.</p>"
  },
  "MCQ-34": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Phase matching prevents the torque from averaging away. In the changed situation, It strongly reduces the transition probability.</p>"
+  "why": "<p>The relative phase slips rapidly. Contributions to the transition amplitude from different times cancel. In the rotating-wave model a drive of strength <span class=\"fl-inline\">\\Omega_1</span> detuned by <span class=\"fl-inline\">\\Delta</span> has a maximum transfer fraction <span class=\"fl-inline\">\\Omega_1^2/(\\Omega_1^2+\\Delta^2)</span>.</p>"
  },
  "MCQ-35": {
   "answer": "B",
   "page": 21,
-  "why": "<p>A transverse magnetic interaction supplies one unit of angular-momentum projection. In the changed situation, Additional interactions, mixing, or higher-order driving can relax the simple rule.</p>"
+  "why": "<p>If an interaction mixes the projection basis, the actual levels can contain components linked by an allowed matrix element. Multiple interactions with a strong drive can also connect states through intermediate projections. These effects change the assumptions of the original rule.</p>"
  },
  "MCQ-36": {
   "answer": "A",
   "page": 22,
-  "why": "<p>It is the vector density of microscopic moments. In the changed situation, The saturation magnetization doubles.</p>"
+  "why": "<p>The total moment is unchanged while the denominator of <span class=\"fl-inline\">\\mathbf M=\\boldsymbol\\mu_{\\rm total}/V</span> halves. Magnetization doubles. Equivalently the moment number density has doubled.</p>"
  },
  "MCQ-37": {
   "answer": "D",
   "page": 22,
-  "why": "<p>The normalized two-state Boltzmann difference is a hyperbolic tangent. In the changed situation, <i>M/(Nμ)</i> approaches one.</p>"
+  "why": "<p>The upper state has population smaller by the factor <span class=\"fl-inline\">e^{-2\\mu B/(k_BT)}</span>. As this ratio vanishes nearly every moment contributes <span class=\"fl-inline\">+\\mu</span>. The normalized magnetization saturates at one.</p>"
  },
  "MCQ-38": {
   "answer": "C",

@@ -9,7 +9,8 @@ Feynman.add('2-35', 'practice', {
     "Four.",
     "Continuously many.",
     "Five."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('2-35', 'practice', {
     "<i>U=+μ<sub>z</sub>B</i>.",
     "<i>U=-μ<sub>z</sub>/B</i>.",
     "<i>U=μ<sub>z</sub>B<sup>2</sup></i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,18 +33,20 @@ Feynman.add('2-35', 'practice', {
     "Magnetic moments are always perpendicular to spin.",
     "The electron charge is negative in the gyromagnetic ratio.",
     "The field gradient changes the electron charge."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Which field property produces Stern-Gerlach translation?</p>",
+   "prompt": "<p>In a Stern–Gerlach beam with local quantization axis near <span class=\"fl-inline\">z</span> and fixed <span class=\"fl-inline\">\\mu_z\\ne0</span>, which feature of the field produces deflection along <span class=\"fl-inline\">z</span>?</p>",
    "choices": [
     "A large uniform <i>B<sub>z</sub></i> only.",
     "A time-independent field only.",
     "A nonzero <i>∂ B<sub>z</sub>/∂ z</i>.",
     "A field parallel to beam velocity only."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -53,18 +57,20 @@ Feynman.add('2-35', 'practice', {
     "Neutral atoms have no magnetic moments.",
     "Neutral atoms ignore field gradients.",
     "Neutrality makes every atom spin one-half."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A <i>j=1/2</i> beam in an ideal Stern-Gerlach analyzer produces what primary pattern?</p>",
+   "prompt": "<p>An unpolarized <span class=\"fl-inline\">j=1/2</span> beam with nonzero magnetic coupling passes through an ideal resolved Stern–Gerlach analyzer. What primary pattern is expected?</p>",
    "choices": [
     "One undeflected component only.",
     "Two separated components.",
     "Three components.",
     "A continuous classical smear."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,18 +81,20 @@ Feynman.add('2-35', 'practice', {
     "It supplies the resonant radiofrequency energy.",
     "It creates a perfectly uniform bias field.",
     "It measures temperature through Curie's law."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>The Rabi resonance condition is</p>",
+   "prompt": "<p>Which relation gives the Rabi molecular-beam resonance condition for two states separated by energy <span class=\"fl-inline\">\\Delta E&gt;0</span> and a weak drive of angular frequency <span class=\"fl-inline\">\\omega</span>?</p>",
    "choices": [
     "<i>ω=Δ E</i>ℏ.",
     "ℏ<i>/ω=Δ E</i>.",
     "<i>ω=0</i> for every field.",
     "ℏ<i>ω=Δ E</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,40 +105,44 @@ Feynman.add('2-35', 'practice', {
     "It creates a static force gradient only.",
     "Its resonant rotating component exerts a cumulative torque and drives transitions.",
     "Every drive frequency has equal effect."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>For the simplest magnetic-dipole drive, the dominant Zeeman selection rule connects</p>",
+   "prompt": "<p>Within one Zeeman multiplet, which projections does the simplest weak transverse magnetic-dipole drive connect in first order?</p>",
    "choices": [
     "Only states separated by two projections.",
     "All projections with equal probability.",
     "No distinct projections.",
     "Adjacent magnetic projections."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Magnetization <i>M</i> is</p>",
+   "prompt": "<p>Which physical quantity is the magnetization <span class=\"fl-inline\">\\mathbf M</span> of a material?</p>",
    "choices": [
     "Magnetic dipole moment per unit volume.",
     "Magnetic flux per unit current.",
     "Energy per atom.",
     "Force per unit field gradient."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>For independent spin-half moments, the exact normalized magnetization is</p>",
+   "prompt": "<p>Independent spin-half moments of density <span class=\"fl-inline\">N</span> have field projections <span class=\"fl-inline\">\\pm\\mu</span> and are in thermal equilibrium at <span class=\"fl-inline\">T</span>. What is their exact magnetization divided by <span class=\"fl-inline\">N\\mu</span>?</p>",
    "choices": [
     "<i>M/(Nμ)=tanh(μ B/k<sub>B</sub>T)</i>.",
     "<i>M/(Nμ)=μ B/k<sub>B</sub>T</i> at every field.",
     "<i>M/(Nμ)=</i><span class=\"fl-inline\">e^{\\mu B/(k_B T)}</span>.",
     "<i>M/(Nμ)=T/B</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>If the system instead has <i>j=5/2</i>, how many projections exist?</p>",
+   "prompt": "<p>How many possible projections of <span class=\"fl-inline\">J_z</span> exist in one <span class=\"fl-inline\">j=5/2</span> multiplet?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Five projections exist.",
     "Six projections exist.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Seven projections exist.",
+    "Only two projections exist, one for each sign."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>What happens to the energy ordering when <i>B</i> is reversed?</p>",
+   "prompt": "<p>For a set of distinct moment projections <span class=\"fl-inline\">\\mu_z</span> in a linear Zeeman field, what happens to the ordering of their energies when the field reverses along the same laboratory axis?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Only the gap magnitudes change and the order stays fixed.",
+    "All states become degenerate and remain so after reversal.",
     "The ordering of signed moment projections reverses.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The ordering is independent of field direction even with fixed projection labels."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>For a positively charged particle with positive <i>g</i>, what changes?</p>",
+   "prompt": "<p>Under <span class=\"fl-inline\">\\boldsymbol\\mu=gq\\mathbf J/(2m)</span>, what is the relative orientation of moment and angular momentum for <span class=\"fl-inline\">q&gt;0</span> and <span class=\"fl-inline\">g&gt;0</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Its moment must be antiparallel to its angular momentum.",
     "Its magnetic moment is parallel to its angular momentum.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Its moment must be perpendicular to its angular momentum.",
+    "The moment vanishes for every positive charge."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What happens when the gradient changes sign?</p>",
+   "prompt": "<p>In a Stern–Gerlach analyzer the signed gradient <span class=\"fl-inline\">\\partial_z B_z</span> is reversed at the same magnitude while each state retains its <span class=\"fl-inline\">\\mu_z</span> label. What happens to the deflections?</p>",
    "choices": [
     "The deflection associated with each fixed <i>μ<sub>z</sub></i> changes sign.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "All initially separated beams collapse into one because the gradient is negative.",
+    "The deflections stay fixed because only the magnitude of the gradient matters.",
+    "Each deflection doubles while keeping the same sign."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>If ions were used, what additional control would be essential?</p>",
+   "prompt": "<p>If a Stern–Gerlach-type measurement used an ion beam, what additional effect would have to be accounted for?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The ion's net charge guarantees its magnetic moment vanishes.",
+    "The gradient must be removed entirely so the moment force is isolated.",
     "One must separate ordinary charge-dependent Lorentz deflection from the moment-gradient force.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only the nuclear mass matters once the particle is ionized."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>What pattern is expected for <i>j=1</i> with resolved projections?</p>",
+   "prompt": "<p>An unpolarized <span class=\"fl-inline\">j=1</span> beam with moment proportional to <span class=\"fl-inline\">\\mathbf J</span> enters an ideal resolved Stern–Gerlach analyzer. What pattern is expected?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "One central component only.",
+    "Two components with no central component.",
     "Three components are expected.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Four equally spaced components."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>If its gradient is removed, what key capability is lost?</p>",
+   "prompt": "<p>In a Rabi molecular-beam apparatus, which function of the first magnet is lost if its field gradient is reduced to zero?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "All Zeeman energies in the separate uniform bias region disappear.",
+    "The oscillating field can no longer transfer energy to any magnetic moment.",
+    "The mechanical collimating slits cease to constrain the beam direction.",
     "State-dependent spatial selection is lost."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>If the bias field doubles in the linear Zeeman regime, what happens to resonance frequency?</p>",
+   "prompt": "<p>In the linear Zeeman regime with no zero-field splitting, what happens to the resonance frequency if the bias field magnitude doubles?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It stays fixed because the drive amplitude is unchanged.",
     "The resonance frequency doubles.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It halves because the precession period doubles.",
+    "It quadruples because the field energy density is quadratic."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>What does large detuning do in the weak-drive limit?</p>",
+   "prompt": "<p>What is the effect of large frequency detuning on a weak, long, monochromatic magnetic-resonance drive compared with resonant excitation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Detuning increases the maximum population transfer toward unity.",
+    "Detuning removes the original energy gap between the two stationary states.",
+    "Only the sign of the detected beam changes, with no effect on transition probability.",
     "It strongly reduces the transition probability."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>What feature might allow otherwise forbidden transitions?</p>",
+   "prompt": "<p>What could enable transitions that would be forbidden by the simple first-order <span class=\"fl-inline\">\\Delta m=\\pm1</span> rule for pure projection states?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Higher beam intensity with unchanged single-particle Hamiltonian and weak drive.",
     "Additional interactions, mixing, or higher-order driving can relax the simple rule.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A different unit for reporting the same field strength.",
+    "A larger detector placed downstream while the internal states remain unchanged."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>If the same moments occupy half the volume, what happens to saturation <i>M</i>?</p>",
+   "prompt": "<p>If the same collection of fully aligned moments occupies half its original volume without changing any individual moment, what happens to the saturation magnetization?</p>",
    "choices": [
     "The saturation magnetization doubles.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The saturation magnetization halves.",
+    "It remains constant because the total magnetic moment is fixed.",
+    "It quadruples because both charge and current double."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What is the large-field low-temperature limit?</p>",
+   "prompt": "<p>At large positive <span class=\"fl-inline\">\\mu B/(k_BT)</span>, what is the limiting value of <span class=\"fl-inline\">M/(N\\mu)</span> for independent spin-half moments?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It diverges like <span class=\"fl-inline\">\\mu B/(k_BT)</span>.",
+    "It approaches zero because there are two states.",
+    "It approaches one half because the spin is one half.",
     "<i>M/(Nμ)</i> approaches one."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
