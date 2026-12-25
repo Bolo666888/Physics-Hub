@@ -604,19 +604,22 @@ Feynman.add('3-08', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Ordered complex amplitude",
-   "prompt": "<p>Two normalized states have a nonreal overlap <i>z=</i>⟨<i>φ|ψ</i>⟩.</p><p><b>(a) (3 points)</b> Label <i>|ψ</i>⟩ as the preparation and <i>|φ</i>⟩ as the tested outcome, then define the ordered amplitude and its normalization assumptions.</p><p><b>(b) (3 points)</b> Expand both ordered inner products in components and show which one is conjugated.</p><p><b>(c) (3 points)</b> Square both ordered amplitudes, compare the probabilities, and explain where the nonreal phase can still matter in a larger coherent product.</p><p><b>(d) (3 points)</b> Rephase <i>|ψ</i>⟩ and <i>|φ</i>⟩ independently and track the open amplitude, its modulus, and a closed three-state product.</p>"
+   "prompt": "<p>Two normalized states have a nonreal overlap <i>z=</i>⟨<i>φ|ψ</i>⟩.</p><p><b>(a) (3 points)</b> Label <i>|ψ</i>⟩ as the preparation and <i>|φ</i>⟩ as the tested outcome, then define the ordered amplitude and its normalization assumptions.</p><p><b>(b) (3 points)</b> Expand both ordered inner products in components and show which one is conjugated.</p><p><b>(c) (3 points)</b> Square both ordered amplitudes, compare the probabilities, and explain where the nonreal phase can still matter in a larger coherent product.</p><p><b>(d) (3 points)</b> Rephase <i>|ψ</i>⟩ and <i>|φ</i>⟩ independently and track the open amplitude, its modulus, and a closed three-state product.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Normalization and ray equivalence",
-   "prompt": "<p>A qubit is written as <i>(1,i)<sup>T</sup></i> before normalization.</p><p><b>(a) (3 points)</b> In the declared orthonormal basis, distinguish the column <i>(1,i)<sup>T</sup></i>, its normalized ket, its bra, and the physical ray.</p><p><b>(b) (3 points)</b> Normalize the column with its Hermitian norm and construct the corresponding bra.</p><p><b>(c) (3 points)</b> Calculate both basis probabilities and prove that multiplication of the whole ket by <i>e<sup>iχ</sup></i> leaves them unchanged.</p><p><b>(d) (3 points)</b> Change only the second component's phase and identify a transverse basis whose probabilities reveal the change.</p>"
+   "prompt": "<p>A qubit is written as <i>(1,i)<sup>T</sup></i> before normalization.</p><p><b>(a) (3 points)</b> In the declared orthonormal basis, distinguish the column <i>(1,i)<sup>T</sup></i>, its normalized ket, its bra, and the physical ray.</p><p><b>(b) (3 points)</b> Normalize the column with its Hermitian norm and construct the corresponding bra.</p><p><b>(c) (3 points)</b> Calculate both basis probabilities and prove that multiplication of the whole ket by <i>e<sup>iχ</sup></i> leaves them unchanged.</p><p><b>(d) (3 points)</b> Change only the second component's phase and identify a transverse basis whose probabilities reveal the change.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Completeness derivation",
-   "prompt": "<p>An unknown ket is described in a complete orthonormal basis <i>|i</i>⟩.</p><p><b>(a) (3 points)</b> Write the orthonormality and completeness relations and define <i>C<sub>i</sub>=</i>⟨ <i>i|ψ</i>⟩.</p><p><b>(b) (3 points)</b> Insert the identity and derive the reconstruction formula term by term.</p><p><b>(c) (3 points)</b> Take the reconstructed ket's norm and derive the exhaustive probability sum, including a positivity check.</p><p><b>(d) (3 points)</b> Remove one basis projector and express the missing probability in terms of the omitted component.</p>"
+   "prompt": "<p>An unknown ket is described in a complete orthonormal basis <i>|i</i>⟩.</p><p><b>(a) (3 points)</b> Write the orthonormality and completeness relations and define <i>C<sub>i</sub>=</i>⟨ <i>i|ψ</i>⟩.</p><p><b>(b) (3 points)</b> Insert the identity and derive the reconstruction formula term by term.</p><p><b>(c) (3 points)</b> Take the reconstructed ket's norm and derive the exhaustive probability sum, including a positivity check.</p><p><b>(d) (3 points)</b> Remove one basis projector and express the missing probability in terms of the omitted component.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
