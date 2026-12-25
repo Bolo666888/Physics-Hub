@@ -32,7 +32,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-04": {
   "answer": "D",
   "page": 3,
-  "why": "<p><i>mean(K)=(1)/(4)mω<sup>2</sup>x<sub>0</sub><sup>2</sup></i> and <i>mean(U)=(1)/(4)mω<sub>0</sub><sup>2</sup>x<sub>0</sub><sup>2</sup></i>, so their sum is <i>(1)/(4)m(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)x<sub>0</sub><sup>2</sup></i>.</p><p>Off resonance, <i>mean(K)/mean(U)=ω<sup>2</sup>/ω<sub>0</sub><sup>2</sup></i>; equal average kinetic and spring energies are therefore not a general driven-state rule.</p>",
+  "why": "<p><span class=\"fl-inline\">\\langle K\\rangle=\\tfrac14m\\omega^2x_0^2</span> and <span class=\"fl-inline\">\\langle U\\rangle=\\tfrac14m\\omega_0^2x_0^2</span>, so their sum is <span class=\"fl-inline\">\\tfrac14m(\\omega^2+\\omega_0^2)x_0^2</span>.</p><p>Off resonance, <i>mean(K)/mean(U)=ω<sup>2</sup>/ω<sub>0</sub><sup>2</sup></i>; equal average kinetic and spring energies are therefore not a general driven-state rule.</p>",
   "other": {
    "A": "<p>It equals the maximum spring energy and ignores the time average as well as the kinetic contribution.</p>",
    "B": "<p>It equals the maximum kinetic energy and ignores the time average as well as the spring contribution.</p>",

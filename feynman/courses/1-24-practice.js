@@ -7,8 +7,8 @@ Feynman.add('1-24', 'practice', {
    "choices": [
     "<i>|Â|<sup>2</sup></i>",
     "<i>0</i>",
-    "<i>(1)/(2)|Â|<sup>2</sup></i>",
-    "<i>(1)/(4)|Â|<sup>2</sup></i>"
+    "<span class=\"fl-inline\">\\tfrac12|\\hat A|^2</span>",
+    "<span class=\"fl-inline\">\\tfrac14|\\hat A|^2</span>"
    ]
   },
   {
@@ -27,9 +27,9 @@ Feynman.add('1-24', 'practice', {
    "page": 5,
    "prompt": "<p>For the steady motion <i>x=x<sub>0</sub>cos(ω t-φ)</i> of an oscillator with viscous force <span class=\"fl-inline\">-c\\dot x</span>, what average power is dissipated?</p>",
    "choices": [
-    "<i>(1)/(2)cω<sup>2</sup>x<sub>0</sub><sup>2</sup></i>",
+    "<span class=\"fl-inline\">\\tfrac12 c\\omega^2x_0^2</span>",
     "<i>cω x<sub>0</sub></i>",
-    "<i>(1)/(2)cx<sub>0</sub><sup>2</sup></i>",
+    "<span class=\"fl-inline\">\\tfrac12 cx_0^2</span>",
     "<i>cω<sup>2</sup>x<sub>0</sub><sup>2</sup></i>"
    ]
   },
@@ -38,10 +38,10 @@ Feynman.add('1-24', 'practice', {
    "page": 5,
    "prompt": "<p>For that same steady driven motion, what is the cycle-average mechanical energy stored in the mass and spring?</p>",
    "choices": [
-    "<i>(1)/(2)mω<sub>0</sub><sup>2</sup>x<sub>0</sub> <sup>2</sup></i>",
-    "<i>(1)/(2)mω<sup>2</sup>x<sub>0</sub><sup>2</sup></i>",
-    "<i>(1)/(2)m(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)x<sub>0</sub><sup>2</sup></i>",
-    "<i>(1)/(4)m(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)x<sub>0</sub><sup>2</sup></i>"
+    "<span class=\"fl-inline\">\\tfrac12 m\\omega_0^2x_0^2</span>",
+    "<span class=\"fl-inline\">\\tfrac12m\\omega^2x_0^2</span>",
+    "<span class=\"fl-inline\">\\tfrac12m(\\omega^2+\\omega_0^2)x_0^2</span>",
+    "<span class=\"fl-inline\">\\tfrac14m(\\omega^2+\\omega_0^2)x_0^2</span>"
    ]
   },
   {

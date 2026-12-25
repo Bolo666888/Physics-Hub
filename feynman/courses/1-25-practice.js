@@ -72,7 +72,7 @@ Feynman.add('1-25', 'practice', {
    "prompt": "<p>A particular solution of <span class=\"fl-inline\">\\ddot x+9x=8\\cos t</span> is</p>",
    "choices": [
     "<i>8cos t</i>.",
-    "<i>(8)/(9)cos t</i>.",
+    "<span class=\"fl-inline\">\\tfrac89\\cos t</span>.",
     "<i>cos t</i>.",
     "<i>-cos t</i>."
    ]
