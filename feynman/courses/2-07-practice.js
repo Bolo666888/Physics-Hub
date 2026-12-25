@@ -695,7 +695,8 @@ Feynman.add('2-07', 'practice', {
    "id": "FRQ-14",
    "page": 19,
    "title": "Colloid stability experiment",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the electrostatic reason like-charged colloids can remain separated.</p><p><b>(b) (3 points)</b> Predict the effect of increasing monovalent salt concentration by a factor of <i>36</i> at fixed temperature.</p><p><b>(c) (3 points)</b> Design measurements that test whether aggregation correlates with screening length.</p><p><b>(d) (3 points)</b> Identify confounding physics beyond the Debye model.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the electrostatic reason like-charged colloids can remain separated.</p><p><b>(b) (3 points)</b> Predict the effect of increasing monovalent salt concentration by a factor of <i>36</i> at fixed temperature.</p><p><b>(c) (3 points)</b> Design measurements that test whether aggregation correlates with screening length.</p><p><b>(d) (3 points)</b> Identify confounding physics beyond the Debye model.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
