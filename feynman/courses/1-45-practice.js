@@ -660,19 +660,22 @@ Feynman.add('1-45', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Coexistence isotherm",
-   "prompt": "<p><b>(a) (3 points)</b> Sketch and label the liquid, liquid-vapor coexistence, and vapor regions on a subcritical pressure-volume isotherm.</p><p><b>(b) (3 points)</b> Explain what changes along the flat segment.</p><p><b>(c) (3 points)</b> Describe how a nearby isotherm and two adiabats create the narrow phase-change Carnot cycle.</p><p><b>(d) (3 points)</b> State two assumptions required for the equilibrium plateau to be observed.</p>"
+   "prompt": "<p>Consider a pure fluid between its triple and critical temperatures.</p><p><b>(a) (3 points)</b> Sketch a pressure–volume isotherm and label the liquid, liquid–vapor coexistence and vapor regions.</p><p><b>(b) (3 points)</b> Explain what changes along the flat segment.</p><p><b>(c) (3 points)</b> Describe how a nearby isotherm and two adiabats create the narrow phase-change Carnot cycle.</p><p><b>(d) (3 points)</b> State two assumptions needed to observe the equilibrium plateau.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Clausius-Clapeyron derivation and calculation",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <i>dP/dT=L/[T(V<sub>G</sub>-V<sub>L</sub>)]</i> by comparing Carnot work with loop area.</p><p><b>(b) (3 points)</b> Use <i>L=40.0 kJ mol<sup>−1</sup></i>, <i>T=360 K</i>, and <i>V<sub>G</sub>-V<sub>L</sub>=0.0250 m<sup>3</sup> mol<sup>−1</sup></i> to find the slope.</p><p><b>(c) (3 points)</b> Interpret the sign and units.</p><p><b>(d) (3 points)</b> Explain why the local equation is more general than the integrated ideal-vapor formula.</p>"
+   "prompt": "<p>One mole vaporizes reversibly at <span class=\"fl-inline\">T</span> on the upper leg of a narrow Carnot cycle.</p><p><b>(a) (3 points)</b> Derive the local coexistence slope by comparing the work from efficiency with the loop area.</p><p><b>(b) (3 points)</b> Evaluate it at <span class=\"fl-inline\">L=40.0\\,\\mathrm{kJ/mol}</span>, <span class=\"fl-inline\">T=360\\,\\mathrm K</span> and <span class=\"fl-inline\">V_G-V_L=0.0250\\,\\mathrm{m^3/mol}</span>.</p><p><b>(c) (3 points)</b> Interpret the sign and units.</p><p><b>(d) (3 points)</b> Explain why this equation is more general than the integrated ideal-vapor formula.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Integrated vapor-pressure law",
-   "prompt": "<p><b>(a) (3 points)</b> Starting from Clapeyron, derive <i>dln P/dT=L/(RT<sup>2</sup>)</i> under the ideal-vapor approximation.</p><p><b>(b) (3 points)</b> Integrate between two temperatures for constant <i>L</i>.</p><p><b>(c) (3 points)</b> For <i>P<sub>1</sub>=15.0 kPa</i> at <i>320 K</i> and <i>L=32.0 kJ mol<sup>−1</sup></i>, estimate <i>P<sub>2</sub></i> at <i>340 K</i>.</p><p><b>(d) (3 points)</b> List three reasons real data may curve on a plot of <i>ln P</i> versus <i>1/T</i>.</p>"
+   "prompt": "<p>A liquid has saturation pressure <span class=\"fl-inline\">P_1=15.0\\,\\mathrm{kPa}</span> at <span class=\"fl-inline\">T_1=320\\,\\mathrm K</span> and molar vaporization heat <span class=\"fl-inline\">L=32.0\\,\\mathrm{kJ/mol}</span>.</p><p><b>(a) (3 points)</b> Starting from Clapeyron, derive the logarithmic pressure slope for ideal vapor and negligible liquid volume.</p><p><b>(b) (3 points)</b> Integrate between two temperatures for constant <span class=\"fl-inline\">L</span>.</p><p><b>(c) (3 points)</b> Estimate <span class=\"fl-inline\">P_2</span> at <span class=\"fl-inline\">340\\,\\mathrm K</span>.</p><p><b>(d) (3 points)</b> List three reasons real data could curve on a plot of <span class=\"fl-inline\">\\ln(P/P_0)</span> against <span class=\"fl-inline\">1/T</span> for fixed <span class=\"fl-inline\">P_0</span>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
