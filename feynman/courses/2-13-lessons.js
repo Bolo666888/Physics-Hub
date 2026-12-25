@@ -75,13 +75,13 @@ Feynman.add('2-13', 'lessons', [
     "body": "<p><b>Question.</b> If electron drift points left, which way does conventional current point?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Right, because the electron charge is negative and <b><i>j</i></b> <i>=nq</i> <b><i>v</i></b>.</p>"
+    "answer": "<p><b>Answer.</b> To the right. Take rightward as positive and write the electron drift as <span class=\"fl-inline\">v_x=-u</span> with <span class=\"fl-inline\">u&gt;0</span>. For number density <span class=\"fl-inline\">n</span> and charge <span class=\"fl-inline\">-e</span>,</p><span class=\"fl-display\">j_x=n(-e)(-u)=neu&gt;0.</span><p>The two negative signs cancel. Positive carriers drifting to the right would contribute conventional current in the same direction.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Does ∇ <i>·</i> <b><i>j</i></b> <i>=0</i> mean every carrier is motionless?</p>",
+    "body": "<p><b>Question.</b> Does <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=0</span> imply that every charge carrier is motionless?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It means no net charge accumulates locally in steady flow. A large constant current can be divergence-free.</p>"
+    "answer": "<p><b>Answer.</b> No. Charge continuity gives <span class=\"fl-inline\">\\partial\\rho/\\partial t=-\\nabla\\cdot\\mathbf j</span>. Zero divergence means the local charge density is constant in time. A straight wire can carry a steady current because the charge flowing into any short section in one second matches the charge flowing out.</p>"
    }
   ]
  },
@@ -239,7 +239,7 @@ Feynman.add('2-13', 'lessons', [
     "body": "<p><b>Question.</b> Can a wire neutral in its rest frame have nonzero charge density in another frame?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Positive and negative populations have different velocities, so their densities mix with current differently under a boost.</p>"
+    "answer": "<p><b>Answer.</b> Yes. If a frame moves with speed <span class=\"fl-inline\">u</span> along the wire in the <span class=\"fl-inline\">+x</span> direction, the charge and current densities transform together.</p><span class=\"fl-display\">\\rho'=\\gamma_u\\left(\\rho-\\frac{u j_x}{c^2}\\right).</span><p>For <span class=\"fl-inline\">\\rho=0</span> and <span class=\"fl-inline\">j_x\\ne0</span>, a nonzero boost gives <span class=\"fl-inline\">\\rho'=-\\gamma_u u j_x/c^2</span>. The two carrier populations have different velocities, so their densities change differently. Reversing the boost reverses the sign of the new charge density.</p>"
    }
   ]
  },
@@ -305,7 +305,7 @@ Feynman.add('2-13', 'lessons', [
     "body": "<p><b>Question.</b> Would switching every right-hand convention to a left-hand convention reverse observed wire attraction?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The intermediate axial magnetic vector and the second cross-product rule both reverse, leaving the polar force unchanged.</p>"
+    "answer": "<p><b>Answer.</b> No. The magnetic field is an axial vector. Reversing the cross-product convention changes the sign assigned to the magnetic field of a current. The cross product in the force law changes sign too. If <span class=\"fl-inline\">\\times_L</span> denotes the reversed convention,</p><span class=\"fl-display\">\\mathbf v\\times_L(-\\mathbf B)=\\mathbf v\\times\\mathbf B.</span><p>The measured force between the wires is unchanged. Changing only one of the two rules would give an inconsistent prediction.</p>"
    }
   ]
  },
