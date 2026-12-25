@@ -402,101 +402,101 @@ Feynman.add('3-17', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 18,
-  "why": "<p>At <i>π</i>, the half-angle cosine vanishes and sine equals one. Deeper check: Relate endpoint counts to <i>α</i>.</p>",
+  "why": "<p>The backward direction gives <span class=\"fl-inline\">\\cos^2(\\pi/2)=0</span> and <span class=\"fl-inline\">\\sin^2(\\pi/2)=1</span>. Thus <span class=\"fl-inline\">f(\\pi)=|b|^2=\\beta(1-\\alpha)</span>. Together with the forward value <span class=\"fl-inline\">\\beta(1+\\alpha)</span> this yields the normalized difference <span class=\"fl-inline\">(f(0)-f(\\pi))/(f(0)+f(\\pi))=\\alpha</span>.</p>",
   "other": {
-   "B": "<p>The algebraic value in \"<i>|a|<sup>2</sup></i>\" does not follow from the rotation phases or normalized probabilities. Evaluating Lambda half-angle endpoints gives \"<i>|b|<sup>2</sup></i>.\"</p>",
-   "C": "<p>The absolute wording in \"Always zero\" ignores the stated degeneracy or convention. The restricted symmetry argument in Lambda half-angle endpoints supports \"<i>|b|<sup>2</sup></i>.\"</p>",
-   "D": "<p>The algebraic value in \"The coherent square <i>|a+b|<sup>2</sup></i>\" does not follow from the rotation phases or normalized probabilities. Evaluating Lambda half-angle endpoints gives \"<i>|b|<sup>2</sup></i>.\"</p>"
+   "B": "<p>The cosine weight selects <span class=\"fl-inline\">a</span> in the forward direction, at <span class=\"fl-inline\">\\theta=0</span>.</p>",
+   "C": "<p>Equal weights occur at a right angle to the preparation axis, not along its negative direction.</p>",
+   "D": "<p>At the backward endpoint only one of the two spin weights survives.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The <i>cosθ</i> coefficient vanishes, leaving constant <i>β</i>. Deeper check: Solve for <i>|a|<sup>2</sup>/|b|<sup>2</sup></i>.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\alpha=0</span> the angular rate per solid angle is <span class=\"fl-inline\">f(\\theta)=\\beta</span> everywhere. With nonzero total rate and full polarization, <span class=\"fl-inline\">|a|^2/|b|^2=(1+\\alpha)/(1-\\alpha)=1</span>. Counts in equal polar-angle bins still include a geometric <span class=\"fl-inline\">\\sin\\theta</span> factor.</p>",
   "other": {
-   "A": "<p>The claim \"Purely forward\" does not follow from Lambda asymmetry parameterization: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Isotropic in <i>θ</i>.\"</p>",
-   "B": "<p>The claim \"Negative for half the sphere\" does not follow from Lambda asymmetry parameterization: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Isotropic in <i>θ</i>.\"</p>",
-   "D": "<p>The statement \"A coherent spin interference fringe\" miscounts angular-momentum or polarization states. Using Lambda asymmetry parameterization gives the physically allowed result \"Isotropic in <i>θ</i>.\"</p>"
+   "A": "<p>A constant positive angular density has support in every direction.</p>",
+   "B": "<p>At a right angle the cosine term is already zero for every <span class=\"fl-inline\">\\alpha</span>. The remaining density is <span class=\"fl-inline\">\\beta</span>.</p>",
+   "D": "<p>The solid angle in a polar strip is <span class=\"fl-inline\">2\\pi\\sin\\theta\\,d\\theta</span>. Equal angle widths do not subtend equal areas.</p>"
   }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The physical model cannot generate a negative rate; exceeding the bound diagnoses analysis or modelling failure. Deeper check: Test nonnegativity for all angles.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\beta&gt;0</span>, the two endpoint rates are <span class=\"fl-inline\">\\beta(1+\\alpha)</span> and <span class=\"fl-inline\">\\beta(1-\\alpha)</span>. A fitted <span class=\"fl-inline\">\\alpha=1.1</span> would predict <span class=\"fl-inline\">-0.1\\beta</span> backward. Check efficiency corrections, uncertainty and the assumed model before interpreting a fit that crosses this physical boundary.</p>",
   "other": {
-   "A": "<p>The claim \"A new physical probability larger than one\" does not follow from positivity of the Lambda rate: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The fit, acceptance correction, or model assumptions are inconsistent.\"</p>",
-   "B": "<p>The alternative \"Certain proof of maximal parity violation\" applies the wrong spatial transformation or eigenvalue rule. Under positivity of the Lambda rate, the valid conclusion is \"The fit, acceptance correction, or model assumptions are inconsistent.\"</p>",
-   "C": "<p>The claim \"A change of global phase\" does not follow from positivity of the Lambda rate: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The fit, acceptance correction, or model assumptions are inconsistent.\"</p>"
+   "A": "<p>An expected event density cannot be negative. That prediction rules out the fitted distribution as a physical rate.</p>",
+   "B": "<p>A fluctuating or biased estimator can overshoot a boundary even when the true coefficient is smaller.</p>",
+   "C": "<p>A global phase cancels from both squared amplitudes.</p>"
   }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The parity-odd spin-momentum correlation is a direct dynamical asymmetry, not a basis artifact. Deeper check: Name a detector systematic that can imitate asymmetry.</p>",
+  "why": "<p>Under inversion <span class=\"fl-inline\">\\mathbf S\\cdot\\mathbf p</span> changes sign. With verified polarization, a significant nonzero coefficient of this correlation distinguishes directions related by parity. Unequal forward and backward acceptance can imitate such a term, so one must correct it and test the sign under polarization reversal.</p>",
   "other": {
-   "B": "<p>The absolute wording in \"The rotation convention is necessarily wrong\" ignores the stated degeneracy or convention. The restricted symmetry argument in parity test in Lambda decay supports \"The weak decay violates parity.\"</p>",
-   "C": "<p>The statement \"The initial particle must have spin zero\" miscounts angular-momentum or polarization states. Using parity test in Lambda decay gives the physically allowed result \"The weak decay violates parity.\"</p>",
-   "D": "<p>The option \"Angular momentum conservation has failed\" assigns the wrong generator or transformation sign. Expanding the declared active operator in parity test in Lambda decay instead gives \"The weak decay violates parity.\"</p>"
+   "B": "<p>Rephasing spin basis vectors consistently cannot change a measured forward–backward count difference.</p>",
+   "C": "<p>A spin-zero source would supply no polarization direction for this correlation.</p>",
+   "D": "<p>A scalar under proper rotations can still be odd under inversion. The two symmetries impose different constraints.</p>"
   }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The parity-odd correlation requires a nonzero ensemble spin direction to expose it. Deeper check: Separate dynamical asymmetry from polarization dilution.</p>",
+  "why": "<p>For polarization fraction <span class=\"fl-inline\">P</span> the angular distribution has factor <span class=\"fl-inline\">1+P\\alpha\\cos\\theta</span>. Opposite spin orientations give opposite slopes. Equal populations set <span class=\"fl-inline\">P=0</span> and make their average flat, independent of the underlying <span class=\"fl-inline\">\\alpha</span>. Reversing a known nonzero polarization tests the hidden slope.</p>",
   "other": {
-   "A": "<p>The claim \"It becomes maximal\" does not follow from pseudoscalar spin-momentum correlation: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"It is diluted to zero even if the decay dynamics violates parity.\"</p>",
-   "C": "<p>The option \"Momentum stops being polar\" assigns the wrong generator or transformation sign. Expanding the declared active operator in pseudoscalar spin-momentum correlation instead gives \"It is diluted to zero even if the decay dynamics violates parity.\"</p>",
-   "D": "<p>The alternative \"The weak Hamiltonian becomes parity conserving\" applies the wrong spatial transformation or eigenvalue rule. Under pseudoscalar spin-momentum correlation, the valid conclusion is \"It is diluted to zero even if the decay dynamics violates parity.\"</p>"
+   "A": "<p>Opposite preparations cancel the linear angular terms when averaged equally.</p>",
+   "C": "<p>With <span class=\"fl-inline\">P=0</span> the product <span class=\"fl-inline\">P\\alpha</span> cannot determine the intrinsic coefficient at all.</p>",
+   "D": "<p>Changing the spin preparation changes the observed distribution while leaving the interaction law fixed.</p>"
   }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The rotation maps up to down up to a convention phase. Deeper check: Evaluate a <i>2π</i> rotation at amplitude level.</p>",
+  "why": "<p>In the <span class=\"fl-inline\">y</span> rotation of a spin-half state the up amplitude is <span class=\"fl-inline\">\\cos(\\theta/2)</span>. At <span class=\"fl-inline\">\\theta=\\pi</span> the probability is <span class=\"fl-inline\">\\cos^2(\\pi/2)=0</span>. At <span class=\"fl-inline\">2\\pi</span> the amplitude becomes <span class=\"fl-inline\">-1</span> and the probability returns to one.</p>",
   "other": {
-   "B": "<p>The claim \"One\" does not follow from spin-half rotation rule: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Zero.\"</p>",
-   "C": "<p>The claim \"One half\" does not follow from spin-half rotation rule: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Zero.\"</p>",
-   "D": "<p>The claim \"Negative one\" does not follow from spin-half rotation rule: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Zero.\"</p>"
+   "B": "<p>A half turn about a transverse axis reverses the spin direction. A full turn restores its measurement probabilities.</p>",
+   "C": "<p>Equal outcomes occur for a quarter turn about <span class=\"fl-inline\">y</span>.</p>",
+   "D": "<p>A negative amplitude is possible, but a probability is a squared modulus.</p>"
   }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Interferometry converts the branch sign into a measurable relative phase. Deeper check: Explain the <i>4π</i> return.</p>",
+  "why": "<p>Put equal amplitudes <span class=\"fl-inline\">u</span> in two coherent interferometer arms. A <span class=\"fl-inline\">2\\pi</span> spin rotation in only one arm changes the sum from <span class=\"fl-inline\">u+u</span> to <span class=\"fl-inline\">u-u</span>. The selected bright port can become dark. A <span class=\"fl-inline\">4\\pi</span> rotation of that arm restores its original phase.</p>",
   "other": {
-   "A": "<p>The claim \"No global phase can ever become relative\" does not follow from spinor rotation phase: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Yes, as a relative phase between the paths.\"</p>",
-   "B": "<p>The statement \"Only for a photon\" miscounts angular-momentum or polarization states. Using spinor rotation phase gives the physically allowed result \"Yes, as a relative phase between the paths.\"</p>",
-   "D": "<p>The claim \"It violates rotational symmetry\" does not follow from spinor rotation phase: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Yes, as a relative phase between the paths.\"</p>"
+   "A": "<p>A global sign would multiply both arms. Here only one branch receives it.</p>",
+   "B": "<p>Distinguishing the paths can destroy the interference needed to observe their relative phase.</p>",
+   "D": "<p>Output intensity includes a cross term that depends on phase even at fixed path intensities.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The two magnitudes are <i>1/√(2)</i>, so each probability is one-half. Deeper check: Check another column.</p>",
+  "why": "<p>For a spin-one <span class=\"fl-inline\">m=0</span> input the passive <span class=\"fl-inline\">y</span> rotation gives components <span class=\"fl-inline\">(\\sin\\theta/\\sqrt2,\\cos\\theta,-\\sin\\theta/\\sqrt2)</span>. At <span class=\"fl-inline\">\\pi/2</span> their squared moduli are <span class=\"fl-inline\">1/2,0,1/2</span>. A <span class=\"fl-inline\">+1</span> input at that angle would instead give <span class=\"fl-inline\">1/4,1/2,1/4</span>, also summing to one.</p>",
   "other": {
-   "B": "<p>The claim \"Lost from the Hilbert space\" does not follow from spin-one rotation normalization: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Shared equally between <i>m=+1</i> and <i>m=-1</i>.\"</p>",
-   "C": "<p>The algebraic value in \"Entirely in <i>m=0</i>\" does not follow from the rotation phases or normalized probabilities. Evaluating spin-one rotation normalization gives \"Shared equally between <i>m=+1</i> and <i>m=-1</i>.\"</p>",
-   "D": "<p>The statement \"Converted to photon number\" miscounts angular-momentum or polarization states. Using spin-one rotation normalization gives the physically allowed result \"Shared equally between <i>m=+1</i> and <i>m=-1</i>.\"</p>"
+   "B": "<p>This is the pattern for initial <span class=\"fl-inline\">m_z=\\pm1</span>, using a different rotation column.</p>",
+   "C": "<p>The return amplitude for the central state is <span class=\"fl-inline\">\\cos(\\pi/2)=0</span>.</p>",
+   "D": "<p>A unitary rotation determines specific amplitudes. Three available labels alone do not imply equal weights.</p>"
   }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 21,
-  "why": "<p>A basis rephasing is a unitary coordinate change, not a new apparatus. Deeper check: Transform one matrix element under rephasing.</p>",
+  "why": "<p>Reverse the phase of just the basis ket <span class=\"fl-inline\">|-\\rangle</span> with <span class=\"fl-inline\">D=\\operatorname{diag}(1,-1)</span>. Then <span class=\"fl-inline\">R'=D^\\dagger R D</span>, so <span class=\"fl-inline\">R'_{+-}=-R_{+-}</span> and both diagonal entries are unchanged. Transforming state and analyzer coordinates consistently preserves their transition probability.</p>",
   "other": {
-   "A": "<p>The claim \"The physical rotation changes\" does not follow from rotation-table convention audit: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Some matrix-element phases or signs change, but consistently computed probabilities do not.\"</p>",
-   "B": "<p>The option \"Angular momentum ceases to be conserved\" assigns the wrong generator or transformation sign. Expanding the declared active operator in rotation-table convention audit instead gives \"Some matrix-element phases or signs change, but consistently computed probabilities do not.\"</p>",
-   "C": "<p>The absolute wording in \"Every eigenvalue changes magnitude\" ignores the stated degeneracy or convention. The restricted symmetry argument in rotation-table convention audit supports \"Some matrix-element phases or signs change, but consistently computed probabilities do not.\"</p>"
+   "A": "<p>A passive redefinition of basis phases leaves the apparatus fixed.</p>",
+   "B": "<p>A phase redefinition is unitary and preserves all norms.</p>",
+   "C": "<p>Unitary similarity preserves the spectrum.</p>"
   }
  },
  "MCQ-50": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Wrong-helicity components are suppressed by mass over energy rather than mathematically absent. Deeper check: Distinguish helicity and chirality.</p>",
+  "why": "<p>Helicity compares spin to momentum, while chirality is selected by a field projector. At <span class=\"fl-inline\">E\\gg mc^2</span> an ordinary left-chiral weak process produces predominantly negative-helicity neutrinos. The opposite-helicity amplitude is typically suppressed on the scale <span class=\"fl-inline\">mc^2/E</span>, so its probability is suppressed quadratically. A boost overtaking a massive neutrino can still reverse its helicity.</p>",
   "other": {
-   "A": "<p>The claim \"The mass becomes exactly zero\" does not follow from domain of the helicity approximation: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Helicity is strongly correlated with weak chirality but not an exact Lorentz-invariant identity.\"</p>",
-   "B": "<p>The alternative \"Parity is restored in weak interactions\" applies the wrong spatial transformation or eigenvalue rule. Under domain of the helicity approximation, the valid conclusion is \"Helicity is strongly correlated with weak chirality but not an exact Lorentz-invariant identity.\"</p>",
-   "D": "<p>The statement \"Three photon polarizations appear\" miscounts angular-momentum or polarization states. Using domain of the helicity approximation gives the physically allowed result \"Helicity is strongly correlated with weak chirality but not an exact Lorentz-invariant identity.\"</p>"
+   "A": "<p>Rest mass is invariant. The small parameter is the mass energy divided by the total energy.</p>",
+   "B": "<p>The chiral weak current strongly favors one neutrino helicity in the relativistic limit.</p>",
+   "D": "<p>No finite energy makes a massive particle move at the speed of light. A faster collinear observer can reverse its momentum direction.</p>"
   }
  },
  "FRQ-01": {

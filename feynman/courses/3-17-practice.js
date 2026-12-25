@@ -483,112 +483,122 @@ Feynman.add('3-17', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>What is <i>f(π)</i>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">f(\\theta)=|a|^2\\cos^2(\\theta/2)+|b|^2\\sin^2(\\theta/2)</span>, what is the backward value <span class=\"fl-inline\">f(\\pi)</span>?</p>",
    "choices": [
-    "<i>|b|<sup>2</sup></i>.",
-    "<i>|a|<sup>2</sup></i>.",
-    "Always zero.",
-    "The coherent square <i>|a+b|<sup>2</sup></i>."
-   ]
+    "<span class=\"fl-inline\">|b|^2</span>",
+    "<span class=\"fl-inline\">|a|^2</span>",
+    "<span class=\"fl-inline\">(|a|^2+|b|^2)/2</span>",
+    "<span class=\"fl-inline\">|a+b|^2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Measured <i>α=0</i>. What does the simple distribution become?</p>",
+   "prompt": "<p>For a fully polarized source with nonzero decay rate, what does <span class=\"fl-inline\">\\alpha=0</span> imply in <span class=\"fl-inline\">dN/d\\Omega=\\beta(1+\\alpha\\cos\\theta)</span>?</p>",
    "choices": [
-    "Purely forward.",
-    "Negative for half the sphere.",
-    "Isotropic in <i>θ</i>.",
-    "A coherent spin interference fringe."
-   ]
+    "All emission is along the positive axis.",
+    "The decay rate vanishes at <span class=\"fl-inline\">\\theta=\\pi/2</span>.",
+    "Equal rates per solid angle in all directions.",
+    "Equal counts in every bin of equal polar-angle width."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>An efficiency error produces a fitted <i>|α|&gt;1</i>. What is indicated?</p>",
+   "prompt": "<p>An unconstrained fit to <span class=\"fl-inline\">f(\\theta)=\\beta(1+\\alpha\\cos\\theta)</span> gives <span class=\"fl-inline\">|\\alpha|&gt;1</span> with <span class=\"fl-inline\">\\beta&gt;0</span>. How should this be interpreted?</p>",
    "choices": [
-    "A new physical probability larger than one.",
-    "Certain proof of maximal parity violation.",
-    "A change of global phase.",
-    "The fit, acceptance correction, or model assumptions are inconsistent."
-   ]
+    "The angular rate is physically negative on part of the sphere.",
+    "It proves the physical distribution has exactly <span class=\"fl-inline\">|\\alpha|=1</span>.",
+    "A common phase has changed the fitted asymmetry.",
+    "The estimate is outside the physical range and calls for checks of uncertainty, acceptance and modeling."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>A nonzero <i>α</i> remains after acceptance correction. What conclusion follows?</p>",
+   "prompt": "<p>In polarized <span class=\"fl-inline\">\\Lambda^0</span> decay a statistically significant nonzero <span class=\"fl-inline\">\\alpha</span> persists after detector checks and follows the prepared spin on reversal. What does the angular term demonstrate?</p>",
    "choices": [
-    "The weak decay violates parity.",
-    "The rotation convention is necessarily wrong.",
-    "The initial particle must have spin zero.",
-    "Angular momentum conservation has failed."
-   ]
+    "Parity violation in the decay.",
+    "An arbitrary phase choice for the spin basis.",
+    "A spin-zero initial state.",
+    "Failure of angular momentum conservation."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>The initial polarization is averaged to zero. What happens to the measured first-order asymmetry?</p>",
+   "prompt": "<p>If the initial polarization of the <span class=\"fl-inline\">\\Lambda^0</span> ensemble averages to zero, what happens to the measured first-order angular asymmetry?</p>",
    "choices": [
-    "It becomes maximal.",
-    "It is diluted to zero even if the decay dynamics violates parity.",
-    "Momentum stops being polar.",
-    "The weak Hamiltonian becomes parity conserving."
-   ]
+    "It reaches its largest possible value.",
+    "It averages to zero even for a parity-violating decay.",
+    "The inferred intrinsic coefficient must become exactly one.",
+    "The decay Hamiltonian becomes invariant under parity."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>At <i>θ=π</i>, what is the up-to-up probability?</p>",
+   "prompt": "<p>A spin-half system starts up along <span class=\"fl-inline\">z</span>. After a rotation by <span class=\"fl-inline\">\\theta=\\pi</span> about <span class=\"fl-inline\">y</span>, what is its probability of passing a <span class=\"fl-inline\">+z</span> analyzer?</p>",
    "choices": [
-    "Zero.",
-    "One.",
-    "One half.",
-    "Negative one."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">-1</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>The rotated spinor interferes with an unrotated reference path. Can the sign matter?</p>",
+   "prompt": "<p>In a coherent spin-half interferometer, can the sign from a <span class=\"fl-inline\">2\\pi</span> rotation in one arm affect an output compared with an unrotated reference?</p>",
    "choices": [
-    "No global phase can ever become relative.",
-    "Only for a photon.",
-    "Yes, as a relative phase between the paths.",
-    "It violates rotational symmetry."
-   ]
+    "No, because every sign change is global for the whole interferometer.",
+    "Only if a separate detector records which path was taken.",
+    "Yes, because it changes the relative phase of the two arms.",
+    "No, because both path intensities remain fixed."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>At <i>θ=π/2</i>, a rotated <i>m=0</i> state has zero central amplitude. Where is its probability?</p>",
+   "prompt": "<p>A spin-one <span class=\"fl-inline\">m_z=0</span> state is rotated through <span class=\"fl-inline\">\\pi/2</span> about <span class=\"fl-inline\">y</span>. In the order <span class=\"fl-inline\">+1,0,-1</span>, which probabilities result?</p>",
    "choices": [
-    "Shared equally between <i>m=+1</i> and <i>m=-1</i>.",
-    "Lost from the Hilbert space.",
-    "Entirely in <i>m=0</i>.",
-    "Converted to photon number."
-   ]
+    "<span class=\"fl-inline\">(1/2,0,1/2)</span>",
+    "<span class=\"fl-inline\">(1/4,1/2,1/4)</span>",
+    "<span class=\"fl-inline\">(0,1,0)</span>",
+    "<span class=\"fl-inline\">(1/3,1/3,1/3)</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
    "prompt": "<p>A basis vector is rephased. What changes?</p>",
    "choices": [
-    "The physical rotation changes.",
-    "Angular momentum ceases to be conserved.",
-    "Every eigenvalue changes magnitude.",
-    "Some matrix-element phases or signs change, but consistently computed probabilities do not."
-   ]
+    "The actual detector angle.",
+    "The norm of every state.",
+    "The eigenvalues of every represented operator.",
+    "Some matrix-element phases can change, while physical probabilities are invariant."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>A highly relativistic massive neutrino is observed. What approximate relation holds?</p>",
+   "prompt": "<p>For a massive neutrino produced at <span class=\"fl-inline\">E\\gg mc^2</span> through an ordinary left-chiral weak current, what relation holds approximately?</p>",
    "choices": [
-    "The mass becomes exactly zero.",
-    "Parity is restored in weak interactions.",
-    "Helicity is strongly correlated with weak chirality but not an exact Lorentz-invariant identity.",
-    "Three photon polarizations appear."
-   ]
+    "Its rest mass vanishes in the high-energy frame.",
+    "The two helicities are produced equally because the energy is large.",
+    "Helicity is strongly correlated with weak chirality but is not a frame-independent substitute for it.",
+    "A sufficiently energetic massive particle has invariant helicity under every boost."
+   ],
+   "section": "2"
   },
   {
    "id": "FRQ-01",
