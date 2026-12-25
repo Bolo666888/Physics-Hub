@@ -282,7 +282,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-29": {
   "answer": "D",
   "page": 10,
-  "why": "<p>With <b><i>p</i></b><i>=m</i><b><i>v</i></b>, <i>v<sub>x</sub>p<sub>y</sub>-v<sub>y</sub>p<sub>x</sub>=m(v<sub>x</sub>v<sub>y</sub>-v<sub>y</sub>v<sub>x</sub>)=0</i>.</p><p><b>Reasoning checkpoint:</b> The cancellation is algebraic and uses momentum parallel to velocity for constant scalar mass.</p>",
+  "why": "<p>In the derivative of <span class=\"fl-inline\">L=xp_y-yp_x</span>, differentiating the position factors produces</p><span class=\"fl-display\">v_xp_y-v_yp_x=m(v_xv_y-v_yv_x)=0.</span><p>Momentum is parallel to velocity. The remaining terms differentiate momentum and give <span class=\"fl-inline\">xF_y-yF_x</span>, exactly the torque about the chosen origin.</p>",
   "other": {
    "A": "<p>Position can be nonzero throughout the derivation.</p>",
    "B": "<p>No general force-velocity perpendicularity is assumed.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-33": {
   "answer": "B",
   "page": 11,
-  "why": "<p><i>dA=rv<sub>⊥</sub> dt/2</i> and <i>L=mrv<sub>⊥</sub></i>, hence <i>dA/dt=L/(2m)</i>.</p><p><b>Reasoning checkpoint:</b> A swept sliver is approximately a triangle with area one-half base times height.</p>",
+  "why": "<p>During <span class=\"fl-inline\">dt</span> the radius sweeps a narrow triangle of height <span class=\"fl-inline\">r</span> and transverse base <span class=\"fl-inline\">v_\\perp dt</span>. Since <span class=\"fl-inline\">L=mrv_\\perp</span> in magnitude,</p><span class=\"fl-display\">\\frac{dA}{dt}=\\tfrac12rv_\\perp=\\frac{L}{2m}.</span><p>The central force exerts zero torque, so this area rate is constant.</p>",
   "other": {
    "A": "<p>This omits the triangle-area factor <i>1/2</i>.</p>",
    "C": "<p>This has an extra factor of four relative to the derivation.</p>",
@@ -362,9 +362,9 @@ Feynman.add('1-18', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Conservation <i>I<sub>1</sub>ω<sub>1</sub>=I<sub>2</sub>ω<sub>2</sub></i> requires angular speed to rise when inertia falls.</p><p><b>Reasoning checkpoint:</b> At fixed <i>L</i>, <i>ω</i> varies inversely with <i>I</i>.</p>",
+  "why": "<p>The skater starts with nonzero angular momentum. Negligible external angular impulse keeps it constant during the change of shape.</p><span class=\"fl-display\">I_1\\omega_1=I_2\\omega_2</span><span class=\"fl-display\">\\frac{\\omega_2}{\\omega_1}=\\frac{I_1}{I_2}.</span><p>Halving the inertia, for instance, doubles the final angular speed.</p>",
   "other": {
-   "A": "<p>Decreasing <i>ω</i> would decrease <i>Iω</i> twice rather than preserve it.</p>",
+   "A": "<p>If both <span class=\"fl-inline\">I</span> and <span class=\"fl-inline\">\\omega</span> halved, their product would fall to one quarter of its original value.</p>",
    "B": "<p>Fixed angular speed with smaller <i>I</i> would reduce angular momentum.</p>",
    "D": "<p>Zero speed would make final angular momentum zero despite a nonzero initial value.</p>"
   }
@@ -372,7 +372,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Substitute <i>ω=L/I</i> into <i>K=Iω<sup>2</sup>/2</i> to obtain <i>K=L<sup>2</sup>/(2I)</i>.</p><p><b>Reasoning checkpoint:</b> This relation explains why pulling mass inward requires positive internal work.</p>",
+  "why": "<p>Express the angular speed of a fixed-axis rotor in terms of its angular momentum, <span class=\"fl-inline\">\\omega=L/I</span>. Substitution gives</p><span class=\"fl-display\">K=\\tfrac12 I\\left(\\frac{L}{I}\\right)^2=\\frac{L^2}{2I}.</span><p>At fixed nonzero <span class=\"fl-inline\">L</span>, reducing <span class=\"fl-inline\">I</span> increases <span class=\"fl-inline\">K</span>. For a skater, muscles do work during the inward pull.</p>",
   "other": {
    "A": "<p>This product has incorrect dependence and does not follow from rotational energy.</p>",
    "C": "<p>This is essentially the reciprocal of energy and has wrong dimensions.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 12,
-  "why": "<p><i>L=Iω=(0.50)(8.0)=4.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>.</p><p><b>Reasoning checkpoint:</b> Angular momentum is linear in angular speed for a fixed-axis rigid body.</p>",
+  "why": "<p>The disk has a single angular velocity about its fixed axis. Each mass element contributes angular momentum proportional to that rate, giving</p><span class=\"fl-display\">L=I\\omega=(0.50)(8.0)\\,\\mathrm{kg\\,m^2/s}</span><span class=\"fl-display\">=4.0\\,\\mathrm{kg\\,m^2/s}.</span><p>Doubling the angular speed at the same inertia would double this value.</p>",
   "other": {
    "A": "<p>Sixteen is the rotational kinetic energy in joules, not angular momentum.</p>",
    "C": "<p>Adding inertia and angular speed has no physical meaning.</p>",
@@ -412,9 +412,9 @@ Feynman.add('1-18', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 13,
-  "why": "<p><i>K=Iω<sup>2</sup>/2=(0.50)(64)/2=16 J</i>.</p><p><b>Reasoning checkpoint:</b> Energy is quadratic in angular speed while angular momentum is linear.</p>",
+  "why": "<p>Rotational energy depends on the square of angular speed. Square the speed first, then multiply by half the disk's moment of inertia.</p><span class=\"fl-display\">K=\\tfrac12 I\\omega^2</span><span class=\"fl-display\">=\\tfrac12(0.50)(8.0)^2\\,\\mathrm J=16\\,\\mathrm J.</span><p>The same result follows from <span class=\"fl-inline\">K=L\\omega/2</span> with <span class=\"fl-inline\">L=4.0\\,\\mathrm{kg\\,m^2/s}</span>.</p>",
   "other": {
-   "A": "<p>Two joules would result from <i>Iω/2</i>, which is not energy.</p>",
+   "A": "<p>Omitting one power of angular speed gives the numerical value two but leaves the units of angular momentum.</p>",
    "B": "<p>Thirty-two omits the factor <i>1/2</i>.</p>",
    "D": "<p>Four is the angular-momentum numerical value, not energy.</p>"
   }
@@ -422,7 +422,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 13,
-  "why": "<p><i>Δ L=τΔ t=(-2.0)(3.0)=-6.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>.</p><p><b>Reasoning checkpoint:</b> Preserve the sign when interpreting area under the torque-time graph.</p>",
+  "why": "<p>Angular impulse equals the signed area under the torque-time graph. The torque is constant during the stated interval, so the area is rectangular.</p><span class=\"fl-display\">\\Delta L=\\tau\\Delta t=(-2.0)(3.0)\\,\\mathrm{N\\,m\\,s}</span><span class=\"fl-display\">=-6.0\\,\\mathrm{kg\\,m^2/s}.</span><p>The minus sign records the direction of the change. Finding the final angular momentum also requires its initial value.</p>",
   "other": {
    "B": "<p>This has the right magnitude but ignores the negative braking sign.</p>",
    "C": "<p>Dividing torque by time does not give angular impulse.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Rigid fixed-axis rotation requires <i>v/r=|ω|</i> for every point; disagreement reveals slip, deformation, or axis motion.</p><p><b>Reasoning checkpoint:</b> Test common angular behavior, not common linear behavior.</p>",
+  "why": "<p>For rigid rotation about a fixed axis, every marker sweeps the same angle during the same time. Each off-axis marker should therefore satisfy</p><span class=\"fl-display\">\\frac{v_i}{r_i}=|\\omega|.</span><p>A reproducible disagreement beyond measurement uncertainty rules out the common rotation model. Larger linear speed at larger radius is expected.</p>",
   "other": {
    "B": "<p>Greater outer speed is the expected <i>v=rω</i> behavior.</p>",
    "C": "<p>Common angular velocity is the defining rigid-rotation prediction.</p>",

@@ -326,7 +326,8 @@ Feynman.add('1-18', 'practice', {
     "Force is perpendicular to velocity.",
     "Momentum is constant.",
     "<b><i>p</i></b><i>=m</i><b><i>v</i></b>, so <i>v<sub>x</sub>p<sub>y</sub>-v<sub>y</sub>p<sub>x</sub>=0</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
@@ -370,7 +371,8 @@ Feynman.add('1-18', 'practice', {
     "<i>L/(2m)</i>.",
     "<i>2L/m</i>.",
     "<i>m/(2L)</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -408,13 +410,14 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>A skater reduces moment of inertia while external torque is negligible. Angular speed</p>",
+   "prompt": "<p>A spinning skater reduces the moment of inertia about the rotation axis while external torque is negligible. The angular speed</p>",
    "choices": [
     "decreases in the same ratio.",
     "remains fixed.",
     "increases so <i>Iω</i> remains constant.",
     "becomes zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
@@ -425,7 +428,8 @@ Feynman.add('1-18', 'practice', {
     "<i>L<sup>2</sup>/(2I)</i>.",
     "<i>2I/L<sup>2</sup></i>.",
     "independent of <i>I</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
@@ -458,18 +462,20 @@ Feynman.add('1-18', 'practice', {
     "<i>4.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>.",
     "<i>8.5 kg·m<sup>2</sup>·s<sup>−1</sup></i>.",
     "<i>0.0625 kg·m<sup>2</sup>·s<sup>−1</sup></i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>The same disk's rotational kinetic energy is</p>",
+   "prompt": "<p>A disk of moment of inertia <span class=\"fl-inline\">0.50\\,\\mathrm{kg\\,m^2}</span> rotates at <span class=\"fl-inline\">8.0\\,\\mathrm{rad/s}</span> about its symmetry axis. Its rotational kinetic energy is</p>",
    "choices": [
     "<i>2.0 J</i>.",
     "<i>32 J</i>.",
     "<i>16 J</i>.",
     "<i>4.0 J</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
@@ -480,7 +486,8 @@ Feynman.add('1-18', 'practice', {
     "<i>+6.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>.",
     "<i>-0.67 kg·m<sup>2</sup>·s<sup>−1</sup></i>.",
     "<i>0</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
@@ -518,13 +525,14 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Which observation most directly indicates failure of a rigid-body model?</p>",
+   "prompt": "<p>A disk is modeled as rotating rigidly about a fixed axis. Speeds and distances from the axis are measured for multiple off-axis markers. Which observation most directly challenges the model?</p>",
    "choices": [
     "Different marked points have different <i>v/r</i> at the same instant.",
     "Outer points have greater linear speed.",
     "Every point has the same angular velocity.",
     "The body has nonzero inward acceleration."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-48",
