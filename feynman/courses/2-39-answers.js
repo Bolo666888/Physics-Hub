@@ -2,62 +2,62 @@ Feynman.add('2-39', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Only the symmetric gradient changes squared lengths to first order.</p>"
+  "why": "<p>A small material segment changes length through the projection of the displacement difference along its original direction. The antisymmetric part of the gradient turns that segment without changing its length at first order. The linear strain is</p><span class=\"fl-display\">e_{ij}=\\tfrac12(\\partial_j u_i+\\partial_i u_j).</span>"
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Symmetrization introduces one half, while engineering shear is <i>2e<sub>xy</sub></i>.</p>"
+  "why": "<p>With <span class=\"fl-inline\">u_x=\\gamma y</span> and all other components zero, <span class=\"fl-inline\">\\partial_y u_x=\\gamma</span> and <span class=\"fl-inline\">\\partial_x u_y=0</span>. The symmetric part takes the average of these two entries. Thus <span class=\"fl-inline\">e_{xy}=e_{yx}=\\gamma/2</span>.</p>"
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The displacement divergence is the strain trace.</p>"
+  "why": "<p>The local volume ratio is the determinant of <span class=\"fl-inline\">I+\\nabla\\mathbf u</span>. To first order the determinant adds the three diagonal increments to one. The antisymmetric part has zero diagonal, so the fractional change is <span class=\"fl-inline\">\\operatorname{tr}e=\\nabla\\cdot\\mathbf u</span>.</p>"
  },
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>A symmetric tensor is diagonal in its orthogonal eigenbasis.</p>"
+  "why": "<p>For a unit direction <span class=\"fl-inline\">\\mathbf n</span>, the fractional extension is <span class=\"fl-inline\">\\mathbf n^T e\\mathbf n</span>. In an eigenbasis of the real symmetric <span class=\"fl-inline\">e</span>, extensions on the axes are its eigenvalues. These coordinate-independent values are the principal strains.</p>"
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Equality of mixed energy derivatives gives major symmetry.</p>"
+  "why": "<p>In a conservative elastic material, stress is the derivative of energy density with respect to strain. Differentiating again gives stiffness. Equality of mixed derivatives allows the two index pairs to exchange places. This major symmetry adds to the symmetries within each pair.</p>"
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Independent volume and shear responses require two moduli.</p>"
+  "why": "<p>Isotropy leaves only two kinds of linear response. Uniform dilation measures the bulk modulus <span class=\"fl-inline\">K</span>, and volume-preserving shape change measures the shear modulus <span class=\"fl-inline\">\\mu</span>. All other elastic constants of the stable isotropic model follow from those two.</p>"
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Rotational invariance permits a strain term and a trace times the identity.</p>"
+  "why": "<p>An isotropic law can use the strain tensor itself and a scalar volume change times the identity. With the engineering shear convention <span class=\"fl-inline\">\\gamma_{xy}=2e_{xy}</span>, the coefficient of <span class=\"fl-inline\">e_{ij}</span> is <span class=\"fl-inline\">2\\mu</span>. The trace contribution is <span class=\"fl-inline\">\\lambda e_{kk}\\delta_{ij}</span>.</p>"
  },
  "MCQ-08": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Hydrostatic strain activates both Lamé contributions.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">e_{ij}=a\\delta_{ij}</span>. The volume strain is <span class=\"fl-inline\">3a</span> and the stress in each direction is <span class=\"fl-inline\">(2\\mu+3\\lambda)a</span>. Dividing mean normal stress by the volume strain gives <span class=\"fl-inline\">K=\\lambda+2\\mu/3</span>.</p>"
  },
  "MCQ-09": {
   "answer": "A",
   "page": 7,
-  "why": "<p>A pure shear must raise energy in a stable passive solid.</p>"
+  "why": "<p>A small engineering shear <span class=\"fl-inline\">\\gamma</span> stores energy density <span class=\"fl-inline\">\\mu\\gamma^2/2</span>. Stability against spontaneous shape change requires this to be positive for every nonzero small shear. A zero value would give no linear shear stiffness.</p>"
  },
  "MCQ-10": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The stress divergence is surface force per volume.</p>"
+  "why": "<p>Opposite faces of a small volume feel slightly different tractions. Their sum per volume is <span class=\"fl-inline\">\\partial_j\\sigma_{ij}</span>. Add the body force density <span class=\"fl-inline\">b_i</span> and apply Newton's law per unit volume to get <span class=\"fl-inline\">\\rho\\partial_t^2u_i=\\partial_j\\sigma_{ij}+b_i</span>.</p>"
  },
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>A divergence-free displacement creates shear without volume change.</p>"
+  "why": "<p>For motion <span class=\"fl-inline\">u_y(x,t)</span> the divergence is zero. The nonzero shear stress is <span class=\"fl-inline\">\\sigma_{yx}=\\mu\\partial_xu_y</span>. Differentiating with respect to <span class=\"fl-inline\">x</span> gives a restoring force determined by <span class=\"fl-inline\">\\mu</span>. No bulk compression term appears.</p>"
  },
  "MCQ-12": {
   "answer": "B",
   "page": 8,
-  "why": "<p>A compressional plane wave includes volumetric and deviatoric strain.</p>"
+  "why": "<p>For longitudinal displacement <span class=\"fl-inline\">u_x(x,t)</span> the only direct normal strain is <span class=\"fl-inline\">e_{xx}=\\partial_xu_x</span>. The trace equals that strain as well, giving <span class=\"fl-inline\">\\sigma_{xx}=(\\lambda+2\\mu)e_{xx}</span>. The lateral strains vanish, distinguishing the bulk wave from a thin free-sided rod.</p>"
  },
  "MCQ-13": {
   "answer": "C",
@@ -127,62 +127,62 @@ Feynman.add('2-39', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Only the symmetric gradient changes squared lengths to first order. In the changed situation, Zero; the motion is a local rigid rotation.</p>"
+  "why": "<p>If <span class=\"fl-inline\">A=\\nabla\\mathbf u</span> and <span class=\"fl-inline\">A^T=-A</span>, then <span class=\"fl-inline\">(A+A^T)/2=0</span>. The local first-order change is a rigid rotation, possibly together with a translation. At large rotation angles the full deformation geometry must be used.</p>"
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Symmetrization introduces one half, while engineering shear is <i>2e<sub>xy</sub></i>. In the changed situation, 0.01.</p>"
+  "why": "<p>Engineering shear is the total change in a right angle and equals <span class=\"fl-inline\">2e_{xy}</span> in this convention. Half of <span class=\"fl-inline\">0.020</span> is <span class=\"fl-inline\">0.010</span>. Both are dimensionless.</p>"
  },
  "MCQ-28": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The displacement divergence is the strain trace. In the changed situation, <i>a+b+c</i>.</p>"
+  "why": "<p>Add the three normal strains. A small cube with only those stretches changes volume by a factor <span class=\"fl-inline\">(1+a)(1+b)(1+c)</span>, which to first order is <span class=\"fl-inline\">1+a+b+c</span>. Off-diagonal entries contribute only at higher orders in the determinant.</p>"
  },
  "MCQ-29": {
   "answer": "C",
   "page": 17,
-  "why": "<p>A symmetric tensor is diagonal in its orthogonal eigenbasis. In the changed situation, Shear components vanish in that local basis.</p>"
+  "why": "<p>In this basis <span class=\"fl-inline\">e\\mathbf e_i=e_i\\mathbf e_i</span>. Each input axis maps onto itself, so the strain matrix is diagonal. Shear entries vanish even though the diagonal extensions can all differ.</p>"
  },
  "MCQ-30": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Equality of mixed energy derivatives gives major symmetry. In the changed situation, Twenty-one.</p>"
+  "why": "<p>The symmetric input and output index pairs each have six choices. Pair interchange makes the six-by-six matrix symmetric. It has six independent diagonal entries and fifteen independent off-diagonal entries, giving twenty-one.</p>"
  },
  "MCQ-31": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Independent volume and shear responses require two moduli. In the changed situation, Any independent pair such as <i>K,μ</i> or <i>Y,ν</i>.</p>"
+  "why": "<p>Knowing <span class=\"fl-inline\">K</span> and <span class=\"fl-inline\">\\mu</span> fixes the two Lamé constants through <span class=\"fl-inline\">\\lambda=K-2\\mu/3</span>. Alternatively measured <span class=\"fl-inline\">Y</span> and <span class=\"fl-inline\">\\nu</span> give <span class=\"fl-inline\">K=Y/[3(1-2\\nu)]</span> and <span class=\"fl-inline\">\\mu=Y/[2(1+\\nu)]</span>. Stability requires physically admissible values.</p>"
  },
  "MCQ-32": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Rotational invariance permits a strain term and a trace times the identity. In the changed situation, The <i>λ e<sub>kk</sub>δ<sub>ij</sub></i> term.</p>"
+  "why": "<p>Traceless means <span class=\"fl-inline\">e_{kk}=0</span>. Its product with <span class=\"fl-inline\">\\lambda\\delta_{ij}</span> is zero. The remaining stress is <span class=\"fl-inline\">2\\mu e_{ij}</span>, which can include nonzero opposing normal stresses as well as shear.</p>"
  },
  "MCQ-33": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Hydrostatic strain activates both Lamé contributions. In the changed situation, A uniform volume change.</p>"
+  "why": "<p>Equal strain along three orthogonal axes changes volume while leaving the shape geometrically similar. The ratio of mean normal stress to fractional volume change is <span class=\"fl-inline\">K</span>. A uniaxial experiment with constrained sides has an additional deviatoric response.</p>"
  },
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>A pure shear must raise energy in a stable passive solid. In the changed situation, It tends to zero.</p>"
+  "why": "<p>A shear wave has <span class=\"fl-inline\">c_T^2=\\mu/\\rho</span>. As <span class=\"fl-inline\">\\mu\\to0^+</span> there is less restoring stress per unit shear. The speed tends to zero, consistent with the loss of a propagating elastic shear mode in the ideal fluid limit.</p>"
  },
  "MCQ-35": {
   "answer": "A",
   "page": 21,
-  "why": "<p>The stress divergence is surface force per volume. In the changed situation, The acceleration vanishes, leaving <i>∂<sub>j</sub>σ<sub>ij</sub>+b<sub>i</sub>=0</i>.</p>"
+  "why": "<p>Static equilibrium sets the acceleration to zero. Each volume element must have cancelling surface and body forces, so <span class=\"fl-inline\">\\partial_j\\sigma_{ij}=-b_i</span>. An equilibrium stress can be both nonzero and nonuniform.</p>"
  },
  "MCQ-36": {
   "answer": "B",
   "page": 21,
-  "why": "<p>A divergence-free displacement creates shear without volume change. In the changed situation, <i>c<sub>T</sub>=√(μ/ρ)</i>.</p>"
+  "why": "<p>With zero body force the transverse equation is <span class=\"fl-inline\">\\rho\\partial_t^2u_y=\\mu\\partial_x^2u_y</span>. Dividing by density reveals <span class=\"fl-inline\">c_T^2=\\mu/\\rho</span>. Taking the positive square root gives the speed.</p>"
  },
  "MCQ-37": {
   "answer": "A",
   "page": 22,
-  "why": "<p>A compressional plane wave includes volumetric and deviatoric strain. In the changed situation, <i>c<sub>L</sub>=√((λ+2μ)/ρ)</i>.</p>"
+  "why": "<p>The longitudinal force density is <span class=\"fl-inline\">(\\lambda+2\\mu)\\partial_x^2u_x</span>. Equating it to <span class=\"fl-inline\">\\rho\\partial_t^2u_x</span> identifies the wave speed. The relevant modulus can also be written <span class=\"fl-inline\">K+4\\mu/3</span>.</p>"
  },
  "MCQ-38": {
   "answer": "A",

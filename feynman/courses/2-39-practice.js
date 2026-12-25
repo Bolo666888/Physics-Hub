@@ -7,31 +7,34 @@ Feynman.add('2-39', 'practice', {
    "choices": [
     "The antisymmetric part of ∇ <b><i>u</i></b>.",
     "The displacement vector alone.",
-    "The symmetric part of ∇ <b><i>u</i></b>.",
+    "The symmetric part of <span class=\"fl-inline\">\\nabla\\mathbf u</span>.",
     "The stress trace only."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>For simple shear <i>u<sub>x</sub>=γ y</i>, what is <i>e<sub>xy</sub></i>?</p>",
+   "prompt": "<p>For a small simple shear <span class=\"fl-inline\">u_x=\\gamma y</span> with <span class=\"fl-inline\">u_y=u_z=0</span>, what is the tensor shear component <span class=\"fl-inline\">e_{xy}</span>?</p>",
    "choices": [
     "<i>γ</i>.",
     "<i>2γ</i>.",
     "Zero.",
-    "<i>γ/2</i>."
-   ]
+    "<span class=\"fl-inline\">\\gamma/2</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>What is the first-order fractional volume change?</p>",
+   "prompt": "<p>Which contraction of the infinitesimal strain tensor gives the fractional change of volume to first order?</p>",
    "choices": [
     "<i>e<sub>xy</sub></i>.",
     "<i>det(e)</i> only.",
-    "<i>e<sub>kk</sub></i>.",
+    "<span class=\"fl-inline\">e_{kk}</span>, summing over <span class=\"fl-inline\">k</span>.",
     "<i>ω<sub>kk</sub></i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('2-39', 'practice', {
     "Components of displacement.",
     "Only the diagonal entries in every coordinate system.",
     "Antisymmetric rotation rates."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>Which stiffness symmetry follows from a strain-energy potential?</p>",
+   "prompt": "<p>Which major symmetry of the linear stiffness tensor follows from a smooth strain-energy potential?</p>",
    "choices": [
-    "<i>C<sub>ijkl</sub>=C<sub>klij</sub></i>.",
+    "<span class=\"fl-inline\">C_{ijkl}=C_{klij}</span>.",
     "<i>C<sub>ijkl</sub>=-C<sub>klij</sub></i>.",
     "<i>C<sub>ijkl</sub>=0</i>.",
     "No index relation."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -64,73 +69,80 @@ Feynman.add('2-39', 'practice', {
     "Two.",
     "Three in all cases.",
     "Twenty-one."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What stress follows from isotropic Hooke law?</p>",
+   "prompt": "<p>What is the isotropic linear stress–strain law in terms of tensor strain <span class=\"fl-inline\">e_{ij}</span> and Lamé parameters <span class=\"fl-inline\">\\lambda,\\mu</span>?</p>",
    "choices": [
     "<i>σ<sub>ij</sub>=μω<sub>ij</sub></i>.",
     "<i>σ<sub>ij</sub>=λδ<sub>ij</sub></i> independent of strain.",
     "<i>σ<sub>ij</sub>=e<sub>kk</sub></i> with no units.",
-    "<i>σ<sub>ij</sub>=2μ e<sub>ij</sub>+λ e<sub>kk</sub>δ<sub>ij</sub></i>."
-   ]
+    "<span class=\"fl-inline\">\\sigma_{ij}=2\\mu e_{ij}+\\lambda e_{kk}\\delta_{ij}</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>What is the isotropic bulk modulus?</p>",
+   "prompt": "<p>Which expression gives the bulk modulus <span class=\"fl-inline\">K</span> of an isotropic solid in terms of its Lamé parameters?</p>",
    "choices": [
-    "<i>K=λ+2μ/3</i>.",
+    "<span class=\"fl-inline\">K=\\lambda+2\\mu/3</span>.",
     "<i>K=λ-μ</i>.",
     "<i>K=μ/3</i>.",
     "<i>K=1/ρ</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What stability condition must the shear modulus satisfy?</p>",
+   "prompt": "<p>For a stable isotropic solid with strictly positive elastic energy for every nonzero small strain, what sign must the shear modulus <span class=\"fl-inline\">\\mu</span> have?</p>",
    "choices": [
     "<i>μ&gt;0</i>.",
     "<i>μ&lt;0</i>.",
     "<i>μ=0</i> for every solid.",
     "Its sign is irrelevant."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>What is local momentum balance in an elastic solid?</p>",
+   "prompt": "<p>For small motion with displacement <span class=\"fl-inline\">\\mathbf u</span>, mass density <span class=\"fl-inline\">\\rho</span>, body force per volume <span class=\"fl-inline\">\\mathbf b</span> and traction <span class=\"fl-inline\">t_i=\\sigma_{ij}n_j</span>, what is local linear momentum balance?</p>",
    "choices": [
     "<i>ρ u<sub>i</sub>=σ<sub>ii</sub></i> only.",
     "<i>∂<sub>j</sub> u<sub>i</sub>=0</i> always.",
     "Stress has no divergence.",
-    "<i>ρ(d²(u)/dt²)<sub>i</sub>=∂<sub>j</sub>σ<sub>ij</sub>+b<sub>i</sub></i>."
-   ]
+    "<span class=\"fl-inline\">\\rho\\,\\partial_t^2 u_i=\\partial_j\\sigma_{ij}+b_i</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Which modulus controls an isotropic transverse wave?</p>",
+   "prompt": "<p>Which elastic modulus controls a transverse plane wave in a homogeneous isotropic bulk solid?</p>",
    "choices": [
     "<i>λ+2μ</i>.",
     "<i>K</i> alone.",
     "<i>μ</i>.",
     "<i>Yρ</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Which modulus controls an isotropic longitudinal plane wave?</p>",
+   "prompt": "<p>Which combination of Lamé constants governs a longitudinal plane wave in a homogeneous isotropic bulk solid?</p>",
    "choices": [
     "<i>μ</i> only.",
-    "<i>λ+2μ</i>.",
+    "<span class=\"fl-inline\">\\lambda+2\\mu</span>.",
     "<i>λ-μ</i>.",
     "<i>ρ/μ</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-39', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A displacement gradient is purely antisymmetric. What is the linear strain?</p>",
+   "prompt": "<p>The displacement gradient at a point is purely antisymmetric and small. What is the infinitesimal strain there?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "Zero; the motion is a local rigid rotation.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A shear strain equal to every antisymmetric component.",
+    "An isotropic compression with trace equal to the rotation angle.",
+    "Zero. The gradient gives an infinitesimal rigid rotation.",
+    "A strain equal to the full gradient."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>The measured engineering shear angle is 0.02. What is <i>e<sub>xy</sub></i>?</p>",
+   "prompt": "<p>A small positive engineering shear angle in the <span class=\"fl-inline\">xy</span> plane is <span class=\"fl-inline\">0.020</span> radians. What is the corresponding tensor strain component <span class=\"fl-inline\">e_{xy}</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "<span class=\"fl-inline\">0.020</span>.",
     "0.01.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">0.040</span>.",
+    "<span class=\"fl-inline\">0.0004</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>A strain has diagonal entries <i>a,b,c</i>. What is its volume strain?</p>",
+   "prompt": "<p>A small strain tensor has diagonal components <span class=\"fl-inline\">a,b,c</span> and may also have shear entries. What is its first-order volume strain?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "<span class=\"fl-inline\">abc</span>.",
+    "<span class=\"fl-inline\">(a+b+c)/3</span>.",
+    "<span class=\"fl-inline\">a^2+b^2+c^2</span>.",
     "<i>a+b+c</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What is special about principal directions?</p>",
+   "prompt": "<p>When the coordinate axes coincide with orthonormal principal strain directions, what happens to the strain components?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "All three diagonal strains must become equal.",
+    "The trace of the strain tensor becomes zero.",
     "Shear components vanish in that local basis.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The displacement gradient must have zero antisymmetric part."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>What maximum independent count remains for a general ordinary elastic solid?</p>",
+   "prompt": "<p>With symmetric stress and strain and a smooth elastic energy, what is the maximum independent stiffness count for a three-dimensional solid without crystal symmetry restrictions?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Eighty-one.",
+    "Thirty-six.",
     "Twenty-one.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Six."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Which pair may be used?</p>",
+   "prompt": "<p>Which choice of constants can parametrize all small-strain linear elastic responses of a stable isotropic solid?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "Any independent pair such as <i>K,μ</i> or <i>Y,ν</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Density and a single static Young's modulus, with no other relation.",
+    "An independent pair such as <span class=\"fl-inline\">K,\\mu</span> or Young's modulus <span class=\"fl-inline\">Y</span> and Poisson ratio <span class=\"fl-inline\">\\nu</span>.",
+    "Shear modulus and its reciprocal.",
+    "Young's modulus and the axial spring stiffness of a bar of known dimensions made of the same material."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>For traceless strain, which Lamé term vanishes?</p>",
+   "prompt": "<p>For a traceless strain in the isotropic linear Hooke law, which term vanishes identically for every such strain?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "The <i>λ e<sub>kk</sub>δ<sub>ij</sub></i> term."
-   ]
+    "The full tensor <span class=\"fl-inline\">2\\mu e_{ij}</span>.",
+    "Every off-diagonal shear stress.",
+    "Both Lamé contributions for all traceless strains.",
+    "The term <span class=\"fl-inline\">\\lambda e_{kk}\\delta_{ij}</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Which motion probes <i>K</i> most directly?</p>",
+   "prompt": "<p>Which deformation probes the bulk modulus directly without adding a shear contribution in an isotropic solid?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "A volume-preserving simple shear.",
     "A uniform volume change.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "An infinitesimal rigid rotation.",
+    "Twisting a circular shaft with a pure torque."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>What happens to transverse-wave speed as <i>μ→0<sup>+</sup></i>?</p>",
+   "prompt": "<p>In an elastic medium of fixed positive density, what happens to transverse wave speed as the shear modulus approaches zero from above?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It approaches the nonzero pressure-wave speed regardless of bulk modulus.",
     "It tends to zero.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It increases as <span class=\"fl-inline\">1/\\sqrt\\mu</span>.",
+    "It remains constant because the density stays fixed."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>In static equilibrium, what changes?</p>",
+   "prompt": "<p>For an elastic body in static equilibrium, what equation relates the stress divergence and body force density <span class=\"fl-inline\">b_i</span>?</p>",
    "choices": [
-    "The acceleration vanishes, leaving <i>∂<sub>j</sub>σ<sub>ij</sub>+b<sub>i</sub>=0</i>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The acceleration vanishes, leaving <span class=\"fl-inline\">\\partial_j\\sigma_{ij}+b_i=0</span>.",
+    "The stress tensor must vanish everywhere.",
+    "The stress divergence must vanish even when a body force acts.",
+    "All displacement gradients must vanish whenever acceleration is zero."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>What is the speed?</p>",
+   "prompt": "<p>A homogeneous isotropic solid has shear modulus <span class=\"fl-inline\">\\mu</span> and mass density <span class=\"fl-inline\">\\rho</span>. What is its transverse wave speed?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "<i>c<sub>T</sub>=√(μ/ρ)</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">c_T=\\sqrt{\\rho/\\mu}</span>.",
+    "<span class=\"fl-inline\">c_T=\\sqrt{\\mu/\\rho}</span>.",
+    "<span class=\"fl-inline\">c_T=\\mu/\\rho</span>.",
+    "<span class=\"fl-inline\">c_T=\\sqrt{(\\lambda+2\\mu)/\\rho}</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Write the speed.</p>",
+   "prompt": "<p>What is the longitudinal plane-wave speed of a homogeneous isotropic bulk solid with Lamé parameters <span class=\"fl-inline\">\\lambda,\\mu</span> and mass density <span class=\"fl-inline\">\\rho</span>?</p>",
    "choices": [
-    "<i>c<sub>L</sub>=√((λ+2μ)/ρ)</i>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">c_L=\\sqrt{(\\lambda+2\\mu)/\\rho}</span>.",
+    "<span class=\"fl-inline\">c_L=\\sqrt{\\mu/\\rho}</span>.",
+    "<span class=\"fl-inline\">c_L=\\sqrt{(\\lambda+\\mu)/\\rho}</span>.",
+    "<span class=\"fl-inline\">c_L=\\sqrt{K/\\rho}</span> for arbitrary nonzero shear modulus."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
