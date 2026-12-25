@@ -52,7 +52,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Modern theory includes QCD-constrained effective interactions and richer operators.</p>",
+  "why": "<p>The scalar factor <span class=\"fl-inline\">e^{-R/\\lambda}/R</span> captures the connection between mediator mass and range. A single central function cannot describe channels with different spin, isospin or tensor dependence. The lesson therefore uses it to estimate the long-distance scale.</p>",
   "other": {
    "B": "<p>QCD and short-range physics cannot be omitted universally.</p>",
    "C": "<p>Nuclear forces have spin, isospin, and tensor structure.</p>",
@@ -62,7 +62,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The antisymmetric spin factor must multiply a symmetric spatial factor to make the total state antisymmetric.</p>",
+  "why": "<p>Exchange multiplies the singlet spin factor by <span class=\"fl-inline\">-1</span>. Since the total two-electron state must also gain a minus sign, the spatial factor must have exchange eigenvalue <span class=\"fl-inline\">+1</span>.</p>",
   "other": {
    "A": "<p>Two antisymmetric factors would make the total state symmetric.</p>",
    "B": "<p>Identical fermions require definite total antisymmetry.</p>",
@@ -72,7 +72,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-08": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Fermions require total antisymmetry, not separate antisymmetry of every factor.</p>",
+  "why": "<p>For complete electron coordinates including spin, <span class=\"fl-inline\">P_{12}\\Psi=-\\Psi</span>. This excludes a nonzero symmetric total state. The sign can come from the spatial part or the spin part when the state factors.</p>",
   "other": {
    "B": "<p>Opposite spins can form an antisymmetric singlet with symmetric space.</p>",
    "C": "<p>The singlet is allowed.</p>",
@@ -82,7 +82,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The cross terms of symmetrized or antisymmetrized amplitudes change spatial energy.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">u</span> and <span class=\"fl-inline\">v</span> be the two assignments of electrons to orbitals on opposite centers. In the combinations <span class=\"fl-inline\">u\\pm v</span> the energy numerator contains</p><span class=\"fl-display\">\\pm2\\operatorname{Re}\\langle u|H|v\\rangle</span><p>in addition to the diagonal terms. After normalization the two spatial symmetries can therefore have different energies under the same Hamiltonian.</p>",
   "other": {
    "A": "<p>Particle labels are not observable sources of force.</p>",
    "B": "<p>No classical crossing is required.</p>",
@@ -92,7 +92,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-10": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Resonance is superposition, not temporal alternation of drawings.</p>",
+  "why": "<p>In a stationary superposition <span class=\"fl-inline\">c_1|K_1\\rangle+c_2|K_2\\rangle</span>, both coefficients acquire the same overall energy phase. Their relative weight stays fixed. The drawings represent possible bond arrangements contributing to one quantum state.</p>",
   "other": {
    "A": "<p>The eigenstate can be stationary.</p>",
    "C": "<p>Six orbitals and many configurations exist.</p>",
@@ -302,17 +302,17 @@ Feynman.add('3-10', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The scalar tail alone is outside its domain.</p>",
+  "why": "<p>Fitting a long-range decay length leaves short-range matrix elements undetermined. Within a low-energy effective theory one includes regulated contact terms appropriate to the channel, fits coefficients to data and checks dependence on resolution. Many-body interactions enter where the system and order require them.</p>",
   "other": {
    "B": "<p>Short-range physics needs modern regulated operators.</p>",
    "C": "<p>Virtual exchange is not a classical orbit.</p>",
-   "D": "<p>Channel and regulator structure cannot be omitted.</p>"
+   "D": "<p>Declaring two channels exact offers no account of the omitted short-range terms or a way to check resolution dependence.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The symmetric spin factor needs an antisymmetric spatial factor.</p>",
+  "why": "<p>The spin triplet is symmetric under electron exchange. The required minus sign must therefore come from space, for instance through <span class=\"fl-inline\">a(1)b(2)-b(1)a(2)</span> for distinct independent orbitals <span class=\"fl-inline\">a,b</span>.</p>",
   "other": {
    "A": "<p>Triplet spin is symmetric, so space must be antisymmetric.</p>",
    "B": "<p>Triplets are allowed with the proper spatial factor.</p>",
@@ -322,7 +322,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-33": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The spatial factor is symmetric, so spin must be antisymmetric.</p>",
+  "why": "<p>The shared spatial orbital gives <span class=\"fl-inline\">\\varphi(\\mathbf r_1)\\varphi(\\mathbf r_2)</span>, unchanged by exchange. The spin state must then change sign, selecting</p><span class=\"fl-display\">\\frac{|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle}{\\sqrt2}.</span>",
   "other": {
    "A": "<p>Same-orbital space is symmetric, requiring singlet spin.</p>",
    "C": "<p>Only the antisymmetric spin combination works.</p>",
@@ -332,7 +332,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-34": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Indistinguishable-assignment cross terms become negligible at large separation.</p>",
+  "why": "<p>In the separated-atom limit the two assignments occupy almost disjoint regions of electron configuration space. Their overlap and exchange matrix element go to zero, leaving the symmetric and antisymmetric combinations degenerate in this model.</p>",
   "other": {
    "A": "<p>Exchange overlap vanishes at large separation.</p>",
    "B": "<p>Separated atoms lose exchange splitting.</p>",
@@ -342,10 +342,10 @@ Feynman.add('3-10', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Symmetry-adapted superposition gives equivalent bonds.</p>",
+  "why": "<p>A rotation by one bond takes any carbon-carbon link into the next. A symmetry-adapted stationary state gives the same bond expectation on every link. Equal lengths support this description without requiring a switching rate between drawings.</p>",
   "other": {
    "A": "<p>Equal bonds indicate delocalized symmetry.</p>",
-   "B": "<p>Stationary resonance is not classical switching.</p>",
+   "B": "<p>An oscillating classical arrangement would require additional evidence for time dependence. The stationary quantum prediction already gives equal bonds.</p>",
    "D": "<p>Coupling is responsible for delocalization.</p>"
   }
  },

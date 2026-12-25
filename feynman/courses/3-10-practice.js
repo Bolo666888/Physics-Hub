@@ -65,11 +65,12 @@ Feynman.add('3-10', 'practice', {
    "page": 5,
    "prompt": "<p>How should the one-boson Yukawa potential be described today?</p>",
    "choices": [
-    "As a historically important effective long-range model, not the complete fundamental nuclear force.",
+    "As an effective description of a long-distance scale with additional structure needed for realistic nuclear forces.",
     "As an exact replacement for QCD at every distance.",
     "As proof that nuclear force has no spin dependence.",
     "As a classical trajectory of visible pions between fixed nucleons."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -80,7 +81,8 @@ Feynman.add('3-10', 'practice', {
     "No definite exchange symmetry.",
     "Zero spatial wavefunction everywhere.",
     "Symmetric."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
@@ -91,7 +93,8 @@ Feynman.add('3-10', 'practice', {
     "Two opposite-spin electrons sharing any spatial orbital.",
     "Every spin singlet.",
     "All molecular bonding between identical fermions."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -102,7 +105,8 @@ Feynman.add('3-10', 'practice', {
     "A collision energy that exists only when trajectories cross.",
     "An interference consequence of indistinguishable assignment amplitudes and required symmetry.",
     "A violation of electron-electron repulsion."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -113,7 +117,8 @@ Feynman.add('3-10', 'practice', {
     "As useful basis configurations contributing to stationary delocalized states.",
     "As the only two electronic states benzene possesses.",
     "As six isolated double bonds with no quantum coupling."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
@@ -343,24 +348,26 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>A calculation probes very short nucleon separation. What approach is needed?</p>",
+   "prompt": "<p>A low-energy calculation of a many-nucleon system needs sensitivity to shorter distances within the effective theory's domain. What should supplement the long-range scalar tail?</p>",
    "choices": [
-    "A regulated modern nuclear interaction with contact and many-body terms, constrained by QCD symmetries and data.",
+    "A regulated interaction with short-range operators and any required many-body terms, constrained by symmetries and data.",
     "The same scalar tail extrapolated without change.",
     "A purely classical pion orbit.",
     "An exact two-state nucleon Hamiltonian with no regulator."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>For a triplet spin state, what spatial symmetry is required?</p>",
+   "prompt": "<p>Two electrons are in a spin triplet. Which spatial exchange symmetry is required?</p>",
    "choices": [
     "Symmetric.",
     "Undefined because triplets violate Pauli exclusion.",
     "Antisymmetric.",
     "Zero at all electron coordinates."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -371,29 +378,32 @@ Feynman.add('3-10', 'practice', {
     "The antisymmetric singlet.",
     "Any of the four two-spin states.",
     "No spin state can accompany same-orbital occupancy."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>The protons are pulled far apart. What happens to exchange splitting?</p>",
+   "prompt": "<p>In the two-assignment model of hydrogen, what happens to the electronic exchange splitting as the protons are pulled far apart?</p>",
    "choices": [
     "It approaches a nonzero universal constant.",
     "It grows with proton separation.",
     "It vanishes with orbital overlap.",
     "It changes sign periodically with no decay."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>A measurement finds equal carbon-carbon bond lengths. What does the model suggest?</p>",
+   "prompt": "<p>In the benzene resonance model, which interpretation is consistent with six equivalent carbon-carbon bonds in the stationary ground state?</p>",
    "choices": [
     "One fixed Kekulé drawing has become exact.",
     "The ring is classically switching faster than measurement.",
     "The stationary electronic state is delocalized rather than one fixed Kekulé drawing.",
     "All pi-electron coupling has vanished."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
