@@ -106,7 +106,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Field energy, inductance, and positivity"
    },
    {
-    "body": "<p><b>Problem.</b> Three unordered pair contributions are <i>3 J</i>, <i>-1 J</i>, and <i>2 J</i>. A source-centered ordered sum counts each twice. Find the corrected total.</p><p><b>Plan.</b> Add unordered pairs once or halve the ordered double sum.</p><p><b>Solution.</b> The pair total is <i>3-1+2=4 J</i>. The ordered sum is <i>8 J</i>, and its factor one half restores <i>4 J</i>.</p><p><b>Interpretation.</b> A signed cross term can be negative while the full energy remains nonnegative.</p><p><b>Verification.</b> Relabeling sources leaves the unordered result unchanged.</p>",
+    "body": "<p><b>Problem.</b> Three distinct pairs of circuits contribute <span class=\"fl-inline\">3\\,\\mathrm J</span>, <span class=\"fl-inline\">-1\\,\\mathrm J</span> and <span class=\"fl-inline\">2\\,\\mathrm J</span> to the energy. A sum over each source and all its neighbors includes each pair twice. Find the corrected cross energy.</p><p><b>Solution.</b> Start with source 1. Its neighbors give pairs <span class=\"fl-inline\">(1,2)</span> and <span class=\"fl-inline\">(1,3)</span>. The sum for source 2 repeats <span class=\"fl-inline\">(2,1)</span> and adds <span class=\"fl-inline\">(2,3)</span>. Source 3 repeats both of its pairs. Reciprocity makes each repetition equal to the original.</p><span class=\"fl-display\">U_{\\rm cross}=\\tfrac12[2(3)+2(-1)+2(2)]\\,\\mathrm J=4\\,\\mathrm J.</span><p>Adding each unordered pair just once also gives <span class=\"fl-inline\">4\\,\\mathrm J</span>. Relabeling the sources changes nothing. A negative pair contribution represents partial cancellation between fields and is consistent with a nonnegative total including the self-energies.</p>",
     "heading": "Worked Example 7 - Pair-counting correction",
     "kind": "example"
    },
@@ -131,7 +131,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Defining A and gauge freedom"
    },
    {
-    "body": "<p><b>Problem.</b> For <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i>, show that field and closed circulation are unchanged for smooth single-valued <i>χ</i>.</p><p><b>Plan.</b> Take a curl and a closed line integral.</p><p><b>Solution.</b> Because ∇ <i>×</i> ∇ <i>χ=0</i>, both potentials give the same <b><i>B</i></b>. Also <i>∮</i> ∇ <i>χ· d</i> <b><i>ℓ</i></b> <i>=0</i>, so closed circulations agree.</p><p><b>Interpretation.</b> Gauge freedom changes representation, not magnetic observation.</p><p><b>Verification.</b> An open-path integral changes by endpoint values and is not independently invariant.</p>",
+    "body": "<p><b>Problem.</b> Suppose <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\chi</span> with <span class=\"fl-inline\">\\chi</span> smooth and single-valued. What changes in the magnetic field and in the circulation around a closed curve?</p><p><b>Solution.</b> Take the curl. The difference contains mixed second derivatives of <span class=\"fl-inline\">\\chi</span> in opposite orders. Smoothness makes them equal, so they cancel.</p><span class=\"fl-display\">\\mathbf B'-\\mathbf B=\\nabla\\times\\nabla\\chi=0.</span><p>Now integrate the difference in potentials from point <span class=\"fl-inline\">a</span> to point <span class=\"fl-inline\">b</span>. The integrand <span class=\"fl-inline\">\\nabla\\chi\\cdot d\\boldsymbol\\ell</span> is the total differential <span class=\"fl-inline\">d\\chi</span>.</p><span class=\"fl-display\">\\int_a^b(\\mathbf A'-\\mathbf A)\\cdot d\\boldsymbol\\ell=\\chi(b)-\\chi(a).</span><p>This can change an open-path integral. On returning to the starting point the endpoint values agree, so a closed circulation is unchanged even for a path around a hole on which the same single-valued gauge function is defined.</p>",
     "heading": "Worked Example 8 - Gauge transformation audit",
     "kind": "example"
    },
@@ -164,7 +164,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Quantum phase and electromagnetic potentials"
    },
    {
-    "body": "<p><b>Problem.</b> A solenoid confines flux <i>4.0×10<sup>−15</sup> Wb</i>. Find <i>A<sub>φ</sub></i> at radius <i>2.0 mm</i> outside.</p><p><b>Plan.</b> Use circular symmetry and <i>2π rA<sub>φ</sub>=Φ<sub>B</sub></i>.</p><p><b>Solution.</b> The magnitude is <i>A<sub>φ</sub>=Φ<sub>B</sub>/(2π r)≈3.18×10<sup>−13</sup> Wb m<sup>−1</sup></i>.</p><p><b>Interpretation.</b> Curl can vanish locally outside while circulation around excluded flux remains nonzero.</p><p><b>Verification.</b> Multiplication by <i>2π r</i> recovers the stated flux.</p>",
+    "body": "<p><b>Problem.</b> An ideal long solenoid confines a flux <span class=\"fl-inline\">4.0\\times10^{-15}\\,\\mathrm{Wb}</span>. Find the azimuthal potential in a cylindrically symmetric gauge at an exterior radius <span class=\"fl-inline\">2.0\\,\\mathrm{mm}</span>.</p><p><b>Solution.</b> The circle encloses the full flux even though the field on its circumference vanishes. By Stokes’ theorem, <span class=\"fl-inline\">2\\pi r A_\\phi=\\Phi_B</span> in the chosen gauge. The circumference is about <span class=\"fl-inline\">1.26\\times10^{-2}\\,\\mathrm m</span>.</p><span class=\"fl-display\">A_\\phi=\\frac{\\Phi_B}{2\\pi r}\\simeq3.18\\times10^{-13}\\,\\mathrm{Wb/m}.</span><p>Outside the solenoid <span class=\"fl-inline\">rA_\\phi</span> is constant, so the axial curl <span class=\"fl-inline\">(1/r)d(rA_\\phi)/dr</span> is zero there. Multiplying the potential by the circumference recovers the enclosed flux at every exterior radius.</p>",
     "heading": "Worked Example 9 - Potential outside an ideal solenoid",
     "kind": "example"
    },
@@ -173,7 +173,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Closed-path phase, flux, and gauge invariance"
    },
    {
-    "body": "<p><b>Problem.</b> An electron loop encloses flux magnitude <i>1.0×10<sup>−15</sup> Wb</i>. Use <i>e=1.602×10<sup>−19</sup> C</i> and ℏ<i>=1.055×10<sup>−34</sup> J s</i>.</p><p><b>Plan.</b> Compute <i>eΦ<sub>B</sub>/</i>ℏ.</p><p><b>Solution.</b> The phase magnitude is about <i>1.52 rad</i>. Its sign depends on electron charge and loop orientation.</p><p><b>Interpretation.</b> The effect can be sizable with negligible local field on the paths.</p><p><b>Verification.</b> Charge times flux has action units, making the ratio dimensionless.</p>",
+    "body": "<p><b>Problem.</b> Two coherent electron paths form a loop enclosing flux of magnitude <span class=\"fl-inline\">1.0\\times10^{-15}\\,\\mathrm{Wb}</span>. Find the magnitude of the magnetic phase shift using <span class=\"fl-inline\">e=1.602\\times10^{-19}\\,\\mathrm C</span> and <span class=\"fl-inline\">\\hbar=1.055\\times10^{-34}\\,\\mathrm{J\\,s}</span>.</p><p><b>Solution.</b> Subtracting the two path phases gives the integral of the vector potential around a closed loop multiplied by <span class=\"fl-inline\">q/\\hbar</span>. The circulation is the signed flux.</p><span class=\"fl-display\">\\Delta\\varphi=\\frac{q\\Phi_B}{\\hbar},\\qquad q=-e.</span><p>The product <span class=\"fl-inline\">e|\\Phi_B|</span> is <span class=\"fl-inline\">1.602\\times10^{-34}\\,\\mathrm{J\\,s}</span>. Dividing by <span class=\"fl-inline\">\\hbar</span> gives a phase magnitude of about <span class=\"fl-inline\">1.52\\,\\mathrm{rad}</span>. Swapping the paths reverses the sign. This shift can occur with negligible magnetic field along both paths.</p>",
     "heading": "Worked Example 10 - Aharonov-Bohm phase",
     "kind": "example"
    },
@@ -182,7 +182,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "The Aharonov-Bohm experiment"
    },
    {
-    "body": "<p><b>Problem.</b> What flux change returns the phase of a charge magnitude <i>e</i> by <i>2π</i>?</p><p><b>Plan.</b> Set <i>eΔΦ/</i>ℏ<i>=2π</i>.</p><p><b>Solution.</b> The period is <i>ΔΦ=h/e≈4.14×10<sup>−15</sup> Wb</i>.</p><p><b>Interpretation.</b> A coherent carrier of charge magnitude <i>2e</i> has half this basic period.</p><p><b>Verification.</b> Substitution gives exactly one phase turn.</p>",
+    "body": "<p><b>Problem.</b> How much must the enclosed flux change for a particle of charge magnitude <span class=\"fl-inline\">e</span> to accumulate one additional turn of relative phase?</p><p><b>Solution.</b> Interference depends on the phase modulo <span class=\"fl-inline\">2\\pi</span>. At fixed geometry set the magnitude of the extra phase equal to one full turn.</p><span class=\"fl-display\">\\frac{e|\\Delta\\Phi|}{\\hbar}=2\\pi,\\qquad |\\Delta\\Phi|=\\frac{h}{e}.</span><p>Using <span class=\"fl-inline\">h=2\\pi\\hbar</span> gives approximately <span class=\"fl-inline\">4.14\\times10^{-15}\\,\\mathrm{Wb}</span>. For a coherent carrier of charge magnitude <span class=\"fl-inline\">2e</span> the same flux gives twice the phase change, so the period halves to about <span class=\"fl-inline\">2.07\\times10^{-15}\\,\\mathrm{Wb}</span>.</p>",
     "heading": "Worked Example 11 - Flux period",
     "kind": "example"
    },
@@ -211,7 +211,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Static shortcuts and general Maxwell laws"
    },
    {
-    "body": "<p><b>Problem.</b> An apparatus is <i>0.30 m</i> across and driven at <i>2.0 MHz</i>. Estimate <i>η=ω L/c</i>.</p><p><b>Plan.</b> Use <i>ω=2π f</i> and <i>c=3.0×10<sup>8</sup> m s<sup>−1</sup></i>.</p><p><b>Solution.</b> The ratio is <i>η≈1.26×10<sup>−2</sup></i>.</p><p><b>Interpretation.</b> Retardation is small but not zero; acceptable error depends on the application.</p><p><b>Verification.</b> The dimensionless ratio grows with both frequency and size.</p>",
+    "body": "<p><b>Problem.</b> An apparatus is <span class=\"fl-inline\">0.30\\,\\mathrm m</span> across and driven at <span class=\"fl-inline\">2.0\\,\\mathrm{MHz}</span>. Estimate <span class=\"fl-inline\">\\eta=\\omega L/c</span> and interpret the result.</p><p><b>Solution.</b> Light takes <span class=\"fl-inline\">L/c=1.0\\times10^{-9}\\,\\mathrm s</span> to cross the apparatus at <span class=\"fl-inline\">c=3.0\\times10^8\\,\\mathrm{m/s}</span>. During this time the drive advances by a fraction <span class=\"fl-inline\">fL/c=0.0020</span> of a cycle. Convert that fraction to radians.</p><span class=\"fl-display\">\\eta=2\\pi f\\frac{L}{c}\\simeq1.26\\times10^{-2}.</span><p>The propagation delay corresponds to about <span class=\"fl-inline\">0.72^\\circ</span> of phase. A quasistatic estimate may suffice for gross amplitudes, while a measurement resolving a tenth of a degree could detect this delay. Doubling either the frequency or the size doubles the estimate.</p>",
     "heading": "Worked Example 12 - Quasistatic scale",
     "kind": "example"
    },
