@@ -276,7 +276,7 @@ Feynman.add('2-02', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Let <i>T(x,t)=T<sub>b</sub>+A(t)cos(kx)</i>. Find the amplitude equation and solution.</p><p><b>Plan.</b> Insert the separated form into the one-dimensional heat equation.</p><p><b>Solution.</b> Because <i>∂<sub>x</sub><sup>2</sup>T=-k<sup>2</sup>Acos(kx)</i>, matching coefficients gives <i>dA/dt=-Dk<sup>2</sup>A</i>, so <i>A=A<sub>0</sub>e<sup>−Dk</sup><sub>2</sub><sup>t</sup></i>.</p><p><b>Interpretation.</b> Short wavelengths with large (k) decay fastest, explaining smoothing.</p><p><b>Check.</b> The decay time (1/(<i>Dk<sup>2</sup></i>)) has time units and is positive.</p>",
+    "body": "<p><b>Problem.</b> Let <i>T(x,t)=T<sub>b</sub>+A(t)cos(kx)</i>. Find the amplitude equation and solution.</p><p><b>Plan.</b> Insert the separated form into the one-dimensional heat equation.</p><p><b>Solution.</b> Because <i>∂<sub>x</sub><sup>2</sup>T=-k<sup>2</sup>Acos(kx)</i>, matching coefficients gives <i>dA/dt=-Dk<sup>2</sup>A</i>, so <i>A=A<sub>0</sub></i><span class=\"fl-inline\">e^{-Dk^2t}</span>.</p><p><b>Interpretation.</b> Short wavelengths with large (k) decay fastest, explaining smoothing.</p><p><b>Check.</b> The decay time (1/(<i>Dk<sup>2</sup></i>)) has time units and is positive.</p>",
     "heading": "Worked Example 12 - Sinusoidal smoothing",
     "kind": "example"
    },

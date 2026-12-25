@@ -245,7 +245,7 @@ Feynman.add('2-07', 'practice', {
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>For <i>φ=φ<sub>0</sub>e<sup>−x/λ</sup><sub>D</sub></i>, what fraction remains at <i>x=λ<sub>D</sub></i>?</p>",
+   "prompt": "<p>For <i>φ=φ<sub>0</sub></i><span class=\"fl-inline\">e^{-x/\\lambda_D}</span>, what fraction remains at <i>x=λ<sub>D</sub></i>?</p>",
    "choices": [
     "Exactly zero.",
     "<i>e<sup>−1</sup></i>",
@@ -281,9 +281,9 @@ Feynman.add('2-07', 'practice', {
    "prompt": "<p>Which solution of <i>d<sup>2</sup>φ/dx<sup>2</sup>=φ/λ<sub>D</sub><sup>2</sup></i> is retained for <i>x&gt;0</i> when the disturbance must vanish at infinity?</p>",
    "choices": [
     "<i>Acos(x/λ<sub>D</sub>)</i>",
-    "<i>Ae<sup>x/λ</sup><sub>D</sub></i>",
+    "<i>A</i><span class=\"fl-inline\">e^{x/\\lambda_D}</span>",
     "<i>Ax<sup>2</sup></i>",
-    "<i>Ae<sup>−x/λ</sup><sub>D</sub></i>"
+    "<i>A</i><span class=\"fl-inline\">e^{-x/\\lambda_D}</span>"
    ]
   },
   {

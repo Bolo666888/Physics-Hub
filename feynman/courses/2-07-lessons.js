@@ -156,7 +156,7 @@ Feynman.add('2-07', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Why is the growing solution <i>e<sup>x/λ</sup><sub>D</sub></i> rejected outside a single planar surface?</p>",
+    "body": "<p><b>Question.</b> Why is the growing solution <span class=\"fl-inline\">e^{x/\\lambda_D}</span> rejected outside a single planar surface?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p><b>Answer.</b> It diverges instead of approaching the neutral bulk potential as distance grows. Boundary conditions, not the differential equation alone, eliminate that mathematical branch.</p>"
