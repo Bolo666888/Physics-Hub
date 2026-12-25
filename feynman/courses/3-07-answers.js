@@ -2,19 +2,19 @@ Feynman.add('3-07', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The one-component Schrödinger equation integrates to a unit-modulus dynamical phase.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">|\\psi(t)\\rangle=c(t)|E\\rangle</span> with <span class=\"fl-inline\">H|E\\rangle=E|E\\rangle</span>. Schrödinger's equation reduces to</p><span class=\"fl-display\">i\\hbar\\dot c=Ec,\\qquad c(t)=c(0)e^{-iEt/\\hbar}.</span><p>The energy is real, so the phase factor has modulus one. All components of this energy eigenstate acquire it together.</p>",
   "other": {
    "A": "<p>Unitary evolution preserves norm.</p>",
-   "B": "<p>The amplitude changes even when probabilities are stationary.</p>",
+   "B": "<p>The ket is constant in time only for a special choice such as <span class=\"fl-inline\">E=0</span>. In general its complex phase evolves.</p>",
    "C": "<p>A closed eigenstate does not randomly change energy.</p>"
   }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Only a common phase evolves, so absolute squares and expectation values are fixed.</p>",
+  "why": "<p>For a time-independent test state <span class=\"fl-inline\">|a\\rangle</span>, the transition amplitude is <span class=\"fl-inline\">e^{-iEt/\\hbar}\\langle a|E\\rangle</span>. Taking its squared magnitude removes the common phase,</p><span class=\"fl-display\">P(a,t)=|\\langle a|E\\rangle|^2.</span><p>This holds for every fixed analyzer, so the measurement statistics are stationary.</p>",
   "other": {
-   "A": "<p>The amplitude phase does change.</p>",
+   "A": "<p>A nonzero energy eigenvalue gives an evolving phase while leaving the probabilities fixed.</p>",
    "C": "<p>Definite energy often implies delocalization rather than known position.</p>",
    "D": "<p>Any eigenvalue can define a stationary state.</p>"
   }
@@ -22,7 +22,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-03": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Different dynamical phase rates create a time-dependent relative phase.</p>",
+  "why": "<p>Take a superposition with amplitudes <span class=\"fl-inline\">a,b</span> at distinct energies and a test that overlaps both components. The cross term in its probability contains</p><span class=\"fl-display\">2\\operatorname{Re}(A^*B e^{-i(E_2-E_1)t/\\hbar}),</span><p>where <span class=\"fl-inline\">A,B</span> include the prepared amplitudes and test overlaps. The beat requires coherence and a measurement sensitive to both contributions.</p>",
   "other": {
    "A": "<p>One phase is global.</p>",
    "C": "<p>A common shift cancels from energy differences.</p>",
@@ -32,7 +32,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The added phase is common to every component and cancels from observables.</p>",
+  "why": "<p>For an energy shift common to all components, the evolution operator factorizes,</p><span class=\"fl-display\">e^{-i(H+AI)t/\\hbar}=e^{-iAt/\\hbar}e^{-iHt/\\hbar}.</span><p>Because the first factor is a common phase, it cancels in probabilities. The differences <span class=\"fl-inline\">(E_i+A)-(E_j+A)</span> also remain <span class=\"fl-inline\">E_i-E_j</span>.</p>",
   "other": {
    "A": "<p>Energy differences are unchanged.</p>",
    "B": "<p>A unit phase does not decay probability.</p>",
@@ -42,9 +42,9 @@ Feynman.add('3-07', 'answers', {
  "MCQ-05": {
   "answer": "D",
   "page": 4,
-  "why": "<p>A decaying subsystem is not closed and cannot retain a single infinitely sharp atomic energy forever.</p>",
+  "why": "<p>A bare excited atom with the field in vacuum couples to states containing a lower atomic level and an emitted photon. The initial preparation is therefore generally a superposition of exact energies of the coupled system. Its finite lifetime gives the spectral line a natural width while total energy remains conserved.</p>",
   "other": {
-   "A": "<p>Excited energies are nonzero.</p>",
+   "A": "<p>Choosing a zero of energy cannot prevent the state from coupling to other atom–field configurations.</p>",
    "B": "<p>Decay still has quantum phases.</p>",
    "C": "<p>The total atom-plus-field energy is conserved.</p>"
   }
@@ -252,7 +252,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The common phase cancels between bra and ket.</p>",
+  "why": "<p>For an energy eigenket the time-dependent bra and ket carry opposite phases. For any fixed observable <span class=\"fl-inline\">O</span>,</p><span class=\"fl-display\">\\langle O\\rangle_t=e^{iEt/\\hbar}e^{-iEt/\\hbar}\\langle E|O|E\\rangle</span><span class=\"fl-display\">=\\langle E|O|E\\rangle.</span><p>This result only needs the state to have a definite energy. The observable need not commute with the Hamiltonian.</p>",
   "other": {
    "A": "<p>A common eigenstate phase cancels from the expectation.</p>",
    "C": "<p>Unit-modulus phase does not cause decay.</p>",
@@ -262,7 +262,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-27": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Stationary refers to probability behavior, not necessarily zero momentum.</p>",
+  "why": "<p>On a free ring of circumference <span class=\"fl-inline\">L</span> choose <span class=\"fl-inline\">k=2\\pi n/L</span> with <span class=\"fl-inline\">n\\ne0</span>. A stationary momentum eigenstate has wavefunction</p><span class=\"fl-display\">\\psi(x,t)=L^{-1/2}e^{i(kx-Et/\\hbar)}.</span><p>Its density is the constant <span class=\"fl-inline\">1/L</span>, yet its momentum is <span class=\"fl-inline\">\\hbar k</span>. It even carries a steady probability current <span class=\"fl-inline\">\\hbar k/(mL)</span>.</p>",
   "other": {
    "A": "<p>A momentum-energy plane wave can be stationary in its density.</p>",
    "B": "<p>Zero energy is not required.</p>",
@@ -272,7 +272,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Relative phase accumulates at the energy difference divided by ℏ.</p>",
+  "why": "<p>Divide the dynamical phase of component two by that of component one. The ratio is <span class=\"fl-inline\">e^{-i(E_2-E_1)t/\\hbar}</span>, so an interference term completes a cycle in <span class=\"fl-inline\">2\\pi\\hbar/|E_2-E_1|</span> for unequal energies. The beat angular frequency is therefore</p><span class=\"fl-display\">\\omega_b=\\frac{|E_2-E_1|}{\\hbar}.</span>",
   "other": {
    "A": "<p>Beats use a difference, not a sum.</p>",
    "C": "<p>This has wrong dimensions for angular frequency.</p>",
@@ -282,7 +282,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-29": {
   "answer": "C",
   "page": 13,
-  "why": "<p>A state-selective energy offset is not global: it preserves both magnitudes but changes the phase compared with the unshifted component.</p>",
+  "why": "<p>After removing the known unshifted evolution, the two components are</p><span class=\"fl-display\">a|1\\rangle+b e^{-iAT/\\hbar}|2\\rangle.</span><p>The populations are unchanged, but a coherent recombination can compare the phases. For <span class=\"fl-inline\">AT=\\pi\\hbar</span> the shifted component reverses sign and a constructive contribution can become destructive.</p>",
   "other": {
    "A": "<p>A state-selective shift changes a relative phase.</p>",
    "B": "<p>Unitary phase evolution preserves each component magnitude.</p>",
@@ -292,7 +292,7 @@ Feynman.add('3-07', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Lifetime and energy resolution are inversely related.</p>",
+  "why": "<p>For exponential population decay <span class=\"fl-inline\">e^{-t/\\tau}</span> the amplitude envelope is <span class=\"fl-inline\">e^{-t/(2\\tau)}</span>. Its frequency-domain intensity has the shape</p><span class=\"fl-display\">I(\\omega)\\propto\\frac1{(\\omega-\\omega_0)^2+1/(4\\tau^2)}.</span><p>Half-maximum occurs at offsets <span class=\"fl-inline\">\\pm1/(2\\tau)</span>, so the full natural width in angular frequency is <span class=\"fl-inline\">1/\\tau</span>. Halving the lifetime doubles this width.</p>",
   "other": {
    "A": "<p>Shorter time means poorer energy resolution.</p>",
    "B": "<p>Lifetime and linewidth are linked.</p>",

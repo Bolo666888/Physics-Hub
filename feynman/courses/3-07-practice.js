@@ -9,7 +9,8 @@ Feynman.add('3-07', 'practice', {
     "It remains numerically identical with no phase change.",
     "It jumps randomly among all energies.",
     "It gains the phase <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,18 +21,20 @@ Feynman.add('3-07', 'practice', {
     "Its probabilities for time-independent observables do not change.",
     "The particle has a known classical position.",
     "Its energy must be zero."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>What produces observable quantum beats?</p>",
+   "prompt": "<p>Which preparation can give observable quantum beats in a measurement that mixes the energy components?</p>",
    "choices": [
     "One isolated energy component alone.",
     "A coherent superposition of components with different energies.",
     "A global energy shift applied equally to all components.",
     "Adding probabilities before amplitudes."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('3-07', 'practice', {
     "All probabilities decay.",
     "The momentum necessarily doubles.",
     "The whole state gains a global factor <span class=\"fl-inline\">e^{-iAt/\\hbar}</span>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>Why is a finite-lived excited atom not an exact stationary level of the atom alone?</p>",
+   "prompt": "<p>Why is an initially excited atom with a finite radiative lifetime, together with the vacuum field, generally not an exact eigenstate of the full atom–field Hamiltonian?</p>",
    "choices": [
     "Its energy is exactly zero.",
     "It cannot have any phase.",
     "Energy conservation fails during decay.",
     "It couples to lower atom states plus radiation and has a finite energy width."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -284,18 +289,20 @@ Feynman.add('3-07', 'practice', {
     "It remains constant.",
     "It decays because the state phase rotates.",
     "It is defined only when the eigenvalue is zero."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
    "prompt": "<p>Can a stationary state have nonzero momentum?</p>",
    "choices": [
-    "No; stationarity requires zero momentum.",
+    "A stationary density forces zero momentum.",
     "Only if the total energy is zero.",
     "Only during the instant of a momentum measurement.",
-    "Yes."
-   ]
+    "A stationary state can have nonzero momentum, as for a traveling mode on a ring."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
@@ -306,7 +313,8 @@ Feynman.add('3-07', 'practice', {
     "<i>|E<sub>2</sub>-E<sub>1</sub>|/</i>ℏ.",
     "<i>E<sub>1</sub>E<sub>2</sub>/</i>ℏ.",
     "Zero for every superposition of energy eigenstates."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
@@ -317,18 +325,20 @@ Feynman.add('3-07', 'practice', {
     "The affected component loses normalization.",
     "The relative component phase gains <span class=\"fl-inline\">e^{-iAT/\\hbar}</span> and can shift interference.",
     "The offset automatically destroys coherence."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>How does a shorter lifetime affect linewidth qualitatively?</p>",
+   "prompt": "<p>With exponential population decay and a stable lower level, how does shortening the upper-level lifetime affect the natural linewidth?</p>",
    "choices": [
     "It narrows the natural line.",
     "It leaves lifetime width unchanged.",
     "It moves the transition frequency to zero without broadening.",
     "It broadens the line."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",
