@@ -144,7 +144,7 @@ Feynman.add('1-49', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Two different pairs <i>(n,m)</i> can have the same frequency. This is degeneracy. For a square <i>a=b</i>, frequency depends on <i>n<sup>2</sup>+m<sup>2</sup></i>, so <i>(1,2)</i> and <i>(2,1)</i> are degenerate. Any linear combination of the two is also a mode at that same frequency, producing rotated or mixed nodal patterns.</p><p>For a non-square rectangle, swapping indices generally changes frequency. More importantly, the sequence of <i>√((n/a)<sup>2</sup>+(m/b)<sup>2</sup>)</i> values is not a list of integer multiples of one fundamental. Natural frequencies exist, but harmonic spacing is special rather than universal.</p>",
+    "body": "<p>Two independent modes can have the same frequency. This is degeneracy. On a square, <span class=\"fl-inline\">\\omega_{nm}</span> depends on <span class=\"fl-inline\">n^2+m^2</span>, so the <span class=\"fl-inline\">(1,2)</span> and <span class=\"fl-inline\">(2,1)</span> modes are degenerate. A nonzero linear combination is another spatial mode at that frequency, and its nodal lines need not lie along the axes.</p><p>On a nonsquare rectangle, exchanging different indices changes the frequency. Other pairs of indices can still yield equal frequencies. For any rectangle the two squared wave-number components add before the square root,</p><span class=\"fl-display\">f_{nm}=\\frac c2\\sqrt{(n/a)^2+(m/b)^2}.</span><p>On a square, <span class=\"fl-inline\">f_{12}/f_{11}=\\sqrt{5/2}</span>. Confinement picks out discrete frequencies, and this ratio shows why the resulting spectrum need not be a harmonic series.</p>",
     "heading": "Degeneracy and nonharmonic spectra",
     "major": true
    },
@@ -160,7 +160,7 @@ Feynman.add('1-49', 'lessons', [
     "answer": "<p><b>Resolution.</b> No. Boundary constraints use multiple indices, and their squared contributions add before a square root. Some accidental integer ratios occur, but a universal harmonic ladder does not.</p>"
    },
    {
-    "body": "<p>The official lecture also derives rectangular conditions through reflected plane waves. If a wave vector makes angle <i>θ</i>, the boundary spacings require integer half-wavelength fits in each direction. In component form,</p><span class=\"fl-display\">k_xa=n\\pi,\\quad  k_yb=m\\pi</span><p>For <i>a=2b</i>,</p><span class=\"fl-display\">\\omega _{nm}^2=\\left(\\frac{\\pi c}b\\right)^2\\frac{n^2+4m^2}4</span><p>with index naming depending on axis convention. The important feature is the quadratic combination, not which letter labels which direction.</p>",
+    "body": "<p>A wave vector making angle <span class=\"fl-inline\">\\theta</span> with the positive <span class=\"fl-inline\">x</span> axis has components <span class=\"fl-inline\">k_x=k\\cos\\theta</span> and <span class=\"fl-inline\">k_y=k\\sin\\theta</span>. Reflection at a vertical edge reverses <span class=\"fl-inline\">k_x</span>, while reflection at a horizontal edge reverses <span class=\"fl-inline\">k_y</span>. The four directions combine to form the product of sines that vanishes on the edges. Each direction must fit an integer number of half-waves between opposite edges,</p><span class=\"fl-display\">k_xa=n\\pi,\\quad  k_yb=m\\pi</span><p>For a membrane of width <span class=\"fl-inline\">a=2b</span> and height <span class=\"fl-inline\">b</span>, substitute <span class=\"fl-inline\">k_x=n\\pi/(2b)</span> and <span class=\"fl-inline\">k_y=m\\pi/b</span> into <span class=\"fl-inline\">\\omega^2=c^2(k_x^2+k_y^2)</span>. This gives</p><span class=\"fl-display\">\\omega _{nm}^2=\\left(\\frac{\\pi c}b\\right)^2\\frac{n^2+4m^2}4</span><p>With this choice of axes the shorter vertical dimension makes a given vertical index contribute four times as much to the squared frequency as the same horizontal index.</p>",
     "heading": "Reflection geometry and the chapter's a=2b example",
     "major": true
    },
@@ -178,6 +178,17 @@ Feynman.add('1-49', 'lessons', [
     "body": "<p><b>Problem.</b> If sound speed in a cavity rises by a factor <i>2.8</i> while geometry remains fixed, how do ideal acoustic mode frequencies change?</p><p><b>Solution.</b> Allowed wave numbers are fixed by geometry, while <i>ω=ck</i>. Every ideal mode frequency rises by the same factor <i>2.8</i>.</p><p><b>Safety note.</b> This scaling example is theoretical. Inhaling gases can cause oxygen deprivation and should not be performed as a casual experiment.</p>",
     "heading": "Worked Example 12 - Scaling cavity modes",
     "kind": "example"
+   },
+   {
+    "heading": "Worked example - Degeneracy without a square",
+    "kind": "example",
+    "body": "<p><b>Problem.</b> The edges of a uniform rectangular membrane have lengths <span class=\"fl-inline\">a=2b</span> and <span class=\"fl-inline\">b</span>. Can two different patterns share a frequency even though interchanging the indices changes it?</p><p><b>Solution.</b> Factor the frequency as <span class=\"fl-inline\">f_{nm}=c\\sqrt{n^2+4m^2}/(4b)</span>. Compare a four-column pattern with one row to a two-column pattern with two rows,</p><span class=\"fl-display\">4^2+4(1)^2=20,\\qquad 2^2+4(2)^2=20.</span><p>Thus <span class=\"fl-inline\">f_{41}=f_{22}=c\\sqrt{20}/(4b)</span>. Their nodal grids differ. The first has three vertical interior lines and the second has one vertical and one horizontal. They are independent because their sine factors are orthogonal.</p><p><b>Check.</b> The swapped pair <span class=\"fl-inline\">(1,4)</span> instead gives <span class=\"fl-inline\">1+4(16)=65</span>. This degeneracy relies on the numerical aspect ratio, not a symmetry that interchanges the two axes.</p>"
+   },
+   {
+    "heading": "Self-check · Splitting the rectangular pair",
+    "kind": "check",
+    "body": "<p>Start with <span class=\"fl-inline\">a=2b</span> and increase <span class=\"fl-inline\">a</span> slightly at fixed <span class=\"fl-inline\">b</span> and wave speed. Which of <span class=\"fl-inline\">(4,1)</span> and <span class=\"fl-inline\">(2,2)</span> has the lower frequency afterward?</p>",
+    "answer": "<p>Compare the squares before taking square roots,</p><span class=\"fl-display\">f_{41}^2-f_{22}^2=\\frac{3c^2}{4}\\left(\\frac4{a^2}-\\frac1{b^2}\\right).</span><p>At <span class=\"fl-inline\">a=2b</span> the difference vanishes. For <span class=\"fl-inline\">a&gt;2b</span> it is negative, so <span class=\"fl-inline\">(4,1)</span> is lower. Increasing the width relaxes the curvature more for the shape with four columns.</p>"
    }
   ]
  },
@@ -368,7 +379,7 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A square membrane is stretched slightly so its side lengths become <i>a</i> and <i>1.01a</i>. Qualitatively compare the former <i>(1,2)</i> and <i>(2,1)</i> modes.</p><p><b>Solution.</b> Their squared-frequency factors become</p><span class=\"fl-display\">\\frac{1^2}{a^2}+\\frac{2^2}{(1.01a)^2}\\quad \\text{and}\\quad \\frac{2^2}{a^2}+\\frac{1^2}{(1.01a)^2}</span><p>They are no longer equal. The mode with more half-wavelengths along the shorter side has the higher frequency because it requires greater spatial curvature there.</p>",
+    "body": "<p><b>Problem.</b> A square membrane is stretched slightly so that its sides are <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">1.01a</span>. Compare the original <span class=\"fl-inline\">(1,2)</span> and <span class=\"fl-inline\">(2,1)</span> modes at fixed wave speed.</p><p><b>Solution.</b> After dividing the squared frequencies by <span class=\"fl-inline\">c^2/4</span>, the two factors are</p><span class=\"fl-display\">\\frac{1^2}{a^2}+\\frac{2^2}{(1.01a)^2}\\quad \\text{and}\\quad \\frac{2^2}{a^2}+\\frac{1^2}{(1.01a)^2}</span><p>The second exceeds the first by <span class=\"fl-inline\">3[1-(1.01)^{-2}]/a^2</span>. The <span class=\"fl-inline\">(2,1)</span> mode has more half-waves along the shorter side, giving the higher frequency. Quantitatively,</p><span class=\"fl-display\">\\frac{f_{21}}{f_{12}}=\\sqrt{\\frac{4+(1.01)^{-2}}{1+4(1.01)^{-2}}}\\simeq1.006.</span><p>The one-percent change of shape produces about a <span class=\"fl-inline\">0.6\\%</span> split. Setting the aspect ratio back to one restores the degeneracy.</p>",
     "heading": "Worked Example 23 - Degeneracy lifting",
     "kind": "example"
    },
