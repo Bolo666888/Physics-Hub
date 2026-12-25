@@ -5,33 +5,33 @@ Feynman.add('2-02', 'lessons', [
   "page": 5,
   "groups": [
    {
-    "body": "<p>A differential equation may encode a theory exactly, yet knowing its symbols is not the same as predicting what a real arrangement will do. Physical understanding includes identifying dominant terms, anticipating symmetry, estimating scales, knowing which approximation is controlled, and recognizing how boundary and initial data shape solutions. Pictures such as field lines can support that understanding, but they remain secondary to equations when the picture's assumptions fail. The productive strategy alternates between exact mathematics and qualitative checks.</p><p>The central claim is <b>physical understanding combines exact field equations with qualitative control of scales,</b> <b>symmetry, limits, and characteristic solution behavior</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>law+boundary data+physical estimates→testable behavior.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Two metal rods start out warm. Cold clamps keep the ends of the first rod at room temperature. The ends of the second rod are insulated. The same heat equation governs both rods, yet one can lose energy through the ends and the other cannot. Predicting the outcome starts with knowing what is free to change and what is held fixed.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "What a field equation can tell you",
     "kind": "part",
-    "body": ""
+    "body": "<p>At any interior point the equation relates rates of change to nearby values of the field. The heat equation for a uniform rod without sources is</p><span class=\"fl-display\">\\frac{\\partial T}{\\partial t}=D\\frac{\\partial^2T}{\\partial x^2},\\qquad D&gt;0.</span><p>Near a smooth, sharply curved temperature maximum the curvature is negative, so that part cools. At a minimum with positive curvature the temperature rises. This sign test predicts smoothing before any initial profile has been specified.</p>"
    },
    {
-    "body": "<p>A law constrains a family of possible fields; sources, boundaries, and initial conditions select one member. Understanding includes knowing whether solutions smooth, spread, oscillate, decay, or preserve a quantity without solving every case in closed form.</p>",
-    "heading": "Equations and solution character"
+    "body": "<p>The local law alone permits every temperature profile linear in <span class=\"fl-inline\">x</span> as a steady solution. To pick one, specify the end conditions. Equal cold clamps give a constant final temperature equal to the clamp temperature. Insulated ends impose zero slope instead. The final constant in that case follows from the initial energy because no heat escapes.</p><p>For an evolving field also give the initial distribution and any sources. Ask which quantities can be conserved, which disturbances decay or spread, and whether the law can produce oscillations. A first-order relaxation law and a second-order oscillator lead to very different predictions even when both have the same equilibrium.</p>",
+    "heading": "Selecting the physical solution"
    },
    {
-    "body": "<p>Contours, field lines, circuit analogies, and small-box arguments isolate structure that may be hidden in components. A good picture identifies invariants and limitations rather than replacing the law.</p>",
-    "heading": "Pictures as controlled models"
+    "body": "<p>A contour plot shows where a scalar changes rapidly. A field-line sketch shows the direction of a vector. A circuit analogy can expose a conserved current and a small box can expose a local imbalance. Each picture leaves something out. Two drawings can use very different numbers of field lines for exactly the same field. A calibration is needed before line spacing gives numerical values.</p>",
+    "heading": "Testing a physical picture"
    },
    {
-    "body": "<p>Before calculating, list the field, source, material constants, and data imposed on boundaries or at the initial time. Estimate a characteristic length and time. Predict symmetry and sign. After calculation, compare the result with those predictions and with at least one limit. If the result disagrees, decide whether the algebra, the approximation, or the initial intuition needs revision.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>List the unknown field, sources, material constants and imposed data. Mark a characteristic length and time. Use symmetry to predict a zero component or the sign of a change. After solving, test one limit. For the insulated rod, any proposed solution whose mean temperature drifts must be checked for a missing source, a boundary error or a faulty approximation.</p>",
+    "heading": "A prediction to make before calculating",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A mode amplitude obeys <i>dA/dt=-A/τ</i>. Without solving first, predict sign, equilibrium, and timescale; then solve.</p><p><b>Plan.</b> Use the derivative sign and fixed point before separating variables.</p><p><b>Solution.</b> For positive <i>A</i>, the derivative is negative; <i>A=0</i> is stable and <i>τ</i> sets the decay scale. Integration gives <i>A(t)=A<sub>0</sub>e<sup>−t/τ</sup></i>.</p><p><b>Interpretation.</b> The equation's character was visible before exact integration; the solution supplies quantitative detail.</p><p><b>Check.</b> At <i>t=τ</i>, the amplitude is <i>A<sub>0</sub>/e</i>, and the units require <i>τ</i> to be time.</p>",
+    "body": "<p><b>Problem.</b> An amplitude satisfies <span class=\"fl-inline\">dA/dt=-A/\\tau</span> with <span class=\"fl-inline\">\\tau&gt;0</span>. Predict the direction of change, equilibrium and time scale before solving. Take <span class=\"fl-inline\">A(0)=A_0</span>.</p><p><b>Solution.</b> A positive amplitude has negative slope, while a negative amplitude has positive slope. Both approach the stable equilibrium <span class=\"fl-inline\">A=0</span>. The ratio of <span class=\"fl-inline\">|A|</span> to the magnitude of its slope is <span class=\"fl-inline\">\\tau</span>, so this constant must have units of time.</p><p>For <span class=\"fl-inline\">A_0\\ne0</span>, divide by <span class=\"fl-inline\">A</span> and integrate. The sign stays fixed.</p><span class=\"fl-display\">\\ln\\left|\\frac{A(t)}{A_0}\\right|=-\\frac{t}{\\tau},\\qquad A(t)=A_0e^{-t/\\tau}.</span><p>At <span class=\"fl-inline\">t=\\tau</span> the amplitude is <span class=\"fl-inline\">A_0/e</span>. The formula includes the special solution <span class=\"fl-inline\">A_0=0</span> even though dividing by <span class=\"fl-inline\">A</span> excluded it from the integration.</p>",
     "heading": "Worked Example 1 - Reading a decay equation",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A temperature feature of width <i>L</i> evolves with thermal diffusivity <i>D</i>, whose units are <i>m<sup>2</sup> s<sup>−1</sup></i>. Estimate the spreading time.</p><p><b>Plan.</b> Build a time from (L) and (D) by dimensional analysis.</p><p><b>Solution.</b> The combination with time units is <i>t<sub>d</sub>~ L<sup>2</sup>/D</i>. Doubling feature width makes diffusion about four times slower.</p><p><b>Interpretation.</b> A scale estimate can guide numerical time steps and reveal implausible exact answers.</p><p><b>Check.</b> Metres squared divided by metres squared per second gives seconds.</p>",
+    "body": "<p><b>Problem.</b> A temperature feature of width <span class=\"fl-inline\">L</span> evolves with thermal diffusivity <span class=\"fl-inline\">D</span> measured in <span class=\"fl-inline\">\\mathrm{m^2/s}</span>. Estimate the time required for appreciable spreading.</p><p><b>Solution.</b> Over an interval of size <span class=\"fl-inline\">L</span>, a variation <span class=\"fl-inline\">\\Delta T</span> gives a typical second spatial derivative of order <span class=\"fl-inline\">\\Delta T/L^2</span>. If it changes appreciably in time <span class=\"fl-inline\">t_d</span>, the time derivative is of order <span class=\"fl-inline\">\\Delta T/t_d</span>. The heat equation balances these scales.</p><span class=\"fl-display\">\\frac{\\Delta T}{t_d}\\sim D\\frac{\\Delta T}{L^2},\\qquad t_d\\sim\\frac{L^2}{D}.</span><p>The units reduce to seconds. A feature twice as wide evolves on a time scale about four times as long. This sets a useful scale for choosing observation times. The numerical coefficient depends on the shape and boundary conditions.</p>",
     "heading": "Worked Example 2 - Scaling before solving diffusion",
     "kind": "example"
    },
@@ -42,8 +42,8 @@ Feynman.add('2-02', 'lessons', [
     "answer": "<p><b>Answer.</b> No. The law fixes local relations, while boundary and initial data select a particular solution. Ignoring those data confuses an equation with a fully posed physical problem.</p>"
    },
    {
-    "body": "<p>Physical intuition is not permission to ignore equations, and formal exactness is not permission to ignore physical meaning. The two constrain each other. A useful intuition produces falsifiable sign, scale, and symmetry predictions; a useful calculation is audited against them.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-02T-07-12.webp\" alt=\"Scalar Vector Fields · + · direction is tangent; density represents magnitude\"></button><figcaption>Scalar contours and vector arrows show complementary field information and physical questions.</figcaption></figure>",
-    "heading": "Misconception clinic",
+    "body": "<p>A sign or scale prediction is useful because an experiment can contradict it. When a calculation disagrees with the prediction, test the algebra, the assumed boundary conditions and the physical picture separately. An exact solution for a clamped rod still describes the wrong experiment if the ends are insulated.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-02T-07-12.webp\" alt=\"Scalar Vector Fields · + · direction is tangent; density represents magnitude\"></button><figcaption>Scalar contours and vector arrows show complementary field information and physical questions.</figcaption></figure>",
+    "heading": "Checking an approximation",
     "kind": "alert"
    }
   ]
@@ -54,33 +54,33 @@ Feynman.add('2-02', 'lessons', [
   "page": 7,
   "groups": [
    {
-    "body": "<p>A nonuniform solid provides two fields with distinct transformation behavior. Temperature (T(x,y,z)) is scalar: changing axes changes its coordinate formula but not the measured number at a point. Heat-flow density <b><i>h</i></b> <i>(x,y,z)</i> is vector: it points with energy transport and its magnitude is power crossing a perpendicular unit area. For an oblique surface only the normal projection crosses. Isothermal surfaces organize the scalar field, while arrows organize the flux field.</p><p>The central claim is <b>temperature assigns one scalar to each point while heat-flow density assigns a vector whose</b> <b>normal component measures power per area</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>(d(Q)/dt)/Δ a=</i> <b><i>h</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Place a thermometer at a point in a solid. It gives one number <span class=\"fl-inline\">T</span>, independent of how you orient your coordinate axes. Now ask how rapidly heat crosses a small plane through the same point. Rotating the plane can change the answer even if the temperature field stays the same. Predicting that reading requires a vector, the heat flux <span class=\"fl-inline\">\\mathbf h</span>.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "A number and an arrow at each point",
     "kind": "part",
-    "body": ""
+    "body": "<p>Temperature is a scalar field <span class=\"fl-inline\">T(x,y,z)</span>. Rotating the coordinate axes changes the labels of a point and the formula used to locate it, yet the thermometer reading there stays fixed. Heat flux is measured in watts per square metre. Its arrow points along energy transport and its components change under a rotation of the axes.</p>"
    },
    {
-    "body": "<p>A level surface <i>T=constant</i> joins points of equal temperature. Closely spaced levels signal rapid spatial change, while tangent motion along one level produces no first-order temperature change.</p>",
-    "heading": "Scalar contours"
+    "body": "<p>An isothermal surface joins points with the same temperature. On a flat map it appears as a contour. Walking along a smooth contour changes no temperature to first order. Crossing the contours at right angles gives the quickest change. For equally spaced temperature values, closely packed contours indicate a steeper slope.</p>",
+    "heading": "Reading a temperature map"
    },
    {
-    "body": "<p>The dot product <b><i>h</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span> is signed thermal power per area through a patch. Changing the surface orientation changes the measured crossing rate without changing the field.</p>",
-    "heading": "Heat-flow vector"
+    "body": "<p>Choose a normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span> to define the positive side. Imagine a small area <span class=\"fl-inline\">\\Delta a</span> tilted at angle <span class=\"fl-inline\">\\theta</span> between its normal and the heat-flow direction. Only its projected area <span class=\"fl-inline\">\\Delta a\\cos\\theta</span> faces the flow. For a uniform field on the patch,</p><span class=\"fl-display\">\\frac{1}{\\Delta a}\\frac{dQ}{dt}=\\mathbf h\\cdot\\hat{\\mathbf n}=|\\mathbf h|\\cos\\theta.</span><p>A perpendicular face collects the full rate per area. A plane parallel to the flow collects zero. Flipping the normal changes the sign assigned to the same physical transfer.</p>",
+    "heading": "How much heat passes through a patch?"
    },
    {
-    "body": "<p>Name the physical quantity and its units before classifying it. For a scalar, draw level sets. For a vector, draw an arrow and the surface normal, then take the dot product. Decide which side of the surface counts positive. Multiply a flux density by area only when it is uniform or when an average is explicitly justified.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Draw the arrow and the chosen normal at each point. The component <span class=\"fl-inline\">h_x</span> measures the signed flow density for a face pointing in the positive <span class=\"fl-inline\">x</span> direction. A curved surface generally has different normals from patch to patch. Add the local contributions to obtain</p><span class=\"fl-display\">\\frac{dQ}{dt}=\\int_S\\mathbf h\\cdot\\hat{\\mathbf n}\\,da.</span><p>The units are watts. A uniform normal component can be taken outside this integral, leaving the area as a multiplier.</p>",
+    "heading": "From one face to a curved surface",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A uniform <b><i>h</i></b> <i>=600</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i> W m<sup>−2</sup></i> meets a <i>0.020 m<sup>2</sup></i> patch whose unit normal is <i>(</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i>)/√(2)</i>. Find signed power.</p><p><b>Plan.</b> Project onto the normal and multiply by area.</p><p><b>Solution.</b> The normal component is <i>600/√(2) W m<sup>−2</sup></i>, so <i>(d(Q)/dt)=(600/√(2))(0.020)=8.49 W</i>.</p><p><b>Interpretation.</b> The oblique patch passes less power per area than a perpendicular patch.</p><p><b>Check.</b> Reversing the normal changes the sign but not the physical magnitude crossing the patch.</p>",
+    "body": "<p><b>Problem.</b> A uniform heat flux <span class=\"fl-inline\">\\mathbf h=600\\hat{\\mathbf x}\\,\\mathrm{W/m^2}</span> crosses a patch of area <span class=\"fl-inline\">0.020\\,\\mathrm{m^2}</span> with unit normal <span class=\"fl-inline\">(\\hat{\\mathbf x}+\\hat{\\mathbf y})/\\sqrt2</span>. Find the signed power.</p><p><b>Solution.</b> Only the <span class=\"fl-inline\">x</span> component of the normal contributes to the dot product. It is positive and equal to <span class=\"fl-inline\">1/\\sqrt2</span>, so the normal heat flux is <span class=\"fl-inline\">600/\\sqrt2</span> watts per square metre.</p><span class=\"fl-display\">\\frac{dQ}{dt}=(\\mathbf h\\cdot\\hat{\\mathbf n})\\,\\Delta a=\\frac{600}{\\sqrt2}(0.020)\\,\\mathrm W\\simeq8.49\\,\\mathrm W.</span><p>Turning the patch to face the flow directly would raise this to <span class=\"fl-inline\">12\\,\\mathrm W</span>. Reversing the normal on the original patch gives <span class=\"fl-inline\">-8.49\\,\\mathrm W</span> without changing the physical transfer.</p>",
     "heading": "Worked Example 3 - Oblique heat-flow measurement",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Two temperature maps use contour intervals of <i>5 K</i>. In region A adjacent contours are <i>1 cm</i> apart; in B they are <i>4 cm</i> apart. Compare gradient magnitudes qualitatively.</p><p><b>Plan.</b> Approximate normal change divided by normal distance.</p><p><b>Solution.</b> Region A has about <i>5 K/0.01 m=500 K m<sup>−1</sup></i>; B has about <i>125 K m<sup>−1</sup></i>. A is four times steeper.</p><p><b>Interpretation.</b> The level value interval must be considered together with spatial spacing.</p><p><b>Check.</b> If both maps used the same interval, closer contours must mean larger gradient magnitude.</p>",
+    "body": "<p><b>Problem.</b> Two temperature maps have contour intervals of <span class=\"fl-inline\">5\\,\\mathrm K</span>. In region A the contours are <span class=\"fl-inline\">1\\,\\mathrm{cm}</span> apart and in B they are <span class=\"fl-inline\">4\\,\\mathrm{cm}</span> apart, measured across the contours. Compare their gradient magnitudes.</p><p><b>Solution.</b> Estimate the rate of change in the direction perpendicular to the contours, using metres for both distances.</p><span class=\"fl-display\">|\\nabla T|_A\\simeq\\frac{5}{0.01}\\,\\mathrm{K/m}=500\\,\\mathrm{K/m},</span><span class=\"fl-display\">|\\nabla T|_B\\simeq\\frac{5}{0.04}\\,\\mathrm{K/m}=125\\,\\mathrm{K/m}.</span><p>Region A is about four times as steep. The distance ratio works because both maps use the same temperature interval. For different intervals you would need to compare both differences per unit distance.</p>",
     "heading": "Worked Example 4 - Reading contour spacing",
     "kind": "example"
    },
@@ -91,8 +91,8 @@ Feynman.add('2-02', 'lessons', [
     "answer": "<p><b>Answer.</b> No. It has units of power per area and represents energy transport rate density. A material may be stationary while conducting heat.</p>"
    },
    {
-    "body": "<p>A component such as (<i>h<sub>x</sub></i>) is not heat flow through every surface. It is the flow density through a surface with normal along (+x). An arbitrarily tilted surface requires <b><i>h</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>, and a finite nonuniform surface requires integration.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-02T-09-14.webp\" alt=\"Gradient Contours · steepest increase · position\"></button><figcaption>Gradient arrows cross scalar contours normally and point toward fastest increase.</figcaption></figure>",
-    "heading": "Misconception clinic",
+    "body": "<p>A negative <span class=\"fl-inline\">h_x</span> tells you the direction of energy transport through a face whose positive normal is <span class=\"fl-inline\">+\\hat{\\mathbf x}</span>. A plane with a different orientation can have a positive or zero reading in the very same field. The normal belongs to the measurement you choose.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-02T-09-14.webp\" alt=\"Gradient Contours · steepest increase · position\"></button><figcaption>Gradient arrows cross scalar contours normally and point toward fastest increase.</figcaption></figure>",
+    "heading": "Interpreting a component",
     "kind": "alert"
    }
   ]
