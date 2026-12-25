@@ -422,81 +422,81 @@ Feynman.add('2-20', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 27,
-  "why": "<p>A fixed feature moves toward smaller radius as time increases. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Track a fixed feature of <span class=\"fl-inline\">r\\psi</span> by setting <span class=\"fl-inline\">t+r/c=t_0</span>. Solving for radius gives <span class=\"fl-inline\">r=c(t_0-t)</span>, which decreases as time advances. The incoming solution reaches the center at <span class=\"fl-inline\">t_0</span>, where the source, boundary or regularity condition matters.</p>",
   "other": {
-   "A": "<p>It lacks an inward traveling argument. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>This is not the characteristic solution. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>That moves outward. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>It lacks an inward traveling argument.</p>",
+   "C": "<p>This is not the characteristic solution.</p>",
+   "D": "<p>That moves outward.</p>"
   }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 27,
-  "why": "<p>The radial solution divides the transported profile by radius. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Compare the same outgoing feature at successive radii in the radiation zone. The product <span class=\"fl-inline\">r\\psi=f(t-r/c)</span> stays fixed along its path. Thus</p><span class=\"fl-display\">\\frac{\\psi_2}{\\psi_1}=\\frac{r_1}{r_2}.</span><p>At twice the radius the amplitude is halved and the intensity is quartered.</p>",
   "other": {
-   "A": "<p>That is the intensity scaling. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>That would make total power grow with sphere area. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>That contradicts spreading and energy conservation. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>That is the intensity scaling.</p>",
+   "B": "<p>That would make total power grow with sphere area.</p>",
+   "D": "<p>That contradicts spreading and energy conservation.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Field amplitude squared falls inversely with spherical area. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">dP/d\\Omega</span> denote the power per unit solid angle radiated into a given direction in lossless space. The corresponding area is <span class=\"fl-inline\">r^2d\\Omega</span>. Therefore the far-zone radial intensity obeys</p><span class=\"fl-display\">\\langle S_r\\rangle=\\frac1{r^2}\\frac{dP}{d\\Omega}.</span><p>An uneven angular pattern changes the coefficient with direction while preserving inverse-square spreading along a ray.</p>",
   "other": {
-   "A": "<p>That is the field-amplitude law. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>That is too rapid for leading far-zone fields. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>That would create increasing total power. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>That is the field-amplitude law.</p>",
+   "B": "<p>That is too rapid for leading far-zone fields.</p>",
+   "D": "<p>That would create increasing total power.</p>"
   }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 28,
-  "why": "<p>The homogeneous equation permits both; the radiation condition selects the retarded physical problem. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Both <span class=\"fl-inline\">f(t-r/c)/r</span> and <span class=\"fl-inline\">g(t+r/c)/r</span> solve the exterior scalar wave equation. For an isolated emitter switched on from rest with no incident field, a detector first responds after the outward travel delay. The initial state and outgoing radiation condition exclude the independently converging profile.</p>",
   "other": {
-   "A": "<p>They are time-symmetric enough to permit them. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>They also propagate at <i>c</i>. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>An emitting source supplies outward energy. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>The time reverse of an outgoing vacuum pulse is an incoming solution with correspondingly reversed wave data.</p>",
+   "B": "<p>They also propagate at <i>c</i>.</p>",
+   "D": "<p>An emitting source supplies outward energy.</p>"
   }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 29,
-  "why": "<p>Nonzero outward flux must originate inside an excluded source region or boundary. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>At a time with <span class=\"fl-inline\">f(t)\\ne0</span>, a smooth outgoing profile satisfies</p><span class=\"fl-display\">\\frac{f(t-r/c)}{r}=\\frac{f(t)}r-\\frac{f'(t)}c+O(r).</span><p>The leading term diverges at the center. The exterior formula needs an interior source model or a boundary. A regular solution through the center needs cancellation of the singular coefficient.</p>",
   "other": {
-   "A": "<p>It is valid in the exterior region. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>The origin is the zero-radius singular point. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>It diverges as radius tends to zero. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>It is valid in the exterior region.</p>",
+   "B": "<p>The origin is the zero-radius singular point.</p>",
+   "C": "<p>It diverges as radius tends to zero.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 29,
-  "why": "<p>A globally isotropic nonzero vector cannot be everywhere transverse to radial direction. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>A scalar can encode the radial delay and amplitude. Electromagnetic radiation must also give transverse vector directions and their angular dependence. For example, radiation from an oscillating electric dipole has a leading amplitude proportional to <span class=\"fl-inline\">\\sin\\theta/r</span>, with a null along the dipole axis.</p>",
   "other": {
-   "B": "<p>They do, with angular patterns. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Scalar wave equations are valid mathematical models. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>It is the correct leading far-zone amplitude scaling. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>They do, with angular patterns.</p>",
+   "C": "<p>Scalar wave equations are valid mathematical models.</p>",
+   "D": "<p>It is the correct leading far-zone amplitude scaling.</p>"
   }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 30,
-  "why": "<p>These features identify the leading radiative term and conserved outward power. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>In the far zone the leading transverse fields satisfy <span class=\"fl-inline\">\\mathbf B\\simeq\\hat{\\mathbf r}\\times\\mathbf E/c</span>. They give positive outward flux with</p><span class=\"fl-display\">\\langle S_r\\rangle\\simeq\\epsilon_0 c\\langle E^2\\rangle.</span><p>Field amplitudes proportional to <span class=\"fl-inline\">1/r</span> then carry the same power per solid angle through successively larger spheres. A reactive field can return stored energy during the cycle.</p>",
   "other": {
-   "A": "<p>That is characteristic of a faster-falling near term. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>Real finite-source zones have distinct scaling. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>That indicates reactive storage. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>That is characteristic of a faster-falling near term.</p>",
+   "B": "<p>Real finite-source zones have distinct scaling.</p>",
+   "C": "<p>That indicates reactive storage.</p>"
   }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 30,
-  "why": "<p>A complete audit joins local equations with conditions and observables. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Start by checking the domain, sources and boundary data. Test the two divergences and two curls, then predict polarization, arrival time, detector signal and energy flow. For example, a longitudinal sinusoid can pass the scalar wave test while failing the electric divergence law.</p>",
   "other": {
-   "A": "<p>Visualization alone cannot enforce constraints. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>A sine can have wrong direction or vector structure. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>That misses Maxwell and physical selection conditions. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Visualization alone cannot enforce constraints.</p>",
+   "B": "<p>A sine can have wrong direction or vector structure.</p>",
+   "C": "<p>That misses Maxwell and physical selection conditions.</p>"
   }
  },
  "FRQ-01": {

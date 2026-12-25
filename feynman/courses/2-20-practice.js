@@ -513,7 +513,8 @@ Feynman.add('2-20', 'practice', {
     "<i>g(t+r/c)/r</i>",
     "<i>g(r)/t</i>",
     "<i>g(t-r/c)/r</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
@@ -524,7 +525,8 @@ Feynman.add('2-20', 'practice', {
     "It remains constant globally.",
     "As <i>1/r</i>.",
     "As <i>r<sup>2</sup></i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
@@ -535,7 +537,8 @@ Feynman.add('2-20', 'practice', {
     "As <i>1/r<sup>4</sup></i> for all radiation.",
     "As <i>1/r<sup>2</sup></i>.",
     "As a constant while area grows."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
@@ -546,18 +549,20 @@ Feynman.add('2-20', 'practice', {
     "Incoming waves have imaginary speed.",
     "Initial and boundary conditions specify no coordinated incoming wave from infinity.",
     "Energy conservation requires only inward flux."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>Why does <i>f(t-r/c)/r</i> reveal an omitted source at the origin?</p>",
+   "prompt": "<p>At a time with <span class=\"fl-inline\">f(t)\\ne0</span>, why does extending a smooth outgoing scalar profile <span class=\"fl-inline\">f(t-r/c)/r</span> to the origin require extra source or boundary data?</p>",
    "choices": [
     "The wave equation is invalid everywhere.",
     "The origin has infinite radius.",
     "One-over-radius is always constant.",
     "It diverges there, and the derivation is valid only for positive radius."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-48",
@@ -568,7 +573,8 @@ Feynman.add('2-20', 'practice', {
     "Electromagnetic fields can never spread outward.",
     "Scalars cannot satisfy any wave equation.",
     "The <i>1/r</i> factor is always wrong."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
@@ -579,7 +585,8 @@ Feynman.add('2-20', 'practice', {
     "Field behavior independent of source and distance at all scales.",
     "Energy oscillating locally with zero average outward flux.",
     "Transverse fields proportional to <i>1/r</i>, nearly in phase with <i>E=cB</i>, and outward <i>1/r<sup>2</sup></i> average flux."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-50",
@@ -590,7 +597,8 @@ Feynman.add('2-20', 'practice', {
     "Check only that one component resembles a sine.",
     "Check only the scalar wave equation and ignore boundaries.",
     "Check domain and sources, all Maxwell constraints, propagation and polarization, detector response, and energy scaling."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "FRQ-01",
