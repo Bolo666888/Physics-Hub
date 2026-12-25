@@ -32,13 +32,24 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Where the approximation holds"
    },
    {
-    "body": "<p>Calling <i>|ψ|<sup>2</sup></i> a material wave density is misleading: it predicts event frequencies, while phase-absent from an ordinary density-is needed for interference.</p>",
+    "body": "<p>For a normalized continuous position wave function, <span class=\"fl-inline\">|\\psi|^2</span> is a probability density. Integrating it over the region covered by a detector gives the probability of a click there in an ideal position measurement. Predicting what happens when two alternatives recombine also requires their relative phase.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
     "body": "<p>Probability-wave amplitudes support electron optics, neutron interferometry, wave-packet dynamics, scattering, and the state-vector language used throughout quantum mechanics.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-05-14.webp\" alt=\"Amplitude Probability Map · Re · Im · amplitude · magnitude squared · probability P · phase affects combination; the squared magnitude predicts event frequency\"></button><figcaption>Complex phase carries energy-momentum information, while its absolute square maps to detector probability.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>Two free matter waves have the same amplitude and nearby wave numbers <span class=\"fl-inline\">k_1</span> and <span class=\"fl-inline\">k_2</span>. Their angular frequencies obey <span class=\"fl-inline\">\\omega=\\hbar k^2/(2m)</span>. How fast does a maximum of their combined probability density travel?</p><p>A maximum occurs when their relative phase <span class=\"fl-inline\">\\Delta\\omega\\,t-\\Delta k\\,x</span> is a multiple of <span class=\"fl-inline\">2\\pi</span>. Holding that multiple fixed as time advances gives</p><span class=\"fl-display\">\\begin{aligned}v_{\\rm beat}&amp;=\\frac{\\omega_2-\\omega_1}{k_2-k_1}\\\\&amp;=\\frac{\\hbar(k_2+k_1)}{2m}=\\frac{\\bar p}{m}.\\end{aligned}</span><p>Here <span class=\"fl-inline\">\\bar p</span> is the mean of the two momenta. In the limit of many components close to one wave number, the same derivative <span class=\"fl-inline\">d\\omega/dk</span> gives the group speed of a narrow packet. Two components alone produce a repeating pattern. Localization requires a range of wave numbers.</p>",
+    "heading": "Worked example - How quickly does an interference maximum travel?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Compare the speed of a constant-phase crest of one component at <span class=\"fl-inline\">k=\\bar k</span> with the beat speed. Which speed agrees with the usual particle velocity?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>A single crest satisfies <span class=\"fl-inline\">\\omega t-kx=\\mathrm{constant}</span>, giving <span class=\"fl-inline\">\\omega/k=\\hbar\\bar k/(2m)</span>. For this dispersion relation the phase speed is half the group speed. The packet travels at <span class=\"fl-inline\">\\bar p/m</span>, the particle velocity in the nonrelativistic limit.</p>"
    }
   ]
  },
@@ -59,7 +70,7 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>Fourier inversion makes position and wave-number descriptions equivalent representations of one state. A broad, nearly single-valued <i>a(k)</i> creates an extended sinusoidal position amplitude; a narrow position packet requires many <i>k</i> components. For a Gaussian <i>ψ ∝ e<sup>−x</sup><sub>2</sub><sup>/(4σ</sup><sub>x</sub><sub>2</sub><sup>)</sup>e<sup>−ik</sup><sub>0</sub><sup>x</sup></i>, the momentum distribution is Gaussian with <i>σ<sub>k</sub>=1/(2σ<sub>x</sub>)</i>, attaining the bound. A position measurement that localizes the transmitted state therefore prepares broader momentum statistics. The measurement outcome distribution also includes the detector response, so intrinsic width and instrumental blur must be separated.</p>",
+    "body": "<p>Fourier inversion expresses one state in two bases. An amplitude <span class=\"fl-inline\">a(k)</span> concentrated in a narrow range of wave numbers gives an extended, nearly sinusoidal position amplitude. A narrow position packet requires many <span class=\"fl-inline\">k</span> components.</p><p>To see the width relation, prepare a Gaussian with a carrier wave using this section's phase convention.</p><span class=\"fl-display\">\\psi(x)\\propto e^{-x^2/(4\\sigma_x^2)}e^{-ik_0x}.</span><p>Its squared magnitude has position variance <span class=\"fl-inline\">\\sigma_x^2</span>. In the inverse Fourier integral for <span class=\"fl-inline\">a(k)</span> the combined linear term in the exponent is <span class=\"fl-inline\">i(k-k_0)x</span>. Completing the square leaves a factor independent of <span class=\"fl-inline\">x</span> and the same Gaussian integral for each <span class=\"fl-inline\">k</span>.</p><span class=\"fl-display\">a(k)\\propto e^{-\\sigma_x^2(k-k_0)^2}.</span><p>Squaring doubles the exponent. Comparing with a Gaussian density gives <span class=\"fl-inline\">\\sigma_k=1/(2\\sigma_x)</span>, attaining the uncertainty bound. In an experiment, include the detector response when comparing these intrinsic widths with the spread of recorded results.</p>",
     "heading": "Derivation"
    },
    {
@@ -86,6 +97,17 @@ Feynman.add('3-02', 'lessons', [
    {
     "body": "<p>Finite trains make the resolution estimates concrete. A nearly monochromatic wave observed over a spatial length <i>L</i> contains about one independent wave-number interval <i>Δ k≈2π/L</i>. A signal observed for time <i>T</i> has frequency resolution <i>Δω≈2π/T</i>. For a diffraction grating with <i>N</i> illuminated grooves used in spectral order <i>m</i>, the resolving power is approximately <i>λ/Δλ=Nm</i>, or <i>Δλ/λ≈1/(Nm)</i>. These are width estimates for finite interference sums: more coherent cycles create a narrower peak in the conjugate variable.</p><span class=\"fl-display\">\\Delta k\\approx\\frac{2\\pi}L,\\quad\\Delta\\omega \\approx\\frac{2\\pi}T,\\quad\\frac{\\Delta\\lambda }\\lambda \\approx\\frac1{Nm}</span><p>One must also distinguish prediction from reconstruction after the fact. A prepared plane wave permits a sharp momentum prediction before detection but supplies no localized position. A localized click followed by a distant click can be used to infer an average momentum along the interval, yet that retrospective inference is not the same as having prepared simultaneous sharp values at the earlier time. Changing the aperture, flight path, grating, or detector changes the state and the probability question. Uncertainty concerns the distributions generated by specified preparations and measurement arrangements, not a prohibition against computing a classical-looking quotient from two completed records.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-08-13.webp\" alt=\"Position Momentum Measurement · position narrowed momentum broadened · the preparation apparatus, not hidden ignorance, sets the tradeoff\"></button><figcaption>Fourier-related position and momentum distributions broaden reciprocally under localization.</figcaption></figure>",
     "heading": "Working through the argument"
+   },
+   {
+    "body": "<p>A packet of neutral atoms is released with transverse position standard deviation <span class=\"fl-inline\">0.30</span> mm, zero mean transverse velocity and an unknown velocity spread. After 0.20 s of free expansion the transverse standard deviation is 0.50 mm. Assume no initial position-velocity correlation and negligible imaging blur.</p><p>Free motion gives <span class=\"fl-inline\">x(t)=x(0)+v_x t</span>. Squaring deviations from the mean and averaging removes the cross term under the stated assumption. Thus the variances add.</p><span class=\"fl-display\">\\sigma_v=\\frac{\\sqrt{(0.50)^2-(0.30)^2}}{0.20}\\,\\mathrm{mm/s}=2.0\\,\\mathrm{mm/s}.</span><p>For atomic mass <span class=\"fl-inline\">1.4\\times10^{-25}</span> kg the inferred momentum width is <span class=\"fl-inline\">2.8\\times10^{-28}\\,\\mathrm{kg\\,m/s}</span>. Subtracting the two measured widths directly would underestimate it.</p>",
+    "heading": "Worked example - Seeing a momentum spread after free flight",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Could the width initially decrease for a freely evolving packet? Which term would you have to restore to model that behavior?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Yes. Restore <span class=\"fl-inline\">2t\\,\\mathrm{Cov}(x,v_x)</span> in the variance, using the symmetrized covariance for quantum operators. With a negative covariance, components farther to the right tend to move left relative to the mean. The packet can contract before it spreads.</p>"
    }
   ]
  },
@@ -133,6 +155,17 @@ Feynman.add('3-02', 'lessons', [
    {
     "body": "<p>A crystal can select wavelengths as well as reveal them. In the historical slow-neutron arrangement, a polycrystalline graphite block acts as a long-pass wavelength filter. For shorter wavelengths, the many crystallite orientations ensure that some planes satisfy a Bragg condition, so those neutrons are coherently side-scattered and removed from the forward beam. If the wavelength exceeds twice the largest relevant plane spacing, <i>λ&gt;2d<sub>max</sub></i>, even first-order Bragg diffraction would require <i>sinθ&gt;1</i>; those longer-wavelength neutrons cannot be removed by this Bragg mechanism and preferentially remain in transmission. Cooling or moderating the source first supplies slow neutrons whose de Broglie wavelengths are comparable with interplanar spacings.</p><p>The filter is not a row of mechanical slots that measures which atom scattered each neutron. Its selectivity comes from a coherent amplitude sum over lattice sites and the geometric Bragg cutoff. A detector still records one neutron at a time. Rotating a single crystal selects a direction; using many graphite crystallites supplies many possible plane orientations, efficiently scatters Bragg-eligible shorter wavelengths out of the forward beam, and transmits the long-wavelength tail.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-11-14.webp\" alt=\"Crystal Bragg Diffraction · reflections from successive planes reinforce when their path difference is integral\"></button><figcaption>Path differences across lattice planes select Bragg angles and reciprocal-lattice momentum transfers.</figcaption></figure>",
     "heading": "Working through the argument"
+   },
+   {
+    "body": "<p>At fixed incident wavelength a crystal's first-order diffraction maximum moves from a glancing angle of <span class=\"fl-inline\">30.00^\\circ</span> to <span class=\"fl-inline\">29.90^\\circ</span> as the crystal is warmed. By approximately what fraction has the plane spacing changed?</p><p>For a given order and wavelength, Bragg's condition keeps <span class=\"fl-inline\">d\\sin\\theta</span> fixed. Differentiate that product and divide through by <span class=\"fl-inline\">d\\sin\\theta</span>.</p><span class=\"fl-display\">\\frac{\\Delta d}{d}\\simeq-\\cot\\theta\\,\\Delta\\theta.</span><p>The change in angle is <span class=\"fl-inline\">-0.10\\pi/180\\simeq-0.001745</span> radians. At <span class=\"fl-inline\">30^\\circ</span> the cotangent is <span class=\"fl-inline\">\\sqrt3</span>, giving a positive change of about <span class=\"fl-inline\">0.00302</span>, or 0.30 percent. A larger spacing needs a smaller angle to keep the same path difference.</p>",
+    "heading": "Worked example - Reading lattice expansion from a moving peak",
+    "kind": "example"
+   },
+   {
+    "body": "<p>An instrument instead reports the angle between incident and scattered beams, and that reading falls by <span class=\"fl-inline\">0.10^\\circ</span> from <span class=\"fl-inline\">60.00^\\circ</span>. Does the inferred expansion stay the same?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The scattering angle in this geometry is <span class=\"fl-inline\">2\\theta</span>. Now the glancing angle changes by only <span class=\"fl-inline\">-0.05^\\circ</span>, so the inferred fractional expansion is about 0.00151, or 0.15 percent. Both the factor of two and the conversion to radians matter.</p>"
    }
   ]
  },
@@ -180,6 +213,17 @@ Feynman.add('3-02', 'lessons', [
    {
     "body": "<p>Substituting the Bohr scale into the hydrogen estimate yields the characteristic binding energy. With the exact ground-state numerical factors, <i>E<sub>0</sub>=-13.6 eV</i>, and the corresponding positive ionization energy is one Rydberg, <i>13.6 eV</i>. At the Coulomb minimum the virial relation gives <i>2</i>⟨ <i>T</i>⟩<i>=-</i>⟨ <i>V</i>⟩, so the total energy is negative and equals <i>-</i>⟨ <i>T</i>⟩. This connects the size estimate, the ground energy, and the measured spectral scale.</p><p>The same localization cost explains resistance to compression. Forcing electronic wavefunctions into a smaller region broadens their momentum distributions and rapidly raises kinetic energy. In many-electron matter, the Pauli principle adds another constraint: identical electrons cannot all occupy the same complete low-energy state. Filling distinct states produces degeneracy pressure and much of the effective stiffness and solidity of ordinary matter. \"Uncertainty pressure\" is useful shorthand only when it is traced back to kinetic energy and antisymmetric state counting, not treated as a new classical force.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-15-13.webp\" alt=\"Atomic Confinement Scale · radius · energy · confinement · attraction · balancing localization energy against attraction selects the atomic scale\"></button><figcaption>Confinement energy rising as inverse radius squared balances Coulomb attraction rising as inverse radius.</figcaption></figure>",
     "heading": "Working through the argument"
+   },
+   {
+    "body": "<p>Replace the electron in a hydrogen-like Coulomb model by a negative particle with 200 times the electron mass and the same charge. First suppose the positive nucleus is fixed. How do the preferred radius and binding energy change?</p><p>Write <span class=\"fl-inline\">K=e^2/(4\\pi\\epsilon_0)</span>. The localization estimate is <span class=\"fl-inline\">E(a)=\\hbar^2/(2ma^2)-K/a</span>. Setting its slope to zero and substituting back gives</p><span class=\"fl-display\">a_*=\\frac{\\hbar^2}{mK},\\qquad E_*=-\\frac{mK^2}{2\\hbar^2}.</span><p>Increasing mass lowers the kinetic cost at a fixed radius, so the atom contracts to about <span class=\"fl-inline\">0.053/200=0.000265</span> nm. The binding magnitude becomes roughly <span class=\"fl-inline\">200(13.6)=2720</span> eV in the point-nucleus model.</p>",
+    "heading": "Worked example - Shrinking the orbit scale with a heavier particle",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Let the nucleus move and give it mass <span class=\"fl-inline\">1800m_e</span> while the negative particle has mass <span class=\"fl-inline\">200m_e</span>. What replaces the factor of 200 in the comparison with a fixed-nucleus electron?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The relative coordinate has reduced mass <span class=\"fl-inline\">\\mu=mM/(m+M)=180m_e</span>. The radius is therefore about <span class=\"fl-inline\">1/180</span> of the reference radius and the binding magnitude about 180 times the reference value. Recoil makes the atom less tightly bound than the fixed-nucleus calculation predicts.</p>"
    }
   ]
  },
@@ -227,6 +271,17 @@ Feynman.add('3-02', 'lessons', [
    {
     "body": "<p>Spectral frequencies obey the Ritz combination principle because they are energy differences. Define a signed Bohr angular frequency by <i>ω<sub>fi</sub>=(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ. Then <i>ω<sub>30</sub>=ω<sub>31</sub>+ω<sub>10</sub></i> follows by cancellation of the intermediate energy <i>E<sub>1</sub></i>. For radiation, report the positive photon frequency: absorption from <i>i</i> to <i>f</i> uses <i>ω<sub>γ</sub>=(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ<i>&gt;0</i>, while emission in the downward transition uses <i>ω<sub>γ</sub>=(E<sub>i</sub>-E<sub>f</sub>)/</i>ℏ<i>&gt;0</i>. This convention removes the apparent sign conflict between time-evolution phase and emitted photon energy.</p><span class=\"fl-display\">\\omega _{30}^\\mathrm{signed}=\\frac{E_3-E_0}\\hbar =\\omega _{31}^\\mathrm{signed}+\\omega _{10}^\\mathrm{signed}</span><p>The combination rule is experimentally powerful because line frequencies can reveal a consistent level scheme even though an arbitrary constant added to all energies is unobservable. It is also a check: three assigned lines that fail the energy-difference sum cannot all belong to the proposed transitions, within their measured linewidths and shifts.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-18-15.webp\" alt=\"Energy Levels · n=1 · n=2 · n=3 · n=4 · boundary conditions permit discrete stationary energies and transition frequencies\"></button><figcaption>Normalizable boundary conditions select discrete energies whose differences determine transition frequencies.</figcaption></figure>",
     "heading": "Working through the argument"
+   },
+   {
+    "body": "<p>An excited atom can fall through an intermediate level. The upper step emits a 620 nm photon and the lower step emits a 1240 nm photon. What wavelength would correspond to a direct transition from the top to the bottom, if allowed? Neglect recoil.</p><p>The level differences telescope. A direct transition has the sum of the two step energies. Use <span class=\"fl-inline\">hc\\simeq1240\\,\\mathrm{eV\\,nm}</span> to find 2.0 eV for the first step and 1.0 eV for the second.</p><span class=\"fl-display\">\\frac1{\\lambda_{\\rm direct}}=\\frac1{620\\,\\mathrm{nm}}+\\frac1{1240\\,\\mathrm{nm}}.</span><p>The resulting wavelength is about 413 nm. Frequencies add because photon energy is proportional to frequency. The inverse relation between energy and wavelength explains why the direct photon has a shorter wavelength than either step photon.</p>",
+    "heading": "Worked example - Rebuilding a three-level ladder from two lines",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If no 413 nm line is observed, does that rule out the proposed level spacing? What else sets whether a line appears?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>No. Energy conservation fixes the photon energy for a particular transition. The transition amplitude can vanish by symmetry or be too small to resolve, and the upper level must be populated. The two-step cascade can be strong even when the direct line is absent.</p>"
    }
   ]
  },
@@ -274,6 +329,17 @@ Feynman.add('3-02', 'lessons', [
    {
     "body": "<p>The methodological point is subtler than the slogan that only directly observable things may be discussed. Science routinely introduces fields, atoms, wavefunctions, and other constructs that are not observed in the same manner as a pointer reading. They earn their place by organizing experience and generating precise new predictions. An unmeasurable classical trajectory is not forbidden by decree; it is unhelpful if it has no independent predictive role, and a classical exclusive-path version is wrong if it predicts the additive distribution contradicted by interference.</p><p>Quantum indeterminacy should also be separated from practical unpredictability. A classical system can be deterministic yet impossible to forecast in detail because initial data are finite and chaotic dynamics amplify small errors. Quantum mechanics adds a different statement: even an ideal state specification generally assigns probabilities to the possible outcomes of a chosen measurement. Both theories can make statistical predictions, but the sources of their probability are not automatically the same. Careful reasoning therefore states what the formalism predicts, what is experimentally controllable, and what additional interpretation is being proposed.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-21-17.webp\" alt=\"Complementarity Map · amplitude · wave aspect particle event · apparatus + question · complementary descriptions answer different experimental questions\"></button><figcaption>Preparation, evolution, measurement basis, and outcome statistics are separated from interpretive additions.</figcaption></figure>",
     "heading": "Working through the argument"
+   },
+   {
+    "body": "<p>Preparation A produces the coherent state <span class=\"fl-inline\">(|0\\rangle+|1\\rangle)/\\sqrt2</span>. Preparation B uses a fair coin to choose either <span class=\"fl-inline\">|0\\rangle</span> or <span class=\"fl-inline\">|1\\rangle</span>. An instrument reading in the <span class=\"fl-inline\">0,1</span> basis gives equal frequencies for both preparations. How could an experiment distinguish them?</p><p>Use a second instrument with a positive output corresponding to <span class=\"fl-inline\">|+\\rangle=(|0\\rangle+|1\\rangle)/\\sqrt2</span>. Preparation A matches that state, so it gives the positive result with certainty. For B, each coin outcome separately gives probability <span class=\"fl-inline\">1/2</span>.</p><span class=\"fl-display\">P_B(+)=\\tfrac12|\\langle+|0\\rangle|^2+\\tfrac12|\\langle+|1\\rangle|^2=\\tfrac12.</span><p>The first measurement missed the phase relation, while the second tests it directly. These predictions depend on how the states are prepared and measured. One can test them without specifying an unseen route for each individual event.</p>",
+    "heading": "Worked example - Two preparations that agree on one measurement",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the positive result occurs on eight independent trials, how likely is that sequence for preparation B? Does it logically exclude B?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The likelihood is <span class=\"fl-inline\">(1/2)^8=1/256</span>. The sequence is more likely under A, which predicts it with certainty in the ideal experiment, but B still assigns it nonzero probability. A probability for the preparation itself would also require prior information.</p>"
    }
   ]
  },
