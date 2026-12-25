@@ -190,17 +190,17 @@ Feynman.add('1-47', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Estimate dry-air sound speed at <i>T=293 K</i> using <i>γ=1.40</i>, <i>R=8.314 J mol<sup>−1</sup>K<sup>−1</sup></i>, and <i>μ=0.02897 kg mol<sup>−1</sup></i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">c_s=\\sqrt{\\frac{(1.40)(8.314)(293)}{0.02897}}=343\\ \\mathrm{m\\,s^{-1}}</span><p><b>Check.</b> Raising absolute temperature increases speed as <i>√(T)</i>.</p>",
+    "body": "<p><b>Problem.</b> Estimate dry-air sound speed at <i>T=293 K</i> using <i>γ=1.40</i>, <i>R=8.314 J mol<sup>−1</sup>K<sup>−1</sup></i>, and <i>μ=0.02897 kg mol<sup>−1</sup></i>.</p><p><b>Solution.</b> A short acoustic compression is approximately adiabatic. Its pressure response gives <span class=\"fl-inline\">c_s^2=\\gamma P/\\rho</span>. For an ideal gas the ratio <span class=\"fl-inline\">P/\\rho</span> equals <span class=\"fl-inline\">RT/\\mu</span>, where <span class=\"fl-inline\">\\mu</span> is the mass per mole. Thus <span class=\"fl-inline\">c_s=\\sqrt{\\gamma RT/\\mu}</span>. Use kelvins and kilograms per mole.</p><span class=\"fl-display\">c_s=\\sqrt{\\frac{(1.40)(8.314)(293)}{0.02897}}=343\\ \\mathrm{m\\,s^{-1}}</span><p>The factor <span class=\"fl-inline\">RT/\\mu</span> has units of joules per kilogram, or speed squared. At fixed composition and constant <span class=\"fl-inline\">\\gamma</span>, the predicted speed grows as <span class=\"fl-inline\">\\sqrt T</span>.</p>",
     "heading": "Worked Example 9 - Speed in air",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For air with <i>γ=1.40</i>, compare the adiabatic and isothermal sound speeds.</p><p><b>Solution.</b> The isothermal ideal-gas derivative gives <i>c<sub>T</sub>=√(P/ρ)</i>. Thus</p><span class=\"fl-display\">\\frac{c_s}{c_T}=\\sqrt{\\gamma }=1.183</span><p>Newton's isothermal value is about <i>15.5</i> percent below the adiabatic value because <i>1-1/√(1.40)=0.155</i>.</p>",
+    "body": "<p><b>Problem.</b> For air with <i>γ=1.40</i>, compare the adiabatic and isothermal sound speeds.</p><p><b>Solution.</b> If heat escapes fast enough to keep temperature fixed, the slope of the pressure–density curve is <span class=\"fl-inline\">P/\\rho</span>. For an adiabatic compression the gas warms as well, giving a steeper slope <span class=\"fl-inline\">\\gamma P/\\rho</span>. The two speeds are the square roots of these slopes.</p><span class=\"fl-display\">\\frac{c_s}{c_T}=\\sqrt{\\gamma }=1.183</span><p>The adiabatic speed is <span class=\"fl-inline\">18.3\\%</span> above the isothermal estimate. To express the shortfall relative to the adiabatic value instead, use <span class=\"fl-inline\">1-1/\\sqrt{1.40}\\approx0.155</span>. This is why Newton’s isothermal prediction is about <span class=\"fl-inline\">15.5\\%</span> low.</p>",
     "heading": "Worked Example 10 - Isothermal versus adiabatic prediction",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> At the same temperature, estimate <i>c<sub>He</sub>/c<sub>air</sub></i> using <i>γ<sub>He</sub>=5/3</i>, <i>μ<sub>He</sub>=0.00400 kg mol<sup>−1</sup></i>, <i>γ<sub>air</sub>=1.40</i>, and <i>μ<sub>air</sub>=0.02897 kg mol<sup>−1</sup></i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{c_{\\mathrm{He}}}{c_{\\mathrm{air}}}=\\sqrt{\\frac{(5/3)/0.00400}{1.40/0.02897}}=2.94</span><p>Helium's low molar mass dominates, making sound much faster and shifting vocal resonances when the vocal tract is filled with helium. Inhaling gases is hazardous and is not a recommended experiment.</p>",
+    "body": "<p><b>Problem.</b> At the same temperature, estimate <i>c<sub>He</sub>/c<sub>air</sub></i> using <i>γ<sub>He</sub>=5/3</i>, <i>μ<sub>He</sub>=0.00400 kg mol<sup>−1</sup></i>, <i>γ<sub>air</sub>=1.40</i>, and <i>μ<sub>air</sub>=0.02897 kg mol<sup>−1</sup></i>.</p><p><b>Solution.</b> Divide the two expressions <span class=\"fl-inline\">c_s=\\sqrt{\\gamma RT/\\mu}</span>. The temperatures are equal, so <span class=\"fl-inline\">RT</span> cancels. The speed ratio is the square root of the ratio of <span class=\"fl-inline\">\\gamma/\\mu</span> values.</p><span class=\"fl-display\">\\frac{c_{\\mathrm{He}}}{c_{\\mathrm{air}}}=\\sqrt{\\frac{(5/3)/0.00400}{1.40/0.02897}}=2.94</span><p>Helium's low molar mass dominates, making sound much faster and shifting vocal resonances when the vocal tract is filled with helium. Inhaling gases is hazardous and is not a recommended experiment.</p>",
     "heading": "Worked Example 11 - Helium versus air",
     "kind": "example"
    },
@@ -210,7 +210,7 @@ Feynman.add('1-47', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A monatomic gas has <i>v<sub>rms</sub>=1200 m s<sup>−1</sup></i>. Estimate sound speed.</p><p><b>Solution.</b></p><span class=\"fl-display\">c_s=\\sqrt{\\frac59}(1200)=894\\ \\mathrm{m\\,s^{-1}}</span><p>Individual molecular velocities have random directions; the collective wave speed comes from pressure response and inertia.</p>",
+    "body": "<p><b>Problem.</b> A monatomic ideal gas has rms molecular speed <span class=\"fl-inline\">1200\\,\\mathrm{m/s}</span>. Estimate the speed of sound.</p><p><b>Solution.</b> Kinetic theory gives <span class=\"fl-inline\">v_{\\rm rms}^2=3RT/\\mu</span>, while the adiabatic sound speed satisfies <span class=\"fl-inline\">c_s^2=\\gamma RT/\\mu</span>. Dividing eliminates both the unknown temperature and the molar mass. For <span class=\"fl-inline\">\\gamma=5/3</span>, the ratio of squared speeds is <span class=\"fl-inline\">5/9</span>.</p><span class=\"fl-display\">c_s=\\sqrt{\\frac59}(1200)=894\\ \\mathrm{m\\,s^{-1}}</span><p>The molecular speeds describe random motions in many directions. The smaller sound speed describes propagation of a pressure disturbance through the gas.</p>",
     "heading": "Worked Example 12 - Molecular and sound speeds",
     "kind": "example"
    },
@@ -220,15 +220,15 @@ Feynman.add('1-47', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Water has <i>B<sub>S</sub>=2.20 GPa</i> and <i>ρ=1000 kg m<sup>−3</sup></i>. Estimate sound speed.</p><p><b>Solution.</b></p><span class=\"fl-display\">c_s=\\sqrt{\\frac{2.20\\times10^9}{1000}}=1.48\\times10^3\\ \\mathrm{m\\,s^{-1}}</span><p>The large bulk modulus more than compensates for water's high density.</p>",
+    "body": "<p><b>Problem.</b> Water has <i>B<sub>S</sub>=2.20 GPa</i> and <i>ρ=1000 kg m<sup>−3</sup></i>. Estimate sound speed.</p><p><b>Solution.</b> The adiabatic bulk modulus <span class=\"fl-inline\">B_S</span> measures the pressure change needed for a given fractional compression. Density measures the inertia of the moving fluid. Their ratio gives <span class=\"fl-inline\">c_s^2=B_S/\\rho</span>. Convert gigapascals to pascals before taking the square root.</p><span class=\"fl-display\">c_s=\\sqrt{\\frac{2.20\\times10^9}{1000}}=1.48\\times10^3\\ \\mathrm{m\\,s^{-1}}</span><p>Water has much greater inertia per volume than air. Its resistance to compression increases even more, so the wave travels faster.</p>",
     "heading": "Worked Example 13 - Sound in water",
     "kind": "example"
    },
    {
-    "body": "<p>At fixed temperature in an ideal gas, why does changing pressure not independently change <i>c<sub>s</sub></i>?</p>",
+    "body": "<p>At fixed temperature and composition in an ideal gas, why does changing the equilibrium pressure not independently change <span class=\"fl-inline\">c_s</span>?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Ideal-gas density changes in the same proportion as pressure, leaving <i>P/ρ=RT/μ</i> fixed. Temperature and composition determine the speed.</p>"
+    "answer": "<p>Doubling the pressure also doubles the density since <span class=\"fl-inline\">P/\\rho=RT/\\mu</span>. For the same heat-capacity ratio the speed obeys <span class=\"fl-inline\">c_s^2=\\gamma P/\\rho</span>, so these two changes cancel. The pressure oscillations of the sound wave itself can still be approximately adiabatic.</p>"
    }
   ]
  },
