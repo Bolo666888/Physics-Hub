@@ -639,31 +639,36 @@ Feynman.add('2-30', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "BCC and FCC counting",
-   "prompt": "<p>Conventional cubic cells are drawn with boundary atoms.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>Conventional body-centered cubic (BCC) and face-centered cubic (FCC) cells have edge <span class=\"fl-inline\">a</span>. Initially each lattice point carries one atom of mass <span class=\"fl-inline\">m</span>.</p><p><b>(a) (3 points)</b> Assign sharing weights to corners, faces and body centers.</p><p><b>(b) (3 points)</b> Count the lattice points in each cell.</p><p><b>(c) (3 points)</b> Find the two densities and state when a ratio of two follows.</p><p><b>(d) (3 points)</b> Replace the single atom by a pair with masses <span class=\"fl-inline\">m_A,m_B</span>. What changes?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "FCC packing fraction",
-   "prompt": "<p>Hard spheres touch along an FCC face diagonal.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>Identical hard spheres of radius <span class=\"fl-inline\">r</span> form a face-centered cubic lattice of conventional edge <span class=\"fl-inline\">a</span>.</p><p><b>(a) (3 points)</b> Find <span class=\"fl-inline\">a/r</span> from nearest-neighbor contact.</p><p><b>(b) (3 points)</b> Derive the occupied volume fraction.</p><p><b>(c) (3 points)</b> Evaluate it and compare with ideal hexagonal close packing.</p><p><b>(d) (3 points)</b> Repeat the geometric argument for body-centered cubic packing.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Stacking sequence",
-   "prompt": "<p>Close-packed layers are labeled A, B, and C.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>Triangular close-packed layers have three possible lateral registrations A, B and C. Begin with layers A and B.</p><p><b>(a) (3 points)</b> Locate the two possible choices for the third layer.</p><p><b>(b) (3 points)</b> Identify the two standard periodic stackings.</p><p><b>(c) (3 points)</b> Count nearest neighbors and explain how diffraction distinguishes the structures.</p><p><b>(d) (3 points)</b> Identify the change in a nominal FCC stack if one observes the local sequence ABCABABC.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Crystallographic restriction",
-   "prompt": "<p>A proposed periodic plane lattice has fivefold rotation.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>Someone proposes an ordinary periodic plane lattice with a fivefold rotation axis.</p><p><b>(a) (3 points)</b> Represent the rotation in a primitive translation basis and explain why its entries must be integers.</p><p><b>(b) (3 points)</b> Restrict its trace and list all allowed orders.</p><p><b>(c) (3 points)</b> Evaluate the trace for a turn of <span class=\"fl-inline\">72^\\circ</span> and decide the claim.</p><p><b>(d) (3 points)</b> Why can sharp fivefold diffraction be observed in a quasicrystal?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Glide symmetry",
-   "prompt": "<p>A motif is not invariant under a mirror or half-translation separately.</p><p><b>(a) (3 points)</b> Define the structural object, relevant symmetry, energetic principle, or defect and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the geometric count, symmetry argument, packing relation, or defect mechanism.</p><p><b>(c) (3 points)</b> Apply the result to the stated crystal and connect microscopic structure to a measurable property.</p><p><b>(d) (3 points)</b> Change one condition, predict the new behavior, and state one diagnostic or limitation.</p>"
+   "prompt": "<p>A row of motifs repeats every distance <span class=\"fl-inline\">a</span> along <span class=\"fl-inline\">x</span>. At <span class=\"fl-inline\">(na,h)</span> sits a right-handed motif. At <span class=\"fl-inline\">(na+a/2,-h)</span> sits its reflection in the <span class=\"fl-inline\">x</span> axis, for every integer <span class=\"fl-inline\">n</span> and <span class=\"fl-inline\">h&gt;0</span>.</p><p><b>(a) (3 points)</b> Test reflection alone and the half-period translation alone.</p><p><b>(b) (3 points)</b> Test the glide made from both operations.</p><p><b>(c) (3 points)</b> Apply the glide twice and interpret the result.</p><p><b>(d) (3 points)</b> Replace the lower motifs by copies of the upper ones without moving their centers. Which symmetry test changes?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
