@@ -402,52 +402,102 @@ Feynman.add('1-41', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Three independent coordinates each contribute two times diffusion coefficient times time.</p>"
+  "why": "<p>The squared distance is <span class=\"fl-inline\">R^2=x^2+y^2+z^2</span> from the starting point. Each coordinate contributes <span class=\"fl-inline\">2Dt</span> to its expectation, so</p><span class=\"fl-display\">\\langle R^2\\rangle=3(2Dt)=6Dt.</span>",
+  "other": {
+   "B": "<p>This is the mean square projection on a single axis.</p>",
+   "C": "<p>The diffusive mean square grows linearly with time. Multiplying by <span class=\"fl-inline\">t^2</span> also leaves an extra factor of time in the units.</p>",
+   "D": "<p>This has units of squared speed and would decrease as the cloud spreads.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Mean-square displacement is linear in time, so its square root scales as the square root of time.</p>"
+  "why": "<p>In <span class=\"fl-inline\">d</span> dimensions the root-mean-square displacement for free diffusion is <span class=\"fl-inline\">\\sqrt{2dDt}</span>. Keeping <span class=\"fl-inline\">D</span> and <span class=\"fl-inline\">d</span> fixed gives</p><span class=\"fl-display\">\\frac{R_{\\rm rms}(4t)}{R_{\\rm rms}(t)}=\\sqrt4=2.</span>",
+  "other": {
+   "A": "<p>Four is the growth factor for the mean square, before taking its square root.</p>",
+   "B": "<p>Sixteen is the factor for a quantity proportional to <span class=\"fl-inline\">t^2</span>, such as the early ballistic mean square.</p>",
+   "D": "<p>A constant rms displacement can arise after confinement limits the spread. In free diffusion the spread keeps growing.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Before collisions and drag erase velocity memory, displacement is approximately velocity times time, so its square is quadratic.</p>"
+  "why": "<p>When <span class=\"fl-inline\">t\\ll m/\\zeta</span>, the initial velocity has barely changed, so <span class=\"fl-inline\">\\Delta x\\simeq v_x(0)t</span>. Using the equilibrium mean square velocity gives</p><span class=\"fl-display\">\\langle(\\Delta x)^2\\rangle\\simeq\\frac{kT}{m}t^2.</span><p>At longer times repeated randomization removes that velocity memory.</p>",
+  "other": {
+   "A": "<p>The linear law applies after the particle has lost memory of its initial velocity.</p>",
+   "B": "<p>A stationary distribution of velocities still produces motion over a short interval.</p>",
+   "C": "<p>Inverse time would make the displacement diverge as the time interval shrinks to zero.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The relation between displacement growth and drag is proportional to thermal energy, allowing k to be isolated.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">s</span> be the slope of mean square displacement against time for <span class=\"fl-inline\">d</span> observed coordinates. From <span class=\"fl-inline\">s=2dD</span> and <span class=\"fl-inline\">D=kT/\\zeta</span>,</p><span class=\"fl-display\">k=\\frac{\\zeta s}{2dT}.</span><p>Temperature, displacement scale, timing and drag must be calibrated independently of the unknown <span class=\"fl-inline\">k</span>.</p>",
+  "other": {
+   "A": "<p>One image contains no interval over which to measure a rate of spreading.</p>",
+   "C": "<p>The mean displacement of unbiased motion is zero in the ensemble. Individual short tracks have large random deviations.</p>",
+   "D": "<p>These quantities determine <span class=\"fl-inline\">k/\\zeta</span>. A separate drag measurement is needed to isolate <span class=\"fl-inline\">k</span>.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 28,
-  "why": "<p>Two observed coordinates each contribute two times diffusion coefficient times time.</p>"
+  "why": "<p>The image measures two components. For isotropic diffusion each has variance <span class=\"fl-inline\">2Dt</span> over the observation interval. Summing the two projected squares gives</p><span class=\"fl-display\">\\langle\\Delta x^2+\\Delta y^2\\rangle=4Dt.</span><p>Motion perpendicular to the image plane is unobserved.</p>",
+  "other": {
+   "B": "<p>This uses a single coordinate and discards half the expected planar spread.</p>",
+   "C": "<p>The third coordinate would contribute another <span class=\"fl-inline\">2Dt</span> only if its displacement were measured too.</p>",
+   "D": "<p>Dividing <span class=\"fl-inline\">D</span> by time gives the wrong dimensions and predicts decreasing spread.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 29,
-  "why": "<p>An immobilized object reveals apparent displacement created by the measurement process rather than physical diffusion.</p>"
+  "why": "<p>Track a fixed bead at the same exposure, brightness and magnification. With independent, zero-mean position errors of variance <span class=\"fl-inline\">\\sigma^2</span> per axis, subtracting two frames gives</p><span class=\"fl-display\">\\operatorname{Var}(e_2-e_1)=2\\sigma^2.</span><p>The expected planar offset is therefore <span class=\"fl-inline\">4\\sigma^2</span> after removing stage drift.</p>",
+  "other": {
+   "A": "<p>Additional drift adds real displacement to the measurement and obscures the noise.</p>",
+   "B": "<p>Removing short intervals can reduce sensitivity to error but does not measure its size.</p>",
+   "C": "<p>A finite image and photon noise leave uncertainty in a fitted particle position even with a calibrated pixel grid.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Boundaries limit accessible separation at long lag even when local short-time diffusion remains ordinary.</p>"
+  "why": "<p>In a bounded region the separation between any two positions cannot exceed its diameter. For widely separated observations in a stationary, mixing trap, the one-coordinate displacement variance approaches <span class=\"fl-inline\">2\\operatorname{Var}(x)</span>. Local diffusion can continue after this plateau appears.</p>",
+  "other": {
+   "A": "<p>Unbounded quadratic growth would eventually exceed the maximum possible squared separation.</p>",
+   "B": "<p>The diffusion coefficient still has units of area divided by time. Confinement introduces another length scale.</p>",
+   "D": "<p>A particle away from the wall can still diffuse over distances small compared with the available region.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 30,
-  "why": "<p>A finite-temperature bath both randomizes and damps a coupled coordinate; otherwise detailed balance would fail.</p>"
+  "why": "<p>Linear drag removes organized motion. Random impulses from the same thermal bath maintain the equilibrium velocity variance. Their link can be measured by combining a driven response <span class=\"fl-inline\">b=1/\\zeta</span> with spontaneous diffusion,</p><span class=\"fl-display\">D=bkT.</span><p>At fixed temperature a different mobility implies a different diffusion coefficient.</p>",
+  "other": {
+   "A": "<p>A damped bead in a warm liquid jitters even when no mean force is applied.</p>",
+   "C": "<p>The measured response constrains the growth of the displacement variance through the Einstein relation.</p>",
+   "D": "<p>An arbitrary change in the random forcing at fixed drag would generally change the equilibrium energy.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 31,
-  "why": "<p>Mean-square displacement has units of area and equals a diffusion coefficient times time.</p>"
+  "why": "<p>Rearrange the one-coordinate diffusion law as <span class=\"fl-inline\">D=\\langle(\\Delta x)^2\\rangle/(2t)</span>. A squared length divided by a time gives square meters per second.</p>",
+  "other": {
+   "B": "<p>This is the unit of acceleration. A displacement variance has two powers of length.</p>",
+   "C": "<p>This is momentum and includes a mass factor absent from area per time.</p>",
+   "D": "<p>This is the unit of Boltzmann’s constant. Multiplying <span class=\"fl-inline\">k</span> by temperature and mobility produces the units of diffusion.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Each example avoids tracking all microscopic kicks by combining thermal equilibrium with how the system stores or loses energy.</p>"
+  "why": "<p>The torsional stiffness converts thermal energy to angular variance. The circuit and cavity responses select a frequency range, and the Brownian mobility sets <span class=\"fl-inline\">D=bkT</span>. In each case an equilibrium energy constraint and a known response predict a measurable fluctuation.</p>",
+  "other": {
+   "A": "<p>Random impacts and thermal currents need no common period. Even an oscillatory response can have a random amplitude.</p>",
+   "B": "<p>Dissipation is essential in the resistor, cavity and Brownian balances. It determines how a disturbance relaxes.</p>",
+   "D": "<p>A single reading may be far from the mean. Variances and spectra require statistical samples.</p>"
+  }
  },
  "FRQ-01": {
   "page": 32,

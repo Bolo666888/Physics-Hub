@@ -483,13 +483,14 @@ Feynman.add('1-41', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>For isotropic three-dimensional diffusion, the mean-square distance is</p>",
+   "prompt": "<p>For free isotropic diffusion without drift in three dimensions, what is the mean square displacement?</p>",
    "choices": [
-    "<i>6Dt</i>.",
-    "<i>2Dt</i>.",
-    "<i>3Dt<sup>2</sup></i>.",
-    "<i>D/(6t)</i>."
-   ]
+    "<span class=\"fl-inline\">6Dt</span>",
+    "<span class=\"fl-inline\">2Dt</span>",
+    "<span class=\"fl-inline\">3Dt^2</span>",
+    "<span class=\"fl-inline\">D/(6t)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
@@ -500,40 +501,44 @@ Feynman.add('1-41', 'practice', {
     "a factor of sixteen.",
     "a factor of two.",
     "no factor."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>At times much shorter than the momentum-relaxation time, Brownian mean-square displacement is approximately</p>",
+   "prompt": "<p>In equilibrium, on intervals much shorter than the momentum relaxation time, the Brownian mean-square displacement is</p>",
    "choices": [
-    "proportional to <i>t</i> with no correction.",
-    "independent of <i>t</i>.",
-    "proportional to <i>1/t</i>.",
-    "proportional to <i>t<sup>2</sup></i> because velocity persists."
-   ]
+    "Proportional to <span class=\"fl-inline\">t</span> with no correction.",
+    "Independent of <span class=\"fl-inline\">t</span>.",
+    "Proportional to <span class=\"fl-inline\">1/t</span>.",
+    "Proportional to <span class=\"fl-inline\">t^2</span> because velocity persists."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 12,
    "prompt": "<p>A Brownian experiment can estimate Boltzmann's constant by combining</p>",
    "choices": [
-    "one uncalibrated image and the bead's color.",
+    "A single calibrated image of a bead and its diameter.",
     "a mean-square displacement slope, temperature, and an independently measured drag coefficient.",
     "only the mean displacement of one short track.",
-    "a cavity spectrum with no temperature measurement."
-   ]
+    "The slope of mean square displacement and temperature alone, with unknown drag."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 13,
    "prompt": "<p>In a two-dimensional microscope image of free isotropic diffusion, the ideal mean-square planar displacement is</p>",
    "choices": [
-    "<i>4Dt</i>.",
-    "<i>2Dt</i>.",
-    "<i>6Dt</i>.",
-    "<i>D/t</i>."
-   ]
+    "<span class=\"fl-inline\">4Dt</span>",
+    "<span class=\"fl-inline\">2Dt</span>",
+    "<span class=\"fl-inline\">6Dt</span>",
+    "<span class=\"fl-inline\">D/t</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
@@ -544,7 +549,8 @@ Feynman.add('1-41', 'practice', {
     "Discard all short time lags without measurement.",
     "Assume every pixel center is exact.",
     "Track an immobilized particle under the same imaging conditions."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-47",
@@ -555,7 +561,8 @@ Feynman.add('1-41', 'practice', {
     "It makes the diffusion coefficient dimensionless.",
     "It can make the curve level off when the particle explores the available region.",
     "It removes all short-time motion."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-48",
@@ -566,18 +573,20 @@ Feynman.add('1-41', 'practice', {
     "The response that drains a perturbation and the equilibrium fluctuations are constrained by the same coupling to the environment.",
     "Dissipation determines the mean but never the variance.",
     "Noise and drag may be chosen independently at equilibrium."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>The SI dimensions of a diffusion coefficient are</p>",
+   "prompt": "<p>What is the SI unit of the diffusion coefficient <span class=\"fl-inline\">D</span>?</p>",
    "choices": [
-    "<i>m<sup>2</sup> s<sup>−1</sup></i>.",
-    "<i>m s<sup>−2</sup></i>.",
-    "<i>kg m s<sup>−1</sup></i>.",
-    "<i>J K<sup>−1</sup></i>."
-   ]
+    "<span class=\"fl-inline\">\\mathrm{m^2\\,s^{-1}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{m\\,s^{-2}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{kg\\,m\\,s^{-1}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{J\\,K^{-1}}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-50",
@@ -588,7 +597,8 @@ Feynman.add('1-41', 'practice', {
     "Ignore dissipation in every system.",
     "Use equilibrium and a measured or derived response to determine otherwise hidden fluctuations.",
     "Replace ensemble averages by one instantaneous value."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "FRQ-01",
