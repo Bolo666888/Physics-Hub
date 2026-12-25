@@ -232,7 +232,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 11,
-  "why": "<p>A nearest-order maximum requires <i>Δφ=α+kdsinθ<sub>0</sub>=0</i>, hence <i>α=-kdsinθ<sub>0</sub></i>, modulo <i>2π</i>.</p>",
+  "why": "<p>Equal fields align when their relative phase is an integer multiple of <span class=\"fl-inline\">2\\pi</span>. Select the zero-order maximum at the requested angle.</p><span class=\"fl-display\">0=\\alpha+kd\\sin\\theta_0,</span><span class=\"fl-display\">\\alpha=-kd\\sin\\theta_0\\pmod{2\\pi}.</span><p>The feed phase cancels the path contribution at <span class=\"fl-inline\">\\theta_0</span>. Setting <span class=\"fl-inline\">\\theta_0=0</span> recovers the in-phase broadside maximum.</p>",
   "other": {
    "A": "<p>The projected path difference for an angle from broadside uses <i>sinθ<sub>0</sub></i>, not <i>cosθ<sub>0</sub></i>, under the declared geometry.</p>",
    "B": "<p>This doubles rather than cancels the propagation phase, so it generally steers away from the requested zero-order maximum.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 11,
-  "why": "<p>In one endfire direction, source and propagation phases cancel; in the other they add to an odd-<i>π</i> difference, allowing an ideal null.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">\\Delta\\phi=\\alpha+kd\\sin\\theta</span>. With <span class=\"fl-inline\">d=\\lambda/4</span> the path contributions at the two ends are <span class=\"fl-inline\">\\pm\\pi/2</span>. Choosing <span class=\"fl-inline\">\\alpha=-\\pi/2</span> gives</p><span class=\"fl-display\">\\Delta\\phi(+90^\\circ)=0,</span><span class=\"fl-display\">\\Delta\\phi(-90^\\circ)=-\\pi.</span><p>Equal parallel fields then add at one end and cancel at the other. Reversing the feed phase exchanges the two directions.</p>",
   "other": {
    "A": "<p>A quarter-cycle feed phase breaks the symmetry between opposite endfire directions. The propagation phase changes sign between them.</p>",
    "B": "<p>No principle fixes the opposite direction at one-source intensity. The relative phase can reach <i>π</i>, producing complete cancellation for equal amplitudes.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The first null requires <i>dsinθ=λ/2</i>. With <i>d=10λ</i>, <i>sinθ=(λ/2)/(10λ)=1/20</i>.</p>",
+  "why": "<p>Starting at broadside, the first cancellation occurs when the two arriving fields oppose each other. The path difference has reached half a wavelength.</p><span class=\"fl-display\">d\\sin\\theta_{\\rm null}=\\frac{\\lambda}{2},</span><span class=\"fl-display\">\\sin\\theta_{\\rm null}=\\frac{\\lambda}{2(10\\lambda)}=\\frac1{20}.</span><p>This is about <span class=\"fl-inline\">2.87^\\circ</span> from broadside. An equal null occurs on the opposite side.</p>",
   "other": {
    "A": "<p>This condition gives a path difference of one wavelength and therefore another maximum, not the first null.</p>",
    "C": "<p>This gives a two-wavelength path difference, which is constructive because it corresponds to <i>4π</i> phase.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Six aligned phasors produce amplitude <i>6E<sub>1</sub></i>. Squaring gives <i>I/I<sub>1</sub>=6<sup>2</sup>=36</i>, assuming the one-source comparison and prescribed equal fields.</p>",
+  "why": "<p>At the specified detector, each field contributes the same complex amplitude. The six phasors add to <span class=\"fl-inline\">6E_1</span>, so the normalized intensity is</p><span class=\"fl-display\">\\frac{I}{I_1}=\\left|\\frac{6E_1}{E_1}\\right|^2=36.</span><p>This comparison holds each contribution fixed and normalizes to a single field. Randomly wandering phases would instead give a mean ratio of six.</p>",
   "other": {
    "B": "<p>Twelve is neither the coherent intensity factor nor the incoherent sum. It likely mixes doubling with the number of sources.</p>",
    "C": "<p>Six is the intensity expected when cross terms average away for six equal mutually incoherent sources, not for exact phase alignment.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Periodic element spacing can let adjacent path phase differ by a full cycle in more than one visible direction, creating additional strong maxima.</p>",
+  "why": "<p>In a uniformly spaced array, neighboring elements can arrive in phase even when the path difference is a nonzero integer number of wavelengths. With in-phase feeds this occurs at</p><span class=\"fl-display\">d\\sin\\theta=m\\lambda.</span><p>An additional visible order with <span class=\"fl-inline\">m\\ne0</span> produces another full array-factor maximum, called a grating lobe. The individual element pattern can suppress it in the measured radiation.</p>",
   "other": {
    "A": "<p>Reactive near fields are source-bound terms and are not what array theory calls grating lobes.</p>",
    "C": "<p>A dipole-axis null belongs to the element factor and is a minimum, whereas a grating lobe is an additional array maximum.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-29": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Solve <i>dsinθ=λ</i>. With <i>d=2λ</i>, <i>sinθ=1/2</i>, so <i>θ=30°</i>.</p>",
+  "why": "<p>The projected path difference of adjacent elements is <span class=\"fl-inline\">d\\sin\\theta</span> with <span class=\"fl-inline\">\\theta</span> measured from broadside. For the first positive grating order,</p><span class=\"fl-display\">2\\lambda\\sin\\theta=\\lambda,\\qquad\\sin\\theta=\\tfrac12.</span><p>The positive angle is <span class=\"fl-inline\">30^\\circ</span>. A matching order occurs at <span class=\"fl-inline\">-30^\\circ</span> with the opposite signed path difference.</p>",
   "other": {
    "A": "<p>At <i>15°</i>, the adjacent path is <i>2λsin15°≈0.518λ</i>, not one wavelength.</p>",
    "C": "<p>At <i>60°</i>, the path difference is about <i>1.732λ</i>, which is not one whole wavelength.</p>",

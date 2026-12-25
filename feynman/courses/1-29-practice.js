@@ -262,13 +262,14 @@ Feynman.add('1-29', 'practice', {
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>In the convention <i>Δφ=α+kdsinθ</i>, which feed phase steers the nearest-order maximum to <i>θ<sub>0</sub></i>?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">\\Delta\\phi=\\alpha+kd\\sin\\theta</span>, which feed phase steers the zero-order array maximum to angle <span class=\"fl-inline\">\\theta_0</span> from broadside, modulo <span class=\"fl-inline\">2\\pi</span>?</p>",
    "choices": [
-    "<i>α=kdcosθ<sub>0</sub></i>",
-    "<i>α=2kdsinθ<sub>0</sub></i>",
-    "<i>α=-k/d</i>",
-    "<i>α=-kdsinθ<sub>0</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\alpha=kd\\cos\\theta_0</span>",
+    "<span class=\"fl-inline\">\\alpha=2kd\\sin\\theta_0</span>",
+    "<span class=\"fl-inline\">\\alpha=-k/d</span>",
+    "<span class=\"fl-inline\">\\alpha=-kd\\sin\\theta_0</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
@@ -279,18 +280,20 @@ Feynman.add('1-29', 'practice', {
     "Exactly one-source intensity is unavoidable.",
     "Only a <i>3I<sub>1</sub></i> value is possible.",
     "A null can occur."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>For two in-phase sources with <i>d=10λ</i>, the first broadside null satisfies <i>sinθ<sub>null</sub>=</i></p>",
+   "prompt": "<p>Two equal in-phase emitters have separation <span class=\"fl-inline\">d=10\\lambda</span> and matching polarization. In the far zone what is <span class=\"fl-inline\">\\sin\\theta_{\\rm null}</span> at the first positive-angle null measured from broadside?</p>",
    "choices": [
-    "<i>1/10</i>.",
-    "<i>1/20</i>.",
-    "<i>1/5</i>.",
-    "<i>1/40</i>."
-   ]
+    "<span class=\"fl-inline\">1/10</span>.",
+    "<span class=\"fl-inline\">1/20</span>.",
+    "<span class=\"fl-inline\">1/5</span>.",
+    "<span class=\"fl-inline\">1/40</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -301,7 +304,8 @@ Feynman.add('1-29', 'practice', {
     "<i>12</i>.",
     "<i>6</i>.",
     "<i>216</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -312,18 +316,20 @@ Feynman.add('1-29', 'practice', {
     "An additional full or strong array maximum associated with periodic spacing",
     "The unavoidable dipole-axis null",
     "A null caused by detector saturation"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>For an unsteered in-phase linear array with spacing <i>d=2λ</i>, which non-broadside direction makes adjacent path difference one wavelength?</p>",
+   "prompt": "<p>An unsteered linear array has in-phase elements spaced by <span class=\"fl-inline\">d=2\\lambda</span>. Which positive angle from broadside gives a far-zone path difference of one wavelength between neighbors?</p>",
    "choices": [
     "<i>θ=15°</i>",
     "<i>θ=30°</i>",
     "<i>θ=60°</i>",
     "<i>θ=45°</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
