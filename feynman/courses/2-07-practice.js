@@ -723,19 +723,22 @@ Feynman.add('2-07', 'practice', {
    "id": "FRQ-18",
    "page": 20,
    "title": "Three characteristic equations",
-   "prompt": "<p><b>(a) (3 points)</b> Write the ideal equations governing plasma displacement in time, Debye potential in space, and one grid harmonic in height.</p><p><b>(b) (3 points)</b> Classify each solution as oscillatory or exponential and justify from the sign.</p><p><b>(c) (3 points)</b> Identify the physical parameters that set each characteristic scale.</p><p><b>(d) (3 points)</b> State the linearization or idealization behind each model.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write the ideal equations governing plasma displacement in time, Debye potential in space, and one grid harmonic in height.</p><p><b>(b) (3 points)</b> Classify each solution as oscillatory or exponential and justify from the sign.</p><p><b>(c) (3 points)</b> Identify the physical parameters that set each characteristic scale.</p><p><b>(d) (3 points)</b> State the linearization or idealization behind each model.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Model-failure diagnosis",
-   "prompt": "<p><b>(a) (3 points)</b> A measured plasma resonance is broad and shifted. Give two model additions that could explain it.</p><p><b>(b) (3 points)</b> A high-potential electrolyte profile is not a single exponential. Diagnose the failed approximation.</p><p><b>(c) (3 points)</b> A finite wire grid disagrees with a two-dimensional Fourier prediction near its ends. Diagnose the geometry.</p><p><b>(d) (3 points)</b> Give a general procedure for deciding whether to repair an equation, boundary condition, or constitutive law.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A measured plasma resonance is broad and shifted. Give two model additions that could explain it.</p><p><b>(b) (3 points)</b> A high-potential electrolyte profile is not a single exponential. Diagnose the failed approximation.</p><p><b>(c) (3 points)</b> A finite wire grid disagrees with a two-dimensional Fourier prediction near its ends. Diagnose the geometry.</p><p><b>(d) (3 points)</b> Give a general procedure for deciding whether to repair an equation, boundary condition, or constitutive law.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Integrated electrostatic analyzer",
-   "prompt": "<p><b>(a) (3 points)</b> Propose electrodes that create a local quadrupole potential and write its leading field.</p><p><b>(b) (3 points)</b> Suppose the device is behind a periodic shielding grid. Estimate how grid corrugation changes with distance.</p><p><b>(c) (3 points)</b> If operated in a dilute plasma, identify the drive-frequency condition that avoids strong ideal plasma reflection.</p><p><b>(d) (3 points)</b> Develop a validation plan separating boundary, plasma, and grid effects.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Propose electrodes that create a local quadrupole potential and write its leading field.</p><p><b>(b) (3 points)</b> Suppose the device is behind a periodic shielding grid. Estimate how grid corrugation changes with distance.</p><p><b>(c) (3 points)</b> If operated in a dilute plasma, identify the drive-frequency condition that avoids strong ideal plasma reflection.</p><p><b>(d) (3 points)</b> Develop a validation plan separating boundary, plasma, and grid effects.</p>",
+   "section": "5"
   }
  ]
 });
