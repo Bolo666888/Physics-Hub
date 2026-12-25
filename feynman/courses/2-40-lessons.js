@@ -255,22 +255,22 @@ Feynman.add('2-40', 'lessons', [
   "page": 12,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> Water of density <i>1000 kg m<sup>−3</sup></i> is static. Find gauge pressure <i>5 m</i> below a free surface.</p><p><b>Plan.</b> Integrate the vertical hydrostatic equation.</p><p><b>Solution.</b> <i>Δ p=ρ gh≈1000(9.81)(5)=4.91×10<sup>4</sup> Pa</i>.</p><p><b>Interpretation.</b> Pressure rises because lower fluid supports the weight above.</p><p><b>Verification.</b> The result is positive downward and has pressure units.</p><p><b>Extension.</b> Repeat for a liquid of half the density.</p>",
+    "body": "<p><b>Problem.</b> Water of density <span class=\"fl-inline\">1000\\,\\mathrm{kg/m^3}</span> is at rest. Find the gauge pressure <span class=\"fl-inline\">5\\,\\mathrm m</span> below an open free surface.</p><p><b>Solution.</b> Take <span class=\"fl-inline\">z</span> positive upward with surface at zero. The static equation <span class=\"fl-inline\">dp/dz=-\\rho g</span> gives</p><span class=\"fl-display\">p(-h)-p(0)=\\int_0^{-h}(-\\rho g)\\,dz=\\rho gh.</span><p>At <span class=\"fl-inline\">h=5\\,\\mathrm m</span> the gauge pressure is <span class=\"fl-inline\">1000(9.81)(5)\\,\\mathrm{Pa}=49.05\\,\\mathrm{kPa}</span>. The surface pressure has already been subtracted.</p><p><b>Check.</b> Pressure rises downward. A liquid half as dense gives half the gauge pressure, about <span class=\"fl-inline\">24.5\\,\\mathrm{kPa}</span> at the same depth.</p>",
     "heading": "Worked Example 1 - Pressure with depth",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A container accelerates horizontally with its liquid at rest relative to it. Predict the free-surface tilt.</p><p><b>Plan.</b> Use an effective body-force potential in the noninertial frame.</p><p><b>Solution.</b> The surface is perpendicular to the effective gravity <b><i>g</i></b><i><sub>eff</sub>=</i> <b><i>g</i></b> <i>-</i> <b><i>a</i></b><i><sub>frame</sub></i>, so its slope magnitude is <i>a<sub>frame</sub>/g</i>.</p><p><b>Interpretation.</b> Hydrostatics applies in the accelerating frame after the inertial force is included.</p><p><b>Verification.</b> Zero horizontal acceleration restores a level surface.</p><p><b>Extension.</b> Include slow steady rotation about a vertical axis.</p>",
+    "body": "<p><b>Problem.</b> A vessel accelerates along <span class=\"fl-inline\">+x</span> at constant <span class=\"fl-inline\">a</span>. Its liquid is at rest in the vessel. Which way does the free surface tilt?</p><p><b>Solution.</b> The effective gravity in the translating frame is <span class=\"fl-inline\">-a\\hat{\\mathbf x}-g\\hat{\\mathbf z}</span>. Along the free surface the pressure is constant, so</p><span class=\"fl-display\">0=dp=-\\rho a\\,dx-\\rho g\\,dz,\\qquad \\frac{dz}{dx}=-\\frac ag.</span><p>The liquid rises at the rear. With zero acceleration the surface is level.</p><p><b>Extension.</b> For steady rotation at <span class=\"fl-inline\">\\Omega</span> about the vertical axis the centrifugal term adds <span class=\"fl-inline\">\\rho\\Omega^2r\\,dr</span> to <span class=\"fl-inline\">dp</span>. If the horizontal effective acceleration is also steady in the rotating frame, the surface is</p><span class=\"fl-display\">z=z_0-\\frac{ax}{g}+\\frac{\\Omega^2r^2}{2g}.</span>",
     "heading": "Worked Example 2 - Accelerating container",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A steady one-dimensional field is <i>v<sub>x</sub>=ax</i>. Find parcel acceleration.</p><p><b>Plan.</b> Keep the convective term despite steadiness.</p><p><b>Solution.</b> <i>Dv<sub>x</sub>/Dt=v<sub>x</sub>∂<sub>x</sub>v<sub>x</sub>=(ax)a=a<sup>2</sup>x</i>.</p><p><b>Interpretation.</b> A steady velocity picture can accelerate moving parcels.</p><p><b>Verification.</b> The local time derivative is zero but the answer need not be.</p><p><b>Extension.</b> Solve the parcel trajectory from <i>dx/dt=ax</i>.</p>",
+    "body": "<p><b>Problem.</b> In a steady one-dimensional velocity field <span class=\"fl-inline\">v_x=ax</span> with constant <span class=\"fl-inline\">a</span>, find the acceleration and trajectory of a parcel starting at <span class=\"fl-inline\">x_0</span>.</p><p><b>Solution.</b> At a fixed point <span class=\"fl-inline\">\\partial_t v_x=0</span>. Along the moving parcel the spatial derivative contributes</p><span class=\"fl-display\">\\frac{Dv_x}{Dt}=v_x\\partial_xv_x=(ax)a=a^2x.</span><p>Separate variables in <span class=\"fl-inline\">\\dot x=ax</span> to obtain <span class=\"fl-inline\">x(t)=x_0e^{at}</span>. Twice differentiating returns <span class=\"fl-inline\">\\ddot x=a^2x</span>.</p><p><b>Check.</b> A parcel starting at zero stays there. For <span class=\"fl-inline\">a\\ne0</span> this field alone has nonzero divergence. Incompressible flow would need compensating transverse motion or a varying stream-tube area in a one-dimensional description.</p>",
     "heading": "Worked Example 3 - Material acceleration",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An incompressible stream tube narrows from area <i>A<sub>1</sub></i> to <i>A<sub>2</sub>=A<sub>1</sub>/3</i>.</p><p><b>Plan.</b> Equate volume flow rates.</p><p><b>Solution.</b> <i>A<sub>1</sub>v<sub>1</sub>=A<sub>2</sub>v<sub>2</sub></i>, so <i>v<sub>2</sub>=3v<sub>1</sub></i>.</p><p><b>Interpretation.</b> The same volume per time crosses each section in steady flow.</p><p><b>Verification.</b> Narrower area gives higher speed.</p><p><b>Extension.</b> Write the mass-flow relation for variable density.</p>",
+    "body": "<p><b>Problem.</b> An incompressible steady stream tube narrows from area <span class=\"fl-inline\">A_1</span> to <span class=\"fl-inline\">A_2=A_1/3</span>. What happens to the mean speed?</p><p><b>Solution.</b> No fluid crosses the sides. Equal volume rates at the ends require</p><span class=\"fl-display\">A_1v_1=A_2v_2,\\qquad v_2=\\frac{A_1}{A_2}v_1=3v_1.</span><p><b>Extension.</b> With uniform but different densities at each section, conserve mass instead. Then <span class=\"fl-inline\">\\rho_1A_1v_1=\\rho_2A_2v_2</span>, so <span class=\"fl-inline\">v_2=3(\\rho_1/\\rho_2)v_1</span>. Doubling the density at the outlet would reduce the speed ratio to <span class=\"fl-inline\">1.5</span>.</p>",
     "heading": "Worked Example 4 - Continuity in a nozzle",
     "kind": "example"
    },
@@ -323,13 +323,13 @@ Feynman.add('2-40', 'lessons', [
     "body": "<p><b>Question.</b> Why is static pressure the same in every direction at one point?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> A static ordinary fluid cannot sustain shear; force balance on a vanishing wedge then requires equal normal stress on differently oriented planes.</p>"
+    "answer": "<p><b>Answer.</b> In a fluid at rest every traction is normal to its plane. If the normal stress differed between two axes, an oblique cut would carry a tangential traction. With no static shear, the stress tensor must be <span class=\"fl-inline\">-pI</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Can steady flow accelerate a parcel?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. The field can be time independent while its spatial variation produces convective acceleration.</p>"
+    "answer": "<p><b>Answer.</b> Yes. A steady field has <span class=\"fl-inline\">\\partial_t\\mathbf v=0</span>, but a moving parcel samples different positions. In a converging stream tube its speed can increase through the term <span class=\"fl-inline\">(\\mathbf v\\cdot\\nabla)\\mathbf v</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> When does one Bernoulli constant apply throughout a region?</p>",
