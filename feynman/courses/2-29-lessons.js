@@ -35,6 +35,17 @@ Feynman.add('2-29', 'lessons', [
    {
     "body": "<p>Uniform-field trajectories underlie mass spectrometers, cyclotrons, tracking detectors, velocity selectors, and the interpretation of charged-particle images.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-05-13.webp\" alt=\"Uniform Field Trajectories · uniform electric and magnetic fields generate canonical trajectories\"></button><figcaption>Uniform electric and magnetic fields generate acceleration, circles, and helices with distinct energy behavior.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A positive particle travels along <span class=\"fl-inline\">+x</span> at <span class=\"fl-inline\">3.0\\times10^5\\,\\mathrm{m/s}</span>. Compare a magnetic field <span class=\"fl-inline\">0.20\\,\\mathrm T</span> along <span class=\"fl-inline\">+z</span> with an electric field chosen to give exactly the same initial force in a separate experiment. How soon do the motions become distinguishable?</p><p>Since <span class=\"fl-inline\">\\hat{\\mathbf x}\\times\\hat{\\mathbf z}=-\\hat{\\mathbf y}</span>, both forces initially point along <span class=\"fl-inline\">-y</span>. Equating the forces per unit charge gives</p><span class=\"fl-display\">\\mathbf E=-vB\\hat{\\mathbf y}=-(6.0\\times10^4\\,\\mathrm{V/m})\\hat{\\mathbf y}.</span><p>At the starting instant both powers vanish. Once a negative <span class=\"fl-inline\">y</span> velocity develops, the fixed electric force has a component along the new velocity and increases the kinetic energy. The magnetic force keeps turning with the velocity, staying perpendicular to it. A speed measurement after a finite deflection distinguishes the two experiments.</p>",
+    "heading": "Worked example - Distinguishing a turn from a change of speed",
+    "kind": "example"
+   },
+   {
+    "body": "<p>In the electric experiment suppose the acquired <span class=\"fl-inline\">y</span> speed reaches the initial <span class=\"fl-inline\">x</span> speed. What happens to the kinetic energy? Assume nonrelativistic motion.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The electric force has no <span class=\"fl-inline\">x</span> component, so the original <span class=\"fl-inline\">x</span> speed is unchanged. The squared speed is now <span class=\"fl-inline\">v_x^2+v_y^2=2v_x^2</span>. Kinetic energy has doubled. A magnetic field alone would leave the original kinetic energy unchanged even after a much larger turn.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-29', 'lessons', [
    {
     "body": "<p>The same geometry is used in magnetic spectrometers and provides the conceptual basis for reconstructing momentum from curvature in modern particle detectors.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-06-17.webp\" alt=\"Momentum Analysis · p · momentum space separates speed changes from direction changes\"></button><figcaption>A half-circle spectrometer maps momentum to detector position while refocusing angle spread.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A particle normally enters a region of uniform magnetic field at a straight boundary and returns to the boundary after a half circle of radius <span class=\"fl-inline\">R=0.25\\,\\mathrm m</span>. Now tilt the incoming velocity by <span class=\"fl-inline\">\\alpha=2^\\circ</span> from the inward normal, keeping momentum fixed. How far does the return spot move?</p><p>The center of the circular orbit lies one radius perpendicular to the incoming velocity. Its distance from the boundary is <span class=\"fl-inline\">R\\sin\\alpha</span>. The entrance and exit points form a chord, so half their separation is the remaining leg of a right triangle.</p><span class=\"fl-display\">x=2\\sqrt{R^2-R^2\\sin^2\\alpha}=2R\\cos\\alpha.</span><p>The shift is <span class=\"fl-inline\">2R(1-\\cos2^\\circ)\\simeq0.305\\,\\mathrm{mm}</span>. With <span class=\"fl-inline\">\\alpha</span> in radians this is approximately <span class=\"fl-inline\">R\\alpha^2</span>. The first-order angular error cancels, while a first-order momentum change still changes the diameter.</p>",
+    "heading": "Worked example - Why a semicircle spectrometer tolerates a small entry angle",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At normal entry, a second beam of the same charge has 1 percent more momentum. Is its displacement larger or smaller than the 2-degree angular error above?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Since <span class=\"fl-inline\">R=p/(|q|B)</span>, a 1 percent increase in momentum makes the 500 mm separation increase by 5 mm. This is about sixteen times the angular shift. Real resolution also depends on the widths of the entrance slit and detector.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-29', 'lessons', [
    {
     "body": "<p>Electrostatic einzel lenses and electron-optical columns use this mechanism to collimate or image charged beams.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-08-16.webp\" alt=\"Electrostatic Lens · equipotential curvature focuses charged-particle rays\"></button><figcaption>Axial electric-field gradients require radial fringe fields that supply lens impulses.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A positive ion passes through a narrow region where the axial field rises and then returns to zero. The two edges are short, the ion stays close to radius <span class=\"fl-inline\">r</span>, and its axial speed at the exit edge is twice its speed at the entrance. If each edge changes the axial field by magnitude <span class=\"fl-inline\">E_0</span>, what net radial kick remains?</p><p>Near the axis, <span class=\"fl-inline\">E_r\\simeq-(r/2)dE_z/dz</span>. Use <span class=\"fl-inline\">dt=dz/v_z</span> and approximate <span class=\"fl-inline\">v_z</span> as constant across each thin edge.</p><span class=\"fl-display\">\\Delta p_r\\simeq-\\frac{qr}{2v_z}\\Delta E_z.</span><p>The rising edge gives <span class=\"fl-inline\">-qrE_0/(2v)</span> and the falling edge gives <span class=\"fl-inline\">+qrE_0/(4v)</span>. The sum is <span class=\"fl-inline\">-qrE_0/(4v)</span>, directed inward. The slower crossing has the larger effect because the ion spends longer in the radial field.</p>",
+    "heading": "Worked example - Comparing the kicks at two lens edges",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What happens in this approximation to a ray exactly on the axis? What does that tell you about the ray displacement dependence of the focusing?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>On the axis <span class=\"fl-inline\">r=0</span> forces the radial kick to vanish by rotational symmetry. Doubling a small off-axis displacement doubles the kick when the axial speeds are unchanged. This linear dependence is the basis of the paraxial lens model and need not hold for wide rays.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-29', 'lessons', [
    {
     "body": "<p>Magnetic lenses dominate electron microscopes and many beam-transport systems because strong axial fields can focus high-energy electrons without electrodes in the beam path.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-10-15.webp\" alt=\"Magnetic Lens Microscope · a solenoidal field rotates and focuses the beam\"></button><figcaption>A solenoidal fringe generates rotation and a second Lorentz force focuses the beam.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Beam A crosses a nearly uniform axial field of <span class=\"fl-inline\">0.20\\,\\mathrm T</span> over <span class=\"fl-inline\">0.10\\,\\mathrm m</span>. Beam B of the same momentum crosses <span class=\"fl-inline\">0.10\\,\\mathrm T</span> over <span class=\"fl-inline\">0.20\\,\\mathrm m</span>. In the thin magnetic lens approximation, compare their image rotation and focusing.</p><p>The signed rotation is proportional to <span class=\"fl-inline\">(q/p_z)\\int B_z\\,dz</span>. Both profiles have the same integral, <span class=\"fl-inline\">0.020\\,\\mathrm{T\\,m}</span>. Focusing depends on the integral of the square instead.</p><span class=\"fl-display\">\\int_A B_z^2\\,dz=0.0040\\,\\mathrm{T^2\\,m},</span><span class=\"fl-display\">\\int_B B_z^2\\,dz=0.0020\\,\\mathrm{T^2\\,m}.</span><p>The first lens has twice the focusing power and half the focal length. Concentrating the field raises the squared-field integral even though the accumulated rotation is unchanged. This comparison neglects differences in the fringe profiles.</p>",
+    "heading": "Worked example - Two solenoids with the same field integral",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A short lens has two equal halves with opposite axial fields. Can it focus a paraxial beam while giving almost zero net rotation?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Yes. The signed integrals of the two halves cancel, whereas the integrals of <span class=\"fl-inline\">B_z^2</span> add. If the beam stays near the axis and its momentum is essentially constant, the two halves can cancel the rotation while retaining positive focusing power.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-29', 'lessons', [
    {
     "body": "<p>The tradeoffs guide aperture selection, accelerating voltage, aberration correction, specimen preparation, and interpretation of electron images.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Suppose the diffraction blur is <span class=\"fl-inline\">\\lambda/\\theta</span> and the chromatic blur is <span class=\"fl-inline\">C_c\\theta\\,\\Delta K/K</span>. Take <span class=\"fl-inline\">\\lambda=2.5\\,\\mathrm{pm}</span>, <span class=\"fl-inline\">C_c=1.0\\,\\mathrm{mm}</span> and <span class=\"fl-inline\">\\Delta K/K=10^{-5}</span>. Neglect spherical aberration for this estimate. Where does the sum of the two blur scales reach a minimum?</p><p>Call <span class=\"fl-inline\">b=C_c\\Delta K/K=10^{-8}\\,\\mathrm m</span>. Differentiating the sum gives <span class=\"fl-inline\">-\\lambda/\\theta^2+b</span>. It vanishes at</p><span class=\"fl-display\">\\theta_*=\\sqrt{\\lambda/b}=0.0158\\,\\mathrm{rad}.</span><p>At that angle each contribution is about <span class=\"fl-inline\">0.158\\,\\mathrm{nm}</span>. Opening the aperture wider still reduces the diffraction term, but rays of different energy focus far enough apart to increase the total. The estimate depends on this additive model of blur. The precise resolution also depends on how the microscope forms the image.</p>",
+    "heading": "Worked example - Finding the useful aperture when energy spread matters",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What if the fractional energy spread is reduced by four with all other parameters fixed? How do the optimum angle and the predicted minimum change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The coefficient <span class=\"fl-inline\">b</span> quarters. The angle <span class=\"fl-inline\">\\sqrt{\\lambda/b}</span> doubles and the minimum sum <span class=\"fl-inline\">2\\sqrt{\\lambda b}</span> halves. At the larger angle the omitted spherical-aberration term may become important, so the two-term prediction needs to be checked again.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-29', 'lessons', [
    {
     "body": "<p>Guide-field gradients determine betatron oscillations, aperture requirements, and stability margins in circular accelerators.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Near the design orbit at <span class=\"fl-inline\">r_0=2.0\\,\\mathrm m</span>, the vertical guiding field is <span class=\"fl-inline\">1.2\\,\\mathrm T</span> and its radial slope is <span class=\"fl-inline\">-0.18\\,\\mathrm{T/m}</span>. Use the chapter’s signed index to evaluate weak focusing.</p><span class=\"fl-display\">n=\\frac{r_0}{B_0}\\frac{dB}{dr}=\\frac{2.0}{1.2}(-0.18)=-0.30.</span><p>For an outward displacement the product <span class=\"fl-inline\">rB</span> has slope <span class=\"fl-inline\">B(1+n)</span>. Here it increases, so the displaced orbit would require more momentum than the particle has. The magnetic bending is strong enough to restore it inward. The negative field slope also produces the restoring vertical force. Both conditions hold because <span class=\"fl-inline\">-1&lt;n&lt;0</span>.</p>",
+    "heading": "Worked example - Inferring stability from a field map",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The same field magnitude now has slope <span class=\"fl-inline\">-0.72\\,\\mathrm{T/m}</span>. Which direction loses stability? Keep the same definition of <span class=\"fl-inline\">n</span>.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The index becomes <span class=\"fl-inline\">-1.2</span>. The negative gradient still favors vertical restoration, but <span class=\"fl-inline\">1+n</span> is now negative. At larger radius the product <span class=\"fl-inline\">rB</span> decreases, so a particle with unchanged momentum bends too weakly to return toward the design orbit. Radial stability is lost.</p>"
    }
   ]
  },
@@ -269,6 +335,17 @@ Feynman.add('2-29', 'lessons', [
    {
     "body": "<p>Alternating-gradient lattices make modern synchrotrons and transport lines compact by providing strong confinement in both transverse planes.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-14-16.webp\" alt=\"Accelerator Focusing · alternating lenses can focus in both transverse planes\"></button><figcaption>Weak and alternating-gradient lattices stabilize transverse accelerator motion.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A parallel ray enters a thin focusing lens at height <span class=\"fl-inline\">x_0=2.0\\,\\mathrm{mm}</span>. The lens has focal length 1.0 m. A defocusing lens of equal strength sits 0.50 m downstream. What slope leaves the pair?</p><p>Use a thin-lens kick <span class=\"fl-inline\">\\Delta x'=-x/f</span> and a drift <span class=\"fl-inline\">x_{\\rm next}=x+Lx'</span>. The first kick gives <span class=\"fl-inline\">-2.0\\,\\mathrm{mrad}</span>. The drift therefore reduces the height to 1.0 mm. The second lens sees this smaller offset and supplies just <span class=\"fl-inline\">+1.0\\,\\mathrm{mrad}</span>.</p><span class=\"fl-display\">x'_{\\rm out}=-2.0\\,\\mathrm{mrad}+1.0\\,\\mathrm{mrad}=-1.0\\,\\mathrm{mrad}.</span><p>The separation of the lenses makes cancellation incomplete. This ray is converging. Stability of a repeated lattice requires checking the whole cell matrix for arbitrary incoming heights and slopes.</p>",
+    "heading": "Worked example - Following one ray through an equal and opposite lens pair",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Reverse the lens order for the same initial ray. What final slope and exit height do you get? Are the two orderings equivalent?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The first kick is now <span class=\"fl-inline\">+2.0\\,\\mathrm{mrad}</span>, increasing the height to 3.0 mm after the drift. The focusing kick is <span class=\"fl-inline\">-3.0\\,\\mathrm{mrad}</span>. The final slope is again <span class=\"fl-inline\">-1.0\\,\\mathrm{mrad}</span>, but the ray exits at 3.0 mm instead of 1.0 mm. The different heights give different downstream crossings.</p>"
    }
   ]
  },
@@ -308,6 +385,17 @@ Feynman.add('2-29', 'lessons', [
    {
     "body": "<p>Crossed fields appear in velocity selectors, plasma drifts, Hall physics, mass filters, and magnetized-particle transport.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-16-22.webp\" alt=\"Crossed Fields Drift · crossed fields produce a drift perpendicular to both fields\"></button><figcaption>Cyclotron motion about a guiding center combines with charge-independent crossed-field drift.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Set <span class=\"fl-inline\">\\mathbf E=600\\hat{\\mathbf x}\\,\\mathrm{V/m}</span> and <span class=\"fl-inline\">\\mathbf B=0.20\\hat{\\mathbf z}\\,\\mathrm T</span>. A positive ion starts at rest. Where does its guiding center carry it in one cyclotron period of <span class=\"fl-inline\">4.0\\,\\mu\\mathrm s</span>?</p><p>The cross product points along negative <span class=\"fl-inline\">y</span>. Its magnitude divided by <span class=\"fl-inline\">B^2</span> gives <span class=\"fl-inline\">v_d=E/B=3000\\,\\mathrm{m/s}</span>. To make the initial lab velocity zero, the velocity in the drifting frame initially points along positive <span class=\"fl-inline\">y</span> with that same speed.</p><p>After one period the circular part has returned to its starting displacement. Only the translation remains.</p><span class=\"fl-display\">\\Delta y=-v_dT=-(3000)(4.0\\times10^{-6})\\,\\mathrm m=-12\\,\\mathrm{mm}.</span><p>The path has a cusp at each instant when the circular velocity cancels the drift.</p>",
+    "heading": "Worked example - A particle released from rest in crossed fields",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The same ion is launched at <span class=\"fl-inline\">3000\\,\\mathrm{m/s}</span> along negative <span class=\"fl-inline\">y</span> instead. What trajectory results?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Its initial velocity relative to the drifting frame is zero, so there is no circular motion. In the laboratory <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> points along negative <span class=\"fl-inline\">x</span> with magnitude <span class=\"fl-inline\">600\\,\\mathrm{V/m}</span> and cancels <span class=\"fl-inline\">\\mathbf E</span>. The ion travels straight at constant speed.</p>"
    }
   ]
  },
