@@ -112,7 +112,7 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A membrane has <i>a=0.60 m</i>, <i>b=0.40 m</i>, and <i>c=100 m s<sup>−1</sup></i>. Find <i>f<sub>11</sub></i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_{11}=50\\sqrt{\\left(\\frac1{0.60}\\right)^2+\\left(\\frac1{0.40}\\right)^2}\\ \\mathrm{Hz}=150.2\\ \\mathrm{Hz}</span><p><b>Check.</b> The frequency exceeds both one-dimensional half-wave frequencies because curvature exists in both directions.</p>",
+    "body": "<p><b>Problem.</b> A membrane has <i>a=0.60 m</i>, <i>b=0.40 m</i>, and <i>c=100 m s<sup>−1</sup></i>. Find <i>f<sub>11</sub></i>.</p><p><b>Solution.</b> In the fundamental of a rectangular membrane fixed along its edges, one half-wave spans each dimension. Thus <span class=\"fl-inline\">k_x=\\pi/a</span> and <span class=\"fl-inline\">k_y=\\pi/b</span>. The wave equation gives <span class=\"fl-inline\">\\omega=c\\sqrt{k_x^2+k_y^2}</span>. Divide by <span class=\"fl-inline\">2\\pi</span> to convert the angular frequency to cycles per second.</p><span class=\"fl-display\">f_{11}=50\\sqrt{\\left(\\frac1{0.60}\\right)^2+\\left(\\frac1{0.40}\\right)^2}\\ \\mathrm{Hz}=150.2\\ \\mathrm{Hz}</span><p>The two one-dimensional frequencies are about <span class=\"fl-inline\">83.3</span> and <span class=\"fl-inline\">125\\,\\mathrm{Hz}</span>. The root of their sum of squares exceeds either one, as expected because the membrane curves in both directions.</p>",
     "heading": "Worked Example 8 - Fundamental rectangular mode",
     "kind": "example"
    },
@@ -132,7 +132,7 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> For a square membrane of side <i>a</i>, compare <i>f<sub>12</sub></i>, <i>f<sub>21</sub></i>, and <i>f<sub>22</sub></i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_{12}=f_{21}=\\frac c{2a}\\sqrt5,\\quad  f_{22}=\\frac c{2a}\\sqrt8</span><p>The first two are degenerate. In this special case, the third equals <i>2f<sub>11</sub></i>, because <i>f<sub>11</sub>=c√(2)/(2a)</i>. That isolated integer ratio does not make the overall membrane spectrum harmonic.</p>",
+    "body": "<p><b>Problem.</b> For a square membrane of side <i>a</i>, compare <i>f<sub>12</sub></i>, <i>f<sub>21</sub></i>, and <i>f<sub>22</sub></i>.</p><p><b>Solution.</b> In a square the mode formula is <span class=\"fl-inline\">f_{nm}=(c/2a)\\sqrt{n^2+m^2}</span>. Exchanging <span class=\"fl-inline\">n</span> and <span class=\"fl-inline\">m</span> rotates the nodal pattern but preserves the sum of squares. The first two index pairs give <span class=\"fl-inline\">1+4=5</span>, while the last gives <span class=\"fl-inline\">4+4=8</span>.</p><span class=\"fl-display\">f_{12}=f_{21}=\\frac c{2a}\\sqrt5,\\quad  f_{22}=\\frac c{2a}\\sqrt8</span><p>The <span class=\"fl-inline\">(1,2)</span> and <span class=\"fl-inline\">(2,1)</span> shapes are independent modes with the same frequency. The <span class=\"fl-inline\">(2,2)</span> frequency equals <span class=\"fl-inline\">2f_{11}</span> because both indices doubled, but <span class=\"fl-inline\">f_{12}/f_{11}=\\sqrt{5/2}</span> is nonintegral. The full spectrum is therefore inharmonic.</p>",
     "heading": "Worked Example 10 - Degenerate square modes",
     "kind": "example"
    },
@@ -148,7 +148,7 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Let <i>a=2b</i>. Find <i>f<sub>21</sub>/f<sub>11</sub></i> using <i>f<sub>nm</sub> ∝ √(n<sup>2</sup>/a<sup>2</sup>+m<sup>2</sup>/b<sup>2</sup>)</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{f_{21}}{f_{11}}=\\sqrt{\\frac{(2/(2b))^2+(1/b)^2}{(1/(2b))^2+(1/b)^2}}=\\sqrt{\\frac2{1.25}}=1.265</span><p>The ratio is not an integer, illustrating nonharmonic spacing.</p>",
+    "body": "<p><b>Problem.</b> A rectangular membrane fixed along its edges has dimensions <span class=\"fl-inline\">a=2b</span>. Find <span class=\"fl-inline\">f_{21}/f_{11}</span>.</p><p><b>Solution.</b> Use <span class=\"fl-inline\">f_{nm}=(c/2)\\sqrt{(n/a)^2+(m/b)^2}</span>. The speed factor cancels in the ratio. Only the index along the long side changes, giving a term <span class=\"fl-inline\">1/b^2</span> in place of <span class=\"fl-inline\">1/(4b^2)</span>.</p><span class=\"fl-display\">\\frac{f_{21}}{f_{11}}=\\sqrt{\\frac{(2/(2b))^2+(1/b)^2}{(1/(2b))^2+(1/b)^2}}=\\sqrt{\\frac2{1.25}}=1.265</span><p>A second half-wave along the long side increases the frequency by about <span class=\"fl-inline\">26.5\\%</span>. It does not double the whole frequency because the curvature contribution from the shorter side is unchanged.</p>",
     "heading": "Worked Example 11 - Frequency ratio on a 2:1 membrane",
     "kind": "example"
    },
@@ -331,7 +331,7 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Let <i>f(x)=Fsin(π x/L)+Gsin(2π x/L)</i>. Calculate <i>a<sub>2</sub></i> by projection.</p><p><b>Solution.</b></p><span class=\"fl-display\">a_2=\\frac2L\\int_0^L[F\\sin (\\frac{\\pi x}L)+G\\sin (\\frac{2\\pi x}L)]\\sin (\\frac{2\\pi x}L)\\,dx</span><p>The cross term vanishes and the square integral is <i>L/2</i>, giving <i>a<sub>2</sub>=G</i>. Projection recovers the coefficient without solving simultaneous pointwise equations.</p>",
+    "body": "<p><b>Problem.</b> Let <span class=\"fl-inline\">f(x)=F\\sin(\\pi x/L)+G\\sin(2\\pi x/L)</span>. Calculate <span class=\"fl-inline\">a_2</span> by projection onto the second fixed-end mode.</p><p><b>Solution.</b> Multiply by the second mode shape and integrate. Its squared norm on <span class=\"fl-inline\">[0,L]</span> is <span class=\"fl-inline\">L/2</span>, so divide by <span class=\"fl-inline\">L/2</span> to isolate its coefficient.</p><span class=\"fl-display\">a_2=\\frac2L\\int_0^L[F\\sin (\\frac{\\pi x}L)+G\\sin (\\frac{2\\pi x}L)]\\sin (\\frac{2\\pi x}L)\\,dx</span><p>The product of the two different sines is half the difference between <span class=\"fl-inline\">\\cos(\\pi x/L)</span> and <span class=\"fl-inline\">\\cos(3\\pi x/L)</span>. Each cosine integrates to zero over the interval. The squared second sine averages to <span class=\"fl-inline\">1/2</span>, leaving <span class=\"fl-inline\">a_2=(2/L)G(L/2)=G</span>.</p>",
     "heading": "Worked Example 21 - One projected coefficient",
     "kind": "example"
    },
@@ -428,7 +428,7 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Two masses are <i>m</i> and <i>2m</i>, and a raw mode vector is <i>(1,1)</i>. Find the factor <i>C</i> for mass normalization.</p><p><b>Solution.</b> Require</p><span class=\"fl-display\">C^2(1,1)\\begin{pmatrix}m&amp;0\\\\0&amp;2m\\end{pmatrix}\\begin{pmatrix}1\\\\1\\end{pmatrix}=3mC^2=1</span><p>Thus <i>C=1/√(3m)</i>, with either overall sign acceptable.</p>",
+    "body": "<p><b>Problem.</b> Two masses are <i>m</i> and <i>2m</i>, and a raw mode vector is <i>(1,1)</i>. Find the factor <i>C</i> for mass normalization.</p><p><b>Solution.</b> A common displacement moves both masses through the same distance, yet the heavier one contributes twice as much kinetic energy. Weight each squared component by its mass. For the scaled vector <span class=\"fl-inline\">\\mathbf u=C(1,1)^{\\mathsf T}</span> impose <span class=\"fl-inline\">\\mathbf u^{\\mathsf T}\\mathbf M\\mathbf u=1</span>.</p><span class=\"fl-display\">C^2(1,1)\\begin{pmatrix}m&amp;0\\\\0&amp;2m\\end{pmatrix}\\begin{pmatrix}1\\\\1\\end{pmatrix}=3mC^2=1</span><p>Taking the positive root gives <span class=\"fl-inline\">C=1/\\sqrt{3m}</span>. The negative root is equally valid because reversing the sign of the corresponding mode coordinate restores the same physical displacement.</p>",
     "heading": "Worked Example 27 - Normalizing a mode",
     "kind": "example"
    },
