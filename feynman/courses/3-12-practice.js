@@ -632,25 +632,29 @@ Feynman.add('3-12', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Twenty-one-centimeter conversion",
-   "prompt": "<p>A radio observation resolves the neutral-hydrogen hyperfine line.</p><p><b>(a) (3 points)</b> Starting with <i>λ=0.21 m</i>, write the conversion chain from wavelength to frequency, energy gap, and coupling A.</p><p><b>(b) (3 points)</b> Using <i>c=3.00×10<sup>8</sup> m/s</i>, <i>h=4.136×10<sup>−15</sup> eV s</i>, and <i>k=8.617×10<sup>−5</sup> eV/K</i>, estimate <i>ν</i>, <i>Δ E</i>, and <i>Δ E/k</i>.</p><p><b>(c) (3 points)</b> Use orders of magnitude and units to test whether the frequency, energy, and equivalent temperature are mutually consistent.</p><p><b>(d) (3 points)</b> If <i>A</i> changes to <i>A(1+ε)</i> with <i>|ε|&lt;&lt;1</i>, derive the first-order fractional change of the line wavelength.</p>"
+   "prompt": "<p>A radio observation resolves the neutral-hydrogen hyperfine line.</p><p><b>(a) (3 points)</b> Starting with <i>λ=0.21 m</i>, write the conversion chain from wavelength to frequency, energy gap, and coupling A.</p><p><b>(b) (3 points)</b> Using <i>c=3.00×10<sup>8</sup> m/s</i>, <i>h=4.136×10<sup>−15</sup> eV s</i>, and <i>k=8.617×10<sup>−5</sup> eV/K</i>, estimate <i>ν</i>, <i>Δ E</i>, and <i>Δ E/k</i>.</p><p><b>(c) (3 points)</b> Use orders of magnitude and units to test whether the frequency, energy, and equivalent temperature are mutually consistent.</p><p><b>(d) (3 points)</b> If <i>A</i> changes to <i>A(1+ε)</i> with <i>|ε|&lt;&lt;1</i>, derive the first-order fractional change of the line wavelength.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Zero-field rotational symmetry",
-   "prompt": "<p>No external spatial direction is present in the spin Hamiltonian.</p><p><b>(a) (3 points)</b> Identify the total-spin quantum numbers j and m for all three symmetric states and for the antisymmetric state.</p><p><b>(b) (3 points)</b> Use commutation with every common spatial rotation to explain why the three j=1 projections have the same zero-field energy.</p><p><b>(c) (3 points)</b> Apply a common spinor rotation U to both constituents and show why the singlet is multiplied only by <i>ad-bc=1</i>.</p><p><b>(d) (3 points)</b> Add a weak magnetic field along z. State which symmetry remains, which degeneracy is lifted, and why the zero-projection triplet and singlet can mix.</p>"
+   "prompt": "<p>No external spatial direction is present in the spin Hamiltonian.</p><p><b>(a) (3 points)</b> Identify the total-spin quantum numbers j and m for all three symmetric states and for the antisymmetric state.</p><p><b>(b) (3 points)</b> Use commutation with every common spatial rotation to explain why the three j=1 projections have the same zero-field energy.</p><p><b>(c) (3 points)</b> Apply a common spinor rotation U to both constituents and show why the singlet is multiplied only by <i>ad-bc=1</i>.</p><p><b>(d) (3 points)</b> Add a weak magnetic field along z. State which symmetry remains, which degeneracy is lifted, and why the zero-projection triplet and singlet can mix.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "Full Zeeman Hamiltonian",
-   "prompt": "<p>Hydrogen is placed in a uniform magnetic field along z.</p><p><b>(a) (3 points)</b> With <i>μ,μ<sub>p</sub>&gt;0</i>, write the complete Hamiltonian in a z-directed field, including the signs of both Zeeman terms.</p><p><b>(b) (3 points)</b> Decompose the Hamiltonian into blocks and write the explicit <i>|+-</i>⟩<i>,|-+</i>⟩ block using <i>μ'=μ+μ<sub>p</sub></i>.</p><p><b>(c) (3 points)</b> Evaluate the complete spectrum at B=0 and show how it transforms as an unordered set under B reversal.</p><p><b>(d) (3 points)</b> Set <i>μ<sub>p</sub>=0</i>. Identify which combinations <i>μ+μ<sub>p</sub></i> and <i>μ-μ<sub>p</sub></i> change, and describe the resulting spectrum.</p>"
+   "prompt": "<p>Hydrogen is placed in a uniform magnetic field along z.</p><p><b>(a) (3 points)</b> With <i>μ,μ<sub>p</sub>&gt;0</i>, write the complete Hamiltonian in a z-directed field, including the signs of both Zeeman terms.</p><p><b>(b) (3 points)</b> Decompose the Hamiltonian into blocks and write the explicit <i>|+-</i>⟩<i>,|-+</i>⟩ block using <i>μ'=μ+μ<sub>p</sub></i>.</p><p><b>(c) (3 points)</b> Evaluate the complete spectrum at B=0 and show how it transforms as an unordered set under B reversal.</p><p><b>(d) (3 points)</b> Set <i>μ<sub>p</sub>=0</i>. Identify which combinations <i>μ+μ<sub>p</sub></i> and <i>μ-μ<sub>p</sub></i> change, and describe the resulting spectrum.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Parallel-state slopes",
-   "prompt": "<p>The two parallel product states are tracked as B varies.</p><p><b>(a) (3 points)</b> Explain from total z projection why the hyperfine flip terms cannot mix either parallel product state with another basis ket.</p><p><b>(b) (3 points)</b> Derive the exact energies <i>E<sub>++</sub></i> and <i>E<sub>--</sub></i>, retaining the proton magnetic moment.</p><p><b>(c) (3 points)</b> Differentiate both energies with respect to B and interpret the two slopes as effective magnetic moments.</p><p><b>(d) (3 points)</b> Keep the laboratory ket labels fixed and reverse B. Relate each branch energy to the other branch without silently relabeling the states.</p>"
+   "prompt": "<p>The two parallel product states are tracked as B varies.</p><p><b>(a) (3 points)</b> Explain from total z projection why the hyperfine flip terms cannot mix either parallel product state with another basis ket.</p><p><b>(b) (3 points)</b> Derive the exact energies <i>E<sub>++</sub></i> and <i>E<sub>--</sub></i>, retaining the proton magnetic moment.</p><p><b>(c) (3 points)</b> Differentiate both energies with respect to B and interpret the two slopes as effective magnetic moments.</p><p><b>(d) (3 points)</b> Keep the laboratory ket labels fixed and reverse B. Relate each branch energy to the other branch without silently relabeling the states.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
