@@ -674,31 +674,36 @@ Feynman.add('2-03', 'practice', {
    "id": "FRQ-11",
    "page": 19,
    "title": "Circulation around a rectangle",
-   "prompt": "<p>For <b><i>A</i></b> <i>=-yx̂+xŷ</i>, traverse counterclockwise around <i>0≤ x≤ a,0≤ y≤ b</i>.</p><p><b>(a) (3 points)</b> Evaluate the bottom and right sides.</p><p><b>(b) (3 points)</b> Evaluate the top and left sides.</p><p><b>(c) (3 points)</b> Add circulation.</p><p><b>(d) (3 points)</b> Verify with Stokes's theorem.</p>"
+   "prompt": "<p>For <span class=\"fl-inline\">\\mathbf A=(-y,x,0)</span>, traverse the boundary of <span class=\"fl-inline\">0\\le x\\le a</span>, <span class=\"fl-inline\">0\\le y\\le b</span> counterclockwise in the <span class=\"fl-inline\">xy</span> plane as seen from <span class=\"fl-inline\">+z</span>.</p><p><b>(a) (3 points)</b> Evaluate the bottom and right segments.</p><p><b>(b) (3 points)</b> Evaluate the top and left segments.</p><p><b>(c) (3 points)</b> Find the total circulation.</p><p><b>(d) (3 points)</b> Verify with Stokes’ theorem.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 20,
    "title": "Stokes theorem on a circle",
-   "prompt": "<p>Let <b><i>A</i></b> <i>=(-y/2)x̂+(x/2)ŷ</i>. Circle <i>C</i> has radius <i>R</i>, counterclockwise viewed from <i>+z</i>.</p><p><b>(a) (3 points)</b> Compute curl.</p><p><b>(b) (3 points)</b> Use Stokes to find circulation.</p><p><b>(c) (3 points)</b> Verify directly on the circle.</p><p><b>(d) (3 points)</b> State the result for clockwise traversal.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">\\mathbf A=(-y/2,x/2,0)</span>. A circle of radius <span class=\"fl-inline\">R</span> centered at the origin in the <span class=\"fl-inline\">xy</span> plane is traversed counterclockwise as viewed from <span class=\"fl-inline\">+z</span>.</p><p><b>(a) (3 points)</b> Compute the curl.</p><p><b>(b) (3 points)</b> Use Stokes’ theorem to find the circulation.</p><p><b>(c) (3 points)</b> Verify directly along the circle.</p><p><b>(d) (3 points)</b> Give the result for clockwise traversal.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 20,
    "title": "A nonflat spanning surface",
-   "prompt": "<p>A closed loop <i>C</i> bounds a flat disk <i>S<sub>1</sub></i> and a smooth bulging cap <i>S<sub>2</sub></i>. Field <b><i>A</i></b> is smooth throughout the volume between them.</p><p><b>(a) (3 points)</b> Relate curl fluxes through the two surfaces with compatible orientations.</p><p><b>(b) (3 points)</b> Justify using Stokes's theorem.</p><p><b>(c) (3 points)</b> Give an alternative closed-surface argument.</p><p><b>(d) (3 points)</b> State how a singularity could change the conclusion.</p>"
+   "prompt": "<p>A loop <span class=\"fl-inline\">C</span> bounds a flat disk <span class=\"fl-inline\">S_1</span> and a smooth bulging cap <span class=\"fl-inline\">S_2</span>. The field <span class=\"fl-inline\">\\mathbf A</span> is smooth on both surfaces and throughout the enclosed volume.</p><p><b>(a) (3 points)</b> Compare the curl fluxes with compatible orientations.</p><p><b>(b) (3 points)</b> Justify the comparison using Stokes’ theorem.</p><p><b>(c) (3 points)</b> Give a second argument using a closed surface.</p><p><b>(d) (3 points)</b> Discuss how the location of a singularity affects the two arguments.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 20,
    "title": "Curl-free but topologically nontrivial",
-   "prompt": "<p>On the punctured plane, <b><i>A</i></b> <i>=(-yx̂+xŷ)/(x<sup>2</sup>+y<sup>2</sup>)</i>.</p><p><b>(a) (3 points)</b> Express the field in polar form.</p><p><b>(b) (3 points)</b> State curl for <i>r&gt;0</i>.</p><p><b>(c) (3 points)</b> Compute circulation around a counterclockwise circle centered at the origin.</p><p><b>(d) (3 points)</b> Explain why this does not contradict Stokes's theorem.</p>"
+   "prompt": "<p>On the punctured plane let <span class=\"fl-inline\">\\mathbf A=(-y,x)/(x^2+y^2)</span>.</p><p><b>(a) (3 points)</b> Write the field in polar form.</p><p><b>(b) (3 points)</b> Find the ordinary curl for <span class=\"fl-inline\">r&gt;0</span>.</p><p><b>(c) (3 points)</b> Compute circulation around a counterclockwise circle centered at the origin.</p><p><b>(d) (3 points)</b> Explain the result using the domain of Stokes’ theorem.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-15",
    "page": 20,
    "title": "Divergence-free flux tube",
-   "prompt": "<p>A steady incompressible flow passes through a tube whose side wall is everywhere tangent to velocity. Cross-sectional areas are <i>A<sub>1</sub></i> and <i>A<sub>2</sub></i>, with approximately uniform normal speeds <i>v<sub>1</sub>,v<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Choose a closed control volume and state side-wall flux.</p><p><b>(b) (3 points)</b> Apply Gauss for zero divergence.</p><p><b>(c) (3 points)</b> Derive the speed-area relation.</p><p><b>(d) (3 points)</b> Predict speed if area halves.</p>"
+   "prompt": "<p>A steady incompressible flow follows a tube whose side wall is tangent to the velocity. At inlet and outlet the cross-sectional areas are <span class=\"fl-inline\">A_1,A_2</span> and the approximately uniform normal speeds are <span class=\"fl-inline\">v_1,v_2</span>.</p><p><b>(a) (3 points)</b> Choose a closed control volume and determine the side flux.</p><p><b>(b) (3 points)</b> Apply Gauss’s theorem.</p><p><b>(c) (3 points)</b> Derive the speed-area relation.</p><p><b>(d) (3 points)</b> Predict the outlet speed if the area halves.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
