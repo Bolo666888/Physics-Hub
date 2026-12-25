@@ -325,22 +325,22 @@ Feynman.add('2-33', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A lossless interface has known <i>t<sub>s</sub></i>. Find transmitted power.</p><p><b>Plan.</b> Compare normal Poynting fluxes.</p><p><b>Solution.</b> <i>T<sub>s</sub>=[n<sub>2</sub>cosθ<sub>t</sub>/(n<sub>1</sub>cosθ<sub>i</sub>)]|t<sub>s</sub>|<sup>2</sup></i>.</p><p><b>Interpretation.</b> Amplitude squared alone misses admittance and projection.</p><p><b>Verification.</b> Together with <i>R<sub>s</sub></i>, the result must sum to one.</p><p><b>Extension.</b> State the modification for complex admittance.</p>",
+    "body": "<p><b>Problem.</b> Given the transmitted electric amplitude ratio <span class=\"fl-inline\">t_s</span>, find the transmitted power fraction at a lossless nonmagnetic interface.</p><p><b>Solution.</b> A propagating plane wave has normal mean flux <span class=\"fl-inline\">n\\cos\\theta\\,|E|^2/(2Z_0)</span>, where <span class=\"fl-inline\">Z_0</span> is the vacuum impedance. Divide the transmitted flux by the incident flux.</p><span class=\"fl-display\">T_s=\\frac{n_2\\cos\\theta_t}{n_1\\cos\\theta_i}|t_s|^2.</span><p>At normal incidence from air into glass of index 1.5, <span class=\"fl-inline\">t_s=0.8</span> gives <span class=\"fl-inline\">T_s=1.5(0.8)^2=0.96</span>. Adding <span class=\"fl-inline\">R_s=0.04</span> returns one.</p><p><b>Extension.</b> For complex wave admittance use <span class=\"fl-inline\">T_s=(\\operatorname{Re}Y_{2s}/\\operatorname{Re}Y_{1s})|t_s|^2</span> at the boundary, where <span class=\"fl-inline\">Y_s=k_z/(\\mu\\omega)</span> for the forward wave. Only the real part carries time-averaged normal power.</p>",
     "heading": "Worked Example 5 - Power transmission factor",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find the angle where <i>p</i>-reflection vanishes.</p><p><b>Plan.</b> Set the numerator of <i>r<sub>p</sub></i> to zero and combine with Snell's law.</p><p><b>Solution.</b> For lossless nonmagnetic media, <i>tanθ<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i>, and <i>θ<sub>B</sub>+θ<sub>t</sub>=90<sup>°</sup></i>.</p><p><b>Interpretation.</b> The reflected beam is purely <i>s</i>-polarized when both input components are present.</p><p><b>Verification.</b> No analogous generic zero occurs for <i>s</i>.</p><p><b>Extension.</b> Explain why absorption spoils an exact zero.</p>",
+    "body": "<p><b>Problem.</b> When does reflection of <span class=\"fl-inline\">p</span> polarization vanish between distinct lossless, nonmagnetic dielectrics?</p><p><b>Solution.</b> The zero of the <span class=\"fl-inline\">p</span> numerator requires <span class=\"fl-inline\">n_2\\cos\\theta_i=n_1\\cos\\theta_t</span>. Combine this with <span class=\"fl-inline\">n_1\\sin\\theta_i=n_2\\sin\\theta_t</span> to get <span class=\"fl-inline\">\\sin2\\theta_i=\\sin2\\theta_t</span>. At the nontrivial solution the angles are complementary.</p><span class=\"fl-display\">\\theta_t=\\frac{\\pi}{2}-\\theta_B,\\qquad \\tan\\theta_B=\\frac{n_2}{n_1}.</span><p>Air to glass with <span class=\"fl-inline\">n_2=1.5</span> gives <span class=\"fl-inline\">56.3^\\circ</span>. The reflected beam then contains only <span class=\"fl-inline\">s</span> polarization if both polarizations were incident.</p><p><b>Check.</b> There is no corresponding <span class=\"fl-inline\">s</span> zero for different positive indices at unit relative permeability. With absorption, matching the complex <span class=\"fl-inline\">p</span> admittances generally imposes two real conditions on one angle, leaving only a minimum.</p>",
     "heading": "Worked Example 6 - Brewster angle",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> No free surface charge is present, but polarization normal to an interface changes.</p><p><b>Plan.</b> Use continuity of <i>D<sub>n</sub></i>, not <i>E<sub>n</sub></i>.</p><p><b>Solution.</b> <i>ε<sub>0</sub>E<sub>2n</sub>+P<sub>2n</sub>=ε<sub>0</sub>E<sub>1n</sub>+P<sub>1n</sub></i>, so <i>E<sub>n</sub></i> generally jumps.</p><p><b>Interpretation.</b> Bound surface charge accounts for the electric-field discontinuity.</p><p><b>Verification.</b> If polarization is identical, <i>E<sub>n</sub></i> is continuous.</p><p><b>Extension.</b> Add a free sheet charge.</p>",
+    "body": "<p><b>Problem.</b> A change of polarization across an interface has a normal component. What jump in <span class=\"fl-inline\">E_n</span> follows, first without and then with a free charge sheet?</p><p><b>Solution.</b> Let the normal point from 1 to 2. With no free sheet <span class=\"fl-inline\">D_{2n}=D_{1n}</span>. Substituting <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span> gives</p><span class=\"fl-display\">E_{2n}-E_{1n}=\\frac{P_{1n}-P_{2n}}{\\epsilon_0}.</span><p>The numerator is the bound surface charge. Equal normal polarizations leave <span class=\"fl-inline\">E_n</span> continuous.</p><p><b>Extension.</b> A free sheet gives <span class=\"fl-inline\">D_{2n}-D_{1n}=\\sigma_f</span>, so <span class=\"fl-inline\">\\epsilon_0(E_{2n}-E_{1n})=\\sigma_f+P_{1n}-P_{2n}</span>. A free sheet exactly compensating the bound charge removes the electric-field jump.</p>",
     "heading": "Worked Example 7 - Surface-charge field jump",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A metal has <i>ñ<sub>2</sub>=0.5+4i</i> and air has <i>n<sub>1</sub>=1</i>.</p><p><b>Plan.</b> Use the normal-incidence modulus formula.</p><p><b>Solution.</b> <i>R=[(1-0.5)<sup>2</sup>+16]/[(1+0.5)<sup>2</sup>+16]</i>, which is about <i>0.89</i>.</p><p><b>Interpretation.</b> Large extinction produces strong reflection but not perfect reflection.</p><p><b>Verification.</b> The remaining fraction enters and is absorbed in a thick sample.</p><p><b>Extension.</b> Increase <i>κ</i> and predict the limit.</p>",
+    "body": "<p><b>Problem.</b> Light from air is normally incident on a thick metal with <span class=\"fl-inline\">\\widetilde n_2=0.5+4i</span>. Find the reflected and absorbed fractions.</p><p><b>Solution.</b> Take the squared modulus of <span class=\"fl-inline\">(1-\\widetilde n_2)/(1+\\widetilde n_2)</span>. The imaginary part contributes <span class=\"fl-inline\">4^2</span> to both squared moduli.</p><span class=\"fl-display\">R=\\frac{(1-0.5)^2+16}{(1+0.5)^2+16}=\\frac{16.25}{18.25}\\simeq0.8904.</span><p>The effectively opaque sample absorbs <span class=\"fl-inline\">1-R\\simeq0.1096</span> of the incident power.</p><p><b>Check.</b> At fixed <span class=\"fl-inline\">n</span> the absorbed fraction <span class=\"fl-inline\">4n/[(1+n)^2+\\kappa^2]</span> tends to zero as <span class=\"fl-inline\">\\kappa</span> increases without bound. A short penetration length can coexist with very little incident power entering the metal.</p>",
     "heading": "Worked Example 8 - Metal reflectance",
     "kind": "example"
    },
@@ -377,10 +377,10 @@ Feynman.add('2-33', 'lessons', [
     "answer": "<p><b>Answer.</b> No. Without free sheets, tangential <span class=\"fl-inline\">\\mathbf E,\\mathbf H</span> and normal <span class=\"fl-inline\">\\mathbf D,\\mathbf B</span> are continuous. A change of permittivity can still change normal <span class=\"fl-inline\">\\mathbf E</span> even when normal <span class=\"fl-inline\">\\mathbf D</span> agrees.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Why is <i>T≠|t|<sup>2</sup></i> in general?</p>",
+    "body": "<p><b>Question.</b> Why does <span class=\"fl-inline\">T</span> generally differ from <span class=\"fl-inline\">|t|^2</span>?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Transmitted normal power also depends on wave admittance and the cosine projection of propagation.</p>"
+    "answer": "<p><b>Answer.</b> Transmission compares normal energy fluxes. Even at normal incidence a different wave admittance changes the power carried at fixed electric amplitude. At oblique incidence the projection onto the normal also enters.</p>"
    },
    {
     "body": "<p><b>Question.</b> What does a negative Fresnel amplitude mean?</p>",
@@ -392,7 +392,7 @@ Feynman.add('2-33', 'lessons', [
     "body": "<p><b>Question.</b> Why can a highly absorbing metal reflect strongly?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Its complex response creates a large impedance mismatch, so little field enters to be dissipated.</p>"
+    "answer": "<p><b>Answer.</b> Large extinction can produce a strong mismatch between the metal and incident medium. Most energy then reflects at the boundary. What enters is absorbed over a short distance.</p>"
    },
    {
     "body": "<p><b>Question.</b> Is the field zero outside a totally reflecting interface?</p>",
