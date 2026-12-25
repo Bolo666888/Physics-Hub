@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="592" viewBox="0 0 790 592" role="img" aria-labelledby="title description">
+<title id="title">Ratchet with a detachable load</title>
+<desc id="description">Vanes turn a shared axle with a winding drum and toothed wheel. A spring presses a movable pawl against the teeth. A damper acts in parallel with the spring. The hanging load can be disconnected. Both mechanisms are at the same temperature.</desc>
+<rect x="1" y="1" width="788" height="590" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="34" y="49" fill="#eff5ff" font-size="28" text-anchor="start" font-weight="650">Common bath at T</text>
+<path d="M34 69L324 69" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M130 325L578 325" fill="none" stroke="#40536c" stroke-width="20"/>
+<path d="M130 322L578 322" fill="none" stroke="#b5c8df" stroke-width="6"/>
+<text x="398" y="273" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Axle</text>
+<path d="M398 284L398 313" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="139" y="192" fill="#8ec8ff" font-size="27" text-anchor="middle" font-weight="550">Vanes</text>
+<path d="M140 325L210.9 357.52" fill="none" stroke="#8ec8ff" stroke-width="11"/>
+<path d="M176.97 333.15L241.43 334.11L239.87 380.7L184.46 369.59Z" fill="#295678" stroke="#8ec8ff" stroke-width="3"/>
+<path d="M140 325L107.48 395.9" fill="none" stroke="#8ec8ff" stroke-width="11"/>
+<path d="M131.85 361.97L130.89 426.43L84.3 424.87L95.41 369.46Z" fill="#295678" stroke="#8ec8ff" stroke-width="3"/>
+<path d="M140 325L69.1 292.48" fill="none" stroke="#8ec8ff" stroke-width="11"/>
+<path d="M103.03 316.85L38.57 315.89L40.13 269.3L95.54 280.41Z" fill="#295678" stroke="#8ec8ff" stroke-width="3"/>
+<path d="M140 325L172.52 254.1" fill="none" stroke="#8ec8ff" stroke-width="11"/>
+<path d="M148.15 288.03L149.11 223.57L195.7 225.13L184.59 280.54Z" fill="#295678" stroke="#8ec8ff" stroke-width="3"/>
+<circle cx="140" cy="325" r="16" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="140" cy="325" r="6" fill="#101925" stroke="#eff5ff" stroke-width="2"/>
+<path d="M281 325L281 422" fill="none" stroke="#ffbe78" stroke-width="4"/>
+<path d="M281 422 v8 c0 16 21 13 21 0" fill="none" stroke="#ffbe78" stroke-width="4"/>
+<path d="M310 463 v-14 c0 -12 18 -12 18 0 v14" fill="none" stroke="#b5c8df" stroke-width="4"/>
+<rect x="277" y="463" width="84" height="56" rx="7" fill="#4b3728" stroke="#ffbe78" stroke-width="3"/>
+<text x="319" y="500" fill="#ffbe78" font-size="24" text-anchor="middle" font-weight="550">Load</text>
+<path d="M254 523L386 523" fill="none" stroke="#b5c8df" stroke-width="3"/>
+<path d="M260 526L251 536" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M277 526L268 536" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M294 526L285 536" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M311 526L302 536" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M328 526L319 536" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M345 526L336 536" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M362 526L353 536" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M379 526L370 536" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M164 491L265 491" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="37" y="484" fill="#b5c8df" font-size="22" text-anchor="start" font-weight="550">Detached</text>
+<text x="37" y="511" fill="#b5c8df" font-size="22" text-anchor="start" font-weight="550">for test</text>
+<rect x="276" y="282" width="55" height="86" rx="6" fill="#25344a" stroke="#b5c8df" stroke-width="3"/>
+<path d="M285 288L289 361" fill="none" stroke="#ffbe78" stroke-width="3"/>
+<path d="M296 288L300 361" fill="none" stroke="#ffbe78" stroke-width="3"/>
+<path d="M307 288L311 361" fill="none" stroke="#ffbe78" stroke-width="3"/>
+<path d="M318 288L322 361" fill="none" stroke="#ffbe78" stroke-width="3"/>
+<path d="M268 277L268 373" fill="none" stroke="#8ec8ff" stroke-width="9"/>
+<path d="M338 277L338 373" fill="none" stroke="#8ec8ff" stroke-width="9"/>
+<text x="303" y="242" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">Drum</text>
+<path d="M303 253L303 277" fill="none" stroke="#ffbe78" stroke-width="2"/>
+<path d="M578 224L584.82 220.97L592.03 218.42L599.61 216.38L607.51 214.88L615.69 213.97L624.11 213.67L632.73 214.01L641.5 215.01L628.5 237.53L635.92 238.32L643.44 239.71L651.02 241.73L658.61 244.39L666.15 247.69L673.6 251.64L680.89 256.25L687.99 261.5L665.47 274.5L671.5 278.89L677.32 283.86L682.87 289.4L688.12 295.49L693 302.13L697.47 309.27L701.49 316.91L705 325L679 325L682.03 331.82L684.58 339.03L686.62 346.61L688.12 354.51L689.03 362.69L689.33 371.11L688.99 379.73L687.99 388.5L665.47 375.5L664.68 382.92L663.29 390.44L661.27 398.02L658.61 405.61L655.31 413.15L651.36 420.6L646.75 427.89L641.5 434.99L628.5 412.47L624.11 418.5L619.14 424.32L613.6 429.87L607.51 435.12L600.87 440L593.73 444.47L586.09 448.49L578 452L578 426L571.18 429.03L563.97 431.58L556.39 433.62L548.49 435.12L540.31 436.03L531.89 436.33L523.27 435.99L514.5 434.99L527.5 412.47L520.08 411.68L512.56 410.29L504.98 408.27L497.39 405.61L489.85 402.31L482.4 398.36L475.11 393.75L468.01 388.5L490.53 375.5L484.5 371.11L478.68 366.14L473.13 360.6L467.88 354.51L463 347.87L458.53 340.73L454.51 333.09L451 325L477 325L473.97 318.18L471.42 310.97L469.38 303.39L467.88 295.49L466.97 287.31L466.67 278.89L467.01 270.27L468.01 261.5L490.53 274.5L491.32 267.08L492.71 259.56L494.73 251.98L497.39 244.39L500.69 236.85L504.64 229.4L509.25 222.11L514.5 215.01L527.5 237.53L531.89 231.5L536.86 225.68L542.4 220.13L548.49 214.88L555.13 210L562.27 205.53L569.91 201.51L578 198Z" fill="#143f46" stroke="#6ee3d2" stroke-width="4"/>
+<circle cx="578" cy="325" r="80" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<path d="M578 325L658 325" fill="none" stroke="#6ee3d2" stroke-width="10"/>
+<path d="M578 325L602.72 401.08" fill="none" stroke="#6ee3d2" stroke-width="10"/>
+<path d="M578 325L513.28 372.02" fill="none" stroke="#6ee3d2" stroke-width="10"/>
+<path d="M578 325L513.28 277.98" fill="none" stroke="#6ee3d2" stroke-width="10"/>
+<path d="M578 325L602.72 248.92" fill="none" stroke="#6ee3d2" stroke-width="10"/>
+<circle cx="578" cy="325" r="19" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="578" cy="325" r="8" fill="#40536c" stroke="#101925" stroke-width="2"/>
+<path d="M664 414L701 466" fill="none" stroke="#6ee3d2" stroke-width="2"/>
+<text x="702" y="500" fill="#6ee3d2" font-size="26" text-anchor="middle" font-weight="550">Teeth</text>
+<text x="549" y="554" fill="#6ee3d2" font-size="27" text-anchor="middle" font-weight="550">Ratchet wheel</text>
+<path d="M556 36L692 36" fill="none" stroke="#b5c8df" stroke-width="6"/>
+<path d="M562 33L571 21" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M582 33L591 21" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M602 33L611 21" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M622 33L631 21" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M642 33L651 21" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M662 33L671 21" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M682 33L691 21" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M589 36L589 51L604 57L574 66L604 75L574 84L604 93L574 102L604 111L574 120L604 129L589 138L589 157" fill="none" stroke="#ffbe78" stroke-width="4"/>
+<text x="532" y="94" fill="#ffbe78" font-size="26" text-anchor="end" font-weight="550">Spring</text>
+<path d="M541 87L567 87" fill="none" stroke="#ffbe78" stroke-width="2"/>
+<path d="M665 37L665 61" fill="none" stroke="#ff93a5" stroke-width="4"/>
+<path d="M645 126 V61 H685 V126" fill="#3b2637" stroke="#ff93a5" stroke-width="4"/>
+<path d="M650 96L680 96" fill="none" stroke="#ff93a5" stroke-width="5"/>
+<path d="M665 97L665 157" fill="none" stroke="#ff93a5" stroke-width="4"/>
+<path d="M686 96L724 96" fill="none" stroke="#ff93a5" stroke-width="2"/>
+<text x="730" y="161" fill="#ff93a5" font-size="24" text-anchor="middle" font-weight="550">Damper</text>
+<path d="M724 96L724 131" fill="none" stroke="#ff93a5" stroke-width="2"/>
+<path d="M589 157L665 157" fill="none" stroke="#eff5ff" stroke-width="6"/>
+<path d="M582 145L598 145L598 195L582 220Z" fill="#eff5ff" stroke="#eff5ff" stroke-width="3"/>
+<text x="516" y="171" fill="#eff5ff" font-size="26" text-anchor="end" font-weight="550">Pawl</text>
+<path d="M526 164L572 164" fill="none" stroke="#eff5ff" stroke-width="2"/>
+</g>
+</svg>
