@@ -603,5 +603,6 @@ Feynman.add('1-01', 'practice', {
    "title": "Atoms, life, and emergent complexity",
    "prompt": "<p><b>15 points · Recommended time: 15 minutes</b></p><p>A living cell senses a nutrient gradient, moves toward the nutrient, repairs damage, and later divides. A debate follows:</p><ul><li>Student X: \"If every part is made of atoms obeying physical laws, biology is trivial and can be predicted directly from one short equation.\"</li><li>Student Y: \"Because the cell acts purposefully, its atoms must stop obeying physical laws.\"</li></ul><p>Write a synthesis that critiques both students. Your response must:</p><ul><li>1 connect the cell's material processes to atoms and molecular rearrangements;</li><li>2 explain emergence and why lawful components can form a system requiring higher-level descriptions;</li><li>3 distinguish \"obeys underlying laws\" from \"easy to calculate or predict\";</li><li>4 propose one useful higher-level model and one atomic-level measurement that could jointly investigate the behavior; and</li><li>5 state at least one approximation, range, or accuracy limit that the investigation should report.</li></ul>"
   }
- ]
+ ],
+ "frqReference": "<p>One ångström is <span class=\"fl-inline\">1\\,\\text{Å}=10^{-10}\\,\\mathrm m</span>. A uniform pressure <span class=\"fl-inline\">p</span> over a flat area <span class=\"fl-inline\">A</span> exerts a normal force of magnitude <span class=\"fl-inline\">pA</span>.</p><p>For a dilute gas at fixed temperature, pressure is proportional to the number of molecules per unit volume.</p>"
 });
