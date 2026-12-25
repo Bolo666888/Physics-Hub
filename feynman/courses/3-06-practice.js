@@ -695,19 +695,22 @@ Feynman.add('3-06', 'practice', {
    "id": "FRQ-14",
    "page": 17,
    "title": "Spinor for arbitrary direction",
-   "prompt": "<p>A particle is known to be spin up along polar direction <i>(θ,φ)</i>, but amplitudes are requested in the <i>z</i> basis.</p><p><b>(a) (3 points)</b> Choose a declared phase convention and write an unknown normalized <i>z</i>-basis spinor.</p><p><b>(b) (3 points)</b> Use the desired Pauli-direction eigenvalue equation to solve its two amplitudes.</p><p><b>(c) (3 points)</b> Verify normalization and recover the polar and azimuthal analyzer probabilities.</p><p><b>(d) (3 points)</b> Construct an orthogonal spinor and analyze the apparent azimuth dependence at a pole.</p>"
+   "prompt": "<p>A particle is known to be spin up along polar direction <i>(θ,φ)</i>, but amplitudes are requested in the <i>z</i> basis.</p><p><b>(a) (3 points)</b> Choose a declared phase convention and write an unknown normalized <i>z</i>-basis spinor.</p><p><b>(b) (3 points)</b> Use the desired Pauli-direction eigenvalue equation to solve its two amplitudes.</p><p><b>(c) (3 points)</b> Verify normalization and recover the polar and azimuthal analyzer probabilities.</p><p><b>(d) (3 points)</b> Construct an orthogonal spinor and analyze the apparent azimuth dependence at a pole.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Noncommuting quarter turns",
-   "prompt": "<p>A spin is subjected to active <i>π/2</i> rotations about <i>x</i> and <i>y</i> in two opposite orders.</p><p><b>(a) (3 points)</b> Write active <i>x</i>- and <i>y</i>-quarter-turn unitaries and declare that the rightmost acts first.</p><p><b>(b) (3 points)</b> Multiply them in both orders using the Pauli product rules.</p><p><b>(c) (3 points)</b> Choose one initial state and one analyzer that yield different final probabilities.</p><p><b>(d) (3 points)</b> Repeat with a maximally mixed input and explain why order then becomes invisible.</p>"
+   "prompt": "<p>A spin is subjected to active <i>π/2</i> rotations about <i>x</i> and <i>y</i> in two opposite orders.</p><p><b>(a) (3 points)</b> Write active <i>x</i>- and <i>y</i>-quarter-turn unitaries and declare that the rightmost acts first.</p><p><b>(b) (3 points)</b> Multiply them in both orders using the Pauli product rules.</p><p><b>(c) (3 points)</b> Choose one initial state and one analyzer that yield different final probabilities.</p><p><b>(d) (3 points)</b> Repeat with a maximally mixed input and explain why order then becomes invisible.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Open versus recorded intermediate analyzer",
-   "prompt": "<p>A <i>+z</i> beam passes through a <i>y</i>-oriented Stern-Gerlach splitter whose two paths are either coherently recombined or tagged by orthogonal records, followed by a final <i>z</i> analyzer.</p><p><b>(a) (3 points)</b> Resolve a <i>+z</i> input into the two <i>y</i>-path amplitudes and specify whether a path record exists.</p><p><b>(b) (3 points)</b> For coherent recombination, sum both routes to each final <i>z</i> outcome; for a stored record, sum conditional probabilities.</p><p><b>(c) (3 points)</b> Calculate the ideal final <i>z</i> distributions and identify the lost cross term.</p><p><b>(d) (3 points)</b> Give the record states a nonzero overlap and derive how that overlap controls the interference contrast.</p>"
+   "prompt": "<p>A <i>+z</i> beam passes through a <i>y</i>-oriented Stern-Gerlach splitter whose two paths are either coherently recombined or tagged by orthogonal records, followed by a final <i>z</i> analyzer.</p><p><b>(a) (3 points)</b> Resolve a <i>+z</i> input into the two <i>y</i>-path amplitudes and specify whether a path record exists.</p><p><b>(b) (3 points)</b> For coherent recombination, sum both routes to each final <i>z</i> outcome; for a stored record, sum conditional probabilities.</p><p><b>(c) (3 points)</b> Calculate the ideal final <i>z</i> distributions and identify the lost cross term.</p><p><b>(d) (3 points)</b> Give the record states a nonzero overlap and derive how that overlap controls the interference contrast.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-17",
