@@ -91,9 +91,11 @@ async function visit({key, lessons, answers, mode}) {
     requireTrue(hides.length === checks, 'wrong number of checks');
     const images = [...root.querySelectorAll('.fl-reader img')];
     await Promise.all(images.map(async image => {
+      const reserved = image.clientHeight;
       image.loading = 'eager';
       await image.decode();
       requireTrue(image.alt && image.naturalWidth, 'missing diagram or description');
+      requireTrue(reserved && Math.abs(image.clientHeight - reserved) <= 1, 'diagram shifts the page ' + image.src);
       count.images++;
     }));
     await document.fonts.ready;

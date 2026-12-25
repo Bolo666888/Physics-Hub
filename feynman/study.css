@@ -212,7 +212,10 @@
 .fl-table th { color: #ffd0a0; font-weight: 560; background: #ffffff09; }
 .fl-figure { margin: 1.5em 0 1.9em; }
 .fl-enlarge { display: block; width: 100%; cursor: zoom-in; border-radius: 13px; overflow: hidden; }
-.fl-enlarge img { width: 100%; }
+.fl-enlarge img { width: 100%; height: auto; }
+/* The booklet strips are 1758 × 580 or 581. Reserve their space before lazy
+   loading, then use the intrinsic ratio. SVG plots carry individual sizes. */
+.fl-enlarge img[src$=".webp"] { aspect-ratio: auto 1758 / 580; }
 .fl-figure figcaption { color: var(--muted); font-size: .85em; line-height: 1.6; margin-top: 11px; text-align: center; }
 #fl-image { width: min(96vw, 1190px); max-width: 96vw; max-height: 95dvh; }
 #fl-image .dialog-head { gap: 8px; }
