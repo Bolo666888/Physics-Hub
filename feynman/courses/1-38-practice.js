@@ -632,19 +632,22 @@ Feynman.add('1-38', 'practice', {
    "id": "FRQ-05",
    "page": 17,
    "title": "Bragg spectrometer",
-   "prompt": "<p>First-order x rays strike planes of spacing <i>0.180 nm</i> at glancing angle <i>25.0<sup>°</sup></i>.</p><p><b>(a) (3 points)</b> Find the wavelength.</p><p><b>(b) (3 points)</b> Find the photon energy in electron-volts.</p><p><b>(c) (3 points)</b> Decide whether second order exists at the same wavelength and find its angle if it does.</p><p><b>(d) (3 points)</b> State two instrumental effects that broaden the reflection.</p>"
+   "prompt": "<p>A crystal with plane spacing <span class=\"fl-inline\">d=0.180\\,\\mathrm{nm}</span> gives a first-order x-ray peak at a glancing angle of <span class=\"fl-inline\">25.0^\\circ</span>.</p><p><b>(a) (3 points)</b> Find the wavelength.</p><p><b>(b) (3 points)</b> Find the photon energy in electron-volts.</p><p><b>(c) (3 points)</b> Decide whether second order is geometrically possible at this wavelength and find its angle if it is.</p><p><b>(d) (3 points)</b> Explain how two instrumental effects can broaden the reflection.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Structure-factor cancellation",
-   "prompt": "<p>A one-dimensional unit cell contains identical scatterers at <i>x=0</i> and <i>x=a/2</i>. For order <i>n</i>, their relative phase is <i>nπ</i>.</p><p><b>(a) (3 points)</b> Write the two-scatterer amplitude factor.</p><p><b>(b) (3 points)</b> Determine which integer orders vanish.</p><p><b>(c) (3 points)</b> Explain why lattice geometry alone is insufficient for intensity prediction.</p><p><b>(d) (3 points)</b> Describe how unequal scatterers modify the extinction.</p>"
+   "prompt": "<p>A one-dimensional unit cell contains identical scatterers at <i>x=0</i> and <i>x=a/2</i>. For order <i>n</i>, their relative phase is <i>nπ</i>.</p><p><b>(a) (3 points)</b> Write the two-scatterer amplitude factor.</p><p><b>(b) (3 points)</b> Determine which integer orders vanish.</p><p><b>(c) (3 points)</b> Explain why lattice geometry alone is insufficient for intensity prediction.</p><p><b>(d) (3 points)</b> Describe how unequal scatterers modify the extinction.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 17,
    "title": "Neutron crystal filter",
-   "prompt": "<p>A crystal has relevant plane spacing <i>d=0.20 nm</i>.</p><p><b>(a) (3 points)</b> Find the wavelength above which first-order Bragg reflection is impossible.</p><p><b>(b) (3 points)</b> Convert that wavelength to neutron speed.</p><p><b>(c) (3 points)</b> Explain qualitatively why long-wavelength neutrons are preferentially transmitted.</p><p><b>(d) (3 points)</b> Give two limitations of a one-plane filtering model.</p>"
+   "prompt": "<p>A crystal has relevant plane spacing <i>d=0.20 nm</i>.</p><p><b>(a) (3 points)</b> Find the wavelength above which first-order Bragg reflection is impossible.</p><p><b>(b) (3 points)</b> Convert that wavelength to neutron speed.</p><p><b>(c) (3 points)</b> Explain qualitatively why long-wavelength neutrons are preferentially transmitted.</p><p><b>(d) (3 points)</b> Give two limitations of a one-plane filtering model.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
