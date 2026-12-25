@@ -2,10 +2,10 @@ Feynman.add('1-51', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p><i>M=v<sub>s</sub>/c<sub>w</sub>=425/340=1.25</i>, so the source is supersonic relative to this wave speed.</p><p>Mach number must be dimensionless. Its value above one also predicts that a real Mach-cone angle can exist.</p>",
+  "why": "<p>The Mach number compares the source speed with the wave speed in the medium. Divide in that order,</p><span class=\"fl-display\">M=\\frac{v_s}{c_w}=\\frac{425\\,\\mathrm{m/s}}{340\\,\\mathrm{m/s}}=1.25.</span><p>The units cancel. Since <span class=\"fl-inline\">M&gt;1</span>, the source outruns disturbances sent out earlier and a Mach cone is possible.</p>",
   "other": {
    "A": "<p><i>0.800</i> is <i>c<sub>w</sub>/v<sub>s</sub></i>, the reciprocal of the requested Mach number.</p>",
-   "C": "<p><i>1.77</i> does not follow from either relevant speed ratio.</p>",
+   "C": "<p>This value would require a source speed near <span class=\"fl-inline\">1.77(340)=602</span> metres per second.</p>",
    "D": "<p>Subtracting the two speeds gives <i>85.0 m/s</i>, not a dimensionless ratio.</p>"
   }
  },
@@ -15,14 +15,14 @@ Feynman.add('1-51', 'answers', {
   "why": "<p>In time <span class=\"fl-inline\">t</span> a wavefront expands by <span class=\"fl-inline\">340t</span> meters while the source moves <span class=\"fl-inline\">425t</span> meters. The radius meets the tangent cone at right angles, so <span class=\"fl-inline\">\\sin\\theta=340/425=0.800</span>. Thus <span class=\"fl-inline\">\\theta=53.1^\\circ</span> from the direction of motion. The full opening is twice that angle.</p>",
   "other": {
    "A": "<p><i>21.8<sup>°</sup></i> would correspond to a much larger Mach number.</p>",
-   "B": "<p>This is close to a complementary-angle error, not <i>sin<sup>−1</sup>(1/M)</i>.</p>",
-   "C": "<p><i>51.3<sup>°</sup></i> results from imprecise or reversed trigonometry.</p>"
+   "B": "<p>The angle complementary to the cone half-angle is <span class=\"fl-inline\">\\arccos(0.800)\\simeq36.9^\\circ</span>. Neither the requested angle nor its complement is <span class=\"fl-inline\">38.7^\\circ</span>.</p>",
+   "C": "<p>This is close to <span class=\"fl-inline\">\\arctan(425/340)</span>. The source displacement is the hypotenuse of the tangent triangle, so the relevant ratio is a sine.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>A subsonic source remains inside its earlier wavefronts. Fronts crowd ahead, but they have no common tangent from the current source position.</p><p>An impossible inverse sine is a physical regime check, not a request to invent a geometric angle.</p>",
+  "why": "<p>A wavelet emitted a time <span class=\"fl-inline\">\\tau</span> ago has radius <span class=\"fl-inline\">c_w\\tau</span>. The source has moved only <span class=\"fl-inline\">0.90c_w\\tau</span> from its center, leaving the source inside that wavelet. Fronts crowd ahead, but a tangent cone would require</p><span class=\"fl-display\">\\sin\\theta=\\frac{c_w}{v_s}=\\frac1{0.90}&gt;1.</span><p>There is no real cone angle in this subsonic regime.</p>",
   "other": {
    "B": "<p><i>sinθ=c<sub>w</sub>/v<sub>s</sub>=1/0.90&gt;1</i>, so no real Mach angle exists.</p>",
    "C": "<p>A subsonic source still emits disturbances and can show a Doppler pattern.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Increasing <i>M</i> reduces <i>1/M</i>, so the inverse sine and the cone half-angle decrease.</p><p>The limits are diagnostic: <i>θ→90<sup>°</sup></i> as <i>M→1<sup>+</sup></i>, and <i>θ→0</i> as <i>M→∞</i>.</p>",
+  "why": "<p>The half-angle satisfies <span class=\"fl-inline\">\\sin\\theta=1/M</span>. As the speed ratio increases, the right side decreases,</p><span class=\"fl-display\">\\theta(1.2)=\\arcsin(1/1.2)\\simeq56.4^\\circ,</span><span class=\"fl-display\">\\theta(3.0)=\\arcsin(1/3)\\simeq19.5^\\circ.</span><p>As <span class=\"fl-inline\">M\\to1^+</span> the half-angle approaches <span class=\"fl-inline\">90^\\circ</span>. For very large <span class=\"fl-inline\">M</span> it tends to zero.</p>",
   "other": {
    "A": "<p>The standard half-angle stays between <i>0<sup>°</sup></i> and <i>90<sup>°</sup></i>.</p>",
    "C": "<p>A fixed sound speed does not fix the ratio when source speed changes.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p>A dielectric has phase speed about <i>c/n&lt;c</i>. A particle may exceed that material phase speed while respecting <i>v<sub>s</sub>&lt;c</i>.</p><p>The threshold is <i>β n&gt;1</i>. Cherenkov emission is therefore a medium effect and not evidence for superluminal vacuum motion.</p>",
+  "why": "<p>A transparent dielectric with refractive index <span class=\"fl-inline\">n&gt;1</span> supports a light phase speed <span class=\"fl-inline\">c/n</span>. Coherent emission at that frequency is possible when a charged particle satisfies</p><span class=\"fl-display\">\\frac cn&lt;v&lt;c,\\qquad\\beta n&gt;1</span><p>with <span class=\"fl-inline\">\\beta=v/c</span>. The speed threshold concerns the wave in the material. The particle remains slower than light in vacuum.</p>",
   "other": {
    "B": "<p>Relativity governs all physical processes, including electromagnetic fields in matter.</p>",
    "C": "<p>A massive particle never needs to cross the vacuum speed <i>c</i>.</p>",
@@ -62,17 +62,17 @@ Feynman.add('1-51', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 4,
-  "why": "<p><i>v<sub>th</sub>=c/n=c/1.40=0.714c</i>.</p><p>The threshold is below <i>c</i> because the phase speed in the material is below <i>c</i>. Dispersion means the precise threshold can vary with wavelength.</p>",
+  "why": "<p>At the threshold <span class=\"fl-inline\">\\beta n=1</span>, so the limiting speed is</p><span class=\"fl-display\">v_{\\rm th}=\\frac cn=\\frac{c}{1.40}\\simeq0.714c.</span><p>Emission at a finite cone angle requires speed above that value. If the index depends on wavelength, the threshold can also vary with wavelength.</p>",
   "other": {
    "A": "<p><i>0.400c</i> comes from subtracting rather than taking the reciprocal of <i>n</i>.</p>",
-   "B": "<p><i>0.600c</i> is <i>n-0.80</i> numerology, not a threshold relation.</p>",
+   "B": "<p>At <span class=\"fl-inline\">v=0.600c</span> the product <span class=\"fl-inline\">\\beta n=0.840</span> is still below one.</p>",
    "C": "<p><i>1.40c</i> is impossible for a massive particle and reverses the index.</p>"
   }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 4,
-  "why": "<p>A surface of constant phase <i>kx-ω t</i> moves at <i>v<sub>p</sub>=ω/k</i>.</p><p>Always label the requested velocity before substituting. In a dispersive medium, phase and group speeds generally differ.</p>",
+  "why": "<p>Keep the phase <span class=\"fl-inline\">kx-\\omega t</span> fixed as a crest moves. Differentiating along the crest gives <span class=\"fl-inline\">k\\,dx/dt=\\omega</span>, hence <span class=\"fl-inline\">v_p=\\omega/k</span>. The envelope speed for a narrow packet is <span class=\"fl-inline\">d\\omega/dk</span> and can differ from that ratio.</p>",
   "other": {
    "A": "<p>Group velocity is <i>dω/dk</i>, a slope of the dispersion curve.</p>",
    "B": "<p>Material velocity describes local motion of the medium and is not fixed by <i>ω/k</i>.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Dispersion is encoded by a nonlinear dependence <i>ω(k)</i>; nonlinearity means response or propagation depends on disturbance amplitude.</p><p>Deep-water waves illustrate dispersion, while shock steepening illustrates nonlinearity. A system may exhibit either or both.</p>",
+  "why": "<p>In a dispersive medium, different wave numbers can have different phase speeds even for infinitesimal signals. For example, small deep-water gravity waves have <span class=\"fl-inline\">v_p=\\sqrt{g/k}</span>. Nonlinearity means superposition fails. A finite compression can then travel faster than the smaller disturbances ahead of it. Both effects can occur together.</p>",
   "other": {
    "B": "<p>Both effects occur in many gases, liquids, solids, plasmas, and optical systems.</p>",
    "C": "<p>Attenuation is loss of amplitude with propagation and is conceptually distinct.</p>",
@@ -92,17 +92,17 @@ Feynman.add('1-51', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Compression heats the gas; since <i>c ∝ √(T)</i>, later compressed portions can propagate faster.</p><p>The result is a steepening compression. Microscopic dissipation eventually prevents a mathematically infinite slope.</p>",
+  "why": "<p>In an ordinary gas the local sound speed scales as <span class=\"fl-inline\">\\sqrt T</span> for fixed composition and heat-capacity ratio. Compression warms the gas and can also give it forward velocity <span class=\"fl-inline\">u</span>. The forward propagation speed <span class=\"fl-inline\">u+c</span> can therefore be higher behind the front. Faster portions catch up from the rear and steepen the leading edge until dissipative transport matters.</p>",
   "other": {
    "A": "<p>Energy loss may broaden or weaken a wave but does not explain why its rear overtakes its front.</p>",
    "B": "<p>Acoustic steepening occurs without gravity being the longitudinal restoring mechanism.</p>",
-   "C": "<p>Neither region is near absolute zero, and cooling would reduce rather than explain the speed.</p>"
+   "C": "<p>With a single translation speed the profile would keep its shape, so the rear could never catch the front.</p>"
   }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 5,
-  "why": "<p><i>c<sub>2</sub>/c<sub>1</sub>=√(363/300)=√(1.210)=1.100</i>.</p><p>A twenty-one percent temperature increase causes a ten percent sound-speed increase under the stated ideal-gas assumptions.</p>",
+  "why": "<p>For fixed composition the ideal-gas relation <span class=\"fl-inline\">c^2=\\gamma RT/\\mu</span> makes the squared speed proportional to absolute temperature. Taking the square root of the ratio gives</p><span class=\"fl-display\">\\frac{c_2}{c_1}=\\sqrt{\\frac{363}{300}}=\\sqrt{1.210}=1.100.</span><p>A <span class=\"fl-inline\">21\\%</span> temperature increase raises the sound speed by <span class=\"fl-inline\">10\\%</span>.</p>",
   "other": {
    "A": "<p><i>1.210</i> is the temperature ratio, but speed scales with its square root.</p>",
    "C": "<p><i>1.464</i> is the square of the temperature ratio and has no role here.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-12": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Viscosity, thermal conduction, and molecular collisions become important when gradients approach a few mean free paths.</p><p>The continuum, nondissipative model predicts excessive steepening precisely where its assumptions fail. Microscopic transport supplies the finite thickness.</p>",
+  "why": "<p>Nonlinear propagation steepens the front. As the distance over which the gas properties change becomes small, collisions transport momentum and energy across a significant fraction of that distance. Viscosity and thermal conduction oppose further sharpening, giving a layer of finite thickness.</p>",
   "other": {
    "A": "<p>Gravity is not what regularizes an acoustic shock at molecular scale.</p>",
    "B": "<p>The source may continue moving while the front propagates.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-51', 'answers', {
  "MCQ-13": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Mass, momentum, and total energy balance, while dissipative transport produces <i>s<sub>2</sub>&gt;s<sub>1</sub></i>.</p><p>This distinguishes total energy from mechanically useful energy and distinguishes adiabatic from isentropic.</p>",
+  "why": "<p>For a steady adiabatic shock, total energy flux includes kinetic energy and enthalpy. As the flow slows in the front's frame, enthalpy increases. Irreversible processes inside the layer produce entropy, giving <span class=\"fl-inline\">s_2&gt;s_1</span> for a compressive shock even though the total energy flux is conserved.</p>",
   "other": {
    "A": "<p>Adiabatic isolation from distant surroundings does not prevent entropy generation inside an irreversible layer.</p>",
    "B": "<p>Compression generally raises temperature behind the shock.</p>",
@@ -135,7 +135,7 @@ Feynman.add('1-51', 'answers', {
   "why": "<p>Ambient acoustic speed describes infinitesimal signals in the state ahead. A finite shock speed depends on the nonlinear jump and overpressure.</p><p>As the blast spreads and weakens, its speed approaches the ordinary sound speed, consistent with the linear limit.</p>",
   "other": {
    "B": "<p>Momentum conservation is essential to blast-wave dynamics.</p>",
-   "C": "<p>Gas velocities remain nonrelativistic in the intended example.</p>",
+   "C": "<p>An infinitesimal pressure change gives the acoustic limit. A strong front separates states with a finite difference in pressure.</p>",
    "D": "<p>Small-signal sound speed is not an absolute ceiling for a strong front.</p>"
   }
  },

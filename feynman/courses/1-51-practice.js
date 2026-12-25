@@ -9,7 +9,8 @@ Feynman.add('1-51', 'practice', {
     "<i>1.25</i>",
     "<i>1.77</i>",
     "<i>85.0</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -32,7 +33,8 @@ Feynman.add('1-51', 'practice', {
     "It has a Mach cone with <i>θ=64.2<sup>°</sup></i>.",
     "It creates no disturbance because it is subsonic.",
     "It has a cone whose half-angle is greater than <i>90<sup>°</sup></i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -43,7 +45,8 @@ Feynman.add('1-51', 'practice', {
     "a ray emitted once from the source's current position",
     "the envelope tangent to wavefronts emitted at many earlier positions",
     "the boundary beyond which light in vacuum cannot travel"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -54,7 +57,8 @@ Feynman.add('1-51', 'practice', {
     "decreases because <i>sinθ=1/M</i>",
     "stays fixed because sound speed is fixed",
     "becomes undefined for <i>M&gt;2</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -65,7 +69,8 @@ Feynman.add('1-51', 'practice', {
     "Relativity applies to sound but not to light in matter.",
     "The particle briefly exceeds <i>c</i> and then loses energy.",
     "The glass makes the vacuum speed of light larger."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -76,7 +81,8 @@ Feynman.add('1-51', 'practice', {
     "<i>0.600c</i>",
     "<i>1.40c</i>",
     "<i>0.714c</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -87,7 +93,8 @@ Feynman.add('1-51', 'practice', {
     "Material velocity",
     "Phase velocity",
     "Shock-front velocity in every regime"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -98,7 +105,8 @@ Feynman.add('1-51', 'practice', {
     "Dispersion occurs only in solids, whereas nonlinearity occurs only in gases.",
     "Dispersion and nonlinearity are two names for attenuation.",
     "Dispersion changes amplitude but never phase."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -107,9 +115,10 @@ Feynman.add('1-51', 'practice', {
    "choices": [
     "the wave loses all energy at its rear",
     "gravity accelerates the compressed gas forward",
-    "the front is always cooler than absolute zero",
+    "every part of the pulse moves at the same laboratory speed",
     "compressed, warmer gas has a greater local signal speed"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -120,7 +129,8 @@ Feynman.add('1-51', 'practice', {
     "<i>1.100</i>",
     "<i>1.464</i>",
     "<i>0.909</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -131,7 +141,8 @@ Feynman.add('1-51', 'practice', {
     "The source must stop at the shock.",
     "Molecular collisions, viscosity, and thermal conduction matter at very small scales.",
     "Mass conservation requires an infinitely broad transition."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -142,7 +153,8 @@ Feynman.add('1-51', 'practice', {
     "Temperature must be identical on both sides.",
     "Total energy is conserved while entropy increases across the irreversible layer.",
     "Mechanical energy and total energy are both destroyed."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -151,9 +163,10 @@ Feynman.add('1-51', 'practice', {
    "choices": [
     "shock speed depends on the finite state change, not only on the undisturbed acoustic speed",
     "conservation of momentum is suspended during explosions",
-    "the ambient gas moves faster than light",
+    "the pressure change is always infinitesimal at the front",
     "sound speed is an absolute upper speed for all fronts"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
