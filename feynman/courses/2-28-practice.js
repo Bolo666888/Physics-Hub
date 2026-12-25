@@ -646,31 +646,36 @@ Feynman.add('2-28', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Retarded self-force origin",
-   "prompt": "<p>An extended charge begins accelerating over a time long compared with <i>a/c</i>.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A spherical charge distribution of radius <span class=\"fl-inline\">R</span> begins accelerating on a time scale <span class=\"fl-inline\">T\\gg R/c</span>.</p><p><b>(a) (3 points)</b> Explain why internal forces need not cancel at the same instant.</p><p><b>(b) (3 points)</b> Expand a retarded source velocity through second order in the light travel time.</p><p><b>(c) (3 points)</b> Interpret the acceleration and jerk terms in the shell self-force.</p><p><b>(d) (3 points)</b> Check uniform motion and describe where this expansion fails.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Periodic radiation balance",
-   "prompt": "<p>A charge executes smooth periodic one-dimensional motion.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A nonrelativistic charge undergoes smooth periodic motion in one dimension. Write <span class=\"fl-inline\">v=\\dot x</span>, <span class=\"fl-inline\">a=\\dot v</span> and <span class=\"fl-inline\">K=q^2/(6\\pi\\epsilon_0c^3)</span>.</p><p><b>(a) (3 points)</b> Write the work of the finite reaction force over an interval.</p><p><b>(b) (3 points)</b> Integrate by parts and identify both energy terms.</p><p><b>(c) (3 points)</b> Compare the cycle average with the Larmor power for <span class=\"fl-inline\">x=A\\cos\\omega t</span>.</p><p><b>(d) (3 points)</b> Replace the cycle by a pulse with arbitrary endpoints. What changes?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Runaway solution audit",
-   "prompt": "<p>A point-particle Abraham-Lorentz equation is solved with no future boundary condition.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>Consider the point equation <span class=\"fl-inline\">m a=F_{\\rm ext}+m\\tau\\dot a</span> with <span class=\"fl-inline\">\\tau&gt;0</span>.</p><p><b>(a) (3 points)</b> Identify the extra initial datum in the equation for position.</p><p><b>(b) (3 points)</b> Solve when the external force vanishes.</p><p><b>(c) (3 points)</b> Explain the effect of imposing bounded motion at late times.</p><p><b>(d) (3 points)</b> Obtain a reduced equation through first order in <span class=\"fl-inline\">\\tau</span> for a slowly varying prescribed force.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "No-self-action proposal",
-   "prompt": "<p>A theorist deletes every contribution from a charge's own field.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A proposal deletes every force contribution coming from a charge’s own field while keeping ordinary outgoing radiation.</p><p><b>(a) (3 points)</b> Specify the energy balance for periodic driven motion.</p><p><b>(b) (3 points)</b> Identify the two leading terms lost in the small-shell expansion.</p><p><b>(c) (3 points)</b> Test the proposal against that energy balance and local force determination.</p><p><b>(d) (3 points)</b> State what a replacement theory would need to recover.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Nonlinear-field modification",
-   "prompt": "<p>A proposed theory softens the near field through nonlinear equations.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A proposed nonlinear field theory has an illustrative electrostatic relation <span class=\"fl-inline\">D=\\epsilon_0 E[1+\\alpha(E/E_*)^2]</span> with <span class=\"fl-inline\">\\alpha&gt;0</span>.</p><p><b>(a) (3 points)</b> State its weak-field limit.</p><p><b>(b) (3 points)</b> Find the first correction at fixed displacement <span class=\"fl-inline\">D</span>.</p><p><b>(c) (3 points)</b> Check the near-origin scaling for a point source in this model.</p><p><b>(d) (3 points)</b> Describe a measurement that could constrain the nonlinear correction without assuming it is present.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
