@@ -702,19 +702,22 @@ Feynman.add('2-07', 'practice', {
    "id": "FRQ-15",
    "page": 19,
    "title": "Grid-field separation of variables",
-   "prompt": "<p><b>(a) (3 points)</b> Write a separated trial potential for harmonic <i>n</i> above wires of spacing <i>a</i>.</p><p><b>(b) (3 points)</b> Substitute it into Laplace's equation and obtain the equation for the height factor.</p><p><b>(c) (3 points)</b> Choose the bounded branch and give the characteristic decay length.</p><p><b>(d) (3 points)</b> Explain the role of the zero harmonic.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write a separated trial potential for harmonic <i>n</i> above wires of spacing <i>a</i>.</p><p><b>(b) (3 points)</b> Substitute it into Laplace's equation and obtain the equation for the height factor.</p><p><b>(c) (3 points)</b> Choose the bounded branch and give the characteristic decay length.</p><p><b>(d) (3 points)</b> Explain the role of the zero harmonic.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Numerical attenuation above a grid",
-   "prompt": "<p><b>(a) (3 points)</b> A grid spacing is <i>6.0 mm</i>. Find the first harmonic's e-folding height.</p><p><b>(b) (3 points)</b> Find the fraction of that harmonic remaining at <i>z=6.0 mm</i>.</p><p><b>(c) (3 points)</b> Find the corresponding fraction for <i>n=2</i>.</p><p><b>(d) (3 points)</b> Explain why the distant field looks uniform even if the near-grid field is strongly corrugated.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A grid spacing is <i>6.0 mm</i>. Find the first harmonic's e-folding height.</p><p><b>(b) (3 points)</b> Find the fraction of that harmonic remaining at <i>z=6.0 mm</i>.</p><p><b>(c) (3 points)</b> Find the corresponding fraction for <i>n=2</i>.</p><p><b>(d) (3 points)</b> Explain why the distant field looks uniform even if the near-grid field is strongly corrugated.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 19,
    "title": "Inferring a grid from measurements",
-   "prompt": "<p><b>(a) (3 points)</b> A first-harmonic amplitude falls from <i>20.0 V</i> to <i>5.00 V</i> over <i>Δ z=1.00 mm</i>. Write the ratio equation.</p><p><b>(b) (3 points)</b> Solve for the grid spacing <i>a</i>.</p><p><b>(c) (3 points)</b> Predict the amplitude after one additional <i>1.00 mm</i> step if the same mode dominates.</p><p><b>(d) (3 points)</b> Explain why the inference becomes unstable when measured far from the grid.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A first-harmonic amplitude falls from <i>20.0 V</i> to <i>5.00 V</i> over <i>Δ z=1.00 mm</i>. Write the ratio equation.</p><p><b>(b) (3 points)</b> Solve for the grid spacing <i>a</i>.</p><p><b>(c) (3 points)</b> Predict the amplitude after one additional <i>1.00 mm</i> step if the same mode dominates.</p><p><b>(d) (3 points)</b> Explain why the inference becomes unstable when measured far from the grid.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
