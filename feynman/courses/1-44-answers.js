@@ -2,7 +2,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p><i>Δ U=Q-W=500-180=+320 J</i>. Incoming heat exceeds outgoing work.</p><p>The fastest check is an energy-flow sentence: <i>500 J</i> enters, <i>180 J</i> leaves, so <i>320 J</i> remains stored.</p>",
+  "why": "<p>Count heat entering the gas as positive and work done by the gas as positive. The first law subtracts that outgoing work,</p><span class=\"fl-display\">\\Delta U=Q-W=500\\,\\mathrm J-180\\,\\mathrm J</span><span class=\"fl-display\">=+320\\,\\mathrm J.</span><p>The stored energy rises because the incoming transfer exceeds the outgoing one.</p>",
   "other": {
    "A": "<p>Adding the magnitudes and making the result negative ignores both the declared sign convention and the fact that more heat enters than work leaves.</p>",
    "B": "<p>The magnitude <i>320 J</i> is useful, but the negative sign would describe a system losing energy.</p>",
@@ -22,7 +22,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Returning to the initial state makes <i>Δ U=0</i>, and the first law then gives <i>Q<sub>net</sub>=W<sub>net</sub></i>.</p><p>The system returns to its state, but reservoirs and loads do not. Cyclic does not mean \"nothing happened.\"</p>",
+  "why": "<p>A complete cycle restores the working substance to its initial state, including its internal energy. Applying the first law to the whole cycle gives</p><span class=\"fl-display\">0=\\Delta U=Q_{\\rm net}-W_{\\rm net}.</span><p>The net transfers must be equal. Both can be nonzero because the reservoirs and load can change even when the working substance returns to its starting state.</p>",
   "other": {
    "B": "<p>A heat engine has nonzero net heat input; otherwise it could not deliver net work in a cycle.</p>",
    "C": "<p>Producing net work is precisely the purpose of a forward heat-engine cycle.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 3,
-  "why": "<p><i>W=∫ p dV</i>, which is the signed area under the curve.</p><p>Expansion gives positive signed area under the convention used here. A clockwise loop encloses positive net work; reversing the arrows reverses the sign.</p>",
+  "why": "<p>A small increase in volume contributes work <span class=\"fl-inline\">dW=p\\,dV</span> in the quasistatic piston model. Summing over the expansion gives the signed area</p><span class=\"fl-display\">W=\\int_{V_i}^{V_f} p(V)\\,dV.</span><p>The area is positive for expansion at positive pressure. Retracing the path reverses the limits and the sign of the work.</p>",
   "other": {
    "A": "<p>The slope describes how pressure changes with volume, not the accumulated boundary work.</p>",
    "B": "<p>Multiplying unrelated endpoint values does not integrate the actual path.</p>",
@@ -42,9 +42,9 @@ Feynman.add('1-44', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 4,
-  "why": "<p><i>W=pΔ V=(150,000 Pa)(2.00×10<sup>−3</sup> m<sup>3</sup>)=300 J</i>.</p><p>The unit identity <i>Pa m<sup>3</sup>=J</i> is a strong check. Constant pressure makes the integral a rectangle.</p>",
+  "why": "<p>At constant pressure the area under the path is a rectangle. Use <span class=\"fl-inline\">1\\,\\mathrm{kPa}\\cdot1\\,\\mathrm L=1\\,\\mathrm J</span> to evaluate it directly,</p><span class=\"fl-display\">W=p\\Delta V=(150\\,\\mathrm{kPa})(2.00\\,\\mathrm L)</span><span class=\"fl-display\">=300\\,\\mathrm J.</span><p>The powers of ten from converting kilopascals and liters cancel.</p>",
   "other": {
-   "B": "<p>This typically comes from an incorrect pressure conversion or an extra numerical division.</p>",
+   "B": "<p>Dividing <span class=\"fl-inline\">150</span> by <span class=\"fl-inline\">2.00</span> gives <span class=\"fl-inline\">75</span>, but the area requires multiplication by the volume change.</p>",
    "C": "<p>It omits the liter-to-cubic-meter factor <i>10<sup>−3</sup></i>.</p>",
    "D": "<p>It effectively divides volume by pressure and has no boundary-work meaning.</p>"
   }
@@ -72,7 +72,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 4,
-  "why": "<p><i>W=900-540=360 J</i>, so <i>η=360/900=0.400</i>.</p><p>Always calculate work before efficiency. The ledger <i>900=360+540</i> makes the correct fraction visible.</p>",
+  "why": "<p>Over a complete cycle internal energy returns to its initial value. With <span class=\"fl-inline\">Q_H</span> and <span class=\"fl-inline\">Q_C</span> the heat magnitudes,</p><span class=\"fl-display\">W=Q_H-Q_C=360\\,\\mathrm J,</span><span class=\"fl-display\">\\eta=\\frac{W}{Q_H}=\\frac{360}{900}=0.400.</span><p>The <span class=\"fl-inline\">40\\%</span> delivered as work and <span class=\"fl-inline\">60\\%</span> rejected as heat account for the whole input.</p>",
   "other": {
    "A": "<p><i>60%</i> is the rejected fraction <i>Q<sub>C</sub>/Q<sub>H</sub></i>, not the work fraction.</p>",
    "C": "<p><i>36%</i> confuses the work in joules with a percentage.</p>",

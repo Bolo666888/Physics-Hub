@@ -9,7 +9,8 @@ Feynman.add('1-44', 'practice', {
     "<i>-320 J</i>",
     "<i>+320 J</i>",
     "<i>+680 J</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,18 +21,20 @@ Feynman.add('1-44', 'practice', {
     "Internal energy",
     "Boundary work",
     "Area swept during a process"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>For a complete cycle of a closed working substance,</p>",
    "choices": [
-    "<i>Δ U=0</i> and <i>Q<sub>net</sub>=W<sub>net</sub></i>",
-    "<i>Q<sub>net</sub>=0</i> for every engine",
-    "<i>W<sub>net</sub>=0</i> for every engine",
-    "<i>Δ U=Q<sub>net</sub>+W<sub>net</sub>&gt;0</i>"
-   ]
+    "<span class=\"fl-inline\">\\Delta U=0</span> and <span class=\"fl-inline\">Q_{\\rm net}=W_{\\rm net}</span>",
+    "<span class=\"fl-inline\">Q_{\\rm net}=0</span> for every engine",
+    "<span class=\"fl-inline\">W_{\\rm net}=0</span> for every engine",
+    "<span class=\"fl-inline\">\\Delta U=Q_{\\rm net}+W_{\\rm net}&gt;0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-44', 'practice', {
     "the final pressure times the initial volume",
     "the signed area under the path",
     "the change in temperature only"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-44', 'practice', {
     "<i>75.0 J</i>",
     "<i>3.00×10<sup>5</sup> J</i>",
     "<i>0.0133 J</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-44', 'practice', {
     "Heat is microscopic kinetic energy only.",
     "Heat is stored in a system while internal energy crosses its boundary.",
     "Heat is energy transfer; internal energy is a state property of the system."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('1-44', 'practice', {
     "It violates energy conservation briefly.",
     "Heat must enter from the room during every rapid stretch.",
     "Work done on the band can increase its internal energy when little heat escapes."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('1-44', 'practice', {
     "<i>40%</i>",
     "<i>36%</i>",
     "<i>167%</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('1-44', 'practice', {
     "A cyclic engine converting heat from one reservoir completely into work",
     "A refrigerator consuming work to move heat from cold to hot",
     "A gas cooling while doing adiabatic expansion work"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('1-44', 'practice', {
     "transferring heat from hot to cold",
     "converting work to heat",
     "rejecting some absorbed heat to a colder reservoir"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
