@@ -52,7 +52,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-06": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The rightmost matrix acts first on a column vector.</p>",
+  "why": "<p>The first rotation produces the intermediate column <span class=\"fl-inline\">C'=R_1 C</span>. Substitute that column in the second operation,</p><span class=\"fl-display\">C''=R_2 C'=R_2R_1 C.</span><p>The order follows directly from matrix action on a column. Reversing it generally describes a different sequence of rotations.</p>",
   "other": {
    "A": "<p>Reversing order changes noncommuting rotations.</p>",
    "B": "<p>Sequential linear maps compose by multiplication, not addition.</p>",
@@ -62,9 +62,9 @@ Feynman.add('3-06', 'answers', {
  "MCQ-07": {
   "answer": "A",
   "page": 5,
-  "why": "<p>A common phase cancels from all closed probabilities and expectation values.</p>",
+  "why": "<p>Every test amplitude acquires the same factor when the entire ket is rephased. For a normalized test <span class=\"fl-inline\">|\\chi\\rangle</span>,</p><span class=\"fl-display\">|\\langle\\chi|e^{i\\delta}\\psi\\rangle|^2</span><span class=\"fl-display\">=|e^{i\\delta}|^2|\\langle\\chi|\\psi\\rangle|^2.</span><p>The prefactor is one. The bra and ket phases also cancel in every expectation value.</p>",
   "other": {
-   "B": "<p>Changing one component changes relative phase.</p>",
+   "B": "<p>If both components are present this changes their relative phase and can alter a transverse spin measurement.</p>",
    "C": "<p>Changing one probability violates normalization unless compensated.</p>",
    "D": "<p>An orthogonal ray predicts different outcomes.</p>"
   }
@@ -72,7 +72,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Changing the object and changing the coordinates are inverse descriptions when conventions are matched.</p>",
+  "why": "<p>Let the active unitary be <span class=\"fl-inline\">U</span>. Rotating the state in fixed axes produces <span class=\"fl-inline\">UC</span>. For a basis whose new kets are <span class=\"fl-inline\">U|j\\rangle</span>, the same physical state has components</p><span class=\"fl-display\">C'_j=\\langle j|U^\\dagger|\\psi\\rangle.</span><p>The passive map is <span class=\"fl-inline\">U^\\dagger=U^{-1}</span>. Transforming both state and test consistently as coordinates preserves all predictions.</p>",
   "other": {
    "A": "<p>Angle signs generally reverse.</p>",
    "B": "<p>A passive map changes components while preserving physics.</p>",
@@ -82,7 +82,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Spin one-half uses the half-angle phase in the stated passive convention.</p>",
+  "why": "<p>In the chapter's passive convention the component of spin projection <span class=\"fl-inline\">m\\hbar</span> acquires the factor <span class=\"fl-inline\">e^{im\\phi}</span>. For <span class=\"fl-inline\">m=+1/2</span>,</p><span class=\"fl-display\">C'_+=e^{i\\phi/2}C_+.</span><p>Its magnitude is unchanged. The other component gets the opposite half-angle phase, giving a relative phase shift of <span class=\"fl-inline\">\\phi</span>.</p>",
   "other": {
    "A": "<p>The full angle describes a different representation.</p>",
    "C": "<p>A pure phase is required because the <i>z</i>-outcome probability stays fixed.</p>",
@@ -92,7 +92,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-10": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The half angle equals <i>π</i>, so the spinor acquires a common minus sign.</p>",
+  "why": "<p>Use the continuous spin-half rotation starting from the identity. For any unit axis <span class=\"fl-inline\">\\hat{\\mathbf n}</span> the active rotation is</p><span class=\"fl-display\">U(\\theta)=\\cos(\\theta/2)I</span><span class=\"fl-display\">\\quad-i\\sin(\\theta/2)\\,\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma.</span><p>At <span class=\"fl-inline\">2\\pi</span> the sine vanishes and the cosine equals <span class=\"fl-inline\">-1</span>, leaving <span class=\"fl-inline\">-I</span>. A second full turn restores <span class=\"fl-inline\">I</span>.</p>",
   "other": {
    "A": "<p>The Bloch vector returns, but the selected continuous spinor representative is <i>-I</i>.</p>",
    "B": "<p>A rotation cannot annihilate a normalized state.</p>",
@@ -302,7 +302,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The products can be exchanged exactly when the two operators commute; same-generator rotations are an important example.</p>",
+  "why": "<p>Equality on every input column requires <span class=\"fl-inline\">(R_2R_1-R_1R_2)C=0</span> for all <span class=\"fl-inline\">C</span>, hence a vanishing commutator. Rotations about one axis commute because their angles simply add. If only isolated probabilities are compared, an overall sign difference can escape detection.</p>",
   "other": {
    "B": "<p>Unitarity alone does not make two matrices commute.</p>",
    "C": "<p>Perpendicular-axis rotations usually do not commute.</p>",
@@ -312,7 +312,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Interference compares phases between histories.</p>",
+  "why": "<p>A reference branch lets the two possible histories contribute <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">e^{i\\delta}b</span> to one event. Their probability is</p><span class=\"fl-display\">|a|^2+|b|^2+2\\operatorname{Re}(a^*be^{i\\delta}).</span><p>Changing the phase on one branch changes the cross term. Rephasing both together would leave it fixed.</p>",
   "other": {
    "A": "<p>A phase on the whole state remains global.</p>",
    "B": "<p>Destroying the reference prevents phase comparison.</p>",
@@ -322,9 +322,9 @@ Feynman.add('3-06', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The active unitary is the passive inverse.</p>",
+  "why": "<p>At the same physical angle the active state rotation is the inverse of the passive coordinate rotation. For the upper component take the reciprocal of its unit-modulus phase,</p><span class=\"fl-display\">(e^{i\\phi/2})^{-1}=e^{-i\\phi/2}.</span><p>Applying the two transformations in succession recovers the initial column.</p>",
   "other": {
-   "B": "<p>The active unitary is the passive inverse.</p>",
+   "B": "<p>Using the same sign twice would double the phase of the upper component instead of undoing the change of axes.</p>",
    "C": "<p>Spin one-half uses the half angle.</p>",
    "D": "<p>A rotation factor must retain its unit-modulus phase.</p>"
   }
@@ -332,7 +332,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-34": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The active unitary is the inverse of the passive basis map, so its lower component carries the positive half-angle phase.</p>",
+  "why": "<p>The active unitary is <span class=\"fl-inline\">U_z=e^{-i\\phi S_z/\\hbar}</span>. Substitute the lower eigenvalue <span class=\"fl-inline\">S_z=-\\hbar/2</span> to obtain</p><span class=\"fl-display\">C'_-=\\exp[-i\\phi(-1/2)]C_-=e^{i\\phi/2}C_-.</span><p>The minus in the generator and the negative eigenvalue cancel.</p>",
   "other": {
    "A": "<p>The negative half-angle is the passive, not active, lower-component phase.</p>",
    "B": "<p>A <i>z</i>-axis rotation changes phase without attenuating a component.</p>",
@@ -342,7 +342,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The state acquires only the common factor <i>-1</i>, which cancels from every isolated absolute square.</p>",
+  "why": "<p>A full turn sends the spinor to <span class=\"fl-inline\">-|\\psi\\rangle</span>. Any isolated analyzer then sees</p><span class=\"fl-display\">|\\langle\\chi|(-\\psi)\\rangle|^2=|\\langle\\chi|\\psi\\rangle|^2.</span><p>Both outcomes have the original probabilities. If just one arm of a coherent interferometer receives the rotation, the same minus sign becomes relative to the unrotated arm.</p>",
   "other": {
    "A": "<p>Probabilities cannot be negative.</p>",
    "B": "<p>A <i>2π</i> rotation returns every analyzer direction.</p>",

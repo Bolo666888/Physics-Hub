@@ -69,18 +69,20 @@ Feynman.add('3-06', 'practice', {
     "<i>R<sub>1</sub>+R<sub>2</sub></i>.",
     "<i>|R<sub>1</sub>|<sup>2</sup>|R<sub>2</sub>|<sup>2</sup></i>.",
     "<i>R<sub>2</sub>R<sub>1</sub></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which change is physically unobservable for an isolated pure state?</p>",
+   "prompt": "<p>Which change leaves every measurement probability unchanged for every isolated normalized pure state?</p>",
    "choices": [
     "<i>|ψ</i>⟩<i>→ e<sup>iδ</sup>|ψ</i>⟩.",
     "<i>C<sub>-</sub>→ e<sup>iδ</sup>C<sub>-</sub></i> while <i>C<sub>+</sub></i> is fixed.",
     "<i>|C<sub>+</sub>|<sup>2</sup>→2|C<sub>+</sub>|<sup>2</sup></i>.",
     "Replacing the state by an orthogonal state."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -89,9 +91,10 @@ Feynman.add('3-06', 'practice', {
    "choices": [
     "They are identical maps with identical angle signs by definition.",
     "The passive map changes probabilities but not amplitudes.",
-    "The active map rotates the state; the passive map rotates the coordinate basis and uses the inverse unitary.",
+    "The active map rotates the state. Rotating the basis by the same angle instead acts on the components with the inverse unitary.",
     "The active map is never unitary."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -102,7 +105,8 @@ Feynman.add('3-06', 'practice', {
     "<i>C'<sub>+</sub>=e<sup>iφ/2</sup>C<sub>+</sub></i>.",
     "<i>C'<sub>+</sub>=cosφ C<sub>+</sub></i>.",
     "<i>C'<sub>+</sub>=C<sub>-</sub></i> for every <i>φ</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -113,7 +117,8 @@ Feynman.add('3-06', 'practice', {
     "<i>0</i>.",
     "<i>-I</i>.",
     "<i>iI</i> for every convention."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -343,13 +348,14 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>A spinor is acted on first by <i>R<sub>1</sub></i> and then by <i>R<sub>2</sub></i>. When may <i>R<sub>2</sub>R<sub>1</sub></i> be exchanged with <i>R<sub>1</sub>R<sub>2</sub></i> without changing every input state?</p>",
+   "prompt": "<p>When are the two products <span class=\"fl-inline\">R_2R_1</span> and <span class=\"fl-inline\">R_1R_2</span> identical as matrices, including their overall phases, on every spinor input?</p>",
    "choices": [
     "For rotations about the same axis or other commuting cases.",
     "Whenever both individual matrices are unitary.",
     "For any two rotations through equal angles about perpendicular axes.",
     "Only when the input happens to be normalized."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
@@ -360,7 +366,8 @@ Feynman.add('3-06', 'practice', {
     "Only after the reference branch has been irreversibly measured.",
     "When applied to only one coherent branch relative to another.",
     "When it is randomized independently on every trial before recombination."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -371,7 +378,8 @@ Feynman.add('3-06', 'practice', {
     "<i>e<sup>+iφ/2</sup></i>, because active and passive signs coincide.",
     "<i>e<sup>−iφ</sup></i>, using a full angle.",
     "<i>cos(φ/2)</i>, with the phase discarded."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -382,7 +390,8 @@ Feynman.add('3-06', 'practice', {
     "<i>cos(φ/2)</i>, a real attenuation.",
     "<i>e<sup>+iφ/2</sup></i>.",
     "<i>-isin(φ/2)</i>, an off-diagonal mixing factor."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
@@ -393,7 +402,8 @@ Feynman.add('3-06', 'practice', {
     "The two analyzer outcomes exchange for every axis.",
     "The probabilities are unchanged.",
     "Every probability becomes zero because the spinor matrix is negative."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
