@@ -584,7 +584,8 @@ Feynman.add('3-21', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Mechanical-momentum algebra and magnetic force",
-   "prompt": "<p>In a uniform magnetic field, define <b><i>π</i></b> <i>=</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> and <i>H=</i> <b><i>π</i></b> <i><sup>2</sup>/(2m)</i>.</p><p><b>(a) (3 points)</b> Compute the commutator of two transverse mechanical-momentum components.</p><p><b>(b) (3 points)</b> Use a Hamiltonian commutator to relate velocity to mechanical momentum.</p><p><b>(c) (3 points)</b> Explain qualitatively how noncommuting transverse motion supports cyclotron quantization.</p><p><b>(d) (3 points)</b> State what changes for a neutral particle or in the zero-field limit.</p>"
+   "prompt": "<p>In a uniform magnetic field, define <b><i>π</i></b> <i>=</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> and <i>H=</i> <b><i>π</i></b> <i><sup>2</sup>/(2m)</i>.</p><p><b>(a) (3 points)</b> Compute the commutator of two transverse mechanical-momentum components.</p><p><b>(b) (3 points)</b> Use a Hamiltonian commutator to relate velocity to mechanical momentum.</p><p><b>(c) (3 points)</b> Explain qualitatively how noncommuting transverse motion supports cyclotron quantization.</p><p><b>(d) (3 points)</b> State what changes for a neutral particle or in the zero-field limit.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
@@ -656,7 +657,8 @@ Feynman.add('3-21', 'practice', {
    "id": "FRQ-18",
    "page": 18,
    "title": "AC Josephson effect and microwave locking",
-   "prompt": "<p>A constant voltage V is maintained across an ideal Josephson junction with pair charge q.</p><p><b>(a) (3 points)</b> Derive the phase-advance relation and solve for delta(t).</p><p><b>(b) (3 points)</b> Insert the result into the current relation and identify angular and ordinary frequencies.</p><p><b>(c) (3 points)</b> Compute the ideal time-average supercurrent over many cycles.</p><p><b>(d) (3 points)</b> Explain qualitatively how an applied microwave can produce quantized voltage steps.</p>"
+   "prompt": "<p>A constant voltage <span class=\"fl-inline\">V</span> is maintained across an ideal Josephson junction with pair charge <span class=\"fl-inline\">q</span>.</p><p><b>(a) (3 points)</b> Derive the phase-advance relation and solve for <span class=\"fl-inline\">\\delta(t)</span>.</p><p><b>(b) (3 points)</b> Insert the result into the current relation and identify angular and ordinary frequencies.</p><p><b>(c) (3 points)</b> Compute the ideal time-average supercurrent over many cycles.</p><p><b>(d) (3 points)</b> Explain how an applied microwave can produce quantized voltage steps.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-19",
