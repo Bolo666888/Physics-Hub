@@ -709,31 +709,36 @@ Feynman.add('2-29', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Mechanical alternating-focus analogy",
-   "prompt": "<p>An inverted pendulum pivot oscillates rapidly.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>The pivot of an inverted pendulum of length <span class=\"fl-inline\">\\ell</span> oscillates vertically as <span class=\"fl-inline\">y=A\\cos\\Omega t</span>. Let <span class=\"fl-inline\">\\theta</span> measure a small tilt from the upright, take <span class=\"fl-inline\">A\\ll\\ell</span>, and suppose <span class=\"fl-inline\">\\Omega\\gg\\sqrt{g/\\ell}</span>.</p><p><b>(a) (3 points)</b> Write the linear equation in the pivot frame.</p><p><b>(b) (3 points)</b> Split <span class=\"fl-inline\">\\theta</span> into a slowly varying tilt <span class=\"fl-inline\">\\Theta</span> and a small rapid motion <span class=\"fl-inline\">\\xi</span>. Find the leading oscillatory response with <span class=\"fl-inline\">\\Theta</span> held fixed.</p><p><b>(c) (3 points)</b> Average over a cycle and obtain the condition for stabilization.</p><p><b>(d) (3 points)</b> Relate the result to alternating beam lenses and discuss a slower drive.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Crossed-field drift derivation",
-   "prompt": "<p>Uniform <b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b> act on a charged particle.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A nonrelativistic particle of mass <span class=\"fl-inline\">m</span> and charge <span class=\"fl-inline\">q\\ne0</span> moves in uniform static perpendicular fields <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> with <span class=\"fl-inline\">B&gt;0</span>.</p><p><b>(a) (3 points)</b> Split its velocity into a constant transverse drift and a residual velocity.</p><p><b>(b) (3 points)</b> Solve for the drift and check its direction for <span class=\"fl-inline\">\\mathbf E=E\\hat{\\mathbf x}</span> and <span class=\"fl-inline\">\\mathbf B=B\\hat{\\mathbf z}</span>.</p><p><b>(c) (3 points)</b> Which particle parameters affect that drift?</p><p><b>(d) (3 points)</b> What trajectory remains in the translating frame, including a possible velocity along the field?</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Opposite charges in crossed fields",
-   "prompt": "<p>Equal-mass positive and negative particles begin with the same velocity.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>Two nonrelativistic particles have equal mass <span class=\"fl-inline\">m</span>, opposite charges <span class=\"fl-inline\">\\pm q</span> with <span class=\"fl-inline\">q&gt;0</span>, the same starting position and the same initial velocity perpendicular to uniform <span class=\"fl-inline\">\\mathbf B</span>. A uniform <span class=\"fl-inline\">\\mathbf E</span> is perpendicular to <span class=\"fl-inline\">\\mathbf B</span>.</p><p><b>(a) (3 points)</b> Compare their drift velocities.</p><p><b>(b) (3 points)</b> Compare their gyration radii, senses of rotation and initial guiding centers.</p><p><b>(c) (3 points)</b> Where are the particles relative to one another after a full cyclotron period?</p><p><b>(d) (3 points)</b> How could a detector isolate the drift and what if the initial velocity is already the drift velocity?</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Velocity selector design",
-   "prompt": "<p>A beam must pass undeflected through perpendicular fields.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A narrow beam travels along <span class=\"fl-inline\">+x</span> through a uniform electric field of <span class=\"fl-inline\">6.0\\times10^4\\,\\mathrm{V/m}</span> along <span class=\"fl-inline\">+y</span> and a magnetic field of <span class=\"fl-inline\">0.20\\,\\mathrm T</span> along <span class=\"fl-inline\">+z</span>.</p><p><b>(a) (3 points)</b> Draw the force directions for a positive particle.</p><p><b>(b) (3 points)</b> Determine the selected speed for either sign of charge.</p><p><b>(c) (3 points)</b> Where do faster and slower positive particles initially bend?</p><p><b>(d) (3 points)</b> What changes if both fields reverse, or only the magnetic field reverses?</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Instrument error budget",
-   "prompt": "<p>A magnetic momentum measurement has uncertainties in <i>B</i>, radius, alignment, and scattering.</p><p><b>(a) (3 points)</b> Identify the particle, fields, coordinate directions, governing law, and simplifying assumptions.</p><p><b>(b) (3 points)</b> Derive the trajectory, focusing, momentum, resolution, or drift relation requested.</p><p><b>(c) (3 points)</b> Apply the relation and interpret the direction, scale, stability, or instrument response.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent check or measurement.</p>"
+   "prompt": "<p>A singly charged beam bends perpendicular to a field of <span class=\"fl-inline\">1.50\\,\\mathrm T</span> with fitted radius <span class=\"fl-inline\">2.00\\,\\mathrm m</span>. The independent relative standard uncertainties in field scale and fitted radius are <span class=\"fl-inline\">0.20\\%</span> and <span class=\"fl-inline\">0.30\\%</span>.</p><p><b>(a) (3 points)</b> Find the momentum in SI units using <span class=\"fl-inline\">e=1.602\\times10^{-19}\\,\\mathrm C</span>.</p><p><b>(b) (3 points)</b> Propagate these uncertainties to the momentum.</p><p><b>(c) (3 points)</b> How do a coherent detector offset and multiple scattering differently affect the result?</p><p><b>(d) (3 points)</b> Describe measurements that could separate the contributions and test whether smaller detector pixels would help.</p>",
+   "section": "2"
   }
  ]
 });
