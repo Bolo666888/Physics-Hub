@@ -35,6 +35,17 @@ Feynman.add('2-36', 'lessons', [
    {
     "body": "<p>Equivalent magnetization currents let Maxwell's equations calculate fields of permanent magnets, magnetic media, domain boundaries, and magnetized components using familiar current-source methods.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-05-16.webp\" alt=\"Magnetization Currents · free current sets H; magnetization and core geometry shape B and the air-gap field\"></button><figcaption>Neighboring microscopic loops cancel internally, leaving curl-related volume current and boundary sheet current.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two thick magnetic layers meet at the plane <span class=\"fl-inline\">x=0</span>. The material on the left has <span class=\"fl-inline\">\\mathbf M_1=900\\hat{\\mathbf z}\\,\\mathrm{A/m}</span> and the one on the right has <span class=\"fl-inline\">\\mathbf M_2=350\\hat{\\mathbf z}\\,\\mathrm{A/m}</span>. Each is uniform. Is any current left where the atomic loops touch across the boundary?</p><p>Use each layer's own outward normal. The left layer ends with normal <span class=\"fl-inline\">+\\hat{\\mathbf x}</span>, so its boundary current runs in <span class=\"fl-inline\">+\\hat{\\mathbf y}</span>. The right layer starts with the opposite normal. Its edge currents partially cancel those of its neighbor.</p><span class=\"fl-display\">\\begin{aligned}\\mathbf K_b&amp;=(\\mathbf M_1-\\mathbf M_2)\\times\\hat{\\mathbf x}\\\\&amp;=550\\hat{\\mathbf y}\\,\\mathrm{A/m}.\\end{aligned}</span><p>A cut 2 cm long parallel to <span class=\"fl-inline\">z</span> therefore intercepts <span class=\"fl-inline\">550(0.020)=11</span> A of equivalent current. The curl vanishes inside either bulk region. It is the abrupt change across the join that matters here.</p>",
+    "heading": "Worked example - Current at a buried interface",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Keep the two magnitudes but turn both magnetizations into the positive <span class=\"fl-inline\">x</span> direction. How much bound current now runs along the join?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Both magnetizations are parallel to the interface normal, so both cross products vanish. A jump in the component of magnetization normal to the interface can affect the normal component of <span class=\"fl-inline\">\\mathbf H</span> without supplying any boundary current.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-36', 'lessons', [
    {
     "body": "<p>The <i>H</i> field makes toroids, magnetic circuits, transformer cores, and electromagnets tractable because line integrals directly count ampere-turns of free winding current.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-07-14.webp\" alt=\"H Field Sources · free current sets H; magnetization and core geometry shape B and the air-gap field\"></button><figcaption>The modern SI H field packages bound current so its circulation counts free ampere-turns.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A field in air makes an angle of <span class=\"fl-inline\">30^\\circ</span> to the normal of a flat magnetic slab of relative permeability 4. There is no free surface current. Find the direction just inside the slab, taking the material to be linear and isotropic.</p><p>The thin pillbox for <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span> gives equal normal components of <span class=\"fl-inline\">\\mathbf B</span>. The thin rectangular loop for <span class=\"fl-inline\">\\mathbf H</span> gives equal tangential components of <span class=\"fl-inline\">\\mathbf H</span>. Write both results in terms of the components of <span class=\"fl-inline\">\\mathbf B</span>.</p><span class=\"fl-display\">B_{2n}=B_{1n},\\qquad B_{2t}=4 B_{1t}.</span><p>The angle from the normal is fixed by the ratio of these components.</p><span class=\"fl-display\">\\tan\\theta_2=4\\tan30^\\circ=\\frac{4}{\\sqrt3}.</span><p>Thus the field turns to about <span class=\"fl-inline\">66.6^\\circ</span> from the normal. The change of tangential <span class=\"fl-inline\">\\mathbf B</span> is consistent with a bound sheet current even though the free sheet current is zero.</p>",
+    "heading": "Worked example - How a field turns at a material boundary",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does the same slab turn a field that is exactly normal to the interface? Which field magnitude changes in that case?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>No. The tangential component starts at zero and remains zero. The continuous normal component accounts for all of <span class=\"fl-inline\">\\mathbf B</span>, so its magnitude stays fixed. Inside the slab <span class=\"fl-inline\">H=B/(4\\mu_0)</span> is one quarter of its value in air.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-36', 'lessons', [
    {
     "body": "<p>Magnetization curves select transformer steels, permanent magnets, recording materials, actuators, inductors, and operating points while predicting saturation, memory, and cyclic loss.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-09-14.webp\" alt=\"Bh Curve · temperature and field control alignment, susceptibility, entropy, and hysteresis\"></button><figcaption>Initial, major, and minor B-H paths distinguish saturation, remanence, coercivity, and tangent slope.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A 50-turn sensing winding surrounds a toroid of cross-sectional area <span class=\"fl-inline\">2.0\\,\\mathrm{cm^2}</span>. A ramp of the drive current induces a constant <span class=\"fl-inline\">-30</span> mV in the winding for 40 ms. The initial flux density along the marked positive normal is 0.12 T. Find the final flux density.</p><p>Each turn links approximately the same flux. Faraday's sign for the measured emf gives <span class=\"fl-inline\">\\mathcal E=-N_s A\\,dB/dt</span>. Integrating avoids having to know how the material responds at each instant.</p><span class=\"fl-display\">\\begin{aligned}\\Delta B&amp;=-\\frac{\\int\\mathcal E\\,dt}{N_s A}\\\\&amp;=\\frac{0.030(0.040)}{50(2.0\\times10^{-4})}\\\\&amp;=0.12\\,\\mathrm T.\\end{aligned}</span><p>The endpoint is 0.24 T. Record it against the final drive current converted to <span class=\"fl-inline\">H</span>. Repeating on a downward ramp traces the return branch. Remember that the pickup coil only recorded a change of flux.</p>",
+    "heading": "Worked example - Reconstructing one point on a magnetization curve",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The drive is held fixed and the pickup voltage settles to zero. Can you infer that the core has returned to zero flux density?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>No. A vanishing emf indicates a stationary flux. After the stated ramp the coil can read zero while the flux density stays at 0.24 T. Determining the absolute value by integration requires an initial value or an independent calibration.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-36', 'lessons', [
    {
     "body": "<p>The analysis explains compact inductors, transformer action, magnetizing current, core loss, waveform distortion, bias-dependent incremental inductance, and why laminations or ferrites are chosen at different frequencies.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-10-14.webp\" alt=\"Iron Core Inductor · free current sets H; magnetization and core geometry shape B and the air-gap field\"></button><figcaption>Core flux linkage produces large inductance while differential response and loop area govern ripple and loss.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>After accounting for winding resistance, a steady 6 V is applied to the magnetic part of a coil. Along the increasing-current branch its incremental inductance is approximately 30 mH up to 0.40 A, then 3.0 mH. How long does a ramp from zero to 0.70 A take?</p><p>On a given branch the terminal voltage equals <span class=\"fl-inline\">d\\lambda/dt=(d\\lambda/dI)(dI/dt)</span>. Each interval with nearly constant incremental inductance therefore takes <span class=\"fl-inline\">L_{\\rm inc}\\Delta I/v</span>.</p><span class=\"fl-display\">\\begin{aligned}t_1&amp;=0.030(0.40)/6=2.0\\,\\mathrm{ms},\\\\ t_2&amp;=0.0030(0.30)/6=0.15\\,\\mathrm{ms}.\\end{aligned}</span><p>After 2.15 ms the current has reached its target. The falling slope of the flux-linkage curve at saturation means the same voltage now drives the current upward ten times faster.</p>",
+    "heading": "Worked example - The sudden steepening of a current ramp",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What change of flux linkage should a voltmeter and timer imply for the whole pulse? Check by adding the two pieces of the magnetic curve.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The integral of voltage is <span class=\"fl-inline\">6(0.00215)=0.0129</span> Wb-turn. The changes of linkage are <span class=\"fl-inline\">0.030(0.40)=0.012</span> and <span class=\"fl-inline\">0.0030(0.30)=0.00090</span> Wb-turn. Adding them gives the same answer even though the current slope changed sharply.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-36', 'lessons', [
    {
     "body": "<p>Magnetic-circuit and load-line methods design relays, lifting magnets, solenoids, loudspeakers, motors, sensors, magnetic bearings, and permanent-magnet operating points.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-12-15.webp\" alt=\"Electromagnet Gap · free current sets H; magnetization and core geometry shape B and the air-gap field\"></button><figcaption>A core and gap share flux but divide ampere-turns according to reluctance and the nonlinear core branch.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A 400-turn electromagnet has a 0.50 m iron path and one 0.80 mm air gap of the same cross section. At the desired 1.2 T the measured core curve gives <span class=\"fl-inline\">H_c=600\\,\\mathrm{A/m}</span>. What current should be supplied, ignoring leakage and fringing?</p><p>The flux density is approximately the same in both materials. Integrate <span class=\"fl-inline\">H</span> over each length separately because the field strengths needed to produce that flux density differ.</p><span class=\"fl-display\">\\begin{aligned}H_c l_c&amp;=600(0.50)=300\\,\\mathrm A,\\\\H_g g&amp;=\\frac{1.2(0.00080)}{\\mu_0}\\approx764\\,\\mathrm A.\\end{aligned}</span><p>The current is <span class=\"fl-inline\">(300+764)/400=2.66</span> A. A gap shorter than two thousandths of the iron path consumes about 72 percent of the available ampere-turns. Using the measured core point avoids assuming constant permeability over the entire ramp.</p>",
+    "heading": "Worked example - Spending the available ampere-turns",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A second gap of identical width is introduced. How much extra current is needed to keep the same flux density on the same branch of the core curve?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The iron still contributes 300 ampere-turns if its length is unchanged. The new gap requires a further 764 ampere-turns, or <span class=\"fl-inline\">764/400=1.91</span> A. The total is about 4.57 A. Doubling only the gap length leaves the iron contribution unchanged.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-36', 'lessons', [
    {
     "body": "<p>The self-consistency model explains qualitatively why ferromagnetism turns on below a Curie temperature, why a small field can select a branch, and why Curie-Weiss response differs from independent-spin Curie behavior.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-14-21.webp\" alt=\"Spontaneous Domains · exchange favors local order while domains and walls control macroscopic response\"></button><figcaption>Mean-field feedback creates symmetry-related spontaneous magnetization, while domains can reduce the external moment.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In zero applied field write <span class=\"fl-inline\">m=M/M_s</span> and <span class=\"fl-inline\">a=T_C/T</span>. A two-state mean-field model gives <span class=\"fl-inline\">m=\\tanh(am)</span>. Estimate the spontaneous magnetization at <span class=\"fl-inline\">T=0.99T_C</span> without solving the full transcendental equation.</p><p>Near the continuous transition the nonzero solution is small. Retaining the first term that bends the response away from a straight line gives</p><span class=\"fl-display\">m\\simeq am-\\frac{a^3m^3}{3}.</span><p>Set aside the solution <span class=\"fl-inline\">m=0</span> before dividing by <span class=\"fl-inline\">m</span>. The two remaining branches have</p><span class=\"fl-display\">m^2\\simeq\\frac{3(a-1)}{a^3}=3(0.01)(0.99)^2.</span><p>This gives <span class=\"fl-inline\">m\\simeq\\pm0.171</span>. The signs are equally possible in zero field. The estimate is internally consistent since <span class=\"fl-inline\">|am|\\simeq0.173</span> is small. Very close to a real critical point, fluctuations can change the temperature dependence predicted by this simple model.</p>",
+    "heading": "Worked example - Estimating the order just below the transition",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At <span class=\"fl-inline\">1.01 T_C</span> the approximate formula for <span class=\"fl-inline\">m^2</span> becomes negative. Could a real, large nonzero solution have been missed by the expansion?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The full equation rules this out. Now <span class=\"fl-inline\">0&lt;a&lt;1</span>. For every positive <span class=\"fl-inline\">m</span>, <span class=\"fl-inline\">\\tanh(am)&lt;am&lt;m</span>, so the response cannot intersect the line of slope one away from the origin. Odd symmetry gives the same conclusion for negative <span class=\"fl-inline\">m</span>. Only the disordered solution remains.</p>"
    }
   ]
  },
