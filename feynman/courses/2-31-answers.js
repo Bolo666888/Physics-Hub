@@ -2,62 +2,62 @@ Feynman.add('2-31', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The first index labels the output component and the second labels the input component.</p>"
+  "why": "<p>Fix the output row <span class=\"fl-inline\">i=y</span> and expand the sum over input directions. The term multiplying <span class=\"fl-inline\">E_x</span> is <span class=\"fl-inline\">\\alpha_{yx}</span>. Experimentally, change only the <span class=\"fl-inline\">x</span> field and measure the slope <span class=\"fl-inline\">\\partial P_y/\\partial E_x</span>. Interchanging the indices exchanges drive and response.</p>"
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>A scalar multiple of the identity maps every vector to a parallel vector.</p>"
+  "why": "<p>If every direction is an eigenvector, try two coordinate axes and then their sum. The sum can retain its direction only when the two eigenvalues are equal. Repeating for each pair gives <span class=\"fl-inline\">\\boldsymbol\\alpha=\\alpha I</span>. Symmetry alone permits three different eigenvalues.</p>"
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Each tensor index receives one rotation factor.</p>"
+  "why": "<p>Substitute <span class=\"fl-inline\">\\mathbf P=\\boldsymbol\\alpha\\mathbf E</span> into <span class=\"fl-inline\">\\mathbf P'=R\\mathbf P</span> and use <span class=\"fl-inline\">\\mathbf E=R^T\\mathbf E'</span>. Reading off the coefficient of <span class=\"fl-inline\">\\mathbf E'</span> gives <span class=\"fl-inline\">\\boldsymbol\\alpha'=R\\boldsymbol\\alpha R^T</span>. Both the output and the input must be expressed in the new axes.</p>"
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>All repeated indices are contracted, leaving a coordinate-independent number.</p>"
+  "why": "<p>The sum over both indices is <span class=\"fl-inline\">\\mathbf E^T\\boldsymbol\\alpha\\mathbf E=\\mathbf E\\cdot\\mathbf P</span>. Inserting the rotated components cancels adjacent factors <span class=\"fl-inline\">R^TR</span>. A single component such as <span class=\"fl-inline\">\\alpha_{xy}</span> can change while this scalar stays fixed.</p>"
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Path-independent energy equates the mixed response coefficients.</p>"
+  "why": "<p>For reversible quasistatic work <span class=\"fl-inline\">du=\\mathbf E\\cdot d\\mathbf P</span>, going around a small rectangle in the <span class=\"fl-inline\">E_x,E_y</span> plane must return the stored energy to its initial value. The work is proportional to <span class=\"fl-inline\">\\alpha_{xy}-\\alpha_{yx}</span>. Zero work for every rectangle requires equality.</p>"
  },
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The intercept scales as the inverse square root of the coefficient.</p>"
+  "why": "<p>In principal coordinates the constant-energy surface obeys <span class=\"fl-inline\">\\sum_i\\alpha_i E_i^2=2u_0</span>. On axis <span class=\"fl-inline\">i</span> the intercept has magnitude <span class=\"fl-inline\">\\sqrt{2u_0/\\alpha_i}</span>. A weak response stores less energy at a given field, so it takes more field to reach <span class=\"fl-inline\">u_0</span>.</p>"
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The spectral theorem supplies orthogonal eigenvectors.</p>"
+  "why": "<p>The spectral theorem gives real eigenvalues and mutually orthogonal eigenvectors for a real symmetric matrix. Within any repeated-eigenvalue subspace choose orthonormal vectors. In this basis each column has only its own diagonal entry.</p>"
  },
  "MCQ-08": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Equivalent cubic rotations force equal diagonal components and remove off-diagonal ones.</p>"
+  "why": "<p>Cubic half-turns force cross terms to vanish in the cubic axes. Symmetries that permute the axes make all three diagonal entries equal. The resulting multiple of the identity gives isotropic second-rank response even though the atomic lattice has discrete symmetry.</p>"
  },
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The formula follows from the double cross product in angular momentum.</p>"
+  "why": "<p>Rigid rotation gives each mass velocity <span class=\"fl-inline\">\\boldsymbol\\omega\\times\\mathbf r_a</span>. Expand the angular momentum of one mass using a triple product.</p><span class=\"fl-display\">\\mathbf r\\times(\\boldsymbol\\omega\\times\\mathbf r)=r^2\\boldsymbol\\omega-\\mathbf r(\\mathbf r\\cdot\\boldsymbol\\omega)</span>"
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The inertia tensor scales different eigenvector components differently.</p>"
+  "why": "<p>In principal coordinates <span class=\"fl-inline\">L_i=I_i\\omega_i</span>. For alignment there must be one factor relating all nonzero pairs of components. If two occupied axes have different moments, their component ratios differ, so the vectors cannot be parallel.</p>"
  },
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Three diagonal elements vanish and the six off-diagonal elements occur in opposite pairs.</p>"
+  "why": "<p>Antisymmetry gives <span class=\"fl-inline\">A_{ii}=0</span> and <span class=\"fl-inline\">A_{ji}=-A_{ij}</span>. Only one number from each of the pairs <span class=\"fl-inline\">xy</span>, <span class=\"fl-inline\">yz</span> and <span class=\"fl-inline\">zx</span> is free. Equivalently there are <span class=\"fl-inline\">3(3-1)/2=3</span> independent components.</p>"
  },
  "MCQ-12": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The determinant factor accounts for reversal of handedness.</p>"
+  "why": "<p>A cross product carries an orientation. For an orthogonal <span class=\"fl-inline\">R</span>, <span class=\"fl-inline\">(R\\mathbf a)\\times(R\\mathbf b)=\\det(R)R(\\mathbf a\\times\\mathbf b)</span>. A reflection has determinant <span class=\"fl-inline\">-1</span>, so the axial-vector rule contains one extra sign.</p>"
  },
  "MCQ-13": {
   "answer": "B",
@@ -127,62 +127,62 @@ Feynman.add('2-31', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The first index labels the output component and the second labels the input component. In the changed situation, <i>P<sub>y</sub>=α<sub>yx</sub>E<sub>x</sub></i>.</p>"
+  "why": "<p>An <span class=\"fl-inline\">x</span>-directed field selects the entire <span class=\"fl-inline\">x</span> column of the matrix. Taking its second row gives <span class=\"fl-inline\">P_y=\\alpha_{yx}E_x</span>. Equality of <span class=\"fl-inline\">\\alpha_{yx}</span> and <span class=\"fl-inline\">\\alpha_{xy}</span> needs an additional reciprocity condition.</p>"
  },
  "MCQ-27": {
   "answer": "A",
   "page": 16,
-  "why": "<p>A scalar multiple of the identity maps every vector to a parallel vector. In the changed situation, A sphere in field-component space.</p>"
+  "why": "<p>Isotropy gives <span class=\"fl-inline\">2u=\\alpha(E_x^2+E_y^2+E_z^2)</span>. All field vectors of the same magnitude store the same energy. At fixed <span class=\"fl-inline\">u</span> the radius is <span class=\"fl-inline\">\\sqrt{2u/\\alpha}</span> independently of direction.</p>"
  },
  "MCQ-28": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Each tensor index receives one rotation factor. In the changed situation, They remain unchanged.</p>"
+  "why": "<p>If <span class=\"fl-inline\">\\boldsymbol\\alpha\\mathbf u=\\lambda\\mathbf u</span>, then <span class=\"fl-inline\">(R\\boldsymbol\\alpha R^T)(R\\mathbf u)=\\lambda R\\mathbf u</span>. The vector components change while the physical response along that direction retains the same factor <span class=\"fl-inline\">\\lambda</span>.</p>"
  },
  "MCQ-29": {
   "answer": "C",
   "page": 17,
-  "why": "<p>All repeated indices are contracted, leaving a coordinate-independent number. In the changed situation, Twice a quadratic polarization-energy density.</p>"
+  "why": "<p>Increase the field along a straight path <span class=\"fl-inline\">\\mathbf E(t)=t\\mathbf E</span> with <span class=\"fl-inline\">0\\le t\\le1</span>. The work density is <span class=\"fl-inline\">\\int\\mathbf E(t)\\cdot d\\mathbf P(t)</span>. The factor <span class=\"fl-inline\">\\int_0^1t\\,dt=1/2</span> gives <span class=\"fl-inline\">u_P=\\mathbf E^T\\boldsymbol\\alpha\\mathbf E/2</span>.</p>"
  },
  "MCQ-30": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Path-independent energy equates the mixed response coefficients. In the changed situation, <i>α<sub>xy</sub>=α<sub>yx</sub></i>.</p>"
+  "why": "<p>Turning on <span class=\"fl-inline\">E_x</span> and then <span class=\"fl-inline\">E_y</span> gives cross work <span class=\"fl-inline\">\\alpha_{xy}E_xE_y</span>. In the opposite order it is <span class=\"fl-inline\">\\alpha_{yx}E_xE_y</span>. The final state is the same, so the cross coefficients must agree even when both are nonzero.</p>"
  },
  "MCQ-31": {
   "answer": "B",
   "page": 18,
-  "why": "<p>The intercept scales as the inverse square root of the coefficient. In the changed situation, It is halved.</p>"
+  "why": "<p>The squared intercept is <span class=\"fl-inline\">2u_0/\\alpha_i</span>. Increasing <span class=\"fl-inline\">\\alpha_i</span> fourfold divides the squared intercept by four. The length itself therefore scales by <span class=\"fl-inline\">1/\\sqrt4=1/2</span>.</p>"
  },
  "MCQ-32": {
   "answer": "D",
   "page": 19,
-  "why": "<p>The spectral theorem supplies orthogonal eigenvectors. In the changed situation, They are parallel, with proportionality equal to the eigenvalue.</p>"
+  "why": "<p>A unit principal vector <span class=\"fl-inline\">\\mathbf e_i</span> obeys <span class=\"fl-inline\">\\boldsymbol\\alpha\\mathbf e_i=\\alpha_i\\mathbf e_i</span>. For <span class=\"fl-inline\">\\mathbf E=E_i\\mathbf e_i</span>, the response is <span class=\"fl-inline\">\\mathbf P=\\alpha_i\\mathbf E</span>. The positive eigenvalue keeps the vectors pointing the same way.</p>"
  },
  "MCQ-33": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Equivalent cubic rotations force equal diagonal components and remove off-diagonal ones. In the changed situation, A sphere.</p>"
+  "why": "<p>Equal positive eigenvalues give three equal intercepts <span class=\"fl-inline\">\\sqrt{2u_0/\\alpha}</span>. Thus the energy surface is spherical. A higher-rank response such as elasticity can still distinguish some directions.</p>"
  },
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The formula follows from the double cross product in angular momentum. In the changed situation, Mass times length squared.</p>"
+  "why": "<p>A diagonal component sums masses times squared perpendicular distances. Off-diagonal components contain products of two distances instead. Both have units <span class=\"fl-inline\">\\mathrm{kg\\,m^2}</span>, which also follow from dividing angular momentum by angular speed.</p>"
  },
  "MCQ-35": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The inertia tensor scales different eigenvector components differently. In the changed situation, For rotation along a principal axis or within a degenerate eigenspace.</p>"
+  "why": "<p>Alignment requires <span class=\"fl-inline\">\\mathbf I\\boldsymbol\\omega=\\lambda\\boldsymbol\\omega</span>. A combination of axes with identical moments still has this property because all its components acquire the same multiplier. A spherical body satisfies it for every direction.</p>"
  },
  "MCQ-36": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Three diagonal elements vanish and the six off-diagonal elements occur in opposite pairs. In the changed situation, An axial vector through Levi-Civita duality.</p>"
+  "why": "<p>The dual is <span class=\"fl-inline\">c_i=\\tfrac12\\sum_{jk}\\epsilon_{ijk}A_{jk}</span>. In right-handed axes this gives <span class=\"fl-inline\">(A_{yz},A_{zx},A_{xy})</span>. The orientation factor in the Levi-Civita symbol makes this an axial vector.</p>"
  },
  "MCQ-37": {
   "answer": "B",
   "page": 22,
-  "why": "<p>The determinant factor accounts for reversal of handedness. In the changed situation, It remains unchanged.</p>"
+  "why": "<p>Both position and momentum are polar vectors, so each changes sign. The signs cancel in <span class=\"fl-inline\">(-\\mathbf r)\\times(-\\mathbf p)</span>. Equivalently, <span class=\"fl-inline\">R=-I</span> has determinant <span class=\"fl-inline\">-1</span> in three dimensions and <span class=\"fl-inline\">\\det(R)R=I</span>.</p>"
  },
  "MCQ-38": {
   "answer": "C",

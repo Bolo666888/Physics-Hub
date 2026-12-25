@@ -9,40 +9,44 @@ Feynman.add('2-31', 'practice', {
     "A scalar independent of axes.",
     "The energy density itself.",
     "The y-polarization response to an x-directed field."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>When is <b><i>P</i></b> guaranteed parallel to <b><i>E</i></b> for every field?</p>",
+   "prompt": "<p>For a positive linear response <span class=\"fl-inline\">\\mathbf P=\\boldsymbol\\alpha\\mathbf E</span>, when is <span class=\"fl-inline\">\\mathbf P</span> parallel to <span class=\"fl-inline\">\\mathbf E</span> for every nonzero field?</p>",
    "choices": [
     "Whenever the tensor has one off-diagonal entry.",
     "When <i>α<sub>ij</sub>=αδ<sub>ij</sub></i>.",
     "For every symmetric tensor.",
     "Only when the field is zero."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>Under the stated passive orthonormal convention, how does a rank-two tensor transform?</p>",
+   "prompt": "<p>In a passive orthonormal change of coordinates with <span class=\"fl-inline\">\\mathbf v'=R\\mathbf v</span>, how does a rank-two Cartesian response tensor transform?</p>",
    "choices": [
     "<i>α'=Rα</i>.",
     "<i>α'=α+R</i>.",
     "<i>α'=Rα R<sup>T</sup></i>.",
     "<i>α'=R<sup>T</sup>α R<sup>T</sup></i> for every convention."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Which quantity is a scalar invariant?</p>",
+   "prompt": "<p>Which quantity stays invariant when the same field and response tensor are described in rotated orthonormal axes?</p>",
    "choices": [
     "<i>α<sub>xy</sub></i> alone.",
     "<i>E<sub>i</sub>α<sub>ij</sub>E<sub>j</sub></i>.",
     "<i>E<sub>x</sub></i> alone.",
     "The first row of the tensor."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -53,18 +57,20 @@ Feynman.add('2-31', 'practice', {
     "All rank-two tensors are symmetric.",
     "Coordinate axes force equality.",
     "The electric field has three components."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>For fixed positive energy, which principal direction has the longest ellipsoid semi-axis?</p>",
+   "prompt": "<p>A positive-definite polarizability has three distinct eigenvalues. For a fixed positive polarization energy, which principal direction has the longest ellipsoid semiaxis?</p>",
    "choices": [
     "The direction with the smallest positive eigenvalue.",
     "The largest eigenvalue.",
     "Any direction regardless of eigenvalues.",
     "The direction of a negative eigenvalue in a stable state."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-31', 'practice', {
     "A nonorthogonal basis only.",
     "A new physical crystal.",
     "An orthonormal basis in which the tensor is diagonal."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-31', 'practice', {
     "It permits nine unrelated coefficients.",
     "It makes the crystal continuously spherical at the atomic scale.",
     "It forces the tensor to be isotropic."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('2-31', 'practice', {
     "<i>I<sub>ij</sub>=Σ<sub>a</sub> m<sub>a</sub>(r<sub>a</sub><sup>2</sup>δ<sub>ij</sub>-r<sub>a,i</sub>r<sub>a,j</sub>)</i>.",
     "<i>I<sub>ij</sub>=mδ<sub>ij</sub></i> for every body.",
     "A direction-independent scalar."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('2-31', 'practice', {
     "Never for a rigid body.",
     "Only when angular velocity is zero.",
     "Only for a spherical body."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
@@ -119,7 +129,8 @@ Feynman.add('2-31', 'practice', {
     "Six.",
     "Three.",
     "One."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-12",
@@ -130,7 +141,8 @@ Feynman.add('2-31', 'practice', {
     "<b><i>c</i></b> <i>'=R</i> <b><i>c</i></b> with no qualification.",
     "It always vanishes.",
     "It transforms as a scalar."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-31', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>If only <i>E<sub>x</sub></i> is nonzero, what is <i>P<sub>y</sub></i>?</p>",
+   "prompt": "<p>A bulk material has <span class=\"fl-inline\">P_i=\\sum_j\\alpha_{ij}E_j</span>. If only <span class=\"fl-inline\">E_x</span> is nonzero, what is <span class=\"fl-inline\">P_y</span> without assuming any symmetry of <span class=\"fl-inline\">\\alpha</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "<span class=\"fl-inline\">P_y=\\alpha_{xy}E_x</span> for every linear map.",
+    "<span class=\"fl-inline\">P_y=\\alpha_{yy}E_x</span>.",
+    "<span class=\"fl-inline\">P_y=0</span> because the field has no <span class=\"fl-inline\">y</span> component.",
     "<i>P<sub>y</sub>=α<sub>yx</sub>E<sub>x</sub></i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>What geometric energy surface accompanies an isotropic response?</p>",
+   "prompt": "<p>In an isotropic dielectric with <span class=\"fl-inline\">\\alpha&gt;0</span>, what is the surface of fixed positive polarization energy density in field-component space?</p>",
    "choices": [
     "A sphere in field-component space.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A cylinder with axis set by the applied field.",
+    "An ellipsoid with three different semiaxes.",
+    "A pair of parallel planes."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What happens to tensor eigenvalues under this rotation?</p>",
+   "prompt": "<p>A real symmetric response tensor is expressed in rotated orthonormal axes. What happens to its eigenvalues?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Each eigenvalue acquires a factor of the cosine of the rotation angle.",
+    "They become the diagonal entries in the new coordinates for every rotation.",
     "They remain unchanged.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only their sum survives and the individual values can change arbitrarily."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What physical quantity can this contraction represent?</p>",
+   "prompt": "<p>For reversible linear polarization <span class=\"fl-inline\">\\mathbf P=\\boldsymbol\\alpha\\mathbf E</span> built up from zero, what can <span class=\"fl-inline\">\\sum_{ij}E_i\\alpha_{ij}E_j</span> represent?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The magnitude of the polarization vector.",
+    "The full electromagnetic energy density including an arbitrary magnetic field.",
     "Twice a quadratic polarization-energy density.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "One half of the polarization energy density."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>What equality follows for x-y coupling?</p>",
+   "prompt": "<p>For the reversible equilibrium response <span class=\"fl-inline\">\\mathbf P=\\boldsymbol\\alpha\\mathbf E</span>, what relation couples the <span class=\"fl-inline\">xy</span> and <span class=\"fl-inline\">yx</span> entries?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "<span class=\"fl-inline\">\\alpha_{xy}=-\\alpha_{yx}</span> for all materials.",
+    "<span class=\"fl-inline\">\\alpha_{xy}=\\alpha_{yx}=0</span> in every orthonormal frame.",
+    "<span class=\"fl-inline\">\\alpha_{xy}\\alpha_{yx}=1</span> in SI units.",
     "<i>α<sub>xy</sub>=α<sub>yx</sub></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>If an eigenvalue quadruples, how does that semi-axis change?</p>",
+   "prompt": "<p>At fixed polarization energy density the eigenvalue along one principal axis quadruples. What happens to that semiaxis in field space?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It doubles.",
     "It is halved.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It shrinks to one quarter of its length.",
+    "It quadruples."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Along a principal polarizability axis, how are field and polarization related?</p>",
+   "prompt": "<p>Apply an electric field along a principal axis of a positive-definite symmetric polarizability. How are field and polarization related?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "They are perpendicular, with ratio set by the trace.",
+    "They always have equal numerical magnitudes in SI units.",
+    "The polarization must lie on one of the other principal axes.",
     "They are parallel, with proportionality equal to the eigenvalue."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What shape is the energy ellipsoid?</p>",
+   "prompt": "<p>For a positive second-rank polarizability in a cubic crystal, what shape is the constant-energy surface in electric-field space?</p>",
    "choices": [
     "A sphere.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A cube with faces normal to the crystal axes.",
+    "An ellipsoid with a unique long axis.",
+    "An octahedron touching the coordinate axes."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>What are the units of each component?</p>",
+   "prompt": "<p>What are the units of each component of the inertia tensor about a specified point?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Mass times length.",
     "Mass times length squared.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Mass divided by length squared.",
+    "Mass times length squared per second."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>When is alignment restored?</p>",
+   "prompt": "<p>For a rigid body with positive principal moments, when is angular momentum parallel to a nonzero angular velocity?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "For an equal mixture of two axes with different principal moments.",
+    "Whenever the angular speed is constant, regardless of direction.",
     "For rotation along a principal axis or within a degenerate eigenspace.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only when all three principal moments are distinct and all components are nonzero."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>What familiar object can encode those three components?</p>",
+   "prompt": "<p>Which three-component object encodes a three-dimensional antisymmetric tensor while retaining its behavior under reflections?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "A polar vector that reverses under full inversion.",
     "An axial vector through Levi-Civita duality.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A scalar equal to the tensor trace.",
+    "The diagonal of the antisymmetric matrix."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What happens to angular momentum under full spatial inversion?</p>",
+   "prompt": "<p>What happens to the angular momentum <span class=\"fl-inline\">\\mathbf L=\\mathbf r\\times\\mathbf p</span> under full spatial inversion?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It reverses along with the position vector.",
     "It remains unchanged.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It becomes zero because inversion has no preferred axis.",
+    "Only the component along the rotation axis changes sign."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
