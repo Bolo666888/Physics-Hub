@@ -363,46 +363,50 @@ Feynman.add('3-18', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>The reduced factor <i>c</i> becomes complex near resonance. What angular factor changes?</p>",
+   "prompt": "<p>A selected scattering channel has amplitude <span class=\"fl-inline\">ac\\cos\\theta</span>. The angle-independent factor <span class=\"fl-inline\">c</span> becomes complex near resonance. How does this affect the pattern?</p>",
    "choices": [
-    "The cosine becomes complex.",
-    "The <i>cos<sup>2</sup>θ</i> shape remains while the scale and phase-dependent interference with other channels can change.",
-    "Probability is no longer real.",
-    "The null must disappear even without another channel."
-   ]
+    "The cosine acquires an imaginary part.",
+    "The isolated <span class=\"fl-inline\">\\cos^2\\theta</span> shape survives, but the scale and interference with another coherent route can change.",
+    "The probability becomes complex.",
+    "The right-angle null fills even in the isolated channel."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>What is the leading photon multiplicity for triplet positronium?</p>",
+   "prompt": "<p>What is the leading photon multiplicity in the electromagnetic decay of ground-state triplet positronium in vacuum?</p>",
    "choices": [
     "Three photons.",
     "Two photons with the same amplitude.",
     "One photon in free space.",
     "Exactly four photons only."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>The relative minus is replaced by a random phase on every trial. What is lost?</p>",
+   "prompt": "<p>In the positronium state <span class=\"fl-inline\">(|RR\\rangle-|LL\\rangle)/\\sqrt2</span>, replace the relative minus sign by a phase sampled uniformly and independently on every trial. What is lost?</p>",
    "choices": [
     "Circular marginal probabilities necessarily vanish.",
     "Each photon gains a pure local state.",
     "Stable linear-polarization coincidence correlations.",
     "Energy conservation fails."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A right-helicity outcome is recorded for photon one. What conditional result occurs in the stated helicity convention?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">(|RR\\rangle-|LL\\rangle)/\\sqrt2</span>, the first photon is measured to have right helicity. What does this imply for the partner?</p>",
    "choices": [
     "Photon two is right-helicity relative to its own momentum.",
     "Photon two must be left in every axis convention.",
     "Photon two becomes a mixture.",
     "The first result is retroactively erased."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
@@ -413,7 +417,8 @@ Feynman.add('3-18', 'practice', {
     "It vanishes.",
     "It maps to its opposite direction-helicity partner.",
     "It becomes a massive longitudinal state."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-36",
@@ -424,51 +429,56 @@ Feynman.add('3-18', 'practice', {
     "Only a global phase appears for every input <i>m</i>.",
     "The Hilbert-space norm changes.",
     "The magnetic components <i>m'</i> mix while total <i>j</i> stays fixed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>For <i>j=0</i>, what angular amplitude results?</p>",
+   "prompt": "<p>For the scalar representation <span class=\"fl-inline\">j=0</span>, what is the rotation amplitude <span class=\"fl-inline\">d^0_{00}(\\theta)</span>?</p>",
    "choices": [
     "A cosine.",
     "A node at the equator.",
     "A constant <i>P<sub>0</sub>=1</i>.",
     "No state because <i>m=0</i> is forbidden."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A proposed term has <i>j-m'-t&lt;0</i>. What should be done?</p>",
+   "prompt": "<p>In the lesson's Wigner sum a trial index makes <span class=\"fl-inline\">j-m'-t&lt;0</span>. How should this term be treated?</p>",
    "choices": [
     "Keep it with factorial zero.",
     "Make the rotation nonunitary.",
     "Change <i>j</i> in that term only.",
     "Omit it from the sum."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>Why does the ideal aligned <i>m=0</i> gamma intensity vanish on the alignment axis?</p>",
+   "prompt": "<p>Why does the ideal gamma intensity vanish on the alignment axis for an initial <span class=\"fl-inline\">j\\ge1,m=0</span> nucleus decaying to a spin-zero daughter?</p>",
    "choices": [
     "Detector counts become negative there.",
     "The nucleus has no angular momentum.",
     "The two helicity probabilities are subtracted.",
     "Neither transverse photon helicity can carry projection zero along that emission axis."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>For the pure aligned <i>j=2,m=0</i> gamma pattern <i>I<sub>γ</sub> ∝ sin<sup>2</sup>θcos<sup>2</sup>θ</i>, where are all nodes on <i>0≤θ≤π</i>?</p>",
+   "prompt": "<p>For a pure aligned <span class=\"fl-inline\">j=2,m=0</span> gamma pattern <span class=\"fl-inline\">I_\\gamma\\propto\\sin^2\\theta\\cos^2\\theta</span>, where are all the nodes on <span class=\"fl-inline\">0\\le\\theta\\le\\pi</span>?</p>",
    "choices": [
-    "Only where <i>cos<sup>2</sup>θ=1/3</i>.",
-    "Only at <i>θ=0</i>.",
-    "At <i>θ=0,π/2,π</i>.",
-    "There are no nodes because intensity is squared."
-   ]
+    "Only where <span class=\"fl-inline\">\\cos^2\\theta=1/3</span>.",
+    "Only at <span class=\"fl-inline\">\\theta=0</span>.",
+    "At <span class=\"fl-inline\">\\theta=0,\\pi/2,\\pi</span>.",
+    "There are no nodes."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",

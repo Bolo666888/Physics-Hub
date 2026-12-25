@@ -302,101 +302,101 @@ Feynman.add('3-18', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 14,
-  "why": "<p>One isolated channel's complex constant factors out of its absolute square; relative phases matter only with additional amplitudes. Deeper check: Add a small isotropic amplitude.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">c=|c|e^{i\\delta}</span>. In an isolated channel the common phase cancels when multiplying the amplitude by its conjugate. The intensity still varies as <span class=\"fl-inline\">|ac|^2\\cos^2\\theta</span>.</p><p>A weak isotropic amplitude <span class=\"fl-inline\">b</span> reaching the same output adds the term <span class=\"fl-inline\">2\\cos\\theta\\,\\mathrm{Re}(b^*ac)</span> as well as <span class=\"fl-inline\">|b|^2</span>. The interference then depends on <span class=\"fl-inline\">\\delta</span>.</p>",
   "other": {
-   "A": "<p>The alternative \"The cosine becomes complex\" combines coherent routes or detected polarization records incorrectly. In scattering amplitude-to-intensity rule, the complete-event amplitude instead gives \"The <i>cos<sup>2</sup>θ</i> shape remains while the scale and phase-dependent interference with other channels can change.\"</p>",
-   "C": "<p>The alternative \"Probability is no longer real\" combines coherent routes or detected polarization records incorrectly. In scattering amplitude-to-intensity rule, the complete-event amplitude instead gives \"The <i>cos<sup>2</sup>θ</i> shape remains while the scale and phase-dependent interference with other channels can change.\"</p>",
-   "D": "<p>The alternative \"The null must disappear even without another channel\" combines coherent routes or detected polarization records incorrectly. In scattering amplitude-to-intensity rule, the complete-event amplitude instead gives \"The <i>cos<sup>2</sup>θ</i> shape remains while the scale and phase-dependent interference with other channels can change.\"</p>"
+   "A": "<p>The cosine is a geometric projection between real linear polarization directions. The response factor carries the phase.</p>",
+   "C": "<p>An amplitude and its complex conjugate multiply to give a real, nonnegative number.</p>",
+   "D": "<p>A finite common multiplier still multiplies zero at a right angle. Filling the null requires another contribution.</p>"
   }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The two-photon amplitude is symmetry-forbidden, while a three-photon state can carry the required properties. Deeper check: Contrast lifetimes.</p>",
+  "why": "<p>In the rest frame one photon cannot carry positive energy and zero total momentum. Two real photons cannot realize the triplet's <span class=\"fl-inline\">J=1</span> with the required exchange symmetry. Three photons allow a momentum triangle and the required spin symmetry.</p><p>The extra electromagnetic vertex compared with singlet two-photon decay suppresses the rate, giving a longer vacuum lifetime.</p>",
   "other": {
-   "B": "<p>The alternative \"Two photons with the same amplitude\" combines coherent routes or detected polarization records incorrectly. In positronium rotation and exchange selection, the complete-event amplitude instead gives \"Three photons.\"</p>",
-   "C": "<p>The alternative \"One photon in free space\" combines the wrong photon polarization or propagation-axis label. Applying positronium rotation and exchange selection gives \"Three photons.\"</p>",
-   "D": "<p>The alternative \"Exactly four photons only\" combines the wrong photon polarization or propagation-axis label. Applying positronium rotation and exchange selection gives \"Three photons.\"</p>"
+   "B": "<p>The singlet has an allowed two-photon amplitude. For the triplet the same channel is forbidden.</p>",
+   "C": "<p>In the rest frame the initial total momentum is zero. A single real photon of positive energy always carries momentum.</p>",
+   "D": "<p>Three photons already suffice. The ground-state triplet also has odd charge conjugation, whereas four photons have even charge conjugation.</p>"
   }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Phase averaging removes off-diagonal coherence while retaining populations. Deeper check: Transform to a linear basis.</p>",
+  "why": "<p>Write the joint state as <span class=\"fl-inline\">(|RR\\rangle+e^{i\\delta}|LL\\rangle)/\\sqrt2</span>. Uniform phase averaging gives <span class=\"fl-inline\">\\langle e^{i\\delta}\\rangle=0</span>, so the density matrix retains only the diagonal weights <span class=\"fl-inline\">1/2,1/2</span>.</p><p>Each surviving product gives probability <span class=\"fl-inline\">1/4</span> for any particular pair of linear outputs. The mixture therefore gives total same-label probability <span class=\"fl-inline\">1/2</span> at all angles, including equal axes.</p>",
   "other": {
-   "A": "<p>The alternative \"Circular marginal probabilities necessarily vanish\" combines the wrong photon polarization or propagation-axis label. Applying normalized entangled positronium state gives \"Stable linear-polarization coincidence correlations.\"</p>",
-   "B": "<p>The alternative \"Each photon gains a pure local state\" combines the wrong photon polarization or propagation-axis label. Applying normalized entangled positronium state gives \"Stable linear-polarization coincidence correlations.\"</p>",
-   "D": "<p>The claim \"Energy conservation fails\" changes a preparation, symmetry, or distinguishable final-state record that normalized entangled positronium state holds fixed. The explicit construction yields \"Stable linear-polarization coincidence correlations.\"</p>"
+   "A": "<p>The circular populations remain one-half each, since multiplying a component by a phase preserves its magnitude.</p>",
+   "B": "<p>The local reduced state was already <span class=\"fl-inline\">I/2</span>. Averaging the joint phase cannot purify either photon.</p>",
+   "D": "<p>Both alternatives can carry exactly the same total energy. Randomizing their phase changes interference.</p>"
   }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The joint state contains the <i>RR</i> and <i>LL</i> alternatives only. Deeper check: Explain why no controllable signal follows.</p>",
+  "why": "<p>Projecting photon one onto right helicity removes the <span class=\"fl-inline\">LL</span> component. The remaining unnormalized partner ket is <span class=\"fl-inline\">|R\\rangle_2/\\sqrt2</span>. Its squared norm <span class=\"fl-inline\">1/2</span> is the probability of the first result, and the normalized partner is certainly right-helicity.</p><p>Without knowing which trials were selected, the second observer still sees an equal mixture. The first observer cannot choose the random outcome.</p>",
   "other": {
-   "B": "<p>The alternative \"Photon two must be left in every axis convention\" combines the wrong photon polarization or propagation-axis label. Applying positronium conditional correlations gives \"Photon two is right-helicity relative to its own momentum.\"</p>",
-   "C": "<p>The alternative \"Photon two becomes a mixture\" combines the wrong photon polarization or propagation-axis label. Applying positronium conditional correlations gives \"Photon two is right-helicity relative to its own momentum.\"</p>",
-   "D": "<p>The claim \"The first result is retroactively erased\" changes a preparation, symmetry, or distinguishable final-state record that positronium conditional correlations holds fixed. The explicit construction yields \"Photon two is right-helicity relative to its own momentum.\"</p>"
+   "B": "<p>The second beam travels in the opposite direction. Its laboratory spin projection reverses while its local helicity matches.</p>",
+   "C": "<p>The mixture describes unsorted trials. Conditioning on the first result retains only the <span class=\"fl-inline\">RR</span> branch.</p>",
+   "D": "<p>The second measurement can be compared with the existing first record. Their correlation preserves that result.</p>"
   }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Angular momentum is axial while momentum reverses, so helicity relative to motion flips. Deeper check: Translate between lab circular polarization and helicity.</p>",
+  "why": "<p>Inversion sends <span class=\"fl-inline\">\\mathbf p\\to-\\mathbf p</span> and leaves the axial spin vector unchanged. The helicity <span class=\"fl-inline\">\\mathbf J\\cdot\\hat{\\mathbf p}/\\hbar</span> changes sign. Thus the mode with laboratory projection <span class=\"fl-inline\">+\\hbar</span> along <span class=\"fl-inline\">z</span> changes from right helicity along <span class=\"fl-inline\">+z</span> to left helicity along <span class=\"fl-inline\">-z</span>.</p><p>Applied to both beams, inversion exchanges the two equal-helicity alternatives up to phase and mode ordering.</p>",
   "other": {
-   "A": "<p>The claim \"It stays the identical basis ket automatically\" changes a preparation, symmetry, or distinguishable final-state record that direction-relative photon helicity holds fixed. The explicit construction yields \"It maps to its opposite direction-helicity partner.\"</p>",
-   "B": "<p>The claim \"It vanishes\" changes a preparation, symmetry, or distinguishable final-state record that direction-relative photon helicity holds fixed. The explicit construction yields \"It maps to its opposite direction-helicity partner.\"</p>",
-   "D": "<p>The claim \"It becomes a massive longitudinal state\" changes a preparation, symmetry, or distinguishable final-state record that direction-relative photon helicity holds fixed. The explicit construction yields \"It maps to its opposite direction-helicity partner.\"</p>"
+   "A": "<p>The momentum label changes even if the laboratory angular momentum projection stays fixed.</p>",
+   "B": "<p>Parity is unitary and preserves the norm of the transformed state.</p>",
+   "D": "<p>Inversion preserves mass and transversality. The opposite helicity is still a transverse photon.</p>"
   }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 16,
-  "why": "<p>A rotation acts unitarily inside the irreducible spin-<i>j</i> space, preserving <i>j</i> and norm while mixing projections along a different axis. Deeper check: Check group composition.</p>",
+  "why": "<p>The generator <span class=\"fl-inline\">J_y</span> commutes with <span class=\"fl-inline\">\\mathbf J^2</span> but generally mixes eigenvectors of <span class=\"fl-inline\">J_z</span>. The expansion coefficients after a turn are the entries of one column of <span class=\"fl-inline\">d^j</span>. Unitarity makes their squared magnitudes sum to one.</p><p>Two successive turns about the same axis satisfy</p><span class=\"fl-display\">d^j(\\beta)d^j(\\alpha)=d^j(\\alpha+\\beta).</span><p>Setting <span class=\"fl-inline\">\\beta=-\\alpha</span> recovers the input projection.</p>",
   "other": {
-   "A": "<p>The numerical or algebraic form \"Total <i>j</i> becomes continuous\" fails normalization or a special-angle check. Evaluating arbitrary-spin rotation representation produces \"The magnetic components <i>m'</i> mix while total <i>j</i> stays fixed.\"</p>",
-   "B": "<p>The absolute claim \"Only a global phase appears for every input <i>m</i>\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from arbitrary-spin rotation representation is \"The magnetic components <i>m'</i> mix while total <i>j</i> stays fixed.\"</p>",
-   "C": "<p>The claim \"The Hilbert-space norm changes\" changes a preparation, symmetry, or distinguishable final-state record that arbitrary-spin rotation representation holds fixed. The explicit construction yields \"The magnetic components <i>m'</i> mix while total <i>j</i> stays fixed.\"</p>"
+   "A": "<p>A rotation preserves the eigenvalue <span class=\"fl-inline\">j(j+1)\\hbar^2</span> of total angular momentum squared.</p>",
+   "B": "<p>For spin one-half a quarter turn of a <span class=\"fl-inline\">z</span> eigenstate gives two nonzero components along <span class=\"fl-inline\">z</span>.</p>",
+   "C": "<p>The matrix is unitary, so it redistributes probabilities while preserving total norm.</p>"
   }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 16,
-  "why": "<p>A scalar is unchanged by rotation. Deeper check: Evaluate <i>j=1,2</i>.</p>",
+  "why": "<p>The scalar multiplet has just one vector, with <span class=\"fl-inline\">J_y=0</span>. Exponentiating the generator therefore gives <span class=\"fl-inline\">d^0_{00}=1</span> for every angle. The next two integer multiplets have <span class=\"fl-inline\">d^1_{00}=x</span> and <span class=\"fl-inline\">d^2_{00}=(3x^2-1)/2</span> for <span class=\"fl-inline\">x=\\cos\\theta</span>.</p>",
   "other": {
-   "A": "<p>The alternative \"A cosine\" combines coherent routes or detected polarization records incorrectly. In Wigner-Legendre special case, the complete-event amplitude instead gives \"A constant <i>P<sub>0</sub>=1</i>.\"</p>",
-   "B": "<p>The claim \"A node at the equator\" changes a preparation, symmetry, or distinguishable final-state record that Wigner-Legendre special case holds fixed. The explicit construction yields \"A constant <i>P<sub>0</sub>=1</i>.\"</p>",
-   "D": "<p>The numerical or algebraic form \"No state because <i>m=0</i> is forbidden\" fails normalization or a special-angle check. Evaluating Wigner-Legendre special case produces \"A constant <i>P<sub>0</sub>=1</i>.\"</p>"
+   "A": "<p>The cosine is the zero-to-zero overlap for a vector, which has <span class=\"fl-inline\">j=1</span>.</p>",
+   "B": "<p>At a right angle the scalar overlap remains one, so its probability cannot vanish.</p>",
+   "D": "<p>Zero is the only allowed projection when the total angular momentum vanishes.</p>"
   }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Such a combinatorial route does not exist and lies outside the allowed range. Deeper check: Implement stable bounds.</p>",
+  "why": "<p>Here <span class=\"fl-inline\">j-m'-t</span> counts spinor placements remaining after the specified flips. A negative count is impossible. Bound the loop first by <span class=\"fl-inline\">t\\le j-m'</span> and <span class=\"fl-inline\">t\\le j+m</span>, then start at <span class=\"fl-inline\">\\max(0,m-m')</span>.</p><p>For <span class=\"fl-inline\">m'=j</span> the upper bound is zero, leaving only the possible term at <span class=\"fl-inline\">t=0</span>.</p>",
   "other": {
-   "A": "<p>The expression \"Keep it with factorial zero\" uses the wrong rotation component, finite-sum bound, or photon-helicity factor. Applying factorial bounds in Wigner coefficients gives \"Omit it from the sum.\"</p>",
-   "B": "<p>The claim \"Make the rotation nonunitary\" changes a preparation, symmetry, or distinguishable final-state record that factorial bounds in Wigner coefficients holds fixed. The explicit construction yields \"Omit it from the sum.\"</p>",
-   "C": "<p>The numerical or algebraic form \"Change <i>j</i> in that term only\" fails normalization or a special-angle check. Evaluating factorial bounds in Wigner coefficients produces \"Omit it from the sum.\"</p>"
+   "A": "<p>Zero factorial is one. A factorial with a negative integer argument is undefined, so inserting zero in the denominator is invalid.</p>",
+   "B": "<p>The properly restricted sum already represents a unitary rotation.</p>",
+   "C": "<p>Changing <span class=\"fl-inline\">j</span> would leave the original representation and alter all its normalization factors.</p>"
   }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 17,
-  "why": "<p>At <i>θ=0</i> the photon-axis projection would need to be zero, but a real photon has no longitudinal helicity state. Deeper check: Explain how multipole mixing changes the curve.</p>",
+  "why": "<p>On the alignment axis <span class=\"fl-inline\">d^j_{\\lambda,0}(0)=\\delta_{\\lambda,0}</span>. A spin-zero daughter leaves the photon to carry the axial projection, and neither real helicity has <span class=\"fl-inline\">\\lambda=0</span>. Both amplitudes vanish separately.</p><p>For this daughter the triangle rule fixes the radiation order to <span class=\"fl-inline\">j</span>. In other transitions with multiple allowed orders the amplitudes into a common final channel can interfere and reshape the pattern.</p>",
   "other": {
-   "A": "<p>The claim \"Detector counts become negative there\" changes a preparation, symmetry, or distinguishable final-state record that transverse-helicity nuclear gamma intensity holds fixed. The explicit construction yields \"Neither transverse photon helicity can carry projection zero along that emission axis.\"</p>",
-   "B": "<p>The statement \"The nucleus has no angular momentum\" violates angular-momentum addition or magnetic-substate counting. The construction in transverse-helicity nuclear gamma intensity yields \"Neither transverse photon helicity can carry projection zero along that emission axis.\"</p>",
-   "C": "<p>The alternative \"The two helicity probabilities are subtracted\" combines the wrong photon polarization or propagation-axis label. Applying transverse-helicity nuclear gamma intensity gives \"Neither transverse photon helicity can carry projection zero along that emission axis.\"</p>"
+   "A": "<p>The count reaches zero because each projected amplitude is zero. Detector probabilities remain nonnegative.</p>",
+   "B": "<p>The initial state has <span class=\"fl-inline\">\\mathbf J^2=j(j+1)\\hbar^2</span>. Only the specified projection vanishes.</p>",
+   "C": "<p>The two orthogonal helicities give additive probabilities. Cancellation between them cannot explain a zero.</p>"
   }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Both the transverse factor <i>sin<sup>2</sup>θ</i> and the derivative factor <i>cos<sup>2</sup>θ</i> can vanish. Deeper check: Locate its four equal-angle lobes.</p>",
+  "why": "<p>The sine factor vanishes at the two poles and the cosine factor at the equator. Since the intensity is their squared product, either zero suffices.</p><span class=\"fl-display\">\\sin^2\\theta\\cos^2\\theta=\\tfrac14\\sin^2(2\\theta).</span><p>The two maxima at <span class=\"fl-inline\">\\pi/4</span> and <span class=\"fl-inline\">3\\pi/4</span> each trace a cone. A plane through the axis cuts out four equally spaced lobes.</p>",
   "other": {
-   "A": "<p>The alternative \"Only where <i>cos<sup>2</sup>θ=1/3</i>\" combines coherent routes or detected polarization records incorrectly. In spin-two transverse gamma pattern, the complete-event amplitude instead gives \"At <i>θ=0,π/2,π</i>.\"</p>",
-   "B": "<p>The absolute claim \"Only at <i>θ=0</i>\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from spin-two transverse gamma pattern is \"At <i>θ=0,π/2,π</i>.\"</p>",
-   "D": "<p>The claim \"There are no nodes because intensity is squared\" changes a preparation, symmetry, or distinguishable final-state record that spin-two transverse gamma pattern holds fixed. The explicit construction yields \"At <i>θ=0,π/2,π</i>.\"</p>"
+   "A": "<p>These are roots of <span class=\"fl-inline\">P_2</span>. The transverse photon pattern involves its derivative and a sine factor.</p>",
+   "B": "<p>At the other pole the sine vanishes again, and at the equator the cosine vanishes.</p>",
+   "D": "<p>Squaring removes a sign change but keeps every zero of the amplitude.</p>"
   }
  },
  "MCQ-41": {
