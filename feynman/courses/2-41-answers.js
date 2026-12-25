@@ -97,32 +97,32 @@ Feynman.add('2-41', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Small viscosity multiplies a large highest derivative.</p>"
+  "why": "<p>The viscous term involves a second spatial derivative. In a layer of thickness <span class=\"fl-inline\">\\delta</span>, it can be of order <span class=\"fl-inline\">\\eta V/\\delta^2</span>. Even as <span class=\"fl-inline\">\\eta</span> becomes small, the layer may thin enough to keep the term comparable with inertia.</p>"
  },
  "MCQ-21": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Convection-diffusion balance gives <i>δ~√(ν L/V)</i>.</p>"
+  "why": "<p>For a laminar layer over a flat plate, compare <span class=\"fl-inline\">V^2/L</span> with <span class=\"fl-inline\">\\nu V/\\delta^2</span>. Balancing these accelerations gives <span class=\"fl-inline\">\\delta^2\\sim\\nu L/V</span>. Dividing by <span class=\"fl-inline\">L^2</span> and taking a square root gives the inverse square root of Reynolds number.</p>"
  },
  "MCQ-22": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Constant annular torque and viscous stress give rigid and inverse-radius parts.</p>"
+  "why": "<p>In a steady purely azimuthal flow depending only on <span class=\"fl-inline\">r</span>, the tangential viscous equation is <span class=\"fl-inline\">v_\\theta''+v_\\theta'/r-v_\\theta/r^2=0</span>. Trying <span class=\"fl-inline\">r^n</span> gives <span class=\"fl-inline\">n^2=1</span>. The two independent radial powers yield <span class=\"fl-inline\">Ar+B/r</span>, with constants set by the walls.</p>"
  },
  "MCQ-23": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Subtracting <i>v<sub>θ</sub>/r</i> ensures rigid rotation has zero shear.</p>"
+  "why": "<p>Neighboring rings deform when their angular speeds differ. For an azimuthal velocity, the shear rate is <span class=\"fl-inline\">r\\,d(v_\\theta/r)/dr</span>, which expands to <span class=\"fl-inline\">dv_\\theta/dr-v_\\theta/r</span>. The geometric term removes rigid rotation.</p>"
  },
  "MCQ-24": {
   "answer": "C",
   "page": 14,
-  "why": "<p>A displaced ring can continue away if angular momentum decreases outward in the wrong way.</p>"
+  "why": "<p>An outwardly displaced ring tends to retain its specific angular momentum <span class=\"fl-inline\">r v_\\theta</span>. If its squared value decreases outward, the ring has excess centrifugal acceleration at its new radius and can move farther out. Viscosity can suppress this tendency at low speeds.</p>"
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Solution stability and bifurcation change without changing the governing law.</p>"
+  "why": "<p>The Navier–Stokes equations support different solutions under different driving conditions. As rotation increases, a steady state can become unstable to perturbations. The new solution can have additional spatial structure or time dependence even with steady motor speeds.</p>"
  },
  "MCQ-26": {
   "answer": "A",
@@ -222,32 +222,32 @@ Feynman.add('2-41', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Small viscosity multiplies a large highest derivative. In the changed situation, The tangential no-slip condition and viscous differential order are lost.</p>"
+  "why": "<p>Removing the Laplacian lowers the spatial differential order. For the ideal outer problem the normal velocity is fixed by impermeability. Imposing a prescribed tangential velocity as well can overconstrain that problem. A thin viscous layer can supply the missing adjustment in a real fluid.</p>"
  },
  "MCQ-46": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Convection-diffusion balance gives <i>δ~√(ν L/V)</i>. In the changed situation, It halves.</p>"
+  "why": "<p>The ratio of new to old relative thickness is <span class=\"fl-inline\">4^{-1/2}=1/2</span>. If the length used to form Reynolds number changes, the dimensional thickness can change differently.</p>"
  },
  "MCQ-47": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Constant annular torque and viscous stress give rigid and inverse-radius parts. In the changed situation, <i>B=0</i>, so <i>v<sub>θ</sub>=Ar</i>.</p>"
+  "why": "<p>Rigid rotation requires one angular speed <span class=\"fl-inline\">v_\\theta/r</span> everywhere. In the general solution that speed is <span class=\"fl-inline\">A+B/r^2</span>. Therefore <span class=\"fl-inline\">B=0</span> and <span class=\"fl-inline\">A=\\Omega</span> satisfy both walls when their angular speeds are equal.</p>"
  },
  "MCQ-48": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Subtracting <i>v<sub>θ</sub>/r</i> ensures rigid rotation has zero shear. In the changed situation, Zero.</p>"
+  "why": "<p>The radial slope is <span class=\"fl-inline\">\\Omega</span> and <span class=\"fl-inline\">v_\\theta/r=\\Omega</span>. The difference is zero. Distances between particles do not change in this motion, even though linear speed grows with radius.</p>"
  },
  "MCQ-49": {
   "answer": "A",
   "page": 29,
-  "why": "<p>A displaced ring can continue away if angular momentum decreases outward in the wrong way. In the changed situation, Axisymmetric Taylor vortex cells.</p>"
+  "why": "<p>Radial and axial motion can develop into stacked, counter-rotating toroidal cells around the inner cylinder. Each axisymmetric cell transports angular momentum between radii. These are Taylor vortices.</p>"
  },
  "MCQ-50": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Solution stability and bifurcation change without changing the governing law. In the changed situation, Irregular turbulent motion.</p>"
+  "why": "<p>Further instabilities can make the cells wavy, then introduce additional time scales and irregular fluctuations. Turbulence is possible. The precise sequence depends on both rotation rates, the gap and the end conditions.</p>"
  },
  "FRQ-01": {
   "page": 30,

@@ -231,57 +231,62 @@ Feynman.add('2-41', 'practice', {
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>Why is <i>η→0<sup>+</sup></i> a singular limit near a wall?</p>",
+   "prompt": "<p>Why can the limit <span class=\"fl-inline\">\\eta\\to0^+</span> be singular near a stationary wall in viscous flow?</p>",
    "choices": [
     "All derivatives remain fixed everywhere.",
     "The pressure vanishes.",
     "Velocity gradients grow as the no-slip layer thins.",
     "The wall condition becomes easier without changing equation order."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What is the laminar boundary-layer thickness scaling?</p>",
+   "prompt": "<p>For an attached laminar boundary layer on a flat plate in a uniform stream, how does relative thickness <span class=\"fl-inline\">\\delta/L</span> scale with <span class=\"fl-inline\">\\mathrm{Re}=VL/\\nu</span> at large Reynolds number?</p>",
    "choices": [
-    "<i>δ/L~Re</i>.",
-    "<i>δ/L~Re<sup>−1/2</sup></i>.",
-    "<i>δ/L~Re<sup>1/2</sup></i>.",
+    "<span class=\"fl-inline\">\\delta/L\\sim\\mathrm{Re}</span>.",
+    "<span class=\"fl-inline\">\\delta/L\\sim\\mathrm{Re}^{-1/2}</span>.",
+    "<span class=\"fl-inline\">\\delta/L\\sim\\mathrm{Re}^{1/2}</span>.",
     "It is independent of Reynolds number."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>What is the cylindrical Couette base profile?</p>",
+   "prompt": "<p>What is the steady axisymmetric azimuthal base velocity between long, coaxial rotating cylinders with no axial motion?</p>",
    "choices": [
-    "<i>v<sub>θ</sub>=Ar+B/r</i>.",
-    "<i>v<sub>θ</sub>=Ae<sup>r</sup></i>.",
-    "Uniform zero velocity only.",
-    "<i>v<sub>θ</sub>=Ar<sup>3</sup></i>."
-   ]
+    "<span class=\"fl-inline\">v_\\theta=Ar+B/r</span>.",
+    "<span class=\"fl-inline\">v_\\theta=A+B\\ln r</span>.",
+    "<span class=\"fl-inline\">v_\\theta=A+Br</span> for all cylinder speeds.",
+    "<span class=\"fl-inline\">v_\\theta=Ar^3+B/r^3</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>What is cylindrical shear stress proportional to?</p>",
+   "prompt": "<p>For purely azimuthal flow <span class=\"fl-inline\">v_\\theta(r)</span> of a Newtonian fluid of dynamic viscosity <span class=\"fl-inline\">\\eta</span>, which expression gives the shear stress <span class=\"fl-inline\">\\tau_{r\\theta}</span>?</p>",
    "choices": [
-    "<i>η dv<sub>θ</sub>/dr</i> only in every case.",
-    "<i>η v<sub>θ</sub></i> only.",
-    "<i>ρ/r</i>.",
-    "<i>η r d(v<sub>θ</sub>/r)/dr</i>."
-   ]
+    "<span class=\"fl-inline\">\\eta\\,dv_\\theta/dr</span> alone.",
+    "<span class=\"fl-inline\">\\eta v_\\theta/r</span> alone.",
+    "<span class=\"fl-inline\">\\eta(dv_\\theta/dr+v_\\theta/r)</span>.",
+    "<span class=\"fl-inline\">\\eta r\\,d(v_\\theta/r)/dr</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Why may inner-cylinder rotation be less stable than comparable outer-cylinder rotation?</p>",
+   "prompt": "<p>With one of two coaxial cylinders fixed, why can rotation of the inner cylinder be less stable than comparable rotation of the outer one?</p>",
    "choices": [
     "Only relative angular speed matters.",
     "The inner wall has no no-slip.",
     "Radial angular-momentum distribution can become centrifugally unstable.",
     "Viscosity changes sign."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",
@@ -292,7 +297,8 @@ Feynman.add('2-41', 'practice', {
     "Reynolds number removes geometry.",
     "Laminar flow is always stable.",
     "One nonlinear equation can support steady, periodic, wavy, and turbulent regimes as a parameter changes."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-26",
@@ -525,68 +531,74 @@ Feynman.add('2-41', 'practice', {
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What happens if viscosity is set exactly to zero first?</p>",
+   "prompt": "<p>What changes if viscosity is set to zero in the momentum equation before solving for the flow at a rigid, impermeable boundary?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The tangential no-slip condition and viscous differential order are lost.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The equation keeps its second-order viscous derivatives.",
+    "The viscous derivative disappears and tangential no slip is generally no longer a boundary condition of the ideal flow.",
+    "The ideal equation automatically enforces zero tangential speed at every wall.",
+    "All pressure gradients must vanish with viscosity."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Reynolds number increases by four. How does this estimate change <i>δ/L</i>?</p>",
+   "prompt": "<p>The Reynolds number based on distance down a flat plate is multiplied by four. If the layer stays laminar and attached, how does the scaling estimate for <span class=\"fl-inline\">\\delta/L</span> change?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It doubles.",
+    "It falls to one fourth.",
     "It halves.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It increases by a factor of four."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>What profile represents rigid co-rotation?</p>",
+   "prompt": "<p>In cylindrical Couette flow <span class=\"fl-inline\">v_\\theta=Ar+B/r</span>, which case gives rigid co-rotation at angular speed <span class=\"fl-inline\">\\Omega</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "<i>B=0</i>, so <i>v<sub>θ</sub>=Ar</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">A=0</span> and <span class=\"fl-inline\">B</span> nonzero.",
+    "A constant nonzero tangential speed at all radii.",
+    "<span class=\"fl-inline\">B=0</span> and <span class=\"fl-inline\">A=\\Omega</span>.",
+    "Any choice with <span class=\"fl-inline\">B\\ne0</span> and <span class=\"fl-inline\">A=\\Omega</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>For <i>v<sub>θ</sub>=Ω r</i>, what is shear?</p>",
+   "prompt": "<p>A fluid rotates with <span class=\"fl-inline\">v_\\theta=\\Omega r</span> for constant <span class=\"fl-inline\">\\Omega</span>. What is its viscous shear stress <span class=\"fl-inline\">\\tau_{r\\theta}</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "<span class=\"fl-inline\">\\eta\\Omega</span>.",
+    "<span class=\"fl-inline\">2\\eta\\Omega</span>.",
+    "<span class=\"fl-inline\">-\\eta\\Omega</span>.",
     "Zero."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What organized pattern can appear first?</p>",
+   "prompt": "<p>When the inner cylinder rotates and the outer one is fixed, what organized secondary flow can first appear above the onset of centrifugal instability in a long apparatus?</p>",
    "choices": [
     "Axisymmetric Taylor vortex cells.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A uniform translation of the fluid along the axis.",
+    "An alternating wake behind the outer cylinder in a transverse stream.",
+    "Irrotational rigid motion with zero secondary circulation for every speed."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>At still higher rotation, what qualitative state can emerge?</p>",
+   "prompt": "<p>In cylindrical Couette flow, what qualitative state can emerge as the inner rotation rate rises well beyond the first appearance of Taylor vortices?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "A return to stationary hydrostatic balance for every geometry.",
     "Irregular turbulent motion.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Rigid rotation independent of the two different wall speeds.",
+    "A guaranteed single frequency of oscillation for all higher speeds."
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",
