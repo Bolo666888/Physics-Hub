@@ -302,101 +302,101 @@ Feynman.add('3-17', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 14,
-  "why": "<p>A pseudoscalar is rotation-invariant but parity-odd. Deeper check: Use a triple product as an example.</p>",
+  "why": "<p>For three polar vectors take <span class=\"fl-inline\">C=\\mathbf a\\cdot(\\mathbf b\\times\\mathbf c)</span>. Under inversion both factors in the cross product reverse, leaving that axial vector fixed. The first vector reverses, so <span class=\"fl-inline\">C\\to-C</span>. Proper rotations preserve <span class=\"fl-inline\">C</span>, which is the defining pseudoscalar behavior.</p>",
   "other": {
-   "A": "<p>The claim \"It is unchanged by definition\" does not follow from the specified spatial transformation: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"It changes sign.\"</p>",
-   "B": "<p>The claim \"It becomes a vector\" does not follow from the specified spatial transformation: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"It changes sign.\"</p>",
-   "C": "<p>The absolute wording in \"Its value is forced to zero in every state\" ignores the stated degeneracy or convention. The restricted symmetry argument in the specified spatial transformation supports \"It changes sign.\"</p>"
+   "A": "<p>An ordinary scalar stays fixed under inversion. A pseudoscalar has odd parity.</p>",
+   "B": "<p>A sign change does not add spatial components to a single number.</p>",
+   "C": "<p>The triple product of three orthogonal unit axes has magnitude one. A parity symmetry can force its average to vanish in special states.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 14,
-  "why": "<p><i>e<sup>i(1/2)2π</sup>=e<sup>iπ</sup>=-1</i>; probabilities are unchanged but relative spinor phase can matter. Deeper check: Explain the <i>4π</i> return.</p>",
+  "why": "<p>With the chapter convention the factor is <span class=\"fl-inline\">e^{im\\phi}</span>. At <span class=\"fl-inline\">m=1/2</span> and <span class=\"fl-inline\">\\phi=2\\pi</span> it becomes <span class=\"fl-inline\">e^{i\\pi}=-1</span>. A second such turn gives <span class=\"fl-inline\">e^{2\\pi i}=1</span>. An interferometer can compare the first sign change with an unchanged reference arm.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"<i>+1</i> for every state vector\" ignores the stated degeneracy or convention. The restricted symmetry argument in rotation generator phase supports \"<i>-1</i>.\"</p>",
-   "B": "<p>The claim \"Zero\" does not follow from rotation generator phase: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"<i>-1</i>.\"</p>",
-   "D": "<p>The algebraic value in \"<i>i</i> independent of angle\" does not follow from the rotation phases or normalized probabilities. Evaluating rotation generator phase gives \"<i>-1</i>.\"</p>"
+   "A": "<p>The return probability is one, but the spinor phase has changed by <span class=\"fl-inline\">\\pi</span>.</p>",
+   "B": "<p>A unitary turn of a projection eigenket about its own axis has a phase of unit magnitude.</p>",
+   "D": "<p>In the stated convention this phase would result from a <span class=\"fl-inline\">\\pi</span> turn for <span class=\"fl-inline\">m=+1/2</span>.</p>"
   }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The wall can exchange impulse while a time-independent interaction can still conserve total energy. Deeper check: Include wall recoil to restore total momentum.</p>",
+  "why": "<p>Specular reflection from a stationary flat wall sends <span class=\"fl-inline\">p_\\perp</span> to <span class=\"fl-inline\">-p_\\perp</span>. The particle's change is <span class=\"fl-inline\">-2p_\\perp</span> in the ideal heavy-wall limit. The wall or its supports receive the opposite impulse. A static potential can conserve the particle energy while breaking normal translation symmetry.</p>",
   "other": {
-   "B": "<p>The claim \"Energy must also fail for a static wall\" does not follow from translation generator and boundary: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Momentum perpendicular to the wall.\"</p>",
-   "C": "<p>The alternative \"Parity must always be conserved\" applies the wrong spatial transformation or eigenvalue rule. Under translation generator and boundary, the valid conclusion is \"Momentum perpendicular to the wall.\"</p>",
-   "D": "<p>The statement \"Spin becomes undefined\" miscounts angular-momentum or polarization states. Using translation generator and boundary gives the physically allowed result \"Momentum perpendicular to the wall.\"</p>"
+   "B": "<p>Uniformity along <span class=\"fl-inline\">y</span> leaves translation symmetry in that direction intact.</p>",
+   "C": "<p>With a potential depending only on <span class=\"fl-inline\">x</span>, no force acts along <span class=\"fl-inline\">z</span>.</p>",
+   "D": "<p>Elastic reflection reverses a velocity component while leaving the kinetic energy positive and unchanged.</p>"
   }
  },
  "MCQ-34": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Time-translation invariance is absent, though the driven evolution may remain unitary and total energy can include the source. Deeper check: Model one driven two-level transition.</p>",
+  "why": "<p>For a Hermitian <span class=\"fl-inline\">H(t)</span> the evolving state obeys</p><span class=\"fl-display\">\\frac{d\\langle H\\rangle}{dt}=\\left\\langle\\frac{\\partial H}{\\partial t}\\right\\rangle.</span><p>For example, a term <span class=\"fl-inline\">g\\cos(\\omega t)\\sigma_x</span> connects the two eigenstates of <span class=\"fl-inline\">H_0=\\Delta\\sigma_z/2</span>. Near <span class=\"fl-inline\">\\hbar\\omega=|\\Delta|</span> the drive can exchange energy with the system while conserving its norm.</p>",
   "other": {
-   "A": "<p>The claim \"Energy remains exact regardless of the drive\" does not follow from time-translation generator: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The subsystem energy need not be conserved.\"</p>",
-   "C": "<p>The option \"Momentum becomes the time generator\" assigns the wrong generator or transformation sign. Expanding the declared active operator in time-translation generator instead gives \"The subsystem energy need not be conserved.\"</p>",
-   "D": "<p>The claim \"Evolution ceases to be unitary\" does not follow from time-translation generator: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The subsystem energy need not be conserved.\"</p>"
+   "A": "<p>The explicit time derivative can give a nonzero energy rate. A larger closed model would also account for the source.</p>",
+   "C": "<p>The time-dependent Hamiltonian still generates evolution. Momentum generates spatial translations.</p>",
+   "D": "<p>A time-dependent Hermitian generator still preserves inner products.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Mixing conventions changes relative orientation twice or in the wrong direction. Deeper check: Recompute one spin analyzer probability both ways.</p>",
+  "why": "<p>Start with a <span class=\"fl-inline\">+z</span> spin and turn the state actively through <span class=\"fl-inline\">\\theta</span> about <span class=\"fl-inline\">+y</span>. A <span class=\"fl-inline\">+x</span> analyzer passes it with probability <span class=\"fl-inline\">(1+\\sin\\theta)/2</span>. Keeping the state still and turning the analyzer by <span class=\"fl-inline\">-\\theta</span> gives the same overlap. Using the wrong inverse gives <span class=\"fl-inline\">(1-\\sin\\theta)/2</span>, changing certainty to impossibility at <span class=\"fl-inline\">\\theta=\\pi/2</span>.</p>",
   "other": {
-   "B": "<p>The absolute wording in \"Automatic cancellation of every error\" ignores the stated degeneracy or convention. The restricted symmetry argument in active-passive convention consistency supports \"Spurious phase or sign errors in predicted amplitudes.\"</p>",
-   "C": "<p>The claim \"A new conservation law\" does not follow from active-passive convention consistency: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Spurious phase or sign errors in predicted amplitudes.\"</p>",
-   "D": "<p>The statement \"A longitudinal photon state\" miscounts angular-momentum or polarization states. Using active-passive convention consistency gives the physically allowed result \"Spurious phase or sign errors in predicted amplitudes.\"</p>"
+   "B": "<p>A mismatched rotation can change relative directions and actual probabilities, not just a common phase.</p>",
+   "C": "<p>Both conventions can supply unitary matrices. Unitarity alone cannot catch an inverse used in the wrong place.</p>",
+   "D": "<p>Basis conventions do not create or remove spin projections.</p>"
   }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Each energy ℏ<i>ω</i> brings angular momentum ℏ, so the flow ratio is <i>1/ω</i>. Deeper check: Check torque units.</p>",
+  "why": "<p>The absorption rate is <span class=\"fl-inline\">\\dot N=P/(\\hbar\\omega)</span>. Each photon with fixed helicity supplies angular momentum of magnitude <span class=\"fl-inline\">\\hbar</span> along the beam, so</p><span class=\"fl-display\">|\\tau_z|=\\hbar\\dot N=\\frac{P}{\\omega}.</span><p>Power divided by angular frequency has units <span class=\"fl-inline\">\\mathrm{J\\,s^{-1}}/\\mathrm{s^{-1}}=\\mathrm{N\\,m}</span>.</p>",
   "other": {
-   "A": "<p>The algebraic value in \"<i>Pω</i>\" does not follow from the rotation phases or normalized probabilities. Evaluating photon rotation eigenphase gives \"<i>P/ω</i>.\"</p>",
-   "B": "<p>The algebraic value in \"<i>P/</i>ℏ\" does not follow from the rotation phases or normalized probabilities. Evaluating photon rotation eigenphase gives \"<i>P/ω</i>.\"</p>",
-   "D": "<p>The option \"Zero because energy absorption cannot transfer angular momentum\" assigns the wrong generator or transformation sign. Expanding the declared active operator in photon rotation eigenphase instead gives \"<i>P/ω</i>.\"</p>"
+   "A": "<p>Multiplication by frequency gives energy per time squared, not torque.</p>",
+   "B": "<p>Dividing power by action gives inverse time squared and omits the energy per photon.</p>",
+   "D": "<p>A circular photon transfers one unit of <span class=\"fl-inline\">\\hbar</span> along its direction. A factor of one half would undercount it.</p>"
   }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Averaging the phase removes off-diagonal coherence and analyzer fringes. Deeper check: Compare mean and variance of helicity.</p>",
+  "why": "<p>For equal weights and relative phase <span class=\"fl-inline\">\\delta</span>, the off-diagonal element of the polarization density matrix is <span class=\"fl-inline\">e^{-i\\delta}/2</span>. Uniform phase averaging gives zero, so <span class=\"fl-inline\">\\rho=I/2</span>. The mean helicity is zero, its dimensionless variance is one, and every ideal linear analyzer passes half the ensemble.</p>",
   "other": {
-   "A": "<p>The claim \"The same pure linear state\" does not follow from linear polarization coherence: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"An incoherent helicity mixture with no fixed linear polarization.\"</p>",
-   "B": "<p>The statement \"A longitudinal photon\" miscounts angular-momentum or polarization states. Using linear polarization coherence gives the physically allowed result \"An incoherent helicity mixture with no fixed linear polarization.\"</p>",
-   "C": "<p>The statement \"A state of definite nonzero mean helicity\" miscounts angular-momentum or polarization states. Using linear polarization coherence gives the physically allowed result \"An incoherent helicity mixture with no fixed linear polarization.\"</p>"
+   "A": "<p>A linear state of a fixed orientation requires a reproducible relative phase between the two circular components.</p>",
+   "B": "<p>A free photon has no physical zero-helicity polarization state.</p>",
+   "C": "<p>Phase randomization does not alter the equal populations of the two circular modes.</p>"
   }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 16,
-  "why": "<p>A massive particle has a rest frame and a physical longitudinal polarization absent for a photon. Deeper check: Explain why the limit requires care.</p>",
+  "why": "<p>A massive spin-one particle has a rest frame. Along a chosen axis the allowed spin projections are <span class=\"fl-inline\">m=+1,0,-1</span>, giving <span class=\"fl-inline\">2j+1=3</span> states. A free photon has no rest frame and has two transverse helicities. Taking a massless limit requires attention to the fate of the longitudinal degree of freedom.</p>",
   "other": {
-   "A": "<p>The statement \"Only two for every spin-one particle\" miscounts angular-momentum or polarization states. Using massless versus massive spin-one states gives the physically allowed result \"Three: <i>m=+1,0,-1</i>.\"</p>",
-   "B": "<p>The claim \"One after normalization\" does not follow from massless versus massive spin-one states: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Three: <i>m=+1,0,-1</i>.\"</p>",
-   "C": "<p>The claim \"Infinitely many continuous projections\" does not follow from massless versus massive spin-one states: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Three: <i>m=+1,0,-1</i>.\"</p>"
+   "A": "<p>Two is the physical helicity count for a free photon. A massive spin-one multiplet includes <span class=\"fl-inline\">m=0</span>.</p>",
+   "B": "<p>Normalizing a vector does not reduce the number of orthogonal basis states to one.</p>",
+   "C": "<p>The measurement axis can vary continuously, but its spin projection outcomes for a fixed axis are discrete.</p>"
   }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Opposite mean contributions cancel while the energy contributions add. Deeper check: Contrast coherent linear light with the mixture.</p>",
+  "why": "<p>For one photon the mean spin transfer is <span class=\"fl-inline\">(\\hbar-\\hbar)/2=0</span> and its variance is <span class=\"fl-inline\">\\hbar^2</span>. Independent photons therefore give zero average spin torque with nonzero fluctuations. A coherent linear polarization also has zero mean helicity, but a linear analyzer can distinguish it from the mixture through orientation-dependent transmission.</p>",
   "other": {
-   "A": "<p>The algebraic value in \"Torque <i>P/ω</i> of one fixed sign\" does not follow from the rotation phases or normalized probabilities. Evaluating photon angular-momentum balance gives \"Zero mean torque, with photon-to-photon angular-momentum fluctuations.\"</p>",
-   "C": "<p>The claim \"A forbidden deterministic half torque\" does not follow from photon angular-momentum balance: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Zero mean torque, with photon-to-photon angular-momentum fluctuations.\"</p>",
-   "D": "<p>The claim \"No energy absorption\" does not follow from photon angular-momentum balance: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Zero mean torque, with photon-to-photon angular-momentum fluctuations.\"</p>"
+   "A": "<p>Equal populations give equal and opposite signed spin transfers.</p>",
+   "C": "<p>Averaging the two signs gives zero, not half the magnitude of one contribution.</p>",
+   "D": "<p>Both helicities supply positive energy <span class=\"fl-inline\">\\hbar\\omega</span> per absorbed photon.</p>"
   }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Changing the measurement basis can erase the original distinguishing record and make amplitudes meet in one outcome. Deeper check: Write the projected amplitude.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">u,v</span> be coherent amplitudes in the original orthogonal spin basis. A selected analyzer state <span class=\"fl-inline\">|f\\rangle=c|+\\rangle+d|-\\rangle</span> receives</p><span class=\"fl-display\">\\mathcal A_f=c^*u+d^*v.</span><p>Its probability contains <span class=\"fl-inline\">2\\operatorname{Re}(c^*d\\,u v^*)</span>. Summing over both orthogonal analyzer outcomes cancels the interference and recovers <span class=\"fl-inline\">|u|^2+|v|^2</span>.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"No, orthogonal bases can never be recombined\" ignores the stated degeneracy or convention. The restricted symmetry argument in distinguishable final-state records supports \"Yes, if the selected final record receives coherent amplitudes from both components.\"</p>",
-   "C": "<p>The alternative \"Only if parity is exact\" applies the wrong spatial transformation or eigenvalue rule. Under distinguishable final-state records, the valid conclusion is \"Yes, if the selected final record receives coherent amplitudes from both components.\"</p>",
-   "D": "<p>The claim \"Interference requires energy nonconservation\" does not follow from distinguishable final-state records: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Yes, if the selected final record receives coherent amplitudes from both components.\"</p>"
+   "A": "<p>A rotated analyzer ket can have nonzero overlap with each original basis ket.</p>",
+   "C": "<p>The interference condition concerns the measured state and coherence. It does not require a parity symmetry.</p>",
+   "D": "<p>Equal total energies are compatible with interference. Distinct resolvable energy records can remove it.</p>"
   }
  },
  "MCQ-41": {

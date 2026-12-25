@@ -369,29 +369,32 @@ Feynman.add('3-17', 'practice', {
     "It becomes a vector.",
     "Its value is forced to zero in every state.",
     "It changes sign."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>A spin-half <i>m=1/2</i> state rotates through <i>2π</i>. What state factor results?</p>",
+   "prompt": "<p>What amplitude factor results when an <span class=\"fl-inline\">m=+1/2</span> eigenket is rotated through <span class=\"fl-inline\">2\\pi</span> about its quantization axis?</p>",
    "choices": [
-    "<i>+1</i> for every state vector.",
-    "Zero.",
-    "<i>-1</i>.",
-    "<i>i</i> independent of angle."
-   ]
+    "<span class=\"fl-inline\">+1</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-1</span>",
+    "<span class=\"fl-inline\">+i</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Translation symmetry is broken by a fixed wall. What quantity need not be conserved for the particle alone?</p>",
+   "prompt": "<p>For elastic reflection of a spinless particle from a static uniform plane wall normal to <span class=\"fl-inline\">x</span>, which observable can change sign?</p>",
    "choices": [
-    "Momentum perpendicular to the wall.",
-    "Energy must also fail for a static wall.",
-    "Parity must always be conserved.",
-    "Spin becomes undefined."
-   ]
+    "The normal momentum <span class=\"fl-inline\">p_x</span>.",
+    "The tangential component <span class=\"fl-inline\">p_y</span>.",
+    "The tangential component <span class=\"fl-inline\">p_z</span>.",
+    "The kinetic energy <span class=\"fl-inline\">p^2/(2m)</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -402,73 +405,80 @@ Feynman.add('3-17', 'practice', {
     "The subsystem energy need not be conserved.",
     "Momentum becomes the time generator.",
     "Evolution ceases to be unitary."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 11,
    "prompt": "<p>A calculation uses an active state formula but a passive analyzer formula without conversion. What risk appears?</p>",
    "choices": [
-    "Spurious phase or sign errors in predicted amplitudes.",
-    "Automatic cancellation of every error.",
-    "A new conservation law.",
-    "A longitudinal photon state."
-   ]
+    "Incorrect relative phases or rotation signs in the amplitudes.",
+    "An overall phase that must leave every prediction intact.",
+    "A failure of unitarity in each individual rotation matrix.",
+    "A change in the dimension of the spin space."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>A target absorbs photon energy at rate <i>P</i> from one helicity. What torque magnitude is predicted?</p>",
+   "prompt": "<p>An ideal target absorbs power <span class=\"fl-inline\">P</span> from circular plane-wave light of angular frequency <span class=\"fl-inline\">\\omega</span>. What is the magnitude of the spin torque?</p>",
    "choices": [
-    "<i>Pω</i>.",
-    "<i>P/</i>ℏ.",
-    "<i>P/ω</i>.",
-    "Zero because energy absorption cannot transfer angular momentum."
-   ]
+    "<span class=\"fl-inline\">P\\omega</span>",
+    "<span class=\"fl-inline\">P/\\hbar</span>",
+    "<span class=\"fl-inline\">P/\\omega</span>",
+    "<span class=\"fl-inline\">P/(2\\omega)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>The relative phase is randomized between trials. What does the ensemble become?</p>",
+   "prompt": "<p>An equal-amplitude superposition of opposite photon helicities has its relative phase randomized uniformly over trials. What is the resulting ensemble?</p>",
    "choices": [
-    "The same pure linear state.",
-    "A longitudinal photon.",
-    "A state of definite nonzero mean helicity.",
-    "An incoherent helicity mixture with no fixed linear polarization."
-   ]
+    "The same pure linear polarization on every trial.",
+    "A pure state of helicity zero.",
+    "A circularly polarized ensemble of nonzero mean helicity.",
+    "An incoherent equal mixture with no preferred linear axis."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A hypothetical massive spin-one particle is considered at rest. How many spin projections can it have?</p>",
+   "prompt": "<p>How many spin projections can a massive spin-one particle have along a chosen axis in its rest frame?</p>",
    "choices": [
-    "Only two for every spin-one particle.",
-    "One after normalization.",
-    "Infinitely many continuous projections.",
-    "Three: <i>m=+1,0,-1</i>."
-   ]
+    "Two",
+    "One",
+    "Infinitely many",
+    "Three"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>A beam is an equal incoherent mixture of helicities. What mean torque is expected on an ideal absorber?</p>",
+   "prompt": "<p>An ideal target absorbs a plane-wave beam with equal incoherent populations of the two helicities. What happens to the mean spin torque?</p>",
    "choices": [
-    "Torque <i>P/ω</i> of one fixed sign.",
-    "Zero mean torque, with photon-to-photon angular-momentum fluctuations.",
-    "A forbidden deterministic half torque.",
-    "No energy absorption."
-   ]
+    "It equals <span class=\"fl-inline\">P/\\omega</span> with one sign.",
+    "It vanishes, though individual photon transfers can fluctuate.",
+    "It equals <span class=\"fl-inline\">P/(2\\omega)</span>.",
+    "It vanishes because no energy is absorbed."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>A spin analyzer projects both final components onto one common axis. Can interference become relevant?</p>",
+   "prompt": "<p>When proton spin amplitudes remain coherent, can selecting one outcome of a rotated spin analyzer reveal interference?</p>",
    "choices": [
-    "No, orthogonal bases can never be recombined.",
-    "Yes, if the selected final record receives coherent amplitudes from both components.",
-    "Only if parity is exact.",
-    "Interference requires energy nonconservation."
-   ]
+    "No. Orthogonal components cannot contribute to a common projection.",
+    "Yes, if both amplitudes reach that selected final record.",
+    "Only if the decay interaction conserves parity.",
+    "Only if the two amplitudes have unequal total energies."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
