@@ -144,34 +144,40 @@ Feynman.add('1-39', 'lessons', [
     "body": ""
    },
    {
-    "body": "<p><b>Repair.</b> Pressure is normal momentum flux; isotropic nonrelativistic gases produce the two-thirds relation only after averaging. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 1: Pressure is molecular energy density with no angular factor in every situation.",
-    "kind": "alert"
+    "body": "<p>A nonrelativistic ideal gas and an isotropic photon gas each contain <span class=\"fl-inline\">90\\,\\mathrm{J/m^3}</span> of translational or radiant energy. Do they produce the same pressure?</p>",
+    "heading": "Pressure and energy density",
+    "kind": "check",
+    "answer": "<p>No. In an isotropic distribution the pressure involves one third of <span class=\"fl-inline\">\\mathbf p\\cdot\\mathbf v</span> per unit volume. This dot product is <span class=\"fl-inline\">2K</span> for a slow molecule and <span class=\"fl-inline\">E</span> for a photon. The gas gives <span class=\"fl-inline\">60\\,\\mathrm{Pa}</span> and the radiation gives <span class=\"fl-inline\">30\\,\\mathrm{Pa}</span>.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Opposite signed velocities cancel in the mean but squared normal speeds remain positive. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 2: Zero mean velocity means zero pressure.",
-    "kind": "alert"
+    "body": "<p>A sealed gas has zero average velocity in its container. Would an internal pressure gauge read zero? Consider a toy gas in which half the molecules have <span class=\"fl-inline\">v_x=u</span> and half have <span class=\"fl-inline\">v_x=-u</span>.</p>",
+    "heading": "A motionless gas",
+    "kind": "check",
+    "answer": "<p>The signed velocities sum to zero, but the momentum transfers to either wall add. In the toy gas <span class=\"fl-inline\">\\langle v_x^2\\rangle=u^2</span>, giving normal pressure <span class=\"fl-inline\">P_x=nmu^2</span>. Zero bulk motion allows a positive pressure.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> The mean summarizes a broad, changing distribution. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 3: Every molecule has the mean kinetic energy.",
-    "kind": "alert"
+    "body": "<p>Two molecules have kinetic energies <span class=\"fl-inline\">kT</span> and <span class=\"fl-inline\">2kT</span>. Their average is <span class=\"fl-inline\">3kT/2</span>. Would a third molecule drawn from an equilibrium gas necessarily have that mean energy?</p>",
+    "heading": "Interpreting a mean energy",
+    "kind": "check",
+    "answer": "<p>No. The first two molecules already demonstrate that different values can have the same average as the ensemble. In equilibrium the energy distribution remains steady while collisions redistribute energy between individuals. Many samples are needed to estimate the mean reliably.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> It means no heat crosses the boundary; compression can raise temperature. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 4: Adiabatic means constant temperature.",
-    "kind": "alert"
+    "body": "<p>An insulated piston compresses a monatomic ideal gas slowly to one eighth of its initial volume. A student expects its temperature to stay fixed because no heat enters. What is the final temperature in terms of the initial one?</p>",
+    "heading": "An insulated cylinder",
+    "kind": "check",
+    "answer": "<p>In a reversible adiabatic compression the work supplies energy. Use <span class=\"fl-inline\">TV^{\\gamma-1}=\\text{constant}</span> with <span class=\"fl-inline\">\\gamma=5/3</span>.</p><span class=\"fl-display\">\\frac{T_2}{T_1}=8^{2/3}=4.</span><p>To keep the same temperature during that compression, the gas would have to release the supplied work as heat.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> It depends on whether work by or on the gas is defined; with work on the gas, <i>-P dV&gt;0</i> during compression. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 5: The sign of compression work is automatically positive.",
-    "kind": "alert"
+    "body": "<p>A piston compresses a gas against a constant external pressure of <span class=\"fl-inline\">100\\,\\mathrm{kPa}</span> through a volume decrease of <span class=\"fl-inline\">2.0\\,\\mathrm L</span>. One student reports <span class=\"fl-inline\">+200\\,\\mathrm J</span> and another reports <span class=\"fl-inline\">-200\\,\\mathrm J</span>. Can both results be consistent?</p>",
+    "heading": "Choosing the work convention",
+    "kind": "check",
+    "answer": "<p>Yes. Here <span class=\"fl-inline\">\\Delta V=-2.0\\times10^{-3}\\,\\mathrm{m^3}</span>. The work by the gas is <span class=\"fl-inline\">P_{\\rm ext}\\Delta V=-200\\,\\mathrm J</span>, and the work on the gas is <span class=\"fl-inline\">+200\\,\\mathrm J</span>. The first law gives the same energy change with either convention.</p><span class=\"fl-display\">\\Delta U=Q-W_{\\rm by}=Q+W_{\\rm on}.</span>"
    },
    {
-    "body": "<p><b>Repair.</b> Their angular distributions and boundary momentum changes differ. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 6: A photon gas and directed beam share one pressure formula.",
-    "kind": "alert"
+    "body": "<p>A beam of energy density <span class=\"fl-inline\">u</span> strikes a wall normally. Compare the pressure on a perfect absorber, the pressure on a perfect mirror and the pressure due to an isotropic photon gas of energy density <span class=\"fl-inline\">u</span>.</p>",
+    "heading": "Directed light and a cavity",
+    "kind": "check",
+    "answer": "<p>The incident beam delivers energy <span class=\"fl-inline\">uc</span> per area per second. An absorber takes the momentum <span class=\"fl-inline\">E/c</span> of each photon, giving pressure <span class=\"fl-inline\">u</span>. A mirror reverses the momentum and gets twice the impulse, giving <span class=\"fl-inline\">2u</span>. In an isotropic cavity the directional average of <span class=\"fl-inline\">\\cos^2\\theta</span> gives pressure <span class=\"fl-inline\">u/3</span>. The specified beam density refers to the incident beam alone.</p>"
    },
    {
     "body": "<p><b>Repair.</b> It means equal mean translational energy, so heavier molecules move more slowly on average. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
