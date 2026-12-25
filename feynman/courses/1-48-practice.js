@@ -604,25 +604,29 @@ Feynman.add('1-48', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Two-wave identity and beat interpretation",
-   "prompt": "<p>Two equal signals are <i>y<sub>1</sub>=Acosω<sub>1</sub>t</i> and <i>y<sub>2</sub>=Acosω<sub>2</sub>t</i>, with <i>ω<sub>1</sub></i> close to <i>ω<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Derive a product form for <i>y<sub>1</sub>+y<sub>2</sub></i>.</p><p><b>(b) (3 points)</b> Identify the rapid angular frequency and the signed-envelope angular frequency.</p><p><b>(c) (3 points)</b> Derive the observed beat frequency in hertz and explain the factor of two.</p><p><b>(d) (3 points)</b> Evaluate the equal-frequency limit and interpret it physically.</p>"
+   "prompt": "<p>Two signals of equal amplitude are <span class=\"fl-inline\">y_1=A\\cos(\\omega_1t)</span> and <span class=\"fl-inline\">y_2=A\\cos(\\omega_2t)</span>, with <span class=\"fl-inline\">\\omega_1</span> close to <span class=\"fl-inline\">\\omega_2</span>.</p><p><b>(a) (3 points)</b> Derive a product form for <i>y<sub>1</sub>+y<sub>2</sub></i>.</p><p><b>(b) (3 points)</b> Identify the rapid angular frequency and the signed-envelope angular frequency.</p><p><b>(c) (3 points)</b> Derive the observed beat frequency in hertz and explain the factor of two.</p><p><b>(d) (3 points)</b> Evaluate the equal-frequency limit and interpret it physically.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Beat tuning experiment",
-   "prompt": "<p>A nominal <i>512.0 Hz</i> reference and an unknown string produce <i>6.0</i> beats per second. Increasing string tension makes the beat rate first fall to zero and then rise.</p><p><b>(a) (3 points)</b> List the two possible initial string frequencies from beat data alone.</p><p><b>(b) (3 points)</b> Use the tension change to select the initial frequency.</p><p><b>(c) (3 points)</b> If <i>24</i> beat intervals are timed in <i>4.10 s</i>, calculate the measured beat rate and comment on consistency.</p><p><b>(d) (3 points)</b> Design two controls that distinguish temporal beats from room standing-wave effects.</p>"
+   "prompt": "<p>A nominal <i>512.0 Hz</i> reference and an unknown string produce <i>6.0</i> beats per second. Increasing string tension makes the beat rate first fall to zero and then rise.</p><p><b>(a) (3 points)</b> List the two possible initial string frequencies from beat data alone.</p><p><b>(b) (3 points)</b> Use the tension change to select the initial frequency.</p><p><b>(c) (3 points)</b> If <i>24</i> beat intervals are timed in <i>4.10 s</i>, calculate the measured beat rate and comment on consistency.</p><p><b>(d) (3 points)</b> Design two controls that distinguish temporal beats from room standing-wave effects.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Unequal amplitudes and visibility",
-   "prompt": "<p>Two coherent analytic amplitudes have magnitudes <i>A<sub>1</sub>=4A</i> and <i>A<sub>2</sub>=3A</i>. Intensity is <i>C|z|<sup>2</sup></i>.</p><p><b>(a) (3 points)</b> Derive the time-dependent intensity in terms of relative phase <i>ΔΦ</i>.</p><p><b>(b) (3 points)</b> Find <i>I<sub>max</sub></i>, <i>I<sub>min</sub></i>, and their ratio.</p><p><b>(c) (3 points)</b> Calculate visibility <i>V</i>.</p><p><b>(d) (3 points)</b> Explain what changes if relative phase randomizes faster than the detector integration time.</p>"
+   "prompt": "<p>Two coherent analytic amplitudes have magnitudes <span class=\"fl-inline\">A_1=4A</span> and <span class=\"fl-inline\">A_2=3A</span>, with <span class=\"fl-inline\">A&gt;0</span>. The detector measures <span class=\"fl-inline\">I=C|z|^2</span> for their complex sum <span class=\"fl-inline\">z</span> and constant <span class=\"fl-inline\">C&gt;0</span>.</p><p><b>(a) (3 points)</b> Derive the time-dependent intensity in terms of relative phase <i>ΔΦ</i>.</p><p><b>(b) (3 points)</b> Find <i>I<sub>max</sub></i>, <i>I<sub>min</sub></i>, and their ratio.</p><p><b>(c) (3 points)</b> Calculate visibility <i>V</i>.</p><p><b>(d) (3 points)</b> Explain what changes if relative phase randomizes faster than the detector integration time.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Detector bandwidth and coherence",
-   "prompt": "<p>A coherent receiver observes a <i>30 kHz</i> carrier with a <i>15 Hz</i> beat. Its output is averaged over a selectable time <i>τ</i>.</p><p><b>(a) (3 points)</b> Estimate a useful range for <i>τ</i> that suppresses carrier ripple but resolves the beat.</p><p><b>(b) (3 points)</b> Choose one practical value and quantify carrier cycles and beat fraction in the window.</p><p><b>(c) (3 points)</b> Predict the output if <i>τ=1.0 s</i>.</p><p><b>(d) (3 points)</b> Name three non-frequency conditions required for a stable high-contrast measured beat.</p>"
+   "prompt": "<p>A square-law detector observes two overlapping tones centered on <span class=\"fl-inline\">30\\,\\mathrm{kHz}</span> with a beat frequency of <span class=\"fl-inline\">15\\,\\mathrm{Hz}</span>. It averages the squared signal over a rectangular time window of length <span class=\"fl-inline\">\\tau</span>.</p><p><b>(a) (3 points)</b> Estimate a useful range for <i>τ</i> that suppresses carrier ripple but resolves the beat.</p><p><b>(b) (3 points)</b> Choose one practical value and quantify carrier cycles and beat fraction in the window.</p><p><b>(c) (3 points)</b> Predict the output if <i>τ=1.0 s</i>.</p><p><b>(d) (3 points)</b> Name three non-frequency conditions required for a stable high-contrast measured beat.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
