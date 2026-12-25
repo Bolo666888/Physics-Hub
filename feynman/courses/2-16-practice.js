@@ -525,18 +525,20 @@ Feynman.add('2-16', 'practice', {
     "Percentages stop being dimensionless at high power.",
     "High-power devices have zero temperature rise.",
     "Energy conservation fails above a threshold."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>For fixed transmitted power and line resistance, line loss varies with voltage as what?</p>",
+   "prompt": "<p>In a single-phase AC line with unity power factor, fixed transmitted real power and fixed line resistance, how does resistive line loss scale with rms voltage <span class=\"fl-inline\">V</span>?</p>",
    "choices": [
-    "<i>V<sup>2</sup></i>",
+    "<span class=\"fl-inline\">V^2</span>",
     "It is independent of voltage.",
-    "<i>1/V</i>",
-    "<i>1/V<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">1/V</span>",
+    "<span class=\"fl-inline\">1/V^2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
@@ -547,18 +549,20 @@ Feynman.add('2-16', 'practice', {
     "They convert ac frequency to any value automatically.",
     "They make every line resistance zero.",
     "They efficiently change voltage so current and line loss can be controlled."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>What ideal hydraulic power is available from water density <i>ρ</i>, flow rate <i>Q</i>, head <i>H</i>, and gravity <i>g</i>?</p>",
+   "prompt": "<p>What ideal hydraulic power is available for water density <span class=\"fl-inline\">\\rho</span>, volume flow rate <span class=\"fl-inline\">Q</span>, head <span class=\"fl-inline\">H</span> and gravitational acceleration <span class=\"fl-inline\">g</span>?</p>",
    "choices": [
-    "<i>ρ gH/Q</i>",
-    "<i>ρ gQH</i>",
-    "<i>gQ/H</i>",
-    "<i>ρ Q/(gH)</i>"
-   ]
+    "<span class=\"fl-inline\">\\rho gH/Q</span>",
+    "<span class=\"fl-inline\">\\rho gQH</span>",
+    "<span class=\"fl-inline\">gQ/H</span>",
+    "<span class=\"fl-inline\">\\rho Q/(gH)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-48",
@@ -569,7 +573,8 @@ Feynman.add('2-16', 'practice', {
     "Lorentz magnetic force on moving charge.",
     "Faraday's relation between emf and changing flux.",
     "Conservation of energy."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
@@ -580,7 +585,8 @@ Feynman.add('2-16', 'practice', {
     "Check orientation, flux change, circuit response, and complete energy balance.",
     "Ignore losses because they are engineering details.",
     "Use only the magnetic field magnitude at one instant."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-50",
@@ -591,7 +597,8 @@ Feynman.add('2-16', 'practice', {
     "Efficiency matters only for small devices.",
     "A small set of laws supports many devices, but practical performance requires extensive design.",
     "Once Faraday's law is known, every optimal machine dimension follows uniquely."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",

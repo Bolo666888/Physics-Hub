@@ -432,71 +432,71 @@ Feynman.add('2-16', 'answers', {
  "MCQ-44": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Percentage must be combined with absolute scale and cooling capacity.</p>",
+  "why": "<p>Multiply the fractional loss by the input power. At an input of <span class=\"fl-inline\">500\\,\\mathrm{MW}</span>, a loss of only one percent gives</p><span class=\"fl-display\">P_{\\rm loss}=0.01(500\\,\\mathrm{MW})=5\\,\\mathrm{MW}.</span><p>If dissipated thermally, this adds <span class=\"fl-inline\">5\\,\\mathrm{MJ}</span> of heat each second. A high efficiency can still require substantial heat removal.</p>",
   "other": {
-   "B": "<p>They remain dimensionless; the absolute loss grows. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Large losses make thermal design more demanding. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Conservation remains valid. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>They remain dimensionless; the absolute loss grows.</p>",
+   "C": "<p>Large losses make thermal design more demanding.</p>",
+   "D": "<p>Conservation remains valid.</p>"
   }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Current is <i>P/V</i>, so <i>I<sup>2</sup>R=P<sup>2</sup>R/V<sup>2</sup></i>.</p>",
+  "why": "<p>At fixed transmitted power <span class=\"fl-inline\">P</span> in the stated model, <span class=\"fl-inline\">I=P/V</span>. The line resistance carries that same current, so</p><span class=\"fl-display\">P_{\\rm loss}=I^2R=\\frac{P^2R}{V^2}.</span><p>Raising the transmission voltage by a factor of ten reduces the current tenfold and the loss a hundredfold.</p>",
   "other": {
-   "A": "<p>That would be the loss only if current grew with voltage through a fixed resistance load rather than fixed transmitted power. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>Voltage choice changes current at fixed power. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>The current reduction is squared in resistive heating. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>That would be the loss only if current grew with voltage through a fixed resistance load rather than fixed transmitted power.</p>",
+   "B": "<p>Voltage choice changes current at fixed power.</p>",
+   "C": "<p>The current reduction is squared in resistive heating.</p>"
   }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Generation, long-distance transmission, and end use favor different voltage levels.</p>",
+  "why": "<p>The turns ratio changes the voltage at the supply frequency. Stepping up the voltage permits a smaller current for the same power, reducing <span class=\"fl-inline\">I^2R</span> loss on the long line. A second transformer can deliver the voltage required by the receiving equipment.</p>",
   "other": {
-   "A": "<p>They conserve power ideally and lose some in reality. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>An ordinary transformer preserves supply frequency. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Resistance remains; lower current reduces its loss. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>They conserve power ideally and lose some in reality.</p>",
+   "B": "<p>An ordinary transformer preserves supply frequency.</p>",
+   "C": "<p>Resistance remains; lower current reduces its loss.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Mass flow is <i>ρ Q</i> and gravitational energy per mass is <i>gH</i>.</p>",
+  "why": "<p>The volume passing each second is <span class=\"fl-inline\">Q</span>, so the mass flow rate is <span class=\"fl-inline\">\\dot m=\\rho Q</span>. Each kilogram descending through head <span class=\"fl-inline\">H</span> releases gravitational energy <span class=\"fl-inline\">gH</span>. Their product is the available power,</p><span class=\"fl-display\">P_{\\rm hyd}=\\dot m gH=\\rho gQH.</span><p>A turbine and generator with combined efficiency <span class=\"fl-inline\">\\eta</span> deliver <span class=\"fl-inline\">\\eta P_{\\rm hyd}</span> as useful electrical output.</p>",
   "other": {
-   "A": "<p>More flow should increase, not reduce, available power. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>This omits density and has wrong dimensions. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>The dimensions and trends are wrong. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>More flow should increase, not reduce, available power.</p>",
+   "C": "<p>This omits density and has wrong dimensions.</p>",
+   "D": "<p>The dimensions and trends are wrong.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 25,
-  "why": "<p>The laws set interactions; these choices make a safe efficient machine.</p>",
+  "why": "<p>Faraday's law relates flux change to emf for any candidate machine. The designer must still choose a core geometry, manage induced currents with laminations, provide insulation and remove losses as heat. The operating requirements determine these choices.</p>",
   "other": {
-   "B": "<p>That is a fundamental force law. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>That is a fundamental electromagnetic relation. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>That is a general physical principle. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>That is a fundamental force law.</p>",
+   "C": "<p>That is a fundamental electromagnetic relation.</p>",
+   "D": "<p>That is a general physical principle.</p>"
   }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Together these checks test direction, magnitude, and physical feasibility.</p>",
+  "why": "<p>Choose a positive traversal and its matching normal, then compute <span class=\"fl-inline\">\\mathcal E=-d\\lambda/dt</span>. Use the actual circuit to predict current and reaction force. Finally compare the input with useful output, losses and changes of stored energy over the same interval.</p>",
   "other": {
-   "A": "<p>A sign is meaningless without orientation and a defined derivative. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Losses determine temperature, efficiency, and often viability. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Induction depends on change, geometry, circuit, and time. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>A sign is meaningless without orientation and a defined derivative.</p>",
+   "C": "<p>Losses determine temperature, efficiency, and often viability.</p>",
+   "D": "<p>Induction depends on change, geometry, circuit, and time.</p>"
   }
  },
  "MCQ-50": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Materials, geometry, control, protection, thermal management, and economics bridge principle to application.</p>",
+  "why": "<p>The same flux rule explains induction in generators and transformers. Two machines with identical ideal voltage ratios can still have different resistance, leakage flux, operating temperatures and costs. Predicting performance requires the geometry, materials, controls and load in addition to the basic laws.</p>",
   "other": {
-   "A": "<p>It applies established forces through detailed design. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>Large power makes even small fractional loss important. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Design requires constraints and tradeoffs absent from the law alone. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>It applies established forces through detailed design.</p>",
+   "B": "<p>Large power makes even small fractional loss important.</p>",
+   "D": "<p>Design requires constraints and tradeoffs absent from the law alone.</p>"
   }
  },
  "FRQ-01": {
