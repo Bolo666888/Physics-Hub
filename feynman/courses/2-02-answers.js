@@ -182,47 +182,92 @@ Feynman.add('2-02', 'answers', {
  "MCQ-19": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Pair the two faces perpendicular to each Cartesian axis. Their difference measures the corresponding component derivative. Dividing total outward flux by the box volume and shrinking the box gives</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf v=\\partial_x v_x+\\partial_y v_y+\\partial_z v_z.</span><p>A positive value signals local expansion.</p>"
+  "why": "<p>Pair the two faces perpendicular to each Cartesian axis. Their difference measures the corresponding component derivative. Dividing total outward flux by the box volume and shrinking the box gives</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf v=\\partial_x v_x+\\partial_y v_y+\\partial_z v_z.</span><p>A positive value signals local expansion.</p>",
+  "other": {
+   "A": "<p>A constant flow can have a large mean speed and zero net flux through the box. A speed average also has the wrong dimensions.</p>",
+   "B": "<p>This loop measurement approaches one component of curl, which tests local circulation.</p>",
+   "C": "<p>For a smooth source the leading net flux scales with volume. Dividing by area leaves a length factor that tends to zero.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Heat flux has units of watts per square meter. Its divergence measures net outward thermal power per cubic meter. The gradient of the flux magnitude would be a vector and could miss a change of direction that gives unequal inflow and outflow.</p>"
+  "why": "<p>Heat flux has units of watts per square meter. Its divergence measures net outward thermal power per cubic meter. The gradient of the flux magnitude would be a vector and could miss a change of direction that gives unequal inflow and outflow.</p>",
+  "other": {
+   "A": "<p>This describes <span class=\"fl-inline\">\\nabla|\\mathbf h|</span>. It measures how a magnitude varies in space, while divergence returns a single signed number.</p>",
+   "C": "<p>The direction of heat transport belongs to <span class=\"fl-inline\">\\mathbf h</span> itself. Uniform transport in that direction can have zero divergence.</p>",
+   "D": "<p>Summing absolute fluxes counts inflow and outflow alike. Divergence can be negative where more heat enters than leaves.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 16,
-  "why": "<p>For a uniform velocity the same volume per second enters and leaves opposite faces. The signed flux through the whole box is zero. Dividing by any box volume still gives zero, even though the speed at each point is nonzero.</p>"
+  "why": "<p>For a uniform velocity the same volume per second enters and leaves opposite faces. The signed flux through the whole box is zero. Dividing by any box volume still gives zero, even though the speed at each point is nonzero.</p>",
+  "other": {
+   "A": "<p>Set the velocity everywhere to <span class=\"fl-inline\">(1,0,0)</span> in suitable units. It has nonzero speed and all component derivatives vanish.</p>",
+   "B": "<p>Two opposite faces perpendicular to a uniform stream have nonzero fluxes of equal magnitude and opposite sign.</p>",
+   "D": "<p>A stream can pass straight across the box. The only requirement on the closed-surface integral is cancellation of inward and outward contributions.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Take <span class=\"fl-inline\">\\mathbf v=(-\\omega y,\\omega x,0)</span>. Both nonzero components depend on the other coordinate. Thus <span class=\"fl-inline\">\\partial_xv_x=\\partial_yv_y=0</span> and the divergence vanishes. A parcel can rotate while preserving its volume.</p>"
+  "why": "<p>Take <span class=\"fl-inline\">\\mathbf v=(-\\omega y,\\omega x,0)</span>. Both nonzero components depend on the other coordinate. Thus <span class=\"fl-inline\">\\partial_xv_x=\\partial_yv_y=0</span> and the divergence vanishes. A parcel can rotate while preserving its volume.</p>",
+  "other": {
+   "A": "<p>The two diagonal derivatives are both <span class=\"fl-inline\">\\omega</span>, giving divergence <span class=\"fl-inline\">2\\omega</span>. This field expands radially in the plane.</p>",
+   "B": "<p>The <span class=\"fl-inline\">x</span> derivative of <span class=\"fl-inline\">v_x</span> alone contributes <span class=\"fl-inline\">\\omega</span>. The field stretches the flow along <span class=\"fl-inline\">x</span>.</p>",
+   "C": "<p>The <span class=\"fl-inline\">y</span> derivative of <span class=\"fl-inline\">v_y</span> is <span class=\"fl-inline\">-\\omega</span>. This field compresses the flow along <span class=\"fl-inline\">y</span>.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 18,
-  "why": "<p>On a small planar loop the circulation is approximately the normal component of curl times area. A tiny paddle wheel responds to this local rotation. For rigid rotation the angular velocity about its axle equals one half the corresponding curl component.</p>"
+  "why": "<p>On a small planar loop the circulation is approximately the normal component of curl times area. A tiny paddle wheel responds to this local rotation. For rigid rotation the angular velocity about its axle equals one half the corresponding curl component.</p>",
+  "other": {
+   "A": "<p>A uniform stream can carry a wheel along without making opposite blades rotate around its center.</p>",
+   "B": "<p>Net outward flux per volume measures divergence. A uniform radial expansion can have positive divergence and no local spin.</p>",
+   "C": "<p>Variation of speed along the axle leaves out how transverse velocity changes around the rim.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Choose a unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span> and traverse the boundary by the right-hand rule. In the limit of a shrinking planar loop,</p><span class=\"fl-display\">\\frac{\\oint\\mathbf v\\cdot d\\boldsymbol\\ell}{\\text{area}}\\to(\\nabla\\times\\mathbf v)\\cdot\\hat{\\mathbf n}.</span><p>Using three independent normals reveals three components. A scalar source strength would instead describe divergence.</p>"
+  "why": "<p>Choose a unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span> and traverse the boundary by the right-hand rule. In the limit of a shrinking planar loop,</p><span class=\"fl-display\">\\frac{\\oint\\mathbf v\\cdot d\\boldsymbol\\ell}{\\text{area}}\\to(\\nabla\\times\\mathbf v)\\cdot\\hat{\\mathbf n}.</span><p>Using three independent normals reveals three components. A scalar source strength would instead describe divergence.</p>",
+  "other": {
+   "A": "<p>Divergence comes from flux through a closed surface divided by the enclosed volume. This experiment samples a closed curve.</p>",
+   "B": "<p>Adding a uniform velocity changes the speed at the center without changing the circulation around the loop.</p>",
+   "C": "<p>Tilt the loop until its normal is perpendicular to the curl. The measured circulation per area then tends to zero even with nonzero curl.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Curl the fingers of your right hand counterclockwise as seen from <span class=\"fl-inline\">+z</span>. Your thumb points toward <span class=\"fl-inline\">+z</span>. With that normal, positive limiting circulation per area gives a positive <span class=\"fl-inline\">z</span> component of curl. The other components need separate measurements.</p>"
+  "why": "<p>Curl the fingers of your right hand counterclockwise as seen from <span class=\"fl-inline\">+z</span>. Your thumb points toward <span class=\"fl-inline\">+z</span>. With that normal, positive limiting circulation per area gives a positive <span class=\"fl-inline\">z</span> component of curl. The other components need separate measurements.</p>",
+  "other": {
+   "A": "<p>To select the <span class=\"fl-inline\">x</span> component, the loop would need a normal along <span class=\"fl-inline\">x</span>, as for a loop in the <span class=\"fl-inline\">yz</span> plane.</p>",
+   "B": "<p>A negative <span class=\"fl-inline\">z</span> component would give negative circulation for the specified counterclockwise sense.</p>",
+   "D": "<p>The normal of an <span class=\"fl-inline\">xy</span> loop has no <span class=\"fl-inline\">y</span> component. Either sign of the <span class=\"fl-inline\">y</span> component of curl is compatible with this measurement.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Moving the observer to the opposite side changes what the same path looks like. Both the directed line elements and the original normal remain fixed, so the integral is unchanged. Reversing the actual traversal would negate it.</p>"
+  "why": "<p>Moving the observer to the opposite side changes what the same path looks like. Both the directed line elements and the original normal remain fixed, so the integral is unchanged. Reversing the actual traversal would negate it.</p>",
+  "other": {
+   "A": "<p>Looking from the other side reverses the apparent winding sense, but it changes no integration step.</p>",
+   "B": "<p>The winding looks clockwise. The line integral would change sign only if the direction of traversal were also reversed.</p>",
+   "C": "<p>The integral stays fixed, but the second observer sees the arrows wind in the opposite sense.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Choose the rotation axis along <span class=\"fl-inline\">z</span>. The velocity components are <span class=\"fl-inline\">v_x=-\\Omega y</span> and <span class=\"fl-inline\">v_y=\\Omega x</span>. Matching partial derivatives give zero divergence. The cross derivatives give <span class=\"fl-inline\">\\partial_xv_y-\\partial_yv_x=\\Omega-(-\\Omega)=2\\Omega</span>, with curl along the rotation axis.</p>"
+  "why": "<p>Choose the rotation axis along <span class=\"fl-inline\">z</span>. The velocity components are <span class=\"fl-inline\">v_x=-\\Omega y</span> and <span class=\"fl-inline\">v_y=\\Omega x</span>. Matching partial derivatives give zero divergence. The cross derivatives give <span class=\"fl-inline\">\\partial_xv_y-\\partial_yv_x=\\Omega-(-\\Omega)=2\\Omega</span>, with curl along the rotation axis.</p>",
+  "other": {
+   "A": "<p>The local angular velocity is half the curl. Both transverse derivatives contribute to the curl of a rigid rotation.</p>",
+   "B": "<p>Rigid rotation preserves volume, so its divergence vanishes. Its velocity circulates around the axis, giving a nonzero curl for nonzero rotation.</p>",
+   "D": "<p>Zero divergence describes volume preservation. A circle of radius <span class=\"fl-inline\">r</span> normal to a nonzero rotation has circulation <span class=\"fl-inline\">2\\pi r^2|\\boldsymbol\\Omega|</span> in the positive sense.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "A",

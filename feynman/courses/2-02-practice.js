@@ -303,7 +303,7 @@ Feynman.add('2-02', 'practice', {
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>A path is drawn counterclockwise when viewed along its normal toward the page. Another observer looks from the other side. What happens if the arrows on the path stay fixed?</p>",
+   "prompt": "<p>A loop has arrows that appear counterclockwise to an observer facing the page. Another observer views the same arrows from behind the page. What happens to the apparent sense and to the line integral along the arrows?</p>",
    "choices": [
     "It appears counterclockwise and the integral changes sign.",
     "It appears clockwise and the integral changes sign.",
