@@ -212,7 +212,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 11,
-  "why": "<p><i>R=mN=10,000</i>, so <i>Δλ=600/10,000=0.060 nm</i>.</p><p><b>Diagnostic note.</b> The result is one ten-thousandth of the central wavelength.</p>",
+  "why": "<p>For a uniformly illuminated ideal grating the Rayleigh resolving power is the product of order magnitude and illuminated groove count.</p><span class=\"fl-display\">\\frac{\\lambda}{\\Delta\\lambda}=|m|N=2(5000)=10{,}000.</span><p>Thus <span class=\"fl-inline\">\\Delta\\lambda=600\\ \\mathrm{nm}/10{,}000=0.060\\ \\mathrm{nm}</span>. Illuminating twice as many lines at the same order would halve this ideal separation.</p>",
   "other": {
    "A": "<p>It corresponds to resolving power only <i>1000</i>.</p>",
    "B": "<p>It misses the second-order improvement by a factor of two.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The first zero of <i>J<sub>1</sub></i> gives <i>θ<sub>1</sub>≈1.22λ/D</i> at small angle.</p><p><b>Diagnostic note.</b> Other aperture shapes have different coefficients and sidelobes but similar <i>λ/D</i> scaling.</p>",
+  "why": "<p>For a clear circular pupil the far-field amplitude is proportional to <span class=\"fl-inline\">2J_1(u)/u</span>, with <span class=\"fl-inline\">u=\\pi D\\sin\\theta/\\lambda</span>. The first positive zero of <span class=\"fl-inline\">J_1</span> is near <span class=\"fl-inline\">3.832</span>, giving</p><span class=\"fl-display\">\\sin\\theta_1\\approx\\frac{3.832}{\\pi}\\frac{\\lambda}{D}.</span><p>At small angles <span class=\"fl-inline\">\\theta_1\\approx1.22\\lambda/D</span> radians. The coefficient comes from the circular geometry and changes for other pupil shapes.</p>",
   "other": {
    "A": "<p>This coefficient does not match the first zero of a circular-aperture transform.</p>",
    "B": "<p>It has length units rather than angle.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 13,
-  "why": "<p>For the elementary real-index electric-field coefficient, reflection toward higher index changes sign, equivalent to <i>π</i> phase.</p><p><b>Diagnostic note.</b> Count relative reflection reversals together with propagation phase in every film problem.</p>",
+  "why": "<p>At normal incidence between transparent nonmagnetic media, the reflected electric field referred to the same transverse axis has amplitude coefficient</p><span class=\"fl-display\">r=\\frac{n_1-n_2}{n_1+n_2}.</span><p>For <span class=\"fl-inline\">n_2&gt;n_1</span> this is negative, which adds <span class=\"fl-inline\">\\pi</span> to the reflected field phase. A film calculation must compare the two reflection phases as well as the extra propagation phase.</p>",
   "other": {
    "B": "<p>Boundary index ordering can create a relative phase reversal.</p>",
    "C": "<p>A stationary passive boundary preserves temporal frequency.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 13,
-  "why": "<p>One reversal gives <i>2nt=λ/2</i>, so <i>t=600/[4(1.50)]=100 nm</i>.</p><p><b>Diagnostic note.</b> The phrase \"surrounded by air\" establishes one reversal at the first interface and none at the second.</p>",
+  "why": "<p>The air-to-film reflection reverses the field sign, while the film-to-air reflection does not. At normal incidence the extra round trip must supply another <span class=\"fl-inline\">\\pi</span> for the two reflected fields to align at the first maximum.</p><span class=\"fl-display\">2nt=\\lambda/2,\\qquad t=\\frac{\\lambda}{4n}.</span><p>With <span class=\"fl-inline\">\\lambda=600\\ \\mathrm{nm}</span> and <span class=\"fl-inline\">n=1.50</span>, the thickness is <span class=\"fl-inline\">100\\ \\mathrm{nm}</span>.</p>",
   "other": {
    "A": "<p>This is half the first constructive thickness.</p>",
    "B": "<p>It corresponds to <i>λ/(2n)</i>, a destructive condition with one reversal.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Extra path between reflections from adjacent planes is <i>2dsinθ</i>, set equal to <i>mλ</i>.</p><p><b>Diagnostic note.</b> Bragg <i>θ</i> is measured from the planes; many instruments report scattering angle <i>2θ</i>.</p>",
+  "why": "<p>A ray scattered from the next deeper lattice plane travels an extra <span class=\"fl-inline\">d\\sin\\theta</span> on the incoming leg and the same extra distance on the outgoing leg. Constructive interference requires</p><span class=\"fl-display\">2d\\sin\\theta=m\\lambda.</span><p>Here <span class=\"fl-inline\">\\theta</span> is measured from the lattice planes. The angle between the incident and scattered beams is <span class=\"fl-inline\">2\\theta</span>.</p>",
   "other": {
    "A": "<p>It uses the wrong trigonometric projection and order placement.</p>",
    "B": "<p><i>N</i> belongs to a finite grating width, not a crystal plane spacing condition.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 15,
-  "why": "<p><i>|E<sub>free</sub>/2|<sup>2</sup>=I<sub>free</sub>/4</i>.</p><p><b>Diagnostic note.</b> The one-quarter result is for an ideal coherent half-plane exactly at the geometric edge.</p>",
+  "why": "<p>For a coherent field at the ideal straight edge the available half-plane contributes half the unobstructed complex amplitude. Square the amplitude ratio to obtain the intensity ratio.</p><span class=\"fl-display\">\\frac{I_{\\rm edge}}{I_{\\rm free}}=\\left|\\frac12\\right|^2=\\frac14.</span><p>This result applies exactly on the geometrical shadow boundary. Moving the detector changes the phasor sum and the ratio.</p>",
   "other": {
    "A": "<p>This linearly maps amplitude to intensity.</p>",
    "B": "<p>Blocking cannot double intensity by the stated half-amplitude condition.</p>",

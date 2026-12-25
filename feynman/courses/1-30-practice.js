@@ -246,7 +246,8 @@ Feynman.add('1-30', 'practice', {
     "<i>0.12 nm</i>",
     "<i>0.030 nm</i>",
     "<i>0.060 nm</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
@@ -273,13 +274,14 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>A uniformly illuminated circular aperture has its first dark ring near</p>",
+   "prompt": "<p>A uniformly illuminated circular aperture of diameter <span class=\"fl-inline\">D\\gg\\lambda</span> produces a far-field diffraction pattern. At what small angle in radians is its first dark ring?</p>",
    "choices": [
-    "<i>0.50λ/D</i>",
-    "<i>λ<sup>2</sup>/D</i>",
-    "<i>1.22λ/D</i>",
-    "<i>2π D/λ</i>"
-   ]
+    "<span class=\"fl-inline\">0.50\\lambda/D</span>",
+    "<span class=\"fl-inline\">\\lambda^2/D</span>",
+    "<span class=\"fl-inline\">1.22\\lambda/D</span>",
+    "<span class=\"fl-inline\">2\\pi D/\\lambda</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -317,24 +319,26 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>For reflection from a boundary toward a higher refractive index, the elementary electric-field reflection acquires</p>",
+   "prompt": "<p>A wave strikes a flat boundary normally from a transparent medium of lower index into one of higher index. Both media are nonmagnetic. What phase change does the reflected electric field acquire?</p>",
    "choices": [
     "a phase reversal of <i>π</i>.",
     "no phase change under any conditions.",
     "a frequency doubling.",
     "a path increase of one metre."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>A film of index <i>1.50</i> is surrounded by air and has one reflection phase reversal. The smallest thickness strongly reflecting <i>600 nm</i> at normal incidence is</p>",
+   "prompt": "<p>An air-surrounded transparent film of index <span class=\"fl-inline\">1.50</span> has one reflection phase reversal. What is the smallest positive thickness giving a reflected maximum for <span class=\"fl-inline\">600\\ \\mathrm{nm}</span> light at normal incidence?</p>",
    "choices": [
     "<i>50 nm</i>",
     "<i>200 nm</i>",
     "<i>600 nm</i>",
     "<i>100 nm</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
@@ -350,13 +354,14 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Bragg's law for plane spacing <i>d</i> is</p>",
+   "prompt": "<p>What is Bragg's law for parallel planes spaced by <span class=\"fl-inline\">d</span>, with <span class=\"fl-inline\">\\theta</span> the angle to the planes and <span class=\"fl-inline\">m</span> the order?</p>",
    "choices": [
-    "<i>dcosθ=λ/m</i>",
-    "<i>Ndsinθ=λ</i>",
-    "<i>2dsinθ=mλ</i>",
-    "<i>d=mλ<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">d\\cos\\theta=\\lambda/m</span>",
+    "<span class=\"fl-inline\">Nd\\sin\\theta=\\lambda</span>",
+    "<span class=\"fl-inline\">2d\\sin\\theta=m\\lambda</span>",
+    "<span class=\"fl-inline\">d=m\\lambda^2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
@@ -418,11 +423,12 @@ Feynman.add('1-30', 'practice', {
    "page": 11,
    "prompt": "<p>At an ideal straight geometrical shadow edge, the field amplitude is half the unobstructed value. The intensity is therefore</p>",
    "choices": [
-    "<i>I<sub>free</sub>/2</i>",
-    "<i>2I<sub>free</sub></i>",
-    "<i>I<sub>free</sub>/8</i>",
-    "<i>I<sub>free</sub>/4</i>"
-   ]
+    "<span class=\"fl-inline\">I_{\\rm free}/2</span>",
+    "<span class=\"fl-inline\">2I_{\\rm free}</span>",
+    "<span class=\"fl-inline\">I_{\\rm free}/8</span>",
+    "<span class=\"fl-inline\">I_{\\rm free}/4</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",
