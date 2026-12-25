@@ -252,42 +252,82 @@ Feynman.add('1-38', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Spatial confinement and boundary conditions select normal modes and hence energy eigenvalues. The decisive diagnostic is this: discrete energy does not imply a classical orbit.</p>"
+  "why": "<p>A bound atomic wave function must remain well behaved near the nucleus and be normalizable at large distance. Only selected energies satisfy both conditions. In a stationary state the spatial probability density stays fixed while the amplitude acquires a phase <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>.</p>",
+  "other": {
+   "B": "<p>A stationary energy eigenstate yields one energy on measurement. A uniform probability over all real energies could not be normalized.</p>",
+   "C": "<p>The density is time independent because the time-dependent phase cancels in the absolute square.</p>",
+   "D": "<p>An energy eigenvalue does not specify a particle orbit. The position can have a broad distribution.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Energy conservation requires a positive photon energy equal to the level difference. The decisive diagnostic is this: subtract final energy from initial energy.</p>"
+  "why": "<p>For emission, the initial atomic energy supplies both the final atomic energy and the energy of the photon. Ignoring recoil,</p><span class=\"fl-display\">E_i=E_f+\\hbar\\omega,\\qquad \\omega=\\frac{E_i-E_f}{\\hbar}.</span><p>The numerator is positive for a downward transition.</p>",
+  "other": {
+   "A": "<p>This subtraction gives the negative energy change of the atom divided by <span class=\"fl-inline\">\\hbar</span>.</p>",
+   "B": "<p>The sum depends on the chosen energy zero. Also, dividing an energy gap by <span class=\"fl-inline\">h</span> gives cycles per second.</p>",
+   "D": "<p>The product divided by <span class=\"fl-inline\">\\hbar</span> still carries an extra factor of energy.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Conservation compares the initial and final total states; adding one constant to all atomic levels changes no transition. The decisive diagnostic is this: physical transition frequencies are invariant under energy-zero shifts.</p>"
+  "why": "<p>Add a constant <span class=\"fl-inline\">C</span> to both level energies. The energy released in a transition becomes</p><span class=\"fl-display\">(E_i+C)-(E_f+C)=E_i-E_f.</span><p>Energy conservation therefore predicts the same photon frequency for either choice of zero, with the same recoil correction if included.</p>",
+  "other": {
+   "B": "<p>A reference such as the ionization threshold lets us quote individual level energies consistently.</p>",
+   "C": "<p>A photon of nonzero frequency has energy <span class=\"fl-inline\">h\\nu</span>.</p>",
+   "D": "<p>At least two atomic states are needed for a line between bound levels. Different atoms have different sets of gaps.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Energy differences telescope when transitions share intermediate levels. The decisive diagnostic is this: distinguish frequency consistency from transition strength.</p>"
+  "why": "<p>Take three levels in descending order <span class=\"fl-inline\">E_3&gt;E_2&gt;E_1</span>. The intermediate level cancels when its two gaps are added.</p><span class=\"fl-display\">h\\nu_{32}+h\\nu_{21}=E_3-E_1=h\\nu_{31}.</span><p>For a common set of levels this predicts candidate frequencies, whether or not the direct line is intense enough to observe.</p>",
+  "other": {
+   "A": "<p>The two smaller gaps may be unequal. Only their sum is fixed by the outer levels.</p>",
+   "B": "<p>A frequency relation contains no transition matrix element and cannot predict equal intensities.</p>",
+   "C": "<p>A combination relation is useful precisely because several lines can share energy levels.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Line existence and intensity require a nonzero coupling amplitude in addition to a possible energy difference. The decisive diagnostic is this: energy matching is necessary but not always sufficient.</p>"
+  "why": "<p>Matching a photon energy to a gap fixes the possible frequency. For an electric dipole process the strength also depends on the square of the transition amplitude <span class=\"fl-inline\">\\langle f|\\mathbf d\\cdot\\boldsymbol\\epsilon|i\\rangle</span>. A symmetry can make this vanish even for a positive gap.</p>",
+  "other": {
+   "A": "<p>A missing line is compatible with exact energy conservation. The coupling can forbid a transition at the required energy.</p>",
+   "C": "<p>The initial and final levels can both be measured through other transitions.</p>",
+   "D": "<p>A positive real gap gives a real frequency. It does not guarantee a nonzero emission probability.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 21,
-  "why": "<p>A free particle is not spatially confined in the same way and can carry continuously variable kinetic energy. The decisive diagnostic is this: separate bound discrete spectrum from continuum.</p>"
+  "why": "<p>Set the energy of a separated ion and electron at rest to zero. An electron escaping to infinity can carry kinetic energy <span class=\"fl-inline\">p^2/(2m_e)</span> with continuously variable momentum. These scattering states form the continuum above the threshold.</p>",
+  "other": {
+   "A": "<p>The boundary condition of spatial confinement no longer applies to the outgoing electron.</p>",
+   "C": "<p>Vanishing asymptotic kinetic energy describes the threshold itself. Extra supplied energy can increase the outgoing speed.</p>",
+   "D": "<p>With this energy reference the continuum lies at and above zero.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The photon gains positive energy while the atomic system loses the same amount. The decisive diagnostic is this: apply energy conservation to the whole transition.</p>"
+  "why": "<p>With atomic energy defined to include recoil, total energy before and after emission is the same. Hence</p><span class=\"fl-display\">\\Delta E_{\\rm atom}+E_\\gamma=0,</span><p>so the atom’s total energy changes by <span class=\"fl-inline\">-3.0\\,\\mathrm{eV}</span>. The photon carries the missing energy.</p>",
+  "other": {
+   "A": "<p>A positive change of this size would describe energy entering the atom during absorption.</p>",
+   "B": "<p>The total for atom plus radiation is constant. The atom alone supplies the emitted energy.</p>",
+   "D": "<p>The photon and the atomic energy loss describe one transfer. Counting both as losses doubles it.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Quantum energy follows frequency through <i>E=</i>ℏ<i>ω</i>, so selected amplitude modes imply selected energies. The decisive diagnostic is this: use analogy without claiming identity of classical and quantum waves.</p>"
+  "why": "<p>For example, a wave confined by two nodes a distance <span class=\"fl-inline\">L</span> apart can fit <span class=\"fl-inline\">n</span> half-wavelengths, so <span class=\"fl-inline\">k_n=n\\pi/L</span>. For a nonrelativistic particle in an infinite well,</p><span class=\"fl-display\">E_n=\\frac{\\hbar^2 k_n^2}{2m}.</span><p>The boundary conditions permit a sequence of modes, and <span class=\"fl-inline\">E_n=\\hbar\\omega_n</span> links each temporal phase frequency to an energy.</p>",
+  "other": {
+   "A": "<p>A vibrating string supports many harmonics. The restriction is to a discrete set.</p>",
+   "B": "<p>Standing waves arise from superposition and are evidence of wave behavior under confinement.</p>",
+   "D": "<p>The relation between energy and angular frequency is what makes this mode analogy useful.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "A",

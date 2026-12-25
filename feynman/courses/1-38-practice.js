@@ -309,18 +309,20 @@ Feynman.add('1-38', 'practice', {
     "Every positive and negative real energy with equal probability.",
     "No temporal phase evolution.",
     "A definite classical orbit radius and direction."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>For a transition from <i>E<sub>i</sub></i> to lower <i>E<sub>f</sub></i>, photon angular frequency is</p>",
+   "prompt": "<p>An atom emits a photon in going from energy <span class=\"fl-inline\">E_i</span> to a lower energy <span class=\"fl-inline\">E_f</span>. Neglecting recoil, what is the photon’s angular frequency?</p>",
    "choices": [
-    "<i>(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ",
-    "<i>(E<sub>i</sub>+E<sub>f</sub>)/h</i>",
-    "<i>(E<sub>i</sub>-E<sub>f</sub>)/</i>ℏ",
-    "<i>E<sub>i</sub>E<sub>f</sub>/</i>ℏ"
-   ]
+    "<span class=\"fl-inline\">(E_f-E_i)/\\hbar</span>",
+    "<span class=\"fl-inline\">(E_i+E_f)/h</span>",
+    "<span class=\"fl-inline\">(E_i-E_f)/\\hbar</span>",
+    "<span class=\"fl-inline\">E_i E_f/\\hbar</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-28",
@@ -331,7 +333,8 @@ Feynman.add('1-38', 'practice', {
     "Absolute energies can never be defined relative to a reference.",
     "Photons have zero energy.",
     "Every atom has the same single level."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-29",
@@ -342,7 +345,8 @@ Feynman.add('1-38', 'practice', {
     "Every possible algebraic line must be equally intense.",
     "Only one transition can occur in an atom.",
     "Frequencies from connected level gaps obey sums and differences."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
@@ -353,7 +357,8 @@ Feynman.add('1-38', 'practice', {
     "Selection rules or small transition amplitude can suppress it.",
     "The atom loses all levels.",
     "The photon frequency must be imaginary."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
@@ -364,18 +369,20 @@ Feynman.add('1-38', 'practice', {
     "Part of a continuum of unbound states.",
     "Always exactly zero.",
     "Negative by definition."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>An excited atom emits a <i>3.0 eV</i> photon. Its energy change is</p>",
+   "prompt": "<p>An isolated excited atom emits a <span class=\"fl-inline\">3.0\\,\\mathrm{eV}</span> photon. What is the change in the atom’s total energy, including its recoil?</p>",
    "choices": [
     "<i>+3.0 eV</i>",
     "Zero",
     "<i>-3.0 eV</i>",
     "<i>-6.0 eV</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
@@ -386,7 +393,8 @@ Feynman.add('1-38', 'practice', {
     "Confinement removes all wave behavior.",
     "Only selected normal-mode frequencies satisfy the confinement conditions.",
     "Energy becomes unrelated to frequency."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
