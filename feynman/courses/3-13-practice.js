@@ -3,46 +3,50 @@ Feynman.add('3-13', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>What does the coefficient <i>C<sub>n</sub></i> represent in the one-orbital lattice model?</p>",
+   "prompt": "<p>What does <span class=\"fl-inline\">C_n</span> represent in the one-orbital lattice model?</p>",
    "choices": [
     "The classical probability current between every pair of sites.",
     "The exact continuous position of the electron inside one cell.",
     "The complex amplitude for the retained orbital at site n.",
     "The energy eigenvalue of site n independent of the state."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Which equation describes nearest-neighbor hopping with <i>A&gt;0</i>?</p>",
+   "prompt": "<p>Which evolution equation describes a chain with site energy <span class=\"fl-inline\">E_0</span> and nearest-neighbor matrix element <span class=\"fl-inline\">-A</span>, where <span class=\"fl-inline\">A&gt;0</span>?</p>",
    "choices": [
-    "The uncoupled equation <i>i</i>ℏ<i>(d(C)/dt)<sub>n</sub>=E<sub>0</sub>C<sub>n</sub></i> for every nonzero <i>A</i>",
-    "<i>i</i>ℏ<i>(d(C)/dt)<sub>n</sub>=E<sub>0</sub>C<sub>n</sub>-A(C<sub>n+1</sub>+C<sub>n-1</sub>)</i>",
-    "<i>i</i>ℏ<i>(d(C)/dt)<sub>n</sub>=A|C<sub>n</sub>|<sup>2</sup></i>",
-    "<i>E<sub>0</sub>=A(C<sub>n+1</sub>-C<sub>n-1</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">i\\hbar\\dot C_n=E_0 C_n</span>",
+    "<span class=\"fl-inline\">i\\hbar\\dot C_n=E_0 C_n-A(C_{n+1}+C_{n-1})</span>",
+    "<span class=\"fl-inline\">i\\hbar\\dot C_n=A|C_n|^2</span>",
+    "<span class=\"fl-inline\">E_0=A(C_{n+1}-C_{n-1})</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>What condition defines a Bloch phase on a one-dimensional lattice?</p>",
    "choices": [
-    "<i>C<sub>n+1</sub>=e<sup>ikb</sup>C<sub>n</sub></i>",
-    "The probability-only relation <i>|C<sub>n+1</sub>|<sup>2</sup>=e<sup>ikb</sup>|C<sub>n</sub>|<sup>2</sup></i>",
-    "<i>C<sub>n+1</sub>=kC<sub>n</sub>/b</i>",
-    "<i>C<sub>n+1</sub>=C<sub>n</sub>+E<sub>0</sub></i>"
-   ]
+    "<span class=\"fl-inline\">C_{n+1}=e^{ikb}C_n</span>",
+    "<span class=\"fl-inline\">|C_{n+1}|^2=e^{ikb}|C_n|^2</span>",
+    "<span class=\"fl-inline\">C_{n+1}=kC_n/b</span>",
+    "<span class=\"fl-inline\">C_{n+1}=C_n+E_0</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>What is the nearest-neighbor band dispersion?</p>",
+   "prompt": "<p>For hopping <span class=\"fl-inline\">-A</span> between adjacent sites a distance <span class=\"fl-inline\">b</span> apart, what is the dispersion over the full band?</p>",
    "choices": [
-    "The unbounded free-particle law <i>E=E<sub>0</sub>+Ak<sup>2</sup></i> at every <i>k</i>",
-    "<i>E=E<sub>0</sub>-2Acos(kb)</i>",
-    "<i>E=E<sub>0</sub>-2Asin(kb)</i>",
-    "<i>E=E<sub>0</sub>-Acos<sup>2</sup>(kb)</i>"
-   ]
+    "<span class=\"fl-inline\">E=E_0+A(kb)^2</span>",
+    "<span class=\"fl-inline\">E=E_0-2A\\cos(kb)</span>",
+    "<span class=\"fl-inline\">E=E_0-2A\\sin(kb)</span>",
+    "<span class=\"fl-inline\">E=E_0-A\\cos^2(kb)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -281,43 +285,47 @@ Feynman.add('3-13', 'practice', {
    "prompt": "<p>For a normalized finite packet, what sum equals one?</p>",
    "choices": [
     "The unmodulated sum of complex amplitudes at every site.",
-    "<i>Σ<sub>n</sub> C<sub>n</sub><sup>2</sup></i> without conjugation",
+    "<span class=\"fl-inline\">\\sum_n C_n^2</span> without conjugation",
     "The number of lattice bonds.",
-    "<i>Σ<sub>n</sub>|C<sub>n</sub>|<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\sum_n |C_n|^2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>What happens when <i>A=0</i>?</p>",
+   "prompt": "<p>In the one-orbital chain, what happens when <span class=\"fl-inline\">A=0</span>?</p>",
    "choices": [
     "Each localized site amplitude acquires only its on-site phase.",
     "Every amplitude instantly spreads uniformly across the infinite chain.",
     "The energy band becomes wider.",
     "The lattice spacing vanishes."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What phase is accumulated after translating by N cells?</p>",
+   "prompt": "<p>A Bloch wave gains the factor <span class=\"fl-inline\">e^{ikb}</span> per cell. What phase factor does its site amplitude acquire after <span class=\"fl-inline\">N</span> cells?</p>",
    "choices": [
-    "<i>e<sup>ikb/N</sup></i>",
-    "<i>e<sup>ikNb</sup></i>",
-    "<i>N+ikb</i>",
-    "No phase for every k."
-   ]
+    "<span class=\"fl-inline\">e^{ikb/N}</span>",
+    "<span class=\"fl-inline\">e^{ikNb}</span>",
+    "<span class=\"fl-inline\">N+ikb</span>",
+    "<span class=\"fl-inline\">1</span> for every <span class=\"fl-inline\">k</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What is the energy at <i>k=0</i>?</p>",
+   "prompt": "<p>In the chain with hopping <span class=\"fl-inline\">-A</span> and <span class=\"fl-inline\">A&gt;0</span>, what is the energy at <span class=\"fl-inline\">k=0</span>?</p>",
    "choices": [
-    "<i>E<sub>0</sub>-2A</i>",
-    "<i>E<sub>0</sub>+2A</i>",
-    "<i>E<sub>0</sub></i>",
-    "<i>E<sub>0</sub>-A</i>"
-   ]
+    "<span class=\"fl-inline\">E_0-2A</span>",
+    "<span class=\"fl-inline\">E_0+2A</span>",
+    "<span class=\"fl-inline\">E_0</span>",
+    "<span class=\"fl-inline\">E_0-A</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",

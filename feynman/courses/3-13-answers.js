@@ -2,41 +2,41 @@ Feynman.add('3-13', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Site probabilities are absolute squares of amplitudes, while phases remain essential to evolution. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>In the orthonormal site basis <span class=\"fl-inline\">|\\psi\\rangle=\\sum_n C_n|n\\rangle</span>, projection gives <span class=\"fl-inline\">C_n=\\langle n|\\psi\\rangle</span>. A site measurement returns <span class=\"fl-inline\">n</span> with probability <span class=\"fl-inline\">|C_n|^2</span>. The relative phases still affect the current between sites.</p>",
   "other": {
-   "A": "<p>A bond current is a bilinear flow between neighboring amplitudes, not the coefficient of one site ket. Site probabilities are absolute squares of amplitudes, while phases remain essential to evolution.</p>",
-   "B": "<p>The one-orbital model retains only a site label; sub-cell continuous position was projected out. Site probabilities are absolute squares of amplitudes, while phases remain essential to evolution.</p>",
-   "D": "<p>An energy eigenvalue belongs to a stationary state, whereas <i>C<sub>n</sub></i> is one component of that state. Site probabilities are absolute squares of amplitudes, while phases remain essential to evolution.</p>"
+   "A": "<p>A bond current is a bilinear flow between neighboring amplitudes, not the coefficient of one site ket.</p>",
+   "B": "<p>The one-orbital model retains only a site label; sub-cell continuous position was projected out.</p>",
+   "D": "<p>An energy eigenvalue belongs to a stationary state, whereas <i>C<sub>n</sub></i> is one component of that state.</p>"
   }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The hopping terms are the only communication between different site amplitudes. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Project the Schrödinger equation onto site <span class=\"fl-inline\">n</span>. The diagonal entry supplies <span class=\"fl-inline\">E_0 C_n</span> and the two identical hopping entries each supply <span class=\"fl-inline\">-A</span> times a neighboring amplitude.</p><span class=\"fl-display\">i\\hbar\\dot C_n=E_0C_n-A(C_{n+1}+C_{n-1}).</span><p>For a uniform amplitude the two neighbor terms add to <span class=\"fl-inline\">-2AC_n</span>, fixing the sign and factor of two.</p>",
   "other": {
-   "A": "<p>Removing the neighbor terms describes <i>A=0</i>, not a chain with nonzero hopping. The hopping terms are the only communication between different site amplitudes.</p>",
-   "C": "<p>A modulus-squared term would make the evolution nonlinear and has the wrong Hamiltonian form. The hopping terms are the only communication between different site amplitudes.</p>",
-   "D": "<p>A difference of neighbors is antisymmetric and does not reproduce the declared Hermitian hopping matrix. The hopping terms are the only communication between different site amplitudes.</p>"
+   "A": "<p>Removing the neighbor terms describes <i>A=0</i>, not a chain with nonzero hopping.</p>",
+   "C": "<p>A modulus-squared term would make the evolution nonlinear and has the wrong Hamiltonian form.</p>",
+   "D": "<p>A difference of neighbors is antisymmetric and does not reproduce the declared Hermitian hopping matrix.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Translation eigenstates reproduce themselves up to one unit complex phase per cell. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>For real <span class=\"fl-inline\">k</span> the phase of the site pattern <span class=\"fl-inline\">C_n=C_0e^{iknb}</span> advances by <span class=\"fl-inline\">kb</span> per step. The factor <span class=\"fl-inline\">e^{ikb}</span> has unit modulus, so each site has the same probability even when the amplitudes differ.</p>",
   "other": {
-   "B": "<p>A complex Bloch phase multiplies an amplitude; a probability cannot acquire that complex factor. Translation eigenstates reproduce themselves up to one unit complex phase per cell.</p>",
-   "C": "<p>The ratio k over b is not a unit phase and has the wrong dimensions. Translation eigenstates reproduce themselves up to one unit complex phase per cell.</p>",
-   "D": "<p>Adding an energy to an amplitude is dimensionally and linearly invalid. Translation eigenstates reproduce themselves up to one unit complex phase per cell.</p>"
+   "B": "<p>A complex Bloch phase multiplies an amplitude; a probability cannot acquire that complex factor.</p>",
+   "C": "<p>The ratio k over b is not a unit phase and has the wrong dimensions.</p>",
+   "D": "<p>Adding an energy to an amplitude is dimensionally and linearly invalid.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The two neighbor phases add as <i>2cos(kb)</i>. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>The right and left neighbors supply opposite phases. Divide the stationary equation by <span class=\"fl-inline\">C_n</span> and combine the exponentials.</p><span class=\"fl-display\">E=E_0-A(e^{ikb}+e^{-ikb})=E_0-2A\\cos(kb).</span><p>Reversing <span class=\"fl-inline\">k</span> exchanges the neighbors and leaves the energy unchanged.</p>",
   "other": {
-   "A": "<p>The parabolic free-particle expression is only a small-<i>k</i> approximation and is not periodic. The two neighbor phases add as <i>2cos(kb)</i>.</p>",
-   "C": "<p>Neighbor phases add through cosine; sine would make <i>E(k)</i> odd under <i>k→-k</i>. The two neighbor phases add as <i>2cos(kb)</i>.</p>",
-   "D": "<p>Cosine squared has the wrong period and band extrema for nearest-neighbor hopping. The two neighbor phases add as <i>2cos(kb)</i>.</p>"
+   "A": "<p>A parabola can describe the band locally near <span class=\"fl-inline\">k=0</span> after shifting its minimum to <span class=\"fl-inline\">E_0-2A</span>. It cannot repeat under <span class=\"fl-inline\">k\\to k+2\\pi/b</span>.</p>",
+   "C": "<p>The sine term changes sign when the neighbors exchange places. Equal hopping to the left and right requires an even dispersion.</p>",
+   "D": "<p>Cosine squared has the wrong period and band extrema for nearest-neighbor hopping.</p>"
   }
  },
  "MCQ-05": {
@@ -252,41 +252,41 @@ Feynman.add('3-13', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Site probabilities are absolute squares of amplitudes, while phases remain essential to evolution. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>The overlap <span class=\"fl-inline\">\\langle m|n\\rangle=\\delta_{mn}</span> removes all cross terms from the norm. For example, amplitudes <span class=\"fl-inline\">1/\\sqrt2</span> and <span class=\"fl-inline\">i/\\sqrt2</span> give two probabilities of <span class=\"fl-inline\">1/2</span>, even though the unconjugated squares add to zero.</p><span class=\"fl-display\">\\langle\\psi|\\psi\\rangle=\\sum_n C_n^*C_n=\\sum_n |C_n|^2=1.</span>",
   "other": {
-   "A": "<p>Adding unsquared amplitudes tests interference and is not a normalized total probability. Site probabilities are absolute squares of amplitudes, while phases remain essential to evolution.</p>",
-   "B": "<p>Without complex conjugation, the sum can be complex and is not a norm. Site probabilities are absolute squares of amplitudes, while phases remain essential to evolution.</p>",
-   "C": "<p>The number of bonds is a property of the graph, not the packet's probability. Site probabilities are absolute squares of amplitudes, while phases remain essential to evolution.</p>"
+   "A": "<p>Adding unsquared amplitudes tests interference and is not a normalized total probability.</p>",
+   "B": "<p>Without complex conjugation, the sum can be complex and is not a norm.</p>",
+   "C": "<p>The number of bonds is a property of the graph, not the packet's probability.</p>"
   }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The hopping terms are the only communication between different site amplitudes. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Without hopping, each site solves <span class=\"fl-inline\">i\\hbar\\dot C_n=E_0C_n</span> independently. Its amplitude becomes <span class=\"fl-inline\">C_n(0)e^{-iE_0t/\\hbar}</span>, so a site initially empty stays empty and every site probability stays fixed.</p>",
   "other": {
-   "B": "<p>With <i>A=0</i>, no off-diagonal term can spread amplitude between sites. The hopping terms are the only communication between different site amplitudes.</p>",
-   "C": "<p>The bandwidth is <i>4A</i>, so it collapses rather than grows when <i>A→0</i>. The hopping terms are the only communication between different site amplitudes.</p>",
-   "D": "<p>The lattice spacing <i>b</i> is a geometric parameter and is not set to zero by removing hopping. The hopping terms are the only communication between different site amplitudes.</p>"
+   "B": "<p>With <i>A=0</i>, no off-diagonal term can spread amplitude between sites.</p>",
+   "C": "<p>The bandwidth is <i>4A</i>, so it collapses rather than grows when <i>A→0</i>.</p>",
+   "D": "<p>The lattice spacing <i>b</i> is a geometric parameter and is not set to zero by removing hopping.</p>"
   }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Translation eigenstates reproduce themselves up to one unit complex phase per cell. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Each step contributes the same multiplicative factor. Iterating gives <span class=\"fl-inline\">C_{n+N}=(e^{ikb})^NC_n=e^{ikNb}C_n</span>. At <span class=\"fl-inline\">kb=\\pi</span> an even number of steps restores the amplitude, while an odd number reverses its sign.</p>",
   "other": {
-   "A": "<p>N translations multiply the one-cell phase N times, producing the exponential shown. Translation eigenstates reproduce themselves up to one unit complex phase per cell.</p>",
-   "C": "<p>N plus ikb is a truncated algebraic expression, not exact translation composition. Translation eigenstates reproduce themselves up to one unit complex phase per cell.</p>",
-   "D": "<p>Only special reciprocal-lattice wave numbers give zero accumulated phase; general k does not. Translation eigenstates reproduce themselves up to one unit complex phase per cell.</p>"
+   "A": "<p>N translations multiply the one-cell phase N times, producing the exponential shown.</p>",
+   "C": "<p>N plus ikb is a truncated algebraic expression, not exact translation composition.</p>",
+   "D": "<p>The factor equals one when <span class=\"fl-inline\">kNb</span> is an integer multiple of <span class=\"fl-inline\">2\\pi</span>. A general wave number need not satisfy this condition.</p>"
   }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The two neighbor phases add as <i>2cos(kb)</i>. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>At <span class=\"fl-inline\">k=0</span> all site amplitudes are in phase. Each of the two neighbors lowers the energy by <span class=\"fl-inline\">A</span>, giving <span class=\"fl-inline\">E_0-2A</span>. For positive <span class=\"fl-inline\">A</span> this is the band minimum.</p>",
   "other": {
-   "B": "<p><i>E<sub>0</sub>+2A E<sub>0</sub>+2A</i> is the upper-edge energy at the zone boundary, not the <i>k=0</i> value. The two neighbor phases add as <i>2cos(kb)</i>.</p>",
-   "C": "<p><i>E<sub>0</sub> E<sub>0</sub></i> is the band center, while the equal-phase state is lower by <i>2A</i>. The two neighbor phases add as <i>2cos(kb)</i>.</p>",
-   "D": "<p><i>E<sub>0</sub>-A E<sub>0</sub>-A</i> omits one of the two identical neighbor contributions. The two neighbor phases add as <i>2cos(kb)</i>.</p>"
+   "B": "<p>The upper edge <span class=\"fl-inline\">E_0+2A</span> occurs for alternating signs at <span class=\"fl-inline\">kb=\\pi</span>.</p>",
+   "C": "<p>The band center <span class=\"fl-inline\">E_0</span> occurs when the two neighbor terms cancel at <span class=\"fl-inline\">kb=\\pi/2</span>.</p>",
+   "D": "<p>The shift would be <span class=\"fl-inline\">-A</span> with one equal neighbor. There are two such terms in the bulk.</p>"
   }
  },
  "MCQ-30": {
