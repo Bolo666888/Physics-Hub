@@ -660,25 +660,29 @@ Feynman.add('3-01', 'practice', {
    "id": "FRQ-09",
    "page": 21,
    "title": "Sequential alternatives",
-   "prompt": "<p>A state reaches detector <i>f</i> through two unobserved intermediates; amplitudes into them are <i>a<sub>j</sub></i> and onward amplitudes are <i>b<sub>j</sub></i>.</p><p><b>(a) (3 points)</b> Draw the two chains from the input through intermediates 1 and 2 to detector <i>f</i>. State which factors multiply and why the chains add coherently.</p><p><b>(b) (3 points)</b> Derive <i>A<sub>f</sub></i> and expand <i>P(f)</i> far enough to display the chain interference term.</p><p><b>(c) (3 points)</b> Identify the relative phase that gives enhancement or suppression and state a normalization check across exhaustive final detectors.</p><p><b>(d) (3 points)</b> Add an orthogonal record of the intermediate label. Recompute the unsorted probability and generalize the coherent expression to <i>N</i> unrecorded intermediates.</p>"
+   "prompt": "<p>A state reaches detector <i>f</i> through two unobserved intermediates; amplitudes into them are <i>a<sub>j</sub></i> and onward amplitudes are <i>b<sub>j</sub></i>.</p><p><b>(a) (3 points)</b> Draw the two chains from the input through intermediates 1 and 2 to detector <i>f</i>. State which factors multiply and why the chains add coherently.</p><p><b>(b) (3 points)</b> Derive <i>A<sub>f</sub></i> and expand <i>P(f)</i> far enough to display the chain interference term.</p><p><b>(c) (3 points)</b> Identify the relative phase that gives enhancement or suppression and state a normalization check across exhaustive final detectors.</p><p><b>(d) (3 points)</b> Add an orthogonal record of the intermediate label. Recompute the unsorted probability and generalize the coherent expression to <i>N</i> unrecorded intermediates.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-10",
    "page": 21,
    "title": "Global and relative phase",
-   "prompt": "<p>A path state is <i>(|1</i>⟩<i>+e<sup>iδ</sup>|2</i>⟩<i>)/√(2)</i>.</p><p><b>(a) (3 points)</b> Distinguish a phase multiplying the entire state from the relative phase <i>δ</i> between <i>|1</i>⟩ and <i>|2</i>⟩.</p><p><b>(b) (3 points)</b> Project the state onto <i>|+</i>⟩ and <i>|-</i>⟩ and derive both output probabilities.</p><p><b>(c) (3 points)</b> Evaluate the outputs for <i>δ=0,π,</i> and <i>π/2</i>, and verify that their sum is always one.</p><p><b>(d) (3 points)</b> Average over a uniform phase distribution, then repeat the projection setup for unequal path magnitudes and state which contrast changes.</p>"
+   "prompt": "<p>A path state is <span class=\"fl-inline\">(|1\\rangle+e^{i\\delta}|2\\rangle)/\\sqrt2</span>. Use the recombination basis <span class=\"fl-inline\">|\\pm\\rangle=(|1\\rangle\\pm|2\\rangle)/\\sqrt2</span>.</p><p><b>(a) (3 points)</b> Distinguish a phase multiplying the entire state from the relative phase <i>δ</i> between <i>|1</i>⟩ and <i>|2</i>⟩.</p><p><b>(b) (3 points)</b> Project the state onto <i>|+</i>⟩ and <i>|-</i>⟩ and derive both output probabilities.</p><p><b>(c) (3 points)</b> Evaluate the outputs for <i>δ=0,π,</i> and <i>π/2</i>, and verify that their sum is always one.</p><p><b>(d) (3 points)</b> Average over a uniform phase distribution, then repeat the projection setup for unequal path magnitudes and state which contrast changes.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-11",
    "page": 21,
    "title": "Position-momentum estimate",
-   "prompt": "<p>A wave packet has position standard deviation <i>Δ x=5.0 nm</i>.</p><p><b>(a) (3 points)</b> State what standard deviations appear in the canonical position-momentum relation and why the bound does not set either mean value.</p><p><b>(b) (3 points)</b> Insert <i>Δ x=5.0 nm</i>, calculate the minimum <i>Δ p<sub>x</sub></i>, and show the SI units explicitly.</p><p><b>(c) (3 points)</b> Interpret the numerical result as an ensemble spread. Explain what additional condition is required for equality rather than a merely lower bound.</p><p><b>(d) (3 points)</b> Halve the position width and then convert the new momentum bound to an angular spread for a stated longitudinal momentum <i>p<sub>z</sub></i>.</p>"
+   "prompt": "<p>A wave packet has position standard deviation <i>Δ x=5.0 nm</i>.</p><p><b>(a) (3 points)</b> State what standard deviations appear in the canonical position-momentum relation and why the bound does not set either mean value.</p><p><b>(b) (3 points)</b> Insert <i>Δ x=5.0 nm</i>, calculate the minimum <i>Δ p<sub>x</sub></i>, and show the SI units explicitly.</p><p><b>(c) (3 points)</b> Interpret the numerical result as an ensemble spread. Explain what additional condition is required for equality rather than a merely lower bound.</p><p><b>(d) (3 points)</b> Halve the position width and then convert the new momentum bound to an angular spread for a stated longitudinal momentum <i>p<sub>z</sub></i>.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-12",
    "page": 22,
    "title": "Slit diffraction and uncertainty",
-   "prompt": "<p>Electrons of longitudinal momentum <i>p</i> pass through a slit of width <i>a</i>.</p><p><b>(a) (3 points)</b> Explain how passage through width <i>a</i> prepares a transverse position distribution and why the outgoing amplitude is its Fourier transform.</p><p><b>(b) (3 points)</b> Use the first diffraction minimum to estimate <i>Δ p<sub>x</sub></i> and the product <i>aΔ p<sub>x</sub></i>.</p><p><b>(c) (3 points)</b> Predict the far-field change when the slit is narrowed by a factor of two and connect it to the uncertainty scale without claiming an exact standard deviation.</p><p><b>(d) (3 points)</b> Compare a rectangular aperture with a Gaussian aperture, emphasizing tail behavior and when the exact equality <i>Δ xΔ p<sub>x</sub>=</i>ℏ<i>/2</i> can hold.</p>"
+   "prompt": "<p>Electrons of longitudinal momentum <i>p</i> pass through a slit of width <i>a</i>.</p><p><b>(a) (3 points)</b> Explain how passage through a uniformly illuminated slit of width <span class=\"fl-inline\">a</span> prepares a transverse position amplitude. Show how its Fourier transform gives the outgoing transverse momentum amplitude.</p><p><b>(b) (3 points)</b> Use the first diffraction minimum to estimate <i>Δ p<sub>x</sub></i> and the product <i>aΔ p<sub>x</sub></i>.</p><p><b>(c) (3 points)</b> Predict the far-field change when the slit is narrowed by a factor of two and connect it to the uncertainty scale without claiming an exact standard deviation.</p><p><b>(d) (3 points)</b> Compare a rectangular aperture with a Gaussian aperture, emphasizing tail behavior and when the exact equality <i>Δ xΔ p<sub>x</sub>=</i>ℏ<i>/2</i> can hold.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-13",
