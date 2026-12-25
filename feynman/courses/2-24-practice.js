@@ -639,37 +639,43 @@ Feynman.add('2-24', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Above-cutoff propagation",
-   "prompt": "<p>A selected guide mode is driven at angular frequency greater than cutoff.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>An empty ideal guide supports a selected mode with transverse wave number <span class=\"fl-inline\">k_c</span>. Drive it at <span class=\"fl-inline\">\\omega=5\\omega_c/3</span>, where <span class=\"fl-inline\">\\omega_c=ck_c</span>.</p><p><b>(a) (3 points)</b> Separate the axial and transverse parts of the wave number.</p><p><b>(b) (3 points)</b> Derive the axial propagation constant.</p><p><b>(c) (3 points)</b> Find the fraction of the free-space wave number directed along the axis and interpret the result.</p><p><b>(d) (3 points)</b> Approach cutoff from above. What happens to the axial wavelength?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Below-cutoff decay",
-   "prompt": "<p>The same mode is driven below cutoff into a long uniform section.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A mode with cutoff wave number <span class=\"fl-inline\">k_c</span> is driven into a long, uniform vacuum guide at <span class=\"fl-inline\">\\omega=0.8\\,ck_c</span>.</p><p><b>(a) (3 points)</b> Identify the sign of the squared axial wave number.</p><p><b>(b) (3 points)</b> Derive the positive decay constant for a field bounded as <span class=\"fl-inline\">z</span> increases.</p><p><b>(c) (3 points)</b> Find the field ratio at <span class=\"fl-inline\">z=2/k_c</span> and discuss power far from the source.</p><p><b>(d) (3 points)</b> Replace the long guide with a short below-cutoff section between propagating regions. Can it transmit?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Guide wavelength",
-   "prompt": "<p>A propagating mode has axial constant <i>β</i>.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A guide mode propagates in vacuum at frequency <span class=\"fl-inline\">f</span> above cutoff <span class=\"fl-inline\">f_c</span>. Its positive axial wave number is <span class=\"fl-inline\">\\beta</span>.</p><p><b>(a) (3 points)</b> Define guide wavelength by the axial phase.</p><p><b>(b) (3 points)</b> Express it in terms of the free-space wavelength <span class=\"fl-inline\">\\lambda_0</span> and the frequency ratio.</p><p><b>(c) (3 points)</b> Compare the wavelengths at <span class=\"fl-inline\">f=2f_c</span>.</p><p><b>(d) (3 points)</b> Evaluate the limit for <span class=\"fl-inline\">f\\gg f_c</span> and identify what is held fixed.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Phase velocity",
-   "prompt": "<p>A monochromatic crest advances along an ideal guide.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A crest of a guided monochromatic wave has constant phase <span class=\"fl-inline\">\\beta z-\\omega t</span>.</p><p><b>(a) (3 points)</b> Differentiate the constant-phase condition.</p><p><b>(b) (3 points)</b> Use the vacuum guide dispersion relation to obtain the phase speed.</p><p><b>(c) (3 points)</b> Calculate that speed at <span class=\"fl-inline\">\\omega=2\\omega_c</span> and interpret any value above <span class=\"fl-inline\">c</span>.</p><p><b>(d) (3 points)</b> Take the limit just above cutoff.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Group velocity",
-   "prompt": "<p>A narrowband pulse occupies one guide mode.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A narrowband pulse travels in a single mode of an ideal empty guide of length <span class=\"fl-inline\">\\ell</span>.</p><p><b>(a) (3 points)</b> Use two nearby frequencies to identify the envelope speed.</p><p><b>(b) (3 points)</b> Derive the group velocity from the dispersion relation.</p><p><b>(c) (3 points)</b> Find the delay through <span class=\"fl-inline\">1.20\\,\\mathrm m</span> at <span class=\"fl-inline\">\\omega=5\\omega_c/3</span> using <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span>.</p><p><b>(d) (3 points)</b> Explain what happens to delay and pulse shape close to cutoff.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Velocity product",
-   "prompt": "<p>Both phase and group speeds are known for an empty uniform guide.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>Both phase and group speeds are measured for a single mode in an empty, uniform guide.</p><p><b>(a) (3 points)</b> Define both speeds from the dispersion curve.</p><p><b>(b) (3 points)</b> Derive their product.</p><p><b>(c) (3 points)</b> Infer the group speed when the measured phase speed is <span class=\"fl-inline\">1.25c</span>.</p><p><b>(d) (3 points)</b> Repeat the product argument for a uniform nondispersive dielectric, then discuss a dispersive one.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
