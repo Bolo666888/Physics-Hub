@@ -127,7 +127,7 @@ Feynman.add('1-01', 'lessons', [
     "body": "<p>At the same temperature, are all gas molecules traveling at the same speed?</p>",
     "heading": "Concept check 3",
     "kind": "check",
-    "answer": "<p><b>Brief answer:</b> No. Temperature characterizes an energy distribution; individual speeds vary and change through collisions.</p>"
+    "answer": "<p>No. Even in a gas of identical molecules, a collision can speed up one molecule and slow down another. At equilibrium the distribution of speeds stays steady while individual molecules move through that distribution. Temperature sets the mean translational kinetic energy in a classical ideal gas.</p>"
    },
    {
     "body": "<p>A sealed rigid container of dilute gas is heated. What changes at the wall?</p>",
@@ -229,7 +229,7 @@ Feynman.add('1-01', 'lessons', [
     "body": "<p>If solid salt remains at the bottom of a saturated solution, has dissolution stopped?</p>",
     "heading": "Concept check 7",
     "kind": "check",
-    "answer": "<p><b>Brief answer:</b> No. At equilibrium, ions continue to leave and join the crystal at equal average rates.</p>"
+    "answer": "<p>No. Ions still leave the crystal and other ions join it. Imagine marking some of the ions in the solid. Their appearance in the liquid would reveal the exchange even though the mass of solid stays constant on average. At equilibrium the two rates are equal.</p>"
    },
    {
     "body": "<p>Why does crushing a salt crystal often make it dissolve faster without necessarily changing its equilibrium solubility?</p>",
@@ -338,7 +338,7 @@ Feynman.add('1-01', 'lessons', [
     "body": "<p>Two molecules contain exactly the same kinds and numbers of atoms. Must they have identical properties?</p>",
     "heading": "Concept check 10",
     "kind": "check",
-    "answer": "<p><b>Brief answer:</b> No. Different connectivity or three-dimensional arrangement can produce different interactions and properties.</p>"
+    "answer": "<p>No. For example, ethanol and dimethyl ether both have the formula <span class=\"fl-inline\">\\mathrm{C_2H_6O}</span>. In ethanol the oxygen is bonded to a hydrogen. In the ether it joins the two carbons. That difference changes how neighboring molecules attract one another. Even molecules with identical connections can differ in their arrangement in space.</p>"
    },
    {
     "body": "<p>Why is Brownian motion evidence for invisible molecules rather than proof that visible grains are alive?</p>",
