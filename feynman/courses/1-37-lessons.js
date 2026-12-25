@@ -27,7 +27,7 @@ Feynman.add('1-37', 'lessons', [
     "body": "<p>Does probabilistic prediction mean the apparatus was poorly built?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p>Not necessarily. Quantum probabilities remain even in an idealized experiment whose relevant preparation and outcome conditions are fully specified.</p>"
+    "answer": "<p>No. An ideal preparation can still predict a probability distribution over detector locations. Test the apparatus by repeating the preparation. The pattern of counts and its changes when the settings change can agree precisely with the predicted distribution even though the next landing point is uncertain.</p>"
    }
   ]
  },
@@ -94,10 +94,10 @@ Feynman.add('1-37', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why do intensities not add for coherent waves?</p>",
+    "body": "<p>Why can the intensity of two coherent waves differ from the sum of their individual intensities?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p>The physical oscillations add first. Squaring the sum creates a cross term that remembers relative phase.</p>"
+    "answer": "<p>For waves in the same polarization, add their complex field amplitudes before squaring. In common intensity units,</p><span class=\"fl-display\">|a+b|^2=|a|^2+|b|^2+2\\operatorname{Re}(a^*b).</span><p>The last term depends on the relative phase. It vanishes for a quarter-cycle phase difference, is positive in phase and is negative for opposite phases.</p>"
    }
   ]
  },
@@ -135,7 +135,7 @@ Feynman.add('1-37', 'lessons', [
     "body": "<p>If only one electron is in the apparatus at a time, what interferes?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p>The alternatives represented in its quantum amplitude interfere. The statement does not require two electrons or two detected fragments.</p>"
+    "answer": "<p>The alternatives for a single electron to reach the same detector contribute amplitudes. When the two paths leave no distinguishing record, those amplitudes interfere. Each electron still gives one localized detection. The pattern builds up across many such events.</p>"
    }
   ]
  },
@@ -155,8 +155,8 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>At one detector bin, suppose</p><span class=\"fl-display\">\\phi _1=0.30,\\quad \\phi _2=0.40e^{i\\pi/3}</span><p>Then</p><span class=\"fl-display\">P=0.30^2+0.40^2+2(0.30)(0.40)\\cos \\frac\\pi3=0.09+0.16+0.12=0.37</span><p>Adding separate probabilities would give <i>0.25</i>, missing the cross term.</p>",
-    "heading": "Worked Example 8 - Two normalized alternatives",
+    "body": "<p><b>Problem.</b> Two indistinguishable alternatives contribute the following amplitudes to one detector bin. Find its probability and compare with an incoherent sum.</p><span class=\"fl-display\">\\phi _1=0.30,\\quad \\phi _2=0.40e^{i\\pi/3}</span><p><b>Solution.</b> Add the two complex numbers before taking the squared magnitude. In the expansion of <span class=\"fl-inline\">|\\phi_1+\\phi_2|^2</span> the two mixed terms are complex conjugates. Together they give <span class=\"fl-inline\">2|\\phi_1||\\phi_2|\\cos(\\pi/3)</span>.</p><span class=\"fl-display\">P=0.30^2+0.40^2+2(0.30)(0.40)\\cos \\frac\\pi3=0.09+0.16+0.12=0.37</span><p>The incoherent sum would give <span class=\"fl-inline\">0.25</span>. Here the relative phase of <span class=\"fl-inline\">60^\\circ</span> gives constructive interference and adds <span class=\"fl-inline\">0.12</span> to that bin. A relative phase of <span class=\"fl-inline\">180^\\circ</span> would instead give <span class=\"fl-inline\">(0.40-0.30)^2=0.01</span>.</p>",
+    "heading": "Worked Example 8 - Two amplitudes at one detector",
     "kind": "example"
    },
    {
@@ -170,10 +170,10 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Can <i>P<sub>12</sub></i> exceed <i>P<sub>1</sub>+P<sub>2</sub></i> at one location without violating probability conservation?</p>",
+    "body": "<p>Can <span class=\"fl-inline\">P_{12}</span> exceed <span class=\"fl-inline\">P_1+P_2</span> at one detector location without violating probability conservation?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p>Yes. Constructive regions are balanced by destructive regions so that the full normalized distribution remains one.</p>"
+    "answer": "<p>Yes. A positive interference term increases the probability at that location. To check conservation, add the probabilities of all mutually exclusive outputs for the same preparation. A bright fringe can gain probability while dark fringes lose it. Include any lost or absorbed particles in the accounting.</p>"
    }
   ]
  },
@@ -254,7 +254,7 @@ Feynman.add('1-37', 'lessons', [
     "body": "<p>If two alternatives have equal probabilities, can their coherent sum be predicted without phases?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p>No. Relative phase is required; equal magnitudes can reinforce, cancel, or yield an intermediate result.</p>"
+    "answer": "<p>No. If two amplitudes have magnitude <span class=\"fl-inline\">a</span>, their coherent sum has squared magnitude <span class=\"fl-inline\">2a^2(1+\\cos\\delta)</span>, where <span class=\"fl-inline\">\\delta</span> is their relative phase. Equal magnitudes therefore allow anything from zero at opposite phases to <span class=\"fl-inline\">4a^2</span> in phase, subject to the normalization of the full experiment.</p>"
    }
   ]
  },
@@ -299,10 +299,10 @@ Feynman.add('1-37', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Does <i>Δ xΔ p≥</i>ℏ<i>/2</i> say that position and momentum errors must be caused by the same instrument reading?</p>",
+    "body": "<p>Does <span class=\"fl-inline\">\\Delta x\\,\\Delta p\\ge\\hbar/2</span> imply that the two spreads must come from the errors of one simultaneous measurement?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p>No. It constrains the statistical spreads of the quantum state, independent of a particular simultaneous-meter design.</p>"
+    "answer": "<p>No. Prepare many copies of the same state. Measure position on one set and momentum on another. The standard deviations of these two distributions obey the inequality even in the ideal limit of negligible instrumental error.</p>"
    }
   ]
  },
