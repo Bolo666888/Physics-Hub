@@ -604,25 +604,29 @@ Feynman.add('2-11', 'practice', {
    "id": "FRQ-01",
    "page": 17,
    "title": "Dipole density in a molecular sample",
-   "prompt": "<p>A small representative volume contains many neutral molecules. Their vector dipole sum and the sample's weak-field response are measured.</p><p><b>(a)</b> (3 points) Define the molecular dipole vector and state why its origin is unambiguous for a neutral molecule.</p><p><b>(b)</b> (3 points) Define polarization and determine it when a volume <i>V</i> has vector dipole sum <b><i>p</i></b><i><sub>sum</sub></i>.</p><p><b>(c)</b> (3 points) Relate <b><i>P</i></b>, <i>χ<sub>e</sub></i>, <i>κ</i>, and <b><i>E</i></b> for an isotropic linear dielectric.</p><p><b>(d)</b> (3 points) Give two physical reasons the scalar linear relation can fail and name an experimental control for each.</p>"
+   "prompt": "<p>A small representative volume contains many neutral molecules. Their vector dipole sum and the sample's weak-field response are measured.</p><p><b>(a)</b> (3 points) Define the molecular dipole vector and state why its origin is unambiguous for a neutral molecule.</p><p><b>(b)</b> (3 points) Define polarization and determine it when a volume <i>V</i> has vector dipole sum <b><i>p</i></b><i><sub>sum</sub></i>.</p><p><b>(c)</b> (3 points) Relate <b><i>P</i></b>, <i>χ<sub>e</sub></i>, <i>κ</i>, and <b><i>E</i></b> for an isotropic linear dielectric.</p><p><b>(d)</b> (3 points) Give two physical reasons the scalar linear relation can fail and name an experimental control for each.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 17,
    "title": "Molecular symmetry and ensemble averaging",
-   "prompt": "<p>Compare a symmetric nonpolar molecule, an asymmetric polar molecule, and gases made from each at equilibrium.</p><p><b>(a)</b> (3 points) Explain how molecular symmetry can force a permanent dipole to vanish while allowing induced polarization.</p><p><b>(b)</b> (3 points) Explain why a zero-field gas of permanent dipoles can have zero macroscopic polarization.</p><p><b>(c)</b> (3 points) Predict qualitatively how weak-field response differs with temperature and frequency for the two gases.</p><p><b>(d)</b> (3 points) Design a measurement that separates permanent orientation response from induced electronic response.</p>"
+   "prompt": "<p>Compare a symmetric nonpolar molecule, an asymmetric polar molecule, and gases made from each at equilibrium.</p><p><b>(a)</b> (3 points) Explain how molecular symmetry can force a permanent dipole to vanish while allowing induced polarization.</p><p><b>(b)</b> (3 points) Explain why a zero-field gas of permanent dipoles can have zero macroscopic polarization.</p><p><b>(c)</b> (3 points) Predict qualitatively how weak-field response differs with temperature and frequency for the two gases.</p><p><b>(d)</b> (3 points) Design a measurement that separates permanent orientation response from induced electronic response.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "Electronic oscillator derivation",
-   "prompt": "<p>Model an atom's electron distribution as an effective charge bound harmonically to its positive core.</p><p><b>(a)</b> (3 points) Write the driven equation of motion and identify every term and approximation.</p><p><b>(b)</b> (3 points) Derive the static displacement and induced dipole moment.</p><p><b>(c)</b> (3 points) Obtain the polarizability-volume expression and the dilute-gas susceptibility.</p><p><b>(d)</b> (3 points) State two failures of the one-oscillator model and explain what survives qualitatively.</p>"
+   "prompt": "<p>Model an atom's electron distribution as an effective charge bound harmonically to its positive core.</p><p><b>(a)</b> (3 points) Write the driven equation of motion and identify every term and approximation.</p><p><b>(b)</b> (3 points) Derive the static displacement and induced dipole moment.</p><p><b>(c)</b> (3 points) Obtain the polarizability-volume expression and the dilute-gas susceptibility.</p><p><b>(d)</b> (3 points) State two failures of the one-oscillator model and explain what survives qualitatively.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 18,
    "title": "Scaling audit for nonpolar gases",
-   "prompt": "<p>Two nonpolar gases have different number densities and characteristic electronic binding frequencies.</p><p><b>(a)</b> (3 points) Derive the ratio of their dilute susceptibilities in the one-oscillator approximation.</p><p><b>(b)</b> (3 points) Evaluate the ratio when <i>N<sub>2</sub>=3N<sub>1</sub></i>, <i>m<sub>2</sub>=m<sub>1</sub></i>, and <i>ω<sub>0,2</sub>=2ω<sub>0,1</sub></i>.</p><p><b>(c)</b> (3 points) Explain which limit recovers vacuum and which limit represents an extremely rigid atom.</p><p><b>(d)</b> (3 points) Propose a plot that tests density proportionality and identify two causes of curvature.</p>"
+   "prompt": "<p>Two nonpolar gases have different number densities and characteristic electronic binding frequencies. Use the same effective charge magnitude for both oscillators.</p><p><b>(a)</b> (3 points) Derive the ratio of their dilute susceptibilities in the one-oscillator approximation.</p><p><b>(b)</b> (3 points) Evaluate the ratio when <i>N<sub>2</sub>=3N<sub>1</sub></i>, <i>m<sub>2</sub>=m<sub>1</sub></i>, and <i>ω<sub>0,2</sub>=2ω<sub>0,1</sub></i>.</p><p><b>(c)</b> (3 points) Explain which limit recovers vacuum and which limit represents an extremely rigid atom.</p><p><b>(d)</b> (3 points) Propose a plot that tests density proportionality and identify two causes of curvature.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
