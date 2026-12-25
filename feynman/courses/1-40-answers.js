@@ -402,52 +402,102 @@ Feynman.add('1-40', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 26,
-  "why": "<p>The density of modes grows without bound while classical equipartition fails to suppress large frequency. The decisive check is: the same overactive-mode logic extends beyond molecules.</p>"
+  "why": "<p>The number of three-dimensional radiation modes per frequency interval grows as <span class=\"fl-inline\">\\nu^2</span>. With classical energy <span class=\"fl-inline\">kT</span> per mode, the energy up to a cutoff <span class=\"fl-inline\">\\nu_c</span> grows as</p><span class=\"fl-display\">kT\\int_0^{\\nu_c}\\nu^2\\,d\\nu=\\frac{kT\\nu_c^3}{3}</span><p>apart from a geometric factor. Doubling the cutoff multiplies the prediction by eight.</p>",
+  "other": {
+   "A": "<p>At high frequencies the modes become more numerous in a given frequency interval.</p>",
+   "B": "<p>The integral near zero scales as the cube of the interval width and stays finite.</p>",
+   "C": "<p>Equipartition gives equal energy per mode. More modes per frequency interval mean more energy in that interval.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Boltzmann suppression turns off modes whose first accessible excitation is too costly. The decisive check is: discrete energies regulate mode participation.</p>"
+  "why": "<p>For <span class=\"fl-inline\">\\hbar\\omega\\gg kT</span>, the first excitation has a tiny relative weight <span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>. The thermal energy per mode then falls as <span class=\"fl-inline\">\\hbar\\omega e^{-\\hbar\\omega/(kT)}</span>. This exponential beats the polynomial growth in the mode count.</p>",
+  "other": {
+   "B": "<p>Any finite frequency is allowed. High-frequency excitations are rare, leaving a small continuous tail.</p>",
+   "C": "<p>Uniform energy per mode produces the classical divergence when summed over all frequencies.</p>",
+   "D": "<p>Quantum occupation probabilities remain nonnegative. Suppression alone suffices for convergence.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Maxwell recognized that equipartition contradicted known heat-capacity ratios despite kinetic theory's other successes. The decisive check is: treat anomalies as evidence about assumptions.</p>"
+  "why": "<p>Kinetic theory explained gas pressure and monatomic heat capacity. Applying classical equipartition to every molecular vibration also predicted a contribution that measurements often lacked. The pattern identified when the continuous-energy assumption failed and gave a quantitative test for a new model.</p>",
+  "other": {
+   "A": "<p>A mode can exist even when its first energy gap is too large to be appreciably populated.</p>",
+   "B": "<p>The pressure of the ideal gas follows from translational momentum flux, which remains useful when internal modes freeze out.</p>",
+   "C": "<p>Under classical equipartition increasing stiffness reduces the displacement variance while keeping mean potential energy at <span class=\"fl-inline\">kT/2</span>.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The exponent decreases by one. The decisive check is: translate energy changes directly into weight ratios.</p>"
+  "why": "<p>Form the ratio of the two unnormalized weights at the same temperature. The initial energy cancels,</p><span class=\"fl-display\">\\frac{w(E+kT)}{w(E)}=e^{-kT/(kT)}=e^{-1}.</span><p>About 37 percent of the original weight remains.</p>",
+  "other": {
+   "A": "<p>The factor <span class=\"fl-inline\">e</span> would correspond to lowering the energy by <span class=\"fl-inline\">kT</span>.</p>",
+   "B": "<p>The exponent changes by a full unit, so the weight changes even though the temperature stays fixed.</p>",
+   "C": "<p>A finite energy increase at positive temperature leaves a positive exponential weight.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 28,
-  "why": "<p>Since <i>mean(x<sup>2</sup>)=kT/κ</i>, RMS width scales as <i>κ<sup>−1/2</sup></i>. The decisive check is: distinguish variance from standard deviation.</p>"
+  "why": "<p>For <span class=\"fl-inline\">U(x)=\\kappa x^2/2</span>, thermal equilibrium gives <span class=\"fl-inline\">\\kappa\\langle x^2\\rangle=kT</span>. Quadrupling the stiffness divides the variance by four. Taking the square root gives</p><span class=\"fl-display\">\\frac{x'_{\\rm rms}}{x_{\\rm rms}}=\\sqrt{\\frac{\\kappa}{4\\kappa}}=\\frac12.</span>",
+  "other": {
+   "B": "<p>A larger cost for a given displacement makes that displacement less frequent.</p>",
+   "C": "<p>A quarter of the original value applies to the mean square, before taking the square root.</p>",
+   "D": "<p>The mean position stays at zero by symmetry. The root-mean-square position measures the width.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 29,
-  "why": "<p>Each characteristic speed is proportional to <i>√(T/m)</i>. The decisive check is: take the square root of temperature ratios.</p>"
+  "why": "<p>The most probable, mean and root-mean-square speeds each have the form <span class=\"fl-inline\">a\\sqrt{kT/m}</span> with a different numerical constant <span class=\"fl-inline\">a</span>. At the same mass, their ratios after heating are all <span class=\"fl-inline\">\\sqrt{2T/T}=\\sqrt 2</span>.</p>",
+  "other": {
+   "A": "<p>Doubling <span class=\"fl-inline\">T</span> doubles the mean square speed. Doubling a speed scale would require four times the temperature.</p>",
+   "B": "<p>A fourfold velocity scale corresponds to sixteen times the initial mean kinetic energy.</p>",
+   "C": "<p>A higher temperature broadens the velocity distribution, even though each signed component still has zero mean in the rest frame.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 30,
-  "why": "<p>Equilibrium level population balances energetic suppression against number of available microstates. The decisive check is: energy alone is not population when degeneracies differ.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">\\Delta E</span> be the positive energy gap. The upper level wins if</p><span class=\"fl-display\">\\frac{g_u}{g_l}e^{-\\Delta E/(kT)}&gt;1.</span><p>For <span class=\"fl-inline\">g_u/g_l=10</span>, equal populations occur at <span class=\"fl-inline\">kT=\\Delta E/\\ln 10</span>. Heating above that value favors the larger multiplicity.</p>",
+  "other": {
+   "A": "<p>The lower energy favors each individual state. Many upper states can outweigh that single-state advantage.</p>",
+   "B": "<p>At sufficiently low temperature the exponential beats any fixed finite degeneracy ratio.</p>",
+   "D": "<p>Degeneracy counts distinct states with the same energy. Their probabilities add to the level population.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 30,
-  "why": "<p>A system may have the same equilibrium distribution but different relaxation times under different dynamics. The decisive check is: do not infer timescale from a static distribution.</p>"
+  "why": "<p>For two levels with upward and downward rates <span class=\"fl-inline\">a,b</span>, detailed balance gives <span class=\"fl-inline\">p_l a=p_u b</span>. Multiply both rates by ten. The ratio <span class=\"fl-inline\">p_u/p_l=a/b</span> survives while the relaxation time <span class=\"fl-inline\">1/(a+b)</span> falls by a factor of ten.</p>",
+  "other": {
+   "A": "<p>The dimensionless population factor contains no absolute collision rate or clock.</p>",
+   "C": "<p>At equilibrium upward and downward transitions can continue at equal total rates.</p>",
+   "D": "<p>For a thermal equilibrium of two levels the rate ratio must agree with the equilibrium population ratio.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 31,
-  "why": "<p>When <i>U/(kT)</i> varies little, the exponential weight is nearly constant. The decisive check is: compare potential differences, not absolute energy zero.</p>"
+  "why": "<p>Compare two positions using <span class=\"fl-inline\">\\Delta U=U_2-U_1</span>. For <span class=\"fl-inline\">|\\Delta U|\\ll kT</span> the first-order expansion yields</p><span class=\"fl-display\">\\frac{n_2}{n_1}=e^{-\\Delta U/(kT)}\\simeq1-\\frac{\\Delta U}{kT}.</span><p>Small differences throughout the region therefore give nearly uniform density.</p>",
+  "other": {
+   "A": "<p>A large energy difference strongly suppresses population at the higher point.</p>",
+   "B": "<p>Cooling favors the lowest-energy region and tends to concentrate the distribution in a nonuniform potential.</p>",
+   "D": "<p>For an already specified potential <span class=\"fl-inline\">U</span>, mass is absent from the configurational ratio. Increasing it does not flatten <span class=\"fl-inline\">U</span>.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Normalization factorizes, leaving the universal kinetic exponential for velocities. The decisive check is: separability explains independence of distributions.</p>"
+  "why": "<p>The classical energy is <span class=\"fl-inline\">K(\\mathbf v)+U(\\mathbf r)</span>. The equilibrium weight factors into</p><span class=\"fl-display\">e^{-K/(kT)}e^{-U/(kT)}.</span><p>Integrating over positions gives a common factor for every velocity. It cancels on normalization, leaving the Maxwell density at the same temperature.</p>",
+  "other": {
+   "A": "<p>Conservative forces accelerate individual molecules, even while the equilibrium velocity distribution stays stationary.</p>",
+   "B": "<p>A molecule can trade kinetic energy for potential energy along its path. The comparison concerns the distribution over many molecules.</p>",
+   "D": "<p>An additive energy separates the two exponential factors without requiring equal kinetic and potential energies in any one configuration.</p>"
+  }
  },
  "FRQ-01": {
   "page": 32,

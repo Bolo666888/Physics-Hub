@@ -485,77 +485,84 @@ Feynman.add('1-40', 'practice', {
    "page": 14,
    "prompt": "<p>The classical ultraviolet catastrophe arises from</p>",
    "choices": [
-    "Too few field modes.",
-    "Photons having zero frequency only.",
-    "The barometric law.",
-    "Assigning thermal energy to infinitely many high-frequency field modes."
-   ]
+    "The mode density falling too quickly at high frequency.",
+    "A divergence confined to the lowest frequencies.",
+    "A finite total energy spread evenly across frequencies.",
+    "Assigning <span class=\"fl-inline\">kT</span> to each of infinitely many high-frequency modes."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>Quantum theory cures the high-frequency radiation problem because</p>",
+   "prompt": "<p>How does quantum theory remove the high-frequency divergence in the thermal radiation spectrum?</p>",
    "choices": [
-    "Energy quanta ℏ<i>ω</i> make high-frequency excitation improbable when ℏ<i>ω&gt;&gt; kT</i>.",
-    "It deletes electromagnetic waves.",
-    "It makes <i>kT</i> infinite.",
-    "It assigns negative energy to every mode."
-   ]
+    "Energy quanta <span class=\"fl-inline\">\\hbar\\omega</span> make high-frequency excitation unlikely when <span class=\"fl-inline\">\\hbar\\omega\\gg kT</span>.",
+    "It removes all waves above a sharp maximum frequency.",
+    "It predicts every field oscillator has the same energy <span class=\"fl-inline\">kT</span>.",
+    "It cancels the high-frequency energy by adding negative populations."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 14,
    "prompt": "<p>Which historical lesson follows from the specific-heat failure?</p>",
    "choices": [
-    "Experiments should be ignored when a theorem is elegant.",
-    "One failed number makes every prior result useless.",
-    "Classical physics was believed complete by every physicist.",
+    "A mechanically possible mode must contribute equally at every temperature.",
+    "Failure for diatomic heat capacities invalidates the ideal-gas pressure law.",
+    "Replacing every molecular spring by a stiffer classical spring resolves the discrepancy.",
     "A broadly successful theory can reveal a precise domain boundary through persistent quantitative disagreement."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 14,
-   "prompt": "<p>At fixed temperature, increasing a state's energy by <i>kT</i> multiplies its Boltzmann weight by</p>",
+   "prompt": "<p>At fixed <span class=\"fl-inline\">T&gt;0</span>, increasing a state’s energy by <span class=\"fl-inline\">kT</span> multiplies its Boltzmann weight by</p>",
    "choices": [
-    "<i>e</i>",
+    "<span class=\"fl-inline\">e</span>",
     "One",
     "Zero exactly",
-    "<i>e<sup>−1</sup></i>"
-   ]
+    "<span class=\"fl-inline\">e^{-1}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-45",
    "page": 14,
-   "prompt": "<p>A harmonic trap becomes four times stiffer at fixed temperature. Its RMS position becomes</p>",
+   "prompt": "<p>A classical harmonic trap centered at zero becomes four times stiffer at fixed temperature. What happens to the equilibrium root-mean-square position?</p>",
    "choices": [
     "One half as large.",
     "Four times as large.",
     "One quarter as large.",
     "Unchanged."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-46",
    "page": 15,
    "prompt": "<p>Doubling absolute temperature at fixed molecular mass changes all Maxwell speed scales by</p>",
    "choices": [
-    "A factor two",
-    "A factor four",
-    "No factor",
-    "A factor <i>√(2)</i>"
-   ]
+    "A factor of <span class=\"fl-inline\">2</span>",
+    "A factor of <span class=\"fl-inline\">4</span>",
+    "A factor of <span class=\"fl-inline\">1</span>",
+    "A factor of <span class=\"fl-inline\">\\sqrt 2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>A state has low energy but extremely small degeneracy; another has slightly higher energy and enormous degeneracy. Which can dominate?</p>",
+   "prompt": "<p>One level has low energy and small degeneracy. Another lies slightly higher with very large degeneracy. Which level can have the larger equilibrium population?</p>",
    "choices": [
     "The lower energy always, regardless of state count.",
     "The higher energy always, regardless of temperature.",
     "Either, depending on the product of degeneracy and Boltzmann weight.",
     "Neither because degeneracy is unphysical."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-48",
@@ -563,21 +570,23 @@ Feynman.add('1-40', 'practice', {
    "prompt": "<p>Which statement correctly separates equilibrium and kinetics?</p>",
    "choices": [
     "A Boltzmann factor alone fixes every collision time.",
-    "Boltzmann weights describe equilibrium populations; rates determine how quickly equilibrium is reached.",
+    "Boltzmann weights give equilibrium populations. Transition rates set the approach time.",
     "Equilibrium means molecular motion stops.",
-    "Rates determine equilibrium energy ratios independently of detailed balance."
-   ]
+    "An arbitrary ratio of transition rates always produces the Boltzmann distribution."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-49",
    "page": 15,
    "prompt": "<p>Which limit recovers an approximately uniform spatial density in a bounded potential region?</p>",
    "choices": [
-    "Potential-energy variations much larger than <i>kT</i>.",
+    "Potential-energy variations much larger than <span class=\"fl-inline\">kT</span>.",
     "Temperature exactly zero.",
-    "Potential-energy variations much smaller than <i>kT</i>.",
+    "Potential-energy variations much smaller than <span class=\"fl-inline\">kT</span>.",
     "Infinite molecular mass at fixed potential."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-50",
@@ -588,7 +597,8 @@ Feynman.add('1-40', 'practice', {
     "Velocity is the same at every point for each molecule.",
     "The Boltzmann factor separates into position and momentum parts when total energy is their sum.",
     "Potential energy equals kinetic energy event by event."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",
