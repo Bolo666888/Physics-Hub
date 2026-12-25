@@ -723,7 +723,7 @@ Feynman.add('1-50', 'practice', {
    "id": "FRQ-18",
    "page": 18,
    "title": "RMS power and phases",
-   "prompt": "<p>The voltage across an <span class=\"fl-inline\">8.0\\,\\Omega</span> resistor is <span class=\"fl-inline\">v(t)=12+10\\cos(\\omega_0t)+4\\cos(3\\omega_0t+\\delta)</span> in volts.</p><p><b>(a) (3 points)</b> Find <i>mean(v<sup>2</sup>)</i> for any <i>δ</i>.</p><p><b>(b) (3 points)</b> Find RMS voltage and average power.</p><p><b>(c) (3 points)</b> Find the separate DC, fundamental, and third-harmonic power contributions.</p><p><b>(d) (3 points)</b> Explain which electrical quantities can still depend on <i>δ</i>.</p>",
+   "prompt": "<p>The voltage across an <span class=\"fl-inline\">8.0\\,\\Omega</span> resistor is <span class=\"fl-inline\">v(t)=12+10\\cos(\\omega_0t)+4\\cos(3\\omega_0t+\\delta)</span> in volts.</p><p><b>(a) (3 points)</b> Find the mean square voltage <span class=\"fl-inline\">\\langle v^2\\rangle</span> over one fundamental period for arbitrary <span class=\"fl-inline\">\\delta</span>.</p><p><b>(b) (3 points)</b> Find RMS voltage and average power.</p><p><b>(c) (3 points)</b> Find the separate DC, fundamental, and third-harmonic power contributions.</p><p><b>(d) (3 points)</b> Explain which electrical quantities can still depend on <i>δ</i>.</p>",
    "section": "5"
   },
   {
