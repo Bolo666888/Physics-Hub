@@ -695,19 +695,22 @@ Feynman.add('3-09', 'practice', {
    "id": "FRQ-14",
    "page": 17,
    "title": "Spontaneous emission boundary",
-   "prompt": "<p>An excited ammonia molecule is placed in an ideal empty cavity with no prescribed classical field.</p><p><b>(a) (3 points)</b> Explain why the semiclassical driven Hamiltonian predicts no stimulated transition.</p><p><b>(b) (3 points)</b> State what a quantized field adds.</p><p><b>(c) (3 points)</b> Distinguish spontaneous and stimulated scaling.</p><p><b>(d) (3 points)</b> Change the cavity mode density and predict an effect.</p>"
+   "prompt": "<p>An excited ammonia molecule is placed in an ideal empty cavity with no prescribed classical field.</p><p><b>(a) (3 points)</b> Explain why the semiclassical driven Hamiltonian predicts no stimulated transition.</p><p><b>(b) (3 points)</b> State what a quantized field adds.</p><p><b>(c) (3 points)</b> Distinguish spontaneous and stimulated scaling.</p><p><b>(d) (3 points)</b> Change the cavity mode density and predict an effect.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Maser state selection",
-   "prompt": "<p>A beam contains both inversion states before entering the microwave cavity.</p><p><b>(a) (3 points)</b> Explain how a static gradient sorts the states.</p><p><b>(b) (3 points)</b> Choose which branch to send into the cavity for gain.</p><p><b>(c) (3 points)</b> Describe resonant stimulated emission and the role of the cavity.</p><p><b>(d) (3 points)</b> Reverse the selector and predict cavity behavior.</p>"
+   "prompt": "<p>A beam contains both inversion states before entering the microwave cavity.</p><p><b>(a) (3 points)</b> Explain how a static gradient sorts the states.</p><p><b>(b) (3 points)</b> Choose which branch to send into the cavity for gain.</p><p><b>(c) (3 points)</b> Describe resonant stimulated emission and the role of the cavity.</p><p><b>(d) (3 points)</b> Reverse the selector and predict cavity behavior.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Maser threshold audit",
-   "prompt": "<p>A designer has an inverted beam but observes no sustained oscillation.</p><p><b>(a) (3 points)</b> List the additional elements needed beyond inversion.</p><p><b>(b) (3 points)</b> Formulate the qualitative gain-versus-loss threshold.</p><p><b>(c) (3 points)</b> Name observables that distinguish below and above threshold.</p><p><b>(d) (3 points)</b> Reduce the cavity quality factor and predict the threshold shift.</p>"
+   "prompt": "<p>A designer has an inverted beam but observes no sustained oscillation.</p><p><b>(a) (3 points)</b> List the additional elements needed beyond inversion.</p><p><b>(b) (3 points)</b> Formulate the qualitative gain-versus-loss threshold.</p><p><b>(c) (3 points)</b> Name observables that distinguish below and above threshold.</p><p><b>(d) (3 points)</b> Reduce the cavity quality factor and predict the threshold shift.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
