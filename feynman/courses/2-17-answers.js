@@ -2,81 +2,81 @@ Feynman.add('2-17', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The definition integrates the total local Lorentz force per charge around the circuit. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Along an oriented circuit, add the tangential driving force per unit charge times each line element.</p><span class=\"fl-display\">\\mathcal E=\\oint_C\\frac{\\mathbf F_{\\rm drive}}{q}\\cdot d\\boldsymbol\\ell.</span><p>The result measures work per charge in volts. In electromagnetic induction the electric and motional contributions are supplied by the Lorentz force law.</p>",
   "other": {
-   "A": "<p>Flux has weber units, not volts. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Emf is energy per charge, not net force. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Ohm's law would give voltage as current times resistance, not this ratio. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Flux has weber units, not volts.</p>",
+   "C": "<p>Emf is energy per charge, not net force.</p>",
+   "D": "<p>Ohm's law would give voltage as current times resistance, not this ratio.</p>"
   }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Electric force and magnetic force from material motion supply the two induction contributions. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>The charge velocity is the sum of wire velocity and drift along the thin wire. The drift cross field contribution is perpendicular to that wire and drops out of the tangential projection. Thus the electromagnetic emf is</p><span class=\"fl-display\">\\mathcal E=\\oint_C(\\mathbf E+\\mathbf v_{\\rm wire}\\times\\mathbf B)\\cdot d\\boldsymbol\\ell.</span>",
   "other": {
-   "A": "<p>This is a scalar and cannot represent force per charge. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Fields and cross product are interchanged. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>A magnetic gradient is not the Lorentz velocity force. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>This is a scalar and cannot represent force per charge.</p>",
+   "B": "<p>Fields and cross product are interchanged.</p>",
+   "C": "<p>A magnetic gradient is not the Lorentz velocity force.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Both area-rate and direct magnetic-force integration give this product. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>The moving rod sweeps area <span class=\"fl-inline\">wv\\,dt</span> in time <span class=\"fl-inline\">dt</span>. Multiplying by the uniform normal field gives the flux change in magnitude. Equivalently, integrate the motional force per charge <span class=\"fl-inline\">vB</span> along the rod.</p><span class=\"fl-display\">|\\mathcal E|=B\\frac{dA}{dt}=Bwv</span><p>Here <span class=\"fl-inline\">dA/dt</span> denotes the positive swept area per second.</p>",
   "other": {
-   "B": "<p>Only one bar length enters the line integral. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Faster motion increases emf. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Length scaling and units are wrong. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Only one bar length enters the line integral.</p>",
+   "C": "<p>Faster motion increases emf.</p>",
+   "D": "<p>Length scaling and units are wrong.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Under this condition the transport of its boundary relates area-rate to the motional integral. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>The contour follows the stationary rails and the moving crossbar. The contacts change which rail points belong to the contour, but the added rail lengths are along the rails. A tangential contour motion contributes nothing to <span class=\"fl-inline\">(\\mathbf v\\times\\mathbf B)\\cdot d\\boldsymbol\\ell</span>. The moving bar supplies the entire swept area rate <span class=\"fl-inline\">wv</span> and the same signed emf as the flux calculation.</p>",
   "other": {
-   "A": "<p>External mechanical work supplies energy; magnetic force redirects charge motion. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>The result here can occur with no electrostatic circulation. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>They do not; a time derivative is required. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>External mechanical work supplies energy; magnetic force redirects charge motion.</p>",
+   "C": "<p>A conservative electric field has zero circulation around the circuit. It cannot account for the nonzero motional emf by itself.</p>",
+   "D": "<p>Flux has units of volt seconds, so its rate of change has the units of emf.</p>"
   }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 7,
-  "why": "<p>This is Maxwell-Faraday law. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Apply Stokes' theorem to the electric circulation around a fixed contour. The result for arbitrary small surfaces is</p><span class=\"fl-display\">\\nabla\\times\\mathbf E=-\\frac{\\partial\\mathbf B}{\\partial t}.</span><p>This Maxwell–Faraday equation connects local circulation to the field change at fixed position.</p>",
   "other": {
-   "A": "<p>Divergence and vector types do not match the induction law. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>That is not Maxwell-Faraday and omits current and constants. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Changing magnetic field can create nonzero circulating electric field. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Divergence and vector types do not match the induction law.</p>",
+   "B": "<p>That is not Maxwell-Faraday and omits current and constants.</p>",
+   "D": "<p>Changing magnetic field can create nonzero circulating electric field.</p>"
   }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 8,
-  "why": "<p>A wire supplies mobile charges but is not the source of Maxwell-Faraday field. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Maxwell–Faraday induction applies to any fixed imaginary contour, including one in vacuum. If the flux through the contour changes, <span class=\"fl-inline\">\\oint\\mathbf E\\cdot d\\boldsymbol\\ell</span> is nonzero. Inserting a wire gives mobile charges a path along which to respond.</p>",
   "other": {
-   "B": "<p>Emf can be defined around an imaginary curve with no current. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Net charge is unrelated to existence of induced circulation. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Fields exist in vacuum. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Emf can be defined around an imaginary curve with no current.</p>",
+   "C": "<p>Net charge is unrelated to existence of induced circulation.</p>",
+   "D": "<p>Fields exist in vacuum.</p>"
   }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Changing magnetic flux produces nonzero circulation, unlike a static gradient field. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>The circulation of a static potential field <span class=\"fl-inline\">-\\nabla\\phi</span> is zero because the potential returns to its starting value. For a fixed loop with changing magnetic flux, <span class=\"fl-inline\">\\oint\\mathbf E\\cdot d\\boldsymbol\\ell=-d\\Phi_B/dt</span> can be nonzero. An induced field therefore need not have a single-valued scalar potential.</p>",
   "other": {
-   "B": "<p>Its geometry depends on the changing magnetic field and is often azimuthal. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>It accelerates charges. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Both electric fields have volts-per-meter units. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>Its geometry depends on the changing magnetic field and is often azimuthal.</p>",
+   "C": "<p>It accelerates charges.</p>",
+   "D": "<p>Both electric fields have volts-per-meter units.</p>"
   }
  },
  "MCQ-08": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Both can contribute to one material-loop emf. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>A changing field through a stationary loop produces electric circulation. A wire moving through a steady field can instead have a motional contribution. For a thin material loop these combine as</p><span class=\"fl-display\">\\oint_C(\\mathbf E+\\mathbf v\\times\\mathbf B)\\cdot d\\boldsymbol\\ell=-\\frac{d\\Phi_B}{dt}.</span><p>The compact right-hand side gives the total without separately displaying the two mechanisms.</p>",
   "other": {
-   "A": "<p>Charge definition is unchanged. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Lorentz force remains fundamental. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>No monopole is involved. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Charge definition is unchanged.</p>",
+   "C": "<p>Lorentz force remains fundamental.</p>",
+   "D": "<p>No monopole is involved.</p>"
   }
  },
  "MCQ-09": {

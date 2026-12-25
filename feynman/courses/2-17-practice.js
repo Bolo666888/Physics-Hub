@@ -9,62 +9,68 @@ Feynman.add('2-17', 'practice', {
     "Closed-loop accumulated tangential force per charge.",
     "Mechanical force on the whole wire.",
     "Resistance divided by current."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>For a thin moving material circuit, which integrand gives total force per charge along the wire?</p>",
+   "prompt": "<p>In a thin moving wire with carrier drift along its tangent, which vector must be dotted with <span class=\"fl-inline\">d\\boldsymbol\\ell</span> to find the electromagnetic emf contribution?</p>",
    "choices": [
-    "<b><i>v</i></b> <i>·</i> <b><i>B</i></b>",
-    "<b><i>B</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b>",
-    "<b><i>E</i></b> <i>-</i> ∇ <b><i>B</i></b>",
-    "<b><i>E</i></b> <i>+</i> <b><i>v</i></b><i><sub>wire</sub>×</i> <b><i>B</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf v_{\\rm wire}\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf B+\\mathbf v_{\\rm wire}\\times\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\mathbf E-\\nabla B</span>",
+    "<span class=\"fl-inline\">\\mathbf E+\\mathbf v_{\\rm wire}\\times\\mathbf B</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>A bar of width <i>w</i> moves at speed <i>v</i> through perpendicular uniform <i>B</i>. What emf magnitude results?</p>",
+   "prompt": "<p>A sliding bar of length <span class=\"fl-inline\">w</span> moves at speed <span class=\"fl-inline\">v</span> perpendicular to its length in a uniform field <span class=\"fl-inline\">B</span> normal to the plane of motion. What is the magnitude of the motional emf?</p>",
    "choices": [
-    "<i>Bwv</i>",
-    "<i>Bw<sup>2</sup>v</i>",
-    "<i>Bw/v</i>",
-    "<i>Bv/w</i>"
-   ]
+    "<span class=\"fl-inline\">Bwv</span>",
+    "<span class=\"fl-inline\">Bw^2v</span>",
+    "<span class=\"fl-inline\">Bw/v</span>",
+    "<span class=\"fl-inline\">Bv/w</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>Why do flux-rate and magnetic-force calculations agree for a sliding bar?</p>",
+   "prompt": "<p>Why do flux-rate and magnetic-force calculations agree for a bar sliding on fixed straight rails in a steady uniform field normal to the circuit?</p>",
    "choices": [
     "Magnetic force performs all work on charges.",
-    "The same persistent material loop deforms through a fixed field.",
+    "The bar sweeps the changing area and supplies the entire motional emf along the contour.",
     "The electric field must be electrostatic.",
     "Flux and emf have the same units."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
    "prompt": "<p>Which differential equation describes electric field produced by changing magnetic field?</p>",
    "choices": [
-    "∇ <i>·</i> <b><i>E</i></b> <i>=-∂</i> <b><i>B</i></b> <i>/∂ t</i>",
-    "∇ <i>×</i> <b><i>B</i></b> <i>=-∂</i> <b><i>E</i></b> <i>/∂ t</i>",
-    "∇ <i>×</i> <b><i>E</i></b> <i>=-∂</i> <b><i>B</i></b> <i>/∂ t</i>",
-    "<b><i>E</i></b> <i>=</i> <b><i>0</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=-\\partial_t\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=-\\partial_t\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf E=0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
    "prompt": "<p>Does an induced electric field require a conducting wire?</p>",
    "choices": [
-    "No; it exists in space when magnetic field changes.",
+    "No. A changing magnetic field produces electric circulation even in vacuum.",
     "Yes, because emf is resistance times current.",
     "Only if net electric charge is zero.",
     "Yes, because fields live only inside metals."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-17', 'practice', {
     "It is always radial.",
     "It cannot exert force.",
     "It has no units."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-17', 'practice', {
     "Separate motional magnetic and changing-field electric mechanisms.",
     "A violation of Lorentz force.",
     "A necessary magnetic monopole."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
