@@ -2,101 +2,101 @@ Feynman.add('3-18', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The spin-one rotation coefficient into the photon-axis <i>m=+1</i> component supplies the plus-cosine half-angle form. Deeper check: Reverse initial <i>m</i>.</p>",
+  "why": "<p>With the daughter in <span class=\"fl-inline\">j=0</span>, right helicity selects the <span class=\"fl-inline\">+1</span> component along the photon axis. Rotating the initial <span class=\"fl-inline\">m=1</span> state supplies two spin-half factors of <span class=\"fl-inline\">\\cos(\\theta/2)</span>.</p><span class=\"fl-display\">A_R=a\\cos^2(\\theta/2)=a(1+\\cos\\theta)/2.</span><p>Reversing the initial projection exchanges the forward and backward weights, giving <span class=\"fl-inline\">a\\sin^2(\\theta/2)</span> in this convention.</p>",
   "other": {
-   "A": "<p>The alternative \"<i>asinθ</i>\" combines coherent routes or detected polarization records incorrectly. In E1 spin-one rotation amplitudes, the complete-event amplitude instead gives \"<i>a(1+cosθ)/2</i>.\"</p>",
-   "B": "<p>The alternative \"<i>a(1-cosθ)/2</i>, which incorrectly swaps the forward and backward helicity factors\" combines coherent routes or detected polarization records incorrectly. In E1 spin-one rotation amplitudes, the complete-event amplitude instead gives \"<i>a(1+cosθ)/2</i>.\"</p>",
-   "C": "<p>The alternative \"A constant zero for every direction\" combines coherent routes or detected polarization records incorrectly. In E1 spin-one rotation amplitudes, the complete-event amplitude instead gives \"<i>a(1+cosθ)/2</i>.\"</p>"
+   "A": "<p>The sine would vanish forward, where the full initial projection can go into a right-helicity photon.</p>",
+   "B": "<p>This coefficient selects the opposite initial projection. At <span class=\"fl-inline\">\\theta=0</span> it vanishes.</p>",
+   "C": "<p>Angular momentum allows right helicity along the initial axis. Only the backward limit of this channel is forbidden.</p>"
   }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Squaring the two orthogonal helicity amplitudes separately cancels the linear cosine terms in their sum. Deeper check: Compare forward and backward analyzer counts.</p>",
+  "why": "<p>For the prepared <span class=\"fl-inline\">m=1</span> state, the two helicities are distinct outcomes. Set <span class=\"fl-inline\">u=\\cos\\theta</span> and sum their squared amplitudes.</p><span class=\"fl-display\">I=\\frac{|a|^2}{4}[(1+u)^2+(1-u)^2]</span><span class=\"fl-display\">=\\frac{|a|^2}{2}(1+u^2).</span><p>Forward and backward totals agree even though the occupied helicities interchange. A right-helicity filter alone would pass the forward beam and block the backward beam.</p>",
   "other": {
-   "A": "<p>The alternative \"<i>sin<sup>2</sup>θ</i> only\" combines coherent routes or detected polarization records incorrectly. In polarization-resolved E1 emission, the complete-event amplitude instead gives \"<i>1+cos<sup>2</sup>θ</i> up to scale.\"</p>",
-   "C": "<p>The alternative \"<i>1+cosθ</i> with a spurious forward-backward asymmetry after the two helicities are summed\" combines coherent routes or detected polarization records incorrectly. In polarization-resolved E1 emission, the complete-event amplitude instead gives \"<i>1+cos<sup>2</sup>θ</i> up to scale.\"</p>",
-   "D": "<p>The claim \"A direction-independent constant\" changes a preparation, symmetry, or distinguishable final-state record that polarization-resolved E1 emission holds fixed. The explicit construction yields \"<i>1+cos<sup>2</sup>θ</i> up to scale.\"</p>"
+   "A": "<p>A zero along the axis would fit an initial <span class=\"fl-inline\">m=0</span> dipole. The prepared <span class=\"fl-inline\">m=1</span> state radiates along that axis.</p>",
+   "C": "<p>The term linear in <span class=\"fl-inline\">\\cos\\theta</span> changes sign between helicities and cancels in their sum.</p>",
+   "D": "<p>Averaging an isotropic population over initial projections could remove the angular variation. Here only one projection is prepared.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The electric dipole operator is parity odd, so a nonzero matrix element connects opposite parity eigenvalues. Deeper check: Diagnose a mixed-multipole line.</p>",
+  "why": "<p>Inverting coordinates changes the electric dipole operator <span class=\"fl-inline\">\\mathbf d</span> to <span class=\"fl-inline\">-\\mathbf d</span>. For parity eigenstates the matrix element must therefore satisfy</p><span class=\"fl-display\">\\langle f|\\mathbf d|i\\rangle=-\\pi_f\\pi_i\\langle f|\\mathbf d|i\\rangle.</span><p>A nonzero result requires <span class=\"fl-inline\">\\pi_f\\pi_i=-1</span>. An apparent E1 and M1 admixture for one pair of levels would call for checking parity mixing or unresolved lines, since M1 requires equal parities.</p>",
   "other": {
-   "B": "<p>The claim \"They must have the same parity like M1\" assigns parity to an incomplete directional state or uses the wrong multipole rule. Under E1 and M1 parity selection, \"Initial and final material states have opposite parity\" follows.</p>",
-   "C": "<p>The claim \"Neither state may possess parity\" assigns parity to an incomplete directional state or uses the wrong multipole rule. Under E1 and M1 parity selection, \"Initial and final material states have opposite parity\" follows.</p>",
-   "D": "<p>The alternative \"Photon direction alone fixes both material parities\" combines the wrong photon polarization or propagation-axis label. Applying E1 and M1 parity selection gives \"Initial and final material states have opposite parity.\"</p>"
+   "B": "<p>The magnetic dipole is axial and even under inversion. The electric dipole has the opposite transformation.</p>",
+   "C": "<p>Many transitions connect states of perfectly definite parity. The selection rule specifies their relative signs.</p>",
+   "D": "<p>Inversion transforms both states and the operator. A single emission direction determines neither absolute parity.</p>"
   }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The dipole amplitude is proportional to <b><i>ε</i></b><i><sub>∥</sub> <sup>*</sup>·x̂=cosθ</i>; the circular intermediate routes give the same result. Deeper check: Rotate the analyzer slightly from the null.</p>",
+  "why": "<p>For the isotropic dipole scatterer, project the incident polarization onto the selected transverse direction. Only the <span class=\"fl-inline\">x</span> component contributes.</p><span class=\"fl-display\">A_\\parallel=ac\\,\\boldsymbol\\epsilon_\\parallel^*\\!\\cdot\\hat{\\mathbf x}=ac\\cos\\theta.</span><p>At <span class=\"fl-inline\">\\theta=\\pi/2</span> the whole transverse plane is orthogonal to <span class=\"fl-inline\">x</span>. Changing observation angle by <span class=\"fl-inline\">\\delta</span> gives <span class=\"fl-inline\">A_\\parallel\\simeq-ac\\delta</span>, whereas rotating the analyzer alone at that direction keeps the null.</p>",
   "other": {
-   "A": "<p>The alternative \"<i>acsinθ</i>\" combines coherent routes or detected polarization records incorrectly. In declared dipole-scattering geometry, the complete-event amplitude instead gives \"<i>accosθ</i>.\"</p>",
-   "B": "<p>The alternative \"Zero at every angle\" combines coherent routes or detected polarization records incorrectly. In declared dipole-scattering geometry, the complete-event amplitude instead gives \"<i>accosθ</i>.\"</p>",
-   "D": "<p>The alternative \"<i>ac(1+cos<sup>2</sup>θ)</i> as an amplitude\" combines coherent routes or detected polarization records incorrectly. In declared dipole-scattering geometry, the complete-event amplitude instead gives \"<i>accosθ</i>.\"</p>"
+   "A": "<p>The sine is associated with the analyzer's longitudinal laboratory component. The incident electric field points along <span class=\"fl-inline\">x</span>.</p>",
+   "B": "<p>Forward scattering preserves the incident polarization, giving amplitude <span class=\"fl-inline\">ac</span> at zero angle.</p>",
+   "D": "<p>This resembles an intensity summed over polarizations. A selected amplitude changes sign across the right-angle null.</p>"
   }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The same detected polarization receives indistinguishable routes, so their amplitudes add and cancel before squaring. Deeper check: Use the null as a perturbation sensor.</p>",
+  "why": "<p>Resolve <span class=\"fl-inline\">\\hat{\\mathbf x}</span> into its two circular components. Their projections onto <span class=\"fl-inline\">\\hat{\\mathbf y}</span> are opposite, and both reach the same analyzer output. Their sum is <span class=\"fl-inline\">ac\\,\\hat{\\mathbf y}\\cdot\\hat{\\mathbf x}=0</span>.</p><p>A small incident <span class=\"fl-inline\">y</span> admixture <span class=\"fl-inline\">\\eta</span> gives a leakage amplitude <span class=\"fl-inline\">ac\\eta</span> to first order. Its intensity is proportional to <span class=\"fl-inline\">|\\eta|^2</span>.</p>",
   "other": {
-   "A": "<p>The alternative \"No intermediate angular-momentum state is excited\" combines coherent routes or detected polarization records incorrectly. In declared coherent polarization cancellation, the complete-event amplitude instead gives \"Two coherent intermediate contributions cancel with opposite signs; equivalently <i>ŷ·x̂=0</i>.\"</p>",
-   "C": "<p>The claim \"Orthogonal probabilities are subtracted after detection\" changes a preparation, symmetry, or distinguishable final-state record that declared coherent polarization cancellation holds fixed. The explicit construction yields \"Two coherent intermediate contributions cancel with opposite signs; equivalently <i>ŷ·x̂=0</i>.\"</p>",
-   "D": "<p>The alternative \"Energy conservation forbids all scattered light\" combines coherent routes or detected polarization records incorrectly. In declared coherent polarization cancellation, the complete-event amplitude instead gives \"Two coherent intermediate contributions cancel with opposite signs; equivalently <i>ŷ·x̂=0</i>.\"</p>"
+   "A": "<p>Both circular components participate. An analyzer with a nonzero <span class=\"fl-inline\">x</span> projection can detect their contribution away from the dipole axis.</p>",
+   "C": "<p>Probabilities for distinct records add. The zero arises from cancellation before the detector records a result.</p>",
+   "D": "<p>Elastic scattering can conserve energy into many directions. This null follows from the polarization projection.</p>"
   }
  },
  "MCQ-06": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Detector probability is the absolute square of the complete amplitude. Deeper check: Add a small isotropic amplitude.</p>",
+  "why": "<p>Multiply the amplitude by its complex conjugate. For real <span class=\"fl-inline\">\\theta</span> the two cosine factors give <span class=\"fl-inline\">\\cos^2\\theta</span>, so reversing the sign of <span class=\"fl-inline\">\\cos\\theta</span> leaves the detected intensity unchanged.</p><p>With an extra coherent isotropic amplitude <span class=\"fl-inline\">b</span> in this same channel the intensity becomes</p><span class=\"fl-display\">I\\propto |ac\\cos\\theta+b|^2.</span><p>At a right angle the residual is <span class=\"fl-inline\">|b|^2</span>. Elsewhere the interference term can distinguish the two signs.</p>",
   "other": {
-   "A": "<p>The alternative \"<i>|ac|cosθ</i>\" combines coherent routes or detected polarization records incorrectly. In scattering amplitude-to-intensity rule, the complete-event amplitude instead gives \"<i>|ac|<sup>2</sup>cos<sup>2</sup>θ</i>.\"</p>",
-   "B": "<p>The alternative \"<i>|ac|<sup>2</sup>cosθ</i>\" combines coherent routes or detected polarization records incorrectly. In scattering amplitude-to-intensity rule, the complete-event amplitude instead gives \"<i>|ac|<sup>2</sup>cos<sup>2</sup>θ</i>.\"</p>",
-   "C": "<p>The alternative \"<i>|ac|<sup>4</sup>cos<sup>4</sup>θ</i> after squaring twice\" combines coherent routes or detected polarization records incorrectly. In scattering amplitude-to-intensity rule, the complete-event amplitude instead gives \"<i>|ac|<sup>2</sup>cos<sup>2</sup>θ</i>.\"</p>"
+   "A": "<p>This expression can be negative in the backward hemisphere and scales linearly with the amplitude magnitude.</p>",
+   "B": "<p>Complex conjugation leaves a real cosine unchanged, so it contributes a second cosine to the product.</p>",
+   "C": "<p>This squares the intensity again. Doubling the amplitude would then incorrectly multiply counts by sixteen.</p>"
   }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The singlet's rotation and exchange properties are compatible with a symmetric two-photon final state. Deeper check: Contrast lifetimes.</p>",
+  "why": "<p>In the ground state, a singlet has total <span class=\"fl-inline\">J=0</span>. Two back-to-back photons of equal local helicity have zero net projection, and a Bose-symmetric pair can carry <span class=\"fl-inline\">J=0</span>. For <span class=\"fl-inline\">J=1</span> the exchange and rotation requirements exclude two real photons.</p><p>In vacuum the triplet instead decays primarily through three photons. The extra electromagnetic coupling helps account for its longer lifetime.</p>",
   "other": {
-   "B": "<p>The statement \"Every triplet magnetic state equally\" violates angular-momentum addition or magnetic-substate counting. The construction in positronium rotation and exchange selection yields \"The spin singlet.\"</p>",
-   "C": "<p>The absolute claim \"Only a classical unpolarized mixture\" ignores a stated polarization, multiplet, or symmetry condition. The restricted result from positronium rotation and exchange selection is \"The spin singlet.\"</p>",
-   "D": "<p>The alternative \"Neither singlet nor triplet\" combines coherent routes or detected polarization records incorrectly. In positronium rotation and exchange selection, the complete-event amplitude instead gives \"The spin singlet.\"</p>"
+   "B": "<p>The triplet has <span class=\"fl-inline\">J=1</span> for all three projections. None removes the two-photon symmetry restriction.</p>",
+   "C": "<p>A pure singlet already has the required symmetry. Classical averaging is unnecessary.</p>",
+   "D": "<p>The singlet can feed the allowed zero-angular-momentum two-photon combination.</p>"
   }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Orthogonal joint components give norm two and rotational constraints fix their coherent relative sign in the chosen convention. Deeper check: Transform to a linear basis.</p>",
+  "why": "<p>The opposite flight directions let equal local helicities give zero total projection. The annihilation amplitude fixes the relative minus sign in the lesson's convention. The joint states are orthogonal, so their unscaled difference has squared norm two.</p><p>For <span class=\"fl-inline\">|x\\rangle=(|R\\rangle+|L\\rangle)/\\sqrt2</span> and opposite local circular conventions for the two beams, substitution gives, up to overall phase,</p><span class=\"fl-display\">|\\Psi\\rangle=(|yx\\rangle-|xy\\rangle)/\\sqrt2.</span><p>Thus a common pair of linear analyzers always gives crossed labels.</p>",
   "other": {
-   "A": "<p>The numerical or algebraic form \"<i>(|RL</i>⟩<i>+|LR</i>⟩<i>)/2</i>\" fails normalization or a special-angle check. Evaluating normalized entangled positronium state produces \"<i>(|RR</i>⟩<i>-|LL</i>⟩<i>)/√(2)</i>.\"</p>",
-   "B": "<p>The numerical or algebraic form \"A 50-50 classical mixture with no phase\" fails normalization or a special-angle check. Evaluating normalized entangled positronium state produces \"<i>(|RR</i>⟩<i>-|LL</i>⟩<i>)/√(2)</i>.\"</p>",
-   "D": "<p>The numerical or algebraic form \"<i>|RR</i>⟩<i>-|LL</i>⟩ without normalization\" fails normalization or a special-angle check. Evaluating normalized entangled positronium state produces \"<i>(|RR</i>⟩<i>-|LL</i>⟩<i>)/√(2)</i>.\"</p>"
+   "A": "<p>Opposite local helicities contribute total projection <span class=\"fl-inline\">\\pm2\\hbar</span> here. The proposed coefficients also give norm squared <span class=\"fl-inline\">1/2</span>.</p>",
+   "B": "<p>Randomizing the relative phase would allow parallel linear outcomes at equal analyzer angles.</p>",
+   "D": "<p>The two unit-length components are orthogonal. Without the factor <span class=\"fl-inline\">1/\\sqrt2</span> the outcome probabilities sum to two.</p>"
   }
  },
  "MCQ-09": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Tracing over the partner removes the joint off-diagonal terms and leaves equal local helicity populations. Deeper check: Explain why no controllable signal follows.</p>",
+  "why": "<p>Trace out photon 2. The cross term contains <span class=\"fl-inline\">\\langle L|R\\rangle_2=0</span>, so only the two diagonal weights remain.</p><span class=\"fl-display\">\\rho_1=\\tfrac12(|R\\rangle\\langle R|+|L\\rangle\\langle L|)=I/2.</span><p>Any local rank-one analyzer passes half the photons. Changing a distant analyzer without selecting its outcomes leaves this distribution unchanged, so local counts cannot carry a message.</p>",
   "other": {
-   "A": "<p>The alternative \"It has a definite right helicity\" combines the wrong photon polarization or propagation-axis label. Applying positronium conditional correlations gives \"Its reduced polarization state is unpolarized.\"</p>",
-   "C": "<p>The alternative \"It is in a pure linear polarization\" combines the wrong photon polarization or propagation-axis label. Applying positronium conditional correlations gives \"Its reduced polarization state is unpolarized.\"</p>",
-   "D": "<p>The claim \"It has no quantum state until a signal arrives\" changes a preparation, symmetry, or distinguishable final-state record that positronium conditional correlations holds fixed. The explicit construction yields \"Its reduced polarization state is unpolarized.\"</p>"
+   "A": "<p>The <span class=\"fl-inline\">LL</span> branch supplies left helicity with probability one-half.</p>",
+   "C": "<p>A pure linear state would have a transmitting axis of probability one and nonzero circular-basis coherence.</p>",
+   "D": "<p>The reduced density matrix predicts all local counts before the partners compare their records.</p>"
   }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 6,
-  "why": "<p>A rotation or inversion changes direction and therefore the relation between spin projection and the <i>R/L</i> name. Deeper check: Translate between lab circular polarization and helicity.</p>",
+  "why": "<p>Along a common laboratory <span class=\"fl-inline\">z</span> axis the spin projection of a photon of helicity <span class=\"fl-inline\">\\lambda=\\pm1</span> is <span class=\"fl-inline\">\\hbar\\lambda</span> for propagation along <span class=\"fl-inline\">+z</span> and <span class=\"fl-inline\">-\\hbar\\lambda</span> for propagation along <span class=\"fl-inline\">-z</span>. Thus <span class=\"fl-inline\">RR</span> gives opposite laboratory projections.</p><p>Conversely, fixing the same laboratory spin projection for both beams requires opposite local helicity labels.</p>",
   "other": {
-   "A": "<p>The claim \"Both labels use one fixed laboratory arrow by definition\" changes a preparation, symmetry, or distinguishable final-state record that direction-relative photon helicity holds fixed. The explicit construction yields \"Each helicity is defined along that photon's own momentum, whose axes are opposite.\"</p>",
-   "B": "<p>The alternative \"Helicity is identical to parity\" combines the wrong photon polarization or propagation-axis label. Applying direction-relative photon helicity gives \"Each helicity is defined along that photon's own momentum, whose axes are opposite.\"</p>",
-   "D": "<p>The alternative \"Opposite momenta make the photons distinguishable classical particles\" combines the wrong photon polarization or propagation-axis label. Applying direction-relative photon helicity gives \"Each helicity is defined along that photon's own momentum, whose axes are opposite.\"</p>"
+   "A": "<p>A fixed laboratory projection and a helicity projection coincide only for the beam traveling along the chosen positive axis.</p>",
+   "B": "<p>Helicity is a spin projection along momentum. Inversion reverses the momentum and flips helicity, exchanging the two labels.</p>",
+   "D": "<p>The two directions identify different modes. The photons still obey Bose symmetry under exchange.</p>"
   }
  },
  "MCQ-11": {

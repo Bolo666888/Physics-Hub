@@ -3,46 +3,50 @@ Feynman.add('3-18', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>For E1 emission from <i>j=1,m=1</i> to <i>j=0</i>, what is the right-helicity amplitude?</p>",
+   "prompt": "<p>For E1 emission from <span class=\"fl-inline\">j=1,m=1</span> to <span class=\"fl-inline\">j=0</span>, take the forward right-helicity amplitude to be <span class=\"fl-inline\">a</span>. What is this amplitude at polar angle <span class=\"fl-inline\">\\theta</span> in the reference plane?</p>",
    "choices": [
-    "<i>asinθ</i>.",
-    "<i>a(1-cosθ)/2</i>, which incorrectly swaps the forward and backward helicity factors.",
-    "A constant zero for every direction.",
-    "<i>a(1+cosθ)/2</i>."
-   ]
+    "<span class=\"fl-inline\">a\\sin\\theta</span>.",
+    "<span class=\"fl-inline\">a(1-\\cos\\theta)/2</span>.",
+    "Zero for every direction.",
+    "<span class=\"fl-inline\">a(1+\\cos\\theta)/2</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What unpolarized E1 angular dependence results after summing helicities?</p>",
+   "prompt": "<p>For the <span class=\"fl-inline\">j=1,m=1</span> to <span class=\"fl-inline\">j=0</span> E1 transition, what angular dependence does a polarization-insensitive detector see?</p>",
    "choices": [
-    "<i>sin<sup>2</sup>θ</i> only.",
-    "<i>1+cos<sup>2</sup>θ</i> up to scale.",
-    "<i>1+cosθ</i> with a spurious forward-backward asymmetry after the two helicities are summed.",
+    "<span class=\"fl-inline\">\\sin^2\\theta</span>.",
+    "<span class=\"fl-inline\">1+\\cos^2\\theta</span> up to scale.",
+    "<span class=\"fl-inline\">1+\\cos\\theta</span> up to scale.",
     "A direction-independent constant."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>What material parity relation characterizes an electric-dipole transition?</p>",
+   "prompt": "<p>For initial and final material states of definite parity, what does a nonzero electric-dipole transition require?</p>",
    "choices": [
     "Initial and final material states have opposite parity.",
-    "They must have the same parity like M1.",
+    "The two states have equal parity.",
     "Neither state may possess parity.",
     "Photon direction alone fixes both material parities."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>A photon travels along <i>+z</i> with <i>x</i> polarization and scatters into <span class=\"fl-inline\">\\hat{\\mathbf{k}}</span><i>'=(sinθ,0,cosθ)</i>. For the transverse in-plane analyzer <b><i>ε</i></b><i><sub>∥</sub> =(cosθ,0,-sinθ)</i>, what is the amplitude?</p>",
+   "prompt": "<p>A photon travels along <span class=\"fl-inline\">+z</span> with <span class=\"fl-inline\">x</span> polarization and scatters from an isotropic dipole into <span class=\"fl-inline\">\\hat{\\mathbf k}'=(\\sin\\theta,0,\\cos\\theta)</span>. For the analyzer <span class=\"fl-inline\">\\boldsymbol\\epsilon_\\parallel=(\\cos\\theta,0,-\\sin\\theta)</span>, what is the amplitude if the common scattering factor is <span class=\"fl-inline\">ac</span>?</p>",
    "choices": [
-    "<i>acsinθ</i>.",
+    "<span class=\"fl-inline\">ac\\sin\\theta</span>.",
     "Zero at every angle.",
-    "<i>accosθ</i>.",
-    "<i>ac(1+cos<sup>2</sup>θ)</i> as an amplitude."
-   ]
+    "<span class=\"fl-inline\">ac\\cos\\theta</span>.",
+    "<span class=\"fl-inline\">ac(1+\\cos^2\\theta)</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -53,29 +57,32 @@ Feynman.add('3-18', 'practice', {
     "Two coherent intermediate contributions cancel with opposite signs; equivalently <i>ŷ·x̂=0</i>.",
     "Orthogonal probabilities are subtracted after detection.",
     "Energy conservation forbids all scattered light."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What intensity follows from amplitude <i>accosθ</i>?</p>",
+   "prompt": "<p>What intensity factor follows from the selected amplitude <span class=\"fl-inline\">ac\\cos\\theta</span>?</p>",
    "choices": [
-    "<i>|ac|cosθ</i>.",
-    "<i>|ac|<sup>2</sup>cosθ</i>.",
-    "<i>|ac|<sup>4</sup>cos<sup>4</sup>θ</i> after squaring twice.",
-    "<i>|ac|<sup>2</sup>cos<sup>2</sup>θ</i>."
-   ]
+    "<span class=\"fl-inline\">|ac|\\cos\\theta</span>.",
+    "<span class=\"fl-inline\">|ac|^2\\cos\\theta</span>.",
+    "<span class=\"fl-inline\">|ac|^4\\cos^4\\theta</span>.",
+    "<span class=\"fl-inline\">|ac|^2\\cos^2\\theta</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which positronium state can decay to two photons in the leading symmetry argument?</p>",
+   "prompt": "<p>Which ground-state positronium spin state can decay to two real photons in vacuum?</p>",
    "choices": [
     "The spin singlet.",
     "Every triplet magnetic state equally.",
     "Only a classical unpolarized mixture.",
     "Neither singlet nor triplet."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('3-18', 'practice', {
     "A 50-50 classical mixture with no phase.",
     "<i>(|RR</i>⟩<i>-|LL</i>⟩<i>)/√(2)</i>.",
     "<i>|RR</i>⟩<i>-|LL</i>⟩ without normalization."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('3-18', 'practice', {
     "Its reduced polarization state is unpolarized.",
     "It is in a pure linear polarization.",
     "It has no quantum state until a signal arrives."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('3-18', 'practice', {
     "Helicity is identical to parity.",
     "Each helicity is defined along that photon's own momentum, whose axes are opposite.",
     "Opposite momenta make the photons distinguishable classical particles."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
