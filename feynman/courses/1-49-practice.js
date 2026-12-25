@@ -507,46 +507,50 @@ Feynman.add('1-49', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>A finite conservative system with <i>N</i> independent coordinates generally has</p>",
+   "prompt": "<p>A finite linear oscillator system has <span class=\"fl-inline\">N</span> independent coordinates and symmetric positive definite mass and stiffness matrices. Counting independent patterns even when frequencies coincide, how many normal modes are there?</p>",
    "choices": [
-    "<i>2N</i> frequencies necessarily",
+    "<span class=\"fl-inline\">2N</span> frequencies necessarily",
     "one mode only",
-    "infinitely many modes regardless of <i>N</i>",
-    "<i>N</i> normal modes"
-   ]
+    "infinitely many modes regardless of <span class=\"fl-inline\">N</span>",
+    "<span class=\"fl-inline\">N</span> normal modes"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 13,
-   "prompt": "<p>The general matrix mode equation is</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">M</span> the mass matrix and <span class=\"fl-inline\">K</span> the stiffness matrix, what is the mode equation for an undamped oscillator system without external forces?</p>",
    "choices": [
-    "<i>(</i> <b><i>K</i></b> <i>+ω</i> <b><i>M</i></b> <i>)</i> <b><i>a</i></b> <i>=</i> <b><i>1</i></b>",
-    "<b><i>K</i></b> <b><i>M</i></b> <i>=ω</i>",
-    "<i>(</i> <b><i>K</i></b> <i>-ω<sup>2</sup></i> <b><i>M</i></b> <i>)</i> <b><i>a</i></b> <i>=0</i>",
-    "<b><i>a</i></b> <i>=0</i> only"
-   ]
+    "<span class=\"fl-inline\">(K+\\omega M)\\mathbf a=\\mathbf 1</span>",
+    "<span class=\"fl-inline\">KM=\\omega</span>",
+    "<span class=\"fl-inline\">(K-\\omega^2M)\\mathbf a=0</span>",
+    "<span class=\"fl-inline\">\\mathbf a=0</span> only"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Nontrivial mode vectors require</p>",
+   "prompt": "<p>In a finite system with mass matrix <span class=\"fl-inline\">M</span> and stiffness matrix <span class=\"fl-inline\">K</span>, what condition permits a nonzero vector solving <span class=\"fl-inline\">(K-\\omega^2M)\\mathbf a=0</span>?</p>",
    "choices": [
-    "the determinant to equal one",
-    "<b><i>K</i></b> <i>=</i> <b><i>M</i></b> <i>=0</i>",
-    "every coordinate to be equal",
-    "<i>|</i> <b><i>K</i></b> <i>-ω<sup>2</sup></i> <b><i>M</i></b> <i>|=0</i>"
-   ]
+    "<span class=\"fl-inline\">\\det(K-\\omega^2M)=1</span>",
+    "<span class=\"fl-inline\">K=M=0</span> in every system",
+    "every coordinate must be equal",
+    "<span class=\"fl-inline\">\\det(K-\\omega^2M)=0</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Distinct conservative modes are often orthogonal with respect to</p>",
+   "prompt": "<p>For a conservative system with real symmetric mass and stiffness matrices and positive definite mass, real mode vectors at distinct squared frequencies are orthogonal with respect to</p>",
    "choices": [
     "the mass-weighted inner product",
     "ordinary multiplication of frequencies",
     "the maximum component only",
     "random signs"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
@@ -557,18 +561,20 @@ Feynman.add('1-49', 'practice', {
     "eigenvectors have arbitrary overall scale and sign",
     "frequency also changes sign physically",
     "the stiffness matrix disappears"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A drive couples weakly to a mode when applied at</p>",
+   "prompt": "<p>A point force drives a string transversely. Where should it be applied to give zero direct coupling to a particular ideal mode?</p>",
    "choices": [
-    "an antinode",
-    "every point equally by definition",
-    "the resonant frequency only",
-    "a node of that mode"
-   ]
+    "at an antinode of that mode",
+    "at every point equally",
+    "anywhere if the drive frequency matches the mode",
+    "at a node of that mode"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
@@ -579,18 +585,20 @@ Feynman.add('1-49', 'practice', {
     "a boundary with no wavefunction",
     "a normal mode with one phase frequency",
     "an arbitrary nonlinear trajectory"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>A quantum superposition of energies <i>E<sub>1</sub>,E<sub>2</sub></i> has relative angular phase rate</p>",
+   "prompt": "<p>A coherent superposition contains two energy eigenstates with <span class=\"fl-inline\">E_2&gt;E_1</span>. What is the positive angular frequency of their relative phase oscillation?</p>",
    "choices": [
-    "<i>(E<sub>2</sub>-E<sub>1</sub>)/</i>ℏ",
-    "<i>(E<sub>1</sub>+E<sub>2</sub>)</i>ℏ",
-    "ℏ<i>/(E<sub>2</sub>-E<sub>1</sub>)</i>",
+    "<span class=\"fl-inline\">(E_2-E_1)/\\hbar</span>",
+    "<span class=\"fl-inline\">(E_1+E_2)\\hbar</span>",
+    "<span class=\"fl-inline\">\\hbar/(E_2-E_1)</span>",
     "zero for all unequal energies"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",

@@ -422,7 +422,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 13,
-  "why": "<p>The generalized eigenproblem has one modal direction per degree of freedom, counting degeneracy.</p>",
+  "why": "<p>For small conservative oscillations with a positive definite mass matrix and symmetric positive definite stiffness, the generalized eigenproblem has <span class=\"fl-inline\">N</span> independent mode vectors. Two modes can share a frequency. Each vector takes two real initial data, one displacement and one velocity, giving <span class=\"fl-inline\">2N</span> initial values for <span class=\"fl-inline\">N</span> spatial modes.</p>",
   "other": {
    "A": "<p>Second-order time dependence does not double independent spatial modes in this count.</p>",
    "B": "<p>Multiple coordinates permit multiple independent patterns.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-44": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Substituting <span class=\"fl-inline\">\\mathbf x=\\mathbf a e^{i\\omega t}</span> converts acceleration to <i>-ω<sup>2</sup></i> <b><i>a</i></b>.</p>",
+  "why": "<p>Insert <span class=\"fl-inline\">\\mathbf x=\\mathbf a e^{i\\omega t}</span> into the free equation <span class=\"fl-inline\">M\\ddot{\\mathbf x}+K\\mathbf x=0</span>. Twice differentiating contributes <span class=\"fl-inline\">-\\omega^2</span>. Cancel the common exponential,</p><span class=\"fl-display\">(K-\\omega^2M)\\mathbf a=0.</span><p>For a single coordinate this gives <span class=\"fl-inline\">k-m\\omega^2=0</span>, as expected for a mass on a spring.</p>",
   "other": {
    "A": "<p>The free homogeneous problem has no forcing vector and uses <i>ω<sup>2</sup></i>.</p>",
    "B": "<p>This omits the eigenvector and has incompatible types.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-45": {
   "answer": "D",
   "page": 13,
-  "why": "<p>A singular coefficient matrix is necessary for a homogeneous system to have nonzero solutions.</p>",
+  "why": "<p>If <span class=\"fl-inline\">K-\\omega^2M</span> were invertible, multiplying the free mode equation by its inverse would leave <span class=\"fl-inline\">\\mathbf a=0</span>. A nonzero solution therefore requires</p><span class=\"fl-display\">\\det(K-\\omega^2M)=0.</span><p>Find the allowed squared frequencies from this condition, then solve for the mode vectors in the corresponding null spaces.</p>",
   "other": {
    "A": "<p>An invertible matrix would force the zero vector.</p>",
    "B": "<p>Physical stiffness and inertia need not vanish.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Symmetric mass and stiffness matrices imply <b><i>a</i></b><i><sub>r</sub><sup>T</sup></i> <b><i>M</i></b> <b><i>a</i></b><i><sub>s</sub>=0</i> for distinct frequencies.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">K\\mathbf a_s=\\omega_s^2M\\mathbf a_s</span> and multiply from the left by <span class=\"fl-inline\">\\mathbf a_r^T</span>. Symmetry lets the same scalar be evaluated using the equation for <span class=\"fl-inline\">r</span>. Subtracting gives</p><span class=\"fl-display\">(\\omega_s^2-\\omega_r^2)\\mathbf a_r^TM\\mathbf a_s=0.</span><p>Distinct squared frequencies force the mass-weighted inner product to vanish.</p>",
   "other": {
    "B": "<p>Frequency products do not define spatial orthogonality.</p>",
    "C": "<p>One entry cannot capture the full coordinate weighting.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-47": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Only relative coordinate amplitudes define the pattern.</p>",
+  "why": "<p>If <span class=\"fl-inline\">\\mathbf a</span> solves <span class=\"fl-inline\">K\\mathbf a=\\omega^2M\\mathbf a</span>, then <span class=\"fl-inline\">-\\mathbf a</span> changes the sign of both sides. The frequency and all component ratios remain fixed. In a real sinusoidal motion that sign can be absorbed into a phase shift of <span class=\"fl-inline\">\\pi</span>.</p>",
   "other": {
    "A": "<p>Oscillatory coordinates take both signs.</p>",
    "C": "<p>The natural frequency magnitude is unchanged.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-48": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Spatial overlap between force and mode shape is small where modal displacement vanishes.</p>",
+  "why": "<p>For a point force <span class=\"fl-inline\">F(t)</span> along the string's transverse displacement at <span class=\"fl-inline\">x_d</span>, the generalized force for shape <span class=\"fl-inline\">X_n</span> is</p><span class=\"fl-display\">Q_n(t)=F(t)X_n(x_d).</span><p>At a node this vanishes even if the drive frequency equals the resonance frequency. A small placement error can produce weak coupling near that node.</p>",
   "other": {
    "A": "<p>That usually gives strong overlap.</p>",
    "B": "<p>Mode shapes make coupling position dependent.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-49": {
   "answer": "C",
   "page": 14,
-  "why": "<p>An energy eigenstate accumulates phase at <i>E/</i>ℏ while retaining its eigenfunction shape.</p>",
+  "why": "<p>A definite-energy state of a time-independent Hamiltonian evolves as</p><span class=\"fl-display\">\\psi(\\mathbf r,t)=\\phi_E(\\mathbf r)e^{-iEt/\\hbar}.</span><p>The time dependence is one common phase. The spatial probability density remains <span class=\"fl-inline\">|\\phi_E|^2</span>, analogous to the fixed shape associated with a single classical normal mode.</p>",
   "other": {
    "A": "<p>The analogy concerns eigenmodes, not forcing.</p>",
    "B": "<p>Energy states have spatial amplitude patterns.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-50": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Each component accumulates phase at <i>E<sub>n</sub>/</i>ℏ, so subtraction gives the beat rate.</p>",
+  "why": "<p>The two time factors are <span class=\"fl-inline\">e^{-iE_1t/\\hbar}</span> and <span class=\"fl-inline\">e^{-iE_2t/\\hbar}</span>. Dividing the second by the first gives</p><span class=\"fl-display\">e^{-i(E_2-E_1)t/\\hbar}.</span><p>The signed phase of that ratio decreases at rate <span class=\"fl-inline\">(E_2-E_1)/\\hbar</span>. Its positive angular beat frequency is the magnitude of that rate. The period is <span class=\"fl-inline\">2\\pi\\hbar/(E_2-E_1)</span>.</p>",
   "other": {
    "B": "<p>This has wrong dimensions and uses a sum.</p>",
    "C": "<p>This has time units, not angular frequency.</p>",
