@@ -75,7 +75,8 @@ Feynman.add('1-27', 'practice', {
     "<i>+150 mm</i>",
     "The image is at infinity.",
     "<i>+600 mm</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -196,7 +197,8 @@ Feynman.add('1-27', 'practice', {
     "<i>50 mm</i>",
     "<i>100 mm</i>",
     "<i>125 mm</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
@@ -245,13 +247,14 @@ Feynman.add('1-27', 'practice', {
   {
    "id": "MCQ-23",
    "page": 11,
-   "prompt": "<p>Two thin lenses have <i>f<sub>1</sub>=0.20 m</i>, <i>f<sub>2</sub>=0.10 m</i>, and separation <i>0.05 m</i>. Their equivalent power is</p>",
+   "prompt": "<p>Two thin lenses in air have <span class=\"fl-inline\">f_1=0.20\\ \\mathrm m</span>, <span class=\"fl-inline\">f_2=0.10\\ \\mathrm m</span> and separation <span class=\"fl-inline\">d=0.05\\ \\mathrm m</span>. What is their equivalent power?</p>",
    "choices": [
     "<i>7.5 D</i>",
     "<i>12.5 D</i>",
     "<i>15.0 D</i>",
     "<i>17.5 D</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
@@ -405,7 +408,8 @@ Feynman.add('1-27', 'practice', {
     "<i>500 nm</i>",
     "<i>250 nm</i>",
     "<i>125 nm</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-38",
@@ -476,13 +480,14 @@ Feynman.add('1-27', 'practice', {
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>A lens-equation residual is nearly constant across many object distances. The most plausible first diagnostic is</p>",
+   "prompt": "<p>In repeated thin-lens measurements the residual <span class=\"fl-inline\">1/s+1/s'-1/f_{\\rm label}</span> stays nearly constant and significantly different from zero over a wide range of object distances. What should be checked first?</p>",
    "choices": [
     "quantum tunneling through the lens.",
     "complete failure of energy conservation.",
-    "a systematic reference-plane or calibration offset.",
+    "The assumed focal power and the reciprocal-distance calibration.",
     "random diffraction at each trial only."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-45",
@@ -515,7 +520,8 @@ Feynman.add('1-27', 'practice', {
     "become infinitely strong.",
     "become powerless only if its radii vanish.",
     "reverse the sign of its refractive power."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-48",

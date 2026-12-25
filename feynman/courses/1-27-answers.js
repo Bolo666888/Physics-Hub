@@ -62,7 +62,7 @@ Feynman.add('1-27', 'answers', {
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The surface equation gives <i>1/200+1.5/s'=0.5/100</i>. Both known sides equal <i>0.005 mm<sup>−1</sup></i>, so <i>1.5/s'=0</i> and <i>s'→∞</i>. The object is at the front focal point.</p><p>The parallel-output limiting interpretation confirms C.</p>",
+  "why": "<p>A single refracting surface obeys <span class=\"fl-inline\">n_1/s+n_2/s'=(n_2-n_1)/R</span>. Using millimetres throughout, isolate the image term.</p><span class=\"fl-display\">\\frac{1.50}{s'}=\\frac{0.50}{100}-\\frac1{200}=0.</span><p>The object is at the front focal point. The refracted rays are parallel, so no finite image distance satisfies the equation.</p>",
   "other": {
    "A": "<p>A negative finite image would require the object to lie inside the front focal distance, which it does not in the special boundary case here.</p>",
    "B": "<p>Substitution does not yield a remaining outgoing vergence corresponding to <i>150 mm</i>.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-27', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Newton's relation gives <i>x'=f<sup>2</sup>/x=(50<sup>2</sup>)/25=100 mm</i>.</p><p>The corresponding Gaussian distances are <i>s=x+f=75 mm</i> and <i>s'=x'+f=150 mm</i>, which satisfy the thin-lens equation.</p>",
+  "why": "<p>In the Newtonian convention, distances are measured from the focal points and <span class=\"fl-inline\">xx'=f^2</span>. Thus</p><span class=\"fl-display\">x'=\\frac{(50\\ \\mathrm{mm})^2}{25\\ \\mathrm{mm}}=100\\ \\mathrm{mm}.</span><p>The corresponding distances from the lens are <span class=\"fl-inline\">s=75\\ \\mathrm{mm}</span> and <span class=\"fl-inline\">s'=150\\ \\mathrm{mm}</span>. Substitution gives <span class=\"fl-inline\">1/75+1/150=1/50</span> in inverse millimetres.</p>",
   "other": {
    "A": "<p>Equal offsets occur only when both equal <i>f</i>, corresponding to the <i>2f</i>-to-<i>2f</i> case.</p>",
    "B": "<p>This product would be <i>1250 mm<sup>2</sup></i>, only half <i>f<sup>2</sup></i>.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-27', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 11,
-  "why": "<p><i>P<sub>1</sub>=5.0 D</i>, <i>P<sub>2</sub>=10.0 D</i>, and <i>P<sub>eq</sub>=P<sub>1</sub>+P<sub>2</sub>-dP<sub>1</sub>P<sub>2</sub>=15.0-(0.05)(50)=12.5 D</i>.</p><p>The corresponding effective focal length is <i>0.080 m</i>. Locating its focal point from a physical surface also requires a principal plane.</p>",
+  "why": "<p>The individual powers are <span class=\"fl-inline\">P_1=5.0\\ \\mathrm D</span> and <span class=\"fl-inline\">P_2=10.0\\ \\mathrm D</span>. Because propagation between the lenses changes the ray height at lens 2, include the separation term.</p><span class=\"fl-display\">P_{\\rm eq}=P_1+P_2-dP_1P_2</span><span class=\"fl-display\">=[15.0-0.05(5.0)(10.0)]\\,\\mathrm D=12.5\\ \\mathrm D.</span><p>The effective focal length is <span class=\"fl-inline\">0.080\\ \\mathrm m</span>. Locating a focal point relative to the lens hardware also requires the corresponding principal plane.</p>",
   "other": {
    "A": "<p>This undercounts the separated-lens power.</p>",
    "C": "<p><i>15.0 D</i> is the contact value and omits separation.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-27', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 15,
-  "why": "<p><i>d=500/[2(1.00)]=250 nm</i>.</p><p>The result is an Abbe-scale value for the assumptions embedded in the formula. Illumination, coherence, contrast, detector, and chosen criterion may alter the practical resolution.</p>",
+  "why": "<p>Substitute the vacuum wavelength and numerical aperture into the specified Abbe estimate.</p><span class=\"fl-display\">d\\approx\\frac{\\lambda_0}{2\\,\\mathrm{NA}}=\\frac{500\\ \\mathrm{nm}}{2(1.00)}=250\\ \\mathrm{nm}.</span><p>This is a spatial scale under the chosen criterion. The contrast observed in an image also depends on illumination coherence, aberrations and detector sampling.</p>",
   "other": {
    "A": "<p>This multiplies wavelength by two.</p>",
    "B": "<p>It omits the factor <i>2</i> in the stated criterion.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-27', 'answers', {
  "MCQ-44": {
   "answer": "C",
   "page": 17,
-  "why": "<p>A nearly constant pattern across trials points toward a common systematic effect such as measuring from the holder rather than a principal plane or a scale zero error.</p><p>Repeating measurements in both directions, changing the reference origin, or fitting an offset parameter can distinguish these possibilities.</p>",
+  "why": "<p>A common shift in reciprocal distance suggests checking the assumed focal power or calibration before attributing the discrepancy to random scatter. In a plot of <span class=\"fl-inline\">1/s'</span> against <span class=\"fl-inline\">1/s</span>, an incorrect <span class=\"fl-inline\">1/f</span> moves the intercept. A fixed distance offset <span class=\"fl-inline\">\\epsilon</span> instead changes <span class=\"fl-inline\">1/s</span> by approximately <span class=\"fl-inline\">-\\epsilon/s^2</span>, so its effect generally varies across the data. Repeat the measurements from the principal planes and compare the two residual patterns.</p>",
   "other": {
    "A": "<p>Tunneling is irrelevant to the centimetre-scale bench geometry.</p>",
    "B": "<p>An imaging residual is not evidence against energy conservation.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-27', 'answers', {
  "MCQ-47": {
   "answer": "D",
   "page": 18,
-  "why": "<p><i>n<sub>ℓ</sub>/n<sub>m</sub>-1=1.50/1.60-1&lt;0</i>, reversing the sign of the curvature-based power relative to air.</p><p>A lens shape called \"biconvex\" geometrically is therefore not guaranteed to be converging in every surrounding medium.</p>",
+  "why": "<p>The curvature factor is unchanged, so compare the index factor <span class=\"fl-inline\">n_\\ell/n_m-1</span> in the thin-lens maker relation. In air it is <span class=\"fl-inline\">+0.50</span>. In the new medium it is</p><span class=\"fl-display\">\\frac{1.50}{1.60}-1=-0.0625.</span><p>A lens of nonzero power therefore reverses sign. For instance, a biconvex lens can become diverging when surrounded by a higher-index material.</p>",
   "other": {
    "A": "<p>Power depends on relative index and cannot remain unchanged.</p>",
    "B": "<p>Finite index contrast and curvature do not produce infinite power here.</p>",
