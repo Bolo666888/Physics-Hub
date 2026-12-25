@@ -257,33 +257,36 @@ Feynman.add('2-12', 'practice', {
    "page": 10,
    "prompt": "<p>In neutron diffusion, Fick's law is which statement?</p>",
    "choices": [
-    "<b><i>J</i></b> <i>=D</i> ∇ <i>N</i>",
-    "<b><i>J</i></b> <i>=DN</i>",
-    "∇ <i>·</i> <b><i>J</i></b> <i>=D</i>",
-    "<b><i>J</i></b> <i>=-D</i> ∇ <i>N</i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf J=D\\nabla N</span>",
+    "<span class=\"fl-inline\">\\mathbf J=DN</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf J=D</span>",
+    "<span class=\"fl-inline\">\\mathbf J=-D\\nabla N</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>Which estimate relates neutron diffusion coefficient to mean free path <i>ℓ</i> and speed <i>v</i> in the simple isotropic model?</p>",
+   "prompt": "<p>Which estimate relates the diffusion coefficient to the mean free path <span class=\"fl-inline\">\\ell</span> and speed <span class=\"fl-inline\">v</span> for isotropic scattering with exponentially distributed free paths?</p>",
    "choices": [
-    "<i>D=v/ℓ</i>",
-    "<i>D=ℓ<sup>2</sup>v<sup>2</sup></i>",
-    "<i>D=ℓ v/3</i>",
-    "<i>D=3ℓ/v</i>"
-   ]
+    "<span class=\"fl-inline\">D=v/\\ell</span>",
+    "<span class=\"fl-inline\">D=\\ell^2v^2</span>",
+    "<span class=\"fl-inline\">D=\\ell v/3</span>",
+    "<span class=\"fl-inline\">D=3\\ell/v</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>At steady state, what does neutron conservation with production rate <i>S</i> imply?</p>",
+   "prompt": "<p>At steady state, what does neutron conservation with net production rate per volume <span class=\"fl-inline\">S</span> imply?</p>",
    "choices": [
     "∇ <i>·</i> <b><i>J</i></b> <i>=S</i>",
     "∇ <i>·</i> <b><i>J</i></b> <i>=-S</i>",
     "<i>∂ N/∂ t=S</i>",
     "<b><i>J</i></b> <i>=S</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
@@ -294,40 +297,44 @@ Feynman.add('2-12', 'practice', {
     "Conservation of neutron number is always false.",
     "The Laplacian cannot be used in three dimensions.",
     "It averages many scatterings and assumes density varies smoothly over many mean free paths."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>Inside a sphere with uniform neutron production and constant diffusion coefficient, how does steady density depend on radius?</p>",
+   "prompt": "<p>Inside a sphere with uniform positive neutron production, spherical symmetry, no absorption and constant diffusion coefficient, how does steady density depend on radius?</p>",
    "choices": [
     "It is exactly uniform.",
     "It is proportional to <i>1/r</i> all the way to the center.",
     "It grows exponentially with radius.",
     "It is a downward-opening quadratic in <i>r</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>Outside the ideal uniform spherical neutron source, what is the steady density dependence?</p>",
+   "prompt": "<p>Outside a uniform spherical neutron source, how does the steady density fall in an infinite homogeneous nonabsorbing medium with <span class=\"fl-inline\">N(\\infty)=0</span>?</p>",
    "choices": [
     "<i>N ∝ r</i>",
     "<i>N ∝ 1/r</i>",
     "The density is a nonzero constant.",
     "<i>N ∝ 1/r<sup>2</sup></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>What is the ideal center-to-edge neutron-density ratio for a uniform spherical source in an infinite nonabsorbing medium?</p>",
+   "prompt": "<p>A uniform spherical source is embedded in an infinite nonabsorbing medium with the same diffusion coefficient throughout and zero density at infinity. What is the ratio of center to edge neutron density?</p>",
    "choices": [
     "<i>a/D</i>",
     "<i>1</i>",
     "<i>3/2</i>",
     "<i>2</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -338,7 +345,8 @@ Feynman.add('2-12', 'practice', {
     "Each doubles.",
     "Each becomes eight times as large.",
     "They do not change."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -349,7 +357,8 @@ Feynman.add('2-12', 'practice', {
     "Source density and its derivative.",
     "Density curvature and source density.",
     "Only total production."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",

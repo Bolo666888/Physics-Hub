@@ -212,91 +212,91 @@ Feynman.add('2-12', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Neutrons diffuse down their number-density gradient with coefficient <i>D</i>. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>More neutrons typically arrive from the denser side of a small surface than from the less dense side. For positive scalar diffusion coefficient <span class=\"fl-inline\">D</span>, the resulting number current points down the density gradient.</p><span class=\"fl-display\">\\mathbf J=-D\\nabla N.</span><p>Multiplying <span class=\"fl-inline\">\\mathrm{m^2/s}</span> by a number-density gradient in <span class=\"fl-inline\">\\mathrm{m^{-4}}</span> gives particles per area per time.</p>",
   "other": {
-   "A": "<p>The sign would drive particles toward higher density. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>This lacks a gradient and has incorrect units for current. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Divergence is determined by source and accumulation, not by the coefficient alone. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>The sign would drive particles toward higher density.</p>",
+   "B": "<p>This lacks a gradient and has incorrect units for current.</p>",
+   "C": "<p>Divergence is determined by source and accumulation, not by the coefficient alone.</p>"
   }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Randomized three-dimensional motion produces this area-per-time coefficient. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>For independent isotropic flight directions and exponentially distributed path lengths <span class=\"fl-inline\">s</span> of mean <span class=\"fl-inline\">\\ell</span>, <span class=\"fl-inline\">\\langle s^2\\rangle=2\\ell^2</span>. In a long time <span class=\"fl-inline\">t</span> there are about <span class=\"fl-inline\">vt/\\ell</span> flights. The cross terms in the mean squared displacement average to zero.</p><span class=\"fl-display\">6Dt\\simeq\\frac{vt}{\\ell}\\,2\\ell^2,\\qquad D\\simeq\\frac{\\ell v}{3}.</span><p>The result has units of area per time.</p>",
   "other": {
-   "A": "<p>The units are inverse time. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>The units are fourth power of length per time squared. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>The units are time, not area per time. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>The units are inverse time.</p>",
+   "B": "<p>The units are fourth power of length per time squared.</p>",
+   "D": "<p>The units are time, not area per time.</p>"
   }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Net outward neutron flow per volume balances local production when density no longer changes. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Count production as positive and outward flow as a loss from a fixed volume. The local number balance is</p><span class=\"fl-display\">\\partial_t N=S-\\nabla\\cdot\\mathbf J.</span><p>In a steady state the stored number no longer changes, so the divergence equals the net source rate <span class=\"fl-inline\">S</span>.</p>",
   "other": {
-   "B": "<p>With outward flux convention, positive production gives positive divergence. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>That would ignore diffusion and is not the steady condition. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>A vector current cannot equal a scalar production density. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>With outward flux convention, positive production gives positive divergence.</p>",
+   "C": "<p>That would ignore diffusion and is not the steady condition.</p>",
+   "D": "<p>A vector current cannot equal a scalar production density.</p>"
   }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The continuum gradient law loses detailed direction and individual flight information. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>The gradient law describes a current averaged over many collisions. If the density changes over length <span class=\"fl-inline\">L</span>, the approximation needs <span class=\"fl-inline\">\\ell/L\\ll1</span> and weak angular bias. Very near a source or boundary a few directed flights can dominate and a scalar diffusion law can lose accuracy.</p>",
   "other": {
-   "A": "<p>They move between scattering events; their speed helps set <i>D</i>. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>Conservation with explicit sources and sinks is central to the model. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>The Laplacian is naturally three-dimensional here. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>They move between scattering events; their speed helps set <i>D</i>.</p>",
+   "B": "<p>Conservation with explicit sources and sinks is central to the model.</p>",
+   "C": "<p>The Laplacian is naturally three-dimensional here.</p>"
   }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The uniform source gives constant negative Laplacian, and spherical regularity produces <i>N=N(0)-S<sub>0</sub>r<sup>2</sup>/(6D)</i>. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>For <span class=\"fl-inline\">r&lt;a</span>, production in a ball of radius <span class=\"fl-inline\">r</span> equals its outward current. Divide <span class=\"fl-inline\">S_0(4\\pi r^3/3)</span> by <span class=\"fl-inline\">4\\pi r^2</span> to get <span class=\"fl-inline\">J_r=S_0r/3</span>. Integrate Fick's law from the regular center.</p><span class=\"fl-display\">N(r)=N(0)-\\int_0^r\\frac{S_0s}{3D}\\,ds</span><span class=\"fl-display\">=N(0)-\\frac{S_0r^2}{6D}.</span>",
   "other": {
-   "A": "<p>Uniform production does not cancel outward diffusive leakage locally. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>That exterior form is singular and cannot describe a regular finite center. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>No absorption length or screened equation is present in the ideal model. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Uniform production does not cancel outward diffusive leakage locally.</p>",
+   "B": "<p>That exterior form is singular and cannot describe a regular finite center.</p>",
+   "C": "<p>No absorption length or screened equation is present in the ideal model.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The exterior is source free and spherically symmetric, with fixed total outward current. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>For every <span class=\"fl-inline\">r&gt;a</span> the enclosed production is the same, so <span class=\"fl-inline\">4\\pi r^2 J_r</span> is constant. With <span class=\"fl-inline\">N(\\infty)=0</span> and constant <span class=\"fl-inline\">D</span>,</p><span class=\"fl-display\">N(r)=\\int_r^\\infty\\frac{J_r(s)}{D}\\,ds\\propto\\frac1r.</span><p>The current falls one power of radius faster than the density.</p>",
   "other": {
-   "A": "<p>That grows at infinity and violates the far-field condition. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>The chosen infinite-medium condition makes density vanish far away. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>That is the current scaling; density is its radial integral. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>That grows at infinity and violates the far-field condition.</p>",
+   "C": "<p>The chosen infinite-medium condition makes density vanish far away.</p>",
+   "D": "<p>That is the current scaling; density is its radial integral.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Evaluating the interior quadratic at zero and at <i>a</i> cancels all dimensional parameters. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>The exterior solution at the source edge gives <span class=\"fl-inline\">N(a)=S_0a^2/(3D)</span>. The interior quadratic raises the center above the edge by <span class=\"fl-inline\">S_0a^2/(6D)</span>. Dividing yields</p><span class=\"fl-display\">\\frac{N(0)}{N(a)}=1+\\frac{1/6}{1/3}=\\frac32.</span><p>All dimensional parameters cancel for the same diffusion coefficient inside and outside.</p>",
   "other": {
-   "A": "<p>A ratio must be dimensionless and cannot retain dimensional parameters. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>That would incorrectly assume uniform density. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>The exact geometric ratio is smaller. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>A ratio must be dimensionless and cannot retain dimensional parameters.</p>",
+   "B": "<p>That would incorrectly assume uniform density.</p>",
+   "D": "<p>The exact geometric ratio is smaller.</p>"
   }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Both values scale with <i>S<sub>0</sub>a<sup>2</sup>/D</i>. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>At the edge <span class=\"fl-inline\">N(a)=S_0a^2/(3D)</span> and at the center <span class=\"fl-inline\">N(0)=S_0a^2/(2D)</span>. With production per volume and diffusivity fixed, both scale with <span class=\"fl-inline\">a^2</span>. Replacing <span class=\"fl-inline\">a</span> by <span class=\"fl-inline\">2a</span> multiplies both by four and leaves their ratio unchanged.</p>",
   "other": {
-   "B": "<p>The radius enters quadratically, not linearly. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Total production scales as volume, but density also reflects spreading geometry. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>The diffusion distance and total production both change. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>The radius enters quadratically, not linearly.</p>",
+   "C": "<p>Total production scales as volume, but density also reflects spreading geometry.</p>",
+   "D": "<p>The diffusion distance and total production both change.</p>"
   }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 18,
-  "why": "<p>No surface barrier or surface source creates a jump in either quantity. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Integrate the steady conservation equation over a shell straddling <span class=\"fl-inline\">r=a</span>. The finite source in a shell of vanishing thickness contributes vanishing production, so <span class=\"fl-inline\">J_r</span> is continuous. With no interface barrier the density is continuous too.</p><span class=\"fl-display\">J_r(a^-)=J_r(a^+)=\\frac{S_0a}{3}.</span><p>The source step changes the curvature of the density profile.</p>",
   "other": {
-   "B": "<p>The source itself jumps from <i>S<sub>0</sub></i> to zero. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>The second derivative changes because the source changes. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Global production is conserved, but local matching also requires field and flux continuity. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>The source itself jumps from <i>S<sub>0</sub></i> to zero.</p>",
+   "C": "<p>The second derivative changes because the source changes.</p>",
+   "D": "<p>Global production is conserved, but local matching also requires field and flux continuity.</p>"
   }
  },
  "MCQ-31": {
