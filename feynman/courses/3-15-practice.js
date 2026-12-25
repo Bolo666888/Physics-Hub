@@ -363,112 +363,122 @@ Feynman.add('3-15', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>A residual term <i>H<sub>residual</sub></i> is restored. What is the most direct expected consequence?</p>",
+   "prompt": "<p>What can a residual two-particle term do to two degenerate configurations of the same symmetry?</p>",
    "choices": [
-    "Permutation symmetry is abolished.",
-    "Configurations with the same independent-particle energy can split or mix according to their correlations.",
-    "Every one-particle orbital ceases to be a useful basis automatically.",
-    "All spectra shift by one identical unobservable constant only."
-   ]
+    "Remove the requirement to antisymmetrize fermionic states.",
+    "Split and mix the configurations.",
+    "Remove one vector from the original orbital basis.",
+    "Produce only an equal energy shift for the two configurations."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 10,
    "prompt": "<p>Two electrons share one spatial orbital in a closed shell. Which feature of their complete states permits this occupation without violating exclusion?</p>",
    "choices": [
-    "Electrons cease to be fermions inside molecules.",
-    "The spatial orbital secretly becomes two different positions.",
-    "Their opposite spin states make the complete spin-orbitals different, so the total state can still be antisymmetric.",
-    "Pauli exclusion applies only when no Hamiltonian is present."
-   ]
+    "The two electrons occupy the same complete spin orbital.",
+    "The electrons must occupy spatially disjoint halves of the orbital.",
+    "Opposite spin labels give different complete spin orbitals.",
+    "A symmetric spin triplet supplies the required minus sign."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>The ring is cut to make a six-site open chain. Which quantization replaces it?</p>",
+   "prompt": "<p>After cutting one link of the uniform six-site ring, which wave-number grid gives its nonzero open-chain modes?</p>",
    "choices": [
-    "<i>kb=2π s/6</i> remains mandatory.",
-    "Only <i>k=0</i> is permitted.",
-    "Every real <i>k</i> is a normalizable bound orbital.",
-    "<i>kb=π s/7</i> for <i>s=1,...,6</i>."
-   ]
+    "<span class=\"fl-inline\">kb=2\\pi s/6</span>, <span class=\"fl-inline\">s=0,\\ldots,5</span>",
+    "<span class=\"fl-inline\">kb=\\pi s/6</span>, <span class=\"fl-inline\">s=1,\\ldots,6</span>",
+    "<span class=\"fl-inline\">kb=\\pi s/7</span>, <span class=\"fl-inline\">s=0,\\ldots,5</span>",
+    "<span class=\"fl-inline\">kb=\\pi s/7</span>, <span class=\"fl-inline\">s=1,\\ldots,6</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
    "page": 11,
-   "prompt": "<p>A small site substitution breaks ring symmetry. What happens generically to a twofold pair?</p>",
+   "prompt": "<p>What is the first-order effect of a small nonzero energy shift at one site on a benzene ring doublet?</p>",
    "choices": [
-    "It must remain degenerate because cosine values never change.",
-    "Both states disappear from the Hilbert space.",
-    "It splits into combinations with different amplitude at the perturbed site.",
-    "The pair becomes fourfold degenerate."
-   ]
+    "Both states receive only the diagonal shift <span class=\"fl-inline\">\\delta/6</span>.",
+    "Both eigenvalues shift by <span class=\"fl-inline\">\\delta/3</span>.",
+    "The pair splits according to its amplitude at the substituted site.",
+    "The two energies shift by opposite amounts of equal magnitude."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>One electron is promoted from <i>s=1</i> to <i>s=2</i>. What independent-particle energy cost results?</p>",
+   "prompt": "<p>For benzene with hopping <span class=\"fl-inline\">-A</span> and <span class=\"fl-inline\">A&gt;0</span>, what is the independent-particle cost of promoting one electron from <span class=\"fl-inline\">s=1</span> to <span class=\"fl-inline\">s=2</span>?</p>",
    "choices": [
-    "<i>2A</i>.",
-    "Zero because the states are both twofold degenerate.",
-    "<i>6E<sub>0</sub>-8A</i>, the entire ground energy.",
-    "<i>4A</i>, the full band width regardless of endpoints."
-   ]
+    "<span class=\"fl-inline\">2A</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">6E_0-8A</span>",
+    "<span class=\"fl-inline\">4A</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>A refined model adds unequal alternating transfers. What new qualitative feature should appear?</p>",
+   "prompt": "<p>A six-site benzene ring has alternating positive transfer magnitudes <span class=\"fl-inline\">A+\\delta</span> and <span class=\"fl-inline\">A-\\delta</span> with <span class=\"fl-inline\">0&lt;|\\delta|&lt;A</span>. What does this model predict?</p>",
    "choices": [
-    "All eigenstates remain exactly the same by definition.",
-    "Electron statistics switches from Fermi to Bose.",
-    "The number of spatial orbitals doubles without adding sites.",
-    "Previously symmetry-related levels can shift or split and the frontier gap can change."
-   ]
+    "Each of the two spatial doublets necessarily splits.",
+    "The spectrum changes only by a uniform energy offset.",
+    "The number of spatial orbitals doubles.",
+    "The frontier gap changes while the two opposite-wave doublets remain degenerate."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>An open chain has <i>N=9</i> sites. What are the allowed indices?</p>",
+   "prompt": "<p>On a uniform nine-site open chain, which indices give a complete set of nonzero sine modes?</p>",
    "choices": [
-    "<i>s=0</i> only.",
-    "<i>s=1,2,...,9</i> with <i>kb=π s/10</i>.",
-    "Ten distinct indices because there are ten fictitious intervals.",
-    "All integer <i>s</i> correspond to different physical orbitals."
-   ]
+    "<span class=\"fl-inline\">s=0,\\ldots,8</span> with <span class=\"fl-inline\">kb=\\pi s/10</span>",
+    "<span class=\"fl-inline\">s=1,\\ldots,9</span> with <span class=\"fl-inline\">kb=\\pi s/10</span>",
+    "<span class=\"fl-inline\">s=1,\\ldots,10</span> with <span class=\"fl-inline\">kb=\\pi s/10</span>",
+    "<span class=\"fl-inline\">s=1,\\ldots,9</span> with <span class=\"fl-inline\">kb=2\\pi s/9</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A saturated bond interrupts the middle of a long chain. What qualitative electronic effect follows?</p>",
+   "prompt": "<p>A saturated link cuts a half-filled conjugated chain into two shorter, even-length segments with unchanged hopping elsewhere. How do the segment frontier gaps compare with the original gap?</p>",
    "choices": [
-    "It divides the effective conjugation into shorter segments, increasing their characteristic gaps relative to the uninterrupted chain.",
-    "It makes a longer single coherent box.",
-    "It has no effect because only the number of atoms matters.",
-    "It guarantees metallic conduction at zero temperature."
-   ]
+    "Both are larger.",
+    "Both are smaller.",
+    "Both stay the same because the total site count is fixed.",
+    "Both vanish because no charge crosses the cut."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 12,
-   "prompt": "<p>Two electrons are removed from a closed shell. What is the most immediate qualitative change?</p>",
+   "prompt": "<p>Two electrons are removed from a filled shell containing six spin orbitals. What follows from the occupation count alone?</p>",
    "choices": [
-    "The remaining particles become distinguishable.",
-    "Holes and accessible rearrangements appear in the formerly filled group, often increasing reactivity or response.",
-    "The one-particle spectrum must vanish.",
-    "The system is still closed by the same occupation count."
-   ]
+    "The four remaining electrons are distinguishable.",
+    "Two holes appear and the shell admits different occupation patterns.",
+    "A nonzero total spin is guaranteed.",
+    "The remaining four particles still fill the original shell."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>The spin-orbit strength is artificially set to zero. What should a modeler expect?</p>",
+   "prompt": "<p>In the nuclear central-field shell model, what is the consequence of switching off the spin–orbit term while keeping the other parameters fixed?</p>",
    "choices": [
-    "All shell closures remain exactly fixed by mathematics.",
-    "Nuclear binding becomes independent of particle number.",
-    "Several predicted level orderings and magic-number gaps will disagree with nuclear data.",
-    "The degeneracy of every state becomes one."
-   ]
+    "The two <span class=\"fl-inline\">j</span> partners retain their spin–orbit separation.",
+    "Every subshell can hold only two nucleons of one species.",
+    "The order and gaps responsible for some major shell closures change.",
+    "All magnetic degeneracies disappear."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-41",

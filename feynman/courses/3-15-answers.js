@@ -302,101 +302,101 @@ Feynman.add('3-15', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 17,
-  "why": "<p>A residual interaction has matrix elements between occupation configurations. It can shift different configurations unequally and create superpositions, while the independent basis may remain a useful reference. Deeper check: Give a spectroscopic pattern that would identify pair-dependent residual energy.</p>",
+  "why": "<p>Suppose two configurations share energy <span class=\"fl-inline\">E</span> and a residual interaction connects them by <span class=\"fl-inline\">V</span>. With equal diagonal corrections absorbed into <span class=\"fl-inline\">E</span>, the matrix</p><span class=\"fl-display\">\\begin{pmatrix}E&amp;V\\\\V^*&amp;E\\end{pmatrix}</span><p>has eigenvalues <span class=\"fl-inline\">E\\pm|V|</span>. Splittings that depend on which two orbitals are occupied provide evidence for corrections beyond a fixed one-particle sum.</p>",
   "other": {
-   "A": "<p>For \"Permutation symmetry is abolished,\" the named mechanism is absent from the sum-Hamiltonian approximation and its residual term or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Configurations with the same independent-particle energy can split or mix according to their correlations.\"</p>",
-   "C": "<p>The absolute wording in \"Every one-particle orbital ceases to be a useful basis automatically\" overreaches: the sum-Hamiltonian approximation and its residual term changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Configurations with the same independent-particle energy can split or mix according to their correlations.\"</p>",
-   "D": "<p>The absolute wording in \"All spectra shift by one identical unobservable constant only\" overreaches: the sum-Hamiltonian approximation and its residual term changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Configurations with the same independent-particle energy can split or mix according to their correlations.\"</p>"
+   "A": "<p>Interactions between identical fermions must act within the appropriate exchange symmetry.</p>",
+   "C": "<p>Adding a matrix element can rotate eigenvectors while leaving the Hilbert-space dimension unchanged.</p>",
+   "D": "<p>A common shift is a special case. An allowed off-diagonal element produces an energy separation.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Antisymmetry concerns complete one-electron labels. The spatial factor may match when the spin factor forms the appropriate antisymmetric combination. Deeper check: Write the spin singlet associated with a shared spatial orbital.</p>",
+  "why": "<p>The occupied spin orbitals are <span class=\"fl-inline\">\\phi\\uparrow</span> and <span class=\"fl-inline\">\\phi\\downarrow</span>. The joint spatial factor <span class=\"fl-inline\">\\phi(1)\\phi(2)</span> is symmetric. Multiplying it by</p><span class=\"fl-display\">\\chi_S=\\frac{|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle}{\\sqrt2}</span><p>makes the full two-electron state antisymmetric and normalized for a normalized orbital.</p>",
   "other": {
-   "A": "<p>The claim \"Electrons cease to be fermions inside molecules\" assigns the wrong exchange rule. Antisymmetry of complete spin-orbitals changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"Their opposite spin states make the complete spin-orbitals different, so the total state can still be antisymmetric.\"</p>",
-   "B": "<p>For \"The spatial orbital secretly becomes two different positions,\" the named mechanism is absent from antisymmetry of complete spin-orbitals or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Their opposite spin states make the complete spin-orbitals different, so the total state can still be antisymmetric.\"</p>",
-   "D": "<p>The claim \"Pauli exclusion applies only when no Hamiltonian is present\" assigns the wrong exchange rule. Antisymmetry of complete spin-orbitals changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"Their opposite spin states make the complete spin-orbitals different, so the total state can still be antisymmetric.\"</p>"
+   "A": "<p>Two copies of the same complete spin orbital yield a vanishing antisymmetrized state.</p>",
+   "B": "<p>The two electrons share the same spatial probability distribution. Spin provides the distinct labels.</p>",
+   "D": "<p>A symmetric spin factor times the shared symmetric spatial factor would give the wrong exchange sign.</p>"
   }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Fictitious nodes at sites <i>0</i> and <i>7</i> select sine modes. Cutting one bond changes the topology and boundary condition even if all remaining transfers are equal. Deeper check: Compare the degeneracies before and after cutting the ring.</p>",
+  "why": "<p>Number the remaining sites <span class=\"fl-inline\">1</span> through <span class=\"fl-inline\">6</span>. The absent neighbors give <span class=\"fl-inline\">\\sin(0)=0</span> and <span class=\"fl-inline\">\\sin(7kb)=0</span>, so <span class=\"fl-inline\">kb=\\pi s/7</span> with <span class=\"fl-inline\">s=1,\\ldots,6</span>. The six energies are distinct for nonzero uniform hopping because cosine is strictly decreasing on <span class=\"fl-inline\">(0,\\pi)</span>. The two ring doublets are gone.</p>",
   "other": {
-   "A": "<p>Substituting the candidate \"<i>kb=2π s/6</i> remains mandatory\" into the equation or state count in boundary-condition quantization fails its stated check. Direct evaluation gives \"<i>kb=π s/7</i> for <i>s=1,...,6</i>.\"</p>",
-   "B": "<p>Substituting the candidate \"Only <i>k=0</i> is permitted\" into the equation or state count in boundary-condition quantization fails its stated check. Direct evaluation gives \"<i>kb=π s/7</i> for <i>s=1,...,6</i>.\"</p>",
-   "C": "<p>The absolute wording in \"Every real <i>k</i> is a normalizable bound orbital\" overreaches: boundary-condition quantization changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"<i>kb=π s/7</i> for <i>s=1,...,6</i>.\"</p>"
+   "A": "<p>The ring grid requires the link that has just been removed.</p>",
+   "B": "<p>The separation of the two extrapolated nodes is seven spacings. At <span class=\"fl-inline\">s=6</span> this proposed grid also gives a zero sine vector.</p>",
+   "C": "<p>The <span class=\"fl-inline\">s=0</span> input vanishes on every site and cannot replace the highest sine mode.</p>"
   }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The original degeneracy was protected by ring symmetry. A local perturbation has a nontrivial matrix inside the pair and ordinarily selects and separates new linear combinations. Deeper check: Identify a symmetry that could preserve a degeneracy after a different perturbation.</p>",
+  "why": "<p>Shift site zero by <span class=\"fl-inline\">\\delta</span> in the six-site ring. In either traveling-wave doublet, both modes have amplitude <span class=\"fl-inline\">1/\\sqrt6</span> there. The restricted perturbation is</p><span class=\"fl-display\">\\frac{\\delta}{6}\\begin{pmatrix}1&amp;1\\\\1&amp;1\\end{pmatrix}.</span><p>A combination with a node stays fixed, while the other shifts by <span class=\"fl-inline\">\\delta/3</span> to first order. In contrast, a uniform real change of all equal bonds retains translation symmetry and the opposite-wave degeneracy.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"It must remain degenerate because cosine values never change\" overreaches: the six-state ring spectrum and symmetry degeneracy changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"It splits into combinations with different amplitude at the perturbed site.\"</p>",
-   "B": "<p>For \"Both states disappear from the Hilbert space,\" the named mechanism is absent from the six-state ring spectrum and symmetry degeneracy or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"It splits into combinations with different amplitude at the perturbed site.\"</p>",
-   "D": "<p>For \"The pair becomes fourfold degenerate,\" the named mechanism is absent from the six-state ring spectrum and symmetry degeneracy or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"It splits into combinations with different amplitude at the perturbed site.\"</p>"
+   "A": "<p>Degenerate perturbation theory requires the off-diagonal terms as well as the two diagonal shifts.</p>",
+   "B": "<p>One linear combination has zero amplitude at the changed site and is unaffected.</p>",
+   "D": "<p>The two first-order shifts sum to the trace <span class=\"fl-inline\">\\delta/3</span>, which is nonzero.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The occupied <i>s=1</i> energy is <i>E<sub>0</sub>-A</i>; the destination <i>s=2</i> energy is <i>E<sub>0</sub>+A</i>. Their difference is <i>2A</i>, independent of the energy origin. Deeper check: Discuss why an observed optical line may differ from this bare gap.</p>",
+  "why": "<p>In the six-site model the promotion removes one contribution <span class=\"fl-inline\">E_0-A</span> and adds <span class=\"fl-inline\">E_0+A</span>. The increase is</p><span class=\"fl-display\">(E_0+A)-(E_0-A)=2A.</span><p>The bare orbital gap need not equal the first observed optical line because interactions can shift excited configurations and the dipole matrix element can vanish.</p>",
   "other": {
-   "B": "<p>For \"Zero because the states are both twofold degenerate,\" the named mechanism is absent from Aufbau filling of the benzene ring spectrum or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"<i>2A</i>.\"</p>",
-   "C": "<p>Substituting the candidate \"<i>6E<sub>0</sub>-8A</i>, the entire ground energy\" into the equation or state count in Aufbau filling of the benzene ring spectrum fails its stated check. Direct evaluation gives \"<i>2A</i>.\"</p>",
-   "D": "<p>Substituting the candidate \"<i>4A</i>, the full band width regardless of endpoints\" into the equation or state count in Aufbau filling of the benzene ring spectrum fails its stated check. Direct evaluation gives \"<i>2A</i>.\"</p>"
+   "B": "<p>Each orbital belongs to a doublet, but the two doublets have different energies.</p>",
+   "C": "<p>This is the ground-state energy of all six electrons. A promotion requires an energy difference.</p>",
+   "D": "<p>The full bandwidth connects <span class=\"fl-inline\">s=0</span> and <span class=\"fl-inline\">s=3</span>, a different pair of endpoints.</p>"
   }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Changing matrix elements changes the eigenvalue problem while preserving its dimension and fermionic filling. Reduced symmetry removes some degeneracies and modifies gaps. Deeper check: Name data needed to distinguish bond alternation from a uniform shift in <i>E<sub>0</sub></i>.</p>",
+  "why": "<p>Use three identical two-site cells and real positive transfers <span class=\"fl-inline\">t_1,t_2</span>. At cell phase <span class=\"fl-inline\">q=0,\\pm2\\pi/3</span> the energies are</p><span class=\"fl-display\">E_\\pm=E_0\\pm|t_1+t_2e^{iq}|.</span><p>Opposite <span class=\"fl-inline\">q</span> values still have equal energies. For <span class=\"fl-inline\">t_{1,2}=A\\pm\\delta</span> the frontier gap is <span class=\"fl-inline\">2\\sqrt{A^2+3\\delta^2}</span>. Changing only <span class=\"fl-inline\">E_0</span> could never change this measured spacing.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"All eigenstates remain exactly the same by definition\" overreaches: the limited one-parameter molecular Hamiltonian changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Previously symmetry-related levels can shift or split and the frontier gap can change.\"</p>",
-   "B": "<p>The claim \"Electron statistics switches from Fermi to Bose\" assigns the wrong exchange rule. The limited one-parameter molecular hamiltonian changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"Previously symmetry-related levels can shift or split and the frontier gap can change.\"</p>",
-   "C": "<p>For \"The number of spatial orbitals doubles without adding sites,\" the named mechanism is absent from the limited one-parameter molecular Hamiltonian or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Previously symmetry-related levels can shift or split and the frontier gap can change.\"</p>"
+   "A": "<p>Translation by two sites remains a symmetry, and real hopping preserves equal energies for opposite cell wave numbers.</p>",
+   "B": "<p>Alternation changes the magnitude of the intersite coupling in the two-site cell. The separation of the two inner energies varies with <span class=\"fl-inline\">\\delta</span>.</p>",
+   "C": "<p>Three cells with two basis sites still supply exactly six spatial orbitals.</p>"
   }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The Hilbert-space dimension is the number of physical sites, so exactly nine orthogonal sine modes occur. Larger integer indices repeat or change sign rather than add states. Deeper check: Prove orthogonality for two different sine indices.</p>",
+  "why": "<p>With nine physical sites, the two missing neighbors are <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">10</span>. The nonzero modes have <span class=\"fl-inline\">kb=s\\pi/10</span> for <span class=\"fl-inline\">s=1,\\ldots,9</span>. Their orthogonality follows from the finite sine sum</p><span class=\"fl-display\">\\sum_{n=1}^{9}\\sin\\frac{s\\pi n}{10}\\sin\\frac{r\\pi n}{10}=5\\delta_{sr}.</span><p>This follows by writing each product as half the difference of two cosines and summing the geometric series.</p>",
   "other": {
-   "A": "<p>Substituting the candidate \"<i>s=0</i> only\" into the equation or state count in the open-chain endpoint conditions fails its stated check. Direct evaluation gives \"<i>s=1,2,...,9</i> with <i>kb=π s/10</i>.\"</p>",
-   "C": "<p>For \"Ten distinct indices because there are ten fictitious intervals,\" the named mechanism is absent from the open-chain endpoint conditions or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"<i>s=1,2,...,9</i> with <i>kb=π s/10</i>.\"</p>",
-   "D": "<p>The absolute wording in \"All integer <i>s</i> correspond to different physical orbitals\" overreaches: the open-chain endpoint conditions changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"<i>s=1,2,...,9</i> with <i>kb=π s/10</i>.\"</p>"
+   "A": "<p>The zero-index sine has zero norm.</p>",
+   "C": "<p>Index ten gives <span class=\"fl-inline\">\\sin(\\pi n)=0</span> on every integer site.</p>",
+   "D": "<p>This wave-number spacing belongs to a periodic ring. It does not impose both open-chain nodes.</p>"
   }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Coherence requires orbital overlap across each link. Breaking one link changes the boundary problem from one long chain to shorter pieces with wider level spacing. Deeper check: Connect the gap change to the absorption wavelength.</p>",
+  "why": "<p>In the uniform half-filled model an even segment of length <span class=\"fl-inline\">N</span> has gap <span class=\"fl-inline\">4A\\sin[\\pi/(2N+2)]</span>. Splitting an even chain into two shorter even segments therefore increases each segment's gap. An allowed transition set by that gap moves toward shorter wavelength because <span class=\"fl-inline\">\\lambda=hc/\\Delta E</span>.</p>",
   "other": {
-   "B": "<p>For \"It makes a longer single coherent box,\" the named mechanism is absent from open-chain level spacing and coherent conjugation or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"It divides the effective conjugation into shorter segments, increasing their characteristic gaps relative to the uninterrupted chain.\"</p>",
-   "C": "<p>For \"It has no effect because only the number of atoms matters,\" the named mechanism is absent from open-chain level spacing and coherent conjugation or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"It divides the effective conjugation into shorter segments, increasing their characteristic gaps relative to the uninterrupted chain.\"</p>",
-   "D": "<p>For \"It guarantees metallic conduction at zero temperature,\" the named mechanism is absent from open-chain level spacing and coherent conjugation or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"It divides the effective conjugation into shorter segments, increasing their characteristic gaps relative to the uninterrupted chain.\"</p>"
+   "B": "<p>Shorter coherent segments have more widely spaced allowed wave numbers near the middle of the band.</p>",
+   "C": "<p>Each segment now has its own boundary condition and its own level grid.</p>",
+   "D": "<p>Zero transmission across a broken link is compatible with a finite internal excitation energy on either side.</p>"
   }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 21,
-  "why": "<p>A shell label may persist, but its occupation is no longer complete. Low-energy ways of arranging holes create new moments, transitions, and correlation effects. Deeper check: Give one atomic or molecular measurement sensitive to an open shell.</p>",
+  "why": "<p>In a shell with six spin orbitals, removing two electrons leaves four particles in six slots. Before accounting for correlations there are <span class=\"fl-inline\">\\binom64=15</span> occupation patterns. A partly filled shell can admit low-energy transitions or a magnetic response from unpaired spins. The ground-state spin depends on interactions.</p>",
   "other": {
-   "A": "<p>The claim \"The remaining particles become distinguishable\" assigns the wrong exchange rule. The filled-level-plus-gap definition of shell closure changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"Holes and accessible rearrangements appear in the formerly filled group, often increasing reactivity or response.\"</p>",
-   "C": "<p>For \"The one-particle spectrum must vanish,\" the named mechanism is absent from the filled-level-plus-gap definition of shell closure or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Holes and accessible rearrangements appear in the formerly filled group, often increasing reactivity or response.\"</p>",
-   "D": "<p>For \"The system is still closed by the same occupation count,\" the named mechanism is absent from the filled-level-plus-gap definition of shell closure or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Holes and accessible rearrangements appear in the formerly filled group, often increasing reactivity or response.\"</p>"
+   "A": "<p>Removing particles leaves the exchange statistics of the remaining electrons unchanged.</p>",
+   "C": "<p>Four electrons can form paired or unpaired configurations. Their number alone does not determine the total spin.</p>",
+   "D": "<p>Six available spin orbitals with four occupants leave two vacancies.</p>"
   }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Without the differential splitting, the occupancy sequence changes. Comparing the resulting closures with separation-energy evidence is a direct diagnostic of the term. Deeper check: Explain how (2j+1) affects the count between closures.</p>",
+  "why": "<p>At fixed <span class=\"fl-inline\">l&gt;0</span>, the <span class=\"fl-inline\">j=l+1/2</span> and <span class=\"fl-inline\">j=l-1/2</span> partners have capacities <span class=\"fl-inline\">2l+2</span> and <span class=\"fl-inline\">2l</span> per nucleon species. Removing the spin–orbit splitting groups these capacities together in the central-field model. A large gap that depended on moving one partner can disappear, changing predicted shell closures.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"All shell closures remain exactly fixed by mathematics\" overreaches: spin-orbit reordering in the nuclear mean field changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Several predicted level orderings and magic-number gaps will disagree with nuclear data.\"</p>",
-   "B": "<p>For \"Nuclear binding becomes independent of particle number,\" the named mechanism is absent from spin-orbit reordering in the nuclear mean field or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Several predicted level orderings and magic-number gaps will disagree with nuclear data.\"</p>",
-   "D": "<p>The absolute wording in \"The degeneracy of every state becomes one\" overreaches: spin-orbit reordering in the nuclear mean field changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Several predicted level orderings and magic-number gaps will disagree with nuclear data.\"</p>"
+   "A": "<p>The removed term distinguished the two alignments of spin with orbital angular momentum.</p>",
+   "B": "<p>The capacity of a complete angular momentum multiplet is <span class=\"fl-inline\">2j+1</span> for one species.</p>",
+   "D": "<p>Rotational symmetry still gives magnetic substates. Without spin–orbit splitting additional states can coincide.</p>"
   }
  },
  "MCQ-41": {
