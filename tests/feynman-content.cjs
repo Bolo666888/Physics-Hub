@@ -7,6 +7,7 @@ const read = file => fs.readFileSync('feynman/' + file + '.js', 'utf8');
 const catalog = vm.runInNewContext(read('catalog') + '\nFeynmanCatalog');
 const context = vm.createContext({ Feynman: { add: (key, type, data) => ({ key, type, data }) } });
 const figures = new Set();
+const answerFigures = new Set();
 let sections = 0, examples = 0, checks = 0, mcq = 0, frq = 0, extensions = 0;
 let expressions = 0, solutionDisplays = 0, tables = 0, rubrics = 0;
 
@@ -64,7 +65,12 @@ function inspect(value, where) {
       assert.match(svg, /<desc\b[^>]*>[^<]+<\/desc>/, url);
       assert.doesNotMatch(svg, /NaN|undefined|Infinity|<script|<image|(?:xlink:)?href=/, url);
     }
-    figures.add(url);
+    if (where.endsWith('/why')) {
+      assert.match(url, /^feynman\/figures\/answer-[\w-]+\.svg$/, where);
+      answerFigures.add(url);
+    } else {
+      figures.add(url);
+    }
   }
   assert.doesNotMatch(value, /data-pending|fl-source-math|tmp\/pics\//, where);
   // Catch broken HTML and literal TeX left in the prose around rendered formulas.
@@ -243,7 +249,11 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
 }
 assert.equal(Object.keys(catalog).length, 115);
 assert.deepEqual([sections, mcq, frq, extensions, figures.size], [702, 5745, 2298, 1, 698]);
-console.log({ sections, examples, checks, mcq, frq, extensions, expressions, figures: figures.size });
+// Newly drawn answer sketches are separate from the original lesson figures.
+const sketches = fs.readdirSync('feynman/figures').filter(s => s.startsWith('answer-'));
+assert.deepEqual([...answerFigures].sort(), sketches.map(s => 'feynman/figures/' + s).sort(),
+  'Answer sketch is missing from the worked solutions');
+console.log({ sections, examples, checks, mcq, frq, extensions, expressions, figures: figures.size, answerFigures: answerFigures.size });
 assert(solutionDisplays >= 2709, 'Missing worked solution equations');
 assert(tables >= 201 && rubrics >= 160, 'Missing chapter data or scoring tables');
 console.log({ solutionDisplays, tables, rubrics });

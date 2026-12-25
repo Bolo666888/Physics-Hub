@@ -17,7 +17,7 @@ function data(key, type) {
 async function visit({key, lessons, answers, mode}) {
   const [v,n] = key.split('-').map(Number);
   const root = document.getElementById('feynman');
-  const count = { starts: 0, lessons: 0, numbered: 0, examples: 0, checks: 0, prompts: 0, reviews: 0, references: 0, expressions: 0, images: 0 };
+  const count = { starts: 0, lessons: 0, numbered: 0, examples: 0, checks: 0, prompts: 0, reviews: 0, references: 0, expressions: 0, images: 0, answerImages: 0 };
   const issues = [];
   let id = '';
   const requireTrue = (condition, message) => {
@@ -36,6 +36,15 @@ async function visit({key, lessons, answers, mode}) {
       const bad = [...root.querySelectorAll('.fl-reader :is(p,section,li,label,h2,h3,summary,article,.fl-reason,.fl-results,.fl-question-nav)')].filter(x => x.scrollWidth > x.clientWidth+2).at(-1);
       issues.push([key,id,'page',document.documentElement.scrollWidth-innerWidth,bad?.className,bad?.textContent.slice(0,220)]);
     }
+  };
+  const verifyImages = async images => {
+    await Promise.all(images.map(async image => {
+      const reserved = image.clientHeight;
+      image.loading = 'eager';
+      await image.decode();
+      requireTrue(image.alt && image.naturalWidth, 'missing diagram or description');
+      requireTrue(reserved && Math.abs(image.clientHeight - reserved) <= 1, 'diagram shifts the page ' + image.src);
+    }));
   };
   const reveal = async (toggle, expected) => {
     const panel = document.getElementById(toggle.getAttribute('aria-controls'));
@@ -89,20 +98,14 @@ async function visit({key, lessons, answers, mode}) {
       count.checks++;
     }
     requireTrue(hides.length === checks, 'wrong number of checks');
-    const images = [...root.querySelectorAll('.fl-reader img')];
-    await Promise.all(images.map(async image => {
-      const reserved = image.clientHeight;
-      image.loading = 'eager';
-      await image.decode();
-      requireTrue(image.alt && image.naturalWidth, 'missing diagram or description');
-      requireTrue(reserved && Math.abs(image.clientHeight - reserved) <= 1, 'diagram shifts the page ' + image.src);
-      count.images++;
-    }));
+    const images = root.querySelectorAll('.fl-reader img');
+    await verifyImages([...images]);
+    count.images += images.length;
     await document.fonts.ready;
     verifyMath();
     for (const hide of hides) hide();
   }
-  if (mode !== 'lessons') for (const [slug, letter, reference, section] of answers) {
+  if (mode !== 'lessons') for (const [slug, letter, reference, section, sketches] of answers) {
     id = slug;
     await Feynman.render(v, n, 'practice', id);
     requireTrue(root.querySelector('#fl-question-id')?.textContent.startsWith(id+' '), 'question not loaded');
@@ -129,6 +132,14 @@ async function visit({key, lessons, answers, mode}) {
       choices[0].click();
     }
     const hide = await reveal(toggle, letter ? 'Answer '+letter : 'Worked solution');
+    const images = [...root.querySelectorAll('.fl-solution img')];
+    requireTrue(images.length === sketches.length && images.every((img, i) =>
+      img.getAttribute('src') === sketches[i] && img.closest('button.fl-enlarge') &&
+      img.closest('figure')?.querySelector('figcaption')?.textContent.trim()), 'wrong or incomplete answer diagram');
+    if (images.length) {
+      await verifyImages(images);
+      count.answerImages += images.length;
+    }
     if (letter) requireTrue(!root.querySelector('.fl-choices input:enabled'), 'choices not locked');
     const links = root.querySelectorAll('.fl-related a');
     requireTrue(links.length === Number(!!section), 'wrong number of lesson links');
@@ -168,7 +179,7 @@ async function run(browser, width, mode, filter) {
     const answers = packet.questions.map(({ id, section }) => [
       id, solutions[id].answer,
       (id.startsWith('MCQ-') ? packet.mcqReference : packet.frqReference) || packet.reference,
-      section
+      section, [...solutions[id].why.matchAll(/<img [^>]*src="([^"]+)"/g)].map(m => m[1])
     ]);
     const result = await page.evaluate(visit, { key, lessons, answers, mode });
     for (const [k,n] of Object.entries(result.count)) totals[k] = (totals[k] || 0)+n;

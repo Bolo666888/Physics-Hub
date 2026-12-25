@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="494" viewBox="0 0 720 494" role="img" aria-labelledby="title description">
+<title id="title">Reversible compression to one third of the starting volume</title>
+<desc id="description">Both curves start at (1, 1). At one third of the original volume the adiabatic pressure is 6.24 times its initial value and the isothermal pressure is three times its initial value.</desc>
+<rect x="1" y="1" width="718" height="492" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="100" y="40" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">P / P₁</text>
+<text x="385" y="472" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">V / V₁</text>
+<path d="M92 393L100 393" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="79" y="401" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0</text>
+<path d="M100 341L671 341" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M92 341L100 341" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="79" y="349" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">1</text>
+<path d="M100 237L671 237" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M92 237L100 237" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="79" y="245" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">3</text>
+<path d="M100 68.51L671 68.51" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M92 68.51L100 68.51" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="79" y="76.51" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">6.24</text>
+<path d="M100 393L100 400" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="100" y="432" fill="#b5c8df" font-size="28" text-anchor="middle" font-weight="550">⅓</text>
+<path d="M242.5 393L242.5 400" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="242.5" y="432" fill="#b5c8df" font-size="28" text-anchor="middle" font-weight="550">½</text>
+<path d="M385 393L385 400" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="385" y="432" fill="#b5c8df" font-size="28" text-anchor="middle" font-weight="550">⅔</text>
+<path d="M670 393L670 400" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="670" y="432" fill="#b5c8df" font-size="28" text-anchor="middle" font-weight="550">1</text>
+<path d="M100 55L100 393" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M100 393L685 393" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M670 341L670 393" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M100 68.51L110.18 86.94L120.36 103.75L130.54 119.14L140.71 133.25L150.89 146.24L161.07 158.21L171.25 169.29L181.43 179.55L191.61 189.08L201.79 197.94L211.96 206.21L222.14 213.92L232.32 221.14L242.5 227.91L252.68 234.26L262.86 240.23L273.04 245.84L283.21 251.14L293.39 256.13L303.57 260.85L313.75 265.31L323.93 269.54L334.11 273.55L344.29 277.35L354.46 280.97L364.64 284.4L374.82 287.68L385 290.79L395.18 293.76L405.36 296.6L415.54 299.31L425.71 301.89L435.89 304.37L446.07 306.74L456.25 309.01L466.43 311.18L476.61 313.27L486.79 315.27L496.96 317.2L507.14 319.05L517.32 320.82L527.5 322.54L537.68 324.18L547.86 325.77L558.04 327.3L568.21 328.77L578.39 330.19L588.57 331.56L598.75 332.88L608.93 334.16L619.11 335.4L629.29 336.59L639.46 337.75L649.64 338.87L659.82 339.95L670 341L670 341L659.82 340.37L649.64 339.73L639.46 339.07L629.29 338.4L619.11 337.71L608.93 337L598.75 336.27L588.57 335.53L578.39 334.76L568.21 333.97L558.04 333.16L547.86 332.33L537.68 331.48L527.5 330.6L517.32 329.7L507.14 328.76L496.96 327.81L486.79 326.82L476.61 325.8L466.43 324.75L456.25 323.67L446.07 322.55L435.89 321.39L425.71 320.2L415.54 318.97L405.36 317.69L395.18 316.37L385 315L374.82 313.58L364.64 312.11L354.46 310.58L344.29 309L334.11 307.35L323.93 305.64L313.75 303.86L303.57 302L293.39 300.06L283.21 298.04L273.04 295.93L262.86 293.73L252.68 291.42L242.5 289L232.32 286.46L222.14 283.8L211.96 281L201.79 278.05L191.61 274.95L181.43 271.67L171.25 268.2L161.07 264.53L150.89 260.64L140.71 256.5L130.54 252.1L120.36 247.4L110.18 242.38L100 237Z" fill="#ffbe78" stroke="none" stroke-width="0" fill-opacity=".17"/>
+<path d="M100 68.51L110.18 86.94L120.36 103.75L130.54 119.14L140.71 133.25L150.89 146.24L161.07 158.21L171.25 169.29L181.43 179.55L191.61 189.08L201.79 197.94L211.96 206.21L222.14 213.92L232.32 221.14L242.5 227.91L252.68 234.26L262.86 240.23L273.04 245.84L283.21 251.14L293.39 256.13L303.57 260.85L313.75 265.31L323.93 269.54L334.11 273.55L344.29 277.35L354.46 280.97L364.64 284.4L374.82 287.68L385 290.79L395.18 293.76L405.36 296.6L415.54 299.31L425.71 301.89L435.89 304.37L446.07 306.74L456.25 309.01L466.43 311.18L476.61 313.27L486.79 315.27L496.96 317.2L507.14 319.05L517.32 320.82L527.5 322.54L537.68 324.18L547.86 325.77L558.04 327.3L568.21 328.77L578.39 330.19L588.57 331.56L598.75 332.88L608.93 334.16L619.11 335.4L629.29 336.59L639.46 337.75L649.64 338.87L659.82 339.95L670 341" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M245.07 229.55L269.37 231.73L259.81 238.33L258.57 249.88Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="100" cy="68.51" r="8" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<path d="M100 237L110.18 242.38L120.36 247.4L130.54 252.1L140.71 256.5L150.89 260.64L161.07 264.53L171.25 268.2L181.43 271.67L191.61 274.95L201.79 278.05L211.96 281L222.14 283.8L232.32 286.46L242.5 289L252.68 291.42L262.86 293.73L273.04 295.93L283.21 298.04L293.39 300.06L303.57 302L313.75 303.86L323.93 305.64L334.11 307.35L344.29 309L354.46 310.58L364.64 312.11L374.82 313.58L385 315L395.18 316.37L405.36 317.69L415.54 318.97L425.71 320.2L435.89 321.39L446.07 322.55L456.25 323.67L466.43 324.75L476.61 325.8L486.79 326.82L496.96 327.81L507.14 328.76L517.32 329.7L527.5 330.6L537.68 331.48L547.86 332.33L558.04 333.16L568.21 333.97L578.39 334.76L588.57 335.53L598.75 336.27L608.93 337L619.11 337.71L629.29 338.4L639.46 339.07L649.64 339.73L659.82 340.37L670 341" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M283.54 298.11L307.15 291.93L300.39 301.38L303.13 312.67Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="100" cy="237" r="8" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="670" cy="341" r="8" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="658" y="318" fill="#eff5ff" font-size="26" text-anchor="end" font-weight="550">Start</text>
+<path d="M139.9 132.17L237 91" fill="none" stroke="#ffbe78" stroke-width="2"/>
+<text x="250" y="99" fill="#ffbe78" font-size="27" text-anchor="start" font-weight="620">Adiabatic</text>
+<path d="M233.95 286.88L287 364" fill="none" stroke="#6ee3d2" stroke-width="2"/>
+<text x="300" y="372" fill="#6ee3d2" font-size="27" text-anchor="start" font-weight="620">Isothermal</text>
+</g>
+</svg>

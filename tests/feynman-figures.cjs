@@ -15,24 +15,31 @@ async function checkViewer(browser, width, height) {
   const smaller = dialog.getByRole('button', { name: 'Zoom out' });
   const pan = dialog.locator('.fl-pan');
   let count = 0;
-  for (const [route, names] of [
+  for (const [route, names, practice] of [
     ['2/2/lesson/1', ['rod']],
     ['2/2/lesson/3', ['contours']],
     ['2/2/lesson/4', ['nabla']],
     ['2/2/lesson/5', ['divergence', 'rotation']],
     ['2/2/lesson/6', ['curvature']],
-    ['1/1/lesson/1', []]
+    ['1/1/lesson/1', []],
+    ['1/39/practice/FRQ-13', ['answer-1-39-13'], true]
   ]) {
     await page.goto(base + '#feynman/' + route);
     await page.locator('.fl-stage[aria-busy=false] .fl-reader').waitFor();
     const figures = page.locator('.fl-figure');
+    const toggle = page.locator('.fl-solution .fl-toggle');
+    if (practice) {
+      assert.equal(await figures.count(), 0, 'Answer figure shown early');
+      await toggle.click();
+      await figures.first().waitFor();
+    }
     if (names.length) assert.equal(await figures.count(), names.length);
     else assert(await figures.count() > 0, route);
     for (let i = 0; i < (names.length || 1); i++) {
       const figure = figures.nth(i);
       const button = figure.locator('.fl-enlarge');
       const src = await button.locator('img').getAttribute('src');
-      if (names.length) assert.equal(src, 'feynman/figures/ii02-' + names[i] + '.svg');
+      if (names.length) assert.equal(src, 'feynman/figures/' + (practice ? '' : 'ii02-') + names[i] + '.svg');
       const initialHeight = await button.evaluate(el => el.clientHeight);
       assert(initialHeight > 0, 'No space reserved before loading ' + src);
       await figure.evaluate(el => el.scrollIntoView({ block: 'center' }));
@@ -58,6 +65,10 @@ async function checkViewer(browser, width, height) {
       await dialog.waitFor({ state: 'hidden' });
       assert(await button.evaluate(el => document.activeElement === el));
       count++;
+    }
+    if (practice) {
+      await toggle.click();
+      assert.equal(await figures.count(), 0, 'Answer figure retained on retry');
     }
   }
   assert.deepEqual(errors, []);
