@@ -32,7 +32,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-04": {
   "answer": "D",
   "page": 3,
-  "why": "<p><span class=\"fl-inline\">\\langle K\\rangle=\\tfrac14m\\omega^2x_0^2</span> and <span class=\"fl-inline\">\\langle U\\rangle=\\tfrac14m\\omega_0^2x_0^2</span>, so their sum is <span class=\"fl-inline\">\\tfrac14m(\\omega^2+\\omega_0^2)x_0^2</span>.</p><p>Off resonance, <i>mean(K)/mean(U)=ω<sup>2</sup>/ω<sub>0</sub><sup>2</sup></i>; equal average kinetic and spring energies are therefore not a general driven-state rule.</p>",
+  "why": "<p>Over a full cycle <span class=\"fl-inline\">\\langle x^2\\rangle=x_0^2/2</span> and <span class=\"fl-inline\">\\langle\\dot x^2\\rangle=\\omega^2x_0^2/2</span>. Multiply by <span class=\"fl-inline\">k/2</span> and <span class=\"fl-inline\">m/2</span>, respectively, and add the two energies.</p><span class=\"fl-display\">\\langle E\\rangle=\\tfrac14m(\\omega^2+\\omega_0^2)x_0^2.</span><p>Their ratio <span class=\"fl-inline\">\\langle K\\rangle/\\langle U\\rangle=\\omega^2/\\omega_0^2</span> equals one at resonance. In driven motion away from resonance the two means differ.</p>",
   "other": {
    "A": "<p>It equals the maximum spring energy and ignores the time average as well as the kinetic contribution.</p>",
    "B": "<p>It equals the maximum kinetic energy and ignores the time average as well as the spring contribution.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>With <i>W<sub>cycle</sub>=mean(P)(2π/ω)</i>, one has <i>Q=ωmean(E)/mean(P)</i>. Substituting the driven averages gives <i>Q=(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)/(2γω)</i>.</p><p>At resonance, <i>ω=ω<sub>0</sub></i>, this reduces to <i>Q=ω<sub>0</sub>/γ=mω<sub>0</sub>/c</i>. Because conventions sometimes define damping with <i>2β=c/m</i>, this same result is <i>Q=ω<sub>0</sub>/(2β)</i>.</p>",
+  "why": "<p>The dissipated work per cycle is <span class=\"fl-inline\">W_{\\rm cycle}=\\langle P\\rangle(2\\pi/\\omega)</span>, so <span class=\"fl-inline\">Q=\\omega\\langle E\\rangle/\\langle P\\rangle</span>. Use <span class=\"fl-inline\">\\langle P\\rangle=c\\omega^2x_0^2/2</span> and the mean kinetic plus spring energy to get</p><span class=\"fl-display\">Q=\\frac{m(\\omega^2+\\omega_0^2)}{2c\\omega}</span><span class=\"fl-display\">=\\frac{\\omega^2+\\omega_0^2}{2\\gamma\\omega}.</span><p>At resonance this gives <span class=\"fl-inline\">Q=\\omega_0/\\gamma=m\\omega_0/c</span>. With <span class=\"fl-inline\">\\gamma=2\\beta</span> the same resonant result is <span class=\"fl-inline\">\\omega_0/(2\\beta)</span>.</p>",
   "other": {
    "A": "<p>It is one half of the resonant result and contains no dependence on the actual drive frequency, so it cannot be the general expression.</p>",
    "C": "<p>It is the reciprocal of the correct quality factor; it grows with loss instead of shrinking with loss.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Multiplying the damped equation by velocity gives <i>dE/dt=-cv<sup>2</sup></i>.</p><p>Loss rate vanishes instantaneously at turning points.</p>",
+  "why": "<p>Multiply the equation by <span class=\"fl-inline\">\\dot x=v</span>. The inertial and elastic terms become the rates of change of the kinetic and spring energies.</p><span class=\"fl-display\">\\frac{d}{dt}\\left(\\tfrac12mv^2+\\tfrac12kx^2\\right)=-cv^2.</span><p>The rate is nonpositive for <span class=\"fl-inline\">c&gt;0</span>. At a turning point the drag briefly removes no energy because the velocity vanishes.</p>",
   "other": {
    "A": "<p>Positive damping cannot systematically add energy.</p>",
    "B": "<p>Viscous loss depends on speed, not displacement.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-15": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The discriminant vanishes, giving <i>r=-ω<sub>0</sub></i> twice.</p><p>The repeated-root solution includes a <i>t</i><span class=\"fl-inline\">e^{-\\omega_0 t}</span> term.</p>",
+  "why": "<p>A trial <span class=\"fl-inline\">x=e^{rt}</span> gives the quadratic <span class=\"fl-inline\">mr^2+cr+k=0</span>. At the boundary between real and complex roots, its discriminant vanishes and both roots equal <span class=\"fl-inline\">-\\omega_0</span>. The general solution still needs two constants.</p><span class=\"fl-display\">x(t)=(C+Dt)e^{-\\omega_0t}.</span><p>The second term makes an independent initial velocity possible.</p>",
   "other": {
    "B": "<p>Pure imaginary roots describe no damping.</p>",
    "C": "<p>A positive root would be unstable.</p>",
@@ -152,11 +152,11 @@ Feynman.add('1-24', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Setting <i>c/(2m)=√(k/m)</i> gives <i>c=2√(mk)</i>.</p><p>Units reduce to <i>kg s<sup>−1</sup></i>.</p>",
+  "why": "<p>Set the discriminant of <span class=\"fl-inline\">mr^2+cr+k=0</span> to zero. For positive mass and stiffness select the positive damping coefficient.</p><span class=\"fl-display\">c_{\\rm crit}^2=4mk,\\qquad c_{\\rm crit}=2\\sqrt{mk}.</span><p>This also gives <span class=\"fl-inline\">c_{\\rm crit}/(2m)=\\sqrt{k/m}=\\omega_0</span>. The units are <span class=\"fl-inline\">\\mathrm{kg/s}</span> as required for force per unit velocity.</p>",
   "other": {
    "A": "<p>It is half the required value.</p>",
-   "C": "<p>It has wrong dimensions.</p>",
-   "D": "<p>It is a rate-squared-like ratio, not damping coefficient.</p>"
+   "C": "<p>Since <span class=\"fl-inline\">m/k=1/\\omega_0^2</span>, this choice has units of time squared.</p>",
+   "D": "<p>The factor <span class=\"fl-inline\">k/(2m)</span> has units of inverse time squared. A damping coefficient must have units of mass per time.</p>"
   }
  },
  "MCQ-17": {
@@ -172,7 +172,7 @@ Feynman.add('1-24', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 7,
-  "why": "<p>In the large-<i>β</i> limit, the slow root is near <i>-ω<sub>0</sub><sup>2</sup>/(2β)</i>.</p><p>Critical damping balances fast return against avoiding oscillation.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\beta=c/(2m)\\gg\\omega_0</span>, rationalize the difference in the slow root to expose its scale.</p><span class=\"fl-display\">r_s=-\\frac{\\omega_0^2}{\\beta+\\sqrt{\\beta^2-\\omega_0^2}}</span><span class=\"fl-display\">\\approx-\\frac{\\omega_0^2}{2\\beta}=-\\frac kc.</span><p>If the initial conditions excite this mode, the long return time is roughly <span class=\"fl-inline\">c/k</span>. More drag therefore lengthens the late part of the return.</p>",
   "other": {
    "A": "<p>Damping does not change positive stiffness into negative stiffness.</p>",
    "C": "<p>Real roots do not restore sinusoidal ringing.</p>",
@@ -182,10 +182,10 @@ Feynman.add('1-24', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 7,
-  "why": "<p><i>v(0)=-β C+ω<sub>d</sub>D=0</i> gives <i>D=β C/ω<sub>d</sub></i>.</p>",
+  "why": "<p>Differentiate the exponential envelope as well as the oscillating bracket. At zero the cosine is one and the sine vanishes, leaving</p><span class=\"fl-display\">v(0)=-\\beta C+\\omega_dD.</span><p>To start at rest the sine term must cancel the initial slope of the envelope. Thus <span class=\"fl-inline\">D=\\beta C/\\omega_d</span>.</p>",
   "other": {
    "B": "<p>It would leave the envelope's negative initial slope uncompensated.</p>",
-   "C": "<p>It has the wrong relation and often wrong dimensions.</p>",
+   "C": "<p>This expression has units of length, but its negative sign makes the initial velocity more negative. Both derivative terms would point the same way.</p>",
    "D": "<p>It violates the stated initial displacement.</p><p>\"Released from rest\" does not always mean a pure decaying cosine.</p>"
   }
  },

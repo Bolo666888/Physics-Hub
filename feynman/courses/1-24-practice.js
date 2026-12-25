@@ -36,24 +36,26 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-04",
    "page": 5,
-   "prompt": "<p>For that same steady driven motion, what is the cycle-average mechanical energy stored in the mass and spring?</p>",
+   "prompt": "<p>A mass <span class=\"fl-inline\">m</span> on a spring of stiffness <span class=\"fl-inline\">k=m\\omega_0^2</span> has steady displacement <span class=\"fl-inline\">x=x_0\\cos(\\omega t-\\phi)</span>. What is the cycle-average mechanical energy stored in the mass and spring?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\tfrac12 m\\omega_0^2x_0^2</span>",
     "<span class=\"fl-inline\">\\tfrac12m\\omega^2x_0^2</span>",
     "<span class=\"fl-inline\">\\tfrac12m(\\omega^2+\\omega_0^2)x_0^2</span>",
     "<span class=\"fl-inline\">\\tfrac14m(\\omega^2+\\omega_0^2)x_0^2</span>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 6,
-   "prompt": "<p>Let <i>γ=c/m</i>. Using <i>Q=2πmean(E)/W<sub>cycle</sub></i>, what is the energy-defined quality factor of the steady driven oscillator at angular frequency <i>ω</i>?</p>",
+   "prompt": "<p>A viscously damped oscillator with <span class=\"fl-inline\">\\gamma=c/m&gt;0</span> and natural angular frequency <span class=\"fl-inline\">\\omega_0</span> undergoes steady sinusoidal motion at <span class=\"fl-inline\">\\omega&gt;0</span>. Using <span class=\"fl-inline\">Q=2\\pi\\langle E\\rangle/W_{\\rm cycle}</span> with <span class=\"fl-inline\">W_{\\rm cycle}</span> the dissipated energy per cycle, which expression applies?</p>",
    "choices": [
-    "<i>(ω<sub>0</sub>)/(2γ)</i>",
-    "<i>(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)/(2γω)</i>",
-    "<i>(2γω)/(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)</i>",
-    "<i>(ω<sup>2</sup>-ω<sub>0</sub><sup>2</sup>)/(2γω)</i>"
-   ]
+    "<span class=\"fl-inline\">\\frac{\\omega_0}{2\\gamma}</span>",
+    "<span class=\"fl-inline\">\\frac{\\omega^2+\\omega_0^2}{2\\gamma\\omega}</span>",
+    "<span class=\"fl-inline\">\\frac{2\\gamma\\omega}{\\omega^2+\\omega_0^2}</span>",
+    "<span class=\"fl-inline\">\\frac{\\omega^2-\\omega_0^2}{2\\gamma\\omega}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -93,11 +95,12 @@ Feynman.add('1-24', 'practice', {
    "page": 6,
    "prompt": "<p>For <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=0</span>, the exact energy rate is</p>",
    "choices": [
-    "<i>+cv<sup>2</sup></i>.",
-    "<i>-cx<sup>2</sup></i>.",
-    "<i>-cv<sup>2</sup></i>.",
+    "<span class=\"fl-inline\">+cv^2</span>.",
+    "<span class=\"fl-inline\">-cx^2</span>.",
+    "<span class=\"fl-inline\">-cv^2</span>.",
     "zero despite damping."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -163,18 +166,20 @@ Feynman.add('1-24', 'practice', {
     "two purely imaginary roots.",
     "one positive root.",
     "zero stiffness."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 8,
    "prompt": "<p>What is the critical mechanical damping coefficient?</p>",
    "choices": [
-    "<i>√(mk)</i>",
-    "<i>2√(mk)</i>",
-    "<i>2m/k</i>",
-    "<i>k/(2m)</i>"
-   ]
+    "<span class=\"fl-inline\">\\sqrt{mk}</span>",
+    "<span class=\"fl-inline\">2\\sqrt{mk}</span>",
+    "<span class=\"fl-inline\">2m/k</span>",
+    "<span class=\"fl-inline\">k/(2m)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -196,18 +201,20 @@ Feynman.add('1-24', 'practice', {
     "One real characteristic root approaches zero in magnitude.",
     "It restores an undamped sinusoid.",
     "It forces energy to increase."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 8,
-   "prompt": "<p>For <i>x=e<sup>−β t</sup>[Ccosω<sub>d</sub>t+Dsinω<sub>d</sub>t]</i>, release from <i>x(0)=C&gt;0</i> with <i>v(0)=0</i> requires</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">x=e^{-\\beta t}[C\\cos\\omega_dt+D\\sin\\omega_dt]</span> with <span class=\"fl-inline\">\\beta,\\omega_d&gt;0</span>, release from <span class=\"fl-inline\">x(0)=C&gt;0</span> with <span class=\"fl-inline\">v(0)=0</span> requires which condition?</p>",
    "choices": [
-    "<i>D=β C/ω<sub>d</sub></i>.",
-    "<i>D=0</i>.",
-    "<i>D=-ω<sub>d</sub>C/β</i>.",
-    "<i>C=0</i>."
-   ]
+    "<span class=\"fl-inline\">D=\\beta C/\\omega_d</span>.",
+    "<span class=\"fl-inline\">D=0</span>.",
+    "<span class=\"fl-inline\">D=-\\omega_d C/\\beta</span>.",
+    "<span class=\"fl-inline\">C=0</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
