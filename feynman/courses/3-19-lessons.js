@@ -180,11 +180,11 @@ Feynman.add('3-19', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The angular eigenvalue follows from <i>Y<sub>ll</sub></i> being proportional to <i>e<sup>ilφ</sup>sin<sup>l</sup>θ</i>. In the radial power series, the new recurrence is <i>a<sub>k+1</sub>=2(α k-1)a<sub>k</sub>/[k(k+1)-l(l+1)]</i>. The singular lowest-power condition sets coefficients below <i>a<sub>l+1</sub></i> to zero, while normalizability still terminates the polynomial at <i>k=n</i> with <i>α=1/n</i>. Therefore <i>l=0,1,...,n-1</i>, and <i>m=-l,...,l</i>. Near the origin, <i>F<sub>nl</sub></i> behaves as <i>r<sup>l</sup></i>. In a semiclassical comparison, <i>L<sup>2</sup>/(2m<sub>e</sub>r<sup>2</sup>)</i> becomes <i>l(l+1)</i>ℏ<i><sup>2</sup>/(2m<sub>e</sub>r<sup>2</sup>)</i>, explaining why nonzero angular momentum suppresses central amplitude.</p>",
+    "body": "<p>To see the angular eigenvalue directly, use <span class=\"fl-inline\">Y_{\\ell\\ell}\\propto e^{i\\ell\\phi}\\sin^\\ell\\theta</span>. In the angular Laplacian the polar derivative contributes <span class=\"fl-inline\">\\ell^2\\cot^2\\theta-\\ell</span> times the function. The azimuthal derivative contributes <span class=\"fl-inline\">-\\ell^2\\csc^2\\theta</span>. Their sum gives <span class=\"fl-inline\">-\\ell(\\ell+1)</span> for the angular eigenvalue, shared by every <span class=\"fl-inline\">m</span> in the multiplet.</p><p>For <span class=\"fl-inline\">F\\sim r^p</span> the leading radial powers require <span class=\"fl-inline\">p(p+1)=\\ell(\\ell+1)</span>. The regular branch starts at <span class=\"fl-inline\">p=\\ell</span>. Expand the reduced function <span class=\"fl-inline\">\\rho F</span> as an exponential times a series. Comparing coefficients gives</p><span class=\"fl-display\">[k(k+1)-\\ell(\\ell+1)]a_{k+1}=2(\\alpha k-1)a_k.</span><p>At <span class=\"fl-inline\">k=\\ell</span> the coefficient of <span class=\"fl-inline\">a_{\\ell+1}</span> vanishes, leaving this first nonzero coefficient free. At <span class=\"fl-inline\">k=n</span> the right side vanishes when <span class=\"fl-inline\">\\alpha=1/n</span>, ending the series. Thus <span class=\"fl-inline\">\\ell=0,\\ldots,n-1</span> and <span class=\"fl-inline\">m=-\\ell,\\ldots,\\ell</span>. The positive term <span class=\"fl-inline\">L^2/(2m_e r^2)</span> from angular kinetic energy explains the suppression at small radius.</p>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>The pure Coulomb energy depends on <i>n</i>, not separately on <i>l</i> or <i>m</i>. This degeneracy is special to the <i>1/r</i> potential. The quantum centrifugal term is not a new physical interaction; it is the radial bookkeeping of angular kinetic energy. A complete state needs all three integers and a normalization, while any coherent combination inside a degenerate energy subspace is also stationary as a ray.</p>",
+    "body": "<p>For a central potential the energy of a given radial and orbital state is independent of <span class=\"fl-inline\">m</span>. The Coulomb problem has an additional degeneracy across <span class=\"fl-inline\">\\ell</span> at fixed <span class=\"fl-inline\">n</span>. Any combination of states sharing one energy evolves by a common phase. A perturbation that preserves spherical symmetry can separate the <span class=\"fl-inline\">\\ell</span> levels while preserving the magnetic degeneracy.</p>",
     "heading": "What we can measure"
    },
    {
@@ -214,6 +214,12 @@ Feynman.add('3-19', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Zero radial nodes requires <span class=\"fl-inline\">l=n-1=3</span>, giving <span class=\"fl-inline\">4f</span>. The seven allowed <span class=\"fl-inline\">m</span> values each admit two spin projections, for fourteen complete states. Vanishing at <span class=\"fl-inline\">r=0</span> from the factor <span class=\"fl-inline\">r^3</span> is excluded from the count of positive radial nodes.</p>"
+   },
+   {
+    "heading": "Self-check - Starting the 3p recurrence",
+    "kind": "check",
+    "body": "<p>Use <span class=\"fl-inline\">\\ell=1</span>, <span class=\"fl-inline\">n=3</span> and <span class=\"fl-inline\">a_2=1</span> to find <span class=\"fl-inline\">a_3</span> and <span class=\"fl-inline\">a_4</span>. At what positive radius does the spatial amplitude vanish?</p>",
+    "answer": "<p>With <span class=\"fl-inline\">\\alpha=1/3</span> the step from <span class=\"fl-inline\">k=2</span> has denominator <span class=\"fl-inline\">6-2=4</span>. Thus <span class=\"fl-inline\">a_3=2(2/3-1)/4=-1/6</span>. At <span class=\"fl-inline\">k=3</span> the numerator is zero, so <span class=\"fl-inline\">a_4=0</span>. Dividing the reduced solution by <span class=\"fl-inline\">\\rho</span> gives</p><span class=\"fl-display\">F_{31}\\propto \\rho(1-\\rho/6)e^{-\\rho/3}.</span><p>The positive radial node is <span class=\"fl-inline\">r=6a_0</span>.</p>"
    }
   ]
  },
@@ -230,7 +236,7 @@ Feynman.add('3-19', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For <i>n=2</i>, the spatial states are <i>2s</i> and three <i>2p</i> projections. Because all share one Coulomb energy, any normalized combination of the <i>p</i>-triplet is stationary. Choosing <i>p<sub>z</sub>=|1,0</i>⟩, one convenient phase convention gives <i>p<sub>x</sub>=-(|1,+1</i>⟩<i>-|1,-1</i>⟩<i>)/√(2)</i> and <i>p<sub>y</sub>=-(|1,+1</i>⟩<i>+|1,-1</i>⟩<i>)/(i√(2))</i>. The phase lobes rotate with the chosen combination. The factor <i>r<sup>l</sup></i> makes all <i>l&gt;0</i> amplitudes vanish at the nucleus and increasingly suppresses small-radius probability as <i>l</i> grows.</p>",
+    "body": "<p>At <span class=\"fl-inline\">n=2</span> the <span class=\"fl-inline\">2s</span> state and three <span class=\"fl-inline\">2p</span> states share a common energy. Inside the <span class=\"fl-inline\">p</span> subspace write <span class=\"fl-inline\">|m\\rangle</span> for a state with <span class=\"fl-inline\">L_z=m\\hbar</span>. One real-orbital convention is <span class=\"fl-inline\">p_z=|0\\rangle</span> and</p><span class=\"fl-display\">p_x=\\frac{|-1\\rangle-|+1\\rangle}{\\sqrt2},\\qquad</span><span class=\"fl-display\">p_y=\\frac{i(|+1\\rangle+|-1\\rangle)}{\\sqrt2}.</span><p>Taking the difference of the two complex harmonics produces <span class=\"fl-inline\">\\sin\\theta\\cos\\phi</span>, while the phased sum produces <span class=\"fl-inline\">\\sin\\theta\\sin\\phi</span>. Each normalized combination remains stationary because its components have identical time factors.</p><p>The radial factor <span class=\"fl-inline\">r^\\ell</span> suppresses all nonzero-<span class=\"fl-inline\">\\ell</span> states near the nucleus. Including the volume element makes a small shell's probability proportional to <span class=\"fl-inline\">r^{2\\ell+2}dr</span> to leading order.</p>",
     "heading": "Derivation"
    },
    {
@@ -264,6 +270,12 @@ Feynman.add('3-19', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>At <span class=\"fl-inline\">r=a_0</span> the variable <span class=\"fl-inline\">u</span> equals 2. The outside probability is <span class=\"fl-inline\">(1+2+2)e^{-2}\\simeq0.677</span>. Only about 32.3 percent lies inside. The most probable radial distance and the radius containing half of all observations are different statistics.</p>"
+   },
+   {
+    "heading": "Self-check - Stationary but without definite parity",
+    "kind": "check",
+    "body": "<p>Prepare <span class=\"fl-inline\">(|2s\\rangle+|2p_z\\rangle)/\\sqrt2</span> in ideal hydrogen. Does its density change in time? Does inversion leave the state unchanged up to a phase? What would an energy measurement give?</p>",
+    "answer": "<p>Both terms carry the common phase <span class=\"fl-inline\">e^{-iE_2t/\\hbar}</span>, so the density is stationary and the measured energy is certainly <span class=\"fl-inline\">-E_R/4</span>. Inversion reverses only the <span class=\"fl-inline\">p</span> term. The resulting difference is orthogonal to the original sum. A parity measurement therefore gives the two signs with equal probability.</p>"
    }
   ]
  },
@@ -276,11 +288,11 @@ Feynman.add('3-19', 'lessons', [
     "body": "<p>How far can hydrogenic orbitals, Pauli exclusion, screening, and electron repulsion explain recurring chemical behavior in many-electron atoms?</p>"
    },
    {
-    "body": "<p>An exact <i>Z</i>-electron wavefunction depends on all electron coordinates and contains nucleus-electron attractions plus every electron-electron repulsion. The working approximation replaces the other electrons by an average spherically symmetric field, so each electron occupies a hydrogen-like central-field orbital. Angular labels remain <i>l,m</i>, but the radial potential is no longer exactly <i>1/r</i>, so energies depend on both <i>n</i> and <i>l</i>. Including two spin projections gives each subshell capacity <i>2(2l+1)</i>. The exclusion principle permits at most one electron in each one-particle spin orbital.</p><span class=\"fl-display\">H=\\sum_i\\left[-\\frac{\\hbar ^2}{2m_e}\\nabla _i^2-\\frac{Z\\kappa}{r_i}\\right]+\\sum_{i&lt;j}\\frac{\\kappa}{r_{ij}},\\quad C_l=2(2l+1)</span>",
+    "body": "<p>For a neutral atom with <span class=\"fl-inline\">Z</span> electrons the spatial Hamiltonian contains one nuclear attraction per electron and one repulsion per unordered electron pair. The exact wavefunction depends on all the electron coordinates, with the spin labels included when imposing fermion antisymmetry.</p><p>In a central-field approximation each electron experiences an average spherical potential. The labels <span class=\"fl-inline\">\\ell,m</span> remain useful, but screening changes the radial potential and generally separates energies at the same <span class=\"fl-inline\">n</span>. With two possible spin projections the exclusion principle gives the following capacity <span class=\"fl-inline\">C_\\ell</span>.</p><span class=\"fl-display\">H=\\sum_i\\left[-\\frac{\\hbar ^2}{2m_e}\\nabla _i^2-\\frac{Z\\kappa}{r_i}\\right]+\\sum_{i&lt;j}\\frac{\\kappa}{r_{ij}},\\quad C_l=2(2l+1)</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Two helium electrons fill <i>1s</i> with opposite spins. In lithium, a <i>2s</i> electron penetrates the screened core and samples more nuclear charge than a <i>2p</i> electron, placing <i>2s</i> lower. Filling <i>2s</i> and <i>2p</i> through neon explains the large noble-gas ionization energy and recurrence from sodium through argon. Within a partly filled <i>p</i>-shell, occupying different spatial orientations first reduces repulsion; the first forced pairing at oxygen and sulfur makes an electron easier to remove than a smooth trend suggests. After argon, <i>4s</i> lies just below <i>3d</i>, but their ordering shifts with occupancy. This near-degeneracy produces <i>3d<sup>5</sup>4s<sup>1</sup></i> chromium, <i>3d<sup>10</sup>4s<sup>1</sup></i> copper, and variable transition-metal valence. Gallium through krypton then fills <i>4p</i>.</p>",
+    "body": "<p>Helium uses both <span class=\"fl-inline\">1s</span> spin orbitals. In lithium the <span class=\"fl-inline\">2s</span> function can penetrate the core more than <span class=\"fl-inline\">2p</span> and sample a larger effective nuclear charge. Filling <span class=\"fl-inline\">2s</span> followed by <span class=\"fl-inline\">2p</span> gives the sequence through neon. Sodium through argon repeats the valence sequence with <span class=\"fl-inline\">3s</span> and <span class=\"fl-inline\">3p</span>.</p><p>Three nearly degenerate <span class=\"fl-inline\">p</span> orbitals can take three parallel-spin electrons in distinct spatial functions. The fourth must pair. The additional repulsion helps explain the drops in ionization energy at oxygen and sulfur compared with their half-filled neighbors.</p><p>Beyond argon, <span class=\"fl-inline\">4s</span> occupation is favored initially. The relative <span class=\"fl-inline\">3d</span> and <span class=\"fl-inline\">4s</span> energies change with occupancy and charge state. The close competition helps explain variable transition-metal valence and these dominant neutral configurations.</p><span class=\"fl-display\">\\mathrm{Cr}:[\\mathrm{Ar}]\\,3d^5 4s^1,\\quad \\mathrm{Cu}:[\\mathrm{Ar}]\\,3d^{10}4s^1</span><p>Gallium through krypton then fill <span class=\"fl-inline\">4p</span> over the completed <span class=\"fl-inline\">3d^{10}4s^2</span> set.</p>",
     "heading": "Derivation"
    },
    {
@@ -314,6 +326,12 @@ Feynman.add('3-19', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Choose the two unoccupied states out of six, giving <span class=\"fl-inline\">\\binom62=15</span> patterns again. Only three spin-up states exist, one for each <span class=\"fl-inline\">m</span>. At least one electron must therefore carry the down projection for this chosen axis.</p>"
+   },
+   {
+    "heading": "Self-check - Counting pair energies",
+    "kind": "check",
+    "body": "<p>In the full Hamiltonian, how many electron-electron repulsion terms occur for neutral lithium and for its singly charged positive ion? Does the change give the ionization energy by itself?</p>",
+    "answer": "<p>Each unordered pair occurs once, giving <span class=\"fl-inline\">N(N-1)/2</span> terms for <span class=\"fl-inline\">N</span> electrons. Lithium has three and <span class=\"fl-inline\">\\mathrm{Li}^+</span> has one. Removing an electron changes the kinetic and nuclear terms as well as the repulsion and lets the remaining orbitals relax. The ionization energy requires the difference between two complete energies.</p>"
    }
   ]
  },
