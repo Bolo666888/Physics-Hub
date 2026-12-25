@@ -462,22 +462,42 @@ Feynman.add('2-19', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 40,
-  "why": "<p>A field variation follows the same perturb-linearize-integrate-by-parts logic as a path variation.</p>"
+  "why": "<p>Vary the potential as <span class=\"fl-inline\">\\phi+\\epsilon\\eta</span> while keeping <span class=\"fl-inline\">\\rho</span> fixed. The linear term is <span class=\"fl-inline\">\\int(\\epsilon_0\\nabla\\phi\\cdot\\nabla\\eta-\\rho\\eta)\\,dV</span>. Integrate the gradient term by parts and use <span class=\"fl-inline\">\\eta=0</span> on the boundary.</p><span class=\"fl-display\">\\delta U=-\\int(\\epsilon_0\\nabla^2\\phi+\\rho)\\eta\\,dV.</span><p>Arbitrary interior variations then give Poisson’s equation with its negative source sign.</p>",
+  "other": {
+   "B": "<p>Integration by parts introduces a minus sign on the Laplacian term. The variation of <span class=\"fl-inline\">-\\rho\\phi</span> is also negative.</p>",
+   "C": "<p>Laplace’s equation applies only in charge-free regions for this functional.</p>",
+   "D": "<p>Stationarity with respect to field variations does not require a spatially uniform potential.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 40,
-  "why": "<p>A field variation follows the same perturb-linearize-integrate-by-parts logic as a path variation.</p>"
+  "why": "<p>The divergence theorem applied to <span class=\"fl-inline\">\\eta\\nabla\\phi</span> gives the boundary contribution</p><span class=\"fl-display\">\\epsilon_0\\oint_{\\partial V}\\eta\\,\\partial_n\\phi\\,dA.</span><p>A fixed surface potential requires the <b>variation</b> <span class=\"fl-inline\">\\eta</span> to vanish there. The normal electric field can remain nonzero, for instance at a charged conductor.</p>",
+  "other": {
+   "A": "<p>The prescribed voltage can be nonzero. All admissible fields have the same boundary value.</p>",
+   "B": "<p>Fixed potential constrains the tangential field on an equipotential. It does not force the normal field to vanish.</p>",
+   "C": "<p>The argument uses pointwise boundary data and requires no neutrality assumption.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 41,
-  "why": "<p>Variational principles must be identified by their functional, admissible class, and model domain.</p>"
+  "why": "<p>For uniform positive conductivity <span class=\"fl-inline\">\\sigma</span> and cross section <span class=\"fl-inline\">A</span>, write the axial current density as <span class=\"fl-inline\">J=I/A+u</span> with <span class=\"fl-inline\">\\int_A u\\,dA=0</span>. The power per unit length becomes</p><span class=\"fl-display\">P'=\\frac{I^2}{\\sigma A}+\\frac1\\sigma\\int_A u^2\\,dA.</span><p>The second term is nonnegative, giving a minimum for uniform current under these constraints.</p>",
+  "other": {
+   "A": "<p>The positive quadratic form follows from the stated linear Ohmic law. A different constitutive law needs its own analysis.</p>",
+   "B": "<p>Zero current is the trivial unconstrained case. Fixing a nonzero total current makes the comparison meaningful.</p>",
+   "D": "<p>Accumulation would violate the steady charge balance used for the conducting bar.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 42,
-  "why": "<p>Variational principles must be identified by their functional, admissible class, and model domain.</p>"
+  "why": "<p>In the Ohmic problem the functional <span class=\"fl-inline\">\\int |\\mathbf J|^2/\\sigma\\,dV</span> is power. Current conservation and the imposed boundary currents restrict its competitors. Mechanical action <span class=\"fl-inline\">\\int L\\,dt</span> has units of energy times time, and its stationary paths can be saddles. The two variational arguments have different assumptions.</p>",
+  "other": {
+   "A": "<p>Power has units of joules per second. Action has units of joule-seconds.</p>",
+   "B": "<p>Removing the imposed currents would admit zero current and change the minimization problem.</p>",
+   "C": "<p>Conservative stationary motion can occur with no dissipation at all. Stationarity alone does not classify a minimum.</p>"
+  }
  },
  "FRQ-01": {
   "page": 43,

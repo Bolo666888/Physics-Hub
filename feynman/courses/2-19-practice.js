@@ -555,46 +555,50 @@ Feynman.add('2-19', 'practice', {
   {
    "id": "MCQ-47",
    "page": 16,
-   "prompt": "<p>Which statement about the electrostatic field functional is correct?</p>",
+   "prompt": "<p>With prescribed charge density <span class=\"fl-inline\">\\rho</span> and fixed boundary potential, which equation follows by making <span class=\"fl-inline\">U[\\phi]=\\int(\\epsilon_0|\\nabla\\phi|^2/2-\\rho\\phi)\\,dV</span> stationary?</p>",
    "choices": [
-    "Varying <i>∫[ε<sub>0</sub>|</i> ∇ <i>φ|<sup>2</sup>/2-ρφ]dV</i> gives Poisson's equation with fixed-potential boundaries.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The correct potential is found by varying charge density while keeping the potential arbitrary at conductor surfaces.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "<span class=\"fl-inline\">\\nabla^2\\phi=-\\rho/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\nabla^2\\phi=+\\rho/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\nabla^2\\phi=0</span> even for nonzero <span class=\"fl-inline\">\\rho</span>",
+    "<span class=\"fl-inline\">\\nabla\\phi=\\mathbf0</span> everywhere"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-48",
    "page": 16,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Varying <i>∫[ε<sub>0</sub>|</i> ∇ <i>φ|<sup>2</sup>/2-ρφ]dV</i> gives Poisson's equation with fixed-potential boundaries.</p>",
+   "prompt": "<p>When varying an electrostatic potential with prescribed boundary values, why does the surface term from integrating the gradient energy by parts vanish?</p>",
    "choices": [
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "The correct potential is found by varying charge density while keeping the potential arbitrary at conductor surfaces.",
-    "Spatial integration by parts creates a surface term whose fate is determined by field boundary data."
-   ]
+    "The potential must be zero at every boundary.",
+    "Every normal electric field vanishes there.",
+    "The integral of the volume charge is zero.",
+    "The allowed variation of potential is zero at the boundary."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-49",
    "page": 16,
-   "prompt": "<p>Which statement about the added note on dissipation is correct?</p>",
+   "prompt": "<p>Two steady axial current profiles in a uniform Ohmic bar carry the same total current. Under what conditions does the uniform profile minimize Joule heating?</p>",
    "choices": [
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "Minimum Joule heating is a conditional result for steady linear conduction with specified constraints.",
-    "Every conductor in every regime minimizes entropy production regardless of temperature, nonlinearity, or boundary data."
-   ]
+    "For every nonlinear material without restrictions.",
+    "Only if total current is allowed to vanish.",
+    "With fixed total current and constant positive conductivity across the section.",
+    "Only for charge accumulation that grows in time."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-50",
    "page": 17,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Minimum Joule heating is a conditional result for steady linear conduction with specified constraints.</p>",
+   "prompt": "<p>Why does the minimum Joule heating result for a steady linear conductor fail to establish a universal minimum principle for nonequilibrium systems?</p>",
    "choices": [
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "Every conductor in every regime minimizes entropy production regardless of temperature, nonlinearity, or boundary data.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "It is not identical to Hamilton's stationary action and is not a universal law for all nonequilibrium systems."
-   ]
+    "Joule heating always equals the mechanical action.",
+    "The proof is independent of the current constraints.",
+    "A stationary mechanical action always minimizes dissipation.",
+    "The proof uses a particular positive quadratic power and specified transport constraints."
+   ],
+   "section": "2"
   },
   {
    "id": "FRQ-01",
