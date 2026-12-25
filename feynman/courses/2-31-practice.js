@@ -639,31 +639,36 @@ Feynman.add('2-31', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Energy ellipsoid axes",
-   "prompt": "<p>A positive symmetric polarizability tensor is known in an arbitrary basis.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A symmetric bulk polarizability is <span class=\"fl-inline\">\\boldsymbol\\alpha=\\alpha_0\\begin{pmatrix}3&amp;1&amp;0\\\\1&amp;3&amp;0\\\\0&amp;0&amp;1\\end{pmatrix}</span> with <span class=\"fl-inline\">\\alpha_0&gt;0</span>.</p><p><b>(a) (3 points)</b> Write the constant-energy surface for polarization work <span class=\"fl-inline\">u_0&gt;0</span>.</p><p><b>(b) (3 points)</b> Find orthonormal principal directions and the three semiaxes.</p><p><b>(c) (3 points)</b> Identify the longest axis and explain its relation to the response.</p><p><b>(d) (3 points)</b> If the last diagonal entry inside the matrix becomes 2, how does the geometry change?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Crystal symmetry constraint",
-   "prompt": "<p>A second-rank response tensor belongs to a cubic crystal.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A transparent crystal has a real symmetric response <span class=\"fl-inline\">\\mathbf P=\\boldsymbol\\alpha\\mathbf E</span> with positive principal values. It has cubic rotations including quarter-turns about each axis.</p><p><b>(a) (3 points)</b> State the tensor invariance test.</p><p><b>(b) (3 points)</b> Apply half-turns and quarter-turns to constrain its entries.</p><p><b>(c) (3 points)</b> Derive the shape of the energy surface.</p><p><b>(d) (3 points)</b> Lower the symmetry to tetragonal with the fourfold axis along <span class=\"fl-inline\">z</span>. Which coefficients can now differ?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Derive the inertia tensor",
-   "prompt": "<p>A rigid collection of point masses rotates with angular velocity <b><i>ω</i></b> about a chosen origin.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A rigid collection of point masses <span class=\"fl-inline\">m_a</span> rotates about a fixed origin with angular velocity <span class=\"fl-inline\">\\boldsymbol\\omega</span>. The positions relative to this origin are <span class=\"fl-inline\">\\mathbf r_a</span>.</p><p><b>(a) (3 points)</b> Write each velocity and the total angular momentum.</p><p><b>(b) (3 points)</b> Derive the inertia tensor by expanding a double cross product.</p><p><b>(c) (3 points)</b> Check symmetry, units and the moment about <span class=\"fl-inline\">z</span>.</p><p><b>(d) (3 points)</b> Starting at the center of mass, shift the origin by <span class=\"fl-inline\">\\mathbf d</span>. What is the new inertia tensor?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Angular momentum misalignment",
-   "prompt": "<p>A rigid body spins with components along two unequal principal moments.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>A rigid body has principal moments <span class=\"fl-inline\">(2,4,5)\\,\\mathrm{kg\\,m^2}</span>. At one instant <span class=\"fl-inline\">\\boldsymbol\\omega=(3,2,0)\\,\\mathrm{rad/s}</span> in those axes.</p><p><b>(a) (3 points)</b> Calculate the angular momentum.</p><p><b>(b) (3 points)</b> Compare its direction with the angular velocity.</p><p><b>(c) (3 points)</b> Find rotational kinetic energy and explain its invariance under coordinate rotations.</p><p><b>(d) (3 points)</b> Move the spin onto the second axis at the same angular speed. What happens to alignment and energy?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Antisymmetric tensor and axial vector",
-   "prompt": "<p>Two polar vectors form <i>A<sub>ij</sub>=a<sub>i</sub>b<sub>j</sub>-a<sub>j</sub>b<sub>i</sub></i>.</p><p><b>(a) (3 points)</b> Define the tensorial objects, index convention, coordinate transformation, and physical assumptions.</p><p><b>(b) (3 points)</b> Derive the requested component relation, invariant, principal-axis result, or local balance law.</p><p><b>(c) (3 points)</b> Apply the result and interpret its geometry, symmetry, energy, force, or momentum-flow meaning.</p><p><b>(d) (3 points)</b> Change one condition, predict the transformed result, and give an independent check or limitation.</p>"
+   "prompt": "<p>Two polar vectors define <span class=\"fl-inline\">A_{ij}=a_ib_j-a_jb_i</span> in three dimensions.</p><p><b>(a) (3 points)</b> Count independent components and identify their signs.</p><p><b>(b) (3 points)</b> Form the axial dual with the Levi-Civita symbol, explaining the factor of one half.</p><p><b>(c) (3 points)</b> Derive its transformation under an orthogonal map <span class=\"fl-inline\">R</span>.</p><p><b>(d) (3 points)</b> Compare full inversion with reflection of the <span class=\"fl-inline\">x</span> coordinate alone.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
