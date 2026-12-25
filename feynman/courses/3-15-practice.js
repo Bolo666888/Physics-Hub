@@ -123,68 +123,74 @@ Feynman.add('3-15', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Why does fitting different benzene transition gaps sometimes give different effective values of <i>A</i>?</p>",
+   "prompt": "<p>Different, correctly assigned benzene transition gaps give incompatible hopping energies in a one-parameter fit. What can explain this?</p>",
    "choices": [
-    "Energy differences may use independently chosen units for different lines of the same molecule, so every fitted transfer is equally valid.",
-    "The equal-bond independent-electron model omits correlation, other orbitals, geometry changes, and vibronic effects.",
-    "The cosine function has no definite numerical values.",
-    "Each electron has a legally different Planck constant."
-   ]
+    "The choice of zero for all site energies.",
+    "Neglected correlation, changes in geometry or coupling to vibrations.",
+    "Reversing the labels on the two directions around the ring.",
+    "Choosing a real basis in each degenerate subspace."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Which boundary condition produces open-chain sine orbitals?</p>",
+   "prompt": "<p>For the uniform nearest-neighbor chain on sites <span class=\"fl-inline\">1</span> through <span class=\"fl-inline\">N</span>, which boundary condition gives the open-chain sine orbitals?</p>",
    "choices": [
-    "The amplitude and its derivative are periodic after <i>N</i> sites, so cutting the chain would leave its ring boundary condition unchanged.",
-    "Every physical site must have zero amplitude.",
-    "The amplitudes vanish at fictitious sites just outside both ends.",
-    "The first and last sites are identified as one site."
-   ]
+    "<span class=\"fl-inline\">a_{n+N}=a_n</span>",
+    "<span class=\"fl-inline\">a_1=a_N=0</span>",
+    "<span class=\"fl-inline\">a_0=a_{N+1}=0</span>",
+    "<span class=\"fl-inline\">a_0=a_1</span> and <span class=\"fl-inline\">a_{N+1}=a_N</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>As a coherent conjugated chain lengthens, what is the usual frontier-gap trend in the simple model?</p>",
+   "prompt": "<p>For a half-filled uniform open chain of even length with fixed hopping <span class=\"fl-inline\">-A</span> and <span class=\"fl-inline\">A&gt;0</span>, how does the frontier gap vary as pairs of sites are added?</p>",
    "choices": [
-    "The frontier gap must grow linearly with site number because adding orbitals supposedly forces every allowed wave number farther apart.",
-    "The gap is exactly <i>2A</i> for every length and filling.",
-    "The gap vanishes immediately once a fifth site is added.",
-    "The gap decreases because allowed wave numbers become more closely spaced."
-   ]
+    "It grows in proportion to <span class=\"fl-inline\">N</span>.",
+    "It stays at <span class=\"fl-inline\">2A</span>.",
+    "It becomes zero for every even <span class=\"fl-inline\">N</span> above four.",
+    "It decreases toward zero as the wave-number spacing shrinks."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-14",
    "page": 7,
    "prompt": "<p>Which statement best characterizes a closed shell?</p>",
    "choices": [
-    "Every interaction between particles is exactly absent, including residual correlations, solely because the occupied one-particle group is filled.",
-    "All states in a group are filled and the next available state lies across an energy gap.",
-    "All particles occupy one identical fermion state.",
-    "The absolute total energy is necessarily zero."
-   ]
+    "The occupied one-particle states have no residual interactions.",
+    "All states of the shell are occupied, with a gap to the next available level.",
+    "All fermions occupy the same spin orbital.",
+    "The total energy equals the chosen zero of energy."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-15",
    "page": 7,
    "prompt": "<p>Why is a nuclear spin-orbit term important in an independent-particle shell model?</p>",
    "choices": [
-    "It turns protons and neutrons into classical distinguishable beads whose shell order is set by trajectories rather than angular-momentum coupling.",
-    "It removes the need for antisymmetry.",
-    "It changes every level by one identical constant only.",
-    "It strongly splits and reorders levels, enabling the observed sequence of major shell closures."
-   ]
+    "It changes the number of magnetic substates for a fixed <span class=\"fl-inline\">j</span>.",
+    "It removes the occupancy restriction on each magnetic substate.",
+    "It shifts every orbital by the same constant.",
+    "It splits different <span class=\"fl-inline\">j</span> levels and can reorder them across major shell gaps."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-16",
    "page": 7,
    "prompt": "<p>A <i>j=5/2</i> one-particle nuclear level can hold how many identical nucleons of one species?</p>",
    "choices": [
-    "Five, because the numerator of <i>5/2</i> is five and the magnetic substates at both projection endpoints are omitted.",
-    "Two, because every particle has spin one-half.",
-    "Six, one for each magnetic substate.",
-    "Twelve, without distinguishing proton and neutron species."
-   ]
+    "Five",
+    "Two",
+    "Six",
+    "Twelve"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
@@ -195,18 +201,20 @@ Feynman.add('3-15', 'practice', {
     "Every level shifts by the same chosen zero of energy.",
     "A ring wave acquires an equivalent global phase.",
     "The notation for particle labels is permuted."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 7,
    "prompt": "<p>What is physically observable after adding a constant <i>C</i> to every energy of a fixed-particle Hamiltonian?</p>",
    "choices": [
-    "All transition frequencies increase by <i>C/</i>ℏ.",
-    "Transition energies and dynamics are unchanged; only an overall phase and absolute energy reference shift.",
-    "Fermionic occupations become bosonic.",
-    "The number of orbitals changes."
-   ]
+    "Each transition angular frequency increases by <span class=\"fl-inline\">C/\\hbar</span>.",
+    "Energy differences and observable dynamics stay fixed.",
+    "Relative phases between energy eigenstates change at the rate <span class=\"fl-inline\">C/\\hbar</span>.",
+    "A degenerate level splits into distinct energies."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -217,18 +225,20 @@ Feynman.add('3-15', 'practice', {
     "Any orthonormal linear combinations, including real standing waves, span the same energy eigenspace.",
     "Choosing real combinations creates two extra orbitals.",
     "The particles become distinguishable by assigning clockwise labels."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
    "page": 8,
    "prompt": "<p>What does a node in an open-chain orbital mean?</p>",
    "choices": [
-    "The wavefunction amplitude is zero there, with a phase sign change possible across the node.",
-    "The particle must classically bounce from that site on every trial.",
-    "The total orbital has zero norm.",
-    "Every other orbital also vanishes there."
-   ]
+    "The state has zero amplitude at that position.",
+    "The particle follows a definite reflected path there.",
+    "The whole eigenstate has zero norm.",
+    "The corresponding site has zero amplitude in every eigenstate."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",

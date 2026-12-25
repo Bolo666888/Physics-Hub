@@ -102,101 +102,101 @@ Feynman.add('3-15', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 7,
-  "why": "<p>A single-parameter model predicts rigid ratios among several gaps. Failure of those ratios diagnoses missing physics rather than a freedom to redefine one parameter for every line. Deeper check: Name data needed to distinguish bond alternation from a uniform shift in <i>E<sub>0</sub></i>.</p>",
+  "why": "<p>The equal-bond model fixes the successive level spacings at <span class=\"fl-inline\">A,2A,A</span>. If two independently identified gaps imply different <span class=\"fl-inline\">A</span> values beyond the measurement uncertainty, the model has missed a contribution. Bond alternation can change relative spacings. A uniform change of <span class=\"fl-inline\">E_0</span> cancels from every gap, so multiple resolved levels can distinguish these effects.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"Energy differences may use independently chosen units for different lines of the same molecule, so every fitted transfer is equally valid\" overreaches: the limited one-parameter molecular Hamiltonian changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"The equal-bond independent-electron model omits correlation, other orbitals, geometry changes, and vibronic effects.\"</p>",
-   "C": "<p>For \"The cosine function has no definite numerical values,\" the named mechanism is absent from the limited one-parameter molecular Hamiltonian or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The equal-bond independent-electron model omits correlation, other orbitals, geometry changes, and vibronic effects.\"</p>",
-   "D": "<p>For \"Each electron has a legally different Planck constant,\" the named mechanism is absent from the limited one-parameter molecular Hamiltonian or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The equal-bond independent-electron model omits correlation, other orbitals, geometry changes, and vibronic effects.\"</p>"
+   "A": "<p>Both endpoints of each transition have the same particle count. A common shift cancels.</p>",
+   "C": "<p>Reversing the site order changes <span class=\"fl-inline\">s</span> to <span class=\"fl-inline\">-s</span>, leaving the cosine energy unchanged.</p>",
+   "D": "<p>A change of basis within a degenerate level preserves all eigenvalues and energy differences.</p>"
   }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>A linear combination (sin(kbn)) automatically vanishes at <i>n=0</i>; requiring it to vanish at <i>n=N+1</i> gives the allowed discrete values. Deeper check: Prove orthogonality for two different sine indices.</p>",
+  "why": "<p>The missing neighbors in the uniform chain give <span class=\"fl-inline\">a_0=a_{N+1}=0</span>. The first condition selects <span class=\"fl-inline\">a_n\\propto\\sin(knb)</span>, and the second requires <span class=\"fl-inline\">kb=j\\pi/(N+1)</span> for <span class=\"fl-inline\">1\\le j\\le N</span>. These real modes are orthogonal because the hopping matrix is symmetric and their eigenvalues are distinct for nonzero hopping. Indeed <span class=\"fl-inline\">(E_j-E_l)\\langle l|j\\rangle=0</span>.</p>",
   "other": {
-   "A": "<p>For \"The amplitude and its derivative are periodic after <i>N</i> sites, so cutting the chain would leave its ring boundary condition unchanged,\" the named mechanism is absent from the open-chain endpoint conditions or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The amplitudes vanish at fictitious sites just outside both ends.\"</p>",
-   "B": "<p>The absolute wording in \"Every physical site must have zero amplitude\" overreaches: the open-chain endpoint conditions changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"The amplitudes vanish at fictitious sites just outside both ends.\"</p>",
-   "D": "<p>For \"The first and last sites are identified as one site,\" the named mechanism is absent from the open-chain endpoint conditions or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The amplitudes vanish at fictitious sites just outside both ends.\"</p>"
+   "A": "<p>This closes the chain into a ring and gives traveling Fourier modes.</p>",
+   "B": "<p>Site one and site <span class=\"fl-inline\">N</span> are physical sites. Setting both amplitudes to zero and using the end equations would force the whole vector to vanish.</p>",
+   "D": "<p>Reflecting the edge amplitudes into the fictitious sites changes the boundary equations and permits a constant mode.</p>"
   }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The open-chain spacing scales roughly as (1/(N+1)). The cosine band is sampled more densely, so nearby occupied and empty frontier levels approach one another, though finite chains retain a nonzero gap. Deeper check: Connect the gap change to the absorption wavelength.</p>",
+  "why": "<p>At half filling of an even chain, the two frontier indices are <span class=\"fl-inline\">N/2</span> and <span class=\"fl-inline\">N/2+1</span>. Their cosine energies differ by</p><span class=\"fl-display\">\\Delta=4A\\sin\\frac{\\pi}{2(N+1)}.</span><p>It is positive and decreases toward <span class=\"fl-inline\">2\\pi A/(N+1)</span> for long chains. If this gap controls an allowed absorption, <span class=\"fl-inline\">\\lambda=hc/\\Delta</span> increases.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"The frontier gap must grow linearly with site number because adding orbitals supposedly forces every allowed wave number farther apart\" overreaches: open-chain level spacing and coherent conjugation changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"The gap decreases because allowed wave numbers become more closely spaced.\"</p>",
-   "B": "<p>The absolute wording in \"The gap is exactly <i>2A</i> for every length and filling\" overreaches: open-chain level spacing and coherent conjugation changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"The gap decreases because allowed wave numbers become more closely spaced.\"</p>",
-   "C": "<p>For \"The gap vanishes immediately once a fifth site is added,\" the named mechanism is absent from open-chain level spacing and coherent conjugation or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The gap decreases because allowed wave numbers become more closely spaced.\"</p>"
+   "A": "<p>The allowed wave numbers become closer, with spacing <span class=\"fl-inline\">\\pi/[(N+1)b]</span>.</p>",
+   "B": "<p>The two-site chain has this gap. At four sites the gap is already smaller.</p>",
+   "C": "<p>For any finite positive even length the two distinct frontier indices give different cosine energies.</p>"
   }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Closure is an occupation-and-gap statement. It often enhances stability, but neither removes residual forces nor fixes the arbitrary zero of energy. Deeper check: Give one atomic or molecular measurement sensitive to an open shell.</p>",
+  "why": "<p>A spatial doublet can accommodate four spin-half electrons. Filling all four spin orbitals closes that group if the next energy lies above it. Removing one can leave an unpaired spin detectable through magnetic susceptibility or spin resonance. Residual interactions may still shift the spectrum.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"Every interaction between particles is exactly absent, including residual correlations, solely because the occupied one-particle group is filled\" overreaches: the filled-level-plus-gap definition of shell closure changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"All states in a group are filled and the next available state lies across an energy gap.\"</p>",
-   "C": "<p>The claim \"All particles occupy one identical fermion state\" assigns the wrong exchange rule. The filled-level-plus-gap definition of shell closure changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"All states in a group are filled and the next available state lies across an energy gap.\"</p>",
-   "D": "<p>The absolute wording in \"The absolute total energy is necessarily zero\" overreaches: the filled-level-plus-gap definition of shell closure changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"All states in a group are filled and the next available state lies across an energy gap.\"</p>"
+   "A": "<p>The occupation count places no requirement on the interaction matrix elements.</p>",
+   "C": "<p>Identical fermions can occupy each complete spin orbital at most once.</p>",
+   "D": "<p>Adding an energy constant cannot create or destroy a gap.</p>"
   }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 9,
-  "why": "<p>A term coupling orbital and spin angular momenta depends on their relative alignment, so different <i>j</i> values shift unequally. That rearrangement is essential, not a harmless energy-origin change. Deeper check: Explain how (2j+1) affects the count between closures.</p>",
+  "why": "<p>For a contribution proportional to <span class=\"fl-inline\">\\mathbf L\\cdot\\mathbf S</span>, the dimensionless eigenvalue is</p><span class=\"fl-display\">\\frac{j(j+1)-l(l+1)-s(s+1)}2.</span><p>For <span class=\"fl-inline\">s=1/2</span> the <span class=\"fl-inline\">j=l+1/2</span> and <span class=\"fl-inline\">j=l-1/2</span> levels split. Each holds <span class=\"fl-inline\">2j+1</span> identical nucleons of one species, so moving a level across a shell gap changes the cumulative count at closure.</p>",
   "other": {
-   "A": "<p>The claim \"It turns protons and neutrons into classical distinguishable beads whose shell order is set by trajectories rather than angular-momentum coupling\" assigns the wrong exchange rule. Spin-orbit reordering in the nuclear mean field changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"It strongly splits and reorders levels, enabling the observed sequence of major shell closures.\"</p>",
-   "B": "<p>For \"It removes the need for antisymmetry,\" the named mechanism is absent from spin-orbit reordering in the nuclear mean field or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"It strongly splits and reorders levels, enabling the observed sequence of major shell closures.\"</p>",
-   "C": "<p>The absolute wording in \"It changes every level by one identical constant only\" overreaches: spin-orbit reordering in the nuclear mean field changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"It strongly splits and reorders levels, enabling the observed sequence of major shell closures.\"</p>"
+   "A": "<p>The allowed projections remain <span class=\"fl-inline\">-j</span> through <span class=\"fl-inline\">j</span> regardless of the splitting strength.</p>",
+   "B": "<p>The spin–orbit term acts on one-particle energies. Antisymmetry still limits occupations.</p>",
+   "C": "<p>For <span class=\"fl-inline\">l=1</span> the two spin–orbit eigenvalues in units of <span class=\"fl-inline\">\\hbar^2</span> are <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">-1</span>, so the shifts differ.</p>"
   }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Angular momentum <i>j</i> has <i>m=-j,...,j</i>, giving <i>2j+1=6</i> complete substates. Pauli filling permits one identical nucleon in each. Deeper check: State when an isospin formulation changes the bookkeeping but not the total dimension.</p>",
+  "why": "<p>The magnetic labels are <span class=\"fl-inline\">-5/2,-3/2,-1/2,1/2,3/2,5/2</span>. One identical fermion fits in each, giving <span class=\"fl-inline\">2j+1=6</span>. Including both proton and neutron labels doubles the count to twelve, whether those labels are treated separately or as two isospin projections.</p>",
   "other": {
-   "A": "<p>Substituting the candidate \"Five, because the numerator of <i>5/2</i> is five and the magnetic substates at both projection endpoints are omitted\" into the equation or state count in the (2j+1) degeneracy rule fails its stated check. Direct evaluation gives \"Six, one for each magnetic substate.\"</p>",
-   "B": "<p>The absolute wording in \"Two, because every particle has spin one-half\" overreaches: the (2j+1) degeneracy rule changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Six, one for each magnetic substate.\"</p>",
-   "D": "<p>The claim \"Twelve, without distinguishing proton and neutron species\" assigns the wrong exchange rule. The (2j+1) degeneracy rule changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"Six, one for each magnetic substate.\"</p>"
+   "A": "<p>Counting the five intervals between adjacent projections misses one endpoint.</p>",
+   "B": "<p>The spin has already been coupled into <span class=\"fl-inline\">j</span>. The full set of magnetic projections determines the capacity.</p>",
+   "D": "<p>Twelve would include both nucleon species. The question fixes one.</p>"
   }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Pair-dependent splittings carry information beyond <i>Σ<sub>i</sub> ε<sub>i</sub></i>. Common constants and basis conventions do not change relative spectra and therefore cannot diagnose interaction. Deeper check: Infer the coupling magnitude from a simple two-level avoided crossing.</p>",
+  "why": "<p>For independent particles <span class=\"fl-inline\">E_{ij}=\\epsilon_i+\\epsilon_j</span>. Therefore <span class=\"fl-inline\">E_{ab}+E_{cd}-E_{ac}-E_{bd}=0</span>. A measured nonzero combination rules out fixed additive orbital energies under this model. For two configurations isolated near a bare crossing, a residual off-diagonal element <span class=\"fl-inline\">V</span> opens a minimum gap <span class=\"fl-inline\">2|V|</span>.</p>",
   "other": {
-   "B": "<p>The option \"Every level shifts by the same chosen zero of energy\" confuses an energy reference with an observable difference. A common shift cancels from transition energies under occupation-dependent residual interaction, whereas the stated result is \"The energy correction depends on which pair of orbitals is occupied and cannot be absorbed into fixed one-particle energies.\"</p>",
-   "C": "<p>For \"A ring wave acquires an equivalent global phase,\" the named mechanism is absent from occupation-dependent residual interaction or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The energy correction depends on which pair of orbitals is occupied and cannot be absorbed into fixed one-particle energies.\"</p>",
-   "D": "<p>The mechanism \"The notation for particle labels is permuted\" replaces a coherent state description by a classical label or path. Under occupation-dependent residual interaction, amplitudes propagate and the valid conclusion is \"The energy correction depends on which pair of orbitals is occupied and cannot be absorbed into fixed one-particle energies.\"</p>"
+   "B": "<p>A common energy offset cancels in any difference and in the four-energy test.</p>",
+   "C": "<p>An overall phase has no effect on the level spacings or the measured probabilities.</p>",
+   "D": "<p>Permuting particle labels changes neither occupations nor the energy of an identical-particle state.</p>"
   }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The time evolution gains one common phase <span class=\"fl-inline\">e^{-iCt/\\hbar}</span>, which cancels from probabilities. Energy differences subtract the same constant. Deeper check: Distinguish a uniform site-energy shift from a single-site substitution in a ring.</p>",
+  "why": "<p>For <span class=\"fl-inline\">H'=H+CI</span>, the identity commutes with <span class=\"fl-inline\">H</span>, so</p><span class=\"fl-display\">U'(t)=e^{-iCt/\\hbar}U(t).</span><p>The phase drops out of probabilities and <span class=\"fl-inline\">E'_f-E'_i=E_f-E_i</span>. A single-site substitution instead adds <span class=\"fl-inline\">C|n\\rangle\\langle n|</span>, which can shift different orbitals unequally.</p>",
   "other": {
-   "A": "<p>The option \"All transition frequencies increase by <i>C/</i>ℏ\" confuses an energy reference with an observable difference. A common shift cancels from transition energies under energy differences and identity shifts, whereas the stated result is \"Transition energies and dynamics are unchanged; only an overall phase and absolute energy reference shift.\"</p>",
-   "C": "<p>The claim \"Fermionic occupations become bosonic\" assigns the wrong exchange rule. Energy differences and identity shifts changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"Transition energies and dynamics are unchanged; only an overall phase and absolute energy reference shift.\"</p>",
-   "D": "<p>For \"The number of orbitals changes,\" the named mechanism is absent from energy differences and identity shifts or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Transition energies and dynamics are unchanged; only an overall phase and absolute energy reference shift.\"</p>"
+   "A": "<p>Both energies acquire the same additive constant, so the difference stays fixed.</p>",
+   "C": "<p>Each component gets the same extra phase. It cancels in the ratio of two components.</p>",
+   "D": "<p>Within every degenerate space the added operator is a scalar multiple of the identity.</p>"
   }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Degeneracy means the Hamiltonian is proportional to the identity inside that subspace. A unitary basis change preserves dimension, energy, and all predictions when observables are transformed consistently. Deeper check: Explain why basis freedom is not experimental indeterminacy.</p>",
+  "why": "<p>If <span class=\"fl-inline\">H|\\pm s\\rangle=E|\\pm s\\rangle</span> for distinct modes, linearity gives the same energy for any superposition. The combinations <span class=\"fl-inline\">(|s\\rangle+|-s\\rangle)/\\sqrt2</span> and <span class=\"fl-inline\">(|s\\rangle-|-s\\rangle)/(i\\sqrt2)</span> are real standing waves in the usual site convention. A specified preparation still has definite measurement probabilities in either basis.</p>",
   "other": {
-   "A": "<p>For \"Only the complex traveling waves are physical,\" the named mechanism is absent from unitary freedom inside a degenerate subspace or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Any orthonormal linear combinations, including real standing waves, span the same energy eigenspace.\"</p>",
-   "C": "<p>For \"Choosing real combinations creates two extra orbitals,\" the named mechanism is absent from unitary freedom inside a degenerate subspace or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Any orthonormal linear combinations, including real standing waves, span the same energy eigenspace.\"</p>",
-   "D": "<p>The claim \"The particles become distinguishable by assigning clockwise labels\" assigns the wrong exchange rule. Unitary freedom inside a degenerate subspace changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"Any orthonormal linear combinations, including real standing waves, span the same energy eigenspace.\"</p>"
+   "A": "<p>A standing wave is also an energy eigenket since both components have the same energy.</p>",
+   "C": "<p>Two new basis vectors spanning the old plane leave its dimension at two.</p>",
+   "D": "<p>A clockwise orbital labels a mode. It cannot give an individual electron a permanent identity.</p>"
   }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 12,
-  "why": "<p>A node is a property of one state amplitude. It suppresses the probability density at that location but does not by itself describe a classical path or invalidate normalization elsewhere. Deeper check: Name a limitation of predicting full chemical reactivity from one frontier orbital.</p>",
+  "why": "<p>For an open chain with <span class=\"fl-inline\">N=3</span> and mode <span class=\"fl-inline\">j=2</span>, the normalized site vector is <span class=\"fl-inline\">(1,0,-1)/\\sqrt2</span>. The central site has zero probability while the other two each carry <span class=\"fl-inline\">1/2</span>. A node in one frontier orbital alone cannot determine chemical reactivity because other orbitals and the interacting partner also matter.</p>",
   "other": {
-   "B": "<p>The absolute wording in \"The particle must classically bounce from that site on every trial\" overreaches: the operational meaning of orbital amplitude and nodes changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"The wavefunction amplitude is zero there, with a phase sign change possible across the node.\"</p>",
-   "C": "<p>The option \"The total orbital has zero norm\" confuses a local amplitude statement with normalization of the whole state. Under the operational meaning of orbital amplitude and nodes, a node suppresses only the named local contribution, giving \"The wavefunction amplitude is zero there, with a phase sign change possible across the node.\"</p>",
-   "D": "<p>The absolute wording in \"Every other orbital also vanishes there\" overreaches: the operational meaning of orbital amplitude and nodes changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"The wavefunction amplitude is zero there, with a phase sign change possible across the node.\"</p>"
+   "B": "<p>A vanishing component is a statement about a measurement probability. It specifies no trajectory.</p>",
+   "C": "<p>The total norm sums contributions from every site, including those away from the node.</p>",
+   "D": "<p>In the same three-site chain the lowest sine mode has nonzero amplitude at the center.</p>"
   }
  },
  "MCQ-21": {
