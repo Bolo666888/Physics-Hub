@@ -2,62 +2,62 @@ Feynman.add('2-36', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Incomplete cancellation of neighboring loops is represented by the curl.</p>"
+  "why": "<p>A spatial variation of neighboring microscopic current loops leaves a circulating current density. In the magnetostatic representation it is <span class=\"fl-inline\">\\mathbf J_b=\\nabla\\times\\mathbf M</span>. The curl converts <span class=\"fl-inline\">\\mathrm{A/m}</span> to <span class=\"fl-inline\">\\mathrm{A/m^2}</span> and automatically has zero divergence in a smooth region.</p>"
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The uncancelled boundary loop is tangent to the surface.</p>"
+  "why": "<p>Inside a uniformly magnetized piece, neighboring loops cancel across their shared edges. Unmatched edges at the outside form a sheet with <span class=\"fl-inline\">\\mathbf K_b=\\mathbf M\\times\\mathbf n</span> for the outward normal. Its units are amperes per meter. Reversing the cross product reverses the current sense.</p>"
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The cross product of axial <i>M</i> with radial normal is azimuthal.</p>"
+  "why": "<p>For a cylinder with <span class=\"fl-inline\">\\mathbf M=M\\hat{\\mathbf z}</span> the side has outward normal <span class=\"fl-inline\">\\hat{\\mathbf r}</span>. The cross product gives <span class=\"fl-inline\">\\mathbf K_b=M\\hat{\\boldsymbol\\phi}</span>. The end normals are along the axis, so the end sheets vanish. Uniform magnetization also gives zero bulk curl.</p>"
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>This definition moves bound magnetization current out of Ampere's source side.</p>"
+  "why": "<p>Ampère's law for <span class=\"fl-inline\">\\mathbf B/\\mu_0</span> contains the magnetization current <span class=\"fl-inline\">\\nabla\\times\\mathbf M</span>. Moving this curl to the left defines <span class=\"fl-inline\">\\mathbf H=\\mathbf B/\\mu_0-\\mathbf M</span>. In modern SI both <span class=\"fl-inline\">\\mathbf H</span> and <span class=\"fl-inline\">\\mathbf M</span> have units <span class=\"fl-inline\">\\mathrm{A/m}</span>.</p>"
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The definition is designed so the line integral counts winding current.</p>"
+  "why": "<p>When displacement current is negligible, <span class=\"fl-inline\">\\nabla\\times\\mathbf H=\\mathbf J_{\\rm free}</span>. Stokes's theorem makes the integral of <span class=\"fl-inline\">\\mathbf H</span> around the loop equal to the signed free current threading it. Magnetization current is absorbed into the definition of <span class=\"fl-inline\">\\mathbf H</span>.</p>"
  },
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The lecture explicitly contrasts same-unit and modern SI conventions.</p>"
+  "why": "<p>This course uses <span class=\"fl-inline\">\\mathbf B=\\mu_0(\\mathbf H+\\mathbf M)</span> in SI. Some older texts denote a rescaled field in magnetic induction units by the same letter <span class=\"fl-inline\">H</span>. A formula can look dimensionally inconsistent if a numerical value from one convention is inserted into the other.</p>"
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The loop integral (Hl) equals enclosed ampere-turns.</p>"
+  "why": "<p>A closed path in a tightly wound toroidal core links <span class=\"fl-inline\">N_t</span> copies of the current. Thus <span class=\"fl-inline\">\\oint\\mathbf H\\cdot d\\boldsymbol\\ell=N_t I</span>. Approximating <span class=\"fl-inline\">H</span> by its representative value along the mean path of length <span class=\"fl-inline\">\\ell</span> gives <span class=\"fl-inline\">H\\simeq N_t I/\\ell</span>.</p>"
  },
  "MCQ-08": {
   "answer": "B",
   "page": 6,
-  "why": "<p>It describes the zero-drive intercept of a hysteresis branch.</p>"
+  "why": "<p>Follow a specified branch of the hysteresis loop back to <span class=\"fl-inline\">H=0</span> after magnetizing. The remaining <span class=\"fl-inline\">B_r</span> or <span class=\"fl-inline\">M_r</span> is the remanence. Its value depends on the preceding excursion of the material.</p>"
  },
  "MCQ-09": {
   "answer": "A",
   "page": 7,
-  "why": "<p>It is read from the horizontal intercept of a hysteresis branch.</p>"
+  "why": "<p>Coercivity is read along the field axis of a specified reversal curve. It is the magnitude of reverse field needed for the chosen quantity, usually <span class=\"fl-inline\">B</span> or <span class=\"fl-inline\">M</span>, to reach zero. Which crossing is used matters because <span class=\"fl-inline\">B=\\mu_0(H+M)</span>.</p>"
  },
  "MCQ-10": {
   "answer": "D",
   "page": 7,
-  "why": "<p>A nonlinear curve has different origin-to-point and tangent slopes.</p>"
+  "why": "<p>At a nonzero bias point, a chord from the origin has slope <span class=\"fl-inline\">B/H</span>. A tangent on the active branch has slope <span class=\"fl-inline\">dB/dH</span>. Curvature or a remanent offset lets these slopes differ even when evaluated at the same point.</p>"
  },
  "MCQ-11": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Saturation refers primarily to alignment contribution.</p>"
+  "why": "<p>Saturation means the field-directed material moment has nearly reached its available maximum. Increasing <span class=\"fl-inline\">H</span> gives little further change of <span class=\"fl-inline\">M</span>. The definition <span class=\"fl-inline\">B=\\mu_0(H+M)</span> still contains the applied field term.</p>"
  },
  "MCQ-12": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The closed integral <i>∮ H dB</i> has energy-density units.</p>"
+  "why": "<p>The incremental work delivered per volume is <span class=\"fl-inline\">H\\,dB</span>. Over a closed hysteresis cycle the material returns to its initial state. The magnitude of the remaining loop integral <span class=\"fl-inline\">|\\oint H\\,dB|</span> is the irreversible energy loss per volume per cycle.</p>"
  },
  "MCQ-13": {
   "answer": "C",
@@ -127,62 +127,62 @@ Feynman.add('2-36', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Incomplete cancellation of neighboring loops is represented by the curl. In the changed situation, The bulk bound current is zero.</p>"
+  "why": "<p>All spatial derivatives of the constant magnetization vanish, so its bulk curl is zero. A current sheet can still remain where <span class=\"fl-inline\">\\mathbf M</span> ends at the material surface. The two kinds of current describe different parts of the sample.</p>"
  },
  "MCQ-27": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The uncancelled boundary loop is tangent to the surface. In the changed situation, It is zero on that face.</p>"
+  "why": "<p>The normal is parallel or antiparallel to <span class=\"fl-inline\">\\mathbf M</span>. Thus the cross product vanishes and there is no sheet current on that face. Other faces whose normals have a transverse component can still carry current.</p>"
  },
  "MCQ-28": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The cross product of axial <i>M</i> with radial normal is azimuthal. In the changed situation, A solenoid carrying an azimuthal sheet current.</p>"
+  "why": "<p>An ideal solenoid of the same radius and length has azimuthal sheet current <span class=\"fl-inline\">n_t I</span> when <span class=\"fl-inline\">n_t</span> is the turns per length. Taking <span class=\"fl-inline\">n_t I=M</span> reproduces the side current and its magnetic field, including end effects.</p>"
  },
  "MCQ-29": {
   "answer": "B",
   "page": 17,
-  "why": "<p>This definition moves bound magnetization current out of Ampere's source side. In the changed situation, <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>H</i></b>.</p>"
+  "why": "<p>In vacuum there is no material magnetization, so <span class=\"fl-inline\">\\mathbf M=0</span>. Substitution gives <span class=\"fl-inline\">\\mathbf H=\\mathbf B/\\mu_0</span> or equivalently <span class=\"fl-inline\">\\mathbf B=\\mu_0\\mathbf H</span>. Both fields can be nonzero in vacuum.</p>"
  },
  "MCQ-30": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The definition is designed so the line integral counts winding current. In the changed situation, The displacement-current term <i>∂</i> <b><i>D</i></b> <i>/∂ t</i>.</p>"
+  "why": "<p>The electric displacement includes vacuum and polarization terms. Their time derivatives combine as <span class=\"fl-inline\">\\partial_t\\mathbf D=\\epsilon_0\\partial_t\\mathbf E+\\partial_t\\mathbf P</span>. Including this term ensures consistency with free-charge continuity.</p>"
  },
  "MCQ-31": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The lecture explicitly contrasts same-unit and modern SI conventions. In the changed situation, Inspect the stated units and the defining relation among <i>B</i>, <i>H</i>, and <i>M</i>.</p>"
+  "why": "<p>Look at the equation defining <span class=\"fl-inline\">H</span> and the units reported. In modern SI, <span class=\"fl-inline\">H</span> and <span class=\"fl-inline\">M</span> are in <span class=\"fl-inline\">\\mathrm{A/m}</span> while <span class=\"fl-inline\">B</span> is in tesla. If a reference gives its auxiliary field in tesla, translate its definition before comparing the numbers.</p>"
  },
  "MCQ-32": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The loop integral (Hl) equals enclosed ampere-turns. In the changed situation, It doubles <i>H</i>.</p>"
+  "why": "<p>The enclosed free current is the sum over all linked turns. At fixed <span class=\"fl-inline\">I</span>, doubling <span class=\"fl-inline\">N_t</span> doubles <span class=\"fl-inline\">N_t I/\\ell</span>. The resulting <span class=\"fl-inline\">B</span> can grow by a different factor if the core is nonlinear.</p>"
  },
  "MCQ-33": {
   "answer": "C",
   "page": 19,
-  "why": "<p>It describes the zero-drive intercept of a hysteresis branch. In the changed situation, The coercive field.</p>"
+  "why": "<p>Starting from saturation, the induction can remain positive when <span class=\"fl-inline\">H</span> returns to zero. Continue to negative <span class=\"fl-inline\">H</span> until <span class=\"fl-inline\">B=0</span>. The magnitude of that intercept is the normal coercive field. The field for zero <span class=\"fl-inline\">M</span> can differ.</p>"
  },
  "MCQ-34": {
   "answer": "A",
   "page": 20,
-  "why": "<p>It is read from the horizontal intercept of a hysteresis branch. In the changed situation, A permanent magnet that resists demagnetization.</p>"
+  "why": "<p>A high coercive field lets a magnet retain its chosen magnetization even when it encounters opposing fields. A soft core intended to reverse every cycle normally benefits from a narrow loop and low coercivity.</p>"
  },
  "MCQ-35": {
   "answer": "B",
   "page": 21,
-  "why": "<p>A nonlinear curve has different origin-to-point and tangent slopes. In the changed situation, Differential permeability controls the incremental response.</p>"
+  "why": "<p>Expanding near <span class=\"fl-inline\">H_0</span> gives <span class=\"fl-inline\">\\Delta B\\simeq(dB/dH)_{H_0}\\Delta H</span>. The local tangent therefore sets the incremental response. If the ripple traverses a hysteretic minor loop, specify the measured incremental behavior on that loop.</p>"
  },
  "MCQ-36": {
   "answer": "D",
   "page": 21,
-  "why": "<p>Saturation refers primarily to alignment contribution. In the changed situation, It falls toward a value dominated by the vacuum contribution.</p>"
+  "why": "<p>Differentiate the SI definition to get <span class=\"fl-inline\">dB/dH=\\mu_0(1+dM/dH)</span>. As the magnetic contribution to the slope dies away the vacuum term remains. The induction itself can still be much larger than <span class=\"fl-inline\">\\mu_0H</span> because of the offset <span class=\"fl-inline\">\\mu_0 M_s</span>.</p>"
  },
  "MCQ-37": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The closed integral <i>∮ H dB</i> has energy-density units. In the changed situation, Multiply the loop energy density by core volume and cycle frequency.</p>"
+  "why": "<p>Multiplication by <span class=\"fl-inline\">V</span> converts energy density to joules per cycle. Multiplication by <span class=\"fl-inline\">f</span> converts this to joules per second, <span class=\"fl-inline\">P_{\\rm hyst}=fVw_{\\rm loop}</span>. At high frequency other losses and changes in loop shape may matter.</p>"
  },
  "MCQ-38": {
   "answer": "B",

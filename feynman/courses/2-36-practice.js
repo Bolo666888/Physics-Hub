@@ -3,57 +3,62 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>The SI bound volume-current density is</p>",
+   "prompt": "<p>In SI magnetostatics, what bound volume-current density represents a smooth magnetization field <span class=\"fl-inline\">\\mathbf M</span>?</p>",
    "choices": [
     "<b><i>J</i></b><i><sub>b</sub>=</i> ∇ <i>·</i> <b><i>M</i></b>.",
     "<b><i>J</i></b><i><sub>b</sub>=</i> ∇ <i>×</i> <b><i>M</i></b>.",
     "<b><i>J</i></b><i><sub>b</sub>=μ<sub>0</sub></i> <b><i>M</i></b>.",
     "<b><i>J</i></b><i><sub>b</sub>=∂</i> <b><i>M</i></b> <i>/∂ t</i> only."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>The SI bound surface-current density is</p>",
+   "prompt": "<p>For a magnet bordering vacuum with outward unit normal <span class=\"fl-inline\">\\mathbf n</span>, what is the magnetization surface-current density in SI?</p>",
    "choices": [
     "<b><i>K</i></b><i><sub>b</sub>=</i> <b><i>M</i></b> <i>·</i> <b><i>n</i></b>.",
     "<b><i>K</i></b><i><sub>b</sub>=</i> <b><i>M</i></b> <i>×</i> <b><i>n</i></b>.",
     "<b><i>K</i></b><i><sub>b</sub>=μ<sub>0</sub></i> <b><i>n</i></b>.",
     "<b><i>K</i></b><i><sub>b</sub>=</i> ∇ <i>×</i> <b><i>M</i></b> evaluated anywhere."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>A uniformly axial magnetized cylinder is equivalent to</p>",
+   "prompt": "<p>What current distribution represents a finite cylinder uniformly magnetized along its axis, with no free currents?</p>",
    "choices": [
     "A radial free-current sheet.",
     "No current representation anywhere.",
     "A uniform electric charge.",
     "An azimuthal surface-current sheet."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>In modern SI, <i>H</i> is defined by</p>",
+   "prompt": "<p>In modern SI, how is the auxiliary magnetic field <span class=\"fl-inline\">\\mathbf H</span> defined in terms of <span class=\"fl-inline\">\\mathbf B</span> and magnetization <span class=\"fl-inline\">\\mathbf M</span>?</p>",
    "choices": [
     "<b><i>H</i></b> <i>=</i> <b><i>B</i></b> <i>+μ<sub>0</sub></i> <b><i>M</i></b>.",
     "<b><i>H</i></b> <i>=μ<sub>0</sub></i> <b><i>B</i></b>.",
     "<b><i>H</i></b> <i>=</i> <b><i>M</i></b> <i>/</i> <b><i>B</i></b>.",
     "<b><i>H</i></b> <i>=</i> <b><i>B</i></b> <i>/μ<sub>0</sub>-</i> <b><i>M</i></b>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>Which source appears in the quasistatic circulation of <i>H</i>?</p>",
+   "prompt": "<p>When displacement current is negligible, which source enters the circulation law for the SI field <span class=\"fl-inline\">\\mathbf H</span>?</p>",
    "choices": [
     "Only bound current.",
     "Magnetic charge.",
     "Free current.",
     "No current under any condition."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -64,40 +69,44 @@ Feynman.add('2-36', 'practice', {
     "Magnetic fields have no dimensions.",
     "Every text uses <i>H=B</i>.",
     "The sign of electric charge changes between books."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>For a toroid with negligible leakage, Ampere's law gives</p>",
+   "prompt": "<p>A tightly wound toroid of mean path length <span class=\"fl-inline\">\\ell</span> has <span class=\"fl-inline\">N_t</span> turns carrying current <span class=\"fl-inline\">I</span>. What does the quasistatic circulation law give for the mean tangential <span class=\"fl-inline\">H</span>?</p>",
    "choices": [
     "<i>H≈ lI/N<sub>t</sub></i>.",
     "<i>H≈ N<sub>t</sub>I A</i>.",
     "<i>H≈ N<sub>t</sub>I/l</i>.",
     "<i>H≈ B/I</i> without material data."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Remanence is</p>",
+   "prompt": "<p>On a specified magnetic hysteresis branch, what is meant by remanence?</p>",
    "choices": [
     "The field needed to reach saturation.",
     "The residual flux density or magnetization after the applied magnetizing field returns to zero on a specified history.",
     "The local slope at the origin.",
     "The energy per cycle."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Coercivity measures</p>",
+   "prompt": "<p>What does the coercivity of a magnetic material measure on a specified reversal branch?</p>",
    "choices": [
     "The reverse <i>H</i> magnitude required for a specified zero crossing after magnetization.",
     "Saturation magnetization only.",
     "Core cross-sectional area.",
     "Vacuum permeability."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -108,29 +117,32 @@ Feynman.add('2-36', 'practice', {
     "Chord permeability is a derivative and differential is an area.",
     "Neither has units.",
     "Chord permeability is <i>B/H</i>; differential permeability is <i>dB/dH</i> at an operating point."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>At magnetic saturation</p>",
+   "prompt": "<p>What happens to magnetization <span class=\"fl-inline\">M</span> and induction <span class=\"fl-inline\">B</span> as a ferromagnet reaches deep magnetic saturation?</p>",
    "choices": [
     "Magnetization changes only weakly with further <i>H</i>, but <i>B</i> can still rise through <i>μ<sub>0</sub>H</i>.",
     "Both <i>M</i> and <i>B</i> become mathematically constant.",
     "All magnetization vanishes.",
     "The hysteresis loop area must be zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>The quasistatic <i>B</i>-<i>H</i> loop area represents</p>",
+   "prompt": "<p>For a quasistatic magnetic cycle with negligible eddy-current losses, what does the enclosed area of a <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H</span> loop represent?</p>",
    "choices": [
     "Energy dissipated per unit volume per cycle.",
     "Inductance in henries.",
     "Magnetization in amperes per meter.",
     "Power without a frequency factor."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>If <b><i>M</i></b> is uniform in the bulk, what is <b><i>J</i></b><i><sub>b</sub></i>?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">\\mathbf M</span> is constant throughout the bulk of a finite magnet, what is its magnetization volume current away from the boundary?</p>",
    "choices": [
     "The bulk bound current is zero.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It is a uniform volume current parallel to <span class=\"fl-inline\">\\mathbf M</span>.",
+    "It increases linearly with distance from the center.",
+    "It always equals the free current density in the winding."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>For <b><i>M</i></b> normal to a flat face, what is the sheet current there?</p>",
+   "prompt": "<p>A uniformly magnetized sample has one flat face perpendicular to its magnetization. What surface current flows on that face?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A current flows outward along the normal.",
+    "The sheet current has magnitude <span class=\"fl-inline\">M</span> because the normal projection is largest.",
     "It is zero on that face.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The sheet current on this face must equal the current on a face parallel to <span class=\"fl-inline\">\\mathbf M</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What familiar device has the same exterior source pattern?</p>",
+   "prompt": "<p>Which device produces the same magnetic source pattern as a cylinder with uniform axial magnetization?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A single straight wire through the cylinder axis.",
+    "Two uniformly charged plates held at constant voltage.",
     "A solenoid carrying an azimuthal sheet current.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A radial current between concentric cylindrical electrodes."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What does this give in vacuum?</p>",
+   "prompt": "<p>In vacuum, what does the SI definition of <span class=\"fl-inline\">\\mathbf H</span> imply for the relation to <span class=\"fl-inline\">\\mathbf B</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf H</span> numerically in SI.",
     "<b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>H</i></b>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf H/\\mu_0</span>.",
+    "<span class=\"fl-inline\">\\mathbf H=\\mathbf0</span> whenever <span class=\"fl-inline\">\\mathbf M=\\mathbf0</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>In time-dependent matter, what term is also present?</p>",
+   "prompt": "<p>In the macroscopic equation for <span class=\"fl-inline\">\\nabla\\times\\mathbf H</span> in time-dependent matter, what term accompanies <span class=\"fl-inline\">\\mathbf J_{\\rm free}</span>?</p>",
    "choices": [
     "The displacement-current term <i>∂</i> <b><i>D</i></b> <i>/∂ t</i>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A second copy of the curl of <span class=\"fl-inline\">\\mathbf M</span>.",
+    "The static free charge density with no derivative.",
+    "The time derivative of the magnetic induction alone."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>What is the quickest practical check?</p>",
+   "prompt": "<p>Before comparing magnetic field values called <span class=\"fl-inline\">H</span> in two references, what is the fastest way to test whether they use the same normalization?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Check whether both books use the same symbol font.",
+    "Compare their raw numerical values in vacuum without checking units.",
+    "Assume every number called a magnetic field is measured in tesla.",
     "Inspect the stated units and the defining relation among <i>B</i>, <i>H</i>, and <i>M</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Doubling turns at fixed current does what to <i>H</i>?</p>",
+   "prompt": "<p>At fixed geometry and current, what happens to the approximate mean <span class=\"fl-inline\">H</span> of an ungapped toroid when its turns are doubled?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It quadruples because inductance scales as turns squared.",
+    "It halves because each turn now contributes half as much flux.",
     "It doubles <i>H</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It stays fixed because the material permeability is unchanged."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What field measure is associated with driving <i>B</i> to zero on reversal?</p>",
+   "prompt": "<p>Which field measure specifies the magnitude of reverse <span class=\"fl-inline\">H</span> required to make the induction <span class=\"fl-inline\">B</span> cross zero after positive saturation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The remanent induction <span class=\"fl-inline\">B_r</span>.",
+    "The saturation magnetization <span class=\"fl-inline\">M_s</span>.",
     "The coercive field.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The differential permeability at the origin."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>Which application often wants large coercivity?</p>",
+   "prompt": "<p>Which application generally benefits from a relatively large coercive field?</p>",
    "choices": [
     "A permanent magnet that resists demagnetization.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A transformer core intended for frequent low-loss reversals.",
+    "A core intended to demagnetize under a tiny alternating field.",
+    "A magnetic shield chosen to follow small field reversals with minimal hysteresis."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>Which one controls small ripple about a DC bias?</p>",
+   "prompt": "<p>For a very small quasistatic ripple about a dc bias on a smooth reversible branch, which permeability fixes the first-order flux response?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The chord <span class=\"fl-inline\">B_0/H_0</span> for every nonlinear curve.",
     "Differential permeability controls the incremental response.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only the permeability of vacuum, independent of the operating point.",
+    "The ratio of remanent induction to coercive field for the major loop."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>What happens to incremental permeability near deep saturation?</p>",
+   "prompt": "<p>In the simple SI model when <span class=\"fl-inline\">dM/dH</span> becomes very small at high positive bias, what happens to the incremental permeability <span class=\"fl-inline\">dB/dH</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It goes to zero exactly because <span class=\"fl-inline\">M</span> saturates.",
+    "It becomes equal to the spontaneous magnetization.",
+    "It increases without limit because the magnetization is large.",
     "It falls toward a value dominated by the vacuum contribution."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>How is hysteresis power obtained?</p>",
+   "prompt": "<p>Given quasistatic hysteresis-loop area <span class=\"fl-inline\">w_{\\rm loop}</span> in <span class=\"fl-inline\">\\mathrm{J/m^3}</span>, uniform core volume <span class=\"fl-inline\">V</span> and cycle frequency <span class=\"fl-inline\">f</span>, how do you estimate average hysteresis power?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Divide loop energy density by volume and multiply by frequency.",
+    "Multiply by volume and divide by frequency.",
     "Multiply the loop energy density by core volume and cycle frequency.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Multiply the loop area by frequency alone to get the total watts of any core."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
