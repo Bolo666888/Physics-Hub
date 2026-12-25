@@ -632,26 +632,29 @@ Feynman.add('3-16', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Exponential packet",
-   "prompt": "<p>A state is <i>ψ(x)=K e<sup>−|x|/a</sup></i>.</p><p><b>(a) (3 points)</b> Normalize the packet.</p><p><b>(b) (3 points)</b> Find the probability outside <i>|x|&gt;a</i>.</p><p><b>(c) (3 points)</b> State its units and continuity properties.</p><p><b>(d) (3 points)</b> Predict qualitatively how its momentum tail compares with a Gaussian.</p>"
+   "prompt": "<p>A particle on the line has wavefunction <span class=\"fl-inline\">\\psi(x)=K e^{-|x|/a}</span> with <span class=\"fl-inline\">a&gt;0</span>.</p><p><b>(a) (3 points)</b> Normalize the packet.</p><p><b>(b) (3 points)</b> Find the total probability in the two tails <span class=\"fl-inline\">|x|&gt;a</span>.</p><p><b>(c) (3 points)</b> State its units and continuity properties.</p><p><b>(d) (3 points)</b> Predict qualitatively how its momentum tail compares with a Gaussian.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Fourier convention audit",
-   "prompt": "<p>Two textbooks place Fourier normalization factors differently.</p><p><b>(a) (3 points)</b> Record the convention used in this chapter.</p><p><b>(b) (3 points)</b> Derive the inverse and probability measure.</p><p><b>(c) (3 points)</b> Prove Parseval normalization.</p><p><b>(d) (3 points)</b> Translate to a symmetric convention without changing predictions.</p>"
+   "prompt": "<p>Two textbooks place Fourier normalization factors differently.</p><p><b>(a) (3 points)</b> Record the convention used in this chapter.</p><p><b>(b) (3 points)</b> Derive the inverse and probability measure.</p><p><b>(c) (3 points)</b> Prove Parseval normalization.</p><p><b>(d) (3 points)</b> Translate to a symmetric convention without changing predictions.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Translation and momentum phase",
-   "prompt": "<p>A packet is displaced without receiving a force impulse.</p><p><b>(a) (3 points)</b> Write the translated wavefunction.</p><p><b>(b) (3 points)</b> Transform it to momentum space.</p><p><b>(c) (3 points)</b> Identify what a momentum detector sees.</p><p><b>(d) (3 points)</b> Superpose two displacements and predict a new feature.</p>",
+   "prompt": "<p>A packet is displaced without receiving a force impulse. In this exercise use the symmetric Fourier convention, writing <span class=\"fl-inline\">\\phi(p)</span> for the amplitude normalized with <span class=\"fl-inline\">dp</span> and including <span class=\"fl-inline\">1/\\sqrt{2\\pi\\hbar}</span> in each transform.</p><p><b>(a) (3 points)</b> Write the translated wavefunction.</p><p><b>(b) (3 points)</b> Transform it to momentum space.</p><p><b>(c) (3 points)</b> Identify what a momentum detector sees.</p><p><b>(d) (3 points)</b> Superpose two displacements and predict a new feature.</p>",
    "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Momentum kick",
-   "prompt": "<p>A short uniform impulse gives a packet momentum <i>p<sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Represent the kick in position space.</p><p><b>(b) (3 points)</b> Derive the shifted momentum amplitude.</p><p><b>(c) (3 points)</b> Check normalization and mean momentum.</p><p><b>(d) (3 points)</b> Compare a coherent pair of opposite kicks with a mixture.</p>"
+   "prompt": "<p>A short uniform impulse adds momentum <span class=\"fl-inline\">p_0</span> to a packet. Use the chapter's unscaled forward transform.</p><p><b>(a) (3 points)</b> Represent the kick in position space.</p><p><b>(b) (3 points)</b> Derive the shifted momentum amplitude.</p><p><b>(c) (3 points)</b> Check normalization and mean momentum.</p><p><b>(d) (3 points)</b> Compare a coherent pair of opposite kicks with a mixture.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
