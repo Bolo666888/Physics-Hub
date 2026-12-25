@@ -62,7 +62,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Direct subtraction gives</p><span data-pending=\"1-36A-08-26\"></span><p>It uses the signed opponent difference.</p>",
+  "why": "<p>Direct subtraction gives</p><span class=\"fl-display\">L-M=0.7-0.4=0.3.</span><p>It uses the signed opponent difference.</p>",
   "other": {
    "A": "<p><i>1.1</i> is the sum <i>L+M</i>.</p>",
    "B": "<p>The sign is reversed relative to the defined expression.</p>",
@@ -102,7 +102,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Circular area scales as diameter squared:</p><span data-pending=\"1-36A-09-25\"></span><p>Halving diameter quarters area and ideal collected power.</p>",
+  "why": "<p>Circular area scales as diameter squared:</p><span class=\"fl-display\">\\frac{A_2}{A_1}=\\left(\\frac36\\right)^2=\\frac14.</span><p>Halving diameter quarters area and ideal collected power.</p>",
   "other": {
    "B": "<p>It treats area as proportional to diameter.</p>",
    "C": "<p>Constriction cannot double the aperture area.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-20": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Optical power in diopters is inverse focal length in meters:</p><span data-pending=\"1-36A-11-28\"></span><p>It performs the reciprocal with proper units.</p>",
+  "why": "<p>Optical power in diopters is inverse focal length in meters:</p><span class=\"fl-display\">P=1/0.020=50\\,\\mathrm m^{-1}=50\\,\\mathrm D.</span><p>It performs the reciprocal with proper units.</p>",
   "other": {
    "B": "<p>It repeats focal length rather than optical power.</p>",
    "C": "<p>It is not the reciprocal of <i>0.020</i>.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Using <i>E=hc/λ</i>,</p><span data-pending=\"1-36A-12-26\"></span><p>It matches the visible-photon electron-volt scale.</p>",
+  "why": "<p>Using <i>E=hc/λ</i>,</p><span class=\"fl-display\">E\\approx\\frac{(6.626\\times10^{-34})(3.00\\times10^8)}{5.00\\times10^{-7}}=3.98\\times10^{-19}\\,\\mathrm{J}.</span><p>It matches the visible-photon electron-volt scale.</p>",
   "other": {
    "B": "<p>It is about nine orders of magnitude too large.</p>",
    "C": "<p>It is far too small for visible light.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Differentiate and set to zero:</p><span data-pending=\"1-36A-14-26\"></span><p>The positive square root supplies the optimum length.</p>",
+  "why": "<p>Differentiate and set to zero:</p><span class=\"fl-display\">\\frac1r-\\frac{\\lambda }{\\delta^2}=0\\;\\Rightarrow\\;\\delta^2=\\lambda  r.</span><p>The positive square root supplies the optimum length.</p>",
   "other": {
    "A": "<p>It has dimensions of length squared.</p>",
    "B": "<p>It is dimensionless, not a diameter.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Convert units and calculate:</p><span data-pending=\"1-36A-15-27\"></span><p>Units and square root are both consistent.</p>",
+  "why": "<p>Convert units and calculate:</p><span class=\"fl-display\">\\sqrt{(4.0\\times10^{-7})(4.0\\times10^{-3})}=\\sqrt{1.6\\times10^{-9}}=4.0\\times10^{-5}\\,\\mathrm{m}=40\\,\\mu\\mathrm m.</span><p>Units and square root are both consistent.</p>",
   "other": {
    "A": "<p>It loses four orders of magnitude.</p>",
    "B": "<p>It is smaller by a factor of ten.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Average firing rate is count divided by duration:</p><span data-pending=\"1-36A-17-26\"></span><p>It uses the correct definition and unit.</p>",
+  "why": "<p>Average firing rate is count divided by duration:</p><span class=\"fl-display\">r=15/0.30=50\\,\\mathrm{s^{-1}}.</span><p>It uses the correct definition and unit.</p>",
   "other": {
    "A": "<p>It multiplies instead of dividing.</p>",
    "B": "<p>It ignores the subsecond interval.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The two inhibitory contributions total <i>2(0.25)(8)=4</i>, so</p><span data-pending=\"1-36A-18-26\"></span><p>It applies both weights to both neighbors.</p>",
+  "why": "<p>The two inhibitory contributions total <i>2(0.25)(8)=4</i>, so</p><span class=\"fl-display\">y_i=10-4=6.</span><p>It applies both weights to both neighbors.</p>",
   "other": {
    "A": "<p>It adds inhibition rather than subtracting it.</p>",
    "B": "<p>It subtracts only half the total inhibition.</p>",
@@ -501,17 +501,17 @@ Feynman.add('1-36', 'answers', {
  },
  "FRQ-01": {
   "page": 23,
-  "why": "<p><b>(a)</b> The central spectra can be identical, so local cone excitations match. Different surrounds alter adaptation baselines and spatial comparison, causing different reported appearance without changing central photons.</p><p><b>(b)</b></p><span data-pending=\"1-36A-23-14\"></span><p><b>(c)</b> A red-biased surround can reduce gain or shift the zero of long-wave-relative channels. The same center is then encoded as relatively less red; a blue surround shifts comparisons oppositely.</p><p><b>(d)</b> Measure central spectra with a spectroradiometer, hold patch size and luminance fixed, swap surrounds spatially, randomize order, track fixation, and collect blinded hue or matching reports.</p>",
+  "why": "<p><b>(a)</b> The central spectra can be identical, so local cone excitations match. Different surrounds alter adaptation baselines and spatial comparison, causing different reported appearance without changing central photons.</p><p><b>(b)</b></p><span class=\"fl-display\">Y=1.10,\\quad  R_G=0.10,\\quad  B_Y=0.20-0.55=-0.35.</span><p><b>(c)</b> A red-biased surround can reduce gain or shift the zero of long-wave-relative channels. The same center is then encoded as relatively less red; a blue surround shifts comparisons oppositely.</p><p><b>(d)</b> Measure central spectra with a spectroradiometer, hold patch size and luminance fixed, swap surrounds spatially, randomize order, track fixation, and collect blinded hue or matching reports.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> identical local input; different surround; neural/contextual conclusion.</li><li><b>(b), 3 points:</b> one point per correct value.</li><li><b>(c), 3 points:</b> adaptation baseline/gain; signed comparison; predicted direction.</li><li><b>(d), 3 points:</b> spectral verification; controlled surround manipulation; randomized perceptual measure.</li></ul><p><b>Common errors:</b> Claiming a surround adds a local blue wavelength or treating toy opponent equations as a full conscious-color theory.</p><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated.</p>"
  },
  "FRQ-02": {
   "page": 24,
-  "why": "<p><b>(a)</b> Air-cornea contrast is <i>1.37-1.00=0.37</i>; water-cornea contrast is only <i>0.04</i>. The ratio indicates much weaker refractive power under water.</p><p><b>(b)</b> Snell's law <i>n<sub>1</sub>sinθ<sub>1</sub>=n<sub>2</sub>sinθ<sub>2</sub></i> gives from air</p><span data-pending=\"1-36A-24-17\"></span><p>From water,</p><span data-pending=\"1-36A-24-18\"></span><p><b>(c)</b> Under water the transmitted ray remains much closer to its incident direction, so corneal convergence falls and the image focus would lie behind the retina without correction.</p><p><b>(d)</b> A mask restores an air-cornea boundary and most normal corneal power. The plane mask also refracts at water-air and changes apparent distance; the calculation used one flat local interface rather than full curved-eye optics.</p>",
+  "why": "<p><b>(a)</b> Air-cornea contrast is <i>1.37-1.00=0.37</i>; water-cornea contrast is only <i>0.04</i>. The ratio indicates much weaker refractive power under water.</p><p><b>(b)</b> Snell's law <i>n<sub>1</sub>sinθ<sub>1</sub>=n<sub>2</sub>sinθ<sub>2</sub></i> gives from air</p><span class=\"fl-display\">\\theta _{2,a}=\\sin^{-1}\\left(\\frac{1.00\\sin 30^\\circ}{1.37}\\right)=21.4^\\circ.</span><p>From water,</p><span class=\"fl-display\">\\theta _{2,w}=\\sin^{-1}\\left(\\frac{1.33\\sin 30^\\circ}{1.37}\\right)=29.0^\\circ.</span><p><b>(c)</b> Under water the transmitted ray remains much closer to its incident direction, so corneal convergence falls and the image focus would lie behind the retina without correction.</p><p><b>(d)</b> A mask restores an air-cornea boundary and most normal corneal power. The plane mask also refracts at water-air and changes apparent distance; the calculation used one flat local interface rather than full curved-eye optics.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> both contrasts; comparison; focusing inference.</li><li><b>(b), 3 points:</b> Snell setup; both angles; correct units.</li><li><b>(c), 3 points:</b> less bending; less convergence; retinal defocus.</li><li><b>(d), 3 points:</b> air layer; restored contrast; one limitation.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
  },
  "FRQ-03": {
   "page": 25,
-  "why": "<p><b>(a)</b></p><span data-pending=\"1-36A-25-21\"></span><p>The smaller pupil collects about <i>11.1%</i> as much light ideally.</p><p><b>(b)</b> Constriction reduces aberrations and increases depth of field but admits fewer photons. If extremely small, diffraction broadens the point image.</p><p><b>(c)</b> Accommodation is adjustment of crystalline-lens power to focus different object distances. In a thin-lens approximation <i>P=1/f</i>, with <i>f</i> in meters and <i>P</i> in diopters.</p><p><b>(d)</b> A ninefold change is modest compared with the many orders of visual operating range. Pigment state, receptor gain, convergence, and neural adaptation provide the larger adjustment.</p>",
+  "why": "<p><b>(a)</b></p><span class=\"fl-display\">\\frac{A_2}{A_1}=\\left(\\frac{2.0}{6.0}\\right)^2=\\frac19=0.111.</span><p>The smaller pupil collects about <i>11.1%</i> as much light ideally.</p><p><b>(b)</b> Constriction reduces aberrations and increases depth of field but admits fewer photons. If extremely small, diffraction broadens the point image.</p><p><b>(c)</b> Accommodation is adjustment of crystalline-lens power to focus different object distances. In a thin-lens approximation <i>P=1/f</i>, with <i>f</i> in meters and <i>P</i> in diopters.</p><p><b>(d)</b> A ninefold change is modest compared with the many orders of visual operating range. Pigment state, receptor gain, convergence, and neural adaptation provide the larger adjustment.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> square relation; ratio; percentage interpretation.</li><li><b>(b), 3 points:</b> aberration/depth benefit; photon cost; diffraction limit.</li><li><b>(c), 3 points:</b> accommodation definition; formula; units.</li><li><b>(d), 3 points:</b> scale comparison; two nonpupil mechanisms; conclusion.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
  },
  "FRQ-04": {
@@ -541,12 +541,12 @@ Feynman.add('1-36', 'answers', {
  },
  "FRQ-09": {
   "page": 28,
-  "why": "<p><b>(a)</b></p><span data-pending=\"1-36A-28-19\"></span><p><b>(b)</b></p><span data-pending=\"1-36A-28-20\"></span><p><b>(c)</b> Electron-volt energies match molecular electronic gaps. Opsin tunes retinal so absorption can drive isomerization and initiate a chemical cascade without ordinary ionization.</p><p><b>(d)</b> Vitamin A provides precursor chemistry for retinal; severe deficiency can impair rhodopsin regeneration and night vision. Excess supplementation can be toxic, so diagnosis and treatment require qualified medical care.</p>",
+  "why": "<p><b>(a)</b></p><span class=\"fl-display\">E=\\frac{hc}{\\lambda }=\\frac{(6.626\\times10^{-34})(3.00\\times10^8)}{507\\times10^{-9}}=3.92\\times10^{-19}\\,\\mathrm{J}.</span><p><b>(b)</b></p><span class=\"fl-display\">E=\\frac{3.92\\times10^{-19}}{1.602\\times10^{-19}}=2.45\\,\\mathrm{eV}.</span><p><b>(c)</b> Electron-volt energies match molecular electronic gaps. Opsin tunes retinal so absorption can drive isomerization and initiate a chemical cascade without ordinary ionization.</p><p><b>(d)</b> Vitamin A provides precursor chemistry for retinal; severe deficiency can impair rhodopsin regeneration and night vision. Excess supplementation can be toxic, so diagnosis and treatment require qualified medical care.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> formula; substitution; joule value.</li><li><b>(b), 3 points:</b> conversion; value; eV unit.</li><li><b>(c), 3 points:</b> molecular scale; tuning/isomerization; cascade link.</li><li><b>(d), 3 points:</b> precursor; night-vision mechanism; safety statement.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
  },
  "FRQ-10": {
   "page": 29,
-  "why": "<p><b>(a)</b></p><span data-pending=\"1-36A-29-18\"></span><p><b>(b)</b></p><span data-pending=\"1-36A-29-19\"></span><p><b>(c)</b> Ocular transmission, absorption location, spontaneous pigment events, synaptic noise, pooling, decision criteria, and attention separate one molecular absorption from a reported detection.</p><p><b>(d)</b> The onset burst signals change strongly; the lower sustained rate shows gain adaptation to a constant background. The channel preserves dynamic range while still representing maintained illumination.</p>",
+  "why": "<p><b>(a)</b></p><span class=\"fl-display\">P(0)=(1-0.30)^8=0.70^8=0.0576.</span><p><b>(b)</b></p><span class=\"fl-display\">P(\\ge1)=1-P(0)=0.9424.</span><p><b>(c)</b> Ocular transmission, absorption location, spontaneous pigment events, synaptic noise, pooling, decision criteria, and attention separate one molecular absorption from a reported detection.</p><p><b>(d)</b> The onset burst signals change strongly; the lower sustained rate shows gain adaptation to a constant background. The channel preserves dynamic range while still representing maintained illumination.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> independent-failure expression; exponent; result.</li><li><b>(b), 3 points:</b> complement rule; subtraction; result.</li><li><b>(c), 3 points:</b> absorption-versus-detection distinction; two noise/loss stages; statistical threshold.</li><li><b>(d), 3 points:</b> transient; adaptation; functional interpretation.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
  },
  "FRQ-11": {
@@ -561,12 +561,12 @@ Feynman.add('1-36', 'answers', {
  },
  "FRQ-13": {
   "page": 30,
-  "why": "<p><b>(a)</b> Facet axes separated by arc <i>δ</i> on radius <i>r</i> give sampling angle <i>δ/r</i>, which worsens for large facets. Aperture diffraction gives <i>λ/δ</i>, which diverges for tiny facets.</p><p><b>(b)</b></p><span data-pending=\"1-36A-31-15\"></span><p>The second derivative <i>2λ/δ<sup>3</sup>&gt;0</i> confirms a minimum.</p><p><b>(c)</b> At the optimum both terms equal <i>√(λ/r)</i>, so</p><span data-pending=\"1-36A-31-16\"></span><p><b>(d)</b> Real facets introduce <i>1.22</i>-like constants, waveguiding, receptor acceptance angles, photon noise, packing, neural sampling, aberration, broad spectra, and developmental constraints.</p>",
+  "why": "<p><b>(a)</b> Facet axes separated by arc <i>δ</i> on radius <i>r</i> give sampling angle <i>δ/r</i>, which worsens for large facets. Aperture diffraction gives <i>λ/δ</i>, which diverges for tiny facets.</p><p><b>(b)</b></p><span class=\"fl-display\">\\frac{d\\Delta\\theta }{d\\delta}=\\frac1r-\\frac{\\lambda }{\\delta^2}=0\\Rightarrow\\delta_{\\mathrm{opt}}=\\sqrt{\\lambda  r}.</span><p>The second derivative <i>2λ/δ<sup>3</sup>&gt;0</i> confirms a minimum.</p><p><b>(c)</b> At the optimum both terms equal <i>√(λ/r)</i>, so</p><span class=\"fl-display\">\\Delta\\theta _{\\min}=2\\sqrt{\\frac{\\lambda }r}.</span><p><b>(d)</b> Real facets introduce <i>1.22</i>-like constants, waveguiding, receptor acceptance angles, photon noise, packing, neural sampling, aberration, broad spectra, and developmental constraints.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> both origins; both limits; tradeoff.</li><li><b>(b), 3 points:</b> derivative; solution; minimum check.</li><li><b>(c), 3 points:</b> substitution; equal terms; final expression.</li><li><b>(d), 3 points:</b> three omitted factors.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
  },
  "FRQ-14": {
   "page": 31,
-  "why": "<p><b>(a)</b></p><span data-pending=\"1-36A-31-17\"></span><p><b>(b)</b></p><span data-pending=\"1-36A-31-18\"></span><p><b>(c)</b> With <i>r'=4r</i>, optimum diameter doubles and minimum blur halves: <i>69.2 μ m</i> and <i>0.0115 rad=0.661<sup>°</sup></i>.</p><p><b>(d)</b> Order-one diffraction constants, ommatidial optics, neural pooling, facet irregularity, photon noise, motion, and nonmonochromatic sensitivity alter actual acuity.</p>",
+  "why": "<p><b>(a)</b></p><span class=\"fl-display\">\\delta_{\\mathrm{opt}}=\\sqrt{(4.00\\times10^{-7})(3.00\\times10^{-3})}=3.46\\times10^{-5}\\,\\mathrm{m}=34.6\\,\\mu\\mathrm m.</span><p><b>(b)</b></p><span class=\"fl-display\">\\Delta\\theta _{\\min}=2\\sqrt{\\frac{4.00\\times10^{-7}}{3.00\\times10^{-3}}}=0.0231\\,\\mathrm{rad}=1.32^\\circ.</span><p><b>(c)</b> With <i>r'=4r</i>, optimum diameter doubles and minimum blur halves: <i>69.2 μ m</i> and <i>0.0115 rad=0.661<sup>°</sup></i>.</p><p><b>(d)</b> Order-one diffraction constants, ommatidial optics, neural pooling, facet irregularity, photon noise, motion, and nonmonochromatic sensitivity alter actual acuity.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> SI substitution; square root; micrometer value.</li><li><b>(b), 3 points:</b> formula; radian value; degree conversion.</li><li><b>(c), 3 points:</b> square-root scaling for both; two results; interpretation.</li><li><b>(d), 3 points:</b> three relevant limitations.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
  },
  "FRQ-15": {
@@ -586,7 +586,7 @@ Feynman.add('1-36', 'answers', {
  },
  "FRQ-18": {
   "page": 33,
-  "why": "<p><b>(a)</b> With absent outside neighbors zero,</p><span data-pending=\"1-36A-34-15\"></span><span data-pending=\"1-36A-34-16\"></span><span data-pending=\"1-36A-34-17\"></span><span data-pending=\"1-36A-34-18\"></span><p><b>(b)</b> Zero-floor rectification yields ((8,6,8,0,0)).</p><p><b>(c)</b> Bright unit 3 at the edge is enhanced relative to bright interior unit 2, while dark unit 4 is driven below baseline and clipped. The bright-dark contrast is exaggerated.</p><p><b>(d)</b> Real weights span more distances and two dimensions; cells have baselines, saturation, temporal dynamics, multiple pathways, noise, nonlinear synapses, and feedback.</p>",
+  "why": "<p><b>(a)</b> With absent outside neighbors zero,</p><span class=\"fl-display\">y_1=10-0.2(10)=8,</span><span class=\"fl-display\">y_2=10-0.2(10)-0.2(10)=6,</span><span class=\"fl-display\">y_3=10-0.2(10)-0.2(0)=8,</span><span class=\"fl-display\">y_4=0-0.2(10)-0.2(0)=-2,\\quad  y_5=0.</span><p><b>(b)</b> Zero-floor rectification yields ((8,6,8,0,0)).</p><p><b>(c)</b> Bright unit 3 at the edge is enhanced relative to bright interior unit 2, while dark unit 4 is driven below baseline and clipped. The bright-dark contrast is exaggerated.</p><p><b>(d)</b> Real weights span more distances and two dimensions; cells have baselines, saturation, temporal dynamics, multiple pathways, noise, nonlinear synapses, and feedback.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> correct rule; at least four values; full vector.</li><li><b>(b), 3 points:</b> identify negative output; rectify; correct vector.</li><li><b>(c), 3 points:</b> bright-edge comparison; dark-edge suppression; contrast interpretation.</li><li><b>(d), 3 points:</b> three limitations.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
  },
  "FRQ-19": {
