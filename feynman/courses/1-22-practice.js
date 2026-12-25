@@ -282,7 +282,7 @@ Feynman.add('1-22', 'practice', {
    "choices": [
     "<i>x<sub>n+1</sub>=x<sub>n</sub>-N/x<sub>n</sub></i>",
     "<i>x<sub>n+1</sub>=Nx<sub>n</sub>/2</i>",
-    "<i>x<sub>n+1</sub>=(1)/(2)(x<sub>n</sub>+N/x<sub>n</sub>)</i>",
+    "<span class=\"fl-inline\">x_{n+1}=\\tfrac12(x_n+N/x_n)</span>",
     "<i>x<sub>n+1</sub>=x<sub>n</sub><sup>2</sup>-N</i>"
    ]
   },
@@ -608,7 +608,7 @@ Feynman.add('1-22', 'practice', {
    "id": "FRQ-10",
    "page": 18,
    "title": "Newton square root",
-   "prompt": "<p>Use <i>x<sub>n+1</sub>=(1)/(2)(x<sub>n</sub>+7/x<sub>n</sub>)</i> with <i>x<sub>0</sub>=3</i>.</p><p><b>(a) (3 points)</b> Derive the iteration from Newton's method.</p><p><b>(b) (3 points)</b> Compute <i>x<sub>1</sub>,x<sub>2</sub>,x<sub>3</sub></i> without rounding early.</p><p><b>(c) (3 points)</b> Evaluate the residual <i>x<sub>3</sub><sup>2</sup>-7</i> and interpret it.</p><p><b>(d) (3 points)</b> Compare Newton convergence with bisection and discuss finite-precision stopping.</p>"
+   "prompt": "<p>Use <span class=\"fl-inline\">x_{n+1}=\\tfrac12(x_n+7/x_n)</span> with <i>x<sub>0</sub>=3</i>.</p><p><b>(a) (3 points)</b> Derive the iteration from Newton's method.</p><p><b>(b) (3 points)</b> Compute <i>x<sub>1</sub>,x<sub>2</sub>,x<sub>3</sub></i> without rounding early.</p><p><b>(c) (3 points)</b> Evaluate the residual <i>x<sub>3</sub><sup>2</sup>-7</i> and interpret it.</p><p><b>(d) (3 points)</b> Compare Newton convergence with bisection and discuss finite-precision stopping.</p>"
   },
   {
    "id": "FRQ-11",

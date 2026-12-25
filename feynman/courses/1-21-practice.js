@@ -578,7 +578,7 @@ Feynman.add('1-21', 'practice', {
    "id": "FRQ-05",
    "page": 16,
    "title": "Oscillator energy",
-   "prompt": "<p>A <i>0.400 kg</i> mass oscillates with <i>k=90.0 N m<sup>−1</sup></i> and amplitude <i>0.120 m</i>.</p><p><b>(a) (3 points)</b> Derive conservation of <i>(1)/(2)mv<sup>2</sup>+(1)/(2)kx<sup>2</sup></i> from the equation of motion.</p><p><b>(b) (3 points)</b> Calculate the total energy and maximum speed.</p><p><b>(c) (3 points)</b> Find the speed magnitude at <i>x=0.0800 m</i>.</p><p><b>(d) (3 points)</b> State the two possible velocity values there and explain why energy alone cannot choose between them.</p>"
+   "prompt": "<p>A <i>0.400 kg</i> mass oscillates with <i>k=90.0 N m<sup>−1</sup></i> and amplitude <i>0.120 m</i>.</p><p><b>(a) (3 points)</b> Derive conservation of <span class=\"fl-inline\">\\tfrac12mv^2+\\tfrac12kx^2</span> from the equation of motion.</p><p><b>(b) (3 points)</b> Calculate the total energy and maximum speed.</p><p><b>(c) (3 points)</b> Find the speed magnitude at <i>x=0.0800 m</i>.</p><p><b>(d) (3 points)</b> State the two possible velocity values there and explain why energy alone cannot choose between them.</p>"
   },
   {
    "id": "FRQ-06",
