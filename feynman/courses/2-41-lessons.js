@@ -35,6 +35,17 @@ Feynman.add('2-41', 'lessons', [
    {
     "body": "<p>Viscometers, lubrication, coating, blood flow, microfluidics, polymer processing, and momentum-diffusion estimates all begin with the measured relation between stress and rate of strain.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-05-15.webp\" alt=\"Viscosity Layers · viscosity transfers tangential momentum across layers and builds a velocity gradient\"></button><figcaption>No-slip layers transmit shear according to the symmetric velocity gradient.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A plate of area <span class=\"fl-inline\">0.020\\,\\mathrm{m^2}</span> slides at 0.50 m/s over a fixed plate. The 1.0 mm space between them contains oil of dynamic viscosity <span class=\"fl-inline\">0.20\\,\\mathrm{Pa\\,s}</span>. Assume steady parallel flow, no slip and negligible edge effects. How much power becomes heat?</p><p>The velocity changes linearly across the film. The shear rate is <span class=\"fl-inline\">0.50/0.0010=500\\,\\mathrm{s^{-1}}</span>. Multiplying by viscosity gives a shear stress of 100 Pa. The applied force is therefore <span class=\"fl-inline\">100(0.020)=2.0</span> N.</p><span class=\"fl-display\">P=FU=2.0(0.50)=1.0\\,\\mathrm W.</span><p>The same result follows locally. The dissipated power per volume is the shear stress times the shear rate, or <span class=\"fl-inline\">50000\\,\\mathrm{W/m^3}</span>. The film occupies <span class=\"fl-inline\">2.0\\times10^{-5}\\,\\mathrm{m^3}</span>. In steady motion there is no growing store of kinetic energy, so this power must be removed to keep the temperature fixed.</p>",
+    "heading": "Worked example - Where the work of sliding a plate goes",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Double the speed and halve the gap while holding viscosity and area fixed. By what factors do the force and the total dissipation increase?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The shear rate <span class=\"fl-inline\">U/h</span> becomes four times larger. The stress and force do too. Since the plate moves twice as fast, <span class=\"fl-inline\">FU</span> increases by a factor of eight to 8 W.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-41', 'lessons', [
    {
     "body": "<p>Capillary viscometry, intravenous flow, porous-media analogies, lubrication films, and microchannels exploit exact viscous profiles and their strong geometric scaling.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-07-14.webp\" alt=\"Poiseuille Profile · no-slip walls and viscous balance create a parabolic pressure-driven profile\"></button><figcaption>Pressure gradient, viscous diffusion, and wall no-slip create a parabolic pipe profile.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A viscous liquid fills the space <span class=\"fl-inline\">0&lt;y&lt;h</span>. The lower plate is fixed and the upper one moves to the right at speed <span class=\"fl-inline\">U</span>. A constant pressure gradient <span class=\"fl-inline\">G=dp/dx&gt;0</span> pushes liquid left. What value of <span class=\"fl-inline\">G</span> gives zero net flow?</p><p>For a steady fully developed profile the equation is <span class=\"fl-inline\">\\eta u''=G</span>. Integrating twice and imposing <span class=\"fl-inline\">u(0)=0</span> and <span class=\"fl-inline\">u(h)=U</span> gives a straight profile plus a pressure-driven parabola.</p><span class=\"fl-display\">u(y)=\\frac{Uy}{h}-\\frac{G}{2\\eta}y(h-y).</span><p>The volume rate per unit width is</p><span class=\"fl-display\">\\int_0^h u\\,dy=\\frac{Uh}{2}-\\frac{Gh^3}{12\\eta}.</span><p>Setting this to zero gives <span class=\"fl-inline\">G=6\\eta U/h^2</span>. Liquid still travels right near the moving wall and left near the fixed one. The two signed volume rates exactly cancel.</p>",
+    "heading": "Worked example - Pressure flow opposed by a moving wall",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At that pressure gradient, where inside the gap is the fluid stationary? Which fraction of the gap contains reverse flow?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>With <span class=\"fl-inline\">s=y/h</span> the profile becomes <span class=\"fl-inline\">u/U=s-3s(1-s)=s(3s-2)</span>. The interior zero lies at <span class=\"fl-inline\">s=2/3</span>. The lower two thirds carry leftward flow while the thinner upper layer carries the faster rightward flow.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-41', 'lessons', [
    {
     "body": "<p>Wind tunnels, ship basins, microfluidics, sedimentation, biological locomotion, and industrial scale-up use Reynolds matching together with any other relevant similarity parameters.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-08-15.webp\" alt=\"Reynolds Regimes · wake / boundary layer · Reynolds number compares inertia with viscosity and organizes flow regimes\"></button><figcaption>Nondimensional inertia-to-viscosity balance organizes dynamically similar regimes.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A geometrically similar model one fifth as long as a submerged body is towed in the same liquid. Both flows have the same Reynolds number. If the model drag is 18 N, what drag should the full body experience? Neglect free surfaces, compressibility and other independent scales.</p><p>Keeping <span class=\"fl-inline\">VL/\\nu</span> fixed requires the model speed to be five times the full-scale speed. Its projected area is one twenty-fifth as large. Matching the geometry and Reynolds number gives the same drag coefficient under these assumptions.</p><span class=\"fl-display\">\\frac{F_m}{F_f}=\\frac{\\rho V_m^2 A_m}{\\rho V_f^2 A_f}=5^2\\frac1{25}=1.</span><p>The predicted full-scale drag is also 18 N. The increased speed exactly compensates for the model's smaller area. This argument would need revision if surface waves introduced gravity as another controlling influence.</p>",
+    "heading": "Worked example - Inferring a full-scale force from a model",
+    "kind": "example"
+   },
+   {
+    "body": "<p>How does the required towing power compare at the matched operating points? Does equal force imply equal energy use per meter?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Power is force times speed. The model therefore requires five times the towing power in this ideal comparison. Work per distance is just force, so either body requires 18 joules of towing work per meter.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-41', 'lessons', [
    {
     "body": "<p>Chimneys, cables, heat exchangers, bridge members, offshore risers, flow meters, sports balls, and biological appendages all face cylinder-like wakes and vortex-induced vibration.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-10-17.webp\" alt=\"Cylinder Wake · wake / boundary layer · Reynolds number compares inertia with viscosity and organizes flow regimes\"></button><figcaption>Cylinder wakes evolve from attached flow through recirculation, shedding, turbulence, and drag crisis.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>At one operating point, vortices shed alternately from the two sides of a cylinder. A probe observes one full cycle of the repeating wake every 25 ms. The diameter is 0.040 m and the stream speed is 8.0 m/s. What dimensionless frequency describes the wake?</p><p>The repetition frequency is <span class=\"fl-inline\">f=1/0.025=40</span> Hz. The time for the stream to move by one diameter is <span class=\"fl-inline\">D/V=0.0050</span> s. Multiplying gives the Strouhal number</p><span class=\"fl-display\">\\mathrm{St}=\\frac{fD}{V}=0.20.</span><p>The fluid moves about five diameters at the free-stream speed during one cycle. If the wake has the usual symmetry under reflection combined with a half-period time shift, the side force changes sign after half a period while the drag repeats.</p>",
+    "heading": "Worked example - A frequency in the wake of a cylinder",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Under that symmetry, at what frequency would you expect the leading oscillatory part of the drag? Why might a probe counting individual vortices give twice the cycle frequency?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>A drag pattern repeating every half-period has a leading oscillation at <span class=\"fl-inline\">2f=80</span> Hz. An alternating pair contains one vortex from each side in a complete cycle. Counting both individual releases also gives 80 events per second, while the pattern returns to the same side 40 times per second.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-41', 'lessons', [
    {
     "body": "<p>Airfoil outer flow, drag reduction, separation control, turbulence theory, numerical wall models, and asymptotic matching all depend on the singular zero-viscosity limit.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-12-15.webp\" alt=\"Boundary Layer Limit · wake / boundary layer · Reynolds number compares inertia with viscosity and organizes flow regimes\"></button><figcaption>A shrinking wall layer keeps the viscous highest derivative finite as viscosity becomes small.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An infinite wall begins sliding parallel to itself through initially stationary fluid. With no pressure gradient the tangential speed obeys <span class=\"fl-inline\">\\partial_t u=\\nu\\partial_y^2 u</span>. Estimate how far the wall's motion has penetrated by 0.10 s if <span class=\"fl-inline\">\\nu=10^{-6}\\,\\mathrm{m^2/s}</span>.</p><p>Let <span class=\"fl-inline\">\\delta</span> be the distance over which the tangential speed changes appreciably. Comparing the time derivative with diffusion gives</p><span class=\"fl-display\">\\frac{U}{t}\\sim\\frac{\\nu U}{\\delta^2},\\qquad\\delta\\sim\\sqrt{\\nu t}.</span><p>Here <span class=\"fl-inline\">\\delta\\sim3.2\\times10^{-4}</span> m, about 0.32 mm. This is a scale for a smooth profile. Different thresholds for measurable motion give different numerical factors. The velocity gradient close to the wall grows as this distance shrinks.</p>",
+    "heading": "Worked example - How far the influence of a suddenly moving wall reaches",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At a fixed elapsed time and wall speed, reduce <span class=\"fl-inline\">\\nu</span> by a factor of 100 at fixed density. What happens to the velocity gradient, wall shear and viscous acceleration within the layer?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The layer becomes ten times thinner and its gradient increases tenfold. Since <span class=\"fl-inline\">\\eta=\\rho\\nu</span>, shear of order <span class=\"fl-inline\">\\eta U/\\delta</span> falls by a factor of ten. The acceleration scale <span class=\"fl-inline\">\\nu U/\\delta^2</span> remains of order <span class=\"fl-inline\">U/t</span>. A small coefficient can still multiply a large second derivative.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-41', 'lessons', [
    {
     "body": "<p>Rotational viscometers, bearing clearances, mixers, astrophysical shear analogs, and laboratory studies of hydrodynamic instability use Couette geometry.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-14-22.webp\" alt=\"Couette Flow · viscosity transfers tangential momentum across layers and builds a velocity gradient\"></button><figcaption>Concentric-cylinder base shear destabilizes into Taylor cells, waves, and turbulence.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A long inner cylinder of radius <span class=\"fl-inline\">a=0.020</span> m turns at <span class=\"fl-inline\">\\Omega=2.0\\,\\mathrm{rad/s}</span> inside a fixed cylinder of radius <span class=\"fl-inline\">b=0.030</span> m. Over a length <span class=\"fl-inline\">l=0.10</span> m the measured torque is <span class=\"fl-inline\">1.81\\times10^{-4}</span> N m. Infer the viscosity assuming laminar flow and negligible end effects.</p><p>With <span class=\"fl-inline\">\\omega(r)=A+B/r^2</span>, subtract the outer boundary condition from the inner one. The constant <span class=\"fl-inline\">A</span> disappears.</p><span class=\"fl-display\">B=\\frac{\\Omega}{1/a^2-1/b^2}=1.44\\times10^{-3}\\,\\mathrm{m^2/s}.</span><p>The shear stress is <span class=\"fl-inline\">\\eta r\\,d\\omega/dr=-2\\eta B/r^2</span>. Multiplying its magnitude by the cylindrical area and moment arm makes the radius cancel.</p><span class=\"fl-display\">\\eta=\\frac{|\\mathcal T|}{4\\pi l|B|}\\simeq0.100\\,\\mathrm{Pa\\,s}.</span><p>Repeating at smaller speeds checks whether torque remains proportional to rotation rate as the laminar model predicts.</p>",
+    "heading": "Worked example - Measuring viscosity with a rotating cylinder",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Both cylinders are now given the same additional angular velocity. What does the laminar formula predict for the torque? Could the stability change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The angular velocity difference stays fixed, so <span class=\"fl-inline\">B</span> and the viscous torque remain unchanged. The added solid-body rotation changes <span class=\"fl-inline\">A</span> and hence the radial distribution of specific angular momentum <span class=\"fl-inline\">r^2\\omega</span>. That distribution matters for centrifugal stability, so the available laminar operating range can change.</p>"
    }
   ]
  },
