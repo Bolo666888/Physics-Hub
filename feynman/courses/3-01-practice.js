@@ -77,66 +77,72 @@ Feynman.add('3-01', 'practice', {
    "page": 6,
    "prompt": "<p>At one sensor, opening a second water-wave route lowers the measured intensity. Which physical account explains how adding a route can reduce a signal?</p>",
    "choices": [
-    "A wave detector can register a continuous intensity, and the both-open pattern is not the sum of the separate intensities, within the approximation named in the question.",
-    "The An experiment with waves detector uncovers one pre-existing classical route, so changing the measurement leaves that route and every count unchanged, for the complete recorded event in this run.",
-    "All alternatives in An experiment with waves are exclusive ordinary events, so their probabilities must be added before any relative phase is retained, under the stated preparation and detector settings.",
-    "The An experiment with waves relation is only notation and cannot be tested through the stated application: The classical wave calculation supplies the mathematical template for quantum amplitude interference."
-   ]
+    "The two fields can have opposing phases at that sensor.",
+    "The second route must transport negative energy.",
+    "Two positive one-route intensities cancel when added.",
+    "Opening a route must reduce the wave speed everywhere."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 6,
-   "prompt": "<p>Two coherent fields <i>h<sub>1</sub></i> and <i>h<sub>2</sub></i> reach the same detector. Which relation includes the term responsible for alternating bright and dark positions?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">I_j=|h_j|^2</span> for two coherent wave fields reaching one detector. Which intensity formula includes the term responsible for alternating bright and dark positions?</p>",
    "choices": [
-    "For An experiment with waves, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
-    "Treat every relative phase in An experiment with waves as one unobservable global phase and delete all cross terms from the prediction.",
-    "Replace the prepared An experiment with waves state by simultaneous sharp classical values for every quantity, regardless of the apparatus.",
-    "<i>h<sub>12</sub>=h<sub>1</sub>+h<sub>2</sub>, I<sub>12</sub>=|h<sub>1</sub>+h<sub>2</sub>|<sup>2</sup>=I<sub>1</sub>+I<sub>2</sub>+2Re(h<sub>1</sub><sup>*</sup>h<sub>2</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">I_1+I_2</span>",
+    "<span class=\"fl-inline\">(|h_1|+|h_2|)^2</span>",
+    "<span class=\"fl-inline\">I_1+I_2+2\\operatorname{Re}(h_1h_2)</span>",
+    "<span class=\"fl-inline\">I_1+I_2+2\\operatorname{Re}(h_1^*h_2)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
    "page": 6,
    "prompt": "<p>A student squares each one-route wave field before combining them and obtains no dark bands. Which correction restores the proper two-route derivation?</p>",
    "choices": [
-    "In An experiment with waves, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Superposition gives the total field before any intensity is calculated, under the stated preparation and detector settings.",
-    "Delete the complex conjugate in the An experiment with waves absolute square so that no two phase signs can cancel.",
-    "Infer the unmeasured An experiment with waves result from the outcome a different, incompatible apparatus would have recorded."
-   ]
+    "Multiply the two one-route intensities.",
+    "Superpose the fields and then take the squared magnitude.",
+    "Add a common phase to both intensities.",
+    "Average the field phases before taking the squared magnitude of one field."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 7,
    "prompt": "<p>Electrons are spaced so widely that only one is in the apparatus, yet the both-open histogram develops fringes. Which conclusion follows from that result?</p>",
    "choices": [
-    "The experiment refuses the classical choice between \"localized particle\" and \"extended wave.\" Detection is localized, but the probability for where detection occurs obeys a wave-like amplitude rule.",
-    "The An experiment with electrons detector uncovers one pre-existing classical route, so changing the measurement leaves that route and every count unchanged, within the approximation named in the question.",
-    "All alternatives in An experiment with electrons are exclusive ordinary events, so their probabilities must be added before any relative phase is retained, for the complete recorded event in this run.",
-    "The fringes must come from collisions between simultaneous electrons, so spacing the electrons one at a time should eliminate the pattern."
-   ]
+    "Each electron yields a localized hit sampled from an interference pattern.",
+    "Fringes require simultaneous collisions between electrons passing different slits.",
+    "A single electron must deposit a whole fringe pattern on every trial.",
+    "With only one electron present the two one-slit probabilities always add."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
    "page": 7,
-   "prompt": "<p>At screen coordinate <i>x</i>, the unrecorded alternatives have amplitudes <i>φ<sub>1</sub>(x)</i> and <i>φ<sub>2</sub>(x)</i>. Which expression predicts the both-open electron count density?</p>",
+   "prompt": "<p>At screen coordinate <span class=\"fl-inline\">x</span>, coherent unrecorded electron routes contribute amplitudes <span class=\"fl-inline\">\\phi_1(x)</span> and <span class=\"fl-inline\">\\phi_2(x)</span> in the same normalization. Which expression predicts the both-open count density?</p>",
    "choices": [
-    "For An experiment with electrons, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
-    "Treat every relative phase in An experiment with electrons as one unobservable global phase and delete all cross terms from the prediction.",
-    "<i>P<sub>12</sub>(x)=|φ<sub>1</sub>(x)+φ<sub>2</sub>(x)|<sup>2</sup>≠ P<sub>1</sub>(x)+P<sub>2</sub>(x), P<sub>j</sub>=|φ<sub>j</sub>|<sup>2</sup></i>",
-    "Replace the prepared An experiment with electrons state by simultaneous sharp classical values for every quantity, regardless of the apparatus."
-   ]
+    "<span class=\"fl-inline\">|\\phi_1|^2+|\\phi_2|^2</span>",
+    "<span class=\"fl-inline\">|\\phi_1\\phi_2|^2</span>",
+    "<span class=\"fl-inline\">|\\phi_1+\\phi_2|^2</span>",
+    "<span class=\"fl-inline\">|\\phi_1|+|\\phi_2|</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 7,
    "prompt": "<p>The one-slit histograms are known, but their sum misses the both-open minima. Which next step introduces exactly the missing phase-sensitive contribution?</p>",
    "choices": [
-    "Renormalize the two measured one-slit histograms and add them with classical route weights, without assigning any relative phase.",
-    "Assign route amplitudes <i>φ<sub>1</sub></i> and <i>φ<sub>2</sub></i>, add them first, and expand <i>|φ<sub>1</sub>+φ<sub>2</sub>|<sup>2</sup></i> to recover the phase cross term.",
-    "Attribute the minima to collisions between simultaneously present electrons and increase the source flux until the dark bands return.",
-    "Insert an arbitrary cosine directly into <i>P<sub>1</sub>+P<sub>2</sub></i> without constructing amplitudes or checking that the resulting probability remains nonnegative."
-   ]
+    "Renormalize the sum of the histograms by a constant.",
+    "Determine the relative phase and include the cross term from the summed amplitude.",
+    "Multiply the two histograms point by point.",
+    "Use the difference of the two one-slit probabilities at every point."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",

@@ -62,32 +62,62 @@ Feynman.add('3-01', 'answers', {
  "MCQ-07": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Superposition gives the total field before any intensity is calculated. Expanding the absolute square produces the interference term. For equal magnitudes <i>A</i> and phase difference <i>δ</i>, the intensity is <i>2A<sup>2</sup>(1+cosδ)=4A<sup>2</sup>cos<sup>2</sup>(δ/2)</i>. At <i>δ=0</i> the fields reinforce; at <i>δ=π</i> they cancel. Energy conservation is global: dark regions are balanced by brighter regions rather than energy being destroyed. In this item, that rule applies to An experiment with waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Equal in-phase contributions give four times either one-slit intensity, while opposite-phase contributions give zero. Averaging uniformly over an uncontrolled relative phase makes the cosine term vanish, recovering <i>I<sub>1</sub>+I<sub>2</sub></i>. Integrating over the full pattern respects the incident power after diffraction geometry is included.</p>"
+  "why": "<p>The sensor responds to the squared magnitude of the total field. In common units let <span class=\"fl-inline\">h_1=1</span> and <span class=\"fl-inline\">h_2=-0.6</span>. The first route alone gives intensity one, while both give <span class=\"fl-inline\">|1-0.6|^2=0.16</span>. Opposing phases reduce the local signal. Energy can still flow into regions of constructive interference.</p>",
+  "other": {
+   "B": "<p>The second route carries a positive intensity <span class=\"fl-inline\">|-0.6|^2=0.36</span> on its own.</p>",
+   "C": "<p>Adding two positive numbers cannot reduce the first one. The fields interfere before the intensity is formed.</p>",
+   "D": "<p>Relative phase can change through path length alone with the same propagation speed.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Superposition gives the total field before any intensity is calculated. Expanding the absolute square produces the interference term. For equal magnitudes <i>A</i> and phase difference <i>δ</i>, the intensity is <i>2A<sup>2</sup>(1+cosδ)=4A<sup>2</sup>cos<sup>2</sup>(δ/2)</i>. At <i>δ=0</i> the fields reinforce; at <i>δ=π</i> they cancel. Energy conservation is global: dark regions are balanced by brighter regions rather than energy being destroyed. In this item, that rule applies to An experiment with waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Equal in-phase contributions give four times either one-slit intensity, while opposite-phase contributions give zero. Averaging uniformly over an uncontrolled relative phase makes the cosine term vanish, recovering <i>I<sub>1</sub>+I<sub>2</sub></i>. Integrating over the full pattern respects the incident power after diffraction geometry is included.</p>"
+  "why": "<p>Choose units in which <span class=\"fl-inline\">I_j=|h_j|^2</span>. Multiply the total field by its conjugate. The mixed products <span class=\"fl-inline\">h_1^*h_2</span> and <span class=\"fl-inline\">h_2^*h_1</span> are conjugate to each other, so their sum is real.</p><span class=\"fl-display\">I_{12}=I_1+I_2+2\\operatorname{Re}(h_1^*h_2).</span><p>For a relative phase of <span class=\"fl-inline\">\\pi/2</span> the cross term vanishes even though the fields are coherent.</p>",
+  "other": {
+   "A": "<p>This sum misses the relative phase and cannot predict coherent cancellation in general.</p>",
+   "B": "<p>Adding magnitudes gives the constructive maximum for every phase.</p>",
+   "C": "<p>Omitting the conjugate makes the term depend on the sum of phases. A common phase shift would then alter the intensity.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Superposition gives the total field before any intensity is calculated. Expanding the absolute square produces the interference term. For equal magnitudes <i>A</i> and phase difference <i>δ</i>, the intensity is <i>2A<sup>2</sup>(1+cosδ)=4A<sup>2</sup>cos<sup>2</sup>(δ/2)</i>. At <i>δ=0</i> the fields reinforce; at <i>δ=π</i> they cancel. Energy conservation is global: dark regions are balanced by brighter regions rather than energy being destroyed. In this item, that rule applies to An experiment with waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Equal in-phase contributions give four times either one-slit intensity, while opposite-phase contributions give zero. Averaging uniformly over an uncontrolled relative phase makes the cosine term vanish, recovering <i>I<sub>1</sub>+I<sub>2</sub></i>. Integrating over the full pattern respects the incident power after diffraction geometry is included.</p>"
+  "why": "<p>Take equal fields of magnitude <span class=\"fl-inline\">H</span>. Adding the two one-route intensities always gives <span class=\"fl-inline\">2H^2</span>. Adding the fields first gives</p><span class=\"fl-display\">|H+He^{i\\delta}|^2=4H^2\\cos^2(\\delta/2).</span><p>The minimum at <span class=\"fl-inline\">\\delta=\\pi</span> is zero, and the maximum at <span class=\"fl-inline\">\\delta=0</span> is <span class=\"fl-inline\">4H^2</span>. The relative phase had been lost during the premature squaring.</p>",
+  "other": {
+   "A": "<p>The product retains no relative phase and has units of intensity squared.</p>",
+   "C": "<p>A common phase cannot reconstruct a missing relative phase. Intensities are real detector readings.</p>",
+   "D": "<p>A single field with an averaged phase still has magnitude <span class=\"fl-inline\">H</span> and cannot give the required zero.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Each arrival contributes one count to one detector bin, so the events are particle-like. Yet the accumulated both-open histogram contains alternating maxima and minima not obtained by adding the one-slit histograms. Assigning amplitudes <i>φ<sub>1</sub></i> and <i>φ<sub>2</sub></i> to the alternatives gives the observed cross term. Sending electrons farther apart rules out ordinary inter-electron collisions as the source of the pattern. The probability law concerns an ensemble of repeated preparations, while the interference occurs in the alternatives contributing to each event. In this item, that rule applies to An experiment with electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing either slit must recover the corresponding one-slit distribution. The both-open probability stays nonnegative and normalized despite its cross term. Reducing source intensity changes the time required to build the histogram, not the normalized fringe locations or visibility when coherence is maintained.</p>"
+  "why": "<p>Separation in time rules out the need for collisions between different electrons in the apparatus. Each electron yields a localized hit. Repeating the preparation samples a screen probability shaped by the coherent alternatives available to each electron. The varying relative phase accounts for the fringes.</p>",
+  "other": {
+   "B": "<p>The preparation explicitly removes the temporal overlap needed for these collisions.</p>",
+   "C": "<p>The full spatial distribution appears after many detections. A single run supplies one recorded position.</p>",
+   "D": "<p>Which alternatives can interfere depends on the route records and coherence, even when the apparatus contains only one electron.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Each arrival contributes one count to one detector bin, so the events are particle-like. Yet the accumulated both-open histogram contains alternating maxima and minima not obtained by adding the one-slit histograms. Assigning amplitudes <i>φ<sub>1</sub></i> and <i>φ<sub>2</sub></i> to the alternatives gives the observed cross term. Sending electrons farther apart rules out ordinary inter-electron collisions as the source of the pattern. The probability law concerns an ensemble of repeated preparations, while the interference occurs in the alternatives contributing to each event. In this item, that rule applies to An experiment with electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing either slit must recover the corresponding one-slit distribution. The both-open probability stays nonnegative and normalized despite its cross term. Reducing source intensity changes the time required to build the histogram, not the normalized fringe locations or visibility when coherence is maintained.</p>"
+  "why": "<p>The alternatives lead to the same screen event with no distinguishing record. Their amplitudes combine before the probability is calculated.</p><span class=\"fl-display\">P_{12}(x)=|\\phi_1(x)+\\phi_2(x)|^2.</span><p>If <span class=\"fl-inline\">\\phi_2=-\\phi_1</span> at one point, both paths separately give nonzero densities there yet the combined density vanishes. The source normalization must be consistent across the two contributions.</p>",
+  "other": {
+   "A": "<p>This applies when the cross term is absent, for example because the routes carry orthogonal records.</p>",
+   "B": "<p>Products join successive stages of one route. These amplitudes describe alternative routes to the same point.</p>",
+   "D": "<p>Taking magnitudes discards the phase, and their sum is not a probability density.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The both-open minima require <i>2Re(φ<sub>1</sub><sup>*</sup>φ<sub>2</sub>)</i>, which is lost if the one-slit probabilities are added before amplitudes. In this item, that rule applies to An experiment with electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing either slit must recover the corresponding one-slit distribution. The both-open probability stays nonnegative and normalized despite its cross term. Reducing source intensity changes the time required to build the histogram, not the normalized fringe locations or visibility when coherence is maintained.</p>"
+  "why": "<p>Consistently normalized one-slit data give <span class=\"fl-inline\">P_j=|\\phi_j|^2</span>. They determine magnitudes but leave the relative phase <span class=\"fl-inline\">\\delta</span> unknown. For unchanged route amplitudes the missing term is</p><span class=\"fl-display\">P_{12}-P_1-P_2=2\\sqrt{P_1P_2}\\cos\\delta.</span><p>A phase model or an additional interference measurement is needed to predict it at each point.</p>",
+  "other": {
+   "A": "<p>A constant multiplier cannot create alternating maxima and minima from a smooth sum.</p>",
+   "C": "<p>A product of probabilities cannot distinguish constructive and destructive phases at fixed magnitudes.</p>",
+   "D": "<p>A simple difference can be negative. It also vanishes at equal one-slit probabilities even when the phases reinforce.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "C",
