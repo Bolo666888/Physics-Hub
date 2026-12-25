@@ -77,7 +77,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Small ions, aerosol attachment, and mobility"
    },
    {
-    "body": "<p><b>Problem.</b> At fixed current density conductivity falls by factor <i>5</i>. What happens to field?</p><p><b>Solution.</b> Ohm's law gives a fivefold field increase.</p><p><b>Interpretation and check.</b> This explains strong local gradient variability in polluted or dusty air.</p>",
+    "body": "<p><b>Problem.</b> Air conductivity drops by a factor of five when ions attach to aerosols. What happens to the field if the vertical current density is held fixed?</p><p><b>Solution.</b> In a steady column with no lateral current loss the same current crosses each horizontal layer. Write <span class=\"fl-inline\">J=\\kappa_1E_1=\\kappa_2E_2</span>. If <span class=\"fl-inline\">\\kappa_2=\\kappa_1/5</span>, then</p><span class=\"fl-display\">E_2=\\frac{\\kappa_1}{\\kappa_2}E_1=5E_1.</span><p>A layer initially at <span class=\"fl-inline\">100\\,\\mathrm{V/m}</span> would require <span class=\"fl-inline\">500\\,\\mathrm{V/m}</span> to carry the same current. This mechanism can increase the local potential gradient in dusty air. If the field were held fixed instead, the current would fall fivefold.</p>",
     "heading": "Worked Example 6 - Aerosol effect",
     "kind": "example"
    },
@@ -90,7 +90,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "From tiny current density to global power"
    },
    {
-    "body": "<p><b>Problem.</b> Use <i>V=4.0×10<sup>5</sup> V</i> and <i>I=1.8×10<sup>3</sup> A</i>.</p><p><b>Solution.</b> <i>P=VI=7.2×10<sup>8</sup> W</i>, or <i>720 MW</i>.</p><p><b>Interpretation and check.</b> Global power coexists with tiny locally collectible current density.</p>",
+    "body": "<p><b>Problem.</b> A model of the global atmospheric circuit uses a potential difference of <span class=\"fl-inline\">4.0\\times10^5\\,\\mathrm V</span> and a total current of <span class=\"fl-inline\">1.8\\times10^3\\,\\mathrm A</span>. Estimate the electrical power.</p><p><b>Solution.</b> Every coulomb traversing the potential difference transfers <span class=\"fl-inline\">4.0\\times10^5\\,\\mathrm J</span>. The current gives the number of coulombs transferred per second, so</p><span class=\"fl-display\">P=VI=7.2\\times10^8\\,\\mathrm W=720\\,\\mathrm{MW}.</span><p>This estimate refers to the whole circuit. The return current spreads over an enormous area. For example, at <span class=\"fl-inline\">2.0\\,\\mathrm{pA/m^2}</span> a square metre carries just two trillionths of an ampere even while the global total reaches thousands of amperes.</p>",
     "heading": "Worked Example 7 - Global power",
     "kind": "example"
    },
@@ -115,7 +115,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "The global electric circuit"
    },
    {
-    "body": "<p><b>Problem.</b> A storm rebuilds <i>20 C</i> in <i>5 s</i>. Estimate current.</p><p><b>Solution.</b> <i>I~Δ Q/Δ t=4 A</i>.</p><p><b>Interpretation and check.</b> A viable charge-separation model must sustain amperes, not merely a detectable charge.</p>",
+    "body": "<p><b>Problem.</b> A storm rebuilds <span class=\"fl-inline\">20\\,\\mathrm C</span> of separated charge in <span class=\"fl-inline\">5\\,\\mathrm s</span>. Estimate the required mean current.</p><p><b>Solution.</b> Count the change on one charge reservoir. A coulomb moved from one region to another increases the magnitude of the charge on each region, but it crosses the separating surface only once.</p><span class=\"fl-display\">I_{\\rm net}=\\frac{\\Delta Q}{\\Delta t}=\\frac{20\\,\\mathrm C}{5\\,\\mathrm s}=4\\,\\mathrm A.</span><p>A candidate separation mechanism must sustain at least this mean rate. Any simultaneous leakage demands an even larger gross separation current. A single observation of separated charge alone would give no rate.</p>",
     "heading": "Worked Example 10 - Storm current",
     "kind": "example"
    },
@@ -144,7 +144,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Dry adiabatic stability"
    },
    {
-    "body": "<p><b>Problem.</b> Environment cools <i>6 K km<sup>−1</sup></i>; a dry parcel cools <i>9.8 K km<sup>−1</sup></i>. Is a lifted parcel buoyant?</p><p><b>Solution.</b> It becomes colder than its environment and tends to sink, so the layer is dry stable.</p><p><b>Interpretation and check.</b> Compare parcel and environment at the same new altitude.</p>",
+    "body": "<p><b>Problem.</b> The environmental temperature decreases by <span class=\"fl-inline\">6\\,\\mathrm{K/km}</span> while a lifted dry parcel cools at <span class=\"fl-inline\">9.8\\,\\mathrm{K/km}</span>. If they start at the same temperature, is the layer stable to a small upward displacement?</p><p><b>Solution.</b> Compare temperatures at the same new height. After a lift of <span class=\"fl-inline\">1\\,\\mathrm{km}</span> the parcel has cooled by <span class=\"fl-inline\">9.8\\,\\mathrm K</span> while the surrounding air there is <span class=\"fl-inline\">6\\,\\mathrm K</span> cooler than at the starting level.</p><span class=\"fl-display\">T_{\\rm parcel}-T_{\\rm env}=(-9.8+6.0)\\,\\mathrm K=-3.8\\,\\mathrm K.</span><p>At the same pressure and composition the cooler parcel is denser. The buoyancy force tends to return it downward, so this is a stable dry layer. The same sign holds for a smaller lift while the stated lapse rates apply.</p>",
     "heading": "Worked Example 8 - Dry stability",
     "kind": "example"
    },
@@ -157,7 +157,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Entrainment corrects the isolated-parcel picture"
    },
    {
-    "body": "<p><b>Problem.</b> A cloud property is <i>20</i> units, environment <i>10</i>, and entrained fraction <i>0.30</i>. Find mixture.</p><p><b>Solution.</b> <i>(0.70)(20)+(0.30)(10)=17</i> units.</p><p><b>Interpretation and check.</b> Mixing pulls the updraft toward environmental conditions.</p>",
+    "body": "<p><b>Problem.</b> A cloud parcel carries 20 units of a conserved property per unit mass and the surrounding air carries 10. After entrainment, environmental air accounts for <span class=\"fl-inline\">30\\%</span> of the final mass. Find the mixed value.</p><p><b>Solution.</b> Take one unit of final mass. Of this, <span class=\"fl-inline\">0.70</span> came from the cloud and <span class=\"fl-inline\">0.30</span> from outside. Add the respective amounts of the property and divide by the unit mass.</p><span class=\"fl-display\">X_{\\rm mix}=0.70(20)+0.30(10)=17.</span><p>The value has moved three units toward the environment, exactly <span class=\"fl-inline\">30\\%</span> of the original ten-unit contrast. This weighted average assumes no creation or loss of the property while the air mixes.</p>",
     "heading": "Worked Example 9 - Entrainment mix",
     "kind": "example"
    },
