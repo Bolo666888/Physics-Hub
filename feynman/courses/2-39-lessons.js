@@ -212,7 +212,7 @@ Feynman.add('2-39', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For an axial nearest-neighbor bond, only the normal strain along the bond changes length to first order. Diagonal bonds mix normal and shear components. Expanding all quadratic bond energies and collecting coefficients of <i>e<sub>ij</sub>e<sub>kl</sub></i> identifies <i>C<sub>ijkl</sub></i>. Cubic symmetry groups equivalent bonds and leaves three independent stiffnesses. A restricted central-force model can impose an additional Cauchy relation such as <i>C<sub>12</sub>=C<sub>44</sub></i> under its precise assumptions; real crystals need not obey it because angular, electronic, many-body, and longer-range forces contribute.</p>",
+    "body": "<p>For an axial nearest-neighbor bond, only the normal strain along the bond changes length to first order. Diagonal bonds mix normal and shear components. Expanding all quadratic bond energies and collecting coefficients of <i>e<sub>ij</sub>e<sub>kl</sub></i> identifies <i>C<sub>ijkl</sub></i>. Cubic symmetry groups equivalent bonds and leaves three independent stiffnesses. For unstressed central springs following the imposed strain without internal relaxation, each bond contributes a term proportional to <span class=\"fl-inline\">R_iR_jR_kR_l/|\\mathbf R|^2</span>. Interchanging <span class=\"fl-inline\">j</span> and <span class=\"fl-inline\">k</span> leaves the product unchanged and gives <span class=\"fl-inline\">C_{1122}=C_{1212}</span>, or <span class=\"fl-inline\">C_{12}=C_{44}</span>. Adding more distant springs of the same kind preserves this Cauchy relation. Angular or many-body forces and internal relaxation can break it.</p>",
     "heading": "Derivation"
    },
    {
