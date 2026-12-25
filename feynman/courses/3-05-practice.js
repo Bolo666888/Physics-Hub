@@ -189,7 +189,8 @@ Feynman.add('3-05', 'practice', {
     "Only the eigenvalues of one Hermitian observable, repeated three times in each row.",
     "The spatial coordinates of three magnets, with no information about state transformation.",
     "The amplitudes for apparatus <i>A</i> to map every base-state input <i>i</i> to every output <i>j</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
@@ -200,7 +201,8 @@ Feynman.add('3-05', 'practice', {
     "<i>BA</i>.",
     "<i>A+B</i>, treating successive devices as alternative routes.",
     "<i>|B|<sup>2</sup>|A|<sup>2</sup></i>, converting each device to probabilities first."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
@@ -211,18 +213,20 @@ Feynman.add('3-05', 'practice', {
     "<i>c'<sub>j</sub>=c<sub>j</sub></i> for every pair of analyzer orientations.",
     "<i>c'<sub>j</sub>=Σ<sub>i</sub>U<sub>ji</sub>c<sub>i</sub></i>.",
     "<i>c'<sub>j</sub>=Σ<sub>i</sub>U<sub>ij</sub>c<sub>i</sub></i> without checking the row-column convention."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>At <i>α=π/2</i>, which ordered row is correct for the <i>+T</i> outputs from inputs <i>+S,0S,-S</i>?</p>",
+   "prompt": "<p>In the chapter's real <span class=\"fl-inline\">y</span>-rotation convention at <span class=\"fl-inline\">\\alpha=\\pi/2</span>, which row gives the <span class=\"fl-inline\">+T</span> amplitudes for inputs <span class=\"fl-inline\">+S,0S,-S</span> in that order?</p>",
    "choices": [
     "<i>(1/2, -1/√(2), 1/2)</i>, using the sign of the <i>0T</i> row.",
     "<i>(1/2, 1/√(2), 1/2)</i>.",
     "<i>(1/√(2), 0, -1/√(2))</i>, which has the wrong endpoint magnitudes.",
     "<i>(1/4, 1/2, 1/4)</i>, substituting probabilities for amplitudes."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-20",
@@ -233,7 +237,8 @@ Feynman.add('3-05', 'practice', {
     "It multiplies every component by the same <i>e<sup>iβ</sup></i> global phase.",
     "It multiplies them by <i>e<sup>+iβ</sup>,1,e<sup>−iβ</sup></i>, respectively.",
     "It changes their magnitudes to <i>cos<sup>2</sup>β,sin<sup>2</sup>β,cos<sup>2</sup>β</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-21",
@@ -479,7 +484,8 @@ Feynman.add('3-05', 'practice', {
     "<i>Σ<sub>i,j</sub></i>⟨<i>χ|j</i>⟩ <i>A<sub>ji</sub></i>⟨ <i>i|φ</i>⟩.",
     "<i>Σ<sub>i,j</sub>|A<sub>ji</sub>|<sup>2</sup></i>, adding every matrix-entry probability.",
     "⟨<i>χ|φ</i>⟩<i>+Σ<sub>i,j</sub>A<sub>ji</sub></i>, adding unrelated amplitudes."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
@@ -490,7 +496,8 @@ Feynman.add('3-05', 'practice', {
     "One order violates probability conservation while the other always preserves it.",
     "Reversing their physical order can change the prepared state and the final counts.",
     "The two matrices cannot be represented in the same three-state basis."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
@@ -501,7 +508,8 @@ Feynman.add('3-05', 'practice', {
     "Every entry has magnitude one, so all nine probabilities equal one.",
     "It is diagonal for every relative analyzer orientation.",
     "It preserves only the sum of component amplitudes, not squared norm."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
@@ -512,18 +520,20 @@ Feynman.add('3-05', 'practice', {
     "Add all nine entries and demand that the sum equal one.",
     "Square every entry and demand that each individual entry equal one.",
     "Ignore signs and check only the first column's three probabilities."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Why can a direct <i>S</i>-basis analyzer show unchanged populations even though the state has changed?</p>",
+   "prompt": "<p>A device multiplies the <span class=\"fl-inline\">S</span> components of a superposition by different phases. Why can a direct <span class=\"fl-inline\">S</span> analyzer show the same populations even when the new ket represents a different physical state?</p>",
    "choices": [
     "The state has not changed in any physically meaningful experiment.",
     "The diagonal phases preserve component magnitudes but alter relative phases visible after basis mixing.",
     "The analyzer secretly averages the three populations to one third.",
     "Relative phase can never affect a later measurement probability."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",

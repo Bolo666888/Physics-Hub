@@ -152,7 +152,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 9,
-  "why": "<p>A three-state apparatus is specified by one complex transition amplitude for each input-output pair.</p>",
+  "why": "<p>Feed <span class=\"fl-inline\">|i\\rangle</span> into the apparatus. Its output in the chosen basis is</p><span class=\"fl-display\">A|i\\rangle=\\sum_j|j\\rangle A_{ji}.</span><p>The <span class=\"fl-inline\">i</span>th column contains three complex output amplitudes. Repeating for all three input states gives the nine entries needed to propagate any coherent superposition by linearity.</p>",
   "other": {
    "A": "<p>The matrix concerns one system's alternatives.</p>",
    "B": "<p>A general apparatus matrix need not be diagonal or Hermitian.</p>",
@@ -162,7 +162,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The input column is acted on by <i>A</i> first, then by <i>B</i>, so the composite is <i>BA</i>.</p>",
+  "why": "<p>For input column <span class=\"fl-inline\">c</span>, the first output is <span class=\"fl-inline\">Ac</span>. Feeding it to the second apparatus gives <span class=\"fl-inline\">B(Ac)=(BA)c</span>. In components,</p><span class=\"fl-display\">(BA)_{ji}=\\sum_k B_{jk}A_{ki}.</span><p>Here the intermediate index <span class=\"fl-inline\">k</span> labels the output of <span class=\"fl-inline\">A</span> and the input of <span class=\"fl-inline\">B</span>. Its contributions add coherently.</p>",
   "other": {
    "A": "<p>Matrix action is read from right to left.</p>",
    "C": "<p>Successive transformations multiply.</p>",
@@ -172,7 +172,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Insert the <i>S</i>-basis completeness relation into ⟨ <i>jT|ψ</i>⟩.</p>",
+  "why": "<p>Expand the physical ket as <span class=\"fl-inline\">|\\psi\\rangle=\\sum_i |iS\\rangle c_i</span>. Taking its overlap with the new basis state gives</p><span class=\"fl-display\">c'_j=\\langle jT|\\psi\\rangle</span><span class=\"fl-display\">=\\sum_i\\langle jT|iS\\rangle c_i=\\sum_i U_{ji}c_i.</span><p>The chosen definition puts the new output label on the row. The physical state is unchanged by expressing it in different coordinates.</p>",
   "other": {
    "A": "<p>A coherent component transformation uses amplitudes.</p>",
    "B": "<p>Coordinates generally change with basis.</p>",
@@ -182,7 +182,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The signed <i>y</i>-rotation matrix has first row <i>(a,b,q)</i>, with <i>a=q=1/2</i> and <i>b=1/√(2)</i>.</p>",
+  "why": "<p>The lesson's first row is <span class=\"fl-inline\">(\\cos^2(\\alpha/2),\\sin\\alpha/\\sqrt2,\\sin^2(\\alpha/2))</span>. At <span class=\"fl-inline\">\\alpha=\\pi/2</span> it reduces to</p><span class=\"fl-display\">\\left(\\frac12,\\frac1{\\sqrt2},\\frac12\\right).</span><p>The middle sign is positive. Interchanging the input and output roles would read the first column, which has the opposite middle sign.</p>",
   "other": {
    "A": "<p>The negative sign belongs to a different row entry.</p>",
    "C": "<p>Those entries do not match the spin-one rotation table.</p>",
@@ -192,7 +192,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The specified <i>z</i>-rotation transformation is diagonal with opposite phases on the outer components.</p>",
+  "why": "<p>The question rotates the analyzer axes. In this passive convention the component with projection <span class=\"fl-inline\">m</span> acquires <span class=\"fl-inline\">e^{im\\beta}</span>. For <span class=\"fl-inline\">m=+1,0,-1</span> the column becomes</p><span class=\"fl-display\">\\begin{pmatrix}e^{i\\beta}c_+\\\\c_0\\\\e^{-i\\beta}c_-\\end{pmatrix}.</span><p>Each magnitude stays fixed. An active rotation of the state through the same angle uses the inverse phases.</p>",
   "other": {
    "A": "<p>A <i>z</i>-rotation is not the stated cyclic permutation.</p>",
    "B": "<p>The outer phases are opposite, not common.</p>",
@@ -402,7 +402,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Insert a complete basis before and after the apparatus and sum every indistinguishable chain.</p>",
+  "why": "<p>Insert the identity to the left and to the right of <span class=\"fl-inline\">A</span>. First resolve the prepared ket and then project each output on the test state,</p><span class=\"fl-display\">\\langle\\chi|A|\\phi\\rangle</span><span class=\"fl-display\">=\\sum_{i,j}\\langle\\chi|j\\rangle A_{ji}\\langle i|\\phi\\rangle.</span><p>Each term is one connected route from the input through the apparatus to the final test. Sum the products before computing a probability.</p>",
   "other": {
    "A": "<p>That gives only input normalization.</p>",
    "C": "<p>Matrix-entry probabilities do not compose coherently.</p>",
@@ -412,7 +412,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Noncommutativity encodes order-dependent apparatus action on the same input.</p>",
+  "why": "<p>Consider projectors <span class=\"fl-inline\">A</span> onto <span class=\"fl-inline\">|0\\rangle</span> and <span class=\"fl-inline\">B</span> onto <span class=\"fl-inline\">(|0\\rangle+|1\\rangle)/\\sqrt2</span>. Starting with <span class=\"fl-inline\">|0\\rangle</span>, passing <span class=\"fl-inline\">A</span> first costs no intensity, then <span class=\"fl-inline\">B</span> passes half. In reverse order the fraction is <span class=\"fl-inline\">(1/2)(1/2)=1/4</span>. This illustrates the effect of filter order. Some inputs or measurements can still give equal counts.</p>",
   "other": {
    "A": "<p>Determinants are not the relevant operational claim.</p>",
    "B": "<p>Either order can be physical.</p>",
@@ -422,7 +422,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Orthonormal completeness makes the inverse equal the conjugate transpose.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">U_{ji}=\\langle jT|iS\\rangle</span> and sum the overlaps of columns <span class=\"fl-inline\">a,b</span>,</p><span class=\"fl-display\">(U^\\dagger U)_{ab}</span><span class=\"fl-display\">=\\sum_j\\langle aS|jT\\rangle\\langle jT|bS\\rangle</span><span class=\"fl-display\">=\\langle aS|bS\\rangle=\\delta_{ab}.</span><p>Completeness in the other basis gives <span class=\"fl-inline\">UU^\\dagger=I</span> as well. The transformation therefore preserves both norms and inner products.</p>",
   "other": {
    "B": "<p>Most entries need not have unit magnitude.</p>",
    "C": "<p>A rotated basis is generally nondiagonal.</p>",
@@ -432,7 +432,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-44": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Wrong signs often preserve individual magnitudes but destroy orthogonality.</p>",
+  "why": "<p>For instance, the first and last columns of the right-angle rotation have inner product</p><span class=\"fl-display\">\\tfrac14-\\tfrac12+\\tfrac14=0.</span><p>An incorrect sign in one middle entry can change this sum to one while leaving every individual outcome probability unchanged. A consistent phase on a whole row or column preserves orthogonality.</p>",
   "other": {
    "B": "<p>No fixed sum of all entries is required.</p>",
    "C": "<p>Individual entries are generally smaller than one.</p>",
@@ -442,7 +442,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 21,
-  "why": "<p>A later nondiagonal transformation converts relative phase into population differences.</p>",
+  "why": "<p>Take <span class=\"fl-inline\">(|{+}S\\rangle+|{-}S\\rangle)/\\sqrt2</span> and reverse the sign of its second component. Both states have <span class=\"fl-inline\">S</span> populations <span class=\"fl-inline\">(1/2,0,1/2)</span>. Yet their inner product is <span class=\"fl-inline\">(1-1)/2=0</span>. A coherent projection onto the initial superposition accepts it with certainty and rejects the phase-shifted state.</p>",
   "other": {
    "A": "<p>Other analyzers can reveal the evolution.</p>",
    "C": "<p>No averaging is implied.</p>",
