@@ -39,6 +39,12 @@ Feynman.add('1-51', 'lessons', [
     "body": "<p>The derivation assumed a single wave speed independent of amplitude, direction, and frequency. Real sound speed changes with temperature, and a strong compression heats the gas. A strong front therefore propagates differently from a weak acoustic wave. Water waves are dispersive, so each wavelength has a different phase speed and a moving boat does not simply trail one Mach cone. These limitations are not failures of the envelope idea; they identify the additional physics needed in later sections.</p>",
     "heading": "What the simple cone leaves out",
     "major": true
+   },
+   {
+    "heading": "Self-check · One speed ratio, two angles",
+    "kind": "check",
+    "body": "<p>A supersonic source has <span class=\"fl-inline\">v_s/c_w=2</span>. In a separate transparent medium a charged particle has <span class=\"fl-inline\">\\beta n=2</span>. Why is one quoted angle <span class=\"fl-inline\">30^\\circ</span> and the other <span class=\"fl-inline\">60^\\circ</span>?</p>",
+    "answer": "<p>The Mach angle is the inclination of the wavefront to the backward track. Its sine is <span class=\"fl-inline\">c_w/v_s=1/2</span>, so the half-angle is <span class=\"fl-inline\">30^\\circ</span>. In an ideal isotropic dielectric the Cherenkov angle is measured from the forward track to the wave normal. Its cosine is <span class=\"fl-inline\">1/(\\beta n)=1/2</span>, giving <span class=\"fl-inline\">60^\\circ</span>. A tangent and the radius at the point of contact are perpendicular, so the two acute angles are complementary.</p>"
    }
   ]
  },
@@ -169,9 +175,15 @@ Feynman.add('1-51', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Convert periods <i>54.7 min</i> and <i>53.1 min</i> to frequencies in millihertz and find their separation.</p><p><b>Calculation.</b> Using <i>f=1/T</i>,</p><span class=\"fl-display\">f_1=\\frac1{54.7(60)}\\ \\mathrm{Hz}=0.3047\\ \\mathrm{mHz},\\quad  f_2=\\frac1{53.1(60)}\\ \\mathrm{Hz}=0.3139\\ \\mathrm{mHz}</span><p>Thus</p><span class=\"fl-display\">\\Delta f=0.0092\\ \\mathrm{mHz}</span><p><b>Interpretation.</b> Resolving such a small separation requires a long, stable time record because frequency resolution is of order the inverse observation time.</p>",
+    "body": "<p><b>Problem.</b> Convert periods <i>54.7 min</i> and <i>53.1 min</i> to frequencies in millihertz and find their separation.</p><p><b>Calculation.</b> One minute is <span class=\"fl-inline\">60\\,\\mathrm s</span>. Take the reciprocal of each period in seconds and multiply by <span class=\"fl-inline\">1000</span> to convert from hertz to millihertz.</p><span class=\"fl-display\">f_1=\\frac1{54.7(60)}\\ \\mathrm{Hz}=0.3047\\ \\mathrm{mHz},\\quad  f_2=\\frac1{53.1(60)}\\ \\mathrm{Hz}=0.3139\\ \\mathrm{mHz}</span><p>Subtract the lower frequency from the higher one,</p><span class=\"fl-display\">\\Delta f=0.0092\\ \\mathrm{mHz}</span><p><b>Interpretation.</b> A finite record of duration <span class=\"fl-inline\">T_{\\rm obs}</span> has a characteristic Fourier resolution of <span class=\"fl-inline\">1/T_{\\rm obs}</span>. With the unrounded frequencies the duration needed for one cycle of relative phase slip is</p><span class=\"fl-display\">T_{\\rm obs}\\sim\\frac{1}{9.18\\times10^{-6}\\,\\mathrm{Hz}}</span><span class=\"fl-display\">\\simeq1.09\\times10^5\\,\\mathrm s\\simeq30.3\\,\\mathrm h.</span><p>This is a resolution estimate. Noise, damping and the choice of time window may require a longer record.</p>",
     "heading": "Worked Example 9 - Period resolution",
     "kind": "example"
+   },
+   {
+    "heading": "Self-check · More samples or more time?",
+    "kind": "check",
+    "body": "<p>You have 12 hours of seismic data sampled once per second. Will doubling the sample rate or extending the record to 48 hours better resolve the two modes separated by <span class=\"fl-inline\">0.0092\\,\\mathrm{mHz}</span>?</p>",
+    "answer": "<p>Extend the record. With 12 hours, the spacing of Fourier bins is <span class=\"fl-inline\">1/43200\\,\\mathrm{Hz}\\simeq0.0231\\,\\mathrm{mHz}</span>. At 48 hours it decreases to <span class=\"fl-inline\">0.00579\\,\\mathrm{mHz}</span>, smaller than the separation. Sampling twice as fast raises the highest frequency accessible without aliasing but leaves the spacing <span class=\"fl-inline\">1/T_{\\rm obs}</span> unchanged. Both modes are already far below the original Nyquist frequency of <span class=\"fl-inline\">0.5\\,\\mathrm{Hz}</span>.</p>"
    }
   ]
  },
