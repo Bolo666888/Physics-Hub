@@ -113,12 +113,12 @@ Feynman.add('1-41', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For a mode with ℏ<i>ω/kT=2.00</i>, adjacent level populations satisfy</p><span class=\"fl-display\">\\frac{p_{n+1}}{p_n}=e^{-2}=0.1353</span><p>The mean excitation energy is</p><span class=\"fl-display\">\\langle E\\rangle=\\frac{\\hbar \\omega }{e^2-1}=0.1565\\hbar \\omega =0.313\\,kT</span><p>Classical equipartition would assign <i>kT</i>, so the mode is substantially frozen out.</p>",
+    "body": "<p><b>Problem.</b> A mode has <span class=\"fl-inline\">\\hbar\\omega/(kT)=2.00</span>. Find the ratio of neighboring populations and the mean energy above the ground state. How close is the mode to classical equipartition?</p><p><b>Solution.</b> The levels are equally spaced, so dividing successive Boltzmann weights cancels their common normalization and retains just the energy gap.</p><span class=\"fl-display\">\\frac{p_{n+1}}{p_n}=e^{-2}=0.1353</span><p>There are many possible excitations. Summing their weights gives a mean occupation <span class=\"fl-inline\">x/(1-x)</span> with <span class=\"fl-inline\">x=e^{-2}</span>. Multiply by the energy per quantum,</p><span class=\"fl-display\">\\langle E\\rangle=\\frac{\\hbar \\omega }{e^2-1}=0.1565\\hbar \\omega =0.313\\,kT</span><p>Only about 31 percent of the classical <span class=\"fl-inline\">kT</span> is stored as thermal energy. The mean occupation exceeds the adjacent-level ratio because some systems carry more than one quantum.</p>",
     "heading": "Worked Example 5 -- Occupation ratio",
     "kind": "example"
    },
    {
-    "body": "<p>Define <i>y=</i>ℏ<i>ω/kT</i>. For <i>y&lt;&lt;1</i>, <i>e<sup>y</sup>-1≈ y</i>, giving</p><span class=\"fl-display\">\\langle E\\rangle\\approx \\frac{\\hbar \\omega }y=kT</span><p>Thus quantization does not discard classical physics; it contains it as the low-frequency or high-temperature limit. For <i>y&gt;&gt;1</i>,</p><span class=\"fl-display\">\\langle E\\rangle\\approx \\hbar \\omega  e^{-y}</span><p>so high-frequency excitations are exponentially rare. The crossover is controlled by the dimensionless ratio ℏ<i>ω/kT</i>, not by frequency or temperature separately.</p>",
+    "body": "<p>Use the ratio <span class=\"fl-inline\">y=\\hbar\\omega/(kT)</span> to compare the cost of one excitation with the thermal energy. At <span class=\"fl-inline\">y\\ll1</span>, expand <span class=\"fl-inline\">e^y-1=y+y^2/2+\\cdots</span>. Retaining the first term gives</p><span class=\"fl-display\">\\langle E\\rangle\\approx \\frac{\\hbar \\omega }y=kT</span><p>The small spacing allows many excited levels to contribute. At the other extreme, <span class=\"fl-inline\">y\\gg1</span>, the term one is negligible compared with <span class=\"fl-inline\">e^y</span>, so</p><span class=\"fl-display\">\\langle E\\rangle\\approx \\hbar \\omega  e^{-y}</span><p>This is the energy of one quantum times the approximate probability of that first excitation. Reaching a second level above the ground state costs another factor <span class=\"fl-inline\">e^{-y}</span>.</p>",
     "heading": "Classical and quantum limits",
     "major": true
    },
@@ -126,15 +126,15 @@ Feynman.add('1-41', 'lessons', [
     "body": "<p>If temperature doubles while frequency also doubles, does the degree of quantum freeze-out change?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> No. The ratio ℏ<i>ω/kT</i> stays constant, so adjacent population ratios and the mean energy measured in units of ℏ<i>ω</i> stay the same.</p>"
+    "answer": "<p>No. The ratio <span class=\"fl-inline\">\\hbar\\omega/(kT)</span> is unchanged. All the normalized populations remain the same, as does the mean number of quanta. Each quantum carries twice the energy, so the mean excitation energy in joules doubles.</p>"
    },
    {
-    "body": "<p>Replace the classical energy per cavity mode <i>kT</i> by the quantized mean excitation energy. In the chapter's convention,</p><span class=\"fl-display\">I(\\omega )=\\frac{\\hbar \\omega ^3}{\\pi^2c^2(e^{\\hbar \\omega /kT}-1)}</span><p>At low frequency it reduces to the Rayleigh-Jeans expression because the denominator contributes ℏ<i>ω/kT</i>. At high frequency the exponential dominates the polynomial <i>ω<sup>3</sup></i>, so the spectrum falls and has finite total energy. The distribution has a peak whose location scales linearly with temperature when expressed in frequency; the wavelength peak obeys a different numerical displacement constant because spectral density changes under a change of variable.</p>",
+    "body": "<p>The mode count in the Rayleigh–Jeans spectrum is unchanged. Multiply it by the thermal oscillator energy in place of <span class=\"fl-inline\">kT</span> to obtain Planck’s law in the lecture’s convention,</p><span class=\"fl-display\">I(\\omega )=\\frac{\\hbar \\omega ^3}{\\pi^2c^2(e^{\\hbar \\omega /kT}-1)}</span><p>At low frequency the denominator contributes a factor <span class=\"fl-inline\">\\hbar\\omega/(kT)</span> and restores the classical <span class=\"fl-inline\">\\omega^2</span> dependence. At high frequency the exponential suppresses the cubic numerator, making the integrated intensity finite.</p><p><b>Rescaling temperature.</b> Substitute <span class=\"fl-inline\">y=\\hbar\\omega/(kT)</span>. The spectrum per angular frequency is proportional to <span class=\"fl-inline\">T^3 y^3/(e^y-1)</span>. Its peak therefore occurs at a fixed value of <span class=\"fl-inline\">y</span>, which means <span class=\"fl-inline\">\\omega_{\\rm peak}</span> scales with <span class=\"fl-inline\">T</span>. In the integrated spectrum the interval <span class=\"fl-inline\">d\\omega=(kT/\\hbar)\\,dy</span> supplies one more power of temperature,</p><span class=\"fl-display\">\\int_0^\\infty I(\\omega)\\,d\\omega\\ \\propto\\ T^4.</span><p>A wavelength plot has different bin widths. Multiplication by <span class=\"fl-inline\">|d\\omega/d\\lambda|=2\\pi c/\\lambda^2</span> changes the location of the peak in that plot.</p>",
     "heading": "Planck spectrum",
     "major": true
    },
    {
-    "body": "<p>Let <i>y=0.10</i>. The exact mean energy relative to <i>kT</i> is</p><span class=\"fl-display\">\\frac{\\langle E\\rangle}{kT}=\\frac y{e^y-1}=0.9508</span><p>Classical equipartition is high by about <i>5.2%</i>. At <i>y=1</i>, the ratio is <i>1/(e-1)=0.582</i>, so the classical approximation is no longer accurate.</p>",
+    "body": "<p><b>Problem.</b> At <span class=\"fl-inline\">y=\\hbar\\omega/(kT)=0.10</span>, how large is the classical overestimate as a percentage of the quantum mean? Compare with <span class=\"fl-inline\">y=1</span>.</p><p><b>Solution.</b> Divide the mean thermal excitation energy by <span class=\"fl-inline\">kT</span>. The dimensionless ratio is</p><span class=\"fl-display\">\\frac{\\langle E\\rangle}{kT}=\\frac y{e^y-1}=0.9508</span><p>Use the quantum mean as the reference for the fractional error. Keeping the unrounded ratio <span class=\"fl-inline\">r=y/(e^y-1)</span> gives</p><span class=\"fl-display\">\\frac{kT-\\langle E\\rangle}{\\langle E\\rangle}=\\frac1r-1\\simeq5.17\\%.</span><p>At <span class=\"fl-inline\">y=1</span> the ratio falls to <span class=\"fl-inline\">1/(e-1)\\simeq0.582</span>. The classical overestimate then rises to about 72 percent of the quantum value.</p>",
     "heading": "Worked Example 6 -- Classical-limit error",
     "kind": "example"
    },
@@ -147,6 +147,12 @@ Feynman.add('1-41', 'lessons', [
     "body": "<p>Planck's law does not forbid high-frequency modes. It makes their thermal occupation exponentially unlikely. A sufficiently energetic nonthermal process can still create high-frequency photons. The cutoff is a statistical suppression, not a hard wall in frequency.</p>",
     "heading": "Misconception repair 3 -- Quantization simply imposes a maximum frequency",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · Heating the cavity",
+    "kind": "check",
+    "body": "<p>Double the absolute temperature of a large cavity. For the Planck spectrum per angular frequency, by what factors do the peak frequency, peak intensity and integrated intensity change?</p>",
+    "answer": "<p>The horizontal scale doubles because the peak is at a fixed <span class=\"fl-inline\">\\hbar\\omega/(kT)</span>. At corresponding frequencies the intensity scales as <span class=\"fl-inline\">T^3</span>, so the peak height grows by eight. The extra factor of two from the frequency interval raises the integrated intensity by sixteen.</p>"
    }
   ]
  },
