@@ -302,52 +302,102 @@ Feynman.add('1-40', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Three translation plus two rotational kinetic terms yield <i>f=5</i>. The decisive check is: rotation about the molecular axis is neglected for point nuclei.</p>"
+  "why": "<p>A rigid linear molecule can translate along three axes and rotate about two axes perpendicular to the bond. For two point nuclei the moment of inertia about the bond itself is zero. Thus <span class=\"fl-inline\">f=3+2=5</span>.</p>",
+  "other": {
+   "B": "<p>Three counts only translation. The two active rotations store energy as well.</p>",
+   "C": "<p>Seven would include the kinetic and potential energies of the frozen bond vibration.</p>",
+   "D": "<p>Three independent rotational terms apply to a nonlinear rigid molecule with three nonzero principal moments of inertia.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Using <i>f=5</i> in <i>γ=1+2/f</i> gives <i>1.40</i>. The decisive check is: compute gamma after counting active degrees.</p>"
+  "why": "<p>Three translations and two rotations give <span class=\"fl-inline\">C_V=5R/2</span> per mole. At constant pressure the gas also does expansion work, so <span class=\"fl-inline\">C_P=C_V+R</span> per mole. The ratio becomes</p><span class=\"fl-display\">\\gamma=\\frac{7R/2}{5R/2}=\\frac75=1.40.</span>",
+  "other": {
+   "A": "<p>This counts the three translational terms alone, as for a monatomic gas.</p>",
+   "C": "<p>This counts two additional terms for a fully active vibration.</p>",
+   "D": "<p>From <span class=\"fl-inline\">\\gamma=1+2/f</span> this would imply just two terms, fewer than the translations alone.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 21,
-  "why": "<p>A harmonic mode has momentum-squared and displacement-squared energy, totaling <i>kT</i> classically. The decisive check is: vibration contributes two quadratic terms.</p>"
+  "why": "<p>A harmonic normal coordinate <span class=\"fl-inline\">q</span> with effective mass <span class=\"fl-inline\">\\mu</span> and stiffness <span class=\"fl-inline\">K</span> has energy</p><span class=\"fl-display\">E=\\frac{p_q^2}{2\\mu}+\\frac{Kq^2}{2}.</span><p>Each term averages <span class=\"fl-inline\">kT/2</span> in classical equilibrium. The mode therefore contributes <span class=\"fl-inline\">kT</span> in total.</p>",
+  "other": {
+   "A": "<p>In the classical distribution both displacement and momentum fluctuate at positive temperature.</p>",
+   "B": "<p>Vibration changes the relative positions of atoms. The center of mass can stay at rest throughout the oscillation.</p>",
+   "D": "<p>When the oscillator passes through equilibrium, displacement vanishes and the energy is kinetic.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The single vibration adds two quadratic terms to the rigid molecule's five. The decisive check is: distinguish one mode from one quadratic term.</p>"
+  "why": "<p>A diatomic molecule has one bond-stretching coordinate. Its kinetic and potential energies bring the total to <span class=\"fl-inline\">f=3+2+2=7</span>, giving <span class=\"fl-inline\">C_V=7R/2</span> per mole in the fully classical harmonic model.</p>",
+  "other": {
+   "B": "<p>Five describes the rigid molecule with no energy stored in vibration.</p>",
+   "C": "<p>Three includes only the motion of the center of mass.</p>",
+   "D": "<p>Nine adds two vibrations to the rigid-molecule count. The only internal shape variable of two point nuclei is their separation.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Observed <i>γ</i> varied with temperature and often resembled fewer active modes. The decisive check is: a theorem under classical assumptions conflicted with experiment.</p>"
+  "why": "<p>Classical equipartition predicts <span class=\"fl-inline\">C_V=7R/2</span> per mole of a harmonic diatomic gas with all modes active. A measured <span class=\"fl-inline\">5R/2</span> instead leaves a difference of <span class=\"fl-inline\">R</span> per mole, exactly the contribution expected from the vibration. The measured capacity can rise as the temperature increases.</p>",
+  "other": {
+   "A": "<p>Three translational terms give the familiar monatomic result <span class=\"fl-inline\">3R/2</span> per mole. The puzzle concerned additional internal modes.</p>",
+   "B": "<p>The atoms can rotate about their common center of mass and oscillate in separation.</p>",
+   "C": "<p>The ideal-gas law gives the difference <span class=\"fl-inline\">C_P-C_V</span> per mole as <span class=\"fl-inline\">R</span>. It leaves <span class=\"fl-inline\">C_V</span> itself undetermined.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Excited-state Boltzmann factors become exponentially small when <i>Δ E/(kT)</i> is large. The decisive check is: compare discrete spacing to thermal energy.</p>"
+  "why": "<p>The first excited state at gap <span class=\"fl-inline\">\\Delta E</span> carries a relative weight <span class=\"fl-inline\">e^{-\\Delta E/(kT)}</span>. With <span class=\"fl-inline\">kT\\ll\\Delta E</span> almost all systems stay in the lowest level. Heating slightly then adds very little energy to that mode.</p>",
+  "other": {
+   "A": "<p>A stiff classical oscillator can have small displacements and still have average energy <span class=\"fl-inline\">kT</span>.</p>",
+   "B": "<p>Small gaps compared with the thermal energy allow many higher levels to become populated.</p>",
+   "C": "<p>Closely accessible energies remove the large gap responsible for this suppression.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Quantization fixes energy spacing by the oscillator frequency, independent of temperature. The decisive check is: do not replace spectral spacing with mean thermal energy.</p>"
+  "why": "<p>The harmonic levels satisfy <span class=\"fl-inline\">E_n=(n+\\tfrac12)\\hbar\\omega</span>. Subtract successive energies to find</p><span class=\"fl-display\">E_{n+1}-E_n=\\hbar\\omega=h\\nu.</span><p>The zero-point contribution cancels and the gap stays the same for every <span class=\"fl-inline\">n</span>.</p>",
+  "other": {
+   "B": "<p>Thermal energy controls occupation. It can vary in the same oscillator without changing the gap.</p>",
+   "C": "<p>Dividing an action by a frequency produces energy times time squared.</p>",
+   "D": "<p>Equal spacing means identical nonzero gaps for <span class=\"fl-inline\">\\omega&gt;0</span>, so consecutive levels are distinct.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 24,
-  "why": "<p>Changing temperature barely changes its mean energy while the system stays near the ground state. The decisive check is: heat capacity measures an energy derivative.</p>"
+  "why": "<p>Heat capacity measures <span class=\"fl-inline\">d\\langle E\\rangle/dT</span>. When <span class=\"fl-inline\">x=\\hbar\\omega/(kT)\\gg1</span>, the leading change above the ground energy is only <span class=\"fl-inline\">\\hbar\\omega e^{-x}</span>. Consequently</p><span class=\"fl-display\">C_V\\simeq kx^2e^{-x}\\longrightarrow0.</span>",
+  "other": {
+   "A": "<p>The zero-point term <span class=\"fl-inline\">\\hbar\\omega/2</span> is independent of temperature at fixed frequency.</p>",
+   "C": "<p>Even the oscillator ground state has kinetic energy. A constant mean energy contributes no heat capacity.</p>",
+   "D": "<p>Classical equipartition would predict a fixed capacity <span class=\"fl-inline\">k</span> per oscillator, which disagrees with this limit.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Many levels are populated and the discrete sum approaches a classical continuum result. The decisive check is: quantum theory contains the classical limit.</p>"
+  "why": "<p>For <span class=\"fl-inline\">x=\\hbar\\omega/(kT)\\ll1</span>, the expansion <span class=\"fl-inline\">e^x-1\\simeq x</span> gives the leading thermal energy</p><span class=\"fl-display\">\\frac{\\hbar\\omega}{e^x-1}\\simeq kT.</span><p>The populated levels are then numerous enough for the classical oscillator result to emerge.</p>",
+  "other": {
+   "A": "<p>A large thermal energy relative to the gap makes excited levels easy to reach.</p>",
+   "B": "<p>The classical limit includes both kinetic and potential terms, each contributing <span class=\"fl-inline\">k/2</span> to the capacity.</p>",
+   "C": "<p>The energy can grow without bound while its temperature derivative approaches a constant.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Only quantized spacing grows with frequency and suppresses occupation at low temperature. The decisive check is: changing a classical parameter does not evade equipartition.</p>"
+  "why": "<p>For spring constant <span class=\"fl-inline\">K</span>, classical equilibrium gives <span class=\"fl-inline\">\\langle q^2\\rangle=kT/K</span>. Hence <span class=\"fl-inline\">K\\langle q^2\\rangle/2=kT/2</span> even for a stiff spring. The kinetic term adds another <span class=\"fl-inline\">kT/2</span>. In quantum theory increasing <span class=\"fl-inline\">K</span> raises the gap <span class=\"fl-inline\">\\hbar\\sqrt{K/\\mu}</span> and can suppress excitation.</p>",
+  "other": {
+   "B": "<p>The momentum distribution at fixed mass and temperature is independent of the spring constant.</p>",
+   "C": "<p>The frequency increases as <span class=\"fl-inline\">\\sqrt K</span> at fixed mass. Changing that frequency alone leaves classical equipartition intact.</p>",
+   "D": "<p>The physical constant stays fixed. The oscillator frequency sets the change in quantum energy spacing.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "D",

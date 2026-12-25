@@ -365,99 +365,108 @@ Feynman.add('1-40', 'practice', {
    "page": 12,
    "prompt": "<p>A rigid linear diatomic gas with rotation active and vibration frozen has</p>",
    "choices": [
-    "Five active quadratic degrees for energy counting.",
-    "Three only in all circumstances.",
-    "Seven because vibration is active by assumption.",
-    "Infinitely many at any temperature."
-   ]
+    "Five active quadratic terms.",
+    "Three active quadratic terms.",
+    "Seven active quadratic terms.",
+    "Six active quadratic terms."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>The corresponding rigid-diatomic heat-capacity ratio is</p>",
+   "prompt": "<p>What is <span class=\"fl-inline\">\\gamma=C_P/C_V</span> for an ideal gas of rigid linear diatomic molecules with rotation active and vibration frozen?</p>",
    "choices": [
-    "<i>5/3</i>",
-    "<i>7/5</i>",
-    "<i>9/7</i>",
-    "<i>2</i>"
-   ]
+    "<span class=\"fl-inline\">5/3</span>",
+    "<span class=\"fl-inline\">7/5</span>",
+    "<span class=\"fl-inline\">9/7</span>",
+    "<span class=\"fl-inline\">2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>A classical vibrational normal mode contributes</p>",
+   "prompt": "<p>Which terms does a classical harmonic vibrational normal mode contribute to the energy?</p>",
    "choices": [
     "No energy at any temperature.",
     "Three translational terms.",
     "One kinetic and one potential quadratic term.",
     "Only a potential term with no kinetic partner."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
    "page": 12,
-   "prompt": "<p>If a diatomic vibration were fully classical and active in addition to translation and rotation, <i>f</i> would be</p>",
+   "prompt": "<p>If the diatomic vibration is fully active in addition to translation and rotation, how many independent quadratic energy terms <span class=\"fl-inline\">f</span> contribute?</p>",
    "choices": [
-    "Seven.",
+    "Seven",
     "Five",
     "Three",
     "Nine"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
    "page": 12,
    "prompt": "<p>Why did measured diatomic specific heats trouble classical physics?</p>",
    "choices": [
-    "Monatomic gases never agreed with any theory.",
-    "Molecules had no spectra.",
-    "The ideal-gas pressure law contained no temperature.",
-    "Mechanically allowed modes did not contribute the temperature-independent equipartition energy predicted classically."
-   ]
+    "The classical translational prediction failed for every monatomic gas.",
+    "A diatomic molecule has no internal motions.",
+    "The ideal-gas pressure law fixes all heat capacities.",
+    "Some mechanically allowed modes contributed less heat capacity than classical equipartition predicted."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>Quantum freeze-out occurs when</p>",
+   "prompt": "<p>In an equilibrium oscillator with a fixed level spacing, when does the mode become thermally frozen?</p>",
    "choices": [
-    "Its classical amplitude is exactly one metre.",
-    "Temperature is infinite.",
-    "All levels are continuous.",
-    "A mode's energy spacing is large compared with <i>kT</i>."
-   ]
+    "Its classical mean amplitude is small in laboratory units.",
+    "The level spacing is much smaller than <span class=\"fl-inline\">kT</span>.",
+    "There is a continuum of nearby accessible energies.",
+    "The level spacing is large compared with <span class=\"fl-inline\">kT</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-37",
    "page": 13,
    "prompt": "<p>For a harmonic oscillator, adjacent quantum levels are separated by</p>",
    "choices": [
-    "ℏ<i>ω</i>",
-    "<i>kT</i> by definition",
-    "ℏ<i>/ω</i>",
+    "<span class=\"fl-inline\">\\hbar\\omega</span>",
+    "<span class=\"fl-inline\">kT</span> by definition",
+    "<span class=\"fl-inline\">\\hbar/\\omega</span>",
     "Zero"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p>At <i>kT&lt;&lt;</i>ℏ<i>ω</i>, a harmonic vibrational mode contributes little to heat capacity because</p>",
+   "prompt": "<p>At <span class=\"fl-inline\">kT\\ll\\hbar\\omega</span>, why does a harmonic vibrational mode contribute little to heat capacity?</p>",
    "choices": [
-    "Its ground-state energy is negative infinity.",
+    "Its zero-point energy decreases rapidly on cooling.",
     "Its excited populations are exponentially suppressed.",
-    "The oscillator has no atoms.",
+    "Its kinetic energy vanishes identically.",
     "Classical equipartition becomes more exact."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",
    "page": 13,
-   "prompt": "<p>At high temperature compared with a quantum spacing, the mode tends toward</p>",
+   "prompt": "<p>When <span class=\"fl-inline\">kT\\gg\\hbar\\omega</span>, the heat capacity of a quantum harmonic oscillator approaches</p>",
    "choices": [
-    "Permanent freeze-out.",
-    "Negative probability.",
-    "A single inaccessible state.",
-    "The classical equipartition limit."
-   ]
+    "Zero because of permanent freeze-out.",
+    "<span class=\"fl-inline\">k/2</span> from the kinetic term alone.",
+    "An unbounded value because the spectrum has infinitely many levels.",
+    "<span class=\"fl-inline\">k</span>, the classical equipartition limit."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-40",
@@ -465,10 +474,11 @@ Feynman.add('1-40', 'practice', {
    "prompt": "<p>Why cannot a stiffer classical spring explain vibrational freeze-out?</p>",
    "choices": [
     "Classical equipartition gives the same average mode energy regardless of stiffness.",
-    "Stiffness removes kinetic energy by algebra.",
-    "A stiff spring has no frequency.",
-    "Temperature changes Planck's constant."
-   ]
+    "A large spring constant forces the kinetic term to vanish.",
+    "A stiffer spring has a lower natural frequency at fixed mass.",
+    "Stiffness changes the value of Planck’s constant."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-41",
