@@ -695,25 +695,29 @@ Feynman.add('2-20', 'practice', {
    "id": "FRQ-14",
    "page": 19,
    "title": "Deriving the radial Laplacian",
-   "prompt": "<p><b>(a) (3 points)</b> Let <i>r=√(x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>)</i> and <i>ψ=ψ(r)</i>. Derive <i>∂ψ/∂ x</i>.</p><p><b>(b) (3 points)</b> Derive <i>∂<sup>2</sup>ψ/∂ x<sup>2</sup></i> and state the analogous terms for <i>y,z</i>.</p><p><b>(c) (3 points)</b> Sum the terms to obtain the radial Laplacian.</p><p><b>(d) (3 points)</b> Verify the compact form <i>r<sup>−1</sup>d<sup>2</sup>(rψ)/dr<sup>2</sup></i> and state the domain restriction.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Let <i>r=√(x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>)</i> and <i>ψ=ψ(r)</i>. Derive <i>∂ψ/∂ x</i>.</p><p><b>(b) (3 points)</b> Derive <i>∂<sup>2</sup>ψ/∂ x<sup>2</sup></i> and state the analogous terms for <i>y,z</i>.</p><p><b>(c) (3 points)</b> Sum the terms to obtain the radial Laplacian.</p><p><b>(d) (3 points)</b> Verify the compact form <i>r<sup>−1</sup>d<sup>2</sup>(rψ)/dr<sup>2</sup></i> and state the domain restriction.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Solving the scalar spherical wave equation",
-   "prompt": "<p><b>(a) (3 points)</b> Insert the radial Laplacian into the scalar wave equation and define a simplifying variable.</p><p><b>(b) (3 points)</b> Solve for the general outward-plus-inward radial form.</p><p><b>(c) (3 points)</b> Determine propagation directions from the two characteristic arguments.</p><p><b>(d) (3 points)</b> Explain why the scalar form teaches essential physics but does not alone specify a complete electromagnetic field.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Insert the radial Laplacian into the scalar wave equation and define a simplifying variable.</p><p><b>(b) (3 points)</b> Solve for the general outward-plus-inward radial form.</p><p><b>(c) (3 points)</b> Determine propagation directions from the two characteristic arguments.</p><p><b>(d) (3 points)</b> Explain why the scalar form teaches essential physics but does not alone specify a complete electromagnetic field.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Spherical amplitude, intensity, and power",
-   "prompt": "<p><b>(a) (3 points)</b> Use the radial solution to derive amplitude scaling for a fixed retarded-time feature.</p><p><b>(b) (3 points)</b> Use energy conservation to derive intensity scaling independently.</p><p><b>(c) (3 points)</b> A field amplitude is <i>30 V m<sup>−1</sup></i> at <i>r=8.0 m</i>. Find amplitude and intensity ratio at <i>r=40 m</i>.</p><p><b>(d) (3 points)</b> State conditions under which these scalings fail or require modification.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Use the radial solution to derive amplitude scaling for a fixed retarded-time feature.</p><p><b>(b) (3 points)</b> Use energy conservation to derive intensity scaling independently.</p><p><b>(c) (3 points)</b> A field amplitude is <i>30 V m<sup>−1</sup></i> at <i>r=8.0 m</i>. Find amplitude and intensity ratio at <i>r=40 m</i>.</p><p><b>(d) (3 points)</b> State conditions under which these scalings fail or require modification.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
    "page": 19,
    "title": "Outgoing versus incoming radiation conditions",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why the homogeneous wave equation permits both outward and inward spherical waves.</p><p><b>(b) (3 points)</b> State the physical condition normally used for an isolated driven source.</p><p><b>(c) (3 points)</b> Describe how an incoming spherical wave could be approximated experimentally.</p><p><b>(d) (3 points)</b> Discuss time reversal and why boundary conditions, not only local laws, select the observed arrow.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why the homogeneous wave equation permits both outward and inward spherical waves.</p><p><b>(b) (3 points)</b> State the physical condition normally used for an isolated driven source.</p><p><b>(c) (3 points)</b> Describe how an incoming spherical wave could be approximated experimentally.</p><p><b>(d) (3 points)</b> Discuss time reversal and why boundary conditions, not only local laws, select the observed arrow.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-18",
