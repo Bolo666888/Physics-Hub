@@ -670,5 +670,6 @@ Feynman.add('1-42', 'practice', {
    "title": "- Diagnosing an overused Boltzmann model",
    "prompt": "<p>A report uses the same expression <i>C e<sup>−W/kT</sup></i> with constant <i>C</i> and <i>W</i> to fit evaporation, emission, ionization, and a catalyzed reaction across huge temperature and density ranges.</p><p><b>(a) (3 points)</b> Explain what useful feature the shared expression captures.</p><p><b>(b) (3 points)</b> Identify two different meanings <i>W</i> can have in these examples.</p><p><b>(c) (3 points)</b> Identify four reasons the constant prefactor can fail.</p><p><b>(d) (3 points)</b> Propose a responsible analysis strategy.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use absolute temperature in kelvin and consistent energy units. Choose the version of <span class=\"fl-inline\">k_B</span> that matches the energy unit in the question.</p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">k_B\\simeq8.61733\\times10^{-5}\\,\\mathrm{eV/K}</span></p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p><p><span class=\"fl-inline\">h\\simeq4.136\\times10^{-15}\\,\\mathrm{eV\\,s}</span></p>"
 });

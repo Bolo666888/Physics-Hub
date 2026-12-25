@@ -670,5 +670,6 @@ Feynman.add('1-39', 'practice', {
    "title": "Synthesis derivation",
    "prompt": "<p>Starting only from momentum transfer, isotropy, and thermal energy per component, reconstruct the ideal-gas law.</p><p><b>(a) (3 points)</b> Write pressure in terms of <i>mean(v<sub>x</sub><sup>2</sup>)</i>.</p><p><b>(b) (3 points)</b> Insert equipartition for that component.</p><p><b>(c) (3 points)</b> Convert number density to <i>N/V</i>.</p><p><b>(d) (3 points)</b> Audit the result with dimensions and two limiting cases.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use absolute temperature in kelvin and consistent energy units. Choose the version of <span class=\"fl-inline\">k_B</span> that matches the energy unit in the question.</p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">k_B\\simeq8.61733\\times10^{-5}\\,\\mathrm{eV/K}</span></p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p><p><span class=\"fl-inline\">h\\simeq4.136\\times10^{-15}\\,\\mathrm{eV\\,s}</span></p>"
 });

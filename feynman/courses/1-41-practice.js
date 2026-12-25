@@ -670,5 +670,6 @@ Feynman.add('1-41', 'practice', {
    "title": "- Critiquing a Brownian experiment",
    "prompt": "<p>A student records one bead for <i>0.20 s</i>, uses five video frames, computes endpoint distance divided by time, and calls it the diffusion coefficient. The sample slowly flows.</p><p><b>(a) (3 points)</b> Identify two conceptual errors in the reported observable.</p><p><b>(b) (3 points)</b> Explain how sample flow contaminates the result.</p><p><b>(c) (3 points)</b> Specify a statistically meaningful estimator for diffusion.</p><p><b>(d) (3 points)</b> Design an improved protocol with at least four controls or checks.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use absolute temperature in kelvin and consistent energy units. Choose the version of <span class=\"fl-inline\">k_B</span> that matches the energy unit in the question.</p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">k_B\\simeq8.61733\\times10^{-5}\\,\\mathrm{eV/K}</span></p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p><p><span class=\"fl-inline\">h\\simeq4.136\\times10^{-15}\\,\\mathrm{eV\\,s}</span></p>"
 });

@@ -670,5 +670,6 @@ Feynman.add('1-40', 'practice', {
    "title": "Statistical-mechanics synthesis",
    "prompt": "<p>A trapped classical gas has total single-particle energy <i>E(</i> <b><i>r</i></b> <i>,</i> <b><i>p</i></b> <i>)=U(</i> <b><i>r</i></b> <i>)+p<sup>2</sup>/(2m)</i>.</p><p><b>(a) (3 points)</b> Write the equilibrium phase-space weight.</p><p><b>(b) (3 points)</b> Show how it factorizes.</p><p><b>(c) (3 points)</b> State the resulting independence of position and momentum distributions.</p><p><b>(d) (3 points)</b> Identify two conditions that break this simple conclusion.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use absolute temperature in kelvin and consistent energy units. Choose the version of <span class=\"fl-inline\">k_B</span> that matches the energy unit in the question.</p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">k_B\\simeq8.61733\\times10^{-5}\\,\\mathrm{eV/K}</span></p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p><p><span class=\"fl-inline\">h\\simeq4.136\\times10^{-15}\\,\\mathrm{eV\\,s}</span></p>"
 });
