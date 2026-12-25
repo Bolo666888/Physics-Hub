@@ -716,25 +716,29 @@ Feynman.add('3-19', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Transition-series onset",
-   "prompt": "<p>After argon, the <i>4s</i> and <i>3d</i> subshells lie close enough that simple principal-number ordering fails.</p><p><b>(a) (3 points)</b> Explain why potassium and calcium are described first with <i>4s</i> occupation.</p><p><b>(b) (3 points)</b> State how the five d spatial orbitals support a ten-electron transition series.</p><p><b>(c) (3 points)</b> Explain why 4s and 3d ordering can change as electrons are added or removed.</p><p><b>(d) (3 points)</b> Identify one experimentally testable consequence of the near-degeneracy.</p>"
+   "prompt": "<p>After argon, the <i>4s</i> and <i>3d</i> subshells lie close enough that simple principal-number ordering fails.</p><p><b>(a) (3 points)</b> Explain why potassium and calcium are described first with <i>4s</i> occupation.</p><p><b>(b) (3 points)</b> State how the five d spatial orbitals support a ten-electron transition series.</p><p><b>(c) (3 points)</b> Explain why 4s and 3d ordering can change as electrons are added or removed.</p><p><b>(d) (3 points)</b> Identify one experimentally testable consequence of the near-degeneracy.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Chromium, copper, and flexible configurations",
-   "prompt": "<p>Approximate neutral-atom configurations are commonly written <i>3d<sup>5</sup>4s<sup>1</sup></i> for chromium and <i>3d<sup>10</sup>4s<sup>1</sup></i> for copper.</p><p><b>(a) (3 points)</b> Verify the electron counts and identify the corresponding naive alternatives.</p><p><b>(b) (3 points)</b> Explain why small energy shifts can favor the observed approximate patterns.</p><p><b>(c) (3 points)</b> Clarify what configuration notation asserts and what it does not assert about the exact many-electron state.</p><p><b>(d) (3 points)</b> Predict why ionization or chemical bonding may change the apparent 4s and 3d occupancies.</p>"
+   "prompt": "<p>Approximate neutral-atom configurations are commonly written <i>3d<sup>5</sup>4s<sup>1</sup></i> for chromium and <i>3d<sup>10</sup>4s<sup>1</sup></i> for copper.</p><p><b>(a) (3 points)</b> Verify the electron counts and identify the corresponding naive alternatives.</p><p><b>(b) (3 points)</b> Explain why small energy shifts can favor the observed approximate patterns.</p><p><b>(c) (3 points)</b> Clarify what configuration notation asserts and what it does not assert about the exact many-electron state.</p><p><b>(d) (3 points)</b> Predict why ionization or chemical bonding may change the apparent 4s and 3d occupancies.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Filled shells and chemical inactivity",
-   "prompt": "<p>Helium, neon, argon, and krypton are comparatively inert, while beryllium and magnesium have filled outer s-subshells but remain reactive.</p><p><b>(a) (3 points)</b> Compare the relevant shell closures using orbital capacities.</p><p><b>(b) (3 points)</b> Explain inertness in terms of both electron removal and electron addition energies.</p><p><b>(c) (3 points)</b> Use Be or Mg to refute the claim that any paired s orbital guarantees inertness.</p><p><b>(d) (3 points)</b> State two physical interactions a neutral closed-shell atom can still have with its environment.</p>"
+   "prompt": "<p>Helium, neon, argon, and krypton are comparatively inert, while beryllium and magnesium have filled outer s-subshells but remain reactive.</p><p><b>(a) (3 points)</b> Compare the relevant shell closures using orbital capacities.</p><p><b>(b) (3 points)</b> Explain inertness in terms of both electron removal and electron addition energies.</p><p><b>(c) (3 points)</b> Use Be or Mg to refute the claim that any paired s orbital guarantees inertness.</p><p><b>(d) (3 points)</b> State two physical interactions a neutral closed-shell atom can still have with its environment.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Model audit from hydrogen to krypton",
-   "prompt": "<p>A student claims that the entire periodic table through krypton follows exactly by filling unmodified hydrogen orbitals in increasing <i>n</i>.</p><p><b>(a) (3 points)</b> Identify which hydrogen results remain useful in a many-electron central field.</p><p><b>(b) (3 points)</b> Identify which hydrogen degeneracy fails and explain screening and penetration as the cause.</p><p><b>(c) (3 points)</b> Use exclusion and repulsion to account for capacities, p-shell pairing, and the transition-series complication.</p><p><b>(d) (3 points)</b> Give a balanced final assessment of the claim, including two successes, three limitations, and one route to improvement.</p>"
+   "prompt": "<p>A student claims that the entire periodic table through krypton follows exactly by filling unmodified hydrogen orbitals in increasing <i>n</i>.</p><p><b>(a) (3 points)</b> Identify which hydrogen results remain useful in a many-electron central field.</p><p><b>(b) (3 points)</b> Identify which hydrogen degeneracy fails and explain screening and penetration as the cause.</p><p><b>(c) (3 points)</b> Use exclusion and repulsion to account for capacities, p-shell pairing, and the transition-series complication.</p><p><b>(d) (3 points)</b> Give a balanced final assessment of the claim, including two successes, three limitations, and one route to improvement.</p>",
+   "section": "6"
   }
  ]
 });
