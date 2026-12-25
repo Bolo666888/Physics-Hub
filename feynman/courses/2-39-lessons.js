@@ -349,10 +349,10 @@ Feynman.add('2-39', 'lessons', [
     "answer": "<p><b>Answer.</b> Cubic symmetry leaves three stiffness constants, whereas full isotropy imposes an additional relation and leaves two.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Why do ordinary solids support two acoustic polarizations?</p>",
+    "body": "<p><b>Question.</b> Which independent acoustic polarizations can propagate along a given direction in an isotropic three-dimensional solid?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> They resist both volume change and shear; longitudinal and transverse displacements engage different moduli.</p>"
+    "answer": "<p><b>Answer.</b> One displacement lies along the direction of propagation and two independent displacements are perpendicular to it. The two transverse polarizations share one shear-wave speed by isotropy. The longitudinal mode changes the local volume as well as the shape, giving a second speed.</p>"
    },
    {
     "body": "<p><b>Question.</b> What is the difference between creep and stress relaxation?</p>",

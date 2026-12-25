@@ -289,10 +289,10 @@ Feynman.add('2-40', 'lessons', [
     "answer": "<p><b>Answer.</b> The loop can enclose a hole or excluded core, so it cannot be shrunk through a simply connected curl-free domain.</p>"
    },
    {
-    "body": "<p><b>Question.</b> What does Kelvin's theorem follow?</p>",
+    "body": "<p><b>Question.</b> Which loop must you follow to apply Kelvin's circulation theorem?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The circulation around a material loop, not an arbitrary fixed loop.</p>"
+    "answer": "<p><b>Answer.</b> Follow the same fluid particles around a material loop as it moves and deforms. In smooth inviscid barotropic flow with conservative body forces, their circulation is conserved. The circulation around a fixed contour can change as vorticity passes through it.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can vortex stretching increase vorticity?</p>",

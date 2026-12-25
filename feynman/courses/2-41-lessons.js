@@ -304,10 +304,10 @@ Feynman.add('2-41', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Why does viscosity vanish for rigid rotation in the constitutive law?</p>",
+    "body": "<p><b>Question.</b> Why does the viscous shear stress vanish in rigid rotation even in a fluid with nonzero viscosity?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Rigid rotation has an antisymmetric velocity gradient and zero symmetric rate of deformation.</p>"
+    "answer": "<p><b>Answer.</b> Rigid rotation has an antisymmetric velocity gradient and zero symmetric rate of deformation. The viscosity multiplies this zero rate. With no relative deformation between neighboring elements, there is no viscous shear stress.</p>"
    },
    {
     "body": "<p><b>Question.</b> What is the difference between <i>η</i> and <i>ν</i>?</p>",
