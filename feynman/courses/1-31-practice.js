@@ -94,7 +94,7 @@ Feynman.add('1-31', 'practice', {
    "prompt": "<p>In a dilute nonmagnetic medium with <i>|χ<sub>e</sub>|&lt;&lt;1</i>, which relation supplies the factor one half in <i>n-1</i>?</p>",
    "choices": [
     "<i>n=1+χ<sub>e</sub></i>",
-    "<i>n=√(1+χ<sub>e</sub>)~eq1+χ<sub>e</sub>/2</i>",
+    "<i>n=√(1+χ<sub>e</sub>)≈1+χ<sub>e</sub>/2</i>",
     "<i>n=1/χ<sub>e</sub></i>",
     "<i>n<sup>2</sup>=χ<sub>e</sub></i>"
    ]
@@ -446,8 +446,8 @@ Feynman.add('1-31', 'practice', {
    "page": 12,
    "prompt": "<p>Setting <i>ω<sub>0</sub>=0</i> in the one-oscillator model gives, for weak response,</p>",
    "choices": [
-    "<i>n-1~eq-ω<sub>p</sub><sup>2</sup>/(2ω<sup>2</sup>)</i>",
-    "<i>n-1~eq+ω<sub>p</sub><sup>2</sup>/(2ω<sup>2</sup>)</i>",
+    "<i>n-1≈-ω<sub>p</sub><sup>2</sup>/(2ω<sup>2</sup>)</i>",
+    "<i>n-1≈+ω<sub>p</sub><sup>2</sup>/(2ω<sup>2</sup>)</i>",
     "<i>n=ω/ω<sub>p</sub></i>",
     "<i>n-1=ω<sub>p</sub>/ω</i>"
    ]
@@ -615,7 +615,7 @@ Feynman.add('1-31', 'practice', {
    "id": "FRQ-11",
    "page": 17,
    "title": "Screen, plugs, and apertures",
-   "prompt": "<p>Compare an opaque screen with apertures to the same screen with matching opaque plugs inserted.</p><p><b>(a) (3 points)</b> Write the total-field equations for the plugged and open configurations.</p><p><b>(b) (3 points)</b> Derive <i>E<sub>holes</sub>~eq-E<sub>plug</sub>'</i> and state its key assumption.</p><p><b>(c) (3 points)</b> Explain why the minus sign does not change the isolated diffraction intensity but can matter in interference.</p><p><b>(d) (3 points)</b> Give three conditions under which the simple scalar plug construction becomes inaccurate.</p>"
+   "prompt": "<p>Compare an opaque screen with apertures to the same screen with matching opaque plugs inserted.</p><p><b>(a) (3 points)</b> Write the total-field equations for the plugged and open configurations.</p><p><b>(b) (3 points)</b> Derive <i>E<sub>holes</sub>≈-E<sub>plug</sub>'</i> and state its key assumption.</p><p><b>(c) (3 points)</b> Explain why the minus sign does not change the isolated diffraction intensity but can matter in interference.</p><p><b>(d) (3 points)</b> Give three conditions under which the simple scalar plug construction becomes inaccurate.</p>"
   },
   {
    "id": "FRQ-12",
