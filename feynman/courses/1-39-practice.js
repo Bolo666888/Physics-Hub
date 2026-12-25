@@ -618,13 +618,15 @@ Feynman.add('1-39', 'practice', {
    "id": "FRQ-03",
    "page": 16,
    "title": "Adiabatic derivation",
-   "prompt": "<p>Assume <i>PV=(γ-1)U</i>, no heat transfer, and constant <i>γ</i>.</p><p><b>(a) (3 points)</b> Write the differential energy balance with the work-on-gas convention.</p><p><b>(b) (3 points)</b> Eliminate <i>U</i> and derive a differential relation for <i>P,V</i>.</p><p><b>(c) (3 points)</b> Integrate to obtain the adiabatic power law.</p><p><b>(d) (3 points)</b> Explain why a rapid irreversible compression may not follow the same simple path.</p>"
+   "prompt": "<p>A fixed amount of ideal gas follows a reversible adiabatic path with pressure–volume work only. Assume <span class=\"fl-inline\">PV=(\\gamma-1)U</span> with constant <span class=\"fl-inline\">\\gamma&gt;1</span>.</p><p><b>(a) (3 points)</b> Write the differential energy balance with the work-on-gas convention.</p><p><b>(b) (3 points)</b> Eliminate <i>U</i> and derive a differential relation for <i>P,V</i>.</p><p><b>(c) (3 points)</b> Integrate to obtain the adiabatic power law.</p><p><b>(d) (3 points)</b> Explain why a rapid irreversible compression may not follow the same simple path.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 16,
    "title": "Compression work",
-   "prompt": "<p>One mole of monatomic ideal gas begins at <i>300 K</i> and is reversibly compressed adiabatically to half its volume.</p><p><b>(a) (3 points)</b> Find the final temperature using <i>TV<sup>γ-1</sup>=constant</i>.</p><p><b>(b) (3 points)</b> Find the change in internal energy.</p><p><b>(c) (3 points)</b> Find work done on the gas.</p><p><b>(d) (3 points)</b> Compare qualitatively with isothermal compression to the same volume.</p>"
+   "prompt": "<p>One mole of monatomic ideal gas begins at <i>300 K</i> and is reversibly compressed adiabatically to half its volume.</p><p><b>(a) (3 points)</b> Find the final temperature using <i>TV<sup>γ-1</sup>=constant</i>.</p><p><b>(b) (3 points)</b> Find the change in internal energy.</p><p><b>(c) (3 points)</b> Find work done on the gas.</p><p><b>(d) (3 points)</b> Compare qualitatively with isothermal compression to the same volume.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
