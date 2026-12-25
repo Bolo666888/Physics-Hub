@@ -667,25 +667,29 @@ Feynman.add('2-20', 'practice', {
    "id": "FRQ-10",
    "page": 18,
    "title": "Detector response and inference in a room full of fields",
-   "prompt": "<p><b>(a) (3 points)</b> List at least five physically different electromagnetic contributions that may coexist in one room.</p><p><b>(b) (3 points)</b> Explain how a detector selects only part of the total field.</p><p><b>(c) (3 points)</b> Propose measurements that estimate direction, frequency, and polarization of one component.</p><p><b>(d) (3 points)</b> Distinguish direct data from the inference that a remote source produced them.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> List at least five physically different electromagnetic contributions that may coexist in one room.</p><p><b>(b) (3 points)</b> Explain how a detector selects only part of the total field.</p><p><b>(c) (3 points)</b> Propose measurements that estimate direction, frequency, and polarization of one component.</p><p><b>(d) (3 points)</b> Distinguish direct data from the inference that a remote source produced them.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "A disciplined scientific-imagination audit",
-   "prompt": "<p><b>(a) (3 points)</b> State four requirements that make an unseen-field model scientific rather than unconstrained fantasy.</p><p><b>(b) (3 points)</b> Apply the requirements to a proposed picture of electromagnetic waves as elastic threads.</p><p><b>(c) (3 points)</b> Explain how mathematics and instruments compensate for limits of literal visualization.</p><p><b>(d) (3 points)</b> Design one falsifiable prediction that follows from the Maxwell field model but not from a generic thread picture.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> State four requirements that make an unseen-field model scientific rather than unconstrained fantasy.</p><p><b>(b) (3 points)</b> Apply the requirements to a proposed picture of electromagnetic waves as elastic threads.</p><p><b>(c) (3 points)</b> Explain how mathematics and instruments compensate for limits of literal visualization.</p><p><b>(d) (3 points)</b> Design one falsifiable prediction that follows from the Maxwell field model but not from a generic thread picture.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
    "page": 18,
    "title": "Designing an honest field visualization",
-   "prompt": "<p><b>(a) (3 points)</b> Design a static figure for one linearly polarized plane wave and state what every graphical element encodes.</p><p><b>(b) (3 points)</b> Add a second panel for circular polarization without implying material corkscrew motion.</p><p><b>(c) (3 points)</b> Add a third panel for a standing wave and represent electric and magnetic nodes.</p><p><b>(d) (3 points)</b> List four captions or warnings that prevent predictable misconceptions.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Design a static figure for one linearly polarized plane wave and state what every graphical element encodes.</p><p><b>(b) (3 points)</b> Add a second panel for circular polarization without implying material corkscrew motion.</p><p><b>(c) (3 points)</b> Add a third panel for a standing wave and represent electric and magnetic nodes.</p><p><b>(d) (3 points)</b> List four captions or warnings that prevent predictable misconceptions.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-13",
    "page": 19,
    "title": "Spectral data outside direct vision",
-   "prompt": "<p><b>(a) (3 points)</b> Explain how intensity versus wavelength and angle can represent an otherwise unseen radiation pattern.</p><p><b>(b) (3 points)</b> Design a measurement of a wavelength peak that shifts with observation angle.</p><p><b>(c) (3 points)</b> Separate data, calibration model, physical explanation, and aesthetic judgment.</p><p><b>(d) (3 points)</b> State how symmetry in the wave equation can motivate deeper theory without itself proving that theory.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain how intensity versus wavelength and angle can represent an otherwise unseen radiation pattern.</p><p><b>(b) (3 points)</b> Design a measurement of a wavelength peak that shifts with observation angle.</p><p><b>(c) (3 points)</b> Separate data, calibration model, physical explanation, and aesthetic judgment.</p><p><b>(d) (3 points)</b> State how symmetry in the wave equation can motivate deeper theory without itself proving that theory.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-14",
