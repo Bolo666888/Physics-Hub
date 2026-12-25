@@ -152,52 +152,52 @@ Feynman.add('2-06', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 20,
-  "why": "<p>A boundary value is a function over a surface, not a single calibration point.</p>"
+  "why": "<p>The candidate already has the right sources in the region, solves the field equation there and satisfies the condition at infinity. To use uniqueness it must also match the prescribed voltage on the entire conducting boundary. One matching point leaves the values at other boundary points untested.</p>"
  },
  "MCQ-32": {
   "answer": "D",
   "page": 21,
-  "why": "<p>The stated claim substitutes 'Matching the boundary over its complete surface.' for the valid conclusion 'Matching the conductor potential at just one boundary point..' a boundary value is a function over a surface, not a single calibration point.</p>"
+  "why": "<p>Matching every boundary point is necessary, but a fictitious charge inside the physical region adds a source to Poisson's equation. A potential with that extra singularity does not solve the same boundary-value problem. The candidate must reproduce exactly the physical sources in the solution region.</p>"
  },
  "MCQ-33": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Opposite equal mirror potentials cancel at every point on the plane.</p>"
+  "why": "<p>Every point of the plane is the same distance from the source and its reflected point. Opposite charges give equal and opposite potentials there. The image lies below the plane, so the upper half-space contains only the real charge singularity.</p>"
  },
  "MCQ-34": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The stated claim substitutes 'An image <i>+q</i> at height <i>-a</i>' for the valid conclusion 'An image <i>-q</i> at height <i>-a</i>.' opposite equal mirror potentials cancel at every point on the plane.</p>"
+  "why": "<p>The two distances to the observation point are equal. With the same sign the two potentials add, giving <span class=\"fl-inline\">2kq/\\sqrt{s^2+a^2}</span>. This value varies along the plane, so even subtracting a single constant cannot make the plane an equipotential. Changing the image sign cancels the potential everywhere on it.</p>"
  },
  "MCQ-35": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The mirrored source lies the same distance below as the real source lies above.</p>"
+  "why": "<p>The actual charge is at <span class=\"fl-inline\">z=a</span> and the image at <span class=\"fl-inline\">z=-a</span>. Subtraction gives <span class=\"fl-inline\">a-(-a)=2a</span>. The factor of two in distance becomes a factor of four in the force denominator because the Coulomb magnitude varies as inverse distance squared.</p>"
  },
  "MCQ-36": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The stated claim substitutes '<i>a</i>' for the valid conclusion '<i>2a</i>.' the mirrored source lies the same distance below as the real source lies above.</p>"
+  "why": "<p>The external charge feels the field of the induced charge, represented by a single opposite image. The separation is <span class=\"fl-inline\">2a</span>, so the force has magnitude <span class=\"fl-inline\">kq^2/(4a^2)</span> and points toward the plane. Reversing <span class=\"fl-inline\">q</span> reverses the induced charge as well, preserving attraction.</p>"
  },
  "MCQ-37": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Integrating the normal-field-derived density gives the negative of the external source.</p>"
+  "why": "<p>A large hemisphere above the plane encloses the real charge. Far from the origin the real charge and its image have dipole behavior. Their field falls as <span class=\"fl-inline\">1/r^3</span>, so the curved-surface flux tends to zero. All the remaining outward flux crosses the flat base into the conductor, giving total induced charge <span class=\"fl-inline\">-q</span> on the plane.</p>"
  },
  "MCQ-38": {
   "answer": "A",
   "page": 24,
-  "why": "<p>The stated claim substitutes '<i>+q</i>' for the valid conclusion '<i>-q</i>.' integrating the normal-field-derived density gives the negative of the external source.</p>"
+  "why": "<p>The sign is negative for a positive external charge. Integrating the given surface density over annuli of radius <span class=\"fl-inline\">s</span> and width <span class=\"fl-inline\">ds</span> gives</p><span class=\"fl-display\">Q(b)=-qa\\int_0^b\\frac{s\\,ds}{(s^2+a^2)^{3/2}}</span><span class=\"fl-display\">=-q\\left(1-\\frac{a}{\\sqrt{a^2+b^2}}\\right).</span><p>At <span class=\"fl-inline\">b=\\sqrt3a</span> the square root equals <span class=\"fl-inline\">2a</span>, so the disk contains half the total induced charge. As <span class=\"fl-inline\">b</span> tends to infinity the total tends to <span class=\"fl-inline\">-q</span>.</p>"
  },
  "MCQ-39": {
   "answer": "B",
   "page": 25,
-  "why": "<p>The inversion point creates a constant real-to-image distance ratio on the sphere.</p>"
+  "why": "<p>For a surface point at polar angle <span class=\"fl-inline\">\\theta</span>, the real distance squared is <span class=\"fl-inline\">R^2+a^2-2Ra\\cos\\theta</span>. The image at <span class=\"fl-inline\">b=R^2/a</span> gives a squared distance exactly <span class=\"fl-inline\">R^2/a^2</span> times as large. The ratio is independent of angle and the image lies inside the metal.</p>"
  },
  "MCQ-40": {
   "answer": "C",
   "page": 25,
-  "why": "<p>The stated claim substitutes 'At <i>a<sup>2</sup>/R</i> outside' for the valid conclusion 'At <i>b=R<sup>2</sup>/a</i> inside on the source axis.' the inversion point creates a constant real-to-image distance ratio on the sphere.</p>"
+  "why": "<p>The image distance <span class=\"fl-inline\">b</span> from the center satisfies <span class=\"fl-inline\">ab=R^2</span>. Putting <span class=\"fl-inline\">a=3R</span> gives <span class=\"fl-inline\">b=R/3</span>, smaller than <span class=\"fl-inline\">R</span>. Using <span class=\"fl-inline\">a^2/R</span> would put an unphysical singularity outside the sphere.</p>"
  },
  "MCQ-41": {
   "answer": "B",

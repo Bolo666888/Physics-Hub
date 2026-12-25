@@ -363,112 +363,122 @@ Feynman.add('2-06', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Which check is insufficient to validate an image construction?</p>",
+   "prompt": "<p>A proposed image potential has the correct real sources, no extra singularities in the physical region and the correct far limit. Which boundary check alone would still be insufficient for a grounded conductor?</p>",
    "choices": [
-    "Matching the boundary over its complete surface.",
-    "Keeping every image outside the solution region.",
-    "Matching real-source singularities.",
-    "Matching the conductor potential at just one boundary point."
-   ]
+    "Show analytically that the potential vanishes at every surface point.",
+    "Verify a formula that gives zero over the complete boundary.",
+    "Prove the surface potential is constant and check that its value is zero at one point.",
+    "Verify zero potential at one point without showing it is constant elsewhere."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>A student analyzing image validation claims: 'Matching the boundary over its complete surface.' Which assessment is most precise?</p>",
+   "prompt": "<p>A student verifies that an image potential vanishes on the complete grounded boundary and has the correct far limit. What additional discovery would invalidate the construction?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because a boundary value is a function over a surface, not a single calibration point"
-   ]
+    "The normal field varies along the surface.",
+    "The boundary is not spherical.",
+    "The surface charge is nonuniform.",
+    "A fictitious singularity lies in the exterior region being solved."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What image represents <i>q</i> at height <i>a</i> above a grounded plane?</p>",
+   "prompt": "<p>A point charge <span class=\"fl-inline\">q</span> sits at <span class=\"fl-inline\">z=a&gt;0</span> above a grounded infinite plane at <span class=\"fl-inline\">z=0</span>. Which image gives the upper half-space potential?</p>",
    "choices": [
-    "An image <i>-q</i> at height <i>-a</i>",
-    "An image <i>+q</i> at height <i>-a</i>",
-    "An image <i>-q/2</i> on the plane",
+    "A charge <span class=\"fl-inline\">-q</span> at <span class=\"fl-inline\">z=-a</span>",
+    "A charge <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">z=-a</span>",
+    "A charge <span class=\"fl-inline\">-q/2</span> on the plane",
     "No image because grounding removes every field."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A student analyzing plane image claims: 'An image <i>+q</i> at height <i>-a</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A proposed image for a charge <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">z=a</span> is another <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">z=-a</span>. At distance <span class=\"fl-inline\">s</span> from the axis on the plane <span class=\"fl-inline\">z=0</span>, what potential does this pair give relative to infinity?</p>",
    "choices": [
-    "The claim fails because opposite equal mirror potentials cancel at every point on the plane",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">2kq/\\sqrt{s^2+a^2}</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">kq/(2a)</span> everywhere",
+    "<span class=\"fl-inline\">2kq s/(s^2+a^2)</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>What separation enters the Coulomb force between a charge and its plane image?</p>",
+   "prompt": "<p>What separation enters the force calculation for a point charge at height <span class=\"fl-inline\">a</span> above an infinite grounded conducting plane?</p>",
    "choices": [
-    "<i>a</i>",
-    "<i>2a</i>",
-    "<i>a/2</i>",
+    "<span class=\"fl-inline\">a</span>",
+    "<span class=\"fl-inline\">2a</span>",
+    "<span class=\"fl-inline\">a/2</span>",
     "Zero."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>A student analyzing plane force distance claims: '<i>a</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A charge <span class=\"fl-inline\">q\\ne0</span> is at height <span class=\"fl-inline\">a</span> above a grounded conducting plane. Take upward as positive. What is the signed normal force on it?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because the mirrored source lies the same distance below as the real source lies above"
-   ]
+    "<span class=\"fl-inline\">-kq^2/a^2</span>",
+    "<span class=\"fl-inline\">+kq^2/(4a^2)</span>",
+    "<span class=\"fl-inline\">-kq^2/(2a^2)</span>",
+    "<span class=\"fl-inline\">-kq^2/(4a^2)</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What net charge is induced on the infinite grounded plane by an external <i>q</i>?</p>",
+   "prompt": "<p>What total charge is induced on an infinite grounded plane by an external point charge <span class=\"fl-inline\">q</span> above it?</p>",
    "choices": [
-    "<i>-q</i>",
-    "<i>+q</i>",
+    "<span class=\"fl-inline\">-q</span>",
+    "<span class=\"fl-inline\">+q</span>",
     "Zero.",
-    "<i>-q/2</i>"
-   ]
+    "<span class=\"fl-inline\">-q/2</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A student analyzing plane induced charge claims: '<i>+q</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A positive charge <span class=\"fl-inline\">q</span> is held at height <span class=\"fl-inline\">a</span> above a grounded plane. The surface density at distance <span class=\"fl-inline\">s</span> from the foot of the charge is <span class=\"fl-inline\">\\sigma(s)=-qa/[2\\pi(s^2+a^2)^{3/2}]</span>. What charge lies in the disk <span class=\"fl-inline\">s\\le\\sqrt3a</span>?</p>",
    "choices": [
-    "The claim fails because integrating the normal-field-derived density gives the negative of the external source",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">-q/2</span>",
+    "<span class=\"fl-inline\">+q</span>",
+    "<span class=\"fl-inline\">-q</span>",
+    "<span class=\"fl-inline\">+q/2</span>"
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>For grounded sphere radius <i>R</i> and external distance <i>a&gt;R</i>, where is its image?</p>",
+   "prompt": "<p>A point charge is at distance <span class=\"fl-inline\">a&gt;R</span> from the center of a grounded conducting sphere of radius <span class=\"fl-inline\">R</span>. Where should its single image be placed?</p>",
    "choices": [
-    "At <i>a<sup>2</sup>/R</i> outside",
-    "At <i>b=R<sup>2</sup>/a</i> inside on the source axis",
+    "At <span class=\"fl-inline\">a^2/R</span> outside",
+    "At <span class=\"fl-inline\">b=R^2/a</span> inside, on the radius toward the charge",
     "At the center for every <i>a</i>.",
     "On the surface."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>A student analyzing sphere image location claims: 'At <i>a<sup>2</sup>/R</i> outside' Which assessment is most precise?</p>",
+   "prompt": "<p>A point charge is placed at distance <span class=\"fl-inline\">3R</span> from the center of a grounded sphere of radius <span class=\"fl-inline\">R</span>. How far from the center is its image?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because the inversion point creates a constant real-to-image distance ratio on the sphere",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">9R</span>",
+    "<span class=\"fl-inline\">3R</span>",
+    "<span class=\"fl-inline\">R/3</span>",
+    "<span class=\"fl-inline\">R/9</span>"
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-41",
