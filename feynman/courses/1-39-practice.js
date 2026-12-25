@@ -219,13 +219,14 @@ Feynman.add('1-39', 'practice', {
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>At thermal equilibrium, two molecular species have equal</p>",
+   "prompt": "<p>In the rest frame of a dilute classical gas mixture at thermal equilibrium, what quantity must agree for two molecular species?</p>",
    "choices": [
     "Mean speed",
     "Mean translational kinetic energy per molecule.",
     "Molecular mass",
     "Every instantaneous velocity"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
@@ -236,7 +237,8 @@ Feynman.add('1-39', 'practice', {
     "Larger mean translational energy.",
     "Smaller root-mean-square speed.",
     "Zero momentum."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
@@ -247,51 +249,56 @@ Feynman.add('1-39', 'practice', {
     "Fluctuating microscopic impacts can still transfer energy between differently prepared systems.",
     "Equal pressure requires zero density.",
     "Temperature can never equilibrate."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>In an equilibrium elastic collision analysis, repeated collisions make the relative velocity direction</p>",
+   "prompt": "<p>In a dilute equilibrium gas, what assumption about the direction of <span class=\"fl-inline\">\\mathbf w=\\mathbf v_1-\\mathbf v_2</span> at fixed nonzero <span class=\"fl-inline\">|\\mathbf w|</span> and fixed center-of-mass velocity <span class=\"fl-inline\">\\mathbf V</span> justifies averaging <span class=\"fl-inline\">\\mathbf w\\cdot\\mathbf V</span> to zero?</p>",
    "choices": [
     "Always parallel to the center-of-mass velocity.",
     "Always zero.",
     "Fixed by molecular color.",
-    "Isotropic and uncorrelated with the center-of-mass direction."
-   ]
+    "It is isotropically distributed even at the specified center-of-mass velocity."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>The average translational kinetic energy per molecule in three dimensions is</p>",
+   "prompt": "<p>In a classical gas at equilibrium in three dimensions, what is the mean translational kinetic energy per molecule?</p>",
    "choices": [
-    "<i>3kT/2</i>",
-    "<i>kT/2</i>",
-    "<i>3kT</i>",
-    "<i>k/T</i>"
-   ]
+    "<span class=\"fl-inline\">3k_BT/2</span>",
+    "<span class=\"fl-inline\">k_BT/2</span>",
+    "<span class=\"fl-inline\">3k_BT</span>",
+    "<span class=\"fl-inline\">k_B/T</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 10,
    "prompt": "<p>The mean kinetic energy associated with one Cartesian component is</p>",
    "choices": [
-    "<i>3kT/2</i>",
-    "<i>kT/2</i>",
-    "<i>kT</i>",
+    "<span class=\"fl-inline\">3k_BT/2</span>",
+    "<span class=\"fl-inline\">k_BT/2</span>",
+    "<span class=\"fl-inline\">k_BT</span>",
     "Zero"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
    "page": 10,
-   "prompt": "<p>Why must temperature in <i>PV=NkT</i> be absolute?</p>",
+   "prompt": "<p>Why must the temperature in <span class=\"fl-inline\">PV=Nk_BT</span> be measured from absolute zero?</p>",
    "choices": [
     "The zero of the scale corresponds to vanishing classical thermal energy.",
     "Celsius and kelvin have identical zeros.",
     "Pressure is measured in degrees.",
     "Boltzmann's constant changes with the chosen offset."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",

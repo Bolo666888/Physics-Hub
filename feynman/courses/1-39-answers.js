@@ -182,37 +182,72 @@ Feynman.add('1-39', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Collisions exchange energy until <i>mean(mv<sup>2</sup>/2)</i> matches across species. The decisive check is: thermal equilibrium does not equalize speeds.</p>"
+  "why": "<p>In a classical equilibrium mixture each molecular species has three translational degrees of freedom. The common temperature sets the same energy average for each species.</p><span class=\"fl-display\">\\tfrac12m_i\\langle v_i^2\\rangle=\\tfrac32 k_BT.</span><p>The mass changes the mean square speed required to achieve that energy.</p>",
+  "other": {
+   "A": "<p>For different masses the characteristic speeds differ even at a common temperature.</p>",
+   "C": "<p>Energy exchange does not change the masses of the colliding molecules.</p>",
+   "D": "<p>Individual velocity vectors change from collision to collision. Their distributions persist in equilibrium.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Since <i>mv<sub>rms</sub><sup>2</sup>=3kT</i>, speed scales as <i>m<sup>−1/2</sup></i>. The decisive check is: mass changes speed scale, not mean translational energy.</p>"
+  "why": "<p>Solve the mean energy relation for the rms speed.</p><span class=\"fl-display\">v_{\\rm rms}=\\sqrt{\\frac{3k_BT}{m}}.</span><p>At fixed temperature a molecule four times as massive has one half the rms speed and twice the rms momentum.</p>",
+  "other": {
+   "A": "<p>Equal rms speeds at unequal masses would imply different mean translational energies.</p>",
+   "B": "<p>The mass increase is offset by the decrease in mean square speed.</p>",
+   "D": "<p>The average vector momentum may be zero for either species. Individual heavy molecules still carry momentum.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 14,
-  "why": "<p>A piston may have zero mean force while its jitter mediates net energy exchange. The decisive check is: mechanical equilibrium and thermal equilibrium are distinct conditions.</p>"
+  "why": "<p>At fixed pressure, <span class=\"fl-inline\">nT=P/k_B</span>. A gas at twice the temperature can have the same pressure at half the number density. Mean forces on an intervening piston balance, yet fluctuations of the movable piston can transfer energy between the gases.</p>",
+  "other": {
+   "A": "<p>Pressure measures the normal momentum supplied per unit area per unit time.</p>",
+   "C": "<p>The example of two nonzero densities with the same <span class=\"fl-inline\">nT</span> already gives equal pressure.</p>",
+   "D": "<p>A coupling that allows energy exchange can bring the temperatures to a common value.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Angular randomization eliminates the average cross correlation used in the energy-equality proof. The decisive check is: identify the statistical assumption behind equipartition.</p>"
+  "why": "<p>Fix the center-of-mass velocity <span class=\"fl-inline\">\\mathbf V</span> and the magnitude of the relative velocity <span class=\"fl-inline\">\\mathbf w</span>. In the dilute equilibrium distribution, opposite relative directions are equally probable. Their projections cancel, yielding <span class=\"fl-inline\">\\langle\\mathbf w\\cdot\\mathbf V\\rangle=0</span>. Isotropy under common rotations of both vectors alone would leave their relative angle unconstrained.</p>",
+  "other": {
+   "A": "<p>Parallel vectors give a positive projection when both speeds are nonzero.</p>",
+   "B": "<p>A zero relative velocity contradicts the specified magnitude. Equilibrium allows many nonzero relative speeds.</p>",
+   "C": "<p>The molecular color gives no rule for pairing equal and opposite relative directions.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Each independent quadratic Cartesian component contributes <i>kT/2</i>. The decisive check is: count the three translational degrees.</p>"
+  "why": "<p>The translational energy separates into three quadratic terms, <span class=\"fl-inline\">m(v_x^2+v_y^2+v_z^2)/2</span>. At classical equilibrium each contributes <span class=\"fl-inline\">k_BT/2</span>, giving <span class=\"fl-inline\">3k_BT/2</span> per molecule. Rotational and vibrational energies are counted separately.</p>",
+  "other": {
+   "B": "<p>This counts only one velocity component.</p>",
+   "C": "<p>This counts twice the energy contribution from each quadratic component.</p>",
+   "D": "<p>Boltzmann’s constant has units of energy per kelvin and must be multiplied by absolute temperature.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Equipartition assigns half <i>kT</i> to one quadratic term. The decisive check is: do not assign the full three-dimensional energy to one component.</p>"
+  "why": "<p>In thermal equilibrium the three velocity axes share the translational energy equally. Divide <span class=\"fl-inline\">3k_BT/2</span> by three to obtain</p><span class=\"fl-display\">\\left\\langle\\tfrac12m v_x^2\\right\\rangle=\\tfrac12k_BT.</span><p>This remains positive when the signed mean <span class=\"fl-inline\">\\langle v_x\\rangle</span> is zero at a positive temperature.</p>",
+  "other": {
+   "A": "<p>This includes all three directions of translational motion.</p>",
+   "C": "<p>The product <span class=\"fl-inline\">m\\langle v_x^2\\rangle</span> equals <span class=\"fl-inline\">k_BT</span>. Kinetic energy also carries a factor of one half.</p>",
+   "D": "<p>Squaring the velocity makes both signs contribute positively.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 17,
-  "why": "<p>A proportional relationship is destroyed by an arbitrary additive temperature offset. The decisive check is: use kelvin in state equations.</p>"
+  "why": "<p>At fixed volume and molecule count, the gas law says pressure is proportional to the absolute temperature. Substituting Celsius directly would predict zero pressure at the freezing point of water. That temperature is near <span class=\"fl-inline\">273\\,\\mathrm K</span> and corresponds to a positive classical thermal energy.</p>",
+  "other": {
+   "B": "<p>Temperature intervals of one kelvin and one Celsius degree agree, but their zeros are separated by <span class=\"fl-inline\">273.15</span> degrees.</p>",
+   "C": "<p>The SI pressure unit is the pascal, or one newton per square meter.</p>",
+   "D": "<p>A multiplicative constant cannot correct an additive shift of the temperature scale.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "D",
