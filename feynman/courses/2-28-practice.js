@@ -716,25 +716,29 @@ Feynman.add('2-28', 'practice', {
    "id": "FRQ-17",
    "page": 17,
    "title": "Mediator-mass estimate",
-   "prompt": "<p>A field mediator has rest energy <i>140 MeV</i>.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A proposed mediator has rest energy <span class=\"fl-inline\">mc^2=140\\,\\mathrm{MeV}</span>. Use <span class=\"fl-inline\">\\hbar c=197\\,\\mathrm{MeV\\,fm}</span>.</p><p><b>(a) (3 points)</b> Explain how the range is defined in the Yukawa model.</p><p><b>(b) (3 points)</b> Express it in terms of the given rest energy and check units.</p><p><b>(c) (3 points)</b> Find the range and interpret its scale.</p><p><b>(d) (3 points)</b> Repeat for a mediator of rest energy <span class=\"fl-inline\">700\\,\\mathrm{MeV}</span>.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Neutral composite self-energy",
-   "prompt": "<p>A composite particle has total charge zero but a nonuniform internal charge distribution.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A composite particle has zero net electric charge but a nonuniform internal charge distribution.</p><p><b>(a) (3 points)</b> Distinguish total charge from the local electric field.</p><p><b>(b) (3 points)</b> Show with two concentric charged shells that a neutral system can store electric energy.</p><p><b>(c) (3 points)</b> Can the system also have a magnetic moment? State the extra requirement.</p><p><b>(d) (3 points)</b> Describe how a scattering measurement could reveal internal structure.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Historical pion model",
-   "prompt": "<p>Use pion exchange as a model of the longest-range nucleon force.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>Treat pion exchange as a model for the long-distance, low-energy interaction between two nucleons.</p><p><b>(a) (3 points)</b> Identify the model’s degrees of freedom and what is being approximated.</p><p><b>(b) (3 points)</b> Relate the exponential range to pion mass.</p><p><b>(c) (3 points)</b> Explain why a single scalar potential cannot capture the complete interaction.</p><p><b>(d) (3 points)</b> Describe what additional physics can matter at shorter distances.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Complete conservation audit",
-   "prompt": "<p>A new finite self-energy particle model is proposed.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A proposed particle model makes the static electromagnetic self-energy finite.</p><p><b>(a) (3 points)</b> Identify the remaining requirements for a stable isolated particle.</p><p><b>(b) (3 points)</b> Write a conservation test including all components and the boundary flux.</p><p><b>(c) (3 points)</b> Explain why checking only the static energy integral can miss an inconsistency.</p><p><b>(d) (3 points)</b> Propose distinct tests in static, uniform-motion, accelerated and weak-field regimes.</p>",
+   "section": "3"
   }
  ]
 });
